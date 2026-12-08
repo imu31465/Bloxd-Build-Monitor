@@ -1,687 +1,577 @@
 export const id = 244;
 export const ids = [244];
 export const modules = {
-  36846: (xx, px, gx) => {
-    gx.d(px, {
-      b: () => pp,
-      c: () => np,
-      g: () => Kp,
-      i: () => Qp,
-      k: () => tp,
-      o: () => vp,
-      p: () => qp,
-      s: () => hp,
-      t: () => Lp,
-      u: () => Wp,
-      v: () => op
+  36971: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => lP
     });
-    var Zx = gx(959),
-      Px = gx(24),
-      Ux = gx(110),
-      bx = gx(1980),
-      Fx = gx(5990),
-      fx = gx(5004),
-      zx = gx(5008),
-      kx = gx(5098),
-      sx = gx(5091),
-      ax = gx(47);
-    const {
-      windows: wx,
-      target: Nx,
-      stepDown: lx,
-      stepUp: Ix,
-      noGain: cx,
-      probe: vx
-    } = zx.e, dx = 1e3 / 60 * 1.08, Yx = 1e3 / 55, qx = 1e3 / 45, hx = 1e3 / 30 * .92, nx = 1e3 / 30 * 1.08;
-    class ox {
-      constructor() {
-        this.lastMs = -1, this.runBand = -1, this.runLength = 0, this.votes60 = 0, this.votesMid = 0, this.sumMidMs = 0, this.votes30 = 0, this.steadyVotes30 = 0, this.steadyFastAfter30 = 0, this.capRuledOut = !1
-      }
-      frame(xx, px) {
-        const gx = xx - this.lastMs;
-        this.lastMs = xx;
-        const Zx = function(xx) {
-          if (xx <= 0 || xx > 100) return -1;
-          if (xx <= dx) return 0;
-          if (xx >= Yx && xx <= qx) return 1;
-          return xx >= hx && xx <= nx ? 2 : -1
-        }(gx);
-        0 === Zx && 2 === this.runBand && px && (this.steadyFastAfter30++, this.capRuledOut ||= this.steadyVotes30 >= 60 && this.steadyFastAfter30 >= .1 * this.steadyVotes30), Zx !== this.runBand && (this.runBand = Zx, this.runLength = 0), Zx < 0 || ++this.runLength < 3 || (0 === Zx ? this.votes60++ : 1 === Zx ? (this.votesMid++, this.sumMidMs += gx) : (this.votes30++, px && this.steadyVotes30++))
-      }
-      hz() {
-        return this.votes60 >= 60 ? 60 : this.votesMid >= 60 ? 1e3 * this.votesMid / this.sumMidMs : this.votes30 >= 60 && !this.capRuledOut ? 30 : 60
-      }
-    }
+    var AP = RP(5934),
+      fP = RP(1442),
+      sP = RP(4801),
+      SP = RP(1784),
+      GP = RP(1536);
 
-    function Lx(xx, px, gx) {
+    function lP(PP) {
+      let {
+        text: JP,
+        shareLabel: RP
+      } = PP;
       const {
-        fast: Zx,
-        masked: Px,
-        longFrame: Ux,
-        paced: bx
-      } = xx;
-      return !Ux && (Zx && !bx || px) ? Px && !gx ? "hold" : "rise" : Px ? xx.dropping ? "break" : "hold" : (Ux ? Zx || px : Zx && !gx) ? "hold" : "break"
-    }
-    const Tx = wx.windowMs,
-      Cx = wx.settleMs,
-      Hx = wx.graceMs,
-      Bx = wx.minIntervals,
-      ex = 1e3 * Bx / Tx,
-      Xx = Math.floor(1e4 / Tx),
-      yx = cx.backoffMs,
-      Dx = cx.maxMs;
-    class Jx {
-      constructor(xx, px) {
-        let {
-          lowest: gx,
-          startStep: Zx = 0,
-          noGain: Px = null,
-          storesNoGain: Ux = !0,
-          upWait: bx = null,
-          probeShare: Fx = 0,
-          fpsCap: fx = null
-        } = px;
-        this.hooks = xx, this.step = void 0, this.lowest = void 0, this.phase = {
-          kind: "watch"
-        }, this.noGain = void 0, this.storesNoGain = void 0, this.downUntilMs = void 0, this.downBackoffMs = void 0, this.noGainFps = void 0, this.keptFps = void 0, this.lenientUpFps = void 0, this.lenientUpAtMs = void 0, this.upFailures = void 0, this.upUntilMs = void 0, this.probeFailures = void 0, this.probeUntilMs = void 0, this.climbing = void 0, this.climbed = null, this.cleanRun = 0, this.dropRun = 0, this.dropRunMasked = !1, this.dropRunFpsSum = 0, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0, this.probeShare = void 0, this.probeQuiet = 0, this.baseFps = new Float64Array(vx.baseWindows), this.baseCount = 0, this.baseNext = 0, this.refresh = new ox, this.wasMeasuring = !1, this.lastFrameMs = -1, this.resizedMs = Number.NEGATIVE_INFINITY, this.quietUntilMs = 0, this.graceUntilMs = 0, this.windowStartMs = -1, this.lastDrawnMs = 0, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = !1, this.slowStartMs = -1, this.slowIntervals = 0, this.slowMasked = !1, this.log = [], this.windows = [], this.maxFps = void 0, this.lastTargetFps = void 0, this.maxFps = Math.min(Nx.maxFps, null !== fx && void 0 !== fx ? fx : Nx.maxFps), this.lastTargetFps = this.maxFps, this.lowest = gx, this.probeShare = Fx, this.step = Math.min(Zx, gx), this.storesNoGain = Ux, this.noGain = Ux ? Px : null, this.climbing = this.step > 0;
-        const zx = gx + 1;
-        this.downUntilMs = new Array(zx).fill(0), this.downBackoffMs = new Array(zx).fill(0), this.noGainFps = new Array(zx).fill(0), this.noGainFps[0] = null === this.noGain ? 0 : this.noGain.fps, this.keptFps = new Array(zx).fill(0), this.lenientUpFps = new Array(zx).fill(0), this.lenientUpAtMs = new Array(zx).fill(0), this.upFailures = new Array(zx).fill(0), this.upUntilMs = new Array(zx).fill(0), this.probeFailures = new Array(zx).fill(0), this.probeUntilMs = new Array(zx).fill(0), null !== bx && bx.step >= 0 && bx.step < zx && (this.upUntilMs[bx.step] = bx.untilMs)
-      }
-      currentStep() {
-        return this.step
-      }
-      frame(xx, px, gx) {
-        let Zx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (this.refresh.frame(xx, gx && !Zx), !gx) return void this.leave(xx);
-        const Px = xx - this.lastFrameMs,
-          Ux = this.resizeStall(xx);
-        if (Px > 2e3 && !Ux && this.leave(this.lastFrameMs), !this.wasMeasuring) return this.wasMeasuring = !0, this.lastFrameMs = xx, this.quietUntilMs = Math.max(this.quietUntilMs, xx + Hx), this.graceUntilMs = xx + Hx, this.windowStartMs = -1, void(this.slowStartMs = -1);
-        Px > 500 && (this.hitch(xx), Ux && (this.slowStartMs = -1)), this.lastFrameMs = xx, xx >= this.quietUntilMs && this.countWindow(xx, px, Zx) || px && xx >= this.graceUntilMs && this.countSlow(xx, Zx)
-      }
-      countWindow(xx, px, gx) {
-        if (this.windowStartMs < 0) return !!px && (this.windowStartMs = xx, this.lastDrawnMs = xx, this.windowIntervals = 0, this.windowHeld = 0, this.windowMaxIntervalMs = 0, this.windowMasked = gx, !1);
-        if (this.windowMasked ||= gx, !px) return this.windowHeld++, !1;
-        this.windowIntervals++, this.windowMaxIntervalMs = Math.max(this.windowMaxIntervalMs, xx - this.lastDrawnMs), this.lastDrawnMs = xx;
-        const Zx = xx - this.windowStartMs;
-        if (Zx < Tx) return !1;
-        const Px = this.windowIntervals,
-          Ux = 1e3 * Px / Zx,
-          bx = this.windowHeld,
-          Fx = this.windowMaxIntervalMs,
-          fx = this.windowMasked;
-        if (this.windowStartMs = -1, Px < Bx) return !1;
-        this.slowStartMs = -1;
-        const zx = this.targetFps();
-        return this.decide(Ux, 1, {
-          fast: Ux >= zx * Nx.cleanShare,
-          dropping: Ux < zx * Nx.dropShare,
-          masked: fx,
-          longFrame: Fx > Nx.cleanMaxIntervalMs,
-          paced: bx > Nx.maxHeldFrames && Ux < .999 * zx
-        }, xx), !0
-      }
-      targetFps() {
-        return this.lastTargetFps = Math.min(this.maxFps, this.refresh.hz()), this.lastTargetFps
-      }
-      countSlow(xx, px) {
-        if (this.slowStartMs < 0) return this.slowStartMs = xx, this.slowIntervals = 0, void(this.slowMasked = px);
-        this.slowMasked ||= px, this.slowIntervals++;
-        const gx = xx - this.slowStartMs;
-        if (gx < 1e4) return;
-        const Zx = 1e3 * this.slowIntervals / gx,
-          Px = this.slowMasked;
-        this.slowStartMs = -1, this.countSlow(xx, px), Zx < ex && (this.windowStartMs = -1, this.decide(Zx, Xx, {
-          fast: !1,
-          dropping: !0,
-          masked: Px,
-          longFrame: !1,
-          paced: !1
-        }, xx))
-      }
-      resizeStall(xx) {
-        return this.lastFrameMs - this.resizedMs <= Cx && xx - this.lastFrameMs <= 15e3
-      }
-      paused(xx) {
-        this.refresh.frame(xx, !1), xx - this.lastFrameMs > 2e3 && (this.quietUntilMs = Math.max(this.quietUntilMs, xx + Hx), this.graceUntilMs = xx + Hx), this.lastFrameMs = xx, this.slowStartMs = -1, this.hitch(xx)
-      }
-      resized(xx) {
-        this.resizedMs = xx, this.hitch(xx)
-      }
-      hidden() {
-        this.leave(this.lastFrameMs)
-      }
-      leave(xx) {
-        this.wasMeasuring && (this.wasMeasuring = !1, this.left(xx))
-      }
-      hitch(xx) {
-        this.windowStartMs = -1, this.quietUntilMs = Math.max(this.quietUntilMs, xx + Cx)
-      }
-      left(xx) {
-        this.windowStartMs = -1, this.slowStartMs = -1, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun();
-        const px = this.phase;
-        "watch" !== px.kind && (this.phase = {
-          kind: "watch"
-        }, "down" === px.kind && (this.downUntilMs[px.from] = xx + yx, this.noGainFps[px.from] = 0, 0 === px.from && null !== this.noGain && (this.noGain = {
-          ...this.noGain,
-          untilMs: Math.min(this.noGain.untilMs, xx + yx)
-        })), this.setStep(px.from, 0, xx, "left"), "up" === px.kind && (this.climbed = px.fromClimbed))
-      }
-      decide(xx, px, gx, Zx) {
-        const {
-          dropping: Px,
-          masked: Ux
-        } = gx;
-        128 === this.windows.length && this.windows.shift(), this.windows.push({
-          atMs: Zx,
-          step: this.step,
-          fps: Math.round(10 * xx) / 10,
-          windows: px,
-          masked: Ux,
-          dropping: Px
-        });
-        const bx = this.phase;
-        switch (bx.kind) {
-          case "watch": {
-            Ux || 1 !== px || (this.baseFps[this.baseNext] = xx, this.baseNext = (this.baseNext + 1) % this.baseFps.length, this.baseCount = Math.min(this.baseCount + 1, this.baseFps.length));
-            const bx = !Px && this.keptAfterDip(this.step) && xx >= this.keptFps[this.step] * Ix.recoverGain;
-            return void this.watch(xx, px, Lx(gx, bx, !1), Px, Ux, Zx)
-          }
-          case "down": {
-            if (bx.judged += px, bx.fpsSum += xx * px, bx.minFps = Math.min(bx.minFps, xx), Ux || (bx.clean += px, bx.cleanFpsSum += xx * px, bx.cleanMinFps = Math.min(bx.cleanMinFps, xx)), bx.judged < lx.judgeWindows) return;
-            const gx = bx.clean > 0 ? bx.cleanFpsSum / bx.clean : bx.fpsSum / bx.judged;
-            if (gx >= bx.fromFps * lx.keepGain) {
-              const xx = bx.clean > 0 ? bx.cleanMinFps : bx.minFps;
-              this.keepDown(bx.from, bx.fromFps, gx, Math.min(xx, bx.fromFps * lx.keepGain), Zx)
-            } else this.noGainFrom(bx, gx, Zx);
-            return
-          }
-          case "up": {
-            const px = this.keptAfterDip(bx.from),
-              Fx = Lx(gx, px && !Px, !0);
-            if ("hold" === Fx && (bx.maskedHolds += Ux ? 1 : 0, ++bx.holds <= Ix.trialHoldWindows)) return;
-            if ("rise" !== Fx) return Ux || "hold" === Fx && bx.maskedHolds > 0 ? this.spoilTrial(bx, xx, Zx) : this.failTrialOf(bx, xx, Zx), void(this.climbed = bx.fromClimbed);
-            if (bx.fpsSum += xx, Ux || (bx.cleanJudged++, bx.cleanFpsSum += xx), ++bx.judged >= Ix.trialWindows) {
-              const gx = bx.cleanJudged > 0,
-                Px = gx ? bx.cleanFpsSum / bx.cleanJudged : bx.fpsSum / bx.judged;
-              if (px && !this.probeBarMet(Px, bx.baseFps)) return gx ? this.failTrialOf(bx, xx, Zx) : this.spoilTrial(bx, xx, Zx), void(this.climbed = bx.fromClimbed);
-              this.watchAt(this.step), this.climbed = {
-                from: bx.from,
-                heldWindows: 0,
-                below: bx.fromClimbed
-              }, this.lenientUpFps[this.step] = px ? bx.fpsSum / bx.judged : 0, this.lenientUpAtMs[this.step] = Zx, this.record(Zx, xx, "up_kept")
-            }
-            return
-          }
-        }
-      }
-      watch(xx, px, gx, Zx, Px, Ux) {
-        const bx = this.climbed;
-        null !== bx && !Zx && !Px && ++bx.heldWindows >= Ix.heldWindows && (this.climbed = null, this.record(Ux, xx, "vk"), this.hooks.vk(this.step)), Zx ? (this.dropRun += px, this.dropRunFpsSum += xx * px, this.dropRunMasked ||= Px, Px || (this.dropRunClean += px, this.dropRunCleanFpsSum += xx * px)) : this.resetDropRun(), "hold" !== gx && (this.cleanRun = "rise" === gx ? this.cleanRun + 1 : 0), Zx ? this.probeQuiet = 0 : Px || this.probeQuiet++;
-        const Fx = null !== this.climbed ? Ix : lx;
-        if (this.dropRun >= (this.dropRunMasked ? Fx.maskedWindows : Fx.dropWindows)) {
-          const px = this.dropRunClean > 0 ? this.dropRunCleanFpsSum / this.dropRunClean : this.dropRunFpsSum / this.dropRun,
-            gx = this.dropRunClean >= lx.dropWindows && px < this.noGainFps[this.step] * cx.heavierShare;
-          this.resetDropRun();
-          const Zx = this.climbed;
-          return void(null !== Zx ? (this.failUp(this.step, Zx.from, xx, Ux), this.climbed = Zx.below) : this.step < this.lowest && (gx || this.waitOver(Ux)) && (this.climbing = !1, this.phase = {
-            kind: "down",
-            from: this.step,
-            fromFps: px,
-            early: !this.waitOver(Ux),
-            judged: 0,
-            fpsSum: 0,
-            minFps: 1 / 0,
-            clean: 0,
-            cleanFpsSum: 0,
-            cleanMinFps: 1 / 0
-          }, this.setStep(this.step + 1, px, Ux, "down")))
-        }
-        const fx = this.step - 1;
-        fx < 0 || Ux < this.upUntilMs[fx] || (this.cleanRun >= (this.climbing ? Ix.climbWindows : Ix.cleanWindows) ? this.tryUp(xx, Ux, "up") : this.probeShare > 0 && this.keptAfterDip(this.step) && this.probeQuiet >= vx.windows && this.baseCount > 0 && Ux >= this.probeUntilMs[fx] && this.tryUp(xx, Ux, "probe"))
-      }
-      tryUp(xx, px, gx) {
-        const Zx = this.probeShare > 0 ? this.baseMedian() : 0;
-        this.phase = {
-          kind: "up",
-          from: this.step,
-          judged: 0,
-          fpsSum: 0,
-          holds: 0,
-          maskedHolds: 0,
-          fromClimbed: this.climbed,
-          baseFps: Zx,
-          probe: "probe" === gx,
-          cleanJudged: 0,
-          cleanFpsSum: 0
-        }, this.setStep(this.step - 1, xx, px, gx)
-      }
-      probeBarMet(xx, px) {
-        return 0 === this.probeShare || 0 === px || xx >= Math.min(px, this.lastTargetFps) * this.probeShare
-      }
-      baseMedian() {
-        const xx = Array.from(this.baseFps.subarray(0, this.baseCount)).sort(((xx, px) => xx - px)),
-          px = xx.length >> 1;
-        return 0 === xx.length ? 0 : xx.length % 2 === 1 ? xx[px] : (xx[px - 1] + xx[px]) / 2
-      }
-      waitOver(xx) {
-        return !(0 === this.step && null !== this.noGain && xx < this.noGain.untilMs) && xx >= this.downUntilMs[this.step]
-      }
-      keptAfterDip(xx) {
-        return this.keptFps[xx] > 0
-      }
-      keepDown(xx, px, gx, Zx, Px) {
-        this.watchAt(this.step), this.keptFps[this.step] = Zx;
-        const Ux = this.lenientUpFps[xx];
-        Ux > 0 && Px - this.lenientUpAtMs[xx] < Ix.lenientFailMs && px * Ix.recoverGain >= Ux && this.failTrial(xx, Px), this.downBackoffMs[xx] = 0, this.noGainFps[xx] = 0, this.record(Px, gx, "down_kept"), 0 === xx && null !== this.noGain && (this.noGain = null, this.hooks.noGain(null)), this.hooks.gs(this.step)
-      }
-      noGainFrom(xx, px, gx) {
-        var Zx, Px;
-        let {
-          from: Ux,
-          fromFps: bx,
-          early: Fx
-        } = xx;
-        const fx = 0 === Ux && this.storesNoGain,
-          zx = fx ? null !== (Zx = null === (Px = this.noGain) || void 0 === Px ? void 0 : Px.backoffMs) && void 0 !== Zx ? Zx : 0 : this.downBackoffMs[Ux],
-          kx = 0 === zx ? yx : Fx ? zx : Math.min(2 * zx, Dx),
-          sx = Math.max(bx, px);
-        this.downBackoffMs[Ux] = kx, this.downUntilMs[Ux] = gx + kx, this.noGainFps[Ux] = sx, fx && (this.noGain = {
-          untilMs: gx + kx,
-          backoffMs: kx,
-          fps: sx
-        }, this.hooks.noGain(this.noGain)), this.watchAt(Ux), this.setStep(Ux, px, gx, "no_gain")
-      }
-      spoilTrial(xx, px, gx) {
-        xx.probe && (this.probeUntilMs[this.step] = gx + Ix.failWaitsMs[0]), this.watchAt(xx.from), this.setStep(xx.from, px, gx, "spoiled")
-      }
-      failTrialOf(xx, px, gx) {
-        if (!xx.probe) return void this.failUp(this.step, xx.from, px, gx);
-        const Zx = Ix.failWaitsMs;
-        this.climbing = !1, this.lenientUpFps[this.step] = 0, this.probeUntilMs[this.step] = gx + Zx[Math.min(++this.probeFailures[this.step], Zx.length) - 1], this.watchAt(xx.from), this.setStep(xx.from, px, gx, "up_failed")
-      }
-      failUp(xx, px, gx, Zx) {
-        this.failTrial(xx, Zx), this.watchAt(px), this.setStep(px, gx, Zx, "up_failed")
-      }
-      failTrial(xx, px) {
-        this.climbing = !1, this.lenientUpFps[xx] = 0;
-        const gx = Ix.failWaitsMs;
-        this.upUntilMs[xx] = px + gx[Math.min(++this.upFailures[xx], gx.length) - 1], this.hooks.upFailed(xx)
-      }
-      watchAt(xx) {
-        this.phase = {
-          kind: "watch"
-        }, this.climbed = xx === this.step ? this.climbed : null, this.cleanRun = 0, this.probeQuiet = 0, this.resetDropRun()
-      }
-      resetDropRun() {
-        this.dropRun = 0, this.dropRunFpsSum = 0, this.dropRunMasked = !1, this.dropRunClean = 0, this.dropRunCleanFpsSum = 0
-      }
-      setStep(xx, px, gx, Zx) {
-        const Px = xx !== this.step;
-        Px && (this.climbed = null, this.baseCount = 0, this.baseNext = 0), this.step = xx, this.record(gx, px, Zx), Px && (this.slowStartMs = -1, this.resized(gx), this.hooks.changed(xx))
-      }
-      record(xx, px, gx) {
-        64 === this.log.length && this.log.shift(), this.log.push({
-          atMs: xx,
-          step: this.step,
-          fps: Math.round(10 * px) / 10,
-          targetFps: Math.round(10 * this.lastTargetFps) / 10,
-          why: gx
-        })
-      }
-    }
-    var Qx = gx(36848),
-      Kx = gx(4465),
-      Wx = gx(5174),
-      tx = gx(36855);
-    const Ox = "autoGraphics",
-      Vx = "autoGraphicsProbe",
-      Mx = 6048e5,
-      Gx = "startScale";
-
-    function Sx() {
-      return (0, fx.J)(Px.e.get("clientEscMenuOptions").pixelScale) * (0, fx.C)()
-    }
-
-    function ux() {
-      const xx = Sx(),
-        px = (0, fx.o)(xx);
-      return (0, sx.b)() ? function(xx, px) {
-        const gx = zp(xx, px) + 1;
-        return xx.slice(gx < xx.length ? gx : 0)
-      }(px, xx) : null === (0, sx.d)() ? px : px.slice(zp(px, xx))
-    }
-    let ix = null;
-
-    function rx() {
-      if (null === ix) {
-        const xx = new URLSearchParams(window.location.search).get("stepProbe"),
-          {
-            keepShare: px,
-            weakKeepShare: gx
-          } = zx.e.probe;
-        if (null === xx) ix = {
-          share: (0, kx.c)() ? gx : 0,
-          byUrl: !1
-        };
-        else {
-          const Zx = Number(xx),
-            Px = 1 === Zx ? (0, Kx.g)() ? gx : px : Zx > .5 && Zx < 1 ? Zx : 0;
-          0 !== Zx && 0 === Px && console.warn(`?stepProbe=${xx} is not 0, 1 or a share over 0.5 and under 1: the probe is off`), ix = {
-            share: Px,
-            byUrl: Px > 0
-          }
-        }
-      }
-      return ix
-    }
-
-    function mx() {
-      return rx().share
-    }
-
-    function Ex() {
-      return rx().byUrl ? Vx : Ox
-    }
-
-    function jx() {
-      const xx = ax.e.getItem(Ex());
-      return "object" !== typeof xx || null === xx || "string" !== typeof xx.gpu ? null : xx
-    }
-
-    function Rx(xx) {
-      return {
-        untilEpochMs: Date.now() + (xx.untilMs - performance.now()),
-        backoffMs: xx.backoffMs,
-        fps: xx.fps
-      }
-    }
-
-    function Ax(xx) {
-      return void 0 === xx || "number" !== typeof xx.fps ? null : {
-        untilMs: performance.now() + (xx.untilEpochMs - Date.now()),
-        backoffMs: xx.backoffMs,
-        fps: xx.fps
-      }
-    }
-    let xp = null;
-
-    function pp() {
-      if (null === xp) {
-        const xx = new URLSearchParams(window.location.search).get("msaa");
-        xp = Px.e.get("clientEscMenuOptions").antiAliasing && ("0" === xx || "1" !== xx && !(0, Fx.d)("antiAliasing") && (0, Kx.g)())
-      }
-      return xp
-    }
-
-    function gp(xx) {
-      const px = "number" === typeof xx ? Date.now() - xx : -1;
-      return px >= 0 && px < Mx
-    }
-    let Zp = null;
-
-    function Pp() {
-      return Zp ??= (0, Ux.getDeviceDefaultPixelScale)(), Up(Zp)
-    }
-
-    function Up(xx) {
-      const px = Px.e.get("clientEscMenuOptions");
-      return px.pixelSmoothing && !(0, Fx.d)("pixelScale") && px.pixelScale === xx
-    }
-    let bp = null,
-      Fp = 0;
-
-    function fp() {
-      if (null === bp || Fp !== Sx()) {
-        var xx;
-        Fp = Sx();
-        const px = Number(null !== (xx = new URLSearchParams(window.location.search).get(Gx)) && void 0 !== xx ? xx : ""),
-          gx = ux();
-        if (px > 0 && px <= 1) bp = (0, fx.x)(gx, gx[0] / px);
-        else {
-          const xx = jx(),
-            px = zp(gx, Sx()),
-            Zx = !(0, Kx.p)() && gp(null === xx || void 0 === xx ? void 0 : xx.heldAt) && (null === xx || void 0 === xx ? void 0 : xx.heldTarget) === Sx() ? null === xx || void 0 === xx ? void 0 : xx.heldN : void 0;
-          bp = "number" === typeof Zx ? Math.min(px, (0, fx.x)(gx, Zx)) : px
-        }
-      }
-      return bp
-    }
-
-    function zp(xx, px) {
-      return (0, fx.x)(xx, (0, fx.A)(px))
-    }
-
-    function kp(xx, px, gx) {
-      const Zx = xx.length - 1;
-      return !(0, Ux.isMobile)() || mx() > 0 && ((0, Kx.g)() || (0, kx.c)()) ? Zx : Math.min(Zx, Math.max(gx, zp(xx, px) + zx.e.pixels.mobileRungsBelowStart))
-    }
-
-    function sp(xx, px) {
-      var gx;
-      const Zx = px.indexOf(null !== (gx = xx.failedUpN) && void 0 !== gx ? gx : -1);
-      return Zx >= 0 && gp(xx.failedUpAt) ? {
-        step: Zx,
-        untilMs: performance.now() + zx.e.stepUp.failWaitsMs[0]
-      } : null
-    }
-    let ap = null,
-      wp = !1,
-      Np = "";
-    const lp = new Set;
-
-    function Ip() {
-      for (const xx of lp) xx()
-    }
-
-    function cp() {
-      return wp ? null : (Bp(), null === ap ? (null !== Zp || null !== (0, Ux.peekGpuVendor)() ? Pp() : Up(1)) ? fp() : null : Pp() ? ap.currentStep() : null)
-    }
-
-    function vp() {
-      const xx = cp();
-      if (null === xx) return null;
-      const px = ux(),
-        gx = px[Math.min(xx, px.length - 1)];
-      return gx === dp() ? null : gx
-    }
-
-    function dp() {
-      return (0, fx.t)(Px.e.get("clientEscMenuOptions").pixelScale, (0, fx.C)())
-    }
-
-    function Yp() {
-      if (!(0, sx.b)()) return dp();
-      const xx = ux();
-      return xx[zp(xx, Sx())]
-    }
-
-    function qp() {
-      const xx = null === ap ? null : vp();
-      return null !== xx && xx !== Yp()
-    }
-
-    function hp() {
-      const xx = null === ap ? null : vp();
-      return null !== xx && xx > Yp()
-    }
-
-    function np() {
-      Ip()
-    }
-
-    function op(xx) {
-      return lp.add(xx), () => {
-        lp.delete(xx)
-      }
-    }
-
-    function Lp(xx, px, gx) {
-      var Px;
-      if (null !== ap || wp || (0, Kx.p)()) return;
-      const Ux = (0, Qx.c)(xx, px, gx);
-      null !== Ux && ((0, Kx.s)(Ux.vendor), "" !== Ux.renderer && (0, Zx.C)(Ux.vendor, Ux.renderer)), Np = `${xx}:${(null===Ux||void 0===Ux?void 0:Ux.renderer)||(null===Ux||void 0===Ux?void 0:Ux.vendor)||""}`, (null === (Px = jx()) || void 0 === Px ? void 0 : Px.gpu) !== Np && (ax.e.setItem(Ex(), {
-        gpu: Np
-      }), bp = null), Hp(), document.addEventListener("visibilitychange", (() => {
-        if (document.hidden) try {
-          var xx;
-          null === (xx = ap) || void 0 === xx || xx.hidden()
-        } catch (px) {
-          Wp(), console.error("The quality steps stopped", px)
-        }
-      }))
-    }
-    let Tp = 0,
-      Cp = !0;
-
-    function Hp() {
-      var xx;
-      const px = null !== (xx = jx()) && void 0 !== xx ? xx : {
-          gpu: Np
-        },
-        gx = ux();
-      Tp = Sx();
-      const Zx = fp();
-      Cp = gx[0] === (0, fx.o)(Tp)[0] && null === (0, sx.d)(), ap = new Jx({
-          changed: Ip,
-          gs: () => {
-            ep({
-              heldN: void 0
-            })
+        t: lP
+      } = (0, fP.A)(), [wP, IP] = (0, sP.k)(), gP = void 0 !== RP && (0, sP.d)();
+      return (0, GP.jsxs)("div", {
+        className: "CopyTextRow",
+        children: [(0, GP.jsx)("div", {
+          className: "CopyTextRowText",
+          children: JP
+        }), (0, GP.jsx)(SP.c, {
+          className: "CopyTextRowButton",
+          onClick: () => {
+            gP ? (0, sP.g)(JP, {
+              useShareSheet: !0,
+              onOutcome: PP => {
+                "copied" === PP && IP()
+              }
+            }) : ((0, AP.b)(JP).catch((PP => {
+              console.error("Failed to copy text:", PP)
+            })), IP())
           },
-          vk: xx => {
-            var px;
-            const gx = ux()[xx],
-              Zx = {
-                heldN: gx,
-                heldAt: Date.now(),
-                heldTarget: Sx()
-              };
-            (null === (px = jx()) || void 0 === px ? void 0 : px.failedUpN) === gx && (Zx.failedUpN = void 0), ep(Zx)
-          },
-          upFailed: xx => {
-            ep({
-              failedUpN: ux()[xx],
-              failedUpAt: Date.now()
-            })
-          },
-          noGain: xx => {
-            ep({
-              noGain: null === xx ? void 0 : Rx(xx)
-            })
-          }
-        }, {
-          lowest: kp(gx, Tp, Zx),
-          startStep: Zx,
-          noGain: Cp ? Ax(px.noGain) : null,
-          storesNoGain: Cp,
-          upWait: sp(px, gx),
-          probeShare: mx(),
-          fpsCap: (0, sx.d)()
-        }),
-        function(xx) {
-          const px = {
-            get step() {
-              return xx.currentStep()
-            },
-            get n() {
-              var xx;
-              return null !== (xx = vp()) && void 0 !== xx ? xx : dp()
-            },
-            get scale() {
-              var xx;
-              return (0, fx.o)(Sx())[0] / (null !== (xx = vp()) && void 0 !== xx ? xx : dp())
-            },
-            get msaaOff() {
-              return pp()
-            },
-            get probeShare() {
-              return mx()
-            },
-            log: xx.log,
-            windows: xx.windows
-          };
-          Object.defineProperty(window, "__qualitySteps", {
-            value: px,
-            configurable: !0
-          })
-        }(ap), Ip()
-    }
-
-    function Bp() {
-      null !== ap && Sx() !== Tp && (bp = null, Hp())
-    }
-
-    function ep(xx) {
-      ax.e.setItem(Ex(), {
-        ...jx(),
-        ...xx,
-        gpu: Np
+          disabled: wP,
+          children: wP ? lP("general:copied") : gP ? RP : lP("general:copy")
+        })]
       })
     }
-    let Xp = 0,
-      yp = 0,
-      Dp = 0,
-      Jp = !1;
-
-    function Qp() {
-      Xp++
-    }
-
-    function Kp(xx, px, gx) {
-      let Zx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      Bp(), null !== ap && (xx - Dp >= 1e3 && (Jp = Xp - yp > zx.e.sceneChange.meshesPerSecond, yp = Xp, Dp = xx), tx.d.isHeld() || Wx.d.isHeld() ? ap.paused(xx) : ap.frame(xx, px, gx && !document.hidden && Pp(), Jp || Zx > 0 || (0, bx.r)()))
-    }
-
-    function Wp() {
-      if (!wp) {
-        wp = !0, null !== ap && (ap = null, Cp && ep({
-          noGain: void 0
-        }));
-        try {
-          Ip()
-        } catch (xx) {
-          console.error("The quality steps' resize to the player's n failed", xx)
+  },
+  37313: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      DevPhoneTestOverlay: () => tP
+    });
+    var AP = RP(71),
+      fP = (PP => (PP[PP.Border = -1] = "Border", PP[PP.Data = 0] = "Data", PP[PP.Function = 1] = "Function", PP[PP.Position = 2] = "Position", PP[PP.Timing = 3] = "Timing", PP[PP.Alignment = 4] = "Alignment", PP))(fP || {});
+    const sP = [1, 0],
+      SP = [2, 3],
+      GP = [3, 2],
+      lP = {
+        L: [0, 1],
+        M: sP,
+        Q: SP,
+        H: GP
+      },
+      wP = /^\d*$/,
+      IP = /^[A-Z0-9 $%*+./:-]*$/,
+      gP = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      jP = 1,
+      vP = 40,
+      yP = [
+        [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
+        [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
+        [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
+        [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
+      ],
+      zP = [
+        [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
+        [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
+        [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
+        [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
+      ];
+    class pP {
+      constructor(PP, JP, RP, AP) {
+        if (this.version = PP, this.ecc = JP, PP < jP || PP > vP) throw new RangeError("Version value out of range");
+        if (AP < -1 || AP > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * PP + 17;
+        const fP = Array.from({
+          length: this.size
+        }).fill(!1);
+        for (let SP = 0; SP < this.size; SP++) this.modules.push(fP.slice()), this.types.push(fP.map((() => 0)));
+        this.drawFunctionPatterns();
+        const sP = this.addEccAndInterleave(RP);
+        if (this.drawCodewords(sP), -1 === AP) {
+          let PP = 1e9;
+          for (let JP = 0; JP < 8; JP++) {
+            this.applyMask(JP), this.drawFormatBits(JP);
+            const RP = this.getPenaltyScore();
+            RP < PP && (AP = JP, PP = RP), this.applyMask(JP)
+          }
         }
+        this.mask = AP, this.applyMask(AP), this.drawFormatBits(AP)
+      }
+      size;
+      mask;
+      modules = [];
+      types = [];
+      getModule(PP, JP) {
+        return PP >= 0 && PP < this.size && JP >= 0 && JP < this.size && this.modules[JP][PP]
+      }
+      drawFunctionPatterns() {
+        for (let RP = 0; RP < this.size; RP++) this.setFunctionModule(6, RP, RP % 2 === 0, fP.Timing), this.setFunctionModule(RP, 6, RP % 2 === 0, fP.Timing);
+        this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
+        const PP = this.getAlignmentPatternPositions(),
+          JP = PP.length;
+        for (let RP = 0; RP < JP; RP++)
+          for (let AP = 0; AP < JP; AP++) 0 === RP && 0 === AP || 0 === RP && AP === JP - 1 || RP === JP - 1 && 0 === AP || this.drawAlignmentPattern(PP[RP], PP[AP]);
+        this.drawFormatBits(0), this.drawVersion()
+      }
+      drawFormatBits(PP) {
+        const JP = this.ecc[1] << 3 | PP;
+        let RP = JP;
+        for (let fP = 0; fP < 10; fP++) RP = RP << 1 ^ 1335 * (RP >>> 9);
+        const AP = 21522 ^ (JP << 10 | RP);
+        for (let fP = 0; fP <= 5; fP++) this.setFunctionModule(8, fP, LP(AP, fP));
+        this.setFunctionModule(8, 7, LP(AP, 6)), this.setFunctionModule(8, 8, LP(AP, 7)), this.setFunctionModule(7, 8, LP(AP, 8));
+        for (let fP = 9; fP < 15; fP++) this.setFunctionModule(14 - fP, 8, LP(AP, fP));
+        for (let fP = 0; fP < 8; fP++) this.setFunctionModule(this.size - 1 - fP, 8, LP(AP, fP));
+        for (let fP = 8; fP < 15; fP++) this.setFunctionModule(8, this.size - 15 + fP, LP(AP, fP));
+        this.setFunctionModule(8, this.size - 8, !0)
+      }
+      drawVersion() {
+        if (this.version < 7) return;
+        let PP = this.version;
+        for (let RP = 0; RP < 12; RP++) PP = PP << 1 ^ 7973 * (PP >>> 11);
+        const JP = this.version << 12 | PP;
+        for (let RP = 0; RP < 18; RP++) {
+          const PP = LP(JP, RP),
+            AP = this.size - 11 + RP % 3,
+            fP = Math.floor(RP / 3);
+          this.setFunctionModule(AP, fP, PP), this.setFunctionModule(fP, AP, PP)
+        }
+      }
+      drawFinderPattern(PP, JP) {
+        for (let RP = -4; RP <= 4; RP++)
+          for (let AP = -4; AP <= 4; AP++) {
+            const sP = Math.max(Math.abs(AP), Math.abs(RP)),
+              SP = PP + AP,
+              GP = JP + RP;
+            SP >= 0 && SP < this.size && GP >= 0 && GP < this.size && this.setFunctionModule(SP, GP, 2 !== sP && 4 !== sP, fP.Position)
+          }
+      }
+      drawAlignmentPattern(PP, JP) {
+        for (let RP = -2; RP <= 2; RP++)
+          for (let AP = -2; AP <= 2; AP++) this.setFunctionModule(PP + AP, JP + RP, 1 !== Math.max(Math.abs(AP), Math.abs(RP)), fP.Alignment)
+      }
+      setFunctionModule(PP, JP, RP) {
+        let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : fP.Function;
+        this.modules[JP][PP] = RP, this.types[JP][PP] = AP
+      }
+      addEccAndInterleave(PP) {
+        const JP = this.version,
+          RP = this.ecc;
+        if (PP.length !== XP(JP, RP)) throw new RangeError("Invalid argument");
+        const AP = zP[RP[0]][JP],
+          fP = yP[RP[0]][JP],
+          sP = Math.floor(rP(JP) / 8),
+          SP = AP - sP % AP,
+          GP = Math.floor(sP / AP),
+          lP = [],
+          wP = function(PP) {
+            if (PP < 1 || PP > 255) throw new RangeError("Degree out of range");
+            const JP = [];
+            for (let AP = 0; AP < PP - 1; AP++) JP.push(0);
+            JP.push(1);
+            let RP = 1;
+            for (let AP = 0; AP < PP; AP++) {
+              for (let PP = 0; PP < JP.length; PP++) JP[PP] = NP(JP[PP], RP), PP + 1 < JP.length && (JP[PP] ^= JP[PP + 1]);
+              RP = NP(RP, 2)
+            }
+            return JP
+          }(fP);
+        for (let gP = 0, jP = 0; gP < AP; gP++) {
+          const JP = PP.slice(jP, jP + GP - fP + (gP < SP ? 0 : 1));
+          jP += JP.length;
+          const RP = oP(JP, wP);
+          gP < SP && JP.push(0), lP.push(JP.concat(RP))
+        }
+        const IP = [];
+        for (let gP = 0; gP < lP[0].length; gP++) lP.forEach(((PP, JP) => {
+          (gP !== GP - fP || JP >= SP) && IP.push(PP[gP])
+        }));
+        return IP
+      }
+      drawCodewords(PP) {
+        if (PP.length !== Math.floor(rP(this.version) / 8)) throw new RangeError("Invalid argument");
+        let JP = 0;
+        for (let RP = this.size - 1; RP >= 1; RP -= 2) {
+          6 === RP && (RP = 5);
+          for (let AP = 0; AP < this.size; AP++)
+            for (let fP = 0; fP < 2; fP++) {
+              const sP = RP - fP,
+                SP = 0 === (RP + 1 & 2) ? this.size - 1 - AP : AP;
+              !this.types[SP][sP] && JP < 8 * PP.length && (this.modules[SP][sP] = LP(PP[JP >>> 3], 7 - (7 & JP)), JP++)
+            }
+        }
+      }
+      applyMask(PP) {
+        if (PP < 0 || PP > 7) throw new RangeError("Mask value out of range");
+        for (let JP = 0; JP < this.size; JP++)
+          for (let RP = 0; RP < this.size; RP++) {
+            let AP;
+            switch (PP) {
+              case 0:
+                AP = (RP + JP) % 2 === 0;
+                break;
+              case 1:
+                AP = JP % 2 === 0;
+                break;
+              case 2:
+                AP = RP % 3 === 0;
+                break;
+              case 3:
+                AP = (RP + JP) % 3 === 0;
+                break;
+              case 4:
+                AP = (Math.floor(RP / 3) + Math.floor(JP / 2)) % 2 === 0;
+                break;
+              case 5:
+                AP = RP * JP % 2 + RP * JP % 3 === 0;
+                break;
+              case 6:
+                AP = (RP * JP % 2 + RP * JP % 3) % 2 === 0;
+                break;
+              case 7:
+                AP = ((RP + JP) % 2 + RP * JP % 3) % 2 === 0;
+                break;
+              default:
+                throw new Error("Unreachable")
+            }!this.types[JP][RP] && AP && (this.modules[JP][RP] = !this.modules[JP][RP])
+          }
+      }
+      getPenaltyScore() {
+        let PP = 0;
+        for (let AP = 0; AP < this.size; AP++) {
+          let JP = !1,
+            RP = 0;
+          const fP = [0, 0, 0, 0, 0, 0, 0];
+          for (let sP = 0; sP < this.size; sP++) this.modules[AP][sP] === JP ? (RP++, 5 === RP ? PP += 3 : RP > 5 && PP++) : (this.finderPenaltyAddHistory(RP, fP), JP || (PP += 40 * this.finderPenaltyCountPatterns(fP)), JP = this.modules[AP][sP], RP = 1);
+          PP += 40 * this.finderPenaltyTerminateAndCount(JP, RP, fP)
+        }
+        for (let AP = 0; AP < this.size; AP++) {
+          let JP = !1,
+            RP = 0;
+          const fP = [0, 0, 0, 0, 0, 0, 0];
+          for (let sP = 0; sP < this.size; sP++) this.modules[sP][AP] === JP ? (RP++, 5 === RP ? PP += 3 : RP > 5 && PP++) : (this.finderPenaltyAddHistory(RP, fP), JP || (PP += 40 * this.finderPenaltyCountPatterns(fP)), JP = this.modules[sP][AP], RP = 1);
+          PP += 40 * this.finderPenaltyTerminateAndCount(JP, RP, fP)
+        }
+        for (let AP = 0; AP < this.size - 1; AP++)
+          for (let JP = 0; JP < this.size - 1; JP++) {
+            const RP = this.modules[AP][JP];
+            RP === this.modules[AP][JP + 1] && RP === this.modules[AP + 1][JP] && RP === this.modules[AP + 1][JP + 1] && (PP += 3)
+          }
+        let JP = 0;
+        for (const AP of this.modules) JP = AP.reduce(((PP, JP) => PP + (JP ? 1 : 0)), JP);
+        const RP = this.size * this.size;
+        return PP += 10 * (Math.ceil(Math.abs(20 * JP - 10 * RP) / RP) - 1), PP
+      }
+      getAlignmentPatternPositions() {
+        if (1 === this.version) return [];
+        {
+          const PP = Math.floor(this.version / 7) + 2,
+            JP = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * PP - 2)),
+            RP = [6];
+          for (let AP = this.size - 7; RP.length < PP; AP -= JP) RP.splice(1, 0, AP);
+          return RP
+        }
+      }
+      finderPenaltyCountPatterns(PP) {
+        const JP = PP[1],
+          RP = JP > 0 && PP[2] === JP && PP[3] === 3 * JP && PP[4] === JP && PP[5] === JP;
+        return (RP && PP[0] >= 4 * JP && PP[6] >= JP ? 1 : 0) + (RP && PP[6] >= 4 * JP && PP[0] >= JP ? 1 : 0)
+      }
+      finderPenaltyTerminateAndCount(PP, JP, RP) {
+        return PP && (this.finderPenaltyAddHistory(JP, RP), JP = 0), JP += this.size, this.finderPenaltyAddHistory(JP, RP), this.finderPenaltyCountPatterns(RP)
+      }
+      finderPenaltyAddHistory(PP, JP) {
+        0 === JP[0] && (PP += this.size), JP.pop(), JP.unshift(PP)
       }
     }
 
-    function tp() {
-      var xx;
-      null === (xx = ap) || void 0 === xx || xx.resized(performance.now())
+    function xP(PP, JP, RP) {
+      if (JP < 0 || JP > 31 || PP >>> JP !== 0) throw new RangeError("Value out of range");
+      for (let AP = JP - 1; AP >= 0; AP--) RP.push(PP >>> AP & 1)
     }
-  },
-  36848: (xx, px, gx) => {
-    gx.d(px, {
-      c: () => Ux
-    });
-    var Zx = gx(110),
-      Px = gx(819);
 
-    function Ux(xx, px, gx) {
-      if ("webgpu" === xx) return gx ? ((0, Zx.seedGpuVendor)(gx), {
-        vendor: gx,
-        renderer: ""
-      }) : null;
-      try {
-        const gx = function(xx, px) {
-          if ("transferControlToOffscreen" in px) return "webgl" === xx ? px.getContext("webgl2") : px.getContext("webgl");
-          return px.getContext("webgl2")
-        }(xx, px);
-        "webgl" === xx && gx && (0, Px.J)(gx);
-        const Ux = null === gx || void 0 === gx ? void 0 : gx.getExtension("WEBGL_debug_renderer_info");
-        if (gx && Ux) {
-          const xx = String(gx.getParameter(Ux.UNMASKED_VENDOR_WEBGL)),
-            px = String(gx.getParameter(Ux.UNMASKED_RENDERER_WEBGL));
-          return (0, Zx.seedGpuVendor)(xx), (0, Px.O)(xx, px), {
-            vendor: xx,
-            renderer: px
+    function LP(PP, JP) {
+      return 0 !== (PP >>> JP & 1)
+    }
+    class HP {
+      constructor(PP, JP, RP) {
+        if (this.mode = PP, this.numChars = JP, this.bitData = RP, JP < 0) throw new RangeError("Invalid argument");
+        this.bitData = RP.slice()
+      }
+      getData() {
+        return this.bitData.slice()
+      }
+    }
+    const ZP = [1, 10, 12, 14],
+      nP = [2, 9, 11, 13],
+      DP = [4, 8, 16, 16];
+
+    function TP(PP, JP) {
+      return PP[Math.floor((JP + 7) / 17) + 1]
+    }
+
+    function hP(PP) {
+      const JP = [];
+      for (const RP of PP) xP(RP, 8, JP);
+      return new HP(DP, PP.length, JP)
+    }
+
+    function aP(PP) {
+      if (!iP(PP)) throw new RangeError("String contains non-numeric characters");
+      const JP = [];
+      for (let RP = 0; RP < PP.length;) {
+        const AP = Math.min(PP.length - RP, 3);
+        xP(Number.parseInt(PP.substring(RP, RP + AP), 10), 3 * AP + 1, JP), RP += AP
+      }
+      return new HP(ZP, PP.length, JP)
+    }
+
+    function YP(PP) {
+      if (!WP(PP)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const JP = [];
+      let RP;
+      for (RP = 0; RP + 2 <= PP.length; RP += 2) {
+        let AP = 45 * gP.indexOf(PP.charAt(RP));
+        AP += gP.indexOf(PP.charAt(RP + 1)), xP(AP, 11, JP)
+      }
+      return RP < PP.length && xP(gP.indexOf(PP.charAt(RP)), 6, JP), new HP(nP, PP.length, JP)
+    }
+
+    function iP(PP) {
+      return wP.test(PP)
+    }
+
+    function WP(PP) {
+      return IP.test(PP)
+    }
+
+    function mP(PP, JP) {
+      let RP = 0;
+      for (const AP of PP) {
+        const PP = TP(AP.mode, JP);
+        if (AP.numChars >= 1 << PP) return Number.POSITIVE_INFINITY;
+        RP += 4 + PP + AP.bitData.length
+      }
+      return RP
+    }
+
+    function OP(PP) {
+      PP = encodeURI(PP);
+      const JP = [];
+      for (let RP = 0; RP < PP.length; RP++) "%" !== PP.charAt(RP) ? JP.push(PP.charCodeAt(RP)) : (JP.push(Number.parseInt(PP.substring(RP + 1, RP + 3), 16)), RP += 2);
+      return JP
+    }
+
+    function rP(PP) {
+      if (PP < jP || PP > vP) throw new RangeError("Version number out of range");
+      let JP = (16 * PP + 128) * PP + 64;
+      if (PP >= 2) {
+        const RP = Math.floor(PP / 7) + 2;
+        JP -= (25 * RP - 10) * RP - 55, PP >= 7 && (JP -= 36)
+      }
+      return JP
+    }
+
+    function XP(PP, JP) {
+      return Math.floor(rP(PP) / 8) - yP[JP[0]][PP] * zP[JP[0]][PP]
+    }
+
+    function oP(PP, JP) {
+      const RP = JP.map((PP => 0));
+      for (const AP of PP) {
+        const PP = AP ^ RP.shift();
+        RP.push(0), JP.forEach(((JP, AP) => RP[AP] ^= NP(JP, PP)))
+      }
+      return RP
+    }
+
+    function NP(PP, JP) {
+      if (PP >>> 8 !== 0 || JP >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let RP = 0;
+      for (let AP = 7; AP >= 0; AP--) RP = RP << 1 ^ 285 * (RP >>> 7), RP ^= (JP >>> AP & 1) * PP;
+      return RP
+    }
+
+    function cP(PP, JP) {
+      const {
+        ecc: RP = "L",
+        boostEcc: AP = !1,
+        minVersion: wP = 1,
+        maxVersion: IP = 40,
+        maskPattern: gP = -1,
+        border: yP = 1
+      } = JP || {}, zP = "string" === typeof PP ? "" === (LP = PP) ? [] : iP(LP) ? [aP(LP)] : WP(LP) ? [YP(LP)] : [hP(OP(LP))] : Array.isArray(PP) ? [hP(PP)] : void 0;
+      var LP;
+      if (!zP) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof PP);
+      const HP = function(PP, JP) {
+          let RP, AP, fP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            lP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            wP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            IP = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(jP <= fP && fP <= lP && lP <= vP) || wP < -1 || wP > 7) throw new RangeError("Invalid value");
+          for (RP = fP;; RP++) {
+            const fP = 8 * XP(RP, JP),
+              sP = mP(PP, RP);
+            if (sP <= fP) {
+              AP = sP;
+              break
+            }
+            if (RP >= lP) throw new RangeError("Data too long")
           }
+          for (const jP of [sP, SP, GP]) IP && AP <= 8 * XP(RP, jP) && (JP = jP);
+          const gP = [];
+          for (const sP of PP) {
+            xP(sP.mode[0], 4, gP), xP(sP.numChars, TP(sP.mode, RP), gP);
+            for (const PP of sP.getData()) gP.push(PP)
+          }
+          const yP = 8 * XP(RP, JP);
+          xP(0, Math.min(4, yP - gP.length), gP), xP(0, (8 - gP.length % 8) % 8, gP);
+          for (let sP = 236; gP.length < yP; sP ^= 253) xP(sP, 8, gP);
+          const zP = Array.from({
+            length: Math.ceil(gP.length / 8)
+          }, (() => 0));
+          return gP.forEach(((PP, JP) => zP[JP >>> 3] |= PP << 7 - (7 & JP))), new pP(RP, JP, zP, wP)
+        }(zP, lP[RP], wP, IP, gP, AP),
+        ZP = function(PP) {
+          let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!JP) return PP;
+          const {
+            size: RP
+          } = PP, AP = RP + 2 * JP;
+          PP.size = AP, PP.data.forEach((PP => {
+            for (let RP = 0; RP < JP; RP++) PP.unshift(!1), PP.push(!1)
+          }));
+          for (let fP = 0; fP < JP; fP++) PP.data.unshift(Array.from({
+            length: AP
+          }, (PP => !1))), PP.data.push(Array.from({
+            length: AP
+          }, (PP => !1)));
+          const sP = fP.Border;
+          PP.types.forEach((PP => {
+            for (let RP = 0; RP < JP; RP++) PP.unshift(sP), PP.push(sP)
+          }));
+          for (let fP = 0; fP < JP; fP++) PP.types.unshift(Array.from({
+            length: AP
+          }, (PP => sP))), PP.types.push(Array.from({
+            length: AP
+          }, (PP => sP)));
+          return PP
+        }({
+          version: HP.version,
+          maskPattern: HP.mask,
+          size: HP.size,
+          data: HP.modules,
+          types: HP.types
+        }, yP);
+      return JP?.invert && (ZP.data = ZP.data.map((PP => PP.map((PP => !PP))))), JP?.onEncoded?.(ZP), ZP
+    }
+    var FP = RP(864),
+      kP = RP(411),
+      qP = RP(36971),
+      eP = RP(5290),
+      dP = RP(1548),
+      KP = RP(5305),
+      BP = RP(5313),
+      QP = RP(1536);
+    const CP = "DevPhoneTest";
+
+    function MP() {
+      const [PP, JP] = (0, AP.useState)((() => (0, BP.j)(window.location.hostname, (0, KP.n)()) ? window.location.href : void 0));
+      return (0, AP.useEffect)((() => {
+        if (void 0 !== PP) return;
+        let RP = !0;
+        return async function() {
+          if ((0, FP.g)(kP.b.localDomain)) return kP.b.localDomain;
+          try {
+            const PP = await fetch(FP.b, {
+                cache: "no-store"
+              }),
+              {
+                addresses: JP
+              } = await PP.json();
+            return Array.isArray(JP) && "string" === typeof JP[0] ? JP[0] : null
+          } catch (PP) {
+            return console.warn("The dev server gave no LAN address for the phone link", PP), null
+          }
+        }().then((PP => {
+          RP && JP((0, BP.n)(window.location.href, PP, (0, KP.n)()))
+        })), () => {
+          RP = !1
         }
-        gx && (0, Px.O)(String(gx.getParameter(gx.VENDOR)), String(gx.getParameter(gx.RENDERER)))
-      } catch {}
-      return null
+      }), [PP]), PP
+    }
+
+    function UP(PP) {
+      let {
+        text: JP
+      } = PP;
+      const {
+        data: RP,
+        size: fP
+      } = (0, AP.useMemo)((() => cP(JP, {
+        ecc: "M",
+        border: 4
+      })), [JP]), sP = RP.flatMap(((PP, JP) => PP.map(((PP, RP) => PP ? `M${RP} ${JP}h1v1h-1z` : "")))).join("");
+      return (0, QP.jsxs)("svg", {
+        className: "DevPhoneTestQr",
+        viewBox: `0 0 ${fP} ${fP}`,
+        shapeRendering: "crispEdges",
+        role: "img",
+        "aria-label": JP,
+        children: [(0, QP.jsx)("rect", {
+          width: fP,
+          height: fP,
+          fill: "white"
+        }), (0, QP.jsx)("path", {
+          d: sP,
+          fill: "black"
+        })]
+      })
+    }
+
+    function tP(PP) {
+      let {
+        onDismiss: JP
+      } = PP;
+      const RP = MP(),
+        fP = (0, AP.useRef)({
+          run: 0,
+          at: -1 / 0
+        });
+      (0, eP.f)("skipped"), (0, AP.useEffect)((() => ((0, dP.q)(CP, {
+        overridesPause: !0
+      }), () => {
+        (0, dP.p)(CP)
+      })), []);
+      return (0, QP.jsxs)("div", {
+        className: "DevPhoneTestOverlay",
+        children: [(0, QP.jsxs)("h1", {
+          className: "DevPhoneTestTitle",
+          children: ["Test on your ", (0, QP.jsx)("span", {
+            onClick: () => {
+              const PP = performance.now();
+              fP.current = {
+                run: (0, BP.f)(fP.current.run, fP.current.at, PP),
+                at: PP
+              }, fP.current.run >= BP.b && ((0, KP.e)(), JP())
+            },
+            children: "p"
+          }), "hone"]
+        }), null === RP && (0, QP.jsx)("p", {
+          className: "DevPhoneTestBody",
+          children: "Set localDomain in packages/shared/src/localConfigValues.ts to this computer's network address (e.g. 192.168.1.100)."
+        }), null !== RP && void 0 !== RP && (0, QP.jsxs)(QP.Fragment, {
+          children: [(0, QP.jsx)("p", {
+            className: "DevPhoneTestBody",
+            children: "Scan to open this page."
+          }), (0, QP.jsx)(UP, {
+            text: RP
+          }), (0, QP.jsx)(qP.b, {
+            text: RP,
+            shareLabel: "Send to phone"
+          })]
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

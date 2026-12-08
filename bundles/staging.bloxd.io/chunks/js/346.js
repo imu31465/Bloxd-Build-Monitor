@@ -1,156 +1,794 @@
 export const id = 346;
 export const ids = [346];
 export const modules = {
-  45117: (xx, px, gx) => {
-    gx.r(px), gx.d(px, {
-      BloxdInformation: () => wx
+  45440: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => sP,
+      c: () => SP,
+      g: () => fP
     });
-    var Zx = gx(1429),
-      Px = gx(74),
-      Ux = gx(110),
-      bx = gx(1770),
-      Fx = gx(825),
-      fx = gx(1693),
-      zx = gx(1526);
-    const kx = (0, Px.lazy)((() => Promise.all([gx.e(150), gx.e(754)]).then((() => gx(8610))))),
-      sx = (0, Px.lazy)((() => gx.e(153).then((() => gx(8630)))));
+    var AP = RP(39953);
 
-    function ax() {
-      return (0, zx.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, zx.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: "Security Exploit Bounty Program"
-        }), (0, zx.jsx)("p", {
-          children: "We have a program for reporting security exploits. Find an important security flaw in Bloxd? Report it through the process below. Please include steps to reproduce the exploit, including any relevant code if the exploit requires it. You will receive the reward if we verify and fix the exploit."
-        }), (0, zx.jsx)("h3", {
-          children: "1. How to Report"
-        }), (0, zx.jsxs)("p", {
-          children: ["Please follow the instructions on", " ", (0, zx.jsx)("a", {
-            href: "https://forms.gle/wUL8WiH3LbGiJBzF7",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "this form"
-          }), " ", "to report the exploit."]
-        }), (0, zx.jsx)("h3", {
-          children: "2. Frequently Asked Questions"
-        }), (0, zx.jsx)("p", {
-          children: (0, zx.jsx)("b", {
-            children: "Q: When can I expect a response?"
-          })
-        }), (0, zx.jsx)("p", {
-          children: "A: If you've left any contact details, you will typically receive a response within two to four weeks, but we will try to respond as soon as possible."
-        }), (0, zx.jsx)("p", {
-          children: (0, zx.jsx)("b", {
-            children: "Q: Can I remain anonymous?"
-          })
-        }), (0, zx.jsx)("p", {
-          children: "A: Yes, but we will be unable to contact you for rewards if you do not leave any contact details."
-        }), (0, zx.jsx)("p", {
-          children: (0, zx.jsx)("b", {
-            children: "Q: What if multiple people report the same exploit, complete with repro steps?"
-          })
-        }), (0, zx.jsx)("p", {
-          children: "A: Typically, only the first reporter will receive the reward."
-        }), (0, zx.jsx)("p", {
-          children: (0, zx.jsx)("b", {
-            children: "Q: What is out of scope?"
-          })
-        }), (0, zx.jsxs)("p", {
-          children: ["A:", (0, zx.jsxs)("ul", {
-            children: [(0, zx.jsx)("li", {
-              children: "Social engineering / phishing"
-            }), (0, zx.jsx)("li", {
-              children: "DDoS attacks. If an attack requires a large number of computers to hit our servers with packets, it is out of scope. However, if a single computer/script can execute the attack, it is in scope of this programme."
-            }), (0, zx.jsx)("li", {
-              children: "Use of stolen credentials"
-            }), (0, zx.jsx)("li", {
-              children: "Data that is already public or user-supplied (e.g. usernames, chat, etc)"
-            }), (0, zx.jsx)("li", {
-              children: "Non-security related bugs - please report in #report-a-bug in our discord"
-            })]
-          })]
-        }), (0, zx.jsx)("p", {
-          children: (0, zx.jsx)("b", {
-            children: "Q: I'm banned in Bloxd, am I still eligible to submit exploits through this program?"
-          })
-        }), (0, zx.jsx)("p", {
-          children: "A: Yes, as long as you follow the rules laid out with respect to the exploit you are reporting. I.e. don't abuse or share the exploit, etc."
-        })]
-      })
+    function fP(PP) {
+      const JP = new Map;
+      for (const AP of PP) {
+        var RP;
+        if (AP) JP.set(AP.currency, (null !== (RP = JP.get(AP.currency)) && void 0 !== RP ? RP : 0) + AP.amount)
+      }
+      return [...JP].map((PP => {
+        let [JP, RP] = PP;
+        return {
+          currency: JP,
+          amount: RP
+        }
+      }))
     }
 
-    function wx() {
-      const {
-        t: xx
-      } = (0, Zx.D)(), [px, gx] = (0, Px.useState)("partnersAndCredits"), wx = {
-        partnersAndCredits: {
-          title: Ux.featureFlags.usePartnerLinks ? xx("homePage:partnersAndCredits") : xx("homePage:credits"),
-          content: (0, zx.jsxs)(zx.Fragment, {
-            children: [(0, zx.jsx)("div", {
-              className: "BloxdInformationHeader FullyFancyText",
-              children: Ux.featureFlags.usePartnerLinks ? xx("homePage:partnersAndCredits") : xx("homePage:credits")
-            }), Ux.featureFlags.usePartnerLinks && "\n\t\t\t\t\tPartners:\n\n\t\t\t\t\tcrazygames.com - https://www.crazygames.com/c/io\n\t\t\t\t\tnow.gg - https://now.gg/\n\t\t\t\t\tminijuegos.com - https://www.minijuegos.com/\n\t\t\t\t\tkevin.games - https://kevin.games/\n\t\t\t\t\tsilvergames.com - https://www.silvergames.com/\n\t\t\t\t\tplay123.com - https://play123.com/\n\n\t\t\t\t\t", "\n\t\t\t\t\t\tCool sites:\n\n\t\t\t\t\t\tBloxd Youtube Videos - https://www.youtube.com/ (duh)\n\n\t\t\t\t\t", '\n\t\t\t\t\tCredits:\n\n\t\t\t\t\tMusic:\n\t\t\t\t\tSignificant amount of music by Adigold on envato elements. Titles by Adigold:\n\t\t\t\t\tA Place to be Free\n\t\t\t\t\tButterfly Effect\n\t\t\t\t\tDreamless Sleep\n\t\t\t\t\tFrozen Pulse\n\t\t\t\t\tFrozen Skies\n\t\t\t\t\tHealing Thoughts\n\t\t\t\t\tHere Forever\n\t\t\t\t\tJust a Little Hope\n\t\t\t\t\tJust Like Heaven\n\t\t\t\t\tMemories Remain\n\t\t\t\t\tPlace to be\n\t\t\t\t\tThe Riverside\n\t\t\t\t\tThe Wonder\n\t\t\t\t\tVetrar\n\t\t\t\t\tFurther titles:\n\t\t\t\t\thighway-1-retro-gaming-version: Accessible on lonepeakmusic\'s bandcamp\n\t\t\t\t\theroic-demise-updated-version: Accessible on opengameart\n\t\t\t\t\thappy-arcade-tune: Accessible on opengameart\n\t\t\t\t\ttown-theme-rpg: Accessible on opengameart\n\t\t\t\t\t5-chiptunes-action: Accessible on opengameart\n\t\t\t\t\tslow-motion: Accessible on bensound - royalty free music section\n\t\t\t\t\tI Have Often Told You Stories (guitar instrumental) by Ivan Chew (c) copyright 2013 Licensed under a Creative Commons Attribution (3.0) license. Accessible on ccmixter under "ramblinglibrarian"\n\t\t\t\t\tReverie (small theme) by _ghost (c) copyright 2010 Licensed under a Creative Commons Attribution (3.0) license. Ft: Pitx. Accessible on ccmixter under "_ghost"\n\t\t\t\t\tSilence Await by Analog By Nature (c) copyright 2008 Licensed under a Creative Commons Attribution (3.0) license. Ft: oldDog. Accessible on ccmixter under "cdk"\n\t\t\t\t\tEthereal Space by Snowflake (c) copyright 2011 Licensed under a Creative Commons Attribution (3.0) license. Ft: Zep Hurme. Accessible on ccmixter under "snowflake"\n\t\t\t\t\tbuild-up-scenes-battle-ship: By Hot_Dope. Accessible on pixabay\n\t\t\t\t\tRaise The Sails: By SergePavkinMusic. Accessible on pixabay\n\t\t\t\t\tThe Epic Adventure: By The_Mountain. Accessible on pixabay\n\t\t\t\t\tCorsairs: By StudioKolomna. Accessible on uppbeat\n\t\t\t\t\tI am the Sea - Epic Pirate Battle Music. Supported by #TheROOMnoCopyRMusic\n\t\t\t\t\tPirates by Mojo Productions\n\t\t\t\t\tSneaky Jazz by Mojo Productions\n\t\t\t\t\tThe Sneaky by Mojo Productions\n\t\t\t\t\tThe Sneaky Jazz by Mojo Productions\n\t\t\t\t\tSpooky Scary Skeletons - 3mp1r3 Orchestral Cover (Instrumental): By 3MP-The-Rook (c) copyright 2021 Licensed under a Creative Commons Attribution (3.0) license. Accessible on newgrounds\n\n\n\t\t\t\t\tSkybox:\n\t\t\t\t\tspace-skyboxes-0. By StumpyStrust. Accessible on opengameart\n\t\t\t\t\tinterstellar-skybox. By Jockum Skoglund (hipshot). Accessible on opengameart\n\t\t\t\t\tgloomy-skybox. By Spiney. Accessible on opengameart\n\n\n\t\t\t\t\tMap builds:\n\t\t\t\t\tjar9 - Medieval Castle\n\t\t\t\t\tjar9 - Iron Man\'s Mansion\n\t\t\t\t\tjar9 - Hawaiian pineapple resort\n\t\t\t\t\tNot_Tred - Pyrage and The Century\n\t\t\t\t\tBubblesAndSuch - Hide and Seek Office map\n\t\t\t\t\tWeark - Dinosaur Murder Mystery map\n\t\t\t\t\tMavers - Jungle Theme Skywars map\n\t\t\t\t\tPigiama-Party-Crew - Skywars Castle map\n\t\t\t\t\tPigiama-Party-Crew - Skywars frozen map\n\t\t\t\t\tPartyFinger - Skywars Mushroom map\n\t\t\t\t\tSadClown - Skywars Simple Lego map\n\t\t\t\t\tP2H - Hide and Seek Western map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Double Trouble pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Stowaway Seas pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Woesome Waters pirates map (made for bloxd)\n\t\t\t\t\tLadyHaley - Capture the Flag\n\n\n\t\t\t\t\tHome Screen Builds:\n\t\t\t\t\taxchitectmc (arch): valley town\n\t\t\t\t\tbush_man_ (B0ZO): Reactor Island / Elver\n\t\t\t\t\titz_parkour_queen (!Kat)\n\t\t\t\t\tthe_ccccc_83959 (the_ccccc)\n\t\t\t\t\tsnapshot0378 (AspectOfEntity)\n\t\t\t\t\tbanshee_61108 (Banshee)\n\t\t\t\t\tcreativeartisan856888 (L16_F51620)\n\t\t\t\t\tblazingcharlie (BlazingCharlie)\n\t\t\t\t\tkentaki65501 (\ud835\ude10\ud835\ude15\ud835\ude10\ud835\ude1b\ud835\ude10\ud835\ude08\ud835\ude13"\ud835\ude12")\n\n\n\t\t\t\t\tCharacter model:\n\t\t\t\t\tkenney bundle accessible on itch\n\n\n\t\t\t\t\tTextures:\n\t\t\t\t\tDronyazka\n\t\t\t\t\t1qayesy\n\t\t\t\t\tBlocd\n\t\t\t\t\tJanuaryBoy\n\t\t\t\t\tvinivieira\n\t\t\t\t\thttps://doughnutdev.itch.io/\n\t\t\t\t\tDigs - digs-simple-pack\n\t\t\t\t\thttps://dafluffypotato.itch.io/pixel-country-flags\n\n\n\t\t\t\t\tPet Paintings:\n\t\t\t\t\tJanuaryBoy\n\n\n\t\t\t\t\tSounds:\n\t\t\t\t\tgamemasteraudio\n\t\t\t\t\tSn0wShepherd - snowsong-total-sound-and-music-resource-pack\n\t\t\t\t\tFrawzy - enhanced-audio pack - accessible on curseforge\n\t\t\t\t\tOreCruncher (and sub contributors) - accessible on github via the OreCruncher/DynamicSurroundings repo\n\t\t\t\t\tWistanSound - pig, cow & sheep sounds pack\n\t\t\t\t\tKenney - rpg-audio pack - accessible on kenney.nl\n\n\n\t\t\t\t\tTranslations:\n\t\t\t\t\tArabic: GoldWaterMelon, MemeYou, faresaliahmed1234, Bloxd Builder, Toast123, Exinvity, Bruhbro, Coffee\n\t\t\t\t\tGerman: random, 1qayesy, LordDarknessYT, BRELJIS, Black_White, FJGaming, Tabby bee, Cougaran, SUPERJERRY, DigitalDragon\n\t\t\t\t\tSpanish: locomoco330, perky.11, mash_the_idiot, kilmepls, cisaa, Patata, MrT3, Sameiflovi, Monty Mole, MisterCasino\n\t\t\t\t\tFrench: .frenchgamer., ImBoop, Bloxd Builder, Elforeve, JaClol, lews123, LeVraiZouzou, Kontroleuh, kilmepls, _LightningStrike_, the_ccccc, ga\xeb, M.K, BearsBoi\n\t\t\t\t\tHindi: F22 Raptor, ObiloxYT, MucknDuck, SHUSH XD, __DUCK__\n\t\t\t\t\tIndonesian: zash, bool bola, kevin143, fedortam, Image\'s_MxD, THESECONDONE, Mozzy\n\t\t\t\t\tItalian: Star_mario, NAME VIOLTION4, Trespasser, Gabriel, Cougaran\n\t\t\t\t\tJapanese: tomoru1741, httpsnet, namu_namu, aaa_second, another_sky, pockymouse, Interactive\n\t\t\t\t\tDutch: brickswizard, Ryobagyatt-bloxd, MONKE, Thijssiee, Zethal_\n\t\t\t\t\tPortuguese: Da59Gigas, kilmepls, coding.cannoli\n\t\t\t\t\tPortuguese (Brazil): vinivieira, Muffinscott, pompom, kilmepls, noselastic, icyrlq, tokachiri\n\t\t\t\t\tRussian: Ryno2024, FOG_Batman17_WM, Bush, imlaggingbad, NahBro, Riddle, timofeycacti\n\t\t\t\t\tTamil: heheboi420, Tridentify\n\t\t\t\t\tTurkish: 1qayesy, iharqv, FOG_Batman17_WM, aryosta\n\t\t\t\t\tVietnamese: andye_da_Grass, that_asian_guy, ckn, Bready, Appa\n\t\t\t\t\tChinese (Simplified): AQLI, KHROTU, G2Lighter, Always yxZ, Baklava, Ender_, \u03c4Sean\ud83c\udde8\ud83c\uddf3\u03c4, ACreativeGoddess\n\t\t\t\t\tChinese (Traditional): AQLI, hkxd123, Jas_Mine_, Axolotl_Fox, happygamer, immortal, Idolized, Huh?\n\t\t\t\t\tUkrainian: xnutella, Ryno2024, shadow cat, Riddle\n\t\t\t\t\tPolish: PKcomander, ashxlek, tokachiri, LSVJ, 3ndii1337\n\t\t\t\t\tKorean: bobuk, Interactive\n\n\n\t\t\t\t\tMisc:\n\t\t\t\t\tMonogram font - https://datagoblin.itch.io/monogram\n\t\t\t\t\tTreasure Chests - DanSevenStar.xyz - treasure-chest-pixel-art-animation - accessible on opengameart\n\t\t\t\t\tTouch scroll icon created by Those Icons - accessible on Flaticon in the free-icons category under the "scroll" name\n\t\t\t\t\tThis product makes use of GeoLite2 data created by MaxMind, available from https://www.maxmind.com\n\t\t\t\t\t']
-          })
-        },
-        bloxdIngameRules: {
-          title: xx("homePage:bloxdIngameRules"),
-          content: (0, zx.jsxs)(zx.Fragment, {
-            children: [(0, zx.jsx)("div", {
-              className: "BloxdInformationHeader FullyFancyText",
-              children: xx("homePage:bloxdIngameRules")
-            }), "\n\t\t\t\t\t1. Be respectful of others.\n\n\t\t\t\t\t2. Don't harass or bully other players.\n\n\t\t\t\t\t3. Discriminatory jokes and hate speech (attacks on an individual or group based on their race, ethnicity, national origin, sex, gender, sexual orientation, religious affiliation, or disabilities) is not allowed.\n\n\t\t\t\t\t4. Cursing is not allowed, avoiding the swear filter is not allowed.\n\n\t\t\t\t\t5. Spamming is not allowed in any form.\n\n\t\t\t\t\t6. Don't post links.\n\n\t\t\t\t\t7. Don't do anything NSFW related or sexually suggestive.\n\n\t\t\t\t\t8. Online dating is not allowed.\n\n\t\t\t\t\t9. Don't use any offensive/inappropriate names.\n\n\t\t\t\t\t10. Don't impersonate staff or developers. This can include players if the player is clearly trying to impersonate you.\n\n\t\t\t\t\t11. No Hacking/Cheating/Autoclicking. Some clicking techniques such as drag clicking can be detected as autoclicking. Be careful using these techniques, if you are banned for autoclicking, you will not be unbanned.\n\n\t\t\t\t\t12. Creating, sharing, or using bloxd userscripts, extensions or other modifications is not allowed.\n\n\t\t\t\t\t13. Don't create boards/signs with inappropriate text.\n\n\t\t\t\t\t14. Don't create worlds lobbies for inappropriate purposes.\n\n\t\t\t\t\t15. Don't evade mutes or bans using alt accounts. Doing so will result in more action against your main account.\n\n\t\t\t\t\t16. Don't exploit duplication bugs. If you discover a serverside way to duplicate items, e.g.: the duped items stay when you leave and rejoin, then please carefully follow all the instructions in our Security Exploit Bounty Program.\n\n\t\t\t\t\t17. Don't trade ingame items for gift purchases (e.g. superrank).\n\t\t\t\t\t\n\t\t\t\t\t18. Advocating for or encouraging any of the above rule breaking is not allowed.\n\t\t\t\t"]
-          })
-        },
-        privacyPolicy: {
-          title: xx("homePage:privacyPolicy"),
-          content: (0, zx.jsx)(Px.Suspense, {
-            fallback: null,
-            children: (0, zx.jsx)(kx, {})
-          })
-        },
-        termsOfService: {
-          title: xx("homePage:termsOfService"),
-          content: (0, zx.jsx)(Px.Suspense, {
-            fallback: null,
-            children: (0, zx.jsx)(sx, {})
-          })
-        },
-        securityExploitBounties: {
-          title: xx("homePage:securityExploitBounties"),
-          content: (0, zx.jsx)(ax, {})
+    function sP(PP) {
+      let JP = 0;
+      for (const RP of PP.achClaims) JP += RP.achXp;
+      return {
+        keys: PP.achClaims.map((PP => {
+          let {
+            achKey: JP
+          } = PP;
+          return JP
+        })),
+        xp: JP,
+        rewards: fP(PP.achClaims.map((PP => {
+          let {
+            achReward: JP
+          } = PP;
+          return JP && {
+            currency: JP.achCurrency,
+            amount: JP.achAmount
+          }
+        }))),
+        newLevel: AP.d ? PP.achNewLevel : null
+      }
+    }
+
+    function SP(PP, JP) {
+      const RP = [PP.newLevel, JP.newLevel].filter((PP => null !== PP));
+      return {
+        keys: [...PP.keys, ...JP.keys],
+        xp: PP.xp + JP.xp,
+        rewards: fP([...PP.rewards, ...JP.rewards]),
+        newLevel: 0 === RP.length ? null : Math.max(...RP)
+      }
+    }
+  },
+  45442: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => yP
+    });
+    var AP = RP(4063),
+      fP = RP(4067),
+      sP = RP(39921),
+      SP = RP(39937),
+      GP = RP(45450),
+      lP = RP(37218),
+      wP = RP(39953),
+      IP = RP(45467),
+      gP = RP(4056);
+    class jP {
+      constructor(PP, JP) {
+        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, GP.c)(JP, "all");
+        this.record = PP, this.Hg = JP, this.isScopeUnlockable = RP, this.releaseNow = AP
+      }
+      get release() {
+        return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
+      }
+      isUnlocked(PP) {
+        return Object.hasOwn(this.record.unlocks, PP)
+      }
+      isClaimed(PP) {
+        return Object.hasOwn(this.record.claims, PP)
+      }
+      isClaimable(PP) {
+        return this.isUnlocked(PP) && !this.isClaimed(PP) && null !== this.Hg.getDefinition(PP) && this.release.isKeyShown(PP)
+      }
+      getClaimableKeys() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((JP => {
+          var RP;
+          return this.isClaimable(JP) && (null === PP || (null === (RP = (0, AP.i)(JP)) || void 0 === RP ? void 0 : RP.scope) === PP)
+        })).sort(((PP, JP) => this.record.unlocks[PP] - this.record.unlocks[JP]))
+      }
+      getCounter(PP, JP) {
+        var RP;
+        return PP === fP.nb && fP.E.includes(JP) ? this.getDerivedCounters()[JP] : null !== (RP = this.record.counters[(0, AP.d)(PP, JP)]) && void 0 !== RP ? RP : 0
+      }
+      getDerivedCounters() {
+        const {
+          shown: PP
+        } = this.release;
+        let JP = 0;
+        for (const AP in this.record.unlocks) !AP.startsWith(`${fP.nb}/`) && PP.getDefinition(AP) && JP++;
+        const RP = PP.sets.filter((JP => JP !== PP.globalSet && this.isSetMastered(JP))).length;
+        return {
+          modes_played: this.record.modesPlayed.length,
+          achievements_unlocked: JP,
+          achievement_xp: this.getAchievementXp(),
+          games_mastered: RP
         }
-      };
-      return (0, zx.jsxs)("div", {
-        className: "BloxdInformation",
-        children: [(0, zx.jsxs)("div", {
-          className: "BloxdInformationSectionList",
-          children: [Object.keys(wx).map((Zx => (0, zx.jsx)(bx.S, {
-            active: px === Zx,
-            onClick: () => {
-              gx(Zx)
+      }
+      getShownDerivedCounters() {
+        const PP = this.getDerivedCounters(),
+          JP = {};
+        for (const RP of fP.E) {
+          const sP = (0, AP.d)(fP.nb, RP);
+          this.release.isCounterShown(sP) && (JP[sP] = PP[RP])
+        }
+        return JP
+      }
+      getAchievementXp() {
+        let PP = 0;
+        for (const JP in this.record.claims) {
+          const RP = this.Hg.getDefinition(JP);
+          RP && this.isUnlocked(JP) && (PP += (0, fP.hb)(RP))
+        }
+        return PP
+      }
+      getPlayXp() {
+        var PP;
+        return Math.floor(null !== (PP = this.record.counters[AP.c]) && void 0 !== PP ? PP : 0) * lP.e
+      }
+      getXp() {
+        return this.getPlayXp() + this.getAchievementXp()
+      }
+      getLevel() {
+        return (0, wP.l)(this.getXp())
+      }
+      isSetMastered(PP) {
+        const JP = (0, fP.kb)(PP);
+        return (0, fP.kb)(PP, Number.POSITIVE_INFINITY).length > 0 && JP.length > 0 && JP.every((JP => this.isUnlocked((0, AP.d)(PP.scope, JP))))
+      }
+      applyIncrement(PP, JP, RP, AP) {
+        const fP = this.addToSum(PP, JP, RP);
+        return fP ? this.unlockReachedTargets(fP, JP, AP) : []
+      }
+      unlockCounterTargets(PP, JP, RP) {
+        const AP = this.getStoredCounterSet(PP, JP, "sum");
+        return AP ? this.unlockReachedTargets(AP, JP, RP) : []
+      }
+      applyMax(PP, JP, RP, AP) {
+        return this.raiseCounter(this.getStoredCounterSet(PP, JP, "max"), PP, JP, RP, AP)
+      }
+      seedCounter(PP, JP, RP, AP) {
+        var fP;
+        return this.raiseCounter(null !== (fP = this.getStoredCounterSet(PP, JP, "sum")) && void 0 !== fP ? fP : this.getStoredCounterSet(PP, JP, "max"), PP, JP, RP, AP)
+      }
+      raiseCounter(PP, JP, RP, fP, sP) {
+        var SP;
+        if (!PP || !(Number.isSafeInteger(fP) && fP >= 0)) return console.warn(`Ignored achievement counter ${JP}/${RP} raised to ${fP}`), [];
+        const GP = (0, AP.d)(JP, RP);
+        return fP <= (null !== (SP = this.record.counters[GP]) && void 0 !== SP ? SP : 0) ? [] : (this.record.counters[GP] = fP, this.unlockReachedTargets(PP, RP, sP))
+      }
+      unlock(PP, JP, RP) {
+        return this.unlockWithoutMeta(PP, JP, RP) ? [(0, AP.d)(PP, JP), ...this.evaluateDerivedUnlocks(RP)] : []
+      }
+      unlockWithoutMeta(PP, JP, RP) {
+        const sP = (0, AP.d)(PP, JP),
+          SP = this.Hg.getDefinition(sP);
+        return !SP || SP.progress || (0, fP.rb)(SP, 1e3 * RP) ? (console.warn(`Ignored direct unlock of achievement ${sP}`), !1) : !(this.isUnlocked(sP) || !this.isScopeUnlockable(PP)) && (this.record.unlocks[sP] = RP, !0)
+      }
+      takeUnannouncedOutOfGame() {
+        const {
+          announcedOutOfGame: PP
+        } = this.record, JP = gP.f.filter((JP => this.isUnlocked(JP) && !PP.includes(JP)));
+        return this.record.announcedOutOfGame = (0, SP.m)([...PP, ...JP]), JP
+      }
+      markModePlayed(PP, JP) {
+        const RP = this.Hg.getModeKey(PP);
+        return !this.record.modesPlayed.includes(RP) && this.record.modesPlayed.length < SP.c && this.record.modesPlayed.push(RP), this.evaluateDerivedUnlocks(JP)
+      }
+      evaluateDerivedUnlocks(PP) {
+        const JP = this.release.shown.globalSet,
+          RP = [];
+        let AP;
+        do {
+          AP = RP.length;
+          const sP = this.getDerivedCounters();
+          for (const AP of fP.E) Object.hasOwn(JP.counters, AP) && RP.push(...this.unlockTargetsAt(JP, AP, sP[AP], PP))
+        } while (RP.length > AP);
+        return RP
+      }
+      getUnlockSteps(PP) {
+        return PP.map((PP => {
+          const JP = this.Hg.getDefinition(PP);
+          return {
+            key: PP,
+            unlockedAt: this.record.unlocks[PP],
+            xp: JP ? (0, fP.hb)(JP) : 0
+          }
+        }))
+      }
+      claimWithoutMeta(PP, JP) {
+        const RP = (0, AP.i)(PP);
+        return !!(RP && this.isClaimable(PP) && this.isScopeUnlockable(RP.scope)) && (this.record.claims[PP] = JP, !0)
+      }
+      getClaimSteps(PP) {
+        const JP = PP.map((PP => {
+          const JP = this.Hg.getDefinition(PP);
+          return JP ? (0, fP.hb)(JP) : 0
+        }));
+        let RP = this.getXp();
+        for (const fP of JP) RP -= fP;
+        let AP = (0, wP.l)(RP).level;
+        return PP.map(((PP, fP) => {
+          RP += JP[fP];
+          const sP = (0, wP.l)(RP).level,
+            SP = {
+              key: PP,
+              xp: JP[fP],
+              newLevel: sP > AP ? sP : null
+            };
+          return AP = sP, SP
+        }))
+      }
+      setShowcase(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const RP = PP.length <= SP.d && new Set(PP).size === PP.length && PP.every((PP => this.isUnlocked(PP) && null !== this.Hg.getDefinition(PP) && this.release.isKeyShown(PP)));
+        return RP && (this.record.showcase = [...PP], this.record.showcaseChosenAt = Math.max(JP, this.record.showcaseChosenAt + 1)), RP
+      }
+      unlockStoredTargets(PP, JP) {
+        const RP = this.Hg.getAchievementSet(PP);
+        return RP ? Object.keys(RP.counters).flatMap((PP => "derived" === (0, fP.L)(RP, PP) ? [] : this.unlockReachedTargets(RP, PP, JP))) : []
+      }
+      getStoredCounterSet(PP, JP, RP) {
+        const AP = this.Hg.getAchievementSet(PP);
+        return AP && Object.hasOwn(AP.counters, JP) && (0, fP.L)(AP, JP) === RP ? AP : null
+      }
+      addToSum(PP, JP, RP) {
+        var fP;
+        const sP = this.getStoredCounterSet(PP, JP, "sum");
+        if (!sP || !(Number.isSafeInteger(RP) && RP > 0)) return console.warn(`Ignored achievement increment of ${PP}/${JP} by ${RP}`), null;
+        const SP = (0, AP.d)(PP, JP);
+        return this.record.counters[SP] = (null !== (fP = this.record.counters[SP]) && void 0 !== fP ? fP : 0) + RP, sP
+      }
+      unlockReachedTargets(PP, JP, RP) {
+        const fP = this.unlockTargetsAt(PP, JP, this.record.counters[(0, AP.d)(PP.scope, JP)], RP);
+        return fP.length > 0 ? [...fP, ...this.evaluateDerivedUnlocks(RP)] : []
+      }
+      unlockTargetsAt(PP, JP, RP, sP) {
+        const SP = [];
+        if (!this.isScopeUnlockable(PP.scope)) return SP;
+        for (const GP of (0, fP.U)(PP, JP)) {
+          const JP = (0, AP.d)(PP.scope, GP),
+            lP = PP.achievements[GP];
+          !(0, fP.rb)(lP, 1e3 * sP) && !this.isUnlocked(JP) && RP >= lP.progress.target && (this.record.unlocks[JP] = sP, this.record.showcase = (0, IP.d)(this.Hg, JP, this.record.showcase), SP.push(JP))
+        }
+        return SP
+      }
+    }
+    const vP = (0, AP.d)(fP.nb, "modes_played");
+
+    function yP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sP.g;
+      const RP = {
+          ...(0, SP.g)(),
+          unlocks: {
+            ...PP.unlocks
+          },
+          claims: {
+            ...PP.claims
+          },
+          counters: {
+            ...PP.counters
+          }
+        },
+        AP = (0, GP.c)(JP, PP.releasedScopes),
+        fP = new jP(RP, JP, void 0, AP),
+        lP = {
+          ...PP.counters
+        };
+      for (const [sP, SP] of Object.entries(fP.getShownDerivedCounters())) sP !== vP && (lP[sP] = SP);
+      const wP = fP.getClaimableKeys();
+      return {
+        hasRecord: PP.hasRecord,
+        releasedScopes: PP.releasedScopes,
+        shown: AP.shown,
+        scopes: [...PP.scopes],
+        rewardScopes: [...PP.rewardScopes],
+        unlocks: PP.unlocks,
+        claims: PP.claims,
+        counters: lP,
+        xp: fP.getXp(),
+        level: fP.getLevel(),
+        unclaimed: wP,
+        claimable: wP.filter((RP => JP.isClaimableIn(RP, PP.rewardScopes))),
+        showcase: AP.shown.getKnownKeys(PP.showcase),
+        creatorGames: PP.creatorGames,
+        creatorSet: PP.creatorSet,
+        companions: PP.companions,
+        ...!0 === PP.hidden && {
+          hidden: !0
+        }
+      }
+    }
+  },
+  45433: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      AchievementClientState: () => xP,
+      achievementClientState: () => ZP
+    });
+    var AP = RP(151),
+      fP = RP(23),
+      sP = RP(39921),
+      SP = RP(40695),
+      GP = RP(39937),
+      lP = RP(4063),
+      wP = RP(45467),
+      IP = RP(45458),
+      gP = RP(45440),
+      jP = RP(45442),
+      vP = RP(2404),
+      yP = RP(1637),
+      zP = RP(1650);
+    class pP {
+      constructor() {
+        this.listeners = new Set, this.held = []
+      }
+      subscribe(PP) {
+        return this.listeners.add(PP), this.held.length > 0 && queueMicrotask((() => {
+          const PP = this.held;
+          this.held = [];
+          for (const JP of PP) this.tell(JP)
+        })), () => {
+          this.listeners.delete(PP)
+        }
+      }
+      emit(PP) {
+        0 === this.listeners.size ? this.held.push(PP) : this.tell(PP)
+      }
+      dropHeld() {
+        this.held = []
+      }
+      tell(PP) {
+        for (const JP of this.listeners) JP(PP)
+      }
+    }
+    class xP {
+      constructor(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sP.g;
+        this.sender = PP, this.Hg = JP, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new pP, this.backfills = new pP, this.claimed = new pP, this.announced = new Set, this.snapshot = this.buildSnapshot(LP())
+      }
+      getSnapshot() {
+        return this.snapshot
+      }
+      subscribe(PP) {
+        return this.listeners.add(PP), () => {
+          this.listeners.delete(PP)
+        }
+      }
+      onUnlock(PP) {
+        return this.unlocks.subscribe(PP)
+      }
+      onBackfill(PP) {
+        return this.backfills.subscribe(PP)
+      }
+      onClaimed(PP) {
+        return this.claimed.subscribe(PP)
+      }
+      setRequestSender(PP) {
+        const JP = this.sender;
+        return this.sender = PP, JP
+      }
+      applyServerMessage(PP) {
+        const JP = (0, SP.j)(PP);
+        JP && this.apply(JP)
+      }
+      setShowcase(PP) {
+        return PP.length <= GP.d && new Set(PP).size === PP.length && PP.every((PP => Object.hasOwn(this.snapshot.unlocks, PP) && null !== this.snapshot.shown.getDefinition(PP))) && this.sendShown({
+          achKind: "setShowcase",
+          achKeys: [...PP]
+        }, {
+          ...this.snapshot,
+          showcase: [...PP]
+        })
+      }
+      claim(PP) {
+        const JP = [...new Set(PP)].filter((PP => this.snapshot.claimable.includes(PP)));
+        let RP = !1;
+        for (let AP = 0; AP < JP.length; AP += SP.e) {
+          const PP = JP.slice(AP, AP + SP.e);
+          if (!this.sendShown({
+              achKind: "claim",
+              achKeys: PP
+            }, this.withClaimed(PP))) break;
+          RP = !0
+        }
+        return RP
+      }
+      claimAll(PP) {
+        const JP = this.snapshot.claimable.filter((JP => {
+          var RP;
+          return null === PP || (null === (RP = (0, lP.i)(JP)) || void 0 === RP ? void 0 : RP.scope) === PP
+        }));
+        return JP.length > 0 && this.sendShown({
+          achKind: "claimAll",
+          achScope: PP
+        }, this.withClaimed(JP))
+      }
+      sendShown(PP, JP) {
+        const RP = this.snapshot;
+        return this.snapshot = JP, this.notify(), !!this.sender.send(PP) || (this.snapshot === JP && (this.snapshot = RP, this.notify()), !1)
+      }
+      apply(PP) {
+        switch (PP.achKind) {
+          case "snapshot":
+            return void this.applySnapshot(PP);
+          case "unlock":
+            return void this.applyUnlock(PP);
+          case "claimed": {
+            const JP = (0, gP.b)(PP);
+            return this.markClaimed(JP.keys), this.claimed.emit(JP), void fP.m.lg("achievementsClaimed")
+          }
+          case "progress":
+            return this.snapshot = this.buildSnapshot({
+              ...this.snapshot,
+              hasRecord: !0,
+              counters: {
+                ...this.snapshot.counters,
+                ...PP.achCounters
+              }
+            }), void this.notify();
+          case "seeded":
+            for (const JP of PP.achKeys) this.announced.add(JP);
+            return void this.backfills.emit({
+              scope: PP.achScope,
+              keys: PP.achKeys
+            });
+          case "levelUp":
+            return;
+          case "ui":
+            return void this.applyShown(PP.achShown)
+        }
+      }
+      applyShown(PP) {
+        const JP = !PP;
+        if (JP !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), JP)
+            for (const PP of [this.unlocks, this.backfills, this.claimed]) PP.dropHeld();
+          this.snapshot = this.buildSnapshot({
+            ...LP(),
+            ...JP ? {
+              hidden: !0
+            } : {}
+          }), this.notify()
+        }
+      }
+      applySnapshot(PP) {
+        var JP;
+        const RP = PP.achCreatorSet;
+        for (const AP of this.announced) Object.hasOwn(PP.achUnlocks, AP) || this.announced.delete(AP);
+        this.snapshot = this.buildSnapshot({
+          hasRecord: !0,
+          releasedScopes: null !== (JP = PP.achReleasedScopes) && void 0 !== JP ? JP : [],
+          scopes: PP.achScopes,
+          rewardScopes: PP.achRewardScopes,
+          unlocks: HP(PP.achUnlocks),
+          claims: HP(PP.achClaims),
+          counters: HP(PP.achCounters),
+          companions: HP(PP.achCompanions),
+          showcase: PP.achShowcase,
+          creatorGames: PP.achCreatorGames.map((PP => {
+            let {
+              achScope: JP,
+              achGameName: RP,
+              achPlayedAt: AP
+            } = PP;
+            return {
+              scope: JP,
+              name: RP,
+              playedAt: AP
+            }
+          })),
+          creatorSet: RP && {
+            game: {
+              scope: RP.achScope,
+              name: RP.achGameName
             },
-            children: xx(wx[Zx].title)
-          }, Zx))), Ux.featureFlags.usePartnerLinks && (0, zx.jsx)(zx.Fragment, {
-            children: (0, zx.jsxs)(bx.S, {
-              onClick: () => {
-                window.open("https://www.crazygames.com/c/io")
-              },
-              children: [(0, zx.jsx)(fx.b, {
-                name: "arrow-up-right-from-square"
-              }), " Crazy Games"]
-            })
-          })]
-        }), (0, zx.jsx)("div", {
-          className: "BloxdInformationContentWrapper",
-          children: wx[px].content
-        }), (0, zx.jsxs)("div", {
-          className: "BloxdInformationText",
-          children: ["SiteUsed: ", Fx.siteUsed, " | SubSiteUsed: ", Fx.subsiteUsed]
-        })]
-      })
+            achievements: RP.achAchievements.map((PP => {
+              let {
+                achId: JP,
+                achTitle: RP,
+                achDescription: AP,
+                achTarget: fP
+              } = PP;
+              return {
+                id: JP,
+                title: RP,
+                description: AP,
+                ...null === fP ? {} : {
+                  target: fP
+                }
+              }
+            }))
+          }
+        }), this.notify()
+      }
+      applyUnlock(PP) {
+        const {
+          achKey: JP
+        } = PP;
+        if (this.announced.has(JP)) return;
+        this.announced.add(JP);
+        const RP = {
+            ...this.snapshot.unlocks,
+            [JP]: PP.achUnlockedAt
+          },
+          AP = (0, wP.d)(this.Hg, JP, this.snapshot.showcase),
+          fP = this.withCreatorGameFirst(JP, PP.achUnlockedAt),
+          sP = PP.achWith,
+          SP = null === sP ? this.snapshot.companions : {
+            ...this.snapshot.companions,
+            [JP]: sP
+          };
+        this.snapshot = this.buildSnapshot({
+          ...this.snapshot,
+          hasRecord: !0,
+          unlocks: RP,
+          showcase: AP,
+          creatorGames: fP,
+          companions: SP
+        }), this.notify(), this.unlocks.emit({
+          key: JP,
+          unlockedAt: PP.achUnlockedAt,
+          companion: sP
+        })
+      }
+      markClaimed(PP) {
+        const JP = this.withClaimed(PP);
+        JP !== this.snapshot && (this.snapshot = JP, this.notify())
+      }
+      withClaimed(PP) {
+        const JP = PP.filter((PP => !Object.hasOwn(this.snapshot.claims, PP)));
+        if (0 === JP.length) return this.snapshot;
+        const RP = Math.floor(Date.now() / 1e3),
+          AP = HP(this.snapshot.claims);
+        for (const fP of JP) AP[fP] = RP;
+        return this.buildSnapshot({
+          ...this.snapshot,
+          claims: AP
+        })
+      }
+      withCreatorGameFirst(PP, JP) {
+        var RP;
+        const {
+          creatorGames: AP,
+          creatorSet: fP
+        } = this.snapshot, sP = null === (RP = (0, lP.i)(PP)) || void 0 === RP ? void 0 : RP.scope;
+        if (!fP || sP !== fP.game.scope) return AP;
+        const SP = AP.filter((PP => PP.scope !== sP));
+        return [{
+          scope: sP,
+          name: fP.game.name,
+          playedAt: JP
+        }, ...SP].slice(0, GP.j)
+      }
+      buildSnapshot(PP) {
+        return (0, jP.c)(PP, this.Hg)
+      }
+      notify() {
+        for (const PP of this.listeners) PP()
+      }
+    }
+
+    function LP() {
+      return {
+        hasRecord: !1,
+        releasedScopes: IP.e.releasedSets,
+        scopes: [],
+        rewardScopes: [],
+        unlocks: (0, AP.h)(),
+        claims: (0, AP.h)(),
+        counters: (0, AP.h)(),
+        showcase: [],
+        creatorGames: [],
+        creatorSet: null,
+        companions: (0, AP.h)()
+      }
+    }
+
+    function HP(PP) {
+      const JP = (0, AP.h)();
+      for (const RP in PP) JP[RP] = PP[RP];
+      return JP
+    }
+    const ZP = new xP(new class {
+      constructor() {
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, zP.e.subscribe("connectedGameChanged", (() => {
+          (0, yP.c)().websocketUrl !== this.queuedFor && this.dropQueued()
+        }))
+      }
+      send(PP) {
+        if (null === (0, yP.c)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, yP.c)().websocketUrl), this.queued.push(PP);
+        try {
+          this.flush()
+        } catch (JP) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", JP), !1
+        }
+        return !0
+      }
+      dropQueued() {
+        this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
+      }
+      flush() {
+        const PP = Date.now();
+        for (; this.sentAtMs.length > 0 && PP - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
+          const JP = this.queued.shift();
+          vP.gameBridge.send("achievementRequest", JP), this.sentAtMs.push(PP)
+        }
+        this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
+          this.timer = null;
+          try {
+            this.flush()
+          } catch (PP) {
+            this.dropQueued(), console.warn("Dropped achievement requests", PP)
+          }
+        }), this.sentAtMs[0] + 1e4 - PP))
+      }
+    })
+  },
+  45458: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => IP,
+      f: () => lP,
+      h: () => wP
+    });
+    var AP = RP(39927),
+      fP = RP(4070),
+      sP = RP(4063),
+      SP = RP(4067);
+
+    function GP(PP) {
+      return (0, fP.e)() || AP.h.includes(PP)
+    }
+
+    function lP(PP, JP) {
+      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, fP.e)() || (0, AP.g)(PP, JP, RP)
+    }
+
+    function wP(PP, JP) {
+      return JP === SP.nb || (0, sP.g)(JP) || ("all" === PP || PP.includes(JP)) && GP(JP)
+    }
+    const IP = {
+      writes: !0,
+      ui: !0,
+      disabledScopes: [],
+      releasedSets: (0, fP.e)() ? "all" : [],
+      reason: "",
+      by: "",
+      changedAtMs: 0
+    };
+    new Set(Object.keys(IP)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+  },
+  45450: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => zP
+    });
+    var AP = RP(151),
+      fP = RP(45458),
+      sP = RP(4063),
+      SP = RP(39921),
+      GP = RP(4067);
+
+    function lP(PP) {
+      return (0, GP.kb)(PP, Number.POSITIVE_INFINITY)
+    }
+
+    function wP(PP) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lP(PP)).reduce(((JP, RP) => JP + (0, GP.hb)(PP.achievements[RP])), 0)
+    }
+
+    function IP(PP, JP, RP) {
+      return lP(PP).filter((AP => {
+        const fP = PP.achievements[AP].progress;
+        return (null === fP || void 0 === fP ? void 0 : fP.counter) === JP && fP.target > RP
+      }))
+    }
+
+    function gP(PP) {
+      const JP = JP => (0, fP.f)(PP.scope, JP),
+        RP = JP => (0, fP.f)(PP.scope, JP, "counter");
+      return Object.keys(PP.achievements).every(JP) && Object.keys(PP.counters).every(RP) ? PP : {
+        ...PP,
+        achievements: (0, AP.k)(PP.achievements, JP),
+        counters: (0, AP.k)(PP.counters, RP)
+      }
+    }
+    class jP {
+      constructor(PP, JP) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = PP => (0, sP.g)(PP) || null !== this.shown.getAchievementSet(PP), this.isKeyShown = PP => {
+          var JP;
+          const RP = null === (JP = (0, sP.i)(PP)) || void 0 === JP ? void 0 : JP.scope;
+          return void 0 !== RP && ((0, sP.g)(RP) || null !== this.shown.getDefinition(PP))
+        }, this.isCounterShown = PP => {
+          const JP = (0, sP.i)(PP);
+          if (!JP) return !1;
+          if ((0, sP.g)(JP.scope)) return !0;
+          const RP = this.shown.getAchievementSet(JP.scope);
+          return null !== RP && Object.hasOwn(RP.counters, JP.name)
+        };
+        const RP = PP.sets.filter((RP => RP !== PP.globalSet && (0, fP.h)(JP, RP.scope))).map(gP),
+          AP = function(PP, JP) {
+            const RP = JP.reduce(((PP, JP) => PP + lP(JP).length), 0),
+              AP = JP.filter((PP => lP(PP).length > 0)).length,
+              fP = [...IP(PP, "achievements_unlocked", RP), ...IP(PP, "games_mastered", AP)],
+              sP = lP(PP).flatMap((JP => {
+                const RP = PP.achievements[JP].progress;
+                return "achievement_xp" === (null === RP || void 0 === RP ? void 0 : RP.counter) ? [{
+                  id: JP,
+                  target: RP.target
+                }] : []
+              })).sort(((PP, JP) => PP.target - JP.target)),
+              SP = lP(PP).filter((PP => !fP.includes(PP) && !sP.some((JP => JP.id === PP))));
+            let gP = wP(PP, SP) + JP.reduce(((PP, JP) => PP + wP(JP)), 0),
+              jP = 0;
+            for (; jP < sP.length && sP[jP].target <= gP;) gP += (0, GP.hb)(PP.achievements[sP[jP].id]), jP++;
+            if (fP.push(...sP.slice(jP).map((PP => PP.id))), 0 === fP.length) return PP;
+            const vP = {
+              ...PP.achievements
+            };
+            for (const GP of fP) delete vP[GP];
+            return {
+              ...PP,
+              achievements: vP
+            }
+          }(gP(PP.globalSet), RP),
+          jP = [AP, ...RP],
+          vP = jP.length === PP.sets.length && jP.every((JP => PP.sets.includes(JP)));
+        this.shown = vP ? PP : new SP.e(jP), this.scopes = jP.map((PP => {
+          let {
+            scope: JP
+          } = PP;
+          return JP
+        }))
+      }
+    }
+    const vP = new WeakMap,
+      yP = 16;
+
+    function zP(PP, JP) {
+      const RP = "all" === JP ? "*" : [...JP].sort().join(",");
+      let AP = vP.get(PP);
+      AP || (AP = new Map, vP.set(PP, AP));
+      let fP = AP.get(RP);
+      return fP || (AP.size >= yP && AP.clear(), fP = new jP(PP, JP), AP.set(RP, fP)), fP
+    }
+  },
+  45467: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => GP
+    });
+    var AP = RP(4063),
+      fP = RP(4067);
+
+    function sP(PP, JP) {
+      var RP, sP;
+      const SP = (0, AP.i)(JP),
+        GP = SP && PP.getAchievementSet(SP.scope),
+        lP = null === (RP = PP.getDefinition(JP)) || void 0 === RP || null === (sP = RP.progress) || void 0 === sP ? void 0 : sP.counter;
+      return GP && void 0 !== lP ? (0, fP.cb)(GP, lP).map((PP => (0, AP.d)(GP.scope, PP))) : []
+    }
+
+    function SP(PP, JP, RP) {
+      const AP = PP.indexOf(JP);
+      return AP >= 0 && AP < PP.indexOf(RP) ? RP : JP
+    }
+
+    function GP(PP, JP, RP) {
+      const AP = sP(PP, JP),
+        fP = RP.map((PP => SP(AP, PP, JP)));
+      return [...new Set(fP)]
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

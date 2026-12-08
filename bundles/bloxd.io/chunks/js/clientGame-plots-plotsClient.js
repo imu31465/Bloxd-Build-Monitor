@@ -1,841 +1,841 @@
 export const id = 28;
 export const ids = [28];
 export const modules = {
-  40193: (xx, px, gx) => {
-    gx.d(px, {
-      c: () => Ix,
-      g: () => vx,
-      i: () => wx,
-      l: () => Yx,
-      p: () => ax,
-      r: () => dx,
-      s: () => cx
+  40473: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => pP,
+      f: () => LP,
+      g: () => vP,
+      j: () => ZP,
+      l: () => jP,
+      m: () => HP,
+      n: () => xP
     });
-    var Zx = gx(36926),
-      Px = gx(3903),
-      Ux = gx(3911),
-      bx = gx(11056),
-      Fx = gx(1764),
-      fx = gx(39751),
-      zx = gx(74),
-      kx = gx(92),
-      sx = gx(1526);
+    var AP = RP(37095),
+      fP = RP(3902),
+      sP = RP(3904),
+      SP = RP(11053),
+      GP = RP(1781),
+      lP = RP(39959),
+      wP = RP(71),
+      IP = RP(93),
+      gP = RP(1536);
 
-    function ax() {
-      var xx;
-      return (0, Fx.h)(Px.i, (0, Px.E)()), (0, sx.jsx)(sx.Fragment, {
-        children: null === (xx = (0, Px.E)()) || void 0 === xx ? void 0 : xx.content
+    function jP() {
+      var PP;
+      return (0, GP.l)(fP.h, (0, fP.D)()), (0, gP.jsx)(gP.Fragment, {
+        children: null === (PP = (0, fP.D)()) || void 0 === PP ? void 0 : PP.content
       })
     }
 
-    function wx(xx) {
-      var px;
+    function vP(PP) {
+      var JP;
       let {
-        show: gx
-      } = xx;
-      (0, Fx.h)(Px.i, (0, Px.E)());
-      const fx = null === (px = (0, Px.E)()) || void 0 === px ? void 0 : px.menu;
-      return (0, zx.useEffect)((() => {
-        var xx;
-        gx || (null === fx || void 0 === fx || null === (xx = fx.onClose) || void 0 === xx || xx.call(fx), (0, Ux.o)())
-      }), [gx, fx]), (0, zx.useEffect)((() => gx ? (0, bx.f)(Ux.r, Ux.c) : void 0), [gx]), (0, sx.jsx)(Zx.b, {
-        showing: gx,
+        show: RP
+      } = PP;
+      (0, GP.l)(fP.h, (0, fP.D)());
+      const lP = null === (JP = (0, fP.D)()) || void 0 === JP ? void 0 : JP.menu;
+      return (0, wP.useEffect)((() => {
+        var PP;
+        RP || (null === lP || void 0 === lP || null === (PP = lP.onClose) || void 0 === PP || PP.call(lP), (0, sP.v)())
+      }), [RP, lP]), (0, wP.useEffect)((() => RP ? (0, SP.e)(sP.C, sP.g) : void 0), [RP]), (0, gP.jsx)(AP.e, {
+        showing: RP,
         globallyUniqueKey: "clientGameMenu",
-        children: null === fx || void 0 === fx ? void 0 : fx.content
+        children: null === lP || void 0 === lP ? void 0 : lP.content
       })
     }
-    const Nx = new Map;
+    const yP = new Map;
 
-    function lx(xx) {
-      let px = Nx.get(xx);
-      return px || (px = new fx.d, Nx.set(xx, px)), px
+    function zP(PP) {
+      let JP = yP.get(PP);
+      return JP || (JP = new lP.b, yP.set(PP, JP)), JP
     }
 
-    function Ix(xx) {
+    function pP(PP) {
       let {
-        placement: px = "bottom"
-      } = xx;
-      const gx = (0, zx.useRef)(null);
-      return (0, zx.useLayoutEffect)((() => lx(px).claim(gx.current)), [px]), (0, sx.jsx)("div", {
-        ref: gx,
-        id: `clientGameHud-${px}`,
+        placement: JP = "bottom"
+      } = PP;
+      const RP = (0, wP.useRef)(null);
+      return (0, wP.useLayoutEffect)((() => zP(JP).claim(RP.current)), [JP]), (0, gP.jsx)("div", {
+        ref: RP,
+        id: `clientGameHud-${JP}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function cx(xx) {
-      return (0, fx.g)(lx(xx))
+    function xP(PP) {
+      return (0, lP.c)(zP(PP))
     }
 
-    function vx(xx) {
+    function LP(PP) {
       let {
-        children: px,
-        placement: gx = "bottom"
-      } = xx;
-      const Zx = cx(gx);
-      return Zx ? (0, kx.createPortal)(px, Zx) : null
+        children: JP,
+        placement: RP = "bottom"
+      } = PP;
+      const AP = xP(RP);
+      return AP ? (0, IP.createPortal)(JP, AP) : null
     }
-    const dx = new fx.d;
+    const HP = new lP.b;
 
-    function Yx() {
-      const xx = (0, fx.g)(dx);
-      return (0, sx.jsx)("div", {
+    function ZP() {
+      const PP = (0, lP.c)(HP);
+      return (0, gP.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === xx ? void 0 : {
-          "--top-hud-floor": `${xx}px`
+        style: null === PP ? void 0 : {
+          "--top-hud-floor": `${PP}px`
         },
-        children: (0, sx.jsx)(Ix, {
+        children: (0, gP.jsx)(pP, {
           placement: "topCentre"
         })
       })
     }
   },
-  36926: (xx, px, gx) => {
-    gx.d(px, {
-      b: () => Ux
+  37095: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => sP
     });
-    var Zx = gx(6098),
-      Px = gx(6105);
+    var AP = RP(6171),
+      fP = RP(6177);
 
-    function Ux(xx) {
+    function sP(PP) {
       let {
-        children: px,
-        showing: gx,
-        globallyUniqueKey: Ux,
-        alwaysMountChildren: bx = !1,
-        doGameplayStartStopOnShow: Fx = !0,
-        keepsMovement: fx = !1
-      } = xx;
-      return (0, Px.b)(!0, gx, Ux, fx), (0, Zx.c)(Fx, gx), gx || bx ? px : null
+        children: JP,
+        showing: RP,
+        globallyUniqueKey: sP,
+        alwaysMountChildren: SP = !1,
+        doGameplayStartStopOnShow: GP = !0,
+        keepsMovement: lP = !1
+      } = PP;
+      return (0, fP.e)(!0, RP, sP, lP), (0, AP.c)(GP, RP), RP || SP ? JP : null
     }
   },
-  40446: (xx, px, gx) => {
-    gx.d(px, {
-      e: () => ox,
-      f: () => hx,
-      j: () => nx,
-      n: () => Nx
+  40769: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => hP,
+      f: () => DP,
+      g: () => TP,
+      i: () => yP
     });
-    var Zx = gx(1352),
-      Px = gx.n(Zx),
-      Ux = gx(74),
-      bx = gx(92),
-      Fx = gx(1666),
-      fx = gx(1770),
-      zx = gx(1662),
-      kx = gx(1511),
-      sx = gx(1429),
-      ax = gx(40455),
-      wx = gx(1526);
+    var AP = RP(1337),
+      fP = RP.n(AP),
+      sP = RP(71),
+      SP = RP(93),
+      GP = RP(1681),
+      lP = RP(1784),
+      wP = RP(1673),
+      IP = RP(1521),
+      gP = RP(1442),
+      jP = RP(40771),
+      vP = RP(1536);
 
-    function Nx(xx) {
-      const [px, gx] = (0, Ux.useState)((() => (0, ax.m)(xx)));
-      return (0, Ux.useEffect)((() => (gx((0, ax.m)(xx)), (0, ax.P)((() => {
-        gx((0, ax.m)(xx))
-      })))), [xx]), px
+    function yP(PP) {
+      const [JP, RP] = (0, sP.useState)((() => (0, jP.o)(PP)));
+      return (0, sP.useEffect)((() => (RP((0, jP.o)(PP)), (0, jP.J)((() => {
+        RP((0, jP.o)(PP))
+      })))), [PP]), JP
     }
 
-    function lx(xx, px) {
-      "function" === typeof xx ? xx(px) : xx && (xx.current = px)
+    function zP(PP, JP) {
+      "function" === typeof PP ? PP(JP) : PP && (PP.current = JP)
     }
 
-    function Ix(xx) {
+    function pP(PP) {
       let {
-        tutorial: px,
-        step: gx,
-        enabled: Zx = !0
-      } = xx;
-      const Px = Nx(px);
-      return Zx && Px === gx
+        tutorial: JP,
+        step: RP,
+        enabled: AP = !0
+      } = PP;
+      const fP = yP(JP);
+      return AP && fP === RP
     }
 
-    function cx(xx, px) {
-      const gx = (0, ax.q)(xx),
-        Zx = gx.indexOf(px);
-      return !gx.slice(Zx + 1).some((px => (0, ax.z)(xx, px)))
+    function xP(PP, JP) {
+      const RP = (0, jP.q)(PP),
+        AP = RP.indexOf(JP);
+      return !RP.slice(AP + 1).some((JP => (0, jP.x)(PP, JP)))
     }
 
-    function vx(xx, px, gx, Zx) {
+    function LP(PP, JP, RP, AP) {
       let {
-        tutorial: Px,
-        step: Ux,
-        waitForClick: bx = !1,
-        onPrevious: Fx
-      } = xx;
-      const fx = px && (0, ax.v)(Px, Ux),
-        zx = px && !cx(Px, Ux),
-        sx = bx ? Zx : gx;
-      let wx = null;
-      fx ? wx = () => {
-        null === Fx || void 0 === Fx || Fx(), (0, ax.u)(Px, Ux)
-      } : zx && (wx = () => {
-        (0, ax.i)(Px)
-      }), (0, kx.s)("popup", null !== sx && void 0 !== sx ? sx : gx, wx, px && null !== sx, null, fx ? void 0 : "controller:menusSkipTutorial")
+        tutorial: fP,
+        step: sP,
+        waitForClick: SP = !1,
+        onPrevious: GP
+      } = PP;
+      const lP = JP && (0, jP.v)(fP, sP),
+        wP = JP && !xP(fP, sP),
+        gP = SP ? AP : RP;
+      let vP = null;
+      lP ? vP = () => {
+        null === GP || void 0 === GP || GP(), (0, jP.s)(fP, sP)
+      } : wP && (vP = () => {
+        (0, jP.k)(fP)
+      }), (0, IP.t)("popup", null !== gP && void 0 !== gP ? gP : RP, vP, JP && null !== gP, null, lP ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function dx(xx) {
+    function HP(PP) {
       let {
-        tutorial: px,
-        step: gx,
-        text: Zx,
-        waitForClick: Px = !1,
-        onPrevious: Ux
-      } = xx;
+        tutorial: JP,
+        step: RP,
+        text: AP,
+        waitForClick: fP = !1,
+        onPrevious: sP
+      } = PP;
       const {
-        t: bx
-      } = (0, sx.D)(), Fx = cx(px, gx);
-      return (0, wx.jsxs)(wx.Fragment, {
-        children: [(0, wx.jsx)("div", {
+        t: SP
+      } = (0, gP.A)(), GP = xP(JP, RP);
+      return (0, vP.jsxs)(vP.Fragment, {
+        children: [(0, vP.jsx)("div", {
           className: "TutorialStepText",
-          children: Zx
-        }), (0, wx.jsxs)("div", {
+          children: AP
+        }), (0, vP.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, ax.v)(px, gx) && (0, wx.jsx)(fx.j, {
+          children: [(0, jP.v)(JP, RP) && (0, vP.jsx)(lP.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === Ux || void 0 === Ux || Ux(), (0, ax.u)(px, gx)
+              null === sP || void 0 === sP || sP(), (0, jP.s)(JP, RP)
             },
-            children: bx("tutorial:back")
-          }), !Px && (0, wx.jsx)(fx.g, {
+            children: SP("tutorial:back")
+          }), !fP && (0, vP.jsx)(lP.c, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, ax.f)(gx)
+              (0, jP.e)(RP)
             },
             padDefaultFocus: !0,
-            children: bx(Fx ? "tutorial:done" : "tutorial:next")
-          }), !Fx && (0, wx.jsx)(fx.j, {
+            children: SP(GP ? "tutorial:done" : "tutorial:next")
+          }), !GP && (0, vP.jsx)(lP.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, ax.i)(px)
+              (0, jP.k)(JP)
             },
-            children: bx("tutorial:skip")
+            children: SP("tutorial:skip")
           })]
         })]
       })
     }
-    const Yx = 6;
+    const ZP = 6;
 
-    function qx(xx) {
+    function nP(PP) {
       let {
-        rect: px,
-        margin: gx
-      } = xx;
-      const Zx = Math.max(0, px.top - gx),
-        Px = px.bottom + gx,
-        Ux = Math.max(0, px.left - gx),
-        bx = px.right + gx;
-      return (0, wx.jsxs)(wx.Fragment, {
-        children: [(0, wx.jsx)("div", {
+        rect: JP,
+        margin: RP
+      } = PP;
+      const AP = Math.max(0, JP.top - RP),
+        fP = JP.bottom + RP,
+        sP = Math.max(0, JP.left - RP),
+        SP = JP.right + RP;
+      return (0, vP.jsxs)(vP.Fragment, {
+        children: [(0, vP.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: Zx
+            height: AP
           }
-        }), (0, wx.jsx)("div", {
+        }), (0, vP.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Px,
+            top: fP,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, wx.jsx)("div", {
+        }), (0, vP.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Zx,
+            top: AP,
             left: 0,
-            width: Ux,
-            height: Px - Zx
+            width: sP,
+            height: fP - AP
           }
-        }), (0, wx.jsx)("div", {
+        }), (0, vP.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Zx,
-            left: bx,
+            top: AP,
+            left: SP,
             right: 0,
-            height: Px - Zx
+            height: fP - AP
           }
         })]
       })
     }
 
-    function hx(xx) {
+    function DP(PP) {
       let {
-        target: px,
-        placement: gx,
-        boxRef: Zx,
-        className: fx,
-        spotlight: kx = !0,
-        spotlightMargin: sx = Yx,
-        children: ax
-      } = xx;
+        target: JP,
+        placement: RP,
+        boxRef: AP,
+        className: lP,
+        spotlight: IP = !0,
+        spotlightMargin: gP = ZP,
+        children: jP
+      } = PP;
       const {
-        getArrowProps: Nx,
-        getTooltipProps: lx,
-        setTooltipRef: Ix,
-        setTriggerRef: cx,
-        update: vx
-      } = (0, Fx.e)({
-        placement: gx,
+        getArrowProps: yP,
+        getTooltipProps: zP,
+        setTooltipRef: pP,
+        setTriggerRef: xP,
+        update: LP
+      } = (0, GP.d)({
+        placement: RP,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, sx]
+        offset: [0, gP]
       });
-      (0, Ux.useLayoutEffect)((() => {
-        cx(px)
-      }), [px, cx]);
-      const dx = function(xx, px) {
-        const [gx, Zx] = (0, Ux.useState)(null);
-        return (0, Ux.useEffect)((() => {
-          if (!px || !xx) return void Zx(null);
-          let gx = 0,
-            Px = null;
-          const Ux = () => {
-            const px = xx.getBoundingClientRect();
-            Px && px.left === Px.left && px.top === Px.top && px.width === Px.width && px.height === Px.height || (Px = px, Zx(px)), gx = requestAnimationFrame(Ux)
+      (0, sP.useLayoutEffect)((() => {
+        xP(JP)
+      }), [JP, xP]);
+      const HP = function(PP, JP) {
+        const [RP, AP] = (0, sP.useState)(null);
+        return (0, sP.useEffect)((() => {
+          if (!JP || !PP) return void AP(null);
+          let RP = 0,
+            fP = null;
+          const sP = () => {
+            const JP = PP.getBoundingClientRect();
+            fP && JP.left === fP.left && JP.top === fP.top && JP.width === fP.width && JP.height === fP.height || (fP = JP, AP(JP)), RP = requestAnimationFrame(sP)
           };
-          return Ux(), () => {
-            cancelAnimationFrame(gx)
+          return sP(), () => {
+            cancelAnimationFrame(RP)
           }
-        }), [xx, px]), gx
-      }(px, kx);
-      (0, Ux.useEffect)((() => {
-        null === vx || void 0 === vx || vx()
-      }), [dx, vx]), (0, Ux.useEffect)((() => {
-        if (kx || !px || !vx) return;
-        const xx = new ResizeObserver((() => {
-          vx()
+        }), [PP, JP]), RP
+      }(JP, IP);
+      (0, sP.useEffect)((() => {
+        null === LP || void 0 === LP || LP()
+      }), [HP, LP]), (0, sP.useEffect)((() => {
+        if (IP || !JP || !LP) return;
+        const PP = new ResizeObserver((() => {
+          LP()
         }));
-        return xx.observe(px), px.parentElement && xx.observe(px.parentElement), () => {
-          xx.disconnect()
+        return PP.observe(JP), JP.parentElement && PP.observe(JP.parentElement), () => {
+          PP.disconnect()
         }
-      }), [px, kx, vx]), (0, Ux.useEffect)((() => {
-        kx && (null === px || void 0 === px || px.scrollIntoView({
+      }), [JP, IP, LP]), (0, sP.useEffect)((() => {
+        IP && (null === JP || void 0 === JP || JP.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [px, kx]);
-      const hx = (0, Ux.useCallback)((xx => {
-        Ix(xx), Zx && (Zx.current = xx)
-      }), [Ix, Zx]);
-      return (0, bx.createPortal)((0, wx.jsxs)(wx.Fragment, {
-        children: [dx && (0, wx.jsx)(qx, {
-          rect: dx,
-          margin: sx
-        }), (0, wx.jsxs)("div", {
-          ref: hx,
-          ...lx({
-            className: Px()("tooltip-container SmallTextLight TutorialStep", fx)
+      }), [JP, IP]);
+      const DP = (0, sP.useCallback)((PP => {
+        pP(PP), AP && (AP.current = PP)
+      }), [pP, AP]);
+      return (0, SP.createPortal)((0, vP.jsxs)(vP.Fragment, {
+        children: [HP && (0, vP.jsx)(nP, {
+          rect: HP,
+          margin: gP
+        }), (0, vP.jsxs)("div", {
+          ref: DP,
+          ...zP({
+            className: fP()("tooltip-container SmallTextLight TutorialStep", lP)
           }),
-          children: [ax, (0, wx.jsx)("div", {
-            ...Nx({
+          children: [jP, (0, vP.jsx)("div", {
+            ...yP({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, zx.k)())
+      }), (0, wP.o)())
     }
-    const nx = (0, Ux.forwardRef)((function(xx, px) {
+    const TP = (0, sP.forwardRef)((function(PP, JP) {
       let {
-        placement: gx = "right",
-        children: Zx,
-        ...Px
-      } = xx;
-      const bx = Ix(Px),
-        Fx = (0, Ux.useRef)(null),
-        fx = (0, Ux.useRef)(null);
-      vx(Px, bx, Fx, fx);
-      const [zx, kx] = (0, Ux.useState)(null), sx = Zx.ref, ax = (0, Ux.useCallback)((xx => {
-        fx.current = xx, kx(xx), lx(px, xx), lx(sx, xx)
-      }), [px, sx]);
-      return (0, wx.jsxs)(wx.Fragment, {
-        children: [(0, Ux.cloneElement)(Zx, {
-          ref: ax
-        }), bx && (0, wx.jsx)(hx, {
-          target: zx,
-          placement: gx,
-          boxRef: Fx,
-          children: (0, wx.jsx)(dx, {
-            ...Px
+        placement: RP = "right",
+        children: AP,
+        ...fP
+      } = PP;
+      const SP = pP(fP),
+        GP = (0, sP.useRef)(null),
+        lP = (0, sP.useRef)(null);
+      LP(fP, SP, GP, lP);
+      const [wP, IP] = (0, sP.useState)(null), gP = AP.ref, jP = (0, sP.useCallback)((PP => {
+        lP.current = PP, IP(PP), zP(JP, PP), zP(gP, PP)
+      }), [JP, gP]);
+      return (0, vP.jsxs)(vP.Fragment, {
+        children: [(0, sP.cloneElement)(AP, {
+          ref: jP
+        }), SP && (0, vP.jsx)(DP, {
+          target: wP,
+          placement: RP,
+          boxRef: GP,
+          children: (0, vP.jsx)(HP, {
+            ...fP
           })
         })]
       })
     }));
 
-    function ox(xx) {
-      const px = Ix(xx),
-        gx = (0, Ux.useRef)(null);
-      return vx(xx, px, gx, null), px ? (0, bx.createPortal)((0, wx.jsx)("div", {
+    function hP(PP) {
+      const JP = pP(PP),
+        RP = (0, sP.useRef)(null);
+      return LP(PP, JP, RP, null), JP ? (0, SP.createPortal)((0, vP.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, wx.jsx)("div", {
-          ref: gx,
+        children: (0, vP.jsx)("div", {
+          ref: RP,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, wx.jsx)(dx, {
-            ...xx
+          children: (0, vP.jsx)(HP, {
+            ...PP
           })
         })
-      }), (0, zx.k)()) : null
+      }), (0, wP.o)()) : null
     }
   },
-  37116: (xx, px, gx) => {
-    gx.d(px, {
-      c: () => fx,
-      f: () => zx,
-      i: () => kx,
-      m: () => sx,
-      p: () => ax,
-      q: () => dx
+  37305: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => lP,
+      h: () => wP,
+      l: () => IP,
+      o: () => gP,
+      r: () => jP,
+      s: () => HP
     });
-    var Zx = gx(74),
-      Px = gx(4462),
-      Ux = gx(3995),
-      bx = gx(32),
-      Fx = gx(5741);
-    const fx = 8,
-      zx = "InGameHeaderContainer",
-      kx = "TopRightElements",
-      sx = "TopRightAlerts";
+    var AP = RP(71),
+      fP = RP(4486),
+      sP = RP(4003),
+      SP = RP(23),
+      GP = RP(5817);
+    const lP = 8,
+      wP = "InGameHeaderContainer",
+      IP = "TopRightElements",
+      gP = "TopRightAlerts";
 
-    function ax(xx) {
-      const [px] = (0, Px.c)(), [gx, Ux] = (0, Zx.useState)(!1);
-      return (0, Zx.useLayoutEffect)((() => {
-        if (!xx) return;
-        const px = document.querySelector(`.${zx}`),
-          gx = document.querySelector(`.${kx}`),
-          Zx = () => {
-            const Zx = xx.getBoundingClientRect(),
-              Px = px ? px.getBoundingClientRect().right : 0,
-              bx = gx ? gx.getBoundingClientRect().left : window.innerWidth,
-              Fx = Zx.left < Px + fx,
-              zx = Zx.right > bx - fx;
-            Ux(Fx || zx)
+    function jP(PP) {
+      const [JP] = (0, fP.d)(), [RP, sP] = (0, AP.useState)(!1);
+      return (0, AP.useLayoutEffect)((() => {
+        if (!PP) return;
+        const JP = document.querySelector(`.${wP}`),
+          RP = document.querySelector(`.${IP}`),
+          AP = () => {
+            const AP = PP.getBoundingClientRect(),
+              fP = JP ? JP.getBoundingClientRect().right : 0,
+              SP = RP ? RP.getBoundingClientRect().left : window.innerWidth,
+              GP = AP.left < fP + lP,
+              wP = AP.right > SP - lP;
+            sP(GP || wP)
           };
-        Zx();
-        const Px = new ResizeObserver(Zx);
-        return Px.observe(xx), px && Px.observe(px), gx && Px.observe(gx), () => {
-          Px.disconnect()
+        AP();
+        const fP = new ResizeObserver(AP);
+        return fP.observe(PP), JP && fP.observe(JP), RP && fP.observe(RP), () => {
+          fP.disconnect()
         }
-      }), [xx, px]), gx
+      }), [PP, JP]), RP
     }
-    const wx = `.InGameUi .${zx}`,
-      Nx = [wx, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      lx = `.InGameUi .${kx}`,
-      Ix = `${lx} .${Fx.d}`,
-      cx = 1e3,
-      vx = {
+    const vP = `.InGameUi .${wP}`,
+      yP = [vP, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      zP = `.InGameUi .${IP}`,
+      pP = `${zP} .${GP.c}`,
+      xP = 1e3,
+      LP = {
         top: null,
         bottom: null,
         belowToasts: null
       };
 
-    function dx(xx) {
-      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx,
-        gx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Px = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [Fx, zx] = (0, Zx.useState)(vx), kx = (0, Zx.useRef)(null);
-      return (0, Zx.useLayoutEffect)((() => {
-        if (!xx) return;
-        const Zx = new ResizeObserver((() => {
-          Yx()
+    function HP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PP,
+        RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        fP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [GP, wP] = (0, AP.useState)(LP), IP = (0, AP.useRef)(null);
+      return (0, AP.useLayoutEffect)((() => {
+        if (!PP) return;
+        const AP = new ResizeObserver((() => {
+          ZP()
         }));
-        Zx.observe(xx), px && px !== xx && Zx.observe(px);
-        let Fx = [],
-          ax = null;
+        AP.observe(PP), JP && JP !== PP && AP.observe(JP);
+        let GP = [],
+          jP = null;
 
-        function vx(xx, px, gx) {
-          zx((Zx => Zx.top === xx && Zx.bottom === px && Zx.belowToasts === gx ? Zx : {
-            top: xx,
-            bottom: px,
-            belowToasts: gx
+        function LP(PP, JP, RP) {
+          wP((AP => AP.top === PP && AP.bottom === JP && AP.belowToasts === RP ? AP : {
+            top: PP,
+            bottom: JP,
+            belowToasts: RP
           }))
         }
 
-        function dx(xx) {
-          var gx, Zx;
-          const Px = null !== (gx = null === px || void 0 === px || null === (Zx = px.offsetParent) || void 0 === Zx ? void 0 : Zx.getBoundingClientRect().top) && void 0 !== gx ? gx : 0;
-          return Math.ceil(xx + fx / 2) - Math.round(Px)
+        function HP(PP) {
+          var RP, AP;
+          const fP = null !== (RP = null === JP || void 0 === JP || null === (AP = JP.offsetParent) || void 0 === AP ? void 0 : AP.getBoundingClientRect().top) && void 0 !== RP ? RP : 0;
+          return Math.ceil(PP + lP / 2) - Math.round(fP)
         }
 
-        function Yx() {
-          var px;
-          const Ux = xx.getBoundingClientRect(),
-            bx = Math.ceil(Ux.bottom),
-            zx = function() {
-              var xx, px;
-              const gx = Nx.map((xx => document.querySelector(xx))).filter((xx => null !== xx));
-              ax = Px ? document.querySelector(Ix) : null;
-              const Ux = null === (xx = ax) || void 0 === xx ? void 0 : xx.closest(lx),
-                bx = null === (px = ax) || void 0 === px ? void 0 : px.closest(`.${sx}`),
-                fx = ax && Ux && bx ? [...gx, ax, Ux, bx] : gx;
-              for (const Px of fx) Fx.includes(Px) || Zx.observe(Px);
-              for (const Px of Fx) fx.includes(Px) || Zx.unobserve(Px);
-              return Fx = fx, gx
+        function ZP() {
+          var JP;
+          const sP = PP.getBoundingClientRect(),
+            SP = Math.ceil(sP.bottom),
+            wP = function() {
+              var PP, JP;
+              const RP = yP.map((PP => document.querySelector(PP))).filter((PP => null !== PP));
+              jP = fP ? document.querySelector(pP) : null;
+              const sP = null === (PP = jP) || void 0 === PP ? void 0 : PP.closest(zP),
+                SP = null === (JP = jP) || void 0 === JP ? void 0 : JP.closest(`.${gP}`),
+                lP = jP && sP && SP ? [...RP, jP, sP, SP] : RP;
+              for (const fP of lP) GP.includes(fP) || AP.observe(fP);
+              for (const fP of GP) lP.includes(fP) || AP.unobserve(fP);
+              return GP = lP, RP
             }(),
-            kx = function(xx) {
-              if (!ax) return null;
-              const px = ax.getBoundingClientRect();
-              return px.height <= 0 ? null : Array.from(ax.querySelectorAll(".NotificationToast")).some((px => {
-                const gx = px.getBoundingClientRect();
-                return gx.width > 0 && xx.left < gx.right + fx && xx.right > gx.left - fx
-              })) ? dx(px.bottom) : null
-            }(Ux),
-            cx = zx.filter((xx => {
-              const px = xx.getBoundingClientRect();
-              return px.width > 0 && px.height > 0 && Ux.left < px.right + fx && Ux.right > px.left - fx
+            IP = function(PP) {
+              if (!jP) return null;
+              const JP = jP.getBoundingClientRect();
+              return JP.height <= 0 ? null : Array.from(jP.querySelectorAll(".NotificationToast")).some((JP => {
+                const RP = JP.getBoundingClientRect();
+                return RP.width > 0 && PP.left < RP.right + lP && PP.right > RP.left - lP
+              })) ? HP(JP.bottom) : null
+            }(sP),
+            xP = wP.filter((PP => {
+              const JP = PP.getBoundingClientRect();
+              return JP.width > 0 && JP.height > 0 && sP.left < JP.right + lP && sP.right > JP.left - lP
             }));
-          if (0 === cx.length && !gx) return void vx(null, bx, kx);
-          const Yx = zx.find((xx => xx.matches(wx)));
-          vx(dx(Math.max(null !== (px = null === Yx || void 0 === Yx ? void 0 : Yx.getBoundingClientRect().bottom) && void 0 !== px ? px : 0, ...cx.map((xx => xx.getBoundingClientRect().bottom)))), bx, kx)
+          if (0 === xP.length && !RP) return void LP(null, SP, IP);
+          const ZP = wP.find((PP => PP.matches(vP)));
+          LP(HP(Math.max(null !== (JP = null === ZP || void 0 === ZP ? void 0 : ZP.getBoundingClientRect().bottom) && void 0 !== JP ? JP : 0, ...xP.map((PP => PP.getBoundingClientRect().bottom)))), SP, IP)
         }
-        kx.current = Yx;
-        const qx = setInterval(Yx, cx);
-        Yx(), window.addEventListener("resize", Yx);
-        const hx = (0, bx.n)(Ux.h, Yx);
+        IP.current = ZP;
+        const nP = setInterval(ZP, xP);
+        ZP(), window.addEventListener("resize", ZP);
+        const DP = (0, SP.o)(sP.f, ZP);
         return () => {
-          kx.current = null, Zx.disconnect(), clearInterval(qx), window.removeEventListener("resize", Yx), hx()
+          IP.current = null, AP.disconnect(), clearInterval(nP), window.removeEventListener("resize", ZP), DP()
         }
-      }), [xx, px, gx, Px]), (0, Zx.useLayoutEffect)((() => {
-        var xx;
-        null === (xx = kx.current) || void 0 === xx || xx.call(kx)
-      }), [Fx.top, Fx.belowToasts]), Fx
+      }), [PP, JP, RP, fP]), (0, AP.useLayoutEffect)((() => {
+        var PP;
+        null === (PP = IP.current) || void 0 === PP || PP.call(IP)
+      }), [GP.top, GP.belowToasts]), GP
     }
   },
-  11287: (xx, px, gx) => {
-    gx.d(px, {
-      c: () => Px
+  11286: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => fP
     });
-    var Zx = gx(74);
+    var AP = RP(71);
 
-    function Px(xx, px) {
-      (0, Zx.useEffect)((() => {
-        var gx;
-        null === (gx = xx.current) || void 0 === gx || gx.toggleAttribute("inert", px)
-      }), [xx, px])
+    function fP(PP, JP) {
+      (0, AP.useEffect)((() => {
+        var RP;
+        null === (RP = PP.current) || void 0 === RP || RP.toggleAttribute("inert", JP)
+      }), [PP, JP])
     }
   },
-  41687: (xx, px, gx) => {
-    gx.d(px, {
-      A: () => Ux,
-      e: () => ax,
-      g: () => Zx,
-      h: () => kx,
-      k: () => Px,
-      n: () => bx,
-      r: () => Fx,
-      u: () => fx,
-      x: () => zx
+  41995: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => jP,
+      c: () => AP,
+      g: () => IP,
+      j: () => fP,
+      n: () => SP,
+      p: () => GP,
+      q: () => lP,
+      u: () => wP,
+      x: () => sP
     });
-    const Zx = 1.001,
-      Px = .501,
-      Ux = .025,
-      bx = .75,
-      Fx = .375,
-      fx = 1 - (1 - bx) / (1 - Fx);
+    const AP = 1.001,
+      fP = .501,
+      sP = .025,
+      SP = .75,
+      GP = .375,
+      lP = 1 - (1 - SP) / (1 - GP);
 
-    function zx(xx) {
-      return xx * (1 - Fx) / (1 - Fx * xx)
+    function wP(PP) {
+      return PP * (1 - GP) / (1 - GP * PP)
     }
-    const kx = .08,
-      sx = 4;
+    const IP = .08,
+      gP = 4;
 
-    function ax() {
-      const xx = Px,
-        px = Ux,
-        gx = xx - px / 2,
-        Zx = (2 * xx - 2 * px) / (2 * sx - 1),
-        bx = [];
-      for (const Px of [-gx, gx])
-        for (const Ux of [-gx, gx])
-          for (let gx = 0; gx < sx; gx++) {
-            const Fx = -xx + px + Zx * (2 * gx + .5);
-            bx.push([Zx, px, px, Fx, Px, Ux]), bx.push([px, Zx, px, Px, Fx, Ux]), bx.push([px, px, Zx, Px, Ux, Fx])
+    function jP() {
+      const PP = fP,
+        JP = sP,
+        RP = PP - JP / 2,
+        AP = (2 * PP - 2 * JP) / (2 * gP - 1),
+        SP = [];
+      for (const fP of [-RP, RP])
+        for (const sP of [-RP, RP])
+          for (let RP = 0; RP < gP; RP++) {
+            const GP = -PP + JP + AP * (2 * RP + .5);
+            SP.push([AP, JP, JP, GP, fP, sP]), SP.push([JP, AP, JP, fP, GP, sP]), SP.push([JP, JP, AP, fP, sP, GP])
           }
-      for (const Px of [-gx, gx])
-        for (const xx of [-gx, gx])
-          for (const Zx of [-gx, gx]) bx.push([px, px, px, Px, xx, Zx]);
-      return bx
+      for (const fP of [-RP, RP])
+        for (const PP of [-RP, RP])
+          for (const AP of [-RP, RP]) SP.push([JP, JP, JP, fP, PP, AP]);
+      return SP
     }
   },
-  11056: (xx, px, gx) => {
-    gx.d(px, {
-      b: () => Ux,
-      f: () => Px
+  11053: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => sP,
+      e: () => fP
     });
-    let Zx = null;
-    const Px = function(xx) {
-        const px = {
-          cycle: xx,
+    let AP = null;
+    const fP = function(PP) {
+        const JP = {
+          cycle: PP,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Zx = px, () => {
-          Zx === px && (Zx = null)
+        return AP = JP, () => {
+          AP === JP && (AP = null)
         }
       },
-      Ux = () => {
-        var xx;
-        return null !== (xx = Zx) && void 0 !== xx && xx.canCycle() ? Zx.cycle : null
+      sP = () => {
+        var PP;
+        return null !== (PP = AP) && void 0 !== PP && PP.canCycle() ? AP.cycle : null
       }
   },
-  42174: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => fx,
-      f: () => bx,
-      i: () => Fx,
-      k: () => zx,
-      o: () => sx,
-      r: () => ax,
-      v: () => kx
+  42461: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => lP,
+      f: () => SP,
+      i: () => GP,
+      k: () => wP,
+      m: () => gP,
+      o: () => jP,
+      r: () => IP
     });
-    const Zx = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      Px = [0, 1, 2, 0, 2, 3],
-      Ux = [4, 5];
+    const AP = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      fP = [0, 1, 2, 0, 2, 3],
+      sP = [4, 5];
 
-    function bx(xx, px, gx, Zx, Px) {
-      for (let bx = 0; bx < 6; bx++) Ux.includes(bx) === Px && wx(xx, px, gx, Zx, bx)
+    function SP(PP, JP, RP, AP, fP) {
+      for (let SP = 0; SP < 6; SP++) sP.includes(SP) === fP && vP(PP, JP, RP, AP, SP)
     }
 
-    function Fx(xx, px, gx, Zx) {
-      for (let Px = 0; Px < 6; Px++) wx(xx, px, gx, Zx, Px)
+    function GP(PP, JP, RP, AP) {
+      for (let fP = 0; fP < 6; fP++) vP(PP, JP, RP, AP, fP)
     }
 
-    function fx(xx, px, gx, Zx, Px) {
-      for (let Ux = 0; Ux < 3; Ux++) {
-        const [bx, fx] = [(Ux + 1) % 3, (Ux + 2) % 3];
-        for (const zx of [-1, 1])
-          for (const kx of [-1, 1]) {
-            const sx = [gx[0], gx[1], gx[2]];
-            sx[bx] += zx * Zx[bx] / 2, sx[fx] += kx * Zx[fx] / 2;
-            const ax = [Px, Px, Px];
-            ax[Ux] = Zx[Ux] + Px, Fx(xx, px, sx, ax)
+    function lP(PP, JP, RP, AP, fP) {
+      for (let sP = 0; sP < 3; sP++) {
+        const [SP, lP] = [(sP + 1) % 3, (sP + 2) % 3];
+        for (const wP of [-1, 1])
+          for (const IP of [-1, 1]) {
+            const gP = [RP[0], RP[1], RP[2]];
+            gP[SP] += wP * AP[SP] / 2, gP[lP] += IP * AP[lP] / 2;
+            const jP = [fP, fP, fP];
+            jP[sP] = AP[sP] + fP, GP(PP, JP, gP, jP)
           }
       }
     }
 
-    function zx(xx, px, gx, Ux, bx) {
-      for (let Fx = 0; Fx < 6; Fx++)
-        for (const fx of [0, 1]) {
-          const [zx, kx, sx] = [fx + 2, fx + 1, (fx + 3) % 4], ax = xx.length / 3;
-          for (const [px, Px] of [
-              [fx, kx],
-              [zx, kx],
-              [zx, sx],
-              [fx, sx]
+    function wP(PP, JP, RP, sP, SP) {
+      for (let GP = 0; GP < 6; GP++)
+        for (const lP of [0, 1]) {
+          const [wP, IP, gP] = [lP + 2, lP + 1, (lP + 3) % 4], jP = PP.length / 3;
+          for (const [JP, fP] of [
+              [lP, IP],
+              [wP, IP],
+              [wP, gP],
+              [lP, gP]
             ])
-            for (let fx = 0; fx < 3; fx++) {
-              const zx = Zx[3 * (4 * Fx + px) + fx],
-                kx = Zx[3 * (4 * Fx + Px) + fx];
-              xx.push((zx + (kx - zx) * bx) * Ux / 2 + gx[fx])
+            for (let lP = 0; lP < 3; lP++) {
+              const wP = AP[3 * (4 * GP + JP) + lP],
+                IP = AP[3 * (4 * GP + fP) + lP];
+              PP.push((wP + (IP - wP) * SP) * sP / 2 + RP[lP])
             }
-          for (const xx of Px) px.push(ax + xx)
+          for (const PP of fP) JP.push(jP + PP)
         }
     }
 
-    function kx(xx, px, gx) {
-      const Zx = [px[0] - xx[0], px[1] - xx[1], px[2] - xx[2]],
-        Px = [(xx[0] + px[0]) / 2, (xx[1] + px[1]) / 2, (xx[2] + px[2]) / 2],
-        Ux = [];
-      for (let bx = 0; bx < 3; bx++) {
-        const Fx = (bx + 1) % 3,
-          fx = (bx + 2) % 3;
-        for (const zx of [xx[Fx], px[Fx]])
-          for (const kx of [xx[fx], px[fx]]) {
-            const xx = [0, 0, 0],
-              px = [gx, gx, gx];
-            xx[bx] = Px[bx], px[bx] = Zx[bx] + gx, xx[Fx] = zx, xx[fx] = kx, Ux.push([xx, px])
+    function IP(PP, JP, RP) {
+      const AP = [JP[0] - PP[0], JP[1] - PP[1], JP[2] - PP[2]],
+        fP = [(PP[0] + JP[0]) / 2, (PP[1] + JP[1]) / 2, (PP[2] + JP[2]) / 2],
+        sP = [];
+      for (let SP = 0; SP < 3; SP++) {
+        const GP = (SP + 1) % 3,
+          lP = (SP + 2) % 3;
+        for (const wP of [PP[GP], JP[GP]])
+          for (const IP of [PP[lP], JP[lP]]) {
+            const PP = [0, 0, 0],
+              JP = [RP, RP, RP];
+            PP[SP] = fP[SP], JP[SP] = AP[SP] + RP, PP[GP] = wP, PP[lP] = IP, sP.push([PP, JP])
           }
       }
-      return Ux
+      return sP
     }
 
-    function sx(xx, px, gx) {
-      const Zx = px[0][0],
-        Px = [],
-        Ux = [];
-      for (const [bx, fx] of px) Fx(Px, Ux, [bx[0] - Zx[0], bx[1] - Zx[1], bx[2] - Zx[2]], fx);
-      return xx.createGameMesh({
-        positions: Px,
-        indices: Ux
-      }, gx, Zx)
+    function gP(PP, JP, RP) {
+      const AP = JP[0][0],
+        fP = [],
+        sP = [];
+      for (const [SP, lP] of JP) GP(fP, sP, [SP[0] - AP[0], SP[1] - AP[1], SP[2] - AP[2]], lP);
+      return PP.createGameMesh({
+        positions: fP,
+        indices: sP
+      }, RP, AP)
     }
 
-    function ax(xx, px, gx, Zx) {
-      const Px = [],
-        Ux = [];
-      for (const [bx, fx, zx, kx, sx, ax] of px) Fx(Px, Ux, [kx + .5, sx + .5, ax + .5], [bx, fx, zx]);
-      return xx.createGameMesh({
-        positions: Px,
-        indices: Ux
-      }, gx, Zx)
+    function jP(PP, JP, RP, AP) {
+      const fP = [],
+        sP = [];
+      for (const [SP, lP, wP, IP, gP, jP] of JP) GP(fP, sP, [IP + .5, gP + .5, jP + .5], [SP, lP, wP]);
+      return PP.createGameMesh({
+        positions: fP,
+        indices: sP
+      }, RP, AP)
     }
 
-    function wx(xx, px, gx, Ux, bx) {
-      let [Fx, fx, zx] = gx, [kx, sx, ax] = Ux;
-      const wx = xx.length / 3;
-      for (let Px = 4 * bx; Px < 4 * bx + 4; Px++) xx.push(Zx[3 * Px] * kx / 2 + Fx, Zx[3 * Px + 1] * sx / 2 + fx, Zx[3 * Px + 2] * ax / 2 + zx);
-      for (const Zx of Px) px.push(wx + Zx)
+    function vP(PP, JP, RP, sP, SP) {
+      let [GP, lP, wP] = RP, [IP, gP, jP] = sP;
+      const vP = PP.length / 3;
+      for (let fP = 4 * SP; fP < 4 * SP + 4; fP++) PP.push(AP[3 * fP] * IP / 2 + GP, AP[3 * fP + 1] * gP / 2 + lP, AP[3 * fP + 2] * jP / 2 + wP);
+      for (const AP of fP) JP.push(vP + AP)
     }
   },
-  43384: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => Fx,
-      h: () => fx,
-      l: () => bx,
-      m: () => zx,
-      p: () => kx
+  43696: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => GP,
+      g: () => lP,
+      k: () => SP,
+      n: () => wP,
+      r: () => IP
     });
-    var Zx = gx(43393),
-      Px = gx(42174);
-    const Ux = .35,
-      bx = {
+    var AP = RP(43702),
+      fP = RP(42461);
+    const sP = .35,
+      SP = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      Fx = {
+      GP = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      fx = [.95, .2, .15];
-    class zx {
+      lP = [.95, .2, .15];
+    class wP {
       constructor() {
         this.groups = []
       }
-      add(xx, px, gx, Px, Ux) {
-        let bx = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Zx.d;
-        for (const Zx of this.groups)
-          if (ax(Zx, Px, Ux)) return Zx.cells.push(xx, px, gx), void Zx.boxes.push(bx);
+      add(PP, JP, RP, fP, sP) {
+        let SP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : AP.e;
+        for (const AP of this.groups)
+          if (jP(AP, fP, sP)) return AP.cells.push(PP, JP, RP), void AP.boxes.push(SP);
         this.groups.push({
-          rgb: Px,
-          look: Ux,
-          cells: [xx, px, gx],
-          boxes: [bx]
+          rgb: fP,
+          look: sP,
+          cells: [PP, JP, RP],
+          boxes: [SP]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class kx {
-      constructor(xx) {
-        this.api = xx, this.shown = []
+    class IP {
+      constructor(PP) {
+        this.api = PP, this.shown = []
       }
-      show(xx) {
-        const px = [];
-        for (const gx of xx) {
-          const xx = this.shown.findIndex((xx => {
+      show(PP) {
+        const JP = [];
+        for (const RP of PP) {
+          const PP = this.shown.findIndex((PP => {
             let {
-              group: px
-            } = xx;
-            return ax(px, gx.rgb, gx.look) && wx(px, gx)
-          })); - 1 === xx ? px.push(this.build(gx)) : (px.push(this.shown[xx]), this.shown.splice(xx, 1))
+              group: JP
+            } = PP;
+            return jP(JP, RP.rgb, RP.look) && vP(JP, RP)
+          })); - 1 === PP ? JP.push(this.build(RP)) : (JP.push(this.shown[PP]), this.shown.splice(PP, 1))
         }
-        this.dispose(), this.shown = px
+        this.dispose(), this.shown = JP
       }
       dispose() {
         for (const {
-            meshes: xx
+            meshes: PP
           }
           of this.shown)
-          for (const px of xx) this.api.disposeGameMesh(px);
+          for (const JP of PP) this.api.disposeGameMesh(JP);
         this.shown = []
       }
-      build(xx) {
+      build(PP) {
         const {
-          rgb: px,
-          look: gx,
-          boxes: Zx
-        } = xx, bx = [px[0] + (1 - px[0]) * Ux, px[1] + (1 - px[1]) * Ux, px[2] + (1 - px[2]) * Ux], Fx = [this.buildMesh(xx.cells, px, gx.alpha, ((xx, px, Px, Ux) => {
-          sx(xx, px, Px, Zx[Ux], gx.size, !1)
-        })), this.buildMesh(xx.cells, bx, gx.alpha, ((xx, px, Px, Ux) => {
-          sx(xx, px, Px, Zx[Ux], gx.size, !0)
+          rgb: JP,
+          look: RP,
+          boxes: AP
+        } = PP, SP = [JP[0] + (1 - JP[0]) * sP, JP[1] + (1 - JP[1]) * sP, JP[2] + (1 - JP[2]) * sP], GP = [this.buildMesh(PP.cells, JP, RP.alpha, ((PP, JP, fP, sP) => {
+          gP(PP, JP, fP, AP[sP], RP.size, !1)
+        })), this.buildMesh(PP.cells, SP, RP.alpha, ((PP, JP, fP, sP) => {
+          gP(PP, JP, fP, AP[sP], RP.size, !0)
         }))];
-        return gx.crossed && Fx.push(this.buildMesh(xx.cells, px, .9, ((xx, px, Zx) => {
-          (0, Px.k)(xx, px, Zx, gx.size + .01, .12)
+        return RP.crossed && GP.push(this.buildMesh(PP.cells, JP, .9, ((PP, JP, AP) => {
+          (0, fP.k)(PP, JP, AP, RP.size + .01, .12)
         }))), {
-          group: xx,
-          meshes: Fx
+          group: PP,
+          meshes: GP
         }
       }
-      buildMesh(xx, px, gx, Zx) {
-        const Px = [xx[0], xx[1], xx[2]],
-          Ux = [],
-          bx = [];
-        for (let Fx = 0; Fx < xx.length; Fx += 3) Zx(Ux, bx, [xx[Fx] - Px[0] + .5, xx[Fx + 1] - Px[1] + .5, xx[Fx + 2] - Px[2] + .5], Fx / 3);
+      buildMesh(PP, JP, RP, AP) {
+        const fP = [PP[0], PP[1], PP[2]],
+          sP = [],
+          SP = [];
+        for (let GP = 0; GP < PP.length; GP += 3) AP(sP, SP, [PP[GP] - fP[0] + .5, PP[GP + 1] - fP[1] + .5, PP[GP + 2] - fP[2] + .5], GP / 3);
         return this.api.createGameMesh({
-          positions: Ux,
-          indices: bx
+          positions: sP,
+          indices: SP
         }, {
-          rgb: [px[0], px[1], px[2]],
-          alpha: gx
-        }, Px)
+          rgb: [JP[0], JP[1], JP[2]],
+          alpha: RP
+        }, fP)
       }
     }
 
-    function sx(xx, px, gx, Zx, Ux, bx) {
-      for (let Fx = 0; Fx < Zx.length; Fx += 6) {
-        const fx = [0, 0, 0],
-          zx = [0, 0, 0];
-        for (let xx = 0; xx < 3; xx++) fx[xx] = gx[xx] + ((Zx[Fx + xx] + Zx[Fx + xx + 3]) / 2 - .5) * Ux, zx[xx] = (Zx[Fx + xx + 3] - Zx[Fx + xx]) * Ux;
-        (0, Px.f)(xx, px, fx, zx, bx)
+    function gP(PP, JP, RP, AP, sP, SP) {
+      for (let GP = 0; GP < AP.length; GP += 6) {
+        const lP = [0, 0, 0],
+          wP = [0, 0, 0];
+        for (let PP = 0; PP < 3; PP++) lP[PP] = RP[PP] + ((AP[GP + PP] + AP[GP + PP + 3]) / 2 - .5) * sP, wP[PP] = (AP[GP + PP + 3] - AP[GP + PP]) * sP;
+        (0, fP.f)(PP, JP, lP, wP, SP)
       }
     }
 
-    function ax(xx, px, gx) {
-      return xx.rgb[0] === px[0] && xx.rgb[1] === px[1] && xx.rgb[2] === px[2] && xx.look === gx
+    function jP(PP, JP, RP) {
+      return PP.rgb[0] === JP[0] && PP.rgb[1] === JP[1] && PP.rgb[2] === JP[2] && PP.look === RP
     }
 
-    function wx(xx, px) {
-      if (xx.cells.length !== px.cells.length) return !1;
-      for (let gx = 0; gx < xx.cells.length; gx++)
-        if (xx.cells[gx] !== px.cells[gx]) return !1;
-      return xx.boxes.every(((xx, gx) => xx === px.boxes[gx]))
+    function vP(PP, JP) {
+      if (PP.cells.length !== JP.cells.length) return !1;
+      for (let RP = 0; RP < PP.cells.length; RP++)
+        if (PP.cells[RP] !== JP.cells[RP]) return !1;
+      return PP.boxes.every(((PP, RP) => PP === JP.boxes[RP]))
     }
   },
-  43400: (xx, px, gx) => {
-    gx.r(px), gx.d(px, {
-      default: () => lZ
+  43708: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      default: () => yA
     });
-    const Zx = [0, 90, 180, 270],
-      Px = "plotsBlueprintRequest";
-    var Ux = gx(74),
-      bx = gx(3903),
-      Fx = gx(24),
-      fx = gx(1764),
-      zx = gx(2378),
-      kx = gx(1429),
-      sx = gx(1352),
-      ax = gx.n(sx),
-      wx = gx(1980),
-      Nx = gx(43407),
-      lx = gx(40193),
-      Ix = gx(1693),
-      cx = gx(2556),
-      vx = gx(2363),
-      dx = gx(5460),
-      Yx = gx(2157);
+    const AP = [0, 90, 180, 270],
+      fP = "plotsBlueprintRequest";
+    var sP = RP(71),
+      SP = RP(3902),
+      GP = RP(16),
+      lP = RP(1781),
+      wP = RP(2378),
+      IP = RP(1442),
+      gP = RP(1337),
+      jP = RP.n(gP),
+      vP = RP(1993),
+      yP = RP(43710),
+      zP = RP(40473),
+      pP = RP(1706),
+      xP = RP(2537),
+      LP = RP(2367),
+      HP = RP(5576),
+      ZP = RP(2160);
 
-    function qx() {}
-    const hx = (0, Ux.createContext)({
+    function nP() {}
+    const DP = (0, sP.createContext)({
       hint: null,
-      journalRef: qx,
-      placementCardRef: qx,
-      buildRef: qx
+      journalRef: nP,
+      placementCardRef: nP,
+      buildRef: nP
     });
-    var nx = gx(32);
-    const ox = [
+    var TP = RP(23);
+    const hP = [
         ["farm_hut", "farm_house", "farm_barn"],
         ["rusticHome_tent", "rusticHome_cabin", "rusticHome_house"],
         ["market_stand", "market_stall", "market_shop"],
         ["castle_wall", "castle_gate", "castle_tower"]
       ],
-      Lx = {
+      aP = {
         farm_hut: {
           displayName: {
             translationKey: "plotsGame:blueprintFarmHut"
@@ -909,18 +909,18 @@ export const modules = {
           tier: "large"
         }
       },
-      Tx = ["small", "medium", "large"].flatMap((xx => ox.flat().filter((px => Lx[px].tier === xx))));
+      YP = ["small", "medium", "large"].flatMap((PP => hP.flat().filter((JP => aP[JP].tier === PP))));
 
-    function Cx(xx) {
-      return Lx[xx]
+    function iP(PP) {
+      return aP[PP]
     }
-    const Hx = new Map(ox.flatMap((xx => xx.slice(1).map(((px, gx) => [px, xx[gx]])))));
+    const WP = new Map(hP.flatMap((PP => PP.slice(1).map(((JP, RP) => [JP, PP[RP]])))));
 
-    function Bx(xx) {
-      var px;
-      return null !== (px = Hx.get(xx)) && void 0 !== px ? px : null
+    function mP(PP) {
+      var JP;
+      return null !== (JP = WP.get(PP)) && void 0 !== JP ? JP : null
     }
-    const ex = {
+    const OP = {
       farm_hut: {
         key: "plotsGame:journalNoteFarmHut",
         firstBuild: !0
@@ -943,50 +943,50 @@ export const modules = {
       }
     };
 
-    function Xx(xx, px) {
-      const gx = new Set(xx),
-        Zx = function(xx) {
-          const px = new Set(xx);
-          return new Set(Tx.filter((xx => {
-            const gx = Bx(xx);
-            return null === gx || px.has(gx)
+    function rP(PP, JP) {
+      const RP = new Set(PP),
+        AP = function(PP) {
+          const JP = new Set(PP);
+          return new Set(YP.filter((PP => {
+            const RP = mP(PP);
+            return null === RP || JP.has(RP)
           })))
-        }(gx);
-      return Tx.map((xx => {
-        const Px = xx === px;
-        if (gx.has(xx)) return {
-          id: xx,
-          active: Px,
+        }(RP);
+      return YP.map((PP => {
+        const fP = PP === JP;
+        if (RP.has(PP)) return {
+          id: PP,
+          active: fP,
           note: null,
           state: "completed",
           unlockedBy: null
         };
-        const Ux = ex[xx],
-          bx = void 0 === Ux || Ux.firstBuild && gx.size > 0 ? null : Ux.key;
-        return Zx.has(xx) ? {
-          id: xx,
-          active: Px,
-          note: bx,
+        const sP = OP[PP],
+          SP = void 0 === sP || sP.firstBuild && RP.size > 0 ? null : sP.key;
+        return AP.has(PP) ? {
+          id: PP,
+          active: fP,
+          note: SP,
           state: "open",
           unlockedBy: null
         } : {
-          id: xx,
-          active: Px,
-          note: bx,
+          id: PP,
+          active: fP,
+          note: SP,
           state: "locked",
-          unlockedBy: Bx(xx)
+          unlockedBy: mP(PP)
         }
       }))
     }
-    const yx = "plotsJournalChanged";
-    class Dx {
-      constructor(xx, px) {
-        this.api = xx, this.placement = px, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
-          this.placement.stop(), this.Fs(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
-        }, this.build = xx => {
-          this.placement.start(xx), (0, bx.p)()
+    const XP = "plotsJournalChanged";
+    class oP {
+      constructor(PP, JP) {
+        this.api = PP, this.placement = JP, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
+          this.placement.stop(), this.xg(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
+        }, this.build = PP => {
+          this.placement.start(PP), (0, SP.q)()
         }, this.putAway = () => {
-          this.api.sendMessageToServer(Px, {
+          this.api.sendMessageToServer(fP, {
             plotsBlueprintAction: "plotsCancel"
           })
         }
@@ -994,64 +994,64 @@ export const modules = {
       getPages() {
         return this.pages
       }
-      Ls(xx) {
-        let [, px, gx] = xx;
-        this.pages = Xx(px, gx), nx.m.Ak(yx, this.pages, !0)
+      Xg(PP) {
+        let [, JP, RP] = PP;
+        this.pages = rP(JP, RP), TP.m.lg(XP, this.pages, !0)
       }
-      openFromServer(xx) {
-        let [, px] = xx;
-        this.openRequested = px, this.Hs()
+      openFromServer(PP) {
+        let [, JP] = PP;
+        this.openRequested = JP, this.cg()
       }
-      Hs() {
-        const xx = this.openRequested;
-        null === xx || Fx.e.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, wx.r)() || (0, Yx.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = xx, (0, bx.G)()))
+      cg() {
+        const PP = this.openRequested;
+        null === PP || GP.e.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, vP.n)() || (0, ZP.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = PP, (0, SP.E)()))
       }
-      Fs(xx) {
-        this.reported.has(xx) || (this.reported.add(xx), this.api.sendMessageToServer(Px, {
+      xg(PP) {
+        this.reported.has(PP) || (this.reported.add(PP), this.api.sendMessageToServer(fP, {
           plotsBlueprintAction: "plotsReport",
-          plotsReportStep: xx
+          plotsReportStep: PP
         }))
       }
     }
-    var Jx = gx(1526);
-    const Qx = "KeyJ";
+    var NP = RP(1536);
+    const cP = "KeyJ";
 
-    function Kx(xx) {
+    function FP(PP) {
       let {
-        journal: px
-      } = xx;
-      const gx = (0, fx.h)(yx, px.getPages()),
+        journal: JP
+      } = PP;
+      const RP = (0, lP.l)(XP, JP.getPages()),
         {
-          isTouchScreen: Zx
-        } = (0, Fx.p)(["isTouchScreen"]),
+          isTouchScreen: AP
+        } = (0, GP.q)(["isTouchScreen"]),
         {
-          t: Px
-        } = (0, kx.D)(),
-        zx = (0, Ux.useContext)(hx),
-        sx = null !== gx;
-      return (0, Ux.useEffect)((() => sx ? (0, Nx.c)(Qx) : void 0), [sx]), (0, dx.e)((xx => sx && xx.code === Qx && !xx.repeat && !(0, Yx.isTypingInInput)()), (xx => {
-        (0, wx.W)(xx, !0, bx.G)
-      })), null === gx ? null : (0, Jx.jsx)(lx.g, {
+          t: fP
+        } = (0, IP.A)(),
+        wP = (0, sP.useContext)(DP),
+        gP = null !== RP;
+      return (0, sP.useEffect)((() => gP ? (0, yP.c)(cP) : void 0), [gP]), (0, HP.e)((PP => gP && PP.code === cP && !PP.repeat && !(0, ZP.isTypingInInput)()), (PP => {
+        (0, vP.M)(PP, !0, SP.E)
+      })), null === RP ? null : (0, NP.jsx)(zP.f, {
         placement: "topRight",
-        children: (0, Jx.jsx)("div", {
+        children: (0, NP.jsx)("div", {
           className: "PlotsJournalButtonContainer",
-          children: (0, Jx.jsxs)("button", {
-            ref: zx.journalRef,
+          children: (0, NP.jsxs)("button", {
+            ref: wP.journalRef,
             type: "button",
-            className: ax()("PlotsJournalButton SmallTextBold", {
-              Touch: Zx
+            className: jP()("PlotsJournalButton SmallTextBold", {
+              Touch: AP
             }),
-            onClick: bx.G,
-            children: [(0, Jx.jsx)("span", {
+            onClick: SP.E,
+            children: [(0, NP.jsx)("span", {
               className: "PlotsJournalButtonIcon",
-              children: (0, Jx.jsx)(cx.d, {
+              children: (0, NP.jsx)(xP.d, {
                 itemName: "Book",
                 amount: 0
               })
-            }), Px("plotsGame:journalButton"), !Zx && (0, Jx.jsx)(vx.c, {
+            }), fP("plotsGame:journalButton"), !AP && (0, NP.jsx)(LP.b, {
               className: "PlotsJournalButtonKey",
-              keyCode: Qx
-            }), "openJournal" === zx.hint && (0, Jx.jsx)(Ix.b, {
+              keyCode: cP
+            }), "openJournal" === wP.hint && (0, NP.jsx)(pP.b, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon HandLeftAnim PlotsJournalButtonHand"
             })]
@@ -1059,114 +1059,114 @@ export const modules = {
         })
       })
     }
-    var Wx = gx(11659);
-    const tx = [0, 90, 180, 270],
-      Ox = /^(meta\|rot\d)\|([lrud]+)$/,
-      Vx = "nesw",
-      Mx = /^meta\|([nesw]*)\|?(Stacked)?$/,
-      Gx = function(xx) {
-        const px = new WeakMap;
-        return (gx, Zx) => {
-          let Px = px.get(gx);
-          return void 0 === Px && (Px = xx(gx, Zx), px.set(gx, Px)), Px
+    var kP = RP(11649);
+    const qP = [0, 90, 180, 270],
+      eP = /^(meta\|rot\d)\|([lrud]+)$/,
+      dP = "nesw",
+      KP = /^meta\|([nesw]*)\|?(Stacked)?$/,
+      BP = function(PP) {
+        const JP = new WeakMap;
+        return (RP, AP) => {
+          let fP = JP.get(RP);
+          return void 0 === fP && (fP = PP(RP, AP), JP.set(RP, fP)), fP
         }
-      }((xx => new Sx(xx)));
-    class Sx {
-      constructor(xx) {
-        this.blockMetadata = xx, this.blockIdMappings = new Map, this.maxBlockId = void 0;
-        const px = new Set(Object.keys(xx).map((px => xx[px].id)));
-        px.add(0), this.maxBlockId = Math.max(...px)
+      }((PP => new QP(PP)));
+    class QP {
+      constructor(PP) {
+        this.blockMetadata = PP, this.blockIdMappings = new Map, this.maxBlockId = void 0;
+        const JP = new Set(Object.keys(PP).map((JP => PP[JP].id)));
+        JP.add(0), this.maxBlockId = Math.max(...JP)
       }
       static
-      for (xx) {
-        return Gx(xx)
+      for (PP) {
+        return BP(PP)
       }
-      getBlockIdMapping(xx, px) {
-        const gx = this.getBlockIdMappingKey(xx, px);
-        let Zx = this.blockIdMappings.get(gx);
-        return void 0 === Zx && tx.includes(xx) && (Zx = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, xx, px), this.blockIdMappings.set(gx, Zx)), Zx
+      getBlockIdMapping(PP, JP) {
+        const RP = this.getBlockIdMappingKey(PP, JP);
+        let AP = this.blockIdMappings.get(RP);
+        return void 0 === AP && qP.includes(PP) && (AP = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, PP, JP), this.blockIdMappings.set(RP, AP)), AP
       }
-      turnBlockId(xx, px, gx) {
-        return this.mapBlockId(this.blockMetadata[xx], px, this.getRotationMapping(px, gx), gx)
+      turnBlockId(PP, JP, RP) {
+        return this.mapBlockId(this.blockMetadata[PP], JP, this.getRotationMapping(JP, RP), RP)
       }
-      getBlockIdMappingKey(xx, px) {
-        return `r${xx}|m${Number(px)}`
+      getBlockIdMappingKey(PP, JP) {
+        return `r${PP}|m${Number(JP)}`
       }
-      createBlockIdMapping(xx, px, gx, Zx) {
-        const Px = new Uint16Array(px + 1),
-          Ux = this.getRotationMapping(gx, Zx);
-        for (const bx in xx) {
-          const px = xx[bx];
-          Px[px.id] = this.mapBlockId(px, gx, Ux, Zx)
+      createBlockIdMapping(PP, JP, RP, AP) {
+        const fP = new Uint16Array(JP + 1),
+          sP = this.getRotationMapping(RP, AP);
+        for (const SP in PP) {
+          const JP = PP[SP];
+          fP[JP.id] = this.mapBlockId(JP, RP, sP, AP)
         }
-        return Px
+        return fP
       }
-      getRotationMapping(xx, px) {
-        const gx = Math.round(xx / 90),
-          Zx = new Uint8Array(4);
-        for (let Px = 0; Px < 4; Px++) Zx[Px] = (4 + Px - gx) % 4;
-        if (px) {
-          let xx = Zx[0];
-          Zx[0] = Zx[1], Zx[1] = xx, xx = Zx[2], Zx[2] = Zx[3], Zx[3] = xx
+      getRotationMapping(PP, JP) {
+        const RP = Math.round(PP / 90),
+          AP = new Uint8Array(4);
+        for (let fP = 0; fP < 4; fP++) AP[fP] = (4 + fP - RP) % 4;
+        if (JP) {
+          let PP = AP[0];
+          AP[0] = AP[1], AP[1] = PP, PP = AP[2], AP[2] = AP[3], AP[3] = PP
         }
-        return Zx
+        return AP
       }
-      mapBlockId(xx, px, gx, Zx) {
-        var Px;
+      mapBlockId(PP, JP, RP, AP) {
+        var fP;
         const {
-          blockMetadata: Ux
-        } = this, bx = Math.round(px / 90), {
-          id: Fx,
-          meta: fx
-        } = xx, {
-          rot: zx,
-          rootName: kx,
-          metaStr: sx
-        } = fx;
-        let ax;
-        const [, wx, Nx] = null !== (Px = Mx.exec(sx)) && void 0 !== Px ? Px : [];
-        if (void 0 !== wx) {
-          var lx, Ix;
-          ax = null !== (lx = null === (Ix = Ux[`${kx}|meta|${[Vx.split("").filter(((xx,px)=>wx.split("").some((xx=>{const gx=Vx.indexOf(xx);return((Zx?3-gx:gx)+bx)%4===px})))).join(""),Nx].filter(Boolean).join("|")}`]) || void 0 === Ix ? void 0 : Ix.id) && void 0 !== lx ? lx : Fx
-        } else if (null === zx) ax = Fx;
+          blockMetadata: sP
+        } = this, SP = Math.round(JP / 90), {
+          id: GP,
+          meta: lP
+        } = PP, {
+          rot: wP,
+          rootName: IP,
+          metaStr: gP
+        } = lP;
+        let jP;
+        const [, vP, yP] = null !== (fP = KP.exec(gP)) && void 0 !== fP ? fP : [];
+        if (void 0 !== vP) {
+          var zP, pP;
+          jP = null !== (zP = null === (pP = sP[`${IP}|meta|${[dP.split("").filter(((PP,JP)=>vP.split("").some((PP=>{const RP=dP.indexOf(PP);return((AP?3-RP:RP)+SP)%4===JP})))).join(""),yP].filter(Boolean).join("|")}`]) || void 0 === pP ? void 0 : pP.id) && void 0 !== zP ? zP : GP
+        } else if (null === wP) jP = GP;
         else {
-          var cx, vx;
-          const xx = gx[zx - 1] + 1;
-          let px = sx.replace(`rot${zx}`, `rot${xx}`);
-          Zx && fx.stairsCorner && (px = px.replace(/(Left|Right)$/, (xx => "Left" === xx ? "Right" : "Left"))), Zx && "Chest" === kx && (px = px.replace(/\|(left|right)$/, ((xx, px) => "left" === px ? "|right" : "|left")));
-          const Px = Ox.exec(px);
-          if (Zx && null !== Px) {
-            const xx = "lrud".split("").filter((xx => Px[2].includes("l" === xx ? "r" : "r" === xx ? "l" : xx)));
-            px = `${Px[1]}|${xx.join("")}`
+          var xP, LP;
+          const PP = RP[wP - 1] + 1;
+          let JP = gP.replace(`rot${wP}`, `rot${PP}`);
+          AP && lP.stairsCorner && (JP = JP.replace(/(Left|Right)$/, (PP => "Left" === PP ? "Right" : "Left"))), AP && "Chest" === IP && (JP = JP.replace(/\|(left|right)$/, ((PP, JP) => "left" === JP ? "|right" : "|left")));
+          const fP = eP.exec(JP);
+          if (AP && null !== fP) {
+            const PP = "lrud".split("").filter((PP => fP[2].includes("l" === PP ? "r" : "r" === PP ? "l" : PP)));
+            JP = `${fP[1]}|${PP.join("")}`
           }
-          const bx = `${kx}|${px}`;
-          if (ax = null !== (cx = null === (vx = Ux[bx]) || void 0 === vx ? void 0 : vx.id) && void 0 !== cx ? cx : null, null === ax) {
-            const xx = Ux[kx];
-            ax = xx.rootMetaDesc === bx ? xx.id : Fx
+          const SP = `${IP}|${JP}`;
+          if (jP = null !== (xP = null === (LP = sP[SP]) || void 0 === LP ? void 0 : LP.id) && void 0 !== xP ? xP : null, null === jP) {
+            const PP = sP[IP];
+            jP = PP.rootMetaDesc === SP ? PP.id : GP
           }
         }
-        return ax
+        return jP
       }
     }
 
-    function ux(xx, px, gx) {
+    function CP(PP, JP, RP) {
       let {
-        xRotationMappedOrigin: Zx,
-        shouldSwapXZ: Px
-      } = gx;
-      const Ux = Px ? px : xx;
-      return null === Zx ? Ux : Zx - Ux
+        xRotationMappedOrigin: AP,
+        shouldSwapXZ: fP
+      } = RP;
+      const sP = fP ? JP : PP;
+      return null === AP ? sP : AP - sP
     }
 
-    function ix(xx, px, gx) {
+    function MP(PP, JP, RP) {
       let {
-        zRotationMappedOrigin: Zx,
-        shouldSwapXZ: Px
-      } = gx;
-      const Ux = Px ? xx : px;
-      return null === Zx ? Ux : Zx - Ux
+        zRotationMappedOrigin: AP,
+        shouldSwapXZ: fP
+      } = RP;
+      const sP = fP ? PP : JP;
+      return null === AP ? sP : AP - sP
     }
-    const rx = {
+    const UP = {
         farm_hut: {
           size: [7, 7, 7],
           palette: ["Aspen Wood Planks", "Messy Stone", "Barkless Aspen Log", "Red Planks", "Glass", "Barkless Pine Log", "Maple Wood Planks", "Smooth Stone"],
@@ -1228,306 +1228,306 @@ export const modules = {
           layers: ["aaaaaaaaa accccccca accccccca accccccca accccccca accccccca accccccca accccccca aaaaaaaaa", "bbbb.bbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbb.bbba b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b abbbbbbba", "bbbbabbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbbbbbb b.......b b.......b b.......b b...d...b b.......b b.......b b.......b bbbbbbbbb", "ab.bbb.ba b.......b ......... b.......b b...d...b b.......b ......... b.......b ab.bbb.ba", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....a.... ......... ......... ......... ........."]
         }
       },
-      mx = new Map;
+      tP = new Map;
 
-    function Ex(xx, px) {
-      const gx = `${xx}|${px}`;
-      let Zx = mx.get(gx);
-      if (void 0 === Zx) {
+    function bP(PP, JP) {
+      const RP = `${PP}|${JP}`;
+      let AP = tP.get(RP);
+      if (void 0 === AP) {
         const {
-          size: Px,
-          palette: Ux,
-          layers: bx
-        } = rx[xx], Fx = 90 === px || 270 === px, [fx, zx] = Fx ? [Px[2], Px[0]] : [Px[0], Px[2]], kx = function(xx, px, gx) {
-          let Zx = null,
-            Px = null,
-            Ux = !1;
-          switch (xx) {
+          size: fP,
+          palette: sP,
+          layers: SP
+        } = UP[PP], GP = 90 === JP || 270 === JP, [lP, wP] = GP ? [fP[2], fP[0]] : [fP[0], fP[2]], IP = function(PP, JP, RP) {
+          let AP = null,
+            fP = null,
+            sP = !1;
+          switch (PP) {
             case 0:
               break;
             case 90:
-              Zx = px - 1, Ux = !0;
+              AP = JP - 1, sP = !0;
               break;
             case 180:
-              Zx = px - 1, Px = gx - 1;
+              AP = JP - 1, fP = RP - 1;
               break;
             case 270:
-              Px = gx - 1, Ux = !0;
+              fP = RP - 1, sP = !0;
               break;
             default:
-              throw new Error(`Invalid rotation: ${xx}`)
+              throw new Error(`Invalid rotation: ${PP}`)
           }
           return {
-            xRotationMappedOrigin: Zx,
-            zRotationMappedOrigin: Px,
-            shouldSwapXZ: Ux
+            xRotationMappedOrigin: AP,
+            zRotationMappedOrigin: fP,
+            shouldSwapXZ: sP
           }
-        }(px, fx, zx), sx = Sx.for(Wx.i), ax = Ux.map((xx => (0, Wx.h)(sx.turnBlockId((0, Wx.j)(xx), px, !1)))), wx = [];
-        bx.forEach(((xx, px) => {
-          xx.split(" ").forEach(((xx, gx) => {
-            for (let Zx = 0; Zx < xx.length; Zx++)
-              if ("." !== xx[Zx]) {
-                const Px = [ux(Zx, gx, kx), px, ix(Zx, gx, kx)];
-                wx.push({
-                  offset: Px,
-                  block: ax[xx.charCodeAt(Zx) - "a".charCodeAt(0)]
+        }(JP, lP, wP), gP = QP.for(kP.f), jP = sP.map((PP => (0, kP.d)(gP.turnBlockId((0, kP.h)(PP), JP, !1)))), vP = [];
+        SP.forEach(((PP, JP) => {
+          PP.split(" ").forEach(((PP, RP) => {
+            for (let AP = 0; AP < PP.length; AP++)
+              if ("." !== PP[AP]) {
+                const fP = [CP(AP, RP, IP), JP, MP(AP, RP, IP)];
+                vP.push({
+                  offset: fP,
+                  block: jP[PP.charCodeAt(AP) - "a".charCodeAt(0)]
                 })
               }
           }))
-        })), Zx = {
-          size: [fx, Px[1], zx],
-          cells: wx
-        }, mx.set(gx, Zx)
+        })), AP = {
+          size: [lP, fP[1], wP],
+          cells: vP
+        }, tP.set(RP, AP)
       }
-      return Zx
+      return AP
     }
-    const jx = "plotsBuildProgressChanged",
-      Rx = new Map;
+    const VP = "plotsBuildProgressChanged",
+      EP = new Map;
 
-    function Ax(xx, px, gx) {
-      let Zx = 0,
-        Px = 0;
-      return function(xx) {
-        let px = Rx.get(xx);
-        if (void 0 === px) {
-          const Zx = [];
+    function uP(PP, JP, RP) {
+      let AP = 0,
+        fP = 0;
+      return function(PP) {
+        let JP = EP.get(PP);
+        if (void 0 === JP) {
+          const AP = [];
           for (const {
-              offset: px
+              offset: JP
             }
-            of Ex(xx, 0).cells) {
-            var gx;
-            Zx[px[1]] = (null !== (gx = Zx[px[1]]) && void 0 !== gx ? gx : 0) + 1
+            of bP(PP, 0).cells) {
+            var RP;
+            AP[JP[1]] = (null !== (RP = AP[JP[1]]) && void 0 !== RP ? RP : 0) + 1
           }
-          px = Zx, Rx.set(xx, px)
+          JP = AP, EP.set(PP, JP)
         }
-        return px
-      }(xx).forEach(((xx, gx) => {
-        Zx += xx, gx > px && (Px += xx)
+        return JP
+      }(PP).forEach(((PP, RP) => {
+        AP += PP, RP > JP && (fP += PP)
       })), {
-        id: xx,
-        filled: Zx - Px - gx,
-        total: Zx
+        id: PP,
+        filled: AP - fP - RP,
+        total: AP
       }
     }
-    class xp {
+    class PJ {
       constructor() {
         this.shown = null, this.topOpen = 0, this.progress = null
       }
       get() {
         return this.progress
       }
-      show(xx) {
-        this.shown = xx, this.topOpen = 0, null === xx && this.Ak(null)
+      show(PP) {
+        this.shown = PP, this.topOpen = 0, null === PP && this.lg(null)
       }
-      update(xx, px, gx) {
-        const Zx = this.shown;
-        null !== Zx && (xx >= px && (this.topOpen = gx), this.Ak(Ax(Zx.id, px - Zx.y, xx >= px ? gx : this.topOpen + gx)))
+      update(PP, JP, RP) {
+        const AP = this.shown;
+        null !== AP && (PP >= JP && (this.topOpen = RP), this.lg(uP(AP.id, JP - AP.y, PP >= JP ? RP : this.topOpen + RP)))
       }
-      Ak(xx) {
-        const px = this.progress;
-        (null === xx || void 0 === xx ? void 0 : xx.id) === (null === px || void 0 === px ? void 0 : px.id) && (null === xx || void 0 === xx ? void 0 : xx.filled) === (null === px || void 0 === px ? void 0 : px.filled) && (null === xx || void 0 === xx ? void 0 : xx.total) === (null === px || void 0 === px ? void 0 : px.total) || (this.progress = xx, nx.m.Ak(jx, xx, !0))
+      lg(PP) {
+        const JP = this.progress;
+        (null === PP || void 0 === PP ? void 0 : PP.id) === (null === JP || void 0 === JP ? void 0 : JP.id) && (null === PP || void 0 === PP ? void 0 : PP.filled) === (null === JP || void 0 === JP ? void 0 : JP.filled) && (null === PP || void 0 === PP ? void 0 : PP.total) === (null === JP || void 0 === JP ? void 0 : JP.total) || (this.progress = PP, TP.m.lg(VP, PP, !0))
       }
     }
-    const pp = "plotsPlotChanged",
-      gp = "plotsGuideChanged",
-      Zp = "plotsGuideDone";
-    class Pp {
+    const JJ = "plotsPlotChanged",
+      RJ = "plotsGuideChanged",
+      AJ = "plotsGuideDone";
+    class fJ {
       constructor() {
         this.plot = ["none"], this.guide = ["none"]
       }
       getPlot() {
         return this.plot
       }
-      receivePlot(xx) {
-        this.plot = xx, nx.m.Ak(pp, xx, !0)
+      receivePlot(PP) {
+        this.plot = PP, TP.m.lg(JJ, PP, !0)
       }
       getGuide() {
         return this.guide
       }
-      receiveGuide(xx) {
-        this.guide = xx, nx.m.Ak(gp, xx, !0)
+      receiveGuide(PP) {
+        this.guide = PP, TP.m.lg(RJ, PP, !0)
       }
       receiveGuideDone() {
-        nx.m.Ak(Zp, void 0, !0)
+        TP.m.lg(AJ, void 0, !0)
       }
     }
-    var Up = gx(1511),
-      bp = gx(42233),
-      Fp = gx(40446),
-      fp = gx(1809);
+    var sJ = RP(1521),
+      SJ = RP(42520),
+      GJ = RP(40769),
+      lJ = RP(1817);
 
-    function zp(xx) {
+    function wJ(PP) {
       let {
-        onSkip: px,
-        className: gx
-      } = xx;
+        onSkip: JP,
+        className: RP
+      } = PP;
       const {
-        t: Zx
-      } = (0, kx.D)();
-      return (0, Jx.jsx)("button", {
+        t: AP
+      } = (0, IP.A)();
+      return (0, NP.jsx)("button", {
         type: "button",
-        className: ax()("PlotsGuideSkipButton", gx),
-        ...(0, fp.g)(px, "pointerup"),
-        children: Zx("tutorial:skip")
+        className: jP()("PlotsGuideSkipButton", RP),
+        ...(0, lJ.f)(JP, "pointerup"),
+        children: AP("tutorial:skip")
       })
     }
 
-    function kp(xx) {
+    function IJ(PP) {
       let {
-        target: px,
-        placement: gx,
-        spotlight: Zx = null,
-        children: Px
-      } = xx;
+        target: JP,
+        placement: RP,
+        spotlight: AP = null,
+        children: fP
+      } = PP;
       const {
-        t: bx
-      } = (0, kx.D)(), Fx = (0, Ux.useRef)(px);
-      return Fx.current = px, (0, Up.s)("popup", Fx, null === Zx ? null : Zx.onSkip, null !== Zx, null, "controller:menusSkipTutorial"), (0, Jx.jsxs)(Fp.f, {
-        target: px,
-        placement: gx,
-        className: ax()("PlotsGuideBubble", {
-          Passive: null === Zx
+        t: SP
+      } = (0, IP.A)(), GP = (0, sP.useRef)(JP);
+      return GP.current = JP, (0, sJ.t)("popup", GP, null === AP ? null : AP.onSkip, null !== AP, null, "controller:menusSkipTutorial"), (0, NP.jsxs)(GJ.f, {
+        target: JP,
+        placement: RP,
+        className: jP()("PlotsGuideBubble", {
+          Passive: null === AP
         }),
-        spotlight: null !== Zx,
+        spotlight: null !== AP,
         spotlightMargin: 30,
-        children: [(0, Jx.jsxs)("div", {
+        children: [(0, NP.jsxs)("div", {
           className: "PlotsGuideBubbleHeader",
-          children: [(0, Jx.jsx)("img", {
+          children: [(0, NP.jsx)("img", {
             className: "PlotsGuideBubblePortrait",
-            src: bp,
+            src: SJ,
             alt: "",
             draggable: !1
-          }), (0, Jx.jsx)("span", {
+          }), (0, NP.jsx)("span", {
             className: "PlotsGuideBubbleSpeaker",
-            children: bx("plotsGame:maverickName")
-          }), null !== Zx && (0, Jx.jsx)(zp, {
-            onSkip: Zx.onSkip
+            children: SP("plotsGame:maverickName")
+          }), null !== AP && (0, NP.jsx)(wJ, {
+            onSkip: AP.onSkip
           })]
-        }), (0, Jx.jsx)("p", {
+        }), (0, NP.jsx)("p", {
           className: "PlotsGuideBubbleText",
-          children: Px
+          children: fP
         })]
       })
     }
 
-    function sp(xx) {
+    function gJ(PP) {
       let {
-        className: px,
-        icon: gx,
-        title: Zx,
-        children: Px
-      } = xx;
-      return (0, Jx.jsxs)("div", {
-        className: ax()("PlotsCard", px),
+        className: JP,
+        icon: RP,
+        title: AP,
+        children: fP
+      } = PP;
+      return (0, NP.jsxs)("div", {
+        className: jP()("PlotsCard", JP),
         role: "status",
         "data-passing-over-row": "",
-        children: [(0, Jx.jsx)("span", {
+        children: [(0, NP.jsx)("span", {
           className: "PlotsCardIcon",
-          children: (0, Jx.jsx)(Ix.b, {
-            name: gx
+          children: (0, NP.jsx)(pP.b, {
+            name: RP
           })
-        }), (0, Jx.jsxs)("div", {
+        }), (0, NP.jsxs)("div", {
           className: "PlotsCardBody",
-          children: [(0, Jx.jsx)("div", {
+          children: [(0, NP.jsx)("div", {
             className: "PlotsCardTitle SmallTextBold",
-            children: Zx
-          }), Px]
+            children: AP
+          }), fP]
         })]
       })
     }
 
-    function ap(xx) {
+    function jJ(PP) {
       let {
-        progress: px,
-        goal: gx
-      } = xx;
-      const Zx = Math.min(px, gx);
-      return (0, Jx.jsxs)("div", {
+        progress: JP,
+        goal: RP
+      } = PP;
+      const AP = Math.min(JP, RP);
+      return (0, NP.jsxs)("div", {
         className: "PlotsProgress",
-        children: [(0, Jx.jsx)("div", {
+        children: [(0, NP.jsx)("div", {
           className: "PlotsProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": gx,
-          "aria-valuenow": Zx,
-          children: (0, Jx.jsx)("div", {
+          "aria-valuemax": RP,
+          "aria-valuenow": AP,
+          children: (0, NP.jsx)("div", {
             className: "PlotsProgressBarFill",
             style: {
-              transform: `scaleX(${Zx/gx})`
+              transform: `scaleX(${AP/RP})`
             }
           })
-        }), (0, Jx.jsxs)("span", {
+        }), (0, NP.jsxs)("span", {
           className: "PlotsProgressCount",
-          children: [Zx, "/", gx]
+          children: [AP, "/", RP]
         })]
       })
     }
 
-    function wp(xx) {
+    function vJ(PP) {
       let {
-        progress: px,
-        guide: gx
-      } = xx;
+        progress: JP,
+        guide: RP
+      } = PP;
       const {
-        t: Zx
-      } = (0, kx.D)(), {
-        isTouchScreen: Px
-      } = (0, Fx.p)(["isTouchScreen"]), Ux = px.filled < 5;
-      return (0, Jx.jsxs)(Jx.Fragment, {
-        children: [(Ux || px.total - px.filled <= 5) && (0, Jx.jsx)("div", {
+        t: AP
+      } = (0, IP.A)(), {
+        isTouchScreen: fP
+      } = (0, GP.q)(["isTouchScreen"]), sP = JP.filled < 5;
+      return (0, NP.jsxs)(NP.Fragment, {
+        children: [(sP || JP.total - JP.filled <= 5) && (0, NP.jsx)("div", {
           className: "PlotsGuideHandLayer",
-          children: (0, Jx.jsx)("div", {
-            ref: gx.bindHand,
+          children: (0, NP.jsx)("div", {
+            ref: RP.bindHand,
             className: "PlotsGuideHand",
-            children: (0, Jx.jsx)(Ix.b, {
+            children: (0, NP.jsx)(pP.b, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon"
             })
           })
-        }), (0, Jx.jsx)(lx.g, {
+        }), (0, NP.jsx)(zP.f, {
           placement: "bottom",
-          children: (0, Jx.jsxs)(sp, {
+          children: (0, NP.jsxs)(gJ, {
             icon: "hammer",
-            title: Zx(Cx(px.id).displayName.translationKey),
-            children: [Ux && (0, Jx.jsx)("div", {
+            title: AP(iP(JP.id).displayName.translationKey),
+            children: [sP && (0, NP.jsx)("div", {
               className: "PlotsCardHint SmallTextLight",
-              children: Px ? Zx("plotsGame:guideBuildTouch") : Np(Zx)
-            }), (0, Jx.jsx)(ap, {
-              progress: px.filled,
-              goal: px.total
+              children: fP ? AP("plotsGame:guideBuildTouch") : yJ(AP)
+            }), (0, NP.jsx)(jJ, {
+              progress: JP.filled,
+              goal: JP.total
             })]
           })
         })]
       })
     }
 
-    function Np(xx) {
-      const px = zx.r["alt-fire"][0];
-      return "Mouse3" === px ? xx("plotsGame:guideBuildRightClick") : xx("plotsGame:guideBuildKeys", {
-        key: (0, zx.m)(px)
+    function yJ(PP) {
+      const JP = wP.s["alt-fire"][0];
+      return "Mouse3" === JP ? PP("plotsGame:guideBuildRightClick") : PP("plotsGame:guideBuildKeys", {
+        key: (0, wP.m)(JP)
       })
     }
 
-    function lp() {
-      return (0, Jx.jsx)("div", {
+    function zJ() {
+      return (0, NP.jsx)("div", {
         className: "PlotsGuideDragHand",
-        children: (0, Jx.jsx)(Ix.b, {
+        children: (0, NP.jsx)(pP.b, {
           name: "hand-back-point-up",
           className: "SmallTextBold TouchTutorialIcon"
         })
       })
     }
-    var Ip = gx(1540),
-      cp = gx(4667),
-      vp = gx(42135),
-      dp = gx(42055),
-      Yp = gx(41805),
-      qp = gx(40490),
-      hp = gx(11695),
-      np = gx(11714),
-      op = gx(488),
-      Lp = gx(41422);
-    const Tp = new Map([
+    var pJ = RP(1548),
+      xJ = RP(4739),
+      LJ = RP(42420),
+      HJ = RP(42346),
+      ZJ = RP(42110),
+      nJ = RP(40810),
+      DJ = RP(11681),
+      TJ = RP(11696),
+      hJ = RP(457),
+      aJ = RP(41751);
+    const YJ = new Map([
         ["Aspen Wood Planks", [.78, .706, .502]],
         ["Barkless Aspen Log", [.792, .718, .518]],
         ["Barkless Pine Log", [.49, .353, .275]],
@@ -1547,331 +1547,331 @@ export const modules = {
         ["Stone Bricks", [.522, .545, .573]],
         ["White Wool", [.98, .98, .98]]
       ]),
-      Cp = [...qp.d.blockRemoveActionRoots, ...Yp.d, ...hp.l, "Board", "Code Block", "Custom Lobby Block"],
-      Hp = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full)$/;
-    let Bp = null;
+      iJ = [...nJ.c.blockRemoveActionRoots, ...ZJ.b, ...DJ.h, "Board", "Code Block", "Custom Lobby Block"],
+      WJ = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full)$/;
+    let mJ = null;
 
-    function ep() {
-      return Bp ??= function() {
-        const xx = Xp(),
-          px = Math.max(...xx.map((xx => Wx.i[xx].id))) + 1,
-          gx = new Int32Array(px),
-          Zx = new Int32Array(px),
-          Px = new Uint8Array(px).fill(1),
-          Ux = new Uint8Array(px),
-          bx = new Uint8Array(px),
-          Fx = new Array(px).fill("Air"),
-          fx = new Map,
-          zx = xx => {
-            let px = fx.get(xx);
-            return void 0 === px && (px = fx.size + 1, fx.set(xx, px)), px
+    function OJ() {
+      return mJ ??= function() {
+        const PP = rJ(),
+          JP = Math.max(...PP.map((PP => kP.f[PP].id))) + 1,
+          RP = new Int32Array(JP),
+          AP = new Int32Array(JP),
+          fP = new Uint8Array(JP).fill(1),
+          sP = new Uint8Array(JP),
+          SP = new Uint8Array(JP),
+          GP = new Array(JP).fill("Air"),
+          lP = new Map,
+          wP = PP => {
+            let JP = lP.get(PP);
+            return void 0 === JP && (JP = lP.size + 1, lP.set(PP, JP)), JP
           },
-          kx = new Set(Cp);
-        for (const ax of xx) {
-          var sx;
+          IP = new Set(iJ);
+        for (const jP of PP) {
+          var gP;
           const {
-            id: xx,
-            meta: px,
-            altActionable: fx,
-            canBePlacedOver: wx
-          } = Wx.i[ax];
-          gx[xx] = zx(yp(ax));
-          const Nx = px.stairsCorner;
-          if (null === Nx) Zx[xx] = gx[xx];
+            id: PP,
+            meta: JP,
+            altActionable: lP,
+            canBePlacedOver: vP
+          } = kP.f[jP];
+          RP[PP] = wP(XJ(jP));
+          const yP = JP.stairsCorner;
+          if (null === yP) AP[PP] = RP[PP];
           else {
-            const gx = Nx.endsWith("Right");
-            Zx[xx] = zx(`${px.rootName}|rot${gx?px.rot%4+1:px.rot}|${px.halfblockPlacement}|${Nx.replace("Right","Left")}`)
+            const RP = yP.endsWith("Right");
+            AP[PP] = wP(`${JP.rootName}|rot${RP?JP.rot%4+1:JP.rot}|${JP.halfblockPlacement}|${yP.replace("Right","Left")}`)
           }
-          Px[xx] = wx ? 1 : 0, Ux[xx] = fx || null !== px.open || ax in Lp.e || kx.has(px.rootName) || void 0 !== (0, Yp.g)(px.rootName) ? 1 : 0;
+          fP[PP] = vP ? 1 : 0, sP[PP] = lP || null !== JP.open || jP in aJ.d || IP.has(JP.rootName) || void 0 !== (0, ZJ.e)(JP.rootName) ? 1 : 0;
           const {
-            rootName: lx
-          } = px;
-          bx[xx] = null !== px.open || Yp.d.includes(lx) || lx.includes("Bookshelf") || lx.includes("Mailbox") ? 1 : 0, Fx[xx] = null !== (sx = (0, dp.h)(xx)) && void 0 !== sx ? sx : lx
+            rootName: zP
+          } = JP;
+          SP[PP] = null !== JP.open || ZJ.b.includes(zP) || zP.includes("Bookshelf") || zP.includes("Mailbox") ? 1 : 0, GP[PP] = null !== (gP = (0, HJ.e)(PP)) && void 0 !== gP ? gP : zP
         }
         return {
-          kinds: gx,
-          shapes: Zx,
-          empty: Px,
-          inUse: Ux,
-          ownAltActionMessage: bx,
-          placingItems: Fx
+          kinds: RP,
+          shapes: AP,
+          empty: fP,
+          inUse: sP,
+          ownAltActionMessage: SP,
+          placingItems: GP
         }
-      }(), Bp
+      }(), mJ
     }
 
-    function Xp() {
-      return Object.keys(Wx.i).filter((xx => Wx.i[xx].name === xx))
+    function rJ() {
+      return Object.keys(kP.f).filter((PP => kP.f[PP].name === PP))
     }
 
-    function yp(xx) {
-      var px;
-      const gx = Wx.i[xx],
+    function XJ(PP) {
+      var JP;
+      const RP = kP.f[PP],
         {
-          rootName: Zx,
-          rot: Px
-        } = gx.meta,
-        [, ...Ux] = (null !== (px = gx.rootMetaDesc) && void 0 !== px ? px : xx).split("|"),
-        bx = Ux.filter((xx => !("meta" === xx || Hp.test(xx) || (0, np.H)(gx) && /^[nesw]+$/.test(xx) || "single" === xx && !0 === Wx.i[Zx].connectedTexture || hp.l.includes(Zx) && /^[lrud]+$/.test(xx) || op.F.includes(Zx) && /^(left|right)$/.test(xx))));
-      return [Zx, ...bx].map((xx => "fenceGate" === gx.model && xx === `rot${Px}` ? "rot" + ((Px - 1) % 2 + 1) : xx)).join("|")
+          rootName: AP,
+          rot: fP
+        } = RP.meta,
+        [, ...sP] = (null !== (JP = RP.rootMetaDesc) && void 0 !== JP ? JP : PP).split("|"),
+        SP = sP.filter((PP => !("meta" === PP || WJ.test(PP) || (0, TJ.D)(RP) && /^[nesw]+$/.test(PP) || "single" === PP && !0 === kP.f[AP].connectedTexture || DJ.h.includes(AP) && /^[lrud]+$/.test(PP) || hJ.I.includes(AP) && /^(left|right)$/.test(PP))));
+      return [AP, ...SP].map((PP => "fenceGate" === RP.model && PP === `rot${fP}` ? "rot" + ((fP - 1) % 2 + 1) : PP)).join("|")
     }
 
-    function Dp(xx, px) {
+    function oJ(PP, JP) {
       const {
-        kinds: gx,
-        shapes: Zx
-      } = ep();
-      return gx[xx] === gx[px] || Zx[xx] === Zx[px]
+        kinds: RP,
+        shapes: AP
+      } = OJ();
+      return RP[PP] === RP[JP] || AP[PP] === AP[JP]
     }
 
-    function Jp(xx) {
-      return 1 === ep().empty[xx]
+    function NJ(PP) {
+      return 1 === OJ().empty[PP]
     }
 
-    function Qp(xx) {
-      return ep().placingItems[xx]
+    function cJ(PP) {
+      return OJ().placingItems[PP]
     }
 
-    function Kp(xx) {
-      return Tp.get(Wx.i[xx].meta.rootName)
+    function FJ(PP) {
+      return YJ.get(kP.f[PP].meta.rootName)
     }
-    var Wp = gx(43393),
-      tp = gx(909);
-    class Op {
-      constructor(xx) {
-        this.api = xx, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
+    var kJ = RP(43702),
+      qJ = RP(898);
+    class eJ {
+      constructor(PP) {
+        this.api = PP, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
       }
-      watch(xx) {
-        const px = tp.f.Is;
+      watch(PP) {
+        const JP = qJ.d.hg;
         this.chunks = [];
-        for (let gx = 0; gx < xx.length; gx += 3) {
-          const Zx = Math.floor(xx[gx] / px),
-            Px = Math.floor(xx[gx + 1] / px),
-            Ux = Math.floor(xx[gx + 2] / px);
-          this.watches(Zx, Px, Ux) || this.chunks.push(Zx, Px, Ux)
+        for (let RP = 0; RP < PP.length; RP += 3) {
+          const AP = Math.floor(PP[RP] / JP),
+            fP = Math.floor(PP[RP + 1] / JP),
+            sP = Math.floor(PP[RP + 2] / JP);
+          this.watches(AP, fP, sP) || this.chunks.push(AP, fP, sP)
         }
         this.versions = [], this.lastCheckMs = -1 / 0, this.changed()
       }
       changed() {
-        const xx = performance.now();
-        if (xx - this.lastCheckMs < 100) return !1;
-        this.lastCheckMs = xx;
-        let px = !1;
-        for (let gx = 0; gx < this.chunks.length; gx += 3) {
-          const xx = this.api.getChunkVersion(this.chunks[gx], this.chunks[gx + 1], this.chunks[gx + 2]);
-          this.versions[gx / 3] !== xx && (this.versions[gx / 3] = xx, px = !0)
+        const PP = performance.now();
+        if (PP - this.lastCheckMs < 100) return !1;
+        this.lastCheckMs = PP;
+        let JP = !1;
+        for (let RP = 0; RP < this.chunks.length; RP += 3) {
+          const PP = this.api.getChunkVersion(this.chunks[RP], this.chunks[RP + 1], this.chunks[RP + 2]);
+          this.versions[RP / 3] !== PP && (this.versions[RP / 3] = PP, JP = !0)
         }
-        return px
+        return JP
       }
-      watches(xx, px, gx) {
-        for (let Zx = 0; Zx < this.chunks.length; Zx += 3)
-          if (this.chunks[Zx] === xx && this.chunks[Zx + 1] === px && this.chunks[Zx + 2] === gx) return !0;
+      watches(PP, JP, RP) {
+        for (let AP = 0; AP < this.chunks.length; AP += 3)
+          if (this.chunks[AP] === PP && this.chunks[AP + 1] === JP && this.chunks[AP + 2] === RP) return !0;
         return !1
       }
     }
-    var Vp = gx(43384);
+    var dJ = RP(43696);
 
-    function Mp(xx, px, gx, Zx, Px) {
-      if (!xx.isBlockInLoadedChunk(px, Zx - 6, gx) || !xx.isBlockInLoadedChunk(px, Zx + 6 + Px, gx) || !xx.canModifyBlockAt(px, Zx, gx)) return NaN;
-      let Ux = Zx - 1;
-      if (0 !== xx.getBlockId(px, Ux, gx)) {
-        for (; Ux < Zx + 6 && 0 !== xx.getBlockId(px, Ux + 1, gx);) Ux++;
-        return Ux
+    function KJ(PP, JP, RP, AP, fP) {
+      if (!PP.isBlockInLoadedChunk(JP, AP - 6, RP) || !PP.isBlockInLoadedChunk(JP, AP + 6 + fP, RP) || !PP.canModifyBlockAt(JP, AP, RP)) return NaN;
+      let sP = AP - 1;
+      if (0 !== PP.getBlockId(JP, sP, RP)) {
+        for (; sP < AP + 6 && 0 !== PP.getBlockId(JP, sP + 1, RP);) sP++;
+        return sP
       }
-      for (; Ux > Zx - 6;)
-        if (Ux--, 0 !== xx.getBlockId(px, Ux, gx)) return Ux;
+      for (; sP > AP - 6;)
+        if (sP--, 0 !== PP.getBlockId(JP, sP, RP)) return sP;
       return NaN
     }
 
-    function Gp(xx, px, gx, Zx, Px) {
-      let Ux = 0;
-      for (let bx = Zx + 1; bx <= Zx + Px; bx++) 0 !== xx.getBlockId(px, bx, gx) && Ux++;
-      return Ux
+    function BJ(PP, JP, RP, AP, fP) {
+      let sP = 0;
+      for (let SP = AP + 1; SP <= AP + fP; SP++) 0 !== PP.getBlockId(JP, SP, RP) && sP++;
+      return sP
     }
 
-    function Sp(xx) {
-      const px = new Map;
-      for (const bx of xx) {
-        var gx;
-        if (Number.isNaN(bx)) return null;
-        px.set(bx, (null !== (gx = px.get(bx)) && void 0 !== gx ? gx : 0) + 1)
+    function QJ(PP) {
+      const JP = new Map;
+      for (const SP of PP) {
+        var RP;
+        if (Number.isNaN(SP)) return null;
+        JP.set(SP, (null !== (RP = JP.get(SP)) && void 0 !== RP ? RP : 0) + 1)
       }
-      let Zx = NaN,
-        Px = 0;
-      for (const [bx, Fx] of px)(Fx > Px || Fx === Px && bx < Zx) && (Zx = bx, Px = Fx);
-      let Ux = 0;
-      for (const bx of xx) Ux += Math.abs(bx - Zx);
-      return Ux
+      let AP = NaN,
+        fP = 0;
+      for (const [SP, GP] of JP)(GP > fP || GP === fP && SP < AP) && (AP = SP, fP = GP);
+      let sP = 0;
+      for (const SP of PP) sP += Math.abs(SP - AP);
+      return sP
     }
 
-    function ip(xx, px, gx, Zx) {
+    function CJ(PP, JP, RP, AP) {
       const {
-        eye: Px,
-        forward: Ux,
-        tanHalfFovX: bx,
-        tanHalfFovY: Fx
-      } = xx, [fx, zx] = function(xx) {
-        let [px, gx, Zx] = xx;
-        const Px = Math.hypot(px, Zx),
-          [Ux, bx] = [Zx / Px, -px / Px];
+        eye: fP,
+        forward: sP,
+        tanHalfFovX: SP,
+        tanHalfFovY: GP
+      } = PP, [lP, wP] = function(PP) {
+        let [JP, RP, AP] = PP;
+        const fP = Math.hypot(JP, AP),
+          [sP, SP] = [AP / fP, -JP / fP];
         return [
-          [Ux, 0, bx],
-          [gx * bx, Zx * Ux - px * bx, -gx * Ux]
+          [sP, 0, SP],
+          [RP * SP, AP * sP - JP * SP, -RP * sP]
         ]
-      }(Ux), [kx, sx] = [px * bx, gx * Fx], ax = Ux[0] + kx * fx[0] + sx * zx[0], wx = Ux[1] + sx * zx[1], Nx = Ux[2] + kx * fx[2] + sx * zx[2], lx = (Zx - Px[1]) / wx;
-      return lx > 0 && lx < 1 / 0 ? [Px[0] + lx * ax, Px[2] + lx * Nx] : null
+      }(sP), [IP, gP] = [JP * SP, RP * GP], jP = sP[0] + IP * lP[0] + gP * wP[0], vP = sP[1] + gP * wP[1], yP = sP[2] + IP * lP[2] + gP * wP[2], zP = (AP - fP[1]) / vP;
+      return zP > 0 && zP < 1 / 0 ? [fP[0] + zP * jP, fP[2] + zP * yP] : null
     }
-    const rp = "plotsBlueprintPlacementChanged",
-      mp = {
+    const MJ = "plotsBlueprintPlacementChanged",
+      UJ = {
         size: .9,
         alpha: .2,
         crossed: !1
       };
-    class Ep {
-      constructor(xx, px) {
-        this.api = xx, this.localPlayerId = px, this.placing = null, this.view = null, this.camera = {
+    class tJ {
+      constructor(PP, JP) {
+        this.api = PP, this.localPlayerId = JP, this.placing = null, this.view = null, this.camera = {
           eye: [0, 0, 0],
           forward: [0, 0, 1],
           tanHalfFovX: 1,
           tanHalfFovY: 1
-        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = xx => {
-          var px, gx, Zx, Ux;
-          const bx = null !== (px = null === (gx = this.placing) || void 0 === gx ? void 0 : gx.rotation) && void 0 !== px ? px : 0,
+        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = PP => {
+          var JP, RP, AP, sP;
+          const SP = null !== (JP = null === (RP = this.placing) || void 0 === RP ? void 0 : RP.rotation) && void 0 !== JP ? JP : 0,
             {
-              size: Fx
-            } = Ex(xx, bx),
-            fx = this.api.Qq(this.localPlayerId),
-            [zx, kx] = null !== (Zx = null !== (Ux = function(xx, px, gx, Zx) {
-              const [Px, Ux, bx] = px, [Fx, fx, zx] = [Math.floor(gx[0]), Math.floor(gx[1]), Math.floor(gx[2])], kx = 6 + Math.max(Px, bx) / 2, [sx, ax] = [Math.ceil(kx + Px / 2), Math.ceil(kx + bx / 2)], [wx, Nx] = [Fx - sx, zx - ax], [lx, Ix] = [2 * sx + 1, 2 * ax + 1], cx = new Float64Array(lx * Ix), vx = new Uint16Array(lx * Ix);
-              for (let nx = 0; nx < lx; nx++)
-                for (let px = 0; px < Ix; px++) {
-                  const gx = Mp(xx, wx + nx, Nx + px, fx, Ux);
-                  cx[nx * Ix + px] = gx, Number.isNaN(gx) || (vx[nx * Ix + px] = Gp(xx, wx + nx, Nx + px, gx, Ux))
+              size: GP
+            } = bP(PP, SP),
+            lP = this.api.YH(this.localPlayerId),
+            [wP, IP] = null !== (AP = null !== (sP = function(PP, JP, RP, AP) {
+              const [fP, sP, SP] = JP, [GP, lP, wP] = [Math.floor(RP[0]), Math.floor(RP[1]), Math.floor(RP[2])], IP = 6 + Math.max(fP, SP) / 2, [gP, jP] = [Math.ceil(IP + fP / 2), Math.ceil(IP + SP / 2)], [vP, yP] = [GP - gP, wP - jP], [zP, pP] = [2 * gP + 1, 2 * jP + 1], xP = new Float64Array(zP * pP), LP = new Uint16Array(zP * pP);
+              for (let TP = 0; TP < zP; TP++)
+                for (let JP = 0; JP < pP; JP++) {
+                  const RP = KJ(PP, vP + TP, yP + JP, lP, sP);
+                  xP[TP * pP + JP] = RP, Number.isNaN(RP) || (LP[TP * pP + JP] = BJ(PP, vP + TP, yP + JP, RP, sP))
                 }
-              const dx = Math.hypot(Zx[0], Zx[2]),
-                Yx = [];
-              let qx = null,
-                hx = 1 / 0;
-              for (let nx = 0; nx + Px <= lx; nx++)
-                for (let xx = 0; xx + bx <= Ix; xx++) {
-                  const [px, Ux] = [wx + nx, Nx + xx], [fx, sx] = [px + Px / 2 - gx[0], Ux + bx / 2 - gx[2]], ax = Math.hypot(fx, sx);
-                  if (ax > kx || Fx >= px - 2 && Fx < px + Px + 2 && zx >= Ux - 2 && zx < Ux + bx + 2) continue;
-                  Yx.length = 0;
-                  let lx = 0;
-                  for (let gx = 0; gx < Px; gx++)
-                    for (let px = 0; px < bx; px++) Yx.push(cx[(nx + gx) * Ix + xx + px]), lx += vx[(nx + gx) * Ix + xx + px];
-                  const ox = Sp(Yx);
-                  if (null === ox) continue;
-                  const Lx = ax + 3 * (ox + lx) + (1 - (0 === dx ? 1 : (fx * Zx[0] + sx * Zx[2]) / (ax * dx))) / 2 * 6;
-                  Lx < hx && (hx = Lx, qx = [px, Ux])
+              const HP = Math.hypot(AP[0], AP[2]),
+                ZP = [];
+              let nP = null,
+                DP = 1 / 0;
+              for (let TP = 0; TP + fP <= zP; TP++)
+                for (let PP = 0; PP + SP <= pP; PP++) {
+                  const [JP, sP] = [vP + TP, yP + PP], [lP, gP] = [JP + fP / 2 - RP[0], sP + SP / 2 - RP[2]], jP = Math.hypot(lP, gP);
+                  if (jP > IP || GP >= JP - 2 && GP < JP + fP + 2 && wP >= sP - 2 && wP < sP + SP + 2) continue;
+                  ZP.length = 0;
+                  let zP = 0;
+                  for (let RP = 0; RP < fP; RP++)
+                    for (let JP = 0; JP < SP; JP++) ZP.push(xP[(TP + RP) * pP + PP + JP]), zP += LP[(TP + RP) * pP + PP + JP];
+                  const hP = QJ(ZP);
+                  if (null === hP) continue;
+                  const aP = jP + 3 * (hP + zP) + (1 - (0 === HP ? 1 : (lP * AP[0] + gP * AP[2]) / (jP * HP))) / 2 * 6;
+                  aP < DP && (DP = aP, nP = [JP, sP])
                 }
-              return qx
-            }(this.api, Fx, fx, this.camera.forward)) && void 0 !== Ux ? Ux : this.cornerOnTarget(Fx)) && void 0 !== Zx ? Zx : [Math.floor(fx[0]) + 2, Math.floor(fx[2])];
+              return nP
+            }(this.api, GP, lP, this.camera.forward)) && void 0 !== sP ? sP : this.cornerOnTarget(GP)) && void 0 !== AP ? AP : [Math.floor(lP[0]) + 2, Math.floor(lP[2])];
           this.placing = {
-            id: xx,
-            rotation: bx,
-            corner: [zx, this.playerLevel(), kx],
+            id: PP,
+            rotation: SP,
+            corner: [wP, this.playerLevel(), IP],
             sent: null,
             refusals: 0,
             hover: null,
             drag: null,
             moved: !1,
             stillSinceMs: performance.now()
-          }, this.update(), this.api.sendMessageToServer(Px, {
+          }, this.update(), this.api.sendMessageToServer(fP, {
             plotsBlueprintAction: "plotsPreview"
           })
         }, this.rotate = () => {
           const {
-            id: xx,
-            rotation: px,
-            corner: gx
-          } = this.placing, Px = Zx[(Zx.indexOf(px) + 1) % Zx.length], [Ux, , bx] = Ex(xx, px).size, [Fx, , fx] = Ex(xx, Px).size;
-          this.moveTo(gx[0] + Math.floor(Ux / 2) - Math.floor(Fx / 2), gx[2] + Math.floor(bx / 2) - Math.floor(fx / 2), Px)
-        }, this.hoverAt = (xx, px) => {
-          this.placing.hover = [xx, px], this.moveCentreTo(this.camera, xx, px)
+            id: PP,
+            rotation: JP,
+            corner: RP
+          } = this.placing, fP = AP[(AP.indexOf(JP) + 1) % AP.length], [sP, , SP] = bP(PP, JP).size, [GP, , lP] = bP(PP, fP).size;
+          this.moveTo(RP[0] + Math.floor(sP / 2) - Math.floor(GP / 2), RP[2] + Math.floor(SP / 2) - Math.floor(lP / 2), fP)
+        }, this.hoverAt = (PP, JP) => {
+          this.placing.hover = [PP, JP], this.moveCentreTo(this.camera, PP, JP)
         }, this.endHover = () => {
           this.placing.hover = null
-        }, this.beginDrag = (xx, px) => {
-          const gx = this.placing,
+        }, this.beginDrag = (PP, JP) => {
+          const RP = this.placing,
             {
-              eye: Zx,
-              forward: Px,
-              tanHalfFovX: Ux,
-              tanHalfFovY: bx
+              eye: AP,
+              forward: fP,
+              tanHalfFovX: sP,
+              tanHalfFovY: SP
             } = this.camera,
-            Fx = {
-              eye: [Zx[0], Zx[1], Zx[2]],
-              forward: [Px[0], Px[1], Px[2]],
-              tanHalfFovX: Ux,
-              tanHalfFovY: bx
+            GP = {
+              eye: [AP[0], AP[1], AP[2]],
+              forward: [fP[0], fP[1], fP[2]],
+              tanHalfFovX: sP,
+              tanHalfFovY: SP
             },
-            fx = gx.corner[1],
-            zx = ip(Fx, xx, px, fx);
-          gx.hover = null, gx.drag = zx && {
-            view: Fx,
-            ground: zx,
-            corner: [gx.corner[0], gx.corner[2]],
-            level: fx
+            lP = RP.corner[1],
+            wP = CJ(GP, PP, JP, lP);
+          RP.hover = null, RP.drag = wP && {
+            view: GP,
+            ground: wP,
+            corner: [RP.corner[0], RP.corner[2]],
+            level: lP
           }
-        }, this.dragTo = (xx, px) => {
-          const gx = this.placing.drag,
-            Zx = gx && ip(gx.view, xx, px, gx.level);
-          null !== gx && null !== Zx && this.moveTo(gx.corner[0] + Math.round(Zx[0] - gx.ground[0]), gx.corner[1] + Math.round(Zx[1] - gx.ground[1]))
+        }, this.dragTo = (PP, JP) => {
+          const RP = this.placing.drag,
+            AP = RP && CJ(RP.view, PP, JP, RP.level);
+          null !== RP && null !== AP && this.moveTo(RP.corner[0] + Math.round(AP[0] - RP.ground[0]), RP.corner[1] + Math.round(AP[1] - RP.ground[1]))
         }, this.endDrag = () => {
           this.placing.drag = null
         }, this.tap = () => {
-          const xx = this.view;
-          xx.waiting || (xx.blocked ? this.Ak({
-            ...xx,
+          const PP = this.view;
+          PP.waiting || (PP.blocked ? this.lg({
+            ...PP,
             refusals: ++this.placing.refusals
           }) : this.build())
         }, this.build = () => {
-          const xx = this.placing,
+          const PP = this.placing,
             {
-              id: px,
-              rotation: gx,
-              corner: Zx
-            } = xx;
-          this.api.sendMessageToServer(Px, {
+              id: JP,
+              rotation: RP,
+              corner: AP
+            } = PP;
+          this.api.sendMessageToServer(fP, {
             plotsBlueprintAction: "plotsPlace",
-            plotsBlueprintId: px,
-            plotsCornerX: Zx[0],
-            plotsCornerY: Zx[1],
-            plotsCornerZ: Zx[2],
-            plotsRotation: gx
-          }), xx.sent = {
+            plotsBlueprintId: JP,
+            plotsCornerX: AP[0],
+            plotsCornerY: AP[1],
+            plotsCornerZ: AP[2],
+            plotsRotation: RP
+          }), PP.sent = {
             atMs: performance.now(),
-            corner: [...Zx],
-            rotation: gx,
+            corner: [...AP],
+            rotation: RP,
             timedOut: !1
           }, this.update()
         }, this.stop = () => {
-          null !== this.placing && (this.close(), this.api.sendMessageToServer(Px, {
+          null !== this.placing && (this.close(), this.api.sendMessageToServer(fP, {
             plotsBlueprintAction: "plotsPreviewOff"
           }))
-        }, this.chunkWatch = new Op(xx), this.meshes = new Vp.p(xx)
+        }, this.chunkWatch = new eJ(PP), this.meshes = new dJ.r(PP)
       }
       getView() {
         return this.view
       }
-      Hs() {
-        const xx = this.placing;
-        null !== xx && (null !== xx.sent && !xx.sent.timedOut && performance.now() - xx.sent.atMs > vp.b ? (xx.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(xx) || this.chunkWatch.changed() || this.view.settled !== jp(xx, this.view.blocked)) && this.update())
+      cg() {
+        const PP = this.placing;
+        null !== PP && (null !== PP.sent && !PP.sent.timedOut && performance.now() - PP.sent.atMs > LJ.b ? (PP.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(PP) || this.chunkWatch.changed() || this.view.settled !== bJ(PP, this.view.blocked)) && this.update())
       }
-      afterRender(xx) {
-        ! function(xx, px) {
-          for (let gx = 0; gx < 3; gx++) px.eye[gx] = xx.cameraPosition[gx], px.forward[gx] = xx.cameraDirection[gx];
-          px.tanHalfFovX = xx.tanHalfFovX, px.tanHalfFovY = xx.tanHalfFovY
-        }(xx, this.camera);
-        const px = this.placing;
-        null !== px && null !== px.hover && this.moveCentreTo(this.camera, px.hover[0], px.hover[1])
+      afterRender(PP) {
+        ! function(PP, JP) {
+          for (let RP = 0; RP < 3; RP++) JP.eye[RP] = PP.cameraPosition[RP], JP.forward[RP] = PP.cameraDirection[RP];
+          JP.tanHalfFovX = PP.tanHalfFovX, JP.tanHalfFovY = PP.tanHalfFovY
+        }(PP, this.camera);
+        const JP = this.placing;
+        null !== JP && null !== JP.hover && this.moveCentreTo(this.camera, JP.hover[0], JP.hover[1])
       }
-      Ls(xx) {
-        const px = this.placing;
-        if (null === px || null === px.sent || "active" !== xx[0]) return;
+      Xg(PP) {
+        const JP = this.placing;
+        if (null === JP || null === JP.sent || "active" !== PP[0]) return;
         const {
-          sent: gx
-        } = px, [, Zx, Px, Ux, bx, Fx, fx] = xx;
-        Px && Zx === px.id && fx === gx.rotation && Ux === gx.corner[0] && bx === gx.corner[1] && Fx === gx.corner[2] && this.close()
+          sent: RP
+        } = JP, [, AP, fP, sP, SP, GP, lP] = PP;
+        fP && AP === JP.id && lP === RP.rotation && sP === RP.corner[0] && SP === RP.corner[1] && GP === RP.corner[2] && this.close()
       }
       endFromServer() {
         null !== this.placing && this.close()
@@ -1879,1234 +1879,1234 @@ export const modules = {
       dispose() {
         this.meshes.dispose()
       }
-      cornerOnTarget(xx) {
-        let [px, , gx] = xx;
-        const Zx = this.api.getTargetedBlock();
-        if (null === Zx) return null;
-        const [Px, , Ux] = Zx.position;
-        return [Px - Math.floor(px / 2), Ux - Math.floor(gx / 2)]
+      cornerOnTarget(PP) {
+        let [JP, , RP] = PP;
+        const AP = this.api.getTargetedBlock();
+        if (null === AP) return null;
+        const [fP, , sP] = AP.position;
+        return [fP - Math.floor(JP / 2), sP - Math.floor(RP / 2)]
       }
       playerLevel() {
-        var xx;
-        const [px, gx, Zx] = this.api.Qq(this.localPlayerId);
-        if (null !== (xx = this.api.getLocalPlayerMovement()) && void 0 !== xx && xx.onGround) return Math.ceil(gx - .01);
-        const [Px, Ux, bx] = [Math.floor(px), Math.floor(gx), Math.floor(Zx)];
-        for (let Fx = Ux; Fx >= Ux - 2; Fx--)
-          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(Px, Fx, bx))) return Fx + 1;
-        return Ux
+        var PP;
+        const [JP, RP, AP] = this.api.YH(this.localPlayerId);
+        if (null !== (PP = this.api.getLocalPlayerMovement()) && void 0 !== PP && PP.onGround) return Math.ceil(RP - .01);
+        const [fP, sP, SP] = [Math.floor(JP), Math.floor(RP), Math.floor(AP)];
+        for (let GP = sP; GP >= sP - 2; GP--)
+          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(fP, GP, SP))) return GP + 1;
+        return sP
       }
-      followPlayerLevel(xx) {
-        if (Rp(xx)) return !1;
-        const px = this.playerLevel();
-        return px !== xx.corner[1] && (xx.corner[1] = px, !0)
+      followPlayerLevel(PP) {
+        if (VJ(PP)) return !1;
+        const JP = this.playerLevel();
+        return JP !== PP.corner[1] && (PP.corner[1] = JP, !0)
       }
-      moveCentreTo(xx, px, gx) {
-        const Zx = this.placing,
-          Px = ip(xx, px, gx, Zx.corner[1]);
-        if (null !== Px) {
-          const [xx, , px] = Ex(Zx.id, Zx.rotation).size;
-          this.moveTo(Math.round(Px[0] - xx / 2), Math.round(Px[1] - px / 2))
+      moveCentreTo(PP, JP, RP) {
+        const AP = this.placing,
+          fP = CJ(PP, JP, RP, AP.corner[1]);
+        if (null !== fP) {
+          const [PP, , JP] = bP(AP.id, AP.rotation).size;
+          this.moveTo(Math.round(fP[0] - PP / 2), Math.round(fP[1] - JP / 2))
         }
       }
-      moveTo(xx, px) {
-        let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
-        const Zx = this.placing;
-        if (Rp(Zx)) return;
-        const [Px, Ux, bx] = Zx.corner;
-        if (this.centreOnPlot(Px, bx) && !this.centreOnPlot(xx, px, gx))
-          if (this.centreOnPlot(xx, bx, gx)) px = bx;
+      moveTo(PP, JP) {
+        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+        const AP = this.placing;
+        if (VJ(AP)) return;
+        const [fP, sP, SP] = AP.corner;
+        if (this.centreOnPlot(fP, SP) && !this.centreOnPlot(PP, JP, RP))
+          if (this.centreOnPlot(PP, SP, RP)) JP = SP;
           else {
-            if (!this.centreOnPlot(Px, px, gx)) return;
-            xx = Px
-          } xx === Px && px === bx && gx === Zx.rotation || (Zx.rotation = gx, Zx.corner = [xx, Ux, px], Zx.moved = !0, Zx.stillSinceMs = performance.now(), this.update())
+            if (!this.centreOnPlot(fP, JP, RP)) return;
+            PP = fP
+          } PP === fP && JP === SP && RP === AP.rotation || (AP.rotation = RP, AP.corner = [PP, sP, JP], AP.moved = !0, AP.stillSinceMs = performance.now(), this.update())
       }
-      centreOnPlot(xx, px) {
-        let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+      centreOnPlot(PP, JP) {
+        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
         const {
-          id: Zx,
-          corner: Px
-        } = this.placing, [Ux, , bx] = Ex(Zx, gx).size;
-        return this.api.canModifyBlockAt(xx + Math.floor(Ux / 2), Px[1], px + Math.floor(bx / 2))
+          id: AP,
+          corner: fP
+        } = this.placing, [sP, , SP] = bP(AP, RP).size;
+        return this.api.canModifyBlockAt(PP + Math.floor(sP / 2), fP[1], JP + Math.floor(SP / 2))
       }
       close() {
-        this.placing = null, this.meshes.dispose(), this.Ak(null)
+        this.placing = null, this.meshes.dispose(), this.lg(null)
       }
       update() {
         const {
-          id: xx,
-          rotation: px,
-          corner: gx,
-          refusals: Zx
-        } = this.placing, Px = new Vp.m, Ux = [];
-        let bx = !1,
-          Fx = 0;
+          id: PP,
+          rotation: JP,
+          corner: RP,
+          refusals: AP
+        } = this.placing, fP = new dJ.n, sP = [];
+        let SP = !1,
+          GP = 0;
         for (const {
-            offset: sx,
-            block: ax
+            offset: gP,
+            block: jP
           }
-          of Ex(xx, px).cells) {
-          const [xx, px, Zx] = [gx[0] + sx[0], gx[1] + sx[1], gx[2] + sx[2]];
-          Ux.push(xx, px, Zx);
-          const fx = !this.api.canModifyBlockAt(xx, px, Zx),
-            zx = this.api.getBlockId(xx, px, Zx),
-            kx = !Jp(zx) && !Dp(this.api.blockNameToBlockId(ax), zx);
-          bx ||= fx, Fx += kx ? 1 : 0, fx || kx ? Px.add(xx, px, Zx, Vp.h, Vp.d) : Px.add(xx, px, Zx, Kp(ax), mp, (0, Wp.e)(ax))
+          of bP(PP, JP).cells) {
+          const [PP, JP, AP] = [RP[0] + gP[0], RP[1] + gP[1], RP[2] + gP[2]];
+          sP.push(PP, JP, AP);
+          const lP = !this.api.canModifyBlockAt(PP, JP, AP),
+            wP = this.api.getBlockId(PP, JP, AP),
+            IP = !NJ(wP) && !oJ(this.api.blockNameToBlockId(jP), wP);
+          SP ||= lP, GP += IP ? 1 : 0, lP || IP ? fP.add(PP, JP, AP, dJ.g, dJ.c) : fP.add(PP, JP, AP, FJ(jP), UJ, (0, kJ.f)(jP))
         }
-        this.chunkWatch.watch(Ux), this.meshes.show(Px.toArray());
-        const fx = this.view,
-          zx = Rp(this.placing),
-          kx = jp(this.placing, bx);
-        (null === fx || void 0 === fx ? void 0 : fx.id) === xx && fx.blocked === bx && fx.toClear === Fx && fx.waiting === zx && fx.refusals === Zx && fx.settled === kx || this.Ak({
-          id: xx,
-          blocked: bx,
-          toClear: Fx,
-          waiting: zx,
-          refusals: Zx,
-          settled: kx
+        this.chunkWatch.watch(sP), this.meshes.show(fP.toArray());
+        const lP = this.view,
+          wP = VJ(this.placing),
+          IP = bJ(this.placing, SP);
+        (null === lP || void 0 === lP ? void 0 : lP.id) === PP && lP.blocked === SP && lP.toClear === GP && lP.waiting === wP && lP.refusals === AP && lP.settled === IP || this.lg({
+          id: PP,
+          blocked: SP,
+          toClear: GP,
+          waiting: wP,
+          refusals: AP,
+          settled: IP
         })
       }
-      Ak(xx) {
-        this.view = xx, nx.m.Ak(rp, xx, !0)
+      lg(PP) {
+        this.view = PP, TP.m.lg(MJ, PP, !0)
       }
     }
 
-    function jp(xx, px) {
+    function bJ(PP, JP) {
       let {
-        moved: gx,
-        stillSinceMs: Zx
-      } = xx;
-      return !px && performance.now() - Zx >= (gx ? 1500 : 6e3)
+        moved: RP,
+        stillSinceMs: AP
+      } = PP;
+      return !JP && performance.now() - AP >= (RP ? 1500 : 6e3)
     }
 
-    function Rp(xx) {
+    function VJ(PP) {
       let {
-        sent: px
-      } = xx;
-      return null !== px && !px.timedOut
+        sent: JP
+      } = PP;
+      return null !== JP && !JP.timedOut
     }
-    var Ap = gx(6105);
-    class xg {
-      constructor(xx) {
-        this.placement = xx, this.press = null
+    var EJ = RP(6177);
+    class uJ {
+      constructor(PP) {
+        this.placement = PP, this.press = null
       }
-      down(xx) {
+      down(PP) {
         if (null !== this.press) return !1;
         const {
-          id: px,
-          mouse: gx,
-          x: Zx,
-          y: Px,
-          atMs: Ux
-        } = xx;
+          id: JP,
+          mouse: RP,
+          x: AP,
+          y: fP,
+          atMs: sP
+        } = PP;
         return this.press = {
-          id: px,
-          mouse: gx,
-          x: Zx,
-          y: Px,
-          atMs: Ux,
+          id: JP,
+          mouse: RP,
+          x: AP,
+          y: fP,
+          atMs: sP,
           moved: !1
-        }, gx || this.placement.beginDrag(xx.ndcX, xx.ndcY), !0
+        }, RP || this.placement.beginDrag(PP.ndcX, PP.ndcY), !0
       }
-      move(xx) {
-        const px = this.press;
-        null !== px && px.id === xx.id && (px.moved ||= Math.hypot(xx.x - px.x, xx.y - px.y) > 8), xx.mouse ? this.placement.hoverAt(xx.ndcX, xx.ndcY) : (null === px || void 0 === px ? void 0 : px.id) === xx.id && this.placement.dragTo(xx.ndcX, xx.ndcY)
+      move(PP) {
+        const JP = this.press;
+        null !== JP && JP.id === PP.id && (JP.moved ||= Math.hypot(PP.x - JP.x, PP.y - JP.y) > 8), PP.mouse ? this.placement.hoverAt(PP.ndcX, PP.ndcY) : (null === JP || void 0 === JP ? void 0 : JP.id) === PP.id && this.placement.dragTo(PP.ndcX, PP.ndcY)
       }
-      up(xx) {
-        const px = this.press;
-        (null === px || void 0 === px ? void 0 : px.id) === xx.id && (this.move(xx), this.end(), !px.moved && (px.mouse || xx.atMs - px.atMs <= 250) && this.placement.tap())
+      up(PP) {
+        const JP = this.press;
+        (null === JP || void 0 === JP ? void 0 : JP.id) === PP.id && (this.move(PP), this.end(), !JP.moved && (JP.mouse || PP.atMs - JP.atMs <= 250) && this.placement.tap())
       }
-      cancel(xx) {
-        var px;
-        (null === (px = this.press) || void 0 === px ? void 0 : px.id) === xx && this.end()
+      cancel(PP) {
+        var JP;
+        (null === (JP = this.press) || void 0 === JP ? void 0 : JP.id) === PP && this.end()
       }
-      leave(xx) {
+      leave(PP) {
         let {
-          id: px,
-          mouse: gx
-        } = xx;
-        gx && this.placement.endHover(), this.cancel(px)
+          id: JP,
+          mouse: RP
+        } = PP;
+        RP && this.placement.endHover(), this.cancel(JP)
       }
       end() {
         this.press.mouse || this.placement.endDrag(), this.press = null
       }
     }
-    const pg = "PlotsPlacementLayer";
+    const PR = "PlotsPlacementLayer";
 
-    function gg(xx) {
+    function JR(PP) {
       let {
-        placement: px
-      } = xx;
-      return null === (0, fx.h)(rp, px.getView()) ? null : (0, Jx.jsx)(Zg, {
-        placement: px
+        placement: JP
+      } = PP;
+      return null === (0, lP.l)(MJ, JP.getView()) ? null : (0, NP.jsx)(RR, {
+        placement: JP
       })
     }
 
-    function Zg(xx) {
+    function RR(PP) {
       let {
-        placement: px
-      } = xx;
-      (0, Ap.b)(!0, !0, pg);
-      const gx = (0, Ux.useMemo)((() => new xg(px)), [px]);
-      return (0, Jx.jsx)("div", {
+        placement: JP
+      } = PP;
+      (0, EJ.e)(!0, !0, PR);
+      const RP = (0, sP.useMemo)((() => new uJ(JP)), [JP]);
+      return (0, NP.jsx)("div", {
         className: "PlotsPlacementLayer",
-        onPointerDown: xx => {
-          "mouse" === xx.pointerType && 0 !== xx.button || !gx.down(Pg(xx)) || xx.currentTarget.setPointerCapture(xx.pointerId)
+        onPointerDown: PP => {
+          "mouse" === PP.pointerType && 0 !== PP.button || !RP.down(AR(PP)) || PP.currentTarget.setPointerCapture(PP.pointerId)
         },
-        onPointerMove: xx => {
-          gx.move(Pg(xx))
+        onPointerMove: PP => {
+          RP.move(AR(PP))
         },
-        onPointerUp: xx => {
-          gx.up(Pg(xx))
+        onPointerUp: PP => {
+          RP.up(AR(PP))
         },
-        onPointerCancel: xx => {
-          gx.cancel(xx.pointerId)
+        onPointerCancel: PP => {
+          RP.cancel(PP.pointerId)
         },
-        onLostPointerCapture: xx => {
-          gx.cancel(xx.pointerId)
+        onLostPointerCapture: PP => {
+          RP.cancel(PP.pointerId)
         },
-        onPointerLeave: xx => {
-          gx.leave(Pg(xx))
+        onPointerLeave: PP => {
+          RP.leave(AR(PP))
         },
         "aria-hidden": !0
       })
     }
 
-    function Pg(xx) {
+    function AR(PP) {
       const {
-        left: px,
-        top: gx,
-        width: Zx,
-        height: Px
-      } = xx.currentTarget.getBoundingClientRect();
+        left: JP,
+        top: RP,
+        width: AP,
+        height: fP
+      } = PP.currentTarget.getBoundingClientRect();
       return {
-        id: xx.pointerId,
-        mouse: "mouse" === xx.pointerType,
-        x: xx.clientX,
-        y: xx.clientY,
-        ndcX: (xx.clientX - px) / Zx * 2 - 1,
-        ndcY: 1 - (xx.clientY - gx) / Px * 2,
-        atMs: xx.timeStamp
+        id: PP.pointerId,
+        mouse: "mouse" === PP.pointerType,
+        x: PP.clientX,
+        y: PP.clientY,
+        ndcX: (PP.clientX - JP) / AP * 2 - 1,
+        ndcY: 1 - (PP.clientY - RP) / fP * 2,
+        atMs: PP.timeStamp
       }
     }
 
-    function Ug() {
-      return (0, Ip.n)().some((xx => xx !== Ip.b && xx !== pg))
+    function fR() {
+      return (0, pJ.o)().some((PP => PP !== pJ.d && PP !== PR))
     }
-    const bg = 2500;
+    const sR = 2500;
 
-    function Fg(xx) {
+    function SR(PP) {
       let {
-        hud: px,
-        guide: gx,
-        tracker: Zx,
-        placement: Px,
-        children: bx
-      } = xx;
+        hud: JP,
+        guide: RP,
+        tracker: AP,
+        placement: fP,
+        children: SP
+      } = PP;
       const {
-        t: sx
-      } = (0, kx.D)(), {
-        isTouchScreen: ax
-      } = (0, Fx.p)(["isTouchScreen"]), wx = (0, fx.h)(gp, px.getGuide()), Nx = (0, fx.h)(pp, px.getPlot()), lx = (0, fx.h)(jx, Zx.get()), Ix = function(xx) {
+        t: gP
+      } = (0, IP.A)(), {
+        isTouchScreen: jP
+      } = (0, GP.q)(["isTouchScreen"]), vP = (0, lP.l)(RJ, JP.getGuide()), yP = (0, lP.l)(JJ, JP.getPlot()), zP = (0, lP.l)(VP, AP.get()), pP = function(PP) {
         const {
-          openInGameMenuName: px,
-          openEverythingMenuName: gx,
-          loadingOverlayVisible: Zx
-        } = (0, Fx.p)(["openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), Px = (0, cp.c)(), [bx, zx] = (0, Ux.useState)(Ug);
-        (0, Ux.useEffect)((() => {
-          const xx = () => {
-            zx(Ug())
+          openInGameMenuName: JP,
+          openEverythingMenuName: RP,
+          loadingOverlayVisible: AP
+        } = (0, GP.q)(["openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), fP = (0, xJ.d)(), [SP, wP] = (0, sP.useState)(fR);
+        (0, sP.useEffect)((() => {
+          const PP = () => {
+            wP(fR())
           };
-          xx();
-          const px = (0, Ip.j)(xx),
-            gx = (0, Ip.g)(xx);
+          PP();
+          const JP = (0, pJ.m)(PP),
+            RP = (0, pJ.l)(PP);
           return () => {
-            px(), gx()
+            JP(), RP()
           }
         }), []);
-        const kx = (0, fx.h)(rp, xx.getView()),
-          sx = "clientGame" === px;
+        const IP = (0, lP.l)(MJ, PP.getView()),
+          gP = "clientGame" === JP;
         return {
-          hudHidden: Px || Zx,
-          journalOpen: sx,
-          covered: bx || null !== gx || null !== px && !sx,
-          placing: null === kx ? null : kx.settled ? "placeBuild" : "placeSpot"
+          hudHidden: fP || AP,
+          journalOpen: gP,
+          covered: SP || null !== RP || null !== JP && !gP,
+          placing: null === IP ? null : IP.settled ? "placeBuild" : "placeSpot"
         }
-      }(Px), cx = function(xx, px, gx) {
-        return "none" === xx[0] || gx.hudHidden || gx.journalOpen || gx.covered ? null : null !== gx.placing ? gx.placing : null !== px ? "build" : "choose" === xx[1] ? "openJournal" : null
-      }(wx, null === lx ? null : lx.id, Ix), vx = function() {
-        const [xx, px] = (0, Ux.useState)(null), [gx, Zx] = (0, Ux.useState)(!1);
-        return (0, fx.g)(Zp, (() => {
-          px(performance.now())
-        })), (0, Ux.useEffect)((() => {
-          if (null === xx) return;
-          const px = window.setTimeout((() => {
-              Zx(!0)
-            }), bg),
-            gx = window.setTimeout((() => {
-              Zx(!1)
+      }(fP), xP = function(PP, JP, RP) {
+        return "none" === PP[0] || RP.hudHidden || RP.journalOpen || RP.covered ? null : null !== RP.placing ? RP.placing : null !== JP ? "build" : "choose" === PP[1] ? "openJournal" : null
+      }(vP, null === zP ? null : zP.id, pP), LP = function() {
+        const [PP, JP] = (0, sP.useState)(null), [RP, AP] = (0, sP.useState)(!1);
+        return (0, lP.h)(AJ, (() => {
+          JP(performance.now())
+        })), (0, sP.useEffect)((() => {
+          if (null === PP) return;
+          const JP = window.setTimeout((() => {
+              AP(!0)
+            }), sR),
+            RP = window.setTimeout((() => {
+              AP(!1)
             }), 7500);
           return () => {
-            window.clearTimeout(px), window.clearTimeout(gx)
+            window.clearTimeout(JP), window.clearTimeout(RP)
           }
-        }), [xx]), gx
-      }() && !Ix.hudHidden && !Ix.covered && !Ix.journalOpen && null === Ix.placing, [dx, Yx] = (0, Ux.useState)(!1);
-      (0, Ux.useEffect)((() => {
-        Ix.journalOpen && Yx(!0)
-      }), [Ix.journalOpen]);
-      const [qx, nx] = (0, Ux.useState)(null), [ox, Lx] = (0, Ux.useState)(null), [Tx, Cx] = (0, Ux.useState)(null), Hx = (0, Ux.useMemo)((() => ({
-        hint: cx,
-        journalRef: nx,
-        placementCardRef: Lx,
-        buildRef: Cx
-      })), [cx]), Bx = "plot" === Nx[0] && "own" === Nx[5], ex = ax && !dx && Bx ? {
-        onSkip: gx.skip
+        }), [PP]), RP
+      }() && !pP.hudHidden && !pP.covered && !pP.journalOpen && null === pP.placing, [HP, ZP] = (0, sP.useState)(!1);
+      (0, sP.useEffect)((() => {
+        pP.journalOpen && ZP(!0)
+      }), [pP.journalOpen]);
+      const [nP, TP] = (0, sP.useState)(null), [hP, aP] = (0, sP.useState)(null), [YP, iP] = (0, sP.useState)(null), WP = (0, sP.useMemo)((() => ({
+        hint: xP,
+        journalRef: TP,
+        placementCardRef: aP,
+        buildRef: iP
+      })), [xP]), mP = "plot" === yP[0] && "own" === yP[5], OP = jP && !HP && mP ? {
+        onSkip: RP.skip
       } : null;
-      return (0, Jx.jsxs)(hx.Provider, {
-        value: Hx,
-        children: [bx, "openJournal" === cx && null !== qx && (0, Jx.jsx)(kp, {
-          target: qx,
+      return (0, NP.jsxs)(DP.Provider, {
+        value: WP,
+        children: [SP, "openJournal" === xP && null !== nP && (0, NP.jsx)(IJ, {
+          target: nP,
           placement: "left",
-          spotlight: ex,
-          children: ax ? sx("plotsGame:guideOpenJournal") : sx("plotsGame:guideOpenJournalKeys", {
-            key: (0, zx.m)(Qx)
+          spotlight: OP,
+          children: jP ? gP("plotsGame:guideOpenJournal") : gP("plotsGame:guideOpenJournalKeys", {
+            key: (0, wP.m)(cP)
           })
-        }), "placeSpot" === cx && null !== ox && (0, Jx.jsxs)(Jx.Fragment, {
-          children: [ax && (0, Jx.jsx)(lp, {}), (0, Jx.jsx)(kp, {
-            target: ox,
+        }), "placeSpot" === xP && null !== hP && (0, NP.jsxs)(NP.Fragment, {
+          children: [jP && (0, NP.jsx)(zJ, {}), (0, NP.jsx)(IJ, {
+            target: hP,
             placement: "top",
-            children: sx(ax ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
+            children: gP(jP ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
           })]
-        }), "placeBuild" === cx && null !== Tx && null !== ox && (0, Jx.jsx)(kp, {
-          target: ax ? Tx : ox,
+        }), "placeBuild" === xP && null !== YP && null !== hP && (0, NP.jsx)(IJ, {
+          target: jP ? YP : hP,
           placement: "top",
-          children: sx(ax ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
-        }), "build" === cx && null !== lx && (0, Jx.jsx)(wp, {
-          progress: lx,
-          guide: gx
-        }), vx && null !== qx && (0, Jx.jsx)(kp, {
-          target: qx,
+          children: gP(jP ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
+        }), "build" === xP && null !== zP && (0, NP.jsx)(vJ, {
+          progress: zP,
+          guide: RP
+        }), LP && null !== nP && (0, NP.jsx)(IJ, {
+          target: nP,
           placement: "left",
-          children: sx("plotsGame:guideMoreBuilds")
+          children: gP("plotsGame:guideMoreBuilds")
         })]
       })
     }
-    var fg = gx(42150),
-      zg = gx(42157);
-    class kg {
-      constructor(xx, px, gx) {
-        this.api = xx, this.localPlayerId = px, this.nextCell = gx, this.hand = null, this.skip = () => {
+    var GR = RP(42437),
+      lR = RP(42439);
+    class wR {
+      constructor(PP, JP, RP) {
+        this.api = PP, this.localPlayerId = JP, this.nextCell = RP, this.hand = null, this.skip = () => {
           this.api.sendMessageToServer("plotsGuideSkip", null)
-        }, this.bindHand = xx => {
-          this.hand = xx
+        }, this.bindHand = PP => {
+          this.hand = PP
         }
       }
-      afterRender(xx) {
-        const px = this.hand;
-        if (null === px) return;
-        const gx = this.nextCell.get();
-        if (null === gx) return void(0, fg.g)(px, !0);
-        const Zx = (0, zg.b)(px, xx, this.api.getPositionView(this.localPlayerId), gx, 1, 40);
-        null !== Zx && (0, fg.c)(px, Math.round(100 * Zx.x) / 100, Math.round(100 * Zx.y) / 100)
+      afterRender(PP) {
+        const JP = this.hand;
+        if (null === JP) return;
+        const RP = this.nextCell.get();
+        if (null === RP) return void(0, GR.e)(JP, !0);
+        const AP = (0, lR.b)(JP, PP, this.api.getPositionView(this.localPlayerId), RP, 1, 40);
+        null !== AP && (0, GR.b)(JP, Math.round(100 * AP.x) / 100, Math.round(100 * AP.y) / 100)
       }
     }
-    var sg = gx(1770),
-      ag = gx(6090),
-      wg = gx(1243);
-    const Ng = {
-        farm_hut: gx.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
-        farm_house: gx.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
-        farm_barn: gx.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
-        rusticHome_tent: gx.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
-        rusticHome_cabin: gx.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
-        rusticHome_house: gx.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
-        market_stand: gx.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
-        market_stall: gx.p + "static/media/market_stall.9a562807f9dff591618a.webp",
-        market_shop: gx.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
-        castle_wall: gx.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
-        castle_gate: gx.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
-        castle_tower: gx.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
+    var IR = RP(1784),
+      gR = RP(6166),
+      jR = RP(1219);
+    const vR = {
+        farm_hut: RP.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
+        farm_house: RP.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
+        farm_barn: RP.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
+        rusticHome_tent: RP.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
+        rusticHome_cabin: RP.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
+        rusticHome_house: RP.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
+        market_stand: RP.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
+        market_stall: RP.p + "static/media/market_stall.9a562807f9dff591618a.webp",
+        market_shop: RP.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
+        castle_wall: RP.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
+        castle_gate: RP.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
+        castle_tower: RP.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
       },
-      lg = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
-      Ig = ["market_stand", "rusticHome_tent", "farm_hut"].map((xx => ({
-        id: xx,
-        blocks: Ex(xx, 0).cells.length
-      }))).sort(((xx, px) => xx.blocks - px.blocks)).map(((xx, px) => ({
-        ...xx,
-        effortKey: lg[px]
+      yR = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
+      zR = ["market_stand", "rusticHome_tent", "farm_hut"].map((PP => ({
+        id: PP,
+        blocks: bP(PP, 0).cells.length
+      }))).sort(((PP, JP) => PP.blocks - JP.blocks)).map(((PP, JP) => ({
+        ...PP,
+        effortKey: yR[JP]
       })));
 
-    function cg(xx) {
+    function pR(PP) {
       let {
-        onBuild: px
-      } = xx;
+        onBuild: JP
+      } = PP;
       const {
-        t: gx
-      } = (0, kx.D)();
-      return (0, Jx.jsx)("div", {
+        t: RP
+      } = (0, IP.A)();
+      return (0, NP.jsx)("div", {
         className: "PlotsJournalBookPages PlotsGuideChooserCover",
-        children: (0, Jx.jsxs)("div", {
+        children: (0, NP.jsxs)("div", {
           className: "PlotsGuideChooser",
-          children: [(0, Jx.jsx)("h3", {
+          children: [(0, NP.jsx)("h3", {
             className: "PlotsGuideChooserTitle",
-            children: gx("plotsGame:guidePickTitle")
-          }), (0, Jx.jsxs)("p", {
+            children: RP("plotsGame:guidePickTitle")
+          }), (0, NP.jsxs)("p", {
             className: "PlotsGuideChooserNote",
-            children: [(0, Jx.jsx)("img", {
-              src: bp,
+            children: [(0, NP.jsx)("img", {
+              src: SJ,
               alt: "",
               draggable: !1
-            }), gx("plotsGame:guidePickNote")]
-          }), (0, Jx.jsx)("div", {
+            }), RP("plotsGame:guidePickNote")]
+          }), (0, NP.jsx)("div", {
             className: "PlotsGuideChooserStarters",
-            children: Ig.map((xx => {
+            children: zR.map((PP => {
               let {
-                id: Zx,
-                blocks: Px,
-                effortKey: Ux
-              } = xx;
-              return (0, Jx.jsxs)("article", {
+                id: AP,
+                blocks: fP,
+                effortKey: sP
+              } = PP;
+              return (0, NP.jsxs)("article", {
                 className: "PlotsGuideStarter",
-                children: [(0, Jx.jsx)("button", {
+                children: [(0, NP.jsx)("button", {
                   type: "button",
                   className: "PlotsGuideStarterSketch",
                   tabIndex: -1,
                   "aria-hidden": !0,
                   "data-pad-ignore": !0,
                   onClick: () => {
-                    px(Zx)
+                    JP(AP)
                   },
-                  children: (0, Jx.jsx)("img", {
-                    src: Ng[Zx],
+                  children: (0, NP.jsx)("img", {
+                    src: vR[AP],
                     alt: "",
                     draggable: !1
                   })
-                }), (0, Jx.jsxs)("div", {
+                }), (0, NP.jsxs)("div", {
                   className: "PlotsGuideStarterInfo",
-                  children: [(0, Jx.jsxs)("span", {
+                  children: [(0, NP.jsxs)("span", {
                     className: "PlotsGuideStarterText",
-                    children: [(0, Jx.jsx)("span", {
+                    children: [(0, NP.jsx)("span", {
                       className: "PlotsGuideStarterName",
-                      children: gx(Cx(Zx).displayName.translationKey)
-                    }), (0, Jx.jsx)("span", {
+                      children: RP(iP(AP).displayName.translationKey)
+                    }), (0, NP.jsx)("span", {
                       className: "PlotsGuideStarterEffort",
-                      children: gx(Ux)
-                    }), (0, Jx.jsx)("span", {
+                      children: RP(sP)
+                    }), (0, NP.jsx)("span", {
                       className: "PlotsGuideStarterBlocks",
-                      children: gx("plotsGame:journalBlocks", {
-                        blocks: String(Px)
+                      children: RP("plotsGame:journalBlocks", {
+                        blocks: String(fP)
                       })
                     })]
-                  }), (0, Jx.jsx)(sg.p, {
+                  }), (0, NP.jsx)(IR.j, {
                     onClick: () => {
-                      px(Zx)
+                      JP(AP)
                     },
-                    children: gx("plotsGame:placementBuild")
+                    children: RP("plotsGame:placementBuild")
                   })]
                 })]
-              }, Zx)
+              }, AP)
             }))
           })]
         })
       })
     }
 
-    function vg(xx) {
+    function xR(PP) {
       let {
-        direction: px,
-        disabled: gx,
-        onTurn: Zx
-      } = xx;
+        direction: JP,
+        disabled: RP,
+        onTurn: AP
+      } = PP;
       const {
-        t: Px
-      } = (0, kx.D)();
-      return (0, Jx.jsx)("div", {
-        className: ax()("PlotsJournalArrow", px),
-        children: (0, Jx.jsx)(sg.g, {
-          disabled: gx,
-          ariaLabel: Px("Forward" === px ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
+        t: fP
+      } = (0, IP.A)();
+      return (0, NP.jsx)("div", {
+        className: jP()("PlotsJournalArrow", JP),
+        children: (0, NP.jsx)(IR.c, {
+          disabled: RP,
+          ariaLabel: fP("Forward" === JP ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
           onClick: () => {
-            Zx(px)
+            AP(JP)
           },
-          children: (0, Jx.jsx)(Ix.b, {
+          children: (0, NP.jsx)(pP.b, {
             name: "angle-up"
           })
         })
       })
     }
-    var dg = gx(11287);
-    const Yg = {
+    var LR = RP(11286);
+    const HR = {
       small: "plotsGame:journalTierSmall",
       medium: "plotsGame:journalTierMedium",
       large: "plotsGame:journalTierLarge"
     };
 
-    function qg(xx) {
+    function ZR(PP) {
       let {
-        page: px,
-        building: gx,
-        onBuild: Zx,
-        onPutAway: Px
-      } = xx;
+        page: JP,
+        building: RP,
+        onBuild: AP,
+        onPutAway: fP
+      } = PP;
       const {
-        t: Ux
-      } = (0, kx.D)(), {
-        displayName: bx,
-        tier: Fx
-      } = Cx(px.id), fx = Ex(px.id, 0).cells.length, zx = "locked" === px.state, sx = gx ? sg.g : sg.p;
-      return (0, Jx.jsxs)("article", {
-        className: ax()("PlotsJournalPage", {
-          Locked: zx
+        t: sP
+      } = (0, IP.A)(), {
+        displayName: SP,
+        tier: GP
+      } = iP(JP.id), lP = bP(JP.id, 0).cells.length, wP = "locked" === JP.state, gP = RP ? IR.c : IR.j;
+      return (0, NP.jsxs)("article", {
+        className: jP()("PlotsJournalPage", {
+          Locked: wP
         }),
-        children: [(0, Jx.jsx)("h3", {
+        children: [(0, NP.jsx)("h3", {
           className: "PlotsJournalPageName",
-          children: Ux(bx.translationKey)
-        }), (0, Jx.jsxs)("div", {
+          children: sP(SP.translationKey)
+        }), (0, NP.jsxs)("div", {
           className: "PlotsJournalPageMeta",
-          children: [Ux(Yg[Fx]), " \xb7 ", Ux("plotsGame:journalBlocks", {
-            blocks: String(fx)
+          children: [sP(HR[GP]), " \xb7 ", sP("plotsGame:journalBlocks", {
+            blocks: String(lP)
           })]
-        }), (0, Jx.jsxs)("div", {
+        }), (0, NP.jsxs)("div", {
           className: "PlotsJournalSketch",
-          children: [Tx.map((xx => (0, Jx.jsx)("img", {
-            className: ax()({
-              Shown: xx === px.id
+          children: [YP.map((PP => (0, NP.jsx)("img", {
+            className: jP()({
+              Shown: PP === JP.id
             }),
-            src: Ng[xx],
+            src: vR[PP],
             alt: "",
             draggable: !1
-          }, xx))), "completed" === px.state && (0, Jx.jsx)("span", {
+          }, PP))), "completed" === JP.state && (0, NP.jsx)("span", {
             className: "PlotsJournalStamp",
-            children: Ux("plotsGame:journalBuilt")
-          }), zx && (0, Jx.jsx)("span", {
+            children: sP("plotsGame:journalBuilt")
+          }), wP && (0, NP.jsx)("span", {
             className: "PlotsJournalLock",
-            children: (0, Jx.jsx)(Ix.b, {
+            children: (0, NP.jsx)(pP.b, {
               name: "lock"
             })
           })]
-        }), null !== px.note && (0, Jx.jsx)("p", {
+        }), null !== JP.note && (0, NP.jsx)("p", {
           className: "PlotsJournalNote",
-          children: Ux(px.note)
-        }), (0, Jx.jsxs)("div", {
+          children: sP(JP.note)
+        }), (0, NP.jsxs)("div", {
           className: "PlotsJournalPageAction",
-          children: ["locked" === px.state && (0, Jx.jsx)("p", {
+          children: ["locked" === JP.state && (0, NP.jsx)("p", {
             className: "PlotsJournalHint",
-            children: Ux("plotsGame:journalLocked", {
-              name: Ux(Cx(px.unlockedBy).displayName.translationKey)
+            children: sP("plotsGame:journalLocked", {
+              name: sP(iP(JP.unlockedBy).displayName.translationKey)
             })
-          }), px.active && (0, Jx.jsxs)(Jx.Fragment, {
-            children: [(0, Jx.jsx)("p", {
+          }), JP.active && (0, NP.jsxs)(NP.Fragment, {
+            children: [(0, NP.jsx)("p", {
               className: "PlotsJournalHint Building",
-              children: Ux("plotsGame:journalBuilding")
-            }), (0, Jx.jsx)(sg.j, {
-              onClick: Px,
-              children: Ux("plotsGame:journalPutAway")
+              children: sP("plotsGame:journalBuilding")
+            }), (0, NP.jsx)(IR.f, {
+              onClick: fP,
+              children: sP("plotsGame:journalPutAway")
             })]
-          }), !zx && !px.active && (0, Jx.jsx)(sx, {
+          }), !wP && !JP.active && (0, NP.jsx)(gP, {
             onClick: () => {
-              Zx(px.id)
+              AP(JP.id)
             },
-            children: Ux("plotsGame:placementBuild")
+            children: sP("plotsGame:placementBuild")
           })]
         })]
       })
     }
 
-    function hg(xx) {
+    function nR(PP) {
       let {
-        className: px,
-        page: gx,
-        hidden: Zx,
-        building: Px,
-        journal: bx
-      } = xx;
-      const Fx = (0, Ux.useRef)(null);
-      return (0, dg.c)(Fx, Zx), (0, Jx.jsxs)("div", {
-        ref: Fx,
-        className: ax()("PlotsJournalSide", px),
-        children: [void 0 !== gx && (0, Jx.jsx)(qg, {
-          page: gx,
-          building: Px,
-          onBuild: bx.build,
-          onPutAway: bx.putAway
-        }), void 0 === gx && (0, Jx.jsx)("div", {
+        className: JP,
+        page: RP,
+        hidden: AP,
+        building: fP,
+        journal: SP
+      } = PP;
+      const GP = (0, sP.useRef)(null);
+      return (0, LR.c)(GP, AP), (0, NP.jsxs)("div", {
+        ref: GP,
+        className: jP()("PlotsJournalSide", JP),
+        children: [void 0 !== RP && (0, NP.jsx)(ZR, {
+          page: RP,
+          building: fP,
+          onBuild: SP.build,
+          onPutAway: SP.putAway
+        }), void 0 === RP && (0, NP.jsx)("div", {
           className: "PlotsJournalPage"
         })]
       })
     }
-    var ng = gx(2355);
+    var DR = RP(2356);
 
-    function og(xx) {
-      return Math.cos((0, ng.k)(xx))
+    function TR(PP) {
+      return Math.cos((0, DR.l)(PP))
     }
 
-    function Lg(xx) {
-      return (0, ng.E)(Math.acos(op.d.clamp(xx, -1, 1)))
+    function hR(PP) {
+      return (0, DR.I)(Math.acos(hJ.b.clamp(PP, -1, 1)))
     }
 
-    function Tg(xx, px, gx, Zx, Px) {
-      const Ux = Math.abs(px - xx),
-        bx = (0, ng.E)(Px / (gx * Math.abs(Math.sin((0, ng.k)(xx))))),
-        Fx = 450 * Math.min(1, Ux / Zx),
-        fx = bx > 0 ? 3 * Ux / bx : 1 / 0;
-      return Math.round(Math.max(120, Math.min(Fx, fx)))
+    function aR(PP, JP, RP, AP, fP) {
+      const sP = Math.abs(JP - PP),
+        SP = (0, DR.I)(fP / (RP * Math.abs(Math.sin((0, DR.l)(PP))))),
+        GP = 450 * Math.min(1, sP / AP),
+        lP = SP > 0 ? 3 * sP / SP : 1 / 0;
+      return Math.round(Math.max(120, Math.min(GP, lP)))
     }
-    class Cg {
+    class YR {
       constructor() {
         this.samples = []
       }
-      add(xx, px) {
+      add(PP, JP) {
         for (this.samples.push({
-            x: xx,
-            at: px
-          }); px - this.samples[0].at > 100;) this.samples.shift()
+            x: PP,
+            at: JP
+          }); JP - this.samples[0].at > 100;) this.samples.shift()
       }
       get() {
-        const xx = this.samples[0],
-          px = this.samples[this.samples.length - 1];
-        return px.at > xx.at ? (px.x - xx.x) / (px.at - xx.at) : 0
+        const PP = this.samples[0],
+          JP = this.samples[this.samples.length - 1];
+        return JP.at > PP.at ? (JP.x - PP.x) / (JP.at - PP.at) : 0
       }
     }
-    var Hg = gx(4473);
+    var iR = RP(4500);
 
-    function Bg(xx) {
-      return Lg(new DOMMatrixReadOnly(getComputedStyle(xx).transform).m11)
+    function WR(PP) {
+      return hR(new DOMMatrixReadOnly(getComputedStyle(PP).transform).m11)
     }
 
-    function eg(xx, px) {
-      xx.style.transform = `rotateY(${-px}deg)`, xx.classList.add("Turning")
+    function mR(PP, JP) {
+      PP.style.transform = `rotateY(${-JP}deg)`, PP.classList.add("Turning")
     }
 
-    function Xg(xx, px, gx) {
-      const [Zx, Px] = (0, Ux.useState)(gx), bx = (0, Ux.useRef)(null), Fx = (0, Ux.useRef)(null), fx = (0, Ux.useRef)({
+    function OR(PP, JP, RP) {
+      const [AP, fP] = (0, sP.useState)(RP), SP = (0, sP.useRef)(null), GP = (0, sP.useRef)(null), lP = (0, sP.useRef)({
         Forward: null,
         Back: null
-      }), zx = px ? 2 : 1, kx = px ? 180 : 90, sx = Zx - Zx % zx, ax = sx > 0, wx = sx + zx < xx, Nx = (0, Ux.useCallback)((() => {
-        const xx = Fx.current;
-        return null === xx ? sx : (Fx.current = null, xx.animation.cancel(), (px = fx.current[xx.direction]).style.transform = "", px.classList.remove("Turning"), null === xx.next ? sx : (Px(xx.next), xx.next));
-        var px
-      }), [sx]), lx = (0, Ux.useCallback)(((xx, px, gx, Zx) => {
-        const Px = fx.current[xx],
-          Ux = Bg(Px),
-          bx = px === ("Forward" === xx) ? kx : 0;
-        eg(Px, bx);
-        const sx = Px.animate([{
-          transform: `rotateY(${-Ux}deg)`
+      }), wP = JP ? 2 : 1, IP = JP ? 180 : 90, gP = AP - AP % wP, jP = gP > 0, vP = gP + wP < PP, yP = (0, sP.useCallback)((() => {
+        const PP = GP.current;
+        return null === PP ? gP : (GP.current = null, PP.animation.cancel(), (JP = lP.current[PP.direction]).style.transform = "", JP.classList.remove("Turning"), null === PP.next ? gP : (fP(PP.next), PP.next));
+        var JP
+      }), [gP]), zP = (0, sP.useCallback)(((PP, JP, RP, AP) => {
+        const fP = lP.current[PP],
+          sP = WR(fP),
+          SP = JP === ("Forward" === PP) ? IP : 0;
+        mR(fP, SP);
+        const gP = fP.animate([{
+          transform: `rotateY(${-sP}deg)`
         }, {
-          transform: `rotateY(${-bx}deg)`
+          transform: `rotateY(${-SP}deg)`
         }], {
-          duration: (0, Hg.e)() ? 0 : Tg(Ux, bx, Px.offsetWidth, kx, bx > Ux ? -gx : gx),
+          duration: (0, iR.b)() ? 0 : aR(sP, SP, fP.offsetWidth, IP, SP > sP ? -RP : RP),
           easing: "cubic-bezier(0.25, 0.75, 0.5, 1)"
         });
-        Fx.current = {
-          direction: xx,
-          animation: sx,
-          next: px ? Zx + ("Forward" === xx ? zx : -zx) : null
-        }, sx.onfinish = () => {
-          var xx;
-          (null === (xx = Fx.current) || void 0 === xx ? void 0 : xx.animation) === sx && Nx()
+        GP.current = {
+          direction: PP,
+          animation: gP,
+          next: JP ? AP + ("Forward" === PP ? wP : -wP) : null
+        }, gP.onfinish = () => {
+          var PP;
+          (null === (PP = GP.current) || void 0 === PP ? void 0 : PP.animation) === gP && yP()
         }
-      }), [zx, kx, Nx]), Ix = (0, Ux.useCallback)((px => {
-        if (null !== bx.current) return;
-        const gx = Nx();
-        ("Forward" === px ? gx + zx < xx : gx > 0) && lx(px, !0, 0, gx)
-      }), [Nx, lx, zx, xx]);
-      (0, Ux.useEffect)((() => () => {
-        var xx;
-        null === (xx = Fx.current) || void 0 === xx || xx.animation.cancel()
-      }), []), (0, Ux.useEffect)((() => {
-        const xx = xx => {
-          var px;
-          xx.pointerId !== (null === (px = bx.current) || void 0 === px ? void 0 : px.pointerId) || bx.current.following || (bx.current = null)
+      }), [wP, IP, yP]), pP = (0, sP.useCallback)((JP => {
+        if (null !== SP.current) return;
+        const RP = yP();
+        ("Forward" === JP ? RP + wP < PP : RP > 0) && zP(JP, !0, 0, RP)
+      }), [yP, zP, wP, PP]);
+      (0, sP.useEffect)((() => () => {
+        var PP;
+        null === (PP = GP.current) || void 0 === PP || PP.animation.cancel()
+      }), []), (0, sP.useEffect)((() => {
+        const PP = PP => {
+          var JP;
+          PP.pointerId !== (null === (JP = SP.current) || void 0 === JP ? void 0 : JP.pointerId) || SP.current.following || (SP.current = null)
         };
-        return window.addEventListener("pointerup", xx), () => {
-          window.removeEventListener("pointerup", xx)
+        return window.addEventListener("pointerup", PP), () => {
+          window.removeEventListener("pointerup", PP)
         }
       }), []);
-      const cx = (xx, px, gx) => {
-          const Zx = function(xx, px, gx, Zx) {
-            return (xx < 0 ? gx : Zx) ? op.d.clampAbs(xx, px) : Math.sign(xx) * px * (1 - 1 / (.55 * Math.abs(xx) / px + 1))
-          }(xx.base + gx, zx * xx.width, wx, ax);
-          return "Forward" === px ? Math.min(Zx, 0) : Math.max(Zx, 0)
+      const xP = (PP, JP, RP) => {
+          const AP = function(PP, JP, RP, AP) {
+            return (PP < 0 ? RP : AP) ? hJ.b.clampAbs(PP, JP) : Math.sign(PP) * JP * (1 - 1 / (.55 * Math.abs(PP) / JP + 1))
+          }(PP.base + RP, wP * PP.width, vP, jP);
+          return "Forward" === JP ? Math.min(AP, 0) : Math.max(AP, 0)
         },
-        vx = (xx, px) => {
-          const gx = bx.current;
-          if (bx.current = null, null === gx.direction) return;
-          gx.speed.add(xx, px);
-          const Zx = gx.speed.get(),
-            Px = cx(gx, gx.direction, xx - gx.x);
-          lx(gx.direction, null !== function(xx, px, gx, Zx, Px) {
-            if (Math.abs(px) >= .3 ? Math.sign(px) !== Math.sign(xx) : Math.abs(xx) < .5 * gx) return null;
-            const Ux = xx < 0 ? "Forward" : "Back";
-            return ("Forward" === Ux ? Zx : Px) ? Ux : null
-          }(Px, Zx, zx * gx.width, wx, ax), Zx, sx)
+        LP = (PP, JP) => {
+          const RP = SP.current;
+          if (SP.current = null, null === RP.direction) return;
+          RP.speed.add(PP, JP);
+          const AP = RP.speed.get(),
+            fP = xP(RP, RP.direction, PP - RP.x);
+          zP(RP.direction, null !== function(PP, JP, RP, AP, fP) {
+            if (Math.abs(JP) >= .3 ? Math.sign(JP) !== Math.sign(PP) : Math.abs(PP) < .5 * RP) return null;
+            const sP = PP < 0 ? "Forward" : "Back";
+            return ("Forward" === sP ? AP : fP) ? sP : null
+          }(fP, AP, wP * RP.width, vP, jP), AP, gP)
         },
-        dx = {
-          onPointerDown: xx => {
-            var px;
-            if (!xx.isPrimary || 0 !== xx.button || null !== Fx.current && null !== xx.target.closest("button")) return;
-            const gx = new Cg;
-            gx.add(xx.clientX, xx.timeStamp);
-            const Zx = fx.current.Forward.offsetWidth,
-              Px = Fx.current;
-            Fx.current = null;
-            let Ux = 0;
-            if (null !== Px) {
-              const px = fx.current[Px.direction],
-                gx = Bg(px);
-              Px.animation.cancel(), eg(px, gx), Ux = function(xx, px, gx, Zx) {
-                return (xx < 0 ? gx : Zx) ? xx : Math.sign(xx) * px * (1 / (1 - Math.min(Math.abs(xx) / px, .99)) - 1) / .55
-              }(function(xx, px, gx, Zx) {
-                return gx * (og(px) - og("Forward" === xx ? 0 : Zx))
-              }(Px.direction, gx, Zx, kx), zx * Zx, wx, ax), xx.currentTarget.setPointerCapture(xx.pointerId)
+        HP = {
+          onPointerDown: PP => {
+            var JP;
+            if (!PP.isPrimary || 0 !== PP.button || null !== GP.current && null !== PP.target.closest("button")) return;
+            const RP = new YR;
+            RP.add(PP.clientX, PP.timeStamp);
+            const AP = lP.current.Forward.offsetWidth,
+              fP = GP.current;
+            GP.current = null;
+            let sP = 0;
+            if (null !== fP) {
+              const JP = lP.current[fP.direction],
+                RP = WR(JP);
+              fP.animation.cancel(), mR(JP, RP), sP = function(PP, JP, RP, AP) {
+                return (PP < 0 ? RP : AP) ? PP : Math.sign(PP) * JP * (1 / (1 - Math.min(Math.abs(PP) / JP, .99)) - 1) / .55
+              }(function(PP, JP, RP, AP) {
+                return RP * (TR(JP) - TR("Forward" === PP ? 0 : AP))
+              }(fP.direction, RP, AP, IP), wP * AP, vP, jP), PP.currentTarget.setPointerCapture(PP.pointerId)
             }
-            bx.current = {
-              pointerId: xx.pointerId,
-              x: xx.clientX,
-              y: xx.clientY,
-              base: Ux,
-              width: Zx,
-              following: null !== Px,
-              direction: null !== (px = null === Px || void 0 === Px ? void 0 : Px.direction) && void 0 !== px ? px : null,
-              speed: gx
+            SP.current = {
+              pointerId: PP.pointerId,
+              x: PP.clientX,
+              y: PP.clientY,
+              base: sP,
+              width: AP,
+              following: null !== fP,
+              direction: null !== (JP = null === fP || void 0 === fP ? void 0 : fP.direction) && void 0 !== JP ? JP : null,
+              speed: RP
             }
           },
-          onPointerMove: xx => {
-            const px = bx.current;
-            if (null === px || xx.pointerId !== px.pointerId) return;
-            if (0 === xx.buttons) return void vx(xx.clientX, xx.timeStamp);
-            const gx = xx.clientX - px.x;
-            !px.following && function(xx, px) {
-              return Math.abs(xx) > 8 && Math.abs(xx) > Math.abs(px)
-            }(gx, xx.clientY - px.y) && (px.following = !0, px.direction = gx < 0 ? "Forward" : "Back", xx.currentTarget.setPointerCapture(xx.pointerId)), null !== px.direction && (px.speed.add(xx.clientX, xx.timeStamp), eg(fx.current[px.direction], function(xx, px, gx, Zx) {
-              const Px = gx * og("Forward" === xx ? 0 : Zx) + px;
-              return op.d.clamp(Lg(Px / gx), 0, Zx)
-            }(px.direction, cx(px, px.direction, gx), px.width, kx)))
+          onPointerMove: PP => {
+            const JP = SP.current;
+            if (null === JP || PP.pointerId !== JP.pointerId) return;
+            if (0 === PP.buttons) return void LP(PP.clientX, PP.timeStamp);
+            const RP = PP.clientX - JP.x;
+            !JP.following && function(PP, JP) {
+              return Math.abs(PP) > 8 && Math.abs(PP) > Math.abs(JP)
+            }(RP, PP.clientY - JP.y) && (JP.following = !0, JP.direction = RP < 0 ? "Forward" : "Back", PP.currentTarget.setPointerCapture(PP.pointerId)), null !== JP.direction && (JP.speed.add(PP.clientX, PP.timeStamp), mR(lP.current[JP.direction], function(PP, JP, RP, AP) {
+              const fP = RP * TR("Forward" === PP ? 0 : AP) + JP;
+              return hJ.b.clamp(hR(fP / RP), 0, AP)
+            }(JP.direction, xP(JP, JP.direction, RP), JP.width, IP)))
           },
-          onPointerUp: xx => {
-            var px;
-            xx.pointerId === (null === (px = bx.current) || void 0 === px ? void 0 : px.pointerId) && vx(xx.clientX, xx.timeStamp)
+          onPointerUp: PP => {
+            var JP;
+            PP.pointerId === (null === (JP = SP.current) || void 0 === JP ? void 0 : JP.pointerId) && LP(PP.clientX, PP.timeStamp)
           },
-          onPointerCancel: xx => {
-            const px = bx.current;
-            xx.pointerId === (null === px || void 0 === px ? void 0 : px.pointerId) && (bx.current = null, null !== px.direction && lx(px.direction, !1, 0, sx))
+          onPointerCancel: PP => {
+            const JP = SP.current;
+            PP.pointerId === (null === JP || void 0 === JP ? void 0 : JP.pointerId) && (SP.current = null, null !== JP.direction && zP(JP.direction, !1, 0, gP))
           }
         };
       return {
-        first: sx,
-        step: zx,
-        canGoBack: ax,
-        canGoForward: wx,
-        turnPage: Ix,
-        leaves: fx,
-        pagesHandlers: dx
+        first: gP,
+        step: wP,
+        canGoBack: jP,
+        canGoForward: vP,
+        turnPage: pP,
+        leaves: lP,
+        pagesHandlers: HP
       }
     }
 
-    function yg(xx, px) {
-      return xx > px && xx >= 600
+    function rR(PP, JP) {
+      return PP > JP && PP >= 600
     }
 
-    function Dg(xx) {
+    function XR(PP) {
       let {
-        journal: px,
-        hud: gx,
-        guide: Zx
-      } = xx;
+        journal: JP,
+        hud: RP,
+        guide: AP
+      } = PP;
       const {
-        t: Px
-      } = (0, kx.D)(), Fx = (0, fx.h)(yx, px.getPages()), zx = (0, fx.h)(gp, gx.getGuide()), sx = Fx.find((xx => xx.active)), wx = (Nx = zx, lx = void 0 === sx ? null : sx.id, "active" === Nx[0] && null === lx);
-      var Nx, lx;
-      const Ix = (0, wg.o)(yg),
+        t: fP
+      } = (0, IP.A)(), GP = (0, lP.l)(XP, JP.getPages()), wP = (0, lP.l)(RJ, RP.getGuide()), gP = GP.find((PP => PP.active)), vP = (yP = wP, zP = void 0 === gP ? null : gP.id, "active" === yP[0] && null === zP);
+      var yP, zP;
+      const pP = (0, jR.n)(rR),
         {
-          first: cx,
-          step: vx,
-          canGoBack: qx,
-          canGoForward: hx,
-          turnPage: nx,
-          leaves: ox,
-          pagesHandlers: Lx
-        } = Xg(Fx.length, Ix, (() => function(xx) {
-          const px = xx.findIndex((xx => xx.active));
-          return -1 !== px ? px : Math.max(0, xx.findIndex((xx => "open" === xx.state)))
-        }(Fx)));
-      (0, Ux.useEffect)((() => {
-        px.onOpened()
-      }), [px]), (0, dx.e)((xx => !wx && ("ArrowLeft" === xx.code || "ArrowRight" === xx.code) && !(0, Yx.isTypingInInput)()), (xx => {
-        xx.stopPropagation(), nx("ArrowLeft" === xx.code ? "Back" : "Forward")
+          first: xP,
+          step: LP,
+          canGoBack: nP,
+          canGoForward: DP,
+          turnPage: TP,
+          leaves: hP,
+          pagesHandlers: aP
+        } = OR(GP.length, pP, (() => function(PP) {
+          const JP = PP.findIndex((PP => PP.active));
+          return -1 !== JP ? JP : Math.max(0, PP.findIndex((PP => "open" === PP.state)))
+        }(GP)));
+      (0, sP.useEffect)((() => {
+        JP.onOpened()
+      }), [JP]), (0, HP.e)((PP => !vP && ("ArrowLeft" === PP.code || "ArrowRight" === PP.code) && !(0, ZP.isTypingInInput)()), (PP => {
+        PP.stopPropagation(), TP("ArrowLeft" === PP.code ? "Back" : "Forward")
       }));
-      const Tx = void 0 !== sx,
-        Cx = (xx, gx, Zx) => (0, Jx.jsx)(hg, {
-          className: xx,
-          page: gx >= 0 && gx < Fx.length ? Fx[gx] : void 0,
-          hidden: Zx,
-          building: Tx,
-          journal: px
+      const YP = void 0 !== gP,
+        iP = (PP, RP, AP) => (0, NP.jsx)(nR, {
+          className: PP,
+          page: RP >= 0 && RP < GP.length ? GP[RP] : void 0,
+          hidden: AP,
+          building: YP,
+          journal: JP
         });
-      return (0, Jx.jsx)(ag.b, {
-        close: bx.t,
+      return (0, NP.jsx)(gR.e, {
+        close: SP.s,
         togglePointerLock: !1,
         className: "PlotsJournalOverlay",
         closeClassnameList: ["PlotsJournal", "PlotsJournalArrow"],
-        children: (0, Jx.jsxs)("section", {
-          className: ax()("PlotsJournal", {
-            Spread: Ix
+        children: (0, NP.jsxs)("section", {
+          className: jP()("PlotsJournal", {
+            Spread: pP
           }),
           role: "dialog",
           "aria-modal": "true",
-          "aria-label": Px("plotsGame:journalTitle"),
-          children: [(0, Jx.jsx)(sg.m, {
+          "aria-label": fP("plotsGame:journalTitle"),
+          children: [(0, NP.jsx)(IR.g, {
             className: "PlotsJournalClose",
-            onClick: bx.t
-          }), "active" === zx[0] && (0, Jx.jsx)(zp, {
+            onClick: SP.s
+          }), "active" === wP[0] && (0, NP.jsx)(wJ, {
             className: "PlotsJournalGuideSkip",
-            onSkip: Zx.skip
-          }), wx && (0, Jx.jsx)(cg, {
-            onBuild: px.build
-          }), !wx && (0, Jx.jsx)(vg, {
+            onSkip: AP.skip
+          }), vP && (0, NP.jsx)(pR, {
+            onBuild: JP.build
+          }), !vP && (0, NP.jsx)(xR, {
             direction: "Back",
-            disabled: !qx,
-            onTurn: nx
-          }), (0, Jx.jsx)("div", {
-            hidden: wx,
+            disabled: !nP,
+            onTurn: TP
+          }), (0, NP.jsx)("div", {
+            hidden: vP,
             className: "PlotsJournalBookPages",
-            ...Lx,
-            children: (0, Jx.jsxs)("div", {
+            ...aP,
+            children: (0, NP.jsxs)("div", {
               className: "PlotsJournalSheet",
-              children: [Ix && Cx("Left", cx - 2, !0), Cx("Right", cx + 2 * vx - 1, !0), (0, Jx.jsxs)("div", {
-                ref: xx => {
-                  ox.current.Back = xx
+              children: [pP && iP("Left", xP - 2, !0), iP("Right", xP + 2 * LP - 1, !0), (0, NP.jsxs)("div", {
+                ref: PP => {
+                  hP.current.Back = PP
                 },
                 className: "PlotsJournalLeaf Back",
-                children: [Cx("Recto", cx - 1, !0), Ix && Cx("Verso", cx, !1)]
-              }), (0, Jx.jsxs)("div", {
-                ref: xx => {
-                  ox.current.Forward = xx
+                children: [iP("Recto", xP - 1, !0), pP && iP("Verso", xP, !1)]
+              }), (0, NP.jsxs)("div", {
+                ref: PP => {
+                  hP.current.Forward = PP
                 },
                 className: "PlotsJournalLeaf Forward",
-                children: [Cx("Recto", cx + vx - 1, !1), Ix && Cx("Verso", cx + vx, !0)]
+                children: [iP("Recto", xP + LP - 1, !1), pP && iP("Verso", xP + LP, !0)]
               })]
             })
-          }), !wx && (0, Jx.jsx)(vg, {
+          }), !vP && (0, NP.jsx)(xR, {
             direction: "Forward",
-            disabled: !hx,
-            onTurn: nx
+            disabled: !DP,
+            onTurn: TP
           })]
         })
       })
     }
 
-    function Jg(xx, px, gx, Zx, Px) {
-      const Ux = Math.hypot(...px.dir);
-      if (!Number.isFinite(Ux) || 0 === Ux) return -1;
+    function oR(PP, JP, RP, AP, fP) {
+      const sP = Math.hypot(...JP.dir);
+      if (!Number.isFinite(sP) || 0 === sP) return -1;
       const {
-        from: bx,
-        reach: Fx,
-        solid: fx
-      } = px, zx = [px.dir[0] / Ux, px.dir[1] / Ux, px.dir[2] / Ux], kx = null === fx ? Fx : Math.min(Fx, function(xx, px, gx) {
-        const Zx = Qg(xx, px, gx);
-        if (Zx !== 1 / 0) return Zx;
-        return (gx[0] + .5 - xx[0]) * px[0] + (gx[1] + .5 - xx[1]) * px[1] + (gx[2] + .5 - xx[2]) * px[2]
-      }(bx, zx, fx) + .75);
-      let sx = -1,
-        ax = 1 / 0,
-        wx = 1 / 0;
-      for (let Nx = 0; Nx < xx.length; Nx += 4) {
-        const px = [xx[Nx], xx[Nx + 1], xx[Nx + 2]],
-          Ux = Px(Nx) ? Fx : kx;
-        let fx = -1,
-          lx = Qg(bx, zx, px);
-        if (lx > Ux) {
-          const xx = [px[0] + .5 - bx[0], px[1] + .5 - bx[1], px[2] + .5 - bx[2]];
-          if (lx = xx[0] * zx[0] + xx[1] * zx[1] + xx[2] * zx[2], lx <= 0 || lx > Ux) continue;
-          if (fx = Math.hypot(xx[0] - lx * zx[0], xx[1] - lx * zx[1], xx[2] - lx * zx[2]), fx > .7 || !Zx(Nx)) continue
-        }(fx < ax || fx === ax && lx < wx) && gx(Nx) && (sx = Nx, ax = fx, wx = lx)
+        from: SP,
+        reach: GP,
+        solid: lP
+      } = JP, wP = [JP.dir[0] / sP, JP.dir[1] / sP, JP.dir[2] / sP], IP = null === lP ? GP : Math.min(GP, function(PP, JP, RP) {
+        const AP = NR(PP, JP, RP);
+        if (AP !== 1 / 0) return AP;
+        return (RP[0] + .5 - PP[0]) * JP[0] + (RP[1] + .5 - PP[1]) * JP[1] + (RP[2] + .5 - PP[2]) * JP[2]
+      }(SP, wP, lP) + .75);
+      let gP = -1,
+        jP = 1 / 0,
+        vP = 1 / 0;
+      for (let yP = 0; yP < PP.length; yP += 4) {
+        const JP = [PP[yP], PP[yP + 1], PP[yP + 2]],
+          sP = fP(yP) ? GP : IP;
+        let lP = -1,
+          zP = NR(SP, wP, JP);
+        if (zP > sP) {
+          const PP = [JP[0] + .5 - SP[0], JP[1] + .5 - SP[1], JP[2] + .5 - SP[2]];
+          if (zP = PP[0] * wP[0] + PP[1] * wP[1] + PP[2] * wP[2], zP <= 0 || zP > sP) continue;
+          if (lP = Math.hypot(PP[0] - zP * wP[0], PP[1] - zP * wP[1], PP[2] - zP * wP[2]), lP > .7 || !AP(yP)) continue
+        }(lP < jP || lP === jP && zP < vP) && RP(yP) && (gP = yP, jP = lP, vP = zP)
       }
-      return sx
+      return gP
     }
 
-    function Qg(xx, px, gx) {
-      let Zx = 0,
-        Px = 1 / 0;
-      for (let Ux = 0; Ux < 3; Ux++) {
-        const bx = gx[Ux] - xx[Ux];
-        if (0 === px[Ux]) {
-          if (bx > 0 || bx + 1 < 0) return 1 / 0;
+    function NR(PP, JP, RP) {
+      let AP = 0,
+        fP = 1 / 0;
+      for (let sP = 0; sP < 3; sP++) {
+        const SP = RP[sP] - PP[sP];
+        if (0 === JP[sP]) {
+          if (SP > 0 || SP + 1 < 0) return 1 / 0;
           continue
         }
-        const Fx = bx / px[Ux],
-          fx = (bx + 1) / px[Ux];
-        Zx = Math.max(Zx, Math.min(Fx, fx)), Px = Math.min(Px, Math.max(Fx, fx))
+        const GP = SP / JP[sP],
+          lP = (SP + 1) / JP[sP];
+        AP = Math.max(AP, Math.min(GP, lP)), fP = Math.min(fP, Math.max(GP, lP))
       }
-      return Zx <= Px ? Zx : 1 / 0
+      return AP <= fP ? AP : 1 / 0
     }
-    var Kg = gx(40463),
-      Wg = gx(41687),
-      tg = gx(42174);
-    const Og = [1, 1, 1];
-    class Vg {
-      constructor(xx) {
-        this.api = xx, this.meshes = null, this.shown = null
+    var cR = RP(40778),
+      FR = RP(41995),
+      kR = RP(42461);
+    const qR = [1, 1, 1];
+    class eR {
+      constructor(PP) {
+        this.api = PP, this.meshes = null, this.shown = null
       }
-      show(xx) {
-        if (!(0, Kg.d)(xx, this.shown))
-          if (this.shown = null === xx ? null : [xx[0], xx[1], xx[2]], null !== this.meshes)
-            for (const px of this.meshes) this.api.setGameMesh(px, null === xx ? {
+      show(PP) {
+        if (!(0, cR.e)(PP, this.shown))
+          if (this.shown = null === PP ? null : [PP[0], PP[1], PP[2]], null !== this.meshes)
+            for (const JP of this.meshes) this.api.setGameMesh(JP, null === PP ? {
               visible: !1
             } : {
-              anchor: xx,
+              anchor: PP,
               visible: !0
             });
-          else if (null !== xx) {
-          const px = [Wg.g, Wg.g, Wg.g, 0, 0, 0];
-          this.meshes = [this.build([px], Wg.h, xx), this.build((0, Wg.e)(), Wg.n, xx)]
+          else if (null !== PP) {
+          const JP = [FR.c, FR.c, FR.c, 0, 0, 0];
+          this.meshes = [this.build([JP], FR.g, PP), this.build((0, FR.b)(), FR.n, PP)]
         }
       }
       dispose() {
-        for (const px of null !== (xx = this.meshes) && void 0 !== xx ? xx : []) {
-          var xx;
-          this.api.disposeGameMesh(px)
+        for (const JP of null !== (PP = this.meshes) && void 0 !== PP ? PP : []) {
+          var PP;
+          this.api.disposeGameMesh(JP)
         }
         this.meshes = null, this.shown = null
       }
-      build(xx, px, gx) {
-        return (0, tg.r)(this.api, xx, {
-          rgb: Og,
-          alpha: px,
+      build(PP, JP, RP) {
+        return (0, kR.o)(this.api, PP, {
+          rgb: qR,
+          alpha: JP,
           onTop: !0
-        }, gx)
+        }, RP)
       }
     }
 
-    function Mg(xx, px) {
-      const gx = tp.f.qc / 2;
-      return xx[0] < px[0] + gx && xx[0] + 1 > px[0] - gx && xx[1] < px[1] + tp.f.hc && xx[1] + 1 > px[1] && xx[2] < px[2] + gx && xx[2] + 1 > px[2] - gx
+    function dR(PP, JP) {
+      const RP = qJ.d.Zx / 2;
+      return PP[0] < JP[0] + RP && PP[0] + 1 > JP[0] - RP && PP[1] < JP[1] + qJ.d.nx && PP[1] + 1 > JP[1] && PP[2] < JP[2] + RP && PP[2] + 1 > JP[2] - RP
     }
 
-    function Gg(xx, px) {
-      return xx.getClientOption(px, "blockReach") + 1
+    function KR(PP, JP) {
+      return PP.getClientOption(JP, "blockReach") + 1
     }
-    class Sg {
-      constructor(xx, px, gx) {
-        this.api = xx, this.localPlayerId = px, this.foreseen = gx, this.cells = [], this.playerCells = [], this.next = null
+    class BR {
+      constructor(PP, JP, RP) {
+        this.api = PP, this.localPlayerId = JP, this.foreseen = RP, this.cells = [], this.playerCells = [], this.next = null
       }
       get() {
         return this.next
       }
-      setCells(xx) {
-        this.cells = xx
+      setCells(PP) {
+        this.cells = PP
       }
       playerMoved() {
-        return ug(this.api.getPositionView(this.localPlayerId)).some(((xx, px) => xx !== this.playerCells[px]))
+        return QR(this.api.getPositionView(this.localPlayerId)).some(((PP, JP) => PP !== this.playerCells[JP]))
       }
-      Cw(xx) {
-        const px = this.api.getPositionView(this.localPlayerId);
-        return this.playerCells.splice(0, 1 / 0, ...ug(px)), this.next = this.pickFrom(null === xx ? [px[0], px[1] + 1, px[2]] : (0, Kg.c)(xx), (() => !1)), this.next
+      pv(PP) {
+        const JP = this.api.getPositionView(this.localPlayerId);
+        return this.playerCells.splice(0, 1 / 0, ...QR(JP)), this.next = this.pickFrom(null === PP ? [JP[0], JP[1] + 1, JP[2]] : (0, cR.d)(PP), (() => !1)), this.next
       }
-      pickFrom(xx, px) {
-        const gx = this.api.getPositionView(this.localPlayerId),
-          Zx = [gx[0], gx[1] + tp.f.hc * tp.f.playerEyeToHeightRatio, gx[2]],
-          Px = Gg(this.api, this.localPlayerId),
+      pickFrom(PP, JP) {
+        const RP = this.api.getPositionView(this.localPlayerId),
+          AP = [RP[0], RP[1] + qJ.d.nx * qJ.d.playerEyeToHeightRatio, RP[2]],
+          fP = KR(this.api, this.localPlayerId),
           {
-            cells: Ux
+            cells: sP
           } = this,
-          bx = xx => [Ux[xx], Ux[xx + 1], Ux[xx + 2]],
-          Fx = function(xx, px, gx, Zx, Px, Ux) {
-            let bx = -1,
-              Fx = -1,
-              fx = 1 / 0;
-            for (let zx = 0; zx < xx.length; zx += px) {
-              const px = (Ux(zx) ? 2 : 0) + (Zx(zx) ? 1 : 0);
-              if (px < Fx || Px(zx)) continue;
-              const kx = (xx[zx] + .5 - gx[0]) ** 2 + (xx[zx + 1] + .5 - gx[1]) ** 2 + (xx[zx + 2] + .5 - gx[2]) ** 2;
-              (px > Fx || kx < fx) && (bx = zx, Fx = px, fx = kx)
+          SP = PP => [sP[PP], sP[PP + 1], sP[PP + 2]],
+          GP = function(PP, JP, RP, AP, fP, sP) {
+            let SP = -1,
+              GP = -1,
+              lP = 1 / 0;
+            for (let wP = 0; wP < PP.length; wP += JP) {
+              const JP = (sP(wP) ? 2 : 0) + (AP(wP) ? 1 : 0);
+              if (JP < GP || fP(wP)) continue;
+              const IP = (PP[wP] + .5 - RP[0]) ** 2 + (PP[wP + 1] + .5 - RP[1]) ** 2 + (PP[wP + 2] + .5 - RP[2]) ** 2;
+              (JP > GP || IP < lP) && (SP = wP, GP = JP, lP = IP)
             }
-            return bx
-          }(Ux, 4, xx, (xx => 1 === Ux[xx + 3]), (xx => {
-            const Zx = bx(xx);
-            return Mg(Zx, gx) || this.foreseen.has(Zx.join()) || px(Zx)
-          }), (xx => function(xx, px, gx) {
-            return (px[0] + .5 - xx[0]) ** 2 + (px[1] + .5 - xx[1]) ** 2 + (px[2] + .5 - xx[2]) ** 2 <= gx ** 2
-          }(Zx, bx(xx), Px)));
-        return -1 === Fx ? null : bx(Fx)
+            return SP
+          }(sP, 4, PP, (PP => 1 === sP[PP + 3]), (PP => {
+            const AP = SP(PP);
+            return dR(AP, RP) || this.foreseen.has(AP.join()) || JP(AP)
+          }), (PP => function(PP, JP, RP) {
+            return (JP[0] + .5 - PP[0]) ** 2 + (JP[1] + .5 - PP[1]) ** 2 + (JP[2] + .5 - PP[2]) ** 2 <= RP ** 2
+          }(AP, SP(PP), fP)));
+        return -1 === GP ? null : SP(GP)
       }
     }
 
-    function ug(xx) {
-      let [px, gx, Zx] = xx;
-      const Px = tp.f.qc / 2;
-      return [Math.floor(px), Math.floor(gx), Math.floor(Zx), Math.floor(px - Px), Math.floor(px + Px), Math.floor(gx + tp.f.hc), Math.floor(Zx - Px), Math.floor(Zx + Px)]
+    function QR(PP) {
+      let [JP, RP, AP] = PP;
+      const fP = qJ.d.Zx / 2;
+      return [Math.floor(JP), Math.floor(RP), Math.floor(AP), Math.floor(JP - fP), Math.floor(JP + fP), Math.floor(RP + qJ.d.nx), Math.floor(AP - fP), Math.floor(AP + fP)]
     }
-    class ig {
-      constructor(xx, px, gx) {
-        this.api = xx, this.localPlayerId = px, this.pickNext = gx, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
+    class CR {
+      constructor(PP, JP, RP) {
+        this.api = PP, this.localPlayerId = JP, this.pickNext = RP, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
       }
-      look(xx) {
-        const [px, , gx] = xx.cameraDirection, Zx = Math.hypot(px, gx);
-        Zx > .001 && (this.heading = [px / Zx, gx / Zx])
+      look(PP) {
+        const [JP, , RP] = PP.cameraDirection, AP = Math.hypot(JP, RP);
+        AP > .001 && (this.heading = [JP / AP, RP / AP])
       }
-      tapped(xx, px, gx) {
-        const Zx = Gg(this.api, this.localPlayerId),
+      tapped(PP, JP, RP) {
+        const AP = KR(this.api, this.localPlayerId),
           {
-            origin: Px,
-            direction: Ux
+            origin: fP,
+            direction: sP
           } = this.api.getActionRay(),
-          bx = [...Px],
-          Fx = [
-            [bx, [bx[0] + Ux[0] * Zx, bx[1] + Ux[1] * Zx, bx[2] + Ux[2] * Zx]]
+          SP = [...fP],
+          GP = [
+            [SP, [SP[0] + sP[0] * AP, SP[1] + sP[1] * AP, SP[2] + sP[2] * AP]]
           ];
-        null !== xx && Fx.push([bx, (0, Kg.c)(xx)]), this.tap = {
-          lines: Fx,
-          next: px,
-          ms: gx
+        null !== PP && GP.push([SP, (0, cR.d)(PP)]), this.tap = {
+          lines: GP,
+          next: JP,
+          ms: RP
         }
       }
-      filled(xx, px) {
-        this.tap = null, this.turnFrom(xx, px), this.retry(px)
+      filled(PP, JP) {
+        this.tap = null, this.turnFrom(PP, JP), this.retry(JP)
       }
-      arrived(xx, px) {
+      arrived(PP, JP) {
         const {
-          tap: gx
+          tap: RP
         } = this;
-        if (null === gx || px - gx.ms > 1500) return null;
-        const Zx = (0, Kg.c)(xx);
-        return (0, Kg.d)(gx.next, xx) || gx.lines.some((xx => {
-          let [px, gx] = xx;
-          return function(xx, px, gx) {
-            const Zx = [gx[0] - px[0], gx[1] - px[1], gx[2] - px[2]],
-              Px = [xx[0] - px[0], xx[1] - px[1], xx[2] - px[2]],
-              Ux = Zx[0] ** 2 + Zx[1] ** 2 + Zx[2] ** 2,
-              bx = 0 === Ux ? 0 : Math.min(1, Math.max(0, (Px[0] * Zx[0] + Px[1] * Zx[1] + Px[2] * Zx[2]) / Ux));
-            return Math.hypot(Px[0] - Zx[0] * bx, Px[1] - Zx[1] * bx, Px[2] - Zx[2] * bx)
-          }(Zx, px, gx) <= .9
-        })) ? (this.tap = null, this.turnFrom(xx, px), gx.ms) : null
+        if (null === RP || JP - RP.ms > 1500) return null;
+        const AP = (0, cR.d)(PP);
+        return (0, cR.e)(RP.next, PP) || RP.lines.some((PP => {
+          let [JP, RP] = PP;
+          return function(PP, JP, RP) {
+            const AP = [RP[0] - JP[0], RP[1] - JP[1], RP[2] - JP[2]],
+              fP = [PP[0] - JP[0], PP[1] - JP[1], PP[2] - JP[2]],
+              sP = AP[0] ** 2 + AP[1] ** 2 + AP[2] ** 2,
+              SP = 0 === sP ? 0 : Math.min(1, Math.max(0, (fP[0] * AP[0] + fP[1] * AP[1] + fP[2] * AP[2]) / sP));
+            return Math.hypot(fP[0] - AP[0] * SP, fP[1] - AP[1] * SP, fP[2] - AP[2] * SP)
+          }(AP, JP, RP) <= .9
+        })) ? (this.tap = null, this.turnFrom(PP, JP), RP.ms) : null
       }
-      turnFrom(xx, px) {
+      turnFrom(PP, JP) {
         this.pending = {
-          from: xx,
-          ms: px,
-          turnMs: Math.max(50, Math.min(250, px - this.lastFillMs))
-        }, this.lastFillMs = px
+          from: PP,
+          ms: JP,
+          turnMs: Math.max(50, Math.min(250, JP - this.lastFillMs))
+        }, this.lastFillMs = JP
       }
-      retry(xx) {
+      retry(PP) {
         const {
-          pending: px
+          pending: JP
         } = this;
-        if (null === px) return;
-        if (xx - px.ms > 1500) return void(this.pending = null);
-        const gx = this.pickNext((0, Kg.c)(px.from), (xx => (0, Kg.d)(xx, px.from)));
-        if (null === gx) return;
+        if (null === JP) return;
+        if (PP - JP.ms > 1500) return void(this.pending = null);
+        const RP = this.pickNext((0, cR.d)(JP.from), (PP => (0, cR.e)(PP, JP.from)));
+        if (null === RP) return;
         this.pending = null;
         const {
-          turning: Zx
+          turning: AP
         } = this;
-        if (null !== Zx && xx < Zx.endMs && (0, Kg.d)(Zx.to, gx)) return;
-        const Px = this.api.getActionRay().origin,
-          Ux = [gx[0] + .5 - Px[0], gx[1] + .5 - Px[1], gx[2] + .5 - Px[2]],
-          bx = Math.hypot(Ux[0], Ux[2]);
-        if (bx < .3) {
-          const xx = Math.max(bx, .001);
-          Ux[0] = this.heading[0] * xx, Ux[2] = this.heading[1] * xx
+        if (null !== AP && PP < AP.endMs && (0, cR.e)(AP.to, RP)) return;
+        const fP = this.api.getActionRay().origin,
+          sP = [RP[0] + .5 - fP[0], RP[1] + .5 - fP[1], RP[2] + .5 - fP[2]],
+          SP = Math.hypot(sP[0], sP[2]);
+        if (SP < .3) {
+          const PP = Math.max(SP, .001);
+          sP[0] = this.heading[0] * PP, sP[2] = this.heading[1] * PP
         }
-        this.api.turnCamera(Ux, px.turnMs), this.turning = {
-          to: gx,
-          endMs: xx + px.turnMs
+        this.api.turnCamera(sP, JP.turnMs), this.turning = {
+          to: RP,
+          endMs: PP + JP.turnMs
         }
       }
     }
-    class rg {
-      constructor(xx, px, gx, Zx) {
-        this.api = xx, this.localPlayerId = px, this.juice = gx, this.tracker = Zx, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new Op(xx), this.meshes = new Vp.p(xx), this.outline = new Vg(xx), this.nextCell = new Sg(xx, px, this.foreseen), this.turn = new ig(xx, px, ((xx, px) => this.nextCell.pickFrom(xx, px)))
+    class MR {
+      constructor(PP, JP, RP, AP) {
+        this.api = PP, this.localPlayerId = JP, this.juice = RP, this.tracker = AP, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new eJ(PP), this.meshes = new dJ.r(PP), this.outline = new eR(PP), this.nextCell = new BR(PP, JP, this.foreseen), this.turn = new CR(PP, JP, ((PP, JP) => this.nextCell.pickFrom(PP, JP)))
       }
-      Ls(xx) {
-        const px = "active" === xx[0] ? `${xx[1]}|${xx[3]}|${xx[4]}|${xx[5]}|${xx[6]}` : "";
-        if ("active" !== xx[0]) "built" === xx[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
+      Xg(PP) {
+        const JP = "active" === PP[0] ? `${PP[1]}|${PP[3]}|${PP[4]}|${PP[5]}|${PP[6]}` : "";
+        if ("active" !== PP[0]) "built" === PP[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
         else {
-          const [, , , , , , , gx, Zx, Px, Ux] = xx;
-          px !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = gx) : gx === this.layerY ? this.burstUnlisted(Zx) : gx > this.layerY && this.finishLayer(gx), this.layerY = gx, this.layerCells.has(gx) || this.layerCells.set(gx, Zx.filter(mg)), this.ghostCells = Zx, this.palette = Px, this.occupiedCells = Ux
+          const [, , , , , , , RP, AP, fP, sP] = PP;
+          JP !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = RP) : RP === this.layerY ? this.burstUnlisted(AP) : RP > this.layerY && this.finishLayer(RP), this.layerY = RP, this.layerCells.has(RP) || this.layerCells.set(RP, AP.filter(UR)), this.ghostCells = AP, this.palette = fP, this.occupiedCells = sP
         }
-        px !== this.blueprint && (this.tracker.show("active" === xx[0] && xx[2] ? {
-          id: xx[1],
-          y: xx[4]
-        } : null), this.blueprint = px, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((xx => this.api.blockNameToBlockId(xx))), this.chunkWatch.watch([...this.ghostCells.filter(mg), ...this.occupiedCells]), this.refresh()
+        JP !== this.blueprint && (this.tracker.show("active" === PP[0] && PP[2] ? {
+          id: PP[1],
+          y: PP[4]
+        } : null), this.blueprint = JP, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((PP => this.api.blockNameToBlockId(PP))), this.chunkWatch.watch([...this.ghostCells.filter(UR), ...this.occupiedCells]), this.refresh()
       }
-      finishLayer(xx) {
-        this.burstUnlisted([]), xx > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = xx)
+      finishLayer(PP) {
+        this.burstUnlisted([]), PP > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = PP)
       }
-      Hs() {
+      cg() {
         if (this.chunkWatch.changed()) return void this.refresh();
-        const xx = performance.now();
-        let px = !1;
-        for (const [Zx, Px] of this.foreseen) {
-          var gx;
-          if (xx - Px > 1e3) this.foreseen.delete(Zx), px = !0, (null === (gx = this.lastFilled) || void 0 === gx ? void 0 : gx.join()) === Zx && (this.lastFilled = this.lastSeenFilled)
-        }(px || this.nextCell.playerMoved()) && this.showNext()
+        const PP = performance.now();
+        let JP = !1;
+        for (const [AP, fP] of this.foreseen) {
+          var RP;
+          if (PP - fP > 1e3) this.foreseen.delete(AP), JP = !0, (null === (RP = this.lastFilled) || void 0 === RP ? void 0 : RP.join()) === AP && (this.lastFilled = this.lastSeenFilled)
+        }(JP || this.nextCell.playerMoved()) && this.showNext()
       }
       dispose() {
         this.meshes.dispose(), this.outline.dispose()
       }
-      burstUnlisted(xx) {
-        const px = new Set;
-        for (let Px = 0; Px < xx.length; Px += 4) px.add(`${xx[Px]},${xx[Px+1]},${xx[Px+2]}`);
-        const gx = [],
+      burstUnlisted(PP) {
+        const JP = new Set;
+        for (let fP = 0; fP < PP.length; fP += 4) JP.add(`${PP[fP]},${PP[fP+1]},${PP[fP+2]}`);
+        const RP = [],
           {
-            ghostCells: Zx
+            ghostCells: AP
           } = this;
-        for (let Px = 0; Px < Zx.length; Px += 4) {
-          const xx = `${Zx[Px]},${Zx[Px+1]},${Zx[Px+2]}`;
-          !px.has(xx) && this.open.delete(xx) && gx.push(this.filledCell(Px))
+        for (let fP = 0; fP < AP.length; fP += 4) {
+          const PP = `${AP[fP]},${AP[fP+1]},${AP[fP+2]}`;
+          !JP.has(PP) && this.open.delete(PP) && RP.push(this.filledCell(fP))
         }
-        this.burst(gx)
+        this.burst(RP)
       }
       refresh() {
         const {
-          ghostCells: xx,
-          palette: px,
-          occupiedCells: gx
-        } = this, Zx = new Vp.m, Px = new Set, Ux = [], bx = [];
-        let Fx = 0;
-        for (let fx = 0; fx < xx.length; fx += 4) {
-          const [gx, zx, kx, sx] = [xx[fx], xx[fx + 1], xx[fx + 2], xx[fx + 3]], ax = this.api.getBlockId(gx, zx, kx), wx = `${gx},${zx},${kx}`, Nx = Dp(this.blockIds[sx], ax);
-          !Nx && Jp(ax) ? Zx.add(gx, zx, kx, Kp(px[sx]), Vp.l, (0, Wp.e)(px[sx])) : Nx ? this.open.has(wx) && Ux.push(this.filledCell(fx)) : Zx.add(gx, zx, kx, Vp.h, Vp.d), Nx || Fx++, !Nx && this.api.isBlockInLoadedChunk(gx, zx, kx) && (Px.add(wx), bx.push(gx, zx, kx, Jp(ax) ? 0 : 1))
+          ghostCells: PP,
+          palette: JP,
+          occupiedCells: RP
+        } = this, AP = new dJ.n, fP = new Set, sP = [], SP = [];
+        let GP = 0;
+        for (let lP = 0; lP < PP.length; lP += 4) {
+          const [RP, wP, IP, gP] = [PP[lP], PP[lP + 1], PP[lP + 2], PP[lP + 3]], jP = this.api.getBlockId(RP, wP, IP), vP = `${RP},${wP},${IP}`, yP = oJ(this.blockIds[gP], jP);
+          !yP && NJ(jP) ? AP.add(RP, wP, IP, FJ(JP[gP]), dJ.k, (0, kJ.f)(JP[gP])) : yP ? this.open.has(vP) && sP.push(this.filledCell(lP)) : AP.add(RP, wP, IP, dJ.g, dJ.c), yP || GP++, !yP && this.api.isBlockInLoadedChunk(RP, wP, IP) && (fP.add(vP), SP.push(RP, wP, IP, NJ(jP) ? 0 : 1))
         }
-        this.open = Px, this.nextCell.setCells(bx), this.tracker.update(this.layerY, this.topLayerY, Fx);
-        for (let fx = 0; fx < gx.length; fx += 3) {
-          const [xx, px, Px] = [gx[fx], gx[fx + 1], gx[fx + 2]];
-          Jp(this.api.getBlockId(xx, px, Px)) || Zx.add(xx, px, Px, Vp.h, Vp.d)
+        this.open = fP, this.nextCell.setCells(SP), this.tracker.update(this.layerY, this.topLayerY, GP);
+        for (let lP = 0; lP < RP.length; lP += 3) {
+          const [PP, JP, fP] = [RP[lP], RP[lP + 1], RP[lP + 2]];
+          NJ(this.api.getBlockId(PP, JP, fP)) || AP.add(PP, JP, fP, dJ.g, dJ.c)
         }
-        this.meshes.show(Zx.toArray()), this.burst(Ux), this.showNext(), this.turn.retry(performance.now())
+        this.meshes.show(AP.toArray()), this.burst(sP), this.showNext(), this.turn.retry(performance.now())
       }
-      burst(xx) {
-        const px = performance.now(),
-          gx = [];
-        for (const [Px, Ux, bx] of xx) {
-          const xx = [Px, Ux, bx];
-          this.lastSeenFilled = xx, this.foreseen.delete(xx.join()) || gx.push(xx)
+      burst(PP) {
+        const JP = performance.now(),
+          RP = [];
+        for (const [fP, sP, SP] of PP) {
+          const PP = [fP, sP, SP];
+          this.lastSeenFilled = PP, this.foreseen.delete(PP.join()) || RP.push(PP)
         }
-        const Zx = this.isHolding(px);
-        for (const Px of gx) {
-          if (this.lastFilled = Px, Zx && this.pressFilled) {
-            this.turn.filled(Px, px);
+        const AP = this.isHolding(JP);
+        for (const fP of RP) {
+          if (this.lastFilled = fP, AP && this.pressFilled) {
+            this.turn.filled(fP, JP);
             continue
           }
-          const xx = this.turn.arrived(Px, px);
-          if (null !== xx) {
-            this.pressFilled = Zx;
-            for (const [px, gx] of this.foreseen) gx <= xx && this.foreseen.delete(px)
+          const PP = this.turn.arrived(fP, JP);
+          if (null !== PP) {
+            this.pressFilled = AP;
+            for (const [JP, RP] of this.foreseen) RP <= PP && this.foreseen.delete(JP)
           }
         }
-        this.juice.filled(xx)
+        this.juice.filled(PP)
       }
       showNext() {
-        var xx;
-        this.outline.show(null !== (xx = this.aimed) && void 0 !== xx ? xx : this.nextCell.Cw(this.lastFilled))
+        var PP;
+        this.outline.show(null !== (PP = this.aimed) && void 0 !== PP ? PP : this.nextCell.pv(this.lastFilled))
       }
-      afterRender(xx) {
-        var px;
-        this.turn.look(xx);
-        const gx = this.api.getTargetedBlock();
-        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === gx ? null : gx.position), this.outline.show(null !== (px = this.aimed) && void 0 !== px ? px : this.nextCell.get())
+      afterRender(PP) {
+        var JP;
+        this.turn.look(PP);
+        const RP = this.api.getTargetedBlock();
+        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === RP ? null : RP.position), this.outline.show(null !== (JP = this.aimed) && void 0 !== JP ? JP : this.nextCell.get())
       }
-      isHolding(xx) {
-        return null !== this.altMs && xx - this.altMs <= 500
+      isHolding(PP) {
+        return null !== this.altMs && PP - this.altMs <= 500
       }
-      attemptAltAction(xx) {
-        const px = performance.now();
-        if (this.isHolding(px) || (this.pressFilled = !1), this.altMs = px, this.pressFilled) return "preventPlacement";
-        const gx = this.findAimed(xx);
-        if (null !== gx) return this.foreseen.set(gx.join(), px), this.lastFilled = gx, this.aimed = null, this.showNext(), this.turn.filled(gx, px), this.pressFilled = !0, "preventPlacement";
+      attemptAltAction(PP) {
+        const JP = performance.now();
+        if (this.isHolding(JP) || (this.pressFilled = !1), this.altMs = JP, this.pressFilled) return "preventPlacement";
+        const RP = this.findAimed(PP);
+        if (null !== RP) return this.foreseen.set(RP.join(), JP), this.lastFilled = RP, this.aimed = null, this.showNext(), this.turn.filled(RP, JP), this.pressFilled = !0, "preventPlacement";
         {
-          const gx = this.nextCell.get();
-          null !== gx && this.turn.tapped(xx, gx, px)
+          const RP = this.nextCell.get();
+          null !== RP && this.turn.tapped(PP, RP, JP)
         }
       }
       holdPressOnEntity() {
-        const xx = performance.now();
-        this.pressFilled && this.isHolding(xx) && (this.altMs = xx)
+        const PP = performance.now();
+        this.pressFilled && this.isHolding(PP) && (this.altMs = PP)
       }
-      findAimed(xx) {
-        return function(xx, px, gx, Zx, Px, Ux, bx) {
-          const Fx = xx.GPx(px),
-            fx = null === Fx || null === xx.blockNameToBlockId(Fx.name, !0) ? null : Fx.name,
-            zx = xx.getPositionView(px),
+      findAimed(PP) {
+        return function(PP, JP, RP, AP, fP, sP, SP) {
+          const GP = PP.hsP(JP),
+            lP = null === GP || null === PP.blockNameToBlockId(GP.name, !0) ? null : GP.name,
+            wP = PP.getPositionView(JP),
             {
-              origin: kx,
-              direction: sx
-            } = xx.getActionRay(),
-            ax = Jg(Zx, {
-              from: kx,
-              dir: sx,
-              reach: Gg(xx, px),
-              solid: gx
-            }, (px => {
-              const gx = [Zx[px], Zx[px + 1], Zx[px + 2]];
-              return !Dp(Px[Zx[px + 3]], xx.getBlockId(...gx)) && !bx.has(gx.join()) && xx.isBlockInLoadedChunk(...gx) && !Mg(gx, zx)
-            }), (xx => null === fx || fx === Qp(Px[Zx[xx + 3]])), (xx => null !== Ux && Zx[xx] === Ux[0] && Zx[xx + 1] === Ux[1] && Zx[xx + 2] === Ux[2]));
-          return -1 === ax ? null : [Zx[ax], Zx[ax + 1], Zx[ax + 2]]
-        }(this.api, this.localPlayerId, xx, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
+              origin: IP,
+              direction: gP
+            } = PP.getActionRay(),
+            jP = oR(AP, {
+              from: IP,
+              dir: gP,
+              reach: KR(PP, JP),
+              solid: RP
+            }, (JP => {
+              const RP = [AP[JP], AP[JP + 1], AP[JP + 2]];
+              return !oJ(fP[AP[JP + 3]], PP.getBlockId(...RP)) && !SP.has(RP.join()) && PP.isBlockInLoadedChunk(...RP) && !dR(RP, wP)
+            }), (PP => null === lP || lP === cJ(fP[AP[PP + 3]])), (PP => null !== sP && AP[PP] === sP[0] && AP[PP + 1] === sP[1] && AP[PP + 2] === sP[2]));
+          return -1 === jP ? null : [AP[jP], AP[jP + 1], AP[jP + 2]]
+        }(this.api, this.localPlayerId, PP, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
       }
       endPress() {
         this.altMs = null, this.pressFilled = !1
       }
-      filledCell(xx) {
+      filledCell(PP) {
         const {
-          ghostCells: px
-        } = this, [gx, Zx, Px] = Kp(this.palette[px[xx + 3]]);
-        return [px[xx], px[xx + 1], px[xx + 2], gx, Zx, Px]
+          ghostCells: JP
+        } = this, [RP, AP, fP] = FJ(this.palette[JP[PP + 3]]);
+        return [JP[PP], JP[PP + 1], JP[PP + 2], RP, AP, fP]
       }
     }
 
-    function mg(xx, px) {
-      return px % 4 !== 3
+    function UR(PP, JP) {
+      return JP % 4 !== 3
     }
-    class Eg {
-      constructor(xx) {
-        this.api = xx, this.sent = !1
+    class tR {
+      constructor(PP) {
+        this.api = PP, this.sent = !1
       }
-      Hs() {
-        this.sent || Fx.e.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
+      cg() {
+        this.sent || GP.e.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
       }
     }
-    var jg = gx(3595),
-      Rg = gx(42206);
+    var bR = RP(3587),
+      VR = RP(42490);
 
-    function Ag(xx, px, gx) {
-      const Zx = [255 * xx, 255 * px, 255 * gx],
-        [Px, Ux, bx] = Zx.map((xx => xx + .4 * (255 - xx)));
+    function ER(PP, JP, RP) {
+      const AP = [255 * PP, 255 * JP, 255 * RP],
+        [fP, sP, SP] = AP.map((PP => PP + .4 * (255 - PP)));
       return {
         texture: "square_particle",
         capacity: 48,
-        minLifeTime: .3 / Rg.c,
-        maxLifeTime: .55 / Rg.c,
+        minLifeTime: .3 / VR.e,
+        maxLifeTime: .55 / VR.e,
         minSize: .07,
         maxSize: .14,
         minEmitPower: 1,
         maxEmitPower: 1,
         emitRate: 0,
-        gravity: [0, -14 * Rg.c * Rg.c, 0],
+        gravity: [0, -14 * VR.e * VR.e, 0],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [...Zx, 1],
-          maxColor: [Px, Ux, bx, 1]
+          minColor: [...AP, 1],
+          maxColor: [fP, sP, SP, 1]
         }, {
           timeFraction: 1,
-          minColor: [...Zx, 0],
-          maxColor: [Px, Ux, bx, 0]
+          minColor: [...AP, 0],
+          maxColor: [fP, sP, SP, 0]
         }],
-        blendMode: jg.g.Standard
+        blendMode: bR.g.Standard
       }
     }
-    const xZ = {
+    const uR = {
       texture: "glint",
       mipmaps: !1,
       capacity: 96,
-      minLifeTime: .5 / Rg.c,
-      maxLifeTime: .9 / Rg.c,
+      minLifeTime: .5 / VR.e,
+      maxLifeTime: .9 / VR.e,
       minSize: .15,
       maxSize: .3,
       minEmitPower: 1,
       maxEmitPower: 1,
       emitRate: 0,
-      gravity: [0, 2 * Rg.c * Rg.c, 0],
+      gravity: [0, 2 * VR.e * VR.e, 0],
       colorGradients: [{
         timeFraction: 0,
         minColor: [255, 224, 97, 1],
@@ -3115,112 +3115,112 @@ export const modules = {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }],
-      blendMode: jg.g.OneOne
+      blendMode: bR.g.OneOne
     };
-    class pZ {
-      constructor(xx, px) {
-        this.api = xx, this.localPlayerId = px, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
+    class PA {
+      constructor(PP, JP) {
+        this.api = PP, this.localPlayerId = JP, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
       }
-      filled(xx) {
+      filled(PP) {
         if (this.api.particlesEnabled())
-          for (const [px, gx, Zx, Px, Ux, bx] of xx.slice(0, 3)) {
-            const xx = `${Px},${Ux},${bx}`;
-            let Fx = this.chips.get(xx);
-            void 0 === Fx && (Fx = this.api.createParticles(Ag(Px, Ux, bx), {
-              pos: [px + .5, gx + .5, Zx + .5]
-            }), this.chips.set(xx, Fx));
-            for (let px = 0; px < 8; px++) this.setPoint(px, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
-            Fx.emitPoints([px + .5, gx + .5, Zx + .5], this.points, 8)
+          for (const [JP, RP, AP, fP, sP, SP] of PP.slice(0, 3)) {
+            const PP = `${fP},${sP},${SP}`;
+            let GP = this.chips.get(PP);
+            void 0 === GP && (GP = this.api.createParticles(ER(fP, sP, SP), {
+              pos: [JP + .5, RP + .5, AP + .5]
+            }), this.chips.set(PP, GP));
+            for (let JP = 0; JP < 8; JP++) this.setPoint(JP, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
+            GP.emitPoints([JP + .5, RP + .5, AP + .5], this.points, 8)
           }
       }
-      layerDone(xx) {
+      layerDone(PP) {
         this.api.playSound(this.localPlayerId, "magicAccent2", .7, 1.1);
-        const px = xx.length / 3;
-        if (0 === px || !this.api.particlesEnabled()) return;
-        const gx = Math.min(px, 48),
-          [Zx, Px, Ux] = [xx[0] + .5, xx[1] + 1, xx[2] + .5];
-        let bx = 0;
-        for (let Fx = 0; Fx < gx; Fx++) {
-          const fx = 3 * Math.floor(Fx * px / gx);
-          for (let px = 0; px < 2; px++) this.setPoint(bx++, xx[fx] + Math.random() - Zx, xx[fx + 1] + 1 - Px, xx[fx + 2] + Math.random() - Ux, .6 + .8 * Math.random())
+        const JP = PP.length / 3;
+        if (0 === JP || !this.api.particlesEnabled()) return;
+        const RP = Math.min(JP, 48),
+          [AP, fP, sP] = [PP[0] + .5, PP[1] + 1, PP[2] + .5];
+        let SP = 0;
+        for (let GP = 0; GP < RP; GP++) {
+          const lP = 3 * Math.floor(GP * JP / RP);
+          for (let JP = 0; JP < 2; JP++) this.setPoint(SP++, PP[lP] + Math.random() - AP, PP[lP + 1] + 1 - fP, PP[lP + 2] + Math.random() - sP, .6 + .8 * Math.random())
         }
-        this.sparkles ??= this.api.createParticles(xZ, {
-          pos: [Zx, Px, Ux]
-        }), this.sparkles.emitPoints([Zx, Px, Ux], this.points, bx)
+        this.sparkles ??= this.api.createParticles(uR, {
+          pos: [AP, fP, sP]
+        }), this.sparkles.emitPoints([AP, fP, sP], this.points, SP)
       }
       dispose() {
-        var xx;
-        for (const px of this.chips.values()) px.stop();
-        this.chips.clear(), null === (xx = this.sparkles) || void 0 === xx || xx.stop(), this.sparkles = null
+        var PP;
+        for (const JP of this.chips.values()) JP.stop();
+        this.chips.clear(), null === (PP = this.sparkles) || void 0 === PP || PP.stop(), this.sparkles = null
       }
-      setPoint(xx, px, gx, Zx, Px) {
-        const Ux = 4 * xx;
-        this.points[Ux] = px, this.points[Ux + 1] = gx, this.points[Ux + 2] = Zx, this.points[Ux + 3] = Px
+      setPoint(PP, JP, RP, AP, fP) {
+        const sP = 4 * PP;
+        this.points[sP] = JP, this.points[sP + 1] = RP, this.points[sP + 2] = AP, this.points[sP + 3] = fP
       }
     }
-    const gZ = "SpecialAction1",
-      ZZ = "KeyY",
-      PZ = "KeyX";
+    const JA = "SpecialAction1",
+      RA = "KeyY",
+      AA = "KeyX";
 
-    function UZ(xx) {
+    function fA(PP) {
       let {
-        placement: px
-      } = xx;
-      const gx = (0, fx.h)(rp, px.getView()),
+        placement: JP
+      } = PP;
+      const RP = (0, lP.l)(MJ, JP.getView()),
         {
-          t: Zx
-        } = (0, kx.D)(),
+          t: AP
+        } = (0, IP.A)(),
         {
-          isTouchScreen: Px
-        } = (0, Fx.p)(["isTouchScreen"]),
-        bx = (0, Ux.useContext)(hx),
-        sx = null !== gx,
-        Nx = sx && !gx.blocked && !gx.waiting;
-      if ((0, dx.e)((xx => sx && !xx.repeat && !(0, Yx.isTypingInInput)() && !(0, wx.r)() && !Px), (xx => {
-          const gx = function(xx, px, gx) {
-            if (xx === PZ) return px.stop;
-            if (xx === ZZ) return gx ? px.build : FZ;
-            return zx.r[gZ].includes(xx) ? px.rotate : null
-          }(xx.code, px, Nx);
-          null !== gx && (xx.stopPropagation(), gx())
-        })), !sx) return null;
-      let Ix = Px ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
-      return gx.blocked ? Ix = "plotsGame:placementOffPlot" : gx.toClear > 0 ? Ix = "plotsGame:placementClear" : "placeSpot" !== bx.hint && "placeBuild" !== bx.hint || (Ix = null), (0, Jx.jsx)(lx.g, {
+          isTouchScreen: fP
+        } = (0, GP.q)(["isTouchScreen"]),
+        SP = (0, sP.useContext)(DP),
+        gP = null !== RP,
+        yP = gP && !RP.blocked && !RP.waiting;
+      if ((0, HP.e)((PP => gP && !PP.repeat && !(0, ZP.isTypingInInput)() && !(0, vP.n)() && !fP), (PP => {
+          const RP = function(PP, JP, RP) {
+            if (PP === AA) return JP.stop;
+            if (PP === RA) return RP ? JP.build : SA;
+            return wP.s[JA].includes(PP) ? JP.rotate : null
+          }(PP.code, JP, yP);
+          null !== RP && (PP.stopPropagation(), RP())
+        })), !gP) return null;
+      let pP = fP ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
+      return RP.blocked ? pP = "plotsGame:placementOffPlot" : RP.toClear > 0 ? pP = "plotsGame:placementClear" : "placeSpot" !== SP.hint && "placeBuild" !== SP.hint || (pP = null), (0, NP.jsx)(zP.f, {
         placement: "bottom",
-        children: (0, Jx.jsxs)("div", {
-          ref: bx.placementCardRef,
+        children: (0, NP.jsxs)("div", {
+          ref: SP.placementCardRef,
           className: "PlotsPlacementCard",
-          children: [(0, Jx.jsx)("div", {
+          children: [(0, NP.jsx)("div", {
             className: "PlotsPlacementCardTitle SmallTextBold",
-            children: Zx(Cx(gx.id).displayName.translationKey)
-          }), null !== Ix && (0, Jx.jsx)("div", {
-            className: ax()("PlotsPlacementCardHint SmallTextLight", {
-              Nudge: gx.refusals > 0
+            children: AP(iP(RP.id).displayName.translationKey)
+          }), null !== pP && (0, NP.jsx)("div", {
+            className: jP()("PlotsPlacementCardHint SmallTextLight", {
+              Nudge: RP.refusals > 0
             }),
-            children: Zx(Ix)
-          }, gx.refusals), (0, Jx.jsxs)("div", {
+            children: AP(pP)
+          }, RP.refusals), (0, NP.jsxs)("div", {
             className: "PlotsPlacementCardButtons",
-            children: [(0, Jx.jsxs)(sg.g, {
-              onClick: px.rotate,
-              children: [(0, Jx.jsx)(bZ, {
-                noaAction: gZ
-              }), Zx("plotsGame:placementRotate")]
-            }), (0, Jx.jsxs)(sg.L, {
-              onClick: px.stop,
-              children: [(0, Jx.jsx)(bZ, {
-                keyCode: PZ
-              }), Zx("general:cancel")]
-            }), (0, Jx.jsx)("span", {
-              ref: bx.buildRef,
-              className: ax()("PlotsPlacementBuild", {
-                Pulse: "placeBuild" === bx.hint && Nx && Px
+            children: [(0, NP.jsxs)(IR.c, {
+              onClick: JP.rotate,
+              children: [(0, NP.jsx)(sA, {
+                noaAction: JA
+              }), AP("plotsGame:placementRotate")]
+            }), (0, NP.jsxs)(IR.J, {
+              onClick: JP.stop,
+              children: [(0, NP.jsx)(sA, {
+                keyCode: AA
+              }), AP("general:cancel")]
+            }), (0, NP.jsx)("span", {
+              ref: SP.buildRef,
+              className: jP()("PlotsPlacementBuild", {
+                Pulse: "placeBuild" === SP.hint && yP && fP
               }),
-              children: (0, Jx.jsxs)(sg.p, {
-                disabled: !Nx,
-                onClick: px.build,
-                children: [(0, Jx.jsx)(bZ, {
-                  keyCode: ZZ
-                }), Zx("plotsGame:placementBuild")]
+              children: (0, NP.jsxs)(IR.j, {
+                disabled: !yP,
+                onClick: JP.build,
+                children: [(0, NP.jsx)(sA, {
+                  keyCode: RA
+                }), AP("plotsGame:placementBuild")]
               })
             })]
           })]
@@ -3228,536 +3228,546 @@ export const modules = {
       })
     }
 
-    function bZ(xx) {
-      return (0, Jx.jsx)(vx.c, {
+    function sA(PP) {
+      return (0, NP.jsx)(LP.b, {
         className: "PlotsPlacementKey",
-        ...xx
+        ...PP
       })
     }
 
-    function FZ() {}
-    var fZ = gx(3831),
-      zZ = gx(37116),
-      kZ = gx(2473),
-      sZ = gx(1495);
-    const aZ = {
+    function SA() {}
+    var GA = RP(3816),
+      lA = RP(37305),
+      wA = RP(2460),
+      IA = RP(1500);
+    const gA = {
       own: "crown",
       shared: "user-group",
       other: "house"
     };
 
-    function wZ(xx) {
+    function jA(PP) {
       let {
-        hud: px
-      } = xx;
-      const gx = (0, fx.h)(pp, px.getPlot()),
-        [Zx, Px] = (0, Ux.useState)(null),
-        bx = (0, zZ.p)(Zx);
-      if ("none" === gx[0]) return null;
-      const [, Fx, zx, kx, sx, wx] = gx;
-      return (0, Jx.jsx)("div", {
-        className: ax()("PlotsPlotBannerContainer", {
-          Below: bx
+        hud: JP
+      } = PP;
+      const RP = (0, lP.l)(JJ, JP.getPlot()),
+        [AP, fP] = (0, sP.useState)(null),
+        SP = (0, lA.r)(AP);
+      if ("none" === RP[0]) return null;
+      const [, GP, wP, IP, gP, vP] = RP;
+      return (0, NP.jsx)("div", {
+        className: jP()("PlotsPlotBannerContainer", {
+          Below: SP
         }),
-        children: (0, Jx.jsx)(NZ, {
-          plotX: Fx,
-          plotZ: zx,
-          ownerName: kx,
-          ownerId: sx,
-          relation: wx,
-          plaqueRef: Px
-        }, `${Fx},${zx}`)
+        children: (0, NP.jsx)(vA, {
+          plotX: GP,
+          plotZ: wP,
+          ownerName: IP,
+          ownerId: gP,
+          relation: vP,
+          plaqueRef: fP
+        }, `${GP},${wP}`)
       })
     }
 
-    function NZ(xx) {
-      var px, gx;
+    function vA(PP) {
+      var JP, RP;
       let {
-        plotX: Zx,
-        plotZ: Px,
-        ownerName: Ux,
-        ownerId: bx,
-        relation: Fx,
-        plaqueRef: fx
-      } = xx;
+        plotX: AP,
+        plotZ: fP,
+        ownerName: sP,
+        ownerId: SP,
+        relation: GP,
+        plaqueRef: lP
+      } = PP;
       const {
-        t: zx
-      } = (0, kx.D)(), sx = (0, kZ.g)("hiddenPlayerNames"), wx = (0, kZ.g)("players"), Nx = null === bx ? null : null !== (px = null === (gx = wx.byId[bx]) || void 0 === gx ? void 0 : gx.cosmetics) && void 0 !== px ? px : null, lx = zx("plotsGame:plotBannerCoords", {
-        x: Zx,
-        z: Px
-      }), cx = "own" === Fx || null !== Ux;
-      return (0, Jx.jsxs)("div", {
-        ref: fx,
-        className: ax()("PlotsPlotBanner", {
-          Own: "own" === Fx,
-          Shared: "shared" === Fx
+        t: wP
+      } = (0, IP.A)(), gP = (0, wA.l)("hiddenPlayerNames"), vP = (0, wA.l)("players"), yP = null === SP ? null : null !== (JP = null === (RP = vP.byId[SP]) || void 0 === RP ? void 0 : RP.cosmetics) && void 0 !== JP ? JP : null, zP = wP("plotsGame:plotBannerCoords", {
+        x: AP,
+        z: fP
+      }), xP = "own" === GP || null !== sP;
+      return (0, NP.jsxs)("div", {
+        ref: lP,
+        className: jP()("PlotsPlotBanner", {
+          Own: "own" === GP,
+          Shared: "shared" === GP
         }),
         role: "status",
-        children: [(0, Jx.jsxs)("span", {
-          className: ax()("PlotsPlotBannerSeal", {
-            Face: null !== Nx
+        children: [(0, NP.jsxs)("span", {
+          className: jP()("PlotsPlotBannerSeal", {
+            Face: null !== yP
           }),
-          children: [null !== Nx && (0, Jx.jsx)(fZ.c, {
-            cosmetics: Nx
-          }), null === Nx && (0, Jx.jsx)(Ix.b, {
-            name: aZ[Fx]
+          children: [null !== yP && (0, NP.jsx)(GA.b, {
+            cosmetics: yP
+          }), null === yP && (0, NP.jsx)(pP.b, {
+            name: gA[GP]
           })]
-        }), (0, Jx.jsxs)("div", {
+        }), (0, NP.jsxs)("div", {
           className: "PlotsPlotBannerText",
-          children: [(0, Jx.jsxs)("div", {
+          children: [(0, NP.jsxs)("div", {
             className: "PlotsPlotBannerTitle SmallTextBold",
-            children: ["own" === Fx && zx("plotsGame:plotBannerYours"), "own" !== Fx && null !== Ux && zx("plotsGame:plotBannerOwner", {
-              name: (0, sZ.e)(Ux, sx)
-            }), !cx && lx]
-          }), cx && (0, Jx.jsxs)("div", {
+            children: ["own" === GP && wP("plotsGame:plotBannerYours"), "own" !== GP && null !== sP && wP("plotsGame:plotBannerOwner", {
+              name: (0, IA.h)(sP, gP)
+            }), !xP && zP]
+          }), xP && (0, NP.jsxs)("div", {
             className: "PlotsPlotBannerCoords SmallTextLight",
-            children: [lx, "shared" === Fx && (0, Jx.jsx)("span", {
+            children: [zP, "shared" === GP && (0, NP.jsx)("span", {
               className: "PlotsPlotBannerBadge",
-              children: zx("plotsGame:plotBannerShared")
+              children: wP("plotsGame:plotBannerShared")
             })]
           })]
         })]
       })
     }
-    const lZ = function(xx, px, gx, Zx) {
+    const yA = function(PP, JP, RP, AP) {
       let {
-        localPlayerId: Px
-      } = Zx;
-      const Fx = new Pp;
-      let fx = null,
-        zx = null,
-        kx = null,
-        sx = null,
-        ax = null,
-        wx = null;
-      const Nx = [];
+        localPlayerId: fP
+      } = AP;
+      const GP = new fJ;
+      let lP = null,
+        wP = null,
+        IP = null,
+        gP = null,
+        jP = null,
+        vP = null;
+      const yP = [];
       return {
-        onCreate: xx => {
-          fx = new pZ(xx, Px);
-          const px = new xp;
-          zx = new rg(xx, Px, fx, px), kx = new Ep(xx, Px), sx = new Dx(xx, kx), ax = new kg(xx, Px, zx.nextCell), wx = new Eg(xx), Nx.push((0, bx.W)((0, Ux.createElement)(Fg, {
-            hud: Fx,
-            guide: ax,
-            tracker: px,
-            placement: kx
-          }, (0, Ux.createElement)(wZ, {
-            hud: Fx
-          }), (0, Ux.createElement)(Kx, {
-            journal: sx
-          }), (0, Ux.createElement)(gg, {
-            placement: kx
-          }), (0, Ux.createElement)(UZ, {
-            placement: kx
+        onCreate: PP => {
+          lP = new PA(PP, fP);
+          const JP = new PJ;
+          wP = new MR(PP, fP, lP, JP), IP = new tJ(PP, fP), gP = new oP(PP, IP), jP = new wR(PP, fP, wP.nextCell), vP = new tR(PP), yP.push((0, SP.R)((0, sP.createElement)(SR, {
+            hud: GP,
+            guide: jP,
+            tracker: JP,
+            placement: IP
+          }, (0, sP.createElement)(jA, {
+            hud: GP
+          }), (0, sP.createElement)(FP, {
+            journal: gP
+          }), (0, sP.createElement)(JR, {
+            placement: IP
+          }), (0, sP.createElement)(fA, {
+            placement: IP
           })), {
-            content: (0, Ux.createElement)(Dg, {
-              journal: sx,
-              hud: Fx,
-              guide: ax
+            content: (0, sP.createElement)(XR, {
+              journal: gP,
+              hud: GP,
+              guide: jP
             })
           }))
         },
-        Hs: () => {
-          wx.Hs(), zx.Hs(), kx.Hs(), sx.Hs()
+        cg: () => {
+          vP.cg(), wP.cg(), IP.cg(), gP.cg()
         },
-        onPlayerAttemptAltAction: (xx, px, gx, Zx, Px, Ux) => {
-          if (null !== Ux) return void zx.holdPressOnEntity();
-          const bx = void 0 === px ? null : [px, gx, Zx];
-          return zx.attemptAltAction(bx)
+        onPlayerAttemptAltAction: (PP, JP, RP, AP, fP, sP) => {
+          if (null !== sP) return void wP.holdPressOnEntity();
+          const SP = void 0 === JP ? null : [JP, RP, AP];
+          return wP.attemptAltAction(SP)
         },
         onPlayerClickUp: () => {
-          zx.endPress()
+          wP.endPress()
         },
-        onAfterRender: (xx, px) => {
-          kx.afterRender(px), zx.afterRender(px), ax.afterRender(px)
+        onAfterRender: (PP, JP) => {
+          IP.afterRender(JP), wP.afterRender(JP), jP.afterRender(JP)
         },
         onClose: () => {
-          for (const xx of Nx) xx();
-          fx.dispose(), zx.dispose(), kx.dispose(), fx = null, zx = null, kx = null, sx = null, ax = null, wx = null
+          for (const PP of yP) PP();
+          lP.dispose(), wP.dispose(), IP.dispose(), lP = null, wP = null, IP = null, gP = null, jP = null, vP = null
         },
-        onReceivedMessageFromServer: (xx, px) => {
-          if ("plotsPlot" === xx) Fx.receivePlot(px);
-          else if ("plotsBlueprint" === xx) {
-            const xx = px;
-            zx.Ls(xx), kx.Ls(xx)
-          } else "plotsJournal" === xx ? sx.Ls(px) : "plotsJournalOpen" === xx ? sx.openFromServer(px) : "plotsPreviewEnd" === xx ? kx.endFromServer() : "plotsGuide" === xx ? Fx.receiveGuide(px) : "plotsGuideDone" === xx && Fx.receiveGuideDone()
+        onReceivedMessageFromServer: (PP, JP) => {
+          if ("plotsPlot" === PP) GP.receivePlot(JP);
+          else if ("plotsBlueprint" === PP) {
+            const PP = JP;
+            wP.Xg(PP), IP.Xg(PP)
+          } else "plotsJournal" === PP ? gP.Xg(JP) : "plotsJournalOpen" === PP ? gP.openFromServer(JP) : "plotsPreviewEnd" === PP ? IP.endFromServer() : "plotsGuide" === PP ? GP.receiveGuide(JP) : "plotsGuideDone" === PP && GP.receiveGuideDone()
         }
       }
     }
   },
-  42157: (xx, px, gx) => {
-    gx.d(px, {
-      b: () => Fx
+  42439: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => GP
     });
-    var Zx = gx(42150);
-    const Px = 5,
-      Ux = [0, 0, 0],
-      bx = {
+    var AP = RP(42437);
+    const fP = 5,
+      sP = [0, 0, 0],
+      SP = {
         x: 0,
         y: 0,
         distSq: 0
       };
 
-    function Fx(xx, px, gx, Fx, fx, zx) {
-      let [kx, sx, ax] = Fx;
-      const wx = (kx + .5 - gx[0]) ** 2 + (sx - gx[1]) ** 2 + (ax + .5 - gx[2]) ** 2;
-      let Nx = null;
-      wx <= zx ** 2 && (Ux[0] = kx + .5, Ux[1] = sx + fx, Ux[2] = ax + .5, Nx = px.projectWorldPosToViewport(Ux));
-      const lx = null !== Nx && Nx.x > -Px && Nx.x < 100 + Px && Nx.y > -Px && Nx.y < 100 + Px;
-      return (0, Zx.g)(xx, !lx), lx ? (bx.x = Nx.x, bx.y = Nx.y, bx.distSq = wx, bx) : null
+    function GP(PP, JP, RP, GP, lP, wP) {
+      let [IP, gP, jP] = GP;
+      const vP = (IP + .5 - RP[0]) ** 2 + (gP - RP[1]) ** 2 + (jP + .5 - RP[2]) ** 2;
+      let yP = null;
+      vP <= wP ** 2 && (sP[0] = IP + .5, sP[1] = gP + lP, sP[2] = jP + .5, yP = JP.projectWorldPosToViewport(sP));
+      const zP = null !== yP && yP.x > -fP && yP.x < 100 + fP && yP.y > -fP && yP.y < 100 + fP;
+      return (0, AP.e)(PP, !zP), zP ? (SP.x = yP.x, SP.y = yP.y, SP.distSq = vP, SP) : null
     }
   },
-  42206: (xx, px, gx) => {
-    gx.d(px, {
-      c: () => Zx,
-      e: () => Ux
+  42490: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => AP,
+      i: () => sP
     });
-    const Zx = 1 / .6,
-      Px = {
+    const AP = 1 / .6,
+      fP = {
         kind: "smokePuff"
       };
-    class Ux {
-      constructor(xx, px, gx) {
-        this.style = xx, this.capacity = px, this.half = gx, this.particles = null, this.lastFrame = -1, this.hidden = !1
+    class sP {
+      constructor(PP, JP, RP) {
+        this.style = PP, this.capacity = JP, this.half = RP, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(xx, px, gx) {
-        let Ux = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        return gx !== this.lastFrame && (this.lastFrame = gx, this.hidden || (this.particles || (this.particles = xx.createParticles(function(xx, px) {
-          var gx;
+      emit(PP, JP, RP) {
+        var AP;
+        let fP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (RP === this.lastFrame) return !1;
+        if (this.lastFrame = RP, this.hidden) return !0;
+        this.particles && !this.particles.isLive() && this.dispose();
+        const sP = null !== (AP = this.particles) && void 0 !== AP ? AP : this.make(PP, JP, RP);
+        return sP && (sP.moveTo(JP, this.half), sP.emit(fP)), !0
+      }
+      make(PP, JP, RP) {
+        if (RP - this.failedFrame < this.retryFrames && RP >= this.failedFrame) return null;
+        const sP = PP.createParticles(function(PP, JP) {
+          var RP;
           const [
-            [Ux, bx, Fx],
-            [fx, zx, kx]
-          ] = xx.colours, [sx, ax] = "number" === typeof xx.alpha ? [xx.alpha, xx.alpha] : xx.alpha;
+            [sP, SP, GP],
+            [lP, wP, IP]
+          ] = PP.colours, [gP, jP] = "number" === typeof PP.alpha ? [PP.alpha, PP.alpha] : PP.alpha;
           return {
-            texture: null !== (gx = xx.texture) && void 0 !== gx ? gx : xx.soft ? Px : "square_particle",
-            capacity: px,
-            minLifeTime: xx.life[0] / Zx,
-            maxLifeTime: xx.life[1] / Zx,
-            minEmitPower: xx.power[0] * Zx,
-            maxEmitPower: xx.power[1] * Zx,
-            minSize: xx.size[0],
-            maxSize: xx.size[1],
+            texture: null !== (RP = PP.texture) && void 0 !== RP ? RP : PP.soft ? fP : "square_particle",
+            capacity: JP,
+            minLifeTime: PP.life[0] / AP,
+            maxLifeTime: PP.life[1] / AP,
+            minEmitPower: PP.power[0] * AP,
+            maxEmitPower: PP.power[1] * AP,
+            minSize: PP.size[0],
+            maxSize: PP.size[1],
             emitRate: 0,
-            gravity: [0, xx.lift * Zx * Zx, 0],
-            dir1: [-xx.spread, 1, -xx.spread],
-            dir2: [xx.spread, 1, xx.spread],
+            gravity: [0, PP.lift * AP * AP, 0],
+            dir1: [-PP.spread, 1, -PP.spread],
+            dir2: [PP.spread, 1, PP.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [Ux, bx, Fx, sx],
-              maxColor: [fx, zx, kx, ax]
+              minColor: [sP, SP, GP, gP],
+              maxColor: [lP, wP, IP, jP]
             }, {
               timeFraction: 1,
-              minColor: [Ux, bx, Fx, 0],
-              maxColor: [fx, zx, kx, 0]
+              minColor: [sP, SP, GP, 0],
+              maxColor: [lP, wP, IP, 0]
             }],
-            blendMode: xx.blendMode
+            blendMode: PP.blendMode
           }
         }(this.style, this.capacity), {
-          pos: px,
+          pos: JP,
           half: this.half
-        })), this.particles.moveTo(px, this.half), this.particles.emit(Ux)), !0)
+        });
+        return sP.isLive() ? (this.retryFrames = 0, this.particles = sP, sP) : (sP.dispose(), this.failedFrame = RP, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var xx;
-        null === (xx = this.particles) || void 0 === xx || xx.stop(), this.particles = null
+        var PP;
+        null === (PP = this.particles) || void 0 === PP || PP.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  43407: (xx, px, gx) => {
-    gx.d(px, {
-      c: () => bx,
-      e: () => Fx,
-      i: () => fx
+  43710: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => SP,
+      d: () => GP,
+      h: () => lP
     });
-    const Zx = new Map,
-      Px = [];
+    const AP = new Map,
+      fP = [];
 
-    function Ux() {
-      for (const xx of Px) xx()
+    function sP() {
+      for (const PP of fP) PP()
     }
 
-    function bx(xx) {
-      var px;
-      return Zx.set(xx, (null !== (px = Zx.get(xx)) && void 0 !== px ? px : 0) + 1), Ux(), () => {
-        const px = Zx.get(xx) - 1;
-        0 === px ? Zx.delete(xx) : Zx.set(xx, px), Ux()
+    function SP(PP) {
+      var JP;
+      return AP.set(PP, (null !== (JP = AP.get(PP)) && void 0 !== JP ? JP : 0) + 1), sP(), () => {
+        const JP = AP.get(PP) - 1;
+        0 === JP ? AP.delete(PP) : AP.set(PP, JP), sP()
       }
     }
 
-    function Fx() {
-      return [...Zx.keys()]
+    function GP() {
+      return [...AP.keys()]
     }
 
-    function fx(xx) {
-      Px.push(xx)
+    function lP(PP) {
+      fP.push(PP)
     }
   },
-  39751: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => Px,
-      g: () => Ux
+  39959: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => fP,
+      c: () => sP
     });
-    var Zx = gx(74);
-    class Px {
+    var AP = RP(71);
+    class fP {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(xx) {
-        if (xx !== this.value) {
-          this.value = xx;
-          for (const xx of this.listeners) xx()
+      set(PP) {
+        if (PP !== this.value) {
+          this.value = PP;
+          for (const PP of this.listeners) PP()
         }
       }
-      claim(xx) {
-        return this.set(xx), () => {
-          this.value === xx && this.set(null)
+      claim(PP) {
+        return this.set(PP), () => {
+          this.value === PP && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(xx) {
-        return this.listeners.add(xx), () => {
-          this.listeners.delete(xx)
+      subscribe(PP) {
+        return this.listeners.add(PP), () => {
+          this.listeners.delete(PP)
         }
       }
     }
 
-    function Ux(xx) {
-      const [px, gx] = (0, Zx.useState)((() => xx.get()));
-      return (0, Zx.useEffect)((() => (gx(xx.get()), xx.subscribe((() => {
-        gx(xx.get())
-      })))), [xx]), px
+    function sP(PP) {
+      const [JP, RP] = (0, AP.useState)((() => PP.get()));
+      return (0, AP.useEffect)((() => (RP(PP.get()), PP.subscribe((() => {
+        RP(PP.get())
+      })))), [PP]), JP
     }
   },
-  40455: (xx, px, gx) => {
-    gx.d(px, {
-      C: () => Jx,
-      F: () => Qx,
-      J: () => Kx,
-      L: () => Dx,
-      P: () => Wx,
-      d: () => fx,
-      f: () => Hx,
-      h: () => Fx,
-      i: () => yx,
-      m: () => Tx,
-      q: () => hx,
-      u: () => Xx,
-      v: () => ex,
-      z: () => Lx
+  40771: (PP, JP, RP) => {
+    RP.d(JP, {
+      B: () => NP,
+      C: () => cP,
+      D: () => FP,
+      H: () => oP,
+      J: () => kP,
+      c: () => lP,
+      e: () => WP,
+      i: () => GP,
+      k: () => XP,
+      o: () => YP,
+      q: () => DP,
+      s: () => rP,
+      v: () => OP,
+      x: () => aP
     });
-    var Zx = gx(47);
-    const Px = {
+    var AP = RP(36);
+    const fP = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      Ux = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      bx = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      Fx = Ux.filter((xx => "docsButton" !== xx)),
-      fx = bx.filter((xx => "aiHelperButton" !== xx)),
-      zx = "codeEditorTutorials",
-      kx = {
+      sP = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      SP = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      GP = sP.filter((PP => "docsButton" !== PP)),
+      lP = SP.filter((PP => "aiHelperButton" !== PP)),
+      wP = "codeEditorTutorials",
+      IP = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      sx = {
+      gP = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let ax = null,
-      wx = null;
-    const Nx = new Set,
-      lx = new Set;
-    let Ix = null;
-    const cx = new Set,
-      vx = new Set;
+    let jP = null,
+      vP = null;
+    const yP = new Set,
+      zP = new Set;
+    let pP = null;
+    const xP = new Set,
+      LP = new Set;
 
-    function dx() {
-      vx.forEach((xx => {
-        xx()
+    function HP() {
+      LP.forEach((PP => {
+        PP()
       }))
     }
 
-    function Yx() {
-      if (!ax) {
-        const xx = Zx.e.getItem(zx);
-        ax = {
+    function ZP() {
+      if (!jP) {
+        const PP = AP.h.getItem(wP);
+        jP = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof xx && null !== xx ? xx : {}
+          ..."object" === typeof PP && null !== PP ? PP : {}
         }
       }
-      return ax
+      return jP
     }
 
-    function qx(xx) {
-      const px = Yx();
-      px[xx] || (ax = {
-        ...px,
-        [xx]: !0
-      }, Zx.e.setItem(zx, ax))
+    function nP(PP) {
+      const JP = ZP();
+      JP[PP] || (jP = {
+        ...JP,
+        [PP]: !0
+      }, AP.h.setItem(wP, jP))
     }
 
-    function hx(xx) {
-      return "docsOverview" === xx ? Ux : "aiHelperOverview" === xx ? bx : wx ? Px[wx] : []
+    function DP(PP) {
+      return "docsOverview" === PP ? sP : "aiHelperOverview" === PP ? SP : vP ? fP[vP] : []
     }
 
-    function nx(xx) {
-      return ("worldCodeButton" !== xx || !Yx().worldCodeIntroShown) && !cx.has(xx)
+    function TP(PP) {
+      return ("worldCodeButton" !== PP || !ZP().worldCodeIntroShown) && !xP.has(PP)
     }
 
-    function ox(xx) {
-      var px;
-      return (null === (px = Ix) || void 0 === px ? void 0 : px.name) === xx ? Ix.stepsDone : Nx
+    function hP(PP) {
+      var JP;
+      return (null === (JP = pP) || void 0 === JP ? void 0 : JP.name) === PP ? pP.stepsDone : yP
     }
 
-    function Lx(xx, px) {
-      if (! function(xx) {
-          return Ix ? Ix.name === xx : "welcome" === xx
-        }(xx) || !nx(px) || ox(xx).has(px)) return !1;
-      if (Ix) return !0;
-      const gx = kx[px];
-      return gx ? !Yx()[gx] || lx.has(px) : !Yx()[sx[xx]]
+    function aP(PP, JP) {
+      if (! function(PP) {
+          return pP ? pP.name === PP : "welcome" === PP
+        }(PP) || !TP(JP) || hP(PP).has(JP)) return !1;
+      if (pP) return !0;
+      const RP = IP[JP];
+      return RP ? !ZP()[RP] || zP.has(JP) : !ZP()[gP[PP]]
     }
 
-    function Tx(xx) {
-      var px;
-      return null !== (px = hx(xx).find((px => Lx(xx, px)))) && void 0 !== px ? px : null
+    function YP(PP) {
+      var JP;
+      return null !== (JP = DP(PP).find((JP => aP(PP, JP)))) && void 0 !== JP ? JP : null
     }
 
-    function Cx(xx) {
-      var px;
-      qx(sx[xx]), (null === (px = Ix) || void 0 === px ? void 0 : px.name) === xx && (Ix = null)
+    function iP(PP) {
+      var JP;
+      nP(gP[PP]), (null === (JP = pP) || void 0 === JP ? void 0 : JP.name) === PP && (pP = null)
     }
 
-    function Hx(xx) {
-      const px = (Ix ? [Ix.name] : ["welcome", "docsOverview"]).find((px => Tx(px) === xx));
-      if (!px) return;
-      ox(px).add(xx);
-      const gx = kx[xx];
-      gx && (qx(gx), Ix || lx.add(xx)), null === Tx(px) && Cx(px), dx()
+    function WP(PP) {
+      const JP = (pP ? [pP.name] : ["welcome", "docsOverview"]).find((JP => YP(JP) === PP));
+      if (!JP) return;
+      hP(JP).add(PP);
+      const RP = IP[PP];
+      RP && (nP(RP), pP || zP.add(PP)), null === YP(JP) && iP(JP), HP()
     }
 
-    function Bx(xx, px) {
-      const gx = hx(xx),
-        Zx = ox(xx);
-      for (let Px = gx.indexOf(px) - 1; Px >= 0; Px--)
-        if (Zx.has(gx[Px]) && nx(gx[Px])) return gx[Px];
+    function mP(PP, JP) {
+      const RP = DP(PP),
+        AP = hP(PP);
+      for (let fP = RP.indexOf(JP) - 1; fP >= 0; fP--)
+        if (AP.has(RP[fP]) && TP(RP[fP])) return RP[fP];
       return null
     }
 
-    function ex(xx, px) {
-      return null !== Bx(xx, px)
+    function OP(PP, JP) {
+      return null !== mP(PP, JP)
     }
 
-    function Xx(xx, px) {
-      const gx = Bx(xx, px);
-      gx && (ox(xx).delete(gx), dx())
+    function rP(PP, JP) {
+      const RP = mP(PP, JP);
+      RP && (hP(PP).delete(RP), HP())
     }
 
-    function yx(xx) {
-      Cx(xx), "welcome" === xx && hx("welcome").forEach((xx => {
-        const px = kx[xx];
-        px && qx(px)
-      })), dx()
+    function XP(PP) {
+      iP(PP), "welcome" === PP && DP("welcome").forEach((PP => {
+        const JP = IP[PP];
+        JP && nP(JP)
+      })), HP()
     }
 
-    function Dx(xx) {
-      Ix = {
-        name: xx,
+    function oP(PP) {
+      pP = {
+        name: PP,
         stepsDone: new Set
-      }, dx()
+      }, HP()
     }
 
-    function Jx() {
-      (Ix || 0 !== Nx.size || 0 !== lx.size) && (Ix = null, Nx.clear(), lx.clear(), dx())
+    function NP() {
+      (pP || 0 !== yP.size || 0 !== zP.size) && (pP = null, yP.clear(), zP.clear(), HP())
     }
 
-    function Qx(xx, px) {
-      const gx = px ? xx : wx === xx ? null : wx;
-      gx !== wx && (wx = gx, dx())
+    function cP(PP, JP) {
+      const RP = JP ? PP : vP === PP ? null : vP;
+      RP !== vP && (vP = RP, HP())
     }
 
-    function Kx(xx, px) {
-      cx.has(xx) === px && (px ? cx.delete(xx) : cx.add(xx), dx())
+    function FP(PP, JP) {
+      xP.has(PP) === JP && (JP ? xP.delete(PP) : xP.add(PP), HP())
     }
 
-    function Wx(xx) {
-      return vx.add(xx), () => {
-        vx.delete(xx)
+    function kP(PP) {
+      return LP.add(PP), () => {
+        LP.delete(PP)
       }
     }
   },
-  42150: (xx, px, gx) => {
-    gx.d(px, {
-      c: () => bx,
-      g: () => Ux
+  42437: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => SP,
+      e: () => sP
     });
-    const Zx = new WeakMap;
+    const AP = new WeakMap;
 
-    function Px(xx) {
-      let px = Zx.get(xx);
-      return px || (px = {
-        hidden: xx.hidden,
+    function fP(PP) {
+      let JP = AP.get(PP);
+      return JP || (JP = {
+        hidden: PP.hidden,
         x: NaN,
         y: NaN
-      }, Zx.set(xx, px)), px
+      }, AP.set(PP, JP)), JP
     }
 
-    function Ux(xx, px) {
-      const gx = Px(xx);
-      gx.hidden !== px && (gx.hidden = px, xx.hidden = px)
+    function sP(PP, JP) {
+      const RP = fP(PP);
+      RP.hidden !== JP && (RP.hidden = JP, PP.hidden = JP)
     }
 
-    function bx(xx, px, gx) {
-      const Zx = Px(xx);
-      Zx.x === px && Zx.y === gx || (Zx.x = px, Zx.y = gx, xx.style.translate = `${px}vw ${gx}vh`)
+    function SP(PP, JP, RP) {
+      const AP = fP(PP);
+      AP.x === JP && AP.y === RP || (AP.x = JP, AP.y = RP, PP.style.translate = `${JP}vw ${RP}vh`)
     }
   },
-  42065: (xx, px, gx) => {
-    gx.d(px, {
-      A: () => nx,
-      B: () => qx,
-      C: () => Yx,
-      F: () => ax,
-      G: () => lx,
-      K: () => cx,
-      L: () => Px,
-      c: () => kx,
-      g: () => fx,
-      h: () => dx,
-      j: () => zx,
-      n: () => Fx,
-      q: () => bx,
-      u: () => Ux,
-      v: () => wx,
-      x: () => hx
+  42355: (PP, JP, RP) => {
+    RP.d(JP, {
+      B: () => DP,
+      D: () => TP,
+      G: () => nP,
+      I: () => ZP,
+      M: () => jP,
+      N: () => zP,
+      Q: () => xP,
+      T: () => fP,
+      c: () => IP,
+      e: () => lP,
+      i: () => HP,
+      l: () => wP,
+      p: () => GP,
+      t: () => SP,
+      x: () => sP,
+      y: () => vP
     });
-    var Zx = gx(11738);
+    var AP = RP(11728);
 
-    function Px(xx) {
-      return Math.floor(xx).toLocaleString("en-US")
+    function fP(PP) {
+      return Math.floor(PP).toLocaleString("en-US")
     }
-    const Ux = 2e3,
-      bx = .005,
-      Fx = .001,
-      fx = 2,
-      zx = "Fluid Tank",
-      kx = "Coolant Mixer",
-      sx = 144;
+    const sP = 2e3,
+      SP = .005,
+      GP = .001,
+      lP = 2,
+      wP = "Fluid Tank",
+      IP = "Coolant Mixer",
+      gP = 144;
 
-    function ax(xx) {
-      const px = xx.split("|")[0];
-      return (0, Zx.k)(px) ? px === Zx.d ? "cryo" : "water" : null
+    function jP(PP) {
+      const JP = PP.split("|")[0];
+      return (0, AP.o)(JP) ? JP === AP.e ? "cryo" : "water" : null
     }
-    const wx = [
+    const vP = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -3765,43 +3775,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      Nx = 63;
+      yP = 63;
 
-    function lx(xx) {
-      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const gx = px ? function(xx, px, gx) {
-        const Zx = wx.findIndex((Zx => {
-          let [Px, Ux, bx] = Zx;
-          return Px === xx && Ux === px && bx === gx
+    function zP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const RP = JP ? function(PP, JP, RP) {
+        const AP = vP.findIndex((AP => {
+          let [fP, sP, SP] = AP;
+          return fP === PP && sP === JP && SP === RP
         }));
-        return Zx < 0 ? 0 : 1 << Zx
-      }(px[0], px[1], px[2]) : 0;
-      return "maker" === xx ? {
-        kind: xx,
-        faces: gx
-      } : "user" === xx ? {
-        kind: xx,
-        faces: Nx & ~gx
+        return AP < 0 ? 0 : 1 << AP
+      }(JP[0], JP[1], JP[2]) : 0;
+      return "maker" === PP ? {
+        kind: PP,
+        faces: RP
+      } : "user" === PP ? {
+        kind: PP,
+        faces: yP & ~RP
       } : {
-        kind: xx,
-        faces: Nx
+        kind: PP,
+        faces: yP
       }
     }
 
-    function Ix(xx) {
-      return "pipe" === xx || "tank" === xx || "maker" === xx
+    function pP(PP) {
+      return "pipe" === PP || "tank" === PP || "maker" === PP
     }
 
-    function cx(xx, px, gx) {
-      return 0 !== (xx.faces & 1 << gx) && 0 !== (px.faces & 1 << (1 ^ gx)) && (Ix(xx.kind) || Ix(px.kind))
+    function xP(PP, JP, RP) {
+      return 0 !== (PP.faces & 1 << RP) && 0 !== (JP.faces & 1 << (1 ^ RP)) && (pP(PP.kind) || pP(JP.kind))
     }
-    const vx = (xx, px, gx, Zx) => ({
-        input: xx,
-        inputAmount: Zx,
-        output: px,
-        outputAmount: gx
+    const LP = (PP, JP, RP, AP) => ({
+        input: PP,
+        inputAmount: AP,
+        output: JP,
+        outputAmount: RP
       }),
-      dx = {
+      HP = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -3820,7 +3830,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [vx("Uranium Grit", "Uranium Pellet", 1, 12), vx("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [LP("Uranium Grit", "Uranium Pellet", 1, 12), LP("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -3841,67 +3851,67 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [vx("Biomass", "", 0, 1)],
+          recipes: [LP("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: sx,
+          cryoMade: gP,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function Yx(xx, px) {
-      return 1e3 * (null !== px && void 0 !== px ? px : 0) / xx.opMs
+    function ZP(PP, JP) {
+      return 1e3 * (null !== JP && void 0 !== JP ? JP : 0) / PP.opMs
     }
 
-    function qx(xx) {
-      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const gx = Yx(dx["Coolant Mixer"], sx) * px;
-      return xx <= 0 ? 0 : Math.ceil(xx / gx - 1e-9)
+    function nP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const RP = ZP(HP["Coolant Mixer"], gP) * JP;
+      return PP <= 0 ? 0 : Math.ceil(PP / RP - 1e-9)
     }
-    const hx = "baf2Water",
-      nx = "baf2WaterRequest"
+    const DP = "baf2Water",
+      TP = "baf2WaterRequest"
   },
-  43393: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => bx,
-      e: () => sx
+  43702: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => SP,
+      f: () => gP
     });
-    var Zx = gx(11659),
-      Px = gx(11687),
-      Ux = gx(11705);
-    const bx = [0, 0, 0, 1, 1, 1],
-      Fx = (0, Px.e)([
+    var AP = RP(11649),
+      fP = RP(11675),
+      sP = RP(11693);
+    const SP = [0, 0, 0, 1, 1, 1],
+      GP = (0, fP.b)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      fx = (0, Px.e)([
+      lP = (0, fP.b)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      zx = (0, Px.e)([
+      wP = (0, fP.b)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      kx = [0, 1, 2, 3].map((xx => (0, Px.e)((0, Px.n)([
+      IP = [0, 1, 2, 3].map((PP => (0, fP.b)((0, fP.j)([
         [3, 2, 0, 5, 7, 3]
-      ], xx))));
+      ], PP))));
 
-    function sx(xx) {
+    function gP(PP) {
       const {
-        nI: px,
-        model: gx,
-        blockModel: Px,
-        meta: sx
-      } = Zx.i[xx];
-      return void 0 !== px ? px : "CentreCross" === gx ? Fx : null !== Px && void 0 !== Px && Px.startsWith("torch") ? sx.halfblockPlacement === Ux.d.side ? kx[sx.rot - 1] : sx.halfblockPlacement === Ux.d.top ? zx : fx : bx
+        Tp: JP,
+        model: RP,
+        blockModel: fP,
+        meta: gP
+      } = AP.f[PP];
+      return void 0 !== JP ? JP : "CentreCross" === RP ? GP : null !== fP && void 0 !== fP && fP.startsWith("torch") ? gP.halfblockPlacement === sP.e.side ? IP[gP.rot - 1] : gP.halfblockPlacement === sP.e.top ? wP : lP : SP
     }
   },
-  42055: (xx, px, gx) => {
-    gx.d(px, {
-      e: () => Jx,
-      h: () => Qx
+  42346: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => NP,
+      e: () => cP
     });
-    var Zx = gx(11659),
-      Px = gx(11695);
-    const Ux = [
+    var AP = RP(11649),
+      fP = RP(11681);
+    const sP = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
@@ -3909,45 +3919,45 @@ export const modules = {
       [0, 1, 0],
       [0, -1, 0]
     ];
-    var bx = gx(11714),
-      Fx = gx(41857),
-      fx = gx(11705);
-    const zx = {
+    var SP = RP(11696),
+      GP = RP(42157),
+      lP = RP(11693);
+    const wP = {
       1: [0, -1],
       2: [-1, 0],
       3: [0, 1],
       4: [1, 0]
     };
 
-    function kx(xx) {
-      let [px, gx] = xx;
-      return [-gx, px]
+    function IP(PP) {
+      let [JP, RP] = PP;
+      return [-RP, JP]
     }
 
-    function sx(xx, px) {
-      return xx[0] === px[0] && xx[1] === px[1]
+    function gP(PP, JP) {
+      return PP[0] === JP[0] && PP[1] === JP[1]
     }
 
-    function ax(xx, px) {
-      return xx[0] * px[0] + xx[1] * px[1] === 0
+    function jP(PP, JP) {
+      return PP[0] * JP[0] + PP[1] * JP[1] === 0
     }
-    const wx = [
+    const vP = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
-    var Nx = gx(11734);
+    var yP = RP(11724);
 
-    function lx(xx, px, gx, Zx, Px) {
-      return px < Nx.u || px >= Nx.u + Nx.x || Math.floor(xx / Nx.D) === Math.floor(Zx / Nx.D) && Math.floor(gx / Nx.D) === Math.floor(Px / Nx.D)
+    function zP(PP, JP, RP, AP, fP) {
+      return JP < yP.s || JP >= yP.s + yP.v || Math.floor(PP / yP.z) === Math.floor(AP / yP.z) && Math.floor(RP / yP.z) === Math.floor(fP / yP.z)
     }
-    const Ix = "Splitter",
-      cx = "Sorting Gate",
-      vx = new Set(Nx.N),
-      dx = new Set([...Nx.N, "Belt Loader", "Fast Loader", cx]),
-      Yx = new Set(Nx.B),
-      qx = [
+    const pP = "Splitter",
+      xP = "Sorting Gate",
+      LP = new Set(yP.H),
+      HP = new Set([...yP.H, "Belt Loader", "Fast Loader", xP]),
+      ZP = new Set(yP.y),
+      nP = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 0, 1],
@@ -3956,214 +3966,214 @@ export const modules = {
         [0, -1, 0]
       ];
 
-    function hx(xx) {
-      var px, gx;
-      return null !== (px = null === (gx = Zx.i[xx]) || void 0 === gx ? void 0 : gx.meta.rootName) && void 0 !== px ? px : ""
+    function DP(PP) {
+      var JP, RP;
+      return null !== (JP = null === (RP = AP.f[PP]) || void 0 === RP ? void 0 : RP.meta.rootName) && void 0 !== JP ? JP : ""
     }
 
-    function nx(xx) {
-      return hx(xx) === Nx.l && (0, Nx.X)(Zx.i[xx].name)
+    function TP(PP) {
+      return DP(PP) === yP.k && (0, yP.P)(AP.f[PP].name)
     }
-    var ox = gx(11700),
-      Lx = gx(11725);
-    const Tx = [
+    var hP = RP(11690),
+      aP = RP(11708);
+    const YP = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
 
-    function Cx(xx) {
-      var px, gx;
-      const Px = null === (px = Zx.i[xx]) || void 0 === px ? void 0 : px.meta;
-      return (null === Px || void 0 === Px ? void 0 : Px.rootName) !== Lx.m ? null : {
-        rot: null !== (gx = Px.rot) && void 0 !== gx ? gx : 1,
-        half: (0, Lx.d)(Px.rootName, Px.metaStr)
+    function iP(PP) {
+      var JP, RP;
+      const fP = null === (JP = AP.f[PP]) || void 0 === JP ? void 0 : JP.meta;
+      return (null === fP || void 0 === fP ? void 0 : fP.rootName) !== aP.n ? null : {
+        rot: null !== (RP = fP.rot) && void 0 !== RP ? RP : 1,
+        half: (0, aP.h)(fP.rootName, fP.metaStr)
       }
     }
 
-    function Hx(xx, px, gx, Zx) {
-      return Cx(xx(px, gx, Zx))
+    function WP(PP, JP, RP, AP) {
+      return iP(PP(JP, RP, AP))
     }
 
-    function Bx(xx, px) {
-      return null !== px ? (0, Lx.c)(Lx.m, xx, px) : 1 === xx ? Lx.m : `${Lx.m}|meta|rot${xx}`
+    function mP(PP, JP) {
+      return null !== JP ? (0, aP.e)(aP.n, PP, JP) : 1 === PP ? aP.n : `${aP.n}|meta|rot${PP}`
     }
 
-    function ex(xx, px, gx, Zx, Px) {
+    function OP(PP, JP, RP, AP, fP) {
       let {
-        rot: Ux,
-        half: bx
-      } = Px;
-      const [Fx, fx] = (0, Lx.j)(Ux, bx), zx = Hx(xx, px + Fx, gx, Zx + fx);
-      return null !== zx && zx.rot === Ux && zx.half === Lx.q[bx]
+        rot: sP,
+        half: SP
+      } = fP;
+      const [GP, lP] = (0, aP.j)(sP, SP), wP = WP(PP, JP + GP, RP, AP + lP);
+      return null !== wP && wP.rot === sP && wP.half === aP.q[SP]
     }
-    var Xx = gx(11763);
-    var yx = gx(42062);
-    const Dx = [new class {
+    var rP = RP(11755);
+    var XP = RP(42349);
+    const oP = [new class {
       constructor() {
-        this.reshapeOffsets = wx
+        this.reshapeOffsets = vP
       }
-      handles(xx) {
-        var px;
-        return "Stairs" === (null === (px = Zx.i[xx]) || void 0 === px ? void 0 : px.model)
+      handles(PP) {
+        var JP;
+        return "Stairs" === (null === (JP = AP.f[PP]) || void 0 === JP ? void 0 : JP.model)
       }
-      affects(xx) {
-        return this.handles(xx)
+      affects(PP) {
+        return this.handles(PP)
       }
-      shape(xx, px, gx, Px, Ux) {
-        const bx = this.stairsOf(Ux),
-          Fx = this.cornerAt(xx, px, gx, Px, bx),
-          zx = bx.half === fx.d.top ? "top" : "bot";
-        return (0, Zx.j)(`${Zx.i[Ux].meta.rootName}|meta|rot${bx.rot}|${zx}${null===Fx?"":`|${Fx}`}`)
+      shape(PP, JP, RP, fP, sP) {
+        const SP = this.stairsOf(sP),
+          GP = this.cornerAt(PP, JP, RP, fP, SP),
+          wP = SP.half === lP.e.top ? "top" : "bot";
+        return (0, AP.h)(`${AP.f[sP].meta.rootName}|meta|rot${SP.rot}|${wP}${null===GP?"":`|${GP}`}`)
       }
-      stairsOf(xx) {
+      stairsOf(PP) {
         const {
-          rot: px,
-          halfblockPlacement: gx
-        } = Zx.i[xx].meta;
+          rot: JP,
+          halfblockPlacement: RP
+        } = AP.f[PP].meta;
         return {
-          rot: px,
-          half: gx
+          rot: JP,
+          half: RP
         }
       }
-      stairsAt(xx, px, gx, Zx) {
-        const Px = xx(px, gx, Zx);
-        return this.handles(Px) ? this.stairsOf(Px) : null
+      stairsAt(PP, JP, RP, AP) {
+        const fP = PP(JP, RP, AP);
+        return this.handles(fP) ? this.stairsOf(fP) : null
       }
-      cornerAt(xx, px, gx, Zx, Px) {
+      cornerAt(PP, JP, RP, AP, fP) {
         let {
-          rot: Ux,
-          half: bx
-        } = Px;
-        const Fx = zx[Ux],
-          fx = Px => {
-            let [Fx, fx] = Px;
-            const zx = this.stairsAt(xx, px + Fx, gx, Zx + fx);
-            return null !== zx && zx.rot === Ux && zx.half === bx
+          rot: sP,
+          half: SP
+        } = fP;
+        const GP = wP[sP],
+          lP = fP => {
+            let [GP, lP] = fP;
+            const wP = this.stairsAt(PP, JP + GP, RP, AP + lP);
+            return null !== wP && wP.rot === sP && wP.half === SP
           },
-          wx = this.stairsAt(xx, px + Fx[0], gx, Zx + Fx[1]);
-        if (null !== wx && wx.half === bx) {
-          const xx = zx[wx.rot];
-          if (ax(Fx, xx) && !fx([-xx[0], -xx[1]])) return sx(xx, kx(Fx)) ? "outerLeft" : "outerRight"
+          vP = this.stairsAt(PP, JP + GP[0], RP, AP + GP[1]);
+        if (null !== vP && vP.half === SP) {
+          const PP = wP[vP.rot];
+          if (jP(GP, PP) && !lP([-PP[0], -PP[1]])) return gP(PP, IP(GP)) ? "outerLeft" : "outerRight"
         }
-        const Nx = this.stairsAt(xx, px - Fx[0], gx, Zx - Fx[1]);
-        if (null !== Nx && Nx.half === bx) {
-          const xx = zx[Nx.rot];
-          if (ax(Fx, xx) && !fx(xx)) return sx(xx, kx(Fx)) ? "innerLeft" : "innerRight"
+        const yP = this.stairsAt(PP, JP - GP[0], RP, AP - GP[1]);
+        if (null !== yP && yP.half === SP) {
+          const PP = wP[yP.rot];
+          if (jP(GP, PP) && !lP(PP)) return gP(PP, IP(GP)) ? "innerLeft" : "innerRight"
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = Ux, this.rootIds = new Set(Px.l.map((xx => (0, Zx.j)(xx))))
+        this.reshapeOffsets = sP, this.rootIds = new Set(fP.h.map((PP => (0, AP.h)(PP))))
       }
-      handles(xx) {
-        var px;
-        const gx = null === (px = Zx.i[xx]) || void 0 === px ? void 0 : px.meta;
-        return void 0 !== gx && this.rootIds.has(gx.rootId)
+      handles(PP) {
+        var JP;
+        const RP = null === (JP = AP.f[PP]) || void 0 === JP ? void 0 : JP.meta;
+        return void 0 !== RP && this.rootIds.has(RP.rootId)
       }
-      affects(xx) {
-        return this.handles(xx)
+      affects(PP) {
+        return this.handles(PP)
       }
-      placedBy(xx) {
-        return Zx.i[xx].meta.rootName === Px.r ? null : Px.r
+      placedBy(PP) {
+        return AP.f[PP].meta.rootName === fP.o ? null : fP.o
       }
-      shape(xx, px, gx, Ux, bx) {
+      shape(PP, JP, RP, sP, SP) {
         const {
-          rootId: Fx,
-          rootName: fx,
-          rot: zx
-        } = Zx.i[bx].meta;
-        let kx = 0;
-        return Px.y[zx].forEach(((Px, bx) => {
-          var fx;
-          let [sx, ax, wx] = Px;
-          const Nx = null === (fx = Zx.i[xx(px + sx, gx + ax, Ux + wx)]) || void 0 === fx ? void 0 : fx.meta;
-          (null === Nx || void 0 === Nx ? void 0 : Nx.rootId) === Fx && Nx.rot === zx && (kx |= 1 << bx)
-        })), (0, Zx.j)((0, Px.h)(fx, zx, kx))
+          rootId: GP,
+          rootName: lP,
+          rot: wP
+        } = AP.f[SP].meta;
+        let IP = 0;
+        return fP.u[wP].forEach(((fP, SP) => {
+          var lP;
+          let [gP, jP, vP] = fP;
+          const yP = null === (lP = AP.f[PP(JP + gP, RP + jP, sP + vP)]) || void 0 === lP ? void 0 : lP.meta;
+          (null === yP || void 0 === yP ? void 0 : yP.rootId) === GP && yP.rot === wP && (IP |= 1 << SP)
+        })), (0, AP.h)((0, fP.e)(lP, wP, IP))
       }
-    }, ...bx.e.map((xx => new Fx.d(xx))), new class {
+    }, ...SP.e.map((PP => new GP.d(PP))), new class {
       constructor() {
-        this.reshapeOffsets = qx
+        this.reshapeOffsets = nP
       }
-      handles(xx) {
-        const px = hx(xx);
-        return vx.has(px) || px === Nx.l
+      handles(PP) {
+        const JP = DP(PP);
+        return LP.has(JP) || JP === yP.k
       }
-      affects(xx) {
-        const px = hx(xx);
-        return dx.has(px) || Yx.has(px) || px === Ix || px === Nx.l || void 0 !== Nx.d[px]
+      affects(PP) {
+        const JP = DP(PP);
+        return HP.has(JP) || ZP.has(JP) || JP === pP || JP === yP.k || void 0 !== yP.e[JP]
       }
-      shape(xx, px, gx, Px, Ux, bx) {
+      shape(PP, JP, RP, fP, sP, SP) {
         const {
-          rootName: Fx,
-          rot: fx
-        } = Zx.i[Ux].meta;
-        return Fx === Nx.l ? bx ? Ux : function(xx, px, gx, Px, Ux) {
-          const [bx, Fx] = Nx.h[Ux - 1];
-          for (let fx = 1; fx <= Nx.M; fx++) {
-            const [zx, kx] = [px - bx * fx, Px - Fx * fx], sx = xx(zx, gx, kx);
-            if (hx(sx) === Nx.l && Zx.i[sx].meta.rot === Ux && lx(px, gx, Px, zx, kx)) return (0, Zx.j)((0, Nx.db)(Ux, !nx(sx)))
+          rootName: GP,
+          rot: lP
+        } = AP.f[sP].meta;
+        return GP === yP.k ? SP ? sP : function(PP, JP, RP, fP, sP) {
+          const [SP, GP] = yP.i[sP - 1];
+          for (let lP = 1; lP <= yP.G; lP++) {
+            const [wP, IP] = [JP - SP * lP, fP - GP * lP], gP = PP(wP, RP, IP);
+            if (DP(gP) === yP.k && AP.f[gP].meta.rot === sP && zP(JP, RP, fP, wP, IP)) return (0, AP.h)((0, yP.X)(sP, !TP(gP)))
           }
-          return (0, Zx.j)((0, Nx.db)(Ux, !1))
-        }(xx, px, gx, Px, fx) : (0, Zx.j)((0, Nx.P)(Fx, fx, function(xx, px, gx, Px, Ux) {
-          const [bx, Fx] = Nx.h[Ux - 1], fx = (Ux, bx) => function(xx, px, gx) {
-            var Px;
-            const Ux = null === (Px = Zx.i[xx]) || void 0 === Px ? void 0 : Px.meta;
-            if (!Ux) return !1;
-            const bx = Ux.rootName,
-              Fx = dx.has(bx) || nx(xx);
-            if (!Fx && !Yx.has(bx) && bx !== Ix) return !1;
-            const [fx, zx] = Nx.h[Ux.rot - 1];
-            if (Fx && fx === -px && zx === -gx) return !0;
-            if (Yx.has(bx)) return fx === px && zx === gx;
-            const kx = Zx.i[xx].name;
-            return (bx === Ix ? (0, Nx.bb)(kx, fx, zx) : bx === cx ? [(0, Nx.T)(kx, fx, zx)] : []).some((xx => {
-              let [Zx, Px] = xx;
-              return Zx === -px && Px === -gx
+          return (0, AP.h)((0, yP.X)(sP, !1))
+        }(PP, JP, RP, fP, lP) : (0, AP.h)((0, yP.I)(GP, lP, function(PP, JP, RP, fP, sP) {
+          const [SP, GP] = yP.i[sP - 1], lP = (sP, SP) => function(PP, JP, RP) {
+            var fP;
+            const sP = null === (fP = AP.f[PP]) || void 0 === fP ? void 0 : fP.meta;
+            if (!sP) return !1;
+            const SP = sP.rootName,
+              GP = HP.has(SP) || TP(PP);
+            if (!GP && !ZP.has(SP) && SP !== pP) return !1;
+            const [lP, wP] = yP.i[sP.rot - 1];
+            if (GP && lP === -JP && wP === -RP) return !0;
+            if (ZP.has(SP)) return lP === JP && wP === RP;
+            const IP = AP.f[PP].name;
+            return (SP === pP ? (0, yP.V)(IP, lP, wP) : SP === xP ? [(0, yP.K)(IP, lP, wP)] : []).some((PP => {
+              let [AP, fP] = PP;
+              return AP === -JP && fP === -RP
             }))
-          }(xx(px + Ux, gx, Px + bx), Ux, bx), zx = xx(px - bx, gx, Px - Fx), kx = hx(zx) === Ix && Zx.i[zx].meta.rot === Ux, sx = 1 === Nx.d[hx(xx(px, gx - 1, Px))] || -1 === Nx.d[hx(xx(px, gx + 1, Px))];
-          if (sx || kx || fx(-bx, -Fx)) return null;
-          const ax = fx(-Fx, bx),
-            wx = fx(Fx, -bx);
-          if (ax === wx) return null;
-          return ax ? "turnLeft" : "turnRight"
-        }(xx, px, gx, Px, fx)))
+          }(PP(JP + sP, RP, fP + SP), sP, SP), wP = PP(JP - SP, RP, fP - GP), IP = DP(wP) === pP && AP.f[wP].meta.rot === sP, gP = 1 === yP.e[DP(PP(JP, RP - 1, fP))] || -1 === yP.e[DP(PP(JP, RP + 1, fP))];
+          if (gP || IP || lP(-SP, -GP)) return null;
+          const jP = lP(-GP, SP),
+            vP = lP(GP, -SP);
+          if (jP === vP) return null;
+          return jP ? "turnLeft" : "turnRight"
+        }(PP, JP, RP, fP, lP)))
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = Tx, this.rootId = (0, Zx.j)(Lx.m)
+        this.reshapeOffsets = YP, this.rootId = (0, AP.h)(aP.n)
       }
-      handles(xx) {
-        var px;
-        return (null === (px = Zx.i[xx]) || void 0 === px ? void 0 : px.meta.rootId) === this.rootId
+      handles(PP) {
+        var JP;
+        return (null === (JP = AP.f[PP]) || void 0 === JP ? void 0 : JP.meta.rootId) === this.rootId
       }
-      affects(xx) {
-        return this.handles(xx)
+      affects(PP) {
+        return this.handles(PP)
       }
-      shape(xx, px, gx, Px, Ux, bx, Fx) {
-        const fx = Cx(Ux);
-        return bx ? (0, Zx.j)(Bx(fx.rot, this.reshapedHalf(xx, px, gx, Px, fx))) : (0, Zx.j)(Bx(fx.rot, Fx ? null : this.placedHalf(xx, px, gx, Px, fx.rot)))
+      shape(PP, JP, RP, fP, sP, SP, GP) {
+        const lP = iP(sP);
+        return SP ? (0, AP.h)(mP(lP.rot, this.reshapedHalf(PP, JP, RP, fP, lP))) : (0, AP.h)(mP(lP.rot, GP ? null : this.placedHalf(PP, JP, RP, fP, lP.rot)))
       }
-      placedHalf(xx, px, gx, Zx, Px) {
-        const [Ux, bx] = ox.e[Px];
-        for (const [Fx, fx] of [
+      placedHalf(PP, JP, RP, AP, fP) {
+        const [sP, SP] = hP.e[fP];
+        for (const [GP, lP] of [
             ["right", 1],
             ["left", -1]
           ]) {
-          const zx = px + fx * Ux,
-            kx = Zx + fx * bx,
-            sx = Hx(xx, zx, gx, kx);
-          if (null !== sx && sx.rot === Px && (null === sx.half || !ex(xx, zx, gx, kx, sx))) return Fx
+          const wP = JP + lP * sP,
+            IP = AP + lP * SP,
+            gP = WP(PP, wP, RP, IP);
+          if (null !== gP && gP.rot === fP && (null === gP.half || !OP(PP, wP, RP, IP, gP))) return GP
         }
         return null
       }
-      reshapedHalf(xx, px, gx, Zx, Px) {
-        if (null !== Px.half && ex(xx, px, gx, Zx, Px)) return Px.half;
-        for (const Ux of ["right", "left"]) {
-          const [bx, Fx] = (0, Lx.j)(Px.rot, Ux), fx = Hx(xx, px + bx, gx, Zx + Fx);
-          if (null !== fx && fx.rot === Px.rot && fx.half === Lx.q[Ux]) return Ux
+      reshapedHalf(PP, JP, RP, AP, fP) {
+        if (null !== fP.half && OP(PP, JP, RP, AP, fP)) return fP.half;
+        for (const sP of ["right", "left"]) {
+          const [SP, GP] = (0, aP.j)(fP.rot, sP), lP = WP(PP, JP + SP, RP, AP + GP);
+          if (null !== lP && lP.rot === fP.rot && lP.half === aP.q[sP]) return sP
         }
         return null
       }
@@ -4171,69 +4181,69 @@ export const modules = {
       constructor() {
         this.reshapeOffsets = []
       }
-      handles(xx) {
-        var px;
-        const gx = null === (px = Zx.i[xx]) || void 0 === px ? void 0 : px.meta.rootId;
-        return void 0 !== gx && !0 === Zx.i[gx].connectedTexture
+      handles(PP) {
+        var JP;
+        const RP = null === (JP = AP.f[PP]) || void 0 === JP ? void 0 : JP.meta.rootId;
+        return void 0 !== RP && !0 === AP.f[RP].connectedTexture
       }
       affects() {
         return !1
       }
-      shape(xx, px, gx, Px, Ux, bx, Fx) {
-        if (bx) return Ux;
+      shape(PP, JP, RP, fP, sP, SP, GP) {
+        if (SP) return sP;
         const {
-          rootId: fx,
-          rootName: zx
-        } = Zx.i[Ux].meta;
-        return Fx ? (0, Zx.j)((0, Xx.f)(zx)) : fx
+          rootId: lP,
+          rootName: wP
+        } = AP.f[sP].meta;
+        return GP ? (0, AP.h)((0, rP.f)(wP)) : lP
       }
-    }, new yx.e];
+    }, new XP.c];
 
-    function Jx(xx, px, gx, Zx, Px) {
-      let Ux = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        bx = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      for (const Fx of Dx)
-        if (Fx.handles(Px)) return Fx.shape(xx, px, gx, Zx, Px, Ux, bx);
-      return Px
+    function NP(PP, JP, RP, AP, fP) {
+      let sP = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        SP = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      for (const GP of oP)
+        if (GP.handles(fP)) return GP.shape(PP, JP, RP, AP, fP, sP, SP);
+      return fP
     }
 
-    function Qx(xx) {
-      for (const Zx of Dx) {
-        var px, gx;
-        if (Zx.handles(xx)) return null !== (px = null === (gx = Zx.placedBy) || void 0 === gx ? void 0 : gx.call(Zx, xx)) && void 0 !== px ? px : null
+    function cP(PP) {
+      for (const AP of oP) {
+        var JP, RP;
+        if (AP.handles(PP)) return null !== (JP = null === (RP = AP.placedBy) || void 0 === RP ? void 0 : RP.call(AP, PP)) && void 0 !== JP ? JP : null
       }
       return null
     }
   },
-  42062: (xx, px, gx) => {
-    gx.d(px, {
-      e: () => Lx,
-      f: () => Yx,
-      j: () => dx
+  42349: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => aP,
+      g: () => ZP,
+      h: () => HP
     });
-    var Zx = gx(11659),
-      Px = gx(11684),
-      Ux = gx(11738),
-      bx = gx(42065),
-      Fx = gx(11734);
-    const fx = (0, bx.G)("pipe"),
-      zx = (0, bx.G)("tank"),
-      kx = (0, bx.G)("port"),
-      sx = "Reactor Port";
+    var AP = RP(11649),
+      fP = RP(11667),
+      sP = RP(11728),
+      SP = RP(42355),
+      GP = RP(11724);
+    const lP = (0, SP.N)("pipe"),
+      wP = (0, SP.N)("tank"),
+      IP = (0, SP.N)("port"),
+      gP = "Reactor Port";
 
-    function ax(xx, px, gx) {
-      const Zx = new Set([Ux.e, Ux.d, sx, ...px, ...gx, ...xx ? [bx.j] : []]);
+    function jP(PP, JP, RP) {
+      const AP = new Set([sP.g, sP.e, gP, ...JP, ...RP, ...PP ? [SP.l] : []]);
       return {
-        makers: new Set(px),
-        roots: Zx
+        makers: new Set(JP),
+        roots: AP
       }
     }
-    const wx = {
-        water: ax(!0, ["Condenser"], ["Centrifuge", "Synthesizer", bx.c]),
-        cryo: ax(!1, [bx.c], [])
+    const vP = {
+        water: jP(!0, ["Condenser"], ["Centrifuge", "Synthesizer", SP.c]),
+        cryo: jP(!1, [SP.c], [])
       },
-      Nx = new Set([...wx.water.roots, ...wx.cryo.roots]),
-      lx = {
+      yP = new Set([...vP.water.roots, ...vP.cryo.roots]),
+      zP = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -4241,140 +4251,140 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      Ix = Px.h.map((xx => lx[xx])),
-      cx = Ix.map((xx => {
-        let [px, gx, Zx] = xx;
-        return bx.v.findIndex((xx => {
-          let [Px, Ux, bx] = xx;
-          return Px === px && Ux === gx && bx === Zx
+      pP = fP.f.map((PP => zP[PP])),
+      xP = pP.map((PP => {
+        let [JP, RP, AP] = PP;
+        return SP.y.findIndex((PP => {
+          let [fP, sP, SP] = PP;
+          return fP === JP && sP === RP && SP === AP
         }))
       }));
 
-    function vx(xx) {
-      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const gx = Zx.i[xx],
-        Px = null === gx || void 0 === gx ? void 0 : gx.meta.rootName,
-        ax = wx[px];
-      if (!Px || !ax.roots.has(Px)) return null;
-      if ((0, Ux.k)(Px)) return (0, bx.F)(gx.name) === px ? fx : null;
-      if (Px === bx.j) return zx;
-      if (Px === sx) return gx.name.endsWith("|Water") ? kx : null;
-      const [Nx, lx] = Fx.h[(gx.meta.rot || 1) - 1];
-      return (0, bx.G)(ax.makers.has(Px) ? "maker" : "user", [-Nx, 0, -lx])
+    function LP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const RP = AP.f[PP],
+        fP = null === RP || void 0 === RP ? void 0 : RP.meta.rootName,
+        jP = vP[JP];
+      if (!fP || !jP.roots.has(fP)) return null;
+      if ((0, sP.o)(fP)) return (0, SP.M)(RP.name) === JP ? lP : null;
+      if (fP === SP.l) return wP;
+      if (fP === gP) return RP.name.endsWith("|Water") ? IP : null;
+      const [yP, zP] = GP.i[(RP.meta.rot || 1) - 1];
+      return (0, SP.N)(jP.makers.has(fP) ? "maker" : "user", [-yP, 0, -zP])
     }
 
-    function dx(xx, px, gx, Px) {
-      let Ux = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function HP(PP, JP, RP, fP) {
+      let sP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: Fx
-      } = wx[Ux];
-      return Ix.some(((zx, kx) => {
-        var sx, ax;
-        let [wx, Nx, lx] = zx;
-        const Ix = xx(px + wx, gx + Nx, Px + lx),
-          dx = vx(Ix, Ux);
-        return null !== dx && Fx.has(null !== (sx = null === (ax = Zx.i[Ix]) || void 0 === ax ? void 0 : ax.meta.rootName) && void 0 !== sx ? sx : "") && !(0, bx.K)(fx, dx, cx[kx])
+        makers: GP
+      } = vP[sP];
+      return pP.some(((wP, IP) => {
+        var gP, jP;
+        let [vP, yP, zP] = wP;
+        const pP = PP(JP + vP, RP + yP, fP + zP),
+          HP = LP(pP, sP);
+        return null !== HP && GP.has(null !== (gP = null === (jP = AP.f[pP]) || void 0 === jP ? void 0 : jP.meta.rootName) && void 0 !== gP ? gP : "") && !(0, SP.Q)(lP, HP, xP[IP])
       }))
     }
 
-    function Yx(xx) {
-      const px = Zx.i[xx];
-      return px ? (0, bx.F)(px.name) : null
+    function ZP(PP) {
+      const JP = AP.f[PP];
+      return JP ? (0, SP.M)(JP.name) : null
     }
-    let qx = null;
+    let nP = null;
 
-    function hx(xx) {
-      if (!qx) {
-        qx = new Map;
-        for (const xx of ["water", "cryo"])
-          for (let px = 0; px < 64; px++)
-            for (const gx of [!1, !0]) qx.set((0, Ux.o)(xx, px, gx), {
-              Jw: xx,
-              mask: px,
-              full: gx
+    function DP(PP) {
+      if (!nP) {
+        nP = new Map;
+        for (const PP of ["water", "cryo"])
+          for (let JP = 0; JP < 64; JP++)
+            for (const RP of [!1, !0]) nP.set((0, sP.q)(PP, JP, RP), {
+              Tv: PP,
+              mask: JP,
+              full: RP
             })
       }
-      return qx.get(xx)
+      return nP.get(PP)
     }
-    const nx = new Map(Array.from({
-      length: Ux.i + 1
-    }, ((xx, px) => [(0, Ux.s)(px), px])));
+    const TP = new Map(Array.from({
+      length: sP.k + 1
+    }, ((PP, JP) => [(0, sP.u)(JP), JP])));
 
-    function ox(xx, px, gx, Px, Ux, bx) {
-      return Ix.some(((Fx, fx) => {
-        var zx, kx, sx;
-        let [ax, wx, Nx] = Fx;
-        if (0 === (bx >> fx & 1)) return !1;
-        const lx = null !== (zx = null === (kx = Zx.i[xx(px + ax, gx + wx, Px + Nx)]) || void 0 === kx ? void 0 : kx.name) && void 0 !== zx ? zx : "",
-          Ix = hx(lx);
-        return Ix ? Ix.Jw === Ux && Ix.full : (null !== (sx = function(xx) {
-          var px;
-          return null !== (px = nx.get(xx)) && void 0 !== px ? px : null
-        }(lx)) && void 0 !== sx ? sx : 0) > 0
+    function hP(PP, JP, RP, fP, sP, SP) {
+      return pP.some(((GP, lP) => {
+        var wP, IP, gP;
+        let [jP, vP, yP] = GP;
+        if (0 === (SP >> lP & 1)) return !1;
+        const zP = null !== (wP = null === (IP = AP.f[PP(JP + jP, RP + vP, fP + yP)]) || void 0 === IP ? void 0 : IP.name) && void 0 !== wP ? wP : "",
+          pP = DP(zP);
+        return pP ? pP.Tv === sP && pP.full : (null !== (gP = function(PP) {
+          var JP;
+          return null !== (JP = TP.get(PP)) && void 0 !== JP ? JP : null
+        }(zP)) && void 0 !== gP ? gP : 0) > 0
       }))
     }
-    class Lx {
+    class aP {
       constructor() {
-        this.reshapeOffsets = Ix
+        this.reshapeOffsets = pP
       }
-      handles(xx) {
-        return null !== Yx(xx)
+      handles(PP) {
+        return null !== ZP(PP)
       }
-      affects(xx) {
-        var px, gx;
-        return Nx.has(null !== (px = null === (gx = Zx.i[xx]) || void 0 === gx ? void 0 : gx.meta.rootName) && void 0 !== px ? px : "")
+      affects(PP) {
+        var JP, RP;
+        return yP.has(null !== (JP = null === (RP = AP.f[PP]) || void 0 === RP ? void 0 : RP.meta.rootName) && void 0 !== JP ? JP : "")
       }
-      placedBy(xx) {
-        var px;
-        return (null === (px = Zx.i[xx]) || void 0 === px ? void 0 : px.meta.rootName) === Ux.d ? Ux.e : null
+      placedBy(PP) {
+        var JP;
+        return (null === (JP = AP.f[PP]) || void 0 === JP ? void 0 : JP.meta.rootName) === sP.e ? sP.g : null
       }
-      shape(xx, px, gx, Px, Fx, zx) {
-        var kx, sx, ax;
-        const wx = null !== (kx = null === (sx = Zx.i[Fx]) || void 0 === sx ? void 0 : sx.name) && void 0 !== kx ? kx : "",
-          Nx = zx || wx !== Ux.e ? null !== (ax = (0, bx.F)(wx)) && void 0 !== ax ? ax : "water" : function(xx, px, gx, Zx) {
-            return Ix.some(((Px, Ux) => {
-              let [Fx, zx, kx] = Px;
-              const sx = vx(xx(px + Fx, gx + zx, Zx + kx), "cryo");
-              return null !== sx && "port" !== sx.kind && (0, bx.K)(fx, sx, cx[Ux])
+      shape(PP, JP, RP, fP, GP, wP) {
+        var IP, gP, jP;
+        const vP = null !== (IP = null === (gP = AP.f[GP]) || void 0 === gP ? void 0 : gP.name) && void 0 !== IP ? IP : "",
+          yP = wP || vP !== sP.g ? null !== (jP = (0, SP.M)(vP)) && void 0 !== jP ? jP : "water" : function(PP, JP, RP, AP) {
+            return pP.some(((fP, sP) => {
+              let [GP, wP, IP] = fP;
+              const gP = LP(PP(JP + GP, RP + wP, AP + IP), "cryo");
+              return null !== gP && "port" !== gP.kind && (0, SP.Q)(lP, gP, xP[sP])
             })) ? "cryo" : "water"
-          }(xx, px, gx, Px),
-          lx = function(xx, px, gx, Zx) {
-            let Px = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              Ux = 0;
-            return Ix.forEach(((Fx, zx) => {
-              let [kx, sx, ax] = Fx;
-              const wx = vx(xx(px + kx, gx + sx, Zx + ax), Px);
-              wx && (0, bx.K)(fx, wx, cx[zx]) && (Ux |= 1 << zx)
-            })), Ux
-          }(xx, px, gx, Px, Nx),
-          dx = zx ? function(xx) {
-            var px;
-            return !0 === (null === (px = hx(xx)) || void 0 === px ? void 0 : px.full)
-          }(wx) : ox(xx, px, gx, Px, Nx, lx);
-        return (0, Zx.j)((0, Ux.o)(Nx, lx, dx))
+          }(PP, JP, RP, fP),
+          zP = function(PP, JP, RP, AP) {
+            let fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              sP = 0;
+            return pP.forEach(((GP, wP) => {
+              let [IP, gP, jP] = GP;
+              const vP = LP(PP(JP + IP, RP + gP, AP + jP), fP);
+              vP && (0, SP.Q)(lP, vP, xP[wP]) && (sP |= 1 << wP)
+            })), sP
+          }(PP, JP, RP, fP, yP),
+          HP = wP ? function(PP) {
+            var JP;
+            return !0 === (null === (JP = DP(PP)) || void 0 === JP ? void 0 : JP.full)
+          }(vP) : hP(PP, JP, RP, fP, yP, zP);
+        return (0, AP.h)((0, sP.q)(yP, zP, HP))
       }
     }
   },
-  40463: (xx, px, gx) => {
-    function Zx(xx, px) {
-      return null === xx || null === px ? xx === px : xx[0] === px[0] && xx[1] === px[1] && xx[2] === px[2]
+  40778: (PP, JP, RP) => {
+    function AP(PP, JP) {
+      return null === PP || null === JP ? PP === JP : PP[0] === JP[0] && PP[1] === JP[1] && PP[2] === JP[2]
     }
 
-    function Px(xx) {
-      return [xx[0] + .5, xx[1] + .5, xx[2] + .5]
+    function fP(PP) {
+      return [PP[0] + .5, PP[1] + .5, PP[2] + .5]
     }
-    gx.d(px, {
-      c: () => Px,
-      d: () => Zx
+    RP.d(JP, {
+      d: () => fP,
+      e: () => AP
     })
   },
-  41805: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => Zx,
-      g: () => Ux
+  42110: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => AP,
+      e: () => sP
     });
-    const Zx = ["Chest", "Loot Chest", "Moonstone Chest"],
-      Px = [{
+    const AP = ["Chest", "Loot Chest", "Moonstone Chest"],
+      fP = [{
         name: "Workbench",
         exactMatch: !0
       }, {
@@ -4394,56 +4404,56 @@ export const modules = {
         exactMatch: !1
       }];
 
-    function Ux(xx) {
-      return Px.find((px => px.exactMatch ? xx === px.name : xx.includes(px.name)))
+    function sP(PP) {
+      return fP.find((JP => JP.exactMatch ? PP === JP.name : PP.includes(JP.name)))
     }
   },
-  40496: (xx, px, gx) => {
-    function Zx(xx) {
-      return xx.includes("Leaf Bed")
+  40815: (PP, JP, RP) => {
+    function AP(PP) {
+      return PP.includes("Leaf Bed")
     }
 
-    function Px(xx) {
-      return / Bed(?: Head)?(?:\||$)/.test(xx) && !Zx(xx)
+    function fP(PP) {
+      return / Bed(?: Head)?(?:\||$)/.test(PP) && !AP(PP)
     }
 
-    function Ux(xx) {
-      return xx.includes(" Strongbed")
+    function sP(PP) {
+      return PP.includes(" Strongbed")
     }
 
-    function bx(xx) {
-      return Zx(xx) || Px(xx) || Ux(xx)
+    function SP(PP) {
+      return AP(PP) || fP(PP) || sP(PP)
     }
-    gx.d(px, {
-      c: () => bx,
-      g: () => Zx,
-      j: () => Ux,
-      m: () => Px
+    RP.d(JP, {
+      d: () => SP,
+      g: () => AP,
+      h: () => sP,
+      j: () => fP
     })
   },
-  40490: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => zx
+  40810: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => wP
     });
-    var Zx = gx(40496),
-      Px = gx(11659);
-    const Ux = [],
-      bx = [],
-      Fx = [],
-      fx = [];
-    for (const kx of Object.keys(Px.k))(0, Zx.g)(kx) ? Ux.push(kx) : (0, Zx.m)(kx) && bx.push(kx), (0, Zx.j)(kx) && Fx.push(kx), (kx.includes(" Bed Head") || kx.includes(" Strongbed Head")) && fx.push(kx);
-    const zx = {
-      leafBeds: Ux,
-      woolBeds: bx,
-      strongBeds: Fx,
-      beds: [...Ux, ...bx, ...Fx],
-      bedHeads: fx,
+    var AP = RP(40815),
+      fP = RP(11649);
+    const sP = [],
+      SP = [],
+      GP = [],
+      lP = [];
+    for (const IP of Object.keys(fP.k))(0, AP.g)(IP) ? sP.push(IP) : (0, AP.j)(IP) && SP.push(IP), (0, AP.h)(IP) && GP.push(IP), (IP.includes(" Bed Head") || IP.includes(" Strongbed Head")) && lP.push(IP);
+    const wP = {
+      leafBeds: sP,
+      woolBeds: SP,
+      strongBeds: GP,
+      beds: [...sP, ...SP, ...GP],
+      bedHeads: lP,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  42233: xx => {
-    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  42520: PP => {
+    PP.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

@@ -1,577 +1,771 @@
 export const id = 243;
 export const ids = [243];
 export const modules = {
-  36823: (xx, px, gx) => {
-    gx.d(px, {
-      e: () => fx
+  39979: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      isMoreOptionsInFooter: () => MP,
+      isOnboardingShort: () => UP,
+      showOnboardingPopup: () => tP
     });
-    var Zx = gx(5864),
-      Px = gx(1429),
-      Ux = gx(4719),
-      bx = gx(1770),
-      Fx = gx(1526);
+    var AP = RP(71),
+      fP = RP(1337),
+      sP = RP.n(fP),
+      SP = RP(1442),
+      GP = RP(1523),
+      lP = RP(1658),
+      wP = RP(2691),
+      IP = RP(1784),
+      gP = RP(1219),
+      jP = RP(5875),
+      vP = RP(1918),
+      yP = RP(457),
+      zP = RP(1909),
+      pP = RP(2951),
+      xP = RP(1364),
+      LP = RP(37227),
+      HP = RP(3816),
+      ZP = RP(2753),
+      nP = RP(1357),
+      DP = RP(1706),
+      TP = RP(1536);
+    const hP = "OnboardingMorePanel";
 
-    function fx(xx) {
+    function aP(PP) {
       let {
-        text: px,
-        shareLabel: gx
-      } = xx;
+        open: JP,
+        onToggle: RP
+      } = PP;
       const {
-        t: fx
-      } = (0, Px.D)(), [zx, kx] = (0, Ux.f)(), sx = void 0 !== gx && (0, Ux.d)();
-      return (0, Fx.jsxs)("div", {
-        className: "CopyTextRow",
-        children: [(0, Fx.jsx)("div", {
-          className: "CopyTextRowText",
-          children: px
-        }), (0, Fx.jsx)(bx.g, {
-          className: "CopyTextRowButton",
-          onClick: () => {
-            sx ? (0, Ux.e)(px, {
-              useShareSheet: !0,
-              onOutcome: xx => {
-                "copied" === xx && kx()
-              }
-            }) : ((0, Zx.c)(px).catch((xx => {
-              console.error("Failed to copy text:", xx)
-            })), kx())
-          },
-          disabled: zx,
-          children: zx ? fx("general:copied") : sx ? gx : fx("general:copy")
+        t: AP
+      } = (0, SP.A)();
+      return (0, TP.jsxs)("button", {
+        type: "button",
+        className: "OnboardingMoreOptions",
+        "aria-expanded": JP,
+        "aria-controls": JP ? hP : void 0,
+        onClick: () => {
+          JP || (0, jP.i)("more"), RP()
+        },
+        children: [AP("homePage:onboardingMoreOptions"), (0, TP.jsx)(DP.b, {
+          name: JP ? "caret-up" : "caret-down"
         })]
       })
     }
-  },
-  37123: (xx, px, gx) => {
-    gx.r(px), gx.d(px, {
-      DevPhoneTestOverlay: () => mx
-    });
-    var Zx = gx(74),
-      Px = (xx => (xx[xx.Border = -1] = "Border", xx[xx.Data = 0] = "Data", xx[xx.Function = 1] = "Function", xx[xx.Position = 2] = "Position", xx[xx.Timing = 3] = "Timing", xx[xx.Alignment = 4] = "Alignment", xx))(Px || {});
-    const Ux = [1, 0],
-      bx = [2, 3],
-      Fx = [3, 2],
-      fx = {
-        L: [0, 1],
-        M: Ux,
-        Q: bx,
-        H: Fx
-      },
-      zx = /^\d*$/,
-      kx = /^[A-Z0-9 $%*+./:-]*$/,
-      sx = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      ax = 1,
-      wx = 40,
-      Nx = [
-        [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
-        [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
-      ],
-      lx = [
-        [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
-        [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
-        [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
-        [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
-      ];
-    class Ix {
-      constructor(xx, px, gx, Zx) {
-        if (this.version = xx, this.ecc = px, xx < ax || xx > wx) throw new RangeError("Version value out of range");
-        if (Zx < -1 || Zx > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * xx + 17;
-        const Px = Array.from({
-          length: this.size
-        }).fill(!1);
-        for (let bx = 0; bx < this.size; bx++) this.modules.push(Px.slice()), this.types.push(Px.map((() => 0)));
-        this.drawFunctionPatterns();
-        const Ux = this.addEccAndInterleave(gx);
-        if (this.drawCodewords(Ux), -1 === Zx) {
-          let xx = 1e9;
-          for (let px = 0; px < 8; px++) {
-            this.applyMask(px), this.drawFormatBits(px);
-            const gx = this.getPenaltyScore();
-            gx < xx && (Zx = px, xx = gx), this.applyMask(px)
-          }
+    const YP = Object.entries(vP.c).filter((PP => {
+      let [, JP] = PP;
+      return "default" === JP.cosmeticPack
+    }));
+
+    function iP(PP) {
+      return zP.e.default.colourGroups[PP].colours.map(((PP, JP) => {
+        let {
+          rbg: RP,
+          order: AP
+        } = PP;
+        return {
+          rbg: RP,
+          order: AP,
+          index: JP
         }
-        this.mask = Zx, this.applyMask(Zx), this.drawFormatBits(Zx)
-      }
-      size;
-      mask;
-      modules = [];
-      types = [];
-      getModule(xx, px) {
-        return xx >= 0 && xx < this.size && px >= 0 && px < this.size && this.modules[px][xx]
-      }
-      drawFunctionPatterns() {
-        for (let gx = 0; gx < this.size; gx++) this.setFunctionModule(6, gx, gx % 2 === 0, Px.Timing), this.setFunctionModule(gx, 6, gx % 2 === 0, Px.Timing);
-        this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const xx = this.getAlignmentPatternPositions(),
-          px = xx.length;
-        for (let gx = 0; gx < px; gx++)
-          for (let Zx = 0; Zx < px; Zx++) 0 === gx && 0 === Zx || 0 === gx && Zx === px - 1 || gx === px - 1 && 0 === Zx || this.drawAlignmentPattern(xx[gx], xx[Zx]);
-        this.drawFormatBits(0), this.drawVersion()
-      }
-      drawFormatBits(xx) {
-        const px = this.ecc[1] << 3 | xx;
-        let gx = px;
-        for (let Px = 0; Px < 10; Px++) gx = gx << 1 ^ 1335 * (gx >>> 9);
-        const Zx = 21522 ^ (px << 10 | gx);
-        for (let Px = 0; Px <= 5; Px++) this.setFunctionModule(8, Px, vx(Zx, Px));
-        this.setFunctionModule(8, 7, vx(Zx, 6)), this.setFunctionModule(8, 8, vx(Zx, 7)), this.setFunctionModule(7, 8, vx(Zx, 8));
-        for (let Px = 9; Px < 15; Px++) this.setFunctionModule(14 - Px, 8, vx(Zx, Px));
-        for (let Px = 0; Px < 8; Px++) this.setFunctionModule(this.size - 1 - Px, 8, vx(Zx, Px));
-        for (let Px = 8; Px < 15; Px++) this.setFunctionModule(8, this.size - 15 + Px, vx(Zx, Px));
-        this.setFunctionModule(8, this.size - 8, !0)
-      }
-      drawVersion() {
-        if (this.version < 7) return;
-        let xx = this.version;
-        for (let gx = 0; gx < 12; gx++) xx = xx << 1 ^ 7973 * (xx >>> 11);
-        const px = this.version << 12 | xx;
-        for (let gx = 0; gx < 18; gx++) {
-          const xx = vx(px, gx),
-            Zx = this.size - 11 + gx % 3,
-            Px = Math.floor(gx / 3);
-          this.setFunctionModule(Zx, Px, xx), this.setFunctionModule(Px, Zx, xx)
-        }
-      }
-      drawFinderPattern(xx, px) {
-        for (let gx = -4; gx <= 4; gx++)
-          for (let Zx = -4; Zx <= 4; Zx++) {
-            const Ux = Math.max(Math.abs(Zx), Math.abs(gx)),
-              bx = xx + Zx,
-              Fx = px + gx;
-            bx >= 0 && bx < this.size && Fx >= 0 && Fx < this.size && this.setFunctionModule(bx, Fx, 2 !== Ux && 4 !== Ux, Px.Position)
-          }
-      }
-      drawAlignmentPattern(xx, px) {
-        for (let gx = -2; gx <= 2; gx++)
-          for (let Zx = -2; Zx <= 2; Zx++) this.setFunctionModule(xx + Zx, px + gx, 1 !== Math.max(Math.abs(Zx), Math.abs(gx)), Px.Alignment)
-      }
-      setFunctionModule(xx, px, gx) {
-        let Zx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Px.Function;
-        this.modules[px][xx] = gx, this.types[px][xx] = Zx
-      }
-      addEccAndInterleave(xx) {
-        const px = this.version,
-          gx = this.ecc;
-        if (xx.length !== yx(px, gx)) throw new RangeError("Invalid argument");
-        const Zx = lx[gx[0]][px],
-          Px = Nx[gx[0]][px],
-          Ux = Math.floor(Xx(px) / 8),
-          bx = Zx - Ux % Zx,
-          Fx = Math.floor(Ux / Zx),
-          fx = [],
-          zx = function(xx) {
-            if (xx < 1 || xx > 255) throw new RangeError("Degree out of range");
-            const px = [];
-            for (let Zx = 0; Zx < xx - 1; Zx++) px.push(0);
-            px.push(1);
-            let gx = 1;
-            for (let Zx = 0; Zx < xx; Zx++) {
-              for (let xx = 0; xx < px.length; xx++) px[xx] = Jx(px[xx], gx), xx + 1 < px.length && (px[xx] ^= px[xx + 1]);
-              gx = Jx(gx, 2)
-            }
-            return px
-          }(Px);
-        for (let sx = 0, ax = 0; sx < Zx; sx++) {
-          const px = xx.slice(ax, ax + Fx - Px + (sx < bx ? 0 : 1));
-          ax += px.length;
-          const gx = Dx(px, zx);
-          sx < bx && px.push(0), fx.push(px.concat(gx))
-        }
-        const kx = [];
-        for (let sx = 0; sx < fx[0].length; sx++) fx.forEach(((xx, px) => {
-          (sx !== Fx - Px || px >= bx) && kx.push(xx[sx])
-        }));
-        return kx
-      }
-      drawCodewords(xx) {
-        if (xx.length !== Math.floor(Xx(this.version) / 8)) throw new RangeError("Invalid argument");
-        let px = 0;
-        for (let gx = this.size - 1; gx >= 1; gx -= 2) {
-          6 === gx && (gx = 5);
-          for (let Zx = 0; Zx < this.size; Zx++)
-            for (let Px = 0; Px < 2; Px++) {
-              const Ux = gx - Px,
-                bx = 0 === (gx + 1 & 2) ? this.size - 1 - Zx : Zx;
-              !this.types[bx][Ux] && px < 8 * xx.length && (this.modules[bx][Ux] = vx(xx[px >>> 3], 7 - (7 & px)), px++)
-            }
-        }
-      }
-      applyMask(xx) {
-        if (xx < 0 || xx > 7) throw new RangeError("Mask value out of range");
-        for (let px = 0; px < this.size; px++)
-          for (let gx = 0; gx < this.size; gx++) {
-            let Zx;
-            switch (xx) {
-              case 0:
-                Zx = (gx + px) % 2 === 0;
-                break;
-              case 1:
-                Zx = px % 2 === 0;
-                break;
-              case 2:
-                Zx = gx % 3 === 0;
-                break;
-              case 3:
-                Zx = (gx + px) % 3 === 0;
-                break;
-              case 4:
-                Zx = (Math.floor(gx / 3) + Math.floor(px / 2)) % 2 === 0;
-                break;
-              case 5:
-                Zx = gx * px % 2 + gx * px % 3 === 0;
-                break;
-              case 6:
-                Zx = (gx * px % 2 + gx * px % 3) % 2 === 0;
-                break;
-              case 7:
-                Zx = ((gx + px) % 2 + gx * px % 3) % 2 === 0;
-                break;
-              default:
-                throw new Error("Unreachable")
-            }!this.types[px][gx] && Zx && (this.modules[px][gx] = !this.modules[px][gx])
-          }
-      }
-      getPenaltyScore() {
-        let xx = 0;
-        for (let Zx = 0; Zx < this.size; Zx++) {
-          let px = !1,
-            gx = 0;
-          const Px = [0, 0, 0, 0, 0, 0, 0];
-          for (let Ux = 0; Ux < this.size; Ux++) this.modules[Zx][Ux] === px ? (gx++, 5 === gx ? xx += 3 : gx > 5 && xx++) : (this.finderPenaltyAddHistory(gx, Px), px || (xx += 40 * this.finderPenaltyCountPatterns(Px)), px = this.modules[Zx][Ux], gx = 1);
-          xx += 40 * this.finderPenaltyTerminateAndCount(px, gx, Px)
-        }
-        for (let Zx = 0; Zx < this.size; Zx++) {
-          let px = !1,
-            gx = 0;
-          const Px = [0, 0, 0, 0, 0, 0, 0];
-          for (let Ux = 0; Ux < this.size; Ux++) this.modules[Ux][Zx] === px ? (gx++, 5 === gx ? xx += 3 : gx > 5 && xx++) : (this.finderPenaltyAddHistory(gx, Px), px || (xx += 40 * this.finderPenaltyCountPatterns(Px)), px = this.modules[Ux][Zx], gx = 1);
-          xx += 40 * this.finderPenaltyTerminateAndCount(px, gx, Px)
-        }
-        for (let Zx = 0; Zx < this.size - 1; Zx++)
-          for (let px = 0; px < this.size - 1; px++) {
-            const gx = this.modules[Zx][px];
-            gx === this.modules[Zx][px + 1] && gx === this.modules[Zx + 1][px] && gx === this.modules[Zx + 1][px + 1] && (xx += 3)
-          }
-        let px = 0;
-        for (const Zx of this.modules) px = Zx.reduce(((xx, px) => xx + (px ? 1 : 0)), px);
-        const gx = this.size * this.size;
-        return xx += 10 * (Math.ceil(Math.abs(20 * px - 10 * gx) / gx) - 1), xx
-      }
-      getAlignmentPatternPositions() {
-        if (1 === this.version) return [];
-        {
-          const xx = Math.floor(this.version / 7) + 2,
-            px = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * xx - 2)),
-            gx = [6];
-          for (let Zx = this.size - 7; gx.length < xx; Zx -= px) gx.splice(1, 0, Zx);
-          return gx
-        }
-      }
-      finderPenaltyCountPatterns(xx) {
-        const px = xx[1],
-          gx = px > 0 && xx[2] === px && xx[3] === 3 * px && xx[4] === px && xx[5] === px;
-        return (gx && xx[0] >= 4 * px && xx[6] >= px ? 1 : 0) + (gx && xx[6] >= 4 * px && xx[0] >= px ? 1 : 0)
-      }
-      finderPenaltyTerminateAndCount(xx, px, gx) {
-        return xx && (this.finderPenaltyAddHistory(px, gx), px = 0), px += this.size, this.finderPenaltyAddHistory(px, gx), this.finderPenaltyCountPatterns(gx)
-      }
-      finderPenaltyAddHistory(xx, px) {
-        0 === px[0] && (xx += this.size), px.pop(), px.unshift(xx)
-      }
+      })).sort(((PP, JP) => PP.order - JP.order))
+    }
+    const WP = iP("eyes"),
+      mP = iP("skin");
+
+    function OP(PP, JP) {
+      var RP;
+      if (void 0 === JP || "default" !== (null === (RP = (0, pP.j)(PP, JP)) || void 0 === RP ? void 0 : RP.cosmeticPack)) return null;
+      const AP = (0, pP.g)(JP);
+      return AP && [AP[0], Number(AP[1])]
     }
 
-    function cx(xx, px, gx) {
-      if (px < 0 || px > 31 || xx >>> px !== 0) throw new RangeError("Value out of range");
-      for (let Zx = px - 1; Zx >= 0; Zx--) gx.push(xx >>> Zx & 1)
+    function rP(PP, JP, RP) {
+      return `${PP}_${JP}_${RP}`
     }
 
-    function vx(xx, px) {
-      return 0 !== (xx >>> px & 1)
-    }
-    class dx {
-      constructor(xx, px, gx) {
-        if (this.mode = xx, this.numChars = px, this.bitData = gx, px < 0) throw new RangeError("Invalid argument");
-        this.bitData = gx.slice()
-      }
-      getData() {
-        return this.bitData.slice()
-      }
-    }
-    const Yx = [1, 10, 12, 14],
-      qx = [2, 9, 11, 13],
-      hx = [4, 8, 16, 16];
-
-    function nx(xx, px) {
-      return xx[Math.floor((px + 7) / 17) + 1]
-    }
-
-    function ox(xx) {
-      const px = [];
-      for (const gx of xx) cx(gx, 8, px);
-      return new dx(hx, xx.length, px)
-    }
-
-    function Lx(xx) {
-      if (!Cx(xx)) throw new RangeError("String contains non-numeric characters");
-      const px = [];
-      for (let gx = 0; gx < xx.length;) {
-        const Zx = Math.min(xx.length - gx, 3);
-        cx(Number.parseInt(xx.substring(gx, gx + Zx), 10), 3 * Zx + 1, px), gx += Zx
-      }
-      return new dx(Yx, xx.length, px)
-    }
-
-    function Tx(xx) {
-      if (!Hx(xx)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const px = [];
-      let gx;
-      for (gx = 0; gx + 2 <= xx.length; gx += 2) {
-        let Zx = 45 * sx.indexOf(xx.charAt(gx));
-        Zx += sx.indexOf(xx.charAt(gx + 1)), cx(Zx, 11, px)
-      }
-      return gx < xx.length && cx(sx.indexOf(xx.charAt(gx)), 6, px), new dx(qx, xx.length, px)
-    }
-
-    function Cx(xx) {
-      return zx.test(xx)
-    }
-
-    function Hx(xx) {
-      return kx.test(xx)
-    }
-
-    function Bx(xx, px) {
-      let gx = 0;
-      for (const Zx of xx) {
-        const xx = nx(Zx.mode, px);
-        if (Zx.numChars >= 1 << xx) return Number.POSITIVE_INFINITY;
-        gx += 4 + xx + Zx.bitData.length
-      }
-      return gx
-    }
-
-    function ex(xx) {
-      xx = encodeURI(xx);
-      const px = [];
-      for (let gx = 0; gx < xx.length; gx++) "%" !== xx.charAt(gx) ? px.push(xx.charCodeAt(gx)) : (px.push(Number.parseInt(xx.substring(gx + 1, gx + 3), 16)), gx += 2);
-      return px
-    }
-
-    function Xx(xx) {
-      if (xx < ax || xx > wx) throw new RangeError("Version number out of range");
-      let px = (16 * xx + 128) * xx + 64;
-      if (xx >= 2) {
-        const gx = Math.floor(xx / 7) + 2;
-        px -= (25 * gx - 10) * gx - 55, xx >= 7 && (px -= 36)
-      }
-      return px
-    }
-
-    function yx(xx, px) {
-      return Math.floor(Xx(xx) / 8) - Nx[px[0]][xx] * lx[px[0]][xx]
-    }
-
-    function Dx(xx, px) {
-      const gx = px.map((xx => 0));
-      for (const Zx of xx) {
-        const xx = Zx ^ gx.shift();
-        gx.push(0), px.forEach(((px, Zx) => gx[Zx] ^= Jx(px, xx)))
-      }
-      return gx
-    }
-
-    function Jx(xx, px) {
-      if (xx >>> 8 !== 0 || px >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let gx = 0;
-      for (let Zx = 7; Zx >= 0; Zx--) gx = gx << 1 ^ 285 * (gx >>> 7), gx ^= (px >>> Zx & 1) * xx;
-      return gx
-    }
-
-    function Qx(xx, px) {
+    function XP(PP) {
+      let {
+        label: JP,
+        colours: RP,
+        picked: AP,
+        onPick: fP
+      } = PP;
       const {
-        ecc: gx = "L",
-        boostEcc: Zx = !1,
-        minVersion: zx = 1,
-        maxVersion: kx = 40,
-        maskPattern: sx = -1,
-        border: Nx = 1
-      } = px || {}, lx = "string" === typeof xx ? "" === (vx = xx) ? [] : Cx(vx) ? [Lx(vx)] : Hx(vx) ? [Tx(vx)] : [ox(ex(vx))] : Array.isArray(xx) ? [ox(xx)] : void 0;
-      var vx;
-      if (!lx) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof xx);
-      const dx = function(xx, px) {
-          let gx, Zx, Px = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            fx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            zx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            kx = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(ax <= Px && Px <= fx && fx <= wx) || zx < -1 || zx > 7) throw new RangeError("Invalid value");
-          for (gx = Px;; gx++) {
-            const Px = 8 * yx(gx, px),
-              Ux = Bx(xx, gx);
-            if (Ux <= Px) {
-              Zx = Ux;
-              break
-            }
-            if (gx >= fx) throw new RangeError("Data too long")
-          }
-          for (const ax of [Ux, bx, Fx]) kx && Zx <= 8 * yx(gx, ax) && (px = ax);
-          const sx = [];
-          for (const Ux of xx) {
-            cx(Ux.mode[0], 4, sx), cx(Ux.numChars, nx(Ux.mode, gx), sx);
-            for (const xx of Ux.getData()) sx.push(xx)
-          }
-          const Nx = 8 * yx(gx, px);
-          cx(0, Math.min(4, Nx - sx.length), sx), cx(0, (8 - sx.length % 8) % 8, sx);
-          for (let Ux = 236; sx.length < Nx; Ux ^= 253) cx(Ux, 8, sx);
-          const lx = Array.from({
-            length: Math.ceil(sx.length / 8)
-          }, (() => 0));
-          return sx.forEach(((xx, px) => lx[px >>> 3] |= xx << 7 - (7 & px))), new Ix(gx, px, lx, zx)
-        }(lx, fx[gx], zx, kx, sx, Zx),
-        Yx = function(xx) {
-          let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!px) return xx;
-          const {
-            size: gx
-          } = xx, Zx = gx + 2 * px;
-          xx.size = Zx, xx.data.forEach((xx => {
-            for (let gx = 0; gx < px; gx++) xx.unshift(!1), xx.push(!1)
-          }));
-          for (let Px = 0; Px < px; Px++) xx.data.unshift(Array.from({
-            length: Zx
-          }, (xx => !1))), xx.data.push(Array.from({
-            length: Zx
-          }, (xx => !1)));
-          const Ux = Px.Border;
-          xx.types.forEach((xx => {
-            for (let gx = 0; gx < px; gx++) xx.unshift(Ux), xx.push(Ux)
-          }));
-          for (let Px = 0; Px < px; Px++) xx.types.unshift(Array.from({
-            length: Zx
-          }, (xx => Ux))), xx.types.push(Array.from({
-            length: Zx
-          }, (xx => Ux)));
-          return xx
-        }({
-          version: dx.version,
-          maskPattern: dx.mask,
-          size: dx.size,
-          data: dx.modules,
-          types: dx.types
-        }, Nx);
-      return px?.invert && (Yx.data = Yx.data.map((xx => xx.map((xx => !xx))))), px?.onEncoded?.(Yx), Yx
-    }
-    var Kx = gx(859),
-      Wx = gx(441),
-      tx = gx(36823),
-      Ox = gx(5168),
-      Vx = gx(1540),
-      Mx = gx(5195),
-      Gx = gx(5199),
-      Sx = gx(1526);
-    const ux = "DevPhoneTest";
-
-    function ix() {
-      const [xx, px] = (0, Zx.useState)((() => (0, Gx.j)(window.location.hostname, (0, Mx.m)()) ? window.location.href : void 0));
-      return (0, Zx.useEffect)((() => {
-        if (void 0 !== xx) return;
-        let gx = !0;
-        return async function() {
-          if ((0, Kx.g)(Wx.b.localDomain)) return Wx.b.localDomain;
-          try {
-            const xx = await fetch(Kx.b, {
-                cache: "no-store"
+        t: GP
+      } = (0, SP.A)();
+      return (0, TP.jsxs)("div", {
+        className: "OnboardingColours",
+        children: [(0, TP.jsx)("div", {
+          className: "OnboardingColoursLabel",
+          children: JP
+        }), (0, TP.jsx)("div", {
+          className: "OnboardingSwatches",
+          role: "radiogroup",
+          "aria-label": JP,
+          children: RP.map(((PP, JP) => {
+            let {
+              rbg: RP,
+              index: SP
+            } = PP;
+            return (0, TP.jsx)("button", {
+              type: "button",
+              className: sP()("OnboardingSwatch", {
+                OnboardingSwatchSelected: SP === AP
               }),
-              {
-                addresses: px
-              } = await xx.json();
-            return Array.isArray(px) && "string" === typeof px[0] ? px[0] : null
-          } catch (xx) {
-            return console.warn("The dev server gave no LAN address for the phone link", xx), null
-          }
-        }().then((xx => {
-          gx && px((0, Gx.m)(window.location.href, xx, (0, Mx.m)()))
-        })), () => {
-          gx = !1
-        }
-      }), [xx]), xx
-    }
-
-    function rx(xx) {
-      let {
-        text: px
-      } = xx;
-      const {
-        data: gx,
-        size: Px
-      } = (0, Zx.useMemo)((() => Qx(px, {
-        ecc: "M",
-        border: 4
-      })), [px]), Ux = gx.flatMap(((xx, px) => xx.map(((xx, gx) => xx ? `M${gx} ${px}h1v1h-1z` : "")))).join("");
-      return (0, Sx.jsxs)("svg", {
-        className: "DevPhoneTestQr",
-        viewBox: `0 0 ${Px} ${Px}`,
-        shapeRendering: "crispEdges",
-        role: "img",
-        "aria-label": px,
-        children: [(0, Sx.jsx)("rect", {
-          width: Px,
-          height: Px,
-          fill: "white"
-        }), (0, Sx.jsx)("path", {
-          d: Ux,
-          fill: "black"
+              style: {
+                backgroundColor: `rgb(${RP.join(",")})`
+              },
+              role: "radio",
+              "aria-checked": SP === AP,
+              "aria-label": GP("homePage:onboardingColour", {
+                number: JP + 1
+              }),
+              onClick: () => {
+                fP(SP)
+              }
+            }, SP)
+          }))
         })]
       })
     }
 
-    function mx(xx) {
+    function oP(PP) {
       let {
-        onDismiss: px
-      } = xx;
-      const gx = ix(),
-        Px = (0, Zx.useRef)({
-          run: 0,
-          at: -1 / 0
-        });
-      (0, Ox.f)("skipped"), (0, Zx.useEffect)((() => ((0, Vx.u)(ux, {
-        overridesPause: !0
-      }), () => {
-        (0, Vx.q)(ux)
-      })), []);
-      return (0, Sx.jsxs)("div", {
-        className: "DevPhoneTestOverlay",
-        children: [(0, Sx.jsxs)("h1", {
-          className: "DevPhoneTestTitle",
-          children: ["Test on your ", (0, Sx.jsx)("span", {
-            onClick: () => {
-              const xx = performance.now();
-              Px.current = {
-                run: (0, Gx.h)(Px.current.run, Px.current.at, xx),
-                at: xx
-              }, Px.current.run >= Gx.e && ((0, Mx.b)(), px())
-            },
-            children: "p"
-          }), "hone"]
-        }), null === gx && (0, Sx.jsx)("p", {
-          className: "DevPhoneTestBody",
-          children: "Set localDomain in packages/shared/src/localConfigValues.ts to this computer's network address (e.g. 192.168.1.100)."
-        }), null !== gx && void 0 !== gx && (0, Sx.jsxs)(Sx.Fragment, {
-          children: [(0, Sx.jsx)("p", {
-            className: "DevPhoneTestBody",
-            children: "Scan to open this page."
-          }), (0, Sx.jsx)(rx, {
-            text: gx
-          }), (0, Sx.jsx)(tx.e, {
-            text: gx,
-            shareLabel: "Send to phone"
+        moreOptions: JP,
+        onToggleMoreOptions: RP,
+        moreOptionsBelowPresets: fP
+      } = PP;
+      const {
+        t: GP
+      } = (0, SP.A)(), {
+        userContext: lP,
+        isUserContextUpdating: wP
+      } = (0, nP.e)(), [, IP] = (0, AP.useReducer)((PP => PP + 1), 0), gP = (0, AP.useRef)({}), vP = (0, AP.useRef)(null), zP = (0, AP.useRef)({}), pP = (0, ZP.d)(), DP = {
+        ...lP.getPlayerCosmetics(),
+        ...vP.current
+      }, iP = (0, AP.useRef)(null);
+      (0, AP.useEffect)((() => {
+        var PP;
+        JP && (null === (PP = iP.current) || void 0 === PP || PP.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [JP]);
+      const oP = (PP, JP) => {
+          (0, LP.b)(PP, Object.entries(JP)), pP.current ? IP() : PP.publishUpdateIfCurrent()
+        },
+        NP = function(PP) {
+          let {
+            isDefault: JP = !1
+          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          const RP = {
+            ...!wP && lP.isLoggedIn() ? zP.current : vP.current,
+            ...PP
+          };
+          if (!wP) return vP.current = null, zP.current = {}, void oP(lP, RP);
+          vP.current = RP, JP || (zP.current = {
+            ...zP.current,
+            ...PP
+          }), IP(), xP.userContextManager.getCurrentUserContext().then((PP => {
+            if (vP.current !== RP) return;
+            vP.current = null;
+            const JP = zP.current;
+            zP.current = {};
+            const AP = PP.isLoggedIn() ? JP : RP;
+            0 !== Object.keys(AP).length ? oP(PP, AP) : pP.current && IP()
+          })).catch((PP => {
+            console.warn("Couldn't put on the onboarding look held for the account", PP), vP.current === RP && (vP.current = null, zP.current = {}, pP.current && IP())
+          }))
+        },
+        cP = (0, AP.useRef)(!1);
+      (0, AP.useEffect)((() => {
+        cP.current || (cP.current = !0, !wP && lP.isLoggedIn() || NP((0, yP.xc)(YP)[1].cosmetics, {
+          isDefault: !0
+        }))
+      }), []), (0, AP.useEffect)((() => () => {
+        lP.publishUpdateIfCurrent()
+      }), [lP]);
+      const FP = OP("eyes", DP.eyes),
+        kP = OP("skin", DP.skin);
+      return (0, TP.jsxs)(TP.Fragment, {
+        children: [(0, TP.jsx)("div", {
+          className: "OnboardingPresets",
+          children: YP.map(((PP, JP) => {
+            let [RP, {
+              cosmetics: AP
+            }] = PP;
+            const fP = function(PP, JP) {
+              return Object.entries(JP).every((JP => {
+                let [RP, AP] = JP;
+                return "skin" === RP || ("eyes" === RP ? (null === (fP = OP("eyes", PP.eyes)) || void 0 === fP ? void 0 : fP[0]) === (null === (sP = OP("eyes", AP)) || void 0 === sP ? void 0 : sP[0]) : PP[RP] === AP);
+                var fP, sP
+              }))
+            }(DP, AP);
+            return (0, TP.jsx)("button", {
+              type: "button",
+              className: sP()("OnboardingPreset", {
+                OnboardingPresetSelected: fP
+              }),
+              "aria-label": GP("homePage:onboardingPreset", {
+                number: JP + 1
+              }),
+              "aria-pressed": fP,
+              onClick: () => {
+                (0, jP.i)(`preset.${RP}`);
+                const {
+                  eyes: PP,
+                  skin: JP
+                } = gP.current;
+                NP({
+                  ...AP,
+                  ...void 0 !== PP && {
+                    eyes: rP("eyes", OP("eyes", AP.eyes)[0], PP)
+                  },
+                  ...void 0 !== JP && {
+                    skin: rP("skin", "0", JP)
+                  }
+                })
+              },
+              children: (0, TP.jsx)("div", {
+                className: "OnboardingPresetImage",
+                style: {
+                  backgroundImage: `url(/textures/charSkins/previews/character_${RP}_preview.png)`
+                }
+              })
+            }, RP)
+          }))
+        }), fP && (0, TP.jsx)(aP, {
+          open: JP,
+          onToggle: RP
+        }), JP && (0, TP.jsxs)("div", {
+          ref: iP,
+          id: hP,
+          className: "OnboardingMore",
+          children: [(0, TP.jsx)("div", {
+            className: "OnboardingMorePreview",
+            children: (0, TP.jsx)(HP.b, {
+              cosmetics: DP
+            })
+          }), (0, TP.jsxs)("div", {
+            className: "OnboardingMoreColours",
+            children: [(0, TP.jsx)(XP, {
+              label: GP("homePage:onboardingEyeColour"),
+              colours: WP,
+              picked: null === FP || void 0 === FP ? void 0 : FP[1],
+              onPick: PP => {
+                var JP;
+                (0, jP.i)("eyes"), gP.current.eyes = PP, NP({
+                  eyes: rP("eyes", null !== (JP = null === FP || void 0 === FP ? void 0 : FP[0]) && void 0 !== JP ? JP : "0", PP)
+                })
+              }
+            }), (0, TP.jsx)(XP, {
+              label: GP("homePage:onboardingSkinColour"),
+              colours: mP,
+              picked: null === kP || void 0 === kP ? void 0 : kP[1],
+              onPick: PP => {
+                (0, jP.i)("skin"), gP.current.skin = PP, NP({
+                  skin: rP("skin", "0", PP)
+                })
+              }
+            })]
           })]
         })]
       })
     }
+    var NP = RP(948),
+      cP = RP(115),
+      FP = RP(2685);
+
+    function kP(PP) {
+      let {
+        disabled: JP,
+        loading: RP,
+        onPress: AP,
+        withIcon: fP
+      } = PP;
+      const {
+        t: sP
+      } = (0, SP.A)();
+      return (0, TP.jsxs)(IP.c, {
+        className: "OnboardingSignInButton",
+        disabled: JP,
+        loading: RP,
+        onClick: AP,
+        children: [fP && (0, TP.jsx)(DP.b, {
+          name: "user"
+        }), sP("appPrompts:signInAction")]
+      })
+    }
+
+    function qP(PP) {
+      const {
+        t: JP
+      } = (0, SP.A)();
+      return (0, TP.jsxs)("div", {
+        className: "OnboardingSignIn",
+        children: [(0, TP.jsx)(DP.b, {
+          className: "OnboardingSignInIcon",
+          name: "user"
+        }), (0, TP.jsxs)("div", {
+          className: "OnboardingSignInText",
+          children: [(0, TP.jsx)("span", {
+            children: JP("appPrompts:signInTitle")
+          }), (0, TP.jsx)("span", {
+            className: "OnboardingSignInOptional",
+            children: JP("appPrompts:optional")
+          })]
+        }), (0, TP.jsx)(kP, {
+          ...PP,
+          withIcon: !1
+        })]
+      })
+    }
+    var eP = RP(1509),
+      dP = RP(16),
+      KP = RP(36954),
+      BP = RP(1797),
+      QP = RP(2078);
+
+    function CP(PP) {
+      const {
+        t: JP
+      } = (0, SP.A)(), {
+        userContext: RP,
+        isUserContextUpdating: fP
+      } = (0, nP.e)(), sP = fP ? null : RP.getPlayerName(), GP = (0, AP.useRef)(null), [lP, wP] = (0, AP.useState)((() => null === sP ? (0, eP.g)() : null)), [gP, vP] = (0, AP.useState)(null), [yP, zP] = (0, AP.useState)(!1), [pP, xP] = (0, AP.useState)(!1), LP = (0, AP.useRef)("jg"), HP = (0, ZP.d)(), hP = (0, AP.useRef)(null !== lP), aP = (0, AP.useRef)(!1), YP = (0, AP.useRef)(null), iP = null !== lP && void 0 !== lP ? lP : sP, WP = (0, AP.useRef)(null), mP = PP => {
+        GP.current && (GP.current.value = PP), wP(PP)
+      }, OP = (0, AP.useRef)(!1);
+      (0, AP.useEffect)((() => {
+        var PP, JP;
+        !pP && OP.current && (OP.current = !1, null === (PP = GP.current) || void 0 === PP || PP.focus(), null === (JP = GP.current) || void 0 === JP || JP.select())
+      }), [pP]);
+      const rP = (0, AP.useRef)(null);
+      (0, AP.useEffect)((() => {
+        var PP;
+        null !== gP && (null === (PP = rP.current) || void 0 === PP || PP.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [gP]);
+      const XP = (PP, JP) => {
+        const RP = document.activeElement === GP.current || OP.current;
+        xP(!0), vP(null), PP.then((PP => {
+          HP.current && (xP(!1), OP.current = RP, JP(PP))
+        }))
+      };
+      (0, AP.useEffect)((() => {
+        var PP, JP;
+        dP.e.get("isTouchScreen") || (null === (PP = GP.current) || void 0 === PP || PP.focus(), null === (JP = GP.current) || void 0 === JP || JP.select())
+      }), []);
+      const oP = () => {
+          (0, jP.j)(LP.current), PP()
+        },
+        NP = (PP, JP) => {
+          var RP, AP;
+          if (YP.current === PP) return LP.current = null !== (RP = null === (AP = WP.current) || void 0 === AP ? void 0 : AP.outcome) && void 0 !== RP ? RP : "jg", void oP();
+          YP.current = PP, vP(JP)
+        },
+        cP = PP => "refused" === PP.outcome ? PP.message : JP((0, KP.g)(PP.failure)),
+        FP = PP => !(PP.length >= eP.m) && (vP({
+          kind: "error",
+          message: JP("homePage:changeNameMinLengthError", {
+            length: eP.m
+          })
+        }), !0),
+        kP = PP => {
+          var AP, fP, SP;
+          PP.toLowerCase() !== (null === (AP = null !== (fP = null === (SP = WP.current) || void 0 === SP ? void 0 : SP.name) && void 0 !== fP ? fP : sP) || void 0 === AP ? void 0 : AP.toLowerCase()) ? FP(PP) || XP((0, KP.d)(RP, PP), (RP => {
+            "taken" !== RP.outcome ? "refused" !== RP.outcome && "failed" !== RP.outcome ? RP.name !== PP ? (LP.current = "suffixed", WP.current = {
+              name: RP.name,
+              outcome: LP.current
+            }, mP(RP.name), vP({
+              kind: "suffixed",
+              taken: PP,
+              name: RP.name
+            })) : oP() : NP(PP, {
+              kind: "error",
+              message: cP(RP)
+            }) : NP(PP, {
+              kind: "error",
+              message: JP("homePage:onboardingNameAllTaken")
+            })
+          })) : oP()
+        };
+      (0, AP.useEffect)((() => {
+        if (!pP || null !== sP || !aP.current) return;
+        const PP = setTimeout((() => {
+          aP.current = !1, xP(!1), NP(iP, {
+            kind: "noAccount"
+          })
+        }), 2e4);
+        return () => {
+          clearTimeout(PP)
+        }
+      }), [pP, sP]), (0, AP.useEffect)((() => {
+        if (null === sP) return;
+        const PP = hP.current && "jg" === LP.current && RP.isLoggedIn();
+        hP.current = !1, YP.current = null, "noAccount" === (null === gP || void 0 === gP ? void 0 : gP.kind) && vP(null), PP && mP(sP), aP.current && (aP.current = !1, xP(!1), kP(PP ? sP : iP))
+      }), [sP]);
+      const qP = "error" === (null === gP || void 0 === gP ? void 0 : gP.kind) ? gP.message : "noAccount" === (null === gP || void 0 === gP ? void 0 : gP.kind) ? JP("homePage:onboardingNameNoAccount") : null;
+      return {
+        field: (0, TP.jsxs)("div", {
+          className: "OnboardingNameField",
+          ref: rP,
+          onFocus: PP => {
+            PP.target === GP.current && zP(!0)
+          },
+          children: [(0, TP.jsx)("div", {
+            className: "OnboardingSubtitle",
+            children: JP("general:name")
+          }), null === iP && (0, TP.jsx)(BP.b, {}), null !== iP && (0, TP.jsxs)("div", {
+            className: "OnboardingNameRow",
+            children: [(0, TP.jsx)(QP.b, {
+              className: "OnboardingNameInput",
+              ariaLabel: JP("general:name"),
+              maxLength: eP.j,
+              defaultValue: iP,
+              domRef: GP,
+              forcedText: pP ? iP : null,
+              onEnter: () => {
+                var PP;
+                null === (PP = GP.current) || void 0 === PP || PP.blur()
+              },
+              onValueChange: PP => {
+                const RP = (0, eP.s)(PP);
+                RP !== PP && GP.current && (GP.current.value = RP), vP(RP !== PP ? {
+                  kind: "error",
+                  message: JP("homePage:nameCharacters")
+                } : null), RP !== iP && (LP.current = "changed"), wP(RP)
+              }
+            }), (0, TP.jsx)(IP.c, {
+              className: "OnboardingRandomName",
+              ariaLabel: JP("homePage:onboardingRandomName"),
+              disabled: pP,
+              onClick: () => {
+                (() => {
+                  if (vP(null), null === sP || RP.isLoggedIn()) return mP((0, eP.g)()), void(LP.current = "rolled");
+                  XP((0, KP.m)(RP), (PP => {
+                    var JP, AP;
+                    if ("refused" === PP.outcome || "failed" === PP.outcome) return mP(RP.getPlayerName()), LP.current = null !== (JP = null === (AP = WP.current) || void 0 === AP ? void 0 : AP.outcome) && void 0 !== JP ? JP : "jg", void vP({
+                      kind: "error",
+                      message: cP(PP)
+                    });
+                    LP.current = "rolled", WP.current = {
+                      name: PP.name,
+                      outcome: "rolled"
+                    }, mP(PP.name)
+                  }))
+                })()
+              },
+              children: (0, TP.jsx)(DP.b, {
+                name: "dice"
+              })
+            })]
+          }), "suffixed" === (null === gP || void 0 === gP ? void 0 : gP.kind) && (0, TP.jsx)("div", {
+            className: "OnboardingNameNote",
+            children: JP("homePage:onboardingNameSuffixed", {
+              taken: gP.taken,
+              name: gP.name
+            })
+          }), null !== qP && (0, TP.jsx)("div", {
+            className: "OnboardingNameNote OnboardingNameError",
+            children: qP
+          })]
+        }),
+        submit: () => {
+          if (!pP && null !== iP) {
+            if (null === sP) {
+              if (FP(iP)) return;
+              return OP.current = document.activeElement === GP.current, aP.current = !0, xP(!0), void vP(null)
+            }
+            kP(iP)
+          }
+        },
+        busy: pP,
+        ready: null !== iP,
+        hadFocus: yP
+      }
+    }
+
+    function MP(PP) {
+      return PP < 500
+    }
+
+    function UP(PP) {
+      return PP < 320
+    }
+
+    function tP() {
+      const PP = {
+          finished: !1,
+          signIn: !1
+        },
+        JP = {
+          press: null
+        };
+      return lP.NotificationProvider.showCustomPopup({
+        body: RP => (0, TP.jsx)(bP, {
+          onFinish: JP => {
+            PP.finished || ((0, jP.g)(), JP && (0, jP.t)(), PP.finished = !0, PP.signIn = JP, RP())
+          },
+          doneRef: JP
+        }),
+        middleScreenPopupClassName: "OnboardingPopup",
+        disableExitButton: !0,
+        ignoreBackgroundPress: !0,
+        aboveTouchKeyboard: !0,
+        dismiss: () => {
+          var PP;
+          null === (PP = JP.press) || void 0 === PP || PP.call(JP)
+        },
+        onClose: () => {
+          PP.finished || (0, jP.e)(), PP.signIn && (0, wP.d)()
+        }
+      })
+    }
+
+    function bP(PP) {
+      let {
+        onFinish: JP,
+        doneRef: RP
+      } = PP;
+      const {
+        t: fP
+      } = (0, SP.A)(), [lP, wP] = (0, AP.useState)(!1), vP = (0, AP.useRef)(!1), yP = CP((() => {
+        JP(vP.current)
+      })), zP = PP => {
+        vP.current = PP, wP(PP), yP.submit()
+      };
+      (0, AP.useEffect)((() => {
+        !yP.busy && lP && wP(!1)
+      }), [yP.busy, lP]);
+      const pP = yP.busy ? lP ? "signIn" : "done" : null,
+        xP = PP => ({
+          loading: pP === PP,
+          disabled: !yP.ready || null !== pP && pP !== PP
+        }),
+        LP = yP.ready && !yP.busy ? () => {
+          zP(!1)
+        } : null,
+        HP = function() {
+          const PP = "one_screen_signin" === NP.e.onboarding_popup_v1 && (0, cP.isMobileApp)(),
+            [JP, RP] = (0, AP.useState)(!1),
+            fP = (0, ZP.d)();
+          (0, AP.useEffect)((() => {
+            PP && (0, FP.d)().then((PP => {
+              fP.current && RP(PP)
+            }))
+          }), [PP, fP]);
+          const {
+            userContext: sP,
+            isUserContextUpdating: SP
+          } = (0, nP.e)(), [GP, lP] = (0, AP.useState)(!SP);
+          (0, AP.useEffect)((() => {
+            SP || lP(!0)
+          }), [SP]);
+          const wP = PP && JP && GP && !sP.isLoggedIn(),
+            IP = (0, AP.useRef)(!1);
+          return (0, AP.useEffect)((() => {
+            wP && !IP.current && (IP.current = !0, (0, jP.p)())
+          }), [wP]), wP
+        }(),
+        DP = () => {
+          zP(!0)
+        };
+      (0, AP.useEffect)((() => (RP.press = LP, () => {
+        RP.press = null
+      })));
+      const [hP, YP] = (0, AP.useState)(!1), iP = function(PP) {
+        const [JP, RP] = (0, AP.useState)(!1);
+        return (0, AP.useLayoutEffect)((() => {
+          if (PP) return (0, GP.d)((PP => {
+            let {
+              height: JP
+            } = PP;
+            RP(UP(JP))
+          }))
+        }), [PP]), PP && JP
+      }(yP.hadFocus), WP = (0, AP.useRef)(null);
+      (0, AP.useLayoutEffect)((() => {
+        iP && WP.current && (WP.current.scrollTop = 0)
+      }), [iP]);
+      const mP = (0, gP.n)(((PP, JP) => MP(JP))) || iP,
+        OP = () => {
+          YP(!hP)
+        };
+      return (0, AP.useEffect)((() => {
+        (0, jP.n)()
+      }), []), (0, TP.jsxs)("div", {
+        className: sP()("Onboarding", {
+          OnboardingShort: iP
+        }),
+        children: [(0, TP.jsx)("div", {
+          className: "OnboardingTitle",
+          children: fP("homePage:onboardingTitle")
+        }), (0, TP.jsxs)("div", {
+          className: "OnboardingBody",
+          ref: WP,
+          children: [yP.field, (0, TP.jsx)(oP, {
+            moreOptions: hP,
+            onToggleMoreOptions: OP,
+            moreOptionsBelowPresets: !mP
+          })]
+        }), HP && !mP && (0, TP.jsx)(qP, {
+          ...xP("signIn"),
+          onPress: DP
+        }), (0, TP.jsxs)("div", {
+          className: "OnboardingFooter",
+          children: [mP && (0, TP.jsx)(aP, {
+            open: hP,
+            onToggle: OP
+          }), HP && mP && (0, TP.jsx)(kP, {
+            ...xP("signIn"),
+            onPress: DP,
+            withIcon: !0
+          }), (0, TP.jsx)(IP.j, {
+            className: "OnboardingPrimaryButton",
+            padDefaultFocus: !0,
+            ...xP("done"),
+            onClick: () => {
+              zP(!1)
+            },
+            children: fP("homePage:onboardingDone")
+          })]
+        })]
+      })
+    }
+  },
+  37227: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => SP
+    });
+    var AP = RP(2404),
+      fP = RP(1843);
+    const sP = new class {
+      constructor() {
+        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
+      }
+      save(PP, JP) {
+        PP !== this.userContext && this.sendHeld(), this.userContext = PP;
+        for (const [AP, fP] of JP) this.pending.set(AP, fP);
+        if (null !== this.timer) return;
+        const RP = this.lastSentAt + 1100 - Date.now();
+        RP <= 0 ? this.send(PP) : (this.timer = setTimeout((() => {
+          this.sendHeld()
+        }), RP), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+          "hidden" === document.visibilityState && this.sendHeld()
+        }))))
+      }
+      sendHeld() {
+        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
+      }
+      send(PP) {
+        const JP = Array.from(this.pending, (PP => {
+          let [JP, RP] = PP;
+          return {
+            YA: JP,
+            iA: RP
+          }
+        }));
+        this.pending.clear(), this.lastSentAt = Date.now(), fP.e.updateCosmetics(PP, JP).catch((PP => {
+          console.error("Failed to update cosmetics", PP)
+        }))
+      }
+    };
+
+    function SP(PP, JP) {
+      for (const [RP, AP] of JP) PP.setPlayerCosmetics(RP, AP);
+      if (null === AP.gameBridge.latest("connectedGame").websocketUrl) sP.save(PP, JP);
+      else
+        for (const [RP, fP] of JP) AP.gameBridge.send("updateMyCosmetic", {
+          YA: RP,
+          iA: fP
+        })
+    }
+  },
+  36954: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => LP,
+      g: () => wP,
+      k: () => zP,
+      m: () => yP
+    });
+    var AP = RP(756),
+      fP = RP(1509),
+      sP = RP(1453),
+      SP = RP(1364),
+      GP = RP(2152);
+    const lP = {
+      offline: "homePage:onboardingNameNoAccount",
+      outdated: "general:updatedReloading",
+      busy: "homePage:changeNameTooFast",
+      server: "homePage:changeNameFailed"
+    };
+
+    function wP(PP) {
+      return lP[PP]
+    }
+
+    function IP(PP) {
+      return (0, GP.e)(PP) ? "outdated" : PP instanceof AP.d ? 429 === PP.httpCode ? "busy" : "server" : "offline"
+    }
+
+    function gP(PP, JP, RP) {
+      return (0, SP.postJsonWithMetricsCookiesAndJsonResponse)(`${sP.clientSideServerUrls.indexUrl}${JP}`, RP, {
+        retries: 3
+      }, PP.getMetricsCookies()).catch((PP => (console.error("Bad response from the server when trying to change name:", JP, PP), {
+        outcome: "failed",
+        failure: IP(PP)
+      })))
+    }
+
+    function jP(PP) {
+      return "outcome" in PP && "failed" === PP.outcome
+    }
+
+    function vP(PP) {
+      return console.error("Error when trying to get with new name from DB", PP), {
+        outcome: "refused",
+        message: PP
+      }
+    }
+    async function yP(PP) {
+      const JP = await gP(PP, "/index/name/random", {});
+      return jP(JP) ? JP : "err" in JP ? vP(JP.err) : (PP.setPlayerName(JP.name), {
+        outcome: "changed",
+        name: JP.name
+      })
+    }
+    async function zP(PP, JP) {
+      const RP = await gP(PP, "/index/name/update", {
+        name: JP
+      });
+      return jP(RP) ? RP : "err" in RP ? vP(RP.err) : RP.nameExists ? {
+        outcome: "taken"
+      } : (PP.setPlayerName(JP), {
+        outcome: "changed",
+        name: JP
+      })
+    }
+
+    function pP(PP, JP) {
+      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const AP = 1 === JP ? 1 : 10 ** (JP - 1),
+        sP = String(AP + Math.floor(RP() * (10 ** JP - AP)));
+      return `${PP.slice(0,fP.j-JP)}${sP}`
+    }
+    const xP = [1, 2, 3, 4];
+    async function LP(PP, JP) {
+      const RP = await zP(PP, JP);
+      if ("taken" !== RP.outcome) return RP;
+      for (const AP of xP) {
+        const RP = pP(JP, AP),
+          fP = await zP(PP, RP);
+        if ("taken" !== fP.outcome) return fP
+      }
+      return {
+        outcome: "taken"
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

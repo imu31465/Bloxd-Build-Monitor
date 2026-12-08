@@ -1,372 +1,372 @@
-export const id = 85;
-export const ids = [85];
+export const id = 86;
+export const ids = [86];
 export const modules = {
-  67639: (xx, px, gx) => {
-    xx.exports = gx.p + "static/media/bloxd_wasm_recorder_bg.4eeb34fb0aa974dd04b7.wasm"
+  68266: (PP, JP, RP) => {
+    PP.exports = RP.p + "static/media/bloxd_wasm_recorder_bg.13626a3c03ea5f65de75.wasm"
   },
-  67635: (xx, px, gx) => {
-    gx.r(px), gx.d(px, {
-      BloxdRecorderWasmError: () => Dx,
-      RECORDER_MODULE_ID: () => yx,
-      loadRecorderModule: () => Kx,
-      markRecorderTrapped: () => tx,
-      prefetchRecorderModule: () => Wx,
-      recorderMemoryBytes: () => Vx,
-      unloadRecorderModule: () => Ox
+  68258: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      BloxdRecorderWasmError: () => oP,
+      RECORDER_MODULE_ID: () => XP,
+      loadRecorderModule: () => FP,
+      markRecorderTrapped: () => qP,
+      prefetchRecorderModule: () => kP,
+      recorderMemoryBytes: () => dP,
+      unloadRecorderModule: () => eP
     });
-    var Zx = {};
-    gx.r(Zx), gx.d(Zx, {
-      Jfx: () => Px,
-      mzx: () => Bx,
-      Qs: () => Ux,
-      default: () => Hx,
-      initSync: () => Cx,
-      Ks: () => bx,
-      TFx: () => Fx,
-      Bfx: () => fx
+    var AP = {};
+    RP.r(AP), RP.d(AP, {
+      NwP: () => fP,
+      lgP: () => mP,
+      ES: () => sP,
+      default: () => WP,
+      initSync: () => iP,
+      BG: () => SP,
+      ZlP: () => GP,
+      WwP: () => lP
     });
-    class Px {
+    class fP {
       __destroy_into_raw() {
-        const xx = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, kx.unregister(this), xx
+        const PP = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, IP.unregister(this), PP
       }
       free() {
-        const xx = this.__destroy_into_raw();
-        ox.Kgiw(xx, 0)
+        const PP = this.__destroy_into_raw();
+        hP.ILgu(PP, 0)
       }
       busy() {
-        return 0 !== ox.s48l(this.__wbg_ptr)
+        return 0 !== hP.eERa(this.__wbg_ptr)
       }
-      command(xx, px) {
-        return 0 !== ox.tWyX(this.__wbg_ptr, xx, px)
+      command(PP, JP) {
+        return 0 !== hP.CFoy(this.__wbg_ptr, PP, JP)
       }
-      efx(xx) {
-        return ox.JfQB(this.__wbg_ptr, xx) >>> 0
+      mwP(PP) {
+        return hP.nSNx(this.__wbg_ptr, PP) >>> 0
       }
-      Hfx() {
-        ox.onOG(this.__wbg_ptr)
+      iwP() {
+        hP.kIPl(this.__wbg_ptr)
       }
-      Cfx() {
-        return ox.tzAn(this.__wbg_ptr) >>> 0
+      YwP() {
+        return hP.ao23(this.__wbg_ptr) >>> 0
       }
-      Tfx() {
-        return ox.x5yN(this.__wbg_ptr)
+      awP() {
+        return hP.PfbJ(this.__wbg_ptr)
       }
-      yfx() {
-        return ox.VoHv(this.__wbg_ptr) >>> 0
+      XwP() {
+        return hP.sAsB(this.__wbg_ptr) >>> 0
       }
-      Dfx() {
-        return ox.nNZi(this.__wbg_ptr) >>> 0
+      owP() {
+        return hP.BXyb(this.__wbg_ptr) >>> 0
       }
-      feed(xx) {
-        return ox.hsYr(this.__wbg_ptr, xx) >>> 0
+      feed(PP) {
+        return hP.uonH(this.__wbg_ptr, PP) >>> 0
       }
       constructor() {
-        const xx = ox.zw2B();
-        return this.__wbg_ptr = xx, kx.register(this, this.__wbg_ptr, this), this
+        const PP = hP.J3lT();
+        return this.__wbg_ptr = PP, IP.register(this, this.__wbg_ptr, this), this
       }
-      Xfx() {
-        return ox.tSHo(this.__wbg_ptr) >>> 0
+      OwP() {
+        return hP.ltPm(this.__wbg_ptr) >>> 0
       }
-      Ezx() {
-        return ox.B4WP(this.__wbg_ptr) >>> 0
+      wgP() {
+        return hP.pnaH(this.__wbg_ptr) >>> 0
       }
-      Lfx(xx, px, gx) {
-        return 0 !== ox.oram(this.__wbg_ptr, xx, px, gx)
+      TwP(PP, JP, RP) {
+        return 0 !== hP.Ulmz(this.__wbg_ptr, PP, JP, RP)
       }
-      stage(xx) {
-        return ox.fqHd(this.__wbg_ptr, xx) >>> 0
+      stage(PP) {
+        return hP.Vzcp(this.__wbg_ptr, PP) >>> 0
       }
       step() {
-        return ox.MASI(this.__wbg_ptr) >>> 0
+        return hP.q1ic(this.__wbg_ptr) >>> 0
       }
     }
 
-    function Ux(xx, px) {
-      const gx = function(xx, px, gx) {
-          if (void 0 === gx) {
-            const gx = qx.encode(xx),
-              Zx = px(gx.length, 1) >>> 0;
-            return Nx().subarray(Zx, Zx + gx.length).set(gx), Lx = gx.length, Zx
+    function sP(PP, JP) {
+      const RP = function(PP, JP, RP) {
+          if (void 0 === RP) {
+            const RP = nP.encode(PP),
+              AP = JP(RP.length, 1) >>> 0;
+            return yP().subarray(AP, AP + RP.length).set(RP), aP = RP.length, AP
           }
-          let Zx = xx.length,
-            Px = px(Zx, 1) >>> 0;
-          const Ux = Nx();
-          let bx = 0;
-          for (; bx < Zx; bx++) {
-            const px = xx.charCodeAt(bx);
-            if (px > 127) break;
-            Ux[Px + bx] = px
+          let AP = PP.length,
+            fP = JP(AP, 1) >>> 0;
+          const sP = yP();
+          let SP = 0;
+          for (; SP < AP; SP++) {
+            const JP = PP.charCodeAt(SP);
+            if (JP > 127) break;
+            sP[fP + SP] = JP
           }
-          if (bx !== Zx) {
-            0 !== bx && (xx = xx.slice(bx)), Px = gx(Px, Zx, Zx = bx + 3 * xx.length, 1) >>> 0;
-            const px = Nx().subarray(Px + bx, Px + Zx);
-            bx += qx.encodeInto(xx, px).written, Px = gx(Px, Zx, bx, 1) >>> 0
+          if (SP !== AP) {
+            0 !== SP && (PP = PP.slice(SP)), fP = RP(fP, AP, AP = SP + 3 * PP.length, 1) >>> 0;
+            const JP = yP().subarray(fP + SP, fP + AP);
+            SP += nP.encodeInto(PP, JP).written, fP = RP(fP, AP, SP, 1) >>> 0
           }
-          return Lx = bx, Px
-        }(xx, ox.e3DH, ox.ATIJ),
-        Zx = Lx,
-        Px = ox.ZR0H(gx, Zx, px);
-      if (Px[1]) throw cx(Px[0])
+          return aP = SP, fP
+        }(PP, hP.Nh3p, hP.EeKC),
+        AP = aP,
+        fP = hP.aDLJ(RP, AP, JP);
+      if (fP[1]) throw xP(fP[0])
     }
 
-    function bx() {
-      ox.hCxI()
+    function SP() {
+      hP.r1az()
     }
 
-    function Fx() {
-      return ox.tBfQ() >>> 0
+    function GP() {
+      return hP.oNzM() >>> 0
     }
 
-    function fx() {
-      return cx(ox.KTZq())
+    function lP() {
+      return xP(hP.hTnc())
     }
 
-    function zx() {
+    function wP() {
       return {
         __proto__: null,
-        jS3v: {
+        JlZQ: {
           __proto__: null,
-          CIfB: function(xx, px) {
-            return sx(Error(ax(xx, px)))
+          eqmP: function(PP, JP) {
+            return gP(Error(jP(PP, JP)))
           },
-          PRuQ: function() {
-            return sx(ox.memory)
+          kAUr: function() {
+            return gP(hP.memory)
           },
-          uAph: function(xx, px) {
-            throw new Error(ax(xx, px))
+          qru9: function(PP, JP) {
+            throw new Error(jP(PP, JP))
           },
-          n7xR: function(xx, px) {
-            console.error(ax(xx, px))
+          OICb: function(PP, JP) {
+            console.error(jP(PP, JP))
           },
-          BdRC: function() {
+          sTea: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (Px.prototype[Symbol.dispose] = Px.prototype.free);
-    const kx = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (fP.prototype[Symbol.dispose] = fP.prototype.free);
+    const IP = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((xx => ox?.__wbg_recordermodule_free(xx, 1)));
+    } : new FinalizationRegistry((PP => hP?.__wbg_recordermodule_free(PP, 1)));
 
-    function sx(xx) {
-      Ix === lx.length && lx.push(lx.length + 1);
-      const px = Ix;
-      return Ix = lx[px], lx[px] = xx, px
+    function gP(PP) {
+      pP === zP.length && zP.push(zP.length + 1);
+      const JP = pP;
+      return pP = zP[JP], zP[JP] = PP, JP
     }
 
-    function ax(xx, px) {
-      return function(xx, px) {
-        Yx += px, Yx >= dx && (vx = new TextDecoder("utf-8", {
+    function jP(PP, JP) {
+      return function(PP, JP) {
+        ZP += JP, ZP >= HP && (LP = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), vx.decode(), Yx = px);
-        return vx.decode(Nx().subarray(xx, xx + px))
-      }(xx >>> 0, px)
+        }), LP.decode(), ZP = JP);
+        return LP.decode(yP().subarray(PP, PP + JP))
+      }(PP >>> 0, JP)
     }
-    let wx = null;
+    let vP = null;
 
-    function Nx() {
-      return null !== wx && 0 !== wx.byteLength || (wx = new Uint8Array(ox.memory.buffer)), wx
+    function yP() {
+      return null !== vP && 0 !== vP.byteLength || (vP = new Uint8Array(hP.memory.buffer)), vP
     }
-    let lx = new Array(1024).fill(void 0);
-    lx.push(void 0, null, !0, !1);
-    let Ix = lx.length;
+    let zP = new Array(1024).fill(void 0);
+    zP.push(void 0, null, !0, !1);
+    let pP = zP.length;
 
-    function cx(xx) {
-      const px = function(xx) {
-        return lx[xx]
-      }(xx);
-      return function(xx) {
-        xx < 1028 || (lx[xx] = Ix, Ix = xx)
-      }(xx), px
+    function xP(PP) {
+      const JP = function(PP) {
+        return zP[PP]
+      }(PP);
+      return function(PP) {
+        PP < 1028 || (zP[PP] = pP, pP = PP)
+      }(PP), JP
     }
-    let vx = new TextDecoder("utf-8", {
+    let LP = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    vx.decode();
-    const dx = 2146435072;
-    let Yx = 0;
-    const qx = new TextEncoder;
-    "encodeInto" in qx || (qx.encodeInto = function(xx, px) {
-      const gx = qx.encode(xx);
-      return px.set(gx), {
-        read: xx.length,
-        written: gx.length
+    LP.decode();
+    const HP = 2146435072;
+    let ZP = 0;
+    const nP = new TextEncoder;
+    "encodeInto" in nP || (nP.encodeInto = function(PP, JP) {
+      const RP = nP.encode(PP);
+      return JP.set(RP), {
+        read: PP.length,
+        written: RP.length
       }
     });
-    let hx, nx, ox, Lx = 0;
+    let DP, TP, hP, aP = 0;
 
-    function Tx(xx, px) {
-      return nx = xx, ox = xx.exports, hx = px, wx = null, ox.bh36(), ox
+    function YP(PP, JP) {
+      return TP = PP, hP = PP.exports, DP = JP, vP = null, hP.FEcw(), hP
     }
 
-    function Cx(xx) {
-      if (void 0 !== ox) return ox;
-      void 0 !== xx && (Object.getPrototypeOf(xx) === Object.prototype ? ({
-        module: xx
-      } = xx) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const px = zx();
-      xx instanceof WebAssembly.Module || (xx = new WebAssembly.Module(xx));
-      return Tx(new WebAssembly.Instance(xx, px), xx)
+    function iP(PP) {
+      if (void 0 !== hP) return hP;
+      void 0 !== PP && (Object.getPrototypeOf(PP) === Object.prototype ? ({
+        module: PP
+      } = PP) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const JP = wP();
+      PP instanceof WebAssembly.Module || (PP = new WebAssembly.Module(PP));
+      return YP(new WebAssembly.Instance(PP, JP), PP)
     }
-    async function Hx(xx) {
-      if (void 0 !== ox) return ox;
-      void 0 !== xx && (Object.getPrototypeOf(xx) === Object.prototype ? ({
-        module_or_path: xx
-      } = xx) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const px = zx();
-      ("string" === typeof xx || "function" === typeof Request && xx instanceof Request || "function" === typeof URL && xx instanceof URL) && (xx = fetch(xx));
+    async function WP(PP) {
+      if (void 0 !== hP) return hP;
+      void 0 !== PP && (Object.getPrototypeOf(PP) === Object.prototype ? ({
+        module_or_path: PP
+      } = PP) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const JP = wP();
+      ("string" === typeof PP || "function" === typeof Request && PP instanceof Request || "function" === typeof URL && PP instanceof URL) && (PP = fetch(PP));
       const {
-        instance: gx,
-        module: Zx
-      } = await async function(xx, px) {
-        if ("function" === typeof Response && xx instanceof Response) {
-          if (!xx.ok) throw new Error(`failed to fetch Wasm: ${xx.status} ${xx.statusText} fetching '${xx.url}'`);
+        instance: RP,
+        module: AP
+      } = await async function(PP, JP) {
+        if ("function" === typeof Response && PP instanceof Response) {
+          if (!PP.ok) throw new Error(`failed to fetch Wasm: ${PP.status} ${PP.statusText} fetching '${PP.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(xx, px)
-          } catch (gx) {
-            if (! function(xx) {
-                switch (xx) {
+            return await WebAssembly.instantiateStreaming(PP, JP)
+          } catch (RP) {
+            if (! function(PP) {
+                switch (PP) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(xx.type) || "application/wasm" === xx.headers.get("Content-Type")) throw gx;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", gx)
+              }(PP.type) || "application/wasm" === PP.headers.get("Content-Type")) throw RP;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", RP)
           }
-          const Zx = await xx.arrayBuffer();
-          return await WebAssembly.instantiate(Zx, px)
+          const AP = await PP.arrayBuffer();
+          return await WebAssembly.instantiate(AP, JP)
         } {
-          const gx = await WebAssembly.instantiate(xx, px);
-          return gx instanceof WebAssembly.Instance ? {
-            instance: gx,
-            module: xx
-          } : gx
+          const RP = await WebAssembly.instantiate(PP, JP);
+          return RP instanceof WebAssembly.Instance ? {
+            instance: RP,
+            module: PP
+          } : RP
         }
-      }(await xx, px);
-      return Tx(gx, Zx)
+      }(await PP, JP);
+      return YP(RP, AP)
     }
 
-    function Bx() {
-      ox = void 0, nx = void 0, wx = null, lx = new Array(1024).fill(void 0), lx.push(void 0, null, !0, !1), Ix = lx.length
+    function mP() {
+      hP = void 0, TP = void 0, vP = null, zP = new Array(1024).fill(void 0), zP.push(void 0, null, !0, !1), pP = zP.length
     }
-    var ex = gx(3032),
-      Xx = gx(8700);
-    const yx = 2;
-    class Dx extends Error {
+    var OP = RP(3042),
+      rP = RP(8724);
+    const XP = 2;
+    class oP extends Error {
       stage;
-      constructor(xx, px) {
-        super((0, ex.J)(xx, px), {
-          cause: px
-        }), this.name = "BloxdRecorderWasmError", this.stage = xx
+      constructor(PP, JP) {
+        super((0, OP.D)(PP, JP), {
+          cause: JP
+        }), this.name = "BloxdRecorderWasmError", this.stage = PP
       }
     }
-    let Jx = null;
-    const Qx = function(xx) {
-      let px = null,
-        gx = null,
-        Zx = null,
-        Px = null;
-      const Ux = async () => {
-        let gx = null;
+    let NP = null;
+    const cP = function(PP) {
+      let JP = null,
+        RP = null,
+        AP = null,
+        fP = null;
+      const sP = async () => {
+        let RP = null;
         try {
-          return gx = px ??= (0, ex.L)(xx.url(), (0, Xx.b)(xx.name, "optional")), await gx
-        } catch (Zx) {
-          throw px === gx && (px = null), xx.error((0, ex.Q)(Zx), Zx)
+          return RP = JP ??= (0, OP.F)(PP.url(), (0, rP.e)(PP.name, "optional")), await RP
+        } catch (AP) {
+          throw JP === RP && (JP = null), PP.error((0, OP.H)(AP), AP)
         }
       };
       return {
         load: () => {
-          if (Px) return Promise.reject(Px);
-          if (gx) return gx;
-          const px = (async () => {
-            const px = await Ux();
+          if (fP) return Promise.reject(fP);
+          if (RP) return RP;
+          const JP = (async () => {
+            const JP = await sP();
             try {
-              await xx.init(px)
-            } catch (gx) {
-              throw xx.error("instantiate", gx)
+              await PP.init(JP)
+            } catch (RP) {
+              throw PP.error("instantiate", RP)
             }
-            return xx.bindings
+            return PP.bindings
           })();
-          gx = px, Zx = px;
-          const bx = () => {
-            Zx === px && (Zx = null)
+          RP = JP, AP = JP;
+          const SP = () => {
+            AP === JP && (AP = null)
           };
-          return px.then(bx, (() => {
-            bx(), gx === px && (gx = null)
-          })), px
+          return JP.then(SP, (() => {
+            SP(), RP === JP && (RP = null)
+          })), JP
         },
         prefetch: async () => {
-          Px || gx || await Ux()
+          fP || RP || await sP()
         },
-        markTrapped: px => (Px ??= xx.error("call", px), Px),
+        markTrapped: JP => (fP ??= PP.error("call", JP), fP),
         unload: () => {
-          Px || !xx.reset || Zx || (xx.reset(), gx = null)
+          fP || !PP.reset || AP || (PP.reset(), RP = null)
         }
       }
     }({
       name: "bloxd_wasm_recorder",
-      url: () => new gx.U(gx(67639)),
-      init: async xx => {
-        await Hx({
-          module_or_path: xx
-        }), Jx = fx()
+      url: () => new RP.U(RP(68266)),
+      init: async PP => {
+        await WP({
+          module_or_path: PP
+        }), NP = lP()
       },
-      bindings: Zx,
-      error: (xx, px) => new Dx(xx, px),
+      bindings: AP,
+      error: (PP, JP) => new oP(PP, JP),
       reset: () => {
-        Bx(), Jx = null
+        mP(), NP = null
       }
     });
 
-    function Kx() {
-      return Qx.load()
+    function FP() {
+      return cP.load()
     }
 
-    function Wx() {
-      return Qx.prefetch()
+    function kP() {
+      return cP.prefetch()
     }
 
-    function tx(xx) {
-      return Qx.markTrapped(xx)
+    function qP(PP) {
+      return cP.markTrapped(PP)
     }
 
-    function Ox() {
-      Qx.unload()
+    function eP() {
+      cP.unload()
     }
 
-    function Vx() {
-      return Jx?.buffer.byteLength ?? 0
+    function dP() {
+      return NP?.buffer.byteLength ?? 0
     }
   },
-  8700: (xx, px, gx) => {
-    gx.d(px, {
-      b: () => bx
+  8724: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => SP
     });
-    var Zx = gx(3032),
-      Px = gx(6668),
-      Ux = gx(6661);
+    var AP = RP(3042),
+      fP = RP(6697),
+      sP = RP(6693);
 
-    function bx(xx, px) {
-      const gx = Object.prototype.hasOwnProperty.call(Px.d, xx) ? Px.d[xx]() : void 0;
-      if (void 0 !== gx) return {
-        sha256: gx,
+    function SP(PP, JP) {
+      const RP = Object.prototype.hasOwnProperty.call(fP.d, PP) ? fP.d[PP]() : void 0;
+      if (void 0 !== RP) return {
+        sha256: RP,
         onMismatch: () => {
-          (0, Ux.C)(xx, px)
+          (0, sP.B)(PP, JP)
         },
         onReloaded: () => {
-          (0, Ux.C)(xx, "reload")
+          (0, sP.B)(PP, "reload")
         }
       };
-      throw new Zx.j(`${xx} has no release digest, so this build refuses it`)
+      throw new AP.h(`${PP} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

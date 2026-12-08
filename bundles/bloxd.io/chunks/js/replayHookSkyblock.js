@@ -1,52 +1,52 @@
 export const id = 66;
 export const ids = [66];
 export const modules = {
-  42374: (xx, px, gx) => {
-    gx.r(px), gx.d(px, {
-      SkyblockEntityFacing: () => Fx,
-      needsSkyblockEntityFacing: () => bx
+  42664: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      SkyblockEntityFacing: () => GP,
+      needsSkyblockEntityFacing: () => SP
     });
-    var Zx = gx(748),
-      Px = gx(3595),
-      Ux = gx(42376);
+    var AP = RP(762),
+      fP = RP(3587),
+      sP = RP(42671);
 
-    function bx(xx, px) {
-      if (xx.metaInfo === Zx.e || "Iron Guardian" === xx.type || "Gold Guardian" === xx.type) return !0;
-      if ("Pig" === xx.type) return "sitting" === xx.pose;
-      if ("Person" !== xx.meshKind || void 0 === xx.meshOpts) return !1;
-      let gx = null === px || void 0 === px ? void 0 : px.get(xx.meshOpts);
-      if (void 0 === gx) {
-        var Ux, bx;
-        const Zx = (0, Px.i)(xx);
-        gx = !1, "pig_napoleon" === (null === Zx || void 0 === Zx || null === (Ux = Zx.opts.textures) || void 0 === Ux ? void 0 : Ux.head) ? gx = !0 : "npc_pig_head" === (null === Zx || void 0 === Zx || null === (bx = Zx.opts.textures) || void 0 === bx ? void 0 : bx.head) && (gx = "sitting" === Zx.opts.pose || "sitting"), px && (px.size >= 256 && px.clear(), px.set(xx.meshOpts, gx))
+    function SP(PP, JP) {
+      if (PP.metaInfo === AP.b || "Iron Guardian" === PP.type || "Gold Guardian" === PP.type) return !0;
+      if ("Pig" === PP.type) return "sitting" === PP.pose;
+      if ("Person" !== PP.meshKind || void 0 === PP.meshOpts) return !1;
+      let RP = null === JP || void 0 === JP ? void 0 : JP.get(PP.meshOpts);
+      if (void 0 === RP) {
+        var sP, SP;
+        const AP = (0, fP.j)(PP);
+        RP = !1, "pig_napoleon" === (null === AP || void 0 === AP || null === (sP = AP.opts.textures) || void 0 === sP ? void 0 : sP.head) ? RP = !0 : "npc_pig_head" === (null === AP || void 0 === AP || null === (SP = AP.opts.textures) || void 0 === SP ? void 0 : SP.head) && (RP = "sitting" === AP.opts.pose || "sitting"), JP && (JP.size >= 256 && JP.clear(), JP.set(PP.meshOpts, RP))
       }
-      return "sitting" === gx ? "sitting" === xx.pose : gx
-    }(0, Ux.h)("skyblock", ((xx, px) => {
-      px.setFacingTolerance(bx(xx) ? 0 : null)
+      return "sitting" === RP ? "sitting" === PP.pose : RP
+    }(0, sP.e)("skyblock", ((PP, JP) => {
+      JP.setFacingTolerance(SP(PP) ? 0 : null)
     }));
-    class Fx {
-      constructor(xx) {
-        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.api = xx, this.alsoVisit = px, this.facing = new Set, this.nextFacing = new Set, this.meshFacingCache = new Map, this.visit = xx => {
-          var px;
-          const gx = this.api.getEntityInfo(xx);
-          gx && (bx(gx, this.meshFacingCache) && (this.api.setFacingTolerance(xx, 0), this.nextFacing.add(xx)), null === (px = this.alsoVisit) || void 0 === px || px.call(this, xx, gx))
+    class GP {
+      constructor(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.api = PP, this.alsoVisit = JP, this.facing = new Set, this.nextFacing = new Set, this.meshFacingCache = new Map, this.visit = PP => {
+          var JP;
+          const RP = this.api.getEntityInfo(PP);
+          RP && (SP(RP, this.meshFacingCache) && (this.api.setFacingTolerance(PP, 0), this.nextFacing.add(PP)), null === (JP = this.alsoVisit) || void 0 === JP || JP.call(this, PP, RP))
         }
       }
-      Hs() {
+      cg() {
         const {
-          api: xx
-        } = this, px = this.nextFacing;
-        xx.forEachEntity(this.visit);
-        for (const gx of this.facing) px.has(gx) || xx.setFacingTolerance(gx, null);
-        this.facing.clear(), this.nextFacing = this.facing, this.facing = px
+          api: PP
+        } = this, JP = this.nextFacing;
+        PP.forEachEntity(this.visit);
+        for (const RP of this.facing) JP.has(RP) || PP.setFacingTolerance(RP, null);
+        this.facing.clear(), this.nextFacing = this.facing, this.facing = JP
       }
       dispose() {
-        for (const xx of this.facing) this.api.setFacingTolerance(xx, null);
+        for (const PP of this.facing) this.api.setFacingTolerance(PP, null);
         this.facing.clear(), this.meshFacingCache.clear()
       }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

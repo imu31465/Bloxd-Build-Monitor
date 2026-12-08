@@ -1,199 +1,181 @@
 export const id = 250;
 export const ids = [250];
 export const modules = {
-  56965: (xx, px, gx) => {
-    gx.r(px), gx.d(px, {
-      MobPreview: () => sx
+  57209: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => sP
     });
-    var Zx = gx(74),
-      Px = gx(1352),
-      Ux = gx.n(Px),
-      bx = gx(56578),
-      Fx = gx(37004),
-      fx = gx(56575),
-      zx = gx(1526);
+    var AP = RP(71),
+      fP = RP(4940);
 
-    function kx(xx) {
-      return Fx.g.openMob(xx)
-    }
-    const sx = (0, Zx.memo)((function(xx) {
-      let {
-        mobType: px,
-        variation: gx = null,
-        animation: Px = fx.h,
-        className: Fx
-      } = xx;
-      const sx = (0, Zx.useRef)(null),
-        ax = (0, Zx.useMemo)((() => ({
-          mobType: px,
-          variation: gx,
-          animation: Px
-        })), [px, gx, Px]);
-      return (0, bx.e)(sx, kx, ax), (0, zx.jsx)("div", {
-        className: Ux()("MobPreview", Fx),
-        ref: sx
-      })
-    }))
-  },
-  56578: (xx, px, gx) => {
-    gx.d(px, {
-      e: () => Ux
-    });
-    var Zx = gx(74),
-      Px = gx(4833);
-
-    function Ux(xx, px, gx) {
-      const Ux = (0, Zx.useRef)(null),
+    function sP(PP, JP, RP) {
+      const sP = (0, AP.useRef)(null),
         {
-          width: bx,
-          height: Fx
-        } = (0, Px.c)(xx);
-      (0, Zx.useEffect)((() => {
-        const gx = px(xx.current);
-        return Ux.current = gx, () => {
-          gx.close(), Ux.current = null
+          width: SP,
+          height: GP
+        } = (0, fP.b)(PP);
+      (0, AP.useEffect)((() => {
+        const RP = JP(PP.current);
+        return sP.current = RP, () => {
+          RP.close(), sP.current = null
         }
-      }), [xx, px]), (0, Zx.useEffect)((() => {
-        bx <= 0 || Fx <= 0 || Ux.current.resize(bx, Fx)
-      }), [bx, Fx]), (0, Zx.useEffect)((() => {
-        Ux.current.show(gx)
-      }), [gx])
+      }), [PP, JP]), (0, AP.useEffect)((() => {
+        SP <= 0 || GP <= 0 || sP.current.resize(SP, GP)
+      }), [SP, GP]), (0, AP.useEffect)((() => {
+        sP.current.show(RP)
+      }), [RP])
     }
   },
-  56575: (xx, px, gx) => {
-    gx.d(px, {
-      e: () => ax,
-      g: () => sx,
-      h: () => fx
+  57206: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => jP,
+      h: () => gP,
+      l: () => lP
     });
-    var Zx = gx(40735),
-      Px = gx(42354);
+    var AP = RP(41034),
+      fP = RP(42643);
 
-    function Ux(xx, px) {
-      let [gx, Zx, Px] = xx;
-      return [0, .5, 1].map((xx => ({
-        timeFraction: xx,
+    function sP(PP, JP) {
+      let [RP, AP, fP] = PP;
+      return [0, .5, 1].map((PP => ({
+        timeFraction: PP,
         rotation: {
-          dP: "catmull-rom-spline",
-          point: [gx, Zx, Px + (.5 === xx ? px : 0)]
+          aP: "catmull-rom-spline",
+          point: [RP, AP, fP + (.5 === PP ? JP : 0)]
         }
       })))
     }
 
-    function bx(xx, px, gx) {
+    function SP(PP, JP, RP) {
       return {
-        NP: 3200,
+        ZP: 3200,
         loop: !0,
-        IP: {
+        DP: {
           Root: {
-            timeline: [0, .5, 1].map((xx => ({
-              timeFraction: xx,
+            timeline: [0, .5, 1].map((PP => ({
+              timeFraction: PP,
               position: {
-                dP: "catmull-rom-spline",
-                point: [0, .5 === xx ? .18 : 0, 0]
+                aP: "catmull-rom-spline",
+                point: [0, .5 === PP ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((xx => ({
-              timeFraction: xx,
+            timeline: [0, .25, .75, 1].map((PP => ({
+              timeFraction: PP,
               rotation: {
-                dP: "catmull-rom-spline",
-                point: [0, .25 === xx ? .12 : .75 === xx ? -.12 : 0, 0]
+                aP: "catmull-rom-spline",
+                point: [0, .25 === PP ? .12 : .75 === PP ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: Ux(xx, gx)
+            timeline: sP(PP, RP)
           },
           ArmRightMesh: {
-            timeline: Ux(px, -gx)
+            timeline: sP(JP, -RP)
           }
         }
       }
     }
-    const Fx = bx([0, 0, 0], [0, 0, 0], .07),
-      fx = (0, Px.d)((0, Zx.g)(Fx), "mobIdle"),
-      zx = bx([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      kx = bx([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      sx = (0, Px.d)((0, Zx.g)(zx), "gunReady"),
-      ax = (0, Px.d)((0, Zx.g)(kx), "gunAimed")
+    const GP = SP([0, 0, 0], [0, 0, 0], .07),
+      lP = (0, fP.d)((0, AP.g)(GP), "mobIdle"),
+      wP = SP([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      IP = SP([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      gP = (0, fP.d)((0, AP.g)(wP), "gunReady"),
+      jP = (0, fP.d)((0, AP.g)(IP), "gunAimed")
   },
-  37019: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => Ux
+  37190: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => sP
     });
-    const Zx = {
+    const AP = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      Px = {
-        ...Zx,
+      fP = {
+        ...AP,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      Ux = {
-        player: Zx,
-        store: Px,
+      sP = {
+        player: AP,
+        store: fP,
         showcase: {
-          ...Px,
+          ...fP,
           target: [0, 1.9, 0]
         }
       }
   },
-  37012: (xx, px, gx) => {
-    gx.d(px, {
-      b: () => Ux,
-      e: () => zx
+  42643: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => fP,
+      e: () => sP
     });
-    var Zx = gx(1887),
-      Px = gx(37019);
+    const AP = new WeakMap;
 
-    function Ux(xx) {
-      var px;
+    function fP(PP, JP) {
+      return AP.set(PP, JP), PP
+    }
+
+    function sP(PP) {
+      var JP;
+      return null !== (JP = AP.get(PP)) && void 0 !== JP ? JP : null
+    }
+  },
+  37188: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => sP,
+      e: () => wP
+    });
+    var AP = RP(1918),
+      fP = RP(37190);
+
+    function sP(PP) {
+      var JP;
       return {
-        ...Px.d.store,
-        yaw: Px.d.store.yaw + (null !== (px = Zx.d[xx].previewYaw) && void 0 !== px ? px : 0)
+        ...fP.d.store,
+        yaw: fP.d.store.yaw + (null !== (JP = AP.c[PP].previewYaw) && void 0 !== JP ? JP : 0)
       }
     }
 
-    function bx(xx, px) {
-      xx instanceof Promise ? xx.then(px).catch((xx => {
-        console.error("Couldn't open the preview", xx)
-      })) : px(xx)
+    function SP(PP, JP) {
+      PP instanceof Promise ? PP.then(JP).catch((PP => {
+        console.error("Couldn't open the preview", PP)
+      })) : JP(PP)
     }
-    class Fx {
-      constructor(xx) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, bx(xx, (xx => {
-          this.closed ? xx.close() : (this.opened = xx, null !== this.size && xx.resize(this.size.width, this.size.height), null !== this.view && xx.show(this.view))
+    class GP {
+      constructor(PP) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, SP(PP, (PP => {
+          this.closed ? PP.close() : (this.opened = PP, null !== this.size && PP.resize(this.size.width, this.size.height), null !== this.view && PP.show(this.view))
         }))
       }
-      show(xx) {
-        var px;
-        this.view = xx, null === (px = this.opened) || void 0 === px || px.show(xx)
+      show(PP) {
+        var JP;
+        this.view = PP, null === (JP = this.opened) || void 0 === JP || JP.show(PP)
       }
-      resize(xx, px) {
-        var gx;
+      resize(PP, JP) {
+        var RP;
         this.size = {
-          width: xx,
-          height: px
-        }, null === (gx = this.opened) || void 0 === gx || gx.resize(xx, px)
+          width: PP,
+          height: JP
+        }, null === (RP = this.opened) || void 0 === RP || RP.resize(PP, JP)
       }
       close() {
-        var xx;
-        this.closed = !0, null === (xx = this.opened) || void 0 === xx || xx.close(), this.opened = null
+        var PP;
+        this.closed = !0, null === (PP = this.opened) || void 0 === PP || PP.close(), this.opened = null
       }
     }
-    class fx {
-      constructor(xx) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(xx).then((xx => xx.ready)), bx(xx, (xx => {
-          if (this.closed) xx.close();
+    class lP {
+      constructor(PP) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(PP).then((PP => PP.ready)), SP(PP, (PP => {
+          if (this.closed) PP.close();
           else {
-            this.opened = xx, null !== this.size && xx.resize(...this.size);
-            for (const [px, gx] of this.cosmetics) xx.setCosmetic(px, gx);
-            null !== this.armour && xx.setArmour(this.armour), this.still && xx.setStill(!0), this.parked && xx.setParked(!0)
+            this.opened = PP, null !== this.size && PP.resize(...this.size);
+            for (const [JP, RP] of this.cosmetics) PP.setCosmetic(JP, RP);
+            null !== this.armour && PP.setArmour(this.armour), this.still && PP.setStill(!0), this.parked && PP.setParked(!0)
           }
         }))
       }
@@ -201,63 +183,63 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var xx, px;
-        return null !== (xx = null === (px = this.opened) || void 0 === px ? void 0 : px.isReady()) && void 0 !== xx && xx
+        var PP, JP;
+        return null !== (PP = null === (JP = this.opened) || void 0 === JP ? void 0 : JP.isReady()) && void 0 !== PP && PP
       }
-      setCosmetic(xx, px) {
-        var gx;
-        this.cosmetics.set(xx, px), null === (gx = this.opened) || void 0 === gx || gx.setCosmetic(xx, px)
+      setCosmetic(PP, JP) {
+        var RP;
+        this.cosmetics.set(PP, JP), null === (RP = this.opened) || void 0 === RP || RP.setCosmetic(PP, JP)
       }
-      setNametag(xx) {
-        var px;
-        null === (px = this.opened) || void 0 === px || px.setNametag(xx)
+      setNametag(PP) {
+        var JP;
+        null === (JP = this.opened) || void 0 === JP || JP.setNametag(PP)
       }
-      playEmote(xx) {
-        var px;
-        null === (px = this.opened) || void 0 === px || px.playEmote(xx)
+      playEmote(PP) {
+        var JP;
+        null === (JP = this.opened) || void 0 === JP || JP.playEmote(PP)
       }
-      setArmour(xx) {
-        var px;
-        this.armour = xx, null === (px = this.opened) || void 0 === px || px.setArmour(xx)
+      setArmour(PP) {
+        var JP;
+        this.armour = PP, null === (JP = this.opened) || void 0 === JP || JP.setArmour(PP)
       }
-      setParked(xx) {
-        var px;
-        this.parked = xx, null === (px = this.opened) || void 0 === px || px.setParked(xx)
+      setParked(PP) {
+        var JP;
+        this.parked = PP, null === (JP = this.opened) || void 0 === JP || JP.setParked(PP)
       }
-      setStill(xx) {
-        var px;
-        this.still = xx, null === (px = this.opened) || void 0 === px || px.setStill(xx)
+      setStill(PP) {
+        var JP;
+        this.still = PP, null === (JP = this.opened) || void 0 === JP || JP.setStill(PP)
       }
-      setOrbit(xx) {
-        var px;
-        null === (px = this.opened) || void 0 === px || px.setOrbit(xx)
+      setOrbit(PP) {
+        var JP;
+        null === (JP = this.opened) || void 0 === JP || JP.setOrbit(PP)
       }
       resetCamera() {
-        var xx;
-        null === (xx = this.opened) || void 0 === xx || xx.resetCamera()
+        var PP;
+        null === (PP = this.opened) || void 0 === PP || PP.resetCamera()
       }
-      async untilDrawn(xx) {
-        var px;
-        await this.ready, await (null === (px = this.opened) || void 0 === px ? void 0 : px.untilDrawn(xx))
+      async untilDrawn(PP) {
+        var JP;
+        await this.ready, await (null === (JP = this.opened) || void 0 === JP ? void 0 : JP.untilDrawn(PP))
       }
       resize() {
-        for (var xx, px = arguments.length, gx = new Array(px), Zx = 0; Zx < px; Zx++) gx[Zx] = arguments[Zx];
-        this.size = gx, null === (xx = this.opened) || void 0 === xx || xx.resize(...gx)
+        for (var PP, JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
+        this.size = RP, null === (PP = this.opened) || void 0 === PP || PP.resize(...RP)
       }
       close() {
-        var xx;
-        this.closed = !0, null === (xx = this.opened) || void 0 === xx || xx.close(), this.opened = null
+        var PP;
+        this.closed = !0, null === (PP = this.opened) || void 0 === PP || PP.close(), this.opened = null
       }
     }
-    const zx = new class {
+    const wP = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(xx) {
-        this.host = xx
+      setHost(PP) {
+        this.host = PP
       }
-      setDefaultHost(xx) {
-        this.makeDefault = xx
+      setDefaultHost(PP) {
+        this.makeDefault = PP
       }
       current() {
         if (null === this.host) {
@@ -266,14 +248,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(xx) {
-        return new Fx(this.current().openMob(xx))
+      openMob(PP) {
+        return new GP(this.current().openMob(PP))
       }
-      openPet(xx) {
-        return new Fx(this.current().openPet(xx))
+      openPet(PP) {
+        return new GP(this.current().openPet(PP))
       }
-      openMobLineup(xx) {
-        return new Fx(this.current().openMobLineup(xx))
+      openMobLineup(PP) {
+        return new GP(this.current().openMobLineup(PP))
       }
       client() {
         return this.current().client
@@ -281,46 +263,107 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(xx, px) {
-        return new fx(this.current().openCharacter(xx, px))
+      openCharacter(PP, JP) {
+        return new lP(this.current().openCharacter(PP, JP))
       }
     }
   },
-  37004: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => Zx.b,
-      g: () => Zx.e
+  37184: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => AP.d,
+      i: () => AP.e
     });
-    var Zx = gx(37012);
-    class Px {
-      constructor(xx) {
-        this.load = xx, this.loaded = null, this.loading = null
+    var AP = RP(37188);
+    class fP {
+      constructor(PP) {
+        this.load = PP, this.loaded = null, this.loading = null
       }
-      run(xx) {
-        return null !== this.loaded ? xx(this.loaded) : (this.loading ??= this.load().then((xx => (this.loaded = xx, xx)), (xx => {
-          throw this.loading = null, xx
-        })), this.loading.then(xx))
+      run(PP) {
+        return null !== this.loaded ? PP(this.loaded) : (this.loading ??= this.load().then((PP => (this.loaded = PP, PP)), (PP => {
+          throw this.loading = null, PP
+        })), this.loading.then(PP))
       }
     }
-    class Ux {
+    class sP {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Px((() => Promise.all([gx.e(93), gx.e(126), gx.e(298), gx.e(297), gx.e(322), gx.e(323), gx.e(97), gx.e(94), gx.e(98), gx.e(320), gx.e(95), gx.e(96), gx.e(330), gx.e(324), gx.e(329), gx.e(327), gx.e(319), gx.e(348), gx.e(294), gx.e(311), gx.e(325), gx.e(328), gx.e(100), gx.e(285), gx.e(124), gx.e(300), gx.e(227), gx.e(145), gx.e(99), gx.e(191)]).then((() => gx(45152))))), this.characterScene = new Px((() => Promise.all([gx.e(93), gx.e(126), gx.e(298), gx.e(297), gx.e(322), gx.e(323), gx.e(97), gx.e(94), gx.e(98), gx.e(320), gx.e(95), gx.e(96), gx.e(330), gx.e(324), gx.e(329), gx.e(327), gx.e(319), gx.e(180), gx.e(348), gx.e(294), gx.e(311), gx.e(325), gx.e(328), gx.e(100), gx.e(285), gx.e(124), gx.e(300), gx.e(227), gx.e(273), gx.e(145), gx.e(99), gx.e(312), gx.e(189)]).then((() => gx(45266)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new fP((() => Promise.all([RP.e(94), RP.e(127), RP.e(299), RP.e(298), RP.e(324), RP.e(325), RP.e(98), RP.e(95), RP.e(99), RP.e(322), RP.e(96), RP.e(97), RP.e(332), RP.e(326), RP.e(331), RP.e(329), RP.e(321), RP.e(350), RP.e(295), RP.e(312), RP.e(327), RP.e(330), RP.e(101), RP.e(286), RP.e(125), RP.e(301), RP.e(228), RP.e(146), RP.e(100), RP.e(192)]).then((() => RP(45590))))), this.characterScene = new fP((() => Promise.all([RP.e(94), RP.e(127), RP.e(299), RP.e(298), RP.e(324), RP.e(325), RP.e(98), RP.e(95), RP.e(99), RP.e(322), RP.e(96), RP.e(97), RP.e(332), RP.e(326), RP.e(331), RP.e(329), RP.e(321), RP.e(181), RP.e(350), RP.e(295), RP.e(312), RP.e(327), RP.e(330), RP.e(101), RP.e(286), RP.e(125), RP.e(301), RP.e(228), RP.e(274), RP.e(146), RP.e(100), RP.e(313), RP.e(190)]).then((() => RP(45700)))))
       }
-      openMob(xx) {
-        return this.mobScene.run((px => px.openMobPreview(xx)))
+      openMob(PP) {
+        return this.mobScene.run((JP => JP.openMobPreview(PP)))
       }
-      openPet(xx) {
-        return this.mobScene.run((px => px.openPetPreview(xx)))
+      openPet(PP) {
+        return this.mobScene.run((JP => JP.openPetPreview(PP)))
       }
-      openMobLineup(xx) {
-        return this.mobScene.run((px => px.openMobLineupPreview(xx)))
+      openMobLineup(PP) {
+        return this.mobScene.run((JP => JP.openMobLineupPreview(PP)))
       }
-      openCharacter(xx, px) {
-        return this.characterScene.run((gx => gx.openCharacterPreview(xx, px)))
+      openCharacter(PP, JP) {
+        return this.characterScene.run((RP => RP.openCharacterPreview(PP, JP)))
       }
     }
-    Zx.e.setDefaultHost((() => new Ux))
+    AP.e.setDefaultHost((() => new sP))
+  },
+  57803: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      FrontlineMvpLineup: () => gP
+    });
+    var AP = RP(71),
+      fP = RP(1337),
+      sP = RP.n(fP),
+      SP = RP(37184),
+      GP = RP(57206),
+      lP = RP(57209),
+      wP = RP(1536);
+
+    function IP(PP) {
+      return SP.i.openMobLineup(PP)
+    }
+    const gP = (0, AP.memo)((function(PP) {
+      let {
+        players: JP,
+        className: RP
+      } = PP;
+      const fP = (0, AP.useRef)(null),
+        SP = (0, AP.useMemo)((() => JP.map((PP => {
+          let {
+            cosmetics: JP,
+            size: RP,
+            heldGun: AP
+          } = PP;
+          return {
+            cosmetics: JP,
+            size: RP,
+            XT: AP.name,
+            animation: AP.aimed ? GP.e : GP.h
+          }
+        }))), [JP]),
+        gP = function(PP) {
+          const [JP, RP] = (0, AP.useState)([]);
+          return (0, AP.useEffect)((() => {
+            RP(PP.map((() => !1)));
+            const JP = PP.map(((PP, JP) => {
+              let {
+                showAfterMs: AP
+              } = PP;
+              return window.setTimeout((() => {
+                RP((PP => PP.map(((PP, RP) => PP || RP === JP))))
+              }), AP)
+            }));
+            return () => {
+              for (const PP of JP) window.clearTimeout(PP)
+            }
+          }), [PP]), JP
+        }(JP),
+        jP = (0, AP.useMemo)((() => ({
+          figures: SP,
+          shown: gP
+        })), [SP, gP]);
+      return (0, lP.e)(fP, IP, jP), (0, wP.jsx)("div", {
+        className: sP()("MobPreview", RP),
+        ref: fP
+      })
+    }))
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

@@ -1,29 +1,27 @@
 export const id = 721;
 export const ids = [721];
 export const modules = {
-  67724: (xx, px, gx) => {
-    function Zx(xx, px) {
-      for (const gx of xx._frameGraph._tasks)
-        if (gx?._config && gx._colorAttachment && (gx._config.rt === px.scRT || gx._config.rst === px.scRT)) return gx
+  68339: (PP, JP, RP) => {
+    function AP(PP, JP, RP, AP, fP, sP, SP) {
+      const GP = JP,
+        lP = AP,
+        wP = RP;
+      PP[wP + 0] = GP[lP + 0], PP[wP + 1] = GP[lP + 1], PP[wP + 2] = GP[lP + 2], PP[wP + 3] = GP[lP + 3], PP[wP + 4] = GP[lP + 4], PP[wP + 5] = GP[lP + 5], PP[wP + 6] = GP[lP + 6], PP[wP + 7] = GP[lP + 7], PP[wP + 8] = GP[lP + 8], PP[wP + 9] = GP[lP + 9], PP[wP + 10] = GP[lP + 10], PP[wP + 11] = GP[lP + 11], PP[wP + 12] = GP[lP + 12] - fP, PP[wP + 13] = GP[lP + 13] - sP, PP[wP + 14] = GP[lP + 14] - SP, PP[wP + 15] = GP[lP + 15]
     }
 
-    function Px(xx, px) {
-      const gx = xx._renderingContexts[xx._renderingContexts.length - 1];
-      if (!gx?._frameGraph) return;
-      const Px = Zx(px, xx);
-      if (!Px) return;
-      if (1 === xx.msaaSamples) return void(Px._config.clr = !1);
-      const Ux = Px.enabled;
-      Px._config.clr = !0, Px.enabled = !1, px._beforeRender.unshift((() => {
-        const px = Zx(gx, xx),
-          bx = px?._config.rst === xx.scRT && px._config.rt._colorView;
-        Px.enabled = !!bx && Ux, Px._config.clr = !bx, bx && (Px._colorAttachment.view = bx)
-      }))
+    function fP(PP) {
+      return (JP, RP, fP, sP) => {
+        const SP = PP.camera;
+        if (!SP) return void AP(JP, RP, fP, sP, 0, 0, 0);
+        const GP = SP.worldMatrix;
+        AP(JP, RP, fP, sP, GP[12], GP[13], GP[14])
+      }
     }
-    gx.r(px), gx.d(px, {
-      configureSwapchainOverlayScene: () => Px
+    RP.r(JP), RP.d(JP, {
+      makePackMeshWorld: () => fP,
+      packMat4IntoF32WithOffset: () => AP
     })
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

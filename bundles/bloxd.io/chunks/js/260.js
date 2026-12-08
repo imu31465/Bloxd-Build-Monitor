@@ -1,312 +1,462 @@
 export const id = 260;
 export const ids = [260];
 export const modules = {
-  37161: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => lx,
-      e: () => Nx,
-      f: () => cx,
-      g: () => bx,
-      j: () => Fx,
-      m: () => Ux,
-      n: () => Ix,
-      p: () => ax,
-      s: () => wx,
-      t: () => fx,
-      w: () => sx
+  37329: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => fP,
+      c: () => sP
     });
-    const Zx = 1179937895,
-      Px = 1313821514;
-    class Ux extends Error {
-      constructor(xx) {
-        super(`GLB refused: it ${xx}`), this.reason = xx, this.name = "GlbRefused"
-      }
-    }
-    class bx extends Error {
-      constructor(xx) {
-        super(xx), this.name = "GlbError"
-      }
-    }
-    class Fx extends bx {
-      constructor(xx, px, gx) {
-        super(`fetching ${xx} failed: ${0===px?gx:`${px} ${gx}`}`), this.status = px
-      }
-    }
+    var AP = RP(5418);
 
-    function fx(xx) {
-      return Reflect.get(xx, "scene")
-    }
-    const zx = 5130562,
-      kx = "is not a binary glTF 2.0 file";
-
-    function sx(xx) {
-      var px;
-      const gx = xx instanceof Uint8Array ? xx : new Uint8Array(xx),
-        bx = function(xx) {
-          const px = new DataView(xx.buffer, xx.byteOffset, xx.byteLength);
-          if (xx.byteLength < 20 || px.getUint32(0, !0) !== Zx || 2 !== px.getUint32(4, !0)) return null;
-          const gx = Math.min(px.getUint32(8, !0), xx.byteLength),
-            Ux = px.getUint32(12, !0);
-          if (px.getUint32(16, !0) !== Px || 20 + Ux > gx) return null;
-          let bx;
-          try {
-            bx = JSON.parse((new TextDecoder).decode(xx.subarray(20, 20 + Ux)))
-          } catch {
-            return null
-          }
-          return "object" === typeof bx && null !== bx ? {
-            json: bx,
-            jsonEnd: 20 + Ux,
-            length: gx
-          } : null
-        }(gx);
-      if (null === bx) throw new Ux(kx);
-      const Fx = bx.json,
-        {
-          jsonEnd: fx,
-          length: sx
-        } = bx,
-        ax = new DataView(gx.buffer, gx.byteOffset, gx.byteLength);
-      let wx = -1,
-        Nx = 0;
-      for (let Zx = fx; Zx < sx;) {
-        if (Zx + 8 > sx) throw new Ux(kx);
-        const xx = ax.getUint32(Zx, !0),
-          px = ax.getUint32(Zx + 4, !0);
-        if (Zx + 8 + xx > sx || px === Px || px === zx && -1 !== wx) throw new Ux(kx);
-        px === zx && (wx = Zx + 8, Nx = xx), Zx += 8 + xx
-      }
-      let lx = null;
-      const Ix = null === (px = Fx.buffers) || void 0 === px ? void 0 : px[0];
-      if (-1 !== wx && Ix && void 0 === Ix.uri) {
-        if (!(Ix.byteLength >= 0) || Ix.byteLength > Nx) throw new Ux(kx);
-        lx = new Uint8Array(gx.buffer, gx.byteOffset + wx, Ix.byteLength)
-      }
-      return {
-        json: Fx,
-        bin: lx,
-        fileBytes: gx.byteLength
-      }
-    }
-
-    function ax(xx) {
-      const px = xx.slice(xx.indexOf(",") + 1),
-        gx = Uint8Array.fromBase64;
-      if (gx) return gx(px).buffer;
-      const Zx = atob(px),
-        Px = new Uint8Array(Zx.length);
-      for (let Ux = 0; Ux < Zx.length; Ux++) Px[Ux] = Zx.charCodeAt(Ux);
-      return Px.buffer
-    }
-    async function wx(xx) {
-      if (xx.startsWith("data:")) return ax(xx);
-      const px = await fetch(xx);
-      if (!px.ok) throw new Fx(xx, px.status, px.statusText);
+    function fP() {
+      if ("undefined" === typeof BroadcastChannel) return null;
+      const PP = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        return await px.arrayBuffer()
-      } catch (gx) {
-        if (gx instanceof TypeError) throw new Fx(xx, 0, `its download was cut off: ${gx.message}`);
-        throw gx
-      }
-    }
-    const Nx = {
-        5120: "i8",
-        5121: "u8",
-        5122: "i16",
-        5123: "u16",
-        5125: "u32",
-        5126: "f32"
-      },
-      lx = {
-        5120: 1,
-        5121: 1,
-        5122: 2,
-        5123: 2,
-        5125: 4,
-        5126: 4
-      },
-      Ix = {
-        SCALAR: 1,
-        VEC2: 2,
-        VEC3: 3,
-        VEC4: 4,
-        MAT2: 4,
-        MAT3: 9,
-        MAT4: 16
-      },
-      cx = [
-        ["POSITION", "position"],
-        ["NORMAL", "normal"],
-        ["TANGENT", "tangent"],
-        ["TEXCOORD_0", "uv"],
-        ["TEXCOORD_1", "uv2"],
-        ["TEXCOORD_2", "uv3"],
-        ["TEXCOORD_3", "uv4"],
-        ["TEXCOORD_4", "uv5"],
-        ["TEXCOORD_5", "uv6"],
-        ["COLOR_0", "color"]
-      ]
-  },
-  37145: (xx, px, gx) => {
-    gx.r(px), gx.d(px, {
-      packDisplayName: () => lx,
-      packModelMessage: () => Ix,
-      packModelSummary: () => vx,
-      refusedPackModels: () => cx
-    });
-    var Zx = gx(37152),
-      Px = gx(37161);
-    const Ux = "DRACO",
-      bx = 0,
-      Fx = 1,
-      fx = 0,
-      zx = 1,
-      kx = 32768;
-
-    function sx(xx) {
-      const px = new DataView(xx.buffer, xx.byteOffset, xx.byteLength);
-      let gx = 0;
-      const Zx = () => {
-          if (gx >= xx.byteLength) throw new RangeError("past the stream");
-          return xx[gx++]
-        },
-        Px = () => {
-          if (gx + 4 > xx.byteLength) throw new RangeError("past the stream");
-          const Zx = px.getUint32(gx, !0);
-          return gx += 4, Zx
-        },
-        sx = () => {
-          let xx = 0;
-          for (let px = 0; px < 35; px += 7) {
-            const gx = Zx();
-            if (xx += (127 & gx) * 2 ** px, 0 === (128 & gx)) return xx
-          }
-          throw new RangeError("varint too long")
-        };
-      try {
-        for (let xx = 0; xx < Ux.length; xx++)
-          if (Zx() !== Ux.charCodeAt(xx)) return null;
-        const px = Zx(),
-          ax = Zx(),
-          wx = Zx(),
-          Nx = Zx(),
-          lx = Zx() | Zx() << 8;
-        if (2 !== px) return null;
-        0 !== (lx & kx) && function(xx, px, gx) {
-          const Zx = () => {
-              px(gx())
-            },
-            Px = () => {
-              let gx = 1,
-                Px = !0;
-              for (; gx > 0;) {
-                gx--, Px || Zx(), Px = !1;
-                const Ux = xx();
-                for (let gx = 0; gx < Ux; gx++) Zx(), px(xx());
-                gx += xx()
-              }
-            },
-            Ux = xx();
-          for (let bx = 0; bx < Ux; bx++) xx(), Px();
-          Px()
-        }(sx, (px => {
-          if (gx + px > xx.byteLength) throw new RangeError("past the stream");
-          gx += px
-        }), Zx);
-        const Ix = ax < 2 ? Px : sx;
-        if (wx === bx) return {
-          faces: 0,
-          vertices: Px(),
-          minor: ax
-        };
-        if (wx !== Fx) return null;
-        if (Nx === fx) {
-          return {
-            faces: Ix(),
-            vertices: Ix(),
-            minor: ax
-          }
-        }
-        if (Nx !== zx) return null;
-        Zx(), ax < 2 && sx();
-        const cx = sx();
-        return {
-          faces: sx(),
-          vertices: cx,
-          minor: ax
-        }
+        const JP = new BroadcastChannel(AP.k);
+        JP.postMessage({
+          stored: PP
+        }), JP.close()
       } catch {
         return null
       }
+      return PP
     }
 
-    function ax(xx, px, gx) {
-      var Zx, Px;
-      if (null === (Zx = null === (Px = xx.extensionsUsed) || void 0 === Px ? void 0 : Px.includes("KHR_draco_mesh_compression")) || void 0 === Zx || !Zx) return null;
-      for (const lx of null !== (Ux = xx.meshes) && void 0 !== Ux ? Ux : []) {
-        var Ux;
-        for (const Zx of lx.primitives) {
-          var bx, Fx, fx, zx, kx, ax;
-          const Px = null === (bx = Zx.extensions) || void 0 === bx ? void 0 : bx.KHR_draco_mesh_compression;
-          if ("object" !== typeof Px || null === Px) continue;
-          const Ux = null === (Fx = xx.bufferViews) || void 0 === Fx ? void 0 : Fx[Px.bufferView];
-          if (null === px || void 0 === Ux) return wx;
-          const lx = null !== (fx = Ux.byteOffset) && void 0 !== fx ? fx : 0,
-            Ix = sx(px.subarray(lx, lx + Ux.byteLength));
-          if (null === Ix && !gx) continue;
-          const cx = null !== (zx = xx.accessors) && void 0 !== zx ? zx : [],
-            vx = null === (kx = cx[Zx.attributes.POSITION]) || void 0 === kx ? void 0 : kx.count,
-            dx = void 0 === Zx.indices ? 0 : null === (ax = cx[Zx.indices]) || void 0 === ax ? void 0 : ax.count;
-          if (null === Ix || void 0 === vx || void 0 === dx || 3 * Ix.faces !== dx || Ix.vertices > vx) return wx;
-          if (gx && Ix.minor < 2) return Nx
+    function sP(PP) {
+      const JP = "object" === typeof PP && null !== PP ? PP.stored : null;
+      return "string" === typeof JP ? JP : null
+    }
+  },
+  37323: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => SP,
+      f: () => fP,
+      h: () => sP
+    });
+    var AP = RP(5418);
+    async function fP(PP, JP, RP) {
+      let fP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const sP = SP(await PP.getItem(AP.g, JP));
+      if (null === sP || fP()) return null;
+      const GP = await PP.getItem(AP.i, JP);
+      return fP() ? null : (await async function(PP) {
+        await Promise.all([PP.removeItem(AP.g), PP.removeItem(AP.i)])
+      }(PP).catch(RP), {
+        pack: sP,
+        source: "string" === typeof GP ? GP : null
+      })
+    }
+
+    function sP(PP) {
+      return (0, AP.s)() ? Promise.resolve(null) : fP(PP, !1, (PP => {
+        console.error("Error removing temporary texture pack: ", PP)
+      }), AP.s)
+    }
+
+    function SP(PP) {
+      if ("object" !== typeof PP || null === PP) return null;
+      const JP = PP.metaData;
+      return "object" !== typeof JP || null === JP || "string" !== typeof JP.id ? null : PP
+    }
+  },
+  58638: (PP, JP, RP) => {
+    function AP(PP) {
+      return null === PP.gameSource ? "player" : "customGame"
+    }
+    RP.d(JP, {
+      e: () => sP,
+      g: () => zP,
+      h: () => yP,
+      k: () => AP
+    });
+    const fP = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
+
+    function sP(PP) {
+      return "" === PP || "string" === typeof PP && fP.test(PP)
+    }
+
+    function SP(PP) {
+      return "object" === typeof PP && null !== PP && ("earth" === PP.type || Object.entries(PP).every((PP => {
+        let [JP, RP] = PP;
+        return "type" === JP || sP(RP)
+      })))
+    }
+    const GP = /(?:src|image|image-set|cross-fade)\(/i,
+      lP = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
+      wP = /url\(/gi,
+      IP = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
+      gP = new Set([...IP.map((PP => new URL(PP).origin)), "https://fonts.gstatic.com"]),
+      jP = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
+
+    function vP(PP) {
+      var JP, RP;
+      if (PP.includes("\\") || GP.test(PP)) return !0;
+      const AP = [...PP.matchAll(lP)];
+      return AP.length !== (null !== (JP = null === (RP = PP.match(wP)) || void 0 === RP ? void 0 : RP.length) && void 0 !== JP ? JP : 0) || !AP.every((PP => {
+        var JP, RP, AP;
+        let {
+          groups: fP
+        } = PP;
+        return function(PP) {
+          try {
+            return IP.every((JP => {
+              const RP = new URL(PP, JP);
+              return "data:" === RP.protocol || gP.has(RP.origin) || jP.has(RP.href)
+            }))
+          } catch {
+            return !1
+          }
+        }(null !== (JP = null !== (RP = null !== (AP = null === fP || void 0 === fP ? void 0 : fP.doubleQuoted) && void 0 !== AP ? AP : null === fP || void 0 === fP ? void 0 : fP.singleQuoted) && void 0 !== RP ? RP : null === fP || void 0 === fP ? void 0 : fP.unquoted) && void 0 !== JP ? JP : "")
+      }))
+    }
+
+    function yP(PP) {
+      var JP, RP, AP, fP, GP, lP, wP;
+      const IP = [...Object.values(null !== (JP = PP.textureOverrides) && void 0 !== JP ? JP : {}), ...Object.values(null !== (RP = PP.modelOverrides) && void 0 !== RP ? RP : {})],
+        gP = [...Object.values(null !== (AP = null === (fP = PP.customCss) || void 0 === fP ? void 0 : fP.fontFaces) && void 0 !== AP ? AP : {}), ...Object.values(null !== (GP = null === (lP = PP.customCss) || void 0 === lP ? void 0 : lP.classStyles) && void 0 !== GP ? GP : {})].flatMap((PP => Object.values(null !== PP && void 0 !== PP ? PP : {})));
+      return !IP.every(sP) || !Object.values(null !== (wP = PP.skyBoxes) && void 0 !== wP ? wP : {}).every(SP) || gP.some((PP => "string" === typeof PP && vP(PP)))
+    }
+
+    function zP(PP, JP) {
+      if (null === PP || "player" === JP || !yP(PP)) return PP;
+      const RP = {
+        ...PP
+      };
+      return PP.textureOverrides && (RP.textureOverrides = xP(PP.textureOverrides, sP, "texture")), PP.modelOverrides && (RP.modelOverrides = xP(PP.modelOverrides, sP, "model")), PP.skyBoxes && (RP.skyBoxes = xP(PP.skyBoxes, SP, "sky")), PP.customCss && (RP.customCss = function(PP) {
+        const JP = PP => xP(PP, (PP => "string" === typeof PP && !vP(PP)), "CSS"),
+          {
+            fontFaces: RP,
+            classStyles: AP
+          } = pP(PP) ? PP : {},
+          fP = {};
+        for (const [sP, SP] of Object.entries(pP(AP) ? AP : {})) fP[sP] = JP(SP);
+        return {
+          fontFaces: (Array.isArray(RP) ? RP : []).map(JP),
+          classStyles: fP
+        }
+      }(PP.customCss)), RP
+    }
+
+    function pP(PP) {
+      return "object" === typeof PP && null !== PP && !Array.isArray(PP)
+    }
+
+    function xP(PP, JP, RP) {
+      const AP = Object.entries(pP(PP) ? PP : {}),
+        fP = AP.filter((PP => {
+          let [, RP] = PP;
+          return !JP(RP)
+        }));
+      if (fP.length > 0) {
+        const PP = fP.map((PP => {
+          let [JP] = PP;
+          return JP
+        }));
+        console.warn(`Ignoring a custom game texture pack's ${RP} files that name another site: ${PP.join(", ")}`)
+      }
+      return Object.fromEntries(AP.filter((PP => {
+        let [, RP] = PP;
+        return JP(RP)
+      })))
+    }
+  },
+  58640: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => yP,
+      d: () => HP,
+      f: () => LP
+    });
+    var AP = RP(779),
+      fP = RP(2780),
+      sP = RP(5402),
+      SP = RP(5418),
+      GP = RP(37329),
+      lP = RP(37323),
+      wP = RP(58638),
+      IP = RP(45365),
+      gP = RP(45343),
+      jP = RP(7129);
+    const vP = {
+      pack: null,
+      gameSource: null
+    };
+    class yP {
+      constructor(PP) {
+        this.host = PP, this.ready = void 0, this.state = vP, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.Yy = !1, (0, SP.m)(), this.ready = this.readStored()
+      }
+      readyWithin(PP) {
+        return Promise.race([this.ready, new Promise((JP => {
+          setTimeout(JP, PP)
+        }))])
+      }
+      current() {
+        return this.state
+      }
+      playerState() {
+        return {
+          pack: this.playerPack,
+          gameSource: null
         }
       }
-      return null
-    }
-    const wx = "has a Draco stream whose counts don't match its accessors",
-      Nx = "has a Draco stream too old to decode: export it again";
-
-    function lx(xx) {
-      var px;
-      return null !== (px = xx.name) && void 0 !== px ? px : xx.fromFolderName || xx.id
-    }
-
-    function Ix(xx, px, gx) {
-      return `Texture pack "${xx}": model "${px}" was not loaded because it ${gx}. The default model is used instead.`
-    }
-
-    function cx(xx, px, gx) {
-      let {
-        strictDraco: Ux = !1
-      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const bx = {};
-      for (const [Fx, fx] of Object.entries(px)) {
-        let px;
-        if (fx.startsWith("data:")) try {
-          const xx = new Uint8Array((0, Px.p)(fx));
-          if (px = (0, Zx.b)(xx), null === px) {
-            const {
-              json: gx,
-              bin: Zx
-            } = (0, Px.w)(xx);
-            px = ax(gx, Zx, Ux)
-          }
-        } catch {
-          px = "is not a binary glTF 2.0 file"
-        } else px = "loads data from outside the file";
-        px && (bx[Fx] = px, gx && console.warn(Ix(xx, Fx, px)))
+      onPlayerPackChange(PP) {
+        return this.ownListeners.add(PP), () => {
+          this.ownListeners.delete(PP)
+        }
       }
-      return bx
+      isUsingCustomGameTexturePack(PP) {
+        return (0, gP.g)(this.state, PP)
+      }
+      setGamePackConfirm(PP) {
+        this.confirmGamePack = PP
+      }
+      subscribe(PP) {
+        return this.listeners.set(PP, null), this.ready.then((() => {
+          this.deliver(PP)
+        })), () => {
+          this.listeners.delete(PP)
+        }
+      }
+      async setPlayerPack(PP) {
+        const JP = pP(PP) ? null : PP;
+        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(JP), this.change({
+          pack: JP,
+          gameSource: null
+        }, !1);
+        const RP = await this.storePlayerPack(JP);
+        return RP && this.announce(), RP
+      }
+      async packForGame(PP, JP, RP) {
+        let fP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
+        await this.readyWithin(Math.max(0, (null !== RP && void 0 !== RP ? RP : performance.now() + IP.d) - performance.now()));
+        const sP = ++this.picks,
+          SP = () => this.Yy || this.picks !== sP || !fP(),
+          GP = () => {
+            this.Yy || this.picks !== sP || fP() || this.usePlayerPack()
+          },
+          lP = (0, AP.o)(PP) ? (0, AP.u)(PP) : null;
+        if (null === lP) return void this.usePlayerPack();
+        let gP = null,
+          vP = null;
+        const yP = function(PP) {
+          let JP;
+          const RP = new Promise(((RP, AP) => {
+            JP = setTimeout((() => {
+              AP(new Error(`no answer in ${PP} ms`))
+            }), PP)
+          }));
+          return RP.catch((() => {})), {
+            passed: RP,
+            clear: () => {
+              clearTimeout(JP)
+            }
+          }
+        }(2e4);
+        try {
+          const PP = await Promise.race([JP.packKey(lP), yP.passed]);
+          if (null !== PP && this.onGamePack && this.state.gameSource === PP) return void GP();
+          if (null !== PP && PP === this.skippedKey) return void(this.Yy || this.picks !== sP || this.usePlayerPack());
+          gP = null === PP ? null : await Promise.race([zP(lP, PP, JP), yP.passed])
+        } catch (LP) {
+          const PP = !this.Yy && this.picks === sP && this.holdsOtherGamePack(lP);
+          this.host.warn(`the texture pack of ${lP} didn't load: ${PP?"the player's own shows":"the pack in play stays"}`, LP), PP && this.usePlayerPack(), GP(), vP = {
+            error: LP
+          }
+        } finally {
+          yP.clear()
+        }
+        if (null !== vP) return void(SP() || this.isUsingCustomGameTexturePack(lP) || !await this.retryAfterFailure(lP, vP.error) || SP() || await this.packForGame(PP, JP, void 0, fP));
+        if (SP()) return void GP();
+        null !== gP && (0, wP.h)(gP.pack) && (this.host.warn(`the texture pack of ${lP} names files on other sites: the player's own shows`, null), gP = null);
+        const pP = null !== gP && null !== this.playerPack && (0, jP.b)(gP.pack, this.playerPack),
+          xP = null === gP || pP || await this.confirmed(gP.pack, lP) ? null : gP.key;
+        SP() ? GP() : (null !== xP && (this.skippedKey = xP, gP = null), null === gP ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
+          pack: gP.pack,
+          gameSource: gP.key
+        }, !0)))
+      }
+      endGamePack() {
+        this.picks++, this.usePlayerPack()
+      }
+      holdsOtherGamePack(PP) {
+        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(PP)
+      }
+      async confirmed(PP, JP) {
+        const RP = this.confirmGamePack;
+        if (null === RP) return !0;
+        try {
+          return await RP(PP, JP)
+        } catch (AP) {
+          return this.host.warn(`the texture pack prompt of ${JP} failed: the pack is skipped`, AP), !1
+        }
+      }
+      async retryAfterFailure(PP, JP) {
+        var RP;
+        const AP = null === (RP = this.confirmGamePack) || void 0 === RP ? void 0 : RP.failed;
+        if (void 0 === AP) return !1;
+        try {
+          return await AP(PP, JP)
+        } catch (JP) {
+          return this.host.warn(`the texture pack failure prompt of ${PP} failed: the pack is skipped`, JP), !1
+        }
+      }
+      async readPlayerPack() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        if (null !== PP && this.ownAnnouncements.delete(PP)) return;
+        await this.ready;
+        const JP = this.ownChanges;
+        let RP;
+        try {
+          RP = await this.host.store.getItem(SP.c, !0)
+        } catch (fP) {
+          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", fP)
+        }
+        if (this.Yy || this.ownChanges !== JP) return;
+        const AP = xP(RP);
+        (0, jP.c)(AP, this.playerPack) || (this.ownChanges++, this.setOwn(AP), this.onGamePack || this.change({
+          pack: AP,
+          gameSource: null
+        }, !1))
+      }
+      joinedWithout() {
+        this.picks++
+      }
+      dispose() {
+        this.Yy = !0, this.listeners.clear()
+      }
+      async readStored() {
+        const {
+          store: PP,
+          warn: JP
+        } = this.host;
+        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, lP.f)(PP, !0, (PP => {
+          JP("the custom game's texture pack wasn't removed from storage", PP)
+        })).then((PP => {
+          this.takeOneShot(PP)
+        }), (PP => {
+          JP("the custom game's texture pack didn't read: the player's own shows", PP)
+        })), PP.getItem(SP.c, !0).then((PP => {
+          this.takeStoredOwn(PP)
+        }), (PP => {
+          JP("the stored texture pack didn't read: the default pack shows", PP), this.takeStoredOwn(null)
+        }))]), this.update()
+      }
+      takeOneShot(PP) {
+        var JP;
+        null === PP || this.Yy || this.changes > 0 || this.picks > 0 || ((0, wP.h)(PP.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
+          pack: PP.pack,
+          gameSource: null !== (JP = PP.source) && void 0 !== JP ? JP : ""
+        }))
+      }
+      takeStoredOwn(PP) {
+        if (this.playerPicked || this.Yy) return;
+        if (this.ownChanges++, this.setOwn(xP(PP)), this.onGamePack) return;
+        const JP = {
+          pack: this.playerPack,
+          gameSource: null
+        };
+        0 === this.changes ? this.state = JP : this.change(JP, !1)
+      }
+      async update() {
+        const PP = this.playerPack,
+          JP = null === PP || void 0 === PP ? void 0 : PP.metaData.id;
+        if (!PP || !JP || !this.host.fetchLatest || JP === fP.e || JP === fP.o.CUSTOM) return;
+        const RP = fP.q[JP];
+        if (void 0 === RP || PP.metaData.version >= RP) return;
+        let AP;
+        try {
+          AP = xP(await this.host.fetchLatest(JP))
+        } catch (sP) {
+          return void this.host.warn(`texture pack ${JP} didn't update to version ${RP}`, sP)
+        }
+        null === AP || this.Yy || this.playerPack !== PP || (this.ownChanges++, this.setOwn(AP), this.onGamePack || this.change({
+          pack: AP,
+          gameSource: null
+        }, !1), await this.storePlayerPack(AP) && this.announce())
+      }
+      announce() {
+        const PP = (0, GP.b)();
+        null !== PP && this.ownAnnouncements.add(PP)
+      }
+      setOwn(PP) {
+        this.playerPack = PP;
+        for (const RP of [...this.ownListeners]) try {
+          RP()
+        } catch (JP) {
+          this.host.warn("a texture pack listener threw", JP)
+        }
+      }
+      usePlayerPack() {
+        this.onGamePack && this.change({
+          pack: this.playerPack,
+          gameSource: null
+        }, !1)
+      }
+      async storePlayerPack(PP) {
+        try {
+          return null === PP ? (await this.host.store.removeItem(SP.c), !0) : await this.host.store.setItem(SP.c, PP)
+        } catch (JP) {
+          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", JP), !1
+        }
+      }
+      change(PP, JP) {
+        if (!this.Yy) {
+          this.changes++, this.onGamePack = JP, this.state = PP;
+          for (const PP of [...this.listeners.keys()]) this.deliver(PP)
+        }
+      }
+      deliver(PP) {
+        if (!this.Yy && this.listeners.has(PP) && this.listeners.get(PP) !== this.state) {
+          this.listeners.set(PP, this.state);
+          try {
+            PP(this.state)
+          } catch (JP) {
+            this.host.warn("a texture pack listener threw", JP)
+          }
+        }
+      }
+    }
+    async function zP(PP, JP, RP) {
+      const AP = (0, lP.b)(await RP.fetchPack(JP));
+      if (null !== AP) return {
+        pack: AP,
+        key: JP
+      };
+      const fP = await RP.packKey(PP);
+      if (null === fP) return null;
+      const sP = (0, lP.b)(await RP.fetchPack(fP));
+      if (null === sP) throw new Error(`no texture pack at ${fP}`);
+      return {
+        pack: sP,
+        key: fP
+      }
     }
 
-    function vx(xx, px) {
-      const gx = Object.keys(px);
-      if (0 === gx.length) return null;
-      if (1 === gx.length) return Ix(xx, gx[0], px[gx[0]]);
-      const Zx = gx.map((xx => `"${xx}" ${px[xx]}`)).join("; ");
-      return `Texture pack "${xx}": ${gx.length} models were not loaded (${Zx}). The default models are used instead.`
+    function pP(PP) {
+      return null === PP || PP.metaData.id === fP.e
+    }
+
+    function xP(PP) {
+      const JP = (0, lP.b)(PP);
+      return pP(JP) ? null : JP
+    }
+    async function LP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sP.c;
+      if (null === PP.pack) return null;
+      const {
+        packAssets: AP
+      } = await Promise.all([RP.e(262), RP.e(58)]).then((() => RP(68465)));
+      return AP(PP, JP)
+    }
+
+    function HP(PP) {
+      const JP = (0, SP.u)();
+      return null === JP ? () => {} : (JP.onmessage = JP => {
+        PP.readPlayerPack((0, GP.c)(JP.data))
+      }, () => {
+        JP.close()
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

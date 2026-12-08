@@ -1,602 +1,803 @@
 export const id = 136;
-export const ids = [136, 141];
+export const ids = [136];
 export const modules = {
-  7025: (xx, px, gx) => {
-    var Zx = gx(7027);
+  7088: (PP, JP, RP) => {
+    function AP(PP) {
+      return AP = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(PP) {
+        return typeof PP
+      } : function(PP) {
+        return PP && "function" == typeof Symbol && PP.constructor === Symbol && PP !== Symbol.prototype ? "symbol" : typeof PP
+      }, AP(PP)
+    }
+    Object.defineProperty(JP, "__esModule", {
+      value: !0
+    }), JP.default = void 0;
+    var fP = gP(RP(1337)),
+      sP = function(PP, JP) {
+        if (!JP && PP && PP.__esModule) return PP;
+        if (null === PP || "object" !== AP(PP) && "function" !== typeof PP) return {
+          default: PP
+        };
+        var RP = IP(JP);
+        if (RP && RP.has(PP)) return RP.get(PP);
+        var fP = {},
+          sP = Object.defineProperty && Object.getOwnPropertyDescriptor;
+        for (var SP in PP)
+          if ("default" !== SP && Object.prototype.hasOwnProperty.call(PP, SP)) {
+            var GP = sP ? Object.getOwnPropertyDescriptor(PP, SP) : null;
+            GP && (GP.get || GP.set) ? Object.defineProperty(fP, SP, GP) : fP[SP] = PP[SP]
+          } fP.default = PP, RP && RP.set(PP, fP);
+        return fP
+      }(RP(71)),
+      SP = gP(RP(7046)),
+      GP = gP(RP(7097)),
+      lP = RP(7099),
+      wP = RP(1536);
 
-    function Px() {}
+    function IP(PP) {
+      if ("function" !== typeof WeakMap) return null;
+      var JP = new WeakMap,
+        RP = new WeakMap;
+      return (IP = function(PP) {
+        return PP ? RP : JP
+      })(PP)
+    }
 
-    function Ux() {}
-    Ux.resetWarningCache = Px, xx.exports = function() {
-      function xx(xx, px, gx, Px, Ux, bx) {
-        if (bx !== Zx) {
-          var Fx = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw Fx.name = "Invariant Violation", Fx
+    function gP(PP) {
+      return PP && PP.__esModule ? PP : {
+        default: PP
+      }
+    }
+
+    function jP(PP, JP) {
+      var RP = "undefined" !== typeof Symbol && PP[Symbol.iterator] || PP["@@iterator"];
+      if (!RP) {
+        if (Array.isArray(PP) || (RP = function(PP, JP) {
+            if (!PP) return;
+            if ("string" === typeof PP) return vP(PP, JP);
+            var RP = Object.prototype.toString.call(PP).slice(8, -1);
+            "Object" === RP && PP.constructor && (RP = PP.constructor.name);
+            if ("Map" === RP || "Set" === RP) return Array.from(PP);
+            if ("Arguments" === RP || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(RP)) return vP(PP, JP)
+          }(PP)) || JP && PP && "number" === typeof PP.length) {
+          RP && (PP = RP);
+          var AP = 0,
+            fP = function() {};
+          return {
+            s: fP,
+            n: function() {
+              return AP >= PP.length ? {
+                done: !0
+              } : {
+                done: !1,
+                value: PP[AP++]
+              }
+            },
+            e: function(PP) {
+              throw PP
+            },
+            f: fP
+          }
+        }
+        throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
+      }
+      var sP, SP = !0,
+        GP = !1;
+      return {
+        s: function() {
+          RP = RP.call(PP)
+        },
+        n: function() {
+          var PP = RP.next();
+          return SP = PP.done, PP
+        },
+        e: function(PP) {
+          GP = !0, sP = PP
+        },
+        f: function() {
+          try {
+            SP || null == RP.return || RP.return()
+          } finally {
+            if (GP) throw sP
+          }
+        }
+      }
+    }
+
+    function vP(PP, JP) {
+      (null == JP || JP > PP.length) && (JP = PP.length);
+      for (var RP = 0, AP = new Array(JP); RP < JP; RP++) AP[RP] = PP[RP];
+      return AP
+    }
+
+    function yP(PP, JP) {
+      for (var RP = 0; RP < JP.length; RP++) {
+        var AP = JP[RP];
+        AP.enumerable = AP.enumerable || !1, AP.configurable = !0, "value" in AP && (AP.writable = !0), Object.defineProperty(PP, AP.key, AP)
+      }
+    }
+
+    function zP(PP, JP) {
+      return zP = Object.setPrototypeOf || function(PP, JP) {
+        return PP.__proto__ = JP, PP
+      }, zP(PP, JP)
+    }
+
+    function pP(PP) {
+      var JP = function() {
+        if ("undefined" === typeof Reflect || !Reflect.construct) return !1;
+        if (Reflect.construct.sham) return !1;
+        if ("function" === typeof Proxy) return !0;
+        try {
+          return Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {}))), !0
+        } catch (PP) {
+          return !1
+        }
+      }();
+      return function() {
+        var RP, fP = LP(PP);
+        if (JP) {
+          var sP = LP(this).constructor;
+          RP = Reflect.construct(fP, arguments, sP)
+        } else RP = fP.apply(this, arguments);
+        return function(PP, JP) {
+          if (JP && ("object" === AP(JP) || "function" === typeof JP)) return JP;
+          if (void 0 !== JP) throw new TypeError("Derived constructors may only return object or undefined");
+          return xP(PP)
+        }(this, RP)
+      }
+    }
+
+    function xP(PP) {
+      if (void 0 === PP) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
+      return PP
+    }
+
+    function LP(PP) {
+      return LP = Object.setPrototypeOf ? Object.getPrototypeOf : function(PP) {
+        return PP.__proto__ || Object.getPrototypeOf(PP)
+      }, LP(PP)
+    }
+
+    function HP(PP, JP, RP) {
+      return JP in PP ? Object.defineProperty(PP, JP, {
+        value: RP,
+        enumerable: !0,
+        configurable: !0,
+        writable: !0
+      }) : PP[JP] = RP, PP
+    }
+    var ZP = {
+        orientation: {
+          horizontal: {
+            dimension: "width",
+            direction: "left",
+            reverseDirection: "right",
+            coordinate: "x"
+          },
+          vertical: {
+            dimension: "height",
+            direction: "top",
+            reverseDirection: "bottom",
+            coordinate: "y"
+          }
+        }
+      },
+      nP = function(PP) {
+        ! function(PP, JP) {
+          if ("function" !== typeof JP && null !== JP) throw new TypeError("Super expression must either be null or a function");
+          Object.defineProperty(PP, "prototype", {
+            value: Object.create(JP && JP.prototype, {
+              constructor: {
+                value: PP,
+                writable: !0,
+                configurable: !0
+              }
+            }),
+            writable: !1
+          }), JP && zP(PP, JP)
+        }(SP, PP);
+        var JP, RP, AP, sP = pP(SP);
+
+        function SP(PP, JP) {
+          var RP;
+          return function(PP, JP) {
+            if (!(PP instanceof JP)) throw new TypeError("Cannot call a class as a function")
+          }(this, SP), HP(xP(RP = sP.call(this, PP, JP)), "handleFormat", (function(PP) {
+            var JP = RP.props.format;
+            return JP ? JP(PP) : PP
+          })), HP(xP(RP), "handleUpdate", (function() {
+            if (RP.slider) {
+              var PP = RP.props.orientation,
+                JP = (0, lP.capitalize)(ZP.orientation[PP].dimension),
+                AP = RP.slider["offset".concat(JP)],
+                fP = RP.handle["offset".concat(JP)];
+              RP.setState({
+                limit: AP - fP,
+                grab: fP / 2
+              })
+            }
+          })), HP(xP(RP), "handleStart", (function(PP) {
+            var JP = RP.props.onChangeStart;
+            document.addEventListener("mousemove", RP.handleDrag), document.addEventListener("mouseup", RP.handleEnd), RP.setState({
+              active: !0
+            }, (function() {
+              JP && JP(PP)
+            }))
+          })), HP(xP(RP), "handleDrag", (function(PP) {
+            PP.stopPropagation();
+            var JP = RP.props.onChange,
+              AP = PP.target,
+              fP = AP.className,
+              sP = AP.classList,
+              SP = AP.dataset;
+            if (JP && "rangeslider__labels" !== fP) {
+              var GP = RP.position(PP);
+              sP && sP.contains("rangeslider__label-item") && SP.value && (GP = parseFloat(SP.value)), JP && JP(GP, PP)
+            }
+          })), HP(xP(RP), "handleEnd", (function(PP) {
+            var JP = RP.props.onChangeComplete;
+            RP.setState({
+              active: !1
+            }, (function() {
+              JP && JP(PP)
+            })), document.removeEventListener("mousemove", RP.handleDrag), document.removeEventListener("mouseup", RP.handleEnd)
+          })), HP(xP(RP), "handleKeyDown", (function(PP) {
+            PP.preventDefault();
+            var JP, AP = PP.keyCode,
+              fP = RP.props,
+              sP = fP.value,
+              SP = fP.min,
+              GP = fP.max,
+              lP = fP.step,
+              wP = fP.onChange;
+            switch (AP) {
+              case 38:
+              case 39:
+                JP = sP + lP > GP ? GP : sP + lP, wP && wP(JP, PP);
+                break;
+              case 37:
+              case 40:
+                JP = sP - lP < SP ? SP : sP - lP, wP && wP(JP, PP)
+            }
+          })), HP(xP(RP), "getPositionFromValue", (function(PP) {
+            var JP = RP.state.limit,
+              AP = RP.props,
+              fP = AP.min,
+              sP = (PP - fP) / (AP.max - fP);
+            return Math.round(sP * JP)
+          })), HP(xP(RP), "getValueFromPosition", (function(PP) {
+            var JP = RP.state.limit,
+              AP = RP.props,
+              fP = AP.orientation,
+              sP = AP.min,
+              SP = AP.max,
+              GP = AP.step,
+              wP = (0, lP.clamp)(PP, 0, JP) / (JP || 1),
+              IP = GP * Math.round(wP * (SP - sP) / GP),
+              gP = "horizontal" === fP ? IP + sP : SP - IP;
+            return (0, lP.clamp)(gP, sP, SP)
+          })), HP(xP(RP), "position", (function(PP) {
+            var JP = RP.state.grab,
+              AP = RP.props,
+              fP = AP.orientation,
+              sP = AP.reverse,
+              SP = RP.slider,
+              GP = ZP.orientation[fP].coordinate,
+              wP = sP ? ZP.orientation[fP].reverseDirection : ZP.orientation[fP].direction,
+              IP = "client".concat((0, lP.capitalize)(GP)),
+              gP = PP.touches ? PP.touches[0][IP] : PP[IP],
+              jP = SP.getBoundingClientRect()[wP],
+              vP = sP ? jP - gP - JP : gP - jP - JP;
+            return RP.getValueFromPosition(vP)
+          })), HP(xP(RP), "coordinates", (function(PP) {
+            var JP = RP.state,
+              AP = JP.limit,
+              fP = JP.grab,
+              sP = RP.props.orientation,
+              SP = RP.getValueFromPosition(PP),
+              GP = RP.getPositionFromValue(SP),
+              lP = "horizontal" === sP ? GP + fP : GP;
+            return {
+              fill: "horizontal" === sP ? lP : AP - lP,
+              handle: lP,
+              label: lP
+            }
+          })), HP(xP(RP), "renderLabels", (function(PP) {
+            return (0, wP.jsx)("ul", {
+              ref: function(PP) {
+                RP.labels = PP
+              },
+              className: (0, fP.default)("rangeslider__labels"),
+              children: PP
+            })
+          })), RP.state = {
+            active: !1,
+            limit: 0,
+            grab: 0
+          }, RP
+        }
+        return JP = SP, (RP = [{
+          key: "componentDidMount",
+          value: function() {
+            this.handleUpdate(), new GP.default(this.handleUpdate).observe(this.slider)
+          }
+        }, {
+          key: "render",
+          value: function() {
+            var PP = this,
+              JP = this.props,
+              RP = JP.value,
+              AP = JP.orientation,
+              sP = JP.className,
+              SP = JP.tooltip,
+              GP = JP.reverse,
+              lP = JP.labels,
+              IP = JP.min,
+              gP = JP.max,
+              vP = JP.handleLabel,
+              yP = this.state.active,
+              zP = ZP.orientation[AP].dimension,
+              pP = GP ? ZP.orientation[AP].reverseDirection : ZP.orientation[AP].direction,
+              xP = this.getPositionFromValue(RP),
+              LP = this.coordinates(xP),
+              nP = HP({}, zP, "".concat(LP.fill, "px")),
+              DP = HP({}, pP, "".concat(LP.handle, "px")),
+              TP = SP && yP,
+              hP = [],
+              aP = Object.keys(lP);
+            if (aP.length > 0) {
+              var YP, iP = jP(aP = aP.sort((function(PP, JP) {
+                return GP ? PP - JP : JP - PP
+              })));
+              try {
+                for (iP.s(); !(YP = iP.n()).done;) {
+                  var WP = YP.value,
+                    mP = this.getPositionFromValue(WP),
+                    OP = this.coordinates(mP),
+                    rP = HP({}, pP, "".concat(OP.label, "px"));
+                  hP.push((0, wP.jsx)("li", {
+                    className: (0, fP.default)("rangeslider__label-item"),
+                    "data-value": WP,
+                    onMouseDown: this.handleDrag,
+                    onTouchStart: this.handleStart,
+                    onTouchEnd: this.handleEnd,
+                    style: rP,
+                    children: this.props.labels[WP]
+                  }, WP))
+                }
+              } catch (XP) {
+                iP.e(XP)
+              } finally {
+                iP.f()
+              }
+            }
+            return (0, wP.jsxs)("div", {
+              ref: function(JP) {
+                PP.slider = JP
+              },
+              className: (0, fP.default)("rangeslider", "rangeslider-".concat(AP), {
+                "rangeslider-reverse": GP
+              }, sP),
+              onMouseDown: this.handleDrag,
+              onMouseUp: this.handleEnd,
+              onTouchStart: this.handleStart,
+              onTouchEnd: this.handleEnd,
+              "aria-valuemin": IP,
+              "aria-valuemax": gP,
+              "aria-valuenow": RP,
+              "aria-orientation": AP,
+              children: [(0, wP.jsx)("div", {
+                className: "rangeslider__fill",
+                style: nP
+              }), (0, wP.jsxs)("div", {
+                ref: function(JP) {
+                  PP.handle = JP
+                },
+                className: "rangeslider__handle",
+                onMouseDown: this.handleStart,
+                onTouchMove: this.handleDrag,
+                onTouchEnd: this.handleEnd,
+                onKeyDown: this.handleKeyDown,
+                style: DP,
+                tabIndex: 0,
+                children: [TP && (0, wP.jsx)("div", {
+                  ref: function(JP) {
+                    PP.tooltip = JP
+                  },
+                  className: "rangeslider__handle-tooltip",
+                  children: (0, wP.jsx)("span", {
+                    children: this.handleFormat(RP)
+                  })
+                }), (0, wP.jsx)("div", {
+                  className: "rangeslider__handle-label",
+                  children: vP
+                })]
+              }), lP && this.renderLabels(hP)]
+            })
+          }
+        }]) && yP(JP.prototype, RP), AP && yP(JP, AP), Object.defineProperty(JP, "prototype", {
+          writable: !1
+        }), SP
+      }(sP.Component);
+    HP(nP, "propTypes", {
+      min: SP.default.number,
+      max: SP.default.number,
+      step: SP.default.number,
+      value: SP.default.number,
+      orientation: SP.default.string,
+      tooltip: SP.default.bool,
+      reverse: SP.default.bool,
+      labels: SP.default.object,
+      handleLabel: SP.default.string,
+      format: SP.default.func,
+      onChangeStart: SP.default.func,
+      onChange: SP.default.func,
+      onChangeComplete: SP.default.func
+    }), HP(nP, "defaultProps", {
+      min: 0,
+      max: 100,
+      step: 1,
+      value: 0,
+      orientation: "horizontal",
+      tooltip: !0,
+      reverse: !1,
+      labels: {},
+      handleLabel: ""
+    });
+    var DP = nP;
+    JP.default = DP
+  },
+  7079: (PP, JP, RP) => {
+    var AP;
+    JP.d = void 0;
+    var fP = ((AP = RP(7088)) && AP.__esModule ? AP : {
+      default: AP
+    }).default;
+    JP.d = fP
+  },
+  7099: (PP, JP) => {
+    Object.defineProperty(JP, "__esModule", {
+      value: !0
+    }), JP.capitalize = function(PP) {
+      return PP.charAt(0).toUpperCase() + PP.substr(1)
+    }, JP.clamp = function(PP, JP, RP) {
+      return Math.min(Math.max(PP, JP), RP)
+    }
+  },
+  7052: (PP, JP, RP) => {
+    var AP = RP(7059);
+
+    function fP() {}
+
+    function sP() {}
+    sP.resetWarningCache = fP, PP.exports = function() {
+      function PP(PP, JP, RP, fP, sP, SP) {
+        if (SP !== AP) {
+          var GP = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw GP.name = "Invariant Violation", GP
         }
       }
 
-      function px() {
-        return xx
+      function JP() {
+        return PP
       }
-      xx.isRequired = xx;
-      var gx = {
-        array: xx,
-        bigint: xx,
-        bool: xx,
-        func: xx,
-        number: xx,
-        object: xx,
-        string: xx,
-        symbol: xx,
-        any: xx,
-        arrayOf: px,
-        element: xx,
-        elementType: xx,
-        instanceOf: px,
-        node: xx,
-        objectOf: px,
-        oneOf: px,
-        oneOfType: px,
-        shape: px,
-        exact: px,
-        checkPropTypes: Ux,
-        resetWarningCache: Px
+      PP.isRequired = PP;
+      var RP = {
+        array: PP,
+        bigint: PP,
+        bool: PP,
+        func: PP,
+        number: PP,
+        object: PP,
+        string: PP,
+        symbol: PP,
+        any: PP,
+        arrayOf: JP,
+        element: PP,
+        elementType: PP,
+        instanceOf: JP,
+        node: PP,
+        objectOf: JP,
+        oneOf: JP,
+        oneOfType: JP,
+        shape: JP,
+        exact: JP,
+        checkPropTypes: sP,
+        resetWarningCache: fP
       };
-      return gx.PropTypes = gx, gx
+      return RP.PropTypes = RP, RP
     }
   },
-  7019: (xx, px, gx) => {
-    xx.exports = gx(7025)()
+  7046: (PP, JP, RP) => {
+    PP.exports = RP(7052)()
   },
-  7027: xx => {
-    xx.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7059: PP => {
+    PP.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  7090: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => kx,
-      g: () => zx
+  7097: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      default: () => hP
     });
-    var Zx = gx(74),
-      Px = gx(1770),
-      Ux = gx(1429),
-      bx = gx(110),
-      Fx = gx(5164),
-      fx = gx(1526);
+    var AP = function() {
+        if ("undefined" !== typeof Map) return Map;
 
-    function zx() {
-      return !(0, bx.isMobile)()
-    }
-
-    function kx(xx) {
-      let {
-        disabled: px,
-        openFolderPicker: gx,
-        onFiles: bx
-      } = xx;
-      const {
-        t: kx
-      } = (0, Ux.D)(), sx = (0, Zx.useRef)(null);
-      return (0, fx.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, fx.jsx)("input", {
-          ref: sx,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(xx) {
-            const px = Array.from(xx.target.files);
-            xx.target.value = "", bx(px)
+        function PP(PP, JP) {
+          var RP = -1;
+          return PP.some((function(PP, AP) {
+            return PP[0] === JP && (RP = AP, !0)
+          })), RP
+        }
+        return function() {
+          function JP() {
+            this.__entries__ = []
           }
-        }), zx() && (0, fx.jsx)(Px.g, {
-          disabled: px,
-          onClick: gx,
-          children: kx("general:chooseFolder")
-        }), (0, fx.jsx)(Px.g, {
-          disabled: px,
-          onClick: () => {
-            (0, Fx.f)(sx.current)
-          },
-          children: kx("general:chooseZip")
-        })]
-      })
+          return Object.defineProperty(JP.prototype, "size", {
+            get: function() {
+              return this.__entries__.length
+            },
+            enumerable: !0,
+            configurable: !0
+          }), JP.prototype.get = function(JP) {
+            var RP = PP(this.__entries__, JP),
+              AP = this.__entries__[RP];
+            return AP && AP[1]
+          }, JP.prototype.set = function(JP, RP) {
+            var AP = PP(this.__entries__, JP);
+            ~AP ? this.__entries__[AP][1] = RP : this.__entries__.push([JP, RP])
+          }, JP.prototype.delete = function(JP) {
+            var RP = this.__entries__,
+              AP = PP(RP, JP);
+            ~AP && RP.splice(AP, 1)
+          }, JP.prototype.has = function(JP) {
+            return !!~PP(this.__entries__, JP)
+          }, JP.prototype.clear = function() {
+            this.__entries__.splice(0)
+          }, JP.prototype.forEach = function(PP, JP) {
+            void 0 === JP && (JP = null);
+            for (var RP = 0, AP = this.__entries__; RP < AP.length; RP++) {
+              var fP = AP[RP];
+              PP.call(JP, fP[1], fP[0])
+            }
+          }, JP
+        }()
+      }(),
+      fP = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
+      sP = "undefined" !== typeof RP.g && RP.g.Math === Math ? RP.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
+      SP = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(sP) : function(PP) {
+        return setTimeout((function() {
+          return PP(Date.now())
+        }), 1e3 / 60)
+      };
+    var GP = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
+      lP = "undefined" !== typeof MutationObserver,
+      wP = function() {
+        function PP() {
+          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(PP, JP) {
+            var RP = !1,
+              AP = !1,
+              fP = 0;
+
+            function sP() {
+              RP && (RP = !1, PP()), AP && lP()
+            }
+
+            function GP() {
+              SP(sP)
+            }
+
+            function lP() {
+              var PP = Date.now();
+              if (RP) {
+                if (PP - fP < 2) return;
+                AP = !0
+              } else RP = !0, AP = !1, setTimeout(GP, JP);
+              fP = PP
+            }
+            return lP
+          }(this.refresh.bind(this), 20)
+        }
+        return PP.prototype.addObserver = function(PP) {
+          ~this.observers_.indexOf(PP) || this.observers_.push(PP), this.connected_ || this.connect_()
+        }, PP.prototype.removeObserver = function(PP) {
+          var JP = this.observers_,
+            RP = JP.indexOf(PP);
+          ~RP && JP.splice(RP, 1), !JP.length && this.connected_ && this.disconnect_()
+        }, PP.prototype.refresh = function() {
+          this.updateObservers_() && this.refresh()
+        }, PP.prototype.updateObservers_ = function() {
+          var PP = this.observers_.filter((function(PP) {
+            return PP.gatherActive(), PP.hasActive()
+          }));
+          return PP.forEach((function(PP) {
+            return PP.broadcastActive()
+          })), PP.length > 0
+        }, PP.prototype.connect_ = function() {
+          fP && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), lP ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
+            attributes: !0,
+            childList: !0,
+            characterData: !0,
+            subtree: !0
+          })) : (document.addEventListener("DOMSubtreeModified", this.refresh), this.mutationEventsAdded_ = !0), this.connected_ = !0)
+        }, PP.prototype.disconnect_ = function() {
+          fP && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
+        }, PP.prototype.onTransitionEnd_ = function(PP) {
+          var JP = PP.propertyName,
+            RP = void 0 === JP ? "" : JP;
+          GP.some((function(PP) {
+            return !!~RP.indexOf(PP)
+          })) && this.refresh()
+        }, PP.getInstance = function() {
+          return this.instance_ || (this.instance_ = new PP), this.instance_
+        }, PP.instance_ = null, PP
+      }(),
+      IP = function(PP, JP) {
+        for (var RP = 0, AP = Object.keys(JP); RP < AP.length; RP++) {
+          var fP = AP[RP];
+          Object.defineProperty(PP, fP, {
+            value: JP[fP],
+            enumerable: !1,
+            writable: !1,
+            configurable: !0
+          })
+        }
+        return PP
+      },
+      gP = function(PP) {
+        return PP && PP.ownerDocument && PP.ownerDocument.defaultView || sP
+      },
+      jP = LP(0, 0, 0, 0);
+
+    function vP(PP) {
+      return parseFloat(PP) || 0
     }
-  },
-  8673: (xx, px, gx) => {
-    gx.d(px, {
-      b: () => Fx,
-      c: () => fx
-    });
-    var Zx = gx(1693),
-      Px = gx(7083),
-      Ux = gx(1526);
-    const bx = {
-      strict: "shaderPack:variantStrict",
-      nonStrict: "shaderPack:variantNonStrict",
-      terrain: "shaderPack:variantTerrain",
-      liquid: "shaderPack:variantLiquid",
-      model: "shaderPack:variantModel",
-      sky: "shaderPack:variantSky"
+
+    function yP(PP) {
+      for (var JP = [], RP = 1; RP < arguments.length; RP++) JP[RP - 1] = arguments[RP];
+      return JP.reduce((function(JP, RP) {
+        return JP + vP(PP["border-" + RP + "-width"])
+      }), 0)
+    }
+
+    function zP(PP) {
+      var JP = PP.clientWidth,
+        RP = PP.clientHeight;
+      if (!JP && !RP) return jP;
+      var AP = gP(PP).getComputedStyle(PP),
+        fP = function(PP) {
+          for (var JP = {}, RP = 0, AP = ["top", "right", "bottom", "left"]; RP < AP.length; RP++) {
+            var fP = AP[RP],
+              sP = PP["padding-" + fP];
+            JP[fP] = vP(sP)
+          }
+          return JP
+        }(AP),
+        sP = fP.left + fP.right,
+        SP = fP.top + fP.bottom,
+        GP = vP(AP.width),
+        lP = vP(AP.height);
+      if ("border-box" === AP.boxSizing && (Math.round(GP + sP) !== JP && (GP -= yP(AP, "left", "right") + sP), Math.round(lP + SP) !== RP && (lP -= yP(AP, "top", "bottom") + SP)), ! function(PP) {
+          return PP === gP(PP).document.documentElement
+        }(PP)) {
+        var wP = Math.round(GP + sP) - JP,
+          IP = Math.round(lP + SP) - RP;
+        1 !== Math.abs(wP) && (GP -= wP), 1 !== Math.abs(IP) && (lP -= IP)
+      }
+      return LP(fP.left, fP.top, GP, lP)
+    }
+    var pP = "undefined" !== typeof SVGGraphicsElement ? function(PP) {
+      return PP instanceof gP(PP).SVGGraphicsElement
+    } : function(PP) {
+      return PP instanceof gP(PP).SVGElement && "function" === typeof PP.getBBox
     };
 
-    function Fx(xx) {
-      let {
-        diagnostics: px,
-        more: gx = 0,
-        t: Zx
-      } = xx;
-      return (0, Ux.jsxs)("ul", {
-        className: "ShaderPackDiagnostics",
-        children: [px.map(((xx, px) => {
-          const gx = (0, Px.h)(xx),
-            Fx = function(xx, px) {
-              const gx = (0, Px.e)(null !== xx && void 0 !== xx ? xx : []);
-              if (0 === gx.length) return null;
-              return gx.map((xx => xx.map((xx => px(bx[xx]))).join(", "))).join("; ")
-            }(xx.variants, Zx);
-          return (0, Ux.jsxs)("li", {
-            children: [gx && (0, Ux.jsx)("span", {
-              className: "ShaderPackDiagnosticLocation",
-              children: gx
-            }), xx.message, Fx && (0, Ux.jsx)("span", {
-              className: "ShaderPackDiagnosticVariants",
-              children: Zx("shaderPack:onlyIn", {
-                variants: Fx
-              })
-            })]
-          }, px)
-        })), gx > 0 && (0, Ux.jsx)("li", {
-          children: Zx("shaderPack:moreErrors", {
-            count: String(gx)
-          })
-        })]
-      })
+    function xP(PP) {
+      return fP ? pP(PP) ? function(PP) {
+        var JP = PP.getBBox();
+        return LP(0, 0, JP.width, JP.height)
+      }(PP) : zP(PP) : jP
     }
 
-    function fx(xx) {
-      let {
-        className: px,
-        label: gx,
-        diagnostics: Px,
-        t: bx
-      } = xx;
-      return 0 === Px.length ? null : (0, Ux.jsxs)(Ux.Fragment, {
-        children: [(0, Ux.jsxs)("div", {
-          className: px,
-          children: [(0, Ux.jsx)(Zx.b, {
-            name: "triangle-exclamation"
-          }), " ", bx(gx)]
-        }), (0, Ux.jsx)(Fx, {
-          diagnostics: Px,
-          t: bx
-        })]
-      })
-    }
-  },
-  8682: (xx, px, gx) => {
-    gx.d(px, {
-      b: () => lx,
-      d: () => Ix
-    });
-    var Zx = gx(74),
-      Px = gx(1352),
-      Ux = gx.n(Px),
-      bx = gx(7013),
-      Fx = gx(1780),
-      fx = gx(1693),
-      zx = gx(1429),
-      kx = gx(8687),
-      sx = gx(5217),
-      ax = gx(7083),
-      wx = gx(7090),
-      Nx = gx(1526);
-
-    function lx(xx) {
-      let {
-        busy: px,
-        disabled: gx,
-        onFiles: Zx
-      } = xx;
-      const {
-        t: Px
-      } = (0, zx.D)(), {
-        getRootProps: kx,
-        getInputProps: sx,
-        isDragActive: ax,
-        open: lx
-      } = (0, bx.d)({
-        onDrop: Zx,
-        noClick: !0,
-        noKeyboard: !0,
-        useFsAccessApi: !1,
-        disabled: gx
-      });
-      return (0, Nx.jsxs)("div", {
-        ...kx({
-          className: Ux()("ShaderPackDropZone", {
-            ActiveDrag: ax,
-            Disabled: gx
-          })
-        }),
-        children: [(0, Nx.jsx)("input", {
-          ...sx({
-            webkitdirectory: "true"
-          })
-        }), px && (0, Nx.jsx)(Fx.e, {}), !px && (0, Nx.jsxs)(Nx.Fragment, {
-          children: [(0, Nx.jsx)("div", {
-            className: "ShaderPackDropZoneIcon",
-            children: (0, Nx.jsx)(fx.b, {
-              name: "up-from-bracket"
-            })
-          }), (0, Nx.jsx)("div", {
-            className: "ShaderPackDropZoneInstructions",
-            children: Px((0, wx.g)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-          }), (0, Nx.jsx)(wx.d, {
-            disabled: gx,
-            openFolderPicker: lx,
-            onFiles: Zx
-          })]
-        })]
-      })
-    }
-
-    function Ix(xx) {
-      const {
-        t: px
-      } = (0, zx.D)(), [gx, Px] = (0, Zx.useState)(!1), [Ux, bx] = (0, Zx.useState)(null), Fx = (0, Zx.useRef)(!1);
+    function LP(PP, JP, RP, AP) {
       return {
-        loading: gx,
-        error: Ux,
-        setError: bx,
-        onFiles: async function(gx) {
-          if (!Fx.current) {
-            Fx.current = !0, Px(!0), bx(null);
-            try {
-              await xx(await (0, kx.b)(gx))
-            } catch (Zx) {
-              Zx instanceof sx.d ? bx((0, ax.k)(px, Zx.translationKey, Zx.params)) : (console.error("Failed to load the shader pack", Zx), bx(px("shaderPack:unexpectedError")))
-            } finally {
-              Fx.current = !1, Px(!1)
-            }
-          }
+        x: PP,
+        y: JP,
+        width: RP,
+        height: AP
+      }
+    }
+    var HP = function() {
+        function PP(PP) {
+          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = LP(0, 0, 0, 0), this.target = PP
         }
-      }
-    }
-  },
-  7083: (xx, px, gx) => {
-    gx.d(px, {
-      e: () => Fx,
-      h: () => bx,
-      k: () => Ux
-    });
-    var Zx = gx(4890);
-    const Px = [xx => xx.strict ? "strict" : "nonStrict", xx => xx.program];
-
-    function Ux(xx, px) {
-      let gx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Zx = {};
-      for (const Px in gx) Zx[Px] = `\0${Px}\0`;
-      return xx(px, Zx).replace(/\0(\w+)\0/g, ((xx, px) => gx[px]))
-    }
-
-    function bx(xx) {
-      return null === xx.file ? null : xx.line > 0 ? `${xx.file}:${xx.line}` : xx.file
-    }
-
-    function Fx(xx) {
-      const px = new Map(xx.map((xx => [fx(xx).join("."), xx])));
-      if (0 === px.size) return [];
-      const gx = kx([...px.values()]);
-      return 0 === gx[0].length ? [] : gx
-    }
-
-    function fx(xx) {
-      return Px.map((px => px(xx)))
-    }
-    const zx = Px.map((xx => new Set(Zx.h.map(xx)).size));
-
-    function kx(xx) {
-      const px = Px.map((px => new Set(xx.map(px)))),
-        gx = px.reduce(((xx, px) => xx * px.size), 1),
-        Zx = px.every(((xx, px) => 1 === xx.size || xx.size === zx[px]));
-      if (gx === xx.length && Zx) return [Px.filter(((xx, gx) => 1 === px[gx].size)).map((px => px(xx[0])))];
-      let Ux = null;
-      for (let bx = 0; bx < Px.length; bx++) {
-        if (1 === px[bx].size) continue;
-        const gx = sx(xx, Px[bx]).flatMap(kx);
-        (null === Ux || gx.length < Ux.length) && (Ux = gx)
-      }
-      return Ux
-    }
-
-    function sx(xx, px) {
-      const gx = new Map;
-      for (const Px of xx) {
-        var Zx;
-        const xx = px(Px);
-        gx.set(xx, [...null !== (Zx = gx.get(xx)) && void 0 !== Zx ? Zx : [], Px])
-      }
-      return [...gx.values()]
-    }
-  },
-  8671: (xx, px, gx) => {
-    gx.r(px), gx.d(px, {
-      ShaderPackPublishForm: () => dx
-    });
-    var Zx = gx(74),
-      Px = gx(8645),
-      Ux = gx(441),
-      bx = gx(4897),
-      Fx = gx(1693),
-      fx = gx(1770),
-      zx = gx(2074),
-      kx = gx(1369),
-      sx = gx(8673),
-      ax = gx(8682),
-      wx = gx(1834),
-      Nx = gx(1429),
-      lx = gx(8695),
-      Ix = gx(8715),
-      cx = gx(8642),
-      vx = gx(1526);
-
-    function dx(xx) {
-      var px, gx, sx;
-      let {
-        existing: dx,
-        onPublished: qx
-      } = xx;
-      const {
-        t: nx
-      } = (0, Nx.D)(), {
-        userContext: ox,
-        isUserContextUpdating: Lx
-      } = (0, kx.c)(), [Tx, Cx] = (0, Zx.useState)(null), [Hx, Bx] = (0, Zx.useState)(0), [ex, Xx] = (0, Zx.useState)(null !== (px = null === dx || void 0 === dx ? void 0 : dx.name) && void 0 !== px ? px : ""), yx = (0, Zx.useRef)(ex), Dx = (0, Zx.useRef)(""), Jx = xx => {
-        yx.current = xx, Xx(xx)
-      }, [Qx, Kx] = (0, Zx.useState)(null !== (gx = null === dx || void 0 === dx ? void 0 : dx.description) && void 0 !== gx ? gx : ""), Wx = (0, Zx.useRef)(Qx), tx = (0, Zx.useRef)(""), Ox = xx => {
-        Wx.current = xx, Kx(xx)
-      }, [Vx, Mx] = (0, Zx.useState)(!1), {
-        loading: Gx,
-        error: Sx,
-        setError: ux,
-        onFiles: ix
-      } = (0, ax.d)((async xx => {
-        const px = await (0, lx.loadPageShaderPackCompiler)();
-        if (!px) return void ux(nx("shaderPack:compilerUnavailable"));
-        const gx = await (0, Ix.g)(px, xx.files, !1);
-        if (Cx({
-            pack: xx,
-            validation: gx,
-            sourceBytes: (0, bx.A)(xx.files)
-          }), !dx) {
-          var Zx;
-          if ("" !== yx.current.trim() && yx.current !== Dx.current || (Dx.current = (0, Px.Y)(xx.manifest.name.trim(), Px.E), Jx(Dx.current)), "" === Wx.current.trim() || Wx.current === tx.current) tx.current = (0, Px.Y)((null !== (Zx = xx.manifest.description) && void 0 !== Zx ? Zx : "").trim(), Px.u), Ox(tx.current);
-          Bx((xx => xx + 1))
-        }
-      })), rx = !Lx && !ox.isLoggedIn() && !Ux.b.offlineMode, mx = ex.trim(), Ex = mx.length < Px.F, jx = null !== Tx && !1 !== (null === (sx = Tx.validation) || void 0 === sx ? void 0 : sx.ok) && !Gx && !Ex && !rx && !Lx;
-      return (0, vx.jsxs)("div", {
-        className: "ShaderPackPublishForm",
-        children: [(0, vx.jsx)("p", {
-          className: "ShaderPackPublishIntro",
-          children: dx ? nx("shaderPackListing:uploadIntro", {
-            minutes: String(Px.K / 6e4)
-          }) : nx("shaderPackListing:publishIntro")
-        }), (0, vx.jsx)(hx, {}), rx && (0, vx.jsx)("div", {
-          className: "ShaderPackPublishNote Warning",
-          children: nx("shaderPackListing:publishNeedsLogin")
-        }), (0, vx.jsx)(ax.b, {
-          busy: Gx,
-          disabled: Gx || Vx,
-          onFiles: xx => {
-            Cx(null), ix(xx)
-          }
-        }), Tx && (0, vx.jsxs)("div", {
-          className: "ShaderPackPublishSummary",
-          children: [(0, vx.jsx)("div", {
-            className: "ShaderPackPublishPackName",
-            children: Tx.pack.manifest.name
-          }), (0, vx.jsxs)("div", {
-            className: "ShaderPackPublishPackSize",
-            children: [nx("shaderPackListing:sizeValue", {
-              kilobytes: String((0, cx.W)(Tx.sourceBytes))
-            }), " \xb7", " ", nx("shaderPackListing:filesValue", {
-              files: String(Tx.pack.files.length)
-            })]
-          }), (0, vx.jsx)(Yx, {
-            picked: Tx
-          })]
-        }), !dx && (0, vx.jsxs)(vx.Fragment, {
-          children: [(0, vx.jsxs)("label", {
-            className: "ShaderPackPublishField",
-            children: [(0, vx.jsx)("span", {
-              children: nx("general:name")
-            }), (0, vx.jsx)(zx.d, {
-              className: "ShaderPackPublishInput",
-              defaultValue: ex,
-              maxLength: Px.E,
-              onValueChange: Jx
-            }, Hx), Tx && Ex && (0, vx.jsx)("span", {
-              className: "ShaderPackPublishHint",
-              children: nx("shaderPackListing:nameTooShort", {
-                min: String(Px.F)
-              })
-            })]
-          }), (0, vx.jsxs)("label", {
-            className: "ShaderPackPublishField",
-            children: [(0, vx.jsx)("span", {
-              children: nx("general:description")
-            }), (0, vx.jsx)(zx.d, {
-              className: "ShaderPackPublishInput ShaderPackPublishDescription",
-              defaultValue: Qx,
-              maxLength: Px.u,
-              onValueChange: Ox,
-              useTextarea: !0
-            }, Hx)]
-          })]
-        }), Sx && (0, vx.jsx)("div", {
-          className: "ShaderPackPublishNote Error",
-          children: Sx
-        }), (0, vx.jsxs)(fx.p, {
-          className: "ShaderPackPublishButton",
-          disabled: !jx,
-          loading: Vx,
-          onClick: () => {
-            !async function() {
-              var xx;
-              if (!Tx) return;
-              const {
-                name: px,
-                description: gx
-              } = null !== dx && void 0 !== dx ? dx : {
-                name: mx,
-                description: Qx.trim()
-              }, Zx = {
-                packId: null !== (xx = null === dx || void 0 === dx ? void 0 : dx.packId) && void 0 !== xx ? xx : null,
-                name: px,
-                description: gx,
-                apiVersion: Tx.pack.manifest.apiVersion,
-                files: (0, bx.w)(Tx.pack.files),
-                keepCircleShadows: !0 === Tx.pack.manifest.keepCircleShadows
-              };
-              if ((new TextEncoder).encode(JSON.stringify(Zx)).byteLength > 1024 * Px.U) ux(nx("shaderPackListing:publishTooBig", {
-                kilobytes: String(Px.U)
-              }));
-              else {
-                Mx(!0), ux(null);
-                try {
-                  qx(await wx.e.publishShaderPack(ox, Zx))
-                } catch (Ux) {
-                  console.error("Failed to publish the shader pack", Ux), ux((0, cx.y)(Ux, nx, "shaderPackListing:publishFailed"))
-                } finally {
-                  Mx(!1)
-                }
-              }
-            }()
-          },
-          children: [(0, vx.jsx)(Fx.b, {
-            name: "upload"
-          }), " ", nx(dx ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
-        })]
-      })
-    }
-
-    function Yx(xx) {
-      var px;
-      let {
-        picked: gx
-      } = xx;
-      const {
-        t: Zx
-      } = (0, Nx.D)(), {
-        validation: Px
-      } = gx;
-      if (null === Px) return (0, vx.jsx)("div", {
-        className: "ShaderPackPublishNote",
-        children: Zx("shaderPackListing:publishUnchecked")
-      });
-      if (!Px.ok) {
-        const {
-          forWarnings: xx,
-          errors: px,
-          warnings: gx
-        } = (0, Ix.e)(Px);
-        return (0, vx.jsxs)(vx.Fragment, {
-          children: [(0, vx.jsxs)("div", {
-            className: "ShaderPackPublishNote Error",
-            children: [(0, vx.jsx)(Fx.b, {
-              name: "triangle-exclamation"
-            }), " ", Zx(xx ? "shaderPack:notThisBrowser" : "shaderPackListing:publishHasErrors")]
-          }), (0, vx.jsx)(sx.b, {
-            diagnostics: px,
-            more: Px.moreErrors,
-            t: Zx
-          }), (0, vx.jsx)(sx.c, {
-            className: "ShaderPackPublishNote Warning",
-            label: "shaderPack:notEveryBrowser",
-            diagnostics: gx,
-            t: Zx
-          })]
+        return PP.prototype.isActive = function() {
+          var PP = xP(this.target);
+          return this.contentRect_ = PP, PP.width !== this.broadcastWidth || PP.height !== this.broadcastHeight
+        }, PP.prototype.broadcastRect = function() {
+          var PP = this.contentRect_;
+          return this.broadcastWidth = PP.width, this.broadcastHeight = PP.height, PP
+        }, PP
+      }(),
+      ZP = function(PP, JP) {
+        var RP = function(PP) {
+          var JP = PP.x,
+            RP = PP.y,
+            AP = PP.width,
+            fP = PP.height,
+            sP = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
+            SP = Object.create(sP.prototype);
+          return IP(SP, {
+            x: JP,
+            y: RP,
+            width: AP,
+            height: fP,
+            top: RP,
+            right: JP + AP,
+            bottom: fP + RP,
+            left: JP
+          }), SP
+        }(JP);
+        IP(this, {
+          target: PP,
+          contentRect: RP
         })
-      }
-      return (0, vx.jsxs)(vx.Fragment, {
-        children: [(0, vx.jsxs)("div", {
-          className: "ShaderPackPublishNote Ready",
-          children: [(0, vx.jsx)(Fx.b, {
-            name: "circle-check"
-          }), " ", Zx("shaderPackListing:publishReady")]
-        }), (0, vx.jsx)(sx.c, {
-          className: "ShaderPackPublishNote Warning",
-          label: "shaderPack:offInStrict",
-          diagnostics: Px.offInStrict,
-          t: Zx
-        }), (0, vx.jsx)(sx.c, {
-          className: "ShaderPackPublishNote Warning",
-          label: "shaderPack:notEveryBrowser",
-          diagnostics: null !== (px = Px.warnings) && void 0 !== px ? px : [],
-          t: Zx
-        })]
-      })
-    }
-    const qx = "\0";
-
-    function hx() {
-      const {
-        t: xx
-      } = (0, Nx.D)(), [px, gx] = xx("shaderPackListing:bloxdhubHelp", {
-        site: qx
-      }).split(qx);
-      return (0, vx.jsxs)("p", {
-        className: "ShaderPackPublishIntro",
-        children: [px, (0, vx.jsx)("a", {
-          className: "ShaderPackPublishLink",
-          href: Px.j,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          children: Px.e
-        }), gx]
-      })
-    }
-  },
-  8664: (xx, px, gx) => {
-    gx.r(px), gx.d(px, {
-      default: () => kx
-    });
-    var Zx = gx(1844),
-      Px = gx(1770),
-      Ux = gx(1429),
-      bx = gx(8671),
-      Fx = gx(8652),
-      fx = gx(8642),
-      zx = gx(1526);
-
-    function kx() {
-      const {
-        t: xx
-      } = (0, Ux.D)(), px = (0, Zx.useNavigatePreserveSearch)();
-      return (0, Fx.b)(), (0, zx.jsxs)("div", {
-        className: "ShaderPackPublishPage AnimFadeIn",
-        children: [(0, zx.jsx)("div", {
-          className: "ShaderPackPublishBack",
-          children: (0, zx.jsx)(Px.e, {
-            onClick: () => {
-              px(fx.$)
-            },
-            children: xx("shaderPackListing:backToPacks")
-          })
-        }), (0, zx.jsx)("h1", {
-          className: "ShaderPackPublishTitle",
-          children: xx("shaderPackListing:publishTitle")
-        }), (0, zx.jsx)(bx.ShaderPackPublishForm, {
-          existing: null,
-          onPublished: xx => {
-            px((0, fx.bb)(xx.packId), {
-              replace: !0
-            })
+      },
+      nP = function() {
+        function PP(PP, JP, RP) {
+          if (this.activeObservations_ = [], this.observations_ = new AP, "function" !== typeof PP) throw new TypeError("The callback provided as parameter 1 is not a function.");
+          this.callback_ = PP, this.controller_ = JP, this.callbackCtx_ = RP
+        }
+        return PP.prototype.observe = function(PP) {
+          if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
+          if ("undefined" !== typeof Element && Element instanceof Object) {
+            if (!(PP instanceof gP(PP).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var JP = this.observations_;
+            JP.has(PP) || (JP.set(PP, new HP(PP)), this.controller_.addObserver(this), this.controller_.refresh())
           }
-        })]
-      })
-    }
+        }, PP.prototype.unobserve = function(PP) {
+          if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
+          if ("undefined" !== typeof Element && Element instanceof Object) {
+            if (!(PP instanceof gP(PP).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var JP = this.observations_;
+            JP.has(PP) && (JP.delete(PP), JP.size || this.controller_.removeObserver(this))
+          }
+        }, PP.prototype.disconnect = function() {
+          this.clearActive(), this.observations_.clear(), this.controller_.removeObserver(this)
+        }, PP.prototype.gatherActive = function() {
+          var PP = this;
+          this.clearActive(), this.observations_.forEach((function(JP) {
+            JP.isActive() && PP.activeObservations_.push(JP)
+          }))
+        }, PP.prototype.broadcastActive = function() {
+          if (this.hasActive()) {
+            var PP = this.callbackCtx_,
+              JP = this.activeObservations_.map((function(PP) {
+                return new ZP(PP.target, PP.broadcastRect())
+              }));
+            this.callback_.call(PP, JP, PP), this.clearActive()
+          }
+        }, PP.prototype.clearActive = function() {
+          this.activeObservations_.splice(0)
+        }, PP.prototype.hasActive = function() {
+          return this.activeObservations_.length > 0
+        }, PP
+      }(),
+      DP = "undefined" !== typeof WeakMap ? new WeakMap : new AP,
+      TP = function PP(JP) {
+        if (!(this instanceof PP)) throw new TypeError("Cannot call a class as a function.");
+        if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
+        var RP = wP.getInstance(),
+          AP = new nP(JP, RP, this);
+        DP.set(this, AP)
+      };
+    ["observe", "unobserve", "disconnect"].forEach((function(PP) {
+      TP.prototype[PP] = function() {
+        var JP;
+        return (JP = DP.get(this))[PP].apply(JP, arguments)
+      }
+    }));
+    const hP = "undefined" !== typeof sP.ResizeObserver ? sP.ResizeObserver : TP
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

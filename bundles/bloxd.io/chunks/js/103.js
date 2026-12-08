@@ -1,420 +1,342 @@
 export const id = 103;
 export const ids = [103];
 export const modules = {
-  6710: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => Fx,
-      f: () => fx,
-      g: () => ax,
-      h: () => bx,
-      i: () => wx,
-      m: () => Nx
+  8832: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      AdinPlaySdkAdaptor: () => pP
     });
-    var Zx = gx(1626),
-      Px = gx(6714);
-    const Ux = "skyblock_hub";
+    var AP = RP(1635),
+      fP = RP(1409),
+      sP = RP(900),
+      SP = RP(5129),
+      GP = RP(5133);
 
-    function bx() {
-      var xx;
-      const px = (0, Zx.c)();
-      return px.gameNameWithVariation !== Ux || null === px.websocketUrl ? null : `${px.websocketUrl} ${null!==(xx=px.lobbyName)&&void 0!==xx?xx:""}`
-    }
-    const Fx = new Map([
-        ["richest", "rich"],
-        ["skill_level_v2_foraging", "forag"],
-        ["skill_level_v2_combat", "combat"],
-        ["skill_level_v2_mining", "mining"],
-        ["skill_level_v2_farming", "farm"],
-        ["skill_level_v2_fishing", "fish"]
-      ]),
-      fx = "other",
-      zx = new Map;
-    let kx = null,
-      sx = new Map;
-
-    function ax() {
-      zx.clear(), kx = null
-    }
-
-    function wx(xx, px, gx, Zx) {
-      var Ux, ax;
-      const wx = bx();
-      if (null === wx) return;
-      wx !== kx && (zx.clear(), kx = wx);
-      const Nx = (0, Px.i)(xx, {}),
-        lx = "string" === typeof Nx.opts ? Nx.opts : null,
-        Ix = "string" === typeof Nx.top ? Nx.top : null,
-        cx = JSON.stringify(null !== (Ux = Nx.around) && void 0 !== Ux ? Ux : null),
-        vx = function(xx) {
-          var px;
-          const gx = null === (px = (0, Px.i)(xx, null)) || void 0 === px ? void 0 : px.leaderboard;
-          return "string" === typeof gx ? gx : ""
-        }(lx),
-        dx = null !== (ax = Fx.get(vx)) && void 0 !== ax ? ax : fx;
-      let Yx = sx.get(dx);
-      void 0 === Yx && (Yx = {
-        rasters: 0,
-        first: 0,
-        same: 0,
-        top: 0,
-        around: 0,
-        opts: 0,
-        pixels: 0,
-        ms: 0
-      }, sx.set(dx, Yx)), Yx.rasters++, Yx.pixels += px * gx, Yx.ms += Zx;
-      const qx = zx.get(vx);
-      void 0 === qx ? Yx.first++ : qx.text === xx ? Yx.same++ : qx.top !== Ix ? Yx.top++ : qx.around !== cx ? Yx.around++ : Yx.opts++, zx.set(vx, {
-        text: xx,
-        top: Ix,
-        around: cx
-      })
-    }
-
-    function Nx() {
-      const xx = sx;
-      return sx = new Map, xx
-    }
-  },
-  39289: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => Zx
-    });
-    const Zx = {
-      Nametag: 1,
-      MultilineText: 2,
-      Board: 3,
-      Leaderboard: 4
-    }
-  },
-  39293: (xx, px, gx) => {
-    gx.d(px, {
-      e: () => Gx,
-      f: () => Xx,
-      j: () => Jx
-    });
-    var Zx = gx(39382),
-      Px = gx(6710),
-      Ux = gx(4468),
-      bx = gx(39295),
-      Fx = gx(39298),
-      fx = gx(39307);
-
-    function zx(xx, px, gx) {
-      const Zx = "object" === typeof xx && null !== xx ? xx : {},
-        Px = function(xx, px, gx) {
-          if (!Array.isArray(xx) || 0 === xx.length) return [];
-          const Zx = [{
-            width: 0,
-            height: 0,
-            y: 0,
-            items: []
-          }];
-          for (const Ux of (0, fx.g)(xx, fx.e.DEFAULT_FONT_SIZE, gx)) {
-            if ("text" !== Ux.kind) {
-              Zx[Zx.length - 1].items.push({
-                content: Ux,
-                chars: 1,
-                size: {
-                  x: 0,
-                  width: 0
-                }
-              });
-              continue
-            }
-            if (0 === Ux.text.length) continue;
-            const xx = Zx[Zx.length - 1].items.reduce(((xx, px) => xx + ("text" === px.content.kind ? (0, Fx.e)(px.content.text) : px.chars)), 0);
-            (0, Fx.f)(Ux.text, xx).forEach(((xx, px) => {
-              px > 0 && Zx.push({
-                width: 0,
-                height: 0,
-                y: 0,
-                items: []
-              }), xx.length > 0 && Zx[Zx.length - 1].items.push({
-                content: {
-                  ...Ux,
-                  text: xx
-                },
-                chars: xx.length,
-                size: {
-                  x: 0,
-                  width: 0
-                }
-              })
-            }))
-          }
-          let Px = fx.e.VERTICAL_PADDING / 2;
-          for (const Ux of Zx) {
-            if (0 === Ux.items.length) continue;
-            const {
-              width: xx,
-              height: Zx,
-              sizes: bx
-            } = (0, fx.f)(Ux.items.map((xx => xx.content)), px, gx);
-            Ux.items.forEach(((xx, px) => {
-              xx.size = bx[px]
-            })), Ux.width = xx, Ux.height = Zx, Ux.y = Px, Px += Zx + fx.e.LINE_SPACING
-          }
-          return Zx
-        }(Zx.content, px, gx);
-      let Ux = 0,
-        bx = fx.e.VERTICAL_PADDING,
-        zx = 0;
-      for (const Fx of Px) {
-        Ux = Math.max(Ux, Fx.width + 2 * fx.e.HORIZONTAL_PADDING), bx += Fx.height + fx.e.LINE_SPACING;
-        for (const xx of Fx.items) zx += xx.chars
-      }
-      const kx = "string" === typeof Zx.backgroundColor ? Zx.backgroundColor : "#22283b";
-      return {
-        width: Ux,
-        height: bx,
-        chars: zx,
-        draw: (xx, px) => {
-          const Zx = [];
-          if (xx.fillStyle = kx, xx.fillRect(0, 0, Ux, bx), null === px)
-            for (const Ux of Px) Ux.items.length > 0 && (0, fx.l)(Ux.items.map((xx => xx.content)), 0, Ux.y, Ux.height, xx, gx, Zx);
-          else {
-            let Ux = 0;
-            for (const bx of Px)
-              for (const Px of bx.items) {
-                if (Ux >= px) break;
-                const Fx = "text" === Px.content.kind ? {
-                  ...Px.content,
-                  text: Px.content.text.substring(0, px - Ux)
-                } : Px.content;
-                (0, fx.k)(Fx, Px.size.x, bx.y, bx.height, xx, gx, Zx, Px.size.width), Ux += Px.chars
-              }
-          }(0, fx.j)(Zx, xx)
-        }
-      }
-    }
-    var kx = gx(39322),
-      sx = gx(39379);
-    const ax = 256,
-      wx = 1024,
-      Nx = {
-        width: 1,
-        height: 7 / 8
-      };
-    var lx = gx(6714);
-    const Ix = {
-      leaderboard: ""
-    };
-    var cx = gx(39391),
-      vx = gx(39289);
-    const dx = 2048,
-      Yx = 256,
-      qx = 10,
-      hx = 4,
-      nx = 65536,
-      ox = new TextDecoder;
-    let Lx = cx.r,
-      Tx = -1;
-    const Cx = new Map,
-      Hx = new Map;
-    let Bx = 0;
-    const ex = new TextEncoder;
-
-    function Xx(xx, px) {
-      const gx = ex.encode(JSON.stringify(px)),
-        Zx = new Uint8Array(gx.length + 1);
-      return Zx[0] = xx, Zx.set(gx, 1), Zx
-    }
-    const yx = {
-        name: "Ag",
-        info: null,
-        colour: "default",
-        ranks: [],
-        effects: [],
-        health: .5,
-        Gb: null,
-        hideNameSeed: null
-      },
-      Dx = [Xx(vx.d.Nametag, yx), Xx(vx.d.Nametag, {
-        ...yx,
-        info: {
-          content: [{
-            str: "Ag"
-          }],
-          subtitle: ["Ag"]
-        }
-      }), Xx(vx.d.MultilineText, {
-        box: {
-          content: ["Ag"]
-        },
-        shown: null
-      }), ...Zx.b.map(((xx, px) => Xx(vx.d.Board, {
-        shared: {
-          text: "Ag",
-          textSize: px
-        },
-        w: 0,
-        h: 0
-      })))];
-
-    function Jx(xx) {
-      cx.l.load().then((() => {
-        if (xx()) return;
-        const px = (0, bx.h)(1, 1, {
-          willReadFrequently: !0
-        });
-        var gx;
-        px && (gx = px.canvas, Dx.map((xx => Gx(xx, gx))))
+    function lP(PP) {
+      let JP = 0;
+      PP("addEventListener", 2, ((PP, RP) => {
+        if (!RP) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === PP.gdprApplies && (0, SP.noteNoGdprChoiceComing)();
+        const AP = function(PP) {
+          const JP = "useractioncomplete" === PP.eventStatus || "tcloaded" === PP.eventStatus && !!PP.tcString;
+          return PP.gdprApplies && JP ? GP.d.every((JP => !0 === PP.purpose.consents[JP])) : null
+        }(PP);
+        if (null === AP) return;
+        const fP = ++JP;
+        if (!AP) return void(0, SP.updateAnalyticsConsent)(!1);
+        const sP = window.__tcfapi;
+        sP ? sP("getNonIABVendorConsents", 2, ((PP, RP) => {
+          var AP;
+          fP === JP && (0, SP.updateAnalyticsConsent)(RP && !0 === (null === (AP = PP.nonIabVendorConsents) || void 0 === AP ? void 0 : AP[5]))
+        })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
       }))
     }
-    let Qx = cx.u;
+    var wP = RP(6720),
+      IP = RP(6722),
+      gP = RP(2133);
+    const jP = "data-preroll-unseen";
 
-    function Kx() {
-      Cx.clear(), Hx.clear()
-    }
-
-    function Wx(xx, px) {
-      const gx = xx.get(px);
-      return void 0 !== gx && (xx.delete(px), xx.set(px, gx)), gx
-    }
-
-    function tx(xx, px, gx) {
-      xx.set(px, gx), xx.size > Yx && xx.delete(xx.keys().next().value)
-    }
-
-    function Ox(xx, px, gx) {
-      if (xx === vx.d.Nametag) {
-        let xx = Wx(Cx, px);
-        return void 0 === xx && (xx = (0, kx.c)(JSON.parse(px), gx, Lx), tx(Cx, px, xx)), xx
+    function vP() {
+      const PP = document.getElementById(wP.g);
+      if (null === PP) return () => {};
+      let JP = !1,
+        RP = null;
+      const AP = () => {
+          if (JP) return;
+          ! function(PP) {
+            const JP = PP.ownerDocument.defaultView;
+            if (null === JP) return;
+            const RP = (PP, AP) => {
+              const fP = AP * (0, IP.g)(PP, JP),
+                sP = fP < IP.h;
+              sP !== PP.hasAttribute(jP) && (sP ? PP.setAttribute(jP, "") : PP.removeAttribute(jP));
+              for (const JP of PP.children) RP(JP, fP)
+            };
+            RP(PP, 1)
+          }(PP);
+          const fP = null !== PP.firstElementChild && function() {
+            if ((0, gP.h)()) return !0;
+            const PP = (0, gP.e)();
+            return null !== PP && performance.now() - PP.endedAt < 5e3
+          }();
+          fP && null === RP ? RP = setInterval(AP, 250) : fP || null === RP || (clearInterval(RP), RP = null)
+        },
+        fP = new MutationObserver(AP);
+      return fP.observe(PP, {
+        subtree: !0,
+        childList: !0,
+        attributeFilter: ["style", "class"]
+      }), (0, gP.o)(AP), AP(), () => {
+        JP = !0, fP.disconnect(), null !== RP && clearInterval(RP)
       }
-      if (xx === vx.d.MultilineText) {
-        var Px;
-        const xx = JSON.parse(px),
-          Zx = JSON.stringify(null !== (Px = xx.box) && void 0 !== Px ? Px : null),
-          Ux = "number" === typeof xx.shown ? xx.shown : null;
-        let bx = Wx(Hx, Zx);
-        void 0 === bx && (bx = zx(xx.box, gx, Lx), tx(Hx, Zx, bx));
-        const Fx = null === Ux ? null : Math.min(Math.max(0, Math.floor(Ux)), bx.chars),
-          fx = bx;
-        return {
-          width: fx.width,
-          height: fx.height,
-          draw: xx => {
-            fx.draw(xx, Fx)
-          }
+    }
+    const yP = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"],
+      zP = wP.j;
+    class pP extends AP.c {
+      constructor() {
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = yP, this.stopKeepingCleared = () => {}, this.reportsUnseenVideoAd = !0
+      }
+      static async setup() {
+        return (0, sP.canonicaliseZonesWhenIdle)(yP), (0, SP.setUpGtag)({
+            tcfCmp: !0
+          }), vP(), await (0, fP.b)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
+          function() {
+            if (window.__tcfapi) return void lP(window.__tcfapi);
+            let PP = 0;
+            const JP = window.setInterval((() => {
+              PP++;
+              const RP = window.__tcfapi;
+              RP ? (window.clearInterval(JP), lP(RP)) : PP >= 150 && window.clearInterval(JP)
+            }), 200)
+          }(), new pP
+      }
+      playRewarded(PP, JP) {
+        if (this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer) {
+          console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
+          const RP = "video_reward";
+          window.aiptag.cmd.player.push((function() {
+            window.aiptag.adplayer.startPreRoll({
+              alias: RP
+            })
+          })), window.adStartSoPause(PP, {
+            onFailCb: JP
+          })
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), JP()
+      }
+      playVideoAd(PP, JP) {
+        this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (JP ? ` (alias: ${JP})` : "")), window.aiptag.cmd.player.push((function() {
+          window.aiptag.adplayer.startPreRoll({
+            alias: JP
+          })
+        })), window.adStartSoPause(PP)) : (PP(), console.error("AIP ad lib not loaded, no ad playing"))
+      }
+      whenVideoAdShows(PP) {
+        return (0, wP.e)(PP)
+      }
+      isVideoAdLayerShowing() {
+        const PP = document.getElementById(wP.g);
+        return null !== PP && PP.childElementCount > 0 && "none" !== getComputedStyle(PP).display
+      }
+      clearUnseenVideoAd() {
+        const PP = document.getElementById(wP.g);
+        if (null === PP) return;
+        const JP = () => {
+          null !== PP.firstChild && PP.replaceChildren(), "none" !== PP.style.display && (PP.style.display = "none")
+        };
+        JP(), this.stopKeepingCleared();
+        const RP = new MutationObserver(JP);
+        RP.observe(PP, {
+          childList: !0,
+          attributeFilter: ["style"]
+        });
+        const AP = setTimeout((() => {
+          this.stopKeepingCleared()
+        }), zP);
+        this.stopKeepingCleared = () => {
+          RP.disconnect(), clearTimeout(AP), this.stopKeepingCleared = () => {}
         }
       }
-      if (xx === vx.d.Board) return function(xx, px) {
-        var gx;
-        if (!px.canSeePlayerWrittenText) return null;
+      willRequestBanner() {
+        return "undefined" !== typeof window.aiptag.adplayer
+      }
+      renderBanner(PP) {
+        if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
         const {
-          shared: Px,
-          w: Ux = 0,
-          h: bx = 0
-        } = xx, Fx = !Ux;
-        let fx;
-        if (Fx) {
-          var zx, kx;
-          fx = null !== (zx = null === Px || void 0 === Px || null === (kx = Px.text) || void 0 === kx ? void 0 : kx.toString()) && void 0 !== zx ? zx : ""
-        } else {
-          if ("string" !== typeof(null === Px || void 0 === Px ? void 0 : Px.text)) return null;
-          fx = Px.text
-        }
-        if ("" === fx.trim()) return null;
-        const lx = null !== (gx = null === Px || void 0 === Px ? void 0 : Px.textSize) && void 0 !== gx ? gx : 0,
-          Ix = Zx.b[lx].ingameFontSize;
-        let cx = Nx,
-          vx = ax;
-        Fx || (fx = (0, Zx.s)(fx, lx, Ux, bx), cx = (0, Zx.B)(Ux, bx), vx = Math.min(ax, wx / Math.max(cx.width, cx.height)));
-        const dx = Math.round(vx * cx.width),
-          Yx = Math.round(vx * cx.height),
-          qx = vx / ax;
-        return {
-          width: dx,
-          height: Yx,
-          draw: xx => {
-            sx.e.fontSize = Ix * qx, sx.e.fontWeight = "bold", sx.e.font = "'Jetbrains Mono', monospace", sx.e.drawText(xx, fx, 0, (-10 - 7 * lx) * qx, dx, Yx)
-          }
-        }
-      }(JSON.parse(px), Lx);
-      if (xx === vx.d.Leaderboard) return function(xx, px, gx) {
-        var Zx;
-        const Px = (0, lx.i)(xx.opts, Ix),
-          Ux = (0, lx.e)(Px, gx),
-          bx = {
-            top: (0, lx.f)(Px, (0, lx.j)(xx.top)),
-            around: null !== (Zx = xx.around) && void 0 !== Zx ? Zx : null,
-            showPlayerText: px.canSeePlayerWrittenText,
-            localPlayerDbId: px.localPlayerDbId
-          };
-        return {
-          width: Ux.pixelWidth,
-          height: Ux.pixelHeight,
-          draw: xx => {
-            const {
-              a: px,
-              d: gx
-            } = xx.getTransform();
-            (0, lx.b)(xx, Math.round(Ux.pixelWidth * px), Math.round(Ux.pixelHeight * gx), Ux, Px, bx)
-          }
-        }
-      }(JSON.parse(px), Lx, dx);
-      throw new Error(`unknown text plane kind ${xx}`)
-    }
-
-    function Vx(xx, px) {
-      Bx < qx && (Bx++, console.warn(`[bloxd-wasm-client] ${xx}`, px))
-    }
-    const Mx = 2 ** Math.floor(Math.log2(dx));
-
-    function Gx(xx, px) {
-      let gx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Zx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      try {
-        if (xx.length < 2) return [0, 0];
-        const fx = (0, bx.e)(px);
-        if (!fx) return [0, 0];
-        const zx = Qx();
-        zx !== Tx && (Tx = zx, Kx());
-        const [kx] = xx, sx = ox.decode(xx.subarray(1));
-        kx !== vx.d.Board && kx !== vx.d.Leaderboard || (Lx.boardDrawn(sx, kx === vx.d.Leaderboard), Lx.canSeePlayerWrittenText && Lx.glyphsShown(sx));
-        const ax = kx === vx.d.Leaderboard && (0, Ux.k)("boards") ? performance.now() : null;
-        let wx;
-        fx.save();
-        try {
-          wx = Ox(kx, sx, fx)
-        } finally {
-          fx.restore()
-        }
-        if (null === wx || !(wx.width > 0 && wx.height > 0)) return [0, 0];
-        const Nx = Math.min(1, dx / wx.width, dx / wx.height),
-          lx = xx => Zx ? function(xx) {
-            const px = 2 ** Math.ceil(Math.log2(xx));
-            return Math.min(Mx, px - xx > xx - px / 2 ? px / 2 : px)
-          }(xx) : Math.min(dx, Math.ceil(xx * Nx)),
-          [Ix, cx] = [lx(wx.width), lx(wx.height)];
-        ! function(xx, px, gx, Zx, Px) {
-          const Ux = Math.max(xx.width, gx),
-            bx = Math.max(xx.height, Zx),
-            Fx = Px || Ux * bx > Math.max(hx * gx * Zx, nx),
-            [fx, zx] = Fx ? [gx, Zx] : [Ux, bx];
-          fx === xx.width && zx === xx.height ? px.clearRect(0, 0, fx, zx) : (xx.width = fx, xx.height = zx)
-        }(px, fx, Ix, cx, gx), fx.save();
-        try {
-          const [xx, px] = Zx ? [Ix / wx.width, cx / wx.height] : [Nx, Nx];
-          1 === xx && 1 === px || fx.scale(xx, px), wx.draw(fx)
-        } finally {
-          fx.restore()
-        }
-        if (null !== ax) try {
-          (0, Px.i)(sx, Ix, cx, performance.now() - ax)
-        } catch (Fx) {
-          Vx("could not count a leaderboard raster", Fx)
-        }
-        return [Ix, cx]
-      } catch (Fx) {
-        Vx("could not raster a text plane", Fx);
-        try {
-          px.width = 1
-        } catch {}
-        return [0, 0]
+          divId: JP,
+          alias: RP
+        } = PP;
+        window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.display({
+            adUnitName: JP,
+            alias: RP
+          })
+        })), console.log("AD: Requested aip banner", document.getElementById(PP.divId), RP ? `(alias: ${RP})` : "")
       }
+      clearBanner(PP) {
+        "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.destroy(PP.divId)
+        })), console.log(`AD: Clearing aip banner ad ${PP.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
+      }
+      setBannerAutoRefreshEnabled(PP, JP) {
+        window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.setAutoRefresh(PP.divId, JP)
+        }))
+      }
+      newPageSession() {
+        console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
+          window.__VM.push((function(PP, JP) {
+            JP.Instances.pageManager.newPageSession(!1)
+          }))
+        }))
+      }
+    }
+  },
+  6720: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => pP,
+      g: () => fP,
+      j: () => vP
+    });
+    var AP = RP(6722);
+    const fP = "preroll",
+      sP = "PrerollWaiting",
+      SP = 1e4,
+      GP = /click the play icon/i,
+      lP = 200;
+    let wP = 0;
+
+    function IP(PP) {
+      const JP = [...PP.querySelectorAll("video")];
+      for (const RP of PP.querySelectorAll("iframe")) {
+        let PP = null;
+        try {
+          PP = RP.contentDocument
+        } catch {}
+        null !== PP && JP.push(...IP(PP))
+      }
+      return JP
+    }
+
+    function gP(PP) {
+      return PP.clientWidth > 1 && PP.clientHeight > 1
+    }
+
+    function jP(PP) {
+      return !PP.paused && PP.currentTime > 0
+    }
+    const vP = 6e4,
+      yP = 1e3,
+      zP = 5e3;
+
+    function pP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SP,
+        RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : vP;
+      const pP = document.getElementById(fP);
+      if (null === pP) return PP(!0), () => {};
+      let xP = !1;
+      const LP = () => {
+        xP || (xP = !0, clearTimeout(kP), wP--, 0 === wP && pP.classList.remove(sP))
+      };
+      let HP = !1;
+      const ZP = JP => {
+          if (!HP) {
+            HP = !0, clearInterval(OP), clearTimeout(qP), mP.disconnect(), TP.clear();
+            for (const PP of oP) PP.removeEventListener("resize", XP);
+            window.removeEventListener("orientationchange", XP), YP.abort(), LP(), JP && PP(!0)
+          }
+        },
+        nP = new WeakSet,
+        DP = new WeakSet,
+        TP = new Set,
+        hP = PP => {
+          mP.observe(PP, {
+            subtree: !0,
+            childList: !0,
+            characterData: !0,
+            attributeFilter: ["autoplay"],
+            attributeOldValue: !0
+          })
+        },
+        aP = new WeakSet,
+        YP = new AbortController,
+        iP = PP => {
+          if (HP) return;
+          aP.has(PP) || (aP.add(PP), PP.addEventListener("load", (() => {
+            iP(PP)
+          }), {
+            signal: YP.signal
+          }));
+          let JP = null;
+          try {
+            JP = PP.contentDocument
+          } catch {}
+          if (null !== JP && !TP.has(JP)) {
+            TP.add(JP), hP(JP);
+            for (const PP of JP.querySelectorAll("iframe")) iP(PP)
+          }
+        },
+        WP = PP => {
+          let JP = !1;
+          for (const fP of PP) {
+            var RP;
+            "characterData" === fP.type && GP.test(null !== (RP = fP.target.textContent) && void 0 !== RP ? RP : "") && (JP = !0), "attributes" === fP.type && (null === fP.oldValue || fP.target.hasAttribute("autoplay") || nP.add(fP.target));
+            for (const PP of fP.addedNodes) {
+              var AP;
+              if (GP.test(null !== (AP = PP.textContent) && void 0 !== AP ? AP : "") && (JP = !0), "IFRAME" === PP.nodeName) iP(PP);
+              else if (PP.nodeType === Node.ELEMENT_NODE)
+                for (const JP of PP.querySelectorAll("iframe")) iP(JP)
+            }
+          }
+          JP && ZP(!0)
+        },
+        mP = new MutationObserver(WP);
+      hP(pP);
+      for (const AP of pP.querySelectorAll("iframe")) iP(AP);
+      wP++, pP.classList.add(sP);
+      const OP = setInterval((() => {
+        if (WP(mP.takeRecords()), !HP) {
+          for (const PP of pP.querySelectorAll("iframe")) iP(PP);
+          if ((0, AP.e)(pP)) ZP(!0);
+          else
+            for (const PP of IP(pP))
+              if (PP.autoplay ? DP.add(PP) : DP.has(PP) && nP.add(PP), gP(PP) && (jP(PP) || nP.has(PP) && !PP.autoplay)) return void ZP(!0)
+        }
+      }), lP);
+      let rP = -1 / 0;
+      const XP = () => {
+          rP = Date.now()
+        },
+        oP = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const AP of oP) AP.addEventListener("resize", XP);
+      window.addEventListener("orientationchange", XP);
+      const NP = Date.now(),
+        cP = NP + JP + zP,
+        FP = () => {
+          const JP = rP + yP - Date.now();
+          JP > 0 && Date.now() < cP ? kP = setTimeout(FP, Math.min(JP, cP - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-NP)/1e3}s, letting it take clicks`), LP(), PP(!1))
+        };
+      let kP = setTimeout(FP, JP);
+      const qP = setTimeout((() => {
+        ZP(!1)
+      }), Math.max(JP, RP));
+      return () => {
+        ZP(!1)
+      }
+    }
+  },
+  6722: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => GP,
+      g: () => sP,
+      h: () => AP
+    });
+    const AP = .05,
+      fP = .25;
+
+    function sP(PP, JP) {
+      const RP = Number.parseFloat(JP.getComputedStyle(PP).opacity);
+      return Number.isNaN(RP) ? 1 : RP
+    }
+
+    function SP(PP, JP, RP) {
+      let AP = 1,
+        fP = PP;
+      for (; null !== fP;) AP *= sP(fP, RP), fP = fP === JP ? null : fP.parentElement;
+      return AP
+    }
+
+    function GP(PP) {
+      const JP = PP.ownerDocument.defaultView;
+      if (null === JP) return !1;
+      const RP = JP.innerWidth * JP.innerHeight * fP;
+      for (const fP of PP.querySelectorAll("iframe")) {
+        var sP;
+        if (!(fP.clientWidth * fP.clientHeight < RP || !1 === (null === (sP = fP.checkVisibility) || void 0 === sP ? void 0 : sP.call(fP, {
+            visibilityProperty: !0
+          }))) && SP(fP, PP, JP) >= AP) return !0
+      }
+      return !1
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

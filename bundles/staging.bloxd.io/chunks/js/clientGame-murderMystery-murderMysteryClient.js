@@ -1,11 +1,11 @@
 export const id = 25;
 export const ids = [25];
 export const modules = {
-  43365: (xx, px, gx) => {
-    gx.r(px), gx.d(px, {
-      default: () => Zx
+  43685: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      default: () => AP
     });
-    const Zx = () => ({
+    const AP = () => ({
       plugins: {
         cosmeticCompanions: null
       }
@@ -13,4 +13,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

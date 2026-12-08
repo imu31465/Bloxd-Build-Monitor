@@ -1,194 +1,3 @@
-.SleepingOverlay {
-  align-items: center;
-  background-color: rgba(26, 31, 46, .85);
-  contain: layout style paint;
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  isolation: isolate;
-  justify-content: center;
-  left: 0;
-  pointer-events: auto;
-  position: fixed;
-  top: 0;
-  width: 100%;
-  z-index: 12
-}
-
-.SleepingOverlay.enter {
-  opacity: 0
-}
-
-.SleepingOverlay.enter-active,
-.SleepingOverlay.exit {
-  opacity: 1
-}
-
-.SleepingOverlay.exit-active {
-  opacity: 0
-}
-
-.SleepingOverlay .SleepingOverlayBody {
-  box-sizing: border-box;
-  flex-direction: column;
-  padding: 0 1rem
-}
-
-.SleepingOverlay .SleepingOverlayBody,
-.SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList {
-  align-items: center;
-  display: flex;
-  gap: 1.5rem;
-  justify-content: center;
-  min-width: auto;
-  width: 100%
-}
-
-.SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList .ButtonBody {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  font-weight: 800;
-  gap: 0;
-  justify-content: center;
-  padding: .5rem 1rem
-}
-
-.SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList .ButtonBody .SleepingOverlayPerkTitle {
-  align-items: center;
-  display: flex;
-  font-size: 2rem;
-  font-weight: 800;
-  justify-content: center;
-  min-width: auto
-}
-
-.SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkList .ButtonBody .SleepingOverlayPerkDescription {
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  color: #cfcfcf;
-  display: -webkit-box;
-  font-size: 1.25rem;
-  font-weight: 700;
-  overflow-x: hidden;
-  overflow-y: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  white-space: normal
-}
-
-.SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom {
-  align-items: center;
-  display: flex;
-  justify-content: center;
-  width: 100%
-}
-
-.SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayPerkBottomSide {
-  display: flex;
-  flex: 12rem 1 1;
-  gap: .5rem;
-  justify-content: flex-end
-}
-
-.SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayPerkBottomSide .SleepingOverlayBedIcon {
-  border-radius: 0;
-  font-size: 2rem
-}
-
-.SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayPerkBottomSide .SleepingOverlayBedIcon.SleepingOverlayBedIconActive {
-  border: 2px solid #ffb914
-}
-
-.SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayPerkBottomSide .SleepingOverlayBedIcon:not(.SleepingOverlayBedIconActive) {
-  border: 2px solid #cfcfcf;
-  opacity: .4
-}
-
-.SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayWakeUpButton {
-  font-size: 2rem
-}
-
-.SleepingOverlay .SleepingOverlayBody .SleepingOverlayPerkBottom .SleepingOverlayWakeUpButton .ButtonBody {
-  align-items: center;
-  display: flex;
-  font-weight: 700;
-  justify-content: center;
-  min-width: 15rem;
-  padding: 1rem
-}
-
-.DirectionalDamage {
-  left: 50%;
-  pointer-events: none;
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%) translateX(-50%);
-  z-index: 1
-}
-
-.DamageIndicator {
-  border: .4rem solid transparent;
-  border-radius: 50%;
-  border-top-color: #fc6464;
-  height: 3vw;
-  width: 3vw
-}
-
-.DamageIndicator.DamageIndicatorFullCircle {
-  border-color: #fc6464
-}
-
-.DamageIndicator.DamageIndicatorIdle {
-  display: none
-}
-
-.SoundDirections {
-  height: max(3.8rem, 64px);
-  left: 50%;
-  pointer-events: none;
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%) translateX(-50%);
-  width: max(3.8rem, 64px);
-  z-index: -1
-}
-
-.SoundDirections.SoundDirectionsHidden {
-  visibility: hidden
-}
-
-.SoundDirections .SoundCue {
-  inset: 0;
-  position: absolute
-}
-
-.SoundDirections .SoundCue:before {
-  background-color: #f2f2f2;
-  border: 1px solid #0f0f0f;
-  content: "";
-  height: .2rem;
-  left: 50%;
-  position: absolute;
-  top: 0;
-  transform: translateX(-50%);
-  width: .7rem
-}
-
-.SoundDirections .SoundCue.SoundCue-combat:before,
-.SoundDirections .SoundCue.SoundCue-explosion:before {
-  height: .35rem;
-  width: 1.4rem
-}
-
-.SoundDirections .SoundCue.SoundCueAway {
-  visibility: hidden
-}
-
-.SoundDirections .SoundCue.SoundCueIdle {
-  display: none
-}
-
 @keyframes rainbowShimmer {
   0% {
     transform: translateX(0)
@@ -288,134 +97,233 @@
   }
 }
 
-.Crosshair {
+.PromptGenericPopup.RankBenefitPopup {
   align-items: center;
-  color: #fff;
+  box-sizing: border-box;
   display: flex;
-  font-size: 1.3rem;
-  font-weight: 900;
-  justify-content: center;
-  left: 50%;
-  line-height: 1;
-  margin-top: -2px;
+  flex-direction: column;
+  max-height: calc(100dvh - 5rem);
+  max-width: min(90vw, 34rem);
+  overflow-x: hidden;
+  overflow-y: auto;
+  text-align: center
+}
+
+@media(max-height:500px) {
+  .PromptGenericPopup.RankBenefitPopup {
+    max-width: min(90vw, 48rem)
+  }
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupLogo {
+  flex-shrink: 0;
+  height: 4.5rem;
+  margin-bottom: .75rem;
+  order: -1;
+  width: 4.5rem
+}
+
+@media(max-height:600px) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupLogo {
+    display: none
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px)and (min-height:341px) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupLogo {
+    display: block;
+    height: max(4rem, 30px);
+    margin-bottom: .25rem;
+    width: max(4rem, 30px)
+  }
+}
+
+.PromptGenericPopup.RankBenefitPopup .PromptGenericPopupTitle {
+  overflow-wrap: anywhere
+}
+
+@media(max-height:600px) {
+  .PromptGenericPopup.RankBenefitPopup .PromptGenericPopupTitle {
+    padding-inline: 4rem
+  }
+}
+
+@media(max-height:500px)and (orientation:landscape) {
+  .PromptGenericPopup.RankBenefitPopup .PromptGenericPopupTitle {
+    padding-inline: 6rem
+  }
+}
+
+.PromptGenericPopup.RankBenefitPopup .PromptGenericPopupSubtitle {
+  color: #a4a4a4
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe {
+  align-self: stretch;
+  margin-top: 1rem
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribe {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreCta .NewButton {
+  font-size: 1.5rem;
+  font-weight: 800;
+  width: 100%
+}
+
+@media(pointer:coarse) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreCta .NewButton {
+    box-sizing: border-box;
+    min-height: 44px
+  }
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeCta {
+  margin-top: max(.6rem, 12px);
+  position: relative
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeSave {
+  background-color: #1dd06d;
+  color: #1a1f2e;
+  font-size: .8rem;
+  font-weight: 800;
+  padding: .1rem .6rem;
   pointer-events: none;
-  position: fixed;
-  text-shadow: -1.2px 0 #000, 0 1.2px #000, 1.2px 0 #000, 0 -1.2px #000;
-  top: 50%;
-  translate: -50% -50%;
-  z-index: 1
-}
-
-.Crosshair.Touch {
-  font-size: max(1.3rem, 18px)
-}
-
-.GunCrosshairWrapper {
-  transition: opacity .2s
-}
-
-.GunCrosshair {
-  background-color: #fff;
-  border: 1px solid #000;
-  position: fixed;
-  transition: transform .2s ease-out;
-  z-index: 1
-}
-
-.GunCrosshairOverlayWrapper {
-  height: 104vh;
-  height: 104dvh;
-  left: 50%;
-  pointer-events: none;
-  position: fixed;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  transition: filter .3s;
-  width: 104vw;
-  width: 104dvw;
+  position: absolute;
+  right: .5rem;
+  text-shadow: none;
+  top: 0;
+  transform: translateY(-55%);
+  white-space: nowrap;
   z-index: 2
 }
 
-.GunCrosshairOverlayWrapper .GunCrosshairOverlay {
-  background-color: #000;
-  height: 100%;
-  left: 0;
-  -webkit-mask-image: radial-gradient(circle, transparent 40%, #000 41%);
-  mask-image: radial-gradient(circle, transparent 40%, #000 41%);
-  position: absolute;
-  top: 0;
-  width: 100%
-}
-
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine1,
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine2 {
-  position: absolute
-}
-
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine1 {
-  border-top: 1px dashed #000;
-  height: 1px;
-  left: 0;
-  top: 50%;
-  translate: 0 -25%;
-  width: 100%
-}
-
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine2 {
-  border-left: 1px dashed #000;
-  height: 100%;
-  left: 50%;
-  top: 0;
-  translate: -25% 0;
-  width: 1px
-}
-
-.GunCrosshairOverlayWrapper .GunCrosshairOverlayDot {
-  border: 1px solid rgba(204, 20, 20, .5);
-  border-radius: 50%;
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeCta .GoldButton {
   box-sizing: border-box;
-  height: 5px;
-  left: 50%;
-  position: absolute;
-  top: 50%;
-  translate: -50% -50%;
-  width: 5px
+  font-size: max(1.75rem, 18px);
+  min-height: max(3.5rem, 52px)
 }
 
-.Crosshair.CrosshairInPreview {
-  position: absolute
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeCta .GoldButton:not(.DisabledNewButton) {
+  background-image: linear-gradient(180deg, #fcd373, #ffb914 45%, #ff922b);
+  border-color: #ffb914;
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32)
 }
 
-.CrosshairShapes {
-  inset: 0;
-  pointer-events: none;
-  position: fixed;
-  z-index: 1
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .StoreSubscribeSave {
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  font-size: max(1.15rem, 13px);
+  padding: .15rem .7rem;
+  transform: translateY(-55%) rotate(3deg)
 }
 
-.CrosshairShapes.CrosshairInPreview {
-  position: absolute;
-  z-index: auto
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupOneOff {
+  display: flex;
+  justify-content: center;
+  margin-top: .75rem
 }
 
-.CrosshairShapes .CrosshairPart,
-.CrosshairShapes .CrosshairRing,
-.CrosshairShapes .CrosshairShapesOrigin,
-.CrosshairShapes .CrosshairShapesPress {
-  position: absolute
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupBuy {
+  margin-top: .5rem
 }
 
-.CrosshairShapes .CrosshairShapesPress {
-  left: 0;
-  top: 0
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupBuy .NewButton {
+  font-size: max(1.25rem, 14px)
 }
 
-.CrosshairShapes.CrosshairSpreads [data-arm] {
-  transition: left .2s ease-out, top .2s ease-out
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupBuy .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: .5rem;
+  justify-content: center;
+  white-space: nowrap
 }
 
-.CrosshairShapes .CrosshairRing {
-  border-radius: 50%;
-  border-style: solid;
-  box-sizing: border-box
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .RankBenefitPopupBuy .StoreCtaPrice {
+  align-items: center;
+  display: flex;
+  gap: .5rem
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .HyperRankTilePerks {
+  grid-template-columns: 1fr;
+  justify-content: center
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupSubscribe .HyperRankTilePerks li {
+  white-space: normal
+}
+
+.PromptGenericPopup.RankBenefitPopup .PromptGenericPopupBody {
+  align-self: stretch
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupDetails {
+  color: #a4a4a4;
+  flex-shrink: 0;
+  font-size: 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupDetailsColumns {
+  column-count: 2;
+  column-gap: 1.5rem
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupDetailsColumns li {
+  break-inside: avoid;
+  page-break-inside: avoid
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits {
+  background: none;
+  border: 0;
+  color: #a4a4a4;
+  cursor: pointer;
+  flex-shrink: 0;
+  font: inherit;
+  font-size: max(1.1rem, 13px);
+  margin-top: .75rem;
+  padding: 0;
+  text-decoration: underline
+}
+
+@media(pointer:coarse) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits {
+    box-sizing: border-box;
+    margin-top: 0;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(hover:hover) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits:hover {
+    color: #cfcfcf
+  }
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits.pad-focused {
+  color: #cfcfcf
+}
+
+@media(hover:none) {
+  .PromptGenericPopup.RankBenefitPopup .RankBenefitPopupAllBenefits:active {
+    color: #cfcfcf
+  }
+}
+
+.PromptGenericPopup.RankBenefitPopup .RankBenefitPopupNote {
+  color: #a4a4a4;
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  margin: .5rem 0 0
 }

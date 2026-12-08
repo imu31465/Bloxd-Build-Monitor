@@ -1,58 +1,70 @@
 export const id = 175;
 export const ids = [175];
 export const modules = {
-  8800: (xx, px, gx) => {
-    gx.r(px), gx.d(px, {
-      CoolMathGamesSdkAdaptor: () => Ux
+  8819: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      GameDistributionSdkAdaptor: () => sP
     });
-    var Zx = gx(1622),
-      Px = gx(1412);
-    class Ux extends Zx.d {
-      constructor() {
-        super(), this.name = "coolmathgames", this.adBreakStartCallback = () => {
-          console.error("adBreakStartCallback not set")
-        }, this.adBreakCompleteCallback = () => {
-          console.error("adBreakCompleteCallback not set")
-        }, document.addEventListener("adBreakStart", this.doAdBreakStart.bind(this)), document.addEventListener("adBreakComplete", this.doAdBreakComplete.bind(this))
-      }
-      doAdBreakStart() {
-        this.adBreakStartCallback();
-        const xx = document.getElementsByClassName("ads-popup");
-        for (const px of xx) px instanceof HTMLElement && (px.style.position = "fixed")
-      }
-      doAdBreakComplete() {
-        this.adBreakCompleteCallback()
+    var AP = RP(1635),
+      fP = RP(1409);
+    class sP extends AP.c {
+      constructor(PP) {
+        super(), this.setOnEndCb = PP, this.name = "gamedistribution"
       }
       static async setup() {
-        return await (0, Px.b)("https://ajax.googleapis.com/ajax/libs/jquery/3.6.3/jquery.min.js"), await (0, Px.b)("https://www.coolmathgames.com/sites/default/files/cmg-ads.js"), new Ux
+        let PP;
+        let JP;
+        return window.GD_OPTIONS = {
+          gameId: "b35b336d21654aa5a378480d13ed7225",
+          onEvent: RP => {
+            const AP = () => {
+              JP && (window.adCompleteSoResume(), JP = !1), PP && (PP(), PP = null)
+            };
+            switch (RP.name) {
+              case "SDK_GAME_START":
+                console.log("Gamedis SDK_GAME_START"), JP = !1, PP ? (PP(), PP = null, window.adCompleteSoResume()) : console.error("onEndCb is not defined during SDK_GAME_START for gamedis sdk. Probably means error happened before.");
+                break;
+              case "SDK_GAME_PAUSE":
+                console.log("Gamedis SDK_GAME_PAUSE"), window.adStartSoPause(null, {
+                  preventMovement: !0
+                }), JP = !0;
+                break;
+              case "SDK_ERROR":
+                console.error("Gamedis SDK_ERROR fired"), AP();
+                break;
+              case "SDK_GDPR_TRACKING":
+              case "SDK_GDPR_TARGETING":
+              default:
+                break;
+              case "AD_ERROR":
+                console.error("Gamedis AD_ERROR fired"), AP();
+                break;
+              case "AD_IS_ALREADY_RUNNING":
+                console.error("Gamedis AD_IS_ALREADY_RUNNING fired"), AP();
+                break;
+              case "DISPLAYAD_ERROR":
+                console.error("Gamedis DISPLAYAD_ERROR fired"), console.error(RP)
+            }
+          }
+        }, await (0, fP.b)("https://html5.api.gamedistribution.com/main.min.js", {
+          id: "gamedistribution-jssdk"
+        }), new sP((JP => {
+          PP = JP
+        }))
       }
-      playVideoAd(xx, px) {
-        this.adBreakStartCallback = () => {
-          console.log("CoolMathGames adBreak Started"), window.adStartSoPause(null, {
-            preventMovement: !0
-          })
-        }, this.adBreakCompleteCallback = () => {
-          console.log("CoolMathGames adBreak Complete"), window.adCompleteSoResume(), xx()
-        }, window.hasOwnProperty("cmgAdBreak") && window.cmgAdBreak()
+      playVideoAd(PP, JP) {
+        this.setOnEndCb(PP), console.log("Requesting gamedis preroll"), window.gdsdk.showAd()
       }
-      onGameplayStart() {
-        try {
-          window.parent.cmgGameEvent("start")
-        } catch {
-          console.log("Couldn't access cmgGameEvent on parent")
-        }
+      willRequestBanner() {
+        return void 0 !== window.gdsdk.AdType.Display
       }
-      onGameplayStop() {}
-      onGameEntered() {
-        try {
-          window.parent.cmgGameEvent("start")
-        } catch {
-          console.log("Couldn't access cmgGameEvent on parent")
-        }
+      renderBanner(PP) {
+        console.log("Getting new gamedis banners"), this.willRequestBanner() ? (console.log("requesting gamedis banner into", document.getElementById(PP.divId)), console.log("Params to window.gdsdk.showAd", window.gdsdk.AdType.Display, PP.divId), window.gdsdk.showAd(window.gdsdk.AdType.Display, {
+          containerId: PP.divId
+        }).then((() => console.info("showAd(window.gdsdk.AdType.Display) resolved."))).catch((PP => console.info(PP)))) : console.error("window.gdsdk.AdType.Display is undefined")
       }
-      onGameExited() {}
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

@@ -1,79 +1,88 @@
 export const id = 722;
 export const ids = [722];
 export const modules = {
-  67726: (xx, px, gx) => {
-    gx.d(px, {
-      createShadowTask: () => Ux
-    });
-    var Zx = null;
-
-    function Px(xx) {
-      return Zx?.get(xx)
+  68345: (PP, JP, RP) => {
+    function AP(PP) {
+      return PP.features.has("timestamp-query")
     }
 
-    function Ux(xx, px) {
-      const gx = new Set;
-      0;
-      const Zx = {
-        name: "es",
-        engine: xx,
-        Rl: px,
-        _passes: [],
-        async _preload() {
-          const xx = [];
-          for (const gx of px.lights) {
-            const px = gx.shadowGenerator,
-              Zx = px ? Px(px) : null;
-            px?._preloadShadowTask && Zx && xx.push(bx(px, Zx))
+    function fP(PP) {
+      return AP(PP) ? {
+        device: PP,
+        markerPipeline: PP.createComputePipeline({
+          layout: "auto",
+          compute: {
+            module: PP.createShaderModule({
+              code: "@compute @workgroup_size(1) fn main() {}"
+            }),
+            entryPoint: "main"
           }
-          await Promise.all(xx)
-        },
-        record() {
-          Zx._passes.length = 0;
-          for (const Zx of px.lights) {
-            const Ux = Zx.shadowGenerator,
-              bx = Ux ? Px(Ux) : null;
-            if (Ux?._ensureShadowTaskState && bx && !Ux._preloadPending) {
-              gx.add(Ux);
-              const Zx = Ux._ensureShadowTaskState(xx, px, bx),
-                Px = px._renderableVersion;
-              Zx._task.record(), Zx._recordedVersion = Px
-            }
-          }
-        },
-        execute() {
-          let Zx = 0;
-          for (const Ux of px.lights) {
-            const bx = Ux.shadowGenerator,
-              Fx = bx ? Px(bx) : null;
-            if (bx?._ensureShadowTaskState && bx._renderShadowMap && Fx && !bx._preloadPending) {
-              gx.add(bx);
-              const Px = bx._shadowTaskState ?? null,
-                Ux = bx._ensureShadowTaskState(xx, px, Fx);
-              if (Ux !== Px || Ux._recordedVersion !== px._renderableVersion) {
-                const xx = px._renderableVersion;
-                Ux._task.record(), Ux._recordedVersion = xx
-              }
-              Zx += bx._renderShadowMap(xx, Ux)
-            }
-          }
-          return Zx
-        },
-        dispose() {
-          Zx._passes.length = 0;
-          for (const xx of gx) {
-            const px = xx._shadowTaskState;
-            px && (px._task.dispose(), xx._shadowTaskState = void 0)
-          }
-          gx.clear()
+        }),
+        querySet: PP.createQuerySet({
+          type: "timestamp",
+          count: 2
+        }),
+        resolveBuf: PP.createBuffer({
+          size: 16,
+          usage: GPUBufferUsage.QUERY_RESOLVE | GPUBufferUsage.COPY_SRC
+        }),
+        pool: [],
+        lastMs: 0,
+        inFlight: 0
+      } : null
+    }
+
+    function sP(PP, JP) {
+      const RP = JP.beginComputePass({
+        timestampWrites: {
+          querySet: PP.querySet,
+          beginningOfPassWriteIndex: 0
         }
-      };
-      return Zx
+      });
+      RP.setPipeline(PP.markerPipeline), RP.dispatchWorkgroups(1), RP.end()
     }
-    async function bx(xx, px) {
-      xx._preloadPending = px, await (xx._preloadShadowTask?.(px)), xx._preloadPending === px && (xx._preloadPending = void 0)
+
+    function SP(PP, JP) {
+      const RP = JP.beginComputePass({
+        timestampWrites: {
+          querySet: PP.querySet,
+          endOfPassWriteIndex: 1
+        }
+      });
+      RP.setPipeline(PP.markerPipeline), RP.dispatchWorkgroups(1), RP.end()
     }
+
+    function GP(PP) {
+      if (PP.inFlight > 3) return;
+      const JP = PP.device,
+        RP = PP.pool.pop() ?? JP.createBuffer({
+          size: 16,
+          usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ
+        }),
+        AP = JP.createCommandEncoder();
+      AP.resolveQuerySet(PP.querySet, 0, 2, PP.resolveBuf, 0), AP.copyBufferToBuffer(PP.resolveBuf, 0, RP, 0, 16), JP.queue.submit([AP.finish()]), PP.inFlight++, RP.mapAsync(GPUMapMode.READ).then((() => {
+        const JP = new BigInt64Array(RP.getMappedRange()),
+          AP = Number(JP[1] - JP[0]) / 1e6;
+        AP >= 0 && AP < 5e3 && (PP.lastMs = PP.lastMs > 0 ? .8 * PP.lastMs + .2 * AP : AP), RP.unmap(), PP.pool.push(RP), PP.inFlight--
+      }), (() => {
+        PP.inFlight--
+      }))
+    }
+
+    function lP(PP) {
+      PP.querySet.destroy(), PP.resolveBuf.destroy();
+      for (const JP of PP.pool) JP.destroy();
+      PP.pool.length = 0
+    }
+    RP.r(JP), RP.d(JP, {
+      createGpuFrameTimer: () => fP,
+      destroyGpuFrameTimer: () => lP,
+      gpuFrameTimerBegin: () => sP,
+      gpuFrameTimerEnd: () => SP,
+      gpuFrameTimerResolve: () => GP,
+      gpuTimingSupportedFor: () => AP
+    })
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

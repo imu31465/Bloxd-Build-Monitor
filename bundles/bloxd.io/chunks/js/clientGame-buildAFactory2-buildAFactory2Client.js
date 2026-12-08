@@ -1,183 +1,183 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  40193: (xx, px, gx) => {
-    gx.d(px, {
-      c: () => Ix,
-      g: () => vx,
-      i: () => wx,
-      l: () => Yx,
-      p: () => ax,
-      r: () => dx,
-      s: () => cx
+  40473: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => pP,
+      f: () => LP,
+      g: () => vP,
+      j: () => ZP,
+      l: () => jP,
+      m: () => HP,
+      n: () => xP
     });
-    var Zx = gx(36926),
-      Px = gx(3903),
-      Ux = gx(3911),
-      bx = gx(11056),
-      Fx = gx(1764),
-      fx = gx(39751),
-      zx = gx(74),
-      kx = gx(92),
-      sx = gx(1526);
+    var AP = RP(37095),
+      fP = RP(3902),
+      sP = RP(3904),
+      SP = RP(11053),
+      GP = RP(1781),
+      lP = RP(39959),
+      wP = RP(71),
+      IP = RP(93),
+      gP = RP(1536);
 
-    function ax() {
-      var xx;
-      return (0, Fx.h)(Px.i, (0, Px.E)()), (0, sx.jsx)(sx.Fragment, {
-        children: null === (xx = (0, Px.E)()) || void 0 === xx ? void 0 : xx.content
+    function jP() {
+      var PP;
+      return (0, GP.l)(fP.h, (0, fP.D)()), (0, gP.jsx)(gP.Fragment, {
+        children: null === (PP = (0, fP.D)()) || void 0 === PP ? void 0 : PP.content
       })
     }
 
-    function wx(xx) {
-      var px;
+    function vP(PP) {
+      var JP;
       let {
-        show: gx
-      } = xx;
-      (0, Fx.h)(Px.i, (0, Px.E)());
-      const fx = null === (px = (0, Px.E)()) || void 0 === px ? void 0 : px.menu;
-      return (0, zx.useEffect)((() => {
-        var xx;
-        gx || (null === fx || void 0 === fx || null === (xx = fx.onClose) || void 0 === xx || xx.call(fx), (0, Ux.o)())
-      }), [gx, fx]), (0, zx.useEffect)((() => gx ? (0, bx.f)(Ux.r, Ux.c) : void 0), [gx]), (0, sx.jsx)(Zx.b, {
-        showing: gx,
+        show: RP
+      } = PP;
+      (0, GP.l)(fP.h, (0, fP.D)());
+      const lP = null === (JP = (0, fP.D)()) || void 0 === JP ? void 0 : JP.menu;
+      return (0, wP.useEffect)((() => {
+        var PP;
+        RP || (null === lP || void 0 === lP || null === (PP = lP.onClose) || void 0 === PP || PP.call(lP), (0, sP.v)())
+      }), [RP, lP]), (0, wP.useEffect)((() => RP ? (0, SP.e)(sP.C, sP.g) : void 0), [RP]), (0, gP.jsx)(AP.e, {
+        showing: RP,
         globallyUniqueKey: "clientGameMenu",
-        children: null === fx || void 0 === fx ? void 0 : fx.content
+        children: null === lP || void 0 === lP ? void 0 : lP.content
       })
     }
-    const Nx = new Map;
+    const yP = new Map;
 
-    function lx(xx) {
-      let px = Nx.get(xx);
-      return px || (px = new fx.d, Nx.set(xx, px)), px
+    function zP(PP) {
+      let JP = yP.get(PP);
+      return JP || (JP = new lP.b, yP.set(PP, JP)), JP
     }
 
-    function Ix(xx) {
+    function pP(PP) {
       let {
-        placement: px = "bottom"
-      } = xx;
-      const gx = (0, zx.useRef)(null);
-      return (0, zx.useLayoutEffect)((() => lx(px).claim(gx.current)), [px]), (0, sx.jsx)("div", {
-        ref: gx,
-        id: `clientGameHud-${px}`,
+        placement: JP = "bottom"
+      } = PP;
+      const RP = (0, wP.useRef)(null);
+      return (0, wP.useLayoutEffect)((() => zP(JP).claim(RP.current)), [JP]), (0, gP.jsx)("div", {
+        ref: RP,
+        id: `clientGameHud-${JP}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function cx(xx) {
-      return (0, fx.g)(lx(xx))
+    function xP(PP) {
+      return (0, lP.c)(zP(PP))
     }
 
-    function vx(xx) {
+    function LP(PP) {
       let {
-        children: px,
-        placement: gx = "bottom"
-      } = xx;
-      const Zx = cx(gx);
-      return Zx ? (0, kx.createPortal)(px, Zx) : null
+        children: JP,
+        placement: RP = "bottom"
+      } = PP;
+      const AP = xP(RP);
+      return AP ? (0, IP.createPortal)(JP, AP) : null
     }
-    const dx = new fx.d;
+    const HP = new lP.b;
 
-    function Yx() {
-      const xx = (0, fx.g)(dx);
-      return (0, sx.jsx)("div", {
+    function ZP() {
+      const PP = (0, lP.c)(HP);
+      return (0, gP.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === xx ? void 0 : {
-          "--top-hud-floor": `${xx}px`
+        style: null === PP ? void 0 : {
+          "--top-hud-floor": `${PP}px`
         },
-        children: (0, sx.jsx)(Ix, {
+        children: (0, gP.jsx)(pP, {
           placement: "topCentre"
         })
       })
     }
   },
-  36926: (xx, px, gx) => {
-    gx.d(px, {
-      b: () => Ux
+  37095: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => sP
     });
-    var Zx = gx(6098),
-      Px = gx(6105);
+    var AP = RP(6171),
+      fP = RP(6177);
 
-    function Ux(xx) {
+    function sP(PP) {
       let {
-        children: px,
-        showing: gx,
-        globallyUniqueKey: Ux,
-        alwaysMountChildren: bx = !1,
-        doGameplayStartStopOnShow: Fx = !0,
-        keepsMovement: fx = !1
-      } = xx;
-      return (0, Px.b)(!0, gx, Ux, fx), (0, Zx.c)(Fx, gx), gx || bx ? px : null
+        children: JP,
+        showing: RP,
+        globallyUniqueKey: sP,
+        alwaysMountChildren: SP = !1,
+        doGameplayStartStopOnShow: GP = !0,
+        keepsMovement: lP = !1
+      } = PP;
+      return (0, fP.e)(!0, RP, sP, lP), (0, AP.c)(GP, RP), RP || SP ? JP : null
     }
   },
-  11056: (xx, px, gx) => {
-    gx.d(px, {
-      b: () => Ux,
-      f: () => Px
+  11053: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => sP,
+      e: () => fP
     });
-    let Zx = null;
-    const Px = function(xx) {
-        const px = {
-          cycle: xx,
+    let AP = null;
+    const fP = function(PP) {
+        const JP = {
+          cycle: PP,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Zx = px, () => {
-          Zx === px && (Zx = null)
+        return AP = JP, () => {
+          AP === JP && (AP = null)
         }
       },
-      Ux = () => {
-        var xx;
-        return null !== (xx = Zx) && void 0 !== xx && xx.canCycle() ? Zx.cycle : null
+      sP = () => {
+        var PP;
+        return null !== (PP = AP) && void 0 !== PP && PP.canCycle() ? AP.cycle : null
       }
   },
-  40344: (xx, px, gx) => {
-    gx.d(px, {
-      e: () => Px,
-      g: () => Ux
+  40660: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => fP,
+      c: () => sP
     });
-    const Zx = new Map;
+    const AP = new Map;
 
-    function Px(xx) {
-      var px;
-      return null === xx ? null : null !== (px = Zx.get(xx)) && void 0 !== px ? px : null
+    function fP(PP) {
+      var JP;
+      return null === PP ? null : null !== (JP = AP.get(PP)) && void 0 !== JP ? JP : null
     }
 
-    function Ux(xx, px) {
-      return Zx.set(xx, px), () => {
-        Zx.get(xx) === px && Zx.delete(xx)
+    function sP(PP, JP) {
+      return AP.set(PP, JP), () => {
+        AP.get(PP) === JP && AP.delete(PP)
       }
     }
   },
-  42160: (xx, px, gx) => {
-    gx.d(px, {
-      c: () => bx
+  42443: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => SP
     });
-    var Zx = gx(42167);
-    const Px = [0, 0, 0];
-    class Ux {
-      constructor(xx) {
-        let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Px;
-        this.pool = xx, this.origin = px, this.count = 0, this.free = []
+    var AP = RP(42446);
+    const fP = [0, 0, 0];
+    class sP {
+      constructor(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fP;
+        this.pool = PP, this.origin = JP, this.count = 0, this.free = []
       }
       take() {
-        var xx;
-        const px = null !== (xx = this.free.pop()) && void 0 !== xx ? xx : this.count++;
-        return px >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, px + 1)), this.hide(px), px
+        var PP;
+        const JP = null !== (PP = this.free.pop()) && void 0 !== PP ? PP : this.count++;
+        return JP >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, JP + 1)), this.hide(JP), JP
       }
-      release(xx) {
-        this.hide(xx), this.free.push(xx)
+      release(PP) {
+        this.hide(PP), this.free.push(PP)
       }
-      write(xx, px, gx, Px) {
+      write(PP, JP, RP, fP) {
         const {
-          records: Ux
+          records: sP
         } = this.pool, {
-          origin: bx
-        } = this, Fx = xx * Zx.b;
-        Ux[Fx] = px - bx[0], Ux[Fx + 1] = gx - bx[1], Ux[Fx + 2] = Px - bx[2], Ux[Fx + Zx.c] = 0, this.pool.markDirty(xx)
+          origin: SP
+        } = this, GP = PP * AP.c;
+        sP[GP] = JP - SP[0], sP[GP + 1] = RP - SP[1], sP[GP + 2] = fP - SP[2], sP[GP + AP.f] = 0, this.pool.markDirty(PP)
       }
-      hide(xx) {
-        this.pool.records[xx * Zx.b + Zx.c] = 1, this.pool.markDirty(xx)
+      hide(PP) {
+        this.pool.records[PP * AP.c + AP.f] = 1, this.pool.markDirty(PP)
       }
       commit() {
         this.pool.commit(this.count)
@@ -186,86 +186,86 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class bx {
-      constructor(xx, px, gx) {
-        this.api = xx, this.model = px, this.initialCapacity = gx, this.kinds = new Map, this.origin = [0, 0, 0]
+    class SP {
+      constructor(PP, JP, RP) {
+        this.api = PP, this.model = JP, this.initialCapacity = RP, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(xx) {
-        let px = this.kinds.get(xx);
-        if (void 0 === px) {
-          const gx = this.api.createInstancePool({
+      kindOf(PP) {
+        let JP = this.kinds.get(PP);
+        if (void 0 === JP) {
+          const RP = this.api.createInstancePool({
             ...this.model,
-            item: xx
+            item: PP
           }, this.initialCapacity);
-          null === gx || void 0 === gx || gx.setOrigin(this.origin[0], this.origin[1], this.origin[2]), px = gx && new Ux(gx, this.origin), this.kinds.set(xx, px)
+          null === RP || void 0 === RP || RP.setOrigin(this.origin[0], this.origin[1], this.origin[2]), JP = RP && new sP(RP, this.origin), this.kinds.set(PP, JP)
         }
-        return px
+        return JP
       }
-      follow(xx) {
+      follow(PP) {
         const {
-          origin: px
+          origin: JP
         } = this;
-        if (Math.abs(xx[0] - px[0]) <= 512 && Math.abs(xx[1] - px[1]) <= 512 && Math.abs(xx[2] - px[2]) <= 512) return !1;
-        px[0] = Math.floor(xx[0]), px[1] = Math.floor(xx[1]), px[2] = Math.floor(xx[2]);
-        for (const gx of this.kinds.values()) null === gx || void 0 === gx || gx.pool.setOrigin(px[0], px[1], px[2]);
+        if (Math.abs(PP[0] - JP[0]) <= 512 && Math.abs(PP[1] - JP[1]) <= 512 && Math.abs(PP[2] - JP[2]) <= 512) return !1;
+        JP[0] = Math.floor(PP[0]), JP[1] = Math.floor(PP[1]), JP[2] = Math.floor(PP[2]);
+        for (const RP of this.kinds.values()) null === RP || void 0 === RP || RP.pool.setOrigin(JP[0], JP[1], JP[2]);
         return !0
       }
       commit() {
-        for (const xx of this.kinds.values()) null === xx || void 0 === xx || xx.commit()
+        for (const PP of this.kinds.values()) null === PP || void 0 === PP || PP.commit()
       }
       dispose() {
-        for (const xx of this.kinds.values()) null === xx || void 0 === xx || xx.dispose();
+        for (const PP of this.kinds.values()) null === PP || void 0 === PP || PP.dispose();
         this.kinds.clear()
       }
     }
   },
-  39751: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => Px,
-      g: () => Ux
+  39959: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => fP,
+      c: () => sP
     });
-    var Zx = gx(74);
-    class Px {
+    var AP = RP(71);
+    class fP {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(xx) {
-        if (xx !== this.value) {
-          this.value = xx;
-          for (const xx of this.listeners) xx()
+      set(PP) {
+        if (PP !== this.value) {
+          this.value = PP;
+          for (const PP of this.listeners) PP()
         }
       }
-      claim(xx) {
-        return this.set(xx), () => {
-          this.value === xx && this.set(null)
+      claim(PP) {
+        return this.set(PP), () => {
+          this.value === PP && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(xx) {
-        return this.listeners.add(xx), () => {
-          this.listeners.delete(xx)
+      subscribe(PP) {
+        return this.listeners.add(PP), () => {
+          this.listeners.delete(PP)
         }
       }
     }
 
-    function Ux(xx) {
-      const [px, gx] = (0, Zx.useState)((() => xx.get()));
-      return (0, Zx.useEffect)((() => (gx(xx.get()), xx.subscribe((() => {
-        gx(xx.get())
-      })))), [xx]), px
+    function sP(PP) {
+      const [JP, RP] = (0, AP.useState)((() => PP.get()));
+      return (0, AP.useEffect)((() => (RP(PP.get()), PP.subscribe((() => {
+        RP(PP.get())
+      })))), [PP]), JP
     }
   },
-  42111: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => Ux,
-      g: () => Nx
+  42399: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => sP,
+      g: () => yP
     });
-    var Zx = gx(909),
-      Px = gx(41266);
-    const Ux = 1.2,
-      bx = {
+    var AP = RP(898),
+      fP = RP(41567);
+    const sP = 1.2,
+      SP = {
         poseRig: "golem",
         physicsBodyDimensions: {
           width: .5,
@@ -277,10 +277,10 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        Qb: .5,
-        oPx: !1
+        Rg: .5,
+        SsP: !1
       },
-      Fx = {
+      GP = {
         physicsBodyDimensions: {
           width: .5,
           height: 2.5
@@ -291,24 +291,24 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        Qb: .5,
-        oPx: !1
+        Rg: .5,
+        SsP: !1
       },
-      fx = {
+      lP = {
         physicsBodyDimensions: {
-          width: Zx.f.qc,
-          height: Zx.f.hc
+          width: AP.d.Zx,
+          height: AP.d.nx
         },
         hitBoxDimensions: {
-          width: Zx.f.qc + .4,
-          height: Zx.f.hc + .6
+          width: AP.d.Zx + .4,
+          height: AP.d.nx + .6
         },
-        eyeHeight: Zx.f.hc * Zx.f.playerEyeToHeightRatio,
-        rideHeight: Zx.f.hc - .3,
-        Qb: .5,
-        oPx: !1
+        eyeHeight: AP.d.nx * AP.d.playerEyeToHeightRatio,
+        rideHeight: AP.d.nx - .3,
+        Rg: .5,
+        SsP: !1
       },
-      zx = {
+      wP = {
         physicsBodyDimensions: {
           width: .5,
           height: .95
@@ -319,10 +319,10 @@ export const modules = {
         },
         eyeHeight: .9,
         rideHeight: .5,
-        Qb: .5,
-        oPx: !1
+        Rg: .5,
+        SsP: !1
       },
-      kx = {
+      IP = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.8
@@ -333,10 +333,10 @@ export const modules = {
         },
         eyeHeight: 1.3,
         rideHeight: 1.3,
-        Qb: .5,
-        oPx: !1
+        Rg: .5,
+        SsP: !1
       },
-      sx = {
+      gP = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -347,10 +347,10 @@ export const modules = {
         },
         eyeHeight: 1.9,
         rideHeight: 1,
-        Qb: .5,
-        oPx: !1
+        Rg: .5,
+        SsP: !1
       },
-      ax = {
+      jP = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -361,24 +361,24 @@ export const modules = {
         },
         eyeHeight: 2,
         rideHeight: 1.8,
-        Qb: .5,
-        oPx: !1
+        Rg: .5,
+        SsP: !1
       },
-      wx = {
+      vP = {
         Player: {
           defaultName: "Player",
           physicsBodyDimensions: {
-            width: Zx.f.qc,
-            height: Zx.f.hc
+            width: AP.d.Zx,
+            height: AP.d.nx
           },
           hitBoxDimensions: {
-            width: Zx.f.qc + .4,
-            height: Zx.f.hc + .6
+            width: AP.d.Zx + .4,
+            height: AP.d.nx + .6
           },
-          eyeHeight: Zx.f.hc * Zx.f.playerEyeToHeightRatio,
-          rideHeight: Zx.f.hc - .1,
-          Qb: Px.f.Qb,
-          oPx: !0
+          eyeHeight: AP.d.nx * AP.d.playerEyeToHeightRatio,
+          rideHeight: AP.d.nx - .1,
+          Rg: fP.h.Rg,
+          SsP: !0
         },
         Pig: {
           poseNameRise: {
@@ -394,8 +394,8 @@ export const modules = {
           },
           eyeHeight: .8,
           rideHeight: .5,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         Cow: {
           physicsBodyDimensions: {
@@ -408,8 +408,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: 1,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         Sheep: {
           physicsBodyDimensions: {
@@ -422,8 +422,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: .8,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         Horse: {
           physicsBodyDimensions: {
@@ -436,23 +436,23 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: .9,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         Camel: {
-          modelScale: Ux,
+          modelScale: sP,
           physicsBodyDimensions: {
-            width: .5 * Ux,
-            height: 2.1 * Ux
+            width: .5 * sP,
+            height: 2.1 * sP
           },
           hitBoxDimensions: {
-            width: 1.6 * Ux,
-            height: 2.3 * Ux
+            width: 1.6 * sP,
+            height: 2.3 * sP
           },
-          eyeHeight: 2.1 * Ux,
-          rideHeight: 1.5 * Ux,
-          Qb: .5,
-          oPx: !1
+          eyeHeight: 2.1 * sP,
+          rideHeight: 1.5 * sP,
+          Rg: .5,
+          SsP: !1
         },
         Slime: {
           physicsBodyDimensions: {
@@ -465,37 +465,37 @@ export const modules = {
           },
           eyeHeight: .5,
           rideHeight: .5,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
-        "Cave Golem": bx,
+        "Cave Golem": SP,
         "Draugr Zombie": {
-          ...fx,
+          ...lP,
           defaultPose: "zombie"
         },
-        "Draugr Skeleton": fx,
-        "Frost Golem": bx,
+        "Draugr Skeleton": lP,
+        "Frost Golem": SP,
         "Frost Zombie": {
-          ...fx,
+          ...lP,
           defaultPose: "zombie"
         },
-        "Frost Skeleton": fx,
+        "Frost Skeleton": lP,
         "Draugr Knight": {
           physicsBodyDimensions: {
-            width: Zx.f.qc,
-            height: Zx.f.hc
+            width: AP.d.Zx,
+            height: AP.d.nx
           },
           hitBoxDimensions: {
-            width: Zx.f.qc + .4,
+            width: AP.d.Zx + .4,
             height: 2.8
           },
           eyeHeight: 1.9,
           rideHeight: 1.8,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
-        Wolf: zx,
-        Bear: kx,
+        Wolf: wP,
+        Bear: IP,
         Deer: {
           physicsBodyDimensions: {
             width: .5,
@@ -507,10 +507,10 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: .8,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
-        Stag: sx,
+        Stag: gP,
         "Gold Watermelon Stag": {
           physicsBodyDimensions: {
             width: .5,
@@ -522,10 +522,10 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 1,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
-        Gorilla: ax,
+        Gorilla: jP,
         Wildcat: {
           physicsBodyDimensions: {
             width: .5,
@@ -537,16 +537,16 @@ export const modules = {
           },
           eyeHeight: .55,
           rideHeight: .4,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
-        "Draugr Huntress": fx,
-        "Magma Golem": bx,
-        "Spirit Golem": bx,
-        "Spirit Wolf": zx,
-        "Spirit Bear": kx,
-        "Spirit Stag": sx,
-        "Spirit Gorilla": ax,
+        "Draugr Huntress": lP,
+        "Magma Golem": SP,
+        "Spirit Golem": SP,
+        "Spirit Wolf": wP,
+        "Spirit Bear": IP,
+        "Spirit Stag": gP,
+        "Spirit Gorilla": jP,
         "Draugr Warper": {
           physicsBodyDimensions: {
             width: .5,
@@ -558,8 +558,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.8,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         "Frost Wraith": {
           poseRig: "wraith",
@@ -573,8 +573,8 @@ export const modules = {
           },
           eyeHeight: 2.3,
           rideHeight: 2.6,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         "Draugr Reaver": {
           physicsBodyDimensions: {
@@ -587,22 +587,22 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.5,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         NPC: {
           physicsBodyDimensions: {
-            width: Zx.f.qc,
-            height: Zx.f.hc
+            width: AP.d.Zx,
+            height: AP.d.nx
           },
           hitBoxDimensions: {
-            width: Zx.f.qc + .4,
-            height: Zx.f.hc + .6
+            width: AP.d.Zx + .4,
+            height: AP.d.nx + .6
           },
-          eyeHeight: Zx.f.hc * Zx.f.playerEyeToHeightRatio,
-          rideHeight: Zx.f.hc - .1,
-          Qb: .5,
-          oPx: !1
+          eyeHeight: AP.d.nx * AP.d.playerEyeToHeightRatio,
+          rideHeight: AP.d.nx - .1,
+          Rg: .5,
+          SsP: !1
         },
         67: {
           physicsBodyDimensions: {
@@ -615,22 +615,22 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 2.5,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         "Bobino Musculino": {
           physicsBodyDimensions: {
-            width: Zx.f.qc,
-            height: Zx.f.hc
+            width: AP.d.Zx,
+            height: AP.d.nx
           },
           hitBoxDimensions: {
-            width: Zx.f.qc + .4,
-            height: Zx.f.hc + .6
+            width: AP.d.Zx + .4,
+            height: AP.d.nx + .6
           },
-          eyeHeight: Zx.f.hc * Zx.f.playerEyeToHeightRatio,
-          rideHeight: Zx.f.hc - .1,
-          Qb: .5,
-          oPx: !1
+          eyeHeight: AP.d.nx * AP.d.playerEyeToHeightRatio,
+          rideHeight: AP.d.nx - .1,
+          Rg: .5,
+          SsP: !1
         },
         "Capitano Explovissimo": {
           physicsBodyDimensions: {
@@ -643,8 +643,8 @@ export const modules = {
           },
           eyeHeight: 1.5,
           rideHeight: 2,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         "Desert Fennec": {
           physicsBodyDimensions: {
@@ -657,8 +657,8 @@ export const modules = {
           },
           eyeHeight: .65,
           rideHeight: .6,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         "Armour Collector": {
           physicsBodyDimensions: {
@@ -671,8 +671,8 @@ export const modules = {
           },
           eyeHeight: 3.1,
           rideHeight: 3.6,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         "Furnace Knight": {
           physicsBodyDimensions: {
@@ -685,8 +685,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.45,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         "Lil Knight": {
           physicsBodyDimensions: {
@@ -699,8 +699,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.5,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         "Glass Gremlin": {
           physicsBodyDimensions: {
@@ -713,8 +713,8 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.55,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         "Glass Bro": {
           physicsBodyDimensions: {
@@ -727,8 +727,8 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: 2.1,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         "Lord Vulcan": {
           physicsBodyDimensions: {
@@ -741,16 +741,16 @@ export const modules = {
           },
           eyeHeight: 4.1,
           rideHeight: 5.4,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         Zombie: {
-          ...fx,
+          ...lP,
           defaultPose: "zombie"
         },
-        Skeleton: fx,
+        Skeleton: lP,
         Mummy: {
-          ...fx,
+          ...lP,
           defaultPose: "zombie"
         },
         Scorpion: {
@@ -764,8 +764,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .9,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         Vulcanite: {
           physicsBodyDimensions: {
@@ -778,8 +778,8 @@ export const modules = {
           },
           eyeHeight: 1.6,
           rideHeight: 2.1,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         "Evil Tome": {
           physicsBodyDimensions: {
@@ -792,8 +792,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .95,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         "Magma Toad": {
           physicsBodyDimensions: {
@@ -806,8 +806,8 @@ export const modules = {
           },
           eyeHeight: 1,
           rideHeight: 1.1,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         Stalker: {
           physicsBodyDimensions: {
@@ -820,8 +820,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.5,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
         Crone: {
           turnRate: 1.2,
@@ -835,17 +835,17 @@ export const modules = {
           },
           eyeHeight: 2.7,
           rideHeight: 2.8,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         },
-        "Iron Guardian": Fx,
-        "Gold Guardian": Fx,
-        "Diamond Guardian": Fx,
-        "Moonstone Guardian": Fx,
-        "Iron Goofy Golem": Fx,
-        "Gold Goofy Golem": Fx,
-        "Diamond Goofy Golem": Fx,
-        "Moonstone Goofy Golem": Fx,
+        "Iron Guardian": GP,
+        "Gold Guardian": GP,
+        "Diamond Guardian": GP,
+        "Moonstone Guardian": GP,
+        "Iron Goofy Golem": GP,
+        "Gold Goofy Golem": GP,
+        "Diamond Goofy Golem": GP,
+        "Moonstone Goofy Golem": GP,
         "Tiki Terror": {
           poseRig: "tiki",
           physicsBodyDimensions: {
@@ -858,52 +858,52 @@ export const modules = {
           },
           eyeHeight: 3.9,
           rideHeight: 4.3,
-          Qb: .5,
-          oPx: !1
+          Rg: .5,
+          SsP: !1
         }
       };
 
-    function Nx(xx) {
-      return wx[xx]
+    function yP(PP) {
+      return vP[PP]
     }
   },
-  42065: (xx, px, gx) => {
-    gx.d(px, {
-      A: () => nx,
-      B: () => qx,
-      C: () => Yx,
-      F: () => ax,
-      G: () => lx,
-      K: () => cx,
-      L: () => Px,
-      c: () => kx,
-      g: () => fx,
-      h: () => dx,
-      j: () => zx,
-      n: () => Fx,
-      q: () => bx,
-      u: () => Ux,
-      v: () => wx,
-      x: () => hx
+  42355: (PP, JP, RP) => {
+    RP.d(JP, {
+      B: () => DP,
+      D: () => TP,
+      G: () => nP,
+      I: () => ZP,
+      M: () => jP,
+      N: () => zP,
+      Q: () => xP,
+      T: () => fP,
+      c: () => IP,
+      e: () => lP,
+      i: () => HP,
+      l: () => wP,
+      p: () => GP,
+      t: () => SP,
+      x: () => sP,
+      y: () => vP
     });
-    var Zx = gx(11738);
+    var AP = RP(11728);
 
-    function Px(xx) {
-      return Math.floor(xx).toLocaleString("en-US")
+    function fP(PP) {
+      return Math.floor(PP).toLocaleString("en-US")
     }
-    const Ux = 2e3,
-      bx = .005,
-      Fx = .001,
-      fx = 2,
-      zx = "Fluid Tank",
-      kx = "Coolant Mixer",
-      sx = 144;
+    const sP = 2e3,
+      SP = .005,
+      GP = .001,
+      lP = 2,
+      wP = "Fluid Tank",
+      IP = "Coolant Mixer",
+      gP = 144;
 
-    function ax(xx) {
-      const px = xx.split("|")[0];
-      return (0, Zx.k)(px) ? px === Zx.d ? "cryo" : "water" : null
+    function jP(PP) {
+      const JP = PP.split("|")[0];
+      return (0, AP.o)(JP) ? JP === AP.e ? "cryo" : "water" : null
     }
-    const wx = [
+    const vP = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -911,43 +911,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      Nx = 63;
+      yP = 63;
 
-    function lx(xx) {
-      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const gx = px ? function(xx, px, gx) {
-        const Zx = wx.findIndex((Zx => {
-          let [Px, Ux, bx] = Zx;
-          return Px === xx && Ux === px && bx === gx
+    function zP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const RP = JP ? function(PP, JP, RP) {
+        const AP = vP.findIndex((AP => {
+          let [fP, sP, SP] = AP;
+          return fP === PP && sP === JP && SP === RP
         }));
-        return Zx < 0 ? 0 : 1 << Zx
-      }(px[0], px[1], px[2]) : 0;
-      return "maker" === xx ? {
-        kind: xx,
-        faces: gx
-      } : "user" === xx ? {
-        kind: xx,
-        faces: Nx & ~gx
+        return AP < 0 ? 0 : 1 << AP
+      }(JP[0], JP[1], JP[2]) : 0;
+      return "maker" === PP ? {
+        kind: PP,
+        faces: RP
+      } : "user" === PP ? {
+        kind: PP,
+        faces: yP & ~RP
       } : {
-        kind: xx,
-        faces: Nx
+        kind: PP,
+        faces: yP
       }
     }
 
-    function Ix(xx) {
-      return "pipe" === xx || "tank" === xx || "maker" === xx
+    function pP(PP) {
+      return "pipe" === PP || "tank" === PP || "maker" === PP
     }
 
-    function cx(xx, px, gx) {
-      return 0 !== (xx.faces & 1 << gx) && 0 !== (px.faces & 1 << (1 ^ gx)) && (Ix(xx.kind) || Ix(px.kind))
+    function xP(PP, JP, RP) {
+      return 0 !== (PP.faces & 1 << RP) && 0 !== (JP.faces & 1 << (1 ^ RP)) && (pP(PP.kind) || pP(JP.kind))
     }
-    const vx = (xx, px, gx, Zx) => ({
-        input: xx,
-        inputAmount: Zx,
-        output: px,
-        outputAmount: gx
+    const LP = (PP, JP, RP, AP) => ({
+        input: PP,
+        inputAmount: AP,
+        output: JP,
+        outputAmount: RP
       }),
-      dx = {
+      HP = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -966,7 +966,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [vx("Uranium Grit", "Uranium Pellet", 1, 12), vx("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [LP("Uranium Grit", "Uranium Pellet", 1, 12), LP("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -987,32 +987,32 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [vx("Biomass", "", 0, 1)],
+          recipes: [LP("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: sx,
+          cryoMade: gP,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function Yx(xx, px) {
-      return 1e3 * (null !== px && void 0 !== px ? px : 0) / xx.opMs
+    function ZP(PP, JP) {
+      return 1e3 * (null !== JP && void 0 !== JP ? JP : 0) / PP.opMs
     }
 
-    function qx(xx) {
-      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const gx = Yx(dx["Coolant Mixer"], sx) * px;
-      return xx <= 0 ? 0 : Math.ceil(xx / gx - 1e-9)
+    function nP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const RP = ZP(HP["Coolant Mixer"], gP) * JP;
+      return PP <= 0 ? 0 : Math.ceil(PP / RP - 1e-9)
     }
-    const hx = "baf2Water",
-      nx = "baf2WaterRequest"
+    const DP = "baf2Water",
+      TP = "baf2WaterRequest"
   },
-  40633: (xx, px, gx) => {
-    gx.d(px, {
-      b: () => Zx
+  40934: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => AP
     });
-    const Zx = {
+    const AP = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1172,35 +1172,35 @@ export const modules = {
       }
     }
   },
-  42062: (xx, px, gx) => {
-    gx.d(px, {
-      e: () => Lx,
-      f: () => Yx,
-      j: () => dx
+  42349: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => aP,
+      g: () => ZP,
+      h: () => HP
     });
-    var Zx = gx(11659),
-      Px = gx(11684),
-      Ux = gx(11738),
-      bx = gx(42065),
-      Fx = gx(11734);
-    const fx = (0, bx.G)("pipe"),
-      zx = (0, bx.G)("tank"),
-      kx = (0, bx.G)("port"),
-      sx = "Reactor Port";
+    var AP = RP(11649),
+      fP = RP(11667),
+      sP = RP(11728),
+      SP = RP(42355),
+      GP = RP(11724);
+    const lP = (0, SP.N)("pipe"),
+      wP = (0, SP.N)("tank"),
+      IP = (0, SP.N)("port"),
+      gP = "Reactor Port";
 
-    function ax(xx, px, gx) {
-      const Zx = new Set([Ux.e, Ux.d, sx, ...px, ...gx, ...xx ? [bx.j] : []]);
+    function jP(PP, JP, RP) {
+      const AP = new Set([sP.g, sP.e, gP, ...JP, ...RP, ...PP ? [SP.l] : []]);
       return {
-        makers: new Set(px),
-        roots: Zx
+        makers: new Set(JP),
+        roots: AP
       }
     }
-    const wx = {
-        water: ax(!0, ["Condenser"], ["Centrifuge", "Synthesizer", bx.c]),
-        cryo: ax(!1, [bx.c], [])
+    const vP = {
+        water: jP(!0, ["Condenser"], ["Centrifuge", "Synthesizer", SP.c]),
+        cryo: jP(!1, [SP.c], [])
       },
-      Nx = new Set([...wx.water.roots, ...wx.cryo.roots]),
-      lx = {
+      yP = new Set([...vP.water.roots, ...vP.cryo.roots]),
+      zP = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -1208,120 +1208,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      Ix = Px.h.map((xx => lx[xx])),
-      cx = Ix.map((xx => {
-        let [px, gx, Zx] = xx;
-        return bx.v.findIndex((xx => {
-          let [Px, Ux, bx] = xx;
-          return Px === px && Ux === gx && bx === Zx
+      pP = fP.f.map((PP => zP[PP])),
+      xP = pP.map((PP => {
+        let [JP, RP, AP] = PP;
+        return SP.y.findIndex((PP => {
+          let [fP, sP, SP] = PP;
+          return fP === JP && sP === RP && SP === AP
         }))
       }));
 
-    function vx(xx) {
-      let px = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const gx = Zx.i[xx],
-        Px = null === gx || void 0 === gx ? void 0 : gx.meta.rootName,
-        ax = wx[px];
-      if (!Px || !ax.roots.has(Px)) return null;
-      if ((0, Ux.k)(Px)) return (0, bx.F)(gx.name) === px ? fx : null;
-      if (Px === bx.j) return zx;
-      if (Px === sx) return gx.name.endsWith("|Water") ? kx : null;
-      const [Nx, lx] = Fx.h[(gx.meta.rot || 1) - 1];
-      return (0, bx.G)(ax.makers.has(Px) ? "maker" : "user", [-Nx, 0, -lx])
+    function LP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const RP = AP.f[PP],
+        fP = null === RP || void 0 === RP ? void 0 : RP.meta.rootName,
+        jP = vP[JP];
+      if (!fP || !jP.roots.has(fP)) return null;
+      if ((0, sP.o)(fP)) return (0, SP.M)(RP.name) === JP ? lP : null;
+      if (fP === SP.l) return wP;
+      if (fP === gP) return RP.name.endsWith("|Water") ? IP : null;
+      const [yP, zP] = GP.i[(RP.meta.rot || 1) - 1];
+      return (0, SP.N)(jP.makers.has(fP) ? "maker" : "user", [-yP, 0, -zP])
     }
 
-    function dx(xx, px, gx, Px) {
-      let Ux = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function HP(PP, JP, RP, fP) {
+      let sP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: Fx
-      } = wx[Ux];
-      return Ix.some(((zx, kx) => {
-        var sx, ax;
-        let [wx, Nx, lx] = zx;
-        const Ix = xx(px + wx, gx + Nx, Px + lx),
-          dx = vx(Ix, Ux);
-        return null !== dx && Fx.has(null !== (sx = null === (ax = Zx.i[Ix]) || void 0 === ax ? void 0 : ax.meta.rootName) && void 0 !== sx ? sx : "") && !(0, bx.K)(fx, dx, cx[kx])
+        makers: GP
+      } = vP[sP];
+      return pP.some(((wP, IP) => {
+        var gP, jP;
+        let [vP, yP, zP] = wP;
+        const pP = PP(JP + vP, RP + yP, fP + zP),
+          HP = LP(pP, sP);
+        return null !== HP && GP.has(null !== (gP = null === (jP = AP.f[pP]) || void 0 === jP ? void 0 : jP.meta.rootName) && void 0 !== gP ? gP : "") && !(0, SP.Q)(lP, HP, xP[IP])
       }))
     }
 
-    function Yx(xx) {
-      const px = Zx.i[xx];
-      return px ? (0, bx.F)(px.name) : null
+    function ZP(PP) {
+      const JP = AP.f[PP];
+      return JP ? (0, SP.M)(JP.name) : null
     }
-    let qx = null;
+    let nP = null;
 
-    function hx(xx) {
-      if (!qx) {
-        qx = new Map;
-        for (const xx of ["water", "cryo"])
-          for (let px = 0; px < 64; px++)
-            for (const gx of [!1, !0]) qx.set((0, Ux.o)(xx, px, gx), {
-              Jw: xx,
-              mask: px,
-              full: gx
+    function DP(PP) {
+      if (!nP) {
+        nP = new Map;
+        for (const PP of ["water", "cryo"])
+          for (let JP = 0; JP < 64; JP++)
+            for (const RP of [!1, !0]) nP.set((0, sP.q)(PP, JP, RP), {
+              Tv: PP,
+              mask: JP,
+              full: RP
             })
       }
-      return qx.get(xx)
+      return nP.get(PP)
     }
-    const nx = new Map(Array.from({
-      length: Ux.i + 1
-    }, ((xx, px) => [(0, Ux.s)(px), px])));
+    const TP = new Map(Array.from({
+      length: sP.k + 1
+    }, ((PP, JP) => [(0, sP.u)(JP), JP])));
 
-    function ox(xx, px, gx, Px, Ux, bx) {
-      return Ix.some(((Fx, fx) => {
-        var zx, kx, sx;
-        let [ax, wx, Nx] = Fx;
-        if (0 === (bx >> fx & 1)) return !1;
-        const lx = null !== (zx = null === (kx = Zx.i[xx(px + ax, gx + wx, Px + Nx)]) || void 0 === kx ? void 0 : kx.name) && void 0 !== zx ? zx : "",
-          Ix = hx(lx);
-        return Ix ? Ix.Jw === Ux && Ix.full : (null !== (sx = function(xx) {
-          var px;
-          return null !== (px = nx.get(xx)) && void 0 !== px ? px : null
-        }(lx)) && void 0 !== sx ? sx : 0) > 0
+    function hP(PP, JP, RP, fP, sP, SP) {
+      return pP.some(((GP, lP) => {
+        var wP, IP, gP;
+        let [jP, vP, yP] = GP;
+        if (0 === (SP >> lP & 1)) return !1;
+        const zP = null !== (wP = null === (IP = AP.f[PP(JP + jP, RP + vP, fP + yP)]) || void 0 === IP ? void 0 : IP.name) && void 0 !== wP ? wP : "",
+          pP = DP(zP);
+        return pP ? pP.Tv === sP && pP.full : (null !== (gP = function(PP) {
+          var JP;
+          return null !== (JP = TP.get(PP)) && void 0 !== JP ? JP : null
+        }(zP)) && void 0 !== gP ? gP : 0) > 0
       }))
     }
-    class Lx {
+    class aP {
       constructor() {
-        this.reshapeOffsets = Ix
+        this.reshapeOffsets = pP
       }
-      handles(xx) {
-        return null !== Yx(xx)
+      handles(PP) {
+        return null !== ZP(PP)
       }
-      affects(xx) {
-        var px, gx;
-        return Nx.has(null !== (px = null === (gx = Zx.i[xx]) || void 0 === gx ? void 0 : gx.meta.rootName) && void 0 !== px ? px : "")
+      affects(PP) {
+        var JP, RP;
+        return yP.has(null !== (JP = null === (RP = AP.f[PP]) || void 0 === RP ? void 0 : RP.meta.rootName) && void 0 !== JP ? JP : "")
       }
-      placedBy(xx) {
-        var px;
-        return (null === (px = Zx.i[xx]) || void 0 === px ? void 0 : px.meta.rootName) === Ux.d ? Ux.e : null
+      placedBy(PP) {
+        var JP;
+        return (null === (JP = AP.f[PP]) || void 0 === JP ? void 0 : JP.meta.rootName) === sP.e ? sP.g : null
       }
-      shape(xx, px, gx, Px, Fx, zx) {
-        var kx, sx, ax;
-        const wx = null !== (kx = null === (sx = Zx.i[Fx]) || void 0 === sx ? void 0 : sx.name) && void 0 !== kx ? kx : "",
-          Nx = zx || wx !== Ux.e ? null !== (ax = (0, bx.F)(wx)) && void 0 !== ax ? ax : "water" : function(xx, px, gx, Zx) {
-            return Ix.some(((Px, Ux) => {
-              let [Fx, zx, kx] = Px;
-              const sx = vx(xx(px + Fx, gx + zx, Zx + kx), "cryo");
-              return null !== sx && "port" !== sx.kind && (0, bx.K)(fx, sx, cx[Ux])
+      shape(PP, JP, RP, fP, GP, wP) {
+        var IP, gP, jP;
+        const vP = null !== (IP = null === (gP = AP.f[GP]) || void 0 === gP ? void 0 : gP.name) && void 0 !== IP ? IP : "",
+          yP = wP || vP !== sP.g ? null !== (jP = (0, SP.M)(vP)) && void 0 !== jP ? jP : "water" : function(PP, JP, RP, AP) {
+            return pP.some(((fP, sP) => {
+              let [GP, wP, IP] = fP;
+              const gP = LP(PP(JP + GP, RP + wP, AP + IP), "cryo");
+              return null !== gP && "port" !== gP.kind && (0, SP.Q)(lP, gP, xP[sP])
             })) ? "cryo" : "water"
-          }(xx, px, gx, Px),
-          lx = function(xx, px, gx, Zx) {
-            let Px = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              Ux = 0;
-            return Ix.forEach(((Fx, zx) => {
-              let [kx, sx, ax] = Fx;
-              const wx = vx(xx(px + kx, gx + sx, Zx + ax), Px);
-              wx && (0, bx.K)(fx, wx, cx[zx]) && (Ux |= 1 << zx)
-            })), Ux
-          }(xx, px, gx, Px, Nx),
-          dx = zx ? function(xx) {
-            var px;
-            return !0 === (null === (px = hx(xx)) || void 0 === px ? void 0 : px.full)
-          }(wx) : ox(xx, px, gx, Px, Nx, lx);
-        return (0, Zx.j)((0, Ux.o)(Nx, lx, dx))
+          }(PP, JP, RP, fP),
+          zP = function(PP, JP, RP, AP) {
+            let fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              sP = 0;
+            return pP.forEach(((GP, wP) => {
+              let [IP, gP, jP] = GP;
+              const vP = LP(PP(JP + IP, RP + gP, AP + jP), fP);
+              vP && (0, SP.Q)(lP, vP, xP[wP]) && (sP |= 1 << wP)
+            })), sP
+          }(PP, JP, RP, fP, yP),
+          HP = wP ? function(PP) {
+            var JP;
+            return !0 === (null === (JP = DP(PP)) || void 0 === JP ? void 0 : JP.full)
+          }(vP) : hP(PP, JP, RP, fP, yP, zP);
+        return (0, AP.h)((0, sP.q)(yP, zP, HP))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);

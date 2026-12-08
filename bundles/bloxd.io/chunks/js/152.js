@@ -1,91 +1,68 @@
 export const id = 152;
-export const ids = [151, 152, 754];
+export const ids = [152];
 export const modules = {
-  8622: (xx, px, gx) => {
-    gx.d(px, {
-      d: () => Px
+  8614: (PP, JP, RP) => {
+    RP.d(JP, {
+      WorldCodeAiChatGptNotice: () => vP,
+      WorldCodeAiDeepSeekNotice: () => jP,
+      WorldCodeAiMistralNotice: () => gP,
+      e: () => SP,
+      g: () => IP,
+      k: () => wP,
+      n: () => lP,
+      r: () => GP
     });
-    var Zx = gx(1526);
+    var AP = RP(1442),
+      fP = RP(8617),
+      sP = RP(1536);
+    const SP = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      GP = "https://openai.com/policies/terms-of-use/",
+      lP = "https://openai.com/policies/privacy-policy/",
+      wP = "https://openai.com/enterprise-privacy/",
+      IP = "https://legal.mistral.ai/terms/privacy-policy";
 
-    function Px(xx) {
-      let {
-        href: px,
-        children: gx
-      } = xx;
-      return (0, Zx.jsxs)("a", {
-        className: "WorldCodeAiExternalLink",
-        href: px,
-        target: "_blank",
-        rel: "noreferrer noopener",
-        children: [gx, " ", (0, Zx.jsx)("span", {
-          "aria-hidden": "true",
-          children: "\u2197"
-        })]
-      })
-    }
-  },
-  8613: (xx, px, gx) => {
-    gx.d(px, {
-      WorldCodeAiChatGptNotice: () => wx,
-      WorldCodeAiDeepSeekNotice: () => ax,
-      WorldCodeAiMistralNotice: () => sx,
-      d: () => bx,
-      f: () => kx,
-      h: () => zx,
-      l: () => fx,
-      n: () => Fx
-    });
-    var Zx = gx(1429),
-      Px = gx(8622),
-      Ux = gx(1526);
-    const bx = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      Fx = "https://openai.com/policies/terms-of-use/",
-      fx = "https://openai.com/policies/privacy-policy/",
-      zx = "https://openai.com/enterprise-privacy/",
-      kx = "https://legal.mistral.ai/terms/privacy-policy";
-
-    function sx() {
+    function gP() {
       const {
-        t: xx
-      } = (0, Zx.D)();
-      return (0, Ux.jsxs)(Ux.Fragment, {
-        children: [xx("aiHelperSafetyCheck:notice"), " ", (0, Ux.jsx)(Px.d, {
-          href: zx,
-          children: xx("aiHelperSafetyCheck:openAiPrivacy")
-        }), " ", (0, Ux.jsx)(Px.d, {
-          href: kx,
-          children: xx("aiHelperSafetyCheck:privacyPolicy")
+        t: PP
+      } = (0, AP.A)();
+      return (0, sP.jsxs)(sP.Fragment, {
+        children: [PP("aiHelperSafetyCheck:notice"), " ", (0, sP.jsx)(fP.e, {
+          href: wP,
+          children: PP("aiHelperSafetyCheck:openAiPrivacy")
+        }), " ", (0, sP.jsx)(fP.e, {
+          href: IP,
+          children: PP("aiHelperSafetyCheck:privacyPolicy")
         })]
       })
     }
 
-    function ax() {
+    function jP() {
       const {
-        t: xx
-      } = (0, Zx.D)();
-      return (0, Ux.jsxs)(Ux.Fragment, {
-        children: [xx("superBotXd:deepSeekNotice"), " ", (0, Ux.jsx)(Px.d, {
-          href: bx,
-          children: xx("superBotXd:deepSeekPrivacyPolicy")
+        t: PP
+      } = (0, AP.A)();
+      return (0, sP.jsxs)(sP.Fragment, {
+        children: [PP("superBotXd:deepSeekNotice"), " ", (0, sP.jsx)(fP.e, {
+          href: SP,
+          children: PP("superBotXd:deepSeekPrivacyPolicy")
         })]
       })
     }
 
-    function wx() {
+    function vP() {
       const {
-        t: xx
-      } = (0, Zx.D)();
-      return (0, Ux.jsxs)(Ux.Fragment, {
-        children: [xx("aiHelperChatGpt:notice"), " ", (0, Ux.jsx)(Px.d, {
-          href: Fx,
-          children: xx("aiHelperChatGpt:terms")
-        }), " ", (0, Ux.jsx)(Px.d, {
-          href: fx,
-          children: xx("aiHelperChatGpt:privacyPolicy")
+        t: PP
+      } = (0, AP.A)();
+      return (0, sP.jsxs)(sP.Fragment, {
+        children: [PP("aiHelperChatGpt:notice"), " ", (0, sP.jsx)(fP.e, {
+          href: GP,
+          children: PP("aiHelperChatGpt:terms")
+        }), " ", (0, sP.jsx)(fP.e, {
+          href: lP,
+          children: PP("aiHelperChatGpt:privacyPolicy")
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const PP in modules) Object.freeze(modules[PP]);
