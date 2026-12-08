@@ -1,307 +1,805 @@
 export const id = 299;
 export const ids = [299];
 export const modules = {
-  40647: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Vb
+  41088: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => gP,
+      g: () => jP,
+      h: () => zP,
+      i: () => vP
     });
-    var Yb = Qb(40655);
-    class Vb {
-      static get LastCreatedEngine() {
-        return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
-      }
-      static get LastCreatedScene() {
-        return this._LastCreatedScene
-      }
+    var AP = RP(40981),
+      fP = RP(40976),
+      sP = RP(41003),
+      SP = RP(41014);
+
+    function GP(PP) {
+      return Math.pow(PP, fP.j)
     }
-    Vb.Instances = [], Vb.OnEnginesDisposedObservable = new Yb.c, Vb._LastCreatedScene = null, Vb.UseFallbackTexture = !0, Vb.FallbackTexture = ""
-  },
-  42357: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Hb
-    });
-    var Yb = Qb(42366);
-    const Vb = (bb, Lb, Qb) => bb ? bb.getClassName && "Mesh" === bb.getClassName() ? null : !bb.getClassName || "SubMesh" !== bb.getClassName() && "PhysicsBody" !== bb.getClassName() ? bb.clone ? bb.clone() : Array.isArray(bb) ? bb.slice() : Qb && "object" === typeof bb ? {
-      ...bb
-    } : null : bb.clone(Lb) : null;
-    class Hb {
-      static DeepCopy(bb, Lb, Qb, Hb) {
-        let Sb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const rb = function(bb) {
-          const Lb = [];
-          do {
-            const Qb = Object.getOwnPropertyNames(bb);
-            for (const bb of Qb) - 1 === Lb.indexOf(bb) && Lb.push(bb)
-          } while (bb = Object.getPrototypeOf(bb));
-          return Lb
-        }(bb);
-        for (const mb of rb) {
-          if ("_" === mb[0] && (!Hb || -1 === Hb.indexOf(mb))) continue;
-          if (mb.endsWith("Observable")) continue;
-          if (Qb && -1 !== Qb.indexOf(mb)) continue;
-          const rb = bb[mb],
-            Ab = typeof rb;
-          if ("function" !== Ab) try {
-            if ("object" === Ab)
-              if (rb instanceof Uint8Array) Lb[mb] = Uint8Array.from(rb);
-              else if (rb instanceof Array) {
-              if (Lb[mb] = [], rb.length > 0)
-                if ("object" == typeof rb[0])
-                  for (let bb = 0; bb < rb.length; bb++) {
-                    const Qb = Vb(rb[bb], Lb, Sb); - 1 === Lb[mb].indexOf(Qb) && Lb[mb].push(Qb)
-                  } else Lb[mb] = rb.slice(0)
-            } else Lb[mb] = Vb(rb, Lb, Sb);
-            else Lb[mb] = rb
-          } catch (fb) {
-            Yb.d.Warn(fb.message)
-          }
-        }
-      }
+
+    function lP(PP) {
+      return PP <= .04045 ? .0773993808 * PP : Math.pow(.947867299 * (PP + .055), 2.4)
     }
-  },
-  41507: (bb, Lb, Qb) => {
-    function Yb() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (bb => {
-        const Lb = 16 * Math.random() | 0;
-        return ("x" === bb ? Lb : 3 & Lb | 8).toString(16)
-      }))
+
+    function wP(PP) {
+      return Math.pow(PP, fP.h)
     }
-    Qb.d(Lb, {
-      b: () => Yb
-    })
-  },
-  42366: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb
-    });
-    class Yb {
-      static _CheckLimit(bb, Lb) {
-        let Qb = Yb._LogLimitOutputs[bb];
-        return Qb ? Qb.current++ : (Qb = {
-          limit: Lb,
-          current: 1
-        }, Yb._LogLimitOutputs[bb] = Qb), Qb.current <= Qb.limit
-      }
-      static _GenerateLimitMessage(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Qb = Yb._LogLimitOutputs[bb];
-        if (!Qb || !Yb.MessageLimitReached) return;
-        const Vb = this._Levels[Lb];
-        Qb.current === Qb.limit && Yb[Vb.name](Yb.MessageLimitReached.replace(/%LIMIT%/g, "" + Qb.limit).replace(/%TYPE%/g, Vb.name ?? ""))
-      }
-      static _AddLogEntry(bb) {
-        Yb._LogCache = bb + Yb._LogCache, Yb.OnNewCacheEntry && Yb.OnNewCacheEntry(bb)
-      }
-      static _FormatMessage(bb) {
-        const Lb = bb => bb < 10 ? "0" + bb : "" + bb,
-          Qb = new Date;
-        return "[" + Lb(Qb.getHours()) + ":" + Lb(Qb.getMinutes()) + ":" + Lb(Qb.getSeconds()) + "]: " + bb
-      }
-      static _LogDisabled(bb, Lb) {}
-      static _LogEnabled() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Lb = arguments.length > 1 ? arguments[1] : void 0,
-          Qb = arguments.length > 2 ? arguments[2] : void 0;
-        const Vb = Array.isArray(Lb) ? Lb[0] : Lb;
-        if (void 0 !== Qb && !Yb._CheckLimit(Vb, Qb)) return;
-        const Hb = Yb._FormatMessage(Vb),
-          Sb = this._Levels[bb],
-          rb = Array.isArray(Lb) ? Lb.slice(1) : [];
-        Sb.logFunc && Sb.logFunc("BJS - " + Hb, ...rb);
-        const fb = `<div style='color:${Sb.color}'>${Hb}</div><br>`;
-        Yb._AddLogEntry(fb), Yb._GenerateLimitMessage(Vb, bb)
-      }
-      static get LogCache() {
-        return Yb._LogCache
-      }
-      static ClearLogCache() {
-        Yb._LogCache = "", Yb._LogLimitOutputs = {}, Yb.errorsCount = 0
-      }
-      static set LogLevels(bb) {
-        Yb.Log = Yb._LogDisabled, Yb.Warn = Yb._LogDisabled, Yb.Error = Yb._LogDisabled;
-        const Lb = [Yb.MessageLogLevel, Yb.WarningLogLevel, Yb.ErrorLogLevel];
-        for (const Qb of Lb)
-          if ((bb & Qb) === Qb) {
-            const bb = this._Levels[Qb];
-            Yb[bb.name] = Yb._LogEnabled.bind(Yb, Qb)
-          }
-      }
+
+    function IP(PP) {
+      return PP <= .0031308 ? 12.92 * PP : 1.055 * Math.pow(PP, .41666) - .055
     }
-    Yb.NoneLogLevel = 0, Yb.MessageLogLevel = 1, Yb.WarningLogLevel = 2, Yb.ErrorLogLevel = 4, Yb.AllLogLevel = 7, Yb.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Yb._LogCache = "", Yb._LogLimitOutputs = {}, Yb._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], Yb.errorsCount = 0, Yb.Log = Yb._LogEnabled.bind(Yb, Yb.MessageLogLevel), Yb.Warn = Yb._LogEnabled.bind(Yb, Yb.WarningLogLevel), Yb.Error = Yb._LogEnabled.bind(Yb, Yb.ErrorLogLevel)
-  },
-  40655: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb
-    });
-    const Yb = "undefined" !== typeof WeakRef;
-    class Vb {
-      constructor(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Qb = arguments.length > 2 ? arguments[2] : void 0,
-          Yb = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(bb, Lb, Qb, Yb)
+    class gP {
+      constructor() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.r = PP, this.g = JP, this.b = RP
       }
-      initialize(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Qb = arguments.length > 2 ? arguments[2] : void 0,
-          Yb = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = bb, this.skipNextObservers = Lb, this.target = Qb, this.currentTarget = Yb, this
+      toString() {
+        return "{R: " + this.r + " G:" + this.g + " B:" + this.b + "}"
       }
-    }
-    class Hb {
-      constructor(bb, Lb) {
-        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = bb, this.mask = Lb, this.scope = Qb, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+      getClassName() {
+        return "Color3"
       }
-      remove() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(bb)
+      getHashCode() {
+        let PP = 255 * this.r | 0;
+        return PP = 397 * PP ^ 255 * this.g, PP = 397 * PP ^ 255 * this.b, PP
       }
-    }
-    class Sb {
-      static FromPromise(bb, Lb) {
-        const Qb = new Sb;
-        return bb.then((bb => {
-          Qb.notifyObservers(bb)
-        })).catch((bb => {
-          if (!Lb) throw bb;
-          Lb.notifyObservers(bb)
-        })), Qb
+      toArray(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return PP[JP] = this.r, PP[JP + 1] = this.g, PP[JP + 2] = this.b, this
       }
-      get observers() {
-        return this._observers
+      gg(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return gP.FromArrayToRef(PP, JP, this), this
       }
-      constructor(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = Lb, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new Vb(0), bb && (this._onObserverAdded = bb)
+      toColor4() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        return new jP(this.r, this.g, this.b, PP)
       }
-      add(bb) {
-        let Lb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Qb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!bb) return null;
-        const Vb = new Hb(bb, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        Vb.unregisterOnNextCall = Qb, Lb ? this._observers.unshift(Vb) : this._observers.push(Vb), this._onObserverAdded && this._onObserverAdded(Vb), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(Vb, this._lastNotifiedValue);
-        const Sb = Yb ? new WeakRef(this) : {
-          deref: () => this
-        };
-        return Vb._remove = function() {
-          let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const Lb = Sb.deref();
-          Lb && (bb ? Lb.remove(Vb) : Lb._remove(Vb))
-        }, Vb
+      sGP() {
+        return [this.r, this.g, this.b]
       }
-      addOnce(bb) {
-        return this.add(bb, void 0, void 0, void 0, !0)
+      toLuminance() {
+        return .3 * this.r + .59 * this.g + .11 * this.b
       }
-      remove(bb) {
-        if (!bb) return !1;
-        bb._remove = null;
-        return -1 !== this._observers.indexOf(bb) && (this._deferUnregister(bb), !0)
+      multiply(PP) {
+        return new gP(this.r * PP.r, this.g * PP.g, this.b * PP.b)
       }
-      removeCallback(bb, Lb) {
-        for (let Qb = 0; Qb < this._observers.length; Qb++) {
-          const Yb = this._observers[Qb];
-          if (!Yb._willBeUnregistered && (Yb.callback === bb && (!Lb || Lb === Yb.scope))) return this._deferUnregister(Yb), !0
-        }
-        return !1
+      multiplyToRef(PP, JP) {
+        return JP.r = this.r * PP.r, JP.g = this.g * PP.g, JP.b = this.b * PP.b, JP
       }
-      _deferUnregister(bb) {
-        bb._willBeUnregistered || (this._numObserversMarkedAsDeleted++, bb.unregisterOnNextCall = !1, bb._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(bb)
-        }), 0))
+      multiplyInPlace(PP) {
+        return this.r *= PP.r, this.g *= PP.g, this.b *= PP.b, this
       }
-      _remove(bb) {
-        let Lb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!bb) return !1;
-        const Qb = this._observers.indexOf(bb);
-        return -1 !== Qb && (Lb && this._numObserversMarkedAsDeleted--, this._observers.splice(Qb, 1), !0)
+      multiplyByFloats(PP, JP, RP) {
+        return new gP(this.r * PP, this.g * JP, this.b * RP)
       }
-      makeObserverTopPriority(bb) {
-        this._remove(bb, !1), this._observers.unshift(bb)
+      divide(PP) {
+        throw new ReferenceError("Can not divide a color")
       }
-      makeObserverBottomPriority(bb) {
-        this._remove(bb, !1), this._observers.push(bb)
+      divideToRef(PP, JP) {
+        throw new ReferenceError("Can not divide a color")
       }
-      notifyObservers(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          Qb = arguments.length > 2 ? arguments[2] : void 0,
-          Yb = arguments.length > 3 ? arguments[3] : void 0,
-          Vb = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = bb), !this._observers.length) return !0;
-        const Hb = this._eventState;
-        Hb.mask = Lb, Hb.target = Qb, Hb.currentTarget = Yb, Hb.skipNextObservers = !1, Hb.lastReturnValue = bb, Hb.userInfo = Vb;
-        for (const Sb of this._observers)
-          if (!Sb._willBeUnregistered && (Sb.mask & Lb && (Sb.unregisterOnNextCall && this._deferUnregister(Sb), Sb.scope ? Hb.lastReturnValue = Sb.callback.apply(Sb.scope, [bb, Hb]) : Hb.lastReturnValue = Sb.callback(bb, Hb)), Hb.skipNextObservers)) return !1;
-        return !0
+      divideInPlace(PP) {
+        throw new ReferenceError("Can not divide a color")
       }
-      notifyObserver(bb, Lb) {
-        let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = Lb), bb._willBeUnregistered) return;
-        const Yb = this._eventState;
-        Yb.mask = Qb, Yb.skipNextObservers = !1, bb.unregisterOnNextCall && this._deferUnregister(bb), bb.callback(Lb, Yb)
+      minimizeInPlace(PP) {
+        return this.minimizeInPlaceFromFloats(PP.r, PP.g, PP.b)
       }
-      hasObservers() {
-        return this._observers.length - this._numObserversMarkedAsDeleted > 0
+      maximizeInPlace(PP) {
+        return this.maximizeInPlaceFromFloats(PP.r, PP.g, PP.b)
       }
-      clear() {
-        for (; this._observers.length;) {
-          const bb = this._observers.pop();
-          bb && (bb._remove = null)
-        }
-        this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
+      minimizeInPlaceFromFloats(PP, JP, RP) {
+        return this.r = Math.min(PP, this.r), this.g = Math.min(JP, this.g), this.b = Math.min(RP, this.b), this
       }
-      cleanLastNotifiedState() {
-        this._hasNotified = !1, this._lastNotifiedValue = void 0
+      maximizeInPlaceFromFloats(PP, JP, RP) {
+        return this.r = Math.max(PP, this.r), this.g = Math.max(JP, this.g), this.b = Math.max(RP, this.b), this
+      }
+      floorToRef(PP) {
+        throw new ReferenceError("Can not floor a color")
+      }
+      floor() {
+        throw new ReferenceError("Can not floor a color")
+      }
+      fractToRef(PP) {
+        throw new ReferenceError("Can not fract a color")
+      }
+      fract() {
+        throw new ReferenceError("Can not fract a color")
+      }
+      equals(PP) {
+        return PP && this.r === PP.r && this.g === PP.g && this.b === PP.b
+      }
+      equalsFloats(PP, JP, RP) {
+        return this.GgP(PP, JP, RP)
+      }
+      GgP(PP, JP, RP) {
+        return this.r === PP && this.g === JP && this.b === RP
+      }
+      equalsWithEpsilon(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fP.e;
+        return (0, sP.WithinEpsilon)(this.r, PP.r, JP) && (0, sP.WithinEpsilon)(this.g, PP.g, JP) && (0, sP.WithinEpsilon)(this.b, PP.b, JP)
+      }
+      By() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateInPlace() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateToRef(PP) {
+        throw new ReferenceError("Can not negate a color")
+      }
+      scale(PP) {
+        return new gP(this.r * PP, this.g * PP, this.b * PP)
+      }
+      scaleInPlace(PP) {
+        return this.r *= PP, this.g *= PP, this.b *= PP, this
+      }
+      scaleToRef(PP, JP) {
+        return JP.r = this.r * PP, JP.g = this.g * PP, JP.b = this.b * PP, JP
+      }
+      scaleAndAddToRef(PP, JP) {
+        return JP.r += this.r * PP, JP.g += this.g * PP, JP.b += this.b * PP, JP
+      }
+      clampToRef() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          RP = arguments.length > 2 ? arguments[2] : void 0;
+        return RP.r = (0, sP.Clamp)(this.r, PP, JP), RP.g = (0, sP.Clamp)(this.g, PP, JP), RP.b = (0, sP.Clamp)(this.b, PP, JP), RP
+      }
+      add(PP) {
+        return new gP(this.r + PP.r, this.g + PP.g, this.b + PP.b)
+      }
+      addInPlace(PP) {
+        return this.r += PP.r, this.g += PP.g, this.b += PP.b, this
+      }
+      addInPlaceFromFloats(PP, JP, RP) {
+        return this.r += PP, this.g += JP, this.b += RP, this
+      }
+      addToRef(PP, JP) {
+        return JP.r = this.r + PP.r, JP.g = this.g + PP.g, JP.b = this.b + PP.b, JP
+      }
+      subtract(PP) {
+        return new gP(this.r - PP.r, this.g - PP.g, this.b - PP.b)
+      }
+      subtractToRef(PP, JP) {
+        return JP.r = this.r - PP.r, JP.g = this.g - PP.g, JP.b = this.b - PP.b, JP
+      }
+      DIP(PP) {
+        return this.r -= PP.r, this.g -= PP.g, this.b -= PP.b, this
+      }
+      subtractFromFloats(PP, JP, RP) {
+        return new gP(this.r - PP, this.g - JP, this.b - RP)
+      }
+      subtractFromFloatsToRef(PP, JP, RP, AP) {
+        return AP.r = this.r - PP, AP.g = this.g - JP, AP.b = this.b - RP, AP
       }
       clone() {
-        const bb = new Sb;
-        return bb._observers = this._observers.slice(0), bb
+        return new gP(this.r, this.g, this.b)
       }
-      hasSpecificMask() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const Lb of this._observers)
-          if (Lb.mask & bb || Lb.mask === bb) return !0;
-        return !1
+      Wk(PP) {
+        return this.r = PP.r, this.g = PP.g, this.b = PP.b, this
+      }
+      nAP(PP, JP, RP) {
+        return this.r = PP, this.g = JP, this.b = RP, this
+      }
+      set(PP, JP, RP) {
+        return this.nAP(PP, JP, RP)
+      }
+      BRP(PP) {
+        return this.r = this.g = this.b = PP, this
+      }
+      toHexString() {
+        const PP = Math.round(255 * this.r),
+          JP = Math.round(255 * this.g),
+          RP = Math.round(255 * this.b);
+        return "#" + (0, sP.ToHex)(PP) + (0, sP.ToHex)(JP) + (0, sP.ToHex)(RP)
+      }
+      fromHexString(PP) {
+        return "#" !== PP.substring(0, 1) || 7 !== PP.length || (this.r = parseInt(PP.substring(1, 3), 16) / 255, this.g = parseInt(PP.substring(3, 5), 16) / 255, this.b = parseInt(PP.substring(5, 7), 16) / 255), this
+      }
+      toHSV() {
+        return this.toHSVToRef(new gP)
+      }
+      toHSVToRef(PP) {
+        const JP = this.r,
+          RP = this.g,
+          AP = this.b,
+          fP = Math.max(JP, RP, AP),
+          sP = Math.min(JP, RP, AP);
+        let SP = 0,
+          GP = 0;
+        const lP = fP,
+          wP = fP - sP;
+        return 0 !== fP && (GP = wP / fP), fP != sP && (fP == JP ? (SP = (RP - AP) / wP, RP < AP && (SP += 6)) : fP == RP ? SP = (AP - JP) / wP + 2 : fP == AP && (SP = (JP - RP) / wP + 4), SP *= 60), PP.r = SP, PP.g = GP, PP.b = lP, PP
+      }
+      toLinearSpace() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const JP = new gP;
+        return this.toLinearSpaceToRef(JP, PP), JP
+      }
+      toLinearSpaceToRef(PP) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (PP.r = lP(this.r), PP.g = lP(this.g), PP.b = lP(this.b)) : (PP.r = GP(this.r), PP.g = GP(this.g), PP.b = GP(this.b)), this
+      }
+      toGammaSpace() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const JP = new gP;
+        return this.toGammaSpaceToRef(JP, PP), JP
+      }
+      toGammaSpaceToRef(PP) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (PP.r = IP(this.r), PP.g = IP(this.g), PP.b = IP(this.b)) : (PP.r = wP(this.r), PP.g = wP(this.g), PP.b = wP(this.b)), this
+      }
+      static HSVtoRGBToRef(PP, JP, RP, AP) {
+        const fP = RP * JP,
+          sP = PP / 60,
+          SP = fP * (1 - Math.abs(sP % 2 - 1));
+        let GP = 0,
+          lP = 0,
+          wP = 0;
+        sP >= 0 && sP <= 1 ? (GP = fP, lP = SP) : sP >= 1 && sP <= 2 ? (GP = SP, lP = fP) : sP >= 2 && sP <= 3 ? (lP = fP, wP = SP) : sP >= 3 && sP <= 4 ? (lP = SP, wP = fP) : sP >= 4 && sP <= 5 ? (GP = SP, wP = fP) : sP >= 5 && sP <= 6 && (GP = fP, wP = SP);
+        const IP = RP - fP;
+        return AP.r = GP + IP, AP.g = lP + IP, AP.b = wP + IP, AP
+      }
+      static FromHSV(PP, JP, RP) {
+        const AP = new gP(0, 0, 0);
+        return gP.HSVtoRGBToRef(PP, JP, RP, AP), AP
+      }
+      static FromHexString(PP) {
+        return new gP(0, 0, 0).fromHexString(PP)
+      }
+      static FromArray(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new gP(PP[JP], PP[JP + 1], PP[JP + 2])
+      }
+      static FromArrayToRef(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          RP = arguments.length > 2 ? arguments[2] : void 0;
+        RP.r = PP[JP], RP.g = PP[JP + 1], RP.b = PP[JP + 2]
+      }
+      static FromInts(PP, JP, RP) {
+        return new gP(PP / 255, JP / 255, RP / 255)
+      }
+      static Lerp(PP, JP, RP) {
+        const AP = new gP(0, 0, 0);
+        return gP.LerpToRef(PP, JP, RP, AP), AP
+      }
+      static LerpToRef(PP, JP, RP, AP) {
+        AP.r = PP.r + (JP.r - PP.r) * RP, AP.g = PP.g + (JP.g - PP.g) * RP, AP.b = PP.b + (JP.b - PP.b) * RP
+      }
+      static Hermite(PP, JP, RP, AP, fP) {
+        const sP = fP * fP,
+          SP = fP * sP,
+          GP = 2 * SP - 3 * sP + 1,
+          lP = -2 * SP + 3 * sP,
+          wP = SP - 2 * sP + fP,
+          IP = SP - sP,
+          jP = PP.r * GP + RP.r * lP + JP.r * wP + AP.r * IP,
+          vP = PP.g * GP + RP.g * lP + JP.g * wP + AP.g * IP,
+          yP = PP.b * GP + RP.b * lP + JP.b * wP + AP.b * IP;
+        return new gP(jP, vP, yP)
+      }
+      static Hermite1stDerivative(PP, JP, RP, AP, fP) {
+        const sP = gP.Black();
+        return this.Hermite1stDerivativeToRef(PP, JP, RP, AP, fP, sP), sP
+      }
+      static Hermite1stDerivativeToRef(PP, JP, RP, AP, fP, sP) {
+        const SP = fP * fP;
+        sP.r = 6 * (SP - fP) * PP.r + (3 * SP - 4 * fP + 1) * JP.r + 6 * (-SP + fP) * RP.r + (3 * SP - 2 * fP) * AP.r, sP.g = 6 * (SP - fP) * PP.g + (3 * SP - 4 * fP + 1) * JP.g + 6 * (-SP + fP) * RP.g + (3 * SP - 2 * fP) * AP.g, sP.b = 6 * (SP - fP) * PP.b + (3 * SP - 4 * fP + 1) * JP.b + 6 * (-SP + fP) * RP.b + (3 * SP - 2 * fP) * AP.b
+      }
+      static Red() {
+        return new gP(1, 0, 0)
+      }
+      static Green() {
+        return new gP(0, 1, 0)
+      }
+      static Blue() {
+        return new gP(0, 0, 1)
+      }
+      static Black() {
+        return new gP(0, 0, 0)
+      }
+      static get BlackReadOnly() {
+        return gP._BlackReadOnly
+      }
+      static White() {
+        return new gP(1, 1, 1)
+      }
+      static Purple() {
+        return new gP(.5, 0, .5)
+      }
+      static Magenta() {
+        return new gP(1, 0, 1)
+      }
+      static Yellow() {
+        return new gP(1, 1, 0)
+      }
+      static Gray() {
+        return new gP(.5, .5, .5)
+      }
+      static Teal() {
+        return new gP(0, 1, 1)
+      }
+      static Random() {
+        return new gP(Math.random(), Math.random(), Math.random())
+      }
+    }
+    gP._V8PerformanceHack = new gP(.5, .5, .5), gP._BlackReadOnly = gP.Black();
+    class jP {
+      constructor() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this.r = PP, this.g = JP, this.b = RP, this.a = AP
+      }
+      sGP() {
+        return [this.r, this.g, this.b, this.a]
+      }
+      toArray(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return PP[JP] = this.r, PP[JP + 1] = this.g, PP[JP + 2] = this.b, PP[JP + 3] = this.a, this
+      }
+      gg(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.r = PP[JP], this.g = PP[JP + 1], this.b = PP[JP + 2], this.a = PP[JP + 3], this
+      }
+      equals(PP) {
+        return PP && this.r === PP.r && this.g === PP.g && this.b === PP.b && this.a === PP.a
+      }
+      add(PP) {
+        return new jP(this.r + PP.r, this.g + PP.g, this.b + PP.b, this.a + PP.a)
+      }
+      addToRef(PP, JP) {
+        return JP.r = this.r + PP.r, JP.g = this.g + PP.g, JP.b = this.b + PP.b, JP.a = this.a + PP.a, JP
+      }
+      addInPlace(PP) {
+        return this.r += PP.r, this.g += PP.g, this.b += PP.b, this.a += PP.a, this
+      }
+      addInPlaceFromFloats(PP, JP, RP, AP) {
+        return this.r += PP, this.g += JP, this.b += RP, this.a += AP, this
+      }
+      subtract(PP) {
+        return new jP(this.r - PP.r, this.g - PP.g, this.b - PP.b, this.a - PP.a)
+      }
+      subtractToRef(PP, JP) {
+        return JP.r = this.r - PP.r, JP.g = this.g - PP.g, JP.b = this.b - PP.b, JP.a = this.a - PP.a, JP
+      }
+      DIP(PP) {
+        return this.r -= PP.r, this.g -= PP.g, this.b -= PP.b, this.a -= PP.a, this
+      }
+      subtractFromFloats(PP, JP, RP, AP) {
+        return new jP(this.r - PP, this.g - JP, this.b - RP, this.a - AP)
+      }
+      subtractFromFloatsToRef(PP, JP, RP, AP, fP) {
+        return fP.r = this.r - PP, fP.g = this.g - JP, fP.b = this.b - RP, fP.a = this.a - AP, fP
+      }
+      scale(PP) {
+        return new jP(this.r * PP, this.g * PP, this.b * PP, this.a * PP)
+      }
+      scaleInPlace(PP) {
+        return this.r *= PP, this.g *= PP, this.b *= PP, this.a *= PP, this
+      }
+      scaleToRef(PP, JP) {
+        return JP.r = this.r * PP, JP.g = this.g * PP, JP.b = this.b * PP, JP.a = this.a * PP, JP
+      }
+      scaleAndAddToRef(PP, JP) {
+        return JP.r += this.r * PP, JP.g += this.g * PP, JP.b += this.b * PP, JP.a += this.a * PP, JP
+      }
+      clampToRef() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          RP = arguments.length > 2 ? arguments[2] : void 0;
+        return RP.r = (0, sP.Clamp)(this.r, PP, JP), RP.g = (0, sP.Clamp)(this.g, PP, JP), RP.b = (0, sP.Clamp)(this.b, PP, JP), RP.a = (0, sP.Clamp)(this.a, PP, JP), RP
+      }
+      multiply(PP) {
+        return new jP(this.r * PP.r, this.g * PP.g, this.b * PP.b, this.a * PP.a)
+      }
+      multiplyToRef(PP, JP) {
+        return JP.r = this.r * PP.r, JP.g = this.g * PP.g, JP.b = this.b * PP.b, JP.a = this.a * PP.a, JP
+      }
+      multiplyInPlace(PP) {
+        return this.r *= PP.r, this.g *= PP.g, this.b *= PP.b, this.a *= PP.a, this
+      }
+      multiplyByFloats(PP, JP, RP, AP) {
+        return new jP(this.r * PP, this.g * JP, this.b * RP, this.a * AP)
+      }
+      divide(PP) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      divideToRef(PP, JP) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      divideInPlace(PP) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      minimizeInPlace(PP) {
+        return this.r = Math.min(this.r, PP.r), this.g = Math.min(this.g, PP.g), this.b = Math.min(this.b, PP.b), this.a = Math.min(this.a, PP.a), this
+      }
+      maximizeInPlace(PP) {
+        return this.r = Math.max(this.r, PP.r), this.g = Math.max(this.g, PP.g), this.b = Math.max(this.b, PP.b), this.a = Math.max(this.a, PP.a), this
+      }
+      minimizeInPlaceFromFloats(PP, JP, RP, AP) {
+        return this.r = Math.min(PP, this.r), this.g = Math.min(JP, this.g), this.b = Math.min(RP, this.b), this.a = Math.min(AP, this.a), this
+      }
+      maximizeInPlaceFromFloats(PP, JP, RP, AP) {
+        return this.r = Math.max(PP, this.r), this.g = Math.max(JP, this.g), this.b = Math.max(RP, this.b), this.a = Math.max(AP, this.a), this
+      }
+      floorToRef(PP) {
+        throw new ReferenceError("Can not floor a color")
+      }
+      floor() {
+        throw new ReferenceError("Can not floor a color")
+      }
+      fractToRef(PP) {
+        throw new ReferenceError("Can not fract a color")
+      }
+      fract() {
+        throw new ReferenceError("Can not fract a color")
+      }
+      By() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateInPlace() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateToRef(PP) {
+        throw new ReferenceError("Can not negate a color")
+      }
+      equalsWithEpsilon(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fP.e;
+        return (0, sP.WithinEpsilon)(this.r, PP.r, JP) && (0, sP.WithinEpsilon)(this.g, PP.g, JP) && (0, sP.WithinEpsilon)(this.b, PP.b, JP) && (0, sP.WithinEpsilon)(this.a, PP.a, JP)
+      }
+      GgP(PP, JP, RP, AP) {
+        return this.r === PP && this.g === JP && this.b === RP && this.a === AP
+      }
+      toString() {
+        return "{R: " + this.r + " G:" + this.g + " B:" + this.b + " A:" + this.a + "}"
+      }
+      getClassName() {
+        return "Color4"
+      }
+      getHashCode() {
+        let PP = 255 * this.r | 0;
+        return PP = 397 * PP ^ 255 * this.g, PP = 397 * PP ^ 255 * this.b, PP = 397 * PP ^ 255 * this.a, PP
+      }
+      clone() {
+        return (new jP).Wk(this)
+      }
+      Wk(PP) {
+        return this.r = PP.r, this.g = PP.g, this.b = PP.b, this.a = PP.a, this
+      }
+      nAP(PP, JP, RP, AP) {
+        return this.r = PP, this.g = JP, this.b = RP, this.a = AP, this
+      }
+      set(PP, JP, RP, AP) {
+        return this.nAP(PP, JP, RP, AP)
+      }
+      BRP(PP) {
+        return this.r = this.g = this.b = this.a = PP, this
+      }
+      toHexString() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const JP = Math.round(255 * this.r),
+          RP = Math.round(255 * this.g),
+          AP = Math.round(255 * this.b);
+        if (PP) return "#" + (0, sP.ToHex)(JP) + (0, sP.ToHex)(RP) + (0, sP.ToHex)(AP);
+        const fP = Math.round(255 * this.a);
+        return "#" + (0, sP.ToHex)(JP) + (0, sP.ToHex)(RP) + (0, sP.ToHex)(AP) + (0, sP.ToHex)(fP)
+      }
+      fromHexString(PP) {
+        return "#" !== PP.substring(0, 1) || 9 !== PP.length && 7 !== PP.length || (this.r = parseInt(PP.substring(1, 3), 16) / 255, this.g = parseInt(PP.substring(3, 5), 16) / 255, this.b = parseInt(PP.substring(5, 7), 16) / 255, 9 === PP.length && (this.a = parseInt(PP.substring(7, 9), 16) / 255)), this
+      }
+      toLinearSpace() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const JP = new jP;
+        return this.toLinearSpaceToRef(JP, PP), JP
+      }
+      toLinearSpaceToRef(PP) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (PP.r = lP(this.r), PP.g = lP(this.g), PP.b = lP(this.b)) : (PP.r = GP(this.r), PP.g = GP(this.g), PP.b = GP(this.b)), PP.a = this.a, this
+      }
+      toGammaSpace() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const JP = new jP;
+        return this.toGammaSpaceToRef(JP, PP), JP
+      }
+      toGammaSpaceToRef(PP) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (PP.r = IP(this.r), PP.g = IP(this.g), PP.b = IP(this.b)) : (PP.r = wP(this.r), PP.g = wP(this.g), PP.b = wP(this.b)), PP.a = this.a, this
+      }
+      static FromHexString(PP) {
+        return "#" !== PP.substring(0, 1) || 9 !== PP.length && 7 !== PP.length ? new jP(0, 0, 0, 0) : new jP(0, 0, 0, 1).fromHexString(PP)
+      }
+      static Lerp(PP, JP, RP) {
+        return jP.LerpToRef(PP, JP, RP, new jP)
+      }
+      static LerpToRef(PP, JP, RP, AP) {
+        return AP.r = PP.r + (JP.r - PP.r) * RP, AP.g = PP.g + (JP.g - PP.g) * RP, AP.b = PP.b + (JP.b - PP.b) * RP, AP.a = PP.a + (JP.a - PP.a) * RP, AP
+      }
+      static Hermite(PP, JP, RP, AP, fP) {
+        const sP = fP * fP,
+          SP = fP * sP,
+          GP = 2 * SP - 3 * sP + 1,
+          lP = -2 * SP + 3 * sP,
+          wP = SP - 2 * sP + fP,
+          IP = SP - sP,
+          gP = PP.r * GP + RP.r * lP + JP.r * wP + AP.r * IP,
+          vP = PP.g * GP + RP.g * lP + JP.g * wP + AP.g * IP,
+          yP = PP.b * GP + RP.b * lP + JP.b * wP + AP.b * IP,
+          zP = PP.a * GP + RP.a * lP + JP.a * wP + AP.a * IP;
+        return new jP(gP, vP, yP, zP)
+      }
+      static Hermite1stDerivative(PP, JP, RP, AP, fP) {
+        const sP = new jP;
+        return this.Hermite1stDerivativeToRef(PP, JP, RP, AP, fP, sP), sP
+      }
+      static Hermite1stDerivativeToRef(PP, JP, RP, AP, fP, sP) {
+        const SP = fP * fP;
+        sP.r = 6 * (SP - fP) * PP.r + (3 * SP - 4 * fP + 1) * JP.r + 6 * (-SP + fP) * RP.r + (3 * SP - 2 * fP) * AP.r, sP.g = 6 * (SP - fP) * PP.g + (3 * SP - 4 * fP + 1) * JP.g + 6 * (-SP + fP) * RP.g + (3 * SP - 2 * fP) * AP.g, sP.b = 6 * (SP - fP) * PP.b + (3 * SP - 4 * fP + 1) * JP.b + 6 * (-SP + fP) * RP.b + (3 * SP - 2 * fP) * AP.b, sP.a = 6 * (SP - fP) * PP.a + (3 * SP - 4 * fP + 1) * JP.a + 6 * (-SP + fP) * RP.a + (3 * SP - 2 * fP) * AP.a
+      }
+      static FromColor3(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new jP(PP.r, PP.g, PP.b, JP)
+      }
+      static FromArray(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new jP(PP[JP], PP[JP + 1], PP[JP + 2], PP[JP + 3])
+      }
+      static FromArrayToRef(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          RP = arguments.length > 2 ? arguments[2] : void 0;
+        RP.r = PP[JP], RP.g = PP[JP + 1], RP.b = PP[JP + 2], RP.a = PP[JP + 3]
+      }
+      static FromInts(PP, JP, RP, AP) {
+        return new jP(PP / 255, JP / 255, RP / 255, AP / 255)
+      }
+      static CheckColors4(PP, JP) {
+        if (PP.length === 3 * JP) {
+          const JP = [];
+          for (let RP = 0; RP < PP.length; RP += 3) {
+            const AP = RP / 3 * 4;
+            JP[AP] = PP[RP], JP[AP + 1] = PP[RP + 1], JP[AP + 2] = PP[RP + 2], JP[AP + 3] = 1
+          }
+          return JP
+        }
+        return PP
+      }
+    }
+    jP._V8PerformanceHack = new jP(.5, .5, .5, .5);
+    class vP {}
+    vP.Color3 = (0, AP.b)(3, gP.Black), vP.Color4 = (0, AP.b)(3, (() => new jP(0, 0, 0, 0)));
+    let yP = !1;
+
+    function zP() {
+      yP || (yP = !0, Object.defineProperties(gP.prototype, {
+        dimension: {
+          value: [3]
+        },
+        rank: {
+          value: 1
+        }
+      }), Object.defineProperties(jP.prototype, {
+        dimension: {
+          value: [4]
+        },
+        rank: {
+          value: 1
+        }
+      }), (0, SP.f)("BABYLON.Color3", gP), (0, SP.f)("BABYLON.Color4", jP))
+    }
+  },
+  40976: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => sP,
+      h: () => AP,
+      j: () => fP
+    });
+    const AP = 1 / 2.2,
+      fP = 2.2;
+    Math.sqrt(5);
+    let sP = .001
+  },
+  41003: (PP, JP, RP) => {
+    function AP(PP) {
+      return parseInt(PP.toString().replace(/\W/g, ""))
+    }
+
+    function fP(PP, JP) {
+      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(PP - JP) <= RP
+    }
+
+    function sP(PP, JP, RP) {
+      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return PP < JP - AP || PP > RP + AP
+    }
+
+    function SP(PP, JP) {
+      return PP === JP ? PP : Math.random() * (JP - PP) + PP
+    }
+
+    function GP(PP, JP, RP) {
+      return PP + (JP - PP) * RP
+    }
+
+    function lP(PP, JP, RP) {
+      let AP = pP(JP - PP, 360);
+      return AP > 180 && (AP -= 360), PP + AP * jP(RP)
+    }
+
+    function wP(PP, JP, RP) {
+      let AP;
+      return AP = PP != JP ? jP((RP - PP) / (JP - PP)) : 0, AP
+    }
+
+    function IP(PP, JP, RP, AP, fP) {
+      const sP = fP * fP,
+        SP = fP * sP;
+      return PP * (2 * SP - 3 * sP + 1) + RP * (-2 * SP + 3 * sP) + JP * (SP - 2 * sP + fP) + AP * (SP - sP)
+    }
+
+    function gP(PP, JP, RP, AP, fP) {
+      const sP = fP * fP;
+      return 6 * (sP - fP) * PP + (3 * sP - 4 * fP + 1) * JP + 6 * (-sP + fP) * RP + (3 * sP - 2 * fP) * AP
+    }
+
+    function jP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(RP, Math.max(JP, PP))
+    }
+
+    function vP(PP) {
+      return PP -= 2 * Math.PI * Math.floor((PP + Math.PI) / (2 * Math.PI))
+    }
+
+    function yP(PP) {
+      const JP = PP.toString(16);
+      return PP <= 15 ? ("0" + JP).toUpperCase() : JP.toUpperCase()
+    }
+
+    function zP(PP) {
+      if (Math.log2) return Math.floor(Math.log2(PP));
+      if (PP < 0) return NaN;
+      if (0 === PP) return -1 / 0;
+      let JP = 0;
+      if (PP < 1) {
+        for (; PP < 1;) JP++, PP *= 2;
+        JP = -JP
+      } else if (PP > 1)
+        for (; PP > 1;) JP++, PP = Math.floor(PP / 2);
+      return JP
+    }
+
+    function pP(PP, JP) {
+      return PP - Math.floor(PP / JP) * JP
+    }
+
+    function xP(PP, JP, RP) {
+      return (PP - JP) / (RP - JP)
+    }
+
+    function LP(PP, JP, RP) {
+      return PP * (RP - JP) + JP
+    }
+
+    function HP(PP, JP) {
+      let RP = pP(JP - PP, 360);
+      return RP > 180 && (RP -= 360), RP
+    }
+
+    function ZP(PP, JP) {
+      const RP = pP(PP, 2 * JP);
+      return JP - Math.abs(RP - JP)
+    }
+
+    function nP(PP, JP, RP) {
+      let AP = jP(RP);
+      return AP = -2 * AP * AP * AP + 3 * AP * AP, JP * AP + PP * (1 - AP)
+    }
+
+    function DP(PP, JP, RP) {
+      let AP;
+      return AP = Math.abs(JP - PP) <= RP ? JP : PP + Math.sign(JP - PP) * RP, AP
+    }
+
+    function TP(PP, JP, RP) {
+      const AP = HP(PP, JP);
+      let fP;
+      return fP = -RP < AP && AP < RP ? JP : DP(PP, JP = PP + AP, RP), fP
+    }
+
+    function hP(PP, JP, RP) {
+      return (PP - JP) / (RP - JP)
+    }
+
+    function aP(PP, JP, RP) {
+      return (RP - JP) * PP + JP
+    }
+
+    function YP(PP, JP) {
+      const RP = PP % JP;
+      return 0 === RP ? JP : YP(JP, RP)
+    }
+    RP.r(JP), RP.d(JP, {
+      Clamp: () => jP,
+      DeltaAngle: () => HP,
+      Denormalize: () => LP,
+      ExtractAsInt: () => AP,
+      Hermite: () => IP,
+      Hermite1stDerivative: () => gP,
+      HighestCommonFactor: () => YP,
+      ILog2: () => zP,
+      InverseLerp: () => wP,
+      Lerp: () => GP,
+      LerpAngle: () => lP,
+      MoveTowards: () => DP,
+      MoveTowardsAngle: () => TP,
+      Normalize: () => xP,
+      NormalizeRadians: () => vP,
+      OutsideRange: () => sP,
+      PercentToRange: () => aP,
+      PingPong: () => ZP,
+      RandomRange: () => SP,
+      RangeToPercent: () => hP,
+      Repeat: () => pP,
+      SmoothStep: () => nP,
+      ToHex: () => yP,
+      WithinEpsilon: () => fP
+    })
+  },
+  40981: (PP, JP, RP) => {
+    function AP(PP, JP) {
+      const RP = [];
+      for (let AP = 0; AP < PP; ++AP) RP.push(JP());
+      return RP
+    }
+
+    function fP(PP, JP) {
+      return AP(PP, JP)
+    }
+    RP.d(JP, {
+      b: () => AP,
+      e: () => fP,
+      g: () => SP
+    });
+    const sP = ["push", "splice", "pop", "shift", "unshift"];
+
+    function SP(PP, JP) {
+      const RP = sP.map((RP => function(PP, JP, RP) {
+        const AP = PP[JP];
+        if ("function" !== typeof AP) return null;
+        const fP = function() {
+          const AP = PP.length,
+            sP = fP.previous.apply(PP, arguments);
+          return RP(JP, AP), sP
+        };
+        return AP.next = fP, fP.previous = AP, PP[JP] = fP, () => {
+          const RP = fP.previous;
+          if (!RP) return;
+          const AP = fP.next;
+          AP ? (RP.next = AP, AP.previous = RP) : (RP.next = void 0, PP[JP] = RP), fP.next = void 0, fP.previous = void 0
+        }
+      }(PP, RP, JP)));
+      return () => {
+        for (const PP of RP) PP?.()
       }
     }
   },
-  68019: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      AsyncLoop: () => Yb.e,
-      RegisterTools: () => Yb.f,
-      Tools: () => Yb.g,
-      className: () => Yb.k
+  41014: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => sP,
+      f: () => fP
     });
-    var Yb = Qb(44290);
-    (0, Yb.f)()
-  },
-  40674: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Hb,
-      e: () => Vb
-    });
-    const Yb = {};
+    const AP = {};
 
-    function Vb(bb, Lb) {
-      Yb[bb] = Lb
+    function fP(PP, JP) {
+      AP[PP] = JP
     }
 
-    function Hb(bb) {
-      return Yb[bb]
+    function sP(PP) {
+      return AP[PP]
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

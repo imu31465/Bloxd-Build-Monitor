@@ -1,1961 +1,230 @@
 export const id = 246;
 export const ids = [246];
 export const modules = {
-  43098: (bb, Lb, Qb) => {
-    var Yb = {
-      "./breach-zero-uncaught.webp": 43103,
-      "./breach-zero.webp": 43106,
-      "./brood-father-uncaught.webp": 43115,
-      "./brood-father.webp": 43122,
-      "./carousel-uncaught.webp": 43125,
-      "./carousel.webp": 43128,
-      "./deadlock-uncaught.webp": 43133,
-      "./deadlock.webp": 43138,
-      "./doom-warlord-uncaught.webp": 43146,
-      "./doom-warlord.webp": 43153,
-      "./frost-revenant-uncaught.webp": 43160,
-      "./frost-revenant.webp": 43162,
-      "./hollow-choir-uncaught.webp": 43169,
-      "./hollow-choir.webp": 43176,
-      "./magma-warden-uncaught.webp": 43185,
-      "./magma-warden.webp": 43188,
-      "./patient-zero-uncaught.webp": 43194,
-      "./patient-zero.webp": 43196,
-      "./siege-engine-uncaught.webp": 43202,
-      "./siege-engine.webp": 43205,
-      "./warp-stalker-uncaught.webp": 43212,
-      "./warp-stalker.webp": 43219
-    };
-
-    function Vb(bb) {
-      var Lb = Hb(bb);
-      return Qb(Lb)
-    }
-
-    function Hb(bb) {
-      if (!Qb.o(Yb, bb)) {
-        var Lb = new Error("Cannot find module '" + bb + "'");
-        throw Lb.code = "MODULE_NOT_FOUND", Lb
-      }
-      return Yb[bb]
-    }
-    Vb.keys = function() {
-      return Object.keys(Yb)
-    }, Vb.resolve = Hb, bb.exports = Vb, Vb.id = 43098
-  },
-  36852: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Sb
+  37124: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      MAX_BLOCK_ID: () => AP,
+      armourReductionOf: () => dP,
+      clipSizeOf: () => eP,
+      creativeAltNames: () => SJ,
+      creativeCategoryOf: () => EP,
+      creativeItemCategories: () => GP,
+      creativeItemCategoryIcons: () => lP,
+      creativeItemIds: () => VP,
+      descriptionOf: () => FP,
+      displayNameOf: () => cP,
+      dropsNothing: () => QP,
+      enchantmentPerksOf: () => tP,
+      gunTypeOf: () => BP,
+      harvestsNullLevelOf: () => CP,
+      isDevOnlyItem: () => RJ,
+      itemIsDisabled: () => fJ,
+      itemTypeNameOf: () => qP,
+      itemTypeOf: () => kP,
+      rootMetaDescOf: () => UP,
+      scopeTypeOf: () => KP,
+      showInCreativeInvenOf: () => AJ,
+      showOnlyInCreativeCategory: () => JJ,
+      showOnlyInCreativeSearch: () => PJ,
+      showsAimingUi: () => MP
     });
-    var Yb = Qb(1385),
-      Vb = Qb.n(Yb),
-      Hb = Qb(1569);
-
-    function Sb(bb) {
-      let {
-        owned: Lb,
-        total: Qb
-      } = bb;
-      return Qb <= 1 ? null : (0, Hb.jsx)("span", {
-        className: "TierPips",
-        children: Array.from({
-          length: Qb
-        }, ((bb, Qb) => (0, Hb.jsx)("span", {
-          className: Vb()("TierPip", {
-            Filled: Qb < Lb
-          })
-        }, Qb)))
-      })
-    }
-  },
-  43096: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      default: () => AQ
-    });
-    var Yb = Qb(73);
-    var Vb = Qb(23),
-      Hb = Qb(2551),
-      Sb = Qb(30),
-      rb = Qb(3852),
-      fb = Qb(1385),
-      mb = Qb.n(fb),
-      Ab = Qb(1804),
-      Fb = Qb(1477),
-      wb = Qb(6106),
-      Xb = Qb(1830),
-      Gb = Qb(1811),
-      Tb = Qb(2556),
-      kb = Qb(1710),
-      ib = Qb(2367),
-      ab = Qb(2476),
-      lb = Qb(134);
-    const Nb = Qb(43098),
-      sb = Object.fromEntries(Nb.keys().map((bb => [bb.replace(/^\.\/(.*)\.webp$/, "$1"), Nb(bb)]))),
-      xb = new Set;
-
-    function zb(bb, Lb) {
-      const Qb = Lb ? bb : `${bb}-uncaught`,
-        Yb = (0, lb.b)(sb, Qb);
-      return void 0 !== Yb || xb.has(Qb) || (xb.add(Qb), console.warn(`Containment Breach has no mugshot ${Qb}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), Yb
-    }
-    var Pb = Qb(1569);
-    const gb = "containmentBreach",
-      Jb = "Gold Coin";
-
-    function eb(bb) {
-      let {
-        open: Lb,
-        onDismiss: Qb,
-        title: Yb,
-        className: Vb,
-        decor: Hb,
-        headerExtra: Sb,
-        status: rb,
-        statusRefused: fb = !1,
-        children: Ab
-      } = bb;
-      const Fb = `${Vb}Title`;
-      return (0, Pb.jsx)(wb.d, {
-        show: Lb,
-        close: Qb,
-        togglePointerLock: !1,
-        className: "ContainmentBoardOverlay",
-        children: (0, Pb.jsxs)("section", {
-          className: mb()("ContainmentBoardPanel", Vb),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": Fb,
-          children: [Hb && (0, Pb.jsx)("div", {
-            className: "BoardDecor",
-            "aria-hidden": "true",
-            children: Hb
-          }), (0, Pb.jsxs)("header", {
-            className: "BoardHeader",
-            children: [(0, Pb.jsx)("h2", {
-              id: Fb,
-              className: "VisuallyHidden",
-              children: Yb
-            }), Sb, (0, Pb.jsx)(Gb.j, {
-              onClick: Qb
-            })]
-          }), (0, Pb.jsx)("div", {
-            className: "BoardBody",
-            children: Ab
-          }), void 0 !== rb && (0, Pb.jsx)("footer", {
-            className: mb()("BoardStatus", {
-              Refused: fb
-            }),
-            children: rb
-          })]
-        })
-      })
-    }
-
-    function Kb(bb) {
-      let {
-        itemName: Lb
-      } = bb;
-      return (0, Pb.jsx)(Tb.c, {
-        itemName: Lb,
-        amount: 0
-      })
-    }
-
-    function pb(bb) {
-      let {
-        anomalyId: Lb,
-        caught: Qb
-      } = bb;
-      const Vb = (0, Yb.useRef)(null);
-      return (0, Xb.e)(Vb, !Qb), (0, Pb.jsx)("span", {
-        ref: Vb,
-        className: mb()("BoardMugshot", {
-          Uncaught: !Qb
-        }),
-        children: (0, Pb.jsx)("img", {
-          src: zb(Lb, Qb),
-          alt: "",
-          draggable: !1
-        })
-      })
-    }
-
-    function Mb(bb) {
-      let {
-        itemName: Lb,
-        amount: Qb,
-        zA: Yb,
-        inTile: Vb = !1
-      } = bb;
-      return (0, Pb.jsx)(kb.d, {
-        delayShow: 200,
-        hoverOnly: Vb,
-        placement: "top",
-        tooltipClassName: "BoardChipTooltipBox",
-        tooltipInner: (0, Pb.jsx)(jb, {
-          itemName: Lb,
-          amount: Qb,
-          zA: Yb
-        }),
-        children: (0, Pb.jsxs)("span", {
-          className: mb()("BoardChip", {
-            Short: void 0 !== Yb && Yb < Qb
-          }),
-          children: [(0, Pb.jsx)("span", {
-            className: "BoardChipIcon",
-            children: (0, Pb.jsx)(Kb, {
-              itemName: Lb
-            })
-          }), Qb.toLocaleString()]
-        })
-      })
-    }
-    const ob = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
-
-    function jb(bb) {
-      var Lb;
-      let {
-        itemName: Qb,
-        amount: Yb,
-        zA: Vb
-      } = bb;
-      const {
-        t: Hb
-      } = (0, Fb.F)(), Sb = (0, ab.f)("itemInfo", (bb => bb[Qb])), {
-        lore: rb,
-        droppedBy: fb
-      } = function(bb) {
-        if ("string" !== typeof bb) return {
-          lore: bb,
-          droppedBy: null
-        };
-        const Lb = ob.exec(bb);
-        return null === Lb ? {
-          lore: bb,
-          droppedBy: null
-        } : {
-          lore: "" === Lb[1] ? void 0 : Lb[1],
-          droppedBy: Lb[2]
-        }
-      }(null === Sb || void 0 === Sb ? void 0 : Sb.description);
-      return (0, Pb.jsxs)("div", {
-        className: "BoardChipTooltip",
-        children: [(0, Pb.jsxs)("div", {
-          className: "BoardChipTooltipHeader",
-          children: [(0, Pb.jsx)("span", {
-            className: "BoardChipTooltipIcon",
-            children: (0, Pb.jsx)(Kb, {
-              itemName: Qb
-            })
-          }), (0, Pb.jsx)(ib.d, {
-            text: null !== (Lb = null === Sb || void 0 === Sb ? void 0 : Sb.displayName) && void 0 !== Lb ? Lb : Qb,
-            className: "BoardChipTooltipName"
-          })]
-        }), (void 0 !== rb || null !== fb) && (0, Pb.jsxs)("div", {
-          className: "BoardChipTooltipBody",
-          children: [void 0 !== rb && (0, Pb.jsx)(ib.d, {
-            text: rb,
-            className: "BoardChipTooltipDescription"
-          }), null !== fb && (0, Pb.jsxs)("span", {
-            className: "BoardChipTooltipSource",
-            children: [(0, Pb.jsx)("span", {
-              className: "BoardChipTooltipLabel",
-              children: Hb(`${gb}:chipDroppedBy`)
-            }), fb]
-          })]
-        }), void 0 !== Vb && (0, Pb.jsxs)("div", {
-          className: mb()("BoardChipTooltipHeld", {
-            Short: Vb < Yb
-          }),
-          children: [(0, Pb.jsx)("span", {
-            className: "BoardChipTooltipLabel",
-            children: Hb(`${gb}:chipYouHave`)
-          }), (0, Pb.jsxs)("span", {
-            className: "BoardChipTooltipCount",
-            children: [(0, Pb.jsx)("span", {
-              className: "BoardChipTooltipHeldAmount",
-              children: Vb.toLocaleString()
-            }), ` / ${Yb.toLocaleString()}`]
-          }), (0, Pb.jsx)("span", {
-            className: "BoardChipTooltipMeter",
-            children: (0, Pb.jsx)("span", {
-              style: {
-                width: (Yb > 0 ? 100 * Math.min(1, Vb / Yb) : 100) + "%"
-              }
-            })
-          })]
-        })]
-      })
-    }
-
-    function Ib(bb) {
-      let {
-        icon: Lb,
-        name: Qb,
-        selected: Yb,
-        locked: Vb,
-        className: Hb,
-        buttonRef: Sb,
-        onSelect: rb,
-        children: fb
-      } = bb;
-      return (0, Pb.jsxs)("button", {
-        ref: Sb,
-        type: "button",
-        className: mb()("BoardTile", Hb, {
-          Selected: Yb,
-          Locked: Vb
-        }),
-        onClick: rb,
-        children: [(0, Pb.jsx)("span", {
-          className: "BoardTileIcon",
-          children: Lb
-        }), (0, Pb.jsx)("span", {
-          className: "BoardTileName",
-          children: Qb
-        }), fb]
-      })
-    }
-
-    function Eb(bb) {
-      let {
-        icon: Lb,
-        name: Qb,
-        children: Yb
-      } = bb;
-      return (0, Pb.jsxs)("header", {
-        className: "BoardDetailHeader",
-        children: [(0, Pb.jsx)("span", {
-          className: "BoardDetailIcon",
-          children: Lb
-        }), (0, Pb.jsxs)("div", {
-          className: "BoardDetailHeading",
-          children: [(0, Pb.jsx)("h3", {
-            children: Qb
-          }), (0, Pb.jsx)("span", {
-            className: "BoardDetailStatus",
-            children: Yb
-          })]
-        })]
-      })
-    }
-
-    function Ob(bb) {
-      let {
-        coins: Lb,
-        children: Qb
-      } = bb;
-      return (0, Pb.jsxs)("div", {
-        className: "BoardWallet",
-        children: [(0, Pb.jsx)(Mb, {
-          itemName: Jb,
-          amount: Lb
-        }), Qb]
-      })
-    }
-    var Bb = Qb(42166);
-    const hb = "containmentCodexView";
-    class tb extends Bb.c {
-      constructor() {
-        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = bb => {
-          this.selectedId = bb, this.emit()
-        }
-      }
-      JF(bb) {
-        this.entries = bb.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
-      }
-      buildSnapshot() {
-        return {
-          open: this.open,
-          entries: this.entries,
-          selectedId: this.selectedId
-        }
-      }
-    }
-    const Cb = {
-        codexAnyDifficulty: `${gb}:codexNeedsAny`,
-        codexNormalOnly: `${gb}:codexNeedsNormal`,
-        codexHardOnly: `${gb}:codexNeedsHard`
-      },
-      qb = {
-        codexContained: "Contained",
-        codexEncountered: "Sighted",
-        codexUnidentified: "Unknown"
-      },
-      ub = {
-        codexContained: `${gb}:codexContainedBadge`,
-        codexEncountered: `${gb}:codexEncounteredBadge`,
-        codexUnidentified: `${gb}:codexUnidentifiedBadge`
-      },
-      cb = ["94%", "81%", "88%", "46%", "72%"];
-
-    function yb(bb) {
-      let {
-        entry: Lb
-      } = bb;
-      const {
-        t: Qb
-      } = (0, Fb.F)();
-      return (0, Pb.jsx)("span", {
-        className: mb()("BoardBadge", qb[Lb.codexEntryState]),
-        children: Qb(ub[Lb.codexEntryState])
-      })
-    }
-
-    function Wb(bb) {
-      const {
-        t: Lb
-      } = (0, Fb.F)();
-      return "codexUnidentified" === bb.codexEntryState ? Lb(`${gb}:codexUnidentifiedName`) : bb.codexEntryName
-    }
-
-    function Db(bb) {
-      let {
-        entry: Lb
-      } = bb;
-      return "codexUnidentified" === Lb.codexEntryState ? (0, Pb.jsx)(Kb, {
-        itemName: "Book"
-      }) : (0, Pb.jsxs)("span", {
-        className: "CodexPhoto",
-        children: [(0, Pb.jsx)(pb, {
-          anomalyId: Lb.codexEntryId,
-          caught: "codexContained" === Lb.codexEntryState
-        }), (0, Pb.jsx)("img", {
-          className: "CodexPaperclip",
-          src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
-          alt: "",
-          draggable: !1
-        })]
-      })
-    }
-
-    function Ub(bb) {
-      let {
-        entry: Lb,
-        selected: Qb,
-        onSelect: Yb
-      } = bb;
-      const Vb = "codexUnidentified" === Lb.codexEntryState;
-      return (0, Pb.jsxs)(Ib, {
-        icon: (0, Pb.jsx)(Db, {
-          entry: Lb
-        }),
-        name: Wb(Lb),
-        selected: Qb,
-        locked: Vb,
-        className: mb()("CodexFolder", qb[Lb.codexEntryState]),
-        onSelect: () => {
-          Yb(Lb.codexEntryId)
-        },
-        children: [!Vb && (0, Pb.jsx)(yb, {
-          entry: Lb
-        }), Vb && (0, Pb.jsx)("img", {
-          className: "CodexSeal",
-          src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
-          alt: "",
-          draggable: !1
-        })]
-      })
-    }
-
-    function Zb(bb) {
-      let {
-        count: Lb
-      } = bb;
-      const Qb = [];
-      for (let Yb = Math.min(Lb, 25); Yb > 0; Yb -= 5) Qb.push(Math.min(Yb, 5));
-      return (0, Pb.jsx)("span", {
-        className: "CodexTallyMarks",
-        "aria-hidden": "true",
-        children: Qb.map(((bb, Lb) => (0, Pb.jsx)("span", {
-          className: mb()("CodexTallyGroup", {
-            Gate: 5 === bb
-          }),
-          children: Array.from({
-            length: Math.min(bb, 4)
-          }, ((bb, Lb) => (0, Pb.jsx)("span", {
-            className: "CodexTallyMark"
-          }, Lb)))
-        }, Lb)))
-      })
-    }
-
-    function nb(bb) {
-      let {
-        contained: Lb,
-        total: Qb
-      } = bb;
-      const {
-        t: Yb
-      } = (0, Fb.F)();
-      return (0, Pb.jsxs)("div", {
-        className: "CodexProgress",
-        children: [Yb(`${gb}:codexProgress`, {
-          contained: String(Lb),
-          total: String(Qb)
-        }), (0, Pb.jsx)("span", {
-          className: "CodexProgressMeter",
-          children: (0, Pb.jsx)("span", {
-            style: {
-              width: Lb / Qb * 100 + "%"
-            }
-          })
-        })]
-      })
-    }
-
-    function vb(bb) {
-      let {
-        entry: Lb,
-        fileNumber: Qb
-      } = bb;
-      const {
-        t: Yb
-      } = (0, Fb.F)(), Vb = "codexContained" === Lb.codexEntryState;
-      return (0, Pb.jsx)("section", {
-        className: "BoardDetail",
-        children: (0, Pb.jsxs)("article", {
-          className: mb()("CodexDossier", qb[Lb.codexEntryState]),
-          children: [(0, Pb.jsx)("span", {
-            className: "CodexFileNumber",
-            children: Yb(`${gb}:codexFileNumber`, {
-              number: String(Qb).padStart(3, "0")
-            })
-          }), (0, Pb.jsx)(Eb, {
-            icon: (0, Pb.jsx)(Db, {
-              entry: Lb
-            }),
-            name: Wb(Lb),
-            children: (0, Pb.jsx)(yb, {
-              entry: Lb
-            })
-          }), Vb && (0, Pb.jsxs)(Pb.Fragment, {
-            children: [(0, Pb.jsx)("p", {
-              className: "BoardDescription",
-              children: Lb.codexEntryLore
-            }), (0, Pb.jsxs)("p", {
-              className: "CodexTally",
-              children: [Yb(`${gb}:codexContainments`, {
-                count: String(Lb.codexEntryContainedCount)
-              }), (0, Pb.jsx)(Zb, {
-                count: Lb.codexEntryContainedCount
-              })]
-            }), (0, Pb.jsx)("span", {
-              className: "CodexClosedStamp",
-              "aria-hidden": "true",
-              children: Yb(`${gb}:codexContainedBadge`)
-            })]
-          }), !Vb && (0, Pb.jsxs)(Pb.Fragment, {
-            children: [(0, Pb.jsxs)("div", {
-              className: "CodexRedaction",
-              children: [cb.map((bb => (0, Pb.jsx)("span", {
-                className: "CodexRedactedLine",
-                style: {
-                  width: bb
-                }
-              }, bb))), (0, Pb.jsx)("p", {
-                className: "CodexRedacted",
-                children: Yb(`${gb}:codexRedacted`)
-              })]
-            }), "" !== Lb.codexEntryHint && (0, Pb.jsxs)("aside", {
-              className: "CodexNote",
-              children: [(0, Pb.jsx)("h4", {
-                children: Yb(`${gb}:codexHintLabel`)
-              }), (0, Pb.jsx)("p", {
-                children: Lb.codexEntryHint
-              })]
-            }), (0, Pb.jsx)("p", {
-              className: "CodexClearance",
-              children: Yb(Cb[Lb.codexEntryDifficulty])
-            })]
-          })]
-        })
-      })
-    }
-
-    function Rb(bb) {
-      let {
-        controller: Lb
-      } = bb;
-      const Qb = (0, Ab.h)(hb, Lb.getSnapshot()),
-        {
-          t: Yb
-        } = (0, Fb.F)();
-      if (0 === Qb.entries.length) return null;
-      const Vb = Qb.entries.find((bb => bb.codexEntryId === Qb.selectedId)),
-        Hb = Qb.entries.filter((bb => "codexContained" === bb.codexEntryState)).length,
-        Sb = Qb.entries.map((bb => bb.codexEntryId)).sort().indexOf(Vb.codexEntryId) + 1;
-      return (0, Pb.jsxs)(eb, {
-        open: Qb.open,
-        onDismiss: Lb.dismiss,
-        title: Yb(`${gb}:codexTitle`),
-        className: "ContainmentCodexPanel",
-        headerExtra: (0, Pb.jsx)(nb, {
-          contained: Hb,
-          total: Qb.entries.length
-        }),
-        children: [(0, Pb.jsx)("div", {
-          className: "BoardTiles",
-          children: Qb.entries.map((bb => (0, Pb.jsx)(Ub, {
-            entry: bb,
-            selected: bb === Vb,
-            onSelect: Lb.select
-          }, bb.codexEntryId)))
-        }), (0, Pb.jsx)(vb, {
-          entry: Vb,
-          fileNumber: Sb
-        })]
-      })
-    }
-    var db = Qb(445),
-      bL = Qb(36852);
-    class LL extends Bb.c {
-      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
-        super(bb, Lb, Qb), this.requests = Yb, this.toRequest = Vb, this.predict = Hb, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = bb => {
-          this.selectedId = bb, this.emit()
-        }, this.act = (bb, Lb) => {
-          if (!this.open || null === this.board || !this.requests.send(this.toRequest(bb, Lb), this.rollBack)) return;
-          const Qb = this.predict(this.board, bb, Lb);
-          null !== Qb && (this.board = Qb.board, this.notice = Qb.notice, this.emit())
-        }, this.rollBack = () => {
-          this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
-        }, this.unsubscribeRequests = Yb.subscribe((() => {
-          this.emit()
-        }))
-      }
-      JF(bb) {
-        const Lb = this.messageOpens(bb);
-        if (Lb && this.open) return this.board === this.confirmed && (this.board = bb), this.confirmed = bb, void this.emit();
-        this.board = bb, this.confirmed = bb;
-        const Qb = this.requests.settle();
-        if (Lb) return this.notice = null, this.selectedId = this.openingSelection(bb), void this.show();
-        const Yb = this.messageNotice(bb);
-        (null !== Yb || Qb) && (this.notice = Yb), this.emit()
-      }
-      dispose() {
-        this.unsubscribeRequests(), super.dispose()
-      }
-      onClosed() {
-        this.notice = null
-      }
-    }
-
-    function QL(bb, Lb) {
-      return bb.loadoutCoins >= Lb.loadoutCostCoins && Lb.loadoutCostParts.every((Lb => function(bb, Lb) {
-        return YL(bb, Lb).loadoutHeldPartAmount
-      }(bb, Lb.loadoutPartCurrency) >= Lb.loadoutPartAmount))
-    }
-
-    function YL(bb, Lb) {
-      return bb.loadoutHeldParts.find((bb => bb.loadoutHeldPartCurrency === Lb))
-    }
-
-    function VL(bb, Lb) {
-      return bb.loadoutSlots.find((bb => bb.loadoutSlotKind === Lb))
-    }
-
-    function HL(bb) {
-      return bb.loadoutPerks.filter((bb => bb.loadoutPerkEquipped)).length >= bb.loadoutMaxPerks
-    }
-
-    function SL(bb, Lb, Qb) {
-      for (const Vb of bb.loadoutSlots) {
-        const Yb = Vb.loadoutSlotOptions.find((bb => bb.loadoutOptionId === Qb));
-        if (Yb) return "loadoutArmour" === Vb.loadoutSlotKind ? fL(bb, Vb, Yb, Lb) : rL(bb, Vb, Yb, Lb)
-      }
-      const Yb = bb.loadoutPerks.find((bb => bb.loadoutPerkId === Qb));
-      return Yb ? function(bb, Lb, Qb) {
-        const Yb = Lb.loadoutPerkOwned,
-          Vb = Lb.loadoutPerkEquipped,
-          Hb = Lb.loadoutPerkName,
-          Sb = HL(bb);
-        if ("loadoutUnlock" === Qb) {
-          if (Yb || !QL(bb, Lb.loadoutPerkCost)) return null;
-          const Qb = {
-            ...Lb,
-            loadoutPerkOwned: !0,
-            loadoutPerkEquipped: !Sb
-          };
-          return {
-            board: AL(FL(bb, Lb.loadoutPerkCost), Qb),
-            notice: wL(Sb ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", Hb)
-          }
-        }
-        if ("loadoutUpgrade" === Qb || !Yb || "loadoutEquip" === Qb === Vb || !Vb && Sb) return null;
-        return {
-          board: AL(bb, {
-            ...Lb,
-            loadoutPerkEquipped: !Vb
-          }),
-          notice: wL(Vb ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", Hb)
-        }
-      }(bb, Yb, Lb) : null
-    }
-
-    function rL(bb, Lb, Qb, Yb) {
-      const Vb = Qb.loadoutOptionOwnedTier,
-        Hb = Qb.loadoutOptionName;
-      if ("loadoutEquip" === Yb) return 0 === Vb ? null : {
-        board: mL(bb, Lb, Qb.loadoutOptionId, null),
-        notice: wL("loadoutNoticeEquipped", Hb)
+    const AP = 8646,
+      fP = "''WL&M3GT%cM)MK$YE1aM2'I+F+O_*c^*=%'%%%%%%%K>F>%%)K=H=%%[*W5_5['[R$ZW$S%[X&NH&L5C$W$5,KS&%]]&I%^Z&NM&b7TK$Y6G,Y>%M%M7P6$WD%Vc$LZ$OY$%+Q[&;S$/G$N&W%F$W%F$S$N&G'.F$c%`'1+%)41(1(+49$(2=b$/`N,RN,K/CO-%%%HK1Q0EC$O(''P`&O$%-%%^R2-*)&%;NV/ZT%IT%3XM$%%%%%_U$%b73.%%`-T-%%%%%%L9$M8X7/$OE4/VE4T+%%%%SAQ<U6W<^7V]&&)*'OAO<Y6W<^7X]&+&)*'CG%%`)W<^7VW&C[&Tc%Wc%Tc%P;'O;Uc%PH%SH%]T$`T$J;^7S&ZX%S]%VX$ZF$U5W^/TF$aU/C$C$C$C$C$O7E7K<^7RX%33333`4E7K<^7_`$++++++O1K<^7_B$aR%%D'%b_$CH$%%%G3'Y*R?SH&]I&I>RO&KM&DC%L$/Q+C.Q0QH$''_b$TS$J-%%%%%%%%%)I%)$','G6b=E7K<^7NQ&%%%%%%%%%%%%%%%CW&S$S$S$S$S$S$S$S$S$S$S$S$S$S$S$G:+++++++++++++++S+%%%%Va$*$(50)2+,7:%)5>Q?^1S$]T$XG&333333333333333U[$333333333333333CN%)@G$))))X$`$))))P%W%]H(<3$3('<)%+.3$2+YJ2HH2*$&52)6%+/2%7&6MD%S$/G$N&W%F$W%F$S$N&G'.F$c%`'O['C%3S$R'S&R$S&R$C%R'S(2R$c&S)Xc&'+%)41(1(+49$(2=Q$S$/G$N&W%F$W%F$S$N&G'.F$c%`'C]&C%3S$R'S&R$S&R$C%R'S(2R$c&S)TI'+%)41(1(+49$(2=Q)S$/G$N&W%F$W%F$S$N&G'.F$c%`'C_&C%3S$R'S&R$S&R$C%R'S(2R$c&S)JW*34$*'9(-0,+.9('CZ$34$*'9(-0,+.9('M%%%%%%%%%%%%%%%%MM'cJ)%%%%%%%%%%%%%%%G-+++++++++++++++UZ(X-%%M.DE(//////G2E7K<^7_S%/Wa$M3MT%_b'//////QY$DY$///////////////////////`Y'3333333333MD*C&C&C&C&C&C&C&C&C&C&M.C$C$C$C$C$C$C$C$C$C$FW+333333333333333333333333333333^D-'RL2%SL2%%%%%%%%%'E8N7%IC%FC%IC%FC%''''''-+%)41(1(+49$(2=E$)$'%%/_%E+'%)%%)&)&)%'%%%%%%RO2)%WD22^,T,%%%[-%%%%%%%%%%%FJ1+GJ1(%%)$b<T%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%PJ2%%E>WO%b`+%%%ab.EC&HC&U6UA%%%%LU$'5[5H<%%'%%3`;%QH$M&%UD$W$/%%%^L*cR-`P1%cS2+S$MR2%M$@%.%5%+%O$)%H$%5%.%M$%+%+%+%+)))%+N%L$%5%.%3+%)%T%%.%5%-$S%%.%5%+%)))+%)c&D$-7S%,R%Q$,=F$O$4F$W%-)))-)]0'%'%+['$W.+%)41(1(+49$(2=M<%'+%)41(1(+49$(2=%%'+%)41(1(+49$(2=V_$%%%%%%%%%%%%'%%%%%%%%%%%%%%%XQ1%%%%%K`1+++++++++5UU$%%%%'%%%%3%%%%'%%%%'%%%%N$%%%%RV$EY$3JJ%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Y6)&[$&3Z$&[$>.'/'>3?.Z1'%*W2%'F3%%M0W%cO/--L+W+-D,%K*^3-VT(C[$G<G'+J'%%%%%%%%%%%%%%%U&%%%%%%%5%%6+1%%%%%%E'++++^N2%%%%%%PM2IU$C$C$C$SO$RN$C$C$[`0%%%H$'-.c)55&Y$*V%%%'%%%%%%%'%%%%%''%%%%%%%%%%%%%%%%%%%'%%'%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%M$%%%%%%%%%%%%%Y(Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$F(Y$Y$Y$V'Y$Y$Y$]'Y$Y$Y$Z'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$J(Y$Y$Y$D)Y$Y$Y$c'Y$Y$Y$_'Y$Y$Y$H(Y$Y$Y$c'Y$Y$Y$E$%%%%%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%%%TO6QX(%%%%%%%%%%%%%%%%",
+      sP = "S-$SW$$R&$CM2$)$'$)$4$)$X*$I6$-$%$%$RI1$GJ1$%%%$]5$b7$cM4$%$%$%$%$%$%$%$%$%$)$N+$EG&$ZT%$IT%$3$XM$$%$%$%$%$%$Z1$Y[$$`D1$'$'$'$-&+&%&)&4&1&(&1*(*+&4&9&$&(&2&=&E$&'&%&%&%&1%_%$D]3$%$D.$$$Uc&$S$$S$$S$$S$$S$$S$$S$&S$&S$$S$$S$$S$$S$$S$$S$$S$$^1$S$$]I($%$M/$+$N-$%$Z$$%$I6$3$Uc$$3$WR%$X$$T`%$F$$CC($R$$P_&$($I$$($W'$F$$WC'$R$$cZ&$F$$WE'$R$$SG-$($[<$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$%$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$ZX$$%$%$%$%$%$%$%$%$%$RG1$^P2'T%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$PJ2$%$%$E>$WO%$b`+$%$%$%$ab.$EC&$HC&$U6$UA$%$%$%$%$LU$$'$5$[5$H<$%$%$'$%$%$3$`;$%$QH$$M&$%$UD$$W$$/$%$%$%$^L*$FP0$QX($%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$L]%$`U1%%%S@&%'%'%'%'%%J[0$C$$C$$C$$SO$$RN$$C$$C$$``0%/%",
+      SP = "Crafting Table|Cauldron|Sign|Iron Nugget|Gold Nugget|Diamond Nugget|Moonstone Nugget|Iron Ingot|Gold Ingot|Draugr Knight Sword|Cooked Potato|Cooked Beef|Raw Lamb|Cooked Lamb|Gold Watermelon Stag Antlers|Bear Fur|Cave Golem Eye|Frost Golem Eye|Draugr Knight Heart|Fur Boots|Milk Bottle|Yellow Flower|Red Flower|Red Flower|Pink Flower|White Flower|Orange Flower|White Yellow Flower|Blue Flower|Blue Flower|Purple Flower|Black Flower|Cobblestone|Carved Cobblestone|Mossy Cobblestone|Snowy Cobblestone|Compressed Snow|Compressed Cobblestone|Extra Compressed Cobblestone|Super Compressed Cobblestone|Hyper Compressed Cobblestone|Ultra Compressed Cobblestone|Mega Compressed Cobblestone|Cobblestone Slab|Snowy Cobblestone Slab|Wood Hand Glider|Iron Hand Glider|Gold Hand Glider|Diamond Hand Glider|White Go Kart|White Cart|White Go Cart|Orange Go Kart|Orange Cart|Orange Go Cart|Magenta Go Kart|Magenta Cart|Magenta Go Cart|Light Blue Go Kart|Light Blue Cart|Light Blue Go Cart|Yellow Go Kart|Yellow Cart|Yellow Go Cart|Lime Go Kart|Lime Cart|Lime Go Cart|Pink Go Kart|Pink Cart|Pink Go Cart|Gray Go Kart|Gray Cart|Gray Go Cart|Grey Kart|Grey Go Kart|Grey Cart|Grey Go Cart|Light Gray Go Kart|Light Gray Cart|Light Gray Go Cart|Light Grey Kart|Light Grey Go Kart|Light Grey Cart|Light Grey Go Cart|Cyan Go Kart|Cyan Cart|Cyan Go Cart|Purple Go Kart|Purple Cart|Purple Go Cart|Blue Go Kart|Blue Cart|Blue Go Cart|Brown Go Kart|Brown Cart|Brown Go Cart|Green Go Kart|Green Cart|Green Go Cart|Red Go Kart|Red Cart|Red Go Cart|Black Go Kart|Black Cart|Black Go Cart|Off Road Jeep|Off Road Truck|Off Road Car|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Light Blue Car|Light Blue Sedan|Hoverboat|Grey Planks|Light Grey Planks|Light Grey Wool|Grey Wool|White Flag|Orange Flag|Magenta Flag|Light Blue Flag|Yellow Flag|Lime Flag|Pink Flag|Gray Flag|Grey Banner|Grey Flag|Light Gray Flag|Light Grey Banner|Light Grey Flag|Cyan Flag|Purple Flag|Blue Flag|Brown Flag|Green Flag|Red Flag|Black Flag|Draugr Flag|Skull Flag|Rainbow Flag|Grey Baked Clay|Light Grey Baked Clay|Grey Ceramic|Light Grey Ceramic|Grey Glass|Light Grey Glass|Grey Concrete|Light Grey Concrete|Grey Bed|Light Grey Bed|Grey Strongbed|Light Grey Strongbed|Small Grey Pod|Small Light Grey Pod|Grey Concrete Slab|Light Grey Concrete Slab|Grey Concrete Stairs|Light Grey Concrete Stairs|Grey Chalk|Light Grey Chalk|Grey Chalk Bricks|Light Grey Chalk Bricks|Grey Chalk Slab|Light Grey Chalk Slab|Grey Chalk Stairs|Light Grey Chalk Stairs|Grey Chalk Bricks Slab|Light Grey Chalk Bricks Slab|Grey Chalk Bricks Stairs|Light Grey Chalk Bricks Stairs|Grey Balloon|Light Grey Balloon|Firework|Rainbow Firework|White Firework|Orange Firework|Magenta Firework|Light Blue Firework|Yellow Firework|Lime Firework|Pink Firework|Gray Firework|Grey Firework|Grey Firecracker|Light Gray Firework|Light Grey Firework|Light Grey Firecracker|Cyan Firework|Purple Firework|Blue Firework|Brown Firework|Green Firework|Red Firework|Black Firework|Firework Pebble|Rainbow Firework Pebble|White Firework Pebble|Orange Firework Pebble|Magenta Firework Pebble|Light Blue Firework Pebble|Yellow Firework Pebble|Lime Firework Pebble|Pink Firework Pebble|Gray Firework Pebble|Grey Firework Pebble|Grey Firecracker Pebble|Light Gray Firework Pebble|Light Grey Firework Pebble|Light Grey Firecracker Pebble|Cyan Firework Pebble|Purple Firework Pebble|Blue Firework Pebble|Brown Firework Pebble|Green Firework Pebble|Red Firework Pebble|Black Firework Pebble|Grey Wood Helmet|Grey Wood Chestplate|Grey Wood Leggings|Grey Wood Boots|Grey Wood Gauntlets|Light Grey Wood Helmet|Light Grey Wood Chestplate|Light Grey Wood Leggings|Light Grey Wood Boots|Light Grey Wood Gauntlets|Command Block|Mob Net|Catcher Net|Pet Net|Pet Catcher|Mob Pig Spawn Egg|Mob Cow Spawn Egg|Mob Sheep Spawn Egg|Mob Horse Spawn Egg|Mob Camel Spawn Egg|Mob Iron Goofy Golem Spawn Egg|Mob Gold Goofy Golem Spawn Egg|Mob Diamond Goofy Golem Spawn Egg|Mob Moonstone Goofy Golem Spawn Egg|Mob Deer Spawn Egg|Mob Slime Spawn Egg|Mob Wolf Spawn Egg|Mob Wildcat Spawn Egg|Mob Spirit Golem Spawn Egg|Mob Spirit Wolf Spawn Egg|Mob Spirit Bear Spawn Egg|Mob Spirit Stag Spawn Egg|Mob Spirit Gorilla Spawn Egg|Mob Bear Spawn Egg|Mob Stag Spawn Egg|Mob Gold Watermelon Stag Spawn Egg|Mob Gorilla Spawn Egg|Mob Cave Golem Spawn Egg|Mob Draugr Zombie Spawn Egg|Mob Draugr Skeleton Spawn Egg|Mob Frost Golem Spawn Egg|Mob Frost Zombie Spawn Egg|Mob Frost Skeleton Spawn Egg|Mob Draugr Knight Spawn Egg|Mob Draugr Huntress Spawn Egg|Mob Magma Golem Spawn Egg|Mob Draugr Warper Spawn Egg|Mob Frost Wraith Spawn Egg|Mob Draugr Reaver Spawn Egg|Mob Stalker Spawn Egg|Mob Crone Spawn Egg|Mob Iron Guardian Spawn Egg|Mob Gold Guardian Spawn Egg|Mob Diamond Guardian Spawn Egg|Mob Moonstone Guardian Spawn Egg|Mob Tiki Terror Spawn Egg|Pig Mob Spawner Block|Cow Mob Spawner Block|Sheep Mob Spawner Block|Horse Mob Spawner Block|Camel Mob Spawner Block|Iron Goofy Golem Mob Spawner Block|Gold Goofy Golem Mob Spawner Block|Diamond Goofy Golem Mob Spawner Block|Moonstone Goofy Golem Mob Spawner Block|Deer Mob Spawner Block|Slime Mob Spawner Block|Wolf Mob Spawner Block|Wildcat Mob Spawner Block|Spirit Golem Mob Spawner Block|Spirit Wolf Mob Spawner Block|Spirit Bear Mob Spawner Block|Spirit Stag Mob Spawner Block|Spirit Gorilla Mob Spawner Block|Bear Mob Spawner Block|Stag Mob Spawner Block|Gold Watermelon Stag Mob Spawner Block|Gorilla Mob Spawner Block|Cave Golem Mob Spawner Block|Draugr Zombie Mob Spawner Block|Draugr Skeleton Mob Spawner Block|Frost Golem Mob Spawner Block|Frost Zombie Mob Spawner Block|Frost Skeleton Mob Spawner Block|Draugr Knight Mob Spawner Block|Draugr Huntress Mob Spawner Block|Magma Golem Mob Spawner Block|Draugr Warper Mob Spawner Block|Frost Wraith Mob Spawner Block|Draugr Reaver Mob Spawner Block|Stalker Mob Spawner Block|Crone Mob Spawner Block|Iron Guardian Mob Spawner Block|Gold Guardian Mob Spawner Block|Diamond Guardian Mob Spawner Block|Moonstone Guardian Mob Spawner Block|Tiki Terror Mob Spawner Block|Barrier|Yellow Light Block|White Light Block|Red Light Block|Purple Light Block|Pink Light Block|Orange Light Block|Magenta Light Block|Lime Light Block|Light Gray Light Block|Light Blue Light Block|Green Light Block|Gray Light Block|Cyan Light Block|Brown Light Block|Blue Light Block|Black Light Block|Sky Light Block|Empty Mob Spawner Block|XRay Vision Potion|X Ray Vision Potion|Splash XRay Vision Potion|Splash X Ray Vision Potion|Experience Orb|EXP Orb|Enchanting Orb|Experience Potion|Enchanting Potion|Bottle of Enchanting|EXP Potion|Experience Potion II|Enchanting Potion II|Bottle of Enchanting II|EXP Potion II|Splash Experience Potion|Splash Enchanting Potion|Splash Bottle of Enchanting|Splash EXP Potion|Splash Experience Potion II|Splash Enchanting Potion II|Splash Bottle of Enchanting II|Splash EXP Potion II|Enchanting Arrow|EXP Arrow|Sheep Painting|Cow Painting|Pig Painting|Horse Painting|Camel Painting|Wolf Painting|Deer Painting|Wildcat Painting|Cow Milk|Cows Milk|Sheep Milk|Sheeps Milk",
+      GP = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"],
+      lP = {
+        building: "Stone Bricks",
+        colours: "Magenta Wool",
+        nature: "Grass Block",
+        decoration: "Lantern",
+        utility: "Workbench",
+        tools: "Iron Pickaxe",
+        combat: "Iron Sword",
+        food: "Apple",
+        mobs: "Pig Spawn Orb",
+        materials: "Iron Bar",
+        worldTools: "Code Block"
       };
-      const Sb = "loadoutUnlock" === Yb;
-      if (Sb && 0 !== Vb || "loadoutUpgrade" === Yb && (0 === Vb || Vb >= Qb.loadoutOptionTiers.length) || "loadoutUnequip" === Yb) return null;
-      const rb = Qb.loadoutOptionTiers[Vb].loadoutTierCost;
-      if (!QL(bb, rb)) return null;
-      const fb = {
-          ...Qb,
-          loadoutOptionOwnedTier: Vb + 1
-        },
-        mb = Sb ? Qb.loadoutOptionId : Lb.loadoutSlotEquippedId;
-      return {
-        board: mL(FL(bb, rb), Lb, mb, fb),
-        notice: Sb ? wL("loadoutNoticeUnlocked", Hb) : wL("loadoutNoticeUpgraded", Hb, Vb + 1)
+    var wP = RP(5441),
+      IP = RP(5448);
+    const gP = Object.freeze([]);
+
+    function jP(PP) {
+      let JP = null;
+      return RP => {
+        var AP;
+        return JP ??= (0, IP.A)(PP, 10218), null !== (AP = JP[RP]) && void 0 !== AP ? AP : 0
       }
     }
 
-    function fL(bb, Lb, Qb, Yb) {
-      const Vb = Qb.loadoutOptionOwnedTier > 0,
-        Hb = Qb.loadoutOptionName;
-      if ("loadoutEquip" === Yb && Vb) return {
-        board: mL(bb, Lb, Qb.loadoutOptionId, null),
-        notice: wL("loadoutNoticeEquipped", Hb)
-      };
-      const Sb = Qb.loadoutOptionTiers[0].loadoutTierCost;
-      return "loadoutUnlock" !== Yb || Vb || !QL(bb, Sb) ? null : {
-        board: mL(FL(bb, Sb), Lb, Qb.loadoutOptionId, {
-          ...Qb,
-          loadoutOptionOwnedTier: 1
-        }),
-        notice: wL("loadoutNoticeUnlocked", Hb)
+    function vP(PP, JP, RP) {
+      const AP = jP(PP);
+      let fP = null,
+        sP = [];
+      return PP => {
+        const SP = AP(PP);
+        if (0 !== SP) return null === fP && (fP = JP.split(IP.t), sP = new Array(fP.length)), sP[SP - 1] ??= RP(fP[SP - 1])
       }
     }
 
-    function mL(bb, Lb, Qb, Yb) {
-      const Vb = {
-        ...Lb,
-        loadoutSlotEquippedId: Qb,
-        loadoutSlotOptions: Lb.loadoutSlotOptions.map((bb => null !== Yb && bb.loadoutOptionId === Yb.loadoutOptionId ? Yb : bb))
-      };
-      return {
-        ...bb,
-        loadoutSlots: bb.loadoutSlots.map((bb => bb === Lb ? Vb : bb))
-      }
+    function yP(PP) {
+      return PP
     }
 
-    function AL(bb, Lb) {
-      return {
-        ...bb,
-        loadoutPerks: bb.loadoutPerks.map((bb => bb.loadoutPerkId === Lb.loadoutPerkId ? Lb : bb))
-      }
+    function zP(PP) {
+      return PP === IP.e ? null : (0, IP.C)(PP)
+    }
+    const pP = vP("T$$#&#$T'#$F$#$$%$B#$>#$##=$$1$.)$*#$(&$)#)$N$#$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$+##$&#$$%$*/$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$T$&$($$$*$(#$$1$$1$$1$$1$$1$$1$$)$$)$$)$$)$$)$*)$N2#$.($$1$$)$T$$$,#$4#$)##$V'#$)#[$$+#$#$($$'#%$&$$N)*$4#$$1$$)$:$$##1$##.$#*####*C%$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$,($$($&)$################################2R$$################1$##########-$####################/$##+$(#$$1$$)$T%$$########1$##+$################################################################-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#)$2&$(#$(#$$1$$)$<$$.#$####/$####/$####3$##)#'#'#'#)#'#'#'#'#'#'#'##$B#$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#1$###########$$R&$##)$**$**$0*$%##$%##$%#$#####$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%#)$9#9$9#1$$.$*)$*#$*#$*#$*#$*3#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#,F'$$5$$&$(2$##U$$&2$*5$X$#$H%.$##-$(2$####$&#######'$@#$##$2#######################################b?$1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#IW&$b$I*b$J*b$K*b$L*b$M*b$N*b$O*b$P*b$Q*b$R*b$S*b$T*b$U*b$V*b$W*b$X*b$Y*b$Z*b$[*b$]*b$^*b$_*b$`*b$a*b$b*b$c*b$C+b$D+b$E+b$F+b$G+b$H+Z'&$##b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b&$b&#;$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#########)$J&6$)#;$%#b$$)E,U&$##U&$$#$c&($I$#Y$$1#O%$####-$)I,Q'$b&#)$b&#G($&,$*0$#####N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,5##N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,^$$##[+$'#5$$#$$#$$#$$#$$#$$#$$#$B#$$2$,#$$'$$#$##%$##3$##'$########`%$7###S%$##################+$###$##%$###$##%$###$##%$###$##+$###$##%$###$##%$###$##+$###$##'$##%$###$##%$###$##%$###$##%$###$##/$#######$###$##/$$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##S$$c&2$################################################################################################################################U)$2P'$###$##K%$##5$##O&$##C'$##+$##^&$##########A$############################%$########################)#)#######################################)#)#######################################)#)#######################################)#)###############Y)$##G$$############W'$##W$$$2$$#$$#$$#$$#$$#$$#$$#$", '*|forget-Me-Not|ladder|wheat|jackO\'Lantern|bookshelf|rice|cotton|rocket|cornSeeds|corn|chest|ice|yellowSpawnBlock|whiteSpawnBlock|redSpawnBlock|purpleSpawnBlock|pinkSpawnBlock|orangeSpawnBlock|magentaSpawnBlock|limeSpawnBlock|lightGraySpawnBlock|lightBlueSpawnBlock|greenSpawnBlock|graySpawnBlock|cyanSpawnBlock|brownSpawnBlock|blueSpawnBlock|blackSpawnBlock|redGeneratorSpawnBlock|blueGeneratorSpawnBlock|limeGeneratorSpawnBlock|yellowGeneratorSpawnBlock|cyanGeneratorSpawnBlock|whiteGeneratorSpawnBlock|pinkGeneratorSpawnBlock|grayGeneratorSpawnBlock|diamondGeneratorSpawnBlock|moonstoneGeneratorSpawnBlock|oreGeneratorSpawnBlock|redGoalBlock|blueGoalBlock|pigMobSpawnerBlock|cowMobSpawnerBlock|sheepMobSpawnerBlock|caveGolemMobSpawnerBlock|draugrZombieMobSpawnerBlock|draugrSkeletonMobSpawnerBlock|emptyMobSpawnerBlock|frostGolemMobSpawnerBlock|frostZombieMobSpawnerBlock|frostSkeletonMobSpawnerBlock|draugrKnightMobSpawnerBlock|wolfMobSpawnerBlock|bearMobSpawnerBlock|deerMobSpawnerBlock|stagMobSpawnerBlock|goldWatermelonStagMobSpawnerBlock|colouredChalk^colour=$t(colour:yellow)|colouredChalk^colour=$t(colour:white)|colouredChalk^colour=$t(colour:red)|colouredChalk^colour=$t(colour:purple)|colouredChalk^colour=$t(colour:pink)|colouredChalk^colour=$t(colour:orange)|colouredChalk^colour=$t(colour:magenta)|colouredChalk^colour=$t(colour:lime)|colouredChalk^colour=$t(colour:light_gray)|colouredChalk^colour=$t(colour:light_blue)|colouredChalk^colour=$t(colour:green)|colouredChalk^colour=$t(colour:gray)|colouredChalk^colour=$t(colour:cyan)|colouredChalk^colour=$t(colour:brown)|colouredChalk^colour=$t(colour:blue)|colouredChalk^colour=$t(colour:black)|colouredChalkBricks^colour=$t(colour:yellow)|colouredChalkBricks^colour=$t(colour:white)|colouredChalkBricks^colour=$t(colour:red)|colouredChalkBricks^colour=$t(colour:purple)|colouredChalkBricks^colour=$t(colour:pink)|colouredChalkBricks^colour=$t(colour:orange)|colouredChalkBricks^colour=$t(colour:magenta)|colouredChalkBricks^colour=$t(colour:lime)|colouredChalkBricks^colour=$t(colour:light_gray)|colouredChalkBricks^colour=$t(colour:light_blue)|colouredChalkBricks^colour=$t(colour:green)|colouredChalkBricks^colour=$t(colour:gray)|colouredChalkBricks^colour=$t(colour:cyan)|colouredChalkBricks^colour=$t(colour:brown)|colouredChalkBricks^colour=$t(colour:blue)|colouredChalkBricks^colour=$t(colour:black)|colouredChalkSlab^colour=$t(colour:yellow)|colouredChalkSlab^colour=$t(colour:white)|colouredChalkSlab^colour=$t(colour:red)|colouredChalkSlab^colour=$t(colour:purple)|colouredChalkSlab^colour=$t(colour:pink)|colouredChalkSlab^colour=$t(colour:orange)|colouredChalkSlab^colour=$t(colour:magenta)|colouredChalkSlab^colour=$t(colour:lime)|colouredChalkSlab^colour=$t(colour:light_gray)|colouredChalkSlab^colour=$t(colour:light_blue)|colouredChalkSlab^colour=$t(colour:green)|colouredChalkSlab^colour=$t(colour:gray)|colouredChalkSlab^colour=$t(colour:cyan)|colouredChalkSlab^colour=$t(colour:brown)|colouredChalkSlab^colour=$t(colour:blue)|colouredChalkSlab^colour=$t(colour:black)|colouredChalkBricksSlab^colour=$t(colour:yellow)|colouredChalkBricksSlab^colour=$t(colour:white)|colouredChalkBricksSlab^colour=$t(colour:red)|colouredChalkBricksSlab^colour=$t(colour:purple)|colouredChalkBricksSlab^colour=$t(colour:pink)|colouredChalkBricksSlab^colour=$t(colour:orange)|colouredChalkBricksSlab^colour=$t(colour:magenta)|colouredChalkBricksSlab^colour=$t(colour:lime)|colouredChalkBricksSlab^colour=$t(colour:light_gray)|colouredChalkBricksSlab^colour=$t(colour:light_blue)|colouredChalkBricksSlab^colour=$t(colour:green)|colouredChalkBricksSlab^colour=$t(colour:gray)|colouredChalkBricksSlab^colour=$t(colour:cyan)|colouredChalkBricksSlab^colour=$t(colour:brown)|colouredChalkBricksSlab^colour=$t(colour:blue)|colouredChalkBricksSlab^colour=$t(colour:black)|gorillaMobSpawnerBlock|wildcatMobSpawnerBlock|draugrHuntressMobSpawnerBlock|magmaGolemMobSpawnerBlock|lightbluePortal|lightgrayPortal|horseMobSpawnerBlock|tomato|carrotSeeds|potatoSeeds|strawberries|sugarCane|lettuce|coffeeBean|cauliflower|parsnip|blueberries|redCabbage|beetrootSeeds|whiteBanner|orangeBanner|magentaBanner|lightBlueBanner|yellowBanner|limeBanner|pinkBanner|grayBanner|lightGrayBanner|cyanBanner|purpleBanner|blueBanner|brownBanner|greenBanner|redBanner|blackBanner|draugrBanner|spiritGolemMobSpawnerBlock|spiritWolfMobSpawnerBlock|spiritBearMobSpawnerBlock|spiritStagMobSpawnerBlock|spiritGorillaMobSpawnerBlock|draugrWarperMobSpawnerBlock|smallMagentaPod|smallLightGrayPod|smallRedPod|frostWraithMobSpawnerBlock|draugrReaverMobSpawnerBlock|smallWhitePod|smallOrangePod|smallLightBluePod|smallYellowPod|smallLimePod|smallPinkPod|smallGrayPod|smallCyanPod|smallPurplePod|smallBluePod|smallBrownPod|smallGreenPod|smallBlackPod|skullBanner|rainbowBanner|directionalArrow^colour=$t(colour:white)|directionalArrow^colour=$t(colour:orange)|directionalArrow^colour=$t(colour:magenta)|directionalArrow^colour=$t(colour:light_blue)|directionalArrow^colour=$t(colour:yellow)|directionalArrow^colour=$t(colour:lime)|directionalArrow^colour=$t(colour:pink)|directionalArrow^colour=$t(colour:gray)|directionalArrow^colour=$t(colour:light_gray)|directionalArrow^colour=$t(colour:cyan)|directionalArrow^colour=$t(colour:purple)|directionalArrow^colour=$t(colour:blue)|directionalArrow^colour=$t(colour:brown)|directionalArrow^colour=$t(colour:green)|directionalArrow^colour=$t(colour:red)|directionalArrow^colour=$t(colour:black)|=Smoke Block|stalkerMobSpawnerBlock|croneMobSpawnerBlock|slimeMobSpawnerBlock|ironGuardianMobSpawnerBlock|goldGuardianMobSpawnerBlock|diamondGuardianMobSpawnerBlock|moonstoneGuardianMobSpawnerBlock|camelMobSpawnerBlock|=Rare Lucky Block|=Super Lucky Block|=Rare Weapon Lucky Block|=Super Weapon Lucky Block|=Building Lucky Block|=Rare Building Lucky Block|=Super Building Lucky Block|=Armour Lucky Block|=Rare Armour Lucky Block|=Super Armour Lucky Block|=Tools Lucky Block|=Rare Tools Lucky Block|=Super Tools Lucky Block|=Food Lucky Block|=Rare Food Lucky Block|=Super Food Lucky Block|=Potion Lucky Block|=Rare Potion Lucky Block|=Super Potion Lucky Block|=Block Destroyer TNT|colouredChalkStairs^colour=$t(colour:yellow)|colouredChalkStairs^colour=$t(colour:white)|colouredChalkStairs^colour=$t(colour:red)|colouredChalkStairs^colour=$t(colour:purple)|colouredChalkStairs^colour=$t(colour:pink)|colouredChalkStairs^colour=$t(colour:orange)|colouredChalkStairs^colour=$t(colour:magenta)|colouredChalkStairs^colour=$t(colour:lime)|colouredChalkStairs^colour=$t(colour:light_gray)|colouredChalkStairs^colour=$t(colour:light_blue)|colouredChalkStairs^colour=$t(colour:green)|colouredChalkStairs^colour=$t(colour:gray)|colouredChalkStairs^colour=$t(colour:cyan)|colouredChalkStairs^colour=$t(colour:brown)|colouredChalkStairs^colour=$t(colour:blue)|colouredChalkStairs^colour=$t(colour:black)|colouredChalkBricksStairs^colour=$t(colour:yellow)|colouredChalkBricksStairs^colour=$t(colour:white)|colouredChalkBricksStairs^colour=$t(colour:red)|colouredChalkBricksStairs^colour=$t(colour:purple)|colouredChalkBricksStairs^colour=$t(colour:pink)|colouredChalkBricksStairs^colour=$t(colour:orange)|colouredChalkBricksStairs^colour=$t(colour:magenta)|colouredChalkBricksStairs^colour=$t(colour:lime)|colouredChalkBricksStairs^colour=$t(colour:light_gray)|colouredChalkBricksStairs^colour=$t(colour:light_blue)|colouredChalkBricksStairs^colour=$t(colour:green)|colouredChalkBricksStairs^colour=$t(colour:gray)|colouredChalkBricksStairs^colour=$t(colour:cyan)|colouredChalkBricksStairs^colour=$t(colour:brown)|colouredChalkBricksStairs^colour=$t(colour:blue)|colouredChalkBricksStairs^colour=$t(colour:black)|tikiTerrorMobSpawnerBlock|mapleFence|pineFence|plumFence|cedarFence|aspenFence|jungleFence|palmFence|pearFence|cherryFence|spectralFence|mangoFence|noticeboard|mapleFenceGate|pineFenceGate|plumFenceGate|cedarFenceGate|aspenFenceGate|jungleFenceGate|palmFenceGate|pearFenceGate|cherryFenceGate|spectralFenceGate|mangoFenceGate|ironGoofyGolemMobSpawnerBlock|goldGoofyGolemMobSpawnerBlock|diamondGoofyGolemMobSpawnerBlock|moonstoneGoofyGolemMobSpawnerBlock|autoBench|homesteadCore|starframe|reactorFrame|collider|jetChestplate|atomicSpire|fluidPipe|waterPipe|=Dash Road|=Dash Lane Line|=Dash Centre Line|=Artisan Axe|bowlOfCranberries|=Snowball Launcher|=Bullet|rpg|=67 Base Projectile|=67 Boosted Projectile|=Capitano Grenade|=Scatter Pellet|=Compass|=Chunk Map|=Teleport Heart|=Frost Shard|=Molten Cog|=Choir Bell|=Siege Core|=Flywheel|=Radiant Spark|=Brood Sac|=Bandolier|slownessPotionII|splashSlownessPotionII|poisonPotionII|splashPoisonPotionII|weaknessPotionII|splashWeaknessPotionII|instantDamagePotionII|splashInstantDamagePotionII|speedPotionII|splashSpeedPotionII|defensePotionII|splashDefensePotionII|strengthPotionII|splashStrengthPotionII|jumpPotionII|splashJumpPotionII|splashKnockbackPotionII|regenerationPotionII|splashRegenerationPotionII|instantHealingPotionII|splashInstantHealingPotionII|hastePotionII|splashHastePotionII|shieldPotionII|splashShieldPotionII|xRayVisionPotion|splashXRayVisionPotion|arrowOfXRayVision|miningYieldPotionII|splashMiningYieldPotionII|=AK-47|=M16|=MP40|=TAR-21|=M1911|=One Shot Pistol|=Double Barrel|=AWP|=Deagle|=Striker-12|=VSR|=DMR|=Minigun|=FMR|=SKAR|=Block-19|=Mini Izu|=GPMG|yellowPaintballExplosive|whitePaintballExplosive|redPaintballExplosive|purplePaintballExplosive|pinkPaintballExplosive|orangePaintballExplosive|magentaPaintballExplosive|limePaintballExplosive|lightGrayPaintballExplosive|lightBluePaintballExplosive|greenPaintballExplosive|grayPaintballExplosive|cyanPaintballExplosive|brownPaintballExplosive|bluePaintballExplosive|blackPaintballExplosive|yellowStickyPaintballExplosive|whiteStickyPaintballExplosive|redStickyPaintballExplosive|purpleStickyPaintballExplosive|pinkStickyPaintballExplosive|orangeStickyPaintballExplosive|magentaStickyPaintballExplosive|limeStickyPaintballExplosive|lightGrayStickyPaintballExplosive|lightBlueStickyPaintballExplosive|greenStickyPaintballExplosive|grayStickyPaintballExplosive|cyanStickyPaintballExplosive|brownStickyPaintballExplosive|blueStickyPaintballExplosive|blackStickyPaintballExplosive|yellowSeekingPaintballExplosive|whiteSeekingPaintballExplosive|redSeekingPaintballExplosive|purpleSeekingPaintballExplosive|pinkSeekingPaintballExplosive|orangeSeekingPaintballExplosive|magentaSeekingPaintballExplosive|limeSeekingPaintballExplosive|lightGraySeekingPaintballExplosive|lightBlueSeekingPaintballExplosive|greenSeekingPaintballExplosive|graySeekingPaintballExplosive|cyanSeekingPaintballExplosive|brownSeekingPaintballExplosive|blueSeekingPaintballExplosive|blackSeekingPaintballExplosive|yellowQuickPaintballExplosive|whiteQuickPaintballExplosive|redQuickPaintballExplosive|purpleQuickPaintballExplosive|pinkQuickPaintballExplosive|orangeQuickPaintballExplosive|magentaQuickPaintballExplosive|limeQuickPaintballExplosive|lightGrayQuickPaintballExplosive|lightBlueQuickPaintballExplosive|greenQuickPaintballExplosive|grayQuickPaintballExplosive|cyanQuickPaintballExplosive|brownQuickPaintballExplosive|blueQuickPaintballExplosive|blackQuickPaintballExplosive|auraXpPotionII|splashAuraXpPotionII|worldBuilderWand|barnacleJaw|triPointedNeedlefish|cowsMilk|sheepsMilk|[{"str":"Common Lottery Ticket","style":{"color":"#4d4d4d"}}]|[{"str":"Uncommon Lottery Ticket","style":{"color":"#A9FF21"}}]|[{"str":"Rare Lottery Ticket","style":{"color":"#84E0FF"}}]|[{"str":"Epic Lottery Ticket","style":{"color":"#800080"}}]|[{"str":"Legendary Lottery Ticket","style":{"color":"#ffa500"}}]|=Sword Upgrade|=Armour Upgrade|=Tools Upgrade|=Clovers|=Void Wings|=Lucky Bomb|=Unlucky Bomb|=Swap Orb|=Golden Clover|=Sticky Bomb Launcher|=Impact Grenade Launcher|=Sticky Charge Launcher|=Cluster Bomb Launcher|=Rocket Launcher|=Amethite|=Amethite Fragment|=Amethite Pickaxe|=Amethite Axe|=Amethite Spade|=Amethite Sword|=Amethite Hoe|=Amethite Helmet|=Amethite Chestplate|=Amethite Leggings|=Amethite Boots|=Amethite Gauntlets|=Amethite Bow|=Amethite Crossbow|=Amethite Crossbow Charged|=Amethite Spear|=Amethite Dagger|=Amethite Boomerang|=Amethite Club|=Amethite Mace|=Amethite Whip|=Magmasteel|=Magmasteel Fragment|=Magmasteel Pickaxe|=Magmasteel Axe|=Magmasteel Spade|=Magmasteel Sword|=Magmasteel Hoe|=Magmasteel Helmet|=Magmasteel Chestplate|=Magmasteel Leggings|=Magmasteel Boots|=Magmasteel Gauntlets|=Magmasteel Bow|=Magmasteel Crossbow|=Magmasteel Crossbow Charged|=Magmasteel Spear|=Magmasteel Dagger|=Magmasteel Boomerang|=Magmasteel Club|=Magmasteel Mace|=Magmasteel Whip|=Rubellite|=Rubellite Fragment|=Rubellite Pickaxe|=Rubellite Axe|=Rubellite Spade|=Rubellite Sword|=Rubellite Hoe|=Rubellite Helmet|=Rubellite Chestplate|=Rubellite Leggings|=Rubellite Boots|=Rubellite Gauntlets|=Rubellite Bow|=Rubellite Crossbow|=Rubellite Crossbow Charged|=Rubellite Spear|=Rubellite Dagger|=Rubellite Boomerang|=Rubellite Club|=Rubellite Mace|=Rubellite Whip|=Serpentite|=Serpentite Fragment|=Serpentite Pickaxe|=Serpentite Axe|=Serpentite Spade|=Serpentite Sword|=Serpentite Hoe|=Serpentite Helmet|=Serpentite Chestplate|=Serpentite Leggings|=Serpentite Boots|=Serpentite Gauntlets|=Serpentite Bow|=Serpentite Crossbow|=Serpentite Crossbow Charged|=Serpentite Spear|=Serpentite Dagger|=Serpentite Boomerang|=Serpentite Club|=Serpentite Mace|=Serpentite Whip|=Cracked Rubellite Pickaxe|depositSeedCopper|depositSeedGold|depositSeedVoltite|depositSeedCoal|depositSeedIron|depositSeedStone|depositSeedUranium', zP),
+      xP = vP("$J$#$&$$F&$23$$J$$$A$$c$$,^'$&H2$$'$$'$$0$*9$$R$#49$$($$&$$%$$$#,C(##$$#$&U)#$#$$($B+#2R$$1#7$%#+$6#$$)$J$O$#*-$1#M1$$a$$&'#%$&)$$4$.&$(;$*%$$$$$#$$#$,Z/$$T&$&V$$$Z-$###$%/V$O$$&2$*5#X$#$V%.$&2$&#$*&$$5$$E$#c2R1$&$$cc$c]$$$R%$*G=$]/=$2:$J5-$b*#G$$,D&#%$+##$#4+#+##$+#%$$*$$*$$^%$$#$&#$$#$$#$&#$*#$&#$$#$$'$$^$###%8<#$########[%#$#$7###'#/$###$##/$##%$#D$#A#D$#A#D$#A#D$#A%$$#$*$$##################+$###$##$#$###$##$#$###$##$#$###$##$#$##$#$###$##$#$###$##$#$###$##&#$$#$###$##&#$##$#$###$##$#$###$##$#$###$##$#$###$##&#$&#$&#$$#$###$##&#$&#$2H$$A#B2#A#A#AL%A#A#A#A#b&####################################################################################$2P'$###$##$#$C$##$C$##$$%$$*$$($$#$$6$$%$(E%$$&$F$*$.##-#-#-#-#-#A$+#A#############################%$$###3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$###3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$#V'#3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$#V'#3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$1W'#63>#a&#b&#C'#D'#E'#C'$'V'#63>#a&#b&#C'#D'#E'#C'$'V'#63>#a&#b&#C'#D'#E'#C'$'W'#63>#a&#b&#C'#D'#E'#C'$,#W&$#######Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#6b$$+#)$", "*|emptyBookshelfDescription|=Prevents other factions from changing blocks and\nopening chests in the placed chunk|spikesDescription|fatMushroomDescription|spawnBlockDescription|teamGeneratorSpawnBlockDescription|goalBlockDescription|enchantingTableDescription|antlersDescription|ceilingClimbableDescription|jumpPadDescription|rocketShipDescription|=Place it to start a 30 second fuse. When it goes off, every placed block on the map is removed. Lucky blocks survive.|fluidPipeDescription|pickaxeDescription|axeDescription|spadeDescription|swordDescription|hoeDescription|throwableItemDescription|=Rapidly fires snowballs!|=The base projectile for the 67 character in Heroes v Brainrots|=The boosted projectile for the 67 character in Heroes v Brainrots|=A small explosive grenade thrown by Capitano Explovissimo in Heroes v Brainrots|=Primary spread shot from Scatter in Heroes v Brainrots|bowDescription|compassDescription|=Drop into any locked chunk to instantly unlock it.|foodDescription|watermelonSliceDescription|melonSliceDescription|rawFoodDescription|=The still-beating core of a Blink. Salvaged from a Warp Stalker.|=A splinter of cryogenic shell that never melts. Salvaged from a Frost Revenant.|=A gear from an overload mechanism, seized mid-cycle. Salvaged from a Magma Warden.|=The toll that calls the dead. Salvaged from a Hollow Choir.|=The firing heart of a barrage. Salvaged from a Siege Engine.|=The wheel a room-mill spins around. Salvaged from a Carousel.|=A mote of the failure state itself. Salvaged from Breach Zero.|=A sac filled with an acidic bile. Still full. Salvaged from a Broodfather.|=Her charge belt. Three still on it, and nobody has volunteered to count again. Salvaged from a Deadlock.|slownessPotionDescription|splashSlownessPotionDescription|poisonPotionDescription|splashPoisonPotionDescription|weaknessPotionDescription|splashWeaknessPotionDescription|instantDamagePotionDescription|splashInstantDamagePotionDescription|milkPotionDescription|speedPotionDescription|splashSpeedPotionDescription|defensePotionDescription|splashDefensePotionDescription|strengthPotionDescription|splashStrengthPotionDescription|jumpPotionDescription|splashJumpPotionDescription|splashKnockbackPotionDescription|regenerationPotionDescription|splashRegenerationPotionDescription|instantHealingPotionDescription|splashInstantHealingPotionDescription|hastePotionDescription|splashHastePotionDescription|shieldPotionDescription|splashShieldPotionDescription|miningYieldPotionDescription|splashMiningYieldPotionDescription|balloonDescription|popupTowerDescription|paintballGunDescription|paintballDescription|paintballExplosiveDescription|stickyPaintballExplosiveDescription|seekingPaintballExplosiveDescription|quickPaintballExplosiveDescription|paintBowDescription|pigSpawnOrbDescription^mob=Pig|cowSpawnOrbDescription^mob=Cow|sheepSpawnOrbDescription^mob=Sheep|horseSpawnOrbDescription^mob=Horse|camelSpawnOrbDescription^mob=Camel|ironGoofyGolemSpawnOrbDescription^mob=Iron Goofy Golem|goldGoofyGolemSpawnOrbDescription^mob=Gold Goofy Golem|diamondGoofyGolemSpawnOrbDescription^mob=Diamond Goofy Golem|moonstoneGoofyGolemSpawnOrbDescription^mob=Moonstone Goofy Golem|deerSpawnOrbDescription^mob=Deer|slimeSpawnOrbDescription^mob=Slime|wolfSpawnOrbDescription^mob=Wolf|wildcatSpawnOrbDescription^mob=Wildcat|spiritGolemSpawnOrbDescription^mob=Spirit Golem|spiritWolfSpawnOrbDescription^mob=Spirit Wolf|spiritBearSpawnOrbDescription^mob=Spirit Bear|spiritStagSpawnOrbDescription^mob=Spirit Stag|spiritGorillaSpawnOrbDescription^mob=Spirit Gorilla|bearSpawnOrbDescription^mob=Bear|stagSpawnOrbDescription^mob=Stag|goldWatermelonStagSpawnOrbDescription^mob=Gold Watermelon Stag|gorillaSpawnOrbDescription^mob=Gorilla|caveGolemSpawnOrbDescription^mob=Cave Golem|draugrZombieSpawnOrbDescription^mob=Draugr Zombie|draugrSkeletonSpawnOrbDescription^mob=Draugr Skeleton|frostGolemSpawnOrbDescription^mob=Frost Golem|frostZombieSpawnOrbDescription^mob=Frost Zombie|frostSkeletonSpawnOrbDescription^mob=Frost Skeleton|draugrKnightSpawnOrbDescription^mob=Draugr Knight|draugrHuntressSpawnOrbDescription^mob=Draugr Huntress|magmaGolemSpawnOrbDescription^mob=Magma Golem|draugrWarperSpawnOrbDescription^mob=Draugr Warper|frostWraithSpawnOrbDescription^mob=Frost Wraith|draugrReaverSpawnOrbDescription^mob=Draugr Reaver|stalkerSpawnOrbDescription^mob=Stalker|croneSpawnOrbDescription^mob=Crone|ironGuardianSpawnOrbDescription^mob=Iron Guardian|goldGuardianSpawnOrbDescription^mob=Gold Guardian|diamondGuardianSpawnOrbDescription^mob=Diamond Guardian|moonstoneGuardianSpawnOrbDescription^mob=Moonstone Guardian|tikiTerrorSpawnOrbDescription^mob=Tiki Terror|auraXpPotionDescription|splashAuraXpPotionDescription|firecrackerDescription|firecrackerPebbleDescription|spearDescription|daggerDescription|boomerangDescription|clubDescription|maceDescription|whipDescription|=Take it to the Lottery stall in the spawn hub to redeem it for a reward.|clockDescription|=Use to permanently advance your Sword tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Armour tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Pickaxe and Axe tier for this match. Share spare upgrades with your team.|=Earned from lucky blocks, kills and beds. Spend them at your base's Lucky Trader and Lucky Upgrades.|=Keep one in your inventory. Falling into the void uses it up and puts you back on solid ground.|=A random lucky effect for everyone it splashes, you included. Usually good!|=A random unlucky effect for everyone it splashes, you included. Usually bad!|=Throw near an enemy or mob to swap places with them.|=A shiny golden four-leaf clover.|=Sticks where it lands and goes off by itself.|=Bursts on the first thing it hits.|=Sticks where it lands. Set them all off with Attack.|=Splits into five bomblets.|=Flies straight and bursts on impact.|elementalShardDescription|forgeFragmentDescription|=Ruby calls it cracked, not beaten. A sturdy pickaxe ready for the stubborn stone in her mine.|swordBladeDescription|swordGuardDescription|swordHandleDescription|cagedMobDescription", zP),
+      LP = new Map,
+      HP = new Map;
+    let ZP = -1;
+
+    function nP(PP, JP, RP) {
+      ZP !== (0, wP.g)() && (ZP = (0, wP.g)(), LP.clear(), HP.clear());
+      let AP = PP.get(JP);
+      return void 0 === AP && (AP = RP(), void 0 !== AP && PP.set(JP, AP)), AP
+    }
+    const DP = vP("_$IQ+###Y$#b'#%$=%/#I'%##7%))+%[%(#%9##%)(#%9(#%?(I$%'('%%('%%('%%('%#(%%%('%%('%%('%#(%%%('%#('%%('%%('%%('%%('%#(%%#(%%#(%%%('%#(%%%(#%I%##%%)M&%A)A%A)b&%b&(Q.%)(#%)(W%%#(1%#(-%#(#%#(Q$%#(G(%/(#%1('%I%$O&%+$+&3(-$%%+$+&3(-$%%+$+&3(-$%%+$+&3(-$?&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&+%#$;%#$I$%#$1%#$5%+&W$%#$O$%/&#$-%#$G%%", "Tool|Item|Armour|GrayscaleArmour|Chargeable|FullAuto|Directional|Gun", yP),
+      TP = vP("J,##O$##$#%/$#%/$#%/$-%9$1%#$)%A$#%b&$1%-$[+%S%$%%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%9$M2#+%-$#%/$#%/$#%/$#%%$-&/$-%+$9%3$-%E$$b%%I%$A%#$%%=$b(&-$-&#%/$#%/$#%/$#%%$-&)%'$-%#$7%M'$E+%#$%%#$?%K)$5%#$-&#%%$#%+$#%/$#%/$#%/$#%%$-&Q$%#$-&'%#$C$%C%$b.&1%#$-&'%+$#%/$#%/$#%/$#%%$-&)%%$5%/$%%E$$O%%%$#%-$#%#$#%#$^<%#$b)%#$+%)$1%)$1%)$)%%$G*%#$I1%A$+%O$$#%#$A%)$U%%#$b%%A$E%%#$#%%$I$%'$5%%$#%#$-&U$%I$$bO$#)$bV('CQ$%+$Y/%G%$1&;$1&I($)&=$A&U%$#%#$-%1$7%^)$Y$&=$b&%1$b&%)$b*%5$)%+$5%A$)%I'$^$###Y$#b'#%(=)/#I')##7))-+)[%,#)9##)),#)9,#)?,I$)',')%,')%,')%,')#,%)%,')%,')%,')#,%)%,')#,')%,')%,')%,')%,')#,%)#,%)#,%)%,')#,%)%,#)I%##)%-M&)A-A)A-b&)b&,Q.)),#)),W%)#,1)#,-)#,#)#,Q$)#,G()/,#)1,')I%(O&)+(+*3,-(%)+(+*3,-(%)+(+*3,-(%)+(+*3,-(?*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*+)#(;)#(I$)#(1)#(5)+*W$)#(O$)/*#(-)#(G%)", "CubeBlock|TwoDBlock|SlabBlock|StairsBlock|TwoDTool|TwoDItem|TwoDArmour|GrayscaleTwoDArmour|Chargeable|FullAuto|Directional|Gun", yP),
+      hP = vP(".O`+#%#%#%#%#%#%#%#%%%#%#%#%%%#%#%#", "30|20|16|1|2|5|7|12|8|100|21|24|22|75", Number),
+      aP = vP("&HR+#####%####################$#%#,#%#####,%&#)#,#.#%#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1$HD$'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$1'#*#&#/#,#'#*#&#/#,#'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$_$-#######&$U$######7#'#)#4", "0.07|0.09|0.11|0.13|0.18|0.21|0.24|0.22|0.1|0.14|0.16|0.19|0.05|0.06|0.08|0.25|0.12|0.2|0|0.27|0.15", Number),
+      YP = vP(">O`+#%#)$)%9$", "none|sniper", yP),
+      iP = vP("*O`+#%#%#%#%$%#)&%(%%%$%%)$)'%&", "semi_automatic|submachine|rifle|pistol|shotgun", yP),
+      WP = jP("]%DY+#c&M.$4E2$44$44$44$49$4/$4/$4/$"),
+      mP = jP("$a&#$9$Z$K?$&;$$[($(c($6Y&$$)$$$$&G%$*$$$*$(V*$Z$V$$$#$$#$&+$$#$$%$$$$$$$$$$&$$$#$$($,E0$$T&$&V$$D$`-$(%$6*$$%$T$M$$$L%$6;$$$$$2$$W:$*D^%$$N%$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$2O'$2*$2*$2*$2*$2*$2*$2*$2*$2*$:*$0=$&^$$$N$$(Q$$$]$$.#$&6$$K%$:.$*I$$*&$*S+$V$,$H&&$"),
+      OP = vP("$]Q+#######%#$ZD$$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%($]$(.1($'(.1($'(.1($'(.1($2(.+($((.+($((.+($((.+($C&($@$", "1|2|3|4|5", (PP => "" === PP ? null : Number(PP))),
+      rP = vP("$F(#$%$$&#$)%$)%$0$$,$$%$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$@$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$I$%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$.#$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$2%$)%$)%$,&$.$$.$$'$$&$$%$$'$$7$$%$$%$$%$$%$$%$$%$$%$$5#$%#$9#$J$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$-&$'%$)%$)%$,&$'$$:$$G%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$B<$$R$$$%$$-$$%$$;&$0%$)%$)%$,&$'$$%$$%$$%$$%$$%$$&&$/$$%$$&$$F$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'$$%$$&&$/%$)%$)%$,&$'$$)$$N%$$,&$%#$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$;$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$%$$%$$%$$%$$%$$%$$%$$%$$'$$X$&$%*$5&$%*$I$$$&$$&$$&$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$&$$%$$*&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$U$&$'&$'$$)#$7$$%$$%$$%$$%$$?+$8$$%$$%$$%$$%+$7#$'#$+$$%$$%$$%$$%$$6&$'&$&$$&$$%$$%$$%$$9&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$Q^%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$V3$$b$$$F%%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$-$$%$$%$$%$$%$$%$$0$$%$$%$$%$$%$$%$$%$$%$$&$$%$$%$$%$$%$$P$$$*$$)$$)$$)$$)$$&$$>$$+$$)$$A$$8$$)$$)$$)$$)$$*$$B$$,$$%$$%$$%$$%$$&$$-$$?+$b$$$)+$O)$0G+#$[%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$+#*..:#.@#.,6.*#.&#.&%.$%.($.&$.&%.$%.&$.$%.&%.&%.&%.&%.$%.$$.$$.&$.$%.&$.$P).$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$^(.*&.$M$.$*.$(.$#.$:.0U%.2#.$J&.$%.$8.$%.$8.$%.$8.$%.$=.$%.$3.$%.$3.$%.$3.$%.", "meta,rot1|meta,rot1,closed|meta,rot1,bot|meta,rot1,books6|meta,rot1,books0|meta,rot1,empty|meta,rot1,top|meta,conn,none|meta,input,none|meta,output,none|meta,charging1|meta,dir1", (PP => PP.split(IP.l).join(IP.t))),
+      XP = vP(",IQ+####$/#+#+###+#4####1+##S(+$$#2A#$H%#$%0$%0$%0$%0$%0$%0$%0$%0$%0$U.0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0:C/(:.($Y$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$(?+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$'$,X$+$=(09+", "Break Speed,Momentum,Mining Yield,Mining Aura|Break Speed,Momentum|Break Speed,Momentum,Lumber Aura|Break Speed,Momentum,Digging Aura|Damage,Attack Speed,Critical Damage|Damage,Attack Speed,Critical Damage,Horizontal Knockback|Break Speed,Momentum,Farming Yield,Farming Aura|Protection,Health,Health Regen|Protection,Health,Health Regen,Knockback Resist|Protection,Health,Health Regen,Stomp Damage|Horizontal Knockback,Vertical Knockback,Damage|Firecracker Cooldown,Firecracker Boost,Gliding Speed|Arrow Speed,Arrow Damage,Quick Charge", (PP => Object.freeze(PP.split(",")))),
+      oP = vP(",$#0#$-#-$&#%2#%(#$$$$'%B$##%b$&)$$#$#%A&$&#)%,$%#$#%$&%###%:#$$$$##$%)$%%#)$1).)$$#)$))%$#)$%$$&)B%&#)#&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%$$'$&#$$%%$/)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))&)$#)$%%#$,#%2%%($$$*$$#%#$#)$1)$1)$1)$1)$1)$1)$))$))$))$))$))$)$#%%$$#$$'%$'%$'%$'%$'%$'%$'%$'$$'$$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%(-$#%#$#)$1)$)$$$%$'$-%##*%$$%$$'$$'$#%$%%$%$$'$B#&#)$%)$%)$%)$%)$%)$%)$%)B%*#)$%)$9)$)$$($($$$%)#$&$$$-&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&&($$#%%$$')$1)$)$$$%$')$%$.$)%$$R%)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))*,$$0'B#'$R$)$%'4%'$%'6%'#%5#%%$'+#$#%'$$#%#$#)$1)$)$$$%$')$%)$%)$%)$%)$%)&%$*'$)+#*$%*$%+#)$%%C%&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$')&)$$'$(#$$#%#$#)$1)$)$$$%$')(%$$'*#$%+/$%+-)6#)#%#+$H$$$#$#).&$#*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*,9+$+*$1*$1*$1*$1*$1*$1*$*+&F$)#*$%*$$*$$*&%+#*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$9*$E$)$)*$&*$&*$&*$&*$6*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$3*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*B'&+)C$'$$)$&)#$$'$$'*(%$$Q'+$:%%+*&+'$$#$$'*$&$$%+$**$=%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$+$$K_%*$I$+#*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$F'*$1*$1*$1*$1*$1*$1*$1*$1*$1*$1**1+&:%#$.Q)%$+%*L2*<F%#,#,-(-,Y)(#,8##&#-*%##-*#,$#,$#,$#,$#,$#,$#,$#,B#,$2,,#,$',$#(&#(4#((#($&($%($%($%($%($%($%($%($%($%($*(#,@..D$#.'-%+'-$++%-+.#().#().#().#(%.#().#().#().#(%.#().#('.#().#().#().#().#(%.#(%.#(%.#().#(%.#(#.&#($#($#($#($#($%($#($#($#($#($#($#($#($#($#($#($#($#-%(#,#(B&,V%R)+.U'.K%((#-#.1-#.--#.#-#.Q$-#.G'-',$&,0*.#(1.#(#-,#(,#(,#(,#(,#(,#($8,$),&7,%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(L$&(#-%($%(8&(#-%($%(8&(#-%($%(8&(#-%($%(8&(+-", "nature|building|colours|worldTools|combat|utility|decoration|mobs|tools|materials|food", yP),
+      NP = vP("$b&#$R)#$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$_7%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$a$#$T%%$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$>#B#'$V$&4%'$%'6%'$)#$b%#$%)$G$%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$`'%$9%$9%$9%$9%$Q$%$9%$9%$9%$9%$9%$9%$9%$9%$9%$9%&U(&$&%$$%$$%$'%$$%$$%$$%$'%$$%$$%$$%$$%$$%$$%$$%$$%$9%$E$&D$[*$$$&$&&$P5%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%*CZ&)c'I>%&N$%<#%(G$&$%&&#&&Q)&$#&$#&$#&$#&$%&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&&,%<#%*W))$-)BS(%B$%&O*#", "6|2|8|10|17|9|32", Number);
+
+    function cP(PP) {
+      const JP = pP(PP);
+      return null !== JP ? JP : nP(LP, PP, (() => {
+        const JP = (0, wP.f)(PP);
+        return void 0 === JP ? void 0 : (0, IP.J)(JP)
+      }))
     }
 
-    function FL(bb, Lb) {
-      return {
-        ...bb,
-        loadoutCoins: bb.loadoutCoins - Lb.loadoutCostCoins,
-        loadoutHeldParts: bb.loadoutHeldParts.map((bb => {
-          const Qb = Lb.loadoutCostParts.find((Lb => Lb.loadoutPartCurrency === bb.loadoutHeldPartCurrency));
-          return Qb ? {
-            ...bb,
-            loadoutHeldPartAmount: bb.loadoutHeldPartAmount - Qb.loadoutPartAmount
-          } : bb
-        }))
-      }
+    function FP(PP) {
+      const JP = xP(PP);
+      return null !== JP ? JP : nP(HP, PP, (() => {
+        var JP;
+        return null !== (JP = (0, IP.F)(cP(PP))) && void 0 !== JP ? JP : void 0
+      }))
     }
 
-    function wL(bb, Lb) {
-      return {
-        loadoutNoticeKey: bb,
-        loadoutNoticeRefused: !1,
-        loadoutNoticeName: Lb,
-        loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
-      }
+    function kP(PP) {
+      return DP(PP)
     }
-    const XL = "containmentLoadoutView";
-    class GL extends LL {
-      constructor(bb, Lb, Qb, Yb) {
-        super(bb, Lb, Qb, Yb, ((bb, Lb) => ({
-          messageType: "containmentLoadoutAction",
-          data: {
-            loadoutAction: bb,
-            loadoutOptionId: Lb
-          }
-        })), SL), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = bb => {
-          this.slot = bb, this.selectedId = TL(this.board, bb), this.emit()
+
+    function qP(PP) {
+      return TP(PP)
+    }
+
+    function eP(PP) {
+      return hP(PP)
+    }
+
+    function dP(PP) {
+      return aP(PP)
+    }
+
+    function KP(PP) {
+      return YP(PP)
+    }
+
+    function BP(PP) {
+      return iP(PP)
+    }
+
+    function QP(PP) {
+      return 0 !== mP(PP)
+    }
+
+    function CP(PP) {
+      return OP(PP)
+    }
+
+    function MP(PP) {
+      return 0 !== WP(PP)
+    }
+
+    function UP(PP) {
+      const JP = rP(PP);
+      if (void 0 === JP || JP.startsWith(IP.p)) return null === JP || void 0 === JP ? void 0 : JP.slice(IP.p.length);
+      const RP = (0, wP.f)(PP);
+      return void 0 === RP ? void 0 : `${RP}${IP.t}${JP}`
+    }
+
+    function tP(PP) {
+      var JP;
+      return null !== (JP = XP(PP)) && void 0 !== JP ? JP : gP
+    }
+    let bP = null;
+
+    function VP() {
+      if (null === bP) {
+        const PP = [],
+          JP = new IP.w(fP);
+        let RP = 0;
+        for (; !JP.done;) RP += (0, IP.L)(JP.next()), PP.push(RP);
+        bP = Object.freeze(PP)
+      }
+      return bP
+    }
+
+    function EP(PP) {
+      return oP(PP)
+    }
+
+    function uP(PP, JP) {
+      var RP;
+      return 0 !== ((null !== (RP = NP(PP)) && void 0 !== RP ? RP : 0) & JP)
+    }
+
+    function PJ(PP) {
+      return uP(PP, IP.b.OnlyInSearch)
+    }
+
+    function JJ(PP) {
+      return uP(PP, IP.b.OnlyInCategory)
+    }
+
+    function RJ(PP) {
+      return uP(PP, IP.b.DevOnly)
+    }
+
+    function AJ(PP) {
+      return !uP(PP, IP.b.HiddenByDefault) && void 0
+    }
+
+    function fJ(PP, JP, RP, AP) {
+      var fP;
+      const sP = null !== (fP = NP(PP)) && void 0 !== fP ? fP : 0;
+      return 0 !== (sP & IP.b.DisabledInPublicLobbies) && JP || 0 !== (sP & IP.b.DisabledInProduction) && !0 || !RP || !AP && 0 !== (sP & IP.b.DevOnly)
+    }
+    let sJ = null;
+
+    function SJ() {
+      if (null === sJ) {
+        const PP = SP.split(IP.t),
+          JP = new Map,
+          RP = new IP.w(sP);
+        let AP = 0,
+          fP = 0;
+        for (; !RP.done;) {
+          AP += (0, IP.L)(RP.next());
+          const sP = RP.next();
+          JP.set(AP, Object.freeze(PP.slice(fP, fP + sP))), fP += sP
         }
+        sJ = JP
       }
-      messageOpens(bb) {
-        return bb.loadoutMessageOpens
-      }
-      messageNotice(bb) {
-        return bb.loadoutNotice
-      }
-      openingSelection(bb) {
-        return TL(bb, this.slot)
-      }
-      buildSnapshot() {
-        return {
-          open: this.open,
-          loadout: this.board,
-          slot: this.slot,
-          selectedId: this.selectedId,
-          pending: this.requests.isPending(),
-          notice: this.notice
-        }
-      }
+      return sJ
     }
-
-    function TL(bb, Lb) {
-      if ("loadoutPerks" === Lb) {
-        var Qb;
-        const Lb = bb.loadoutPerks;
-        return (null !== (Qb = Lb.find((bb => bb.loadoutPerkEquipped))) && void 0 !== Qb ? Qb : Lb[0]).loadoutPerkId
-      }
-      return VL(bb, Lb).loadoutSlotEquippedId
-    }
-    const kL = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
-    var iL = Qb(40411),
-      aL = Qb(1551);
-    const lL = {
-        loadoutPrimary: `${gb}:loadoutSlotPrimary`,
-        loadoutSecondary: `${gb}:loadoutSlotSecondary`,
-        loadoutOffensive: `${gb}:loadoutSlotOffensive`,
-        loadoutSelfHelp: `${gb}:loadoutSlotSelfHelp`,
-        loadoutArmour: `${gb}:loadoutSlotArmour`,
-        loadoutPerks: `${gb}:loadoutSlotPerks`
-      },
-      NL = {
-        section: "right",
-        wX: "bottom",
-        act: "top"
-      },
-      sL = (0, Yb.createContext)({
-        step: null,
-        targetRef: () => {}
-      });
-
-    function xL() {
-      const {
-        step: bb,
-        targetRef: Lb
-      } = (0, Yb.useContext)(sL);
-      return (Qb, Yb) => (null === bb || void 0 === bb ? void 0 : bb.kind) === Qb && bb.id === Yb ? Lb : void 0
-    }
-
-    function zL(bb, Lb) {
-      const Qb = Lb.loadoutTargetId;
-      if ("loadoutPerks" === Lb.loadoutTargetSection) {
-        const Lb = bb.loadoutPerks.find((bb => bb.loadoutPerkId === Qb));
-        return {
-          name: Lb.loadoutPerkName,
-          owned: Lb.loadoutPerkOwned,
-          equipped: Lb.loadoutPerkEquipped
-        }
-      }
-      const Yb = VL(bb, Lb.loadoutTargetSection),
-        Vb = Yb.loadoutSlotOptions.find((bb => bb.loadoutOptionId === Qb));
-      return {
-        name: Vb.loadoutOptionName,
-        owned: Vb.loadoutOptionOwnedTier > 0,
-        equipped: Yb.loadoutSlotEquippedId === Qb
-      }
-    }
-
-    function PL(bb, Lb, Qb, Yb) {
-      const [Vb, Hb] = bb(`${gb}:${Lb}`, {
-        [Qb]: "\x01"
-      }).split("\x01");
-      return (0, Pb.jsxs)(Pb.Fragment, {
-        children: [Vb, (0, Pb.jsx)("span", {
-          className: "LoadoutWalkthroughName",
-          children: Yb
-        }), Hb]
-      })
-    }
-
-    function gL(bb) {
-      let {
-        view: Lb,
-        onDismiss: Qb,
-        children: Vb
-      } = bb;
-      const {
-        t: Hb
-      } = (0, Fb.F)(), Sb = Lb.loadout, rb = Lb.open ? Sb.loadoutWalkthrough.map((bb => ({
-        target: bb,
-        info: zL(Sb, bb)
-      }))).find((bb => {
-        let {
-          info: Lb
-        } = bb;
-        return !Lb.equipped
-      })) : void 0;
-      let fb = null,
-        mb = null;
-      if (void 0 !== rb) {
-        const {
-          target: bb,
-          info: Qb
-        } = rb;
-        Lb.slot !== bb.loadoutTargetSection ? (fb = {
-          kind: "section",
-          id: bb.loadoutTargetSection
-        }, mb = PL(Hb, "loadoutWalkthroughSection", "section", Hb(lL[bb.loadoutTargetSection]))) : Lb.selectedId !== bb.loadoutTargetId ? (fb = {
-          kind: "wX",
-          id: bb.loadoutTargetId
-        }, mb = PL(Hb, "loadoutWalkthroughPick", "name", Qb.name)) : (fb = {
-          kind: "act",
-          id: bb.loadoutTargetId
-        }, mb = PL(Hb, Qb.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", Qb.name))
-      }
-      const Ab = null === fb ? null : function(bb) {
-          return `${bb.kind}:${bb.id}`
-        }(fb),
-        [wb, Xb] = (0, Yb.useState)(null),
-        Gb = (0, Yb.useCallback)((bb => {
-          Xb((Lb => null !== bb ? {
-            key: Ab,
-            node: bb
-          } : (null === Lb || void 0 === Lb ? void 0 : Lb.key) === Ab ? null : Lb))
-        }), [Ab]),
-        Tb = null !== Ab && (null === wb || void 0 === wb ? void 0 : wb.key) === Ab ? wb.node : null;
-      return (0, Pb.jsxs)(sL.Provider, {
-        value: {
-          step: fb,
-          targetRef: Gb
-        },
-        children: [Vb, null !== fb && null !== Tb && (0, Pb.jsx)(JL, {
-          target: Tb,
-          placement: NL[fb.kind],
-          onDismiss: Qb,
-          children: mb
-        }, Ab)]
-      })
-    }
-
-    function JL(bb) {
-      let {
-        target: Lb,
-        placement: Qb,
-        onDismiss: Vb,
-        children: Hb
-      } = bb;
-      const {
-        t: Sb
-      } = (0, Fb.F)(), rb = (0, Yb.useRef)(Lb);
-      return rb.current = Lb, (0, aL.o)("popup", rb, Vb), (0, Pb.jsxs)(iL.e, {
-        target: Lb,
-        placement: Qb,
-        className: "LoadoutWalkthroughStep",
-        spotlightMargin: 10,
-        children: [(0, Pb.jsxs)("div", {
-          className: "LoadoutWalkthroughHeader",
-          children: [(0, Pb.jsx)("img", {
-            className: "LoadoutWalkthroughPortrait",
-            src: kL,
-            alt: "",
-            draggable: !1
-          }), (0, Pb.jsx)("span", {
-            className: "LoadoutWalkthroughSpeaker",
-            children: Sb(`${gb}:operatorName`)
-          }), (0, Pb.jsx)(Gb.j, {
-            onClick: Vb,
-            ariaLabel: Sb(`${gb}:loadoutWalkthroughClose`),
-            padIgnore: !0
-          })]
-        }), (0, Pb.jsx)("p", {
-          className: "LoadoutWalkthroughText",
-          children: Hb
-        })]
-      })
-    }
-    const eL = new Set(["loadoutStatReload", "loadoutStatResupply"]);
-
-    function KL(bb) {
-      let {
-        cost: Lb,
-        loadout: Qb
-      } = bb;
-      const {
-        t: Yb
-      } = (0, Fb.F)();
-      return Lb.loadoutCostCoins <= 0 && 0 === Lb.loadoutCostParts.length ? (0, Pb.jsx)("span", {
-        className: "LoadoutCost",
-        children: Yb(`${gb}:loadoutFree`)
-      }) : (0, Pb.jsxs)("span", {
-        className: "LoadoutCost",
-        children: [Lb.loadoutCostCoins > 0 && (0, Pb.jsx)(Mb, {
-          itemName: Jb,
-          amount: Lb.loadoutCostCoins,
-          zA: Qb.loadoutCoins
-        }), Lb.loadoutCostParts.map((bb => {
-          const Lb = YL(Qb, bb.loadoutPartCurrency);
-          return (0, Pb.jsx)(Mb, {
-            itemName: Lb.loadoutHeldPartItem,
-            amount: bb.loadoutPartAmount,
-            zA: Lb.loadoutHeldPartAmount
-          }, bb.loadoutPartCurrency)
-        }))]
-      })
-    }
-    const pL = {
-      loadoutStatFireRate: `${gb}:loadoutUnitPerMinute`,
-      loadoutStatReload: `${gb}:loadoutUnitSeconds`,
-      loadoutStatResupply: `${gb}:loadoutUnitSeconds`
-    };
-
-    function ML(bb) {
-      return "loadoutStatPotency" === bb.loadoutStatKind ? (0, db.R)(bb.loadoutStatValue) : String(bb.loadoutStatValue)
-    }
-
-    function oL(bb) {
-      var Lb;
-      let {
-        option: Qb
-      } = bb;
-      const {
-        t: Yb
-      } = (0, Fb.F)(), Vb = Qb.loadoutOptionTiers, Hb = null === (Lb = Vb[0]) || void 0 === Lb ? void 0 : Lb.loadoutTierStats.map((bb => bb.loadoutStatKind));
-      if (!Hb || 0 === Hb.length) return null;
-      const Sb = Qb.loadoutOptionOwnedTier,
-        rb = (bb, Lb) => {
-          var Qb;
-          return null === (Qb = Vb[bb]) || void 0 === Qb ? void 0 : Qb.loadoutTierStats.find((bb => bb.loadoutStatKind === Lb))
-        };
-      return (0, Pb.jsxs)("table", {
-        className: "LoadoutTierTable",
-        children: [(0, Pb.jsx)("thead", {
-          children: (0, Pb.jsxs)("tr", {
-            children: [(0, Pb.jsx)("th", {}), Vb.map(((bb, Lb) => (0, Pb.jsx)("th", {
-              className: mb()({
-                Current: Lb + 1 === Sb,
-                Next: Lb === Sb
-              }),
-              children: Yb(`${gb}:loadoutTier`, {
-                tier: (0, db.R)(Lb + 1)
-              })
-            }, Lb)))]
-          })
-        }), (0, Pb.jsx)("tbody", {
-          children: Hb.map((bb => {
-            const Lb = pL[bb];
-            return (0, Pb.jsxs)("tr", {
-              children: [(0, Pb.jsxs)("th", {
-                scope: "row",
-                children: [Yb(`${gb}:${bb}`), Lb && (0, Pb.jsx)("span", {
-                  className: "LoadoutStatUnit",
-                  children: Yb(Lb)
-                })]
-              }), Vb.map(((Lb, Qb) => {
-                const Yb = rb(Qb, bb),
-                  Vb = Qb > 0 ? rb(Qb - 1, bb) : void 0,
-                  Hb = Yb && Vb ? Yb.loadoutStatValue - Vb.loadoutStatValue : 0,
-                  fb = eL.has(bb) ? Hb < 0 : Hb > 0,
-                  Ab = Qb === Sb;
-                return (0, Pb.jsxs)("td", {
-                  className: mb()({
-                    Current: Qb + 1 === Sb,
-                    Next: Ab,
-                    Gain: fb,
-                    Owned: Qb < Sb
-                  }),
-                  children: [Ab && fb && (0, Pb.jsx)("span", {
-                    className: "LoadoutGainArrow",
-                    "aria-hidden": "true",
-                    children: Hb < 0 ? "\u25bc" : "\u25b2"
-                  }), Yb ? ML(Yb) : "-"]
-                }, Qb)
-              }))]
-            }, bb)
-          }))
-        })]
-      })
-    }
-
-    function jL(bb) {
-      let {
-        view: Lb,
-        controller: Qb,
-        slot: Yb,
-        option: Vb
-      } = bb;
-      const {
-        t: Hb
-      } = (0, Fb.F)(), Sb = Lb.loadout, rb = Vb.loadoutOptionOwnedTier, fb = Vb.loadoutOptionTiers.length, mb = Yb.loadoutSlotEquippedId === Vb.loadoutOptionId, Ab = rb < fb ? Vb.loadoutOptionTiers[rb].loadoutTierCost : null, wb = null !== Ab && QL(Sb, Ab), Xb = Vb.loadoutOptionId, Tb = xL();
-      return (0, Pb.jsxs)(Pb.Fragment, {
-        children: [(0, Pb.jsx)(EL, {
-          icon: Vb.loadoutOptionIcon,
-          name: Vb.loadoutOptionName,
-          status: 0 === rb ? Hb(`${gb}:loadoutLocked`) : fb > 1 ? Hb(`${gb}:loadoutTier`, {
-            tier: (0, db.R)(rb)
-          }) : null,
-          locked: 0 === rb,
-          equipped: mb
-        }), (0, Pb.jsx)("p", {
-          className: "BoardDescription",
-          children: Vb.loadoutOptionDescription
-        }), (0, Pb.jsx)(oL, {
-          option: Vb
-        }), (0, Pb.jsxs)("div", {
-          ref: Tb("act", Xb),
-          className: "BoardActions",
-          children: [null !== Ab && (0, Pb.jsxs)("div", {
-            className: "LoadoutBuy",
-            children: [(0, Pb.jsx)(KL, {
-              cost: Ab,
-              loadout: Sb
-            }), (0, Pb.jsx)(Gb.m, {
-              disabled: !wb || Lb.pending,
-              onClick: () => {
-                Qb.act(0 === rb ? "loadoutUnlock" : "loadoutUpgrade", Xb)
-              },
-              children: 0 === rb ? Hb(`${gb}:loadoutUnlock`) : Hb(`${gb}:loadoutUpgrade`, {
-                tier: (0, db.R)(rb + 1)
-              })
-            })]
-          }), null === Ab && fb > 1 && (0, Pb.jsx)("span", {
-            className: "BoardHint",
-            children: Hb(`${gb}:loadoutMaxed`)
-          }), rb > 0 && !mb && (0, Pb.jsx)(Gb.e, {
-            disabled: Lb.pending,
-            onClick: () => {
-              Qb.act("loadoutEquip", Xb)
-            },
-            children: Hb(`${gb}:loadoutEquip`)
-          })]
-        })]
-      })
-    }
-
-    function IL(bb) {
-      let {
-        view: Lb,
-        controller: Qb,
-        perk: Yb
-      } = bb;
-      const {
-        t: Vb
-      } = (0, Fb.F)(), Hb = Lb.loadout, Sb = HL(Hb), rb = Yb.loadoutPerkId, fb = xL();
-      return (0, Pb.jsxs)(Pb.Fragment, {
-        children: [(0, Pb.jsx)(EL, {
-          icon: Yb.loadoutPerkIcon,
-          name: Yb.loadoutPerkName,
-          status: Yb.loadoutPerkOwned ? null : Vb(`${gb}:loadoutLocked`),
-          locked: !Yb.loadoutPerkOwned,
-          equipped: Yb.loadoutPerkEquipped
-        }), (0, Pb.jsx)("p", {
-          className: "BoardDescription",
-          children: Yb.loadoutPerkDescription
-        }), (0, Pb.jsxs)("div", {
-          ref: fb("act", rb),
-          className: "BoardActions",
-          children: [!Yb.loadoutPerkOwned && (0, Pb.jsxs)("div", {
-            className: "LoadoutBuy",
-            children: [(0, Pb.jsx)(KL, {
-              cost: Yb.loadoutPerkCost,
-              loadout: Hb
-            }), (0, Pb.jsx)(Gb.m, {
-              disabled: !QL(Hb, Yb.loadoutPerkCost) || Lb.pending,
-              onClick: () => {
-                Qb.act("loadoutUnlock", rb)
-              },
-              children: Vb(`${gb}:loadoutUnlock`)
-            })]
-          }), Yb.loadoutPerkOwned && !Yb.loadoutPerkEquipped && (0, Pb.jsx)(Gb.e, {
-            disabled: Sb || Lb.pending,
-            onClick: () => {
-              Qb.act("loadoutEquip", rb)
-            },
-            children: Vb(`${gb}:loadoutEquip`)
-          }), Yb.loadoutPerkOwned && !Yb.loadoutPerkEquipped && Sb && (0, Pb.jsx)("span", {
-            className: "BoardHint",
-            children: Vb(`${gb}:loadoutSocketsFullHint`)
-          }), Yb.loadoutPerkEquipped && (0, Pb.jsx)(Gb.ab, {
-            disabled: Lb.pending,
-            onClick: () => {
-              Qb.act("loadoutUnequip", rb)
-            },
-            children: Vb(`${gb}:loadoutUnequip`)
-          })]
-        })]
-      })
-    }
-
-    function EL(bb) {
-      let {
-        icon: Lb,
-        name: Qb,
-        status: Yb,
-        locked: Vb,
-        equipped: Hb
-      } = bb;
-      const {
-        t: Sb
-      } = (0, Fb.F)();
-      return (0, Pb.jsxs)(Eb, {
-        icon: (0, Pb.jsx)(Kb, {
-          itemName: Lb
-        }),
-        name: Qb,
-        children: [null !== Yb && (0, Pb.jsx)("span", {
-          className: mb()("LoadoutStatusText", {
-            Locked: Vb
-          }),
-          children: Yb
-        }), Hb && (0, Pb.jsx)("span", {
-          className: "BoardBadge",
-          children: Sb(`${gb}:loadoutEquippedBadge`)
-        })]
-      })
-    }
-
-    function OL(bb) {
-      let {
-        view: Lb,
-        controller: Qb
-      } = bb;
-      const Yb = Lb.loadout;
-      if ("loadoutPerks" === Lb.slot) {
-        const bb = Yb.loadoutPerks.find((bb => bb.loadoutPerkId === Lb.selectedId));
-        return (0, Pb.jsx)("section", {
-          className: "BoardDetail",
-          children: bb && (0, Pb.jsx)(IL, {
-            view: Lb,
-            controller: Qb,
-            perk: bb
-          })
-        })
-      }
-      const Vb = VL(Yb, Lb.slot),
-        Hb = Vb.loadoutSlotOptions.find((bb => bb.loadoutOptionId === Lb.selectedId));
-      return (0, Pb.jsx)("section", {
-        className: "BoardDetail",
-        children: Hb && (0, Pb.jsx)(jL, {
-          view: Lb,
-          controller: Qb,
-          slot: Vb,
-          option: Hb
-        })
-      })
-    }
-
-    function BL(bb) {
-      let {
-        view: Lb,
-        controller: Qb
-      } = bb;
-      const {
-        t: Yb
-      } = (0, Fb.F)(), Vb = Lb.loadout, Hb = xL();
-      return (0, Pb.jsxs)("nav", {
-        className: "LoadoutKit",
-        "aria-label": Yb(`${gb}:loadoutKit`),
-        children: [Vb.loadoutSlots.map((bb => {
-          const Vb = bb.loadoutSlotOptions.find((Lb => Lb.loadoutOptionId === bb.loadoutSlotEquippedId));
-          return (0, Pb.jsxs)("button", {
-            ref: Hb("section", bb.loadoutSlotKind),
-            type: "button",
-            className: mb()("LoadoutKitSlot", {
-              Selected: Lb.slot === bb.loadoutSlotKind
-            }),
-            onClick: () => {
-              Qb.selectSlot(bb.loadoutSlotKind)
-            },
-            children: [(0, Pb.jsx)("span", {
-              className: "LoadoutKitIcon",
-              children: Vb && (0, Pb.jsx)(Kb, {
-                itemName: Vb.loadoutOptionIcon
-              })
-            }), (0, Pb.jsxs)("span", {
-              className: "LoadoutKitText",
-              children: [(0, Pb.jsxs)("span", {
-                className: "LoadoutKitTop",
-                children: [(0, Pb.jsx)("span", {
-                  className: "LoadoutKitLabel",
-                  children: Yb(lL[bb.loadoutSlotKind])
-                }), Vb && (0, Pb.jsx)(bL.b, {
-                  owned: Vb.loadoutOptionOwnedTier,
-                  total: Vb.loadoutOptionTiers.length
-                })]
-              }), (0, Pb.jsx)("span", {
-                className: "LoadoutKitName",
-                children: null === Vb || void 0 === Vb ? void 0 : Vb.loadoutOptionName
-              })]
-            })]
-          }, bb.loadoutSlotKind)
-        })), (0, Pb.jsx)(hL, {
-          view: Lb,
-          controller: Qb
-        })]
-      })
-    }
-
-    function hL(bb) {
-      let {
-        view: Lb,
-        controller: Qb
-      } = bb;
-      const {
-        t: Yb
-      } = (0, Fb.F)(), Vb = Lb.loadout, Hb = Vb.loadoutPerks.filter((bb => bb.loadoutPerkEquipped)), Sb = xL();
-      return (0, Pb.jsxs)("button", {
-        ref: Sb("section", "loadoutPerks"),
-        type: "button",
-        className: mb()("LoadoutKitSlot", "LoadoutPerks", {
-          Selected: "loadoutPerks" === Lb.slot
-        }),
-        onClick: () => {
-          Qb.selectSlot("loadoutPerks")
-        },
-        children: [(0, Pb.jsxs)("span", {
-          className: "LoadoutKitTop",
-          children: [(0, Pb.jsx)("span", {
-            className: "LoadoutKitLabel",
-            children: Yb(lL.loadoutPerks)
-          }), (0, Pb.jsx)("span", {
-            className: "LoadoutPerkCount",
-            children: Yb(`${gb}:loadoutPerkCount`, {
-              equipped: String(Hb.length),
-              max: String(Vb.loadoutMaxPerks)
-            })
-          })]
-        }), (0, Pb.jsx)("span", {
-          className: "LoadoutSockets",
-          children: Array.from({
-            length: Vb.loadoutMaxPerks
-          }, ((bb, Lb) => {
-            const Qb = Hb[Lb];
-            return (0, Pb.jsxs)("span", {
-              className: mb()("LoadoutSocket", {
-                Filled: Qb,
-                Empty: !Qb
-              }),
-              children: [(0, Pb.jsx)("span", {
-                className: "LoadoutSocketWell",
-                children: Qb && (0, Pb.jsx)(Kb, {
-                  itemName: Qb.loadoutPerkIcon
-                })
-              }), (0, Pb.jsx)("span", {
-                className: "LoadoutSocketName",
-                children: Qb ? Qb.loadoutPerkName : Yb(`${gb}:loadoutPerkSocketEmpty`)
-              })]
-            }, Lb)
-          }))
-        })]
-      })
-    }
-
-    function tL(bb) {
-      let {
-        icon: Lb,
-        name: Qb,
-        selected: Yb,
-        equipped: Vb,
-        locked: Hb,
-        ownedTier: Sb,
-        tiers: rb,
-        buttonRef: fb,
-        onSelect: mb
-      } = bb;
-      const {
-        t: Ab
-      } = (0, Fb.F)();
-      return (0, Pb.jsxs)(Ib, {
-        icon: (0, Pb.jsx)(Kb, {
-          itemName: Lb
-        }),
-        name: Qb,
-        selected: Yb,
-        locked: Hb,
-        buttonRef: fb,
-        onSelect: mb,
-        children: [Vb && (0, Pb.jsx)("span", {
-          className: "BoardBadge",
-          children: Ab(`${gb}:loadoutEquippedBadge`)
-        }), Hb && (0, Pb.jsx)("span", {
-          className: "BoardBadge Muted",
-          children: Ab(`${gb}:loadoutLocked`)
-        }), !Hb && (0, Pb.jsx)(bL.b, {
-          owned: Sb,
-          total: rb
-        })]
-      })
-    }
-
-    function CL(bb) {
-      let {
-        view: Lb,
-        controller: Qb
-      } = bb;
-      const Yb = Lb.loadout,
-        Vb = xL();
-      if ("loadoutPerks" === Lb.slot) return (0, Pb.jsx)("div", {
-        className: "BoardTiles",
-        children: Yb.loadoutPerks.map((bb => (0, Pb.jsx)(tL, {
-          icon: bb.loadoutPerkIcon,
-          name: bb.loadoutPerkName,
-          selected: Lb.selectedId === bb.loadoutPerkId,
-          equipped: bb.loadoutPerkEquipped,
-          locked: !bb.loadoutPerkOwned,
-          ownedTier: 0,
-          tiers: 0,
-          buttonRef: Vb("wX", bb.loadoutPerkId),
-          onSelect: () => {
-            Qb.select(bb.loadoutPerkId)
-          }
-        }, bb.loadoutPerkId)))
-      });
-      const Hb = VL(Yb, Lb.slot);
-      return (0, Pb.jsx)("div", {
-        className: "BoardTiles",
-        children: Hb.loadoutSlotOptions.map((bb => (0, Pb.jsx)(tL, {
-          icon: bb.loadoutOptionIcon,
-          name: bb.loadoutOptionName,
-          selected: Lb.selectedId === bb.loadoutOptionId,
-          equipped: Hb.loadoutSlotEquippedId === bb.loadoutOptionId,
-          locked: 0 === bb.loadoutOptionOwnedTier,
-          ownedTier: bb.loadoutOptionOwnedTier,
-          tiers: bb.loadoutOptionTiers.length,
-          buttonRef: Vb("wX", bb.loadoutOptionId),
-          onSelect: () => {
-            Qb.select(bb.loadoutOptionId)
-          }
-        }, bb.loadoutOptionId)))
-      })
-    }
-
-    function qL(bb) {
-      let {
-        loadout: Lb
-      } = bb;
-      return (0, Pb.jsx)(Ob, {
-        coins: Lb.loadoutCoins,
-        children: Lb.loadoutHeldParts.filter((bb => bb.loadoutHeldPartAmount > 0)).map((bb => (0, Pb.jsx)(Mb, {
-          itemName: bb.loadoutHeldPartItem,
-          amount: bb.loadoutHeldPartAmount
-        }, bb.loadoutHeldPartCurrency)))
-      })
-    }
-
-    function uL(bb) {
-      let {
-        controller: Lb
-      } = bb;
-      const Qb = (0, Ab.h)(XL, Lb.getSnapshot()),
-        {
-          t: Yb
-        } = (0, Fb.F)();
-      if (null === Qb.loadout) return null;
-      const Vb = Qb.notice;
-      return (0, Pb.jsx)(gL, {
-        view: Qb,
-        onDismiss: Lb.dismiss,
-        children: (0, Pb.jsxs)(eb, {
-          open: Qb.open,
-          onDismiss: Lb.dismiss,
-          title: Yb(`${gb}:loadoutTitle`),
-          className: "ContainmentLoadoutPanel",
-          headerExtra: (0, Pb.jsx)(qL, {
-            loadout: Qb.loadout
-          }),
-          statusRefused: null === Vb || void 0 === Vb ? void 0 : Vb.loadoutNoticeRefused,
-          status: (0, Pb.jsxs)(Pb.Fragment, {
-            children: [(0, Pb.jsx)("span", {
-              className: "LoadoutRadioBadge",
-              children: Yb(`${gb}:loadoutRadioBadge`)
-            }), null !== Vb && Yb(`${gb}:${Vb.loadoutNoticeKey}`, {
-              name: Vb.loadoutNoticeName,
-              tier: (0, db.R)(Vb.loadoutNoticeTier),
-              max: String(Qb.loadout.loadoutMaxPerks)
-            })]
-          }),
-          children: [(0, Pb.jsx)(BL, {
-            view: Qb,
-            controller: Lb
-          }), (0, Pb.jsx)(CL, {
-            view: Qb,
-            controller: Lb
-          }), (0, Pb.jsx)(OL, {
-            view: Qb,
-            controller: Lb
-          })]
-        })
-      })
-    }
-
-    function cL(bb, Lb, Qb) {
-      const Yb = bb.locatorEntries.find((bb => bb.locatorEntryId === Qb));
-      if (!Yb) return null;
-      const Vb = Yb.locatorEntryName;
-      if ("locatorDisarm" === Lb) return Yb.locatorEntryArmed ? {
-        board: yL(bb, null),
-        notice: WL("locatorNoticeDisarmed", Vb)
-      } : null;
-      if ("locatorArm" === Lb) return Yb.locatorEntryOwned && !Yb.locatorEntryArmed ? {
-        board: yL(bb, Qb),
-        notice: WL("locatorNoticeArmed", Vb)
-      } : null;
-      if (Yb.locatorEntryOwned || bb.locatorCoins < Yb.locatorEntryPrice) return null;
-      const Hb = yL({
-        ...bb,
-        locatorCoins: bb.locatorCoins - Yb.locatorEntryPrice
-      }, Qb);
-      return {
-        board: {
-          ...Hb,
-          locatorEntries: Hb.locatorEntries.map((bb => bb.locatorEntryId === Qb ? {
-            ...bb,
-            locatorEntryOwned: !0
-          } : bb))
-        },
-        notice: WL("locatorNoticeBought", Vb)
-      }
-    }
-
-    function yL(bb, Lb) {
-      return {
-        ...bb,
-        locatorEntries: bb.locatorEntries.map((bb => {
-          const Qb = bb.locatorEntryId === Lb;
-          return bb.locatorEntryArmed === Qb ? bb : {
-            ...bb,
-            locatorEntryArmed: Qb
-          }
-        }))
-      }
-    }
-
-    function WL(bb, Lb) {
-      return {
-        locatorNoticeKey: bb,
-        locatorNoticeRefused: !1,
-        locatorNoticeName: Lb
-      }
-    }
-    const DL = "containmentLocatorView";
-    class UL extends LL {
-      constructor(bb, Lb, Qb, Yb) {
-        super(bb, Lb, Qb, Yb, ((bb, Lb) => ({
-          messageType: "containmentLocatorAction",
-          data: {
-            locatorAction: bb,
-            locatorAnomalyId: Lb
-          }
-        })), cL), this.snapshot = this.buildSnapshot()
-      }
-      messageOpens(bb) {
-        return bb.locatorMessageOpens
-      }
-      messageNotice(bb) {
-        return bb.locatorNotice
-      }
-      openingSelection(bb) {
-        var Lb;
-        const Qb = bb.locatorEntries;
-        return (null !== (Lb = Qb.find((bb => bb.locatorEntryArmed))) && void 0 !== Lb ? Lb : Qb[0]).locatorEntryId
-      }
-      buildSnapshot() {
-        return {
-          open: this.open,
-          locators: this.board,
-          selectedId: this.selectedId,
-          pending: this.requests.isPending(),
-          notice: this.notice
-        }
-      }
-    }
-    const ZL = {
-        locatorContained: `${gb}:locatorFlavourContained`,
-        locatorEncountered: `${gb}:locatorFlavourEncountered`,
-        locatorUnseen: `${gb}:locatorFlavourUnseen`
-      },
-      nL = {
-        codexAnyDifficulty: null,
-        codexNormalOnly: `${gb}:locatorAttunedNormal`,
-        codexHardOnly: `${gb}:locatorAttunedHard`
-      };
-
-    function vL() {
-      return (0, Pb.jsx)(Pb.Fragment, {
-        children: Array.from({
-          length: 5
-        }, ((bb, Lb) => (0, Pb.jsx)("span", {
-          className: "LocatorFly",
-          children: (0, Pb.jsx)("img", {
-            src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
-            alt: "",
-            draggable: !1
-          })
-        }, Lb)))
-      })
-    }
-
-    function RL(bb) {
-      let {
-        entry: Lb
-      } = bb;
-      const {
-        t: Qb
-      } = (0, Fb.F)();
-      return Lb.locatorEntryArmed ? (0, Pb.jsx)("span", {
-        className: "BoardBadge Armed",
-        children: Qb(`${gb}:locatorArmedBadge`)
-      }) : Lb.locatorEntryOwned ? (0, Pb.jsx)("span", {
-        className: "BoardBadge",
-        children: Qb(`${gb}:locatorOwnedBadge`)
-      }) : null
-    }
-
-    function dL(bb) {
-      let {
-        entry: Lb,
-        coins: Qb,
-        inTile: Yb = !1
-      } = bb;
-      return (0, Pb.jsx)(Mb, {
-        itemName: Jb,
-        amount: Lb.locatorEntryPrice,
-        zA: Qb,
-        inTile: Yb
-      })
-    }
-
-    function bQ(bb) {
-      let {
-        view: Lb,
-        controller: Qb,
-        entry: Yb
-      } = bb;
-      const {
-        t: Vb
-      } = (0, Fb.F)(), Hb = Yb.locatorEntryId, Sb = Lb.locators.locatorEntries.find((bb => bb.locatorEntryArmed && bb !== Yb));
-      return (0, Pb.jsxs)("div", {
-        className: "BoardActions",
-        children: [Yb.locatorEntryArmed && (0, Pb.jsx)(Gb.ab, {
-          disabled: Lb.pending,
-          onClick: () => {
-            Qb.act("locatorDisarm", Hb)
-          },
-          children: Vb(`${gb}:locatorDisarm`)
-        }), Yb.locatorEntryOwned && !Yb.locatorEntryArmed && (0, Pb.jsx)(Gb.e, {
-          disabled: Lb.pending,
-          onClick: () => {
-            Qb.act("locatorArm", Hb)
-          },
-          children: Vb(`${gb}:locatorArm`)
-        }), !Yb.locatorEntryOwned && (0, Pb.jsxs)("div", {
-          className: "LocatorBuy",
-          children: [(0, Pb.jsx)(dL, {
-            entry: Yb,
-            coins: Lb.locators.locatorCoins
-          }), (0, Pb.jsx)(Gb.m, {
-            disabled: Lb.locators.locatorCoins < Yb.locatorEntryPrice || Lb.pending,
-            onClick: () => {
-              Qb.act("locatorBuy", Hb)
-            },
-            children: Vb(`${gb}:locatorBuy`)
-          })]
-        }), Sb && !Yb.locatorEntryArmed && (0, Pb.jsx)("span", {
-          className: "BoardHint",
-          children: Vb(`${gb}:locatorReplacesHint`, {
-            name: Sb.locatorEntryName
-          })
-        })]
-      })
-    }
-
-    function LQ(bb) {
-      let {
-        entry: Lb
-      } = bb;
-      return "locatorUnseen" === Lb.locatorEntryStanding ? (0, Pb.jsx)(Kb, {
-        itemName: "Compass"
-      }) : (0, Pb.jsx)(pb, {
-        anomalyId: Lb.locatorEntryId,
-        caught: "locatorContained" === Lb.locatorEntryStanding
-      })
-    }
-
-    function QQ(bb) {
-      let {
-        view: Lb,
-        controller: Qb,
-        entry: Yb
-      } = bb;
-      const {
-        t: Vb
-      } = (0, Fb.F)(), Hb = nL[Yb.locatorEntryDifficulty];
-      return (0, Pb.jsxs)("section", {
-        className: "BoardDetail",
-        children: [(0, Pb.jsxs)("div", {
-          className: mb()("LocatorLabel", {
-            Armed: Yb.locatorEntryArmed
-          }),
-          children: [(0, Pb.jsx)(Eb, {
-            icon: (0, Pb.jsx)(LQ, {
-              entry: Yb
-            }),
-            name: Vb(`${gb}:locatorName`, {
-              name: Yb.locatorEntryName
-            }),
-            children: (0, Pb.jsx)(RL, {
-              entry: Yb
-            })
-          }), (0, Pb.jsx)("p", {
-            className: "BoardDescription",
-            children: Vb(Yb.locatorEntryArmed ? `${gb}:locatorFlavourArmed` : ZL[Yb.locatorEntryStanding])
-          }), null !== Hb && (0, Pb.jsx)("p", {
-            className: "LocatorAttuned",
-            children: Vb(Hb)
-          }), (0, Pb.jsx)("p", {
-            className: "BoardDescription LocatorUsage",
-            children: Vb(`${gb}:locatorUsage`)
-          })]
-        }), (0, Pb.jsx)(bQ, {
-          view: Lb,
-          controller: Qb,
-          entry: Yb
-        })]
-      })
-    }
-
-    function YQ(bb) {
-      let {
-        controller: Lb
-      } = bb;
-      const Qb = (0, Ab.h)(DL, Lb.getSnapshot()),
-        {
-          t: Yb
-        } = (0, Fb.F)(),
-        Vb = Qb.locators;
-      if (null === Vb) return null;
-      const Hb = Vb.locatorEntries.find((bb => bb.locatorEntryId === Qb.selectedId)),
-        Sb = Qb.notice;
-      return (0, Pb.jsxs)(eb, {
-        open: Qb.open,
-        onDismiss: Lb.dismiss,
-        title: Yb(`${gb}:locatorTitle`),
-        className: "ContainmentLocatorPanel",
-        decor: (0, Pb.jsx)(vL, {}),
-        headerExtra: (0, Pb.jsx)(Ob, {
-          coins: Vb.locatorCoins
-        }),
-        statusRefused: null === Sb || void 0 === Sb ? void 0 : Sb.locatorNoticeRefused,
-        status: (0, Pb.jsxs)(Pb.Fragment, {
-          children: [(0, Pb.jsx)("span", {
-            className: "LocatorKeeperBadge",
-            children: Yb(`${gb}:locatorKeeperName`)
-          }), null !== Sb && Yb(`${gb}:${Sb.locatorNoticeKey}`, {
-            name: Sb.locatorNoticeName
-          })]
-        }),
-        children: [(0, Pb.jsx)("div", {
-          className: "BoardTiles",
-          children: Vb.locatorEntries.map((bb => (0, Pb.jsxs)(Ib, {
-            icon: (0, Pb.jsx)(LQ, {
-              entry: bb
-            }),
-            name: bb.locatorEntryName,
-            selected: bb === Hb,
-            locked: !1,
-            className: mb()("LocatorTag", {
-              Armed: bb.locatorEntryArmed
-            }),
-            onSelect: () => {
-              Lb.select(bb.locatorEntryId)
-            },
-            children: [(0, Pb.jsx)(RL, {
-              entry: bb
-            }), !bb.locatorEntryOwned && (0, Pb.jsx)(dL, {
-              entry: bb,
-              coins: Vb.locatorCoins,
-              inTile: !0
-            })]
-          }, bb.locatorEntryId)))
-        }), (0, Pb.jsx)(QQ, {
-          view: Qb,
-          controller: Lb,
-          entry: Hb
-        })]
-      })
-    }
-
-    function VQ(bb) {
-      let {
-        loadout: Lb,
-        codex: Qb,
-        locator: Yb
-      } = bb;
-      return (0, Pb.jsxs)(Pb.Fragment, {
-        children: [(0, Pb.jsx)(uL, {
-          controller: Lb
-        }), (0, Pb.jsx)(Rb, {
-          controller: Qb
-        }), (0, Pb.jsx)(YQ, {
-          controller: Yb
-        })]
-      })
-    }
-    var HQ = Qb(42085);
-    class SQ {
-      constructor(bb) {
-        this.sendMessageToServer = bb, this.replyTimer = null, this.listeners = new Set
-      }
-      isPending() {
-        return null !== this.replyTimer
-      }
-      send(bb, Lb) {
-        return !this.isPending() && (this.replyTimer = setTimeout((() => {
-          this.replyTimer = null, Lb(), this.notify()
-        }), HQ.d), this.sendMessageToServer(bb), this.notify(), !0)
-      }
-      settle() {
-        return null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null, !0)
-      }
-      subscribe(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
-        }
-      }
-      dispose() {
-        this.settle(), this.listeners.clear()
-      }
-      notify() {
-        for (const bb of this.listeners) bb()
-      }
-    }
-    var rQ = Qb(42201);
-    const fQ = new Map([
-      ["npc_general", kL],
-      ["npc_tentacle_guy", rQ]
-    ]);
-
-    function mQ(bb) {
-      const Lb = fQ.get(bb);
-      if (void 0 === Lb) return null;
-      const Qb = document.createElement("img");
-      return Qb.src = Lb, Qb.alt = "", Qb.draggable = !1, Qb.style.imageRendering = "pixelated", Qb
-    }
-    const AQ = function() {
-      let bb, Lb = !1,
-        Qb = null,
-        fb = null;
-      const mb = [],
-        Ab = bb => {
-          for (const Lb of mb) Lb !== bb && Lb.close();
-          (0, rb.B)()
-        },
-        Fb = bb => {
-          bb && (0, rb.o)()
-        },
-        wb = new SQ((Lb => {
-          bb.sendMessageToServer(Lb.messageType, Lb.data)
-        })),
-        Xb = new GL((bb => {
-          Sb.i.YF(XL, bb, !0)
-        }), Ab, Fb, wb),
-        Gb = new tb((bb => {
-          Sb.i.YF(hb, bb, !0)
-        }), Ab, Fb),
-        Tb = new UL((bb => {
-          Sb.i.YF(DL, bb, !0)
-        }), Ab, Fb, wb);
-      mb.push(Xb, Gb, Tb);
-      return {
-        onCreate: Lb => {
-          bb = Lb, Qb = (0, rb.J)(null, {
-            content: (0, Yb.createElement)(VQ, {
-              loadout: Xb,
-              codex: Gb,
-              locator: Tb
-            }),
-            onClose: () => {
-              for (const bb of mb) bb.close()
-            }
-          }), fb = (0, Hb.d)(mQ)
-        },
-        onReceivedMessageFromServer: (bb, Lb) => {
-          "containmentLoadout" === bb ? Xb.JF(Lb) : "containmentLoadoutClose" === bb ? Xb.isOpen() && (Xb.close(), (0, rb.m)()) : "containmentCodex" === bb ? Gb.JF(Lb) : "containmentLocator" === bb && Tb.JF(Lb)
-        },
-        pF: () => {
-          Lb || Vb.c.get("loadingOverlayVisible") || (Lb = !0, bb.sendMessageToServer("containmentEntered", null))
-        },
-        onClose: () => {
-          var bb, Lb;
-          null === (bb = Qb) || void 0 === bb || bb(), Qb = null, null === (Lb = fb) || void 0 === Lb || Lb(), fb = null;
-          for (const Qb of mb) Qb.dispose();
-          wb.dispose()
-        }
-      }
-    }
-  },
-  43103: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
-  },
-  43106: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
-  },
-  43115: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
-  },
-  43122: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/brood-father.e48391955a574c1155fa.webp"
-  },
-  43125: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
-  },
-  43128: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
-  },
-  43133: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
-  },
-  43138: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
-  },
-  43146: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
-  },
-  43153: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
-  },
-  43160: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
-  },
-  43162: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
-  },
-  43169: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
-  },
-  43176: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
-  },
-  43185: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
-  },
-  43188: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
-  },
-  43194: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
-  },
-  43196: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
-  },
-  43202: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
-  },
-  43205: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
-  },
-  43212: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
-  },
-  43219: (bb, Lb, Qb) => {
-    bb.exports = Qb.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

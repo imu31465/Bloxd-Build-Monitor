@@ -1,394 +1,307 @@
 export const id = 300;
 export const ids = [300];
 export const modules = {
-  40697: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => rb,
-      e: () => Sb,
-      g: () => Vb
+  40988: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => fP
     });
-    const Yb = 1024,
-      Vb = 16,
-      Hb = 36e4;
-    class Sb {
-      constructor(bb) {
-        this.boneCount = bb, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * bb), this.position = new Float64Array(3 * bb), this.scale = new Float64Array(3 * bb).fill(1), this.touched = new Uint8Array(bb)
+    var AP = RP(40997);
+    class fP {
+      static get LastCreatedEngine() {
+        return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
       }
-      clampToLimits() {
-        for (let bb = 0; bb < this.boneCount; bb++)
-          if (0 !== this.touched[bb])
-            for (let Lb = 3 * bb; Lb < 3 * bb + 3; Lb++) {
-              const bb = this.rotation[Lb],
-                Qb = this.position[Lb],
-                Sb = this.scale[Lb];
-              bb >= -36e4 && bb <= Hb || (this.rotation[Lb] = fb(bb, Hb)), Qb >= -1024 && Qb <= Yb || (this.position[Lb] = fb(Qb, Yb)), Sb >= -Vb && Sb <= Vb || (this.scale[Lb] = fb(Sb, Vb, 1))
-            }
+      static get LastCreatedScene() {
+        return this._LastCreatedScene
       }
-      reset() {
-        for (let bb = 0; bb < this.boneCount; bb++)
-          if (0 !== this.touched[bb]) {
-            this.touched[bb] = 0;
-            for (let Lb = 3 * bb; Lb < 3 * bb + 3; Lb++) this.rotation[Lb] = 0, this.position[Lb] = 0, this.scale[Lb] = 1
+    }
+    fP.Instances = [], fP.OnEnginesDisposedObservable = new AP.b, fP._LastCreatedScene = null, fP.UseFallbackTexture = !0, fP.FallbackTexture = ""
+  },
+  42694: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => sP
+    });
+    var AP = RP(42702);
+    const fP = (PP, JP, RP) => PP ? PP.getClassName && "Mesh" === PP.getClassName() ? null : !PP.getClassName || "SubMesh" !== PP.getClassName() && "PhysicsBody" !== PP.getClassName() ? PP.clone ? PP.clone() : Array.isArray(PP) ? PP.slice() : RP && "object" === typeof PP ? {
+      ...PP
+    } : null : PP.clone(JP) : null;
+    class sP {
+      static DeepCopy(PP, JP, RP, sP) {
+        let SP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const GP = function(PP) {
+          const JP = [];
+          do {
+            const RP = Object.getOwnPropertyNames(PP);
+            for (const PP of RP) - 1 === JP.indexOf(PP) && JP.push(PP)
+          } while (PP = Object.getPrototypeOf(PP));
+          return JP
+        }(PP);
+        for (const wP of GP) {
+          if ("_" === wP[0] && (!sP || -1 === sP.indexOf(wP))) continue;
+          if (wP.endsWith("Observable")) continue;
+          if (RP && -1 !== RP.indexOf(wP)) continue;
+          const GP = PP[wP],
+            IP = typeof GP;
+          if ("function" !== IP) try {
+            if ("object" === IP)
+              if (GP instanceof Uint8Array) JP[wP] = Uint8Array.from(GP);
+              else if (GP instanceof Array) {
+              if (JP[wP] = [], GP.length > 0)
+                if ("object" == typeof GP[0])
+                  for (let PP = 0; PP < GP.length; PP++) {
+                    const RP = fP(GP[PP], JP, SP); - 1 === JP[wP].indexOf(RP) && JP[wP].push(RP)
+                  } else JP[wP] = GP.slice(0)
+            } else JP[wP] = fP(GP, JP, SP);
+            else JP[wP] = GP
+          } catch (lP) {
+            AP.e.Warn(lP.message)
+          }
+        }
+      }
+    }
+  },
+  41835: (PP, JP, RP) => {
+    function AP() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (PP => {
+        const JP = 16 * Math.random() | 0;
+        return ("x" === PP ? JP : 3 & JP | 8).toString(16)
+      }))
+    }
+    RP.d(JP, {
+      e: () => AP
+    })
+  },
+  42702: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => AP
+    });
+    class AP {
+      static _CheckLimit(PP, JP) {
+        let RP = AP._LogLimitOutputs[PP];
+        return RP ? RP.current++ : (RP = {
+          limit: JP,
+          current: 1
+        }, AP._LogLimitOutputs[PP] = RP), RP.current <= RP.limit
+      }
+      static _GenerateLimitMessage(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const RP = AP._LogLimitOutputs[PP];
+        if (!RP || !AP.MessageLimitReached) return;
+        const fP = this._Levels[JP];
+        RP.current === RP.limit && AP[fP.name](AP.MessageLimitReached.replace(/%LIMIT%/g, "" + RP.limit).replace(/%TYPE%/g, fP.name ?? ""))
+      }
+      static _AddLogEntry(PP) {
+        AP._LogCache = PP + AP._LogCache, AP.OnNewCacheEntry && AP.OnNewCacheEntry(PP)
+      }
+      static _FormatMessage(PP) {
+        const JP = PP => PP < 10 ? "0" + PP : "" + PP,
+          RP = new Date;
+        return "[" + JP(RP.getHours()) + ":" + JP(RP.getMinutes()) + ":" + JP(RP.getSeconds()) + "]: " + PP
+      }
+      static _LogDisabled(PP, JP) {}
+      static _LogEnabled() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          JP = arguments.length > 1 ? arguments[1] : void 0,
+          RP = arguments.length > 2 ? arguments[2] : void 0;
+        const fP = Array.isArray(JP) ? JP[0] : JP;
+        if (void 0 !== RP && !AP._CheckLimit(fP, RP)) return;
+        const sP = AP._FormatMessage(fP),
+          SP = this._Levels[PP],
+          GP = Array.isArray(JP) ? JP.slice(1) : [];
+        SP.logFunc && SP.logFunc("BJS - " + sP, ...GP);
+        const lP = `<div style='color:${SP.color}'>${sP}</div><br>`;
+        AP._AddLogEntry(lP), AP._GenerateLimitMessage(fP, PP)
+      }
+      static get LogCache() {
+        return AP._LogCache
+      }
+      static ClearLogCache() {
+        AP._LogCache = "", AP._LogLimitOutputs = {}, AP.errorsCount = 0
+      }
+      static set LogLevels(PP) {
+        AP.Log = AP._LogDisabled, AP.Warn = AP._LogDisabled, AP.Error = AP._LogDisabled;
+        const JP = [AP.MessageLogLevel, AP.WarningLogLevel, AP.ErrorLogLevel];
+        for (const RP of JP)
+          if ((PP & RP) === RP) {
+            const PP = this._Levels[RP];
+            AP[PP.name] = AP._LogEnabled.bind(AP, RP)
           }
       }
     }
-    class rb {
-      constructor(bb) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * bb), this.position = new Float64Array(3 * bb), this.scaleDelta = new Float64Array(3 * bb), this.boneWeight = new Float64Array(bb), this.touched = new Uint8Array(bb), this.overrides = new Uint8Array(bb), this.touchedBones = new Int32Array(bb)
+    AP.NoneLogLevel = 0, AP.MessageLogLevel = 1, AP.WarningLogLevel = 2, AP.ErrorLogLevel = 4, AP.AllLogLevel = 7, AP.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", AP._LogCache = "", AP._LogLimitOutputs = {}, AP._Levels = [{}, {
+      color: "white",
+      logFunc: console.log,
+      name: "Log"
+    }, {
+      color: "orange",
+      logFunc: console.warn,
+      name: "Warn"
+    }, {}, {
+      color: "red",
+      logFunc: console.error,
+      name: "Error"
+    }], AP.errorsCount = 0, AP.Log = AP._LogEnabled.bind(AP, AP.MessageLogLevel), AP.Warn = AP._LogEnabled.bind(AP, AP.WarningLogLevel), AP.Error = AP._LogEnabled.bind(AP, AP.ErrorLogLevel)
+  },
+  40997: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => SP
+    });
+    const AP = "undefined" !== typeof WeakRef;
+    class fP {
+      constructor(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          RP = arguments.length > 2 ? arguments[2] : void 0,
+          AP = arguments.length > 3 ? arguments[3] : void 0;
+        this.initialize(PP, JP, RP, AP)
       }
-      touch(bb, Lb, Qb) {
-        0 === this.touched[bb] && (this.touched[bb] = 1, this.touchedBones[this.touchedCount++] = bb), this.boneWeight[bb] += Lb, Qb && (this.overrides[bb] = 1)
+      initialize(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          RP = arguments.length > 2 ? arguments[2] : void 0,
+          AP = arguments.length > 3 ? arguments[3] : void 0;
+        return this.mask = PP, this.skipNextObservers = JP, this.target = RP, this.currentTarget = AP, this
       }
-      applyTo(bb, Lb, Qb) {
-        let Yb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let Vb = 0; Vb < this.touchedCount; Vb++) {
-          const Hb = this.touchedBones[Vb],
-            Sb = this.boneWeight[Hb];
-          if (Qb || 1 === this.overrides[Hb]) {
-            const Qb = Lb * Math.min(1, Sb);
-            for (let Lb = 3 * Hb; Lb < 3 * Hb + 3; Lb++) bb.rotation[Lb] += (this.rotation[Lb] / Sb - bb.rotation[Lb]) * Qb, bb.position[Lb] += (this.position[Lb] / Sb - bb.position[Lb]) * Qb, bb.scale[Lb] += (1 + this.scaleDelta[Lb] / Sb - bb.scale[Lb]) * Qb
-          } else {
-            const Qb = Yb && Sb > 1 ? Lb / Sb : Lb;
-            for (let Lb = 3 * Hb; Lb < 3 * Hb + 3; Lb++) bb.rotation[Lb] += this.rotation[Lb] * Qb, bb.position[Lb] += this.position[Lb] * Qb, bb.scale[Lb] *= 1 + this.scaleDelta[Lb] * Qb
-          }
-          bb.touched[Hb] = 1
+    }
+    class sP {
+      constructor(PP, JP) {
+        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.callback = PP, this.mask = JP, this.scope = RP, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+      }
+      remove() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._remove && this._remove(PP)
+      }
+    }
+    class SP {
+      static FromPromise(PP, JP) {
+        const RP = new SP;
+        return PP.then((PP => {
+          RP.notifyObservers(PP)
+        })).catch((PP => {
+          if (!JP) throw PP;
+          JP.notifyObservers(PP)
+        })), RP
+      }
+      get observers() {
+        return this._observers
+      }
+      constructor(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.notifyIfTriggered = JP, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new fP(0), PP && (this._onObserverAdded = PP)
+      }
+      add(PP) {
+        let JP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          RP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (!PP) return null;
+        const fP = new sP(PP, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
+        fP.unregisterOnNextCall = RP, JP ? this._observers.unshift(fP) : this._observers.push(fP), this._onObserverAdded && this._onObserverAdded(fP), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(fP, this._lastNotifiedValue);
+        const SP = AP ? new WeakRef(this) : {
+          deref: () => this
+        };
+        return fP._remove = function() {
+          let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const JP = SP.deref();
+          JP && (PP ? JP.remove(fP) : JP._remove(fP))
+        }, fP
+      }
+      addOnce(PP) {
+        return this.add(PP, void 0, void 0, void 0, !0)
+      }
+      remove(PP) {
+        if (!PP) return !1;
+        PP._remove = null;
+        return -1 !== this._observers.indexOf(PP) && (this._deferUnregister(PP), !0)
+      }
+      removeCallback(PP, JP) {
+        for (let RP = 0; RP < this._observers.length; RP++) {
+          const AP = this._observers[RP];
+          if (!AP._willBeUnregistered && (AP.callback === PP && (!JP || JP === AP.scope))) return this._deferUnregister(AP), !0
         }
+        return !1
+      }
+      _deferUnregister(PP) {
+        PP._willBeUnregistered || (this._numObserversMarkedAsDeleted++, PP.unregisterOnNextCall = !1, PP._willBeUnregistered = !0, setTimeout((() => {
+          this._remove(PP)
+        }), 0))
+      }
+      _remove(PP) {
+        let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!PP) return !1;
+        const RP = this._observers.indexOf(PP);
+        return -1 !== RP && (JP && this._numObserversMarkedAsDeleted--, this._observers.splice(RP, 1), !0)
+      }
+      makeObserverTopPriority(PP) {
+        this._remove(PP, !1), this._observers.unshift(PP)
+      }
+      makeObserverBottomPriority(PP) {
+        this._remove(PP, !1), this._observers.push(PP)
+      }
+      notifyObservers(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          RP = arguments.length > 2 ? arguments[2] : void 0,
+          AP = arguments.length > 3 ? arguments[3] : void 0,
+          fP = arguments.length > 4 ? arguments[4] : void 0;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = PP), !this._observers.length) return !0;
+        const sP = this._eventState;
+        sP.mask = JP, sP.target = RP, sP.currentTarget = AP, sP.skipNextObservers = !1, sP.lastReturnValue = PP, sP.userInfo = fP;
+        for (const SP of this._observers)
+          if (!SP._willBeUnregistered && (SP.mask & JP && (SP.unregisterOnNextCall && this._deferUnregister(SP), SP.scope ? sP.lastReturnValue = SP.callback.apply(SP.scope, [PP, sP]) : sP.lastReturnValue = SP.callback(PP, sP)), sP.skipNextObservers)) return !1;
+        return !0
+      }
+      notifyObserver(PP, JP) {
+        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = JP), PP._willBeUnregistered) return;
+        const AP = this._eventState;
+        AP.mask = RP, AP.skipNextObservers = !1, PP.unregisterOnNextCall && this._deferUnregister(PP), PP.callback(JP, AP)
+      }
+      hasObservers() {
+        return this._observers.length - this._numObserversMarkedAsDeleted > 0
       }
       clear() {
-        for (let bb = 0; bb < this.touchedCount; bb++) {
-          const Lb = this.touchedBones[bb];
-          this.touched[Lb] = 0, this.overrides[Lb] = 0, this.boneWeight[Lb] = 0;
-          for (let bb = 3 * Lb; bb < 3 * Lb + 3; bb++) this.rotation[bb] = 0, this.position[bb] = 0, this.scaleDelta[bb] = 0
+        for (; this._observers.length;) {
+          const PP = this._observers.pop();
+          PP && (PP._remove = null)
         }
-        this.touchedCount = 0
+        this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
       }
-    }
-
-    function fb(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(bb) ? Qb : Math.min(Lb, Math.max(-Lb, bb))
+      cleanLastNotifiedState() {
+        this._hasNotified = !1, this._lastNotifiedValue = void 0
+      }
+      clone() {
+        const PP = new SP;
+        return PP._observers = this._observers.slice(0), PP
+      }
+      hasSpecificMask() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
+        for (const JP of this._observers)
+          if (JP.mask & PP || JP.mask === PP) return !0;
+        return !1
+      }
     }
   },
-  40692: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => fb,
-      g: () => rb
+  68222: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      AsyncLoop: () => AP.c,
+      RegisterTools: () => AP.d,
+      Tools: () => AP.e,
+      className: () => AP.g
     });
-    var Yb = Qb(40680),
-      Vb = Qb(445),
-      Hb = Qb(2364),
-      Sb = Qb(40697);
-
-    function rb(bb) {
-      if ("HV" in bb) return gb.createAnimationScript(bb);
-      return new Ab(bb).createAnimationScript()
-    }
-
-    function fb(bb, Lb, Qb, Vb) {
-      const Hb = bb.HV <= 0 ? 1 : Lb + Qb * Math.max(0, Vb) / bb.HV;
-      return bb.SV === Yb.n.LoopOnLastFrame ? Hb % 1 : bb.SV === Yb.n.NoLoop && Hb >= 1 ? null : Math.min(1, Hb)
-    }
-    class mb {
-      createAnimationScript(bb) {
-        const {
-          HV: Lb,
-          loop: Qb,
-          rV: Yb
-        } = bb;
-        return {
-          HV: Math.round(Lb),
-          SV: this.createLoopMode(null !== Qb && void 0 !== Qb && Qb),
-          rV: this.createNodeSkeletonAnimationScript(null !== Yb && void 0 !== Yb ? Yb : null)
-        }
-      }
-      createLoopMode(bb) {
-        switch (bb) {
-          case !1:
-            return Yb.n.NoLoop;
-          case !0:
-            return Yb.n.LoopOnLastFrame;
-          case "hold-on-last-frame":
-            return Yb.n.HoldOnLastFrame
-        }
-        throw new Error(`Invalid loop mode schema: ${bb}`)
-      }
-      createNodeSkeletonAnimationScript(bb) {
-        if (null === bb) return null;
-        const Lb = {};
-        for (const Qb in bb) {
-          const Yb = bb[Qb];
-          Lb[Qb] = this.createNodeAnimationScript(Yb)
-        }
-        return Lb
-      }
-      createNodeAnimationScript(bb) {
-        const {
-          timeline: Lb
-        } = bb, Qb = Lb.filter((bb => Number.isFinite(bb.timeFraction)));
-        return Qb.sort(((bb, Lb) => bb.timeFraction - Lb.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(Qb, "rotation", Xb),
-          position: this.createTimelineFromKeyframes(Qb, "position", Tb),
-          scale: this.createTimelineFromKeyframes(Qb, "scale", Tb, ib)
-        }
-      }
-      createTimelineFromKeyframes(bb, Lb, Qb) {
-        let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : bb => bb;
-        const Vb = [];
-        for (const mb of bb) {
-          const bb = mb[Lb];
-          if (bb) {
-            const Lb = this.createAnimationFrameWithoutPrecomputes(mb.timeFraction, bb, Yb);
-            Fb(Lb) && Vb.push(Lb)
-          }
-        }
-        const Hb = [];
-        for (let mb = 0; mb < Vb.length; mb++) {
-          var Sb, rb, fb;
-          const bb = Vb[mb],
-            Lb = null !== (Sb = Vb[mb - 1]) && void 0 !== Sb ? Sb : bb,
-            Yb = null !== (rb = Vb[mb + 1]) && void 0 !== rb ? rb : bb,
-            Ab = null !== (fb = Vb[mb + 2]) && void 0 !== fb ? fb : Yb;
-          Hb.push({
-            ...bb,
-            ...Qb(Lb.post, Lb.timeFraction, bb.post, bb.timeFraction, Yb.pre, Yb.timeFraction, Ab.pre, Ab.timeFraction)
-          })
-        }
-        return Hb
-      }
-      createAnimationFrameWithoutPrecomputes(bb, Lb, Qb) {
-        let Yb, Vb, Hb = null;
-        var Sb;
-        if ("object" === typeof Lb && "point" in Lb) Hb = null !== (Sb = Lb.AV) && void 0 !== Sb ? Sb : null, Yb = Lb.point, Vb = Lb.point;
-        else if ("object" === typeof Lb && "pre" in Lb) {
-          var rb;
-          Hb = null !== (rb = Lb.AV) && void 0 !== rb ? rb : null, Yb = Lb.pre, Vb = Lb.post
-        } else Yb = Lb, Vb = Lb;
-        return {
-          timeFraction: bb,
-          AV: this.createLerpMode(Hb),
-          pre: Qb(Yb),
-          post: Qb(Vb)
-        }
-      }
-      createLerpMode(bb) {
-        return null === bb ? Yb.k.Linear : mb.LERP_MODE_SCHEMA_MAPPING[bb]
-      }
-    }
-    mb.LERP_MODE_SCHEMA_MAPPING = {
-      linear: Yb.k.Linear,
-      "catmull-rom-spline": Yb.k.CatmullRomSpline
-    };
-    class Ab {
-      constructor(bb) {
-        this.animationSchema = bb
-      }
-      createAnimationScript() {
-        const {
-          animation_length: bb,
-          loop: Lb,
-          bones: Qb
-        } = this.animationSchema;
-        return {
-          HV: Math.round(1e3 * bb),
-          SV: this.createLoopMode(null !== Lb && void 0 !== Lb && Lb),
-          rV: this.createNodeSkeletonAnimationScript(null !== Qb && void 0 !== Qb ? Qb : null)
-        }
-      }
-      createLoopMode(bb) {
-        switch (bb) {
-          case !1:
-            return Yb.n.NoLoop;
-          case !0:
-            return Yb.n.LoopOnLastFrame;
-          case "hold_on_last_frame":
-            return Yb.n.HoldOnLastFrame
-        }
-        throw new Error(`Invalid Blockbench loop mode schema: ${bb}`)
-      }
-      createNodeSkeletonAnimationScript(bb) {
-        if (null === bb) return null;
-        const Lb = {};
-        for (const Qb in bb) {
-          const Yb = bb[Qb];
-          Lb[Qb] = this.createNodeAnimationScript(Yb)
-        }
-        return Lb
-      }
-      createNodeAnimationScript(bb) {
-        const {
-          rotation: Lb,
-          position: Qb,
-          scale: Yb
-        } = bb;
-        return {
-          rotation: this.createAnimationTimeline(null !== Lb && void 0 !== Lb ? Lb : null, lb, Xb, !0),
-          position: this.createAnimationTimeline(null !== Qb && void 0 !== Qb ? Qb : null, sb, Tb, !1),
-          scale: this.createAnimationTimeline(null !== Yb && void 0 !== Yb ? Yb : null, kb, Tb, !1)
-        }
-      }
-      createAnimationTimeline(bb, Lb, Qb, Yb) {
-        if (null === bb) return [];
-        (Array.isArray(bb) || "number" === typeof bb) && (bb = {
-          "0.0": bb
-        });
-        const Vb = Object.entries(bb).map((bb => {
-          let [Qb, Yb] = bb;
-          const Vb = Number(Qb) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(Vb, Yb, Lb)
-        })).filter(Fb);
-        Vb.sort(((bb, Lb) => bb.timeFraction - Lb.timeFraction)), Yb && function(bb) {
-          for (let Lb = 1; Lb < bb.length; Lb++) {
-            const Qb = bb[Lb - 1].post,
-              Yb = bb[Lb],
-              Vb = xb(Yb.pre),
-              Hb = xb(Yb.post),
-              Sb = Pb(Qb, Yb.pre);
-            Pb(Qb, Vb) < Sb && (bb[Lb] = {
-              ...Yb,
-              pre: Vb,
-              post: Hb
-            })
-          }
-        }(Vb);
-        const Hb = [];
-        for (let mb = 0; mb < Vb.length; mb++) {
-          var Sb, rb, fb;
-          const bb = Vb[mb],
-            Lb = null !== (Sb = Vb[mb - 1]) && void 0 !== Sb ? Sb : bb,
-            Yb = null !== (rb = Vb[mb + 1]) && void 0 !== rb ? rb : bb,
-            Ab = null !== (fb = Vb[mb + 2]) && void 0 !== fb ? fb : Yb;
-          Hb.push({
-            ...bb,
-            ...Qb(Lb.post, Lb.timeFraction, bb.post, bb.timeFraction, Yb.pre, Yb.timeFraction, Ab.pre, Ab.timeFraction)
-          })
-        }
-        return Hb
-      }
-      createAnimationFrameWithoutPrecomputes(bb, Lb, Qb) {
-        let Yb, Vb, Hb = null;
-        if ("object" === typeof Lb && "post" in Lb) {
-          var Sb;
-          Hb = null !== (Sb = Lb.lerp_mode) && void 0 !== Sb ? Sb : null, Vb = Qb(Lb.post), Yb = void 0 !== Lb.pre ? Qb(Lb.pre) : Vb
-        } else {
-          const bb = Qb(Lb);
-          Vb = bb, Yb = bb
-        }
-        return {
-          timeFraction: bb,
-          AV: this.createLerpMode(Hb),
-          pre: Yb,
-          post: Vb
-        }
-      }
-      createLerpMode(bb) {
-        return null === bb ? Yb.k.Linear : Ab.LERP_MODE_SCHEMA_MAPPING[bb]
-      }
-    }
-
-    function Fb(bb) {
-      return Number.isFinite(bb.timeFraction) && wb(bb.pre) && wb(bb.post)
-    }
-
-    function wb(bb) {
-      return Number.isFinite(bb[0]) && Number.isFinite(bb[1]) && Number.isFinite(bb[2])
-    }
-
-    function Xb(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb) {
-      const fb = Hb - Lb,
-        mb = Hb - Yb,
-        Ab = rb - Yb,
-        Fb = [null, null, null];
-      for (let wb = 0; wb < Fb.length; wb++) Fb[wb] = Gb(bb[wb], Qb[wb], Vb[wb], Sb[wb], fb, Ab);
-      return {
-        FV: mb,
-        wV: Fb
-      }
-    }
-
-    function Gb(bb, Lb, Qb, Yb, Hb, Sb) {
-      return {
-        GV: Vb.b.computeShortestRotation(bb, Qb) / Hb,
-        TV: Vb.b.computeShortestRotation(Lb, Yb) / Sb,
-        delta: Vb.b.computeShortestRotation(Lb, Qb)
-      }
-    }
-
-    function Tb(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb) {
-      const fb = Hb - Lb,
-        mb = Hb - Yb,
-        Ab = rb - Yb,
-        Fb = [null, null, null];
-      for (let wb = 0; wb < Fb.length; wb++) Fb[wb] = {
-        GV: (Vb[wb] - bb[wb]) / fb,
-        TV: (Sb[wb] - Qb[wb]) / Ab,
-        delta: Vb[wb] - Qb[wb]
-      };
-      return {
-        FV: mb,
-        wV: Fb
-      }
-    }
-
-    function kb(bb) {
-      return ib("number" === typeof bb ? [bb, bb, bb] : bb)
-    }
-
-    function ib(bb) {
-      return [ab(bb[0]), ab(bb[1]), ab(bb[2])]
-    }
-
-    function ab(bb) {
-      return Number.isFinite(bb) ? Math.min(Sb.g, Math.max(-Sb.g, bb)) : bb
-    }
-
-    function lb(bb) {
-      const [Lb, Qb, Yb] = bb, Sb = -(0, Hb.i)(Lb), rb = -(0, Hb.i)(Qb), fb = (0, Hb.i)(Yb), mb = Vb.b.quaternionFromEulerZYX(Sb, rb, fb);
-      return Vb.b.eulerYXZFromQuaternion(mb)
-    }
-    Ab.LERP_MODE_SCHEMA_MAPPING = {
-      linear: Yb.k.Linear,
-      catmullrom: Yb.k.CatmullRomSpline
-    };
-    const Nb = 1 / 16;
-
-    function sb(bb) {
-      return [-bb[0] * Nb, bb[1] * Nb, bb[2] * Nb]
-    }
-
-    function xb(bb) {
-      const [Lb, Qb, Yb] = bb;
-      return [Lb >= 0 ? Math.PI - Lb : -Math.PI - Lb, zb(Qb + Math.PI), zb(Yb + Math.PI)]
-    }
-
-    function zb(bb) {
-      return Vb.b.mod(bb + Math.PI, 2 * Math.PI) - Math.PI
-    }
-
-    function Pb(bb, Lb) {
-      return Math.abs(Vb.b.computeShortestRotation(bb[0], Lb[0])) + Math.abs(Vb.b.computeShortestRotation(bb[1], Lb[1])) + Math.abs(Vb.b.computeShortestRotation(bb[2], Lb[2]))
-    }
-    const gb = new mb
+    var AP = RP(44651);
+    (0, AP.d)()
   },
-  40680: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Sb,
-      h: () => Hb,
-      k: () => Yb,
-      n: () => Vb
+  41014: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => sP,
+      f: () => fP
     });
-    let Yb = function(bb) {
-        return bb[bb.Linear = 0] = "Linear", bb[bb.CatmullRomSpline = 1] = "CatmullRomSpline", bb
-      }({}),
-      Vb = function(bb) {
-        return bb[bb.NoLoop = 0] = "NoLoop", bb[bb.LoopOnLastFrame = 1] = "LoopOnLastFrame", bb[bb.HoldOnLastFrame = 2] = "HoldOnLastFrame", bb
-      }({}),
-      Hb = function(bb) {
-        return bb[bb.Movement = 0] = "Movement", bb[bb.Action = 1] = "Action", bb[bb.Emote = 2] = "Emote", bb[bb.Custom = 3] = "Custom", bb
-      }({}),
-      Sb = function(bb) {
-        return bb[bb.Start = 0] = "Start", bb[bb.Stop = 1] = "Stop", bb
-      }({})
+    const AP = {};
+
+    function fP(PP, JP) {
+      AP[PP] = JP
+    }
+
+    function sP(PP) {
+      return AP[PP]
+    }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

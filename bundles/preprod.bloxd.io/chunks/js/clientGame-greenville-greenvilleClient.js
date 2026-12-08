@@ -1,198 +1,198 @@
 export const id = 22;
 export const ids = [22];
 export const modules = {
-  36801: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Hb
+  37095: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => sP
     });
-    var Yb = Qb(6108),
-      Vb = Qb(6116);
+    var AP = RP(6171),
+      fP = RP(6177);
 
-    function Hb(bb) {
+    function sP(PP) {
       let {
-        children: Lb,
-        showing: Qb,
-        globallyUniqueKey: Hb,
-        alwaysMountChildren: Sb = !1,
-        doGameplayStartStopOnShow: rb = !0,
-        keepsMovement: fb = !1
-      } = bb;
-      return (0, Vb.c)(!0, Qb, Hb, fb), (0, Yb.b)(rb, Qb), Qb || Sb ? Lb : null
+        children: JP,
+        showing: RP,
+        globallyUniqueKey: sP,
+        alwaysMountChildren: SP = !1,
+        doGameplayStartStopOnShow: GP = !0,
+        keepsMovement: lP = !1
+      } = PP;
+      return (0, fP.e)(!0, RP, sP, lP), (0, AP.c)(GP, RP), RP || SP ? JP : null
     }
   },
-  37009: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => fb,
-      h: () => mb,
-      i: () => Ab,
-      k: () => Fb,
-      l: () => wb,
-      m: () => lb
+  37305: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => lP,
+      h: () => wP,
+      l: () => IP,
+      o: () => gP,
+      r: () => jP,
+      s: () => HP
     });
-    var Yb = Qb(73),
-      Vb = Qb(4409),
-      Hb = Qb(3961),
-      Sb = Qb(30),
-      rb = Qb(5724);
-    const fb = 8,
-      mb = "InGameHeaderContainer",
-      Ab = "TopRightElements",
-      Fb = "TopRightAlerts";
+    var AP = RP(71),
+      fP = RP(4486),
+      sP = RP(4003),
+      SP = RP(23),
+      GP = RP(5817);
+    const lP = 8,
+      wP = "InGameHeaderContainer",
+      IP = "TopRightElements",
+      gP = "TopRightAlerts";
 
-    function wb(bb) {
-      const [Lb] = (0, Vb.e)(), [Qb, Hb] = (0, Yb.useState)(!1);
-      return (0, Yb.useLayoutEffect)((() => {
-        if (!bb) return;
-        const Lb = document.querySelector(`.${mb}`),
-          Qb = document.querySelector(`.${Ab}`),
-          Yb = () => {
-            const Yb = bb.getBoundingClientRect(),
-              Vb = Lb ? Lb.getBoundingClientRect().right : 0,
-              Sb = Qb ? Qb.getBoundingClientRect().left : window.innerWidth,
-              rb = Yb.left < Vb + fb,
-              mb = Yb.right > Sb - fb;
-            Hb(rb || mb)
+    function jP(PP) {
+      const [JP] = (0, fP.d)(), [RP, sP] = (0, AP.useState)(!1);
+      return (0, AP.useLayoutEffect)((() => {
+        if (!PP) return;
+        const JP = document.querySelector(`.${wP}`),
+          RP = document.querySelector(`.${IP}`),
+          AP = () => {
+            const AP = PP.getBoundingClientRect(),
+              fP = JP ? JP.getBoundingClientRect().right : 0,
+              SP = RP ? RP.getBoundingClientRect().left : window.innerWidth,
+              GP = AP.left < fP + lP,
+              wP = AP.right > SP - lP;
+            sP(GP || wP)
           };
-        Yb();
-        const Vb = new ResizeObserver(Yb);
-        return Vb.observe(bb), Lb && Vb.observe(Lb), Qb && Vb.observe(Qb), () => {
-          Vb.disconnect()
+        AP();
+        const fP = new ResizeObserver(AP);
+        return fP.observe(PP), JP && fP.observe(JP), RP && fP.observe(RP), () => {
+          fP.disconnect()
         }
-      }), [bb, Lb]), Qb
+      }), [PP, JP]), RP
     }
-    const Xb = `.InGameUi .${mb}`,
-      Gb = [Xb, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Tb = `.InGameUi .${Ab}`,
-      kb = `${Tb} .${rb.e}`,
-      ib = 1e3,
-      ab = {
+    const vP = `.InGameUi .${wP}`,
+      yP = [vP, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      zP = `.InGameUi .${IP}`,
+      pP = `${zP} .${GP.c}`,
+      xP = 1e3,
+      LP = {
         top: null,
         bottom: null,
         belowToasts: null
       };
 
-    function lb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb,
-        Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Vb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [rb, mb] = (0, Yb.useState)(ab), Ab = (0, Yb.useRef)(null);
-      return (0, Yb.useLayoutEffect)((() => {
-        if (!bb) return;
-        const Yb = new ResizeObserver((() => {
-          Nb()
+    function HP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PP,
+        RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        fP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [GP, wP] = (0, AP.useState)(LP), IP = (0, AP.useRef)(null);
+      return (0, AP.useLayoutEffect)((() => {
+        if (!PP) return;
+        const AP = new ResizeObserver((() => {
+          ZP()
         }));
-        Yb.observe(bb), Lb && Lb !== bb && Yb.observe(Lb);
-        let rb = [],
-          wb = null;
+        AP.observe(PP), JP && JP !== PP && AP.observe(JP);
+        let GP = [],
+          jP = null;
 
-        function ab(bb, Lb, Qb) {
-          mb((Yb => Yb.top === bb && Yb.bottom === Lb && Yb.belowToasts === Qb ? Yb : {
-            top: bb,
-            bottom: Lb,
-            belowToasts: Qb
+        function LP(PP, JP, RP) {
+          wP((AP => AP.top === PP && AP.bottom === JP && AP.belowToasts === RP ? AP : {
+            top: PP,
+            bottom: JP,
+            belowToasts: RP
           }))
         }
 
-        function lb(bb) {
-          var Qb, Yb;
-          const Vb = null !== (Qb = null === Lb || void 0 === Lb || null === (Yb = Lb.offsetParent) || void 0 === Yb ? void 0 : Yb.getBoundingClientRect().top) && void 0 !== Qb ? Qb : 0;
-          return Math.ceil(bb + fb / 2) - Math.round(Vb)
+        function HP(PP) {
+          var RP, AP;
+          const fP = null !== (RP = null === JP || void 0 === JP || null === (AP = JP.offsetParent) || void 0 === AP ? void 0 : AP.getBoundingClientRect().top) && void 0 !== RP ? RP : 0;
+          return Math.ceil(PP + lP / 2) - Math.round(fP)
         }
 
-        function Nb() {
-          var Lb;
-          const Hb = bb.getBoundingClientRect(),
-            Sb = Math.ceil(Hb.bottom),
-            mb = function() {
-              var bb, Lb;
-              const Qb = Gb.map((bb => document.querySelector(bb))).filter((bb => null !== bb));
-              wb = Vb ? document.querySelector(kb) : null;
-              const Hb = null === (bb = wb) || void 0 === bb ? void 0 : bb.closest(Tb),
-                Sb = null === (Lb = wb) || void 0 === Lb ? void 0 : Lb.closest(`.${Fb}`),
-                fb = wb && Hb && Sb ? [...Qb, wb, Hb, Sb] : Qb;
-              for (const Vb of fb) rb.includes(Vb) || Yb.observe(Vb);
-              for (const Vb of rb) fb.includes(Vb) || Yb.unobserve(Vb);
-              return rb = fb, Qb
+        function ZP() {
+          var JP;
+          const sP = PP.getBoundingClientRect(),
+            SP = Math.ceil(sP.bottom),
+            wP = function() {
+              var PP, JP;
+              const RP = yP.map((PP => document.querySelector(PP))).filter((PP => null !== PP));
+              jP = fP ? document.querySelector(pP) : null;
+              const sP = null === (PP = jP) || void 0 === PP ? void 0 : PP.closest(zP),
+                SP = null === (JP = jP) || void 0 === JP ? void 0 : JP.closest(`.${gP}`),
+                lP = jP && sP && SP ? [...RP, jP, sP, SP] : RP;
+              for (const fP of lP) GP.includes(fP) || AP.observe(fP);
+              for (const fP of GP) lP.includes(fP) || AP.unobserve(fP);
+              return GP = lP, RP
             }(),
-            Ab = function(bb) {
-              if (!wb) return null;
-              const Lb = wb.getBoundingClientRect();
-              return Lb.height <= 0 ? null : Array.from(wb.querySelectorAll(".NotificationToast")).some((Lb => {
-                const Qb = Lb.getBoundingClientRect();
-                return Qb.width > 0 && bb.left < Qb.right + fb && bb.right > Qb.left - fb
-              })) ? lb(Lb.bottom) : null
-            }(Hb),
-            ib = mb.filter((bb => {
-              const Lb = bb.getBoundingClientRect();
-              return Lb.width > 0 && Lb.height > 0 && Hb.left < Lb.right + fb && Hb.right > Lb.left - fb
+            IP = function(PP) {
+              if (!jP) return null;
+              const JP = jP.getBoundingClientRect();
+              return JP.height <= 0 ? null : Array.from(jP.querySelectorAll(".NotificationToast")).some((JP => {
+                const RP = JP.getBoundingClientRect();
+                return RP.width > 0 && PP.left < RP.right + lP && PP.right > RP.left - lP
+              })) ? HP(JP.bottom) : null
+            }(sP),
+            xP = wP.filter((PP => {
+              const JP = PP.getBoundingClientRect();
+              return JP.width > 0 && JP.height > 0 && sP.left < JP.right + lP && sP.right > JP.left - lP
             }));
-          if (0 === ib.length && !Qb) return void ab(null, Sb, Ab);
-          const Nb = mb.find((bb => bb.matches(Xb)));
-          ab(lb(Math.max(null !== (Lb = null === Nb || void 0 === Nb ? void 0 : Nb.getBoundingClientRect().bottom) && void 0 !== Lb ? Lb : 0, ...ib.map((bb => bb.getBoundingClientRect().bottom)))), Sb, Ab)
+          if (0 === xP.length && !RP) return void LP(null, SP, IP);
+          const ZP = wP.find((PP => PP.matches(vP)));
+          LP(HP(Math.max(null !== (JP = null === ZP || void 0 === ZP ? void 0 : ZP.getBoundingClientRect().bottom) && void 0 !== JP ? JP : 0, ...xP.map((PP => PP.getBoundingClientRect().bottom)))), SP, IP)
         }
-        Ab.current = Nb;
-        const sb = setInterval(Nb, ib);
-        Nb(), window.addEventListener("resize", Nb);
-        const xb = (0, Sb.j)(Hb.f, Nb);
+        IP.current = ZP;
+        const nP = setInterval(ZP, xP);
+        ZP(), window.addEventListener("resize", ZP);
+        const DP = (0, SP.o)(sP.f, ZP);
         return () => {
-          Ab.current = null, Yb.disconnect(), clearInterval(sb), window.removeEventListener("resize", Nb), xb()
+          IP.current = null, AP.disconnect(), clearInterval(nP), window.removeEventListener("resize", ZP), DP()
         }
-      }), [bb, Lb, Qb, Vb]), (0, Yb.useLayoutEffect)((() => {
-        var bb;
-        null === (bb = Ab.current) || void 0 === bb || bb.call(Ab)
-      }), [rb.top, rb.belowToasts]), rb
+      }), [PP, JP, RP, fP]), (0, AP.useLayoutEffect)((() => {
+        var PP;
+        null === (PP = IP.current) || void 0 === PP || PP.call(IP)
+      }), [GP.top, GP.belowToasts]), GP
     }
   },
-  40198: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb,
-      g: () => Vb,
-      h: () => Hb
+  40511: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => SP,
+      e: () => fP,
+      g: () => sP
     });
-    var Yb = Qb(73);
+    var AP = RP(71);
 
-    function Vb(bb) {
-      return rb(bb, fb)
+    function fP(PP) {
+      return GP(PP, lP)
     }
 
-    function Hb(bb) {
-      return rb(bb, mb)
+    function sP(PP) {
+      return GP(PP, wP)
     }
 
-    function Sb(bb) {
-      return `${Math.floor(bb/60)}:${String(bb%60).padStart(2,"0")}`
+    function SP(PP) {
+      return `${Math.floor(PP/60)}:${String(PP%60).padStart(2,"0")}`
     }
 
-    function rb(bb, Lb) {
-      const [, Qb] = (0, Yb.useState)(null);
-      return (0, Yb.useEffect)((() => {
-        if (0 === bb) return;
-        const Yb = window.setInterval((() => {
-          const Yb = Lb(bb);
-          Qb((Lb => (null === Lb || void 0 === Lb ? void 0 : Lb.endsAt) === bb && Lb.value === Yb ? Lb : {
-            endsAt: bb,
-            value: Yb
+    function GP(PP, JP) {
+      const [, RP] = (0, AP.useState)(null);
+      return (0, AP.useEffect)((() => {
+        if (0 === PP) return;
+        const AP = window.setInterval((() => {
+          const AP = JP(PP);
+          RP((JP => (null === JP || void 0 === JP ? void 0 : JP.endsAt) === PP && JP.value === AP ? JP : {
+            endsAt: PP,
+            value: AP
           }))
         }), 250);
         return () => {
-          window.clearInterval(Yb)
+          window.clearInterval(AP)
         }
-      }), [bb, Lb]), Lb(bb)
+      }), [PP, JP]), JP(PP)
     }
 
-    function fb(bb) {
-      return (bb - performance.now()) / 1e3
+    function lP(PP) {
+      return (PP - performance.now()) / 1e3
     }
 
-    function mb(bb) {
-      return Math.max(0, Math.ceil(fb(bb)))
+    function wP(PP) {
+      return Math.max(0, Math.ceil(lP(PP)))
     }
   },
-  40237: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Vb
+  40554: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => fP
     });
-    const Yb = [{
+    const AP = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -209,178 +209,178 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function Vb(bb, Lb, Qb) {
-      const Vb = Math.abs(bb - Lb),
-        Hb = Date.now() - Qb;
-      for (const Sb of Yb)
-        if (bb < Sb.maxDist) return Vb >= Sb.hardUpdateDist || Hb > Sb.timeBetweenSoftChecks && Vb >= Sb.softUpdateDist;
+    function fP(PP, JP, RP) {
+      const fP = Math.abs(PP - JP),
+        sP = Date.now() - RP;
+      for (const SP of AP)
+        if (PP < SP.maxDist) return fP >= SP.hardUpdateDist || sP > SP.timeBetweenSoftChecks && fP >= SP.softUpdateDist;
       return !1
     }
   },
-  42140: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => fb,
-      f: () => Sb,
-      h: () => rb,
-      j: () => mb,
-      n: () => Fb,
-      p: () => wb,
-      r: () => Ab
+  42461: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => lP,
+      f: () => SP,
+      i: () => GP,
+      k: () => wP,
+      m: () => gP,
+      o: () => jP,
+      r: () => IP
     });
-    const Yb = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      Vb = [0, 1, 2, 0, 2, 3],
-      Hb = [4, 5];
+    const AP = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      fP = [0, 1, 2, 0, 2, 3],
+      sP = [4, 5];
 
-    function Sb(bb, Lb, Qb, Yb, Vb) {
-      for (let Sb = 0; Sb < 6; Sb++) Hb.includes(Sb) === Vb && Xb(bb, Lb, Qb, Yb, Sb)
+    function SP(PP, JP, RP, AP, fP) {
+      for (let SP = 0; SP < 6; SP++) sP.includes(SP) === fP && vP(PP, JP, RP, AP, SP)
     }
 
-    function rb(bb, Lb, Qb, Yb) {
-      for (let Vb = 0; Vb < 6; Vb++) Xb(bb, Lb, Qb, Yb, Vb)
+    function GP(PP, JP, RP, AP) {
+      for (let fP = 0; fP < 6; fP++) vP(PP, JP, RP, AP, fP)
     }
 
-    function fb(bb, Lb, Qb, Yb, Vb) {
-      for (let Hb = 0; Hb < 3; Hb++) {
-        const [Sb, fb] = [(Hb + 1) % 3, (Hb + 2) % 3];
-        for (const mb of [-1, 1])
-          for (const Ab of [-1, 1]) {
-            const Fb = [Qb[0], Qb[1], Qb[2]];
-            Fb[Sb] += mb * Yb[Sb] / 2, Fb[fb] += Ab * Yb[fb] / 2;
-            const wb = [Vb, Vb, Vb];
-            wb[Hb] = Yb[Hb] + Vb, rb(bb, Lb, Fb, wb)
+    function lP(PP, JP, RP, AP, fP) {
+      for (let sP = 0; sP < 3; sP++) {
+        const [SP, lP] = [(sP + 1) % 3, (sP + 2) % 3];
+        for (const wP of [-1, 1])
+          for (const IP of [-1, 1]) {
+            const gP = [RP[0], RP[1], RP[2]];
+            gP[SP] += wP * AP[SP] / 2, gP[lP] += IP * AP[lP] / 2;
+            const jP = [fP, fP, fP];
+            jP[sP] = AP[sP] + fP, GP(PP, JP, gP, jP)
           }
       }
     }
 
-    function mb(bb, Lb, Qb, Hb, Sb) {
-      for (let rb = 0; rb < 6; rb++)
-        for (const fb of [0, 1]) {
-          const [mb, Ab, Fb] = [fb + 2, fb + 1, (fb + 3) % 4], wb = bb.length / 3;
-          for (const [Lb, Vb] of [
-              [fb, Ab],
-              [mb, Ab],
-              [mb, Fb],
-              [fb, Fb]
+    function wP(PP, JP, RP, sP, SP) {
+      for (let GP = 0; GP < 6; GP++)
+        for (const lP of [0, 1]) {
+          const [wP, IP, gP] = [lP + 2, lP + 1, (lP + 3) % 4], jP = PP.length / 3;
+          for (const [JP, fP] of [
+              [lP, IP],
+              [wP, IP],
+              [wP, gP],
+              [lP, gP]
             ])
-            for (let fb = 0; fb < 3; fb++) {
-              const mb = Yb[3 * (4 * rb + Lb) + fb],
-                Ab = Yb[3 * (4 * rb + Vb) + fb];
-              bb.push((mb + (Ab - mb) * Sb) * Hb / 2 + Qb[fb])
+            for (let lP = 0; lP < 3; lP++) {
+              const wP = AP[3 * (4 * GP + JP) + lP],
+                IP = AP[3 * (4 * GP + fP) + lP];
+              PP.push((wP + (IP - wP) * SP) * sP / 2 + RP[lP])
             }
-          for (const bb of Vb) Lb.push(wb + bb)
+          for (const PP of fP) JP.push(jP + PP)
         }
     }
 
-    function Ab(bb, Lb, Qb) {
-      const Yb = [Lb[0] - bb[0], Lb[1] - bb[1], Lb[2] - bb[2]],
-        Vb = [(bb[0] + Lb[0]) / 2, (bb[1] + Lb[1]) / 2, (bb[2] + Lb[2]) / 2],
-        Hb = [];
-      for (let Sb = 0; Sb < 3; Sb++) {
-        const rb = (Sb + 1) % 3,
-          fb = (Sb + 2) % 3;
-        for (const mb of [bb[rb], Lb[rb]])
-          for (const Ab of [bb[fb], Lb[fb]]) {
-            const bb = [0, 0, 0],
-              Lb = [Qb, Qb, Qb];
-            bb[Sb] = Vb[Sb], Lb[Sb] = Yb[Sb] + Qb, bb[rb] = mb, bb[fb] = Ab, Hb.push([bb, Lb])
+    function IP(PP, JP, RP) {
+      const AP = [JP[0] - PP[0], JP[1] - PP[1], JP[2] - PP[2]],
+        fP = [(PP[0] + JP[0]) / 2, (PP[1] + JP[1]) / 2, (PP[2] + JP[2]) / 2],
+        sP = [];
+      for (let SP = 0; SP < 3; SP++) {
+        const GP = (SP + 1) % 3,
+          lP = (SP + 2) % 3;
+        for (const wP of [PP[GP], JP[GP]])
+          for (const IP of [PP[lP], JP[lP]]) {
+            const PP = [0, 0, 0],
+              JP = [RP, RP, RP];
+            PP[SP] = fP[SP], JP[SP] = AP[SP] + RP, PP[GP] = wP, PP[lP] = IP, sP.push([PP, JP])
           }
       }
-      return Hb
+      return sP
     }
 
-    function Fb(bb, Lb, Qb) {
-      const Yb = Lb[0][0],
-        Vb = [],
-        Hb = [];
-      for (const [Sb, fb] of Lb) rb(Vb, Hb, [Sb[0] - Yb[0], Sb[1] - Yb[1], Sb[2] - Yb[2]], fb);
-      return bb.createGameMesh({
-        positions: Vb,
-        indices: Hb
-      }, Qb, Yb)
+    function gP(PP, JP, RP) {
+      const AP = JP[0][0],
+        fP = [],
+        sP = [];
+      for (const [SP, lP] of JP) GP(fP, sP, [SP[0] - AP[0], SP[1] - AP[1], SP[2] - AP[2]], lP);
+      return PP.createGameMesh({
+        positions: fP,
+        indices: sP
+      }, RP, AP)
     }
 
-    function wb(bb, Lb, Qb, Yb) {
-      const Vb = [],
-        Hb = [];
-      for (const [Sb, fb, mb, Ab, Fb, wb] of Lb) rb(Vb, Hb, [Ab + .5, Fb + .5, wb + .5], [Sb, fb, mb]);
-      return bb.createGameMesh({
-        positions: Vb,
-        indices: Hb
-      }, Qb, Yb)
+    function jP(PP, JP, RP, AP) {
+      const fP = [],
+        sP = [];
+      for (const [SP, lP, wP, IP, gP, jP] of JP) GP(fP, sP, [IP + .5, gP + .5, jP + .5], [SP, lP, wP]);
+      return PP.createGameMesh({
+        positions: fP,
+        indices: sP
+      }, RP, AP)
     }
 
-    function Xb(bb, Lb, Qb, Hb, Sb) {
-      let [rb, fb, mb] = Qb, [Ab, Fb, wb] = Hb;
-      const Xb = bb.length / 3;
-      for (let Vb = 4 * Sb; Vb < 4 * Sb + 4; Vb++) bb.push(Yb[3 * Vb] * Ab / 2 + rb, Yb[3 * Vb + 1] * Fb / 2 + fb, Yb[3 * Vb + 2] * wb / 2 + mb);
-      for (const Yb of Vb) Lb.push(Xb + Yb)
-    }
-  },
-  42091: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Sb,
-      g: () => rb
-    });
-    var Yb = Qb(445),
-      Vb = Qb(36829),
-      Hb = Qb(5354);
-
-    function Sb(bb) {
-      const Lb = (0, Hb.c)(bb);
-      return (0, Yb.ec)(bb, void 0 === Lb ? void 0 : (0, Vb.displayNameOf)(Lb))
-    }
-
-    function rb(bb, Lb) {
-      return bb(Sb(Lb))
+    function vP(PP, JP, RP, sP, SP) {
+      let [GP, lP, wP] = RP, [IP, gP, jP] = sP;
+      const vP = PP.length / 3;
+      for (let fP = 4 * SP; fP < 4 * SP + 4; fP++) PP.push(AP[3 * fP] * IP / 2 + GP, AP[3 * fP + 1] * gP / 2 + lP, AP[3 * fP + 2] * jP / 2 + wP);
+      for (const AP of fP) JP.push(vP + AP)
     }
   },
-  42097: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Hb,
-      d: () => rb,
-      f: () => Sb
+  42423: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => SP,
+      f: () => GP
     });
-    var Yb = Qb(1243);
-    const Vb = "(max-height: 420px), (max-width: 650px)";
+    var AP = RP(457),
+      fP = RP(37124),
+      sP = RP(5441);
 
-    function Hb() {
-      return (0, Yb.c)(Vb)
+    function SP(PP) {
+      const JP = (0, sP.b)(PP);
+      return (0, AP.gc)(PP, void 0 === JP ? void 0 : (0, fP.displayNameOf)(JP))
     }
 
-    function Sb(bb) {
-      return (0, Yb.h)(Vb, bb)
-    }
-
-    function rb() {
-      return (0, Yb.g)(Vb)
+    function GP(PP, JP) {
+      return PP(SP(JP))
     }
   },
-  42103: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Sb,
-      h: () => Hb
+  42428: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => sP,
+      e: () => GP,
+      h: () => SP
     });
-    const Yb = new WeakMap;
+    var AP = RP(1227);
+    const fP = "(max-height: 420px), (max-width: 650px)";
 
-    function Vb(bb) {
-      let Lb = Yb.get(bb);
-      return Lb || (Lb = {
-        hidden: bb.hidden,
+    function sP() {
+      return (0, AP.d)(fP)
+    }
+
+    function SP(PP) {
+      return (0, AP.i)(fP, PP)
+    }
+
+    function GP() {
+      return (0, AP.g)(fP)
+    }
+  },
+  42437: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => SP,
+      e: () => sP
+    });
+    const AP = new WeakMap;
+
+    function fP(PP) {
+      let JP = AP.get(PP);
+      return JP || (JP = {
+        hidden: PP.hidden,
         x: NaN,
         y: NaN
-      }, Yb.set(bb, Lb)), Lb
+      }, AP.set(PP, JP)), JP
     }
 
-    function Hb(bb, Lb) {
-      const Qb = Vb(bb);
-      Qb.hidden !== Lb && (Qb.hidden = Lb, bb.hidden = Lb)
+    function sP(PP, JP) {
+      const RP = fP(PP);
+      RP.hidden !== JP && (RP.hidden = JP, PP.hidden = JP)
     }
 
-    function Sb(bb, Lb, Qb) {
-      const Yb = Vb(bb);
-      Yb.x === Lb && Yb.y === Qb || (Yb.x = Lb, Yb.y = Qb, bb.style.translate = `${Lb}vw ${Qb}vh`)
+    function SP(PP, JP, RP) {
+      const AP = fP(PP);
+      AP.x === JP && AP.y === RP || (AP.x = JP, AP.y = RP, PP.style.translate = `${JP}vw ${RP}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

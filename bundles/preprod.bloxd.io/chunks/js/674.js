@@ -1,176 +1,176 @@
 export const id = 674;
 export const ids = [674];
 export const modules = {
-  57472: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      _TGATextureLoader: () => rb
+  57899: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      _HDRTextureLoader: () => IP
     });
-    var Yb = Qb(42366);
-
-    function Vb(bb) {
-      let Lb = 0;
-      return {
-        id_length: bb[Lb++],
-        colormap_type: bb[Lb++],
-        image_type: bb[Lb++],
-        colormap_index: bb[Lb++] | bb[Lb++] << 8,
-        colormap_length: bb[Lb++] | bb[Lb++] << 8,
-        colormap_size: bb[Lb++],
-        origin: [bb[Lb++] | bb[Lb++] << 8, bb[Lb++] | bb[Lb++] << 8],
-        width: bb[Lb++] | bb[Lb++] << 8,
-        height: bb[Lb++] | bb[Lb++] << 8,
-        pixel_size: bb[Lb++],
-        flags: bb[17]
+    var AP = RP(40968);
+    class fP {
+      static ConvertPanoramaToCubemap(PP, JP, RP, AP) {
+        let fP, sP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          SP = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!PP) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (PP.length != JP * RP * 3) {
+          if (PP.length != JP * RP * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          fP = 4
+        } else fP = 3;
+        return {
+          front: this.CreateCubemapTexture(AP, this.FACE_FRONT, PP, JP, RP, sP, SP, fP),
+          back: this.CreateCubemapTexture(AP, this.FACE_BACK, PP, JP, RP, sP, SP, fP),
+          left: this.CreateCubemapTexture(AP, this.FACE_LEFT, PP, JP, RP, sP, SP, fP),
+          right: this.CreateCubemapTexture(AP, this.FACE_RIGHT, PP, JP, RP, sP, SP, fP),
+          up: this.CreateCubemapTexture(AP, this.FACE_UP, PP, JP, RP, sP, SP, fP),
+          down: this.CreateCubemapTexture(AP, this.FACE_DOWN, PP, JP, RP, sP, SP, fP),
+          size: AP,
+          type: 1,
+          format: 4,
+          gammaSpace: !1
+        }
+      }
+      static CreateCubemapTexture(PP, JP, RP, AP, fP, sP, SP, GP) {
+        const lP = new ArrayBuffer(PP * PP * 4 * 3),
+          wP = new Float32Array(lP),
+          IP = sP ? Math.max(1, Math.round(AP / 4 / PP)) : 1,
+          gP = 1 / IP,
+          jP = gP * gP,
+          vP = JP[1].subtract(JP[0]).scale(gP / PP),
+          yP = JP[3].subtract(JP[2]).scale(gP / PP),
+          zP = 1 / PP;
+        let pP = 0;
+        for (let xP = 0; xP < PP; xP++)
+          for (let sP = 0; sP < IP; sP++) {
+            let sP = JP[0],
+              lP = JP[2];
+            for (let JP = 0; JP < PP; JP++)
+              for (let gP = 0; gP < IP; gP++) {
+                const IP = lP.subtract(sP).scale(pP).add(sP);
+                IP.normalize();
+                const gP = this.CalcProjectionSpherical(IP, RP, AP, fP, GP, SP);
+                wP[xP * PP * 3 + 3 * JP + 0] += gP.r * jP, wP[xP * PP * 3 + 3 * JP + 1] += gP.g * jP, wP[xP * PP * 3 + 3 * JP + 2] += gP.b * jP, sP = sP.add(vP), lP = lP.add(yP)
+              }
+            pP += zP * gP
+          }
+        return wP
+      }
+      static CalcProjectionSpherical(PP, JP, RP, AP, fP, sP) {
+        let SP = Math.atan2(PP.z, PP.x);
+        const GP = Math.acos(PP.y);
+        for (; SP < -Math.PI;) SP += 2 * Math.PI;
+        for (; SP > Math.PI;) SP -= 2 * Math.PI;
+        let lP = SP / Math.PI;
+        const wP = GP / Math.PI;
+        lP = .5 * lP + .5;
+        let IP = Math.round(lP * RP);
+        IP < 0 ? IP = 0 : IP >= RP && (IP = RP - 1);
+        let gP = Math.round(wP * AP);
+        gP < 0 ? gP = 0 : gP >= AP && (gP = AP - 1);
+        const jP = sP ? AP - gP - 1 : gP;
+        return {
+          r: JP[jP * RP * fP + IP * fP + 0],
+          g: JP[jP * RP * fP + IP * fP + 1],
+          b: JP[jP * RP * fP + IP * fP + 2]
+        }
       }
     }
 
-    function Hb(bb, Lb) {
-      if (Lb.length < 19) return void Yb.d.Error("Unable to load TGA file - Not enough data to contain header");
-      let Qb = 18;
-      const Hb = Vb(Lb);
-      if (Hb.id_length + Qb > Lb.length) return void Yb.d.Error("Unable to load TGA file - Not enough data");
-      Qb += Hb.id_length;
-      let rb, fb = !1,
-        mb = !1,
-        Ab = !1;
-      switch (Hb.image_type) {
-        case 9:
-          fb = !0;
-        case 1:
-          mb = !0;
-          break;
-        case 10:
-          fb = !0;
-        case 2:
-          break;
-        case 11:
-          fb = !0;
-        case 3:
-          Ab = !0
-      }
-      const Fb = Hb.pixel_size >> 3,
-        wb = Hb.width * Hb.height * Fb;
-      let Xb, Gb, Tb, kb, ib, ab, lb;
-      if (mb && (Xb = Lb.subarray(Qb, Qb += Hb.colormap_length * (Hb.colormap_size >> 3))), fb) {
-        let bb, Yb, Vb;
-        rb = new Uint8Array(wb);
-        let Hb = 0;
-        const Sb = new Uint8Array(Fb);
-        for (; Qb < wb && Hb < wb;)
-          if (bb = Lb[Qb++], Yb = 1 + (127 & bb), 128 & bb) {
-            for (Vb = 0; Vb < Fb; ++Vb) Sb[Vb] = Lb[Qb++];
-            for (Vb = 0; Vb < Yb; ++Vb) rb.set(Sb, Hb + Vb * Fb);
-            Hb += Fb * Yb
-          } else {
-            for (Yb *= Fb, Vb = 0; Vb < Yb; ++Vb) rb[Hb + Vb] = Lb[Qb++];
-            Hb += Yb
-          }
-      } else rb = Lb.subarray(Qb, Qb + (mb ? Hb.width * Hb.height : wb));
-      switch ((48 & Hb.flags) >> 4) {
-        default:
-        case 2:
-          Gb = 0, kb = 1, lb = Hb.width, Tb = 0, ib = 1, ab = Hb.height;
-          break;
-        case 0:
-          Gb = 0, kb = 1, lb = Hb.width, Tb = Hb.height - 1, ib = -1, ab = -1;
-          break;
-        case 3:
-          Gb = Hb.width - 1, kb = -1, lb = -1, Tb = 0, ib = 1, ab = Hb.height;
-          break;
-        case 1:
-          Gb = Hb.width - 1, kb = -1, lb = -1, Tb = Hb.height - 1, ib = -1, ab = -1
-      }
-      const Nb = "_getImageData" + (Ab ? "Grey" : "") + Hb.pixel_size + "bits",
-        sb = Sb[Nb](Hb, Xb, rb, Tb, ib, ab, Gb, kb, lb);
-      bb.MG()._uploadDataToTextureDirectly(bb, sb)
+    function sP(PP, JP, RP, AP, fP, sP) {
+      fP > 0 ? (fP = function(PP, JP) {
+        return JP > 1023 ? PP * Math.pow(2, 1023) * Math.pow(2, JP - 1023) : JP < -1074 ? PP * Math.pow(2, -1074) * Math.pow(2, JP + 1074) : PP * Math.pow(2, JP)
+      }(1, fP - 136), PP[sP + 0] = JP * fP, PP[sP + 1] = RP * fP, PP[sP + 2] = AP * fP) : (PP[sP + 0] = 0, PP[sP + 1] = 0, PP[sP + 2] = 0)
     }
-    const Sb = {
-      GetTGAHeader: Vb,
-      UploadContent: Hb,
-      _getImageData8bits: function(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb) {
-        const mb = Qb,
-          Ab = Lb,
-          Fb = bb.width,
-          wb = bb.height;
-        let Xb, Gb, Tb, kb = 0;
-        const ib = new Uint8Array(Fb * wb * 4);
-        for (Tb = Yb; Tb !== Hb; Tb += Vb)
-          for (Gb = Sb; Gb !== fb; Gb += rb, kb++) Xb = mb[kb], ib[4 * (Gb + Fb * Tb) + 3] = 255, ib[4 * (Gb + Fb * Tb) + 2] = Ab[3 * Xb + 0], ib[4 * (Gb + Fb * Tb) + 1] = Ab[3 * Xb + 1], ib[4 * (Gb + Fb * Tb) + 0] = Ab[3 * Xb + 2];
-        return ib
-      },
-      _getImageData16bits: function(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb) {
-        const mb = Qb,
-          Ab = bb.width,
-          Fb = bb.height;
-        let wb, Xb, Gb, Tb = 0;
-        const kb = new Uint8Array(Ab * Fb * 4);
-        for (Gb = Yb; Gb !== Hb; Gb += Vb)
-          for (Xb = Sb; Xb !== fb; Xb += rb, Tb += 2) {
-            wb = mb[Tb + 0] + (mb[Tb + 1] << 8);
-            const bb = 255 * ((31744 & wb) >> 10) / 31 | 0,
-              Lb = 255 * ((992 & wb) >> 5) / 31 | 0,
-              Qb = 255 * (31 & wb) / 31 | 0;
-            kb[4 * (Xb + Ab * Gb) + 0] = bb, kb[4 * (Xb + Ab * Gb) + 1] = Lb, kb[4 * (Xb + Ab * Gb) + 2] = Qb, kb[4 * (Xb + Ab * Gb) + 3] = 32768 & wb ? 0 : 255
-          }
-        return kb
-      },
-      _getImageData24bits: function(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb) {
-        const mb = Qb,
-          Ab = bb.width,
-          Fb = bb.height;
-        let wb, Xb, Gb = 0;
-        const Tb = new Uint8Array(Ab * Fb * 4);
-        for (Xb = Yb; Xb !== Hb; Xb += Vb)
-          for (wb = Sb; wb !== fb; wb += rb, Gb += 3) Tb[4 * (wb + Ab * Xb) + 3] = 255, Tb[4 * (wb + Ab * Xb) + 2] = mb[Gb + 0], Tb[4 * (wb + Ab * Xb) + 1] = mb[Gb + 1], Tb[4 * (wb + Ab * Xb) + 0] = mb[Gb + 2];
-        return Tb
-      },
-      _getImageData32bits: function(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb) {
-        const mb = Qb,
-          Ab = bb.width,
-          Fb = bb.height;
-        let wb, Xb, Gb = 0;
-        const Tb = new Uint8Array(Ab * Fb * 4);
-        for (Xb = Yb; Xb !== Hb; Xb += Vb)
-          for (wb = Sb; wb !== fb; wb += rb, Gb += 4) Tb[4 * (wb + Ab * Xb) + 2] = mb[Gb + 0], Tb[4 * (wb + Ab * Xb) + 1] = mb[Gb + 1], Tb[4 * (wb + Ab * Xb) + 0] = mb[Gb + 2], Tb[4 * (wb + Ab * Xb) + 3] = mb[Gb + 3];
-        return Tb
-      },
-      _getImageDataGrey8bits: function(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb) {
-        const mb = Qb,
-          Ab = bb.width,
-          Fb = bb.height;
-        let wb, Xb, Gb, Tb = 0;
-        const kb = new Uint8Array(Ab * Fb * 4);
-        for (Gb = Yb; Gb !== Hb; Gb += Vb)
-          for (Xb = Sb; Xb !== fb; Xb += rb, Tb++) wb = mb[Tb], kb[4 * (Xb + Ab * Gb) + 0] = wb, kb[4 * (Xb + Ab * Gb) + 1] = wb, kb[4 * (Xb + Ab * Gb) + 2] = wb, kb[4 * (Xb + Ab * Gb) + 3] = 255;
-        return kb
-      },
-      _getImageDataGrey16bits: function(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb) {
-        const mb = Qb,
-          Ab = bb.width,
-          Fb = bb.height;
-        let wb, Xb, Gb = 0;
-        const Tb = new Uint8Array(Ab * Fb * 4);
-        for (Xb = Yb; Xb !== Hb; Xb += Vb)
-          for (wb = Sb; wb !== fb; wb += rb, Gb += 2) Tb[4 * (wb + Ab * Xb) + 0] = mb[Gb + 0], Tb[4 * (wb + Ab * Xb) + 1] = mb[Gb + 0], Tb[4 * (wb + Ab * Xb) + 2] = mb[Gb + 0], Tb[4 * (wb + Ab * Xb) + 3] = mb[Gb + 1];
-        return Tb
+
+    function SP(PP, JP) {
+      let RP, AP = "";
+      for (let fP = JP; fP < PP.length - JP && (RP = String.fromCharCode(PP[fP]), "\n" != RP); fP++) AP += RP;
+      return AP
+    }
+
+    function GP(PP) {
+      let JP = SP(PP, 0);
+      if ("#" != JP[0] || "?" != JP[1]) throw "Bad HDR Format.";
+      let RP = !1,
+        AP = !1,
+        fP = 0;
+      do {
+        fP += JP.length + 1, JP = SP(PP, fP), "FORMAT=32-bit_rle_rgbe" == JP ? AP = !0 : 0 == JP.length && (RP = !0)
+      } while (!RP);
+      if (!AP) throw "HDR Bad header format, unsupported FORMAT";
+      fP += JP.length + 1, JP = SP(PP, fP);
+      const sP = /^-Y (.*) \+X (.*)$/g.exec(JP);
+      if (!sP || sP.length < 3) throw "HDR Bad header format, no size";
+      const GP = parseInt(sP[2]),
+        lP = parseInt(sP[1]);
+      if (GP < 8 || GP > 32767) throw "HDR Bad header format, unsupported size";
+      return fP += JP.length + 1, {
+        height: lP,
+        width: GP,
+        dataPosition: fP
       }
-    };
-    class rb {
+    }
+
+    function lP(PP, JP) {
+      return function(PP, JP) {
+        let RP = JP.height;
+        const AP = JP.width;
+        let fP, SP, GP, lP, IP, gP, jP, vP, yP = JP.dataPosition;
+        const zP = new ArrayBuffer(4 * AP),
+          pP = new Uint8Array(zP),
+          xP = new ArrayBuffer(JP.width * JP.height * 4 * 3),
+          LP = new Float32Array(xP);
+        for (; RP > 0;) {
+          if (fP = PP[yP++], SP = PP[yP++], GP = PP[yP++], lP = PP[yP++], 2 != fP || 2 != SP || 128 & GP || JP.width < 8 || JP.width > 32767) return wP(PP, JP);
+          if ((GP << 8 | lP) != AP) throw "HDR Bad header format, wrong scan line width";
+          for (gP = 0, vP = 0; vP < 4; vP++)
+            for (jP = (vP + 1) * AP; gP < jP;)
+              if (fP = PP[yP++], SP = PP[yP++], fP > 128) {
+                if (IP = fP - 128, 0 == IP || IP > jP - gP) throw "HDR Bad Format, bad scanline data (run)";
+                for (; IP-- > 0;) pP[gP++] = SP
+              } else {
+                if (IP = fP, 0 == IP || IP > jP - gP) throw "HDR Bad Format, bad scanline data (non-run)";
+                if (pP[gP++] = SP, --IP > 0)
+                  for (let JP = 0; JP < IP; JP++) pP[gP++] = PP[yP++]
+              } for (vP = 0; vP < AP; vP++) fP = pP[vP], SP = pP[vP + AP], GP = pP[vP + 2 * AP], lP = pP[vP + 3 * AP], sP(LP, fP, SP, GP, lP, (JP.height - RP) * AP * 3 + 3 * vP);
+          RP--
+        }
+        return LP
+      }(PP, JP)
+    }
+
+    function wP(PP, JP) {
+      let RP = JP.height;
+      const AP = JP.width;
+      let fP, SP, GP, lP, wP, IP = JP.dataPosition;
+      const gP = new ArrayBuffer(JP.width * JP.height * 4 * 3),
+        jP = new Float32Array(gP);
+      for (; RP > 0;) {
+        for (wP = 0; wP < JP.width; wP++) fP = PP[IP++], SP = PP[IP++], GP = PP[IP++], lP = PP[IP++], sP(jP, fP, SP, GP, lP, (JP.height - RP) * AP * 3 + 3 * wP);
+        RP--
+      }
+      return jP
+    }
+    fP.FACE_LEFT = [new AP.s(-1, -1, -1), new AP.s(1, -1, -1), new AP.s(-1, 1, -1), new AP.s(1, 1, -1)], fP.FACE_RIGHT = [new AP.s(1, -1, 1), new AP.s(-1, -1, 1), new AP.s(1, 1, 1), new AP.s(-1, 1, 1)], fP.FACE_FRONT = [new AP.s(1, -1, -1), new AP.s(1, -1, 1), new AP.s(1, 1, -1), new AP.s(1, 1, 1)], fP.FACE_BACK = [new AP.s(-1, -1, 1), new AP.s(-1, -1, -1), new AP.s(-1, 1, 1), new AP.s(-1, 1, -1)], fP.FACE_DOWN = [new AP.s(1, 1, -1), new AP.s(1, 1, 1), new AP.s(-1, 1, -1), new AP.s(-1, 1, 1)], fP.FACE_UP = [new AP.s(-1, -1, -1), new AP.s(-1, -1, 1), new AP.s(1, -1, -1), new AP.s(1, -1, 1)];
+    class IP {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
-        throw ".env not supported in Cube."
+        throw ".hdr not supported in Cube."
       }
-      loadData(bb, Lb, Qb) {
-        const Yb = new Uint8Array(bb.buffer, bb.byteOffset, bb.byteLength),
-          Sb = Vb(Yb);
-        Qb(Sb.width, Sb.height, Lb.generateMipMaps, !1, (() => {
-          Hb(Lb, Yb)
+      loadData(PP, JP, RP) {
+        const AP = new Uint8Array(PP.buffer, PP.byteOffset, PP.byteLength),
+          fP = GP(AP),
+          sP = lP(AP, fP),
+          SP = fP.width * fP.height,
+          wP = new Float32Array(4 * SP);
+        for (let GP = 0; GP < SP; GP += 1) wP[4 * GP] = sP[3 * GP], wP[4 * GP + 1] = sP[3 * GP + 1], wP[4 * GP + 2] = sP[3 * GP + 2], wP[4 * GP + 3] = 1;
+        RP(fP.width, fP.height, JP.generateMipMaps, !1, (() => {
+          const PP = JP.Ky();
+          JP.type = 1, JP.format = 5, JP._gammaSpace = !1, PP._uploadDataToTextureDirectly(JP, wP)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

@@ -1,106 +1,84 @@
 export const id = 287;
 export const ids = [287];
 export const modules = {
-  42901: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      reportShaderPackCouldntRun: () => Fb,
-      reportShaderPackFailedInGame: () => wb,
-      reportShaderPackSession: () => Xb
+  40140: (PP, JP, RP) => {
+    RP.d(JP, {
+      settleGuestBackupConflict: () => vP
     });
-    var Yb = Qb(725),
-      Vb = Qb(885),
-      Hb = Qb(1858),
-      Sb = Qb(2219),
-      rb = Qb(1868),
-      fb = Qb(39928),
-      mb = Qb(1066),
-      Ab = Qb(4848);
-
-    function Fb(bb) {
-      (0, Sb.reportClientError)("matchmake_failed", bb, Yb.m[Yb.m.SHADER_PACK])
-    }
-
-    function wb() {
-      Fb("shaderPack:failedToCompile"), Ab.shaderPackPage.loadActive().then((async bb => {
-        if (null !== bb && void 0 !== bb && bb.presetCopy) {
-          const {
-            turnOffFailedPreset: Lb
-          } = await Qb.e(162).then((() => Qb(8678)));
-          await Lb(bb.presetCopy)
+    var AP = RP(1426),
+      fP = RP(2323),
+      sP = RP(1556),
+      SP = RP(2274),
+      GP = RP(16),
+      lP = RP(2726),
+      wP = RP(1453),
+      IP = RP(1199),
+      gP = RP(1364),
+      jP = RP(2743);
+    async function vP() {
+      try {
+        await SP.b;
+        const JP = await gP.userContextManager.getCurrentUserContext(),
+          RP = IP.c.heldConflict();
+        if (null === RP) return;
+        if (!yP(JP, RP)) return void zP("held", RP);
+        let AP;
+        try {
+          AP = await (0, gP.postJsonWithMetricsCookiesAndJsonResponse)(`${wP.clientSideServerUrls.indexUrl}/index/guest-backup/yield`, {
+            token: RP.backup.token,
+            unread: RP.unread
+          }, {
+            retries: 2
+          }, JP.getMetricsCookies())
+        } catch (PP) {
+          return console.error("Couldn't ask whether the page's guest gives way to the app's guest backup's:", PP), void zP("held", RP)
         }
-      })).catch((bb => {
-        console.error("Failed to turn off the shader pack preset", bb)
-      }))
+        await async function(PP, JP) {
+          if ("reason" in JP) {
+            var RP;
+            return "hasProgress" === JP.reason && (null === (RP = IP.c.heldConflict()) || void 0 === RP ? void 0 : RP.pageAccountId) !== PP.pageAccountId ? void zP("held", PP) : (await IP.c.settle(), void zP("hasProgress" === JP.reason ? "jg" : JP.reason, PP))
+          }
+          if (!yP(await gP.userContextManager.getCurrentUserContext(), PP)) return void zP("held", PP);
+          const {
+            backup: AP
+          } = PP;
+          zP("yielded", PP);
+          const {
+            gameAccountReleased: fP
+          } = JP, sP = await (0, jP.j)(AP, {
+            leftKeepsGameAccount: !fP,
+            gameAccountReleased: fP
+          });
+          if (sP !== AP.accountId) return void console.error(`The app's guest backup gave the device ${AP.accountId}, but it signed in as ${sP}`);
+          (0, lP.e)(await gP.userContextManager.getCurrentUserContext(), "welcomeBack")
+        }(RP, AP)
+      } catch (PP) {
+        console.error("Failed to settle the app's guest backup's conflict:", PP)
+      }
     }
-    async function Xb(bb, Lb) {
-      var Qb;
-      const Yb = null === (Qb = await Ab.shaderPackPage.preload()) || void 0 === Qb ? void 0 : Qb.listing,
-        Sb = (0, fb.e)();
-      Yb && null !== Sb && await rb.c.reportShaderPackSession(bb, {
-        packId: Yb.packId,
-        sourceHash: Yb.sourceHash,
-        game: (0, Hb.c)(Lb, Vb.x, "other"),
-        playSessionId: Sb,
-        visitSessionId: (0, mb.getVisitSessionId)()
+
+    function yP(PP, JP) {
+      let {
+        whamm: RP,
+        type: sP
+      } = PP;
+      return RP === JP.pageAccountId && null !== sP && (sP === AP.d.ANONYMOUS || (0, fP.e)(sP)) && !(0, GP.i)(GP.e.get("gameState"))
+    }
+
+    function zP(PP, JP) {
+      let {
+        unread: RP,
+        pageAccountId: AP,
+        backup: fP
+      } = JP;
+      (0, sP.logClientLineFromEveryPage)("guest_backup_conflict", {
+        outcome: PP,
+        unread: RP ? "1" : "0",
+        page: AP,
+        backup: fP.accountId
       })
-    }
-  },
-  39928: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => wb,
-      h: () => Ab,
-      j: () => Xb,
-      n: () => Fb
-    });
-    var Yb = Qb(445),
-      Vb = Qb(1060),
-      Hb = Qb(1074),
-      Sb = Qb(40);
-    const rb = {
-        idStorageKey: "playSessionId",
-        lastActivityStorageKey: "playSessionLastActivityMs",
-        expiryMs: 3e5
-      },
-      fb = "playSessionGameNameWithVariation",
-      mb = "wasMatchmakePlayer";
-
-    function Ab() {
-      let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sb.m;
-      (0, Hb.l)(bb, rb)
-    }
-
-    function Fb() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sb.m).setItem(mb, !0)
-    }
-
-    function wb() {
-      let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sb.m;
-      return (0, Hb.e)(bb, rb)
-    }
-
-    function Xb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Sb.m;
-      const Qb = (0, Hb.e)(Lb, rb),
-        Ab = function(bb) {
-          const Lb = bb.getItem(fb);
-          return "string" !== typeof Lb ? null : Lb
-        }(Lb),
-        Fb = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sb.m).getItem(mb)
-        }(Lb);
-      let wb;
-      return wb = null !== Qb && null !== Ab && (0, Hb.h)(Lb, rb) && function(bb, Lb, Qb) {
-          const Vb = (0, Yb.dc)(bb),
-            Hb = (0, Yb.dc)(Lb),
-            Sb = (0, Yb.Zb)(bb),
-            rb = (0, Yb.Zb)(Lb);
-          return !(Vb !== Hb || !Qb) || Vb === Hb && Sb === rb
-        }(Ab, bb, Fb) ? Qb : (0, Vb.d)(), (0, Hb.p)(Lb, rb, wb), Lb.setItem(fb, bb),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sb.m).removeItem(mb)
-        }(Lb), wb
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

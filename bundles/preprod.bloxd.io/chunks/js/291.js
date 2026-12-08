@@ -1,805 +1,702 @@
 export const id = 291;
 export const ids = [291];
 export const modules = {
-  40455: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => sb,
-      d: () => Nb
+  45504: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => lP,
+      e: () => GP
     });
-    var Yb = Qb(3572),
-      Vb = Qb(1804),
-      Hb = Qb(73),
-      Sb = Qb(8465),
-      rb = Qb(3533),
-      fb = Qb(1577),
-      mb = Qb(2415),
-      Ab = Qb(2367),
-      Fb = Qb(1811),
-      wb = Qb(1477),
-      Xb = Qb(40458),
-      Gb = Qb(1385),
-      Tb = Qb.n(Gb),
-      kb = Qb(1664),
-      ib = Qb(1729),
-      ab = Qb(1551),
-      lb = Qb(1569);
-    const Nb = "SleepingOverlay";
+    var AP = RP(4067),
+      fP = RP(1442),
+      sP = RP(39930),
+      SP = RP(1536);
 
-    function sb() {
+    function GP(PP) {
+      return `AchievementDifficulty-${PP}`
+    }
+
+    function lP(PP) {
+      let {
+        difficulty: JP,
+        labelShown: RP = !0
+      } = PP;
       const {
-        t: bb
-      } = (0, wb.F)(), [Lb, Qb] = (0, Hb.useState)(!1), [Gb, sb] = (0, Hb.useState)(null), [zb, Pb] = (0, Hb.useState)(1), [gb, Jb] = (0, Hb.useState)(!1), [eb, Kb] = (0, Hb.useState)(!1), pb = (0, Hb.useRef)(0), Mb = (0, Hb.useRef)(!1), ob = (0, Hb.useRef)(!1), jb = (0, Hb.useRef)(), Ib = (0, Hb.useRef)(null);
-
-      function Eb() {
-        const bb = null !== Gb && void 0 !== Gb ? Gb : "Rested Speed";
-        mb.gameBridge.send("wakeUp", eb ? bb : null), Ib.current = null, Qb(!1), sb(null), Pb(1), Jb(!1), Kb(!1)
-      }
-
-      function Ob() {
-        return !gb && (Eb(), !0)
-      }
-      return (0, Vb.d)("PlayerPhysicsTypeUpdate", (bb => {
-        bb !== Ib.current && (Ib.current = bb, bb === Sb.p.SLEEPING ? (ob.current || (pb.current = mb.gameBridge.lookup("cameraZoom", null), ob.current = !0), Mb.current = !0, mb.gameBridge.send("setCameraZoom", 3), Qb(!0), Pb(function() {
-          for (const bb of mb.gameBridge.lookup("blocksStandingOn", null)) {
-            if (Xb.c.leafBeds.includes(bb)) return console.log(`Found leaf bed: ${bb}`), 1;
-            if (Xb.c.woolBeds.includes(bb)) return console.log(`Found woold bed: ${bb}`), 2;
-            if (Xb.c.strongBeds.includes(bb)) return console.log(`Found strong bed ${bb}`), 3
-          }
-          return 1
-        }())) : (ob.current = !1, Qb(!1), sb(null), Pb(1)))
-      })), (0, Hb.useEffect)((() => () => {
-        (0, fb.y)(Nb)
-      }), []), (0, Hb.useEffect)((() => {
-        Lb ? (0, fb.A)(Nb) : ((0, fb.y)(Nb), Mb.current && (mb.gameBridge.send("setCameraZoom", pb.current), Mb.current = !1))
-      }), [Lb]), (0, ab.o)("overlay", jb, Ob, Lb), (0, lb.jsx)(Yb.c, {
-        className: "SleepingOverlay",
-        "data-camera-keeper": "",
-        in: Lb,
-        timeout: 300,
-        nodeRef: jb,
-        unmountOnExit: !0,
-        children: (0, lb.jsx)("div", {
-          ref: jb,
-          onClick: bb => {
-            Ob() && bb.stopPropagation()
-          },
-          children: (0, lb.jsxs)("div", {
-            className: "SleepingOverlayBody",
-            children: [(0, lb.jsx)("div", {
-              className: "SleepingOverlayPerkList",
-              children: rb.i.map((Lb => (0, lb.jsxs)(xb, {
-                restedEffect: Lb,
-                aS: Gb,
-                setChosenRestedEffect: sb,
-                children: [(0, lb.jsxs)("div", {
-                  className: "SleepingOverlayPerkTitle",
-                  children: [(0, lb.jsx)(Ab.d, {
-                    text: [{
-                      icon: Lb
-                    }]
-                  }), rb.e[Lb].shortName]
-                }), (0, lb.jsx)("div", {
-                  className: "SleepingOverlayPerkDescription",
-                  children: bb(rb.e[Lb].description, {
-                    time: rb.e[Lb].effectLevelDurations[zb] / 6e4
-                  })
-                })]
-              }, Lb)))
-            }), (0, lb.jsxs)("div", {
-              className: "SleepingOverlayPerkBottom",
-              children: [(0, lb.jsx)("div", {
-                className: "SleepingOverlayPerkBottomSide"
-              }), (0, lb.jsxs)(Fb.e, {
-                className: "SleepingOverlayWakeUpButton",
-                onClick: bb => {
-                  eb ? Eb() : (Jb(!0), (0, kb.ab)((() => {
-                    Jb(!1), Kb(!0)
-                  }), !0)), bb.stopPropagation()
-                },
-                loading: gb,
-                children: [!eb && (0, lb.jsxs)(lb.Fragment, {
-                  children: [(0, lb.jsx)(ib.b, {
-                    name: "film"
-                  }), " ", bb("classicGame:watchAdToGetRestedPerk")]
-                }), eb && bb("classicGame:wakeUp")]
-              }), (0, lb.jsxs)("div", {
-                className: "SleepingOverlayPerkBottomSide",
-                children: [(0, lb.jsx)("div", {
-                  className: Tb()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 1 === zb
-                  }),
-                  children: (0, lb.jsx)(Ab.d, {
-                    text: [{
-                      icon: "Leaf Bed"
-                    }]
-                  })
-                }), (0, lb.jsx)("div", {
-                  className: Tb()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 2 === zb
-                  }),
-                  children: (0, lb.jsx)(Ab.d, {
-                    text: [{
-                      icon: "Red Bed"
-                    }]
-                  })
-                }), (0, lb.jsx)("div", {
-                  className: Tb()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 3 === zb
-                  }),
-                  children: (0, lb.jsx)(Ab.d, {
-                    text: [{
-                      icon: "Red Strongbed"
-                    }]
-                  })
-                })]
-              })]
-            })]
-          })
-        })
+        t: lP
+      } = (0, fP.A)(), wP = AP.i.indexOf(JP) + 1;
+      return (0, SP.jsxs)("span", {
+        className: `AchievementDifficultyPips ${GP(JP)}`,
+        children: [(0, SP.jsx)("span", {
+          className: "AchievementDifficultyPipRow",
+          "aria-hidden": !0,
+          children: AP.i.map(((PP, JP) => (0, SP.jsx)("span", {
+            className: JP < wP ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, PP)))
+        }), (0, SP.jsx)("span", {
+          className: RP ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, sP.m)(lP, JP)
+        })]
       })
     }
-    const xb = (0, Hb.memo)((function(bb) {
+  },
+  45524: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => GP
+    });
+    var AP = RP(1337),
+      fP = RP.n(AP),
+      sP = RP(1442),
+      SP = RP(1536);
+
+    function GP(PP) {
       let {
-        children: Lb,
-        restedEffect: Qb,
-        aS: Yb,
-        setChosenRestedEffect: Vb
-      } = bb;
-      return Qb === Yb ? (0, lb.jsx)(Fb.m, {
-        onClick: bb => {
-          bb.stopPropagation()
-        },
-        children: Lb
-      }) : (0, lb.jsx)(Fb.f, {
-        onClick: bb => {
-          Vb(Qb), bb.stopPropagation()
-        },
-        children: Lb
-      })
-    }))
-  },
-  44754: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Rb
-    });
-    var Yb = Qb(23),
-      Vb = Qb(30),
-      Hb = Qb(5713),
-      Sb = Qb(430),
-      rb = Qb(2025),
-      fb = Qb(10394),
-      mb = Qb(5719),
-      Ab = Qb(10899),
-      Fb = Qb(10423),
-      wb = Qb(10404),
-      Xb = Qb(10427),
-      Gb = Qb(1744),
-      Tb = Qb(2109),
-      kb = Qb(10431),
-      ib = Qb(10859),
-      ab = Qb(10999),
-      lb = Qb(10907),
-      Nb = Qb(11005),
-      sb = Qb(2415),
-      xb = Qb(10385),
-      zb = Qb(10929),
-      Pb = Qb(10927),
-      gb = Qb(10901);
-    class Jb {
-      constructor() {
-        this.lostAtMs = null
-      }
-      update(bb, Lb) {
-        return bb ? (this.lostAtMs = null, !1) : (this.lostAtMs ??= Lb, Lb - this.lostAtMs >= 250)
-      }
-      reset() {
-        this.lostAtMs = null
-      }
-    }
-    class eb {
-      constructor(bb, Lb) {
-        this.press = bb, this.release = Lb, this.downAtMs = null, this.token = null, this.latched = !1
-      }
-      update(bb, Lb, Qb, Yb) {
-        if (bb && null === this.downAtMs) return this.downAtMs = Qb, this.latched = Yb, void(this.token = this.press(Yb));
-        null !== this.downAtMs && (this.latched ? bb && this.end() : !Lb && Qb - this.downAtMs >= 40 && this.end())
-      }
-      isLatched() {
-        return null !== this.downAtMs && this.latched
-      }
-      unlatch() {
-        this.latched = !1
-      }
-      cancel() {
-        null !== this.downAtMs && this.end()
-      }
-      end() {
-        const bb = this.token;
-        this.downAtMs = null, this.token = null, this.latched = !1, this.release(bb)
-      }
-    }
-    const Kb = {
-        kind: "specialAction",
-        action: "SpecialAction2"
-      },
-      pb = bb => {
-        let Lb = null;
-        const Qb = new gb.d,
-          Yb = () => {
-            Lb && (((bb, Lb, Qb) => {
-              switch (Qb.kind) {
-                case "reload":
-                  return void Lb.specialActionUp("SpecialAction1");
-                case "specialAction":
-                  return void Lb.specialActionUp(Qb.action);
-                case "customButton":
-                  return void sb.gameBridge.send("pressCustomButton", {
-                    id: Qb.id,
-                    down: !1
-                  });
-                case "touchButton":
-                  bb.pressTouchButton(!1)
-              }
-            })(bb, Lb.bodies, Lb.action), Lb = null)
-          },
-          Hb = (Qb, Vb, Hb, Sb) => {
-            Yb(), Lb = {
-              action: Vb,
-              bodies: Qb,
-              heldBy: Hb,
-              atMs: Sb
-            }, ((bb, Lb, Qb) => {
-              switch (Qb.kind) {
-                case "reload":
-                  return Lb.reloadGun(), void Lb.specialActionDown("SpecialAction1");
-                case "specialAction":
-                  return void Lb.specialActionDown(Qb.action);
-                case "customButton":
-                  return void sb.gameBridge.send("pressCustomButton", {
-                    id: Qb.id,
-                    down: !0
-                  });
-                case "touchButton":
-                  bb.pressTouchButton(!0)
-              }
-            })(bb, Qb, Vb)
-          };
-        return {
-          update: (Sb, rb, mb, Ab) => {
-            var wb;
-            const Xb = (0, zb.l)(bb.contextActionInputs()),
-              Gb = null !== (wb = Xb[0]) && void 0 !== wb ? wb : Kb;
-            (0, Pb.b)((0, zb.i)(Gb) ? Gb : null);
-            const Tb = (0, zb.e)(Xb);
-            (0, Pb.f)(Tb);
-            const kb = (0, fb.h)("actionButton");
-            if (Tb) {
-              const bb = Qb.update(rb.wasPressed(kb), rb.isHeld(kb), mb, Ab);
-              "tap" === bb ? Hb(Sb, Gb, [kb], mb) : "hold" === bb && (Fb.c.consumeButton(kb), Vb.i.YF(Nb.i, Xb))
-            } else Qb.release(), rb.wasPressed(kb) && Hb(Sb, Gb, [kb], mb);
-            Lb && mb - Lb.atMs >= 40 && !Lb.heldBy.some((bb => (0, xb.F)(rb.frame.values, bb))) && Yb()
-          },
-          pressPicked: (bb, Lb) => {
-            Hb(bb, Lb, [(0, fb.h)("menuConfirm"), (0, fb.h)("actionButton")], performance.now())
-          },
-          release: () => {
-            Qb.release(), Yb(), (0, Pb.b)(null), (0, Pb.f)(!1)
-          }
-        }
-      };
-    var Mb = Qb(10383);
-    var ob = Qb(44751),
-      jb = Qb(10935),
-      Ib = Qb(3852),
-      Eb = Qb(10420),
-      Ob = Qb(11029);
-    var Bb = Qb(44742),
-      hb = Qb(11034),
-      tb = Qb(44763),
-      Cb = Qb(11014),
-      qb = Qb(10938),
-      ub = Qb(10941),
-      cb = Qb(10948);
-    class yb {
-      constructor(bb) {
-        this.bodies = bb, this.gesture = new gb.d, this.zoomBodies = null
-      }
-      update(bb, Lb, Qb, Yb, Vb) {
-        if (!Vb) return this.release(), bb.wasPressed(Lb);
-        if (null !== this.zoomBodies) return bb.isHeld(Lb) || this.endZoom(), !1;
-        const Hb = this.gesture.update(bb.wasPressed(Lb), bb.isHeld(Lb), Qb, Yb);
-        return "hold" === Hb && bb.isHeld(Lb) && (this.zoomBodies = this.bodies(), this.zoomBodies.zoom(!0)), "tap" === Hb
-      }
-      release() {
-        this.gesture.release(), this.endZoom()
-      }
-      endZoom() {
-        var bb;
-        null === (bb = this.zoomBodies) || void 0 === bb || bb.zoom(!1), this.zoomBodies = null
-      }
-    }
-    var Wb = Qb(10861),
-      Db = Qb(10911);
-    const Ub = () => Wb.e[(0, wb.f)().tapHoldTime].wheelMs,
-      Zb = () => ((0, Ab.e)(), (0, Db.c)("controllerMenuKey")),
-      nb = (bb, Lb, Qb) => new eb((Qb => {
-        const Yb = bb.bodies();
-        return {
-          bodies: Yb,
-          press: Lb(Yb, Qb)
-        }
-      }), (bb => {
-        let {
-          bodies: Lb,
-          press: Yb
-        } = bb;
-        Qb(Lb, Yb)
-      })),
-      vb = {
-        running: !1,
-        latchedAtMs: -1 / 0
-      },
-      Rb = bb => {
-        const Lb = {
-          x: 0,
-          y: 0,
-          magnitude: 0,
-          headingOffset: 0,
-          jumpHeld: !1,
-          jumpPressed: !1,
-          running: !1,
-          sprintHeld: !1
-        };
-        let Qb = vb;
-        const Ab = new tb.b,
-          sb = Vb.i.subscribe("appManagerUpdated|activeInputDevice", (Lb => {
-            bb.deviceChanged(Lb)
-          }));
-        let zb = null,
-          Pb = 0;
-        const eb = () => {
-          zb = null, (0, qb.e)(null)
-        };
-        let Kb = !1;
-        const Db = new Jb,
-          Rb = bb.look,
-          db = new gb.d,
-          bL = new gb.d,
-          LL = pb(bb),
-          QL = Vb.i.subscribe(Nb.j, (Lb => {
-            LL.pressPicked(bb.bodies(), Lb)
-          })),
-          YL = nb(bb, ((bb, Lb) => bb.primaryFireDown(!Lb)), ((bb, Lb) => {
-            bb.primaryFireUp(Lb)
-          })),
-          VL = nb(bb, (bb => bb.altFireDown()), ((bb, Lb) => {
-            bb.altFireUp(Lb)
-          }));
-        let HL = !1,
-          SL = -1 / 0,
-          rL = !1,
-          fL = !1;
-        const mL = (0, ib.e)(xb.V),
-          AL = (0, ib.e)(xb.V),
-          FL = new gb.d;
-        let wL = !1;
-        const XL = new yb((() => bb.bodies())),
-          GL = () => {
-            mL.reset(), AL.reset(), FL.release(), XL.release(), (0, cb.i)(!1), Rb.release(), YL.cancel(), (0, ub.h)(!1), VL.cancel(), LL.release(), db.release(), bL.release(), eb()
-          },
-          TL = function() {
-            let Yb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            GL(), rL = !1, Yb || (HL = !1, Qb = vb, Object.assign(Lb, {
-              x: 0,
-              y: 0,
-              magnitude: 0,
-              headingOffset: 0,
-              jumpHeld: !1,
-              jumpPressed: !1,
-              running: !1,
-              sprintHeld: !1
-            }), bb.stopMoving())
-          };
-        let kL = !1;
-        const iL = function(Yb, Hb, Sb) {
-            let rb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            if (!(0, Gb.i)()) return void(kL || (kL = !0, HL = !1, bb.stopMoving()));
-            kL = !1;
-            const mb = (0, wb.f)(),
-              Fb = (0, Bb.g)(Hb, mb.moveDeadzone),
-              Xb = (0, fb.h)("sprint");
-            Qb = (0, Bb.r)(Qb, {
-              sprintPressed: Yb.wasPressed(Xb),
-              magnitude: Fb.magnitude,
-              autoSprint: mb.autoSprint,
-              nowMs: Sb
-            }), Lb.running = Qb.running, Lb.sprintHeld = Yb.isHeld(Xb), Lb.x = Fb.x, Lb.y = Fb.y, Lb.magnitude = Fb.speed, Lb.headingOffset = Fb.headingOffset, Fb.magnitude > 0 && (!HL || Sb - SL >= 1e3) && (SL = Sb, Vb.i.YF("stickMoved")), HL = Fb.magnitude > 0;
-            const Tb = (0, fb.h)("jump");
-            if (Lb.jumpHeld = Yb.isHeld(Tb), Lb.jumpPressed = Yb.wasPressed(Tb), Lb.jumpPressed && bb.bodies().jumpDown(), rb) return void bb.move(Lb, null);
-            const kb = (0, fb.h)("sneak"),
-              ib = Ab.filter({
-                sneakHeld: Yb.isHeld(kb),
-                sneakPressed: Yb.wasPressed(kb),
-                sneakTogglePressed: XL.update(Yb, (0, fb.h)("sneakToggle"), Sb, Ub(), bb.zoomAllowed())
-              }, Sb);
-            bb.move(Lb, {
-              ...ib,
-              mode: mb.sneakMode
-            })
-          },
-          aL = (bb, Lb) => {
-            const Qb = (0, fb.h)("chat");
-            if ("off" === (0, wb.f)().quickChat) return void(bb.wasPressed(Qb) && (Fb.c.consumeButton(Qb), Vb.i.YF(jb.c)));
-            const Yb = db.update(bb.wasPressed(Qb), bb.isHeld(Qb), Lb, Ub());
-            "tap" === Yb || "hold" === Yb && null === (0, Tb.d)() ? Vb.i.YF(jb.c) : "hold" === Yb && (Fb.c.consumeButton(Qb), Vb.i.YF(lb.l))
-          },
-          lL = (Lb, Qb) => {
-            ((bb, Lb) => {
-              const Qb = (0, ab.e)(),
-                Yb = (0, fb.h)("emoteWheel");
-              if ("wheel" === (0, wb.f)().emoteButton) return bb.wasPressed(Yb) && (Fb.c.consumeButton(Yb), Vb.i.YF("requestEmoteWheelPadOpen", !0)), (0, ab.e)() !== Qb;
-              const Hb = bL.update(bb.wasPressed(Yb), bb.isHeld(Yb), Lb, Ub());
-              return "tap" === Hb ? Vb.i.YF("requestEmoteRepeatLast") : "hold" === Hb && (Fb.c.consumeButton(Yb), Vb.i.YF("requestEmoteWheelPadOpen", !1)), (0, ab.e)() !== Qb
-            })(Lb, Qb) || aL(Lb, Qb), Lb.wasPressed((0, fb.h)("inventory")) && (Fb.c.consumeButton((0, fb.h)("inventory")), (0, rb.F)(Zb(), "inventory", bb.hasFullInventory())), Lb.wasPressed((0, fb.h)("pause")) && (Fb.c.consumeButton((0, fb.h)("pause")), (0, mb.b)() === Sb.p.SOCIAL ? (0, rb.D)(Zb(), Sb.p.SOCIAL) : (0, rb.g)(Zb())), Lb.wasPressed((0, fb.h)("leaderboard")) && !(0, Hb.c)() && (Fb.c.consumeButton((0, fb.h)("leaderboard")), ((bb, Lb) => {
-              if ("shop" === (0, Eb.b)()) return Vb.i.YF(Ob.k), void(0, rb.D)(bb, Sb.p.SHOP, !0);
-              (0, rb.J)(bb, Lb, (0, Ib.s)())
-            })(Zb(), bb.hasLobbyTab()))
-          },
-          NL = (Lb, Qb) => {
-            const Yb = bb.bodies();
-            ((Lb, Qb) => {
-              const Yb = (0, fb.h)("attack"),
-                Vb = Lb.wasPressed(Yb);
-              Vb && !YL.isLatched() && (Kb = bb.targetsBlock()), YL.update(Vb, Lb.isHeld(Yb), Qb, "toggle" === (0, wb.f)().attackMode), YL.isLatched() && Kb ? Db.update(bb.targetsBlock(), Qb) && YL.unlatch() : Db.reset(), (0, ub.h)(YL.isLatched())
-            })(Lb, Qb), VL.update(Lb.wasPressed((0, fb.h)("use")), Lb.isHeld((0, fb.h)("use")), Qb, !1), mL.update(Lb.isHeld((0, fb.h)("hotbarPrevious")), Qb) && bb.scrollHotbar(-1), AL.update(Lb.isHeld((0, fb.h)("hotbarNext")), Qb) && bb.scrollHotbar(1), ((Lb, Qb, Yb) => {
-              const Vb = (0, fb.h)("perspective"),
-                Hb = (0, fb.h)("pickBlock"),
-                Sb = bb.pickBlockAllowed();
-              (0, cb.i)(Sb && !wL && bb.targetsBlock());
-              const rb = () => {
-                Qb.pickBlock() && (wL = !0, (0, cb.i)(!1))
-              };
-              if (!Sb || Hb !== Vb) return FL.release(), Lb.wasPressed(Vb) && Qb.swapCameraZoom(), void(Sb && Lb.wasPressed(Hb) && rb());
-              const mb = FL.update(Lb.wasPressed(Hb), Lb.isHeld(Hb), Yb, Ub());
-              "tap" === mb ? rb() : "hold" === mb && Qb.swapCameraZoom()
-            })(Lb, Yb, Qb), ((Lb, Qb, Yb) => {
-              const Vb = (0, fb.h)("drop");
-              if (Lb.wasPressed(Vb)) {
-                Qb.dropItem(!1);
-                const bb = (0, wb.f)();
-                "off" !== bb.buttonRepeat && (zb = Yb, Pb = Wb.e[bb.tapHoldTime].dropStackMs, (0, qb.e)(Pb))
-              }
-              null !== zb && (!Lb.isHeld(Vb) || bb.selectedSlotEmpty() ? eb() : Yb - zb >= Pb && (eb(), Qb.dropItem(!0)))
-            })(Lb, Yb, Qb), LL.update(Yb, Lb, Qb, Ub()), lL(Lb, Qb)
-          },
-          sL = Fb.c.register({
-            name: "gameplay",
-            isActive: () => {
-              const Lb = HL && "keyboardMouse" === Yb.c.get("activeInputDevice") && !(0, Xb.H)(),
-                Qb = (0, Xb.i)() ? [ob.b] : [];
-              return ((0, Xb.i)() || Lb) && (0, kb.d)(Qb) && bb.hasPlayer()
-            },
-            onFrame: bb => {
-              const Lb = performance.now(),
-                Qb = (0, wb.f)(),
-                Yb = (0, Bb.v)(bb, (0, Bb.m)(Qb, (0, fb.h)("pause"), (0, hb.c)().isSupported())),
-                Vb = (0, Bb.i)(Yb, Qb.swapSticks);
-              return (0, Xb.i)() ? (rL = !1, (0, kb.d)() ? (fL = !1, Rb.update(Vb.look, Qb, Yb.isHeld((0, fb.h)("use"))), iL(Yb, Vb.move, Lb), void NL(Yb, Lb)) : (fL || (fL = !0, Ab.lostToPadScreen(), TL()), void aL(Yb, Lb))) : (rL || (GL(), rL = !0), void iL(Yb, Vb.move, Lb))
-            },
-            onDeactivate: bb => {
-              (0, Xb.i)() && Ab.lostToPadScreen(), TL(bb)
-            },
-            onPeekFrame: Lb => {
-              (0, Xb.i)() && (0, kb.d)(ob.g) && bb.hasPlayer() ? iL(Lb, (0, Bb.i)(Lb, (0, wb.f)().swapSticks).move, performance.now(), !0) : TL()
+        value: JP,
+        target: RP,
+        compact: AP = !1
+      } = PP;
+      const {
+        t: GP,
+        selectedLanguage: lP
+      } = (0, sP.A)(), wP = GP("achievements:progress", {
+        value: JP.toLocaleString(lP.code),
+        target: RP.toLocaleString(lP.code)
+      });
+      return (0, SP.jsxs)("div", {
+        className: fP()("AchievementProgress", {
+          Compact: AP
+        }),
+        children: [(0, SP.jsx)("div", {
+          className: "AchievementProgressBar",
+          role: "progressbar",
+          "aria-valuemin": 0,
+          "aria-valuemax": RP,
+          "aria-valuenow": JP,
+          "aria-valuetext": wP,
+          children: (0, SP.jsx)("div", {
+            className: "AchievementProgressBarFill",
+            style: {
+              width: `${Math.min(100,100*JP/RP)}%`
             }
-          }),
-          xL = (0, ob.e)(bb),
-          zL = (() => {
-            const bb = Vb.i.subscribe(Mb.b, (bb => {
-              !bb && (0, Xb.i)() && "inGame" === Yb.c.get("gameState") && Vb.i.YF("showBottomMessage", {
-                message: [{
-                  translationKey: "controller:disconnected"
-                }],
-                timeoutLength: 3e3,
-                type: "Warning"
-              })
-            }));
-            return () => {
-              Vb.i.unsubscribe(bb)
-            }
-          })();
-        return () => {
-          TL(), bb.uninstall(), (0, Cb.i)(!1), (0, cb.i)(!1), Vb.i.unsubscribe(sb), Vb.i.unsubscribe(QL), sL(), xL(), zL(), Rb.uninstall()
-        }
-      }
-  },
-  44751: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Gb,
-      e: () => kb,
-      g: () => Xb
-    });
-    var Yb = Qb(1577),
-      Vb = Qb(5713),
-      Hb = Qb(10976),
-      Sb = Qb(40455),
-      rb = Qb(2159),
-      fb = Qb(1469),
-      mb = Qb(10431),
-      Ab = Qb(10907),
-      Fb = Qb(11005);
-    const wb = {
-        emoteWheel: Hb.g,
-        quickChatWheel: Ab.d,
-        actionWheel: Fb.k
-      },
-      Xb = Object.keys(wb),
-      Gb = "dead",
-      Tb = bb => (0, Yb.v)().includes(bb),
-      kb = bb => {
-        const Lb = [(0, mb.i)(Gb, (() => bb.hasPlayer() && bb.isPlayerDead())), (0, mb.i)("sleeping", (() => Tb(Sb.d))), (0, mb.i)("turnstile", (() => Tb(fb.h))), (0, mb.i)("videoAd", rb.g), (0, mb.i)("replay", (() => (0, Vb.c)() || bb.isReplayMode())), (0, mb.i)("freeCamera", (() => bb.isFreeCameraOn())), ...Object.entries(wb).map((bb => {
-          let [Lb, Qb] = bb;
-          return (0, mb.i)(Lb, Qb)
-        }))];
-        return () => {
-          for (const bb of Lb) bb()
-        }
-      }
-  },
-  44742: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Vb,
-      g: () => fb,
-      i: () => rb,
-      m: () => Ab,
-      n: () => Sb,
-      p: () => Hb,
-      r: () => mb,
-      v: () => Fb
-    });
-    var Yb = Qb(10385);
-    class Vb {
-      constructor() {
-        this.fullTiltSinceMs = null
-      }
-      update(bb, Lb, Qb) {
-        const Vb = (0, Yb.i)(bb, Lb.lookDeadzone);
-        if (Math.hypot(Vb.x, Vb.y) < .9 || Math.abs(Vb.x) < Math.abs(Vb.y)) return this.fullTiltSinceMs = null, 1;
-        null === this.fullTiltSinceMs && (this.fullTiltSinceMs = Qb);
-        const Hb = (Sb = Lb.lookSensitivityX, Math.min(1, 100 / Sb));
-        var Sb;
-        return 1 + (1.6 - 1) * Math.max(0, Math.min(1, (Qb - this.fullTiltSinceMs - 250 * Hb) / (200 * Hb)))
-      }
-      reset() {
-        this.fullTiltSinceMs = null
-      }
-    }
-    const Hb = (bb, Lb, Qb, Vb, Hb) => {
-        let Sb = 1;
-        return "boost" === Qb.lookCurve ? Sb = bb.update(Lb, Qb, Hb) : bb.reset(),
-          function(bb, Lb) {
-            let {
-              yawBoost: Qb = 1,
-              aiming: Vb = !1
-            } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-            const Hb = (0, Yb.h)((0, Yb.i)(bb, Lb.lookDeadzone), Lb.lookCurve),
-              Sb = 220 * Math.PI / 180,
-              rb = Vb ? Lb.aimLookSensitivity / 100 : 1,
-              fb = Lb.lookSensitivityX / 100 * rb,
-              mb = Lb.lookSensitivityY / 100 * rb;
-            return {
-              yawRadPerSec: Hb.x * Sb * fb * Qb * (Lb.invertLookX ? -1 : 1),
-              pitchRadPerSec: Hb.y * Sb * .7 * mb * (Lb.invertLookY ? -1 : 1)
-            }
-          }(Lb, Qb, {
-            yawBoost: Sb,
-            aiming: Vb
           })
-      },
-      Sb = (bb, Lb) => {
-        const Qb = Math.max(0, Math.min(250, Lb)) / 1e3;
-        return {
-          Qv: bb.yawRadPerSec * Qb,
-          bR: bb.pitchRadPerSec * Qb
-        }
-      },
-      rb = (bb, Lb) => Lb ? {
-        move: bb.rightStick,
-        look: bb.leftStick
-      } : {
-        move: bb.leftStick,
-        look: bb.rightStick
-      },
-      fb = (bb, Lb) => {
-        const Qb = (0, Yb.i)(bb, Lb),
-          Vb = Math.min(1, Math.hypot(Qb.x, Qb.y));
-        return {
-          magnitude: Vb,
-          speed: Math.min(1, Vb / .8),
-          headingOffset: 0 === Vb ? 0 : Math.atan2(Qb.x, -Qb.y),
-          x: Qb.x,
-          y: Qb.y
-        }
-      },
-      mb = (bb, Lb) => {
-        let {
-          sprintPressed: Qb,
-          magnitude: Yb,
-          autoSprint: Vb,
-          nowMs: Hb
-        } = Lb;
-        const Sb = Qb ? Hb : bb.latchedAtMs,
-          rb = (bb => {
-            let {
-              running: Lb,
-              magnitude: Qb,
-              sprintPressed: Yb,
-              autoSprint: Vb
-            } = bb;
-            return !(Qb < .5) && (!!Yb || !!(Vb && Qb >= .9) || Lb)
-          })({
-            running: bb.running,
-            magnitude: Yb,
-            sprintPressed: Hb - Sb <= 1e3,
-            autoSprint: Vb
-          });
-        return {
-          running: rb,
-          latchedAtMs: rb ? -1 / 0 : Sb
-        }
-      },
-      Ab = (bb, Lb, Qb) => Qb && bb.gyroAiming && "button" === bb.gyroActivation && bb.gyroButton !== Lb ? bb.gyroButton : null,
-      Fb = (bb, Lb) => Lb ? {
-        ...bb,
-        isHeld: Qb => Qb !== Lb && bb.isHeld(Qb),
-        wasPressed: Qb => Qb !== Lb && bb.wasPressed(Qb),
-        wasReleased: Qb => Qb !== Lb && bb.wasReleased(Qb),
-        value: Qb => Qb === Lb ? 0 : bb.value(Qb)
-      } : bb
-  },
-  44763: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Vb,
-      e: () => Yb
-    });
-    const Yb = bb => {
-      let {
-        mode: Lb,
-        sneakHeld: Qb,
-        sneakPressed: Yb,
-        sneakTogglePressed: Vb,
-        descending: Hb,
-        canCrouch: Sb,
-        toggled: rb
-      } = bb;
-      return Sb ? Hb ? {
-        crouchHeld: Qb,
-        toggled: !1
-      } : "hold" === Lb ? {
-        crouchHeld: Qb,
-        toggled: Vb ? !rb : rb
-      } : {
-        crouchHeld: !1,
-        toggled: Yb || Vb ? !rb : rb
-      } : {
-        crouchHeld: !1,
-        toggled: !1
-      }
-    };
-    class Vb {
-      constructor() {
-        this.regainPending = !1, this.regainedAtMs = -1 / 0, this.graceEndsMs = -1 / 0, this.ignoringHeld = !1
-      }
-      lostToPadScreen() {
-        this.regainPending = !0
-      }
-      filter(bb, Lb) {
-        this.regainPending && (this.regainPending = !1, this.regainedAtMs = Lb, this.graceEndsMs = Lb + 500);
-        const Qb = Lb < this.graceEndsMs;
-        return Qb && (bb.sneakPressed || bb.sneakTogglePressed) && (this.graceEndsMs = Math.min(this.regainedAtMs + 1e3, Math.max(this.graceEndsMs, Lb + 300))), bb.sneakHeld ? Qb && bb.sneakPressed && (this.ignoringHeld = !0) : this.ignoringHeld = !1, {
-          sneakHeld: bb.sneakHeld && !this.ignoringHeld,
-          sneakPressed: bb.sneakPressed && !this.ignoringHeld,
-          sneakTogglePressed: bb.sneakTogglePressed && !Qb
-        }
-      }
+        }), (0, SP.jsx)("span", {
+          className: "AchievementProgressLabel",
+          children: wP
+        })]
+      })
     }
   },
-  44738: (bb, Lb, Qb) => {
-    Qb(11034)
-  },
-  44740: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => lb
+  45527: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => wP
     });
-    var Yb = Qb(30),
-      Vb = Qb(10976),
-      Hb = Qb(10987),
-      Sb = Qb(10394),
-      rb = Qb(10423),
-      fb = Qb(10404),
-      mb = Qb(44742),
-      Ab = Qb(44751),
-      Fb = Qb(10431),
-      wb = Qb(10385),
-      Xb = Qb(10907),
-      Gb = Qb(11005);
-    const Tb = [{
-        isOpen: Vb.k,
-        openButton: () => (0, Sb.h)("emoteWheel"),
-        aim: bb => {
-          Yb.i.YF("emoteWheelPadAim", bb)
-        },
-        commit: bb => {
-          Yb.i.YF("requestEmoteWheelPadCommit", bb)
-        },
-        close: () => {
-          Yb.i.YF("requestEmoteWheelClose")
-        }
-      }, {
-        isOpen: Xb.d,
-        openButton: () => (0, Sb.h)("chat"),
-        aim: bb => {
-          Yb.i.YF(Xb.e, bb)
-        },
-        commit: bb => {
-          Yb.i.YF(Xb.i, bb)
-        },
-        close: () => {
-          Yb.i.YF(Xb.f)
-        },
-        keptOpenBy: [Ab.b]
-      }, {
-        isOpen: Gb.k,
-        openButton: () => (0, Sb.h)("actionButton"),
-        aim: bb => {
-          Yb.i.YF(Gb.e, bb)
-        },
-        commit: bb => {
-          Yb.i.YF(Gb.h, bb)
-        },
-        close: () => {
-          Yb.i.YF(Gb.f)
-        }
-      }],
-      kb = () => {
-        var bb;
-        return null !== (bb = Tb.find((bb => bb.isOpen()))) && void 0 !== bb ? bb : null
-      },
-      ib = bb => (0, Sb.O)(bb.openButton()),
-      ab = (bb, Lb) => !(0, wb.F)(bb.frame.values, Lb),
-      lb = () => {
-        let bb = null,
-          Lb = !1,
-          Qb = !1;
-        return rb.c.register({
-          name: "wheel",
-          isActive: () => null !== kb(),
-          peek: () => {
-            const bb = kb();
-            return bb && ib(bb) ? null : {
-              over: "gameplay",
-              stick: (0, fb.f)().swapSticks ? "right" : "left"
-            }
-          },
-          onFrame: Yb => {
-            var Vb;
-            const wb = kb();
-            if (!wb) return;
-            if (null !== (0, Fb.b)([...Ab.g, ...null !== (Vb = wb.keptOpenBy) && void 0 !== Vb ? Vb : []])) return void wb.close();
-            const Xb = wb.openButton(),
-              Gb = (0, mb.i)(Yb.frame, (0, fb.f)().swapSticks),
-              Tb = ib(wb) ? Gb.move : Gb.look;
-            bb !== wb ? (bb = wb, Lb = !ab(Yb, Xb) || Math.hypot(Tb.x, Tb.y) >= Hb.A, Qb = !1) : Qb && (Qb = !1, ab(Yb, Xb) && (Lb = !1)), wb.aim(Tb);
-            const lb = (0, Sb.h)("menuConfirm"),
-              Nb = (0, Sb.h)("menuBack");
-            return Yb.wasPressed(Nb) ? (rb.c.consumeButton(Nb), void wb.close()) : Yb.wasPressed(lb) || Yb.wasPressed(Xb) ? (rb.c.consumeButton(lb), rb.c.consumeButton(Xb), void wb.commit(!1)) : void(Lb && ab(Yb, Xb) && (Lb = !1, wb.commit(!0)))
-          },
-          onDeactivate: () => {
-            Qb = null !== bb && kb() === bb, Qb || (bb = null, Lb = !1)
-          }
+    var AP = RP(1337),
+      fP = RP.n(AP),
+      sP = RP(1442),
+      SP = RP(1706),
+      GP = RP(39930),
+      lP = RP(1536);
+
+    function wP(PP) {
+      let {
+        rarity: JP,
+        className: RP
+      } = PP;
+      const {
+        t: AP,
+        selectedLanguage: wP
+      } = (0, sP.A)();
+      return (0, lP.jsxs)("span", {
+        className: fP()("AchievementRarityLabel", `AchievementRarity-${JP.tier}`, RP),
+        children: [(0, lP.jsx)(SP.b, {
+          name: "gem"
+        }), (0, GP.w)(AP, wP.code, JP)]
+      })
+    }
+  },
+  45487: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => vP,
+      f: () => gP,
+      i: () => pP,
+      j: () => GP,
+      k: () => jP,
+      l: () => xP,
+      m: () => LP,
+      n: () => zP,
+      p: () => wP,
+      r: () => yP,
+      v: () => IP
+    });
+    var AP = RP(4067),
+      fP = RP(45440),
+      sP = RP(45493);
+
+    function SP(PP) {
+      var JP, RP;
+      const AP = PP.filter((PP => null !== PP.unlockedAt)),
+        fP = null !== (JP = AP.at(-1)) && void 0 !== JP ? JP : PP[0],
+        sP = null !== (RP = PP.slice(null === fP.unlockedAt ? 0 : PP.indexOf(fP) + 1).find((PP => null === PP.unlockedAt))) && void 0 !== RP ? RP : null,
+        SP = AP.filter((PP => PP.toClaim));
+      return {
+        key: PP[0].key,
+        tiers: PP,
+        face: fP,
+        next: sP,
+        toClaim: SP
+      }
+    }
+
+    function GP(PP) {
+      if (0 === PP.toClaim.length) return null;
+      const JP = PP.toClaim.filter((PP => PP.claimableHere)),
+        RP = JP.length > 0 ? JP : PP.toClaim;
+      let AP = 0;
+      for (const fP of RP) AP += fP.xp;
+      return {
+        keys: JP.map((PP => PP.key)),
+        xp: AP,
+        rewards: (0, fP.g)(RP.map((PP => PP.reward))),
+        here: JP.length > 0
+      }
+    }
+
+    function lP(PP) {
+      let JP = null;
+      for (const RP of PP.toClaim) RP.claimableHere && (null === JP || RP.unlockedAt > JP) && (JP = RP.unlockedAt);
+      return JP
+    }
+
+    function wP(PP, JP) {
+      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return gP((0, sP.m)(PP, JP, RP).filter((PP => !(0, AP.rb)(PP.definition, RP))), (0, AP.gb)(JP))
+    }
+
+    function IP(PP, JP) {
+      return (0, AP.kb)(PP, JP).length > 0
+    }
+
+    function gP(PP, JP) {
+      const RP = new Map(PP.map((PP => [PP.id, PP]))),
+        AP = new Map;
+      for (const sP of JP) {
+        const PP = sP.ids.flatMap((PP => {
+          var JP;
+          return null !== (JP = RP.get(PP)) && void 0 !== JP ? JP : []
+        }));
+        for (const JP of sP.ids) AP.set(JP, PP)
+      }
+      const fP = [];
+      for (const sP of PP) {
+        const PP = AP.get(sP.id);
+        PP ? PP[0] === sP && fP.push(SP(PP)) : fP.push(SP([sP]))
+      }
+      return fP
+    }
+
+    function jP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const RP = PP.scopes.filter((PP => PP !== AP.nb)),
+        fP = PP => {
+          if (PP.scope === AP.nb) return RP.length;
+          const JP = RP.indexOf(PP.scope);
+          return -1 === JP ? RP.length + 1 : JP
+        };
+      return PP.shown.sets.filter((PP => IP(PP, JP))).sort(((PP, JP) => fP(PP) - fP(JP)))
+    }
+
+    function vP(PP, JP) {
+      return PP.tiers.some((PP => PP.key === JP))
+    }
+
+    function yP(PP, JP) {
+      var RP;
+      return null !== (RP = PP.tiers.find((PP => PP.key === JP))) && void 0 !== RP ? RP : PP.face
+    }
+
+    function zP(PP, JP) {
+      return PP.tiers.filter((PP => PP !== JP))
+    }
+
+    function pP(PP, JP) {
+      var RP;
+      return null !== (RP = PP.find((PP => vP(PP, JP)))) && void 0 !== RP ? RP : null
+    }
+
+    function xP(PP) {
+      var JP, RP;
+      let AP = null;
+      for (const SP of PP) {
+        var fP;
+        const {
+          next: PP
+        } = SP;
+        if (!PP || !(0, sP.q)(PP)) continue;
+        const JP = null === (fP = AP) || void 0 === fP ? void 0 : fP.next;
+        (!JP || (0, sP.c)(PP, JP) < 0) && (AP = SP)
+      }
+      return null !== (JP = null === (RP = AP) || void 0 === RP ? void 0 : RP.key) && void 0 !== JP ? JP : null
+    }
+
+    function LP(PP, JP) {
+      var RP, AP, fP, SP, GP;
+      let wP = null;
+      for (const sP of JP) {
+        const PP = lP(sP);
+        null !== PP && (null === wP || PP > wP.at) && (wP = {
+          key: sP.key,
+          at: PP
         })
       }
-  }
+      if (wP) return wP.key;
+      const IP = null === (RP = JP[0]) || void 0 === RP ? void 0 : RP.face.scope,
+        gP = void 0 !== IP && PP.scopes.includes(IP) ? xP(JP) : null;
+      if (null !== gP) return gP;
+      const jP = null !== (AP = null !== (fP = null !== (SP = JP.find((PP => {
+        let {
+          next: JP
+        } = PP;
+        return null !== JP && (0, sP.q)(JP)
+      }))) && void 0 !== SP ? SP : JP.find((PP => {
+        let {
+          next: JP
+        } = PP;
+        return null !== JP && !JP.hidden
+      }))) && void 0 !== fP ? fP : JP.find((PP => {
+        let {
+          next: JP
+        } = PP;
+        return null !== JP
+      }))) && void 0 !== AP ? AP : JP[0];
+      return null !== (GP = null === jP || void 0 === jP ? void 0 : jP.key) && void 0 !== GP ? GP : null
+    }
+  },
+  45476: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => gP,
+      d: () => wP,
+      g: () => vP
+    });
+    var AP = RP(71),
+      fP = RP(45433);
+
+    function sP(PP) {
+      let {
+        achRarities: JP
+      } = PP;
+      return new Map(Object.entries(JP).map((PP => {
+        let [JP, {
+          achPercent: RP,
+          achTier: AP
+        }] = PP;
+        return [JP, {
+          percent: RP,
+          tier: AP
+        }]
+      })))
+    }
+    var SP = RP(1843),
+      GP = RP(1364),
+      lP = RP(16);
+
+    function wP() {
+      const [PP, JP] = (0, AP.useState)((() => fP.achievementClientState.getSnapshot()));
+      return (0, AP.useEffect)((() => (JP(fP.achievementClientState.getSnapshot()), fP.achievementClientState.subscribe((() => {
+        JP(fP.achievementClientState.getSnapshot())
+      })))), []), PP
+    }
+    const IP = new class {
+      constructor(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = PP, this.now = JP, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+      }
+      get() {
+        return this.rarities
+      }
+      subscribe(PP) {
+        return this.listeners.add(PP), () => {
+          this.listeners.delete(PP)
+        }
+      }
+      load() {
+        const PP = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && PP - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = PP, this.fetchRarities().then((PP => {
+          this.mocked || this.set(sP(PP))
+        }), (PP => {
+          console.error("Failed to load achievement rarities", PP)
+        })).finally((() => {
+          this.fetching = !1
+        })))
+      }
+      setMock(PP) {
+        this.mocked = !0, this.set(sP(PP))
+      }
+      set(PP) {
+        this.rarities = PP;
+        for (const JP of this.listeners) JP()
+      }
+    }((async () => SP.e.makeSocialApiRequest("/social/get-achievement-rarity", await GP.userContextManager.getCurrentUserContext())));
+
+    function gP() {
+      const [PP, JP] = (0, AP.useState)((() => IP.get()));
+      return (0, AP.useEffect)((() => (IP.load(), JP(IP.get()), IP.subscribe((() => {
+        JP(IP.get())
+      })))), []), PP
+    }
+    const jP = (0, AP.createContext)(null);
+
+    function vP() {
+      const PP = (0, AP.useContext)(jP),
+        {
+          gameState: JP
+        } = (0, lP.q)(["gameState"]),
+        {
+          hasRecord: RP
+        } = wP();
+      return null !== PP && void 0 !== PP ? PP : "inGame" === JP && RP
+    }
+  },
+  45518: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => gP,
+      c: () => zP,
+      f: () => ZP,
+      g: () => LP,
+      j: () => xP,
+      k: () => pP,
+      l: () => nP
+    });
+    var AP = RP(71),
+      fP = RP(4067),
+      sP = RP(45487),
+      SP = RP(39930),
+      GP = RP(45493);
+    const lP = 6e4,
+      wP = 60 * lP,
+      IP = 24 * wP;
+
+    function gP(PP, JP) {
+      const RP = PP - JP;
+      return RP <= 0 ? null : RP >= IP ? {
+        unit: "days",
+        count: Math.floor(RP / IP)
+      } : RP >= wP ? {
+        unit: "hours",
+        count: Math.floor(RP / wP)
+      } : {
+        unit: "minutes",
+        count: Math.max(1, Math.floor(RP / lP))
+      }
+    }
+
+    function jP(PP) {
+      let {
+        retiresAt: JP
+      } = PP;
+      return void 0 === JP ? null : Date.parse(JP)
+    }
+
+    function vP(PP) {
+      return PP.hidesCountdown ? null : jP(PP)
+    }
+
+    function yP(PP, JP) {
+      return (0, fP.rb)(PP, JP) ? null : vP(PP)
+    }
+
+    function zP(PP, JP) {
+      let RP = null;
+      for (const AP of PP.tiers) {
+        const PP = null === AP.unlockedAt ? yP(AP.definition, JP) : null;
+        null !== PP && (null === RP || PP < RP) && (RP = PP)
+      }
+      return RP
+    }
+
+    function pP(PP) {
+      const JP = Object.values(PP.achievements).map((PP => {
+        var JP;
+        return null !== (JP = vP(PP)) && void 0 !== JP ? JP : Number.NaN
+      }));
+      return JP.length > 0 && !Number.isNaN(JP[0]) && JP.every((PP => PP === JP[0])) ? JP[0] : null
+    }
+
+    function xP(PP) {
+      if (void 0 === PP.retiresAt) return null;
+      const JP = void 0 === PP.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(PP.addedAt);
+      return Math.max(JP, Date.parse(PP.retiresAt) - IP)
+    }
+
+    function LP(PP, JP, RP, AP) {
+      let {
+        definition: sP,
+        unlockedAt: GP
+      } = RP;
+      const lP = null === GP ? yP(sP, AP) : null,
+        wP = null === lP ? null : gP(lP, AP);
+      if (null !== wP) return (0, SP.p)(PP, JP, wP);
+      if (!(0, fP.rb)(sP, AP)) return null;
+      const IP = xP(sP);
+      return null === IP ? PP("achievements:limitedTime") : PP("achievements:limitedTimeOn", {
+        date: (0, SP.d)(JP, IP)
+      })
+    }
+
+    function HP(PP, JP, RP) {
+      const AP = Object.keys(JP.achievements).filter((PP => (0, fP.rb)(JP.achievements[PP], RP))).map((RP => (0, GP.g)(PP, JP, RP))).filter((PP => null !== PP.unlockedAt)),
+        SP = Object.keys(JP.counters).map((PP => ({
+          counter: PP,
+          ids: (0, fP.U)(JP, PP)
+        })));
+      return (0, sP.f)(AP, SP)
+    }
+
+    function ZP(PP, JP) {
+      const RP = [],
+        AP = [];
+      for (const fP of PP.shown.sets) {
+        const SP = HP(PP, fP, JP);
+        0 !== SP.length && ((0, sP.v)(fP, JP) ? RP.push(...SP) : AP.push({
+          set: fP,
+          badges: SP
+        }))
+      }
+      return RP.length > 0 ? [{
+        set: null,
+        badges: RP
+      }, ...AP] : AP
+    }
+
+    function nP(PP) {
+      const [JP, RP] = (0, AP.useState)(Date.now);
+      let sP = Number.POSITIVE_INFINITY;
+      for (const AP of PP)
+        for (const PP of Object.values(AP.achievements)) {
+          const RP = (0, fP.rb)(PP, JP) ? null : jP(PP);
+          sP = Math.min(sP, null !== RP && void 0 !== RP ? RP : Number.POSITIVE_INFINITY)
+        }
+      return (0, AP.useEffect)((() => {
+        if (sP === Number.POSITIVE_INFINITY) return;
+        const PP = setTimeout((() => {
+          RP(Date.now())
+        }), Math.min(lP, sP - JP));
+        return () => {
+          clearTimeout(PP)
+        }
+      }), [JP, sP]), JP
+    }
+  },
+  45493: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => yP,
+      c: () => TP,
+      d: () => xP,
+      g: () => vP,
+      k: () => pP,
+      m: () => HP,
+      p: () => zP,
+      q: () => DP,
+      s: () => ZP,
+      u: () => aP
+    });
+    var AP = RP(151),
+      fP = RP(4067),
+      sP = RP(4063),
+      SP = RP(39921),
+      GP = RP(45450),
+      lP = RP(39953),
+      wP = RP(4049);
+    const IP = new Map;
+
+    function gP(PP) {
+      let JP = IP.get(PP);
+      if (!JP) {
+        JP = new Map;
+        for (const RP of (0, fP.gb)(PP)) RP.ids.forEach(((PP, AP) => {
+          JP.set(PP, {
+            index: AP + 1,
+            count: RP.ids.length
+          })
+        }));
+        IP.set(PP, JP)
+      }
+      return JP
+    }
+
+    function jP(PP, JP) {
+      var RP;
+      const AP = null === (RP = JP.progress) || void 0 === RP ? void 0 : RP.counter;
+      return PP.scope === fP.nb && void 0 !== AP && fP.E.includes(AP)
+    }
+
+    function vP(PP, JP, RP) {
+      var GP, lP, wP, IP;
+      const vP = JP.achievements[RP],
+        yP = (0, sP.d)(JP.scope, RP),
+        zP = Object.hasOwn(PP.unlocks, yP) ? PP.unlocks[yP] : null,
+        pP = null !== zP && !Object.hasOwn(PP.claims, yP),
+        xP = null !== (GP = null === (lP = vP.progress) || void 0 === lP ? void 0 : lP.target) && void 0 !== GP ? GP : 0,
+        LP = vP.progress && (0, sP.d)(JP.scope, vP.progress.counter),
+        HP = LP && Object.hasOwn(PP.counters, LP) ? PP.counters[LP] : 0,
+        ZP = void 0 !== PP.otherPlayer,
+        nP = !ZP && null === zP && void 0 !== vP.progress && xP > 1;
+      return {
+        key: yP,
+        scope: JP.scope,
+        id: RP,
+        definition: vP,
+        difficulty: (0, fP.R)(vP),
+        xp: (0, fP.hb)(vP),
+        unlockedAt: zP,
+        undated: ZP && null !== zP,
+        toClaim: pP,
+        claimableHere: pP && SP.g.isClaimableIn(yP, PP.rewardScopes),
+        reward: SP.g.getReward(yP),
+        progress: nP ? {
+          value: Math.min(HP, xP),
+          target: xP
+        } : null,
+        tier: null !== (wP = gP(JP).get(RP)) && void 0 !== wP ? wP : null,
+        hidden: null === zP && !0 === vP.secret,
+        meta: jP(JP, vP),
+        progressLimit: (0, fP.Y)(JP, vP),
+        companion: null === zP ? null : null !== (IP = (0, AP.b)(PP.companions, yP)) && void 0 !== IP ? IP : null,
+        countsIn: (0, fP.N)(JP, RP),
+        countsInMaxPerMinute: (0, fP.Z)(JP, vP)
+      }
+    }
+
+    function yP(PP, JP, RP) {
+      var fP, sP;
+      const wP = (0, AP.h)();
+      for (const AP of JP.achUnlocked) wP[AP] = 0;
+      return {
+        hasRecord: !0,
+        releasedScopes: RP,
+        shown: (0, GP.c)(SP.g, RP).shown,
+        scopes: [],
+        rewardScopes: [],
+        unlocks: wP,
+        claims: wP,
+        counters: (0, AP.h)(),
+        xp: null !== (fP = PP.achXp) && void 0 !== fP ? fP : 0,
+        level: (0, lP.l)(null !== (sP = PP.achXp) && void 0 !== sP ? sP : 0),
+        unclaimed: [],
+        claimable: [],
+        showcase: PP.achShowcase,
+        creatorGames: [],
+        creatorSet: null,
+        companions: (0, AP.h)(),
+        otherPlayer: {
+          secrets: JP.achSecrets
+        }
+      }
+    }
+
+    function zP(PP, JP) {
+      var RP, fP, sP;
+      return null !== (RP = (0, AP.b)(null !== (fP = null === (sP = PP.otherPlayer) || void 0 === sP ? void 0 : sP.secrets) && void 0 !== fP ? fP : {}, JP)) && void 0 !== RP ? RP : 0
+    }
+
+    function pP(PP) {
+      const JP = new Map;
+      for (const {
+          definition: AP
+        }
+        of PP) {
+        var RP;
+        if (AP.hint) JP.set(AP.hint, (null !== (RP = JP.get(AP.hint)) && void 0 !== RP ? RP : 0) + 1)
+      }
+      return [...JP]
+    }
+
+    function xP(PP, JP) {
+      const RP = (0, sP.i)(JP),
+        AP = RP && PP.shown.getAchievementSet(RP.scope);
+      return AP && Object.hasOwn(AP.achievements, RP.name) ? vP(PP, AP, RP.name) : null
+    }
+
+    function LP(PP, JP) {
+      return (0, wP.f)(JP) || Object.hasOwn(PP.unlocks, JP)
+    }
+
+    function HP(PP, JP) {
+      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return Object.keys(JP.achievements).map((RP => vP(PP, JP, RP))).filter((JP => LP(PP, JP.key) && (!(0, fP.rb)(JP.definition, RP) || null !== JP.unlockedAt)))
+    }
+
+    function ZP(PP, JP) {
+      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
+        AP = 0,
+        SP = 0,
+        GP = 0;
+      const lP = [];
+      for (const wP of (0, fP.kb)(JP, RP)) {
+        const RP = (0, sP.d)(JP.scope, wP);
+        if (!LP(PP, RP)) continue;
+        lP.push(wP);
+        const IP = (0, fP.hb)(JP.achievements[wP]);
+        GP += IP, Object.hasOwn(PP.unlocks, RP) && (AP++, SP += Object.hasOwn(PP.claims, RP) ? IP : 0)
+      }
+      return AP = Math.min(lP.length, AP + zP(PP, JP.scope)), {
+        scope: JP.scope,
+        unlocked: AP,
+        total: lP.length,
+        toClaim: PP.unclaimed.filter((PP => {
+          const RP = (0, sP.i)(PP);
+          return (null === RP || void 0 === RP ? void 0 : RP.scope) === JP.scope && lP.includes(RP.name)
+        })).length,
+        earnedXp: SP,
+        totalXp: GP,
+        fraction: 0 === lP.length ? 0 : AP / lP.length,
+        mastered: lP.length > 0 && AP === lP.length
+      }
+    }
+
+    function nP(PP) {
+      return null === PP.progress ? 0 : PP.progress.value / PP.progress.target
+    }
+
+    function DP(PP) {
+      return null === PP.unlockedAt && !PP.hidden && !(0, fP.rb)(PP.definition) && null !== PP.progress && PP.progress.value > 0
+    }
+
+    function TP(PP, JP) {
+      return nP(JP) - nP(PP) || PP.xp - JP.xp
+    }
+    const hP = [
+      [10, "X"],
+      [9, "IX"],
+      [5, "V"],
+      [4, "IV"],
+      [1, "I"]
+    ];
+
+    function aP(PP) {
+      let JP = PP,
+        RP = "";
+      for (const [AP, fP] of hP)
+        for (; JP >= AP;) RP += fP, JP -= AP;
+      return RP
+    }
+  },
+  40695: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => fP,
+      i: () => AP,
+      j: () => GP
+    });
+    const AP = "Plugin|Achievements",
+      fP = 8,
+      sP = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+
+    function SP(PP) {
+      return "object" === typeof PP && null !== PP && !Array.isArray(PP)
+    }
+
+    function GP(PP) {
+      return SP(PP) && sP.includes(PP.achKind) ? PP : (console.warn("Ignored a malformed achievements message"), null)
+    }
+  },
+  45539: () => {}
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

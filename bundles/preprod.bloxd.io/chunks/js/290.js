@@ -1,706 +1,770 @@
 export const id = 290;
 export const ids = [290];
 export const modules = {
-  45091: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => fb,
-      h: () => rb
+  44376: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      default: () => UP
     });
-    var Yb = Qb(39650),
-      Vb = Qb(1477),
-      Hb = Qb(39669),
-      Sb = Qb(1569);
+    RP(8514);
+    var AP = RP(71),
+      fP = RP(44379),
+      sP = RP(44638),
+      SP = RP(44754),
+      GP = RP(44799),
+      lP = RP(44819),
+      wP = RP(41084),
+      IP = RP(40965),
+      gP = RP(44952),
+      jP = RP(45005),
+      vP = (RP(45029), RP(433)),
+      yP = RP(898),
+      zP = RP(1442),
+      pP = RP(16),
+      xP = RP(4940),
+      LP = RP(1784),
+      HP = RP(1706),
+      ZP = RP(8509),
+      nP = RP(8519),
+      DP = RP(6077),
+      TP = RP(40548),
+      hP = RP(1536);
+    const aP = 1.2,
+      YP = .2,
+      iP = new Set(["Escape", "KeyG"]),
+      WP = {
+        ArrowLeft: -1,
+        ArrowRight: 1
+      },
+      mP = "ArrowUp",
+      OP = new Set([...Object.keys(WP), mP, "ArrowDown"]),
+      rP = 32,
+      XP = 1,
+      oP = 10,
+      NP = "F4",
+      cP = "Period",
+      FP = Math.PI / 2 - .001,
+      kP = Math.PI / 6,
+      qP = Math.PI / 6,
+      eP = 1.08,
+      dP = [{
+        name: "X",
+        direction: [1, 0, 0],
+        colour: "#e5534b"
+      }, {
+        name: "Y",
+        direction: [0, 1, 0],
+        colour: "#57ab5a"
+      }, {
+        name: "Z",
+        direction: [0, 0, 1],
+        colour: "#539bf5"
+      }],
+      KP = 24,
+      BP = 7,
+      QP = 4,
+      CP = .01,
+      MP = 4;
 
-    function rb(bb) {
-      return `AchievementDifficulty-${bb}`
-    }
-
-    function fb(bb) {
+    function UP(PP) {
       let {
-        difficulty: Lb,
-        labelShown: Qb = !0
-      } = bb;
+        heatmap: JP,
+        scale: RP,
+        fullyOpaqueFrom: XP,
+        bounds: kP,
+        fitBounds: qP,
+        schematic: eP,
+        controls: dP,
+        onStepTime: KP,
+        onShowAllTime: BP,
+        onTogglePlaying: QP,
+        getReadout: MP = null
+      } = PP;
       const {
-        t: fb
-      } = (0, Vb.F)(), mb = Yb.e.indexOf(Lb) + 1;
-      return (0, Sb.jsxs)("span", {
-        className: `AchievementDifficultyPips ${rb(Lb)}`,
-        children: [(0, Sb.jsx)("span", {
-          className: "AchievementDifficultyPipRow",
-          "aria-hidden": !0,
-          children: Yb.e.map(((bb, Lb) => (0, Sb.jsx)("span", {
-            className: Lb < mb ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, bb)))
-        }), (0, Sb.jsx)("span", {
-          className: Qb ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, Hb.n)(fb, Lb)
-        })]
-      })
-    }
-  },
-  45109: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => rb
-    });
-    var Yb = Qb(1385),
-      Vb = Qb.n(Yb),
-      Hb = Qb(1477),
-      Sb = Qb(1569);
-
-    function rb(bb) {
-      let {
-        value: Lb,
-        target: Qb,
-        compact: Yb = !1
-      } = bb;
-      const {
-        t: rb,
-        selectedLanguage: fb
-      } = (0, Hb.F)(), mb = rb("achievements:progress", {
-        value: Lb.toLocaleString(fb.code),
-        target: Qb.toLocaleString(fb.code)
-      });
-      return (0, Sb.jsxs)("div", {
-        className: Vb()("AchievementProgress", {
-          Compact: Yb
-        }),
-        children: [(0, Sb.jsx)("div", {
-          className: "AchievementProgressBar",
-          role: "progressbar",
-          "aria-valuemin": 0,
-          "aria-valuemax": Qb,
-          "aria-valuenow": Lb,
-          "aria-valuetext": mb,
-          children: (0, Sb.jsx)("div", {
-            className: "AchievementProgressBarFill",
-            style: {
-              width: `${Math.min(100,100*Lb/Qb)}%`
-            }
-          })
-        }), (0, Sb.jsx)("span", {
-          className: "AchievementProgressLabel",
-          children: mb
-        })]
-      })
-    }
-  },
-  45114: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => mb
-    });
-    var Yb = Qb(1385),
-      Vb = Qb.n(Yb),
-      Hb = Qb(1477),
-      Sb = Qb(1729),
-      rb = Qb(39669),
-      fb = Qb(1569);
-
-    function mb(bb) {
-      let {
-        rarity: Lb,
-        className: Qb
-      } = bb;
-      const {
-        t: Yb,
-        selectedLanguage: mb
-      } = (0, Hb.F)();
-      return (0, fb.jsxs)("span", {
-        className: Vb()("AchievementRarityLabel", `AchievementRarity-${Lb.tier}`, Qb),
-        children: [(0, fb.jsx)(Sb.b, {
-          name: "gem"
-        }), (0, rb.s)(Yb, mb.code, Lb)]
-      })
-    }
-  },
-  45074: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Xb,
-      e: () => Fb,
-      f: () => kb,
-      g: () => rb,
-      h: () => wb,
-      k: () => ib,
-      m: () => ab,
-      n: () => Tb,
-      r: () => mb,
-      s: () => Gb,
-      t: () => Ab
-    });
-    var Yb = Qb(39650),
-      Vb = Qb(45034),
-      Hb = Qb(45078);
-
-    function Sb(bb) {
-      var Lb, Qb;
-      const Yb = bb.filter((bb => null !== bb.unlockedAt)),
-        Vb = null !== (Lb = Yb.at(-1)) && void 0 !== Lb ? Lb : bb[0],
-        Hb = null !== (Qb = bb.slice(null === Vb.unlockedAt ? 0 : bb.indexOf(Vb) + 1).find((bb => null === bb.unlockedAt))) && void 0 !== Qb ? Qb : null,
-        Sb = Yb.filter((bb => bb.toClaim));
-      return {
-        key: bb[0].key,
-        tiers: bb,
-        face: Vb,
-        next: Hb,
-        toClaim: Sb
-      }
-    }
-
-    function rb(bb) {
-      if (0 === bb.toClaim.length) return null;
-      const Lb = bb.toClaim.filter((bb => bb.claimableHere)),
-        Qb = Lb.length > 0 ? Lb : bb.toClaim;
-      let Yb = 0;
-      for (const Vb of Qb) Yb += Vb.xp;
-      return {
-        keys: Lb.map((bb => bb.key)),
-        xp: Yb,
-        rewards: (0, Vb.g)(Qb.map((bb => bb.reward))),
-        here: Lb.length > 0
-      }
-    }
-
-    function fb(bb) {
-      let Lb = null;
-      for (const Qb of bb.toClaim) Qb.claimableHere && (null === Lb || Qb.unlockedAt > Lb) && (Lb = Qb.unlockedAt);
-      return Lb
-    }
-
-    function mb(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Fb((0, Hb.m)(bb, Lb, Qb).filter((bb => !(0, Yb.hb)(bb.definition, Qb) || (0, Hb.o)(bb.definition, Lb, Qb))), (0, Yb.W)(Lb))
-    }
-
-    function Ab(bb, Lb) {
-      return (0, Yb.ab)(bb, Lb).length > 0
-    }
-
-    function Fb(bb, Lb) {
-      const Qb = new Map(bb.map((bb => [bb.id, bb]))),
-        Yb = new Map;
-      for (const Hb of Lb) {
-        const bb = Hb.ids.flatMap((bb => {
-          var Lb;
-          return null !== (Lb = Qb.get(bb)) && void 0 !== Lb ? Lb : []
-        }));
-        for (const Lb of Hb.ids) Yb.set(Lb, bb)
-      }
-      const Vb = [];
-      for (const Hb of bb) {
-        const bb = Yb.get(Hb.id);
-        bb ? bb[0] === Hb && Vb.push(Sb(bb)) : Vb.push(Sb([Hb]))
-      }
-      return Vb
-    }
-
-    function wb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const Qb = bb.scopes.filter((bb => bb !== Yb.db)),
-        Vb = bb => {
-          if (bb.scope === Yb.db) return Qb.length;
-          const Lb = Qb.indexOf(bb.scope);
-          return -1 === Lb ? Qb.length + 1 : Lb
-        };
-      return bb.shown.sets.filter((bb => Ab(bb, Lb))).sort(((bb, Lb) => Vb(bb) - Vb(Lb)))
-    }
-
-    function Xb(bb, Lb) {
-      return bb.tiers.some((bb => bb.key === Lb))
-    }
-
-    function Gb(bb, Lb) {
-      var Qb;
-      return null !== (Qb = bb.tiers.find((bb => bb.key === Lb))) && void 0 !== Qb ? Qb : bb.face
-    }
-
-    function Tb(bb, Lb) {
-      return bb.tiers.filter((bb => bb !== Lb))
-    }
-
-    function kb(bb, Lb) {
-      var Qb;
-      return null !== (Qb = bb.find((bb => Xb(bb, Lb)))) && void 0 !== Qb ? Qb : null
-    }
-
-    function ib(bb) {
-      var Lb, Qb;
-      let Yb = null;
-      for (const Sb of bb) {
-        var Vb;
-        const {
-          next: bb
-        } = Sb;
-        if (!bb || !(0, Hb.q)(bb)) continue;
-        const Lb = null === (Vb = Yb) || void 0 === Vb ? void 0 : Vb.next;
-        (!Lb || (0, Hb.f)(bb, Lb) < 0) && (Yb = Sb)
-      }
-      return null !== (Lb = null === (Qb = Yb) || void 0 === Qb ? void 0 : Qb.key) && void 0 !== Lb ? Lb : null
-    }
-
-    function ab(bb, Lb) {
-      var Qb, Yb, Vb, Sb, rb;
-      let mb = null;
-      for (const Hb of Lb) {
-        const bb = fb(Hb);
-        null !== bb && (null === mb || bb > mb.at) && (mb = {
-          key: Hb.key,
-          at: bb
-        })
-      }
-      if (mb) return mb.key;
-      const Ab = null === (Qb = Lb[0]) || void 0 === Qb ? void 0 : Qb.face.scope,
-        Fb = void 0 !== Ab && bb.scopes.includes(Ab) ? ib(Lb) : null;
-      if (null !== Fb) return Fb;
-      const wb = null !== (Yb = null !== (Vb = null !== (Sb = Lb.find((bb => {
-        let {
-          next: Lb
-        } = bb;
-        return null !== Lb && (0, Hb.q)(Lb)
-      }))) && void 0 !== Sb ? Sb : Lb.find((bb => {
-        let {
-          next: Lb
-        } = bb;
-        return null !== Lb && !Lb.hidden
-      }))) && void 0 !== Vb ? Vb : Lb.find((bb => {
-        let {
-          next: Lb
-        } = bb;
-        return null !== Lb
-      }))) && void 0 !== Yb ? Yb : Lb[0];
-      return null !== (rb = null === wb || void 0 === wb ? void 0 : wb.key) && void 0 !== rb ? rb : null
-    }
-  },
-  45064: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Fb,
-      d: () => mb,
-      e: () => Xb
-    });
-    var Yb = Qb(73),
-      Vb = Qb(45032);
-
-    function Hb(bb) {
-      let {
-        achRarities: Lb
-      } = bb;
-      return new Map(Object.entries(Lb).map((bb => {
-        let [Lb, {
-          achPercent: Qb,
-          achTier: Yb
-        }] = bb;
-        return [Lb, {
-          percent: Qb,
-          tier: Yb
-        }]
-      })))
-    }
-    var Sb = Qb(1868),
-      rb = Qb(1403),
-      fb = Qb(23);
-
-    function mb() {
-      const [bb, Lb] = (0, Yb.useState)((() => Vb.achievementClientState.getSnapshot()));
-      return (0, Yb.useEffect)((() => (Lb(Vb.achievementClientState.getSnapshot()), Vb.achievementClientState.subscribe((() => {
-        Lb(Vb.achievementClientState.getSnapshot())
-      })))), []), bb
-    }
-    const Ab = new class {
-      constructor(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = bb, this.now = Lb, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
-      }
-      get() {
-        return this.rarities
-      }
-      subscribe(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
-        }
-      }
-      load() {
-        const bb = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && bb - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = bb, this.fetchRarities().then((bb => {
-          this.mocked || this.set(Hb(bb))
-        }), (bb => {
-          console.error("Failed to load achievement rarities", bb)
-        })).finally((() => {
-          this.fetching = !1
-        })))
-      }
-      setMock(bb) {
-        this.mocked = !0, this.set(Hb(bb))
-      }
-      set(bb) {
-        this.rarities = bb;
-        for (const Lb of this.listeners) Lb()
-      }
-    }((async () => Sb.c.makeSocialApiRequest("/social/get-achievement-rarity", await rb.userContextManager.getCurrentUserContext())));
-
-    function Fb() {
-      const [bb, Lb] = (0, Yb.useState)((() => Ab.get()));
-      return (0, Yb.useEffect)((() => (Ab.load(), Lb(Ab.get()), Ab.subscribe((() => {
-        Lb(Ab.get())
-      })))), []), bb
-    }
-    const wb = (0, Yb.createContext)(null);
-
-    function Xb() {
-      const bb = (0, Yb.useContext)(wb),
-        {
-          gameState: Lb
-        } = (0, fb.m)(["gameState"]),
-        {
-          hasRecord: Qb
-        } = mb();
-      return null !== bb && void 0 !== bb ? bb : "inGame" === Lb && Qb
-    }
-  },
-  45099: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Fb,
-      h: () => Tb,
-      i: () => Nb,
-      j: () => ab,
-      m: () => ib,
-      o: () => kb,
-      p: () => sb
-    });
-    var Yb = Qb(73),
-      Vb = Qb(39650),
-      Hb = Qb(45074),
-      Sb = Qb(39669),
-      rb = Qb(45078);
-    const fb = 6e4,
-      mb = 60 * fb,
-      Ab = 24 * mb;
-
-    function Fb(bb, Lb) {
-      const Qb = bb - Lb;
-      return Qb <= 0 ? null : Qb >= Ab ? {
-        unit: "days",
-        count: Math.floor(Qb / Ab)
-      } : Qb >= mb ? {
-        unit: "hours",
-        count: Math.floor(Qb / mb)
-      } : {
-        unit: "minutes",
-        count: Math.max(1, Math.floor(Qb / fb))
-      }
-    }
-
-    function wb(bb) {
-      let {
-        retiresAt: Lb
-      } = bb;
-      return void 0 === Lb ? null : Date.parse(Lb)
-    }
-
-    function Xb(bb) {
-      return bb.retiresUnannounced ? null : wb(bb)
-    }
-
-    function Gb(bb, Lb) {
-      return (0, Vb.hb)(bb, Lb) ? null : Xb(bb)
-    }
-
-    function Tb(bb, Lb) {
-      let Qb = null;
-      for (const Yb of bb.tiers) {
-        const bb = null === Yb.unlockedAt ? Gb(Yb.definition, Lb) : null;
-        null !== bb && (null === Qb || bb < Qb) && (Qb = bb)
-      }
-      return Qb
-    }
-
-    function kb(bb) {
-      const Lb = Object.values(bb.achievements).map((bb => {
-        var Lb;
-        return null !== (Lb = Xb(bb)) && void 0 !== Lb ? Lb : Number.NaN
+        t: UP
+      } = (0, zP.A)(), {
+        clientEscMenuOptions: sJ
+      } = (0, pP.q)(["clientEscMenuOptions"]), lJ = (0, AP.useRef)(null), wJ = (0, AP.useRef)(null), IJ = (0, AP.useRef)(null), gJ = (0, xP.b)(lJ), [jJ, vJ] = (0, AP.useState)(!1), [yJ, zJ] = (0, AP.useState)(!1), [pJ, xJ] = (0, AP.useState)(!0), LJ = (0, AP.useRef)(!1), [HJ, ZJ] = (0, AP.useState)(!1), nJ = yJ || !pJ && HJ, [DJ, TJ] = (0, AP.useState)(!1), [hJ, aJ] = (0, AP.useState)(!0), [YJ, iJ] = (0, AP.useState)(null), WJ = kP.min, [mJ, OJ] = (0, AP.useState)(WJ);
+      mJ[0] === WJ[0] && mJ[1] === WJ[1] && mJ[2] === WJ[2] || (OJ(WJ), null !== YJ && iJ({
+        ...YJ,
+        position: SJ(YJ.position, SJ(mJ, GJ(WJ, -1)))
       }));
-      return Lb.length > 0 && !Number.isNaN(Lb[0]) && Lb.every((bb => bb === Lb[0])) ? Lb[0] : null
-    }
-
-    function ib(bb) {
-      if (void 0 === bb.retiresAt || bb.retiresUnannounced) return null;
-      const Lb = void 0 === bb.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(bb.addedAt);
-      return Math.max(Lb, Date.parse(bb.retiresAt) - Ab)
-    }
-
-    function ab(bb, Lb, Qb, Yb) {
-      let {
-        definition: Hb,
-        unlockedAt: rb
-      } = Qb;
-      const fb = null === rb ? Gb(Hb, Yb) : null,
-        mb = null === fb ? null : Fb(fb, Yb);
-      if (null !== mb) return (0, Sb.p)(bb, Lb, mb);
-      if (Hb.retiresUnannounced || !(0, Vb.hb)(Hb, Yb)) return null;
-      const Ab = ib(Hb);
-      return null === Ab ? bb("achievements:limitedTime") : bb("achievements:limitedTimeOn", {
-        date: (0, Sb.f)(Lb, Ab)
+      const rJ = (0, AP.useMemo)((() => function(PP) {
+          return [PP.max[0] - PP.min[0] + 1, PP.max[1] - PP.min[1] + 1, PP.max[2] - PP.min[2] + 1]
+        }(kP)), [kP]),
+        XJ = (0, AP.useMemo)((() => function(PP, JP) {
+          const RP = [],
+            AP = [];
+          for (const [fP, sP] of Object.entries(PP.frequencies)) {
+            const PP = Number(fP);
+            for (const [fP, SP] of Object.entries(sP)) {
+              const sP = Number(fP);
+              for (const [fP, GP] of Object.entries(SP)) GP <= 0 || (RP.push(PP - JP[0], sP - JP[1], Number(fP) - JP[2]), AP.push(GP))
+            }
+          }
+          return {
+            positions: Int32Array.from(RP),
+            values: Float64Array.from(AP),
+            count: AP.length
+          }
+        }(JP, WJ)), [JP, WJ]),
+        oJ = aP * sJ.cameraFOV / 100,
+        NJ = gJ.height > 0 ? gJ.width / gJ.height : 1,
+        cJ = (0, AP.useMemo)((() => function(PP, JP) {
+          return {
+            min: [PP.min[0] - JP[0], PP.min[1] - JP[1], PP.min[2] - JP[2]],
+            max: [PP.max[0] - JP[0] + 1, PP.max[1] - JP[1] + 1, PP.max[2] - JP[2] + 1]
+          }
+        }(qP, WJ)), [qP, WJ]),
+        FJ = RJ(cJ, NJ, oJ),
+        kJ = null !== YJ && void 0 !== YJ ? YJ : FJ,
+        qJ = (0, AP.useRef)({
+          fittedView: FJ,
+          fieldOfView: oJ,
+          mouseSensitivity: sJ.mouseSensitivity,
+          canLock: pJ
+        });
+      qJ.current = {
+        fittedView: FJ,
+        fieldOfView: oJ,
+        mouseSensitivity: sJ.mouseSensitivity,
+        canLock: pJ
+      };
+      const eJ = (0, AP.useMemo)((() => {
+          if (!nJ) return null;
+          const PP = (PP, RP, AP) => {
+              var fP, sP, SP;
+              return null !== (fP = null === (sP = JP.frequencies[PP + WJ[0]]) || void 0 === sP || null === (SP = sP[RP + WJ[1]]) || void 0 === SP ? void 0 : SP[AP + WJ[2]]) && void 0 !== fP ? fP : 0
+            },
+            AP = function(PP, JP, RP, AP) {
+              let fP = 0,
+                sP = 1 / 0;
+              for (const gP of [0, 1, 2]) {
+                if (0 === JP[gP]) {
+                  if (PP[gP] < 0 || PP[gP] > RP[gP]) return null;
+                  continue
+                }
+                const AP = (0 - PP[gP]) / JP[gP],
+                  SP = (RP[gP] - PP[gP]) / JP[gP];
+                fP = Math.max(fP, Math.min(AP, SP)), sP = Math.min(sP, Math.max(AP, SP))
+              }
+              if (fP > sP) return null;
+              const SP = [0, 1, 2].map((AP => Math.min(RP[AP] - 1, Math.max(0, Math.floor(PP[AP] + JP[AP] * fP))))),
+                GP = [0, 1, 2].map((PP => Math.sign(JP[PP]))),
+                lP = [0, 1, 2].map((RP => {
+                  if (0 === GP[RP]) return 1 / 0;
+                  return ((GP[RP] > 0 ? SP[RP] + 1 : SP[RP]) - PP[RP]) / JP[RP]
+                })),
+                wP = [0, 1, 2].map((PP => 0 === GP[PP] ? 1 / 0 : Math.abs(1 / JP[PP])));
+              let IP = null;
+              for (;;) {
+                const PP = AP(SP[0], SP[1], SP[2]);
+                if (PP >= 1) return SP;
+                PP > 0 && (IP = [SP[0], SP[1], SP[2]]);
+                const JP = lP[0] < lP[1] ? lP[0] < lP[2] ? 0 : 2 : lP[1] < lP[2] ? 1 : 2;
+                if (lP[JP] > sP) return IP;
+                if (SP[JP] += GP[JP], lP[JP] += wP[JP], SP[JP] < 0 || SP[JP] >= RP[JP]) return IP
+              }
+            }(kJ.position, PJ(kJ), rJ, ((JP, AP, fP) => (0, ZP.w)(PP(JP, AP, fP), RP, XP)));
+          return null === AP ? null : {
+            x: AP[0] + WJ[0],
+            y: AP[1] + WJ[1],
+            z: AP[2] + WJ[2],
+            value: PP(AP[0], AP[1], AP[2])
+          }
+        }), [nJ, JP, WJ, kJ, rJ, RP, XP]),
+        {
+          keyHandlers: dJ
+        } = (0, nP.h)({
+          isEnabled: nJ,
+          claimedKeyCodes: OP,
+          kj: PP => {
+            iJ((JP => function(PP, JP) {
+              const RP = [Math.sin(PP.heading), 0, Math.cos(PP.heading)],
+                AP = SJ(SJ(GJ(RP, JP.forward), GJ(JJ(PP.heading), JP.right)), [0, JP.up, 0]);
+              return {
+                ...PP,
+                position: SJ(PP.position, AP)
+              }
+            }(null !== JP && void 0 !== JP ? JP : qJ.current.fittedView, PP)))
+          },
+          onZoomChange: TJ
+        });
+      (0, AP.useEffect)((() => {
+        const PP = wJ.current;
+        if (!PP) return;
+        let JP;
+        try {
+          JP = function(PP, JP) {
+            const RP = new fP.c(PP, !0, {
+                stencil: !1
+              }, !0),
+              AP = new sP.b(RP),
+              [vP, yP, zP] = ZP.M;
+            AP.clearColor = new wP.c(vP / 255, yP / 255, zP / 255, 1);
+            const pP = new SP.c("Heatmap3DCamera", IP.Cy.Zero(), AP);
+            pP.fov = JP, pP.minZ = .05;
+            const xP = new GP.c("Heatmap3DLight", new IP.Cy(.4, 1, -.6), AP);
+            xP.diffuse = wP.Color3.White(), xP.groundColor = wP.Color3.Black(), xP.specular = wP.Color3.Black();
+            const LP = new lP.StandardMaterial("Heatmap3DCellMaterial", AP);
+            LP.diffuseColor = new wP.Color3(.4, .4, .4), LP.emissiveColor = new wP.Color3(.62, .62, .62), LP.specularColor = wP.Color3.Black();
+            const HP = (0, gP.d)("Heatmap3DCells", {
+              size: 1
+            }, AP);
+            HP.material = LP, HP.sp = !1, HP.Qy = !0, HP.isVisible = !1;
+            const nP = (0, gP.d)("Heatmap3DTranslucentCells", {
+              size: 1
+            }, AP);
+            nP.material = LP, nP.hasVertexAlpha = !0, nP.sp = !1, nP.Qy = !0, nP.isVisible = !1;
+            const DP = new lP.StandardMaterial("Heatmap3DSchematicMaterial", AP);
+            DP.diffuseColor = new wP.Color3(.6, .6, .6), DP.emissiveColor = new wP.Color3(.4, .4, .4), DP.specularColor = wP.Color3.Black();
+            const TP = (0, gP.d)("Heatmap3DSchematicBlocks", {
+              size: 1
+            }, AP);
+            TP.material = DP, TP.sp = !1, TP.Qy = !0, TP.isVisible = !1;
+            const hP = (0, jP.c)("Heatmap3DTarget", {
+              lines: uP([-.52, -.52, -.52], [.52, .52, .52])
+            }, AP);
+            return hP.color = new wP.Color3(.06, .14, .23), hP.renderingGroupId = 1, hP.sp = !1, hP.isVisible = !1, {
+              engine: RP,
+              Rp: AP,
+              camera: pP,
+              cells: HP,
+              translucentCells: nP,
+              translucent: {
+                pp: new Float32Array(0),
+                colours: new Float32Array(0),
+                count: 0
+              },
+              translucentSortedFrom: null,
+              schematicBlocks: TP,
+              targetOutline: hP,
+              chunkGrid: null,
+              chunkGridCentre: null,
+              chunkGridOrigin: null,
+              targetFieldOfView: JP,
+              needsRender: !0
+            }
+          }(PP, qJ.current.fieldOfView)
+        } catch (RP) {
+          return console.error("Failed to start the 3D heatmap", RP), void vJ(!0)
+        }
+        return IJ.current = JP, JP.engine.runRenderLoop((() => {
+          const PP = JP.camera;
+          PP.fov !== JP.targetFieldOfView && (PP.fov += (JP.targetFieldOfView - PP.fov) * (PP.fov > JP.targetFieldOfView ? .3 : .2), Math.abs(JP.targetFieldOfView - PP.fov) < 5e-4 && (PP.fov = JP.targetFieldOfView), JP.needsRender = !0), JP.needsRender && (JP.Rp.render(), JP.needsRender = !JP.Rp.isReady() || !JP.engine.areAllEffectsReady())
+        })), () => {
+          IJ.current = null, JP.engine.dispose()
+        }
+      }), []), (0, AP.useEffect)((() => {
+        const PP = wJ.current;
+        if (!PP) return;
+        const JP = () => {
+            LJ.current = !1, zJ(document.pointerLockElement === PP)
+          },
+          RP = () => {
+            LJ.current && (LJ.current = !1, xJ(!1))
+          },
+          AP = JP => {
+            const RP = !qJ.current.canLock && document.activeElement === PP && 0 !== (1 & JP.buttons);
+            if (document.pointerLockElement !== PP && !RP) return;
+            const AP = qJ.current.mouseSensitivity * TP.d;
+            iJ((PP => function(PP, JP, RP) {
+              const AP = 2 * Math.PI;
+              return {
+                ...PP,
+                heading: ((PP.heading + JP) % AP + AP) % AP,
+                pitch: Math.max(-FP, Math.min(FP, PP.pitch + RP))
+              }
+            }(null !== PP && void 0 !== PP ? PP : qJ.current.fittedView, JP.movementX * AP, JP.movementY * AP)))
+          };
+        return document.addEventListener("pointerlockchange", JP), document.addEventListener("pointerlockerror", RP), document.addEventListener("pointermove", AP), () => {
+          document.removeEventListener("pointerlockchange", JP), document.removeEventListener("pointerlockerror", RP), document.removeEventListener("pointermove", AP), document.pointerLockElement === PP && (0, DP.d)()
+        }
+      }), []), (0, AP.useEffect)((() => {
+        const PP = IJ.current;
+        null !== PP && 0 !== gJ.width && 0 !== gJ.height && (PP.engine.resize(), PP.needsRender = !0)
+      }), [gJ.width, gJ.height]), (0, AP.useEffect)((() => {
+        const PP = IJ.current;
+        null !== PP && (PP.targetFieldOfView = oJ * (DJ ? YP : 1))
+      }), [oJ, DJ]), (0, AP.useEffect)((() => {
+        const PP = IJ.current;
+        null !== PP && function(PP, JP, RP, AP) {
+          const fP = [],
+            sP = [],
+            SP = [],
+            GP = [];
+          for (let lP = 0; lP < JP.count; lP++) {
+            const PP = JP.values[lP],
+              wP = (0, ZP.w)(PP, RP, AP);
+            if (wP <= 0) continue;
+            const [IP, gP, jP] = (0, ZP.m)((0, ZP.F)(PP, RP)), vP = wP >= 1;
+            (vP ? fP : SP).push(JP.positions[3 * lP] + .5, JP.positions[3 * lP + 1] + .5, JP.positions[3 * lP + 2] + .5), (vP ? sP : GP).push(IP / 255, gP / 255, jP / 255, wP)
+          }
+          VP(PP.cells, Float32Array.from(fP), Float32Array.from(sP), sP.length / 4), PP.translucent = {
+            pp: Float32Array.from(SP),
+            colours: Float32Array.from(GP),
+            count: GP.length / 4
+          }, PP.translucentSortedFrom = null, EP(PP), PP.needsRender = !0
+        }(PP, XJ, RP, XP)
+      }), [XJ, RP, XP]), (0, AP.useEffect)((() => {
+        const PP = IJ.current;
+        null !== PP && function(PP, JP) {
+          PP.chunkGridOrigin = JP, PP.chunkGridCentre = null, bP(PP)
+        }(PP, kP.min)
+      }), [kP]), (0, AP.useEffect)((() => {
+        const PP = IJ.current;
+        null !== PP && function(PP, JP, RP) {
+          const AP = [],
+            fP = [];
+          if (null !== JP) {
+            const {
+              positions: PP,
+              colours: sP,
+              count: SP
+            } = JP.surface;
+            for (let JP = 0; JP < SP; JP++) {
+              const SP = [PP[3 * JP], PP[3 * JP + 1], PP[3 * JP + 2]];
+              [0, 1, 2].every((PP => SP[PP] >= RP.min[PP] - rP && SP[PP] <= RP.max[PP] + rP)) && (AP.push(SP[0] - RP.min[0] + .5, SP[1] - RP.min[1] + .5, SP[2] - RP.min[2] + .5), fP.push(sP[3 * JP] / 255, sP[3 * JP + 1] / 255, sP[3 * JP + 2] / 255, 1))
+            }
+          }
+          VP(PP.schematicBlocks, Float32Array.from(AP), Float32Array.from(fP), fP.length / 4), PP.needsRender = !0
+        }(PP, eP, kP)
+      }), [eP, kP]), (0, AP.useEffect)((() => {
+        const PP = IJ.current;
+        null !== PP && null !== PP.chunkGrid && (PP.chunkGrid.isVisible = hJ, PP.needsRender = !0)
+      }), [hJ, kP]), (0, AP.useEffect)((() => {
+        const PP = IJ.current;
+        null !== PP && function(PP, JP, RP) {
+          const {
+            camera: AP
+          } = PP;
+          AP.position.set(JP.position[0], JP.position[1], JP.position[2]), AP.rotation.set(JP.pitch, JP.heading, 0);
+          const fP = (oP + 1) * yP.d.hg * Math.sqrt(3);
+          AP.maxZ = Math.max(fP, Math.hypot(...SJ(JP.position, GJ(fJ({
+            min: [0, 0, 0],
+            max: RP
+          }), -1))) + 2 * Math.hypot(...RP)), bP(PP), EP(PP), PP.needsRender = !0
+        }(PP, kJ, rJ)
+      }), [kJ, rJ]), (0, AP.useEffect)((() => {
+        const PP = IJ.current;
+        null !== PP && (PP.targetOutline.isVisible = null !== eJ, null !== eJ && PP.targetOutline.position.set(eJ.x - WJ[0] + .5, eJ.y - WJ[1] + .5, eJ.z - WJ[2] + .5), PP.needsRender = !0)
+      }), [eJ, WJ]);
+      return (0, hP.jsxs)("div", {
+        className: "StudioHeatmapMap StudioHeatmap3D",
+        ref: lJ,
+        children: [(0, hP.jsx)("canvas", {
+          className: "StudioHeatmapMapCanvas",
+          ref: wJ,
+          style: {
+            width: `${gJ.width}px`,
+            height: `${gJ.height}px`
+          },
+          tabIndex: 0,
+          "aria-label": UP("3D heatmap"),
+          onClick: () => {
+            const PP = wJ.current;
+            if (null === PP) return;
+            if (PP.focus({
+                preventScroll: !0
+              }), yJ || !pJ) return;
+            const JP = PP.requestPointerLock();
+            JP instanceof Promise ? JP.catch((PP => {
+              PP instanceof DOMException && ("WrongDocumentError" === PP.name || "NotSupportedError" === PP.name) && xJ(!1)
+            })) : LJ.current = !0
+          },
+          ...dJ,
+          onKeyDown: PP => {
+            if (nJ && iP.has(PP.code)) return PP.preventDefault(), void(() => {
+              const PP = wJ.current;
+              null !== PP && document.pointerLockElement === PP ? (0, DP.d)() : null === PP || void 0 === PP || PP.blur()
+            })();
+            const JP = WP[PP.code];
+            return nJ && void 0 !== JP ? (PP.preventDefault(), void KP(JP)) : nJ && (0, nP.e)("replayPlayPause", PP.code) && !(0, nP.e)("Zoom", PP.code) ? (PP.preventDefault(), void(PP.repeat || QP())) : nJ && PP.code === mP ? (PP.preventDefault(), void BP()) : nJ && PP.code === cP ? (PP.preventDefault(), void iJ(null)) : nJ && PP.code === NP ? (PP.preventDefault(), void aJ((PP => !PP))) : void dJ.onKeyDown(PP)
+          },
+          onFocus: () => {
+            ZJ(!0)
+          },
+          onBlur: () => {
+            ZJ(!1), dJ.onBlur()
+          }
+        }), jJ && (0, hP.jsx)("div", {
+          className: "StudioHeatmap3DUnavailable SmallTextLight",
+          children: UP("3D view isn't available in this browser.")
+        }), nJ && (0, hP.jsx)("div", {
+          className: "StudioHeatmap3DCrosshair"
+        }), (0, hP.jsx)("div", {
+          className: "StudioHeatmap3DCoordinates SmallTextLight",
+          children: kJ.position.map(((PP, JP) => (PP + WJ[JP]).toFixed(2))).join(" ")
+        }), hJ && (0, hP.jsx)(tP, {
+          heading: kJ.heading,
+          pitch: kJ.pitch,
+          onViewFrom: PP => {
+            const JP = GJ(PP, -1),
+              RP = 0 === JP[1] ? {
+                heading: Math.atan2(JP[0], JP[2]),
+                pitch: 0
+              } : {
+                heading: kJ.heading,
+                pitch: JP[1] < 0 ? FP : -FP
+              };
+            iJ(RJ(cJ, NJ, oJ, RP))
+          },
+          onTurn: (PP, JP) => {
+            iJ((RP => function(PP, JP, RP, AP) {
+              return AJ(PP, JP, {
+                heading: PP.heading + RP * CP,
+                pitch: Math.max(-FP, Math.min(FP, PP.pitch + AP * CP))
+              })
+            }(null !== RP && void 0 !== RP ? RP : qJ.current.fittedView, fJ(cJ), PP, JP)))
+          },
+          onFlip: () => {
+            iJ((PP => function(PP, JP) {
+              return AJ(PP, JP, {
+                heading: PP.heading + Math.PI,
+                pitch: -PP.pitch
+              })
+            }(null !== PP && void 0 !== PP ? PP : qJ.current.fittedView, fJ(cJ))))
+          }
+        }), null !== eJ && (0, hP.jsx)("div", {
+          className: "StudioHeatmapMapReadout SmallTextLight",
+          children: null === MP ? UP("studio:heatmapBlockReadout", {
+            x: eJ.x,
+            y: eJ.y,
+            z: eJ.z,
+            count: (0, vP.X)(eJ.value)
+          }) : MP(eJ.x, eJ.y, eJ.z, eJ.value)
+        }), (0, hP.jsxs)("div", {
+          className: "StudioHeatmapMapControls",
+          children: [dP, (0, hP.jsx)(LP.O, {
+            active: null === YJ,
+            onClick: () => {
+              iJ(null)
+            },
+            children: (0, hP.jsx)(HP.b, {
+              name: "eye"
+            })
+          })]
+        })]
       })
     }
 
-    function lb(bb, Lb, Qb) {
-      const Yb = Object.keys(Lb.achievements).filter((bb => {
-          const Yb = Lb.achievements[bb];
-          return (0, Vb.hb)(Yb, Qb) && !(0, rb.o)(Yb, Lb, Qb)
-        })).map((Qb => (0, rb.i)(bb, Lb, Qb))).filter((bb => null !== bb.unlockedAt)),
-        Sb = Object.keys(Lb.counters).map((bb => ({
-          counter: bb,
-          ids: (0, Vb.N)(Lb, bb)
-        })));
-      return (0, Hb.e)(Yb, Sb)
-    }
-
-    function Nb(bb, Lb) {
-      const Qb = [],
-        Yb = [];
-      for (const Vb of bb.shown.sets) {
-        const Sb = lb(bb, Vb, Lb);
-        0 !== Sb.length && ((0, Hb.t)(Vb, Lb) ? Qb.push(...Sb) : Yb.push({
-          set: Vb,
-          badges: Sb
-        }))
-      }
-      return Qb.length > 0 ? [{
-        set: null,
-        badges: Qb
-      }, ...Yb] : Yb
-    }
-
-    function sb(bb) {
-      const [Lb, Qb] = (0, Yb.useState)(Date.now);
-      let Hb = Number.POSITIVE_INFINITY;
-      for (const Yb of bb)
-        for (const bb of Object.values(Yb.achievements)) {
-          const Qb = (0, Vb.hb)(bb, Lb) ? null : wb(bb);
-          Hb = Math.min(Hb, null !== Qb && void 0 !== Qb ? Qb : Number.POSITIVE_INFINITY)
+    function tP(PP) {
+      let {
+        heading: JP,
+        pitch: RP,
+        onViewFrom: fP,
+        onTurn: sP,
+        onFlip: SP
+      } = PP;
+      const {
+        t: GP
+      } = (0, zP.A)(), lP = (0, AP.useRef)(null), wP = PJ({
+        heading: JP,
+        pitch: RP
+      }), IP = JJ(JP), gP = wJ(wP, IP), jP = KP + BP + 2, vP = dP.flatMap((PP => [1, -1].map((JP => {
+        const RP = GJ(PP.direction, JP);
+        return {
+          ...PP,
+          sign: JP,
+          direction: RP,
+          endX: jP + lJ(RP, IP) * KP,
+          endY: jP - lJ(RP, gP) * KP,
+          depth: lJ(RP, wP)
         }
-      return (0, Yb.useEffect)((() => {
-        if (Hb === Number.POSITIVE_INFINITY) return;
-        const bb = setTimeout((() => {
-          Qb(Date.now())
-        }), Math.min(fb, Hb - Lb));
-        return () => {
-          clearTimeout(bb)
-        }
-      }), [Lb, Hb]), Lb
-    }
-  },
-  45078: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Xb,
-      f: () => xb,
-      g: () => kb,
-      i: () => wb,
-      l: () => Tb,
-      m: () => ab,
-      n: () => Gb,
-      o: () => ib,
-      q: () => sb,
-      r: () => lb,
-      t: () => Pb
-    });
-    var Yb = Qb(134),
-      Vb = Qb(39650),
-      Hb = Qb(39660),
-      Sb = Qb(39652),
-      rb = Qb(45049),
-      fb = Qb(39705);
-    const mb = new Map;
-
-    function Ab(bb) {
-      let Lb = mb.get(bb);
-      if (!Lb) {
-        Lb = new Map;
-        for (const Qb of (0, Vb.W)(bb)) Qb.ids.forEach(((bb, Yb) => {
-          Lb.set(bb, {
-            index: Yb + 1,
-            count: Qb.ids.length
+      })))).sort(((PP, JP) => JP.depth - PP.depth));
+      return (0, hP.jsxs)("svg", {
+        className: "StudioHeatmap3DGizmo",
+        width: 2 * jP,
+        height: 2 * jP,
+        "aria-hidden": !0,
+        onPointerDown: PP => {
+          var JP, RP;
+          PP.currentTarget.setPointerCapture(PP.pointerId);
+          const AP = PP.target,
+            fP = AP.getAttribute("data-end");
+          lP.current = {
+            pointerId: PP.pointerId,
+            x: PP.clientX,
+            y: PP.clientY,
+            travel: 0,
+            side: null === fP ? null : null !== (JP = null === (RP = vP[Number(fP)]) || void 0 === RP ? void 0 : RP.direction) && void 0 !== JP ? JP : null,
+            isOnMiddle: AP.hasAttribute("data-middle")
+          }
+        },
+        onPointerMove: PP => {
+          const JP = lP.current;
+          if (null === JP || JP.pointerId !== PP.pointerId) return;
+          const RP = PP.clientX - JP.x,
+            AP = PP.clientY - JP.y;
+          JP.x = PP.clientX, JP.y = PP.clientY, JP.travel += Math.abs(RP) + Math.abs(AP), JP.travel >= MP && sP(RP, AP)
+        },
+        onPointerUp: PP => {
+          const JP = lP.current;
+          lP.current = null, null === JP || JP.pointerId !== PP.pointerId || JP.travel >= MP || (null !== JP.side ? fP(JP.side) : JP.isOnMiddle && SP())
+        },
+        onPointerCancel: () => {
+          lP.current = null
+        },
+        children: [vP.map(((PP, JP) => {
+          const RP = PP.sign > 0;
+          return (0, hP.jsxs)("g", {
+            children: [(0, hP.jsx)("line", {
+              x1: jP,
+              y1: jP,
+              x2: PP.endX,
+              y2: PP.endY,
+              stroke: PP.colour,
+              strokeOpacity: RP ? 1 : .5,
+              strokeWidth: 2,
+              strokeLinecap: "round"
+            }), (0, hP.jsx)("circle", {
+              className: "StudioHeatmap3DGizmoEnd",
+              "data-end": JP,
+              cx: PP.endX,
+              cy: PP.endY,
+              r: RP ? BP : BP - 1,
+              fill: PP.colour,
+              fillOpacity: RP ? 1 : .3,
+              stroke: PP.colour,
+              strokeWidth: RP ? 0 : 1.5,
+              children: (0, hP.jsx)("title", {
+                children: `${GP("View from")} ${RP?"+":"\u2212"}${PP.name}`
+              })
+            }), RP && (0, hP.jsx)("text", {
+              pointerEvents: "none",
+              x: PP.endX,
+              y: PP.endY,
+              fill: "#151515",
+              fontSize: 9,
+              fontWeight: "bold",
+              textAnchor: "middle",
+              dominantBaseline: "central",
+              children: PP.name
+            })]
+          }, `${RP?"+":"-"}${PP.name}`)
+        })), (0, hP.jsx)("circle", {
+          className: "StudioHeatmap3DGizmoEnd",
+          "data-middle": !0,
+          cx: jP,
+          cy: jP,
+          r: QP,
+          fill: "#d0d0d0",
+          fillOpacity: .85,
+          children: (0, hP.jsx)("title", {
+            children: GP("View from the opposite side")
           })
-        }));
-        mb.set(bb, Lb)
-      }
-      return Lb
+        })]
+      })
     }
 
-    function Fb(bb, Lb) {
-      var Qb;
-      const Yb = null === (Qb = Lb.progress) || void 0 === Qb ? void 0 : Qb.counter;
-      return bb.scope === Vb.db && void 0 !== Yb && Vb.C.includes(Yb)
+    function bP(PP) {
+      var JP, RP, AP;
+      const {
+        chunkGridOrigin: fP,
+        camera: sP
+      } = PP;
+      if (null === fP) return;
+      const SP = [sP.position.x, sP.position.y, sP.position.z],
+        GP = [0, 2].map((PP => Math.floor((SP[PP] + fP[PP]) / yP.d.hg))),
+        lP = PP.chunkGridCentre;
+      if (null !== lP && lP.every(((PP, JP) => PP === GP[JP]))) return;
+      const gP = null === (JP = null === (RP = PP.chunkGrid) || void 0 === RP ? void 0 : RP.isVisible) || void 0 === JP || JP;
+      null === (AP = PP.chunkGrid) || void 0 === AP || AP.dispose();
+      const [vP, zP] = [0, 2].map(((PP, JP) => {
+        const RP = [];
+        for (let AP = GP[JP] - oP; AP <= GP[JP] + oP + 1; AP++) RP.push(AP * yP.d.hg - fP[PP]);
+        return RP
+      })), pP = -fP[1], xP = [];
+      for (const wP of zP) xP.push([new IP.Cy(vP[0], pP, wP), new IP.Cy(vP[vP.length - 1], pP, wP)]);
+      for (const wP of vP) xP.push([new IP.Cy(wP, pP, zP[0]), new IP.Cy(wP, pP, zP[zP.length - 1])]);
+      const LP = (0, jP.c)("Heatmap3DChunkGrid", {
+        lines: xP
+      }, PP.Rp);
+      LP.color = new wP.Color3(.45, .6, .78), LP.sp = !1, LP.isVisible = gP, PP.chunkGrid = LP, PP.chunkGridCentre = GP, PP.needsRender = !0
     }
 
-    function wb(bb, Lb, Qb) {
-      var rb, fb, mb, wb;
-      const Xb = Lb.achievements[Qb],
-        Gb = (0, Hb.g)(Lb.scope, Qb),
-        Tb = Object.hasOwn(bb.unlocks, Gb) ? bb.unlocks[Gb] : null,
-        kb = null !== Tb && !Object.hasOwn(bb.claims, Gb),
-        ib = null !== (rb = null === (fb = Xb.progress) || void 0 === fb ? void 0 : fb.target) && void 0 !== rb ? rb : 0,
-        ab = Xb.progress && (0, Hb.g)(Lb.scope, Xb.progress.counter),
-        lb = ab && Object.hasOwn(bb.counters, ab) ? bb.counters[ab] : 0,
-        Nb = void 0 !== bb.otherPlayer,
-        sb = !Nb && null === Tb && void 0 !== Xb.progress && ib > 1;
-      return {
-        key: Gb,
-        scope: Lb.scope,
-        id: Qb,
-        definition: Xb,
-        difficulty: (0, Vb.K)(Xb),
-        xp: (0, Vb._)(Xb),
-        unlockedAt: Tb,
-        undated: Nb && null !== Tb,
-        toClaim: kb,
-        claimableHere: kb && Sb.e.isClaimableIn(Gb, bb.rewardScopes),
-        reward: Sb.e.getReward(Gb),
-        progress: sb ? {
-          value: Math.min(lb, ib),
-          target: ib
-        } : null,
-        tier: null !== (mb = Ab(Lb).get(Qb)) && void 0 !== mb ? mb : null,
-        hidden: null === Tb && !0 === Xb.secret,
-        meta: Fb(Lb, Xb),
-        progressLimit: (0, Vb.P)(Lb, Xb),
-        companion: null === Tb ? null : null !== (wb = (0, Yb.b)(bb.companions, Gb)) && void 0 !== wb ? wb : null,
-        countsIn: (0, Vb.J)(Lb, Qb),
-        countsInMaxPerMinute: (0, Vb.R)(Lb, Xb)
-      }
-    }
-
-    function Xb(bb, Lb, Qb) {
-      var Vb, Hb;
-      const mb = (0, Yb.j)();
-      for (const Yb of Lb.achUnlocked) mb[Yb] = 0;
-      return {
-        hasRecord: !0,
-        releasedScopes: Qb,
-        shown: (0, rb.d)(Sb.e, Qb).shown,
-        scopes: [],
-        rewardScopes: [],
-        unlocks: mb,
-        claims: mb,
-        counters: (0, Yb.j)(),
-        xp: null !== (Vb = bb.achXp) && void 0 !== Vb ? Vb : 0,
-        level: (0, fb.g)(null !== (Hb = bb.achXp) && void 0 !== Hb ? Hb : 0),
-        unclaimed: [],
-        claimable: [],
-        showcase: bb.achShowcase,
-        creatorGames: [],
-        creatorSet: null,
-        companions: (0, Yb.j)(),
-        otherPlayer: {
-          secrets: Lb.achSecrets
+    function VP(PP, JP, RP, AP) {
+      PP.zAP("matrix", function(PP, JP) {
+        const RP = new Float32Array(16 * JP);
+        for (let AP = 0; AP < JP; AP++) {
+          const JP = 16 * AP;
+          RP[JP] = 1, RP[JP + 5] = 1, RP[JP + 10] = 1, RP[JP + 12] = PP[3 * AP], RP[JP + 13] = PP[3 * AP + 1], RP[JP + 14] = PP[3 * AP + 2], RP[JP + 15] = 1
         }
+        return RP
+      }(JP, AP), 16, !0), PP.zAP("color", RP, 4, !0), PP.isVisible = AP > 0
+    }
+
+    function EP(PP) {
+      const {
+        camera: JP,
+        translucent: RP
+      } = PP, AP = [JP.position.x, JP.position.y, JP.position.z], fP = PP.translucentSortedFrom;
+      if (null !== fP && Math.hypot(AP[0] - fP[0], AP[1] - fP[1], AP[2] - fP[2]) < XP) return;
+      PP.translucentSortedFrom = AP;
+      const sP = new Float64Array(RP.count),
+        SP = new Uint32Array(RP.count);
+      for (let wP = 0; wP < RP.count; wP++) {
+        const PP = RP.pp[3 * wP] - AP[0],
+          JP = RP.pp[3 * wP + 1] - AP[1],
+          fP = RP.pp[3 * wP + 2] - AP[2];
+        sP[wP] = PP * PP + JP * JP + fP * fP, SP[wP] = wP
+      }
+      SP.sort(((PP, JP) => sP[JP] - sP[PP]));
+      const GP = new Float32Array(3 * RP.count),
+        lP = new Float32Array(4 * RP.count);
+      SP.forEach(((PP, JP) => {
+        GP.set(RP.pp.subarray(3 * PP, 3 * PP + 3), 3 * JP), lP.set(RP.colours.subarray(4 * PP, 4 * PP + 4), 4 * JP)
+      })), VP(PP.translucentCells, GP, lP, RP.count), PP.needsRender = !0
+    }
+
+    function uP(PP, JP) {
+      const RP = (RP, AP, fP) => new IP.Cy(0 === RP ? PP[0] : JP[0], 0 === AP ? PP[1] : JP[1], 0 === fP ? PP[2] : JP[2]),
+        AP = [];
+      for (const fP of [0, 1])
+        for (const PP of [0, 1]) AP.push([RP(0, fP, PP), RP(1, fP, PP)], [RP(fP, 0, PP), RP(fP, 1, PP)], [RP(fP, PP, 0), RP(fP, PP, 1)]);
+      return AP
+    }
+
+    function PJ(PP) {
+      return [Math.sin(PP.heading) * Math.cos(PP.pitch), -Math.sin(PP.pitch), Math.cos(PP.heading) * Math.cos(PP.pitch)]
+    }
+
+    function JJ(PP) {
+      return [Math.cos(PP), 0, -Math.sin(PP)]
+    }
+
+    function RJ(PP, JP, RP) {
+      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: kP,
+        pitch: qP
+      };
+      const fP = [PP.max[0] - PP.min[0], PP.max[1] - PP.min[1], PP.max[2] - PP.min[2]],
+        sP = PJ(AP),
+        SP = JJ(AP.heading),
+        GP = wJ(sP, SP),
+        lP = Math.tan(RP / 2),
+        wP = lP * JP;
+      let IP = 1;
+      for (const gP of [-fP[0] / 2, fP[0] / 2])
+        for (const PP of [-fP[1] / 2, fP[1] / 2])
+          for (const JP of [-fP[2] / 2, fP[2] / 2]) {
+            const RP = [gP, PP, JP],
+              AP = lJ(RP, sP);
+            IP = Math.max(IP, Math.abs(lJ(RP, SP)) / wP - AP, Math.abs(lJ(RP, GP)) / lP - AP)
+          }
+      return {
+        position: SJ([PP.min[0] + fP[0] / 2, PP.min[1] + fP[1] / 2, PP.min[2] + fP[2] / 2], GJ(sP, -IP * eP)),
+        heading: AP.heading,
+        pitch: AP.pitch
       }
     }
 
-    function Gb(bb, Lb) {
-      var Qb, Vb, Hb;
-      return null !== (Qb = (0, Yb.b)(null !== (Vb = null === (Hb = bb.otherPlayer) || void 0 === Hb ? void 0 : Hb.secrets) && void 0 !== Vb ? Vb : {}, Lb)) && void 0 !== Qb ? Qb : 0
-    }
-
-    function Tb(bb) {
-      const Lb = new Map;
-      for (const {
-          definition: Yb
-        }
-        of bb) {
-        var Qb;
-        if (Yb.hint) Lb.set(Yb.hint, (null !== (Qb = Lb.get(Yb.hint)) && void 0 !== Qb ? Qb : 0) + 1)
-      }
-      return [...Lb]
-    }
-
-    function kb(bb, Lb) {
-      const Qb = (0, Hb.n)(Lb),
-        Yb = Qb && bb.shown.getAchievementSet(Qb.scope);
-      return Yb && Object.hasOwn(Yb.achievements, Qb.name) ? wb(bb, Yb, Qb.name) : null
-    }
-
-    function ib(bb, Lb, Qb) {
-      return !0 === bb.retiresUnannounced && (0, Vb.ab)(Lb, Qb).length > 0
-    }
-
-    function ab(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(Lb.achievements).map((Qb => wb(bb, Lb, Qb))).filter((bb => !(0, Vb.hb)(bb.definition, Qb) || null !== bb.unlockedAt))
-    }
-
-    function lb(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        Sb = 0,
-        rb = 0,
-        fb = 0;
-      const mb = (0, Vb.ab)(Lb, Qb);
-      for (const Yb of mb) {
-        const Qb = (0, Vb._)(Lb.achievements[Yb]);
-        fb += Qb;
-        const mb = (0, Hb.g)(Lb.scope, Yb);
-        Object.hasOwn(bb.unlocks, mb) && (Sb++, rb += Object.hasOwn(bb.claims, mb) ? Qb : 0)
-      }
-      return Sb = Math.min(mb.length, Sb + Gb(bb, Lb.scope)), {
-        scope: Lb.scope,
-        unlocked: Sb,
-        total: mb.length,
-        toClaim: bb.unclaimed.filter((bb => {
-          const Vb = (0, Hb.n)(bb);
-          if ((null === Vb || void 0 === Vb ? void 0 : Vb.scope) !== Lb.scope) return !1;
-          const Sb = (0, Yb.b)(Lb.achievements, Vb.name);
-          return mb.includes(Vb.name) || void 0 !== Sb && ib(Sb, Lb, Qb)
-        })).length,
-        earnedXp: rb,
-        totalXp: fb,
-        fraction: 0 === mb.length ? 0 : Sb / mb.length,
-        mastered: mb.length > 0 && Sb === mb.length
+    function AJ(PP, JP, RP) {
+      const AP = sJ(PP),
+        fP = sJ(RP),
+        sP = SJ(PP.position, GJ(JP, -1)),
+        SP = [0, 1, 2].reduce(((PP, JP) => SJ(PP, GJ(fP[JP], lJ(sP, AP[JP])))), [0, 0, 0]);
+      return {
+        position: SJ(JP, SP),
+        heading: RP.heading,
+        pitch: RP.pitch
       }
     }
 
-    function Nb(bb) {
-      return null === bb.progress ? 0 : bb.progress.value / bb.progress.target
+    function fJ(PP) {
+      return GJ(SJ(PP.min, PP.max), .5)
     }
 
-    function sb(bb) {
-      return null === bb.unlockedAt && !bb.hidden && !(0, Vb.hb)(bb.definition) && null !== bb.progress && bb.progress.value > 0
+    function sJ(PP) {
+      const JP = PJ(PP),
+        RP = JJ(PP.heading);
+      return [JP, RP, wJ(JP, RP)]
     }
 
-    function xb(bb, Lb) {
-      return Nb(Lb) - Nb(bb) || bb.xp - Lb.xp
+    function SJ(PP, JP) {
+      return [PP[0] + JP[0], PP[1] + JP[1], PP[2] + JP[2]]
     }
-    const zb = [
-      [10, "X"],
-      [9, "IX"],
-      [5, "V"],
-      [4, "IV"],
-      [1, "I"]
-    ];
 
-    function Pb(bb) {
-      let Lb = bb,
-        Qb = "";
-      for (const [Yb, Vb] of zb)
-        for (; Lb >= Yb;) Qb += Vb, Lb -= Yb;
-      return Qb
+    function GJ(PP, JP) {
+      return [PP[0] * JP, PP[1] * JP, PP[2] * JP]
+    }
+
+    function lJ(PP, JP) {
+      return PP[0] * JP[0] + PP[1] * JP[1] + PP[2] * JP[2]
+    }
+
+    function wJ(PP, JP) {
+      return [PP[1] * JP[2] - PP[2] * JP[1], PP[2] * JP[0] - PP[0] * JP[2], PP[0] * JP[1] - PP[1] * JP[0]]
     }
   },
-  40351: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      h: () => Yb,
-      l: () => rb
+  40548: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => AP,
+      d: () => fP,
+      f: () => yP,
+      j: () => vP,
+      k: () => GP,
+      l: () => pP,
+      m: () => jP,
+      o: () => wP,
+      r: () => xP,
+      t: () => IP,
+      u: () => lP,
+      y: () => gP
     });
-    const Yb = "Plugin|Achievements",
-      Vb = 8,
-      Hb = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const AP = Math.PI / 2 - .001,
+      fP = .0066 * Math.PI / 180,
+      sP = 2 * Math.PI,
+      SP = 1e-9;
 
-    function Sb(bb) {
-      return "object" === typeof bb && null !== bb && !Array.isArray(bb)
+    function GP(PP, JP) {
+      JP.heading = PP.heading, JP.pitch = PP.pitch
     }
 
-    function rb(bb) {
-      return Sb(bb) && Hb.includes(bb.achKind) ? bb : (console.warn("Ignored a malformed achievements message"), null)
+    function lP(PP, JP) {
+      const RP = JP - PP;
+      return RP - sP * Math.floor((RP + Math.PI) / sP)
     }
-  },
-  45118: () => {}
+
+    function wP(PP, JP, RP) {
+      return PP + lP(PP, JP) * RP
+    }
+
+    function IP(PP) {
+      if (!Number.isFinite(PP)) return PP;
+      const JP = PP - sP * Math.floor(PP / sP);
+      return JP < sP ? JP : 0
+    }
+
+    function gP(PP, JP) {
+      return PP + lP(PP, JP)
+    }
+
+    function jP(PP) {
+      return PP < .5 ? 4 * PP * PP * PP : 1 - (-2 * PP + 2) ** 3 / 2
+    }
+
+    function vP(PP) {
+      return Math.max(-AP, Math.min(AP, PP))
+    }
+
+    function yP(PP, JP, RP) {
+      const AP = Math.cos(JP);
+      return RP[0] = AP * Math.sin(PP), RP[1] = -Math.sin(JP), RP[2] = AP * Math.cos(PP), RP
+    }
+
+    function zP(PP, JP, RP, AP) {
+      const fP = Math.sqrt(PP * PP + RP * RP);
+      return fP < SP && Math.abs(JP) < SP || (fP >= SP && (AP.heading = Math.atan2(PP, RP)), AP.pitch = vP(Math.atan2(-JP, fP) + 0)), AP
+    }
+
+    function pP(PP, JP) {
+      return zP(PP[0], PP[1], PP[2], JP)
+    }
+
+    function xP(PP, JP, RP) {
+      return zP(JP[0] - PP[0], JP[1] - PP[1], JP[2] - PP[2], RP)
+    }
+  }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

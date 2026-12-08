@@ -1,115 +1,115 @@
 export const id = 58;
-export const ids = [58, 260];
+export const ids = [58, 261];
 export const modules = {
-  37058: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Tb,
-      h: () => Gb,
-      l: () => ib,
-      m: () => Sb,
-      n: () => rb,
-      p: () => Hb,
-      q: () => kb,
-      u: () => wb,
-      y: () => Xb,
-      C: () => fb,
-      G: () => Fb
+  37339: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => zP,
+      f: () => yP,
+      i: () => xP,
+      l: () => SP,
+      o: () => GP,
+      p: () => sP,
+      r: () => pP,
+      u: () => jP,
+      v: () => vP,
+      x: () => lP,
+      y: () => gP
     });
-    const Yb = 1179937895,
-      Vb = 1313821514;
-    class Hb extends Error {
-      constructor(bb) {
-        super(`GLB refused: it ${bb}`), this.reason = bb, this.name = "GlbRefused"
+    const AP = 1179937895,
+      fP = 1313821514;
+    class sP extends Error {
+      constructor(PP) {
+        super(`GLB refused: it ${PP}`), this.reason = PP, this.name = "GlbRefused"
       }
     }
-    class Sb extends Error {
-      constructor(bb) {
-        super(bb), this.name = "GlbError"
+    class SP extends Error {
+      constructor(PP) {
+        super(PP), this.name = "GlbError"
       }
     }
-    class rb extends Sb {
-      constructor(bb, Lb, Qb) {
-        super(`fetching ${bb} failed: ${0===Lb?Qb:`${Lb} ${Qb}`}`), this.status = Lb
+    class GP extends SP {
+      constructor(PP, JP, RP) {
+        super(`fetching ${PP} failed: ${0===JP?RP:`${JP} ${RP}`}`), this.status = JP
       }
     }
 
-    function fb(bb) {
-      return Reflect.get(bb, "scene")
+    function lP(PP) {
+      return Reflect.get(PP, "scene")
     }
-    const mb = 5130562,
-      Ab = "is not a binary glTF 2.0 file";
+    const wP = 5130562,
+      IP = "is not a binary glTF 2.0 file";
 
-    function Fb(bb) {
-      var Lb;
-      const Qb = bb instanceof Uint8Array ? bb : new Uint8Array(bb),
-        Sb = function(bb) {
-          const Lb = new DataView(bb.buffer, bb.byteOffset, bb.byteLength);
-          if (bb.byteLength < 20 || Lb.getUint32(0, !0) !== Yb || 2 !== Lb.getUint32(4, !0)) return null;
-          const Qb = Math.min(Lb.getUint32(8, !0), bb.byteLength),
-            Hb = Lb.getUint32(12, !0);
-          if (Lb.getUint32(16, !0) !== Vb || 20 + Hb > Qb) return null;
-          let Sb;
+    function gP(PP) {
+      var JP;
+      const RP = PP instanceof Uint8Array ? PP : new Uint8Array(PP),
+        SP = function(PP) {
+          const JP = new DataView(PP.buffer, PP.byteOffset, PP.byteLength);
+          if (PP.byteLength < 20 || JP.getUint32(0, !0) !== AP || 2 !== JP.getUint32(4, !0)) return null;
+          const RP = Math.min(JP.getUint32(8, !0), PP.byteLength),
+            sP = JP.getUint32(12, !0);
+          if (JP.getUint32(16, !0) !== fP || 20 + sP > RP) return null;
+          let SP;
           try {
-            Sb = JSON.parse((new TextDecoder).decode(bb.subarray(20, 20 + Hb)))
+            SP = JSON.parse((new TextDecoder).decode(PP.subarray(20, 20 + sP)))
           } catch {
             return null
           }
-          return "object" === typeof Sb && null !== Sb ? {
-            json: Sb,
-            jsonEnd: 20 + Hb,
-            length: Qb
+          return "object" === typeof SP && null !== SP ? {
+            json: SP,
+            jsonEnd: 20 + sP,
+            length: RP
           } : null
-        }(Qb);
-      if (null === Sb) throw new Hb(Ab);
-      const rb = Sb.json,
+        }(RP);
+      if (null === SP) throw new sP(IP);
+      const GP = SP.json,
         {
-          jsonEnd: fb,
-          length: Fb
-        } = Sb,
-        wb = new DataView(Qb.buffer, Qb.byteOffset, Qb.byteLength);
-      let Xb = -1,
-        Gb = 0;
-      for (let Yb = fb; Yb < Fb;) {
-        if (Yb + 8 > Fb) throw new Hb(Ab);
-        const bb = wb.getUint32(Yb, !0),
-          Lb = wb.getUint32(Yb + 4, !0);
-        if (Yb + 8 + bb > Fb || Lb === Vb || Lb === mb && -1 !== Xb) throw new Hb(Ab);
-        Lb === mb && (Xb = Yb + 8, Gb = bb), Yb += 8 + bb
+          jsonEnd: lP,
+          length: gP
+        } = SP,
+        jP = new DataView(RP.buffer, RP.byteOffset, RP.byteLength);
+      let vP = -1,
+        yP = 0;
+      for (let AP = lP; AP < gP;) {
+        if (AP + 8 > gP) throw new sP(IP);
+        const PP = jP.getUint32(AP, !0),
+          JP = jP.getUint32(AP + 4, !0);
+        if (AP + 8 + PP > gP || JP === fP || JP === wP && -1 !== vP) throw new sP(IP);
+        JP === wP && (vP = AP + 8, yP = PP), AP += 8 + PP
       }
-      let Tb = null;
-      const kb = null === (Lb = rb.buffers) || void 0 === Lb ? void 0 : Lb[0];
-      if (-1 !== Xb && kb && void 0 === kb.uri) {
-        if (!(kb.byteLength >= 0) || kb.byteLength > Gb) throw new Hb(Ab);
-        Tb = new Uint8Array(Qb.buffer, Qb.byteOffset + Xb, kb.byteLength)
+      let zP = null;
+      const pP = null === (JP = GP.buffers) || void 0 === JP ? void 0 : JP[0];
+      if (-1 !== vP && pP && void 0 === pP.uri) {
+        if (!(pP.byteLength >= 0) || pP.byteLength > yP) throw new sP(IP);
+        zP = new Uint8Array(RP.buffer, RP.byteOffset + vP, pP.byteLength)
       }
       return {
-        json: rb,
-        bin: Tb,
-        fileBytes: Qb.byteLength
+        json: GP,
+        bin: zP,
+        fileBytes: RP.byteLength
       }
     }
 
-    function wb(bb) {
-      const Lb = bb.slice(bb.indexOf(",") + 1),
-        Qb = Uint8Array.fromBase64;
-      if (Qb) return Qb(Lb).buffer;
-      const Yb = atob(Lb),
-        Vb = new Uint8Array(Yb.length);
-      for (let Hb = 0; Hb < Yb.length; Hb++) Vb[Hb] = Yb.charCodeAt(Hb);
-      return Vb.buffer
+    function jP(PP) {
+      const JP = PP.slice(PP.indexOf(",") + 1),
+        RP = Uint8Array.fromBase64;
+      if (RP) return RP(JP).buffer;
+      const AP = atob(JP),
+        fP = new Uint8Array(AP.length);
+      for (let sP = 0; sP < AP.length; sP++) fP[sP] = AP.charCodeAt(sP);
+      return fP.buffer
     }
-    async function Xb(bb) {
-      if (bb.startsWith("data:")) return wb(bb);
-      const Lb = await fetch(bb);
-      if (!Lb.ok) throw new rb(bb, Lb.status, Lb.statusText);
+    async function vP(PP) {
+      if (PP.startsWith("data:")) return jP(PP);
+      const JP = await fetch(PP);
+      if (!JP.ok) throw new GP(PP, JP.status, JP.statusText);
       try {
-        return await Lb.arrayBuffer()
-      } catch (Qb) {
-        if (Qb instanceof TypeError) throw new rb(bb, 0, `its download was cut off: ${Qb.message}`);
-        throw Qb
+        return await JP.arrayBuffer()
+      } catch (RP) {
+        if (RP instanceof TypeError) throw new GP(PP, 0, `its download was cut off: ${RP.message}`);
+        throw RP
       }
     }
-    const Gb = {
+    const yP = {
         5120: "i8",
         5121: "u8",
         5122: "i16",
@@ -117,7 +117,7 @@ export const modules = {
         5125: "u32",
         5126: "f32"
       },
-      Tb = {
+      zP = {
         5120: 1,
         5121: 1,
         5122: 2,
@@ -125,7 +125,7 @@ export const modules = {
         5125: 4,
         5126: 4
       },
-      kb = {
+      pP = {
         SCALAR: 1,
         VEC2: 2,
         VEC3: 3,
@@ -134,7 +134,7 @@ export const modules = {
         MAT3: 9,
         MAT4: 16
       },
-      ib = [
+      xP = [
         ["POSITION", "position"],
         ["NORMAL", "normal"],
         ["TANGENT", "tangent"],
@@ -147,291 +147,291 @@ export const modules = {
         ["COLOR_0", "color"]
       ]
   },
-  37042: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      packDisplayName: () => Tb,
-      packModelMessage: () => kb,
-      packModelSummary: () => ab,
-      refusedPackModels: () => ib
+  37331: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      packDisplayName: () => zP,
+      packModelMessage: () => pP,
+      packModelSummary: () => LP,
+      refusedPackModels: () => xP
     });
-    var Yb = Qb(37050),
-      Vb = Qb(37058);
-    const Hb = "DRACO",
-      Sb = 0,
-      rb = 1,
-      fb = 0,
-      mb = 1,
-      Ab = 32768;
+    var AP = RP(37337),
+      fP = RP(37339);
+    const sP = "DRACO",
+      SP = 0,
+      GP = 1,
+      lP = 0,
+      wP = 1,
+      IP = 32768;
 
-    function Fb(bb) {
-      const Lb = new DataView(bb.buffer, bb.byteOffset, bb.byteLength);
-      let Qb = 0;
-      const Yb = () => {
-          if (Qb >= bb.byteLength) throw new RangeError("past the stream");
-          return bb[Qb++]
+    function gP(PP) {
+      const JP = new DataView(PP.buffer, PP.byteOffset, PP.byteLength);
+      let RP = 0;
+      const AP = () => {
+          if (RP >= PP.byteLength) throw new RangeError("past the stream");
+          return PP[RP++]
         },
-        Vb = () => {
-          if (Qb + 4 > bb.byteLength) throw new RangeError("past the stream");
-          const Yb = Lb.getUint32(Qb, !0);
-          return Qb += 4, Yb
+        fP = () => {
+          if (RP + 4 > PP.byteLength) throw new RangeError("past the stream");
+          const AP = JP.getUint32(RP, !0);
+          return RP += 4, AP
         },
-        Fb = () => {
-          let bb = 0;
-          for (let Lb = 0; Lb < 35; Lb += 7) {
-            const Qb = Yb();
-            if (bb += (127 & Qb) * 2 ** Lb, 0 === (128 & Qb)) return bb
+        gP = () => {
+          let PP = 0;
+          for (let JP = 0; JP < 35; JP += 7) {
+            const RP = AP();
+            if (PP += (127 & RP) * 2 ** JP, 0 === (128 & RP)) return PP
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let bb = 0; bb < Hb.length; bb++)
-          if (Yb() !== Hb.charCodeAt(bb)) return null;
-        const Lb = Yb(),
-          wb = Yb(),
-          Xb = Yb(),
-          Gb = Yb(),
-          Tb = Yb() | Yb() << 8;
-        if (2 !== Lb) return null;
-        0 !== (Tb & Ab) && function(bb, Lb, Qb) {
-          const Yb = () => {
-              Lb(Qb())
+        for (let PP = 0; PP < sP.length; PP++)
+          if (AP() !== sP.charCodeAt(PP)) return null;
+        const JP = AP(),
+          jP = AP(),
+          vP = AP(),
+          yP = AP(),
+          zP = AP() | AP() << 8;
+        if (2 !== JP) return null;
+        0 !== (zP & IP) && function(PP, JP, RP) {
+          const AP = () => {
+              JP(RP())
             },
-            Vb = () => {
-              let Qb = 1,
-                Vb = !0;
-              for (; Qb > 0;) {
-                Qb--, Vb || Yb(), Vb = !1;
-                const Hb = bb();
-                for (let Qb = 0; Qb < Hb; Qb++) Yb(), Lb(bb());
-                Qb += bb()
+            fP = () => {
+              let RP = 1,
+                fP = !0;
+              for (; RP > 0;) {
+                RP--, fP || AP(), fP = !1;
+                const sP = PP();
+                for (let RP = 0; RP < sP; RP++) AP(), JP(PP());
+                RP += PP()
               }
             },
-            Hb = bb();
-          for (let Sb = 0; Sb < Hb; Sb++) bb(), Vb();
-          Vb()
-        }(Fb, (Lb => {
-          if (Qb + Lb > bb.byteLength) throw new RangeError("past the stream");
-          Qb += Lb
-        }), Yb);
-        const kb = wb < 2 ? Vb : Fb;
-        if (Xb === Sb) return {
+            sP = PP();
+          for (let SP = 0; SP < sP; SP++) PP(), fP();
+          fP()
+        }(gP, (JP => {
+          if (RP + JP > PP.byteLength) throw new RangeError("past the stream");
+          RP += JP
+        }), AP);
+        const pP = jP < 2 ? fP : gP;
+        if (vP === SP) return {
           faces: 0,
-          vertices: Vb(),
-          minor: wb
+          vertices: fP(),
+          minor: jP
         };
-        if (Xb !== rb) return null;
-        if (Gb === fb) {
+        if (vP !== GP) return null;
+        if (yP === lP) {
           return {
-            faces: kb(),
-            vertices: kb(),
-            minor: wb
+            faces: pP(),
+            vertices: pP(),
+            minor: jP
           }
         }
-        if (Gb !== mb) return null;
-        Yb(), wb < 2 && Fb();
-        const ib = Fb();
+        if (yP !== wP) return null;
+        AP(), jP < 2 && gP();
+        const xP = gP();
         return {
-          faces: Fb(),
-          vertices: ib,
-          minor: wb
+          faces: gP(),
+          vertices: xP,
+          minor: jP
         }
       } catch {
         return null
       }
     }
 
-    function wb(bb, Lb, Qb) {
-      var Yb, Vb;
-      if (null === (Yb = null === (Vb = bb.extensionsUsed) || void 0 === Vb ? void 0 : Vb.includes("KHR_draco_mesh_compression")) || void 0 === Yb || !Yb) return null;
-      for (const Tb of null !== (Hb = bb.meshes) && void 0 !== Hb ? Hb : []) {
-        var Hb;
-        for (const Yb of Tb.primitives) {
-          var Sb, rb, fb, mb, Ab, wb;
-          const Vb = null === (Sb = Yb.extensions) || void 0 === Sb ? void 0 : Sb.KHR_draco_mesh_compression;
-          if ("object" !== typeof Vb || null === Vb) continue;
-          const Hb = null === (rb = bb.bufferViews) || void 0 === rb ? void 0 : rb[Vb.bufferView];
-          if (null === Lb || void 0 === Hb) return Xb;
-          const Tb = null !== (fb = Hb.byteOffset) && void 0 !== fb ? fb : 0,
-            kb = Fb(Lb.subarray(Tb, Tb + Hb.byteLength));
-          if (null === kb && !Qb) continue;
-          const ib = null !== (mb = bb.accessors) && void 0 !== mb ? mb : [],
-            ab = null === (Ab = ib[Yb.attributes.POSITION]) || void 0 === Ab ? void 0 : Ab.count,
-            lb = void 0 === Yb.indices ? 0 : null === (wb = ib[Yb.indices]) || void 0 === wb ? void 0 : wb.count;
-          if (null === kb || void 0 === ab || void 0 === lb || 3 * kb.faces !== lb || kb.vertices > ab) return Xb;
-          if (Qb && kb.minor < 2) return Gb
+    function jP(PP, JP, RP) {
+      var AP, fP;
+      if (null === (AP = null === (fP = PP.extensionsUsed) || void 0 === fP ? void 0 : fP.includes("KHR_draco_mesh_compression")) || void 0 === AP || !AP) return null;
+      for (const zP of null !== (sP = PP.meshes) && void 0 !== sP ? sP : []) {
+        var sP;
+        for (const AP of zP.primitives) {
+          var SP, GP, lP, wP, IP, jP;
+          const fP = null === (SP = AP.extensions) || void 0 === SP ? void 0 : SP.KHR_draco_mesh_compression;
+          if ("object" !== typeof fP || null === fP) continue;
+          const sP = null === (GP = PP.bufferViews) || void 0 === GP ? void 0 : GP[fP.bufferView];
+          if (null === JP || void 0 === sP) return vP;
+          const zP = null !== (lP = sP.byteOffset) && void 0 !== lP ? lP : 0,
+            pP = gP(JP.subarray(zP, zP + sP.byteLength));
+          if (null === pP && !RP) continue;
+          const xP = null !== (wP = PP.accessors) && void 0 !== wP ? wP : [],
+            LP = null === (IP = xP[AP.attributes.POSITION]) || void 0 === IP ? void 0 : IP.count,
+            HP = void 0 === AP.indices ? 0 : null === (jP = xP[AP.indices]) || void 0 === jP ? void 0 : jP.count;
+          if (null === pP || void 0 === LP || void 0 === HP || 3 * pP.faces !== HP || pP.vertices > LP) return vP;
+          if (RP && pP.minor < 2) return yP
         }
       }
       return null
     }
-    const Xb = "has a Draco stream whose counts don't match its accessors",
-      Gb = "has a Draco stream too old to decode: export it again";
+    const vP = "has a Draco stream whose counts don't match its accessors",
+      yP = "has a Draco stream too old to decode: export it again";
 
-    function Tb(bb) {
-      var Lb;
-      return null !== (Lb = bb.name) && void 0 !== Lb ? Lb : bb.fromFolderName || bb.id
+    function zP(PP) {
+      var JP;
+      return null !== (JP = PP.name) && void 0 !== JP ? JP : PP.fromFolderName || PP.id
     }
 
-    function kb(bb, Lb, Qb) {
-      return `Texture pack "${bb}": model "${Lb}" was not loaded because it ${Qb}. The default model is used instead.`
+    function pP(PP, JP, RP) {
+      return `Texture pack "${PP}": model "${JP}" was not loaded because it ${RP}. The default model is used instead.`
     }
 
-    function ib(bb, Lb, Qb) {
+    function xP(PP, JP, RP) {
       let {
-        strictDraco: Hb = !1
+        strictDraco: sP = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Sb = {};
-      for (const [rb, fb] of Object.entries(Lb)) {
-        let Lb;
-        if (fb.startsWith("data:")) try {
-          const bb = new Uint8Array((0, Vb.u)(fb));
-          if (Lb = (0, Yb.d)(bb), null === Lb) {
+      const SP = {};
+      for (const [GP, lP] of Object.entries(JP)) {
+        let JP;
+        if (lP.startsWith("data:")) try {
+          const PP = new Uint8Array((0, fP.u)(lP));
+          if (JP = (0, AP.d)(PP), null === JP) {
             const {
-              json: Qb,
-              bin: Yb
-            } = (0, Vb.G)(bb);
-            Lb = wb(Qb, Yb, Hb)
+              json: RP,
+              bin: AP
+            } = (0, fP.y)(PP);
+            JP = jP(RP, AP, sP)
           }
         } catch {
-          Lb = "is not a binary glTF 2.0 file"
-        } else Lb = "loads data from outside the file";
-        Lb && (Sb[rb] = Lb, Qb && console.warn(kb(bb, rb, Lb)))
+          JP = "is not a binary glTF 2.0 file"
+        } else JP = "loads data from outside the file";
+        JP && (SP[GP] = JP, RP && console.warn(pP(PP, GP, JP)))
       }
-      return Sb
+      return SP
     }
 
-    function ab(bb, Lb) {
-      const Qb = Object.keys(Lb);
-      if (0 === Qb.length) return null;
-      if (1 === Qb.length) return kb(bb, Qb[0], Lb[Qb[0]]);
-      const Yb = Qb.map((bb => `"${bb}" ${Lb[bb]}`)).join("; ");
-      return `Texture pack "${bb}": ${Qb.length} models were not loaded (${Yb}). The default models are used instead.`
+    function LP(PP, JP) {
+      const RP = Object.keys(JP);
+      if (0 === RP.length) return null;
+      if (1 === RP.length) return pP(PP, RP[0], JP[RP[0]]);
+      const AP = RP.map((PP => `"${PP}" ${JP[PP]}`)).join("; ");
+      return `Texture pack "${PP}": ${RP.length} models were not loaded (${AP}). The default models are used instead.`
     }
   },
-  68257: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      packAssets: () => ib
+  68465: (PP, JP, RP) => {
+    RP.d(JP, {
+      packAssets: () => xP
     });
-    var Yb = Qb(2737),
-      Vb = Qb(2725),
-      Hb = Qb(37042),
-      Sb = Qb(5289),
-      rb = Qb(5320);
+    var AP = RP(2780),
+      fP = RP(2772),
+      sP = RP(37331),
+      SP = RP(5374),
+      GP = RP(5402);
 
-    function fb(bb, Lb, Qb, Yb) {
-      const Vb = `${(0,Sb.c)(bb,Lb)}|sheets${Qb}`;
-      return Yb === rb.e ? Vb : `${Vb}|layers${Yb}`
+    function lP(PP, JP, RP, AP) {
+      const fP = `${(0,SP.d)(PP,JP)}|sheets${RP}`;
+      return AP === GP.c ? fP : `${fP}|layers${AP}`
     }
-    var mb = Qb(5325),
-      Ab = Qb(5259),
-      Fb = Qb(5247),
-      wb = Qb(5295);
-    var Xb = Qb(58219);
-    const Gb = 256;
-    let Tb = null,
-      kb = null;
+    var wP = RP(5410),
+      IP = RP(5349),
+      gP = RP(5337),
+      jP = RP(5381);
+    var vP = RP(58638);
+    const yP = 256;
+    let zP = null,
+      pP = null;
 
-    function ib(bb) {
-      var Lb;
-      let Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rb.e;
-      if ((null === (Lb = Tb) || void 0 === Lb ? void 0 : Lb.pack) === bb.pack && Tb.maxLayerWidth === Qb) return Tb.assets;
-      const ib = (0, Xb.h)(bb.pack, (0, Xb.l)(bb));
-      if (null === ib || !(0, Vb.f)(ib)) return Promise.resolve(null);
-      const lb = async function(bb, Lb, Qb) {
-        var Xb;
-        const Tb = null !== (Xb = bb.textureOverrides) && void 0 !== Xb ? Xb : {},
+    function xP(PP) {
+      var JP;
+      let RP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : GP.c;
+      if ((null === (JP = zP) || void 0 === JP ? void 0 : JP.pack) === PP.pack && zP.maxLayerWidth === RP) return zP.assets;
+      const xP = (0, vP.g)(PP.pack, (0, vP.k)(PP));
+      if (null === xP || !(0, fP.e)(xP)) return Promise.resolve(null);
+      const HP = async function(PP, JP, RP) {
+        var vP;
+        const zP = null !== (vP = PP.textureOverrides) && void 0 !== vP ? vP : {},
           {
-            id: ib,
-            version: lb
-          } = bb.metaData,
-          Nb = Lb && ib !== Yb.p.CUSTOM,
-          sb = {};
-        Nb && (kb = sb);
-        let xb, zb, Pb = Nb ? await async function(bb, Lb, Qb, Yb) {
-          const Vb = fb(bb, Lb, Qb, rb.e),
-            Hb = fb(bb, Lb, Qb, Yb),
-            mb = await (0, Sb.i)((bb => bb === Vb || bb === Hb));
-          return null !== mb && (Yb === rb.e || mb.blockAtlasWidth <= Yb) ? mb : null
-        }(ib, lb, Gb, Qb): null;
-        if (null === Pb) {
+            id: xP,
+            version: HP
+          } = PP.metaData,
+          ZP = JP && xP !== AP.o.CUSTOM,
+          nP = {};
+        ZP && (pP = nP);
+        let DP, TP, hP = ZP ? await async function(PP, JP, RP, AP) {
+          const fP = lP(PP, JP, RP, GP.c),
+            sP = lP(PP, JP, RP, AP),
+            wP = await (0, SP.i)((PP => PP === fP || PP === sP));
+          return null !== wP && (AP === GP.c || wP.blockAtlasWidth <= AP) ? wP : null
+        }(xP, HP, yP, RP): null;
+        if (null === hP) {
           const {
-            blockMetadata: bb,
-            getDefaultTexture: Lb,
-            textureNameToIndex: Hb
-          } = await (0, Vb.n)(), rb = (0, Ab.e)(bb, ((bb, Qb) => ({
-            url: ab(Tb, Lb, bb, "block" === Qb ? Fb.f.BLOCK : Fb.f.ITEM)
-          }))), mb = await
-          function(bb, Lb, Qb, Yb, Vb, Hb) {
-            return (0, wb.d)((Sb => Sb.WasmTextureWorker.generateRequired(bb, Lb, Qb, Yb, Vb, Hb)))
-          }(bb, Hb, rb, ib === Yb.c, Qb, Gb), Xb = mb.assets;
-          Pb = {
-            ...Xb,
+            blockMetadata: PP,
+            getDefaultTexture: JP,
+            textureNameToIndex: sP
+          } = await (0, fP.j)(), GP = (0, IP.b)(PP, ((PP, RP) => ({
+            url: LP(zP, JP, PP, "block" === RP ? gP.h.BLOCK : gP.h.ITEM)
+          }))), wP = await
+          function(PP, JP, RP, AP, fP, sP) {
+            return (0, jP.b)((SP => SP.WasmTextureWorker.generateRequired(PP, JP, RP, AP, fP, sP)))
+          }(PP, sP, GP, xP === AP.e, RP, yP), vP = wP.assets;
+          hP = {
+            ...vP,
             averageColors: {}
-          }, xb = mb.averageColors(), Nb && (zb = xb.then((async bb => {
-            null !== bb && kb === sb && await
-            function(bb, Lb, Qb, Yb, Vb) {
-              return (0, Sb.o)(fb(bb, Lb, Yb, Vb), Qb)
-            }(ib, lb, {
-              ...Xb,
-              averageColors: bb
-            }, Gb, mb.layerCap)
+          }, DP = wP.averageColors(), ZP && (TP = DP.then((async PP => {
+            null !== PP && pP === nP && await
+            function(PP, JP, RP, AP, fP) {
+              return (0, SP.o)(lP(PP, JP, AP, fP), RP)
+            }(xP, HP, {
+              ...vP,
+              averageColors: PP
+            }, yP, wP.layerCap)
           })))
         }
-        return function(bb, Lb) {
-          var Qb, Yb;
-          let Vb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((rb = bb.averageColors, 0 === Object.keys(null !== rb && void 0 !== rb ? rb : {}).length ? null : bb.averageColors)),
-            Sb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var rb;
-          const fb = null !== (Qb = Lb.textureOverrides) && void 0 !== Qb ? Qb : {},
-            Ab = null !== (Yb = Lb.modelOverrides) && void 0 !== Yb ? Yb : {},
-            Fb = 0 === Object.keys(Ab).length ? {} : (0, Hb.refusedPackModels)((0, Hb.packDisplayName)(Lb.metaData), Ab, !0, {
+        return function(PP, JP) {
+          var RP, AP;
+          let fP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((GP = PP.averageColors, 0 === Object.keys(null !== GP && void 0 !== GP ? GP : {}).length ? null : PP.averageColors)),
+            SP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var GP;
+          const lP = null !== (RP = JP.textureOverrides) && void 0 !== RP ? RP : {},
+            IP = null !== (AP = JP.modelOverrides) && void 0 !== AP ? AP : {},
+            gP = 0 === Object.keys(IP).length ? {} : (0, sP.refusedPackModels)((0, sP.packDisplayName)(JP.metaData), IP, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: wb,
-              rotatedBlockTextures: Xb
-            } = bb,
-            Gb = bb => {
-              var Lb, Qb;
-              return null !== (Lb = null !== (Qb = wb[bb]) && void 0 !== Qb ? Qb : Xb[bb]) && void 0 !== Lb ? Lb : null
+              animatedBlockTextures: jP,
+              rotatedBlockTextures: vP
+            } = PP,
+            yP = PP => {
+              var JP, RP;
+              return null !== (JP = null !== (RP = jP[PP]) && void 0 !== RP ? RP : vP[PP]) && void 0 !== JP ? JP : null
             };
           return {
             terrain: {
-              atlasSheets: bb.blockAtlasArr,
-              texture: Gb
+              atlasSheets: PP.blockAtlasArr,
+              texture: yP
             },
-            sheetPixels: [...bb.blockAtlasPixels],
-            heldUntil: Sb,
-            sheetLayout: bb.imagesPerAtlas,
-            sheetWidth: bb.blockAtlasWidth,
-            armourAtlasUrl: bb.armourAtlas,
-            texture: bb => {
-              var Lb, Qb;
-              return null !== (Lb = null !== (Qb = Gb(bb)) && void 0 !== Qb ? Qb : (0, mb.e)(fb, bb)) && void 0 !== Lb ? Lb : null
+            sheetPixels: [...PP.blockAtlasPixels],
+            heldUntil: SP,
+            sheetLayout: PP.imagesPerAtlas,
+            sheetWidth: PP.blockAtlasWidth,
+            armourAtlasUrl: PP.armourAtlas,
+            texture: PP => {
+              var JP, RP;
+              return null !== (JP = null !== (RP = yP(PP)) && void 0 !== RP ? RP : (0, wP.b)(lP, PP)) && void 0 !== JP ? JP : null
             },
-            model: bb => void 0 === Fb[bb] && Ab[bb] || null,
-            averageColours: Vb
+            model: PP => void 0 === gP[PP] && IP[PP] || null,
+            averageColours: fP
           }
-        }(Pb, bb, xb, zb)
-      }(ib, null === bb.gameSource, Qb), Nb = {
-        pack: bb.pack,
-        maxLayerWidth: Qb,
-        assets: lb
+        }(hP, PP, DP, TP)
+      }(xP, null === PP.gameSource, RP), ZP = {
+        pack: PP.pack,
+        maxLayerWidth: RP,
+        assets: HP
       };
-      return Tb = Nb, lb.catch((() => {
-        Tb === Nb && (Tb = null)
-      })), lb
+      return zP = ZP, HP.catch((() => {
+        zP === ZP && (zP = null)
+      })), HP
     }
 
-    function ab(bb, Lb, Yb, Vb) {
-      const Hb = (0, mb.e)(bb, Yb);
-      if (Hb) return Hb;
+    function LP(PP, JP, AP, fP) {
+      const sP = (0, wP.b)(PP, AP);
+      if (sP) return sP;
       try {
-        return Lb(Yb, Vb).url
+        return JP(AP, fP).url
       } catch {
-        return Qb(5378)
+        return RP(5467)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

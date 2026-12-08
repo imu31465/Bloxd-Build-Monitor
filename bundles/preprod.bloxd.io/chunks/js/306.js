@@ -1,260 +1,248 @@
 export const id = 306;
-export const ids = [305, 306];
+export const ids = [306];
 export const modules = {
-  68029: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      RegisterShaderMaterial: () => Yb.e,
-      ShaderMaterial: () => Yb.n,
-      ShaderMaterialCreateFromSnippetAsync: () => Yb.f,
-      ShaderMaterialParse: () => Yb.k,
-      ShaderMaterialParseFromFileAsync: () => Yb.h,
-      ShaderMaterialParseFromSnippetAsync: () => Yb.j
+  41681: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => fP
     });
-    var Yb = Qb(44663);
-    (0, Yb.e)()
-  },
-  41345: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Vb
-    });
-    var Yb = Qb(41349);
-    class Vb {
-      static GetPlanes(bb) {
-        const Lb = [];
-        for (let Qb = 0; Qb < 6; Qb++) Lb.push(new Yb.e(0, 0, 0, 0));
-        return Vb.GetPlanesToRef(bb, Lb), Lb
+    var AP = RP(41688);
+    class fP {
+      static GetPlanes(PP) {
+        const JP = [];
+        for (let RP = 0; RP < 6; RP++) JP.push(new AP.b(0, 0, 0, 0));
+        return fP.GetPlanesToRef(PP, JP), JP
       }
-      static GetNearPlaneToRef(bb, Lb) {
-        const Qb = bb.m;
-        Lb.normal.x = Qb[3] + Qb[2], Lb.normal.y = Qb[7] + Qb[6], Lb.normal.z = Qb[11] + Qb[10], Lb.d = Qb[15] + Qb[14], Lb.normalize()
+      static GetNearPlaneToRef(PP, JP) {
+        const RP = PP.m;
+        JP.normal.x = RP[3] + RP[2], JP.normal.y = RP[7] + RP[6], JP.normal.z = RP[11] + RP[10], JP.d = RP[15] + RP[14], JP.normalize()
       }
-      static GetFarPlaneToRef(bb, Lb) {
-        const Qb = bb.m;
-        Lb.normal.x = Qb[3] - Qb[2], Lb.normal.y = Qb[7] - Qb[6], Lb.normal.z = Qb[11] - Qb[10], Lb.d = Qb[15] - Qb[14], Lb.normalize()
+      static GetFarPlaneToRef(PP, JP) {
+        const RP = PP.m;
+        JP.normal.x = RP[3] - RP[2], JP.normal.y = RP[7] - RP[6], JP.normal.z = RP[11] - RP[10], JP.d = RP[15] - RP[14], JP.normalize()
       }
-      static GetLeftPlaneToRef(bb, Lb) {
-        const Qb = bb.m;
-        Lb.normal.x = Qb[3] + Qb[0], Lb.normal.y = Qb[7] + Qb[4], Lb.normal.z = Qb[11] + Qb[8], Lb.d = Qb[15] + Qb[12], Lb.normalize()
+      static GetLeftPlaneToRef(PP, JP) {
+        const RP = PP.m;
+        JP.normal.x = RP[3] + RP[0], JP.normal.y = RP[7] + RP[4], JP.normal.z = RP[11] + RP[8], JP.d = RP[15] + RP[12], JP.normalize()
       }
-      static GetRightPlaneToRef(bb, Lb) {
-        const Qb = bb.m;
-        Lb.normal.x = Qb[3] - Qb[0], Lb.normal.y = Qb[7] - Qb[4], Lb.normal.z = Qb[11] - Qb[8], Lb.d = Qb[15] - Qb[12], Lb.normalize()
+      static GetRightPlaneToRef(PP, JP) {
+        const RP = PP.m;
+        JP.normal.x = RP[3] - RP[0], JP.normal.y = RP[7] - RP[4], JP.normal.z = RP[11] - RP[8], JP.d = RP[15] - RP[12], JP.normalize()
       }
-      static GetTopPlaneToRef(bb, Lb) {
-        const Qb = bb.m;
-        Lb.normal.x = Qb[3] - Qb[1], Lb.normal.y = Qb[7] - Qb[5], Lb.normal.z = Qb[11] - Qb[9], Lb.d = Qb[15] - Qb[13], Lb.normalize()
+      static GetTopPlaneToRef(PP, JP) {
+        const RP = PP.m;
+        JP.normal.x = RP[3] - RP[1], JP.normal.y = RP[7] - RP[5], JP.normal.z = RP[11] - RP[9], JP.d = RP[15] - RP[13], JP.normalize()
       }
-      static GetBottomPlaneToRef(bb, Lb) {
-        const Qb = bb.m;
-        Lb.normal.x = Qb[3] + Qb[1], Lb.normal.y = Qb[7] + Qb[5], Lb.normal.z = Qb[11] + Qb[9], Lb.d = Qb[15] + Qb[13], Lb.normalize()
+      static GetBottomPlaneToRef(PP, JP) {
+        const RP = PP.m;
+        JP.normal.x = RP[3] + RP[1], JP.normal.y = RP[7] + RP[5], JP.normal.z = RP[11] + RP[9], JP.d = RP[15] + RP[13], JP.normalize()
       }
-      static GetPlanesToRef(bb, Lb) {
-        Vb.GetNearPlaneToRef(bb, Lb[0]), Vb.GetFarPlaneToRef(bb, Lb[1]), Vb.GetLeftPlaneToRef(bb, Lb[2]), Vb.GetRightPlaneToRef(bb, Lb[3]), Vb.GetTopPlaneToRef(bb, Lb[4]), Vb.GetBottomPlaneToRef(bb, Lb[5])
+      static GetPlanesToRef(PP, JP) {
+        fP.GetNearPlaneToRef(PP, JP[0]), fP.GetFarPlaneToRef(PP, JP[1]), fP.GetLeftPlaneToRef(PP, JP[2]), fP.GetRightPlaneToRef(PP, JP[3]), fP.GetTopPlaneToRef(PP, JP[4]), fP.GetBottomPlaneToRef(PP, JP[5])
       }
-      static IsPointInFrustum(bb, Lb) {
-        for (let Qb = 0; Qb < 6; Qb++)
-          if (Lb[Qb].dotCoordinate(bb) < 0) return !1;
+      static IsPointInFrustum(PP, JP) {
+        for (let RP = 0; RP < 6; RP++)
+          if (JP[RP].dotCoordinate(PP) < 0) return !1;
         return !0
       }
     }
   },
-  41349: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Vb
+  41688: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => fP
     });
-    var Yb = Qb(40628);
-    class Vb {
-      constructor(bb, Lb, Qb, Vb) {
-        this.normal = new Yb.l(bb, Lb, Qb), this.d = Vb
+    var AP = RP(40968);
+    class fP {
+      constructor(PP, JP, RP, fP) {
+        this.normal = new AP.s(PP, JP, RP), this.d = fP
       }
-      hrb() {
+      sGP() {
         return [this.normal.x, this.normal.y, this.normal.z, this.d]
       }
       clone() {
-        return new Vb(this.normal.x, this.normal.y, this.normal.z, this.d)
+        return new fP(this.normal.x, this.normal.y, this.normal.z, this.d)
       }
       getClassName() {
         return "Plane"
       }
       getHashCode() {
-        let bb = this.normal.getHashCode();
-        return bb = 397 * bb ^ this.d, bb
+        let PP = this.normal.getHashCode();
+        return PP = 397 * PP ^ this.d, PP
       }
       normalize() {
-        const bb = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let Lb = 0;
-        return 0 !== bb && (Lb = 1 / bb), this.normal.x *= Lb, this.normal.y *= Lb, this.normal.z *= Lb, this.d *= Lb, this
+        const PP = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let JP = 0;
+        return 0 !== PP && (JP = 1 / PP), this.normal.x *= JP, this.normal.y *= JP, this.normal.z *= JP, this.d *= JP, this
       }
-      transform(bb) {
-        const Lb = Vb._TmpMatrix;
-        bb.invertToRef(Lb);
-        const Qb = Lb.m,
-          Yb = this.normal.x,
-          Hb = this.normal.y,
-          Sb = this.normal.z,
-          rb = this.d,
-          fb = Yb * Qb[0] + Hb * Qb[1] + Sb * Qb[2] + rb * Qb[3],
-          mb = Yb * Qb[4] + Hb * Qb[5] + Sb * Qb[6] + rb * Qb[7],
-          Ab = Yb * Qb[8] + Hb * Qb[9] + Sb * Qb[10] + rb * Qb[11],
-          Fb = Yb * Qb[12] + Hb * Qb[13] + Sb * Qb[14] + rb * Qb[15];
-        return new Vb(fb, mb, Ab, Fb)
+      transform(PP) {
+        const JP = fP._TmpMatrix;
+        PP.invertToRef(JP);
+        const RP = JP.m,
+          AP = this.normal.x,
+          sP = this.normal.y,
+          SP = this.normal.z,
+          GP = this.d,
+          lP = AP * RP[0] + sP * RP[1] + SP * RP[2] + GP * RP[3],
+          wP = AP * RP[4] + sP * RP[5] + SP * RP[6] + GP * RP[7],
+          IP = AP * RP[8] + sP * RP[9] + SP * RP[10] + GP * RP[11],
+          gP = AP * RP[12] + sP * RP[13] + SP * RP[14] + GP * RP[15];
+        return new fP(lP, wP, IP, gP)
       }
-      dotCoordinate(bb) {
-        return this.normal.x * bb.x + this.normal.y * bb.y + this.normal.z * bb.z + this.d
+      dotCoordinate(PP) {
+        return this.normal.x * PP.x + this.normal.y * PP.y + this.normal.z * PP.z + this.d
       }
-      copyFromPoints(bb, Lb, Qb) {
-        const Yb = Lb.x - bb.x,
-          Vb = Lb.y - bb.y,
-          Hb = Lb.z - bb.z,
-          Sb = Qb.x - bb.x,
-          rb = Qb.y - bb.y,
-          fb = Qb.z - bb.z,
-          mb = Vb * fb - Hb * rb,
-          Ab = Hb * Sb - Yb * fb,
-          Fb = Yb * rb - Vb * Sb,
-          wb = Math.sqrt(mb * mb + Ab * Ab + Fb * Fb);
-        let Xb;
-        return Xb = 0 !== wb ? 1 / wb : 0, this.normal.x = mb * Xb, this.normal.y = Ab * Xb, this.normal.z = Fb * Xb, this.d = -(this.normal.x * bb.x + this.normal.y * bb.y + this.normal.z * bb.z), this
+      copyFromPoints(PP, JP, RP) {
+        const AP = JP.x - PP.x,
+          fP = JP.y - PP.y,
+          sP = JP.z - PP.z,
+          SP = RP.x - PP.x,
+          GP = RP.y - PP.y,
+          lP = RP.z - PP.z,
+          wP = fP * lP - sP * GP,
+          IP = sP * SP - AP * lP,
+          gP = AP * GP - fP * SP,
+          jP = Math.sqrt(wP * wP + IP * IP + gP * gP);
+        let vP;
+        return vP = 0 !== jP ? 1 / jP : 0, this.normal.x = wP * vP, this.normal.y = IP * vP, this.normal.z = gP * vP, this.d = -(this.normal.x * PP.x + this.normal.y * PP.y + this.normal.z * PP.z), this
       }
-      isFrontFacingTo(bb, Lb) {
-        return Yb.l.Dot(this.normal, bb) <= Lb
+      isFrontFacingTo(PP, JP) {
+        return AP.s.Dot(this.normal, PP) <= JP
       }
-      signedDistanceTo(bb) {
-        return Yb.l.Dot(bb, this.normal) + this.d
+      signedDistanceTo(PP) {
+        return AP.s.Dot(PP, this.normal) + this.d
       }
-      static FromArray(bb) {
-        return new Vb(bb[0], bb[1], bb[2], bb[3])
+      static FromArray(PP) {
+        return new fP(PP[0], PP[1], PP[2], PP[3])
       }
-      static FromPoints(bb, Lb, Qb) {
-        const Yb = new Vb(0, 0, 0, 0);
-        return Yb.copyFromPoints(bb, Lb, Qb), Yb
+      static FromPoints(PP, JP, RP) {
+        const AP = new fP(0, 0, 0, 0);
+        return AP.copyFromPoints(PP, JP, RP), AP
       }
-      static FromPositionAndNormal(bb, Lb) {
-        const Qb = new Vb(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(bb, Lb, Qb)
+      static FromPositionAndNormal(PP, JP) {
+        const RP = new fP(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(PP, JP, RP)
       }
-      static FromPositionAndNormalToRef(bb, Lb, Qb) {
-        return Qb.normal.qD(Lb), Qb.normal.normalize(), Qb.d = -bb.dot(Qb.normal), Qb
+      static FromPositionAndNormalToRef(PP, JP, RP) {
+        return RP.normal.Wk(JP), RP.normal.normalize(), RP.d = -PP.dot(RP.normal), RP
       }
-      static SignedDistanceToPlaneFromPositionAndNormal(bb, Lb, Qb) {
-        const Vb = -(Lb.x * bb.x + Lb.y * bb.y + Lb.z * bb.z);
-        return Yb.l.Dot(Qb, Lb) + Vb
+      static SignedDistanceToPlaneFromPositionAndNormal(PP, JP, RP) {
+        const fP = -(JP.x * PP.x + JP.y * PP.y + JP.z * PP.z);
+        return AP.s.Dot(RP, JP) + fP
       }
     }
-    Vb._TmpMatrix = Yb.c.Identity()
+    fP._TmpMatrix = AP.d.Identity()
   },
-  42357: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Hb
+  42694: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => sP
     });
-    var Yb = Qb(42366);
-    const Vb = (bb, Lb, Qb) => bb ? bb.getClassName && "Mesh" === bb.getClassName() ? null : !bb.getClassName || "SubMesh" !== bb.getClassName() && "PhysicsBody" !== bb.getClassName() ? bb.clone ? bb.clone() : Array.isArray(bb) ? bb.slice() : Qb && "object" === typeof bb ? {
-      ...bb
-    } : null : bb.clone(Lb) : null;
-    class Hb {
-      static DeepCopy(bb, Lb, Qb, Hb) {
-        let Sb = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const rb = function(bb) {
-          const Lb = [];
+    var AP = RP(42702);
+    const fP = (PP, JP, RP) => PP ? PP.getClassName && "Mesh" === PP.getClassName() ? null : !PP.getClassName || "SubMesh" !== PP.getClassName() && "PhysicsBody" !== PP.getClassName() ? PP.clone ? PP.clone() : Array.isArray(PP) ? PP.slice() : RP && "object" === typeof PP ? {
+      ...PP
+    } : null : PP.clone(JP) : null;
+    class sP {
+      static DeepCopy(PP, JP, RP, sP) {
+        let SP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const GP = function(PP) {
+          const JP = [];
           do {
-            const Qb = Object.getOwnPropertyNames(bb);
-            for (const bb of Qb) - 1 === Lb.indexOf(bb) && Lb.push(bb)
-          } while (bb = Object.getPrototypeOf(bb));
-          return Lb
-        }(bb);
-        for (const mb of rb) {
-          if ("_" === mb[0] && (!Hb || -1 === Hb.indexOf(mb))) continue;
-          if (mb.endsWith("Observable")) continue;
-          if (Qb && -1 !== Qb.indexOf(mb)) continue;
-          const rb = bb[mb],
-            Ab = typeof rb;
-          if ("function" !== Ab) try {
-            if ("object" === Ab)
-              if (rb instanceof Uint8Array) Lb[mb] = Uint8Array.from(rb);
-              else if (rb instanceof Array) {
-              if (Lb[mb] = [], rb.length > 0)
-                if ("object" == typeof rb[0])
-                  for (let bb = 0; bb < rb.length; bb++) {
-                    const Qb = Vb(rb[bb], Lb, Sb); - 1 === Lb[mb].indexOf(Qb) && Lb[mb].push(Qb)
-                  } else Lb[mb] = rb.slice(0)
-            } else Lb[mb] = Vb(rb, Lb, Sb);
-            else Lb[mb] = rb
-          } catch (fb) {
-            Yb.d.Warn(fb.message)
+            const RP = Object.getOwnPropertyNames(PP);
+            for (const PP of RP) - 1 === JP.indexOf(PP) && JP.push(PP)
+          } while (PP = Object.getPrototypeOf(PP));
+          return JP
+        }(PP);
+        for (const wP of GP) {
+          if ("_" === wP[0] && (!sP || -1 === sP.indexOf(wP))) continue;
+          if (wP.endsWith("Observable")) continue;
+          if (RP && -1 !== RP.indexOf(wP)) continue;
+          const GP = PP[wP],
+            IP = typeof GP;
+          if ("function" !== IP) try {
+            if ("object" === IP)
+              if (GP instanceof Uint8Array) JP[wP] = Uint8Array.from(GP);
+              else if (GP instanceof Array) {
+              if (JP[wP] = [], GP.length > 0)
+                if ("object" == typeof GP[0])
+                  for (let PP = 0; PP < GP.length; PP++) {
+                    const RP = fP(GP[PP], JP, SP); - 1 === JP[wP].indexOf(RP) && JP[wP].push(RP)
+                  } else JP[wP] = GP.slice(0)
+            } else JP[wP] = fP(GP, JP, SP);
+            else JP[wP] = GP
+          } catch (lP) {
+            AP.e.Warn(lP.message)
           }
         }
       }
     }
   },
-  41507: (bb, Lb, Qb) => {
-    function Yb() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (bb => {
-        const Lb = 16 * Math.random() | 0;
-        return ("x" === bb ? Lb : 3 & Lb | 8).toString(16)
+  41835: (PP, JP, RP) => {
+    function AP() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (PP => {
+        const JP = 16 * Math.random() | 0;
+        return ("x" === PP ? JP : 3 & JP | 8).toString(16)
       }))
     }
-    Qb.d(Lb, {
-      b: () => Yb
+    RP.d(JP, {
+      e: () => AP
     })
   },
-  42366: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb
+  42702: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => AP
     });
-    class Yb {
-      static _CheckLimit(bb, Lb) {
-        let Qb = Yb._LogLimitOutputs[bb];
-        return Qb ? Qb.current++ : (Qb = {
-          limit: Lb,
+    class AP {
+      static _CheckLimit(PP, JP) {
+        let RP = AP._LogLimitOutputs[PP];
+        return RP ? RP.current++ : (RP = {
+          limit: JP,
           current: 1
-        }, Yb._LogLimitOutputs[bb] = Qb), Qb.current <= Qb.limit
+        }, AP._LogLimitOutputs[PP] = RP), RP.current <= RP.limit
       }
-      static _GenerateLimitMessage(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Qb = Yb._LogLimitOutputs[bb];
-        if (!Qb || !Yb.MessageLimitReached) return;
-        const Vb = this._Levels[Lb];
-        Qb.current === Qb.limit && Yb[Vb.name](Yb.MessageLimitReached.replace(/%LIMIT%/g, "" + Qb.limit).replace(/%TYPE%/g, Vb.name ?? ""))
+      static _GenerateLimitMessage(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const RP = AP._LogLimitOutputs[PP];
+        if (!RP || !AP.MessageLimitReached) return;
+        const fP = this._Levels[JP];
+        RP.current === RP.limit && AP[fP.name](AP.MessageLimitReached.replace(/%LIMIT%/g, "" + RP.limit).replace(/%TYPE%/g, fP.name ?? ""))
       }
-      static _AddLogEntry(bb) {
-        Yb._LogCache = bb + Yb._LogCache, Yb.OnNewCacheEntry && Yb.OnNewCacheEntry(bb)
+      static _AddLogEntry(PP) {
+        AP._LogCache = PP + AP._LogCache, AP.OnNewCacheEntry && AP.OnNewCacheEntry(PP)
       }
-      static _FormatMessage(bb) {
-        const Lb = bb => bb < 10 ? "0" + bb : "" + bb,
-          Qb = new Date;
-        return "[" + Lb(Qb.getHours()) + ":" + Lb(Qb.getMinutes()) + ":" + Lb(Qb.getSeconds()) + "]: " + bb
+      static _FormatMessage(PP) {
+        const JP = PP => PP < 10 ? "0" + PP : "" + PP,
+          RP = new Date;
+        return "[" + JP(RP.getHours()) + ":" + JP(RP.getMinutes()) + ":" + JP(RP.getSeconds()) + "]: " + PP
       }
-      static _LogDisabled(bb, Lb) {}
+      static _LogDisabled(PP, JP) {}
       static _LogEnabled() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Lb = arguments.length > 1 ? arguments[1] : void 0,
-          Qb = arguments.length > 2 ? arguments[2] : void 0;
-        const Vb = Array.isArray(Lb) ? Lb[0] : Lb;
-        if (void 0 !== Qb && !Yb._CheckLimit(Vb, Qb)) return;
-        const Hb = Yb._FormatMessage(Vb),
-          Sb = this._Levels[bb],
-          rb = Array.isArray(Lb) ? Lb.slice(1) : [];
-        Sb.logFunc && Sb.logFunc("BJS - " + Hb, ...rb);
-        const fb = `<div style='color:${Sb.color}'>${Hb}</div><br>`;
-        Yb._AddLogEntry(fb), Yb._GenerateLimitMessage(Vb, bb)
+        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          JP = arguments.length > 1 ? arguments[1] : void 0,
+          RP = arguments.length > 2 ? arguments[2] : void 0;
+        const fP = Array.isArray(JP) ? JP[0] : JP;
+        if (void 0 !== RP && !AP._CheckLimit(fP, RP)) return;
+        const sP = AP._FormatMessage(fP),
+          SP = this._Levels[PP],
+          GP = Array.isArray(JP) ? JP.slice(1) : [];
+        SP.logFunc && SP.logFunc("BJS - " + sP, ...GP);
+        const lP = `<div style='color:${SP.color}'>${sP}</div><br>`;
+        AP._AddLogEntry(lP), AP._GenerateLimitMessage(fP, PP)
       }
       static get LogCache() {
-        return Yb._LogCache
+        return AP._LogCache
       }
       static ClearLogCache() {
-        Yb._LogCache = "", Yb._LogLimitOutputs = {}, Yb.errorsCount = 0
+        AP._LogCache = "", AP._LogLimitOutputs = {}, AP.errorsCount = 0
       }
-      static set LogLevels(bb) {
-        Yb.Log = Yb._LogDisabled, Yb.Warn = Yb._LogDisabled, Yb.Error = Yb._LogDisabled;
-        const Lb = [Yb.MessageLogLevel, Yb.WarningLogLevel, Yb.ErrorLogLevel];
-        for (const Qb of Lb)
-          if ((bb & Qb) === Qb) {
-            const bb = this._Levels[Qb];
-            Yb[bb.name] = Yb._LogEnabled.bind(Yb, Qb)
+      static set LogLevels(PP) {
+        AP.Log = AP._LogDisabled, AP.Warn = AP._LogDisabled, AP.Error = AP._LogDisabled;
+        const JP = [AP.MessageLogLevel, AP.WarningLogLevel, AP.ErrorLogLevel];
+        for (const RP of JP)
+          if ((PP & RP) === RP) {
+            const PP = this._Levels[RP];
+            AP[PP.name] = AP._LogEnabled.bind(AP, RP)
           }
       }
     }
-    Yb.NoneLogLevel = 0, Yb.MessageLogLevel = 1, Yb.WarningLogLevel = 2, Yb.ErrorLogLevel = 4, Yb.AllLogLevel = 7, Yb.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Yb._LogCache = "", Yb._LogLimitOutputs = {}, Yb._Levels = [{}, {
+    AP.NoneLogLevel = 0, AP.MessageLogLevel = 1, AP.WarningLogLevel = 2, AP.ErrorLogLevel = 4, AP.AllLogLevel = 7, AP.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", AP._LogCache = "", AP._LogLimitOutputs = {}, AP._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -266,8 +254,8 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], Yb.errorsCount = 0, Yb.Log = Yb._LogEnabled.bind(Yb, Yb.MessageLogLevel), Yb.Warn = Yb._LogEnabled.bind(Yb, Yb.WarningLogLevel), Yb.Error = Yb._LogEnabled.bind(Yb, Yb.ErrorLogLevel)
+    }], AP.errorsCount = 0, AP.Log = AP._LogEnabled.bind(AP, AP.MessageLogLevel), AP.Warn = AP._LogEnabled.bind(AP, AP.WarningLogLevel), AP.Error = AP._LogEnabled.bind(AP, AP.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

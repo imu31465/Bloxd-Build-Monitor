@@ -1,684 +1,796 @@
 export const id = 164;
 export const ids = [164];
 export const modules = {
-  39127: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => vb,
-      h: () => LL,
-      k: () => Ub,
-      o: () => db,
-      s: () => Zb,
-      v: () => nb
+  8718: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      loadPageShaderPackCompiler: () => yJ
     });
-    var Yb = Qb(2975),
-      Vb = Qb(2997),
-      Hb = Qb(8640),
-      Sb = Qb(6655),
-      rb = Qb(2988),
-      fb = Qb(2979),
-      mb = Qb(39132),
-      Ab = Qb(39135);
-    const Fb = Reflect.apply,
-      wb = "undefined" === typeof Worker ? void 0 : Worker,
-      Xb = wb?.prototype.postMessage,
-      Gb = wb?.prototype.terminate,
-      Tb = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      kb = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      ib = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      ab = function() {
+    var AP = {};
+    RP.r(AP), RP.d(AP, {
+      KSP: () => fP,
+      gC: () => sP,
+      default: () => CP,
+      BSP: () => SP,
+      QSP: () => GP,
+      initSync: () => QP,
+      BG: () => lP,
+      MSP: () => wP,
+      USP: () => IP,
+      tSP: () => gP,
+      vW: () => jP,
+      bSP: () => vP,
+      pC: () => yP,
+      VSP: () => zP
+    });
+    class fP {
+      static __wrap(PP) {
+        const JP = Object.create(fP.prototype);
+        return JP.__wbg_ptr = PP, xP.register(JP, JP.__wbg_ptr, JP), JP
+      }
+      __destroy_into_raw() {
+        const PP = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, xP.unregister(this), PP
+      }
+      free() {
+        const PP = this.__destroy_into_raw();
+        dP.E0O5(PP, 0)
+      }
+      get ESP() {
+        let PP, JP;
         try {
-          return (0, Sb.l)(wb, "Worker", !0) && (0, Sb.l)(Xb, "postMessage") && (0, Sb.l)(Gb, "terminate") && (0, Sb.l)(ib, "buffer") && void 0 !== Tb && void 0 !== kb
-        } catch {
-          return !1
-        }
-      }();
-    let lb = !1;
-
-    function Nb() {
-      return ab && !lb
-    }
-    class sb {
-      worker = null;
-      failed = !1;
-      constructor() {
-        if (Nb()) try {
-          this.worker = zb(), Fb(Tb, this.worker, ["error", () => {
-            this.failed = !0
-          }])
-        } catch {
-          this.stop()
+          const RP = dP.TEO2(this.__wbg_ptr);
+          return PP = RP[0], JP = RP[1], TP(RP[0], RP[1])
+        } finally {
+          dP.L9PO(PP, JP, 1)
         }
       }
-      take() {
-        const bb = this.worker;
-        if (this.worker = null, null !== bb && this.failed) throw Fb(Gb, bb, []), new Error("it did not run");
-        return bb
+      get features() {
+        const PP = dP.AFAK(this.__wbg_ptr);
+        var JP = HP(PP[0], PP[1]);
+        return dP.L9PO(PP[0], 4 * PP[1], 4), JP
       }
-      stop() {
-        const bb = this.worker;
-        this.worker = null, null !== bb && Fb(Gb, bb, [])
+      get hooks() {
+        const PP = dP.AqJP(this.__wbg_ptr);
+        var JP = ZP(PP[0], PP[1]).slice();
+        return dP.L9PO(PP[0], 1 * PP[1], 1), JP
       }
-    }
-    class xb {
-      decoded;
-      worker;
-      reject;
-      constructor(bb, Lb, Qb, Yb, Hb) {
+      mapValidationMessage(PP, JP, RP, AP, fP) {
+        let sP, SP;
         try {
-          this.worker = Hb?.take() ?? zb()
-        } catch (mb) {
-          throw lb = !0, new Error(`The zstd decoder's worker did not start: ${(0,rb.d)(mb)}`)
+          const wP = dP.jEUS(this.__wbg_ptr, PP, JP, RP, LP(AP), LP(fP));
+          var GP = wP[0],
+            lP = wP[1];
+          if (wP[3]) throw GP = 0, lP = 0, oP(wP[2]);
+          return sP = GP, SP = lP, TP(GP, lP)
+        } finally {
+          dP.L9PO(sP, SP, 1)
         }
-        const Sb = this.worker;
-        this.decoded = (0, Vb.j)(((Lb, Vb) => {
-          this.reject = Vb;
-          const Hb = (bb, Lb) => {
-            Fb(Tb, Sb, [bb, Lb])
-          };
-          Hb("message", (bb => {
-            Yb();
-            try {
-              const Yb = Fb(kb, bb, []);
-              if (!0 === Yb) Lb();
-              else {
-                if ("string" === typeof Yb) throw Yb.startsWith(rb.b) && (lb = !0), new Error(Yb);
-                Qb(Yb, Fb(fb.x, Yb, []))
-              }
-            } catch (mb) {
-              Vb(mb)
-            }
-          })), Hb("error", (() => {
-            lb = !0, Vb(new Error("The zstd decoder's worker did not run"))
-          })), Hb("messageerror", (() => {
-            Vb(new Error(`${bb}'s decoder sent a piece that could not be read`))
-          }))
-        })), (0, fb.U)(this.decoded), Fb(Xb, Sb, [
-          [bb, Lb]
-        ])
       }
-      push(bb) {
-        Fb(Xb, this.worker, [bb, [Fb(ib, bb, [])]])
+      get moduleCodes() {
+        const PP = dP.xPCK(this.__wbg_ptr);
+        var JP = HP(PP[0], PP[1]);
+        return dP.L9PO(PP[0], 4 * PP[1], 4), JP
       }
-      end() {
-        Fb(Xb, this.worker, [null])
-      }
-      markWorkerFailed() {
-        lb = !0
-      }
-      fail(bb) {
-        this.reject(bb), this.terminate()
-      }
-      terminate() {
-        Fb(Gb, this.worker, [])
-      }
-    }
-
-    function zb() {
-      if (globalThis.Worker !== wb) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(Qb.p + Qb.u(88), Qb.b), {
-        name: "wasmZstdDecoder",
-        type: "module"
-      })
-    }
-    const Pb = Reflect.apply,
-      gb = ArrayBuffer,
-      Jb = "undefined" === typeof Response ? void 0 : Response,
-      eb = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      Kb = function() {
-        let bb;
-        void 0 !== eb && new eb({
-          __proto__: null,
-          start(Lb) {
-            const {
-              enqueue: Qb,
-              close: Yb,
-              error: Vb
-            } = Object.getPrototypeOf(Lb);
-            bb = {
-              enqueue: Qb,
-              close: Yb,
-              error: Vb
-            }
-          }
-        }, {
-          __proto__: null
-        });
-        return bb
-      }(),
-      pb = function() {
+      get uSP() {
+        let PP, JP;
         try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== Kb && (0, Sb.l)(Jb, "Response", !0) && (0, Sb.l)(eb, "ReadableStream", !0) && (0, Sb.l)(Kb.enqueue, "enqueue") && (0, Sb.l)(Kb.close, "close") && (0, Sb.l)(Kb.error, "error") && (0, Sb.l)(fb.ab, "body") && (0, Sb.l)(fb.N, "getReader") && (0, Sb.l)(fb.Y, "read")
-        } catch {
-          return !1
+          const RP = dP.prmd(this.__wbg_ptr);
+          return PP = RP[0], JP = RP[1], TP(RP[0], RP[1])
+        } finally {
+          dP.L9PO(PP, JP, 1)
         }
-      }();
-    async function Mb(bb, Lb, Qb, Yb, Hb, Sb, mb) {
-      const Ab = new gb(Lb),
-        {
-          controller: Fb,
-          compiled: wb
-        } = function(bb) {
-          try {
-            let bb;
-            const Lb = new eb({
-                __proto__: null,
-                start(Lb) {
-                  bb = Lb
-                }
-              }, {
-                __proto__: null
-              }),
-              Qb = new Jb(Lb, {
-                __proto__: null,
-                headers: {
-                  __proto__: null,
-                  "Content-Type": "application/wasm"
-                }
-              });
-            return {
-              controller: bb,
-              compiled: (0, fb.U)((0, fb.B)((0, fb.hb)(Qb)))
-            }
-          } catch (Lb) {
-            throw new Error(`${bb} could not be streamed into a compile: ${(0,rb.d)(Lb)}`)
-          }
-        }(bb),
-        {
-          enqueue: Xb,
-          close: Gb,
-          error: Tb
-        } = Kb,
-        kb = bb => {
-          try {
-            Pb(Tb, Fb, [bb])
-          } catch {}
-        };
-      let ib = 0;
-      const ab = (Qb, Yb) => {
-        if (ib + Yb > Lb) throw new Error(`${bb} decoded past its module's ${Lb} bytes`);
-        Pb(fb.db, new fb.o(Ab), [new fb.o(Qb), ib]);
-        try {
-          Pb(Xb, Fb, [new fb.o(Ab, ib, Yb)])
-        } catch {}
-        ib += Yb
-      };
-      let lb, Nb;
-      try {
-        lb = new xb(bb, Lb, ab, Yb, mb)
-      } catch (Mb) {
-        throw kb(Mb), Mb
       }
-      const sb = bb => {
-        lb.fail(bb), void 0 !== Nb && ob(Nb)
-      };
-      let zb = !1;
-      Qb.addEventListener("abort", (() => {
-        zb && lb.markWorkerFailed(), sb(new Error(`${bb} stalled`))
-      }), {
-        once: !0
-      }), (0, Vb.u)(wb, (() => {}), sb);
-      try {
-        let Sb;
-        try {
-          Sb = await fetch(bb, {
-            signal: Qb
-          })
-        } catch (Mb) {
-          throw new Error(`Fetching ${bb} failed: ${(0,rb.d)(Mb)}`)
-        }
-        const {
-          ok: mb,
-          status: Ab,
-          body: Fb
-        } = function(bb, Lb) {
-          try {
-            const {
-              ok: bb,
-              status: Qb
-            } = Lb;
-            return {
-              ok: bb,
-              status: Qb,
-              body: Pb(fb.ab, Lb, [])
-            }
-          } catch {
-            throw new Error(`${bb} came in a response a page script made`)
-          }
-        }(bb, Sb);
-        if (!mb) throw new Error(`Fetching ${bb} failed: HTTP ${Ab}`);
-        Yb();
-        const wb = Pb(fb.N, Fb, []);
-        Nb = wb;
-        const Xb = () => {
-          ob(wb)
-        };
-        for ((0, Vb.u)(lb.decoded, Xb, Xb);;) {
-          let Lb;
-          try {
-            Lb = await Pb(fb.Y, wb, [])
-          } catch (Mb) {
-            throw new Error(`Downloading ${bb} failed: ${(0,rb.d)(Mb)}`)
-          }
-          if (Lb.done) break;
-          Yb(), lb.push(Lb.value)
-        }
-        if (zb = !0, lb.end(), await lb.decoded, Hb(), ib !== Lb) throw new Error(`${bb} ended before its module did`)
-      } catch (Mb) {
-        throw kb(Mb), sb(Mb), Mb
+      get reads() {
+        const PP = dP.MNJH(this.__wbg_ptr);
+        var JP = HP(PP[0], PP[1]);
+        return dP.L9PO(PP[0], 4 * PP[1], 4), JP
       }
-      lb.terminate();
-      try {
-        Pb(Gb, Fb, [])
-      } catch {}
-      const pb = await wb;
-      return void 0 !== Sb && await (0, fb.y)(bb, new fb.o(Ab), {
-        sha256: Sb.sha256,
-        onMismatch: () => {}
-      }), pb
+      get validationModuleCodes() {
+        const PP = dP.Z25l(this.__wbg_ptr);
+        var JP = HP(PP[0], PP[1]);
+        return dP.L9PO(PP[0], 4 * PP[1], 4), JP
+      }
+      get validationModuleKeys() {
+        const PP = dP.KKpE(this.__wbg_ptr);
+        var JP = ZP(PP[0], PP[1]).slice();
+        return dP.L9PO(PP[0], 1 * PP[1], 1), JP
+      }
+      get variantFlags() {
+        const PP = dP.VQRf(this.__wbg_ptr);
+        var JP, RP, AP = (JP = PP[0], RP = PP[1], JP >>>= 0, (null !== hP && 0 !== hP.byteLength || (hP = new Uint16Array(dP.memory.buffer)), hP).subarray(JP / 2, JP / 2 + RP)).slice();
+        return dP.L9PO(PP[0], 2 * PP[1], 2), AP
+      }
+      get PGP() {
+        let PP, JP;
+        try {
+          const RP = dP.W8Wp(this.__wbg_ptr);
+          return PP = RP[0], JP = RP[1], TP(RP[0], RP[1])
+        } finally {
+          dP.L9PO(PP, JP, 1)
+        }
+      }
     }
 
-    function ob(bb) {
-      try {
-        (0, fb.U)(bb.cancel())
-      } catch {}
+    function sP(PP, JP, RP, AP, sP, SP, GP) {
+      const lP = XP(PP, dP.Cf9h),
+        wP = KP,
+        IP = XP(JP, dP.Cf9h),
+        gP = KP,
+        jP = XP(RP, dP.Cf9h),
+        vP = KP,
+        yP = rP(AP, dP.Cf9h),
+        zP = KP,
+        pP = XP(sP, dP.Cf9h),
+        xP = KP,
+        LP = XP(SP, dP.Cf9h),
+        HP = KP,
+        ZP = XP(GP, dP.Cf9h),
+        nP = KP,
+        DP = dP.ksRU(lP, wP, IP, gP, jP, vP, yP, zP, pP, xP, LP, HP, ZP, nP);
+      if (DP[2]) throw oP(DP[1]);
+      return fP.__wrap(DP[0])
     }
-    const jb = ".zst.bin",
-      Ib = 1e3;
-    let Eb = null;
 
-    function Ob(bb) {
-      return Eb ??= function() {
-        const bb = new Map,
-          Lb = "bloxd_wasm_webgpu:5769098,bloxd_wasm_webgl:6198671,bloxd_wasm_webgl1:5179712,bloxd_wasm_workers:222024,bloxd_wasm_models:479401,bloxd_wasm_client:3841711";
-        for (const Qb of Lb?.split(",") ?? []) {
-          const [Lb = "", Yb] = Qb.split(":"), Vb = Number(Yb);
-          Number.isInteger(Vb) && Vb > 0 && bb.set(Lb, Vb)
-        }
-        return bb
-      }(), Eb.get(bb)
+    function SP() {
+      const PP = dP.YYs4();
+      var JP = HP(PP[0], PP[1]);
+      return dP.L9PO(PP[0], 4 * PP[1], 4), JP
     }
-    async function Bb(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Yb = Ob(bb.name);
-      if (void 0 === Yb) return hb(await tb(bb, Lb, Qb), "cold-wasm");
-      const Hb = pb ? new sb : null;
-      let Sb;
+
+    function GP() {
+      const PP = dP.KVPM();
+      var JP = HP(PP[0], PP[1]);
+      return dP.L9PO(PP[0], 4 * PP[1], 4), JP
+    }
+
+    function lP() {
+      dP.qhLw()
+    }
+
+    function wP(PP, JP, RP, AP, fP) {
+      let sP, SP;
       try {
-        if ((0, Ab.e)(bb.url()) && await async function(bb) {
-            const Lb = new AbortController;
-            let Qb;
-            const Yb = (0, Vb.j)((bb => {
-              Qb = setTimeout((() => {
-                Lb.abort(), bb(null)
-              }), Ib)
-            }));
-            try {
-              const Qb = fetch(bb.href, {
-                  cache: "only-if-cached",
-                  mode: "same-origin",
-                  signal: Lb.signal
-                }),
-                Hb = await (0, Vb.q)([Qb, Yb]);
-              return !!Hb?.ok && ((0, fb.U)(Hb.body.cancel()), !0)
-            } catch {
-              return !1
-            } finally {
-              clearTimeout(Qb)
-            }
-          }(bb.url())) return Hb?.stop(), await async function(bb, Lb, Qb, Yb) {
-          let Vb = !1;
-          const Hb = Qb && {
-            sha256: Qb.sha256,
-            onMismatch: () => {
-              Vb = !0
-            }
-          };
-          try {
-            return hb(await tb(bb, Hb, {
-              ...Yb,
-              reloadOnMismatch: !1
-            }), "warm")
-          } catch (Sb) {
-            const Hb = await Cb(bb, Lb, Qb, null);
-            if (null === Hb) {
-              if (!Vb) throw Sb;
-              console.warn(`${(0,rb.d)(Sb)}: downloading it again past the HTTP cache`);
-              const Lb = await tb(bb, Qb, {
-                ...Yb,
-                reload: !0
-              });
-              return Qb?.onReloaded?.(), hb(Lb, "warm-reloaded")
-            }
-            return console.warn(`${bb.url().href} from the HTTP cache failed: ${(0,rb.d)(Sb)}: loaded its copy instead`), (0, mb.m)(bb), hb(Hb, Vb ? "warm-refused" : "warm-broken")
-          }
-        }(bb, Yb, Lb, Qb);
-        Sb = await Cb(bb, Yb, Lb, Hb)
+        const wP = XP(PP, dP.Cf9h),
+          IP = KP,
+          gP = rP(JP, dP.Cf9h),
+          jP = KP,
+          vP = XP(RP, dP.Cf9h),
+          yP = KP,
+          zP = rP(AP, dP.Cf9h),
+          pP = KP,
+          xP = function(PP, JP) {
+            const RP = JP(1 * PP.length, 1) >>> 0;
+            return iP().set(PP, RP / 1), KP = PP.length, RP
+          }(fP, dP.Cf9h),
+          LP = KP,
+          HP = dP.HLVz(wP, IP, gP, jP, vP, yP, zP, pP, xP, LP);
+        var GP = HP[0],
+          lP = HP[1];
+        if (HP[3]) throw GP = 0, lP = 0, oP(HP[2]);
+        return sP = GP, SP = lP, TP(GP, lP)
       } finally {
-        Hb?.stop()
+        dP.L9PO(sP, SP, 1)
       }
-      return null !== Sb ? ((0, mb.p)(bb), hb(Sb, "cold-worker")) : hb(await tb(bb, Lb, Qb), "cold-wasm")
     }
 
-    function hb(bb, Lb) {
+    function IP() {
+      let PP, JP;
+      try {
+        const RP = dP.i9p0();
+        return PP = RP[0], JP = RP[1], TP(RP[0], RP[1])
+      } finally {
+        dP.L9PO(PP, JP, 1)
+      }
+    }
+
+    function gP(PP) {
+      let JP, RP;
+      try {
+        const sP = dP.S10l(PP);
+        var AP = sP[0],
+          fP = sP[1];
+        if (sP[3]) throw AP = 0, fP = 0, oP(sP[2]);
+        return JP = AP, RP = fP, TP(AP, fP)
+      } finally {
+        dP.L9PO(JP, RP, 1)
+      }
+    }
+
+    function jP() {
+      return dP.Ibp3() >>> 0
+    }
+
+    function vP() {
+      let PP, JP;
+      try {
+        const RP = dP.Gnj2();
+        return PP = RP[0], JP = RP[1], TP(RP[0], RP[1])
+      } finally {
+        dP.L9PO(PP, JP, 1)
+      }
+    }
+
+    function yP(PP, JP) {
+      let RP, AP;
+      try {
+        const SP = XP(PP, dP.Cf9h),
+          GP = KP,
+          lP = rP(JP, dP.Cf9h),
+          wP = KP,
+          IP = dP.TwuQ(SP, GP, lP, wP);
+        var fP = IP[0],
+          sP = IP[1];
+        if (IP[3]) throw fP = 0, sP = 0, oP(IP[2]);
+        return RP = fP, AP = sP, TP(fP, sP)
+      } finally {
+        dP.L9PO(RP, AP, 1)
+      }
+    }
+
+    function zP(PP) {
+      let JP, RP;
+      try {
+        const sP = dP.HTBr(LP(PP));
+        var AP = sP[0],
+          fP = sP[1];
+        if (sP[3]) throw AP = 0, fP = 0, oP(sP[2]);
+        return JP = AP, RP = fP, TP(AP, fP)
+      } finally {
+        dP.L9PO(JP, RP, 1)
+      }
+    }
+
+    function pP() {
       return {
         __proto__: null,
-        module: bb,
-        path: Lb
-      }
-    }
-
-    function tb(bb, Lb, Qb) {
-      return void 0 === Ob(bb.name) ? (0, fb.F)(bb.url(), Lb, Qb) : (0, fb.F)(bb.url(), Lb, {
-        ...Qb,
-        hideThen: !0,
-        onDownloaded: () => {
-          (0, Ab.k)(bb.url()), Qb.onDownloaded?.()
-        }
-      })
-    }
-    async function Cb(bb, Lb, Qb, Yb) {
-      if (!pb || !Nb()) return null;
-      const Vb = bb.url(),
-        Hb = `${Vb.href}${jb}`;
-      try {
-        return await (0, fb.eb)(Hb, ((bb, Vb, Sb) => Mb(Hb, Lb, bb, Vb, Sb, Qb, Yb)))
-      } catch (Sb) {
-        return console.warn(`${(0,rb.d)(Sb)}: loading ${Vb.href} instead`), null
-      }
-    }
-    let qb = null,
-      ub = !1;
-    const cb = new Map,
-      yb = new Map;
-    let Wb = null;
-
-    function Db(bb) {
-      const Lb = Lb => bb.filter((bb => cb.get(bb)?.state === Lb)).length,
-        Qb = Lb("compiled");
-      return Qb > 0 && Qb === bb.length ? "compiled" : Qb + Lb("compiling") > 0 ? "compiling" : "none"
-    }
-
-    function Ub() {
-      return Wb ?? Db([...cb.keys()])
-    }
-
-    function Zb(bb, Lb, Qb) {
-      return null === qb ? qb = Rb(bb, Lb, Qb?.memoryMaximumBytes) : bb !== qb.build ? console.warn(`Bloxd wasm: ${bb.name} was asked for after ${qb.build.name} started loading, which this thread keeps`) : Lb.name !== qb.workers.name && console.warn(`Bloxd wasm: ${Lb.name} was asked for workers after ${qb.workers.name}, which this thread keeps`), Qb?.reloadFailedDownload && !ub && (0, Yb.fb)() && (ub = !0, qb = Rb(qb.build, qb.workers, qb.memoryMaximumBytes)), qb.loaded
-    }
-
-    function nb(bb) {
-      return null === qb ? (0, Vb.j)((bb => {
-        bb(!1)
-      })) : ((0, Yb.db)() && (qb = Rb(qb.build, qb.workers, bb ?? qb.memoryMaximumBytes)), qb.loaded)
-    }
-
-    function vb(bb, Lb) {
-      if (null !== qb) return (0, Vb.f)([]);
-      const Qb = bb.filter((bb => !cb.has(bb.name))).map((bb => {
-        const Qb = new AbortController,
-          Yb = () => {
-            Sb.downloaded = !1, null !== qb && Qb.abort()
+        Qzoj: {
+          __proto__: null,
+          lQfq: function(PP, JP) {
+            return LP(Error(TP(PP, JP)))
           },
-          Sb = {
-            compiled: tb(bb, (0, Hb.c)(bb.name, "ahead"), {
-              priority: Lb,
-              Hb: Qb.signal,
-              onDownloaded: () => {
-                Sb.downloaded = !0
-              },
-              onRefetch: Yb,
-              retries: {
-                onRetry: Yb
-              }
-            }),
-            cancel: Qb,
-            downloaded: !1,
-            state: "compiling"
-          };
-        return cb.set(bb.name, Sb), (0, Vb.j)((Lb => {
-          (0, Vb.u)(Sb.compiled, (() => {
-            Sb.downloaded = !0, Sb.state = "compiled", Lb()
-          }), (Yb => {
-            Sb.state = "failed", Qb.signal.aborted || console.warn(`Bloxd wasm: ${bb.name}'s compile ahead of the load failed: the load compiles it afresh`, Yb), Lb()
-          }))
-        }))
-      }));
-      return (0, Vb.f)(Qb)
-    }
-
-    function Rb(bb, Lb, Qb) {
-      Wb ??= Db(Lb.name === bb.name ? [bb.name] : [bb.name, Lb.name]);
-      const Hb = (0, Yb.H)((async () => {
-        (0, Sb.B)(), yb.clear();
-        const Qb = bL(bb),
-          Yb = Lb.name === bb.name ? Qb : bL(Lb);
-        for (const {
-            cancel: bb
+          GbQL: function(PP) {
+            return null === WP(PP)
+          },
+          V7Vq: function(PP) {
+            return "string" === typeof WP(PP)
+          },
+          J0Ue: function(PP, JP) {
+            const RP = WP(JP),
+              AP = "string" === typeof RP ? RP : void 0;
+            var fP, sP = void 0 === (fP = AP) || null === fP ? 0 : function(PP, JP, RP) {
+                if (void 0 === RP) {
+                  const RP = kP.encode(PP),
+                    AP = JP(RP.length, 1) >>> 0;
+                  return iP().subarray(AP, AP + RP.length).set(RP), KP = RP.length, AP
+                }
+                let AP = PP.length,
+                  fP = JP(AP, 1) >>> 0;
+                const sP = iP();
+                let SP = 0;
+                for (; SP < AP; SP++) {
+                  const JP = PP.charCodeAt(SP);
+                  if (JP > 127) break;
+                  sP[fP + SP] = JP
+                }
+                if (SP !== AP) {
+                  0 !== SP && (PP = PP.slice(SP)), fP = RP(fP, AP, AP = SP + 3 * PP.length, 1) >>> 0;
+                  const JP = iP().subarray(fP + SP, fP + AP);
+                  SP += kP.encodeInto(PP, JP).written, fP = RP(fP, AP, SP, 1) >>> 0
+                }
+                return KP = SP, fP
+              }(AP, dP.Cf9h, dP.L2Xi),
+              SP = KP;
+            DP().setInt32(PP + 4, SP, !0), DP().setInt32(PP + 0, sP, !0)
+          },
+          S8AS: function(PP, JP) {
+            throw new Error(TP(PP, JP))
+          },
+          YHYX: function(PP, JP) {
+            return WP(PP).charCodeAt(JP >>> 0)
+          },
+          CcS9: function(PP, JP) {
+            console.error(TP(PP, JP))
+          },
+          Iuut: function(PP) {
+            return WP(PP).length
+          },
+          oZ9n: function(PP, JP) {
+            return LP(TP(PP, JP))
+          },
+          aaHg: function(PP) {
+            oP(PP)
           }
-          of cb.values()) bb.abort();
-        cb.clear(), await (0, Vb.f)([Qb, Yb]);
-        const Hb = await Qb,
-          rb = await Yb;
-        return (0, Sb.B)(), {
-          module: Hb,
-          workerModule: rb
         }
-      }), bb, Qb);
-      return {
-        build: bb,
-        workers: Lb,
-        memoryMaximumBytes: Qb,
-        loaded: Hb
+      }
+    }
+    Symbol.dispose && (fP.prototype[Symbol.dispose] = fP.prototype.free);
+    const xP = "undefined" === typeof FinalizationRegistry ? {
+      register: () => {},
+      unregister: () => {}
+    } : new FinalizationRegistry((PP => dP.E0O5(PP, 1)));
+
+    function LP(PP) {
+      OP === mP.length && mP.push(mP.length + 1);
+      const JP = OP;
+      return OP = mP[JP], mP[JP] = PP, JP
+    }
+
+    function HP(PP, JP) {
+      PP >>>= 0;
+      const RP = DP(),
+        AP = [];
+      for (let fP = PP; fP < PP + 4 * JP; fP += 4) AP.push(oP(RP.getUint32(fP, !0)));
+      return AP
+    }
+
+    function ZP(PP, JP) {
+      return PP >>>= 0, iP().subarray(PP / 1, PP / 1 + JP)
+    }
+    let nP = null;
+
+    function DP() {
+      return null !== nP && nP.buffer === dP.memory.buffer || (nP = new DataView(dP.memory.buffer)), nP
+    }
+
+    function TP(PP, JP) {
+      return function(PP, JP) {
+        FP += JP, FP >= cP && (NP = new TextDecoder("utf-8", {
+          ignoreBOM: !0,
+          fatal: !0
+        }), NP.decode(), FP = JP);
+        return NP.decode(iP().subarray(PP, PP + JP))
+      }(PP >>> 0, JP)
+    }
+    let hP = null;
+    let aP = null;
+    let YP = null;
+
+    function iP() {
+      return null !== YP && 0 !== YP.byteLength || (YP = new Uint8Array(dP.memory.buffer)), YP
+    }
+
+    function WP(PP) {
+      return mP[PP]
+    }
+    let mP = new Array(1024).fill(void 0);
+    mP.push(void 0, null, !0, !1);
+    let OP = mP.length;
+
+    function rP(PP, JP) {
+      const RP = JP(4 * PP.length, 4) >>> 0;
+      return (null !== aP && 0 !== aP.byteLength || (aP = new Uint32Array(dP.memory.buffer)), aP).set(PP, RP / 4), KP = PP.length, RP
+    }
+
+    function XP(PP, JP) {
+      const RP = JP(4 * PP.length, 4) >>> 0,
+        AP = DP();
+      for (let fP = 0; fP < PP.length; fP++) AP.setUint32(RP + 4 * fP, LP(PP[fP]), !0);
+      return KP = PP.length, RP
+    }
+
+    function oP(PP) {
+      const JP = WP(PP);
+      return function(PP) {
+        PP < 1028 || (mP[PP] = OP, OP = PP)
+      }(PP), JP
+    }
+    let NP = new TextDecoder("utf-8", {
+      ignoreBOM: !0,
+      fatal: !0
+    });
+    NP.decode();
+    const cP = 2146435072;
+    let FP = 0;
+    const kP = new TextEncoder;
+    "encodeInto" in kP || (kP.encodeInto = function(PP, JP) {
+      const RP = kP.encode(PP);
+      return JP.set(RP), {
+        read: PP.length,
+        written: RP.length
+      }
+    });
+    let qP, eP, dP, KP = 0;
+
+    function BP(PP, JP) {
+      return eP = PP, dP = PP.exports, qP = JP, nP = null, hP = null, aP = null, YP = null, dP.QOjV(), dP
+    }
+
+    function QP(PP) {
+      if (void 0 !== dP) return dP;
+      void 0 !== PP && (Object.getPrototypeOf(PP) === Object.prototype ? ({
+        module: PP
+      } = PP) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const JP = pP();
+      PP instanceof WebAssembly.Module || (PP = new WebAssembly.Module(PP));
+      return BP(new WebAssembly.Instance(PP, JP), PP)
+    }
+    async function CP(PP) {
+      if (void 0 !== dP) return dP;
+      void 0 !== PP && (Object.getPrototypeOf(PP) === Object.prototype ? ({
+        module_or_path: PP
+      } = PP) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const JP = pP();
+      ("string" === typeof PP || "function" === typeof Request && PP instanceof Request || "function" === typeof URL && PP instanceof URL) && (PP = fetch(PP));
+      const {
+        instance: RP,
+        module: AP
+      } = await async function(PP, JP) {
+        if ("function" === typeof Response && PP instanceof Response) {
+          if (!PP.ok) throw new Error(`failed to fetch Wasm: ${PP.status} ${PP.statusText} fetching '${PP.url}'`);
+          if ("function" === typeof WebAssembly.instantiateStreaming) try {
+            return await WebAssembly.instantiateStreaming(PP, JP)
+          } catch (RP) {
+            if (! function(PP) {
+                switch (PP) {
+                  case "basic":
+                  case "cors":
+                  case "default":
+                    return !0
+                }
+                return !1
+              }(PP.type) || "application/wasm" === PP.headers.get("Content-Type")) throw RP;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", RP)
+          }
+          const AP = await PP.arrayBuffer();
+          return await WebAssembly.instantiate(AP, JP)
+        } {
+          const RP = await WebAssembly.instantiate(PP, JP);
+          return RP instanceof WebAssembly.Instance ? {
+            instance: RP,
+            module: PP
+          } : RP
+        }
+      }(await PP, JP);
+      return BP(RP, AP)
+    }
+    var MP = RP(3042),
+      UP = RP(8724);
+    class tP extends Error {
+      stage;
+      constructor(PP, JP) {
+        super((0, MP.D)(PP, JP), {
+          cause: JP
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = PP
+      }
+    }
+    let bP = null,
+      VP = null;
+
+    function EP() {
+      return bP ? Promise.resolve(bP) : (VP || (VP = async function() {
+        let PP;
+        try {
+          PP = await (0, MP.F)(new RP.U(RP(8728)), (0, UP.e)("bloxd_wasm_shader_pack", "optional"))
+        } catch (JP) {
+          throw new tP((0, MP.H)(JP), JP)
+        }
+        try {
+          await CP({
+            module_or_path: PP
+          })
+        } catch (JP) {
+          throw new tP("instantiate", JP)
+        }
+        return bP = AP, bP
+      }(), VP.then(void 0, (() => {
+        VP = null
+      }))), VP)
+    }
+    var uP = RP(8736);
+
+    function PJ(PP) {
+      let [JP, RP, AP, fP] = PP;
+      const sP = {
+        file: JP,
+        line: RP,
+        message: AP
+      };
+      return fP && (sP.variants = fP.map(uP.j)), sP
+    }
+
+    function JJ(PP) {
+      return JSON.parse(PP).map(PJ)
+    }
+
+    function RJ(PP, JP) {
+      if (!Number.isInteger(PP) || PP < 0 || PP > 4294967295) throw new Error(`${JP} ${PP} is not a whole number from 0 to 4294967295`);
+      return PP
+    }
+
+    function AJ(PP) {
+      return [PP.named.map((PP => PP.name)), Uint32Array.from(PP.named, (PP => RJ(PP.id, "Texture ID")))]
+    }
+    const fJ = new WeakMap;
+    const sJ = new WeakMap,
+      SJ = new WeakSet;
+
+    function GJ(PP, JP) {
+      if (SJ.has(PP)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+      try {
+        return JP()
+      } catch (RP) {
+        throw RP instanceof WebAssembly.RuntimeError && SJ.add(PP), RP
       }
     }
 
-    function db(bb) {
-      return yb.get(bb)
+    function lJ(PP) {
+      let JP = sJ.get(PP);
+      if (!JP) {
+        let RP, AP;
+        JP = {
+          gC: (JP, RP) => GJ(PP, (() => function(PP, JP, RP) {
+            const AP = PP.gC(JP.map((PP => PP.path)), JP.map((PP => PP.source)), ...AJ(RP), RP.aliases.map((PP => PP.name)), RP.aliases.map((PP => PP.texture)), RP.aliases.map((PP => PP.kind)));
+            let fP = !1;
+            try {
+              const PP = AP.validationModuleCodes,
+                JP = Array.from(AP.validationModuleKeys, ((JP, RP) => ({
+                  key: (0, uP.j)(JP),
+                  code: PP[RP]
+                }))),
+                RP = {
+                  errors: JJ(AP.ESP),
+                  offInStrict: JJ(AP.uSP),
+                  warnings: JJ(AP.PGP),
+                  variants: (0, uP.f)(AP),
+                  validationModules: JP,
+                  features: AP.features
+                };
+              return JP.forEach(((PP, JP) => {
+                fJ.set(PP, {
+                  pack: AP,
+                  index: JP
+                })
+              })), fP = JP.length > 0, RP
+            } finally {
+              fP || AP.free()
+            }
+          }(PP, JP, RP))),
+          mapValidationMessage: (JP, RP) => {
+            const AP = fJ.get(JP);
+            if (!AP) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return PJ(JSON.parse(GJ(PP, (() => AP.pack.mapValidationMessage(AP.index, RP.lineNum, RP.linePos, RP.message, RP.type)))))
+          },
+          MSP: JP => GJ(PP, (() => function(PP, JP) {
+            const RP = new Int32Array(JP.length),
+              AP = [];
+            return JP.forEach(((PP, JP) => {
+              RP[JP] = PP.variants ? PP.variants.length : -1;
+              for (const RP of PP.variants ?? []) AP.push((0, uP.h)(RP))
+            })), JJ(PP.MSP(JP.map((PP => PP.file)), Uint32Array.from(JP, (PP => RJ(PP.line, "Diagnostic line"))), JP.map((PP => PP.message)), RP, Uint8Array.from(AP)))
+          }(PP, JP))),
+          pC: JP => GJ(PP, (() => PP.pC(...AJ(JP)))),
+          get SHADER_PACK_HEADER_VERSION() {
+            return RP ??= GJ(PP, (() => PP.bSP())), RP
+          },
+          get DEFAULT_SHADER_PACK_FILES() {
+            return AP ??= GJ(PP, (() => {
+              const JP = PP.QSP();
+              return PP.BSP().map(((PP, RP) => ({
+                path: PP,
+                source: JP[RP]
+              })))
+            })), AP
+          },
+          VSP: JP => GJ(PP, (() => PP.VSP(JP))),
+          resolveHeader: JP => GJ(PP, (() => PP.tSP((0, uP.h)(JP)))),
+          USP: () => GJ(PP, (() => PP.USP()))
+        }, sJ.set(PP, JP)
+      }
+      return JP
+    }
+    var wJ = RP(5386),
+      IJ = RP(1020),
+      gJ = RP(5037);
+    const jJ = "bloxdShaderPackWasmFailureReported";
+    let vJ = null;
+
+    function yJ() {
+      return vJ ??= async function() {
+        if ("undefined" === typeof WebAssembly) return zJ("unsupported", "This browser has no WebAssembly"), null;
+        const PP = (0, gJ.loadShaderPackTextures)().then((() => !0), (PP => (console.error("Could not load the shader pack textures, so shader packs can't run", PP), !1)));
+        try {
+          await (0, IJ.m)();
+          const JP = await async function() {
+            let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EP;
+            return lJ(await PP())
+          }();
+          return await PP ? JP : null
+        } catch (JP) {
+          const PP = JP instanceof Error ? JP.message : String(JP);
+          return zJ(wJ.c[JP instanceof tP ? JP.stage : "instantiate"], PP), null
+        }
+      }(), vJ
     }
 
-    function bL(bb) {
-      const Lb = performance.now(),
-        Qb = cb.get(bb.name);
-      cb.delete(bb.name);
-      const Yb = !0 === Qb?.downloaded ? Qb : void 0;
-      return void 0 !== Qb && void 0 === Yb && Qb.cancel.abort(), (0, Vb.j)(((Qb, Hb) => {
-        const Sb = (Yb, Vb) => {
-            yb.set(bb.name, {
-              path: Vb,
-              ms: performance.now() - Lb
-            }), Qb(Yb)
-          },
-          rb = () => {
-            (0, Vb.u)(QL(bb, "load"), (bb => {
-              let {
-                module: Lb,
-                path: Qb
-              } = bb;
-              Sb(Lb, Qb)
-            }), Hb)
-          };
-        void 0 === Yb ? rb() : (0, Vb.u)(Yb.compiled, (bb => {
-          Sb(bb, "ahead")
-        }), rb)
-      }))
-    }
-    async function LL(bb, Lb) {
-      const {
-        module: Qb
-      } = await QL(bb, "optional", {
-        retries: Lb
-      });
-      return Qb
-    }
-    async function QL(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      return await Bb(bb, (0, Hb.c)(bb.name, Lb), Qb)
+    function zJ(PP, JP) {
+      (0, wJ.h)(jJ, `Shader pack wasm ${PP}, so shader packs can't run: ${JP}`, JP, `shader_pack_${PP}`)
     }
   },
-  8640: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb
+  8728: (PP, JP, RP) => {
+    PP.exports = RP.p + "static/media/bloxd_wasm_shader_pack_bg.5b28b0e1ced4389ffc73.wasm"
+  },
+  8724: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => SP
     });
-    var Yb = Qb(2979),
-      Vb = Qb(6668),
-      Hb = Qb(6655);
+    var AP = RP(3042),
+      fP = RP(6697),
+      sP = RP(6693);
 
-    function Sb(bb, Lb) {
-      const Qb = Object.prototype.hasOwnProperty.call(Vb.c, bb) ? Vb.c[bb]() : void 0;
-      if (void 0 !== Qb) return {
-        sha256: Qb,
+    function SP(PP, JP) {
+      const RP = Object.prototype.hasOwnProperty.call(fP.d, PP) ? fP.d[PP]() : void 0;
+      if (void 0 !== RP) return {
+        sha256: RP,
         onMismatch: () => {
-          (0, Hb.z)(bb, Lb)
+          (0, sP.B)(PP, JP)
         },
         onReloaded: () => {
-          (0, Hb.z)(bb, "reload")
+          (0, sP.B)(PP, "reload")
         }
       };
-      throw new Yb.i(`${bb} has no release digest, so this build refuses it`)
+      throw new AP.h(`${PP} has no release digest, so this build refuses it`)
     }
   },
-  39132: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Ab,
-      i: () => Fb,
-      m: () => mb,
-      p: () => fb
+  8736: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => iP,
+      f: () => WP,
+      h: () => hP,
+      j: () => TP
     });
-    var Yb = Qb(2988),
-      Vb = Qb(2979),
-      Hb = Qb(39135);
-    const Sb = new Map;
-    let rb = null;
+    var AP = RP(8741);
+    const fP = 8,
+      sP = 3,
+      SP = 1,
+      GP = 2,
+      lP = 4,
+      wP = 8,
+      IP = 16,
+      gP = 32,
+      jP = 64,
+      vP = 128,
+      yP = 256,
+      zP = 512,
+      pP = 1024,
+      xP = 2048,
+      LP = 16384,
+      HP = 32768,
+      ZP = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", AP.l, AP.i];
 
-    function fb(bb) {
-      const Lb = bb.url();
-      Sb.set(Lb.href, {
-        url: Lb,
-        replace: !0 === Sb.get(Lb.href)?.replace
-      })
+    function nP(PP) {
+      if (!PP) return 0;
+      const JP = ZP.indexOf(PP);
+      if (JP <= 0) throw new Error(`"${PP}" is not a shader pack hook function`);
+      return JP
     }
 
-    function mb(bb) {
-      const Lb = bb.url();
-      (0, Hb.j)(Lb), Sb.set(Lb.href, {
-        url: Lb,
-        replace: !0
-      })
+    function DP(PP) {
+      if (0 === PP) return null;
+      const JP = ZP[PP];
+      if (void 0 === JP) throw new Error(`${PP} is not a shader pack hook function id`);
+      return JP
     }
 
-    function Ab() {
-      let bb = 0;
-      for (const {
-          url: Lb,
-          replace: Qb
-        }
-        of Sb.values())(0, Hb.i)(Lb, Qb) && bb++;
+    function TP(PP) {
+      const JP = AP.c.length;
       return {
-        due: Sb.size - bb,
-        filledBefore: bb
+        strict: PP >= JP,
+        program: AP.c[PP % JP]
       }
     }
 
-    function Fb() {
-      return rb ??= async function() {
-        const bb = {
-          downloaded: 0,
-          failed: 0
-        };
-        for (const [Qb, {
-            url: rb,
-            replace: fb
-          }] of [...Sb])
-          if ((0, Hb.i)(rb, fb)) Sb.delete(Qb);
-          else {
-            try {
-              await (0, Vb.G)(rb, {
-                priority: "low",
-                cache: fb ? "reload" : "default",
-                keep: !1
-              })
-            } catch (Lb) {
-              console.warn(`Bloxd wasm: ${Qb} didn't download for the HTTP cache: its next load takes its copy again: ${(0,Yb.d)(Lb)}`), bb.failed++;
-              continue
-            }
-            Sb.delete(Qb), (0, Hb.m)(rb, fb), bb.downloaded++
-          } return bb
-      }().finally((() => {
-        rb = null
-      })), rb
+    function hP(PP) {
+      return Number(PP.strict) * AP.c.length + AP.c.indexOf(PP.program)
+    }
+
+    function aP(PP) {
+      return "" === PP ? [] : PP.split(" ")
+    }
+
+    function YP(PP) {
+      if (null === PP) return 0;
+      if (PP === AP.l) return yP;
+      if (PP === AP.i) return zP;
+      throw new Error(`"${PP}" is not what bloxdSky calls`)
+    }
+
+    function iP(PP) {
+      const JP = {
+        variantFlags: new Uint16Array(fP),
+        hooks: new Uint8Array(fP * sP),
+        moduleCodes: Array(fP).fill(""),
+        reads: Array(2 * fP).fill("")
+      };
+      for (const RP of PP) {
+        const PP = hP(RP.key),
+          AP = (PP, JP) => null === RP.hooks.surface || RP.reads.fragment.includes(PP) ? 0 : JP;
+        JP.variantFlags[PP] = (RP.sceneDepth ? SP : 0) | (RP.movesVertices ? GP : 0) | (RP.sunShadow ? lP : 0) | (RP.airShadow ? wP : 0) | (RP.discards ? IP : 0) | AP("localPosition", gP) | AP("enchantSpeed", jP) | AP("enchantTier", vP) | YP(RP.sky) | (RP.noise ? pP : 0) | (RP.stars ? xP : 0) | (RP.texel ? LP : 0) | (RP.skyCells ? HP : 0), JP.hooks[PP * sP] = nP(RP.hooks.vertex), JP.hooks[PP * sP + 1] = nP(RP.hooks.surface), JP.hooks[PP * sP + 2] = nP(RP.hooks.light), JP.moduleCodes[PP] = RP.moduleCode, JP.reads[2 * PP] = RP.reads.vertex.join(" "), JP.reads[2 * PP + 1] = RP.reads.fragment.join(" ")
+      }
+      if (PP.some((PP => void 0 !== PP.retryModuleCode))) {
+        const RP = Array(fP).fill("");
+        for (const JP of PP) RP[hP(JP.key)] = JP.retryModuleCode ?? "";
+        JP.moduleCodes.push(...RP)
+      }
+      return JP
+    }
+
+    function WP(PP) {
+      const {
+        hooks: JP,
+        moduleCodes: RP,
+        reads: gP
+      } = PP;
+      return Array.from(PP.variantFlags, ((PP, jP) => {
+        const vP = jP * sP,
+          ZP = RP[fP + jP];
+        return {
+          key: TP(jP),
+          hooks: {
+            vertex: DP(JP[vP]),
+            surface: DP(JP[vP + 1]),
+            light: DP(JP[vP + 2])
+          },
+          moduleCode: RP[jP],
+          sceneDepth: 0 !== (PP & SP),
+          sunShadow: 0 !== (PP & lP),
+          airShadow: 0 !== (PP & wP),
+          movesVertices: 0 !== (PP & GP),
+          discards: 0 !== (PP & IP),
+          sky: 0 !== (PP & yP) ? AP.l : 0 !== (PP & zP) ? AP.i : null,
+          noise: 0 !== (PP & pP),
+          stars: 0 !== (PP & xP),
+          texel: 0 !== (PP & LP),
+          skyCells: 0 !== (PP & HP),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(RP[jP]),
+          reads: {
+            vertex: aP(gP[2 * jP]),
+            fragment: aP(gP[2 * jP + 1])
+          },
+          ...ZP ? {
+            retryModuleCode: ZP
+          } : {}
+        }
+      }))
     }
   },
-  39135: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Fb,
-      i: () => Tb,
-      j: () => Xb,
-      k: () => wb,
-      m: () => kb
+  8741: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => AP,
+      e: () => sP,
+      i: () => SP,
+      l: () => fP,
+      o: () => wP,
+      s: () => IP,
+      t: () => GP,
+      x: () => lP
     });
-    const Yb = "bloxd-wasmDownloaded",
-      Vb = "bloxd-wasmFilled",
-      Hb = 12;
+    const AP = ["terrain", "liquid", "model", "sky"],
+      fP = "bloxdSkyLight",
+      sP = "bloxdSky",
+      SP = "bloxdDefaultSkyLight";
 
-    function Sb(bb) {
-      return bb.pathname.slice(bb.pathname.lastIndexOf("/") + 1)
+    function GP() {
+      const PP = [];
+      for (const JP of [!1, !0])
+        for (const RP of AP) PP.push({
+          strict: JP,
+          program: RP
+        });
+      return PP
     }
 
-    function rb(bb) {
-      try {
-        if ("undefined" === typeof localStorage) return null;
-        const Lb = JSON.parse(localStorage.getItem(bb) ?? "[]");
-        return Array.isArray(Lb) ? Lb.filter((bb => "string" === typeof bb)) : []
-      } catch (Lb) {
-        return console.warn(`Bloxd wasm: the record ${bb} could not be read: taking it as empty`, Lb), null
-      }
+    function lP(PP) {
+      return `${PP.strict?"strict":"allow"}.${PP.program}`
     }
 
-    function fb(bb, Lb, Qb) {
-      try {
-        localStorage.setItem(bb, JSON.stringify(Lb.slice(-Hb)))
-      } catch (Yb) {
-        console.warn(`Bloxd wasm: ${Qb}`, Yb)
-      }
+    function wP(PP) {
+      return !PP.hooks.vertex && !PP.hooks.surface && !PP.hooks.light
     }
 
-    function mb(bb, Lb) {
-      return bb.filter((bb => bb !== Lb))
-    }
-
-    function Ab(bb, Lb, Qb) {
-      const Yb = rb(bb);
-      null !== Yb && fb(bb, [...mb(Yb, Lb), Lb], Qb)
-    }
-
-    function Fb(bb) {
-      return function(bb, Lb) {
-        return rb(bb)?.includes(Sb(Lb)) ?? !1
-      }(Yb, bb)
-    }
-
-    function wb(bb) {
-      Ab(Yb, Sb(bb), `${Sb(bb)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
-    }
-
-    function Xb(bb) {
-      const Lb = rb(Yb),
-        Qb = Sb(bb);
-      !0 === Lb?.includes(Qb) && fb(Yb, mb(Lb, Qb), `${Qb} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
-    }
-
-    function Gb(bb, Lb) {
-      return Lb ? `${Sb(bb)}#replace` : Sb(bb)
-    }
-
-    function Tb(bb, Lb) {
-      return rb(Vb)?.includes(Gb(bb, Lb)) ?? !1
-    }
-
-    function kb(bb, Lb) {
-      Ab(Vb, Gb(bb, Lb), `${Sb(bb)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), wb(bb)
+    function IP(PP, JP) {
+      return "off" !== JP && (null === PP || PP.some((PP => PP.key.strict === ("strict" === JP) && !wP(PP))))
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

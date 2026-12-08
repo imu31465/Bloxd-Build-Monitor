@@ -17,9 +17,9 @@ Each report is updated in place on every build and links directly to immutable G
 
 | Environment | Checked at (JST) | Build | Main bundle |
 |---|---|---|---|
-| bloxd.io | 2026-12-08T03:47:55+09:00 | 0b7cto.2022fe5f | `bundles/bloxd.io/main.js` · 3.84 MB · `2331756e7ec7…` |
-| preprod.bloxd.io | 2026-12-08T03:48:56+09:00 | c6caxy.bad429cd | `bundles/preprod.bloxd.io/main.js` · 3.86 MB · `d4695104447c…` |
-| staging.bloxd.io | 2026-12-08T03:48:56+09:00 | 0b7cto.2022fe5f | `bundles/staging.bloxd.io/main.js` · 3.84 MB · `2331756e7ec7…` |
+| bloxd.io | 2026-12-09T00:33:51+09:00 | 0b7cto.2022fe5f | `bundles/bloxd.io/main.js` · 3.84 MB · `2331756e7ec7…` |
+| preprod.bloxd.io | 2026-12-09T00:33:52+09:00 | i61msn.7a9e44af | `bundles/preprod.bloxd.io/main.js` · 3.87 MB · `6ed970be727a…` |
+| staging.bloxd.io | 2026-12-09T00:34:55+09:00 | 0b7cto.2022fe5f | `bundles/staging.bloxd.io/main.js` · 3.84 MB · `2331756e7ec7…` |
 
 ## Main bundle details
 
@@ -28,11 +28,11 @@ Each report is updated in place on every build and links directly to immutable G
   - sha256: `2331756e7ec7c6d5df5271187dd70415e4a291edf45698f05a5907c15cd8dd5b`
   - archived build files: 829 (58.81 MB total, full manifest in `.monitor-state.json`)
   - wasm modules: 12 (19.06 MB total) — [wasm/bloxd.io/](wasm/bloxd.io/index.md)
-- **preprod.bloxd.io** — source: https://preprod.bloxd.io/static/js/c6caxy.main.bad429cd.js
-  - file: `bundles/preprod.bloxd.io/main.js` · 4,048,767 bytes (3.86 MB)
-  - sha256: `d4695104447c0c4cb372bc3f882d3d1cfc48061da5da3c06212a2fc352f5a3eb`
-  - archived build files: 829 (58.93 MB total, full manifest in `.monitor-state.json`)
-  - wasm modules: 12 (19.06 MB total) — [wasm/preprod.bloxd.io/](wasm/preprod.bloxd.io/index.md)
+- **preprod.bloxd.io** — source: https://preprod.bloxd.io/static/js/i61msn.main.7a9e44af.js
+  - file: `bundles/preprod.bloxd.io/main.js` · 4,058,252 bytes (3.87 MB)
+  - sha256: `6ed970be727adc41e2b59ad932bbed61b42b9b618c3da63423f218d536221da2`
+  - archived build files: 831 (58.93 MB total, full manifest in `.monitor-state.json`)
+  - wasm modules: 12 (19.10 MB total) — [wasm/preprod.bloxd.io/](wasm/preprod.bloxd.io/index.md)
 - **staging.bloxd.io** — source: https://staging.bloxd.io/static/js/0b7cto.main.2022fe5f.js
   - file: `bundles/staging.bloxd.io/main.js` · 4,026,332 bytes (3.84 MB)
   - sha256: `2331756e7ec7c6d5df5271187dd70415e4a291edf45698f05a5907c15cd8dd5b`

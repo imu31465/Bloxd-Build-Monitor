@@ -1,776 +1,462 @@
 export const id = 675;
 export const ids = [675];
 export const modules = {
-  57480: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      ReadExrDataAsync: () => FL,
-      _ExrTextureLoader: () => AL
+  57906: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      _KTXTextureLoader: () => yP
     });
-    var Yb = Qb(42366),
-      Vb = Qb(40659),
-      Hb = Qb(44260);
-    const Sb = 4,
-      rb = 4,
-      fb = 1,
-      mb = 2,
-      Ab = 8,
-      Fb = 65536,
-      wb = Fb >> 3,
-      Xb = 14,
-      Gb = 65537,
-      Tb = 1 << Xb,
-      kb = Tb - 1,
-      ib = 59,
-      ab = 63,
-      lb = 2 + ab - ib;
-    var Nb, sb;
-
-    function xb(bb, Lb) {
-      const Qb = new Uint8Array(bb);
-      let Yb = 0;
-      for (; 0 != Qb[Lb.value + Yb];) Yb += 1;
-      const Vb = (new TextDecoder).decode(Qb.slice(Lb.value, Lb.value + Yb));
-      return Lb.value = Lb.value + Yb + 1, Vb
-    }
-
-    function zb(bb, Lb) {
-      const Qb = bb.getInt32(Lb.value, !0);
-      return Lb.value += Sb, Qb
-    }
-
-    function Pb(bb, Lb) {
-      const Qb = bb.getUint32(Lb.value, !0);
-      return Lb.value += Sb, Qb
-    }
-
-    function gb(bb, Lb) {
-      const Qb = bb.getUint8(Lb.value);
-      return Lb.value += fb, Qb
-    }
-
-    function Jb(bb, Lb) {
-      const Qb = bb.getUint16(Lb.value, !0);
-      return Lb.value += mb, Qb
-    }
-
-    function eb(bb, Lb) {
-      const Qb = bb[Lb.value];
-      return Lb.value += fb, Qb
-    }
-
-    function Kb(bb, Lb) {
-      let Qb;
-      return Qb = "getBigInt64" in DataView.prototype ? Number(bb.getBigInt64(Lb.value, !0)) : bb.getUint32(Lb.value + 4, !0) + Number(bb.getUint32(Lb.value, !0) << 32), Lb.value += Ab, Qb
-    }
-
-    function pb(bb, Lb) {
-      const Qb = bb.getFloat32(Lb.value, !0);
-      return Lb.value += rb, Qb
-    }
-
-    function Mb(bb, Lb) {
-      return (0, Hb.c)(Jb(bb, Lb))
-    }
-
-    function ob(bb, Lb) {
-      return (0, Hb.j)((0, Vb.Clamp)(pb(bb, Lb), -Hb.g, Hb.g))
-    }
-
-    function jb(bb, Lb, Qb, Yb) {
-      switch (Qb) {
-        case "string":
-        case "stringvector":
-        case "iccProfile":
-          return function(bb, Lb, Qb) {
-            const Yb = (new TextDecoder).decode(new Uint8Array(bb).slice(Lb.value, Lb.value + Qb));
-            return Lb.value = Lb.value + Qb, Yb
-          }(bb.buffer, Lb, Yb);
-        case "chlist":
-          return function(bb, Lb, Qb) {
-            const Yb = Lb.value,
-              Vb = [];
-            for (; Lb.value < Yb + Qb - 1;) {
-              const Qb = xb(bb.buffer, Lb),
-                Yb = zb(bb, Lb),
-                Hb = gb(bb, Lb);
-              Lb.value += 3;
-              const Sb = zb(bb, Lb),
-                rb = zb(bb, Lb);
-              Vb.push({
-                name: Qb,
-                pixelType: Yb,
-                pLinear: Hb,
-                xSampling: Sb,
-                ySampling: rb
-              })
-            }
-            return Lb.value += 1, Vb
-          }(bb, Lb, Yb);
-        case "chromaticities":
-          return function(bb, Lb) {
-            return {
-              redX: pb(bb, Lb),
-              redY: pb(bb, Lb),
-              greenX: pb(bb, Lb),
-              greenY: pb(bb, Lb),
-              blueX: pb(bb, Lb),
-              blueY: pb(bb, Lb),
-              whiteX: pb(bb, Lb),
-              whiteY: pb(bb, Lb)
-            }
-          }(bb, Lb);
-        case "compression":
-          return function(bb, Lb) {
-            return gb(bb, Lb)
-          }(bb, Lb);
-        case "box2i":
-          return function(bb, Lb) {
-            return {
-              xMin: zb(bb, Lb),
-              yMin: zb(bb, Lb),
-              xMax: zb(bb, Lb),
-              yMax: zb(bb, Lb)
-            }
-          }(bb, Lb);
-        case "lineOrder":
-          return function(bb, Lb) {
-            const Qb = gb(bb, Lb);
-            return sb[Qb]
-          }(bb, Lb);
-        case "float":
-          return pb(bb, Lb);
-        case "v2f":
-          return function(bb, Lb) {
-            return [pb(bb, Lb), pb(bb, Lb)]
-          }(bb, Lb);
-        case "v3f":
-          return function(bb, Lb) {
-            return [pb(bb, Lb), pb(bb, Lb), pb(bb, Lb)]
-          }(bb, Lb);
-        case "int":
-          return zb(bb, Lb);
-        case "rational":
-          return function(bb, Lb) {
-            return [zb(bb, Lb), Pb(bb, Lb)]
-          }(bb, Lb);
-        case "timecode":
-          return function(bb, Lb) {
-            return [Pb(bb, Lb), Pb(bb, Lb)]
-          }(bb, Lb);
-        case "preview":
-          return Lb.value += Yb, "skipped";
-        default:
-          return void(Lb.value += Yb)
+    var AP = RP(42702);
+    class fP {
+      constructor(PP, JP) {
+        if (this.data = PP, this.isInvalid = !1, !fP.IsValid(PP)) return this.isInvalid = !0, void AP.e.Error("texture missing KTX identifier");
+        const RP = Uint32Array.BYTES_PER_ELEMENT,
+          sP = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * RP),
+          SP = 67305985 === sP.getUint32(0, !0);
+        return this.glType = sP.getUint32(1 * RP, SP), this.glTypeSize = sP.getUint32(2 * RP, SP), this.glFormat = sP.getUint32(3 * RP, SP), this.glInternalFormat = sP.getUint32(4 * RP, SP), this.glBaseInternalFormat = sP.getUint32(5 * RP, SP), this.pixelWidth = sP.getUint32(6 * RP, SP), this.pixelHeight = sP.getUint32(7 * RP, SP), this.pixelDepth = sP.getUint32(8 * RP, SP), this.numberOfArrayElements = sP.getUint32(9 * RP, SP), this.numberOfFaces = sP.getUint32(10 * RP, SP), this.numberOfMipmapLevels = sP.getUint32(11 * RP, SP), this.bytesOfKeyValueData = sP.getUint32(12 * RP, SP), 0 !== this.glType ? (AP.e.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (AP.e.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (AP.e.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== JP ? (AP.e.Error("number of faces expected" + JP + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = fP.COMPRESSED_2D))
       }
-    }
-
-    function Ib(bb) {
-      for (let Lb = 1; Lb < bb.length; Lb++) {
-        const Qb = bb[Lb - 1] + bb[Lb] - 128;
-        bb[Lb] = Qb
-      }
-    }
-
-    function Eb(bb, Lb) {
-      let Qb = 0,
-        Yb = Math.floor((bb.length + 1) / 2),
-        Vb = 0;
-      const Hb = bb.length - 1;
-      for (; !(Vb > Hb) && (Lb[Vb++] = bb[Qb++], !(Vb > Hb));) Lb[Vb++] = bb[Yb++]
-    }! function(bb) {
-      bb[bb.NO_COMPRESSION = 0] = "NO_COMPRESSION", bb[bb.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", bb[bb.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", bb[bb.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", bb[bb.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", bb[bb.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(Nb || (Nb = {})),
-    function(bb) {
-      bb[bb.INCREASING_Y = 0] = "INCREASING_Y", bb[bb.DECREASING_Y = 1] = "DECREASING_Y"
-    }(sb || (sb = {}));
-    const Ob = 20000630;
-
-    function Bb(bb, Lb) {
-      if (bb.getUint32(0, !0) != Ob) throw new Error("Incorrect OpenEXR format");
-      const Qb = bb.getUint8(4),
-        Vb = bb.getUint8(5),
-        Hb = {
-          singleTile: !!(2 & Vb),
-          longName: !!(4 & Vb),
-          deepFormat: !!(8 & Vb),
-          multiPart: !!(16 & Vb)
-        };
-      Lb.value = 8;
-      const Sb = {};
-      let rb = !0;
-      for (; rb;) {
-        const Qb = xb(bb.buffer, Lb);
-        if (Qb) {
-          const Vb = xb(bb.buffer, Lb),
-            Hb = jb(bb, Lb, Vb, Pb(bb, Lb));
-          void 0 === Hb ? Yb.d.Warn(`Unknown header attribute type ${Vb}'.`) : Sb[Qb] = Hb
-        } else rb = !1
-      }
-      if (0 != (-5 & Vb)) throw new Error("Unsupported file format");
-      return {
-        version: Qb,
-        spec: Hb,
-        ...Sb
-      }
-    }
-    const hb = 32768,
-      tb = 65535;
-
-    function Cb(bb, Lb, Qb, Yb, Vb) {
-      for (; Qb < bb;) Lb = Lb << 8 | eb(Yb, Vb), Qb += 8;
-      return {
-        l: Lb >> (Qb -= bb) & (1 << bb) - 1,
-        c: Lb,
-        lc: Qb
-      }
-    }
-
-    function qb(bb, Lb, Qb, Yb) {
-      return {
-        c: bb = bb << 8 | eb(Qb, Yb),
-        lc: Lb += 8
-      }
-    }
-
-    function ub(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb) {
-      if (bb == Lb) {
-        if (Yb < 8) {
-          const bb = qb(Qb, Yb, Vb, Hb);
-          Qb = bb.c, Yb = bb.lc
+      uploadLevels(PP, JP) {
+        switch (this.loadType) {
+          case fP.COMPRESSED_2D:
+            this._upload2DCompressedLevels(PP, JP);
+          case fP.TEX_2D:
+          case fP.COMPRESSED_3D:
+          case fP.TEX_3D:
         }
-        let bb = Qb >> (Yb -= 8);
-        if (bb = new Uint8Array([bb])[0], rb.value + bb > fb) return null;
-        const Lb = Sb[rb.value - 1];
-        for (; bb-- > 0;) Sb[rb.value++] = Lb
-      } else {
-        if (!(rb.value < fb)) return null;
-        Sb[rb.value++] = bb
       }
-      return {
-        c: Qb,
-        lc: Yb
-      }
-    }
-    const cb = new Array(59);
-
-    function yb(bb, Lb, Qb, Yb, Vb, Hb) {
-      const Sb = Lb;
-      let rb = 0,
-        fb = 0;
-      for (; Yb <= Vb; Yb++) {
-        if (Sb.value - Lb.value > Qb) return;
-        let mb = Cb(6, rb, fb, bb, Sb);
-        const Ab = mb.l;
-        if (rb = mb.c, fb = mb.lc, Hb[Yb] = Ab, Ab == ab) {
-          if (Sb.value - Lb.value > Qb) throw new Error("Error in HufUnpackEncTable");
-          mb = Cb(8, rb, fb, bb, Sb);
-          let Ab = mb.l + lb;
-          if (rb = mb.c, fb = mb.lc, Yb + Ab > Vb + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; Ab--;) Hb[Yb++] = 0;
-          Yb--
-        } else if (Ab >= ib) {
-          let bb = Ab - ib + 2;
-          if (Yb + bb > Vb + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; bb--;) Hb[Yb++] = 0;
-          Yb--
-        }
-      }! function(bb) {
-        for (let Qb = 0; Qb <= 58; ++Qb) cb[Qb] = 0;
-        for (let Qb = 0; Qb < Gb; ++Qb) cb[bb[Qb]] += 1;
-        let Lb = 0;
-        for (let Qb = 58; Qb > 0; --Qb) {
-          const bb = Lb + cb[Qb] >> 1;
-          cb[Qb] = Lb, Lb = bb
-        }
-        for (let Qb = 0; Qb < Gb; ++Qb) {
-          const Lb = bb[Qb];
-          Lb > 0 && (bb[Qb] = Lb | cb[Lb]++ << 6)
-        }
-      }(Hb)
-    }
-
-    function Wb(bb) {
-      return 63 & bb
-    }
-
-    function Db(bb) {
-      return bb >> 6
-    }
-
-    function Ub(bb, Lb, Qb, Yb, Vb, Hb) {
-      const Sb = Qb.value,
-        rb = Pb(Lb, Qb),
-        fb = Pb(Lb, Qb);
-      Qb.value += 4;
-      const mb = Pb(Lb, Qb);
-      if (Qb.value += 4, rb < 0 || rb >= Gb || fb < 0 || fb >= Gb) throw new Error("Wrong HUF_ENCSIZE");
-      const Ab = new Array(Gb),
-        Fb = new Array(Tb);
-      ! function(bb) {
-        for (let Lb = 0; Lb < Tb; Lb++) bb[Lb] = {}, bb[Lb].len = 0, bb[Lb].lit = 0, bb[Lb].p = null
-      }(Fb);
-      if (yb(bb, Qb, Yb - (Qb.value - Sb), rb, fb, Ab), mb > 8 * (Yb - (Qb.value - Sb))) throw new Error("Wrong hufUncompress");
-      ! function(bb, Lb, Qb, Yb) {
-        for (; Lb <= Qb; Lb++) {
-          const Qb = Db(bb[Lb]),
-            Vb = Wb(bb[Lb]);
-          if (Qb >> Vb) throw new Error("Invalid table entry");
-          if (Vb > Xb) {
-            const bb = Yb[Qb >> Vb - Xb];
-            if (bb.len) throw new Error("Invalid table entry");
-            if (bb.lit++, bb.p) {
-              const Lb = bb.p;
-              bb.p = new Array(bb.lit);
-              for (let Qb = 0; Qb < bb.lit - 1; ++Qb) bb.p[Qb] = Lb[Qb]
-            } else bb.p = new Array(1);
-            bb.p[bb.lit - 1] = Lb
-          } else if (Vb) {
-            let bb = 0;
-            for (let Hb = 1 << Xb - Vb; Hb > 0; Hb--) {
-              const Hb = Yb[(Qb << Xb - Vb) + bb];
-              if (Hb.len || Hb.p) throw new Error("Invalid table entry");
-              Hb.len = Vb, Hb.lit = Lb, bb++
-            }
+      _upload2DCompressedLevels(PP, JP) {
+        let RP = fP.HEADER_LEN + this.bytesOfKeyValueData,
+          AP = this.pixelWidth,
+          sP = this.pixelHeight;
+        const SP = JP ? this.numberOfMipmapLevels : 1;
+        for (let fP = 0; fP < SP; fP++) {
+          const JP = new Int32Array(this.data.buffer, this.data.byteOffset + RP, 1)[0];
+          RP += 4;
+          for (let SP = 0; SP < this.numberOfFaces; SP++) {
+            const GP = new Uint8Array(this.data.buffer, this.data.byteOffset + RP, JP);
+            PP.Ky()._uploadCompressedDataToTextureDirectly(PP, PP.format, AP, sP, GP, SP, fP), RP += JP, RP += 3 - (JP + 3) % 4
           }
-        }
-      }(Ab, rb, fb, Fb),
-      function(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb) {
-        let mb = 0,
-          Ab = 0;
-        const Fb = Sb,
-          wb = Math.trunc(Yb.value + (Vb + 7) / 8);
-        for (; Yb.value < wb;) {
-          let Vb = qb(mb, Ab, Qb, Yb);
-          for (mb = Vb.c, Ab = Vb.lc; Ab >= Xb;) {
-            const Sb = Lb[mb >> Ab - Xb & kb];
-            if (Sb.len) {
-              Ab -= Sb.len;
-              const bb = ub(Sb.lit, Hb, mb, Ab, Qb, Yb, rb, fb, Fb);
-              bb && (mb = bb.c, Ab = bb.lc)
-            } else {
-              if (!Sb.p) throw new Error("hufDecode issues");
-              let Lb;
-              for (Lb = 0; Lb < Sb.lit; Lb++) {
-                const Xb = Wb(bb[Sb.p[Lb]]);
-                for (; Ab < Xb && Yb.value < wb;) Vb = qb(mb, Ab, Qb, Yb), mb = Vb.c, Ab = Vb.lc;
-                if (Ab >= Xb && Db(bb[Sb.p[Lb]]) == (mb >> Ab - Xb & (1 << Xb) - 1)) {
-                  Ab -= Xb;
-                  const bb = ub(Sb.p[Lb], Hb, mb, Ab, Qb, Yb, rb, fb, Fb);
-                  bb && (mb = bb.c, Ab = bb.lc);
-                  break
-                }
-              }
-              if (Lb == Sb.lit) throw new Error("HufDecode issues")
-            }
-          }
-        }
-        const Gb = 8 - Vb & 7;
-        for (mb >>= Gb, Ab -= Gb; Ab > 0;) {
-          const bb = Lb[mb << Xb - Ab & kb];
-          if (!bb.len) throw new Error("HufDecode issues");
-          {
-            Ab -= bb.len;
-            const Lb = ub(bb.lit, Hb, mb, Ab, Qb, Yb, rb, fb, Fb);
-            Lb && (mb = Lb.c, Ab = Lb.lc)
-          }
-        }
-      }(Ab, Fb, bb, Qb, mb, fb, Hb, Vb, {
-        value: 0
-      })
-    }
-
-    function Zb(bb) {
-      return 65535 & bb
-    }
-
-    function nb(bb) {
-      const Lb = Zb(bb);
-      return Lb > 32767 ? Lb - 65536 : Lb
-    }
-
-    function vb(bb, Lb) {
-      const Qb = nb(bb),
-        Yb = nb(Lb),
-        Vb = Qb + (1 & Yb) + (Yb >> 1);
-      return {
-        a: Vb,
-        b: Vb - Yb
-      }
-    }
-
-    function Rb(bb, Lb) {
-      const Qb = Zb(bb),
-        Yb = Zb(Lb),
-        Vb = Qb - (Yb >> 1) & tb;
-      return {
-        a: Yb + Vb - hb & tb,
-        b: Vb
-      }
-    }
-
-    function db(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
-      const rb = Sb < 16384,
-        fb = Qb > Vb ? Vb : Qb;
-      let mb, Ab, Fb = 1;
-      for (; Fb <= fb;) Fb <<= 1;
-      for (Fb >>= 1, mb = Fb, Fb >>= 1; Fb >= 1;) {
-        Ab = 0;
-        const Sb = Ab + Hb * (Vb - mb),
-          fb = Hb * Fb,
-          wb = Hb * mb,
-          Xb = Yb * Fb,
-          Gb = Yb * mb;
-        let Tb, kb, ib, ab;
-        for (; Ab <= Sb; Ab += wb) {
-          let Vb = Ab;
-          const Hb = Ab + Yb * (Qb - mb);
-          for (; Vb <= Hb; Vb += Gb) {
-            const Qb = Vb + Xb,
-              Yb = Vb + fb,
-              Hb = Yb + Xb;
-            if (rb) {
-              let Sb = vb(bb[Vb + Lb], bb[Yb + Lb]);
-              Tb = Sb.a, ib = Sb.b, Sb = vb(bb[Qb + Lb], bb[Hb + Lb]), kb = Sb.a, ab = Sb.b, Sb = vb(Tb, kb), bb[Vb + Lb] = Sb.a, bb[Qb + Lb] = Sb.b, Sb = vb(ib, ab), bb[Yb + Lb] = Sb.a, bb[Hb + Lb] = Sb.b
-            } else {
-              let Sb = Rb(bb[Vb + Lb], bb[Yb + Lb]);
-              Tb = Sb.a, ib = Sb.b, Sb = Rb(bb[Qb + Lb], bb[Hb + Lb]), kb = Sb.a, ab = Sb.b, Sb = Rb(Tb, kb), bb[Vb + Lb] = Sb.a, bb[Qb + Lb] = Sb.b, Sb = Rb(ib, ab), bb[Yb + Lb] = Sb.a, bb[Hb + Lb] = Sb.b
-            }
-          }
-          if (Qb & Fb) {
-            const Qb = Vb + fb;
-            let Yb;
-            Yb = rb ? vb(bb[Vb + Lb], bb[Qb + Lb]) : Rb(bb[Vb + Lb], bb[Qb + Lb]), Tb = Yb.a, bb[Qb + Lb] = Yb.b, bb[Vb + Lb] = Tb
-          }
-        }
-        if (Vb & Fb) {
-          let Vb = Ab;
-          const Hb = Ab + Yb * (Qb - mb);
-          for (; Vb <= Hb; Vb += Gb) {
-            const Qb = Vb + Xb;
-            let Yb;
-            Yb = rb ? vb(bb[Vb + Lb], bb[Qb + Lb]) : Rb(bb[Vb + Lb], bb[Qb + Lb]), Tb = Yb.a, bb[Qb + Lb] = Yb.b, bb[Vb + Lb] = Tb
-          }
-        }
-        mb = Fb, Fb >>= 1
-      }
-      return Ab
-    }
-
-    function bL(bb) {
-      return new DataView(bb.array.buffer, bb.offset.value, bb.size)
-    }
-
-    function LL(bb) {
-      const Lb = bb.viewer.buffer.slice(bb.offset.value, bb.offset.value + bb.size),
-        Qb = new Uint8Array(function(bb) {
-          let Lb = bb.byteLength;
-          const Qb = [];
-          let Yb = 0;
-          const Vb = new DataView(bb);
-          for (; Lb > 0;) {
-            const bb = Vb.getInt8(Yb++);
-            if (bb < 0) {
-              const Hb = -bb;
-              Lb -= Hb + 1;
-              for (let bb = 0; bb < Hb; bb++) Qb.push(Vb.getUint8(Yb++))
-            } else {
-              const Hb = bb;
-              Lb -= 2;
-              const Sb = Vb.getUint8(Yb++);
-              for (let bb = 0; bb < Hb + 1; bb++) Qb.push(Sb)
-            }
-          }
-          return Qb
-        }(Lb)),
-        Yb = new Uint8Array(Qb.length);
-      return Ib(Qb), Eb(Qb, Yb), new DataView(Yb.buffer)
-    }
-
-    function QL(bb) {
-      const Lb = bb.array.slice(bb.offset.value, bb.offset.value + bb.size),
-        Qb = fflate.unzlibSync(Lb),
-        Yb = new Uint8Array(Qb.length);
-      return Ib(Qb), Eb(Qb, Yb), new DataView(Yb.buffer)
-    }
-
-    function YL(bb) {
-      const Lb = bb.array.slice(bb.offset.value, bb.offset.value + bb.size),
-        Qb = fflate.unzlibSync(Lb),
-        Yb = bb.lines * bb.channels * bb.width,
-        Vb = 1 == bb.type ? new Uint16Array(Yb) : new Uint32Array(Yb);
-      let Hb = 0,
-        Sb = 0;
-      const rb = new Array(4);
-      for (let fb = 0; fb < bb.lines; fb++)
-        for (let Lb = 0; Lb < bb.channels; Lb++) {
-          let Lb = 0;
-          switch (bb.type) {
-            case 1:
-              rb[0] = Hb, rb[1] = rb[0] + bb.width, Hb = rb[1] + bb.width;
-              for (let Yb = 0; Yb < bb.width; ++Yb) {
-                Lb += Qb[rb[0]++] << 8 | Qb[rb[1]++], Vb[Sb] = Lb, Sb++
-              }
-              break;
-            case 2:
-              rb[0] = Hb, rb[1] = rb[0] + bb.width, rb[2] = rb[1] + bb.width, Hb = rb[2] + bb.width;
-              for (let Yb = 0; Yb < bb.width; ++Yb) {
-                Lb += Qb[rb[0]++] << 24 | Qb[rb[1]++] << 16 | Qb[rb[2]++] << 8, Vb[Sb] = Lb, Sb++
-              }
-          }
-        }
-      return new DataView(Vb.buffer)
-    }
-
-    function VL(bb) {
-      const Lb = bb.viewer,
-        Qb = {
-          value: bb.offset.value
-        },
-        Yb = new Uint16Array(bb.width * bb.scanlineBlockSize * (bb.channels * bb.type)),
-        Vb = new Uint8Array(wb);
-      let Hb = 0;
-      const Sb = new Array(bb.channels);
-      for (let mb = 0; mb < bb.channels; mb++) Sb[mb] = {}, Sb[mb].start = Hb, Sb[mb].end = Sb[mb].start, Sb[mb].nx = bb.width, Sb[mb].ny = bb.lines, Sb[mb].size = bb.type, Hb += Sb[mb].nx * Sb[mb].ny * Sb[mb].size;
-      const rb = Jb(Lb, Qb),
-        fb = Jb(Lb, Qb);
-      if (fb >= wb) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (rb <= fb)
-        for (let mb = 0; mb < fb - rb + 1; mb++) Vb[mb + rb] = gb(Lb, Qb);
-      const Ab = new Uint16Array(Fb),
-        Xb = function(bb, Lb) {
-          let Qb = 0;
-          for (let Vb = 0; Vb < Fb; ++Vb)(0 == Vb || bb[Vb >> 3] & 1 << (7 & Vb)) && (Lb[Qb++] = Vb);
-          const Yb = Qb - 1;
-          for (; Qb < Fb;) Lb[Qb++] = 0;
-          return Yb
-        }(Vb, Ab),
-        Gb = Pb(Lb, Qb);
-      Ub(bb.array, Lb, Qb, Gb, Yb, Hb);
-      for (let mb = 0; mb < bb.channels; ++mb) {
-        const bb = Sb[mb];
-        for (let Lb = 0; Lb < Sb[mb].size; ++Lb) db(Yb, bb.start + Lb, bb.nx, bb.size, bb.ny, bb.nx * bb.size, Xb)
-      }! function(bb, Lb, Qb) {
-        for (let Yb = 0; Yb < Qb; ++Yb) Lb[Yb] = bb[Lb[Yb]]
-      }(Ab, Yb, Hb);
-      let Tb = 0;
-      const kb = new Uint8Array(Yb.buffer.byteLength);
-      for (let Fb = 0; Fb < bb.lines; Fb++)
-        for (let Lb = 0; Lb < bb.channels; Lb++) {
-          const bb = Sb[Lb],
-            Qb = bb.nx * bb.size,
-            Vb = new Uint8Array(Yb.buffer, bb.end * mb, Qb * mb);
-          kb.set(Vb, Tb), Tb += Qb * mb, bb.end += Qb
-        }
-      return new DataView(kb.buffer)
-    }
-    var HL, SL = Qb(44290);
-    ! function(bb) {
-      bb[bb.Float = 0] = "Float", bb[bb.HalfFloat = 1] = "HalfFloat"
-    }(HL || (HL = {}));
-    class rL {}
-    async function fL(bb, Lb, Qb, Yb) {
-      const Vb = {
-        size: 0,
-        viewer: Lb,
-        array: new Uint8Array(Lb.buffer),
-        offset: Qb,
-        width: bb.dataWindow.xMax - bb.dataWindow.xMin + 1,
-        height: bb.dataWindow.yMax - bb.dataWindow.yMin + 1,
-        channels: bb.channels.length,
-        channelLineOffsets: {},
-        scanOrder: () => 0,
-        bytesPerLine: 0,
-        outLineWidth: 0,
-        lines: 0,
-        scanlineBlockSize: 0,
-        inputSize: null,
-        type: 0,
-        uncompress: null,
-        getter: () => 0,
-        format: 5,
-        outputChannels: 0,
-        decodeChannels: {},
-        blockCount: null,
-        byteArray: null,
-        linearSpace: !1,
-        textureType: 0
-      };
-      switch (bb.compression) {
-        case Nb.NO_COMPRESSION:
-          Vb.lines = 1, Vb.uncompress = bL;
-          break;
-        case Nb.RLE_COMPRESSION:
-          Vb.lines = 1, Vb.uncompress = LL;
-          break;
-        case Nb.ZIPS_COMPRESSION:
-          Vb.lines = 1, Vb.uncompress = QL, await SL.g.LoadScriptAsync(rL.FFLATEUrl);
-          break;
-        case Nb.ZIP_COMPRESSION:
-          Vb.lines = 16, Vb.uncompress = QL, await SL.g.LoadScriptAsync(rL.FFLATEUrl);
-          break;
-        case Nb.PIZ_COMPRESSION:
-          Vb.lines = 32, Vb.uncompress = VL;
-          break;
-        case Nb.PXR24_COMPRESSION:
-          Vb.lines = 16, Vb.uncompress = YL, await SL.g.LoadScriptAsync(rL.FFLATEUrl);
-          break;
-        default:
-          throw new Error(Nb[bb.compression] + " is unsupported")
-      }
-      Vb.scanlineBlockSize = Vb.lines;
-      const Hb = {};
-      for (const rb of bb.channels) switch (rb.name) {
-        case "R":
-        case "G":
-        case "B":
-        case "A":
-        case "Y":
-          Hb[rb.name] = !0, Vb.type = rb.pixelType
-      }
-      let Sb = !1;
-      if (Hb.R && Hb.G && Hb.B && Hb.A) Vb.outputChannels = 4, Vb.decodeChannels = {
-        R: 0,
-        G: 1,
-        B: 2,
-        A: 3
-      };
-      else if (Hb.R && Hb.G && Hb.B) Sb = !0, Vb.outputChannels = 4, Vb.decodeChannels = {
-        R: 0,
-        G: 1,
-        B: 2,
-        A: 3
-      };
-      else if (Hb.R && Hb.G) Vb.outputChannels = 2, Vb.decodeChannels = {
-        R: 0,
-        G: 1
-      };
-      else if (Hb.R) Vb.outputChannels = 1, Vb.decodeChannels = {
-        R: 0
-      };
-      else {
-        if (!Hb.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        Vb.outputChannels = 1, Vb.decodeChannels = {
-          Y: 0
+          AP = Math.max(1, .5 * AP), sP = Math.max(1, .5 * sP)
         }
       }
-      if (1 === Vb.type) switch (Yb) {
-        case HL.Float:
-          Vb.getter = Mb, Vb.inputSize = mb;
-          break;
-        case HL.HalfFloat:
-          Vb.getter = Jb, Vb.inputSize = mb
-      } else {
-        if (2 !== Vb.type) throw new Error("Unsupported pixelType " + Vb.type + " for " + bb.compression);
-        switch (Yb) {
-          case HL.Float:
-            Vb.getter = pb, Vb.inputSize = rb;
+      static IsValid(PP) {
+        if (PP.byteLength >= 12) {
+          const JP = new Uint8Array(PP.buffer, PP.byteOffset, 12);
+          if (171 === JP[0] && 75 === JP[1] && 84 === JP[2] && 88 === JP[3] && 32 === JP[4] && 49 === JP[5] && 49 === JP[6] && 187 === JP[7] && 13 === JP[8] && 10 === JP[9] && 26 === JP[10] && 10 === JP[11]) return !0
+        }
+        return !1
+      }
+    }
+    fP.HEADER_LEN = 64, fP.COMPRESSED_2D = 0, fP.COMPRESSED_3D = 1, fP.TEX_2D = 2, fP.TEX_3D = 3;
+    var sP, SP, GP, lP = RP(57909),
+      wP = RP(44651);
+
+    function IP(PP, JP) {
+      const RP = JP?.jsDecoderModule || KTX2DECODER;
+      PP && (PP.wasmBaseUrl && (RP.Transcoder.WasmBaseUrl = PP.wasmBaseUrl), PP.wasmUASTCToASTC && (RP.LiteTranscoder_UASTC_ASTC.WasmModuleURL = PP.wasmUASTCToASTC), PP.wasmUASTCToBC7 && (RP.LiteTranscoder_UASTC_BC7.WasmModuleURL = PP.wasmUASTCToBC7), PP.wasmUASTCToRGBA_UNORM && (RP.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = PP.wasmUASTCToRGBA_UNORM), PP.wasmUASTCToRGBA_SRGB && (RP.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = PP.wasmUASTCToRGBA_SRGB), PP.wasmUASTCToR8_UNORM && (RP.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = PP.wasmUASTCToR8_UNORM), PP.wasmUASTCToRG8_UNORM && (RP.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = PP.wasmUASTCToRG8_UNORM), PP.jsMSCTranscoder && (RP.MSCTranscoder.JSModuleURL = PP.jsMSCTranscoder), PP.wasmMSCTranscoder && (RP.MSCTranscoder.WasmModuleURL = PP.wasmMSCTranscoder), PP.wasmZSTDDecoder && (RP.ZSTDDecoder.WasmModuleURL = PP.wasmZSTDDecoder)), JP && (JP.wasmUASTCToASTC && (RP.LiteTranscoder_UASTC_ASTC.WasmBinary = JP.wasmUASTCToASTC), JP.wasmUASTCToBC7 && (RP.LiteTranscoder_UASTC_BC7.WasmBinary = JP.wasmUASTCToBC7), JP.wasmUASTCToRGBA_UNORM && (RP.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = JP.wasmUASTCToRGBA_UNORM), JP.wasmUASTCToRGBA_SRGB && (RP.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = JP.wasmUASTCToRGBA_SRGB), JP.wasmUASTCToR8_UNORM && (RP.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = JP.wasmUASTCToR8_UNORM), JP.wasmUASTCToRG8_UNORM && (RP.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = JP.wasmUASTCToRG8_UNORM), JP.jsMSCTranscoder && (RP.MSCTranscoder.JSModule = JP.jsMSCTranscoder), JP.wasmMSCTranscoder && (RP.MSCTranscoder.WasmBinary = JP.wasmMSCTranscoder), JP.wasmZSTDDecoder && (RP.ZSTDDecoder.WasmBinary = JP.wasmZSTDDecoder))
+    }
+
+    function gP(PP) {
+      let JP;
+      "undefined" === typeof PP && "undefined" !== typeof KTX2DECODER && (PP = KTX2DECODER), onmessage = RP => {
+        if (RP.data) switch (RP.data.action) {
+          case "init": {
+            const AP = RP.data.urls;
+            AP && (AP.jsDecoderModule && "undefined" === typeof PP && (importScripts(AP.jsDecoderModule), PP = KTX2DECODER), IP(AP)), RP.data.wasmBinaries && IP(void 0, {
+              ...RP.data.wasmBinaries,
+              jsDecoderModule: PP
+            }), JP = new PP.KTX2Decoder, postMessage({
+              action: "init"
+            });
+            break
+          }
+          case "setDefaultDecoderOptions":
+            PP.KTX2Decoder.DefaultDecoderOptions = RP.data.options;
             break;
-          case HL.HalfFloat:
-            Vb.getter = ob, Vb.inputSize = rb
+          case "decode":
+            JP.decode(RP.data.data, RP.data.caps, RP.data.options).then((PP => {
+              const JP = [];
+              for (let RP = 0; RP < PP.mipmaps.length; ++RP) {
+                const AP = PP.mipmaps[RP];
+                AP && AP.data && JP.push(AP.data.buffer)
+              }
+              postMessage({
+                action: "decoded",
+                success: !0,
+                decodedData: PP
+              }, JP)
+            })).catch((PP => {
+              postMessage({
+                action: "decoded",
+                success: !1,
+                GI: PP
+              })
+            }))
         }
       }
-      Vb.blockCount = Vb.height / Vb.scanlineBlockSize;
-      for (let rb = 0; rb < Vb.blockCount; rb++) Kb(Lb, Qb);
-      const fb = Vb.width * Vb.height * Vb.outputChannels;
-      switch (Yb) {
-        case HL.Float:
-          Vb.byteArray = new Float32Array(fb), Vb.textureType = 1, Sb && Vb.byteArray.fill(1, 0, fb);
-          break;
-        case HL.HalfFloat:
-          Vb.byteArray = new Uint16Array(fb), Vb.textureType = 2, Sb && Vb.byteArray.fill(15360, 0, fb);
-          break;
-        default:
-          throw new Error("Unsupported type: " + Yb)
+    }! function(PP) {
+      PP[PP.ETC1S = 0] = "ETC1S", PP[PP.UASTC4x4 = 1] = "UASTC4x4", PP[PP.RGBA32 = 2] = "RGBA32"
+    }(sP || (sP = {})),
+    function(PP) {
+      PP[PP.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", PP[PP.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", PP[PP.BC7_RGBA = 1] = "BC7_RGBA", PP[PP.BC3_RGBA = 2] = "BC3_RGBA", PP[PP.BC1_RGB = 3] = "BC1_RGB", PP[PP.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", PP[PP.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", PP[PP.ETC2_RGBA = 6] = "ETC2_RGBA", PP[PP.ETC1_RGB = 7] = "ETC1_RGB", PP[PP.RGBA32 = 8] = "RGBA32", PP[PP.R8 = 9] = "R8", PP[PP.RG8 = 10] = "RG8"
+    }(SP || (SP = {})),
+    function(PP) {
+      PP[PP.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", PP[PP.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", PP[PP.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", PP[PP.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", PP[PP.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", PP[PP.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", PP[PP.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", PP[PP.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", PP[PP.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", PP[PP.RGBA8Format = 32856] = "RGBA8Format", PP[PP.R8Format = 33321] = "R8Format", PP[PP.RG8Format = 33323] = "RG8Format"
+    }(GP || (GP = {}));
+    class jP {
+      static GetDefaultNumWorkers() {
+        return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
       }
-      let Ab = 0;
-      for (const rb of bb.channels) void 0 !== Vb.decodeChannels[rb.name] && (Vb.channelLineOffsets[rb.name] = Ab * Vb.width), Ab += 2 * rb.pixelType;
-      return Vb.bytesPerLine = Vb.width * Ab, Vb.outLineWidth = Vb.width * Vb.outputChannels, "INCREASING_Y" === bb.lineOrder ? Vb.scanOrder = bb => bb : Vb.scanOrder = bb => Vb.height - 1 - bb, 4 == Vb.outputChannels ? (Vb.format = 5, Vb.linearSpace = !0) : (Vb.format = 6, Vb.linearSpace = !1), Vb
+      static _Initialize(PP) {
+        if (jP._WorkerPoolPromise || jP._DecoderModulePromise) return;
+        const JP = {
+          wasmBaseUrl: wP.e.ScriptBaseUrl,
+          jsDecoderModule: wP.e.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
+          wasmUASTCToASTC: wP.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
+          wasmUASTCToBC7: wP.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
+          wasmUASTCToRGBA_UNORM: wP.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
+          wasmUASTCToRGBA_SRGB: wP.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
+          wasmUASTCToR8_UNORM: wP.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
+          wasmUASTCToRG8_UNORM: wP.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
+          jsMSCTranscoder: wP.e.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
+          wasmMSCTranscoder: wP.e.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
+          wasmZSTDDecoder: wP.e.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
+        };
+        PP && "function" === typeof Worker && "undefined" !== typeof URL ? jP._WorkerPoolPromise = new Promise((RP => {
+          const AP = `${IP}(${gP})()`,
+            fP = URL.createObjectURL(new Blob([AP], {
+              type: "application/javascript"
+            }));
+          RP(new lP.d(PP, (async () => await async function(PP, JP, RP) {
+            return await new Promise(((AP, fP) => {
+              const sP = JP => {
+                  PP.removeEventListener("error", sP), PP.removeEventListener("message", SP), fP(JP)
+                },
+                SP = JP => {
+                  "init" === JP.data.action && (PP.removeEventListener("error", sP), PP.removeEventListener("message", SP), AP(PP))
+                };
+              PP.addEventListener("error", sP), PP.addEventListener("message", SP), PP.postMessage({
+                action: "init",
+                urls: RP,
+                wasmBinaries: JP
+              })
+            }))
+          }(new Worker(fP), void 0, JP))))
+        })) : "undefined" === typeof jP._KTX2DecoderModule ? jP._DecoderModulePromise = wP.e.LoadBabylonScriptAsync(JP.jsDecoderModule).then((() => (jP._KTX2DecoderModule = KTX2DECODER, jP._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, jP._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, IP(JP, jP._KTX2DecoderModule), new jP._KTX2DecoderModule.KTX2Decoder))) : (jP._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, jP._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, jP._DecoderModulePromise = Promise.resolve(new jP._KTX2DecoderModule.KTX2Decoder))
+      }
+      constructor(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : jP.DefaultNumWorkers;
+        this._engine = PP;
+        const RP = "object" === typeof JP && JP.workerPool || jP.WorkerPool;
+        if (RP) jP._WorkerPoolPromise = Promise.resolve(RP);
+        else {
+          "object" === typeof JP ? jP._KTX2DecoderModule = JP?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (jP._KTX2DecoderModule = KTX2DECODER);
+          const PP = "number" === typeof JP ? JP : JP.numWorkers ?? jP.DefaultNumWorkers;
+          jP._Initialize(PP)
+        }
+      }
+      async _uploadAsync(PP, JP, RP) {
+        const AP = await this._decodeAsync(PP, RP);
+        this._createTexture(AP, JP, RP)
+      }
+      async _decodeAsync(PP, JP) {
+        const RP = this._engine.getCaps(),
+          AP = {
+            astc: !!RP.astc,
+            bptc: !!RP.bptc,
+            s3tc: !!RP.s3tc,
+            pvrtc: !!RP.pvrtc,
+            etc2: !!RP.etc2,
+            etc1: !!RP.etc1
+          };
+        if (jP._WorkerPoolPromise) {
+          const RP = await jP._WorkerPoolPromise;
+          return await new Promise(((fP, sP) => {
+            RP.push(((RP, SP) => {
+              const GP = PP => {
+                  RP.removeEventListener("error", GP), RP.removeEventListener("message", lP), sP(PP), SP()
+                },
+                lP = PP => {
+                  "decoded" === PP.data.action && (RP.removeEventListener("error", GP), RP.removeEventListener("message", lP), PP.data.success ? fP(PP.data.decodedData) : sP({
+                    message: PP.data.GI
+                  }), SP())
+                };
+              RP.addEventListener("error", GP), RP.addEventListener("message", lP), RP.postMessage({
+                action: "setDefaultDecoderOptions",
+                options: jP.DefaultDecoderOptions._getKTX2DecoderOptions()
+              });
+              const wP = new Uint8Array(PP.byteLength);
+              wP.set(new Uint8Array(PP.buffer, PP.byteOffset, PP.byteLength)), RP.postMessage({
+                action: "decode",
+                data: wP,
+                caps: AP,
+                options: JP
+              }, [wP.buffer])
+            }))
+          }))
+        }
+        if (jP._DecoderModulePromise) {
+          const AP = await jP._DecoderModulePromise;
+          return jP.DefaultDecoderOptions.isDirty && (jP._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = jP.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((fP, sP) => {
+            AP.decode(PP, RP, JP).then((PP => {
+              fP(PP)
+            })).catch((PP => {
+              sP({
+                message: PP
+              })
+            }))
+          }))
+        }
+        throw new Error("KTX2 decoder module is not available")
+      }
+      _createTexture(PP, JP, RP) {
+        if ((PP.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
+        this._engine._bindTextureDirectly(3553, JP), RP && (RP.transcodedFormat = PP.transcodedFormat, RP.isInGammaSpace = PP.isInGammaSpace, RP.hasAlpha = PP.hasAlpha, RP.transcoderName = PP.transcoderName);
+        let AP = !0;
+        switch (PP.transcodedFormat) {
+          case 32856:
+            JP.type = 0, JP.format = 5;
+            break;
+          case 33321:
+            JP.type = 0, JP.format = 6;
+            break;
+          case 33323:
+            JP.type = 0, JP.format = 7;
+            break;
+          default:
+            JP.format = PP.transcodedFormat, AP = !1
+        }
+        if (JP._gammaSpace = PP.isInGammaSpace, JP.generateMipMaps = PP.mipmaps.length > 1, JP.width = PP.mipmaps[0].width, JP.height = PP.mipmaps[0].height, PP.errors) throw new Error("KTX2 container - could not transcode the data. " + PP.errors);
+        for (let fP = 0; fP < PP.mipmaps.length; ++fP) {
+          const RP = PP.mipmaps[fP];
+          if (!RP || !RP.data) throw new Error("KTX2 container - could not transcode one of the image");
+          AP ? (JP.width = RP.width, JP.height = RP.height, this._engine._uploadDataToTextureDirectly(JP, RP.data, 0, fP, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(JP, PP.transcodedFormat, RP.width, RP.height, RP.data, 0, fP)
+        }
+        JP._extension = ".ktx2", JP.isReady = !0, this._engine._bindTextureDirectly(3553, null)
+      }
+      static IsValid(PP) {
+        if (PP.byteLength >= 12) {
+          const JP = new Uint8Array(PP.buffer, PP.byteOffset, 12);
+          if (171 === JP[0] && 75 === JP[1] && 84 === JP[2] && 88 === JP[3] && 32 === JP[4] && 50 === JP[5] && 48 === JP[6] && 187 === JP[7] && 13 === JP[8] && 10 === JP[9] && 26 === JP[10] && 10 === JP[11]) return !0
+        }
+        return !1
+      }
     }
 
-    function mL(bb, Lb, Qb, Yb) {
-      const Vb = {
-        value: 0
-      };
-      for (let Hb = 0; Hb < bb.height / bb.scanlineBlockSize; Hb++) {
-        const Sb = zb(Qb, Yb) - Lb.dataWindow.yMin;
-        bb.size = Pb(Qb, Yb), bb.lines = Sb + bb.scanlineBlockSize > bb.height ? bb.height - Sb : bb.scanlineBlockSize;
-        const rb = bb.size < bb.lines * bb.bytesPerLine && bb.uncompress ? bb.uncompress(bb) : bL(bb);
-        Yb.value += bb.size;
-        for (let Qb = 0; Qb < bb.scanlineBlockSize; Qb++) {
-          const Yb = Hb * bb.scanlineBlockSize,
-            Sb = Qb + bb.scanOrder(Yb);
-          if (Sb >= bb.height) continue;
-          const fb = Qb * bb.bytesPerLine,
-            mb = (bb.height - 1 - Sb) * bb.outLineWidth;
-          for (let Qb = 0; Qb < bb.channels; Qb++) {
-            const Yb = Lb.channels[Qb].name,
-              Hb = bb.channelLineOffsets[Yb],
-              Sb = bb.decodeChannels[Yb];
-            if (void 0 !== Sb) {
-              Vb.value = fb + Hb;
-              for (let Lb = 0; Lb < bb.width; Lb++) {
-                const Qb = mb + Lb * bb.outputChannels + Sb;
-                bb.byteArray && (bb.byteArray[Qb] = bb.getter(rb, Vb))
-              }
+    function vP(PP) {
+      switch (PP) {
+        case 35916:
+          return 33776;
+        case 35918:
+          return 33778;
+        case 35919:
+          return 33779;
+        case 37493:
+          return 37492;
+        case 37497:
+          return 37496;
+        case 37495:
+          return 37494;
+        case 37840:
+          return 37808;
+        case 37841:
+          return 37809;
+        case 37842:
+          return 37810;
+        case 37843:
+          return 37811;
+        case 37844:
+          return 37812;
+        case 37845:
+          return 37813;
+        case 37846:
+          return 37814;
+        case 37847:
+          return 37815;
+        case 37848:
+          return 37816;
+        case 37849:
+          return 37817;
+        case 37850:
+          return 37818;
+        case 37851:
+          return 37819;
+        case 37852:
+          return 37820;
+        case 37853:
+          return 37821;
+        case 36493:
+          return 36492
+      }
+      return null
+    }
+    jP.URLConfig = {
+      jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
+      wasmUASTCToASTC: null,
+      wasmUASTCToBC7: null,
+      wasmUASTCToRGBA_UNORM: null,
+      wasmUASTCToRGBA_SRGB: null,
+      wasmUASTCToR8_UNORM: null,
+      wasmUASTCToRG8_UNORM: null,
+      jsMSCTranscoder: null,
+      wasmMSCTranscoder: null,
+      wasmZSTDDecoder: null
+    }, jP.DefaultNumWorkers = jP.GetDefaultNumWorkers(), jP.DefaultDecoderOptions = new class {
+      constructor() {
+        this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
+      }
+      get isDirty() {
+        return this._isDirty
+      }
+      get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
+        return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
+      }
+      set useRGBAIfASTCBC7NotAvailableWhenUASTC(PP) {
+        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== PP && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = PP, this._isDirty = !0)
+      }
+      get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
+        return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
+      }
+      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(PP) {
+        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== PP && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = PP, this._isDirty = !0)
+      }
+      get forceRGBA() {
+        return this._forceRGBA
+      }
+      set forceRGBA(PP) {
+        this._forceRGBA !== PP && (this._forceRGBA = PP, this._isDirty = !0)
+      }
+      get forceR8() {
+        return this._forceR8
+      }
+      set forceR8(PP) {
+        this._forceR8 !== PP && (this._forceR8 = PP, this._isDirty = !0)
+      }
+      get forceRG8() {
+        return this._forceRG8
+      }
+      set forceRG8(PP) {
+        this._forceRG8 !== PP && (this._forceRG8 = PP, this._isDirty = !0)
+      }
+      get bypassTranscoders() {
+        return this._bypassTranscoders
+      }
+      set bypassTranscoders(PP) {
+        this._bypassTranscoders !== PP && (this._bypassTranscoders = PP, this._isDirty = !0)
+      }
+      _getKTX2DecoderOptions() {
+        if (!this._isDirty) return this._ktx2DecoderOptions;
+        this._isDirty = !1;
+        const PP = {};
+        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (PP.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (PP.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (PP.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (PP.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (PP.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (PP.transcodeFormatDecisionTree = {
+          UASTC: {
+            transcodeFormat: [SP.BC1_RGB, SP.BC3_RGBA],
+            yes: {
+              transcodeFormat: SP.RGBA32,
+              engineFormat: 32856,
+              roundToMultiple4: !1
             }
           }
-        }
+        }), this._ktx2DecoderOptions = PP, PP
       }
-    }
-    rL.DefaultOutputType = HL.HalfFloat, rL.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class AL {
+    };
+    class yP {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(bb, Lb, Qb, Yb, Vb) {
-        throw ".exr not supported in Cube."
+      loadCubeData(PP, JP, RP, AP) {
+        if (Array.isArray(PP)) return;
+        JP._invertVScale = !JP.invertY;
+        const sP = JP.Ky(),
+          SP = new fP(PP, 6),
+          GP = vP(SP.glInternalFormat);
+        null !== GP ? (JP.format = GP, JP._useSRGBBuffer = sP._getUseSRGBBuffer(!0, !JP.generateMipMaps), JP._gammaSpace = !0) : JP.format = SP.glInternalFormat;
+        const lP = SP.numberOfMipmapLevels > 1 && JP.generateMipMaps;
+        sP._unpackFlipY(!0), SP.uploadLevels(JP, JP.generateMipMaps), JP.width = SP.pixelWidth, JP.height = SP.pixelHeight, sP._setCubeMapTextureParams(JP, lP, SP.numberOfMipmapLevels - 1), JP.isReady = !0, JP.onLoadedObservable.notifyObservers(JP), JP.onLoadedObservable.clear(), AP && AP()
       }
-      loadData(bb, Lb, Qb) {
-        const Vb = new DataView(bb.buffer),
-          Hb = {
-            value: 0
-          },
-          Sb = Bb(Vb, Hb);
-        fL(Sb, Vb, Hb, rL.DefaultOutputType).then((bb => {
-          mL(bb, Sb, Vb, Hb);
-          const Yb = Sb.dataWindow.xMax - Sb.dataWindow.xMin + 1,
-            rb = Sb.dataWindow.yMax - Sb.dataWindow.yMin + 1;
-          Qb(Yb, rb, Lb.generateMipMaps, !1, (() => {
-            const Qb = Lb.MG();
-            Lb.format = Sb.format, Lb.type = bb.textureType, Lb.invertY = !1, Lb._gammaSpace = !Sb.linearSpace, bb.byteArray && Qb._uploadDataToTextureDirectly(Lb, bb.byteArray, 0, 0, void 0, !0)
+      loadData(PP, JP, RP, sP) {
+        if (fP.IsValid(PP)) {
+          JP._invertVScale = !JP.invertY;
+          const AP = new fP(PP, 1),
+            sP = vP(AP.glInternalFormat);
+          null !== sP ? (JP.format = sP, JP._useSRGBBuffer = JP.Ky()._getUseSRGBBuffer(!0, !JP.generateMipMaps), JP._gammaSpace = !0) : JP.format = AP.glInternalFormat, RP(AP.pixelWidth, AP.pixelHeight, JP.generateMipMaps, !0, (() => {
+            AP.uploadLevels(JP, JP.generateMipMaps)
+          }), AP.isInvalid)
+        } else if (jP.IsValid(PP)) {
+          new jP(JP.Ky())._uploadAsync(PP, JP, sP).then((() => {
+            RP(JP.width, JP.height, JP.generateMipMaps, !0, (() => {}), !1)
+          }), (PP => {
+            AP.e.Warn(`Failed to load KTX2 texture data: ${PP.message}`), RP(0, 0, !1, !1, (() => {}), !0)
           }))
-        })).catch((bb => {
-          Yb.d.Error("Failed to load EXR texture: ", bb)
+        } else AP.e.Error("texture missing KTX identifier"), RP(0, 0, !1, !1, (() => {}), !0)
+      }
+    }
+  },
+  57909: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => fP
+    });
+    class AP {
+      constructor(PP) {
+        this._pendingActions = new Array, this._workerInfos = PP.map((PP => ({
+          workerPromise: Promise.resolve(PP),
+          idle: !0
+        })))
+      }
+      dispose() {
+        for (const PP of this._workerInfos) PP.workerPromise.then((PP => {
+          PP.terminate()
+        }));
+        this._workerInfos.length = 0, this._pendingActions.length = 0
+      }
+      push(PP) {
+        this._executeOnIdleWorker(PP) || this._pendingActions.push(PP)
+      }
+      _executeOnIdleWorker(PP) {
+        for (const JP of this._workerInfos)
+          if (JP.idle) return this._execute(JP, PP), !0;
+        return !1
+      }
+      _execute(PP, JP) {
+        PP.idle = !1, PP.workerPromise.then((RP => {
+          JP(RP, (() => {
+            const JP = this._pendingActions.shift();
+            JP ? this._execute(PP, JP) : PP.idle = !0
+          }))
         }))
       }
     }
-    async function FL(bb) {
-      const Lb = new DataView(bb),
-        Qb = {
-          value: 0
-        },
-        Vb = Bb(Lb, Qb);
-      try {
-        const bb = await fL(Vb, Lb, Qb, HL.Float);
-        return mL(bb, Vb, Lb, Qb), bb.byteArray ? {
-          width: Vb.dataWindow.xMax - Vb.dataWindow.xMin + 1,
-          height: Vb.dataWindow.yMax - Vb.dataWindow.yMin + 1,
-          data: new Float32Array(bb.byteArray)
-        } : (Yb.d.Error("Failed to decode EXR data: No byte array available."), {
-          width: 0,
-          height: 0,
-          data: null
-        })
-      } catch (Hb) {
-        Yb.d.Error("Failed to load EXR data: ", Hb)
+    class fP extends AP {
+      constructor(PP, JP) {
+        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fP.DefaultOptions;
+        super([]), this._maxWorkers = PP, this._createWorkerAsync = JP, this._options = RP
       }
-      return {
-        width: 0,
-        height: 0,
-        data: null
+      push(PP) {
+        if (!this._executeOnIdleWorker(PP))
+          if (this._workerInfos.length < this._maxWorkers) {
+            const JP = {
+              workerPromise: this._createWorkerAsync(),
+              idle: !1
+            };
+            this._workerInfos.push(JP), this._execute(JP, PP)
+          } else this._pendingActions.push(PP)
       }
+      _execute(PP, JP) {
+        PP.timeoutId && (clearTimeout(PP.timeoutId), delete PP.timeoutId), super._execute(PP, ((RP, AP) => {
+          JP(RP, (() => {
+            AP(), PP.idle && (PP.timeoutId = setTimeout((() => {
+              PP.workerPromise.then((PP => {
+                PP.terminate()
+              }));
+              const JP = this._workerInfos.indexOf(PP); - 1 !== JP && this._workerInfos.splice(JP, 1)
+            }), this._options.idleTimeElapsedBeforeRelease))
+          }))
+        }))
+      }
+    }
+    fP.DefaultOptions = {
+      idleTimeElapsedBeforeRelease: 1e3
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

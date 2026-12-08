@@ -1,227 +1,227 @@
 export const id = 30;
 export const ids = [30];
 export const modules = {
-  40172: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => kb,
-      e: () => ab,
-      g: () => Xb,
-      k: () => Nb,
-      n: () => wb,
-      r: () => lb,
-      u: () => ib
+  40473: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => pP,
+      f: () => LP,
+      g: () => vP,
+      j: () => ZP,
+      l: () => jP,
+      m: () => HP,
+      n: () => xP
     });
-    var Yb = Qb(36801),
-      Vb = Qb(3852),
-      Hb = Qb(3861),
-      Sb = Qb(10909),
-      rb = Qb(1804),
-      fb = Qb(39712),
-      mb = Qb(73),
-      Ab = Qb(90),
-      Fb = Qb(1569);
+    var AP = RP(37095),
+      fP = RP(3902),
+      sP = RP(3904),
+      SP = RP(11053),
+      GP = RP(1781),
+      lP = RP(39959),
+      wP = RP(71),
+      IP = RP(93),
+      gP = RP(1536);
 
-    function wb() {
-      var bb;
-      return (0, rb.h)(Vb.h, (0, Vb.x)()), (0, Fb.jsx)(Fb.Fragment, {
-        children: null === (bb = (0, Vb.x)()) || void 0 === bb ? void 0 : bb.content
+    function jP() {
+      var PP;
+      return (0, GP.l)(fP.h, (0, fP.D)()), (0, gP.jsx)(gP.Fragment, {
+        children: null === (PP = (0, fP.D)()) || void 0 === PP ? void 0 : PP.content
       })
     }
 
-    function Xb(bb) {
-      var Lb;
+    function vP(PP) {
+      var JP;
       let {
-        show: Qb
-      } = bb;
-      (0, rb.h)(Vb.h, (0, Vb.x)());
-      const fb = null === (Lb = (0, Vb.x)()) || void 0 === Lb ? void 0 : Lb.menu;
-      return (0, mb.useEffect)((() => {
-        var bb;
-        Qb || (null === fb || void 0 === fb || null === (bb = fb.onClose) || void 0 === bb || bb.call(fb), (0, Hb.p)())
-      }), [Qb, fb]), (0, mb.useEffect)((() => Qb ? (0, Sb.g)(Hb.y, Hb.h) : void 0), [Qb]), (0, Fb.jsx)(Yb.d, {
-        showing: Qb,
+        show: RP
+      } = PP;
+      (0, GP.l)(fP.h, (0, fP.D)());
+      const lP = null === (JP = (0, fP.D)()) || void 0 === JP ? void 0 : JP.menu;
+      return (0, wP.useEffect)((() => {
+        var PP;
+        RP || (null === lP || void 0 === lP || null === (PP = lP.onClose) || void 0 === PP || PP.call(lP), (0, sP.v)())
+      }), [RP, lP]), (0, wP.useEffect)((() => RP ? (0, SP.e)(sP.C, sP.g) : void 0), [RP]), (0, gP.jsx)(AP.e, {
+        showing: RP,
         globallyUniqueKey: "clientGameMenu",
-        children: null === fb || void 0 === fb ? void 0 : fb.content
+        children: null === lP || void 0 === lP ? void 0 : lP.content
       })
     }
-    const Gb = new Map;
+    const yP = new Map;
 
-    function Tb(bb) {
-      let Lb = Gb.get(bb);
-      return Lb || (Lb = new fb.d, Gb.set(bb, Lb)), Lb
+    function zP(PP) {
+      let JP = yP.get(PP);
+      return JP || (JP = new lP.b, yP.set(PP, JP)), JP
     }
 
-    function kb(bb) {
+    function pP(PP) {
       let {
-        placement: Lb = "bottom"
-      } = bb;
-      const Qb = (0, mb.useRef)(null);
-      return (0, mb.useLayoutEffect)((() => Tb(Lb).claim(Qb.current)), [Lb]), (0, Fb.jsx)("div", {
-        ref: Qb,
-        id: `clientGameHud-${Lb}`,
+        placement: JP = "bottom"
+      } = PP;
+      const RP = (0, wP.useRef)(null);
+      return (0, wP.useLayoutEffect)((() => zP(JP).claim(RP.current)), [JP]), (0, gP.jsx)("div", {
+        ref: RP,
+        id: `clientGameHud-${JP}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function ib(bb) {
-      return (0, fb.f)(Tb(bb))
+    function xP(PP) {
+      return (0, lP.c)(zP(PP))
     }
 
-    function ab(bb) {
+    function LP(PP) {
       let {
-        children: Lb,
-        placement: Qb = "bottom"
-      } = bb;
-      const Yb = ib(Qb);
-      return Yb ? (0, Ab.createPortal)(Lb, Yb) : null
+        children: JP,
+        placement: RP = "bottom"
+      } = PP;
+      const AP = xP(RP);
+      return AP ? (0, IP.createPortal)(JP, AP) : null
     }
-    const lb = new fb.d;
+    const HP = new lP.b;
 
-    function Nb() {
-      const bb = (0, fb.f)(lb);
-      return (0, Fb.jsx)("div", {
+    function ZP() {
+      const PP = (0, lP.c)(HP);
+      return (0, gP.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === bb ? void 0 : {
-          "--top-hud-floor": `${bb}px`
+        style: null === PP ? void 0 : {
+          "--top-hud-floor": `${PP}px`
         },
-        children: (0, Fb.jsx)(kb, {
+        children: (0, gP.jsx)(pP, {
           placement: "topCentre"
         })
       })
     }
   },
-  39963: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Kb,
-      f: () => gb,
-      j: () => Jb,
-      n: () => zb,
-      o: () => Pb
+  40220: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => WP,
+      f: () => aP,
+      i: () => YP,
+      m: () => TP,
+      q: () => hP
     });
-    var Yb = Qb(73),
-      Vb = Qb(1385),
-      Hb = Qb.n(Vb),
-      Sb = Qb(4409),
-      rb = Qb(430),
-      fb = Qb(3813),
-      mb = Qb(5521),
-      Ab = Qb(30),
-      Fb = Qb(2454),
-      wb = Qb(40),
-      Xb = Qb(2476),
-      Gb = Qb(23),
-      Tb = Qb(2370),
-      kb = Qb(1744),
-      ib = Qb(11011),
-      ab = Qb(2407),
-      lb = Qb(1477),
-      Nb = Qb(39968),
-      sb = Qb(1569);
-    const xb = 7e3;
+    var AP = RP(71),
+      fP = RP(1337),
+      sP = RP.n(fP),
+      SP = RP(4486),
+      GP = RP(445),
+      lP = RP(3867),
+      wP = RP(5624),
+      IP = RP(23),
+      gP = RP(2437),
+      jP = RP(36),
+      vP = RP(2460),
+      yP = RP(16),
+      zP = RP(2367),
+      pP = RP(1725),
+      xP = RP(11175),
+      LP = RP(2392),
+      HP = RP(1442),
+      ZP = RP(40225),
+      nP = RP(1536);
+    const DP = 7e3;
 
-    function zb() {
+    function TP() {
       const {
-        loadingOverlayVisible: bb,
-        openInGameMenuName: Lb,
-        openEverythingMenuName: Qb
-      } = (0, Gb.m)(["loadingOverlayVisible", "openInGameMenuName", "openEverythingMenuName"]), Yb = (0, mb.e)();
-      return bb || null !== Lb || null !== Qb || Yb
+        loadingOverlayVisible: PP,
+        openInGameMenuName: JP,
+        openEverythingMenuName: RP
+      } = (0, yP.q)(["loadingOverlayVisible", "openInGameMenuName", "openEverythingMenuName"]), AP = (0, wP.f)();
+      return PP || null !== JP || null !== RP || AP
     }
 
-    function Pb(bb, Lb, Qb) {
-      const Vb = (0, Yb.useRef)(Qb);
-      Vb.current = Qb;
-      const Hb = (0, Yb.useRef)({
-        card: bb,
+    function hP(PP, JP, RP) {
+      const fP = (0, AP.useRef)(RP);
+      fP.current = RP;
+      const sP = (0, AP.useRef)({
+        card: PP,
         ms: 0
       });
-      (0, Yb.useEffect)((() => {
-        if (Lb || null === bb) return;
-        Hb.current.card !== bb && (Hb.current = {
-          card: bb,
+      (0, AP.useEffect)((() => {
+        if (JP || null === PP) return;
+        sP.current.card !== PP && (sP.current = {
+          card: PP,
           ms: 0
         });
-        const Qb = Hb.current,
-          Yb = performance.now(),
-          Sb = setTimeout((() => {
-            Vb.current()
-          }), xb - Qb.ms);
+        const RP = sP.current,
+          AP = performance.now(),
+          SP = setTimeout((() => {
+            fP.current()
+          }), DP - RP.ms);
         return () => {
-          clearTimeout(Sb), Qb.ms += performance.now() - Yb
+          clearTimeout(SP), RP.ms += performance.now() - AP
         }
-      }), [Lb, bb])
+      }), [JP, PP])
     }
-    const gb = (0, Yb.memo)((function() {
+    const aP = (0, AP.memo)((function() {
       const {
-        isTouchScreen: bb
-      } = (0, Gb.m)(["isTouchScreen"]), Lb = (0, kb.v)();
-      (0, Sb.e)();
-      const Qb = (0, fb.j)("showBasicMovementControls"),
-        [Vb, mb] = (0, Yb.useState)("movement"),
-        Fb = "movement" === Vb,
-        Xb = Lb && !1 !== Qb;
-      (0, Yb.useEffect)((() => {
-        "padActions" !== Vb || Xb || mb("done")
-      }), [Vb, Xb]);
-      const Tb = zb();
-      Pb("done" === Vb ? null : Vb, Tb, (() => {
-        mb("movement" === Vb && (0, kb.m)() ? "padActions" : "done")
+        isTouchScreen: PP
+      } = (0, yP.q)(["isTouchScreen"]), JP = (0, pP.s)();
+      (0, SP.d)();
+      const RP = (0, lP.j)("showBasicMovementControls"),
+        [fP, wP] = (0, AP.useState)("movement"),
+        gP = "movement" === fP,
+        vP = JP && !1 !== RP;
+      (0, AP.useEffect)((() => {
+        "padActions" !== fP || vP || wP("done")
+      }), [fP, vP]);
+      const zP = TP();
+      hP("done" === fP ? null : fP, zP, (() => {
+        wP("movement" === fP && (0, pP.m)() ? "padActions" : "done")
       }));
-      const ib = wb.j.getItem(rb.Ob) > 2,
-        ab = (!bb || Lb) && Fb && !1 !== Qb,
-        lb = "padActions" === Vb && Xb,
-        xb = (0, Yb.useRef)(null);
-      (0, Nb.g)(!ib && !Tb && ab, xb), (0, Nb.g)(!ib && !Tb && lb);
-      const gb = !ib && ab;
-      return (0, Yb.useEffect)((() => {
-        gb && !Tb && Ab.i.YF("controlsTutorialShown", "movement")
-      }), [gb, Tb]), ib ? (0, sb.jsx)(pb, {
+      const xP = jP.h.getItem(GP.Sb) > 2,
+        LP = (!PP || JP) && gP && !1 !== RP,
+        HP = "padActions" === fP && vP,
+        DP = (0, AP.useRef)(null);
+      (0, ZP.e)(!xP && !zP && LP, DP), (0, ZP.e)(!xP && !zP && HP);
+      const aP = !xP && LP;
+      return (0, AP.useEffect)((() => {
+        aP && !zP && IP.m.lg("controlsTutorialShown", "movement")
+      }), [aP, zP]), xP ? (0, nP.jsx)(mP, {
         showingMovementControls: !1
-      }) : (0, sb.jsxs)(sb.Fragment, {
-        children: [ab ? (0, sb.jsxs)("div", {
-          ref: xb,
-          className: Hb()("ControlsTutorialDiv", {
-            Covered: Tb
+      }) : (0, nP.jsxs)(nP.Fragment, {
+        children: [LP ? (0, nP.jsxs)("div", {
+          ref: DP,
+          className: sP()("ControlsTutorialDiv", {
+            Covered: zP
           }),
-          children: [(0, sb.jsx)(Jb, {}), (0, sb.jsx)(Kb, {
+          children: [(0, nP.jsx)(YP, {}), (0, nP.jsx)(WP, {
             header: "Sprint",
             noaAction: "sprint"
-          }), (0, sb.jsx)(Kb, {
+          }), (0, nP.jsx)(WP, {
             header: "Jump",
             noaAction: "jump"
           })]
-        }) : null, lb && (0, sb.jsx)(eb, {
-          covered: Tb
-        }), (0, sb.jsx)(pb, {
-          showingMovementControls: "done" !== Vb
+        }) : null, HP && (0, nP.jsx)(iP, {
+          covered: zP
+        }), (0, nP.jsx)(mP, {
+          showingMovementControls: "done" !== fP
         })]
       })
     }));
 
-    function Jb() {
-      const bb = (0, kb.v)();
-      return (0, sb.jsxs)("div", {
+    function YP() {
+      const PP = (0, pP.s)();
+      return (0, nP.jsxs)("div", {
         className: "KeyControlDiv",
-        children: [(0, sb.jsx)("div", {
+        children: [(0, nP.jsx)("div", {
           className: "KeyHeader",
           children: "Move"
-        }), bb && (0, sb.jsx)(Tb.b, {
+        }), PP && (0, nP.jsx)(zP.b, {
           noaAction: "forward"
-        }), !bb && (0, sb.jsxs)(sb.Fragment, {
-          children: [(0, sb.jsx)("div", {
+        }), !PP && (0, nP.jsxs)(nP.Fragment, {
+          children: [(0, nP.jsx)("div", {
             className: "WasdKeysTopRow",
-            children: (0, sb.jsx)(Tb.b, {
+            children: (0, nP.jsx)(zP.b, {
               noaAction: "forward"
             })
-          }), (0, sb.jsxs)("div", {
+          }), (0, nP.jsxs)("div", {
             className: "WasdKeysBottomRow",
-            children: [(0, sb.jsx)(Tb.b, {
+            children: [(0, nP.jsx)(zP.b, {
               noaAction: "left"
-            }), (0, sb.jsx)(Tb.b, {
+            }), (0, nP.jsx)(zP.b, {
               noaAction: "backward"
-            }), (0, sb.jsx)(Tb.b, {
+            }), (0, nP.jsx)(zP.b, {
               noaAction: "right"
             })]
           })]
@@ -229,124 +229,124 @@ export const modules = {
       })
     }
 
-    function eb(bb) {
+    function iP(PP) {
       let {
-        covered: Lb
-      } = bb;
+        covered: JP
+      } = PP;
       const {
-        t: Qb
-      } = (0, lb.F)(), Yb = (0, fb.j)("useInventory");
-      return (0, sb.jsxs)("div", {
-        className: Hb()("ControlsTutorialDiv", {
-          Covered: Lb
+        t: RP
+      } = (0, HP.A)(), AP = (0, lP.j)("useInventory");
+      return (0, nP.jsxs)("div", {
+        className: sP()("ControlsTutorialDiv", {
+          Covered: JP
         }),
-        children: [(0, sb.jsx)(Kb, {
-          header: Qb("controller:tutorialMine"),
+        children: [(0, nP.jsx)(WP, {
+          header: RP("controller:tutorialMine"),
           noaAction: "primary-fire"
-        }), (0, sb.jsx)(Kb, {
-          header: Qb("controller:tutorialPlace"),
+        }), (0, nP.jsx)(WP, {
+          header: RP("controller:tutorialPlace"),
           noaAction: "alt-fire"
-        }), !1 !== Yb && (0, sb.jsx)(Kb, {
-          header: Qb("controller:tutorialInventory"),
+        }), !1 !== AP && (0, nP.jsx)(WP, {
+          header: RP("controller:tutorialInventory"),
           noaAction: "OpenInventory"
-        }), (0, sb.jsx)(Kb, {
-          header: Qb("controller:tutorialPause"),
+        }), (0, nP.jsx)(WP, {
+          header: RP("controller:tutorialPause"),
           noaAction: "OpenSettings"
         })]
       })
     }
 
-    function Kb(bb) {
+    function WP(PP) {
       let {
-        header: Lb,
-        noaAction: Qb
-      } = bb;
-      return (0, sb.jsxs)("div", {
+        header: JP,
+        noaAction: RP
+      } = PP;
+      return (0, nP.jsxs)("div", {
         className: "KeyControlDiv",
-        children: [(0, sb.jsx)("div", {
+        children: [(0, nP.jsx)("div", {
           className: "KeyHeader",
-          children: Lb
-        }), (0, sb.jsx)(Tb.b, {
-          noaAction: Qb
+          children: JP
+        }), (0, nP.jsx)(zP.b, {
+          noaAction: RP
         })]
       })
     }
 
-    function pb(bb) {
+    function mP(PP) {
       let {
-        showingMovementControls: Lb
-      } = bb;
+        showingMovementControls: JP
+      } = PP;
       const {
-        isTouchScreen: Qb
-      } = (0, Gb.m)(["isTouchScreen"]), Vb = (0, kb.v)(), Hb = (0, ab.c)("OpenShop"), [Sb, rb] = (0, Yb.useState)(!1), mb = `SeenShopControls|${(0,Xb.f)("connectedGame",(bb=>bb.gameNameWithVariation))}`, Tb = () => (!(0, kb.m)() || null !== (0, ib.e)("OpenShop")) && !wb.j.getItem(mb) && Fb.b.get("shopInfo") && !Lb, lb = () => (rb(!0), wb.j.setItem(mb, !0), (0, kb.m)() || Ab.i.YF("showShopTouchTutorial"), setTimeout((() => {
-        rb(!1)
+        isTouchScreen: RP
+      } = (0, yP.q)(["isTouchScreen"]), fP = (0, pP.s)(), sP = (0, LP.d)("OpenShop"), [SP, GP] = (0, AP.useState)(!1), wP = `SeenShopControls|${(0,vP.i)("connectedGame",(PP=>PP.gameNameWithVariation))}`, zP = () => (!(0, pP.m)() || null !== (0, xP.d)("OpenShop")) && !jP.h.getItem(wP) && gP.b.get("shopInfo") && !JP, HP = () => (GP(!0), jP.h.setItem(wP, !0), (0, pP.m)() || IP.m.lg("showShopTouchTutorial"), setTimeout((() => {
+        GP(!1)
       }), 7e3));
-      (0, Yb.useEffect)((() => {
-        let bb;
-        const Lb = Ab.i.subscribe("showShopTutorial", (() => {
-          Tb() && (bb = lb())
+      (0, AP.useEffect)((() => {
+        let PP;
+        const JP = IP.m.subscribe("showShopTutorial", (() => {
+          zP() && (PP = HP())
         }));
         return () => {
-          clearTimeout(bb), Ab.i.unsubscribe(Lb)
+          clearTimeout(PP), IP.m.unsubscribe(JP)
         }
-      }), [Lb]);
-      const Nb = (0, Yb.useRef)();
-      return (0, fb.i)("currencyAmounts", (bb => {
-        if (Tb()) {
-          let Qb = !1;
-          const Yb = Fb.b.get("shopInfo");
-          for (const Vb in Yb) {
-            for (const Hb in Yb[Vb].items) {
-              var Lb;
-              const Sb = Yb[Vb].items[Hb];
-              if (void 0 !== Sb.currency && bb[Sb.currency] && Sb.cost <= bb[Sb.currency].amount && (null === (Lb = Sb.hidden) || void 0 === Lb || !Lb)) {
-                Qb = !0;
+      }), [JP]);
+      const ZP = (0, AP.useRef)();
+      return (0, lP.i)("currencyAmounts", (PP => {
+        if (zP()) {
+          let RP = !1;
+          const AP = gP.b.get("shopInfo");
+          for (const fP in AP) {
+            for (const sP in AP[fP].items) {
+              var JP;
+              const SP = AP[fP].items[sP];
+              if (void 0 !== SP.currency && PP[SP.currency] && SP.cost <= PP[SP.currency].amount && (null === (JP = SP.hidden) || void 0 === JP || !JP)) {
+                RP = !0;
                 break
               }
             }
-            if (Qb) break
+            if (RP) break
           }
-          Qb && (Nb.current = lb())
+          RP && (ZP.current = HP())
         }
-      })), (0, Yb.useEffect)((() => () => {
-        clearTimeout(Nb.current)
-      }), [Lb]), !Sb || Vb && !Hb ? null : (0, sb.jsx)("div", {
+      })), (0, AP.useEffect)((() => () => {
+        clearTimeout(ZP.current)
+      }), [JP]), !SP || fP && !sP ? null : (0, nP.jsx)("div", {
         className: "ControlsTutorialDiv",
-        children: Qb && !Vb ? null : (0, sb.jsx)(Kb, {
+        children: RP && !fP ? null : (0, nP.jsx)(WP, {
           header: "Shop",
           noaAction: "OpenShop"
         })
       })
     }
   },
-  40160: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Tb,
-      f: () => Gb,
-      h: () => lb,
-      i: () => ib,
-      m: () => ab,
-      n: () => kb,
-      q: () => Xb
+  40460: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => zP,
+      i: () => yP,
+      m: () => HP,
+      o: () => xP,
+      q: () => LP,
+      s: () => pP,
+      u: () => vP
     });
-    var Yb = Qb(73),
-      Vb = Qb(1385),
-      Hb = Qb.n(Vb),
-      Sb = Qb(40156),
-      rb = Qb(30),
-      fb = Qb(3796),
-      mb = Qb(1840),
-      Ab = Qb(5472),
-      Fb = Qb(40169),
-      wb = Qb(1569);
+    var AP = RP(71),
+      fP = RP(1337),
+      sP = RP.n(fP),
+      SP = RP(40458),
+      GP = RP(23),
+      lP = RP(3833),
+      wP = RP(1814),
+      IP = RP(5573),
+      gP = RP(40467),
+      jP = RP(1536);
 
-    function Xb(bb, Lb) {
-      const Qb = (0, Yb.useRef)(null);
-      return (0, Yb.useLayoutEffect)((() => (Sb.g.set(bb, Qb.current, Lb), () => {
-        Sb.g.set(bb, null)
-      })), [bb, Lb]), Qb
+    function vP(PP, JP) {
+      const RP = (0, AP.useRef)(null);
+      return (0, AP.useLayoutEffect)((() => (SP.h.set(PP, RP.current, JP), () => {
+        SP.h.set(PP, null)
+      })), [PP, JP]), RP
     }
-    const Gb = {
+    const yP = {
         Crouch: "C",
         Jump: "J",
         Use: "U",
@@ -357,634 +357,644 @@ export const modules = {
         Zoom: "Z",
         Drop: "D"
       },
-      Tb = (0, Yb.forwardRef)((function(bb, Lb) {
+      zP = (0, AP.forwardRef)((function(PP, JP) {
         let {
-          slot: Qb,
-          canvasZone: Vb = !1,
-          lit: Sb = !1,
-          label: fb,
-          className: mb,
-          children: Fb,
-          ...Xb
-        } = bb;
-        return (0, Yb.useEffect)((() => (rb.i.YF(Ab.e), () => {
-          rb.i.YF(Ab.e)
-        })), []), (0, wb.jsx)("div", {
-          ref: Lb,
-          className: Hb()("TouchKeyHit", `TouchSlot${Qb}`, mb, {
-            CanvasZone: Vb
+          slot: RP,
+          canvasZone: fP = !1,
+          lit: SP = !1,
+          label: lP,
+          className: wP,
+          children: gP,
+          ...vP
+        } = PP;
+        return (0, AP.useEffect)((() => (GP.m.lg(IP.e), () => {
+          GP.m.lg(IP.e)
+        })), []), (0, jP.jsx)("div", {
+          ref: JP,
+          className: sP()("TouchKeyHit", `TouchSlot${RP}`, wP, {
+            CanvasZone: fP
           }),
-          ...Xb,
-          children: (0, wb.jsxs)("div", {
-            className: Hb()("TouchKey", {
-              Lit: Sb,
-              Labelled: void 0 !== fb
+          ...vP,
+          children: (0, jP.jsxs)("div", {
+            className: sP()("TouchKey", {
+              Lit: SP,
+              Labelled: void 0 !== lP
             }),
-            children: [Fb, void 0 !== fb && (0, wb.jsx)("span", {
+            children: [gP, void 0 !== lP && (0, jP.jsx)("span", {
               className: "TouchKeyLabel",
-              children: fb
+              children: lP
             })]
           })
         })
       }));
 
-    function kb(bb, Lb) {
-      (0, Yb.useEffect)((() => () => {
-        Lb.current && (Lb.current = !1, (0, fb.t)(bb, !1, {
+    function pP(PP, JP) {
+      (0, AP.useEffect)((() => () => {
+        JP.current && (JP.current = !1, (0, lP.C)(PP, !1, {
           isTrusted: !0,
           timeStamp: performance.now()
         }))
       }), [])
     }
 
-    function ib(bb) {
-      const Lb = Lb => Qb => {
-        (0, mb.i)(Qb.currentTarget, Lb), bb(Lb, Qb.nativeEvent)
+    function xP(PP) {
+      const JP = JP => RP => {
+        (0, wP.j)(RP.currentTarget, JP), PP(JP, RP.nativeEvent)
       };
       return {
-        onPointerDown: Lb(!0),
-        onPointerUp: Lb(!1),
-        onPointerCancel: Lb(!1)
+        onPointerDown: JP(!0),
+        onPointerUp: JP(!1),
+        onPointerCancel: JP(!1)
       }
     }
 
-    function ab(bb, Lb) {
-      const Qb = (0, Yb.useRef)(!1);
-      kb(bb, Qb);
-      const Vb = (0, Yb.useRef)(null),
-        Hb = (Lb, Yb) => {
-          Lb && Qb.current && (0, fb.t)(bb, !1, Yb), Qb.current = Lb, (0, fb.t)(bb, Lb, Yb)
+    function LP(PP, JP) {
+      const RP = (0, AP.useRef)(!1);
+      pP(PP, RP);
+      const fP = (0, AP.useRef)(null),
+        sP = (JP, AP) => {
+          JP && RP.current && (0, lP.C)(PP, !1, AP), RP.current = JP, (0, lP.C)(PP, JP, AP)
         },
-        Sb = () => {
-          Qb.current && (Vb.current && (0, mb.i)(Vb.current, !1), Hb(!1, {
+        SP = () => {
+          RP.current && (fP.current && (0, wP.j)(fP.current, !1), sP(!1, {
             isTrusted: !0,
             timeStamp: performance.now()
           }))
         };
-      (0, Yb.useEffect)((() => {
-        Lb || Sb()
-      }), [Lb]);
-      const rb = (0, Fb.c)(Sb, {
+      (0, AP.useEffect)((() => {
+        JP || SP()
+      }), [JP]);
+      const GP = (0, gP.c)(SP, {
         pressesOnPointerDown: !0
       });
       return {
-        keyRef: Vb,
+        keyRef: fP,
         handlers: {
-          ...rb,
-          ...ib(Hb)
+          ...GP,
+          ...xP(sP)
         }
       }
     }
 
-    function lb(bb, Lb) {
-      return bb.filter((bb => null !== bb)).slice(0, Lb.length).map(((bb, Qb) => {
-        const Vb = Lb[Qb];
-        return (0, wb.jsx)(Yb.Fragment, {
-          children: bb.render(Vb)
-        }, `${bb.id}:${Vb}`)
+    function HP(PP, JP) {
+      return PP.filter((PP => null !== PP)).slice(0, JP.length).map(((PP, RP) => {
+        const fP = JP[RP];
+        return (0, jP.jsx)(AP.Fragment, {
+          children: PP.render(fP)
+        }, `${PP.id}:${fP}`)
       }))
     }
   },
-  36801: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Hb
+  37095: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => sP
     });
-    var Yb = Qb(6108),
-      Vb = Qb(6116);
+    var AP = RP(6171),
+      fP = RP(6177);
 
-    function Hb(bb) {
+    function sP(PP) {
       let {
-        children: Lb,
-        showing: Qb,
-        globallyUniqueKey: Hb,
-        alwaysMountChildren: Sb = !1,
-        doGameplayStartStopOnShow: rb = !0,
-        keepsMovement: fb = !1
-      } = bb;
-      return (0, Vb.c)(!0, Qb, Hb, fb), (0, Yb.b)(rb, Qb), Qb || Sb ? Lb : null
+        children: JP,
+        showing: RP,
+        globallyUniqueKey: sP,
+        alwaysMountChildren: SP = !1,
+        doGameplayStartStopOnShow: GP = !0,
+        keepsMovement: lP = !1
+      } = PP;
+      return (0, fP.e)(!0, RP, sP, lP), (0, AP.c)(GP, RP), RP || SP ? JP : null
     }
   },
-  39968: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => fb,
-      g: () => rb,
-      k: () => mb
+  40225: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => lP,
+      e: () => GP,
+      h: () => wP
     });
-    var Yb = Qb(73);
-    const Vb = new Set,
-      Hb = new Set;
+    var AP = RP(71);
+    const fP = new Set,
+      sP = new Set;
 
-    function Sb() {
-      for (const bb of Hb) bb()
+    function SP() {
+      for (const PP of sP) PP()
     }
 
-    function rb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      (0, Yb.useEffect)((() => bb ? function() {
-        const bb = {
+    function GP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      (0, AP.useEffect)((() => PP ? function() {
+        const PP = {
           element: arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null
         };
-        return Vb.add(bb), Sb(), () => {
-          Vb.delete(bb) && Sb()
+        return fP.add(PP), SP(), () => {
+          fP.delete(PP) && SP()
         }
-      }(Lb) : void 0), [bb, Lb]), (0, Yb.useEffect)((() => {
-        bb && Sb()
-      }), [bb, Qb])
+      }(JP) : void 0), [PP, JP]), (0, AP.useEffect)((() => {
+        PP && SP()
+      }), [PP, RP])
     }
 
-    function fb() {
-      const bb = [];
+    function lP() {
+      const PP = [];
       for (const {
-          element: Qb
+          element: RP
         }
-        of Vb) {
-        var Lb;
-        if (null === Qb) return {
+        of fP) {
+        var JP;
+        if (null === RP) return {
           anywhere: !0,
           boxes: []
         };
-        const Yb = null === (Lb = Qb.current) || void 0 === Lb ? void 0 : Lb.getBoundingClientRect();
-        Yb && Yb.width > 0 && bb.push(Yb)
+        const AP = null === (JP = RP.current) || void 0 === JP ? void 0 : JP.getBoundingClientRect();
+        AP && AP.width > 0 && PP.push(AP)
       }
       return {
         anywhere: !1,
-        boxes: bb
+        boxes: PP
       }
     }
 
-    function mb(bb) {
-      return Hb.add(bb), () => {
-        Hb.delete(bb)
+    function wP(PP) {
+      return sP.add(PP), () => {
+        sP.delete(PP)
       }
     }
   },
-  40169: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb
+  40467: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => SP
     });
-    var Yb = Qb(73);
-    const Vb = new Set;
+    var AP = RP(71);
+    const fP = new Set;
 
-    function Hb(bb) {
-      const Lb = new Set(Array.from(bb.touches, (bb => bb.identifier)));
-      for (const Qb of Vb) {
-        for (const bb of Qb.ids) Lb.has(bb) || Qb.ids.delete(bb);
-        if (0 === Qb.ids.size) {
-          Vb.delete(Qb);
-          Qb.pressesOnPointerDown && "touchstart" === bb.type && Array.from(bb.changedTouches).some((bb => bb.target instanceof Node && Qb.element.contains(bb.target))) || Qb.release()
+    function sP(PP) {
+      const JP = new Set(Array.from(PP.touches, (PP => PP.identifier)));
+      for (const RP of fP) {
+        for (const PP of RP.ids) JP.has(PP) || RP.ids.delete(PP);
+        if (0 === RP.ids.size) {
+          fP.delete(RP);
+          RP.pressesOnPointerDown && "touchstart" === PP.type && Array.from(PP.changedTouches).some((PP => PP.target instanceof Node && RP.element.contains(PP.target))) || RP.release()
         }
       }
     }
     if ("undefined" !== typeof window)
-      for (const rb of ["touchstart", "touchmove"]) window.addEventListener(rb, Hb, {
+      for (const GP of ["touchstart", "touchmove"]) window.addEventListener(GP, sP, {
         capture: !0,
         passive: !0
       });
 
-    function Sb(bb) {
+    function SP(PP) {
       let {
-        pressesOnPointerDown: Lb = !1
+        pressesOnPointerDown: JP = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Qb = (0, Yb.useRef)(bb);
-      Qb.current = bb;
-      const Hb = (0, Yb.useRef)({
+      const RP = (0, AP.useRef)(PP);
+      RP.current = PP;
+      const sP = (0, AP.useRef)({
         ids: new Set,
         element: null,
-        pressesOnPointerDown: Lb,
+        pressesOnPointerDown: JP,
         release: () => {
-          Qb.current()
+          RP.current()
         }
       });
-      (0, Yb.useEffect)((() => {
-        const bb = Hb.current;
+      (0, AP.useEffect)((() => {
+        const PP = sP.current;
         return () => {
-          Vb.delete(bb), bb.ids.clear()
+          fP.delete(PP), PP.ids.clear()
         }
       }), []);
-      const Sb = bb => {
-        const Lb = Hb.current;
-        for (const Qb of Array.from(bb.changedTouches)) Lb.ids.delete(Qb.identifier);
-        0 === Lb.ids.size && Vb.delete(Lb)
+      const SP = PP => {
+        const JP = sP.current;
+        for (const RP of Array.from(PP.changedTouches)) JP.ids.delete(RP.identifier);
+        0 === JP.ids.size && fP.delete(JP)
       };
       return {
-        onTouchStart: bb => {
-          const Lb = Hb.current;
-          Lb.element = bb.currentTarget;
-          for (const Qb of Array.from(bb.changedTouches)) Qb.target instanceof Node && bb.currentTarget.contains(Qb.target) && Lb.ids.add(Qb.identifier);
-          Lb.ids.size > 0 && Vb.add(Lb)
+        onTouchStart: PP => {
+          const JP = sP.current;
+          JP.element = PP.currentTarget;
+          for (const RP of Array.from(PP.changedTouches)) RP.target instanceof Node && PP.currentTarget.contains(RP.target) && JP.ids.add(RP.identifier);
+          JP.ids.size > 0 && fP.add(JP)
         },
-        onTouchEnd: Sb,
-        onTouchCancel: Sb
+        onTouchEnd: SP,
+        onTouchCancel: SP
       }
     }
   },
-  37009: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => fb,
-      h: () => mb,
-      i: () => Ab,
-      k: () => Fb,
-      l: () => wb,
-      m: () => lb
+  37305: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => lP,
+      h: () => wP,
+      l: () => IP,
+      o: () => gP,
+      r: () => jP,
+      s: () => HP
     });
-    var Yb = Qb(73),
-      Vb = Qb(4409),
-      Hb = Qb(3961),
-      Sb = Qb(30),
-      rb = Qb(5724);
-    const fb = 8,
-      mb = "InGameHeaderContainer",
-      Ab = "TopRightElements",
-      Fb = "TopRightAlerts";
+    var AP = RP(71),
+      fP = RP(4486),
+      sP = RP(4003),
+      SP = RP(23),
+      GP = RP(5817);
+    const lP = 8,
+      wP = "InGameHeaderContainer",
+      IP = "TopRightElements",
+      gP = "TopRightAlerts";
 
-    function wb(bb) {
-      const [Lb] = (0, Vb.e)(), [Qb, Hb] = (0, Yb.useState)(!1);
-      return (0, Yb.useLayoutEffect)((() => {
-        if (!bb) return;
-        const Lb = document.querySelector(`.${mb}`),
-          Qb = document.querySelector(`.${Ab}`),
-          Yb = () => {
-            const Yb = bb.getBoundingClientRect(),
-              Vb = Lb ? Lb.getBoundingClientRect().right : 0,
-              Sb = Qb ? Qb.getBoundingClientRect().left : window.innerWidth,
-              rb = Yb.left < Vb + fb,
-              mb = Yb.right > Sb - fb;
-            Hb(rb || mb)
+    function jP(PP) {
+      const [JP] = (0, fP.d)(), [RP, sP] = (0, AP.useState)(!1);
+      return (0, AP.useLayoutEffect)((() => {
+        if (!PP) return;
+        const JP = document.querySelector(`.${wP}`),
+          RP = document.querySelector(`.${IP}`),
+          AP = () => {
+            const AP = PP.getBoundingClientRect(),
+              fP = JP ? JP.getBoundingClientRect().right : 0,
+              SP = RP ? RP.getBoundingClientRect().left : window.innerWidth,
+              GP = AP.left < fP + lP,
+              wP = AP.right > SP - lP;
+            sP(GP || wP)
           };
-        Yb();
-        const Vb = new ResizeObserver(Yb);
-        return Vb.observe(bb), Lb && Vb.observe(Lb), Qb && Vb.observe(Qb), () => {
-          Vb.disconnect()
+        AP();
+        const fP = new ResizeObserver(AP);
+        return fP.observe(PP), JP && fP.observe(JP), RP && fP.observe(RP), () => {
+          fP.disconnect()
         }
-      }), [bb, Lb]), Qb
+      }), [PP, JP]), RP
     }
-    const Xb = `.InGameUi .${mb}`,
-      Gb = [Xb, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Tb = `.InGameUi .${Ab}`,
-      kb = `${Tb} .${rb.e}`,
-      ib = 1e3,
-      ab = {
+    const vP = `.InGameUi .${wP}`,
+      yP = [vP, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      zP = `.InGameUi .${IP}`,
+      pP = `${zP} .${GP.c}`,
+      xP = 1e3,
+      LP = {
         top: null,
         bottom: null,
         belowToasts: null
       };
 
-    function lb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bb,
-        Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Vb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [rb, mb] = (0, Yb.useState)(ab), Ab = (0, Yb.useRef)(null);
-      return (0, Yb.useLayoutEffect)((() => {
-        if (!bb) return;
-        const Yb = new ResizeObserver((() => {
-          Nb()
+    function HP(PP) {
+      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PP,
+        RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        fP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [GP, wP] = (0, AP.useState)(LP), IP = (0, AP.useRef)(null);
+      return (0, AP.useLayoutEffect)((() => {
+        if (!PP) return;
+        const AP = new ResizeObserver((() => {
+          ZP()
         }));
-        Yb.observe(bb), Lb && Lb !== bb && Yb.observe(Lb);
-        let rb = [],
-          wb = null;
+        AP.observe(PP), JP && JP !== PP && AP.observe(JP);
+        let GP = [],
+          jP = null;
 
-        function ab(bb, Lb, Qb) {
-          mb((Yb => Yb.top === bb && Yb.bottom === Lb && Yb.belowToasts === Qb ? Yb : {
-            top: bb,
-            bottom: Lb,
-            belowToasts: Qb
+        function LP(PP, JP, RP) {
+          wP((AP => AP.top === PP && AP.bottom === JP && AP.belowToasts === RP ? AP : {
+            top: PP,
+            bottom: JP,
+            belowToasts: RP
           }))
         }
 
-        function lb(bb) {
-          var Qb, Yb;
-          const Vb = null !== (Qb = null === Lb || void 0 === Lb || null === (Yb = Lb.offsetParent) || void 0 === Yb ? void 0 : Yb.getBoundingClientRect().top) && void 0 !== Qb ? Qb : 0;
-          return Math.ceil(bb + fb / 2) - Math.round(Vb)
+        function HP(PP) {
+          var RP, AP;
+          const fP = null !== (RP = null === JP || void 0 === JP || null === (AP = JP.offsetParent) || void 0 === AP ? void 0 : AP.getBoundingClientRect().top) && void 0 !== RP ? RP : 0;
+          return Math.ceil(PP + lP / 2) - Math.round(fP)
         }
 
-        function Nb() {
-          var Lb;
-          const Hb = bb.getBoundingClientRect(),
-            Sb = Math.ceil(Hb.bottom),
-            mb = function() {
-              var bb, Lb;
-              const Qb = Gb.map((bb => document.querySelector(bb))).filter((bb => null !== bb));
-              wb = Vb ? document.querySelector(kb) : null;
-              const Hb = null === (bb = wb) || void 0 === bb ? void 0 : bb.closest(Tb),
-                Sb = null === (Lb = wb) || void 0 === Lb ? void 0 : Lb.closest(`.${Fb}`),
-                fb = wb && Hb && Sb ? [...Qb, wb, Hb, Sb] : Qb;
-              for (const Vb of fb) rb.includes(Vb) || Yb.observe(Vb);
-              for (const Vb of rb) fb.includes(Vb) || Yb.unobserve(Vb);
-              return rb = fb, Qb
+        function ZP() {
+          var JP;
+          const sP = PP.getBoundingClientRect(),
+            SP = Math.ceil(sP.bottom),
+            wP = function() {
+              var PP, JP;
+              const RP = yP.map((PP => document.querySelector(PP))).filter((PP => null !== PP));
+              jP = fP ? document.querySelector(pP) : null;
+              const sP = null === (PP = jP) || void 0 === PP ? void 0 : PP.closest(zP),
+                SP = null === (JP = jP) || void 0 === JP ? void 0 : JP.closest(`.${gP}`),
+                lP = jP && sP && SP ? [...RP, jP, sP, SP] : RP;
+              for (const fP of lP) GP.includes(fP) || AP.observe(fP);
+              for (const fP of GP) lP.includes(fP) || AP.unobserve(fP);
+              return GP = lP, RP
             }(),
-            Ab = function(bb) {
-              if (!wb) return null;
-              const Lb = wb.getBoundingClientRect();
-              return Lb.height <= 0 ? null : Array.from(wb.querySelectorAll(".NotificationToast")).some((Lb => {
-                const Qb = Lb.getBoundingClientRect();
-                return Qb.width > 0 && bb.left < Qb.right + fb && bb.right > Qb.left - fb
-              })) ? lb(Lb.bottom) : null
-            }(Hb),
-            ib = mb.filter((bb => {
-              const Lb = bb.getBoundingClientRect();
-              return Lb.width > 0 && Lb.height > 0 && Hb.left < Lb.right + fb && Hb.right > Lb.left - fb
+            IP = function(PP) {
+              if (!jP) return null;
+              const JP = jP.getBoundingClientRect();
+              return JP.height <= 0 ? null : Array.from(jP.querySelectorAll(".NotificationToast")).some((JP => {
+                const RP = JP.getBoundingClientRect();
+                return RP.width > 0 && PP.left < RP.right + lP && PP.right > RP.left - lP
+              })) ? HP(JP.bottom) : null
+            }(sP),
+            xP = wP.filter((PP => {
+              const JP = PP.getBoundingClientRect();
+              return JP.width > 0 && JP.height > 0 && sP.left < JP.right + lP && sP.right > JP.left - lP
             }));
-          if (0 === ib.length && !Qb) return void ab(null, Sb, Ab);
-          const Nb = mb.find((bb => bb.matches(Xb)));
-          ab(lb(Math.max(null !== (Lb = null === Nb || void 0 === Nb ? void 0 : Nb.getBoundingClientRect().bottom) && void 0 !== Lb ? Lb : 0, ...ib.map((bb => bb.getBoundingClientRect().bottom)))), Sb, Ab)
+          if (0 === xP.length && !RP) return void LP(null, SP, IP);
+          const ZP = wP.find((PP => PP.matches(vP)));
+          LP(HP(Math.max(null !== (JP = null === ZP || void 0 === ZP ? void 0 : ZP.getBoundingClientRect().bottom) && void 0 !== JP ? JP : 0, ...xP.map((PP => PP.getBoundingClientRect().bottom)))), SP, IP)
         }
-        Ab.current = Nb;
-        const sb = setInterval(Nb, ib);
-        Nb(), window.addEventListener("resize", Nb);
-        const xb = (0, Sb.j)(Hb.f, Nb);
+        IP.current = ZP;
+        const nP = setInterval(ZP, xP);
+        ZP(), window.addEventListener("resize", ZP);
+        const DP = (0, SP.o)(sP.f, ZP);
         return () => {
-          Ab.current = null, Yb.disconnect(), clearInterval(sb), window.removeEventListener("resize", Nb), xb()
+          IP.current = null, AP.disconnect(), clearInterval(nP), window.removeEventListener("resize", ZP), DP()
         }
-      }), [bb, Lb, Qb, Vb]), (0, Yb.useLayoutEffect)((() => {
-        var bb;
-        null === (bb = Ab.current) || void 0 === bb || bb.call(Ab)
-      }), [rb.top, rb.belowToasts]), rb
+      }), [PP, JP, RP, fP]), (0, AP.useLayoutEffect)((() => {
+        var PP;
+        null === (PP = IP.current) || void 0 === PP || PP.call(IP)
+      }), [GP.top, GP.belowToasts]), GP
     }
   },
-  40198: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb,
-      g: () => Vb,
-      h: () => Hb
+  40511: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => SP,
+      e: () => fP,
+      g: () => sP
     });
-    var Yb = Qb(73);
+    var AP = RP(71);
 
-    function Vb(bb) {
-      return rb(bb, fb)
+    function fP(PP) {
+      return GP(PP, lP)
     }
 
-    function Hb(bb) {
-      return rb(bb, mb)
+    function sP(PP) {
+      return GP(PP, wP)
     }
 
-    function Sb(bb) {
-      return `${Math.floor(bb/60)}:${String(bb%60).padStart(2,"0")}`
+    function SP(PP) {
+      return `${Math.floor(PP/60)}:${String(PP%60).padStart(2,"0")}`
     }
 
-    function rb(bb, Lb) {
-      const [, Qb] = (0, Yb.useState)(null);
-      return (0, Yb.useEffect)((() => {
-        if (0 === bb) return;
-        const Yb = window.setInterval((() => {
-          const Yb = Lb(bb);
-          Qb((Lb => (null === Lb || void 0 === Lb ? void 0 : Lb.endsAt) === bb && Lb.value === Yb ? Lb : {
-            endsAt: bb,
-            value: Yb
+    function GP(PP, JP) {
+      const [, RP] = (0, AP.useState)(null);
+      return (0, AP.useEffect)((() => {
+        if (0 === PP) return;
+        const AP = window.setInterval((() => {
+          const AP = JP(PP);
+          RP((JP => (null === JP || void 0 === JP ? void 0 : JP.endsAt) === PP && JP.value === AP ? JP : {
+            endsAt: PP,
+            value: AP
           }))
         }), 250);
         return () => {
-          window.clearInterval(Yb)
+          window.clearInterval(AP)
         }
-      }), [bb, Lb]), Lb(bb)
+      }), [PP, JP]), JP(PP)
     }
 
-    function fb(bb) {
-      return (bb - performance.now()) / 1e3
+    function lP(PP) {
+      return (PP - performance.now()) / 1e3
     }
 
-    function mb(bb) {
-      return Math.max(0, Math.ceil(fb(bb)))
+    function wP(PP) {
+      return Math.max(0, Math.ceil(lP(PP)))
     }
   },
-  11011: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => rb,
-      f: () => mb,
-      h: () => Fb,
-      k: () => Ab,
-      l: () => fb,
-      n: () => Xb
+  11175: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => GP,
+      e: () => wP,
+      i: () => gP,
+      m: () => IP,
+      p: () => lP,
+      s: () => vP
     });
-    var Yb = Qb(30),
-      Vb = Qb(2412),
-      Hb = Qb(1763),
-      Sb = Qb(1744);
-    const rb = bb => {
-        var Lb, Qb;
-        return (0, Sb.m)() && null !== (Lb = null === (Qb = (0, Hb.d)()) || void 0 === Qb ? void 0 : Qb.getGlyphForNoaAction(bb)) && void 0 !== Lb ? Lb : null
+    var AP = RP(23),
+      fP = RP(2400),
+      sP = RP(1740),
+      SP = RP(1725);
+    const GP = PP => {
+        var JP, RP;
+        return (0, SP.m)() && null !== (JP = null === (RP = (0, sP.f)()) || void 0 === RP ? void 0 : RP.getGlyphForNoaAction(PP)) && void 0 !== JP ? JP : null
       },
-      fb = "controllerGlyph:",
-      mb = bb => {
-        var Lb, Qb;
-        return null !== (Lb = null === (Qb = (0, Hb.d)()) || void 0 === Qb ? void 0 : Qb.getPadGlyphIconName(bb)) && void 0 !== Lb ? Lb : `${fb}xbox/${bb}`
+      lP = "controllerGlyph:",
+      wP = PP => {
+        var JP, RP;
+        return null !== (JP = null === (RP = (0, sP.f)()) || void 0 === RP ? void 0 : RP.getPadGlyphIconName(PP)) && void 0 !== JP ? JP : `${lP}xbox/${PP}`
       },
-      Ab = bb => bb.startsWith(fb),
-      Fb = bb => {
-        var Lb, Qb;
-        return Ab(bb) && null !== (Lb = null === (Qb = (0, Hb.d)()) || void 0 === Qb ? void 0 : Qb.getPadGlyphIconUrl(bb)) && void 0 !== Lb ? Lb : null
+      IP = PP => PP.startsWith(lP),
+      gP = PP => {
+        var JP, RP;
+        return IP(PP) && null !== (JP = null === (RP = (0, sP.f)()) || void 0 === RP ? void 0 : RP.getPadGlyphIconUrl(PP)) && void 0 !== JP ? JP : null
       },
-      wb = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", Sb.d, Vb.f, Vb.c],
-      Xb = bb => {
-        const Lb = wb.map((Lb => Yb.i.subscribe(Lb, bb)));
+      jP = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", SP.e, fP.f, fP.d],
+      vP = PP => {
+        const JP = jP.map((JP => AP.m.subscribe(JP, PP)));
         return () => {
-          for (const bb of Lb) Yb.i.unsubscribe(bb)
+          for (const PP of JP) AP.m.unsubscribe(PP)
         }
       }
   },
-  10909: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Hb,
-      g: () => Vb
+  11053: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => sP,
+      e: () => fP
     });
-    let Yb = null;
-    const Vb = function(bb) {
-        const Lb = {
-          cycle: bb,
+    let AP = null;
+    const fP = function(PP) {
+        const JP = {
+          cycle: PP,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Yb = Lb, () => {
-          Yb === Lb && (Yb = null)
+        return AP = JP, () => {
+          AP === JP && (AP = null)
         }
       },
-      Hb = () => {
-        var bb;
-        return null !== (bb = Yb) && void 0 !== bb && bb.canCycle() ? Yb.cycle : null
+      sP = () => {
+        var PP;
+        return null !== (PP = AP) && void 0 !== PP && PP.canCycle() ? AP.cycle : null
       }
   },
-  42160: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Hb,
-      f: () => Vb
+  42472: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => sP,
+      d: () => fP
     });
-    var Yb = Qb(445);
-    const Vb = (0, Yb.Nb)([0, 0, -1]),
-      Hb = [{
+    var AP = RP(457);
+    const fP = (0, AP.Ob)([0, 0, -1]),
+      sP = [{
         name: "S",
-        bearing: (0, Yb.Nb)([0, 0, 1])
+        bearing: (0, AP.Ob)([0, 0, 1])
       }, {
         name: "E",
-        bearing: (0, Yb.Nb)([-1, 0, 0])
+        bearing: (0, AP.Ob)([-1, 0, 0])
       }, {
         name: "N",
-        bearing: Vb
+        bearing: fP
       }, {
         name: "W",
-        bearing: (0, Yb.Nb)([1, 0, 0])
+        bearing: (0, AP.Ob)([1, 0, 0])
       }]
   },
-  42156: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      g: () => Hb
+  42465: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => fP,
+      f: () => sP
     });
-    var Yb = Qb(42160);
+    var AP = RP(42472);
 
-    function Vb(bb, Lb, Qb) {
-      return [100 * (Qb.mapMaxX - bb) / (Qb.mapMaxX - Qb.mapMinX), 100 * (Lb - Qb.mapMinZ) / (Qb.mapMaxZ - Qb.mapMinZ)]
+    function fP(PP, JP, RP) {
+      return [100 * (RP.mapMaxX - PP) / (RP.mapMaxX - RP.mapMinX), 100 * (JP - RP.mapMinZ) / (RP.mapMaxZ - RP.mapMinZ)]
     }
 
-    function Hb(bb, Lb, Qb, Hb) {
-      const [Sb, rb] = Vb(bb, Lb, Hb), fb = Yb.f - Qb;
+    function sP(PP, JP, RP, sP) {
+      const [SP, GP] = fP(PP, JP, sP), lP = AP.d - RP;
       return {
-        rotation: fb,
-        transform: `rotate(${fb}rad) translate(-${Sb}%, -${rb}%)`
+        rotation: lP,
+        transform: `rotate(${lP}rad) translate(-${SP}%, -${GP}%)`
       }
     }
   },
-  42176: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb,
-      e: () => Hb
+  42490: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => AP,
+      i: () => sP
     });
-    const Yb = 1 / .6,
-      Vb = {
+    const AP = 1 / .6,
+      fP = {
         kind: "smokePuff"
       };
-    class Hb {
-      constructor(bb, Lb, Qb) {
-        this.style = bb, this.capacity = Lb, this.half = Qb, this.particles = null, this.lastFrame = -1, this.hidden = !1
+    class sP {
+      constructor(PP, JP, RP) {
+        this.style = PP, this.capacity = JP, this.half = RP, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(bb, Lb, Qb) {
-        let Hb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        return Qb !== this.lastFrame && (this.lastFrame = Qb, this.hidden || (this.particles || (this.particles = bb.createParticles(function(bb, Lb) {
-          var Qb;
+      emit(PP, JP, RP) {
+        var AP;
+        let fP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (RP === this.lastFrame) return !1;
+        if (this.lastFrame = RP, this.hidden) return !0;
+        this.particles && !this.particles.isLive() && this.dispose();
+        const sP = null !== (AP = this.particles) && void 0 !== AP ? AP : this.make(PP, JP, RP);
+        return sP && (sP.moveTo(JP, this.half), sP.emit(fP)), !0
+      }
+      make(PP, JP, RP) {
+        if (RP - this.failedFrame < this.retryFrames && RP >= this.failedFrame) return null;
+        const sP = PP.createParticles(function(PP, JP) {
+          var RP;
           const [
-            [Hb, Sb, rb],
-            [fb, mb, Ab]
-          ] = bb.colours, [Fb, wb] = "number" === typeof bb.alpha ? [bb.alpha, bb.alpha] : bb.alpha;
+            [sP, SP, GP],
+            [lP, wP, IP]
+          ] = PP.colours, [gP, jP] = "number" === typeof PP.alpha ? [PP.alpha, PP.alpha] : PP.alpha;
           return {
-            texture: null !== (Qb = bb.texture) && void 0 !== Qb ? Qb : bb.soft ? Vb : "square_particle",
-            capacity: Lb,
-            minLifeTime: bb.life[0] / Yb,
-            maxLifeTime: bb.life[1] / Yb,
-            minEmitPower: bb.power[0] * Yb,
-            maxEmitPower: bb.power[1] * Yb,
-            minSize: bb.size[0],
-            maxSize: bb.size[1],
+            texture: null !== (RP = PP.texture) && void 0 !== RP ? RP : PP.soft ? fP : "square_particle",
+            capacity: JP,
+            minLifeTime: PP.life[0] / AP,
+            maxLifeTime: PP.life[1] / AP,
+            minEmitPower: PP.power[0] * AP,
+            maxEmitPower: PP.power[1] * AP,
+            minSize: PP.size[0],
+            maxSize: PP.size[1],
             emitRate: 0,
-            gravity: [0, bb.lift * Yb * Yb, 0],
-            dir1: [-bb.spread, 1, -bb.spread],
-            dir2: [bb.spread, 1, bb.spread],
+            gravity: [0, PP.lift * AP * AP, 0],
+            dir1: [-PP.spread, 1, -PP.spread],
+            dir2: [PP.spread, 1, PP.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [Hb, Sb, rb, Fb],
-              maxColor: [fb, mb, Ab, wb]
+              minColor: [sP, SP, GP, gP],
+              maxColor: [lP, wP, IP, jP]
             }, {
               timeFraction: 1,
-              minColor: [Hb, Sb, rb, 0],
-              maxColor: [fb, mb, Ab, 0]
+              minColor: [sP, SP, GP, 0],
+              maxColor: [lP, wP, IP, 0]
             }],
-            blendMode: bb.blendMode
+            blendMode: PP.blendMode
           }
         }(this.style, this.capacity), {
-          pos: Lb,
+          pos: JP,
           half: this.half
-        })), this.particles.moveTo(Lb, this.half), this.particles.emit(Hb)), !0)
+        });
+        return sP.isLive() ? (this.retryFrames = 0, this.particles = sP, sP) : (sP.dispose(), this.failedFrame = RP, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var bb;
-        null === (bb = this.particles) || void 0 === bb || bb.stop(), this.particles = null
+        var PP;
+        null === (PP = this.particles) || void 0 === PP || PP.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  43295: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb
+  43668: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => fP
     });
-    var Yb = Qb(111);
-    class Vb {
-      constructor(bb, Lb) {
-        this.api = bb, this.style = Lb, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, Yb.isMobile)() ? Lb.touch : Lb.desktop;
+    var AP = RP(115);
+    class fP {
+      constructor(PP, JP) {
+        this.api = PP, this.style = JP, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, AP.isMobile)() ? JP.touch : JP.desktop;
         const {
-          half: Qb,
-          low: Vb,
-          high: Hb
-        } = Lb.box;
-        this.boxHalfExtents = [Qb, (Hb - Vb) / 2, Qb]
+          half: RP,
+          low: fP,
+          high: sP
+        } = JP.box;
+        this.boxHalfExtents = [RP, (sP - fP) / 2, RP]
       }
-      onAfterRender(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Qb = performance.now(),
-          Yb = 0 === this.lastMs ? 0 : Math.min(Qb - this.lastMs, 250) / 1e3;
-        this.lastMs = Qb;
+      onAfterRender(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const RP = performance.now(),
+          AP = 0 === this.lastMs ? 0 : Math.min(RP - this.lastMs, 250) / 1e3;
+        this.lastMs = RP;
         const {
-          half: Vb,
-          low: Hb,
-          high: Sb
-        } = this.style.box, rb = Math.hypot(bb[0] - this.last[0], bb[1] - this.last[1], bb[2] - this.last[2]) > Vb;
-        if (this.last[0] = bb[0], this.last[1] = bb[1], this.last[2] = bb[2], rb && this.dispose(), (rb || Qb >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = Qb + 250, this.roofed = this.hasRoof(bb)), !this.api.particlesEnabled()) return void this.dispose();
-        const fb = this.tier.perS * Lb;
-        if (this.roofed || fb <= 0) return void(this.budget = 0);
-        const mb = this.at;
-        let Ab;
-        mb[0] = bb[0], mb[1] = bb[1] + (Hb + Sb) / 2, mb[2] = bb[2], this.system ? (this.budget = Math.min(this.budget + fb * Yb, fb / 4), Ab = Math.floor(this.budget), this.budget -= Ab) : (this.system = this.api.createParticles({
+          half: fP,
+          low: sP,
+          high: SP
+        } = this.style.box, GP = Math.hypot(PP[0] - this.last[0], PP[1] - this.last[1], PP[2] - this.last[2]) > fP;
+        if (this.last[0] = PP[0], this.last[1] = PP[1], this.last[2] = PP[2], GP && this.dispose(), (GP || RP >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = RP + 250, this.roofed = this.hasRoof(PP)), !this.api.particlesEnabled()) return void this.dispose();
+        const lP = this.tier.perS * JP;
+        if (this.roofed || lP <= 0) return void(this.budget = 0);
+        const wP = this.at;
+        let IP;
+        wP[0] = PP[0], wP[1] = PP[1] + (sP + SP) / 2, wP[2] = PP[2], this.system ? (this.budget = Math.min(this.budget + lP * AP, lP / 4), IP = Math.floor(this.budget), this.budget -= IP) : (this.system = this.api.createParticles({
           ...this.style.particles,
           capacity: this.tier.capacity,
           emitRate: 0
         }, {
-          pos: mb,
+          pos: wP,
           half: this.boxHalfExtents
-        }), Ab = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), Ab > 0 && (this.system.moveTo(mb, this.boxHalfExtents), this.system.emit(Ab))
+        }), IP = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), IP > 0 && (this.system.moveTo(wP, this.boxHalfExtents), this.system.emit(IP))
       }
       isRoofed() {
         return this.roofed
       }
       dispose() {
-        var bb;
-        null === (bb = this.system) || void 0 === bb || bb.dispose(), this.system = null
+        var PP;
+        null === (PP = this.system) || void 0 === PP || PP.dispose(), this.system = null
       }
-      hasRoof(bb) {
-        let [Lb, Qb, Yb] = bb;
-        const Vb = Math.floor(Lb),
-          Hb = Math.floor(Yb);
-        let Sb = 0;
-        for (let rb = Math.floor(Qb) + 1; rb <= Math.floor(Qb) + this.style.box.high; rb++)
-          if (Sb = this.api.isSolidToPlayerBlockId(this.api.getBlockId(Vb, rb, Hb)) ? Sb + 1 : 0, Sb >= this.style.roofThickness) return !0;
+      hasRoof(PP) {
+        let [JP, RP, AP] = PP;
+        const fP = Math.floor(JP),
+          sP = Math.floor(AP);
+        let SP = 0;
+        for (let GP = Math.floor(RP) + 1; GP <= Math.floor(RP) + this.style.box.high; GP++)
+          if (SP = this.api.isSolidToPlayerBlockId(this.api.getBlockId(fP, GP, sP)) ? SP + 1 : 0, SP >= this.style.roofThickness) return !0;
         return !1
       }
     }
   },
-  43303: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Fb,
-      f: () => fb
+  43673: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => gP,
+      f: () => lP
     });
-    var Yb = Qb(3524),
-      Vb = Qb(42176);
+    var AP = RP(3587),
+      fP = RP(42490);
 
-    function Hb(bb, Lb, Qb, Yb) {
-      let [Vb, Hb, Sb] = bb;
+    function sP(PP, JP, RP, AP) {
+      let [fP, sP, SP] = PP;
       return [{
         timeFraction: 0,
-        minColor: [Vb, Hb, Sb, 0]
+        minColor: [fP, sP, SP, 0]
       }, {
-        timeFraction: Qb,
-        minColor: [Vb, Hb, Sb, Lb]
+        timeFraction: RP,
+        minColor: [fP, sP, SP, JP]
       }, {
-        timeFraction: Yb,
-        minColor: [Vb, Hb, Sb, Lb]
+        timeFraction: AP,
+        minColor: [fP, sP, SP, JP]
       }, {
         timeFraction: 1,
-        minColor: [Vb, Hb, Sb, 0]
+        minColor: [fP, sP, SP, 0]
       }]
     }
-    const Sb = [8, 12],
-      rb = .3,
-      fb = {
+    const SP = [8, 12],
+      GP = .3,
+      lP = {
         box: {
           half: 20,
           low: -2,
@@ -1002,24 +1012,24 @@ export const modules = {
           texture: {
             kind: "smokePuff"
           },
-          minLifeTime: Sb[0] / Vb.d,
-          maxLifeTime: Sb[1] / Vb.d,
-          minEmitPower: 1.1 * Vb.d * .8,
-          maxEmitPower: 1.1 * Vb.d * 1.2,
+          minLifeTime: SP[0] / fP.e,
+          maxLifeTime: SP[1] / fP.e,
+          minEmitPower: 1.1 * fP.e * .8,
+          maxEmitPower: 1.1 * fP.e * 1.2,
           minSize: .05,
           maxSize: .13,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [rb, -1, rb],
-          colorGradients: Hb([245, 250, 255], .9, .12, .85),
-          blendMode: Yb.g.Standard
+          dir2: [GP, -1, GP],
+          colorGradients: sP([245, 250, 255], .9, .12, .85),
+          blendMode: AP.g.Standard
         },
         prefill: !0,
         roofThickness: 4
       },
-      mb = [.9, 1.2],
-      Ab = [.04, .1],
-      Fb = {
+      wP = [.9, 1.2],
+      IP = [.04, .1],
+      gP = {
         box: {
           half: 16,
           low: -2,
@@ -1035,78 +1045,78 @@ export const modules = {
         },
         particles: {
           texture: "square_particle",
-          minLifeTime: mb[0] / Vb.d,
-          maxLifeTime: mb[1] / Vb.d,
-          minEmitPower: 14 * Vb.d * .9,
-          maxEmitPower: 14 * Vb.d * 1.1,
+          minLifeTime: wP[0] / fP.e,
+          maxLifeTime: wP[1] / fP.e,
+          minEmitPower: 14 * fP.e * .9,
+          maxEmitPower: 14 * fP.e * 1.1,
           minSize: .04,
           maxSize: .07,
           gravity: [0, 0, 0],
-          dir1: [Ab[0], -1, Ab[0]],
-          dir2: [Ab[1], -1, Ab[1]],
-          colorGradients: Hb([190, 210, 235], .6, .08, .9),
-          blendMode: Yb.g.Standard
+          dir1: [IP[0], -1, IP[0]],
+          dir2: [IP[1], -1, IP[1]],
+          colorGradients: sP([190, 210, 235], .6, .08, .9),
+          blendMode: AP.g.Standard
         },
         prefill: !1,
         roofThickness: 1
       }
   },
-  39712: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      f: () => Hb
+  39959: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => fP,
+      c: () => sP
     });
-    var Yb = Qb(73);
-    class Vb {
+    var AP = RP(71);
+    class fP {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(bb) {
-        if (bb !== this.value) {
-          this.value = bb;
-          for (const bb of this.listeners) bb()
+      set(PP) {
+        if (PP !== this.value) {
+          this.value = PP;
+          for (const PP of this.listeners) PP()
         }
       }
-      claim(bb) {
-        return this.set(bb), () => {
-          this.value === bb && this.set(null)
+      claim(PP) {
+        return this.set(PP), () => {
+          this.value === PP && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
+      subscribe(PP) {
+        return this.listeners.add(PP), () => {
+          this.listeners.delete(PP)
         }
       }
     }
 
-    function Hb(bb) {
-      const [Lb, Qb] = (0, Yb.useState)((() => bb.get()));
-      return (0, Yb.useEffect)((() => (Qb(bb.get()), bb.subscribe((() => {
-        Qb(bb.get())
-      })))), [bb]), Lb
+    function sP(PP) {
+      const [JP, RP] = (0, AP.useState)((() => PP.get()));
+      return (0, AP.useEffect)((() => (RP(PP.get()), PP.subscribe((() => {
+        RP(PP.get())
+      })))), [PP]), JP
     }
   },
-  40156: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Ab,
-      f: () => wb,
-      g: () => ib,
-      k: () => mb
+  40458: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => IP,
+      f: () => jP,
+      h: () => xP,
+      k: () => wP
     });
-    var Yb = Qb(23),
-      Vb = Qb(3789),
-      Hb = Qb(3796),
-      Sb = Qb(3798),
-      rb = Qb(3961),
-      fb = Qb(30);
+    var AP = RP(16),
+      fP = RP(3827),
+      sP = RP(3833),
+      SP = RP(3838),
+      GP = RP(4003),
+      lP = RP(23);
 
-    function mb(bb, Lb) {
-      return (!(0, Sb.e)() || 0 === bb && 0 === Lb) && (0, Hb.s)(Vb.f.Joystick, 0, bb, Lb, 0)
+    function wP(PP, JP) {
+      return (!(0, SP.e)() || 0 === PP && 0 === JP) && (0, sP.y)(fP.f.Joystick, 0, PP, JP, 0)
     }
-    const Ab = {
+    const IP = {
       Action1: 1,
       Action2: 2,
       Action3: 3,
@@ -1116,109 +1126,109 @@ export const modules = {
       Boost: 7
     };
 
-    function Fb(bb) {
-      return bb.classList.contains("TouchKeyHit") && Xb() ? null : bb.firstElementChild
+    function gP(PP) {
+      return PP.classList.contains("TouchKeyHit") && vP() ? null : PP.firstElementChild
     }
 
-    function wb(bb) {
-      return bb.classList.contains("TouchKeyHit") && !bb.classList.contains("CanvasZone") ? {
-        whole: !Xb(),
+    function jP(PP) {
+      return PP.classList.contains("TouchKeyHit") && !PP.classList.contains("CanvasZone") ? {
+        whole: !vP(),
         keyBox: null
       } : {
         whole: !1,
-        keyBox: Gb(Fb(bb))
+        keyBox: yP(gP(PP))
       }
     }
 
-    function Xb() {
-      return document.documentElement.classList.contains(rb.h)
+    function vP() {
+      return document.documentElement.classList.contains(GP.k)
     }
 
-    function Gb(bb) {
-      return !(bb instanceof HTMLElement) || bb.offsetWidth <= 0 || bb.offsetHeight <= 0 ? null : {
-        width: bb.offsetWidth,
-        height: bb.offsetHeight
+    function yP(PP) {
+      return !(PP instanceof HTMLElement) || PP.offsetWidth <= 0 || PP.offsetHeight <= 0 ? null : {
+        width: PP.offsetWidth,
+        height: PP.offsetHeight
       }
     }
 
-    function Tb(bb, Lb) {
-      const Qb = bb => Math.min(65535, Math.round(4 * bb));
-      return (Qb(bb) | Qb(Lb) << 16) >>> 0
+    function zP(PP, JP) {
+      const RP = PP => Math.min(65535, Math.round(4 * PP));
+      return (RP(PP) | RP(JP) << 16) >>> 0
     }
 
-    function kb(bb) {
+    function pP(PP) {
       return {
-        x: bb.left + bb.width / 2,
-        y: bb.top + bb.height / 2,
-        radius: Math.min(bb.width, bb.height) / 2
+        x: PP.left + PP.width / 2,
+        y: PP.top + PP.height / 2,
+        radius: Math.min(PP.width, PP.height) / 2
       }
     }
-    const ib = new class {
-      constructor(bb) {
-        this.write = bb, this.elements = new Map, this.canvasLeft = 0, this.canvasTop = 0
+    const xP = new class {
+      constructor(PP) {
+        this.write = PP, this.elements = new Map, this.canvasLeft = 0, this.canvasTop = 0
       }
-      set(bb, Lb) {
-        let Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        Lb ? this.elements.set(bb, {
-          element: Lb,
-          hidden: Qb
-        }) : this.elements.delete(bb), this.measureOne(bb)
+      set(PP, JP) {
+        let RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        JP ? this.elements.set(PP, {
+          element: JP,
+          hidden: RP
+        }) : this.elements.delete(PP), this.measureOne(PP)
       }
       measure() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
           left: this.canvasLeft,
           top: this.canvasTop
         };
-        this.canvasLeft = bb.left, this.canvasTop = bb.top;
-        for (const Lb of this.elements.keys()) this.measureOne(Lb)
+        this.canvasLeft = PP.left, this.canvasTop = PP.top;
+        for (const JP of this.elements.keys()) this.measureOne(JP)
       }
-      hitZone(bb, Lb) {
-        let Qb = null,
-          Yb = 1;
-        for (const Vb of this.elements.keys()) {
-          const Hb = this.shown(Vb);
-          if (!Hb) continue;
+      hitZone(PP, JP) {
+        let RP = null,
+          AP = 1;
+        for (const fP of this.elements.keys()) {
+          const sP = this.shown(fP);
+          if (!sP) continue;
           const {
-            rect: Sb,
-            element: rb
-          } = Hb, fb = kb(Sb), mb = Math.max(0, Sb.width / 2 - fb.radius), Ab = Math.max(0, Sb.height / 2 - fb.radius), wb = Math.max(0, Math.abs(bb - fb.x) - mb), Xb = Math.max(0, Math.abs(Lb - fb.y) - Ab), Tb = rb.firstElementChild;
-          let ib = Math.hypot(wb, Xb) / fb.radius;
-          const ab = Gb(Fb(rb));
-          ab && (ib = Math.min(ib, Math.max(2 * Math.abs(bb - fb.x) / ab.width, 2 * Math.abs(Lb - fb.y) / ab.height))), ib < Yb && (Qb = {
-            code: Vb,
-            element: rb,
-            key: Tb,
-            ...fb
-          }, Yb = ib)
+            rect: SP,
+            element: GP
+          } = sP, lP = pP(SP), wP = Math.max(0, SP.width / 2 - lP.radius), IP = Math.max(0, SP.height / 2 - lP.radius), jP = Math.max(0, Math.abs(PP - lP.x) - wP), vP = Math.max(0, Math.abs(JP - lP.y) - IP), zP = GP.firstElementChild;
+          let xP = Math.hypot(jP, vP) / lP.radius;
+          const LP = yP(gP(GP));
+          LP && (xP = Math.min(xP, Math.max(2 * Math.abs(PP - lP.x) / LP.width, 2 * Math.abs(JP - lP.y) / LP.height))), xP < AP && (RP = {
+            code: fP,
+            element: GP,
+            key: zP,
+            ...lP
+          }, AP = xP)
         }
-        return Qb
+        return RP
       }
-      measureOne(bb) {
-        const Lb = this.shown(bb);
-        if (!Lb) return void this.write(Vb.f.TouchZone, bb, 0, 0, 0);
+      measureOne(PP) {
+        const JP = this.shown(PP);
+        if (!JP) return void this.write(fP.f.TouchZone, PP, 0, 0, 0);
         const {
-          rect: Qb,
-          element: Yb
-        } = Lb, Hb = kb(Qb);
-        this.write(Vb.f.TouchZone, bb, Hb.x - this.canvasLeft, Hb.y - this.canvasTop, Tb(Qb.width, Qb.height));
-        const Sb = Gb(Fb(Yb));
-        this.write(Vb.f.TouchZone, 256 | bb, 0, 0, Sb ? Tb(Sb.width, Sb.height) : 0)
+          rect: RP,
+          element: AP
+        } = JP, sP = pP(RP);
+        this.write(fP.f.TouchZone, PP, sP.x - this.canvasLeft, sP.y - this.canvasTop, zP(RP.width, RP.height));
+        const SP = yP(gP(AP));
+        this.write(fP.f.TouchZone, 256 | PP, 0, 0, SP ? zP(SP.width, SP.height) : 0)
       }
-      shown(bb) {
-        const Lb = this.elements.get(bb),
-          Qb = Yb.c.get("worldPanelHud");
-        if (!Lb || Lb.hidden || "none" === Qb) return null;
-        const Vb = Lb.element.getBoundingClientRect();
-        return Vb.width <= 0 || Vb.height <= 0 ? null : {
-          rect: Vb,
-          element: Lb.element
+      shown(PP) {
+        const JP = this.elements.get(PP),
+          RP = AP.e.get("worldPanelHud");
+        if (!JP || JP.hidden || "none" === RP) return null;
+        const fP = JP.element.getBoundingClientRect();
+        return fP.width <= 0 || fP.height <= 0 ? null : {
+          rect: fP,
+          element: JP.element
         }
       }
-    }(Hb.s);
-    (0, fb.j)(rb.f, (() => {
-      ib.measure()
+    }(sP.y);
+    (0, lP.o)(GP.f, (() => {
+      xP.measure()
     }))
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

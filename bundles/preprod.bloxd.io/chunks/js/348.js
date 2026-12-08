@@ -1,632 +1,156 @@
 export const id = 348;
 export const ids = [348];
 export const modules = {
-  45199: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => lb,
-      h: () => jb,
-      l: () => kb,
-      m: () => ib,
-      q: () => wb,
-      r: () => Tb,
-      s: () => Gb,
-      w: () => Xb
+  45567: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      BloxdInformation: () => vP
     });
-    var Yb = Qb(40628),
-      Vb = Qb(40749),
-      Hb = Qb(40659),
-      Sb = Qb(45207),
-      rb = Qb(44415),
-      fb = Qb(44197),
-      mb = Qb(44234),
-      Ab = Qb(44202),
-      Fb = Qb(40674);
-    const wb = Object.freeze(new Yb.d(0, 0, 0, 0)),
-      Xb = Object.freeze(Yb.l.Zero()),
-      Gb = Object.freeze(Yb.i.Zero()),
-      Tb = Object.freeze(fb.c.Zero()),
-      kb = Object.freeze(Vb.c.Black()),
-      ib = Object.freeze(new Vb.e(0, 0, 0, 0)),
-      ab = {
-        key: 0,
-        repeatCount: 0,
-        SV: 2
+    var AP = RP(1442),
+      fP = RP(71),
+      sP = RP(115),
+      SP = RP(1784),
+      GP = RP(832),
+      lP = RP(1706),
+      wP = RP(1536);
+    const IP = (0, fP.lazy)((() => Promise.all([RP.e(151), RP.e(756)]).then((() => RP(8609))))),
+      gP = (0, fP.lazy)((() => RP.e(154).then((() => RP(8625)))));
+
+    function jP() {
+      return (0, wP.jsxs)("div", {
+        className: "LegalText",
+        children: [(0, wP.jsx)("div", {
+          className: "BloxdInformationHeader FullyFancyText",
+          children: "Security Exploit Bounty Program"
+        }), (0, wP.jsx)("p", {
+          children: "We have a program for reporting security exploits. Find an important security flaw in Bloxd? Report it through the process below. Please include steps to reproduce the exploit, including any relevant code if the exploit requires it. You will receive the reward if we verify and fix the exploit."
+        }), (0, wP.jsx)("h3", {
+          children: "1. How to Report"
+        }), (0, wP.jsxs)("p", {
+          children: ["Please follow the instructions on", " ", (0, wP.jsx)("a", {
+            href: "https://forms.gle/wUL8WiH3LbGiJBzF7",
+            target: "_blank",
+            rel: "noreferrer",
+            children: "this form"
+          }), " ", "to report the exploit."]
+        }), (0, wP.jsx)("h3", {
+          children: "2. Frequently Asked Questions"
+        }), (0, wP.jsx)("p", {
+          children: (0, wP.jsx)("b", {
+            children: "Q: When can I expect a response?"
+          })
+        }), (0, wP.jsx)("p", {
+          children: "A: If you've left any contact details, you will typically receive a response within two to four weeks, but we will try to respond as soon as possible."
+        }), (0, wP.jsx)("p", {
+          children: (0, wP.jsx)("b", {
+            children: "Q: Can I remain anonymous?"
+          })
+        }), (0, wP.jsx)("p", {
+          children: "A: Yes, but we will be unable to contact you for rewards if you do not leave any contact details."
+        }), (0, wP.jsx)("p", {
+          children: (0, wP.jsx)("b", {
+            children: "Q: What if multiple people report the same exploit, complete with repro steps?"
+          })
+        }), (0, wP.jsx)("p", {
+          children: "A: Typically, only the first reporter will receive the reward."
+        }), (0, wP.jsx)("p", {
+          children: (0, wP.jsx)("b", {
+            children: "Q: What is out of scope?"
+          })
+        }), (0, wP.jsxs)("p", {
+          children: ["A:", (0, wP.jsxs)("ul", {
+            children: [(0, wP.jsx)("li", {
+              children: "Social engineering / phishing"
+            }), (0, wP.jsx)("li", {
+              children: "DDoS attacks. If an attack requires a large number of computers to hit our servers with packets, it is out of scope. However, if a single computer/script can execute the attack, it is in scope of this programme."
+            }), (0, wP.jsx)("li", {
+              children: "Use of stolen credentials"
+            }), (0, wP.jsx)("li", {
+              children: "Data that is already public or user-supplied (e.g. usernames, chat, etc)"
+            }), (0, wP.jsx)("li", {
+              children: "Non-security related bugs - please report in #report-a-bug in our discord"
+            })]
+          })]
+        }), (0, wP.jsx)("p", {
+          children: (0, wP.jsx)("b", {
+            children: "Q: I'm banned in Bloxd, am I still eligible to submit exploits through this program?"
+          })
+        }), (0, wP.jsx)("p", {
+          children: "A: Yes, as long as you follow the rules laid out with respect to the exploit you are reporting. I.e. don't abuse or share the exploit, etc."
+        })]
+      })
+    }
+
+    function vP() {
+      const {
+        t: PP
+      } = (0, AP.A)(), [JP, RP] = (0, fP.useState)("partnersAndCredits"), vP = {
+        partnersAndCredits: {
+          title: sP.featureFlags.usePartnerLinks ? PP("homePage:partnersAndCredits") : PP("homePage:credits"),
+          content: (0, wP.jsxs)(wP.Fragment, {
+            children: [(0, wP.jsx)("div", {
+              className: "BloxdInformationHeader FullyFancyText",
+              children: sP.featureFlags.usePartnerLinks ? PP("homePage:partnersAndCredits") : PP("homePage:credits")
+            }), sP.featureFlags.usePartnerLinks && "\n\t\t\t\t\tPartners:\n\n\t\t\t\t\tcrazygames.com - https://www.crazygames.com/c/io\n\t\t\t\t\tnow.gg - https://now.gg/\n\t\t\t\t\tminijuegos.com - https://www.minijuegos.com/\n\t\t\t\t\tkevin.games - https://kevin.games/\n\t\t\t\t\tsilvergames.com - https://www.silvergames.com/\n\t\t\t\t\tplay123.com - https://play123.com/\n\n\t\t\t\t\t", "\n\t\t\t\t\t\tCool sites:\n\n\t\t\t\t\t\tBloxd Youtube Videos - https://www.youtube.com/ (duh)\n\n\t\t\t\t\t", '\n\t\t\t\t\tCredits:\n\n\t\t\t\t\tMusic:\n\t\t\t\t\tSignificant amount of music by Adigold on envato elements. Titles by Adigold:\n\t\t\t\t\tA Place to be Free\n\t\t\t\t\tButterfly Effect\n\t\t\t\t\tDreamless Sleep\n\t\t\t\t\tFrozen Pulse\n\t\t\t\t\tFrozen Skies\n\t\t\t\t\tHealing Thoughts\n\t\t\t\t\tHere Forever\n\t\t\t\t\tJust a Little Hope\n\t\t\t\t\tJust Like Heaven\n\t\t\t\t\tMemories Remain\n\t\t\t\t\tPlace to be\n\t\t\t\t\tThe Riverside\n\t\t\t\t\tThe Wonder\n\t\t\t\t\tVetrar\n\t\t\t\t\tFurther titles:\n\t\t\t\t\thighway-1-retro-gaming-version: Accessible on lonepeakmusic\'s bandcamp\n\t\t\t\t\theroic-demise-updated-version: Accessible on opengameart\n\t\t\t\t\thappy-arcade-tune: Accessible on opengameart\n\t\t\t\t\ttown-theme-rpg: Accessible on opengameart\n\t\t\t\t\t5-chiptunes-action: Accessible on opengameart\n\t\t\t\t\tslow-motion: Accessible on bensound - royalty free music section\n\t\t\t\t\tI Have Often Told You Stories (guitar instrumental) by Ivan Chew (c) copyright 2013 Licensed under a Creative Commons Attribution (3.0) license. Accessible on ccmixter under "ramblinglibrarian"\n\t\t\t\t\tReverie (small theme) by _ghost (c) copyright 2010 Licensed under a Creative Commons Attribution (3.0) license. Ft: Pitx. Accessible on ccmixter under "_ghost"\n\t\t\t\t\tSilence Await by Analog By Nature (c) copyright 2008 Licensed under a Creative Commons Attribution (3.0) license. Ft: oldDog. Accessible on ccmixter under "cdk"\n\t\t\t\t\tEthereal Space by Snowflake (c) copyright 2011 Licensed under a Creative Commons Attribution (3.0) license. Ft: Zep Hurme. Accessible on ccmixter under "snowflake"\n\t\t\t\t\tbuild-up-scenes-battle-ship: By Hot_Dope. Accessible on pixabay\n\t\t\t\t\tRaise The Sails: By SergePavkinMusic. Accessible on pixabay\n\t\t\t\t\tThe Epic Adventure: By The_Mountain. Accessible on pixabay\n\t\t\t\t\tCorsairs: By StudioKolomna. Accessible on uppbeat\n\t\t\t\t\tI am the Sea - Epic Pirate Battle Music. Supported by #TheROOMnoCopyRMusic\n\t\t\t\t\tPirates by Mojo Productions\n\t\t\t\t\tSneaky Jazz by Mojo Productions\n\t\t\t\t\tThe Sneaky by Mojo Productions\n\t\t\t\t\tThe Sneaky Jazz by Mojo Productions\n\t\t\t\t\tSpooky Scary Skeletons - 3mp1r3 Orchestral Cover (Instrumental): By 3MP-The-Rook (c) copyright 2021 Licensed under a Creative Commons Attribution (3.0) license. Accessible on newgrounds\n\n\n\t\t\t\t\tSkybox:\n\t\t\t\t\tspace-skyboxes-0. By StumpyStrust. Accessible on opengameart\n\t\t\t\t\tinterstellar-skybox. By Jockum Skoglund (hipshot). Accessible on opengameart\n\t\t\t\t\tgloomy-skybox. By Spiney. Accessible on opengameart\n\n\n\t\t\t\t\tMap builds:\n\t\t\t\t\tjar9 - Medieval Castle\n\t\t\t\t\tjar9 - Iron Man\'s Mansion\n\t\t\t\t\tjar9 - Hawaiian pineapple resort\n\t\t\t\t\tNot_Tred - Pyrage and The Century\n\t\t\t\t\tBubblesAndSuch - Hide and Seek Office map\n\t\t\t\t\tWeark - Dinosaur Murder Mystery map\n\t\t\t\t\tMavers - Jungle Theme Skywars map\n\t\t\t\t\tPigiama-Party-Crew - Skywars Castle map\n\t\t\t\t\tPigiama-Party-Crew - Skywars frozen map\n\t\t\t\t\tPartyFinger - Skywars Mushroom map\n\t\t\t\t\tSadClown - Skywars Simple Lego map\n\t\t\t\t\tP2H - Hide and Seek Western map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Double Trouble pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Stowaway Seas pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Woesome Waters pirates map (made for bloxd)\n\t\t\t\t\tLadyHaley - Capture the Flag\n\n\n\t\t\t\t\tHome Screen Builds:\n\t\t\t\t\taxchitectmc (arch): valley town\n\t\t\t\t\tbush_man_ (B0ZO): Reactor Island / Elver\n\t\t\t\t\titz_parkour_queen (!Kat)\n\t\t\t\t\tthe_ccccc_83959 (the_ccccc)\n\t\t\t\t\tsnapshot0378 (AspectOfEntity)\n\t\t\t\t\tbanshee_61108 (Banshee)\n\t\t\t\t\tcreativeartisan856888 (L16_F51620)\n\t\t\t\t\tblazingcharlie (BlazingCharlie)\n\t\t\t\t\tkentaki65501 (\ud835\ude10\ud835\ude15\ud835\ude10\ud835\ude1b\ud835\ude10\ud835\ude08\ud835\ude13"\ud835\ude12")\n\n\n\t\t\t\t\tCharacter model:\n\t\t\t\t\tkenney bundle accessible on itch\n\n\n\t\t\t\t\tTextures:\n\t\t\t\t\tDronyazka\n\t\t\t\t\t1qayesy\n\t\t\t\t\tBlocd\n\t\t\t\t\tJanuaryBoy\n\t\t\t\t\tvinivieira\n\t\t\t\t\thttps://doughnutdev.itch.io/\n\t\t\t\t\tDigs - digs-simple-pack\n\t\t\t\t\thttps://dafluffypotato.itch.io/pixel-country-flags\n\n\n\t\t\t\t\tPet Paintings:\n\t\t\t\t\tJanuaryBoy\n\n\n\t\t\t\t\tSounds:\n\t\t\t\t\tgamemasteraudio\n\t\t\t\t\tSn0wShepherd - snowsong-total-sound-and-music-resource-pack\n\t\t\t\t\tFrawzy - enhanced-audio pack - accessible on curseforge\n\t\t\t\t\tOreCruncher (and sub contributors) - accessible on github via the OreCruncher/DynamicSurroundings repo\n\t\t\t\t\tWistanSound - pig, cow & sheep sounds pack\n\t\t\t\t\tKenney - rpg-audio pack - accessible on kenney.nl\n\n\n\t\t\t\t\tTranslations:\n\t\t\t\t\tArabic: GoldWaterMelon, MemeYou, faresaliahmed1234, Bloxd Builder, Toast123, Exinvity, Bruhbro, Coffee\n\t\t\t\t\tGerman: random, 1qayesy, LordDarknessYT, BRELJIS, Black_White, FJGaming, Tabby bee, Cougaran, SUPERJERRY, DigitalDragon\n\t\t\t\t\tSpanish: locomoco330, perky.11, mash_the_idiot, kilmepls, cisaa, Patata, MrT3, Sameiflovi, Monty Mole, MisterCasino\n\t\t\t\t\tFrench: .frenchgamer., ImBoop, Bloxd Builder, Elforeve, JaClol, lews123, LeVraiZouzou, Kontroleuh, kilmepls, _LightningStrike_, the_ccccc, ga\xeb, M.K, BearsBoi\n\t\t\t\t\tHindi: F22 Raptor, ObiloxYT, MucknDuck, SHUSH XD, __DUCK__\n\t\t\t\t\tIndonesian: zash, bool bola, kevin143, fedortam, Image\'s_MxD, THESECONDONE, Mozzy\n\t\t\t\t\tItalian: Star_mario, NAME VIOLTION4, Trespasser, Gabriel, Cougaran\n\t\t\t\t\tJapanese: tomoru1741, httpsnet, namu_namu, aaa_second, another_sky, pockymouse, Interactive\n\t\t\t\t\tDutch: brickswizard, Ryobagyatt-bloxd, MONKE, Thijssiee, Zethal_\n\t\t\t\t\tPortuguese: Da59Gigas, kilmepls, coding.cannoli\n\t\t\t\t\tPortuguese (Brazil): vinivieira, Muffinscott, pompom, kilmepls, noselastic, icyrlq, tokachiri\n\t\t\t\t\tRussian: Ryno2024, FOG_Batman17_WM, Bush, imlaggingbad, NahBro, Riddle, timofeycacti\n\t\t\t\t\tTamil: heheboi420, Tridentify\n\t\t\t\t\tTurkish: 1qayesy, iharqv, FOG_Batman17_WM, aryosta\n\t\t\t\t\tVietnamese: andye_da_Grass, that_asian_guy, ckn, Bready, Appa\n\t\t\t\t\tChinese (Simplified): AQLI, KHROTU, G2Lighter, Always yxZ, Baklava, Ender_, \u03c4Sean\ud83c\udde8\ud83c\uddf3\u03c4, ACreativeGoddess\n\t\t\t\t\tChinese (Traditional): AQLI, hkxd123, Jas_Mine_, Axolotl_Fox, happygamer, immortal, Idolized, Huh?\n\t\t\t\t\tUkrainian: xnutella, Ryno2024, shadow cat, Riddle\n\t\t\t\t\tPolish: PKcomander, ashxlek, tokachiri, LSVJ, 3ndii1337\n\t\t\t\t\tKorean: bobuk, Interactive\n\n\n\t\t\t\t\tMisc:\n\t\t\t\t\tMonogram font - https://datagoblin.itch.io/monogram\n\t\t\t\t\tTreasure Chests - DanSevenStar.xyz - treasure-chest-pixel-art-animation - accessible on opengameart\n\t\t\t\t\tTouch scroll icon created by Those Icons - accessible on Flaticon in the free-icons category under the "scroll" name\n\t\t\t\t\tThis product makes use of GeoLite2 data created by MaxMind, available from https://www.maxmind.com\n\t\t\t\t\t']
+          })
+        },
+        bloxdIngameRules: {
+          title: PP("homePage:bloxdIngameRules"),
+          content: (0, wP.jsxs)(wP.Fragment, {
+            children: [(0, wP.jsx)("div", {
+              className: "BloxdInformationHeader FullyFancyText",
+              children: PP("homePage:bloxdIngameRules")
+            }), "\n\t\t\t\t\t1. Be respectful of others.\n\n\t\t\t\t\t2. Don't harass or bully other players.\n\n\t\t\t\t\t3. Discriminatory jokes and hate speech (attacks on an individual or group based on their race, ethnicity, national origin, sex, gender, sexual orientation, religious affiliation, or disabilities) is not allowed.\n\n\t\t\t\t\t4. Cursing is not allowed, avoiding the swear filter is not allowed.\n\n\t\t\t\t\t5. Spamming is not allowed in any form.\n\n\t\t\t\t\t6. Don't post links.\n\n\t\t\t\t\t7. Don't do anything NSFW related or sexually suggestive.\n\n\t\t\t\t\t8. Online dating is not allowed.\n\n\t\t\t\t\t9. Don't use any offensive/inappropriate names.\n\n\t\t\t\t\t10. Don't impersonate staff or developers. This can include players if the player is clearly trying to impersonate you.\n\n\t\t\t\t\t11. No Hacking/Cheating/Autoclicking. Some clicking techniques such as drag clicking can be detected as autoclicking. Be careful using these techniques, if you are banned for autoclicking, you will not be unbanned.\n\n\t\t\t\t\t12. Creating, sharing, or using bloxd userscripts, extensions or other modifications is not allowed.\n\n\t\t\t\t\t13. Don't create boards/signs with inappropriate text.\n\n\t\t\t\t\t14. Don't create worlds lobbies for inappropriate purposes.\n\n\t\t\t\t\t15. Don't evade mutes or bans using alt accounts. Doing so will result in more action against your main account.\n\n\t\t\t\t\t16. Don't exploit duplication bugs. If you discover a serverside way to duplicate items, e.g.: the duped items stay when you leave and rejoin, then please carefully follow all the instructions in our Security Exploit Bounty Program.\n\n\t\t\t\t\t17. Don't trade ingame items for gift purchases (e.g. superrank).\n\t\t\t\t\t\n\t\t\t\t\t18. Advocating for or encouraging any of the above rule breaking is not allowed.\n\t\t\t\t"]
+          })
+        },
+        privacyPolicy: {
+          title: PP("homePage:privacyPolicy"),
+          content: (0, wP.jsx)(fP.Suspense, {
+            fallback: null,
+            children: (0, wP.jsx)(IP, {})
+          })
+        },
+        termsOfService: {
+          title: PP("homePage:termsOfService"),
+          content: (0, wP.jsx)(fP.Suspense, {
+            fallback: null,
+            children: (0, wP.jsx)(gP, {})
+          })
+        },
+        securityExploitBounties: {
+          title: PP("homePage:securityExploitBounties"),
+          content: (0, wP.jsx)(jP, {})
+        }
       };
-    class lb {
-      static _PrepareAnimation(bb, Lb, Qb, Hb, Sb, rb, mb, Ab) {
-        let Fb;
-        if (!isNaN(parseFloat(Sb)) && isFinite(Sb) ? Fb = lb.ANIMATIONTYPE_FLOAT : Sb instanceof Yb.d ? Fb = lb.ANIMATIONTYPE_QUATERNION : Sb instanceof Yb.l ? Fb = lb.ANIMATIONTYPE_VECTOR3 : Sb instanceof Yb.i ? Fb = lb.ANIMATIONTYPE_VECTOR2 : Sb instanceof Vb.c ? Fb = lb.ANIMATIONTYPE_COLOR3 : Sb instanceof Vb.e ? Fb = lb.ANIMATIONTYPE_COLOR4 : Sb instanceof fb.c && (Fb = lb.ANIMATIONTYPE_SIZE), void 0 == Fb) return null;
-        const wb = new lb(bb, Lb, Qb, Fb, mb),
-          Xb = [{
-            frame: 0,
-            value: Sb
-          }, {
-            frame: Hb,
-            value: rb
-          }];
-        return wb.setKeys(Xb), void 0 !== Ab && wb.setEasingFunction(Ab), wb
-      }
-      get runtimeAnimations() {
-        return this._runtimeAnimations
-      }
-      get hasRunningRuntimeAnimations() {
-        for (const bb of this._runtimeAnimations)
-          if (!bb.isStopped()) return !0;
-        return !1
-      }
-      constructor(bb, Lb, Qb, Yb, Vb, Hb) {
-        this.name = bb, this.targetProperty = Lb, this.framePerSecond = Qb, this.dataType = Yb, this.SV = Vb, this.enableBlending = Hb, this._easingFunction = null, this._runtimeAnimations = new Array, this._events = new Array, this.blendingSpeed = .01, this._ranges = {}, this._coreAnimation = null, this.targetPropertyPath = Lb.split("."), this.dataType = Yb, this.SV = void 0 === Vb ? lb.ANIMATIONLOOPMODE_CYCLE : Vb, this.uniqueId = lb._UniqueIdGenerator++
-      }
-      toString(bb) {
-        let Lb = "Name: " + this.name + ", property: " + this.targetProperty;
-        if (Lb += ", datatype: " + ["Float", "jG", "Quaternion", "Matrix", "Color3", "Vector2"][this.dataType], Lb += ", nKeys: " + (this._keys ? this._keys.length : "none"), Lb += ", nRanges: " + (this._ranges ? Object.keys(this._ranges).length : "none"), bb) {
-          Lb += ", Ranges: {";
-          let bb = !0;
-          for (const Qb in this._ranges) bb || (Lb += ", "), bb = !1, Lb += Qb;
-          Lb += "}"
-        }
-        return Lb
-      }
-      addEvent(bb) {
-        this._events.push(bb), this._events.sort(((bb, Lb) => bb.frame - Lb.frame))
-      }
-      removeEvents(bb) {
-        for (let Lb = 0; Lb < this._events.length; Lb++) this._events[Lb].frame === bb && (this._events.splice(Lb, 1), Lb--)
-      }
-      getEvents() {
-        return this._events
-      }
-      createRange(bb, Lb, Qb) {
-        this._ranges[bb] || (this._ranges[bb] = new Sb.d(bb, Lb, Qb))
-      }
-      deleteRange(bb) {
-        let Lb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const Qb = this._ranges[bb];
-        if (Qb) {
-          if (Lb) {
-            const bb = Qb.from,
-              Lb = Qb.to;
-            for (let Qb = this._keys.length - 1; Qb >= 0; Qb--) this._keys[Qb].frame >= bb && this._keys[Qb].frame <= Lb && this._keys.splice(Qb, 1)
-          }
-          this._ranges[bb] = null
-        }
-      }
-      getRange(bb) {
-        return this._ranges[bb]
-      }
-      getKeys() {
-        return this._keys
-      }
-      getHighestFrame() {
-        let bb = 0;
-        for (let Lb = 0, Qb = this._keys.length; Lb < Qb; Lb++) bb < this._keys[Lb].frame && (bb = this._keys[Lb].frame);
-        return bb
-      }
-      getEasingFunction() {
-        return this._easingFunction
-      }
-      setEasingFunction(bb) {
-        this._easingFunction = bb
-      }
-      floatInterpolateFunction(bb, Lb, Qb) {
-        return (0, Hb.Lerp)(bb, Lb, Qb)
-      }
-      floatInterpolateFunctionWithTangents(bb, Lb, Qb, Yb, Vb) {
-        return (0, Hb.Hermite)(bb, Lb, Qb, Yb, Vb)
-      }
-      quaternionInterpolateFunction(bb, Lb, Qb) {
-        return Yb.d.Slerp(bb, Lb, Qb)
-      }
-      quaternionInterpolateFunctionWithTangents(bb, Lb, Qb, Vb, Hb) {
-        return Yb.d.Hermite(bb, Lb, Qb, Vb, Hb).normalize()
-      }
-      vector3InterpolateFunction(bb, Lb, Qb) {
-        return Yb.l.Lerp(bb, Lb, Qb)
-      }
-      vector3InterpolateFunctionWithTangents(bb, Lb, Qb, Vb, Hb) {
-        return Yb.l.Hermite(bb, Lb, Qb, Vb, Hb)
-      }
-      vector2InterpolateFunction(bb, Lb, Qb) {
-        return Yb.i.Lerp(bb, Lb, Qb)
-      }
-      vector2InterpolateFunctionWithTangents(bb, Lb, Qb, Vb, Hb) {
-        return Yb.i.Hermite(bb, Lb, Qb, Vb, Hb)
-      }
-      sizeInterpolateFunction(bb, Lb, Qb) {
-        return fb.c.Lerp(bb, Lb, Qb)
-      }
-      color3InterpolateFunction(bb, Lb, Qb) {
-        return Vb.c.Lerp(bb, Lb, Qb)
-      }
-      color3InterpolateFunctionWithTangents(bb, Lb, Qb, Yb, Hb) {
-        return Vb.c.Hermite(bb, Lb, Qb, Yb, Hb)
-      }
-      color4InterpolateFunction(bb, Lb, Qb) {
-        return Vb.e.Lerp(bb, Lb, Qb)
-      }
-      color4InterpolateFunctionWithTangents(bb, Lb, Qb, Yb, Hb) {
-        return Vb.e.Hermite(bb, Lb, Qb, Yb, Hb)
-      }
-      _getKeyValue(bb) {
-        return "function" === typeof bb ? bb() : bb
-      }
-      evaluate(bb) {
-        return ab.key = 0, this._interpolate(bb, ab)
-      }
-      _interpolate(bb, Lb) {
-        let Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (Lb.SV === lb.ANIMATIONLOOPMODE_CONSTANT && Lb.repeatCount > 0) return Lb.highLimitValue.clone ? Lb.highLimitValue.clone() : Lb.highLimitValue;
-        const Yb = this._keys;
-        let Vb;
-        if (this._coreAnimation) Vb = this._coreAnimation._key;
-        else {
-          const Hb = Yb.length;
-          for (Vb = Lb.key; Vb >= 0 && bb < Yb[Vb].frame;) --Vb;
-          for (; Vb + 1 <= Hb - 1 && bb >= Yb[Vb + 1].frame;) ++Vb;
-          if (Lb.key = Vb, Vb < 0) return Qb ? void 0 : this._getKeyValue(Yb[0].value);
-          if (Vb + 1 > Hb - 1) return Qb ? void 0 : this._getKeyValue(Yb[Hb - 1].value);
-          this._key = Vb
-        }
-        const Hb = Yb[Vb],
-          Sb = Yb[Vb + 1];
-        if (Qb && (bb === Hb.frame || bb === Sb.frame)) return;
-        const rb = this._getKeyValue(Hb.value),
-          fb = this._getKeyValue(Sb.value);
-        if (1 === Hb.interpolation) return Sb.frame > bb ? rb : fb;
-        const mb = void 0 !== Hb.outTangent && void 0 !== Sb.inTangent,
-          Ab = Sb.frame - Hb.frame;
-        let Fb = (bb - Hb.frame) / Ab;
-        const ab = Hb.easingFunction || this.getEasingFunction();
-        switch (ab && (Fb = ab.ease(Fb)), this.dataType) {
-          case lb.ANIMATIONTYPE_FLOAT: {
-            const bb = mb ? this.floatInterpolateFunctionWithTangents(rb, Hb.outTangent * Ab, fb, Sb.inTangent * Ab, Fb) : this.floatInterpolateFunction(rb, fb, Fb);
-            switch (Lb.SV) {
-              case lb.ANIMATIONLOOPMODE_CYCLE:
-              case lb.ANIMATIONLOOPMODE_CONSTANT:
-              case lb.ANIMATIONLOOPMODE_YOYO:
-                return bb;
-              case lb.ANIMATIONLOOPMODE_RELATIVE:
-              case lb.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return (Lb.offsetValue ?? 0) * Lb.repeatCount + bb
-            }
-            break
-          }
-          case lb.ANIMATIONTYPE_QUATERNION: {
-            const bb = mb ? this.quaternionInterpolateFunctionWithTangents(rb, Hb.outTangent.scale(Ab), fb, Sb.inTangent.scale(Ab), Fb) : this.quaternionInterpolateFunction(rb, fb, Fb);
-            switch (Lb.SV) {
-              case lb.ANIMATIONLOOPMODE_CYCLE:
-              case lb.ANIMATIONLOOPMODE_CONSTANT:
-              case lb.ANIMATIONLOOPMODE_YOYO:
-                return bb;
-              case lb.ANIMATIONLOOPMODE_RELATIVE:
-              case lb.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return bb.addInPlace((Lb.offsetValue || wb).scale(Lb.repeatCount))
-            }
-            return bb
-          }
-          case lb.ANIMATIONTYPE_VECTOR3: {
-            const bb = mb ? this.vector3InterpolateFunctionWithTangents(rb, Hb.outTangent.scale(Ab), fb, Sb.inTangent.scale(Ab), Fb) : this.vector3InterpolateFunction(rb, fb, Fb);
-            switch (Lb.SV) {
-              case lb.ANIMATIONLOOPMODE_CYCLE:
-              case lb.ANIMATIONLOOPMODE_CONSTANT:
-              case lb.ANIMATIONLOOPMODE_YOYO:
-                return bb;
-              case lb.ANIMATIONLOOPMODE_RELATIVE:
-              case lb.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return bb.add((Lb.offsetValue || Xb).scale(Lb.repeatCount))
-            }
-            break
-          }
-          case lb.ANIMATIONTYPE_VECTOR2: {
-            const bb = mb ? this.vector2InterpolateFunctionWithTangents(rb, Hb.outTangent.scale(Ab), fb, Sb.inTangent.scale(Ab), Fb) : this.vector2InterpolateFunction(rb, fb, Fb);
-            switch (Lb.SV) {
-              case lb.ANIMATIONLOOPMODE_CYCLE:
-              case lb.ANIMATIONLOOPMODE_CONSTANT:
-              case lb.ANIMATIONLOOPMODE_YOYO:
-                return bb;
-              case lb.ANIMATIONLOOPMODE_RELATIVE:
-              case lb.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return bb.add((Lb.offsetValue || Gb).scale(Lb.repeatCount))
-            }
-            break
-          }
-          case lb.ANIMATIONTYPE_SIZE:
-            switch (Lb.SV) {
-              case lb.ANIMATIONLOOPMODE_CYCLE:
-              case lb.ANIMATIONLOOPMODE_CONSTANT:
-              case lb.ANIMATIONLOOPMODE_YOYO:
-                return this.sizeInterpolateFunction(rb, fb, Fb);
-              case lb.ANIMATIONLOOPMODE_RELATIVE:
-              case lb.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return this.sizeInterpolateFunction(rb, fb, Fb).add((Lb.offsetValue || Tb).scale(Lb.repeatCount))
-            }
-            break;
-          case lb.ANIMATIONTYPE_COLOR3: {
-            const bb = mb ? this.color3InterpolateFunctionWithTangents(rb, Hb.outTangent.scale(Ab), fb, Sb.inTangent.scale(Ab), Fb) : this.color3InterpolateFunction(rb, fb, Fb);
-            switch (Lb.SV) {
-              case lb.ANIMATIONLOOPMODE_CYCLE:
-              case lb.ANIMATIONLOOPMODE_CONSTANT:
-              case lb.ANIMATIONLOOPMODE_YOYO:
-                return bb;
-              case lb.ANIMATIONLOOPMODE_RELATIVE:
-              case lb.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return bb.add((Lb.offsetValue || kb).scale(Lb.repeatCount))
-            }
-            break
-          }
-          case lb.ANIMATIONTYPE_COLOR4: {
-            const bb = mb ? this.color4InterpolateFunctionWithTangents(rb, Hb.outTangent.scale(Ab), fb, Sb.inTangent.scale(Ab), Fb) : this.color4InterpolateFunction(rb, fb, Fb);
-            switch (Lb.SV) {
-              case lb.ANIMATIONLOOPMODE_CYCLE:
-              case lb.ANIMATIONLOOPMODE_CONSTANT:
-              case lb.ANIMATIONLOOPMODE_YOYO:
-                return bb;
-              case lb.ANIMATIONLOOPMODE_RELATIVE:
-              case lb.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return bb.add((Lb.offsetValue || ib).scale(Lb.repeatCount))
-            }
-            break
-          }
-          case lb.ANIMATIONTYPE_MATRIX:
-            switch (Lb.SV) {
-              case lb.ANIMATIONLOOPMODE_CYCLE:
-              case lb.ANIMATIONLOOPMODE_CONSTANT:
-              case lb.ANIMATIONLOOPMODE_YOYO:
-                return lb.AllowMatricesInterpolation ? this.matrixInterpolateFunction(rb, fb, Fb, Lb.workValue) : rb;
-              case lb.ANIMATIONLOOPMODE_RELATIVE:
-              case lb.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return rb
-            }
-        }
-        return 0
-      }
-      matrixInterpolateFunction(bb, Lb, Qb, Vb) {
-        return lb.AllowMatrixDecomposeForInterpolation ? Vb ? (Yb.c.DecomposeLerpToRef(bb, Lb, Qb, Vb), Vb) : Yb.c.DecomposeLerp(bb, Lb, Qb) : Vb ? (Yb.c.LerpToRef(bb, Lb, Qb, Vb), Vb) : Yb.c.Lerp(bb, Lb, Qb)
-      }
-      clone() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Lb = new lb(this.name, this.targetPropertyPath.join("."), this.framePerSecond, this.dataType, this.SV);
-        if (Lb.enableBlending = this.enableBlending, Lb.blendingSpeed = this.blendingSpeed, this._keys && Lb.setKeys(this._keys, !1, bb), this._ranges) {
-          Lb._ranges = {};
-          for (const bb in this._ranges) {
-            const Qb = this._ranges[bb];
-            Qb && (Lb._ranges[bb] = Qb.clone())
-          }
-        }
-        return Lb
-      }
-      setKeys(bb) {
-        let Lb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) this._keys = bb;
-        else if (this._keys = bb.slice(0), Lb)
-          for (let Qb = 0; Qb < this._keys.length; Qb++) {
-            const bb = this._keys[Qb];
-            this._keys[Qb] = {
-              frame: bb.frame,
-              value: bb.value.clone ? bb.value.clone() : bb.value,
-              inTangent: bb.inTangent && bb.inTangent.clone ? bb.inTangent.clone() : bb.inTangent,
-              outTangent: bb.outTangent && bb.outTangent.clone ? bb.outTangent.clone() : bb.outTangent,
-              interpolation: bb.interpolation,
-              lockedTangent: bb.lockedTangent,
-              easingFunction: bb.easingFunction
-            }
-          }
-      }
-      createKeyForFrame(bb) {
-        ab.key = 0;
-        const Lb = this._interpolate(bb, ab, !0);
-        if (!Lb) return this._keys[ab.key].frame === bb ? ab.key : ab.key + 1;
-        const Qb = {
-          frame: bb,
-          value: Lb.clone ? Lb.clone() : Lb
-        };
-        return this._keys.splice(ab.key + 1, 0, Qb), ab.key + 1
-      }
-      serialize() {
-        const bb = {};
-        bb.name = this.name, bb.property = this.targetProperty, bb.framePerSecond = this.framePerSecond, bb.dataType = this.dataType, bb.loopBehavior = this.SV, bb.enableBlending = this.enableBlending, bb.blendingSpeed = this.blendingSpeed;
-        const Lb = this.dataType;
-        bb.keys = [];
-        const Qb = this.getKeys();
-        for (let Yb = 0; Yb < Qb.length; Yb++) {
-          const Vb = Qb[Yb],
-            Hb = {};
-          switch (Hb.frame = Vb.frame, Lb) {
-            case lb.ANIMATIONTYPE_FLOAT:
-              Hb.values = [Vb.value], void 0 !== Vb.inTangent && Hb.values.push(Vb.inTangent), void 0 !== Vb.outTangent && (void 0 === Vb.inTangent && Hb.values.push(void 0), Hb.values.push(Vb.outTangent)), void 0 !== Vb.interpolation && (void 0 === Vb.inTangent && Hb.values.push(void 0), void 0 === Vb.outTangent && Hb.values.push(void 0), Hb.values.push(Vb.interpolation));
-              break;
-            case lb.ANIMATIONTYPE_QUATERNION:
-            case lb.ANIMATIONTYPE_MATRIX:
-            case lb.ANIMATIONTYPE_VECTOR3:
-            case lb.ANIMATIONTYPE_COLOR3:
-            case lb.ANIMATIONTYPE_COLOR4:
-              Hb.values = Vb.value.hrb(), void 0 != Vb.inTangent && Hb.values.push(Vb.inTangent.hrb()), void 0 != Vb.outTangent && (void 0 === Vb.inTangent && Hb.values.push(void 0), Hb.values.push(Vb.outTangent.hrb())), void 0 !== Vb.interpolation && (void 0 === Vb.inTangent && Hb.values.push(void 0), void 0 === Vb.outTangent && Hb.values.push(void 0), Hb.values.push(Vb.interpolation))
-          }
-          bb.keys.push(Hb)
-        }
-        bb.mk = [];
-        for (const Yb in this._ranges) {
-          const Lb = this._ranges[Yb];
-          if (!Lb) continue;
-          const Qb = {};
-          Qb.name = Yb, Qb.from = Lb.from, Qb.to = Lb.to, bb.mk.push(Qb)
-        }
-        return bb
-      }
-      static _UniversalLerp(bb, Lb, Qb) {
-        const Yb = bb.constructor;
-        return Yb.Lerp ? Yb.Lerp(bb, Lb, Qb) : Yb.Slerp ? Yb.Slerp(bb, Lb, Qb) : bb.toFixed ? bb * (1 - Qb) + Qb * Lb : Lb
-      }
+      return (0, wP.jsxs)("div", {
+        className: "BloxdInformation",
+        children: [(0, wP.jsxs)("div", {
+          className: "BloxdInformationSectionList",
+          children: [Object.keys(vP).map((AP => (0, wP.jsx)(SP.O, {
+            active: JP === AP,
+            onClick: () => {
+              RP(AP)
+            },
+            children: PP(vP[AP].title)
+          }, AP))), sP.featureFlags.usePartnerLinks && (0, wP.jsx)(wP.Fragment, {
+            children: (0, wP.jsxs)(SP.O, {
+              onClick: () => {
+                window.open("https://www.crazygames.com/c/io")
+              },
+              children: [(0, wP.jsx)(lP.b, {
+                name: "arrow-up-right-from-square"
+              }), " Crazy Games"]
+            })
+          })]
+        }), (0, wP.jsx)("div", {
+          className: "BloxdInformationContentWrapper",
+          children: vP[JP].content
+        }), (0, wP.jsxs)("div", {
+          className: "BloxdInformationText",
+          children: ["SiteUsed: ", GP.siteUsed, " | SubSiteUsed: ", GP.subsiteUsed]
+        })]
+      })
     }
-
-    function Nb(bb, Lb, Qb) {
-      let Vb;
-      Vb = "object" === typeof Lb ? Lb : {
-        referenceFrame: Lb ?? 0,
-        range: Qb,
-        cloneOriginalAnimation: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-        clonedAnimationName: arguments.length > 4 ? arguments[4] : void 0
-      };
-      let Hb = bb;
-      Vb.cloneOriginalAnimation && (Hb = bb.clone(), Hb.name = Vb.clonedAnimationName || Hb.name);
-      const Sb = Hb.getKeys();
-      if (!Sb.length) return Hb;
-      const rb = Vb.referenceFrame && Vb.referenceFrame >= 0 ? Vb.referenceFrame : 0;
-      let fb = 0;
-      const mb = Sb[0];
-      let Ab = Sb.length - 1;
-      const Fb = Sb[Ab],
-        wb = {
-          referenceValue: mb.value,
-          referencePosition: Yb.h.jG[0],
-          referenceQuaternion: Yb.h.Quaternion[0],
-          referenceScaling: Yb.h.jG[1],
-          keyPosition: Yb.h.jG[2],
-          keyQuaternion: Yb.h.Quaternion[1],
-          keyScaling: Yb.h.jG[3]
-        };
-      let Xb = mb.frame,
-        Gb = Fb.frame;
-      if (Vb.range) {
-        const bb = Hb.getRange(Vb.range);
-        bb && (Xb = bb.from, Gb = bb.to)
-      } else Xb = Vb.fromFrame ?? Xb, Gb = Vb.toFrame ?? Gb;
-      Xb !== mb.frame && (fb = Hb.createKeyForFrame(Xb)), Gb !== Fb.frame && (Ab = Hb.createKeyForFrame(Gb));
-      const Tb = Hb.getKeys();
-      if (1 === Tb.length) {
-        const bb = Hb._getKeyValue(Tb[0].value);
-        wb.referenceValue = bb.clone ? bb.clone() : bb
-      } else if (rb <= mb.frame) {
-        const bb = Hb._getKeyValue(mb.value);
-        wb.referenceValue = bb.clone ? bb.clone() : bb
-      } else if (rb >= Fb.frame) {
-        const bb = Hb._getKeyValue(Fb.value);
-        wb.referenceValue = bb.clone ? bb.clone() : bb
-      } else {
-        ab.key = 0;
-        const bb = Hb._interpolate(rb, ab);
-        wb.referenceValue = bb.clone ? bb.clone() : bb
-      }
-      Hb.dataType === lb.ANIMATIONTYPE_QUATERNION ? wb.referenceValue.normalize().conjugateInPlace() : Hb.dataType === lb.ANIMATIONTYPE_MATRIX && (wb.referenceValue.decompose(wb.referenceScaling, wb.referenceQuaternion, wb.referencePosition), wb.referenceQuaternion.normalize().conjugateInPlace());
-      let kb = Number.MAX_VALUE;
-      const ib = Vb.clipKeys ? [] : null;
-      for (let ab = fb; ab <= Ab; ab++) {
-        let bb = Tb[ab];
-        if ((ib || Vb.cloneOriginalAnimation) && (bb = {
-            frame: bb.frame,
-            value: bb.value.clone ? bb.value.clone() : bb.value,
-            inTangent: bb.inTangent,
-            outTangent: bb.outTangent,
-            interpolation: bb.interpolation,
-            lockedTangent: bb.lockedTangent,
-            easingFunction: bb.easingFunction
-          }, ib && (kb === Number.MAX_VALUE && (kb = bb.frame), bb.frame -= kb, ib.push(bb))), !ab || Hb.dataType === lb.ANIMATIONTYPE_FLOAT || bb.value !== mb.value) switch (Hb.dataType) {
-          case lb.ANIMATIONTYPE_MATRIX:
-            bb.value.decompose(wb.keyScaling, wb.keyQuaternion, wb.keyPosition), wb.keyPosition.EAb(wb.referencePosition), wb.keyScaling.divideInPlace(wb.referenceScaling), wb.referenceQuaternion.multiplyToRef(wb.keyQuaternion, wb.keyQuaternion), Yb.c.ComposeToRef(wb.keyScaling, wb.keyQuaternion, wb.keyPosition, bb.value);
-            break;
-          case lb.ANIMATIONTYPE_QUATERNION:
-            wb.referenceValue.multiplyToRef(bb.value, bb.value);
-            break;
-          case lb.ANIMATIONTYPE_VECTOR2:
-          case lb.ANIMATIONTYPE_VECTOR3:
-          case lb.ANIMATIONTYPE_COLOR3:
-          case lb.ANIMATIONTYPE_COLOR4:
-            bb.value.subtractToRef(wb.referenceValue, bb.value);
-            break;
-          case lb.ANIMATIONTYPE_SIZE:
-            bb.value.width -= wb.referenceValue.width, bb.value.height -= wb.referenceValue.height;
-            break;
-          default:
-            bb.value -= wb.referenceValue
-        }
-      }
-      return ib && Hb.setKeys(ib, !0), Hb
-    }
-
-    function sb(bb, Lb, Qb, Yb) {
-      const Vb = new lb(bb + "Animation", bb, Qb, Lb, lb.ANIMATIONLOOPMODE_CONSTANT);
-      return Vb.setEasingFunction(Yb), Vb
-    }
-
-    function xb(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb, mb, Ab) {
-      const Fb = lb._PrepareAnimation(bb, Qb, Yb, Vb, Hb, Sb, rb, fb);
-      return Fb ? (Lb.N_ && (Ab = Lb.N_()), Ab ? Ab.beginDirectAnimation(Lb, [Fb], 0, Vb, Fb.SV !== lb.ANIMATIONLOOPMODE_CONSTANT, 1, mb) : null) : null
-    }
-
-    function zb(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb, mb, Ab) {
-      const Fb = lb._PrepareAnimation(bb, Yb, Vb, Hb, Sb, rb, fb, mb);
-      if (!Fb) return null;
-      return Lb.N_().beginDirectHierarchyAnimation(Lb, Qb, [Fb], 0, Hb, 1 === Fb.SV, 1, Ab)
-    }
-
-    function Pb(bb, Lb, Qb, Yb, Vb, Hb, Sb, rb, fb, mb) {
-      const Ab = lb._PrepareAnimation(bb, Qb, Yb, Vb, Hb, Sb, rb, fb);
-      return Ab ? (Lb.animations.push(Ab), Lb.N_().beginAnimation(Lb, 0, Vb, 1 === Ab.SV, 1, mb)) : null
-    }
-
-    function gb(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
-      let rb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-        fb = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-        mb = arguments.length > 9 ? arguments[9] : void 0;
-      if (Sb <= 0) return Qb[bb] = Lb, rb && rb(), null;
-      const Ab = Vb * (Sb / 1e3);
-      Hb.setKeys(mb ?? [{
-        frame: 0,
-        value: Qb[bb].clone ? Qb[bb].clone() : Qb[bb]
-      }, {
-        frame: Ab,
-        value: Lb
-      }]), Qb.animations || (Qb.animations = []), Qb.animations.push(Hb);
-      return Yb.beginAnimation(Qb, 0, Ab, !1, 1, rb ?? void 0, void 0, fb)
-    }
-
-    function Jb(bb, Lb) {
-      Ab.b.AppendSerializedAnimations(bb, Lb)
-    }
-
-    function eb(bb) {
-      const Lb = new lb(bb.name, bb.property, bb.framePerSecond, bb.dataType, bb.loopBehavior),
-        Qb = bb.dataType,
-        Hb = [];
-      let Sb, rb;
-      for (bb.enableBlending && (Lb.enableBlending = bb.enableBlending), bb.blendingSpeed && (Lb.blendingSpeed = bb.blendingSpeed), rb = 0; rb < bb.keys.length; rb++) {
-        const Lb = bb.keys[rb];
-        let fb, mb, Ab;
-        switch (Qb) {
-          case lb.ANIMATIONTYPE_FLOAT:
-            Sb = Lb.values[0], Lb.values.length >= 2 && (fb = Lb.values[1]), Lb.values.length >= 3 && (mb = Lb.values[2]), Lb.values.length >= 4 && (Ab = Lb.values[3]);
-            break;
-          case lb.ANIMATIONTYPE_QUATERNION:
-            if (Sb = Yb.d.FromArray(Lb.values), Lb.values.length >= 8) {
-              const bb = Yb.d.FromArray(Lb.values.slice(4, 8));
-              bb.equals(Yb.d.Zero()) || (fb = bb)
-            }
-            if (Lb.values.length >= 12) {
-              const bb = Yb.d.FromArray(Lb.values.slice(8, 12));
-              bb.equals(Yb.d.Zero()) || (mb = bb)
-            }
-            Lb.values.length >= 13 && (Ab = Lb.values[12]);
-            break;
-          case lb.ANIMATIONTYPE_MATRIX:
-            Sb = Yb.c.FromArray(Lb.values), Lb.values.length >= 17 && (Ab = Lb.values[16]);
-            break;
-          case lb.ANIMATIONTYPE_COLOR3:
-            Sb = Vb.c.FromArray(Lb.values), Lb.values[3] && (fb = Vb.c.FromArray(Lb.values[3])), Lb.values[4] && (mb = Vb.c.FromArray(Lb.values[4])), Lb.values[5] && (Ab = Lb.values[5]);
-            break;
-          case lb.ANIMATIONTYPE_COLOR4:
-            Sb = Vb.e.FromArray(Lb.values), Lb.values[4] && (fb = Vb.e.FromArray(Lb.values[4])), Lb.values[5] && (mb = Vb.e.FromArray(Lb.values[5])), Lb.values[6] && (Ab = Lb.values[6]);
-            break;
-          case lb.ANIMATIONTYPE_VECTOR3:
-          default:
-            Sb = Yb.l.FromArray(Lb.values), Lb.values[3] && (fb = Yb.l.FromArray(Lb.values[3])), Lb.values[4] && (mb = Yb.l.FromArray(Lb.values[4])), Lb.values[5] && (Ab = Lb.values[5])
-        }
-        const Fb = {};
-        Fb.frame = Lb.frame, Fb.value = Sb, void 0 != fb && (Fb.inTangent = fb), void 0 != mb && (Fb.outTangent = mb), void 0 != Ab && (Fb.interpolation = Ab), Hb.push(Fb)
-      }
-      if (Lb.setKeys(Hb), bb.mk)
-        for (rb = 0; rb < bb.mk.length; rb++) Sb = bb.mk[rb], Lb.createRange(Sb.name, Sb.from, Sb.to);
-      return Lb
-    }
-    async function Kb(bb, Lb) {
-      return await new Promise(((Qb, Yb) => {
-        const Vb = new mb.e;
-        Vb.addEventListener("readystatechange", (() => {
-          if (4 == Vb.readyState)
-            if (200 == Vb.status) {
-              let Lb = JSON.parse(Vb.responseText);
-              if (Lb.animations && (Lb = Lb.animations), Lb.length) {
-                const bb = [];
-                for (const Qb of Lb) bb.push(eb(Qb));
-                Qb(bb)
-              } else {
-                const Yb = eb(Lb);
-                bb && (Yb.name = bb), Qb(Yb)
-              }
-            } else Yb("Unable to load the animation")
-        })), Vb.open("GET", Lb), Vb.send()
-      }))
-    }
-    async function pb(bb) {
-      const Lb = this?.SnippetUrl ?? lb.SnippetUrl;
-      return await new Promise(((Qb, Yb) => {
-        const Vb = new mb.e;
-        Vb.addEventListener("readystatechange", (() => {
-          if (4 == Vb.readyState)
-            if (200 == Vb.status) {
-              const Lb = JSON.parse(JSON.parse(Vb.responseText).jsonPayload);
-              if (Lb.animations) {
-                const Yb = JSON.parse(Lb.animations),
-                  Vb = [];
-                for (const Lb of Yb.animations) {
-                  const Qb = eb(Lb);
-                  Qb.snippetId = bb, Vb.push(Qb)
-                }
-                Qb(Vb)
-              } else {
-                const Yb = eb(JSON.parse(Lb.animation));
-                Yb.snippetId = bb, Qb(Yb)
-              }
-            } else Yb("Unable to load the snippet " + bb)
-        })), Vb.open("GET", Lb + "/" + bb.replace(/#/g, "/")), Vb.send()
-      }))
-    }
-    lb._UniqueIdGenerator = 0, lb.AllowMatricesInterpolation = !1, lb.AllowMatrixDecomposeForInterpolation = !0, lb.InheritOriginalValueFromActiveAnimations = !1, lb.SnippetUrl = "https://snippet.babylonjs.com", lb.ANIMATIONTYPE_FLOAT = 0, lb.ANIMATIONTYPE_VECTOR3 = 1, lb.ANIMATIONTYPE_QUATERNION = 2, lb.ANIMATIONTYPE_MATRIX = 3, lb.ANIMATIONTYPE_COLOR3 = 4, lb.ANIMATIONTYPE_COLOR4 = 7, lb.ANIMATIONTYPE_VECTOR2 = 5, lb.ANIMATIONTYPE_SIZE = 6, lb.ANIMATIONLOOPMODE_RELATIVE = 0, lb.ANIMATIONLOOPMODE_CYCLE = 1, lb.ANIMATIONLOOPMODE_CONSTANT = 2, lb.ANIMATIONLOOPMODE_YOYO = 4, lb.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT = 5;
-    const Mb = pb;
-    let ob = !1;
-
-    function jb() {
-      ob || (ob = !0, lb.Parse = eb, lb.ParseFromFileAsync = Kb, lb.ParseFromSnippetAsync = pb, lb.CreateFromSnippetAsync = Mb, lb.CreateAnimation = sb, lb.CreateAndStartAnimation = xb, lb.CreateAndStartHierarchyAnimation = zb, lb.CreateMergeAndStartAnimation = Pb, lb.MakeAnimationAdditive = Nb, lb.TransitionTo = gb, lb.AppendSerializedAnimations = Jb, (0, Fb.e)("BABYLON.Animation", lb), rb.d._AnimationRangeFactory = (bb, Lb, Qb) => new Sb.d(bb, Lb, Qb))
-    }
-  },
-  45207: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb
-    });
-    class Yb {
-      constructor(bb, Lb, Qb) {
-        this.name = bb, this.from = Lb, this.to = Qb
-      }
-      clone() {
-        return new Yb(this.name, this.from, this.to)
-      }
-    }
-  },
-  45270: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Yb.b,
-      h: () => Yb.j
-    });
-    var Yb = Qb(44337);
-    (0, Yb.d)()
-  },
-  45242: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Yb.f
-    });
-    var Yb = Qb(44671);
-    (0, Yb.b)()
-  },
-  45222: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb.e
-    });
-    var Yb = Qb(44661);
-    (0, Yb.g)()
-  },
-  45277: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb.b
-    });
-    var Yb = Qb(44600);
-    (0, Yb.f)()
-  },
-  45212: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Yb.i
-    });
-    var Yb = Qb(44639);
-    (0, Yb.e)()
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

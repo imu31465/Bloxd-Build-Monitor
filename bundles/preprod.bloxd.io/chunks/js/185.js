@@ -1,888 +1,1559 @@
 export const id = 185;
 export const ids = [185];
 export const modules = {
-  40172: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => kb,
-      e: () => ab,
-      g: () => Xb,
-      k: () => Nb,
-      n: () => wb,
-      r: () => lb,
-      u: () => ib
+  11277: (PP, JP, RP) => {
+    RP.d(JP, {
+      C: () => yP,
+      F: () => jP,
+      I: () => lP,
+      J: () => vP,
+      M: () => DP,
+      P: () => TP,
+      T: () => wP,
+      c: () => fP,
+      f: () => sP,
+      h: () => zP,
+      k: () => SP,
+      o: () => HP,
+      r: () => IP,
+      u: () => nP,
+      x: () => GP,
+      z: () => LP
     });
-    var Yb = Qb(36801),
-      Vb = Qb(3852),
-      Hb = Qb(3861),
-      Sb = Qb(10909),
-      rb = Qb(1804),
-      fb = Qb(39712),
-      mb = Qb(73),
-      Ab = Qb(90),
-      Fb = Qb(1569);
+    var AP = RP(11271);
+    const fP = 6,
+      sP = 4,
+      SP = ["HudMove-inventory", "HudLocked-inventory"];
 
-    function wb() {
-      var bb;
-      return (0, rb.h)(Vb.h, (0, Vb.x)()), (0, Fb.jsx)(Fb.Fragment, {
-        children: null === (bb = (0, Vb.x)()) || void 0 === bb ? void 0 : bb.content
-      })
+    function GP(PP) {
+      return PP.contains("TouchHotbar") && !PP.contains("TouchHotbarKeysAbove") && !SP.some((JP => PP.contains(JP)))
     }
 
-    function Xb(bb) {
-      var Lb;
+    function lP(PP) {
       let {
-        show: Qb
-      } = bb;
-      (0, rb.h)(Vb.h, (0, Vb.x)());
-      const fb = null === (Lb = (0, Vb.x)()) || void 0 === Lb ? void 0 : Lb.menu;
-      return (0, mb.useEffect)((() => {
-        var bb;
-        Qb || (null === fb || void 0 === fb || null === (bb = fb.onClose) || void 0 === bb || bb.call(fb), (0, Hb.p)())
-      }), [Qb, fb]), (0, mb.useEffect)((() => Qb ? (0, Sb.g)(Hb.y, Hb.h) : void 0), [Qb]), (0, Fb.jsx)(Yb.d, {
-        showing: Qb,
-        globallyUniqueKey: "clientGameMenu",
-        children: null === fb || void 0 === fb ? void 0 : fb.content
-      })
-    }
-    const Gb = new Map;
-
-    function Tb(bb) {
-      let Lb = Gb.get(bb);
-      return Lb || (Lb = new fb.d, Gb.set(bb, Lb)), Lb
+        left: JP,
+        right: RP,
+        height: AP,
+        rowTop: SP,
+        besideBottom: GP,
+        obstacles: lP
+      } = PP;
+      const wP = lP.filter((PP => PP.left < RP + fP && PP.right > JP - fP));
+      let IP = GP;
+      for (let fP = 0; fP <= wP.length; fP++) {
+        const PP = wP.filter((PP => PP.top < IP + sP && PP.bottom > IP - AP - sP));
+        if (0 === PP.length) break;
+        IP = Math.min(...PP.map((PP => PP.top))) - sP
+      }
+      return IP === GP ? null : Math.ceil(SP - IP)
     }
 
-    function kb(bb) {
+    function wP(PP) {
       let {
-        placement: Lb = "bottom"
-      } = bb;
-      const Qb = (0, mb.useRef)(null);
-      return (0, mb.useLayoutEffect)((() => Tb(Lb).claim(Qb.current)), [Lb]), (0, Fb.jsx)("div", {
-        ref: Qb,
-        id: `clientGameHud-${Lb}`,
-        style: {
-          display: "contents"
-        }
-      })
+        start: JP,
+        end: RP,
+        width: AP,
+        zoneRight: sP
+      } = PP;
+      const SP = Math.max(0, Math.floor(RP - JP - AP));
+      return null === sP ? 0 : Math.min(SP, Math.max(0, Math.ceil(sP + fP - JP)))
     }
 
-    function ib(bb) {
-      return (0, fb.f)(Tb(bb))
+    function IP(PP) {
+      var JP;
+      const RP = PP.querySelector(".JoystickZone"),
+        AP = null === RP || void 0 === RP ? void 0 : RP.getBoundingClientRect();
+      if (!RP || !AP || 0 === AP.width) return null;
+      const fP = null === (JP = RP.parentElement) || void 0 === JP ? void 0 : JP.getBoundingClientRect();
+      return fP && fP.width > 0 ? Math.min(AP.right, fP.left + fP.width * gP) : AP.right
+    }
+    const gP = .35;
+
+    function jP(PP) {
+      return Array.from(PP.children).filter((PP => !PP.classList.contains("HotBarRow")))
     }
 
-    function ab(bb) {
-      let {
-        children: Lb,
-        placement: Qb = "bottom"
-      } = bb;
-      const Yb = ib(Qb);
-      return Yb ? (0, Ab.createPortal)(Lb, Yb) : null
+    function vP(PP, JP, RP, AP) {
+      let fP = PP;
+      for (let sP = 0; sP < JP.length; sP++) {
+        const PP = RP(fP),
+          sP = JP.filter((JP => JP.left < PP.right && JP.right > PP.left && JP.top < PP.bottom && JP.bottom > PP.top));
+        if (0 === sP.length) break;
+        fP = AP(Math.min(...sP.map((PP => PP.top))))
+      }
+      return fP
     }
-    const lb = new fb.d;
 
-    function Nb() {
-      const bb = (0, fb.f)(lb);
-      return (0, Fb.jsx)("div", {
-        className: "ClientGameTopCentre",
-        style: null === bb ? void 0 : {
-          "--top-hud-floor": `${bb}px`
-        },
-        children: (0, Fb.jsx)(kb, {
-          placement: "topCentre"
-        })
-      })
+    function yP(PP) {
+      return function(PP) {
+        const JP = [],
+          RP = (PP, AP) => {
+            const fP = PP.getBoundingClientRect();
+            if (fP.width > 0 && fP.height > 0) JP.push(PP);
+            else if (AP < 2)
+              for (const JP of Array.from(PP.children)) RP(JP, AP + 1)
+          };
+        for (const AP of PP) RP(AP, 0);
+        return JP
+      }(jP(PP).flatMap((PP => PP.classList.contains("AuraBarWrapper") ? [] : PP.classList.contains("BottomScreenStatBarList") ? Array.from(PP.children) : [PP]))).filter((PP => !PP.matches(zP)))
+    }
+    const zP = "[data-over-keys]",
+      pP = 8;
+
+    function xP(PP, JP, RP) {
+      const AP = (PP.top + PP.bottom) / 2;
+      let fP = PP.bottom;
+      for (let SP = 0; SP <= JP.length; SP++) {
+        const RP = fP - (PP.bottom - PP.top),
+          sP = JP.filter((JP => JP.left < PP.right && JP.right > PP.left && JP.top < fP + pP && JP.bottom > RP));
+        if (0 === sP.length) break;
+        const SP = sP.reduce(((PP, JP) => JP.top < PP.top ? JP : PP));
+        if (SP.top < AP && SP.bottom < PP.bottom) return 0;
+        fP = SP.top - pP
+      }
+      const sP = Math.ceil(PP.bottom - fP);
+      return PP.top - sP < RP ? 0 : sP
+    }
+
+    function LP(PP) {
+      const JP = PP.querySelector(".BottomMiddleElements"),
+        RP = JP ? Array.from(JP.querySelectorAll(zP)) : [];
+      if (0 === RP.length || PP.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const fP = Array.from(PP.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(AP.g).filter((PP => null !== PP));
+      for (const AP of RP) {
+        const PP = AP.getBoundingClientRect(),
+          JP = parseFloat(AP.style.getPropertyValue("--over-keys-lift")) || 0,
+          RP = PP.width > 0 ? xP({
+            left: PP.left,
+            top: PP.top + JP,
+            right: PP.right,
+            bottom: PP.bottom + JP
+          }, fP, 0) : 0;
+        RP !== JP && (0 === RP ? AP.style.removeProperty("--over-keys-lift") : AP.style.setProperty("--over-keys-lift", `${RP}px`))
+      }
+    }
+
+    function HP(PP, JP) {
+      var RP;
+      const AP = null === (RP = PP.querySelector(":scope > .AuraBarWrapper")) || void 0 === RP ? void 0 : RP.getBoundingClientRect();
+      return (AP && AP.height > 0 ? AP.top : JP) - sP
+    }
+    const ZP = ".BottomScreenMessage, [data-passing-over-row]";
+
+    function nP(PP, JP, RP, AP, fP) {
+      const sP = PP => PP.map((PP => PP.getBoundingClientRect())),
+        SP = lP({
+          ...RP,
+          obstacles: sP(RP.obstacles.filter((PP => !PP.matches(ZP))))
+        }),
+        GP = JP.ownerDocument.defaultView,
+        wP = `${null===GP||void 0===GP?void 0:GP.innerWidth}x${null===GP||void 0===GP?void 0:GP.innerHeight}:${AP}:${Math.round(RP.rowTop)}`,
+        IP = PP.get(JP),
+        gP = (null === IP || void 0 === IP ? void 0 : IP.at) === wP ? (jP = IP.rise, vP = SP, null === jP ? vP : null === vP ? jP : Math.max(jP, vP)) : SP;
+      var jP, vP;
+      const yP = lP({
+        ...RP,
+        besideBottom: null === gP ? RP.besideBottom : RP.rowTop - gP,
+        obstacles: sP(RP.obstacles)
+      });
+      return fP && PP.set(JP, {
+        at: wP,
+        rise: gP
+      }), null !== yP && void 0 !== yP ? yP : gP
+    }
+
+    function DP(PP, JP, RP, AP) {
+      var fP;
+      return (null === JP || void 0 === JP ? void 0 : JP.shift) !== RP.shift && PP.style.setProperty(AP.shift, `${RP.shift}px`), (null === JP || void 0 === JP ? void 0 : JP.rise) !== RP.rise && TP(PP, AP.riseClass, AP.rise, RP.rise), (null !== (fP = null === JP || void 0 === JP ? void 0 : JP.shift) && void 0 !== fP ? fP : 0) !== RP.shift
+    }
+
+    function TP(PP, JP, RP, AP) {
+      PP.classList.toggle(JP, null !== AP), null === AP ? PP.style.removeProperty(RP) : PP.style.setProperty(RP, `${AP}px`)
     }
   },
-  10909: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Hb,
-      g: () => Vb
+  11280: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => lP,
+      c: () => IP
     });
-    let Yb = null;
-    const Vb = function(bb) {
-        const Lb = {
-          cycle: bb,
-          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+    var AP = RP(11277);
+    const fP = new WeakMap,
+      sP = new WeakMap,
+      SP = new WeakMap,
+      GP = new WeakMap,
+      lP = "(orientation: portrait) and (max-width: 600px)";
+
+    function wP(PP, JP) {
+      const RP = PP.getBoundingClientRect();
+      if (0 === RP.width) return null;
+      const AP = [RP, ...Array.from(PP.children).filter((PP => !(PP => JP.contains(PP.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(PP))).map((PP => PP.getBoundingClientRect())).filter((PP => PP.width > 0))];
+      return {
+        left: Math.min(...AP.map((PP => PP.left))),
+        top: Math.min(...AP.map((PP => PP.top))),
+        right: Math.max(...AP.map((PP => PP.right))),
+        bottom: Math.max(...AP.map((PP => PP.bottom)))
+      }
+    }
+
+    function IP(PP) {
+      gP(PP) && gP(PP)
+    }
+
+    function gP(PP) {
+      var JP, RP, IP;
+      const gP = PP.documentElement.classList;
+      if (!gP.contains("TouchHotbar") || !gP.contains("TouchHotbarKeysAbove") || AP.k.some((PP => gP.contains(PP))) || !1 !== (null === (JP = PP.defaultView) || void 0 === JP || null === (RP = JP.matchMedia) || void 0 === RP ? void 0 : RP.call(JP, lP).matches)) return !1;
+      const jP = PP.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        vP = null === jP || void 0 === jP ? void 0 : jP.closest(".BottomMiddleElements"),
+        yP = null === jP || void 0 === jP ? void 0 : jP.parentElement,
+        zP = null === yP || void 0 === yP ? void 0 : yP.querySelector(".HotBarGameItemsContainer");
+      if (!jP || !vP || !yP || !zP || vP.classList.contains("TouchInventoryOpen") || jP.querySelector("[data-pressing]")) return !1;
+      const pP = wP(jP, gP),
+        xP = SP.get(vP),
+        LP = {
+          shift: 0,
+          rise: null
         };
-        return Yb = Lb, () => {
-          Yb === Lb && (Yb = null)
+      let HP = 0;
+      if (pP) {
+        var ZP;
+        const JP = zP.getBoundingClientRect(),
+          RP = pP.right - pP.left,
+          SP = pP.bottom - pP.top;
+        LP.shift = (0, AP.T)({
+          start: JP.left,
+          end: JP.right,
+          width: RP,
+          zoneRight: (0, AP.r)(PP)
+        });
+        const GP = yP.getBoundingClientRect().top,
+          lP = (0, AP.o)(vP, GP),
+          wP = (0, AP.C)(vP).filter((PP => !PP.classList.contains("BottomScreenMessage"))),
+          IP = (null !== (ZP = null === xP || void 0 === xP ? void 0 : xP.shift) && void 0 !== ZP ? ZP : 0) === LP.shift,
+          jP = (PP, fP) => {
+            const sP = JP.left + fP;
+            return (0, AP.u)(PP, vP, {
+              left: sP,
+              right: sP + RP,
+              height: SP,
+              rowTop: GP,
+              besideBottom: lP,
+              obstacles: wP
+            }, `${Math.round(JP.left)}+${fP}:${Math.round(RP)}x${Math.round(SP)}`, IP)
+          };
+        if (LP.rise = jP(fP, LP.shift), 0 !== LP.shift && (gP.contains("HudMove-shop") || gP.contains("HudMove-bag"))) {
+          const PP = PP => null === PP ? lP : GP - PP;
+          HP = Math.round(PP(jP(sP, 0)) - PP(LP.rise))
         }
-      },
-      Hb = () => {
-        var bb;
-        return null !== (bb = Yb) && void 0 !== bb && bb.canCycle() ? Yb.cycle : null
       }
-  },
-  42309: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Sb
-    });
-    var Yb = Qb(42301),
-      Vb = Qb(1569);
-    const Hb = 1.5;
-
-    function Sb(bb) {
-      let {
-        zoom: Lb,
-        zoomInLabel: Qb,
-        zoomOutLabel: Sb
-      } = bb;
-      return (0, Vb.jsxs)("div", {
-        className: "ClientGameMapZoomControls",
-        children: [(0, Vb.jsx)("button", {
-          type: "button",
-          "aria-label": Qb,
-          disabled: Lb.view.zoom >= Yb.d,
-          onClick: () => {
-            Lb.zoomBy(Hb)
-          },
-          children: "+"
-        }), (0, Vb.jsx)("button", {
-          type: "button",
-          "aria-label": Sb,
-          disabled: Lb.view.zoom <= 1,
-          onClick: () => {
-            Lb.zoomBy(1 / Hb)
-          },
-          children: "\u2212"
-        })]
+      return SP.set(vP, LP), (null !== (IP = GP.get(vP)) && void 0 !== IP ? IP : 0) !== HP && (0 === HP ? vP.style.removeProperty("--touch-keys-above-moved-drop") : vP.style.setProperty("--touch-keys-above-moved-drop", `${HP}px`), GP.set(vP, HP)), (0, AP.M)(vP, xP, LP, {
+        shift: "--touch-keys-above-shift",
+        riseClass: "KeysAboveUp",
+        rise: "--touch-keys-above-rise"
       })
     }
   },
-  42185: (bb, Lb, Qb) => {
-    function Yb(bb, Lb, Qb) {
-      var Yb;
-      const {
-        width: Vb,
-        height: Hb
-      } = Qb, Sb = null !== (Yb = bb.text) && void 0 !== Yb ? Yb : bb, rb = (Sb.x / 100 - .5) * Vb, fb = (Sb.y / 100 - .5) * Hb, mb = Vb / 2 - Lb.x;
-      if (null !== bb.text && Math.abs(rb) <= mb && fb >= Lb.top - Hb / 2 && fb <= Hb / 2 - Lb.bottom) return {
-        x: Sb.x,
-        y: Sb.y
+  11269: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => aP,
+      f: () => OP
+    });
+    var AP = RP(71),
+      fP = RP(23),
+      sP = RP(11251),
+      SP = RP(4003),
+      GP = RP(11271),
+      lP = RP(5573),
+      wP = RP(1348),
+      IP = RP(11277),
+      gP = RP(11280);
+    const jP = 8,
+      vP = 10,
+      yP = 6.5;
+
+    function zP(PP) {
+      var JP, RP, AP, fP;
+      const sP = PP.querySelector(".BottomMiddleElements"),
+        SP = null === sP || void 0 === sP || null === (JP = sP.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === JP ? void 0 : JP.getBoundingClientRect();
+      if (!sP || !SP || 0 === SP.width || sP.classList.contains("TouchInventoryOpen")) return;
+      const lP = null === (RP = sP.querySelector(":scope > .AuraBarWrapper")) || void 0 === RP ? void 0 : RP.getBoundingClientRect(),
+        wP = parseFloat(null !== (AP = null === (fP = PP.defaultView) || void 0 === fP ? void 0 : fP.getComputedStyle(PP.documentElement).fontSize) && void 0 !== AP ? AP : "") || 16,
+        gP = [...(0, IP.C)(sP), ...Array.from(sP.querySelectorAll(IP.h)), ...Array.from(sP.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((PP => PP.classList.contains("TouchInventoryKey") ? (0, GP.g)(PP) : PP.getBoundingClientRect())).filter((PP => null !== PP && PP.right > PP.left && PP.bottom > PP.top)),
+        zP = lP && lP.height > 0 ? null : function(PP) {
+          let {
+            slotsLeft: JP,
+            slotsRight: RP,
+            slotsTop: AP,
+            reach: fP,
+            minRoom: sP,
+            boxes: SP
+          } = PP, GP = RP + jP;
+          for (const wP of SP) wP.left < RP && wP.right > JP && wP.top < AP && wP.bottom > AP - fP && (GP = Math.min(GP, wP.left));
+          const lP = Math.floor(GP - jP - JP);
+          return lP >= sP ? lP : null
+        }({
+          slotsLeft: SP.left,
+          slotsRight: SP.right,
+          slotsTop: SP.top,
+          reach: yP * wP,
+          minRoom: vP * wP,
+          boxes: gP
+        }),
+        pP = null === zP ? "" : `${zP}px`;
+      sP.style.getPropertyValue("--selected-name-room") !== pP && (0, IP.P)(sP, "NameOverSlots", "--selected-name-room", zP)
+    }
+    var pP = RP(11284);
+
+    function xP(PP) {
+      var JP, RP, AP, fP;
+      let sP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JP => (0, IP.I)({
+        ...PP,
+        ...JP
+      });
+      if (PP.shopMoved) {
+        const JP = (0, IP.T)({
+            start: PP.slotsLeft,
+            end: PP.slotsRight,
+            width: PP.width,
+            zoneRight: PP.zoneRight
+          }),
+          RP = PP.slotsLeft + JP;
+        return {
+          overSlots: !0,
+          shift: JP,
+          rise: sP({
+            overSlots: !0,
+            left: RP,
+            right: RP + PP.width,
+            height: PP.height,
+            besideBottom: PP.besideBottom
+          })
+        }
+      }
+      const SP = null !== (JP = PP.endLift) && void 0 !== JP ? JP : 0,
+        GP = Math.min(null !== (RP = PP.roomWidth) && void 0 !== RP ? RP : PP.width, PP.width),
+        lP = Math.min(null !== (AP = PP.roomHeight) && void 0 !== AP ? AP : PP.height, PP.height),
+        wP = SP > 0 || GP !== PP.width || lP !== PP.height,
+        gP = {
+          overSlots: !1,
+          left: PP.endRight - GP,
+          right: PP.endRight,
+          height: lP,
+          besideBottom: PP.endBottom,
+          judge: wP
+        },
+        jP = function(PP, JP, RP, AP) {
+          const fP = IP.c;
+          return ZP(PP, JP, RP, AP, PP.touchKeys, fP, (PP => ({
+            left: JP.left - fP,
+            top: PP - JP.height - fP,
+            right: JP.right + fP,
+            bottom: PP + fP
+          })))
+        }(PP, gP, sP(gP), sP);
+      if (!wP) return {
+        overSlots: !1,
+        shift: 0,
+        rise: LP(PP, HP(PP, gP, jP, sP))
       };
-      const Ab = Math.min(0 === rb ? 1 / 0 : mb / Math.abs(rb), fb > 0 ? (Hb / 2 - Lb.bottom) / fb : fb < 0 ? (Lb.top - Hb / 2) / fb : 1 / 0);
-      return !Number.isFinite(Ab) || Ab < 0 ? {
-        x: 50,
-        y: 50
-      } : {
-        x: 50 + rb * Ab / Vb * 100,
-        y: 50 + fb * Ab / Hb * 100
+      const vP = PP.endBottom - SP,
+        yP = null === jP ? vP : Math.min(vP, PP.rowTop - jP),
+        zP = {
+          overSlots: !1,
+          left: PP.endRight - PP.width,
+          right: PP.endRight,
+          height: PP.height,
+          besideBottom: yP
+        },
+        pP = yP === vP ? sP(zP) : null !== (fP = sP(zP)) && void 0 !== fP ? fP : Math.ceil(PP.rowTop - yP);
+      return {
+        overSlots: !1,
+        shift: 0,
+        rise: LP(PP, HP(PP, zP, pP, sP))
       }
     }
-    Qb.d(Lb, {
-      b: () => Yb
-    })
+
+    function LP(PP, JP) {
+      return null === JP ? null : Math.min(JP, Math.max(0, Math.floor(PP.rowTop - PP.height)))
+    }
+
+    function HP(PP, JP, RP, AP) {
+      var fP;
+      const sP = JP.right - Math.max(PP.width, nP);
+      return ZP(PP, JP, RP, AP, null !== (fP = PP.keyFaces) && void 0 !== fP ? fP : [], IP.f, (RP => ({
+        left: sP,
+        top: RP - Math.max(PP.height, nP),
+        right: JP.right,
+        bottom: RP
+      })))
+    }
+
+    function ZP(PP, JP, RP, AP, fP, sP, SP) {
+      return (0, IP.J)(RP, fP, (RP => SP(null === RP ? JP.besideBottom : PP.rowTop - RP)), (RP => {
+        var fP;
+        const SP = RP - sP;
+        return null !== (fP = AP({
+          ...JP,
+          besideBottom: SP,
+          judge: !0
+        })) && void 0 !== fP ? fP : Math.ceil(PP.rowTop - SP)
+      }))
+    }
+    const nP = 36,
+      DP = 6,
+      TP = new WeakMap,
+      hP = new WeakMap;
+
+    function aP(PP) {
+      YP(PP) && YP(PP), (0, gP.c)(PP), (0, pP.e)(PP), (0, IP.z)(PP), zP(PP)
+    }
+
+    function YP(PP) {
+      var JP, RP, AP;
+      const fP = PP.documentElement.classList;
+      if (!(0, IP.x)(fP) || fP.contains("HudMove-shop") && (null === (JP = PP.defaultView) || void 0 === JP || null === (RP = JP.matchMedia) || void 0 === RP || !RP.call(JP, wP.e).matches)) return !1;
+      const sP = PP.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        SP = null === sP || void 0 === sP ? void 0 : sP.parentElement,
+        GP = null === sP || void 0 === sP ? void 0 : sP.closest(".BottomMiddleElements"),
+        lP = null === GP || void 0 === GP ? void 0 : GP.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!sP || !SP || !GP || !lP || GP.classList.contains("TouchInventoryOpen")) return !1;
+      const gP = sP.getBoundingClientRect(),
+        jP = function(PP, JP) {
+          var RP;
+          const AP = JP.querySelector(".BagKey");
+          if (PP.documentElement.classList.contains("TouchHotbarHasBag") && AP) {
+            const PP = JP.getBoundingClientRect(),
+              RP = AP.offsetHeight,
+              fP = Math.max(0, AP.getBoundingClientRect().height - RP);
+            return RP > 0 ? {
+              right: PP.right,
+              bottom: PP.bottom - RP - DP,
+              lift: fP
+            } : null
+          }
+          const fP = PP.querySelector(".HotBarContainer.Touch .HotBarArrow.Next"),
+            sP = null === fP || void 0 === fP || null === (RP = fP.querySelector(":scope > .UiItemIcon")) || void 0 === RP ? void 0 : RP.getBoundingClientRect();
+          return fP && sP && sP.height > 0 ? {
+            right: fP.getBoundingClientRect().right,
+            bottom: sP.top - DP,
+            lift: 0
+          } : null
+        }(PP, SP);
+      if (0 === gP.width || null === jP) return !1;
+      const vP = lP.getBoundingClientRect(),
+        yP = SP.getBoundingClientRect().top,
+        zP = TP.get(GP),
+        pP = (0, IP.C)(GP),
+        LP = xP({
+          slotsLeft: vP.left,
+          slotsRight: vP.right,
+          width: gP.width,
+          height: gP.height,
+          roomWidth: sP.offsetWidth || gP.width,
+          roomHeight: sP.offsetHeight || gP.height,
+          zoneRight: (0, IP.r)(PP),
+          rowTop: yP,
+          besideBottom: (0, IP.o)(GP, yP),
+          obstacles: [],
+          endRight: jP.right,
+          endBottom: jP.bottom,
+          endLift: jP.lift,
+          touchKeys: mP(PP),
+          keyFaces: iP(PP),
+          shopMoved: fP.contains("HudMove-shop")
+        }, (PP => {
+          var JP;
+          const {
+            overSlots: RP,
+            judge: AP = !1
+          } = PP, fP = Math.round(PP.left - vP.left);
+          return (0, IP.u)(hP, GP, {
+            ...PP,
+            rowTop: yP,
+            obstacles: pP
+          }, `${RP?`slots ${fP}`:`end ${Math.round(jP.bottom-PP.besideBottom)}`}:${Math.round(PP.right-PP.left)}x${Math.round(PP.height)}`, !AP && (null !== (JP = null === zP || void 0 === zP ? void 0 : zP.overSlots) && void 0 !== JP && JP) === RP && (!RP || (null === zP || void 0 === zP ? void 0 : zP.shift) === fP))
+        }));
+      TP.set(GP, LP), (null === zP || void 0 === zP ? void 0 : zP.overSlots) !== LP.overSlots && GP.classList.toggle("ShopOverSlots", LP.overSlots);
+      return (0, IP.M)(GP, zP, LP, {
+        shift: "--touch-shop-above-shift",
+        riseClass: "ShopAboveUp",
+        rise: "--touch-shop-above-rise"
+      }) || (null !== (AP = null === zP || void 0 === zP ? void 0 : zP.overSlots) && void 0 !== AP && AP) !== LP.overSlots
+    }
+
+    function iP(PP) {
+      return Array.from(PP.querySelectorAll(WP)).flatMap((PP => {
+        const JP = PP.firstElementChild ? (0, GP.c)(PP) : null;
+        return JP && JP.right > JP.left && JP.bottom > JP.top ? [JP] : []
+      }))
+    }
+    const WP = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)";
+
+    function mP(PP) {
+      return Array.from(PP.querySelectorAll(WP)).flatMap((PP => {
+        const JP = PP.getBoundingClientRect();
+        return JP.width > 0 && JP.height > 0 ? [(0, sP.j)(JP)] : []
+      }))
+    }
+
+    function OP(PP, JP, RP) {
+      (0, AP.useLayoutEffect)((() => {
+        var JP;
+        const AP = null === (JP = PP.current) || void 0 === JP ? void 0 : JP.closest(".BottomMiddleElements");
+        if (!AP || RP) return;
+        const sP = new ResizeObserver((() => {
+          yP(!1)
+        }));
+        let GP = "";
+        const wP = new MutationObserver((PP => {
+            const JP = (0, pP.h)(PP[0].target);
+            JP !== GP && (GP = JP, yP(!1))
+          })),
+          gP = () => {
+            sP.disconnect(), wP.disconnect();
+            const PP = document.querySelector(".JoystickZone"),
+              JP = null === PP || void 0 === PP ? void 0 : PP.querySelector(".Joystick");
+            JP && (GP = (0, pP.h)(JP), wP.observe(JP, {
+              attributes: !0,
+              attributeFilter: ["class", "style"]
+            }));
+            for (const RP of [PP, document.querySelector(".BottomRightElements"), AP, AP.querySelector(".HotBarGameItemsContainer"), ...(0, IP.C)(AP), ...AP.querySelectorAll(IP.h)]) RP && sP.observe(RP)
+          };
+        let jP = null,
+          vP = !1;
+        const yP = PP => {
+            vP ||= PP, jP ??= requestAnimationFrame((() => {
+              jP = null, vP && (vP = !1, gP()), aP(document)
+            }))
+          },
+          zP = new MutationObserver((() => {
+            yP(!0)
+          }));
+        zP.observe(AP, {
+          childList: !0
+        });
+        for (const PP of (0, IP.F)(AP)) zP.observe(PP, {
+          childList: !0,
+          subtree: !0
+        });
+        aP(document), gP();
+        const xP = () => {
+            yP(!0)
+          },
+          LP = [(0, fP.o)(SP.f, xP), (0, fP.o)(lP.e, xP)],
+          HP = new MutationObserver((() => {
+            yP(!1)
+          }));
+        return PP.current && HP.observe(PP.current, {
+          attributes: !0,
+          attributeFilter: ["data-pressing"],
+          subtree: !0
+        }), () => {
+          HP.disconnect(), null !== jP && cancelAnimationFrame(jP), sP.disconnect(), wP.disconnect(), zP.disconnect();
+          for (const PP of LP) PP()
+        }
+      }), [PP, JP, RP])
+    }
   },
-  42301: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      g: () => Yb,
-      j: () => fb,
-      k: () => Ab,
-      m: () => wb,
-      q: () => Fb
+  11284: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => zP,
+      h: () => yP
     });
-    const Yb = {
-        zoom: 1,
+    var AP = RP(11251),
+      fP = RP(11277),
+      sP = RP(11280),
+      SP = RP(6029);
+    const GP = 36;
+
+    function lP(PP, JP, RP, sP) {
+      var SP, GP;
+      let lP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : fP.c;
+      if (!JP) return {
         x: 0,
         y: 0
-      },
-      Vb = 12,
-      Hb = {
-        x0: 0,
-        y0: 0,
-        x1: 1,
-        y1: 1
-      },
-      Sb = .45;
-
-    function rb(bb, Lb, Qb) {
-      return Math.min(Qb, Math.max(Lb, bb))
-    }
-
-    function fb(bb, Lb, Qb) {
-      const Yb = Math.min(1, Qb * Lb / bb),
-        Vb = Math.min(1, bb / (Qb * Lb));
+      };
+      const wP = {
+        left: JP.left - lP,
+        top: JP.top - lP,
+        right: JP.right + lP,
+        bottom: JP.bottom + lP
+      };
+      if (!(0, AP.o)(PP, wP, 0)) return {
+        x: 0,
+        y: 0
+      };
+      const IP = [{
+          x: 0,
+          y: wP.top - PP.bottom
+        }, {
+          x: 0,
+          y: wP.bottom - PP.top
+        }, {
+          x: wP.left - PP.right,
+          y: 0
+        }, {
+          x: wP.right - PP.left,
+          y: 0
+        }].sort(((PP, JP) => Math.abs(PP.x) + Math.abs(PP.y) - (Math.abs(JP.x) + Math.abs(JP.y)))),
+        gP = JP => ({
+          left: PP.left + JP.x,
+          top: PP.top + JP.y,
+          right: PP.right + JP.x,
+          bottom: PP.bottom + JP.y
+        }),
+        jP = PP => {
+          const JP = gP(PP);
+          return JP.left >= RP.left && JP.top >= RP.top && JP.right <= RP.right && JP.bottom <= RP.bottom
+        },
+        vP = null !== (SP = null !== (GP = IP.find((PP => jP(PP) && (PP => !sP.some((JP => (0, AP.o)(gP(PP), JP, 0))))(PP)))) && void 0 !== GP ? GP : IP.find(jP)) && void 0 !== SP ? SP : IP[0];
       return {
-        x0: (1 - Yb) / 2,
-        y0: (1 - Vb) / 2,
-        x1: (1 + Yb) / 2,
-        y1: (1 + Vb) / 2
+        x: Math.round(vP.x),
+        y: Math.round(vP.y)
       }
     }
 
-    function mb(bb, Lb, Qb, Yb) {
-      const Vb = Lb * (Yb - Qb);
-      if (Vb <= 1) return .5 - Lb * (Qb + Yb) / 2;
-      const Hb = Sb * Math.min(1, Vb - 1);
-      return rb(bb, 1 - Lb * Yb - Hb, Hb - Lb * Qb)
-    }
-
-    function Ab(bb, Lb) {
-      const Qb = rb(bb.zoom, 1, Vb);
-      return {
-        zoom: Qb,
-        x: mb(bb.x, Qb, Lb.x0, Lb.x1),
-        y: mb(bb.y, Qb, Lb.y0, Lb.y1)
+    function wP(PP, JP, RP, sP) {
+      let SP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : fP.c;
+      if (!JP || !(0, AP.o)(PP, {
+          left: JP.left - SP,
+          top: JP.top - SP,
+          right: JP.right + SP,
+          bottom: JP.bottom + SP
+        }, 0)) return {
+        x: 0,
+        y: 0
+      };
+      const GP = (0, fP.J)(Math.floor(JP.top - SP - PP.bottom), sP, (JP => ({
+        left: PP.left,
+        top: PP.top + JP,
+        right: PP.right,
+        bottom: PP.bottom + JP
+      })), (JP => Math.floor(JP - SP - PP.bottom)));
+      return PP.top + GP >= RP.top ? {
+        x: 0,
+        y: GP
+      } : {
+        x: 0,
+        y: 0
       }
     }
+    const IP = new WeakMap,
+      gP = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
 
-    function Fb(bb, Lb, Qb, Yb) {
-      let Sb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Hb;
-      const fb = rb(bb.zoom * Lb, 1, Vb),
-        mb = fb / bb.zoom;
-      return Ab({
-        zoom: fb,
-        x: Qb - (Qb - bb.x) * mb,
-        y: Yb - (Yb - bb.y) * mb
-      }, Sb)
+    function jP(PP, JP) {
+      var RP;
+      const AP = `${JP.x},${JP.y}`;
+      if ((null !== (RP = IP.get(PP)) && void 0 !== RP ? RP : "0,0") !== AP) {
+        IP.set(PP, AP);
+        for (const [RP, fP] of [
+            [gP[0], 0 === JP.x ? "" : `${JP.x}px`],
+            [gP[1], 0 === JP.y ? "" : `${JP.y}px`],
+            [gP[2], "0,0" === AP ? "" : "1"]
+          ]) "" === fP ? PP.style.removeProperty(RP) : PP.style.setProperty(RP, fP)
+      }
+    }
+    const vP = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".HotBarContainer.Touch .HotBarArrow", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", ");
+
+    function yP(PP) {
+      const {
+        classList: JP,
+        style: RP
+      } = PP, AP = JP.contains("Resting") || JP.contains("AutorunHome");
+      return [JP.contains("Resting"), AP, RP.display, RP.width, AP ? RP.transform : "" !== RP.transform].join("|")
     }
 
-    function wb(bb, Lb, Qb) {
-      let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Hb;
-      return Ab({
-        zoom: bb.zoom,
-        x: bb.x + Lb,
-        y: bb.y + Qb
-      }, Yb)
+    function zP(PP) {
+      var JP;
+      const RP = PP.documentElement.classList,
+        AP = PP.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        IP = null === AP || void 0 === AP ? void 0 : AP.closest(".BottomMiddleElements"),
+        gP = null !== IP && void 0 !== IP ? IP : PP.querySelector(".BottomMiddleElements"),
+        yP = PP.defaultView,
+        zP = (0, fP.x)(RP) && !RP.contains("HudMove-shop");
+      if (!AP || !IP || !yP || !RP.contains("TouchHotbar") || !zP && (!RP.contains("TouchHotbarKeysAbove") || !0 !== (null === (JP = yP.matchMedia) || void 0 === JP ? void 0 : JP.call(yP, sP.b).matches)) || "hidden" === getComputedStyle(AP).visibility) return void(gP && jP(gP, {
+        x: 0,
+        y: 0
+      }));
+      if (AP.closest(".InventoryOpen") || PP.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const pP = function(PP, JP) {
+        const RP = PP.querySelector(".JoystickZone .Joystick"),
+          AP = null === RP || void 0 === RP ? void 0 : RP.closest(".JoystickZone");
+        if (!RP || !AP) return null;
+        const fP = RP.classList.contains("Resting"),
+          sP = fP && PP.documentElement.classList.contains(SP.d),
+          GP = function(PP) {
+            let {
+              resting: JP,
+              shown: RP,
+              placed: AP
+            } = PP;
+            return JP ? RP ? "drawn" : "none" : RP ? AP ? "hold" : "drawn" : "placeholder"
+          }({
+            resting: fP || RP.classList.contains("AutorunHome"),
+            shown: !sP && "none" !== JP.getComputedStyle(RP).display,
+            placed: "" !== RP.style.transform
+          });
+        if ("hold" === GP || "none" === GP) return "hold" === GP ? "hold" : null;
+        const lP = AP.getBoundingClientRect();
+        if (0 === lP.width || 0 === lP.height) return null;
+        const wP = "drawn" === GP && (fP || RP.classList.contains("AutorunHome")) ? function(PP, JP) {
+          const RP = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(PP.style.transform),
+            AP = parseFloat(PP.style.width);
+          if (!RP || !(AP > 0)) return null;
+          const fP = JP.left + Number(RP[1]),
+            sP = JP.top + Number(RP[2]);
+          return {
+            left: fP,
+            top: sP,
+            right: fP + AP,
+            bottom: sP + AP
+          }
+        }(RP, lP) : null;
+        if (wP) return wP;
+        if ("drawn" === GP) {
+          var IP;
+          const PP = (null !== (IP = RP.querySelector(".JoystickBase")) && void 0 !== IP ? IP : RP).getBoundingClientRect();
+          return PP.width > 0 ? {
+            left: PP.left,
+            top: PP.top,
+            right: PP.right,
+            bottom: PP.bottom
+          } : null
+        }
+        const gP = parseFloat(RP.style.width);
+        if (!(gP > 0)) return null;
+        const jP = lP.left + .15 * JP.innerWidth,
+          vP = lP.top + .5 * JP.innerHeight;
+        return {
+          left: jP,
+          top: vP,
+          right: jP + gP,
+          bottom: vP + gP
+        }
+      }(PP, yP);
+      if ("hold" === pP) return;
+      jP(IP, {
+        x: 0,
+        y: 0
+      });
+      const xP = AP.getBoundingClientRect();
+      if (0 === xP.width) return;
+      const LP = {
+          left: Math.min(xP.left, xP.right - GP),
+          top: Math.min(xP.top, xP.bottom - GP),
+          right: xP.right,
+          bottom: xP.bottom
+        },
+        HP = PP.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
+        ZP = HP && "hidden" !== getComputedStyle(HP).visibility ? HP.getBoundingClientRect() : null,
+        nP = ZP && ZP.width > 0 && ZP.height > 0 ? [{
+          left: ZP.left,
+          top: Math.min(ZP.top, ZP.bottom - GP),
+          right: Math.max(ZP.right, ZP.left + GP),
+          bottom: ZP.bottom
+        }] : [],
+        DP = zP ? (0, fP.C)(IP) : [],
+        TP = nP.concat(Array.from(PP.querySelectorAll(vP)).concat(DP).flatMap((PP => {
+          const JP = PP.getBoundingClientRect();
+          return JP.width > 0 && JP.height > 0 ? [{
+            left: JP.left,
+            top: JP.top,
+            right: JP.right,
+            bottom: JP.bottom
+          }] : []
+        })));
+      jP(IP, (zP ? wP : lP)(LP, pP, {
+        left: 0,
+        top: 0,
+        right: yP.innerWidth,
+        bottom: yP.innerHeight
+      }, TP))
     }
   },
-  42211: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Sb
+  11271: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => jP,
+      g: () => gP,
+      j: () => zP
     });
-    var Yb = Qb(73),
-      Vb = Qb(42187),
-      Hb = Qb(1569);
+    var AP = RP(71),
+      fP = RP(23),
+      sP = RP(11251),
+      SP = RP(4003),
+      GP = RP(11262),
+      lP = RP(11257),
+      wP = RP(5573);
 
-    function Sb(bb) {
+    function IP(PP) {
+      const JP = PP.getBoundingClientRect();
+      return JP.width > 0 && JP.height > 0 ? (0, sP.j)(JP) : null
+    }
+
+    function gP(PP) {
+      if (PP.classList.contains("TouchInventoryKey") && PP.classList.contains("Hidden")) return null;
+      const JP = PP.ownerDocument.documentElement.classList,
+        RP = PP.classList.contains("ShopKey") ? "HudHide-shop" : PP.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== RP && (JP.contains(RP) || JP.contains("HudHide-inventory")) ? null : IP(PP)
+    }
+
+    function jP(PP) {
+      const JP = IP(PP),
+        RP = PP.firstElementChild;
+      if (null === JP) return null;
+      const {
+        x: AP,
+        y: fP
+      } = (0, sP.e)(JP), SP = RP.offsetWidth / 2, GP = RP.offsetHeight / 2;
+      return {
+        left: AP - SP,
+        top: fP - GP,
+        right: AP + SP,
+        bottom: fP + GP
+      }
+    }
+    const vP = `.TouchInventoryKey, .TouchSprintKey, ${SP.d}`;
+
+    function yP(PP, JP) {
+      const RP = JP.map((JP => {
+        const RP = PP.ownerDocument.createElement("div");
+        return RP.className = `TouchSlotProbe TouchSlot${JP}`, {
+          slot: JP,
+          probe: RP
+        }
+      }));
+      PP.append(...RP.map((PP => {
+        let {
+          probe: JP
+        } = PP;
+        return JP
+      })));
+      try {
+        const AP = RP.map((PP => {
+          let {
+            slot: JP,
+            probe: RP
+          } = PP;
+          return {
+            slot: JP,
+            face: IP(RP)
+          }
+        }));
+        if (AP.every((PP => {
+            let {
+              face: JP
+            } = PP;
+            return null === JP
+          }))) return null;
+        const fP = [...PP.querySelectorAll(":scope > .TouchKeyHit")].filter((PP => PP.classList.contains("BoostKey") || !JP.some((JP => PP.classList.contains(`TouchSlot${JP}`))))).map(jP),
+          SP = [...PP.ownerDocument.querySelectorAll(vP)].map(gP);
+        return function(PP, JP) {
+          const RP = [...JP],
+            AP = [],
+            fP = [];
+          for (const {
+              face: GP,
+              slot: wP
+            }
+            of PP) null !== GP && (RP.some((PP => (0, sP.o)(GP, PP, lP.e))) ? fP.push(wP) : (AP.push(wP), RP.push(GP)));
+          const SP = [...AP, ...fP];
+          return PP.map((PP => {
+            let {
+              slot: JP,
+              face: RP
+            } = PP;
+            return null === RP ? JP : SP.shift()
+          }))
+        }(AP, [...fP, ...SP].filter((PP => null !== PP)))
+      } finally {
+        for (const {
+            probe: PP
+          }
+          of RP) PP.remove()
+      }
+    }
+
+    function zP(PP, JP) {
+      const [RP, sP] = (0, AP.useState)((() => (0, GP.l)(PP)));
+      return (0, AP.useLayoutEffect)((() => {
+        var RP;
+        const AP = JP.current;
+        if (!AP) return;
+        const lP = (0, GP.l)(PP),
+          IP = () => {
+            const PP = yP(AP, lP);
+            sP((JP => {
+              const RP = null !== PP && void 0 !== PP ? PP : JP.length === lP.length ? JP : lP;
+              return RP.join() === JP.join() ? JP : RP
+            }))
+          };
+        IP(), window.addEventListener("resize", IP);
+        const gP = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(IP);
+        null === gP || void 0 === gP || gP.observe(null !== (RP = AP.closest(".BottomRightElements")) && void 0 !== RP ? RP : AP);
+        const jP = [(0, fP.o)(SP.f, IP), (0, fP.o)(wP.e, IP), (0, fP.o)(SP.v, IP)];
+        return () => {
+          window.removeEventListener("resize", IP), null === gP || void 0 === gP || gP.disconnect();
+          for (const PP of jP) PP()
+        }
+      }), [PP, JP]), RP.length === (0, GP.l)(PP).length ? RP : (0, GP.l)(PP)
+    }
+  },
+  11251: (PP, JP, RP) => {
+    RP.d(JP, {
+      A: () => jP,
+      C: () => wP,
+      G: () => yP,
+      K: () => sP,
+      e: () => fP,
+      g: () => GP,
+      j: () => AP,
+      l: () => zP,
+      o: () => vP,
+      p: () => IP,
+      t: () => SP,
+      w: () => pP,
+      x: () => gP,
+      z: () => lP
+    });
+    const AP = PP => ({
+      left: PP.left,
+      top: PP.top,
+      right: PP.right,
+      bottom: PP.bottom
+    });
+
+    function fP(PP) {
+      return {
+        x: (PP.left + PP.right) / 2,
+        y: (PP.top + PP.bottom) / 2
+      }
+    }
+
+    function sP(PP) {
+      return 0 === PP.length ? null : PP.reduce(((PP, JP) => ({
+        left: Math.min(PP.left, JP.left),
+        top: Math.min(PP.top, JP.top),
+        right: Math.max(PP.right, JP.right),
+        bottom: Math.max(PP.bottom, JP.bottom)
+      })))
+    }
+
+    function SP(PP, JP) {
+      const RP = Math.max(0, (JP - (PP.right - PP.left)) / 2),
+        AP = Math.max(0, (JP - (PP.bottom - PP.top)) / 2);
+      return {
+        left: PP.left - RP,
+        top: PP.top - AP,
+        right: PP.right + RP,
+        bottom: PP.bottom + AP
+      }
+    }
+
+    function GP(PP, JP) {
+      return JP.x >= PP.left && JP.x <= PP.right && JP.y >= PP.top && JP.y <= PP.bottom
+    }
+
+    function lP(PP, JP, RP) {
+      let AP = null,
+        sP = 1 / 0;
+      for (const {
+          id: fP,
+          box: SP
+        }
+        of JP) {
+        const JP = (SP.right - SP.left) * (SP.bottom - SP.top);
+        GP(SP, PP) && JP < sP && (sP = JP, AP = fP)
+      }
+      if (null !== AP) return AP;
+      let lP = 1 / 0;
+      for (const {
+          id: wP,
+          box: IP
+        }
+        of JP) {
+        if (!GP(SP(IP, RP), PP)) continue;
+        const JP = fP(IP),
+          sP = Math.hypot(PP.x - JP.x, PP.y - JP.y);
+        sP < lP && (lP = sP, AP = wP)
+      }
+      return AP
+    }
+
+    function wP(PP, JP, RP) {
+      return {
+        left: RP.left,
+        top: RP.top,
+        right: PP - RP.right,
+        bottom: JP - RP.bottom
+      }
+    }
+
+    function IP(PP, JP, RP, AP) {
+      const fP = (PP, JP, RP) => Math.max(Math.min(JP, 0), Math.min(Math.max(RP, 0), PP));
+      return {
+        x: fP(JP, AP.left - PP.left, AP.right - PP.right),
+        y: fP(RP, AP.top - PP.top, AP.bottom - PP.bottom)
+      }
+    }
+
+    function gP(PP, JP, RP, AP, fP) {
+      const sP = PP.dx * AP + JP,
+        SP = PP.dy * fP + RP,
+        GP = PP => Math.max(-1, Math.min(1, PP));
+      return {
+        dx: GP(sP / AP),
+        dy: GP(SP / fP)
+      }
+    }
+
+    function jP(PP, JP, RP, AP) {
+      return JP <= 0 || RP <= 0 ? 1 : Math.max(.05, Math.min(1, PP / JP, AP / RP))
+    }
+
+    function vP(PP, JP, RP) {
+      return Math.min(PP.right, JP.right) - Math.max(PP.left, JP.left) > RP && Math.min(PP.bottom, JP.bottom) - Math.max(PP.top, JP.top) > RP
+    }
+
+    function yP(PP, JP) {
+      const RP = (PP, JP, RP, AP) => JP - PP > AP - RP ? RP - PP > JP - AP ? AP - JP : RP - PP : PP < RP ? RP - PP : JP > AP ? AP - JP : 0;
+      return {
+        x: RP(PP.left, PP.right, JP.left, JP.right),
+        y: RP(PP.top, PP.bottom, JP.top, JP.bottom)
+      }
+    }
+
+    function zP(PP, JP, RP) {
+      return vP(PP, {
+        left: 0,
+        top: 0,
+        right: JP,
+        bottom: RP
+      }, 0)
+    }
+
+    function pP(PP, JP) {
       let {
-        icon: Lb
-      } = bb;
-      const Qb = (0, Yb.useCallback)((bb => {
-        null === bb || void 0 === bb || bb.replaceChildren((0, Vb.e)(Lb))
-      }), [Lb]);
-      return (0, Hb.jsx)("span", {
-        className: "SkyblockMapIconSlot",
-        ref: Qb
-      })
+        avoid: RP = null,
+        bounds: AP = null
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, fP = 0, sP = 1 / 0;
+      return PP.forEach(((PP, SP) => {
+        const GP = JP.filter((JP => vP(PP, JP, 0))).length,
+          lP = null !== AP && (PP.left < AP.left || PP.top < AP.top || PP.right > AP.right || PP.bottom > AP.bottom),
+          wP = GP + (RP && vP(PP, RP, 0) ? 1e3 : 0) + (lP ? 1e6 : 0);
+        wP < sP && (fP = SP, sP = wP)
+      })), fP
     }
   },
-  42187: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => zb,
-      g: () => xb
+  11247: (PP, JP, RP) => {
+    RP.d(JP, {
+      A: () => gP,
+      c: () => GP,
+      d: () => ZP,
+      g: () => HP,
+      i: () => LP,
+      j: () => lP,
+      k: () => yP,
+      m: () => IP,
+      o: () => DP,
+      r: () => nP,
+      s: () => wP,
+      w: () => vP,
+      z: () => jP
     });
-    const Yb = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
-      Vb = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
-      Hb = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
-    var Sb = Qb(42189);
-    const rb = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
-    var fb = Qb(42197);
-    var mb = Qb(42201);
-    var Ab = Qb(42204);
-    const Fb = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
-    Qb(73);
-    const wb = Qb.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
-    const Xb = Qb.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
-      Gb = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
-    var Tb = Qb(20521),
-      kb = Qb(22596),
-      ib = Qb(24969),
-      ab = Qb(26632),
-      lb = Qb(28328);
-    const Nb = {
-      ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
-      auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
-      bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
-      carrot: Tb,
-      castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
-      cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
-      combat_1: kb,
-      cow: rb,
-      craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
-      dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
-      emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
-      enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
-      farm: Qb(28341),
-      farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
-      fishing: Yb,
-      fishing_1: Yb,
-      forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
-      guardian_gold: Vb,
-      guardian_iron: Hb,
-      hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
-      island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
-      melon: ib,
-      mines: ab,
-      mining_1: ab,
-      npc: Sb,
-      npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
-      npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
-      npc_cow: rb,
-      npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
-      npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
-      npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
-      npc_dwarf_child: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX8lZeX/6hoaYAxiY1P8f1trHlbMgKb4/5qGDKwYQ+HX77/+q0jKwxWA2CAxDIVEW32gqwRDEUgMq4dwYNIAAP19arcJQ+nsAAAAAElFTkSuQmCC",
-      npc_dwarf_forked_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwX91DQ0UzIBFMVhick4EXBGMja74f1tKAFaMofDr91//VSTlwSaBMIgNEsOqEN2NWBWCTFFSVkbBIDGsHsKBSQMAnGRas5Ev2yIAAAAASUVORK5CYII=",
-      npc_dwarf_ginger_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIBP8R8NYwf//B9hRMAMWxf//n2f9//+BBCo+z4qh+P/dFd0YGKvCr99//WfQ8/z/dNMUMAaxwWLoCt/umPn/ZaMLCgaJYSgEmfK4wgEFg03G5iEcmDQAAGl2d4woNRHRAAAAAElFTkSuQmCC",
-      npc_dwarf_grey_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQklEQVR4nGNgIBP8R8NYwX8vUxsUzIBFMYYiXIr/O+mbYcUYCr9+//VfRVIebhKIDRLDUJiSkoIVk60QrBgHJg0AAIrsWQuZyZ2qAAAAAElFTkSuQmCC",
-      npc_dwarf_hair_buns: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVklEQVR4nGNgIBP8R8NYwX8tRXkUzIBF8X81OZn/ilKSYBqZzYCmGCw4JTsarhDGxlD49fsvsOC8omQwRhZDUbisLBOuCIZBYhgK0RUhm4zhIRyYNAAAK2NaB/Me8/sAAAAASUVORK5CYII=",
-      npc_dwarf_purple_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8bw8D/LqYRYAxiY1P8/+TEQqyYAU3x/z2tWVgxhsKv33+BBZFNgomhKIS5DR2TrRCsGAcmDQAAxtNi2UvD/ZAAAAAASUVORK5CYII=",
-      npc_dwarf_red_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXUlEQVR4nGNgIBP8R8NYwf//DyT+/3cqhOAHElgV/y8urv///zwrCi4ursdQDJEEmYiMz7NiKpxiZvXfUEnr/7npBWAMYoPEsCqEKQLhDdUR/5uNTchXCFaMA5MGAHoVbT+3iic1AAAAAElFTkSuQmCC",
-      npc_dwarf_short_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX91DQ0UzIBF8f9trXlYMQOa4v9rGjKwYgyFX7//AgsimwQTQ1F4oKsEw40gMQyFIFOUlJVRMDY3ghXjwKQBAAoPYHs6ybo9AAAAAElFTkSuQmCC",
-      npc_farmer_gill: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWUlEQVR4nGNgIBP8R8NYwf+bW0v+b53gD8cMOBT/X2cfgYIZsChEMQmfqf/PXrr1X0Je///rLS1gDGKDxLAq/LS/E67wZF/G/2XrdmFXCFOETyFYMQ5MGgAAx9NujhmsqqEAAAAASUVORK5CYII=",
-      npc_fire_mage: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf8jtqZwvNJMH6tiFEX4FP//v5EDK8ZQ+PX7r/8WQuz/1+YFgjGIDRLDULi9LAKuCIZBYhgKJ+nJYcVYPYQDkwYAY/ZlGR1JAIkAAAAASUVORK5CYII=",
-      npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
-      npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
-      npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
-      npc_gold_guardian: Vb,
-      npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
-      npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
-      npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
-      npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
-      npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
-      npc_iron_guardian: Hb,
-      npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
-      npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
-      npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
-      npc_minotaur_warrior: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAjUlEQVR4nGNkQAX/0fiMGAyQooWVjiiq4tv3o6th+P/q9sn//z9oo+BXt0/+h9nCgmLE/VuoFvMgmHCF3DKGDIycvxmq3XzA/G137jHwcediKuwLDme4ungWXCKKgYFh3fLtDAcvQ/hMyDbt2XsBKxtF4Y8/vxn8A4wYuHmZwBjEBolhDR5Un2BVQxgAAJW+Nj/Gsfy4AAAAAElFTkSuQmCC",
-      npc_monster_hunter_lorenzo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH9NLa3/ru5eYBoZM6AphkvsrU0BY5wKv37/9d/awAauEMQGiWEoPNmaDVcEw7PigjAVIlsHw3gVIrsRm0KwYmKChyAAAIfVZAdaM2LxAAAAAElFTkSuQmCC",
-      npc_npc_pig_head: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4/3Lyjv9fe3bCJMHsl5N3YCj+/3/HfQjecAWOX2JVuOHKfwZ1U7giEBunQpB1yBinwkJta7giEBurwrOXbv3/+v0XCgaJYfU5DkwaAADzDIUDTIstKgAAAABJRU5ErkJggg==",
-      npc_painter_spencer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR42mNgIBIwovH/45JHVvj/XZc7w+/vfxme3GViYGBgYDBetAuuBqbw/+MKB6xWynYcYGBgYGCEK/z6/ReDsoYpg5OsMAMDAwPDvsdvGe7eOM3AzcmGqjDFyZPh26+fKKZ9+/mDYcPpYwwMDAyMTMT6Gq4Q3TR8wfOfyCDEDwAFFSX0ZxYXtAAAAABJRU5ErkJggg==",
-      npc_pig: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARklEQVR4nGNgIAP8x4FRwP/3x87A8ds9R+CYAU0xiiQMP1y0FlOhu7YJhkKQGFYTQSYgY5xWg0yAKYKxyXYjWDExwUMQAABoKIoUBfmEPAAAAABJRU5ErkJggg==",
-      npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
-      npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
-      npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
-      npc_portal_mage: fb,
-      npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
-      npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
-      npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
-      npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
-      npc_tentacle_guy: mb,
-      npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
-      npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
-      npc_wolf_security: Ab,
-      player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
-      portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
-      portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
-      quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
-      quest_search: wb,
-      quest_talk: Xb,
-      scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
-      scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
-      shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
-      smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
-      talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
-      tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
-      unknown: Gb,
-      watermelon: lb
+    var AP = RP(11251),
+      fP = RP(3927);
+    const sP = {
+        sprint: "joystick",
+        quickChat: "chat",
+        jump: "cluster",
+        crouch: "cluster",
+        attack: "cluster",
+        use: "cluster",
+        extra: "cluster",
+        game: "cluster",
+        zoom: "cluster",
+        drop: "cluster",
+        arrows: "hotbar",
+        inventory: "hotbar",
+        shop: "inventory",
+        bag: "inventory",
+        ...Object.fromEntries(fP.J.map((PP => [PP, "menu"])))
+      },
+      SP = PP => fP.y.filter((JP => sP[JP] === PP)),
+      GP = new Set(SP("cluster")),
+      lP = new Set(SP("inventory")),
+      wP = PP => "inventory" === PP || lP.has(PP),
+      IP = PP => {
+        const JP = sP[PP];
+        return void 0 === JP ? [] : [JP, ...IP(JP)]
+      },
+      gP = PP => [PP, ...IP(PP)],
+      jP = (PP, JP, RP) => "bag" === PP && JP ? RP("inventory") ? ["inventory"] : RP("shop") ? [PP, "shop"] : [PP] : [PP],
+      vP = (PP, JP, RP, fP) => {
+        const sP = PP => {
+          const sP = JP[PP],
+            {
+              x: SP,
+              y: GP
+            } = sP && fP(PP) ? (0, AP.G)(sP, RP) : {
+              x: 0,
+              y: 0
+            };
+          return sP && {
+            left: sP.left + SP,
+            top: sP.top + GP,
+            right: sP.right + SP,
+            bottom: sP.bottom + GP
+          }
+        };
+        return PP.flatMap((PP => {
+          const SP = JP[PP];
+          if ("inventory" !== PP || !SP || SP.right - SP.left <= RP.right - RP.left && SP.bottom - SP.top <= RP.bottom - RP.top) return [PP];
+          const [GP, lP] = [sP("shop"), sP("bag")];
+          return GP && lP && !(0, AP.o)(GP, lP, 0) ? ["shop", "bag"].filter(fP) : [PP]
+        }))
+      },
+      yP = new Map([
+        ["cluster", GP],
+        ["inventory", lP]
+      ]),
+      zP = ["cluster"],
+      pP = [...zP, ...fP.y.filter((PP => !zP.includes(PP) && !sP[PP]))],
+      xP = PP => [PP, ...SP(PP).flatMap(xP)],
+      LP = pP.flatMap(xP).map((PP => ({
+        id: PP,
+        label: `hudLayout:${PP}`,
+        ...fP.v[PP],
+        parent: sP[PP]
+      }))),
+      HP = Object.fromEntries(LP.map((PP => [PP.id, PP]))),
+      ZP = "data-hud-el";
+
+    function nP(PP, JP, RP, AP) {
+      const fP = RP(function(PP, JP) {
+          return "attack" !== PP || JP ? HP[PP].label : "hudLayout:attackContext"
+        }(PP, JP)),
+        sP = AP[PP];
+      return sP ? RP("hudLayout:slotWithKey", {
+        slot: fP,
+        key: sP
+      }) : fP
+    }
+
+    function DP(PP, JP, RP, AP) {
+      return PP.map((PP => nP(PP, JP, RP, AP))).join(", ")
+    }
+  },
+  11262: (PP, JP, RP) => {
+    RP.d(JP, {
+      A: () => lP,
+      e: () => GP,
+      i: () => sP,
+      k: () => fP,
+      l: () => SP,
+      p: () => jP,
+      t: () => wP,
+      v: () => gP,
+      w: () => IP
+    });
+    var AP = RP(3927);
+    const fP = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      sP = {
+        J: "jump",
+        C: "crouch",
+        A: "attack",
+        P: "attack",
+        U: "use",
+        X: "extra",
+        G: "game",
+        Z: "zoom",
+        D: "drop"
+      };
+
+    function SP(PP) {
+      return PP ? ["X"] : ["P", "X"]
+    }
+    const GP = Object.freeze({
+      faces: null,
+      names: Object.freeze({}),
+      shop: !0,
+      bag: !0,
+      sprint: !0,
+      items: null,
+      rowIcons: AP.J,
+      pinnedIcons: Object.freeze({
+        rightOfCamera: null,
+        leftEnd: null
+      })
+    });
+
+    function lP(PP, JP, RP) {
+      const AP = PP.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!AP) return GP;
+      const sP = {},
+        SP = {};
+      for (const GP of fP) {
+        const PP = AP.querySelector(`.TouchSlot${GP} > .TouchKey`);
+        if (PP) {
+          var lP, wP;
+          sP[GP] = PP.cloneNode(!0);
+          const JP = (null !== (lP = null === (wP = PP.querySelector(".TouchKeyLabel")) || void 0 === wP ? void 0 : wP.textContent) && void 0 !== lP ? lP : "").split(/\s+/).filter((PP => !/[\d\xd7]/.test(PP))).join(" ");
+          JP && (SP[GP] = JP)
+        }
+      }
+      const IP = JP => {
+          const RP = PP.querySelector(`.InGameUi ${JP}`);
+          return null !== RP && !RP.classList.contains("Hidden")
+        },
+        gP = [...PP.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((PP => PP.cloneNode(!0)));
+      return {
+        faces: Object.keys(sP).length > 0 ? sP : null,
+        names: SP,
+        shop: IP(".TouchInventoryKey.ShopKey"),
+        bag: IP(".TouchInventoryKey.BagKey"),
+        sprint: IP(".TouchSprintHit"),
+        items: gP.length > 0 ? gP : null,
+        rowIcons: JP,
+        pinnedIcons: RP
+      }
+    }
+
+    function wP(PP, JP) {
+      const {
+        faces: RP
+      } = PP;
+      return null === RP || fP.some((PP => sP[PP] === JP && void 0 !== RP[PP]))
+    }
+
+    function IP(PP, JP) {
+      const RP = {};
+      for (const AP of [...SP(JP), "G"]) {
+        const JP = PP.names[AP];
+        JP && (RP[sP[AP]] = JP)
+      }
+      return RP
+    }
+
+    function gP(PP, JP) {
+      const {
+        faces: RP
+      } = PP;
+      if (null === RP) return [];
+      const AP = new Set(Object.keys(RP).map((PP => sP[PP])));
+      return SP(JP).filter((PP => !AP.has(sP[PP])))
+    }
+
+    function jP(PP, JP) {
+      PP.replaceChildren(...[...JP.childNodes].map((PP => PP.cloneNode(!0))))
+    }
+  },
+  11257: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => GP,
+      h: () => IP
+    });
+    var AP = RP(11251),
+      fP = RP(11247),
+      sP = RP(3927),
+      SP = RP(3994);
+    const GP = 2,
+      lP = new Set(["effects"]),
+      wP = (PP, JP, RP) => {
+        const AP = (0, fP.m)(JP).includes(PP) ? PP : (0, fP.m)(PP).includes(JP) ? JP : null;
+        if (null === AP || "joystick" === AP || "chat" === AP) return !1;
+        const GP = AP === PP ? JP : PP;
+        if ("menu" === AP) return (0, SP.w)(GP, RP.hudElements[GP]);
+        if ("hotbar" !== AP || !(0, fP.s)(GP)) return !0;
+        if ((0, sP.P)(RP.hudElements[GP]) || (0, sP.P)(RP.hudElements.inventory)) return !1;
+        return !(RP.hudLocked.includes(GP) || RP.hudLocked.includes("inventory")) || (0, sP.O)(RP.hudElements.hotbar)
+      };
+
+    function IP(PP, JP, RP, IP) {
+      const gP = PP => (0, fP.A)(PP).some((PP => (0, sP.u)(RP.hudElements, PP) || (0, SP.u)(PP, RP, IP)));
+      if (gP(PP) || lP.has(PP)) return [];
+      const jP = PP => {
+          var JP, AP;
+          return "shop" === PP && 1 !== (null !== (JP = null === (AP = RP.hudElements.bag) || void 0 === AP ? void 0 : AP[2]) && void 0 !== JP ? JP : 1) || (0, fP.A)(PP).some((PP => void 0 !== RP.hudElements[PP]))
+        },
+        vP = fP.k.get(PP),
+        yP = JP.filter((JP => {
+          let {
+            id: RP
+          } = JP;
+          return vP ? vP.has(RP) && !gP(RP) : RP === PP
+        })),
+        zP = new Set;
+      for (const fP of JP) fP.id === PP || null !== vP && void 0 !== vP && vP.has(fP.id) || zP.has(fP.id) || gP(fP.id) || lP.has(fP.id) || yP.some((PP => {
+        let {
+          id: JP,
+          box: sP
+        } = PP;
+        return !wP(JP, fP.id, RP) && (jP(JP) || jP(fP.id)) && (0, AP.o)(sP, fP.box, GP)
+      })) && zP.add(fP.id);
+      return [...zP]
+    }
+  },
+  11013: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => fP,
+      f: () => AP
+    });
+    const AP = "controllerOpenKeyboard",
+      fP = "controllerKeyboardVisible"
+  },
+  11127: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => xP,
+      i: () => nP,
+      j: () => ZP,
+      l: () => HP,
+      m: () => DP,
+      o: () => TP
+    });
+    var AP = RP(457),
+      fP = RP(71),
+      sP = RP(1781),
+      SP = RP(1442),
+      GP = RP(23),
+      lP = RP(36),
+      wP = RP(11125);
+    const IP = "quickChatPhrases",
+      gP = "quickChatCustomPhrasesChanged",
+      jP = {
+        "quickChat:gg": "gg",
+        "quickChat:hi": "hi",
+        "quickChat:thanks": "thanks",
+        "quickChat:gl": "gl",
+        "quickChat:brb": "brb",
+        "quickChat:yes": "yes",
+        "quickChat:no": "no",
+        "quickChat:help": "help"
+      },
+      vP = PP => {
+        if ("string" !== typeof PP) return null;
+        const JP = PP.trim().slice(0, AP.Fd).trim();
+        return "" === JP || JP.startsWith("/") ? null : JP
+      },
+      yP = PP => {
+        const JP = {};
+        if (!Array.isArray(PP)) return JP;
+        for (const RP of PP) {
+          if (!Array.isArray(RP)) continue;
+          const PP = wP.d.find((PP => jP[PP] === RP[0])),
+            AP = vP(RP[1]);
+          void 0 !== PP && null !== AP && (JP[PP] = AP)
+        }
+        return JP
+      };
+    let zP = yP(lP.h.getItem(IP));
+    const pP = () => {
+      zP = yP(lP.h.getItem(IP))
+    };
+    "undefined" !== typeof window && window.addEventListener("storage", (PP => {
+      PP.key !== lP.h.userKeyToStorageKey(IP) && null !== PP.key || (pP(), GP.m.lg(gP, zP))
+    }));
+    const xP = () => zP,
+      LP = PP => {
+        zP = PP;
+        const JP = (PP => wP.d.flatMap((JP => {
+          const RP = PP[JP];
+          return void 0 === RP ? [] : [
+            [jP[JP], RP]
+          ]
+        })))(PP);
+        0 === JP.length ? lP.h.removeItem(IP) : lP.h.setItem(IP, JP), GP.m.lg(gP, PP)
+      },
+      HP = (PP, JP, RP) => {
+        const AP = vP(JP),
+          fP = {
+            ...zP
+          };
+        null === AP || AP === RP ? delete fP[PP] : fP[PP] = AP, fP[PP] !== zP[PP] && LP(fP)
+      },
+      ZP = PP => {
+        if (void 0 !== zP[PP]) {
+          const JP = {
+            ...zP
+          };
+          delete JP[PP], LP(JP)
+        }
+      },
+      nP = () => {
+        Object.keys(zP).length > 0 && LP({})
+      },
+      DP = () => (0, sP.l)(gP, zP),
+      TP = () => {
+        const {
+          t: PP
+        } = (0, SP.A)(), JP = DP();
+        return (0, fP.useMemo)((() => wP.d.map((RP => {
+          var AP;
+          return null !== (AP = JP[RP]) && void 0 !== AP ? AP : PP(RP)
+        }))), [PP, JP])
+      }
+  },
+  11125: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => sP,
+      d: () => AP,
+      f: () => fP
+    });
+    const AP = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const fP = new class {
+        constructor() {
+          this.lastSendMs = -1 / 0
+        }
+        claim(PP) {
+          return !(PP - this.lastSendMs < 2e3) && (this.lastSendMs = PP, !0)
+        }
+        nextClaimMs() {
+          return this.lastSendMs + 2e3
+        }
+      },
+      sP = (PP, JP, RP) => {
+        if (!PP.startsWith("/")) return [];
+        const AP = [];
+        for (let fP = JP.length - 1; fP >= 0 && AP.length < RP; fP--) {
+          const RP = JP[fP].trim();
+          RP.startsWith(PP) && RP !== PP && !AP.includes(RP) && AP.push(RP)
+        }
+        return AP
+      }
+  },
+  11235: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => GP,
+      h: () => lP
+    });
+    var AP = RP(16),
+      fP = RP(1637),
+      sP = RP(115);
+    const SP = {
+      blockMined: {
+        pattern: [18],
+        priority: 1,
+        minGapMs: 120
+      },
+      hitLanded: {
+        pattern: [20],
+        priority: 2,
+        minGapMs: 80
+      },
+      damageTaken: {
+        pattern: [45],
+        priority: 3,
+        minGapMs: 250
+      },
+      fishBite: {
+        pattern: null,
+        priority: 3,
+        minGapMs: 0
+      },
+      death: {
+        pattern: [60, 70, 120],
+        priority: 4,
+        minGapMs: 0
+      },
+      lockReady: {
+        pattern: [8],
+        priority: 2,
+        minGapMs: 0
+      },
+      lockLocked: {
+        pattern: [15, 50, 15],
+        priority: 2,
+        minGapMs: 0
+      },
+      autorunLedgeStop: {
+        pattern: [40],
+        priority: 3,
+        minGapMs: 0
+      },
+      badgePickedUp: {
+        pattern: [10],
+        priority: 1,
+        minGapMs: 0
+      }
     };
 
-    function sb(bb, Lb) {
-      const Qb = document.createElement("img");
-      return Qb.className = Lb, Qb.src = bb, Qb.alt = "", Qb.draggable = !1, Qb
+    function GP() {
+      return (0, sP.isMobile)() && "function" === typeof navigator.vibrate
     }
-
-    function xb(bb) {
-      return Object.hasOwn(Nb, bb) || bb.startsWith("npc_")
-    }
-
-    function zb(bb) {
-      var Lb;
-      const Qb = null !== (Lb = Nb[bb]) && void 0 !== Lb ? Lb : bb.startsWith("npc_") ? Sb : Gb;
-      if ("portal" !== bb) return sb(Qb, "SkyblockMapIcon");
-      const Yb = document.createElement("span");
-      Yb.className = "SkyblockMapIcon Portal";
-      const Vb = document.createElement("span");
-      return Vb.className = "SkyblockMapIconTint", Vb.style.maskImage = Vb.style.webkitMaskImage = `url("${Fb}")`, Yb.append(sb(Qb, "SkyblockMapIconLayer"), Vb, sb(Fb, "SkyblockMapIconLayer SkyblockMapIconShade")), Yb
-    }
+    const lP = new class {
+      constructor(PP) {
+        this.deps = PP, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+      }
+      play(PP, JP) {
+        var RP;
+        if (!this.deps.enabled()) return;
+        const AP = SP[PP],
+          fP = null !== JP && void 0 !== JP ? JP : AP.pattern;
+        if (null === fP) return void console.warn("No vibration pattern for", PP);
+        const sP = this.deps.now();
+        sP - this.lastAnyAt < 40 && AP.priority < this.playingPriority || sP - (null !== (RP = this.lastAt.get(PP)) && void 0 !== RP ? RP : -1 / 0) < AP.minGapMs || sP < this.playingUntil && AP.priority < this.playingPriority || (this.lastAt.set(PP, sP), this.lastAnyAt = sP, this.playingUntil = sP + fP.reduce(((PP, JP) => PP + JP), 0), this.playingPriority = AP.priority, this.deps.vibrate(fP))
+      }
+    }({
+      vibrate: PP => {
+        navigator.vibrate([...PP])
+      },
+      now: () => performance.now(),
+      enabled: () => GP() && AP.e.get("isTouchScreen") && AP.e.get("clientEscMenuOptions").vibration && !(0, fP.d)()
+    })
   },
-  42176: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Yb,
-      e: () => Hb
+  11227: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => fP,
+      f: () => SP,
+      g: () => GP,
+      k: () => lP
     });
-    const Yb = 1 / .6,
-      Vb = {
-        kind: "smokePuff"
-      };
-    class Hb {
-      constructor(bb, Lb, Qb) {
-        this.style = bb, this.capacity = Lb, this.half = Qb, this.particles = null, this.lastFrame = -1, this.hidden = !1
-      }
-      emit(bb, Lb, Qb) {
-        let Hb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        return Qb !== this.lastFrame && (this.lastFrame = Qb, this.hidden || (this.particles || (this.particles = bb.createParticles(function(bb, Lb) {
-          var Qb;
-          const [
-            [Hb, Sb, rb],
-            [fb, mb, Ab]
-          ] = bb.colours, [Fb, wb] = "number" === typeof bb.alpha ? [bb.alpha, bb.alpha] : bb.alpha;
-          return {
-            texture: null !== (Qb = bb.texture) && void 0 !== Qb ? Qb : bb.soft ? Vb : "square_particle",
-            capacity: Lb,
-            minLifeTime: bb.life[0] / Yb,
-            maxLifeTime: bb.life[1] / Yb,
-            minEmitPower: bb.power[0] * Yb,
-            maxEmitPower: bb.power[1] * Yb,
-            minSize: bb.size[0],
-            maxSize: bb.size[1],
-            emitRate: 0,
-            gravity: [0, bb.lift * Yb * Yb, 0],
-            dir1: [-bb.spread, 1, -bb.spread],
-            dir2: [bb.spread, 1, bb.spread],
-            colorGradients: [{
-              timeFraction: 0,
-              minColor: [Hb, Sb, rb, Fb],
-              maxColor: [fb, mb, Ab, wb]
-            }, {
-              timeFraction: 1,
-              minColor: [Hb, Sb, rb, 0],
-              maxColor: [fb, mb, Ab, 0]
-            }],
-            blendMode: bb.blendMode
-          }
-        }(this.style, this.capacity), {
-          pos: Lb,
-          half: this.half
-        })), this.particles.moveTo(Lb, this.half), this.particles.emit(Hb)), !0)
-      }
-      hide() {
-        this.hidden = !0, this.dispose()
-      }
-      dispose() {
-        var bb;
-        null === (bb = this.particles) || void 0 === bb || bb.stop(), this.particles = null
-      }
-    }
-  },
-  42323: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Hb
-    });
-    var Yb = Qb(4801),
-      Vb = Qb(1477);
+    var AP = RP(23);
+    const fP = "touchSprintChanged";
+    let sP = !0;
 
-    function Hb(bb, Lb, Qb) {
-      const {
-        t: Hb
-      } = (0, Vb.F)();
-      (0, Yb.b)(15e3, Qb);
-      const Sb = Math.ceil((Lb - Date.now()) / 6e4);
-      return Sb <= 0 ? Hb(bb.rotatesSoon) : Sb < 60 ? Hb(bb.rotatesMinutes, {
-        minutes: String(Sb)
-      }) : Hb(bb.rotatesHours, {
-        hours: String(Math.floor(Sb / 60)),
-        minutes: String(Sb % 60)
-      })
-    }
-  },
-  42331: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Vb
-    });
-    var Yb = Qb(39763);
-
-    function Vb(bb, Lb) {
-      bb.playSound(Lb, (0, Yb.e)("rpgHandleSmallLeather"), 1, 1), bb.playSound(Lb, "chestOpen", .6, 1)
-    }
-  },
-  42297: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => rb
-    });
-    var Yb = Qb(73),
-      Vb = Qb(42301);
-    const Hb = 4,
-      Sb = .0015;
-
-    function rb(bb, Lb, Qb, rb) {
-      const [fb, mb] = (0, Yb.useState)(Vb.g);
-      (0, Yb.useEffect)((() => {
-        mb(Vb.g)
-      }), [Qb]), (0, Yb.useEffect)((() => {
-        const Qb = bb.current;
-        if (!Lb || !Qb) return;
-        const Yb = () => (0, Vb.j)(Qb.clientWidth, Qb.clientHeight, rb),
-          fb = bb => {
-            const Lb = Qb.getBoundingClientRect();
-            return {
-              x: (bb.clientX - Lb.left) / Lb.width,
-              y: (bb.clientY - Lb.top) / Lb.height
-            }
-          },
-          Ab = new Map;
-        let Fb = {
-            x: 0,
-            y: 0
-          },
-          wb = !1,
-          Xb = 0;
-        const Gb = bb => {
-            bb.preventDefault();
-            const Lb = bb.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * bb.deltaY : bb.deltaY,
-              Qb = fb(bb);
-            mb((bb => (0, Vb.q)(bb, Math.exp(-Lb * Sb), Qb.x, Qb.y, Yb())))
-          },
-          Tb = bb => {
-            "mouse" === bb.pointerType && 0 !== bb.button || (Ab.set(bb.pointerId, fb(bb)), 1 === Ab.size && (Fb = {
-              x: bb.clientX,
-              y: bb.clientY
-            }, wb = !1), Xb = 0)
-          },
-          kb = bb => {
-            const Lb = Ab.get(bb.pointerId);
-            if (!Lb) return;
-            const Sb = fb(bb);
-            if (Ab.set(bb.pointerId, Sb), 2 === Ab.size) {
-              const [bb, Lb] = [...Ab.values()], Qb = Math.hypot(bb.x - Lb.x, bb.y - Lb.y);
-              if (Xb > 0) {
-                const Hb = Qb / Xb;
-                mb((Qb => (0, Vb.q)(Qb, Hb, (bb.x + Lb.x) / 2, (bb.y + Lb.y) / 2, Yb())))
-              }
-              return Xb = Qb, void(wb = !0)
-            }!wb && Math.hypot(bb.clientX - Fb.x, bb.clientY - Fb.y) < Hb || (wb || (wb = !0, Qb.setPointerCapture(bb.pointerId)), mb((bb => (0, Vb.m)(bb, Sb.x - Lb.x, Sb.y - Lb.y, Yb()))))
-          },
-          ib = bb => {
-            Ab.delete(bb.pointerId), Xb = 0
-          },
-          ab = bb => {
-            wb && (bb.stopPropagation(), bb.preventDefault(), wb = !1)
-          },
-          lb = new ResizeObserver((() => {
-            mb((bb => (0, Vb.k)(bb, Yb())))
-          }));
-        return lb.observe(Qb), Qb.addEventListener("wheel", Gb, {
-          passive: !1
-        }), Qb.addEventListener("pointerdown", Tb), Qb.addEventListener("pointermove", kb), Qb.addEventListener("pointerup", ib), Qb.addEventListener("pointercancel", ib), Qb.addEventListener("click", ab, !0), () => {
-          lb.disconnect(), Qb.removeEventListener("wheel", Gb), Qb.removeEventListener("pointerdown", Tb), Qb.removeEventListener("pointermove", kb), Qb.removeEventListener("pointerup", ib), Qb.removeEventListener("pointercancel", ib), Qb.removeEventListener("click", ab, !0)
-        }
-      }), [bb, Lb, Qb, rb]);
-      return {
-        view: fb,
-        zoomBy: Lb => {
-          const Qb = bb.current;
-          Qb && mb((bb => (0, Vb.q)(bb, Lb, .5, .5, (0, Vb.j)(Qb.clientWidth, Qb.clientHeight, rb))))
-        }
-      }
-    }
-  },
-  39712: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      f: () => Hb
-    });
-    var Yb = Qb(73);
-    class Vb {
-      constructor() {
-        this.value = null, this.listeners = new Set
-      }
-      set(bb) {
-        if (bb !== this.value) {
-          this.value = bb;
-          for (const bb of this.listeners) bb()
-        }
-      }
-      claim(bb) {
-        return this.set(bb), () => {
-          this.value === bb && this.set(null)
-        }
-      }
-      get() {
-        return this.value
-      }
-      subscribe(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
-        }
-      }
+    function SP() {
+      return sP
     }
 
-    function Hb(bb) {
-      const [Lb, Qb] = (0, Yb.useState)((() => bb.get()));
-      return (0, Yb.useEffect)((() => (Qb(bb.get()), bb.subscribe((() => {
-        Qb(bb.get())
-      })))), [bb]), Lb
+    function GP(PP) {
+      PP !== sP && (sP = PP, AP.m.lg(fP, PP))
     }
-  },
-  36869: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => Vb,
-      i: () => Sb
-    });
-    const Yb = [{
-      threshold: 10n ** 180n,
-      suffix: "NoQig"
-    }, {
-      threshold: 10n ** 177n,
-      suffix: "OcQig"
-    }, {
-      threshold: 10n ** 174n,
-      suffix: "SpQig"
-    }, {
-      threshold: 10n ** 171n,
-      suffix: "SQig"
-    }, {
-      threshold: 10n ** 168n,
-      suffix: "QiQig"
-    }, {
-      threshold: 10n ** 165n,
-      suffix: "QaQig"
-    }, {
-      threshold: 10n ** 162n,
-      suffix: "TQig"
-    }, {
-      threshold: 10n ** 159n,
-      suffix: "DQig"
-    }, {
-      threshold: 10n ** 156n,
-      suffix: "UQig"
-    }, {
-      threshold: 10n ** 153n,
-      suffix: "Qig"
-    }, {
-      threshold: 10n ** 150n,
-      suffix: "NoQag"
-    }, {
-      threshold: 10n ** 147n,
-      suffix: "OcQag"
-    }, {
-      threshold: 10n ** 144n,
-      suffix: "SpQag"
-    }, {
-      threshold: 10n ** 141n,
-      suffix: "SQag"
-    }, {
-      threshold: 10n ** 138n,
-      suffix: "QiQag"
-    }, {
-      threshold: 10n ** 135n,
-      suffix: "QaQag"
-    }, {
-      threshold: 10n ** 132n,
-      suffix: "TQag"
-    }, {
-      threshold: 10n ** 129n,
-      suffix: "DQag"
-    }, {
-      threshold: 10n ** 126n,
-      suffix: "UQag"
-    }, {
-      threshold: 10n ** 123n,
-      suffix: "Qag"
-    }, {
-      threshold: 10n ** 120n,
-      suffix: "NoTg"
-    }, {
-      threshold: 10n ** 117n,
-      suffix: "OcTg"
-    }, {
-      threshold: 10n ** 114n,
-      suffix: "SpTg"
-    }, {
-      threshold: 10n ** 111n,
-      suffix: "STg"
-    }, {
-      threshold: 10n ** 108n,
-      suffix: "QiTg"
-    }, {
-      threshold: 10n ** 105n,
-      suffix: "QaTg"
-    }, {
-      threshold: 10n ** 102n,
-      suffix: "TTg"
-    }, {
-      threshold: 10n ** 99n,
-      suffix: "DTg"
-    }, {
-      threshold: 10n ** 96n,
-      suffix: "UTg"
-    }, {
-      threshold: 10n ** 93n,
-      suffix: "Tg"
-    }, {
-      threshold: 10n ** 90n,
-      suffix: "NoVg"
-    }, {
-      threshold: 10n ** 87n,
-      suffix: "OcVg"
-    }, {
-      threshold: 10n ** 84n,
-      suffix: "SpVg"
-    }, {
-      threshold: 10n ** 81n,
-      suffix: "SVg"
-    }, {
-      threshold: 10n ** 78n,
-      suffix: "QiVg"
-    }, {
-      threshold: 10n ** 75n,
-      suffix: "QaVg"
-    }, {
-      threshold: 10n ** 72n,
-      suffix: "TVg"
-    }, {
-      threshold: 10n ** 69n,
-      suffix: "DVg"
-    }, {
-      threshold: 10n ** 66n,
-      suffix: "UVg"
-    }, {
-      threshold: 10n ** 63n,
-      suffix: "Vg"
-    }, {
-      threshold: 10n ** 60n,
-      suffix: "NoD"
-    }, {
-      threshold: 10n ** 57n,
-      suffix: "OcD"
-    }, {
-      threshold: 10n ** 54n,
-      suffix: "SpD"
-    }, {
-      threshold: 10n ** 51n,
-      suffix: "SD"
-    }, {
-      threshold: 10n ** 48n,
-      suffix: "QiD"
-    }, {
-      threshold: 10n ** 45n,
-      suffix: "QaD"
-    }, {
-      threshold: 10n ** 42n,
-      suffix: "TD"
-    }, {
-      threshold: 10n ** 39n,
-      suffix: "DD"
-    }, {
-      threshold: 10n ** 36n,
-      suffix: "UD"
-    }, {
-      threshold: 10n ** 33n,
-      suffix: "D"
-    }, {
-      threshold: 10n ** 30n,
-      suffix: "No"
-    }, {
-      threshold: 10n ** 27n,
-      suffix: "Oc"
-    }, {
-      threshold: 10n ** 24n,
-      suffix: "Sep"
-    }, {
-      threshold: 10n ** 21n,
-      suffix: "S"
-    }, {
-      threshold: 10n ** 18n,
-      suffix: "Qi"
-    }, {
-      threshold: 10n ** 15n,
-      suffix: "Qa"
-    }, {
-      threshold: 10n ** 12n,
-      suffix: "T"
-    }, {
-      threshold: 10n ** 9n,
-      suffix: "B"
-    }, {
-      threshold: 10n ** 6n,
-      suffix: "M"
-    }, {
-      threshold: 1000n,
-      suffix: "K"
-    }];
 
-    function Vb(bb) {
-      let Lb, Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof bb) {
-        if (!Number.isFinite(bb)) return "0";
-        if (Math.abs(bb) < 100) {
-          const Lb = bb < 0 ? "-" : "",
-            Qb = Math.abs(bb);
-          return Qb >= 10 ? `${Lb}${Qb.toFixed(1).replace(/\.0$/,"")}` : `${Lb}${Qb.toFixed(2).replace(/\.?0+$/,"")}`
-        }
-        Lb = BigInt(Math.floor(bb))
-      } else Lb = bb;
-      const Vb = Lb < 0n ? -Lb : Lb,
-        Hb = Lb < 0n ? "-" : "",
-        Sb = Vb.toString();
-      if (Sb.length <= Qb) return `${Hb}${Sb}`;
-      const rb = 3 * Math.floor((Sb.length - 1) / 3);
-      if (rb < 3) return `${Hb}${Sb}`;
-      if (rb > 3 * Yb.length) {
-        const bb = Sb[0],
-          Lb = Sb.slice(1, 3).replace(/0+$/, "");
-        return `${Hb}${Lb?`${bb}.${Lb}`:bb}e${Sb.length-1}`
-      }
-      const {
-        threshold: fb,
-        suffix: mb
-      } = Yb[Yb.length - rb / 3], Ab = Vb / fb, Fb = Number(1000n * (Vb % fb) / fb), wb = Number(Ab) + Fb / 1e3;
-      let Xb;
-      return Xb = wb >= 100 ? Math.floor(wb).toString() : wb >= 10 ? wb.toFixed(1).replace(/\.0$/, "") : wb.toFixed(2).replace(/\.?0+$/, ""), `${Hb}${Xb}${mb}`
+    function lP(PP, JP) {
+      return null !== PP && null !== JP && PP > JP
     }
-    const Hb = Yb.map((bb => {
-      let {
-        threshold: Lb,
-        suffix: Qb
-      } = bb;
-      return {
-        threshold: Number(Lb),
-        suffix: Qb
-      }
-    })).filter((bb => {
-      let {
-        threshold: Lb
-      } = bb;
-      return Number.isFinite(Lb)
-    }));
+  },
+  11119: (PP, JP, RP) => {
+    function AP(PP, JP) {
+      return !PP.hidden && (JP || !PP.isRewardedAd)
+    }
 
-    function Sb(bb) {
-      const Lb = Math.abs(bb),
-        Qb = bb < 0 ? "-" : "";
-      for (const {
-          threshold: Yb,
-          suffix: Vb
-        }
-        of Hb)
-        if (Lb >= Yb) {
-          const bb = Lb / Yb;
-          if (bb >= 1e3) return `${Qb}${Lb.toExponential(2).replace("e+","e")}`;
-          let Hb;
-          return Hb = bb >= 100 ? Math.floor(bb).toString() : bb >= 10 ? bb.toFixed(1).replace(/\.0$/, "") : bb.toFixed(2).replace(/\.?0+$/, ""), `${Qb}${Hb}${Vb}`
-        } return `${Qb}${Lb}`
+    function fP(PP) {
+      return "object" === typeof PP ? PP.option : PP
     }
-  },
-  20521: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
-  },
-  22596: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
-  },
-  24969: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
-  },
-  26632: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
-  },
-  28328: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
-  },
-  28341: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
-  },
-  42189: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
-  },
-  42197: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
-  },
-  42201: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
-  },
-  42204: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
+
+    function sP(PP, JP) {
+      var RP;
+      if ("dropdown" === (null === (RP = PP.userInput) || void 0 === RP ? void 0 : RP.type) && "object" === typeof PP.userInput.dropdownOptions[0]) {
+        for (const RP of PP.userInput.dropdownOptions)
+          if (fP(RP) === JP) return "object" === typeof RP ? RP.cost : PP.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", PP, "input:", JP)
+      }
+      return PP.cost
+    }
+
+    function SP(PP, JP, RP) {
+      var AP;
+      const fP = null !== (AP = RP.excludedPlayers) && void 0 !== AP ? AP : [JP];
+      return PP.filter((PP => !fP.includes(PP)))
+    }
+    RP.d(JP, {
+      b: () => sP,
+      f: () => fP,
+      g: () => SP,
+      i: () => AP
+    })
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

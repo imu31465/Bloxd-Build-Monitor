@@ -3593,6 +3593,27 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   -moz-appearance: textfield
 }
 
+.AboveAdLayer {
+  left: 0;
+  position: fixed;
+  top: 0;
+  z-index: 2147483647
+}
+
+.AboveAdLayer .MiddleScreenPopupBackground {
+  pointer-events: none
+}
+
+.AboveAdLayer .MiddleScreenPopup {
+  pointer-events: auto
+}
+
+.AdLayerShield {
+  inset: 0;
+  position: fixed;
+  z-index: 2147483647
+}
+
 .RewardedCountdownFallback {
   align-items: center;
   display: flex;
@@ -9277,6 +9298,13 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
   width: min(26rem, 100%)
 }
 
+.Store.StoreDailyDropOnly .StoreAppUpdateLine {
+  align-self: center;
+  color: #cfcfcf;
+  margin-top: .8rem;
+  text-align: center
+}
+
 .StorePackGrid {
   grid-gap: var(--storeGap);
   display: grid;
@@ -10268,7 +10296,7 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 .MiddleScreenPopupBackground .MiddleScreenPopup.PremiumCurrencyPurchasePopup {
   box-sizing: border-box;
   max-height: 100%;
-  overflow-y: auto
+  overflow: hidden auto
 }
 
 @media(orientation:portrait)and (max-width:600px) {
@@ -10533,6 +10561,48 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   max-width: none
 }
 
+.PremiumCurrencyPurchase.BuyOrGift .PremiumCurrencyPurchaseButtons.BuyOrGiftButtonsWithAfter {
+  flex-wrap: wrap
+}
+
+.PremiumCurrencyPurchase.BuyOrGift .PremiumCurrencyPurchaseButtons.BuyOrGiftButtonsWithAfter>.TextLinkButton.BuyOrGiftLevelGift {
+  flex: 1 1 100%;
+  margin-top: -.2rem;
+  order: 1
+}
+
+.PremiumCurrencyPurchase.BuyOrGift .TextLinkButton.BuyOrGiftLevelGift {
+  align-self: center;
+  color: #a4a4a4;
+  font-size: max(1.15rem, 12px);
+  font-weight: 400;
+  text-decoration: none
+}
+
+@media(hover:hover) {
+  .PremiumCurrencyPurchase.BuyOrGift .TextLinkButton.BuyOrGiftLevelGift:hover {
+    color: #cfcfcf;
+    text-decoration: underline
+  }
+}
+
+.PremiumCurrencyPurchase.BuyOrGift .TextLinkButton.BuyOrGiftLevelGift.pad-focused {
+  color: #cfcfcf;
+  text-decoration: underline
+}
+
+@media(hover:none) {
+  .PremiumCurrencyPurchase.BuyOrGift .TextLinkButton.BuyOrGiftLevelGift:active {
+    color: #cfcfcf;
+    text-decoration: underline
+  }
+}
+
+.PremiumCurrencyPurchase.BuyOrGift .TextLinkButton.BuyOrGiftLevelGift:disabled {
+  color: #838383;
+  text-decoration: none
+}
+
 .PremiumCurrencyPurchase.BuyOrGift .BuyOrGiftBlocked,
 .PremiumCurrencyPurchase.BuyOrGift .BuyOrGiftError {
   font-size: 1.4rem;
@@ -10631,6 +10701,16 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 
   .PremiumCurrencyPurchase.BuyOrGift .BuyOrGiftSubscribe .PremiumCurrencyPurchaseButtons>* {
     flex: 0 0 auto
+  }
+}
+
+.PremiumCurrencyPurchase.BuyOrGift.BuyOrGiftWithLevelGift .StoreRecipientStrip.BuyOrGiftStrip .StoreRecipientPopover {
+  scroll-margin-bottom: calc(10rem + 44px)
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .PremiumCurrencyPurchase.BuyOrGift.BuyOrGiftWithLevelGift .StoreRecipientStrip.BuyOrGiftStrip .StoreRecipientPopover {
+    scroll-margin-bottom: calc(13rem + 44px)
   }
 }
 
@@ -13788,6 +13868,96 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   font-size: .8em
 }
 
+.PremiumCurrencyPurchase .PremiumCurrencyPurchaseIcon.SeasonPassSkipCardIcon {
+  align-items: center;
+  background: radial-gradient(circle closest-side, #785b1b, #394980);
+  font-size: 3.5rem
+}
+
+.PremiumCurrencyPurchase .PremiumCurrencyPurchaseIcon.SeasonPassSkipCardIcon .SeasonPassRewardIcon {
+  align-items: center;
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  width: 100%
+}
+
+.PremiumCurrencyPurchase .PremiumCurrencyPurchaseIcon.SeasonPassSkipCardIcon .SeasonPassRewardIcon .SeasonPassRewardIconPreview {
+  height: 80%;
+  object-fit: contain;
+  width: 80%
+}
+
+.PremiumCurrencyPurchase.SeasonPassSkipGift .SeasonPassSkipGiftChoices {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem
+}
+
+.PremiumCurrencyPurchase.SeasonPassSkipGift .SeasonPassSkipGiftChoices:empty {
+  display: none
+}
+
+.PremiumCurrencyPurchase.SeasonPassSkipGift .SeasonPassSkipGiftStepper {
+  display: flex;
+  flex-shrink: 0;
+  gap: .4rem
+}
+
+.PremiumCurrencyPurchase.SeasonPassSkipGift .SeasonPassSkipGiftStep {
+  font-size: 1.3rem;
+  height: 3.2rem;
+  padding: 0;
+  width: 3.2rem
+}
+
+@media(pointer:coarse) {
+  .PremiumCurrencyPurchase.SeasonPassSkipGift .SeasonPassSkipGiftStep {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.PremiumCurrencyPurchasePopup.SeasonPassSkipGiftPopup {
+    display: flex;
+    flex-direction: column;
+    overflow-y: hidden
+  }
+
+  .MiddleScreenPopupBackground .MiddleScreenPopup.PremiumCurrencyPurchasePopup.SeasonPassSkipGiftPopup>.PremiumCurrencyPurchase.SeasonPassSkipGift {
+    flex: 0 1 auto;
+    min-height: 0;
+    overflow: hidden auto
+  }
+
+  .MiddleScreenPopupBackground .MiddleScreenPopup.PremiumCurrencyPurchasePopup.SeasonPassSkipGiftPopup>.PremiumCurrencyPurchase.SeasonPassSkipGift>* {
+    flex-shrink: 0
+  }
+
+  .MiddleScreenPopupBackground .MiddleScreenPopup.PremiumCurrencyPurchasePopup.SeasonPassSkipGiftPopup>.PremiumCurrencyPurchase.SeasonPassSkipGift>.SeasonPassSkipGiftChoices {
+    flex: 0 1 auto;
+    min-height: 0;
+    overflow: hidden auto
+  }
+
+  .MiddleScreenPopupBackground .MiddleScreenPopup.PremiumCurrencyPurchasePopup.SeasonPassSkipGiftPopup>.PremiumCurrencyPurchase.SeasonPassSkipGift>.SeasonPassSkipGiftChoices.SeasonPassSkipGiftChoicesPicks {
+    min-height: 8rem
+  }
+
+  .MiddleScreenPopupBackground .MiddleScreenPopup.PremiumCurrencyPurchasePopup.SeasonPassSkipGiftPopup>.PremiumCurrencyPurchase.SeasonPassSkipGift>.PremiumCurrencyPurchaseButtons {
+    background: none;
+    margin: .4rem 0 0;
+    padding: 0;
+    position: static
+  }
+
+  .MiddleScreenPopupBackground .MiddleScreenPopup.PremiumCurrencyPurchasePopup.SeasonPassSkipGiftPopup>.PremiumCurrencyPurchase.SeasonPassSkipGift .StoreRecipientPopover {
+    scroll-margin-bottom: 0
+  }
+}
+
 .SocialBarContainer {
   --collapsed-width: 5rem;
   --docked-width: 19rem;
@@ -14956,8 +15126,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 
 @media(pointer:coarse) {
 
-  .PlayerRows .SocialBarFriendsLazy .LazyLoadedItemWrapper,
-  .PlayerRows .SocialMenuFriendsLazy .LazyLoadedItemWrapper,
   .PlayerRows .SocialMenuRecentPlayersLazy .LazyLoadedItemWrapper,
   .PlayerRows .SocialMenuRequestsLazy .LazyLoadedItemWrapper {
     min-height: 44px
@@ -14970,14 +15138,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   justify-content: flex-start;
   min-width: 0;
   width: 100%
-}
-
-@media(pointer:coarse) {
-  .PlayerRows .PlayerRow {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
 }
 
 .PlayerRows .PlayerRow .ProfilePreview {
@@ -15030,7 +15190,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 @media(pointer:coarse) {
   .PlayerRows .PlayerRow .PlayerRowActions .JoinFriendButton {
     box-sizing: border-box;
-    min-height: 44px;
     min-width: 44px
   }
 }

@@ -1,884 +1,624 @@
 export const id = 327;
 export const ids = [327];
 export const modules = {
-  44450: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => wb
+  44792: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => SP,
+      e: () => GP
     });
-    var Yb = Qb(44185),
-      Vb = Qb(44189),
-      Hb = Qb(40628),
-      Sb = Qb(40749),
-      rb = Qb(44415),
-      fb = Qb(44326),
-      mb = Qb(40674),
-      Ab = Qb(44395),
-      Fb = Qb(44202);
-    let wb = (() => {
-      var bb, Lb;
-      let Qb, wb, Xb, Gb, Tb, kb, ib, ab, lb, Nb, sb, xb, zb, Pb = rb.d,
-        gb = [],
-        Jb = [],
-        eb = [],
-        Kb = [],
-        pb = [],
-        Mb = [],
-        ob = [],
-        jb = [],
-        Ib = [],
-        Eb = [],
-        Ob = [],
-        Bb = [],
-        hb = [],
-        tb = [],
-        Cb = [],
-        qb = [],
-        ub = [],
-        cb = [],
-        yb = [],
-        Wb = [],
-        Db = [];
-      return bb = class extends Pb {
-        get range() {
-          return this._range
+    var AP = RP(42702),
+      fP = RP(44574),
+      sP = RP(44764),
+      SP = {};
+    class GP {
+      constructor(PP) {
+        this.attachedToElement = !1, this.attached = {}, this.camera = PP, this.checkInputs = () => {}
+      }
+      add(PP) {
+        const JP = PP.getSimpleName();
+        this.attached[JP] ? AP.e.Warn("camera input of type " + JP + " already exists on camera") : (this.attached[JP] = PP, PP.camera = this.camera, PP.checkInputs && (this.checkInputs = this._addCheckInputs(PP.checkInputs.bind(PP))), this.attachedToElement && PP.attachControl(this.noPreventDefault))
+      }
+      remove(PP) {
+        for (const JP in this.attached) {
+          const RP = this.attached[JP];
+          if (RP === PP) return RP.detachControl(), RP.camera = null, delete this.attached[JP], void this.rebuildInputCheck()
         }
-        set range(bb) {
-          this._range = bb, this._inverseSquaredRange = 1 / (this.range * this.range)
+      }
+      removeByType(PP) {
+        for (const JP in this.attached) {
+          const RP = this.attached[JP];
+          RP.getClassName() === PP && (RP.detachControl(), RP.camera = null, delete this.attached[JP], this.rebuildInputCheck())
         }
-        get intensityMode() {
-          return this._intensityMode
+      }
+      _addCheckInputs(PP) {
+        const JP = this.checkInputs;
+        return () => {
+          JP(), PP()
         }
-        set intensityMode(bb) {
-          this._intensityMode = bb, this._computePhotometricScale()
+      }
+      attachInput(PP) {
+        this.attachedToElement && PP.attachControl(this.noPreventDefault)
+      }
+      attachElement() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (!this.attachedToElement) {
+          PP = !sP.e.ForceAttachControlToAlwaysPreventDefault && PP, this.attachedToElement = !0, this.noPreventDefault = PP;
+          for (const JP in this.attached) this.attached[JP].attachControl(PP)
         }
-        get radius() {
-          return this._radius
+      }
+      detachElement() {
+        let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        for (const JP in this.attached) this.attached[JP].detachControl(), PP && (this.attached[JP].camera = null);
+        this.attachedToElement = !1
+      }
+      rebuildInputCheck() {
+        this.checkInputs = () => {};
+        for (const PP in this.attached) {
+          const JP = this.attached[PP];
+          JP.checkInputs && (this.checkInputs = this._addCheckInputs(JP.checkInputs.bind(JP)))
         }
-        set radius(bb) {
-          this._radius = bb, this._computePhotometricScale()
+      }
+      clear() {
+        this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
+      }
+      serialize(PP) {
+        const JP = {};
+        for (const RP in this.attached) {
+          const PP = this.attached[RP],
+            AP = fP.d.Serialize(PP);
+          JP[PP.getClassName()] = AP
         }
-        get renderPriority() {
-          return (0, Yb.e)(this, Lb, "f")
-        }
-        set renderPriority(bb) {
-          (0, Yb.g)(this, Lb, bb, "f")
-        }
-        get shadowEnabled() {
-          return this._shadowEnabled
-        }
-        set shadowEnabled(bb) {
-          this._shadowEnabled !== bb && (this._shadowEnabled = bb, this._markMeshesAsLightDirty())
-        }
-        get includedOnlyMeshes() {
-          return this._includedOnlyMeshes
-        }
-        set includedOnlyMeshes(bb) {
-          this._includedOnlyMeshes = bb, this._hookArrayForIncludedOnly(bb)
-        }
-        get excludedMeshes() {
-          return this._excludedMeshes
-        }
-        set excludedMeshes(bb) {
-          this._excludedMeshes = bb, this._hookArrayForExcluded(bb)
-        }
-        get excludeWithLayerMask() {
-          return this._excludeWithLayerMask
-        }
-        set excludeWithLayerMask(bb) {
-          this._excludeWithLayerMask = bb, this._resyncMeshes()
-        }
-        get includeOnlyWithLayerMask() {
-          return this._includeOnlyWithLayerMask
-        }
-        set includeOnlyWithLayerMask(bb) {
-          this._includeOnlyWithLayerMask = bb, this._resyncMeshes()
-        }
-        get lightmapMode() {
-          return this._lightmapMode
-        }
-        set lightmapMode(bb) {
-          this._lightmapMode !== bb && (this._lightmapMode = bb, this._markMeshesAsLightDirty())
-        }
-        getViewMatrix(bb) {
-          return null
-        }
-        getProjectionMatrix(bb, Lb) {
-          return null
-        }
-        constructor(Qb, Vb, Hb) {
-          super(Qb, Vb, !1), this.diffuse = ((0, Yb.l)(this, gb), (0, Yb.l)(this, Jb, new Sb.c(1, 1, 1))), this.specular = ((0, Yb.l)(this, eb), (0, Yb.l)(this, Kb, new Sb.c(1, 1, 1))), this.falloffType = ((0, Yb.l)(this, pb), (0, Yb.l)(this, Mb, bb.FALLOFF_DEFAULT)), this.intensity = ((0, Yb.l)(this, ob), (0, Yb.l)(this, jb, 1)), this._range = ((0, Yb.l)(this, Ib), Number.MAX_VALUE), this._inverseSquaredRange = 0, this._photometricScale = 1, this._intensityMode = bb.INTENSITYMODE_AUTOMATIC, this._radius = 1e-5, this._renderPriority = (0, Yb.l)(this, Eb, void 0), Lb.set(this, ((0, Yb.l)(this, Ob), (0, Yb.l)(this, Bb, 0))), this._shadowEnabled = ((0, Yb.l)(this, hb), (0, Yb.l)(this, tb, !0)), this._includedOnlyMeshes = (0, Yb.l)(this, Cb), this._excludeWithLayerMask = (0, Yb.l)(this, qb, 0), this._includeOnlyWithLayerMask = ((0, Yb.l)(this, ub), (0, Yb.l)(this, cb, 0)), this._lightmapMode = ((0, Yb.l)(this, yb), (0, Yb.l)(this, Wb, 0)), this._shadowGenerators = ((0, Yb.l)(this, Db), null), this._excludedMeshesIds = new Array, this._includedOnlyMeshesIds = new Array, this._currentViewDepth = 0, this._clusteredContainer = null, this._isLight = !0, Hb || this.N_().addLight(this), this._uniformBuffer = new fb.b(this.N_().MG(), void 0, void 0, Qb), this._buildUniformLayout(), this.includedOnlyMeshes = [], this.excludedMeshes = [], Hb || this._resyncMeshes()
-        }
-        transferTexturesToEffect(bb, Lb) {
-          return this
-        }
-        _bindLight(bb, Lb, Qb, Yb) {
-          let Vb = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-          const Hb = bb.toString();
-          let rb = !1;
-          if (this._uniformBuffer.bindToEffect(Qb, "Light" + Hb), this._renderId !== Lb.getRenderId() || this._lastUseSpecular !== Yb || !this._uniformBuffer.useUbo) {
-            this._renderId = Lb.getRenderId(), this._lastUseSpecular = Yb;
-            const bb = this.getScaledIntensity();
-            this.transferToEffect(Qb, Hb), this.diffuse.scaleToRef(bb, Sb.l.Color3[0]), this._uniformBuffer.updateColor4("vLightDiffuse", Sb.l.Color3[0], this.range, Hb), Yb && (this.specular.scaleToRef(bb, Sb.l.Color3[1]), this._uniformBuffer.updateColor4("vLightSpecular", Sb.l.Color3[1], this.radius, Hb)), rb = !0
+        PP.inputsmgr = JP
+      }
+      parse(PP) {
+        const JP = PP.inputsmgr;
+        if (JP) {
+          this.clear();
+          for (const PP in JP) {
+            const RP = SP[PP];
+            if (RP) {
+              const AP = JP[PP],
+                sP = fP.d.Parse((() => new RP), AP, null);
+              this.add(sP)
+            }
           }
-          if (this.transferTexturesToEffect(Qb, Hb), Lb.shadowsEnabled && this.shadowEnabled && Vb) {
-            const bb = this.getShadowGenerator(Lb.activeCamera) ?? this.getShadowGenerator();
-            bb && (bb.bindShadowLight(Hb, Qb), rb = !0)
+        } else
+          for (const RP in this.attached) {
+            const JP = SP[this.attached[RP].getClassName()];
+            if (JP) {
+              const AP = fP.d.Parse((() => new JP), PP, null);
+              this.remove(this.attached[RP]), this.add(AP)
+            }
           }
-          rb ? this._uniformBuffer.update() : this._uniformBuffer.bindUniformBuffer()
-        }
-        getClassName() {
-          return "Light"
-        }
-        toString(bb) {
-          let Lb = "Name: " + this.name;
-          if (Lb += ", type: " + ["Point", "Directional", "Spot", "Hemispheric", "Clustered"][this.getTypeID()], this.animations)
-            for (let Qb = 0; Qb < this.animations.length; Qb++) Lb += ", animation[0]: " + this.animations[Qb].toString(bb);
-          return Lb
-        }
-        _syncParentEnabledState() {
-          super._syncParentEnabledState(), this.nC() || this._resyncMeshes()
-        }
-        NK(bb) {
-          super.NK(bb), this._resyncMeshes()
-        }
-        getShadowGenerator() {
-          let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-          return null === this._shadowGenerators ? null : this._shadowGenerators.get(bb) ?? null
-        }
-        getShadowGenerators() {
-          return this._shadowGenerators
-        }
-        getAbsolutePosition() {
-          return Hb.l.Zero()
-        }
-        canAffectMesh(bb) {
-          return !bb || !(this.includedOnlyMeshes && this.includedOnlyMeshes.length > 0 && -1 === this.includedOnlyMeshes.indexOf(bb)) && (!(this.excludedMeshes && this.excludedMeshes.length > 0 && -1 !== this.excludedMeshes.indexOf(bb)) && ((0 === this.includeOnlyWithLayerMask || 0 !== (this.includeOnlyWithLayerMask & bb.layerMask)) && !(0 !== this.excludeWithLayerMask && this.excludeWithLayerMask & bb.layerMask)))
-        }
-        dispose(bb) {
-          let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          if (this._shadowGenerators) {
-            const bb = this._shadowGenerators.values();
-            for (let Lb = bb.next(); !0 !== Lb.done; Lb = bb.next()) {
-              Lb.value.dispose()
-            }
-            this._shadowGenerators = null
-          }
-          if (this.N_().stopAnimation(this), this._parentContainer) {
-            const bb = this._parentContainer.lights.indexOf(this);
-            bb > -1 && this._parentContainer.lights.splice(bb, 1), this._parentContainer = null
-          }
-          for (const Qb of this.N_().meshes) Qb._removeLightSource(this, !0);
-          this._uniformBuffer.dispose(), this.N_().removeLight(this), super.dispose(bb, Lb)
-        }
-        getTypeID() {
-          return 0
-        }
-        getScaledIntensity() {
-          return this._photometricScale * this.intensity
-        }
-        clone(Lb) {
-          let Qb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          const Yb = bb.GetConstructorFromName(this.getTypeID(), Lb, this.N_());
-          if (!Yb) return null;
-          const Vb = Fb.b.Clone(Yb, this);
-          return Lb && (Vb.name = Lb), Qb && (Vb.parent = Qb), Vb.NK(this.isEnabled()), this.onClonedObservable.notifyObservers(Vb), Vb
-        }
-        serialize() {
-          const bb = Fb.b.Serialize(this);
-          if (bb.uniqueId = this.uniqueId, bb.type = this.getTypeID(), this.parent && this.parent._serializeAsParent(bb), this.excludedMeshes.length > 0) {
-            bb.excludedMeshesIds = [];
-            for (const Lb of this.excludedMeshes) bb.excludedMeshesIds.push(Lb.id)
-          }
-          if (this.includedOnlyMeshes.length > 0) {
-            bb.includedOnlyMeshesIds = [];
-            for (const Lb of this.includedOnlyMeshes) bb.includedOnlyMeshesIds.push(Lb.id)
-          }
-          return Fb.b.AppendSerializedAnimations(this, bb), bb.mk = this.serializeAnimationRanges(), bb.isEnabled = this.isEnabled(), bb
-        }
-        static GetConstructorFromName(bb, Lb, Qb) {
-          const Yb = rb.d.Construct("Light_Type_" + bb, Lb, Qb);
-          return Yb || null
-        }
-        static Parse(Lb, Qb) {
-          let Yb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-          const Vb = bb.GetConstructorFromName(Lb.type, Lb.name, Qb);
-          if (!Vb) return null;
-          const Hb = Fb.b.Parse(Vb, Lb, Qb, Yb);
-          if (Lb.excludedMeshesIds && (Hb._excludedMeshesIds = Lb.excludedMeshesIds), Lb.includedOnlyMeshesIds && (Hb._includedOnlyMeshesIds = Lb.includedOnlyMeshesIds), void 0 !== Lb.parentId && (Hb._waitingParentId = Lb.parentId), void 0 !== Lb.parentInstanceIndex && (Hb._waitingParentInstanceIndex = Lb.parentInstanceIndex), void 0 !== Lb.falloffType && (Hb.falloffType = Lb.falloffType), void 0 !== Lb.lightmapMode && (Hb.lightmapMode = Lb.lightmapMode), Lb.animations) {
-            for (let bb = 0; bb < Lb.animations.length; bb++) {
-              const Qb = Lb.animations[bb],
-                Yb = (0, mb.c)("BABYLON.Animation");
-              Yb && Hb.animations.push(Yb.Parse(Qb))
-            }
-            rb.d.ParseAnimationRanges(Hb, Lb, Qb)
-          }
-          return Lb.autoAnimate && Qb.beginAnimation(Hb, Lb.autoAnimateFrom, Lb.autoAnimateTo, Lb.autoAnimateLoop, Lb.autoAnimateSpeed || 1), void 0 !== Lb.isEnabled && Hb.NK(Lb.isEnabled), Hb._onParsed(Lb, Qb, Yb), Hb
-        }
-        _onParsed(bb, Lb) {}
-        _hookArrayForExcluded(bb) {
-          var Lb = this;
-          const Qb = bb.push;
-          bb.push = function() {
-            for (var Yb = arguments.length, Vb = new Array(Yb), Hb = 0; Hb < Yb; Hb++) Vb[Hb] = arguments[Hb];
-            const Sb = Qb.apply(bb, Vb);
-            if (Lb._clusteredContainer) return Sb;
-            for (const bb of Vb) bb._resyncLightSource(Lb);
-            return Sb
-          };
-          const Yb = bb.splice;
-          bb.splice = (Lb, Qb) => {
-            const Vb = Yb.call(bb, Lb, Qb ?? bb.length);
-            if (this._clusteredContainer) return Vb;
-            for (const bb of Vb) bb._resyncLightSource(this);
-            return Vb
-          }, this._resyncMeshes()
-        }
-        _hookArrayForIncludedOnly(bb) {
-          var Lb = this;
-          const Qb = bb.push;
-          bb.push = function() {
-            for (var Yb = arguments.length, Vb = new Array(Yb), Hb = 0; Hb < Yb; Hb++) Vb[Hb] = arguments[Hb];
-            const Sb = Qb.apply(bb, Vb);
-            return Lb._resyncMeshes(), Sb
-          };
-          const Yb = bb.splice;
-          bb.splice = (Lb, Qb) => {
-            const Vb = Yb.call(bb, Lb, Qb ?? bb.length);
-            return this._resyncMeshes(), Vb
-          }, this._resyncMeshes()
-        }
-        _resyncMeshes() {
-          if (!this._clusteredContainer)
-            for (const bb of this.N_().meshes) bb._resyncLightSource(this)
-        }
-        _markMeshesAsLightDirty() {
-          for (const bb of this.N_().meshes) - 1 !== bb.lightSources.indexOf(this) && bb._markSubMeshesAsLightDirty()
-        }
-        _computePhotometricScale() {
-          this._photometricScale = this._getPhotometricScale(), this.N_().resetCachedMaterial()
-        }
-        _getPhotometricScale() {
-          let Lb = 0;
-          const Qb = this.getTypeID();
-          let Yb = this.intensityMode;
-          switch (Yb === bb.INTENSITYMODE_AUTOMATIC && (Yb = Qb === bb.LIGHTTYPEID_DIRECTIONALLIGHT ? bb.INTENSITYMODE_ILLUMINANCE : bb.INTENSITYMODE_LUMINOUSINTENSITY), Qb) {
-            case bb.LIGHTTYPEID_POINTLIGHT:
-            case bb.LIGHTTYPEID_SPOTLIGHT:
-              switch (Yb) {
-                case bb.INTENSITYMODE_LUMINOUSPOWER:
-                  Lb = 1 / (4 * Math.PI);
-                  break;
-                case bb.INTENSITYMODE_LUMINOUSINTENSITY:
-                  Lb = 1;
-                  break;
-                case bb.INTENSITYMODE_LUMINANCE:
-                  Lb = this.radius * this.radius
-              }
-              break;
-            case bb.LIGHTTYPEID_DIRECTIONALLIGHT:
-              switch (Yb) {
-                case bb.INTENSITYMODE_ILLUMINANCE:
-                  Lb = 1;
-                  break;
-                case bb.INTENSITYMODE_LUMINANCE: {
-                  let bb = this.radius;
-                  bb = Math.max(bb, .001);
-                  Lb = 2 * Math.PI * (1 - Math.cos(bb));
-                  break
-                }
-              }
-              break;
-            case bb.LIGHTTYPEID_HEMISPHERICLIGHT:
-            case bb.LIGHTTYPEID_RECT_AREALIGHT:
-              Lb = 1
-          }
-          return Lb
-        }
-        _reorderLightsInScene() {
-          const bb = this.N_();
-          0 != this._renderPriority && (bb.requireLightSorting = !0), this.N_().sortLightsByPriority()
-        }
-        areLightTexturesReady() {
-          return !0
-        }
-        _isReady() {
-          return !0
-        }
-      }, Lb = new WeakMap, (() => {
-        const Lb = "function" === typeof Symbol && Symbol.metadata ? Object.create(Pb[Symbol.metadata] ?? null) : void 0;
-        Qb = [(0, Vb.k)()], wb = [(0, Vb.k)()], Xb = [(0, Vb.E)()], Gb = [(0, Vb.E)()], Tb = [(0, Vb.E)()], kb = [(0, Vb.E)()], ib = [(0, Vb.E)()], ab = [(0, Vb.E)()], lb = [(0, Vb.d)("_reorderLightsInScene")], Nb = [(0, Vb.E)("shadowEnabled")], sb = [(0, Vb.E)("excludeWithLayerMask")], xb = [(0, Vb.E)("includeOnlyWithLayerMask")], zb = [(0, Vb.E)("lightmapMode")], (0, Yb.i)(bb, null, Tb, {
-          kind: "getter",
-          name: "range",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "range" in bb,
-            get: bb => bb.range
-          },
-          metadata: Lb
-        }, null, gb), (0, Yb.i)(bb, null, kb, {
-          kind: "getter",
-          name: "intensityMode",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "intensityMode" in bb,
-            get: bb => bb.intensityMode
-          },
-          metadata: Lb
-        }, null, gb), (0, Yb.i)(bb, null, ib, {
-          kind: "getter",
-          name: "radius",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "radius" in bb,
-            get: bb => bb.radius
-          },
-          metadata: Lb
-        }, null, gb), (0, Yb.i)(bb, null, lb, {
-          kind: "accessor",
-          name: "renderPriority",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "renderPriority" in bb,
-            get: bb => bb.renderPriority,
-            set: (bb, Lb) => {
-              bb.renderPriority = Lb
-            }
-          },
-          metadata: Lb
-        }, Bb, hb), (0, Yb.i)(null, null, Qb, {
-          kind: "field",
-          name: "diffuse",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "diffuse" in bb,
-            get: bb => bb.diffuse,
-            set: (bb, Lb) => {
-              bb.diffuse = Lb
-            }
-          },
-          metadata: Lb
-        }, Jb, eb), (0, Yb.i)(null, null, wb, {
-          kind: "field",
-          name: "specular",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "specular" in bb,
-            get: bb => bb.specular,
-            set: (bb, Lb) => {
-              bb.specular = Lb
-            }
-          },
-          metadata: Lb
-        }, Kb, pb), (0, Yb.i)(null, null, Xb, {
-          kind: "field",
-          name: "falloffType",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "falloffType" in bb,
-            get: bb => bb.falloffType,
-            set: (bb, Lb) => {
-              bb.falloffType = Lb
-            }
-          },
-          metadata: Lb
-        }, Mb, ob), (0, Yb.i)(null, null, Gb, {
-          kind: "field",
-          name: "intensity",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "intensity" in bb,
-            get: bb => bb.intensity,
-            set: (bb, Lb) => {
-              bb.intensity = Lb
-            }
-          },
-          metadata: Lb
-        }, jb, Ib), (0, Yb.i)(null, null, ab, {
-          kind: "field",
-          name: "_renderPriority",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "_renderPriority" in bb,
-            get: bb => bb._renderPriority,
-            set: (bb, Lb) => {
-              bb._renderPriority = Lb
-            }
-          },
-          metadata: Lb
-        }, Eb, Ob), (0, Yb.i)(null, null, Nb, {
-          kind: "field",
-          name: "_shadowEnabled",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "_shadowEnabled" in bb,
-            get: bb => bb._shadowEnabled,
-            set: (bb, Lb) => {
-              bb._shadowEnabled = Lb
-            }
-          },
-          metadata: Lb
-        }, tb, Cb), (0, Yb.i)(null, null, sb, {
-          kind: "field",
-          name: "_excludeWithLayerMask",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "_excludeWithLayerMask" in bb,
-            get: bb => bb._excludeWithLayerMask,
-            set: (bb, Lb) => {
-              bb._excludeWithLayerMask = Lb
-            }
-          },
-          metadata: Lb
-        }, qb, ub), (0, Yb.i)(null, null, xb, {
-          kind: "field",
-          name: "_includeOnlyWithLayerMask",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "_includeOnlyWithLayerMask" in bb,
-            get: bb => bb._includeOnlyWithLayerMask,
-            set: (bb, Lb) => {
-              bb._includeOnlyWithLayerMask = Lb
-            }
-          },
-          metadata: Lb
-        }, cb, yb), (0, Yb.i)(null, null, zb, {
-          kind: "field",
-          name: "_lightmapMode",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "_lightmapMode" in bb,
-            get: bb => bb._lightmapMode,
-            set: (bb, Lb) => {
-              bb._lightmapMode = Lb
-            }
-          },
-          metadata: Lb
-        }, Wb, Db), Lb && Object.defineProperty(bb, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: Lb
-        })
-      })(), bb.FALLOFF_DEFAULT = Ab.c.FALLOFF_DEFAULT, bb.FALLOFF_PHYSICAL = Ab.c.FALLOFF_PHYSICAL, bb.FALLOFF_GLTF = Ab.c.FALLOFF_GLTF, bb.FALLOFF_STANDARD = Ab.c.FALLOFF_STANDARD, bb.LIGHTMAP_DEFAULT = Ab.c.LIGHTMAP_DEFAULT, bb.LIGHTMAP_SPECULAR = Ab.c.LIGHTMAP_SPECULAR, bb.LIGHTMAP_SHADOWSONLY = Ab.c.LIGHTMAP_SHADOWSONLY, bb.INTENSITYMODE_AUTOMATIC = Ab.c.INTENSITYMODE_AUTOMATIC, bb.INTENSITYMODE_LUMINOUSPOWER = Ab.c.INTENSITYMODE_LUMINOUSPOWER, bb.INTENSITYMODE_LUMINOUSINTENSITY = Ab.c.INTENSITYMODE_LUMINOUSINTENSITY, bb.INTENSITYMODE_ILLUMINANCE = Ab.c.INTENSITYMODE_ILLUMINANCE, bb.INTENSITYMODE_LUMINANCE = Ab.c.INTENSITYMODE_LUMINANCE, bb.LIGHTTYPEID_POINTLIGHT = Ab.c.LIGHTTYPEID_POINTLIGHT, bb.LIGHTTYPEID_DIRECTIONALLIGHT = Ab.c.LIGHTTYPEID_DIRECTIONALLIGHT, bb.LIGHTTYPEID_SPOTLIGHT = Ab.c.LIGHTTYPEID_SPOTLIGHT, bb.LIGHTTYPEID_HEMISPHERICLIGHT = Ab.c.LIGHTTYPEID_HEMISPHERICLIGHT, bb.LIGHTTYPEID_RECT_AREALIGHT = Ab.c.LIGHTTYPEID_RECT_AREALIGHT, bb
-    })()
-  },
-  44415: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Fb
-    });
-    var Yb = Qb(44185),
-      Vb = Qb(40628),
-      Hb = Qb(44189),
-      Sb = Qb(40655),
-      rb = Qb(40647),
-      fb = Qb(44066),
-      mb = Qb(44202);
-    class Ab {
-      constructor() {
-        this._doNotSerialize = !1, this._isDisposed = !1, this._sceneRootNodesIndex = -1, this._isEnabled = !0, this._isParentEnabled = !0, this._isReady = !0, this._onEnabledStateChangedObservable = new Sb.c, this._onEffectiveEnabledStateChangedObservable = null, this._onClonedObservable = new Sb.c, this._inheritVisibility = !1, this._isVisible = !0
       }
     }
-    let Fb = (() => {
-      var bb;
-      let Lb, Qb, Fb, wb, Xb, Gb = [],
-        Tb = [],
-        kb = [],
-        ib = [],
-        ab = [],
-        lb = [],
-        Nb = [],
-        sb = [],
-        xb = [],
-        zb = [];
-      return bb = class {
-        static AddNodeConstructor(bb, Lb) {
-          this._NodeConstructors[bb] = Lb
-        }
-        static Construct(bb, Lb, Qb, Yb) {
-          const Vb = this._NodeConstructors[bb];
-          return Vb ? Vb(Lb, Qb, Yb) : null
-        }
-        set accessibilityTag(bb) {
-          this._accessibilityTag = bb, this.onAccessibilityTagChangedObservable.notifyObservers(bb)
-        }
-        get accessibilityTag() {
-          return this._accessibilityTag
-        }
-        get doNotSerialize() {
-          return !!this._nodeDataStorage._doNotSerialize || !!this._parentNode && this._parentNode.doNotSerialize
-        }
-        set doNotSerialize(bb) {
-          this._nodeDataStorage._doNotSerialize = bb
-        }
-        nC() {
-          return this._nodeDataStorage._isDisposed
-        }
-        set parent(bb) {
-          if (this._parentNode === bb) return;
-          const Lb = this._parentNode;
-          if (this._parentNode && void 0 !== this._parentNode._children && null !== this._parentNode._children) {
-            const Lb = this._parentNode._children.indexOf(this); - 1 !== Lb && this._parentNode._children.splice(Lb, 1), bb || this._nodeDataStorage._isDisposed || this._addToSceneRootNodes()
+  },
+  45650: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => HP
+    });
+    var AP = RP(44547),
+      fP = RP(44553),
+      sP = RP(44446),
+      SP = RP(40968),
+      GP = RP(44543),
+      lP = RP(45023),
+      wP = RP(41014),
+      IP = RP(40997),
+      gP = RP(44574),
+      jP = RP(44389),
+      vP = RP(42702),
+      yP = RP(44591),
+      zP = RP(41835),
+      pP = RP(44629);
+    var xP = RP(44448);
+    let LP = !1;
+    let HP = (() => {
+        var PP;
+        let JP, RP, wP, HP, ZP, nP, DP, TP, hP, aP = GP.e,
+          YP = [],
+          iP = [],
+          WP = [],
+          mP = [],
+          OP = [],
+          rP = [],
+          XP = [],
+          oP = [],
+          NP = [],
+          cP = [],
+          FP = [],
+          kP = [],
+          qP = [],
+          eP = [],
+          dP = [];
+        return PP = class extends aP {
+          set boundingBoxSize(PP) {
+            if (this._boundingBoxSize && this._boundingBoxSize.equals(PP)) return;
+            this._boundingBoxSize = PP;
+            const JP = this.YM();
+            JP && JP.markAllMaterialsAsDirty(1)
           }
-          this._parentNode = bb, this._isDirty = !0, this._parentNode && (void 0 !== this._parentNode._children && null !== this._parentNode._children || (this._parentNode._children = new Array), this._parentNode._children.push(this), Lb || this._removeFromSceneRootNodes()), this._syncParentEnabledState()
-        }
-        get parent() {
-          return this._parentNode
-        }
-        get inheritVisibility() {
-          return this._nodeDataStorage._inheritVisibility
-        }
-        set inheritVisibility(bb) {
-          this._nodeDataStorage._inheritVisibility = bb
-        }
-        get isVisible() {
-          return !(this.inheritVisibility && this._parentNode && !this._parentNode.isVisible) && this._nodeDataStorage._isVisible
-        }
-        set isVisible(bb) {
-          this._nodeDataStorage._isVisible = bb
-        }
-        _serializeAsParent(bb) {
-          bb.parentId = this.uniqueId
-        }
-        _addToSceneRootNodes() {
-          -1 === this._nodeDataStorage._sceneRootNodesIndex && (this._nodeDataStorage._sceneRootNodesIndex = this._scene.rootNodes.length, this._scene.rootNodes.push(this))
-        }
-        _removeFromSceneRootNodes() {
-          if (-1 !== this._nodeDataStorage._sceneRootNodesIndex) {
-            const bb = this._scene.rootNodes,
-              Lb = bb.length - 1;
-            bb[this._nodeDataStorage._sceneRootNodesIndex] = bb[Lb], bb[this._nodeDataStorage._sceneRootNodesIndex]._nodeDataStorage._sceneRootNodesIndex = this._nodeDataStorage._sceneRootNodesIndex, this._scene.rootNodes.pop(), this._nodeDataStorage._sceneRootNodesIndex = -1
+          get boundingBoxSize() {
+            return this._boundingBoxSize
           }
-        }
-        get animationPropertiesOverride() {
-          return this._animationPropertiesOverride ? this._animationPropertiesOverride : this._scene.animationPropertiesOverride
-        }
-        set animationPropertiesOverride(bb) {
-          this._animationPropertiesOverride = bb
-        }
-        getClassName() {
-          return "Node"
-        }
-        set onDispose(bb) {
-          this._onDisposeObserver && this.x_.remove(this._onDisposeObserver), this._onDisposeObserver = this.x_.add(bb)
-        }
-        get onEnabledStateChangedObservable() {
-          return this._nodeDataStorage._onEnabledStateChangedObservable
-        }
-        get onEffectiveEnabledStateChangedObservable() {
-          var bb;
-          return (bb = this._nodeDataStorage)._onEffectiveEnabledStateChangedObservable ?? (bb._onEffectiveEnabledStateChangedObservable = new Sb.c)
-        }
-        get onClonedObservable() {
-          return this._nodeDataStorage._onClonedObservable
-        }
-        constructor(bb) {
-          let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-            Qb = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-          this._isDirty = !1, this._nodeDataStorage = new Ab, this.name = (0, Yb.l)(this, Gb, void 0), this.id = ((0, Yb.l)(this, Tb), (0, Yb.l)(this, kb, void 0)), this.uniqueId = ((0, Yb.l)(this, ib), (0, Yb.l)(this, ab, void 0)), this.state = ((0, Yb.l)(this, lb), (0, Yb.l)(this, Nb, "")), this.metadata = ((0, Yb.l)(this, sb), (0, Yb.l)(this, xb, null)), this._internalMetadata = (0, Yb.l)(this, zb), this.reservedDataStore = null, this._accessibilityTag = null, this.onAccessibilityTagChangedObservable = new Sb.c, this._parentContainer = null, this.animations = [], this._ranges = {}, this.onReady = null, this._currentRenderId = -1, this._parentUpdateId = -1, this._childUpdateId = -1, this._waitingParentId = null, this._waitingParentInstanceIndex = null, this._waitingParsedUniqueId = null, this._cache = {}, this._parentNode = null, this._children = null, this._worldMatrix = Vb.c.Identity(), this._worldMatrixDeterminant = 0, this._worldMatrixDeterminantIsDirty = !0, this._animationPropertiesOverride = null, this._isNode = !0, this.x_ = new Sb.c, this._onDisposeObserver = null, this._behaviors = new Array, this.name = bb, this.id = bb, this._scene = Lb || rb.e.LastCreatedScene, this.uniqueId = this._scene.getUniqueId(), this._initCache(), Qb && this._addToSceneRootNodes()
-        }
-        N_() {
-          return this._scene
-        }
-        MG() {
-          return this._scene.MG()
-        }
-        addBehavior(bb) {
-          let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          return -1 !== this._behaviors.indexOf(bb) || (bb.init(), this._scene.isLoading && !Lb ? this._scene.onDataLoadedObservable.addOnce((() => {
-            this._behaviors.includes(bb) && bb.attach(this)
-          })) : bb.attach(this), this._behaviors.push(bb)), this
-        }
-        removeBehavior(bb) {
-          const Lb = this._behaviors.indexOf(bb);
-          return -1 === Lb || (this._behaviors.splice(Lb, 1), bb.detach()), this
-        }
-        get behaviors() {
-          return this._behaviors
-        }
-        getBehaviorByName(bb) {
-          for (const Lb of this._behaviors)
-            if (Lb.name === bb) return Lb;
-          return null
-        }
-        getWorldMatrix() {
-          return this._currentRenderId !== this._scene.getRenderId() && this.computeWorldMatrix(), this._worldMatrix
-        }
-        _getWorldMatrixDeterminant() {
-          return this._worldMatrixDeterminantIsDirty && (this._worldMatrixDeterminantIsDirty = !1, this._worldMatrixDeterminant = this._worldMatrix.determinant()), this._worldMatrixDeterminant
-        }
-        get worldMatrixFromCache() {
-          return this._worldMatrix
-        }
-        _initCache() {
-          this._cache = {}
-        }
-        updateCache(bb) {
-          !bb && this.isSynchronized() || this._updateCache()
-        }
-        _getActionManagerForTrigger(bb) {
-          return this.parent ? this.parent._getActionManagerForTrigger(bb, !1) : null
-        }
-        _updateCache(bb) {}
-        _isSynchronized() {
-          return !0
-        }
-        _markSyncedWithParent() {
-          this._parentNode && (this._parentUpdateId = this._parentNode._childUpdateId)
-        }
-        isSynchronizedWithParent() {
-          return !this._parentNode || !this._parentNode._isDirty && this._parentUpdateId === this._parentNode._childUpdateId && this._parentNode.isSynchronized()
-        }
-        isSynchronized() {
-          return !(this._parentNode && !this.isSynchronizedWithParent()) && this._isSynchronized()
-        }
-        isReady() {
-          return this._nodeDataStorage._isReady
-        }
-        qHb(bb) {
-          return this._currentRenderId = Number.MAX_VALUE, this._isDirty = !0, this
-        }
-        isEnabled() {
-          return !1 === (!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0]) ? this._nodeDataStorage._isEnabled : !!this._nodeDataStorage._isEnabled && this._nodeDataStorage._isParentEnabled
-        }
-        _hasEffectiveEnabledStateObservers() {
-          const bb = this._nodeDataStorage._onEffectiveEnabledStateChangedObservable;
-          return !!bb && bb.hasObservers()
-        }
-        _syncParentEnabledState() {
-          const bb = this._hasEffectiveEnabledStateObservers(),
-            Lb = bb ? this.isEnabled() : null;
-          if (this._nodeDataStorage._isParentEnabled = !this._parentNode || this._parentNode.isEnabled(), this._children)
-            for (const Qb of this._children) Qb._syncParentEnabledState();
-          if (bb) {
-            const bb = this.isEnabled();
-            bb !== Lb && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(bb)
+          set rotationY(PP) {
+            this._rotationY = PP, this.setReflectionTextureMatrix(SP.d.RotationY(this._rotationY))
           }
-        }
-        NK(bb) {
-          if (this._nodeDataStorage._isEnabled === bb) return;
-          const Lb = this._hasEffectiveEnabledStateObservers(),
-            Qb = Lb ? this.isEnabled() : null;
-          if (this._nodeDataStorage._isEnabled = bb, this._syncParentEnabledState(), this._nodeDataStorage._onEnabledStateChangedObservable.notifyObservers(bb), Lb) {
-            const bb = this.isEnabled();
-            bb !== Qb && this._nodeDataStorage._onEffectiveEnabledStateChangedObservable.notifyObservers(bb)
+          get rotationY() {
+            return this._rotationY
           }
-        }
-        isDescendantOf(bb) {
-          return !!this.parent && (this.parent === bb || this.parent.isDescendantOf(bb))
-        }
-        _getDescendants(bb) {
-          let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-            Qb = arguments.length > 2 ? arguments[2] : void 0;
-          if (this._children)
-            for (let Yb = 0; Yb < this._children.length; Yb++) {
-              const Vb = this._children[Yb];
-              Qb && !Qb(Vb) || bb.push(Vb), Lb || Vb._getDescendants(bb, !1, Qb)
+          get noMipmap() {
+            return this._noMipmap
+          }
+          get forcedExtension() {
+            return this._forcedExtension
+          }
+          constructor(PP, JP) {
+            let RP, fP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              sP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              GP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              wP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              gP = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              HP = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
+              ZP = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              nP = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+              DP = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+              TP = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
+              hP = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
+              aP = arguments.length > 13 ? arguments[13] : void 0,
+              KP = arguments.length > 14 ? arguments[14] : void 0;
+            super(JP), this._delayedOnLoad = (0, AP.l)(this, YP), this.onLoadObservable = new IP.b, this.url = (0, AP.l)(this, iP, void 0), this.boundingBoxPosition = ((0, AP.l)(this, WP), (0, AP.l)(this, mP, SP.s.Zero())), this._boundingBoxSize = (0, AP.l)(this, OP), this._rotationY = 0, this._files = (0, AP.l)(this, rP, null), this._forcedExtension = ((0, AP.l)(this, XP), (0, AP.l)(this, oP, null)), this._extensions = ((0, AP.l)(this, NP), (0, AP.l)(this, cP, null)), this._textureMatrix = ((0, AP.l)(this, FP), (0, AP.l)(this, kP, void 0)), this._textureMatrixRefraction = ((0, AP.l)(this, qP), (0, AP.l)(this, eP, new SP.d)), this._format = (0, AP.l)(this, dP), this._buffer = null, LP || (LP = !0, xP.d.prototype._partialLoadFile = function(PP, JP, RP, AP) {
+              let fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+              this._loadFile(PP, (PP => {
+                RP[JP] = PP, RP._internalCount++, 6 === RP._internalCount && AP(RP)
+              }), void 0, void 0, !0, ((PP, JP) => {
+                fP && PP && fP(PP.status + " " + PP.statusText, JP)
+              }))
+            }, xP.d.prototype._cascadeLoadFiles = function(PP, JP, RP) {
+              let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+              const fP = [];
+              fP._internalCount = 0;
+              for (let sP = 0; sP < 6; sP++) this._partialLoadFile(RP[sP], sP, fP, JP, AP)
+            }, xP.d.prototype._cascadeLoadImgs = function(PP, JP, RP, AP) {
+              let fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                sP = arguments.length > 5 ? arguments[5] : void 0;
+              const SP = [];
+              SP._internalCount = 0;
+              for (let GP = 0; GP < 6; GP++) this._partialLoadImg(AP[GP], GP, SP, PP, JP, RP, fP, sP)
+            }, xP.d.prototype._partialLoadImg = function(PP, JP, RP, AP, fP, sP) {
+              let SP = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+                GP = arguments.length > 7 ? arguments[7] : void 0;
+              const lP = (0, zP.e)();
+              (0, yP.q)(PP, (PP => {
+                RP[JP] = PP, RP._internalCount++, AP && AP.removePendingData(lP), 6 === RP._internalCount && sP && sP(fP, RP)
+              }), ((PP, JP) => {
+                AP && AP.removePendingData(lP), SP && SP(PP, JP)
+              }), AP ? AP.offlineProvider : null, GP), AP && AP.addPendingData(lP)
+            }, xP.d.prototype.createCubeTextureBase = function(PP, JP, RP, AP) {
+              let fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                sP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+                SP = arguments.length > 6 ? arguments[6] : void 0,
+                GP = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+                lP = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+                wP = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+                IP = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
+                gP = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
+                yP = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
+                zP = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
+                xP = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
+                LP = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
+              const HP = gP || new jP.d(this, 7);
+              HP.isCube = !0, HP.url = PP, HP.generateMipMaps = !AP, HP._lodGenerationScale = wP, HP._lodGenerationOffset = IP, HP._useSRGBBuffer = !!xP && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!AP), HP !== gP && (HP.label = PP.substring(0, 60)), this._doNotHandleContextLost || (HP._extension = GP, HP._files = RP, HP._buffer = LP);
+              const ZP = PP;
+              this._transformTextureUrl && !gP && (PP = this._transformTextureUrl(PP));
+              const nP = GP ?? function(PP) {
+                  const JP = PP.split("?")[0],
+                    RP = JP.lastIndexOf(".");
+                  return RP > -1 ? JP.substring(RP).toLowerCase() : ""
+                }(PP),
+                DP = (0, pP.e)(nP),
+                TP = (PP, JP) => {
+                  HP.dispose(), sP ? sP(PP, JP) : PP && vP.e.Warn(PP)
+                },
+                hP = (sP, gP) => {
+                  PP === ZP ? sP && TP(sP.status + " " + sP.statusText, gP) : (vP.e.Warn(`Failed to load ${PP}, falling back to the ${ZP}`), this.createCubeTextureBase(ZP, JP, RP, !!AP, fP, TP, SP, GP, lP, wP, IP, HP, yP, zP, xP, LP))
+                };
+              if (DP) DP.then((AP => {
+                const sP = PP => {
+                  yP && yP(HP, PP), AP.loadCubeData(PP, HP, lP, fP, ((PP, JP) => {
+                    TP(PP, JP)
+                  }))
+                };
+                LP ? sP(LP) : RP && 6 === RP.length ? AP.supportCascades ? this._cascadeLoadFiles(JP, (PP => sP(PP.map((PP => new Uint8Array(PP))))), RP, TP) : TP("Textures type does not support cascades.") : this._loadFile(PP, (PP => sP(new Uint8Array(PP))), void 0, JP ? JP.offlineProvider || null : void 0, !0, hP)
+              }));
+              else {
+                if (!RP || 0 === RP.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
+                this._cascadeLoadImgs(JP, HP, ((PP, JP) => {
+                  zP && zP(PP, JP)
+                }), RP, TP)
+              }
+              return this._internalTexturesCache.push(HP), HP
+            }), this.name = PP, this.url = PP, this._noMipmap = sP, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = SP.d.Identity(), this.coordinatesMode = lP.h.CUBIC_MODE;
+            let BP = null;
+            null === fP || Array.isArray(fP) ? (this._noMipmap = sP, this._format = HP, this._createPolynomials = DP, RP = fP, this._loaderOptions = aP, this._useSRGBBuffer = KP, this._lodScale = TP, this._lodOffset = hP) : (RP = fP.extensions ?? null, this._noMipmap = fP.noMipmap ?? !1, GP = fP.files ?? null, BP = fP.buffer ?? null, this._format = fP.format ?? 5, ZP = fP.prefiltered ?? !1, nP = fP.forcedExtension ?? null, this._createPolynomials = fP.createPolynomials ?? !1, this._lodScale = fP.lodScale ?? .8, this._lodOffset = fP.lodOffset ?? 0, this._loaderOptions = fP.loaderOptions, this._useSRGBBuffer = fP.useSRGBBuffer, this._sphericalPolynomialTargetSize = fP.sphericalPolynomialTargetSize ?? 0, wP = fP.onLoad ?? null, gP = fP.onError ?? null), (PP || GP) && this.updateURL(PP, nP, wP, ZP, gP, RP, this.YM()?.useDelayedTextureLoading, GP, BP)
+          }
+          getClassName() {
+            return "CubeTexture"
+          }
+          updateURL(PP) {
+            let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              AP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              sP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              SP = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+              GP = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              lP = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
+            this.name && !this.name.startsWith("data:") || (this.name = PP), this.url = PP, JP && (this._forcedExtension = JP);
+            const wP = PP.lastIndexOf("."),
+              IP = JP || (wP > -1 ? PP.substring(wP).toLowerCase() : ""),
+              gP = 0 === IP.indexOf(".dds"),
+              jP = 0 === IP.indexOf(".env"),
+              vP = 0 === IP.indexOf(".basis");
+            if (jP ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = AP, AP && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), GP) this._files = GP;
+            else if (vP || jP || gP || sP || (sP = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, sP) {
+              for (let JP = 0; JP < sP.length; JP++) this._files.push(PP + sP[JP]);
+              this._extensions = sP
             }
-        }
-        getDescendants(bb, Lb) {
-          const Qb = [];
-          return this._getDescendants(Qb, bb, Lb), Qb
-        }
-        getChildMeshes(bb, Lb) {
-          const Qb = [];
-          return this._getDescendants(Qb, bb, (bb => (!Lb || Lb(bb)) && void 0 !== bb.cullingStrategy)), Qb
-        }
-        getChildren(bb) {
-          let Lb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          return this.getDescendants(Lb, bb)
-        }
-        _setReady(bb) {
-          bb !== this._nodeDataStorage._isReady && (bb ? (this.onReady && this.onReady(this), this._nodeDataStorage._isReady = !0) : this._nodeDataStorage._isReady = !1)
-        }
-        getAnimationByName(bb) {
-          for (let Lb = 0; Lb < this.animations.length; Lb++) {
-            const Qb = this.animations[Lb];
-            if (Qb.name === bb) return Qb
+            this._buffer = lP, SP ? (this.delayLoadState = 4, this._delayedOnLoad = RP, this._delayedOnError = fP) : this._loadTexture(RP, fP)
           }
-          return null
-        }
-        createAnimationRange(Lb, Qb, Yb) {
-          if (!this._ranges[Lb]) {
-            this._ranges[Lb] = bb._AnimationRangeFactory(Lb, Qb, Yb);
-            for (let bb = 0, Vb = this.animations.length; bb < Vb; bb++) this.animations[bb] && this.animations[bb].createRange(Lb, Qb, Yb)
+          delayLoad(PP) {
+            4 === this.delayLoadState && (PP && (this._forcedExtension = PP), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
           }
-        }
-        deleteAnimationRange(bb) {
-          let Lb = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          for (let Qb = 0, Yb = this.animations.length; Qb < Yb; Qb++) this.animations[Qb] && this.animations[Qb].deleteRange(bb, Lb);
-          this._ranges[bb] = null
-        }
-        getAnimationRange(bb) {
-          return this._ranges[bb] || null
-        }
-        clone(Lb, Qb, Yb) {
-          const Vb = mb.b.Clone((() => new bb(Lb, this.N_())), this);
-          if (Qb && (Vb.parent = Qb), !Yb) {
-            const bb = this.getDescendants(!0);
-            for (let Qb = 0; Qb < bb.length; Qb++) {
-              const Yb = bb[Qb];
-              Yb.clone(Lb + "." + Yb.name, Vb)
-            }
+          getReflectionTextureMatrix() {
+            return this._textureMatrix
           }
-          return Vb
-        }
-        getAnimationRanges() {
-          const bb = [];
-          let Lb;
-          for (Lb in this._ranges) bb.push(this._ranges[Lb]);
-          return bb
-        }
-        beginAnimation(bb, Lb, Qb, Yb) {
-          const Vb = this.getAnimationRange(bb);
-          return Vb ? this._scene.beginAnimation(this, Vb.from, Vb.to, Lb, Qb, Yb) : null
-        }
-        serializeAnimationRanges() {
-          const bb = [];
-          for (const Lb in this._ranges) {
-            const Qb = this._ranges[Lb];
-            if (!Qb) continue;
-            const Yb = {};
-            Yb.name = Lb, Yb.from = Qb.from, Yb.to = Qb.to, bb.push(Yb)
+          setReflectionTextureMatrix(PP) {
+            if (PP.updateFlag === this._textureMatrix.updateFlag) return;
+            if (PP.isIdentity() !== this._textureMatrix.isIdentity() && this.YM()?.markAllMaterialsAsDirty(1, (PP => -1 !== PP.getActiveTextures().indexOf(this))), this._textureMatrix = PP, !this.YM()?.useRightHandedSystem) return;
+            const JP = SP.m.Cy[0],
+              RP = SP.m.Quaternion[0],
+              AP = SP.m.Cy[1];
+            this._textureMatrix.decompose(JP, RP, AP), RP.z *= -1, RP.w *= -1, SP.d.ComposeToRef(JP, RP, AP, this._textureMatrixRefraction)
           }
-          return bb
-        }
-        computeWorldMatrix(bb) {
-          return this._worldMatrix || (this._worldMatrix = Vb.c.Identity()), this._worldMatrix
-        }
-        dispose(bb) {
-          let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          if (this._nodeDataStorage._isDisposed = !0, !bb) {
-            const Qb = this.getDescendants(!0);
-            for (const Yb of Qb) Yb.dispose(bb, Lb)
+          getRefractionTextureMatrix() {
+            return this.YM()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
           }
-          this.parent ? this.parent = null : this._removeFromSceneRootNodes(), this.x_.notifyObservers(this), this.x_.clear(), this.onEnabledStateChangedObservable.clear(), this._nodeDataStorage._onEffectiveEnabledStateChangedObservable?.clear(), this.onClonedObservable.clear();
-          for (const Qb of this._behaviors) Qb.detach();
-          this._behaviors.length = 0, this.metadata = null
-        }
-        static ParseAnimationRanges(bb, Lb, Qb) {
-          if (Lb.mk)
-            for (let Yb = 0; Yb < Lb.mk.length; Yb++) {
-              const Qb = Lb.mk[Yb];
-              bb.createAnimationRange(Qb.name, Qb.from, Qb.to)
-            }
-        }
-        getHierarchyBoundingVectors() {
-          let bb, Lb, Qb = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-            Yb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          this.N_().incrementRenderId(), this.computeWorldMatrix(!0);
-          const Hb = this;
-          if (Hb.W9 && Hb.bC) {
-            const Qb = Hb.W9();
-            bb = Qb.boundingBox.minimumWorld.clone(), Lb = Qb.boundingBox.maximumWorld.clone()
-          } else bb = new Vb.l(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), Lb = new Vb.l(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-          if (Qb) {
-            const Qb = this.getDescendants(!1);
-            for (const Hb of Qb) {
-              const Qb = Hb;
-              if (Qb.computeWorldMatrix(!0), Yb && !Yb(Qb)) continue;
-              if (!Qb.W9 || 0 === Qb.getTotalVertices()) continue;
-              const Sb = Qb.W9().boundingBox,
-                rb = Sb.minimumWorld,
-                fb = Sb.maximumWorld;
-              Vb.l.CheckExtends(rb, bb, Lb), Vb.l.CheckExtends(fb, bb, Lb)
-            }
+          _loadTexture() {
+            let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+              JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            const RP = this.YM(),
+              AP = this._texture;
+            this._texture = this._getFromCache(this.url, this._noMipmap, void 0, void 0, this._useSRGBBuffer, this.isCube);
+            const fP = () => {
+                this.onLoadObservable.notifyObservers(this), AP && (AP.dispose(), this.YM()?.markAllMaterialsAsDirty(1)), PP && PP()
+              },
+              SP = (PP, RP) => {
+                this._loadingError = !0, this._errorObject = {
+                  message: PP,
+                  exception: RP
+                }, JP && JP(PP, RP), lP.h.OnTextureLoadErrorObservable.notifyObservers(this)
+              };
+            this._texture ? this._texture.isReady ? sP.b.SetImmediate((() => fP())) : this._texture.onLoadedObservable.add((() => fP())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, RP, this._lodScale, this._lodOffset, PP, SP, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, RP, this._files, this._noMipmap, PP, SP, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
           }
-          return {
-            min: bb,
-            max: Lb
+          clone() {
+            let JP = 0;
+            const RP = this.irradianceTexture,
+              AP = gP.d.Clone((() => {
+                const RP = new PP(this.url, this.YM() || this._getEngine(), this._extensions, this._noMipmap, this._files);
+                return JP = RP.uniqueId, RP
+              }), this);
+            return AP.uniqueId = JP, RP && !this.irradianceTexture && (this.irradianceTexture = RP), AP
           }
+        }, (() => {
+          const sP = "function" === typeof Symbol && Symbol.metadata ? Object.create(aP[Symbol.metadata] ?? null) : void 0;
+          JP = [(0, fP.F)()], RP = [(0, fP.D)()], wP = [(0, fP.D)()], HP = [(0, fP.F)("rotationY")], ZP = [(0, fP.F)("files")], nP = [(0, fP.F)("forcedExtension")], DP = [(0, fP.F)("extensions")], TP = [(0, fP.s)("textureMatrix")], hP = [(0, fP.s)("textureMatrixRefraction")], (0, AP.j)(PP, null, wP, {
+            kind: "getter",
+            name: "boundingBoxSize",
+            static: !1,
+            private: !1,
+            access: {
+              has: PP => "boundingBoxSize" in PP,
+              get: PP => PP.boundingBoxSize
+            },
+            metadata: sP
+          }, null, YP), (0, AP.j)(PP, null, HP, {
+            kind: "setter",
+            name: "rotationY",
+            static: !1,
+            private: !1,
+            access: {
+              has: PP => "rotationY" in PP,
+              set: (PP, JP) => {
+                PP.rotationY = JP
+              }
+            },
+            metadata: sP
+          }, null, YP), (0, AP.j)(null, null, JP, {
+            kind: "field",
+            name: "url",
+            static: !1,
+            private: !1,
+            access: {
+              has: PP => "url" in PP,
+              get: PP => PP.url,
+              set: (PP, JP) => {
+                PP.url = JP
+              }
+            },
+            metadata: sP
+          }, iP, WP), (0, AP.j)(null, null, RP, {
+            kind: "field",
+            name: "boundingBoxPosition",
+            static: !1,
+            private: !1,
+            access: {
+              has: PP => "boundingBoxPosition" in PP,
+              get: PP => PP.boundingBoxPosition,
+              set: (PP, JP) => {
+                PP.boundingBoxPosition = JP
+              }
+            },
+            metadata: sP
+          }, mP, OP), (0, AP.j)(null, null, ZP, {
+            kind: "field",
+            name: "_files",
+            static: !1,
+            private: !1,
+            access: {
+              has: PP => "_files" in PP,
+              get: PP => PP._files,
+              set: (PP, JP) => {
+                PP._files = JP
+              }
+            },
+            metadata: sP
+          }, rP, XP), (0, AP.j)(null, null, nP, {
+            kind: "field",
+            name: "_forcedExtension",
+            static: !1,
+            private: !1,
+            access: {
+              has: PP => "_forcedExtension" in PP,
+              get: PP => PP._forcedExtension,
+              set: (PP, JP) => {
+                PP._forcedExtension = JP
+              }
+            },
+            metadata: sP
+          }, oP, NP), (0, AP.j)(null, null, DP, {
+            kind: "field",
+            name: "_extensions",
+            static: !1,
+            private: !1,
+            access: {
+              has: PP => "_extensions" in PP,
+              get: PP => PP._extensions,
+              set: (PP, JP) => {
+                PP._extensions = JP
+              }
+            },
+            metadata: sP
+          }, cP, FP), (0, AP.j)(null, null, TP, {
+            kind: "field",
+            name: "_textureMatrix",
+            static: !1,
+            private: !1,
+            access: {
+              has: PP => "_textureMatrix" in PP,
+              get: PP => PP._textureMatrix,
+              set: (PP, JP) => {
+                PP._textureMatrix = JP
+              }
+            },
+            metadata: sP
+          }, kP, qP), (0, AP.j)(null, null, hP, {
+            kind: "field",
+            name: "_textureMatrixRefraction",
+            static: !1,
+            private: !1,
+            access: {
+              has: PP => "_textureMatrixRefraction" in PP,
+              get: PP => PP._textureMatrixRefraction,
+              set: (PP, JP) => {
+                PP._textureMatrixRefraction = JP
+              }
+            },
+            metadata: sP
+          }, eP, dP), sP && Object.defineProperty(PP, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: sP
+          })
+        })(), PP
+      })(),
+      ZP = !1;
+
+    function nP(PP, JP, RP) {
+      let AP = "";
+      for (const fP of PP) AP += fP;
+      return new HP(AP, JP, null, RP, PP)
+    }
+
+    function DP(PP, JP) {
+      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+        AP = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      const fP = JP.useDelayedTextureLoading;
+      JP.useDelayedTextureLoading = !1;
+      const sP = new HP(PP, JP, null, !1, null, null, null, void 0, !0, RP, AP);
+      return JP.useDelayedTextureLoading = fP, sP
+    }
+
+    function TP(PP, JP, RP) {
+      const AP = gP.d.Parse((() => {
+        let AP = !1;
+        return PP.prefiltered && (AP = PP.prefiltered), new HP(RP + (PP.url ?? PP.name), JP, PP.extensions, !1, PP.files || null, null, null, void 0, AP, PP.forcedExtension)
+      }), PP, JP);
+      if (PP.boundingBoxPosition && (AP.boundingBoxPosition = SP.s.FromArray(PP.boundingBoxPosition)), PP.boundingBoxSize && (AP.boundingBoxSize = SP.s.FromArray(PP.boundingBoxSize)), PP.animations)
+        for (let fP = 0; fP < PP.animations.length; fP++) {
+          const JP = PP.animations[fP],
+            RP = (0, wP.c)("BABYLON.Animation");
+          RP && AP.animations.push(RP.Parse(JP))
         }
-      }, (() => {
-        const Vb = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        Lb = [(0, Hb.E)()], Qb = [(0, Hb.E)()], Fb = [(0, Hb.E)()], wb = [(0, Hb.E)()], Xb = [(0, Hb.E)()], (0, Yb.i)(null, null, Lb, {
-          kind: "field",
-          name: "name",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "name" in bb,
-            get: bb => bb.name,
-            set: (bb, Lb) => {
-              bb.name = Lb
-            }
-          },
-          metadata: Vb
-        }, Gb, Tb), (0, Yb.i)(null, null, Qb, {
-          kind: "field",
-          name: "id",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "id" in bb,
-            get: bb => bb.id,
-            set: (bb, Lb) => {
-              bb.id = Lb
-            }
-          },
-          metadata: Vb
-        }, kb, ib), (0, Yb.i)(null, null, Fb, {
-          kind: "field",
-          name: "uniqueId",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "uniqueId" in bb,
-            get: bb => bb.uniqueId,
-            set: (bb, Lb) => {
-              bb.uniqueId = Lb
-            }
-          },
-          metadata: Vb
-        }, ab, lb), (0, Yb.i)(null, null, wb, {
-          kind: "field",
-          name: "state",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "state" in bb,
-            get: bb => bb.state,
-            set: (bb, Lb) => {
-              bb.state = Lb
-            }
-          },
-          metadata: Vb
-        }, Nb, sb), (0, Yb.i)(null, null, Xb, {
-          kind: "field",
-          name: "metadata",
-          static: !1,
-          private: !1,
-          access: {
-            has: bb => "metadata" in bb,
-            get: bb => bb.metadata,
-            set: (bb, Lb) => {
-              bb.metadata = Lb
-            }
-          },
-          metadata: Vb
-        }, xb, zb), Vb && Object.defineProperty(bb, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: Vb
-        })
-      })(), bb._AnimationRangeFactory = (bb, Lb, Qb) => {
-        throw (0, fb.h)("AnimationRange")
-      }, bb._NodeConstructors = {}, bb
-    })()
+      return AP
+    }
+    ZP || (ZP = !0, HP.CreateFromImages = nP, HP.CreateFromPrefilteredData = DP, HP.Parse = TP, lP.h._CubeTextureParser = TP, (0, wP.f)("BABYLON.CubeTexture", HP))
+  },
+  45692: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => wP
+    });
+    var AP = RP(42702),
+      fP = RP(45023),
+      sP = RP(44483),
+      SP = RP(44395),
+      GP = RP(44389);
+    let lP = !1;
+    class wP extends fP.h {
+      constructor(PP, JP, RP) {
+        let AP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          wP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
+          IP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
+          gP = arguments.length > 6 ? arguments[6] : void 0;
+        const jP = !RP || RP._isScene;
+        super(null, jP ? RP : RP?.Rp, jP ? !AP : RP, gP, wP, void 0, void 0, void 0, void 0, IP), lP || (lP = !0, SP.ThinEngine.prototype.createDynamicTexture = function(PP, JP, RP, AP) {
+          const fP = new GP.d(this, 4);
+          return fP.baseWidth = PP, fP.baseHeight = JP, RP && (PP = this.needPOTTextures ? (0, sP.i)(PP, this._caps.maxTextureSize) : PP, JP = this.needPOTTextures ? (0, sP.i)(JP, this._caps.maxTextureSize) : JP), fP.width = PP, fP.height = JP, fP.isReady = !1, fP.generateMipMaps = RP, fP.samplingMode = AP, this.updateTextureSamplingMode(AP, fP), this._internalTexturesCache.push(fP), fP
+        }, SP.ThinEngine.prototype.updateDynamicTexture = function(PP, JP, RP) {
+          let AP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+            fP = arguments.length > 4 ? arguments[4] : void 0,
+            sP = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+          if (!PP) return;
+          const SP = this._gl,
+            GP = SP.TEXTURE_2D,
+            lP = this._bindTextureDirectly(GP, PP, !0, sP);
+          this._unpackFlipY(void 0 === RP ? PP.invertY : RP), AP && SP.pixelStorei(SP.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
+          const wP = this._getWebGLTextureType(PP.type),
+            IP = this._getInternalFormat(fP || PP.format),
+            gP = this._getRGBABufferInternalSizedFormat(PP.type, IP);
+          SP.texImage2D(GP, 0, gP, IP, wP, JP), PP.generateMipMaps && SP.generateMipmap(GP), lP || this._bindTextureDirectly(GP, null), AP && SP.pixelStorei(SP.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), fP && (PP.format = fP), PP._dynamicTextureSource = JP, PP._premulAlpha = AP, PP.invertY = RP || !1, PP.isReady = !0
+        }), this.name = PP, this.wrapU = fP.h.CLAMP_ADDRESSMODE, this.wrapV = fP.h.CLAMP_ADDRESSMODE, this._generateMipMaps = AP;
+        const vP = this._getEngine();
+        if (!vP) return;
+        if (JP.getContext) this._canvas = JP, this._ownCanvas = !1, this._texture = vP.createDynamicTexture(this._canvas.width, this._canvas.height, AP, wP);
+        else {
+          this._canvas = vP.createCanvas(1, 1), this._ownCanvas = !0;
+          const PP = JP;
+          PP.width || 0 === PP.width ? this._texture = vP.createDynamicTexture(PP.width, PP.height, AP, wP) : this._texture = vP.createDynamicTexture(JP, JP, AP, wP)
+        }
+        const yP = this.getSize();
+        this._canvas.width !== yP.width && (this._canvas.width = yP.width), this._canvas.height !== yP.height && (this._canvas.height = yP.height), this._context = this._canvas.getContext("2d")
+      }
+      getClassName() {
+        return "DynamicTexture"
+      }
+      get canRescale() {
+        return !0
+      }
+      _recreate(PP) {
+        this._canvas.width = PP.width, this._canvas.height = PP.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(PP.width, PP.height, this._generateMipMaps, this.samplingMode)
+      }
+      scale(PP) {
+        const JP = this.getSize();
+        JP.width *= PP, JP.height *= PP, this._recreate(JP)
+      }
+      scaleTo(PP, JP) {
+        const RP = this.getSize();
+        RP.width = PP, RP.height = JP, this._recreate(RP)
+      }
+      getContext() {
+        return this._context
+      }
+      clear(PP) {
+        const JP = this.getSize();
+        PP && (this._context.fillStyle = PP), this._context.clearRect(0, 0, JP.width, JP.height)
+      }
+      update(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === PP || PP, JP, this._format || void 0, void 0, RP)
+      }
+      drawText(PP, JP, RP, AP, fP, sP, SP) {
+        let GP = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
+        const lP = this.getSize();
+        if (sP && (this._context.fillStyle = sP, this._context.fillRect(0, 0, lP.width, lP.height)), this._context.font = AP, null === JP || void 0 === JP) {
+          const RP = this._context.measureText(PP);
+          JP = (lP.width - RP.width) / 2
+        }
+        if (null === RP || void 0 === RP) {
+          const PP = parseInt(AP.replace(/\D/g, ""));
+          RP = lP.height / 2 + PP / 3.65
+        }
+        this._context.fillStyle = fP || "", this._context.fillText(PP, JP, RP), GP && this.update(SP)
+      }
+      dispose() {
+        super.dispose(), this._ownCanvas && this._canvas?.remove?.(), this._canvas = null, this._context = null
+      }
+      clone() {
+        const PP = this.YM();
+        if (!PP) return this;
+        const JP = this.getSize(),
+          RP = new wP(this.name, JP, PP, this._generateMipMaps);
+        return RP.hasAlpha = this.hasAlpha, RP.level = this.level, RP.wrapU = this.wrapU, RP.wrapV = this.wrapV, RP
+      }
+      serialize() {
+        const PP = this.YM();
+        PP && !PP.isReady() && AP.e.Warn("The scene must be ready before serializing the dynamic texture");
+        const JP = super.serialize();
+        return wP._IsCanvasElement(this._canvas) && (JP.base64String = this._canvas.toDataURL()), JP.invertY = this._invertY, JP.samplingMode = this.samplingMode, JP
+      }
+      static _IsCanvasElement(PP) {
+        return void 0 !== PP.toDataURL
+      }
+      _rebuild() {
+        this.update()
+      }
+    }
+  },
+  45666: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => fP
+    });
+    var AP = RP(45023);
+    class fP extends AP.h {
+      get depth() {
+        return this._depth
+      }
+      constructor(PP, JP, RP, fP, sP, SP) {
+        let GP = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          lP = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+          wP = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : AP.h.TRILINEAR_SAMPLINGMODE,
+          IP = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+          gP = arguments.length > 10 ? arguments[10] : void 0,
+          jP = arguments.length > 11 ? arguments[11] : void 0;
+        super(null, SP, !GP, lP), this.format = sP, this._texture = SP.Ky().createRawTexture2DArray(PP, JP, RP, fP, sP, GP, lP, wP, null, IP, gP ?? 0, jP), this._depth = fP, this.is2DArray = !0
+      }
+      update(PP) {
+        this.updateMipLevel(PP, 0)
+      }
+      updateMipLevel(PP, JP) {
+        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, PP, this._texture.format, this._texture.invertY, null, this._texture.type, JP)
+      }
+      static CreateRGBATexture(PP, JP, RP, AP, sP) {
+        return new fP(PP, JP, RP, AP, 5, sP, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
+      }
+    }
+  },
+  45657: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => AP.b
+    });
+    var AP = RP(44912);
+    (0, AP.c)()
+  },
+  44638: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => AP.f
+    });
+    var AP = RP(44646);
+    (0, AP.b)()
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

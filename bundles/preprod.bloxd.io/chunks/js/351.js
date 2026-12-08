@@ -1,9 +1,68 @@
 export const id = 351;
 export const ids = [351];
 export const modules = {
-  55003: bb => {
-    bb.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAABACAYAAAATffeWAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAALqSURBVFiF3Ze/T1NRFMc/73lb01IKija1TUv5MTgYojEsCungREiYnBxYHHUwLpLwBxhno4thYXDRyWCYHAiwSAyJMUQSWh4lLaQCJrVpoS3U4fU929De+2JNIH6X+3LuPd9+3733fU+PNv7mcdUlQgBMbqwAEAn42c7miAT8HPp+AjD68INGE+gA5UqmIbidzTWMMujKFSoCLW9Qr6JQOrbH2cFhNUFiP41FUqjoFEsVAHtUQQCkCm6iGKytpgHw3Or/o0rxksLl6aNc3KQauMtc3E0kEIJ3y+bsjX5nClyePpJbywz0hEllM2hjYVNV3gC/XIJ43hE2n+zRHIyjEkPBnZbnb6ElfeyyWylfSuAU/wGBMA5K0g1bnJmoSgmGenfaU/BoVwAQ9ZbsYNUXs5+n9BRI/EBEvSWqvhiiZiqncJKSK6j6YliOdP/7F7ziBIBkes9cMXpJSqC7RIiRhXkmN1bwihNevP0EQH/4ijTRJgDo6uq0A88e3IOaNyzFx5QEAuDjzREApnPrtg++v37buYJ2IMqVjL2J9bAsHoWniCk9ZR/VoQ+u+hoXqPxAfN261vIq+zu3FC8AulPjaEnQVva5IBCqBSo/aKnAOCi1mmpU8Lrjzw9YNRIgddENu4JXQbNGtvSDhlvYHbKrdBSDVEF9xKf2wCIs+0wS1T63nHWJEKL7jlLB2d+DBoKnmRWmc+uMLMw7JhD2dw98M3IEY9L1p6CpbprSDwByv3qbTjq5jdJNdOIV5+wY/wb/xg+cfvtNFfxIXkAzNjg69tvBZHqPpfgY5UqGqVpM2i8EY2byrmHWRSvZCfT6RIvIaTKAPjs4TDDmb+gTLNRbnFRBsz5Byzu0tHIlw9pqEur6hO1sBnBTLm4CETmBljeYi5s9A59NomgsTGI/jcvTB8g7F5HYTzPQEyZRxCZy1aQ7UaAtzkxUZSV+/MlLdb/QTok/+6/x7AmkfmAclNT9ApJ/Y0OdTcMN+A0wtxYL17jcCgAAAABJRU5ErkJggg==","alphaCutoff":0.05000000074505806,"vertices":[0.16347,0.71526,-0.5358,0.16347,0.71526,-0.5358,0.16347,0.71526,-0.5358,0.20306,0.69746,-0.6124,0.20306,0.69746,-0.6124,0.20306,0.69746,-0.6124,0.5198,0.83983,0,0.5198,0.83983,0,0.5198,0.83983,0,0.20306,0.34873,-0.1124,0.20306,0.34873,-0.1124,0.20306,0.34873,-0.1124,0.16347,0.36653,-0.0358,0.16347,0.36653,-0.0358,0.16347,0.36653,-0.0358,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.4802,0.85763,0.0765,0.4802,0.85763,0.0765,0.4802,0.85763,0.0765,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.16347,0.36653,-0.0358,0.16347,0.36653,-0.0358,0.16347,0.36653,-0.0358,0.20306,0.34873,-0.1124,0.20306,0.34873,-0.1124,0.20306,0.34873,-0.1124,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.20306,0,0.3876,0.20306,0,0.3876,0.20306,0,0.3876,0.16347,0.0178,0.4642,0.16347,0.0178,0.4642,0.16347,0.0178,0.4642,0.4802,0.16017,1.0765,0.4802,0.16017,1.0765,0.4802,0.16017,1.0765,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.5198,0.14237,1,0.5198,0.14237,1,0.5198,0.14237,1,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.83653,0.63347,1.1124,0.83653,0.63347,1.1124,0.83653,0.63347,1.1124,0.5198,0.14237,1,0.5198,0.14237,1,0.5198,0.14237,1,0.4802,0.16017,1.0765,0.4802,0.16017,1.0765,0.4802,0.16017,1.0765,0.79694,0.30254,1.6889,0.79694,0.30254,1.6889,0.79694,0.30254,1.6889,0.79694,0.65127,1.1889,0.79694,0.65127,1.1889,0.79694,0.65127,1.1889,0.83653,0.28474,1.6124,0.83653,0.28474,1.6124,0.83653,0.28474,1.6124,0.4802,0.85763,0.0765,0.4802,0.85763,0.0765,0.4802,0.85763,0.0765,0.5198,0.83983,0,0.5198,0.83983,0,0.5198,0.83983,0,0.83653,0.9822,0.6124,0.83653,0.9822,0.6124,0.83653,0.9822,0.6124,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.5198,0.4911,0.5,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.4802,0.5089,0.5765,0.79694,0.65127,1.1889,0.79694,0.65127,1.1889,0.79694,0.65127,1.1889,0.79694,1,0.6889,0.79694,1,0.6889,0.79694,1,0.6889,0.83653,0.63347,1.1124,0.83653,0.63347,1.1124,0.83653,0.63347,1.1124],"uvs":[0.622708,0.123599,0.004605,0.123841,0.505609,0.23497,0.495366,0.24885,0.565007,0.123599,0.505609,0.249395,0.99443,0.249395,0.560097,0.123599,0.004605,0.24885,0.495366,0.12616,0.505609,0.219333,0.565007,0.001394,0.622708,0.001394,0.505609,0.233758,0.004605,0.001151,0.99443,0.233758,0.502457,0.001394,0.495366,0.001151,0.99443,0.23497,0.495366,0.123841,0.502457,0.123599,0.004605,0.12616,0.560097,0.001394,0.99443,0.219333,0.622708,0.373599,0.004605,0.373841,0.505609,0.48497,0.495366,0.49885,0.565007,0.373599,0.505609,0.499395,0.99443,0.499395,0.560097,0.373599,0.004605,0.49885,0.495366,0.37616,0.505609,0.469333,0.565007,0.251394,0.622708,0.251394,0.505609,0.483758,0.004605,0.251151,0.99443,0.483758,0.502457,0.251394,0.495366,0.251151,0.99443,0.48497,0.495366,0.373841,0.502457,0.373599,0.004605,0.37616,0.560097,0.251394,0.99443,0.469333,0.622708,0.623599,0.004605,0.623841,0.505609,0.73497,0.495366,0.74885,0.565007,0.623599,0.505609,0.749395,0.99443,0.749395,0.560097,0.623599,0.004605,0.74885,0.495366,0.62616,0.505609,0.719333,0.565007,0.501394,0.622708,0.501394,0.505609,0.733758,0.004605,0.501151,0.99443,0.733758,0.502457,0.501394,0.495366,0.501151,0.99443,0.73497,0.495366,0.623841,0.502457,0.623599,0.004605,0.62616,0.560097,0.501394,0.99443,0.719333,0.622708,0.873599,0.004605,0.873841,0.505609,0.98497,0.495366,0.99885,0.565007,0.873599,0.505609,0.999395,0.99443,0.999395,0.560097,0.873599,0.004605,0.99885,0.495366,0.87616,0.505609,0.969333,0.565007,0.751394,0.622708,0.751394,0.505609,0.983758,0.004605,0.751151,0.99443,0.983758,0.502457,0.751394,0.495366,0.751151,0.99443,0.98497,0.495366,0.873841,0.502457,0.873599,0.004605,0.87616,0.560097,0.751394,0.99443,0.969333],"indices":[2,5,6,8,3,9,4,0,11,11,0,12,17,14,19,14,1,19,2,6,18,20,7,22,8,9,21,10,13,23,13,15,23,20,22,16,26,29,30,32,27,33,28,24,35,35,24,36,41,38,43,38,25,43,26,30,42,44,31,46,32,33,45,34,37,47,37,39,47,44,46,40,50,53,54,56,51,57,52,48,59,59,48,60,65,62,67,62,49,67,50,54,66,68,55,70,56,57,69,58,61,71,61,63,71,68,70,64,74,77,78,80,75,81,76,72,83,83,72,84,89,86,91,86,73,91,74,78,90,92,79,94,80,81,93,82,85,95,85,87,95,92,94,88],"shades":[0.85,0.85,0.7,0.7,0.85,0.85,0.85,0.7,0.85,1,1,0.7,0.85,0.85,0.7,0.7,0.85,0.85,0.85,0.7,0.85,1,1,0.7,0.85,0.85,0.7,0.7,0.85,0.85,0.85,0.7,0.85,1,1,0.7,0.85,0.85,0.7,0.7,0.85,0.85,0.85,0.7,0.85,1,1,0.7]}')
+  55260: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      default: () => AP
+    });
+    const AP = {
+      welcome: RP.p + "static/media/welcome.be414805a7c783d387a7.svg",
+      games_10: RP.p + "static/media/games_10.dec8738350e8ca033dfd.svg",
+      games_25: RP.p + "static/media/games_25.ee8d0b5789e37a993e67.svg",
+      games_100: RP.p + "static/media/games_100.7c5a5363be5ad161affa.svg",
+      games_1000: RP.p + "static/media/games_1000.0fe023ec367e2a894903.svg",
+      play_hour: RP.p + "static/media/play_hour.e5c21282e59766955a85.svg",
+      play_3_hours: RP.p + "static/media/play_3_hours.e1ad1717a53c198adf24.svg",
+      play_10_hours: RP.p + "static/media/play_10_hours.6e77a3d24a27474ed76e.svg",
+      first_win: RP.p + "static/media/first_win.61235402b633372c130b.svg",
+      wins_25: RP.p + "static/media/wins_25.18a43f30215d6a26c84d.svg",
+      wins_250: RP.p + "static/media/wins_250.ddee71edf476f3b4f320.svg",
+      try_again: RP.p + "static/media/try_again.cc21320de2af593b8f51.svg",
+      losses_100: RP.p + "static/media/losses_100.f8513593a160579d325e.svg",
+      losses_1000: RP.p + "static/media/losses_1000.fdb33ec214bdc4028bcc.svg",
+      blocks_placed_100: RP.p + "static/media/blocks_placed_100.51ed3e3a13f9cbc7af1d.svg",
+      blocks_placed_10000: RP.p + "static/media/blocks_placed_10000.25722531aa0a3c7771a1.svg",
+      blocks_placed_100000: RP.p + "static/media/blocks_placed_100000.829cf36d13715ce86a82.svg",
+      blocks_broken_100: RP.p + "static/media/blocks_broken_100.67609902c89727f2d1b9.svg",
+      blocks_broken_10000: RP.p + "static/media/blocks_broken_10000.c223224b9f4135fa98d7.svg",
+      blocks_broken_100000: RP.p + "static/media/blocks_broken_100000.a3af8265e2b6ae086176.svg",
+      items_crafted_50: RP.p + "static/media/items_crafted_50.260acf199ebc90330cde.svg",
+      items_crafted_1000: RP.p + "static/media/items_crafted_1000.77df6f05c2a4ab7c6d62.svg",
+      items_crafted_10000: RP.p + "static/media/items_crafted_10000.aabc077dec977334d031.svg",
+      first_player_kill: RP.p + "static/media/first_player_kill.593c147ac61f82c6ad6b.svg",
+      player_kills_50: RP.p + "static/media/player_kills_50.1c5b92a998d50ac7bb72.svg",
+      player_kills_500: RP.p + "static/media/player_kills_500.6552bd9457d6c50dd8a9.svg",
+      mob_kills_10: RP.p + "static/media/mob_kills_10.f011f3a6869c1a4e0c6f.svg",
+      mob_kills_100: RP.p + "static/media/mob_kills_100.01d535b808780bfe697c.svg",
+      mob_kills_1000: RP.p + "static/media/mob_kills_1000.25fefa641895a995fc4b.svg",
+      fish_10: RP.p + "static/media/fish_10.2eea38882c1145e0de02.svg",
+      fish_100: RP.p + "static/media/fish_100.f5bbddc45dbee27edd22.svg",
+      fish_1000: RP.p + "static/media/fish_1000.accbc187a23d5e9d8a60.svg",
+      chests_10: RP.p + "static/media/chests_10.4f1f40e23ad15d3675e4.svg",
+      chests_100: RP.p + "static/media/chests_100.344a7b671f74c00ab43a.svg",
+      chests_1000: RP.p + "static/media/chests_1000.f7be606baccdfe1424f5.svg",
+      jumps_1000: RP.p + "static/media/jumps_1000.f1cb36fbada51ee59ebf.svg",
+      jumps_25000: RP.p + "static/media/jumps_25000.4b83d5d1ac6ed6084e95.svg",
+      jumps_250000: RP.p + "static/media/jumps_250000.d354b8bd68f90dabdc32.svg",
+      first_emote: RP.p + "static/media/first_emote.57cd0eaeea0433ed6f6e.svg",
+      emotes_100: RP.p + "static/media/emotes_100.210b7019e4f10c36f036.svg",
+      modes_2: RP.p + "static/media/modes_2.6d055f4f5217c2384aed.svg",
+      explorer: RP.p + "static/media/explorer.a28e3883f3853cd03199.svg",
+      globetrotter: RP.p + "static/media/globetrotter.813bd77bf01d55e1fbd4.svg",
+      logged_in: RP.p + "static/media/logged_in.80042bef1ccdfe377067.svg",
+      mobile_app: RP.p + "static/media/mobile_app.6233b3456250085ce385.svg",
+      own_world: RP.p + "static/media/own_world.1918ff2f185185c1bc61.svg",
+      party_game: RP.p + "static/media/party_game.07104669e18ad044c2d9.svg",
+      met_developer: RP.p + "static/media/met_developer.96923ec9807edf1bde09.svg",
+      defeat_founder: RP.p + "static/media/defeat_founder.decbf9e575954805a6c4.svg",
+      defeat_slushie: RP.p + "static/media/defeat_slushie.06b1acbbd08bad8033f6.svg",
+      create_party: RP.p + "static/media/create_party.192ad1529d898dcb1478.svg",
+      add_friend: RP.p + "static/media/add_friend.b63296fb5fdba9fef6fa.svg",
+      publish_game: RP.p + "static/media/publish_game.5d616e7be31f48a69c47.svg",
+      youtube_visit: RP.p + "static/media/youtube_visit.085ee85f211b35a307ef.svg",
+      discord_visit: RP.p + "static/media/discord_visit.4c449e9dcf239c66a558.svg"
+    }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

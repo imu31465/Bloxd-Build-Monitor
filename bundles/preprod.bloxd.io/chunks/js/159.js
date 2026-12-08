@@ -1,210 +1,115 @@
 export const id = 159;
-export const ids = [159, 335];
+export const ids = [159];
 export const modules = {
-  44689: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => wb,
-      installListedShaderPack: () => Fb
+  36867: (PP, JP, RP) => {
+    RP.d(JP, {
+      startHarnessShaderPack: () => gP
     });
-    var Yb = Qb(8572),
-      Vb = Qb(4877),
-      Hb = Qb(1484),
-      Sb = Qb(8637),
-      rb = Qb(4869),
-      fb = Qb(4862),
-      mb = Qb(8682),
-      Ab = Qb(8671);
-    async function Fb(bb) {
-      const Lb = await (0, Sb.loadPageShaderPackCompiler)();
-      if (null === Lb) return {
-        kind: "failed",
-        reason: "compiler"
-      };
-      const Qb = await wb(bb, Lb);
-      return "failed" === Qb.kind ? Qb : await (0, mb.saveShaderPack)(Qb.stored, Lb) ? ((0, fb.f)(), Qb) : {
-        kind: "failed",
-        reason: "save"
-      }
-    }
-    async function wb(bb, Lb) {
-      const Qb = await async function(bb) {
-        let {
-          packId: Lb,
-          sourceHash: Qb
-        } = bb;
-        try {
-          const bb = await fetch(`${Hb.clientSideServerUrls.s3Url}/${(0,Yb.U)(Lb,Qb)}`, {
-            headers: {
-              Accept: "application/json"
-            }
-          });
-          if (!bb.ok) return console.error(`Failed to download shader pack ${Lb} (${bb.status})`), null;
-          const Vb = await bb.json();
-          return "object" !== typeof Vb || null === Vb ? (console.error(`Shader pack ${Lb}'s source isn't an object`), null) : Vb
-        } catch (Vb) {
-          return console.error(`Failed to download shader pack ${Lb}`, Vb), null
-        }
-      }(bb);
-      if (null === Qb) return {
-        kind: "failed",
-        reason: "download"
-      };
+    var AP = RP(8653),
+      fP = RP(5006),
+      sP = RP(8741),
+      SP = RP(8718),
+      GP = RP(5002),
+      lP = RP(4989),
+      wP = RP(5037),
+      IP = RP(8746);
+    async function gP(PP, JP) {
       const {
-        apiVersion: Sb,
-        keepCircleShadows: fb
-      } = Qb;
-      if (!(0, rb.h)(Sb)) return {
-        kind: "failed",
-        reason: "apiVersion"
-      };
-      const Fb = (0, Vb.o)(Qb.files);
-      if ("string" === typeof Fb) return console.error(`A listed shader pack breaks the pack rules: ${Fb}`), {
-        kind: "failed",
-        reason: "invalid"
-      };
-      const wb = await (0, Ab.g)(Lb, Fb, !1);
-      if (!1 === (null === wb || void 0 === wb ? void 0 : wb.ok)) return {
-        kind: "failed",
-        reason: "errors"
-      };
-      const Xb = {
-        manifest: (0, Yb.n)(bb, {
-          apiVersion: Sb,
-          keepCircleShadows: fb
-        }),
-        files: Fb
-      };
-      return {
-        kind: "loaded",
-        stored: (0, mb.toStoredShaderPack)(Xb, wb, {
-          packId: bb.packId,
-          sourceHash: bb.sourceHash
-        })
+        stored: RP,
+        info: gP
+      } = await async function(PP, JP) {
+        const RP = await async function(PP) {
+          const JP = await fetch(PP);
+          if (!JP.ok) throw new Error(`Couldn't fetch the shader pack at ${PP}: HTTP ${JP.status}`);
+          const RP = await JP.json();
+          if (!(0, AP.h)(RP)) throw new Error(`The shader pack at ${PP} isn't a shader pack listing source`);
+          return RP
+        }(PP);
+        if (!(0, GP.h)(RP.apiVersion)) throw new Error(`The pack is for shader pack API version ${RP.apiVersion}; this build runs version ${GP.b}`);
+        const lP = {
+            manifest: {
+              apiVersion: RP.apiVersion,
+              name: RP.name,
+              author: RP.author,
+              description: null,
+              keepCircleShadows: !0 === RP.keepCircleShadows
+            },
+            files: RP.files,
+            validation: null
+          },
+          gP = {
+            url: PP,
+            name: RP.name,
+            features: [],
+            errors: [],
+            runsInMode: !1
+          },
+          jP = (0, fP.u)(RP.files);
+        if ("string" === typeof jP) return gP.errors = [{
+          file: null,
+          line: 0,
+          message: jP
+        }], {
+          stored: lP,
+          info: gP
+        };
+        const vP = await (0, SP.loadPageShaderPackCompiler)();
+        if (!vP) throw new Error("The shader pack compiler couldn't load");
+        const yP = await (0, IP.f)(vP, jP, !1);
+        if (!yP) throw new Error("No WebGPU device could validate the shader pack");
+        if (gP.errors = [...yP.errors], yP.ok) {
+          const PP = vP.gC(jP, (0, wP.shaderPackTextures)());
+          gP.features = (0, fP.s)(PP), gP.runsInMode = (0, sP.s)(PP.variants, JP)
+        }
+        return {
+          stored: {
+            ...lP,
+            validation: yP
+          },
+          info: gP
+        }
+      }(PP, JP), [jP] = gP.errors;
+      if (jP) {
+        const PP = null === jP.file ? "" : `${jP.file}:${jP.line}: `,
+          JP = gP.errors.length > 1 ? ` (${gP.errors.length-1} more)` : "";
+        return {
+          info: gP,
+          problem: `The shader pack doesn't compile: ${PP}${jP.message}${JP}`
+        }
+      }
+      return gP.runsInMode ? ((0, lP.setHarnessUrlShaderPack)(RP, JP), {
+        info: gP,
+        problem: null
+      }) : {
+        info: gP,
+        problem: `The shader pack runs nothing in ${JP} mode`
       }
     }
   },
-  56733: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      followListingUpdates: () => Gb
+  8653: (PP, JP, RP) => {
+    RP.d(JP, {
+      B: () => sP,
+      E: () => GP,
+      H: () => SP,
+      K: () => AP,
+      N: () => jP,
+      R: () => IP,
+      U: () => nP,
+      Y: () => gP,
+      _: () => wP,
+      b: () => zP,
+      d: () => xP,
+      f: () => pP,
+      h: () => vP,
+      k: () => ZP,
+      o: () => yP,
+      p: () => TP,
+      t: () => lP,
+      v: () => fP,
+      x: () => DP
     });
-    var Yb = Qb(134),
-      Vb = Qb(23),
-      Hb = Qb(1868),
-      Sb = Qb(1403),
-      rb = Qb(8637),
-      fb = Qb(4869),
-      mb = Qb(4862),
-      Ab = Qb(44689),
-      Fb = Qb(8682),
-      wb = Qb(4886);
-    const Xb = ["apiVersion", "invalid", "errors"];
-    async function Gb(bb, Lb) {
-      const Qb = await Sb.userContextManager.getCurrentUserContext(),
-        Gb = await Hb.c.getShaderPackVersions(Qb, [Lb.packId]),
-        Tb = function(bb, Lb, Qb) {
-          var Yb;
-          if (void 0 === Qb || "unlisted" === Qb.status) return {
-            kind: "none"
-          };
-          if ("banned" === Qb.status) return {
-            kind: "remove"
-          };
-          if (!(0, fb.h)(Qb.apiVersion)) return {
-            kind: "none"
-          };
-          const {
-            sourceHash: Vb,
-            name: Hb,
-            ownerName: Sb,
-            description: rb
-          } = Qb;
-          return Vb !== Lb.sourceHash && Vb !== Lb.rejectedSourceHash ? {
-            kind: "update",
-            sourceHash: Vb,
-            name: Hb,
-            ownerName: Sb,
-            description: rb
-          } : Hb !== bb.manifest.name || Sb !== bb.manifest.author || (rb || null) !== (null !== (Yb = bb.manifest.description) && void 0 !== Yb ? Yb : null) ? {
-            kind: "rename",
-            name: Hb,
-            ownerName: Sb,
-            description: rb
-          } : {
-            kind: "none"
-          }
-        }(bb, Lb, (0, Yb.b)(Gb, Lb.packId));
-      if ("update" === Tb.kind && "landingPage" !== Vb.c.get("gameState")) return !1;
-      const kb = "update" === Tb.kind || "rename" === Tb.kind,
-        ib = kb ? await (0, rb.loadPageShaderPackCompiler)() : null;
-      if (kb && null === ib) return console.warn(`Didn't follow shader pack ${Lb.packId}'s listing: the shader pack compiler couldn't load`), !0;
-      const ab = await async function(bb, Lb, Qb, Yb) {
-        switch (Qb.kind) {
-          case "none":
-            return;
-          case "remove":
-            return null;
-          case "rename":
-            return {
-              ...bb, manifest: {
-                ...bb.manifest,
-                name: Qb.name,
-                author: Qb.ownerName,
-                description: Qb.description || null
-              }
-            };
-          case "update": {
-            if (null === Yb) return;
-            const {
-              sourceHash: Vb,
-              name: Hb,
-              ownerName: Sb,
-              description: rb
-            } = Qb, fb = await (0, Ab.b)({
-              packId: Lb.packId,
-              sourceHash: Vb,
-              name: Hb,
-              ownerName: Sb,
-              description: rb
-            }, Yb);
-            if ("loaded" === fb.kind && null !== fb.stored.validation) return fb.stored;
-            const mb = "failed" === fb.kind ? fb.reason : "no WebGPU device could check it";
-            return console.warn(`Didn't update shader pack ${Lb.packId}: ${mb}`), "failed" === fb.kind && Xb.includes(fb.reason) ? {
-              ...bb,
-              listing: {
-                ...Lb,
-                rejectedSourceHash: Vb
-              }
-            } : void 0
-          }
-        }
-      }(bb, Lb, Tb, ib);
-      return void 0 === ab || (await (0, Fb.replaceShaderPack)(bb, ab, ib) ? (null !== ab && ab.files === bb.files || (0, mb.f)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, wb.f)()) === JSON.stringify(bb)))
-    }
-  },
-  8572: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      A: () => xb,
-      D: () => Hb,
-      H: () => rb,
-      K: () => Sb,
-      L: () => Yb,
-      P: () => wb,
-      R: () => Ab,
-      U: () => sb,
-      V: () => Fb,
-      W: () => mb,
-      c: () => Tb,
-      d: () => ib,
-      g: () => kb,
-      h: () => Xb,
-      k: () => Nb,
-      n: () => Gb,
-      o: () => zb,
-      s: () => fb,
-      w: () => Vb
-    });
-    const Yb = ["forest", "desert", "water", "night", "cave"];
-    const Vb = {
+    const AP = ["forest", "desert", "water", "night", "cave"];
+    const fP = {
         full: {
           width: 3840,
           height: 2160
@@ -218,59 +123,59 @@ export const modules = {
           height: 360
         }
       },
-      Hb = ["popular", "updated", "newest"],
-      Sb = 3,
-      rb = 32,
-      fb = 300;
+      sP = ["popular", "updated", "newest"],
+      SP = 3,
+      GP = 32,
+      lP = 300;
 
-    function mb(bb, Lb) {
-      return bb.slice(0, Lb).replace(/[\uD800-\uDBFF]$/, "")
+    function wP(PP, JP) {
+      return PP.slice(0, JP).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const Ab = 64,
-      Fb = 512,
-      wb = 18e5;
+    const IP = 64,
+      gP = 512,
+      jP = 18e5;
 
-    function Xb(bb) {
-      const Lb = bb,
-        Qb = null === Lb || void 0 === Lb ? void 0 : Lb.files;
-      return "number" === typeof(null === Lb || void 0 === Lb ? void 0 : Lb.apiVersion) && "string" === typeof Lb.name && (null === Lb.author || "string" === typeof Lb.author) && (void 0 === Lb.keepCircleShadows || "boolean" === typeof Lb.keepCircleShadows) && "object" === typeof Qb && null !== Qb && Object.values(Qb).every((bb => "string" === typeof bb))
+    function vP(PP) {
+      const JP = PP,
+        RP = null === JP || void 0 === JP ? void 0 : JP.files;
+      return "number" === typeof(null === JP || void 0 === JP ? void 0 : JP.apiVersion) && "string" === typeof JP.name && (null === JP.author || "string" === typeof JP.author) && (void 0 === JP.keepCircleShadows || "boolean" === typeof JP.keepCircleShadows) && "object" === typeof RP && null !== RP && Object.values(RP).every((PP => "string" === typeof PP))
     }
 
-    function Gb(bb, Lb) {
+    function yP(PP, JP) {
       return {
-        apiVersion: Lb.apiVersion,
-        name: bb.name,
-        author: bb.ownerName,
-        description: bb.description || null,
-        keepCircleShadows: !0 === Lb.keepCircleShadows
+        apiVersion: JP.apiVersion,
+        name: PP.name,
+        author: PP.ownerName,
+        description: PP.description || null,
+        keepCircleShadows: !0 === JP.keepCircleShadows
       }
     }
-    const Tb = "Bloxdhub",
-      kb = "https://bloxdhub.com/shaders";
+    const zP = "Bloxdhub",
+      pP = "https://bloxdhub.com/shaders";
 
-    function ib(bb) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(bb)}`
+    function xP(PP) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(PP)}`
     }
-    const ab = "Screenshot generation failed.",
-      lb = "Its screenshots couldn't be generated:";
+    const LP = "Screenshot generation failed.",
+      HP = "Its screenshots couldn't be generated:";
 
-    function Nb(bb) {
-      var Lb;
-      return bb === ab || null !== (Lb = null === bb || void 0 === bb ? void 0 : bb.startsWith(lb)) && void 0 !== Lb && Lb
-    }
-
-    function sb(bb, Lb) {
-      return `shaderPacks/${bb}/${Lb}.json`
+    function ZP(PP) {
+      var JP;
+      return PP === LP || null !== (JP = null === PP || void 0 === PP ? void 0 : PP.startsWith(HP)) && void 0 !== JP && JP
     }
 
-    function xb(bb, Lb, Qb, Yb) {
-      return null === Lb.renderId ? zb(bb, Lb.baselineVersion, Qb, Yb) : `${bb}/${function(bb,Lb,Qb,Yb){return`shaderPacks/${bb}/${Lb}/${Qb}-${Yb}.webp`}(Lb.packId,Lb.renderId,Qb,Yb)}`
+    function nP(PP, JP) {
+      return `shaderPacks/${PP}/${JP}.json`
     }
 
-    function zb(bb, Lb, Qb, Yb) {
-      return `${bb}/${function(bb,Lb,Qb){return`shaderPacks/baseline/${bb}/${Lb}-${Qb}.webp`}(Lb,Qb,Yb)}`
+    function DP(PP, JP, RP, AP) {
+      return null === JP.renderId ? TP(PP, JP.baselineVersion, RP, AP) : `${PP}/${function(PP,JP,RP,AP){return`shaderPacks/${PP}/${JP}/${RP}-${AP}.webp`}(JP.packId,JP.renderId,RP,AP)}`
+    }
+
+    function TP(PP, JP, RP, AP) {
+      return `${PP}/${function(PP,JP,RP){return`shaderPacks/baseline/${PP}/${JP}-${RP}.webp`}(JP,RP,AP)}`
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

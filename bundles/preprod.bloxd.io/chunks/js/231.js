@@ -1,1070 +1,960 @@
 export const id = 231;
 export const ids = [231];
 export const modules = {
-  39707: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      default: () => wL
+  45418: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => sP,
+      f: () => SP
     });
-    var Yb = Qb(73),
-      Vb = Qb(1905),
-      Hb = Qb(445),
-      Sb = Qb(767),
-      rb = Qb(1999),
-      fb = Qb(1534),
-      mb = Qb(1919),
-      Ab = Qb(1868),
-      Fb = Qb(4683);
-    const wb = {
-      retries: 2,
-      minTimeout: 2e3
-    };
-    var Xb = Qb(1395),
-      Gb = Qb(1995),
-      Tb = Qb(1400),
-      kb = Qb(2367),
-      ib = Qb(1477),
-      ab = Qb(424),
-      lb = Qb(4e3),
-      Nb = Qb(5576),
-      sb = Qb(1821),
-      xb = Qb(1811),
-      zb = Qb(1889),
-      Pb = Qb(4325),
-      gb = Qb(4362),
-      Jb = Qb(16008),
-      eb = Qb(3615),
-      Kb = Qb(1385),
-      pb = Qb.n(Kb),
-      Mb = Qb(1729),
-      ob = Qb(1569);
+    var AP = RP(2419);
+    let fP = !1;
 
-    function jb(bb) {
-      let {
-        icon: Lb,
-        label: Qb,
-        value: Yb,
-        tone: Vb
-      } = bb;
-      return (0, ob.jsxs)("div", {
-        className: `PlayerProfileStat PlayerProfileStat--${Vb}`,
-        children: [(0, ob.jsx)(Mb.b, {
-          name: Lb,
-          className: "PlayerProfileStatIcon"
-        }), (0, ob.jsxs)("div", {
-          className: "PlayerProfileStatText",
-          children: [(0, ob.jsx)("div", {
-            className: "PlayerProfileStatLabel SmallTextLight",
-            children: Qb
-          }), (0, ob.jsx)("div", {
-            className: "PlayerProfileStatValue",
-            children: Yb
-          })]
-        })]
-      })
+    function sP() {
+      fP = !0
     }
-    var Ib = Qb(36660),
-      Eb = Qb(5973);
-    var Ob = Qb(5169),
-      Bb = Qb(1710),
-      hb = Qb(6128),
-      tb = Qb(6130),
-      Cb = Qb(6123);
 
-    function qb(bb, Lb, Qb) {
-      const Yb = [];
-      for (let Vb = Qb - (0, Eb.k)(Qb); Vb + Eb.b > Lb; Vb -= Eb.b) {
-        const Hb = [];
-        for (let Yb = Vb; Yb < Vb + Eb.b; Yb++) Hb.push(Yb < Lb || Yb > Qb ? null : {
-          day: Yb,
-          played: bb.has(Yb)
-        });
-        Yb.push({
-          start: Vb,
-          days: Hb
-        })
+    function SP() {
+      fP && (fP = !1, (0, AP.d)())
+    }
+  },
+  45248: (PP, JP, RP) => {
+    RP.d(JP, {
+      A: () => bP,
+      E: () => FP,
+      G: () => OP,
+      H: () => cP,
+      J: () => mP,
+      M: () => QP,
+      P: () => BP,
+      Q: () => XP,
+      c: () => CP,
+      d: () => qP,
+      h: () => iP,
+      i: () => MP,
+      k: () => WP,
+      n: () => YP,
+      q: () => kP,
+      s: () => rP,
+      w: () => NP,
+      y: () => oP
+    });
+    var AP = RP(1725),
+      fP = RP(23),
+      sP = RP(1548),
+      SP = RP(3827),
+      GP = RP(6872),
+      lP = RP(6833),
+      wP = RP(5615);
+    let IP, gP = !1,
+      jP = !1,
+      vP = !1,
+      yP = !1;
+    const zP = 1300,
+      pP = 3e3;
+    let xP = 0,
+      LP = !1,
+      HP = !1,
+      ZP = 0;
+    const nP = 2;
+    let DP = !1,
+      TP = !1;
+    const hP = new Set,
+      aP = new Set;
+
+    function YP() {
+      return gP
+    }
+
+    function iP() {
+      return HP
+    }
+
+    function WP() {
+      return TP
+    }
+
+    function mP() {
+      return (0, sP.r)() && !TP
+    }
+
+    function OP(PP) {
+      let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (PP !== TP) {
+        TP = PP;
+        for (const PP of [...aP]) PP(TP);
+        JP && BP()
       }
-      return Yb
     }
-    const ub = {
-      anyone: "homePage:profileVisibilityAnyone",
-      friends: "homePage:profileVisibilityFriends",
-      self: "homePage:profileVisibilitySelf"
-    };
 
-    function cb(bb) {
-      return bb instanceof HTMLElement && void 0 !== bb.dataset.day ? {
-        element: bb,
-        day: Number(bb.dataset.day)
-      } : null
+    function rP(PP) {
+      return aP.add(PP), () => {
+        aP.delete(PP)
+      }
     }
-    const yb = (0, Yb.memo)((function(bb) {
-        var Lb, Qb, Vb, Sb;
-        let {
-          playDays: rb,
-          hidden: fb,
-          extraPlayedDay: mb,
-          visibility: Ab,
-          onVisibilityChange: Fb,
-          userContext: wb,
-          ownStreak: Xb,
-          streakSaveWaitMs: Gb,
-          lastInGameDays: Tb,
-          onStreakSaved: kb
-        } = bb;
+
+    function XP() {
+      (0, GP.f)(SP.q.Menu, (0, sP.r)() ? 0 : SP.q.Menu)
+    }
+
+    function oP() {
+      HP = !1, ZP = 0, XP(), BP()
+    }
+
+    function NP(PP) {
+      return hP.add(PP), () => {
+        hP.delete(PP)
+      }
+    }
+
+    function cP(PP) {
+      jP = !1, PP !== gP && (gP = PP, yP = !1, clearTimeout(IP), vP = !gP && DP, gP ? (LP = !1, HP = !1, ZP = 0) : mP() && !DP && (HP = !0), DP = !1, gP && !mP() && tP(), VP(), vP && BP())
+    }
+
+    function FP(PP) {
+      PP !== LP && (LP = PP, PP || BP())
+    }
+
+    function kP() {
+      jP = !1, yP || !0 !== (0, wP.f)() || (yP = !0, clearTimeout(IP), IP = setTimeout(eP, zP))
+    }
+
+    function qP() {
+      return (!jP || performance.now() - xP > pP) && (jP = (0, lP.L)().lockPointer(), xP = performance.now()), jP
+    }
+
+    function eP() {
+      dP() && KP() && qP()
+    }
+
+    function dP() {
+      return mP() && !gP && !LP && !(0, AP.m)()
+    }
+
+    function KP() {
+      return vP && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, wP.d)()
+    }
+
+    function BP() {
+      mP() ? dP() && !HP && KP() && qP() : gP && !DP && tP()
+    }
+
+    function QP() {
+      HP ? (0, wP.e)() ? UP() : ZP = nP : BP()
+    }
+
+    function CP() {
+      ZP > 0 && 0 === --ZP && UP()
+    }
+
+    function MP() {
+      ZP = 0
+    }
+
+    function UP() {
+      dP() && !0 === (0, wP.f)() && qP()
+    }
+
+    function tP() {
+      DP = !0, (0, lP.L)().unlockPointer()
+    }
+
+    function bP() {
+      jP = !1, vP = !1, yP = !1, clearTimeout(IP), LP = !1, HP = !1, ZP = 0, DP = !1;
+      const PP = gP;
+      gP = !1, PP && VP()
+    }
+
+    function VP() {
+      for (const PP of [...hP]) PP(gP);
+      fP.m.lg("pointerLockUpdate", gP)
+    }
+  },
+  44041: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => jP,
+      h: () => GP,
+      i: () => gP,
+      k: () => wP,
+      o: () => SP,
+      p: () => IP,
+      t: () => lP
+    });
+    let AP = null,
+      fP = null,
+      sP = null;
+
+    function SP(PP) {
+      AP = PP
+    }
+
+    function GP() {
+      return AP
+    }
+
+    function lP(PP) {
+      fP = PP
+    }
+
+    function wP() {
+      return fP
+    }
+
+    function IP(PP) {
+      sP = PP
+    }
+
+    function gP() {
+      return sP
+    }
+
+    function jP() {
+      var PP, JP;
+      return !0 === (null === (PP = fP) || void 0 === PP || null === (JP = PP.currentViewer) || void 0 === JP ? void 0 : JP.inPlayback)
+    }
+  },
+  45411: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => SP,
+      h: () => sP,
+      l: () => GP
+    });
+    var AP = RP(45122),
+      fP = RP(39781);
+
+    function sP(PP) {
+      if (PP.queries.drawCensus() < AP.wb.BYTES) return null;
+      const JP = PP.memoryData(PP.scratch(), AP.wb.BYTES, 4, "the draw census");
+      return null === JP ? null : {
+        terrainOpaque: AP.wb.terrainOpaque(JP, 0),
+        terrainTransparent: AP.wb.terrainTransparent(JP, 0),
+        terrainPack: AP.wb.terrainPack(JP, 0),
+        earthSky: AP.wb.earthSky(JP, 0),
+        skyMeshes: AP.wb.skyMeshes(JP, 0),
+        regular: AP.wb.regular(JP, 0),
+        thin: AP.wb.thin(JP, 0),
+        line: AP.wb.line(JP, 0),
+        text: AP.wb.text(JP, 0),
+        particles: AP.wb.particles(JP, 0),
+        terrainParts: AP.wb.terrainParts(JP, 0),
+        terrainCompiling: AP.wb.terrainCompiling(JP, 0),
+        ringCopiesMax: AP.wb.ringCopiesMax(JP, 0),
+        ringBusyWrites: AP.wb.ringBusyWrites(JP, 0),
+        glCalls: AP.wb.glCalls(JP, 0),
+        glDraws: AP.wb.glDraws(JP, 0),
+        glBufferBinds: AP.wb.glBufferBinds(JP, 0),
+        glRangeBinds: AP.wb.glRangeBinds(JP, 0),
+        glAttributes: AP.wb.glAttributes(JP, 0),
+        glUniforms: AP.wb.glUniforms(JP, 0),
+        glBufferWrites: AP.wb.glBufferWrites(JP, 0),
+        glBufferBytes: AP.wb.glBufferBytes(JP, 0),
+        glTextureUploads: AP.wb.glTextureUploads(JP, 0),
+        glTextureBytes: AP.wb.glTextureBytes(JP, 0),
+        glPrograms: AP.wb.glPrograms(JP, 0),
+        glTextureBinds: AP.wb.glTextureBinds(JP, 0)
+      }
+    }
+
+    function SP(PP) {
+      const {
+        terrainOpaque: JP,
+        terrainTransparent: RP,
+        earthSky: AP,
+        skyMeshes: fP,
+        regular: sP,
+        thin: SP,
+        line: GP,
+        text: lP,
+        particles: wP
+      } = PP;
+      return JP + RP + AP + fP + sP + SP + GP + lP + wP
+    }
+
+    function GP() {
+      const PP = (0, fP.h)();
+      return !0 === (null === PP || void 0 === PP ? void 0 : PP.isCoreRunning) ? function(PP) {
+        const JP = sP(PP);
+        if (null === JP) return [];
         const {
-          t: ab,
-          selectedLanguage: lb
-        } = (0, ib.F)(), [Nb, sb] = (0, Yb.useState)("last12Months"), [xb, zb] = (0, Yb.useState)(null), [Pb, gb] = (0, Yb.useState)(null), {
-          played: Jb,
-          lastDay: eb
-        } = (0, Yb.useMemo)((() => {
-          const bb = new Set((0, Eb.j)(rb));
-          return null !== mb && bb.add(mb), {
-            played: bb,
-            lastDay: Math.max((0, Eb.i)(), ...bb)
-          }
-        }), [rb, mb]), Kb = (0, Yb.useMemo)((() => new Set(null === Xb || void 0 === Xb ? void 0 : Xb.savedPlayDays)), [null === Xb || void 0 === Xb ? void 0 : Xb.savedPlayDays]), Mb = (0, Yb.useMemo)((() => new Set(null === Xb || void 0 === Xb ? void 0 : Xb.frozenPlayDays)), [null === Xb || void 0 === Xb ? void 0 : Xb.frozenPlayDays]), jb = null !== (Lb = null === Xb || void 0 === Xb ? void 0 : Xb.streakSavePrice) && void 0 !== Lb ? Lb : null, Ib = null !== (Qb = null === Xb || void 0 === Xb ? void 0 : Xb.streakFreezePrice) && void 0 !== Qb ? Qb : null, yb = null !== jb, Wb = (0, Yb.useMemo)((() => {
-          if (!yb) return null;
-          const bb = function(bb, Lb) {
-            let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            for (let Yb = Lb - 1; Yb >= Lb - Qb; Yb--)
-              if (!bb.has(Yb)) return bb.has(Yb - 1) ? Yb : null;
-            return null
-          }(new Set((0, Eb.j)(rb)), eb);
-          return null !== bb && null !== Tb && bb >= Tb.first && bb <= Tb.last ? null : bb
-        }), [yb, rb, eb, Tb]), Db = null !== Wb || null !== Ib, [Ub, Zb] = (0, Yb.useState)(0), nb = (0, Yb.useMemo)((() => {
-          var bb;
-          const Lb = null === Tb ? null : null !== (bb = Tb.endedAt) && void 0 !== bb ? bb : Date.now(),
-            Qb = Math.max(Date.now() + Gb, null === Lb ? 0 : Lb + 3e5);
-          return Qb > Date.now() ? Qb : null
-        }), [Gb, Tb, rb, Ub]);
-        (0, Yb.useEffect)((() => {
-          if (null === nb || !Db) return;
-          const bb = setTimeout((() => {
-            kb().finally((() => {
-              Zb((bb => bb + 1))
-            }))
-          }), nb - Date.now());
-          return () => {
-            clearTimeout(bb)
-          }
-        }), [nb, Db, kb]);
-        const vb = (0, Yb.useCallback)(((bb, Lb) => {
-            gb(null === bb ? null : {
-              refusal: bb,
-              day: Lb
-            })
-          }), []),
-          [Rb, db] = (0, Yb.useState)(null),
-          bL = null === Pb || null === Wb || Pb.day !== Wb && "dayChanged" !== Pb.refusal || "inGame" === Pb.refusal && null === nb ? null : Pb.refusal,
-          LL = (0, Eb.n)(eb),
-          {
-            weeks: QL,
-            daysPlayed: YL,
-            streak: VL
-          } = (0, Yb.useMemo)((() => {
-            const {
-              first: bb,
-              last: Lb
-            } = (0, Eb.h)(Nb, eb);
-            let Qb = 0;
-            for (const Yb of Jb) Yb >= bb && Yb <= Lb && !Mb.has(Yb) && Qb++;
-            return {
-              weeks: qb(Jb, bb, Lb),
-              daysPlayed: Qb,
-              streak: (0, Eb.d)(Jb, eb)
-            }
-          }), [Jb, eb, Nb, Mb]),
-          HL = (0, Yb.useMemo)((() => {
-            const bb = [{
-              value: "last12Months",
-              label: ab("homePage:profileDaysPlayedLast12Months")
-            }];
-            for (let Lb = LL; Lb >= Eb.c; Lb--) bb.push({
-              value: String(Lb),
-              label: String(Lb)
-            });
-            return bb
-          }), [LL, ab]),
-          SL = (0, Yb.useMemo)((() => new Intl.DateTimeFormat(lb.code, {
-            month: "short",
-            timeZone: "UTC"
-          })), [lb.code]),
-          rL = (0, Yb.useMemo)((() => Eb.p.map((bb => ({
-            value: bb,
-            label: ab(ub[bb])
-          })))), [ab]),
-          fL = (0, Yb.useCallback)((bb => {
-            if ("mouse" !== bb.pointerType) return;
-            const Lb = cb(bb.target),
-              Qb = bb.target === bb.currentTarget || bb.target instanceof HTMLElement && bb.target.classList.contains("PlayerProfilePlayGraphWeek");
-            null === Lb && Qb || zb(Lb)
-          }), []),
-          mL = (0, Yb.useCallback)((bb => {
-            "mouse" === bb.pointerType && zb(null)
-          }), []),
-          AL = (0, Yb.useCallback)((bb => {
-            zb(cb(bb.target))
-          }), []),
-          FL = (0, Yb.useCallback)((() => {
-            zb(null)
-          }), []);
-        return (0, ob.jsxs)("div", {
-          className: "PlayerProfilePlayGraph",
-          children: [fb && (0, ob.jsxs)(ob.Fragment, {
-            children: [(0, ob.jsx)("div", {
-              className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: ab("homePage:profileDaysPlayed")
-            }), (0, ob.jsx)("div", {
-              className: "PlayerProfilePlayGraphHidden",
-              children: ab("homePage:profileDaysPlayedHidden")
-            })]
-          }), !fb && (0, ob.jsxs)(ob.Fragment, {
-            children: [(0, ob.jsxs)("div", {
-              className: "PlayerProfilePlayGraphHeader",
-              children: [(0, ob.jsx)("div", {
-                className: "PlayerProfilePlayGraphTitle SmallTextBold",
-                children: 1 === YL ? ab("homePage:profileDaysPlayedCountOne") : ab("homePage:profileDaysPlayedCount", {
-                  count: YL.toLocaleString(lb.code)
-                })
-              }), VL > 0 && (0, ob.jsx)("div", {
-                className: "PlayerProfilePlayGraphStreak SmallTextLight",
-                children: ab("homePage:profileDaysPlayedStreak", {
-                  count: VL.toLocaleString(lb.code)
-                })
-              }), (null !== jb || null !== Ib) && (0, ob.jsxs)("div", {
-                className: "PlayerProfilePlayGraphStreakActions",
-                children: [null !== Wb && null !== jb && (0, ob.jsx)(tb.c, {
-                  day: Wb,
-                  today: eb,
-                  played: Jb,
-                  price: jb,
-                  disabled: null !== nb,
-                  userContext: wb,
-                  onSaved: kb,
-                  onError: vb
-                }), null !== Ib && (0, ob.jsx)(Cb.d, {
-                  zA: null !== (Vb = null === Xb || void 0 === Xb ? void 0 : Xb.streakFreezes) && void 0 !== Vb ? Vb : 0,
-                  price: Ib,
-                  disabled: null !== nb,
-                  userContext: wb,
-                  onBought: kb,
-                  onError: db
-                })]
-              }), (0, ob.jsxs)("div", {
-                className: "PlayerProfilePlayGraphControls",
-                children: [(0, ob.jsx)(Ob.e, {
-                  options: HL,
-                  value: null !== (Sb = HL.find((bb => bb.value === String(Nb)))) && void 0 !== Sb ? Sb : HL[0],
-                  onChange: bb => {
-                    zb(null), sb("last12Months" === bb.value ? "last12Months" : Number(bb.value))
-                  },
-                  compact: !0,
-                  keyboard: !0
-                }), null !== Ab && (0, ob.jsx)(Ob.e, {
-                  options: rL,
-                  value: Ab,
-                  label: ab("homePage:profileVisibility"),
-                  onChange: bb => {
-                    bb.value !== Ab && Fb(bb.value)
-                  },
-                  compact: !0,
-                  keyboard: !0
-                })]
-              })]
-            }), (0, ob.jsx)("div", {
-              className: "PlayerProfilePlayGraphWeeks",
-              onPointerOver: fL,
-              onPointerLeave: mL,
-              onClick: AL,
-              children: QL.map((bb => {
-                let {
-                  start: Lb,
-                  days: Qb
-                } = bb;
-                const Yb = function(bb) {
-                  for (const Lb of bb)
-                    if (null !== Lb && 1 === new Date(Lb.day * Hb.f).getUTCDate()) return Lb.day;
-                  return null
-                }(Qb);
-                return (0, ob.jsxs)("div", {
-                  className: "PlayerProfilePlayGraphWeek",
-                  children: [(0, ob.jsx)("div", {
-                    className: "PlayerProfilePlayGraphMonth",
-                    children: null === Yb ? null : SL.format(Yb * Hb.f)
-                  }), Qb.map(((bb, Lb) => (0, ob.jsx)("div", {
-                    className: pb()("PlayerProfilePlayGraphDay", {
-                      PlayerProfilePlayGraphPlayed: null === bb || void 0 === bb ? void 0 : bb.played,
-                      PlayerProfilePlayGraphSaved: null !== bb && Kb.has(bb.day),
-                      PlayerProfilePlayGraphFrozen: null !== bb && Mb.has(bb.day),
-                      PlayerProfilePlayGraphOutside: null === bb,
-                      PlayerProfilePlayGraphShown: null !== bb && bb.day === (null === xb || void 0 === xb ? void 0 : xb.day)
-                    }),
-                    "data-day": null === bb ? void 0 : bb.day
-                  }, Lb)))]
-                }, Lb)
-              }))
-            }), null !== xb && (0, ob.jsx)(Bb.e, {
-              reference: xb.element,
-              placement: "top",
-              className: "",
-              onPressOutside: FL,
-              children: Mb.has(xb.day) ? ab("streakSave:frozenDay", {
-                day: (0, hb.e)(lb.code, xb.day)
-              }) : Kb.has(xb.day) ? ab("streakSave:savedDay", {
-                day: (0, hb.e)(lb.code, xb.day)
-              }) : (0, hb.e)(lb.code, xb.day)
-            }), null !== bL && (0, ob.jsx)(tb.e, {
-              refusal: bL
-            }), null === bL && null !== Rb && (0, ob.jsx)(tb.e, {
-              refusal: Rb
-            }), null === bL && null === Rb && Db && null !== nb && (0, ob.jsx)(tb.f, {})]
-          })]
+          terrainOpaque: RP,
+          terrainTransparent: AP,
+          terrainPack: fP,
+          earthSky: GP,
+          skyMeshes: lP,
+          regular: wP,
+          thin: IP,
+          line: gP,
+          text: jP,
+          particles: vP
+        } = JP;
+        return [{
+          label: "Drawn",
+          value: `${SP(JP)}`
+        }, {
+          label: "Terrain",
+          value: `${RP} opaque / ${AP} transparent (${fP} shader pack)`
+        }, {
+          label: "Meshes / Thin bases",
+          value: `${wP} / ${IP}`
+        }, {
+          label: "Text / Lines",
+          value: `${jP} / ${gP}`
+        }, {
+          label: "Sky / Particles",
+          value: `${GP+lP} / ${vP}`
+        }]
+      }(PP.api) : []
+    }
+  },
+  45392: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => zP,
+      e: () => vP,
+      h: () => yP
+    });
+    var AP = RP(2423),
+      fP = RP(11063),
+      sP = RP(1551),
+      SP = RP(39781),
+      GP = RP(45149),
+      lP = RP(45156),
+      wP = RP(45168);
+    const IP = new sP.e;
+    let gP = !1;
+
+    function jP(PP) {
+      const JP = (0, SP.h)();
+      return null !== JP && +PP === JP.api.localId
+    }
+
+    function vP() {
+      gP || (gP = !0, (0, wP.k)(GP.k, (PP => {
+        var JP, RP;
+        const AP = (0, lP.d)(GP.k, PP);
+        if (!(0, lP.b)(AP)) return;
+        const sP = AP;
+        (0, fP.d)(sP.BJ, jP) && yP(sP.QJ, {
+          icon: sP.MJ,
+          level: sP.tJ,
+          displayName: null !== (JP = sP.CJ) && void 0 !== JP ? JP : null,
+          durationMs: null !== (RP = sP.UJ) && void 0 !== RP ? RP : null
         })
-      })),
-      Wb = ["playDays", "timePlayed", "matchesPlayed"],
-      Db = Eb.p;
-    var Ub = Qb(1694),
-      Zb = Qb(39712),
-      nb = Qb(4449);
-    const vb = {
-      playDays: "homePage:profileDaysPlayed",
-      timePlayed: "homePage:profileTimePlayed",
-      matchesPlayed: "homePage:profileMatchesPlayed"
-    };
-
-    function Rb(bb) {
-      let {
-        privacy: Lb,
-        setVisibility: Qb
-      } = bb;
-      const {
-        t: Vb
-      } = (0, ib.F)(), Hb = (0, Zb.f)(Lb), Sb = (0, Yb.useMemo)((() => Db.map((bb => ({
-        value: bb,
-        label: Vb(ub[bb])
-      })))), [Vb]);
-      return (0, ob.jsxs)("div", {
-        className: "PromptGenericPopup PlayerProfilePrivacyPopup",
-        children: [(0, ob.jsx)("div", {
-          className: "PromptGenericPopupTitle SmallTextBold",
-          children: Vb("homePage:profilePrivacy")
-        }), (0, ob.jsx)("div", {
-          className: "PlayerProfilePrivacySections",
-          children: Wb.map((bb => {
-            var Lb;
-            return (0, ob.jsxs)("div", {
-              className: "PlayerProfilePrivacySection",
-              children: [(0, ob.jsx)("div", {
-                className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-                children: Vb(vb[bb])
-              }), (0, ob.jsx)(nb.d, {
-                options: Sb,
-                value: null !== (Lb = null === Hb || void 0 === Hb ? void 0 : Hb[bb]) && void 0 !== Lb ? Lb : null,
-                onChange: Lb => {
-                  Qb(bb, Lb)
-                },
-                ariaLabel: Vb(vb[bb])
-              })]
-            }, bb)
-          }))
-        })]
-      })
+      })), (0, wP.k)(GP.M, (PP => {
+        const JP = (0, lP.d)(GP.M, PP);
+        if (!(0, lP.b)(JP)) return;
+        const RP = JP;
+        (0, fP.d)(RP.BJ, jP) && AP.d.remove(RP.QJ)
+      })), (0, wP.f)((() => {
+        AP.d.clear()
+      })), (0, fP.l)((() => {
+        AP.d.clear()
+      })))
     }
 
-    function db(bb) {
-      let {
-        privacy: Lb,
-        setVisibility: Qb
-      } = bb;
-      const {
-        t: Vb
-      } = (0, ib.F)(), Hb = (0, Yb.useMemo)((() => new Zb.d), []);
-      (0, Yb.useEffect)((() => {
-        Hb.set(Lb)
-      }), [Hb, Lb]);
-      const Sb = (0, Yb.useRef)(Qb);
-      Sb.current = Qb;
-      const rb = (0, Yb.useRef)(null);
-      return (0, Yb.useEffect)((() => () => {
-        var bb;
-        null === (bb = rb.current) || void 0 === bb || bb.tearDownNotification()
-      }), []), (0, ob.jsxs)("button", {
-        type: "button",
-        className: "PlayerProfilePrivacyRow",
-        onClick: () => {
-          var bb;
-          null === (bb = rb.current) || void 0 === bb || bb.tearDownNotification(), rb.current = Ub.NotificationProvider.showCustomPopup({
-            body: (0, ob.jsx)(Rb, {
-              privacy: Hb,
-              setVisibility: (bb, Lb) => {
-                Sb.current(bb, Lb)
-              }
-            })
-          })
-        },
-        children: [(0, ob.jsx)("span", {
-          className: "PlayerProfilePrivacyRowIcon",
-          children: (0, ob.jsx)(Mb.b, {
-            name: "lock"
-          })
-        }), (0, ob.jsxs)("span", {
-          className: "PlayerProfilePrivacyRowText",
-          children: [(0, ob.jsx)("span", {
-            className: "PlayerProfilePrivacyRowTitle SmallTextBold",
-            children: Vb("homePage:profilePrivacy")
-          }), (0, ob.jsx)("span", {
-            className: "PlayerProfilePrivacyRowSubtitle SmallTextLight",
-            children: Vb("homePage:profilePrivacyRowSubtitle")
-          })]
-        }), (0, ob.jsx)(Mb.b, {
-          name: "caret-right",
-          className: "PlayerProfilePrivacyRowArrow"
-        })]
-      })
+    function yP(PP, JP) {
+      AP.d.update(PP, JP), IP.forEach((JP => {
+        JP(PP)
+      }))
     }
-
-    function bL(bb, Lb, Qb, Vb) {
-      const [Hb, Sb] = (0, Yb.useState)(null), [rb, fb] = (0, Yb.useState)(Lb);
-      rb !== Lb && (fb(Lb), Sb(null));
-      const mb = (0, Yb.useRef)({}),
-        Fb = (0, Yb.useRef)(0),
-        wb = (0, Yb.useRef)(null),
-        Xb = (0, Yb.useRef)({}),
-        Gb = (0, Yb.useRef)(!0);
-      (0, Yb.useEffect)((() => (Gb.current = !0, () => {
-        Gb.current = !1
-      })), []);
-      const Tb = (0, Yb.useCallback)(((bb, Lb, Qb) => {
-          Sb((Yb => {
-            const Vb = (null === Yb || void 0 === Yb ? void 0 : Yb.userContext) === bb ? Yb.bySection : {};
-            return {
-              userContext: bb,
-              bySection: {
-                ...Vb,
-                [Lb]: Qb
-              }
-            }
-          }))
-        }), []),
-        kb = (0, Yb.useCallback)(((Lb, Qb) => {
-          var Yb;
-          const Hb = ++Fb.current;
-          mb.current[Lb] = Hb, Tb(bb, Lb, Qb);
-          const Sb = () => mb.current[Lb] === Hb;
-          Xb.current[Lb] = (null !== (Yb = Xb.current[Lb]) && void 0 !== Yb ? Yb : Promise.resolve()).then((() => Ab.c.setProfileVisibility(bb, Lb, Qb))).then((() => {
-            var Yb;
-            const Hb = (null === (Yb = wb.current) || void 0 === Yb ? void 0 : Yb.userContext) === bb ? wb.current.bySection : {};
-            wb.current = {
-              userContext: bb,
-              bySection: {
-                ...Hb,
-                [Lb]: Qb
-              }
-            }, Sb() && Vb()
-          }), (Qb => {
-            if (console.error("Failed to set profile visibility", Lb, Qb), Sb()) {
-              var Yb;
-              if (Gb.current) Tb(bb, Lb, (() => {
-                var Qb;
-                return (null === (Qb = wb.current) || void 0 === Qb ? void 0 : Qb.userContext) === bb ? wb.current.bySection[Lb] : void 0
-              })()), Ub.NotificationProvider.showAlertPopup({
-                title: null !== (Yb = null === Qb || void 0 === Qb ? void 0 : Qb.errorMessageForUser) && void 0 !== Yb ? Yb : "general:error",
-                confirmText: "general:ok"
-              });
-              Vb().then((Qb => {
-                Qb && Gb.current && Sb() && Tb(bb, Lb, void 0)
-              }))
-            }
-          }))
-        }), [bb, Vb, Tb]);
-      return {
-        privacy: (0, Yb.useMemo)((() => {
-          if (null === Qb) return null;
-          const Lb = {
-              ...Qb
-            },
-            Yb = (null === Hb || void 0 === Hb ? void 0 : Hb.userContext) === bb ? Hb.bySection : {};
-          for (const [bb, Qb] of Object.entries(Yb)) void 0 !== Qb && (Lb[bb] = Qb);
-          return Lb
-        }), [Qb, Hb, bb]),
-        setVisibility: kb
+    const zP = {
+      localEffectUpdated: {
+        watch: PP => IP.add(PP)
       }
     }
-    var LL = Qb(5970),
-      QL = Qb(23),
-      YL = Qb(2415),
-      VL = Qb(4506),
-      HL = Qb(2469),
-      SL = Qb(5675),
-      rL = Qb(111),
-      fL = Qb(6135);
-    const mL = [Jb],
-      AL = (0, lb.c)() ? (0, Yb.lazy)((() => Promise.all([Qb.e(283), Qb.e(344), Qb.e(282), Qb.e(290), Qb.e(345), Qb.e(192)]).then((() => Qb(54985))))) : null;
+  },
+  45398: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => IP
+    });
+    var AP = RP(6854),
+      fP = RP(6846),
+      sP = RP(45159),
+      SP = RP(45168);
+    const GP = new Set(AP.O),
+      lP = AP.O.map((PP => (new TextEncoder).encode(PP))),
+      wP = new Map;
 
-    function FL(bb) {
-      var Lb;
-      let {
-        profile: Qb
-      } = bb;
-      const {
-        t: Yb,
-        selectedLanguage: Vb
-      } = (0, ib.F)();
-      let Sb = Yb("homePage:profileUnknown");
-      if (Qb.lastOnline) {
-        const bb = (0, ib.p)(Vb.code, "homePage:profileTimeAgo");
-        Sb = Yb("homePage:profileTimeAgo", {
-          time: (0, Hb.fb)(bb, Qb.lastOnline, Date.now())
-        })
-      }
-      let rb = Yb("homePage:profileUnknown");
-      Qb.accountCreatedAt && (rb = new Date(Qb.accountCreatedAt).toLocaleDateString(void 0, {
-        year: "numeric",
-        month: "short",
-        day: "numeric"
-      }));
-      const fb = null !== (Lb = Qb.matchesPlayed) && void 0 !== Lb ? Lb : 0;
-      return (0, ob.jsxs)("div", {
-        className: "PlayerProfileStats",
-        children: [!0 !== Qb.timePlayedHidden && (0, ob.jsx)(jb, {
-          tone: "indigo",
-          icon: "hourglass",
-          label: Yb("homePage:profileTimePlayed"),
-          value: (0, VL.c)(Qb.totalPlayMinutes)
-        }), (0, ob.jsx)(jb, {
-          tone: "teal",
-          icon: "wifi",
-          label: Yb("homePage:profileLastOnline"),
-          value: Sb
-        }), (0, ob.jsx)(jb, {
-          tone: "pink",
-          icon: "calendar",
-          label: Yb("homePage:profileJoined"),
-          value: rb
-        }), fb > 0 && (0, ob.jsx)(jb, {
-          tone: "orange",
-          icon: "swords",
-          label: Yb("homePage:profileMatchesPlayed"),
-          value: fb.toLocaleString()
-        })]
-      })
+    function IP(PP, JP) {
+      var RP;
+      return null === (RP = wP.get(PP)) || void 0 === RP ? void 0 : RP[JP]
+    }(0, SP.k)(AP.pc.NewOtherEntitySettings, (PP => {
+      PP.payloadKind === fP.gc.Msgpack && lP.some((JP => function(PP, JP) {
+        const RP = JP[0];
+        for (let AP = PP.indexOf(RP); - 1 !== AP && AP + JP.length <= PP.length; AP = PP.indexOf(RP, AP + 1)) {
+          let RP = 1;
+          for (; RP < JP.length && PP[AP + RP] === JP[RP];) RP++;
+          if (RP === JP.length) return !0
+        }
+        return !1
+      }(PP.payload, JP))) && function(PP) {
+        if (null === PP || "object" !== typeof PP || null === PP.settings || "object" !== typeof PP.settings) return;
+        const JP = String(PP.eId),
+          RP = PP.settings;
+        let AP = wP.get(JP);
+        for (const fP in RP) {
+          if (!GP.has(fP)) continue;
+          const PP = RP[fP];
+          null === PP || void 0 === PP ? AP && delete AP[fP] : (AP ??= {}, AP[fP] = PP)
+        }
+        AP && wP.set(JP, AP)
+      }((0, sP.e)(PP.payload))
+    })), (0, SP.f)((() => {
+      wP.clear()
+    }))
+  },
+  45387: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => vP,
+      i: () => wP,
+      m: () => gP
+    });
+    var AP = RP(43070),
+      fP = RP(2412),
+      sP = RP(1551),
+      SP = RP(45149),
+      GP = RP(45156),
+      lP = RP(45168);
+    const wP = new AP.e;
+    let IP = {};
+
+    function gP(PP) {
+      return IP[PP]
+    }
+    const jP = new sP.e;
+
+    function vP(PP) {
+      return jP.add(PP)
     }
 
-    function wL() {
-      var bb, Lb, Qb;
-      const {
-        t: lb
-      } = (0, ib.F)(), Jb = (0, zb.useNavigatePreserveSearch)(), Kb = (0, Xb.k)(), {
-        playerName: jb,
-        playerUrlName: Eb
-      } = (0, Vb.B)(), Ob = (0, Vb.v)(), Bb = (0, Sb.g)(Ob.pathname), hb = Bb && ("urlId" in Bb ? `urlId:${Bb.urlId}` : `name:${Bb.lowerCaseName}`), tb = (0, Yb.useRef)(hb);
-      tb.current = hb;
-      const {
-        userContext: qb,
-        isUserContextUpdating: ub
-      } = (0, Tb.e)(), cb = (0, Yb.useRef)(null), Wb = (0, Yb.useRef)(null), Db = (0, Yb.useRef)(null), Ub = (0, Yb.useRef)(!1), Zb = (0, Yb.useRef)(null), nb = (0, Yb.useRef)((0, Hb.nc)(mL)), [vb, Rb] = (0, Yb.useState)((() => {
-        const bb = Bb && gb.b.peek(qb, Bb);
-        return bb ? {
-          status: "loaded",
-          profile: bb,
-          playerKey: hb
-        } : {
-          status: "loading"
-        }
-      })), [VL, wL] = (0, Yb.useState)(0);
-      (0, Yb.useEffect)(Pb.c, []), (0, Yb.useEffect)((() => {
-        YL.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), QL.c.set({
-          gameState: "landingPage",
-          openEverythingMenuName: null,
-          openInGameMenuName: null
-        })
-      }), [Ob.key]);
-      const XL = () => {
-        const bb = (0, zb.getPreviousLocation)();
-        null === bb || bb.startsWith("/play") ? (0, zb.navigateToHomePage)() : Jb(-1)
-      };
-      (0, fL.c)(XL), (0, Yb.useEffect)((() => {
-        var bb;
-        if (ub) return;
-        if (!Bb) return void Rb({
-          status: "notFound",
-          playerKey: hb
-        });
-        const Lb = "urlId" in Bb && (null === (bb = Wb.current) || void 0 === bb ? void 0 : bb.urlId) === Bb.urlId && Db.current === qb;
-        if (Lb && Ub.current) return;
-        const Qb = Lb ? null : gb.b.peek(qb, Bb);
-        let Yb = !1;
-        const Vb = bb => "loaded" === bb.status && (bb.playerKey === hb || "urlId" in Bb && bb.profile.urlId === Bb.urlId);
-        return Qb ? (Db.current = qb, Ub.current = !1, Rb({
-          status: "loaded",
-          profile: Qb,
-          playerKey: hb
-        }), gb.b.invalidate(Bb)) : Rb((bb => Vb(bb) ? bb : {
-          status: "loading"
-        })), async function(bb, Lb) {
-          if ("lowerCaseName" in Lb && Lb.lowerCaseName.length > fb.j) return {
-            status: "notFound"
-          };
-          try {
-            return {
-              status: "loaded",
-              profile: await Ab.c.getPlayerProfile(bb, Lb, wb)
-            }
-          } catch (Qb) {
-            return (0, Fb.d)(Qb) ? {
-              status: "notFound"
-            } : (console.error("Failed to load user profile", Qb), {
-              status: "failed"
-            })
-          }
-        }(qb, Bb).then((bb => {
-          Yb || ("loaded" === bb.status && (Db.current = qb, Ub.current = !0), Rb((Lb => "failed" === bb.status && Vb(Lb) ? Lb : {
-            ...bb,
-            playerKey: hb
-          })))
-        })), () => {
-          Yb = !0
-        }
-      }), [ub, hb, qb, VL]);
-      const GL = "loading" === vb.status || vb.playerKey === hb || "loaded" === vb.status && !!Bb && "urlId" in Bb && vb.profile.urlId === Bb.urlId ? vb : {
-          status: "loading"
-        },
-        TL = "loaded" === GL.status ? GL.profile : null,
-        kL = "loading" === GL.status ? null : function(bb) {
-          if ("loaded" === bb.status) {
-            const {
-              profile: Lb
-            } = bb;
-            return (0, mb.X)({
-              urlId: Lb.urlId,
-              name: Lb.player.name,
-              ranks: Lb.player.ranks,
-              socialLinks: Lb.socialLinks
-            })
-          }
-          return "notFound" === bb.status ? (0, mb.gb)() : null
-        }(GL),
-        iL = null !== TL && void 0 !== TL && TL.urlId ? (0, Sb.i)({
-          urlId: TL.urlId,
-          name: TL.player.name
-        }) : null;
-      (0, Gb.g)(iL);
-      const aL = null !== TL && void 0 !== TL && TL.player.cosmetics.profileEffect ? eb.e[TL.player.cosmetics.profileEffect] : void 0,
-        lL = null !== TL && !ub && qb.getPlayerName().toLowerCase() === TL.player.name.toLowerCase(),
-        NL = (0, HL.c)(null === TL || void 0 === TL ? void 0 : TL.player.name),
-        sL = lL && qb.playerHasRank("youtuber");
-      Wb.current = TL;
-      const xL = (0, Yb.useCallback)((() => {
-          if (!Bb) return Promise.resolve(!1);
-          gb.b.invalidate(Bb);
-          const bb = gb.b.get(qb, Bb).then((Lb => {
-            const Qb = Zb.current;
-            return Qb && Qb !== bb ? Qb : tb.current === hb && (Ub.current = !0, Rb({
-              status: "loaded",
-              profile: Lb,
-              playerKey: hb
-            }), !0)
-          })).catch((Lb => {
-            console.error("Failed to refresh user profile", Lb);
-            const Qb = Zb.current;
-            return !(!Qb || Qb === bb) && Qb
-          }));
-          return Zb.current = bb, bb
-        }), [hb, qb]),
-        zL = (0, Yb.useMemo)((() => function(bb) {
-          return null !== bb && void 0 !== bb && bb.privacy ? bb.privacy : void 0 === (null === bb || void 0 === bb ? void 0 : bb.playDaysVisibility) ? null : {
-            playDays: bb.playDaysVisibility
-          }
-        }(TL)), [TL]),
+    function yP(PP) {
+      jP.callEach(PP, "a roster listener")
+    }(0, lP.k)(SP.S, (PP => {
+      const JP = (0, GP.d)(SP.S, PP);
+      if (void 0 === JP) return;
+      const RP = JP.GP.some((PP => {
+          let {
+            lP: JP,
+            wP: RP
+          } = PP;
+          return null !== RP && wP.has(JP) && wP.getName(JP) !== RP
+        })),
         {
-          privacy: PL,
-          setVisibility: gL
-        } = bL(qb, null !== (bb = null === TL || void 0 === TL ? void 0 : TL.player.name) && void 0 !== bb ? bb : null, zL, xL),
-        JL = (0, Yb.useCallback)((bb => {
-          gL("playDays", bb)
-        }), [gL]);
-      (0, Cb.i)(lL ? TL : null, qb, xL);
-      const eL = (0, Yb.useCallback)((() => {
-        var bb;
-        const Lb = Wb.current;
-        return !(!Lb || null === (bb = cb.current) || void 0 === bb || !bb.isReady()) && (cb.current.setAllCosmetics(Lb.player.cosmetics), !0)
-      }), []);
-      return (0, Yb.useEffect)((() => {
-        if (!TL) return;
-        let bb, Lb = !1;
-        const Qb = () => {
-          Lb || eL() || (bb = setTimeout(Qb, 100))
-        };
-        return Qb(), () => {
-          Lb = !0, clearTimeout(bb)
+          added: AP,
+          removed: sP,
+          settingChanges: lP
+        } = wP.apply(JP),
+        IP = new Set;
+      for (const fP of lP)
+        for (const PP in fP.settings) IP.add(PP);
+      const gP = RP || AP.length > 0 || sP.length > 0;
+      (gP || IP.has("hideNameSeed")) && function() {
+        const PP = new Map;
+        for (const JP of wP.ids()) {
+          const RP = wP.getName(JP),
+            AP = wP.getSetting(JP, "hideNameSeed");
+          void 0 !== RP && void 0 !== AP && null !== AP && PP.set(RP, AP)
         }
-      }), [TL, eL]), (0, ob.jsxs)("div", {
-        className: pb()("PlayerProfile", {
-          PlayerProfilePortrait: Kb
-        }),
-        children: [kL && (0, ob.jsx)(rb.d, {
-          meta: kL
-        }), (0, ob.jsxs)("div", {
-          className: "PlayerProfileBackgroundContainer",
-          children: [aL && (0, ob.jsx)(aL, {}), !aL && (0, ob.jsx)("div", {
-            className: "PlayerProfileBackground",
-            style: {
-              backgroundImage: `url(${nb.current})`
-            }
-          })]
-        }), (0, ob.jsxs)("div", {
-          className: "PlayerProfileHeader",
-          children: [(0, ob.jsx)(xb.c, {
-            onClick: XL,
-            children: lb("general:back")
-          }), TL && !ub && !lL && rL.featureFlags.useSocialFeatures && (0, ob.jsx)("div", {
-            className: "PlayerProfileExclusionActions",
-            children: (0, ob.jsx)(SL.e, {
-              playerName: TL.player.name,
-              className: "SmallTextLight"
-            })
-          })]
-        }), "loading" === GL.status && (0, ob.jsx)("div", {
-          className: "PlayerProfileCentredMessage",
-          children: (0, ob.jsx)(sb.c, {})
-        }), ("notFound" === GL.status || "failed" === GL.status) && (0, ob.jsxs)("div", {
-          className: "PlayerProfileCentredMessage PlayerProfileError",
-          children: [(0, ob.jsx)(Mb.b, {
-            name: "face-dizzy"
-          }), (0, ob.jsx)("div", {
-            className: "PlayerProfileErrorText",
-            children: "notFound" === GL.status ? lb("socialBar:playerNotFound", {
-              playerName: null !== Eb && void 0 !== Eb ? Eb : jb
-            }) : lb("playerProfile:loadFailed")
-          }), "failed" === GL.status && (0, ob.jsx)(xb.e, {
-            onClick: () => {
-              wL((bb => bb + 1))
-            },
-            children: lb("general:tryAgain")
-          })]
-        }), TL && (0, ob.jsxs)("div", {
-          className: pb()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== AL
-          }),
-          children: [(0, ob.jsxs)("div", {
-            className: "PlayerProfileLeft",
-            children: [(0, ob.jsx)("div", {
-              className: "PlayerProfileName FullyFancyText",
-              children: (0, ob.jsx)(kb.d, {
-                text: (0, ab.r)(TL.player.ranks, TL.player.name, TL.player.nameColour),
-                friendBadgeFor: NL ? TL.player.name : void 0
-              })
-            }), (0, ob.jsx)("div", {
-              className: "PlayerProfileModel",
-              children: (0, ob.jsx)(Yb.Suspense, {
-                fallback: (0, ob.jsx)("div", {
-                  className: "PlayerProfileModelLoading",
-                  children: (0, ob.jsx)(sb.c, {})
-                }),
-                children: (0, ob.jsx)(Pb.b, {
-                  ref: cb,
-                  onReady: () => {
-                    eL()
-                  }
-                })
-              })
-            })]
-          }), (0, ob.jsxs)("div", {
-            className: "PlayerProfileRight",
-            children: [(0, ob.jsx)(FL, {
-              profile: TL
-            }), void 0 !== TL.playDays && (0, ob.jsx)(yb, {
-              playDays: TL.playDays,
-              hidden: !0 === TL.playDaysHidden,
-              extraPlayedDay: lL && void 0 !== TL.playDaysVisibility ? (0, LL.g)(TL.player.name) : null,
-              visibility: null !== (Lb = null === PL || void 0 === PL ? void 0 : PL.playDays) && void 0 !== Lb ? Lb : null,
-              onVisibilityChange: JL,
-              userContext: qb,
-              ownStreak: lL ? TL : null,
-              streakSaveWaitMs: lL && null !== (Qb = TL.streakSaveWaitMs) && void 0 !== Qb ? Qb : 0,
-              lastInGameDays: lL ? (0, LL.c)(TL.player.name) : null,
-              onStreakSaved: xL
-            }, TL.player.name), AL && (0, ob.jsx)(Yb.Suspense, {
-              fallback: null,
-              children: (0, ob.jsx)(AL, {
-                player: TL.player,
-                isOwnProfile: lL
-              })
-            }), (TL.socialLinks.length > 0 || sL) && (0, ob.jsx)(Ib.c, {
-              socialLinks: TL.socialLinks,
-              editable: sL,
-              userContext: qb,
-              onLinksUpdated: xL
-            }), (0, ob.jsxs)("div", {
-              className: "PlayerProfileGames",
-              children: [(0, ob.jsx)("div", {
-                className: "PlayerProfileGamesTitle SmallTextBold",
-                children: lb("homePage:profileReleasedGames")
-              }), 0 === TL.releasedGames.length && (0, ob.jsx)("div", {
-                className: "PlayerProfileNoGames",
-                children: lb("homePage:profileNoReleasedGames")
-              }), TL.releasedGames.length > 0 && (0, ob.jsx)("div", {
-                className: "PlayerProfileGamesGrid",
-                children: TL.releasedGames.map((bb => (0, ob.jsx)(Nb.f, {
-                  source: {
-                    type: "preview",
-                    preview: bb
-                  },
-                  gameWidth: "100%",
-                  useLongRatio: !0,
-                  hideFavourites: !0,
-                  entrySource: "other"
-                }, bb.schematicId)))
-              })]
-            }), lL && void 0 !== TL.privacy && null !== PL && (0, ob.jsx)(db, {
-              privacy: PL,
-              setVisibility: gL
-            })]
-          })]
-        })]
+        fP.b.replaceAll(PP)
+      }(), yP({
+        kind: "roster",
+        members: gP,
+        settings: IP
       })
+    })), (0, lP.k)(SP.K, (PP => {
+      const JP = (0, GP.d)(SP.K, PP);
+      if (void 0 !== JP) {
+        for (const {
+            aA: PP,
+            YA: RP,
+            iA: AP
+          }
+          of JP) IP[PP] = {
+          ...IP[PP],
+          [RP]: AP
+        };
+        yP({
+          kind: "cosmetics",
+          updates: JP
+        })
+      }
+    })), (0, lP.f)((() => {
+      wP.clear(), IP = {}, fP.b.clear(), yP({
+        kind: "reset",
+        resume: !1
+      })
+    })), (0, lP.j)((() => {
+      wP.clear(), yP({
+        kind: "reset",
+        resume: !0
+      })
+    }))
+  },
+  45405: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => iP,
+      f: () => pP,
+      h: () => rP,
+      k: () => XP
+    });
+    var AP = RP(1509),
+      fP = RP(759),
+      sP = RP(115),
+      SP = RP(6854),
+      GP = RP(45122),
+      lP = RP(45144),
+      wP = RP(39781),
+      IP = RP(45398),
+      gP = RP(45387),
+      jP = RP(45156),
+      vP = RP(45168);
+
+    function yP(PP) {
+      let {
+        deadEId: JP,
+        killerEId: RP,
+        killerLifeformType: AP,
+        withItem: fP,
+        killstreak: sP
+      } = PP;
+      return {
+        killer: ZP({
+          eId: RP,
+          lifeformType: AP
+        }),
+        victim: ZP({
+          eId: JP
+        }),
+        withItem: fP,
+        killstreak: sP
+      }
+    }
+
+    function zP(PP) {
+      let {
+        killer: JP,
+        victim: RP,
+        withItem: AP
+      } = PP;
+      return {
+        killer: ZP(JP),
+        victim: ZP(RP),
+        withItem: AP,
+        killstreak: 0
+      }
+    }
+
+    function pP(PP) {
+      hP && YP((() => "killed" === PP.kind ? yP(PP.body) : zP(PP.body)))
+    }
+    const xP = "#2727f1",
+      LP = "#912c2c";
+
+    function HP(PP, JP) {
+      var RP;
+      return gP.i.has(PP) ? null === (RP = gP.i.getSettings(PP)) || void 0 === RP ? void 0 : RP[JP] : (0, IP.c)(PP, JP)
+    }
+
+    function ZP(PP) {
+      var JP, RP, SP, GP, IP;
+      let {
+        eId: jP,
+        name: vP,
+        colour: yP,
+        lifeformType: zP
+      } = PP;
+      if (void 0 === jP || null === jP || "" === jP) {
+        const PP = vP || null;
+        return {
+          id: null,
+          shownName: PP,
+          lifeformType: null === PP && null !== zP && void 0 !== zP ? zP : null,
+          colour: yP || null,
+          local: !1,
+          realName: null
+        }
+      }
+      const pP = String(jP),
+        ZP = null === (JP = (0, wP.h)()) || void 0 === JP ? void 0 : JP.api,
+        nP = void 0 !== ZP && String(ZP.localId) === pP,
+        DP = null !== (RP = gP.i.getName(pP)) && void 0 !== RP ? RP : null,
+        TP = null !== (SP = HP(pP, "hideNameSeed")) && void 0 !== SP ? SP : null;
+      let hP = null === DP ? null : (0, AP.c)(DP, !sP.featureFlags.canSeeRealPlayerNames, TP) || null,
+        aP = null;
+      if (null === hP && void 0 !== ZP) {
+        const PP = ZP.getEntityType(pP);
+        "Player" !== PP && (hP = (0, lP.l)(ZP, +pP) || null), aP = fP.f.includes(PP) ? PP : null
+      }
+      return {
+        id: pP,
+        shownName: hP,
+        lifeformType: null === hP && null !== (GP = null !== (IP = aP) && void 0 !== IP ? IP : zP) && void 0 !== GP ? GP : null,
+        colour: yP || HP(pP, "killfeedColour") || (nP ? xP : LP),
+        local: nP,
+        realName: DP
+      }
+    }
+    const nP = 32;
+    let DP = [],
+      TP = null,
+      hP = !1,
+      aP = !1;
+
+    function YP(PP) {
+      null === TP ? (DP.length === nP && DP.shift(), DP.push(PP)) : TP(PP())
+    }
+
+    function iP() {
+      aP || (aP = !0, (0, vP.k)(SP.pc.PlayerKilled, (PP => {
+        const JP = (0, jP.f)(PP);
+        (0, jP.b)(JP) && YP((() => yP(JP)))
+      })), (0, vP.k)(SP.pc.CustomKillfeed, (PP => {
+        const JP = (0, jP.f)(PP);
+        (0, jP.b)(JP) && (0, jP.b)(JP.killer) && (0, jP.b)(JP.victim) && YP((() => zP(JP)))
+      })), (0, vP.f)((() => {
+        DP = []
+      })))
+    }
+    const WP = Object.freeze([0, 0, 0]),
+      mP = [0, 0, 0],
+      OP = [0, 0, 0],
+      rP = {
+        kill: {
+          watch(PP) {
+            if (hP = !0, 0 === DP.length) return TP = PP, () => {
+              hP = !1, TP = null
+            };
+            const JP = setTimeout((() => {
+              const JP = DP;
+              DP = [], TP = PP;
+              for (const AP of JP) try {
+                PP(AP())
+              } catch (RP) {
+                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", RP)
+              }
+            }), 0);
+            return () => {
+              clearTimeout(JP), hP = !1, TP = null
+            }
+          }
+        }
+      },
+      XP = {
+        localPos() {
+          const PP = (0, wP.h)();
+          if (null === PP) return WP;
+          const JP = PP.api.apiView;
+          for (let RP = 0; RP < 3; RP++) mP[RP] = GP.t.localPos(JP, 0, RP);
+          return mP
+        },
+        targetedBlockPos() {
+          const PP = (0, wP.h)();
+          if (null === PP || GP.t.targetBlockId(PP.api.apiView, 0) === GP._c) return null;
+          for (let JP = 0; JP < 3; JP++) OP[JP] = GP.t.targetBlock(PP.api.apiView, 0, JP);
+          return OP
+        }
+      }
+  },
+  45144: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => wP,
+      h: () => lP,
+      l: () => GP
+    });
+    var AP = RP(1509),
+      fP = RP(45122);
+    const sP = new TextDecoder,
+      SP = new TextEncoder;
+
+    function GP(PP, JP) {
+      const RP = PP.queries.entityName(JP);
+      if (RP === fP.Gc) return;
+      const SP = PP.memoryData(PP.scratch(), 4 + RP, 4, "entity_name's answer");
+      if (!SP) return;
+      const GP = SP.getUint32(0, !0),
+        lP = sP.decode(new Uint8Array(SP.buffer, SP.byteOffset + 4, RP));
+      return (0, AP.c)(lP, !1, GP === fP.Sd ? null : GP)
+    }
+
+    function lP(PP, JP, RP) {
+      const AP = SP.encode(RP);
+      if (AP.length > fP.yb) return !1;
+      const sP = PP.memoryView(Uint8Array, PP.scratch(), AP.length, "has_effect's name");
+      return !!sP && (sP.set(AP), 1 === PP.queries.hasEffect(JP, AP.length))
+    }
+
+    function wP(PP, JP, RP, AP) {
+      const SP = PP.queries.blockData(JP, RP, AP);
+      if (SP === fP.Gc) return;
+      const GP = PP.memoryView(Uint8Array, PP.scratch(), SP, "block_data's answer");
+      return GP ? JSON.parse(sP.decode(GP)) : void 0
     }
   },
-  36660: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => kb
+  45128: (PP, JP, RP) => {
+    RP.d(JP, {
+      A: () => NP,
+      E: () => iP,
+      F: () => aP,
+      H: () => TP,
+      K: () => mP,
+      L: () => ZP,
+      P: () => nP,
+      Q: () => pP,
+      R: () => YP,
+      V: () => rP,
+      Y: () => yP,
+      _: () => cP,
+      cb: () => LP,
+      e: () => fP,
+      fb: () => xP,
+      gb: () => HP,
+      h: () => oP,
+      hb: () => DP,
+      i: () => XP,
+      k: () => OP,
+      o: () => vP,
+      s: () => zP,
+      u: () => WP,
+      w: () => hP
     });
-    var Yb = Qb(1385),
-      Vb = Qb.n(Yb),
-      Hb = Qb(6217),
-      Sb = Qb(1477),
-      rb = Qb(1729),
-      fb = Qb(1811),
-      mb = Qb(1868),
-      Ab = Qb(1694),
-      Fb = Qb(3989),
-      wb = Qb(1569);
-    const Xb = {
-      youtube: {
-        icon: "youtube",
-        color: "#FF0033",
-        name: "YouTube"
-      },
-      tiktok: {
-        icon: "tiktok",
-        color: "#0F0F0F",
-        name: "TikTok"
-      },
-      instagram: {
-        icon: "instagram",
-        color: "#E1306C",
-        name: "Instagram"
-      },
-      twitter: {
-        icon: "x-twitter",
-        color: "#0F0F0F",
-        name: "X"
-      },
-      twitch: {
-        icon: "twitch",
-        color: "#9146FF",
-        name: "Twitch"
-      }
+    var AP = RP(3547);
+    const fP = {
+      Chat: 49,
+      UiRequestResponded: 91,
+      CodeCollab: 89,
+      SetCustomLobbyBlock: 60,
+      UpdateBook: 56,
+      UpdateBoard: 33,
+      UpdateMyCosmetic: 45,
+      PlayEmote: 90,
+      ReqDiscordReportKey: 9,
+      UserReport: 11,
+      LobbyReport: 12,
+      CustomGameReport: 13,
+      IgnoreUser: 34,
+      ShopMenuChanged: 26,
+      GeneralCookieSet: 72,
+      CompleteTask: 69,
+      OpenIronChest: 80,
+      ChangeIronChestPasskey: 81,
+      StopSleeping: 78,
+      AnalyticsUpdate: 3,
+      AchievementRequest: 97,
+      GameCodeMessage: 98,
+      UiRequestResp: 15,
+      QteResponse: 16,
+      ItemBought: 25,
+      LeaderboardRequest: 40,
+      UpdateNameTag: 53,
+      LobbyManage: 96
     };
 
-    function Gb(bb) {
-      let {
-        platform: Lb
-      } = bb;
-      const Qb = "youtube" === Lb;
-      return (0, wb.jsxs)("span", {
-        className: Vb()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: Qb
-        }),
-        children: [Qb && (0, wb.jsx)(Fb.b, {
-          variant: "white"
-        }), !Qb && (0, wb.jsx)(rb.b, {
-          name: Xb[Lb].icon,
-          kit: "brands"
-        })]
-      })
+    function sP(PP, JP) {
+      return !ArrayBuffer.isView(PP) || PP instanceof DataView ? Array.isArray(PP) ? PP.map((PP => JP(PP))) : PP : Array.from(PP, (PP => JP(PP)))
     }
 
-    function Tb(bb) {
-      let {
-        platform: Lb,
-        link: Qb,
-        editable: Yb,
-        userContext: Vb,
-        onLinksUpdated: Fb
-      } = bb;
-      const {
-        t: Tb
-      } = (0, Sb.F)(), kb = Xb[Lb];
-      if (!Qb && !Yb) return null;
+    function SP(PP) {
+      if ("string" !== typeof PP) return PP;
+      for (let JP = 0; JP < PP.length; JP++) {
+        const RP = PP.charCodeAt(JP);
+        if (RP >= 55296 && RP <= 57343) return lP.decode(GP.encode(PP))
+      }
+      return PP
+    }
+    const GP = new TextEncoder,
+      lP = new TextDecoder;
 
-      function ib() {
-        var bb;
-        if (!Vb || !Fb) return;
-        Ab.NotificationProvider.showInputPopup({
-          title: "homePage:profileSocialLinkEditTitle",
-          textOpts: {
-            title: {
-              platform: kb.name
-            }
-          },
-          prefixText: Hb.t[Lb],
-          placeholderText: "playBloxd",
-          initialValue: null !== (bb = null === Qb || void 0 === Qb ? void 0 : Qb.handle) && void 0 !== bb ? bb : "",
-          maxLength: 30,
-          submitText: "general:save",
-          secondaryButtonText: Qb ? "general:remove" : void 0
-        }).getResult().then((async bb => {
-          if ("notificationTornDown" !== bb && null !== bb) try {
-            "submit" === bb.type ? await mb.c.setSocialLink(Vb, Lb, bb.value) : await mb.c.clearSocialLink(Vb, Lb), Fb()
-          } catch (Qb) {
-            console.error("Failed to update social link", Qb), Ab.NotificationProvider.showAlertPopup({
-              title: Qb.errorMessageForUser,
-              confirmText: "general:ok"
+    function wP(PP) {
+      return PP
+    }
+    let IP;
+
+    function gP(PP) {
+      return null === PP || "object" !== typeof PP ? PP : [SP(PP.policy), SP(PP.RI)]
+    }
+
+    function jP(PP) {
+      return null === PP || "object" !== typeof PP ? PP : [sP(PP.Ks, wP), sP(PP.jG, wP)]
+    }
+
+    function vP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.GI), SP(JP.lI)];
+      var JP
+    }
+
+    function yP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [JP.id, JP.VG];
+      var JP
+    }
+
+    function zP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [JP.vR, SP(JP.yR), JP.zR, SP(JP.LR), JP.DR, JP.hR, JP.LI, SP(JP.HI), SP(JP.ZI)];
+      var JP
+    }
+
+    function pP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [sP(JP.GG, wP), JP.lG];
+      var JP
+    }
+
+    function xP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [sP(JP.cI, (PP => SP(PP))), SP(JP.FI), JP.kI];
+      var JP
+    }
+
+    function LP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [sP(JP.Vw, wP), SP(JP.Ew), SP(JP.uw), JP.JI];
+      var JP
+    }
+
+    function HP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.YA), SP(JP.iA)];
+      var JP
+    }
+
+    function ZP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.JG)];
+      var JP
+    }
+
+    function nP(PP) {
+      return SP(PP)
+    }
+
+    function DP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.vI), SP(JP.yI), SP(JP.policy), SP(JP.RI), sP(JP.zI, (PP => SP(PP)))];
+      var JP
+    }
+
+    function TP(PP) {
+      return gP(PP)
+    }
+
+    function hP(PP) {
+      return gP(PP)
+    }
+
+    function aP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.nI)];
+      var JP
+    }
+
+    function YP(PP) {
+      return PP
+    }
+
+    function iP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.AI), SP(JP.fI)];
+      var JP
+    }
+
+    function WP(PP) {
+      return SP(PP)
+    }
+
+    function mP(PP) {
+      return jP(PP)
+    }
+
+    function OP(PP) {
+      return jP(PP)
+    }
+
+    function rP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.pI)];
+      var JP
+    }
+
+    function XP(PP) {
+      return (IP ??= (0, AP.d)().map((PP => PP.name)), IP).map((JP => {
+        return "string" === typeof(RP = PP[JP]) ? SP(RP) : sP(RP, wP);
+        var RP
+      }))
+    }
+
+    function oP(PP) {
+      return SP(PP)
+    }
+
+    function NP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.KI), SP(JP.BI)];
+      var JP
+    }
+
+    function cP(PP) {
+      return null === (JP = PP) || "object" !== typeof JP ? JP : [JP.hI, JP.aI, JP.YI];
+      var JP
+    }
+  },
+  11763: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => fP,
+      i: () => sP
+    });
+    var AP = RP(11693);
+    const fP = "Air",
+      sP = Object.freeze(new AP.f(fP, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+  },
+  43070: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => AP
+    });
+    class AP {
+      constructor() {
+        this.members = new Map
+      }
+      apply(PP) {
+        const JP = {
+          added: [],
+          removed: [],
+          settingChanges: []
+        };
+        for (const AP of PP.GP) {
+          let PP = this.members.get(AP.lP);
+          if (PP || (PP = {
+              name: null,
+              settings: {}
+            }, this.members.set(AP.lP, PP), JP.added.push(AP.lP)), null !== AP.wP && (PP.name = AP.wP), null !== AP.IP || AP.gP.length > 0) {
+            const RP = null === AP.IP ? {} : JSON.parse(AP.IP);
+            Object.assign(PP.settings, RP);
+            for (const JP of AP.gP) delete PP.settings[JP], RP[JP] = void 0;
+            JP.settingChanges.push({
+              playerId: AP.lP,
+              settings: RP
             })
           }
-        }))
-      }
-      if (Qb) {
-        const bb = `@${Qb.handle}`;
-        return (0, wb.jsxs)("a", {
-          className: "PlayerProfileSocialLink",
-          style: {
-            background: kb.color
-          },
-          href: Qb.profileUrl,
-          target: "_blank",
-          rel: "noopener noreferrer",
-          children: [(0, wb.jsxs)("div", {
-            className: "PlayerProfileSocialLinkMain",
-            children: [(0, wb.jsx)(Gb, {
-              platform: Lb
-            }), (0, wb.jsx)("span", {
-              className: "PlayerProfileSocialLinkText",
-              children: (0, wb.jsx)("span", {
-                className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: bb
-              })
-            })]
-          }), Yb && (0, wb.jsx)("button", {
-            type: "button",
-            className: "PlayerProfileSocialLinkEditButton",
-            ...(0, fb.lb)({
-              stopPropagation: !0
-            }),
-            onClick: bb => {
-              bb.stopPropagation(), bb.preventDefault(), ib()
-            },
-            children: (0, wb.jsx)(rb.b, {
-              name: "pen-to-square"
-            })
-          }), !Yb && (0, wb.jsx)("span", {
-            className: "PlayerProfileSocialLinkArrow",
-            children: (0, wb.jsx)(rb.b, {
-              name: "arrow-up-right-from-square"
-            })
-          })]
-        })
-      }
-      return (0, wb.jsxs)("button", {
-        type: "button",
-        className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
-        style: {
-          background: kb.color
-        },
-        ...(0, fb.lb)(),
-        onClick: () => {
-          ib()
-        },
-        children: [(0, wb.jsx)(Gb, {
-          platform: Lb
-        }), (0, wb.jsxs)("span", {
-          className: "PlayerProfileSocialLinkText",
-          children: [(0, wb.jsx)("span", {
-            className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: kb.name
-          }), (0, wb.jsx)("span", {
-            className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: Tb("homePage:profileSocialLinkAdd")
-          })]
-        }), (0, wb.jsx)("span", {
-          className: "PlayerProfileSocialLinkEditButton",
-          children: (0, wb.jsx)(rb.b, {
-            name: "pen-to-square"
+        }
+        for (const AP of PP.jP) {
+          const PP = this.members.get(AP);
+          var RP;
+          if (PP) this.members.delete(AP), JP.removed.push({
+            playerId: AP,
+            name: null !== (RP = PP.name) && void 0 !== RP ? RP : void 0
           })
-        })]
-      })
-    }
-
-    function kb(bb) {
-      let {
-        socialLinks: Lb,
-        editable: Qb = !1,
-        userContext: Yb,
-        onLinksUpdated: Vb
-      } = bb;
-      if (!Qb && 0 === Lb.length) return null;
-      const Sb = new Map(Lb.map((bb => [bb.platform, bb]))),
-        rb = Qb ? Hb.p : Lb.map((bb => bb.platform));
-      return (0, wb.jsx)("div", {
-        className: "PlayerProfileSocialLinks",
-        children: (0, wb.jsx)("div", {
-          className: "PlayerProfileSocialLinksList",
-          children: rb.map((bb => (0, wb.jsx)(Tb, {
-            platform: bb,
-            link: Sb.get(bb),
-            editable: Qb,
-            userContext: Yb,
-            onLinksUpdated: Vb
-          }, bb)))
-        })
-      })
-    }
-  },
-  39712: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb,
-      f: () => Hb
-    });
-    var Yb = Qb(73);
-    class Vb {
-      constructor() {
-        this.value = null, this.listeners = new Set
-      }
-      set(bb) {
-        if (bb !== this.value) {
-          this.value = bb;
-          for (const bb of this.listeners) bb()
         }
+        return JP
       }
-      claim(bb) {
-        return this.set(bb), () => {
-          this.value === bb && this.set(null)
-        }
+      has(PP) {
+        return this.members.has(PP)
       }
-      get() {
-        return this.value
+      ids() {
+        return [...this.members.keys()]
       }
-      subscribe(bb) {
-        return this.listeners.add(bb), () => {
-          this.listeners.delete(bb)
-        }
+      getName(PP) {
+        var JP, RP;
+        return null !== (JP = null === (RP = this.members.get(PP)) || void 0 === RP ? void 0 : RP.name) && void 0 !== JP ? JP : void 0
+      }
+      getSettings(PP) {
+        var JP;
+        return null === (JP = this.members.get(PP)) || void 0 === JP ? void 0 : JP.settings
+      }
+      getSetting(PP, JP) {
+        var RP;
+        return null === (RP = this.members.get(PP)) || void 0 === RP ? void 0 : RP.settings[JP]
+      }
+      clear() {
+        this.members.clear()
       }
     }
-
-    function Hb(bb) {
-      const [Lb, Qb] = (0, Yb.useState)((() => bb.get()));
-      return (0, Yb.useEffect)((() => (Qb(bb.get()), bb.subscribe((() => {
-        Qb(bb.get())
-      })))), [bb]), Lb
-    }
-  },
-  16008: bb => {
-    bb.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

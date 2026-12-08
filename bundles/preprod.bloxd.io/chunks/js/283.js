@@ -1,1080 +1,458 @@
 export const id = 283;
 export const ids = [283];
 export const modules = {
-  39667: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Ab,
-      e: () => wb,
-      g: () => Fb
+  39917: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => xP
     });
-    var Yb = Qb(39650);
+    var AP = RP(71),
+      fP = RP(1337),
+      sP = RP.n(fP),
+      SP = RP(39921),
+      GP = RP(4063),
+      lP = RP(4067);
+    const wP = new Map([
+      [lP.nb, () => RP.e(351).then((() => RP(55260))).then((PP => PP.default))]
+    ]);
+    var IP = RP(1706),
+      gP = RP(1536);
+    const jP = new Map;
 
-    function Vb(bb) {
-      return Number.isInteger(bb) && bb > 0 && bb <= Yb.q
-    }
-
-    function Hb(bb, Lb, Qb, Hb) {
-      const fb = (0, Yb.lb)(Lb);
-      return void 0 === Lb.reward || Hb && Vb(Lb.reward) || fb.push(`reward must be an integer 1-${Yb.q}, in a set with a reward`), (0, Yb.jb)(bb) || fb.push(`id must match ${Yb.f} and not be a prototype key`), Lb.progress && (Object.hasOwn(Qb, Lb.progress.counter) || fb.push(`progress counter "${Lb.progress.counter}" is not declared`), (0, Yb.kb)(Lb.progress.target, Yb.E) || fb.push(`progress target must be an integer ${Yb.E}-${Yb.n}`)), void 0 === Lb.xp || Number.isInteger(Lb.xp) && Lb.xp > 0 && Lb.xp <= Yb.w || fb.push(`xp must be an integer 1-${Yb.w}`), void 0 === Lb.category || Yb.c.includes(Lb.category) || fb.push(`category must be one of ${Yb.c.join(", ")}`), void 0 !== Lb.addedAt && Number.isNaN(Date.parse(Lb.addedAt)) && fb.push("addedAt must be an ISO date"), rb(Lb.retiresAt) || fb.push(Sb), fb.map((Lb => `${bb}: ${Lb}`))
-    }
-    const Sb = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
-
-    function rb(bb) {
-      return void 0 === bb || /(Z|[+-]\d\d:\d\d)$/.test(bb) && !Number.isNaN(Date.parse(bb))
-    }
-
-    function fb(bb, Lb) {
-      return void 0 === Lb || void 0 !== bb.retiresAt && Date.parse(bb.retiresAt) <= Date.parse(Lb) ? bb : {
-        ...bb,
-        retiresAt: Lb
-      }
-    }
-    const mb = function(bb) {
-        var Lb, Qb, mb, Ab, Fb;
-        const wb = null !== (Lb = bb.counters) && void 0 !== Lb ? Lb : {},
-          Xb = function(bb) {
-            const Lb = [],
-              Qb = bb.scope === Yb.db;
-            (0, Yb.jb)(bb.scope) || Lb.push(`scope must match ${Yb.f} and not be a prototype key`), Qb !== (bb.games === Yb.z) ? Lb.push(`games is "${Yb.z}" exactly for the ${Yb.db} set`) : 0 === bb.games.length && Lb.push("games must list at least one analytics id"), Number.isNaN(Date.parse(bb.launchedAt)) && Lb.push("launchedAt must be an ISO date"), rb(bb.retiresAt) || Lb.push(Sb), void 0 === bb.killsPerVictim || Number.isInteger(bb.killsPerVictim) && bb.killsPerVictim > 0 || Lb.push("killsPerVictim must be a positive integer");
-            const {
-              seedVersion: Vb = null
-            } = bb;
-            null === Vb || Number.isInteger(Vb) && Vb > 0 || Lb.push("seedVersion must be a positive integer");
-            for (const Hb in bb.counters) {
-              (0, Yb.jb)(Hb) || Lb.push(`counter ${Hb} must match ${Yb.f} and not be a prototype key`);
-              const {
-                kind: Vb = "sum",
-                mirrorsStat: Sb,
-                mirrorsMatch: rb,
-                maxPerMinute: fb,
-                counts: mb,
-                skipsCreative: Ab,
-                showsMaxPerMinute: Fb
-              } = bb.counters[Hb];
-              Ab && !Qb && Lb.push(`counter ${Hb}: only the ${Yb.db} set's counters skip creative (achievementsPlugin)`), "derived" !== Vb || Qb && Yb.C.includes(Hb) || Lb.push(`counter ${Hb}: only the ${Yb.db} set has derived counters, named ${Yb.C.join(", ")}`), void 0 === Sb || !Qb && "derived" !== Vb && 0 !== Sb.length || Lb.push(`counter ${Hb}: only a game set's stored counters mirror a stat`), void 0 === rb || !Qb && "sum" === Vb && "won" === rb === ("matchResults" === mb) || Lb.push(`counter ${Hb}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === fb ? Qb && "sum" === Vb : "sum" !== Vb || !(Number.isInteger(fb) && fb > 0)) && Lb.push(`counter ${Hb}: the ${Yb.db} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), Fb && void 0 === fb && Lb.push(`counter ${Hb}: only a counter with a maxPerMinute shows it`), void 0 !== mb && "sum" !== Vb && Lb.push(`counter ${Hb}: only a "sum" counter counts events`)
-            }
-            return Lb
-          }(bb),
-          Gb = null !== (Qb = bb.reward) && void 0 !== Qb ? Qb : null,
-          Tb = Gb && function(bb, Lb) {
-            return !Lb && Yb.u.includes(bb.currency) && Yb.e.every((Lb => {
-              var Qb;
-              return Vb(null === (Qb = bb.byDifficulty) || void 0 === Qb ? void 0 : Qb[Lb])
-            }))
-          }(Gb, bb.scope === Yb.db) ? Gb : null;
-        null !== Gb && null === Tb && Xb.push(`reward: only a game set pays one, in a known currency, an integer 1-${Yb.q} for each difficulty`);
-        const kb = rb(bb.retiresAt) ? bb.retiresAt : void 0,
-          ib = {};
-        for (const Yb in bb.achievements) {
-          const Lb = Hb(Yb, bb.achievements[Yb], wb, null !== Gb);
-          0 === Lb.length && (ib[Yb] = fb(bb.achievements[Yb], kb)), Xb.push(...Lb)
+    function vP(PP) {
+      var JP;
+      const [RP, fP] = (0, AP.useState)(null);
+      return (0, AP.useEffect)((() => {
+        if (null === PP || jP.has(PP) || ! function(PP) {
+            return wP.has(PP)
+          }(PP)) return;
+        let JP = !0;
+        return async function(PP) {
+          const JP = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wP).get(PP);
+          return JP ? JP().catch((JP => (console.error(`Failed to load achievement art for ${PP}`, JP), null))) : null
+        }(PP).then((RP => {
+          null !== RP && (jP.set(PP, RP), JP && fP({
+            scope: PP,
+            art: RP
+          }))
+        })), () => {
+          JP = !1
         }
-        if (Xb.length > 0) {
-          const Lb = `Invalid achievement set "${bb.scope}":\n${Xb.join("\n")}`;
-          0, console.error(Lb)
-        }
-        return {
-          scope: bb.scope,
-          games: bb.games,
-          earnIn: null !== (mb = bb.earnIn) && void 0 !== mb ? mb : "publicLobbies",
-          seedVersion: null !== (Ab = bb.seedVersion) && void 0 !== Ab ? Ab : null,
-          killsPerVictim: null !== (Fb = bb.killsPerVictim) && void 0 !== Fb ? Fb : 3,
-          reward: Tb,
-          launchedAt: bb.launchedAt,
-          counters: wb,
-          achievements: ib
-        }
-      }({
-        scope: Yb.db,
-        games: Yb.z,
-        launchedAt: "2026-11-12",
-        seedVersion: 3,
-        counters: {
-          games_played: {
-            maxPerMinute: 5,
-            publicOnly: !0
-          },
-          wins: {
-            maxPerMinute: 5,
-            counts: "matchResults"
-          },
-          losses: {
-            maxPerMinute: 5,
-            counts: "matchResults"
-          },
-          play_minutes: {
-            maxPerMinute: 5
-          },
-          blocks_placed: {
-            maxPerMinute: 600,
-            publicOnly: !0,
-            skipsCreative: !0
-          },
-          blocks_broken: {
-            maxPerMinute: 600,
-            publicOnly: !0,
-            skipsCreative: !0
-          },
-          player_kills: {
-            maxPerMinute: 30,
-            counts: "playerKills",
-            publicOnly: !0
-          },
-          mob_kills: {
-            maxPerMinute: 120,
-            publicOnly: !0
-          },
-          items_crafted: {
-            maxPerMinute: 100,
-            publicOnly: !0,
-            showsMaxPerMinute: !0
-          },
-          fish_caught: {
-            maxPerMinute: 20,
-            publicOnly: !0
-          },
-          chests_opened: {
-            maxPerMinute: 20,
-            publicOnly: !0
-          },
-          emotes_played: {
-            maxPerMinute: 6,
-            publicOnly: !0
-          },
-          jumps: {
-            maxPerMinute: 400,
-            publicOnly: !0
-          },
-          modes_played: {
-            kind: "derived",
-            publicOnly: !0
-          }
-        },
-        achievements: {
-          welcome: {
-            title: "Welcome to Bloxd",
-            description: "Join your first game",
-            category: "general"
-          },
-          games_10: {
-            title: "Regular",
-            description: "Play 10 games",
-            category: "general",
-            progress: {
-              counter: "games_played",
-              target: 10
-            }
-          },
-          games_25: {
-            title: "Back for More",
-            description: "Play 25 games",
-            category: "general",
-            progress: {
-              counter: "games_played",
-              target: 25
-            },
-            addedAt: "2026-12-04"
-          },
-          games_100: {
-            title: "Seasoned Player",
-            description: "Play 100 games",
-            category: "general",
-            progress: {
-              counter: "games_played",
-              target: 100
-            },
-            difficulty: "medium"
-          },
-          games_1000: {
-            title: "Bloxd Veteran",
-            description: "Play 1,000 games",
-            category: "general",
-            progress: {
-              counter: "games_played",
-              target: 1e3
-            },
-            difficulty: "hard"
-          },
-          play_hour: {
-            title: "Settling In",
-            description: "Play for an hour in total",
-            category: "general",
-            progress: {
-              counter: "play_minutes",
-              target: 60
-            }
-          },
-          play_3_hours: {
-            title: "Getting Comfy",
-            description: "Play for 3 hours in total",
-            category: "general",
-            progress: {
-              counter: "play_minutes",
-              target: 180
-            },
-            addedAt: "2026-12-04"
-          },
-          play_10_hours: {
-            title: "Time Flies",
-            description: "Play for 10 hours in total",
-            category: "general",
-            progress: {
-              counter: "play_minutes",
-              target: 600
-            },
-            difficulty: "hard"
-          },
-          first_win: {
-            title: "Winner Winner",
-            description: "Win a game",
-            category: "mastery",
-            progress: {
-              counter: "wins",
-              target: 1
-            }
-          },
-          wins_25: {
-            title: "On a Roll",
-            description: "Win 25 games",
-            category: "mastery",
-            progress: {
-              counter: "wins",
-              target: 25
-            },
-            difficulty: "medium"
-          },
-          wins_250: {
-            title: "Champion",
-            description: "Win 250 games",
-            category: "mastery",
-            progress: {
-              counter: "wins",
-              target: 250
-            },
-            difficulty: "hard"
-          },
-          try_again: {
-            title: "Try, Try Again",
-            description: "Play on through 10 lost matches. Every loss is practice!",
-            category: "general",
-            progress: {
-              counter: "losses",
-              target: 10
-            },
-            secret: !0,
-            hint: "Keep going, even when it doesn't go your way",
-            addedAt: "2026-11-12"
-          },
-          losses_100: {
-            title: "Never Give Up",
-            description: "Play on through 100 lost matches",
-            category: "general",
-            progress: {
-              counter: "losses",
-              target: 100
-            },
-            difficulty: "medium",
-            secret: !0,
-            hint: "Get back up, again and again",
-            addedAt: "2026-12-04"
-          },
-          losses_1000: {
-            title: "Unbreakable",
-            description: "Play on through 1,000 lost matches",
-            category: "general",
-            progress: {
-              counter: "losses",
-              target: 1e3
-            },
-            difficulty: "hard",
-            secret: !0,
-            hint: "Nothing keeps you down for long",
-            addedAt: "2026-12-04"
-          },
-          blocks_placed_100: {
-            title: "Builder",
-            description: "Place 100 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_placed",
-              target: 100
-            }
-          },
-          blocks_placed_10000: {
-            title: "Master Builder",
-            description: "Place 10,000 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_placed",
-              target: 1e4
-            },
-            difficulty: "medium"
-          },
-          blocks_placed_100000: {
-            title: "Grand Architect",
-            description: "Place 100,000 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_placed",
-              target: 1e5
-            },
-            difficulty: "hard",
-            addedAt: "2026-12-04"
-          },
-          blocks_broken_100: {
-            title: "Breaking Ground",
-            description: "Break 100 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_broken",
-              target: 100
-            }
-          },
-          blocks_broken_10000: {
-            title: "Demolition Expert",
-            description: "Break 10,000 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_broken",
-              target: 1e4
-            },
-            difficulty: "medium"
-          },
-          blocks_broken_100000: {
-            title: "Wrecking Ball",
-            description: "Break 100,000 blocks",
-            category: "building",
-            progress: {
-              counter: "blocks_broken",
-              target: 1e5
-            },
-            difficulty: "hard",
-            addedAt: "2026-12-04"
-          },
-          items_crafted_50: {
-            title: "Crafty",
-            description: "Craft 50 times",
-            category: "building",
-            progress: {
-              counter: "items_crafted",
-              target: 50
-            }
-          },
-          items_crafted_1000: {
-            title: "Artisan",
-            description: "Craft 1,000 times",
-            category: "building",
-            progress: {
-              counter: "items_crafted",
-              target: 1e3
-            },
-            difficulty: "medium",
-            addedAt: "2026-12-04"
-          },
-          items_crafted_10000: {
-            title: "Crafting Legend",
-            description: "Craft 10,000 times",
-            category: "building",
-            progress: {
-              counter: "items_crafted",
-              target: 1e4
-            },
-            difficulty: "hard",
-            addedAt: "2026-12-04"
-          },
-          first_player_kill: {
-            title: "Worthy Opponent",
-            description: "Defeat another player",
-            category: "combat",
-            progress: {
-              counter: "player_kills",
-              target: 1
-            }
-          },
-          player_kills_50: {
-            title: "Contender",
-            description: "Defeat 50 players",
-            category: "combat",
-            progress: {
-              counter: "player_kills",
-              target: 50
-            },
-            difficulty: "medium",
-            addedAt: "2026-12-04"
-          },
-          player_kills_500: {
-            title: "Battle Hardened",
-            description: "Defeat 500 players",
-            category: "combat",
-            progress: {
-              counter: "player_kills",
-              target: 500
-            },
-            difficulty: "hard"
-          },
-          mob_kills_10: {
-            title: "Mob Swatter",
-            description: "Defeat 10 mobs",
-            category: "combat",
-            progress: {
-              counter: "mob_kills",
-              target: 10
-            },
-            addedAt: "2026-12-04"
-          },
-          mob_kills_100: {
-            title: "Monster Hunter",
-            description: "Defeat 100 mobs",
-            category: "combat",
-            progress: {
-              counter: "mob_kills",
-              target: 100
-            },
-            difficulty: "medium"
-          },
-          mob_kills_1000: {
-            title: "Monster Slayer",
-            description: "Defeat 1,000 mobs",
-            category: "combat",
-            progress: {
-              counter: "mob_kills",
-              target: 1e3
-            },
-            difficulty: "hard",
-            addedAt: "2026-12-04"
-          },
-          fish_10: {
-            title: "Gone Fishing",
-            description: "Catch 10 fish",
-            category: "exploration",
-            progress: {
-              counter: "fish_caught",
-              target: 10
-            }
-          },
-          fish_100: {
-            title: "Catch of the Day",
-            description: "Catch 100 fish",
-            category: "exploration",
-            progress: {
-              counter: "fish_caught",
-              target: 100
-            },
-            difficulty: "medium",
-            addedAt: "2026-12-04"
-          },
-          fish_1000: {
-            title: "Master Angler",
-            description: "Catch 1,000 fish",
-            category: "exploration",
-            progress: {
-              counter: "fish_caught",
-              target: 1e3
-            },
-            difficulty: "hard",
-            addedAt: "2026-12-04"
-          },
-          chests_10: {
-            title: "Sneak Peek",
-            description: "Open 10 chests",
-            category: "exploration",
-            progress: {
-              counter: "chests_opened",
-              target: 10
-            },
-            secret: !0,
-            hint: "Some boxes are worth a look",
-            addedAt: "2026-12-04"
-          },
-          chests_100: {
-            title: "Treasure Seeker",
-            description: "Open 100 chests",
-            category: "exploration",
-            progress: {
-              counter: "chests_opened",
-              target: 100
-            },
-            difficulty: "medium",
-            secret: !0,
-            hint: "What could be inside all those boxes?"
-          },
-          chests_1000: {
-            title: "Treasure Hoarder",
-            description: "Open 1,000 chests",
-            category: "exploration",
-            progress: {
-              counter: "chests_opened",
-              target: 1e3
-            },
-            difficulty: "hard",
-            secret: !0,
-            hint: "Leave no lid unlifted",
-            addedAt: "2026-12-04"
-          },
-          jumps_1000: {
-            title: "Bouncy",
-            description: "Jump 1,000 times",
-            category: "exploration",
-            progress: {
-              counter: "jumps",
-              target: 1e3
-            }
-          },
-          jumps_25000: {
-            title: "Spring Loaded",
-            description: "Jump 25,000 times",
-            category: "exploration",
-            progress: {
-              counter: "jumps",
-              target: 25e3
-            },
-            difficulty: "medium",
-            addedAt: "2026-12-04"
-          },
-          jumps_250000: {
-            title: "Defying Gravity",
-            description: "Jump 250,000 times",
-            category: "exploration",
-            progress: {
-              counter: "jumps",
-              target: 25e4
-            },
-            difficulty: "hard",
-            addedAt: "2026-12-04"
-          },
-          first_emote: {
-            title: "Express Yourself",
-            description: "Play an emote",
-            category: "social",
-            progress: {
-              counter: "emotes_played",
-              target: 1
-            },
-            secret: !0,
-            hint: "Show everyone how you feel"
-          },
-          emotes_100: {
-            title: "Showstopper",
-            description: "Play 100 emotes",
-            category: "social",
-            progress: {
-              counter: "emotes_played",
-              target: 100
-            },
-            difficulty: "medium",
-            secret: !0,
-            hint: "Keep the show going",
-            addedAt: "2026-12-04"
-          },
-          modes_2: {
-            title: "Day Tripper",
-            description: "Play 2 different games",
-            category: "exploration",
-            progress: {
-              counter: "modes_played",
-              target: 2
-            },
-            addedAt: "2026-12-04"
-          },
-          explorer: {
-            title: "Explorer",
-            description: "Play 5 different games",
-            category: "exploration",
-            progress: {
-              counter: "modes_played",
-              target: 5
-            },
-            difficulty: "medium"
-          },
-          globetrotter: {
-            title: "Globetrotter",
-            description: "Play 15 different games",
-            category: "exploration",
-            progress: {
-              counter: "modes_played",
-              target: 15
-            },
-            difficulty: "hard"
-          },
-          logged_in: {
-            title: "Making It Official",
-            description: "Log in to your Bloxd account",
-            category: "general",
-            addedAt: "2026-11-17"
-          },
-          mobile_app: {
-            title: "On the Go",
-            description: "Play on the Bloxd mobile app",
-            category: "general",
-            addedAt: "2026-11-17"
-          },
-          own_world: {
-            title: "Worldbuilder",
-            description: "Create a world of your own",
-            category: "building",
-            addedAt: "2026-11-17"
-          },
-          create_party: {
-            title: "Party Starter",
-            description: "Create a party",
-            category: "social",
-            addedAt: "2026-11-17"
-          },
-          party_game: {
-            title: "Better Together",
-            description: "Join a game with a member of your party",
-            category: "social",
-            addedAt: "2026-11-17"
-          },
-          met_developer: {
-            title: "Meet the Makers",
-            description: "Play in the same game as a Bloxd developer",
-            category: "social",
-            secret: !0,
-            hint: "Keep an eye out for someone with a wrench",
-            addedAt: "2026-11-17"
-          },
-          defeat_founder: {
-            title: "Kingslayer",
-            description: "Defeat Arthur, the founder of Bloxd",
-            category: "combat",
-            difficulty: "medium",
-            secret: !0,
-            hint: "Even the one who built Bloxd can be beaten",
-            addedAt: "2026-11-17",
-            retired: !0,
-            retiresAt: "2026-12-04T12:00:00Z"
-          },
-          defeat_slushie: {
-            title: "Brain Freeze",
-            description: "Defeat slushiegoose, a Bloxd developer",
-            category: "combat",
-            difficulty: "medium",
-            addedAt: "2026-12-04",
-            retiresAt: "2026-12-11T17:00:00Z",
-            retiresUnannounced: !0
-          },
-          add_friend: {
-            title: "Friendly Face",
-            description: "Become friends with another player",
-            category: "social",
-            addedAt: "2026-11-17"
-          },
-          publish_game: {
-            title: "Game Maker",
-            description: "Publish a custom game",
-            category: "building",
-            difficulty: "medium",
-            addedAt: "2026-11-17"
-          },
-          youtube_visit: {
-            title: "Tuned In",
-            description: "Open our YouTube link from the Bloxd home page",
-            category: "social",
-            xp: 50,
-            addedAt: "2026-11-17"
-          },
-          discord_visit: {
-            title: "Come Say Hi",
-            description: "Open our Discord link from the Bloxd home page",
-            category: "social",
-            xp: 50,
-            addedAt: "2026-11-17"
-          }
-        }
-      }),
-      Ab = [{
-        set: mb
-      }],
-      Fb = Ab.map((bb => {
-        let {
-          set: Lb
-        } = bb;
-        return Lb.scope
-      }));
+      }), [PP]), null === PP ? null : (null === RP || void 0 === RP ? void 0 : RP.scope) === PP ? RP.art : null !== (JP = jP.get(PP)) && void 0 !== JP ? JP : null
+    }
+    const yP = 128;
+    let zP = 0;
 
-    function wb(bb, Lb) {
-      var Qb;
-      let Yb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const Vb = null === (Qb = Ab.find((Lb => Lb.set.scope === bb))) || void 0 === Qb ? void 0 : Qb.set;
-      return void 0 !== Vb && Object.hasOwn("achievement" === Yb ? Vb.achievements : Vb.counters, Lb)
-    }
-  },
-  39660: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb,
-      g: () => Hb,
-      j: () => rb,
-      n: () => fb
-    });
-    var Yb = Qb(39650);
-    const Vb = /^custom_[A-Za-z0-9_-]{21}$/;
-
-    function Hb(bb, Lb) {
-      return `${bb}/${Lb}`
-    }
-    const Sb = Hb(Yb.db, Yb.j);
-
-    function rb(bb) {
-      return Vb.test(bb)
-    }
-
-    function fb(bb) {
-      const Lb = bb.indexOf("/"),
-        Qb = bb.slice(0, Lb),
-        Vb = bb.slice(Lb + 1);
-      return Lb > 0 && ((0, Yb.jb)(Qb) || rb(Qb)) && (0, Yb.jb)(Vb) ? {
-        scope: Qb,
-        name: Vb
-      } : null
-    }
-  },
-  39705: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Vb,
-      d: () => Gb,
-      g: () => Fb
-    });
-    var Yb = Qb(36931);
-    const Vb = !1,
-      Hb = 12e3,
-      Sb = 101,
-      rb = Yb.d,
-      fb = (() => {
-        const bb = (Hb / 1e3) ** (1 / (Sb - 2)),
-          Lb = 1e3 / rb,
-          Qb = [0, 0];
-        for (let Yb = 2; Yb <= Sb; Yb++) Qb.push(Qb[Yb - 1] + Math.round(Lb * bb ** (Yb - 2)) * rb);
-        return Qb
-      })();
-
-    function mb(bb) {
-      return bb < Sb ? fb[bb + 1] - fb[bb] : Hb
-    }
-
-    function Ab(bb) {
-      return bb <= Sb ? fb[Math.max(bb, 1)] : fb[Sb] + (bb - Sb) * Hb
-    }
-
-    function Fb(bb) {
-      let Lb;
-      if (bb >= fb[Sb]) Lb = Sb + Math.floor((bb - fb[Sb]) / Hb);
-      else
-        for (Lb = 1; fb[Lb + 1] <= bb;) Lb++;
-      return {
-        level: Lb,
-        xpIntoLevel: bb - Ab(Lb),
-        xpForNextLevel: mb(Lb)
-      }
-    }
-    const wb = [
-        ["plain", 1],
-        ["bronze", 10],
-        ["silver", 20],
-        ["gold", 30],
-        ["diamond", 40],
-        ["emerald", 60],
-        ["amethyst", 80],
-        ["ruby", 100]
-      ],
-      Xb = {
-        plain: "#959eab",
-        bronze: "#e3965a",
-        silver: "#aac6ea",
-        gold: "#f5d142",
-        diamond: "#66e6f5",
-        emerald: "#5fe08a",
-        amethyst: "#c79bff",
-        ruby: "#ff6b81"
-      };
-
-    function Gb(bb) {
-      return Xb[function(bb) {
-        var Lb;
-        return (null !== (Lb = wb.findLast((Lb => {
-          let [, Qb] = Lb;
-          return bb >= Qb
-        }))) && void 0 !== Lb ? Lb : wb[0])[0]
-      }(bb)]
-    }
-  },
-  39673: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      e: () => fb,
-      f: () => rb,
-      i: () => wb,
-      l: () => mb,
-      o: () => Xb
-    });
-    var Yb = Qb(134),
-      Vb = Qb(39660),
-      Hb = Qb(39650),
-      Sb = Qb(39681);
-    const rb = 3,
-      fb = 64,
-      mb = 20,
-      Ab = 64,
-      Fb = 1;
-    new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
-
-    function wb() {
-      return {
-        unlocks: (0, Yb.j)(),
-        claims: (0, Yb.j)(),
-        counters: (0, Yb.j)(),
-        modesPlayed: [],
-        showcase: [],
-        showcaseChosenAt: 0,
-        creatorGames: [],
-        seeds: (0, Yb.j)(),
-        companions: (0, Yb.j)(),
-        announcedOutOfGame: [],
-        schema: Fb,
-        unknownFields: (0, Yb.j)()
-      }
-    }
-
-    function Xb(bb) {
-      const Lb = new Set(bb.filter((bb => {
-          var Lb;
-          return "string" === typeof bb && (null === (Lb = (0, Vb.n)(bb)) || void 0 === Lb ? void 0 : Lb.scope) === Hb.db
-        }))),
-        Qb = Sb.b.filter((bb => Lb.has(bb)));
-      return [...new Set([...Qb, ...Lb])].slice(0, Ab)
-    }
-  },
-  39652: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Sb,
-      e: () => rb
-    });
-    var Yb = Qb(39660),
-      Vb = Qb(39650),
-      Hb = Qb(39667);
-    class Sb {
-      constructor(bb) {
-        this.sets = bb, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const Lb = bb.filter((bb => bb.games === Vb.z));
-        if (1 !== Lb.length) throw new Error(`Expected one global achievement set, got ${Lb.length}`);
-        this.globalSet = Lb[0];
-        for (const Qb of bb) this.add(Qb);
-        for (const Qb of this.setsByGame.values()) Qb.sort(((bb, Lb) => bb.games.length - Lb.games.length))
-      }
-      add(bb) {
-        if (this.setByScope.has(bb.scope) || (0, Yb.j)(bb.scope)) throw new Error(`Achievement set scope ${bb.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(bb.scope, bb), bb.games !== Vb.z)
-          for (const Qb of bb.games) {
-            var Lb;
-            const Yb = null !== (Lb = this.setsByGame.get(Qb)) && void 0 !== Lb ? Lb : [];
-            Yb.push(bb), this.setsByGame.set(Qb, Yb)
-          }
-      }
-      getAchievementSet(bb) {
-        var Lb;
-        return null !== (Lb = this.setByScope.get(bb)) && void 0 !== Lb ? Lb : null
-      }
-      getAchievementSetsForGame(bb) {
-        var Lb;
-        return null !== (Lb = this.setsByGame.get(bb)) && void 0 !== Lb ? Lb : []
-      }
-      getModeKey(bb) {
-        var Lb, Qb;
-        return null !== (Lb = null === (Qb = this.getAchievementSetsForGame(bb)[0]) || void 0 === Qb ? void 0 : Qb.scope) && void 0 !== Lb ? Lb : bb
-      }
-      getDefinition(bb) {
-        const Lb = (0, Yb.n)(bb),
-          Qb = Lb && this.getAchievementSet(Lb.scope);
-        return Qb && Object.hasOwn(Qb.achievements, Lb.name) ? Qb.achievements[Lb.name] : null
-      }
-      getReward(bb) {
-        const Lb = (0, Yb.n)(bb),
-          Qb = Lb && this.getAchievementSet(Lb.scope);
-        return Qb ? (0, Vb.S)(Qb, Lb.name) : null
-      }
-      isClaimableIn(bb, Lb) {
-        var Qb;
-        if (null === this.getReward(bb)) return !0;
-        const Vb = null === (Qb = (0, Yb.n)(bb)) || void 0 === Qb ? void 0 : Qb.scope;
-        return void 0 !== Vb && Lb.includes(Vb)
-      }
-      getKnownKeys(bb) {
-        return bb.filter((bb => null !== this.getDefinition(bb)))
-      }
-    }
-    const rb = new Sb(Hb.c.map((bb => {
+    function pP(PP) {
       let {
-        set: Lb
-      } = bb;
-      return Lb
-    })).sort(((bb, Lb) => Number(Lb.games === Vb.z) - Number(bb.games === Vb.z) || (bb.scope < Lb.scope ? -1 : bb.scope > Lb.scope ? 1 : 0))))
+        src: JP,
+        silhouette: RP
+      } = PP;
+      const [fP] = (0, AP.useState)((() => zP++)), [sP, SP] = (0, AP.useState)(!1);
+      if (sP) return null;
+      const GP = `AchievementArtOutline${fP}${RP?"Silhouette":""}`;
+      return (0, gP.jsxs)("svg", {
+        className: "AchievementIconArt",
+        viewBox: "-8 -8 144 144",
+        children: [(0, gP.jsxs)("filter", {
+          id: GP,
+          colorInterpolationFilters: "sRGB",
+          children: [(0, gP.jsx)("feComponentTransfer", {
+            in: RP ? "SourceAlpha" : "SourceGraphic",
+            result: "art",
+            children: (0, gP.jsx)("feFuncA", {
+              type: "table",
+              tableValues: "0 1 1 1"
+            })
+          }), (0, gP.jsx)("feMorphology", {
+            in: "SourceAlpha",
+            operator: "dilate",
+            radius: 8,
+            result: "outline"
+          }), RP ? (0, gP.jsxs)(gP.Fragment, {
+            children: [(0, gP.jsx)("feComposite", {
+              in: "outline",
+              in2: "art",
+              operator: "out",
+              result: "ring"
+            }), (0, gP.jsx)("feComponentTransfer", {
+              in: "art",
+              children: (0, gP.jsx)("feFuncA", {
+                type: "linear",
+                slope: .55
+              })
+            }), (0, gP.jsx)("feComposite", {
+              in2: "ring",
+              operator: "over"
+            })]
+          }) : (0, gP.jsx)("feComposite", {
+            in: "art",
+            in2: "outline",
+            operator: "over"
+          })]
+        }, GP), (0, gP.jsx)("image", {
+          href: JP,
+          width: yP,
+          height: yP,
+          filter: `url(#${GP})`,
+          onError: () => {
+            SP(!0)
+          }
+        })]
+      })
+    }
+    const xP = (0, AP.memo)((function(PP) {
+      let {
+        scope: JP,
+        id: RP,
+        locked: AP,
+        hidden: fP = !1,
+        lockBadge: lP = !0,
+        className: wP
+      } = PP;
+      const jP = vP(fP ? null : JP),
+        yP = jP && Object.hasOwn(jP, RP) ? jP[RP] : null,
+        zP = fP ? null : function(PP, JP) {
+          var RP, AP;
+          return null !== (RP = null === (AP = SP.g.getDefinition((0, GP.d)(PP, JP))) || void 0 === AP ? void 0 : AP.category) && void 0 !== RP ? RP : null
+        }(JP, RP);
+      return (0, gP.jsxs)("span", {
+        className: sP()("AchievementIcon", zP && `AchievementTile-${zP}`, wP, {
+          AchievementIconLocked: AP
+        }),
+        "aria-hidden": "true",
+        children: [(0, gP.jsxs)("span", {
+          className: "AchievementIconFace",
+          children: [fP && (0, gP.jsx)("span", {
+            className: "AchievementIconSecretMark",
+            children: "?"
+          }), null !== yP && (0, gP.jsx)(pP, {
+            src: yP,
+            silhouette: AP
+          }, yP)]
+        }), AP && lP && (0, gP.jsx)("span", {
+          className: "AchievementIconLockBadge",
+          children: (0, gP.jsx)(IP.b, {
+            name: "lock"
+          })
+        })]
+      })
+    }))
   },
-  39650: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      C: () => kb,
-      E: () => xb,
-      F: () => jb,
-      J: () => Ib,
-      K: () => pb,
-      N: () => Bb,
-      P: () => gb,
-      R: () => Jb,
-      S: () => ob,
-      U: () => hb,
-      W: () => tb,
-      _: () => Mb,
-      ab: () => Ob,
-      c: () => mb,
-      db: () => Fb,
-      e: () => Vb,
-      f: () => ib,
-      hb: () => Eb,
-      j: () => wb,
-      jb: () => ab,
-      kb: () => Kb,
-      lb: () => eb,
-      m: () => Tb,
-      n: () => zb,
-      q: () => fb,
-      u: () => rb,
-      w: () => Sb,
-      z: () => Ab
+  39930: (PP, JP, RP) => {
+    RP.d(JP, {
+      A: () => SP,
+      E: () => pP,
+      G: () => DP,
+      J: () => zP,
+      K: () => wP,
+      M: () => jP,
+      N: () => vP,
+      P: () => gP,
+      Q: () => hP,
+      c: () => ZP,
+      d: () => nP,
+      h: () => lP,
+      l: () => xP,
+      m: () => yP,
+      p: () => TP,
+      s: () => LP,
+      w: () => HP
     });
-    var Yb = Qb(134);
-    const Vb = ["easy", "medium", "hard"],
-      Hb = {
-        easy: 100,
-        medium: 250,
-        hard: 500
-      },
-      Sb = 5e3,
-      rb = ["coins", "diamonds"],
-      fb = 1e3,
-      mb = ["general", "combat", "building", "exploration", "social", "mastery"],
-      Ab = "*",
-      Fb = "account",
-      wb = "play_minutes",
-      Xb = "games_played",
-      Gb = "modes_played",
-      Tb = 2,
-      kb = [Gb, "achievements_unlocked", "achievement_xp", "games_mastered"],
-      ib = /^[a-z0-9_]{1,32}$/;
+    var AP = RP(1930),
+      fP = RP(4067),
+      sP = RP(4063);
 
-    function ab(bb) {
-      return ib.test(bb) && !(0, Yb.f)(bb)
+    function SP(PP, JP) {
+      return PP(`achievements:set_${JP}`)
     }
-    const lb = 32,
-      Nb = 80,
-      sb = 60,
-      xb = 1,
-      zb = 1e6;
+    const GP = {
+      anyLobby: "achievements:countsInAnyLobby",
+      publicLobbies: "achievements:countsInPublicLobbies",
+      publicGames: "achievements:countsInPublicGames",
+      publicNonCreativeGames: "achievements:countsInPublicNonCreativeGames",
+      publicGameVisits: "achievements:countsInPublicGameVisits",
+      publicGamesPlayed: "achievements:countsInPublicGamesPlayed",
+      everywhere: "achievements:countsEverywhere"
+    };
 
-    function Pb(bb) {
-      return !0 === bb.publicOnly || "matchResults" === bb.counts || void 0 !== bb.mirrorsMatch
+    function lP(PP, JP, RP) {
+      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const sP = PP(GP[JP], {
+        game: SP(PP, RP),
+        minutes: fP.n
+      });
+      return null === AP ? sP : PP("achievements:countsInWithMaxPerMinute", {
+        where: sP,
+        max: AP
+      })
     }
 
-    function gb(bb, Lb) {
-      var Qb;
-      const Yb = null === (Qb = Lb.progress) || void 0 === Qb ? void 0 : Qb.counter,
-        Vb = void 0 !== Yb && Object.hasOwn(bb.counters, Yb) ? bb.counters[Yb] : void 0;
-      return (bb.games === Ab || "anyLobby" === bb.earnIn) && void 0 !== Vb && Pb(Vb) ? Vb.skipsCreative ? "publicGamesNotCreative" : "publicGames" : null
+    function wP(PP, JP, RP, AP) {
+      const GP = AP.filter((PP => {
+        var JP;
+        return (null === (JP = (0, sP.i)(PP)) || void 0 === JP ? void 0 : JP.scope) === RP
+      })).length;
+      if (RP === fP.nb) return 1 === GP ? PP("achievements:toastBackfillAccountOne") : PP("achievements:toastBackfillAccountMany", {
+        count: GP.toLocaleString(JP)
+      });
+      const lP = SP(PP, RP);
+      return 1 === GP ? PP("achievements:toastBackfillOne", {
+        game: lP
+      }) : PP("achievements:toastBackfillMany", {
+        count: GP.toLocaleString(JP),
+        game: lP
+      })
     }
 
-    function Jb(bb, Lb) {
-      var Qb, Yb;
-      const Vb = null === (Qb = Lb.progress) || void 0 === Qb ? void 0 : Qb.counter,
-        Hb = void 0 !== Vb && Object.hasOwn(bb.counters, Vb) ? bb.counters[Vb] : void 0;
-      return null !== Hb && void 0 !== Hb && Hb.showsMaxPerMinute && null !== (Yb = Hb.maxPerMinute) && void 0 !== Yb ? Yb : null
+    function IP(PP, JP, RP) {
+      const AP = RP.amount.toLocaleString(JP);
+      return 1 === RP.amount ? PP(`achievements:reward_${RP.currency}_one`, {
+        count: AP
+      }) : PP(`achievements:reward_${RP.currency}_many`, {
+        count: AP
+      })
     }
 
-    function eb(bb) {
-      const Lb = [];
-      return (0 === bb.title.trim().length || bb.title.length > lb) && Lb.push(`title must be 1-${lb} characters`), (0 === bb.description.trim().length || bb.description.length > Nb) && Lb.push(`description must be 1-${Nb} characters`), void 0 !== bb.hint && (0 === bb.hint.trim().length || bb.hint.length > sb) && Lb.push(`hint must be 1-${sb} characters`), void 0 === bb.hint || bb.secret || Lb.push("only secret achievements have hints"), Lb
+    function gP(PP, JP, RP) {
+      let fP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now();
+      return RP <= 0 || null === (0, AP.h)(fP) ? null : PP("achievements:seasonPassXp", {
+        xp: RP.toLocaleString(JP)
+      })
     }
 
-    function Kb(bb, Lb) {
-      return Number.isInteger(bb) && bb >= Lb && bb <= zb
+    function jP(PP, JP, RP, AP) {
+      const fP = gP(PP, JP, RP),
+        sP = null === fP ? [] : [fP];
+      for (const SP of AP) sP.push(IP(PP, JP, SP));
+      return sP
     }
 
-    function pb(bb) {
-      var Lb;
-      return null !== (Lb = bb.difficulty) && void 0 !== Lb ? Lb : "easy"
+    function vP(PP, JP, RP, AP, fP) {
+      const sP = jP(PP, JP, RP, AP);
+      if (0 === sP.length) return null;
+      const GP = 1 === sP.length ? sP[0] : PP("achievements:claimAnd", {
+        first: sP.slice(0, -1).join(", "),
+        last: sP.at(-1)
+      });
+      return null === fP ? GP : PP("achievements:toastClaimIn", {
+        what: GP,
+        game: SP(PP, fP)
+      })
     }
 
-    function Mb(bb) {
-      var Lb;
-      return null !== (Lb = bb.xp) && void 0 !== Lb ? Lb : Hb[pb(bb)]
+    function yP(PP, JP) {
+      return PP(`achievements:difficulty_${JP}`)
     }
 
-    function ob(bb, Lb) {
-      var Qb;
-      if (!bb.reward || !Object.hasOwn(bb.achievements, Lb)) return null;
-      const Yb = bb.achievements[Lb];
-      return {
-        currency: bb.reward.currency,
-        amount: null !== (Qb = Yb.reward) && void 0 !== Qb ? Qb : bb.reward.byDifficulty[pb(Yb)]
-      }
+    function zP(PP, JP) {
+      return JP.hidden ? PP("achievements:secretTitle") : JP.definition.title
     }
 
-    function jb(bb, Lb) {
-      var Qb;
-      return null !== (Qb = bb.counters[Lb].kind) && void 0 !== Qb ? Qb : "sum"
+    function pP(PP, JP) {
+      return PP("achievements:tier", {
+        tier: `${JP.index}/${JP.count}`
+      })
     }
 
-    function Ib(bb, Lb) {
-      var Qb;
-      const Yb = null === (Qb = bb.achievements[Lb].progress) || void 0 === Qb ? void 0 : Qb.counter;
-      if (bb.scope !== Fb) {
-        return "publicLobbies" === bb.earnIn || void 0 !== Yb && Pb(bb.counters[Yb]) ? "publicLobbies" : "anyLobby"
-      }
-      if (void 0 === Yb) return null;
-      if (Yb === wb) return "everywhere";
-      if (Yb === Gb) return "publicGameVisits";
-      if (Yb === Xb) return "publicGamesPlayed";
-      const Vb = bb.counters[Yb];
-      return Pb(Vb) || "publicLobbies" === bb.earnIn && "derived" !== Vb.kind ? !0 === Vb.skipsCreative ? "publicNonCreativeGames" : "publicGames" : null
+    function xP(PP, JP) {
+      return JP.hidden ? JP.definition.hint ? PP("achievements:secretHint", {
+        hint: JP.definition.hint
+      }) : "" : JP.definition.description
     }
 
-    function Eb(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      return !0 === bb.retired || void 0 !== bb.retiresAt && Lb >= Date.parse(bb.retiresAt)
+    function LP(PP, JP) {
+      return null !== JP.unlockedAt || JP.hidden || null === JP.progressLimit ? null : PP(`achievements:progressLimit_${JP.progressLimit}`)
     }
 
-    function Ob(bb) {
-      let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      return Object.keys(bb.achievements).filter((Qb => !Eb(bb.achievements[Qb], Lb)))
-    }
-
-    function Bb(bb, Lb) {
-      return Object.keys(bb.achievements).filter((Qb => {
-        var Yb;
-        return (null === (Yb = bb.achievements[Qb].progress) || void 0 === Yb ? void 0 : Yb.counter) === Lb
-      })).sort(((Lb, Qb) => bb.achievements[Lb].progress.target - bb.achievements[Qb].progress.target))
-    }
-
-    function hb(bb, Lb) {
-      return Bb(bb, Lb).filter((Lb => !Eb(bb.achievements[Lb])))
-    }
-
-    function tb(bb) {
-      const Lb = [];
-      for (const Qb in bb.counters) {
-        const Yb = hb(bb, Qb);
-        Yb.length >= 2 && Lb.push({
-          counter: Qb,
-          ids: Yb
+    function HP(PP, JP, RP) {
+      const AP = PP(`achievements:rarity_${RP.tier}`);
+      if (RP.percent > 0 && RP.percent < .1) return PP("achievements:rarityUnderTenth", {
+        tier: AP
+      });
+      const fP = RP.percent < 1 ? 1 : 0;
+      return PP("achievements:rarityLine", {
+        tier: AP,
+        percent: (Math.floor(RP.percent * 10 ** fP) / 10 ** fP).toLocaleString(JP, {
+          maximumFractionDigits: fP
         })
-      }
-      return Lb
+      })
+    }
+
+    function ZP(PP, JP) {
+      return new Date(1e3 * JP).toLocaleDateString(PP, {
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+      })
+    }
+
+    function nP(PP, JP) {
+      return new Date(JP).toLocaleDateString(PP, {
+        month: "short",
+        year: "numeric",
+        timeZone: "UTC"
+      })
+    }
+
+    function DP(PP, JP, RP) {
+      return PP(`achievements:timeLeft_${RP.unit}`, {
+        count: RP.count.toLocaleString(JP)
+      })
+    }
+
+    function TP(PP, JP, RP) {
+      return PP("achievements:endsIn", {
+        time: DP(PP, JP, RP)
+      })
+    }
+
+    function hP(PP, JP, RP) {
+      return PP("achievements:levelProgress", {
+        value: RP.xpIntoLevel.toLocaleString(JP),
+        target: RP.xpForNextLevel.toLocaleString(JP),
+        next: (RP.level + 1).toLocaleString(JP)
+      })
     }
   },
-  39681: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Hb
+  39906: (PP, JP, RP) => {
+    const AP = JSON.parse('{"achievements":{"tab":"Achievements","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public lobbies only","progressLimit_publicGamesNotCreative":"Public lobbies only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","countsInAnyLobby":"Any {{game}} lobby","countsInPublicLobbies":"Public {{game}} lobbies only","countsInPublicGames":"Public lobbies only, no custom games","countsInPublicNonCreativeGames":"Public lobbies only, no Creative, Plots, Doodle or custom games","countsInPublicGameVisits":"Public lobbies only, no custom games. A game counts after a match or {{minutes}} active minutes","countsInPublicGamesPlayed":"Public lobbies only, no custom games. Each match, or {{minutes}} active minutes in games without matches","countsEverywhere":"Everywhere","countsInWithMaxPerMinute":"{{where}}, up to {{max}} a minute","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","friendsMoreFailed":"Couldn\'t load the rest of your friends. Try again in a moment.","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
+    (0, RP(1442).b)(AP)
+  },
+  39941: (PP, JP, RP) => {
+    RP.d(JP, {
+      b: () => nP,
+      d: () => zP,
+      f: () => DP
     });
-    var Yb = Qb(39660),
-      Vb = Qb(39650);
-    const Hb = ["create_party", "add_friend", "publish_game", "own_world", "youtube_visit", "discord_visit"].map((bb => (0, Yb.g)(Vb.db, bb)))
+    var AP = RP(71),
+      fP = RP(2023),
+      sP = RP.n(fP),
+      SP = RP(756),
+      GP = RP(766),
+      lP = RP(2216),
+      wP = RP(1843),
+      IP = RP(2037),
+      gP = RP(2029),
+      jP = RP(1357);
+    const vP = new(sP())({
+        ttl: 6e4,
+        max: 100
+      }),
+      yP = new Set;
+
+    function zP() {
+      vP.clear();
+      for (const PP of yP) PP()
+    }
+
+    function pP(PP) {
+      var JP, RP, AP;
+      return `${null!==(JP=PP.playerUrlId)&&void 0!==JP?JP:""}|${null!==(RP=PP.playerLowerCaseName)&&void 0!==RP?RP:""}|${null!==(AP=PP.achScope)&&void 0!==AP?AP:""}|${!0===PP.achAll}`
+    }
+    const xP = new Set([420, 435]),
+      LP = new WeakSet;
+    const HP = 1500;
+
+    function ZP(PP, JP) {
+      const RP = pP(JP),
+        AP = vP.get(RP);
+      if ((null === AP || void 0 === AP ? void 0 : AP.userContext) === PP) return AP.response;
+      const fP = async function(PP, JP) {
+        try {
+          return await PP()
+        } catch (AP) {
+          var RP;
+          if (!(AP instanceof SP.d) || 429 !== AP.httpCode) throw AP;
+          if (await (0, GP.P)((0, IP.i)(Math.max(HP, null !== (RP = AP.retryAfterMs) && void 0 !== RP ? RP : 0))), !JP()) throw LP.add(AP), AP;
+          return PP()
+        }
+      }((() => wP.e.makeSocialApiRequest("/social/get-player-achievements", PP, JP)), (() => {
+        var PP;
+        return (null === (PP = vP.get(RP)) || void 0 === PP ? void 0 : PP.response) === fP
+      })).then((PP => function(PP) {
+        var JP, RP;
+        return null === PP.achView ? PP : {
+          ...PP,
+          achReleasedScopes: null !== (JP = PP.achReleasedScopes) && void 0 !== JP ? JP : [],
+          achOwnAll: null !== (RP = PP.achOwnAll) && void 0 !== RP ? RP : null
+        }
+      }(PP)));
+      return vP.set(RP, {
+        userContext: PP,
+        response: fP
+      }), fP.catch((PP => {
+        var JP;
+        ! function(PP) {
+          PP instanceof SP.d && xP.has(PP.httpCode) || PP instanceof Error && LP.has(PP) || (0, lP.reportClientError)("uncaught", PP, `achievements_${(0,gP.f)(PP)}`)
+        }(PP), (null === (JP = vP.get(RP)) || void 0 === JP ? void 0 : JP.response) === fP && vP.delete(RP)
+      })), fP
+    }
+
+    function nP(PP) {
+      return PP.urlId ? {
+        playerUrlId: PP.urlId
+      } : {
+        playerLowerCaseName: PP.name.toLowerCase()
+      }
+    }
+
+    function DP(PP) {
+      const {
+        userContext: JP,
+        isUserContextUpdating: RP
+      } = (0, jP.e)(), fP = null === PP || void 0 === PP ? void 0 : PP.playerUrlId, sP = null === PP || void 0 === PP ? void 0 : PP.playerLowerCaseName, SP = null === PP || void 0 === PP ? void 0 : PP.achScope, GP = null === PP || void 0 === PP ? void 0 : PP.achAll, lP = PP && pP(PP), [wP, IP] = (0, AP.useState)({
+        key: null,
+        userContext: null,
+        state: {
+          status: "loading"
+        }
+      }), [gP, vP] = (0, AP.useState)(0);
+      return (0, AP.useEffect)((() => {
+        const PP = () => {
+          vP((PP => PP + 1))
+        };
+        return yP.add(PP), () => {
+          yP.delete(PP)
+        }
+      }), []), (0, AP.useEffect)((() => {
+        if (null === lP || RP) return;
+        let PP = !0;
+        return IP((PP => PP.key === lP && PP.userContext === JP && "loaded" === PP.state.status ? PP : {
+          key: lP,
+          userContext: JP,
+          state: {
+            status: "loading"
+          }
+        })), ZP(JP, {
+          playerUrlId: fP,
+          playerLowerCaseName: sP,
+          achScope: SP,
+          achAll: GP
+        }).then((RP => {
+          PP && IP({
+            key: lP,
+            userContext: JP,
+            state: {
+              status: "loaded",
+              response: RP
+            }
+          })
+        })).catch((RP => {
+          console.error("Failed to load player achievements", RP), PP && IP({
+            key: lP,
+            userContext: JP,
+            state: {
+              status: "failed"
+            }
+          })
+        })), () => {
+          PP = !1
+        }
+      }), [lP, RP, JP, gP]), wP.key === lP ? wP.state : {
+        status: "loading"
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

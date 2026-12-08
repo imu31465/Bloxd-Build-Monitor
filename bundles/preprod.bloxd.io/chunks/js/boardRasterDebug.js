@@ -1,25 +1,25 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  6713: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => rb,
-      f: () => fb,
-      i: () => wb,
-      k: () => Sb,
-      l: () => Xb,
-      o: () => Gb
+  6746: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => GP,
+      g: () => lP,
+      j: () => jP,
+      m: () => SP,
+      n: () => vP,
+      r: () => yP
     });
-    var Yb = Qb(1676),
-      Vb = Qb(6720);
-    const Hb = "skyblock_hub";
+    var AP = RP(1637),
+      fP = RP(6752);
+    const sP = "skyblock_hub";
 
-    function Sb() {
-      var bb;
-      const Lb = (0, Yb.e)();
-      return Lb.gameNameWithVariation !== Hb || null === Lb.websocketUrl ? null : `${Lb.websocketUrl} ${null!==(bb=Lb.lobbyName)&&void 0!==bb?bb:""}`
+    function SP() {
+      var PP;
+      const JP = (0, AP.c)();
+      return JP.gameNameWithVariation !== sP || null === JP.websocketUrl ? null : `${JP.websocketUrl} ${null!==(PP=JP.lobbyName)&&void 0!==PP?PP:""}`
     }
-    const rb = new Map([
+    const GP = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      fb = "other",
-      mb = new Map;
-    let Ab = null,
-      Fb = new Map;
+      lP = "other",
+      wP = new Map;
+    let IP = null,
+      gP = new Map;
 
-    function wb() {
-      mb.clear(), Ab = null
+    function jP() {
+      wP.clear(), IP = null
     }
 
-    function Xb(bb, Lb, Qb, Yb) {
-      var Hb, wb;
-      const Xb = Sb();
-      if (null === Xb) return;
-      Xb !== Ab && (mb.clear(), Ab = Xb);
-      const Gb = (0, Vb.j)(bb, {}),
-        Tb = "string" === typeof Gb.opts ? Gb.opts : null,
-        kb = "string" === typeof Gb.top ? Gb.top : null,
-        ib = JSON.stringify(null !== (Hb = Gb.around) && void 0 !== Hb ? Hb : null),
-        ab = function(bb) {
-          var Lb;
-          const Qb = null === (Lb = (0, Vb.j)(bb, null)) || void 0 === Lb ? void 0 : Lb.leaderboard;
-          return "string" === typeof Qb ? Qb : ""
-        }(Tb),
-        lb = null !== (wb = rb.get(ab)) && void 0 !== wb ? wb : fb;
-      let Nb = Fb.get(lb);
-      void 0 === Nb && (Nb = {
+    function vP(PP, JP, RP, AP) {
+      var sP, jP;
+      const vP = SP();
+      if (null === vP) return;
+      vP !== IP && (wP.clear(), IP = vP);
+      const yP = (0, fP.q)(PP, {}),
+        zP = "string" === typeof yP.opts ? yP.opts : null,
+        pP = "string" === typeof yP.top ? yP.top : null,
+        xP = JSON.stringify(null !== (sP = yP.around) && void 0 !== sP ? sP : null),
+        LP = function(PP) {
+          var JP;
+          const RP = null === (JP = (0, fP.q)(PP, null)) || void 0 === JP ? void 0 : JP.leaderboard;
+          return "string" === typeof RP ? RP : ""
+        }(zP),
+        HP = null !== (jP = GP.get(LP)) && void 0 !== jP ? jP : lP;
+      let ZP = gP.get(HP);
+      void 0 === ZP && (ZP = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, Fb.set(lb, Nb)), Nb.rasters++, Nb.pixels += Lb * Qb, Nb.ms += Yb;
-      const sb = mb.get(ab);
-      void 0 === sb ? Nb.first++ : sb.text === bb ? Nb.same++ : sb.top !== kb ? Nb.top++ : sb.around !== ib ? Nb.around++ : Nb.opts++, mb.set(ab, {
-        text: bb,
-        top: kb,
-        around: ib
+      }, gP.set(HP, ZP)), ZP.rasters++, ZP.pixels += JP * RP, ZP.ms += AP;
+      const nP = wP.get(LP);
+      void 0 === nP ? ZP.first++ : nP.text === PP ? ZP.same++ : nP.top !== pP ? ZP.top++ : nP.around !== xP ? ZP.around++ : ZP.opts++, wP.set(LP, {
+        text: PP,
+        top: pP,
+        around: xP
       })
     }
 
-    function Gb() {
-      const bb = Fb;
-      return Fb = new Map, bb
+    function yP() {
+      const PP = gP;
+      return gP = new Map, PP
     }
   },
-  6704: (bb, Lb, Qb) => {
-    Qb.r(Lb), Qb.d(Lb, {
-      startBoardRasterDebug: () => Tb
+  6740: (PP, JP, RP) => {
+    RP.r(JP), RP.d(JP, {
+      startBoardRasterDebug: () => zP
     });
-    var Yb = Qb(6713);
-    const Vb = 6e4,
-      Hb = 5,
-      Sb = [...Yb.c.values(), Yb.f];
-    var rb = Qb(4419);
-    const fb = 1e3,
-      mb = [];
-    let Ab = 0,
-      Fb = 0,
-      wb = 0,
-      Xb = 0,
-      Gb = !1;
+    var AP = RP(6746);
+    const fP = 6e4,
+      sP = 5,
+      SP = [...AP.e.values(), AP.g];
+    var GP = RP(4492);
+    const lP = 1e3,
+      wP = [];
+    let IP = 0,
+      gP = 0,
+      jP = 0,
+      vP = 0,
+      yP = !1;
 
-    function Tb() {
-      (0, rb.r)() && (0, rb.z)((() => {
-        ib(), ab()
-      })), Xb = Date.now(), document.addEventListener("visibilitychange", (() => {
-        Gb ||= document.hidden
-      })), setInterval(kb, fb)
+    function zP() {
+      (0, GP.k)() && (0, GP.u)((() => {
+        xP(), LP()
+      })), vP = Date.now(), document.addEventListener("visibilitychange", (() => {
+        yP ||= document.hidden
+      })), setInterval(pP, lP)
     }
 
-    function kb() {
-      const bb = Date.now(),
-        Lb = Math.max(0, bb - Xb);
-      Xb = bb;
-      const Qb = Gb || document.hidden;
-      if (Gb = document.hidden, null === (0, Yb.k)()) return ib(), void(0, Yb.i)();
-      Fb += Lb, Qb && (wb += Lb), Fb >= Vb && ib()
+    function pP() {
+      const PP = Date.now(),
+        JP = Math.max(0, PP - vP);
+      vP = PP;
+      const RP = yP || document.hidden;
+      if (yP = document.hidden, null === (0, AP.m)()) return xP(), void(0, AP.j)();
+      gP += JP, RP && (jP += JP), gP >= fP && xP()
     }
 
-    function ib() {
-      const bb = (0, Yb.o)();
-      if (0 === bb.size && (0 === Fb || wb >= Fb)) return Fb = 0, void(wb = 0);
-      const Lb = function(bb) {
+    function xP() {
+      const PP = (0, AP.r)();
+      if (0 === PP.size && (0 === gP || jP >= gP)) return gP = 0, void(jP = 0);
+      const JP = function(PP) {
         let {
-          minute: Lb,
-          hubMs: Qb,
-          hiddenMs: Yb,
-          counts: Vb
-        } = bb;
-        const Hb = [`boards v1 min=${Lb} hubS=${Math.round(Qb/1e3)} hidS=${Math.round(Yb/1e3)}`];
-        for (const rb of Sb) {
-          const bb = Vb.get(rb);
-          if (void 0 === bb || 0 === bb.rasters) continue;
-          const Lb = (bb.pixels / 1e6).toFixed(1);
-          Hb.push(`${rb}=${bb.rasters}/${bb.first}/${bb.same}/${bb.top}/${bb.around}/${bb.opts}/${Lb}/${Math.round(bb.ms)}`)
+          minute: JP,
+          hubMs: RP,
+          hiddenMs: AP,
+          counts: fP
+        } = PP;
+        const sP = [`boards v1 min=${JP} hubS=${Math.round(RP/1e3)} hidS=${Math.round(AP/1e3)}`];
+        for (const GP of SP) {
+          const PP = fP.get(GP);
+          if (void 0 === PP || 0 === PP.rasters) continue;
+          const JP = (PP.pixels / 1e6).toFixed(1);
+          sP.push(`${GP}=${PP.rasters}/${PP.first}/${PP.same}/${PP.top}/${PP.around}/${PP.opts}/${JP}/${Math.round(PP.ms)}`)
         }
-        return 1 === Hb.length && Hb.push("none"), Hb.join(" ")
+        return 1 === sP.length && sP.push("none"), sP.join(" ")
       }({
-        minute: Ab,
-        hubMs: Fb,
-        hiddenMs: wb,
-        counts: bb
+        minute: IP,
+        hubMs: gP,
+        hiddenMs: jP,
+        counts: PP
       });
-      Ab++, Fb = 0, wb = 0, (0, rb.r)() ? (mb.push(Lb), mb.length >= Hb && ab()) : (0, rb.j)("boards", Lb)
+      IP++, gP = 0, jP = 0, (0, GP.k)() ? (wP.push(JP), wP.length >= sP && LP()) : (0, GP.e)("boards", JP)
     }
 
-    function ab() {
-      for (const bb of mb.splice(0))(0, rb.j)("boards", bb)
+    function LP() {
+      for (const PP of wP.splice(0))(0, GP.e)("boards", PP)
     }
   },
-  6720: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Tb,
-      e: () => Gb,
-      i: () => wb,
-      j: () => Ab,
-      l: () => Fb
+  6752: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => zP,
+      i: () => yP,
+      m: () => jP,
+      q: () => IP,
+      t: () => gP
     });
-    var Yb = Qb(3524),
-      Vb = Qb(445);
-    const Hb = 1024,
-      Sb = 1536,
-      rb = 2 * Yb.j + 1,
-      fb = new Intl.NumberFormat("en", {
+    var AP = RP(3587),
+      fP = RP(457);
+    const sP = 1024,
+      SP = 1536,
+      GP = 2 * AP.k + 1,
+      lP = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      mb = 1.5;
+      wP = 1.5;
 
-    function Ab(bb, Lb, Qb) {
-      if ("string" !== typeof bb) return Lb;
+    function IP(PP, JP, RP) {
+      if ("string" !== typeof PP) return JP;
       try {
-        const Qb = JSON.parse(bb);
-        return Qb && "object" === typeof Qb ? Qb : Lb
-      } catch (Yb) {
-        return void 0 !== Qb && console.error(`Couldn't parse ${Qb}`, Yb), Lb
+        const RP = JSON.parse(PP);
+        return RP && "object" === typeof RP ? RP : JP
+      } catch (AP) {
+        return void 0 !== RP && console.error(`Couldn't parse ${RP}`, AP), JP
       }
     }
 
-    function Fb(bb) {
-      return Ab(bb, null, "a leaderboard's rows")
+    function gP(PP) {
+      return IP(PP, null, "a leaderboard's rows")
     }
 
-    function wb(bb, Lb) {
-      var Qb, Yb;
-      return null !== Lb && void 0 !== Lb ? Lb : {
-        status: null !== (Qb = bb.status) && void 0 !== Qb ? Qb : "loading",
-        entries: null !== (Yb = bb.entries) && void 0 !== Yb ? Yb : []
+    function jP(PP, JP) {
+      var RP, AP;
+      return null !== JP && void 0 !== JP ? JP : {
+        status: null !== (RP = PP.status) && void 0 !== RP ? RP : "loading",
+        entries: null !== (AP = PP.entries) && void 0 !== AP ? AP : []
       }
     }
 
-    function Xb(bb, Lb) {
-      return "number" === typeof bb && Number.isFinite(bb) && bb > 0 ? bb : Lb
+    function vP(PP, JP) {
+      return "number" === typeof PP && Number.isFinite(PP) && PP > 0 ? PP : JP
     }
 
-    function Gb(bb, Lb) {
-      const Qb = Xb(bb.size, 1);
-      let Yb = Xb(bb.width, Xb(2.5 * Qb, 2.5)),
-        Vb = Xb(bb.height, Xb(3.75 * Qb, 3.75));
-      Number.isFinite(Hb * Vb / Yb) && Number.isFinite(Sb * Yb / Vb) || (Yb = 2.5, Vb = 3.75);
-      const rb = Vb / Yb,
-        fb = Math.max(1, Math.min(Hb, Lb / rb));
+    function yP(PP, JP) {
+      const RP = vP(PP.size, 1);
+      let AP = vP(PP.width, vP(2.5 * RP, 2.5)),
+        fP = vP(PP.height, vP(3.75 * RP, 3.75));
+      Number.isFinite(sP * fP / AP) && Number.isFinite(SP * AP / fP) || (AP = 2.5, fP = 3.75);
+      const GP = fP / AP,
+        lP = Math.max(1, Math.min(sP, JP / GP));
       return {
-        width: Yb,
-        height: Vb,
-        layoutWidth: Math.max(Hb, Sb / rb),
-        layoutHeight: Math.max(Sb, Hb * rb),
-        pixelWidth: Math.round(fb),
-        pixelHeight: Math.round(Math.max(1, Math.min(Lb, fb * rb)))
+        width: AP,
+        height: fP,
+        layoutWidth: Math.max(sP, SP / GP),
+        layoutHeight: Math.max(SP, sP * GP),
+        pixelWidth: Math.round(lP),
+        pixelHeight: Math.round(Math.max(1, Math.min(JP, lP * GP)))
       }
     }
 
-    function Tb(bb, Lb, Qb, Sb, Ab, Fb) {
-      bb.setTransform(1, 0, 0, 1, 0, 0), bb.fillStyle = Vb.G.defaultNameTagBackground, bb.fillRect(0, 0, Lb, Qb), bb.scale(Lb / Sb.layoutWidth, Qb / Sb.layoutHeight), bb.translate((Sb.layoutWidth - Hb) / 2, 0),
-        function(bb, Lb, Qb, Hb) {
-          var Sb, Ab, Fb, wb;
+    function zP(PP, JP, RP, SP, IP, gP) {
+      PP.setTransform(1, 0, 0, 1, 0, 0), PP.fillStyle = fP.M.defaultNameTagBackground, PP.fillRect(0, 0, JP, RP), PP.scale(JP / SP.layoutWidth, RP / SP.layoutHeight), PP.translate((SP.layoutWidth - sP) / 2, 0),
+        function(PP, JP, RP, sP) {
+          var SP, IP, gP, jP;
           const {
-            top: Xb,
-            around: Gb,
-            showPlayerText: Tb,
-            localPlayerDbId: ab
-          } = Qb, {
-            whiteUiText: lb,
-            grayUiText: Nb,
-            yellowUiText: sb
-          } = Vb.G;
-          bb.textBaseline = "middle";
-          const xb = function(Lb, Qb, Yb, Vb, Hb, Sb) {
-              let rb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              bb.font = `bold ${Vb}px 'Jetbrains Mono', monospace`, bb.fillStyle = Hb, bb.textAlign = rb;
-              let fb = Lb.replace(/[\r\n\t]/g, " ");
-              if (bb.measureText(fb).width > Sb) {
-                for (; fb.length > 0 && bb.measureText(`${fb}\u2026`).width > Sb;) fb = fb.slice(0, -1);
-                fb += "\u2026"
+            top: vP,
+            around: yP,
+            showPlayerText: zP,
+            localPlayerDbId: LP
+          } = RP, {
+            whiteUiText: HP,
+            grayUiText: ZP,
+            yellowUiText: nP
+          } = fP.M;
+          PP.textBaseline = "middle";
+          const DP = function(JP, RP, AP, fP, sP, SP) {
+              let GP = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              PP.font = `bold ${fP}px 'Jetbrains Mono', monospace`, PP.fillStyle = sP, PP.textAlign = GP;
+              let lP = JP.replace(/[\r\n\t]/g, " ");
+              if (PP.measureText(lP).width > SP) {
+                for (; lP.length > 0 && PP.measureText(`${lP}\u2026`).width > SP;) lP = lP.slice(0, -1);
+                lP += "\u2026"
               }
-              bb.fillText(fb, Qb, Yb)
+              PP.fillText(lP, RP, AP)
             },
-            zb = Lb => {
-              bb.fillStyle = lb, bb.globalAlpha = .15, bb.fillRect(24, Lb, 976, 2), bb.globalAlpha = 1
+            TP = JP => {
+              PP.fillStyle = HP, PP.globalAlpha = .15, PP.fillRect(24, JP, 976, 2), PP.globalAlpha = 1
             },
-            Pb = null === ab ? null : (0, Vb.xc)(ab),
-            gb = bb => null !== Pb && bb.playerHash === Pb,
-            Jb = kb(Xb.entries, Yb.k),
-            eb = "ready" === Xb.status && Jb.length > 0,
-            Kb = null === Gb ? [] : kb(Gb.entries, rb),
-            pb = Jb.some(gb),
-            Mb = null === Gb ? null : function(bb) {
-              const Lb = bb;
-              if (!Lb || !Number.isFinite(Lb.rank) || !Number.isFinite(Lb.tied) || !Number.isFinite(Lb.total)) return null;
-              return Lb
-            }(Gb.standing),
-            ob = Kb.find(gb),
-            jb = Jb.find(gb),
-            Ib = null === Mb || void 0 === ob ? null : {
-              value: ob.value,
-              rank: Mb.rank
+            hP = null === LP ? null : (0, fP.Lc)(LP),
+            aP = PP => null !== hP && PP.playerHash === hP,
+            YP = pP(vP.entries, AP.m),
+            iP = "ready" === vP.status && YP.length > 0,
+            WP = null === yP ? [] : pP(yP.entries, GP),
+            mP = YP.some(aP),
+            OP = null === yP ? null : function(PP) {
+              const JP = PP;
+              if (!JP || !Number.isFinite(JP.rank) || !Number.isFinite(JP.tied) || !Number.isFinite(JP.total)) return null;
+              return JP
+            }(yP.standing),
+            rP = WP.find(aP),
+            XP = YP.find(aP),
+            oP = null === OP || void 0 === rP ? null : {
+              value: rP.value,
+              rank: OP.rank
             },
-            Eb = ib(Jb, void 0 === jb || jb.value === (null === Ib || void 0 === Ib ? void 0 : Ib.value) ? Ib : null),
-            Ob = ib(Kb, Ib),
-            Bb = (bb, Lb) => {
-              const Qb = bb.findIndex(gb);
-              return Qb >= 0 ? Lb[Qb] : null
+            NP = xP(YP, void 0 === XP || XP.value === (null === oP || void 0 === oP ? void 0 : oP.value) ? oP : null),
+            cP = xP(WP, oP),
+            FP = (PP, JP) => {
+              const RP = PP.findIndex(aP);
+              return RP >= 0 ? JP[RP] : null
             },
-            hb = null !== (Sb = null !== (Ab = null === Mb || void 0 === Mb ? void 0 : Mb.rank) && void 0 !== Ab ? Ab : Bb(Kb, Ob)) && void 0 !== Sb ? Sb : Bb(Jb, Eb);
-          bb.font = "bold 34px 'Jetbrains Mono', monospace";
-          const tb = [...eb ? Eb : [], ...pb ? [] : Ob],
-            Cb = Math.min(280, Math.max(0, ...tb.map((Lb => bb.measureText(fb.format(Lb)).width)))),
-            qb = Cb <= 80,
-            ub = qb ? 80 : 32 + Cb,
-            cb = qb ? 148 : ub + 28,
-            yb = 660 - cb;
-          xb(`TOP ${Yb.k}  /  ALL TIME`, 24, 52, 28, Nb, 976), xb(Tb ? String(null !== (Fb = Lb.title) && void 0 !== Fb ? Fb : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, lb, 976), xb("RANK", 32, 174, 28, Nb, cb - 40), xb("PLAYER", cb, 174, 28, Nb, yb), xb(Tb ? String(null !== (wb = Lb.scoreLabel) && void 0 !== wb ? wb : "Score").slice(0, 24) : "Score", 992, 174, 28, Nb, 304, "right"), zb(202);
-          const Wb = (Hb - 232) / (Yb.k + mb + rb),
-            Db = 208 + Yb.k * Wb,
-            Ub = Db + mb * Wb,
-            Zb = (Lb, Qb, Yb, Vb) => {
-              const Hb = gb(Lb);
-              bb.fillStyle = Hb ? sb : lb, bb.globalAlpha = Hb ? .15 : Vb ? .035 : 0, bb.fillRect(24, Yb - Wb / 2 + 1, 976, Wb - 2), bb.globalAlpha = 1;
-              const Sb = Hb ? sb : lb;
-              xb(fb.format(Qb), ub, Yb, 34, Sb, qb ? 80 : Cb, qb ? "center" : "right"), xb(Tb ? String(Lb.name).slice(0, 64) : "Player", cb, Yb, 34, Sb, yb);
-              const rb = fb.format(Lb.value);
-              xb(bb.measureText(rb).width > 304 ? Lb.value.toExponential(6) : rb, 992, Yb, 34, Sb, 304, "right")
+            kP = null !== (SP = null !== (IP = null === OP || void 0 === OP ? void 0 : OP.rank) && void 0 !== IP ? IP : FP(WP, cP)) && void 0 !== SP ? SP : FP(YP, NP);
+          PP.font = "bold 34px 'Jetbrains Mono', monospace";
+          const qP = [...iP ? NP : [], ...mP ? [] : cP],
+            eP = Math.min(280, Math.max(0, ...qP.map((JP => PP.measureText(lP.format(JP)).width)))),
+            dP = eP <= 80,
+            KP = dP ? 80 : 32 + eP,
+            BP = dP ? 148 : KP + 28,
+            QP = 660 - BP;
+          DP(`TOP ${AP.m}  /  ALL TIME`, 24, 52, 28, ZP, 976), DP(zP ? String(null !== (gP = JP.title) && void 0 !== gP ? gP : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, HP, 976), DP("RANK", 32, 174, 28, ZP, BP - 40), DP("PLAYER", BP, 174, 28, ZP, QP), DP(zP ? String(null !== (jP = JP.scoreLabel) && void 0 !== jP ? jP : "Score").slice(0, 24) : "Score", 992, 174, 28, ZP, 304, "right"), TP(202);
+          const CP = (sP - 232) / (AP.m + wP + GP),
+            MP = 208 + AP.m * CP,
+            UP = MP + wP * CP,
+            tP = (JP, RP, AP, fP) => {
+              const sP = aP(JP);
+              PP.fillStyle = sP ? nP : HP, PP.globalAlpha = sP ? .15 : fP ? .035 : 0, PP.fillRect(24, AP - CP / 2 + 1, 976, CP - 2), PP.globalAlpha = 1;
+              const SP = sP ? nP : HP;
+              DP(lP.format(RP), KP, AP, 34, SP, dP ? 80 : eP, dP ? "center" : "right"), DP(zP ? String(JP.name).slice(0, 64) : "Player", BP, AP, 34, SP, QP);
+              const GP = lP.format(JP.value);
+              DP(PP.measureText(GP).width > 304 ? JP.value.toExponential(6) : GP, 992, AP, 34, SP, 304, "right")
             };
-          if (eb)
-            for (const [Yb, Vb] of Jb.entries()) Zb(Vb, Eb[Yb], 208 + (Yb + .5) * Wb, Yb % 2 === 0);
+          if (iP)
+            for (const [AP, fP] of YP.entries()) tP(fP, NP[AP], 208 + (AP + .5) * CP, AP % 2 === 0);
           else {
-            const bb = "error" === Xb.status,
-              Lb = bb ? "Couldn't load leaderboard" : "ready" === Xb.status ? "No scores yet" : "Loading leaderboard\u2026",
-              Qb = bb ? "Trying again shortly" : "ready" === Xb.status ? "Be the first on the board!" : "Fetching the top players",
-              Yb = (208 + Db) / 2;
-            xb(Lb, 512, Yb - 28, 40, bb ? Vb.G.redUiText : lb, 960, "center"), xb(Qb, 512, Yb + 27, 30, Nb, 960, "center")
+            const PP = "error" === vP.status,
+              JP = PP ? "Couldn't load leaderboard" : "ready" === vP.status ? "No scores yet" : "Loading leaderboard\u2026",
+              RP = PP ? "Trying again shortly" : "ready" === vP.status ? "Be the first on the board!" : "Fetching the top players",
+              AP = (208 + MP) / 2;
+            DP(JP, 512, AP - 28, 40, PP ? fP.M.redUiText : HP, 960, "center"), DP(RP, 512, AP + 27, 30, ZP, 960, "center")
           }
-          const nb = Db + mb * Wb / 2;
-          if (null === hb) zb(nb);
+          const bP = MP + wP * CP / 2;
+          if (null === kP) TP(bP);
           else {
-            const Lb = null === Mb ? 0 : Mb.tied - 1,
-              Qb = `YOUR RANK #${fb.format(hb)}${null===Mb?"":` of ${fb.format(Mb.total)}`}`;
-            bb.font = "bold 36px 'Jetbrains Mono', monospace";
-            const Yb = Math.max(20, Math.min(36, Math.floor(34560 / bb.measureText(Qb).width)));
-            xb(Qb, 512, nb - (Lb > 0 ? 15 : 0), Yb, sb, 960, "center"), Lb > 0 && xb(`Tied with ${fb.format(Lb)} other${1===Lb?"":"s"}`, 512, nb + 24, 24, Nb, 960, "center")
+            const JP = null === OP ? 0 : OP.tied - 1,
+              RP = `YOUR RANK #${lP.format(kP)}${null===OP?"":` of ${lP.format(OP.total)}`}`;
+            PP.font = "bold 36px 'Jetbrains Mono', monospace";
+            const AP = Math.max(20, Math.min(36, Math.floor(34560 / PP.measureText(RP).width)));
+            DP(RP, 512, bP - (JP > 0 ? 15 : 0), AP, nP, 960, "center"), JP > 0 && DP(`Tied with ${lP.format(JP)} other${1===JP?"":"s"}`, 512, bP + 24, 24, ZP, 960, "center")
           }
-          if (null === Gb) return;
-          const vb = Ub + rb * Wb / 2;
-          if (pb) xb(`You're in the top ${Yb.k}!`, 512, vb, 40, sb, 960, "center");
-          else if (0 === Kb.length) xb("You're not on this board yet", 512, vb, 34, Nb, 960, "center");
+          if (null === yP) return;
+          const VP = UP + GP * CP / 2;
+          if (mP) DP(`You're in the top ${AP.m}!`, 512, VP, 40, nP, 960, "center");
+          else if (0 === WP.length) DP("You're not on this board yet", 512, VP, 34, ZP, 960, "center");
           else
-            for (const [Yb, Vb] of Kb.entries()) Zb(Vb, Ob[Yb], Ub + (Yb + .5) * Wb, Yb % 2 === 0)
-        }(bb, Ab, Fb, Sb.layoutHeight)
+            for (const [AP, fP] of WP.entries()) tP(fP, cP[AP], UP + (AP + .5) * CP, AP % 2 === 0)
+        }(PP, IP, gP, SP.layoutHeight)
     }
 
-    function kb(bb, Lb) {
-      return Array.isArray(bb) ? bb.slice(0, Lb).filter((bb => bb && Number.isFinite(bb.rank) && Number.isFinite(bb.value))) : []
+    function pP(PP, JP) {
+      return Array.isArray(PP) ? PP.slice(0, JP).filter((PP => PP && Number.isFinite(PP.rank) && Number.isFinite(PP.value))) : []
     }
 
-    function ib(bb, Lb) {
-      const Qb = [];
-      let Yb = !1;
-      return bb.forEach(((Vb, Hb) => {
-        if (null !== Lb && Vb.value === Lb.value) return void Qb.push(Lb.rank);
-        const Sb = Hb > 0 && Vb.value === bb[Hb - 1].value;
-        Sb || (Yb = 0 === Hb && 1 !== Vb.rank), Qb.push(Sb && !Yb ? Qb[Hb - 1] : Vb.rank)
-      })), Qb
+    function xP(PP, JP) {
+      const RP = [];
+      let AP = !1;
+      return PP.forEach(((fP, sP) => {
+        if (null !== JP && fP.value === JP.value) return void RP.push(JP.rank);
+        const SP = sP > 0 && fP.value === PP[sP - 1].value;
+        SP || (AP = 0 === sP && 1 !== fP.rank), RP.push(SP && !AP ? RP[sP - 1] : fP.rank)
+      })), RP
     }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);

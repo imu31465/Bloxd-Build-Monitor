@@ -1,624 +1,617 @@
 export const id = 325;
 export const ids = [325];
 export const modules = {
-  44437: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => Sb,
-      e: () => rb
+  44654: (PP, JP, RP) => {
+    RP.d(JP, {
+      d: () => sP
     });
-    var Yb = Qb(42366),
-      Vb = Qb(44202),
-      Hb = Qb(44413),
-      Sb = {};
-    class rb {
-      constructor(bb) {
-        this.attachedToElement = !1, this.attached = {}, this.camera = bb, this.checkInputs = () => {}
+    var AP = RP(42702),
+      fP = RP(41014);
+    class sP {
+      static Instantiate(PP) {
+        if (this.RegisteredExternalClasses && this.RegisteredExternalClasses[PP]) return this.RegisteredExternalClasses[PP];
+        const JP = (0, fP.c)(PP);
+        if (JP) return JP;
+        AP.e.Warn(PP + " not found, you may have missed an import.");
+        const RP = PP.split(".");
+        let sP = "undefined" !== typeof window ? window : "undefined" !== typeof globalThis ? globalThis : this;
+        for (let AP = 0, fP = RP.length; AP < fP; AP++) sP = sP[RP[AP]];
+        return "function" !== typeof sP ? null : sP
       }
-      add(bb) {
-        const Lb = bb.getSimpleName();
-        this.attached[Lb] ? Yb.d.Warn("camera input of type " + Lb + " already exists on camera") : (this.attached[Lb] = bb, bb.camera = this.camera, bb.checkInputs && (this.checkInputs = this._addCheckInputs(bb.checkInputs.bind(bb))), this.attachedToElement && bb.attachControl(this.noPreventDefault))
-      }
-      remove(bb) {
-        for (const Lb in this.attached) {
-          const Qb = this.attached[Lb];
-          if (Qb === bb) return Qb.detachControl(), Qb.camera = null, delete this.attached[Lb], void this.rebuildInputCheck()
-        }
-      }
-      removeByType(bb) {
-        for (const Lb in this.attached) {
-          const Qb = this.attached[Lb];
-          Qb.getClassName() === bb && (Qb.detachControl(), Qb.camera = null, delete this.attached[Lb], this.rebuildInputCheck())
-        }
-      }
-      _addCheckInputs(bb) {
-        const Lb = this.checkInputs;
-        return () => {
-          Lb(), bb()
-        }
-      }
-      attachInput(bb) {
-        this.attachedToElement && bb.attachControl(this.noPreventDefault)
-      }
-      attachElement() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (!this.attachedToElement) {
-          bb = !Hb.d.ForceAttachControlToAlwaysPreventDefault && bb, this.attachedToElement = !0, this.noPreventDefault = bb;
-          for (const Lb in this.attached) this.attached[Lb].attachControl(bb)
-        }
-      }
-      detachElement() {
-        let bb = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        for (const Lb in this.attached) this.attached[Lb].detachControl(), bb && (this.attached[Lb].camera = null);
-        this.attachedToElement = !1
-      }
-      rebuildInputCheck() {
-        this.checkInputs = () => {};
-        for (const bb in this.attached) {
-          const Lb = this.attached[bb];
-          Lb.checkInputs && (this.checkInputs = this._addCheckInputs(Lb.checkInputs.bind(Lb)))
-        }
-      }
-      clear() {
-        this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
-      }
-      serialize(bb) {
-        const Lb = {};
-        for (const Qb in this.attached) {
-          const bb = this.attached[Qb],
-            Yb = Vb.b.Serialize(bb);
-          Lb[bb.getClassName()] = Yb
-        }
-        bb.inputsmgr = Lb
-      }
-      parse(bb) {
-        const Lb = bb.inputsmgr;
-        if (Lb) {
-          this.clear();
-          for (const bb in Lb) {
-            const Qb = Sb[bb];
-            if (Qb) {
-              const Yb = Lb[bb],
-                Hb = Vb.b.Parse((() => new Qb), Yb, null);
-              this.add(Hb)
-            }
-          }
-        } else
-          for (const Qb in this.attached) {
-            const Lb = Sb[this.attached[Qb].getClassName()];
-            if (Lb) {
-              const Yb = Vb.b.Parse((() => new Lb), bb, null);
-              this.remove(this.attached[Qb]), this.add(Yb)
-            }
-          }
+    }
+    sP.RegisteredExternalClasses = {}
+  },
+  44455: (PP, JP, RP) => {
+    RP.d(JP, {
+      e: () => fP
+    });
+    var AP = RP(44414);
+    class fP {
+      static get Now() {
+        return (0, AP.i)() && window.performance && window.performance.now ? window.performance.now() : Date.now()
       }
     }
   },
-  45239: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => lb
-    });
-    var Yb = Qb(44185),
-      Vb = Qb(44189),
-      Hb = Qb(44076),
-      Sb = Qb(40628),
-      rb = Qb(44180),
-      fb = Qb(44671),
-      mb = Qb(40674),
-      Ab = Qb(40655),
-      Fb = Qb(44202),
-      wb = Qb(44007),
-      Xb = Qb(42366),
-      Gb = Qb(44226),
-      Tb = Qb(41507),
-      kb = Qb(44268);
-    var ib = Qb(44085);
-    let ab = !1;
-    let lb = (() => {
-        var bb;
-        let Lb, Qb, mb, lb, Nb, sb, xb, zb, Pb, gb = rb.e,
-          Jb = [],
-          eb = [],
-          Kb = [],
-          pb = [],
-          Mb = [],
-          ob = [],
-          jb = [],
-          Ib = [],
-          Eb = [],
-          Ob = [],
-          Bb = [],
-          hb = [],
-          tb = [],
-          Cb = [],
-          qb = [];
-        return bb = class extends gb {
-          set boundingBoxSize(bb) {
-            if (this._boundingBoxSize && this._boundingBoxSize.equals(bb)) return;
-            this._boundingBoxSize = bb;
-            const Lb = this.N_();
-            Lb && Lb.markAllMaterialsAsDirty(1)
-          }
-          get boundingBoxSize() {
-            return this._boundingBoxSize
-          }
-          set rotationY(bb) {
-            this._rotationY = bb, this.setReflectionTextureMatrix(Sb.c.RotationY(this._rotationY))
-          }
-          get rotationY() {
-            return this._rotationY
-          }
-          get noMipmap() {
-            return this._noMipmap
-          }
-          get forcedExtension() {
-            return this._forcedExtension
-          }
-          constructor(bb, Lb) {
-            let Qb, Vb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              Hb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              rb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-              mb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              Fb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-              lb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
-              Nb = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-              sb = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-              xb = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
-              zb = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
-              Pb = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
-              gb = arguments.length > 13 ? arguments[13] : void 0,
-              ub = arguments.length > 14 ? arguments[14] : void 0;
-            super(Lb), this._delayedOnLoad = (0, Yb.l)(this, Jb), this.onLoadObservable = new Ab.c, this.url = (0, Yb.l)(this, eb, void 0), this.boundingBoxPosition = ((0, Yb.l)(this, Kb), (0, Yb.l)(this, pb, Sb.l.Zero())), this._boundingBoxSize = (0, Yb.l)(this, Mb), this._rotationY = 0, this._files = (0, Yb.l)(this, ob, null), this._forcedExtension = ((0, Yb.l)(this, jb), (0, Yb.l)(this, Ib, null)), this._extensions = ((0, Yb.l)(this, Eb), (0, Yb.l)(this, Ob, null)), this._textureMatrix = ((0, Yb.l)(this, Bb), (0, Yb.l)(this, hb, void 0)), this._textureMatrixRefraction = ((0, Yb.l)(this, tb), (0, Yb.l)(this, Cb, new Sb.c)), this._format = (0, Yb.l)(this, qb), this._buffer = null, ab || (ab = !0, ib.e.prototype._partialLoadFile = function(bb, Lb, Qb, Yb) {
-              let Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-              this._loadFile(bb, (bb => {
-                Qb[Lb] = bb, Qb._internalCount++, 6 === Qb._internalCount && Yb(Qb)
-              }), void 0, void 0, !0, ((bb, Lb) => {
-                Vb && bb && Vb(bb.status + " " + bb.statusText, Lb)
-              }))
-            }, ib.e.prototype._cascadeLoadFiles = function(bb, Lb, Qb) {
-              let Yb = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-              const Vb = [];
-              Vb._internalCount = 0;
-              for (let Hb = 0; Hb < 6; Hb++) this._partialLoadFile(Qb[Hb], Hb, Vb, Lb, Yb)
-            }, ib.e.prototype._cascadeLoadImgs = function(bb, Lb, Qb, Yb) {
-              let Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-                Hb = arguments.length > 5 ? arguments[5] : void 0;
-              const Sb = [];
-              Sb._internalCount = 0;
-              for (let rb = 0; rb < 6; rb++) this._partialLoadImg(Yb[rb], rb, Sb, bb, Lb, Qb, Vb, Hb)
-            }, ib.e.prototype._partialLoadImg = function(bb, Lb, Qb, Yb, Vb, Hb) {
-              let Sb = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-                rb = arguments.length > 7 ? arguments[7] : void 0;
-              const fb = (0, Tb.b)();
-              (0, Gb.n)(bb, (bb => {
-                Qb[Lb] = bb, Qb._internalCount++, Yb && Yb.removePendingData(fb), 6 === Qb._internalCount && Hb && Hb(Vb, Qb)
-              }), ((bb, Lb) => {
-                Yb && Yb.removePendingData(fb), Sb && Sb(bb, Lb)
-              }), Yb ? Yb.offlineProvider : null, rb), Yb && Yb.addPendingData(fb)
-            }, ib.e.prototype.createCubeTextureBase = function(bb, Lb, Qb, Yb) {
-              let Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-                Hb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-                Sb = arguments.length > 6 ? arguments[6] : void 0,
-                rb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-                fb = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-                mb = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-                Ab = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
-                Fb = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
-                Gb = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
-                Tb = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
-                ib = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
-                ab = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
-              const lb = Fb || new wb.e(this, 7);
-              lb.isCube = !0, lb.url = bb, lb.generateMipMaps = !Yb, lb._lodGenerationScale = mb, lb._lodGenerationOffset = Ab, lb._useSRGBBuffer = !!ib && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!Yb), lb !== Fb && (lb.label = bb.substring(0, 60)), this._doNotHandleContextLost || (lb._extension = rb, lb._files = Qb, lb._buffer = ab);
-              const Nb = bb;
-              this._transformTextureUrl && !Fb && (bb = this._transformTextureUrl(bb));
-              const sb = rb ?? function(bb) {
-                  const Lb = bb.split("?")[0],
-                    Qb = Lb.lastIndexOf(".");
-                  return Qb > -1 ? Lb.substring(Qb).toLowerCase() : ""
-                }(bb),
-                xb = (0, kb.b)(sb),
-                zb = (bb, Lb) => {
-                  lb.dispose(), Hb ? Hb(bb, Lb) : bb && Xb.d.Warn(bb)
-                },
-                Pb = (Hb, Fb) => {
-                  bb === Nb ? Hb && zb(Hb.status + " " + Hb.statusText, Fb) : (Xb.d.Warn(`Failed to load ${bb}, falling back to the ${Nb}`), this.createCubeTextureBase(Nb, Lb, Qb, !!Yb, Vb, zb, Sb, rb, fb, mb, Ab, lb, Gb, Tb, ib, ab))
-                };
-              if (xb) xb.then((Yb => {
-                const Hb = bb => {
-                  Gb && Gb(lb, bb), Yb.loadCubeData(bb, lb, fb, Vb, ((bb, Lb) => {
-                    zb(bb, Lb)
-                  }))
-                };
-                ab ? Hb(ab) : Qb && 6 === Qb.length ? Yb.supportCascades ? this._cascadeLoadFiles(Lb, (bb => Hb(bb.map((bb => new Uint8Array(bb))))), Qb, zb) : zb("Textures type does not support cascades.") : this._loadFile(bb, (bb => Hb(new Uint8Array(bb))), void 0, Lb ? Lb.offlineProvider || null : void 0, !0, Pb)
-              }));
-              else {
-                if (!Qb || 0 === Qb.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
-                this._cascadeLoadImgs(Lb, lb, ((bb, Lb) => {
-                  Tb && Tb(bb, Lb)
-                }), Qb, zb)
-              }
-              return this._internalTexturesCache.push(lb), lb
-            }), this.name = bb, this.url = bb, this._noMipmap = Hb, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = Sb.c.Identity(), this.coordinatesMode = fb.f.CUBIC_MODE;
-            let cb = null;
-            null === Vb || Array.isArray(Vb) ? (this._noMipmap = Hb, this._format = lb, this._createPolynomials = xb, Qb = Vb, this._loaderOptions = gb, this._useSRGBBuffer = ub, this._lodScale = zb, this._lodOffset = Pb) : (Qb = Vb.extensions ?? null, this._noMipmap = Vb.noMipmap ?? !1, rb = Vb.files ?? null, cb = Vb.buffer ?? null, this._format = Vb.format ?? 5, Nb = Vb.prefiltered ?? !1, sb = Vb.forcedExtension ?? null, this._createPolynomials = Vb.createPolynomials ?? !1, this._lodScale = Vb.lodScale ?? .8, this._lodOffset = Vb.lodOffset ?? 0, this._loaderOptions = Vb.loaderOptions, this._useSRGBBuffer = Vb.useSRGBBuffer, this._sphericalPolynomialTargetSize = Vb.sphericalPolynomialTargetSize ?? 0, mb = Vb.onLoad ?? null, Fb = Vb.onError ?? null), (bb || rb) && this.updateURL(bb, sb, mb, Nb, Fb, Qb, this.N_()?.useDelayedTextureLoading, rb, cb)
-          }
-          getClassName() {
-            return "CubeTexture"
-          }
-          updateURL(bb) {
-            let Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              Yb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              Vb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-              Hb = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              Sb = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-              rb = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              fb = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
-            this.name && !this.name.startsWith("data:") || (this.name = bb), this.url = bb, Lb && (this._forcedExtension = Lb);
-            const mb = bb.lastIndexOf("."),
-              Ab = Lb || (mb > -1 ? bb.substring(mb).toLowerCase() : ""),
-              Fb = 0 === Ab.indexOf(".dds"),
-              wb = 0 === Ab.indexOf(".env"),
-              Xb = 0 === Ab.indexOf(".basis");
-            if (wb ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = Yb, Yb && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), rb) this._files = rb;
-            else if (Xb || wb || Fb || Hb || (Hb = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, Hb) {
-              for (let Lb = 0; Lb < Hb.length; Lb++) this._files.push(bb + Hb[Lb]);
-              this._extensions = Hb
-            }
-            this._buffer = fb, Sb ? (this.delayLoadState = 4, this._delayedOnLoad = Qb, this._delayedOnError = Vb) : this._loadTexture(Qb, Vb)
-          }
-          delayLoad(bb) {
-            4 === this.delayLoadState && (bb && (this._forcedExtension = bb), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
-          }
-          getReflectionTextureMatrix() {
-            return this._textureMatrix
-          }
-          setReflectionTextureMatrix(bb) {
-            if (bb.updateFlag === this._textureMatrix.updateFlag) return;
-            if (bb.isIdentity() !== this._textureMatrix.isIdentity() && this.N_()?.markAllMaterialsAsDirty(1, (bb => -1 !== bb.getActiveTextures().indexOf(this))), this._textureMatrix = bb, !this.N_()?.useRightHandedSystem) return;
-            const Lb = Sb.h.jG[0],
-              Qb = Sb.h.Quaternion[0],
-              Yb = Sb.h.jG[1];
-            this._textureMatrix.decompose(Lb, Qb, Yb), Qb.z *= -1, Qb.w *= -1, Sb.c.ComposeToRef(Lb, Qb, Yb, this._textureMatrixRefraction)
-          }
-          getRefractionTextureMatrix() {
-            return this.N_()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
-          }
-          _loadTexture() {
-            let bb = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-              Lb = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-            const Qb = this.N_(),
-              Yb = this._texture;
-            this._texture = this._getFromCache(this.url, this._noMipmap, void 0, void 0, this._useSRGBBuffer, this.isCube);
-            const Vb = () => {
-                this.onLoadObservable.notifyObservers(this), Yb && (Yb.dispose(), this.N_()?.markAllMaterialsAsDirty(1)), bb && bb()
-              },
-              Sb = (bb, Qb) => {
-                this._loadingError = !0, this._errorObject = {
-                  message: bb,
-                  exception: Qb
-                }, Lb && Lb(bb, Qb), fb.f.OnTextureLoadErrorObservable.notifyObservers(this)
-              };
-            this._texture ? this._texture.isReady ? Hb.d.SetImmediate((() => Vb())) : this._texture.onLoadedObservable.add((() => Vb())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, Qb, this._lodScale, this._lodOffset, bb, Sb, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, Qb, this._files, this._noMipmap, bb, Sb, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
-          }
-          clone() {
-            let Lb = 0;
-            const Qb = this.irradianceTexture,
-              Yb = Fb.b.Clone((() => {
-                const Qb = new bb(this.url, this.N_() || this._getEngine(), this._extensions, this._noMipmap, this._files);
-                return Lb = Qb.uniqueId, Qb
-              }), this);
-            return Yb.uniqueId = Lb, Qb && !this.irradianceTexture && (this.irradianceTexture = Qb), Yb
-          }
-        }, (() => {
-          const Hb = "function" === typeof Symbol && Symbol.metadata ? Object.create(gb[Symbol.metadata] ?? null) : void 0;
-          Lb = [(0, Vb.E)()], Qb = [(0, Vb.A)()], mb = [(0, Vb.A)()], lb = [(0, Vb.E)("rotationY")], Nb = [(0, Vb.E)("files")], sb = [(0, Vb.E)("forcedExtension")], xb = [(0, Vb.E)("extensions")], zb = [(0, Vb.r)("textureMatrix")], Pb = [(0, Vb.r)("textureMatrixRefraction")], (0, Yb.i)(bb, null, mb, {
-            kind: "getter",
-            name: "boundingBoxSize",
-            static: !1,
-            private: !1,
-            access: {
-              has: bb => "boundingBoxSize" in bb,
-              get: bb => bb.boundingBoxSize
-            },
-            metadata: Hb
-          }, null, Jb), (0, Yb.i)(bb, null, lb, {
-            kind: "setter",
-            name: "rotationY",
-            static: !1,
-            private: !1,
-            access: {
-              has: bb => "rotationY" in bb,
-              set: (bb, Lb) => {
-                bb.rotationY = Lb
-              }
-            },
-            metadata: Hb
-          }, null, Jb), (0, Yb.i)(null, null, Lb, {
-            kind: "field",
-            name: "url",
-            static: !1,
-            private: !1,
-            access: {
-              has: bb => "url" in bb,
-              get: bb => bb.url,
-              set: (bb, Lb) => {
-                bb.url = Lb
-              }
-            },
-            metadata: Hb
-          }, eb, Kb), (0, Yb.i)(null, null, Qb, {
-            kind: "field",
-            name: "boundingBoxPosition",
-            static: !1,
-            private: !1,
-            access: {
-              has: bb => "boundingBoxPosition" in bb,
-              get: bb => bb.boundingBoxPosition,
-              set: (bb, Lb) => {
-                bb.boundingBoxPosition = Lb
-              }
-            },
-            metadata: Hb
-          }, pb, Mb), (0, Yb.i)(null, null, Nb, {
-            kind: "field",
-            name: "_files",
-            static: !1,
-            private: !1,
-            access: {
-              has: bb => "_files" in bb,
-              get: bb => bb._files,
-              set: (bb, Lb) => {
-                bb._files = Lb
-              }
-            },
-            metadata: Hb
-          }, ob, jb), (0, Yb.i)(null, null, sb, {
-            kind: "field",
-            name: "_forcedExtension",
-            static: !1,
-            private: !1,
-            access: {
-              has: bb => "_forcedExtension" in bb,
-              get: bb => bb._forcedExtension,
-              set: (bb, Lb) => {
-                bb._forcedExtension = Lb
-              }
-            },
-            metadata: Hb
-          }, Ib, Eb), (0, Yb.i)(null, null, xb, {
-            kind: "field",
-            name: "_extensions",
-            static: !1,
-            private: !1,
-            access: {
-              has: bb => "_extensions" in bb,
-              get: bb => bb._extensions,
-              set: (bb, Lb) => {
-                bb._extensions = Lb
-              }
-            },
-            metadata: Hb
-          }, Ob, Bb), (0, Yb.i)(null, null, zb, {
-            kind: "field",
-            name: "_textureMatrix",
-            static: !1,
-            private: !1,
-            access: {
-              has: bb => "_textureMatrix" in bb,
-              get: bb => bb._textureMatrix,
-              set: (bb, Lb) => {
-                bb._textureMatrix = Lb
-              }
-            },
-            metadata: Hb
-          }, hb, tb), (0, Yb.i)(null, null, Pb, {
-            kind: "field",
-            name: "_textureMatrixRefraction",
-            static: !1,
-            private: !1,
-            access: {
-              has: bb => "_textureMatrixRefraction" in bb,
-              get: bb => bb._textureMatrixRefraction,
-              set: (bb, Lb) => {
-                bb._textureMatrixRefraction = Lb
-              }
-            },
-            metadata: Hb
-          }, Cb, qb), Hb && Object.defineProperty(bb, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: Hb
-          })
-        })(), bb
-      })(),
-      Nb = !1;
-
-    function sb(bb, Lb, Qb) {
-      let Yb = "";
-      for (const Vb of bb) Yb += Vb;
-      return new lb(Yb, Lb, null, Qb, bb)
+  44483: (PP, JP, RP) => {
+    function AP(PP) {
+      let JP = 1;
+      do {
+        JP *= 2
+      } while (JP < PP);
+      return JP === PP
     }
 
-    function xb(bb, Lb) {
-      let Qb = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-        Yb = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-      const Vb = Lb.useDelayedTextureLoading;
-      Lb.useDelayedTextureLoading = !1;
-      const Hb = new lb(bb, Lb, null, !1, null, null, null, void 0, !0, Qb, Yb);
-      return Lb.useDelayedTextureLoading = Vb, Hb
+    function fP(PP, JP, RP) {
+      return PP * (1 - RP) + JP * RP
     }
 
-    function zb(bb, Lb, Qb) {
-      const Yb = Fb.b.Parse((() => {
-        let Yb = !1;
-        return bb.prefiltered && (Yb = bb.prefiltered), new lb(Qb + (bb.url ?? bb.name), Lb, bb.extensions, !1, bb.files || null, null, null, void 0, Yb, bb.forcedExtension)
-      }), bb, Lb);
-      if (bb.boundingBoxPosition && (Yb.boundingBoxPosition = Sb.l.FromArray(bb.boundingBoxPosition)), bb.boundingBoxSize && (Yb.boundingBoxSize = Sb.l.FromArray(bb.boundingBoxSize)), bb.animations)
-        for (let Vb = 0; Vb < bb.animations.length; Vb++) {
-          const Lb = bb.animations[Vb],
-            Qb = (0, mb.c)("BABYLON.Animation");
-          Qb && Yb.animations.push(Qb.Parse(Lb))
-        }
-      return Yb
+    function sP(PP) {
+      const JP = SP(PP),
+        RP = GP(PP);
+      return JP - PP > PP - RP ? RP : JP
     }
-    Nb || (Nb = !0, lb.CreateFromImages = sb, lb.CreateFromPrefilteredData = xb, lb.Parse = zb, fb.f._CubeTextureParser = zb, (0, mb.e)("BABYLON.CubeTexture", lb))
+
+    function SP(PP) {
+      return PP--, PP |= PP >> 1, PP |= PP >> 2, PP |= PP >> 4, PP |= PP >> 8, PP |= PP >> 16, ++PP
+    }
+
+    function GP(PP) {
+      return PP |= PP >> 1, PP |= PP >> 2, PP |= PP >> 4, PP |= PP >> 8, (PP |= PP >> 16) - (PP >> 1)
+    }
+
+    function lP(PP, JP) {
+      let RP;
+      switch (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2) {
+        case 1:
+          RP = GP(PP);
+          break;
+        case 2:
+          RP = sP(PP);
+          break;
+        default:
+          RP = SP(PP)
+      }
+      return Math.min(RP, JP)
+    }
+    RP.d(JP, {
+      e: () => GP,
+      i: () => lP,
+      k: () => AP,
+      n: () => fP,
+      r: () => sP
+    })
   },
-  45284: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      b: () => mb
+  44651: (PP, JP, RP) => {
+    RP.d(JP, {
+      c: () => HP,
+      d: () => nP,
+      e: () => xP,
+      g: () => LP
     });
-    var Yb = Qb(42366),
-      Vb = Qb(44671),
-      Hb = Qb(44115),
-      Sb = Qb(44018),
-      rb = Qb(44007);
-    let fb = !1;
-    class mb extends Vb.f {
-      constructor(bb, Lb, Qb) {
-        let Yb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          mb = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
-          Ab = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
-          Fb = arguments.length > 6 ? arguments[6] : void 0;
-        const wb = !Qb || Qb._isScene;
-        super(null, wb ? Qb : Qb?.hT, wb ? !Yb : Qb, Fb, mb, void 0, void 0, void 0, void 0, Ab), fb || (fb = !0, Sb.ThinEngine.prototype.createDynamicTexture = function(bb, Lb, Qb, Yb) {
-          const Vb = new rb.e(this, 4);
-          return Vb.baseWidth = bb, Vb.baseHeight = Lb, Qb && (bb = this.needPOTTextures ? (0, Hb.g)(bb, this._caps.maxTextureSize) : bb, Lb = this.needPOTTextures ? (0, Hb.g)(Lb, this._caps.maxTextureSize) : Lb), Vb.width = bb, Vb.height = Lb, Vb.isReady = !1, Vb.generateMipMaps = Qb, Vb.samplingMode = Yb, this.updateTextureSamplingMode(Yb, Vb), this._internalTexturesCache.push(Vb), Vb
-        }, Sb.ThinEngine.prototype.updateDynamicTexture = function(bb, Lb, Qb) {
-          let Yb = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-            Vb = arguments.length > 4 ? arguments[4] : void 0,
-            Hb = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-          if (!bb) return;
-          const Sb = this._gl,
-            rb = Sb.TEXTURE_2D,
-            fb = this._bindTextureDirectly(rb, bb, !0, Hb);
-          this._unpackFlipY(void 0 === Qb ? bb.invertY : Qb), Yb && Sb.pixelStorei(Sb.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
-          const mb = this._getWebGLTextureType(bb.type),
-            Ab = this._getInternalFormat(Vb || bb.format),
-            Fb = this._getRGBABufferInternalSizedFormat(bb.type, Ab);
-          Sb.texImage2D(rb, 0, Fb, Ab, mb, Lb), bb.generateMipMaps && Sb.generateMipmap(rb), fb || this._bindTextureDirectly(rb, null), Yb && Sb.pixelStorei(Sb.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), Vb && (bb.format = Vb), bb._dynamicTextureSource = Lb, bb._premulAlpha = Yb, bb.invertY = Qb || !1, bb.isReady = !0
-        }), this.name = bb, this.wrapU = Vb.f.CLAMP_ADDRESSMODE, this.wrapV = Vb.f.CLAMP_ADDRESSMODE, this._generateMipMaps = Yb;
-        const Xb = this._getEngine();
-        if (!Xb) return;
-        if (Lb.getContext) this._canvas = Lb, this._ownCanvas = !1, this._texture = Xb.createDynamicTexture(this._canvas.width, this._canvas.height, Yb, mb);
-        else {
-          this._canvas = Xb.createCanvas(1, 1), this._ownCanvas = !0;
-          const bb = Lb;
-          bb.width || 0 === bb.width ? this._texture = Xb.createDynamicTexture(bb.width, bb.height, Yb, mb) : this._texture = Xb.createDynamicTexture(Lb, Lb, Yb, mb)
-        }
-        const Gb = this.getSize();
-        this._canvas.width !== Gb.width && (this._canvas.width = Gb.width), this._canvas.height !== Gb.height && (this._canvas.height = Gb.height), this._context = this._canvas.getContext("2d")
+    var AP, fP = RP(40997),
+      sP = RP(44414),
+      SP = RP(42702),
+      GP = RP(42694),
+      lP = RP(44455),
+      wP = RP(44430),
+      IP = RP(44597),
+      gP = RP(40988),
+      jP = RP(44591),
+      vP = RP(44446),
+      yP = RP(44654),
+      zP = RP(41835),
+      pP = RP(44483);
+    class xP {
+      static get BaseUrl() {
+        return jP.g.BaseUrl
       }
-      getClassName() {
-        return "DynamicTexture"
+      static set BaseUrl(PP) {
+        jP.g.BaseUrl = PP
       }
-      get canRescale() {
+      static get CleanUrl() {
+        return jP.g.CleanUrl
+      }
+      static set CleanUrl(PP) {
+        jP.g.CleanUrl = PP
+      }
+      static IsAbsoluteUrl(PP) {
+        return 0 === PP.indexOf("//") || -1 !== PP.indexOf("://") && (-1 !== PP.indexOf(".") && (-1 !== PP.indexOf("/") && (!(PP.indexOf(":") > PP.indexOf("/")) && (PP.indexOf("://") < PP.indexOf(".") || (0 === PP.indexOf("data:") || 0 === PP.indexOf("blob:"))))))
+      }
+      static set ScriptBaseUrl(PP) {
+        jP.g.ScriptBaseUrl = PP
+      }
+      static get ScriptBaseUrl() {
+        return jP.g.ScriptBaseUrl
+      }
+      static set CDNBaseUrl(PP) {
+        AP.ScriptBaseUrl = PP, AP.AssetBaseUrl = PP
+      }
+      static set ScriptPreprocessUrl(PP) {
+        jP.g.ScriptPreprocessUrl = PP
+      }
+      static get ScriptPreprocessUrl() {
+        return jP.g.ScriptPreprocessUrl
+      }
+      static get DefaultRetryStrategy() {
+        return jP.g.DefaultRetryStrategy
+      }
+      static set DefaultRetryStrategy(PP) {
+        jP.g.DefaultRetryStrategy = PP
+      }
+      static get CorsBehavior() {
+        return jP.g.CorsBehavior
+      }
+      static set CorsBehavior(PP) {
+        jP.g.CorsBehavior = PP
+      }
+      static get UseFallbackTexture() {
+        return gP.b.UseFallbackTexture
+      }
+      static set UseFallbackTexture(PP) {
+        gP.b.UseFallbackTexture = PP
+      }
+      static get RegisteredExternalClasses() {
+        return yP.d.RegisteredExternalClasses
+      }
+      static set RegisteredExternalClasses(PP) {
+        yP.d.RegisteredExternalClasses = PP
+      }
+      static get fallbackTexture() {
+        return gP.b.FallbackTexture
+      }
+      static set fallbackTexture(PP) {
+        gP.b.FallbackTexture = PP
+      }
+      static FetchToRef(PP, JP, RP, AP, fP, sP) {
+        const SP = 4 * ((Math.abs(PP) * RP % RP | 0) + (Math.abs(JP) * AP % AP | 0) * RP);
+        sP.r = fP[SP] / 255, sP.g = fP[SP + 1] / 255, sP.b = fP[SP + 2] / 255, sP.a = fP[SP + 3] / 255
+      }
+      static Mix(PP, JP, RP) {
+        return 0
+      }
+      static Instantiate(PP) {
+        return yP.d.Instantiate(PP)
+      }
+      static SetImmediate(PP) {
+        vP.b.SetImmediate(PP)
+      }
+      static IsExponentOfTwo(PP) {
         return !0
       }
-      _recreate(bb) {
-        this._canvas.width = bb.width, this._canvas.height = bb.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(bb.width, bb.height, this._generateMipMaps, this.samplingMode)
+      static FloatRound(PP) {
+        return Math.fround(PP)
       }
-      scale(bb) {
-        const Lb = this.getSize();
-        Lb.width *= bb, Lb.height *= bb, this._recreate(Lb)
+      static GetFilename(PP) {
+        const JP = PP.lastIndexOf("/");
+        return JP < 0 ? PP : PP.substring(JP + 1)
       }
-      scaleTo(bb, Lb) {
-        const Qb = this.getSize();
-        Qb.width = bb, Qb.height = Lb, this._recreate(Qb)
+      static GetFolderPath(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const RP = PP.lastIndexOf("/");
+        return RP < 0 ? JP ? PP : "" : PP.substring(0, RP + 1)
       }
-      getContext() {
-        return this._context
+      static ToDegrees(PP) {
+        return 180 * PP / Math.PI
       }
-      clear(bb) {
-        const Lb = this.getSize();
-        bb && (this._context.fillStyle = bb), this._context.clearRect(0, 0, Lb.width, Lb.height)
+      static ToRadians(PP) {
+        return PP * Math.PI / 180
       }
-      update(bb) {
-        let Lb = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Qb = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === bb || bb, Lb, this._format || void 0, void 0, Qb)
+      static SmoothAngleChange(PP, JP) {
+        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .9;
+        const AP = this.ToRadians(PP),
+          fP = this.ToRadians(JP);
+        return this.ToDegrees(Math.atan2((1 - RP) * Math.sin(fP) + RP * Math.sin(AP), (1 - RP) * Math.cos(fP) + RP * Math.cos(AP)))
       }
-      drawText(bb, Lb, Qb, Yb, Vb, Hb, Sb) {
-        let rb = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
-        const fb = this.getSize();
-        if (Hb && (this._context.fillStyle = Hb, this._context.fillRect(0, 0, fb.width, fb.height)), this._context.font = Yb, null === Lb || void 0 === Lb) {
-          const Qb = this._context.measureText(bb);
-          Lb = (fb.width - Qb.width) / 2
+      static MakeArray(PP, JP) {
+        return !0 === JP || void 0 !== PP && null != PP ? Array.isArray(PP) ? PP : [PP] : null
+      }
+      static GetPointerPrefix(PP) {
+        return (0, sP.i)() && !window.PointerEvent ? "mouse" : "pointer"
+      }
+      static SetCorsBehavior(PP, JP) {
+        (0, jP.C)(PP, JP)
+      }
+      static SetReferrerPolicyBehavior(PP, JP) {
+        JP.referrerPolicy = PP
+      }
+      static get PreprocessUrl() {
+        return jP.g.PreprocessUrl
+      }
+      static set PreprocessUrl(PP) {
+        jP.g.PreprocessUrl = PP
+      }
+      static LoadImage(PP, JP, RP, AP, fP, sP) {
+        return (0, jP.q)(PP, JP, RP, AP, fP, sP)
+      }
+      static LoadFile(PP, JP, RP, AP, fP, sP) {
+        return (0, jP.m)(PP, JP, RP, AP, fP, sP)
+      }
+      static async LoadFileAsync(PP) {
+        let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return await new Promise(((RP, AP) => {
+          (0, jP.m)(PP, (PP => {
+            RP(PP)
+          }), void 0, void 0, JP, ((PP, JP) => {
+            AP(JP)
+          }))
+        }))
+      }
+      static GetAssetUrl(PP) {
+        if (!PP) return "";
+        if (AP.AssetBaseUrl && PP.startsWith(AP._DefaultAssetsUrl)) {
+          const JP = AP.AssetBaseUrl.endsWith("/") ? AP.AssetBaseUrl.slice(0, -1) : AP.AssetBaseUrl;
+          return PP.replace(AP._DefaultAssetsUrl, JP)
         }
-        if (null === Qb || void 0 === Qb) {
-          const bb = parseInt(Yb.replace(/\D/g, ""));
-          Qb = fb.height / 2 + bb / 3.65
+        return PP
+      }
+      static GetBabylonScriptURL(PP, JP) {
+        if (!PP) return "";
+        if (PP.startsWith(AP._DefaultCdnUrl))
+          if (AP.ScriptBaseUrl) {
+            const JP = AP.ScriptBaseUrl.endsWith("/") ? AP.ScriptBaseUrl.slice(0, -1) : AP.ScriptBaseUrl;
+            PP = PP.replace(AP._DefaultCdnUrl, JP)
+          } else if (AP._CdnVersion) {
+          const JP = `${AP._DefaultCdnUrl}/v${AP._CdnVersion}`;
+          PP.startsWith(JP) || (PP = PP.replace(AP._DefaultCdnUrl, JP))
         }
-        this._context.fillStyle = Vb || "", this._context.fillText(bb, Lb, Qb), rb && this.update(Sb)
+        return PP = AP.ScriptPreprocessUrl(PP), JP && !AP.IsAbsoluteUrl(PP) && (PP = AP.GetAbsoluteUrl(PP)), PP
       }
-      dispose() {
-        super.dispose(), this._ownCanvas && this._canvas?.remove?.(), this._canvas = null, this._context = null
+      static LoadBabylonScript(PP, JP, RP, fP) {
+        PP = AP.GetBabylonScriptURL(PP), AP.LoadScript(PP, JP, RP)
       }
-      clone() {
-        const bb = this.N_();
-        if (!bb) return this;
-        const Lb = this.getSize(),
-          Qb = new mb(this.name, Lb, bb, this._generateMipMaps);
-        return Qb.hasAlpha = this.hasAlpha, Qb.level = this.level, Qb.wrapU = this.wrapU, Qb.wrapV = this.wrapV, Qb
+      static async LoadBabylonScriptAsync(PP) {
+        return PP = AP.GetBabylonScriptURL(PP), await AP.LoadScriptAsync(PP)
       }
-      serialize() {
-        const bb = this.N_();
-        bb && !bb.isReady() && Yb.d.Warn("The scene must be ready before serializing the dynamic texture");
-        const Lb = super.serialize();
-        return mb._IsCanvasElement(this._canvas) && (Lb.base64String = this._canvas.toDataURL()), Lb.invertY = this._invertY, Lb.samplingMode = this.samplingMode, Lb
+      static _LoadScriptNative(PP, JP, RP, fP) {
+        if (_native) {
+          if (arguments.length > 4 && void 0 !== arguments[4] && arguments[4]) {
+            const PP = "Loading a script as an ES module is not supported in Babylon Native";
+            return void RP?.(PP, new Error(PP))
+          }
+          AP.LoadFile(PP, (PP => {
+            try {
+              Function(PP).apply(null), JP && JP()
+            } catch (AP) {
+              RP && RP("LoadScript Error", AP)
+            }
+          }), void 0, void 0, !1, ((PP, JP) => {
+            RP && RP("LoadScript Error", JP)
+          }))
+        }
       }
-      static _IsCanvasElement(bb) {
-        return void 0 !== bb.toDataURL
+      static _LoadScriptWeb(PP, JP, RP, AP) {
+        let fP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if ("function" === typeof importScripts) {
+          try {
+            importScripts(PP), JP && JP()
+          } catch (lP) {
+            RP?.(`Unable to load script '${PP}' in worker`, lP)
+          }
+          return
+        }
+        if (!(0, sP.i)()) return void RP?.(`Cannot load script '${PP}' outside of a window or a worker`);
+        const SP = document.getElementsByTagName("head")[0],
+          GP = document.createElement("script");
+        fP ? (GP.setAttribute("type", "module"), GP.innerText = PP) : (GP.setAttribute("type", "text/javascript"), GP.setAttribute("src", PP)), AP && (GP.id = AP), GP.onload = () => {
+          JP && JP()
+        }, GP.onerror = JP => {
+          RP && RP(`Unable to load script '${PP}'`, JP)
+        }, SP.appendChild(GP)
       }
-      _rebuild() {
-        this.update()
+      static async LoadScriptAsync(PP, JP) {
+        return await new Promise(((RP, AP) => {
+          this.LoadScript(PP, (() => {
+            RP()
+          }), ((PP, JP) => {
+            AP(JP || new Error(PP))
+          }), JP)
+        }))
+      }
+      static ReadFileAsDataURL(PP, JP, RP) {
+        const AP = new FileReader,
+          sP = {
+            onCompleteObservable: new fP.b,
+            abort: () => AP.abort()
+          };
+        return AP.onloadend = () => {
+          sP.onCompleteObservable.notifyObservers(sP)
+        }, AP.onload = PP => {
+          JP(PP.target.result)
+        }, AP.onprogress = RP, AP.readAsDataURL(PP), sP
+      }
+      static ReadFile(PP, JP, RP, AP, fP) {
+        return (0, jP.u)(PP, JP, RP, AP, fP)
+      }
+      static FileAsURL(PP) {
+        const JP = new Blob([PP]);
+        return window.URL.createObjectURL(JP)
+      }
+      static Format(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+        return PP.toFixed(JP)
+      }
+      static DeepCopy(PP, JP, RP, AP) {
+        GP.b.DeepCopy(PP, JP, RP, AP)
+      }
+      static IsEmpty(PP) {
+        for (const JP in PP)
+          if (Object.prototype.hasOwnProperty.call(PP, JP)) return !1;
+        return !0
+      }
+      static RegisterTopRootEvents(PP, JP) {
+        for (let AP = 0; AP < JP.length; AP++) {
+          const fP = JP[AP];
+          PP.addEventListener(fP.name, fP.handler, !1);
+          try {
+            window.parent && window.parent.addEventListener(fP.name, fP.handler, !1)
+          } catch (RP) {}
+        }
+      }
+      static UnregisterTopRootEvents(PP, JP) {
+        for (let AP = 0; AP < JP.length; AP++) {
+          const fP = JP[AP];
+          PP.removeEventListener(fP.name, fP.handler);
+          try {
+            PP.parent && PP.parent.removeEventListener(fP.name, fP.handler)
+          } catch (RP) {}
+        }
+      }
+      static async DumpFramebuffer(PP, JP, RP, AP) {
+        throw (0, wP.m)("DumpTools")
+      }
+      static DumpData(PP, JP, RP, AP) {
+        throw (0, wP.m)("DumpTools")
+      }
+      static async DumpDataAsync(PP, JP, RP) {
+        throw (0, wP.m)("DumpTools")
+      }
+      static _IsOffScreenCanvas(PP) {
+        return void 0 !== PP.convertToBlob
+      }
+      static ToBlob(PP, JP) {
+        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
+          fP = arguments.length > 3 ? arguments[3] : void 0;
+        AP._IsOffScreenCanvas(PP) || PP.toBlob || (PP.toBlob = function(PP, JP, RP) {
+          setTimeout((() => {
+            const AP = atob(this.toDataURL(JP, RP).split(",")[1]),
+              fP = AP.length,
+              sP = new Uint8Array(fP);
+            for (let PP = 0; PP < fP; PP++) sP[PP] = AP.charCodeAt(PP);
+            PP(new Blob([sP]))
+          }))
+        }), AP._IsOffScreenCanvas(PP) ? PP.convertToBlob({
+          type: RP,
+          quality: fP
+        }).then((PP => JP(PP))) : PP.toBlob((function(PP) {
+          JP(PP)
+        }), RP, fP)
+      }
+      static DownloadBlob(PP, JP) {
+        if ("download" in document.createElement("a")) {
+          if (!JP) {
+            const PP = new Date;
+            JP = "screenshot_" + ((PP.getFullYear() + "-" + (PP.getMonth() + 1)).slice(2) + "-" + PP.getDate() + "_" + PP.getHours() + "-" + ("0" + PP.getMinutes()).slice(-2)) + ".png"
+          }
+          AP.Download(PP, JP)
+        } else if (PP && "undefined" !== typeof URL) {
+          const JP = URL.createObjectURL(PP),
+            RP = window.open("");
+          if (!RP) return;
+          const AP = RP.document.createElement("img");
+          AP.onload = function() {
+            URL.revokeObjectURL(JP)
+          }, AP.src = JP, RP.document.body.appendChild(AP)
+        }
+      }
+      static EncodeScreenshotCanvasData(PP, JP) {
+        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
+          fP = arguments.length > 3 ? arguments[3] : void 0,
+          sP = arguments.length > 4 ? arguments[4] : void 0;
+        if ("string" !== typeof fP && JP) {
+          if (JP) {
+            if (AP._IsOffScreenCanvas(PP)) return void PP.convertToBlob({
+              type: RP,
+              quality: sP
+            }).then((PP => {
+              const RP = new FileReader;
+              RP.readAsDataURL(PP), RP.onloadend = () => {
+                const PP = RP.result;
+                JP(PP)
+              }
+            }));
+            const fP = PP.toDataURL(RP, sP);
+            JP(fP)
+          }
+        } else this.ToBlob(PP, (function(PP) {
+          PP && AP.DownloadBlob(PP, fP), JP && JP("")
+        }), RP, sP)
+      }
+      static Download(PP, JP) {
+        if ("undefined" === typeof URL) return;
+        const RP = window.URL.createObjectURL(PP),
+          AP = document.createElement("a");
+        document.body.appendChild(AP), AP.style.display = "none", AP.href = RP, AP.download = JP, AP.addEventListener("click", (() => {
+          AP.parentElement && AP.parentElement.removeChild(AP)
+        })), AP.click(), window.URL.revokeObjectURL(RP)
+      }
+      static BackCompatCameraNoPreventDefault(PP) {
+        return "boolean" === typeof PP[0] ? PP[0] : "boolean" === typeof PP[1] && PP[1]
+      }
+      static CreateScreenshot(PP, JP, RP, AP) {
+        throw (0, wP.m)("ScreenshotTools")
+      }
+      static async CreateScreenshotAsync(PP, JP, RP) {
+        throw (0, wP.m)("ScreenshotTools")
+      }
+      static CreateScreenshotUsingRenderTarget(PP, JP, RP, AP) {
+        throw (0, wP.m)("ScreenshotTools")
+      }
+      static async CreateScreenshotUsingRenderTargetAsync(PP, JP, RP) {
+        throw (0, wP.m)("ScreenshotTools")
+      }
+      static RandomId() {
+        return (0, zP.e)()
+      }
+      static IsBase64(PP) {
+        return (0, jP.j)(PP)
+      }
+      static DecodeBase64(PP) {
+        return (0, jP.c)(PP)
+      }
+      static get errorsCount() {
+        return SP.e.errorsCount
+      }
+      static Log(PP) {
+        SP.e.Log(PP)
+      }
+      static Warn(PP) {
+        SP.e.Warn(PP)
+      }
+      static Error(PP) {
+        SP.e.Error(PP)
+      }
+      static get LogCache() {
+        return SP.e.LogCache
+      }
+      static ClearLogCache() {
+        SP.e.ClearLogCache()
+      }
+      static set LogLevels(PP) {
+        SP.e.LogLevels = PP
+      }
+      static set PerformanceLogLevel(PP) {
+        (PP & AP.PerformanceUserMarkLogLevel) !== AP.PerformanceUserMarkLogLevel ? (PP & AP.PerformanceConsoleLogLevel) !== AP.PerformanceConsoleLogLevel ? (AP.StartPerformanceCounter = AP._StartPerformanceCounterDisabled, AP.EndPerformanceCounter = AP._EndPerformanceCounterDisabled, _native?.disablePerformanceLogging?.()) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(2), AP.StartPerformanceCounter = AP._StartMarkNative, AP.EndPerformanceCounter = AP._EndMarkNative) : (AP.StartPerformanceCounter = AP._StartPerformanceConsole, AP.EndPerformanceCounter = AP._EndPerformanceConsole) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(1), AP.StartPerformanceCounter = AP._StartMarkNative, AP.EndPerformanceCounter = AP._EndMarkNative) : (AP.StartPerformanceCounter = AP._StartUserMark, AP.EndPerformanceCounter = AP._EndUserMark)
+      }
+      static _StartPerformanceCounterDisabled(PP, JP) {}
+      static _EndPerformanceCounterDisabled(PP, JP) {}
+      static _StartUserMark(PP) {
+        let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!AP._Performance) {
+          if (!(0, sP.i)()) return;
+          AP._Performance = window.performance
+        }
+        JP && AP._Performance.mark && AP._Performance.mark(PP + "-Begin")
+      }
+      static _EndUserMark(PP) {
+        (!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && AP._Performance.mark && (AP._Performance.mark(PP + "-End"), AP._Performance.measure(PP, PP + "-Begin", PP + "-End"))
+      }
+      static _StartPerformanceConsole(PP) {
+        let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        JP && (AP._StartUserMark(PP, JP), console.time && console.time(PP))
+      }
+      static _EndPerformanceConsole(PP) {
+        let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        JP && (AP._EndUserMark(PP, JP), console.timeEnd(PP))
+      }
+      static _StartMarkNative(PP) {
+        if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.startPerformanceCounter)
+          if (AP._NativePerformanceCounterHandles.has(PP)) AP.Warn(`Performance counter with name ${PP} is already started.`);
+          else {
+            const JP = _native.startPerformanceCounter(PP);
+            AP._NativePerformanceCounterHandles.set(PP, JP)
+          }
+      }
+      static _EndMarkNative(PP) {
+        if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.endPerformanceCounter) {
+          const JP = AP._NativePerformanceCounterHandles.get(PP);
+          JP ? (_native.endPerformanceCounter(JP), AP._NativePerformanceCounterHandles.delete(PP)) : AP.Warn(`Performance counter with name ${PP} was not started.`)
+        }
+      }
+      static get Now() {
+        return lP.e.Now
+      }
+      static GetClassName(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          RP = null;
+        if (!JP && PP.getClassName) RP = PP.getClassName();
+        else {
+          if (PP instanceof Object) {
+            RP = (JP ? PP : Object.getPrototypeOf(PP)).constructor.__bjsclassName__
+          }
+          RP || (RP = typeof PP)
+        }
+        return RP
+      }
+      static First(PP, JP) {
+        for (const RP of PP)
+          if (JP(RP)) return RP;
+        return null
+      }
+      static getFullClassName(PP) {
+        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          RP = null,
+          AP = null;
+        if (!JP && PP.getClassName) RP = PP.getClassName();
+        else {
+          if (PP instanceof Object) {
+            const fP = JP ? PP : Object.getPrototypeOf(PP);
+            RP = fP.constructor.__bjsclassName__, AP = fP.constructor.__bjsmoduleName__
+          }
+          RP || (RP = typeof PP)
+        }
+        return RP ? (null != AP ? AP + "." : "") + RP : null
+      }
+      static async DelayAsync(PP) {
+        await new Promise((JP => {
+          setTimeout((() => {
+            JP()
+          }), PP)
+        }))
+      }
+      static IsSafari() {
+        return !!(0, sP.h)() && /^((?!chrome|android).)*safari/i.test(navigator.userAgent)
       }
     }
-  },
-  45254: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      d: () => Vb
-    });
-    var Yb = Qb(44671);
-    class Vb extends Yb.f {
-      get depth() {
-        return this._depth
-      }
-      constructor(bb, Lb, Qb, Vb, Hb, Sb) {
-        let rb = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          fb = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-          mb = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : Yb.f.TRILINEAR_SAMPLINGMODE,
-          Ab = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-          Fb = arguments.length > 10 ? arguments[10] : void 0,
-          wb = arguments.length > 11 ? arguments[11] : void 0;
-        super(null, Sb, !rb, fb), this.format = Hb, this._texture = Sb.MG().createRawTexture2DArray(bb, Lb, Qb, Vb, Hb, rb, fb, mb, null, Ab, Fb ?? 0, wb), this._depth = Vb, this.is2DArray = !0
-      }
-      update(bb) {
-        this.updateMipLevel(bb, 0)
-      }
-      updateMipLevel(bb, Lb) {
-        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, bb, this._texture.format, this._texture.invertY, null, this._texture.type, Lb)
-      }
-      static CreateRGBATexture(bb, Lb, Qb, Yb, Hb) {
-        return new Vb(bb, Lb, Qb, Yb, 5, Hb, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
+
+    function LP(PP, JP) {
+      return RP => {
+        RP.__bjsclassName__ = PP, RP.__bjsmoduleName__ = null != JP ? JP : null
       }
     }
-  },
-  45250: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Yb.c
-    });
-    var Yb = Qb(44556);
-    (0, Yb.g)()
-  },
-  44275: (bb, Lb, Qb) => {
-    Qb.d(Lb, {
-      c: () => Yb.g
-    });
-    var Yb = Qb(44283);
-    (0, Yb.c)()
+    AP = xP, xP.AssetBaseUrl = "", xP.UseCustomRequestHeaders = !1, xP.CustomRequestHeaders = IP.e.CustomRequestHeaders, xP.GetDOMTextContent = sP.d, xP._DefaultCdnUrl = "https://cdn.babylonjs.com", xP._CdnVersion = "9.28.0", xP._DefaultAssetsUrl = "https://assets.babylonjs.com/core", xP.LoadScript = "undefined" === typeof _native ? AP._LoadScriptWeb : AP._LoadScriptNative, xP.GetAbsoluteUrl = "object" === typeof document ? PP => {
+      const JP = document.createElement("a");
+      return JP.href = PP, JP.href
+    } : "function" === typeof URL && "object" === typeof location ? PP => new URL(PP, location.origin).href : () => {
+      throw new Error("Unable to get absolute URL. Override BABYLON.Tools.GetAbsoluteUrl to a custom implementation for the current context.")
+    }, xP.NoneLogLevel = SP.e.NoneLogLevel, xP.MessageLogLevel = SP.e.MessageLogLevel, xP.WarningLogLevel = SP.e.WarningLogLevel, xP.ErrorLogLevel = SP.e.ErrorLogLevel, xP.AllLogLevel = SP.e.AllLogLevel, xP.IsWindowObjectExist = sP.i, xP.PerformanceNoneLogLevel = 0, xP.PerformanceUserMarkLogLevel = 1, xP.PerformanceConsoleLogLevel = 2, xP._NativePerformanceCounterHandles = new Map, xP.StartPerformanceCounter = AP._StartPerformanceCounterDisabled, xP.EndPerformanceCounter = AP._EndPerformanceCounterDisabled;
+    class HP {
+      constructor(PP, JP, RP) {
+        let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.iterations = PP, this.index = AP - 1, this._done = !1, this._fn = JP, this._successCallback = RP
+      }
+      executeNext() {
+        this._done || (this.index + 1 < this.iterations ? (++this.index, this._fn(this)) : this.breakLoop())
+      }
+      breakLoop() {
+        this._done = !0, this._successCallback()
+      }
+      static Run(PP, JP, RP) {
+        const AP = new HP(PP, JP, RP, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
+        return AP.executeNext(), AP
+      }
+      static SyncAsyncForLoop(PP, JP, RP, AP, fP) {
+        let sP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        return HP.Run(Math.ceil(PP / JP), (AP => {
+          fP && fP() ? AP.breakLoop() : setTimeout((() => {
+            for (let sP = 0; sP < JP; ++sP) {
+              const SP = AP.index * JP + sP;
+              if (SP >= PP) break;
+              if (RP(SP), fP && fP()) {
+                AP.breakLoop();
+                break
+              }
+            }
+            AP.executeNext()
+          }), sP)
+        }), AP)
+      }
+    }
+    let ZP = !1;
+
+    function nP() {
+      ZP || (ZP = !0, xP.Mix = pP.n, xP.IsExponentOfTwo = pP.k, gP.b.FallbackTexture = "data:image/jpg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBmRXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAAExAAIAAAAQAAAATgAAAAAAAABgAAAAAQAAAGAAAAABcGFpbnQubmV0IDQuMC41AP/bAEMABAIDAwMCBAMDAwQEBAQFCQYFBQUFCwgIBgkNCw0NDQsMDA4QFBEODxMPDAwSGBITFRYXFxcOERkbGRYaFBYXFv/bAEMBBAQEBQUFCgYGChYPDA8WFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFv/AABEIAQABAAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APH6KKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76P//Z")
+    }
   }
 };
 Object.freeze(modules);
-for (const bb in modules) Object.freeze(modules[bb]);
+for (const PP in modules) Object.freeze(modules[PP]);
