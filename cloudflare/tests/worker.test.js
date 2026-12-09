@@ -253,9 +253,8 @@ test("entriesDiffNotification reports only actual data changes", () => {
       added: 0, removed: 0, idChanged: 0, entryFilesChanged: 0,
     },
   });
-  assert.equal(unchanged.title, "ブロック・アイテム変更なし");
-  assert.match(unchanged.description, /追加・削除・ID変更・プロパティ変更はありません/);
-  assert.match(unchanged.description, /ブロック・アイテムの追加・削除・ID変更・プロパティ変更はありません/);
+  // No-change extractions send nothing; only changed items are reported.
+  assert.equal(unchanged, null);
   const result = entriesDiffNotification({
     lastRunAt: "2026-11-18T01:00:00.000Z",
     lastDiff: {
@@ -264,7 +263,8 @@ test("entriesDiffNotification reports only actual data changes", () => {
     },
   });
   assert.equal(result.title, "エントリ・プロパティ更新");
-  assert.match(result.description, /追加 1 · 削除 0 · ID変更 3/);
+  assert.match(result.description, /追加 1 · ID変更 3/);
+  assert.doesNotMatch(result.description, /削除 0/);
   assert.match(result.description, /プロパティ変更 2ファイル/);
   assert.equal(result.signature, "2026-11-18T01:00:00.000Z");
   assert.equal(entriesDiffNotification({

@@ -85,26 +85,25 @@ export function entriesDiffNotification(updateState) {
   const idChanged = Math.max(0, Number(diff.idChanged) || 0);
   const propertyFiles = Math.max(0, Number(diff.entryFilesChanged) || 0);
   const hasChanges = added + removed + idChanged + propertyFiles > 0;
+  // Owner preference (2026-12-09): report only what changed. A no-change
+  // extraction sends no notification at all.
+  if (!hasChanges) return null;
   const hasRegistryChanges = added + removed + idChanged > 0;
-  const title = !hasChanges
-    ? "ブロック・アイテム変更なし"
-    : hasRegistryChanges
-      ? (propertyFiles ? "エントリ・プロパティ更新" : "エントリ更新")
-      : "プロパティ更新";
+  const title = hasRegistryChanges
+    ? (propertyFiles ? "エントリ・プロパティ更新" : "エントリ更新")
+    : "プロパティ更新";
   const lines = [
     Number.isFinite(Number(diff.prevCount)) && Number.isFinite(Number(diff.nextCount))
       ? "Entries: " + Number(diff.prevCount).toLocaleString("ja-JP") +
         " → " + Number(diff.nextCount).toLocaleString("ja-JP") + "件"
       : null,
   ];
-  if (!hasChanges) {
-    lines.push("ブロック・アイテムの追加・削除・ID変更・プロパティ変更はありません");
-  } else {
-    if (hasRegistryChanges) {
-      lines.push("追加 " + added + " · 削除 " + removed + " · ID変更 " + idChanged);
-    }
-    if (propertyFiles) lines.push("プロパティ変更 " + propertyFiles + "ファイル");
-  }
+  const changes = [];
+  if (added) changes.push("追加 " + added);
+  if (removed) changes.push("削除 " + removed);
+  if (idChanged) changes.push("ID変更 " + idChanged);
+  if (changes.length) lines.push(changes.join(" · "));
+  if (propertyFiles) lines.push("プロパティ変更 " + propertyFiles + "ファイル");
   const timestamp = Date.parse(updateState.lastRunAt);
   if (Number.isFinite(timestamp)) lines.push("抽出: " + formatDate(timestamp));
   return { signature: String(updateState.lastRunAt), title, description: lines.filter(Boolean).join("\n") };
