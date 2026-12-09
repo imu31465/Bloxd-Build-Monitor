@@ -1,492 +1,376 @@
 export const id = 162;
-export const ids = [162, 163, 168];
+export const ids = [162, 167];
 export const modules = {
-  8749: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      SHADER_PACK_PRESETS: () => GP,
-      isShaderPackPreset: () => lP,
-      loadShaderPackPreset: () => wP,
-      toStoredPreset: () => IP,
-      turnOffFailedPreset: () => jP,
-      withCurrentPreset: () => gP
+  9023: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      SHADER_PACK_PRESETS: () => Ut,
+      isShaderPackPreset: () => Gt,
+      loadShaderPackPreset: () => et,
+      toStoredPreset: () => kt,
+      turnOffFailedPreset: () => Tt,
+      withCurrentPreset: () => mt
     });
-    var AP = RP(8709),
-      fP = RP(8754),
-      sP = RP(5023),
-      SP = RP(1077);
-    const GP = ["low", "high", "ultra"];
+    var Lt = ht(8985),
+      Rt = ht(9026),
+      At = ht(5215),
+      bt = ht(1042);
+    const Ut = ["low", "high", "ultra"];
 
-    function lP(PP) {
-      return GP.includes(PP)
+    function Gt(tt) {
+      return Ut.includes(tt)
     }
-    async function wP(PP) {
+    async function et(tt) {
       const {
-        PRESET_SOURCES: JP
-      } = await RP.e(236).then((() => RP(36858)));
-      return (0, AP.h)(JP[PP])
+        PRESET_SOURCES: pt
+      } = await ht.e(242).then((() => ht(37170)));
+      return (0, Lt.i)(pt[tt])
     }
 
-    function IP(PP, JP, RP) {
+    function kt(tt, pt, ht) {
       return {
-        ...(0, fP.toStoredShaderPack)(PP, JP),
-        preset: RP
+        ...(0, Rt.toStoredShaderPack)(tt, pt),
+        preset: ht
       }
     }
-    async function gP(PP, JP) {
-      var RP;
-      if (!lP(PP.preset)) return PP;
-      let AP;
+    async function mt(tt, pt) {
+      var ht;
+      if (!Gt(tt.preset)) return tt;
+      let Lt;
       try {
-        AP = IP(await wP(PP.preset), null, PP.preset)
-      } catch (gP) {
-        return console.error(`Failed to load shader pack preset ${PP.preset}`, gP), PP
+        Lt = kt(await et(tt.preset), null, tt.preset)
+      } catch (mt) {
+        return console.error(`Failed to load shader pack preset ${tt.preset}`, mt), tt
       }
-      const sP = null === (RP = PP.validation) || void 0 === RP ? void 0 : RP.failedInGame,
-        GP = void 0 !== sP && (!0 === sP || sP.clientBuild !== (0, SP.e)());
-      return vP(PP, AP) && !GP ? PP : await (0, fP.replaceShaderPack)(PP, AP, JP) ? AP : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), PP)
+      const At = null === (ht = tt.validation) || void 0 === ht ? void 0 : ht.failedInGame,
+        Ut = void 0 !== At && (!0 === At || At.clientBuild !== (0, bt.h)());
+      return Ot(tt, Lt) && !Ut ? tt : await (0, Rt.replaceShaderPack)(tt, Lt, pt) ? Lt : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), tt)
     }
-    async function jP(PP) {
-      var JP;
-      const RP = await (0, sP.c)(!0);
-      lP(PP.preset) && (null === RP || void 0 === RP ? void 0 : RP.preset) === PP.preset && !0 === (null === (JP = RP.validation) || void 0 === JP ? void 0 : JP.ok) && vP(RP, PP) && await (0, fP.replaceShaderPack)(RP, {
-        ...RP,
+    async function Tt(tt) {
+      var pt;
+      const ht = await (0, At.d)(!0);
+      Gt(tt.preset) && (null === ht || void 0 === ht ? void 0 : ht.preset) === tt.preset && !0 === (null === (pt = ht.validation) || void 0 === pt ? void 0 : pt.ok) && Ot(ht, tt) && await (0, Rt.replaceShaderPack)(ht, {
+        ...ht,
         validation: {
-          ...RP.validation,
+          ...ht.validation,
           ok: !1,
           failedInGame: {
-            clientBuild: (0, SP.e)()
+            clientBuild: (0, bt.h)()
           }
         }
       }, null)
     }
 
-    function vP(PP, JP) {
-      const RP = Object.keys(PP.files);
-      return JSON.stringify(PP.manifest) === JSON.stringify(JP.manifest) && RP.length === Object.keys(JP.files).length && RP.every((RP => Object.hasOwn(JP.files, RP) && PP.files[RP] === JP.files[RP]))
+    function Ot(tt, pt) {
+      const ht = Object.keys(tt.files);
+      return JSON.stringify(tt.manifest) === JSON.stringify(pt.manifest) && ht.length === Object.keys(pt.files).length && ht.every((ht => Object.hasOwn(pt.files, ht) && tt.files[ht] === pt.files[ht]))
     }
   },
-  8709: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => wP,
-      h: () => IP
+  8985: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => et,
+      i: () => kt
     });
-    var AP = RP(5006),
-      fP = RP(5002),
-      sP = RP(5329);
-    const SP = 33554432,
-      GP = 1024,
-      lP = 65536;
-    async function wP(PP) {
-      const JP = (0, sP.r)(PP);
-      if (JP) {
-        if (JP.size > SP) throw new sP.e("shaderPack:loadZipTooBig", {
-          megabytes: String(SP / 1048576)
+    var Lt = ht(5210),
+      Rt = ht(5203),
+      At = ht(5549);
+    const bt = 33554432,
+      Ut = 1024,
+      Gt = 65536;
+    async function et(tt) {
+      const pt = (0, At.t)(tt);
+      if (pt) {
+        if (pt.size > bt) throw new At.c("shaderPack:loadZipTooBig", {
+          megabytes: String(bt / 1048576)
         });
-        return async function(PP) {
-          return gP((0, sP.i)(PP, GP).map((JP => ({
-            path: JP.path,
-            read: RP => (0, sP.o)(PP, JP, RP)
+        return async function(tt) {
+          return mt((0, At.k)(tt, Ut).map((pt => ({
+            path: pt.path,
+            read: ht => (0, At.s)(tt, pt, ht)
           }))))
-        }(new Uint8Array(await JP.arrayBuffer()))
+        }(new Uint8Array(await pt.arrayBuffer()))
       }
-      return gP(PP.map((PP => ({
-        path: (0, sP.l)(PP),
-        read: JP => async function(PP, JP) {
-          return PP.size > JP ? null : new Uint8Array(await PP.arrayBuffer())
-        }(PP, JP)
+      return mt(tt.map((tt => ({
+        path: (0, At.o)(tt),
+        read: pt => async function(tt, pt) {
+          return tt.size > pt ? null : new Uint8Array(await tt.arrayBuffer())
+        }(tt, pt)
       }))))
     }
-    async function IP(PP) {
-      return gP(Object.keys(PP).map((JP => {
-        const RP = (new TextEncoder).encode(PP[JP]);
+    async function kt(tt) {
+      return mt(Object.keys(tt).map((pt => {
+        const ht = (new TextEncoder).encode(tt[pt]);
         return {
-          path: JP,
-          read: async PP => RP.byteLength > PP ? null : RP
+          path: pt,
+          read: async tt => ht.byteLength > tt ? null : ht
         }
       })))
     }
-    async function gP(PP) {
-      const JP = function(PP) {
-          const JP = PP.length > 0 ? PP[0].path.indexOf("/") : -1;
-          if (-1 === JP) return PP;
-          const RP = PP[0].path.slice(0, JP + 1);
-          if (!PP.every((PP => PP.path.startsWith(RP)))) return PP;
-          return PP.map((PP => ({
-            ...PP,
-            path: PP.path.slice(RP.length)
+    async function mt(tt) {
+      const pt = function(tt) {
+          const pt = tt.length > 0 ? tt[0].path.indexOf("/") : -1;
+          if (-1 === pt) return tt;
+          const ht = tt[0].path.slice(0, pt + 1);
+          if (!tt.every((tt => tt.path.startsWith(ht)))) return tt;
+          return tt.map((tt => ({
+            ...tt,
+            path: tt.path.slice(ht.length)
           })))
-        }(PP.filter((PP => !(0, sP.f)(PP.path)))),
-        RP = JP.filter((PP => "pack.json" === PP.path.toLowerCase()));
-      if (0 === RP.length) throw new sP.e("shaderPack:loadNoManifest");
-      if (RP.length > 1) throw new sP.e("shaderPack:loadDuplicateManifest");
-      const SP = RP[0],
-        GP = await SP.read(lP);
-      if (null === GP) throw new sP.e("shaderPack:loadManifestTooBig", {
-        kilobytes: String(lP / 1024)
+        }(tt.filter((tt => !(0, At.g)(tt.path)))),
+        ht = pt.filter((tt => "pack.json" === tt.path.toLowerCase()));
+      if (0 === ht.length) throw new At.c("shaderPack:loadNoManifest");
+      if (ht.length > 1) throw new At.c("shaderPack:loadDuplicateManifest");
+      const bt = ht[0],
+        Ut = await bt.read(Gt);
+      if (null === Ut) throw new At.c("shaderPack:loadManifestTooBig", {
+        kilobytes: String(Gt / 1024)
       });
-      const wP = function(PP) {
-          let JP;
+      const et = function(tt) {
+          let pt;
           try {
-            JP = JSON.parse(PP)
-          } catch (wP) {
-            throw new sP.e("shaderPack:loadManifestNotJson", {
-              error: wP.message
+            pt = JSON.parse(tt)
+          } catch (et) {
+            throw new At.c("shaderPack:loadManifestNotJson", {
+              error: et.message
             }, {
-              cause: wP
+              cause: et
             })
           }
-          if ("object" !== typeof JP || null === JP || Array.isArray(JP)) throw new sP.e("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof pt || null === pt || Array.isArray(pt)) throw new At.c("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: RP,
-            name: AP,
-            author: SP,
-            description: GP,
-            keepCircleShadows: lP
-          } = JP;
-          if (void 0 === RP) throw new sP.e("shaderPack:loadNoApiVersion", {
-            version: String(fP.b)
+            apiVersion: ht,
+            name: Lt,
+            author: bt,
+            description: Ut,
+            keepCircleShadows: Gt
+          } = pt;
+          if (void 0 === ht) throw new At.c("shaderPack:loadNoApiVersion", {
+            version: String(Rt.b)
           });
-          if (!(0, fP.h)(RP)) throw new sP.e("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(RP),
-            version: String(fP.b)
+          if (!(0, Rt.h)(ht)) throw new At.c("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(ht),
+            version: String(Rt.b)
           });
-          if ("string" !== typeof AP || "" === AP.trim()) throw new sP.e("shaderPack:loadNoName");
-          if (void 0 !== SP && null !== SP && "string" !== typeof SP) throw new sP.e("shaderPack:loadAuthorNotString");
-          if (void 0 !== GP && null !== GP && "string" !== typeof GP) throw new sP.e("shaderPack:loadDescriptionNotString");
-          if (void 0 !== lP && "boolean" !== typeof lP) throw new sP.e("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof Lt || "" === Lt.trim()) throw new At.c("shaderPack:loadNoName");
+          if (void 0 !== bt && null !== bt && "string" !== typeof bt) throw new At.c("shaderPack:loadAuthorNotString");
+          if (void 0 !== Ut && null !== Ut && "string" !== typeof Ut) throw new At.c("shaderPack:loadDescriptionNotString");
+          if (void 0 !== Gt && "boolean" !== typeof Gt) throw new At.c("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: RP,
-            name: AP,
-            author: "string" === typeof SP ? SP : null,
-            description: "string" === typeof GP && "" !== GP.trim() ? GP : null,
-            keepCircleShadows: !0 === lP
+            apiVersion: ht,
+            name: Lt,
+            author: "string" === typeof bt ? bt : null,
+            description: "string" === typeof Ut && "" !== Ut.trim() ? Ut : null,
+            keepCircleShadows: !0 === Gt
           }
-        }(jP(GP, SP.path)),
-        IP = JP.filter((PP => PP.path.toLowerCase().endsWith(".wgsl"))).sort(((PP, JP) => (0, AP.n)(PP.path, JP.path)));
-      if (0 === IP.length) throw new sP.e("shaderPack:loadNoWgsl");
-      if (IP.length > AP.c) throw new sP.e("shaderPack:loadTooManyWgsl", {
-        count: String(AP.c)
+        }(Tt(Ut, bt.path)),
+        kt = pt.filter((tt => tt.path.toLowerCase().endsWith(".wgsl"))).sort(((tt, pt) => (0, Lt.p)(tt.path, pt.path)));
+      if (0 === kt.length) throw new At.c("shaderPack:loadNoWgsl");
+      if (kt.length > Lt.e) throw new At.c("shaderPack:loadTooManyWgsl", {
+        count: String(Lt.e)
       });
-      const gP = IP.find(((PP, JP) => JP > 0 && PP.path === IP[JP - 1].path));
-      if (gP) throw new sP.e("shaderPack:loadDuplicatePath", {
-        path: gP.path
+      const mt = kt.find(((tt, pt) => pt > 0 && tt.path === kt[pt - 1].path));
+      if (mt) throw new At.c("shaderPack:loadDuplicatePath", {
+        path: mt.path
       });
-      const vP = [];
-      let yP = AP.e;
-      for (const fP of IP) {
-        const PP = await fP.read(yP);
-        if (null === PP) throw new sP.e("shaderPack:loadSourceTooBig", {
-          kilobytes: String(AP.e / 1024)
+      const Ot = [];
+      let rt = Lt.h;
+      for (const Rt of kt) {
+        const tt = await Rt.read(rt);
+        if (null === tt) throw new At.c("shaderPack:loadSourceTooBig", {
+          kilobytes: String(Lt.h / 1024)
         });
-        yP -= PP.byteLength, vP.push({
-          path: fP.path,
-          source: jP(PP, fP.path)
+        rt -= tt.byteLength, Ot.push({
+          path: Rt.path,
+          source: Tt(tt, Rt.path)
         })
       }
       return {
-        manifest: wP,
-        files: vP
+        manifest: et,
+        files: Ot
       }
     }
 
-    function jP(PP, JP) {
+    function Tt(tt, pt) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(PP)
-      } catch (RP) {
-        throw new sP.e("shaderPack:loadNotUtf8", {
-          path: JP
+        }).decode(tt)
+      } catch (ht) {
+        throw new At.c("shaderPack:loadNotUtf8", {
+          path: pt
         }, {
-          cause: RP
+          cause: ht
         })
       }
     }
   },
-  8754: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      forgetOwnShaderPack: () => ZP,
-      forgetShaderPackActiveHint: () => XP,
-      isOtherApiVersion: () => WP,
-      isShaderPackActive: () => YP,
-      loadOwnShaderPack: () => HP,
-      pageShaderPackValidationVersion: () => mP,
-      reconcileStoredShaderPackHint: () => rP,
-      removeShaderPack: () => aP,
-      replaceShaderPack: () => DP,
-      restoreOwnShaderPack: () => LP,
-      saveShaderPack: () => pP,
-      saveShaderPackIfNone: () => nP,
-      shaderPackNeedsCheck: () => OP,
-      storedPackOutcome: () => iP,
-      storedShaderPackFiles: () => vP,
-      switchShaderPack: () => xP,
-      toStoredShaderPack: () => jP
+  9026: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      forgetOwnShaderPack: () => It,
+      forgetShaderPackActiveHint: () => Wt,
+      isOtherApiVersion: () => lt,
+      isShaderPackActive: () => Ct,
+      loadOwnShaderPack: () => ot,
+      pageShaderPackValidationVersion: () => Xt,
+      reconcileStoredShaderPackHint: () => dt,
+      removeShaderPack: () => Mt,
+      replaceShaderPack: () => Yt,
+      restoreOwnShaderPack: () => qt,
+      saveShaderPack: () => Kt,
+      saveShaderPackIfNone: () => Qt,
+      shaderPackNeedsCheck: () => st,
+      storedPackOutcome: () => jt,
+      storedShaderPackFiles: () => Ot,
+      switchShaderPack: () => it,
+      toStoredShaderPack: () => Tt
     });
-    var AP = RP(5006),
-      fP = RP(5002),
-      sP = RP(36),
-      SP = RP(1170),
-      GP = RP(5030),
-      lP = RP(5023),
-      wP = RP(5037);
-    const IP = "shaderPackOwn";
-    let gP = null;
+    var Lt = ht(5210),
+      Rt = ht(5203),
+      At = ht(39),
+      bt = ht(1104),
+      Ut = ht(5224),
+      Gt = ht(5215),
+      et = ht(5227);
+    const kt = "shaderPackOwn";
+    let mt = null;
 
-    function jP(PP, JP, RP) {
+    function Tt(tt, pt, ht) {
       return {
-        manifest: PP.manifest,
-        files: (0, AP.y)(PP.files),
-        validation: JP,
-        ...RP && {
-          listing: RP
+        manifest: tt.manifest,
+        files: (0, Lt.C)(tt.files),
+        validation: pt,
+        ...ht && {
+          listing: ht
         }
       }
     }
 
-    function vP(PP) {
-      return Object.keys(PP.files).map((JP => ({
-        path: JP,
-        source: PP.files[JP]
+    function Ot(tt) {
+      return Object.keys(tt.files).map((pt => ({
+        path: pt,
+        source: tt.files[pt]
       })))
     }
-    let yP = Promise.resolve();
+    let rt = Promise.resolve();
 
-    function zP(PP) {
-      const JP = yP.then(PP);
-      return yP = JP.catch((() => {})), JP
+    function ft(tt) {
+      const pt = rt.then(tt);
+      return rt = pt.catch((() => {})), pt
     }
 
-    function pP(PP, JP) {
-      return zP((async () => {
-        const RP = await TP(PP, JP);
-        return RP && void 0 === PP.preset && await sP.g.removeItem(IP), RP
+    function Kt(tt, pt) {
+      return ft((async () => {
+        const ht = await Bt(tt, pt);
+        return ht && void 0 === tt.preset && await At.f.removeItem(kt), ht
       }))
     }
 
-    function xP(PP, JP) {
-      return zP((async () => {
-        const RP = await (0, lP.c)(!0);
-        return !(null !== RP && void 0 === RP.preset && !await sP.g.setItem(IP, RP)) && (null === PP ? (await hP(), !0) : TP(PP, JP))
+    function it(tt, pt) {
+      return ft((async () => {
+        const ht = await (0, Gt.d)(!0);
+        return !(null !== ht && void 0 === ht.preset && !await At.f.setItem(kt, ht)) && (null === tt ? (await Dt(), !0) : Bt(tt, pt))
       }))
     }
 
-    function LP(PP) {
-      return zP((async () => {
-        var JP;
-        const RP = null !== (JP = await sP.g.getItem(IP)) && void 0 !== JP ? JP : null;
-        return null !== RP && await TP(RP, PP) ? (await sP.g.removeItem(IP), RP) : null
+    function qt(tt) {
+      return ft((async () => {
+        var pt;
+        const ht = null !== (pt = await At.f.getItem(kt)) && void 0 !== pt ? pt : null;
+        return null !== ht && await Bt(ht, tt) ? (await At.f.removeItem(kt), ht) : null
       }))
     }
-    async function HP() {
-      var PP;
-      return null !== (PP = await sP.g.getItem(IP)) && void 0 !== PP ? PP : null
+    async function ot() {
+      var tt;
+      return null !== (tt = await At.f.getItem(kt)) && void 0 !== tt ? tt : null
     }
 
-    function ZP() {
-      return zP((async () => {
-        await sP.g.removeItem(IP)
+    function It() {
+      return ft((async () => {
+        await At.f.removeItem(kt)
       }))
     }
 
-    function nP(PP, JP) {
-      return zP((async () => null === await (0, lP.c)(!0) && TP(PP, JP)))
+    function Qt(tt, pt) {
+      return ft((async () => null === await (0, Gt.d)(!0) && Bt(tt, pt)))
     }
 
-    function DP(PP, JP, RP) {
-      return zP((async () => JSON.stringify(await (0, lP.c)()) === JSON.stringify(PP) && (null === JP ? (await hP(), !0) : TP(JP, RP))))
+    function Yt(tt, pt, ht) {
+      return ft((async () => JSON.stringify(await (0, Gt.d)()) === JSON.stringify(tt) && (null === pt ? (await Dt(), !0) : Bt(pt, ht))))
     }
-    async function TP(PP, JP) {
-      const RP = await sP.g.setItem(lP.b, PP);
-      return RP && oP(PP, JP), RP
+    async function Bt(tt, pt) {
+      const ht = await At.f.setItem(Gt.b, tt);
+      return ht && ut(tt, pt), ht
     }
-    async function hP() {
-      await sP.g.removeItem(lP.b), sP.h.removeItem(SP.b)
-    }
-
-    function aP() {
-      return zP(hP)
+    async function Dt() {
+      await At.f.removeItem(Gt.b), At.g.removeItem(bt.e)
     }
 
-    function YP(PP, JP) {
-      return "active" === iP(PP, JP).kind
+    function Mt() {
+      return ft(Dt)
     }
 
-    function iP(PP, JP) {
-      var RP;
-      if (null === PP) return {
+    function Ct(tt, pt) {
+      return "active" === jt(tt, pt).kind
+    }
+
+    function jt(tt, pt) {
+      var ht;
+      if (null === tt) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (WP(PP)) return {
+      if (lt(tt)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (RP = PP.validation) || void 0 === RP ? void 0 : RP.ok) && (PP.validation.failedInGame || !PP.validation.fromRecheck)) return {
+      if (!1 === (null === (ht = tt.validation) || void 0 === ht ? void 0 : ht.ok) && (tt.validation.failedInGame || !tt.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === JP) return {
+      if (null === pt) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const AP = OP(PP, JP);
-      return !AP && PP.validation.ok ? {
+      const Lt = st(tt, pt);
+      return !Lt && tt.validation.ok ? {
         kind: "active"
-      } : void 0 !== PP.preset ? {
+      } : void 0 !== tt.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: AP ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: Lt ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function WP(PP) {
-      return !(0, fP.h)(PP.manifest.apiVersion)
+    function lt(tt) {
+      return !(0, Rt.h)(tt.manifest.apiVersion)
     }
 
-    function mP(PP) {
-      return gP ??= PP.pC((0, wP.shaderPackTextures)()), gP
+    function Xt(tt) {
+      return mt ??= tt.TE((0, et.shaderPackTextures)()), mt
     }
 
-    function OP(PP, JP) {
-      var RP;
-      return (null === (RP = PP.validation) || void 0 === RP ? void 0 : RP.headerVersion) !== mP(JP)
+    function st(tt, pt) {
+      var ht;
+      return (null === (ht = tt.validation) || void 0 === ht ? void 0 : ht.headerVersion) !== Xt(pt)
     }
 
-    function rP(PP) {
-      return zP((async () => {
-        oP(await (0, lP.c)(!0), PP)
+    function dt(tt) {
+      return ft((async () => {
+        ut(await (0, Gt.d)(!0), tt)
       }))
     }
 
-    function XP() {
-      return zP((async () => {
-        sP.h.removeItem(SP.b)
+    function Wt() {
+      return ft((async () => {
+        At.g.removeItem(bt.e)
       }))
     }
 
-    function oP(PP, JP) {
-      null !== PP && YP(PP, JP) && !(0, GP.shaderPackPresetTestStopsForcing)(PP) ? sP.h.setItem(SP.b, !0) : sP.h.removeItem(SP.b)
-    }
-  },
-  8746: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => IP,
-      e: () => vP,
-      f: () => gP
-    });
-    var AP = RP(8749),
-      fP = RP(8754),
-      sP = RP(5037),
-      SP = RP(5235),
-      GP = RP(814);
-    const lP = 100,
-      wP = ["Not implemented as constant expression", "invalid `switch` case selector value"];
-
-    function IP(PP) {
-      var JP;
-      const RP = null !== (JP = PP.warnings) && void 0 !== JP ? JP : [],
-        AP = PP.errors.length > 0 && 0 === PP.moreErrors && PP.errors.every((PP => null !== PP.file && wP.some((JP => PP.message.includes(JP))) && RP.some((JP => JP.file === PP.file && JP.line === PP.line))));
-      return AP ? {
-        forWarnings: AP,
-        errors: RP,
-        warnings: []
-      } : {
-        forWarnings: AP,
-        errors: PP.errors,
-        warnings: RP
-      }
-    }
-
-    function gP(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : yP();
-      return jP(PP, PP.gC(JP, (0, sP.shaderPackTextures)()), RP, AP)
-    }
-    async function jP(PP, JP, RP, AP) {
-      if (JP.errors.length > 0) return zP(PP, JP.errors, JP);
-      const fP = await async function(PP) {
-        try {
-          return PP ? await (0, GP.K)(PP) : null
-        } catch (JP) {
-          return console.error("Couldn't get a WebGPU adapter to validate the shader pack.", JP), null
-        }
-      }(AP);
-      if (!fP) return null;
-      if (RP && "blink" === (0, SP.d)()) return zP(PP, [], JP);
-      const sP = await async function(PP) {
-        try {
-          return await PP.requestDevice()
-        } catch (JP) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", JP), null
-        }
-      }(fP);
-      if (!sP) return null;
-      let lP = !1;
-      sP.lost.then((() => {
-        lP = !0
-      }));
-      try {
-        const RP = await Promise.all(JP.validationModules.map((JP => async function(PP, JP, RP) {
-          JP.pushErrorScope("validation");
-          const AP = JP.createShaderModule({
-              code: RP.code
-            }),
-            fP = JP.popErrorScope(),
-            {
-              messages: sP
-            } = await AP.getCompilationInfo(),
-            SP = sP.filter((PP => "error" === PP.type)).map((JP => PP.mapValidationMessage(RP, JP))),
-            GP = await fP;
-          GP && 0 === SP.length && SP.push({
-            file: null,
-            line: 0,
-            message: GP.message,
-            variants: [RP.key]
-          });
-          return SP
-        }(PP, sP, JP))));
-        return lP ? null : zP(PP, PP.MSP(RP.flat()), JP)
-      } catch (wP) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", wP), null
-      } finally {
-        sP.destroy()
-      }
-    }
-    async function vP(PP, JP) {
-      var RP, SP;
-      let GP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => JP.gC((0, fP.storedShaderPackFiles)(PP), (0, sP.shaderPackTextures)());
-      if (!(0, fP.shaderPackNeedsCheck)(PP, JP) || (0, fP.isOtherApiVersion)(PP) || null !== (RP = PP.validation) && void 0 !== RP && RP.failedInGame) return PP;
-      const lP = await jP(JP, GP(), (0, AP.isShaderPackPreset)(PP.preset), yP());
-      if (!lP) return PP;
-      const wP = !1 === (null === (SP = PP.validation) || void 0 === SP ? void 0 : SP.ok) && !PP.validation.fromRecheck,
-        IP = {
-          ...PP,
-          validation: wP ? lP : {
-            ...lP,
-            fromRecheck: !0
-          }
-        };
-      return await (0, fP.replaceShaderPack)(PP, IP, JP) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), IP
-    }
-
-    function yP() {
-      var PP;
-      return null !== (PP = navigator.gpu) && void 0 !== PP ? PP : null
-    }
-
-    function zP(PP, JP, RP) {
-      return {
-        headerVersion: (0, fP.pageShaderPackValidationVersion)(PP),
-        ok: 0 === JP.length,
-        errors: JP.slice(0, lP),
-        moreErrors: Math.max(0, JP.length - lP),
-        offInStrict: RP.offInStrict,
-        warnings: RP.warnings
-      }
+    function ut(tt, pt) {
+      null !== tt && Ct(tt, pt) && !(0, Ut.shaderPackPresetTestStopsForcing)(tt) ? At.g.setItem(bt.e, !0) : At.g.removeItem(bt.e)
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

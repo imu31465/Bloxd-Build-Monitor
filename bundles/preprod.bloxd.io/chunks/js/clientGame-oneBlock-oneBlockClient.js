@@ -1,348 +1,348 @@
 export const id = 27;
 export const ids = [27];
 export const modules = {
-  37305: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => lP,
-      h: () => wP,
-      l: () => IP,
-      o: () => gP,
-      r: () => jP,
-      s: () => HP
+  37614: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Gt,
+      f: () => et,
+      i: () => kt,
+      k: () => mt,
+      o: () => Tt,
+      r: () => ot
     });
-    var AP = RP(71),
-      fP = RP(4486),
-      sP = RP(4003),
-      SP = RP(23),
-      GP = RP(5817);
-    const lP = 8,
-      wP = "InGameHeaderContainer",
-      IP = "TopRightElements",
-      gP = "TopRightAlerts";
+    var Lt = ht(64),
+      Rt = ht(4547),
+      At = ht(4079),
+      bt = ht(26),
+      Ut = ht(6046);
+    const Gt = 8,
+      et = "InGameHeaderContainer",
+      kt = "TopRightElements",
+      mt = "TopRightAlerts";
 
-    function jP(PP) {
-      const [JP] = (0, fP.d)(), [RP, sP] = (0, AP.useState)(!1);
-      return (0, AP.useLayoutEffect)((() => {
-        if (!PP) return;
-        const JP = document.querySelector(`.${wP}`),
-          RP = document.querySelector(`.${IP}`),
-          AP = () => {
-            const AP = PP.getBoundingClientRect(),
-              fP = JP ? JP.getBoundingClientRect().right : 0,
-              SP = RP ? RP.getBoundingClientRect().left : window.innerWidth,
-              GP = AP.left < fP + lP,
-              wP = AP.right > SP - lP;
-            sP(GP || wP)
+    function Tt(tt) {
+      const [pt] = (0, Rt.c)(), [ht, At] = (0, Lt.useState)(!1);
+      return (0, Lt.useLayoutEffect)((() => {
+        if (!tt) return;
+        const pt = document.querySelector(`.${et}`),
+          ht = document.querySelector(`.${kt}`),
+          Lt = () => {
+            const Lt = tt.getBoundingClientRect(),
+              Rt = pt ? pt.getBoundingClientRect().right : 0,
+              bt = ht ? ht.getBoundingClientRect().left : window.innerWidth,
+              Ut = Lt.left < Rt + Gt,
+              et = Lt.right > bt - Gt;
+            At(Ut || et)
           };
-        AP();
-        const fP = new ResizeObserver(AP);
-        return fP.observe(PP), JP && fP.observe(JP), RP && fP.observe(RP), () => {
-          fP.disconnect()
+        Lt();
+        const Rt = new ResizeObserver(Lt);
+        return Rt.observe(tt), pt && Rt.observe(pt), ht && Rt.observe(ht), () => {
+          Rt.disconnect()
         }
-      }), [PP, JP]), RP
+      }), [tt, pt]), ht
     }
-    const vP = `.InGameUi .${wP}`,
-      yP = [vP, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      zP = `.InGameUi .${IP}`,
-      pP = `${zP} .${GP.c}`,
-      xP = 1e3,
-      LP = {
+    const Ot = `.InGameUi .${et}`,
+      rt = [Ot, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      ft = `.InGameUi .${kt}`,
+      Kt = `${ft} .${Ut.c}`,
+      it = 1e3,
+      qt = {
         top: null,
         bottom: null,
         belowToasts: null
       };
 
-    function HP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PP,
-        RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        fP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [GP, wP] = (0, AP.useState)(LP), IP = (0, AP.useRef)(null);
-      return (0, AP.useLayoutEffect)((() => {
-        if (!PP) return;
-        const AP = new ResizeObserver((() => {
-          ZP()
+    function ot(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tt,
+        ht = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        Rt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [Ut, et] = (0, Lt.useState)(qt), kt = (0, Lt.useRef)(null);
+      return (0, Lt.useLayoutEffect)((() => {
+        if (!tt) return;
+        const Lt = new ResizeObserver((() => {
+          It()
         }));
-        AP.observe(PP), JP && JP !== PP && AP.observe(JP);
-        let GP = [],
-          jP = null;
+        Lt.observe(tt), pt && pt !== tt && Lt.observe(pt);
+        let Ut = [],
+          Tt = null;
 
-        function LP(PP, JP, RP) {
-          wP((AP => AP.top === PP && AP.bottom === JP && AP.belowToasts === RP ? AP : {
-            top: PP,
-            bottom: JP,
-            belowToasts: RP
+        function qt(tt, pt, ht) {
+          et((Lt => Lt.top === tt && Lt.bottom === pt && Lt.belowToasts === ht ? Lt : {
+            top: tt,
+            bottom: pt,
+            belowToasts: ht
           }))
         }
 
-        function HP(PP) {
-          var RP, AP;
-          const fP = null !== (RP = null === JP || void 0 === JP || null === (AP = JP.offsetParent) || void 0 === AP ? void 0 : AP.getBoundingClientRect().top) && void 0 !== RP ? RP : 0;
-          return Math.ceil(PP + lP / 2) - Math.round(fP)
+        function ot(tt) {
+          var ht, Lt;
+          const Rt = null !== (ht = null === pt || void 0 === pt || null === (Lt = pt.offsetParent) || void 0 === Lt ? void 0 : Lt.getBoundingClientRect().top) && void 0 !== ht ? ht : 0;
+          return Math.ceil(tt + Gt / 2) - Math.round(Rt)
         }
 
-        function ZP() {
-          var JP;
-          const sP = PP.getBoundingClientRect(),
-            SP = Math.ceil(sP.bottom),
-            wP = function() {
-              var PP, JP;
-              const RP = yP.map((PP => document.querySelector(PP))).filter((PP => null !== PP));
-              jP = fP ? document.querySelector(pP) : null;
-              const sP = null === (PP = jP) || void 0 === PP ? void 0 : PP.closest(zP),
-                SP = null === (JP = jP) || void 0 === JP ? void 0 : JP.closest(`.${gP}`),
-                lP = jP && sP && SP ? [...RP, jP, sP, SP] : RP;
-              for (const fP of lP) GP.includes(fP) || AP.observe(fP);
-              for (const fP of GP) lP.includes(fP) || AP.unobserve(fP);
-              return GP = lP, RP
+        function It() {
+          var pt;
+          const At = tt.getBoundingClientRect(),
+            bt = Math.ceil(At.bottom),
+            et = function() {
+              var tt, pt;
+              const ht = rt.map((tt => document.querySelector(tt))).filter((tt => null !== tt));
+              Tt = Rt ? document.querySelector(Kt) : null;
+              const At = null === (tt = Tt) || void 0 === tt ? void 0 : tt.closest(ft),
+                bt = null === (pt = Tt) || void 0 === pt ? void 0 : pt.closest(`.${mt}`),
+                Gt = Tt && At && bt ? [...ht, Tt, At, bt] : ht;
+              for (const Rt of Gt) Ut.includes(Rt) || Lt.observe(Rt);
+              for (const Rt of Ut) Gt.includes(Rt) || Lt.unobserve(Rt);
+              return Ut = Gt, ht
             }(),
-            IP = function(PP) {
-              if (!jP) return null;
-              const JP = jP.getBoundingClientRect();
-              return JP.height <= 0 ? null : Array.from(jP.querySelectorAll(".NotificationToast")).some((JP => {
-                const RP = JP.getBoundingClientRect();
-                return RP.width > 0 && PP.left < RP.right + lP && PP.right > RP.left - lP
-              })) ? HP(JP.bottom) : null
-            }(sP),
-            xP = wP.filter((PP => {
-              const JP = PP.getBoundingClientRect();
-              return JP.width > 0 && JP.height > 0 && sP.left < JP.right + lP && sP.right > JP.left - lP
+            kt = function(tt) {
+              if (!Tt) return null;
+              const pt = Tt.getBoundingClientRect();
+              return pt.height <= 0 ? null : Array.from(Tt.querySelectorAll(".NotificationToast")).some((pt => {
+                const ht = pt.getBoundingClientRect();
+                return ht.width > 0 && tt.left < ht.right + Gt && tt.right > ht.left - Gt
+              })) ? ot(pt.bottom) : null
+            }(At),
+            it = et.filter((tt => {
+              const pt = tt.getBoundingClientRect();
+              return pt.width > 0 && pt.height > 0 && At.left < pt.right + Gt && At.right > pt.left - Gt
             }));
-          if (0 === xP.length && !RP) return void LP(null, SP, IP);
-          const ZP = wP.find((PP => PP.matches(vP)));
-          LP(HP(Math.max(null !== (JP = null === ZP || void 0 === ZP ? void 0 : ZP.getBoundingClientRect().bottom) && void 0 !== JP ? JP : 0, ...xP.map((PP => PP.getBoundingClientRect().bottom)))), SP, IP)
+          if (0 === it.length && !ht) return void qt(null, bt, kt);
+          const It = et.find((tt => tt.matches(Ot)));
+          qt(ot(Math.max(null !== (pt = null === It || void 0 === It ? void 0 : It.getBoundingClientRect().bottom) && void 0 !== pt ? pt : 0, ...it.map((tt => tt.getBoundingClientRect().bottom)))), bt, kt)
         }
-        IP.current = ZP;
-        const nP = setInterval(ZP, xP);
-        ZP(), window.addEventListener("resize", ZP);
-        const DP = (0, SP.o)(sP.f, ZP);
+        kt.current = It;
+        const Qt = setInterval(It, it);
+        It(), window.addEventListener("resize", It);
+        const Yt = (0, bt.o)(At.f, It);
         return () => {
-          IP.current = null, AP.disconnect(), clearInterval(nP), window.removeEventListener("resize", ZP), DP()
+          kt.current = null, Lt.disconnect(), clearInterval(Qt), window.removeEventListener("resize", It), Yt()
         }
-      }), [PP, JP, RP, fP]), (0, AP.useLayoutEffect)((() => {
-        var PP;
-        null === (PP = IP.current) || void 0 === PP || PP.call(IP)
-      }), [GP.top, GP.belowToasts]), GP
+      }), [tt, pt, ht, Rt]), (0, Lt.useLayoutEffect)((() => {
+        var tt;
+        null === (tt = kt.current) || void 0 === tt || tt.call(kt)
+      }), [Ut.top, Ut.belowToasts]), Ut
     }
   },
-  42461: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => lP,
-      f: () => SP,
-      i: () => GP,
-      k: () => wP,
-      m: () => gP,
-      o: () => jP,
-      r: () => IP
+  42736: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Gt,
+      f: () => bt,
+      g: () => Ut,
+      h: () => et,
+      j: () => mt,
+      m: () => Tt,
+      o: () => kt
     });
-    const AP = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      fP = [0, 1, 2, 0, 2, 3],
-      sP = [4, 5];
+    const Lt = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      Rt = [0, 1, 2, 0, 2, 3],
+      At = [4, 5];
 
-    function SP(PP, JP, RP, AP, fP) {
-      for (let SP = 0; SP < 6; SP++) sP.includes(SP) === fP && vP(PP, JP, RP, AP, SP)
+    function bt(tt, pt, ht, Lt, Rt) {
+      for (let bt = 0; bt < 6; bt++) At.includes(bt) === Rt && Ot(tt, pt, ht, Lt, bt)
     }
 
-    function GP(PP, JP, RP, AP) {
-      for (let fP = 0; fP < 6; fP++) vP(PP, JP, RP, AP, fP)
+    function Ut(tt, pt, ht, Lt) {
+      for (let Rt = 0; Rt < 6; Rt++) Ot(tt, pt, ht, Lt, Rt)
     }
 
-    function lP(PP, JP, RP, AP, fP) {
-      for (let sP = 0; sP < 3; sP++) {
-        const [SP, lP] = [(sP + 1) % 3, (sP + 2) % 3];
-        for (const wP of [-1, 1])
-          for (const IP of [-1, 1]) {
-            const gP = [RP[0], RP[1], RP[2]];
-            gP[SP] += wP * AP[SP] / 2, gP[lP] += IP * AP[lP] / 2;
-            const jP = [fP, fP, fP];
-            jP[sP] = AP[sP] + fP, GP(PP, JP, gP, jP)
+    function Gt(tt, pt, ht, Lt, Rt) {
+      for (let At = 0; At < 3; At++) {
+        const [bt, Gt] = [(At + 1) % 3, (At + 2) % 3];
+        for (const et of [-1, 1])
+          for (const kt of [-1, 1]) {
+            const mt = [ht[0], ht[1], ht[2]];
+            mt[bt] += et * Lt[bt] / 2, mt[Gt] += kt * Lt[Gt] / 2;
+            const Tt = [Rt, Rt, Rt];
+            Tt[At] = Lt[At] + Rt, Ut(tt, pt, mt, Tt)
           }
       }
     }
 
-    function wP(PP, JP, RP, sP, SP) {
-      for (let GP = 0; GP < 6; GP++)
-        for (const lP of [0, 1]) {
-          const [wP, IP, gP] = [lP + 2, lP + 1, (lP + 3) % 4], jP = PP.length / 3;
-          for (const [JP, fP] of [
-              [lP, IP],
-              [wP, IP],
-              [wP, gP],
-              [lP, gP]
+    function et(tt, pt, ht, At, bt) {
+      for (let Ut = 0; Ut < 6; Ut++)
+        for (const Gt of [0, 1]) {
+          const [et, kt, mt] = [Gt + 2, Gt + 1, (Gt + 3) % 4], Tt = tt.length / 3;
+          for (const [pt, Rt] of [
+              [Gt, kt],
+              [et, kt],
+              [et, mt],
+              [Gt, mt]
             ])
-            for (let lP = 0; lP < 3; lP++) {
-              const wP = AP[3 * (4 * GP + JP) + lP],
-                IP = AP[3 * (4 * GP + fP) + lP];
-              PP.push((wP + (IP - wP) * SP) * sP / 2 + RP[lP])
+            for (let Gt = 0; Gt < 3; Gt++) {
+              const et = Lt[3 * (4 * Ut + pt) + Gt],
+                kt = Lt[3 * (4 * Ut + Rt) + Gt];
+              tt.push((et + (kt - et) * bt) * At / 2 + ht[Gt])
             }
-          for (const PP of fP) JP.push(jP + PP)
+          for (const tt of Rt) pt.push(Tt + tt)
         }
     }
 
-    function IP(PP, JP, RP) {
-      const AP = [JP[0] - PP[0], JP[1] - PP[1], JP[2] - PP[2]],
-        fP = [(PP[0] + JP[0]) / 2, (PP[1] + JP[1]) / 2, (PP[2] + JP[2]) / 2],
-        sP = [];
-      for (let SP = 0; SP < 3; SP++) {
-        const GP = (SP + 1) % 3,
-          lP = (SP + 2) % 3;
-        for (const wP of [PP[GP], JP[GP]])
-          for (const IP of [PP[lP], JP[lP]]) {
-            const PP = [0, 0, 0],
-              JP = [RP, RP, RP];
-            PP[SP] = fP[SP], JP[SP] = AP[SP] + RP, PP[GP] = wP, PP[lP] = IP, sP.push([PP, JP])
+    function kt(tt, pt, ht) {
+      const Lt = [pt[0] - tt[0], pt[1] - tt[1], pt[2] - tt[2]],
+        Rt = [(tt[0] + pt[0]) / 2, (tt[1] + pt[1]) / 2, (tt[2] + pt[2]) / 2],
+        At = [];
+      for (let bt = 0; bt < 3; bt++) {
+        const Ut = (bt + 1) % 3,
+          Gt = (bt + 2) % 3;
+        for (const et of [tt[Ut], pt[Ut]])
+          for (const kt of [tt[Gt], pt[Gt]]) {
+            const tt = [0, 0, 0],
+              pt = [ht, ht, ht];
+            tt[bt] = Rt[bt], pt[bt] = Lt[bt] + ht, tt[Ut] = et, tt[Gt] = kt, At.push([tt, pt])
           }
       }
-      return sP
+      return At
     }
 
-    function gP(PP, JP, RP) {
-      const AP = JP[0][0],
-        fP = [],
-        sP = [];
-      for (const [SP, lP] of JP) GP(fP, sP, [SP[0] - AP[0], SP[1] - AP[1], SP[2] - AP[2]], lP);
-      return PP.createGameMesh({
-        positions: fP,
-        indices: sP
-      }, RP, AP)
+    function mt(tt, pt, ht) {
+      const Lt = pt[0][0],
+        Rt = [],
+        At = [];
+      for (const [bt, Gt] of pt) Ut(Rt, At, [bt[0] - Lt[0], bt[1] - Lt[1], bt[2] - Lt[2]], Gt);
+      return tt.createGameMesh({
+        positions: Rt,
+        indices: At
+      }, ht, Lt)
     }
 
-    function jP(PP, JP, RP, AP) {
-      const fP = [],
-        sP = [];
-      for (const [SP, lP, wP, IP, gP, jP] of JP) GP(fP, sP, [IP + .5, gP + .5, jP + .5], [SP, lP, wP]);
-      return PP.createGameMesh({
-        positions: fP,
-        indices: sP
-      }, RP, AP)
+    function Tt(tt, pt, ht, Lt) {
+      const Rt = [],
+        At = [];
+      for (const [bt, Gt, et, kt, mt, Tt] of pt) Ut(Rt, At, [kt + .5, mt + .5, Tt + .5], [bt, Gt, et]);
+      return tt.createGameMesh({
+        positions: Rt,
+        indices: At
+      }, ht, Lt)
     }
 
-    function vP(PP, JP, RP, sP, SP) {
-      let [GP, lP, wP] = RP, [IP, gP, jP] = sP;
-      const vP = PP.length / 3;
-      for (let fP = 4 * SP; fP < 4 * SP + 4; fP++) PP.push(AP[3 * fP] * IP / 2 + GP, AP[3 * fP + 1] * gP / 2 + lP, AP[3 * fP + 2] * jP / 2 + wP);
-      for (const AP of fP) JP.push(vP + AP)
+    function Ot(tt, pt, ht, At, bt) {
+      let [Ut, Gt, et] = ht, [kt, mt, Tt] = At;
+      const Ot = tt.length / 3;
+      for (let Rt = 4 * bt; Rt < 4 * bt + 4; Rt++) tt.push(Lt[3 * Rt] * kt / 2 + Ut, Lt[3 * Rt + 1] * mt / 2 + Gt, Lt[3 * Rt + 2] * Tt / 2 + et);
+      for (const Lt of Rt) pt.push(Ot + Lt)
     }
   },
-  43694: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => NP
+  44007: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      default: () => Pt
     });
-    var AP = RP(71),
-      fP = RP(3902),
-      sP = RP(43696);
-    const SP = [1, .62, .05],
-      GP = [.35, .45, .55, .65, .55, .45].map((PP => ({
+    var Lt = ht(64),
+      Rt = ht(3981),
+      At = ht(44010);
+    const bt = [1, .62, .05],
+      Ut = [.35, .45, .55, .65, .55, .45].map((tt => ({
         size: .85,
-        alpha: PP,
+        alpha: tt,
         crossed: !1
       })));
-    class lP {
-      constructor(PP) {
-        this.api = PP, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new sP.r(PP)
+    class Gt {
+      constructor(tt) {
+        this.api = tt, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new At.n(tt)
       }
-      Xg(PP) {
-        this.cells = PP, this.shown = "", 0 === PP.length && this.meshes.dispose()
+      dm(tt) {
+        this.cells = tt, this.shown = "", 0 === tt.length && this.meshes.dispose()
       }
-      afterRender(PP) {
+      afterRender(tt) {
         if (0 === this.cells.length) return;
-        this.pulseMs += PP;
-        const JP = GP[Math.floor(this.pulseMs / 160) % GP.length],
-          RP = new sP.n,
-          AP = [];
-        for (let sP = 0; sP < this.cells.length; sP += 3) {
-          const [PP, fP, GP] = [this.cells[sP], this.cells[sP + 1], this.cells[sP + 2]];
-          this.api.isBlockInLoadedChunk(PP, fP, GP) && 0 === this.api.getBlockId(PP, fP, GP) && (RP.add(PP, fP, GP, SP, JP), AP.push(PP, fP, GP))
+        this.pulseMs += tt;
+        const pt = Ut[Math.floor(this.pulseMs / 160) % Ut.length],
+          ht = new At.k,
+          Lt = [];
+        for (let At = 0; At < this.cells.length; At += 3) {
+          const [tt, Rt, Ut] = [this.cells[At], this.cells[At + 1], this.cells[At + 2]];
+          this.api.isBlockInLoadedChunk(tt, Rt, Ut) && 0 === this.api.getBlockId(tt, Rt, Ut) && (ht.add(tt, Rt, Ut, bt, pt), Lt.push(tt, Rt, Ut))
         }
-        const fP = `${GP.indexOf(JP)}|${AP.join(",")}`;
-        fP !== this.shown && (this.shown = fP, this.meshes.show(RP.toArray()))
+        const Rt = `${Ut.indexOf(pt)}|${Lt.join(",")}`;
+        Rt !== this.shown && (this.shown = Rt, this.meshes.show(ht.toArray()))
       }
       dispose() {
         this.meshes.dispose(), this.cells = []
       }
     }
-    var wP = RP(23),
-      IP = RP(42437);
-    const gP = "obQuestCardChanged",
-      jP = "obBlockPop",
-      vP = "obPhaseParty";
-    class yP {
-      constructor(PP) {
-        this.getOneBlockPos = PP, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
+    var et = ht(26),
+      kt = ht(42711);
+    const mt = "obQuestCardChanged",
+      Tt = "obBlockPop",
+      Ot = "obPhaseParty";
+    class rt {
+      constructor(tt) {
+        this.getOneBlockPos = tt, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
       }
       getCard() {
         return this.card
       }
-      receiveCard(PP) {
-        null === this.holdTimeout ? (this.card = PP, wP.m.lg(gP, PP, !0), "task" === PP[0] && PP[4] && (this.holdTimeout = setTimeout((() => {
+      receiveCard(tt) {
+        null === this.holdTimeout ? (this.card = tt, et.m.bm(mt, tt, !0), "task" === tt[0] && tt[4] && (this.holdTimeout = setTimeout((() => {
           this.holdTimeout = null;
-          const PP = this.pending;
-          this.pending = null, null !== PP && this.receiveCard(PP)
-        }), 1e3))) : this.pending = PP
+          const tt = this.pending;
+          this.pending = null, null !== tt && this.receiveCard(tt)
+        }), 1e3))) : this.pending = tt
       }
       dispose() {
         null !== this.holdTimeout && (clearTimeout(this.holdTimeout), this.holdTimeout = null), this.pending = null
       }
-      receivePop(PP) {
-        wP.m.lg(jP, PP, !0)
+      receivePop(tt) {
+        et.m.bm(Tt, tt, !0)
       }
-      receiveParty(PP) {
-        wP.m.lg(vP, PP, !0)
+      receiveParty(tt) {
+        et.m.bm(Ot, tt, !0)
       }
-      setPointer(PP) {
-        this.pointer = PP
+      setPointer(tt) {
+        this.pointer = tt
       }
-      afterRender(PP) {
-        const JP = this.pointer;
-        if (null === JP) return;
-        const RP = this.getOneBlockPos(),
-          AP = null === RP ? null : PP.projectWorldPosToViewport([RP[0] + .5, RP[1] + 1.9, RP[2] + .5]),
-          fP = null !== AP && AP.x >= 0 && AP.x <= 100 && AP.y >= 0 && AP.y <= 100;
-        (0, IP.e)(JP, !fP), fP && (0, IP.b)(JP, Math.round(100 * AP.x) / 100, Math.round(100 * AP.y) / 100)
+      afterRender(tt) {
+        const pt = this.pointer;
+        if (null === pt) return;
+        const ht = this.getOneBlockPos(),
+          Lt = null === ht ? null : tt.projectWorldPosToViewport([ht[0] + .5, ht[1] + 1.9, ht[2] + .5]),
+          Rt = null !== Lt && Lt.x >= 0 && Lt.x <= 100 && Lt.y >= 0 && Lt.y <= 100;
+        (0, kt.f)(pt, !Rt), Rt && (0, kt.d)(pt, Math.round(100 * Lt.x) / 100, Math.round(100 * Lt.y) / 100)
       }
     }
-    var zP = RP(2537),
-      pP = RP(1781),
-      xP = RP(1442),
-      LP = RP(1536);
-    let HP = 1;
+    var ft = ht(2509),
+      Kt = ht(1760),
+      it = ht(1418),
+      qt = ht(1504);
+    let ot = 1;
 
-    function ZP() {
-      const [PP, JP] = (0, AP.useState)([]), [RP, fP] = (0, AP.useState)(null);
-      return (0, pP.h)(jP, (() => {
-        const PP = {
-          id: HP++,
+    function It() {
+      const [tt, pt] = (0, Lt.useState)([]), [ht, Rt] = (0, Lt.useState)(null);
+      return (0, Kt.e)(Tt, (() => {
+        const tt = {
+          id: ot++,
           driftRem: 6 * (Math.random() - .5)
         };
-        JP((JP => [...JP.slice(-4), PP])), setTimeout((() => {
-          JP((JP => JP.filter((JP => JP.id !== PP.id))))
+        pt((pt => [...pt.slice(-4), tt])), setTimeout((() => {
+          pt((pt => pt.filter((pt => pt.id !== tt.id))))
         }), 900)
-      })), (0, pP.h)(vP, (PP => {
-        fP({
-          id: HP++,
-          wire: PP
+      })), (0, Kt.e)(Ot, (tt => {
+        Rt({
+          id: ot++,
+          wire: tt
         })
-      })), (0, LP.jsxs)(LP.Fragment, {
-        children: [(0, LP.jsx)("div", {
+      })), (0, qt.jsxs)(qt.Fragment, {
+        children: [(0, qt.jsx)("div", {
           className: "OBBlockPops",
-          children: PP.map((PP => (0, LP.jsx)("div", {
+          children: tt.map((tt => (0, qt.jsx)("div", {
             className: "OBBlockPop",
             style: {
-              "--ob-pop-drift": `${PP.driftRem}rem`
+              "--ob-pop-drift": `${tt.driftRem}rem`
             },
-            children: (0, LP.jsx)("span", {
+            children: (0, qt.jsx)("span", {
               className: "OBBlockPopPlus",
               children: "+1"
             })
-          }, PP.id)))
-        }), null !== RP && (0, LP.jsx)(DP, {
-          wire: RP.wire,
+          }, tt.id)))
+        }), null !== ht && (0, qt.jsx)(Yt, {
+          wire: ht.wire,
           onDone: () => {
-            fP((PP => (null === PP || void 0 === PP ? void 0 : PP.id) === RP.id ? null : PP))
+            Rt((tt => (null === tt || void 0 === tt ? void 0 : tt.id) === ht.id ? null : tt))
           }
-        }, RP.id)]
+        }, ht.id)]
       })
     }
-    const nP = {
+    const Qt = {
       Forest: "oneblockGame:phaseForest",
       Plains: "oneblockGame:phasePlains",
       Hills: "oneblockGame:phaseHills",
@@ -364,74 +364,74 @@ export const modules = {
       Abyss: "oneblockGame:phaseAbyss"
     };
 
-    function DP(PP) {
+    function Yt(tt) {
       let {
-        wire: JP,
-        onDone: RP
-      } = PP;
+        wire: pt,
+        onDone: ht
+      } = tt;
       const {
-        t: fP
-      } = (0, xP.A)(), [sP, SP, GP, lP] = JP, wP = Object.hasOwn(nP, sP) ? fP(nP[sP]) : sP, IP = (0, AP.useRef)(RP);
-      return IP.current = RP, (0, AP.useEffect)((() => {
-        const PP = setTimeout((() => {
-          IP.current()
+        t: Rt
+      } = (0, it.A)(), [At, bt, Ut, Gt] = pt, et = Object.hasOwn(Qt, At) ? Rt(Qt[At]) : At, kt = (0, Lt.useRef)(ht);
+      return kt.current = ht, (0, Lt.useEffect)((() => {
+        const tt = setTimeout((() => {
+          kt.current()
         }), 5200);
         return () => {
-          clearTimeout(PP)
+          clearTimeout(tt)
         }
-      }), []), (0, LP.jsxs)("div", {
+      }), []), (0, qt.jsxs)("div", {
         className: "OBPhaseParty",
         role: "status",
-        children: [(0, LP.jsx)("div", {
+        children: [(0, qt.jsx)("div", {
           className: "OBPhasePartyConfetti",
           children: Array.from({
             length: 26
-          }, ((PP, JP) => (0, LP.jsx)("span", {
+          }, ((tt, pt) => (0, qt.jsx)("span", {
             style: {
-              "--ob-confetti-x": 37 * JP % 100 + "%",
-              "--ob-confetti-delay": JP % 7 * 90 + "ms",
-              "--ob-confetti-spin": "" + (JP % 2 === 0 ? 1 : -1)
+              "--ob-confetti-x": 37 * pt % 100 + "%",
+              "--ob-confetti-delay": pt % 7 * 90 + "ms",
+              "--ob-confetti-spin": "" + (pt % 2 === 0 ? 1 : -1)
             }
-          }, JP)))
-        }), (0, LP.jsxs)("div", {
+          }, pt)))
+        }), (0, qt.jsxs)("div", {
           className: "OBPhasePartyPanel",
           style: {
-            "--ob-phase-colour": SP
+            "--ob-phase-colour": bt
           },
-          children: [(0, LP.jsx)("div", {
+          children: [(0, qt.jsx)("div", {
             className: "OBPhasePartyTitle",
-            children: fP("oneblockGame:obPartyUnlocked", {
-              phase: wP
+            children: Rt("oneblockGame:obPartyUnlocked", {
+              phase: et
             })
-          }), GP.length > 0 && (0, LP.jsxs)("div", {
+          }), Ut.length > 0 && (0, qt.jsxs)("div", {
             className: "OBPhasePartyNew",
-            children: [(0, LP.jsx)("span", {
+            children: [(0, qt.jsx)("span", {
               className: "OBPhasePartyNewLabel",
-              children: fP("oneblockGame:obPartyNewBlocks")
-            }), GP.map((PP => (0, LP.jsx)("span", {
+              children: Rt("oneblockGame:obPartyNewBlocks")
+            }), Ut.map((tt => (0, qt.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, LP.jsx)(zP.d, {
-                itemName: PP,
+              children: (0, qt.jsx)(ft.e, {
+                itemName: tt,
                 amount: 1
               })
-            }, PP)))]
-          }), lP && (0, LP.jsxs)("div", {
+            }, tt)))]
+          }), Gt && (0, qt.jsxs)("div", {
             className: "OBPhasePartyGift",
-            children: [(0, LP.jsx)("span", {
+            children: [(0, qt.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, LP.jsx)(zP.d, {
+              children: (0, qt.jsx)(ft.e, {
                 itemName: "Chest",
                 amount: 1
               })
-            }), fP("oneblockGame:obPartyGift")]
+            }), Rt("oneblockGame:obPartyGift")]
           })]
         })]
       })
     }
-    var TP = RP(1337),
-      hP = RP.n(TP),
-      aP = RP(37305);
-    const YP = {
+    var Bt = ht(1330),
+      Dt = ht.n(Bt),
+      Mt = ht(37614);
+    const Ct = {
       mine_1: {
         icon: "Wood Pickaxe",
         key: "oneblockGame:obCardMineFirst",
@@ -469,145 +469,145 @@ export const modules = {
       }
     };
 
-    function iP(PP) {
+    function jt(tt) {
       let {
-        hud: JP
-      } = PP;
-      const RP = (0, pP.l)(gP, JP.getCard());
-      if ("none" === RP[0] || void 0 === YP[RP[1]]) return null;
-      const [, AP, fP, sP, SP, GP, lP, wP, IP, jP] = RP;
-      return (0, LP.jsxs)(LP.Fragment, {
-        children: [(0, LP.jsx)(WP, {
-          task: YP[AP],
-          progress: fP,
-          goal: sP,
-          completed: SP,
-          mineFirst: GP,
-          pickBlockKey: jP,
-          plains: "reach_plains" === AP ? null : {
-            blocksMined: lP,
-            plainsAt: wP
+        hud: pt
+      } = tt;
+      const ht = (0, Kt.i)(mt, pt.getCard());
+      if ("none" === ht[0] || void 0 === Ct[ht[1]]) return null;
+      const [, Lt, Rt, At, bt, Ut, Gt, et, kt, Tt] = ht;
+      return (0, qt.jsxs)(qt.Fragment, {
+        children: [(0, qt.jsx)(lt, {
+          task: Ct[Lt],
+          progress: Rt,
+          goal: At,
+          completed: bt,
+          mineFirst: Ut,
+          pickBlockKey: Tt,
+          plains: "reach_plains" === Lt ? null : {
+            blocksMined: Gt,
+            plainsAt: et
           },
-          touch: IP
-        }, AP), "mine_1" === AP && 0 === fP && !SP && (0, LP.jsx)(OP, {
-          hud: JP
+          touch: kt
+        }, Lt), "mine_1" === Lt && 0 === Rt && !bt && (0, qt.jsx)(st, {
+          hud: pt
         })]
       })
     }
 
-    function WP(PP) {
+    function lt(tt) {
       let {
-        task: JP,
-        progress: RP,
-        goal: fP,
-        completed: sP,
-        mineFirst: SP,
-        pickBlockKey: GP,
-        plains: lP,
-        touch: wP
-      } = PP;
+        task: pt,
+        progress: ht,
+        goal: Rt,
+        completed: At,
+        mineFirst: bt,
+        pickBlockKey: Ut,
+        plains: Gt,
+        touch: et
+      } = tt;
       const {
-        t: IP
-      } = (0, xP.A)(), [gP, jP] = (0, AP.useState)(null), vP = (0, aP.r)(gP);
-      let yP = IP(wP && JP.touchKey ? JP.touchKey : JP.key);
-      return null !== GP ? yP = IP("oneblockGame:obPickABlock", {
-        key: GP
-      }) : SP > 0 && (yP = IP("oneblockGame:obMineFirst", {
-        count: SP
-      })), (0, LP.jsx)("div", {
-        className: hP()("OBQuestCardContainer", {
-          Below: vP
+        t: kt
+      } = (0, it.A)(), [mt, Tt] = (0, Lt.useState)(null), Ot = (0, Mt.o)(mt);
+      let rt = kt(et && pt.touchKey ? pt.touchKey : pt.key);
+      return null !== Ut ? rt = kt("oneblockGame:obPickABlock", {
+        key: Ut
+      }) : bt > 0 && (rt = kt("oneblockGame:obMineFirst", {
+        count: bt
+      })), (0, qt.jsx)("div", {
+        className: Dt()("OBQuestCardContainer", {
+          Below: Ot
         }),
-        children: (0, LP.jsxs)("div", {
-          ref: jP,
-          className: hP()("OBQuestCard", {
-            Completed: sP,
-            Short: SP > 0 || null !== GP
+        children: (0, qt.jsxs)("div", {
+          ref: Tt,
+          className: Dt()("OBQuestCard", {
+            Completed: At,
+            Short: bt > 0 || null !== Ut
           }),
           role: "status",
-          children: [(0, LP.jsxs)("span", {
+          children: [(0, qt.jsxs)("span", {
             className: "OBQuestCardIcon",
-            children: [(0, LP.jsx)(zP.d, {
-              itemName: JP.icon,
+            children: [(0, qt.jsx)(ft.e, {
+              itemName: pt.icon,
               amount: 1
-            }), sP && (0, LP.jsx)("span", {
+            }), At && (0, qt.jsx)("span", {
               className: "OBQuestCardTick"
             })]
-          }), (0, LP.jsxs)("div", {
+          }), (0, qt.jsxs)("div", {
             className: "OBQuestCardBody",
-            children: [(0, LP.jsx)("div", {
+            children: [(0, qt.jsx)("div", {
               className: "OBQuestCardLine SmallTextBold",
-              children: yP
-            }), fP > 1 && (0, LP.jsx)(mP, {
+              children: rt
+            }), Rt > 1 && (0, qt.jsx)(Xt, {
               className: "OBQuestCardTaskBar",
-              progress: RP,
-              goal: fP
-            }), null !== lP && lP.blocksMined < lP.plainsAt && (0, LP.jsxs)("div", {
+              progress: ht,
+              goal: Rt
+            }), null !== Gt && Gt.blocksMined < Gt.plainsAt && (0, qt.jsxs)("div", {
               className: "OBQuestCardPlains",
-              children: [(0, LP.jsx)("span", {
+              children: [(0, qt.jsx)("span", {
                 className: "OBQuestCardPlainsLabel",
-                children: IP("oneblockGame:obCardPlainsIn", {
-                  count: lP.plainsAt - lP.blocksMined
+                children: kt("oneblockGame:obCardPlainsIn", {
+                  count: Gt.plainsAt - Gt.blocksMined
                 })
-              }), (0, LP.jsx)(mP, {
+              }), (0, qt.jsx)(Xt, {
                 className: "OBQuestCardPlainsBar",
-                progress: lP.blocksMined,
-                goal: lP.plainsAt,
+                progress: Gt.blocksMined,
+                goal: Gt.plainsAt,
                 hideCount: !0
               })]
             })]
-          }), sP && (0, LP.jsx)("span", {
+          }), At && (0, qt.jsx)("span", {
             className: "OBQuestCardBurst"
           })]
         })
       })
     }
 
-    function mP(PP) {
+    function Xt(tt) {
       let {
-        className: JP,
-        progress: RP,
-        goal: AP,
-        hideCount: fP = !1
-      } = PP;
-      const sP = Math.min(RP, AP);
-      return (0, LP.jsxs)("div", {
-        className: hP()("OBQuestCardBar", JP),
-        children: [(0, LP.jsx)("div", {
+        className: pt,
+        progress: ht,
+        goal: Lt,
+        hideCount: Rt = !1
+      } = tt;
+      const At = Math.min(ht, Lt);
+      return (0, qt.jsxs)("div", {
+        className: Dt()("OBQuestCardBar", pt),
+        children: [(0, qt.jsx)("div", {
           className: "OBQuestCardBarTrack",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": AP,
-          "aria-valuenow": sP,
-          children: (0, LP.jsx)("div", {
+          "aria-valuemax": Lt,
+          "aria-valuenow": At,
+          children: (0, qt.jsx)("div", {
             className: "OBQuestCardBarFill",
             style: {
-              transform: `scaleX(${AP>0?sP/AP:0})`
+              transform: `scaleX(${Lt>0?At/Lt:0})`
             }
           })
-        }), !fP && (0, LP.jsxs)("span", {
+        }), !Rt && (0, qt.jsxs)("span", {
           className: "OBQuestCardBarCount",
-          children: [sP, "/", AP]
+          children: [At, "/", Lt]
         })]
       })
     }
 
-    function OP(PP) {
+    function st(tt) {
       let {
-        hud: JP
-      } = PP;
-      return (0, LP.jsx)("div", {
-        ref: PP => {
-          JP.setPointer(PP)
+        hud: pt
+      } = tt;
+      return (0, qt.jsx)("div", {
+        ref: tt => {
+          pt.setPointer(tt)
         },
         className: "OBBlockPointer",
         hidden: !0,
-        children: (0, LP.jsx)("span", {
+        children: (0, qt.jsx)("span", {
           className: "OBBlockPointerArrow"
         })
       })
     }
-    const rP = {
+    const dt = {
       Maverick: "Portal Config",
       "Bling Bling": "Bank",
       Fred: "Farmer",
@@ -616,243 +616,243 @@ export const modules = {
       Gill: "Farmer's Guild",
       Wren: "Travelling Trader"
     };
-    const XP = 6400;
+    const Wt = 6400;
 
-    function oP(PP, JP) {
-      const RP = Math.ceil((PP - 3200) / XP);
-      if (RP !== Math.ceil((JP - 3200) / XP) || RP <= 0) return null;
-      const AP = RP * XP + 6;
-      return [AP, 10, AP]
+    function ut(tt, pt) {
+      const ht = Math.ceil((tt - 3200) / Wt);
+      if (ht !== Math.ceil((pt - 3200) / Wt) || ht <= 0) return null;
+      const Lt = ht * Wt + 6;
+      return [Lt, 10, Lt]
     }
-    const NP = function(PP, JP, RP, sP) {
-      let SP, {
-          localPlayerId: GP
-        } = sP,
-        wP = [],
-        IP = null,
-        gP = null;
-      const jP = new yP((() => {
-        const PP = SP.getPositionView(GP);
-        return null === PP ? null : oP(PP[0], PP[2])
+    const Pt = function(tt, pt, ht, At) {
+      let bt, {
+          localPlayerId: Ut
+        } = At,
+        et = [],
+        kt = null,
+        mt = null;
+      const Tt = new rt((() => {
+        const tt = bt.getPositionView(Ut);
+        return null === tt ? null : ut(tt[0], tt[2])
       }));
       return {
-        onCreate: PP => {
-          SP = PP, IP = new lP(SP), gP = (0, fP.R)((0, AP.createElement)(AP.Fragment, null, (0, AP.createElement)(iP, {
-            hud: jP
-          }), (0, AP.createElement)(ZP)))
+        onCreate: tt => {
+          bt = tt, kt = new Gt(bt), mt = (0, Rt.L)((0, Lt.createElement)(Lt.Fragment, null, (0, Lt.createElement)(jt, {
+            hud: Tt
+          }), (0, Lt.createElement)(It)))
         },
         onClose: () => {
-          var PP, JP;
-          null === (PP = gP) || void 0 === PP || PP(), jP.dispose(), null === (JP = IP) || void 0 === JP || JP.dispose(), IP = null
+          var tt, pt;
+          null === (tt = mt) || void 0 === tt || tt(), Tt.dispose(), null === (pt = kt) || void 0 === pt || pt.dispose(), kt = null
         },
-        onReceivedMessageFromServer: (PP, JP) => {
-          if ("oneBlockNextBlocks" === PP) wP = JP.blocks.map((PP => SP.blockNameToBlockId(PP)));
-          else if ("obQuestCard" === PP) jP.receiveCard(JP);
-          else if ("obGhostLedge" === PP) {
-            var RP;
-            null === (RP = IP) || void 0 === RP || RP.Xg(JP)
-          } else "obBlockPop" === PP ? jP.receivePop(JP) : "obPhaseParty" === PP && jP.receiveParty(JP)
+        onReceivedMessageFromServer: (tt, pt) => {
+          if ("oneBlockNextBlocks" === tt) et = pt.blocks.map((tt => bt.blockNameToBlockId(tt)));
+          else if ("obQuestCard" === tt) Tt.receiveCard(pt);
+          else if ("obGhostLedge" === tt) {
+            var ht;
+            null === (ht = kt) || void 0 === ht || ht.dm(pt)
+          } else "obBlockPop" === tt ? Tt.receivePop(pt) : "obPhaseParty" === tt && Tt.receiveParty(pt)
         },
-        onAfterRender: (PP, JP) => {
-          var RP;
-          null === (RP = IP) || void 0 === RP || RP.afterRender(PP), jP.afterRender(JP)
+        onAfterRender: (tt, pt) => {
+          var ht;
+          null === (ht = kt) || void 0 === ht || ht.afterRender(tt), Tt.afterRender(pt)
         },
-        cg: () => {
-          if (0 === wP.length) return;
-          const PP = SP.getPositionView(GP),
-            JP = oP(PP[0], PP[2]);
-          if (!JP) return;
-          const [RP, AP, fP] = JP;
-          if (SP.isBlockInLoadedChunk(RP, AP, fP) && 0 === SP.getBlockId(RP, AP, fP)) {
-            const PP = wP.shift();
-            SP.setBlockId(RP, AP, fP, PP)
+        Pm: () => {
+          if (0 === et.length) return;
+          const tt = bt.getPositionView(Ut),
+            pt = ut(tt[0], tt[2]);
+          if (!pt) return;
+          const [ht, Lt, Rt] = pt;
+          if (bt.isBlockInLoadedChunk(ht, Lt, Rt) && 0 === bt.getBlockId(ht, Lt, Rt)) {
+            const tt = et.shift();
+            bt.setBlockId(ht, Lt, Rt, tt)
           }
         },
-        onPlayerAltAction: (PP, JP, RP, AP, fP, sP) => {
-          ! function(PP, JP, RP, AP) {
-            if (!RP || "Mesh" !== PP.getEntityType(RP)) return !1;
-            const fP = rP[PP.getEntityName(RP)];
-            !!fP && PP.openShop(JP, AP, fP)
-          }(SP, PP, sP, !1)
+        onPlayerAltAction: (tt, pt, ht, Lt, Rt, At) => {
+          ! function(tt, pt, ht, Lt) {
+            if (!ht || "Mesh" !== tt.getEntityType(ht)) return !1;
+            const Rt = dt[tt.getEntityName(ht)];
+            !!Rt && tt.openShop(pt, Lt, Rt)
+          }(bt, tt, At, !1)
         }
       }
     }
   },
-  43696: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => GP,
-      g: () => lP,
-      k: () => SP,
-      n: () => wP,
-      r: () => IP
+  44010: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Ut,
+      f: () => Gt,
+      i: () => bt,
+      k: () => et,
+      n: () => kt
     });
-    var AP = RP(43702),
-      fP = RP(42461);
-    const sP = .35,
-      SP = {
+    var Lt = ht(44015),
+      Rt = ht(42736);
+    const At = .35,
+      bt = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      GP = {
+      Ut = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      lP = [.95, .2, .15];
-    class wP {
+      Gt = [.95, .2, .15];
+    class et {
       constructor() {
         this.groups = []
       }
-      add(PP, JP, RP, fP, sP) {
-        let SP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : AP.e;
-        for (const AP of this.groups)
-          if (jP(AP, fP, sP)) return AP.cells.push(PP, JP, RP), void AP.boxes.push(SP);
+      add(tt, pt, ht, Rt, At) {
+        let bt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Lt.c;
+        for (const Lt of this.groups)
+          if (Tt(Lt, Rt, At)) return Lt.cells.push(tt, pt, ht), void Lt.boxes.push(bt);
         this.groups.push({
-          rgb: fP,
-          look: sP,
-          cells: [PP, JP, RP],
-          boxes: [SP]
+          rgb: Rt,
+          look: At,
+          cells: [tt, pt, ht],
+          boxes: [bt]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class IP {
-      constructor(PP) {
-        this.api = PP, this.shown = []
+    class kt {
+      constructor(tt) {
+        this.api = tt, this.shown = []
       }
-      show(PP) {
-        const JP = [];
-        for (const RP of PP) {
-          const PP = this.shown.findIndex((PP => {
+      show(tt) {
+        const pt = [];
+        for (const ht of tt) {
+          const tt = this.shown.findIndex((tt => {
             let {
-              group: JP
-            } = PP;
-            return jP(JP, RP.rgb, RP.look) && vP(JP, RP)
-          })); - 1 === PP ? JP.push(this.build(RP)) : (JP.push(this.shown[PP]), this.shown.splice(PP, 1))
+              group: pt
+            } = tt;
+            return Tt(pt, ht.rgb, ht.look) && Ot(pt, ht)
+          })); - 1 === tt ? pt.push(this.build(ht)) : (pt.push(this.shown[tt]), this.shown.splice(tt, 1))
         }
-        this.dispose(), this.shown = JP
+        this.dispose(), this.shown = pt
       }
       dispose() {
         for (const {
-            meshes: PP
+            meshes: tt
           }
           of this.shown)
-          for (const JP of PP) this.api.disposeGameMesh(JP);
+          for (const pt of tt) this.api.disposeGameMesh(pt);
         this.shown = []
       }
-      build(PP) {
+      build(tt) {
         const {
-          rgb: JP,
-          look: RP,
-          boxes: AP
-        } = PP, SP = [JP[0] + (1 - JP[0]) * sP, JP[1] + (1 - JP[1]) * sP, JP[2] + (1 - JP[2]) * sP], GP = [this.buildMesh(PP.cells, JP, RP.alpha, ((PP, JP, fP, sP) => {
-          gP(PP, JP, fP, AP[sP], RP.size, !1)
-        })), this.buildMesh(PP.cells, SP, RP.alpha, ((PP, JP, fP, sP) => {
-          gP(PP, JP, fP, AP[sP], RP.size, !0)
+          rgb: pt,
+          look: ht,
+          boxes: Lt
+        } = tt, bt = [pt[0] + (1 - pt[0]) * At, pt[1] + (1 - pt[1]) * At, pt[2] + (1 - pt[2]) * At], Ut = [this.buildMesh(tt.cells, pt, ht.alpha, ((tt, pt, Rt, At) => {
+          mt(tt, pt, Rt, Lt[At], ht.size, !1)
+        })), this.buildMesh(tt.cells, bt, ht.alpha, ((tt, pt, Rt, At) => {
+          mt(tt, pt, Rt, Lt[At], ht.size, !0)
         }))];
-        return RP.crossed && GP.push(this.buildMesh(PP.cells, JP, .9, ((PP, JP, AP) => {
-          (0, fP.k)(PP, JP, AP, RP.size + .01, .12)
+        return ht.crossed && Ut.push(this.buildMesh(tt.cells, pt, .9, ((tt, pt, Lt) => {
+          (0, Rt.h)(tt, pt, Lt, ht.size + .01, .12)
         }))), {
-          group: PP,
-          meshes: GP
+          group: tt,
+          meshes: Ut
         }
       }
-      buildMesh(PP, JP, RP, AP) {
-        const fP = [PP[0], PP[1], PP[2]],
-          sP = [],
-          SP = [];
-        for (let GP = 0; GP < PP.length; GP += 3) AP(sP, SP, [PP[GP] - fP[0] + .5, PP[GP + 1] - fP[1] + .5, PP[GP + 2] - fP[2] + .5], GP / 3);
+      buildMesh(tt, pt, ht, Lt) {
+        const Rt = [tt[0], tt[1], tt[2]],
+          At = [],
+          bt = [];
+        for (let Ut = 0; Ut < tt.length; Ut += 3) Lt(At, bt, [tt[Ut] - Rt[0] + .5, tt[Ut + 1] - Rt[1] + .5, tt[Ut + 2] - Rt[2] + .5], Ut / 3);
         return this.api.createGameMesh({
-          positions: sP,
-          indices: SP
+          positions: At,
+          indices: bt
         }, {
-          rgb: [JP[0], JP[1], JP[2]],
-          alpha: RP
-        }, fP)
+          rgb: [pt[0], pt[1], pt[2]],
+          alpha: ht
+        }, Rt)
       }
     }
 
-    function gP(PP, JP, RP, AP, sP, SP) {
-      for (let GP = 0; GP < AP.length; GP += 6) {
-        const lP = [0, 0, 0],
-          wP = [0, 0, 0];
-        for (let PP = 0; PP < 3; PP++) lP[PP] = RP[PP] + ((AP[GP + PP] + AP[GP + PP + 3]) / 2 - .5) * sP, wP[PP] = (AP[GP + PP + 3] - AP[GP + PP]) * sP;
-        (0, fP.f)(PP, JP, lP, wP, SP)
+    function mt(tt, pt, ht, Lt, At, bt) {
+      for (let Ut = 0; Ut < Lt.length; Ut += 6) {
+        const Gt = [0, 0, 0],
+          et = [0, 0, 0];
+        for (let tt = 0; tt < 3; tt++) Gt[tt] = ht[tt] + ((Lt[Ut + tt] + Lt[Ut + tt + 3]) / 2 - .5) * At, et[tt] = (Lt[Ut + tt + 3] - Lt[Ut + tt]) * At;
+        (0, Rt.f)(tt, pt, Gt, et, bt)
       }
     }
 
-    function jP(PP, JP, RP) {
-      return PP.rgb[0] === JP[0] && PP.rgb[1] === JP[1] && PP.rgb[2] === JP[2] && PP.look === RP
+    function Tt(tt, pt, ht) {
+      return tt.rgb[0] === pt[0] && tt.rgb[1] === pt[1] && tt.rgb[2] === pt[2] && tt.look === ht
     }
 
-    function vP(PP, JP) {
-      if (PP.cells.length !== JP.cells.length) return !1;
-      for (let RP = 0; RP < PP.cells.length; RP++)
-        if (PP.cells[RP] !== JP.cells[RP]) return !1;
-      return PP.boxes.every(((PP, RP) => PP === JP.boxes[RP]))
+    function Ot(tt, pt) {
+      if (tt.cells.length !== pt.cells.length) return !1;
+      for (let ht = 0; ht < tt.cells.length; ht++)
+        if (tt.cells[ht] !== pt.cells[ht]) return !1;
+      return tt.boxes.every(((tt, ht) => tt === pt.boxes[ht]))
     }
   },
-  42437: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => SP,
-      e: () => sP
+  42711: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => bt,
+      f: () => At
     });
-    const AP = new WeakMap;
+    const Lt = new WeakMap;
 
-    function fP(PP) {
-      let JP = AP.get(PP);
-      return JP || (JP = {
-        hidden: PP.hidden,
+    function Rt(tt) {
+      let pt = Lt.get(tt);
+      return pt || (pt = {
+        hidden: tt.hidden,
         x: NaN,
         y: NaN
-      }, AP.set(PP, JP)), JP
+      }, Lt.set(tt, pt)), pt
     }
 
-    function sP(PP, JP) {
-      const RP = fP(PP);
-      RP.hidden !== JP && (RP.hidden = JP, PP.hidden = JP)
+    function At(tt, pt) {
+      const ht = Rt(tt);
+      ht.hidden !== pt && (ht.hidden = pt, tt.hidden = pt)
     }
 
-    function SP(PP, JP, RP) {
-      const AP = fP(PP);
-      AP.x === JP && AP.y === RP || (AP.x = JP, AP.y = RP, PP.style.translate = `${JP}vw ${RP}vh`)
+    function bt(tt, pt, ht) {
+      const Lt = Rt(tt);
+      Lt.x === pt && Lt.y === ht || (Lt.x = pt, Lt.y = ht, tt.style.translate = `${pt}vw ${ht}vh`)
     }
   },
-  43702: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => SP,
-      f: () => gP
+  44015: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt,
+      e: () => mt
     });
-    var AP = RP(11649),
-      fP = RP(11675),
-      sP = RP(11693);
-    const SP = [0, 0, 0, 1, 1, 1],
-      GP = (0, fP.b)([
+    var Lt = ht(11932),
+      Rt = ht(11967),
+      At = ht(11984);
+    const bt = [0, 0, 0, 1, 1, 1],
+      Ut = (0, Rt.b)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      lP = (0, fP.b)([
+      Gt = (0, Rt.b)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      wP = (0, fP.b)([
+      et = (0, Rt.b)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      IP = [0, 1, 2, 3].map((PP => (0, fP.b)((0, fP.j)([
+      kt = [0, 1, 2, 3].map((tt => (0, Rt.b)((0, Rt.i)([
         [3, 2, 0, 5, 7, 3]
-      ], PP))));
+      ], tt))));
 
-    function gP(PP) {
+    function mt(tt) {
       const {
-        Tp: JP,
-        model: RP,
-        blockModel: fP,
-        meta: gP
-      } = AP.f[PP];
-      return void 0 !== JP ? JP : "CentreCross" === RP ? GP : null !== fP && void 0 !== fP && fP.startsWith("torch") ? gP.halfblockPlacement === sP.e.side ? IP[gP.rot - 1] : gP.halfblockPlacement === sP.e.top ? wP : lP : SP
+        jK: pt,
+        model: ht,
+        blockModel: Rt,
+        meta: mt
+      } = Lt.g[tt];
+      return void 0 !== pt ? pt : "CentreCross" === ht ? Ut : null !== Rt && void 0 !== Rt && Rt.startsWith("torch") ? mt.halfblockPlacement === At.c.side ? kt[mt.rot - 1] : mt.halfblockPlacement === At.c.top ? et : Gt : bt
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

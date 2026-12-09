@@ -1,87 +1,87 @@
 export const id = 38;
 export const ids = [38];
 export const modules = {
-  36846: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      clientHintsRead: () => yP,
-      debugDeviceLines: () => pP
+  37132: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      clientHintsRead: () => rt,
+      debugDeviceLines: () => Kt
     });
-    var AP = RP(1054),
-      fP = RP(115),
-      sP = RP(832),
-      SP = RP(825),
-      GP = RP(1155),
-      lP = RP(1142);
-    const wP = new Set(["NT 10.0", "10", "10.15.7", "10.15"]);
+    var Lt = ht(1026),
+      Rt = ht(97),
+      At = ht(781),
+      bt = ht(776),
+      Ut = ht(1091),
+      Gt = ht(1085);
+    const et = new Set(["NT 10.0", "10", "10.15.7", "10.15"]);
 
-    function IP(PP) {
-      if ("ios" === PP.os) return function(PP) {
-        if (null !== PP.appIosVersion) return `${PP.appIosVersion} (the iOS app's)`;
-        const JP = (0, lP.d)(PP.userAgent);
-        if (null !== JP) return `${JP} (the in-app browser's iOS token)`;
+    function kt(tt) {
+      if ("ios" === tt.os) return function(tt) {
+        if (null !== tt.appIosVersion) return `${tt.appIosVersion} (the iOS app's)`;
+        const pt = (0, Gt.e)(tt.userAgent);
+        if (null !== pt) return `${pt} (the in-app browser's iOS token)`;
         const {
-          browser: RP,
-          os: AP
-        } = PP.agent;
-        if ("Safari" === RP.name && RP.version) return `${RP.version} (Safari's version, which follows iOS)`;
-        const fP = AP.version;
-        if ("iOS" !== AP.name || !fP) return "? (a desktop user agent)";
-        const [sP, SP = 0] = fP.split(".").map(Number);
-        return sP < 18 || 18 === sP && SP < 6 ? `${fP} (user agent)` : `? (the user agent says ${fP}, frozen from iOS 26)`
-      }(PP);
-      const JP = PP.hintsPlatformVersion;
-      if (JP) return "windows" === PP.os ? `${JP} (${function(PP){const JP=parseInt(PP,10);if(JP>=13)return"Windows 11";return JP>=1?"Windows 10":"Windows 8.1 or older"}(JP)}, client hints)` : `${JP} (client hints)`;
-      const RP = PP.agent.os.version;
-      return RP ? wP.has(RP) ? `${RP} (user agent, which may be frozen)` : `${RP} (user agent)` : "?"
+          browser: ht,
+          os: Lt
+        } = tt.agent;
+        if ("Safari" === ht.name && ht.version) return `${ht.version} (Safari's version, which follows iOS)`;
+        const Rt = Lt.version;
+        if ("iOS" !== Lt.name || !Rt) return "? (a desktop user agent)";
+        const [At, bt = 0] = Rt.split(".").map(Number);
+        return At < 18 || 18 === At && bt < 6 ? `${Rt} (user agent)` : `? (the user agent says ${Rt}, frozen from iOS 26)`
+      }(tt);
+      const pt = tt.hintsPlatformVersion;
+      if (pt) return "windows" === tt.os ? `${pt} (${function(tt){const pt=parseInt(tt,10);if(pt>=13)return"Windows 11";return pt>=1?"Windows 10":"Windows 8.1 or older"}(pt)}, client hints)` : `${pt} (client hints)`;
+      const ht = tt.agent.os.version;
+      return ht ? et.has(ht) ? `${ht} (user agent, which may be frozen)` : `${ht} (user agent)` : "?"
     }
 
-    function gP(PP) {
-      var JP;
-      const RP = (null !== (JP = PP.fullVersionList) && void 0 !== JP ? JP : []).filter((PP => {
+    function mt(tt) {
+      var pt;
+      const ht = (null !== (pt = tt.fullVersionList) && void 0 !== pt ? pt : []).filter((tt => {
         let {
-          brand: JP
-        } = PP;
-        return !/not.a.brand/i.test(JP)
-      })).map((PP => {
+          brand: pt
+        } = tt;
+        return !/not.a.brand/i.test(pt)
+      })).map((tt => {
         let {
-          brand: JP,
-          version: RP
-        } = PP;
-        return `${JP} ${RP}`
+          brand: pt,
+          version: ht
+        } = tt;
+        return `${pt} ${ht}`
       }));
-      return `${PP.platform} ${PP.platformVersion||"?"}, ${RP.join(", ")||"?"}, ${PP.architecture||"?"} ${PP.bitness||"?"}-bit, model ${PP.model||"?"}, mobile ${PP.mobile}`
+      return `${tt.platform} ${tt.platformVersion||"?"}, ${ht.join(", ")||"?"}, ${tt.architecture||"?"} ${tt.bitness||"?"}-bit, model ${tt.model||"?"}, mobile ${tt.mobile}`
     }
-    let jP = "pending";
-    const vP = navigator.userAgentData;
-    void 0 === vP && (jP = "none (the browser has none)");
-    const yP = void 0 === vP ? Promise.resolve() : vP.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"]).then((PP => {
-      jP = PP
-    }), (PP => {
-      jP = `failed (${String(PP)})`
+    let Tt = "pending";
+    const Ot = navigator.userAgentData;
+    void 0 === Ot && (Tt = "none (the browser has none)");
+    const rt = void 0 === Ot ? Promise.resolve() : Ot.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"]).then((tt => {
+      Tt = tt
+    }), (tt => {
+      Tt = `failed (${String(tt)})`
     }));
 
-    function zP() {
-      const PP = (0, SP.x)(),
-        JP = null !== PP && void 0 !== PP ? PP : (0, SP.o)(),
-        RP = (0, SP.k)();
-      return [JP ? `webgl ${JP.vendor} / ${JP.renderer} (${PP?"the renderer's context":"a probe"})` : "webgl ?", RP ? `webgpu adapter ${RP.vendor||"?"}/${RP.architecture||"?"}` : "webgpu adapter ?"].join("; ")
+    function ft() {
+      const tt = (0, bt.x)(),
+        pt = null !== tt && void 0 !== tt ? tt : (0, bt.n)(),
+        ht = (0, bt.k)();
+      return [pt ? `webgl ${pt.vendor} / ${pt.renderer} (${tt?"the renderer's context":"a probe"})` : "webgl ?", ht ? `webgpu adapter ${ht.vendor||"?"}/${ht.architecture||"?"}` : "webgpu adapter ?"].join("; ")
     }
 
-    function pP() {
-      var PP, JP, RP, SP, lP, wP;
-      const vP = (0, fP.getUserAgentDetails)(),
-        yP = (0, fP.getOperatingSystem)(),
-        pP = IP({
-          os: yP,
+    function Kt() {
+      var tt, pt, ht, bt, Gt, et;
+      const Ot = (0, Rt.getUserAgentDetails)(),
+        rt = (0, Rt.getOperatingSystem)(),
+        Kt = kt({
+          os: rt,
           userAgent: navigator.userAgent,
-          agent: vP,
-          appIosVersion: GP.f,
-          hintsPlatformVersion: "string" === typeof jP ? void 0 : jP.platformVersion
+          agent: Ot,
+          appIosVersion: Ut.c,
+          hintsPlatformVersion: "string" === typeof Tt ? void 0 : Tt.platformVersion
         }),
-        xP = (0, AP.x)(navigator.platform, navigator.maxTouchPoints, sP.siteUsed, (0, fP.getWebGpuSupported)());
-      return [`os ${yP} ${pP}; user agent's ${null!==(PP=vP.os.name)&&void 0!==PP?PP:"?"} ${null!==(JP=vP.os.version)&&void 0!==JP?JP:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,fP.getPlatformType)()}`, `browser ${null!==(RP=vP.browser.name)&&void 0!==RP?RP:"?"} ${null!==(SP=vP.browser.version)&&void 0!==SP?SP:"?"}, engine ${null!==(lP=vP.engine.name)&&void 0!==lP?lP:"?"} ${null!==(wP=vP.engine.version)&&void 0!==wP?wP:"?"}`, `client hints ${"string"===typeof jP?jP:gP(jP)}`, `gpu ${zP()}`, `client ${AP.v.client} (${AP.v.reason})`, `surface site ${sP.siteUsed}, subsite ${sP.subsiteUsed}${sP.isIframed?", iframed":""}, device surface ${null!==xP&&void 0!==xP?xP:"none"}`]
+        it = (0, Lt.r)(navigator.platform, navigator.maxTouchPoints, At.siteUsed, (0, Rt.getWebGpuSupported)());
+      return [`os ${rt} ${Kt}; user agent's ${null!==(tt=Ot.os.name)&&void 0!==tt?tt:"?"} ${null!==(pt=Ot.os.version)&&void 0!==pt?pt:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,Rt.getPlatformType)()}`, `browser ${null!==(ht=Ot.browser.name)&&void 0!==ht?ht:"?"} ${null!==(bt=Ot.browser.version)&&void 0!==bt?bt:"?"}, engine ${null!==(Gt=Ot.engine.name)&&void 0!==Gt?Gt:"?"} ${null!==(et=Ot.engine.version)&&void 0!==et?et:"?"}`, `client hints ${"string"===typeof Tt?Tt:mt(Tt)}`, `gpu ${ft()}`, `client ${Lt.p.client} (${Lt.p.reason})`, `surface site ${At.siteUsed}, subsite ${At.subsiteUsed}${At.isIframed?", iframed":""}, device surface ${null!==it&&void 0!==it?it:"none"}`]
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

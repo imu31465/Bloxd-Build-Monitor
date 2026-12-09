@@ -1,510 +1,510 @@
 export const id = 131;
 export const ids = [131];
 export const modules = {
-  6957: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => jP
+  7235: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Tt
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(1706),
-      SP = RP(1797),
-      GP = RP(4639),
-      lP = RP(832),
-      wP = RP(4610),
-      IP = RP(5716),
-      gP = RP(1536);
+    var Lt = ht(1330),
+      Rt = ht.n(Lt),
+      At = ht(1679),
+      bt = ht(1771),
+      Ut = ht(4685),
+      Gt = ht(781),
+      et = ht(4649),
+      kt = ht(5950),
+      mt = ht(1504);
 
-    function jP(PP) {
+    function Tt(tt) {
       let {
-        game: JP
-      } = PP;
-      const RP = (0, lP.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        AP = (0, wP.d)(JP, RP),
-        jP = (0, GP.f)(AP),
-        vP = void 0 !== jP.blurhash;
-      return (0, gP.jsxs)("div", {
+        game: pt
+      } = tt;
+      const ht = (0, Gt.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Lt = (0, et.h)(pt, ht),
+        Tt = (0, Ut.d)(Lt),
+        Ot = void 0 !== Tt.blurhash;
+      return (0, mt.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [jP.isLoading && !vP && (0, gP.jsx)(SP.b, {
+        children: [Tt.isLoading && !Ot && (0, mt.jsx)(bt.b, {
           loaderType: "Secondary"
-        }), !jP.failed && (null !== jP.src || vP) && (0, gP.jsx)("div", {
-          className: fP()("SchematicImage", IP.j, {
-            SchematicImageFadeIn: jP.fadeIn && !vP
+        }), !Tt.failed && (null !== Tt.src || Ot) && (0, mt.jsx)("div", {
+          className: Rt()("SchematicImage", kt.l, {
+            SchematicImageFadeIn: Tt.fadeIn && !Ot
           }),
-          style: (0, IP.f)(jP),
-          children: (0, gP.jsx)(IP.e, {
-            image: jP
+          style: (0, kt.h)(Tt),
+          children: (0, mt.jsx)(kt.e, {
+            image: Tt
           })
-        }), jP.failed && (0, gP.jsx)("div", {
+        }), Tt.failed && (0, mt.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, gP.jsx)(sP.b, {
+          children: (0, mt.jsx)(At.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  7111: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => pP
+  7356: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Kt
     });
-    var AP = RP(71),
-      fP = RP(1337),
-      sP = RP.n(fP),
-      SP = RP(7038),
-      GP = RP(1797),
-      lP = RP(1442),
-      wP = RP(5324),
-      IP = RP(5452),
-      gP = RP(1706),
-      jP = RP(5329),
-      vP = RP(7114),
-      yP = RP(7119),
-      zP = RP(1536);
+    var Lt = ht(64),
+      Rt = ht(1330),
+      At = ht.n(Rt),
+      bt = ht(7298),
+      Ut = ht(1771),
+      Gt = ht(1418),
+      et = ht(5546),
+      kt = ht(5687),
+      mt = ht(1679),
+      Tt = ht(5549),
+      Ot = ht(7360),
+      rt = ht(7362),
+      ft = ht(1504);
 
-    function pP(PP) {
+    function Kt(tt) {
       let {
-        folderName: JP,
-        onTexturePackUpdated: fP,
-        disabled: pP = !1,
-        maxFileSizeMb: xP,
-        packOwner: LP
-      } = PP;
+        folderName: pt,
+        onTexturePackUpdated: Rt,
+        disabled: Kt = !1,
+        maxFileSizeMb: it,
+        packOwner: qt
+      } = tt;
       const {
-        t: HP
-      } = (0, lP.A)(), [ZP, nP] = (0, AP.useState)(!1), [DP, TP] = (0, AP.useState)(null), [hP, aP] = (0, AP.useState)(null), YP = (0, AP.useRef)(null);
-      async function iP(PP) {
-        nP(!0);
+        t: ot
+      } = (0, Gt.A)(), [It, Qt] = (0, Lt.useState)(!1), [Yt, Bt] = (0, Lt.useState)(null), [Dt, Mt] = (0, Lt.useState)(null), Ct = (0, Lt.useRef)(null);
+      async function jt(tt) {
+        Qt(!0);
         try {
-          const JP = await (0, wP.t)(PP);
-          if ("customGame" === LP && (0, IP.j)(JP)) return void TP(HP(IP.b));
-          if (void 0 !== xP) {
-            const PP = JSON.stringify(JP).length / 1048576;
-            if (PP > xP) return void TP(HP("customTexturePack:packTooBig", {
-              size: PP.toFixed(1),
-              max: xP
+          const pt = await (0, et.q)(tt);
+          if ("customGame" === qt && (0, kt.l)(pt)) return void Bt(ot(kt.e));
+          if (void 0 !== it) {
+            const tt = JSON.stringify(pt).length / 1048576;
+            if (tt > it) return void Bt(ot("customTexturePack:packTooBig", {
+              size: tt.toFixed(1),
+              max: it
             }))
           }
-          TP(null), aP(null), fP(JP), YP.current = JP,
-            function(PP, JP) {
-              const AP = PP.modelOverrides;
-              AP && Promise.all([RP.e(262), RP.e(261)]).then((() => RP(37331))).then((RP => {
+          Bt(null), Mt(null), Rt(pt), Ct.current = pt,
+            function(tt, pt) {
+              const Lt = tt.modelOverrides;
+              Lt && Promise.all([ht.e(267), ht.e(266)]).then((() => ht(37640))).then((ht => {
                 let {
-                  packDisplayName: fP,
-                  refusedPackModels: sP,
-                  packModelSummary: SP
-                } = RP;
-                const GP = fP(PP.metaData);
-                JP(SP(GP, sP(GP, AP, !1)))
-              })).catch((PP => {
-                console.error("Checking the texture pack's models failed:", PP)
+                  packDisplayName: Rt,
+                  refusedPackModels: At,
+                  packModelSummary: bt
+                } = ht;
+                const Ut = Rt(tt.metaData);
+                pt(bt(Ut, At(Ut, Lt, !1)))
+              })).catch((tt => {
+                console.error("Checking the texture pack's models failed:", tt)
               }))
-            }(JP, (PP => {
-              YP.current === JP && aP(PP)
+            }(pt, (tt => {
+              Ct.current === pt && Mt(tt)
             }))
-        } catch (JP) {
-          if (JP instanceof jP.e) {
-            const PP = "customTexturePack:invalidPack" !== JP.translationKey || (0, yP.g)() ? JP.translationKey : "customTexturePack:invalidPackZip";
-            TP((0, vP.j)(HP, PP, JP.params))
-          } else console.error("Couldn't read the texture pack", JP), TP(HP("customTexturePack:errorTitle"))
+        } catch (pt) {
+          if (pt instanceof Tt.c) {
+            const tt = "customTexturePack:invalidPack" !== pt.translationKey || (0, rt.f)() ? pt.translationKey : "customTexturePack:invalidPackZip";
+            Bt((0, Ot.i)(ot, tt, pt.params))
+          } else console.error("Couldn't read the texture pack", pt), Bt(ot("customTexturePack:errorTitle"))
         } finally {
-          nP(!1)
+          Qt(!1)
         }
       }
       const {
-        getRootProps: WP,
-        getInputProps: mP,
-        isDragActive: OP,
-        open: rP
-      } = (0, SP.b)({
-        onDrop: iP,
+        getRootProps: lt,
+        getInputProps: Xt,
+        isDragActive: st,
+        open: dt
+      } = (0, bt.d)({
+        onDrop: jt,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: pP
+        disabled: Kt
       });
-      return (0, zP.jsxs)("div", {
+      return (0, ft.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, zP.jsxs)("div", {
+        children: [(0, ft.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [HP("settingsMenu:customTextureWarning"), ".", (0, zP.jsx)("br", {}), HP("settingsMenu:viewDocumentation"), ":", " ", (0, zP.jsx)("a", {
+          children: [ot("settingsMenu:customTextureWarning"), ".", (0, ft.jsx)("br", {}), ot("settingsMenu:viewDocumentation"), ":", " ", (0, ft.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), DP && (0, zP.jsxs)("div", {
+        }), Yt && (0, ft.jsxs)("div", {
           className: "CustomTextureError",
-          children: [HP("general:error"), ": ", DP]
-        }), hP && (0, zP.jsx)("div", {
+          children: [ot("general:error"), ": ", Yt]
+        }), Dt && (0, ft.jsx)("div", {
           className: "CustomTextureError",
-          children: hP
-        }), (0, zP.jsxs)("div", {
-          ...WP({
-            className: sP()("CustomTextureFolderUpload", {
-              ActiveDrag: OP,
-              Disabled: pP
+          children: Dt
+        }), (0, ft.jsxs)("div", {
+          ...lt({
+            className: At()("CustomTextureFolderUpload", {
+              ActiveDrag: st,
+              Disabled: Kt
             })
           }),
-          children: [(0, zP.jsx)("input", {
-            ...mP({
+          children: [(0, ft.jsx)("input", {
+            ...Xt({
               webkitdirectory: "true"
             })
-          }), ZP && (0, zP.jsx)("div", {
+          }), It && (0, ft.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, zP.jsx)(GP.b, {})
-          }), !ZP && !OP && JP && (0, zP.jsxs)(zP.Fragment, {
-            children: [(0, zP.jsx)("div", {
+            children: (0, ft.jsx)(Ut.b, {})
+          }), !It && !st && pt && (0, ft.jsxs)(ft.Fragment, {
+            children: [(0, ft.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, zP.jsx)(gP.b, {
+              children: (0, ft.jsx)(mt.e, {
                 name: "folder-image"
               })
-            }), (0, zP.jsx)("div", {
+            }), (0, ft.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: JP
+              children: pt
             })]
-          }), !ZP && (OP || !JP) && (0, zP.jsxs)(zP.Fragment, {
-            children: [(0, zP.jsx)("div", {
+          }), !It && (st || !pt) && (0, ft.jsxs)(ft.Fragment, {
+            children: [(0, ft.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, zP.jsx)(gP.b, {
+              children: (0, ft.jsx)(mt.e, {
                 name: "up-from-bracket"
               })
-            }), (0, zP.jsx)("div", {
+            }), (0, ft.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: HP((0, yP.g)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: ot((0, rt.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !ZP && (0, zP.jsx)(yP.c, {
-            disabled: pP,
-            openFolderPicker: rP,
-            onFiles: PP => {
-              iP(PP)
+          }), !It && (0, ft.jsx)(rt.c, {
+            disabled: Kt,
+            openFolderPicker: dt,
+            onFiles: tt => {
+              jt(tt)
             }
           })]
         })]
       })
     }
   },
-  7119: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => IP,
-      g: () => wP
+  7362: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => kt,
+      f: () => et
     });
-    var AP = RP(71),
-      fP = RP(1784),
-      sP = RP(1442),
-      SP = RP(115),
-      GP = RP(5286),
-      lP = RP(1536);
+    var Lt = ht(64),
+      Rt = ht(1762),
+      At = ht(1418),
+      bt = ht(97),
+      Ut = ht(5502),
+      Gt = ht(1504);
 
-    function wP() {
-      return !(0, SP.isMobile)()
+    function et() {
+      return !(0, bt.isMobile)()
     }
 
-    function IP(PP) {
+    function kt(tt) {
       let {
-        disabled: JP,
-        openFolderPicker: RP,
-        onFiles: SP
-      } = PP;
+        disabled: pt,
+        openFolderPicker: ht,
+        onFiles: bt
+      } = tt;
       const {
-        t: IP
-      } = (0, sP.A)(), gP = (0, AP.useRef)(null);
-      return (0, lP.jsxs)("div", {
+        t: kt
+      } = (0, At.A)(), mt = (0, Lt.useRef)(null);
+      return (0, Gt.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, lP.jsx)("input", {
-          ref: gP,
+        children: [(0, Gt.jsx)("input", {
+          ref: mt,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(PP) {
-            const JP = Array.from(PP.target.files);
-            PP.target.value = "", SP(JP)
+          onChange: function(tt) {
+            const pt = Array.from(tt.target.files);
+            tt.target.value = "", bt(pt)
           }
-        }), wP() && (0, lP.jsx)(fP.c, {
-          disabled: JP,
-          onClick: RP,
-          children: IP("general:chooseFolder")
-        }), (0, lP.jsx)(fP.c, {
-          disabled: JP,
+        }), et() && (0, Gt.jsx)(Rt.e, {
+          disabled: pt,
+          onClick: ht,
+          children: kt("general:chooseFolder")
+        }), (0, Gt.jsx)(Rt.e, {
+          disabled: pt,
           onClick: () => {
-            (0, GP.f)(gP.current)
+            (0, Ut.f)(mt.current)
           },
-          children: IP("general:chooseZip")
+          children: kt("general:chooseZip")
         })]
       })
     }
   },
-  7075: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => yP,
-      d: () => ZP,
-      h: () => zP,
-      i: () => HP
+  7327: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => rt,
+      g: () => It,
+      j: () => ft,
+      n: () => ot
     });
-    var AP = RP(71),
-      fP = RP(7079),
-      sP = RP(5937),
-      SP = RP(1673),
-      GP = RP(4538),
-      lP = RP(1337),
-      wP = RP.n(lP),
-      IP = RP(1658),
-      gP = RP(2160),
-      jP = RP(7105),
-      vP = RP(1536);
+    var Lt = ht(64),
+      Rt = ht(7332),
+      At = ht(6176),
+      bt = ht(1646),
+      Ut = ht(4587),
+      Gt = ht(1330),
+      et = ht.n(Gt),
+      kt = ht(1631),
+      mt = ht(2169),
+      Tt = ht(7347),
+      Ot = ht(1504);
 
-    function yP(PP) {
+    function rt(tt) {
       let {
-        label: JP,
-        onClick: RP,
-        checked: AP,
-        circleInfoText: fP,
-        className: GP,
-        disabled: lP,
-        note: IP
-      } = PP;
-      return (0, vP.jsxs)("div", {
-        "aria-disabled": lP || void 0,
+        label: pt,
+        onClick: ht,
+        checked: Lt,
+        circleInfoText: Rt,
+        className: Ut,
+        disabled: Gt,
+        note: kt
+      } = tt;
+      return (0, Ot.jsxs)("div", {
+        "aria-disabled": Gt || void 0,
         "data-pad-focusable": !0,
-        className: wP()("SettingBox CheckboxContainer", {
-          [GP]: GP,
-          SettingBoxDisabled: lP
+        className: et()("SettingBox CheckboxContainer", {
+          [Ut]: Ut,
+          SettingBoxDisabled: Gt
         }),
         onClick: () => {
-          lP || RP(!AP)
+          Gt || ht(!Lt)
         },
-        children: [(0, vP.jsxs)("div", {
+        children: [(0, Ot.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, vP.jsx)("label", {
+          children: [(0, Ot.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, vP.jsx)(sP.b, {
+            children: (0, Ot.jsx)(At.d, {
               className: "SettingsCheckbox",
-              checked: AP,
-              disabled: lP,
+              checked: Lt,
+              disabled: Gt,
               onChange: () => {}
             })
-          }), (0, vP.jsxs)("div", {
+          }), (0, Ot.jsxs)("div", {
             className: "CheckboxText",
-            children: [JP, fP && (0, vP.jsx)("span", {
-              onClick: PP => PP.stopPropagation(),
-              children: (0, vP.jsx)(SP.c, {
+            children: [pt, Rt && (0, Ot.jsx)("span", {
+              onClick: tt => tt.stopPropagation(),
+              children: (0, Ot.jsx)(bt.c, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: fP
+                hoverInfo: Rt
               })
             })]
           })]
-        }), IP && (0, vP.jsx)("div", {
+        }), kt && (0, Ot.jsx)("div", {
           className: "SettingNote",
-          children: IP
+          children: kt
         })]
       })
     }
 
-    function zP(PP) {
+    function ft(tt) {
       let {
-        name: JP,
-        onChange: RP,
-        min: fP,
-        max: sP,
-        step: GP,
-        initValue: lP,
-        circleInfoText: IP,
-        format: gP,
-        formatLabel: jP = gP,
-        className: yP,
-        padStep: zP,
-        disabled: pP = !1,
-        selectableMax: xP,
-        cappedNote: HP,
-        cappedNoteOnPush: ZP = !1,
-        note: nP,
-        onChangeComplete: DP,
-        labelAction: TP
-      } = PP;
-      const [hP, aP] = (0, AP.useState)(lP), YP = (0, AP.useRef)(lP), [iP, WP] = (0, AP.useState)(!1);
-      (0, AP.useEffect)((() => {
-        lP !== YP.current && WP(!1), YP.current = lP, aP(lP)
-      }), [lP]), (0, AP.useEffect)((() => {
-        WP(!1)
-      }), [xP]);
-      const mP = void 0 !== xP && xP < sP,
-        OP = mP ? {
-          "--slider-selectable": (xP - fP) / (sP - fP)
+        name: pt,
+        onChange: ht,
+        min: Rt,
+        max: At,
+        step: Ut,
+        initValue: Gt,
+        circleInfoText: kt,
+        format: mt,
+        formatLabel: Tt = mt,
+        className: rt,
+        padStep: ft,
+        disabled: Kt = !1,
+        selectableMax: it,
+        cappedNote: ot,
+        cappedNoteOnPush: It = !1,
+        note: Qt,
+        onChangeComplete: Yt,
+        labelAction: Bt
+      } = tt;
+      const [Dt, Mt] = (0, Lt.useState)(Gt), Ct = (0, Lt.useRef)(Gt), [jt, lt] = (0, Lt.useState)(!1);
+      (0, Lt.useEffect)((() => {
+        Gt !== Ct.current && lt(!1), Ct.current = Gt, Mt(Gt)
+      }), [Gt]), (0, Lt.useEffect)((() => {
+        lt(!1)
+      }), [it]);
+      const Xt = void 0 !== it && it < At,
+        st = Xt ? {
+          "--slider-selectable": (it - Rt) / (At - Rt)
         } : void 0,
-        rP = mP && HP && (!ZP || iP) ? HP : nP,
-        XP = (0, vP.jsxs)("div", {
+        dt = Xt && ot && (!It || jt) ? ot : Qt,
+        Wt = (0, Ot.jsxs)("div", {
           className: "SliderText",
-          children: [`${JP}: ${jP?jP(hP):hP}`, IP && (0, vP.jsx)(SP.c, {
+          children: [`${pt}: ${Tt?Tt(Dt):Dt}`, kt && (0, Ot.jsx)(bt.c, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: IP
+            hoverInfo: kt
           })]
         });
-      return (0, vP.jsxs)("div", {
-        className: wP()("SettingBox SettingsSliderDiv", {
-          [yP]: yP,
-          SettingBoxDisabled: pP,
-          SliderCapped: mP
+      return (0, Ot.jsxs)("div", {
+        className: et()("SettingBox SettingsSliderDiv", {
+          [rt]: rt,
+          SettingBoxDisabled: Kt,
+          SliderCapped: Xt
         }),
-        style: OP,
-        children: [void 0 === TP && XP, void 0 !== TP && (0, vP.jsxs)("div", {
+        style: st,
+        children: [void 0 === Bt && Wt, void 0 !== Bt && (0, Ot.jsxs)("div", {
           className: "SliderHeader",
-          children: [XP, TP]
-        }), (0, vP.jsx)("div", {
+          children: [Wt, Bt]
+        }), (0, Ot.jsx)("div", {
           className: "SliderDiv",
-          children: (0, vP.jsx)(LP, {
-            value: hP,
-            min: fP,
-            max: sP,
-            step: GP,
-            onChange: PP => {
-              if (mP && PP > xP && WP(!0), mP && PP >= xP && hP === xP) return;
-              const JP = mP ? Math.min(PP, xP) : PP;
-              mP && JP < xP && WP(!1), YP.current = JP, aP(JP), RP(JP)
+          children: (0, Ot.jsx)(qt, {
+            value: Dt,
+            min: Rt,
+            max: At,
+            step: Ut,
+            onChange: tt => {
+              if (Xt && tt > it && lt(!0), Xt && tt >= it && Dt === it) return;
+              const pt = Xt ? Math.min(tt, it) : tt;
+              Xt && pt < it && lt(!1), Ct.current = pt, Mt(pt), ht(pt)
             },
-            onChangeComplete: DP && (() => {
-              DP(YP.current)
+            onChangeComplete: Yt && (() => {
+              Yt(Ct.current)
             }),
-            format: gP,
-            padStep: zP,
-            disabled: pP
+            format: mt,
+            padStep: ft,
+            disabled: Kt
           })
-        }), rP && (0, vP.jsx)("div", {
+        }), dt && (0, Ot.jsx)("div", {
           className: "SettingNote",
-          children: rP
+          children: dt
         })]
       })
     }
-    const pP = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const Kt = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function xP(PP) {
-      var JP;
-      return (null !== (JP = String(PP).split(".")[1]) && void 0 !== JP ? JP : "").length
+    function it(tt) {
+      var pt;
+      return (null !== (pt = String(tt).split(".")[1]) && void 0 !== pt ? pt : "").length
     }
 
-    function LP(PP) {
+    function qt(tt) {
       let {
-        value: JP,
-        min: RP,
-        max: sP,
-        step: SP,
-        onChange: GP,
-        orientation: lP,
-        reverse: wP,
-        setIsChanging: IP,
-        tooltip: gP,
-        labels: yP,
-        handleLabel: zP,
-        format: LP,
-        onChangeStart: HP,
-        onChangeComplete: ZP,
-        padStep: nP,
-        disabled: DP = !1
-      } = PP;
-      const TP = (0, AP.useRef)(null),
-        hP = (0, AP.useRef)(null);
-      (0, AP.useLayoutEffect)((() => {
-        var PP, JP, RP;
-        const AP = null !== (PP = null === (JP = TP.current) || void 0 === JP ? void 0 : JP.querySelector(".rangeslider")) && void 0 !== PP ? PP : null;
-        null === AP || void 0 === AP || AP.setAttribute("data-pad-slider", ""), null === AP || void 0 === AP || AP.setAttribute("data-pad-focusable", ""), null === AP || void 0 === AP || null === (RP = AP.querySelector(".rangeslider__handle")) || void 0 === RP || RP.setAttribute("data-pad-slider-handle", ""), hP.current = AP
-      }), []), (0, AP.useLayoutEffect)((() => {
-        var PP, JP;
-        DP ? null === (PP = hP.current) || void 0 === PP || PP.setAttribute("aria-disabled", "true") : null === (JP = hP.current) || void 0 === JP || JP.removeAttribute("aria-disabled")
-      }), [DP]);
-      const aP = Math.max(xP(SP), xP(RP)),
-        YP = PP => {
-          if (PP >= sP) return sP;
-          if (PP <= RP) return RP;
-          const JP = Number((Math.round((PP - RP) / SP) * SP + RP).toFixed(aP));
-          return Math.min(sP, Math.max(RP, JP))
+        value: pt,
+        min: ht,
+        max: At,
+        step: bt,
+        onChange: Ut,
+        orientation: Gt,
+        reverse: et,
+        setIsChanging: kt,
+        tooltip: mt,
+        labels: rt,
+        handleLabel: ft,
+        format: qt,
+        onChangeStart: ot,
+        onChangeComplete: It,
+        padStep: Qt,
+        disabled: Yt = !1
+      } = tt;
+      const Bt = (0, Lt.useRef)(null),
+        Dt = (0, Lt.useRef)(null);
+      (0, Lt.useLayoutEffect)((() => {
+        var tt, pt, ht;
+        const Lt = null !== (tt = null === (pt = Bt.current) || void 0 === pt ? void 0 : pt.querySelector(".rangeslider")) && void 0 !== tt ? tt : null;
+        null === Lt || void 0 === Lt || Lt.setAttribute("data-pad-slider", ""), null === Lt || void 0 === Lt || Lt.setAttribute("data-pad-focusable", ""), null === Lt || void 0 === Lt || null === (ht = Lt.querySelector(".rangeslider__handle")) || void 0 === ht || ht.setAttribute("data-pad-slider-handle", ""), Dt.current = Lt
+      }), []), (0, Lt.useLayoutEffect)((() => {
+        var tt, pt;
+        Yt ? null === (tt = Dt.current) || void 0 === tt || tt.setAttribute("aria-disabled", "true") : null === (pt = Dt.current) || void 0 === pt || pt.removeAttribute("aria-disabled")
+      }), [Yt]);
+      const Mt = Math.max(it(bt), it(ht)),
+        Ct = tt => {
+          if (tt >= At) return At;
+          if (tt <= ht) return ht;
+          const pt = Number((Math.round((tt - ht) / bt) * bt + ht).toFixed(Mt));
+          return Math.min(At, Math.max(ht, pt))
         },
-        iP = (0, AP.useRef)(ZP);
-      iP.current = ZP, (0, AP.useEffect)((() => {
-        const PP = TP.current;
-        if (!PP) return;
-        const JP = PP => {
-          var JP;
-          pP.has(PP.key) && (null === (JP = iP.current) || void 0 === JP || JP.call(iP))
+        jt = (0, Lt.useRef)(It);
+      jt.current = It, (0, Lt.useEffect)((() => {
+        const tt = Bt.current;
+        if (!tt) return;
+        const pt = tt => {
+          var pt;
+          Kt.has(tt.key) && (null === (pt = jt.current) || void 0 === pt || pt.call(jt))
         };
-        return PP.addEventListener("keyup", JP), () => {
-          PP.removeEventListener("keyup", JP)
+        return tt.addEventListener("keyup", pt), () => {
+          tt.removeEventListener("keyup", pt)
         }
       }), []);
-      const WP = (0, AP.useRef)(null),
-        mP = (0, AP.useRef)((() => {}));
-      mP.current = () => {
-        null === IP || void 0 === IP || IP(!1), null === ZP || void 0 === ZP || ZP()
-      }, (0, AP.useLayoutEffect)((() => {
-        const PP = WP.current,
-          JP = TP.current;
-        let RP = !1;
-        const AP = () => {
-            PP.state.active && PP.handleEnd()
+      const lt = (0, Lt.useRef)(null),
+        Xt = (0, Lt.useRef)((() => {}));
+      Xt.current = () => {
+        null === kt || void 0 === kt || kt(!1), null === It || void 0 === It || It()
+      }, (0, Lt.useLayoutEffect)((() => {
+        const tt = lt.current,
+          pt = Bt.current;
+        let ht = !1;
+        const Lt = () => {
+            tt.state.active && tt.handleEnd()
           },
-          fP = PP => {
-            RP = Array.from(PP.touches).some((PP => PP.target instanceof Node && JP.contains(PP.target))), "touchcancel" !== PP.type || RP || AP()
+          Rt = tt => {
+            ht = Array.from(tt.touches).some((tt => tt.target instanceof Node && pt.contains(tt.target))), "touchcancel" !== tt.type || ht || Lt()
           },
-          sP = () => {
-            RP || document.hasFocus() || AP()
+          At = () => {
+            ht || document.hasFocus() || Lt()
           },
-          SP = PP => {
-            RP || PP.buttons !== 1 << [0, 2, 1][PP.button] || AP()
+          bt = tt => {
+            ht || tt.buttons !== 1 << [0, 2, 1][tt.button] || Lt()
           };
-        return JP.addEventListener("touchstart", fP, !0), JP.addEventListener("touchend", fP, !0), JP.addEventListener("touchcancel", fP, !0), window.addEventListener("blur", sP), document.addEventListener("mousedown", SP, !0), () => {
-          JP.removeEventListener("touchstart", fP, !0), JP.removeEventListener("touchend", fP, !0), JP.removeEventListener("touchcancel", fP, !0), window.removeEventListener("blur", sP), document.removeEventListener("mousedown", SP, !0), document.removeEventListener("mousemove", PP.handleDrag), document.removeEventListener("mouseup", PP.handleEnd), PP.state.active && mP.current()
+        return pt.addEventListener("touchstart", Rt, !0), pt.addEventListener("touchend", Rt, !0), pt.addEventListener("touchcancel", Rt, !0), window.addEventListener("blur", At), document.addEventListener("mousedown", bt, !0), () => {
+          pt.removeEventListener("touchstart", Rt, !0), pt.removeEventListener("touchend", Rt, !0), pt.removeEventListener("touchcancel", Rt, !0), window.removeEventListener("blur", At), document.removeEventListener("mousedown", bt, !0), document.removeEventListener("mousemove", tt.handleDrag), document.removeEventListener("mouseup", tt.handleEnd), tt.state.active && Xt.current()
         }
       }), []);
-      const OP = (0, AP.useRef)(!1);
-      return (0, jP.f)(hP, {
-        adjust: PP => {
-          if (DP) return;
-          const AP = null !== nP && void 0 !== nP ? nP : Math.max(SP, Math.round((sP - RP) / 20 / SP) * SP),
-            fP = YP(JP + PP * AP * (wP ? -1 : 1));
-          fP !== JP && (null === HP || void 0 === HP || HP(), GP(fP), null === ZP || void 0 === ZP || ZP())
+      const st = (0, Lt.useRef)(!1);
+      return (0, Tt.f)(Dt, {
+        adjust: tt => {
+          if (Yt) return;
+          const Lt = null !== Qt && void 0 !== Qt ? Qt : Math.max(bt, Math.round((At - ht) / 20 / bt) * bt),
+            Rt = Ct(pt + tt * Lt * (et ? -1 : 1));
+          Rt !== pt && (null === ot || void 0 === ot || ot(), Ut(Rt), null === It || void 0 === It || It())
         },
-        setFraction: PP => {
-          if (DP) return;
-          const AP = YP(RP + (wP ? 1 - PP : PP) * (sP - RP));
-          AP !== JP && (OP.current || (OP.current = !0, null === HP || void 0 === HP || HP()), GP(AP))
+        setFraction: tt => {
+          if (Yt) return;
+          const Lt = Ct(ht + (et ? 1 - tt : tt) * (At - ht));
+          Lt !== pt && (st.current || (st.current = !0, null === ot || void 0 === ot || ot()), Ut(Lt))
         },
         endDrag: () => {
-          OP.current && (OP.current = !1, null === ZP || void 0 === ZP || ZP())
+          st.current && (st.current = !1, null === It || void 0 === It || It())
         }
-      }), (0, vP.jsx)("div", {
-        ref: TP,
+      }), (0, Ot.jsx)("div", {
+        ref: Bt,
         style: {
           display: "contents"
         },
-        children: (0, vP.jsx)(fP.d, {
-          ref: WP,
-          value: JP,
-          min: RP,
-          max: sP,
-          step: SP,
-          onChange: (PP, JP) => {
-            if ("keydown" !== JP.type) {
-              if ("mousemove" === JP.type && 0 === JP.buttons) return void WP.current.handleEnd();
-              if (WP.current.state.limit <= 0) return
+        children: (0, Ot.jsx)(Rt.b, {
+          ref: lt,
+          value: pt,
+          min: ht,
+          max: At,
+          step: bt,
+          onChange: (tt, pt) => {
+            if ("keydown" !== pt.type) {
+              if ("mousemove" === pt.type && 0 === pt.buttons) return void lt.current.handleEnd();
+              if (lt.current.state.limit <= 0) return
             }
-            GP(YP(PP))
+            Ut(Ct(tt))
           },
-          orientation: lP,
-          reverse: wP,
-          tooltip: gP,
-          labels: yP,
-          handleLabel: zP,
-          format: LP,
+          orientation: Gt,
+          reverse: et,
+          tooltip: mt,
+          labels: rt,
+          handleLabel: ft,
+          format: qt,
           onChangeStart: () => {
-            null === HP || void 0 === HP || HP(), null === IP || void 0 === IP || IP(!0)
+            null === ot || void 0 === ot || ot(), null === kt || void 0 === kt || kt(!0)
           },
           onChangeComplete: () => {
-            mP.current()
+            Xt.current()
           }
         })
       })
     }
-    async function HP() {
-      const PP = IP.NotificationProvider.showPromptPopup({
+    async function ot() {
+      const tt = kt.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -512,75 +512,75 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await PP.getResult() && (0, gP.reloadBloxd)()
+      !0 === await tt.getResult() && (0, mt.reloadBloxd)()
     }
 
-    function ZP(PP) {
+    function It(tt) {
       let {
-        label: JP,
-        options: RP,
-        value: AP,
-        onChange: fP,
-        circleInfoText: sP
-      } = PP;
-      return (0, vP.jsxs)("div", {
+        label: pt,
+        options: ht,
+        value: Lt,
+        onChange: Rt,
+        circleInfoText: At
+      } = tt;
+      return (0, Ot.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, vP.jsxs)("div", {
+        children: [(0, Ot.jsxs)("div", {
           className: "SliderText",
-          children: [JP, sP && (0, vP.jsx)(SP.c, {
+          children: [pt, At && (0, Ot.jsx)(bt.c, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: sP
+            hoverInfo: At
           })]
-        }), (0, vP.jsx)(GP.b, {
-          ariaLabel: JP,
-          options: RP,
-          value: AP,
-          onChange: fP
+        }), (0, Ot.jsx)(Ut.c, {
+          ariaLabel: pt,
+          options: ht,
+          value: Lt,
+          onChange: Rt
         })]
       })
     }
   },
-  7072: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => pP,
-      g: () => xP
+  7325: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Kt,
+      g: () => it
     });
-    var AP = RP(5324),
-      fP = RP(2780),
-      sP = RP(71),
-      SP = RP(1337),
-      GP = RP.n(SP),
-      lP = RP(1797),
-      wP = RP(5319),
-      IP = RP(1658),
-      gP = RP(7075),
-      jP = RP(7111),
-      vP = RP(1054),
-      yP = RP(7125),
-      zP = RP(1536);
+    var Lt = ht(5546),
+      Rt = ht(2707),
+      At = ht(64),
+      bt = ht(1330),
+      Ut = ht.n(bt),
+      Gt = ht(1771),
+      et = ht(5543),
+      kt = ht(1631),
+      mt = ht(7327),
+      Tt = ht(7356),
+      Ot = ht(1026),
+      rt = ht(7366),
+      ft = ht(1504);
 
-    function pP(PP) {
-      var JP;
+    function Kt(tt) {
+      var pt;
       let {
-        setApplySettingsCallback: RP
-      } = PP;
-      const [, SP] = (0, sP.useReducer)((PP => PP + 1), 0), GP = (0, sP.useRef)(!1), lP = (0, sP.useRef)(null);
+        setApplySettingsCallback: ht
+      } = tt;
+      const [, bt] = (0, At.useReducer)((tt => tt + 1), 0), Ut = (0, At.useRef)(!1), Gt = (0, At.useRef)(null);
 
-      function pP(PP, JP) {
-        wP.c.setFromJson(PP, "player");
-        const AP = wP.c.saveTexturePack();
-        if (vP.B) {
-          const PP = wP.c.toJson();
-          AP.then((JP => {
-            JP && (0, yP.b)(PP)
+      function Kt(tt, pt) {
+        et.b.setFromJson(tt, "player");
+        const Lt = et.b.saveTexturePack();
+        if (Ot.A) {
+          const tt = et.b.toJson();
+          Lt.then((pt => {
+            pt && (0, rt.d)(tt)
           }))
-        } else GP.current ||= JP, lP.current !== wP.c.getId() || wP.c.getId() === fP.o.CUSTOM && GP.current ? RP((() => gP.i)) : RP(null);
-        SP()
+        } else Ut.current ||= pt, Gt.current !== et.b.getId() || et.b.getId() === Rt.s.CUSTOM && Ut.current ? ht((() => mt.n)) : ht(null);
+        bt()
       }
-      async function LP(PP) {
-        if (wP.c.getId() !== PP.metaData.id) {
-          if (wP.c.getId() === fP.o.CUSTOM && wP.c.getFromFolderName()) {
-            const PP = IP.NotificationProvider.showPromptPopup({
+      async function qt(tt) {
+        if (et.b.getId() !== tt.metaData.id) {
+          if (et.b.getId() === Rt.s.CUSTOM && et.b.getFromFolderName()) {
+            const tt = kt.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -589,29 +589,29 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await PP.getResult()) return
+            if (!0 !== await tt.getResult()) return
           }
-          pP(PP, !1)
+          Kt(tt, !1)
         }
-      }(0, sP.useEffect)((() => {
-        lP.current = wP.c.getId()
+      }(0, At.useEffect)((() => {
+        Gt.current = et.b.getId()
       }), []);
-      const HP = AP.d,
-        ZP = [HP, ...Object.values(fP.o).filter((PP => PP !== HP))];
-      return (0, zP.jsx)(zP.Fragment, {
-        children: (0, zP.jsxs)("div", {
+      const ot = Lt.c,
+        It = [ot, ...Object.values(Rt.s).filter((tt => tt !== ot))];
+      return (0, ft.jsx)(ft.Fragment, {
+        children: (0, ft.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, zP.jsx)("div", {
+          children: [(0, ft.jsx)("div", {
             className: "TexturePackList",
-            children: ZP.map((PP => (0, zP.jsx)(xP, {
-              id: PP,
-              isSelected: PP === wP.c.getId(),
-              setSelected: LP
-            }, PP)))
-          }), wP.c.getId() === fP.o.CUSTOM && (0, zP.jsx)(jP.d, {
-            folderName: null !== (JP = wP.c.getFromFolderName()) && void 0 !== JP ? JP : null,
-            onTexturePackUpdated: function(PP) {
-              pP(PP, !0)
+            children: It.map((tt => (0, ft.jsx)(it, {
+              id: tt,
+              isSelected: tt === et.b.getId(),
+              setSelected: qt
+            }, tt)))
+          }), et.b.getId() === Rt.s.CUSTOM && (0, ft.jsx)(Tt.c, {
+            folderName: null !== (pt = et.b.getFromFolderName()) && void 0 !== pt ? pt : null,
+            onTexturePackUpdated: function(tt) {
+              Kt(tt, !0)
             },
             packOwner: "player"
           })]
@@ -619,192 +619,192 @@ export const modules = {
       })
     }
 
-    function xP(PP) {
+    function it(tt) {
       let {
-        id: JP,
-        isSelected: RP,
-        setSelected: SP,
-        disabled: wP = !1
-      } = PP;
-      const [IP, gP] = (0, sP.useState)(!0), [jP, vP] = (0, sP.useState)(""), [yP, pP] = (0, sP.useState)(""), [xP, LP] = (0, sP.useState)(""), HP = (0, sP.useRef)({});
-      return (0, sP.useEffect)((() => {
-        (0, AP.p)(JP).then((PP => {
-          var JP;
-          PP && (HP.current = PP, gP(!1), vP(HP.current.metaData.name), pP(HP.current.metaData.author), LP(null !== (JP = HP.current.metaData.previewImage) && void 0 !== JP ? JP : ""))
-        })).catch((PP => {
-          console.warn(`Failed to fetch texture pack ${JP}`, PP)
+        id: pt,
+        isSelected: ht,
+        setSelected: bt,
+        disabled: et = !1
+      } = tt;
+      const [kt, mt] = (0, At.useState)(!0), [Tt, Ot] = (0, At.useState)(""), [rt, Kt] = (0, At.useState)(""), [it, qt] = (0, At.useState)(""), ot = (0, At.useRef)({});
+      return (0, At.useEffect)((() => {
+        (0, Lt.m)(pt).then((tt => {
+          var pt;
+          tt && (ot.current = tt, mt(!1), Ot(ot.current.metaData.name), Kt(ot.current.metaData.author), qt(null !== (pt = ot.current.metaData.previewImage) && void 0 !== pt ? pt : ""))
+        })).catch((tt => {
+          console.warn(`Failed to fetch texture pack ${pt}`, tt)
         }))
-      }), [JP]), (0, zP.jsxs)("div", {
+      }), [pt]), (0, ft.jsxs)("div", {
         "data-pad-focusable": !0,
-        "aria-disabled": wP || void 0,
-        className: GP()("TexturePack", {
-          Selected: RP,
-          Custom: JP === fP.o.CUSTOM,
-          Disabled: wP
+        "aria-disabled": et || void 0,
+        className: Ut()("TexturePack", {
+          Selected: ht,
+          Custom: pt === Rt.s.CUSTOM,
+          Disabled: et
         }),
         onClick: () => {
-          IP || wP || SP(HP.current)
+          kt || et || bt(ot.current)
         },
-        children: [(0, zP.jsx)("div", {
+        children: [(0, ft.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: xP ? `url(${xP})` : void 0
+            backgroundImage: it ? `url(${it})` : void 0
           }
-        }), IP && (0, zP.jsx)("div", {
+        }), kt && (0, ft.jsx)("div", {
           className: "TexturePackName",
-          children: (0, zP.jsx)(lP.b, {})
-        }), !IP && jP && (0, zP.jsx)("div", {
+          children: (0, ft.jsx)(Gt.b, {})
+        }), !kt && Tt && (0, ft.jsx)("div", {
           className: "TexturePackName",
-          children: jP
-        }), !IP && yP && (0, zP.jsx)("div", {
+          children: Tt
+        }), !kt && rt && (0, ft.jsx)("div", {
           className: "TexturePackAuthor",
-          children: yP
+          children: rt
         })]
       })
     }
   },
-  7114: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => GP,
-      g: () => SP,
-      j: () => sP
+  7360: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Ut,
+      g: () => bt,
+      i: () => At
     });
-    var AP = RP(5002);
-    const fP = [PP => PP.strict ? "strict" : "nonStrict", PP => PP.program];
+    var Lt = ht(5203);
+    const Rt = [tt => tt.strict ? "strict" : "nonStrict", tt => tt.program];
 
-    function sP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const AP = {};
-      for (const fP in RP) AP[fP] = `\0${fP}\0`;
-      return PP(JP, AP).replace(/\0(\w+)\0/g, ((PP, JP) => RP[JP]))
+    function At(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const Lt = {};
+      for (const Rt in ht) Lt[Rt] = `\0${Rt}\0`;
+      return tt(pt, Lt).replace(/\0(\w+)\0/g, ((tt, pt) => ht[pt]))
     }
 
-    function SP(PP) {
-      return null === PP.file ? null : PP.line > 0 ? `${PP.file}:${PP.line}` : PP.file
+    function bt(tt) {
+      return null === tt.file ? null : tt.line > 0 ? `${tt.file}:${tt.line}` : tt.file
     }
 
-    function GP(PP) {
-      const JP = new Map(PP.map((PP => [lP(PP).join("."), PP])));
-      if (0 === JP.size) return [];
-      const RP = IP([...JP.values()]);
-      return 0 === RP[0].length ? [] : RP
+    function Ut(tt) {
+      const pt = new Map(tt.map((tt => [Gt(tt).join("."), tt])));
+      if (0 === pt.size) return [];
+      const ht = kt([...pt.values()]);
+      return 0 === ht[0].length ? [] : ht
     }
 
-    function lP(PP) {
-      return fP.map((JP => JP(PP)))
+    function Gt(tt) {
+      return Rt.map((pt => pt(tt)))
     }
-    const wP = fP.map((PP => new Set(AP.d.map(PP)).size));
+    const et = Rt.map((tt => new Set(Lt.e.map(tt)).size));
 
-    function IP(PP) {
-      const JP = fP.map((JP => new Set(PP.map(JP)))),
-        RP = JP.reduce(((PP, JP) => PP * JP.size), 1),
-        AP = JP.every(((PP, JP) => 1 === PP.size || PP.size === wP[JP]));
-      if (RP === PP.length && AP) return [fP.filter(((PP, RP) => 1 === JP[RP].size)).map((JP => JP(PP[0])))];
-      let sP = null;
-      for (let SP = 0; SP < fP.length; SP++) {
-        if (1 === JP[SP].size) continue;
-        const RP = gP(PP, fP[SP]).flatMap(IP);
-        (null === sP || RP.length < sP.length) && (sP = RP)
+    function kt(tt) {
+      const pt = Rt.map((pt => new Set(tt.map(pt)))),
+        ht = pt.reduce(((tt, pt) => tt * pt.size), 1),
+        Lt = pt.every(((tt, pt) => 1 === tt.size || tt.size === et[pt]));
+      if (ht === tt.length && Lt) return [Rt.filter(((tt, ht) => 1 === pt[ht].size)).map((pt => pt(tt[0])))];
+      let At = null;
+      for (let bt = 0; bt < Rt.length; bt++) {
+        if (1 === pt[bt].size) continue;
+        const ht = mt(tt, Rt[bt]).flatMap(kt);
+        (null === At || ht.length < At.length) && (At = ht)
       }
-      return sP
+      return At
     }
 
-    function gP(PP, JP) {
-      const RP = new Map;
-      for (const fP of PP) {
-        var AP;
-        const PP = JP(fP);
-        RP.set(PP, [...null !== (AP = RP.get(PP)) && void 0 !== AP ? AP : [], fP])
+    function mt(tt, pt) {
+      const ht = new Map;
+      for (const Rt of tt) {
+        var Lt;
+        const tt = pt(Rt);
+        ht.set(tt, [...null !== (Lt = ht.get(tt)) && void 0 !== Lt ? Lt : [], Rt])
       }
-      return [...RP.values()]
+      return [...ht.values()]
     }
   },
-  7105: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP,
-      f: () => SP
+  7347: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => At,
+      f: () => bt
     });
-    var AP = RP(71);
-    const fP = new WeakMap,
-      sP = PP => {
-        var JP;
-        const RP = PP.closest("[data-pad-slider]");
-        return RP && null !== (JP = fP.get(RP)) && void 0 !== JP ? JP : null
+    var Lt = ht(64);
+    const Rt = new WeakMap,
+      At = tt => {
+        var pt;
+        const ht = tt.closest("[data-pad-slider]");
+        return ht && null !== (pt = Rt.get(ht)) && void 0 !== pt ? pt : null
       },
-      SP = (PP, JP) => {
-        const RP = (0, AP.useRef)(JP);
-        RP.current = JP, (0, AP.useEffect)((() => {
-          if (PP.current) return ((PP, JP) => (fP.set(PP, JP), () => {
-            fP.get(PP) === JP && fP.delete(PP)
-          }))(PP.current, {
-            adjust: PP => {
-              RP.current.adjust(PP)
+      bt = (tt, pt) => {
+        const ht = (0, Lt.useRef)(pt);
+        ht.current = pt, (0, Lt.useEffect)((() => {
+          if (tt.current) return ((tt, pt) => (Rt.set(tt, pt), () => {
+            Rt.get(tt) === pt && Rt.delete(tt)
+          }))(tt.current, {
+            adjust: tt => {
+              ht.current.adjust(tt)
             },
-            setFraction: PP => {
-              RP.current.setFraction(PP)
+            setFraction: tt => {
+              ht.current.setFraction(tt)
             },
             endDrag: () => {
-              RP.current.endDrag()
+              ht.current.endDrag()
             }
           })
-        }), [PP])
+        }), [tt])
       }
   },
-  7129: (PP, JP, RP) => {
-    function AP(PP, JP) {
-      return SP(PP, JP)
+  7374: (tt, pt, ht) => {
+    function Lt(tt, pt) {
+      return bt(tt, pt)
     }
 
-    function fP(PP, JP) {
-      return SP(sP(PP), sP(JP))
+    function Rt(tt, pt) {
+      return bt(At(tt), At(pt))
     }
 
-    function sP(PP) {
-      var JP, RP, AP, fP, sP;
+    function At(tt) {
+      var pt, ht, Lt, Rt, At;
       return {
-        textureOverrides: null !== (JP = PP.textureOverrides) && void 0 !== JP ? JP : {},
-        modelOverrides: null !== (RP = PP.modelOverrides) && void 0 !== RP ? RP : {},
-        skyBoxes: null !== (AP = PP.skyBoxes) && void 0 !== AP ? AP : {},
-        customCss: null !== (fP = PP.customCss) && void 0 !== fP ? fP : {
+        textureOverrides: null !== (pt = tt.textureOverrides) && void 0 !== pt ? pt : {},
+        modelOverrides: null !== (ht = tt.modelOverrides) && void 0 !== ht ? ht : {},
+        skyBoxes: null !== (Lt = tt.skyBoxes) && void 0 !== Lt ? Lt : {},
+        customCss: null !== (Rt = tt.customCss) && void 0 !== Rt ? Rt : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (sP = PP.animations) && void 0 !== sP ? sP : {}
+        animations: null !== (At = tt.animations) && void 0 !== At ? At : {}
       }
     }
 
-    function SP(PP, JP) {
-      if (PP === JP) return !0;
-      if ("object" !== typeof PP || "object" !== typeof JP || null === PP || null === JP || Array.isArray(PP) !== Array.isArray(JP)) return !1;
-      const RP = PP,
-        AP = JP,
-        fP = Object.keys(RP);
-      return fP.length === Object.keys(AP).length && fP.every((PP => Object.prototype.hasOwnProperty.call(AP, PP) && SP(RP[PP], AP[PP])))
+    function bt(tt, pt) {
+      if (tt === pt) return !0;
+      if ("object" !== typeof tt || "object" !== typeof pt || null === tt || null === pt || Array.isArray(tt) !== Array.isArray(pt)) return !1;
+      const ht = tt,
+        Lt = pt,
+        Rt = Object.keys(ht);
+      return Rt.length === Object.keys(Lt).length && Rt.every((tt => Object.prototype.hasOwnProperty.call(Lt, tt) && bt(ht[tt], Lt[tt])))
     }
-    RP.d(JP, {
-      b: () => fP,
-      c: () => AP
+    ht.d(pt, {
+      b: () => Rt,
+      f: () => Lt
     })
   },
-  7125: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => SP,
-      f: () => GP
+  7366: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => bt,
+      f: () => Ut
     });
-    var AP = RP(2780),
-      fP = RP(7129);
-    let sP = null;
+    var Lt = ht(2707),
+      Rt = ht(7374);
+    let At = null;
 
-    function SP(PP) {
-      sP = {
-        pack: PP.metaData.id === AP.e ? null : PP
+    function bt(tt) {
+      At = {
+        pack: tt.metaData.id === Lt.c ? null : tt
       }
     }
 
-    function GP(PP) {
-      return !(null === sP || !(0, fP.c)(sP.pack, PP)) && (sP = null, !0)
+    function Ut(tt) {
+      return !(null === At || !(0, Rt.f)(At.pack, tt)) && (At = null, !0)
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

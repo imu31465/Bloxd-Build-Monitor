@@ -1,796 +1,769 @@
 export const id = 164;
 export const ids = [164];
 export const modules = {
-  8718: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      loadPageShaderPackCompiler: () => yJ
+  39718: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Jt,
+      g: () => Lp,
+      k: () => zt,
+      l: () => pp,
+      n: () => Et,
+      q: () => St
     });
-    var AP = {};
-    RP.r(AP), RP.d(AP, {
-      KSP: () => fP,
-      gC: () => sP,
-      default: () => CP,
-      BSP: () => SP,
-      QSP: () => GP,
-      initSync: () => QP,
-      BG: () => lP,
-      MSP: () => wP,
-      USP: () => IP,
-      tSP: () => gP,
-      vW: () => jP,
-      bSP: () => vP,
-      pC: () => yP,
-      VSP: () => zP
-    });
-    class fP {
-      static __wrap(PP) {
-        const JP = Object.create(fP.prototype);
-        return JP.__wbg_ptr = PP, xP.register(JP, JP.__wbg_ptr, JP), JP
-      }
-      __destroy_into_raw() {
-        const PP = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, xP.unregister(this), PP
-      }
-      free() {
-        const PP = this.__destroy_into_raw();
-        dP.E0O5(PP, 0)
-      }
-      get ESP() {
-        let PP, JP;
+    var Lt = ht(3042),
+      Rt = ht(3063),
+      At = ht(39684),
+      bt = ht(8997),
+      Ut = ht(6975),
+      Gt = ht(3058),
+      et = ht(3050),
+      kt = ht(39724),
+      mt = ht(39730);
+    const Tt = Reflect.apply,
+      Ot = "undefined" === typeof Worker ? void 0 : Worker,
+      rt = Ot?.prototype.postMessage,
+      ft = Ot?.prototype.terminate,
+      Kt = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      it = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      qt = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      ot = function() {
         try {
-          const RP = dP.TEO2(this.__wbg_ptr);
-          return PP = RP[0], JP = RP[1], TP(RP[0], RP[1])
-        } finally {
-          dP.L9PO(PP, JP, 1)
+          return (0, Ut.j)(Ot, "Worker", !0) && (0, Ut.j)(rt, "postMessage") && (0, Ut.j)(ft, "terminate") && (0, Ut.j)(qt, "buffer") && void 0 !== Kt && void 0 !== it
+        } catch {
+          return !1
+        }
+      }();
+    let It = !1;
+
+    function Qt() {
+      return ot && !It
+    }
+    class Yt {
+      worker = null;
+      failed = !1;
+      constructor() {
+        if (Qt()) try {
+          this.worker = Dt(), Tt(Kt, this.worker, ["error", () => {
+            this.failed = !0
+          }])
+        } catch {
+          this.stop()
         }
       }
-      get features() {
-        const PP = dP.AFAK(this.__wbg_ptr);
-        var JP = HP(PP[0], PP[1]);
-        return dP.L9PO(PP[0], 4 * PP[1], 4), JP
+      take() {
+        const tt = this.worker;
+        if (this.worker = null, null !== tt && this.failed) throw Tt(ft, tt, []), new Error("it did not run");
+        return tt
       }
-      get hooks() {
-        const PP = dP.AqJP(this.__wbg_ptr);
-        var JP = ZP(PP[0], PP[1]).slice();
-        return dP.L9PO(PP[0], 1 * PP[1], 1), JP
+      stop() {
+        const tt = this.worker;
+        this.worker = null, null !== tt && Tt(ft, tt, [])
       }
-      mapValidationMessage(PP, JP, RP, AP, fP) {
-        let sP, SP;
+    }
+    class Bt {
+      decoded;
+      worker;
+      reject;
+      constructor(tt, pt, ht, Lt, At) {
         try {
-          const wP = dP.jEUS(this.__wbg_ptr, PP, JP, RP, LP(AP), LP(fP));
-          var GP = wP[0],
-            lP = wP[1];
-          if (wP[3]) throw GP = 0, lP = 0, oP(wP[2]);
-          return sP = GP, SP = lP, TP(GP, lP)
-        } finally {
-          dP.L9PO(sP, SP, 1)
+          this.worker = At?.take() ?? Dt()
+        } catch (Ut) {
+          throw It = !0, new Error(`The zstd decoder's worker did not start: ${(0,Gt.h)(Ut)}`)
         }
+        const bt = this.worker;
+        this.decoded = (0, Rt.f)(((pt, Rt) => {
+          this.reject = Rt;
+          const At = (tt, pt) => {
+            Tt(Kt, bt, [tt, pt])
+          };
+          At("message", (tt => {
+            Lt();
+            try {
+              const Lt = Tt(it, tt, []);
+              if (!0 === Lt) pt();
+              else {
+                if ("string" === typeof Lt) throw Lt.startsWith(Gt.e) && (It = !0), new Error(Lt);
+                ht(Lt, Tt(et.v, Lt, []))
+              }
+            } catch (Ut) {
+              Rt(Ut)
+            }
+          })), At("error", (() => {
+            It = !0, Rt(new Error("The zstd decoder's worker did not run"))
+          })), At("messageerror", (() => {
+            Rt(new Error(`${tt}'s decoder sent a piece that could not be read`))
+          }))
+        })), (0, et.X)(this.decoded), Tt(rt, bt, [
+          [tt, pt]
+        ])
       }
-      get moduleCodes() {
-        const PP = dP.xPCK(this.__wbg_ptr);
-        var JP = HP(PP[0], PP[1]);
-        return dP.L9PO(PP[0], 4 * PP[1], 4), JP
+      push(tt) {
+        Tt(rt, this.worker, [tt, [Tt(qt, tt, [])]])
       }
-      get uSP() {
-        let PP, JP;
+      end() {
+        Tt(rt, this.worker, [null])
+      }
+      markWorkerFailed() {
+        It = !0
+      }
+      fail(tt) {
+        this.reject(tt), this.terminate()
+      }
+      terminate() {
+        Tt(ft, this.worker, [])
+      }
+    }
+
+    function Dt() {
+      if (globalThis.Worker !== Ot) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(ht.p + ht.u(89), ht.b), {
+        name: "wasmZstdDecoder",
+        type: "module"
+      })
+    }
+    const Mt = Reflect.apply,
+      Ct = ArrayBuffer,
+      jt = "undefined" === typeof Response ? void 0 : Response,
+      lt = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      Xt = function() {
+        let tt;
+        void 0 !== lt && new lt({
+          __proto__: null,
+          start(pt) {
+            const {
+              enqueue: ht,
+              close: Lt,
+              error: Rt
+            } = Object.getPrototypeOf(pt);
+            tt = {
+              enqueue: ht,
+              close: Lt,
+              error: Rt
+            }
+          }
+        }, {
+          __proto__: null
+        });
+        return tt
+      }(),
+      st = function() {
         try {
-          const RP = dP.prmd(this.__wbg_ptr);
-          return PP = RP[0], JP = RP[1], TP(RP[0], RP[1])
-        } finally {
-          dP.L9PO(PP, JP, 1)
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== Xt && (0, Ut.j)(jt, "Response", !0) && (0, Ut.j)(lt, "ReadableStream", !0) && (0, Ut.j)(Xt.enqueue, "enqueue") && (0, Ut.j)(Xt.close, "close") && (0, Ut.j)(Xt.error, "error") && (0, Ut.j)(et.ab, "body") && (0, Ut.j)(et.P, "getReader") && (0, Ut.j)(et.Z, "read")
+        } catch {
+          return !1
         }
-      }
-      get reads() {
-        const PP = dP.MNJH(this.__wbg_ptr);
-        var JP = HP(PP[0], PP[1]);
-        return dP.L9PO(PP[0], 4 * PP[1], 4), JP
-      }
-      get validationModuleCodes() {
-        const PP = dP.Z25l(this.__wbg_ptr);
-        var JP = HP(PP[0], PP[1]);
-        return dP.L9PO(PP[0], 4 * PP[1], 4), JP
-      }
-      get validationModuleKeys() {
-        const PP = dP.KKpE(this.__wbg_ptr);
-        var JP = ZP(PP[0], PP[1]).slice();
-        return dP.L9PO(PP[0], 1 * PP[1], 1), JP
-      }
-      get variantFlags() {
-        const PP = dP.VQRf(this.__wbg_ptr);
-        var JP, RP, AP = (JP = PP[0], RP = PP[1], JP >>>= 0, (null !== hP && 0 !== hP.byteLength || (hP = new Uint16Array(dP.memory.buffer)), hP).subarray(JP / 2, JP / 2 + RP)).slice();
-        return dP.L9PO(PP[0], 2 * PP[1], 2), AP
-      }
-      get PGP() {
-        let PP, JP;
+      }();
+    async function dt(tt, pt, ht, Lt, At, bt, Ut) {
+      const kt = new Ct(pt),
+        {
+          controller: mt,
+          compiled: Tt
+        } = function(tt) {
+          try {
+            let tt;
+            const pt = new lt({
+                __proto__: null,
+                start(pt) {
+                  tt = pt
+                }
+              }, {
+                __proto__: null
+              }),
+              ht = new jt(pt, {
+                __proto__: null,
+                headers: {
+                  __proto__: null,
+                  "Content-Type": "application/wasm"
+                }
+              });
+            return {
+              controller: tt,
+              compiled: (0, et.X)((0, et.B)((0, et.db)(ht)))
+            }
+          } catch (pt) {
+            throw new Error(`${tt} could not be streamed into a compile: ${(0,Gt.h)(pt)}`)
+          }
+        }(tt),
+        {
+          enqueue: Ot,
+          close: rt,
+          error: ft
+        } = Xt,
+        Kt = tt => {
+          try {
+            Mt(ft, mt, [tt])
+          } catch {}
+        };
+      let it = 0;
+      const qt = (ht, Lt) => {
+        if (it + Lt > pt) throw new Error(`${tt} decoded past its module's ${pt} bytes`);
+        Mt(et.bb, new et.p(kt), [new et.p(ht), it]);
         try {
-          const RP = dP.W8Wp(this.__wbg_ptr);
-          return PP = RP[0], JP = RP[1], TP(RP[0], RP[1])
-        } finally {
-          dP.L9PO(PP, JP, 1)
+          Mt(Ot, mt, [new et.p(kt, it, Lt)])
+        } catch {}
+        it += Lt
+      };
+      let ot, It;
+      try {
+        ot = new Bt(tt, pt, qt, Lt, Ut)
+      } catch (st) {
+        throw Kt(st), st
+      }
+      const Qt = tt => {
+        ot.fail(tt), void 0 !== It && Wt(It)
+      };
+      let Yt = !1;
+      ht.addEventListener("abort", (() => {
+        Yt && ot.markWorkerFailed(), Qt(new Error(`${tt} stalled`))
+      }), {
+        once: !0
+      }), (0, Rt.q)(Tt, (() => {}), Qt);
+      try {
+        let bt;
+        try {
+          bt = await fetch(tt, {
+            signal: ht
+          })
+        } catch (st) {
+          throw new Error(`Fetching ${tt} failed: ${(0,Gt.h)(st)}`)
         }
+        const {
+          ok: Ut,
+          status: kt,
+          body: mt
+        } = function(tt, pt) {
+          try {
+            const {
+              ok: tt,
+              status: ht
+            } = pt;
+            return {
+              ok: tt,
+              status: ht,
+              body: Mt(et.ab, pt, [])
+            }
+          } catch {
+            throw new Error(`${tt} came in a response a page script made`)
+          }
+        }(tt, bt);
+        if (!Ut) throw new Error(`Fetching ${tt} failed: HTTP ${kt}`);
+        Lt();
+        const Tt = Mt(et.P, mt, []);
+        It = Tt;
+        const Ot = () => {
+          Wt(Tt)
+        };
+        for ((0, Rt.q)(ot.decoded, Ot, Ot);;) {
+          let pt;
+          try {
+            pt = await Mt(et.Z, Tt, [])
+          } catch (st) {
+            throw new Error(`Downloading ${tt} failed: ${(0,Gt.h)(st)}`)
+          }
+          if (pt.done) break;
+          Lt(), ot.push(pt.value)
+        }
+        if (Yt = !0, ot.end(), await ot.decoded, At(), it !== pt) throw new Error(`${tt} ended before its module did`)
+      } catch (st) {
+        throw Kt(st), Qt(st), st
       }
-    }
-
-    function sP(PP, JP, RP, AP, sP, SP, GP) {
-      const lP = XP(PP, dP.Cf9h),
-        wP = KP,
-        IP = XP(JP, dP.Cf9h),
-        gP = KP,
-        jP = XP(RP, dP.Cf9h),
-        vP = KP,
-        yP = rP(AP, dP.Cf9h),
-        zP = KP,
-        pP = XP(sP, dP.Cf9h),
-        xP = KP,
-        LP = XP(SP, dP.Cf9h),
-        HP = KP,
-        ZP = XP(GP, dP.Cf9h),
-        nP = KP,
-        DP = dP.ksRU(lP, wP, IP, gP, jP, vP, yP, zP, pP, xP, LP, HP, ZP, nP);
-      if (DP[2]) throw oP(DP[1]);
-      return fP.__wrap(DP[0])
-    }
-
-    function SP() {
-      const PP = dP.YYs4();
-      var JP = HP(PP[0], PP[1]);
-      return dP.L9PO(PP[0], 4 * PP[1], 4), JP
-    }
-
-    function GP() {
-      const PP = dP.KVPM();
-      var JP = HP(PP[0], PP[1]);
-      return dP.L9PO(PP[0], 4 * PP[1], 4), JP
-    }
-
-    function lP() {
-      dP.qhLw()
-    }
-
-    function wP(PP, JP, RP, AP, fP) {
-      let sP, SP;
+      ot.terminate();
       try {
-        const wP = XP(PP, dP.Cf9h),
-          IP = KP,
-          gP = rP(JP, dP.Cf9h),
-          jP = KP,
-          vP = XP(RP, dP.Cf9h),
-          yP = KP,
-          zP = rP(AP, dP.Cf9h),
-          pP = KP,
-          xP = function(PP, JP) {
-            const RP = JP(1 * PP.length, 1) >>> 0;
-            return iP().set(PP, RP / 1), KP = PP.length, RP
-          }(fP, dP.Cf9h),
-          LP = KP,
-          HP = dP.HLVz(wP, IP, gP, jP, vP, yP, zP, pP, xP, LP);
-        var GP = HP[0],
-          lP = HP[1];
-        if (HP[3]) throw GP = 0, lP = 0, oP(HP[2]);
-        return sP = GP, SP = lP, TP(GP, lP)
-      } finally {
-        dP.L9PO(sP, SP, 1)
-      }
+        Mt(rt, mt, [])
+      } catch {}
+      const Dt = await Tt;
+      return void 0 !== bt && await (0, et.y)(tt, new et.p(kt), {
+        sha256: bt.sha256,
+        onMismatch: () => {}
+      }), Dt
     }
 
-    function IP() {
-      let PP, JP;
+    function Wt(tt) {
       try {
-        const RP = dP.i9p0();
-        return PP = RP[0], JP = RP[1], TP(RP[0], RP[1])
-      } finally {
-        dP.L9PO(PP, JP, 1)
-      }
+        (0, et.X)(tt.cancel())
+      } catch {}
     }
+    const ut = ".zst.bin",
+      Pt = 1e3;
+    let gt = null;
 
-    function gP(PP) {
-      let JP, RP;
+    function Ft(tt) {
+      return gt ??= function() {
+        const tt = new Map,
+          pt = "bloxd_wasm_webgpu:5800113,bloxd_wasm_webgl:6362095,bloxd_wasm_webgl1:5210713,bloxd_wasm_workers:222024,bloxd_wasm_models:479401,bloxd_wasm_client:3845584";
+        for (const ht of pt?.split(",") ?? []) {
+          const [pt = "", Lt] = ht.split(":"), Rt = Number(Lt);
+          Number.isInteger(Rt) && Rt > 0 && tt.set(pt, Rt)
+        }
+        return tt
+      }(), gt.get(tt)
+    }
+    async function nt(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const Lt = Ft(tt.name);
+      if (void 0 === Lt) return vt(await Zt(tt, pt, ht), "cold-wasm");
+      const At = st ? new Yt : null;
+      let bt;
       try {
-        const sP = dP.S10l(PP);
-        var AP = sP[0],
-          fP = sP[1];
-        if (sP[3]) throw AP = 0, fP = 0, oP(sP[2]);
-        return JP = AP, RP = fP, TP(AP, fP)
+        if ((0, mt.c)(tt.url()) && await async function(tt) {
+            const pt = new AbortController;
+            let ht;
+            const Lt = (0, Rt.f)((tt => {
+              ht = setTimeout((() => {
+                pt.abort(), tt(null)
+              }), Pt)
+            }));
+            try {
+              const ht = fetch(tt.href, {
+                  cache: "only-if-cached",
+                  mode: "same-origin",
+                  signal: pt.signal
+                }),
+                At = await (0, Rt.o)([ht, Lt]);
+              return !!At?.ok && ((0, et.X)(At.body.cancel()), !0)
+            } catch {
+              return !1
+            } finally {
+              clearTimeout(ht)
+            }
+          }(tt.url())) return At?.stop(), await async function(tt, pt, ht, Lt) {
+          let Rt = !1;
+          const At = ht && {
+            sha256: ht.sha256,
+            onMismatch: () => {
+              Rt = !0
+            }
+          };
+          try {
+            return vt(await Zt(tt, At, {
+              ...Lt,
+              reloadOnMismatch: !1
+            }), "warm")
+          } catch (bt) {
+            const At = await yt(tt, pt, ht, null);
+            if (null === At) {
+              if (!Rt) throw bt;
+              console.warn(`${(0,Gt.h)(bt)}: downloading it again past the HTTP cache`);
+              const pt = await Zt(tt, ht, {
+                ...Lt,
+                reload: !0
+              });
+              return ht?.onReloaded?.(), vt(pt, "warm-reloaded")
+            }
+            return console.warn(`${tt.url().href} from the HTTP cache failed: ${(0,Gt.h)(bt)}: loaded its copy instead`), (0, kt.i)(tt), vt(At, Rt ? "warm-refused" : "warm-broken")
+          }
+        }(tt, Lt, pt, ht);
+        bt = await yt(tt, Lt, pt, At)
       } finally {
-        dP.L9PO(JP, RP, 1)
+        At?.stop()
       }
+      return null !== bt ? ((0, kt.j)(tt), vt(bt, "cold-worker")) : vt(await Zt(tt, pt, ht), "cold-wasm")
     }
 
-    function jP() {
-      return dP.Ibp3() >>> 0
-    }
-
-    function vP() {
-      let PP, JP;
-      try {
-        const RP = dP.Gnj2();
-        return PP = RP[0], JP = RP[1], TP(RP[0], RP[1])
-      } finally {
-        dP.L9PO(PP, JP, 1)
-      }
-    }
-
-    function yP(PP, JP) {
-      let RP, AP;
-      try {
-        const SP = XP(PP, dP.Cf9h),
-          GP = KP,
-          lP = rP(JP, dP.Cf9h),
-          wP = KP,
-          IP = dP.TwuQ(SP, GP, lP, wP);
-        var fP = IP[0],
-          sP = IP[1];
-        if (IP[3]) throw fP = 0, sP = 0, oP(IP[2]);
-        return RP = fP, AP = sP, TP(fP, sP)
-      } finally {
-        dP.L9PO(RP, AP, 1)
-      }
-    }
-
-    function zP(PP) {
-      let JP, RP;
-      try {
-        const sP = dP.HTBr(LP(PP));
-        var AP = sP[0],
-          fP = sP[1];
-        if (sP[3]) throw AP = 0, fP = 0, oP(sP[2]);
-        return JP = AP, RP = fP, TP(AP, fP)
-      } finally {
-        dP.L9PO(JP, RP, 1)
-      }
-    }
-
-    function pP() {
+    function vt(tt, pt) {
       return {
         __proto__: null,
-        Qzoj: {
-          __proto__: null,
-          lQfq: function(PP, JP) {
-            return LP(Error(TP(PP, JP)))
-          },
-          GbQL: function(PP) {
-            return null === WP(PP)
-          },
-          V7Vq: function(PP) {
-            return "string" === typeof WP(PP)
-          },
-          J0Ue: function(PP, JP) {
-            const RP = WP(JP),
-              AP = "string" === typeof RP ? RP : void 0;
-            var fP, sP = void 0 === (fP = AP) || null === fP ? 0 : function(PP, JP, RP) {
-                if (void 0 === RP) {
-                  const RP = kP.encode(PP),
-                    AP = JP(RP.length, 1) >>> 0;
-                  return iP().subarray(AP, AP + RP.length).set(RP), KP = RP.length, AP
-                }
-                let AP = PP.length,
-                  fP = JP(AP, 1) >>> 0;
-                const sP = iP();
-                let SP = 0;
-                for (; SP < AP; SP++) {
-                  const JP = PP.charCodeAt(SP);
-                  if (JP > 127) break;
-                  sP[fP + SP] = JP
-                }
-                if (SP !== AP) {
-                  0 !== SP && (PP = PP.slice(SP)), fP = RP(fP, AP, AP = SP + 3 * PP.length, 1) >>> 0;
-                  const JP = iP().subarray(fP + SP, fP + AP);
-                  SP += kP.encodeInto(PP, JP).written, fP = RP(fP, AP, SP, 1) >>> 0
-                }
-                return KP = SP, fP
-              }(AP, dP.Cf9h, dP.L2Xi),
-              SP = KP;
-            DP().setInt32(PP + 4, SP, !0), DP().setInt32(PP + 0, sP, !0)
-          },
-          S8AS: function(PP, JP) {
-            throw new Error(TP(PP, JP))
-          },
-          YHYX: function(PP, JP) {
-            return WP(PP).charCodeAt(JP >>> 0)
-          },
-          CcS9: function(PP, JP) {
-            console.error(TP(PP, JP))
-          },
-          Iuut: function(PP) {
-            return WP(PP).length
-          },
-          oZ9n: function(PP, JP) {
-            return LP(TP(PP, JP))
-          },
-          aaHg: function(PP) {
-            oP(PP)
-          }
-        }
+        module: tt,
+        path: pt
       }
     }
-    Symbol.dispose && (fP.prototype[Symbol.dispose] = fP.prototype.free);
-    const xP = "undefined" === typeof FinalizationRegistry ? {
-      register: () => {},
-      unregister: () => {}
-    } : new FinalizationRegistry((PP => dP.E0O5(PP, 1)));
 
-    function LP(PP) {
-      OP === mP.length && mP.push(mP.length + 1);
-      const JP = OP;
-      return OP = mP[JP], mP[JP] = PP, JP
-    }
-
-    function HP(PP, JP) {
-      PP >>>= 0;
-      const RP = DP(),
-        AP = [];
-      for (let fP = PP; fP < PP + 4 * JP; fP += 4) AP.push(oP(RP.getUint32(fP, !0)));
-      return AP
-    }
-
-    function ZP(PP, JP) {
-      return PP >>>= 0, iP().subarray(PP / 1, PP / 1 + JP)
-    }
-    let nP = null;
-
-    function DP() {
-      return null !== nP && nP.buffer === dP.memory.buffer || (nP = new DataView(dP.memory.buffer)), nP
-    }
-
-    function TP(PP, JP) {
-      return function(PP, JP) {
-        FP += JP, FP >= cP && (NP = new TextDecoder("utf-8", {
-          ignoreBOM: !0,
-          fatal: !0
-        }), NP.decode(), FP = JP);
-        return NP.decode(iP().subarray(PP, PP + JP))
-      }(PP >>> 0, JP)
-    }
-    let hP = null;
-    let aP = null;
-    let YP = null;
-
-    function iP() {
-      return null !== YP && 0 !== YP.byteLength || (YP = new Uint8Array(dP.memory.buffer)), YP
-    }
-
-    function WP(PP) {
-      return mP[PP]
-    }
-    let mP = new Array(1024).fill(void 0);
-    mP.push(void 0, null, !0, !1);
-    let OP = mP.length;
-
-    function rP(PP, JP) {
-      const RP = JP(4 * PP.length, 4) >>> 0;
-      return (null !== aP && 0 !== aP.byteLength || (aP = new Uint32Array(dP.memory.buffer)), aP).set(PP, RP / 4), KP = PP.length, RP
-    }
-
-    function XP(PP, JP) {
-      const RP = JP(4 * PP.length, 4) >>> 0,
-        AP = DP();
-      for (let fP = 0; fP < PP.length; fP++) AP.setUint32(RP + 4 * fP, LP(PP[fP]), !0);
-      return KP = PP.length, RP
-    }
-
-    function oP(PP) {
-      const JP = WP(PP);
-      return function(PP) {
-        PP < 1028 || (mP[PP] = OP, OP = PP)
-      }(PP), JP
-    }
-    let NP = new TextDecoder("utf-8", {
-      ignoreBOM: !0,
-      fatal: !0
-    });
-    NP.decode();
-    const cP = 2146435072;
-    let FP = 0;
-    const kP = new TextEncoder;
-    "encodeInto" in kP || (kP.encodeInto = function(PP, JP) {
-      const RP = kP.encode(PP);
-      return JP.set(RP), {
-        read: PP.length,
-        written: RP.length
-      }
-    });
-    let qP, eP, dP, KP = 0;
-
-    function BP(PP, JP) {
-      return eP = PP, dP = PP.exports, qP = JP, nP = null, hP = null, aP = null, YP = null, dP.QOjV(), dP
-    }
-
-    function QP(PP) {
-      if (void 0 !== dP) return dP;
-      void 0 !== PP && (Object.getPrototypeOf(PP) === Object.prototype ? ({
-        module: PP
-      } = PP) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const JP = pP();
-      PP instanceof WebAssembly.Module || (PP = new WebAssembly.Module(PP));
-      return BP(new WebAssembly.Instance(PP, JP), PP)
-    }
-    async function CP(PP) {
-      if (void 0 !== dP) return dP;
-      void 0 !== PP && (Object.getPrototypeOf(PP) === Object.prototype ? ({
-        module_or_path: PP
-      } = PP) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const JP = pP();
-      ("string" === typeof PP || "function" === typeof Request && PP instanceof Request || "function" === typeof URL && PP instanceof URL) && (PP = fetch(PP));
-      const {
-        instance: RP,
-        module: AP
-      } = await async function(PP, JP) {
-        if ("function" === typeof Response && PP instanceof Response) {
-          if (!PP.ok) throw new Error(`failed to fetch Wasm: ${PP.status} ${PP.statusText} fetching '${PP.url}'`);
-          if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(PP, JP)
-          } catch (RP) {
-            if (! function(PP) {
-                switch (PP) {
-                  case "basic":
-                  case "cors":
-                  case "default":
-                    return !0
-                }
-                return !1
-              }(PP.type) || "application/wasm" === PP.headers.get("Content-Type")) throw RP;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", RP)
-          }
-          const AP = await PP.arrayBuffer();
-          return await WebAssembly.instantiate(AP, JP)
-        } {
-          const RP = await WebAssembly.instantiate(PP, JP);
-          return RP instanceof WebAssembly.Instance ? {
-            instance: RP,
-            module: PP
-          } : RP
+    function Zt(tt, pt, ht) {
+      return void 0 === Ft(tt.name) ? (0, et.H)(tt.url(), pt, ht) : (0, et.H)(tt.url(), pt, {
+        ...ht,
+        hideThen: !0,
+        onDownloaded: () => {
+          (0, mt.k)(tt.url()), ht.onDownloaded?.()
         }
-      }(await PP, JP);
-      return BP(RP, AP)
+      })
     }
-    var MP = RP(3042),
-      UP = RP(8724);
-    class tP extends Error {
-      stage;
-      constructor(PP, JP) {
-        super((0, MP.D)(PP, JP), {
-          cause: JP
-        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = PP
-      }
-    }
-    let bP = null,
-      VP = null;
-
-    function EP() {
-      return bP ? Promise.resolve(bP) : (VP || (VP = async function() {
-        let PP;
-        try {
-          PP = await (0, MP.F)(new RP.U(RP(8728)), (0, UP.e)("bloxd_wasm_shader_pack", "optional"))
-        } catch (JP) {
-          throw new tP((0, MP.H)(JP), JP)
-        }
-        try {
-          await CP({
-            module_or_path: PP
-          })
-        } catch (JP) {
-          throw new tP("instantiate", JP)
-        }
-        return bP = AP, bP
-      }(), VP.then(void 0, (() => {
-        VP = null
-      }))), VP)
-    }
-    var uP = RP(8736);
-
-    function PJ(PP) {
-      let [JP, RP, AP, fP] = PP;
-      const sP = {
-        file: JP,
-        line: RP,
-        message: AP
-      };
-      return fP && (sP.variants = fP.map(uP.j)), sP
-    }
-
-    function JJ(PP) {
-      return JSON.parse(PP).map(PJ)
-    }
-
-    function RJ(PP, JP) {
-      if (!Number.isInteger(PP) || PP < 0 || PP > 4294967295) throw new Error(`${JP} ${PP} is not a whole number from 0 to 4294967295`);
-      return PP
-    }
-
-    function AJ(PP) {
-      return [PP.named.map((PP => PP.name)), Uint32Array.from(PP.named, (PP => RJ(PP.id, "Texture ID")))]
-    }
-    const fJ = new WeakMap;
-    const sJ = new WeakMap,
-      SJ = new WeakSet;
-
-    function GJ(PP, JP) {
-      if (SJ.has(PP)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+    async function yt(tt, pt, ht, Lt) {
+      if (!st || !Qt()) return null;
+      const Rt = tt.url(),
+        At = `${Rt.href}${ut}`;
       try {
-        return JP()
-      } catch (RP) {
-        throw RP instanceof WebAssembly.RuntimeError && SJ.add(PP), RP
+        return await (0, et.cb)(At, ((tt, Rt, bt) => dt(At, pt, tt, Rt, bt, ht, Lt)))
+      } catch (bt) {
+        return console.warn(`${(0,Gt.h)(bt)}: loading ${Rt.href} instead`), null
       }
     }
+    let Nt = null,
+      wt = !1;
+    const xt = new Map,
+      Ht = new Map;
+    let Vt = null;
 
-    function lJ(PP) {
-      let JP = sJ.get(PP);
-      if (!JP) {
-        let RP, AP;
-        JP = {
-          gC: (JP, RP) => GJ(PP, (() => function(PP, JP, RP) {
-            const AP = PP.gC(JP.map((PP => PP.path)), JP.map((PP => PP.source)), ...AJ(RP), RP.aliases.map((PP => PP.name)), RP.aliases.map((PP => PP.texture)), RP.aliases.map((PP => PP.kind)));
-            let fP = !1;
-            try {
-              const PP = AP.validationModuleCodes,
-                JP = Array.from(AP.validationModuleKeys, ((JP, RP) => ({
-                  key: (0, uP.j)(JP),
-                  code: PP[RP]
-                }))),
-                RP = {
-                  errors: JJ(AP.ESP),
-                  offInStrict: JJ(AP.uSP),
-                  warnings: JJ(AP.PGP),
-                  variants: (0, uP.f)(AP),
-                  validationModules: JP,
-                  features: AP.features
-                };
-              return JP.forEach(((PP, JP) => {
-                fJ.set(PP, {
-                  pack: AP,
-                  index: JP
-                })
-              })), fP = JP.length > 0, RP
-            } finally {
-              fP || AP.free()
-            }
-          }(PP, JP, RP))),
-          mapValidationMessage: (JP, RP) => {
-            const AP = fJ.get(JP);
-            if (!AP) throw new Error("mapValidationMessage takes a validation module this compiler made");
-            return PJ(JSON.parse(GJ(PP, (() => AP.pack.mapValidationMessage(AP.index, RP.lineNum, RP.linePos, RP.message, RP.type)))))
-          },
-          MSP: JP => GJ(PP, (() => function(PP, JP) {
-            const RP = new Int32Array(JP.length),
-              AP = [];
-            return JP.forEach(((PP, JP) => {
-              RP[JP] = PP.variants ? PP.variants.length : -1;
-              for (const RP of PP.variants ?? []) AP.push((0, uP.h)(RP))
-            })), JJ(PP.MSP(JP.map((PP => PP.file)), Uint32Array.from(JP, (PP => RJ(PP.line, "Diagnostic line"))), JP.map((PP => PP.message)), RP, Uint8Array.from(AP)))
-          }(PP, JP))),
-          pC: JP => GJ(PP, (() => PP.pC(...AJ(JP)))),
-          get SHADER_PACK_HEADER_VERSION() {
-            return RP ??= GJ(PP, (() => PP.bSP())), RP
-          },
-          get DEFAULT_SHADER_PACK_FILES() {
-            return AP ??= GJ(PP, (() => {
-              const JP = PP.QSP();
-              return PP.BSP().map(((PP, RP) => ({
-                path: PP,
-                source: JP[RP]
-              })))
-            })), AP
-          },
-          VSP: JP => GJ(PP, (() => PP.VSP(JP))),
-          resolveHeader: JP => GJ(PP, (() => PP.tSP((0, uP.h)(JP)))),
-          USP: () => GJ(PP, (() => PP.USP()))
-        }, sJ.set(PP, JP)
-      }
-      return JP
+    function ct(tt) {
+      const pt = pt => tt.filter((tt => xt.get(tt)?.state === pt)).length,
+        ht = pt("compiled");
+      return ht > 0 && ht === tt.length ? "compiled" : ht + pt("compiling") > 0 ? "compiling" : "none"
     }
-    var wJ = RP(5386),
-      IJ = RP(1020),
-      gJ = RP(5037);
-    const jJ = "bloxdShaderPackWasmFailureReported";
-    let vJ = null;
 
-    function yJ() {
-      return vJ ??= async function() {
-        if ("undefined" === typeof WebAssembly) return zJ("unsupported", "This browser has no WebAssembly"), null;
-        const PP = (0, gJ.loadShaderPackTextures)().then((() => !0), (PP => (console.error("Could not load the shader pack textures, so shader packs can't run", PP), !1)));
-        try {
-          await (0, IJ.m)();
-          const JP = await async function() {
-            let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EP;
-            return lJ(await PP())
-          }();
-          return await PP ? JP : null
-        } catch (JP) {
-          const PP = JP instanceof Error ? JP.message : String(JP);
-          return zJ(wJ.c[JP instanceof tP ? JP.stage : "instantiate"], PP), null
+    function zt() {
+      return Vt ?? ct([...xt.keys()])
+    }
+
+    function Et(tt, pt, ht) {
+      return null === Nt ? Nt = tp(tt, pt, ht?.memoryMaximumBytes) : tt !== Nt.build ? console.warn(`Bloxd wasm: ${tt.name} was asked for after ${Nt.build.name} started loading, which this thread keeps`) : pt.name !== Nt.workers.name && console.warn(`Bloxd wasm: ${pt.name} was asked for workers after ${Nt.workers.name}, which this thread keeps`), ht?.reloadFailedDownload && !wt && (0, Lt.Z)() && (wt = !0, Nt = tp(Nt.build, Nt.workers, Nt.memoryMaximumBytes)), Nt.loaded
+    }
+
+    function St(tt) {
+      return null === Nt ? (0, Rt.f)((tt => {
+        tt(!1)
+      })) : ((0, Lt.Y)() && (Nt = tp(Nt.build, Nt.workers, tt ?? Nt.memoryMaximumBytes)), Nt.loaded)
+    }
+
+    function Jt(tt, pt) {
+      if (null !== Nt) return (0, Rt.d)([]);
+      const ht = tt.filter((tt => !xt.has(tt.name))).map((tt => {
+        const ht = new AbortController,
+          Lt = () => {
+            Ut.downloaded = !1, null !== Nt && ht.abort()
+          },
+          Ut = {
+            compiled: (0, At.b)((() => Zt(tt, (0, bt.c)(tt.name, "ahead"), {
+              priority: pt,
+              pA: ht.signal,
+              onDownloaded: () => {
+                Ut.downloaded = !0
+              },
+              onRefetch: Lt,
+              retries: {
+                onRetry: Lt
+              }
+            }))),
+            cancel: ht,
+            downloaded: !1,
+            state: "compiling"
+          };
+        return xt.set(tt.name, Ut), (0, Rt.f)((pt => {
+          (0, Rt.q)(Ut.compiled, (() => {
+            Ut.downloaded = !0, Ut.state = "compiled", pt()
+          }), (Lt => {
+            Ut.state = "failed", ht.signal.aborted || console.warn(`Bloxd wasm: ${tt.name}'s compile ahead of the load failed: the load compiles it afresh`, Lt), pt()
+          }))
+        }))
+      }));
+      return (0, Rt.d)(ht)
+    }
+
+    function tp(tt, pt, ht) {
+      Vt ??= ct(pt.name === tt.name ? [tt.name] : [tt.name, pt.name]);
+      const At = (0, Lt.E)((async () => {
+        (0, Ut.A)(), Ht.clear();
+        const ht = hp(tt),
+          Lt = pt.name === tt.name ? ht : hp(pt);
+        for (const {
+            cancel: tt
+          }
+          of xt.values()) tt.abort();
+        xt.clear(), await (0, Rt.d)([ht, Lt]);
+        const At = await ht,
+          bt = await Lt;
+        return (0, Ut.A)(), {
+          module: At,
+          workerModule: bt
         }
-      }(), vJ
-    }
-
-    function zJ(PP, JP) {
-      (0, wJ.h)(jJ, `Shader pack wasm ${PP}, so shader packs can't run: ${JP}`, JP, `shader_pack_${PP}`)
-    }
-  },
-  8728: (PP, JP, RP) => {
-    PP.exports = RP.p + "static/media/bloxd_wasm_shader_pack_bg.5b28b0e1ced4389ffc73.wasm"
-  },
-  8724: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => SP
-    });
-    var AP = RP(3042),
-      fP = RP(6697),
-      sP = RP(6693);
-
-    function SP(PP, JP) {
-      const RP = Object.prototype.hasOwnProperty.call(fP.d, PP) ? fP.d[PP]() : void 0;
-      if (void 0 !== RP) return {
-        sha256: RP,
-        onMismatch: () => {
-          (0, sP.B)(PP, JP)
-        },
-        onReloaded: () => {
-          (0, sP.B)(PP, "reload")
-        }
-      };
-      throw new AP.h(`${PP} has no release digest, so this build refuses it`)
-    }
-  },
-  8736: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => iP,
-      f: () => WP,
-      h: () => hP,
-      j: () => TP
-    });
-    var AP = RP(8741);
-    const fP = 8,
-      sP = 3,
-      SP = 1,
-      GP = 2,
-      lP = 4,
-      wP = 8,
-      IP = 16,
-      gP = 32,
-      jP = 64,
-      vP = 128,
-      yP = 256,
-      zP = 512,
-      pP = 1024,
-      xP = 2048,
-      LP = 16384,
-      HP = 32768,
-      ZP = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", AP.l, AP.i];
-
-    function nP(PP) {
-      if (!PP) return 0;
-      const JP = ZP.indexOf(PP);
-      if (JP <= 0) throw new Error(`"${PP}" is not a shader pack hook function`);
-      return JP
-    }
-
-    function DP(PP) {
-      if (0 === PP) return null;
-      const JP = ZP[PP];
-      if (void 0 === JP) throw new Error(`${PP} is not a shader pack hook function id`);
-      return JP
-    }
-
-    function TP(PP) {
-      const JP = AP.c.length;
+      }), tt, ht);
       return {
-        strict: PP >= JP,
-        program: AP.c[PP % JP]
+        build: tt,
+        workers: pt,
+        memoryMaximumBytes: ht,
+        loaded: At
       }
     }
 
-    function hP(PP) {
-      return Number(PP.strict) * AP.c.length + AP.c.indexOf(PP.program)
+    function pp(tt) {
+      return Ht.get(tt)
     }
 
-    function aP(PP) {
-      return "" === PP ? [] : PP.split(" ")
-    }
-
-    function YP(PP) {
-      if (null === PP) return 0;
-      if (PP === AP.l) return yP;
-      if (PP === AP.i) return zP;
-      throw new Error(`"${PP}" is not what bloxdSky calls`)
-    }
-
-    function iP(PP) {
-      const JP = {
-        variantFlags: new Uint16Array(fP),
-        hooks: new Uint8Array(fP * sP),
-        moduleCodes: Array(fP).fill(""),
-        reads: Array(2 * fP).fill("")
-      };
-      for (const RP of PP) {
-        const PP = hP(RP.key),
-          AP = (PP, JP) => null === RP.hooks.surface || RP.reads.fragment.includes(PP) ? 0 : JP;
-        JP.variantFlags[PP] = (RP.sceneDepth ? SP : 0) | (RP.movesVertices ? GP : 0) | (RP.sunShadow ? lP : 0) | (RP.airShadow ? wP : 0) | (RP.discards ? IP : 0) | AP("localPosition", gP) | AP("enchantSpeed", jP) | AP("enchantTier", vP) | YP(RP.sky) | (RP.noise ? pP : 0) | (RP.stars ? xP : 0) | (RP.texel ? LP : 0) | (RP.skyCells ? HP : 0), JP.hooks[PP * sP] = nP(RP.hooks.vertex), JP.hooks[PP * sP + 1] = nP(RP.hooks.surface), JP.hooks[PP * sP + 2] = nP(RP.hooks.light), JP.moduleCodes[PP] = RP.moduleCode, JP.reads[2 * PP] = RP.reads.vertex.join(" "), JP.reads[2 * PP + 1] = RP.reads.fragment.join(" ")
-      }
-      if (PP.some((PP => void 0 !== PP.retryModuleCode))) {
-        const RP = Array(fP).fill("");
-        for (const JP of PP) RP[hP(JP.key)] = JP.retryModuleCode ?? "";
-        JP.moduleCodes.push(...RP)
-      }
-      return JP
-    }
-
-    function WP(PP) {
-      const {
-        hooks: JP,
-        moduleCodes: RP,
-        reads: gP
-      } = PP;
-      return Array.from(PP.variantFlags, ((PP, jP) => {
-        const vP = jP * sP,
-          ZP = RP[fP + jP];
-        return {
-          key: TP(jP),
-          hooks: {
-            vertex: DP(JP[vP]),
-            surface: DP(JP[vP + 1]),
-            light: DP(JP[vP + 2])
+    function hp(tt) {
+      let pt = performance.now();
+      const ht = xt.get(tt.name);
+      xt.delete(tt.name);
+      const Lt = !0 === ht?.downloaded ? ht : void 0;
+      return void 0 !== ht && void 0 === Lt && ht.cancel.abort(), (0, Rt.f)(((ht, bt) => {
+        const Ut = (Lt, Rt) => {
+            Ht.set(tt.name, {
+              path: Rt,
+              ms: performance.now() - pt
+            }), ht(Lt)
           },
-          moduleCode: RP[jP],
-          sceneDepth: 0 !== (PP & SP),
-          sunShadow: 0 !== (PP & lP),
-          airShadow: 0 !== (PP & wP),
-          movesVertices: 0 !== (PP & GP),
-          discards: 0 !== (PP & IP),
-          sky: 0 !== (PP & yP) ? AP.l : 0 !== (PP & zP) ? AP.i : null,
-          noise: 0 !== (PP & pP),
-          stars: 0 !== (PP & xP),
-          texel: 0 !== (PP & LP),
-          skyCells: 0 !== (PP & HP),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(RP[jP]),
-          reads: {
-            vertex: aP(gP[2 * jP]),
-            fragment: aP(gP[2 * jP + 1])
-          },
-          ...ZP ? {
-            retryModuleCode: ZP
-          } : {}
-        }
+          Gt = () => {
+            (0, Rt.q)(Rp(tt, "load", {}, (() => {
+              (0, At.f)() && (pt = performance.now())
+            })), (tt => {
+              let {
+                module: pt,
+                path: ht
+              } = tt;
+              Ut(pt, ht)
+            }), bt)
+          };
+        void 0 === Lt ? Gt() : (0, Rt.q)(Lt.compiled, (tt => {
+          Ut(tt, "ahead")
+        }), Gt)
       }))
     }
+    async function Lp(tt, pt) {
+      const {
+        module: ht
+      } = await Rp(tt, "optional", {
+        retries: pt
+      });
+      return ht
+    }
+    async function Rp(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        Lt = arguments.length > 3 ? arguments[3] : void 0;
+      const Rt = () => (Lt?.(), nt(tt, (0, bt.c)(tt.name, pt), ht));
+      return await ("optional" === pt ? (0, At.d)(Rt) : (0, At.b)(Rt))
+    }
   },
-  8741: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => AP,
-      e: () => sP,
-      i: () => SP,
-      l: () => fP,
-      o: () => wP,
-      s: () => IP,
-      t: () => GP,
-      x: () => lP
+  39684: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Gt,
+      d: () => et,
+      f: () => kt,
+      j: () => At
     });
-    const AP = ["terrain", "liquid", "model", "sky"],
-      fP = "bloxdSkyLight",
-      sP = "bloxdSky",
-      SP = "bloxdDefaultSkyLight";
+    var Lt = ht(3063);
+    let Rt = null;
 
-    function GP() {
-      const PP = [];
-      for (const JP of [!1, !0])
-        for (const RP of AP) PP.push({
-          strict: JP,
-          program: RP
-        });
-      return PP
+    function At() {
+      if (null === Rt) {
+        const tt = (0, Lt.f)((tt => {
+          tt()
+        }));
+        Rt = {
+          core: tt,
+          optional: tt
+        }
+      }
     }
 
-    function lP(PP) {
-      return `${PP.strict?"strict":"allow"}.${PP.program}`
+    function bt(tt) {
+      return (0, Lt.f)((pt => {
+        const ht = () => {
+          pt()
+        };
+        (0, Lt.q)(tt, ht, ht)
+      }))
     }
 
-    function wP(PP) {
-      return !PP.hooks.vertex && !PP.hooks.surface && !PP.hooks.light
+    function Ut(tt, pt) {
+      return (0, Lt.f)(((ht, Rt) => {
+        const At = () => {
+          let tt;
+          try {
+            tt = pt()
+          } catch (At) {
+            return void Rt(At)
+          }(0, Lt.q)(tt, ht, Rt)
+        };
+        (0, Lt.q)(tt, At, At)
+      }))
     }
 
-    function IP(PP, JP) {
-      return "off" !== JP && (null === PP || PP.some((PP => PP.key.strict === ("strict" === JP) && !wP(PP))))
+    function Gt(tt) {
+      if (null === Rt) return tt();
+      const pt = Ut(Rt.core, tt);
+      return Rt.core = bt(pt), pt
+    }
+
+    function et(tt) {
+      if (null === Rt) return tt();
+      const pt = Rt.optional,
+        ht = Ut((0, Lt.f)((tt => {
+          const ht = () => {
+              tt()
+            },
+            At = () => {
+              (0, Lt.q)((0, Lt.f)((tt => {
+                const pt = () => {
+                  const ht = Rt?.core;
+                  if (void 0 === ht) return void tt();
+                  const At = () => {
+                    Rt?.core === ht ? tt() : pt()
+                  };
+                  (0, Lt.q)(ht, At, At)
+                };
+                pt()
+              })), ht, ht)
+            };
+          (0, Lt.q)(pt, At, At)
+        })), tt);
+      return Rt.optional = bt(ht), ht
+    }
+
+    function kt() {
+      return null !== Rt
+    }
+  },
+  8997: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt
+    });
+    var Lt = ht(3050),
+      Rt = ht(6987),
+      At = ht(6975);
+
+    function bt(tt, pt) {
+      const ht = Object.prototype.hasOwnProperty.call(Rt.d, tt) ? Rt.d[tt]() : void 0;
+      if (void 0 !== ht) return {
+        sha256: ht,
+        onMismatch: () => {
+          (0, At.y)(tt, pt)
+        },
+        onReloaded: () => {
+          (0, At.y)(tt, "reload")
+        }
+      };
+      throw new Lt.l(`${tt} has no release digest, so this build refuses it`)
+    }
+  },
+  39724: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => kt,
+      f: () => mt,
+      i: () => et,
+      j: () => Gt
+    });
+    var Lt = ht(3058),
+      Rt = ht(3050),
+      At = ht(39730);
+    const bt = new Map;
+    let Ut = null;
+
+    function Gt(tt) {
+      const pt = tt.url();
+      bt.set(pt.href, {
+        url: pt,
+        replace: !0 === bt.get(pt.href)?.replace
+      })
+    }
+
+    function et(tt) {
+      const pt = tt.url();
+      (0, At.h)(pt), bt.set(pt.href, {
+        url: pt,
+        replace: !0
+      })
+    }
+
+    function kt() {
+      let tt = 0;
+      for (const {
+          url: pt,
+          replace: ht
+        }
+        of bt.values())(0, At.d)(pt, ht) && tt++;
+      return {
+        due: bt.size - tt,
+        filledBefore: tt
+      }
+    }
+
+    function mt() {
+      return Ut ??= async function() {
+        const tt = {
+          downloaded: 0,
+          failed: 0
+        };
+        for (const [ht, {
+            url: Ut,
+            replace: Gt
+          }] of [...bt])
+          if ((0, At.d)(Ut, Gt)) bt.delete(ht);
+          else {
+            try {
+              await (0, Rt.J)(Ut, {
+                priority: "low",
+                cache: Gt ? "reload" : "default",
+                keep: !1
+              })
+            } catch (pt) {
+              console.warn(`Bloxd wasm: ${ht} didn't download for the HTTP cache: its next load takes its copy again: ${(0,Lt.h)(pt)}`), tt.failed++;
+              continue
+            }
+            bt.delete(ht), (0, At.l)(Ut, Gt), tt.downloaded++
+          } return tt
+      }().finally((() => {
+        Ut = null
+      })), Ut
+    }
+  },
+  39730: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => mt,
+      d: () => ft,
+      h: () => Ot,
+      k: () => Tt,
+      l: () => Kt
+    });
+    const Lt = "bloxd-wasmDownloaded",
+      Rt = "bloxd-wasmFilled",
+      At = 12;
+
+    function bt(tt) {
+      return tt.pathname.slice(tt.pathname.lastIndexOf("/") + 1)
+    }
+
+    function Ut(tt) {
+      try {
+        if ("undefined" === typeof localStorage) return null;
+        const pt = JSON.parse(localStorage.getItem(tt) ?? "[]");
+        return Array.isArray(pt) ? pt.filter((tt => "string" === typeof tt)) : []
+      } catch (pt) {
+        return console.warn(`Bloxd wasm: the record ${tt} could not be read: taking it as empty`, pt), null
+      }
+    }
+
+    function Gt(tt, pt, ht) {
+      try {
+        localStorage.setItem(tt, JSON.stringify(pt.slice(-At)))
+      } catch (Lt) {
+        console.warn(`Bloxd wasm: ${ht}`, Lt)
+      }
+    }
+
+    function et(tt, pt) {
+      return tt.filter((tt => tt !== pt))
+    }
+
+    function kt(tt, pt, ht) {
+      const Lt = Ut(tt);
+      null !== Lt && Gt(tt, [...et(Lt, pt), pt], ht)
+    }
+
+    function mt(tt) {
+      return function(tt, pt) {
+        return Ut(tt)?.includes(bt(pt)) ?? !1
+      }(Lt, tt)
+    }
+
+    function Tt(tt) {
+      kt(Lt, bt(tt), `${bt(tt)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
+    }
+
+    function Ot(tt) {
+      const pt = Ut(Lt),
+        ht = bt(tt);
+      !0 === pt?.includes(ht) && Gt(Lt, et(pt, ht), `${ht} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
+    }
+
+    function rt(tt, pt) {
+      return pt ? `${bt(tt)}#replace` : bt(tt)
+    }
+
+    function ft(tt, pt) {
+      return Ut(Rt)?.includes(rt(tt, pt)) ?? !1
+    }
+
+    function Kt(tt, pt) {
+      kt(Rt, rt(tt, pt), `${bt(tt)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), Tt(tt)
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

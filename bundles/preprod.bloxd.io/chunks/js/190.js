@@ -1,735 +1,748 @@
 export const id = 190;
 export const ids = [190];
 export const modules = {
-  11175: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => GP,
-      e: () => wP,
-      i: () => gP,
-      m: () => IP,
-      p: () => lP,
-      s: () => vP
+  11457: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Ut,
+      e: () => et,
+      g: () => mt,
+      h: () => kt,
+      i: () => Gt,
+      l: () => Ot
     });
-    var AP = RP(23),
-      fP = RP(2400),
-      sP = RP(1740),
-      SP = RP(1725);
-    const GP = PP => {
-        var JP, RP;
-        return (0, SP.m)() && null !== (JP = null === (RP = (0, sP.f)()) || void 0 === RP ? void 0 : RP.getGlyphForNoaAction(PP)) && void 0 !== JP ? JP : null
+    var Lt = ht(26),
+      Rt = ht(2385),
+      At = ht(1716),
+      bt = ht(1702);
+    const Ut = tt => {
+        var pt, ht;
+        return (0, bt.j)() && null !== (pt = null === (ht = (0, At.g)()) || void 0 === ht ? void 0 : ht.getGlyphForNoaAction(tt)) && void 0 !== pt ? pt : null
       },
-      lP = "controllerGlyph:",
-      wP = PP => {
-        var JP, RP;
-        return null !== (JP = null === (RP = (0, sP.f)()) || void 0 === RP ? void 0 : RP.getPadGlyphIconName(PP)) && void 0 !== JP ? JP : `${lP}xbox/${PP}`
+      Gt = "controllerGlyph:",
+      et = tt => {
+        var pt, ht;
+        return null !== (pt = null === (ht = (0, At.g)()) || void 0 === ht ? void 0 : ht.getPadGlyphIconName(tt)) && void 0 !== pt ? pt : `${Gt}xbox/${tt}`
       },
-      IP = PP => PP.startsWith(lP),
-      gP = PP => {
-        var JP, RP;
-        return IP(PP) && null !== (JP = null === (RP = (0, sP.f)()) || void 0 === RP ? void 0 : RP.getPadGlyphIconUrl(PP)) && void 0 !== JP ? JP : null
+      kt = tt => tt.startsWith(Gt),
+      mt = tt => {
+        var pt, ht;
+        return kt(tt) && null !== (pt = null === (ht = (0, At.g)()) || void 0 === ht ? void 0 : ht.getPadGlyphIconUrl(tt)) && void 0 !== pt ? pt : null
       },
-      jP = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", SP.e, fP.f, fP.d],
-      vP = PP => {
-        const JP = jP.map((JP => AP.m.subscribe(JP, PP)));
+      Tt = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", bt.b, Rt.g, Rt.d],
+      Ot = tt => {
+        const pt = Tt.map((pt => Lt.m.subscribe(pt, tt)));
         return () => {
-          for (const PP of JP) AP.m.unsubscribe(PP)
+          for (const tt of pt) Lt.m.unsubscribe(tt)
         }
       }
   },
-  45632: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => pP,
-      g: () => jP,
-      j: () => yP,
-      n: () => vP,
-      q: () => zP
+  11446: (tt, pt, ht) => {
+    function Lt(tt, pt) {
+      return 0 === tt.length ? 0 : tt[Math.min(tt.length - 1, Math.floor(pt * tt.length))]
+    }
+
+    function Rt(tt) {
+      return tt.toFixed(1)
+    }
+    ht.d(pt, {
+      c: () => Rt,
+      e: () => Lt
+    })
+  },
+  45909: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Kt,
+      c: () => Tt,
+      g: () => rt,
+      k: () => Ot,
+      o: () => ft
     });
-    var AP = RP(433),
-      fP = RP(2951),
-      sP = RP(151),
-      SP = RP(40965),
-      GP = RP(41201),
-      lP = RP(41055),
-      wP = RP(41431);
-    class IP {
-      constructor(PP, JP) {
-        this.pose = PP, this.nodes = void 0, this.nodes = PP.boneNames.map((PP => JP.get(PP)))
+    var Lt = ht(417),
+      Rt = ht(2945),
+      At = ht(131),
+      bt = ht(41223),
+      Ut = ht(41448),
+      Gt = ht(41301),
+      et = ht(41707);
+    class kt {
+      constructor(tt, pt) {
+        this.pose = tt, this.nodes = void 0, this.nodes = tt.boneNames.map((tt => pt.get(tt)))
       }
       get lengthSeconds() {
         return this.pose.clip.lengthSeconds
       }
-      write(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.pose.pose(PP, JP), (0, wP.p)(this.pose, this.nodes)
+      write(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.pose.pose(tt, pt), (0, et.s)(this.pose, this.nodes)
       }
     }
 
-    function gP(PP) {
-      PP.unfreezeWorldMatrix();
-      for (const JP of PP.getChildren()) gP(JP)
+    function mt(tt) {
+      tt.unfreezeWorldMatrix();
+      for (const pt of tt.getChildren()) mt(pt)
     }
-    async function jP(PP, JP, RP, AP) {
+    async function Tt(tt, pt, ht, Lt) {
       let {
-        keepTransforms: fP,
-        backFaceCulling: sP
-      } = AP;
-      const SP = await (0, lP.m)(JP, PP),
-        GP = (0, lP.i)(null !== RP && void 0 !== RP ? RP : JP, PP, void 0, sP);
-      (0, lP.q)(SP, GP, {
-        keepTransforms: fP,
-        backFaceCulling: sP,
-        onProcessedMesh: JP => {
-          PP.JGP(JP, !1), JP.isVisible = !1
+        keepTransforms: Rt,
+        backFaceCulling: At
+      } = Lt;
+      const bt = await (0, Gt.i)(pt, tt),
+        Ut = (0, Gt.f)(null !== ht && void 0 !== ht ? ht : pt, tt, void 0, At);
+      (0, Gt.k)(bt, Ut, {
+        keepTransforms: Rt,
+        backFaceCulling: At,
+        onProcessedMesh: pt => {
+          tt.LUt(pt, !1), pt.isVisible = !1
         }
       });
-      for (const lP of SP.rootNodes) gP(lP);
-      return SP
+      for (const Gt of bt.rootNodes) mt(Gt);
+      return bt
     }
 
-    function vP(PP, JP) {
-      for (const RP of [PP, ...PP.getChildMeshes()]) "isVisible" in RP && (RP.isVisible = JP)
+    function Ot(tt, pt) {
+      for (const ht of [tt, ...tt.getChildMeshes()]) "isVisible" in ht && (ht.isVisible = pt)
     }
 
-    function yP(PP) {
-      const JP = new Map;
-      for (const RP of PP.getNodes()) JP.set(RP.name, RP);
-      return JP
+    function rt(tt) {
+      const pt = new Map;
+      for (const ht of tt.getNodes()) pt.set(ht.name, ht);
+      return pt
     }
 
-    function zP(PP, JP, RP, AP) {
-      vP(PP, !0), (0, lP.u)(PP, JP.overlayColour), RP.attachTransformNode(PP, AP, RP.getNamedNode(AP, JP.destNode))
+    function ft(tt, pt, ht, Lt) {
+      Ot(tt, !0), (0, Gt.s)(tt, pt.overlayColour), ht.attachTransformNode(tt, Lt, ht.getNamedNode(Lt, pt.destNode))
     }
-    class pP {
-      constructor(PP, JP, RP) {
-        this.Rp = PP, this.thinInstMgr = JP, this.WU = RP, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
+    class Kt {
+      constructor(tt, pt, ht) {
+        this.bK = tt, this.thinInstMgr = pt, this.dJ = ht, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
       }
-      loadModel(PP) {
+      loadModel(tt) {
         const {
-          modelGlb: JP,
-          texture: RP,
-          animation: AP
-        } = PP, fP = (0, lP.l)(JP, RP);
-        return fP in this.modelCache || (this.modelCache[fP] = (async () => {
+          modelGlb: pt,
+          texture: ht,
+          animation: Lt
+        } = tt, Rt = (0, Gt.h)(pt, ht);
+        return Rt in this.modelCache || (this.modelCache[Rt] = (async () => {
           try {
-            const fP = yP(await jP(this.Rp, JP, RP, (0, GP.e)(PP))),
-              sP = void 0 === AP ? null : (0, wP.j)(AP, (PP => {
-                const JP = fP.get(PP);
-                return JP ? (0, wP.g)(JP) : null
+            const Rt = rt(await Tt(this.bK, pt, ht, (0, Ut.g)(tt))),
+              At = void 0 === Lt ? null : (0, et.n)(Lt, (tt => {
+                const pt = Rt.get(tt);
+                return pt ? (0, et.k)(pt) : null
               }));
             return {
-              nodesByName: fP,
-              bones: null === sP ? null : new IP(sP, fP)
+              nodesByName: Rt,
+              bones: null === At ? null : new kt(At, Rt)
             }
-          } catch (sP) {
-            throw delete this.modelCache[fP], console.error(`Failed to load preview attachment ${fP}:`, sP), sP
+          } catch (At) {
+            throw delete this.modelCache[Rt], console.error(`Failed to load preview attachment ${Rt}:`, At), At
           }
-        })()), this.modelCache[fP]
+        })()), this.modelCache[Rt]
       }
-      async update(PP, JP) {
-        var RP;
+      async update(tt, pt) {
+        var ht;
         const {
-          thinInstMgr: sP,
-          WU: SP
+          thinInstMgr: At,
+          dJ: bt
         } = this;
-        this.cosmeticNames[PP] = JP;
-        const GP = this.attachmentsByType[PP];
-        if (GP)
+        this.cosmeticNames[tt] = pt;
+        const Ut = this.attachmentsByType[tt];
+        if (Ut)
           for (const {
-              mesh: fP,
-              destNode: wP,
-              bones: IP,
-              walkPosed: gP
+              mesh: Rt,
+              destNode: et,
+              bones: kt,
+              walkPosed: mt
             }
-            of GP) {
-            null !== IP && (0, AP.tb)(this.shownBones, IP), null === gP || void 0 === gP || gP.write(0, 0), vP(fP, !1);
-            const PP = sP.getNamedNode(SP, wP);
-            sP.detachTransformNodeIfFound(fP, SP, PP)
+            of Ut) {
+            null !== kt && (0, Lt.eb)(this.shownBones, kt), null === mt || void 0 === mt || mt.write(0, 0), Ot(Rt, !1);
+            const tt = At.getNamedNode(bt, et);
+            At.detachTransformNodeIfFound(Rt, bt, tt)
           }
-        this.attachmentsByType[PP] = [];
-        const lP = (0, fP.j)(PP, JP);
-        if (null !== lP && void 0 !== lP && null !== (RP = lP.attachments) && void 0 !== RP && RP.length)
-          for (const AP of lP.attachments) {
-            let RP;
+        this.attachmentsByType[tt] = [];
+        const Gt = (0, Rt.j)(tt, pt);
+        if (null !== Gt && void 0 !== Gt && null !== (ht = Gt.attachments) && void 0 !== ht && ht.length)
+          for (const Lt of Gt.attachments) {
+            let ht;
             try {
-              RP = await this.loadModel(AP)
+              ht = await this.loadModel(Lt)
             } catch {
               continue
             }
-            if (this.cosmeticNames[PP] !== JP) return;
-            const fP = RP.nodesByName.get(AP.modelNode);
-            fP ? (zP(fP, AP, sP, SP), this.attachmentsByType[PP].push({
-              mesh: fP,
-              modelGlb: AP.modelGlb,
-              destNode: AP.destNode,
-              nodesByName: RP.nodesByName,
-              bones: RP.bones,
+            if (this.cosmeticNames[tt] !== pt) return;
+            const Rt = ht.nodesByName.get(Lt.modelNode);
+            Rt ? (ft(Rt, Lt, At, bt), this.attachmentsByType[tt].push({
+              mesh: Rt,
+              modelGlb: Lt.modelGlb,
+              destNode: Lt.destNode,
+              nodesByName: ht.nodesByName,
+              bones: ht.bones,
               walkBones: new Map,
               walkPosed: null
-            }), null !== RP.bones && this.shownBones.push(RP.bones)) : console.error(`Preview attachment node ${AP.modelNode} not found in ${AP.modelGlb}`)
+            }), null !== ht.bones && this.shownBones.push(ht.bones)) : console.error(`Preview attachment node ${Lt.modelNode} not found in ${Lt.modelGlb}`)
           }
       }
-      writeWalk(PP, JP, RP) {
-        for (const AP in this.attachmentsByType)
-          for (const fP of this.attachmentsByType[AP]) {
-            const AP = null === fP.bones ? (0, sP.b)(PP.attachmentClips, fP.modelGlb) : void 0,
-              SP = void 0 === AP ? null : xP(fP, AP);
-            null !== SP && (SP.write(JP * SP.lengthSeconds, RP), fP.walkPosed = 0 === RP ? null : SP)
+      writeWalk(tt, pt, ht) {
+        for (const Lt in this.attachmentsByType)
+          for (const Rt of this.attachmentsByType[Lt]) {
+            const Lt = null === Rt.bones ? (0, At.b)(tt.attachmentClips, Rt.modelGlb) : void 0,
+              bt = void 0 === Lt ? null : it(Rt, Lt);
+            null !== bt && (bt.write(pt * bt.lengthSeconds, ht), Rt.walkPosed = 0 === ht ? null : bt)
           }
       }
-      writePoses(PP) {
-        for (const JP of this.shownBones) JP.write(PP)
+      writePoses(tt) {
+        for (const pt of this.shownBones) pt.write(tt)
       }
     }
 
-    function xP(PP, JP) {
-      let RP = PP.walkBones.get(JP);
-      if (void 0 === RP) {
+    function it(tt, pt) {
+      let ht = tt.walkBones.get(pt);
+      if (void 0 === ht) {
         const {
-          nodesByName: AP
-        } = PP, fP = (0, wP.j)(JP, (PP => {
-          const JP = AP.get(PP);
-          return JP ? (JP.rotationQuaternion ??= SP.Quaternion.FromEulerVector(JP.rotation), (0, wP.g)(JP)) : null
+          nodesByName: Lt
+        } = tt, Rt = (0, et.n)(pt, (tt => {
+          const pt = Lt.get(tt);
+          return pt ? (pt.rotationQuaternion ??= bt.Quaternion.FromEulerVector(pt.rotation), (0, et.k)(pt)) : null
         }));
-        RP = null === fP ? null : new IP(fP, AP), PP.walkBones.set(JP, RP)
+        ht = null === Rt ? null : new kt(Rt, Lt), tt.walkBones.set(pt, ht)
       }
-      return RP
+      return ht
     }
   },
-  45700: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      openCharacterPreview: () => rJ
+  45990: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      openCharacterPreview: () => Wp
     });
-    var AP = RP(42042),
-      fP = RP(3016),
-      sP = RP(752),
-      SP = RP(41034),
-      GP = RP(2956),
-      lP = RP(41029),
-      wP = RP(44379),
-      IP = RP(44638),
-      gP = RP(45597),
-      jP = RP(40965),
-      vP = RP(44799),
-      yP = RP(41084),
-      zP = RP(44819),
-      pP = RP(45655),
-      xP = RP(40959),
-      LP = RP(45632),
-      HP = RP(45623),
-      ZP = RP(41139),
-      nP = RP(42771),
-      DP = RP(41167),
-      TP = RP(43220),
-      hP = RP(43232),
-      aP = RP(43205),
-      YP = RP(5319),
-      iP = RP(41431);
-    const WP = [0, 1, 0];
-    class mP {
-      constructor(PP) {
-        this.node = PP, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const JP of PP.getChildTransformNodes()) this.nodesByName.set(JP.name, JP), this.rests.set(JP.name, (0, iP.g)(JP))
+    var Lt = ht(42302),
+      Rt = ht(3028),
+      At = ht(702),
+      bt = ht(40442),
+      Ut = ht(2951),
+      Gt = ht(40455),
+      et = ht(44670),
+      kt = ht(44918),
+      mt = ht(45880),
+      Tt = ht(41223),
+      Ot = ht(45076),
+      rt = ht(41327),
+      ft = ht(45088),
+      Kt = ht(45939),
+      it = ht(41214),
+      qt = ht(45909),
+      ot = ht(45901),
+      It = ht(41388),
+      Qt = ht(43030),
+      Yt = ht(41419),
+      Bt = ht(43507),
+      Dt = ht(43523),
+      Mt = ht(43490),
+      Ct = ht(5543),
+      jt = ht(41707);
+    const lt = [0, 1, 0];
+    class Xt {
+      constructor(tt) {
+        this.node = tt, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const pt of tt.getChildTransformNodes()) this.nodesByName.set(pt.name, pt), this.rests.set(pt.name, (0, jt.k)(pt))
       }
-      play(PP, JP) {
-        const RP = this.clip(PP);
-        RP && (RP.pose.pose(JP), (0, iP.p)(RP.pose, RP.nodes))
+      play(tt, pt) {
+        const ht = this.clip(tt);
+        ht && (ht.pose.pose(pt), (0, jt.s)(ht.pose, ht.nodes))
       }
-      clip(PP) {
-        let JP = this.clips.get(PP);
-        if (void 0 === JP) {
-          const RP = (0, iP.j)(PP, (PP => {
-            var JP;
-            return null !== (JP = this.rests.get(PP)) && void 0 !== JP ? JP : null
+      clip(tt) {
+        let pt = this.clips.get(tt);
+        if (void 0 === pt) {
+          const ht = (0, jt.n)(tt, (tt => {
+            var pt;
+            return null !== (pt = this.rests.get(tt)) && void 0 !== pt ? pt : null
           }));
-          JP = RP && {
-            pose: RP,
-            nodes: RP.boneNames.map((PP => this.nodesByName.get(PP)))
-          }, this.clips.set(PP, JP)
+          pt = ht && {
+            pose: ht,
+            nodes: ht.boneNames.map((tt => this.nodesByName.get(tt)))
+          }, this.clips.set(tt, pt)
         }
-        return JP
+        return pt
       }
     }
 
-    function OP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new jP.Cy(PP[0] * JP, PP[1] * JP, PP[2] * JP)
+    function st(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new Tt.ar(tt[0] * pt, tt[1] * pt, tt[2] * pt)
     }
-    class rP {
-      constructor(PP, JP) {
-        this.Rp = PP, this.scale = JP, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class dt {
+      constructor(tt, pt) {
+        this.bK = tt, this.scale = pt, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(PP) {
-        var JP;
-        this.petName = PP, null === (JP = this.shownPet) || void 0 === JP || JP.node.lD(!1), this.shownPet = null;
-        const RP = (0, DP.h)(PP);
-        if (!RP) return;
-        let AP;
+      async setPet(tt) {
+        var pt;
+        this.petName = tt, null === (pt = this.shownPet) || void 0 === pt || pt.node.RD(!1), this.shownPet = null;
+        const ht = (0, Yt.h)(tt);
+        if (!ht) return;
+        let Lt;
         try {
-          AP = await this.petNode(RP.model)
+          Lt = await this.petNode(ht.model)
         } catch {
           return
         }
-        this.petName === PP && (AP.node.lD(!0), this.shownPet = AP)
+        this.petName === tt && (Lt.node.RD(!0), this.shownPet = Lt)
       }
-      setAura(PP) {
-        const JP = (0, DP.f)(PP);
-        return PP === this.auraName && JP === this.auraTuning || (this.auraName = PP, this.auraTuning = JP, this.auraDrawn = this.showAura(PP, JP)), this.auraDrawn
+      setAura(tt) {
+        const pt = (0, Yt.d)(tt);
+        return tt === this.auraName && pt === this.auraTuning || (this.auraName = tt, this.auraTuning = pt, this.auraDrawn = this.showAura(tt, pt)), this.auraDrawn
       }
-      async showAura(PP, JP) {
-        var RP, AP, fP;
-        const sP = ++this.auraSeq;
-        if (null === (RP = this.aura) || void 0 === RP || RP.dispose(!1), this.aura = null, !JP) return;
-        const SP = await (0, nP.k)().catch((JP => (console.error(`Couldn't load the preview's particles for ${PP}:`, JP), null)));
-        if (!SP || sP !== this.auraSeq) return;
+      async showAura(tt, pt) {
+        var ht, Lt, Rt;
+        const At = ++this.auraSeq;
+        if (null === (ht = this.aura) || void 0 === ht || ht.dispose(!1), this.aura = null, !pt) return;
+        const bt = await (0, Qt.e)().catch((pt => (console.error(`Couldn't load the preview's particles for ${tt}:`, pt), null)));
+        if (!bt || At !== this.auraSeq) return;
         const {
-          scale: GP
+          scale: Ut
         } = this, {
-          opts: lP,
-          half: wP
-        } = (0, hP.e)(JP), IP = SP(this.Rp, `aura|${PP}`, lP.capacity), gP = this.particleTexture(JP.particles.texture);
-        IP.texture = gP, (0, aP.e)(IP, {
-          ...lP,
-          minSize: lP.minSize * GP,
-          maxSize: lP.maxSize * GP,
-          minEmitPower: lP.minEmitPower * GP,
-          maxEmitPower: lP.maxEmitPower * GP,
-          gravity: lP.gravity && [lP.gravity[0] * GP, lP.gravity[1] * GP, lP.gravity[2] * GP]
-        }), IP.emitRate = lP.emitRate, IP.createBoxEmitter(OP(null !== (AP = lP.dir1) && void 0 !== AP ? AP : WP), OP(null !== (fP = lP.dir2) && void 0 !== fP ? fP : WP), OP(wP, -GP), OP(wP, GP));
-        const [vP, yP, zP] = JP.offset;
-        IP.emitter = new jP.Cy(vP * GP, (yP - 1) * GP, zP * GP), IP.start(), this.aura = IP;
-        const pP = gP.mirror;
-        pP.isReady() || pP.loadingError || await new Promise((JP => {
-          pP.onLoadObservable.addOnce((() => {
-            JP()
-          })), pP.getInternalTexture().onErrorObservable.addOnce((RP => {
+          opts: Gt,
+          half: et
+        } = (0, Dt.c)(pt), kt = bt(this.bK, `aura|${tt}`, Gt.capacity), mt = this.particleTexture(pt.particles.texture);
+        kt.texture = mt, (0, Mt.e)(kt, {
+          ...Gt,
+          minSize: Gt.minSize * Ut,
+          maxSize: Gt.maxSize * Ut,
+          minEmitPower: Gt.minEmitPower * Ut,
+          maxEmitPower: Gt.maxEmitPower * Ut,
+          gravity: Gt.gravity && [Gt.gravity[0] * Ut, Gt.gravity[1] * Ut, Gt.gravity[2] * Ut]
+        }), kt.emitRate = Gt.emitRate, kt.createBoxEmitter(st(null !== (Lt = Gt.dir1) && void 0 !== Lt ? Lt : lt), st(null !== (Rt = Gt.dir2) && void 0 !== Rt ? Rt : lt), st(et, -Ut), st(et, Ut));
+        const [Ot, rt, ft] = pt.offset;
+        kt.emitter = new Tt.ar(Ot * Ut, (rt - 1) * Ut, ft * Ut), kt.start(), this.aura = kt;
+        const Kt = mt.mirror;
+        Kt.isReady() || Kt.loadingError || await new Promise((pt => {
+          Kt.onLoadObservable.addOnce((() => {
+            pt()
+          })), Kt.getInternalTexture().onErrorObservable.addOnce((ht => {
             let {
-              message: AP
-            } = RP;
-            console.error(`Preview aura ${PP}'s texture failed to load: ${AP}`), JP()
+              message: Lt
+            } = ht;
+            console.error(`Preview aura ${tt}'s texture failed to load: ${Lt}`), pt()
           }))
         }))
       }
-      writePose(PP) {
-        var JP;
+      writePose(tt) {
+        var pt;
         if (!this.shownPet) return;
-        const RP = (0, DP.h)(this.petName),
+        const ht = (0, Yt.h)(this.petName),
           {
-            scale: AP
+            scale: Lt
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, RP);
-        const [fP, sP, SP] = RP.followOffset, {
-          node: GP
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, ht);
+        const [Rt, At, bt] = ht.followOffset, {
+          node: Ut
         } = this.shownPet;
-        GP.position.set(fP * AP, (sP + (0, TP.h)(RP, PP) - 1) * AP, SP * AP), GP.rotation.y = RP.yawOffset, GP.rg.BRP(RP.scale * AP), null !== (JP = RP.clips) && void 0 !== JP && JP.fly && this.shownPet.play(RP.clips.fly, PP)
+        Ut.position.set(Rt * Lt, (At + (0, Bt.i)(ht, tt) - 1) * Lt, bt * Lt), Ut.rotation.y = ht.yawOffset, Ut.sm.Eht(ht.scale * Lt), null !== (pt = ht.clips) && void 0 !== pt && pt.fly && this.shownPet.play(ht.clips.fly, tt)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(PP, JP) {
-        var RP, AP, fP;
+      writeIsolatedPose(tt, pt) {
+        var ht, Lt, Rt;
         const {
-          node: sP
-        } = PP;
-        sP.position.BRP(0), sP.rotation.y = JP.yawOffset, sP.rg.BRP(1);
-        const SP = null !== (RP = null === (AP = JP.clips) || void 0 === AP ? void 0 : AP.perch) && void 0 !== RP ? RP : null === (fP = JP.clips) || void 0 === fP ? void 0 : fP.fly;
-        SP && PP.play(SP, 0);
+          node: At
+        } = tt;
+        At.position.Eht(0), At.rotation.y = pt.yawOffset, At.sm.Eht(1);
+        const bt = null !== (ht = null === (Lt = pt.clips) || void 0 === Lt ? void 0 : Lt.perch) && void 0 !== ht ? ht : null === (Rt = pt.clips) || void 0 === Rt ? void 0 : Rt.fly;
+        bt && tt.play(bt, 0);
         const {
-          min: GP,
-          max: lP
-        } = sP.getHierarchyBoundingVectors(!0), wP = 2 * this.scale / (lP.y - GP.y);
-        sP.rg.BRP(wP), sP.position.set(-(GP.x + lP.x) / 2 * wP, -(GP.y + lP.y) / 2 * wP, -(GP.z + lP.z) / 2 * wP)
+          min: Ut,
+          max: Gt
+        } = At.getHierarchyBoundingVectors(!0), et = 2 * this.scale / (Gt.y - Ut.y);
+        At.sm.Eht(et), At.position.set(-(Ut.x + Gt.x) / 2 * et, -(Ut.y + Gt.y) / 2 * et, -(Ut.z + Gt.z) / 2 * et)
       }
-      petNode(PP) {
-        let JP = this.petNodes.get(PP);
-        return JP || (JP = (0, LP.g)(this.Rp, PP, void 0, {
+      petNode(tt) {
+        let pt = this.petNodes.get(tt);
+        return pt || (pt = (0, qt.c)(this.bK, tt, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((JP => {
-          const RP = new HP.c(`pet|${PP}`, this.Rp);
-          RP.lD(!1);
-          for (const PP of JP.rootNodes) PP.parent = RP, (0, LP.n)(PP, !0);
-          return new mP(RP)
-        }), (JP => {
-          throw this.petNodes.delete(PP), console.error(`Failed to load preview pet ${PP}:`, JP), JP
-        })), this.petNodes.set(PP, JP)), JP
+        }).then((pt => {
+          const ht = new ot.e(`pet|${tt}`, this.bK);
+          ht.RD(!1);
+          for (const tt of pt.rootNodes) tt.parent = ht, (0, qt.k)(tt, !0);
+          return new Xt(ht)
+        }), (pt => {
+          throw this.petNodes.delete(tt), console.error(`Failed to load preview pet ${tt}:`, pt), pt
+        })), this.petNodes.set(tt, pt)), pt
       }
-      particleTexture(PP) {
-        let JP = this.particleTextures.get(PP);
-        return JP || (JP = (0, ZP.n)(this.Rp, (0, YP.g)(PP)), this.particleTextures.set(PP, JP)), JP
+      particleTexture(tt) {
+        let pt = this.particleTextures.get(tt);
+        return pt || (pt = (0, It.n)(this.bK, (0, Ct.f)(tt)), this.particleTextures.set(tt, pt)), pt
       }
     }
-    var XP = RP(44955),
-      oP = RP(44969),
-      NP = RP(44984);
+    var Wt = ht(45242),
+      ut = ht(45254),
+      Pt = ht(45274);
 
-    function cP(PP) {
-      const JP = [],
-        RP = [],
-        AP = [],
-        fP = [],
-        sP = void 0 !== PP.width ? PP.width : void 0 !== PP.size ? PP.size : 1,
-        SP = void 0 !== PP.height ? PP.height : void 0 !== PP.size ? PP.size : 1,
-        GP = 0 === PP.sideOrientation ? 0 : PP.sideOrientation || oP.b.DEFAULTSIDE,
-        lP = sP / 2,
-        wP = SP / 2;
-      RP.push(-lP, -wP, 0), AP.push(0, 0, -1), fP.push(0, NP.d ? 1 : 0), RP.push(lP, -wP, 0), AP.push(0, 0, -1), fP.push(1, NP.d ? 1 : 0), RP.push(lP, wP, 0), AP.push(0, 0, -1), fP.push(1, NP.d ? 0 : 1), RP.push(-lP, wP, 0), AP.push(0, 0, -1), fP.push(0, NP.d ? 0 : 1), JP.push(0), JP.push(1), JP.push(2), JP.push(0), JP.push(2), JP.push(3), oP.b._ComputeSides(GP, RP, JP, AP, fP, PP.frontUVs, PP.backUVs);
-      const IP = new oP.b;
-      return IP.indices = JP, IP.positions = RP, IP.normals = AP, IP.uvs = fP, IP
+    function gt(tt) {
+      const pt = [],
+        ht = [],
+        Lt = [],
+        Rt = [],
+        At = void 0 !== tt.width ? tt.width : void 0 !== tt.size ? tt.size : 1,
+        bt = void 0 !== tt.height ? tt.height : void 0 !== tt.size ? tt.size : 1,
+        Ut = 0 === tt.sideOrientation ? 0 : tt.sideOrientation || ut.b.DEFAULTSIDE,
+        Gt = At / 2,
+        et = bt / 2;
+      ht.push(-Gt, -et, 0), Lt.push(0, 0, -1), Rt.push(0, Pt.d ? 1 : 0), ht.push(Gt, -et, 0), Lt.push(0, 0, -1), Rt.push(1, Pt.d ? 1 : 0), ht.push(Gt, et, 0), Lt.push(0, 0, -1), Rt.push(1, Pt.d ? 0 : 1), ht.push(-Gt, et, 0), Lt.push(0, 0, -1), Rt.push(0, Pt.d ? 0 : 1), pt.push(0), pt.push(1), pt.push(2), pt.push(0), pt.push(2), pt.push(3), ut.b._ComputeSides(Ut, ht, pt, Lt, Rt, tt.frontUVs, tt.backUVs);
+      const kt = new ut.b;
+      return kt.indices = pt, kt.positions = ht, kt.normals = Lt, kt.uvs = Rt, kt
     }
 
-    function FP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const AP = new XP.c(PP, RP);
-      JP.sideOrientation = XP.c._GetDefaultSideOrientation(JP.sideOrientation), AP._originalBuilderSideOrientation = JP.sideOrientation;
-      return cP(JP).applyToMesh(AP, JP.updatable), JP.sourcePlane && (AP.translate(JP.sourcePlane.normal, -JP.sourcePlane.d), AP.setDirection(JP.sourcePlane.normal.scale(-1))), AP
+    function Ft(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Lt = new Wt.b(tt, ht);
+      pt.sideOrientation = Wt.b._GetDefaultSideOrientation(pt.sideOrientation), Lt._originalBuilderSideOrientation = pt.sideOrientation;
+      return gt(pt).applyToMesh(Lt, pt.updatable), pt.sourcePlane && (Lt.translate(pt.sourcePlane.normal, -pt.sourcePlane.d), Lt.setDirection(pt.sourcePlane.normal.scale(-1))), Lt
     }
-    let kP = !1;
-    kP || (kP = !0, oP.b.CreatePlane = cP, XP.c.CreatePlane = (PP, JP, RP, AP, fP) => FP(PP, {
-      size: JP,
-      width: JP,
-      height: JP,
-      sideOrientation: fP,
-      updatable: AP
-    }, RP));
-    var qP = RP(45692),
-      eP = RP(45680),
-      dP = RP(39530),
-      KP = RP(39550),
-      BP = RP(39608),
-      QP = RP(42902),
-      CP = RP(42928),
-      MP = RP(42908);
-    class UP {
-      constructor(PP, JP) {
-        this.scale = JP, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new qP.d("previewNametag", this.canvas, PP, !1, pP.d.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const RP = new zP.StandardMaterial("previewNametag", PP);
-        RP.diffuseTexture = this.texture, RP.useAlphaFromDiffuseTexture = !0, RP.emissiveColor = yP.Color3.White(), RP.disableLighting = !0, this.plane = FP("previewNametag", {
+    let nt = !1;
+    nt || (nt = !0, ut.b.CreatePlane = gt, Wt.b.CreatePlane = (tt, pt, ht, Lt, Rt) => Ft(tt, {
+      size: pt,
+      width: pt,
+      height: pt,
+      sideOrientation: Rt,
+      updatable: Lt
+    }, ht));
+    var vt = ht(45983),
+      Zt = ht(45972),
+      yt = ht(39804),
+      Nt = ht(39824),
+      wt = ht(39902),
+      xt = ht(43160),
+      Ht = ht(43183),
+      Vt = ht(43166);
+    class ct {
+      constructor(tt, pt) {
+        this.scale = pt, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new vt.d("previewNametag", this.canvas, tt, !1, Kt.b.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const ht = new ft.StandardMaterial("previewNametag", tt);
+        ht.diffuseTexture = this.texture, ht.useAlphaFromDiffuseTexture = !0, ht.emissiveColor = rt.Color3.White(), ht.disableLighting = !0, this.plane = Ft("previewNametag", {
           size: 1
-        }, PP), this.plane.material = RP, this.plane.billboardMode = eP.d.BILLBOARDMODE_ALL, this.plane.renderingGroupId = MP.b, this.plane.sp = !1, this.plane.lD(!1)
+        }, tt), this.plane.material = ht, this.plane.billboardMode = Zt.d.BILLBOARDMODE_ALL, this.plane.renderingGroupId = Vt.b, this.plane.GK = !1, this.plane.RD(!1)
       }
-      set(PP) {
-        var JP;
-        if (PP !== this.shown) {
-          if (this.shown = PP, null === (JP = this.stopRedrawing) || void 0 === JP || JP.call(this), this.stopRedrawing = null, null === PP || void 0 === PP || !PP.name) return this.heightPx = 0, void this.plane.lD(!1);
-          BP.l.untilLoadedFor(PP.name).then((() => {
-            this.shown === PP && (this.draw(PP), this.stopRedrawing = (0, BP.h)((() => {
-              this.draw(PP)
+      set(tt) {
+        var pt;
+        if (tt !== this.shown) {
+          if (this.shown = tt, null === (pt = this.stopRedrawing) || void 0 === pt || pt.call(this), this.stopRedrawing = null, null === tt || void 0 === tt || !tt.name) return this.heightPx = 0, void this.plane.RD(!1);
+          wt.i.untilLoadedFor(tt.name).then((() => {
+            this.shown === tt && (this.draw(tt), this.stopRedrawing = (0, wt.h)((() => {
+              this.draw(tt)
             })))
           }))
         }
       }
-      update(PP, JP) {
+      update(tt, pt) {
         if (0 === this.heightPx) return;
-        const RP = -this.scale,
-          AP = CP.e + JP,
-          fP = AP * this.scale + RP,
-          sP = PP.position,
-          SP = Math.hypot(sP.x, sP.y - fP, sP.z) / this.scale,
-          GP = 2 * SP * Math.tan(PP.fov / 2) * PP.Ky().getAspectRatio(PP),
-          lP = Math.min((0, CP.h)(SP), .9 * GP / (QP.b.TEXT_PLANE_RATIO * this.widthPx)),
-          wP = lP * QP.b.TEXT_PLANE_RATIO * this.heightPx;
-        this.plane.position.set(0, RP + (AP + .5 * wP - .05) * this.scale, 0);
-        const IP = lP * QP.b.TEXT_PLANE_RATIO * this.scale;
-        this.plane.rg.set(IP * this.widthPx, IP * this.heightPx, 1)
+        const ht = -this.scale,
+          Lt = Ht.b + pt,
+          Rt = Lt * this.scale + ht,
+          At = tt.position,
+          bt = Math.hypot(At.x, At.y - Rt, At.z) / this.scale,
+          Ut = 2 * bt * Math.tan(tt.fov / 2) * tt.Vr().getAspectRatio(tt),
+          Gt = Math.min((0, Ht.e)(bt), .9 * Ut / (xt.e.TEXT_PLANE_RATIO * this.widthPx)),
+          et = Gt * xt.e.TEXT_PLANE_RATIO * this.heightPx;
+        this.plane.position.set(0, ht + (Lt + .5 * et - .05) * this.scale, 0);
+        const kt = Gt * xt.e.TEXT_PLANE_RATIO * this.scale;
+        this.plane.sm.set(kt * this.widthPx, kt * this.heightPx, 1)
       }
-      draw(PP) {
-        const JP = (0, dP.b)(this.canvas),
-          RP = (0, KP.c)({
-            name: PP.name,
-            ranks: PP.ranks,
-            colour: PP.nameColour,
+      draw(tt) {
+        const pt = (0, yt.b)(this.canvas),
+          ht = (0, Nt.d)({
+            name: tt.name,
+            ranks: tt.ranks,
+            colour: tt.nameColour,
             mesh: !0
-          }, JP, BP.s);
-        if (null === RP) return this.heightPx = 0, void this.plane.lD(!1);
-        this.texture.scaleTo(Math.ceil(2 * RP.width), Math.ceil(2 * RP.height)), JP.scale(2, 2), RP.draw(JP), this.texture.update(), this.widthPx = RP.width, this.heightPx = RP.height, this.plane.lD(!0)
+          }, pt, wt.o);
+        if (null === ht) return this.heightPx = 0, void this.plane.RD(!1);
+        this.texture.scaleTo(Math.ceil(2 * ht.width), Math.ceil(2 * ht.height)), pt.scale(2, 2), ht.draw(pt), this.texture.update(), this.widthPx = ht.width, this.heightPx = ht.height, this.plane.RD(!0)
       }
     }
-    var tP = RP(151),
-      bP = RP(43223);
-    const VP = CP.e - .05;
-    class EP {
-      constructor(PP, JP, RP) {
-        this.camera = PP, this.scale = JP, this.pitch = RP, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
+    var zt = ht(131),
+      Et = ht(43514);
+    const St = Ht.b - .05;
+    class Jt {
+      constructor(tt, pt, ht) {
+        this.camera = tt, this.scale = pt, this.pitch = ht, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
       }
       get rise() {
         return this.nametagRise
       }
-      wear(PP, JP) {
-        this.worn.set(PP, JP), this.raise()
+      wear(tt, pt) {
+        this.worn.set(tt, pt), this.raise()
       }
-      setFits(PP) {
-        this.fits = PP, this.raise()
+      setFits(tt) {
+        this.fits = tt, this.raise()
       }
-      orbit(PP) {
-        this.raiseTo(0), PP(), this.raise()
+      orbit(tt) {
+        this.raiseTo(0), tt(), this.raise()
       }
       raise() {
-        let PP = 0;
-        for (const [RP, AP] of this.worn) {
-          var JP;
-          PP = Math.max(PP, null !== (JP = (0, tP.b)(bP.e[RP], AP)) && void 0 !== JP ? JP : 0)
+        let tt = 0;
+        for (const [ht, Lt] of this.worn) {
+          var pt;
+          tt = Math.max(tt, null !== (pt = (0, zt.b)(Et.c[ht], Lt)) && void 0 !== pt ? pt : 0)
         }
-        this.nametagRise = this.fits ? Math.max(0, PP / 64 + .1 - VP) : 0, this.raiseTo(this.nametagRise * this.scale)
+        this.nametagRise = this.fits ? Math.max(0, tt / 64 + .1 - St) : 0, this.raiseTo(this.nametagRise * this.scale)
       }
-      raiseTo(PP) {
+      raiseTo(tt) {
         const {
-          fov: JP
-        } = this.camera, RP = this.pitch, AP = PP => Math.cos(RP) + Math.sin(RP) * Math.tan(RP - Math.PI / 2 + PP), fP = (PP - this.applied) / (AP(JP / 2) - AP(-JP / 2));
-        this.camera.radius += fP, this.camera.target.y -= fP * AP(-JP / 2), this.applied = PP
+          fov: pt
+        } = this.camera, ht = this.pitch, Lt = tt => Math.cos(ht) + Math.sin(ht) * Math.tan(ht - Math.PI / 2 + tt), Rt = (tt - this.applied) / (Lt(pt / 2) - Lt(-pt / 2));
+        this.camera.radius += Rt, this.camera.target.y -= Rt * Lt(-pt / 2), this.applied = tt
       }
     }
-    var uP = RP(42393),
-      PJ = RP(41699);
-    const JJ = (0, PJ.j)(PJ.b, uP.o);
-    class RJ {
-      constructor(PP, JP) {
-        this.animator = PP, this.attachments = JP, this.walk = null, this.cycle = 0, this.shown = !1
+    var tp = ht(42672),
+      pp = ht(41971);
+    const hp = (0, pp.m)(pp.d, tp.w);
+    class Lp {
+      constructor(tt, pt) {
+        this.animator = tt, this.attachments = pt, this.walk = null, this.cycle = 0, this.shown = !1
       }
-      set(PP) {
-        PP !== this.walk && (this.release(), this.walk = PP, this.cycle = 0)
+      set(tt) {
+        tt !== this.walk && (this.release(), this.walk = tt, this.cycle = 0)
       }
-      write(PP) {
+      write(tt) {
         const {
-          walk: JP,
-          animator: RP
+          walk: pt,
+          animator: ht
         } = this;
-        null !== JP && (RP.isAnimationPlaying(lP.i.Emote) ? this.release() : (this.cycle = (this.cycle + PP * JJ) % 1, JP.bodyPose(RP).apply(RP, JP.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(JP, this.cycle, 1), this.shown = !0))
+        null !== pt && (ht.isAnimationPlaying(Gt.c.Emote) ? this.release() : (this.cycle = (this.cycle + tt * hp) % 1, pt.bodyPose(ht).apply(ht, pt.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(pt, this.cycle, 1), this.shown = !0))
       }
       release() {
         null !== this.walk && this.shown && (this.walk.bodyPose(this.animator).release(this.animator, !0), this.attachments.writeWalk(this.walk, 0, 0), this.shown = !1)
       }
     }
-    var AJ = RP(42072),
-      fJ = RP(41050),
-      sJ = (RP(45641), RP(45029), RP(45644), RP(37190)),
-      SJ = RP(39479),
-      GJ = RP(45705);
-    let lJ, wJ, IJ, gJ, jJ, vJ, yJ, zJ, pJ, xJ, LJ, HJ, ZJ, nJ;
-    const DJ = 8.33,
-      TJ = document.createElement("canvas");
-    async function hJ() {
-      await new Promise((PP => {
+    var Rp = ht(42335),
+      Ap = ht(41299),
+      bp = (ht(45915), ht(45324), ht(45922), ht(37510)),
+      Up = ht(39756),
+      Gp = ht(45993);
+    let ep, kp, mp, Tp, Op, rp, fp, Kp, ip, qp, op, Ip, Qp, Yp;
+    const Bp = 8.33,
+      Dp = document.createElement("canvas");
+    async function Mp() {
+      await new Promise((tt => {
         setTimeout((() => {
-          PP()
+          tt()
         }), 100)
       }))
     }
-    TJ.classList.add("CharCustomisationPreviewCanvas");
-    const aJ = {};
+    Dp.classList.add("CharCustomisationPreviewCanvas");
+    const Cp = {};
 
-    function YJ(PP, JP) {
-      if (!gJ) return;
-      const SP = (0, fP.h)();
-      if (SP.mq(!1), AP.c.Player.meshApi.updatePlayerCosmetic(SP.gM, yJ, PP, JP, !0), HJ.wear(PP, JP), "cape" === PP)
-        if (JP === sP.c) jJ.lD(!1);
+    function jp(tt, pt) {
+      if (!Tp) return;
+      const bt = (0, Rt.d)();
+      if (bt.iH(!1), Lt.e.Player.meshApi.updatePlayerCosmetic(bt.LJ, fp, tt, pt, !0), Ip.wear(tt, pt), "cape" === tt)
+        if (pt === At.f) Op.RD(!1);
         else {
-          jJ.lD(!0);
-          jJ.material.diffuseTexture = new pP.d(RP(42851)(`./cape_${JP}.png`), jJ.YM(), {
+          Op.RD(!0);
+          Op.material.diffuseTexture = new Kt.b(ht(43107)(`./cape_${pt}.png`), Op.bJ(), {
             invertY: !1,
-            samplingMode: pP.d.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: Kt.b.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "walk" !== PP ? "pet" === PP ? aJ.pet = xJ.setPet(JP) : "aura" === PP ? aJ.aura = xJ.setAura(JP) : aJ[PP] = pJ.update(PP, JP) : nJ.set((0, AJ.b)(JP))
+      "walk" !== tt ? "pet" === tt ? Cp.pet = qp.setPet(pt) : "aura" === tt ? Cp.aura = qp.setAura(pt) : Cp[tt] = ip.update(tt, pt) : Yp.set((0, Rp.d)(pt))
     }
 
-    function iJ(PP, JP) {
-      const [RP, AP] = (0, SJ.f)(PP, JP, window.devicePixelRatio);
-      lJ.setSize(Math.max(RP, Math.floor(PP)), Math.max(AP, Math.floor(JP)))
+    function lp(tt, pt) {
+      const [ht, Lt] = (0, Up.i)(tt, pt, window.devicePixelRatio);
+      ep.setSize(Math.max(ht, Math.floor(tt)), Math.max(Lt, Math.floor(pt)))
     }
-    let WJ = 0;
-    class mJ {
-      constructor(PP, JP) {
-        var RP;
-        this.framing = JP, this.ready = ZJ, this.dev = {
-          canvas: () => TJ,
-          captureFrame: PP => (0, GJ.b)((() => this.closed ? null : TJ), (PP => {
-            const JP = IJ.onAfterRenderObservable.addOnce(PP);
+    let Xp = 0;
+    class sp {
+      constructor(tt, pt) {
+        var ht;
+        this.framing = pt, this.ready = Qp, this.dev = {
+          canvas: () => Dp,
+          captureFrame: tt => (0, Gp.d)((() => this.closed ? null : Dp), (tt => {
+            const pt = mp.onAfterRenderObservable.addOnce(tt);
             return () => {
-              IJ.onAfterRenderObservable.remove(JP)
+              mp.onAfterRenderObservable.remove(pt)
             }
-          }), PP),
-          isolateHead(PP) {
-            const JP = vJ.getNodeNames(yJ);
-            for (let RP = 0; RP < JP.length; RP++) "HeadMesh" !== JP[RP] && "__root__" !== JP[RP] && "TorsoNode" !== JP[RP] && vJ.setNodeEnabled(yJ, RP, !1);
-            if (PP) {
-              const PP = vJ.getNamedNode(yJ, "HeadMesh");
-              vJ.setNodeDisableColorWrite(yJ, PP, !0, (PP => {
-                const JP = new zP.StandardMaterial(`${PP.name}_depthOnly`, PP.YM());
-                return JP.disableColorWrite = !0, JP
+          }), tt),
+          isolateHead(tt) {
+            const pt = rp.getNodeNames(fp);
+            for (let ht = 0; ht < pt.length; ht++) "HeadMesh" !== pt[ht] && "__root__" !== pt[ht] && "TorsoNode" !== pt[ht] && rp.setNodeEnabled(fp, ht, !1);
+            if (tt) {
+              const tt = rp.getNamedNode(fp, "HeadMesh");
+              rp.setNodeDisableColorWrite(fp, tt, !0, (tt => {
+                const pt = new ft.StandardMaterial(`${tt.name}_depthOnly`, tt.bJ());
+                return pt.disableColorWrite = !0, pt
               }))
             }
-            vJ.setPosition(yJ, 0, -12, 0), LJ.set(null), YJ("pet", "pet_none"), YJ("aura", "aura_none"), YJ("walk", "walk_none")
+            rp.setPosition(fp, 0, -12, 0), op.set(null), jp("pet", "pet_none"), jp("aura", "aura_none"), jp("walk", "walk_none")
           },
-          fitOutfit: PP => {
-            HJ.setFits(PP && "player" === this.framing)
+          fitOutfit: tt => {
+            Ip.setFits(tt && "player" === this.framing)
           },
           isolatePet() {
-            const PP = vJ.getNodeNames(yJ).length;
-            for (let JP = 0; JP < PP; JP++) vJ.setNodeEnabled(yJ, JP, !1);
-            jJ.lD(!1), YJ("aura", "aura_none"), LJ.set(null), xJ.isolatePet()
+            const tt = rp.getNodeNames(fp).length;
+            for (let pt = 0; pt < tt; pt++) rp.setNodeEnabled(fp, pt, !1);
+            Op.RD(!1), jp("aura", "aura_none"), op.set(null), qp.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (RP = LJ) || void 0 === RP || RP.set(null);
-        const AP = PP.getBoundingClientRect();
-        iJ(AP.width, AP.height), WJ++, lJ.stopRenderLoop(), lJ.runRenderLoop((() => {
-          var PP, JP, RP, AP, fP;
-          const sP = lJ.getDeltaTime();
-          null === (PP = nJ) || void 0 === PP || PP.write(sP), null === (JP = zJ) || void 0 === JP || JP.render(sP);
-          const SP = performance.now() / 1e3;
-          null === (RP = pJ) || void 0 === RP || RP.writePoses(SP), null === (AP = xJ) || void 0 === AP || AP.writePose(SP), null === (fP = LJ) || void 0 === fP || fP.update(wJ, HJ.rise), IJ.render()
+        }, this.closed = !1, this.resetCamera(), null === (ht = op) || void 0 === ht || ht.set(null);
+        const Lt = tt.getBoundingClientRect();
+        lp(Lt.width, Lt.height), Xp++, ep.stopRenderLoop(), ep.runRenderLoop((() => {
+          var tt, pt, ht, Lt, Rt;
+          const At = ep.getDeltaTime();
+          null === (tt = Yp) || void 0 === tt || tt.write(At), null === (pt = Kp) || void 0 === pt || pt.render(At);
+          const bt = performance.now() / 1e3;
+          null === (ht = ip) || void 0 === ht || ht.writePoses(bt), null === (Lt = qp) || void 0 === Lt || Lt.writePose(bt), null === (Rt = op) || void 0 === Rt || Rt.update(kp, Ip.rise), mp.render()
         }))
       }
       isReady() {
-        return !!gJ
+        return !!Tp
       }
-      setCosmetic(PP, JP) {
-        YJ(PP, JP)
+      setCosmetic(tt, pt) {
+        jp(tt, pt)
       }
-      setArmour(PP) {}
-      setParked(PP) {}
-      setStill(PP) {}
-      setNametag(PP) {
-        var JP;
-        null === (JP = LJ) || void 0 === JP || JP.set(PP)
+      setArmour(tt) {}
+      setParked(tt) {}
+      setStill(tt) {}
+      setNametag(tt) {
+        var pt;
+        null === (pt = op) || void 0 === pt || pt.set(tt)
       }
-      playEmote(PP) {
-        if (!zJ) return;
-        if (!PP) return void zJ.stopAnimation(lP.i.Emote);
-        const JP = (0, SP.g)((0, GP.g)(PP).animation);
-        zJ.startAnimation(JP, lP.i.Emote, 0, GP.b)
+      playEmote(tt) {
+        if (!Kp) return;
+        if (!tt) return void Kp.stopAnimation(Gt.c.Emote);
+        const pt = (0, bt.e)((0, Ut.f)(tt).animation);
+        Kp.startAnimation(pt, Gt.c.Emote, 0, Ut.c)
       }
-      async untilDrawn(PP) {
-        if (await hJ(), "cape" === PP && jJ) {
-          const PP = jJ.material,
-            JP = null === PP || void 0 === PP ? void 0 : PP.diffuseTexture;
-          JP && !JP.isReady() && (await new Promise((PP => {
-            JP.onLoadObservable.addOnce((() => {
-              PP()
+      async untilDrawn(tt) {
+        if (await Mp(), "cape" === tt && Op) {
+          const tt = Op.material,
+            pt = null === tt || void 0 === tt ? void 0 : tt.diffuseTexture;
+          pt && !pt.isReady() && (await new Promise((tt => {
+            pt.onLoadObservable.addOnce((() => {
+              tt()
             }))
-          })), await hJ())
+          })), await Mp())
         }
-        aJ[PP] && (await aJ[PP], await hJ()), await IJ.whenReadyAsync(), await new Promise((PP => {
-          IJ.onAfterRenderObservable.addOnce((() => {
-            PP()
+        Cp[tt] && (await Cp[tt], await Mp()), await mp.whenReadyAsync(), await new Promise((tt => {
+          mp.onAfterRenderObservable.addOnce((() => {
+            tt()
           }))
         }))
       }
-      setOrbit(PP) {
-        OJ(PP)
+      setOrbit(tt) {
+        dp(tt)
       }
       resetCamera() {
-        wJ.inertialAlphaOffset = 0, wJ.inertialBetaOffset = 0, wJ.inertialRadiusOffset = 0, HJ.setFits("player" === this.framing), OJ(sJ.d[this.framing])
+        kp.inertialAlphaOffset = 0, kp.inertialBetaOffset = 0, kp.inertialRadiusOffset = 0, Ip.setFits("player" === this.framing), dp(bp.e[this.framing])
       }
-      resize(PP, JP) {
-        iJ(PP, JP)
+      resize(tt, pt) {
+        lp(tt, pt)
       }
       close() {
-        var PP;
-        this.closed || (this.closed = !0, WJ--, 0 === WJ && (lJ.stopRenderLoop(), null === (PP = LJ) || void 0 === PP || PP.set(null)))
+        var tt;
+        this.closed || (this.closed = !0, Xp--, 0 === Xp && (ep.stopRenderLoop(), null === (tt = op) || void 0 === tt || tt.set(null)))
       }
     }
 
-    function OJ(PP) {
+    function dp(tt) {
       let {
-        yaw: JP,
-        pitch: RP,
-        radius: AP,
-        target: fP
-      } = PP;
-      HJ.orbit((() => {
-        wJ.alpha = JP, wJ.beta = RP, AP && (wJ.radius = AP), fP && wJ.target.set(fP[0], fP[1], fP[2])
+        yaw: pt,
+        pitch: ht,
+        radius: Lt,
+        target: Rt
+      } = tt;
+      Ip.orbit((() => {
+        kp.alpha = pt, kp.beta = ht, Lt && (kp.radius = Lt), Rt && kp.target.set(Rt[0], Rt[1], Rt[2])
       }))
     }
 
-    function rJ(PP, JP) {
-      return PP.appendChild(TJ), lJ || function() {
-        lJ = new wP.c(TJ, !0, {
+    function Wp(tt, pt) {
+      return tt.appendChild(Dp), ep || function() {
+        ep = new et.c(Dp, !0, {
           preserveDrawingBuffer: !0
         });
-        const PP = (0, fP.h)();
-        lJ.RGP = PP.og.engine.RGP, IJ = new IP.b(lJ), IJ.clearColor = new yP.c(0, 0, 0, 0), IJ.ambientColor = new yP.Color3(1, 1, 1), wJ = new gP.e("vx", 0, 0, 1, jP.Cy.Zero(), IJ), wJ.attachControl(TJ, !0), wJ.panningSensibility = 0, HJ = new EP(wJ, DJ, sJ.d.player.pitch), ZJ = (0, AP.u)("Player", IJ, !0).then((JP => {
-          gJ = JP.meshApi, jJ = JP.capeMesh, vJ = PP.og.aU, yJ = (0, AP.h)("Player", DJ, !0, !0), vJ.setPosition(yJ, 0, -DJ, 0);
-          const RP = vJ.getNamedNode(yJ, "BodyMesh");
-          vJ.attachTransformNode(jJ, yJ, RP), vJ.set(yJ, "aOpacity", 1), vJ.TE(yJ, "aOpacity", 1), pJ = new LP.c(IJ, vJ, yJ), xJ = new rP(IJ, DJ), LJ = new UP(IJ, DJ), zJ = new xP.AnimatorState, zJ.mj = PP, zJ.thinInstMgr = vJ, zJ.WU = yJ, zJ.ISP = vJ.hSP(yJ, 0), zJ.modelLifeformType = "Player", zJ.nodeNameAliases = (0, fJ.e)("Player").nodeNameAliases, nJ = new RJ(zJ, pJ);
-          const fP = jJ.yE().boundingBox;
-          jJ.position.y = ((24 - fP.maximum.y + fP.minimum.y) / 2 - 1 / 32) / DJ, jJ.position.z = -1 / DJ, jJ.rotationQuaternion = null;
-          const sP = Math.PI / 18,
-            SP = fP.maximum.y / DJ;
-          jJ.rotation.x = sP;
-          const GP = Math.cos(sP),
-            lP = Math.sin(sP);
-          jJ.position.y += SP * (1 - GP) + 0 * lP, jJ.position.z -= SP * lP + 0 * (1 - GP);
-          const wP = new zP.StandardMaterial("capeMaterial", jJ.YM());
-          jJ.material = wP;
-          const IP = new yP.Color3(1, 1, 1);
-          wP.diffuseColor = new yP.Color3, wP.specularColor = new yP.Color3, wP.emissiveColor = new yP.Color3, wP.ambientColor = new yP.Color3, IP.scaleToRef(.43, wP.diffuseColor), IP.scaleToRef(1.75, wP.ambientColor), wP.freeze();
-          const gP = new vP.c("light", new jP.Cy(-.1, 1, -.3), IJ);
-          gP.diffuse = new yP.Color3(1, 1, 1), gP.specular = new yP.Color3(1, 1, 1), gP.groundColor = new yP.Color3(.5, .5, .5)
+        const tt = (0, Rt.d)();
+        ep.RUt = tt.Wm.engine.RUt, mp = new kt.c(ep), mp.clearColor = new rt.d(0, 0, 0, 0), mp.ambientColor = new rt.Color3(1, 1, 1), kp = new mt.e("qi", 0, 0, 1, Tt.ar.Zero(), mp), kp.attachControl(Dp, !0), kp.panningSensibility = 0, Ip = new Jt(kp, Bp, bp.e.player.pitch), Qp = (0, Lt.w)("Player", mp, !0).then((pt => {
+          Tp = pt.meshApi, Op = pt.capeMesh, rp = tt.Wm.QJ, fp = (0, Lt.l)("Player", Bp, !0, !0), rp.setPosition(fp, 0, -Bp, 0);
+          const ht = rp.getNamedNode(fp, "BodyMesh");
+          rp.attachTransformNode(Op, fp, ht), rp.set(fp, "aOpacity", 1), rp.w6(fp, "aOpacity", 1), ip = new qt.b(mp, rp, fp), qp = new dt(mp, Bp), op = new ct(mp, Bp), Kp = new it.AnimatorState, Kp.FT = tt, Kp.thinInstMgr = rp, Kp.dJ = fp, Kp.Ubt = rp.Bbt(fp, 0), Kp.modelLifeformType = "Player", Kp.nodeNameAliases = (0, Ap.b)("Player").nodeNameAliases, Yp = new Lp(Kp, ip);
+          const Rt = Op.I6().boundingBox;
+          Op.position.y = ((24 - Rt.maximum.y + Rt.minimum.y) / 2 - 1 / 32) / Bp, Op.position.z = -1 / Bp, Op.rotationQuaternion = null;
+          const At = Math.PI / 18,
+            bt = Rt.maximum.y / Bp;
+          Op.rotation.x = At;
+          const Ut = Math.cos(At),
+            Gt = Math.sin(At);
+          Op.position.y += bt * (1 - Ut) + 0 * Gt, Op.position.z -= bt * Gt + 0 * (1 - Ut);
+          const et = new ft.StandardMaterial("capeMaterial", Op.bJ());
+          Op.material = et;
+          const kt = new rt.Color3(1, 1, 1);
+          et.diffuseColor = new rt.Color3, et.specularColor = new rt.Color3, et.emissiveColor = new rt.Color3, et.ambientColor = new rt.Color3, kt.scaleToRef(.43, et.diffuseColor), kt.scaleToRef(1.75, et.ambientColor), et.freeze();
+          const mt = new Ot.c("light", new Tt.ar(-.1, 1, -.3), mp);
+          mt.diffuse = new rt.Color3(1, 1, 1), mt.specular = new rt.Color3(1, 1, 1), mt.groundColor = new rt.Color3(.5, .5, .5)
         }))
-      }(), new mJ(PP, JP)
+      }(), new sp(tt, pt)
     }
   },
-  45644: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      CapeMaterialPlugin: () => ZP,
-      HueTintMaterialPlugin: () => nP,
-      LifeformMaterialPlugin: () => DP,
-      OverlayMaterialPlugin: () => TP
+  45922: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      CapeMaterialPlugin: () => It,
+      HueTintMaterialPlugin: () => Qt,
+      LifeformMaterialPlugin: () => Yt,
+      OverlayMaterialPlugin: () => Bt
     });
-    var AP = RP(45647),
-      fP = RP(41950);
-    class sP extends((0, AP.d)(fP.c)) {}(0, AP.e)(fP.c, sP);
-    var SP = RP(41207);
-    class GP extends((0, AP.d)(SP.f)) {}(0, AP.e)(SP.f, GP);
-    var lP = RP(41785);
-    class wP extends((0, AP.d)(lP.e)) {}(0, AP.e)(lP.e, wP);
-    var IP = RP(41237),
-      gP = RP(44819),
-      jP = RP(41229);
-    class vP extends((0, AP.d)(jP.e)) {
-      constructor(PP, JP, RP) {
-        super(PP, JP, RP), (0, IP.k)(PP)
+    var Lt = ht(45927),
+      Rt = ht(42218);
+    class At extends((0, Lt.d)(Rt.e)) {}(0, Lt.f)(Rt.e, At);
+    var bt = ht(41455);
+    class Ut extends((0, Lt.d)(bt.h)) {}(0, Lt.f)(bt.h, Ut);
+    var Gt = ht(42044);
+    class et extends((0, Lt.d)(Gt.h)) {}(0, Lt.f)(Gt.h, et);
+    var kt = ht(41478),
+      mt = ht(45088),
+      Tt = ht(41470);
+    class Ot extends((0, Lt.d)(Tt.g)) {
+      constructor(tt, pt, ht) {
+        super(tt, pt, ht), (0, kt.j)(tt)
       }
-      dispose(PP) {
-        (0, IP.l)(this._material), super.dispose(PP)
+      dispose(tt) {
+        (0, kt.m)(this._material), super.dispose(tt)
       }
-    }(0, AP.e)(jP.e, vP), (0, jP.f)({
-      disableUnusedSpecularTerm: AP.b,
-      isLightingDisabled: PP => PP instanceof gP.StandardMaterial && PP.disableLighting
+    }(0, Lt.f)(Tt.g, Ot), (0, Tt.j)({
+      disableUnusedSpecularTerm: Lt.c,
+      isLightingDisabled: tt => tt instanceof mt.StandardMaterial && tt.disableLighting
     });
-    var yP = RP(42717);
-    class zP extends((0, AP.d)(yP.i)) {}(0, AP.e)(yP.i, zP);
-    var pP = RP(42845),
-      xP = RP(41095),
-      LP = RP(42070),
-      HP = RP(41224);
-    class ZP extends((0, AP.d)(pP.b)) {}(0, AP.e)(pP.b, ZP);
-    class nP extends((0, AP.d)(xP.d)) {}(0, AP.e)(xP.d, nP);
-    class DP extends((0, AP.d)(LP.n)) {}(0, AP.e)(LP.n, DP);
-    class TP extends((0, AP.d)(HP.e)) {}(0, AP.e)(HP.e, TP)
+    var rt = ht(42979);
+    class ft extends((0, Lt.d)(rt.f)) {}(0, Lt.f)(rt.f, ft);
+    var Kt = ht(43098),
+      it = ht(41332),
+      qt = ht(42326),
+      ot = ht(41465);
+    class It extends((0, Lt.d)(Kt.e)) {}(0, Lt.f)(Kt.e, It);
+    class Qt extends((0, Lt.d)(it.b)) {}(0, Lt.f)(it.b, Qt);
+    class Yt extends((0, Lt.d)(qt.k)) {}(0, Lt.f)(qt.k, Yt);
+    class Bt extends((0, Lt.d)(ot.b)) {}(0, Lt.f)(ot.b, Bt)
   },
-  37023: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP
+  37357: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At
     });
-    var AP = RP(1556);
+    var Lt = ht(1532);
 
-    function fP() {
-      var PP, JP;
-      return null !== (PP = null === (JP = screen.orientation) || void 0 === JP ? void 0 : JP.type) && void 0 !== PP ? PP : innerWidth > innerHeight ? "landscape" : "portrait"
+    function Rt() {
+      var tt, pt;
+      return null !== (tt = null === (pt = screen.orientation) || void 0 === pt ? void 0 : pt.type) && void 0 !== tt ? tt : innerWidth > innerHeight ? "landscape" : "portrait"
     }
-    const sP = new class {
+    const At = new class {
       constructor() {
         this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
           document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
         }
       }
       isHeld() {
-        return this.holding && fP() !== this.heldOrientation && (this.holding = !1), this.holding
+        return this.holding && Rt() !== this.heldOrientation && (this.holding = !1), this.holding
       }
       hold() {
-        this.heldOrientation = fP(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, AP.kz)(new Error("Game view size held for 60 s"))
+        this.heldOrientation = Rt(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, Lt.Nf)(new Error("Game view size held for 60 s"))
         }), 6e4)
       }
       release() {
@@ -737,215 +750,215 @@ export const modules = {
           if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
           else {
             this.holding = !1;
-            for (const PP of this.resizers) PP()
+            for (const tt of this.resizers) tt()
           }
         }), 1e3)
       }
-      heldSizer(PP) {
-        let JP = !1;
+      heldSizer(tt) {
+        let pt = !1;
         return () => {
-          if (JP && this.isHeld()) return null;
-          const RP = PP();
-          return JP ||= null !== RP, RP
+          if (pt && this.isHeld()) return null;
+          const ht = tt();
+          return pt ||= null !== ht, ht
         }
       }
-      onRelease(PP) {
-        return this.resizers.add(PP), () => {
-          this.resizers.delete(PP)
+      onRelease(tt) {
+        return this.resizers.add(tt), () => {
+          this.resizers.delete(tt)
         }
       }
     }
   },
-  45705: (PP, JP, RP) => {
-    function AP(PP, JP, RP) {
-      return new Promise((AP => {
-        const fP = setTimeout((() => {
-            sP(), AP(null)
-          }), RP),
-          sP = JP((() => {
-            clearTimeout(fP);
-            const JP = PP();
-            AP(null === JP ? null : function(PP) {
-              if (0 === PP.width || 0 === PP.height) return null;
-              const JP = document.createElement("canvas");
-              JP.width = PP.width, JP.height = PP.height;
-              const RP = JP.getContext("2d");
-              return RP ? (RP.drawImage(PP, 0, 0), JP) : null
-            }(JP))
+  45993: (tt, pt, ht) => {
+    function Lt(tt, pt, ht) {
+      return new Promise((Lt => {
+        const Rt = setTimeout((() => {
+            At(), Lt(null)
+          }), ht),
+          At = pt((() => {
+            clearTimeout(Rt);
+            const pt = tt();
+            Lt(null === pt ? null : function(tt) {
+              if (0 === tt.width || 0 === tt.height) return null;
+              const pt = document.createElement("canvas");
+              pt.width = tt.width, pt.height = tt.height;
+              const ht = pt.getContext("2d");
+              return ht ? (ht.drawImage(tt, 0, 0), pt) : null
+            }(pt))
           }))
       }))
     }
-    RP.d(JP, {
-      b: () => AP
+    ht.d(pt, {
+      d: () => Lt
     })
   },
-  39479: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP,
-      f: () => sP
+  39756: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Lt,
+      i: () => At
     });
-    const AP = 4e5,
-      fP = 2;
+    const Lt = 4e5,
+      Rt = 2;
 
-    function sP(PP, JP, RP) {
-      let [sP, SP] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [PP, JP], GP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : AP, lP = Math.min(Number.isFinite(RP) && RP > 0 ? RP : 1, fP);
-      const wP = Math.max(0, sP, PP) * Math.max(0, SP, JP) * lP * lP;
-      return wP > GP && (lP *= Math.sqrt(GP / wP)), [Math.max(1, Math.floor(Math.max(0, PP) * lP)), Math.max(1, Math.floor(Math.max(0, JP) * lP))]
+    function At(tt, pt, ht) {
+      let [At, bt] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [tt, pt], Ut = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Lt, Gt = Math.min(Number.isFinite(ht) && ht > 0 ? ht : 1, Rt);
+      const et = Math.max(0, At, tt) * Math.max(0, bt, pt) * Gt * Gt;
+      return et > Ut && (Gt *= Math.sqrt(Ut / et)), [Math.max(1, Math.floor(Math.max(0, tt) * Gt)), Math.max(1, Math.floor(Math.max(0, pt) * Gt))]
     }
   },
-  11227: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP,
-      f: () => SP,
-      g: () => GP,
-      k: () => lP
+  11523: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Rt,
+      f: () => bt,
+      g: () => Ut,
+      i: () => Gt
     });
-    var AP = RP(23);
-    const fP = "touchSprintChanged";
-    let sP = !0;
+    var Lt = ht(26);
+    const Rt = "touchSprintChanged";
+    let At = !0;
 
-    function SP() {
-      return sP
+    function bt() {
+      return At
     }
 
-    function GP(PP) {
-      PP !== sP && (sP = PP, AP.m.lg(fP, PP))
+    function Ut(tt) {
+      tt !== At && (At = tt, Lt.m.bm(Rt, tt))
     }
 
-    function lP(PP, JP) {
-      return null !== PP && null !== JP && PP > JP
+    function Gt(tt, pt) {
+      return null !== tt && null !== pt && tt > pt
     }
   },
-  45647: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => KP,
-      d: () => HP,
-      e: () => bP
+  45927: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Nt,
+      d: () => ot,
+      f: () => Et
     });
-    var AP = RP(44819),
-      fP = RP(45650),
-      sP = RP(45692),
-      SP = RP(45655),
-      GP = RP(41761),
-      lP = RP(41763),
-      wP = RP(41769),
-      IP = RP(41773),
-      gP = RP(41183),
-      jP = RP(41137),
-      vP = RP(41139),
-      yP = RP(45657),
-      zP = RP(41113),
-      pP = RP(41131),
-      xP = RP(41104);
+    var Lt = ht(45088),
+      Rt = ht(45931),
+      At = ht(45983),
+      bt = ht(45939),
+      Ut = ht(42021),
+      Gt = ht(42024),
+      et = ht(42029),
+      kt = ht(42033),
+      mt = ht(41430),
+      Tt = ht(41384),
+      Ot = ht(41388),
+      rt = ht(45947),
+      ft = ht(41356),
+      Kt = ht(41376),
+      it = ht(41342);
 
-    function LP(PP, JP) {
-      return Object.assign((function(PP, RP, AP, fP) {
-        return JP(this.featureState, PP, RP, AP, fP)
+    function qt(tt, pt) {
+      return Object.assign((function(tt, ht, Lt, Rt) {
+        return pt(this.featureState, tt, ht, Lt, Rt)
       }), {
-        pg: PP
+        fm: tt
       })
     }
 
-    function HP(PP) {
-      const JP = class extends yP.b {
-          constructor(JP, RP) {
-            const AP = (0, pP.eb)(JP),
-              fP = AP && (0, pP.z)(AP, PP.name);
-            for (var sP = arguments.length, SP = new Array(sP > 2 ? sP - 2 : 0), GP = 2; GP < sP; GP++) SP[GP - 2] = arguments[GP];
-            super(JP, PP.name, PP.priority, fP ? fP.defines : PP.defines(...SP), !1), this.featureState = void 0, this.featureState = RP, this._pluginManager._addPlugin(this), this._enable(!0), (0, pP.A)(this._material, PP, this.featureState, this._pluginDefineNames)
+    function ot(tt) {
+      const pt = class extends rt.e {
+          constructor(pt, ht) {
+            const Lt = (0, Kt.$)(pt),
+              Rt = Lt && (0, Kt.r)(Lt, tt.name);
+            for (var At = arguments.length, bt = new Array(At > 2 ? At - 2 : 0), Ut = 2; Ut < At; Ut++) bt[Ut - 2] = arguments[Ut];
+            super(pt, tt.name, tt.priority, Rt ? Rt.defines : tt.defines(...bt), !1), this.featureState = void 0, this.featureState = ht, this._pluginManager._addPlugin(this), this._enable(!0), (0, Kt.v)(this._material, tt, this.featureState, this._pluginDefineNames)
           }
           getClassName() {
-            return PP.className
+            return tt.className
           }
-          isCompatible(PP) {
-            return PP === xP.d.GLSL || PP === xP.d.WGSL
+          isCompatible(tt) {
+            return tt === it.c.GLSL || tt === it.c.WGSL
           }
         },
-        RP = (0, zP.g)(PP);
-      for (const [AP, fP] of Object.entries(zP.e)) {
-        const sP = PP[AP];
-        if (sP) {
-          const PP = RP[AP];
-          Object.defineProperty(JP.prototype, fP, {
-            value: LP(sP, PP),
+        ht = (0, ft.f)(tt);
+      for (const [Lt, Rt] of Object.entries(ft.c)) {
+        const At = tt[Lt];
+        if (At) {
+          const tt = ht[Lt];
+          Object.defineProperty(pt.prototype, Rt, {
+            value: qt(At, tt),
             writable: !0,
             configurable: !0
           })
         }
       }
-      return JP
+      return pt
     }
-    class ZP extends(HP(GP.e)) {}
-    var nP = RP(44379),
-      DP = RP(45666),
-      TP = RP(45669);
+    class It extends(ot(Ut.b)) {}
+    var Qt = ht(44670),
+      Yt = ht(45954),
+      Bt = ht(45962);
 
-    function hP(PP, JP, RP) {
-      return (0, TP.g)(RP, JP.urls, (() => async function(PP, JP, RP) {
+    function Dt(tt, pt, ht) {
+      return (0, Bt.f)(ht, pt.urls, (() => async function(tt, pt, ht) {
         const {
-          width: AP
-        } = PP[0].getSize(), fP = PP.map(((PP, RP) => {
-          var fP;
-          const sP = Math.round(PP.getSize().height / AP),
-            SP = null === JP || void 0 === JP ? void 0 : JP[RP];
+          width: Lt
+        } = tt[0].getSize(), Rt = tt.map(((tt, ht) => {
+          var Rt;
+          const At = Math.round(tt.getSize().height / Lt),
+            bt = null === pt || void 0 === pt ? void 0 : pt[ht];
           return {
-            pixels: SP && SP.byteLength === AP * AP * sP * 4 ? SP : null !== (fP = aP.get(PP.getInternalTexture())) && void 0 !== fP ? fP : PP._readPixelsSync(),
-            layers: sP
+            pixels: bt && bt.byteLength === Lt * Lt * At * 4 ? bt : null !== (Rt = Mt.get(tt.getInternalTexture())) && void 0 !== Rt ? Rt : tt._readPixelsSync(),
+            layers: At
           }
-        })), sP = Math.min(RP.Ky().getCaps().texture2DArrayMaxLayerCount, 256), GP = (0, TP.e)(fP, AP, sP).map((PP => {
+        })), At = Math.min(ht.Vr().getCaps().texture2DArrayMaxLayerCount, 256), Ut = (0, Bt.e)(Rt, Lt, At).map((tt => {
           let {
-            pixels: JP,
-            layers: fP
-          } = PP;
+            pixels: pt,
+            layers: Rt
+          } = tt;
           return {
-            atlas: new DP.c(JP, AP, AP, fP, nP.c.TEXTUREFORMAT_RGBA, RP, !0, !1, SP.d.NEAREST_NEAREST_MIPLINEAR),
-            layers: fP
+            atlas: new Yt.e(pt, Lt, Lt, Rt, Qt.c.TEXTUREFORMAT_RGBA, ht, !0, !1, bt.b.NEAREST_NEAREST_MIPLINEAR),
+            layers: Rt
           }
         }));
-        return PP.forEach(((PP, JP) => {
-          const AP = PP.getInternalTexture();
-          aP.has(AP) || (! function(PP, JP) {
-            const RP = JP.createRawTexture(new Uint8Array(4), 1, 1, nP.c.TEXTUREFORMAT_RGBA, !1, !1, SP.d.NEAREST_SAMPLINGMODE);
-            PP._hardwareTexture.release(), JP.unbindAllTextures(), RP._swapAndDie(PP, !1)
-          }(AP, RP.Ky()), aP.set(AP, fP[JP].pixels))
-        })), GP
-      }(PP, JP.pixels, RP)))
+        return tt.forEach(((tt, pt) => {
+          const Lt = tt.getInternalTexture();
+          Mt.has(Lt) || (! function(tt, pt) {
+            const ht = pt.createRawTexture(new Uint8Array(4), 1, 1, Qt.c.TEXTUREFORMAT_RGBA, !1, !1, bt.b.NEAREST_SAMPLINGMODE);
+            tt._hardwareTexture.release(), pt.unbindAllTextures(), ht._swapAndDie(tt, !1)
+          }(Lt, ht.Vr()), Mt.set(Lt, Rt[pt].pixels))
+        })), Ut
+      }(tt, pt.pixels, ht)))
     }
-    const aP = new WeakMap;
-    var YP = RP(41777);
-    class iP extends(HP(lP.h)) {
-      constructor(PP, JP) {
-        super(PP, JP), this.loaded = new Set, this.mirrors = void 0, this.mirrors = JP.textures.map((PP => PP.mirror)), JP.useWebGL2 && !JP.imagesPerAtlas.length && JP.textureAtlases.splice(0, JP.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((PP, JP) => {
-          PP.onLoadObservable.add((PP => {
-            this.setTextureArrayData(PP, JP).catch((PP => {
-              console.error(`Failed to build the texture arrays, at atlas ${JP}`, PP)
+    const Mt = new WeakMap;
+    var Ct = ht(42038);
+    class jt extends(ot(Gt.e)) {
+      constructor(tt, pt) {
+        super(tt, pt), this.loaded = new Set, this.mirrors = void 0, this.mirrors = pt.textures.map((tt => tt.mirror)), pt.useWebGL2 && !pt.imagesPerAtlas.length && pt.textureAtlases.splice(0, pt.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((tt, pt) => {
+          tt.onLoadObservable.add((tt => {
+            this.setTextureArrayData(tt, pt).catch((tt => {
+              console.error(`Failed to build the texture arrays, at atlas ${pt}`, tt)
             }))
           }))
-        })), (0, YP.j)(JP, PP.shaderLanguage)
+        })), (0, Ct.j)(pt, tt.shaderLanguage)
       }
-      async setTextureArrayData(PP, JP) {
-        const RP = this.featureState,
+      async setTextureArrayData(tt, pt) {
+        const ht = this.featureState,
           {
-            width: AP,
-            height: fP
-          } = PP.getSize(),
-          sP = this._material.shaderLanguage;
-        if (!RP.useWebGL2) return void(0, YP.f)(this._material, RP, JP, AP, Math.round(fP / AP), sP);
-        if (this.loaded.add(JP), this.loaded.size < this.mirrors.length) return;
-        const SP = await hP(this.mirrors, RP.sources, this._material.YM());
-        (0, YP.e)(this._material, RP, SP, AP, sP)
+            width: Lt,
+            height: Rt
+          } = tt.getSize(),
+          At = this._material.shaderLanguage;
+        if (!ht.useWebGL2) return void(0, Ct.h)(this._material, ht, pt, Lt, Math.round(Rt / Lt), At);
+        if (this.loaded.add(pt), this.loaded.size < this.mirrors.length) return;
+        const bt = await Dt(this.mirrors, ht.sources, this._material.bJ());
+        (0, Ct.d)(this._material, ht, bt, Lt, At)
       }
     }
-    var WP = RP(45675),
-      mP = RP(44857),
-      OP = RP(40965),
-      rP = RP(45680),
-      XP = RP(44969),
-      oP = RP(44846),
-      NP = RP(45623),
-      cP = RP(41397),
-      FP = RP(45689);
-    class kP extends WP.e {
+    var lt = ht(45968),
+      Xt = ht(45141),
+      st = ht(41223),
+      dt = ht(45972),
+      Wt = ht(45254),
+      ut = ht(45129),
+      Pt = ht(45901),
+      gt = ht(41665),
+      Ft = ht(45978);
+    class nt extends lt.c {
       getData() {
         return null
       }
@@ -954,371 +967,371 @@ export const modules = {
         super._rebuild()
       }
     }
-    const qP = {
-      Mesh: rP.d,
-      TransformNode: NP.c,
-      Ig: WP.e,
-      VertexBuffer: WP.f,
-      BoundingInfo: mP.c,
-      Cy: OP.Cy,
-      ArenaBuffer: kP,
-      SubMesh: oP.d,
-      VertexData: XP.b,
-      MirroredGeometry: FP.d,
-      meshFromArrays: FP.f,
-      plainMeshFromArrays: FP.j
+    const vt = {
+      Mesh: dt.d,
+      TransformNode: Pt.e,
+      Um: lt.c,
+      VertexBuffer: lt.g,
+      BoundingInfo: Xt.b,
+      ar: st.ar,
+      ArenaBuffer: nt,
+      SubMesh: ut.d,
+      VertexData: Wt.b,
+      MirroredGeometry: Ft.b,
+      meshFromArrays: Ft.c,
+      plainMeshFromArrays: Ft.e
     };
-    (0, cP.g)(qP);
-    var eP = RP(41237);
-    class dP extends(HP(IP.g)) {
-      constructor(PP, JP) {
-        if (super(PP, JP), PP instanceof AP.StandardMaterial && JP.dirLightCount > 0) {
-          const JP = PP,
-            RP = JP._blockDirtyMechanism;
-          JP._blockDirtyMechanism = !0, PP.disableLighting = !0, JP._blockDirtyMechanism = RP;
-          const AP = (0, pP.eb)(PP);
-          AP && (AP.disableLighting = !0, (0, pP.bb)(AP))
-        }(0, eP.k)(PP)
+    (0, gt.f)(vt);
+    var Zt = ht(41478);
+    class yt extends(ot(kt.i)) {
+      constructor(tt, pt) {
+        if (super(tt, pt), tt instanceof Lt.StandardMaterial && pt.dirLightCount > 0) {
+          const pt = tt,
+            ht = pt._blockDirtyMechanism;
+          pt._blockDirtyMechanism = !0, tt.disableLighting = !0, pt._blockDirtyMechanism = ht;
+          const Lt = (0, Kt.$)(tt);
+          Lt && (Lt.disableLighting = !0, (0, Kt.Z)(Lt))
+        }(0, Zt.j)(tt)
       }
-      dispose(PP) {
-        (0, eP.l)(this._material), super.dispose(PP)
+      dispose(tt) {
+        (0, Zt.m)(this._material), super.dispose(tt)
       }
     }
 
-    function KP(PP, JP) {
-      if (!(JP instanceof AP.StandardMaterial) || JP.specularTexture) return;
+    function Nt(tt, pt) {
+      if (!(pt instanceof Lt.StandardMaterial) || pt.specularTexture) return;
       const {
-        r: RP,
-        g: fP,
-        b: sP
-      } = JP.specularColor;
-      0 === RP && 0 === fP && 0 === sP && (PP.SPECULARTERM = !1)
-    }(0, IP.f)({
-      disableUnusedSpecularTerm: KP
+        r: ht,
+        g: Rt,
+        b: At
+      } = pt.specularColor;
+      0 === ht && 0 === Rt && 0 === At && (tt.SPECULARTERM = !1)
+    }(0, kt.f)({
+      disableUnusedSpecularTerm: Nt
     });
-    var BP = RP(41148),
-      QP = RP(41407);
-    const CP = new RegExp(`^#define ${wP.e}\\s*$`, "m");
-    class MP extends(HP(wP.h)) {
-      constructor(PP, JP) {
-        super(PP, JP), this.Yy = !1, JP.ditherOnlyWhileFading && (QP.d.add(PP), this.prewarmDitherTwins(PP))
+    var wt = ht(41398),
+      xt = ht(41680);
+    const Ht = new RegExp(`^#define ${et.b}\\s*$`, "m");
+    class Vt extends(ot(et.d)) {
+      constructor(tt, pt) {
+        super(tt, pt), this.Wr = !1, pt.ditherOnlyWhileFading && (xt.e.add(tt), this.prewarmDitherTwins(tt))
       }
-      prewarmDitherTwins(PP) {
-        const JP = new WeakSet;
-        PP.onEffectCreatedObservable.add((RP => {
+      prewarmDitherTwins(tt) {
+        const pt = new WeakSet;
+        tt.onEffectCreatedObservable.add((ht => {
           let {
-            effect: AP,
-            subMesh: fP
-          } = RP;
-          if (this.featureState.prewarmingDither || JP.has(AP)) return;
-          JP.add(AP);
-          const sP = null === fP || void 0 === fP ? void 0 : fP.getMesh();
-          sP && !CP.test(AP.defines) && PP.YM().onAfterRenderObservable.addOnce((() => {
-            this.prewarmDither(sP) || JP.delete(AP)
+            effect: Lt,
+            subMesh: Rt
+          } = ht;
+          if (this.featureState.prewarmingDither || pt.has(Lt)) return;
+          pt.add(Lt);
+          const At = null === Rt || void 0 === Rt ? void 0 : Rt.getMesh();
+          At && !Ht.test(Lt.defines) && tt.bJ().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(At) || pt.delete(Lt)
           }))
         }))
       }
-      prewarmDither(PP) {
-        if (this.Yy || PP.qm()) return !1;
-        const JP = new oP.d(0, 0, 0, 0, 0, PP, void 0, !1, !1);
+      prewarmDither(tt) {
+        if (this.Wr || tt.mF()) return !1;
+        const pt = new ut.d(0, 0, 0, 0, 0, tt, void 0, !1, !1);
         this.featureState.prewarmingDither = !0;
         try {
-          this._material.isReadyForSubMesh(PP, JP)
+          this._material.isReadyForSubMesh(tt, pt)
         } finally {
           this.featureState.prewarmingDither = !1
         }
-        return null !== JP.effect
+        return null !== pt.effect
       }
-      dispose(PP) {
-        this.Yy = !0, super.dispose(PP)
+      dispose(tt) {
+        this.Wr = !0, super.dispose(tt)
       }
     }
-    class UP extends(HP(gP.e)) {}
-    const tP = new Map;
+    class ct extends(ot(mt.c)) {}
+    const zt = new Map;
 
-    function bP(PP, JP) {
-      tP.set(PP, JP)
+    function Et(tt, pt) {
+      zt.set(tt, pt)
     }
-    bP(GP.e, ZP), bP(lP.h, iP), bP(wP.h, MP), bP(IP.g, dP), bP(gP.e, UP), (0, jP.b)({
-      create: (PP, JP) => {
-        const RP = new AP.StandardMaterial(PP.name, JP);
-        return (0, BP.p)(PP, RP), RP.detailMap._pluginDefineNames
+    Et(Ut.b, It), Et(Gt.e, jt), Et(et.d, Vt), Et(kt.i, yt), Et(mt.c, ct), (0, Tt.b)({
+      create: (tt, pt) => {
+        const ht = new Lt.StandardMaterial(tt.name, pt);
+        return (0, wt.m)(tt, ht), ht.detailMap._pluginDefineNames
       },
-      write: (PP, JP, RP) => {
-        (0, BP.Q)(PP.mirror, JP, RP)
+      write: (tt, pt, ht) => {
+        (0, wt.V)(tt.mirror, pt, ht)
       },
-      addFeature: (PP, JP, RP) => {
-        const AP = tP.get(JP.feature);
-        if (!AP) throw new Error(`${JP.feature.name} has no plugin class (registerPluginClass)`);
-        new AP(PP.mirror, JP.state, ...RP)
+      addFeature: (tt, pt, ht) => {
+        const Lt = zt.get(pt.feature);
+        if (!Lt) throw new Error(`${pt.feature.name} has no plugin class (registerPluginClass)`);
+        new Lt(tt.mirror, pt.state, ...ht)
       },
-      texture: (PP, JP, RP) => {
+      texture: (tt, pt, ht) => {
         let {
-          url: AP,
-          noMipmap: fP,
-          invertY: sP,
-          samplingMode: GP,
-          data: lP,
-          sets: wP
-        } = RP;
-        if (!lP) {
-          const RP = new SP.d(AP, JP, fP, sP, GP, null, ((PP, JP) => {
-            (0, vP.M)(AP, (0, vP.W)(PP, JP))
+          url: Lt,
+          noMipmap: Rt,
+          invertY: At,
+          samplingMode: Ut,
+          data: Gt,
+          sets: et
+        } = ht;
+        if (!Gt) {
+          const ht = new bt.b(Lt, pt, Rt, At, Ut, null, ((tt, pt) => {
+            (0, Ot.Q)(Lt, (0, Ot.ab)(tt, pt))
           }));
-          return Object.assign(RP, wP), void(0, vP.C)(PP, RP)
+          return Object.assign(ht, et), void(0, Ot.F)(tt, ht)
         }
-        const IP = {},
-          gP = new Promise(((PP, JP) => {
-            IP.onLoad = PP, IP.onError = (PP, RP) => {
-              JP(new Error(`${lP.context}: ${(null===RP||void 0===RP?void 0:RP.message)||PP||"Failed to load texture"}`))
+        const kt = {},
+          mt = new Promise(((tt, pt) => {
+            kt.onLoad = tt, kt.onError = (tt, ht) => {
+              pt(new Error(`${Gt.context}: ${(null===ht||void 0===ht?void 0:ht.message)||tt||"Failed to load texture"}`))
             }
           })),
           {
-            mimeType: jP,
-            bytes: yP,
-            label: zP
-          } = lP,
-          pP = {
-            noMipmap: fP,
+            mimeType: Tt,
+            bytes: rt,
+            label: ft
+          } = Gt,
+          Kt = {
+            noMipmap: Rt,
             invertY: !1,
-            samplingMode: GP,
-            ...IP,
-            mimeType: jP,
+            samplingMode: Ut,
+            ...kt,
+            mimeType: Tt,
             loaderOptions: void 0,
             useSRGBBuffer: !1
           },
-          xP = new SP.d(null, JP, pP);
-        BP.s.set(xP, gP), Object.assign(xP, wP), xP.updateURL(AP, yP);
-        const LP = xP.getInternalTexture();
-        LP && (LP.label = zP), PP.uvSet = xP.coordinatesIndex, PP.matrix.set((0, BP.J)(xP)), (0, vP.C)(PP, xP)
+          it = new bt.b(null, pt, Kt);
+        wt.q.set(it, mt), Object.assign(it, et), it.updateURL(Lt, rt);
+        const qt = it.getInternalTexture();
+        qt && (qt.label = ft), tt.uvSet = it.coordinatesIndex, tt.matrix.set((0, wt.M)(it)), (0, Ot.F)(tt, it)
       },
-      cube: (PP, JP, RP) => {
+      cube: (tt, pt, ht) => {
         let {
-          rootUrl: AP,
-          files: sP,
-          noMipmap: GP,
-          luminance: lP
-        } = RP;
+          rootUrl: Lt,
+          files: At,
+          noMipmap: Ut,
+          luminance: Gt
+        } = ht;
         const {
-          samplingMode: wP
-        } = PP.sampler, IP = wP === (0, vP.r)(GP) ? null : () => {
-          (0, BP.H)(gP, wP)
-        }, gP = new fP.c(AP, JP, null, GP, sP, IP, null, (0, vP.q)(lP));
-        gP.coordinatesMode = SP.d.SKYBOX_MODE, (0, vP.C)(PP, gP)
+          samplingMode: et
+        } = tt.sampler, kt = et === (0, Ot.x)(Ut) ? null : () => {
+          (0, wt.L)(mt, et)
+        }, mt = new Rt.d(Lt, pt, null, Ut, At, kt, null, (0, Ot.v)(Gt));
+        mt.coordinatesMode = bt.b.SKYBOX_MODE, (0, Ot.F)(tt, mt)
       },
-      canvas: (PP, JP, RP) => {
+      canvas: (tt, pt, ht) => {
         let {
-          width: AP,
-          height: fP,
-          mipmaps: GP,
-          samplingMode: lP,
-          hasAlpha: wP = !1,
-          wrap: IP = SP.d.CLAMP_ADDRESSMODE
-        } = RP;
-        const gP = new sP.d(JP, {
-          width: AP,
-          height: fP
-        }, PP, GP, lP);
-        gP.hasAlpha = wP, gP.wrapU = IP, gP.wrapV = IP;
-        const jP = (0, BP.z)(gP);
-        return (0, BP.A)(jP, gP), jP
+          width: Lt,
+          height: Rt,
+          mipmaps: Ut,
+          samplingMode: Gt,
+          hasAlpha: et = !1,
+          wrap: kt = bt.b.CLAMP_ADDRESSMODE
+        } = ht;
+        const mt = new At.d(pt, {
+          width: Lt,
+          height: Rt
+        }, tt, Ut, Gt);
+        mt.hasAlpha = et, mt.wrapU = kt, mt.wrapV = kt;
+        const Tt = (0, wt.z)(mt);
+        return (0, wt.A)(Tt, mt), Tt
       }
     })
   },
-  45689: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => IP,
-      f: () => gP,
-      j: () => jP
+  45978: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => kt,
+      c: () => mt,
+      e: () => Tt
     });
-    var AP = RP(45675),
-      fP = RP(44616),
-      sP = RP(44857),
-      SP = RP(44972),
-      GP = RP(45680),
-      lP = RP(44969),
-      wP = RP(41282);
-    class IP extends SP.c {
+    var Lt = ht(45968),
+      Rt = ht(44897),
+      At = ht(45141),
+      bt = ht(45261),
+      Ut = ht(45972),
+      Gt = ht(45254),
+      et = ht(41533);
+    class kt extends bt.c {
       constructor() {
-        super(...arguments), this.model = null, this.onGeometryUpdated = (PP, JP) => {
-          this.releaseUnlessInstanced(JP)
+        super(...arguments), this.model = null, this.onGeometryUpdated = (tt, pt) => {
+          this.releaseUnlessInstanced(pt)
         }, this.onLinked = null
       }
-      link(PP) {
-        var JP;
-        (0, wP.q)(PP), this.model = PP, null === (JP = this.onLinked) || void 0 === JP || JP.call(this, PP)
+      link(tt) {
+        var pt;
+        (0, et.m)(tt), this.model = tt, null === (pt = this.onLinked) || void 0 === pt || pt.call(this, tt)
       }
       relink() {
         this.release();
-        const PP = [];
-        for (const fP of Object.values(this._vertexBuffers))
-          if (!fP.getIsInstanced()) {
+        const tt = [];
+        for (const Rt of Object.values(this._vertexBuffers))
+          if (!Rt.getIsInstanced()) {
             const {
-              byteOffset: JP,
-              byteStride: RP,
-              type: AP,
-              normalized: sP
-            } = fP;
-            PP.push({
-              kind: fP.getKind(),
-              data: fP.getData(),
-              offset: JP,
-              stride: RP,
-              components: fP.getSize(),
-              glType: AP,
-              isNormalized: sP
+              byteOffset: pt,
+              byteStride: ht,
+              type: Lt,
+              normalized: At
+            } = Rt;
+            tt.push({
+              kind: Rt.getKind(),
+              data: Rt.getData(),
+              offset: pt,
+              stride: ht,
+              components: Rt.getSize(),
+              glType: Lt,
+              isNormalized: At
             })
-          } const JP = this._indices.length ? this._indices : null,
+          } const pt = this._indices.length ? this._indices : null,
           {
-            minimum: RP,
-            maximum: AP
+            minimum: ht,
+            maximum: Lt
           } = this.extend;
-        this.link(new wP.g(PP, JP, this.getTotalVertices(), new Float64Array(RP.sGP()), new Float64Array(AP.sGP())))
+        this.link(new et.g(tt, pt, this.getTotalVertices(), new Float64Array(ht.bUt()), new Float64Array(Lt.bUt())))
       }
-      copy(PP) {
-        if (!this.model) return super.copy(PP);
-        const JP = new IP(PP, this.YM()),
-          RP = this.SGP(void 0, !0);
-        RP && JP.setIndices(RP);
-        let SP = !1;
-        for (const sP in this._vertexBuffers) {
-          const PP = this._vertexBuffers[sP],
-            RP = PP.getData();
-          if (!RP) continue;
-          const GP = PP.getSize(),
+      copy(tt) {
+        if (!this.model) return super.copy(tt);
+        const pt = new kt(tt, this.bJ()),
+          ht = this.UUt(void 0, !0);
+        ht && pt.setIndices(ht);
+        let bt = !1;
+        for (const At in this._vertexBuffers) {
+          const tt = this._vertexBuffers[At],
+            ht = tt.getData();
+          if (!ht) continue;
+          const Ut = tt.getSize(),
             {
-              type: lP,
-              byteOffset: wP,
-              byteStride: IP,
-              normalized: gP
-            } = PP;
-          SP ||= PP.isUpdatable();
-          const jP = PP.getIsInstanced() ? (RP instanceof Array ? 4 * RP.length : RP.byteLength) / IP : this.getTotalVertices(),
-            vP = (0, fP.u)(RP, GP, lP, wP, IP, jP, !0),
-            yP = {
-              updatable: PP.isUpdatable(),
-              stride: GP,
-              type: lP,
-              normalized: gP,
+              type: Gt,
+              byteOffset: et,
+              byteStride: kt,
+              normalized: mt
+            } = tt;
+          bt ||= tt.isUpdatable();
+          const Tt = tt.getIsInstanced() ? (ht instanceof Array ? 4 * ht.length : ht.byteLength) / kt : this.getTotalVertices(),
+            Ot = (0, Rt.t)(ht, Ut, Gt, et, kt, Tt, !0),
+            rt = {
+              updatable: tt.isUpdatable(),
+              stride: Ut,
+              type: Gt,
+              normalized: mt,
               takeBufferOwnership: !0,
-              instanced: PP.getIsInstanced()
+              instanced: tt.getIsInstanced()
             };
-          JP.setVerticesBuffer(new AP.f(this.Ky(), vP, sP, yP), jP)
+          pt.setVerticesBuffer(new Lt.g(this.Vr(), Ot, At, rt), Tt)
         }
-        return JP._updatable = SP, JP._boundingInfo = new sP.c(this.extend.minimum, this.extend.maximum), JP.relink(), JP
+        return pt._updatable = bt, pt._boundingInfo = new At.b(this.extend.minimum, this.extend.maximum), pt.relink(), pt
       }
-      static mergeMeshes(PP, JP, RP, AP, fP, sP) {
-        const lP = PP[0].YM(),
-          wP = new GP.d(PP[0].name + "_merged", lP),
-          gP = new IP(SP.c.RandomId(), lP, void 0, !1, wP);
+      static mergeMeshes(tt, pt, ht, Lt, Rt, At) {
+        const Gt = tt[0].bJ(),
+          et = new Ut.d(tt[0].name + "_merged", Gt),
+          mt = new kt(bt.c.RandomId(), Gt, void 0, !1, et);
         try {
-          if (!GP.d.MergeMeshes(PP, JP, RP, wP, fP, sP)) return wP.dispose(), null
-        } catch (jP) {
-          throw wP.dispose(), jP
+          if (!Ut.d.MergeMeshes(tt, pt, ht, et, Rt, At)) return et.dispose(), null
+        } catch (Tt) {
+          throw et.dispose(), Tt
         }
-        return gP.relink(), wP
+        return mt.relink(), et
       }
-      removeVerticesData(PP) {
-        this.releaseUnlessInstanced(PP), super.removeVerticesData(PP)
+      removeVerticesData(tt) {
+        this.releaseUnlessInstanced(tt), super.removeVerticesData(tt)
       }
       dispose() {
         this.release(), super.dispose()
       }
-      releaseUnlessInstanced(PP) {
-        var JP;
-        PP && null !== (JP = this.getVertexBuffer(PP)) && void 0 !== JP && JP.getIsInstanced() || this.release()
+      releaseUnlessInstanced(tt) {
+        var pt;
+        tt && null !== (pt = this.getVertexBuffer(tt)) && void 0 !== pt && pt.getIsInstanced() || this.release()
       }
       release() {
-        this.model && ((0, wP.w)(this.model), this.model = null)
+        this.model && ((0, et.q)(this.model), this.model = null)
       }
     }
 
-    function gP(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new GP.d(PP, RP);
-      const fP = (0, wP.n)(JP),
+    function mt(tt, pt, ht) {
+      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Ut.d(tt, ht);
+      const Rt = (0, et.k)(pt),
         {
-          positions: sP,
-          normals: gP,
-          uvs: jP,
-          indices: vP,
-          named: yP = {}
-        } = JP,
-        zP = new lP.b;
-      zP.positions = sP, zP.normals = null !== gP && void 0 !== gP ? gP : null, zP.uvs = null !== jP && void 0 !== jP ? jP : null, zP.indices = vP;
-      const pP = new IP(SP.c.RandomId(), RP, zP, !1, AP);
+          positions: At,
+          normals: mt,
+          uvs: Tt,
+          indices: Ot,
+          named: rt = {}
+        } = pt,
+        ft = new Gt.b;
+      ft.positions = At, ft.normals = null !== mt && void 0 !== mt ? mt : null, ft.uvs = null !== Tt && void 0 !== Tt ? Tt : null, ft.indices = Ot;
+      const Kt = new kt(bt.c.RandomId(), ht, ft, !1, Lt);
       for (const {
-          kind: SP,
-          components: GP
+          kind: bt,
+          components: Ut
         }
-        of fP.vertexAttributes) SP in yP && AP.setVerticesData(SP, yP[SP], !1, GP);
-      return pP.link(fP), AP
+        of Rt.vertexAttributes) bt in rt && Lt.setVerticesData(bt, rt[bt], !1, Ut);
+      return Kt.link(Rt), Lt
     }
 
-    function jP(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const fP = new GP.d(PP, RP),
+    function Tt(tt, pt, ht) {
+      let Lt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Rt = new Ut.d(tt, ht),
         {
-          positions: sP,
-          normals: SP,
-          uvs: wP,
-          indices: IP
-        } = JP;
-      return Object.assign(new lP.b, {
-        positions: sP,
-        normals: SP,
-        uvs: wP,
-        indices: IP
-      }).applyToMesh(fP, AP), fP
+          positions: At,
+          normals: bt,
+          uvs: et,
+          indices: kt
+        } = pt;
+      return Object.assign(new Gt.b, {
+        positions: At,
+        normals: bt,
+        uvs: et,
+        indices: kt
+      }).applyToMesh(Rt, Lt), Rt
     }
   },
-  45669: (PP, JP, RP) => {
-    function AP(PP, JP, RP) {
-      const AP = JP * JP * 4,
-        fP = PP[0].layers,
-        sP = fP * (PP.length - 1) + PP[PP.length - 1].layers,
-        SP = new Uint8Array(sP * AP);
-      PP.forEach(((JP, RP) => {
-        const sP = RP + 1 < PP.length ? Math.min(JP.layers, fP) : JP.layers;
-        SP.set(new Uint8Array(JP.pixels.buffer, JP.pixels.byteOffset, sP * AP), RP * fP * AP)
+  45962: (tt, pt, ht) => {
+    function Lt(tt, pt, ht) {
+      const Lt = pt * pt * 4,
+        Rt = tt[0].layers,
+        At = Rt * (tt.length - 1) + tt[tt.length - 1].layers,
+        bt = new Uint8Array(At * Lt);
+      tt.forEach(((pt, ht) => {
+        const At = ht + 1 < tt.length ? Math.min(pt.layers, Rt) : pt.layers;
+        bt.set(new Uint8Array(pt.pixels.buffer, pt.pixels.byteOffset, At * Lt), ht * Rt * Lt)
       }));
-      const GP = Math.max(1, Math.min(sP, RP || sP));
-      if (GP === sP) return [{
-        pixels: SP,
-        layers: sP
+      const Ut = Math.max(1, Math.min(At, ht || At));
+      if (Ut === At) return [{
+        pixels: bt,
+        layers: At
       }];
-      const lP = [];
-      for (let wP = 0; wP < sP; wP += GP) {
-        const PP = Math.min(sP, wP + GP);
-        lP.push({
-          pixels: SP.slice(wP * AP, PP * AP),
-          layers: PP - wP
+      const Gt = [];
+      for (let et = 0; et < At; et += Ut) {
+        const tt = Math.min(At, et + Ut);
+        Gt.push({
+          pixels: bt.slice(et * Lt, tt * Lt),
+          layers: tt - et
         })
       }
-      return lP
+      return Gt
     }
-    RP.d(JP, {
-      e: () => AP,
-      g: () => sP
+    ht.d(pt, {
+      e: () => Lt,
+      f: () => At
     });
-    const fP = new WeakMap;
+    const Rt = new WeakMap;
 
-    function sP(PP, JP, RP) {
-      var AP, sP;
-      const SP = null !== (AP = fP.get(PP)) && void 0 !== AP ? AP : new Map;
-      fP.set(PP, SP);
-      const GP = null !== (sP = SP.get(JP[0])) && void 0 !== sP ? sP : [];
-      SP.set(JP[0], GP);
-      const lP = GP.find((PP => PP.urls.length === JP.length && PP.urls.every(((PP, RP) => PP === JP[RP]))));
-      if (lP) return lP.built;
-      const wP = {
-        urls: [...JP],
-        built: RP()
+    function At(tt, pt, ht) {
+      var Lt, At;
+      const bt = null !== (Lt = Rt.get(tt)) && void 0 !== Lt ? Lt : new Map;
+      Rt.set(tt, bt);
+      const Ut = null !== (At = bt.get(pt[0])) && void 0 !== At ? At : [];
+      bt.set(pt[0], Ut);
+      const Gt = Ut.find((tt => tt.urls.length === pt.length && tt.urls.every(((tt, ht) => tt === pt[ht]))));
+      if (Gt) return Gt.built;
+      const et = {
+        urls: [...pt],
+        built: ht()
       };
-      return GP.push(wP), wP.built.catch((() => {
-        GP.splice(GP.indexOf(wP), 1)
-      })), wP.built
+      return Ut.push(et), et.built.catch((() => {
+        Ut.splice(Ut.indexOf(et), 1)
+      })), et.built
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

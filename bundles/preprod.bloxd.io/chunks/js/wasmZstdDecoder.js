@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var PP = __webpack_require__.u,
-        JP = __webpack_require__.e,
-        RP = {},
-        AP = {};
-      __webpack_require__.u = function(JP) {
-        return PP(JP) + (RP.hasOwnProperty(JP) ? "?" + RP[JP] : "")
-      }, __webpack_require__.e = function(fP) {
-        return JP(fP).catch((function(JP) {
-          var sP = AP.hasOwnProperty(fP) ? AP[fP] : 4;
-          if (sP < 1) {
-            var SP = PP(fP);
-            if (JP.message = "Loading chunk " + fP + " failed after 4 retries.\n(" + SP + ")", JP.request = SP, RP[fP] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete AP[fP]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === JP.code) {
-              var GP = __webpack_require__.miniCssF(fP);
-              JP.message = JP.message.replace("Loading chunk", "Loading CSS chunk").replace(SP, GP), JP.request = GP, "function" === typeof reportError ? reportError(JP) : console.error(JP);
-              var lP = [];
-              return __webpack_require__.f.j(fP, lP), Promise.all(lP)
+      var tt = __webpack_require__.u,
+        pt = __webpack_require__.e,
+        ht = {},
+        Lt = {};
+      __webpack_require__.u = function(pt) {
+        return tt(pt) + (ht.hasOwnProperty(pt) ? "?" + ht[pt] : "")
+      }, __webpack_require__.e = function(Rt) {
+        return pt(Rt).catch((function(pt) {
+          var At = Lt.hasOwnProperty(Rt) ? Lt[Rt] : 4;
+          if (At < 1) {
+            var bt = tt(Rt);
+            if (pt.message = "Loading chunk " + Rt + " failed after 4 retries.\n(" + bt + ")", pt.request = bt, ht[Rt] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Lt[Rt]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === pt.code) {
+              var Ut = __webpack_require__.miniCssF(Rt);
+              pt.message = pt.message.replace("Loading chunk", "Loading CSS chunk").replace(bt, Ut), pt.request = Ut, "function" === typeof reportError ? reportError(pt) : console.error(pt);
+              var Gt = [];
+              return __webpack_require__.f.j(Rt, Gt), Promise.all(Gt)
             }
-            throw JP
+            throw pt
           }
-          return new Promise((function(PP) {
-            var JP = 4 - sP + 1;
+          return new Promise((function(tt) {
+            var pt = 4 - At + 1;
             setTimeout((function() {
-              var JP = "cache-bust=" + Date.now();
-              RP[fP] = JP, AP[fP] = sP - 1, PP(__webpack_require__.e(fP))
-            }), function(PP) {
-              return 500 * Math.pow(2, PP)
-            }(JP))
+              var pt = "cache-bust=" + Date.now();
+              ht[Rt] = pt, Lt[Rt] = At - 1, tt(__webpack_require__.e(Rt))
+            }), function(tt) {
+              return 500 * Math.pow(2, tt)
+            }(pt))
           }))
         }))
       }
     }
   })();
 
-  function PP(PP) {
-    return PP instanceof Error ? PP.message : String(PP)
+  function tt(tt) {
+    return tt instanceof Error ? tt.message : String(tt)
   }
-  const JP = ArrayBuffer,
-    RP = Uint8Array,
-    AP = Uint16Array,
-    fP = Int16Array,
-    sP = Int32Array,
-    SP = (PP, JP, AP) => {
-      if (RP.prototype.slice) return RP.prototype.slice.call(PP, JP, AP);
-      (null == JP || JP < 0) && (JP = 0), (null == AP || AP > PP.length) && (AP = PP.length);
-      const fP = new RP(AP - JP);
-      return fP.set(PP.subarray(JP, AP)), fP
+  const pt = ArrayBuffer,
+    ht = Uint8Array,
+    Lt = Uint16Array,
+    Rt = Int16Array,
+    At = Int32Array,
+    bt = (tt, pt, Lt) => {
+      if (ht.prototype.slice) return ht.prototype.slice.call(tt, pt, Lt);
+      (null == pt || pt < 0) && (pt = 0), (null == Lt || Lt > tt.length) && (Lt = tt.length);
+      const Rt = new ht(Lt - pt);
+      return Rt.set(tt.subarray(pt, Lt)), Rt
     },
-    GP = (PP, JP, AP, fP) => {
-      if (RP.prototype.fill) return RP.prototype.fill.call(PP, JP, AP, fP);
-      for ((null == AP || AP < 0) && (AP = 0), (null == fP || fP > PP.length) && (fP = PP.length); AP < fP; ++AP) PP[AP] = JP;
-      return PP
+    Ut = (tt, pt, Lt, Rt) => {
+      if (ht.prototype.fill) return ht.prototype.fill.call(tt, pt, Lt, Rt);
+      for ((null == Lt || Lt < 0) && (Lt = 0), (null == Rt || Rt > tt.length) && (Rt = tt.length); Lt < Rt; ++Lt) tt[Lt] = pt;
+      return tt
     },
-    lP = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    wP = (PP, JP, RP) => {
-      const AP = new Error(JP || lP[PP]);
-      if (AP.code = PP, Error.captureStackTrace && Error.captureStackTrace(AP, wP), !RP) throw AP;
-      return AP
+    Gt = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    et = (tt, pt, ht) => {
+      const Lt = new Error(pt || Gt[tt]);
+      if (Lt.code = tt, Error.captureStackTrace && Error.captureStackTrace(Lt, et), !ht) throw Lt;
+      return Lt
     },
-    IP = (PP, JP, RP) => {
-      let AP = 0,
-        fP = 0;
-      for (; AP < RP; ++AP) fP |= PP[JP++] << (AP << 3);
-      return fP
+    kt = (tt, pt, ht) => {
+      let Lt = 0,
+        Rt = 0;
+      for (; Lt < ht; ++Lt) Rt |= tt[pt++] << (Lt << 3);
+      return Rt
     },
-    gP = (PP, JP) => {
-      const AP = PP[0] | PP[1] << 8 | PP[2] << 16;
-      if (3126568 == AP && 253 == PP[3]) {
-        const AP = PP[4],
-          fP = AP >> 5 & 1,
-          SP = AP >> 2 & 1,
-          GP = 3 & AP,
-          lP = AP >> 6;
-        8 & AP && wP(0);
-        let gP = 6 - fP;
-        const jP = 3 == GP ? 4 : GP,
-          vP = IP(PP, gP, jP);
-        gP += jP;
-        const yP = lP ? 1 << lP : fP,
-          zP = IP(PP, gP, yP) + (1 == lP && 256);
-        let pP = zP;
-        if (!fP) {
-          const JP = 1 << 10 + (PP[5] >> 3);
-          pP = JP + (JP >> 3) * (7 & PP[5])
+    mt = (tt, pt) => {
+      const Lt = tt[0] | tt[1] << 8 | tt[2] << 16;
+      if (3126568 == Lt && 253 == tt[3]) {
+        const Lt = tt[4],
+          Rt = Lt >> 5 & 1,
+          bt = Lt >> 2 & 1,
+          Ut = 3 & Lt,
+          Gt = Lt >> 6;
+        8 & Lt && et(0);
+        let mt = 6 - Rt;
+        const Tt = 3 == Ut ? 4 : Ut,
+          Ot = kt(tt, mt, Tt);
+        mt += Tt;
+        const rt = Gt ? 1 << Gt : Rt,
+          ft = kt(tt, mt, rt) + (1 == Gt && 256);
+        let Kt = ft;
+        if (!Rt) {
+          const pt = 1 << 10 + (tt[5] >> 3);
+          Kt = pt + (pt >> 3) * (7 & tt[5])
         }
-        pP > 2145386496 && wP(1);
-        const xP = new RP((1 == JP ? zP || pP : JP ? 0 : pP) + 12);
-        return xP[0] = 1, xP[4] = 4, xP[8] = 8, {
-          b: gP + yP,
+        Kt > 2145386496 && et(1);
+        const it = new ht((1 == pt ? ft || Kt : pt ? 0 : Kt) + 12);
+        return it[0] = 1, it[4] = 4, it[8] = 8, {
+          b: mt + rt,
           y: 0,
           l: 0,
-          d: vP,
-          w: JP && 1 != JP ? JP : xP.subarray(12),
-          e: pP,
-          o: new sP(xP.buffer, 0, 3),
-          u: zP,
-          c: SP,
-          m: Math.min(131072, pP)
+          d: Ot,
+          w: pt && 1 != pt ? pt : it.subarray(12),
+          e: Kt,
+          o: new At(it.buffer, 0, 3),
+          u: ft,
+          c: bt,
+          m: Math.min(131072, Kt)
         }
       }
-      if (25481893 == (AP >> 4 | PP[3] << 20)) return 8 + (((fP = PP)[SP = 4] | fP[SP + 1] << 8 | fP[SP + 2] << 16 | fP[SP + 3] << 24) >>> 0);
-      var fP, SP;
-      wP(0)
+      if (25481893 == (Lt >> 4 | tt[3] << 20)) return 8 + (((Rt = tt)[bt = 4] | Rt[bt + 1] << 8 | Rt[bt + 2] << 16 | Rt[bt + 3] << 24) >>> 0);
+      var Rt, bt;
+      et(0)
     },
-    jP = PP => {
-      let JP = 0;
-      for (; 1 << JP <= PP; ++JP);
-      return JP - 1
+    Tt = tt => {
+      let pt = 0;
+      for (; 1 << pt <= tt; ++pt);
+      return pt - 1
     },
-    vP = (PP, sP, SP) => {
-      let GP = 4 + (sP << 3);
-      const lP = 5 + (15 & PP[sP]);
-      lP > SP && wP(3);
-      const IP = 1 << lP;
-      let gP = IP,
-        vP = -1,
-        yP = -1,
-        zP = -1,
-        pP = IP;
-      const xP = new JP(512 + (IP << 2)),
-        LP = new fP(xP, 0, 256),
-        HP = new AP(xP, 0, 256),
-        ZP = new AP(xP, 512, IP),
-        nP = 512 + (IP << 1),
-        DP = new RP(xP, nP, IP),
-        TP = new RP(xP, nP + IP);
-      for (; vP < 255 && gP > 0;) {
-        const JP = jP(gP + 1),
-          RP = GP >> 3,
-          AP = (1 << JP + 1) - 1;
-        let fP = (PP[RP] | PP[RP + 1] << 8 | PP[RP + 2] << 16) >> (7 & GP) & AP;
-        const sP = (1 << JP) - 1,
-          SP = AP - gP - 1,
-          lP = fP & sP;
-        if (lP < SP ? (GP += JP, fP = lP) : (GP += JP + 1, fP > sP && (fP -= SP)), LP[++vP] = --fP, -1 == fP ? (gP += fP, DP[--pP] = vP) : gP -= fP, !fP)
+    Ot = (tt, At, bt) => {
+      let Ut = 4 + (At << 3);
+      const Gt = 5 + (15 & tt[At]);
+      Gt > bt && et(3);
+      const kt = 1 << Gt;
+      let mt = kt,
+        Ot = -1,
+        rt = -1,
+        ft = -1,
+        Kt = kt;
+      const it = new pt(512 + (kt << 2)),
+        qt = new Rt(it, 0, 256),
+        ot = new Lt(it, 0, 256),
+        It = new Lt(it, 512, kt),
+        Qt = 512 + (kt << 1),
+        Yt = new ht(it, Qt, kt),
+        Bt = new ht(it, Qt + kt);
+      for (; Ot < 255 && mt > 0;) {
+        const pt = Tt(mt + 1),
+          ht = Ut >> 3,
+          Lt = (1 << pt + 1) - 1;
+        let Rt = (tt[ht] | tt[ht + 1] << 8 | tt[ht + 2] << 16) >> (7 & Ut) & Lt;
+        const At = (1 << pt) - 1,
+          bt = Lt - mt - 1,
+          Gt = Rt & At;
+        if (Gt < bt ? (Ut += pt, Rt = Gt) : (Ut += pt + 1, Rt > At && (Rt -= bt)), qt[++Ot] = --Rt, -1 == Rt ? (mt += Rt, Yt[--Kt] = Ot) : mt -= Rt, !Rt)
           do {
-            const JP = GP >> 3;
-            yP = (PP[JP] | PP[JP + 1] << 8) >> (7 & GP) & 3, GP += 2, vP += yP
-          } while (3 == yP)
-      }(vP > 255 || gP) && wP(0);
-      let hP = 0;
-      const aP = (IP >> 1) + (IP >> 3) + 3,
-        YP = IP - 1;
-      for (let JP = 0; JP <= vP; ++JP) {
-        const PP = LP[JP];
-        if (PP < 1) HP[JP] = -PP;
+            const pt = Ut >> 3;
+            rt = (tt[pt] | tt[pt + 1] << 8) >> (7 & Ut) & 3, Ut += 2, Ot += rt
+          } while (3 == rt)
+      }(Ot > 255 || mt) && et(0);
+      let Dt = 0;
+      const Mt = (kt >> 1) + (kt >> 3) + 3,
+        Ct = kt - 1;
+      for (let pt = 0; pt <= Ot; ++pt) {
+        const tt = qt[pt];
+        if (tt < 1) ot[pt] = -tt;
         else
-          for (zP = 0; zP < PP; ++zP) {
-            DP[hP] = JP;
+          for (ft = 0; ft < tt; ++ft) {
+            Yt[Dt] = pt;
             do {
-              hP = hP + aP & YP
-            } while (hP >= pP)
+              Dt = Dt + Mt & Ct
+            } while (Dt >= Kt)
           }
       }
-      for (hP && wP(0), zP = 0; zP < IP; ++zP) {
-        const PP = HP[DP[zP]]++,
-          JP = TP[zP] = lP - jP(PP);
-        ZP[zP] = (PP << JP) - IP
+      for (Dt && et(0), ft = 0; ft < kt; ++ft) {
+        const tt = ot[Yt[ft]]++,
+          pt = Bt[ft] = Gt - Tt(tt);
+        It[ft] = (tt << pt) - kt
       }
-      return [GP + 7 >> 3, {
-        b: lP,
-        s: DP,
-        n: TP,
-        t: ZP
+      return [Ut + 7 >> 3, {
+        b: Gt,
+        s: Yt,
+        n: Bt,
+        t: It
       }]
     },
-    yP = vP(new RP([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    zP = vP(new RP([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    pP = vP(new RP([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    xP = (PP, JP) => {
-      const RP = PP.length,
-        AP = new sP(RP);
-      for (let fP = 0; fP < RP; ++fP) AP[fP] = JP, JP += 1 << PP[fP];
-      return AP
+    rt = Ot(new ht([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    ft = Ot(new ht([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    Kt = Ot(new ht([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    it = (tt, pt) => {
+      const ht = tt.length,
+        Lt = new At(ht);
+      for (let Rt = 0; Rt < ht; ++Rt) Lt[Rt] = pt, pt += 1 << tt[Rt];
+      return Lt
     },
-    LP = new RP(new sP([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    HP = xP(LP, 0),
-    ZP = new RP(new sP([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    nP = xP(ZP, 3),
-    DP = (PP, JP, RP) => {
-      const AP = PP.length,
-        fP = JP.length,
-        sP = PP[AP - 1],
-        SP = (1 << RP.b) - 1,
-        GP = -RP.b;
-      sP || wP(0);
-      let lP = 0,
-        IP = RP.b,
-        gP = (AP << 3) - 8 + jP(sP) - IP,
-        vP = -1;
-      for (; gP > GP && vP < fP;) {
-        const AP = gP >> 3;
-        lP = (lP << IP | (PP[AP] | PP[AP + 1] << 8 | PP[AP + 2] << 16) >> (7 & gP)) & SP, JP[++vP] = RP.s[lP], gP -= IP = RP.n[lP]
+    qt = new ht(new At([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    ot = it(qt, 0),
+    It = new ht(new At([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    Qt = it(It, 3),
+    Yt = (tt, pt, ht) => {
+      const Lt = tt.length,
+        Rt = pt.length,
+        At = tt[Lt - 1],
+        bt = (1 << ht.b) - 1,
+        Ut = -ht.b;
+      At || et(0);
+      let Gt = 0,
+        kt = ht.b,
+        mt = (Lt << 3) - 8 + Tt(At) - kt,
+        Ot = -1;
+      for (; mt > Ut && Ot < Rt;) {
+        const Lt = mt >> 3;
+        Gt = (Gt << kt | (tt[Lt] | tt[Lt + 1] << 8 | tt[Lt + 2] << 16) >> (7 & mt)) & bt, pt[++Ot] = ht.s[Gt], mt -= kt = ht.n[Gt]
       }
-      gP == GP && vP + 1 == fP || wP(0)
+      mt == Ut && Ot + 1 == Rt || et(0)
     },
-    TP = (PP, JP, RP) => {
-      let AP = 6;
-      const fP = JP.length + 3 >> 2,
-        sP = fP << 1,
-        SP = fP + sP;
-      DP(PP.subarray(AP, AP += PP[0] | PP[1] << 8), JP.subarray(0, fP), RP), DP(PP.subarray(AP, AP += PP[2] | PP[3] << 8), JP.subarray(fP, sP), RP), DP(PP.subarray(AP, AP += PP[4] | PP[5] << 8), JP.subarray(sP, SP), RP), DP(PP.subarray(AP), JP.subarray(SP), RP)
+    Bt = (tt, pt, ht) => {
+      let Lt = 6;
+      const Rt = pt.length + 3 >> 2,
+        At = Rt << 1,
+        bt = Rt + At;
+      Yt(tt.subarray(Lt, Lt += tt[0] | tt[1] << 8), pt.subarray(0, Rt), ht), Yt(tt.subarray(Lt, Lt += tt[2] | tt[3] << 8), pt.subarray(Rt, At), ht), Yt(tt.subarray(Lt, Lt += tt[4] | tt[5] << 8), pt.subarray(At, bt), ht), Yt(tt.subarray(Lt), pt.subarray(bt), ht)
     },
-    hP = (PP, JP, fP) => {
-      let sP = JP.b;
-      const lP = PP[sP],
-        IP = lP >> 1 & 3;
-      JP.l = 1 & lP;
-      const gP = lP >> 3 | PP[sP + 1] << 5 | PP[sP + 2] << 13,
-        xP = (sP += 3) + gP;
-      if (1 == IP) {
-        if (sP >= PP.length) return;
-        return JP.b = sP + 1, fP ? (GP(fP, PP[sP], JP.y, JP.y += gP), fP) : GP(new RP(gP), PP[sP])
+    Dt = (tt, pt, Rt) => {
+      let At = pt.b;
+      const Gt = tt[At],
+        kt = Gt >> 1 & 3;
+      pt.l = 1 & Gt;
+      const mt = Gt >> 3 | tt[At + 1] << 5 | tt[At + 2] << 13,
+        it = (At += 3) + mt;
+      if (1 == kt) {
+        if (At >= tt.length) return;
+        return pt.b = At + 1, Rt ? (Ut(Rt, tt[At], pt.y, pt.y += mt), Rt) : Ut(new ht(mt), tt[At])
       }
-      if (!(xP > PP.length)) {
-        if (0 == IP) return JP.b = xP, fP ? (fP.set(PP.subarray(sP, xP), JP.y), JP.y += gP, fP) : SP(PP, sP, xP);
-        if (2 == IP) {
-          const lP = PP[sP],
-            IP = 3 & lP,
-            gP = lP >> 2 & 3;
-          let hP = lP >> 4,
-            aP = 0,
-            YP = 0;
-          IP < 2 ? 1 & gP ? hP |= PP[++sP] << 4 | (2 & gP && PP[++sP] << 12) : hP = lP >> 3 : (YP = gP, gP < 2 ? (hP |= (63 & PP[++sP]) << 4, aP = PP[sP] >> 6 | PP[++sP] << 2) : 2 == gP ? (hP |= PP[++sP] << 4 | (3 & PP[++sP]) << 12, aP = PP[sP] >> 2 | PP[++sP] << 6) : (hP |= PP[++sP] << 4 | (63 & PP[++sP]) << 12, aP = PP[sP] >> 6 | PP[++sP] << 2 | PP[++sP] << 10)), ++sP;
-          let iP = fP ? fP.subarray(JP.y, JP.y + JP.m) : new RP(JP.m),
-            WP = iP.length - hP;
-          if (WP < 0 && wP(0), 0 == IP) iP.set(PP.subarray(sP, sP += hP), WP);
-          else if (1 == IP) GP(iP, PP[sP++], WP);
+      if (!(it > tt.length)) {
+        if (0 == kt) return pt.b = it, Rt ? (Rt.set(tt.subarray(At, it), pt.y), pt.y += mt, Rt) : bt(tt, At, it);
+        if (2 == kt) {
+          const Gt = tt[At],
+            kt = 3 & Gt,
+            mt = Gt >> 2 & 3;
+          let Dt = Gt >> 4,
+            Mt = 0,
+            Ct = 0;
+          kt < 2 ? 1 & mt ? Dt |= tt[++At] << 4 | (2 & mt && tt[++At] << 12) : Dt = Gt >> 3 : (Ct = mt, mt < 2 ? (Dt |= (63 & tt[++At]) << 4, Mt = tt[At] >> 6 | tt[++At] << 2) : 2 == mt ? (Dt |= tt[++At] << 4 | (3 & tt[++At]) << 12, Mt = tt[At] >> 2 | tt[++At] << 6) : (Dt |= tt[++At] << 4 | (63 & tt[++At]) << 12, Mt = tt[At] >> 6 | tt[++At] << 2 | tt[++At] << 10)), ++At;
+          let jt = Rt ? Rt.subarray(pt.y, pt.y + pt.m) : new ht(pt.m),
+            lt = jt.length - Dt;
+          if (lt < 0 && et(0), 0 == kt) jt.set(tt.subarray(At, At += Dt), lt);
+          else if (1 == kt) Ut(jt, tt[At++], lt);
           else {
-            let fP = JP.h;
-            if (2 == IP) {
-              const SP = ((PP, JP) => {
-                let fP = 0,
-                  sP = -1;
-                const SP = new RP(292),
-                  lP = PP[JP],
-                  IP = SP.subarray(0, 256),
-                  gP = SP.subarray(256, 268),
-                  yP = new AP(SP.buffer, 268);
-                if (lP < 128) {
-                  const [RP, AP] = vP(PP, JP + 1, 6), fP = RP << 3, SP = PP[JP += lP];
-                  SP || wP(0);
-                  let GP = 0,
-                    gP = 0,
-                    yP = AP.b,
-                    zP = yP,
-                    pP = (++JP << 3) - 8 + jP(SP);
-                  for (; sP > 254 && wP(0), pP -= yP, !(pP < fP);) {
-                    let JP = pP >> 3;
-                    if (GP += (PP[JP] | PP[JP + 1] << 8) >> (7 & pP) & (1 << yP) - 1, IP[++sP] = AP.s[GP], pP -= zP, pP < fP) break;
-                    JP = pP >> 3, gP += (PP[JP] | PP[JP + 1] << 8) >> (7 & pP) & (1 << zP) - 1, IP[++sP] = AP.s[gP], yP = AP.n[GP], GP = AP.t[GP], zP = AP.n[gP], gP = AP.t[gP]
-                  }++sP > 255 && wP(0)
+            let Rt = pt.h;
+            if (2 == kt) {
+              const bt = ((tt, pt) => {
+                let Rt = 0,
+                  At = -1;
+                const bt = new ht(292),
+                  Gt = tt[pt],
+                  kt = bt.subarray(0, 256),
+                  mt = bt.subarray(256, 268),
+                  rt = new Lt(bt.buffer, 268);
+                if (Gt < 128) {
+                  const [ht, Lt] = Ot(tt, pt + 1, 6), Rt = ht << 3, bt = tt[pt += Gt];
+                  bt || et(0);
+                  let Ut = 0,
+                    mt = 0,
+                    rt = Lt.b,
+                    ft = rt,
+                    Kt = (++pt << 3) - 8 + Tt(bt);
+                  for (; At > 254 && et(0), Kt -= rt, !(Kt < Rt);) {
+                    let pt = Kt >> 3;
+                    if (Ut += (tt[pt] | tt[pt + 1] << 8) >> (7 & Kt) & (1 << rt) - 1, kt[++At] = Lt.s[Ut], Kt -= ft, Kt < Rt) break;
+                    pt = Kt >> 3, mt += (tt[pt] | tt[pt + 1] << 8) >> (7 & Kt) & (1 << ft) - 1, kt[++At] = Lt.s[mt], rt = Lt.n[Ut], Ut = Lt.t[Ut], ft = Lt.n[mt], mt = Lt.t[mt]
+                  }++At > 255 && et(0)
                 } else {
-                  for (sP = lP - 127; fP < sP; fP += 2) {
-                    const RP = PP[++JP];
-                    IP[fP] = RP >> 4, IP[fP + 1] = 15 & RP
-                  }++JP
+                  for (At = Gt - 127; Rt < At; Rt += 2) {
+                    const ht = tt[++pt];
+                    kt[Rt] = ht >> 4, kt[Rt + 1] = 15 & ht
+                  }++pt
                 }
-                let zP = 0;
-                for (fP = 0; fP < sP; ++fP) {
-                  const PP = IP[fP];
-                  PP > 11 && wP(0), zP += PP && 1 << PP - 1
+                let ft = 0;
+                for (Rt = 0; Rt < At; ++Rt) {
+                  const tt = kt[Rt];
+                  tt > 11 && et(0), ft += tt && 1 << tt - 1
                 }
-                const pP = jP(zP) + 1,
-                  xP = 1 << pP,
-                  LP = xP - zP;
-                for (LP & LP - 1 && wP(0), IP[sP++] = jP(LP) + 1, fP = 0; fP < sP; ++fP) {
-                  const PP = IP[fP];
-                  ++gP[IP[fP] = PP && pP + 1 - PP]
+                const Kt = Tt(ft) + 1,
+                  it = 1 << Kt,
+                  qt = it - ft;
+                for (qt & qt - 1 && et(0), kt[At++] = Tt(qt) + 1, Rt = 0; Rt < At; ++Rt) {
+                  const tt = kt[Rt];
+                  ++mt[kt[Rt] = tt && Kt + 1 - tt]
                 }
-                const HP = new RP(xP << 1),
-                  ZP = HP.subarray(0, xP),
-                  nP = HP.subarray(xP);
-                for (yP[pP] = 0, fP = pP; fP > 0; --fP) {
-                  const PP = yP[fP];
-                  GP(nP, fP, PP, yP[fP - 1] = PP + gP[fP] * (1 << pP - fP))
+                const ot = new ht(it << 1),
+                  It = ot.subarray(0, it),
+                  Qt = ot.subarray(it);
+                for (rt[Kt] = 0, Rt = Kt; Rt > 0; --Rt) {
+                  const tt = rt[Rt];
+                  Ut(Qt, Rt, tt, rt[Rt - 1] = tt + mt[Rt] * (1 << Kt - Rt))
                 }
-                for (yP[0] != xP && wP(0), fP = 0; fP < sP; ++fP) {
-                  const PP = IP[fP];
-                  if (PP) {
-                    const JP = yP[PP];
-                    GP(ZP, fP, JP, yP[PP] = JP + (1 << pP - PP))
+                for (rt[0] != it && et(0), Rt = 0; Rt < At; ++Rt) {
+                  const tt = kt[Rt];
+                  if (tt) {
+                    const pt = rt[tt];
+                    Ut(It, Rt, pt, rt[tt] = pt + (1 << Kt - tt))
                   }
                 }
-                return [JP, {
-                  n: nP,
-                  b: pP,
-                  s: ZP
+                return [pt, {
+                  n: Qt,
+                  b: Kt,
+                  s: It
                 }]
-              })(PP, sP);
-              aP += sP - (sP = SP[0]), JP.h = fP = SP[1]
-            } else fP || wP(0);
-            (YP ? TP : DP)(PP.subarray(sP, sP += aP), iP.subarray(WP), fP)
+              })(tt, At);
+              Mt += At - (At = bt[0]), pt.h = Rt = bt[1]
+            } else Rt || et(0);
+            (Ct ? Bt : Yt)(tt.subarray(At, At += Mt), jt.subarray(lt), Rt)
           }
-          let mP = PP[sP++];
-          if (mP) {
-            255 == mP ? mP = 32512 + (PP[sP++] | PP[sP++] << 8) : mP > 127 && (mP = mP - 128 << 8 | PP[sP++]);
-            const GP = PP[sP++];
-            3 & GP && wP(0);
-            const lP = [zP, pP, yP];
-            for (let fP = 2; fP > -1; --fP) {
-              const SP = GP >> 2 + (fP << 1) & 3;
-              if (1 == SP) {
-                const JP = new RP([0, 0, PP[sP++]]);
-                lP[fP] = {
-                  s: JP.subarray(2, 3),
-                  n: JP.subarray(0, 1),
-                  t: new AP(JP.buffer, 0, 1),
+          let Xt = tt[At++];
+          if (Xt) {
+            255 == Xt ? Xt = 32512 + (tt[At++] | tt[At++] << 8) : Xt > 127 && (Xt = Xt - 128 << 8 | tt[At++]);
+            const Ut = tt[At++];
+            3 & Ut && et(0);
+            const Gt = [ft, Kt, rt];
+            for (let Rt = 2; Rt > -1; --Rt) {
+              const bt = Ut >> 2 + (Rt << 1) & 3;
+              if (1 == bt) {
+                const pt = new ht([0, 0, tt[At++]]);
+                Gt[Rt] = {
+                  s: pt.subarray(2, 3),
+                  n: pt.subarray(0, 1),
+                  t: new Lt(pt.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == SP ? [sP, lP[fP]] = vP(PP, sP, 9 - (1 & fP)) : 3 == SP && (JP.t || wP(0), lP[fP] = JP.t[fP])
+              } else 2 == bt ? [At, Gt[Rt]] = Ot(tt, At, 9 - (1 & Rt)) : 3 == bt && (pt.t || et(0), Gt[Rt] = pt.t[Rt])
             }
-            const [IP, gP, DP] = JP.t = lP, TP = PP[xP - 1];
-            TP || wP(0);
-            let hP = (xP << 3) - 8 + jP(TP) - DP.b,
-              aP = hP >> 3,
-              YP = 0,
-              OP = (PP[aP] | PP[aP + 1] << 8) >> (7 & hP) & (1 << DP.b) - 1;
-            aP = (hP -= gP.b) >> 3;
-            let rP = (PP[aP] | PP[aP + 1] << 8) >> (7 & hP) & (1 << gP.b) - 1;
-            aP = (hP -= IP.b) >> 3;
-            let XP = (PP[aP] | PP[aP + 1] << 8) >> (7 & hP) & (1 << IP.b) - 1;
-            for (++mP; --mP;) {
-              const RP = DP.s[OP],
-                AP = DP.n[OP],
-                fP = IP.s[XP],
-                sP = IP.n[XP],
-                SP = gP.s[rP],
-                GP = gP.n[rP];
-              aP = (hP -= SP) >> 3;
-              const lP = 1 << SP;
-              let jP = lP + ((PP[aP] | PP[aP + 1] << 8 | PP[aP + 2] << 16 | PP[aP + 3] << 24) >>> (7 & hP) & lP - 1);
-              aP = (hP -= ZP[fP]) >> 3;
-              let vP = nP[fP] + ((PP[aP] | PP[aP + 1] << 8 | PP[aP + 2] << 16) >> (7 & hP) & (1 << ZP[fP]) - 1);
-              aP = (hP -= LP[RP]) >> 3;
-              const yP = HP[RP] + ((PP[aP] | PP[aP + 1] << 8 | PP[aP + 2] << 16) >> (7 & hP) & (1 << LP[RP]) - 1);
-              if ((hP < 0 || WP + yP > iP.length || YP + yP + vP > iP.length) && wP(0), aP = (hP -= AP) >> 3, OP = DP.t[OP] + ((PP[aP] | PP[aP + 1] << 8) >> (7 & hP) & (1 << AP) - 1), aP = (hP -= sP) >> 3, XP = IP.t[XP] + ((PP[aP] | PP[aP + 1] << 8) >> (7 & hP) & (1 << sP) - 1), aP = (hP -= GP) >> 3, rP = gP.t[rP] + ((PP[aP] | PP[aP + 1] << 8) >> (7 & hP) & (1 << GP) - 1), jP > 3) JP.o[2] = JP.o[1], JP.o[1] = JP.o[0], JP.o[0] = jP -= 3;
+            const [kt, mt, Yt] = pt.t = Gt, Bt = tt[it - 1];
+            Bt || et(0);
+            let Dt = (it << 3) - 8 + Tt(Bt) - Yt.b,
+              Mt = Dt >> 3,
+              Ct = 0,
+              st = (tt[Mt] | tt[Mt + 1] << 8) >> (7 & Dt) & (1 << Yt.b) - 1;
+            Mt = (Dt -= mt.b) >> 3;
+            let dt = (tt[Mt] | tt[Mt + 1] << 8) >> (7 & Dt) & (1 << mt.b) - 1;
+            Mt = (Dt -= kt.b) >> 3;
+            let Wt = (tt[Mt] | tt[Mt + 1] << 8) >> (7 & Dt) & (1 << kt.b) - 1;
+            for (++Xt; --Xt;) {
+              const ht = Yt.s[st],
+                Lt = Yt.n[st],
+                Rt = kt.s[Wt],
+                At = kt.n[Wt],
+                bt = mt.s[dt],
+                Ut = mt.n[dt];
+              Mt = (Dt -= bt) >> 3;
+              const Gt = 1 << bt;
+              let Tt = Gt + ((tt[Mt] | tt[Mt + 1] << 8 | tt[Mt + 2] << 16 | tt[Mt + 3] << 24) >>> (7 & Dt) & Gt - 1);
+              Mt = (Dt -= It[Rt]) >> 3;
+              let Ot = Qt[Rt] + ((tt[Mt] | tt[Mt + 1] << 8 | tt[Mt + 2] << 16) >> (7 & Dt) & (1 << It[Rt]) - 1);
+              Mt = (Dt -= qt[ht]) >> 3;
+              const rt = ot[ht] + ((tt[Mt] | tt[Mt + 1] << 8 | tt[Mt + 2] << 16) >> (7 & Dt) & (1 << qt[ht]) - 1);
+              if ((Dt < 0 || lt + rt > jt.length || Ct + rt + Ot > jt.length) && et(0), Mt = (Dt -= Lt) >> 3, st = Yt.t[st] + ((tt[Mt] | tt[Mt + 1] << 8) >> (7 & Dt) & (1 << Lt) - 1), Mt = (Dt -= At) >> 3, Wt = kt.t[Wt] + ((tt[Mt] | tt[Mt + 1] << 8) >> (7 & Dt) & (1 << At) - 1), Mt = (Dt -= Ut) >> 3, dt = mt.t[dt] + ((tt[Mt] | tt[Mt + 1] << 8) >> (7 & Dt) & (1 << Ut) - 1), Tt > 3) pt.o[2] = pt.o[1], pt.o[1] = pt.o[0], pt.o[0] = Tt -= 3;
               else {
-                const PP = jP - (0 != yP);
-                PP ? (jP = 3 == PP ? JP.o[0] - 1 : JP.o[PP], PP > 1 && (JP.o[2] = JP.o[1]), JP.o[1] = JP.o[0], JP.o[0] = jP) : jP = JP.o[0]
+                const tt = Tt - (0 != rt);
+                tt ? (Tt = 3 == tt ? pt.o[0] - 1 : pt.o[tt], tt > 1 && (pt.o[2] = pt.o[1]), pt.o[1] = pt.o[0], pt.o[0] = Tt) : Tt = pt.o[0]
               }
-              for (let PP = 0; PP < yP; ++PP) iP[YP + PP] = iP[WP + PP];
-              YP += yP, WP += yP;
-              let zP = YP - jP;
-              if (zP < 0) {
-                let PP = -zP;
-                const RP = JP.e + zP;
-                RP < 0 && wP(4), PP > vP && (PP = vP);
-                for (let AP = 0; AP < PP; ++AP) iP[YP + AP] = JP.w[RP + AP];
-                YP += PP, vP -= PP, zP = 0
+              for (let tt = 0; tt < rt; ++tt) jt[Ct + tt] = jt[lt + tt];
+              Ct += rt, lt += rt;
+              let ft = Ct - Tt;
+              if (ft < 0) {
+                let tt = -ft;
+                const ht = pt.e + ft;
+                ht < 0 && et(4), tt > Ot && (tt = Ot);
+                for (let Lt = 0; Lt < tt; ++Lt) jt[Ct + Lt] = pt.w[ht + Lt];
+                Ct += tt, Ot -= tt, ft = 0
               }
-              for (let PP = 0; PP < vP; ++PP) iP[YP + PP] = iP[zP + PP];
-              YP += vP
+              for (let tt = 0; tt < Ot; ++tt) jt[Ct + tt] = jt[ft + tt];
+              Ct += Ot
             }
-            if (YP != WP)
-              for (; WP < iP.length;) iP[YP++] = iP[WP++];
-            else YP = iP.length;
-            fP ? JP.y += YP : iP = SP(iP, 0, YP)
-          } else if (fP) {
-            if (JP.y += hP, WP)
-              for (let PP = 0; PP < hP; ++PP) iP[PP] = iP[WP + PP]
-          } else WP && (iP = SP(iP, WP));
-          return JP.b = xP, iP
+            if (Ct != lt)
+              for (; lt < jt.length;) jt[Ct++] = jt[lt++];
+            else Ct = jt.length;
+            Rt ? pt.y += Ct : jt = bt(jt, 0, Ct)
+          } else if (Rt) {
+            if (pt.y += Dt, lt)
+              for (let tt = 0; tt < Dt; ++tt) jt[tt] = jt[lt + tt]
+          } else lt && (jt = bt(jt, lt));
+          return pt.b = it, jt
         }
-        wP(2)
+        et(2)
       }
     };
-  class aP {
+  class Mt {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(PP) {
-      this.size = PP
+    constructor(tt) {
+      this.size = tt
     }
-    push(PP) {
+    push(tt) {
       if (this.done) return;
-      if (this.parts.push(PP), this.held += PP.length, this.held < this.needed) return;
-      const JP = ((PP, JP) => {
-        if (1 == PP.length) return PP[0];
-        const AP = new RP(JP);
-        for (let RP = 0, fP = 0; RP < PP.length; ++RP) {
-          const JP = PP[RP];
-          AP.set(JP, fP), fP += JP.length
+      if (this.parts.push(tt), this.held += tt.length, this.held < this.needed) return;
+      const pt = ((tt, pt) => {
+        if (1 == tt.length) return tt[0];
+        const Lt = new ht(pt);
+        for (let ht = 0, Rt = 0; ht < tt.length; ++ht) {
+          const pt = tt[ht];
+          Lt.set(pt, Rt), Rt += pt.length
         }
-        return AP
+        return Lt
       })(this.parts, this.held);
-      let AP = this.st;
-      if (!AP) {
-        const PP = gP(JP, new RP(0));
-        "number" != typeof PP && PP.u === this.size || wP(0, `not a zstd frame of ${this.size} bytes`), AP = this.st = gP(JP, 1), AP.e = 0, this.output = AP.w
+      let Lt = this.st;
+      if (!Lt) {
+        const tt = mt(pt, new ht(0));
+        "number" != typeof tt && tt.u === this.size || et(0, `not a zstd frame of ${this.size} bytes`), Lt = this.st = mt(pt, 1), Lt.e = 0, this.output = Lt.w
       }
       for (;;) {
-        const PP = JP.length - AP.b;
-        if (PP < 3) {
+        const tt = pt.length - Lt.b;
+        if (tt < 3) {
           this.needed = 3;
           break
         }
-        const RP = JP[AP.b],
-          fP = RP >> 1 & 3;
-        3 == fP && wP(2);
-        const sP = RP >> 3 | JP[AP.b + 1] << 5 | JP[AP.b + 2] << 13;
-        sP > AP.m && wP(0), 0 == fP && AP.y + sP > AP.u && wP(0);
-        const SP = 1 == fP ? 4 : 3 + sP;
-        if (PP < SP) {
-          this.needed = SP;
+        const ht = pt[Lt.b],
+          Rt = ht >> 1 & 3;
+        3 == Rt && et(2);
+        const At = ht >> 3 | pt[Lt.b + 1] << 5 | pt[Lt.b + 2] << 13;
+        At > Lt.m && et(0), 0 == Rt && Lt.y + At > Lt.u && et(0);
+        const bt = 1 == Rt ? 4 : 3 + At;
+        if (tt < bt) {
+          this.needed = bt;
           break
         }
-        if (hP(JP, AP, AP.w) || wP(5), AP.e = AP.y, (AP.y > AP.u || AP.l && AP.y != AP.u) && wP(0), AP.l) {
+        if (Dt(pt, Lt, Lt.w) || et(5), Lt.e = Lt.y, (Lt.y > Lt.u || Lt.l && Lt.y != Lt.u) && et(0), Lt.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = AP.y;
-      const fP = JP.subarray(AP.b);
-      this.parts = fP.length ? [fP] : [], this.held = fP.length, AP.b = 0
+      this.decoded = Lt.y;
+      const Rt = pt.subarray(Lt.b);
+      this.parts = Rt.length ? [Rt] : [], this.held = Rt.length, Lt.b = 0
     }
   }
-  class YP {
+  class Ct {
     post;
     href = "";
-    Lg = null;
+    im = null;
     given = 0;
     stopped = !1;
-    constructor(PP) {
-      this.post = PP
+    constructor(tt) {
+      this.post = tt
     }
-    take(JP) {
+    take(pt) {
       if (!this.stopped) try {
-        this.answer(JP)
-      } catch (RP) {
-        this.stop(RP instanceof RangeError ? `out of memory decoding ${this.href}: ${PP(RP)}` : `${this.href} did not decode: ${PP(RP)}`)
+        this.answer(pt)
+      } catch (ht) {
+        this.stop(ht instanceof RangeError ? `out of memory decoding ${this.href}: ${tt(ht)}` : `${this.href} did not decode: ${tt(ht)}`)
       }
     }
-    answer(PP) {
-      if (null === this.Lg) {
-        const [JP, RP] = PP;
-        return this.href = JP, void(this.Lg = new aP(RP))
+    answer(tt) {
+      if (null === this.im) {
+        const [pt, ht] = tt;
+        return this.href = pt, void(this.im = new Mt(ht))
       }
-      if (null === PP) return void this.stop(`${this.href} ended before its module did`);
-      const JP = this.Lg;
-      JP.push(PP);
+      if (null === tt) return void this.stop(`${this.href} ended before its module did`);
+      const pt = this.im;
+      pt.push(tt);
       const {
-        output: RP,
-        decoded: AP
-      } = JP;
-      if (null !== RP && AP > this.given) {
-        const PP = RP.slice(this.given, AP).buffer;
-        this.given = AP, this.post(PP, [PP])
+        output: ht,
+        decoded: Lt
+      } = pt;
+      if (null !== ht && Lt > this.given) {
+        const tt = ht.slice(this.given, Lt).buffer;
+        this.given = Lt, this.post(tt, [tt])
       }
-      JP.done && this.stop(!0)
+      pt.done && this.stop(!0)
     }
-    stop(PP) {
-      this.stopped = !0, this.post(PP)
+    stop(tt) {
+      this.stopped = !0, this.post(tt)
     }
   }
-  const iP = globalThis.WorkerGlobalScope;
-  if (void 0 !== iP && globalThis instanceof iP) {
-    const PP = globalThis,
-      JP = new YP((function(JP) {
-        let RP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        PP.postMessage(JP, RP)
+  const jt = globalThis.WorkerGlobalScope;
+  if (void 0 !== jt && globalThis instanceof jt) {
+    const tt = globalThis,
+      pt = new Ct((function(pt) {
+        let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        tt.postMessage(pt, ht)
       }));
-    PP.addEventListener("message", (PP => {
+    tt.addEventListener("message", (tt => {
       let {
-        data: RP
-      } = PP;
-      JP.take(RP)
+        data: ht
+      } = tt;
+      pt.take(ht)
     }))
   }
 })();

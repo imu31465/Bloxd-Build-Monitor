@@ -1,338 +1,338 @@
 export const id = 145;
 export const ids = [145];
 export const modules = {
-  45084: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      startWasmPadGameplay: () => qP
+  45388: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      startWasmPadGameplay: () => vt
     });
-    RP(45090);
-    var AP = RP(45095),
-      fP = RP(45110),
-      sP = RP(2437),
-      SP = RP(45122),
-      GP = RP(6854),
-      lP = RP(6833),
-      wP = RP(45126),
-      IP = RP(39781),
-      gP = RP(6864),
-      jP = RP(45190),
-      vP = RP(3833),
-      yP = RP(11203),
-      zP = RP(45103),
-      pP = RP(11181),
-      xP = RP(43161);
-    const LP = PP => {
-        const JP = gP.b.indexOf(PP);
-        if (JP < 0) throw new Error(`No core action "${PP}"`);
-        return JP
+    ht(45391);
+    var Lt = ht(45398),
+      Rt = ht(45420),
+      At = ht(2419),
+      bt = ht(45426),
+      Ut = ht(7145),
+      Gt = ht(7131),
+      et = ht(45428),
+      kt = ht(40094),
+      mt = ht(7153),
+      Tt = ht(45479),
+      Ot = ht(3918),
+      rt = ht(11483),
+      ft = ht(45406),
+      Kt = ht(11461),
+      it = ht(43441);
+    const qt = tt => {
+        const pt = mt.b.indexOf(tt);
+        if (pt < 0) throw new Error(`No core action "${tt}"`);
+        return pt
       },
-      HP = LP("primary-fire"),
-      ZP = LP("alt-fire"),
-      nP = LP("mid-fire"),
-      DP = LP("jump"),
-      TP = LP("ReloadGun"),
-      hP = LP("SwapCameraZoom"),
-      aP = LP("Zoom"),
-      YP = LP("TouchAction1"),
-      iP = {
-        SpecialAction1: LP("SpecialAction1"),
-        SpecialAction2: LP("SpecialAction2")
+      ot = qt("primary-fire"),
+      It = qt("alt-fire"),
+      Qt = qt("mid-fire"),
+      Yt = qt("jump"),
+      Bt = qt("ReloadGun"),
+      Dt = qt("SwapCameraZoom"),
+      Mt = qt("Zoom"),
+      Ct = qt("TouchAction1"),
+      jt = {
+        SpecialAction1: qt("SpecialAction1"),
+        SpecialAction2: qt("SpecialAction2")
       },
-      WP = (PP, JP) => {
-        (0, vP.u)(GP.N.PadAction, PP, 0, 0, (0, vP.q)(JP, performance.now()))
+      lt = (tt, pt) => {
+        (0, Ot.p)(Ut.N.PadAction, tt, 0, 0, (0, Ot.o)(pt, performance.now()))
       },
-      mP = PP => {
-        WP(PP, SP.qd.Down)
+      Xt = tt => {
+        lt(tt, bt.Hd.Down)
       },
-      OP = PP => {
-        WP(PP, 0)
+      st = tt => {
+        lt(tt, 0)
       },
-      rP = PP => {
-        mP(PP), OP(PP)
+      dt = tt => {
+        Xt(tt), st(tt)
       },
-      XP = () => {
-        const PP = (0, IP.h)();
-        return null !== PP && void 0 !== PP && PP.isCoreRunning ? PP : null
+      Wt = () => {
+        const tt = (0, kt.k)();
+        return null !== tt && void 0 !== tt && tt.isCoreRunning ? tt : null
       },
-      oP = PP => SP.t.playerFlags(PP.api.apiView, 0),
-      NP = PP => null !== PP && SP.t.targetBlockId(PP.api.apiView, 0) !== SP._c,
-      cP = () => {
-        const PP = (0, yP.d)(),
-          JP = new zP.d;
-        let RP = !1;
-        const AP = (PP, JP) => {
-            (0, vP.u)(GP.N.PadLook, SP.Ad.Rate, PP, JP, 0)
+      ut = tt => bt.y.playerFlags(tt.api.apiView, 0),
+      Pt = tt => null !== tt && bt.y.targetBlockId(tt.api.apiView, 0) !== bt.kd,
+      gt = () => {
+        const tt = (0, rt.b)(),
+          pt = new ft.b;
+        let ht = !1;
+        const Lt = (tt, pt) => {
+            (0, Ot.p)(Ut.N.PadLook, bt.Od.Rate, tt, pt, 0)
           },
-          fP = () => {
-            RP = !1, JP.reset(), AP(0, 0)
+          Rt = () => {
+            ht = !1, pt.reset(), Lt(0, 0)
           };
         return {
-          update: (fP, sP, lP) => {
-            RP || (PP.discardPending(), RP = !0);
-            const wP = (0, zP.m)(JP, fP, sP, lP, performance.now());
-            AP(wP.yawRadPerSec, wP.pitchRadPerSec);
-            const IP = PP.drainLookDelta();
-            0 === IP.bK && 0 === IP.PB || (0, vP.u)(GP.N.PadLook, SP.Ad.Gyro, IP.bK, IP.PB, 0)
+          update: (Rt, At, Gt) => {
+            ht || (tt.discardPending(), ht = !0);
+            const et = (0, ft.o)(pt, Rt, At, Gt, performance.now());
+            Lt(et.yawRadPerSec, et.pitchRadPerSec);
+            const kt = tt.drainLookDelta();
+            0 === kt.rV && 0 === kt.KV || (0, Ot.p)(Ut.N.PadLook, bt.Od.Gyro, kt.rV, kt.KV, 0)
           },
-          release: fP,
-          uninstall: fP
+          release: Rt,
+          uninstall: Rt
         }
       },
-      FP = () => {
-        const PP = XP();
-        return null !== PP && 0 !== (oP(PP) & SP.Gd.PadSneakToggled)
+      Ft = () => {
+        const tt = Wt();
+        return null !== tt && 0 !== (ut(tt) & bt.Td.PadSneakToggled)
       },
-      kP = () => {
-        const PP = (PP => {
-          const JP = PP => function() {
-            return (0, jP.e)(), PP(...arguments)
+      nt = () => {
+        const tt = (tt => {
+          const pt = tt => function() {
+            return (0, Tt.e)(), tt(...arguments)
           };
           return {
-            primaryFireDown: JP((PP => (WP(HP, SP.qd.Down | (PP ? SP.qd.Repeat : 0)), 0))),
-            primaryFireUp: JP((() => {
-              OP(HP)
+            primaryFireDown: pt((tt => (lt(ot, bt.Hd.Down | (tt ? bt.Hd.Repeat : 0)), 0))),
+            primaryFireUp: pt((() => {
+              st(ot)
             })),
-            altFireDown: JP((() => (mP(ZP), 0))),
-            altFireUp: JP((() => {
-              OP(ZP)
+            altFireDown: pt((() => (Xt(It), 0))),
+            altFireUp: pt((() => {
+              st(It)
             })),
-            jumpDown: JP((() => {
-              rP(DP)
+            jumpDown: pt((() => {
+              dt(Yt)
             })),
-            specialActionDown: JP((PP => {
-              mP(iP[PP])
+            specialActionDown: pt((tt => {
+              Xt(jt[tt])
             })),
-            specialActionUp: JP((PP => {
-              OP(iP[PP])
+            specialActionUp: pt((tt => {
+              st(jt[tt])
             })),
-            reloadGun: JP((() => {
-              rP(TP)
+            reloadGun: pt((() => {
+              dt(Bt)
             })),
-            dropItem: JP((PP => {
-              WP(SP.ud.Drop, SP.qd.Down | (PP ? SP.qd.Stack : 0))
+            dropItem: pt((tt => {
+              lt(bt.Jd.Drop, bt.Hd.Down | (tt ? bt.Hd.Stack : 0))
             })),
-            swapCameraZoom: JP((() => {
-              rP(hP)
+            swapCameraZoom: pt((() => {
+              dt(Dt)
             })),
-            zoom: JP((PP => {
-              PP ? mP(aP) : OP(aP)
+            zoom: pt((tt => {
+              tt ? Xt(Mt) : st(Mt)
             })),
-            pickBlock: JP((() => (rP(nP), NP(PP()))))
+            pickBlock: pt((() => (dt(Qt), Pt(tt()))))
           }
-        })(XP);
-        let JP = !1,
-          RP = null;
-        const AP = () => {
-          var PP;
-          null === (PP = RP) || void 0 === PP || PP(), RP = null
+        })(Wt);
+        let pt = !1,
+          ht = null;
+        const Lt = () => {
+          var tt;
+          null === (tt = ht) || void 0 === tt || tt(), ht = null
         };
         return {
-          bodies: () => PP,
-          look: cP(),
-          move: (PP, RP) => {
-            var fP;
-            AP();
+          bodies: () => tt,
+          look: gt(),
+          move: (tt, ht) => {
+            var Rt;
+            Lt();
             const {
-              bits: sP,
-              flips: GP
-            } = (PP => {
-              if (null === PP) return {
-                bits: SP.yd.Peek,
+              bits: At,
+              flips: Ut
+            } = (tt => {
+              if (null === tt) return {
+                bits: bt.Kd.Peek,
                 flips: 0
               };
-              const JP = PP.sneakHeld ? SP.yd.SneakHeld : 0;
-              return "hold" === PP.mode ? {
-                bits: JP | SP.yd.SneakHoldMode,
-                flips: PP.sneakTogglePressed ? 1 : 0
+              const pt = tt.sneakHeld ? bt.Kd.SneakHeld : 0;
+              return "hold" === tt.mode ? {
+                bits: pt | bt.Kd.SneakHoldMode,
+                flips: tt.sneakTogglePressed ? 1 : 0
               } : {
-                bits: JP,
-                flips: PP.sneakPressed || PP.sneakTogglePressed ? 1 : 0
+                bits: pt,
+                flips: tt.sneakPressed || tt.sneakTogglePressed ? 1 : 0
               }
-            })(RP);
-            null !== (fP = XP()) && void 0 !== fP && fP.padMove(PP.x, PP.y, PP.magnitude, PP.headingOffset, (PP => SP.yd.Active | (PP.jumpHeld ? SP.yd.JumpHeld : 0) | (PP.jumpPressed ? SP.yd.JumpPressed : 0) | (PP.running ? SP.yd.Running : 0) | (PP.sprintHeld ? SP.yd.SprintHeld : 0))(PP) | sP, GP) && (JP = !0), (0, pP.h)(FP())
+            })(ht);
+            null !== (Rt = Wt()) && void 0 !== Rt && Rt.padMove(tt.x, tt.y, tt.magnitude, tt.headingOffset, (tt => bt.Kd.Active | (tt.jumpHeld ? bt.Kd.JumpHeld : 0) | (tt.jumpPressed ? bt.Kd.JumpPressed : 0) | (tt.running ? bt.Kd.Running : 0) | (tt.sprintHeld ? bt.Kd.SprintHeld : 0))(tt) | At, Ut) && (pt = !0), (0, Kt.d)(Ft())
           },
           stopMoving: () => {
-            var PP;
-            JP && (JP = !(null !== (PP = XP()) && void 0 !== PP && PP.padMove(0, 0, 0, 0, 0, 0)), AP(), RP = (0, lP.u)((() => {
-              AP(), (0, pP.h)(FP())
+            var tt;
+            pt && (pt = !(null !== (tt = Wt()) && void 0 !== tt && tt.padMove(0, 0, 0, 0, 0, 0)), Lt(), ht = (0, Gt.y)((() => {
+              Lt(), (0, Kt.d)(Ft())
             })))
           },
-          uninstall: AP,
-          deviceChanged: PP => {
-            var RP;
-            "touch" === PP ? ((0, pP.h)(!1), null !== (RP = XP()) && void 0 !== RP && RP.padMove(0, 0, 0, 0, SP.yd.EndToggle, 0) && (JP = !1)) : "gamepad" === PP && (0, pP.h)(FP())
+          uninstall: Lt,
+          deviceChanged: tt => {
+            var ht;
+            "touch" === tt ? ((0, Kt.d)(!1), null !== (ht = Wt()) && void 0 !== ht && ht.padMove(0, 0, 0, 0, bt.Kd.EndToggle, 0) && (pt = !1)) : "gamepad" === tt && (0, Kt.d)(Ft())
           },
-          hasPlayer: () => null !== XP(),
+          hasPlayer: () => null !== Wt(),
           isPlayerDead: () => {
-            var PP;
-            return !1 === (null === (PP = XP()) || void 0 === PP ? void 0 : PP.localPlayerAlive())
+            var tt;
+            return !1 === (null === (tt = Wt()) || void 0 === tt ? void 0 : tt.localPlayerAlive())
           },
           isReplayMode: () => {
-            const PP = XP();
-            return null !== PP && 0 !== (oP(PP) & SP.Gd.Replay)
+            const tt = Wt();
+            return null !== tt && 0 !== (ut(tt) & bt.Td.Replay)
           },
           isFreeCameraOn: () => {
-            const PP = XP();
-            return null !== PP && 0 !== (oP(PP) & SP.Gd.FreeCam)
+            const tt = Wt();
+            return null !== tt && 0 !== (ut(tt) & bt.Td.FreeCam)
           },
-          targetsBlock: () => NP(XP()),
+          targetsBlock: () => Pt(Wt()),
           selectedSlotEmpty: () => {
-            var PP;
-            return !(null !== (PP = XP()) && void 0 !== PP && PP.items.held())
+            var tt;
+            return !(null !== (tt = Wt()) && void 0 !== tt && tt.items.held())
           },
-          pickBlockAllowed: () => !!sP.b.get("creative") && !!sP.b.get("canPickBlocks"),
-          zoomAllowed: () => !!sP.b.get("canUseZoomKey"),
-          scrollHotbar: PP => {
-            WP(SP.ud.Hotbar, SP.qd.Down | (PP > 0 ? SP.qd.Next : 0))
+          pickBlockAllowed: () => !!At.d.get("creative") && !!At.d.get("canPickBlocks"),
+          zoomAllowed: () => !!At.d.get("canUseZoomKey"),
+          scrollHotbar: tt => {
+            lt(bt.Jd.Hotbar, bt.Hd.Down | (tt > 0 ? bt.Hd.Next : 0))
           },
-          hasFullInventory: wP.j,
-          hasLobbyTab: () => (0, xP.d)({
-            lobbyLeaderboardInfo: sP.b.get("lobbyLeaderboardInfo"),
-            lobbyManage: sP.b.get("lobbyManage")
+          hasFullInventory: et.j,
+          hasLobbyTab: () => (0, it.c)({
+            lobbyLeaderboardInfo: At.d.get("lobbyLeaderboardInfo"),
+            lobbyManage: At.d.get("lobbyManage")
           }),
           contextActionInputs: () => {
-            var PP, JP, RP, AP;
-            const fP = XP();
+            var tt, pt, ht, Lt;
+            const Rt = Wt();
             return {
-              holdingGun: !1 !== (null === fP || void 0 === fP ? void 0 : fP.localPlayerAlive()) && "Gun" === (null === fP || void 0 === fP || null === (PP = fP.items.held()) || void 0 === PP || null === (JP = PP.typeObj) || void 0 === JP ? void 0 : JP.type),
-              customButtons: null !== (RP = sP.b.get("customButtons")) && void 0 !== RP ? RP : null,
-              touchscreenActionButton: null !== (AP = sP.b.get("touchscreenActionButton")) && void 0 !== AP ? AP : null
+              holdingGun: !1 !== (null === Rt || void 0 === Rt ? void 0 : Rt.localPlayerAlive()) && "Gun" === (null === Rt || void 0 === Rt || null === (tt = Rt.items.held()) || void 0 === tt || null === (pt = tt.typeObj) || void 0 === pt ? void 0 : pt.type),
+              customButtons: null !== (ht = At.d.get("customButtons")) && void 0 !== ht ? ht : null,
+              touchscreenActionButton: null !== (Lt = At.d.get("touchscreenActionButton")) && void 0 !== Lt ? Lt : null
             }
           },
-          pressTouchButton: PP => {
-            PP ? mP(YP) : OP(YP)
+          pressTouchButton: tt => {
+            tt ? Xt(Ct) : st(Ct)
           }
         }
       },
-      qP = () => {
-        const PP = (0, fP.d)(kP()),
-          JP = (0, AP.d)(),
-          RP = null;
+      vt = () => {
+        const tt = (0, Rt.e)(nt()),
+          pt = (0, Lt.c)(),
+          ht = null;
         return () => {
-          PP(), JP(), null === RP || void 0 === RP || RP()
+          tt(), pt(), null === ht || void 0 === ht || ht()
         }
       }
   },
-  45144: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => wP,
-      h: () => lP,
-      l: () => GP
+  45442: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => et,
+      f: () => Gt,
+      h: () => Ut
     });
-    var AP = RP(1509),
-      fP = RP(45122);
-    const sP = new TextDecoder,
-      SP = new TextEncoder;
+    var Lt = ht(1479),
+      Rt = ht(45426);
+    const At = new TextDecoder,
+      bt = new TextEncoder;
 
-    function GP(PP, JP) {
-      const RP = PP.queries.entityName(JP);
-      if (RP === fP.Gc) return;
-      const SP = PP.memoryData(PP.scratch(), 4 + RP, 4, "entity_name's answer");
-      if (!SP) return;
-      const GP = SP.getUint32(0, !0),
-        lP = sP.decode(new Uint8Array(SP.buffer, SP.byteOffset + 4, RP));
-      return (0, AP.c)(lP, !1, GP === fP.Sd ? null : GP)
+    function Ut(tt, pt) {
+      const ht = tt.queries.entityName(pt);
+      if (ht === Rt.Vc) return;
+      const bt = tt.memoryData(tt.scratch(), 4 + ht, 4, "entity_name's answer");
+      if (!bt) return;
+      const Ut = bt.getUint32(0, !0),
+        Gt = At.decode(new Uint8Array(bt.buffer, bt.byteOffset + 4, ht));
+      return (0, Lt.b)(Gt, !1, Ut === Rt.ce ? null : Ut)
     }
 
-    function lP(PP, JP, RP) {
-      const AP = SP.encode(RP);
-      if (AP.length > fP.yb) return !1;
-      const sP = PP.memoryView(Uint8Array, PP.scratch(), AP.length, "has_effect's name");
-      return !!sP && (sP.set(AP), 1 === PP.queries.hasEffect(JP, AP.length))
+    function Gt(tt, pt, ht) {
+      const Lt = bt.encode(ht);
+      if (Lt.length > Rt.Pb) return !1;
+      const At = tt.memoryView(Uint8Array, tt.scratch(), Lt.length, "has_effect's name");
+      return !!At && (At.set(Lt), 1 === tt.queries.hasEffect(pt, Lt.length))
     }
 
-    function wP(PP, JP, RP, AP) {
-      const SP = PP.queries.blockData(JP, RP, AP);
-      if (SP === fP.Gc) return;
-      const GP = PP.memoryView(Uint8Array, PP.scratch(), SP, "block_data's answer");
-      return GP ? JSON.parse(sP.decode(GP)) : void 0
+    function et(tt, pt, ht, Lt) {
+      const bt = tt.queries.blockData(pt, ht, Lt);
+      if (bt === Rt.Vc) return;
+      const Ut = tt.memoryView(Uint8Array, tt.scratch(), bt, "block_data's answer");
+      return Ut ? JSON.parse(At.decode(Ut)) : void 0
     }
   },
-  11763: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP,
-      i: () => sP
+  12051: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Rt,
+      c: () => At
     });
-    var AP = RP(11693);
-    const fP = "Air",
-      sP = Object.freeze(new AP.f(fP, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var Lt = ht(11984);
+    const Rt = "Air",
+      At = Object.freeze(new Lt.f(Rt, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  40815: (PP, JP, RP) => {
-    function AP(PP) {
-      return PP.includes("Leaf Bed")
+  41070: (tt, pt, ht) => {
+    function Lt(tt) {
+      return tt.includes("Leaf Bed")
     }
 
-    function fP(PP) {
-      return / Bed(?: Head)?(?:\||$)/.test(PP) && !AP(PP)
+    function Rt(tt) {
+      return / Bed(?: Head)?(?:\||$)/.test(tt) && !Lt(tt)
     }
 
-    function sP(PP) {
-      return PP.includes(" Strongbed")
+    function At(tt) {
+      return tt.includes(" Strongbed")
     }
 
-    function SP(PP) {
-      return AP(PP) || fP(PP) || sP(PP)
+    function bt(tt) {
+      return Lt(tt) || Rt(tt) || At(tt)
     }
-    RP.d(JP, {
-      d: () => SP,
-      g: () => AP,
-      h: () => sP,
-      j: () => fP
+    ht.d(pt, {
+      d: () => bt,
+      h: () => Lt,
+      i: () => At,
+      j: () => Rt
     })
   },
-  40810: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => wP
+  41068: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => et
     });
-    var AP = RP(40815),
-      fP = RP(11649);
-    const sP = [],
-      SP = [],
-      GP = [],
-      lP = [];
-    for (const IP of Object.keys(fP.k))(0, AP.g)(IP) ? sP.push(IP) : (0, AP.j)(IP) && SP.push(IP), (0, AP.h)(IP) && GP.push(IP), (IP.includes(" Bed Head") || IP.includes(" Strongbed Head")) && lP.push(IP);
-    const wP = {
-      leafBeds: sP,
-      woolBeds: SP,
-      strongBeds: GP,
-      beds: [...sP, ...SP, ...GP],
-      bedHeads: lP,
+    var Lt = ht(41070),
+      Rt = ht(11932);
+    const At = [],
+      bt = [],
+      Ut = [],
+      Gt = [];
+    for (const kt of Object.keys(Rt.l))(0, Lt.h)(kt) ? At.push(kt) : (0, Lt.j)(kt) && bt.push(kt), (0, Lt.i)(kt) && Ut.push(kt), (kt.includes(" Bed Head") || kt.includes(" Strongbed Head")) && Gt.push(kt);
+    const et = {
+      leafBeds: At,
+      woolBeds: bt,
+      strongBeds: Ut,
+      beds: [...At, ...bt, ...Ut],
+      bedHeads: Gt,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  8524: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => SP,
-      h: () => fP,
-      k: () => lP,
-      l: () => sP,
-      o: () => wP,
-      s: () => AP,
-      w: () => GP
+  8831: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => bt,
+      e: () => Rt,
+      g: () => Gt,
+      h: () => At,
+      l: () => et,
+      o: () => Lt,
+      r: () => Ut
     });
-    let AP = function(PP) {
-        return PP[PP.DEFAULT = 0] = "DEFAULT", PP[PP.BOAT = 1] = "BOAT", PP[PP.GLIDER = 2] = "GLIDER", PP[PP.BALLOON = 3] = "BALLOON", PP[PP.SLEEPING = 4] = "SLEEPING", PP[PP.RIDING_MOB = 5] = "RIDING_MOB", PP[PP.CAR = 6] = "CAR", PP[PP.HOVERCRAFT = 7] = "HOVERCRAFT", PP
+    let Lt = function(tt) {
+        return tt[tt.DEFAULT = 0] = "DEFAULT", tt[tt.BOAT = 1] = "BOAT", tt[tt.GLIDER = 2] = "GLIDER", tt[tt.BALLOON = 3] = "BALLOON", tt[tt.SLEEPING = 4] = "SLEEPING", tt[tt.RIDING_MOB = 5] = "RIDING_MOB", tt[tt.CAR = 6] = "CAR", tt[tt.HOVERCRAFT = 7] = "HOVERCRAFT", tt
       }({}),
-      fP = function(PP) {
-        return PP[PP.WOOD = 0] = "WOOD", PP[PP.OBSIDIAN = 1] = "OBSIDIAN", PP[PP.SPEED = 2] = "SPEED", PP
+      Rt = function(tt) {
+        return tt[tt.WOOD = 0] = "WOOD", tt[tt.OBSIDIAN = 1] = "OBSIDIAN", tt[tt.SPEED = 2] = "SPEED", tt
       }({}),
-      sP = function(PP) {
-        return PP[PP.WOOD = 0] = "WOOD", PP[PP.IRON = 1] = "IRON", PP[PP.GOLD = 2] = "GOLD", PP[PP.DIAMOND = 3] = "DIAMOND", PP
+      At = function(tt) {
+        return tt[tt.WOOD = 0] = "WOOD", tt[tt.IRON = 1] = "IRON", tt[tt.GOLD = 2] = "GOLD", tt[tt.DIAMOND = 3] = "DIAMOND", tt
       }({}),
-      SP = function(PP) {
-        return PP[PP.YELLOW = 0] = "YELLOW", PP[PP.WHITE = 1] = "WHITE", PP[PP.RED = 2] = "RED", PP[PP.PURPLE = 3] = "PURPLE", PP[PP.PINK = 4] = "PINK", PP[PP.ORANGE = 5] = "ORANGE", PP[PP.MAGENTA = 6] = "MAGENTA", PP[PP.LIME = 7] = "LIME", PP[PP.LIGHT_GRAY = 8] = "LIGHT_GRAY", PP[PP.LIGHT_BLUE = 9] = "LIGHT_BLUE", PP[PP.GREEN = 10] = "GREEN", PP[PP.GRAY = 11] = "GRAY", PP[PP.CYAN = 12] = "CYAN", PP[PP.BROWN = 13] = "BROWN", PP[PP.BLUE = 14] = "BLUE", PP[PP.BLACK = 15] = "BLACK", PP
+      bt = function(tt) {
+        return tt[tt.YELLOW = 0] = "YELLOW", tt[tt.WHITE = 1] = "WHITE", tt[tt.RED = 2] = "RED", tt[tt.PURPLE = 3] = "PURPLE", tt[tt.PINK = 4] = "PINK", tt[tt.ORANGE = 5] = "ORANGE", tt[tt.MAGENTA = 6] = "MAGENTA", tt[tt.LIME = 7] = "LIME", tt[tt.LIGHT_GRAY = 8] = "LIGHT_GRAY", tt[tt.LIGHT_BLUE = 9] = "LIGHT_BLUE", tt[tt.GREEN = 10] = "GREEN", tt[tt.GRAY = 11] = "GRAY", tt[tt.CYAN = 12] = "CYAN", tt[tt.BROWN = 13] = "BROWN", tt[tt.BLUE = 14] = "BLUE", tt[tt.BLACK = 15] = "BLACK", tt
       }({}),
-      GP = function(PP) {
-        return PP[PP.ROTATION_1 = 0] = "ROTATION_1", PP[PP.ROTATION_2 = 1] = "ROTATION_2", PP[PP.ROTATION_3 = 2] = "ROTATION_3", PP[PP.ROTATION_4 = 3] = "ROTATION_4", PP
+      Ut = function(tt) {
+        return tt[tt.ROTATION_1 = 0] = "ROTATION_1", tt[tt.ROTATION_2 = 1] = "ROTATION_2", tt[tt.ROTATION_3 = 2] = "ROTATION_3", tt[tt.ROTATION_4 = 3] = "ROTATION_4", tt
       }({}),
-      lP = function(PP) {
-        return PP[PP.KART = 0] = "KART", PP[PP.OFF_ROADER = 1] = "OFF_ROADER", PP[PP.CAR = 2] = "CAR", PP[PP.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", PP[PP.ARMORED_CAR = 4] = "ARMORED_CAR", PP[PP.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", PP[PP.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", PP[PP.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", PP
+      Gt = function(tt) {
+        return tt[tt.KART = 0] = "KART", tt[tt.OFF_ROADER = 1] = "OFF_ROADER", tt[tt.CAR = 2] = "CAR", tt[tt.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", tt[tt.ARMORED_CAR = 4] = "ARMORED_CAR", tt[tt.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", tt[tt.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", tt[tt.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", tt
       }({});
-    AP.DEFAULT, AP.BOAT, fP.SPEED, AP.GLIDER, sP.DIAMOND, AP.BALLOON, SP.BLACK, AP.SLEEPING, GP.ROTATION_4, AP.RIDING_MOB, AP.CAR, lP.MOONSTONE_MINING_DRILL, AP.HOVERCRAFT;
-    let wP = function(PP) {
-      return PP[PP.NORMAL = 0] = "NORMAL", PP[PP.GLIDING = 1] = "GLIDING", PP[PP.FLOATING = 2] = "FLOATING", PP
+    Lt.DEFAULT, Lt.BOAT, Rt.SPEED, Lt.GLIDER, At.DIAMOND, Lt.BALLOON, bt.BLACK, Lt.SLEEPING, Ut.ROTATION_4, Lt.RIDING_MOB, Lt.CAR, Gt.MOONSTONE_MINING_DRILL, Lt.HOVERCRAFT;
+    let et = function(tt) {
+      return tt[tt.NORMAL = 0] = "NORMAL", tt[tt.GLIDING = 1] = "GLIDING", tt[tt.FLOATING = 2] = "FLOATING", tt
     }({})
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

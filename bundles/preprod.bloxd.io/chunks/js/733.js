@@ -1,19 +1,19 @@
 export const id = 733;
 export const ids = [733];
 export const modules = {
-  68435: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      passPixelShaderWGSL: () => SP
+  68597: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      lodPixelShader: () => bt
     });
-    var AP = RP(44399);
-    const fP = "passPixelShader",
-      sP = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
-    AP.c.ShadersStoreWGSL[fP] || (AP.c.ShadersStoreWGSL[fP] = sP);
-    const SP = {
-      name: fP,
-      shader: sP
+    var Lt = ht(44701);
+    const Rt = "lodPixelShader",
+      At = "precision highp float;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler2D textureSampler;uniform float lod;uniform vec2 texSize;uniform int gamma;void main(void)\n{ivec2 textureDimensions=textureSize(textureSampler,0);gl_FragColor=texelFetch(textureSampler,ivec2(vUV*vec2(textureDimensions)),int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
+    Lt.d.ShadersStore[Rt] || (Lt.d.ShadersStore[Rt] = At);
+    const bt = {
+      name: Rt,
+      shader: At
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

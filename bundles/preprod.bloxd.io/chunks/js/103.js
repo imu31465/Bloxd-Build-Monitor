@@ -1,234 +1,266 @@
 export const id = 103;
 export const ids = [103];
 export const modules = {
-  8832: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      AdinPlaySdkAdaptor: () => pP
+  9106: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      AdinPlaySdkAdaptor: () => Kt
     });
-    var AP = RP(1635),
-      fP = RP(1409),
-      sP = RP(900),
-      SP = RP(5129),
-      GP = RP(5133);
+    var Lt = ht(1608),
+      Rt = ht(1398),
+      At = ht(870),
+      bt = ht(5349),
+      Ut = ht(5354);
 
-    function lP(PP) {
-      let JP = 0;
-      PP("addEventListener", 2, ((PP, RP) => {
-        if (!RP) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
-        !1 === PP.gdprApplies && (0, SP.noteNoGdprChoiceComing)();
-        const AP = function(PP) {
-          const JP = "useractioncomplete" === PP.eventStatus || "tcloaded" === PP.eventStatus && !!PP.tcString;
-          return PP.gdprApplies && JP ? GP.d.every((JP => !0 === PP.purpose.consents[JP])) : null
-        }(PP);
-        if (null === AP) return;
-        const fP = ++JP;
-        if (!AP) return void(0, SP.updateAnalyticsConsent)(!1);
-        const sP = window.__tcfapi;
-        sP ? sP("getNonIABVendorConsents", 2, ((PP, RP) => {
-          var AP;
-          fP === JP && (0, SP.updateAnalyticsConsent)(RP && !0 === (null === (AP = PP.nonIabVendorConsents) || void 0 === AP ? void 0 : AP[5]))
+    function Gt(tt) {
+      let pt = 0;
+      tt("addEventListener", 2, ((tt, ht) => {
+        if (!ht) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === tt.gdprApplies && (0, bt.noteNoGdprChoiceComing)();
+        const Lt = function(tt) {
+          const pt = "useractioncomplete" === tt.eventStatus || "tcloaded" === tt.eventStatus && !!tt.tcString;
+          return tt.gdprApplies && pt ? Ut.b.every((pt => !0 === tt.purpose.consents[pt])) : null
+        }(tt);
+        if (null === Lt) return;
+        const Rt = ++pt;
+        if (!Lt) return void(0, bt.updateAnalyticsConsent)(!1);
+        const At = window.__tcfapi;
+        At ? At("getNonIABVendorConsents", 2, ((tt, ht) => {
+          var Lt;
+          Rt === pt && (0, bt.updateAnalyticsConsent)(ht && !0 === (null === (Lt = tt.nonIabVendorConsents) || void 0 === Lt ? void 0 : Lt[5]))
         })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
       }))
     }
-    var wP = RP(6720),
-      IP = RP(6722),
-      gP = RP(2133);
-    const jP = "data-preroll-unseen";
+    var et = ht(7023),
+      kt = ht(7030),
+      mt = ht(2141);
+    const Tt = "data-preroll-unseen";
 
-    function vP() {
-      const PP = document.getElementById(wP.g);
-      if (null === PP) return () => {};
-      let JP = !1,
-        RP = null;
-      const AP = () => {
-          if (JP) return;
-          ! function(PP) {
-            const JP = PP.ownerDocument.defaultView;
-            if (null === JP) return;
-            const RP = (PP, AP) => {
-              const fP = AP * (0, IP.g)(PP, JP),
-                sP = fP < IP.h;
-              sP !== PP.hasAttribute(jP) && (sP ? PP.setAttribute(jP, "") : PP.removeAttribute(jP));
-              for (const JP of PP.children) RP(JP, fP)
+    function Ot() {
+      const tt = document.getElementById(et.k);
+      if (null === tt) return () => {};
+      let pt = !1,
+        ht = null;
+      const Lt = () => {
+          if (pt) return;
+          ! function(tt) {
+            const pt = tt.ownerDocument.defaultView;
+            if (null === pt) return;
+            const ht = (tt, Lt) => {
+              const Rt = Lt * (0, kt.e)(tt, pt),
+                At = Rt < kt.f;
+              At !== tt.hasAttribute(Tt) && (At ? tt.setAttribute(Tt, "") : tt.removeAttribute(Tt));
+              for (const pt of tt.children) ht(pt, Rt)
             };
-            RP(PP, 1)
-          }(PP);
-          const fP = null !== PP.firstElementChild && function() {
-            if ((0, gP.h)()) return !0;
-            const PP = (0, gP.e)();
-            return null !== PP && performance.now() - PP.endedAt < 5e3
+            ht(tt, 1)
+          }(tt);
+          const Rt = null !== tt.firstElementChild && function() {
+            if ((0, mt.g)()) return !0;
+            const tt = (0, mt.c)();
+            return null !== tt && performance.now() - tt.endedAt < 5e3
           }();
-          fP && null === RP ? RP = setInterval(AP, 250) : fP || null === RP || (clearInterval(RP), RP = null)
+          Rt && null === ht ? ht = setInterval(Lt, 250) : Rt || null === ht || (clearInterval(ht), ht = null)
         },
-        fP = new MutationObserver(AP);
-      return fP.observe(PP, {
+        Rt = new MutationObserver(Lt);
+      return Rt.observe(tt, {
         subtree: !0,
         childList: !0,
         attributeFilter: ["style", "class"]
-      }), (0, gP.o)(AP), AP(), () => {
-        JP = !0, fP.disconnect(), null !== RP && clearInterval(RP)
+      }), (0, mt.n)(Lt), Lt(), () => {
+        pt = !0, Rt.disconnect(), null !== ht && clearInterval(ht)
       }
     }
-    const yP = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"],
-      zP = wP.j;
-    class pP extends AP.c {
+    const rt = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"],
+      ft = et.q;
+    class Kt extends Lt.c {
       constructor() {
-        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = yP, this.stopKeepingCleared = () => {}, this.reportsUnseenVideoAd = !0
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = rt, this.stopKeepingCleared = () => {}, this.reportsUnseenVideoAd = !0
       }
       static async setup() {
-        return (0, sP.canonicaliseZonesWhenIdle)(yP), (0, SP.setUpGtag)({
+        return (0, At.canonicaliseZonesWhenIdle)(rt), (0, bt.setUpGtag)({
             tcfCmp: !0
-          }), vP(), await (0, fP.b)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
+          }), Ot(), await (0, Rt.b)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
           function() {
-            if (window.__tcfapi) return void lP(window.__tcfapi);
-            let PP = 0;
-            const JP = window.setInterval((() => {
-              PP++;
-              const RP = window.__tcfapi;
-              RP ? (window.clearInterval(JP), lP(RP)) : PP >= 150 && window.clearInterval(JP)
+            if (window.__tcfapi) return void Gt(window.__tcfapi);
+            let tt = 0;
+            const pt = window.setInterval((() => {
+              tt++;
+              const ht = window.__tcfapi;
+              ht ? (window.clearInterval(pt), Gt(ht)) : tt >= 150 && window.clearInterval(pt)
             }), 200)
-          }(), new pP
+          }(), new Kt
       }
-      playRewarded(PP, JP) {
+      playRewarded(tt, pt) {
         if (this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer) {
           console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
-          const RP = "video_reward";
+          const ht = "video_reward";
           window.aiptag.cmd.player.push((function() {
             window.aiptag.adplayer.startPreRoll({
-              alias: RP
+              alias: ht
             })
-          })), window.adStartSoPause(PP, {
-            onFailCb: JP
+          })), window.adStartSoPause(tt, {
+            onFailCb: pt
           })
-        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), JP()
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), pt()
       }
-      playVideoAd(PP, JP) {
-        this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (JP ? ` (alias: ${JP})` : "")), window.aiptag.cmd.player.push((function() {
+      playVideoAd(tt, pt) {
+        this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (pt ? ` (alias: ${pt})` : "")), window.aiptag.cmd.player.push((function() {
           window.aiptag.adplayer.startPreRoll({
-            alias: JP
+            alias: pt
           })
-        })), window.adStartSoPause(PP)) : (PP(), console.error("AIP ad lib not loaded, no ad playing"))
+        })), window.adStartSoPause(tt)) : (tt(), console.error("AIP ad lib not loaded, no ad playing"))
       }
-      whenVideoAdShows(PP) {
-        return (0, wP.e)(PP)
+      whenVideoAdShows(tt) {
+        return (0, et.e)(tt)
       }
       isVideoAdLayerShowing() {
-        const PP = document.getElementById(wP.g);
-        return null !== PP && PP.childElementCount > 0 && "none" !== getComputedStyle(PP).display
+        const tt = document.getElementById(et.k);
+        return null !== tt && tt.childElementCount > 0 && "none" !== getComputedStyle(tt).display
       }
       clearUnseenVideoAd() {
-        const PP = document.getElementById(wP.g);
-        if (null === PP) return;
-        const JP = () => {
-          null !== PP.firstChild && PP.replaceChildren(), "none" !== PP.style.display && (PP.style.display = "none")
+        const tt = document.getElementById(et.k);
+        if (null === tt) return;
+        const pt = () => {
+          null !== tt.firstChild && tt.replaceChildren(), "none" !== tt.style.display && (tt.style.display = "none")
         };
-        JP(), this.stopKeepingCleared();
-        const RP = new MutationObserver(JP);
-        RP.observe(PP, {
+        pt(), this.stopKeepingCleared();
+        const ht = new MutationObserver(pt);
+        ht.observe(tt, {
           childList: !0,
           attributeFilter: ["style"]
         });
-        const AP = setTimeout((() => {
+        const Lt = setTimeout((() => {
           this.stopKeepingCleared()
-        }), zP);
+        }), ft);
         this.stopKeepingCleared = () => {
-          RP.disconnect(), clearTimeout(AP), this.stopKeepingCleared = () => {}
+          ht.disconnect(), clearTimeout(Lt), this.stopKeepingCleared = () => {}
         }
       }
       willRequestBanner() {
         return "undefined" !== typeof window.aiptag.adplayer
       }
-      renderBanner(PP) {
+      renderBanner(tt) {
         if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
         const {
-          divId: JP,
-          alias: RP
-        } = PP;
+          divId: pt,
+          alias: ht
+        } = tt;
         window.aiptag.cmd.display.push((function() {
           window.aipDisplayTag.display({
-            adUnitName: JP,
-            alias: RP
+            adUnitName: pt,
+            alias: ht
           })
-        })), console.log("AD: Requested aip banner", document.getElementById(PP.divId), RP ? `(alias: ${RP})` : "")
+        })), console.log("AD: Requested aip banner", document.getElementById(tt.divId), ht ? `(alias: ${ht})` : "")
       }
-      clearBanner(PP) {
+      clearBanner(tt) {
         "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.destroy(PP.divId)
-        })), console.log(`AD: Clearing aip banner ad ${PP.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
+          window.aipDisplayTag.destroy(tt.divId)
+        })), console.log(`AD: Clearing aip banner ad ${tt.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
       }
-      setBannerAutoRefreshEnabled(PP, JP) {
+      setBannerAutoRefreshEnabled(tt, pt) {
         window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.setAutoRefresh(PP.divId, JP)
+          window.aipDisplayTag.setAutoRefresh(tt.divId, pt)
         }))
       }
       newPageSession() {
         console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
-          window.__VM.push((function(PP, JP) {
-            JP.Instances.pageManager.newPageSession(!1)
+          window.__VM.push((function(tt, pt) {
+            pt.Instances.pageManager.newPageSession(!1)
           }))
         }))
       }
     }
   },
-  6720: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => pP,
-      g: () => fP,
-      j: () => vP
+  7023: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => ot,
+      g: () => mt,
+      k: () => Rt,
+      m: () => Tt,
+      q: () => Kt
     });
-    var AP = RP(6722);
-    const fP = "preroll",
-      sP = "PrerollWaiting",
-      SP = 1e4,
-      GP = /click the play icon/i,
-      lP = 200;
-    let wP = 0;
+    var Lt = ht(7030);
+    const Rt = "preroll",
+      At = "PrerollWaiting",
+      bt = 1e4,
+      Ut = /click the play icon/i,
+      Gt = 200;
+    let et = 0,
+      kt = null;
 
-    function IP(PP) {
-      const JP = [...PP.querySelectorAll("video")];
-      for (const RP of PP.querySelectorAll("iframe")) {
-        let PP = null;
-        try {
-          PP = RP.contentDocument
-        } catch {}
-        null !== PP && JP.push(...IP(PP))
+    function mt() {
+      return {
+        waiting: et > 0,
+        newest: kt
       }
-      return JP
     }
 
-    function gP(PP) {
-      return PP.clientWidth > 1 && PP.clientHeight > 1
+    function Tt() {
+      const tt = document.getElementById(Rt);
+      return null === tt ? null : Ot(tt).filter(rt).map((tt => ({
+        width: tt.clientWidth,
+        height: tt.clientHeight,
+        state: tt.ended ? "ended" : ft(tt) ? "playing" : "paused",
+        playedS: tt.currentTime
+      })))
     }
 
-    function jP(PP) {
-      return !PP.paused && PP.currentTime > 0
+    function Ot(tt) {
+      const pt = [...tt.querySelectorAll("video")];
+      for (const ht of tt.querySelectorAll("iframe")) {
+        let tt = null;
+        try {
+          tt = ht.contentDocument
+        } catch {}
+        null !== tt && pt.push(...Ot(tt))
+      }
+      return pt
     }
-    const vP = 6e4,
-      yP = 1e3,
-      zP = 5e3;
 
-    function pP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SP,
-        RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : vP;
-      const pP = document.getElementById(fP);
-      if (null === pP) return PP(!0), () => {};
-      let xP = !1;
-      const LP = () => {
-        xP || (xP = !0, clearTimeout(kP), wP--, 0 === wP && pP.classList.remove(sP))
+    function rt(tt) {
+      return tt.clientWidth > 1 && tt.clientHeight > 1
+    }
+
+    function ft(tt) {
+      return !tt.paused && tt.currentTime > 0
+    }
+    const Kt = 6e4,
+      it = 1e3,
+      qt = 5e3;
+
+    function ot(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bt,
+        ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Kt;
+      const mt = document.getElementById(Rt);
+      if (null === mt) return tt(!0), () => {};
+      const Tt = {
+        opened: null,
+        shown: null
       };
-      let HP = !1;
-      const ZP = JP => {
-          if (!HP) {
-            HP = !0, clearInterval(OP), clearTimeout(qP), mP.disconnect(), TP.clear();
-            for (const PP of oP) PP.removeEventListener("resize", XP);
-            window.removeEventListener("orientationchange", XP), YP.abort(), LP(), JP && PP(!0)
-          }
+      kt = Tt;
+      let ot = !1;
+      const It = tt => {
+        ot || (ot = !0, Tt.opened = {
+          why: tt,
+          at: performance.now()
+        }, clearTimeout(Zt), et--, 0 === et && mt.classList.remove(At))
+      };
+      let Qt = !1;
+      const Yt = pt => {
+          if (Qt) return;
+          Qt = !0, clearInterval(Wt), clearTimeout(yt), dt.disconnect(), Mt.clear();
+          for (const tt of gt) tt.removeEventListener("resize", Pt);
+          window.removeEventListener("orientationchange", Pt), lt.abort();
+          const ht = ot;
+          It(pt), "ended" !== pt && (ht && (Tt.shown = {
+            why: pt,
+            at: performance.now()
+          }), tt(!0))
         },
-        nP = new WeakSet,
-        DP = new WeakSet,
-        TP = new Set,
-        hP = PP => {
-          mP.observe(PP, {
+        Bt = new WeakSet,
+        Dt = new WeakSet,
+        Mt = new Set,
+        Ct = tt => {
+          dt.observe(tt, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -236,107 +268,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        aP = new WeakSet,
-        YP = new AbortController,
-        iP = PP => {
-          if (HP) return;
-          aP.has(PP) || (aP.add(PP), PP.addEventListener("load", (() => {
-            iP(PP)
+        jt = new WeakSet,
+        lt = new AbortController,
+        Xt = tt => {
+          if (Qt) return;
+          jt.has(tt) || (jt.add(tt), tt.addEventListener("load", (() => {
+            Xt(tt)
           }), {
-            signal: YP.signal
+            signal: lt.signal
           }));
-          let JP = null;
+          let pt = null;
           try {
-            JP = PP.contentDocument
+            pt = tt.contentDocument
           } catch {}
-          if (null !== JP && !TP.has(JP)) {
-            TP.add(JP), hP(JP);
-            for (const PP of JP.querySelectorAll("iframe")) iP(PP)
+          if (null !== pt && !Mt.has(pt)) {
+            Mt.add(pt), Ct(pt);
+            for (const tt of pt.querySelectorAll("iframe")) Xt(tt)
           }
         },
-        WP = PP => {
-          let JP = !1;
-          for (const fP of PP) {
-            var RP;
-            "characterData" === fP.type && GP.test(null !== (RP = fP.target.textContent) && void 0 !== RP ? RP : "") && (JP = !0), "attributes" === fP.type && (null === fP.oldValue || fP.target.hasAttribute("autoplay") || nP.add(fP.target));
-            for (const PP of fP.addedNodes) {
-              var AP;
-              if (GP.test(null !== (AP = PP.textContent) && void 0 !== AP ? AP : "") && (JP = !0), "IFRAME" === PP.nodeName) iP(PP);
-              else if (PP.nodeType === Node.ELEMENT_NODE)
-                for (const JP of PP.querySelectorAll("iframe")) iP(JP)
+        st = tt => {
+          let pt = !1;
+          for (const Rt of tt) {
+            var ht;
+            "characterData" === Rt.type && Ut.test(null !== (ht = Rt.target.textContent) && void 0 !== ht ? ht : "") && (pt = !0), "attributes" === Rt.type && (null === Rt.oldValue || Rt.target.hasAttribute("autoplay") || Bt.add(Rt.target));
+            for (const tt of Rt.addedNodes) {
+              var Lt;
+              if (Ut.test(null !== (Lt = tt.textContent) && void 0 !== Lt ? Lt : "") && (pt = !0), "IFRAME" === tt.nodeName) Xt(tt);
+              else if (tt.nodeType === Node.ELEMENT_NODE)
+                for (const pt of tt.querySelectorAll("iframe")) Xt(pt)
             }
           }
-          JP && ZP(!0)
+          pt && Yt("clickToPlay")
         },
-        mP = new MutationObserver(WP);
-      hP(pP);
-      for (const AP of pP.querySelectorAll("iframe")) iP(AP);
-      wP++, pP.classList.add(sP);
-      const OP = setInterval((() => {
-        if (WP(mP.takeRecords()), !HP) {
-          for (const PP of pP.querySelectorAll("iframe")) iP(PP);
-          if ((0, AP.e)(pP)) ZP(!0);
+        dt = new MutationObserver(st);
+      Ct(mt);
+      for (const Lt of mt.querySelectorAll("iframe")) Xt(Lt);
+      et++, mt.classList.add(At);
+      const Wt = setInterval((() => {
+        if (st(dt.takeRecords()), !Qt) {
+          for (const tt of mt.querySelectorAll("iframe")) Xt(tt);
+          if ((0, Lt.d)(mt)) Yt("frame");
           else
-            for (const PP of IP(pP))
-              if (PP.autoplay ? DP.add(PP) : DP.has(PP) && nP.add(PP), gP(PP) && (jP(PP) || nP.has(PP) && !PP.autoplay)) return void ZP(!0)
+            for (const tt of Ot(mt))
+              if (tt.autoplay ? Dt.add(tt) : Dt.has(tt) && Bt.add(tt), rt(tt) && (ft(tt) || Bt.has(tt) && !tt.autoplay)) return void Yt("video")
         }
-      }), lP);
-      let rP = -1 / 0;
-      const XP = () => {
-          rP = Date.now()
+      }), Gt);
+      let ut = -1 / 0;
+      const Pt = () => {
+          ut = Date.now()
         },
-        oP = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const AP of oP) AP.addEventListener("resize", XP);
-      window.addEventListener("orientationchange", XP);
-      const NP = Date.now(),
-        cP = NP + JP + zP,
-        FP = () => {
-          const JP = rP + yP - Date.now();
-          JP > 0 && Date.now() < cP ? kP = setTimeout(FP, Math.min(JP, cP - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-NP)/1e3}s, letting it take clicks`), LP(), PP(!1))
+        gt = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const Lt of gt) Lt.addEventListener("resize", Pt);
+      window.addEventListener("orientationchange", Pt);
+      const Ft = Date.now(),
+        nt = Ft + pt + qt,
+        vt = () => {
+          const pt = ut + it - Date.now();
+          pt > 0 && Date.now() < nt ? Zt = setTimeout(vt, Math.min(pt, nt - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-Ft)/1e3}s, letting it take clicks`), It("bound"), tt(!1))
         };
-      let kP = setTimeout(FP, JP);
-      const qP = setTimeout((() => {
-        ZP(!1)
-      }), Math.max(JP, RP));
+      let Zt = setTimeout(vt, pt);
+      const yt = setTimeout((() => {
+        Yt("ended")
+      }), Math.max(pt, ht));
       return () => {
-        ZP(!1)
+        Yt("ended")
       }
     }
   },
-  6722: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      g: () => sP,
-      h: () => AP
+  7030: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Ut,
+      e: () => At,
+      f: () => Lt
     });
-    const AP = .05,
-      fP = .25;
+    const Lt = .05,
+      Rt = .25;
 
-    function sP(PP, JP) {
-      const RP = Number.parseFloat(JP.getComputedStyle(PP).opacity);
-      return Number.isNaN(RP) ? 1 : RP
+    function At(tt, pt) {
+      const ht = Number.parseFloat(pt.getComputedStyle(tt).opacity);
+      return Number.isNaN(ht) ? 1 : ht
     }
 
-    function SP(PP, JP, RP) {
-      let AP = 1,
-        fP = PP;
-      for (; null !== fP;) AP *= sP(fP, RP), fP = fP === JP ? null : fP.parentElement;
-      return AP
+    function bt(tt, pt, ht) {
+      let Lt = 1,
+        Rt = tt;
+      for (; null !== Rt;) Lt *= At(Rt, ht), Rt = Rt === pt ? null : Rt.parentElement;
+      return Lt
     }
 
-    function GP(PP) {
-      const JP = PP.ownerDocument.defaultView;
-      if (null === JP) return !1;
-      const RP = JP.innerWidth * JP.innerHeight * fP;
-      for (const fP of PP.querySelectorAll("iframe")) {
-        var sP;
-        if (!(fP.clientWidth * fP.clientHeight < RP || !1 === (null === (sP = fP.checkVisibility) || void 0 === sP ? void 0 : sP.call(fP, {
+    function Ut(tt) {
+      const pt = tt.ownerDocument.defaultView;
+      if (null === pt) return !1;
+      const ht = pt.innerWidth * pt.innerHeight * Rt;
+      for (const Rt of tt.querySelectorAll("iframe")) {
+        var At;
+        if (!(Rt.clientWidth * Rt.clientHeight < ht || !1 === (null === (At = Rt.checkVisibility) || void 0 === At ? void 0 : At.call(Rt, {
             visibilityProperty: !0
-          }))) && SP(fP, PP, JP) >= AP) return !0
+          }))) && bt(Rt, tt, pt) >= Lt) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

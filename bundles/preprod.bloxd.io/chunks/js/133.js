@@ -1,255 +1,255 @@
 export const id = 133;
 export const ids = [133];
 export const modules = {
-  39887: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => lP
+  37125: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Gt
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(71),
-      SP = RP(6228),
-      GP = RP(1536);
+    var Lt = ht(1330),
+      Rt = ht.n(Lt),
+      At = ht(64),
+      bt = ht(6501),
+      Ut = ht(1504);
 
-    function lP(PP) {
+    function Gt(tt) {
       let {
-        locked: JP,
-        children: RP
-      } = PP;
-      const AP = (0, sP.useRef)(null),
-        lP = (0, SP.g)(AP, "y");
-      return (0, GP.jsx)("div", {
-        ref: AP,
-        className: fP()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: lP.before,
-          CreateCustomLobbyBodyMoreBelow: lP.after
+        locked: pt,
+        children: ht
+      } = tt;
+      const Lt = (0, At.useRef)(null),
+        Gt = (0, bt.e)(Lt, "y");
+      return (0, Ut.jsx)("div", {
+        ref: Lt,
+        className: Rt()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: Gt.before,
+          CreateCustomLobbyBodyMoreBelow: Gt.after
         }),
-        "data-pad-ignore": JP || void 0,
-        children: RP
+        "data-pad-ignore": pt || void 0,
+        children: ht
       })
     }
   },
-  40127: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      showFirstWorldSetupV2Popup: () => zP
+  40412: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      showFirstWorldSetupV2Popup: () => ft
     });
-    RP(6995), RP(39876);
-    var AP = RP(6269),
-      fP = RP(71),
-      sP = RP(6233),
-      SP = RP(1442),
-      GP = RP(1658),
-      lP = RP(39887),
-      wP = RP(7003),
-      IP = RP(1784),
-      gP = RP(2753),
-      jP = RP(39885),
-      vP = RP(6264),
-      yP = RP(1536);
+    ht(7269), ht(37111);
+    var Lt = ht(6550),
+      Rt = ht(64),
+      At = ht(2755),
+      bt = ht(1418),
+      Ut = ht(1631),
+      Gt = ht(37125),
+      et = ht(7274),
+      kt = ht(1762),
+      mt = ht(2680),
+      Tt = ht(37123),
+      Ot = ht(6545),
+      rt = ht(1504);
 
-    function zP(PP) {
-      const JP = {
+    function ft(tt) {
+      const pt = {
         requested: !1,
         closed: !1
       };
-      GP.NotificationProvider.showCustomPopup({
-        body: RP => (0, yP.jsx)(pP, {
-          flow: JP,
-          close: RP,
-          ...PP
+      Ut.NotificationProvider.showCustomPopup({
+        body: ht => (0, rt.jsx)(Kt, {
+          flow: pt,
+          close: ht,
+          ...tt
         }),
         middleScreenPopupClassName: "CreateCustomLobbyPopup",
         onClose: () => {
-          JP.closed = !0, JP.requested || (0, vP.o)("none")
+          pt.closed = !0, pt.requested || (0, Ot.h)("none")
         }
       })
     }
 
-    function pP(PP) {
+    function Kt(tt) {
       let {
-        flow: JP,
-        close: RP,
-        onCreating: GP,
-        onCreated: zP,
-        onFailedClosed: pP,
-        join: xP
-      } = PP;
+        flow: pt,
+        close: ht,
+        onCreating: Ut,
+        onCreated: ft,
+        onFailedClosed: Kt,
+        join: it
+      } = tt;
       const {
-        t: LP
-      } = (0, SP.A)(), [HP, ZP] = (0, fP.useState)(AP.t), [nP, DP] = (0, fP.useState)(!1), [TP, hP] = (0, fP.useState)(""), aP = (0, gP.d)();
-      (0, fP.useEffect)((() => {
-        (0, vP.v)()
+        t: qt
+      } = (0, bt.A)(), [ot, It] = (0, Rt.useState)(Lt.t), [Qt, Yt] = (0, Rt.useState)(!1), [Bt, Dt] = (0, Rt.useState)(""), Mt = (0, mt.d)();
+      (0, Rt.useEffect)((() => {
+        (0, Ot.p)()
       }), []);
-      const YP = PP => ({
-        isEnabled: () => HP.plugins[PP],
-        lD: JP => {
-          (0, vP.r)({
-            plugin: PP,
-            enabled: JP
-          }), ZP({
-            ...HP,
+      const Ct = tt => ({
+        isEnabled: () => ot.plugins[tt],
+        RD: pt => {
+          (0, Ot.l)({
+            plugin: tt,
+            enabled: pt
+          }), It({
+            ...ot,
             plugins: {
-              ...HP.plugins,
-              [PP]: JP
+              ...ot.plugins,
+              [tt]: pt
             }
           })
         }
       });
-      return (0, yP.jsxs)("div", {
+      return (0, rt.jsxs)("div", {
         className: "CreateCustomLobby",
-        children: [(0, yP.jsx)("div", {
+        children: [(0, rt.jsx)("div", {
           className: "CreateCustomLobbyTitleContainer",
-          children: (0, yP.jsx)("div", {
+          children: (0, rt.jsx)("div", {
             className: "CreateCustomLobbyTitle",
-            children: LP("homePage:myWorld")
+            children: qt("homePage:myWorld")
           })
-        }), (0, yP.jsx)(lP.c, {
-          locked: nP,
-          children: (0, yP.jsxs)("div", {
+        }), (0, rt.jsx)(Gt.e, {
+          locked: Qt,
+          children: (0, rt.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [(0, yP.jsx)(jP.d, {
-              value: HP.defaultGamemode,
-              onChange: PP => {
-                (0, AP.w)(PP) && PP !== HP.defaultGamemode && ((0, vP.r)({
-                  defaultGamemode: PP
-                }), ZP({
-                  ...HP,
-                  defaultGamemode: PP
+            children: [(0, rt.jsx)(Tt.c, {
+              value: ot.defaultGamemode,
+              onChange: tt => {
+                (0, Lt.x)(tt) && tt !== ot.defaultGamemode && ((0, Ot.l)({
+                  defaultGamemode: tt
+                }), It({
+                  ...ot,
+                  defaultGamemode: tt
                 }))
               },
               showAll: !1,
-              disabled: nP
-            }), (0, yP.jsx)(jP.e, {
-              mapTypes: AP.j,
-              value: HP.mapType,
-              onChange: PP => {
-                (0, AP.z)(PP) && PP !== HP.mapType && ((0, vP.r)({
-                  mapType: PP
-                }), ZP({
-                  ...HP,
-                  mapType: PP
+              disabled: Qt
+            }), (0, rt.jsx)(Tt.e, {
+              mapTypes: Lt.h,
+              value: ot.mapType,
+              onChange: tt => {
+                (0, Lt.y)(tt) && tt !== ot.mapType && ((0, Ot.l)({
+                  mapType: tt
+                }), It({
+                  ...ot,
+                  mapType: tt
                 }))
               },
               showAll: !1,
-              disabled: nP
-            }), (0, yP.jsx)(wP.d, {
+              disabled: Qt
+            }), (0, rt.jsx)(et.b, {
               callbacks: {
-                dayNight: YP("dayNight"),
-                fallDamage: YP("fallDamage"),
-                survivalGuns: YP("survivalGuns")
+                dayNight: Ct("dayNight"),
+                fallDamage: Ct("fallDamage"),
+                survivalGuns: Ct("survivalGuns")
               },
-              disabled: nP,
+              disabled: Qt,
               advancedMode: !1
             })]
           })
-        }), (0, yP.jsxs)("div", {
+        }), (0, rt.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, yP.jsx)(IP.j, {
+          children: [(0, rt.jsx)(kt.m, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: nP,
+            loading: Qt,
             onClick: () => {
-              JP.requested = !0, DP(!0), GP(!0), hP(""), (0, vP.t)(HP), sP.e.createPersonalWorld(HP).then((PP => {
-                GP(!1);
-                const AP = zP(PP);
-                !JP.closed && aP.current ? (RP(), xP(PP)) : AP || (0, vP.o)("jg")
-              }), (PP => {
-                if (console.error("Failed to create personal world:", PP), GP(!1), JP.requested = !1, JP.closed || !aP.current) return (0, vP.o)("none"), void pP(PP);
-                hP(PP.message), DP(!1)
+              pt.requested = !0, Yt(!0), Ut(!0), Dt(""), (0, Ot.m)(ot), At.c.createPersonalWorld(ot).then((tt => {
+                Ut(!1);
+                const Lt = ft(tt);
+                !pt.closed && Mt.current ? (ht(), it(tt)) : Lt || (0, Ot.h)("km")
+              }), (tt => {
+                if (console.error("Failed to create personal world:", tt), Ut(!1), pt.requested = !1, pt.closed || !Mt.current) return (0, Ot.h)("none"), void Kt(tt);
+                Dt(tt.message), Yt(!1)
               }))
             },
-            children: LP("general:play")
-          }), TP && (0, yP.jsx)("div", {
+            children: qt("general:play")
+          }), Bt && (0, rt.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: TP
+            children: Bt
           })]
         })]
       })
     }
   },
-  7003: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => wP
+  7274: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => et
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(6269),
-      SP = RP(1442),
-      GP = RP(1536);
-    const lP = [...sP.k, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var Lt = ht(1330),
+      Rt = ht.n(Lt),
+      At = ht(6550),
+      bt = ht(1418),
+      Ut = ht(1504);
+    const Gt = [...At.j, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function wP(PP) {
+    function et(tt) {
       const {
-        disabled: JP,
-        hideWrapper: RP
-      } = PP, {
-        t: AP
-      } = (0, SP.A)(), wP = PP.advancedMode ? lP.map((JP => [JP, PP.callbacks[JP]])) : sP.k.map((JP => [JP, PP.callbacks[JP]])), gP = (0, GP.jsx)("div", {
-        className: fP()("PluginsGrid", {
-          SectionBody: !RP
+        disabled: pt,
+        hideWrapper: ht
+      } = tt, {
+        t: Lt
+      } = (0, bt.A)(), et = tt.advancedMode ? Gt.map((pt => [pt, tt.callbacks[pt]])) : At.j.map((pt => [pt, tt.callbacks[pt]])), mt = (0, Ut.jsx)("div", {
+        className: Rt()("PluginsGrid", {
+          SectionBody: !ht
         }),
-        children: wP.map((PP => {
-          let [RP, AP] = PP;
-          return (0, GP.jsx)(IP, {
-            plugin: RP,
-            callbacks: AP,
-            disabled: JP
-          }, RP)
+        children: et.map((tt => {
+          let [ht, Lt] = tt;
+          return (0, Ut.jsx)(kt, {
+            plugin: ht,
+            callbacks: Lt,
+            disabled: pt
+          }, ht)
         }))
       });
-      return RP ? gP : (0, GP.jsxs)("div", {
+      return ht ? mt : (0, Ut.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, GP.jsx)("div", {
+        children: [(0, Ut.jsx)("div", {
           className: "SectionTitle",
-          children: AP("worldBuilder:pluginsSection")
-        }), gP]
+          children: Lt("worldBuilder:pluginsSection")
+        }), mt]
       })
     }
 
-    function IP(PP) {
+    function kt(tt) {
       let {
-        plugin: JP,
+        plugin: pt,
         callbacks: {
-          isEnabled: RP,
-          lD: AP
+          isEnabled: ht,
+          RD: Lt
         },
-        disabled: sP
-      } = PP;
+        disabled: At
+      } = tt;
       const {
-        t: lP
-      } = (0, SP.A)(), wP = RP();
-      return (0, GP.jsxs)("div", {
-        className: fP()("PluginCard", {
-          PluginCardEnabled: wP,
-          PluginCardDisabledForm: sP
+        t: Gt
+      } = (0, bt.A)(), et = ht();
+      return (0, Ut.jsxs)("div", {
+        className: Rt()("PluginCard", {
+          PluginCardEnabled: et,
+          PluginCardDisabledForm: At
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": sP || void 0,
+        "aria-disabled": At || void 0,
         onClick: () => {
-          sP || AP(!wP)
+          At || Lt(!et)
         },
-        children: [(0, GP.jsx)("div", {
+        children: [(0, Ut.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, GP.jsx)("img", {
-            src: `/textures/games/classic/customGames/${JP}.png`,
-            alt: JP
+          children: (0, Ut.jsx)("img", {
+            src: `/textures/games/classic/customGames/${pt}.png`,
+            alt: pt
           })
-        }), (0, GP.jsxs)("div", {
+        }), (0, Ut.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, GP.jsx)("div", {
+          children: [(0, Ut.jsx)("div", {
             className: "PluginCardTitle",
-            children: lP(gP[JP])
-          }), (0, GP.jsx)("div", {
+            children: Gt(mt[pt])
+          }), (0, Ut.jsx)("div", {
             className: "PluginCardDescription",
-            children: lP(jP[JP])
+            children: Gt(Tt[pt])
           })]
-        }), (0, GP.jsx)("span", {
+        }), (0, Ut.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: lP(wP ? "general:on" : "general:off")
+          children: Gt(et ? "general:on" : "general:off")
         })]
       })
     }
-    const gP = {
+    const mt = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -258,7 +258,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      jP = {
+      Tt = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -268,97 +268,97 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  39885: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => wP,
-      e: () => IP
+  37123: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => et,
+      e: () => kt
     });
-    RP(71);
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(6269),
-      SP = RP(445),
-      GP = RP(1442),
-      lP = RP(1536);
+    ht(64);
+    var Lt = ht(1330),
+      Rt = ht.n(Lt),
+      At = ht(6550),
+      bt = ht(424),
+      Ut = ht(1418),
+      Gt = ht(1504);
 
-    function wP(PP) {
+    function et(tt) {
       let {
-        value: JP,
-        onChange: RP,
-        showAll: AP,
-        disabled: wP = !1
-      } = PP;
+        value: pt,
+        onChange: ht,
+        showAll: Lt,
+        disabled: et = !1
+      } = tt;
       const {
-        t: IP
-      } = (0, GP.A)();
-      return (0, lP.jsxs)("div", {
-        className: fP()("BloxdForm GamemodeForm", {
-          BasicOptions: !AP
+        t: kt
+      } = (0, Ut.A)();
+      return (0, Gt.jsxs)("div", {
+        className: Rt()("BloxdForm GamemodeForm", {
+          BasicOptions: !Lt
         }),
-        children: [(0, lP.jsx)("div", {
+        children: [(0, Gt.jsx)("div", {
           className: "SectionTitle",
-          children: IP("classic:defaultGamemode")
-        }), (0, lP.jsx)("div", {
+          children: kt("classic:defaultGamemode")
+        }), (0, Gt.jsx)("div", {
           className: "SectionBody",
-          children: sP.E.map((PP => AP || (0, sP.w)(PP) ? (0, lP.jsx)("button", {
+          children: At.F.map((tt => Lt || (0, At.x)(tt) ? (0, Gt.jsx)("button", {
             type: "button",
-            className: fP()("WorldGamemode", {
-              Selected: JP === PP
+            className: Rt()("WorldGamemode", {
+              Selected: pt === tt
             }),
-            disabled: wP,
+            disabled: et,
             onClick: () => {
-              RP(PP)
+              ht(tt)
             },
             style: {
-              "--background-image": `url(${SP.z[PP]})`
+              "--background-image": `url(${bt.x[tt]})`
             },
-            children: SP.w[PP]
-          }, PP) : null))
+            children: bt.u[tt]
+          }, tt) : null))
         })]
       })
     }
 
-    function IP(PP) {
+    function kt(tt) {
       let {
-        mapTypes: JP,
-        value: RP,
-        onChange: AP,
-        showAll: wP,
-        disabled: IP = !1,
-        children: gP
-      } = PP;
+        mapTypes: pt,
+        value: ht,
+        onChange: Lt,
+        showAll: et,
+        disabled: kt = !1,
+        children: mt
+      } = tt;
       const {
-        t: jP
-      } = (0, GP.A)();
-      return (0, lP.jsxs)("div", {
-        className: fP()("BloxdForm MapTypeForm", {
-          BasicOptions: !wP
+        t: Tt
+      } = (0, Ut.A)();
+      return (0, Gt.jsxs)("div", {
+        className: Rt()("BloxdForm MapTypeForm", {
+          BasicOptions: !et
         }),
-        children: [(0, lP.jsx)("div", {
+        children: [(0, Gt.jsx)("div", {
           className: "SectionTitle",
-          children: jP("customLobby:mapType")
-        }), (0, lP.jsx)("div", {
+          children: Tt("customLobby:mapType")
+        }), (0, Gt.jsx)("div", {
           className: "SectionBody",
-          children: JP.map((PP => wP || (0, sP.z)(PP) ? (0, lP.jsx)("button", {
+          children: pt.map((tt => et || (0, At.y)(tt) ? (0, Gt.jsx)("button", {
             type: "button",
-            className: fP()("MapType", {
-              Selected: RP === PP
+            className: Rt()("MapType", {
+              Selected: ht === tt
             }),
-            disabled: IP,
+            disabled: kt,
             onClick: () => {
-              AP(PP)
+              Lt(tt)
             },
             style: {
-              "--background-image": `url(${SP.p[PP]})`
+              "--background-image": `url(${bt.n[tt]})`
             },
-            children: SP.l[PP]
-          }, PP) : null))
-        }), gP]
+            children: bt.k[tt]
+          }, tt) : null))
+        }), mt]
       })
     }
   },
-  6995: () => {},
-  39876: () => {}
+  7269: () => {},
+  37111: () => {}
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,167 +1,183 @@
 export const id = 150;
 export const ids = [150];
 export const modules = {
-  40332: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => lP,
-      f: () => GP,
-      g: () => SP
+  37245: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Gt,
+      f: () => Tt,
+      j: () => kt,
+      m: () => Ut,
+      q: () => mt,
+      r: () => bt
     });
-    var AP = RP(2160);
-    let fP = !1;
-    const sP = [];
+    var Lt = ht(2169);
+    let Rt = !1;
+    const At = [];
 
-    function SP(PP) {
-      if (PP !== fP) {
-        fP = PP;
-        for (const PP of sP) PP()
+    function bt(tt) {
+      if (tt !== Rt) {
+        Rt = tt;
+        for (const tt of At) tt()
       }
     }
 
-    function GP(PP) {
-      sP.push(PP)
+    function Ut(tt) {
+      At.push(tt)
     }
 
-    function lP() {
-      let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return fP || (0, AP.isTextEntry)(PP)
+    function Gt() {
+      return Rt
+    }
+    const et = [];
+
+    function kt() {
+      for (const tt of et) tt()
+    }
+
+    function mt(tt) {
+      et.push(tt)
+    }
+
+    function Tt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return Rt || (0, Lt.isTextEntry)(tt)
     }
   },
-  11085: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => SP,
-      f: () => sP
+  11358: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => bt,
+      c: () => At
     });
-    var AP = RP(2383);
-    const fP = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      sP = PP => "string" === typeof PP.icon && "" !== PP.icon && "string" === typeof PP.keycode && fP.test(PP.keycode),
-      SP = PP => "Space" === PP ? "_" : AP.d[PP]
+    var Lt = ht(2370);
+    const Rt = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      At = tt => "string" === typeof tt.icon && "" !== tt.icon && "string" === typeof tt.keycode && Rt.test(tt.keycode),
+      bt = tt => "Space" === tt ? "_" : Lt.g[tt]
   },
-  40203: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP,
-      h: () => SP,
-      k: () => GP
+  40530: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At,
+      e: () => bt,
+      h: () => Ut
     });
-    let AP = !1;
-    const fP = [];
+    let Lt = !1;
+    const Rt = [];
 
-    function sP() {
-      return AP
+    function At() {
+      return Lt
     }
 
-    function SP(PP) {
-      if (AP === PP) return !1;
-      AP = PP;
-      for (const JP of fP) JP();
+    function bt(tt) {
+      if (Lt === tt) return !1;
+      Lt = tt;
+      for (const pt of Rt) pt();
       return !0
     }
 
-    function GP(PP) {
-      fP.push(PP)
+    function Ut(tt) {
+      Rt.push(tt)
     }
   },
-  44052: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  44353: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Lt
     });
-    class AP {
-      constructor(PP) {
-        this.events = PP, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+    class Lt {
+      constructor(tt) {
+        this.events = tt, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
       }
-      addSample(PP, JP) {
-        if (null === PP) return this.recent.length = 0, void this.endEpisode(JP);
-        if (this.sampleSum += PP, this.sampleCount++, this.recent.push(PP), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, PP), this.episode.sum += PP, this.episode.count++), this.recent.length < 5) return;
-        const RP = function(PP) {
-          let JP = 0;
-          for (const RP of PP) JP += RP;
-          return JP / PP.length
+      addSample(tt, pt) {
+        if (null === tt) return this.recent.length = 0, void this.endEpisode(pt);
+        if (this.sampleSum += tt, this.sampleCount++, this.recent.push(tt), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, tt), this.episode.sum += tt, this.episode.count++), this.recent.length < 5) return;
+        const ht = function(tt) {
+          let pt = 0;
+          for (const ht of tt) pt += ht;
+          return pt / tt.length
         }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? RP : Math.min(this.minWindowAvg, RP), null === this.episode && RP < 20 ? (this.episode = {
-          startedAtMs: JP - 5e3,
+        this.minWindowAvg = null === this.minWindowAvg ? ht : Math.min(this.minWindowAvg, ht), null === this.episode && ht < 20 ? (this.episode = {
+          startedAtMs: pt - 5e3,
           minFps: Math.min(...this.recent),
-          sum: 5 * RP,
+          sum: 5 * ht,
           count: 5
-        }, this.events.onEpisodeStarted(RP)) : null !== this.episode && RP >= 25 && this.endEpisode(JP)
+        }, this.events.onEpisodeStarted(ht)) : null !== this.episode && ht >= 25 && this.endEpisode(pt)
       }
-      endEpisode(PP) {
+      endEpisode(tt) {
         if (null === this.episode) return;
         const {
-          startedAtMs: JP,
-          minFps: RP,
-          sum: AP,
-          count: fP
+          startedAtMs: pt,
+          minFps: ht,
+          sum: Lt,
+          count: Rt
         } = this.episode;
         this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: JP,
-          durationMs: PP - JP,
-          minFps: sP(RP),
-          avgFps: sP(AP / fP)
+          startedAtMs: pt,
+          durationMs: tt - pt,
+          minFps: At(ht),
+          avgFps: At(Lt / Rt)
         })
       }
       getTags() {
         return null === this.minWindowAvg ? null : {
-          fps_min_bucket: fP(this.minWindowAvg),
-          fps_avg_bucket: fP(this.sampleSum / this.sampleCount)
+          fps_min_bucket: Rt(this.minWindowAvg),
+          fps_avg_bucket: Rt(this.sampleSum / this.sampleCount)
         }
       }
     }
 
-    function fP(PP) {
-      return PP < 15 ? "<15" : PP < 30 ? "15-30" : PP < 50 ? "30-50" : "50+"
+    function Rt(tt) {
+      return tt < 15 ? "<15" : tt < 30 ? "15-30" : tt < 50 ? "30-50" : "50+"
     }
 
-    function sP(PP) {
-      return Math.round(10 * PP) / 10
+    function At(tt) {
+      return Math.round(10 * tt) / 10
     }
   },
-  44033: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => fP
+  44333: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Rt
     });
-    var AP = RP(1559);
+    var Lt = ht(1534);
 
-    function fP(PP) {
-      if ("error" === PP.type) {
+    function Rt(tt) {
+      if ("error" === tt.type) {
         const {
-          error: JP,
-          filename: RP
-        } = PP;
-        return JP instanceof Error && (RP.startsWith(window.location.origin) || RP.startsWith("wasm://"))
+          error: pt,
+          filename: ht
+        } = tt;
+        return pt instanceof Error && (ht.startsWith(window.location.origin) || ht.startsWith("wasm://"))
       }
-      const JP = PP.reason;
-      if (JP instanceof Error) {
-        var RP;
-        const PP = `${JP.name}: ${JP.message}`;
-        return !(0, AP.s)(null !== (RP = JP.stack) && void 0 !== RP ? RP : "") && !(0, AP.m)(PP) && !(0, AP.p)(PP)
+      const pt = tt.reason;
+      if (pt instanceof Error) {
+        var ht;
+        const tt = `${pt.name}: ${pt.message}`;
+        return !(0, Lt.o)(null !== (ht = pt.stack) && void 0 !== ht ? ht : "") && !(0, Lt.k)(tt) && !(0, Lt.n)(tt)
       }
-      return "string" === typeof JP && !(0, AP.m)(JP)
+      return "string" === typeof pt && !(0, Lt.k)(pt)
     }
   },
-  44039: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => rP
+  44336: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => dt
     });
-    var AP = RP(16),
-      fP = RP(2437),
-      sP = RP(40203),
-      SP = RP(23),
-      GP = RP(1993),
-      lP = RP(43710),
-      wP = RP(40332),
-      IP = RP(11085),
-      gP = RP(2064),
-      jP = RP(40312),
-      vP = RP(3016),
-      yP = RP(44041),
-      zP = RP(2378),
-      pP = RP(36),
-      xP = RP(43972),
-      LP = RP(8600),
-      HP = RP(4920),
-      ZP = RP(2380);
-    const nP = [...Object.values(ZP.i).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      DP = {
+    var Lt = ht(22),
+      Rt = ht(2419),
+      At = ht(40530),
+      bt = ht(26),
+      Ut = ht(1982),
+      Gt = ht(44025),
+      et = ht(37245),
+      kt = ht(11358),
+      mt = ht(2071),
+      Tt = ht(40628),
+      Ot = ht(3028),
+      rt = ht(44344),
+      ft = ht(2363),
+      Kt = ht(39),
+      it = ht(44270),
+      qt = ht(8896),
+      ot = ht(5120),
+      It = ht(57);
+    const Qt = [...Object.values(It.i).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      Yt = {
         forward: "forward",
         backward: "backward",
         left: "left",
@@ -173,34 +189,34 @@ export const modules = {
         "alt-fire": "secondary",
         "mid-fire": "middle"
       };
-    const TP = [
+    const Bt = [
       [1, "Mouse1"],
       [4, "Mouse2"],
       [2, "Mouse3"],
       [8, "Mouse4"],
       [16, "Mouse5"]
     ];
-    class hP {
-      constructor(PP) {
-        this.source = PP, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(LP.d.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, PP.onBindingsChanged((() => {
+    class Dt {
+      constructor(tt) {
+        this.source = tt, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(qt.c.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, tt.onBindingsChanged((() => {
           this.keyTable = null
-        })), PP.onPlayStateChanged((() => {
+        })), tt.onPlayStateChanged((() => {
           this.playStateChanged()
         }))
       }
-      onKey(PP) {
-        return YP(this.keyListeners, PP)
+      onKey(tt) {
+        return Ct(this.keyListeners, tt)
       }
-      onUnboundKey(PP) {
-        return this.onKey(((JP, RP, AP, fP, sP, SP) => {
-          RP && fP && !AP && PP(JP, SP)
+      onUnboundKey(tt) {
+        return this.onKey(((pt, ht, Lt, Rt, At, bt) => {
+          ht && Rt && !Lt && tt(pt, bt)
         }))
       }
-      onActions(PP) {
-        return YP(this.actionsListeners, PP)
+      onActions(tt) {
+        return Ct(this.actionsListeners, tt)
       }
-      onPointerLock(PP) {
-        return YP(this.pointerLockListeners, PP)
+      onPointerLock(tt) {
+        return Ct(this.pointerLockListeners, tt)
       }
       getActionBits() {
         return this.actionBits
@@ -210,453 +226,453 @@ export const modules = {
       }
       isHeld() {
         if (0 !== this.actionBits) return !0;
-        const PP = this.source.now();
-        for (const [JP, RP] of this.pointersDown) {
-          if (PP - RP < HP.n) return !0;
-          this.pointersDown.delete(JP)
+        const tt = this.source.now();
+        for (const [pt, ht] of this.pointersDown) {
+          if (tt - ht < ot.i) return !0;
+          this.pointersDown.delete(pt)
         }
         return !1
       }
-      listen(PP, JP) {
-        this.doc = JP, this.typingTarget = JP.activeElement, this.typing = this.source.isTyping(JP.activeElement), this.pointerLocked = null !== JP.pointerLockElement;
-        const RP = {
+      listen(tt, pt) {
+        this.doc = pt, this.typingTarget = pt.activeElement, this.typing = this.source.isTyping(pt.activeElement), this.pointerLocked = null !== pt.pointerLockElement;
+        const ht = {
           capture: !0,
           passive: !0
         };
-        PP.addEventListener("keydown", (PP => {
-          this.updateTyping(aP(PP)), PP.isComposing || this.typing || this.keyDown(PP.code, PP.altKey || PP.ctrlKey || PP.metaKey)
-        }), RP), PP.addEventListener("keyup", (PP => {
-          this.typing || ("MetaLeft" === PP.code || "MetaRight" === PP.code ? this.releaseAll() : this.keyUp((0, LP.e)(PP.code)))
-        }), RP);
-        const AP = PP => {
-          if ("pointerdown" === PP.type ? this.pointersDown.set(PP.pointerId, this.source.now()) : "pointerup" === PP.type && this.pointersDown.delete(PP.pointerId), "mouse" === PP.pointerType && PP.isTrusted) {
-            const JP = ("pointerdown" === PP.type || 0 !== this.gameButtons) && this.source.isOnGame(aP(PP));
-            this.setMouseButtons(PP.buttons, PP.altKey || PP.ctrlKey || PP.metaKey, JP)
+        tt.addEventListener("keydown", (tt => {
+          this.updateTyping(Mt(tt)), tt.isComposing || this.typing || this.keyDown(tt.code, tt.altKey || tt.ctrlKey || tt.metaKey)
+        }), ht), tt.addEventListener("keyup", (tt => {
+          this.typing || ("MetaLeft" === tt.code || "MetaRight" === tt.code ? this.releaseAll() : this.keyUp((0, qt.e)(tt.code)))
+        }), ht);
+        const Lt = tt => {
+          if ("pointerdown" === tt.type ? this.pointersDown.set(tt.pointerId, this.source.now()) : "pointerup" === tt.type && this.pointersDown.delete(tt.pointerId), "mouse" === tt.pointerType && tt.isTrusted) {
+            const pt = ("pointerdown" === tt.type || 0 !== this.gameButtons) && this.source.isOnGame(Mt(tt));
+            this.setMouseButtons(tt.buttons, tt.altKey || tt.ctrlKey || tt.metaKey, pt)
           }
         };
-        PP.addEventListener("pointerdown", AP, RP), PP.addEventListener("pointermove", AP, RP), PP.addEventListener("pointerup", AP, RP), PP.addEventListener("pointercancel", (PP => {
-          this.pointersDown.delete(PP.pointerId)
-        }), RP), PP.addEventListener("focusin", (PP => {
-          this.updateTyping(aP(PP))
-        }), RP), PP.addEventListener("focusout", (PP => {
-          this.updateTyping(PP.relatedTarget)
-        }), RP), PP.addEventListener("blur", (JP => {
-          JP.target === PP && this.releaseAll()
-        }), RP), JP.addEventListener("visibilitychange", (() => {
-          JP.hidden && this.releaseAll()
-        })), JP.addEventListener("pointerlockchange", (() => {
-          const PP = null !== JP.pointerLockElement;
-          if (PP !== this.pointerLocked) {
-            this.pointerLocked = PP;
-            const JP = this.source.now();
-            for (const RP of this.pointerLockListeners) RP(PP, JP)
+        tt.addEventListener("pointerdown", Lt, ht), tt.addEventListener("pointermove", Lt, ht), tt.addEventListener("pointerup", Lt, ht), tt.addEventListener("pointercancel", (tt => {
+          this.pointersDown.delete(tt.pointerId)
+        }), ht), tt.addEventListener("focusin", (tt => {
+          this.updateTyping(Mt(tt))
+        }), ht), tt.addEventListener("focusout", (tt => {
+          this.updateTyping(tt.relatedTarget)
+        }), ht), tt.addEventListener("blur", (pt => {
+          pt.target === tt && this.releaseAll()
+        }), ht), pt.addEventListener("visibilitychange", (() => {
+          pt.hidden && this.releaseAll()
+        })), pt.addEventListener("pointerlockchange", (() => {
+          const tt = null !== pt.pointerLockElement;
+          if (tt !== this.pointerLocked) {
+            this.pointerLocked = tt;
+            const pt = this.source.now();
+            for (const ht of this.pointerLockListeners) ht(tt, pt)
           }
         }))
       }
-      keyDown(PP, JP) {
-        const RP = (0, LP.e)(PP);
-        if (0 === this.held[RP]) {
-          const PP = this.source.now();
-          this.press(RP, JP, PP) && this.updateActionBits(PP)
+      keyDown(tt, pt) {
+        const ht = (0, qt.e)(tt);
+        if (0 === this.held[ht]) {
+          const tt = this.source.now();
+          this.press(ht, pt, tt) && this.updateActionBits(tt)
         }
       }
-      keyUp(PP) {
-        const JP = this.source.now();
-        this.release(PP, JP) && this.updateActionBits(JP)
+      keyUp(tt) {
+        const pt = this.source.now();
+        this.release(tt, pt) && this.updateActionBits(pt)
       }
-      setMouseButtons(PP, JP, RP) {
-        const AP = PP ^ this.mouseButtons;
-        if (0 === AP) return;
-        const fP = AP & PP;
-        this.gameButtons = this.gameButtons & ~fP & PP | (RP ? fP : 0), this.mouseButtons = PP, this.mouseShortcut = JP;
-        for (const [sP, SP] of TP) 0 !== (AP & sP) && (0 === (PP & sP) ? this.keyUp((0, LP.e)(SP)) : !this.typing && this.source.isInPlay() && this.keyDown(SP, JP))
+      setMouseButtons(tt, pt, ht) {
+        const Lt = tt ^ this.mouseButtons;
+        if (0 === Lt) return;
+        const Rt = Lt & tt;
+        this.gameButtons = this.gameButtons & ~Rt & tt | (ht ? Rt : 0), this.mouseButtons = tt, this.mouseShortcut = pt;
+        for (const [At, bt] of Bt) 0 !== (Lt & At) && (0 === (tt & At) ? this.keyUp((0, qt.e)(bt)) : !this.typing && this.source.isInPlay() && this.keyDown(bt, pt))
       }
       reconcile() {
-        const PP = this.playStateChangedAtMs,
-          JP = this.typingTarget;
-        if (this.updateTyping(function(PP) {
-            return !1 === (null === PP || void 0 === PP ? void 0 : PP.isConnected)
-          }(JP) && null !== this.doc ? this.doc.activeElement : JP), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
-        const RP = Math.max(PP, this.lastRecordMs);
-        for (let AP = 0; AP < this.held.length; AP++) {
-          const PP = this.held[AP] - 1;
-          PP >= 0 && 0 === (2 & PP) && (this.held[AP] = 1 + (8 | PP))
+        const tt = this.playStateChangedAtMs,
+          pt = this.typingTarget;
+        if (this.updateTyping(function(tt) {
+            return !1 === (null === tt || void 0 === tt ? void 0 : tt.isConnected)
+          }(pt) && null !== this.doc ? this.doc.activeElement : pt), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
+        const ht = Math.max(tt, this.lastRecordMs);
+        for (let Lt = 0; Lt < this.held.length; Lt++) {
+          const tt = this.held[Lt] - 1;
+          tt >= 0 && 0 === (2 & tt) && (this.held[Lt] = 1 + (8 | tt))
         }
-        for (const [AP, fP] of TP) {
-          const PP = (0, LP.e)(fP);
-          0 !== (this.gameButtons & AP) && 0 === this.held[PP] && this.press(PP, this.mouseShortcut, RP)
+        for (const [Lt, Rt] of Bt) {
+          const tt = (0, qt.e)(Rt);
+          0 !== (this.gameButtons & Lt) && 0 === this.held[tt] && this.press(tt, this.mouseShortcut, ht)
         }
-        this.updateActionBits(RP)
+        this.updateActionBits(ht)
       }
       releaseAll() {
         this.pointersDown.clear();
-        const PP = this.source.now();
-        let JP = !1;
-        for (let RP = 0; this.heldCount > 0 && RP < this.held.length; RP++) JP = this.release(RP, PP) || JP;
-        this.mouseButtons = 0, this.gameButtons = 0, JP && this.updateActionBits(PP)
+        const tt = this.source.now();
+        let pt = !1;
+        for (let ht = 0; this.heldCount > 0 && ht < this.held.length; ht++) pt = this.release(ht, tt) || pt;
+        this.mouseButtons = 0, this.gameButtons = 0, pt && this.updateActionBits(tt)
       }
-      press(PP, JP, RP) {
-        const AP = this.source.isInPlay(),
-          fP = AP ? this.getKeyTable() : null,
-          sP = null === fP || JP || 1 === fP.bound[PP],
-          SP = null !== fP && 0 !== fP.actionBits[PP];
-        return this.held[PP] = 1 + (sP ? 1 : 0) + (AP ? 2 : 0) + (SP ? 4 : 0), this.heldCount++, this.emit(PP, !0, sP, AP, SP, RP), SP
+      press(tt, pt, ht) {
+        const Lt = this.source.isInPlay(),
+          Rt = Lt ? this.getKeyTable() : null,
+          At = null === Rt || pt || 1 === Rt.bound[tt],
+          bt = null !== Rt && 0 !== Rt.actionBits[tt];
+        return this.held[tt] = 1 + (At ? 1 : 0) + (Lt ? 2 : 0) + (bt ? 4 : 0), this.heldCount++, this.emit(tt, !0, At, Lt, bt, ht), bt
       }
       playStateChanged() {
         null === this.playStateChangedAtMs && setTimeout((() => {
           this.reconcile()
         }), 0), this.playStateChangedAtMs = this.source.now()
       }
-      release(PP, JP) {
-        const RP = this.held[PP];
-        return 0 !== RP && (this.held[PP] = 0, this.heldCount--, this.emit(PP, !1, 0 !== (RP - 1 & 1), 0 !== (RP - 1 & 2), 0 !== (RP - 1 & 4), JP), 0 !== (RP - 1 & 10))
+      release(tt, pt) {
+        const ht = this.held[tt];
+        return 0 !== ht && (this.held[tt] = 0, this.heldCount--, this.emit(tt, !1, 0 !== (ht - 1 & 1), 0 !== (ht - 1 & 2), 0 !== (ht - 1 & 4), pt), 0 !== (ht - 1 & 10))
       }
-      updateActionBits(PP) {
-        let JP = 0;
+      updateActionBits(tt) {
+        let pt = 0;
         if (this.heldCount > 0) {
-          const PP = this.getKeyTable().actionBits;
-          for (let RP = 0; RP < this.held.length; RP++) {
-            const AP = this.held[RP];
-            0 !== AP && 0 !== (AP - 1 & 10) && (JP |= PP[RP])
+          const tt = this.getKeyTable().actionBits;
+          for (let ht = 0; ht < this.held.length; ht++) {
+            const Lt = this.held[ht];
+            0 !== Lt && 0 !== (Lt - 1 & 10) && (pt |= tt[ht])
           }
         }
-        if (JP !== this.actionBits) {
-          this.actionBits = JP, this.lastRecordMs = Math.max(this.lastRecordMs, PP);
-          for (const RP of this.actionsListeners) RP(JP, PP)
+        if (pt !== this.actionBits) {
+          this.actionBits = pt, this.lastRecordMs = Math.max(this.lastRecordMs, tt);
+          for (const ht of this.actionsListeners) ht(pt, tt)
         }
       }
       getKeyTable() {
-        return this.keyTable ??= function(PP, JP) {
-          const RP = new Uint8Array(LP.d.length),
-            AP = new Uint16Array(LP.d.length);
-          RP[0] = 1;
-          for (const fP of nP) RP[(0, LP.e)(fP)] = 1;
-          for (const [fP, sP] of Object.entries(PP)) {
-            if (JP.has(fP)) continue;
-            const PP = DP[fP],
-              SP = void 0 === PP ? 0 : (0, LP.k)(PP);
-            for (const JP of sP) {
-              const PP = (0, LP.e)(JP);
-              RP[PP] = 1, 0 !== PP && (AP[PP] |= SP)
+        return this.keyTable ??= function(tt, pt) {
+          const ht = new Uint8Array(qt.c.length),
+            Lt = new Uint16Array(qt.c.length);
+          ht[0] = 1;
+          for (const Rt of Qt) ht[(0, qt.e)(Rt)] = 1;
+          for (const [Rt, At] of Object.entries(tt)) {
+            if (pt.has(Rt)) continue;
+            const tt = Yt[Rt],
+              bt = void 0 === tt ? 0 : (0, qt.i)(tt);
+            for (const pt of At) {
+              const tt = (0, qt.e)(pt);
+              ht[tt] = 1, 0 !== tt && (Lt[tt] |= bt)
             }
           }
           return {
-            bound: RP,
-            actionBits: AP
+            bound: ht,
+            actionBits: Lt
           }
         }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
       }
-      updateTyping(PP) {
-        this.typingTarget = PP, this.setTyping(this.source.isTyping(PP))
+      updateTyping(tt) {
+        this.typingTarget = tt, this.setTyping(this.source.isTyping(tt))
       }
-      setTyping(PP) {
-        PP && !this.typing ? (this.typing = !0, this.releaseAll()) : !PP && this.typing && this.playStateChanged(), this.typing = PP
+      setTyping(tt) {
+        tt && !this.typing ? (this.typing = !0, this.releaseAll()) : !tt && this.typing && this.playStateChanged(), this.typing = tt
       }
-      emit(PP, JP, RP, AP, fP, sP) {
-        const SP = LP.d[PP];
-        this.lastRecordMs = Math.max(this.lastRecordMs, sP);
-        for (const GP of this.keyListeners) GP(SP, JP, RP, AP, fP, sP)
+      emit(tt, pt, ht, Lt, Rt, At) {
+        const bt = qt.c[tt];
+        this.lastRecordMs = Math.max(this.lastRecordMs, At);
+        for (const Ut of this.keyListeners) Ut(bt, pt, ht, Lt, Rt, At)
       }
     }
 
-    function aP(PP) {
-      var JP;
-      return null !== (JP = PP.composedPath()[0]) && void 0 !== JP ? JP : PP.target
+    function Mt(tt) {
+      var pt;
+      return null !== (pt = tt.composedPath()[0]) && void 0 !== pt ? pt : tt.target
     }
 
-    function YP(PP, JP) {
-      return PP.push(JP), () => {
-        const RP = PP.indexOf(JP); - 1 !== RP && PP.splice(RP, 1)
+    function Ct(tt, pt) {
+      return tt.push(pt), () => {
+        const ht = tt.indexOf(pt); - 1 !== ht && tt.splice(ht, 1)
       }
     }
-    const iP = "replayInput",
-      WP = new Set([...zP.A, ...zP.j].filter((PP => "replayViewerOpen" !== PP && "toggleFreeCam" !== PP)));
-    let mP = null;
+    const jt = "replayInput",
+      lt = new Set([...ft.B, ...ft.k].filter((tt => "replayViewerOpen" !== tt && "toggleFreeCam" !== tt)));
+    let Xt = null;
 
-    function OP() {
-      var PP;
-      return (null !== (PP = fP.b.get("customButtons")) && void 0 !== PP ? PP : []).filter(IP.f).map((PP => PP.keycode))
+    function st() {
+      var tt;
+      return (null !== (tt = Rt.d.get("customButtons")) && void 0 !== tt ? tt : []).filter(kt.c).map((tt => tt.keycode))
     }
 
-    function rP() {
-      return null === mP && "0" !== String(pP.h.getItem(iP)) && (mP = new hP({
-        isInPlay: () => "inGame" === AP.e.get("gameState") && !(0, GP.n)() && !(0, sP.d)() && ! function() {
-          var PP, JP;
-          return !0 === (null === (PP = (0, vP.d)()) || void 0 === PP || null === (JP = PP.client) || void 0 === JP ? void 0 : JP.isReplayMode()) || (0, yP.e)()
+    function dt() {
+      return null === Xt && "0" !== String(Kt.g.getItem(jt)) && (Xt = new Dt({
+        isInPlay: () => "inGame" === Lt.b.get("gameState") && !(0, Ut.q)() && !(0, At.b)() && ! function() {
+          var tt, pt;
+          return !0 === (null === (tt = (0, Ot.b)()) || void 0 === tt || null === (pt = tt.client) || void 0 === pt ? void 0 : pt.isReplayMode()) || (0, rt.e)()
         }(),
-        isTyping: wP.e,
+        isTyping: et.f,
         getBindings: () => ({
-          ...zP.s,
-          customButtons: OP(),
-          pageKeys: (0, lP.d)()
+          ...ft.v,
+          customButtons: st(),
+          pageKeys: (0, Gt.e)()
         }),
-        ignoredActions: WP,
-        onBindingsChanged: PP => {
-          SP.m.subscribe("customBindingsChanged", PP), fP.b.subscribe("customButtons", PP), fP.b.subscribeReset(PP), (0, lP.h)(PP)
+        ignoredActions: lt,
+        onBindingsChanged: tt => {
+          bt.m.subscribe("customBindingsChanged", tt), Rt.d.subscribe("customButtons", tt), Rt.d.subscribeReset(tt), (0, Gt.i)(tt)
         },
-        onPlayStateChanged: PP => {
-          (0, wP.f)(PP), (0, sP.k)(PP), (0, GP.x)(PP), SP.m.subscribe("appManagerUpdated|gameState", PP)
+        onPlayStateChanged: tt => {
+          (0, et.m)(tt), (0, At.h)(tt), (0, Ut.z)(tt), bt.m.subscribe("appManagerUpdated|gameState", tt)
         },
-        isOnGame: PP => PP instanceof Element && (0, gP.p)(PP) && !(0, jP.i)(PP),
-        now: xP.e
-      }), mP.listen(window, document)), mP
+        isOnGame: tt => tt instanceof Element && (0, mt.l)(tt) && !(0, Tt.h)(tt),
+        now: it.b
+      }), Xt.listen(window, document)), Xt
     }
   },
-  40312: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => SP,
-      d: () => zP,
-      h: () => fP,
-      i: () => GP,
-      m: () => wP,
-      o: () => jP
+  40628: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt,
+      d: () => ft,
+      g: () => Rt,
+      h: () => Ut,
+      l: () => et,
+      m: () => Tt
     });
-    var AP = RP(40321);
-    const fP = "data-camera-fade",
-      sP = "data-catches-game-presses",
-      SP = "data-camera-fade-layer";
+    var Lt = ht(40636);
+    const Rt = "data-camera-fade",
+      At = "data-catches-game-presses",
+      bt = "data-camera-fade-layer";
 
-    function GP(PP) {
-      return PP instanceof Element && PP.hasAttribute(sP)
+    function Ut(tt) {
+      return tt instanceof Element && tt.hasAttribute(At)
     }
-    let lP = null;
+    let Gt = null;
 
-    function wP(PP) {
-      lP = PP
+    function et(tt) {
+      Gt = tt
     }
 
-    function IP() {
-      const PP = document.createElement("div"),
+    function kt() {
+      const tt = document.createElement("div"),
         {
-          style: JP
-        } = PP;
-      return JP.position = "absolute", JP.left = "0", JP.right = "0", JP.pointerEvents = "none", PP
+          style: pt
+        } = tt;
+      return pt.position = "absolute", pt.left = "0", pt.right = "0", pt.pointerEvents = "none", tt
     }
 
-    function gP(PP) {
-      const JP = IP();
-      return JP.style[PP] = "0", JP.style.height = 100 * AP.e + "%", JP.style.background = "#000000", JP.style.pointerEvents = "auto", jP(JP), JP
+    function mt(tt) {
+      const pt = kt();
+      return pt.style[tt] = "0", pt.style.height = 100 * Lt.c + "%", pt.style.background = "#000000", pt.style.pointerEvents = "auto", Tt(pt), pt
     }
 
-    function jP(PP) {
-      PP.setAttribute(sP, "");
-      const JP = ["touchstart", "touchmove", "touchend", "touchcancel"];
-      PP.addEventListener("mousedown", yP), PP.addEventListener("contextmenu", vP);
-      for (const RP of JP) PP.addEventListener(RP, vP);
+    function Tt(tt) {
+      tt.setAttribute(At, "");
+      const pt = ["touchstart", "touchmove", "touchend", "touchcancel"];
+      tt.addEventListener("mousedown", rt), tt.addEventListener("contextmenu", Ot);
+      for (const ht of pt) tt.addEventListener(ht, Ot);
       return () => {
-        PP.removeAttribute(sP), PP.removeEventListener("mousedown", yP), PP.removeEventListener("contextmenu", vP);
-        for (const RP of JP) PP.removeEventListener(RP, vP)
+        tt.removeAttribute(At), tt.removeEventListener("mousedown", rt), tt.removeEventListener("contextmenu", Ot);
+        for (const ht of pt) tt.removeEventListener(ht, Ot)
       }
     }
 
-    function vP(PP) {
-      PP.preventDefault(), PP.stopPropagation()
+    function Ot(tt) {
+      tt.preventDefault(), tt.stopPropagation()
     }
 
-    function yP(PP) {
-      vP(PP);
-      const JP = document.activeElement;
-      JP instanceof HTMLElement && JP !== document.body && JP.blur()
+    function rt(tt) {
+      Ot(tt);
+      const pt = document.activeElement;
+      pt instanceof HTMLElement && pt !== document.body && pt.blur()
     }
-    class zP {
-      constructor(PP) {
-        this.getContainer = PP, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
+    class ft {
+      constructor(tt) {
+        this.getContainer = tt, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
       }
-      setFade(PP, JP) {
-        var RP;
-        if (!this.elements && JP <= 0) return;
+      setFade(tt, pt) {
+        var ht;
+        if (!this.elements && pt <= 0) return;
         const {
-          fade: AP
-        } = this.getElements(), fP = null !== (RP = lP) && void 0 !== RP ? RP : this.getContainer();
-        AP.parentElement !== fP && fP.appendChild(AP);
-        const sP = this.markHost(JP > 0 ? lP : null, JP >= 1);
-        (PP !== this.colour || JP !== this.alpha || sP) && (PP !== this.colour && (AP.style.background = PP), AP.style.opacity = String(JP), AP.style.display = JP > 0 ? "" : "none", this.fadeKeeperHosts(JP), this.colour = PP, this.alpha = JP)
+          fade: Lt
+        } = this.getElements(), Rt = null !== (ht = Gt) && void 0 !== ht ? ht : this.getContainer();
+        Lt.parentElement !== Rt && Rt.appendChild(Lt);
+        const At = this.markHost(pt > 0 ? Gt : null, pt >= 1);
+        (tt !== this.colour || pt !== this.alpha || At) && (tt !== this.colour && (Lt.style.background = tt), Lt.style.opacity = String(pt), Lt.style.display = pt > 0 ? "" : "none", this.fadeKeeperHosts(pt), this.colour = tt, this.alpha = pt)
       }
-      fadeKeeperHosts(PP) {
-        var JP;
-        const RP = null === (JP = this.markedHost) || void 0 === JP ? void 0 : JP.parentElement;
-        if (RP)
-          for (const AP of RP.querySelectorAll("[data-camera-keeper-host]")) AP.style.setProperty("--camera-fade-alpha", String(PP))
+      fadeKeeperHosts(tt) {
+        var pt;
+        const ht = null === (pt = this.markedHost) || void 0 === pt ? void 0 : pt.parentElement;
+        if (ht)
+          for (const Lt of ht.querySelectorAll("[data-camera-keeper-host]")) Lt.style.setProperty("--camera-fade-alpha", String(tt))
       }
-      setLetterbox(PP, JP) {
-        if (PP === this.letterbox) return;
-        if (!this.elements && !PP) return;
+      setLetterbox(tt, pt) {
+        if (tt === this.letterbox) return;
+        if (!this.elements && !tt) return;
         const {
-          top: RP,
-          bottom: AP
+          top: ht,
+          bottom: Lt
         } = this.getElements();
-        this.letterbox = PP;
-        const fP = !JP || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
-        RP.style.transition = fP, AP.style.transition = fP, RP.style.transform = PP ? "translateY(0)" : "translateY(-100%)", AP.style.transform = PP ? "translateY(0)" : "translateY(100%)"
+        this.letterbox = tt;
+        const Rt = !pt || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
+        ht.style.transition = Rt, Lt.style.transition = Rt, ht.style.transform = tt ? "translateY(0)" : "translateY(-100%)", Lt.style.transform = tt ? "translateY(0)" : "translateY(100%)"
       }
       clear() {
         const {
-          elements: PP
+          elements: tt
         } = this;
-        PP && (this.markHost(null, !1), PP.fade.remove(), PP.top.remove(), PP.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
+        tt && (this.markHost(null, !1), tt.fade.remove(), tt.top.remove(), tt.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
       }
-      markHost(PP, JP) {
-        var RP;
-        const AP = PP !== this.markedHost;
-        if (!AP && JP === this.markedCovered) return !1;
-        var sP, SP;
-        AP && (null === (sP = this.markedHost) || void 0 === sP || null === (SP = sP.parentElement) || void 0 === SP || SP.removeAttribute(fP));
-        return null === PP || void 0 === PP || null === (RP = PP.parentElement) || void 0 === RP || RP.setAttribute(fP, JP ? "covered" : ""), this.markedHost = PP, this.markedCovered = JP, AP
+      markHost(tt, pt) {
+        var ht;
+        const Lt = tt !== this.markedHost;
+        if (!Lt && pt === this.markedCovered) return !1;
+        var At, bt;
+        Lt && (null === (At = this.markedHost) || void 0 === At || null === (bt = At.parentElement) || void 0 === bt || bt.removeAttribute(Rt));
+        return null === tt || void 0 === tt || null === (ht = tt.parentElement) || void 0 === ht || ht.setAttribute(Rt, pt ? "covered" : ""), this.markedHost = tt, this.markedCovered = pt, Lt
       }
       getElements() {
         if (this.elements) return this.elements;
-        const PP = gP("top"),
-          JP = gP("bottom");
-        PP.style.transform = "translateY(-100%)", JP.style.transform = "translateY(100%)";
-        const RP = IP();
-        RP.style.top = "0", RP.style.bottom = "0", RP.style.display = "none", RP.setAttribute(SP, "");
-        const AP = this.getContainer();
-        return AP.appendChild(PP), AP.appendChild(JP), PP.getBoundingClientRect(), this.elements = {
-          fade: RP,
-          top: PP,
-          bottom: JP
+        const tt = mt("top"),
+          pt = mt("bottom");
+        tt.style.transform = "translateY(-100%)", pt.style.transform = "translateY(100%)";
+        const ht = kt();
+        ht.style.top = "0", ht.style.bottom = "0", ht.style.display = "none", ht.setAttribute(bt, "");
+        const Lt = this.getContainer();
+        return Lt.appendChild(tt), Lt.appendChild(pt), tt.getBoundingClientRect(), this.elements = {
+          fade: ht,
+          top: tt,
+          bottom: pt
         }, this.elements
       }
     }
   },
-  40321: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP,
-      h: () => fP,
-      j: () => sP
+  40636: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Lt,
+      d: () => Rt,
+      g: () => At
     });
-    const AP = .12,
-      fP = 1 - 2 * AP;
+    const Lt = .12,
+      Rt = 1 - 2 * Lt;
 
-    function sP(PP) {
-      return Math.abs(PP) > fP
+    function At(tt) {
+      return Math.abs(tt) > Rt
     }
   },
-  43710: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => SP,
-      d: () => GP,
-      h: () => lP
+  44025: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt,
+      e: () => Ut,
+      i: () => Gt
     });
-    const AP = new Map,
-      fP = [];
+    const Lt = new Map,
+      Rt = [];
 
-    function sP() {
-      for (const PP of fP) PP()
+    function At() {
+      for (const tt of Rt) tt()
     }
 
-    function SP(PP) {
-      var JP;
-      return AP.set(PP, (null !== (JP = AP.get(PP)) && void 0 !== JP ? JP : 0) + 1), sP(), () => {
-        const JP = AP.get(PP) - 1;
-        0 === JP ? AP.delete(PP) : AP.set(PP, JP), sP()
+    function bt(tt) {
+      var pt;
+      return Lt.set(tt, (null !== (pt = Lt.get(tt)) && void 0 !== pt ? pt : 0) + 1), At(), () => {
+        const pt = Lt.get(tt) - 1;
+        0 === pt ? Lt.delete(tt) : Lt.set(tt, pt), At()
       }
     }
 
-    function GP() {
-      return [...AP.keys()]
+    function Ut() {
+      return [...Lt.keys()]
     }
 
-    function lP(PP) {
-      fP.push(PP)
+    function Gt(tt) {
+      Rt.push(tt)
     }
   },
-  44041: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => jP,
-      h: () => GP,
-      i: () => gP,
-      k: () => wP,
-      o: () => SP,
-      p: () => IP,
-      t: () => lP
+  44344: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Tt,
+      h: () => Ut,
+      k: () => mt,
+      m: () => et,
+      n: () => bt,
+      q: () => kt,
+      s: () => Gt
     });
-    let AP = null,
-      fP = null,
-      sP = null;
+    let Lt = null,
+      Rt = null,
+      At = null;
 
-    function SP(PP) {
-      AP = PP
+    function bt(tt) {
+      Lt = tt
     }
 
-    function GP() {
-      return AP
+    function Ut() {
+      return Lt
     }
 
-    function lP(PP) {
-      fP = PP
+    function Gt(tt) {
+      Rt = tt
     }
 
-    function wP() {
-      return fP
+    function et() {
+      return Rt
     }
 
-    function IP(PP) {
-      sP = PP
+    function kt(tt) {
+      At = tt
     }
 
-    function gP() {
-      return sP
+    function mt() {
+      return At
     }
 
-    function jP() {
-      var PP, JP;
-      return !0 === (null === (PP = fP) || void 0 === PP || null === (JP = PP.currentViewer) || void 0 === JP ? void 0 : JP.inPlayback)
+    function Tt() {
+      var tt, pt;
+      return !0 === (null === (tt = Rt) || void 0 === tt || null === (pt = tt.currentViewer) || void 0 === pt ? void 0 : pt.inPlayback)
     }
   },
-  8584: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => AP,
-      f: () => sP,
-      g: () => fP,
-      h: () => SP,
-      l: () => lP,
-      n: () => GP
+  8889: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Lt,
+      d: () => At,
+      g: () => Rt,
+      i: () => bt,
+      m: () => Gt,
+      n: () => Ut
     });
-    const AP = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      fP = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      sP = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      SP = 3;
+    const Lt = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      Rt = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      At = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      bt = 3;
 
-    function GP(PP) {
-      return void 0 === PP ? -1 : fP.indexOf(PP)
+    function Ut(tt) {
+      return void 0 === tt ? -1 : Rt.indexOf(tt)
     }
 
-    function lP(PP, JP) {
-      return GP(JP) > GP(PP) ? JP : PP
+    function Gt(tt, pt) {
+      return Ut(pt) > Ut(tt) ? pt : tt
     }
   },
-  8600: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => AP,
-      e: () => sP,
-      g: () => GP,
-      k: () => wP
+  8896: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Lt,
+      e: () => At,
+      h: () => Ut,
+      i: () => et
     });
-    const AP = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((PP => `Key${PP}`)), ...Array.from({
+    const Lt = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((tt => `Key${tt}`)), ...Array.from({
         length: 10
-      }, ((PP, JP) => `Digit${JP}`)), ...Array.from({
+      }, ((tt, pt) => `Digit${pt}`)), ...Array.from({
         length: 12
-      }, ((PP, JP) => `F${JP+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+      }, ((tt, pt) => `F${pt+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
         length: 10
-      }, ((PP, JP) => `Numpad${JP}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      fP = new Map(AP.map(((PP, JP) => [PP, JP])));
+      }, ((tt, pt) => `Numpad${pt}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      Rt = new Map(Lt.map(((tt, pt) => [tt, pt])));
 
-    function sP(PP) {
-      var JP;
-      return null !== (JP = fP.get(PP)) && void 0 !== JP ? JP : 0
+    function At(tt) {
+      var pt;
+      return null !== (pt = Rt.get(tt)) && void 0 !== pt ? pt : 0
     }
-    const SP = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+    const bt = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
 
-    function GP(PP) {
-      return /^Key[A-Z]$/.test(PP) ? "letter" : /^(Digit|Numpad)\d$/.test(PP) ? "digit" : SP.has(PP) ? "symbol" : null
+    function Ut(tt) {
+      return /^Key[A-Z]$/.test(tt) ? "letter" : /^(Digit|Numpad)\d$/.test(tt) ? "digit" : bt.has(tt) ? "symbol" : null
     }
-    const lP = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+    const Gt = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
 
-    function wP(PP) {
-      return 1 << lP.indexOf(PP)
+    function et(tt) {
+      return 1 << Gt.indexOf(tt)
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

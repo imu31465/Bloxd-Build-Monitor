@@ -1,960 +1,382 @@
 export const id = 231;
 export const ids = [231];
 export const modules = {
-  45418: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => sP,
-      f: () => SP
-    });
-    var AP = RP(2419);
-    let fP = !1;
+  41927: (tt, pt, ht) => {
+    var Lt = ht(41933);
 
-    function sP() {
-      fP = !0
+    function Rt(tt) {
+      for (var pt, ht, Rt = 0, At = tt.length, bt = 0; bt < tt.length;) {
+        for (pt = tt[bt], ht = 0; bt < At && tt[bt] === pt;) ++bt, ++ht;
+        Rt += Lt.log2(ht) / 7 | 0, Rt += Lt.log2(pt >>> 0) / 7 | 0, Rt += 2
+      }
+      return Rt
     }
-
-    function SP() {
-      fP && (fP = !1, (0, AP.d)())
+    pt.size = Rt, pt.encode = function(tt, pt) {
+      pt || (pt = new Uint8Array(Rt(tt)));
+      for (var ht, Lt, At = 0, bt = pt.length, Ut = 0; Ut < tt.length;) {
+        for (ht = tt[Ut], Lt = 0; Ut < tt.length && tt[Ut] === ht;) ++Ut, ++Lt;
+        for (; At < bt && Lt >= 128;) pt[At++] = 128 + (127 & Lt), Lt >>>= 7;
+        if (At >= bt) throw new Error("RLE buffer overflow");
+        for (pt[At++] = Lt, ht >>>= 0; At < bt && ht >= 128;) pt[At++] = 128 + (127 & ht), ht >>>= 7;
+        if (At >= bt) throw new Error("RLE buffer overflow");
+        pt[At++] = ht
+      }
+      return pt
+    }, pt.decode = function(tt, pt) {
+      for (var ht, Lt, Rt, At, bt = pt.length, Ut = tt.length, Gt = 0, et = 0; et < Ut;) {
+        for (ht = 0, Lt = 0; et < Ut && tt[et] >= 128;) ht += (127 & tt[et++]) << Lt, Lt += 7;
+        if (ht += tt[et++] << Lt, et >= Ut) throw new Error("RLE buffer underrun");
+        if (Gt + ht > bt) throw new Error("Chunk buffer overflow");
+        for (Rt = 0, Lt = 0; et < Ut && tt[et] >= 128;) Rt += (127 & tt[et++]) << Lt, Lt += 7;
+        if (et >= Ut) throw new Error("RLE buffer underrun");
+        for (Rt += tt[et++] << Lt, At = 0; At < ht; ++At) pt[Gt++] = Rt
+      }
+      return pt
     }
   },
-  45248: (PP, JP, RP) => {
-    RP.d(JP, {
-      A: () => bP,
-      E: () => FP,
-      G: () => OP,
-      H: () => cP,
-      J: () => mP,
-      M: () => QP,
-      P: () => BP,
-      Q: () => XP,
-      c: () => CP,
-      d: () => qP,
-      h: () => iP,
-      i: () => MP,
-      k: () => WP,
-      n: () => YP,
-      q: () => kP,
-      s: () => rP,
-      w: () => NP,
-      y: () => oP
-    });
-    var AP = RP(1725),
-      fP = RP(23),
-      sP = RP(1548),
-      SP = RP(3827),
-      GP = RP(6872),
-      lP = RP(6833),
-      wP = RP(5615);
-    let IP, gP = !1,
-      jP = !1,
-      vP = !1,
-      yP = !1;
-    const zP = 1300,
-      pP = 3e3;
-    let xP = 0,
-      LP = !1,
-      HP = !1,
-      ZP = 0;
-    const nP = 2;
-    let DP = !1,
-      TP = !1;
-    const hP = new Set,
-      aP = new Set;
-
-    function YP() {
-      return gP
+  41933: (tt, pt) => {
+    function ht(tt) {
+      var pt = 32;
+      return (tt &= -tt) && pt--, 65535 & tt && (pt -= 16), 16711935 & tt && (pt -= 8), 252645135 & tt && (pt -= 4), 858993459 & tt && (pt -= 2), 1431655765 & tt && (pt -= 1), pt
     }
-
-    function iP() {
-      return HP
-    }
-
-    function WP() {
-      return TP
-    }
-
-    function mP() {
-      return (0, sP.r)() && !TP
-    }
-
-    function OP(PP) {
-      let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      if (PP !== TP) {
-        TP = PP;
-        for (const PP of [...aP]) PP(TP);
-        JP && BP()
+    pt.INT_BITS = 32, pt.INT_MAX = 2147483647, pt.INT_MIN = -1 << 31, pt.sign = function(tt) {
+      return (tt > 0) - (tt < 0)
+    }, pt.abs = function(tt) {
+      var pt = tt >> 31;
+      return (tt ^ pt) - pt
+    }, pt.min = function(tt, pt) {
+      return pt ^ (tt ^ pt) & -(tt < pt)
+    }, pt.max = function(tt, pt) {
+      return tt ^ (tt ^ pt) & -(tt < pt)
+    }, pt.isPow2 = function(tt) {
+      return !(tt & tt - 1) && !!tt
+    }, pt.log2 = function(tt) {
+      var pt, ht;
+      return pt = (tt > 65535) << 4, pt |= ht = ((tt >>>= pt) > 255) << 3, pt |= ht = ((tt >>>= ht) > 15) << 2, (pt |= ht = ((tt >>>= ht) > 3) << 1) | (tt >>>= ht) >> 1
+    }, pt.log10 = function(tt) {
+      return tt >= 1e9 ? 9 : tt >= 1e8 ? 8 : tt >= 1e7 ? 7 : tt >= 1e6 ? 6 : tt >= 1e5 ? 5 : tt >= 1e4 ? 4 : tt >= 1e3 ? 3 : tt >= 100 ? 2 : tt >= 10 ? 1 : 0
+    }, pt.popCount = function(tt) {
+      return 16843009 * ((tt = (858993459 & (tt -= tt >>> 1 & 1431655765)) + (tt >>> 2 & 858993459)) + (tt >>> 4) & 252645135) >>> 24
+    }, pt.countTrailingZeros = ht, pt.nextPow2 = function(tt) {
+      return tt += 0 === tt, --tt, tt |= tt >>> 1, tt |= tt >>> 2, tt |= tt >>> 4, tt |= tt >>> 8, (tt |= tt >>> 16) + 1
+    }, pt.prevPow2 = function(tt) {
+      return tt |= tt >>> 1, tt |= tt >>> 2, tt |= tt >>> 4, tt |= tt >>> 8, (tt |= tt >>> 16) - (tt >>> 1)
+    }, pt.parity = function(tt) {
+      return tt ^= tt >>> 16, tt ^= tt >>> 8, tt ^= tt >>> 4, 27030 >>> (tt &= 15) & 1
+    };
+    var Lt = new Array(256);
+    ! function(tt) {
+      for (var pt = 0; pt < 256; ++pt) {
+        var ht = pt,
+          Lt = pt,
+          Rt = 7;
+        for (ht >>>= 1; ht; ht >>>= 1) Lt <<= 1, Lt |= 1 & ht, --Rt;
+        tt[pt] = Lt << Rt & 255
       }
-    }
-
-    function rP(PP) {
-      return aP.add(PP), () => {
-        aP.delete(PP)
-      }
-    }
-
-    function XP() {
-      (0, GP.f)(SP.q.Menu, (0, sP.r)() ? 0 : SP.q.Menu)
-    }
-
-    function oP() {
-      HP = !1, ZP = 0, XP(), BP()
-    }
-
-    function NP(PP) {
-      return hP.add(PP), () => {
-        hP.delete(PP)
-      }
-    }
-
-    function cP(PP) {
-      jP = !1, PP !== gP && (gP = PP, yP = !1, clearTimeout(IP), vP = !gP && DP, gP ? (LP = !1, HP = !1, ZP = 0) : mP() && !DP && (HP = !0), DP = !1, gP && !mP() && tP(), VP(), vP && BP())
-    }
-
-    function FP(PP) {
-      PP !== LP && (LP = PP, PP || BP())
-    }
-
-    function kP() {
-      jP = !1, yP || !0 !== (0, wP.f)() || (yP = !0, clearTimeout(IP), IP = setTimeout(eP, zP))
-    }
-
-    function qP() {
-      return (!jP || performance.now() - xP > pP) && (jP = (0, lP.L)().lockPointer(), xP = performance.now()), jP
-    }
-
-    function eP() {
-      dP() && KP() && qP()
-    }
-
-    function dP() {
-      return mP() && !gP && !LP && !(0, AP.m)()
-    }
-
-    function KP() {
-      return vP && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, wP.d)()
-    }
-
-    function BP() {
-      mP() ? dP() && !HP && KP() && qP() : gP && !DP && tP()
-    }
-
-    function QP() {
-      HP ? (0, wP.e)() ? UP() : ZP = nP : BP()
-    }
-
-    function CP() {
-      ZP > 0 && 0 === --ZP && UP()
-    }
-
-    function MP() {
-      ZP = 0
-    }
-
-    function UP() {
-      dP() && !0 === (0, wP.f)() && qP()
-    }
-
-    function tP() {
-      DP = !0, (0, lP.L)().unlockPointer()
-    }
-
-    function bP() {
-      jP = !1, vP = !1, yP = !1, clearTimeout(IP), LP = !1, HP = !1, ZP = 0, DP = !1;
-      const PP = gP;
-      gP = !1, PP && VP()
-    }
-
-    function VP() {
-      for (const PP of [...hP]) PP(gP);
-      fP.m.lg("pointerLockUpdate", gP)
+    }(Lt), pt.reverse = function(tt) {
+      return Lt[255 & tt] << 24 | Lt[tt >>> 8 & 255] << 16 | Lt[tt >>> 16 & 255] << 8 | Lt[tt >>> 24 & 255]
+    }, pt.interleave2 = function(tt, pt) {
+      return (tt = 1431655765 & ((tt = 858993459 & ((tt = 252645135 & ((tt = 16711935 & ((tt &= 65535) | tt << 8)) | tt << 4)) | tt << 2)) | tt << 1)) | (pt = 1431655765 & ((pt = 858993459 & ((pt = 252645135 & ((pt = 16711935 & ((pt &= 65535) | pt << 8)) | pt << 4)) | pt << 2)) | pt << 1)) << 1
+    }, pt.deinterleave2 = function(tt, pt) {
+      return (tt = 65535 & ((tt = 16711935 & ((tt = 252645135 & ((tt = 858993459 & ((tt = tt >>> pt & 1431655765) | tt >>> 1)) | tt >>> 2)) | tt >>> 4)) | tt >>> 16)) << 16 >> 16
+    }, pt.interleave3 = function(tt, pt, ht) {
+      return tt = 1227133513 & ((tt = 3272356035 & ((tt = 251719695 & ((tt = 4278190335 & ((tt &= 1023) | tt << 16)) | tt << 8)) | tt << 4)) | tt << 2), (tt |= (pt = 1227133513 & ((pt = 3272356035 & ((pt = 251719695 & ((pt = 4278190335 & ((pt &= 1023) | pt << 16)) | pt << 8)) | pt << 4)) | pt << 2)) << 1) | (ht = 1227133513 & ((ht = 3272356035 & ((ht = 251719695 & ((ht = 4278190335 & ((ht &= 1023) | ht << 16)) | ht << 8)) | ht << 4)) | ht << 2)) << 2
+    }, pt.deinterleave3 = function(tt, pt) {
+      return (tt = 1023 & ((tt = 4278190335 & ((tt = 251719695 & ((tt = 3272356035 & ((tt = tt >>> pt & 1227133513) | tt >>> 2)) | tt >>> 4)) | tt >>> 8)) | tt >>> 16)) << 22 >> 22
+    }, pt.nextCombination = function(tt) {
+      var pt = tt | tt - 1;
+      return pt + 1 | (~pt & -~pt) - 1 >>> ht(tt) + 1
     }
   },
-  44041: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => jP,
-      h: () => GP,
-      i: () => gP,
-      k: () => wP,
-      o: () => SP,
-      p: () => IP,
-      t: () => lP
+  44656: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      emptyColumnHeight: () => ot,
+      loadHeatmapSchematic: () => It,
+      readSchematicBlocks: () => Qt
     });
-    let AP = null,
-      fP = null,
-      sP = null;
-
-    function SP(PP) {
-      AP = PP
-    }
-
-    function GP() {
-      return AP
-    }
-
-    function lP(PP) {
-      fP = PP
-    }
-
-    function wP() {
-      return fP
-    }
-
-    function IP(PP) {
-      sP = PP
-    }
-
-    function gP() {
-      return sP
-    }
-
-    function jP() {
-      var PP, JP;
-      return !0 === (null === (PP = fP) || void 0 === PP || null === (JP = PP.currentViewer) || void 0 === JP ? void 0 : JP.inPlayback)
-    }
-  },
-  45411: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => SP,
-      h: () => sP,
-      l: () => GP
-    });
-    var AP = RP(45122),
-      fP = RP(39781);
-
-    function sP(PP) {
-      if (PP.queries.drawCensus() < AP.wb.BYTES) return null;
-      const JP = PP.memoryData(PP.scratch(), AP.wb.BYTES, 4, "the draw census");
-      return null === JP ? null : {
-        terrainOpaque: AP.wb.terrainOpaque(JP, 0),
-        terrainTransparent: AP.wb.terrainTransparent(JP, 0),
-        terrainPack: AP.wb.terrainPack(JP, 0),
-        earthSky: AP.wb.earthSky(JP, 0),
-        skyMeshes: AP.wb.skyMeshes(JP, 0),
-        regular: AP.wb.regular(JP, 0),
-        thin: AP.wb.thin(JP, 0),
-        line: AP.wb.line(JP, 0),
-        text: AP.wb.text(JP, 0),
-        particles: AP.wb.particles(JP, 0),
-        terrainParts: AP.wb.terrainParts(JP, 0),
-        terrainCompiling: AP.wb.terrainCompiling(JP, 0),
-        ringCopiesMax: AP.wb.ringCopiesMax(JP, 0),
-        ringBusyWrites: AP.wb.ringBusyWrites(JP, 0),
-        glCalls: AP.wb.glCalls(JP, 0),
-        glDraws: AP.wb.glDraws(JP, 0),
-        glBufferBinds: AP.wb.glBufferBinds(JP, 0),
-        glRangeBinds: AP.wb.glRangeBinds(JP, 0),
-        glAttributes: AP.wb.glAttributes(JP, 0),
-        glUniforms: AP.wb.glUniforms(JP, 0),
-        glBufferWrites: AP.wb.glBufferWrites(JP, 0),
-        glBufferBytes: AP.wb.glBufferBytes(JP, 0),
-        glTextureUploads: AP.wb.glTextureUploads(JP, 0),
-        glTextureBytes: AP.wb.glTextureBytes(JP, 0),
-        glPrograms: AP.wb.glPrograms(JP, 0),
-        glTextureBinds: AP.wb.glTextureBinds(JP, 0)
-      }
-    }
-
-    function SP(PP) {
-      const {
-        terrainOpaque: JP,
-        terrainTransparent: RP,
-        earthSky: AP,
-        skyMeshes: fP,
-        regular: sP,
-        thin: SP,
-        line: GP,
-        text: lP,
-        particles: wP
-      } = PP;
-      return JP + RP + AP + fP + sP + SP + GP + lP + wP
-    }
-
-    function GP() {
-      const PP = (0, fP.h)();
-      return !0 === (null === PP || void 0 === PP ? void 0 : PP.isCoreRunning) ? function(PP) {
-        const JP = sP(PP);
-        if (null === JP) return [];
-        const {
-          terrainOpaque: RP,
-          terrainTransparent: AP,
-          terrainPack: fP,
-          earthSky: GP,
-          skyMeshes: lP,
-          regular: wP,
-          thin: IP,
-          line: gP,
-          text: jP,
-          particles: vP
-        } = JP;
-        return [{
-          label: "Drawn",
-          value: `${SP(JP)}`
-        }, {
-          label: "Terrain",
-          value: `${RP} opaque / ${AP} transparent (${fP} shader pack)`
-        }, {
-          label: "Meshes / Thin bases",
-          value: `${wP} / ${IP}`
-        }, {
-          label: "Text / Lines",
-          value: `${jP} / ${gP}`
-        }, {
-          label: "Sky / Particles",
-          value: `${GP+lP} / ${vP}`
-        }]
-      }(PP.api) : []
-    }
-  },
-  45392: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => zP,
-      e: () => vP,
-      h: () => yP
-    });
-    var AP = RP(2423),
-      fP = RP(11063),
-      sP = RP(1551),
-      SP = RP(39781),
-      GP = RP(45149),
-      lP = RP(45156),
-      wP = RP(45168);
-    const IP = new sP.e;
-    let gP = !1;
-
-    function jP(PP) {
-      const JP = (0, SP.h)();
-      return null !== JP && +PP === JP.api.localId
-    }
-
-    function vP() {
-      gP || (gP = !0, (0, wP.k)(GP.k, (PP => {
-        var JP, RP;
-        const AP = (0, lP.d)(GP.k, PP);
-        if (!(0, lP.b)(AP)) return;
-        const sP = AP;
-        (0, fP.d)(sP.BJ, jP) && yP(sP.QJ, {
-          icon: sP.MJ,
-          level: sP.tJ,
-          displayName: null !== (JP = sP.CJ) && void 0 !== JP ? JP : null,
-          durationMs: null !== (RP = sP.UJ) && void 0 !== RP ? RP : null
-        })
-      })), (0, wP.k)(GP.M, (PP => {
-        const JP = (0, lP.d)(GP.M, PP);
-        if (!(0, lP.b)(JP)) return;
-        const RP = JP;
-        (0, fP.d)(RP.BJ, jP) && AP.d.remove(RP.QJ)
-      })), (0, wP.f)((() => {
-        AP.d.clear()
-      })), (0, fP.l)((() => {
-        AP.d.clear()
-      })))
-    }
-
-    function yP(PP, JP) {
-      AP.d.update(PP, JP), IP.forEach((JP => {
-        JP(PP)
-      }))
-    }
-    const zP = {
-      localEffectUpdated: {
-        watch: PP => IP.add(PP)
-      }
-    }
-  },
-  45398: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => IP
-    });
-    var AP = RP(6854),
-      fP = RP(6846),
-      sP = RP(45159),
-      SP = RP(45168);
-    const GP = new Set(AP.O),
-      lP = AP.O.map((PP => (new TextEncoder).encode(PP))),
-      wP = new Map;
-
-    function IP(PP, JP) {
-      var RP;
-      return null === (RP = wP.get(PP)) || void 0 === RP ? void 0 : RP[JP]
-    }(0, SP.k)(AP.pc.NewOtherEntitySettings, (PP => {
-      PP.payloadKind === fP.gc.Msgpack && lP.some((JP => function(PP, JP) {
-        const RP = JP[0];
-        for (let AP = PP.indexOf(RP); - 1 !== AP && AP + JP.length <= PP.length; AP = PP.indexOf(RP, AP + 1)) {
-          let RP = 1;
-          for (; RP < JP.length && PP[AP + RP] === JP[RP];) RP++;
-          if (RP === JP.length) return !0
+    var Lt = ht(3140),
+      Rt = ht.n(Lt),
+      At = ht(3103),
+      bt = ht(41927),
+      Ut = ht(864),
+      Gt = ht(11932),
+      et = ht(43945);
+    const kt = [{
+        name: "x",
+        type: "int"
+      }, {
+        name: "y",
+        type: "int"
+      }, {
+        name: "z",
+        type: "int"
+      }],
+      mt = [{
+        name: "name",
+        type: "string"
+      }, {
+        name: "startOffset",
+        type: {
+          type: "record",
+          fields: kt
         }
-        return !1
-      }(PP.payload, JP))) && function(PP) {
-        if (null === PP || "object" !== typeof PP || null === PP.settings || "object" !== typeof PP.settings) return;
-        const JP = String(PP.eId),
-          RP = PP.settings;
-        let AP = wP.get(JP);
-        for (const fP in RP) {
-          if (!GP.has(fP)) continue;
-          const PP = RP[fP];
-          null === PP || void 0 === PP ? AP && delete AP[fP] : (AP ??= {}, AP[fP] = PP)
+      }, {
+        name: "dimensions",
+        type: {
+          type: "record",
+          fields: kt
         }
-        AP && wP.set(JP, AP)
-      }((0, sP.e)(PP.payload))
-    })), (0, SP.f)((() => {
-      wP.clear()
-    }))
-  },
-  45387: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => vP,
-      i: () => wP,
-      m: () => gP
-    });
-    var AP = RP(43070),
-      fP = RP(2412),
-      sP = RP(1551),
-      SP = RP(45149),
-      GP = RP(45156),
-      lP = RP(45168);
-    const wP = new AP.e;
-    let IP = {};
-
-    function gP(PP) {
-      return IP[PP]
-    }
-    const jP = new sP.e;
-
-    function vP(PP) {
-      return jP.add(PP)
-    }
-
-    function yP(PP) {
-      jP.callEach(PP, "a roster listener")
-    }(0, lP.k)(SP.S, (PP => {
-      const JP = (0, GP.d)(SP.S, PP);
-      if (void 0 === JP) return;
-      const RP = JP.GP.some((PP => {
-          let {
-            lP: JP,
-            wP: RP
-          } = PP;
-          return null !== RP && wP.has(JP) && wP.getName(JP) !== RP
-        })),
-        {
-          added: AP,
-          removed: sP,
-          settingChanges: lP
-        } = wP.apply(JP),
-        IP = new Set;
-      for (const fP of lP)
-        for (const PP in fP.settings) IP.add(PP);
-      const gP = RP || AP.length > 0 || sP.length > 0;
-      (gP || IP.has("hideNameSeed")) && function() {
-        const PP = new Map;
-        for (const JP of wP.ids()) {
-          const RP = wP.getName(JP),
-            AP = wP.getSetting(JP, "hideNameSeed");
-          void 0 !== RP && void 0 !== AP && null !== AP && PP.set(RP, AP)
-        }
-        fP.b.replaceAll(PP)
-      }(), yP({
-        kind: "roster",
-        members: gP,
-        settings: IP
-      })
-    })), (0, lP.k)(SP.K, (PP => {
-      const JP = (0, GP.d)(SP.K, PP);
-      if (void 0 !== JP) {
-        for (const {
-            aA: PP,
-            YA: RP,
-            iA: AP
+      }, {
+        name: "chunkData",
+        type: {
+          type: "array",
+          items: {
+            type: "record",
+            fields: [...kt, {
+              name: "rle",
+              type: "bytes"
+            }]
           }
-          of JP) IP[PP] = {
-          ...IP[PP],
-          [RP]: AP
-        };
-        yP({
-          kind: "cosmetics",
-          updates: JP
-        })
-      }
-    })), (0, lP.f)((() => {
-      wP.clear(), IP = {}, fP.b.clear(), yP({
-        kind: "reset",
-        resume: !1
-      })
-    })), (0, lP.j)((() => {
-      wP.clear(), yP({
-        kind: "reset",
-        resume: !0
-      })
-    }))
-  },
-  45405: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => iP,
-      f: () => pP,
-      h: () => rP,
-      k: () => XP
-    });
-    var AP = RP(1509),
-      fP = RP(759),
-      sP = RP(115),
-      SP = RP(6854),
-      GP = RP(45122),
-      lP = RP(45144),
-      wP = RP(39781),
-      IP = RP(45398),
-      gP = RP(45387),
-      jP = RP(45156),
-      vP = RP(45168);
-
-    function yP(PP) {
-      let {
-        deadEId: JP,
-        killerEId: RP,
-        killerLifeformType: AP,
-        withItem: fP,
-        killstreak: sP
-      } = PP;
-      return {
-        killer: ZP({
-          eId: RP,
-          lifeformType: AP
-        }),
-        victim: ZP({
-          eId: JP
-        }),
-        withItem: fP,
-        killstreak: sP
-      }
-    }
-
-    function zP(PP) {
-      let {
-        killer: JP,
-        victim: RP,
-        withItem: AP
-      } = PP;
-      return {
-        killer: ZP(JP),
-        victim: ZP(RP),
-        withItem: AP,
-        killstreak: 0
-      }
-    }
-
-    function pP(PP) {
-      hP && YP((() => "killed" === PP.kind ? yP(PP.body) : zP(PP.body)))
-    }
-    const xP = "#2727f1",
-      LP = "#912c2c";
-
-    function HP(PP, JP) {
-      var RP;
-      return gP.i.has(PP) ? null === (RP = gP.i.getSettings(PP)) || void 0 === RP ? void 0 : RP[JP] : (0, IP.c)(PP, JP)
-    }
-
-    function ZP(PP) {
-      var JP, RP, SP, GP, IP;
-      let {
-        eId: jP,
-        name: vP,
-        colour: yP,
-        lifeformType: zP
-      } = PP;
-      if (void 0 === jP || null === jP || "" === jP) {
-        const PP = vP || null;
-        return {
-          id: null,
-          shownName: PP,
-          lifeformType: null === PP && null !== zP && void 0 !== zP ? zP : null,
-          colour: yP || null,
-          local: !1,
-          realName: null
         }
-      }
-      const pP = String(jP),
-        ZP = null === (JP = (0, wP.h)()) || void 0 === JP ? void 0 : JP.api,
-        nP = void 0 !== ZP && String(ZP.localId) === pP,
-        DP = null !== (RP = gP.i.getName(pP)) && void 0 !== RP ? RP : null,
-        TP = null !== (SP = HP(pP, "hideNameSeed")) && void 0 !== SP ? SP : null;
-      let hP = null === DP ? null : (0, AP.c)(DP, !sP.featureFlags.canSeeRealPlayerNames, TP) || null,
-        aP = null;
-      if (null === hP && void 0 !== ZP) {
-        const PP = ZP.getEntityType(pP);
-        "Player" !== PP && (hP = (0, lP.l)(ZP, +pP) || null), aP = fP.f.includes(PP) ? PP : null
-      }
-      return {
-        id: pP,
-        shownName: hP,
-        lifeformType: null === hP && null !== (GP = null !== (IP = aP) && void 0 !== IP ? IP : zP) && void 0 !== GP ? GP : null,
-        colour: yP || HP(pP, "killfeedColour") || (nP ? xP : LP),
-        local: nP,
-        realName: DP
-      }
-    }
-    const nP = 32;
-    let DP = [],
-      TP = null,
-      hP = !1,
-      aP = !1;
-
-    function YP(PP) {
-      null === TP ? (DP.length === nP && DP.shift(), DP.push(PP)) : TP(PP())
-    }
-
-    function iP() {
-      aP || (aP = !0, (0, vP.k)(SP.pc.PlayerKilled, (PP => {
-        const JP = (0, jP.f)(PP);
-        (0, jP.b)(JP) && YP((() => yP(JP)))
-      })), (0, vP.k)(SP.pc.CustomKillfeed, (PP => {
-        const JP = (0, jP.f)(PP);
-        (0, jP.b)(JP) && (0, jP.b)(JP.killer) && (0, jP.b)(JP.victim) && YP((() => zP(JP)))
-      })), (0, vP.f)((() => {
-        DP = []
-      })))
-    }
-    const WP = Object.freeze([0, 0, 0]),
-      mP = [0, 0, 0],
-      OP = [0, 0, 0],
-      rP = {
-        kill: {
-          watch(PP) {
-            if (hP = !0, 0 === DP.length) return TP = PP, () => {
-              hP = !1, TP = null
-            };
-            const JP = setTimeout((() => {
-              const JP = DP;
-              DP = [], TP = PP;
-              for (const AP of JP) try {
-                PP(AP())
-              } catch (RP) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", RP)
-              }
-            }), 0);
-            return () => {
-              clearTimeout(JP), hP = !1, TP = null
+      }],
+      Tt = Rt().Type.forSchema({
+        type: "record",
+        fields: mt
+      }),
+      Ot = Rt().Type.forSchema({
+        type: "record",
+        fields: [...mt, {
+          name: "blockData",
+          type: {
+            type: "array",
+            items: {
+              type: "record",
+              fields: [...kt, {
+                name: "data",
+                type: "bytes"
+              }]
             }
           }
-        }
-      },
-      XP = {
-        localPos() {
-          const PP = (0, wP.h)();
-          if (null === PP) return WP;
-          const JP = PP.api.apiView;
-          for (let RP = 0; RP < 3; RP++) mP[RP] = GP.t.localPos(JP, 0, RP);
-          return mP
+        }, {
+          name: "pasteOffset",
+          type: {
+            type: "record",
+            fields: kt
+          }
+        }]
+      }),
+      rt = 2,
+      ft = 6,
+      Kt = 16,
+      it = 4096,
+      qt = Ut.e.Bm,
+      ot = -2147483648;
+    async function It(tt) {
+      const pt = await (0, et.c)(),
+        ht = await Qt(new Uint8Array(await tt.arrayBuffer()), (tt => pt.get(tt)));
+      return {
+        surface: ht.surface,
+        topDown: Bt(ht.columnTops)
+      }
+    }
+    async function Qt(tt, pt) {
+      var ht;
+      if (tt.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const Lt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength).getUint32(0, !0);
+      if (Lt > ft) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const Rt = (Lt >= rt ? Ot : Tt).decode(At.Um.from(tt.subarray(4)), 0).value;
+      if (!Rt) throw new Error("The file isn't a schematic.");
+      if (0 === Rt.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const Ut = null !== (ht = Rt.pasteOffset) && void 0 !== ht ? ht : {
+          x: 0,
+          y: 0,
+          z: 0
         },
-        targetedBlockPos() {
-          const PP = (0, wP.h)();
-          if (null === PP || GP.t.targetBlockId(PP.api.apiView, 0) === GP._c) return null;
-          for (let JP = 0; JP < 3; JP++) OP[JP] = GP.t.targetBlock(PP.api.apiView, 0, JP);
-          return OP
+        Gt = [Ut.x, Ut.y, Ut.z].map((tt => Math.floor(tt / qt))),
+        et = Rt.chunkData.map((tt => ({
+          x: tt.x + Gt[0],
+          y: tt.y + Gt[1],
+          z: tt.z + Gt[2],
+          rle: tt.rle
+        }))),
+        kt = new Map;
+      for (const [At, Tt] of et.entries()) {
+        const tt = new Uint16Array(qt ** 3);
+        bt.decode(Tt.rle, tt), kt.set(`${Tt.x},${Tt.y},${Tt.z}`, tt), At % Kt === Kt - 1 && await Dt()
+      }
+      const mt = (tt, pt, ht) => tt * qt * qt + pt * qt + ht,
+        it = (tt, pt, ht) => {
+          var Lt, Rt;
+          const At = Math.floor(tt / qt),
+            bt = Math.floor(pt / qt),
+            Ut = Math.floor(ht / qt);
+          return null !== (Lt = null === (Rt = kt.get(`${At},${bt},${Ut}`)) || void 0 === Rt ? void 0 : Rt[mt(tt - At * qt, pt - bt * qt, ht - Ut * qt)]) && void 0 !== Lt ? Lt : 0
+        },
+        It = new Map,
+        Qt = [],
+        Bt = [];
+      for (const [At, bt] of et.entries()) {
+        const tt = kt.get(`${bt.x},${bt.y},${bt.z}`),
+          ht = [bt.x * qt, bt.y * qt, bt.z * qt],
+          Lt = (pt, Lt, Rt) => pt < 0 || Lt < 0 || Rt < 0 || pt >= qt || Lt >= qt || Rt >= qt ? it(ht[0] + pt, ht[1] + Lt, ht[2] + Rt) : tt[mt(pt, Lt, Rt)],
+          Rt = `${bt.x},${bt.z}`;
+        let Ut = It.get(Rt);
+        void 0 === Ut && (Ut = {
+          chunkX: bt.x,
+          chunkZ: bt.z,
+          heights: new Int32Array(qt * qt).fill(ot),
+          colours: new Uint8Array(qt * qt * 3)
+        }, It.set(Rt, Ut));
+        for (let At = 0; At < qt; At++)
+          for (let Rt = 0; Rt < qt; Rt++)
+            for (let bt = 0; bt < qt; bt++) {
+              const Gt = tt[mt(At, Rt, bt)];
+              if (0 === Gt) continue;
+              const et = ht[0] + At,
+                kt = ht[1] + Rt,
+                Tt = ht[2] + bt,
+                Ot = pt(Gt);
+              if (null === Ot) continue;
+              const rt = bt * qt + At;
+              kt > Ut.heights[rt] && (Ut.heights[rt] = kt, Ut.colours.set(Ot, 3 * rt));
+              !Yt(Gt) && (Yt(Lt(At + 1, Rt, bt)) || Yt(Lt(At - 1, Rt, bt)) || Yt(Lt(At, Rt + 1, bt)) || Yt(Lt(At, Rt - 1, bt)) || Yt(Lt(At, Rt, bt + 1)) || Yt(Lt(At, Rt, bt - 1))) && (Qt.push(et, kt, Tt), Bt.push(Ot[0], Ot[1], Ot[2]))
+            }
+        At % Kt === Kt - 1 && await Dt()
+      }
+      if (0 === Qt.length) throw new Error("The schematic has no blocks in it.");
+      return {
+        name: Rt.name,
+        surface: {
+          positions: Int32Array.from(Qt),
+          colours: Uint8Array.from(Bt),
+          count: Qt.length / 3
+        },
+        columnTops: [...It.values()]
+      }
+    }
+
+    function Yt(tt) {
+      if (0 === tt) return !0;
+      const pt = Gt.g[tt];
+      return void 0 === pt || pt.sO || pt.transTex || !1 === pt.solid
+    }
+
+    function Bt(tt) {
+      let pt = 1 / 0,
+        ht = -1 / 0,
+        Lt = 1 / 0,
+        Rt = -1 / 0;
+      for (const {
+          chunkX: rt,
+          chunkZ: ft,
+          heights: Kt
         }
+        of tt) Kt.forEach(((tt, At) => {
+        if (tt === ot) return;
+        const bt = rt * qt + At % qt,
+          Ut = ft * qt + Math.floor(At / qt);
+        pt = Math.min(pt, bt), ht = Math.max(ht, bt), Lt = Math.min(Lt, Ut), Rt = Math.max(Rt, Ut)
+      }));
+      const At = ht - pt + 1,
+        bt = Rt - Lt + 1,
+        Ut = Math.max(1, Math.ceil(At / it), Math.ceil(bt / it)),
+        Gt = Math.ceil(At / Ut),
+        et = Math.ceil(bt / Ut),
+        kt = document.createElement("canvas");
+      kt.width = Gt, kt.height = et;
+      const mt = kt.getContext("2d");
+      if (!mt) throw new Error("Couldn't draw the schematic from above.");
+      const Tt = mt.createImageData(Gt, et),
+        Ot = new Int32Array(Gt * et).fill(ot);
+      for (const {
+          chunkX: rt,
+          chunkZ: ft,
+          heights: Kt,
+          colours: it
+        }
+        of tt) Kt.forEach(((tt, pt) => {
+        const Rt = rt * qt + pt % qt,
+          At = ft * qt + Math.floor(pt / qt),
+          bt = Math.floor((At - Lt) / Ut) * Gt + Math.floor((ht - Rt) / Ut);
+        tt === ot || tt <= Ot[bt] || (Ot[bt] = tt, Tt.data.set(it.subarray(3 * pt, 3 * pt + 3), 4 * bt), Tt.data[4 * bt + 3] = 255)
+      }));
+      return mt.putImageData(Tt, 0, 0), {
+        maxX: ht,
+        minZ: Lt,
+        width: Gt * Ut,
+        depth: et * Ut,
+        canvas: kt
       }
-  },
-  45144: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => wP,
-      h: () => lP,
-      l: () => GP
-    });
-    var AP = RP(1509),
-      fP = RP(45122);
-    const sP = new TextDecoder,
-      SP = new TextEncoder;
-
-    function GP(PP, JP) {
-      const RP = PP.queries.entityName(JP);
-      if (RP === fP.Gc) return;
-      const SP = PP.memoryData(PP.scratch(), 4 + RP, 4, "entity_name's answer");
-      if (!SP) return;
-      const GP = SP.getUint32(0, !0),
-        lP = sP.decode(new Uint8Array(SP.buffer, SP.byteOffset + 4, RP));
-      return (0, AP.c)(lP, !1, GP === fP.Sd ? null : GP)
     }
 
-    function lP(PP, JP, RP) {
-      const AP = SP.encode(RP);
-      if (AP.length > fP.yb) return !1;
-      const sP = PP.memoryView(Uint8Array, PP.scratch(), AP.length, "has_effect's name");
-      return !!sP && (sP.set(AP), 1 === PP.queries.hasEffect(JP, AP.length))
-    }
-
-    function wP(PP, JP, RP, AP) {
-      const SP = PP.queries.blockData(JP, RP, AP);
-      if (SP === fP.Gc) return;
-      const GP = PP.memoryView(Uint8Array, PP.scratch(), SP, "block_data's answer");
-      return GP ? JSON.parse(sP.decode(GP)) : void 0
-    }
-  },
-  45128: (PP, JP, RP) => {
-    RP.d(JP, {
-      A: () => NP,
-      E: () => iP,
-      F: () => aP,
-      H: () => TP,
-      K: () => mP,
-      L: () => ZP,
-      P: () => nP,
-      Q: () => pP,
-      R: () => YP,
-      V: () => rP,
-      Y: () => yP,
-      _: () => cP,
-      cb: () => LP,
-      e: () => fP,
-      fb: () => xP,
-      gb: () => HP,
-      h: () => oP,
-      hb: () => DP,
-      i: () => XP,
-      k: () => OP,
-      o: () => vP,
-      s: () => zP,
-      u: () => WP,
-      w: () => hP
-    });
-    var AP = RP(3547);
-    const fP = {
-      Chat: 49,
-      UiRequestResponded: 91,
-      CodeCollab: 89,
-      SetCustomLobbyBlock: 60,
-      UpdateBook: 56,
-      UpdateBoard: 33,
-      UpdateMyCosmetic: 45,
-      PlayEmote: 90,
-      ReqDiscordReportKey: 9,
-      UserReport: 11,
-      LobbyReport: 12,
-      CustomGameReport: 13,
-      IgnoreUser: 34,
-      ShopMenuChanged: 26,
-      GeneralCookieSet: 72,
-      CompleteTask: 69,
-      OpenIronChest: 80,
-      ChangeIronChestPasskey: 81,
-      StopSleeping: 78,
-      AnalyticsUpdate: 3,
-      AchievementRequest: 97,
-      GameCodeMessage: 98,
-      UiRequestResp: 15,
-      QteResponse: 16,
-      ItemBought: 25,
-      LeaderboardRequest: 40,
-      UpdateNameTag: 53,
-      LobbyManage: 96
-    };
-
-    function sP(PP, JP) {
-      return !ArrayBuffer.isView(PP) || PP instanceof DataView ? Array.isArray(PP) ? PP.map((PP => JP(PP))) : PP : Array.from(PP, (PP => JP(PP)))
-    }
-
-    function SP(PP) {
-      if ("string" !== typeof PP) return PP;
-      for (let JP = 0; JP < PP.length; JP++) {
-        const RP = PP.charCodeAt(JP);
-        if (RP >= 55296 && RP <= 57343) return lP.decode(GP.encode(PP))
-      }
-      return PP
-    }
-    const GP = new TextEncoder,
-      lP = new TextDecoder;
-
-    function wP(PP) {
-      return PP
-    }
-    let IP;
-
-    function gP(PP) {
-      return null === PP || "object" !== typeof PP ? PP : [SP(PP.policy), SP(PP.RI)]
-    }
-
-    function jP(PP) {
-      return null === PP || "object" !== typeof PP ? PP : [sP(PP.Ks, wP), sP(PP.jG, wP)]
-    }
-
-    function vP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.GI), SP(JP.lI)];
-      var JP
-    }
-
-    function yP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [JP.id, JP.VG];
-      var JP
-    }
-
-    function zP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [JP.vR, SP(JP.yR), JP.zR, SP(JP.LR), JP.DR, JP.hR, JP.LI, SP(JP.HI), SP(JP.ZI)];
-      var JP
-    }
-
-    function pP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [sP(JP.GG, wP), JP.lG];
-      var JP
-    }
-
-    function xP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [sP(JP.cI, (PP => SP(PP))), SP(JP.FI), JP.kI];
-      var JP
-    }
-
-    function LP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [sP(JP.Vw, wP), SP(JP.Ew), SP(JP.uw), JP.JI];
-      var JP
-    }
-
-    function HP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.YA), SP(JP.iA)];
-      var JP
-    }
-
-    function ZP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.JG)];
-      var JP
-    }
-
-    function nP(PP) {
-      return SP(PP)
-    }
-
-    function DP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.vI), SP(JP.yI), SP(JP.policy), SP(JP.RI), sP(JP.zI, (PP => SP(PP)))];
-      var JP
-    }
-
-    function TP(PP) {
-      return gP(PP)
-    }
-
-    function hP(PP) {
-      return gP(PP)
-    }
-
-    function aP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.nI)];
-      var JP
-    }
-
-    function YP(PP) {
-      return PP
-    }
-
-    function iP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.AI), SP(JP.fI)];
-      var JP
-    }
-
-    function WP(PP) {
-      return SP(PP)
-    }
-
-    function mP(PP) {
-      return jP(PP)
-    }
-
-    function OP(PP) {
-      return jP(PP)
-    }
-
-    function rP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.pI)];
-      var JP
-    }
-
-    function XP(PP) {
-      return (IP ??= (0, AP.d)().map((PP => PP.name)), IP).map((JP => {
-        return "string" === typeof(RP = PP[JP]) ? SP(RP) : sP(RP, wP);
-        var RP
+    function Dt() {
+      return new Promise((tt => {
+        setTimeout(tt, 0)
       }))
     }
-
-    function oP(PP) {
-      return SP(PP)
-    }
-
-    function NP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [SP(JP.KI), SP(JP.BI)];
-      var JP
-    }
-
-    function cP(PP) {
-      return null === (JP = PP) || "object" !== typeof JP ? JP : [JP.hI, JP.aI, JP.YI];
-      var JP
+  },
+  43945: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Rt
+    });
+    var Lt = ht(43951);
+    async function Rt() {
+      const {
+        averageColors: tt
+      } = await ht.e(268).then((() => ht(37657)));
+      return new Lt.b(tt)
     }
   },
-  11763: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP,
-      i: () => sP
+  43951: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Ut,
+      f: () => bt
     });
-    var AP = RP(11693);
-    const fP = "Air",
-      sP = Object.freeze(new AP.f(fP, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
-  },
-  43070: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
-    });
-    class AP {
-      constructor() {
-        this.members = new Map
+    var Lt = ht(11932);
+    const Rt = {
+        Water: [63, 118, 228],
+        Lava: [232, 110, 30]
+      },
+      At = [150, 150, 150],
+      bt = -2147483648;
+    class Ut {
+      constructor(tt) {
+        this.averages = tt, this.byId = new Map
       }
-      apply(PP) {
-        const JP = {
-          added: [],
-          removed: [],
-          settingChanges: []
-        };
-        for (const AP of PP.GP) {
-          let PP = this.members.get(AP.lP);
-          if (PP || (PP = {
-              name: null,
-              settings: {}
-            }, this.members.set(AP.lP, PP), JP.added.push(AP.lP)), null !== AP.wP && (PP.name = AP.wP), null !== AP.IP || AP.gP.length > 0) {
-            const RP = null === AP.IP ? {} : JSON.parse(AP.IP);
-            Object.assign(PP.settings, RP);
-            for (const JP of AP.gP) delete PP.settings[JP], RP[JP] = void 0;
-            JP.settingChanges.push({
-              playerId: AP.lP,
-              settings: RP
-            })
-          }
-        }
-        for (const AP of PP.jP) {
-          const PP = this.members.get(AP);
-          var RP;
-          if (PP) this.members.delete(AP), JP.removed.push({
-            playerId: AP,
-            name: null !== (RP = PP.name) && void 0 !== RP ? RP : void 0
-          })
-        }
-        return JP
+      get(tt) {
+        var pt, ht, bt, Ut, Gt;
+        const et = this.byId.get(tt);
+        if (void 0 !== et) return et;
+        const kt = null !== (pt = null === (ht = Lt.g[tt]) || void 0 === ht ? void 0 : ht.name) && void 0 !== pt ? pt : "",
+          mt = kt.split("|")[0],
+          Tt = null !== (bt = this.averages[kt]) && void 0 !== bt ? bt : this.averages[mt],
+          Ot = null !== (Ut = null !== (Gt = null === Tt || void 0 === Tt ? void 0 : Tt[0]) && void 0 !== Gt ? Gt : Rt[mt]) && void 0 !== Ut ? Ut : 0 === (null === Tt || void 0 === Tt ? void 0 : Tt.length) ? null : At;
+        return this.byId.set(tt, Ot), Ot
       }
-      has(PP) {
-        return this.members.has(PP)
+      getDrawnIds() {
+        const tt = new Uint8Array(65536);
+        for (let pt = 1; pt < 65536; pt++) void 0 !== Lt.g[pt] && null !== this.get(pt) && (tt[pt] = 1);
+        return tt
       }
-      ids() {
-        return [...this.members.keys()]
-      }
-      getName(PP) {
-        var JP, RP;
-        return null !== (JP = null === (RP = this.members.get(PP)) || void 0 === RP ? void 0 : RP.name) && void 0 !== JP ? JP : void 0
-      }
-      getSettings(PP) {
-        var JP;
-        return null === (JP = this.members.get(PP)) || void 0 === JP ? void 0 : JP.settings
-      }
-      getSetting(PP, JP) {
-        var RP;
-        return null === (RP = this.members.get(PP)) || void 0 === RP ? void 0 : RP.settings[JP]
-      }
-      clear() {
-        this.members.clear()
+      drawPixel(tt, pt, ht, Lt, Rt, At) {
+        const Ut = function(tt, pt, ht) {
+            const Lt = tt - pt + (tt - ht);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * Lt))
+          }(Lt, Rt === bt ? Lt : Rt, At === bt ? Lt : At),
+          Gt = this.get(ht);
+        tt[pt] = Gt[0] * Ut, tt[pt + 1] = Gt[1] * Ut, tt[pt + 2] = Gt[2] * Ut, tt[pt + 3] = 255
       }
     }
+  },
+  12051: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Rt,
+      c: () => At
+    });
+    var Lt = ht(11984);
+    const Rt = "Air",
+      At = Object.freeze(new Lt.f(Rt, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

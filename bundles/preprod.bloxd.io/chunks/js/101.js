@@ -1,598 +1,598 @@
 export const id = 101;
 export const ids = [101];
 export const modules = {
-  6695: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => wP,
-      f: () => GP,
-      g: () => lP,
-      k: () => fP,
-      l: () => sP
+  6984: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => et,
+      d: () => Ut,
+      e: () => Gt,
+      g: () => Rt,
+      i: () => At
     });
-    var AP = RP(6697);
+    var Lt = ht(6987);
 
-    function fP(PP, JP) {
-      return "load" === JP ? `wb:${PP}` : `wb:${PP}:${JP}`
+    function Rt(tt, pt) {
+      return "load" === pt ? `wb:${tt}` : `wb:${tt}:${pt}`
     }
 
-    function sP(PP) {
-      if (PP.length < 2 || "w" !== PP[0] || "b" !== PP[1]) return null;
-      if (2 === PP.length) return "load";
-      if (3 === PP.length || ":" !== PP[2]) return null;
-      let JP = 3;
-      for (; JP < PP.length && ":" !== PP[JP];) JP++;
-      return JP === PP.length ? "load" : SP(PP, JP + 1, "ahead") ? "ahead" : SP(PP, JP + 1, "reload") ? "reload" : "optional"
+    function At(tt) {
+      if (tt.length < 2 || "w" !== tt[0] || "b" !== tt[1]) return null;
+      if (2 === tt.length) return "load";
+      if (3 === tt.length || ":" !== tt[2]) return null;
+      let pt = 3;
+      for (; pt < tt.length && ":" !== tt[pt];) pt++;
+      return pt === tt.length ? "load" : bt(tt, pt + 1, "ahead") ? "ahead" : bt(tt, pt + 1, "reload") ? "reload" : "optional"
     }
 
-    function SP(PP, JP, RP) {
-      if (PP.length - JP !== RP.length) return !1;
-      for (let AP = 0; AP < RP.length; AP++)
-        if (PP[JP + AP] !== RP[AP]) return !1;
+    function bt(tt, pt, ht) {
+      if (tt.length - pt !== ht.length) return !1;
+      for (let Lt = 0; Lt < ht.length; Lt++)
+        if (tt[pt + Lt] !== ht[Lt]) return !1;
       return !0
     }
 
-    function GP(PP) {
-      if (null === sP(PP) || 2 === PP.length) return null;
-      const JP = PP.indexOf(":", 3),
-        RP = -1 === JP ? PP.slice(3) : PP.slice(3, JP);
-      return Object.prototype.hasOwnProperty.call(AP.d, RP) ? RP : "other"
+    function Ut(tt) {
+      if (null === At(tt) || 2 === tt.length) return null;
+      const pt = tt.indexOf(":", 3),
+        ht = -1 === pt ? tt.slice(3) : tt.slice(3, pt);
+      return Object.prototype.hasOwnProperty.call(Lt.d, ht) ? ht : "other"
     }
 
-    function lP(PP) {
-      const JP = "bloxd_wasm_";
-      return "bloxd_wasm" === PP ? "core" : PP.startsWith(JP) ? PP.slice(11) : PP
+    function Gt(tt) {
+      const pt = "bloxd_wasm_";
+      return "bloxd_wasm" === tt ? "core" : tt.startsWith(pt) ? tt.slice(11) : tt
     }
 
-    function wP(PP) {
-      return "load" === sP(PP)
+    function et(tt) {
+      return "load" === At(tt)
     }
   },
-  6697: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => AP
+  6987: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Lt
     });
-    const AP = {
-      bloxd_wasm: () => "c9b29bb8051f92b671f7034d5c522e04a6e028eb1f1731a7ed200b7f5f8ed8a1",
-      bloxd_wasm_client: () => "83f5b7b13745d576e1c494a92feba90187f2aabcb3f19007298c6c3781713cdb",
-      bloxd_wasm_workers: () => "b418c70f677b9af77d72d17ec14ddf4d04324b9ac55723904833c9a7d1a52d72",
-      bloxd_wasm_models: () => "ade2593cbc057db217b1cfeaa849b0147a7032addecf707e15bb39699124e986",
-      bloxd_wasm_webgpu: () => "795a4a9f0504d0a1da9655e39cbb0e396e8dcb58be8a203f6303c62731fb6bc9",
-      bloxd_wasm_webgl: () => "770485a895076e155dc13419bc6c818063663a6cd94e22cd762012eaee791213",
-      bloxd_wasm_webgl1: () => "fe0540a7df6f2dd02c1dba96fcd8a365b6db05bf3406f2ab729f864ce778b3d4",
-      bloxd_wasm_replay: () => "a4bd71eef0a1083decce27d1fee9939a63b17b6750b4ee50e88e54d61177247d",
-      bloxd_wasm_recorder: () => "c01c0340af824738605d830a08d9310e99678828aa440dc91802a8d2ed26d5f9",
-      bloxd_wasm_anim: () => "6dfc9ad20a6207878f7bfcda380aa992e4fca2c5af5418d54501dc8ffd352cdc",
-      bloxd_wasm_textures: () => "e90b06c08a8f6daa2f9e633a938239af785b7b109fc43ffed0ee6044e6ee72f2",
-      bloxd_wasm_shader_pack: () => "14c387cb64e52f8f80e4900ad0f6d49db48b0b6a50ad3a0e1ba8eaaef826c26d"
+    const Lt = {
+      bloxd_wasm: () => "225bd9691c4f0000bee20e1f072c1cd7d2ba5fce6d1e5d0cabdc4d089292fd86",
+      bloxd_wasm_client: () => "b3eaf28fbb84e7c133ad30c3068868c7a4c57ee4c62621991716f67bc1bba44a",
+      bloxd_wasm_workers: () => "96458438027bc679d70b5fda056b34ee268d22ad08982cd9e53e8c7b5f31d234",
+      bloxd_wasm_models: () => "d3737ea47e4cafeb664bf7f032b9391cf66c02415f0abe2860a58bc8dd124d24",
+      bloxd_wasm_webgpu: () => "8f821cb4edafb50b67335f96d474e82f26cc24057c0eb208124b122758b8de03",
+      bloxd_wasm_webgl: () => "909d93795a5f6b14ecfceb6cf738267914a7c075d301ef91e123944746394663",
+      bloxd_wasm_webgl1: () => "6db6720d8ca37747f10415043179727a7fd51fe610666ac263f6cd26810e77de",
+      bloxd_wasm_replay: () => "7cd581c4dc076f58848984af5f04100c0fdaac1be1ae1974c25af9be981f0bd2",
+      bloxd_wasm_recorder: () => "450acad6044f31c6fc8af5dd43f6ae15f0b7686dd7ba9ddea09597de8b5ef0e6",
+      bloxd_wasm_anim: () => "8df57feb1062abe55b2286080801b00856e56dea9d5a8838327373bf0604422f",
+      bloxd_wasm_textures: () => "4c18f809a6ba2a122083b8c758789aeb74c6fb2e6faa18101907a100a06681f6",
+      bloxd_wasm_shader_pack: () => "abea048b51e02784de4d9a991524d74bcbc0d789de18be9047945e4afdeea4ee"
     }
   },
-  6693: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => BJ,
-      e: () => LR,
-      i: () => uJ,
-      m: () => AR,
-      q: () => bJ,
-      s: () => PR,
-      w: () => qJ,
-      x: () => MJ,
-      z: () => OJ,
-      B: () => xR,
-      F: () => pR,
-      I: () => UJ,
-      J: () => kJ
+  6975: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Hp,
+      f: () => Ih,
+      g: () => ph,
+      j: () => Ah,
+      m: () => Sp,
+      o: () => hh,
+      q: () => yp,
+      s: () => zp,
+      v: () => dp,
+      y: () => oh,
+      A: () => qh,
+      C: () => ap,
+      G: () => Zp
     });
-    var AP = RP(3038);
-    const fP = Function.prototype.toString,
-      sP = RegExp.prototype.exec,
-      SP = Reflect.apply,
-      GP = Function.prototype.call,
-      lP = Function.prototype.apply,
-      wP = Function.prototype.bind,
-      IP = Object.defineProperty,
-      gP = Uint8Array;
-    let jP, vP;
+    var Lt = ht(3042);
+    const Rt = Function.prototype.toString,
+      At = RegExp.prototype.exec,
+      bt = Reflect.apply,
+      Ut = Function.prototype.call,
+      Gt = Function.prototype.apply,
+      et = Function.prototype.bind,
+      kt = Object.defineProperty,
+      mt = Uint8Array;
+    let Tt, Ot;
     try {
-      jP = globalThis.crypto, vP = void 0 === jP || null === jP ? void 0 : jP.getRandomValues
+      Tt = globalThis.crypto, Ot = void 0 === Tt || null === Tt ? void 0 : Tt.getRandomValues
     } catch {}
-    const yP = "bloxdBindApply";
-    let zP;
+    const rt = "bloxdBindApply";
+    let ft;
     try {
-      const PP = GP;
-      IP(PP, yP, {
+      const tt = Ut;
+      kt(tt, rt, {
         __proto__: null,
-        value: wP,
+        value: et,
         configurable: !0
       });
       try {
-        zP = PP[yP](lP)
+        ft = tt[rt](Gt)
       } finally {
-        delete PP[yP]
+        delete tt[rt]
       }
     } catch {}
-    const pP = 16,
-      xP = 256,
-      LP = 0,
-      HP = 1,
-      ZP = 2,
-      nP = 3;
-    let DP, TP = LP,
-      hP = SP,
-      aP = 0;
+    const Kt = 16,
+      it = 256,
+      qt = 0,
+      ot = 1,
+      It = 2,
+      Qt = 3;
+    let Yt, Bt = qt,
+      Dt = bt,
+      Mt = 0;
 
-    function YP(PP, JP) {
-      return PP === `function ${JP}() { [native code] }` || PP === `function ${JP}() {\n    [native code]\n}`
+    function Ct(tt, pt) {
+      return tt === `function ${pt}() { [native code] }` || tt === `function ${pt}() {\n    [native code]\n}`
     }
-    const iP = 0,
-      WP = 1,
-      mP = 2;
-    let OP = iP;
+    const jt = 0,
+      lt = 1,
+      Xt = 2;
+    let st = jt;
 
-    function rP(PP, JP, RP) {
-      if (OP === mP && TP === HP && ! function() {
-          const PP = DP;
-          return aP >= xP && (hP(vP, jP, [PP]), aP = 0), PP[aP++] < 256 / pP
-        }()) return function(PP, JP, RP) {
-        return hP(PP, JP, RP ?? 0)
+    function dt(tt, pt, ht) {
+      if (st === Xt && Bt === ot && ! function() {
+          const tt = Yt;
+          return Mt >= it && (Dt(Ot, Tt, [tt]), Mt = 0), tt[Mt++] < 256 / Kt
+        }()) return function(tt, pt, ht) {
+        return Dt(tt, pt, ht ?? 0)
       }(...arguments);
-      if (OP === iP || TP === ZP) return SP(PP, JP, RP);
-      let AP;
-      OP = iP;
+      if (st === jt || Bt === It) return bt(tt, pt, ht);
+      let Lt;
+      st = jt;
       try {
-        TP === LP && (TP = nP, TP = function() {
-          const PP = SP(fP, SP, []);
-          if (YP(PP, "apply")) return ZP;
-          if (null === SP(sP, /\(\.\.\.arguments\)/, [PP]) && null === SP(sP, /^function\s*\(\.\.\.[\w$]+\)/, [PP])) return ZP;
-          if ("function" !== typeof zP || "function" !== typeof GP || "function" !== typeof lP || "function" !== typeof wP || "function" !== typeof IP || "function" !== typeof vP || "function" !== typeof gP || !YP(SP(fP, GP, []), "call") || !YP(SP(fP, lP, []), "apply") || !YP(SP(fP, wP, []), "bind") || !YP(SP(fP, IP, []), "defineProperty") || !YP(SP(fP, vP, []), "getRandomValues") || !YP(SP(fP, gP, []), "Uint8Array")) return ZP;
-          const JP = zP,
-            RP = {},
-            AP = function(PP) {
-              return this === RP && PP === RP
+        Bt === qt && (Bt = Qt, Bt = function() {
+          const tt = bt(Rt, bt, []);
+          if (Ct(tt, "apply")) return It;
+          if (null === bt(At, /\(\.\.\.arguments\)/, [tt]) && null === bt(At, /^function\s*\(\.\.\.[\w$]+\)/, [tt])) return It;
+          if ("function" !== typeof ft || "function" !== typeof Ut || "function" !== typeof Gt || "function" !== typeof et || "function" !== typeof kt || "function" !== typeof Ot || "function" !== typeof mt || !Ct(bt(Rt, Ut, []), "call") || !Ct(bt(Rt, Gt, []), "apply") || !Ct(bt(Rt, et, []), "bind") || !Ct(bt(Rt, kt, []), "defineProperty") || !Ct(bt(Rt, Ot, []), "getRandomValues") || !Ct(bt(Rt, mt, []), "Uint8Array")) return It;
+          const pt = ft,
+            ht = {},
+            Lt = function(tt) {
+              return this === ht && tt === ht
             };
           try {
-            if (!0 !== JP(AP, RP, [RP])) return ZP;
-            const PP = new gP(xP);
-            JP(vP, jP, [PP]), DP = PP
+            if (!0 !== pt(Lt, ht, [ht])) return It;
+            const tt = new mt(it);
+            pt(Ot, Tt, [tt]), Yt = tt
           } catch {
-            return ZP
+            return It
           }
-          return hP = JP, HP
-        }()), AP = SP(PP, JP, RP)
-      } catch (yP) {
-        throw TP = ZP, yP
+          return Dt = pt, ot
+        }()), Lt = bt(tt, pt, ht)
+      } catch (rt) {
+        throw Bt = It, rt
       }
-      return OP = mP, AP
+      return st = Xt, Lt
     }
-    let XP = SP;
+    let Wt = bt;
 
-    function oP() {
-      return (XP === SP ? 0 : 3) + OP
-    }
-
-    function NP() {
-      const PP = oP();
-      return XP = SP, PP
+    function ut() {
+      return (Wt === bt ? 0 : 3) + st
     }
 
-    function cP(PP) {
-      XP = PP >= 3 ? rP : SP, OP = PP % 3
-    }
-    const FP = Function.prototype.toString,
-      kP = Object.getOwnPropertyDescriptor,
-      qP = Object.prototype.hasOwnProperty,
-      eP = RegExp.prototype.exec,
-      dP = TextEncoder.prototype.encodeInto,
-      KP = String.prototype.startsWith,
-      BP = Number.prototype.toString,
-      QP = WeakMap.prototype.get,
-      CP = WeakMap.prototype.set,
-      MP = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
-      UP = new TextEncoder,
-      tP = new Uint8Array(1024),
-      bP = 9999999,
-      VP = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
-      EP = new WeakMap;
-
-    function uP(PP) {
-      if ("function" !== typeof PP) return "#a0.0";
-      const JP = XP(QP, EP, [PP]);
-      if (void 0 !== JP) return JP;
-      const RP = XP(FP, PP, []),
-        AP = RP.length > bP ? bP : RP.length,
-        fP = `#${function(PP,JP){const RP=XP(eP,MP,[JP]);if(null===RP)return"s";const AP=RP[1];if("ProxyObject"===AP)return"p";if(""!==AP)return XP(KP,AP,["bound "])?"b":"n";try{const JP=kP(PP,"name"),RP=void 0!==JP&&XP(qP,JP,["value"])?JP.value:void 0;return"string"===typeof RP&&XP(KP,RP,["bound "])?"b":"p"}catch{return"p"}}(PP,RP)}${AP}.${function(PP){const{written:JP}=XP(dP,UP,[PP,tP]);let RP=2166136261;for(let AP=0;AP<JP;AP++)RP=(RP^tP[AP])>>>0,RP=RP+(RP<<1)+(RP<<4)+(RP<<7)+(RP<<8)+(RP<<24)>>>0;return XP(BP,RP,[36])}(RP)}`;
-      return XP(CP, EP, [PP, fP]), fP
+    function Pt() {
+      const tt = ut();
+      return Wt = bt, tt
     }
 
-    function PJ(PP) {
-      const JP = XP(eP, VP, [PP]);
-      return null === JP ? PP : JP[1]
+    function gt(tt) {
+      Wt = tt >= 3 ? dt : bt, st = tt % 3
     }
-    var JJ = RP(3053),
-      RJ = RP(6695);
-    const AJ = Function.prototype.toString,
-      fJ = Object.getOwnPropertyDescriptor,
-      sJ = RegExp.prototype.exec,
-      SJ = Object.prototype.hasOwnProperty,
-      GJ = Set.prototype.has,
-      lJ = WeakMap.prototype.get,
-      wJ = WeakMap.prototype.set,
-      IJ = Reflect.get,
-      gJ = Object.getPrototypeOf,
-      jJ = Date.now,
-      vJ = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+    const Ft = Function.prototype.toString,
+      nt = Object.getOwnPropertyDescriptor,
+      vt = Object.prototype.hasOwnProperty,
+      Zt = RegExp.prototype.exec,
+      yt = TextEncoder.prototype.encodeInto,
+      Nt = String.prototype.startsWith,
+      wt = Number.prototype.toString,
+      xt = WeakMap.prototype.get,
+      Ht = WeakMap.prototype.set,
+      Vt = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      ct = new TextEncoder,
+      zt = new Uint8Array(1024),
+      Et = 9999999,
+      St = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      Jt = new WeakMap;
 
-    function yJ(PP, JP, RP) {
+    function tp(tt) {
+      if ("function" !== typeof tt) return "#a0.0";
+      const pt = Wt(xt, Jt, [tt]);
+      if (void 0 !== pt) return pt;
+      const ht = Wt(Ft, tt, []),
+        Lt = ht.length > Et ? Et : ht.length,
+        Rt = `#${function(tt,pt){const ht=Wt(Zt,Vt,[pt]);if(null===ht)return"s";const Lt=ht[1];if("ProxyObject"===Lt)return"p";if(""!==Lt)return Wt(Nt,Lt,["bound "])?"b":"n";try{const pt=nt(tt,"name"),ht=void 0!==pt&&Wt(vt,pt,["value"])?pt.value:void 0;return"string"===typeof ht&&Wt(Nt,ht,["bound "])?"b":"p"}catch{return"p"}}(tt,ht)}${Lt}.${function(tt){const{written:pt}=Wt(yt,ct,[tt,zt]);let ht=2166136261;for(let Lt=0;Lt<pt;Lt++)ht=(ht^zt[Lt])>>>0,ht=ht+(ht<<1)+(ht<<4)+(ht<<7)+(ht<<8)+(ht<<24)>>>0;return Wt(wt,ht,[36])}(ht)}`;
+      return Wt(Ht, Jt, [tt, Rt]), Rt
+    }
+
+    function pp(tt) {
+      const pt = Wt(Zt, St, [tt]);
+      return null === pt ? tt : pt[1]
+    }
+    var hp = ht(3063),
+      Lp = ht(6984);
+    const Rp = Function.prototype.toString,
+      Ap = Object.getOwnPropertyDescriptor,
+      bp = RegExp.prototype.exec,
+      Up = Object.prototype.hasOwnProperty,
+      Gp = Set.prototype.has,
+      ep = WeakMap.prototype.get,
+      kp = WeakMap.prototype.set,
+      mp = Reflect.get,
+      Tp = Object.getPrototypeOf,
+      Op = Date.now,
+      rp = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+
+    function fp(tt, pt, ht) {
       return {
-        code: PP,
-        holder: JP,
-        key: RP,
+        code: tt,
+        holder: pt,
+        key: ht,
         ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-        native: new RegExp(`^function (get )?${RP}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
+        native: new RegExp(`^function (get )?${ht}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
       }
     }
 
-    function zJ() {
-      return vJ
+    function Kp() {
+      return rp
     }
-    const pJ = vJ?.Instance.prototype,
-      xJ = vJ?.Memory.prototype;
+    const ip = rp?.Instance.prototype,
+      qp = rp?.Memory.prototype;
 
-    function LJ() {
-      return xJ
+    function op() {
+      return qp
     }
-    let HJ, ZJ;
+    let Ip, Qp;
     try {
-      const PP = globalThis.crypto,
-        JP = PP?.subtle;
-      HJ = PP ? gJ(PP) : void 0, ZJ = JP ? gJ(JP) : void 0
+      const tt = globalThis.crypto,
+        pt = tt?.subtle;
+      Ip = tt ? Tp(tt) : void 0, Qp = pt ? Tp(pt) : void 0
     } catch {}
 
-    function nJ(PP, JP) {
-      for (let RP = PP; void 0 !== RP && null !== RP; RP = gJ(RP)) {
-        const PP = fJ(RP, JP);
-        if (PP) return PP
+    function Yp(tt, pt) {
+      for (let ht = tt; void 0 !== ht && null !== ht; ht = Tp(ht)) {
+        const tt = Ap(ht, pt);
+        if (tt) return tt
       }
     }
-    const DJ = [yJ("in", zJ, "instantiate", {
+    const Bp = [fp("in", Kp, "instantiate", {
       tier: "weighted",
       onNamespace: !0
-    }), yJ("is", zJ, "instantiateStreaming", {
+    }), fp("is", Kp, "instantiateStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), yJ("co", zJ, "compile", {
+    }), fp("co", Kp, "compile", {
       tier: "weighted",
       onNamespace: !0
-    }), yJ("cs", zJ, "compileStreaming", {
+    }), fp("cs", Kp, "compileStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), yJ("mo", zJ, "Module", {
+    }), fp("mo", Kp, "Module", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), yJ("it", zJ, "Instance", {
+    }), fp("it", Kp, "Instance", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), yJ("me", zJ, "Memory", {
+    }), fp("me", Kp, "Memory", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), yJ("ex", (function() {
-      return pJ
+    }), fp("ex", (function() {
+      return ip
     }), "exports", {
       isGetter: !0,
       tier: "punished"
-    }), yJ("bu", LJ, "buffer", {
+    }), fp("bu", op, "buffer", {
       isGetter: !0,
       tier: "punished"
-    }), yJ("gr", LJ, "grow", {
+    }), fp("gr", op, "grow", {
       tier: "punished"
-    }), yJ("rc", (function() {
+    }), fp("rc", (function() {
       return "undefined" === typeof Response ? void 0 : Response.prototype
-    }), "clone"), yJ("cr", (function() {
+    }), "clone"), fp("cr", (function() {
       return globalThis
     }), "crypto", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), yJ("su", (function() {
-      return HJ
+    }), fp("su", (function() {
+      return Ip
     }), "subtle", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), yJ("dg", (function() {
-      return ZJ
+    }), fp("dg", (function() {
+      return Qp
     }), "digest", {
       tier: "punished",
       inSecureContext: !0
     })];
 
-    function TJ(PP) {
-      let JP;
+    function Dp(tt) {
+      let pt;
       try {
-        const RP = IJ(globalThis, PP);
-        JP = "function" === typeof RP ? RP.prototype : void 0
+        const ht = mp(globalThis, tt);
+        pt = "function" === typeof ht ? ht.prototype : void 0
       } catch {}
-      return () => JP
+      return () => pt
     }
 
-    function hJ(PP, JP, RP) {
-      return RP.map((RP => yJ(PP, JP, RP)))
+    function Mp(tt, pt, ht) {
+      return ht.map((ht => fp(tt, pt, ht)))
     }
-    const aJ = yJ("rx", TJ("HTMLCanvasElement"), "getContext"),
-      YJ = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
-      iJ = {
-        webgpu: [...hJ("gd", TJ("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...hJ("gq", TJ("GPUQueue"), ["submit", "writeBuffer"]), ...hJ("ge", TJ("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...hJ("gp", TJ("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), aJ],
-        webgl: [...hJ("g2", TJ("WebGL2RenderingContext"), [...YJ, "drawArraysInstanced", "drawElementsInstanced"]), aJ],
-        webgl1: [...hJ("g1", TJ("WebGLRenderingContext"), YJ), aJ]
+    const Cp = fp("rx", Dp("HTMLCanvasElement"), "getContext"),
+      jp = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      lp = {
+        webgpu: [...Mp("gd", Dp("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...Mp("gq", Dp("GPUQueue"), ["submit", "writeBuffer"]), ...Mp("ge", Dp("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...Mp("gp", Dp("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), Cp],
+        webgl: [...Mp("g2", Dp("WebGL2RenderingContext"), [...jp, "drawArraysInstanced", "drawElementsInstanced"]), Cp],
+        webgl1: [...Mp("g1", Dp("WebGLRenderingContext"), jp), Cp]
       };
-    let WJ = [];
-    const mJ = new WeakMap;
+    let Xp = [];
+    const sp = new WeakMap;
 
-    function OJ(PP, JP) {
-      const RP = NP();
+    function dp(tt, pt) {
+      const ht = Pt();
       try {
-        XP(wJ, mJ, [PP, JP])
+        Wt(kp, sp, [tt, pt])
       } finally {
-        cP(RP)
+        gt(ht)
       }
     }
 
-    function rJ(PP) {
+    function Wp(tt) {
       try {
-        const JP = yR(PP),
-          RP = XP(lJ, mJ, [JP]);
-        return RR(RP, PP) ? XJ(PP, !0) : `${XJ(PP,!1)}${uP(RP??JP)}`
+        const pt = Kh(tt),
+          ht = Wt(ep, sp, [pt]);
+        return Rh(ht, tt) ? Pp(tt, !0) : `${Pp(tt,!1)}${tp(ht??pt)}`
       } catch {
-        return `${XJ(PP,!1)}${uP(void 0)}`
+        return `${Pp(tt,!1)}${tp(void 0)}`
       }
     }
 
-    function XJ(PP, JP) {
+    function Pp(tt, pt) {
       let {
-        code: RP,
-        key: AP
-      } = PP;
-      return `wh:${RP}${JP?"-dbg":""}:${AP}`
+        code: ht,
+        key: Lt
+      } = tt;
+      return `wh:${ht}${pt?"-dbg":""}:${Lt}`
     }
 
-    function oJ(PP) {
-      return Object.values(iJ).flatMap((JP => JP.map((JP => XJ(JP, PP)))))
+    function gp(tt) {
+      return Object.values(lp).flatMap((pt => pt.map((pt => Pp(pt, tt)))))
     }
-    const NJ = new Set(oJ(!0)),
-      cJ = new Set([...oJ(!1), ...NJ]),
-      FJ = XJ(aJ, !1);
+    const Fp = new Set(gp(!0)),
+      np = new Set([...gp(!1), ...Fp]),
+      vp = Pp(Cp, !1);
 
-    function kJ(PP) {
-      WJ = iJ[PP]
+    function Zp(tt) {
+      Xp = lp[tt]
     }
 
-    function qJ(PP) {
-      const JP = NP();
+    function yp(tt) {
+      const pt = Pt();
       try {
-        return eJ(PP) || eJ(PJ(PP))
+        return Np(tt) || Np(pp(tt))
       } finally {
-        cP(JP)
+        gt(pt)
       }
     }
 
-    function eJ(PP) {
-      return XP(GJ, cJ, [PP])
+    function Np(tt) {
+      return Wt(Gp, np, [tt])
     }
 
-    function dJ(PP) {
-      return new Set(DJ.filter((JP => JP.tier === PP)).map((PP => `wh:${PP.code}`)))
+    function wp(tt) {
+      return new Set(Bp.filter((pt => pt.tier === tt)).map((tt => `wh:${tt.code}`)))
     }
-    const KJ = dJ("punished"),
-      BJ = !1,
-      QJ = new Set(JJ.c),
-      CJ = dJ("weighted");
+    const xp = wp("punished"),
+      Hp = !1,
+      Vp = new Set(hp.b),
+      cp = wp("weighted");
 
-    function MJ(PP) {
-      const JP = NP();
+    function zp(tt) {
+      const pt = Pt();
       try {
-        return tJ(PJ(PP))
+        return Ep(pp(tt))
       } finally {
-        cP(JP)
+        gt(pt)
       }
     }
 
-    function UJ(PP) {
-      const JP = NP();
+    function ap(tt) {
+      const pt = Pt();
       try {
-        return PJ(PP)
+        return pp(tt)
       } finally {
-        cP(JP)
+        gt(pt)
       }
     }
 
-    function tJ(PP) {
-      return XP(GJ, CJ, [PP])
+    function Ep(tt) {
+      return Wt(Gp, cp, [tt])
     }
 
-    function bJ(PP) {
-      const JP = NP();
+    function Sp(tt) {
+      const pt = Pt();
       try {
-        return VJ(PP)
+        return Jp(tt)
       } finally {
-        cP(JP)
+        gt(pt)
       }
     }
 
-    function VJ(PP) {
-      return XP(GJ, QJ, [PP])
+    function Jp(tt) {
+      return Wt(Gp, Vp, [tt])
     }
 
-    function EJ(PP) {
-      return (0, RJ.c)(PP) || XP(GJ, KJ, [PP])
+    function th(tt) {
+      return (0, Lp.c)(tt) || Wt(Gp, xp, [tt])
     }
 
-    function uJ(PP) {
-      const JP = NP();
+    function ph(tt) {
+      const pt = Pt();
       try {
-        return EJ(PP) || VJ(PP)
+        return th(tt) || Jp(tt)
       } finally {
-        cP(JP)
+        gt(pt)
       }
     }
 
-    function PR(PP) {
-      const JP = NP();
+    function hh(tt) {
+      const pt = Pt();
       try {
-        return (0, RJ.c)(PP) || BJ && EJ(PP)
+        return (0, Lp.c)(tt) || Hp && th(tt)
       } finally {
-        cP(JP)
+        gt(pt)
       }
     }
 
-    function JR(PP, JP) {
+    function Lh(tt, pt) {
       let {
-        isGetter: RP
-      } = JP;
-      const AP = fJ(PP, RP ? "get" : "value");
-      return void 0 === AP ? void 0 : AP.value
+        isGetter: ht
+      } = pt;
+      const Lt = Ap(tt, ht ? "get" : "value");
+      return void 0 === Lt ? void 0 : Lt.value
     }
 
-    function RR(PP, JP) {
+    function Rh(tt, pt) {
       let {
-        isConstructor: RP,
-        native: AP
-      } = JP;
-      return "function" === typeof PP && (!(!RP && XP(SJ, PP, ["prototype"])) && null !== XP(sJ, AP, [XP(AJ, PP, [])]))
+        isConstructor: ht,
+        native: Lt
+      } = pt;
+      return "function" === typeof tt && (!(!ht && Wt(Up, tt, ["prototype"])) && null !== Wt(bp, Lt, [Wt(Rp, tt, [])]))
     }
 
-    function AR(PP, JP) {
-      return RR(PP, yJ("", (() => {}), JP, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+    function Ah(tt, pt) {
+      return Rh(tt, fp("", (() => {}), pt, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
         isConstructor: !0
       } : {}))
     }
-    let fR = null,
-      sR = null;
-    const SR = {
+    let bh = null,
+      Uh = null;
+    const Gh = {
       __proto__: null
     };
-    let GR = 0,
-      lR = null;
-    const wR = 24,
-      IR = 2e4;
+    let eh = 0,
+      kh = null;
+    const mh = 24,
+      Th = 2e4;
 
-    function gR() {
+    function Oh() {
       try {
-        return globalThis.WebAssembly === vJ
+        return globalThis.WebAssembly === rp
       } catch {
         return !1
       }
     }
 
-    function jR(PP) {
+    function rh(tt) {
       try {
-        return function(PP) {
+        return function(tt) {
           const {
-            holder: JP,
-            key: RP,
-            onNamespace: AP,
-            inSecureContext: fP
-          } = PP, sP = JP(), SP = nJ(sP, RP);
-          if (!SP) return !(fP && !0 === globalThis.isSecureContext);
-          const GP = JR(SP, PP);
-          if (!RR(GP, PP)) return !1;
-          if (AP) {
-            const JP = globalThis.WebAssembly;
-            if (JP !== sP && null !== JP && ("object" === typeof JP || "function" === typeof JP)) {
-              const AP = IJ(JP, RP);
-              return AP === GP || void 0 === AP || RR(AP, PP)
+            holder: pt,
+            key: ht,
+            onNamespace: Lt,
+            inSecureContext: Rt
+          } = tt, At = pt(), bt = Yp(At, ht);
+          if (!bt) return !(Rt && !0 === globalThis.isSecureContext);
+          const Ut = Lh(bt, tt);
+          if (!Rh(Ut, tt)) return !1;
+          if (Lt) {
+            const pt = globalThis.WebAssembly;
+            if (pt !== At && null !== pt && ("object" === typeof pt || "function" === typeof pt)) {
+              const Lt = mp(pt, ht);
+              return Lt === Ut || void 0 === Lt || Rh(Lt, tt)
             }
           }
           return !0
-        }(PP)
+        }(tt)
       } catch {
         return !1
       }
     }
 
-    function vR(PP) {
-      const JP = `wh:${PP.code}`;
-      if ("punished" === PP.tier) return JP;
+    function fh(tt) {
+      const pt = `wh:${tt.code}`;
+      if ("punished" === tt.tier) return pt;
       try {
-        return `${JP}${uP(yR(PP))}`
+        return `${pt}${tp(Kh(tt))}`
       } catch {
-        return `${JP}${uP(void 0)}`
+        return `${pt}${tp(void 0)}`
       }
     }
 
-    function yR(PP) {
-      const JP = nJ(PP.holder(), PP.key),
-        RP = void 0 === JP ? void 0 : JR(JP, PP);
-      return PP.onNamespace && !gR() && RR(RP, PP) ? IJ(globalThis.WebAssembly, PP.key) : RP
+    function Kh(tt) {
+      const pt = Yp(tt.holder(), tt.key),
+        ht = void 0 === pt ? void 0 : Lh(pt, tt);
+      return tt.onNamespace && !Oh() && Rh(ht, tt) ? mp(globalThis.WebAssembly, tt.key) : ht
     }
 
-    function zR(PP) {
-      if (EJ(PP)) return 5;
-      const JP = PJ(PP);
-      return tJ(JP) ? 4 : VJ(PP) ? 3 : eJ(JP) ? function(PP) {
-        return XP(GJ, NJ, [PP])
-      }(JP) ? -1 : JP === FJ ? 0 : 1 : 2
+    function ih(tt) {
+      if (th(tt)) return 5;
+      const pt = pp(tt);
+      return Ep(pt) ? 4 : Jp(tt) ? 3 : Np(pt) ? function(tt) {
+        return Wt(Gp, Fp, [tt])
+      }(pt) ? -1 : pt === vp ? 0 : 1 : 2
     }
 
-    function pR() {
-      const PP = function() {
-        const PP = oP();
-        return TP === LP || TP === HP ? (XP = rP, OP = WP) : XP = SP, PP
+    function qh() {
+      const tt = function() {
+        const tt = ut();
+        return Bt === qt || Bt === ot ? (Wt = dt, st = lt) : Wt = bt, tt
       }();
       try {
-        if (null === fR || !EJ(fR)) {
-          const PP = function() {
-            if (void 0 === vJ) return null;
-            let PP = gR() ? null : "wh:wa";
-            const JP = JP => {
-              null !== JP && (null === PP || zR(JP) > zR(PP)) && (PP = JP)
+        if (null === bh || !th(bh)) {
+          const tt = function() {
+            if (void 0 === rp) return null;
+            let tt = Oh() ? null : "wh:wa";
+            const pt = pt => {
+              null !== pt && (null === tt || ih(pt) > ih(tt)) && (tt = pt)
             };
-            for (let RP = 0; RP < DJ.length; RP++) {
-              const PP = DJ[RP];
-              void 0 === PP || jR(PP) || JP(vR(PP))
+            for (let ht = 0; ht < Bp.length; ht++) {
+              const tt = Bp[ht];
+              void 0 === tt || rh(tt) || pt(fh(tt))
             }
-            JP((0, JJ.m)());
-            for (let RP = 0; RP < WJ.length; RP++) {
-              const PP = WJ[RP];
-              void 0 === PP || jR(PP) || JP(rJ(PP))
+            pt((0, hp.m)());
+            for (let ht = 0; ht < Xp.length; ht++) {
+              const tt = Xp[ht];
+              void 0 === tt || rh(tt) || pt(Wp(tt))
             }
-            return PP
+            return tt
           }();
-          (null === fR || null !== PP && zR(PP) > zR(fR)) && (fR = PP)
+          (null === bh || null !== tt && ih(tt) > ih(bh)) && (bh = tt)
         }
       } finally {
-        cP(PP)
+        gt(tt)
       }
     }
 
-    function xR(PP, JP) {
-      if ("load" === JP) return void(sR ??= (0, RJ.k)(PP, JP));
-      const RP = (0, RJ.k)(PP, JP);
-      for (let AP = 0; AP < GR; AP++)
-        if (SR[AP] === RP) return;
-      GR < wR && (SR[GR++] = RP)
+    function oh(tt, pt) {
+      if ("load" === pt) return void(Uh ??= (0, Lp.g)(tt, pt));
+      const ht = (0, Lp.g)(tt, pt);
+      for (let Lt = 0; Lt < eh; Lt++)
+        if (Gh[Lt] === ht) return;
+      eh < mh && (Gh[eh++] = ht)
     }
 
-    function LR() {
-      let PP = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if (null !== sR) return sR;
-      if (PP && pR(), null !== fR) return fR;
-      if (void 0 === vJ) return "wn:unsupported";
-      const JP = (0, AP.o)();
-      return null === JP ? function(PP) {
-        if (0 === GR) return null;
-        if (PP || null === lR) {
-          let PP = 0;
+    function Ih() {
+      let tt = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if (null !== Uh) return Uh;
+      if (tt && qh(), null !== bh) return bh;
+      if (void 0 === rp) return "wn:unsupported";
+      const pt = (0, Lt.k)();
+      return null === pt ? function(tt) {
+        if (0 === eh) return null;
+        if (tt || null === kh) {
+          let tt = 0;
           try {
-            PP = (jJ() / IR | 0) % GR
+            tt = (Op() / Th | 0) % eh
           } catch {}
-          lR = SR[PP] ?? SR[0]
+          kh = Gh[tt] ?? Gh[0]
         }
-        return lR
-      }(PP) : `wn:${JP}`
+        return kh
+      }(tt) : `wn:${pt}`
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

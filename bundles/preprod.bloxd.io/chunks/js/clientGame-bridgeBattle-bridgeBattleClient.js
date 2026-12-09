@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  43419: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => AP
+  43734: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      default: () => Lt
     });
-    const AP = function(PP, JP, RP) {
-      let AP;
+    const Lt = function(tt, pt, ht) {
+      let Lt;
       return {
-        onCreate: PP => {
-          AP = PP
+        onCreate: tt => {
+          Lt = tt
         },
-        onPlayerAltAction: (PP, JP, RP, fP, sP, SP) => {
-          SP && "Mesh" === AP.getEntityType(SP) && ("Permanent Upgrades" === AP.getEntityName(SP) ? AP.openShop(PP, !1, "Upgrades") : "Items" === AP.getEntityName(SP) ? AP.openShop(PP, !1, "Items") : "Prestige" === AP.getEntityName(SP) && AP.openShop(PP, !1, "Prestige"))
+        onPlayerAltAction: (tt, pt, ht, Rt, At, bt) => {
+          bt && "Mesh" === Lt.getEntityType(bt) && ("Permanent Upgrades" === Lt.getEntityName(bt) ? Lt.openShop(tt, !1, "Upgrades") : "Items" === Lt.getEntityName(bt) ? Lt.openShop(tt, !1, "Items") : "Prestige" === Lt.getEntityName(bt) && Lt.openShop(tt, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

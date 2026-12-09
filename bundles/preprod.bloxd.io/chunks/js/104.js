@@ -1,25 +1,25 @@
 export const id = 104;
 export const ids = [104];
 export const modules = {
-  6746: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      g: () => lP,
-      j: () => jP,
-      m: () => SP,
-      n: () => vP,
-      r: () => yP
+  7046: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Ut,
+      f: () => Gt,
+      g: () => Tt,
+      j: () => bt,
+      n: () => Ot,
+      o: () => rt
     });
-    var AP = RP(1637),
-      fP = RP(6752);
-    const sP = "skyblock_hub";
+    var Lt = ht(1613),
+      Rt = ht(7054);
+    const At = "skyblock_hub";
 
-    function SP() {
-      var PP;
-      const JP = (0, AP.c)();
-      return JP.gameNameWithVariation !== sP || null === JP.websocketUrl ? null : `${JP.websocketUrl} ${null!==(PP=JP.lobbyName)&&void 0!==PP?PP:""}`
+    function bt() {
+      var tt;
+      const pt = (0, Lt.d)();
+      return pt.gameNameWithVariation !== At || null === pt.websocketUrl ? null : `${pt.websocketUrl} ${null!==(tt=pt.lobbyName)&&void 0!==tt?tt:""}`
     }
-    const GP = new Map([
+    const Ut = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      lP = "other",
-      wP = new Map;
-    let IP = null,
-      gP = new Map;
+      Gt = "other",
+      et = new Map;
+    let kt = null,
+      mt = new Map;
 
-    function jP() {
-      wP.clear(), IP = null
+    function Tt() {
+      et.clear(), kt = null
     }
 
-    function vP(PP, JP, RP, AP) {
-      var sP, jP;
-      const vP = SP();
-      if (null === vP) return;
-      vP !== IP && (wP.clear(), IP = vP);
-      const yP = (0, fP.q)(PP, {}),
-        zP = "string" === typeof yP.opts ? yP.opts : null,
-        pP = "string" === typeof yP.top ? yP.top : null,
-        xP = JSON.stringify(null !== (sP = yP.around) && void 0 !== sP ? sP : null),
-        LP = function(PP) {
-          var JP;
-          const RP = null === (JP = (0, fP.q)(PP, null)) || void 0 === JP ? void 0 : JP.leaderboard;
-          return "string" === typeof RP ? RP : ""
-        }(zP),
-        HP = null !== (jP = GP.get(LP)) && void 0 !== jP ? jP : lP;
-      let ZP = gP.get(HP);
-      void 0 === ZP && (ZP = {
+    function Ot(tt, pt, ht, Lt) {
+      var At, Tt;
+      const Ot = bt();
+      if (null === Ot) return;
+      Ot !== kt && (et.clear(), kt = Ot);
+      const rt = (0, Rt.h)(tt, {}),
+        ft = "string" === typeof rt.opts ? rt.opts : null,
+        Kt = "string" === typeof rt.top ? rt.top : null,
+        it = JSON.stringify(null !== (At = rt.around) && void 0 !== At ? At : null),
+        qt = function(tt) {
+          var pt;
+          const ht = null === (pt = (0, Rt.h)(tt, null)) || void 0 === pt ? void 0 : pt.leaderboard;
+          return "string" === typeof ht ? ht : ""
+        }(ft),
+        ot = null !== (Tt = Ut.get(qt)) && void 0 !== Tt ? Tt : Gt;
+      let It = mt.get(ot);
+      void 0 === It && (It = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,58 +61,58 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, gP.set(HP, ZP)), ZP.rasters++, ZP.pixels += JP * RP, ZP.ms += AP;
-      const nP = wP.get(LP);
-      void 0 === nP ? ZP.first++ : nP.text === PP ? ZP.same++ : nP.top !== pP ? ZP.top++ : nP.around !== xP ? ZP.around++ : ZP.opts++, wP.set(LP, {
-        text: PP,
-        top: pP,
-        around: xP
+      }, mt.set(ot, It)), It.rasters++, It.pixels += pt * ht, It.ms += Lt;
+      const Qt = et.get(qt);
+      void 0 === Qt ? It.first++ : Qt.text === tt ? It.same++ : Qt.top !== Kt ? It.top++ : Qt.around !== it ? It.around++ : It.opts++, et.set(qt, {
+        text: tt,
+        top: Kt,
+        around: it
       })
     }
 
-    function yP() {
-      const PP = gP;
-      return gP = new Map, PP
+    function rt() {
+      const tt = mt;
+      return mt = new Map, tt
     }
   },
-  39520: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  39795: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Lt
     });
-    const AP = {
+    const Lt = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  39524: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => BP,
-      f: () => rP,
-      g: () => NP
+  39801: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => wt,
+      f: () => dt,
+      h: () => Pt
     });
-    var AP = RP(39603),
-      fP = RP(6746),
-      sP = RP(4492),
-      SP = RP(39530),
-      GP = RP(39533),
-      lP = RP(39541);
+    var Lt = ht(39899),
+      Rt = ht(7046),
+      At = ht(2792),
+      bt = ht(39804),
+      Ut = ht(39812),
+      Gt = ht(39814);
 
-    function wP(PP, JP, RP) {
-      const AP = "object" === typeof PP && null !== PP ? PP : {},
-        fP = function(PP, JP, RP) {
-          if (!Array.isArray(PP) || 0 === PP.length) return [];
-          const AP = [{
+    function et(tt, pt, ht) {
+      const Lt = "object" === typeof tt && null !== tt ? tt : {},
+        Rt = function(tt, pt, ht) {
+          if (!Array.isArray(tt) || 0 === tt.length) return [];
+          const Lt = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const sP of (0, lP.f)(PP, lP.c.DEFAULT_FONT_SIZE, RP)) {
-            if ("text" !== sP.kind) {
-              AP[AP.length - 1].items.push({
-                content: sP,
+          for (const At of (0, Gt.h)(tt, Gt.b.DEFAULT_FONT_SIZE, ht)) {
+            if ("text" !== At.kind) {
+              Lt[Lt.length - 1].items.push({
+                content: At,
                 chars: 1,
                 size: {
                   x: 0,
@@ -121,20 +121,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === sP.text.length) continue;
-            const PP = AP[AP.length - 1].items.reduce(((PP, JP) => PP + ("text" === JP.content.kind ? (0, GP.c)(JP.content.text) : JP.chars)), 0);
-            (0, GP.g)(sP.text, PP).forEach(((PP, JP) => {
-              JP > 0 && AP.push({
+            if (0 === At.text.length) continue;
+            const tt = Lt[Lt.length - 1].items.reduce(((tt, pt) => tt + ("text" === pt.content.kind ? (0, Ut.c)(pt.content.text) : pt.chars)), 0);
+            (0, Ut.d)(At.text, tt).forEach(((tt, pt) => {
+              pt > 0 && Lt.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), PP.length > 0 && AP[AP.length - 1].items.push({
+              }), tt.length > 0 && Lt[Lt.length - 1].items.push({
                 content: {
-                  ...sP,
-                  text: PP
+                  ...At,
+                  text: tt
                 },
-                chars: PP.length,
+                chars: tt.length,
                 size: {
                   x: 0,
                   width: 0
@@ -142,274 +142,276 @@ export const modules = {
               })
             }))
           }
-          let fP = lP.c.VERTICAL_PADDING / 2;
-          for (const sP of AP) {
-            if (0 === sP.items.length) continue;
+          let Rt = Gt.b.VERTICAL_PADDING / 2;
+          for (const At of Lt) {
+            if (0 === At.items.length) continue;
             const {
-              width: PP,
-              height: AP,
-              sizes: SP
-            } = (0, lP.d)(sP.items.map((PP => PP.content)), JP, RP);
-            sP.items.forEach(((PP, JP) => {
-              PP.size = SP[JP]
-            })), sP.width = PP, sP.height = AP, sP.y = fP, fP += AP + lP.c.LINE_SPACING
+              width: tt,
+              height: Lt,
+              sizes: bt
+            } = (0, Gt.f)(At.items.map((tt => tt.content)), pt, ht);
+            At.items.forEach(((tt, pt) => {
+              tt.size = bt[pt]
+            })), At.width = tt, At.height = Lt, At.y = Rt, Rt += Lt + Gt.b.LINE_SPACING
           }
-          return AP
-        }(AP.content, JP, RP);
-      let sP = 0,
-        SP = lP.c.VERTICAL_PADDING,
-        wP = 0;
-      for (const GP of fP) {
-        sP = Math.max(sP, GP.width + 2 * lP.c.HORIZONTAL_PADDING), SP += GP.height + lP.c.LINE_SPACING;
-        for (const PP of GP.items) wP += PP.chars
+          return Lt
+        }(Lt.content, pt, ht);
+      let At = 0,
+        bt = Gt.b.VERTICAL_PADDING,
+        et = 0;
+      for (const Ut of Rt) {
+        At = Math.max(At, Ut.width + 2 * Gt.b.HORIZONTAL_PADDING), bt += Ut.height + Gt.b.LINE_SPACING;
+        for (const tt of Ut.items) et += tt.chars
       }
-      const IP = "string" === typeof AP.backgroundColor ? AP.backgroundColor : "#22283b";
+      const kt = "string" === typeof Lt.backgroundColor ? Lt.backgroundColor : "#22283b";
       return {
-        width: sP,
-        height: SP,
-        chars: wP,
-        draw: (PP, JP) => {
-          const AP = [];
-          if (PP.fillStyle = IP, PP.fillRect(0, 0, sP, SP), null === JP)
-            for (const sP of fP) sP.items.length > 0 && (0, lP.m)(sP.items.map((PP => PP.content)), 0, sP.y, sP.height, PP, RP, AP);
+        width: At,
+        height: bt,
+        chars: et,
+        draw: (tt, pt) => {
+          const Lt = [];
+          if (tt.fillStyle = kt, tt.fillRect(0, 0, At, bt), null === pt)
+            for (const At of Rt) At.items.length > 0 && (0, Gt.n)(At.items.map((tt => tt.content)), 0, At.y, At.height, tt, ht, Lt);
           else {
-            let sP = 0;
-            for (const SP of fP)
-              for (const fP of SP.items) {
-                if (sP >= JP) break;
-                const GP = "text" === fP.content.kind ? {
-                  ...fP.content,
-                  text: fP.content.text.substring(0, JP - sP)
-                } : fP.content;
-                (0, lP.i)(GP, fP.size.x, SP.y, SP.height, PP, RP, AP, fP.size.width), sP += fP.chars
+            let At = 0;
+            for (const bt of Rt)
+              for (const Rt of bt.items) {
+                if (At >= pt) break;
+                const Ut = "text" === Rt.content.kind ? {
+                  ...Rt.content,
+                  text: Rt.content.text.substring(0, pt - At)
+                } : Rt.content;
+                (0, Gt.l)(Ut, Rt.size.x, bt.y, bt.height, tt, ht, Lt, Rt.size.width), At += Rt.chars
               }
-          }(0, lP.h)(AP, PP)
+          }(0, Gt.k)(Lt, tt)
         }
       }
     }
-    var IP = RP(39550),
-      gP = RP(39599);
-    const jP = 256,
-      vP = 1024,
-      yP = {
+    var kt = ht(39824),
+      mt = ht(39890);
+    const Tt = 256,
+      Ot = 1024,
+      rt = {
         width: 1,
         height: 7 / 8
       };
-    var zP = RP(6752);
-    const pP = {
+    var ft = ht(7054);
+    const Kt = {
       leaderboard: ""
     };
-    var xP = RP(39608),
-      LP = RP(39520);
-    const HP = 2048,
-      ZP = 256,
-      nP = 10,
-      DP = 4,
-      TP = 65536,
-      hP = new TextDecoder;
-    let aP = xP.s,
-      YP = -1;
-    const iP = new Map,
-      WP = new Map;
-    let mP = 0;
-    const OP = new TextEncoder;
+    var it = ht(39902),
+      qt = ht(39795);
+    const ot = 2048,
+      It = 256,
+      Qt = 10,
+      Yt = 4,
+      Bt = 65536,
+      Dt = new TextDecoder;
+    let Mt = it.o,
+      Ct = -1;
+    const jt = new Map,
+      lt = new Map;
+    let Xt = 0;
+    const st = new TextEncoder;
 
-    function rP(PP, JP) {
-      const RP = OP.encode(JSON.stringify(JP)),
-        AP = new Uint8Array(RP.length + 1);
-      return AP[0] = PP, AP.set(RP, 1), AP
+    function dt(tt, pt) {
+      const ht = st.encode(JSON.stringify(pt)),
+        Lt = new Uint8Array(ht.length + 1);
+      return Lt[0] = tt, Lt.set(ht, 1), Lt
     }
-    const XP = {
+    const Wt = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        qS: null,
+        ub: null,
         hideNameSeed: null
       },
-      oP = [rP(LP.e.Nametag, XP), rP(LP.e.Nametag, {
-        ...XP,
+      ut = [dt(qt.d.Nametag, Wt), dt(qt.d.Nametag, {
+        ...Wt,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), rP(LP.e.MultilineText, {
+      }), dt(qt.d.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...AP.c.map(((PP, JP) => rP(LP.e.Board, {
+      }), ...Lt.b.map(((tt, pt) => dt(qt.d.Board, {
         shared: {
           text: "Ag",
-          textSize: JP
+          textSize: pt
         },
         w: 0,
         h: 0
       })))];
 
-    function NP(PP) {
-      xP.l.load().then((() => {
-        if (PP()) return;
-        const JP = (0, SP.d)(1, 1, {
+    function Pt(tt) {
+      it.i.load().then((() => {
+        if (tt()) return;
+        const pt = "undefined" === typeof document ? (0, bt.d)(1, 1, {
+          willReadFrequently: !0
+        }) : document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
         });
-        var RP;
-        JP && (RP = JP.canvas, oP.map((PP => BP(PP, RP))))
+        var ht;
+        pt && (ht = pt.canvas, ut.map((tt => wt(tt, ht))))
       }))
     }
-    let cP = xP.y;
+    let gt = it.r;
 
-    function FP() {
-      iP.clear(), WP.clear()
+    function Ft() {
+      jt.clear(), lt.clear()
     }
 
-    function kP(PP, JP) {
-      const RP = PP.get(JP);
-      return void 0 !== RP && (PP.delete(JP), PP.set(JP, RP)), RP
+    function nt(tt, pt) {
+      const ht = tt.get(pt);
+      return void 0 !== ht && (tt.delete(pt), tt.set(pt, ht)), ht
     }
 
-    function qP(PP, JP, RP) {
-      PP.set(JP, RP), PP.size > ZP && PP.delete(PP.keys().next().value)
+    function vt(tt, pt, ht) {
+      tt.set(pt, ht), tt.size > It && tt.delete(tt.keys().next().value)
     }
 
-    function eP(PP, JP, RP) {
-      if (PP === LP.e.Nametag) {
-        let PP = kP(iP, JP);
-        return void 0 === PP && (PP = (0, IP.c)(JSON.parse(JP), RP, aP), qP(iP, JP, PP)), PP
+    function Zt(tt, pt, ht) {
+      if (tt === qt.d.Nametag) {
+        let tt = nt(jt, pt);
+        return void 0 === tt && (tt = (0, kt.d)(JSON.parse(pt), ht, Mt), vt(jt, pt, tt)), tt
       }
-      if (PP === LP.e.MultilineText) {
-        var fP;
-        const PP = JSON.parse(JP),
-          AP = JSON.stringify(null !== (fP = PP.box) && void 0 !== fP ? fP : null),
-          sP = "number" === typeof PP.shown ? PP.shown : null;
-        let SP = kP(WP, AP);
-        void 0 === SP && (SP = wP(PP.box, RP, aP), qP(WP, AP, SP));
-        const GP = null === sP ? null : Math.min(Math.max(0, Math.floor(sP)), SP.chars),
-          lP = SP;
+      if (tt === qt.d.MultilineText) {
+        var Rt;
+        const tt = JSON.parse(pt),
+          Lt = JSON.stringify(null !== (Rt = tt.box) && void 0 !== Rt ? Rt : null),
+          At = "number" === typeof tt.shown ? tt.shown : null;
+        let bt = nt(lt, Lt);
+        void 0 === bt && (bt = et(tt.box, ht, Mt), vt(lt, Lt, bt));
+        const Ut = null === At ? null : Math.min(Math.max(0, Math.floor(At)), bt.chars),
+          Gt = bt;
         return {
-          width: lP.width,
-          height: lP.height,
-          draw: PP => {
-            lP.draw(PP, GP)
+          width: Gt.width,
+          height: Gt.height,
+          draw: tt => {
+            Gt.draw(tt, Ut)
           }
         }
       }
-      if (PP === LP.e.Board) return function(PP, JP) {
-        var RP;
-        if (!JP.canSeePlayerWrittenText) return null;
+      if (tt === qt.d.Board) return function(tt, pt) {
+        var ht;
+        if (!pt.canSeePlayerWrittenText) return null;
         const {
-          shared: fP,
-          w: sP = 0,
-          h: SP = 0
-        } = PP, GP = !sP;
-        let lP;
-        if (GP) {
-          var wP, IP;
-          lP = null !== (wP = null === fP || void 0 === fP || null === (IP = fP.text) || void 0 === IP ? void 0 : IP.toString()) && void 0 !== wP ? wP : ""
+          shared: Rt,
+          w: At = 0,
+          h: bt = 0
+        } = tt, Ut = !At;
+        let Gt;
+        if (Ut) {
+          var et, kt;
+          Gt = null !== (et = null === Rt || void 0 === Rt || null === (kt = Rt.text) || void 0 === kt ? void 0 : kt.toString()) && void 0 !== et ? et : ""
         } else {
-          if ("string" !== typeof(null === fP || void 0 === fP ? void 0 : fP.text)) return null;
-          lP = fP.text
+          if ("string" !== typeof(null === Rt || void 0 === Rt ? void 0 : Rt.text)) return null;
+          Gt = Rt.text
         }
-        if ("" === lP.trim()) return null;
-        const zP = null !== (RP = null === fP || void 0 === fP ? void 0 : fP.textSize) && void 0 !== RP ? RP : 0,
-          pP = AP.c[zP].ingameFontSize;
-        let xP = yP,
-          LP = jP;
-        GP || (lP = (0, AP.p)(lP, zP, sP, SP), xP = (0, AP.u)(sP, SP), LP = Math.min(jP, vP / Math.max(xP.width, xP.height)));
-        const HP = Math.round(LP * xP.width),
-          ZP = Math.round(LP * xP.height),
-          nP = LP / jP;
+        if ("" === Gt.trim()) return null;
+        const ft = null !== (ht = null === Rt || void 0 === Rt ? void 0 : Rt.textSize) && void 0 !== ht ? ht : 0,
+          Kt = Lt.b[ft].ingameFontSize;
+        let it = rt,
+          qt = Tt;
+        Ut || (Gt = (0, Lt.q)(Gt, ft, At, bt), it = (0, Lt.v)(At, bt), qt = Math.min(Tt, Ot / Math.max(it.width, it.height)));
+        const ot = Math.round(qt * it.width),
+          It = Math.round(qt * it.height),
+          Qt = qt / Tt;
         return {
-          width: HP,
-          height: ZP,
-          draw: PP => {
-            gP.e.fontSize = pP * nP, gP.e.fontWeight = "bold", gP.e.font = "'Jetbrains Mono', monospace", gP.e.drawText(PP, lP, 0, (-10 - 7 * zP) * nP, HP, ZP)
+          width: ot,
+          height: It,
+          draw: tt => {
+            mt.c.fontSize = Kt * Qt, mt.c.fontWeight = "bold", mt.c.font = "'Jetbrains Mono', monospace", mt.c.drawText(tt, Gt, 0, (-10 - 7 * ft) * Qt, ot, It)
           }
         }
-      }(JSON.parse(JP), aP);
-      if (PP === LP.e.Leaderboard) return function(PP, JP, RP) {
-        var AP;
-        const fP = (0, zP.q)(PP.opts, pP),
-          sP = (0, zP.i)(fP, RP),
-          SP = {
-            top: (0, zP.m)(fP, (0, zP.t)(PP.top)),
-            around: null !== (AP = PP.around) && void 0 !== AP ? AP : null,
-            showPlayerText: JP.canSeePlayerWrittenText,
-            localPlayerDbId: JP.localPlayerDbId
+      }(JSON.parse(pt), Mt);
+      if (tt === qt.d.Leaderboard) return function(tt, pt, ht) {
+        var Lt;
+        const Rt = (0, ft.h)(tt.opts, Kt),
+          At = (0, ft.c)(Rt, ht),
+          bt = {
+            top: (0, ft.d)(Rt, (0, ft.l)(tt.top)),
+            around: null !== (Lt = tt.around) && void 0 !== Lt ? Lt : null,
+            showPlayerText: pt.canSeePlayerWrittenText,
+            localPlayerDbId: pt.localPlayerDbId
           };
         return {
-          width: sP.pixelWidth,
-          height: sP.pixelHeight,
-          draw: PP => {
+          width: At.pixelWidth,
+          height: At.pixelHeight,
+          draw: tt => {
             const {
-              a: JP,
-              d: RP
-            } = PP.getTransform();
-            (0, zP.e)(PP, Math.round(sP.pixelWidth * JP), Math.round(sP.pixelHeight * RP), sP, fP, SP)
+              a: pt,
+              d: ht
+            } = tt.getTransform();
+            (0, ft.b)(tt, Math.round(At.pixelWidth * pt), Math.round(At.pixelHeight * ht), At, Rt, bt)
           }
         }
-      }(JSON.parse(JP), aP, HP);
-      throw new Error(`unknown text plane kind ${PP}`)
+      }(JSON.parse(pt), Mt, ot);
+      throw new Error(`unknown text plane kind ${tt}`)
     }
 
-    function dP(PP, JP) {
-      mP < nP && (mP++, console.warn(`[bloxd-wasm-client] ${PP}`, JP))
+    function yt(tt, pt) {
+      Xt < Qt && (Xt++, console.warn(`[bloxd-wasm-client] ${tt}`, pt))
     }
-    const KP = 2 ** Math.floor(Math.log2(HP));
+    const Nt = 2 ** Math.floor(Math.log2(ot));
 
-    function BP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        AP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function wt(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        Lt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (PP.length < 2) return [0, 0];
-        const lP = (0, SP.b)(JP);
-        if (!lP) return [0, 0];
-        const wP = cP();
-        wP !== YP && (YP = wP, FP());
-        const [IP] = PP, gP = hP.decode(PP.subarray(1));
-        IP !== LP.e.Board && IP !== LP.e.Leaderboard || (aP.boardDrawn(gP, IP === LP.e.Leaderboard), aP.canSeePlayerWrittenText && aP.glyphsShown(gP));
-        const jP = IP === LP.e.Leaderboard && (0, sP.h)("boards") ? performance.now() : null;
-        let vP;
-        lP.save();
+        if (tt.length < 2) return [0, 0];
+        const Gt = (0, bt.b)(pt);
+        if (!Gt) return [0, 0];
+        const et = gt();
+        et !== Ct && (Ct = et, Ft());
+        const [kt] = tt, mt = Dt.decode(tt.subarray(1));
+        kt !== qt.d.Board && kt !== qt.d.Leaderboard || (Mt.boardDrawn(mt, kt === qt.d.Leaderboard), Mt.canSeePlayerWrittenText && Mt.glyphsShown(mt));
+        const Tt = kt === qt.d.Leaderboard && (0, At.m)("boards") ? performance.now() : null;
+        let Ot;
+        Gt.save();
         try {
-          vP = eP(IP, gP, lP)
+          Ot = Zt(kt, mt, Gt)
         } finally {
-          lP.restore()
+          Gt.restore()
         }
-        if (null === vP || !(vP.width > 0 && vP.height > 0)) return [0, 0];
-        const yP = Math.min(1, HP / vP.width, HP / vP.height),
-          zP = PP => AP ? function(PP) {
-            const JP = 2 ** Math.ceil(Math.log2(PP));
-            return Math.min(KP, JP - PP > PP - JP / 2 ? JP / 2 : JP)
-          }(PP) : Math.min(HP, Math.ceil(PP * yP)),
-          [pP, xP] = [zP(vP.width), zP(vP.height)];
-        ! function(PP, JP, RP, AP, fP) {
-          const sP = Math.max(PP.width, RP),
-            SP = Math.max(PP.height, AP),
-            GP = fP || sP * SP > Math.max(DP * RP * AP, TP),
-            [lP, wP] = GP ? [RP, AP] : [sP, SP];
-          lP === PP.width && wP === PP.height ? JP.clearRect(0, 0, lP, wP) : (PP.width = lP, PP.height = wP)
-        }(JP, lP, pP, xP, RP), lP.save();
+        if (null === Ot || !(Ot.width > 0 && Ot.height > 0)) return [0, 0];
+        const rt = Math.min(1, ot / Ot.width, ot / Ot.height),
+          ft = tt => Lt ? function(tt) {
+            const pt = 2 ** Math.ceil(Math.log2(tt));
+            return Math.min(Nt, pt - tt > tt - pt / 2 ? pt / 2 : pt)
+          }(tt) : Math.min(ot, Math.ceil(tt * rt)),
+          [Kt, it] = [ft(Ot.width), ft(Ot.height)];
+        ! function(tt, pt, ht, Lt, Rt) {
+          const At = Math.max(tt.width, ht),
+            bt = Math.max(tt.height, Lt),
+            Ut = Rt || At * bt > Math.max(Yt * ht * Lt, Bt),
+            [Gt, et] = Ut ? [ht, Lt] : [At, bt];
+          Gt === tt.width && et === tt.height ? pt.clearRect(0, 0, Gt, et) : (tt.width = Gt, tt.height = et)
+        }(pt, Gt, Kt, it, ht), Gt.save();
         try {
-          const [PP, JP] = AP ? [pP / vP.width, xP / vP.height] : [yP, yP];
-          1 === PP && 1 === JP || lP.scale(PP, JP), vP.draw(lP)
+          const [tt, pt] = Lt ? [Kt / Ot.width, it / Ot.height] : [rt, rt];
+          1 === tt && 1 === pt || Gt.scale(tt, pt), Ot.draw(Gt)
         } finally {
-          lP.restore()
+          Gt.restore()
         }
-        if (null !== jP) try {
-          (0, fP.n)(gP, pP, xP, performance.now() - jP)
-        } catch (GP) {
-          dP("could not count a leaderboard raster", GP)
+        if (null !== Tt) try {
+          (0, Rt.n)(mt, Kt, it, performance.now() - Tt)
+        } catch (Ut) {
+          yt("could not count a leaderboard raster", Ut)
         }
-        return [pP, xP]
-      } catch (GP) {
-        dP("could not raster a text plane", GP);
+        return [Kt, it]
+      } catch (Ut) {
+        yt("could not raster a text plane", Ut);
         try {
-          JP.width = 1
+          pt.width = 1
         } catch {}
         return [0, 0]
       }
@@ -417,4 +419,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,212 +1,212 @@
 export const id = 2;
 export const ids = [2];
 export const modules = {
-  40089: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      drawBlockIcon: () => HP,
-      drawBlockIconUrl: () => ZP,
-      getDrawnBlockIcon: () => LP,
-      resetBlockIconDrawingForTests: () => zP
+  40371: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      drawBlockIcon: () => ot,
+      drawBlockIconUrl: () => It,
+      getDrawnBlockIcon: () => qt,
+      resetBlockIconDrawingForTests: () => ft
     });
-    var AP = RP(40095);
-    const fP = {
+    var Lt = ht(40374);
+    const Rt = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      sP = {
+      At = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      SP = {
+      bt = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       };
-    const GP = 1e-6;
+    const Ut = 1e-6;
 
-    function lP(PP, JP, RP, AP) {
+    function Gt(tt, pt, ht, Lt) {
       let {
-        origin: fP,
-        across: sP,
-        down: SP,
-        texture: lP,
-        rect: [wP, IP, gP, jP],
-        shade: vP
-      } = AP;
-      const yP = sP.x * SP.y - sP.y * SP.x;
-      if (Math.abs(yP) < 1e-9) return;
-      const zP = [fP.x, fP.x + sP.x, fP.x + SP.x, fP.x + sP.x + SP.x],
-        pP = [fP.y, fP.y + sP.y, fP.y + SP.y, fP.y + sP.y + SP.y],
-        xP = Math.max(0, Math.floor(Math.min(...zP))),
-        LP = Math.min(RP - 1, Math.ceil(Math.max(...zP))),
-        HP = Math.max(0, Math.floor(Math.min(...pP))),
-        ZP = Math.min(RP - 1, Math.ceil(Math.max(...pP)));
-      for (let nP = HP; nP <= ZP; nP++)
-        for (let AP = xP; AP <= LP; AP++) {
-          const zP = AP + .5 - fP.x,
-            pP = nP + .5 - fP.y,
-            xP = (zP * SP.y - pP * SP.x) / yP,
-            LP = (sP.x * pP - sP.y * zP) / yP;
-          if (xP < -GP || xP > 1 + GP || LP < -GP || LP > 1 + GP) continue;
-          const HP = nP * RP + AP;
-          JP[HP] = 1;
-          const ZP = wP + Math.min(Math.max(xP, 0), 1) * (gP - wP),
-            DP = IP + Math.min(Math.max(LP, 0), 1) * (jP - IP),
-            TP = Math.min(lP.width - 1, Math.floor(ZP * lP.width)),
-            hP = 4 * (Math.min(lP.height - 1, Math.floor(DP * lP.height)) * lP.width + TP),
-            aP = lP.pixels[hP + 3] / 255;
-          if (0 === aP) continue;
-          const YP = 4 * HP,
-            iP = PP[YP + 3] / 255 * (1 - aP),
-            WP = aP + iP;
-          for (let JP = 0; JP < 3; JP++) PP[YP + JP] = (lP.pixels[hP + JP] * vP * aP + PP[YP + JP] * iP) / WP;
-          PP[YP + 3] = 255 * WP
+        origin: Rt,
+        across: At,
+        down: bt,
+        texture: Gt,
+        rect: [et, kt, mt, Tt],
+        shade: Ot
+      } = Lt;
+      const rt = At.x * bt.y - At.y * bt.x;
+      if (Math.abs(rt) < 1e-9) return;
+      const ft = [Rt.x, Rt.x + At.x, Rt.x + bt.x, Rt.x + At.x + bt.x],
+        Kt = [Rt.y, Rt.y + At.y, Rt.y + bt.y, Rt.y + At.y + bt.y],
+        it = Math.max(0, Math.floor(Math.min(...ft))),
+        qt = Math.min(ht - 1, Math.ceil(Math.max(...ft))),
+        ot = Math.max(0, Math.floor(Math.min(...Kt))),
+        It = Math.min(ht - 1, Math.ceil(Math.max(...Kt)));
+      for (let Qt = ot; Qt <= It; Qt++)
+        for (let Lt = it; Lt <= qt; Lt++) {
+          const ft = Lt + .5 - Rt.x,
+            Kt = Qt + .5 - Rt.y,
+            it = (ft * bt.y - Kt * bt.x) / rt,
+            qt = (At.x * Kt - At.y * ft) / rt;
+          if (it < -Ut || it > 1 + Ut || qt < -Ut || qt > 1 + Ut) continue;
+          const ot = Qt * ht + Lt;
+          pt[ot] = 1;
+          const It = et + Math.min(Math.max(it, 0), 1) * (mt - et),
+            Yt = kt + Math.min(Math.max(qt, 0), 1) * (Tt - kt),
+            Bt = Math.min(Gt.width - 1, Math.floor(It * Gt.width)),
+            Dt = 4 * (Math.min(Gt.height - 1, Math.floor(Yt * Gt.height)) * Gt.width + Bt),
+            Mt = Gt.pixels[Dt + 3] / 255;
+          if (0 === Mt) continue;
+          const Ct = 4 * ot,
+            jt = tt[Ct + 3] / 255 * (1 - Mt),
+            lt = Mt + jt;
+          for (let pt = 0; pt < 3; pt++) tt[Ct + pt] = (Gt.pixels[Dt + pt] * Ot * Mt + tt[Ct + pt] * jt) / lt;
+          tt[Ct + 3] = 255 * lt
         }
     }
-    var wP = RP(40099),
-      IP = RP(36911);
-    const gP = new Map,
-      jP = new Map,
-      vP = new Map,
-      yP = new Map;
+    var et = ht(40380),
+      kt = ht(37243);
+    const mt = new Map,
+      Tt = new Map,
+      Ot = new Map,
+      rt = new Map;
 
-    function zP() {
-      gP.clear(), jP.clear(), vP.clear(), yP.clear()
+    function ft() {
+      mt.clear(), Tt.clear(), Ot.clear(), rt.clear()
     }
 
-    function pP(PP, JP, RP) {
-      return `${JP}|${RP}|${PP}`
+    function Kt(tt, pt, ht) {
+      return `${pt}|${ht}|${tt}`
     }
 
-    function xP(PP, JP, RP) {
-      let AP = PP.get(JP);
-      return void 0 === AP && (AP = RP().catch((RP => {
-        throw PP.delete(JP), RP
-      })), PP.set(JP, AP)), AP
+    function it(tt, pt, ht) {
+      let Lt = tt.get(pt);
+      return void 0 === Lt && (Lt = ht().catch((ht => {
+        throw tt.delete(pt), ht
+      })), tt.set(pt, Lt)), Lt
     }
 
-    function LP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return jP.get(pP(PP, JP, RP))
+    function qt(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Tt.get(Kt(tt, pt, ht))
     }
 
-    function HP(PP, JP, RP, AP) {
-      const fP = pP(PP, JP, RP);
-      return xP(gP, fP, (async () => {
-        const sP = await nP(AP(PP), JP, RP);
-        return jP.set(fP, sP), sP
+    function ot(tt, pt, ht, Lt) {
+      const Rt = Kt(tt, pt, ht);
+      return it(mt, Rt, (async () => {
+        const At = await Qt(Lt(tt), pt, ht);
+        return Tt.set(Rt, At), At
       }))
     }
 
-    function ZP(PP, JP, RP, AP) {
-      return xP(vP, pP(PP, JP, RP), (async () => {
-        const fP = AP(PP),
-          sP = await (0, wP.e)(fP, JP, RP);
-        if (null !== sP) return sP;
-        const SP = await nP(fP, JP, RP);
-        return (0, IP.p)("encodeMs", (() => SP.toDataURL()))
+    function It(tt, pt, ht, Lt) {
+      return it(Ot, Kt(tt, pt, ht), (async () => {
+        const Rt = Lt(tt),
+          At = await (0, et.b)(Rt, pt, ht);
+        if (null !== At) return At;
+        const bt = await Qt(Rt, pt, ht);
+        return (0, kt.v)("encodeMs", (() => bt.toDataURL()))
       }))
     }
-    async function nP(PP, JP, RP) {
+    async function Qt(tt, pt, ht) {
       let {
-        top: GP,
-        left: wP,
-        right: gP,
-        itemType: jP
-      } = PP;
-      const [vP, yP, zP] = await Promise.all([DP(GP), DP(wP), DP(gP)]);
-      return (0, IP.m)(!1), (0, IP.p)("rasterMs", (() => {
-        const PP = function(PP, JP, RP, fP) {
-            const sP = (0, AP.l)(RP, fP),
-              SP = sP * AP.e.across,
-              GP = sP * AP.e.down,
-              wP = sP * AP.e.up,
-              IP = Math.max(...JP.boxes.map((PP => PP[4]))),
-              gP = RP / 2,
-              jP = GP + (RP - GP - GP - IP * wP) / 2,
-              vP = (PP, JP, RP) => ({
-                x: gP + (PP - RP) * SP,
-                y: jP - GP + (PP + RP) * GP + (IP - JP) * wP
+        top: Ut,
+        left: et,
+        right: mt,
+        itemType: Tt
+      } = tt;
+      const [Ot, rt, ft] = await Promise.all([Yt(Ut), Yt(et), Yt(mt)]);
+      return (0, kt.o)(!1), (0, kt.v)("rasterMs", (() => {
+        const tt = function(tt, pt, ht, Rt) {
+            const At = (0, Lt.j)(ht, Rt),
+              bt = At * Lt.d.across,
+              Ut = At * Lt.d.down,
+              et = At * Lt.d.up,
+              kt = Math.max(...pt.boxes.map((tt => tt[4]))),
+              mt = ht / 2,
+              Tt = Ut + (ht - Ut - Ut - kt * et) / 2,
+              Ot = (tt, pt, ht) => ({
+                x: mt + (tt - ht) * bt,
+                y: Tt - Ut + (tt + ht) * Ut + (kt - pt) * et
               }),
-              yP = (PP, RP, AP, fP, sP, SP) => ({
-                origin: PP,
+              rt = (tt, ht, Lt, Rt, At, bt) => ({
+                origin: tt,
                 across: {
-                  x: RP.x - PP.x,
-                  y: RP.y - PP.y
+                  x: ht.x - tt.x,
+                  y: ht.y - tt.y
                 },
                 down: {
-                  x: AP.x - PP.x,
-                  y: AP.y - PP.y
+                  x: Lt.x - tt.x,
+                  y: Lt.y - tt.y
                 },
-                texture: fP,
-                rect: JP.cropFaces ? sP : [0, 0, 1, 1],
-                shade: SP
+                texture: Rt,
+                rect: pt.cropFaces ? At : [0, 0, 1, 1],
+                shade: bt
               }),
-              zP = new Uint8ClampedArray(RP * RP * 4),
-              pP = new Uint8Array(RP * RP),
-              xP = AP.h;
-            for (const [AP, LP, HP, ZP, nP, DP] of JP.boxes) {
-              const JP = yP(vP(ZP, nP, DP), vP(ZP, nP, HP), vP(ZP, LP, DP), PP.right, [1 - DP, 1 - nP, 1 - HP, 1 - LP], xP.right),
-                fP = yP(vP(AP, nP, DP), vP(ZP, nP, DP), vP(AP, LP, DP), PP.left, [AP, 1 - nP, ZP, 1 - LP], xP.left),
-                sP = yP(vP(AP, nP, HP), vP(ZP, nP, HP), vP(AP, nP, DP), PP.top, [AP, HP, ZP, DP], xP.top);
-              for (const PP of [JP, fP, sP]) lP(zP, pP, RP, PP)
+              ft = new Uint8ClampedArray(ht * ht * 4),
+              Kt = new Uint8Array(ht * ht),
+              it = Lt.h;
+            for (const [Lt, qt, ot, It, Qt, Yt] of pt.boxes) {
+              const pt = rt(Ot(It, Qt, Yt), Ot(It, Qt, ot), Ot(It, qt, Yt), tt.right, [1 - Yt, 1 - Qt, 1 - ot, 1 - qt], it.right),
+                Rt = rt(Ot(Lt, Qt, Yt), Ot(It, Qt, Yt), Ot(Lt, qt, Yt), tt.left, [Lt, 1 - Qt, It, 1 - qt], it.left),
+                At = rt(Ot(Lt, Qt, ot), Ot(It, Qt, ot), Ot(Lt, Qt, Yt), tt.top, [Lt, ot, It, Yt], it.top);
+              for (const tt of [pt, Rt, At]) Gt(ft, Kt, ht, tt)
             }
-            return (0, AP.o)(zP, RP, fP, (PP => 1 === pP[PP])), zP
+            return (0, Lt.n)(ft, ht, Rt, (tt => 1 === Kt[tt])), ft
           }({
-            top: vP,
-            left: yP,
-            right: zP
-          }, function(PP) {
-            return "SlabBlock" === PP ? sP : "StairsBlock" === PP ? SP : fP
-          }(jP), JP, RP),
-          GP = document.createElement("canvas");
-        GP.width = JP, GP.height = JP;
-        const wP = GP.getContext("2d", {
+            top: Ot,
+            left: rt,
+            right: ft
+          }, function(tt) {
+            return "SlabBlock" === tt ? At : "StairsBlock" === tt ? bt : Rt
+          }(Tt), pt, ht),
+          Ut = document.createElement("canvas");
+        Ut.width = pt, Ut.height = pt;
+        const et = Ut.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!wP) throw new Error("Failed to get 2D context");
-        return wP.putImageData(new ImageData(PP, JP, JP), 0, 0), GP
+        if (!et) throw new Error("Failed to get 2D context");
+        return et.putImageData(new ImageData(tt, pt, pt), 0, 0), Ut
       }))
     }
 
-    function DP(PP) {
-      return xP(yP, PP, (async () => {
-        const JP = await (0, wP.q)(PP);
-        return (0, IP.p)("textureMs", (() => {
-          const PP = document.createElement("canvas");
-          PP.width = JP.width, PP.height = JP.height;
-          const RP = PP.getContext("2d", {
+    function Yt(tt) {
+      return it(rt, tt, (async () => {
+        const pt = await (0, et.f)(tt);
+        return (0, kt.v)("textureMs", (() => {
+          const tt = document.createElement("canvas");
+          tt.width = pt.width, tt.height = pt.height;
+          const ht = tt.getContext("2d", {
             willReadFrequently: !0
           });
-          if (!RP) throw new Error("Failed to get 2D context");
-          return RP.drawImage(JP, 0, 0), {
-            width: JP.width,
-            height: JP.height,
-            pixels: RP.getImageData(0, 0, JP.width, JP.height).data
+          if (!ht) throw new Error("Failed to get 2D context");
+          return ht.drawImage(pt, 0, 0), {
+            width: pt.width,
+            height: pt.height,
+            pixels: ht.getImageData(0, 0, pt.width, pt.height).data
           }
         }))
       }))
     }
   },
-  36911: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => yP,
-      g: () => vP,
-      h: () => IP,
-      j: () => gP,
-      m: () => lP,
-      o: () => wP,
-      p: () => GP
+  37243: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => rt,
+      g: () => Ot,
+      h: () => kt,
+      k: () => mt,
+      o: () => Gt,
+      s: () => et,
+      v: () => Ut
     });
-    var AP = RP(4492),
-      fP = RP(23);
-    const sP = {
+    var Lt = ht(2792),
+      Rt = ht(26);
+    const At = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -219,367 +219,367 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function SP() {
-      return (0, AP.h)("frame")
+    function bt() {
+      return (0, Lt.m)("frame")
     }
 
-    function GP(PP, JP) {
-      if (!SP()) return JP();
-      const RP = performance.now();
+    function Ut(tt, pt) {
+      if (!bt()) return pt();
+      const ht = performance.now();
       try {
-        return JP()
+        return pt()
       } finally {
-        const JP = performance.now() - RP;
-        sP[PP] += JP, sP.maxMs = Math.max(sP.maxMs, JP)
+        const pt = performance.now() - ht;
+        At[tt] += pt, At.maxMs = Math.max(At.maxMs, pt)
       }
     }
 
-    function lP(PP) {
-      SP() && (PP ? sP.modelPageDraws++ : sP.pageDraws++)
+    function Gt(tt) {
+      bt() && (tt ? At.modelPageDraws++ : At.pageDraws++)
     }
 
-    function wP() {
-      SP() && sP.workerDraws++
+    function et() {
+      bt() && At.workerDraws++
     }
 
-    function IP() {
-      SP() && sP.workerAskedMs < 0 && (sP.workerAskedMs = performance.now())
+    function kt() {
+      bt() && At.workerAskedMs < 0 && (At.workerAskedMs = performance.now())
     }
 
-    function gP() {
-      SP() && sP.workerStartedMs < 0 && (sP.workerStartedMs = performance.now())
+    function mt() {
+      bt() && At.workerStartedMs < 0 && (At.workerStartedMs = performance.now())
     }
-    let jP = null;
+    let Tt = null;
 
-    function vP() {
-      return jP
+    function Ot() {
+      return Tt
     }
 
-    function yP() {
+    function rt() {
       return {
-        ...sP
+        ...At
       }
     }
-    fP.m.subscribe("gameJoined", (() => {
-      SP() && (sP.maxMs = 0, jP = {
-        atJoin: yP(),
+    Rt.m.subscribe("gameJoined", (() => {
+      bt() && (At.maxMs = 0, Tt = {
+        atJoin: rt(),
         joinedMs: performance.now()
       })
     }))
   },
-  40099: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => WP,
-      i: () => mP,
-      m: () => DP,
-      q: () => ZP,
-      t: () => TP
+  40380: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => lt,
+      d: () => Xt,
+      e: () => Yt,
+      f: () => It,
+      i: () => Bt
     });
-    var AP = RP(948),
-      fP = RP(115);
-    const sP = new(RP(39496).d)(new URL(RP.p + RP.u(3), RP.b), {
+    var Lt = ht(914),
+      Rt = ht(97);
+    const At = new(ht(39773).d)(new URL(ht.p + ht.u(3), ht.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var SP = RP(1205),
-      GP = RP(2774),
-      lP = RP(36911);
-    const wP = 1e4,
-      IP = 3e4;
-    let gP = null,
-      jP = null,
-      vP = null,
-      yP = !1,
-      zP = 0;
-    const pP = new Map;
-    let xP = null;
-    const LP = new Map,
-      HP = new Map;
+    var bt = ht(1166),
+      Ut = ht(2703),
+      Gt = ht(37243);
+    const et = 1e4,
+      kt = 3e4;
+    let mt = null,
+      Tt = null,
+      Ot = null,
+      rt = !1,
+      ft = 0;
+    const Kt = new Map;
+    let it = null;
+    const qt = new Map,
+      ot = new Map;
 
-    function ZP(PP) {
-      const JP = new Promise(((JP, RP) => {
-        const AP = new Image;
-        AP.crossOrigin = "anonymous", AP.fetchPriority = "high", AP.onload = () => {
-          JP(AP)
-        }, AP.onerror = () => {
-          RP(new Error(`A block icon's texture did not load: ${PP.slice(0,100)}`))
-        }, AP.src = PP
+    function It(tt) {
+      const pt = new Promise(((pt, ht) => {
+        const Lt = new Image;
+        Lt.crossOrigin = "anonymous", Lt.fetchPriority = "high", Lt.onload = () => {
+          pt(Lt)
+        }, Lt.onerror = () => {
+          ht(new Error(`A block icon's texture did not load: ${tt.slice(0,100)}`))
+        }, Lt.src = tt
       }));
-      return (0, GP.f)(JP)
+      return (0, Ut.i)(pt)
     }
 
-    function nP(PP) {
-      var JP, RP;
-      yP || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${PP}`), yP = !0, null === (JP = gP) || void 0 === JP || JP.terminate(), gP = null, jP = null, LP.clear(), HP.clear();
-      for (const AP of pP.values()) AP(null);
-      pP.clear(), null === (RP = xP) || void 0 === RP || RP()
+    function Qt(tt) {
+      var pt, ht;
+      rt || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${tt}`), rt = !0, null === (pt = mt) || void 0 === pt || pt.terminate(), mt = null, Tt = null, qt.clear(), ot.clear();
+      for (const Lt of Kt.values()) Lt(null);
+      Kt.clear(), null === (ht = it) || void 0 === ht || ht()
     }
 
-    function DP() {
-      return null !== jP
+    function Yt() {
+      return null !== Tt
     }
 
-    function TP() {
-      return (0, lP.h)(), vP ??= async function() {
+    function Bt() {
+      return (0, Gt.h)(), Ot ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === AP.e.ios_icon_worker_v1 && (0, fP.isWebKit)()) return;
+        if ("page" === Lt.c.ios_icon_worker_v1 && (0, Rt.isWebKit)()) return;
         try {
-          gP = await async function() {
-            return await sP.ready(), sP.start()
+          mt = await async function() {
+            return await At.ready(), At.start()
           }()
-        } catch (GP) {
-          return void nP(`did not start (${String(GP)})`)
+        } catch (Ut) {
+          return void Qt(`did not start (${String(Ut)})`)
         }
-        let PP = () => {};
-        const JP = new Promise((JP => {
-          PP = JP
+        let tt = () => {};
+        const pt = new Promise((pt => {
+          tt = pt
         }));
-        gP.onmessage = JP => {
+        mt.onmessage = pt => {
           let {
-            data: RP
-          } = JP;
-          if ("started" === RP.type) jP = gP, (0, lP.j)(), PP();
-          else if ("failed" === RP.type) nP(`failed a draw (${RP.message})`);
+            data: ht
+          } = pt;
+          if ("started" === ht.type) Tt = mt, (0, Gt.k)(), tt();
+          else if ("failed" === ht.type) Qt(`failed a draw (${ht.message})`);
           else {
-            var AP;
-            const PP = pP.get(RP.id);
-            PP && ((0, lP.o)(), PP(RP.url), pP.delete(RP.id)), null === (AP = xP) || void 0 === AP || AP()
+            var Lt;
+            const tt = Kt.get(ht.id);
+            tt && ((0, Gt.s)(), tt(ht.url), Kt.delete(ht.id)), null === (Lt = it) || void 0 === Lt || Lt()
           }
-        }, gP.onerror = JP => {
-          JP.preventDefault(), nP(`stopped (${JP.message||"its script did not load or run"})`), PP()
+        }, mt.onerror = pt => {
+          pt.preventDefault(), Qt(`stopped (${pt.message||"its script did not load or run"})`), tt()
         };
-        const RP = `did not start in ${IP/1e3} s`;
-        await (0, SP.k)(JP, IP, RP).catch((() => {
-          nP(RP)
+        const ht = `did not start in ${kt/1e3} s`;
+        await (0, bt.l)(pt, kt, ht).catch((() => {
+          Qt(ht)
         }))
-      }(), vP
+      }(), Ot
     }
 
-    function hP() {
-      if (null !== xP || 0 === pP.size) return;
-      const PP = new Promise((PP => {
-          xP = PP
+    function Dt() {
+      if (null !== it || 0 === Kt.size) return;
+      const tt = new Promise((tt => {
+          it = tt
         })),
-        JP = `did not answer in ${wP/1e3} s`;
-      (0, SP.k)(PP, wP, JP).then((() => {
-        xP = null, hP()
+        pt = `did not answer in ${et/1e3} s`;
+      (0, bt.l)(tt, et, pt).then((() => {
+        it = null, Dt()
       }), (() => {
-        xP = null, nP(JP)
+        it = null, Qt(pt)
       }))
     }
 
-    function aP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      PP.postMessage(JP, RP)
+    function Mt(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      tt.postMessage(pt, ht)
     }
 
-    function YP(PP, JP, RP, AP) {
-      let fP = JP.get(RP);
-      return void 0 === fP && (fP = AP().then((async JP => {
+    function Ct(tt, pt, ht, Lt) {
+      let Rt = pt.get(ht);
+      return void 0 === Rt && (Rt = Lt().then((async pt => {
         let {
-          image: RP,
-          request: AP
-        } = JP;
+          image: ht,
+          request: Lt
+        } = pt;
         try {
-          const JP = await createImageBitmap(RP);
-          aP(PP, AP(JP), [JP])
-        } catch (fP) {
-          nP(`could not take an image (${String(fP)})`)
+          const pt = await createImageBitmap(ht);
+          Mt(tt, Lt(pt), [pt])
+        } catch (Rt) {
+          Qt(`could not take an image (${String(Rt)})`)
         }
-      })), fP.catch((() => {
-        JP.get(RP) === fP && JP.delete(RP)
-      })), JP.set(RP, fP)), fP
+      })), Rt.catch((() => {
+        pt.get(ht) === Rt && pt.delete(ht)
+      })), pt.set(ht, Rt)), Rt
     }
-    async function iP(PP, JP) {
-      TP();
-      const RP = jP;
-      if (null === RP) return null;
-      if (await PP(RP), jP !== RP) return null;
-      const AP = ++zP;
-      return new Promise((PP => {
-        pP.set(AP, PP), aP(RP, JP(AP)), hP()
+    async function jt(tt, pt) {
+      Bt();
+      const ht = Tt;
+      if (null === ht) return null;
+      if (await tt(ht), Tt !== ht) return null;
+      const Lt = ++ft;
+      return new Promise((tt => {
+        Kt.set(Lt, tt), Mt(ht, pt(Lt)), Dt()
       }))
     }
 
-    function WP(PP, JP, RP) {
-      return iP((JP => Promise.all([PP.top, PP.left, PP.right].map((PP => function(PP, JP) {
-        return YP(PP, LP, JP, (async () => ({
-          image: await ZP(JP),
-          request: PP => ({
+    function lt(tt, pt, ht) {
+      return jt((pt => Promise.all([tt.top, tt.left, tt.right].map((tt => function(tt, pt) {
+        return Ct(tt, qt, pt, (async () => ({
+          image: await It(pt),
+          request: tt => ({
             type: "texture",
-            url: JP,
-            bitmap: PP
+            url: pt,
+            bitmap: tt
           })
         })))
-      }(JP, PP))))), (AP => ({
+      }(pt, tt))))), (Lt => ({
         type: "draw",
-        id: AP,
-        ...PP,
-        size: JP,
-        outlineWidth: RP
+        id: Lt,
+        ...tt,
+        size: pt,
+        outlineWidth: ht
       })))
     }
 
-    function mP(PP, JP, RP, AP) {
-      return iP((RP => function(PP, JP, RP) {
-        return YP(PP, HP, JP, (async () => {
+    function Xt(tt, pt, ht, Lt) {
+      return jt((ht => function(tt, pt, ht) {
+        return Ct(tt, ot, pt, (async () => {
           const {
-            texture: PP,
-            ...AP
-          } = await RP();
+            texture: tt,
+            ...Lt
+          } = await ht();
           return {
-            image: await ZP(PP),
-            request: PP => ({
+            image: await It(tt),
+            request: tt => ({
               type: "model",
-              name: JP,
-              bitmap: PP,
-              geometry: AP
+              name: pt,
+              bitmap: tt,
+              geometry: Lt
             })
           }
         }))
-      }(RP, PP, JP)), (JP => ({
+      }(ht, tt, pt)), (pt => ({
         type: "drawModel",
-        id: JP,
-        name: PP,
-        size: RP,
-        outlineWidth: AP
+        id: pt,
+        name: tt,
+        size: ht,
+        outlineWidth: Lt
       })))
     }
   },
-  40095: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP,
-      h: () => lP,
-      l: () => SP,
-      o: () => jP,
-      q: () => wP
+  40374: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Lt,
+      h: () => Gt,
+      j: () => bt,
+      n: () => Tt,
+      r: () => et
     });
-    const AP = {
+    const Lt = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      fP = .6,
-      sP = {
-        width: 2 * AP.across,
-        height: 2 * AP.down + AP.up
+      Rt = .6,
+      At = {
+        width: 2 * Lt.across,
+        height: 2 * Lt.down + Lt.up
       };
 
-    function SP(PP, JP) {
-      const RP = JP > 0 ? JP + 1 : 0,
-        SP = PP * fP - JP / AP.across;
-      return Math.max(0, Math.min(SP, (PP - 2 * RP) / sP.height))
+    function bt(tt, pt) {
+      const ht = pt > 0 ? pt + 1 : 0,
+        bt = tt * Rt - pt / Lt.across;
+      return Math.max(0, Math.min(bt, (tt - 2 * ht) / At.height))
     }
-    const GP = [15, 15, 15],
-      lP = {
+    const Ut = [15, 15, 15],
+      Gt = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function wP(PP, JP, RP, AP) {
+    function et(tt, pt, ht, Lt) {
       const {
-        vertices: fP,
-        uvs: GP,
-        indices: lP,
-        shades: wP
-      } = PP, IP = function(PP, JP) {
-        const RP = SP(PP, JP),
-          AP = sP.width * RP,
-          fP = sP.height * RP;
+        vertices: Rt,
+        uvs: Ut,
+        indices: Gt,
+        shades: et
+      } = tt, kt = function(tt, pt) {
+        const ht = bt(tt, pt),
+          Lt = At.width * ht,
+          Rt = At.height * ht;
         return {
-          left: (PP - AP) / 2,
-          top: (PP - fP) / 2,
-          width: AP,
-          height: fP
+          left: (tt - Lt) / 2,
+          top: (tt - Rt) / 2,
+          width: Lt,
+          height: Rt
         }
-      }(RP, AP), gP = new Float32Array(fP.length);
-      for (let sP = 0; sP < fP.length; sP += 3) gP[sP] = IP.left + fP[sP] * IP.width, gP[sP + 1] = IP.top + fP[sP + 1] * IP.height, gP[sP + 2] = fP[sP + 2];
-      const vP = new Float32Array(RP * RP).fill(-1 / 0),
-        yP = new Uint8ClampedArray(RP * RP * 4),
-        zP = 255 * PP.alphaCutoff;
-      for (let sP = 0; sP < lP.length; sP += 3) {
-        const [PP, AP, fP] = [lP[sP], lP[sP + 1], lP[sP + 2]], [SP, IP, jP] = [3 * PP, 3 * AP, 3 * fP], [pP, xP, LP, HP, ZP, nP] = [gP[SP], gP[SP + 1], gP[IP], gP[IP + 1], gP[jP], gP[jP + 1]], DP = (LP - pP) * (nP - xP) - (ZP - pP) * (HP - xP);
-        if (Math.abs(DP) < 1e-9) continue;
-        const TP = wP[sP / 3],
-          [hP, aP, YP, iP, WP, mP] = [GP[2 * PP], GP[2 * PP + 1], GP[2 * AP], GP[2 * AP + 1], GP[2 * fP], GP[2 * fP + 1]],
-          OP = Math.max(0, Math.floor(Math.min(pP, LP, ZP))),
-          rP = Math.min(RP - 1, Math.ceil(Math.max(pP, LP, ZP))),
-          XP = Math.max(0, Math.floor(Math.min(xP, HP, nP))),
-          oP = Math.min(RP - 1, Math.ceil(Math.max(xP, HP, nP)));
-        for (let sP = XP; sP <= oP; sP++)
-          for (let PP = OP; PP <= rP; PP++) {
-            const [AP, fP] = [PP + .5, sP + .5], GP = ((AP - pP) * (nP - xP) - (ZP - pP) * (fP - xP)) / DP, lP = ((LP - pP) * (fP - xP) - (AP - pP) * (HP - xP)) / DP, wP = 1 - GP - lP;
-            if (wP < 0 || GP < 0 || lP < 0) continue;
-            const OP = wP * gP[SP + 2] + GP * gP[IP + 2] + lP * gP[jP + 2],
-              rP = sP * RP + PP;
-            if (OP <= vP[rP]) continue;
-            const XP = Math.max(0, Math.min(JP.width - 1, Math.floor((wP * hP + GP * YP + lP * WP) * JP.width))),
-              oP = 4 * (Math.max(0, Math.min(JP.height - 1, Math.floor((wP * aP + GP * iP + lP * mP) * JP.height))) * JP.width + XP);
-            JP.pixels[oP + 3] < zP || (vP[rP] = OP, yP[4 * rP] = JP.pixels[oP] * TP, yP[4 * rP + 1] = JP.pixels[oP + 1] * TP, yP[4 * rP + 2] = JP.pixels[oP + 2] * TP, yP[4 * rP + 3] = 255)
+      }(ht, Lt), mt = new Float32Array(Rt.length);
+      for (let At = 0; At < Rt.length; At += 3) mt[At] = kt.left + Rt[At] * kt.width, mt[At + 1] = kt.top + Rt[At + 1] * kt.height, mt[At + 2] = Rt[At + 2];
+      const Ot = new Float32Array(ht * ht).fill(-1 / 0),
+        rt = new Uint8ClampedArray(ht * ht * 4),
+        ft = 255 * tt.alphaCutoff;
+      for (let At = 0; At < Gt.length; At += 3) {
+        const [tt, Lt, Rt] = [Gt[At], Gt[At + 1], Gt[At + 2]], [bt, kt, Tt] = [3 * tt, 3 * Lt, 3 * Rt], [Kt, it, qt, ot, It, Qt] = [mt[bt], mt[bt + 1], mt[kt], mt[kt + 1], mt[Tt], mt[Tt + 1]], Yt = (qt - Kt) * (Qt - it) - (It - Kt) * (ot - it);
+        if (Math.abs(Yt) < 1e-9) continue;
+        const Bt = et[At / 3],
+          [Dt, Mt, Ct, jt, lt, Xt] = [Ut[2 * tt], Ut[2 * tt + 1], Ut[2 * Lt], Ut[2 * Lt + 1], Ut[2 * Rt], Ut[2 * Rt + 1]],
+          st = Math.max(0, Math.floor(Math.min(Kt, qt, It))),
+          dt = Math.min(ht - 1, Math.ceil(Math.max(Kt, qt, It))),
+          Wt = Math.max(0, Math.floor(Math.min(it, ot, Qt))),
+          ut = Math.min(ht - 1, Math.ceil(Math.max(it, ot, Qt)));
+        for (let At = Wt; At <= ut; At++)
+          for (let tt = st; tt <= dt; tt++) {
+            const [Lt, Rt] = [tt + .5, At + .5], Ut = ((Lt - Kt) * (Qt - it) - (It - Kt) * (Rt - it)) / Yt, Gt = ((qt - Kt) * (Rt - it) - (Lt - Kt) * (ot - it)) / Yt, et = 1 - Ut - Gt;
+            if (et < 0 || Ut < 0 || Gt < 0) continue;
+            const st = et * mt[bt + 2] + Ut * mt[kt + 2] + Gt * mt[Tt + 2],
+              dt = At * ht + tt;
+            if (st <= Ot[dt]) continue;
+            const Wt = Math.max(0, Math.min(pt.width - 1, Math.floor((et * Dt + Ut * Ct + Gt * lt) * pt.width))),
+              ut = 4 * (Math.max(0, Math.min(pt.height - 1, Math.floor((et * Mt + Ut * jt + Gt * Xt) * pt.height))) * pt.width + Wt);
+            pt.pixels[ut + 3] < ft || (Ot[dt] = st, rt[4 * dt] = pt.pixels[ut] * Bt, rt[4 * dt + 1] = pt.pixels[ut + 1] * Bt, rt[4 * dt + 2] = pt.pixels[ut + 2] * Bt, rt[4 * dt + 3] = 255)
           }
       }
-      return jP(yP, RP, AP), yP
+      return Tt(rt, ht, Lt), rt
     }
-    let IP = NaN,
-      gP = new Int32Array(0);
+    let kt = NaN,
+      mt = new Int32Array(0);
 
-    function jP(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : JP => 0 !== PP[4 * JP + 3];
-      const fP = new Uint8Array(JP * JP);
-      for (let GP = 0; GP < JP * JP; GP++) fP[GP] = AP(GP) ? 1 : 0;
-      const sP = (PP, RP) => PP >= 0 && RP >= 0 && PP < JP && RP < JP && 0 === fP[RP * JP + PP],
-        SP = new Float32Array(JP * JP).fill(1 / 0),
-        lP = function(PP) {
-          if (PP !== IP) {
-            const JP = Math.ceil(PP + 1),
-              RP = [];
-            for (let AP = -JP; AP <= JP; AP++)
-              for (let fP = -JP; fP <= JP; fP++) {
-                const JP = fP * fP + AP * AP;
-                JP > 0 && JP < (PP + 1) ** 2 && RP.push(fP, AP, JP)
+    function Tt(tt, pt, ht) {
+      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : pt => 0 !== tt[4 * pt + 3];
+      const Rt = new Uint8Array(pt * pt);
+      for (let Ut = 0; Ut < pt * pt; Ut++) Rt[Ut] = Lt(Ut) ? 1 : 0;
+      const At = (tt, ht) => tt >= 0 && ht >= 0 && tt < pt && ht < pt && 0 === Rt[ht * pt + tt],
+        bt = new Float32Array(pt * pt).fill(1 / 0),
+        Gt = function(tt) {
+          if (tt !== kt) {
+            const pt = Math.ceil(tt + 1),
+              ht = [];
+            for (let Lt = -pt; Lt <= pt; Lt++)
+              for (let Rt = -pt; Rt <= pt; Rt++) {
+                const pt = Rt * Rt + Lt * Lt;
+                pt > 0 && pt < (tt + 1) ** 2 && ht.push(Rt, Lt, pt)
               }
-            IP = PP, gP = Int32Array.from(RP)
+            kt = tt, mt = Int32Array.from(ht)
           }
-          return gP
-        }(RP);
-      for (let GP = 0; GP < JP; GP++)
-        for (let PP = 0; PP < JP; PP++) {
-          if (1 === fP[GP * JP + PP] && (sP(PP - 1, GP) || sP(PP + 1, GP) || sP(PP, GP - 1) || sP(PP, GP + 1)))
-            for (let RP = 0; RP < lP.length; RP += 3) {
-              const AP = PP + lP[RP],
-                fP = GP + lP[RP + 1];
-              if (AP >= 0 && fP >= 0 && AP < JP && fP < JP) {
-                const PP = fP * JP + AP;
-                SP[PP] = Math.min(SP[PP], lP[RP + 2])
+          return mt
+        }(ht);
+      for (let Ut = 0; Ut < pt; Ut++)
+        for (let tt = 0; tt < pt; tt++) {
+          if (1 === Rt[Ut * pt + tt] && (At(tt - 1, Ut) || At(tt + 1, Ut) || At(tt, Ut - 1) || At(tt, Ut + 1)))
+            for (let ht = 0; ht < Gt.length; ht += 3) {
+              const Lt = tt + Gt[ht],
+                Rt = Ut + Gt[ht + 1];
+              if (Lt >= 0 && Rt >= 0 && Lt < pt && Rt < pt) {
+                const tt = Rt * pt + Lt;
+                bt[tt] = Math.min(bt[tt], Gt[ht + 2])
               }
             }
         }
-      for (let wP = 0; wP < JP * JP; wP++) 1 !== fP[wP] && SP[wP] !== 1 / 0 && (PP.set(GP, 4 * wP), PP[4 * wP + 3] = Math.round(255 * Math.min(1, RP + 1 - Math.sqrt(SP[wP]))))
+      for (let et = 0; et < pt * pt; et++) 1 !== Rt[et] && bt[et] !== 1 / 0 && (tt.set(Ut, 4 * et), tt[4 * et + 3] = Math.round(255 * Math.min(1, ht + 1 - Math.sqrt(bt[et]))))
     }
   },
-  39496: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => fP
+  39773: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Rt
     });
-    const AP = {
-      wait: function(PP) {
-        return new Promise((JP => {
-          setTimeout(JP, PP)
+    const Lt = {
+      wait: function(tt) {
+        return new Promise((pt => {
+          setTimeout(pt, tt)
         }))
       },
       stallMs: 2e4
     };
-    class fP {
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : AP;
-        this.url = PP, this.options = JP, this.timing = RP, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = PP
+    class Rt {
+      constructor(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Lt;
+        this.url = tt, this.options = pt, this.timing = ht, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = tt
       }
       ready() {
         if (null === this.fetched) {
-          const PP = new AbortController;
-          this.fetchAbort = PP, this.fetched = this.fetchWithRetries(PP.signal).then((JP => (this.fetchAbort === PP && (this.fetchAbort = null), JP)))
+          const tt = new AbortController;
+          this.fetchAbort = tt, this.fetched = this.fetchWithRetries(tt.signal).then((pt => (this.fetchAbort === tt && (this.fetchAbort = null), pt)))
         }
         return this.fetched
       }
@@ -595,51 +595,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(PP) {
-        for (let JP = 0;; JP++) {
-          const RP = new URL(this.url);
-          if (JP > 0 && RP.searchParams.set("cache-bust", `${Date.now()}-${JP}`), await this.fetchWhole(RP, PP)) return this.scriptUrl = RP, !0;
-          if (JP >= 3 || PP.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** JP), PP.aborted) return !1
+      async fetchWithRetries(tt) {
+        for (let pt = 0;; pt++) {
+          const ht = new URL(this.url);
+          if (pt > 0 && ht.searchParams.set("cache-bust", `${Date.now()}-${pt}`), await this.fetchWhole(ht, tt)) return this.scriptUrl = ht, !0;
+          if (pt >= 3 || tt.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** pt), tt.aborted) return !1
         }
       }
-      async fetchWhole(PP, JP) {
-        const RP = new AbortController;
-        let AP;
-        const fP = () => {
-            clearTimeout(AP), AP = setTimeout((() => {
-              RP.abort()
+      async fetchWhole(tt, pt) {
+        const ht = new AbortController;
+        let Lt;
+        const Rt = () => {
+            clearTimeout(Lt), Lt = setTimeout((() => {
+              ht.abort()
             }), this.timing.stallMs)
           },
-          sP = () => {
-            RP.abort()
+          At = () => {
+            ht.abort()
           };
-        JP.addEventListener("abort", sP, {
+        pt.addEventListener("abort", At, {
           once: !0
-        }), fP();
+        }), Rt();
         try {
-          var SP;
-          const JP = await fetch(PP, {
-            signal: RP.signal
+          var bt;
+          const pt = await fetch(tt, {
+            signal: ht.signal
           });
-          if (!JP.ok) return !1;
-          const AP = null === (SP = JP.body) || void 0 === SP ? void 0 : SP.getReader();
-          if (!AP) return !1;
+          if (!pt.ok) return !1;
+          const Lt = null === (bt = pt.body) || void 0 === bt ? void 0 : bt.getReader();
+          if (!Lt) return !1;
           for (;;) {
             const {
-              done: PP
-            } = await AP.read();
-            if (PP) return !0;
-            fP()
+              done: tt
+            } = await Lt.read();
+            if (tt) return !0;
+            Rt()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(AP), JP.removeEventListener("abort", sP)
+          clearTimeout(Lt), pt.removeEventListener("abort", At)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

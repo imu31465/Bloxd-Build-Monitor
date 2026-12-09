@@ -1,115 +1,115 @@
 export const id = 58;
-export const ids = [58, 261];
+export const ids = [58, 266];
 export const modules = {
-  37339: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => zP,
-      f: () => yP,
-      i: () => xP,
-      l: () => SP,
-      o: () => GP,
-      p: () => sP,
-      r: () => pP,
-      u: () => jP,
-      v: () => vP,
-      x: () => lP,
-      y: () => gP
+  37652: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => ft,
+      h: () => rt,
+      k: () => it,
+      o: () => bt,
+      r: () => Ut,
+      s: () => At,
+      w: () => Kt,
+      A: () => Tt,
+      D: () => Ot,
+      F: () => Gt,
+      I: () => mt
     });
-    const AP = 1179937895,
-      fP = 1313821514;
-    class sP extends Error {
-      constructor(PP) {
-        super(`GLB refused: it ${PP}`), this.reason = PP, this.name = "GlbRefused"
+    const Lt = 1179937895,
+      Rt = 1313821514;
+    class At extends Error {
+      constructor(tt) {
+        super(`GLB refused: it ${tt}`), this.reason = tt, this.name = "GlbRefused"
       }
     }
-    class SP extends Error {
-      constructor(PP) {
-        super(PP), this.name = "GlbError"
+    class bt extends Error {
+      constructor(tt) {
+        super(tt), this.name = "GlbError"
       }
     }
-    class GP extends SP {
-      constructor(PP, JP, RP) {
-        super(`fetching ${PP} failed: ${0===JP?RP:`${JP} ${RP}`}`), this.status = JP
+    class Ut extends bt {
+      constructor(tt, pt, ht) {
+        super(`fetching ${tt} failed: ${0===pt?ht:`${pt} ${ht}`}`), this.status = pt
       }
     }
 
-    function lP(PP) {
-      return Reflect.get(PP, "scene")
+    function Gt(tt) {
+      return Reflect.get(tt, "scene")
     }
-    const wP = 5130562,
-      IP = "is not a binary glTF 2.0 file";
+    const et = 5130562,
+      kt = "is not a binary glTF 2.0 file";
 
-    function gP(PP) {
-      var JP;
-      const RP = PP instanceof Uint8Array ? PP : new Uint8Array(PP),
-        SP = function(PP) {
-          const JP = new DataView(PP.buffer, PP.byteOffset, PP.byteLength);
-          if (PP.byteLength < 20 || JP.getUint32(0, !0) !== AP || 2 !== JP.getUint32(4, !0)) return null;
-          const RP = Math.min(JP.getUint32(8, !0), PP.byteLength),
-            sP = JP.getUint32(12, !0);
-          if (JP.getUint32(16, !0) !== fP || 20 + sP > RP) return null;
-          let SP;
+    function mt(tt) {
+      var pt;
+      const ht = tt instanceof Uint8Array ? tt : new Uint8Array(tt),
+        bt = function(tt) {
+          const pt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
+          if (tt.byteLength < 20 || pt.getUint32(0, !0) !== Lt || 2 !== pt.getUint32(4, !0)) return null;
+          const ht = Math.min(pt.getUint32(8, !0), tt.byteLength),
+            At = pt.getUint32(12, !0);
+          if (pt.getUint32(16, !0) !== Rt || 20 + At > ht) return null;
+          let bt;
           try {
-            SP = JSON.parse((new TextDecoder).decode(PP.subarray(20, 20 + sP)))
+            bt = JSON.parse((new TextDecoder).decode(tt.subarray(20, 20 + At)))
           } catch {
             return null
           }
-          return "object" === typeof SP && null !== SP ? {
-            json: SP,
-            jsonEnd: 20 + sP,
-            length: RP
+          return "object" === typeof bt && null !== bt ? {
+            json: bt,
+            jsonEnd: 20 + At,
+            length: ht
           } : null
-        }(RP);
-      if (null === SP) throw new sP(IP);
-      const GP = SP.json,
+        }(ht);
+      if (null === bt) throw new At(kt);
+      const Ut = bt.json,
         {
-          jsonEnd: lP,
-          length: gP
-        } = SP,
-        jP = new DataView(RP.buffer, RP.byteOffset, RP.byteLength);
-      let vP = -1,
-        yP = 0;
-      for (let AP = lP; AP < gP;) {
-        if (AP + 8 > gP) throw new sP(IP);
-        const PP = jP.getUint32(AP, !0),
-          JP = jP.getUint32(AP + 4, !0);
-        if (AP + 8 + PP > gP || JP === fP || JP === wP && -1 !== vP) throw new sP(IP);
-        JP === wP && (vP = AP + 8, yP = PP), AP += 8 + PP
+          jsonEnd: Gt,
+          length: mt
+        } = bt,
+        Tt = new DataView(ht.buffer, ht.byteOffset, ht.byteLength);
+      let Ot = -1,
+        rt = 0;
+      for (let Lt = Gt; Lt < mt;) {
+        if (Lt + 8 > mt) throw new At(kt);
+        const tt = Tt.getUint32(Lt, !0),
+          pt = Tt.getUint32(Lt + 4, !0);
+        if (Lt + 8 + tt > mt || pt === Rt || pt === et && -1 !== Ot) throw new At(kt);
+        pt === et && (Ot = Lt + 8, rt = tt), Lt += 8 + tt
       }
-      let zP = null;
-      const pP = null === (JP = GP.buffers) || void 0 === JP ? void 0 : JP[0];
-      if (-1 !== vP && pP && void 0 === pP.uri) {
-        if (!(pP.byteLength >= 0) || pP.byteLength > yP) throw new sP(IP);
-        zP = new Uint8Array(RP.buffer, RP.byteOffset + vP, pP.byteLength)
+      let ft = null;
+      const Kt = null === (pt = Ut.buffers) || void 0 === pt ? void 0 : pt[0];
+      if (-1 !== Ot && Kt && void 0 === Kt.uri) {
+        if (!(Kt.byteLength >= 0) || Kt.byteLength > rt) throw new At(kt);
+        ft = new Uint8Array(ht.buffer, ht.byteOffset + Ot, Kt.byteLength)
       }
       return {
-        json: GP,
-        bin: zP,
-        fileBytes: RP.byteLength
+        json: Ut,
+        bin: ft,
+        fileBytes: ht.byteLength
       }
     }
 
-    function jP(PP) {
-      const JP = PP.slice(PP.indexOf(",") + 1),
-        RP = Uint8Array.fromBase64;
-      if (RP) return RP(JP).buffer;
-      const AP = atob(JP),
-        fP = new Uint8Array(AP.length);
-      for (let sP = 0; sP < AP.length; sP++) fP[sP] = AP.charCodeAt(sP);
-      return fP.buffer
+    function Tt(tt) {
+      const pt = tt.slice(tt.indexOf(",") + 1),
+        ht = Uint8Array.fromBase64;
+      if (ht) return ht(pt).buffer;
+      const Lt = atob(pt),
+        Rt = new Uint8Array(Lt.length);
+      for (let At = 0; At < Lt.length; At++) Rt[At] = Lt.charCodeAt(At);
+      return Rt.buffer
     }
-    async function vP(PP) {
-      if (PP.startsWith("data:")) return jP(PP);
-      const JP = await fetch(PP);
-      if (!JP.ok) throw new GP(PP, JP.status, JP.statusText);
+    async function Ot(tt) {
+      if (tt.startsWith("data:")) return Tt(tt);
+      const pt = await fetch(tt);
+      if (!pt.ok) throw new Ut(tt, pt.status, pt.statusText);
       try {
-        return await JP.arrayBuffer()
-      } catch (RP) {
-        if (RP instanceof TypeError) throw new GP(PP, 0, `its download was cut off: ${RP.message}`);
-        throw RP
+        return await pt.arrayBuffer()
+      } catch (ht) {
+        if (ht instanceof TypeError) throw new Ut(tt, 0, `its download was cut off: ${ht.message}`);
+        throw ht
       }
     }
-    const yP = {
+    const rt = {
         5120: "i8",
         5121: "u8",
         5122: "i16",
@@ -117,7 +117,7 @@ export const modules = {
         5125: "u32",
         5126: "f32"
       },
-      zP = {
+      ft = {
         5120: 1,
         5121: 1,
         5122: 2,
@@ -125,7 +125,7 @@ export const modules = {
         5125: 4,
         5126: 4
       },
-      pP = {
+      Kt = {
         SCALAR: 1,
         VEC2: 2,
         VEC3: 3,
@@ -134,7 +134,7 @@ export const modules = {
         MAT3: 9,
         MAT4: 16
       },
-      xP = [
+      it = [
         ["POSITION", "position"],
         ["NORMAL", "normal"],
         ["TANGENT", "tangent"],
@@ -147,291 +147,291 @@ export const modules = {
         ["COLOR_0", "color"]
       ]
   },
-  37331: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      packDisplayName: () => zP,
-      packModelMessage: () => pP,
-      packModelSummary: () => LP,
-      refusedPackModels: () => xP
+  37640: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      packDisplayName: () => ft,
+      packModelMessage: () => Kt,
+      packModelSummary: () => qt,
+      refusedPackModels: () => it
     });
-    var AP = RP(37337),
-      fP = RP(37339);
-    const sP = "DRACO",
-      SP = 0,
-      GP = 1,
-      lP = 0,
-      wP = 1,
-      IP = 32768;
+    var Lt = ht(37643),
+      Rt = ht(37652);
+    const At = "DRACO",
+      bt = 0,
+      Ut = 1,
+      Gt = 0,
+      et = 1,
+      kt = 32768;
 
-    function gP(PP) {
-      const JP = new DataView(PP.buffer, PP.byteOffset, PP.byteLength);
-      let RP = 0;
-      const AP = () => {
-          if (RP >= PP.byteLength) throw new RangeError("past the stream");
-          return PP[RP++]
+    function mt(tt) {
+      const pt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
+      let ht = 0;
+      const Lt = () => {
+          if (ht >= tt.byteLength) throw new RangeError("past the stream");
+          return tt[ht++]
         },
-        fP = () => {
-          if (RP + 4 > PP.byteLength) throw new RangeError("past the stream");
-          const AP = JP.getUint32(RP, !0);
-          return RP += 4, AP
+        Rt = () => {
+          if (ht + 4 > tt.byteLength) throw new RangeError("past the stream");
+          const Lt = pt.getUint32(ht, !0);
+          return ht += 4, Lt
         },
-        gP = () => {
-          let PP = 0;
-          for (let JP = 0; JP < 35; JP += 7) {
-            const RP = AP();
-            if (PP += (127 & RP) * 2 ** JP, 0 === (128 & RP)) return PP
+        mt = () => {
+          let tt = 0;
+          for (let pt = 0; pt < 35; pt += 7) {
+            const ht = Lt();
+            if (tt += (127 & ht) * 2 ** pt, 0 === (128 & ht)) return tt
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let PP = 0; PP < sP.length; PP++)
-          if (AP() !== sP.charCodeAt(PP)) return null;
-        const JP = AP(),
-          jP = AP(),
-          vP = AP(),
-          yP = AP(),
-          zP = AP() | AP() << 8;
-        if (2 !== JP) return null;
-        0 !== (zP & IP) && function(PP, JP, RP) {
-          const AP = () => {
-              JP(RP())
+        for (let tt = 0; tt < At.length; tt++)
+          if (Lt() !== At.charCodeAt(tt)) return null;
+        const pt = Lt(),
+          Tt = Lt(),
+          Ot = Lt(),
+          rt = Lt(),
+          ft = Lt() | Lt() << 8;
+        if (2 !== pt) return null;
+        0 !== (ft & kt) && function(tt, pt, ht) {
+          const Lt = () => {
+              pt(ht())
             },
-            fP = () => {
-              let RP = 1,
-                fP = !0;
-              for (; RP > 0;) {
-                RP--, fP || AP(), fP = !1;
-                const sP = PP();
-                for (let RP = 0; RP < sP; RP++) AP(), JP(PP());
-                RP += PP()
+            Rt = () => {
+              let ht = 1,
+                Rt = !0;
+              for (; ht > 0;) {
+                ht--, Rt || Lt(), Rt = !1;
+                const At = tt();
+                for (let ht = 0; ht < At; ht++) Lt(), pt(tt());
+                ht += tt()
               }
             },
-            sP = PP();
-          for (let SP = 0; SP < sP; SP++) PP(), fP();
-          fP()
-        }(gP, (JP => {
-          if (RP + JP > PP.byteLength) throw new RangeError("past the stream");
-          RP += JP
-        }), AP);
-        const pP = jP < 2 ? fP : gP;
-        if (vP === SP) return {
+            At = tt();
+          for (let bt = 0; bt < At; bt++) tt(), Rt();
+          Rt()
+        }(mt, (pt => {
+          if (ht + pt > tt.byteLength) throw new RangeError("past the stream");
+          ht += pt
+        }), Lt);
+        const Kt = Tt < 2 ? Rt : mt;
+        if (Ot === bt) return {
           faces: 0,
-          vertices: fP(),
-          minor: jP
+          vertices: Rt(),
+          minor: Tt
         };
-        if (vP !== GP) return null;
-        if (yP === lP) {
+        if (Ot !== Ut) return null;
+        if (rt === Gt) {
           return {
-            faces: pP(),
-            vertices: pP(),
-            minor: jP
+            faces: Kt(),
+            vertices: Kt(),
+            minor: Tt
           }
         }
-        if (yP !== wP) return null;
-        AP(), jP < 2 && gP();
-        const xP = gP();
+        if (rt !== et) return null;
+        Lt(), Tt < 2 && mt();
+        const it = mt();
         return {
-          faces: gP(),
-          vertices: xP,
-          minor: jP
+          faces: mt(),
+          vertices: it,
+          minor: Tt
         }
       } catch {
         return null
       }
     }
 
-    function jP(PP, JP, RP) {
-      var AP, fP;
-      if (null === (AP = null === (fP = PP.extensionsUsed) || void 0 === fP ? void 0 : fP.includes("KHR_draco_mesh_compression")) || void 0 === AP || !AP) return null;
-      for (const zP of null !== (sP = PP.meshes) && void 0 !== sP ? sP : []) {
-        var sP;
-        for (const AP of zP.primitives) {
-          var SP, GP, lP, wP, IP, jP;
-          const fP = null === (SP = AP.extensions) || void 0 === SP ? void 0 : SP.KHR_draco_mesh_compression;
-          if ("object" !== typeof fP || null === fP) continue;
-          const sP = null === (GP = PP.bufferViews) || void 0 === GP ? void 0 : GP[fP.bufferView];
-          if (null === JP || void 0 === sP) return vP;
-          const zP = null !== (lP = sP.byteOffset) && void 0 !== lP ? lP : 0,
-            pP = gP(JP.subarray(zP, zP + sP.byteLength));
-          if (null === pP && !RP) continue;
-          const xP = null !== (wP = PP.accessors) && void 0 !== wP ? wP : [],
-            LP = null === (IP = xP[AP.attributes.POSITION]) || void 0 === IP ? void 0 : IP.count,
-            HP = void 0 === AP.indices ? 0 : null === (jP = xP[AP.indices]) || void 0 === jP ? void 0 : jP.count;
-          if (null === pP || void 0 === LP || void 0 === HP || 3 * pP.faces !== HP || pP.vertices > LP) return vP;
-          if (RP && pP.minor < 2) return yP
+    function Tt(tt, pt, ht) {
+      var Lt, Rt;
+      if (null === (Lt = null === (Rt = tt.extensionsUsed) || void 0 === Rt ? void 0 : Rt.includes("KHR_draco_mesh_compression")) || void 0 === Lt || !Lt) return null;
+      for (const ft of null !== (At = tt.meshes) && void 0 !== At ? At : []) {
+        var At;
+        for (const Lt of ft.primitives) {
+          var bt, Ut, Gt, et, kt, Tt;
+          const Rt = null === (bt = Lt.extensions) || void 0 === bt ? void 0 : bt.KHR_draco_mesh_compression;
+          if ("object" !== typeof Rt || null === Rt) continue;
+          const At = null === (Ut = tt.bufferViews) || void 0 === Ut ? void 0 : Ut[Rt.bufferView];
+          if (null === pt || void 0 === At) return Ot;
+          const ft = null !== (Gt = At.byteOffset) && void 0 !== Gt ? Gt : 0,
+            Kt = mt(pt.subarray(ft, ft + At.byteLength));
+          if (null === Kt && !ht) continue;
+          const it = null !== (et = tt.accessors) && void 0 !== et ? et : [],
+            qt = null === (kt = it[Lt.attributes.POSITION]) || void 0 === kt ? void 0 : kt.count,
+            ot = void 0 === Lt.indices ? 0 : null === (Tt = it[Lt.indices]) || void 0 === Tt ? void 0 : Tt.count;
+          if (null === Kt || void 0 === qt || void 0 === ot || 3 * Kt.faces !== ot || Kt.vertices > qt) return Ot;
+          if (ht && Kt.minor < 2) return rt
         }
       }
       return null
     }
-    const vP = "has a Draco stream whose counts don't match its accessors",
-      yP = "has a Draco stream too old to decode: export it again";
+    const Ot = "has a Draco stream whose counts don't match its accessors",
+      rt = "has a Draco stream too old to decode: export it again";
 
-    function zP(PP) {
-      var JP;
-      return null !== (JP = PP.name) && void 0 !== JP ? JP : PP.fromFolderName || PP.id
+    function ft(tt) {
+      var pt;
+      return null !== (pt = tt.name) && void 0 !== pt ? pt : tt.fromFolderName || tt.id
     }
 
-    function pP(PP, JP, RP) {
-      return `Texture pack "${PP}": model "${JP}" was not loaded because it ${RP}. The default model is used instead.`
+    function Kt(tt, pt, ht) {
+      return `Texture pack "${tt}": model "${pt}" was not loaded because it ${ht}. The default model is used instead.`
     }
 
-    function xP(PP, JP, RP) {
+    function it(tt, pt, ht) {
       let {
-        strictDraco: sP = !1
+        strictDraco: At = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const SP = {};
-      for (const [GP, lP] of Object.entries(JP)) {
-        let JP;
-        if (lP.startsWith("data:")) try {
-          const PP = new Uint8Array((0, fP.u)(lP));
-          if (JP = (0, AP.d)(PP), null === JP) {
+      const bt = {};
+      for (const [Ut, Gt] of Object.entries(pt)) {
+        let pt;
+        if (Gt.startsWith("data:")) try {
+          const tt = new Uint8Array((0, Rt.A)(Gt));
+          if (pt = (0, Lt.e)(tt), null === pt) {
             const {
-              json: RP,
-              bin: AP
-            } = (0, fP.y)(PP);
-            JP = jP(RP, AP, sP)
+              json: ht,
+              bin: Lt
+            } = (0, Rt.I)(tt);
+            pt = Tt(ht, Lt, At)
           }
         } catch {
-          JP = "is not a binary glTF 2.0 file"
-        } else JP = "loads data from outside the file";
-        JP && (SP[GP] = JP, RP && console.warn(pP(PP, GP, JP)))
+          pt = "is not a binary glTF 2.0 file"
+        } else pt = "loads data from outside the file";
+        pt && (bt[Ut] = pt, ht && console.warn(Kt(tt, Ut, pt)))
       }
-      return SP
+      return bt
     }
 
-    function LP(PP, JP) {
-      const RP = Object.keys(JP);
-      if (0 === RP.length) return null;
-      if (1 === RP.length) return pP(PP, RP[0], JP[RP[0]]);
-      const AP = RP.map((PP => `"${PP}" ${JP[PP]}`)).join("; ");
-      return `Texture pack "${PP}": ${RP.length} models were not loaded (${AP}). The default models are used instead.`
+    function qt(tt, pt) {
+      const ht = Object.keys(pt);
+      if (0 === ht.length) return null;
+      if (1 === ht.length) return Kt(tt, ht[0], pt[ht[0]]);
+      const Lt = ht.map((tt => `"${tt}" ${pt[tt]}`)).join("; ");
+      return `Texture pack "${tt}": ${ht.length} models were not loaded (${Lt}). The default models are used instead.`
     }
   },
-  68465: (PP, JP, RP) => {
-    RP.d(JP, {
-      packAssets: () => xP
+  68653: (tt, pt, ht) => {
+    ht.d(pt, {
+      packAssets: () => it
     });
-    var AP = RP(2780),
-      fP = RP(2772),
-      sP = RP(37331),
-      SP = RP(5374),
-      GP = RP(5402);
+    var Lt = ht(2707),
+      Rt = ht(2695),
+      At = ht(37640),
+      bt = ht(5609),
+      Ut = ht(5642);
 
-    function lP(PP, JP, RP, AP) {
-      const fP = `${(0,SP.d)(PP,JP)}|sheets${RP}`;
-      return AP === GP.c ? fP : `${fP}|layers${AP}`
+    function Gt(tt, pt, ht, Lt) {
+      const Rt = `${(0,bt.b)(tt,pt)}|sheets${ht}`;
+      return Lt === Ut.e ? Rt : `${Rt}|layers${Lt}`
     }
-    var wP = RP(5410),
-      IP = RP(5349),
-      gP = RP(5337),
-      jP = RP(5381);
-    var vP = RP(58638);
-    const yP = 256;
-    let zP = null,
-      pP = null;
+    var et = ht(5651),
+      kt = ht(5567),
+      mt = ht(5551),
+      Tt = ht(5616);
+    var Ot = ht(58777);
+    const rt = 256;
+    let ft = null,
+      Kt = null;
 
-    function xP(PP) {
-      var JP;
-      let RP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : GP.c;
-      if ((null === (JP = zP) || void 0 === JP ? void 0 : JP.pack) === PP.pack && zP.maxLayerWidth === RP) return zP.assets;
-      const xP = (0, vP.g)(PP.pack, (0, vP.k)(PP));
-      if (null === xP || !(0, fP.e)(xP)) return Promise.resolve(null);
-      const HP = async function(PP, JP, RP) {
-        var vP;
-        const zP = null !== (vP = PP.textureOverrides) && void 0 !== vP ? vP : {},
+    function it(tt) {
+      var pt;
+      let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ut.e;
+      if ((null === (pt = ft) || void 0 === pt ? void 0 : pt.pack) === tt.pack && ft.maxLayerWidth === ht) return ft.assets;
+      const it = (0, Ot.d)(tt.pack, (0, Ot.j)(tt));
+      if (null === it || !(0, Rt.h)(it)) return Promise.resolve(null);
+      const ot = async function(tt, pt, ht) {
+        var Ot;
+        const ft = null !== (Ot = tt.textureOverrides) && void 0 !== Ot ? Ot : {},
           {
-            id: xP,
-            version: HP
-          } = PP.metaData,
-          ZP = JP && xP !== AP.o.CUSTOM,
-          nP = {};
-        ZP && (pP = nP);
-        let DP, TP, hP = ZP ? await async function(PP, JP, RP, AP) {
-          const fP = lP(PP, JP, RP, GP.c),
-            sP = lP(PP, JP, RP, AP),
-            wP = await (0, SP.i)((PP => PP === fP || PP === sP));
-          return null !== wP && (AP === GP.c || wP.blockAtlasWidth <= AP) ? wP : null
-        }(xP, HP, yP, RP): null;
-        if (null === hP) {
+            id: it,
+            version: ot
+          } = tt.metaData,
+          It = pt && it !== Lt.s.CUSTOM,
+          Qt = {};
+        It && (Kt = Qt);
+        let Yt, Bt, Dt = It ? await async function(tt, pt, ht, Lt) {
+          const Rt = Gt(tt, pt, ht, Ut.e),
+            At = Gt(tt, pt, ht, Lt),
+            et = await (0, bt.f)((tt => tt === Rt || tt === At));
+          return null !== et && (Lt === Ut.e || et.blockAtlasWidth <= Lt) ? et : null
+        }(it, ot, rt, ht): null;
+        if (null === Dt) {
           const {
-            blockMetadata: PP,
-            getDefaultTexture: JP,
-            textureNameToIndex: sP
-          } = await (0, fP.j)(), GP = (0, IP.b)(PP, ((PP, RP) => ({
-            url: LP(zP, JP, PP, "block" === RP ? gP.h.BLOCK : gP.h.ITEM)
-          }))), wP = await
-          function(PP, JP, RP, AP, fP, sP) {
-            return (0, jP.b)((SP => SP.WasmTextureWorker.generateRequired(PP, JP, RP, AP, fP, sP)))
-          }(PP, sP, GP, xP === AP.e, RP, yP), vP = wP.assets;
-          hP = {
-            ...vP,
+            blockMetadata: tt,
+            getDefaultTexture: pt,
+            textureNameToIndex: At
+          } = await (0, Rt.m)(), Ut = (0, kt.d)(tt, ((tt, ht) => ({
+            url: qt(ft, pt, tt, "block" === ht ? mt.g.BLOCK : mt.g.ITEM)
+          }))), et = await
+          function(tt, pt, ht, Lt, Rt, At) {
+            return (0, Tt.e)((bt => bt.WasmTextureWorker.generateRequired(tt, pt, ht, Lt, Rt, At)))
+          }(tt, At, Ut, it === Lt.c, ht, rt), Ot = et.assets;
+          Dt = {
+            ...Ot,
             averageColors: {}
-          }, DP = wP.averageColors(), ZP && (TP = DP.then((async PP => {
-            null !== PP && pP === nP && await
-            function(PP, JP, RP, AP, fP) {
-              return (0, SP.o)(lP(PP, JP, AP, fP), RP)
-            }(xP, HP, {
-              ...vP,
-              averageColors: PP
-            }, yP, wP.layerCap)
+          }, Yt = et.averageColors(), It && (Bt = Yt.then((async tt => {
+            null !== tt && Kt === Qt && await
+            function(tt, pt, ht, Lt, Rt) {
+              return (0, bt.m)(Gt(tt, pt, Lt, Rt), ht)
+            }(it, ot, {
+              ...Ot,
+              averageColors: tt
+            }, rt, et.layerCap)
           })))
         }
-        return function(PP, JP) {
-          var RP, AP;
-          let fP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((GP = PP.averageColors, 0 === Object.keys(null !== GP && void 0 !== GP ? GP : {}).length ? null : PP.averageColors)),
-            SP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var GP;
-          const lP = null !== (RP = JP.textureOverrides) && void 0 !== RP ? RP : {},
-            IP = null !== (AP = JP.modelOverrides) && void 0 !== AP ? AP : {},
-            gP = 0 === Object.keys(IP).length ? {} : (0, sP.refusedPackModels)((0, sP.packDisplayName)(JP.metaData), IP, !0, {
+        return function(tt, pt) {
+          var ht, Lt;
+          let Rt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Ut = tt.averageColors, 0 === Object.keys(null !== Ut && void 0 !== Ut ? Ut : {}).length ? null : tt.averageColors)),
+            bt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var Ut;
+          const Gt = null !== (ht = pt.textureOverrides) && void 0 !== ht ? ht : {},
+            kt = null !== (Lt = pt.modelOverrides) && void 0 !== Lt ? Lt : {},
+            mt = 0 === Object.keys(kt).length ? {} : (0, At.refusedPackModels)((0, At.packDisplayName)(pt.metaData), kt, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: jP,
-              rotatedBlockTextures: vP
-            } = PP,
-            yP = PP => {
-              var JP, RP;
-              return null !== (JP = null !== (RP = jP[PP]) && void 0 !== RP ? RP : vP[PP]) && void 0 !== JP ? JP : null
+              animatedBlockTextures: Tt,
+              rotatedBlockTextures: Ot
+            } = tt,
+            rt = tt => {
+              var pt, ht;
+              return null !== (pt = null !== (ht = Tt[tt]) && void 0 !== ht ? ht : Ot[tt]) && void 0 !== pt ? pt : null
             };
           return {
             terrain: {
-              atlasSheets: PP.blockAtlasArr,
-              texture: yP
+              atlasSheets: tt.blockAtlasArr,
+              texture: rt
             },
-            sheetPixels: [...PP.blockAtlasPixels],
-            heldUntil: SP,
-            sheetLayout: PP.imagesPerAtlas,
-            sheetWidth: PP.blockAtlasWidth,
-            armourAtlasUrl: PP.armourAtlas,
-            texture: PP => {
-              var JP, RP;
-              return null !== (JP = null !== (RP = yP(PP)) && void 0 !== RP ? RP : (0, wP.b)(lP, PP)) && void 0 !== JP ? JP : null
+            sheetPixels: [...tt.blockAtlasPixels],
+            heldUntil: bt,
+            sheetLayout: tt.imagesPerAtlas,
+            sheetWidth: tt.blockAtlasWidth,
+            armourAtlasUrl: tt.armourAtlas,
+            texture: tt => {
+              var pt, ht;
+              return null !== (pt = null !== (ht = rt(tt)) && void 0 !== ht ? ht : (0, et.e)(Gt, tt)) && void 0 !== pt ? pt : null
             },
-            model: PP => void 0 === gP[PP] && IP[PP] || null,
-            averageColours: fP
+            model: tt => void 0 === mt[tt] && kt[tt] || null,
+            averageColours: Rt
           }
-        }(hP, PP, DP, TP)
-      }(xP, null === PP.gameSource, RP), ZP = {
-        pack: PP.pack,
-        maxLayerWidth: RP,
-        assets: HP
+        }(Dt, tt, Yt, Bt)
+      }(it, null === tt.gameSource, ht), It = {
+        pack: tt.pack,
+        maxLayerWidth: ht,
+        assets: ot
       };
-      return zP = ZP, HP.catch((() => {
-        zP === ZP && (zP = null)
-      })), HP
+      return ft = It, ot.catch((() => {
+        ft === It && (ft = null)
+      })), ot
     }
 
-    function LP(PP, JP, AP, fP) {
-      const sP = (0, wP.b)(PP, AP);
-      if (sP) return sP;
+    function qt(tt, pt, Lt, Rt) {
+      const At = (0, et.e)(tt, Lt);
+      if (At) return At;
       try {
-        return JP(AP, fP).url
+        return pt(Lt, Rt).url
       } catch {
-        return RP(5467)
+        return ht(5691)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

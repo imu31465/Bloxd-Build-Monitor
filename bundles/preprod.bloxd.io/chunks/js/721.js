@@ -1,27 +1,70 @@
 export const id = 721;
 export const ids = [721];
 export const modules = {
-  68339: (PP, JP, RP) => {
-    function AP(PP, JP, RP, AP, fP, sP, SP) {
-      const GP = JP,
-        lP = AP,
-        wP = RP;
-      PP[wP + 0] = GP[lP + 0], PP[wP + 1] = GP[lP + 1], PP[wP + 2] = GP[lP + 2], PP[wP + 3] = GP[lP + 3], PP[wP + 4] = GP[lP + 4], PP[wP + 5] = GP[lP + 5], PP[wP + 6] = GP[lP + 6], PP[wP + 7] = GP[lP + 7], PP[wP + 8] = GP[lP + 8], PP[wP + 9] = GP[lP + 9], PP[wP + 10] = GP[lP + 10], PP[wP + 11] = GP[lP + 11], PP[wP + 12] = GP[lP + 12] - fP, PP[wP + 13] = GP[lP + 13] - sP, PP[wP + 14] = GP[lP + 14] - SP, PP[wP + 15] = GP[lP + 15]
-    }
+  68468: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      WorldCodeAiNotEnoughGems: () => Tt
+    });
+    var Lt = ht(1330),
+      Rt = ht.n(Lt),
+      At = ht(1418),
+      bt = ht(4269),
+      Ut = ht(1762),
+      Gt = ht(1640),
+      et = ht(3907),
+      kt = (ht(68465), ht(1504));
+    const mt = "\0";
 
-    function fP(PP) {
-      return (JP, RP, fP, sP) => {
-        const SP = PP.camera;
-        if (!SP) return void AP(JP, RP, fP, sP, 0, 0, 0);
-        const GP = SP.worldMatrix;
-        AP(JP, RP, fP, sP, GP[12], GP[13], GP[14])
-      }
+    function Tt(tt) {
+      let {
+        gems: pt,
+        onCancel: ht,
+        onGetGems: Lt
+      } = tt;
+      const {
+        t: Tt
+      } = (0, At.A)(), Ot = (0, bt.usePremiumCurrencyBalance)(), rt = Tt("superBotXdTopUp:notEnoughCost", {
+        cost: `${mt}cost${mt}`,
+        balance: `${mt}balance${mt}`
+      });
+      return (0, kt.jsx)(Gt.k, {
+        className: "WorldCodeAiNotEnoughGems",
+        title: "homePage:premiumCurrencyNotEnough",
+        subtitle: (0, kt.jsx)(kt.Fragment, {
+          children: rt.split(mt).map(((tt, ht) => ht % 2 === 0 ? tt : (0, kt.jsx)(et.b, {
+            className: "WorldCodeAiGemAmount",
+            amount: "cost" === tt ? pt : Ot
+          }, tt)))
+        }),
+        footer: (0, kt.jsxs)("div", {
+          className: Rt()("WorldCodeAiNotEnoughGemsButtons", null === Lt && "WorldCodeAiNotEnoughGemsButtons-single"),
+          children: [null === Lt && (0, kt.jsx)(Ut.e, {
+            padBack: !0,
+            padDefaultFocus: !0,
+            onClick: ht,
+            children: Tt("general:ok")
+          }), null !== Lt && (0, kt.jsxs)(kt.Fragment, {
+            children: [(0, kt.jsx)(Ut.J, {
+              padBack: !0,
+              onClick: ht,
+              children: Tt("general:cancel")
+            }), (0, kt.jsx)(Ut.m, {
+              padDefaultFocus: !0,
+              analyticsClick: {
+                id: "ai_helper.super_bot_get_super_gems"
+              },
+              onClick: Lt,
+              children: (0, kt.jsxs)("span", {
+                className: "WorldCodeAiNotEnoughGemsGet",
+                children: [(0, kt.jsx)(et.f, {}), " ", Tt("homePage:getPremiumCurrency")]
+              })
+            })]
+          })]
+        })
+      })
     }
-    RP.r(JP), RP.d(JP, {
-      makePackMeshWorld: () => fP,
-      packMat4IntoF32WithOffset: () => AP
-    })
-  }
+  },
+  68465: () => {}
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

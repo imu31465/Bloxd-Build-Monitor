@@ -1,79 +1,62 @@
 export const id = 724;
 export const ids = [724];
 export const modules = {
-  68354: (PP, JP, RP) => {
-    RP.d(JP, {
-      createShadowTask: () => sP
+  68526: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      applyLightFoOffset: () => bt,
+      getFloatingOriginOffset: () => Rt,
+      lightFoVersion: () => At,
+      wrapRenderableForFO: () => Ut
     });
-    var AP = null;
+    var Lt = ht(57909);
 
-    function fP(PP) {
-      return AP?.get(PP)
-    }
-
-    function sP(PP, JP) {
-      const RP = new Set;
-      0;
-      const AP = {
-        name: "kg",
-        engine: PP,
-        Rp: JP,
-        _passes: [],
-        async _preload() {
-          const PP = [];
-          for (const RP of JP.lights) {
-            const JP = RP.shadowGenerator,
-              AP = JP ? fP(JP) : null;
-            JP?._preloadShadowTask && AP && PP.push(SP(JP, AP))
-          }
-          await Promise.all(PP)
-        },
-        record() {
-          AP._passes.length = 0;
-          for (const AP of JP.lights) {
-            const sP = AP.shadowGenerator,
-              SP = sP ? fP(sP) : null;
-            if (sP?._ensureShadowTaskState && SP && !sP._preloadPending) {
-              RP.add(sP);
-              const AP = sP._ensureShadowTaskState(PP, JP, SP),
-                fP = JP._renderableVersion;
-              AP._task.record(), AP._recordedVersion = fP
-            }
-          }
-        },
-        execute() {
-          let AP = 0;
-          for (const sP of JP.lights) {
-            const SP = sP.shadowGenerator,
-              GP = SP ? fP(SP) : null;
-            if (SP?._ensureShadowTaskState && SP._renderShadowMap && GP && !SP._preloadPending) {
-              RP.add(SP);
-              const fP = SP._shadowTaskState ?? null,
-                sP = SP._ensureShadowTaskState(PP, JP, GP);
-              if (sP !== fP || sP._recordedVersion !== JP._renderableVersion) {
-                const PP = JP._renderableVersion;
-                sP._task.record(), sP._recordedVersion = PP
-              }
-              AP += SP._renderShadowMap(PP, sP)
-            }
-          }
-          return AP
-        },
-        dispose() {
-          AP._passes.length = 0;
-          for (const PP of RP) {
-            const JP = PP._shadowTaskState;
-            JP && (JP._task.dispose(), PP._shadowTaskState = void 0)
-          }
-          RP.clear()
-        }
+    function Rt(tt) {
+      const pt = tt.camera;
+      if (!pt) return {
+        x: 0,
+        y: 0,
+        z: 0
       };
-      return AP
+      const ht = pt.worldMatrix;
+      return {
+        x: ht[12],
+        y: ht[13],
+        z: ht[14]
+      }
     }
-    async function SP(PP, JP) {
-      PP._preloadPending = JP, await (PP._preloadShadowTask?.(JP)), PP._preloadPending === JP && (PP._preloadPending = void 0)
+
+    function At(tt) {
+      return tt.camera ? tt.camera.worldMatrixVersion : 0
+    }
+
+    function bt(tt, pt) {
+      const ht = pt.camera?.worldMatrix;
+      if (!ht) return;
+      const Rt = ht[12],
+        At = ht[13],
+        bt = ht[14];
+      let Ut = 0;
+      for (const Gt of pt.lights) {
+        if (Ut >= Lt.c) break;
+        if (!Gt._writeLightUbo) continue;
+        const pt = 4 + 16 * Ut,
+          ht = tt[pt + 3];
+        if (0 === ht || 2 === ht) {
+          const ht = Gt.worldMatrix;
+          tt[pt] = ht[12] - Rt, tt[pt + 1] = ht[13] - At, tt[pt + 2] = ht[14] - bt
+        }
+        Ut++
+      }
+    }
+
+    function Ut(tt, pt, ht) {
+      let Lt = -1;
+      return () => {
+        const Rt = pt.camera ? pt.camera.worldMatrixVersion : -1;
+        Rt !== Lt && (ht(), Lt = Rt), tt()
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

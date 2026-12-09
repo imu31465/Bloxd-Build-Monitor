@@ -1,44 +1,44 @@
-/*! For license information please see i61msn.144.9406fa82.chunk.js.LICENSE.txt */
+/*! For license information please see 8wx45.144.92a80eff.chunk.js.LICENSE.txt */
 export const id = 144;
 export const ids = [144];
 export const modules = {
-  8505: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      Graph: () => eP,
-      debug: () => mR,
-      default: () => rR,
-      graphlib: () => sP,
-      layout: () => vR,
-      util: () => OR,
-      version: () => sJ
+  8809: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      Graph: () => Zt,
+      debug: () => dh,
+      default: () => uh,
+      graphlib: () => At,
+      layout: () => fh,
+      util: () => Wh,
+      version: () => bp
     });
-    var AP = Object.defineProperty,
-      fP = (PP, JP, RP) => ((PP, JP, RP) => JP in PP ? AP(PP, JP, {
+    var Lt = Object.defineProperty,
+      Rt = (tt, pt, ht) => ((tt, pt, ht) => pt in tt ? Lt(tt, pt, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: RP
-      }) : PP[JP] = RP)(PP, "symbol" != typeof JP ? JP + "" : JP, RP),
-      sP = {};
-    ((PP, JP) => {
-      for (var RP in JP) AP(PP, RP, {
-        get: JP[RP],
+        value: ht
+      }) : tt[pt] = ht)(tt, "symbol" != typeof pt ? pt + "" : pt, ht),
+      At = {};
+    ((tt, pt) => {
+      for (var ht in pt) Lt(tt, ht, {
+        get: pt[ht],
         enumerable: !0
       })
-    })(sP, {
-      Graph: () => eP,
-      alg: () => xP
+    })(At, {
+      Graph: () => Zt,
+      alg: () => it
     });
-    var SP = Object.defineProperty,
-      GP = (PP, JP) => {
-        for (var RP in JP) SP(PP, RP, {
-          get: JP[RP],
+    var bt = Object.defineProperty,
+      Ut = (tt, pt) => {
+        for (var ht in pt) bt(tt, ht, {
+          get: pt[ht],
           enumerable: !0
         })
       },
-      lP = class {
-        constructor(PP) {
-          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, PP && (this._isDirected = !("directed" in PP) || PP.directed, this._isMultigraph = "multigraph" in PP && PP.multigraph, this._isCompound = "compound" in PP && PP.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
+      Gt = class {
+        constructor(tt) {
+          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, tt && (this._isDirected = !("directed" in tt) || tt.directed, this._isMultigraph = "multigraph" in tt && tt.multigraph, this._isCompound = "compound" in tt && tt.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
         }
         isDirected() {
           return this._isDirected
@@ -49,14 +49,14 @@ export const modules = {
         isCompound() {
           return this._isCompound
         }
-        setGraph(PP) {
-          return this._label = PP, this
+        setGraph(tt) {
+          return this._label = tt, this
         }
         graph() {
           return this._label
         }
-        setDefaultNodeLabel(PP) {
-          return this._defaultNodeLabelFn = "function" != typeof PP ? () => PP : PP, this
+        setDefaultNodeLabel(tt) {
+          return this._defaultNodeLabelFn = "function" != typeof tt ? () => tt : tt, this
         }
         nodeCount() {
           return this._nodeCount
@@ -65,105 +65,105 @@ export const modules = {
           return Object.keys(this._nodes)
         }
         sources() {
-          return this.nodes().filter((PP => 0 === Object.keys(this._in[PP]).length))
+          return this.nodes().filter((tt => 0 === Object.keys(this._in[tt]).length))
         }
         sinks() {
-          return this.nodes().filter((PP => 0 === Object.keys(this._out[PP]).length))
+          return this.nodes().filter((tt => 0 === Object.keys(this._out[tt]).length))
         }
-        setNodes(PP, JP) {
-          return PP.forEach((PP => {
-            void 0 !== JP ? this.setNode(PP, JP) : this.setNode(PP)
+        setNodes(tt, pt) {
+          return tt.forEach((tt => {
+            void 0 !== pt ? this.setNode(tt, pt) : this.setNode(tt)
           })), this
         }
-        setNode(PP, JP) {
-          return PP in this._nodes ? (arguments.length > 1 && (this._nodes[PP] = JP), this) : (this._nodes[PP] = arguments.length > 1 ? JP : this._defaultNodeLabelFn(PP), this._isCompound && (this._parent[PP] = "\0", this._children[PP] = {}, this._children["\0"][PP] = !0), this._in[PP] = {}, this._preds[PP] = {}, this._out[PP] = {}, this._sucs[PP] = {}, ++this._nodeCount, this)
+        setNode(tt, pt) {
+          return tt in this._nodes ? (arguments.length > 1 && (this._nodes[tt] = pt), this) : (this._nodes[tt] = arguments.length > 1 ? pt : this._defaultNodeLabelFn(tt), this._isCompound && (this._parent[tt] = "\0", this._children[tt] = {}, this._children["\0"][tt] = !0), this._in[tt] = {}, this._preds[tt] = {}, this._out[tt] = {}, this._sucs[tt] = {}, ++this._nodeCount, this)
         }
-        node(PP) {
-          return this._nodes[PP]
+        node(tt) {
+          return this._nodes[tt]
         }
-        hasNode(PP) {
-          return PP in this._nodes
+        hasNode(tt) {
+          return tt in this._nodes
         }
-        removeNode(PP) {
-          if (PP in this._nodes) {
-            let JP = PP => this.removeEdge(this._edgeObjs[PP]);
-            delete this._nodes[PP], this._isCompound && (this._removeFromParentsChildList(PP), delete this._parent[PP], this.children(PP).forEach((PP => {
-              this.setParent(PP)
-            })), delete this._children[PP]), Object.keys(this._in[PP]).forEach(JP), delete this._in[PP], delete this._preds[PP], Object.keys(this._out[PP]).forEach(JP), delete this._out[PP], delete this._sucs[PP], --this._nodeCount
+        removeNode(tt) {
+          if (tt in this._nodes) {
+            let pt = tt => this.removeEdge(this._edgeObjs[tt]);
+            delete this._nodes[tt], this._isCompound && (this._removeFromParentsChildList(tt), delete this._parent[tt], this.children(tt).forEach((tt => {
+              this.setParent(tt)
+            })), delete this._children[tt]), Object.keys(this._in[tt]).forEach(pt), delete this._in[tt], delete this._preds[tt], Object.keys(this._out[tt]).forEach(pt), delete this._out[tt], delete this._sucs[tt], --this._nodeCount
           }
           return this
         }
-        setParent(PP, JP) {
+        setParent(tt, pt) {
           if (!this._isCompound) throw new Error("Cannot set parent in a non-compound graph");
-          if (void 0 === JP) JP = "\0";
+          if (void 0 === pt) pt = "\0";
           else {
-            for (let RP = JP += ""; void 0 !== RP; RP = this.parent(RP))
-              if (RP === PP) throw new Error("Setting " + JP + " as parent of " + PP + " would create a cycle");
-            this.setNode(JP)
+            for (let ht = pt += ""; void 0 !== ht; ht = this.parent(ht))
+              if (ht === tt) throw new Error("Setting " + pt + " as parent of " + tt + " would create a cycle");
+            this.setNode(pt)
           }
-          return this.setNode(PP), this._removeFromParentsChildList(PP), this._parent[PP] = JP, this._children[JP][PP] = !0, this
+          return this.setNode(tt), this._removeFromParentsChildList(tt), this._parent[tt] = pt, this._children[pt][tt] = !0, this
         }
-        parent(PP) {
+        parent(tt) {
           if (this._isCompound) {
-            let JP = this._parent[PP];
-            if ("\0" !== JP) return JP
+            let pt = this._parent[tt];
+            if ("\0" !== pt) return pt
           }
         }
         children() {
-          let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
+          let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
           if (this._isCompound) {
-            let JP = this._children[PP];
-            if (JP) return Object.keys(JP)
+            let pt = this._children[tt];
+            if (pt) return Object.keys(pt)
           } else {
-            if ("\0" === PP) return this.nodes();
-            if (this.hasNode(PP)) return []
+            if ("\0" === tt) return this.nodes();
+            if (this.hasNode(tt)) return []
           }
           return []
         }
-        predecessors(PP) {
-          let JP = this._preds[PP];
-          if (JP) return Object.keys(JP)
+        predecessors(tt) {
+          let pt = this._preds[tt];
+          if (pt) return Object.keys(pt)
         }
-        successors(PP) {
-          let JP = this._sucs[PP];
-          if (JP) return Object.keys(JP)
+        successors(tt) {
+          let pt = this._sucs[tt];
+          if (pt) return Object.keys(pt)
         }
-        neighbors(PP) {
-          let JP = this.predecessors(PP);
-          if (JP) {
-            let RP = new Set(JP),
-              AP = this.successors(PP);
-            if (AP)
-              for (let PP of AP) RP.add(PP);
-            return Array.from(RP.values())
+        neighbors(tt) {
+          let pt = this.predecessors(tt);
+          if (pt) {
+            let ht = new Set(pt),
+              Lt = this.successors(tt);
+            if (Lt)
+              for (let tt of Lt) ht.add(tt);
+            return Array.from(ht.values())
           }
         }
-        isLeaf(PP) {
-          var JP;
-          let RP;
-          return RP = this.isDirected() ? this.successors(PP) : this.neighbors(PP), 0 === (null != (JP = null == RP ? void 0 : RP.length) ? JP : 0)
+        isLeaf(tt) {
+          var pt;
+          let ht;
+          return ht = this.isDirected() ? this.successors(tt) : this.neighbors(tt), 0 === (null != (pt = null == ht ? void 0 : ht.length) ? pt : 0)
         }
-        filterNodes(PP) {
-          let JP = new this.constructor({
+        filterNodes(tt) {
+          let pt = new this.constructor({
             directed: this._isDirected,
             multigraph: this._isMultigraph,
             compound: this._isCompound
           });
-          JP.setGraph(this.graph()), Object.entries(this._nodes).forEach((RP => {
-            let [AP, fP] = RP;
-            PP(AP) && JP.setNode(AP, fP)
-          })), Object.values(this._edgeObjs).forEach((PP => {
-            JP.hasNode(PP.v) && JP.hasNode(PP.w) && JP.setEdge(PP, this.edge(PP))
+          pt.setGraph(this.graph()), Object.entries(this._nodes).forEach((ht => {
+            let [Lt, Rt] = ht;
+            tt(Lt) && pt.setNode(Lt, Rt)
+          })), Object.values(this._edgeObjs).forEach((tt => {
+            pt.hasNode(tt.v) && pt.hasNode(tt.w) && pt.setEdge(tt, this.edge(tt))
           }));
-          let RP = {},
-            AP = PP => {
-              let fP = this.parent(PP);
-              return !fP || JP.hasNode(fP) ? (RP[PP] = fP, fP) : fP in RP ? RP[fP] : AP(fP)
+          let ht = {},
+            Lt = tt => {
+              let Rt = this.parent(tt);
+              return !Rt || pt.hasNode(Rt) ? (ht[tt] = Rt, Rt) : Rt in ht ? ht[Rt] : Lt(Rt)
             };
-          return this._isCompound && JP.nodes().forEach((PP => JP.setParent(PP, AP(PP)))), JP
+          return this._isCompound && pt.nodes().forEach((tt => pt.setParent(tt, Lt(tt)))), pt
         }
-        setDefaultEdgeLabel(PP) {
-          return this._defaultEdgeLabelFn = "function" != typeof PP ? () => PP : PP, this
+        setDefaultEdgeLabel(tt) {
+          return this._defaultEdgeLabelFn = "function" != typeof tt ? () => tt : tt, this
         }
         edgeCount() {
           return this._edgeCount
@@ -171,226 +171,226 @@ export const modules = {
         edges() {
           return Object.values(this._edgeObjs)
         }
-        setPath(PP, JP) {
-          return PP.reduce(((PP, RP) => (void 0 !== JP ? this.setEdge(PP, RP, JP) : this.setEdge(PP, RP), RP))), this
+        setPath(tt, pt) {
+          return tt.reduce(((tt, ht) => (void 0 !== pt ? this.setEdge(tt, ht, pt) : this.setEdge(tt, ht), ht))), this
         }
-        setEdge(PP, JP, RP, AP) {
-          let fP, sP, SP, GP, lP = !1;
-          "object" == typeof PP && null !== PP && "v" in PP ? (fP = PP.v, sP = PP.w, SP = PP.name, 2 === arguments.length && (GP = JP, lP = !0)) : (fP = PP, sP = JP, SP = AP, arguments.length > 2 && (GP = RP, lP = !0)), fP = "" + fP, sP = "" + sP, void 0 !== SP && (SP = "" + SP);
-          let IP = gP(this._isDirected, fP, sP, SP);
-          if (IP in this._edgeLabels) return lP && (this._edgeLabels[IP] = GP), this;
-          if (void 0 !== SP && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
-          this.setNode(fP), this.setNode(sP), this._edgeLabels[IP] = lP ? GP : this._defaultEdgeLabelFn(fP, sP, SP);
-          let jP = function(PP, JP, RP, AP) {
-            let fP = "" + JP,
-              sP = "" + RP;
-            if (!PP && fP > sP) {
-              let PP = fP;
-              fP = sP, sP = PP
+        setEdge(tt, pt, ht, Lt) {
+          let Rt, At, bt, Ut, Gt = !1;
+          "object" == typeof tt && null !== tt && "v" in tt ? (Rt = tt.v, At = tt.w, bt = tt.name, 2 === arguments.length && (Ut = pt, Gt = !0)) : (Rt = tt, At = pt, bt = Lt, arguments.length > 2 && (Ut = ht, Gt = !0)), Rt = "" + Rt, At = "" + At, void 0 !== bt && (bt = "" + bt);
+          let kt = mt(this._isDirected, Rt, At, bt);
+          if (kt in this._edgeLabels) return Gt && (this._edgeLabels[kt] = Ut), this;
+          if (void 0 !== bt && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
+          this.setNode(Rt), this.setNode(At), this._edgeLabels[kt] = Gt ? Ut : this._defaultEdgeLabelFn(Rt, At, bt);
+          let Tt = function(tt, pt, ht, Lt) {
+            let Rt = "" + pt,
+              At = "" + ht;
+            if (!tt && Rt > At) {
+              let tt = Rt;
+              Rt = At, At = tt
             }
-            let SP = {
-              v: fP,
-              w: sP
+            let bt = {
+              v: Rt,
+              w: At
             };
-            return AP && (SP.name = AP), SP
-          }(this._isDirected, fP, sP, SP);
-          return fP = jP.v, sP = jP.w, Object.freeze(jP), this._edgeObjs[IP] = jP, wP(this._preds[sP], fP), wP(this._sucs[fP], sP), this._in[sP][IP] = jP, this._out[fP][IP] = jP, this._edgeCount++, this
+            return Lt && (bt.name = Lt), bt
+          }(this._isDirected, Rt, At, bt);
+          return Rt = Tt.v, At = Tt.w, Object.freeze(Tt), this._edgeObjs[kt] = Tt, et(this._preds[At], Rt), et(this._sucs[Rt], At), this._in[At][kt] = Tt, this._out[Rt][kt] = Tt, this._edgeCount++, this
         }
-        edge(PP, JP, RP) {
-          let AP = 1 === arguments.length ? jP(this._isDirected, PP) : gP(this._isDirected, PP, JP, RP);
-          return this._edgeLabels[AP]
+        edge(tt, pt, ht) {
+          let Lt = 1 === arguments.length ? Tt(this._isDirected, tt) : mt(this._isDirected, tt, pt, ht);
+          return this._edgeLabels[Lt]
         }
-        edgeAsObj(PP, JP, RP) {
-          let AP = 1 === arguments.length ? this.edge(PP) : this.edge(PP, JP, RP);
-          return "object" != typeof AP || null === AP ? {
-            label: AP
-          } : AP
+        edgeAsObj(tt, pt, ht) {
+          let Lt = 1 === arguments.length ? this.edge(tt) : this.edge(tt, pt, ht);
+          return "object" != typeof Lt || null === Lt ? {
+            label: Lt
+          } : Lt
         }
-        hasEdge(PP, JP, RP) {
-          return (1 === arguments.length ? jP(this._isDirected, PP) : gP(this._isDirected, PP, JP, RP)) in this._edgeLabels
+        hasEdge(tt, pt, ht) {
+          return (1 === arguments.length ? Tt(this._isDirected, tt) : mt(this._isDirected, tt, pt, ht)) in this._edgeLabels
         }
-        removeEdge(PP, JP, RP) {
-          let AP = 1 === arguments.length ? jP(this._isDirected, PP) : gP(this._isDirected, PP, JP, RP),
-            fP = this._edgeObjs[AP];
-          if (fP) {
-            let PP = fP.v,
-              JP = fP.w;
-            delete this._edgeLabels[AP], delete this._edgeObjs[AP], IP(this._preds[JP], PP), IP(this._sucs[PP], JP), delete this._in[JP][AP], delete this._out[PP][AP], this._edgeCount--
+        removeEdge(tt, pt, ht) {
+          let Lt = 1 === arguments.length ? Tt(this._isDirected, tt) : mt(this._isDirected, tt, pt, ht),
+            Rt = this._edgeObjs[Lt];
+          if (Rt) {
+            let tt = Rt.v,
+              pt = Rt.w;
+            delete this._edgeLabels[Lt], delete this._edgeObjs[Lt], kt(this._preds[pt], tt), kt(this._sucs[tt], pt), delete this._in[pt][Lt], delete this._out[tt][Lt], this._edgeCount--
           }
           return this
         }
-        inEdges(PP, JP) {
-          return this.isDirected() ? this.filterEdges(this._in[PP], PP, JP) : this.nodeEdges(PP, JP)
+        inEdges(tt, pt) {
+          return this.isDirected() ? this.filterEdges(this._in[tt], tt, pt) : this.nodeEdges(tt, pt)
         }
-        outEdges(PP, JP) {
-          return this.isDirected() ? this.filterEdges(this._out[PP], PP, JP) : this.nodeEdges(PP, JP)
+        outEdges(tt, pt) {
+          return this.isDirected() ? this.filterEdges(this._out[tt], tt, pt) : this.nodeEdges(tt, pt)
         }
-        nodeEdges(PP, JP) {
-          if (PP in this._nodes) return this.filterEdges({
-            ...this._in[PP],
-            ...this._out[PP]
-          }, PP, JP)
+        nodeEdges(tt, pt) {
+          if (tt in this._nodes) return this.filterEdges({
+            ...this._in[tt],
+            ...this._out[tt]
+          }, tt, pt)
         }
-        _removeFromParentsChildList(PP) {
-          delete this._children[this._parent[PP]][PP]
+        _removeFromParentsChildList(tt) {
+          delete this._children[this._parent[tt]][tt]
         }
-        filterEdges(PP, JP, RP) {
-          if (!PP) return;
-          let AP = Object.values(PP);
-          return RP ? AP.filter((PP => PP.v === JP && PP.w === RP || PP.v === RP && PP.w === JP)) : AP
+        filterEdges(tt, pt, ht) {
+          if (!tt) return;
+          let Lt = Object.values(tt);
+          return ht ? Lt.filter((tt => tt.v === pt && tt.w === ht || tt.v === ht && tt.w === pt)) : Lt
         }
       };
 
-    function wP(PP, JP) {
-      PP[JP] ? PP[JP]++ : PP[JP] = 1
+    function et(tt, pt) {
+      tt[pt] ? tt[pt]++ : tt[pt] = 1
     }
 
-    function IP(PP, JP) {
-      void 0 !== PP[JP] && !--PP[JP] && delete PP[JP]
+    function kt(tt, pt) {
+      void 0 !== tt[pt] && !--tt[pt] && delete tt[pt]
     }
 
-    function gP(PP, JP, RP, AP) {
-      let fP = "" + JP,
-        sP = "" + RP;
-      if (!PP && fP > sP) {
-        let PP = fP;
-        fP = sP, sP = PP
+    function mt(tt, pt, ht, Lt) {
+      let Rt = "" + pt,
+        At = "" + ht;
+      if (!tt && Rt > At) {
+        let tt = Rt;
+        Rt = At, At = tt
       }
-      return fP + "\x01" + sP + "\x01" + (void 0 === AP ? "\0" : AP)
+      return Rt + "\x01" + At + "\x01" + (void 0 === Lt ? "\0" : Lt)
     }
 
-    function jP(PP, JP) {
-      return gP(PP, JP.v, JP.w, JP.name)
+    function Tt(tt, pt) {
+      return mt(tt, pt.v, pt.w, pt.name)
     }
 
-    function vP(PP) {
-      let JP = {
+    function Ot(tt) {
+      let pt = {
           options: {
-            directed: PP.isDirected(),
-            multigraph: PP.isMultigraph(),
-            compound: PP.isCompound()
+            directed: tt.isDirected(),
+            multigraph: tt.isMultigraph(),
+            compound: tt.isCompound()
           },
-          nodes: yP(PP),
-          edges: zP(PP)
+          nodes: rt(tt),
+          edges: ft(tt)
         },
-        RP = PP.graph();
-      return void 0 !== RP && (JP.value = structuredClone(RP)), JP
+        ht = tt.graph();
+      return void 0 !== ht && (pt.value = structuredClone(ht)), pt
     }
 
-    function yP(PP) {
-      return PP.nodes().map((JP => {
-        let RP = PP.node(JP),
-          AP = PP.parent(JP),
-          fP = {
-            v: JP
+    function rt(tt) {
+      return tt.nodes().map((pt => {
+        let ht = tt.node(pt),
+          Lt = tt.parent(pt),
+          Rt = {
+            v: pt
           };
-        return void 0 !== RP && (fP.value = RP), void 0 !== AP && (fP.parent = AP), fP
+        return void 0 !== ht && (Rt.value = ht), void 0 !== Lt && (Rt.parent = Lt), Rt
       }))
     }
 
-    function zP(PP) {
-      return PP.edges().map((JP => {
-        let RP = PP.edge(JP),
-          AP = {
-            v: JP.v,
-            w: JP.w
+    function ft(tt) {
+      return tt.edges().map((pt => {
+        let ht = tt.edge(pt),
+          Lt = {
+            v: pt.v,
+            w: pt.w
           };
-        return void 0 !== JP.name && (AP.name = JP.name), void 0 !== RP && (AP.value = RP), AP
+        return void 0 !== pt.name && (Lt.name = pt.name), void 0 !== ht && (Lt.value = ht), Lt
       }))
     }
 
-    function pP(PP) {
-      let JP = new lP(PP.options);
-      return void 0 !== PP.value && JP.setGraph(PP.value), PP.nodes.forEach((PP => {
-        JP.setNode(PP.v, PP.value), PP.parent && JP.setParent(PP.v, PP.parent)
-      })), PP.edges.forEach((PP => {
-        JP.setEdge({
-          v: PP.v,
-          w: PP.w,
-          name: PP.name
-        }, PP.value)
-      })), JP
+    function Kt(tt) {
+      let pt = new Gt(tt.options);
+      return void 0 !== tt.value && pt.setGraph(tt.value), tt.nodes.forEach((tt => {
+        pt.setNode(tt.v, tt.value), tt.parent && pt.setParent(tt.v, tt.parent)
+      })), tt.edges.forEach((tt => {
+        pt.setEdge({
+          v: tt.v,
+          w: tt.w,
+          name: tt.name
+        }, tt.value)
+      })), pt
     }
-    GP({}, {
-      read: () => pP,
-      write: () => vP
+    Ut({}, {
+      read: () => Kt,
+      write: () => Ot
     });
-    var xP = {};
-    GP(xP, {
-      CycleException: () => mP,
-      bellmanFord: () => HP,
-      components: () => ZP,
-      dijkstra: () => TP,
-      dijkstraAll: () => hP,
-      findCycles: () => YP,
-      floydWarshall: () => WP,
-      isAcyclic: () => rP,
-      postorder: () => cP,
-      preorder: () => FP,
-      prim: () => kP,
-      shortestPaths: () => qP,
-      tarjan: () => aP,
-      topsort: () => OP
+    var it = {};
+    Ut(it, {
+      CycleException: () => Xt,
+      bellmanFord: () => ot,
+      components: () => It,
+      dijkstra: () => Bt,
+      dijkstraAll: () => Dt,
+      findCycles: () => Ct,
+      floydWarshall: () => lt,
+      isAcyclic: () => dt,
+      postorder: () => gt,
+      preorder: () => Ft,
+      prim: () => nt,
+      shortestPaths: () => vt,
+      tarjan: () => Mt,
+      topsort: () => st
     });
-    var LP = () => 1;
+    var qt = () => 1;
 
-    function HP(PP, JP, RP, AP) {
-      return function(PP, JP, RP, AP) {
-        let fP, sP = {},
-          SP = 0,
-          GP = PP.nodes(),
-          lP = function(PP) {
-            let JP = sP[PP.v],
-              AP = sP[PP.w];
-            if (!JP || !AP) return;
-            let SP = RP(PP);
-            JP.distance + SP < AP.distance && (sP[PP.w] = {
-              distance: JP.distance + SP,
-              predecessor: PP.v
-            }, fP = !0)
+    function ot(tt, pt, ht, Lt) {
+      return function(tt, pt, ht, Lt) {
+        let Rt, At = {},
+          bt = 0,
+          Ut = tt.nodes(),
+          Gt = function(tt) {
+            let pt = At[tt.v],
+              Lt = At[tt.w];
+            if (!pt || !Lt) return;
+            let bt = ht(tt);
+            pt.LO + bt < Lt.LO && (At[tt.w] = {
+              LO: pt.LO + bt,
+              predecessor: tt.v
+            }, Rt = !0)
           },
-          wP = function() {
-            GP.forEach((function(PP) {
-              AP(PP).forEach((function(JP) {
-                let RP = JP.v === PP ? JP.v : JP.w,
-                  AP = RP === JP.v ? JP.w : JP.v;
-                lP({
-                  v: RP,
-                  w: AP
+          et = function() {
+            Ut.forEach((function(tt) {
+              Lt(tt).forEach((function(pt) {
+                let ht = pt.v === tt ? pt.v : pt.w,
+                  Lt = ht === pt.v ? pt.w : pt.v;
+                Gt({
+                  v: ht,
+                  w: Lt
                 })
               }))
             }))
           };
-        GP.forEach((function(PP) {
-          let RP = PP === JP ? 0 : Number.POSITIVE_INFINITY;
-          sP[PP] = {
-            distance: RP,
+        Ut.forEach((function(tt) {
+          let ht = tt === pt ? 0 : Number.POSITIVE_INFINITY;
+          At[tt] = {
+            LO: ht,
             predecessor: ""
           }
         }));
-        let IP = GP.length;
-        for (let gP = 1; gP < IP && (fP = !1, SP++, wP(), fP); gP++);
-        if (SP === IP - 1 && (fP = !1, wP(), fP)) throw new Error("The graph contains a negative weight cycle");
-        return sP
-      }(PP, String(JP), RP || LP, AP || function(JP) {
-        var RP;
-        return null != (RP = PP.outEdges(JP)) ? RP : []
+        let kt = Ut.length;
+        for (let mt = 1; mt < kt && (Rt = !1, bt++, et(), Rt); mt++);
+        if (bt === kt - 1 && (Rt = !1, et(), Rt)) throw new Error("The graph contains a negative weight cycle");
+        return At
+      }(tt, String(pt), ht || qt, Lt || function(pt) {
+        var ht;
+        return null != (ht = tt.outEdges(pt)) ? ht : []
       })
     }
 
-    function ZP(PP) {
-      let JP, RP = {},
-        AP = [];
+    function It(tt) {
+      let pt, ht = {},
+        Lt = [];
 
-      function fP(AP) {
-        var sP, SP;
-        AP in RP || (RP[AP] = !0, JP.push(AP), null == (sP = PP.successors(AP)) || sP.forEach(fP), null == (SP = PP.predecessors(AP)) || SP.forEach(fP))
+      function Rt(Lt) {
+        var At, bt;
+        Lt in ht || (ht[Lt] = !0, pt.push(Lt), null == (At = tt.successors(Lt)) || At.forEach(Rt), null == (bt = tt.predecessors(Lt)) || bt.forEach(Rt))
       }
-      return PP.nodes().forEach((function(PP) {
-        JP = [], fP(PP), JP.length && AP.push(JP)
-      })), AP
+      return tt.nodes().forEach((function(tt) {
+        pt = [], Rt(tt), pt.length && Lt.push(pt)
+      })), Lt
     }
-    var nP = class {
+    var Qt = class {
         constructor() {
           this._arr = [], this._keyIndices = {}
         }
@@ -398,1915 +398,1915 @@ export const modules = {
           return this._arr.length
         }
         keys() {
-          return this._arr.map((PP => PP.key))
+          return this._arr.map((tt => tt.key))
         }
-        has(PP) {
-          return PP in this._keyIndices
+        has(tt) {
+          return tt in this._keyIndices
         }
-        priority(PP) {
-          let JP = this._keyIndices[PP];
-          if (void 0 !== JP) return this._arr[JP].priority
+        priority(tt) {
+          let pt = this._keyIndices[tt];
+          if (void 0 !== pt) return this._arr[pt].priority
         }
         min() {
           if (0 === this.size()) throw new Error("Queue underflow");
           return this._arr[0].key
         }
-        add(PP, JP) {
-          let RP = this._keyIndices,
-            AP = String(PP);
-          if (!(AP in RP)) {
-            let PP = this._arr,
-              fP = PP.length;
-            return RP[AP] = fP, PP.push({
-              key: AP,
-              priority: JP
-            }), this._decrease(fP), !0
+        add(tt, pt) {
+          let ht = this._keyIndices,
+            Lt = String(tt);
+          if (!(Lt in ht)) {
+            let tt = this._arr,
+              Rt = tt.length;
+            return ht[Lt] = Rt, tt.push({
+              key: Lt,
+              priority: pt
+            }), this._decrease(Rt), !0
           }
           return !1
         }
         removeMin() {
           if (0 === this.size()) throw new Error("Queue underflow");
           this._swap(0, this._arr.length - 1);
-          let PP = this._arr.pop();
-          return delete this._keyIndices[PP.key], this._heapify(0), PP.key
+          let tt = this._arr.pop();
+          return delete this._keyIndices[tt.key], this._heapify(0), tt.key
         }
-        decrease(PP, JP) {
-          let RP = this._keyIndices[PP];
-          if (void 0 === RP) throw new Error(`Key not found: ${PP}`);
-          let AP = this._arr[RP].priority;
-          if (JP > AP) throw new Error(`New priority is greater than current priority. Key: ${PP} Old: ${AP} New: ${JP}`);
-          this._arr[RP].priority = JP, this._decrease(RP)
+        decrease(tt, pt) {
+          let ht = this._keyIndices[tt];
+          if (void 0 === ht) throw new Error(`Key not found: ${tt}`);
+          let Lt = this._arr[ht].priority;
+          if (pt > Lt) throw new Error(`New priority is greater than current priority. Key: ${tt} Old: ${Lt} New: ${pt}`);
+          this._arr[ht].priority = pt, this._decrease(ht)
         }
-        _heapify(PP) {
-          let JP = this._arr,
-            RP = 2 * PP,
-            AP = RP + 1,
-            fP = PP;
-          RP < JP.length && (fP = JP[RP].priority < JP[fP].priority ? RP : fP, AP < JP.length && (fP = JP[AP].priority < JP[fP].priority ? AP : fP), fP !== PP && (this._swap(PP, fP), this._heapify(fP)))
+        _heapify(tt) {
+          let pt = this._arr,
+            ht = 2 * tt,
+            Lt = ht + 1,
+            Rt = tt;
+          ht < pt.length && (Rt = pt[ht].priority < pt[Rt].priority ? ht : Rt, Lt < pt.length && (Rt = pt[Lt].priority < pt[Rt].priority ? Lt : Rt), Rt !== tt && (this._swap(tt, Rt), this._heapify(Rt)))
         }
-        _decrease(PP) {
-          let JP, RP = this._arr,
-            AP = RP[PP].priority;
-          for (; 0 !== PP && (JP = PP >> 1, !(RP[JP].priority < AP));) this._swap(PP, JP), PP = JP
+        _decrease(tt) {
+          let pt, ht = this._arr,
+            Lt = ht[tt].priority;
+          for (; 0 !== tt && (pt = tt >> 1, !(ht[pt].priority < Lt));) this._swap(tt, pt), tt = pt
         }
-        _swap(PP, JP) {
-          let RP = this._arr,
-            AP = this._keyIndices,
-            fP = RP[PP],
-            sP = RP[JP];
-          RP[PP] = sP, RP[JP] = fP, AP[sP.key] = PP, AP[fP.key] = JP
+        _swap(tt, pt) {
+          let ht = this._arr,
+            Lt = this._keyIndices,
+            Rt = ht[tt],
+            At = ht[pt];
+          ht[tt] = At, ht[pt] = Rt, Lt[At.key] = tt, Lt[Rt.key] = pt
         }
       },
-      DP = () => 1;
+      Yt = () => 1;
 
-    function TP(PP, JP, RP, AP) {
-      return function(PP, JP, RP, AP) {
-        let fP, sP, SP = {},
-          GP = new nP,
-          lP = function(PP) {
-            let JP = PP.v !== fP ? PP.v : PP.w,
-              AP = SP[JP];
-            if (!AP) return;
-            let lP = RP(PP),
-              wP = sP.distance + lP;
-            if (lP < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + PP + " Weight: " + lP);
-            wP < AP.distance && (AP.distance = wP, AP.predecessor = fP, GP.decrease(JP, wP))
+    function Bt(tt, pt, ht, Lt) {
+      return function(tt, pt, ht, Lt) {
+        let Rt, At, bt = {},
+          Ut = new Qt,
+          Gt = function(tt) {
+            let pt = tt.v !== Rt ? tt.v : tt.w,
+              Lt = bt[pt];
+            if (!Lt) return;
+            let Gt = ht(tt),
+              et = At.LO + Gt;
+            if (Gt < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + tt + " Weight: " + Gt);
+            et < Lt.LO && (Lt.LO = et, Lt.predecessor = Rt, Ut.decrease(pt, et))
           };
-        for (PP.nodes().forEach((function(PP) {
-            let RP = PP === JP ? 0 : Number.POSITIVE_INFINITY;
-            SP[PP] = {
-              distance: RP,
+        for (tt.nodes().forEach((function(tt) {
+            let ht = tt === pt ? 0 : Number.POSITIVE_INFINITY;
+            bt[tt] = {
+              LO: ht,
               predecessor: ""
-            }, GP.add(PP, RP)
-          })); GP.size() > 0;) {
-          fP = GP.removeMin();
-          let PP = SP[fP];
-          if (!PP || PP.distance === Number.POSITIVE_INFINITY) break;
-          sP = PP, AP(fP).forEach(lP)
+            }, Ut.add(tt, ht)
+          })); Ut.size() > 0;) {
+          Rt = Ut.removeMin();
+          let tt = bt[Rt];
+          if (!tt || tt.LO === Number.POSITIVE_INFINITY) break;
+          At = tt, Lt(Rt).forEach(Gt)
         }
-        return SP
-      }(PP, String(JP), RP || DP, AP || function(JP) {
-        var RP;
-        return null != (RP = PP.outEdges(JP)) ? RP : []
+        return bt
+      }(tt, String(pt), ht || Yt, Lt || function(pt) {
+        var ht;
+        return null != (ht = tt.outEdges(pt)) ? ht : []
       })
     }
 
-    function hP(PP, JP, RP) {
-      return PP.nodes().reduce((function(AP, fP) {
-        return AP[fP] = TP(PP, fP, JP, RP), AP
+    function Dt(tt, pt, ht) {
+      return tt.nodes().reduce((function(Lt, Rt) {
+        return Lt[Rt] = Bt(tt, Rt, pt, ht), Lt
       }), {})
     }
 
-    function aP(PP) {
-      let JP = 0,
-        RP = [],
-        AP = {},
-        fP = [];
+    function Mt(tt) {
+      let pt = 0,
+        ht = [],
+        Lt = {},
+        Rt = [];
 
-      function sP(SP) {
-        var GP;
-        let lP = AP[SP] = {
+      function At(bt) {
+        var Ut;
+        let Gt = Lt[bt] = {
           onStack: !0,
-          lowlink: JP,
-          index: JP++
+          lowlink: pt,
+          index: pt++
         };
-        if (RP.push(SP), null == (GP = PP.successors(SP)) || GP.forEach((function(PP) {
-            if (PP in AP) {
-              let JP = AP[PP];
-              null != JP && JP.onStack && (lP.lowlink = Math.min(lP.lowlink, JP.index))
+        if (ht.push(bt), null == (Ut = tt.successors(bt)) || Ut.forEach((function(tt) {
+            if (tt in Lt) {
+              let pt = Lt[tt];
+              null != pt && pt.onStack && (Gt.lowlink = Math.min(Gt.lowlink, pt.index))
             } else {
-              sP(PP);
-              let JP = AP[PP];
-              JP && (lP.lowlink = Math.min(lP.lowlink, JP.lowlink))
+              At(tt);
+              let pt = Lt[tt];
+              pt && (Gt.lowlink = Math.min(Gt.lowlink, pt.lowlink))
             }
-          })), lP.lowlink === lP.index) {
-          let PP, JP = [];
+          })), Gt.lowlink === Gt.index) {
+          let tt, pt = [];
           do {
-            PP = RP.pop();
-            let fP = AP[PP];
-            fP && (fP.onStack = !1), JP.push(PP)
-          } while (SP !== PP);
-          fP.push(JP)
+            tt = ht.pop();
+            let Rt = Lt[tt];
+            Rt && (Rt.onStack = !1), pt.push(tt)
+          } while (bt !== tt);
+          Rt.push(pt)
         }
       }
-      return PP.nodes().forEach((function(PP) {
-        PP in AP || sP(PP)
-      })), fP
+      return tt.nodes().forEach((function(tt) {
+        tt in Lt || At(tt)
+      })), Rt
     }
 
-    function YP(PP) {
-      return aP(PP).filter((function(JP) {
-        var RP;
-        let AP = JP[0];
-        return !!AP && (JP.length > 1 || 1 === JP.length && (null != (RP = PP.outEdges(AP, AP)) ? RP : []).length > 0)
+    function Ct(tt) {
+      return Mt(tt).filter((function(pt) {
+        var ht;
+        let Lt = pt[0];
+        return !!Lt && (pt.length > 1 || 1 === pt.length && (null != (ht = tt.outEdges(Lt, Lt)) ? ht : []).length > 0)
       }))
     }
-    var iP = () => 1;
+    var jt = () => 1;
 
-    function WP(PP, JP, RP) {
-      return function(PP, JP, RP) {
-        let AP = {},
-          fP = PP.nodes();
-        return fP.forEach((function(PP) {
-          let sP = {};
-          AP[PP] = sP, sP[PP] = {
-            distance: 0,
+    function lt(tt, pt, ht) {
+      return function(tt, pt, ht) {
+        let Lt = {},
+          Rt = tt.nodes();
+        return Rt.forEach((function(tt) {
+          let At = {};
+          Lt[tt] = At, At[tt] = {
+            LO: 0,
             predecessor: ""
-          }, fP.forEach((function(JP) {
-            PP !== JP && (sP[JP] = {
-              distance: Number.POSITIVE_INFINITY,
+          }, Rt.forEach((function(pt) {
+            tt !== pt && (At[pt] = {
+              LO: Number.POSITIVE_INFINITY,
               predecessor: ""
             })
-          })), RP(PP).forEach((function(RP) {
-            let AP = RP.v === PP ? RP.w : RP.v,
-              fP = JP(RP);
-            sP[AP] = {
-              distance: fP,
-              predecessor: PP
+          })), ht(tt).forEach((function(ht) {
+            let Lt = ht.v === tt ? ht.w : ht.v,
+              Rt = pt(ht);
+            At[Lt] = {
+              LO: Rt,
+              predecessor: tt
             }
           }))
-        })), fP.forEach((function(PP) {
-          let JP = AP[PP];
-          JP && fP.forEach((function(RP) {
-            let sP = AP[RP];
-            sP && fP.forEach((function(RP) {
-              let AP = sP[PP],
-                fP = JP[RP],
-                SP = sP[RP];
-              if (AP && fP && SP) {
-                let PP = AP.distance + fP.distance;
-                PP < SP.distance && (SP.distance = PP, SP.predecessor = fP.predecessor)
+        })), Rt.forEach((function(tt) {
+          let pt = Lt[tt];
+          pt && Rt.forEach((function(ht) {
+            let At = Lt[ht];
+            At && Rt.forEach((function(ht) {
+              let Lt = At[tt],
+                Rt = pt[ht],
+                bt = At[ht];
+              if (Lt && Rt && bt) {
+                let tt = Lt.LO + Rt.LO;
+                tt < bt.LO && (bt.LO = tt, bt.predecessor = Rt.predecessor)
               }
             }))
           }))
-        })), AP
-      }(PP, JP || iP, RP || function(JP) {
-        var RP;
-        return null != (RP = PP.outEdges(JP)) ? RP : []
+        })), Lt
+      }(tt, pt || jt, ht || function(pt) {
+        var ht;
+        return null != (ht = tt.outEdges(pt)) ? ht : []
       })
     }
-    var mP = class extends Error {
-      constructor(PP) {
-        super(PP), this.name = "CycleException"
+    var Xt = class extends Error {
+      constructor(tt) {
+        super(tt), this.name = "CycleException"
       }
     };
 
-    function OP(PP) {
-      let JP = {},
-        RP = {},
-        AP = [];
-      if (PP.sinks().forEach((function fP(sP) {
-          var SP;
-          if (sP in RP) throw new mP;
-          sP in JP || (RP[sP] = !0, JP[sP] = !0, null == (SP = PP.predecessors(sP)) || SP.forEach(fP), delete RP[sP], AP.push(sP))
-        })), Object.keys(JP).length !== PP.nodeCount()) throw new mP;
-      return AP
+    function st(tt) {
+      let pt = {},
+        ht = {},
+        Lt = [];
+      if (tt.sinks().forEach((function Rt(At) {
+          var bt;
+          if (At in ht) throw new Xt;
+          At in pt || (ht[At] = !0, pt[At] = !0, null == (bt = tt.predecessors(At)) || bt.forEach(Rt), delete ht[At], Lt.push(At))
+        })), Object.keys(pt).length !== tt.nodeCount()) throw new Xt;
+      return Lt
     }
 
-    function rP(PP) {
+    function dt(tt) {
       try {
-        OP(PP)
-      } catch (JP) {
-        if (JP instanceof mP) return !1;
-        throw JP
+        st(tt)
+      } catch (pt) {
+        if (pt instanceof Xt) return !1;
+        throw pt
       }
       return !0
     }
 
-    function XP(PP, JP, RP, AP, fP) {
-      Array.isArray(JP) || (JP = [JP]);
-      let sP = JP => {
-          var RP;
-          return null != (RP = PP.isDirected() ? PP.successors(JP) : PP.neighbors(JP)) ? RP : []
+    function Wt(tt, pt, ht, Lt, Rt) {
+      Array.isArray(pt) || (pt = [pt]);
+      let At = pt => {
+          var ht;
+          return null != (ht = tt.isDirected() ? tt.successors(pt) : tt.neighbors(pt)) ? ht : []
         },
-        SP = {};
-      return JP.forEach((function(JP) {
-        if (!PP.hasNode(JP)) throw new Error("Graph does not have node: " + JP);
-        fP = oP(PP, JP, "post" === RP, SP, sP, AP, fP)
-      })), fP
+        bt = {};
+      return pt.forEach((function(pt) {
+        if (!tt.hasNode(pt)) throw new Error("Graph does not have node: " + pt);
+        Rt = ut(tt, pt, "post" === ht, bt, At, Lt, Rt)
+      })), Rt
     }
 
-    function oP(PP, JP, RP, AP, fP, sP, SP) {
-      return JP in AP || (AP[JP] = !0, RP || (SP = sP(SP, JP)), fP(JP).forEach((function(JP) {
-        SP = oP(PP, JP, RP, AP, fP, sP, SP)
-      })), RP && (SP = sP(SP, JP))), SP
+    function ut(tt, pt, ht, Lt, Rt, At, bt) {
+      return pt in Lt || (Lt[pt] = !0, ht || (bt = At(bt, pt)), Rt(pt).forEach((function(pt) {
+        bt = ut(tt, pt, ht, Lt, Rt, At, bt)
+      })), ht && (bt = At(bt, pt))), bt
     }
 
-    function NP(PP, JP, RP) {
-      return XP(PP, JP, RP, (function(PP, JP) {
-        return PP.push(JP), PP
+    function Pt(tt, pt, ht) {
+      return Wt(tt, pt, ht, (function(tt, pt) {
+        return tt.push(pt), tt
       }), [])
     }
 
-    function cP(PP, JP) {
-      return NP(PP, JP, "post")
+    function gt(tt, pt) {
+      return Pt(tt, pt, "post")
     }
 
-    function FP(PP, JP) {
-      return NP(PP, JP, "pre")
+    function Ft(tt, pt) {
+      return Pt(tt, pt, "pre")
     }
 
-    function kP(PP, JP) {
-      var RP;
-      let AP, fP = new lP,
-        sP = {},
-        SP = new nP;
+    function nt(tt, pt) {
+      var ht;
+      let Lt, Rt = new Gt,
+        At = {},
+        bt = new Qt;
 
-      function GP(PP) {
-        let RP = PP.v === AP ? PP.w : PP.v,
-          fP = SP.priority(RP);
-        if (void 0 !== fP) {
-          let GP = JP(PP);
-          GP < fP && (sP[RP] = AP, SP.decrease(RP, GP))
+      function Ut(tt) {
+        let ht = tt.v === Lt ? tt.w : tt.v,
+          Rt = bt.priority(ht);
+        if (void 0 !== Rt) {
+          let Ut = pt(tt);
+          Ut < Rt && (At[ht] = Lt, bt.decrease(ht, Ut))
         }
       }
-      if (0 === PP.nodeCount()) return fP;
-      PP.nodes().forEach((function(PP) {
-        SP.add(PP, Number.POSITIVE_INFINITY), fP.setNode(PP)
+      if (0 === tt.nodeCount()) return Rt;
+      tt.nodes().forEach((function(tt) {
+        bt.add(tt, Number.POSITIVE_INFINITY), Rt.setNode(tt)
       }));
-      let wP = PP.nodes()[0];
-      void 0 !== wP && SP.decrease(wP, 0);
-      let IP = !1;
-      for (; SP.size() > 0;) {
-        if (AP = SP.removeMin(), AP in sP) fP.setEdge(AP, sP[AP]);
+      let et = tt.nodes()[0];
+      void 0 !== et && bt.decrease(et, 0);
+      let kt = !1;
+      for (; bt.size() > 0;) {
+        if (Lt = bt.removeMin(), Lt in At) Rt.setEdge(Lt, At[Lt]);
         else {
-          if (IP) throw new Error("Input graph is not connected: " + PP);
-          IP = !0
+          if (kt) throw new Error("Input graph is not connected: " + tt);
+          kt = !0
         }
-        null == (RP = PP.nodeEdges(AP)) || RP.forEach(GP)
+        null == (ht = tt.nodeEdges(Lt)) || ht.forEach(Ut)
       }
-      return fP
+      return Rt
     }
 
-    function qP(PP, JP, RP, AP) {
-      return function(PP, JP, RP, AP) {
-        if (void 0 === RP) return TP(PP, JP, RP, AP);
-        let fP = !1,
-          sP = PP.nodes();
-        for (let SP = 0; SP < sP.length; SP++) {
-          let GP = sP[SP];
-          if (void 0 === GP) continue;
-          let lP = AP(GP);
-          for (let PP = 0; PP < lP.length; PP++) {
-            let JP = lP[PP];
-            if (!JP) continue;
-            let AP = JP.v === GP ? JP.v : JP.w;
-            RP({
-              v: AP,
-              w: AP === JP.v ? JP.w : JP.v
-            }) < 0 && (fP = !0)
+    function vt(tt, pt, ht, Lt) {
+      return function(tt, pt, ht, Lt) {
+        if (void 0 === ht) return Bt(tt, pt, ht, Lt);
+        let Rt = !1,
+          At = tt.nodes();
+        for (let bt = 0; bt < At.length; bt++) {
+          let Ut = At[bt];
+          if (void 0 === Ut) continue;
+          let Gt = Lt(Ut);
+          for (let tt = 0; tt < Gt.length; tt++) {
+            let pt = Gt[tt];
+            if (!pt) continue;
+            let Lt = pt.v === Ut ? pt.v : pt.w;
+            ht({
+              v: Lt,
+              w: Lt === pt.v ? pt.w : pt.v
+            }) < 0 && (Rt = !0)
           }
-          if (fP) return HP(PP, JP, RP, AP)
+          if (Rt) return ot(tt, pt, ht, Lt)
         }
-        return TP(PP, JP, RP, AP)
-      }(PP, JP, RP, null != AP ? AP : JP => {
-        var RP;
-        return null != (RP = PP.outEdges(JP)) ? RP : []
+        return Bt(tt, pt, ht, Lt)
+      }(tt, pt, ht, null != Lt ? Lt : pt => {
+        var ht;
+        return null != (ht = tt.outEdges(pt)) ? ht : []
       })
     }
-    var eP = lP;
+    var Zt = Gt;
 
-    function dP(PP, JP, RP, AP) {
-      let fP = AP;
-      for (; PP.hasNode(fP);) fP = uP(AP);
-      return RP.dummy = JP, PP.setNode(fP, RP), fP
+    function yt(tt, pt, ht, Lt) {
+      let Rt = Lt;
+      for (; tt.hasNode(Rt);) Rt = tp(Lt);
+      return ht.dummy = pt, tt.setNode(Rt, ht), Rt
     }
 
-    function KP(PP) {
-      let JP = new eP({
-        multigraph: PP.isMultigraph()
-      }).setGraph(PP.graph());
-      return PP.nodes().forEach((RP => {
-        PP.children(RP).length || JP.setNode(RP, PP.node(RP))
-      })), PP.edges().forEach((RP => {
-        JP.setEdge(RP, PP.edge(RP))
-      })), JP
+    function Nt(tt) {
+      let pt = new Zt({
+        multigraph: tt.isMultigraph()
+      }).setGraph(tt.graph());
+      return tt.nodes().forEach((ht => {
+        tt.children(ht).length || pt.setNode(ht, tt.node(ht))
+      })), tt.edges().forEach((ht => {
+        pt.setEdge(ht, tt.edge(ht))
+      })), pt
     }
 
-    function BP(PP, JP) {
-      let RP, AP, fP = PP.x,
-        sP = PP.y,
-        SP = JP.x - fP,
-        GP = JP.y - sP,
-        lP = PP.width / 2,
-        wP = PP.height / 2;
-      if (!SP && !GP) throw new Error("Not possible to find intersection inside of the rectangle");
-      return Math.abs(GP) * lP > Math.abs(SP) * wP ? (GP < 0 && (wP = -wP), RP = wP * SP / GP, AP = wP) : (SP < 0 && (lP = -lP), RP = lP, AP = lP * GP / SP), {
-        x: fP + RP,
-        y: sP + AP
+    function wt(tt, pt) {
+      let ht, Lt, Rt = tt.x,
+        At = tt.y,
+        bt = pt.x - Rt,
+        Ut = pt.y - At,
+        Gt = tt.width / 2,
+        et = tt.height / 2;
+      if (!bt && !Ut) throw new Error("Not possible to find intersection inside of the rectangle");
+      return Math.abs(Ut) * Gt > Math.abs(bt) * et ? (Ut < 0 && (et = -et), ht = et * bt / Ut, Lt = et) : (bt < 0 && (Gt = -Gt), ht = Gt, Lt = Gt * Ut / bt), {
+        x: Rt + ht,
+        y: At + Lt
       }
     }
 
-    function QP(PP) {
-      let JP = PJ(tP(PP) + 1).map((() => []));
-      return PP.nodes().forEach((RP => {
-        let AP = PP.node(RP),
-          fP = AP.rank;
-        void 0 !== fP && (JP[fP] || (JP[fP] = []), JP[fP][AP.order] = RP)
-      })), JP
+    function xt(tt) {
+      let pt = pp(zt(tt) + 1).map((() => []));
+      return tt.nodes().forEach((ht => {
+        let Lt = tt.node(ht),
+          Rt = Lt.rank;
+        void 0 !== Rt && (pt[Rt] || (pt[Rt] = []), pt[Rt][Lt.order] = ht)
+      })), pt
     }
 
-    function CP(PP, JP, RP, AP) {
-      let fP = {
+    function Ht(tt, pt, ht, Lt) {
+      let Rt = {
         width: 0,
         height: 0
       };
-      return arguments.length >= 4 && (fP.rank = RP, fP.order = AP), dP(PP, "border", fP, JP)
+      return arguments.length >= 4 && (Rt.rank = ht, Rt.order = Lt), yt(tt, "border", Rt, pt)
     }
-    var MP = 65535;
+    var Vt = 65535;
 
-    function UP(PP, JP) {
-      if (JP.length > MP) {
-        let RP = function(PP) {
-          let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : MP,
-            RP = [];
-          for (let AP = 0; AP < PP.length; AP += JP) {
-            let fP = PP.slice(AP, AP + JP);
-            RP.push(fP)
+    function ct(tt, pt) {
+      if (pt.length > Vt) {
+        let ht = function(tt) {
+          let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vt,
+            ht = [];
+          for (let Lt = 0; Lt < tt.length; Lt += pt) {
+            let Rt = tt.slice(Lt, Lt + pt);
+            ht.push(Rt)
           }
-          return RP
-        }(JP);
-        return PP(...RP.map((JP => PP(...JP))))
+          return ht
+        }(pt);
+        return tt(...ht.map((pt => tt(...pt))))
       }
-      return PP(...JP)
+      return tt(...pt)
     }
 
-    function tP(PP) {
-      let JP = PP.nodes().map((JP => {
-        let RP = PP.node(JP).rank;
-        return void 0 === RP ? Number.MIN_VALUE : RP
+    function zt(tt) {
+      let pt = tt.nodes().map((pt => {
+        let ht = tt.node(pt).rank;
+        return void 0 === ht ? Number.MIN_VALUE : ht
       }));
-      return UP(Math.max, JP)
+      return ct(Math.max, pt)
     }
 
-    function bP(PP, JP) {
-      let RP = Date.now();
+    function Et(tt, pt) {
+      let ht = Date.now();
       try {
-        return JP()
+        return pt()
       } finally {
-        console.log(PP + " time: " + (Date.now() - RP) + "ms")
+        console.log(tt + " time: " + (Date.now() - ht) + "ms")
       }
     }
 
-    function VP(PP, JP) {
-      return JP()
+    function St(tt, pt) {
+      return pt()
     }
-    var EP = 0;
+    var Jt = 0;
 
-    function uP(PP) {
-      return PP + "" + ++EP
-    }
-
-    function PJ(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      null == JP && (JP = PP, PP = 0);
-      let AP = PP => PP < JP;
-      RP < 0 && (AP = PP => JP < PP);
-      let fP = [];
-      for (let sP = PP; AP(sP); sP += RP) fP.push(sP);
-      return fP
+    function tp(tt) {
+      return tt + "" + ++Jt
     }
 
-    function JJ(PP, JP) {
-      let RP = {};
-      for (let AP of JP) void 0 !== PP[AP] && (RP[AP] = PP[AP]);
-      return RP
+    function pp(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      null == pt && (pt = tt, tt = 0);
+      let Lt = tt => tt < pt;
+      ht < 0 && (Lt = tt => pt < tt);
+      let Rt = [];
+      for (let At = tt; Lt(At); At += ht) Rt.push(At);
+      return Rt
     }
 
-    function RJ(PP, JP) {
-      let RP;
-      return RP = "string" == typeof JP ? PP => PP[JP] : JP, Object.entries(PP).reduce(((PP, JP) => {
-        let [AP, fP] = JP;
-        return PP[AP] = RP(fP, AP), PP
+    function hp(tt, pt) {
+      let ht = {};
+      for (let Lt of pt) void 0 !== tt[Lt] && (ht[Lt] = tt[Lt]);
+      return ht
+    }
+
+    function Lp(tt, pt) {
+      let ht;
+      return ht = "string" == typeof pt ? tt => tt[pt] : pt, Object.entries(tt).reduce(((tt, pt) => {
+        let [Lt, Rt] = pt;
+        return tt[Lt] = ht(Rt, Lt), tt
       }), {})
     }
-    var AJ = "\0";
+    var Rp = "\0";
 
-    function fJ(PP, JP, RP) {
-      var AP, fP, sP, SP, GP, lP;
-      if (!(PP && JP && RP && "edge" === JP.dummy && "edge" === RP.dummy && JP.edgeObj && RP.edgeObj && PP[JP.edgeObj.v] && PP[RP.edgeObj.v] && PP[JP.edgeObj.w] && PP[RP.edgeObj.w])) return 0;
-      let wP = !0;
-      JP.edgeObj.w === RP.edgeObj.w && (wP = !1);
-      let IP = wP ? null != (fP = null == (AP = PP[JP.edgeObj.v]) ? void 0 : AP.rank) ? fP : NaN : null != (SP = null == (sP = PP[JP.edgeObj.w]) ? void 0 : sP.rank) ? SP : NaN,
-        gP = Object.entries(PP).find((PP => {
-          var RP, AP;
-          return (null == (RP = PP[1].edgeObj) ? void 0 : RP.v) === JP.edgeObj.v && (null == (AP = PP[1].edgeObj) ? void 0 : AP.w) === JP.edgeObj.w && PP[1].rank === IP
+    function Ap(tt, pt, ht) {
+      var Lt, Rt, At, bt, Ut, Gt;
+      if (!(tt && pt && ht && "edge" === pt.dummy && "edge" === ht.dummy && pt.edgeObj && ht.edgeObj && tt[pt.edgeObj.v] && tt[ht.edgeObj.v] && tt[pt.edgeObj.w] && tt[ht.edgeObj.w])) return 0;
+      let et = !0;
+      pt.edgeObj.w === ht.edgeObj.w && (et = !1);
+      let kt = et ? null != (Rt = null == (Lt = tt[pt.edgeObj.v]) ? void 0 : Lt.rank) ? Rt : NaN : null != (bt = null == (At = tt[pt.edgeObj.w]) ? void 0 : At.rank) ? bt : NaN,
+        mt = Object.entries(tt).find((tt => {
+          var ht, Lt;
+          return (null == (ht = tt[1].edgeObj) ? void 0 : ht.v) === pt.edgeObj.v && (null == (Lt = tt[1].edgeObj) ? void 0 : Lt.w) === pt.edgeObj.w && tt[1].rank === kt
         })),
-        jP = Object.entries(PP).find((PP => {
-          var JP, AP;
-          return (null == (JP = PP[1].edgeObj) ? void 0 : JP.v) === RP.edgeObj.v && (null == (AP = PP[1].edgeObj) ? void 0 : AP.w) === RP.edgeObj.w && PP[1].rank === IP
+        Tt = Object.entries(tt).find((tt => {
+          var pt, Lt;
+          return (null == (pt = tt[1].edgeObj) ? void 0 : pt.v) === ht.edgeObj.v && (null == (Lt = tt[1].edgeObj) ? void 0 : Lt.w) === ht.edgeObj.w && tt[1].rank === kt
         }));
-      if (!gP || !jP) return 0;
-      let vP = null != (GP = gP[1].order) ? GP : NaN,
-        yP = null != (lP = jP[1].order) ? lP : NaN;
-      return isNaN(vP - yP) ? 0 : vP - yP
+      if (!mt || !Tt) return 0;
+      let Ot = null != (Ut = mt[1].order) ? Ut : NaN,
+        rt = null != (Gt = Tt[1].order) ? Gt : NaN;
+      return isNaN(Ot - rt) ? 0 : Ot - rt
     }
-    var sJ = "3.1.1";
+    var bp = "3.1.1";
 
-    function SJ(PP) {
-      PP._prev._next = PP._next, PP._next._prev = PP._prev, delete PP._next, delete PP._prev
+    function Up(tt) {
+      tt._prev._next = tt._next, tt._next._prev = tt._prev, delete tt._next, delete tt._prev
     }
 
-    function GJ(PP, JP) {
-      if ("_next" !== PP && "_prev" !== PP) return JP
+    function Gp(tt, pt) {
+      if ("_next" !== tt && "_prev" !== tt) return pt
     }
-    var lJ = class {
+    var ep = class {
         constructor() {
-          fP(this, "_sentinel");
-          let PP = {};
-          PP._next = PP._prev = PP, this._sentinel = PP
+          Rt(this, "_sentinel");
+          let tt = {};
+          tt._next = tt._prev = tt, this._sentinel = tt
         }
         dequeue() {
-          let PP = this._sentinel,
-            JP = PP._prev;
-          if (JP !== PP) return SJ(JP), JP
+          let tt = this._sentinel,
+            pt = tt._prev;
+          if (pt !== tt) return Up(pt), pt
         }
-        enqueue(PP) {
-          let JP = this._sentinel;
-          PP._prev && PP._next && SJ(PP), PP._next = JP._next, JP._next._prev = PP, JP._next = PP, PP._prev = JP
+        enqueue(tt) {
+          let pt = this._sentinel;
+          tt._prev && tt._next && Up(tt), tt._next = pt._next, pt._next._prev = tt, pt._next = tt, tt._prev = pt
         }
         toString() {
-          let PP = [],
-            JP = this._sentinel,
-            RP = JP._prev;
-          for (; RP !== JP;) PP.push(JSON.stringify(RP, GJ)), RP = RP._prev;
-          return "[" + PP.join(", ") + "]"
+          let tt = [],
+            pt = this._sentinel,
+            ht = pt._prev;
+          for (; ht !== pt;) tt.push(JSON.stringify(ht, Gp)), ht = ht._prev;
+          return "[" + tt.join(", ") + "]"
         }
       },
-      wJ = () => 1;
+      kp = () => 1;
 
-    function IJ(PP, JP) {
-      if (PP.nodeCount() <= 1) return [];
-      let RP = function(PP, JP) {
-        let RP = new eP,
-          AP = 0,
-          fP = 0;
-        PP.nodes().forEach((PP => {
-          RP.setNode(PP, {
-            v: PP,
+    function mp(tt, pt) {
+      if (tt.nodeCount() <= 1) return [];
+      let ht = function(tt, pt) {
+        let ht = new Zt,
+          Lt = 0,
+          Rt = 0;
+        tt.nodes().forEach((tt => {
+          ht.setNode(tt, {
+            v: tt,
             in: 0,
             out: 0
           })
-        })), PP.edges().forEach((PP => {
-          let sP = RP.edge(PP.v, PP.w) || 0,
-            SP = JP(PP),
-            GP = sP + SP;
-          RP.setEdge(PP.v, PP.w, GP);
-          let lP = RP.node(PP.v),
-            wP = RP.node(PP.w);
-          fP = Math.max(fP, lP.out += SP), AP = Math.max(AP, wP.in += SP)
+        })), tt.edges().forEach((tt => {
+          let At = ht.edge(tt.v, tt.w) || 0,
+            bt = pt(tt),
+            Ut = At + bt;
+          ht.setEdge(tt.v, tt.w, Ut);
+          let Gt = ht.node(tt.v),
+            et = ht.node(tt.w);
+          Rt = Math.max(Rt, Gt.out += bt), Lt = Math.max(Lt, et.in += bt)
         }));
-        let sP = function(PP) {
-            let JP = [];
-            for (let RP = 0; RP < PP; RP++) JP.push(RP);
-            return JP
-          }(fP + AP + 3).map((() => new lJ)),
-          SP = AP + 1;
-        return RP.nodes().forEach((PP => {
-          jJ(sP, SP, RP.node(PP))
+        let At = function(tt) {
+            let pt = [];
+            for (let ht = 0; ht < tt; ht++) pt.push(ht);
+            return pt
+          }(Rt + Lt + 3).map((() => new ep)),
+          bt = Lt + 1;
+        return ht.nodes().forEach((tt => {
+          Op(At, bt, ht.node(tt))
         })), {
-          graph: RP,
-          buckets: sP,
-          zeroIdx: SP
+          graph: ht,
+          buckets: At,
+          zeroIdx: bt
         }
-      }(PP, JP || wJ);
-      return function(PP, JP, RP) {
-        var AP;
-        let fP, sP = [],
-          SP = JP[JP.length - 1],
-          GP = JP[0];
-        for (; PP.nodeCount();) {
-          for (; fP = GP.dequeue();) gJ(PP, JP, RP, fP);
-          for (; fP = SP.dequeue();) gJ(PP, JP, RP, fP);
-          if (PP.nodeCount())
-            for (let SP = JP.length - 2; SP > 0; --SP)
-              if (fP = null == (AP = JP[SP]) ? void 0 : AP.dequeue(), fP) {
-                sP = sP.concat(gJ(PP, JP, RP, fP, !0) || []);
+      }(tt, pt || kp);
+      return function(tt, pt, ht) {
+        var Lt;
+        let Rt, At = [],
+          bt = pt[pt.length - 1],
+          Ut = pt[0];
+        for (; tt.nodeCount();) {
+          for (; Rt = Ut.dequeue();) Tp(tt, pt, ht, Rt);
+          for (; Rt = bt.dequeue();) Tp(tt, pt, ht, Rt);
+          if (tt.nodeCount())
+            for (let bt = pt.length - 2; bt > 0; --bt)
+              if (Rt = null == (Lt = pt[bt]) ? void 0 : Lt.dequeue(), Rt) {
+                At = At.concat(Tp(tt, pt, ht, Rt, !0) || []);
                 break
               }
         }
-        return sP
-      }(RP.graph, RP.buckets, RP.zeroIdx).flatMap((JP => PP.outEdges(JP.v, JP.w) || []))
+        return At
+      }(ht.graph, ht.buckets, ht.zeroIdx).flatMap((pt => tt.outEdges(pt.v, pt.w) || []))
     }
 
-    function gJ(PP, JP, RP, AP, fP) {
-      let sP = [],
-        SP = fP ? sP : void 0;
-      return (PP.inEdges(AP.v) || []).forEach((AP => {
-        let SP = PP.edge(AP),
-          GP = PP.node(AP.v);
-        fP && sP.push({
-          v: AP.v,
-          w: AP.w
-        }), GP.out -= SP, jJ(JP, RP, GP)
-      })), (PP.outEdges(AP.v) || []).forEach((AP => {
-        let fP = PP.edge(AP),
-          sP = AP.w,
-          SP = PP.node(sP);
-        SP.in -= fP, jJ(JP, RP, SP)
-      })), PP.removeNode(AP.v), SP
+    function Tp(tt, pt, ht, Lt, Rt) {
+      let At = [],
+        bt = Rt ? At : void 0;
+      return (tt.inEdges(Lt.v) || []).forEach((Lt => {
+        let bt = tt.edge(Lt),
+          Ut = tt.node(Lt.v);
+        Rt && At.push({
+          v: Lt.v,
+          w: Lt.w
+        }), Ut.out -= bt, Op(pt, ht, Ut)
+      })), (tt.outEdges(Lt.v) || []).forEach((Lt => {
+        let Rt = tt.edge(Lt),
+          At = Lt.w,
+          bt = tt.node(At);
+        bt.in -= Rt, Op(pt, ht, bt)
+      })), tt.removeNode(Lt.v), bt
     }
 
-    function jJ(PP, JP, RP) {
-      var AP, fP, sP;
-      RP.out ? RP.in ? null == (sP = PP[RP.out - RP.in + JP]) || sP.enqueue(RP) : null == (fP = PP[PP.length - 1]) || fP.enqueue(RP) : null == (AP = PP[0]) || AP.enqueue(RP)
+    function Op(tt, pt, ht) {
+      var Lt, Rt, At;
+      ht.out ? ht.in ? null == (At = tt[ht.out - ht.in + pt]) || At.enqueue(ht) : null == (Rt = tt[tt.length - 1]) || Rt.enqueue(ht) : null == (Lt = tt[0]) || Lt.enqueue(ht)
     }
 
-    function vJ(PP, JP) {
-      var RP;
-      ("greedy" === PP.graph().acyclicer ? IJ(PP, (RP = PP, PP => RP.edge(PP).weight)) : function(PP, JP) {
-        let RP = [],
-          AP = {},
-          fP = {};
+    function rp(tt, pt) {
+      var ht;
+      ("greedy" === tt.graph().acyclicer ? mp(tt, (ht = tt, tt => ht.edge(tt).weight)) : function(tt, pt) {
+        let ht = [],
+          Lt = {},
+          Rt = {};
 
-        function sP(JP) {
-          Object.hasOwn(fP, JP) || (fP[JP] = !0, AP[JP] = !0, PP.outEdges(JP).forEach((PP => {
-            Object.hasOwn(AP, PP.w) ? RP.push(PP) : sP(PP.w)
-          })), delete AP[JP])
+        function At(pt) {
+          Object.hasOwn(Rt, pt) || (Rt[pt] = !0, Lt[pt] = !0, tt.outEdges(pt).forEach((tt => {
+            Object.hasOwn(Lt, tt.w) ? ht.push(tt) : At(tt.w)
+          })), delete Lt[pt])
         }
 
-        function SP(sP) {
-          var GP;
-          Object.hasOwn(fP, sP) || (fP[sP] = !0, AP[sP] = !0, null == (GP = PP.outEdges(sP)) || GP.forEach((fP => {
-            var GP, lP;
-            Object.hasOwn(AP, fP.w) || (null == (GP = JP.node(sP)) ? void 0 : GP.rank) > (null == (lP = JP.node(fP.w)) ? void 0 : lP.rank) && function(PP, JP, RP) {
-              let AP = new Set;
+        function bt(At) {
+          var Ut;
+          Object.hasOwn(Rt, At) || (Rt[At] = !0, Lt[At] = !0, null == (Ut = tt.outEdges(At)) || Ut.forEach((Rt => {
+            var Ut, Gt;
+            Object.hasOwn(Lt, Rt.w) || (null == (Ut = pt.node(At)) ? void 0 : Ut.rank) > (null == (Gt = pt.node(Rt.w)) ? void 0 : Gt.rank) && function(tt, pt, ht) {
+              let Lt = new Set;
 
-              function fP(JP) {
-                var sP;
-                if (PP.sources().includes(JP)) return !0;
-                AP.add(JP);
-                for (let SP of null != (sP = PP.inEdges(JP)) ? sP : [])
-                  if ((SP.v !== RP.v || SP.w !== RP.w) && !AP.has(SP.v) && fP(SP.v)) return !0;
+              function Rt(pt) {
+                var At;
+                if (tt.sources().includes(pt)) return !0;
+                Lt.add(pt);
+                for (let bt of null != (At = tt.inEdges(pt)) ? At : [])
+                  if ((bt.v !== ht.v || bt.w !== ht.w) && !Lt.has(bt.v) && Rt(bt.v)) return !0;
                 return !1
               }
-              return fP(JP)
-            }(PP, fP.w, fP) ? RP.push(fP) : SP(fP.w)
-          })), delete AP[sP])
+              return Rt(pt)
+            }(tt, Rt.w, Rt) ? ht.push(Rt) : bt(Rt.w)
+          })), delete Lt[At])
         }
-        let GP = sP;
-        return JP && "function" == typeof JP.node && (GP = SP), PP.sources().forEach(GP), PP.nodes().forEach(GP), RP
-      }(PP, null != JP ? JP : null)).forEach((JP => {
-        let RP = PP.edge(JP);
-        PP.removeEdge(JP), RP.forwardName = JP.name, RP.reversed = !0, PP.setEdge(JP.w, JP.v, RP, uP("rev"))
+        let Ut = At;
+        return pt && "function" == typeof pt.node && (Ut = bt), tt.sources().forEach(Ut), tt.nodes().forEach(Ut), ht
+      }(tt, null != pt ? pt : null)).forEach((pt => {
+        let ht = tt.edge(pt);
+        tt.removeEdge(pt), ht.forwardName = pt.name, ht.reversed = !0, tt.setEdge(pt.w, pt.v, ht, tp("rev"))
       }))
     }
 
-    function yJ(PP) {
-      PP.graph().dummyChains = [], PP.edges().forEach((JP => function(PP, JP) {
-        let RP, AP, fP, sP = JP.v,
-          SP = PP.node(sP).rank,
-          GP = JP.w,
-          lP = PP.node(GP).rank,
-          wP = JP.name,
-          IP = PP.edge(JP),
-          gP = IP.labelRank;
-        if (lP === SP + 1) return;
-        for (PP.removeEdge(JP), fP = 0, ++SP; SP < lP; ++fP, ++SP) IP.points = [], AP = {
+    function fp(tt) {
+      tt.graph().dummyChains = [], tt.edges().forEach((pt => function(tt, pt) {
+        let ht, Lt, Rt, At = pt.v,
+          bt = tt.node(At).rank,
+          Ut = pt.w,
+          Gt = tt.node(Ut).rank,
+          et = pt.name,
+          kt = tt.edge(pt),
+          mt = kt.labelRank;
+        if (Gt === bt + 1) return;
+        for (tt.removeEdge(pt), Rt = 0, ++bt; bt < Gt; ++Rt, ++bt) kt.points = [], Lt = {
           width: 0,
           height: 0,
-          edgeLabel: IP,
-          edgeObj: JP,
-          rank: SP
-        }, RP = dP(PP, "edge", AP, "_d"), SP === gP && (AP.width = IP.width, AP.height = IP.height, AP.dummy = "edge-label", AP.labelpos = IP.labelpos), PP.setEdge(sP, RP, {
-          weight: IP.weight
-        }, wP), 0 === fP && PP.graph().dummyChains.push(RP), sP = RP;
-        PP.setEdge(sP, GP, {
-          weight: IP.weight
-        }, wP)
-      }(PP, JP)))
+          edgeLabel: kt,
+          edgeObj: pt,
+          rank: bt
+        }, ht = yt(tt, "edge", Lt, "_d"), bt === mt && (Lt.width = kt.width, Lt.height = kt.height, Lt.dummy = "edge-label", Lt.labelpos = kt.labelpos), tt.setEdge(At, ht, {
+          weight: kt.weight
+        }, et), 0 === Rt && tt.graph().dummyChains.push(ht), At = ht;
+        tt.setEdge(At, Ut, {
+          weight: kt.weight
+        }, et)
+      }(tt, pt)))
     }
 
-    function zJ(PP) {
-      let JP = {};
-      PP.sources().forEach((function RP(AP) {
-        let fP = PP.node(AP);
-        if (Object.hasOwn(JP, AP)) return fP.rank;
-        JP[AP] = !0;
-        let sP = PP.outEdges(AP),
-          SP = sP ? sP.map((JP => null == JP ? Number.POSITIVE_INFINITY : RP(JP.w) - PP.edge(JP).minlen)) : [],
-          GP = UP(Math.min, SP);
-        return GP === Number.POSITIVE_INFINITY && (GP = 0), fP.rank = GP
+    function Kp(tt) {
+      let pt = {};
+      tt.sources().forEach((function ht(Lt) {
+        let Rt = tt.node(Lt);
+        if (Object.hasOwn(pt, Lt)) return Rt.rank;
+        pt[Lt] = !0;
+        let At = tt.outEdges(Lt),
+          bt = At ? At.map((pt => null == pt ? Number.POSITIVE_INFINITY : ht(pt.w) - tt.edge(pt).minlen)) : [],
+          Ut = ct(Math.min, bt);
+        return Ut === Number.POSITIVE_INFINITY && (Ut = 0), Rt.rank = Ut
       }))
     }
 
-    function pJ(PP, JP) {
-      return PP.node(JP.w).rank - PP.node(JP.v).rank - PP.edge(JP).minlen
+    function ip(tt, pt) {
+      return tt.node(pt.w).rank - tt.node(pt.v).rank - tt.edge(pt).minlen
     }
-    var xJ = function(PP) {
-      let JP = new eP({
+    var qp = function(tt) {
+      let pt = new Zt({
           directed: !1
         }),
-        RP = PP.nodes();
-      if (0 === RP.length) throw new Error("Graph must have at least one node");
-      let AP, fP, sP = RP[0],
-        SP = PP.nodeCount();
-      for (JP.setNode(sP, {}); LJ(JP, PP) < SP && (AP = HJ(JP, PP), AP);) fP = JP.hasNode(AP.v) ? pJ(PP, AP) : -pJ(PP, AP), ZJ(JP, PP, fP);
-      return JP
+        ht = tt.nodes();
+      if (0 === ht.length) throw new Error("Graph must have at least one node");
+      let Lt, Rt, At = ht[0],
+        bt = tt.nodeCount();
+      for (pt.setNode(At, {}); op(pt, tt) < bt && (Lt = Ip(pt, tt), Lt);) Rt = pt.hasNode(Lt.v) ? ip(tt, Lt) : -ip(tt, Lt), Qp(pt, tt, Rt);
+      return pt
     };
 
-    function LJ(PP, JP) {
-      return PP.nodes().forEach((function RP(AP) {
-        let fP = JP.nodeEdges(AP);
-        fP && fP.forEach((fP => {
-          let sP = fP.v,
-            SP = AP === sP ? fP.w : sP;
-          !PP.hasNode(SP) && !pJ(JP, fP) && (PP.setNode(SP, {}), PP.setEdge(AP, SP, {}), RP(SP))
+    function op(tt, pt) {
+      return tt.nodes().forEach((function ht(Lt) {
+        let Rt = pt.nodeEdges(Lt);
+        Rt && Rt.forEach((Rt => {
+          let At = Rt.v,
+            bt = Lt === At ? Rt.w : At;
+          !tt.hasNode(bt) && !ip(pt, Rt) && (tt.setNode(bt, {}), tt.setEdge(Lt, bt, {}), ht(bt))
         }))
-      })), PP.nodeCount()
+      })), tt.nodeCount()
     }
 
-    function HJ(PP, JP) {
-      return JP.edges().reduce(((RP, AP) => {
-        let fP = Number.POSITIVE_INFINITY;
-        return PP.hasNode(AP.v) !== PP.hasNode(AP.w) && (fP = pJ(JP, AP)), fP < RP[0] ? [fP, AP] : RP
+    function Ip(tt, pt) {
+      return pt.edges().reduce(((ht, Lt) => {
+        let Rt = Number.POSITIVE_INFINITY;
+        return tt.hasNode(Lt.v) !== tt.hasNode(Lt.w) && (Rt = ip(pt, Lt)), Rt < ht[0] ? [Rt, Lt] : ht
       }), [Number.POSITIVE_INFINITY, null])[1]
     }
 
-    function ZJ(PP, JP, RP) {
-      PP.nodes().forEach((PP => JP.node(PP).rank += RP))
+    function Qp(tt, pt, ht) {
+      tt.nodes().forEach((tt => pt.node(tt).rank += ht))
     }
     var {
-      preorder: nJ,
-      postorder: DJ
-    } = xP, TJ = hJ;
+      preorder: Yp,
+      postorder: Bp
+    } = it, Dp = Mp;
 
-    function hJ(PP) {
-      PP = function(PP) {
-        let JP = (new eP).setGraph(PP.graph());
-        return PP.nodes().forEach((RP => JP.setNode(RP, PP.node(RP)))), PP.edges().forEach((RP => {
-          let AP = JP.edge(RP.v, RP.w) || {
+    function Mp(tt) {
+      tt = function(tt) {
+        let pt = (new Zt).setGraph(tt.graph());
+        return tt.nodes().forEach((ht => pt.setNode(ht, tt.node(ht)))), tt.edges().forEach((ht => {
+          let Lt = pt.edge(ht.v, ht.w) || {
               weight: 0,
               minlen: 1
             },
-            fP = PP.edge(RP);
-          JP.setEdge(RP.v, RP.w, {
-            weight: AP.weight + fP.weight,
-            minlen: Math.max(AP.minlen, fP.minlen)
+            Rt = tt.edge(ht);
+          pt.setEdge(ht.v, ht.w, {
+            weight: Lt.weight + Rt.weight,
+            minlen: Math.max(Lt.minlen, Rt.minlen)
           })
-        })), JP
-      }(PP), zJ(PP);
-      let JP, RP, AP = xJ(PP);
-      for (iJ(AP), aJ(AP, PP); JP = mJ(AP);) RP = OJ(AP, PP, JP), rJ(AP, PP, JP, RP)
+        })), pt
+      }(tt), Kp(tt);
+      let pt, ht, Lt = qp(tt);
+      for (lp(Lt), Cp(Lt, tt); pt = sp(Lt);) ht = dp(Lt, tt, pt), Wp(Lt, tt, pt, ht)
     }
 
-    function aJ(PP, JP) {
-      let RP = DJ(PP, PP.nodes());
-      RP = RP.slice(0, RP.length - 1), RP.forEach((RP => function(PP, JP, RP) {
-        let AP = PP.node(RP).parent,
-          fP = PP.edge(RP, AP);
-        fP.cutvalue = YJ(PP, JP, RP)
-      }(PP, JP, RP)))
+    function Cp(tt, pt) {
+      let ht = Bp(tt, tt.nodes());
+      ht = ht.slice(0, ht.length - 1), ht.forEach((ht => function(tt, pt, ht) {
+        let Lt = tt.node(ht).parent,
+          Rt = tt.edge(ht, Lt);
+        Rt.cutvalue = jp(tt, pt, ht)
+      }(tt, pt, ht)))
     }
 
-    function YJ(PP, JP, RP) {
-      let AP = PP.node(RP).parent,
-        fP = !0,
-        sP = JP.edge(RP, AP),
-        SP = 0;
-      sP || (fP = !1, sP = JP.edge(AP, RP)), SP = sP.weight;
-      let GP = JP.nodeEdges(RP);
-      return GP && GP.forEach((sP => {
-        let GP = sP.v === RP,
-          lP = GP ? sP.w : sP.v;
-        if (lP !== AP) {
-          let AP = GP === fP,
-            wP = JP.edge(sP).weight;
-          if (SP += AP ? wP : -wP, function(PP, JP, RP) {
-              return PP.hasEdge(JP, RP)
-            }(PP, RP, lP)) {
-            let JP = PP.edge(RP, lP).cutvalue;
-            SP += AP ? -JP : JP
+    function jp(tt, pt, ht) {
+      let Lt = tt.node(ht).parent,
+        Rt = !0,
+        At = pt.edge(ht, Lt),
+        bt = 0;
+      At || (Rt = !1, At = pt.edge(Lt, ht)), bt = At.weight;
+      let Ut = pt.nodeEdges(ht);
+      return Ut && Ut.forEach((At => {
+        let Ut = At.v === ht,
+          Gt = Ut ? At.w : At.v;
+        if (Gt !== Lt) {
+          let Lt = Ut === Rt,
+            et = pt.edge(At).weight;
+          if (bt += Lt ? et : -et, function(tt, pt, ht) {
+              return tt.hasEdge(pt, ht)
+            }(tt, ht, Gt)) {
+            let pt = tt.edge(ht, Gt).cutvalue;
+            bt += Lt ? -pt : pt
           }
         }
-      })), SP
+      })), bt
     }
 
-    function iJ(PP, JP) {
-      arguments.length < 2 && (JP = PP.nodes()[0]), WJ(PP, {}, 1, JP)
+    function lp(tt, pt) {
+      arguments.length < 2 && (pt = tt.nodes()[0]), Xp(tt, {}, 1, pt)
     }
 
-    function WJ(PP, JP, RP, AP, fP) {
-      let sP = RP,
-        SP = PP.node(AP);
-      JP[AP] = !0;
-      let GP = PP.neighbors(AP);
-      return GP && GP.forEach((fP => {
-        Object.hasOwn(JP, fP) || (RP = WJ(PP, JP, RP, fP, AP))
-      })), SP.low = sP, SP.lim = RP++, fP ? SP.parent = fP : delete SP.parent, RP
+    function Xp(tt, pt, ht, Lt, Rt) {
+      let At = ht,
+        bt = tt.node(Lt);
+      pt[Lt] = !0;
+      let Ut = tt.neighbors(Lt);
+      return Ut && Ut.forEach((Rt => {
+        Object.hasOwn(pt, Rt) || (ht = Xp(tt, pt, ht, Rt, Lt))
+      })), bt.low = At, bt.lim = ht++, Rt ? bt.parent = Rt : delete bt.parent, ht
     }
 
-    function mJ(PP) {
-      return PP.edges().find((JP => PP.edge(JP).cutvalue < 0))
+    function sp(tt) {
+      return tt.edges().find((pt => tt.edge(pt).cutvalue < 0))
     }
 
-    function OJ(PP, JP, RP) {
-      let AP = RP.v,
-        fP = RP.w;
-      JP.hasEdge(AP, fP) || (AP = RP.w, fP = RP.v);
-      let sP = PP.node(AP),
-        SP = PP.node(fP),
-        GP = sP,
-        lP = !1;
-      return sP.lim > SP.lim && (GP = SP, lP = !0), JP.edges().filter((JP => lP === XJ(PP, PP.node(JP.v), GP) && lP !== XJ(PP, PP.node(JP.w), GP))).reduce(((PP, RP) => pJ(JP, RP) < pJ(JP, PP) ? RP : PP))
+    function dp(tt, pt, ht) {
+      let Lt = ht.v,
+        Rt = ht.w;
+      pt.hasEdge(Lt, Rt) || (Lt = ht.w, Rt = ht.v);
+      let At = tt.node(Lt),
+        bt = tt.node(Rt),
+        Ut = At,
+        Gt = !1;
+      return At.lim > bt.lim && (Ut = bt, Gt = !0), pt.edges().filter((pt => Gt === Pp(tt, tt.node(pt.v), Ut) && Gt !== Pp(tt, tt.node(pt.w), Ut))).reduce(((tt, ht) => ip(pt, ht) < ip(pt, tt) ? ht : tt))
     }
 
-    function rJ(PP, JP, RP, AP) {
-      let fP = RP.v,
-        sP = RP.w;
-      PP.removeEdge(fP, sP), PP.setEdge(AP.v, AP.w, {}), iJ(PP), aJ(PP, JP),
-        function(PP, JP) {
-          let RP = PP.nodes().find((JP => !PP.node(JP).parent));
-          if (!RP) return;
-          let AP = nJ(PP, [RP]);
-          AP = AP.slice(1), AP.forEach((RP => {
-            let AP = PP.node(RP).parent,
-              fP = JP.edge(RP, AP),
-              sP = !1;
-            fP || (fP = JP.edge(AP, RP), sP = !0), JP.node(RP).rank = JP.node(AP).rank + (sP ? fP.minlen : -fP.minlen)
+    function Wp(tt, pt, ht, Lt) {
+      let Rt = ht.v,
+        At = ht.w;
+      tt.removeEdge(Rt, At), tt.setEdge(Lt.v, Lt.w, {}), lp(tt), Cp(tt, pt),
+        function(tt, pt) {
+          let ht = tt.nodes().find((pt => !tt.node(pt).parent));
+          if (!ht) return;
+          let Lt = Yp(tt, [ht]);
+          Lt = Lt.slice(1), Lt.forEach((ht => {
+            let Lt = tt.node(ht).parent,
+              Rt = pt.edge(ht, Lt),
+              At = !1;
+            Rt || (Rt = pt.edge(Lt, ht), At = !0), pt.node(ht).rank = pt.node(Lt).rank + (At ? Rt.minlen : -Rt.minlen)
           }))
-        }(PP, JP)
+        }(tt, pt)
     }
 
-    function XJ(PP, JP, RP) {
-      return RP.low <= JP.lim && JP.lim <= RP.lim
+    function Pp(tt, pt, ht) {
+      return ht.low <= pt.lim && pt.lim <= ht.lim
     }
-    hJ.initLowLimValues = iJ, hJ.initCutValues = aJ, hJ.calcCutValue = YJ, hJ.leaveEdge = mJ, hJ.enterEdge = OJ, hJ.exchangeEdges = rJ;
-    var oJ = function(PP) {
-      let JP = PP.graph().ranker;
-      if ("function" == typeof JP) return JP(PP);
-      switch (JP) {
+    Mp.initLowLimValues = lp, Mp.initCutValues = Cp, Mp.calcCutValue = jp, Mp.leaveEdge = sp, Mp.enterEdge = dp, Mp.exchangeEdges = Wp;
+    var gp = function(tt) {
+      let pt = tt.graph().ranker;
+      if ("function" == typeof pt) return pt(tt);
+      switch (pt) {
         case "network-simplex":
         default:
-          cJ(PP);
+          np(tt);
           break;
         case "tight-tree":
-          ! function(PP) {
-            zJ(PP), xJ(PP)
-          }(PP);
+          ! function(tt) {
+            Kp(tt), qp(tt)
+          }(tt);
           break;
         case "longest-path":
-          NJ(PP);
+          Fp(tt);
         case "none":
       }
     };
-    var NJ = zJ;
+    var Fp = Kp;
 
-    function cJ(PP) {
-      TJ(PP)
+    function np(tt) {
+      Dp(tt)
     }
-    var FJ = function(PP) {
-      let JP = function(PP) {
-          let JP = {},
-            RP = 0;
+    var vp = function(tt) {
+      let pt = function(tt) {
+          let pt = {},
+            ht = 0;
 
-          function AP(fP) {
-            let sP = RP;
-            PP.children(fP).forEach(AP), JP[fP] = {
-              low: sP,
-              lim: RP++
+          function Lt(Rt) {
+            let At = ht;
+            tt.children(Rt).forEach(Lt), pt[Rt] = {
+              low: At,
+              lim: ht++
             }
           }
-          return PP.children(AJ).forEach(AP), JP
-        }(PP),
-        RP = PP.graph();
-      if (!Array.isArray(RP.dummyChains)) return;
-      RP.dummyChains.forEach((RP => {
-        let AP = PP.node(RP),
-          fP = AP.edgeObj,
-          sP = function(PP, JP, RP, AP) {
-            let fP, sP = [],
-              SP = [],
-              GP = Math.min(JP[RP].low, JP[AP].low),
-              lP = Math.max(JP[RP].lim, JP[AP].lim);
-            fP = RP;
+          return tt.children(Rp).forEach(Lt), pt
+        }(tt),
+        ht = tt.graph();
+      if (!Array.isArray(ht.dummyChains)) return;
+      ht.dummyChains.forEach((ht => {
+        let Lt = tt.node(ht),
+          Rt = Lt.edgeObj,
+          At = function(tt, pt, ht, Lt) {
+            let Rt, At = [],
+              bt = [],
+              Ut = Math.min(pt[ht].low, pt[Lt].low),
+              Gt = Math.max(pt[ht].lim, pt[Lt].lim);
+            Rt = ht;
             do {
-              fP = PP.parent(fP), sP.push(fP)
-            } while (fP && (JP[fP].low > GP || lP > JP[fP].lim));
-            let wP = fP,
-              IP = AP;
+              Rt = tt.parent(Rt), At.push(Rt)
+            } while (Rt && (pt[Rt].low > Ut || Gt > pt[Rt].lim));
+            let et = Rt,
+              kt = Lt;
             for (;
-              (IP = PP.parent(IP)) !== wP;) SP.push(IP);
+              (kt = tt.parent(kt)) !== et;) bt.push(kt);
             return {
-              path: sP.concat(SP.reverse()),
-              lca: wP
+              path: At.concat(bt.reverse()),
+              lca: et
             }
-          }(PP, JP, fP.v, fP.w),
-          SP = sP.path,
-          GP = sP.lca,
-          lP = 0,
-          wP = SP[lP],
-          IP = !0;
-        for (; RP !== fP.w;) {
-          if (AP = PP.node(RP), IP) {
+          }(tt, pt, Rt.v, Rt.w),
+          bt = At.path,
+          Ut = At.lca,
+          Gt = 0,
+          et = bt[Gt],
+          kt = !0;
+        for (; ht !== Rt.w;) {
+          if (Lt = tt.node(ht), kt) {
             for (;
-              (wP = SP[lP]) !== GP && PP.node(wP).maxRank < AP.rank;) lP++;
-            wP === GP && (IP = !1)
+              (et = bt[Gt]) !== Ut && tt.node(et).maxRank < Lt.rank;) Gt++;
+            et === Ut && (kt = !1)
           }
-          if (!IP) {
-            for (; lP < SP.length - 1 && PP.node(SP[lP + 1]).minRank <= AP.rank;) lP++;
-            wP = SP[lP]
+          if (!kt) {
+            for (; Gt < bt.length - 1 && tt.node(bt[Gt + 1]).minRank <= Lt.rank;) Gt++;
+            et = bt[Gt]
           }
-          void 0 !== wP && PP.setParent(RP, wP), RP = PP.successors(RP)[0]
+          void 0 !== et && tt.setParent(ht, et), ht = tt.successors(ht)[0]
         }
       }))
     };
 
-    function kJ(PP) {
-      let JP = dP(PP, "root", {}, "_root"),
-        RP = function(PP) {
-          let JP = {};
+    function Zp(tt) {
+      let pt = yt(tt, "root", {}, "_root"),
+        ht = function(tt) {
+          let pt = {};
 
-          function RP(AP, fP) {
-            let sP = PP.children(AP);
-            sP && sP.length && sP.forEach((PP => RP(PP, fP + 1))), JP[AP] = fP
+          function ht(Lt, Rt) {
+            let At = tt.children(Lt);
+            At && At.length && At.forEach((tt => ht(tt, Rt + 1))), pt[Lt] = Rt
           }
-          return PP.children(AJ).forEach((PP => RP(PP, 1))), JP
-        }(PP),
-        AP = Object.values(RP),
-        fP = UP(Math.max, AP) - 1,
-        sP = 2 * fP + 1;
-      PP.graph().nestingRoot = JP, PP.edges().forEach((JP => PP.edge(JP).minlen *= sP));
-      let SP = function(PP) {
-        return PP.edges().reduce(((JP, RP) => JP + PP.edge(RP).weight), 0)
-      }(PP) + 1;
-      PP.children(AJ).forEach((AP => {
-        qJ(PP, JP, sP, SP, fP, RP, AP)
-      })), PP.graph().nodeRankFactor = sP
+          return tt.children(Rp).forEach((tt => ht(tt, 1))), pt
+        }(tt),
+        Lt = Object.values(ht),
+        Rt = ct(Math.max, Lt) - 1,
+        At = 2 * Rt + 1;
+      tt.graph().nestingRoot = pt, tt.edges().forEach((pt => tt.edge(pt).minlen *= At));
+      let bt = function(tt) {
+        return tt.edges().reduce(((pt, ht) => pt + tt.edge(ht).weight), 0)
+      }(tt) + 1;
+      tt.children(Rp).forEach((Lt => {
+        yp(tt, pt, At, bt, Rt, ht, Lt)
+      })), tt.graph().nodeRankFactor = At
     }
 
-    function qJ(PP, JP, RP, AP, fP, sP, SP) {
-      var GP;
-      let lP = PP.children(SP);
-      if (!lP.length) return void(SP !== JP && PP.setEdge(JP, SP, {
+    function yp(tt, pt, ht, Lt, Rt, At, bt) {
+      var Ut;
+      let Gt = tt.children(bt);
+      if (!Gt.length) return void(bt !== pt && tt.setEdge(pt, bt, {
         weight: 0,
-        minlen: RP
+        minlen: ht
       }));
-      let wP = CP(PP, "_bt"),
-        IP = CP(PP, "_bb"),
-        gP = PP.node(SP);
-      PP.setParent(wP, SP), gP.borderTop = wP, PP.setParent(IP, SP), gP.borderBottom = IP, lP.forEach((GP => {
-        var lP;
-        qJ(PP, JP, RP, AP, fP, sP, GP);
-        let gP = PP.node(GP),
-          jP = gP.borderTop ? gP.borderTop : GP,
-          vP = gP.borderBottom ? gP.borderBottom : GP,
-          yP = gP.borderTop ? AP : 2 * AP,
-          zP = jP !== vP ? 1 : fP - (null != (lP = sP[SP]) ? lP : 0) + 1;
-        PP.setEdge(wP, jP, {
-          weight: yP,
-          minlen: zP,
+      let et = Ht(tt, "_bt"),
+        kt = Ht(tt, "_bb"),
+        mt = tt.node(bt);
+      tt.setParent(et, bt), mt.borderTop = et, tt.setParent(kt, bt), mt.borderBottom = kt, Gt.forEach((Ut => {
+        var Gt;
+        yp(tt, pt, ht, Lt, Rt, At, Ut);
+        let mt = tt.node(Ut),
+          Tt = mt.borderTop ? mt.borderTop : Ut,
+          Ot = mt.borderBottom ? mt.borderBottom : Ut,
+          rt = mt.borderTop ? Lt : 2 * Lt,
+          ft = Tt !== Ot ? 1 : Rt - (null != (Gt = At[bt]) ? Gt : 0) + 1;
+        tt.setEdge(et, Tt, {
+          weight: rt,
+          minlen: ft,
           nestingEdge: !0
-        }), PP.setEdge(vP, IP, {
-          weight: yP,
-          minlen: zP,
+        }), tt.setEdge(Ot, kt, {
+          weight: rt,
+          minlen: ft,
           nestingEdge: !0
         })
-      })), PP.parent(SP) || PP.setEdge(JP, wP, {
+      })), tt.parent(bt) || tt.setEdge(pt, et, {
         weight: 0,
-        minlen: fP + (null != (GP = sP[SP]) ? GP : 0)
+        minlen: Rt + (null != (Ut = At[bt]) ? Ut : 0)
       })
     }
-    var eJ = function(PP) {
-      PP.children(AJ).forEach((function JP(RP) {
-        let AP = PP.children(RP),
-          fP = PP.node(RP);
-        if (AP.length && AP.forEach(JP), fP && Object.hasOwn(fP, "minRank")) {
-          fP.borderLeft = [], fP.borderRight = [];
-          for (let JP = fP.minRank, AP = fP.maxRank + 1; JP < AP; ++JP) dJ(PP, "borderLeft", "_bl", RP, fP, JP), dJ(PP, "borderRight", "_br", RP, fP, JP)
+    var Np = function(tt) {
+      tt.children(Rp).forEach((function pt(ht) {
+        let Lt = tt.children(ht),
+          Rt = tt.node(ht);
+        if (Lt.length && Lt.forEach(pt), Rt && Object.hasOwn(Rt, "minRank")) {
+          Rt.borderLeft = [], Rt.borderRight = [];
+          for (let pt = Rt.minRank, Lt = Rt.maxRank + 1; pt < Lt; ++pt) wp(tt, "borderLeft", "_bl", ht, Rt, pt), wp(tt, "borderRight", "_br", ht, Rt, pt)
         }
       }))
     };
 
-    function dJ(PP, JP, RP, AP, fP, sP) {
-      let SP = {
+    function wp(tt, pt, ht, Lt, Rt, At) {
+      let bt = {
           width: 0,
           height: 0,
-          rank: sP,
-          borderType: JP
+          rank: At,
+          borderType: pt
         },
-        GP = fP[JP][sP - 1],
-        lP = dP(PP, "border", SP, RP);
-      fP[JP][sP] = lP, PP.setParent(lP, AP), GP && PP.setEdge(GP, lP, {
+        Ut = Rt[pt][At - 1],
+        Gt = yt(tt, "border", bt, ht);
+      Rt[pt][At] = Gt, tt.setParent(Gt, Lt), Ut && tt.setEdge(Ut, Gt, {
         weight: 1
       })
     }
 
-    function KJ(PP) {
-      var JP;
-      let RP = null == (JP = PP.graph().rankdir) ? void 0 : JP.toLowerCase();
-      ("bt" === RP || "rl" === RP) && function(PP) {
-        PP.nodes().forEach((JP => CJ(PP.node(JP)))), PP.edges().forEach((JP => {
-          var RP;
-          let AP = PP.edge(JP);
-          null == (RP = AP.points) || RP.forEach(CJ), Object.hasOwn(AP, "y") && CJ(AP)
+    function xp(tt) {
+      var pt;
+      let ht = null == (pt = tt.graph().rankdir) ? void 0 : pt.toLowerCase();
+      ("bt" === ht || "rl" === ht) && function(tt) {
+        tt.nodes().forEach((pt => cp(tt.node(pt)))), tt.edges().forEach((pt => {
+          var ht;
+          let Lt = tt.edge(pt);
+          null == (ht = Lt.points) || ht.forEach(cp), Object.hasOwn(Lt, "y") && cp(Lt)
         }))
-      }(PP), ("lr" === RP || "rl" === RP) && (function(PP) {
-        PP.nodes().forEach((JP => MJ(PP.node(JP)))), PP.edges().forEach((JP => {
-          var RP;
-          let AP = PP.edge(JP);
-          null == (RP = AP.points) || RP.forEach(MJ), Object.hasOwn(AP, "x") && MJ(AP)
+      }(tt), ("lr" === ht || "rl" === ht) && (function(tt) {
+        tt.nodes().forEach((pt => zp(tt.node(pt)))), tt.edges().forEach((pt => {
+          var ht;
+          let Lt = tt.edge(pt);
+          null == (ht = Lt.points) || ht.forEach(zp), Object.hasOwn(Lt, "x") && zp(Lt)
         }))
-      }(PP), BJ(PP))
+      }(tt), Hp(tt))
     }
 
-    function BJ(PP) {
-      PP.nodes().forEach((JP => QJ(PP.node(JP)))), PP.edges().forEach((JP => QJ(PP.edge(JP))))
+    function Hp(tt) {
+      tt.nodes().forEach((pt => Vp(tt.node(pt)))), tt.edges().forEach((pt => Vp(tt.edge(pt))))
     }
 
-    function QJ(PP) {
-      let JP = PP.width;
-      PP.width = PP.height, PP.height = JP
+    function Vp(tt) {
+      let pt = tt.width;
+      tt.width = tt.height, tt.height = pt
     }
 
-    function CJ(PP) {
-      PP.y = -PP.y
+    function cp(tt) {
+      tt.y = -tt.y
     }
 
-    function MJ(PP) {
-      let JP = PP.x;
-      PP.x = PP.y, PP.y = JP
+    function zp(tt) {
+      let pt = tt.x;
+      tt.x = tt.y, tt.y = pt
     }
 
-    function UJ(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        RP = {},
-        AP = PP.nodes().filter((JP => !PP.children(JP).length)),
-        fP = AP.map((JP => PP.node(JP).rank)),
-        sP = PJ(UP(Math.max, fP) + 1).map((() => []));
-      return AP.sort(((JP, RP) => PP.node(JP).rank - PP.node(RP).rank)).forEach((function AP(fP) {
-        if (RP[fP]) return;
-        RP[fP] = !0;
-        let SP = PP.node(fP);
-        sP[SP.rank].push(fP);
-        let GP = PP.successors(fP);
-        GP && [...GP].sort(((RP, AP) => function(RP, AP) {
-          let fP = PP.node(RP),
-            sP = PP.node(AP);
-          return fJ(JP, fP, sP)
-        }(RP, AP))).forEach(AP)
-      })), sP
+    function ap(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        ht = {},
+        Lt = tt.nodes().filter((pt => !tt.children(pt).length)),
+        Rt = Lt.map((pt => tt.node(pt).rank)),
+        At = pp(ct(Math.max, Rt) + 1).map((() => []));
+      return Lt.sort(((pt, ht) => tt.node(pt).rank - tt.node(ht).rank)).forEach((function Lt(Rt) {
+        if (ht[Rt]) return;
+        ht[Rt] = !0;
+        let bt = tt.node(Rt);
+        At[bt.rank].push(Rt);
+        let Ut = tt.successors(Rt);
+        Ut && [...Ut].sort(((ht, Lt) => function(ht, Lt) {
+          let Rt = tt.node(ht),
+            At = tt.node(Lt);
+          return Ap(pt, Rt, At)
+        }(ht, Lt))).forEach(Lt)
+      })), At
     }
 
-    function tJ(PP, JP) {
-      let RP = 0;
-      for (let AP = 1; AP < JP.length; ++AP) RP += bJ(PP, JP[AP - 1], JP[AP]);
-      return RP
+    function Ep(tt, pt) {
+      let ht = 0;
+      for (let Lt = 1; Lt < pt.length; ++Lt) ht += Sp(tt, pt[Lt - 1], pt[Lt]);
+      return ht
     }
 
-    function bJ(PP, JP, RP) {
-      let AP = function(PP, JP) {
-          return PP.reduce(((PP, RP, AP) => (PP[RP] = JP[AP], PP)), {})
-        }(RP, RP.map(((PP, JP) => JP))),
-        fP = JP.flatMap((JP => {
-          let RP = PP.outEdges(JP);
-          return RP ? RP.map((JP => ({
-            pos: AP[JP.w],
-            weight: PP.edge(JP).weight
-          }))).sort(((PP, JP) => PP.pos - JP.pos)) : []
+    function Sp(tt, pt, ht) {
+      let Lt = function(tt, pt) {
+          return tt.reduce(((tt, ht, Lt) => (tt[ht] = pt[Lt], tt)), {})
+        }(ht, ht.map(((tt, pt) => pt))),
+        Rt = pt.flatMap((pt => {
+          let ht = tt.outEdges(pt);
+          return ht ? ht.map((pt => ({
+            pos: Lt[pt.w],
+            weight: tt.edge(pt).weight
+          }))).sort(((tt, pt) => tt.pos - pt.pos)) : []
         })),
-        sP = 1;
-      for (; sP < RP.length;) sP <<= 1;
-      let SP = 2 * sP - 1;
-      sP -= 1;
-      let GP = new Array(SP).fill(0),
-        lP = 0;
-      return fP.forEach((PP => {
-        let JP = PP.pos + sP;
-        GP[JP] += PP.weight;
-        let RP = 0;
-        for (; JP > 0;) JP % 2 && (RP += GP[JP + 1]), JP = JP - 1 >> 1, GP[JP] += PP.weight;
-        lP += PP.weight * RP
-      })), lP
+        At = 1;
+      for (; At < ht.length;) At <<= 1;
+      let bt = 2 * At - 1;
+      At -= 1;
+      let Ut = new Array(bt).fill(0),
+        Gt = 0;
+      return Rt.forEach((tt => {
+        let pt = tt.pos + At;
+        Ut[pt] += tt.weight;
+        let ht = 0;
+        for (; pt > 0;) pt % 2 && (ht += Ut[pt + 1]), pt = pt - 1 >> 1, Ut[pt] += tt.weight;
+        Gt += tt.weight * ht
+      })), Gt
     }
 
-    function VJ(PP, JP) {
-      let RP = {};
-      return PP.forEach(((PP, JP) => {
-          let AP = {
+    function Jp(tt, pt) {
+      let ht = {};
+      return tt.forEach(((tt, pt) => {
+          let Lt = {
             indegree: 0,
             in: [],
             out: [],
-            vs: [PP.v],
-            i: JP
+            vs: [tt.v],
+            i: pt
           };
-          void 0 !== PP.barycenter && (AP.barycenter = PP.barycenter, AP.weight = PP.weight), RP[PP.v] = AP
-        })), JP.edges().forEach((PP => {
-          let JP = RP[PP.v],
-            AP = RP[PP.w];
-          void 0 !== JP && void 0 !== AP && (AP.indegree++, JP.out.push(AP))
+          void 0 !== tt.barycenter && (Lt.barycenter = tt.barycenter, Lt.weight = tt.weight), ht[tt.v] = Lt
+        })), pt.edges().forEach((tt => {
+          let pt = ht[tt.v],
+            Lt = ht[tt.w];
+          void 0 !== pt && void 0 !== Lt && (Lt.indegree++, pt.out.push(Lt))
         })),
-        function(PP) {
-          let JP = [];
+        function(tt) {
+          let pt = [];
 
-          function RP(PP) {
-            return JP => {
-              JP.merged || (void 0 === JP.barycenter || void 0 === PP.barycenter || JP.barycenter >= PP.barycenter) && function(PP, JP) {
-                let RP = 0,
-                  AP = 0;
-                PP.weight && (RP += PP.barycenter * PP.weight, AP += PP.weight), JP.weight && (RP += JP.barycenter * JP.weight, AP += JP.weight), PP.vs = JP.vs.concat(PP.vs), PP.barycenter = RP / AP, PP.weight = AP, PP.i = Math.min(JP.i, PP.i), JP.merged = !0
-              }(PP, JP)
+          function ht(tt) {
+            return pt => {
+              pt.merged || (void 0 === pt.barycenter || void 0 === tt.barycenter || pt.barycenter >= tt.barycenter) && function(tt, pt) {
+                let ht = 0,
+                  Lt = 0;
+                tt.weight && (ht += tt.barycenter * tt.weight, Lt += tt.weight), pt.weight && (ht += pt.barycenter * pt.weight, Lt += pt.weight), tt.vs = pt.vs.concat(tt.vs), tt.barycenter = ht / Lt, tt.weight = Lt, tt.i = Math.min(pt.i, tt.i), pt.merged = !0
+              }(tt, pt)
             }
           }
 
-          function AP(JP) {
-            return RP => {
-              RP.in.push(JP), 0 === --RP.indegree && PP.push(RP)
+          function Lt(pt) {
+            return ht => {
+              ht.in.push(pt), 0 === --ht.indegree && tt.push(ht)
             }
           }
-          for (; PP.length;) {
-            let fP = PP.pop();
-            JP.push(fP), fP.in.reverse().forEach(RP(fP)), fP.out.forEach(AP(fP))
+          for (; tt.length;) {
+            let Rt = tt.pop();
+            pt.push(Rt), Rt.in.reverse().forEach(ht(Rt)), Rt.out.forEach(Lt(Rt))
           }
-          return JP.filter((PP => !PP.merged)).map((PP => JJ(PP, ["vs", "i", "barycenter", "weight"])))
-        }(Object.values(RP).filter((PP => !PP.indegree)))
+          return pt.filter((tt => !tt.merged)).map((tt => hp(tt, ["vs", "i", "barycenter", "weight"])))
+        }(Object.values(ht).filter((tt => !tt.indegree)))
     }
 
-    function EJ(PP, JP, RP, AP, fP) {
-      let sP = {},
-        SP = null,
-        GP = null,
-        lP = fP;
-      "boolean" == typeof JP ? (lP = JP, sP = {}) : JP && (sP = JP, SP = null != RP ? RP : null, GP = null != AP ? AP : null);
-      let wP = function(PP, JP) {
-          let RP = {
+    function th(tt, pt, ht, Lt, Rt) {
+      let At = {},
+        bt = null,
+        Ut = null,
+        Gt = Rt;
+      "boolean" == typeof pt ? (Gt = pt, At = {}) : pt && (At = pt, bt = null != ht ? ht : null, Ut = null != Lt ? Lt : null);
+      let et = function(tt, pt) {
+          let ht = {
             lhs: [],
             rhs: []
           };
-          return PP.forEach((PP => {
-            JP(PP) ? RP.lhs.push(PP) : RP.rhs.push(PP)
-          })), RP
-        }(PP, (PP => Object.hasOwn(PP, "barycenter"))),
-        IP = wP.lhs,
-        gP = wP.rhs.sort(((PP, JP) => JP.i - PP.i)),
-        jP = [],
-        vP = 0,
-        yP = 0,
-        zP = 0;
-      IP.sort(function(PP, JP, RP) {
-        return (AP, fP) => {
-          if (AP.barycenter < fP.barycenter) return -1;
-          if (AP.barycenter > fP.barycenter) return 1;
-          if (PP && ("string" == typeof AP.vs[0] || "string" == typeof fP.vs[0])) {
-            let RP = PP.node(AP.vs[0]),
-              sP = PP.node(fP.vs[0]),
-              SP = fJ(JP, RP, sP);
-            if (0 !== SP) return SP
+          return tt.forEach((tt => {
+            pt(tt) ? ht.lhs.push(tt) : ht.rhs.push(tt)
+          })), ht
+        }(tt, (tt => Object.hasOwn(tt, "barycenter"))),
+        kt = et.lhs,
+        mt = et.rhs.sort(((tt, pt) => pt.i - tt.i)),
+        Tt = [],
+        Ot = 0,
+        rt = 0,
+        ft = 0;
+      kt.sort(function(tt, pt, ht) {
+        return (Lt, Rt) => {
+          if (Lt.barycenter < Rt.barycenter) return -1;
+          if (Lt.barycenter > Rt.barycenter) return 1;
+          if (tt && ("string" == typeof Lt.vs[0] || "string" == typeof Rt.vs[0])) {
+            let ht = tt.node(Lt.vs[0]),
+              At = tt.node(Rt.vs[0]),
+              bt = Ap(pt, ht, At);
+            if (0 !== bt) return bt
           }
-          return RP ? fP.i - AP.i : AP.i - fP.i
+          return ht ? Rt.i - Lt.i : Lt.i - Rt.i
         }
-      }(GP, SP, !!lP));
-      for (let [xP, LP] of Object.entries(sP)) {
-        let PP = IP.findIndex((PP => PP.vs[0] === xP));
-        IP.splice(PP + 1, 0, LP)
+      }(Ut, bt, !!Gt));
+      for (let [it, qt] of Object.entries(At)) {
+        let tt = kt.findIndex((tt => tt.vs[0] === it));
+        kt.splice(tt + 1, 0, qt)
       }
-      zP = uJ(jP, gP, zP), IP.forEach((PP => {
-        zP += PP.vs.length, jP.push(PP.vs), vP += PP.barycenter * PP.weight, yP += PP.weight, zP = uJ(jP, gP, zP)
+      ft = ph(Tt, mt, ft), kt.forEach((tt => {
+        ft += tt.vs.length, Tt.push(tt.vs), Ot += tt.barycenter * tt.weight, rt += tt.weight, ft = ph(Tt, mt, ft)
       }));
-      let pP = {
-        vs: jP.flat(1)
+      let Kt = {
+        vs: Tt.flat(1)
       };
-      return yP && (pP.barycenter = vP / yP, pP.weight = yP), pP
+      return rt && (Kt.barycenter = Ot / rt, Kt.weight = rt), Kt
     }
 
-    function uJ(PP, JP, RP) {
-      let AP;
-      for (; JP.length && (AP = JP[JP.length - 1]).i <= RP;) JP.pop(), PP.push(AP.vs), RP++;
-      return RP
+    function ph(tt, pt, ht) {
+      let Lt;
+      for (; pt.length && (Lt = pt[pt.length - 1]).i <= ht;) pt.pop(), tt.push(Lt.vs), ht++;
+      return ht
     }
 
-    function PR(PP, JP, RP, AP, fP) {
-      var sP, SP, GP, lP, wP, IP, gP, jP, vP, yP, zP;
-      let pP = null,
-        xP = fP;
-      "boolean" == typeof AP ? (xP = AP, pP = null) : void 0 !== AP && (pP = AP);
-      let LP = PP.children(JP),
-        HP = PP.node(JP),
-        ZP = HP ? HP.borderLeft : void 0,
-        nP = HP ? HP.borderRight : void 0,
-        DP = {};
-      ZP && (LP = LP.filter((PP => PP !== ZP && PP !== nP)));
-      let TP = function(PP) {
-        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((JP => {
-          let RP = PP.inEdges(JP);
-          if (!RP || !RP.length) return {
-            v: JP
+    function hh(tt, pt, ht, Lt, Rt) {
+      var At, bt, Ut, Gt, et, kt, mt, Tt, Ot, rt, ft;
+      let Kt = null,
+        it = Rt;
+      "boolean" == typeof Lt ? (it = Lt, Kt = null) : void 0 !== Lt && (Kt = Lt);
+      let qt = tt.children(pt),
+        ot = tt.node(pt),
+        It = ot ? ot.borderLeft : void 0,
+        Qt = ot ? ot.borderRight : void 0,
+        Yt = {};
+      It && (qt = qt.filter((tt => tt !== It && tt !== Qt)));
+      let Bt = function(tt) {
+        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((pt => {
+          let ht = tt.inEdges(pt);
+          if (!ht || !ht.length) return {
+            v: pt
           };
           {
-            let AP = RP.reduce(((JP, RP) => {
-              let AP = PP.edge(RP),
-                fP = PP.node(RP.v);
+            let Lt = ht.reduce(((pt, ht) => {
+              let Lt = tt.edge(ht),
+                Rt = tt.node(ht.v);
               return {
-                sum: JP.sum + AP.weight * fP.order,
-                weight: JP.weight + AP.weight
+                sum: pt.sum + Lt.weight * Rt.order,
+                weight: pt.weight + Lt.weight
               }
             }), {
               sum: 0,
               weight: 0
             });
             return {
-              v: JP,
-              barycenter: AP.sum / AP.weight,
-              weight: AP.weight
+              v: pt,
+              barycenter: Lt.sum / Lt.weight,
+              weight: Lt.weight
             }
           }
         }))
-      }(PP, LP);
-      TP.forEach((JP => {
-        if (PP.children(JP.v).length) {
+      }(tt, qt);
+      Bt.forEach((pt => {
+        if (tt.children(pt.v).length) {
           let {
-            result: AP
-          } = PR(PP, JP.v, RP, pP, xP);
-          DP[JP.v] = AP, Object.hasOwn(AP, "barycenter") && function(PP, JP) {
-            void 0 !== PP.barycenter ? (PP.barycenter = (PP.barycenter * PP.weight + JP.barycenter * JP.weight) / (PP.weight + JP.weight), PP.weight += JP.weight) : (PP.barycenter = JP.barycenter, PP.weight = JP.weight)
-          }(JP, AP)
+            result: Lt
+          } = hh(tt, pt.v, ht, Kt, it);
+          Yt[pt.v] = Lt, Object.hasOwn(Lt, "barycenter") && function(tt, pt) {
+            void 0 !== tt.barycenter ? (tt.barycenter = (tt.barycenter * tt.weight + pt.barycenter * pt.weight) / (tt.weight + pt.weight), tt.weight += pt.weight) : (tt.barycenter = pt.barycenter, tt.weight = pt.weight)
+          }(pt, Lt)
         }
       }));
-      let hP = VJ(TP, RP);
-      ! function(PP, JP) {
-        PP.forEach((PP => {
-          PP.vs = PP.vs.flatMap((PP => JP[PP] ? JP[PP].vs : PP))
+      let Dt = Jp(Bt, ht);
+      ! function(tt, pt) {
+        tt.forEach((tt => {
+          tt.vs = tt.vs.flatMap((tt => pt[tt] ? pt[tt].vs : tt))
         }))
-      }(hP, DP);
-      let aP = {},
-        YP = !1;
-      for (let WP = 0; WP < hP.length; WP++)
-        for (let JP = WP + 1; JP < hP.length; JP++)
-          if (hP[WP] && hP[JP] && null != (sP = hP[WP]) && sP.barycenter && null != (SP = hP[JP]) && SP.barycenter && (null == (GP = hP[WP]) ? void 0 : GP.barycenter) === hP[JP].barycenter) {
-            let RP = null != (wP = null == (lP = hP[WP]) ? void 0 : lP.vs[0]) ? wP : "",
-              AP = null != (gP = null == (IP = hP[JP]) ? void 0 : IP.vs[0]) ? gP : "",
-              fP = PP.node(RP),
-              sP = PP.node(AP);
-            if ("edge" === fP.dummy && "edge" === sP.dummy && (null == (jP = fP.edgeObj) ? void 0 : jP.v) === (null == (vP = sP.edgeObj) ? void 0 : vP.v) && (null == (yP = fP.edgeObj) ? void 0 : yP.w) === (null == (zP = sP.edgeObj) ? void 0 : zP.w)) {
-              if (fP.edgeLabel.reversed) {
-                aP[AP] = hP[WP], hP.splice(WP, 1), WP--;
+      }(Dt, Yt);
+      let Mt = {},
+        Ct = !1;
+      for (let lt = 0; lt < Dt.length; lt++)
+        for (let pt = lt + 1; pt < Dt.length; pt++)
+          if (Dt[lt] && Dt[pt] && null != (At = Dt[lt]) && At.barycenter && null != (bt = Dt[pt]) && bt.barycenter && (null == (Ut = Dt[lt]) ? void 0 : Ut.barycenter) === Dt[pt].barycenter) {
+            let ht = null != (et = null == (Gt = Dt[lt]) ? void 0 : Gt.vs[0]) ? et : "",
+              Lt = null != (mt = null == (kt = Dt[pt]) ? void 0 : kt.vs[0]) ? mt : "",
+              Rt = tt.node(ht),
+              At = tt.node(Lt);
+            if ("edge" === Rt.dummy && "edge" === At.dummy && (null == (Tt = Rt.edgeObj) ? void 0 : Tt.v) === (null == (Ot = At.edgeObj) ? void 0 : Ot.v) && (null == (rt = Rt.edgeObj) ? void 0 : rt.w) === (null == (ft = At.edgeObj) ? void 0 : ft.w)) {
+              if (Rt.edgeLabel.reversed) {
+                Mt[Lt] = Dt[lt], Dt.splice(lt, 1), lt--;
                 break
               }
-              aP[RP] = hP[JP], hP.splice(JP, 1), JP--
-            } else YP = !0
-          } let iP = EJ(hP, aP, pP, PP, xP);
-      if (ZP && nP) {
-        iP.vs = [ZP, iP.vs, nP].flat(1);
-        let JP = PP.predecessors(ZP);
-        if (JP && JP.length) {
-          let RP = PP.node(JP[0]),
-            AP = PP.predecessors(nP),
-            fP = PP.node(AP[0]);
-          Object.hasOwn(iP, "barycenter") || (iP.barycenter = 0, iP.weight = 0), iP.barycenter = (iP.barycenter * iP.weight + RP.order + fP.order) / (iP.weight + 2), iP.weight += 2
+              Mt[ht] = Dt[pt], Dt.splice(pt, 1), pt--
+            } else Ct = !0
+          } let jt = th(Dt, Mt, Kt, tt, it);
+      if (It && Qt) {
+        jt.vs = [It, jt.vs, Qt].flat(1);
+        let pt = tt.predecessors(It);
+        if (pt && pt.length) {
+          let ht = tt.node(pt[0]),
+            Lt = tt.predecessors(Qt),
+            Rt = tt.node(Lt[0]);
+          Object.hasOwn(jt, "barycenter") || (jt.barycenter = 0, jt.weight = 0), jt.barycenter = (jt.barycenter * jt.weight + ht.order + Rt.order) / (jt.weight + 2), jt.weight += 2
         }
       }
-      return Object.defineProperty(iP, "result", {
-        value: iP,
+      return Object.defineProperty(jt, "result", {
+        value: jt,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), Object.defineProperty(iP, "usedBias", {
-        value: YP,
+      }), Object.defineProperty(jt, "usedBias", {
+        value: Ct,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), iP
+      }), jt
     }
 
-    function JR(PP, JP, RP, AP) {
-      AP || (AP = PP.nodes());
-      let fP = function(PP) {
-          let JP;
-          for (; PP.hasNode(JP = uP("_root")););
-          return JP
-        }(PP),
-        sP = new eP({
+    function Lh(tt, pt, ht, Lt) {
+      Lt || (Lt = tt.nodes());
+      let Rt = function(tt) {
+          let pt;
+          for (; tt.hasNode(pt = tp("_root")););
+          return pt
+        }(tt),
+        At = new Zt({
           compound: !0
         }).setGraph({
-          root: fP
-        }).setDefaultNodeLabel((JP => PP.node(JP)));
-      return AP.forEach((AP => {
-        let SP = PP.node(AP),
-          GP = PP.parent(AP);
-        if (SP.rank === JP || SP.minRank <= JP && JP <= SP.maxRank) {
-          sP.setNode(AP), sP.setParent(AP, GP || fP);
-          let lP = PP[RP](AP);
-          lP && lP.forEach((JP => {
-            let RP = JP.v === AP ? JP.w : JP.v,
-              fP = sP.edge(RP, AP),
-              SP = void 0 !== fP ? fP.weight : 0;
-            sP.setEdge(RP, AP, {
-              weight: PP.edge(JP).weight + SP
+          root: Rt
+        }).setDefaultNodeLabel((pt => tt.node(pt)));
+      return Lt.forEach((Lt => {
+        let bt = tt.node(Lt),
+          Ut = tt.parent(Lt);
+        if (bt.rank === pt || bt.minRank <= pt && pt <= bt.maxRank) {
+          At.setNode(Lt), At.setParent(Lt, Ut || Rt);
+          let Gt = tt[ht](Lt);
+          Gt && Gt.forEach((pt => {
+            let ht = pt.v === Lt ? pt.w : pt.v,
+              Rt = At.edge(ht, Lt),
+              bt = void 0 !== Rt ? Rt.weight : 0;
+            At.setEdge(ht, Lt, {
+              weight: tt.edge(pt).weight + bt
             })
-          })), Object.hasOwn(SP, "minRank") && sP.setNode(AP, {
-            borderLeft: SP.borderLeft[JP],
-            borderRight: SP.borderRight[JP]
+          })), Object.hasOwn(bt, "minRank") && At.setNode(Lt, {
+            borderLeft: bt.borderLeft[pt],
+            borderRight: bt.borderRight[pt]
           })
         }
-      })), sP
+      })), At
     }
 
-    function RR(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      if ("function" == typeof JP.customOrder) return void JP.customOrder(PP, RR);
-      let AP = tP(PP),
-        fP = AR(PP, PJ(1, AP + 1), "inEdges"),
-        sP = AR(PP, PJ(AP - 1, -1, -1), "outEdges"),
-        SP = UJ(PP, RP);
-      if (sR(PP, SP), JP.disableOptimalOrderHeuristic) return;
-      let GP, lP = Number.POSITIVE_INFINITY,
-        wP = JP.constraints || [];
-      for (let IP = 0, gP = 0; gP < 4; ++IP, ++gP) {
-        fR(IP % 2 ? fP : sP, IP % 4 >= 2, wP, RP), SP = QP(PP);
-        let JP = tJ(PP, SP);
-        JP < lP ? (gP = 0, GP = Object.assign({}, SP), lP = JP) : JP === lP && (GP = structuredClone(SP))
+    function Rh(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      if ("function" == typeof pt.customOrder) return void pt.customOrder(tt, Rh);
+      let Lt = zt(tt),
+        Rt = Ah(tt, pp(1, Lt + 1), "inEdges"),
+        At = Ah(tt, pp(Lt - 1, -1, -1), "outEdges"),
+        bt = ap(tt, ht);
+      if (Uh(tt, bt), pt.disableOptimalOrderHeuristic) return;
+      let Ut, Gt = Number.POSITIVE_INFINITY,
+        et = pt.constraints || [];
+      for (let kt = 0, mt = 0; mt < 4; ++kt, ++mt) {
+        bh(kt % 2 ? Rt : At, kt % 4 >= 2, et, ht), bt = xt(tt);
+        let pt = Ep(tt, bt);
+        pt < Gt ? (mt = 0, Ut = Object.assign({}, bt), Gt = pt) : pt === Gt && (Ut = structuredClone(bt))
       }
-      sR(PP, GP)
+      Uh(tt, Ut)
     }
 
-    function AR(PP, JP, RP) {
-      let AP = new Map,
-        fP = (PP, JP) => {
-          AP.has(PP) || AP.set(PP, []), AP.get(PP).push(JP)
+    function Ah(tt, pt, ht) {
+      let Lt = new Map,
+        Rt = (tt, pt) => {
+          Lt.has(tt) || Lt.set(tt, []), Lt.get(tt).push(pt)
         };
-      for (let sP of PP.nodes()) {
-        let JP = PP.node(sP);
-        if ("number" == typeof JP.rank && fP(JP.rank, sP), "number" == typeof JP.minRank && "number" == typeof JP.maxRank)
-          for (let PP = JP.minRank; PP <= JP.maxRank; PP++) PP !== JP.rank && fP(PP, sP)
+      for (let At of tt.nodes()) {
+        let pt = tt.node(At);
+        if ("number" == typeof pt.rank && Rt(pt.rank, At), "number" == typeof pt.minRank && "number" == typeof pt.maxRank)
+          for (let tt = pt.minRank; tt <= pt.maxRank; tt++) tt !== pt.rank && Rt(tt, At)
       }
-      return JP.map((function(JP) {
-        return JR(PP, JP, RP, AP.get(JP) || [])
+      return pt.map((function(pt) {
+        return Lh(tt, pt, ht, Lt.get(pt) || [])
       }))
     }
 
-    function fR(PP, JP, RP, AP) {
-      let fP = !0,
-        sP = new eP;
-      PP.forEach((function(PP) {
-        RP.forEach((PP => sP.setEdge(PP.left, PP.right)));
-        let SP = PP.graph().root,
+    function bh(tt, pt, ht, Lt) {
+      let Rt = !0,
+        At = new Zt;
+      tt.forEach((function(tt) {
+        ht.forEach((tt => At.setEdge(tt.left, tt.right)));
+        let bt = tt.graph().root,
           {
-            result: GP,
-            usedBias: lP
-          } = PR(PP, SP, sP, AP, fP);
-        JP && lP && (fP = !fP), GP.vs.forEach(((JP, RP) => PP.node(JP).order = RP)),
-          function(PP, JP, RP) {
-            let AP, fP = {};
-            RP.forEach((RP => {
-              let sP, SP, GP = PP.parent(RP);
-              for (; GP;) {
-                if (sP = PP.parent(GP), sP ? (SP = fP[sP], fP[sP] = GP) : (SP = AP, AP = GP), SP && SP !== GP) return void JP.setEdge(SP, GP);
-                GP = sP
+            result: Ut,
+            usedBias: Gt
+          } = hh(tt, bt, At, Lt, Rt);
+        pt && Gt && (Rt = !Rt), Ut.vs.forEach(((pt, ht) => tt.node(pt).order = ht)),
+          function(tt, pt, ht) {
+            let Lt, Rt = {};
+            ht.forEach((ht => {
+              let At, bt, Ut = tt.parent(ht);
+              for (; Ut;) {
+                if (At = tt.parent(Ut), At ? (bt = Rt[At], Rt[At] = Ut) : (bt = Lt, Lt = Ut), bt && bt !== Ut) return void pt.setEdge(bt, Ut);
+                Ut = At
               }
             }))
-          }(PP, sP, GP.vs)
+          }(tt, At, Ut.vs)
       }))
     }
 
-    function sR(PP, JP) {
-      Object.values(JP).forEach((JP => JP.forEach(((JP, RP) => PP.node(JP).order = RP))))
+    function Uh(tt, pt) {
+      Object.values(pt).forEach((pt => pt.forEach(((pt, ht) => tt.node(pt).order = ht))))
     }
 
-    function SR(PP, JP, RP) {
-      if (JP > RP) {
-        let PP = JP;
-        JP = RP, RP = PP
+    function Gh(tt, pt, ht) {
+      if (pt > ht) {
+        let tt = pt;
+        pt = ht, ht = tt
       }
-      let AP = PP[JP];
-      AP || (PP[JP] = AP = {}), AP[RP] = !0
+      let Lt = tt[pt];
+      Lt || (tt[pt] = Lt = {}), Lt[ht] = !0
     }
 
-    function GR(PP, JP, RP) {
-      if (JP > RP) {
-        let PP = JP;
-        JP = RP, RP = PP
+    function eh(tt, pt, ht) {
+      if (pt > ht) {
+        let tt = pt;
+        pt = ht, ht = tt
       }
-      let AP = PP[JP];
-      return void 0 !== AP && Object.hasOwn(AP, RP)
+      let Lt = tt[pt];
+      return void 0 !== Lt && Object.hasOwn(Lt, ht)
     }
 
-    function lR(PP, JP, RP, AP) {
-      let fP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        sP = {},
-        SP = function(PP, JP, RP, AP) {
-          let fP = new eP,
-            sP = PP.graph(),
-            SP = function(PP, JP, RP) {
-              return (AP, fP, sP) => {
-                let SP, GP = AP.node(fP),
-                  lP = AP.node(sP),
-                  wP = 0;
-                if (wP += GP.width / 2, Object.hasOwn(GP, "labelpos")) switch (GP.labelpos.toLowerCase()) {
+    function kh(tt, pt, ht, Lt) {
+      let Rt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        At = {},
+        bt = function(tt, pt, ht, Lt) {
+          let Rt = new Zt,
+            At = tt.graph(),
+            bt = function(tt, pt, ht) {
+              return (Lt, Rt, At) => {
+                let bt, Ut = Lt.node(Rt),
+                  Gt = Lt.node(At),
+                  et = 0;
+                if (et += Ut.width / 2, Object.hasOwn(Ut, "labelpos")) switch (Ut.labelpos.toLowerCase()) {
                   case "l":
-                    SP = -GP.width / 2;
+                    bt = -Ut.width / 2;
                     break;
                   case "r":
-                    SP = GP.width / 2
+                    bt = Ut.width / 2
                 }
-                if (SP && (wP += RP ? SP : -SP), SP = void 0, wP += (GP.dummy ? JP : PP) / 2, wP += (lP.dummy ? JP : PP) / 2, wP += lP.width / 2, Object.hasOwn(lP, "labelpos")) switch (lP.labelpos.toLowerCase()) {
+                if (bt && (et += ht ? bt : -bt), bt = void 0, et += (Ut.dummy ? pt : tt) / 2, et += (Gt.dummy ? pt : tt) / 2, et += Gt.width / 2, Object.hasOwn(Gt, "labelpos")) switch (Gt.labelpos.toLowerCase()) {
                   case "l":
-                    SP = lP.width / 2;
+                    bt = Gt.width / 2;
                     break;
                   case "r":
-                    SP = -lP.width / 2
+                    bt = -Gt.width / 2
                 }
-                return SP && (wP += RP ? SP : -SP), wP
+                return bt && (et += ht ? bt : -bt), et
               }
-            }(sP.nodesep, sP.edgesep, AP);
-          return JP.forEach((JP => {
-            let AP;
-            JP.forEach((JP => {
-              let sP = RP[JP];
-              if (void 0 !== sP) {
-                if (fP.setNode(sP), void 0 !== AP) {
-                  let GP = RP[AP];
-                  if (void 0 !== GP) {
-                    let RP = fP.edge(GP, sP);
-                    fP.setEdge(GP, sP, Math.max(SP(PP, JP, AP), RP || 0))
+            }(At.nodesep, At.edgesep, Lt);
+          return pt.forEach((pt => {
+            let Lt;
+            pt.forEach((pt => {
+              let At = ht[pt];
+              if (void 0 !== At) {
+                if (Rt.setNode(At), void 0 !== Lt) {
+                  let Ut = ht[Lt];
+                  if (void 0 !== Ut) {
+                    let ht = Rt.edge(Ut, At);
+                    Rt.setEdge(Ut, At, Math.max(bt(tt, pt, Lt), ht || 0))
                   }
                 }
-                AP = JP
+                Lt = pt
               }
             }))
-          })), fP
-        }(PP, JP, RP, fP),
-        GP = fP ? "borderLeft" : "borderRight";
+          })), Rt
+        }(tt, pt, ht, Rt),
+        Ut = Rt ? "borderLeft" : "borderRight";
 
-      function lP(PP, JP) {
-        let RP = SP.nodes().slice(),
-          AP = {},
-          fP = RP.pop();
-        for (; fP;) {
-          if (AP[fP]) PP(fP);
+      function Gt(tt, pt) {
+        let ht = bt.nodes().slice(),
+          Lt = {},
+          Rt = ht.pop();
+        for (; Rt;) {
+          if (Lt[Rt]) tt(Rt);
           else {
-            AP[fP] = !0, RP.push(fP);
-            for (let PP of JP(fP)) RP.push(PP)
+            Lt[Rt] = !0, ht.push(Rt);
+            for (let tt of pt(Rt)) ht.push(tt)
           }
-          fP = RP.pop()
+          Rt = ht.pop()
         }
       }
-      return lP((function(PP) {
-        let JP = SP.inEdges(PP);
-        sP[PP] = JP ? JP.reduce(((PP, JP) => {
-          var RP;
-          let AP = null != (RP = sP[JP.v]) ? RP : 0,
-            fP = SP.edge(JP);
-          return Math.max(PP, AP + (void 0 !== fP ? fP : 0))
+      return Gt((function(tt) {
+        let pt = bt.inEdges(tt);
+        At[tt] = pt ? pt.reduce(((tt, pt) => {
+          var ht;
+          let Lt = null != (ht = At[pt.v]) ? ht : 0,
+            Rt = bt.edge(pt);
+          return Math.max(tt, Lt + (void 0 !== Rt ? Rt : 0))
         }), 0) : 0
-      }), (function(PP) {
-        return SP.predecessors(PP) || []
-      })), lP((function(JP) {
-        let RP = SP.outEdges(JP),
-          AP = Number.POSITIVE_INFINITY;
-        RP && (AP = RP.reduce(((PP, JP) => {
-          let RP = sP[JP.w],
-            AP = SP.edge(JP);
-          return Math.min(PP, (void 0 !== RP ? RP : 0) - (void 0 !== AP ? AP : 0))
+      }), (function(tt) {
+        return bt.predecessors(tt) || []
+      })), Gt((function(pt) {
+        let ht = bt.outEdges(pt),
+          Lt = Number.POSITIVE_INFINITY;
+        ht && (Lt = ht.reduce(((tt, pt) => {
+          let ht = At[pt.w],
+            Lt = bt.edge(pt);
+          return Math.min(tt, (void 0 !== ht ? ht : 0) - (void 0 !== Lt ? Lt : 0))
         }), Number.POSITIVE_INFINITY));
-        let fP = PP.node(JP);
-        AP !== Number.POSITIVE_INFINITY && fP.borderType !== GP && (sP[JP] = Math.max(void 0 !== sP[JP] ? sP[JP] : 0, AP))
-      }), (function(PP) {
-        return SP.successors(PP) || []
-      })), Object.keys(AP).forEach((PP => {
-        var JP;
-        let AP = RP[PP];
-        void 0 !== AP && (sP[PP] = null != (JP = sP[AP]) ? JP : 0)
-      })), sP
+        let Rt = tt.node(pt);
+        Lt !== Number.POSITIVE_INFINITY && Rt.borderType !== Ut && (At[pt] = Math.max(void 0 !== At[pt] ? At[pt] : 0, Lt))
+      }), (function(tt) {
+        return bt.successors(tt) || []
+      })), Object.keys(Lt).forEach((tt => {
+        var pt;
+        let Lt = ht[tt];
+        void 0 !== Lt && (At[tt] = null != (pt = At[Lt]) ? pt : 0)
+      })), At
     }
 
-    function wR(PP, JP) {
-      let RP, AP = QP(PP),
-        fP = Object.assign(function(PP, JP) {
-          let RP = {};
-          return JP.length && JP.reduce((function(JP, AP) {
-            let fP = 0,
-              sP = 0,
-              SP = JP.length,
-              GP = AP[AP.length - 1];
-            return AP.forEach(((JP, lP) => {
-              let wP = function(PP, JP) {
-                  if (PP.node(JP).dummy) {
-                    let RP = PP.predecessors(JP);
-                    if (RP) return RP.find((JP => PP.node(JP).dummy))
+    function mh(tt, pt) {
+      let ht, Lt = xt(tt),
+        Rt = Object.assign(function(tt, pt) {
+          let ht = {};
+          return pt.length && pt.reduce((function(pt, Lt) {
+            let Rt = 0,
+              At = 0,
+              bt = pt.length,
+              Ut = Lt[Lt.length - 1];
+            return Lt.forEach(((pt, Gt) => {
+              let et = function(tt, pt) {
+                  if (tt.node(pt).dummy) {
+                    let ht = tt.predecessors(pt);
+                    if (ht) return ht.find((pt => tt.node(pt).dummy))
                   }
-                }(PP, JP),
-                IP = wP ? PP.node(wP).order : SP;
-              (wP || JP === GP) && (AP.slice(sP, lP + 1).forEach((JP => {
-                let AP = PP.predecessors(JP);
-                AP && AP.forEach((AP => {
-                  let sP = PP.node(AP),
-                    SP = sP.order;
-                  (SP < fP || IP < SP) && (!sP.dummy || !PP.node(JP).dummy) && SR(RP, AP, JP)
+                }(tt, pt),
+                kt = et ? tt.node(et).order : bt;
+              (et || pt === Ut) && (Lt.slice(At, Gt + 1).forEach((pt => {
+                let Lt = tt.predecessors(pt);
+                Lt && Lt.forEach((Lt => {
+                  let At = tt.node(Lt),
+                    bt = At.order;
+                  (bt < Rt || kt < bt) && (!At.dummy || !tt.node(pt).dummy) && Gh(ht, Lt, pt)
                 }))
-              })), sP = lP + 1, fP = IP)
-            })), AP
-          })), RP
-        }(PP, AP), function(PP, JP) {
-          let RP = {};
+              })), At = Gt + 1, Rt = kt)
+            })), Lt
+          })), ht
+        }(tt, Lt), function(tt, pt) {
+          let ht = {};
 
-          function AP(JP, AP, fP, sP, SP) {
-            PJ(AP, fP).forEach((AP => {
-              let fP = JP[AP];
-              if (void 0 !== fP && PP.node(fP).dummy) {
-                let JP = PP.predecessors(fP);
-                JP && JP.forEach((JP => {
-                  if (void 0 === JP) return;
-                  let AP = PP.node(JP);
-                  AP.dummy && (AP.order < sP || AP.order > SP) && SR(RP, JP, fP)
+          function Lt(pt, Lt, Rt, At, bt) {
+            pp(Lt, Rt).forEach((Lt => {
+              let Rt = pt[Lt];
+              if (void 0 !== Rt && tt.node(Rt).dummy) {
+                let pt = tt.predecessors(Rt);
+                pt && pt.forEach((pt => {
+                  if (void 0 === pt) return;
+                  let Lt = tt.node(pt);
+                  Lt.dummy && (Lt.order < At || Lt.order > bt) && Gh(ht, pt, Rt)
                 }))
               }
             }))
           }
-          return JP.length && JP.reduce((function(JP, RP) {
-            let fP = -1,
-              sP = -1,
-              SP = 0;
-            return RP.forEach(((GP, lP) => {
-              if ("border" === PP.node(GP).dummy) {
-                let JP = PP.predecessors(GP);
-                if (JP && JP.length) {
-                  let GP = JP[0];
-                  if (void 0 === GP) return;
-                  sP = PP.node(GP).order, AP(RP, SP, lP, fP, sP), SP = lP, fP = sP
+          return pt.length && pt.reduce((function(pt, ht) {
+            let Rt = -1,
+              At = -1,
+              bt = 0;
+            return ht.forEach(((Ut, Gt) => {
+              if ("border" === tt.node(Ut).dummy) {
+                let pt = tt.predecessors(Ut);
+                if (pt && pt.length) {
+                  let Ut = pt[0];
+                  if (void 0 === Ut) return;
+                  At = tt.node(Ut).order, Lt(ht, bt, Gt, Rt, At), bt = Gt, Rt = At
                 }
               }
-              AP(RP, SP, RP.length, sP, JP.length)
-            })), RP
-          })), RP
-        }(PP, AP)),
-        sP = {};
-      ["u", "d"].forEach((SP => {
-        RP = "u" === SP ? AP : Object.values(AP).reverse(), ["l", "r"].forEach((AP => {
-          "r" === AP && (RP = RP.map((PP => Object.values(PP).reverse())));
-          let GP = function(PP, JP, RP, AP, fP) {
-              let sP = {},
-                SP = {},
-                GP = {};
-              return JP.forEach((PP => {
-                PP.forEach(((PP, JP) => {
-                  sP[PP] = PP, SP[PP] = PP, GP[PP] = JP
+              Lt(ht, bt, ht.length, At, pt.length)
+            })), ht
+          })), ht
+        }(tt, Lt)),
+        At = {};
+      ["u", "d"].forEach((bt => {
+        ht = "u" === bt ? Lt : Object.values(Lt).reverse(), ["l", "r"].forEach((Lt => {
+          "r" === Lt && (ht = ht.map((tt => Object.values(tt).reverse())));
+          let Ut = function(tt, pt, ht, Lt, Rt) {
+              let At = {},
+                bt = {},
+                Ut = {};
+              return pt.forEach((tt => {
+                tt.forEach(((tt, pt) => {
+                  At[tt] = tt, bt[tt] = tt, Ut[tt] = pt
                 }))
-              })), JP.forEach((JP => {
-                let lP = -1,
-                  wP = -1,
-                  IP = !1,
-                  gP = JP,
-                  jP = JP.findIndex((JP => (null == fP ? void 0 : fP.includes(JP)) || IR(JP, PP, fP)));
-                jP > 0 && (gP = [JP[jP], ...JP.slice(0, jP), ...JP.slice(jP + 1)], IP = !0), gP.forEach((JP => {
-                  var gP;
-                  let jP = AP(JP);
-                  if (jP && jP.length) {
-                    null != fP && fP.includes(JP) && (jP = jP.filter((JP => IR(JP, PP, fP))));
-                    let AP = jP.sort(((PP, JP) => {
-                        let RP = GP[PP],
-                          AP = GP[JP];
-                        return (void 0 !== RP ? RP : 0) - (void 0 !== AP ? AP : 0)
+              })), pt.forEach((pt => {
+                let Gt = -1,
+                  et = -1,
+                  kt = !1,
+                  mt = pt,
+                  Tt = pt.findIndex((pt => (null == Rt ? void 0 : Rt.includes(pt)) || Th(pt, tt, Rt)));
+                Tt > 0 && (mt = [pt[Tt], ...pt.slice(0, Tt), ...pt.slice(Tt + 1)], kt = !0), mt.forEach((pt => {
+                  var mt;
+                  let Tt = Lt(pt);
+                  if (Tt && Tt.length) {
+                    null != Rt && Rt.includes(pt) && (Tt = Tt.filter((pt => Th(pt, tt, Rt))));
+                    let Lt = Tt.sort(((tt, pt) => {
+                        let ht = Ut[tt],
+                          Lt = Ut[pt];
+                        return (void 0 !== ht ? ht : 0) - (void 0 !== Lt ? Lt : 0)
                       })),
-                      vP = (AP.length - 1) / 2;
-                    for (let PP = Math.floor(vP), fP = Math.ceil(vP); PP <= fP; ++PP) {
-                      let fP = AP[PP];
-                      if (void 0 === fP) continue;
-                      let jP = GP[fP];
-                      if (void 0 !== jP && SP[JP] === JP && lP < jP && GP[fP] !== wP && !GR(RP, JP, fP)) {
-                        let PP = sP[fP];
-                        void 0 !== PP && (SP[fP] = JP, SP[JP] = sP[JP] = PP, lP = jP, IP && (lP = -1, wP = null != (gP = GP[fP]) ? gP : -1, IP = !1))
+                      Ot = (Lt.length - 1) / 2;
+                    for (let tt = Math.floor(Ot), Rt = Math.ceil(Ot); tt <= Rt; ++tt) {
+                      let Rt = Lt[tt];
+                      if (void 0 === Rt) continue;
+                      let Tt = Ut[Rt];
+                      if (void 0 !== Tt && bt[pt] === pt && Gt < Tt && Ut[Rt] !== et && !eh(ht, pt, Rt)) {
+                        let tt = At[Rt];
+                        void 0 !== tt && (bt[Rt] = pt, bt[pt] = At[pt] = tt, Gt = Tt, kt && (Gt = -1, et = null != (mt = Ut[Rt]) ? mt : -1, kt = !1))
                       }
                     }
                   }
                 }))
               })), {
-                root: sP,
-                align: SP
+                root: At,
+                align: bt
               }
-            }(PP, RP, fP, (JP => ("u" === SP ? PP.predecessors(JP) : PP.successors(JP)) || []), JP),
-            lP = lR(PP, RP, GP.root, GP.align, "r" === AP);
-          "r" === AP && (lP = RJ(lP, (PP => -PP))), sP[SP + AP] = lP
+            }(tt, ht, Rt, (pt => ("u" === bt ? tt.predecessors(pt) : tt.successors(pt)) || []), pt),
+            Gt = kh(tt, ht, Ut.root, Ut.align, "r" === Lt);
+          "r" === Lt && (Gt = Lp(Gt, (tt => -tt))), At[bt + Lt] = Gt
         }))
       }));
-      let SP = function(PP, JP) {
-        return Object.values(JP).reduce(((JP, RP) => {
-          let AP = Number.NEGATIVE_INFINITY,
-            fP = Number.POSITIVE_INFINITY;
-          Object.entries(RP).forEach((JP => {
-            let [RP, sP] = JP, SP = function(PP, JP) {
-              return PP.node(JP).width
-            }(PP, RP) / 2;
-            AP = Math.max(sP + SP, AP), fP = Math.min(sP - SP, fP)
+      let bt = function(tt, pt) {
+        return Object.values(pt).reduce(((pt, ht) => {
+          let Lt = Number.NEGATIVE_INFINITY,
+            Rt = Number.POSITIVE_INFINITY;
+          Object.entries(ht).forEach((pt => {
+            let [ht, At] = pt, bt = function(tt, pt) {
+              return tt.node(pt).width
+            }(tt, ht) / 2;
+            Lt = Math.max(At + bt, Lt), Rt = Math.min(At - bt, Rt)
           }));
-          let sP = AP - fP;
-          return sP < JP[0] && (JP = [sP, RP]), JP
+          let At = Lt - Rt;
+          return At < pt[0] && (pt = [At, ht]), pt
         }), [Number.POSITIVE_INFINITY, null])[1]
-      }(PP, sP);
-      return function(PP, JP) {
-          let RP = Object.values(JP),
-            AP = UP(Math.min, RP),
-            fP = UP(Math.max, RP);
-          ["u", "d"].forEach((RP => {
-            ["l", "r"].forEach((sP => {
-              let SP = RP + sP,
-                GP = PP[SP];
-              if (!GP || GP === JP) return;
-              let lP = Object.values(GP),
-                wP = AP - UP(Math.min, lP);
-              "l" !== sP && (wP = fP - UP(Math.max, lP)), wP && (PP[SP] = RJ(GP, (PP => PP + wP)))
+      }(tt, At);
+      return function(tt, pt) {
+          let ht = Object.values(pt),
+            Lt = ct(Math.min, ht),
+            Rt = ct(Math.max, ht);
+          ["u", "d"].forEach((ht => {
+            ["l", "r"].forEach((At => {
+              let bt = ht + At,
+                Ut = tt[bt];
+              if (!Ut || Ut === pt) return;
+              let Gt = Object.values(Ut),
+                et = Lt - ct(Math.min, Gt);
+              "l" !== At && (et = Rt - ct(Math.max, Gt)), et && (tt[bt] = Lp(Ut, (tt => tt + et)))
             }))
           }))
-        }(sP, SP),
-        function(PP) {
-          let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
-            RP = PP.ul;
-          return RP ? RJ(RP, ((RP, AP) => {
-            var fP, sP;
-            if (JP) {
-              let RP = JP.toLowerCase(),
-                fP = PP[RP];
-              if (fP && void 0 !== fP[AP]) return fP[AP]
+        }(At, bt),
+        function(tt) {
+          let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
+            ht = tt.ul;
+          return ht ? Lp(ht, ((ht, Lt) => {
+            var Rt, At;
+            if (pt) {
+              let ht = pt.toLowerCase(),
+                Rt = tt[ht];
+              if (Rt && void 0 !== Rt[Lt]) return Rt[Lt]
             }
-            let SP = Object.values(PP).map((PP => {
-              let JP = PP[AP];
-              return void 0 !== JP ? JP : 0
-            })).sort(((PP, JP) => PP - JP));
-            return ((null != (fP = SP[1]) ? fP : 0) + (null != (sP = SP[2]) ? sP : 0)) / 2
+            let bt = Object.values(tt).map((tt => {
+              let pt = tt[Lt];
+              return void 0 !== pt ? pt : 0
+            })).sort(((tt, pt) => tt - pt));
+            return ((null != (Rt = bt[1]) ? Rt : 0) + (null != (At = bt[2]) ? At : 0)) / 2
           })) : {}
-        }(sP, PP.graph().align)
+        }(At, tt.graph().align)
     }
 
-    function IR(PP, JP, RP) {
-      var AP;
-      if (!RP) return !1;
-      let fP = null == (AP = JP.node(PP)) ? void 0 : AP.edgeObj;
-      if (!fP || JP.node(PP).edgeLabel.reversed) return !1;
-      let sP = RP.indexOf(null == fP ? void 0 : fP.v),
-        SP = RP.indexOf(null == fP ? void 0 : fP.w);
-      return -1 !== sP && -1 !== SP && sP === (SP + 1) % RP.length || sP === (SP - 1) % RP.length
+    function Th(tt, pt, ht) {
+      var Lt;
+      if (!ht) return !1;
+      let Rt = null == (Lt = pt.node(tt)) ? void 0 : Lt.edgeObj;
+      if (!Rt || pt.node(tt).edgeLabel.reversed) return !1;
+      let At = ht.indexOf(null == Rt ? void 0 : Rt.v),
+        bt = ht.indexOf(null == Rt ? void 0 : Rt.w);
+      return -1 !== At && -1 !== bt && At === (bt + 1) % ht.length || At === (bt - 1) % ht.length
     }
 
-    function gR(PP, JP) {
-      (function(PP) {
-        let JP = QP(PP),
-          RP = PP.graph(),
-          AP = RP.ranksep,
-          fP = RP.rankalign,
-          sP = 0;
-        JP.forEach((JP => {
-          let RP = JP.reduce(((JP, RP) => {
-            var AP;
-            let fP = null != (AP = PP.node(RP).height) ? AP : 0;
-            return JP > fP ? JP : fP
+    function Oh(tt, pt) {
+      (function(tt) {
+        let pt = xt(tt),
+          ht = tt.graph(),
+          Lt = ht.ranksep,
+          Rt = ht.rankalign,
+          At = 0;
+        pt.forEach((pt => {
+          let ht = pt.reduce(((pt, ht) => {
+            var Lt;
+            let Rt = null != (Lt = tt.node(ht).height) ? Lt : 0;
+            return pt > Rt ? pt : Rt
           }), 0);
-          JP.forEach((JP => {
-            let AP = PP.node(JP);
-            AP.y = "top" === fP ? sP + AP.height / 2 : "bottom" === fP ? sP + RP - AP.height / 2 : sP + RP / 2
-          })), sP += RP + AP
+          pt.forEach((pt => {
+            let Lt = tt.node(pt);
+            Lt.y = "top" === Rt ? At + Lt.height / 2 : "bottom" === Rt ? At + ht - Lt.height / 2 : At + ht / 2
+          })), At += ht + Lt
         }))
-      })(PP = KP(PP)), Object.entries(wR(PP, JP)).forEach((JP => {
-        let [RP, AP] = JP;
-        return PP.node(RP).x = AP
+      })(tt = Nt(tt)), Object.entries(mh(tt, pt)).forEach((pt => {
+        let [ht, Lt] = pt;
+        return tt.node(ht).x = Lt
       }))
     }
-    var jR = new WeakMap;
+    var rh = new WeakMap;
 
-    function vR(PP) {
-      return zR(PP, VP, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), PP
+    function fh(tt) {
+      return ih(tt, St, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), tt
     }
 
-    function yR(PP, JP, RP) {
-      let AP = JP;
-      for (; void 0 !== AP;) {
-        let JP = PP.parent(AP);
-        if (JP === RP) return AP;
-        AP = JP
+    function Kh(tt, pt, ht) {
+      let Lt = pt;
+      for (; void 0 !== Lt;) {
+        let pt = tt.parent(Lt);
+        if (pt === ht) return Lt;
+        Lt = pt
       }
     }
 
-    function zR(PP, JP, RP) {
-      var AP;
-      let fP = PP.nodes().filter((JP => PP.children(JP).length)),
-        sP = {};
-      fP.forEach((AP => {
-        let fP = PP.node(AP);
-        if (fP && fP.rankdir) {
-          let SP = new eP({
+    function ih(tt, pt, ht) {
+      var Lt;
+      let Rt = tt.nodes().filter((pt => tt.children(pt).length)),
+        At = {};
+      Rt.forEach((Lt => {
+        let Rt = tt.node(Lt);
+        if (Rt && Rt.rankdir) {
+          let bt = new Zt({
             multigraph: !0,
             compound: !0
           });
-          SP.setGraph({
-            rankdir: fP.rankdir
+          bt.setGraph({
+            rankdir: Rt.rankdir
           });
-          let GP = PP.children(AP);
-          GP.forEach((JP => {
-            let RP = {
-              ...PP.node(JP)
+          let Ut = tt.children(Lt);
+          Ut.forEach((pt => {
+            let ht = {
+              ...tt.node(pt)
             };
-            SP.setNode(JP, RP);
-            let fP = PP.parent(JP);
-            fP && fP !== AP && GP.includes(fP) && SP.setParent(JP, fP)
+            bt.setNode(pt, ht);
+            let Rt = tt.parent(pt);
+            Rt && Rt !== Lt && Ut.includes(Rt) && bt.setParent(pt, Rt)
           }));
-          let lP = new Set;
-          PP.edges().forEach((JP => {
-            let RP = yR(PP, JP.v, AP),
-              fP = yR(PP, JP.w, AP);
-            if (RP && fP && RP !== fP) {
-              let AP = `${RP}\0${fP}`;
-              lP.has(AP) || (lP.add(AP), SP.setEdge(RP, fP, {
-                ...PP.edge(JP)
+          let Gt = new Set;
+          tt.edges().forEach((pt => {
+            let ht = Kh(tt, pt.v, Lt),
+              Rt = Kh(tt, pt.w, Lt);
+            if (ht && Rt && ht !== Rt) {
+              let Lt = `${ht}\0${Rt}`;
+              Gt.has(Lt) || (Gt.add(Lt), bt.setEdge(ht, Rt, {
+                ...tt.edge(pt)
               }))
             }
-          })), zR(SP, JP, RP);
-          let wP = YR(SP);
-          pR(wP, JP, RP, null), xR(SP, wP);
-          let IP = 1 / 0,
-            gP = 1 / 0,
-            jP = -1 / 0,
-            vP = -1 / 0;
-          SP.nodes().forEach((PP => {
-            if (PP === AP) return;
-            let JP = SP.node(PP);
-            JP && "number" == typeof JP.x && "number" == typeof JP.y && "number" == typeof JP.width && "number" == typeof JP.height && (IP = Math.min(IP, JP.x - JP.width / 2), jP = Math.max(jP, JP.x + JP.width / 2), gP = Math.min(gP, JP.y - JP.height / 2), vP = Math.max(vP, JP.y + JP.height / 2))
-          })), (!isFinite(IP) || !isFinite(gP) || !isFinite(jP) || !isFinite(vP)) && (IP = gP = 0, jP = vP = 0);
-          let yP = jP - IP,
-            zP = vP - gP;
-          sP[AP] = {
-            minX: IP,
-            cA: gP,
-            maxX: jP,
-            FA: vP,
-            width: yP,
-            height: zP,
-            offsetX: IP,
-            offsetY: gP
-          }, fP._dagreClusterSubgraph = SP
+          })), ih(bt, pt, ht);
+          let et = lh(bt);
+          qh(et, pt, ht, null), oh(bt, et);
+          let kt = 1 / 0,
+            mt = 1 / 0,
+            Tt = -1 / 0,
+            Ot = -1 / 0;
+          bt.nodes().forEach((tt => {
+            if (tt === Lt) return;
+            let pt = bt.node(tt);
+            pt && "number" == typeof pt.x && "number" == typeof pt.y && "number" == typeof pt.width && "number" == typeof pt.height && (kt = Math.min(kt, pt.x - pt.width / 2), Tt = Math.max(Tt, pt.x + pt.width / 2), mt = Math.min(mt, pt.y - pt.height / 2), Ot = Math.max(Ot, pt.y + pt.height / 2))
+          })), (!isFinite(kt) || !isFinite(mt) || !isFinite(Tt) || !isFinite(Ot)) && (kt = mt = 0, Tt = Ot = 0);
+          let rt = Tt - kt,
+            ft = Ot - mt;
+          At[Lt] = {
+            minX: kt,
+            Kp: mt,
+            maxX: Tt,
+            qp: Ot,
+            width: rt,
+            height: ft,
+            offsetX: kt,
+            offsetY: mt
+          }, Rt._dagreClusterSubgraph = bt
         }
       }));
-      let SP = [],
-        GP = new Map;
-      fP.forEach((JP => {
-        let RP = PP.node(JP);
-        RP && RP.rankdir && sP[JP] && GP.set(JP, (PP.children(JP) || []).filter((PP => PP !== JP)))
+      let bt = [],
+        Ut = new Map;
+      Rt.forEach((pt => {
+        let ht = tt.node(pt);
+        ht && ht.rankdir && At[pt] && Ut.set(pt, (tt.children(pt) || []).filter((tt => tt !== pt)))
       }));
-      let lP = new Set([...GP.values()].flat()),
-        wP = new Map;
-      GP.forEach(((JP, RP) => {
-        lP.has(RP) || wP.set(RP, (JP => {
-          let RP = [],
-            AP = (PP.children(JP) || []).filter((PP => PP !== JP));
-          for (; AP.length > 0;) {
-            let JP = AP.shift();
-            RP.push(JP), (PP.children(JP) || []).filter((PP => PP !== JP)).forEach((PP => AP.push(PP)))
+      let Gt = new Set([...Ut.values()].flat()),
+        et = new Map;
+      Ut.forEach(((pt, ht) => {
+        Gt.has(ht) || et.set(ht, (pt => {
+          let ht = [],
+            Lt = (tt.children(pt) || []).filter((tt => tt !== pt));
+          for (; Lt.length > 0;) {
+            let pt = Lt.shift();
+            ht.push(pt), (tt.children(pt) || []).filter((tt => tt !== pt)).forEach((tt => Lt.push(tt)))
           }
-          return RP
-        })(RP))
+          return ht
+        })(ht))
       }));
-      let IP = new Set([...wP.values()].flat()),
-        gP = PP => {
-          for (let [JP, RP] of wP)
-            if (RP.includes(PP)) return JP;
-          return PP
+      let kt = new Set([...et.values()].flat()),
+        mt = tt => {
+          for (let [pt, ht] of et)
+            if (ht.includes(tt)) return pt;
+          return tt
         },
-        jP = [];
-      PP.edges().forEach((JP => {
-        (IP.has(JP.v) || IP.has(JP.w)) && jP.push({
-          edge: JP,
-          label: PP.edge(JP)
+        Tt = [];
+      tt.edges().forEach((pt => {
+        (kt.has(pt.v) || kt.has(pt.w)) && Tt.push({
+          edge: pt,
+          label: tt.edge(pt)
         })
       }));
-      let vP = new Map;
-      IP.forEach((JP => {
-        let RP = PP.parent(JP);
-        vP.set(JP, "string" == typeof RP ? RP : void 0)
-      })), wP.forEach(((JP, RP) => {
-        let AP = PP.node(RP),
-          fP = [];
-        JP.forEach((JP => {
-          let RP = PP.node(JP);
-          RP && (fP.push({
-            id: JP,
-            node: RP,
-            parent: vP.get(JP)
-          }), PP.removeNode(JP))
+      let Ot = new Map;
+      kt.forEach((pt => {
+        let ht = tt.parent(pt);
+        Ot.set(pt, "string" == typeof ht ? ht : void 0)
+      })), et.forEach(((pt, ht) => {
+        let Lt = tt.node(ht),
+          Rt = [];
+        pt.forEach((pt => {
+          let ht = tt.node(pt);
+          ht && (Rt.push({
+            id: pt,
+            node: ht,
+            parent: Ot.get(pt)
+          }), tt.removeNode(pt))
         }));
-        let GP = jP.filter((PP => {
+        let Ut = Tt.filter((tt => {
             let {
-              edge: RP
-            } = PP;
-            return JP.includes(RP.v) || JP.includes(RP.w)
+              edge: ht
+            } = tt;
+            return pt.includes(ht.v) || pt.includes(ht.w)
           })),
-          lP = sP[RP];
-        AP && (SP.push({
-          clusterId: RP,
-          subgraph: AP._dagreClusterSubgraph,
-          bounds: lP,
-          children: JP,
-          removedNodes: fP,
-          removedEdges: GP
-        }), AP.width = lP.width, AP.height = lP.height)
+          Gt = At[ht];
+        Lt && (bt.push({
+          clusterId: ht,
+          subgraph: Lt._dagreClusterSubgraph,
+          bounds: Gt,
+          children: pt,
+          removedNodes: Rt,
+          removedEdges: Ut
+        }), Lt.width = Gt.width, Lt.height = Gt.height)
       }));
-      let yP = new Set;
-      jP.forEach((JP => {
+      let rt = new Set;
+      Tt.forEach((pt => {
         let {
-          edge: RP,
-          label: AP
-        } = JP, fP = gP(RP.v), sP = gP(RP.w);
-        if (fP !== sP && PP.hasNode(fP) && PP.hasNode(sP)) {
-          let JP = `${fP}\0${sP}`;
-          yP.has(JP) || (yP.add(JP), PP.setEdge(fP, sP, {
-            ...AP,
+          edge: ht,
+          label: Lt
+        } = pt, Rt = mt(ht.v), At = mt(ht.w);
+        if (Rt !== At && tt.hasNode(Rt) && tt.hasNode(At)) {
+          let pt = `${Rt}\0${At}`;
+          rt.has(pt) || (rt.add(pt), tt.setEdge(Rt, At, {
+            ...Lt,
             width: 0,
             height: 0
           }))
         }
       }));
-      let zP = YR(PP),
-        pP = pR(zP, JP, RP, null != (AP = jR.get(PP)) ? AP : null);
-      jR.set(PP, pP), xR(PP, zP), yP.forEach((JP => {
-        let RP = JP.indexOf("\0"),
-          AP = JP.slice(0, RP),
-          fP = JP.slice(RP + 1);
-        PP.hasEdge(AP, fP) && PP.removeEdge(AP, fP)
-      })), SP.forEach((JP => {
+      let ft = lh(tt),
+        Kt = qh(ft, pt, ht, null != (Lt = rh.get(tt)) ? Lt : null);
+      rh.set(tt, Kt), oh(tt, ft), rt.forEach((pt => {
+        let ht = pt.indexOf("\0"),
+          Lt = pt.slice(0, ht),
+          Rt = pt.slice(ht + 1);
+        tt.hasEdge(Lt, Rt) && tt.removeEdge(Lt, Rt)
+      })), bt.forEach((pt => {
         let {
-          clusterId: RP,
-          subgraph: AP,
-          bounds: fP,
-          removedNodes: sP,
-          removedEdges: SP
-        } = JP;
-        var GP, lP;
-        let wP = PP.node(RP),
-          IP = null != (GP = null == wP ? void 0 : wP.x) ? GP : 0,
-          gP = null != (lP = null == wP ? void 0 : wP.y) ? lP : 0,
-          jP = (fP.minX + fP.maxX) / 2,
-          vP = (fP.cA + fP.FA) / 2;
-        sP.forEach((JP => {
+          clusterId: ht,
+          subgraph: Lt,
+          bounds: Rt,
+          removedNodes: At,
+          removedEdges: bt
+        } = pt;
+        var Ut, Gt;
+        let et = tt.node(ht),
+          kt = null != (Ut = null == et ? void 0 : et.x) ? Ut : 0,
+          mt = null != (Gt = null == et ? void 0 : et.y) ? Gt : 0,
+          Tt = (Rt.minX + Rt.maxX) / 2,
+          Ot = (Rt.Kp + Rt.qp) / 2;
+        At.forEach((pt => {
           let {
-            id: RP,
-            node: AP,
-            parent: fP
-          } = JP;
-          PP.setNode(RP, AP), void 0 !== fP && PP.setParent(RP, fP)
-        })), SP.forEach((JP => {
+            id: ht,
+            node: Lt,
+            parent: Rt
+          } = pt;
+          tt.setNode(ht, Lt), void 0 !== Rt && tt.setParent(ht, Rt)
+        })), bt.forEach((pt => {
           let {
-            edge: RP,
-            label: AP
-          } = JP;
-          PP.setEdge(RP, AP)
-        })), AP.nodes().forEach((JP => {
-          if (JP === RP) return;
-          let fP = AP.node(JP),
-            sP = PP.node(JP);
-          sP && fP && "number" == typeof fP.x && "number" == typeof fP.y && (sP.x = IP + (fP.x - jP), sP.y = gP + (fP.y - vP))
-        })), delete wP._dagreClusterSubgraph
-      })), fP.forEach((JP => {
-        var RP, AP;
-        let fP = PP.node(JP),
-          SP = sP[JP];
-        if (fP && fP.rankdir && fP._dagreClusterSubgraph && SP) {
-          let sP = fP._dagreClusterSubgraph,
-            GP = null != (RP = fP.x) ? RP : 0,
-            lP = null != (AP = fP.y) ? AP : 0,
-            wP = (SP.minX + SP.maxX) / 2,
-            IP = (SP.cA + SP.FA) / 2;
-          sP.nodes().forEach((RP => {
-            if (RP === JP) return;
-            let AP = sP.node(RP),
-              fP = PP.node(RP);
-            if (fP && AP && "number" == typeof AP.x && "number" == typeof AP.y) {
-              let PP = AP.x - wP,
-                JP = AP.y - IP;
-              fP.x = GP + PP, fP.y = lP + JP
+            edge: ht,
+            label: Lt
+          } = pt;
+          tt.setEdge(ht, Lt)
+        })), Lt.nodes().forEach((pt => {
+          if (pt === ht) return;
+          let Rt = Lt.node(pt),
+            At = tt.node(pt);
+          At && Rt && "number" == typeof Rt.x && "number" == typeof Rt.y && (At.x = kt + (Rt.x - Tt), At.y = mt + (Rt.y - Ot))
+        })), delete et._dagreClusterSubgraph
+      })), Rt.forEach((pt => {
+        var ht, Lt;
+        let Rt = tt.node(pt),
+          bt = At[pt];
+        if (Rt && Rt.rankdir && Rt._dagreClusterSubgraph && bt) {
+          let At = Rt._dagreClusterSubgraph,
+            Ut = null != (ht = Rt.x) ? ht : 0,
+            Gt = null != (Lt = Rt.y) ? Lt : 0,
+            et = (bt.minX + bt.maxX) / 2,
+            kt = (bt.Kp + bt.qp) / 2;
+          At.nodes().forEach((ht => {
+            if (ht === pt) return;
+            let Lt = At.node(ht),
+              Rt = tt.node(ht);
+            if (Rt && Lt && "number" == typeof Lt.x && "number" == typeof Lt.y) {
+              let tt = Lt.x - et,
+                pt = Lt.y - kt;
+              Rt.x = Ut + tt, Rt.y = Gt + pt
             }
-          })), delete fP._dagreClusterSubgraph
+          })), delete Rt._dagreClusterSubgraph
         }
       }))
     }
 
-    function pR(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      var fP, sP;
-      let SP = !1 !== (null == RP ? void 0 : RP.useDynamic),
-        GP = SP && null != (fP = null == AP ? void 0 : AP.graph) ? fP : null,
-        lP = SP && null != (sP = null == AP ? void 0 : AP.rawNodes) ? sP : null;
-      JP("    makeSpaceForEdgeLabels", (() => function(PP) {
-        let JP = PP.graph();
-        JP.ranksep /= 2, PP.edges().forEach((RP => {
-          var AP;
-          let fP = PP.edge(RP);
-          fP.minlen *= 2, "c" !== (null != (AP = fP.labelpos) ? AP : "r").toLowerCase() && ("TB" === JP.rankdir || "BT" === JP.rankdir ? fP.width += fP.labeloffset : fP.height += fP.labeloffset)
+    function qh(tt, pt, ht) {
+      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      var Rt, At;
+      let bt = !1 !== (null == ht ? void 0 : ht.useDynamic),
+        Ut = bt && null != (Rt = null == Lt ? void 0 : Lt.graph) ? Rt : null,
+        Gt = bt && null != (At = null == Lt ? void 0 : Lt.rawNodes) ? At : null;
+      pt("    makeSpaceForEdgeLabels", (() => function(tt) {
+        let pt = tt.graph();
+        pt.ranksep /= 2, tt.edges().forEach((ht => {
+          var Lt;
+          let Rt = tt.edge(ht);
+          Rt.minlen *= 2, "c" !== (null != (Lt = Rt.labelpos) ? Lt : "r").toLowerCase() && ("TB" === pt.rankdir || "BT" === pt.rankdir ? Rt.width += Rt.labeloffset : Rt.height += Rt.labeloffset)
         }))
-      }(PP))), JP("    removeSelfEdges", (() => function(PP) {
-        PP.edges().forEach((JP => {
-          if (JP.v === JP.w) {
-            let RP = PP.node(JP.v);
-            RP.selfEdges || (RP.selfEdges = []), RP.selfEdges.push({
-              e: JP,
-              label: PP.edge(JP)
-            }), PP.removeEdge(JP)
+      }(tt))), pt("    removeSelfEdges", (() => function(tt) {
+        tt.edges().forEach((pt => {
+          if (pt.v === pt.w) {
+            let ht = tt.node(pt.v);
+            ht.selfEdges || (ht.selfEdges = []), ht.selfEdges.push({
+              e: pt,
+              label: tt.edge(pt)
+            }), tt.removeEdge(pt)
           }
         }))
-      }(PP))), JP("    acyclic", (() => vJ(PP, GP))), JP("    nestingGraph.run", (() => kJ(PP))), JP("    rank", (() => oJ(KP(PP)))), JP("    injectEdgeLabelProxies", (() => function(PP) {
-        PP.edges().forEach((JP => {
-          let RP = PP.edge(JP);
-          if (RP.width && RP.height) {
-            let RP = PP.node(JP.v),
-              AP = {
-                rank: (PP.node(JP.w).rank - RP.rank) / 2 + RP.rank,
-                e: JP
+      }(tt))), pt("    acyclic", (() => rp(tt, Ut))), pt("    nestingGraph.run", (() => Zp(tt))), pt("    rank", (() => gp(Nt(tt)))), pt("    injectEdgeLabelProxies", (() => function(tt) {
+        tt.edges().forEach((pt => {
+          let ht = tt.edge(pt);
+          if (ht.width && ht.height) {
+            let ht = tt.node(pt.v),
+              Lt = {
+                rank: (tt.node(pt.w).rank - ht.rank) / 2 + ht.rank,
+                e: pt
               };
-            dP(PP, "edge-proxy", AP, "_ep")
+            yt(tt, "edge-proxy", Lt, "_ep")
           }
         }))
-      }(PP))), JP("    removeEmptyRanks", (() => function(PP) {
-        let JP = PP.nodes().map((JP => PP.node(JP).rank)).filter((PP => void 0 !== PP)),
-          RP = UP(Math.min, JP),
-          AP = [];
-        PP.nodes().forEach((JP => {
-          let fP = PP.node(JP).rank - RP;
-          AP[fP] || (AP[fP] = []), AP[fP].push(JP)
+      }(tt))), pt("    removeEmptyRanks", (() => function(tt) {
+        let pt = tt.nodes().map((pt => tt.node(pt).rank)).filter((tt => void 0 !== tt)),
+          ht = ct(Math.min, pt),
+          Lt = [];
+        tt.nodes().forEach((pt => {
+          let Rt = tt.node(pt).rank - ht;
+          Lt[Rt] || (Lt[Rt] = []), Lt[Rt].push(pt)
         }));
-        let fP = 0,
-          sP = PP.graph().nodeRankFactor;
-        Array.from(AP).forEach(((JP, RP) => {
-          void 0 === JP && RP % sP !== 0 ? --fP : void 0 !== JP && fP && JP.forEach((JP => PP.node(JP).rank += fP))
+        let Rt = 0,
+          At = tt.graph().nodeRankFactor;
+        Array.from(Lt).forEach(((pt, ht) => {
+          void 0 === pt && ht % At !== 0 ? --Rt : void 0 !== pt && Rt && pt.forEach((pt => tt.node(pt).rank += Rt))
         }))
-      }(PP))), JP("    nestingGraph.cleanup", (() => function(PP) {
-        let JP = PP.graph();
-        PP.removeNode(JP.nestingRoot), delete JP.nestingRoot, PP.edges().forEach((JP => {
-          PP.edge(JP).nestingEdge && PP.removeEdge(JP)
+      }(tt))), pt("    nestingGraph.cleanup", (() => function(tt) {
+        let pt = tt.graph();
+        tt.removeNode(pt.nestingRoot), delete pt.nestingRoot, tt.edges().forEach((pt => {
+          tt.edge(pt).nestingEdge && tt.removeEdge(pt)
         }))
-      }(PP))), JP("    normalizeRanks", (() => function(PP) {
-        let JP = PP.nodes().map((JP => {
-            let RP = PP.node(JP).rank;
-            return void 0 === RP ? Number.MAX_VALUE : RP
+      }(tt))), pt("    normalizeRanks", (() => function(tt) {
+        let pt = tt.nodes().map((pt => {
+            let ht = tt.node(pt).rank;
+            return void 0 === ht ? Number.MAX_VALUE : ht
           })),
-          RP = UP(Math.min, JP);
-        PP.nodes().forEach((JP => {
-          let AP = PP.node(JP);
-          Object.hasOwn(AP, "rank") && (AP.rank -= RP)
+          ht = ct(Math.min, pt);
+        tt.nodes().forEach((pt => {
+          let Lt = tt.node(pt);
+          Object.hasOwn(Lt, "rank") && (Lt.rank -= ht)
         }))
-      }(PP))), JP("    assignRankMinMax", (() => function(PP) {
-        let JP = 0;
-        PP.nodes().forEach((RP => {
-          let AP = PP.node(RP);
-          AP.borderTop && (AP.minRank = PP.node(AP.borderTop).rank, AP.maxRank = PP.node(AP.borderBottom).rank, JP = Math.max(JP, AP.maxRank))
-        })), PP.graph().maxRank = JP
-      }(PP))), JP("    removeEdgeLabelProxies", (() => function(PP) {
-        PP.nodes().forEach((JP => {
-          let RP = PP.node(JP);
-          if ("edge-proxy" === RP.dummy) {
-            let AP = RP;
-            PP.edge(AP.e).labelRank = RP.rank, PP.removeNode(JP)
+      }(tt))), pt("    assignRankMinMax", (() => function(tt) {
+        let pt = 0;
+        tt.nodes().forEach((ht => {
+          let Lt = tt.node(ht);
+          Lt.borderTop && (Lt.minRank = tt.node(Lt.borderTop).rank, Lt.maxRank = tt.node(Lt.borderBottom).rank, pt = Math.max(pt, Lt.maxRank))
+        })), tt.graph().maxRank = pt
+      }(tt))), pt("    removeEdgeLabelProxies", (() => function(tt) {
+        tt.nodes().forEach((pt => {
+          let ht = tt.node(pt);
+          if ("edge-proxy" === ht.dummy) {
+            let Lt = ht;
+            tt.edge(Lt.e).labelRank = ht.rank, tt.removeNode(pt)
           }
         }))
-      }(PP))), JP("    normalize.run", (() => yJ(PP))), JP("    parentDummyChains", (() => FJ(PP))), JP("    addBorderSegments", (() => eJ(PP))), JP("    order", (() => RR(PP, RP, lP))), JP("    insertSelfEdges", (() => function(PP) {
-        QP(PP).forEach((JP => {
-          let RP = 0;
-          JP.forEach(((JP, AP) => {
-            let fP = PP.node(JP);
-            "number" != typeof fP.rank && (fP.rank = 0), fP.order = AP + RP, (fP.selfEdges || []).forEach((JP => {
-              dP(PP, "selfedge", {
-                width: JP.label.width,
-                height: JP.label.height,
-                rank: fP.rank,
-                order: AP + ++RP,
-                e: JP.e,
-                edgeLabel: JP.label
-              }, "_se"), (!Array.isArray(JP.label.points) || 7 !== JP.label.points.length) && (JP.label.points = [{
+      }(tt))), pt("    normalize.run", (() => fp(tt))), pt("    parentDummyChains", (() => vp(tt))), pt("    addBorderSegments", (() => Np(tt))), pt("    order", (() => Rh(tt, ht, Gt))), pt("    insertSelfEdges", (() => function(tt) {
+        xt(tt).forEach((pt => {
+          let ht = 0;
+          pt.forEach(((pt, Lt) => {
+            let Rt = tt.node(pt);
+            "number" != typeof Rt.rank && (Rt.rank = 0), Rt.order = Lt + ht, (Rt.selfEdges || []).forEach((pt => {
+              yt(tt, "selfedge", {
+                width: pt.label.width,
+                height: pt.label.height,
+                rank: Rt.rank,
+                order: Lt + ++ht,
+                e: pt.e,
+                edgeLabel: pt.label
+              }, "_se"), (!Array.isArray(pt.label.points) || 7 !== pt.label.points.length) && (pt.label.points = [{
                 x: 0,
                 y: -10
               }, {
@@ -2328,199 +2328,199 @@ export const modules = {
                 x: 0,
                 y: 0
               }])
-            })), delete fP.selfEdges
+            })), delete Rt.selfEdges
           }))
         }))
-      }(PP))), JP("    adjustCoordinateSystem", (() => function(PP) {
-        var JP;
-        let RP = null == (JP = PP.graph().rankdir) ? void 0 : JP.toLowerCase();
-        ("lr" === RP || "rl" === RP) && BJ(PP)
-      }(PP))), JP("    position", (() => gR(PP, RP.corePath))), JP("    positionSelfEdges", (() => function(PP) {
-        PP.nodes().forEach((JP => {
-          let RP = PP.node(JP),
-            AP = PP => "number" == typeof PP && isFinite(PP);
-          if ("selfedge" === RP.dummy) {
-            let fP = RP,
-              sP = PP.node(fP.e.v),
-              SP = AP(null == sP ? void 0 : sP.x) ? sP.x : 0,
-              GP = AP(null == sP ? void 0 : sP.y) ? sP.y : 0,
-              lP = AP(null == sP ? void 0 : sP.width) ? sP.width : 0,
-              wP = AP(null == sP ? void 0 : sP.height) ? sP.height : 0,
-              IP = AP(RP.x) ? RP.x : SP,
-              gP = AP(RP.y) ? RP.y : GP,
-              jP = lP / 2,
-              vP = wP / 2;
-            fP.edgeLabel.points = [{
-              x: IP + jP,
-              y: gP - vP
+      }(tt))), pt("    adjustCoordinateSystem", (() => function(tt) {
+        var pt;
+        let ht = null == (pt = tt.graph().rankdir) ? void 0 : pt.toLowerCase();
+        ("lr" === ht || "rl" === ht) && Hp(tt)
+      }(tt))), pt("    position", (() => Oh(tt, ht.corePath))), pt("    positionSelfEdges", (() => function(tt) {
+        tt.nodes().forEach((pt => {
+          let ht = tt.node(pt),
+            Lt = tt => "number" == typeof tt && isFinite(tt);
+          if ("selfedge" === ht.dummy) {
+            let Rt = ht,
+              At = tt.node(Rt.e.v),
+              bt = Lt(null == At ? void 0 : At.x) ? At.x : 0,
+              Ut = Lt(null == At ? void 0 : At.y) ? At.y : 0,
+              Gt = Lt(null == At ? void 0 : At.width) ? At.width : 0,
+              et = Lt(null == At ? void 0 : At.height) ? At.height : 0,
+              kt = Lt(ht.x) ? ht.x : bt,
+              mt = Lt(ht.y) ? ht.y : Ut,
+              Tt = Gt / 2,
+              Ot = et / 2;
+            Rt.edgeLabel.points = [{
+              x: kt + Tt,
+              y: mt - Ot
             }, {
-              x: IP + jP,
-              y: gP - vP
+              x: kt + Tt,
+              y: mt - Ot
             }, {
-              x: IP,
-              y: gP
+              x: kt,
+              y: mt
             }, {
-              x: IP - jP,
-              y: gP + vP
+              x: kt - Tt,
+              y: mt + Ot
             }, {
-              x: IP - jP,
-              y: gP + vP
+              x: kt - Tt,
+              y: mt + Ot
             }, {
-              x: IP,
-              y: gP
+              x: kt,
+              y: mt
             }, {
-              x: IP,
-              y: gP
-            }], fP.edgeLabel.x = IP, fP.edgeLabel.y = gP, PP.setEdge(fP.e, fP.edgeLabel), PP.removeNode(JP)
-          } else RP && Array.isArray(RP.selfEdges) && RP.selfEdges.forEach((PP => {
-            if (!Array.isArray(PP.label.points) || 7 !== PP.label.points.length) {
-              let JP = AP(RP.x) ? RP.x : 0,
-                fP = AP(RP.y) ? RP.y : 0,
-                sP = (AP(RP.width) ? RP.width : 0) / 2,
-                SP = (AP(RP.height) ? RP.height : 0) / 2;
-              PP.label.points = [{
-                x: JP + sP,
-                y: fP - SP
+              x: kt,
+              y: mt
+            }], Rt.edgeLabel.x = kt, Rt.edgeLabel.y = mt, tt.setEdge(Rt.e, Rt.edgeLabel), tt.removeNode(pt)
+          } else ht && Array.isArray(ht.selfEdges) && ht.selfEdges.forEach((tt => {
+            if (!Array.isArray(tt.label.points) || 7 !== tt.label.points.length) {
+              let pt = Lt(ht.x) ? ht.x : 0,
+                Rt = Lt(ht.y) ? ht.y : 0,
+                At = (Lt(ht.width) ? ht.width : 0) / 2,
+                bt = (Lt(ht.height) ? ht.height : 0) / 2;
+              tt.label.points = [{
+                x: pt + At,
+                y: Rt - bt
               }, {
-                x: JP + sP,
-                y: fP - SP
+                x: pt + At,
+                y: Rt - bt
               }, {
-                x: JP,
-                y: fP
+                x: pt,
+                y: Rt
               }, {
-                x: JP - sP,
-                y: fP + SP
+                x: pt - At,
+                y: Rt + bt
               }, {
-                x: JP - sP,
-                y: fP + SP
+                x: pt - At,
+                y: Rt + bt
               }, {
-                x: JP,
-                y: fP
+                x: pt,
+                y: Rt
               }, {
-                x: JP,
-                y: fP
+                x: pt,
+                y: Rt
               }]
             }
           }))
         }))
-      }(PP)));
-      let wP = JSON.parse(JSON.stringify(PP._nodes));
-      return JP("    removeBorderNodes", (() => function(PP) {
-        PP.nodes().forEach((JP => {
-          if (PP.children(JP).length) {
-            let RP = PP.node(JP),
-              AP = PP.node(RP.borderTop),
-              fP = PP.node(RP.borderBottom),
-              sP = PP.node(RP.borderLeft[RP.borderLeft.length - 1]),
-              SP = PP.node(RP.borderRight[RP.borderRight.length - 1]);
-            RP.width = Math.abs(SP.x - sP.x), RP.height = Math.abs(fP.y - AP.y), RP.x = sP.x + RP.width / 2, RP.y = AP.y + RP.height / 2
+      }(tt)));
+      let et = JSON.parse(JSON.stringify(tt._nodes));
+      return pt("    removeBorderNodes", (() => function(tt) {
+        tt.nodes().forEach((pt => {
+          if (tt.children(pt).length) {
+            let ht = tt.node(pt),
+              Lt = tt.node(ht.borderTop),
+              Rt = tt.node(ht.borderBottom),
+              At = tt.node(ht.borderLeft[ht.borderLeft.length - 1]),
+              bt = tt.node(ht.borderRight[ht.borderRight.length - 1]);
+            ht.width = Math.abs(bt.x - At.x), ht.height = Math.abs(Rt.y - Lt.y), ht.x = At.x + ht.width / 2, ht.y = Lt.y + ht.height / 2
           }
-        })), PP.nodes().forEach((JP => {
-          "border" === PP.node(JP).dummy && PP.removeNode(JP)
+        })), tt.nodes().forEach((pt => {
+          "border" === tt.node(pt).dummy && tt.removeNode(pt)
         }))
-      }(PP))), JP("    normalize.undo", (() => function(PP) {
-        PP.graph().dummyChains.forEach((JP => {
-          let RP, AP = PP.node(JP),
-            fP = AP.edgeLabel;
-          for (PP.setEdge(AP.edgeObj, fP); AP.dummy;) RP = PP.successors(JP)[0], PP.removeNode(JP), fP.points.push({
-            x: AP.x,
-            y: AP.y
-          }), "edge-label" === AP.dummy && (fP.x = AP.x, fP.y = AP.y, fP.width = AP.width, fP.height = AP.height), JP = RP, AP = PP.node(JP)
+      }(tt))), pt("    normalize.undo", (() => function(tt) {
+        tt.graph().dummyChains.forEach((pt => {
+          let ht, Lt = tt.node(pt),
+            Rt = Lt.edgeLabel;
+          for (tt.setEdge(Lt.edgeObj, Rt); Lt.dummy;) ht = tt.successors(pt)[0], tt.removeNode(pt), Rt.points.push({
+            x: Lt.x,
+            y: Lt.y
+          }), "edge-label" === Lt.dummy && (Rt.x = Lt.x, Rt.y = Lt.y, Rt.width = Lt.width, Rt.height = Lt.height), pt = ht, Lt = tt.node(pt)
         }))
-      }(PP))), JP("    fixupEdgeLabelCoords", (() => function(PP) {
-        PP.edges().forEach((JP => {
-          let RP = PP.edge(JP);
-          if (Object.hasOwn(RP, "x")) switch (("l" === RP.labelpos || "r" === RP.labelpos) && (RP.width -= RP.labeloffset), RP.labelpos) {
+      }(tt))), pt("    fixupEdgeLabelCoords", (() => function(tt) {
+        tt.edges().forEach((pt => {
+          let ht = tt.edge(pt);
+          if (Object.hasOwn(ht, "x")) switch (("l" === ht.labelpos || "r" === ht.labelpos) && (ht.width -= ht.labeloffset), ht.labelpos) {
             case "l":
-              RP.x -= RP.width / 2 + RP.labeloffset;
+              ht.x -= ht.width / 2 + ht.labeloffset;
               break;
             case "r":
-              RP.x += RP.width / 2 + RP.labeloffset
+              ht.x += ht.width / 2 + ht.labeloffset
           }
         }))
-      }(PP))), JP("    undoCoordinateSystem", (() => KJ(PP))), JP("    translateGraph", (() => function(PP) {
-        let JP = Number.POSITIVE_INFINITY,
-          RP = 0,
-          AP = Number.POSITIVE_INFINITY,
-          fP = 0,
-          sP = PP.graph(),
-          SP = sP.marginx || 0,
-          GP = sP.marginy || 0;
+      }(tt))), pt("    undoCoordinateSystem", (() => xp(tt))), pt("    translateGraph", (() => function(tt) {
+        let pt = Number.POSITIVE_INFINITY,
+          ht = 0,
+          Lt = Number.POSITIVE_INFINITY,
+          Rt = 0,
+          At = tt.graph(),
+          bt = At.marginx || 0,
+          Ut = At.marginy || 0;
 
-        function lP(PP) {
-          let sP = PP.x,
-            SP = PP.y,
-            GP = PP.width,
-            lP = PP.height;
-          JP = Math.min(JP, sP - GP / 2), RP = Math.max(RP, sP + GP / 2), AP = Math.min(AP, SP - lP / 2), fP = Math.max(fP, SP + lP / 2)
+        function Gt(tt) {
+          let At = tt.x,
+            bt = tt.y,
+            Ut = tt.width,
+            Gt = tt.height;
+          pt = Math.min(pt, At - Ut / 2), ht = Math.max(ht, At + Ut / 2), Lt = Math.min(Lt, bt - Gt / 2), Rt = Math.max(Rt, bt + Gt / 2)
         }
-        PP.nodes().forEach((JP => lP(PP.node(JP)))), PP.edges().forEach((JP => {
-          let RP = PP.edge(JP);
-          Object.hasOwn(RP, "x") && lP(RP)
-        })), JP -= SP, AP -= GP, PP.nodes().forEach((RP => {
-          let fP = PP.node(RP);
-          fP.x -= JP, fP.y -= AP
-        })), PP.edges().forEach((RP => {
-          let fP = PP.edge(RP);
-          fP.points.forEach((PP => {
-            PP.x -= JP, PP.y -= AP
-          })), Object.hasOwn(fP, "x") && (fP.x -= JP), Object.hasOwn(fP, "y") && (fP.y -= AP)
-        })), sP.width = RP - JP + SP, sP.height = fP - AP + GP
-      }(PP))), JP("    assignNodeIntersects", (() => function(PP) {
-        PP.edges().forEach((JP => {
-          if (JP.v === JP.w) return;
-          let RP, AP, fP = PP.edge(JP),
-            sP = PP.node(JP.v),
-            SP = PP.node(JP.w);
-          fP.points ? (RP = fP.points[0], AP = fP.points[fP.points.length - 1]) : (fP.points = [], RP = SP, AP = sP), fP.points.unshift(BP(sP, RP)), fP.points.push(BP(SP, AP))
+        tt.nodes().forEach((pt => Gt(tt.node(pt)))), tt.edges().forEach((pt => {
+          let ht = tt.edge(pt);
+          Object.hasOwn(ht, "x") && Gt(ht)
+        })), pt -= bt, Lt -= Ut, tt.nodes().forEach((ht => {
+          let Rt = tt.node(ht);
+          Rt.x -= pt, Rt.y -= Lt
+        })), tt.edges().forEach((ht => {
+          let Rt = tt.edge(ht);
+          Rt.points.forEach((tt => {
+            tt.x -= pt, tt.y -= Lt
+          })), Object.hasOwn(Rt, "x") && (Rt.x -= pt), Object.hasOwn(Rt, "y") && (Rt.y -= Lt)
+        })), At.width = ht - pt + bt, At.height = Rt - Lt + Ut
+      }(tt))), pt("    assignNodeIntersects", (() => function(tt) {
+        tt.edges().forEach((pt => {
+          if (pt.v === pt.w) return;
+          let ht, Lt, Rt = tt.edge(pt),
+            At = tt.node(pt.v),
+            bt = tt.node(pt.w);
+          Rt.points ? (ht = Rt.points[0], Lt = Rt.points[Rt.points.length - 1]) : (Rt.points = [], ht = bt, Lt = At), Rt.points.unshift(wt(At, ht)), Rt.points.push(wt(bt, Lt))
         }))
-      }(PP))), JP("    reversePoints", (() => function(PP) {
-        PP.edges().forEach((JP => {
-          let RP = PP.edge(JP);
-          RP.reversed && RP.points.reverse()
+      }(tt))), pt("    reversePoints", (() => function(tt) {
+        tt.edges().forEach((pt => {
+          let ht = tt.edge(pt);
+          ht.reversed && ht.points.reverse()
         }))
-      }(PP))), JP("    acyclic.undo", (() => function(PP) {
-        PP.edges().forEach((JP => {
-          let RP = PP.edge(JP);
-          if (RP.reversed) {
-            PP.removeEdge(JP);
-            let AP = RP.forwardName;
-            delete RP.reversed, delete RP.forwardName, PP.setEdge(JP.w, JP.v, RP, AP)
+      }(tt))), pt("    acyclic.undo", (() => function(tt) {
+        tt.edges().forEach((pt => {
+          let ht = tt.edge(pt);
+          if (ht.reversed) {
+            tt.removeEdge(pt);
+            let Lt = ht.forwardName;
+            delete ht.reversed, delete ht.forwardName, tt.setEdge(pt.w, pt.v, ht, Lt)
           }
         }))
-      }(PP))), {
-        graph: PP,
-        rawNodes: wP
+      }(tt))), {
+        graph: tt,
+        rawNodes: et
       }
     }
 
-    function xR(PP, JP) {
-      PP.nodes().forEach((RP => {
-        let AP = PP.node(RP),
-          fP = JP.node(RP);
-        AP && (AP.x = fP.x, AP.y = fP.y, AP.order = fP.order, AP.rank = fP.rank, JP.children(RP).length && (AP.width = fP.width, AP.height = fP.height))
-      })), PP.edges().forEach((RP => {
-        let AP = PP.edge(RP),
-          fP = JP.edge(RP);
-        AP.points = fP.points, Object.hasOwn(fP, "x") && (AP.x = fP.x, AP.y = fP.y)
-      })), PP.graph().width = JP.graph().width, PP.graph().height = JP.graph().height
+    function oh(tt, pt) {
+      tt.nodes().forEach((ht => {
+        let Lt = tt.node(ht),
+          Rt = pt.node(ht);
+        Lt && (Lt.x = Rt.x, Lt.y = Rt.y, Lt.order = Rt.order, Lt.rank = Rt.rank, pt.children(ht).length && (Lt.width = Rt.width, Lt.height = Rt.height))
+      })), tt.edges().forEach((ht => {
+        let Lt = tt.edge(ht),
+          Rt = pt.edge(ht);
+        Lt.points = Rt.points, Object.hasOwn(Rt, "x") && (Lt.x = Rt.x, Lt.y = Rt.y)
+      })), tt.graph().width = pt.graph().width, tt.graph().height = pt.graph().height
     }
-    var LR = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
-      HR = {
+    var Ih = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
+      Qh = {
         ranksep: 50,
         edgesep: 20,
         nodesep: 50,
         rankdir: "TB",
         rankalign: "center"
       },
-      ZR = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
-      nR = ["width", "height", "rank"],
-      DR = {
+      Yh = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
+      Bh = ["width", "height", "rank"],
+      Dh = {
         width: 0,
         height: 0
       },
-      TR = ["minlen", "weight", "width", "height", "labeloffset"],
-      hR = {
+      Mh = ["minlen", "weight", "width", "height", "labeloffset"],
+      Ch = {
         minlen: 1,
         weight: 1,
         width: 0,
@@ -2528,73 +2528,73 @@ export const modules = {
         labeloffset: 10,
         labelpos: "r"
       },
-      aR = ["labelpos"];
+      jh = ["labelpos"];
 
-    function YR(PP) {
-      let JP = new eP({
+    function lh(tt) {
+      let pt = new Zt({
           multigraph: !0,
           compound: !0
         }),
-        RP = WR(PP.graph());
-      return JP.setGraph(Object.assign({}, HR, iR(RP, LR), JJ(RP, ZR))), PP.nodes().forEach((RP => {
-        let AP = iR(WR(PP.node(RP)), nR);
-        Object.keys(DR).forEach((PP => {
-          void 0 === AP[PP] && (AP[PP] = DR[PP])
-        })), JP.setNode(RP, AP);
-        let fP = PP.parent(RP);
-        void 0 !== fP && JP.setParent(RP, fP)
-      })), PP.edges().forEach((RP => {
-        let AP = WR(PP.edge(RP));
-        JP.setEdge(RP, Object.assign({}, hR, iR(AP, TR), JJ(AP, aR)))
-      })), JP
+        ht = sh(tt.graph());
+      return pt.setGraph(Object.assign({}, Qh, Xh(ht, Ih), hp(ht, Yh))), tt.nodes().forEach((ht => {
+        let Lt = Xh(sh(tt.node(ht)), Bh);
+        Object.keys(Dh).forEach((tt => {
+          void 0 === Lt[tt] && (Lt[tt] = Dh[tt])
+        })), pt.setNode(ht, Lt);
+        let Rt = tt.parent(ht);
+        void 0 !== Rt && pt.setParent(ht, Rt)
+      })), tt.edges().forEach((ht => {
+        let Lt = sh(tt.edge(ht));
+        pt.setEdge(ht, Object.assign({}, Ch, Xh(Lt, Mh), hp(Lt, jh)))
+      })), pt
     }
 
-    function iR(PP, JP) {
-      return RJ(JJ(PP, JP), Number)
+    function Xh(tt, pt) {
+      return Lp(hp(tt, pt), Number)
     }
 
-    function WR(PP) {
-      let JP = {};
-      return PP && Object.entries(PP).forEach((PP => {
-        let [RP, AP] = PP;
-        "string" == typeof RP && (RP = RP.toLowerCase()), JP[RP] = AP
-      })), JP
+    function sh(tt) {
+      let pt = {};
+      return tt && Object.entries(tt).forEach((tt => {
+        let [ht, Lt] = tt;
+        "string" == typeof ht && (ht = ht.toLowerCase()), pt[ht] = Lt
+      })), pt
     }
 
-    function mR(PP) {
-      let JP = QP(PP),
-        RP = new eP({
+    function dh(tt) {
+      let pt = xt(tt),
+        ht = new Zt({
           compound: !0,
           multigraph: !0
         }).setGraph({});
-      return PP.nodes().forEach((JP => {
-        RP.setNode(JP, {
-          label: JP
-        }), RP.setParent(JP, "layer" + PP.node(JP).rank)
-      })), PP.edges().forEach((PP => RP.setEdge(PP.v, PP.w, {}, PP.name))), JP.forEach(((PP, JP) => {
-        let AP = "layer" + JP;
-        RP.setNode(AP, {
+      return tt.nodes().forEach((pt => {
+        ht.setNode(pt, {
+          label: pt
+        }), ht.setParent(pt, "layer" + tt.node(pt).rank)
+      })), tt.edges().forEach((tt => ht.setEdge(tt.v, tt.w, {}, tt.name))), pt.forEach(((tt, pt) => {
+        let Lt = "layer" + pt;
+        ht.setNode(Lt, {
           rank: "same"
-        }), PP.reduce(((PP, JP) => (RP.setEdge(PP, JP, {
+        }), tt.reduce(((tt, pt) => (ht.setEdge(tt, pt, {
           style: "invis"
-        }), JP)))
-      })), RP
+        }), pt)))
+      })), ht
     }
-    var OR = {
-        time: bP,
-        notime: VP
+    var Wh = {
+        time: Et,
+        notime: St
       },
-      rR = {
-        graphlib: sP,
-        version: sJ,
-        layout: vR,
-        debug: mR,
+      uh = {
+        graphlib: At,
+        version: bp,
+        layout: fh,
+        debug: dh,
         util: {
-          time: bP,
-          notime: VP
+          time: Et,
+          notime: St
         }
       }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,377 +1,377 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  40473: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => pP,
-      f: () => LP,
-      g: () => vP,
-      j: () => ZP,
-      l: () => jP,
-      m: () => HP,
-      n: () => xP
+  40774: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Kt,
+      i: () => qt,
+      j: () => Ot,
+      k: () => It,
+      l: () => Tt,
+      m: () => ot,
+      q: () => it
     });
-    var AP = RP(37095),
-      fP = RP(3902),
-      sP = RP(3904),
-      SP = RP(11053),
-      GP = RP(1781),
-      lP = RP(39959),
-      wP = RP(71),
-      IP = RP(93),
-      gP = RP(1536);
+    var Lt = ht(37430),
+      Rt = ht(3981),
+      At = ht(3986),
+      bt = ht(11320),
+      Ut = ht(1760),
+      Gt = ht(40267),
+      et = ht(64),
+      kt = ht(77),
+      mt = ht(1504);
 
-    function jP() {
-      var PP;
-      return (0, GP.l)(fP.h, (0, fP.D)()), (0, gP.jsx)(gP.Fragment, {
-        children: null === (PP = (0, fP.D)()) || void 0 === PP ? void 0 : PP.content
+    function Tt() {
+      var tt;
+      return (0, Ut.i)(Rt.e, (0, Rt.v)()), (0, mt.jsx)(mt.Fragment, {
+        children: null === (tt = (0, Rt.v)()) || void 0 === tt ? void 0 : tt.content
       })
     }
 
-    function vP(PP) {
-      var JP;
+    function Ot(tt) {
+      var pt;
       let {
-        show: RP
-      } = PP;
-      (0, GP.l)(fP.h, (0, fP.D)());
-      const lP = null === (JP = (0, fP.D)()) || void 0 === JP ? void 0 : JP.menu;
-      return (0, wP.useEffect)((() => {
-        var PP;
-        RP || (null === lP || void 0 === lP || null === (PP = lP.onClose) || void 0 === PP || PP.call(lP), (0, sP.v)())
-      }), [RP, lP]), (0, wP.useEffect)((() => RP ? (0, SP.e)(sP.C, sP.g) : void 0), [RP]), (0, gP.jsx)(AP.e, {
-        showing: RP,
+        show: ht
+      } = tt;
+      (0, Ut.i)(Rt.e, (0, Rt.v)());
+      const Gt = null === (pt = (0, Rt.v)()) || void 0 === pt ? void 0 : pt.menu;
+      return (0, et.useEffect)((() => {
+        var tt;
+        ht || (null === Gt || void 0 === Gt || null === (tt = Gt.onClose) || void 0 === tt || tt.call(Gt), (0, At.r)())
+      }), [ht, Gt]), (0, et.useEffect)((() => ht ? (0, bt.d)(At.B, At.g) : void 0), [ht]), (0, mt.jsx)(Lt.c, {
+        showing: ht,
         globallyUniqueKey: "clientGameMenu",
-        children: null === lP || void 0 === lP ? void 0 : lP.content
+        children: null === Gt || void 0 === Gt ? void 0 : Gt.content
       })
     }
-    const yP = new Map;
+    const rt = new Map;
 
-    function zP(PP) {
-      let JP = yP.get(PP);
-      return JP || (JP = new lP.b, yP.set(PP, JP)), JP
+    function ft(tt) {
+      let pt = rt.get(tt);
+      return pt || (pt = new Gt.d, rt.set(tt, pt)), pt
     }
 
-    function pP(PP) {
+    function Kt(tt) {
       let {
-        placement: JP = "bottom"
-      } = PP;
-      const RP = (0, wP.useRef)(null);
-      return (0, wP.useLayoutEffect)((() => zP(JP).claim(RP.current)), [JP]), (0, gP.jsx)("div", {
-        ref: RP,
-        id: `clientGameHud-${JP}`,
+        placement: pt = "bottom"
+      } = tt;
+      const ht = (0, et.useRef)(null);
+      return (0, et.useLayoutEffect)((() => ft(pt).claim(ht.current)), [pt]), (0, mt.jsx)("div", {
+        ref: ht,
+        id: `clientGameHud-${pt}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function xP(PP) {
-      return (0, lP.c)(zP(PP))
+    function it(tt) {
+      return (0, Gt.h)(ft(tt))
     }
 
-    function LP(PP) {
+    function qt(tt) {
       let {
-        children: JP,
-        placement: RP = "bottom"
-      } = PP;
-      const AP = xP(RP);
-      return AP ? (0, IP.createPortal)(JP, AP) : null
+        children: pt,
+        placement: ht = "bottom"
+      } = tt;
+      const Lt = it(ht);
+      return Lt ? (0, kt.createPortal)(pt, Lt) : null
     }
-    const HP = new lP.b;
+    const ot = new Gt.d;
 
-    function ZP() {
-      const PP = (0, lP.c)(HP);
-      return (0, gP.jsx)("div", {
+    function It() {
+      const tt = (0, Gt.h)(ot);
+      return (0, mt.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === PP ? void 0 : {
-          "--top-hud-floor": `${PP}px`
+        style: null === tt ? void 0 : {
+          "--top-hud-floor": `${tt}px`
         },
-        children: (0, gP.jsx)(pP, {
+        children: (0, mt.jsx)(Kt, {
           placement: "topCentre"
         })
       })
     }
   },
-  6957: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => jP
+  7235: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Tt
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(1706),
-      SP = RP(1797),
-      GP = RP(4639),
-      lP = RP(832),
-      wP = RP(4610),
-      IP = RP(5716),
-      gP = RP(1536);
+    var Lt = ht(1330),
+      Rt = ht.n(Lt),
+      At = ht(1679),
+      bt = ht(1771),
+      Ut = ht(4685),
+      Gt = ht(781),
+      et = ht(4649),
+      kt = ht(5950),
+      mt = ht(1504);
 
-    function jP(PP) {
+    function Tt(tt) {
       let {
-        game: JP
-      } = PP;
-      const RP = (0, lP.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        AP = (0, wP.d)(JP, RP),
-        jP = (0, GP.f)(AP),
-        vP = void 0 !== jP.blurhash;
-      return (0, gP.jsxs)("div", {
+        game: pt
+      } = tt;
+      const ht = (0, Gt.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Lt = (0, et.h)(pt, ht),
+        Tt = (0, Ut.d)(Lt),
+        Ot = void 0 !== Tt.blurhash;
+      return (0, mt.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [jP.isLoading && !vP && (0, gP.jsx)(SP.b, {
+        children: [Tt.isLoading && !Ot && (0, mt.jsx)(bt.b, {
           loaderType: "Secondary"
-        }), !jP.failed && (null !== jP.src || vP) && (0, gP.jsx)("div", {
-          className: fP()("SchematicImage", IP.j, {
-            SchematicImageFadeIn: jP.fadeIn && !vP
+        }), !Tt.failed && (null !== Tt.src || Ot) && (0, mt.jsx)("div", {
+          className: Rt()("SchematicImage", kt.l, {
+            SchematicImageFadeIn: Tt.fadeIn && !Ot
           }),
-          style: (0, IP.f)(jP),
-          children: (0, gP.jsx)(IP.e, {
-            image: jP
+          style: (0, kt.h)(Tt),
+          children: (0, mt.jsx)(kt.e, {
+            image: Tt
           })
-        }), jP.failed && (0, gP.jsx)("div", {
+        }), Tt.failed && (0, mt.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, gP.jsx)(sP.b, {
+          children: (0, mt.jsx)(At.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6963: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => GP
+  7243: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Ut
     });
-    var AP = RP(71),
-      fP = RP(1337),
-      sP = RP.n(fP),
-      SP = RP(1536);
+    var Lt = ht(64),
+      Rt = ht(1330),
+      At = ht.n(Rt),
+      bt = ht(1504);
 
-    function GP(PP) {
+    function Ut(tt) {
       let {
-        columns: JP,
-        rows: RP,
-        getRowKey: fP,
-        renderRow: GP,
-        className: lP
-      } = PP;
-      return (0, SP.jsxs)("table", {
-        className: sP()("Table", lP),
-        children: [(0, SP.jsx)("thead", {
-          children: (0, SP.jsx)("tr", {
-            children: JP.map((PP => (0, SP.jsx)("th", {
-              children: PP.header
-            }, PP.key)))
+        columns: pt,
+        rows: ht,
+        getRowKey: Rt,
+        renderRow: Ut,
+        className: Gt
+      } = tt;
+      return (0, bt.jsxs)("table", {
+        className: At()("Table", Gt),
+        children: [(0, bt.jsx)("thead", {
+          children: (0, bt.jsx)("tr", {
+            children: pt.map((tt => (0, bt.jsx)("th", {
+              children: tt.header
+            }, tt.key)))
           })
-        }), (0, SP.jsx)("tbody", {
-          children: RP.map(((PP, JP) => (0, SP.jsx)(AP.Fragment, {
-            children: GP(PP, JP)
-          }, fP(PP))))
+        }), (0, bt.jsx)("tbody", {
+          children: ht.map(((tt, pt) => (0, bt.jsx)(Lt.Fragment, {
+            children: Ut(tt, pt)
+          }, Rt(tt))))
         })]
       })
     }
   },
-  40559: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => SP
+  40850: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => bt
     });
-    var AP = RP(11063),
-      fP = RP(2460),
-      sP = RP(1781);
+    var Lt = ht(11334),
+      Rt = ht(2444),
+      At = ht(1760);
 
-    function SP(PP) {
-      (0, fP.e)("shotDamageToShow", PP);
-      const JP = (0, AP.i)(PP);
-      (0, sP.h)("yourAttackHit", JP), (0, sP.h)("localGunHitmarker", PP), (0, sP.h)("damagedByOtherPlayer", JP)
+    function bt(tt) {
+      (0, Rt.b)("shotDamageToShow", tt);
+      const pt = (0, Lt.j)(tt);
+      (0, At.e)("yourAttackHit", pt), (0, At.e)("localGunHitmarker", tt), (0, At.e)("damagedByOtherPlayer", pt)
     }
   },
-  40511: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => SP,
-      e: () => fP,
-      g: () => sP
+  40803: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => bt,
+      i: () => Rt,
+      l: () => At
     });
-    var AP = RP(71);
+    var Lt = ht(64);
 
-    function fP(PP) {
-      return GP(PP, lP)
+    function Rt(tt) {
+      return Ut(tt, Gt)
     }
 
-    function sP(PP) {
-      return GP(PP, wP)
+    function At(tt) {
+      return Ut(tt, et)
     }
 
-    function SP(PP) {
-      return `${Math.floor(PP/60)}:${String(PP%60).padStart(2,"0")}`
+    function bt(tt) {
+      return `${Math.floor(tt/60)}:${String(tt%60).padStart(2,"0")}`
     }
 
-    function GP(PP, JP) {
-      const [, RP] = (0, AP.useState)(null);
-      return (0, AP.useEffect)((() => {
-        if (0 === PP) return;
-        const AP = window.setInterval((() => {
-          const AP = JP(PP);
-          RP((JP => (null === JP || void 0 === JP ? void 0 : JP.endsAt) === PP && JP.value === AP ? JP : {
-            endsAt: PP,
-            value: AP
+    function Ut(tt, pt) {
+      const [, ht] = (0, Lt.useState)(null);
+      return (0, Lt.useEffect)((() => {
+        if (0 === tt) return;
+        const Lt = window.setInterval((() => {
+          const Lt = pt(tt);
+          ht((pt => (null === pt || void 0 === pt ? void 0 : pt.endsAt) === tt && pt.value === Lt ? pt : {
+            endsAt: tt,
+            value: Lt
           }))
         }), 250);
         return () => {
-          window.clearInterval(AP)
+          window.clearInterval(Lt)
         }
-      }), [PP, JP]), JP(PP)
+      }), [tt, pt]), pt(tt)
     }
 
-    function lP(PP) {
-      return (PP - performance.now()) / 1e3
+    function Gt(tt) {
+      return (tt - performance.now()) / 1e3
     }
 
-    function wP(PP) {
-      return Math.max(0, Math.ceil(lP(PP)))
+    function et(tt) {
+      return Math.max(0, Math.ceil(Gt(tt)))
     }
   },
-  40480: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => lP
+  40782: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Gt
     });
-    var AP = RP(134),
-      fP = RP(16),
-      sP = RP(2460),
-      SP = RP(1630),
-      GP = RP(1857);
+    var Lt = ht(118),
+      Rt = ht(22),
+      At = ht(2444),
+      bt = ht(1605),
+      Ut = ht(1847);
 
-    function lP() {
-      const PP = (0, GP.useNavigatePreserveSearch)(),
+    function Gt() {
+      const tt = (0, Ut.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: JP,
-          review: RP
-        } = (0, sP.l)("connectedGame");
+          gameNameWithVariation: pt,
+          review: ht
+        } = (0, At.i)("connectedGame");
       return () => {
-        RP ? (0, GP.navigateToHomePage)() : (0, SP.S)((() => {
-          (0, fP.m)("inGameReplay"), PP((0, AP.d)(JP))
+        ht ? (0, Ut.navigateToHomePage)() : (0, bt.U)((() => {
+          (0, Rt.k)("inGameReplay"), tt((0, Lt.e)(pt))
         }), "video_start")
       }
     }
   },
-  11053: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP,
-      e: () => fP
+  11320: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At,
+      d: () => Rt
     });
-    let AP = null;
-    const fP = function(PP) {
-        const JP = {
-          cycle: PP,
+    let Lt = null;
+    const Rt = function(tt) {
+        const pt = {
+          cycle: tt,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return AP = JP, () => {
-          AP === JP && (AP = null)
+        return Lt = pt, () => {
+          Lt === pt && (Lt = null)
         }
       },
-      sP = () => {
-        var PP;
-        return null !== (PP = AP) && void 0 !== PP && PP.canCycle() ? AP.cycle : null
+      At = () => {
+        var tt;
+        return null !== (tt = Lt) && void 0 !== tt && tt.canCycle() ? Lt.cycle : null
       }
   },
-  40250: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => IP,
-      e: () => sP,
-      f: () => jP,
-      i: () => GP,
-      l: () => lP,
-      n: () => vP,
-      q: () => wP
+  40585: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => kt,
+      f: () => At,
+      i: () => Tt,
+      j: () => Ut,
+      k: () => Gt,
+      o: () => Ot,
+      r: () => et
     });
-    var AP = RP(23),
-      fP = RP(1637);
-    const sP = "clientGameKillfeedChanged";
-    let SP = null;
+    var Lt = ht(26),
+      Rt = ht(1613);
+    const At = "clientGameKillfeedChanged";
+    let bt = null;
 
-    function GP() {
-      return (0, fP.d)() ? null : SP
+    function Ut() {
+      return (0, Rt.e)() ? null : bt
     }
 
-    function lP() {
-      AP.m.lg(sP)
+    function Gt() {
+      Lt.m.bm(At)
     }
 
-    function wP(PP) {
-      return SP = PP, lP(), () => {
-        SP === PP && (SP = null, lP())
+    function et(tt) {
+      return bt = tt, Gt(), () => {
+        bt === tt && (bt = null, Gt())
       }
     }
-    const IP = "clientGameHeldItemLabelChanged";
-    let gP = null;
+    const kt = "clientGameHeldItemLabelChanged";
+    let mt = null;
 
-    function jP() {
-      return (0, fP.d)() ? null : gP
+    function Tt() {
+      return (0, Rt.e)() ? null : mt
     }
 
-    function vP(PP) {
-      return gP = PP, AP.m.lg(IP), () => {
-        gP === PP && (gP = null, AP.m.lg(IP))
+    function Ot(tt) {
+      return mt = tt, Lt.m.bm(kt), () => {
+        mt === tt && (mt = null, Lt.m.bm(kt))
       }
     }
   },
-  39959: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP,
-      c: () => sP
+  40267: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Rt,
+      h: () => At
     });
-    var AP = RP(71);
-    class fP {
+    var Lt = ht(64);
+    class Rt {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(PP) {
-        if (PP !== this.value) {
-          this.value = PP;
-          for (const PP of this.listeners) PP()
+      set(tt) {
+        if (tt !== this.value) {
+          this.value = tt;
+          for (const tt of this.listeners) tt()
         }
       }
-      claim(PP) {
-        return this.set(PP), () => {
-          this.value === PP && this.set(null)
+      claim(tt) {
+        return this.set(tt), () => {
+          this.value === tt && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(PP) {
-        return this.listeners.add(PP), () => {
-          this.listeners.delete(PP)
+      subscribe(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
       }
     }
 
-    function sP(PP) {
-      const [JP, RP] = (0, AP.useState)((() => PP.get()));
-      return (0, AP.useEffect)((() => (RP(PP.get()), PP.subscribe((() => {
-        RP(PP.get())
-      })))), [PP]), JP
+    function At(tt) {
+      const [pt, ht] = (0, Lt.useState)((() => tt.get()));
+      return (0, Lt.useEffect)((() => (ht(tt.get()), tt.subscribe((() => {
+        ht(tt.get())
+      })))), [tt]), pt
     }
   },
-  40815: (PP, JP, RP) => {
-    function AP(PP) {
-      return PP.includes("Leaf Bed")
+  41070: (tt, pt, ht) => {
+    function Lt(tt) {
+      return tt.includes("Leaf Bed")
     }
 
-    function fP(PP) {
-      return / Bed(?: Head)?(?:\||$)/.test(PP) && !AP(PP)
+    function Rt(tt) {
+      return / Bed(?: Head)?(?:\||$)/.test(tt) && !Lt(tt)
     }
 
-    function sP(PP) {
-      return PP.includes(" Strongbed")
+    function At(tt) {
+      return tt.includes(" Strongbed")
     }
 
-    function SP(PP) {
-      return AP(PP) || fP(PP) || sP(PP)
+    function bt(tt) {
+      return Lt(tt) || Rt(tt) || At(tt)
     }
-    RP.d(JP, {
-      d: () => SP,
-      g: () => AP,
-      h: () => sP,
-      j: () => fP
+    ht.d(pt, {
+      d: () => bt,
+      h: () => Lt,
+      i: () => At,
+      j: () => Rt
     })
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

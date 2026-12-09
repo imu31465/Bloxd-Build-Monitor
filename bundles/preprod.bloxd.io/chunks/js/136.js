@@ -1,173 +1,173 @@
 export const id = 136;
 export const ids = [136];
 export const modules = {
-  7088: (PP, JP, RP) => {
-    function AP(PP) {
-      return AP = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(PP) {
-        return typeof PP
-      } : function(PP) {
-        return PP && "function" == typeof Symbol && PP.constructor === Symbol && PP !== Symbol.prototype ? "symbol" : typeof PP
-      }, AP(PP)
+  7335: (tt, pt, ht) => {
+    function Lt(tt) {
+      return Lt = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(tt) {
+        return typeof tt
+      } : function(tt) {
+        return tt && "function" == typeof Symbol && tt.constructor === Symbol && tt !== Symbol.prototype ? "symbol" : typeof tt
+      }, Lt(tt)
     }
-    Object.defineProperty(JP, "__esModule", {
+    Object.defineProperty(pt, "__esModule", {
       value: !0
-    }), JP.default = void 0;
-    var fP = gP(RP(1337)),
-      sP = function(PP, JP) {
-        if (!JP && PP && PP.__esModule) return PP;
-        if (null === PP || "object" !== AP(PP) && "function" !== typeof PP) return {
-          default: PP
+    }), pt.default = void 0;
+    var Rt = mt(ht(1330)),
+      At = function(tt, pt) {
+        if (!pt && tt && tt.__esModule) return tt;
+        if (null === tt || "object" !== Lt(tt) && "function" !== typeof tt) return {
+          default: tt
         };
-        var RP = IP(JP);
-        if (RP && RP.has(PP)) return RP.get(PP);
-        var fP = {},
-          sP = Object.defineProperty && Object.getOwnPropertyDescriptor;
-        for (var SP in PP)
-          if ("default" !== SP && Object.prototype.hasOwnProperty.call(PP, SP)) {
-            var GP = sP ? Object.getOwnPropertyDescriptor(PP, SP) : null;
-            GP && (GP.get || GP.set) ? Object.defineProperty(fP, SP, GP) : fP[SP] = PP[SP]
-          } fP.default = PP, RP && RP.set(PP, fP);
-        return fP
-      }(RP(71)),
-      SP = gP(RP(7046)),
-      GP = gP(RP(7097)),
-      lP = RP(7099),
-      wP = RP(1536);
+        var ht = kt(pt);
+        if (ht && ht.has(tt)) return ht.get(tt);
+        var Rt = {},
+          At = Object.defineProperty && Object.getOwnPropertyDescriptor;
+        for (var bt in tt)
+          if ("default" !== bt && Object.prototype.hasOwnProperty.call(tt, bt)) {
+            var Ut = At ? Object.getOwnPropertyDescriptor(tt, bt) : null;
+            Ut && (Ut.get || Ut.set) ? Object.defineProperty(Rt, bt, Ut) : Rt[bt] = tt[bt]
+          } Rt.default = tt, ht && ht.set(tt, Rt);
+        return Rt
+      }(ht(64)),
+      bt = mt(ht(7300)),
+      Ut = mt(ht(7339)),
+      Gt = ht(7343),
+      et = ht(1504);
 
-    function IP(PP) {
+    function kt(tt) {
       if ("function" !== typeof WeakMap) return null;
-      var JP = new WeakMap,
-        RP = new WeakMap;
-      return (IP = function(PP) {
-        return PP ? RP : JP
-      })(PP)
+      var pt = new WeakMap,
+        ht = new WeakMap;
+      return (kt = function(tt) {
+        return tt ? ht : pt
+      })(tt)
     }
 
-    function gP(PP) {
-      return PP && PP.__esModule ? PP : {
-        default: PP
+    function mt(tt) {
+      return tt && tt.__esModule ? tt : {
+        default: tt
       }
     }
 
-    function jP(PP, JP) {
-      var RP = "undefined" !== typeof Symbol && PP[Symbol.iterator] || PP["@@iterator"];
-      if (!RP) {
-        if (Array.isArray(PP) || (RP = function(PP, JP) {
-            if (!PP) return;
-            if ("string" === typeof PP) return vP(PP, JP);
-            var RP = Object.prototype.toString.call(PP).slice(8, -1);
-            "Object" === RP && PP.constructor && (RP = PP.constructor.name);
-            if ("Map" === RP || "Set" === RP) return Array.from(PP);
-            if ("Arguments" === RP || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(RP)) return vP(PP, JP)
-          }(PP)) || JP && PP && "number" === typeof PP.length) {
-          RP && (PP = RP);
-          var AP = 0,
-            fP = function() {};
+    function Tt(tt, pt) {
+      var ht = "undefined" !== typeof Symbol && tt[Symbol.iterator] || tt["@@iterator"];
+      if (!ht) {
+        if (Array.isArray(tt) || (ht = function(tt, pt) {
+            if (!tt) return;
+            if ("string" === typeof tt) return Ot(tt, pt);
+            var ht = Object.prototype.toString.call(tt).slice(8, -1);
+            "Object" === ht && tt.constructor && (ht = tt.constructor.name);
+            if ("Map" === ht || "Set" === ht) return Array.from(tt);
+            if ("Arguments" === ht || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(ht)) return Ot(tt, pt)
+          }(tt)) || pt && tt && "number" === typeof tt.length) {
+          ht && (tt = ht);
+          var Lt = 0,
+            Rt = function() {};
           return {
-            s: fP,
+            s: Rt,
             n: function() {
-              return AP >= PP.length ? {
+              return Lt >= tt.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: PP[AP++]
+                value: tt[Lt++]
               }
             },
-            e: function(PP) {
-              throw PP
+            e: function(tt) {
+              throw tt
             },
-            f: fP
+            f: Rt
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var sP, SP = !0,
-        GP = !1;
+      var At, bt = !0,
+        Ut = !1;
       return {
         s: function() {
-          RP = RP.call(PP)
+          ht = ht.call(tt)
         },
         n: function() {
-          var PP = RP.next();
-          return SP = PP.done, PP
+          var tt = ht.next();
+          return bt = tt.done, tt
         },
-        e: function(PP) {
-          GP = !0, sP = PP
+        e: function(tt) {
+          Ut = !0, At = tt
         },
         f: function() {
           try {
-            SP || null == RP.return || RP.return()
+            bt || null == ht.return || ht.return()
           } finally {
-            if (GP) throw sP
+            if (Ut) throw At
           }
         }
       }
     }
 
-    function vP(PP, JP) {
-      (null == JP || JP > PP.length) && (JP = PP.length);
-      for (var RP = 0, AP = new Array(JP); RP < JP; RP++) AP[RP] = PP[RP];
-      return AP
+    function Ot(tt, pt) {
+      (null == pt || pt > tt.length) && (pt = tt.length);
+      for (var ht = 0, Lt = new Array(pt); ht < pt; ht++) Lt[ht] = tt[ht];
+      return Lt
     }
 
-    function yP(PP, JP) {
-      for (var RP = 0; RP < JP.length; RP++) {
-        var AP = JP[RP];
-        AP.enumerable = AP.enumerable || !1, AP.configurable = !0, "value" in AP && (AP.writable = !0), Object.defineProperty(PP, AP.key, AP)
+    function rt(tt, pt) {
+      for (var ht = 0; ht < pt.length; ht++) {
+        var Lt = pt[ht];
+        Lt.enumerable = Lt.enumerable || !1, Lt.configurable = !0, "value" in Lt && (Lt.writable = !0), Object.defineProperty(tt, Lt.key, Lt)
       }
     }
 
-    function zP(PP, JP) {
-      return zP = Object.setPrototypeOf || function(PP, JP) {
-        return PP.__proto__ = JP, PP
-      }, zP(PP, JP)
+    function ft(tt, pt) {
+      return ft = Object.setPrototypeOf || function(tt, pt) {
+        return tt.__proto__ = pt, tt
+      }, ft(tt, pt)
     }
 
-    function pP(PP) {
-      var JP = function() {
+    function Kt(tt) {
+      var pt = function() {
         if ("undefined" === typeof Reflect || !Reflect.construct) return !1;
         if (Reflect.construct.sham) return !1;
         if ("function" === typeof Proxy) return !0;
         try {
           return Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {}))), !0
-        } catch (PP) {
+        } catch (tt) {
           return !1
         }
       }();
       return function() {
-        var RP, fP = LP(PP);
-        if (JP) {
-          var sP = LP(this).constructor;
-          RP = Reflect.construct(fP, arguments, sP)
-        } else RP = fP.apply(this, arguments);
-        return function(PP, JP) {
-          if (JP && ("object" === AP(JP) || "function" === typeof JP)) return JP;
-          if (void 0 !== JP) throw new TypeError("Derived constructors may only return object or undefined");
-          return xP(PP)
-        }(this, RP)
+        var ht, Rt = qt(tt);
+        if (pt) {
+          var At = qt(this).constructor;
+          ht = Reflect.construct(Rt, arguments, At)
+        } else ht = Rt.apply(this, arguments);
+        return function(tt, pt) {
+          if (pt && ("object" === Lt(pt) || "function" === typeof pt)) return pt;
+          if (void 0 !== pt) throw new TypeError("Derived constructors may only return object or undefined");
+          return it(tt)
+        }(this, ht)
       }
     }
 
-    function xP(PP) {
-      if (void 0 === PP) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
-      return PP
+    function it(tt) {
+      if (void 0 === tt) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
+      return tt
     }
 
-    function LP(PP) {
-      return LP = Object.setPrototypeOf ? Object.getPrototypeOf : function(PP) {
-        return PP.__proto__ || Object.getPrototypeOf(PP)
-      }, LP(PP)
+    function qt(tt) {
+      return qt = Object.setPrototypeOf ? Object.getPrototypeOf : function(tt) {
+        return tt.__proto__ || Object.getPrototypeOf(tt)
+      }, qt(tt)
     }
 
-    function HP(PP, JP, RP) {
-      return JP in PP ? Object.defineProperty(PP, JP, {
-        value: RP,
+    function ot(tt, pt, ht) {
+      return pt in tt ? Object.defineProperty(tt, pt, {
+        value: ht,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : PP[JP] = RP, PP
+      }) : tt[pt] = ht, tt
     }
-    var ZP = {
+    var It = {
         orientation: {
           horizontal: {
             dimension: "width",
@@ -183,258 +183,258 @@ export const modules = {
           }
         }
       },
-      nP = function(PP) {
-        ! function(PP, JP) {
-          if ("function" !== typeof JP && null !== JP) throw new TypeError("Super expression must either be null or a function");
-          Object.defineProperty(PP, "prototype", {
-            value: Object.create(JP && JP.prototype, {
+      Qt = function(tt) {
+        ! function(tt, pt) {
+          if ("function" !== typeof pt && null !== pt) throw new TypeError("Super expression must either be null or a function");
+          Object.defineProperty(tt, "prototype", {
+            value: Object.create(pt && pt.prototype, {
               constructor: {
-                value: PP,
+                value: tt,
                 writable: !0,
                 configurable: !0
               }
             }),
             writable: !1
-          }), JP && zP(PP, JP)
-        }(SP, PP);
-        var JP, RP, AP, sP = pP(SP);
+          }), pt && ft(tt, pt)
+        }(bt, tt);
+        var pt, ht, Lt, At = Kt(bt);
 
-        function SP(PP, JP) {
-          var RP;
-          return function(PP, JP) {
-            if (!(PP instanceof JP)) throw new TypeError("Cannot call a class as a function")
-          }(this, SP), HP(xP(RP = sP.call(this, PP, JP)), "handleFormat", (function(PP) {
-            var JP = RP.props.format;
-            return JP ? JP(PP) : PP
-          })), HP(xP(RP), "handleUpdate", (function() {
-            if (RP.slider) {
-              var PP = RP.props.orientation,
-                JP = (0, lP.capitalize)(ZP.orientation[PP].dimension),
-                AP = RP.slider["offset".concat(JP)],
-                fP = RP.handle["offset".concat(JP)];
-              RP.setState({
-                limit: AP - fP,
-                grab: fP / 2
+        function bt(tt, pt) {
+          var ht;
+          return function(tt, pt) {
+            if (!(tt instanceof pt)) throw new TypeError("Cannot call a class as a function")
+          }(this, bt), ot(it(ht = At.call(this, tt, pt)), "handleFormat", (function(tt) {
+            var pt = ht.props.format;
+            return pt ? pt(tt) : tt
+          })), ot(it(ht), "handleUpdate", (function() {
+            if (ht.slider) {
+              var tt = ht.props.orientation,
+                pt = (0, Gt.capitalize)(It.orientation[tt].dimension),
+                Lt = ht.slider["offset".concat(pt)],
+                Rt = ht.handle["offset".concat(pt)];
+              ht.setState({
+                limit: Lt - Rt,
+                grab: Rt / 2
               })
             }
-          })), HP(xP(RP), "handleStart", (function(PP) {
-            var JP = RP.props.onChangeStart;
-            document.addEventListener("mousemove", RP.handleDrag), document.addEventListener("mouseup", RP.handleEnd), RP.setState({
+          })), ot(it(ht), "handleStart", (function(tt) {
+            var pt = ht.props.onChangeStart;
+            document.addEventListener("mousemove", ht.handleDrag), document.addEventListener("mouseup", ht.handleEnd), ht.setState({
               active: !0
             }, (function() {
-              JP && JP(PP)
+              pt && pt(tt)
             }))
-          })), HP(xP(RP), "handleDrag", (function(PP) {
-            PP.stopPropagation();
-            var JP = RP.props.onChange,
-              AP = PP.target,
-              fP = AP.className,
-              sP = AP.classList,
-              SP = AP.dataset;
-            if (JP && "rangeslider__labels" !== fP) {
-              var GP = RP.position(PP);
-              sP && sP.contains("rangeslider__label-item") && SP.value && (GP = parseFloat(SP.value)), JP && JP(GP, PP)
+          })), ot(it(ht), "handleDrag", (function(tt) {
+            tt.stopPropagation();
+            var pt = ht.props.onChange,
+              Lt = tt.target,
+              Rt = Lt.className,
+              At = Lt.classList,
+              bt = Lt.dataset;
+            if (pt && "rangeslider__labels" !== Rt) {
+              var Ut = ht.position(tt);
+              At && At.contains("rangeslider__label-item") && bt.value && (Ut = parseFloat(bt.value)), pt && pt(Ut, tt)
             }
-          })), HP(xP(RP), "handleEnd", (function(PP) {
-            var JP = RP.props.onChangeComplete;
-            RP.setState({
+          })), ot(it(ht), "handleEnd", (function(tt) {
+            var pt = ht.props.onChangeComplete;
+            ht.setState({
               active: !1
             }, (function() {
-              JP && JP(PP)
-            })), document.removeEventListener("mousemove", RP.handleDrag), document.removeEventListener("mouseup", RP.handleEnd)
-          })), HP(xP(RP), "handleKeyDown", (function(PP) {
-            PP.preventDefault();
-            var JP, AP = PP.keyCode,
-              fP = RP.props,
-              sP = fP.value,
-              SP = fP.min,
-              GP = fP.max,
-              lP = fP.step,
-              wP = fP.onChange;
-            switch (AP) {
+              pt && pt(tt)
+            })), document.removeEventListener("mousemove", ht.handleDrag), document.removeEventListener("mouseup", ht.handleEnd)
+          })), ot(it(ht), "handleKeyDown", (function(tt) {
+            tt.preventDefault();
+            var pt, Lt = tt.keyCode,
+              Rt = ht.props,
+              At = Rt.value,
+              bt = Rt.min,
+              Ut = Rt.max,
+              Gt = Rt.step,
+              et = Rt.onChange;
+            switch (Lt) {
               case 38:
               case 39:
-                JP = sP + lP > GP ? GP : sP + lP, wP && wP(JP, PP);
+                pt = At + Gt > Ut ? Ut : At + Gt, et && et(pt, tt);
                 break;
               case 37:
               case 40:
-                JP = sP - lP < SP ? SP : sP - lP, wP && wP(JP, PP)
+                pt = At - Gt < bt ? bt : At - Gt, et && et(pt, tt)
             }
-          })), HP(xP(RP), "getPositionFromValue", (function(PP) {
-            var JP = RP.state.limit,
-              AP = RP.props,
-              fP = AP.min,
-              sP = (PP - fP) / (AP.max - fP);
-            return Math.round(sP * JP)
-          })), HP(xP(RP), "getValueFromPosition", (function(PP) {
-            var JP = RP.state.limit,
-              AP = RP.props,
-              fP = AP.orientation,
-              sP = AP.min,
-              SP = AP.max,
-              GP = AP.step,
-              wP = (0, lP.clamp)(PP, 0, JP) / (JP || 1),
-              IP = GP * Math.round(wP * (SP - sP) / GP),
-              gP = "horizontal" === fP ? IP + sP : SP - IP;
-            return (0, lP.clamp)(gP, sP, SP)
-          })), HP(xP(RP), "position", (function(PP) {
-            var JP = RP.state.grab,
-              AP = RP.props,
-              fP = AP.orientation,
-              sP = AP.reverse,
-              SP = RP.slider,
-              GP = ZP.orientation[fP].coordinate,
-              wP = sP ? ZP.orientation[fP].reverseDirection : ZP.orientation[fP].direction,
-              IP = "client".concat((0, lP.capitalize)(GP)),
-              gP = PP.touches ? PP.touches[0][IP] : PP[IP],
-              jP = SP.getBoundingClientRect()[wP],
-              vP = sP ? jP - gP - JP : gP - jP - JP;
-            return RP.getValueFromPosition(vP)
-          })), HP(xP(RP), "coordinates", (function(PP) {
-            var JP = RP.state,
-              AP = JP.limit,
-              fP = JP.grab,
-              sP = RP.props.orientation,
-              SP = RP.getValueFromPosition(PP),
-              GP = RP.getPositionFromValue(SP),
-              lP = "horizontal" === sP ? GP + fP : GP;
+          })), ot(it(ht), "getPositionFromValue", (function(tt) {
+            var pt = ht.state.limit,
+              Lt = ht.props,
+              Rt = Lt.min,
+              At = (tt - Rt) / (Lt.max - Rt);
+            return Math.round(At * pt)
+          })), ot(it(ht), "getValueFromPosition", (function(tt) {
+            var pt = ht.state.limit,
+              Lt = ht.props,
+              Rt = Lt.orientation,
+              At = Lt.min,
+              bt = Lt.max,
+              Ut = Lt.step,
+              et = (0, Gt.clamp)(tt, 0, pt) / (pt || 1),
+              kt = Ut * Math.round(et * (bt - At) / Ut),
+              mt = "horizontal" === Rt ? kt + At : bt - kt;
+            return (0, Gt.clamp)(mt, At, bt)
+          })), ot(it(ht), "position", (function(tt) {
+            var pt = ht.state.grab,
+              Lt = ht.props,
+              Rt = Lt.orientation,
+              At = Lt.reverse,
+              bt = ht.slider,
+              Ut = It.orientation[Rt].coordinate,
+              et = At ? It.orientation[Rt].reverseDirection : It.orientation[Rt].direction,
+              kt = "client".concat((0, Gt.capitalize)(Ut)),
+              mt = tt.touches ? tt.touches[0][kt] : tt[kt],
+              Tt = bt.getBoundingClientRect()[et],
+              Ot = At ? Tt - mt - pt : mt - Tt - pt;
+            return ht.getValueFromPosition(Ot)
+          })), ot(it(ht), "coordinates", (function(tt) {
+            var pt = ht.state,
+              Lt = pt.limit,
+              Rt = pt.grab,
+              At = ht.props.orientation,
+              bt = ht.getValueFromPosition(tt),
+              Ut = ht.getPositionFromValue(bt),
+              Gt = "horizontal" === At ? Ut + Rt : Ut;
             return {
-              fill: "horizontal" === sP ? lP : AP - lP,
-              handle: lP,
-              label: lP
+              fill: "horizontal" === At ? Gt : Lt - Gt,
+              handle: Gt,
+              label: Gt
             }
-          })), HP(xP(RP), "renderLabels", (function(PP) {
-            return (0, wP.jsx)("ul", {
-              ref: function(PP) {
-                RP.labels = PP
+          })), ot(it(ht), "renderLabels", (function(tt) {
+            return (0, et.jsx)("ul", {
+              ref: function(tt) {
+                ht.labels = tt
               },
-              className: (0, fP.default)("rangeslider__labels"),
-              children: PP
+              className: (0, Rt.default)("rangeslider__labels"),
+              children: tt
             })
-          })), RP.state = {
+          })), ht.state = {
             active: !1,
             limit: 0,
             grab: 0
-          }, RP
+          }, ht
         }
-        return JP = SP, (RP = [{
+        return pt = bt, (ht = [{
           key: "componentDidMount",
           value: function() {
-            this.handleUpdate(), new GP.default(this.handleUpdate).observe(this.slider)
+            this.handleUpdate(), new Ut.default(this.handleUpdate).observe(this.slider)
           }
         }, {
           key: "render",
           value: function() {
-            var PP = this,
-              JP = this.props,
-              RP = JP.value,
-              AP = JP.orientation,
-              sP = JP.className,
-              SP = JP.tooltip,
-              GP = JP.reverse,
-              lP = JP.labels,
-              IP = JP.min,
-              gP = JP.max,
-              vP = JP.handleLabel,
-              yP = this.state.active,
-              zP = ZP.orientation[AP].dimension,
-              pP = GP ? ZP.orientation[AP].reverseDirection : ZP.orientation[AP].direction,
-              xP = this.getPositionFromValue(RP),
-              LP = this.coordinates(xP),
-              nP = HP({}, zP, "".concat(LP.fill, "px")),
-              DP = HP({}, pP, "".concat(LP.handle, "px")),
-              TP = SP && yP,
-              hP = [],
-              aP = Object.keys(lP);
-            if (aP.length > 0) {
-              var YP, iP = jP(aP = aP.sort((function(PP, JP) {
-                return GP ? PP - JP : JP - PP
+            var tt = this,
+              pt = this.props,
+              ht = pt.value,
+              Lt = pt.orientation,
+              At = pt.className,
+              bt = pt.tooltip,
+              Ut = pt.reverse,
+              Gt = pt.labels,
+              kt = pt.min,
+              mt = pt.max,
+              Ot = pt.handleLabel,
+              rt = this.state.active,
+              ft = It.orientation[Lt].dimension,
+              Kt = Ut ? It.orientation[Lt].reverseDirection : It.orientation[Lt].direction,
+              it = this.getPositionFromValue(ht),
+              qt = this.coordinates(it),
+              Qt = ot({}, ft, "".concat(qt.fill, "px")),
+              Yt = ot({}, Kt, "".concat(qt.handle, "px")),
+              Bt = bt && rt,
+              Dt = [],
+              Mt = Object.keys(Gt);
+            if (Mt.length > 0) {
+              var Ct, jt = Tt(Mt = Mt.sort((function(tt, pt) {
+                return Ut ? tt - pt : pt - tt
               })));
               try {
-                for (iP.s(); !(YP = iP.n()).done;) {
-                  var WP = YP.value,
-                    mP = this.getPositionFromValue(WP),
-                    OP = this.coordinates(mP),
-                    rP = HP({}, pP, "".concat(OP.label, "px"));
-                  hP.push((0, wP.jsx)("li", {
-                    className: (0, fP.default)("rangeslider__label-item"),
-                    "data-value": WP,
+                for (jt.s(); !(Ct = jt.n()).done;) {
+                  var lt = Ct.value,
+                    Xt = this.getPositionFromValue(lt),
+                    st = this.coordinates(Xt),
+                    dt = ot({}, Kt, "".concat(st.label, "px"));
+                  Dt.push((0, et.jsx)("li", {
+                    className: (0, Rt.default)("rangeslider__label-item"),
+                    "data-value": lt,
                     onMouseDown: this.handleDrag,
                     onTouchStart: this.handleStart,
                     onTouchEnd: this.handleEnd,
-                    style: rP,
-                    children: this.props.labels[WP]
-                  }, WP))
+                    style: dt,
+                    children: this.props.labels[lt]
+                  }, lt))
                 }
-              } catch (XP) {
-                iP.e(XP)
+              } catch (Wt) {
+                jt.e(Wt)
               } finally {
-                iP.f()
+                jt.f()
               }
             }
-            return (0, wP.jsxs)("div", {
-              ref: function(JP) {
-                PP.slider = JP
+            return (0, et.jsxs)("div", {
+              ref: function(pt) {
+                tt.slider = pt
               },
-              className: (0, fP.default)("rangeslider", "rangeslider-".concat(AP), {
-                "rangeslider-reverse": GP
-              }, sP),
+              className: (0, Rt.default)("rangeslider", "rangeslider-".concat(Lt), {
+                "rangeslider-reverse": Ut
+              }, At),
               onMouseDown: this.handleDrag,
               onMouseUp: this.handleEnd,
               onTouchStart: this.handleStart,
               onTouchEnd: this.handleEnd,
-              "aria-valuemin": IP,
-              "aria-valuemax": gP,
-              "aria-valuenow": RP,
-              "aria-orientation": AP,
-              children: [(0, wP.jsx)("div", {
+              "aria-valuemin": kt,
+              "aria-valuemax": mt,
+              "aria-valuenow": ht,
+              "aria-orientation": Lt,
+              children: [(0, et.jsx)("div", {
                 className: "rangeslider__fill",
-                style: nP
-              }), (0, wP.jsxs)("div", {
-                ref: function(JP) {
-                  PP.handle = JP
+                style: Qt
+              }), (0, et.jsxs)("div", {
+                ref: function(pt) {
+                  tt.handle = pt
                 },
                 className: "rangeslider__handle",
                 onMouseDown: this.handleStart,
                 onTouchMove: this.handleDrag,
                 onTouchEnd: this.handleEnd,
                 onKeyDown: this.handleKeyDown,
-                style: DP,
+                style: Yt,
                 tabIndex: 0,
-                children: [TP && (0, wP.jsx)("div", {
-                  ref: function(JP) {
-                    PP.tooltip = JP
+                children: [Bt && (0, et.jsx)("div", {
+                  ref: function(pt) {
+                    tt.tooltip = pt
                   },
                   className: "rangeslider__handle-tooltip",
-                  children: (0, wP.jsx)("span", {
-                    children: this.handleFormat(RP)
+                  children: (0, et.jsx)("span", {
+                    children: this.handleFormat(ht)
                   })
-                }), (0, wP.jsx)("div", {
+                }), (0, et.jsx)("div", {
                   className: "rangeslider__handle-label",
-                  children: vP
+                  children: Ot
                 })]
-              }), lP && this.renderLabels(hP)]
+              }), Gt && this.renderLabels(Dt)]
             })
           }
-        }]) && yP(JP.prototype, RP), AP && yP(JP, AP), Object.defineProperty(JP, "prototype", {
+        }]) && rt(pt.prototype, ht), Lt && rt(pt, Lt), Object.defineProperty(pt, "prototype", {
           writable: !1
-        }), SP
-      }(sP.Component);
-    HP(nP, "propTypes", {
-      min: SP.default.number,
-      max: SP.default.number,
-      step: SP.default.number,
-      value: SP.default.number,
-      orientation: SP.default.string,
-      tooltip: SP.default.bool,
-      reverse: SP.default.bool,
-      labels: SP.default.object,
-      handleLabel: SP.default.string,
-      format: SP.default.func,
-      onChangeStart: SP.default.func,
-      onChange: SP.default.func,
-      onChangeComplete: SP.default.func
-    }), HP(nP, "defaultProps", {
+        }), bt
+      }(At.Component);
+    ot(Qt, "propTypes", {
+      min: bt.default.number,
+      max: bt.default.number,
+      step: bt.default.number,
+      value: bt.default.number,
+      orientation: bt.default.string,
+      tooltip: bt.default.bool,
+      reverse: bt.default.bool,
+      labels: bt.default.object,
+      handleLabel: bt.default.string,
+      format: bt.default.func,
+      onChangeStart: bt.default.func,
+      onChange: bt.default.func,
+      onChangeComplete: bt.default.func
+    }), ot(Qt, "defaultProps", {
       min: 0,
       max: 100,
       step: 1,
@@ -445,359 +445,359 @@ export const modules = {
       labels: {},
       handleLabel: ""
     });
-    var DP = nP;
-    JP.default = DP
+    var Yt = Qt;
+    pt.default = Yt
   },
-  7079: (PP, JP, RP) => {
-    var AP;
-    JP.d = void 0;
-    var fP = ((AP = RP(7088)) && AP.__esModule ? AP : {
-      default: AP
+  7332: (tt, pt, ht) => {
+    var Lt;
+    pt.b = void 0;
+    var Rt = ((Lt = ht(7335)) && Lt.__esModule ? Lt : {
+      default: Lt
     }).default;
-    JP.d = fP
+    pt.b = Rt
   },
-  7099: (PP, JP) => {
-    Object.defineProperty(JP, "__esModule", {
+  7343: (tt, pt) => {
+    Object.defineProperty(pt, "__esModule", {
       value: !0
-    }), JP.capitalize = function(PP) {
-      return PP.charAt(0).toUpperCase() + PP.substr(1)
-    }, JP.clamp = function(PP, JP, RP) {
-      return Math.min(Math.max(PP, JP), RP)
+    }), pt.capitalize = function(tt) {
+      return tt.charAt(0).toUpperCase() + tt.substr(1)
+    }, pt.clamp = function(tt, pt, ht) {
+      return Math.min(Math.max(tt, pt), ht)
     }
   },
-  7052: (PP, JP, RP) => {
-    var AP = RP(7059);
+  7302: (tt, pt, ht) => {
+    var Lt = ht(7307);
 
-    function fP() {}
+    function Rt() {}
 
-    function sP() {}
-    sP.resetWarningCache = fP, PP.exports = function() {
-      function PP(PP, JP, RP, fP, sP, SP) {
-        if (SP !== AP) {
-          var GP = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw GP.name = "Invariant Violation", GP
+    function At() {}
+    At.resetWarningCache = Rt, tt.exports = function() {
+      function tt(tt, pt, ht, Rt, At, bt) {
+        if (bt !== Lt) {
+          var Ut = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw Ut.name = "Invariant Violation", Ut
         }
       }
 
-      function JP() {
-        return PP
+      function pt() {
+        return tt
       }
-      PP.isRequired = PP;
-      var RP = {
-        array: PP,
-        bigint: PP,
-        bool: PP,
-        func: PP,
-        number: PP,
-        object: PP,
-        string: PP,
-        symbol: PP,
-        any: PP,
-        arrayOf: JP,
-        element: PP,
-        elementType: PP,
-        instanceOf: JP,
-        node: PP,
-        objectOf: JP,
-        oneOf: JP,
-        oneOfType: JP,
-        shape: JP,
-        exact: JP,
-        checkPropTypes: sP,
-        resetWarningCache: fP
+      tt.isRequired = tt;
+      var ht = {
+        array: tt,
+        bigint: tt,
+        bool: tt,
+        func: tt,
+        number: tt,
+        object: tt,
+        string: tt,
+        symbol: tt,
+        any: tt,
+        arrayOf: pt,
+        element: tt,
+        elementType: tt,
+        instanceOf: pt,
+        node: tt,
+        objectOf: pt,
+        oneOf: pt,
+        oneOfType: pt,
+        shape: pt,
+        exact: pt,
+        checkPropTypes: At,
+        resetWarningCache: Rt
       };
-      return RP.PropTypes = RP, RP
+      return ht.PropTypes = ht, ht
     }
   },
-  7046: (PP, JP, RP) => {
-    PP.exports = RP(7052)()
+  7300: (tt, pt, ht) => {
+    tt.exports = ht(7302)()
   },
-  7059: PP => {
-    PP.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7307: tt => {
+    tt.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  7097: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => hP
+  7339: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      default: () => Dt
     });
-    var AP = function() {
+    var Lt = function() {
         if ("undefined" !== typeof Map) return Map;
 
-        function PP(PP, JP) {
-          var RP = -1;
-          return PP.some((function(PP, AP) {
-            return PP[0] === JP && (RP = AP, !0)
-          })), RP
+        function tt(tt, pt) {
+          var ht = -1;
+          return tt.some((function(tt, Lt) {
+            return tt[0] === pt && (ht = Lt, !0)
+          })), ht
         }
         return function() {
-          function JP() {
+          function pt() {
             this.__entries__ = []
           }
-          return Object.defineProperty(JP.prototype, "size", {
+          return Object.defineProperty(pt.prototype, "size", {
             get: function() {
               return this.__entries__.length
             },
             enumerable: !0,
             configurable: !0
-          }), JP.prototype.get = function(JP) {
-            var RP = PP(this.__entries__, JP),
-              AP = this.__entries__[RP];
-            return AP && AP[1]
-          }, JP.prototype.set = function(JP, RP) {
-            var AP = PP(this.__entries__, JP);
-            ~AP ? this.__entries__[AP][1] = RP : this.__entries__.push([JP, RP])
-          }, JP.prototype.delete = function(JP) {
-            var RP = this.__entries__,
-              AP = PP(RP, JP);
-            ~AP && RP.splice(AP, 1)
-          }, JP.prototype.has = function(JP) {
-            return !!~PP(this.__entries__, JP)
-          }, JP.prototype.clear = function() {
+          }), pt.prototype.get = function(pt) {
+            var ht = tt(this.__entries__, pt),
+              Lt = this.__entries__[ht];
+            return Lt && Lt[1]
+          }, pt.prototype.set = function(pt, ht) {
+            var Lt = tt(this.__entries__, pt);
+            ~Lt ? this.__entries__[Lt][1] = ht : this.__entries__.push([pt, ht])
+          }, pt.prototype.delete = function(pt) {
+            var ht = this.__entries__,
+              Lt = tt(ht, pt);
+            ~Lt && ht.splice(Lt, 1)
+          }, pt.prototype.has = function(pt) {
+            return !!~tt(this.__entries__, pt)
+          }, pt.prototype.clear = function() {
             this.__entries__.splice(0)
-          }, JP.prototype.forEach = function(PP, JP) {
-            void 0 === JP && (JP = null);
-            for (var RP = 0, AP = this.__entries__; RP < AP.length; RP++) {
-              var fP = AP[RP];
-              PP.call(JP, fP[1], fP[0])
+          }, pt.prototype.forEach = function(tt, pt) {
+            void 0 === pt && (pt = null);
+            for (var ht = 0, Lt = this.__entries__; ht < Lt.length; ht++) {
+              var Rt = Lt[ht];
+              tt.call(pt, Rt[1], Rt[0])
             }
-          }, JP
+          }, pt
         }()
       }(),
-      fP = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
-      sP = "undefined" !== typeof RP.g && RP.g.Math === Math ? RP.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
-      SP = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(sP) : function(PP) {
+      Rt = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
+      At = "undefined" !== typeof ht.g && ht.g.Math === Math ? ht.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
+      bt = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(At) : function(tt) {
         return setTimeout((function() {
-          return PP(Date.now())
+          return tt(Date.now())
         }), 1e3 / 60)
       };
-    var GP = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
-      lP = "undefined" !== typeof MutationObserver,
-      wP = function() {
-        function PP() {
-          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(PP, JP) {
-            var RP = !1,
-              AP = !1,
-              fP = 0;
+    var Ut = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
+      Gt = "undefined" !== typeof MutationObserver,
+      et = function() {
+        function tt() {
+          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(tt, pt) {
+            var ht = !1,
+              Lt = !1,
+              Rt = 0;
 
-            function sP() {
-              RP && (RP = !1, PP()), AP && lP()
+            function At() {
+              ht && (ht = !1, tt()), Lt && Gt()
             }
 
-            function GP() {
-              SP(sP)
+            function Ut() {
+              bt(At)
             }
 
-            function lP() {
-              var PP = Date.now();
-              if (RP) {
-                if (PP - fP < 2) return;
-                AP = !0
-              } else RP = !0, AP = !1, setTimeout(GP, JP);
-              fP = PP
+            function Gt() {
+              var tt = Date.now();
+              if (ht) {
+                if (tt - Rt < 2) return;
+                Lt = !0
+              } else ht = !0, Lt = !1, setTimeout(Ut, pt);
+              Rt = tt
             }
-            return lP
+            return Gt
           }(this.refresh.bind(this), 20)
         }
-        return PP.prototype.addObserver = function(PP) {
-          ~this.observers_.indexOf(PP) || this.observers_.push(PP), this.connected_ || this.connect_()
-        }, PP.prototype.removeObserver = function(PP) {
-          var JP = this.observers_,
-            RP = JP.indexOf(PP);
-          ~RP && JP.splice(RP, 1), !JP.length && this.connected_ && this.disconnect_()
-        }, PP.prototype.refresh = function() {
+        return tt.prototype.addObserver = function(tt) {
+          ~this.observers_.indexOf(tt) || this.observers_.push(tt), this.connected_ || this.connect_()
+        }, tt.prototype.removeObserver = function(tt) {
+          var pt = this.observers_,
+            ht = pt.indexOf(tt);
+          ~ht && pt.splice(ht, 1), !pt.length && this.connected_ && this.disconnect_()
+        }, tt.prototype.refresh = function() {
           this.updateObservers_() && this.refresh()
-        }, PP.prototype.updateObservers_ = function() {
-          var PP = this.observers_.filter((function(PP) {
-            return PP.gatherActive(), PP.hasActive()
+        }, tt.prototype.updateObservers_ = function() {
+          var tt = this.observers_.filter((function(tt) {
+            return tt.gatherActive(), tt.hasActive()
           }));
-          return PP.forEach((function(PP) {
-            return PP.broadcastActive()
-          })), PP.length > 0
-        }, PP.prototype.connect_ = function() {
-          fP && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), lP ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
+          return tt.forEach((function(tt) {
+            return tt.broadcastActive()
+          })), tt.length > 0
+        }, tt.prototype.connect_ = function() {
+          Rt && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), Gt ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
             attributes: !0,
             childList: !0,
             characterData: !0,
             subtree: !0
           })) : (document.addEventListener("DOMSubtreeModified", this.refresh), this.mutationEventsAdded_ = !0), this.connected_ = !0)
-        }, PP.prototype.disconnect_ = function() {
-          fP && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
-        }, PP.prototype.onTransitionEnd_ = function(PP) {
-          var JP = PP.propertyName,
-            RP = void 0 === JP ? "" : JP;
-          GP.some((function(PP) {
-            return !!~RP.indexOf(PP)
+        }, tt.prototype.disconnect_ = function() {
+          Rt && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
+        }, tt.prototype.onTransitionEnd_ = function(tt) {
+          var pt = tt.propertyName,
+            ht = void 0 === pt ? "" : pt;
+          Ut.some((function(tt) {
+            return !!~ht.indexOf(tt)
           })) && this.refresh()
-        }, PP.getInstance = function() {
-          return this.instance_ || (this.instance_ = new PP), this.instance_
-        }, PP.instance_ = null, PP
+        }, tt.getInstance = function() {
+          return this.instance_ || (this.instance_ = new tt), this.instance_
+        }, tt.instance_ = null, tt
       }(),
-      IP = function(PP, JP) {
-        for (var RP = 0, AP = Object.keys(JP); RP < AP.length; RP++) {
-          var fP = AP[RP];
-          Object.defineProperty(PP, fP, {
-            value: JP[fP],
+      kt = function(tt, pt) {
+        for (var ht = 0, Lt = Object.keys(pt); ht < Lt.length; ht++) {
+          var Rt = Lt[ht];
+          Object.defineProperty(tt, Rt, {
+            value: pt[Rt],
             enumerable: !1,
             writable: !1,
             configurable: !0
           })
         }
-        return PP
+        return tt
       },
-      gP = function(PP) {
-        return PP && PP.ownerDocument && PP.ownerDocument.defaultView || sP
+      mt = function(tt) {
+        return tt && tt.ownerDocument && tt.ownerDocument.defaultView || At
       },
-      jP = LP(0, 0, 0, 0);
+      Tt = qt(0, 0, 0, 0);
 
-    function vP(PP) {
-      return parseFloat(PP) || 0
+    function Ot(tt) {
+      return parseFloat(tt) || 0
     }
 
-    function yP(PP) {
-      for (var JP = [], RP = 1; RP < arguments.length; RP++) JP[RP - 1] = arguments[RP];
-      return JP.reduce((function(JP, RP) {
-        return JP + vP(PP["border-" + RP + "-width"])
+    function rt(tt) {
+      for (var pt = [], ht = 1; ht < arguments.length; ht++) pt[ht - 1] = arguments[ht];
+      return pt.reduce((function(pt, ht) {
+        return pt + Ot(tt["border-" + ht + "-width"])
       }), 0)
     }
 
-    function zP(PP) {
-      var JP = PP.clientWidth,
-        RP = PP.clientHeight;
-      if (!JP && !RP) return jP;
-      var AP = gP(PP).getComputedStyle(PP),
-        fP = function(PP) {
-          for (var JP = {}, RP = 0, AP = ["top", "right", "bottom", "left"]; RP < AP.length; RP++) {
-            var fP = AP[RP],
-              sP = PP["padding-" + fP];
-            JP[fP] = vP(sP)
+    function ft(tt) {
+      var pt = tt.clientWidth,
+        ht = tt.clientHeight;
+      if (!pt && !ht) return Tt;
+      var Lt = mt(tt).getComputedStyle(tt),
+        Rt = function(tt) {
+          for (var pt = {}, ht = 0, Lt = ["top", "right", "bottom", "left"]; ht < Lt.length; ht++) {
+            var Rt = Lt[ht],
+              At = tt["padding-" + Rt];
+            pt[Rt] = Ot(At)
           }
-          return JP
-        }(AP),
-        sP = fP.left + fP.right,
-        SP = fP.top + fP.bottom,
-        GP = vP(AP.width),
-        lP = vP(AP.height);
-      if ("border-box" === AP.boxSizing && (Math.round(GP + sP) !== JP && (GP -= yP(AP, "left", "right") + sP), Math.round(lP + SP) !== RP && (lP -= yP(AP, "top", "bottom") + SP)), ! function(PP) {
-          return PP === gP(PP).document.documentElement
-        }(PP)) {
-        var wP = Math.round(GP + sP) - JP,
-          IP = Math.round(lP + SP) - RP;
-        1 !== Math.abs(wP) && (GP -= wP), 1 !== Math.abs(IP) && (lP -= IP)
+          return pt
+        }(Lt),
+        At = Rt.left + Rt.right,
+        bt = Rt.top + Rt.bottom,
+        Ut = Ot(Lt.width),
+        Gt = Ot(Lt.height);
+      if ("border-box" === Lt.boxSizing && (Math.round(Ut + At) !== pt && (Ut -= rt(Lt, "left", "right") + At), Math.round(Gt + bt) !== ht && (Gt -= rt(Lt, "top", "bottom") + bt)), ! function(tt) {
+          return tt === mt(tt).document.documentElement
+        }(tt)) {
+        var et = Math.round(Ut + At) - pt,
+          kt = Math.round(Gt + bt) - ht;
+        1 !== Math.abs(et) && (Ut -= et), 1 !== Math.abs(kt) && (Gt -= kt)
       }
-      return LP(fP.left, fP.top, GP, lP)
+      return qt(Rt.left, Rt.top, Ut, Gt)
     }
-    var pP = "undefined" !== typeof SVGGraphicsElement ? function(PP) {
-      return PP instanceof gP(PP).SVGGraphicsElement
-    } : function(PP) {
-      return PP instanceof gP(PP).SVGElement && "function" === typeof PP.getBBox
+    var Kt = "undefined" !== typeof SVGGraphicsElement ? function(tt) {
+      return tt instanceof mt(tt).SVGGraphicsElement
+    } : function(tt) {
+      return tt instanceof mt(tt).SVGElement && "function" === typeof tt.getBBox
     };
 
-    function xP(PP) {
-      return fP ? pP(PP) ? function(PP) {
-        var JP = PP.getBBox();
-        return LP(0, 0, JP.width, JP.height)
-      }(PP) : zP(PP) : jP
+    function it(tt) {
+      return Rt ? Kt(tt) ? function(tt) {
+        var pt = tt.getBBox();
+        return qt(0, 0, pt.width, pt.height)
+      }(tt) : ft(tt) : Tt
     }
 
-    function LP(PP, JP, RP, AP) {
+    function qt(tt, pt, ht, Lt) {
       return {
-        x: PP,
-        y: JP,
-        width: RP,
-        height: AP
+        x: tt,
+        y: pt,
+        width: ht,
+        height: Lt
       }
     }
-    var HP = function() {
-        function PP(PP) {
-          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = LP(0, 0, 0, 0), this.target = PP
+    var ot = function() {
+        function tt(tt) {
+          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = qt(0, 0, 0, 0), this.target = tt
         }
-        return PP.prototype.isActive = function() {
-          var PP = xP(this.target);
-          return this.contentRect_ = PP, PP.width !== this.broadcastWidth || PP.height !== this.broadcastHeight
-        }, PP.prototype.broadcastRect = function() {
-          var PP = this.contentRect_;
-          return this.broadcastWidth = PP.width, this.broadcastHeight = PP.height, PP
-        }, PP
+        return tt.prototype.isActive = function() {
+          var tt = it(this.target);
+          return this.contentRect_ = tt, tt.width !== this.broadcastWidth || tt.height !== this.broadcastHeight
+        }, tt.prototype.broadcastRect = function() {
+          var tt = this.contentRect_;
+          return this.broadcastWidth = tt.width, this.broadcastHeight = tt.height, tt
+        }, tt
       }(),
-      ZP = function(PP, JP) {
-        var RP = function(PP) {
-          var JP = PP.x,
-            RP = PP.y,
-            AP = PP.width,
-            fP = PP.height,
-            sP = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
-            SP = Object.create(sP.prototype);
-          return IP(SP, {
-            x: JP,
-            y: RP,
-            width: AP,
-            height: fP,
-            top: RP,
-            right: JP + AP,
-            bottom: fP + RP,
-            left: JP
-          }), SP
-        }(JP);
-        IP(this, {
-          target: PP,
-          contentRect: RP
+      It = function(tt, pt) {
+        var ht = function(tt) {
+          var pt = tt.x,
+            ht = tt.y,
+            Lt = tt.width,
+            Rt = tt.height,
+            At = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
+            bt = Object.create(At.prototype);
+          return kt(bt, {
+            x: pt,
+            y: ht,
+            width: Lt,
+            height: Rt,
+            top: ht,
+            right: pt + Lt,
+            bottom: Rt + ht,
+            left: pt
+          }), bt
+        }(pt);
+        kt(this, {
+          target: tt,
+          contentRect: ht
         })
       },
-      nP = function() {
-        function PP(PP, JP, RP) {
-          if (this.activeObservations_ = [], this.observations_ = new AP, "function" !== typeof PP) throw new TypeError("The callback provided as parameter 1 is not a function.");
-          this.callback_ = PP, this.controller_ = JP, this.callbackCtx_ = RP
+      Qt = function() {
+        function tt(tt, pt, ht) {
+          if (this.activeObservations_ = [], this.observations_ = new Lt, "function" !== typeof tt) throw new TypeError("The callback provided as parameter 1 is not a function.");
+          this.callback_ = tt, this.controller_ = pt, this.callbackCtx_ = ht
         }
-        return PP.prototype.observe = function(PP) {
+        return tt.prototype.observe = function(tt) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(PP instanceof gP(PP).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var JP = this.observations_;
-            JP.has(PP) || (JP.set(PP, new HP(PP)), this.controller_.addObserver(this), this.controller_.refresh())
+            if (!(tt instanceof mt(tt).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var pt = this.observations_;
+            pt.has(tt) || (pt.set(tt, new ot(tt)), this.controller_.addObserver(this), this.controller_.refresh())
           }
-        }, PP.prototype.unobserve = function(PP) {
+        }, tt.prototype.unobserve = function(tt) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(PP instanceof gP(PP).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var JP = this.observations_;
-            JP.has(PP) && (JP.delete(PP), JP.size || this.controller_.removeObserver(this))
+            if (!(tt instanceof mt(tt).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var pt = this.observations_;
+            pt.has(tt) && (pt.delete(tt), pt.size || this.controller_.removeObserver(this))
           }
-        }, PP.prototype.disconnect = function() {
+        }, tt.prototype.disconnect = function() {
           this.clearActive(), this.observations_.clear(), this.controller_.removeObserver(this)
-        }, PP.prototype.gatherActive = function() {
-          var PP = this;
-          this.clearActive(), this.observations_.forEach((function(JP) {
-            JP.isActive() && PP.activeObservations_.push(JP)
+        }, tt.prototype.gatherActive = function() {
+          var tt = this;
+          this.clearActive(), this.observations_.forEach((function(pt) {
+            pt.isActive() && tt.activeObservations_.push(pt)
           }))
-        }, PP.prototype.broadcastActive = function() {
+        }, tt.prototype.broadcastActive = function() {
           if (this.hasActive()) {
-            var PP = this.callbackCtx_,
-              JP = this.activeObservations_.map((function(PP) {
-                return new ZP(PP.target, PP.broadcastRect())
+            var tt = this.callbackCtx_,
+              pt = this.activeObservations_.map((function(tt) {
+                return new It(tt.target, tt.broadcastRect())
               }));
-            this.callback_.call(PP, JP, PP), this.clearActive()
+            this.callback_.call(tt, pt, tt), this.clearActive()
           }
-        }, PP.prototype.clearActive = function() {
+        }, tt.prototype.clearActive = function() {
           this.activeObservations_.splice(0)
-        }, PP.prototype.hasActive = function() {
+        }, tt.prototype.hasActive = function() {
           return this.activeObservations_.length > 0
-        }, PP
+        }, tt
       }(),
-      DP = "undefined" !== typeof WeakMap ? new WeakMap : new AP,
-      TP = function PP(JP) {
-        if (!(this instanceof PP)) throw new TypeError("Cannot call a class as a function.");
+      Yt = "undefined" !== typeof WeakMap ? new WeakMap : new Lt,
+      Bt = function tt(pt) {
+        if (!(this instanceof tt)) throw new TypeError("Cannot call a class as a function.");
         if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-        var RP = wP.getInstance(),
-          AP = new nP(JP, RP, this);
-        DP.set(this, AP)
+        var ht = et.getInstance(),
+          Lt = new Qt(pt, ht, this);
+        Yt.set(this, Lt)
       };
-    ["observe", "unobserve", "disconnect"].forEach((function(PP) {
-      TP.prototype[PP] = function() {
-        var JP;
-        return (JP = DP.get(this))[PP].apply(JP, arguments)
+    ["observe", "unobserve", "disconnect"].forEach((function(tt) {
+      Bt.prototype[tt] = function() {
+        var pt;
+        return (pt = Yt.get(this))[tt].apply(pt, arguments)
       }
     }));
-    const hP = "undefined" !== typeof sP.ResizeObserver ? sP.ResizeObserver : TP
+    const Dt = "undefined" !== typeof At.ResizeObserver ? At.ResizeObserver : Bt
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

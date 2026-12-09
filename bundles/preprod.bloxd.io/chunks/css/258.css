@@ -1,669 +1,549 @@
-.CharCustomisationBody {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  width: 100%
+@keyframes newPlayerDealRise {
+  0% {
+    opacity: 0;
+    translate: 0 .8rem
+  }
 }
 
-.CharCustomisationBody .CharCustomisationBodyInner {
-  align-items: stretch;
-  display: flex;
-  flex-grow: 1;
-  min-height: 0;
-  position: relative;
-  width: 100%
+@keyframes newPlayerDealDrop {
+  0% {
+    opacity: 0;
+    translate: 0 -.6rem
+  }
 }
 
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper {
+@keyframes newPlayerDealPop {
+  0% {
+    opacity: 0;
+    scale: .3
+  }
+}
+
+@keyframes newPlayerDealSlide {
+  0% {
+    translate: 0 .8rem
+  }
+}
+
+@keyframes newPlayerDealGrow {
+  0% {
+    scale: .6
+  }
+}
+
+@keyframes newPlayerDealStamp {
+  0% {
+    opacity: 0;
+    scale: 2.2
+  }
+
+  60% {
+    opacity: 1;
+    scale: .9
+  }
+
+  to {
+    scale: 1
+  }
+}
+
+@keyframes newPlayerDealRaysTurn {
+  0% {
+    opacity: 0;
+    rotate: -40deg
+  }
+
+  15% {
+    opacity: 1
+  }
+}
+
+@keyframes newPlayerDealSparkle {
+
+  0%,
+  55%,
+  to {
+    opacity: 0;
+    scale: .2
+  }
+
+  70% {
+    opacity: 1;
+    scale: 1
+  }
+}
+
+@keyframes newPlayerDealSheen {
+  0% {
+    translate: -110% 0
+  }
+
+  20%,
+  to {
+    translate: 110% 0
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel {
+  animation-duration: .35s;
   box-sizing: border-box;
-  flex-shrink: 0;
-  height: 100%;
-  isolation: isolate;
+  max-height: 94vh;
+  max-height: 94dvh;
+  max-width: 94vw;
+  overflow-x: hidden;
   overflow-y: auto;
-  padding-bottom: 1rem;
-  scrollbar-gutter: stable;
-  width: 46rem
+  padding: 1.6rem 1.6rem 1.2rem;
+  white-space: normal;
+  width: min(56rem, 94vw)
 }
 
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSection {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 40rem;
-  padding: 0 1.4rem 1rem
+.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel .GenericPopupExitButton .NewButton {
+  transform-origin: top right
 }
 
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSection.CharCustomisationSectionPending {
-  min-height: 40rem
+.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel {
+  background: radial-gradient(circle at 50% 52%, #545efa, #463bd9 45%, #222a9f);
+  border: 1px solid #ffb914;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32)
 }
 
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionHeading {
+@media(orientation:portrait)and (max-width:600px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel {
+    box-sizing: border-box;
+    max-width: none;
+    padding: 1.2rem .7rem .9rem;
+    width: calc(100vw - 2rem)
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealPopupPanel {
+    padding: .8rem 1.2rem .7rem
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup {
+  container: newPlayerDealPopup/inline-size;
   align-items: center;
-  background-color: #2b3249;
-  border-bottom: .2rem solid hsla(0, 0%, 95%, .1);
-  color: #ffb914;
-  display: flex;
-  font-size: 1.8rem;
-  gap: .6rem;
-  margin: 0 0 .5rem;
-  padding: .6rem .25rem;
-  position: sticky;
-  top: 0;
-  z-index: 2
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationBodyHeader {
-  align-items: center;
-  background-color: #303a59;
-  color: #ffb914;
-  display: flex;
-  gap: .5rem;
-  margin-bottom: .5rem;
-  padding: .5rem 1rem
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationBodyHeader .GoldButton {
-  box-shadow: none;
   color: #fff;
-  margin-left: 1rem
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationBodyHeader .GoldButton .ButtonBody {
-  padding: .3rem .5rem
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .EmoteLoadoutSummary {
-  background-color: rgba(57, 73, 128, .4);
-  border: .3rem solid #394980;
-  box-sizing: border-box;
-  color: #ffb914;
   display: flex;
   flex-direction: column;
-  gap: .25rem;
-  margin-bottom: .5rem;
-  padding: .5rem .75rem;
+  gap: .8rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1;
+  text-align: center;
+  text-shadow: -2px -2px 0 #1a1f2e, -2px -1px 0 #1a1f2e, -2px 0 0 #1a1f2e, -2px 1px 0 #1a1f2e, -2px 2px 0 #1a1f2e, -1px -2px 0 #1a1f2e, -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, -1px 2px 0 #1a1f2e, 0 -2px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 0 2px 0 #1a1f2e, 1px -2px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e, 1px 2px 0 #1a1f2e, 2px -2px 0 #1a1f2e, 2px -1px 0 #1a1f2e, 2px 0 0 #1a1f2e, 2px 1px 0 #1a1f2e, 2px 2px 0 #1a1f2e
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle .svg-inline--fa,
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle .svg-inline--fa path:only-of-type,
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle {
+  animation: newPlayerDealDrop .35s cubic-bezier(.2, .9, .3, 1) .1s backwards
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub {
+  color: #fcd373;
+  font-size: 1.45rem;
+  font-weight: 900;
+  text-align: center;
+  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub .svg-inline--fa,
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub .svg-inline--fa path:only-of-type,
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub {
+  animation: newPlayerDealDrop .35s cubic-bezier(.2, .9, .3, 1) .16s backwards
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealClock {
+  animation: newPlayerDealRise .3s cubic-bezier(.2, .9, .3, 1) .22s backwards
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealClock {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealClock .NewPlayerDealClockLimit {
+  color: #ffb914;
+  margin-left: .6rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks {
   width: 100%
 }
 
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .EmoteLoadoutSummary .EmoteLoadoutSummaryText {
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack {
+  animation: newPlayerDealSlide .35s cubic-bezier(.2, .9, .3, 1) .28s backwards;
+  background: rgba(57, 73, 128, .4);
+  isolation: isolate
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack~.NewPlayerDealPack {
+  animation-delay: .36s
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt {
+  height: 8rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt img {
+  animation: newPlayerDealPop .45s cubic-bezier(.3, 1.5, .5, 1) .4s backwards
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt img {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt .NewPlayerDealTag {
+  animation: newPlayerDealStamp .35s ease-out .75s backwards
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt .NewPlayerDealTag {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+  animation: newPlayerDealPop .4s cubic-bezier(.3, 1.5, .5, 1) .55s backwards;
+  font-size: 2.2rem
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealSplit {
+  animation: newPlayerDealPop .35s cubic-bezier(.3, 1.5, .5, 1) .7s backwards;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  font-size: 1rem
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealSplit {
+    animation: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy {
+  animation: newPlayerDealGrow .35s cubic-bezier(.3, 1.5, .5, 1) .85s backwards;
+  border-color: #ffb914;
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32);
   font-size: 1.4rem
 }
 
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .EmoteLoadoutSummary .EmoteLoadoutSummaryHint {
-  color: #cfcfcf;
-  font-size: 1.1rem
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationActions {
-  align-items: center;
-  display: flex;
-  gap: 1rem;
-  justify-content: center;
-  padding-bottom: 1rem;
-  width: 100%
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationGroup {
-  background-color: rgba(57, 73, 128, .4);
-  border: .3rem solid #394980;
-  font-size: .8rem;
-  margin-bottom: .5rem;
-  overflow: hidden;
-  position: relative
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationGroup .CharCustomisationGroupLabel {
-  color: #ffb914;
-  font-size: 1.5rem;
-  font-weight: 800;
-  padding: .4rem .75rem
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems {
-  grid-gap: .5rem;
-  align-items: center;
-  display: grid;
-  gap: .5rem;
-  grid-template-columns: repeat(6, minmax(0, 1fr))
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems.CharCustomisationSectionItemsWide {
-  grid-template-columns: repeat(2, minmax(0, 1fr))
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems+.CharCustomisationSectionItems {
-  margin-top: .5rem
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper {
-  margin: 0;
-  width: auto
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.CharCustomPartWrapperProfileEffect {
-  box-sizing: border-box;
-  height: 4rem;
-  padding: .3rem
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper {
-  align-items: center;
-  background-color: rgba(182, 131, 14, .2);
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  justify-content: center;
-  width: 100%
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPart {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding-bottom: .3rem;
-  width: 100%
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPart .EmoteCustomPartIcon {
-  aspect-ratio: 1/1;
-  background-position: 50%;
-  background-repeat: no-repeat;
-  background-size: contain;
-  width: 100%
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPart .EmoteCustomPartLabel {
-  color: #fcd373;
-  font-size: 1rem;
-  text-align: center
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer {
-  align-items: stretch;
-  display: flex;
-  height: 2.5rem;
-  justify-content: center;
-  width: 100%
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartSlotBadge {
-  align-items: center;
-  background-color: #ffb914;
-  color: #303a59;
-  display: flex;
-  font-size: 1rem;
-  justify-content: center;
-  padding: 0 .3rem;
-  pointer-events: none;
-  width: 1.5rem
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle {
-  align-items: center;
-  background-color: #ffb914;
-  border: none;
-  color: #303a59;
-  cursor: pointer;
-  display: flex;
-  flex-grow: 1;
-  font-size: 1.2rem;
-  justify-content: center;
-  transition: transform .1s, background-color .1s
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleEquipped {
-  background-color: #e34f4f
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleDisabled {
-  cursor: not-allowed;
-  opacity: .4
-}
-
-@media(hover:hover) {
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleDisabled:hover {
-    transform: none
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy {
+    animation: none
   }
 }
 
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleDisabled.pad-focused {
-  transform: none
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy .ButtonBody {
+  padding-block: .55rem
 }
 
-@media(hover:none) {
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper .EmoteCustomPartToggleContainer .EmoteCustomPartToggle.EmoteCustomPartToggleDisabled:active {
-    transform: none
-  }
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper {
-  align-items: center;
-  border: .2rem solid transparent;
-  border-radius: 0;
-  cursor: pointer;
-  display: flex;
-  height: 7rem;
-  justify-content: center;
-  margin: .5rem;
-  position: relative;
-  transition: transform .1s, background-color .1s, border-color .1s;
-  width: 7rem
-}
-
-@media(hover:hover) {
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper:hover {
-    transform: scale(1.05)
-  }
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper.pad-focused {
-  transform: scale(1.05)
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper.SelectedCharCustomPartWrapper {
-  background-color: rgba(255, 185, 20, .15);
-  border-color: #ffb914
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper.TryingOnCharCustomPartWrapper {
-  background-color: rgba(255, 185, 20, .15);
-  border-color: #ffb914;
-  border-style: dashed
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper.DisabledCharCustomPartWrapper {
-  filter: brightness(.5)
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon {
-  color: #ffb914;
-  font-size: 2rem;
-  opacity: .7;
-  position: absolute;
-  right: 50%;
-  text-shadow: -1px -1px 0 #303a59, -1px 0 0 #303a59, -1px 1px 0 #303a59, 0 -1px 0 #303a59, 0 0 0 #303a59, 0 1px 0 #303a59, 1px -1px 0 #303a59, 1px 0 0 #303a59, 1px 1px 0 #303a59;
-  top: 50%;
-  transform: translate(50%, -50%)
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon .svg-inline--fa,
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon .svg-inline--fa path:only-of-type,
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .LockedCosmeticIcon.svg-inline--fa path:only-of-type {
-  stroke: #303a59;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon {
-  bottom: .3rem;
-  color: #fff;
-  font-size: 1.1rem;
-  position: absolute;
-  right: .3rem;
-  text-shadow: -1px -1px 0 #303a59, -1px 0 0 #303a59, -1px 1px 0 #303a59, 0 -1px 0 #303a59, 0 0 0 #303a59, 0 1px 0 #303a59, 1px -1px 0 #303a59, 1px 0 0 #303a59, 1px 1px 0 #303a59
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon .svg-inline--fa,
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon .svg-inline--fa path:only-of-type,
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPartColoursIcon.svg-inline--fa path:only-of-type {
-  stroke: #303a59;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPart {
-  height: 85%;
-  width: 85%
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomPartWrapper .CharCustomPart.CharCustomProfileEffect {
-  height: 100%;
-  width: 100%
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid {
-  grid-gap: .5rem;
-  box-sizing: border-box;
-  display: grid;
-  gap: .5rem;
-  grid-template-columns: repeat(4, 1fr);
-  padding: .5rem;
-  width: 100%
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard {
-  align-items: center;
-  border: .2rem solid transparent;
-  cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  position: relative;
-  transition: transform .15s, border-color .15s, background-color .15s
-}
-
-@media(hover:hover) {
-  .CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard:hover {
-    transform: scale(1.05)
-  }
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard.pad-focused {
-  transform: scale(1.05)
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard.CharacterPresetCardActive {
-  background-color: rgba(255, 185, 20, .15);
-  border-color: #ffb914
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard.CharacterPresetCardTryingOn {
-  background-color: rgba(255, 185, 20, .15);
-  border-color: #ffb914;
-  border-style: dashed
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon {
-  color: #ffb914;
-  font-size: 2.4rem;
-  opacity: .7;
-  position: absolute;
-  right: 50%;
-  text-shadow: -1px -1px 0 #303a59, -1px 0 0 #303a59, -1px 1px 0 #303a59, 0 -1px 0 #303a59, 0 0 0 #303a59, 0 1px 0 #303a59, 1px -1px 0 #303a59, 1px 0 0 #303a59, 1px 1px 0 #303a59;
-  top: 50%;
-  transform: translate(50%, -50%)
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon .svg-inline--fa,
-.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon .svg-inline--fa path:only-of-type,
-.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .LockedCosmeticIcon.svg-inline--fa path:only-of-type {
-  stroke: #303a59;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid .CharacterPresetCard .CharacterPresetCardPreview {
-  background-position: 50%;
-  background-repeat: no-repeat;
-  background-size: contain;
-  height: 10rem;
-  width: 8rem
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  height: 100%;
-  justify-content: center;
-  position: relative;
-  width: 12rem
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn>.CharCustomisationPiecePanel {
-  left: 1rem;
-  max-height: calc(100% - 2rem);
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%)
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn>.CharCustomisationPreviewActions {
-  bottom: 1rem;
-  display: flex;
-  justify-content: flex-end;
-  left: 1rem;
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy:after {
+  animation: newPlayerDealSheen 4s ease-in-out 1.3s infinite;
+  background: linear-gradient(105deg, transparent 30%, hsla(42, 96%, 72%, .7) 50%, transparent 70%);
+  content: "";
+  inset: 0;
   pointer-events: none;
   position: absolute;
-  right: 1rem
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn>.CharCustomisationPreviewActions .CharCustomisationGet {
-  font-size: 1.25rem;
-  min-width: 0;
-  pointer-events: auto
-}
-
-@media(pointer:coarse) {
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewColumn>.CharCustomisationPreviewActions .CharCustomisationGet {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreview {
-  align-items: center;
-  box-sizing: border-box;
-  display: flex;
-  flex: 1 1;
-  justify-content: center;
-  min-height: 0;
-  overflow: hidden;
-  position: relative
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreview .CharCustomisationPreviewCanvas {
-  height: 100%;
-  outline: none;
-  transform: translateY(7%);
-  width: 100%
-}
-
-.CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreviewFallback {
-  font-size: 5rem
-}
-
-@media(orientation:portrait)and (max-width:1200px) {
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper {
-    overflow-x: hidden;
-    width: calc(11.2rem + 1.5vmin)
-  }
-
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSection {
-    padding-left: .9rem;
-    padding-right: .9rem
-  }
-
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionHeading {
-    font-size: 1.4rem
-  }
-
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems,
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems.CharCustomisationSectionItemsWide {
-    grid-template-columns: minmax(0, 1fr)
-  }
-
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper {
-    justify-self: center
-  }
-
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper,
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.EmoteCustomPartWrapper {
-    width: 7rem
-  }
-
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisPartSelectorWrapper .CharCustomisationSectionItems .CharCustomPartWrapper.CharCustomPartWrapperProfileEffect {
-    width: 100%
-  }
-
-  .CharCustomisationBody .CharCustomisationBodyInner .CharacterPresetsGrid {
-    grid-template-columns: minmax(0, 1fr)
-  }
-
-  .CharCustomisationBody .CharCustomisationBodyInner .CharCustomisationPreview {
-    aspect-ratio: 3/4;
-    flex: 0 1 auto;
-    height: auto;
-    max-height: 100%;
-    min-height: 0
-  }
-}
-
-.SavedOutfits .SavedOutfitSlot {
-  display: grid;
-  position: relative
-}
-
-.SavedOutfits.CharCustomisationGroup .CharacterPresetsGrid.SavedOutfitsGrid {
-  padding-top: 1.75rem
-}
-
-.SavedOutfits .SavedOutfitDeleteButton {
-  background: none;
-  border: none;
-  bottom: calc(100% - .5rem);
-  box-sizing: content-box;
-  color: inherit;
-  color: #cfcfcf;
-  cursor: pointer;
-  font: inherit;
-  font-size: 1.2rem;
-  letter-spacing: inherit;
-  line-height: inherit;
-  line-height: 1;
-  margin: 0;
-  padding: .4rem .65rem;
-  position: absolute;
-  right: .4rem;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit;
+  translate: -110% 0;
   z-index: 1
 }
 
-@media(hover:hover) {
-  .SavedOutfits .SavedOutfitDeleteButton:hover {
-    color: #ff8a80
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy:after {
+    display: none
   }
 }
 
-.SavedOutfits .SavedOutfitDeleteButton.pad-focused {
-  color: #ff8a80
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy[data-off-screen]:after,
+html[data-app-covered] .WholeAppWrapper .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy:after {
+  animation-play-state: paused
 }
 
-@media(hover:none) {
-  .SavedOutfits .SavedOutfitDeleteButton:active {
-    color: #ff8a80
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy.DisabledNewButton:after,
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy.LoadingNewButton:after {
+  display: none
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight {
+  inset: -1rem 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: -1
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackRays {
+  animation: newPlayerDealRaysTurn 3s cubic-bezier(.2, .6, .3, 1) .4s backwards;
+  background: radial-gradient(closest-side, hsla(42, 96%, 72%, .55), hsla(42, 96%, 72%, 0) 70%), repeating-conic-gradient(from 0deg, hsla(42, 96%, 72%, .28) 0deg 8deg, transparent 8deg 30deg);
+  inset: 0;
+  -webkit-mask-image: radial-gradient(closest-side, #000 25%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 25%, transparent 100%);
+  position: absolute
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackSparkle {
+  animation: newPlayerDealSparkle 2.4s ease-in-out 1.2s infinite;
+  background: #fcd373;
+  height: .7rem;
+  left: 30%;
+  opacity: 0;
+  position: absolute;
+  rotate: 45deg;
+  top: 28%;
+  width: .7rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackSparkle+.NewPlayerDealPackSparkle {
+  animation-delay: 2s;
+  height: .5rem;
+  left: 68%;
+  top: 34%;
+  width: .5rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackSparkle+.NewPlayerDealPackSparkle+.NewPlayerDealPackSparkle {
+  animation-delay: 2.8s;
+  height: .45rem;
+  left: 58%;
+  top: 68%;
+  width: .45rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight[data-off-screen] .NewPlayerDealPackSparkle,
+html[data-app-covered] .WholeAppWrapper .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackSparkle {
+  animation-play-state: paused
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackRays {
+    animation: none
   }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPackLight .NewPlayerDealPackSparkle {
+    display: none
+  }
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack {
+  gap: 1.4rem;
+  padding: 1rem 1.4rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackArt {
+  flex-basis: 12rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+  flex-shrink: 0
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+  font-size: 3rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealBuy {
+  flex: 0 1 auto;
+  font-size: 1.6rem;
+  min-width: 13rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackArt {
+  width: 12rem
+}
+
+.NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealNoThanks {
+  font-size: 1.1rem;
+  width: 12rem
 }
 
 @media(pointer:coarse) {
-  .SavedOutfits .SavedOutfitDeleteButton:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) max(1.2rem/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-@media(orientation:portrait)and (max-width:1200px) {
-  .SavedOutfits.CharCustomisationGroup .CharacterPresetsGrid.SavedOutfitsGrid {
-    padding-top: .5rem
-  }
-
-  .SavedOutfits .SavedOutfitSlot.SavedOutfitSlotFilled {
-    padding-right: 2rem
-  }
-
-  .SavedOutfits .SavedOutfitDeleteButton {
-    bottom: auto;
-    right: .25rem;
-    top: .4rem
-  }
-}
-
-@media(orientation:portrait)and (max-width:1200px)and (pointer:coarse) {
-  .SavedOutfits .SavedOutfitDeleteButton:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-@media(hover:hover) {
-  .SavedOutfits .SavedOutfitSlot:hover .SavedOutfitCard {
-    transform: scale(1.05)
-  }
-}
-
-.SavedOutfits .SavedOutfitSlot.pad-focused .SavedOutfitCard {
-  transform: scale(1.05)
-}
-
-.SavedOutfits .SavedOutfitCard {
-  font-size: 1rem;
-  font-weight: 800;
-  justify-content: center;
-  min-height: 10rem;
-  overflow: hidden
-}
-
-.SavedOutfits .SavedOutfitCard.SavedOutfitCardEmpty {
-  color: #cfcfcf
-}
-
-.SavedOutfits .SavedOutfitCard .SavedOutfitCardPicture {
-  font-size: 4rem;
-  isolation: isolate;
-  padding-bottom: .34em
-}
-
-.SavedOutfits .SavedOutfitCard .SecondaryButton {
-  position: relative
-}
-
-@media(pointer:coarse) {
-  .SavedOutfits .SavedOutfitCard .SecondaryButton {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealNoThanks {
     box-sizing: border-box;
     min-height: 44px;
     min-width: 44px
   }
 }
 
-@media(orientation:portrait)and (max-width:1200px) {
-  .SavedOutfits .SavedOutfitCard.SavedOutfitCardEmpty {
-    min-height: 0;
-    padding: .5rem
+@container newPlayerDealPopup (max-width: 50rem) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack {
+    flex-direction: column;
+    gap: .6rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackArt {
+    flex: 0 0 auto;
+    width: 12rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+    align-items: center
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealBuy {
+    align-self: stretch
   }
 }
 
-@media(orientation:portrait)and (max-width:1200px)and (pointer:coarse) {
-  .SavedOutfits .SavedOutfitCard.SavedOutfitCardEmpty {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
+@media(orientation:portrait)and (max-width:600px) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup {
+    gap: .6rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle {
+    font-size: 2rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub {
+    font-size: 1.05rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount,
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+    font-size: 1.7rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealSplit {
+    font-size: .85rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack {
+    flex-direction: column;
+    gap: .5rem;
+    padding: .8rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackArt {
+    flex: 0 0 auto;
+    height: 7rem;
+    width: 10rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+    align-items: center
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealBuy {
+    align-self: stretch;
+    flex: 0 0 auto;
+    font-size: 1.3rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackArt {
+    height: 5rem;
+    width: 6rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealBuy {
+    font-size: .8rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealNoThanks {
+    font-size: 1rem
   }
 }
 
-.RankLockedCosmeticPopup .RankLockedCosmeticPicture {
-  align-items: center;
-  background-color: #3c4b68;
-  border-radius: 0;
-  display: flex;
-  height: 8rem;
-  justify-content: center;
-  margin: 1rem auto;
-  width: 8rem
-}
+@media(orientation:landscape)and (max-height:500px) {
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup {
+    gap: .45rem
+  }
 
-.RankLockedCosmeticPopup .RankLockedCosmeticPicture .CharCustomPart {
-  height: 85%;
-  width: 85%
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupTitle {
+    font-size: 2rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPopupSub {
+    font-size: 1.05rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealClock.NewPlayerDealClockBig {
+    font-size: 1rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt {
+    height: 5.5rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack {
+    padding: .6rem 1.2rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackArt {
+    flex-basis: 8.5rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+    font-size: 2.4rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackArt {
+    height: 3.6rem;
+    width: 7rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+    font-size: 1.7rem
+  }
+
+  .NewPlayerDealPopupPanel .NewPlayerDealPopup .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealBuy {
+    font-size: 1.05rem
+  }
 }
 
 @keyframes rainbowShimmer {
@@ -765,76 +645,472 @@
   }
 }
 
-.CharCustomisationPiecePanel {
+@keyframes loginResumeHighlight {
+
+  0%,
+  to {
+    filter: none;
+    transform: scale(1)
+  }
+
+  50% {
+    filter: drop-shadow(0 0 .8rem rgba(252, 211, 115, .9));
+    transform: scale(1.08)
+  }
+}
+
+.NewPlayerDealClock {
   align-items: center;
-  background-color: #303a59;
+  background-color: #1a1f2e;
+  border: 1px solid #0f0f0f;
   border-radius: 0;
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  max-height: 100%;
-  padding: .5rem
+  color: #fff;
+  display: inline-flex;
+  font-size: 1rem;
+  font-weight: 900;
+  gap: .4rem;
+  padding: .15rem .6rem;
+  white-space: nowrap
 }
 
-.CharCustomisationPiecePanel .CharCustomisationPiecePanelIcon {
+.NewPlayerDealClock svg {
   color: #ffb914;
-  flex-shrink: 0;
-  font-size: 1.6rem
+  height: .95em;
+  width: .95em
 }
 
-.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours {
+.NewPlayerDealClock.NewPlayerDealClockBig {
+  font-size: 1.2rem
+}
+
+.NewPlayerDealPacks {
+  grid-row-gap: .8rem;
+  align-items: stretch;
+  display: grid;
+  min-width: 0;
+  row-gap: .8rem
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack {
+  align-items: center;
+  background: radial-gradient(circle at 50% 52%, #545efa, #463bd9 45%, #222a9f);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
   display: flex;
+  gap: 1rem;
+  min-width: 0;
+  padding: .4rem .8rem
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt {
+  align-items: center;
+  display: flex;
+  flex: 0 0 7rem;
+  height: 5.2rem;
+  justify-content: center;
+  position: relative
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt .NewPlayerDealTag {
+  background-color: #ffb914;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  color: #1a1f2e;
+  font-size: 1rem;
+  font-weight: 900;
+  left: -.6rem;
+  letter-spacing: .02em;
+  line-height: 1.15;
+  padding: .1rem .55rem;
+  position: absolute;
+  rotate: -7deg;
+  text-shadow: none;
+  text-transform: uppercase;
+  top: -.5rem;
+  white-space: nowrap
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: .15rem;
+  min-width: 0
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 900;
+  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount .svg-inline--fa,
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount .svg-inline--fa path:only-of-type,
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealSplit {
+  align-self: center;
+  background-color: #1dd06d;
+  color: #1a1f2e;
+  font-size: max(.8rem, 10px);
+  font-weight: 900;
+  padding: .05rem .4rem;
+  text-align: center;
+  text-shadow: none
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy {
+  font-size: 1.15rem;
+  font-weight: 800
+}
+
+@media(pointer:coarse) {
+  .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy .ButtonBody {
+  white-space: normal
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack.NewPlayerDealPackHighlight {
+  animation: loginResumeHighlight .8s ease-in-out 3;
+  outline: 3px solid #fff;
+  outline-offset: -3px
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .NewPlayerDealPacks .NewPlayerDealPack {
+    gap: .5rem;
+    padding: .35rem .5rem
+  }
+
+  .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt {
+    flex-basis: 4.6rem;
+    height: 3.8rem
+  }
+
+  .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt .NewPlayerDealTag {
+    font-size: .8rem;
+    left: -.4rem;
+    padding: .02rem .3rem;
+    top: -.35rem
+  }
+
+  .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+    font-size: 1.35rem
+  }
+
+  .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy {
+    font-size: .9rem
+  }
+}
+
+.NewPlayerDealPacks .NewPlayerDealDivider {
+  display: flex;
+  justify-content: center;
+  padding: 0 1.1rem
+}
+
+.NewPlayerDealPacks .NewPlayerDealDivider i {
+  background-color: #ffb914;
+  display: block;
+  width: 4px
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .NewPlayerDealPacks .NewPlayerDealDivider {
+    padding: 0 .5rem
+  }
+}
+
+.NewPlayerDealPacks .NewPlayerDealUnder {
+  display: flex;
+  grid-column: 1/-1;
+  justify-content: center
+}
+
+.NewPlayerDealPacks .NewPlayerDealUnder .NewPlayerDealLimit {
+  background-color: #ffb914;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  color: #1a1f2e;
+  font-size: .95rem;
+  font-weight: 900;
+  letter-spacing: .02em;
+  padding: .1rem .7rem;
+  text-shadow: none;
+  white-space: nowrap
+}
+
+.NewPlayerDealPacks.NewPlayerDealPacksOne {
+  grid-template-columns: 1fr
+}
+
+.NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealBuy {
+  flex: 0 1000 auto;
+  min-width: 11rem
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealBuy {
+    min-width: 7.6rem
+  }
+}
+
+.NewPlayerDealPacks.NewPlayerDealPacksTwo {
+  grid-template-columns: 1fr auto 1fr
+}
+
+.NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack {
   flex-direction: column;
   gap: .4rem;
-  min-height: 0;
-  overflow-y: auto;
-  padding: .2rem;
-  scrollbar-color: #3c4b68 transparent;
-  scrollbar-width: thin
+  padding: .6rem
 }
 
-.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours::-webkit-scrollbar {
-  height: 6px;
-  width: 6px
+.NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackArt {
+  flex: 0 0 auto;
+  height: 6.5rem;
+  width: 9rem
 }
 
-.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours::-webkit-scrollbar-track {
-  background-color: transparent
+.NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackText {
+  align-items: center
 }
 
-.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours::-webkit-scrollbar-thumb {
-  background-color: #3c4b68;
-  border-radius: 0
+.NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealBuy {
+  align-self: stretch;
+  flex: 0 0 auto
 }
 
-.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption {
-  border: .2rem solid #0f0f0f;
+@media(orientation:portrait)and (max-width:600px) {
+  .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack {
+    gap: .3rem;
+    padding: .4rem
+  }
+
+  .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackArt {
+    height: 4rem;
+    width: 5.5rem
+  }
+
+  .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealBuy {
+    font-size: .8rem
+  }
+}
+
+.NewPlayerDealNotice {
+  background-color: #1a1f2e;
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  font-size: 1rem;
+  padding: .15rem .6rem;
+  text-align: center
+}
+
+.NewPlayerDealBanner {
+  grid-gap: .6rem 1.4rem;
+  align-items: center;
+  background: radial-gradient(circle at 50% 52%, #545efa, #463bd9 45%, #222a9f);
+  border: 1px solid #ffb914;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
-  cursor: pointer;
-  flex-shrink: 0;
-  height: 2.6rem;
-  padding: 0;
-  transition: transform .15s;
-  width: 2.6rem
+  color: #fff;
+  display: grid;
+  gap: .6rem 1.4rem;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  grid-template-rows: 1fr;
+  padding: .7rem 1.2rem 1rem;
+  width: 100%
 }
 
-@media(hover:hover) {
-  .CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption:hover {
-    transform: scale(1.1)
+.NewPlayerDealBanner .NewPlayerDealBannerHead {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: .35rem
+}
+
+.NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle {
+  font-size: 1.8rem;
+  font-weight: 900;
+  line-height: 1.1;
+  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+}
+
+.NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle .svg-inline--fa,
+.NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle .svg-inline--fa path:only-of-type,
+.NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.NewPlayerDealBanner .NewPlayerDealPacks .NewPlayerDealPack {
+  background: rgba(57, 73, 128, .4)
+}
+
+.NewPlayerDealBanner .NewPlayerDealPacks {
+  align-self: stretch;
+  grid-template-rows: 1fr auto
+}
+
+.NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealBuy {
+  font-size: 1.05rem
+}
+
+.NewPlayerDealBanner .NewPlayerDealNotice {
+  grid-column: 1/-1;
+  justify-self: center
+}
+
+.NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+  align-items: center;
+  align-items: safe center
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .NewPlayerDealBanner {
+    gap: .5rem;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    padding: .6rem .6rem .9rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealBannerHead {
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: .3rem .6rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle {
+    font-size: 1.35rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealClock {
+    font-size: .85rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+    align-items: normal
   }
 }
 
-.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption.pad-focused {
-  transform: scale(1.1)
-}
+@container dealBannerSlot (max-width: 44rem) {
+  .NewPlayerDealBanner {
+    gap: .5rem;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    padding: .6rem .6rem .9rem
+  }
 
-@media(hover:none) {
-  .CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption:active {
-    transform: scale(1.1)
+  .NewPlayerDealBanner .NewPlayerDealBannerHead {
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: .3rem .6rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle {
+    font-size: 1.35rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealClock {
+    font-size: .85rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+    align-items: normal
   }
 }
 
-.CharCustomisationPiecePanel .CharCustomisationPiecePanelColours .CosmeticColorOption.CosmeticColorOptionSelected {
-  border: .25rem solid #ffb914
+.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealAddedPopup {
+  white-space: normal
+}
+
+.NewPlayerDealAdded {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem
+}
+
+.NewPlayerDealAdded .NewPlayerDealAddedHead {
+  align-items: center;
+  display: flex;
+  font-size: 1.5rem;
+  font-weight: 900;
+  gap: .5rem
+}
+
+.NewPlayerDealAdded .NewPlayerDealAddedHead svg {
+  color: #1dd06d
+}
+
+.NewPlayerDealAdded .NewPlayerDealAddedOk {
+  width: 12rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealGiftNoticePopup {
+  white-space: normal
+}
+
+.NewPlayerDealGiftNotice {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+  min-width: 18rem
+}
+
+.NewPlayerDealGiftNotice .NewPlayerDealGiftNoticeRows {
+  grid-gap: .4rem 1.2rem;
+  align-items: center;
+  display: grid;
+  font-size: 1.2rem;
+  font-weight: 800;
+  gap: .4rem 1.2rem;
+  grid-template-columns: auto auto;
+  text-align: left
+}
+
+.NewPlayerDealGiftNotice .NewPlayerDealGiftNoticeRows .PremiumCurrencyAmount {
+  justify-self: end
+}
+
+.NewPlayerDealGiftNotice .NewPlayerDealGiftNoticeWhy {
+  color: #f2f2f2;
+  font-size: 1rem
+}
+
+.NewPlayerDealGiftNotice .NewPlayerDealGiftNoticeOk {
+  width: 12rem
 }

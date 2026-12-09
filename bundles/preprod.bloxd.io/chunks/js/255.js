@@ -1,249 +1,370 @@
 export const id = 255;
-export const ids = [254, 255];
+export const ids = [255];
 export const modules = {
-  39909: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => pP,
-      g: () => vP,
-      h: () => zP
+  40461: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => At
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(4063),
-      SP = RP(39921),
-      GP = RP(39937),
-      lP = RP(1442),
-      wP = RP(39917),
-      IP = RP(39930),
-      gP = RP(1536);
+    var Lt = ht(64),
+      Rt = ht(5143);
 
-    function jP(PP) {
-      let {
-        achievementKey: JP,
-        unlockedAt: RP
-      } = PP;
-      const {
-        t: AP,
-        selectedLanguage: fP
-      } = (0, lP.A)(), GP = (0, sP.i)(JP), jP = SP.g.getDefinition(JP);
-      if (!GP || !jP) return null;
-      const vP = null === RP ? jP.title : `${jP.title}\n${AP("achievements:unlockedOn",{date:(0,IP.c)(fP.code,RP)})}`;
-      return (0, gP.jsx)("span", {
-        className: "UnlockedAchievementIcon",
-        title: vP,
-        children: (0, gP.jsx)(wP.b, {
-          scope: GP.scope,
-          id: GP.name,
-          locked: !1
-        })
-      })
-    }
-
-    function vP(PP) {
-      var JP;
-      let {
-        unlock: RP,
-        onPick: AP
-      } = PP;
-      const {
-        t: fP
-      } = (0, lP.A)(), sP = null === RP.achKey ? null : SP.g.getDefinition(RP.achKey);
-      if (null !== RP.achKey && !sP) return null;
-      const GP = null !== RP.achKey ? (0, gP.jsx)(jP, {
-        achievementKey: RP.achKey,
-        unlockedAt: RP.achUnlockedAt
-      }) : (0, gP.jsx)("span", {
-        className: "UnlockedAchievementIcon",
-        title: fP("achievements:secretTitle"),
-        children: (0, gP.jsx)(yP, {
-          scope: RP.achScope
-        })
-      });
-      return AP ? (0, gP.jsx)("button", {
-        type: "button",
-        className: "RecentAchievementButton",
-        "aria-label": null !== (JP = null === sP || void 0 === sP ? void 0 : sP.title) && void 0 !== JP ? JP : fP("achievements:secretTitle"),
-        onClick: AP,
-        children: GP
-      }) : GP
-    }
-
-    function yP(PP) {
-      let {
-        scope: JP
-      } = PP;
-      return (0, gP.jsx)(wP.b, {
-        scope: JP,
-        id: "",
-        locked: !1,
-        hidden: !0
-      })
-    }
-
-    function zP(PP) {
-      return SP.g.getKnownKeys(PP)
-    }
-
-    function pP(PP) {
-      let {
-        showcase: JP,
-        compact: RP = !1,
-        showsEmptySlots: AP = !1,
-        onPick: sP
-      } = PP;
-      const lP = zP(JP);
-      return (0, gP.jsx)("div", {
-        className: fP()("AchievementShowcaseBanner", {
-          Compact: RP
-        }),
-        children: Array.from({
-          length: AP ? GP.d : lP.length
-        }, ((PP, JP) => {
-          const AP = JP < lP.length ? lP[JP] : null,
-            GP = null === AP ? null : SP.g.getDefinition(AP),
-            wP = (0, gP.jsxs)(gP.Fragment, {
-              children: [null !== AP && (0, gP.jsx)(jP, {
-                achievementKey: AP,
-                unlockedAt: null
-              }), !RP && GP && (0, gP.jsx)("span", {
-                className: "AchievementShowcaseSlotTitle",
-                children: GP.title
-              })]
-            });
-          return sP && null !== AP && GP ? (0, gP.jsx)("button", {
-            type: "button",
-            className: "AchievementShowcaseSlot Pickable",
-            "aria-label": GP.title,
-            onClick: () => {
-              sP(AP)
-            },
-            children: wP
-          }, AP) : (0, gP.jsx)("div", {
-            className: fP()("AchievementShowcaseSlot", {
-              Empty: null === GP
-            }),
-            children: wP
-          }, null !== AP && void 0 !== AP ? AP : `empty${JP}`)
-        }))
-      })
+    function At(tt, pt, ht) {
+      const At = (0, Lt.useRef)(null),
+        {
+          width: bt,
+          height: Ut
+        } = (0, Rt.e)(tt);
+      (0, Lt.useEffect)((() => {
+        const ht = pt(tt.current);
+        return At.current = ht, () => {
+          ht.close(), At.current = null
+        }
+      }), [tt, pt]), (0, Lt.useEffect)((() => {
+        bt <= 0 || Ut <= 0 || At.current.resize(bt, Ut)
+      }), [bt, Ut]), (0, Lt.useEffect)((() => {
+        At.current.show(ht)
+      }), [ht])
     }
   },
-  39903: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      ProfileCardAchievements: () => jP,
-      default: () => gP
+  40430: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Tt,
+      h: () => mt,
+      j: () => Gt
     });
-    RP(39906);
-    var AP = RP(39953),
-      fP = RP(1442),
-      sP = RP(1706),
-      SP = RP(39909),
-      GP = RP(39930),
-      lP = RP(39941),
-      wP = RP(39945),
-      IP = RP(1536);
+    var Lt = ht(40442),
+      Rt = ht(40437);
 
-    function gP(PP) {
-      let {
-        player: JP
-      } = PP;
-      const RP = (0, lP.f)((0, lP.b)(JP));
-      return "loaded" === RP.status && null !== RP.response.achView && (0, wP.l)(RP.response.achView, !1) ? (0, IP.jsx)(jP, {
-        view: RP.response.achView
-      }) : null
+    function At(tt, pt) {
+      let [ht, Lt, Rt] = tt;
+      return [0, .5, 1].map((tt => ({
+        timeFraction: tt,
+        rotation: {
+          LL: "catmull-rom-spline",
+          point: [ht, Lt, Rt + (.5 === tt ? pt : 0)]
+        }
+      })))
     }
 
-    function jP(PP) {
-      var JP;
-      let {
-        view: RP
-      } = PP;
-      const {
-        t: lP,
-        selectedLanguage: wP
-      } = (0, fP.A)();
-      if (!AP.d && 0 === RP.achShowcase.length) return null;
-      const gP = (0, AP.l)(null !== (JP = RP.achXp) && void 0 !== JP ? JP : 0);
-      return (0, IP.jsxs)("div", {
-        className: "ProfileCardAchievements",
-        children: [AP.d && (0, IP.jsxs)("span", {
-          className: "ProfileCardAchievementsLevel SmallTextBold",
-          title: (0, GP.Q)(lP, wP.code, gP),
-          style: {
-            color: (0, AP.h)(gP.level)
-          },
-          children: [(0, IP.jsx)(sP.b, {
-            name: "trophy"
-          }), lP("achievements:accountLevel", {
-            level: gP.level.toLocaleString(wP.code)
-          })]
-        }), (0, IP.jsx)(SP.e, {
-          showcase: RP.achShowcase,
-          compact: !0
-        })]
-      })
-    }
-  },
-  39945: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => jP,
-      e: () => lP,
-      f: () => gP,
-      h: () => wP,
-      k: () => SP,
-      l: () => GP
-    });
-    var AP = RP(39921),
-      fP = RP(4067),
-      sP = RP(4063);
-
-    function SP(PP) {
-      return PP.achRecent.length > 0 || PP.achSets.some((PP => PP.achUnlocked > 0))
-    }
-
-    function GP(PP, JP) {
-      var RP;
-      return JP || (null !== (RP = PP.achXp) && void 0 !== RP ? RP : 0) > 0 || SP(PP)
-    }
-
-    function lP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AP.g;
-      const RP = [],
-        SP = [];
-      let GP = 0;
-      for (const AP of PP) {
-        const PP = JP.getDefinition(AP);
-        PP && (JP.isClaimableIn(AP, []) ? (RP.push(AP), GP += (0, fP.hb)(PP)) : SP.push((0, sP.i)(AP).scope))
-      }
-      if (0 === RP.length && 0 === SP.length) return null;
-      const lP = new Set(SP);
+    function bt(tt, pt, ht) {
       return {
-        keys: RP,
-        xp: GP,
-        inGames: SP.length,
-        inGameScope: 1 === lP.size ? [...lP][0] : null
+        Sh: 3200,
+        loop: !0,
+        tL: {
+          Root: {
+            timeline: [0, .5, 1].map((tt => ({
+              timeFraction: tt,
+              position: {
+                LL: "catmull-rom-spline",
+                point: [0, .5 === tt ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((tt => ({
+              timeFraction: tt,
+              rotation: {
+                LL: "catmull-rom-spline",
+                point: [0, .25 === tt ? .12 : .75 === tt ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: At(tt, ht)
+          },
+          ArmRightMesh: {
+            timeline: At(pt, -ht)
+          }
+        }
+      }
+    }
+    const Ut = bt([0, 0, 0], [0, 0, 0], .07),
+      Gt = (0, Rt.c)((0, Lt.e)(Ut), "mobIdle"),
+      et = bt([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      kt = bt([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      mt = (0, Rt.c)((0, Lt.e)(et), "gunReady"),
+      Tt = (0, Rt.c)((0, Lt.e)(kt), "gunAimed")
+  },
+  37510: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => At
+    });
+    const Lt = {
+        yaw: .61 * Math.PI,
+        pitch: Math.PI / 2.05,
+        radius: 30,
+        target: [0, 0, 0]
+      },
+      Rt = {
+        ...Lt,
+        radius: 33,
+        target: [0, 3.9, 0]
+      },
+      At = {
+        player: Lt,
+        store: Rt,
+        showcase: {
+          ...Rt,
+          target: [0, 1.9, 0]
+        }
+      }
+  },
+  40437: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Rt,
+      d: () => At
+    });
+    const Lt = new WeakMap;
+
+    function Rt(tt, pt) {
+      return Lt.set(tt, pt), tt
+    }
+
+    function At(tt) {
+      var pt;
+      return null !== (pt = Lt.get(tt)) && void 0 !== pt ? pt : null
+    }
+  },
+  37503: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => At,
+      g: () => et
+    });
+    var Lt = ht(1901),
+      Rt = ht(37510);
+
+    function At(tt) {
+      var pt;
+      return {
+        ...Rt.e.store,
+        yaw: Rt.e.store.yaw + (null !== (pt = Lt.b[tt].previewYaw) && void 0 !== pt ? pt : 0)
       }
     }
 
-    function wP(PP) {
-      return PP.achSets.filter((PP => PP.achScope !== fP.nb && PP.achUnlocked > 0)).sort(((PP, JP) => JP.achUnlocked - PP.achUnlocked || JP.achUnlocked / JP.achTotal - PP.achUnlocked / PP.achTotal))
+    function bt(tt, pt) {
+      tt instanceof Promise ? tt.then(pt).catch((tt => {
+        console.error("Couldn't open the preview", tt)
+      })) : pt(tt)
     }
-    const IP = 4;
-
-    function gP(PP) {
-      return PP > IP + 1 ? IP : PP
+    class Ut {
+      constructor(tt) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, bt(tt, (tt => {
+          this.closed ? tt.close() : (this.opened = tt, null !== this.size && tt.resize(this.size.width, this.size.height), null !== this.view && tt.show(this.view))
+        }))
+      }
+      show(tt) {
+        var pt;
+        this.view = tt, null === (pt = this.opened) || void 0 === pt || pt.show(tt)
+      }
+      resize(tt, pt) {
+        var ht;
+        this.size = {
+          width: tt,
+          height: pt
+        }, null === (ht = this.opened) || void 0 === ht || ht.resize(tt, pt)
+      }
+      close() {
+        var tt;
+        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+      }
     }
-
-    function jP(PP) {
-      return PP.achRecent.filter((JP => null === JP.achKey || !PP.achShowcase.includes(JP.achKey)))
+    class Gt {
+      constructor(tt) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(tt).then((tt => tt.ready)), bt(tt, (tt => {
+          if (this.closed) tt.close();
+          else {
+            this.opened = tt, null !== this.size && tt.resize(...this.size);
+            for (const [pt, ht] of this.cosmetics) tt.setCosmetic(pt, ht);
+            null !== this.armour && tt.setArmour(this.armour), this.still && tt.setStill(!0), this.parked && tt.setParked(!0)
+          }
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var tt, pt;
+        return null !== (tt = null === (pt = this.opened) || void 0 === pt ? void 0 : pt.isReady()) && void 0 !== tt && tt
+      }
+      setCosmetic(tt, pt) {
+        var ht;
+        this.cosmetics.set(tt, pt), null === (ht = this.opened) || void 0 === ht || ht.setCosmetic(tt, pt)
+      }
+      setNametag(tt) {
+        var pt;
+        null === (pt = this.opened) || void 0 === pt || pt.setNametag(tt)
+      }
+      playEmote(tt) {
+        var pt;
+        null === (pt = this.opened) || void 0 === pt || pt.playEmote(tt)
+      }
+      setArmour(tt) {
+        var pt;
+        this.armour = tt, null === (pt = this.opened) || void 0 === pt || pt.setArmour(tt)
+      }
+      setParked(tt) {
+        var pt;
+        this.parked = tt, null === (pt = this.opened) || void 0 === pt || pt.setParked(tt)
+      }
+      setStill(tt) {
+        var pt;
+        this.still = tt, null === (pt = this.opened) || void 0 === pt || pt.setStill(tt)
+      }
+      setOrbit(tt) {
+        var pt;
+        null === (pt = this.opened) || void 0 === pt || pt.setOrbit(tt)
+      }
+      resetCamera() {
+        var tt;
+        null === (tt = this.opened) || void 0 === tt || tt.resetCamera()
+      }
+      async untilDrawn(tt) {
+        var pt;
+        await this.ready, await (null === (pt = this.opened) || void 0 === pt ? void 0 : pt.untilDrawn(tt))
+      }
+      resize() {
+        for (var tt, pt = arguments.length, ht = new Array(pt), Lt = 0; Lt < pt; Lt++) ht[Lt] = arguments[Lt];
+        this.size = ht, null === (tt = this.opened) || void 0 === tt || tt.resize(...ht)
+      }
+      close() {
+        var tt;
+        this.closed = !0, null === (tt = this.opened) || void 0 === tt || tt.close(), this.opened = null
+      }
+    }
+    const et = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(tt) {
+        this.host = tt
+      }
+      setDefaultHost(tt) {
+        this.makeDefault = tt
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(tt) {
+        return new Ut(this.current().openMob(tt))
+      }
+      openPet(tt) {
+        return new Ut(this.current().openPet(tt))
+      }
+      openMobLineup(tt) {
+        return new Ut(this.current().openMobLineup(tt))
+      }
+      client() {
+        return this.current().client
+      }
+      sharesCharacter() {
+        return !0 === this.current().sharesCharacter
+      }
+      openCharacter(tt, pt) {
+        return new Gt(this.current().openCharacter(tt, pt))
+      }
     }
   },
-  37218: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  37499: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Lt.c,
+      g: () => bt,
+      j: () => Lt.g
     });
-    const AP = 10
+    var Lt = ht(37503);
+    class Rt {
+      constructor(tt) {
+        this.load = tt, this.loaded = null, this.loading = null
+      }
+      run(tt) {
+        return null !== this.loaded ? tt(this.loaded) : (this.loading ??= this.load().then((tt => (this.loaded = tt, tt)), (tt => {
+          throw this.loading = null, tt
+        })), this.loading.then(tt))
+      }
+    }
+    class At {
+      constructor() {
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Rt((() => Promise.all([ht.e(94), ht.e(127), ht.e(305), ht.e(304), ht.e(328), ht.e(329), ht.e(98), ht.e(95), ht.e(99), ht.e(326), ht.e(96), ht.e(97), ht.e(336), ht.e(330), ht.e(335), ht.e(333), ht.e(325), ht.e(354), ht.e(301), ht.e(316), ht.e(331), ht.e(334), ht.e(101), ht.e(289), ht.e(292), ht.e(125), ht.e(229), ht.e(146), ht.e(100), ht.e(191)]).then((() => ht(45871))))), this.characterScene = new Rt((() => Promise.all([ht.e(94), ht.e(127), ht.e(305), ht.e(304), ht.e(328), ht.e(329), ht.e(98), ht.e(95), ht.e(99), ht.e(326), ht.e(96), ht.e(97), ht.e(336), ht.e(330), ht.e(335), ht.e(333), ht.e(180), ht.e(325), ht.e(354), ht.e(301), ht.e(316), ht.e(331), ht.e(334), ht.e(101), ht.e(251), ht.e(289), ht.e(292), ht.e(280), ht.e(125), ht.e(229), ht.e(146), ht.e(100), ht.e(317), ht.e(190)]).then((() => ht(45990)))))
+      }
+      openMob(tt) {
+        return this.mobScene.run((pt => pt.openMobPreview(tt)))
+      }
+      openPet(tt) {
+        return this.mobScene.run((pt => pt.openPetPreview(tt)))
+      }
+      openMobLineup(tt) {
+        return this.mobScene.run((pt => pt.openMobLineupPreview(tt)))
+      }
+      openCharacter(tt, pt) {
+        return this.characterScene.run((ht => ht.openCharacterPreview(tt, pt)))
+      }
+    }
+
+    function bt(tt) {
+      return Lt.g.openMobLineup(tt)
+    }
+    Lt.g.setDefaultHost((() => new At))
+  },
+  57930: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      FrontlineMvpLineup: () => kt
+    });
+    var Lt = ht(64),
+      Rt = ht(1330),
+      At = ht.n(Rt),
+      bt = ht(37499),
+      Ut = ht(40430),
+      Gt = ht(40461),
+      et = ht(1504);
+    const kt = (0, Lt.memo)((function(tt) {
+      let {
+        players: pt,
+        className: ht
+      } = tt;
+      const Rt = (0, Lt.useRef)(null),
+        kt = (0, Lt.useMemo)((() => pt.map((tt => {
+          let {
+            cosmetics: pt,
+            size: ht,
+            heldGun: Lt
+          } = tt;
+          return {
+            cosmetics: pt,
+            size: ht,
+            bC: Lt.name,
+            animation: Lt.aimed ? Ut.d : Ut.h
+          }
+        }))), [pt]),
+        mt = function(tt) {
+          const [pt, ht] = (0, Lt.useState)([]);
+          return (0, Lt.useEffect)((() => {
+            ht(tt.map((() => !1)));
+            const pt = tt.map(((tt, pt) => {
+              let {
+                showAfterMs: Lt
+              } = tt;
+              return window.setTimeout((() => {
+                ht((tt => tt.map(((tt, ht) => tt || ht === pt))))
+              }), Lt)
+            }));
+            return () => {
+              for (const tt of pt) window.clearTimeout(tt)
+            }
+          }), [tt]), pt
+        }(pt),
+        Tt = (0, Lt.useMemo)((() => ({
+          figures: kt,
+          shown: mt
+        })), [kt, mt]);
+      return (0, Gt.d)(Rt, bt.g, Tt), (0, et.jsx)("div", {
+        className: At()("MobPreview", ht),
+        ref: Rt
+      })
+    }))
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

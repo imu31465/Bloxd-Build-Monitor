@@ -1,248 +1,133 @@
 export const id = 306;
 export const ids = [306];
 export const modules = {
-  41681: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => fP
+  41251: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Rt
     });
-    var AP = RP(41688);
-    class fP {
-      static GetPlanes(PP) {
-        const JP = [];
-        for (let RP = 0; RP < 6; RP++) JP.push(new AP.b(0, 0, 0, 0));
-        return fP.GetPlanesToRef(PP, JP), JP
+    var Lt = ht(41258);
+    class Rt {
+      static get LastCreatedEngine() {
+        return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
       }
-      static GetNearPlaneToRef(PP, JP) {
-        const RP = PP.m;
-        JP.normal.x = RP[3] + RP[2], JP.normal.y = RP[7] + RP[6], JP.normal.z = RP[11] + RP[10], JP.d = RP[15] + RP[14], JP.normalize()
-      }
-      static GetFarPlaneToRef(PP, JP) {
-        const RP = PP.m;
-        JP.normal.x = RP[3] - RP[2], JP.normal.y = RP[7] - RP[6], JP.normal.z = RP[11] - RP[10], JP.d = RP[15] - RP[14], JP.normalize()
-      }
-      static GetLeftPlaneToRef(PP, JP) {
-        const RP = PP.m;
-        JP.normal.x = RP[3] + RP[0], JP.normal.y = RP[7] + RP[4], JP.normal.z = RP[11] + RP[8], JP.d = RP[15] + RP[12], JP.normalize()
-      }
-      static GetRightPlaneToRef(PP, JP) {
-        const RP = PP.m;
-        JP.normal.x = RP[3] - RP[0], JP.normal.y = RP[7] - RP[4], JP.normal.z = RP[11] - RP[8], JP.d = RP[15] - RP[12], JP.normalize()
-      }
-      static GetTopPlaneToRef(PP, JP) {
-        const RP = PP.m;
-        JP.normal.x = RP[3] - RP[1], JP.normal.y = RP[7] - RP[5], JP.normal.z = RP[11] - RP[9], JP.d = RP[15] - RP[13], JP.normalize()
-      }
-      static GetBottomPlaneToRef(PP, JP) {
-        const RP = PP.m;
-        JP.normal.x = RP[3] + RP[1], JP.normal.y = RP[7] + RP[5], JP.normal.z = RP[11] + RP[9], JP.d = RP[15] + RP[13], JP.normalize()
-      }
-      static GetPlanesToRef(PP, JP) {
-        fP.GetNearPlaneToRef(PP, JP[0]), fP.GetFarPlaneToRef(PP, JP[1]), fP.GetLeftPlaneToRef(PP, JP[2]), fP.GetRightPlaneToRef(PP, JP[3]), fP.GetTopPlaneToRef(PP, JP[4]), fP.GetBottomPlaneToRef(PP, JP[5])
-      }
-      static IsPointInFrustum(PP, JP) {
-        for (let RP = 0; RP < 6; RP++)
-          if (JP[RP].dotCoordinate(PP) < 0) return !1;
-        return !0
+      static get LastCreatedScene() {
+        return this._LastCreatedScene
       }
     }
+    Rt.Instances = [], Rt.OnEnginesDisposedObservable = new Lt.c, Rt._LastCreatedScene = null, Rt.UseFallbackTexture = !0, Rt.FallbackTexture = ""
   },
-  41688: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP
+  42956: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At
     });
-    var AP = RP(40968);
-    class fP {
-      constructor(PP, JP, RP, fP) {
-        this.normal = new AP.s(PP, JP, RP), this.d = fP
-      }
-      sGP() {
-        return [this.normal.x, this.normal.y, this.normal.z, this.d]
-      }
-      clone() {
-        return new fP(this.normal.x, this.normal.y, this.normal.z, this.d)
-      }
-      getClassName() {
-        return "Plane"
-      }
-      getHashCode() {
-        let PP = this.normal.getHashCode();
-        return PP = 397 * PP ^ this.d, PP
-      }
-      normalize() {
-        const PP = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let JP = 0;
-        return 0 !== PP && (JP = 1 / PP), this.normal.x *= JP, this.normal.y *= JP, this.normal.z *= JP, this.d *= JP, this
-      }
-      transform(PP) {
-        const JP = fP._TmpMatrix;
-        PP.invertToRef(JP);
-        const RP = JP.m,
-          AP = this.normal.x,
-          sP = this.normal.y,
-          SP = this.normal.z,
-          GP = this.d,
-          lP = AP * RP[0] + sP * RP[1] + SP * RP[2] + GP * RP[3],
-          wP = AP * RP[4] + sP * RP[5] + SP * RP[6] + GP * RP[7],
-          IP = AP * RP[8] + sP * RP[9] + SP * RP[10] + GP * RP[11],
-          gP = AP * RP[12] + sP * RP[13] + SP * RP[14] + GP * RP[15];
-        return new fP(lP, wP, IP, gP)
-      }
-      dotCoordinate(PP) {
-        return this.normal.x * PP.x + this.normal.y * PP.y + this.normal.z * PP.z + this.d
-      }
-      copyFromPoints(PP, JP, RP) {
-        const AP = JP.x - PP.x,
-          fP = JP.y - PP.y,
-          sP = JP.z - PP.z,
-          SP = RP.x - PP.x,
-          GP = RP.y - PP.y,
-          lP = RP.z - PP.z,
-          wP = fP * lP - sP * GP,
-          IP = sP * SP - AP * lP,
-          gP = AP * GP - fP * SP,
-          jP = Math.sqrt(wP * wP + IP * IP + gP * gP);
-        let vP;
-        return vP = 0 !== jP ? 1 / jP : 0, this.normal.x = wP * vP, this.normal.y = IP * vP, this.normal.z = gP * vP, this.d = -(this.normal.x * PP.x + this.normal.y * PP.y + this.normal.z * PP.z), this
-      }
-      isFrontFacingTo(PP, JP) {
-        return AP.s.Dot(this.normal, PP) <= JP
-      }
-      signedDistanceTo(PP) {
-        return AP.s.Dot(PP, this.normal) + this.d
-      }
-      static FromArray(PP) {
-        return new fP(PP[0], PP[1], PP[2], PP[3])
-      }
-      static FromPoints(PP, JP, RP) {
-        const AP = new fP(0, 0, 0, 0);
-        return AP.copyFromPoints(PP, JP, RP), AP
-      }
-      static FromPositionAndNormal(PP, JP) {
-        const RP = new fP(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(PP, JP, RP)
-      }
-      static FromPositionAndNormalToRef(PP, JP, RP) {
-        return RP.normal.Wk(JP), RP.normal.normalize(), RP.d = -PP.dot(RP.normal), RP
-      }
-      static SignedDistanceToPlaneFromPositionAndNormal(PP, JP, RP) {
-        const fP = -(JP.x * PP.x + JP.y * PP.y + JP.z * PP.z);
-        return AP.s.Dot(RP, JP) + fP
-      }
-    }
-    fP._TmpMatrix = AP.d.Identity()
-  },
-  42694: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => sP
-    });
-    var AP = RP(42702);
-    const fP = (PP, JP, RP) => PP ? PP.getClassName && "Mesh" === PP.getClassName() ? null : !PP.getClassName || "SubMesh" !== PP.getClassName() && "PhysicsBody" !== PP.getClassName() ? PP.clone ? PP.clone() : Array.isArray(PP) ? PP.slice() : RP && "object" === typeof PP ? {
-      ...PP
-    } : null : PP.clone(JP) : null;
-    class sP {
-      static DeepCopy(PP, JP, RP, sP) {
-        let SP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const GP = function(PP) {
-          const JP = [];
+    var Lt = ht(42964);
+    const Rt = (tt, pt, ht) => tt ? tt.getClassName && "Mesh" === tt.getClassName() ? null : !tt.getClassName || "SubMesh" !== tt.getClassName() && "PhysicsBody" !== tt.getClassName() ? tt.clone ? tt.clone() : Array.isArray(tt) ? tt.slice() : ht && "object" === typeof tt ? {
+      ...tt
+    } : null : tt.clone(pt) : null;
+    class At {
+      static DeepCopy(tt, pt, ht, At) {
+        let bt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Ut = function(tt) {
+          const pt = [];
           do {
-            const RP = Object.getOwnPropertyNames(PP);
-            for (const PP of RP) - 1 === JP.indexOf(PP) && JP.push(PP)
-          } while (PP = Object.getPrototypeOf(PP));
-          return JP
-        }(PP);
-        for (const wP of GP) {
-          if ("_" === wP[0] && (!sP || -1 === sP.indexOf(wP))) continue;
-          if (wP.endsWith("Observable")) continue;
-          if (RP && -1 !== RP.indexOf(wP)) continue;
-          const GP = PP[wP],
-            IP = typeof GP;
-          if ("function" !== IP) try {
-            if ("object" === IP)
-              if (GP instanceof Uint8Array) JP[wP] = Uint8Array.from(GP);
-              else if (GP instanceof Array) {
-              if (JP[wP] = [], GP.length > 0)
-                if ("object" == typeof GP[0])
-                  for (let PP = 0; PP < GP.length; PP++) {
-                    const RP = fP(GP[PP], JP, SP); - 1 === JP[wP].indexOf(RP) && JP[wP].push(RP)
-                  } else JP[wP] = GP.slice(0)
-            } else JP[wP] = fP(GP, JP, SP);
-            else JP[wP] = GP
-          } catch (lP) {
-            AP.e.Warn(lP.message)
+            const ht = Object.getOwnPropertyNames(tt);
+            for (const tt of ht) - 1 === pt.indexOf(tt) && pt.push(tt)
+          } while (tt = Object.getPrototypeOf(tt));
+          return pt
+        }(tt);
+        for (const et of Ut) {
+          if ("_" === et[0] && (!At || -1 === At.indexOf(et))) continue;
+          if (et.endsWith("Observable")) continue;
+          if (ht && -1 !== ht.indexOf(et)) continue;
+          const Ut = tt[et],
+            kt = typeof Ut;
+          if ("function" !== kt) try {
+            if ("object" === kt)
+              if (Ut instanceof Uint8Array) pt[et] = Uint8Array.from(Ut);
+              else if (Ut instanceof Array) {
+              if (pt[et] = [], Ut.length > 0)
+                if ("object" == typeof Ut[0])
+                  for (let tt = 0; tt < Ut.length; tt++) {
+                    const ht = Rt(Ut[tt], pt, bt); - 1 === pt[et].indexOf(ht) && pt[et].push(ht)
+                  } else pt[et] = Ut.slice(0)
+            } else pt[et] = Rt(Ut, pt, bt);
+            else pt[et] = Ut
+          } catch (Gt) {
+            Lt.c.Warn(Gt.message)
           }
         }
       }
     }
   },
-  41835: (PP, JP, RP) => {
-    function AP() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (PP => {
-        const JP = 16 * Math.random() | 0;
-        return ("x" === PP ? JP : 3 & JP | 8).toString(16)
+  42119: (tt, pt, ht) => {
+    function Lt() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (tt => {
+        const pt = 16 * Math.random() | 0;
+        return ("x" === tt ? pt : 3 & pt | 8).toString(16)
       }))
     }
-    RP.d(JP, {
-      e: () => AP
+    ht.d(pt, {
+      e: () => Lt
     })
   },
-  42702: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  42964: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Lt
     });
-    class AP {
-      static _CheckLimit(PP, JP) {
-        let RP = AP._LogLimitOutputs[PP];
-        return RP ? RP.current++ : (RP = {
-          limit: JP,
+    class Lt {
+      static _CheckLimit(tt, pt) {
+        let ht = Lt._LogLimitOutputs[tt];
+        return ht ? ht.current++ : (ht = {
+          limit: pt,
           current: 1
-        }, AP._LogLimitOutputs[PP] = RP), RP.current <= RP.limit
+        }, Lt._LogLimitOutputs[tt] = ht), ht.current <= ht.limit
       }
-      static _GenerateLimitMessage(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const RP = AP._LogLimitOutputs[PP];
-        if (!RP || !AP.MessageLimitReached) return;
-        const fP = this._Levels[JP];
-        RP.current === RP.limit && AP[fP.name](AP.MessageLimitReached.replace(/%LIMIT%/g, "" + RP.limit).replace(/%TYPE%/g, fP.name ?? ""))
+      static _GenerateLimitMessage(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const ht = Lt._LogLimitOutputs[tt];
+        if (!ht || !Lt.MessageLimitReached) return;
+        const Rt = this._Levels[pt];
+        ht.current === ht.limit && Lt[Rt.name](Lt.MessageLimitReached.replace(/%LIMIT%/g, "" + ht.limit).replace(/%TYPE%/g, Rt.name ?? ""))
       }
-      static _AddLogEntry(PP) {
-        AP._LogCache = PP + AP._LogCache, AP.OnNewCacheEntry && AP.OnNewCacheEntry(PP)
+      static _AddLogEntry(tt) {
+        Lt._LogCache = tt + Lt._LogCache, Lt.OnNewCacheEntry && Lt.OnNewCacheEntry(tt)
       }
-      static _FormatMessage(PP) {
-        const JP = PP => PP < 10 ? "0" + PP : "" + PP,
-          RP = new Date;
-        return "[" + JP(RP.getHours()) + ":" + JP(RP.getMinutes()) + ":" + JP(RP.getSeconds()) + "]: " + PP
+      static _FormatMessage(tt) {
+        const pt = tt => tt < 10 ? "0" + tt : "" + tt,
+          ht = new Date;
+        return "[" + pt(ht.getHours()) + ":" + pt(ht.getMinutes()) + ":" + pt(ht.getSeconds()) + "]: " + tt
       }
-      static _LogDisabled(PP, JP) {}
+      static _LogDisabled(tt, pt) {}
       static _LogEnabled() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          JP = arguments.length > 1 ? arguments[1] : void 0,
-          RP = arguments.length > 2 ? arguments[2] : void 0;
-        const fP = Array.isArray(JP) ? JP[0] : JP;
-        if (void 0 !== RP && !AP._CheckLimit(fP, RP)) return;
-        const sP = AP._FormatMessage(fP),
-          SP = this._Levels[PP],
-          GP = Array.isArray(JP) ? JP.slice(1) : [];
-        SP.logFunc && SP.logFunc("BJS - " + sP, ...GP);
-        const lP = `<div style='color:${SP.color}'>${sP}</div><br>`;
-        AP._AddLogEntry(lP), AP._GenerateLimitMessage(fP, PP)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          pt = arguments.length > 1 ? arguments[1] : void 0,
+          ht = arguments.length > 2 ? arguments[2] : void 0;
+        const Rt = Array.isArray(pt) ? pt[0] : pt;
+        if (void 0 !== ht && !Lt._CheckLimit(Rt, ht)) return;
+        const At = Lt._FormatMessage(Rt),
+          bt = this._Levels[tt],
+          Ut = Array.isArray(pt) ? pt.slice(1) : [];
+        bt.logFunc && bt.logFunc("BJS - " + At, ...Ut);
+        const Gt = `<div style='color:${bt.color}'>${At}</div><br>`;
+        Lt._AddLogEntry(Gt), Lt._GenerateLimitMessage(Rt, tt)
       }
       static get LogCache() {
-        return AP._LogCache
+        return Lt._LogCache
       }
       static ClearLogCache() {
-        AP._LogCache = "", AP._LogLimitOutputs = {}, AP.errorsCount = 0
+        Lt._LogCache = "", Lt._LogLimitOutputs = {}, Lt.errorsCount = 0
       }
-      static set LogLevels(PP) {
-        AP.Log = AP._LogDisabled, AP.Warn = AP._LogDisabled, AP.Error = AP._LogDisabled;
-        const JP = [AP.MessageLogLevel, AP.WarningLogLevel, AP.ErrorLogLevel];
-        for (const RP of JP)
-          if ((PP & RP) === RP) {
-            const PP = this._Levels[RP];
-            AP[PP.name] = AP._LogEnabled.bind(AP, RP)
+      static set LogLevels(tt) {
+        Lt.Log = Lt._LogDisabled, Lt.Warn = Lt._LogDisabled, Lt.Error = Lt._LogDisabled;
+        const pt = [Lt.MessageLogLevel, Lt.WarningLogLevel, Lt.ErrorLogLevel];
+        for (const ht of pt)
+          if ((tt & ht) === ht) {
+            const tt = this._Levels[ht];
+            Lt[tt.name] = Lt._LogEnabled.bind(Lt, ht)
           }
       }
     }
-    AP.NoneLogLevel = 0, AP.MessageLogLevel = 1, AP.WarningLogLevel = 2, AP.ErrorLogLevel = 4, AP.AllLogLevel = 7, AP.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", AP._LogCache = "", AP._LogLimitOutputs = {}, AP._Levels = [{}, {
+    Lt.NoneLogLevel = 0, Lt.MessageLogLevel = 1, Lt.WarningLogLevel = 2, Lt.ErrorLogLevel = 4, Lt.AllLogLevel = 7, Lt.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Lt._LogCache = "", Lt._LogLimitOutputs = {}, Lt._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -254,8 +139,169 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], AP.errorsCount = 0, AP.Log = AP._LogEnabled.bind(AP, AP.MessageLogLevel), AP.Warn = AP._LogEnabled.bind(AP, AP.WarningLogLevel), AP.Error = AP._LogEnabled.bind(AP, AP.ErrorLogLevel)
+    }], Lt.errorsCount = 0, Lt.Log = Lt._LogEnabled.bind(Lt, Lt.MessageLogLevel), Lt.Warn = Lt._LogEnabled.bind(Lt, Lt.WarningLogLevel), Lt.Error = Lt._LogEnabled.bind(Lt, Lt.ErrorLogLevel)
+  },
+  41258: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt
+    });
+    const Lt = "undefined" !== typeof WeakRef;
+    class Rt {
+      constructor(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          ht = arguments.length > 2 ? arguments[2] : void 0,
+          Lt = arguments.length > 3 ? arguments[3] : void 0;
+        this.initialize(tt, pt, ht, Lt)
+      }
+      initialize(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          ht = arguments.length > 2 ? arguments[2] : void 0,
+          Lt = arguments.length > 3 ? arguments[3] : void 0;
+        return this.mask = tt, this.skipNextObservers = pt, this.target = ht, this.currentTarget = Lt, this
+      }
+    }
+    class At {
+      constructor(tt, pt) {
+        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.callback = tt, this.mask = pt, this.scope = ht, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+      }
+      remove() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._remove && this._remove(tt)
+      }
+    }
+    class bt {
+      static FromPromise(tt, pt) {
+        const ht = new bt;
+        return tt.then((tt => {
+          ht.notifyObservers(tt)
+        })).catch((tt => {
+          if (!pt) throw tt;
+          pt.notifyObservers(tt)
+        })), ht
+      }
+      get observers() {
+        return this._observers
+      }
+      constructor(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.notifyIfTriggered = pt, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new Rt(0), tt && (this._onObserverAdded = tt)
+      }
+      add(tt) {
+        let pt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          ht = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (!tt) return null;
+        const Rt = new At(tt, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
+        Rt.unregisterOnNextCall = ht, pt ? this._observers.unshift(Rt) : this._observers.push(Rt), this._onObserverAdded && this._onObserverAdded(Rt), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(Rt, this._lastNotifiedValue);
+        const bt = Lt ? new WeakRef(this) : {
+          deref: () => this
+        };
+        return Rt._remove = function() {
+          let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const pt = bt.deref();
+          pt && (tt ? pt.remove(Rt) : pt._remove(Rt))
+        }, Rt
+      }
+      addOnce(tt) {
+        return this.add(tt, void 0, void 0, void 0, !0)
+      }
+      remove(tt) {
+        if (!tt) return !1;
+        tt._remove = null;
+        return -1 !== this._observers.indexOf(tt) && (this._deferUnregister(tt), !0)
+      }
+      removeCallback(tt, pt) {
+        for (let ht = 0; ht < this._observers.length; ht++) {
+          const Lt = this._observers[ht];
+          if (!Lt._willBeUnregistered && (Lt.callback === tt && (!pt || pt === Lt.scope))) return this._deferUnregister(Lt), !0
+        }
+        return !1
+      }
+      _deferUnregister(tt) {
+        tt._willBeUnregistered || (this._numObserversMarkedAsDeleted++, tt.unregisterOnNextCall = !1, tt._willBeUnregistered = !0, setTimeout((() => {
+          this._remove(tt)
+        }), 0))
+      }
+      _remove(tt) {
+        let pt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!tt) return !1;
+        const ht = this._observers.indexOf(tt);
+        return -1 !== ht && (pt && this._numObserversMarkedAsDeleted--, this._observers.splice(ht, 1), !0)
+      }
+      makeObserverTopPriority(tt) {
+        this._remove(tt, !1), this._observers.unshift(tt)
+      }
+      makeObserverBottomPriority(tt) {
+        this._remove(tt, !1), this._observers.push(tt)
+      }
+      notifyObservers(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          ht = arguments.length > 2 ? arguments[2] : void 0,
+          Lt = arguments.length > 3 ? arguments[3] : void 0,
+          Rt = arguments.length > 4 ? arguments[4] : void 0;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = tt), !this._observers.length) return !0;
+        const At = this._eventState;
+        At.mask = pt, At.target = ht, At.currentTarget = Lt, At.skipNextObservers = !1, At.lastReturnValue = tt, At.userInfo = Rt;
+        for (const bt of this._observers)
+          if (!bt._willBeUnregistered && (bt.mask & pt && (bt.unregisterOnNextCall && this._deferUnregister(bt), bt.scope ? At.lastReturnValue = bt.callback.apply(bt.scope, [tt, At]) : At.lastReturnValue = bt.callback(tt, At)), At.skipNextObservers)) return !1;
+        return !0
+      }
+      notifyObserver(tt, pt) {
+        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = pt), tt._willBeUnregistered) return;
+        const Lt = this._eventState;
+        Lt.mask = ht, Lt.skipNextObservers = !1, tt.unregisterOnNextCall && this._deferUnregister(tt), tt.callback(pt, Lt)
+      }
+      hasObservers() {
+        return this._observers.length - this._numObserversMarkedAsDeleted > 0
+      }
+      clear() {
+        for (; this._observers.length;) {
+          const tt = this._observers.pop();
+          tt && (tt._remove = null)
+        }
+        this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
+      }
+      cleanLastNotifiedState() {
+        this._hasNotified = !1, this._lastNotifiedValue = void 0
+      }
+      clone() {
+        const tt = new bt;
+        return tt._observers = this._observers.slice(0), tt
+      }
+      hasSpecificMask() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
+        for (const pt of this._observers)
+          if (pt.mask & tt || pt.mask === tt) return !0;
+        return !1
+      }
+    }
+  },
+  68398: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      AsyncLoop: () => Lt.b,
+      RegisterTools: () => Lt.f,
+      Tools: () => Lt.j,
+      className: () => Lt.m
+    });
+    var Lt = ht(44928);
+    (0, Lt.f)()
+  },
+  41278: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => At,
+      e: () => Rt
+    });
+    const Lt = {};
+
+    function Rt(tt, pt) {
+      Lt[tt] = pt
+    }
+
+    function At(tt) {
+      return Lt[tt]
+    }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

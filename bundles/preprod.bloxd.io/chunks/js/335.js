@@ -1,2712 +1,2734 @@
 export const id = 335;
 export const ids = [335];
 export const modules = {
-  45032: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => FR
+  45230: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Rt
     });
-    var AP = RP(71),
-      fP = RP(1337),
-      sP = RP.n(fP);
-    const SP = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"],
-      GP = 3e3;
+    var Lt = ht(44840);
 
-    function lP(PP) {
-      return PP.down && PP.inPlay && !PP.bound
-    }
-
-    function wP(PP, JP) {
-      let RP = 0,
-        AP = PP.length;
-      for (; RP < AP;) {
-        const fP = RP + AP >> 1;
-        PP[fP].atMs <= JP ? RP = fP + 1 : AP = fP
-      }
-      return RP - 1
-    }
-
-    function IP(PP) {
-      let {
-        code: JP,
-        unbound: RP
-      } = PP;
-      return `${JP}:${RP}`
-    }
-
-    function gP(PP, JP) {
-      return JP[1] - PP[1] || (PP[0] < JP[0] ? -1 : 1)
-    }
-    const jP = {
-      Mouse1: "Left click",
-      Mouse2: "Middle click",
-      Mouse3: "Right click",
-      Mouse4: "Back button",
-      Mouse5: "Forward button",
-      Space: "Space",
-      Escape: "Esc",
-      ShiftLeft: "Shift",
-      ShiftRight: "Right Shift",
-      ControlLeft: "Ctrl",
-      ControlRight: "Right Ctrl",
-      AltLeft: "Alt",
-      AltRight: "Right Alt",
-      MetaLeft: "Meta",
-      MetaRight: "Right Meta",
-      ArrowUp: "\u2191",
-      ArrowDown: "\u2193",
-      ArrowLeft: "\u2190",
-      ArrowRight: "\u2192",
-      Minus: "-",
-      Equal: "=",
-      BracketLeft: "[",
-      BracketRight: "]",
-      Backslash: "\\",
-      IntlBackslash: "\\",
-      Semicolon: ";",
-      Quote: "'",
-      Backquote: "`",
-      Comma: ",",
-      Period: ".",
-      Slash: "/",
-      Unidentified: "Another key"
-    };
-
-    function vP(PP) {
-      var JP;
-      const RP = jP[PP];
-      if (void 0 !== RP) return RP;
-      const AP = null !== (JP = /^(?:Key|Digit)(.)$/.exec(PP)) && void 0 !== JP ? JP : /^Numpad(.+)$/.exec(PP);
-      return null !== AP ? PP.startsWith("Numpad") ? `Num ${AP[1]}` : AP[1] : PP
-    }
-    const yP = 250,
-      zP = 60;
-    var pP = RP(1536);
-    const xP = 6;
-
-    function LP(PP) {
-      const JP = Math.max(0, Math.floor(PP / 1e3)),
-        RP = Math.floor(JP / 3600),
-        AP = Math.floor(JP % 3600 / 60),
-        fP = String(JP % 60).padStart(2, "0");
-      return RP > 0 ? `${RP}:${String(AP).padStart(2,"0")}:${fP}` : `${AP}:${fP}`
-    }
-
-    function HP(PP, JP) {
-      return getComputedStyle(PP).getPropertyValue(JP).trim()
-    }
-
-    function ZP(PP, JP) {
-      switch (PP.kind) {
-        case "note":
-          return PP.label;
-        case "hidden":
-          return JP.tabHidden;
-        default:
-          return JP[PP.kind]
-      }
-    }
-
-    function nP(PP) {
-      let {
-        draw: JP,
-        className: RP
-      } = PP;
-      const fP = (0, AP.useRef)(null);
-      return (0, AP.useEffect)((() => {
-        const PP = fP.current,
-          RP = PP.getContext("2d");
-        if (null === JP || null === RP) return;
-        const {
-          clientWidth: AP,
-          clientHeight: sP
-        } = PP, SP = window.devicePixelRatio;
-        PP.width = Math.round(AP * SP), PP.height = Math.round(sP * SP), RP.setTransform(SP, 0, 0, SP, 0, 0), JP(RP, AP, sP, PP)
-      }), [JP]), (0, pP.jsx)("canvas", {
-        ref: fP,
-        className: RP
-      })
-    }
-
-    function DP(PP) {
-      let {
-        controller: JP,
-        frames: RP,
-        input: fP,
-        markers: sP,
-        inactiveRanges: SP,
-        videoGaps: wP,
-        labels: IP
-      } = PP;
-      const {
-        timeline: jP
-      } = JP, DP = (0, AP.useRef)(null), [TP, hP] = (0, AP.useState)(0), [aP, YP] = (0, AP.useState)(null), iP = (0, AP.useRef)(null), WP = Math.max(1, jP.durationMs);
-      ! function(PP, JP, RP) {
-        (0, AP.useEffect)((() => {
-          let AP = 0,
-            fP = NaN;
-          const sP = () => {
-            var SP;
-            AP = requestAnimationFrame(sP);
-            const GP = (null !== (SP = JP.current) && void 0 !== SP ? SP : PP.getPositionMs()) / Math.max(1, PP.timeline.durationMs) * 100;
-            GP !== fP && (fP = GP, RP.current.style.setProperty("--brv-position", `${GP}%`))
-          };
-          return sP(), () => {
-            cancelAnimationFrame(AP)
+    function Rt(tt) {
+      return class extends tt {
+        constructor() {
+          super(...arguments);
+          const tt = new.target;
+          if (!tt[Symbol.metadata]) {
+            const pt = Object.getPrototypeOf(tt)?.[Symbol.metadata];
+            tt[Symbol.metadata] = pt ? Object.create(pt) : {}
           }
-        }), [PP])
-      }(JP, iP, DP), (0, AP.useEffect)((() => {
-        const PP = DP.current,
-          JP = new ResizeObserver((() => {
-            hP(PP.clientWidth)
-          }));
-        return JP.observe(PP), () => {
-          JP.disconnect()
-        }
-      }), []);
-      const mP = (0, AP.useMemo)((() => 0 === TP ? null : function(PP, JP, RP) {
-          const AP = Math.max(1, Math.min(RP, Math.floor(JP.durationMs / yP))),
-            fP = JP.durationMs / AP,
-            sP = new Array(AP).fill(0);
-          for (const SP of PP) JP.contains(SP.atMs) && sP[Math.min(AP - 1, Math.floor(JP.toPosition(SP.atMs) / fP))]++;
-          return {
-            bucketMs: fP,
-            fps: sP.map((PP => 0 === PP ? null : 1e3 * PP / fP))
-          }
-        }(RP, jP, Math.round(TP))), [RP, jP, TP]),
-        OP = JP.lowFps,
-        rP = (0, AP.useMemo)((() => null === mP ? null : (PP, JP, RP, AP) => {
-          ! function(PP, JP, RP, AP, fP, sP) {
-            PP.clearRect(0, 0, RP, AP);
-            const SP = RP / JP.fps.length;
-            JP.fps.forEach(((JP, RP) => {
-              if (null === JP) return;
-              const GP = Math.max(1, Math.min(JP, zP) / zP * AP);
-              PP.fillStyle = JP < fP ? sP.lowFps : sP.fps, PP.fillRect(RP * SP, AP - GP, Math.max(1, SP), GP)
-            }))
-          }(PP, mP, JP, RP, OP, {
-            fps: HP(AP, "--brv-fps"),
-            lowFps: HP(AP, "--brv-low-fps")
+          const pt = (0, Lt.b)(tt[Symbol.metadata]);
+          pt._imageProcessingConfiguration || (pt._imageProcessingConfiguration = {
+            type: 9,
+            sourceName: void 0
           })
-        }), [mP, OP]),
-        XP = (0, AP.useMemo)((() => {
-          if (0 === TP || !fP.inputRecorded) return null;
-          const PP = function(PP, JP, RP) {
-            const AP = Math.max(1, JP.durationMs) / RP,
-              fP = new Array(RP).fill(0),
-              sP = new Array(RP).fill(0);
-            for (const SP of PP) {
-              if (!SP.down || !JP.contains(SP.atMs)) continue;
-              const PP = Math.min(RP - 1, Math.floor(JP.toPosition(SP.atMs) / AP));
-              fP[PP]++, lP(SP) && sP[PP]++
-            }
-            return {
-              presses: fP,
-              unbound: sP
-            }
-          }(fP.keys, jP, Math.max(1, Math.round(TP)));
-          return (JP, RP, AP, fP) => {
-            ! function(PP, JP, RP, AP, fP) {
-              PP.clearRect(0, 0, RP, AP);
-              const sP = RP / JP.presses.length;
-              JP.presses.forEach(((RP, SP) => {
-                if (0 === RP) return;
-                const GP = JP.unbound[SP] > 0;
-                PP.globalAlpha = GP ? 1 : Math.min(1, .35 + .15 * RP), PP.fillStyle = GP ? fP.unbound : fP.presses, PP.fillRect(SP * sP, 0, Math.max(GP ? 2 : 1, sP), AP)
-              })), PP.globalAlpha = 1
-            }(JP, PP, RP, AP, {
-              presses: HP(fP, "--brv-key-press"),
-              unbound: HP(fP, "--brv-key-unbound")
-            })
-          }
-        }), [fP, jP, TP]),
-        oP = (0, AP.useMemo)((() => function(PP) {
-          const JP = [];
-          for (const AP of PP) {
-            var RP;
-            if (!lP(AP)) continue;
-            let PP = JP.at(-1);
-            (void 0 === PP || AP.atMs - PP.endMs > GP) && (PP = {
-              startMs: AP.atMs,
-              endMs: AP.atMs,
-              counts: new Map
-            }, JP.push(PP)), PP.endMs = AP.atMs, PP.counts.set(AP.code, (null !== (RP = PP.counts.get(AP.code)) && void 0 !== RP ? RP : 0) + 1)
-          }
-          return JP.map((PP => {
-            let {
-              startMs: JP,
-              endMs: RP,
-              counts: AP
-            } = PP;
-            return {
-              startMs: JP,
-              endMs: RP,
-              keys: [...AP].sort(gP)
-            }
-          }))
-        }(fP.keys.filter((PP => jP.contains(PP.atMs))))), [fP.keys, jP]),
-        NP = PP => jP.toPosition(PP) / WP * 100,
-        cP = PP => NP(PP) / 100 * TP,
-        FP = PP => {
-          const JP = DP.current.getBoundingClientRect();
+        }
+        get imageProcessingConfiguration() {
+          return this._imageProcessingConfiguration
+        }
+        set imageProcessingConfiguration(tt) {
+          this._attachImageProcessingConfiguration(tt), this._markAllSubMeshesAsImageProcessingDirty && this._markAllSubMeshesAsImageProcessingDirty()
+        }
+        _attachImageProcessingConfiguration(tt) {
+          tt !== this._imageProcessingConfiguration && (this._imageProcessingConfiguration && this._imageProcessingObserver && this._imageProcessingConfiguration.onUpdateParameters.remove(this._imageProcessingObserver), !tt && this.bJ ? this._imageProcessingConfiguration = this.bJ().imageProcessingConfiguration : tt && (this._imageProcessingConfiguration = tt), this._imageProcessingConfiguration && (this._imageProcessingObserver = this._imageProcessingConfiguration.onUpdateParameters.add((() => {
+            this._markAllSubMeshesAsImageProcessingDirty && this._markAllSubMeshesAsImageProcessingDirty()
+          }))))
+        }
+        get cameraColorCurvesEnabled() {
+          return this.imageProcessingConfiguration.colorCurvesEnabled
+        }
+        set cameraColorCurvesEnabled(tt) {
+          this.imageProcessingConfiguration.colorCurvesEnabled = tt
+        }
+        get cameraColorGradingEnabled() {
+          return this.imageProcessingConfiguration.colorGradingEnabled
+        }
+        set cameraColorGradingEnabled(tt) {
+          this.imageProcessingConfiguration.colorGradingEnabled = tt
+        }
+        get cameraToneMappingEnabled() {
+          return this._imageProcessingConfiguration.toneMappingEnabled
+        }
+        set cameraToneMappingEnabled(tt) {
+          this._imageProcessingConfiguration.toneMappingEnabled = tt
+        }
+        get cameraExposure() {
+          return this._imageProcessingConfiguration.exposure
+        }
+        set cameraExposure(tt) {
+          this._imageProcessingConfiguration.exposure = tt
+        }
+        get cameraContrast() {
+          return this._imageProcessingConfiguration.contrast
+        }
+        set cameraContrast(tt) {
+          this._imageProcessingConfiguration.contrast = tt
+        }
+        get cameraColorGradingTexture() {
+          return this._imageProcessingConfiguration.colorGradingTexture
+        }
+        set cameraColorGradingTexture(tt) {
+          this._imageProcessingConfiguration.colorGradingTexture = tt
+        }
+        get cameraColorCurves() {
+          return this._imageProcessingConfiguration.colorCurves
+        }
+        set cameraColorCurves(tt) {
+          this._imageProcessingConfiguration.colorCurves = tt
+        }
+      }
+    }
+  },
+  45103: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => At,
+      f: () => Rt
+    });
+    var Lt = ht(45111);
+
+    function Rt(tt) {
+      return class extends tt {
+        constructor() {
+          super(...arguments), this.IMAGEPROCESSING = !1, this.WHITEBALANCE = !1, this.VIGNETTE = !1, this.VIGNETTEBLENDMODEMULTIPLY = !1, this.VIGNETTEBLENDMODEOPAQUE = !1, this.TONEMAPPING = 0, this.CONTRAST = !1, this.COLORCURVES = !1, this.COLORGRADING = !1, this.COLORGRADING3D = !1, this.SAMPLER3DGREENDEPTH = !1, this.SAMPLER3DBGRMAP = !1, this.DITHER = !1, this.IMAGEPROCESSINGPOSTPROCESS = !1, this.SKIPFINALCOLORCLAMP = !1, this.EXPOSURE = !1
+        }
+      }
+    }
+    class At extends Lt.d {
+      constructor() {
+        super(), this.IMAGEPROCESSING = !1, this.WHITEBALANCE = !1, this.VIGNETTE = !1, this.VIGNETTEBLENDMODEMULTIPLY = !1, this.VIGNETTEBLENDMODEOPAQUE = !1, this.TONEMAPPING = 0, this.CONTRAST = !1, this.COLORCURVES = !1, this.COLORGRADING = !1, this.COLORGRADING3D = !1, this.SAMPLER3DGREENDEPTH = !1, this.SAMPLER3DBGRMAP = !1, this.DITHER = !1, this.IMAGEPROCESSINGPOSTPROCESS = !1, this.EXPOSURE = !1, this.SKIPFINALCOLORCLAMP = !1, this.rebuild()
+      }
+    }
+  },
+  45192: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => mt
+    });
+    var Lt = ht(44827),
+      Rt = ht(45120),
+      At = ht(44835),
+      bt = ht(45176),
+      Ut = ht(45111),
+      Gt = ht(45200),
+      et = ht(45164);
+    class kt extends Ut.d {
+      constructor() {
+        super(...arguments), this.DETAIL = !1, this.DETAILDIRECTUV = 0, this.DETAIL_NORMALBLENDMETHOD = 0
+      }
+    }
+    let mt = (() => {
+      var tt, pt, ht, Ut;
+      let mt, Tt, Ot, rt, ft, Kt, it = Gt.d,
+        qt = [],
+        ot = [],
+        It = [],
+        Qt = [],
+        Yt = [],
+        Bt = [],
+        Dt = [],
+        Mt = [],
+        Ct = [],
+        jt = [],
+        lt = [],
+        Xt = [];
+      return tt = class extends it {
+        get texture() {
+          return (0, Lt.c)(this, pt, "f")
+        }
+        set texture(tt) {
+          (0, Lt.e)(this, pt, tt, "f")
+        }
+        get normalBlendMethod() {
+          return (0, Lt.c)(this, ht, "f")
+        }
+        set normalBlendMethod(tt) {
+          (0, Lt.e)(this, ht, tt, "f")
+        }
+        get isEnabled() {
+          return (0, Lt.c)(this, Ut, "f")
+        }
+        set isEnabled(tt) {
+          (0, Lt.e)(this, Ut, tt, "f")
+        }
+        _markAllSubMeshesAsTexturesDirty() {
+          this._enable(this._isEnabled), this._internalMarkAllSubMeshesAsTexturesDirty()
+        }
+        isCompatible() {
+          return !0
+        }
+        constructor(tt) {
+          let At = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          super(tt, "DetailMap", 140, new kt, At), this._texture = null, pt.set(this, (0, Lt.l)(this, qt, void 0)), this.diffuseBlendLevel = ((0, Lt.l)(this, ot), (0, Lt.l)(this, It, 1)), this.roughnessBlendLevel = ((0, Lt.l)(this, Qt), (0, Lt.l)(this, Yt, 1)), this.bumpLevel = ((0, Lt.l)(this, Bt), (0, Lt.l)(this, Dt, 1)), this._normalBlendMethod = ((0, Lt.l)(this, Mt), Rt.b.MATERIAL_NORMALBLENDMETHOD_WHITEOUT), ht.set(this, (0, Lt.l)(this, Ct, void 0)), this._isEnabled = ((0, Lt.l)(this, jt), !1), Ut.set(this, (0, Lt.l)(this, lt, !1)), this._internalMarkAllSubMeshesAsTexturesDirty = (0, Lt.l)(this, Xt), this._internalMarkAllSubMeshesAsTexturesDirty = tt._dirtyCallbacks[1]
+        }
+        isReadyForSubMesh(tt, pt, ht) {
+          return !this._isEnabled || !(tt._areTexturesDirty && pt.texturesEnabled && ht.getCaps().standardDerivatives && this._texture && bt.b.DetailTextureEnabled && !this._texture.isReady())
+        }
+        prepareDefines(tt, pt) {
+          if (this._isEnabled) {
+            tt.DETAIL_NORMALBLENDMETHOD = this._normalBlendMethod;
+            const ht = pt.Vr();
+            tt._areTexturesDirty && (ht.getCaps().standardDerivatives && this._texture && bt.b.DetailTextureEnabled && this._isEnabled ? ((0, et.cb)(this._texture, tt, "DETAIL"), tt.DETAIL_NORMALBLENDMETHOD = this._normalBlendMethod) : tt.DETAIL = !1)
+          } else tt.DETAIL = !1
+        }
+        bindForSubMesh(tt, pt) {
+          if (!this._isEnabled) return;
+          const ht = this._material.isFrozen;
+          tt.useUbo && ht && tt.isSync || this._texture && bt.b.DetailTextureEnabled && (tt.updateFloat4("vDetailInfos", this._texture.coordinatesIndex, this.diffuseBlendLevel, this.bumpLevel, this.roughnessBlendLevel), (0, et.y)(this._texture, tt, "detail")), pt.texturesEnabled && this._texture && bt.b.DetailTextureEnabled && tt.setTexture("detailSampler", this._texture)
+        }
+        hasTexture(tt) {
+          return this._texture === tt
+        }
+        getActiveTextures(tt) {
+          this._texture && tt.push(this._texture)
+        }
+        getAnimatables(tt) {
+          this._texture && this._texture.animations && this._texture.animations.length > 0 && tt.push(this._texture)
+        }
+        dispose(tt) {
+          tt && this._texture?.dispose()
+        }
+        getClassName() {
+          return "DetailMapConfiguration"
+        }
+        getSamplers(tt) {
+          tt.push("detailSampler")
+        }
+        getUniforms() {
           return {
-            px: PP - JP.left,
-            positionMs: Math.max(0, Math.min(JP.width, PP - JP.left)) / JP.width * WP
+            ubo: [{
+              name: "vDetailInfos",
+              size: 4,
+              type: "vec4"
+            }, {
+              name: "detailMatrix",
+              size: 16,
+              type: "mat4"
+            }]
           }
-        },
-        kP = null === aP || 0 === TP ? null : {
-          px: aP,
-          positionMs: Math.max(0, Math.min(TP, aP)) / TP * WP
-        },
-        qP = null === kP || null === mP ? null : function(PP, JP) {
-          const RP = Math.max(0, Math.min(PP.fps.length - 1, Math.floor(JP / PP.bucketMs))),
-            AP = PP.fps[RP];
-          return null === AP ? null : Math.round(AP)
-        }(mP, kP.positionMs),
-        eP = null !== kP && wP.some((PP => kP.px >= cP(PP.startMs) && kP.px < cP(PP.endMs))),
-        dP = null === kP ? void 0 : sP.find((PP => {
-          var JP;
-          return kP.px >= cP(PP.atMs) - xP && kP.px <= cP(null !== (JP = PP.endMs) && void 0 !== JP ? JP : PP.atMs) + xP
-        })),
-        KP = null === kP ? void 0 : oP.find((PP => kP.px >= cP(PP.startMs) - xP && kP.px <= cP(PP.endMs) + xP));
-      return (0, pP.jsxs)("div", {
-        ref: DP,
-        className: fP.inputRecorded ? "brv-seekbar brv-seekbar-with-input" : "brv-seekbar",
-        onPointerDown: PP => {
-          PP.currentTarget.setPointerCapture(PP.pointerId);
-          const JP = FP(PP.clientX);
-          YP(JP.px), iP.current = JP.positionMs
-        },
-        onPointerMove: PP => {
-          const JP = FP(PP.clientX);
-          YP(JP.px), null !== iP.current && (iP.current = JP.positionMs)
-        },
-        onPointerUp: PP => {
-          null !== iP.current && (JP.seekToPosition(FP(PP.clientX).positionMs), iP.current = null)
-        },
-        onPointerCancel: () => {
-          iP.current = null, YP(null)
-        },
-        onPointerLeave: () => {
-          YP(null)
-        },
-        children: [(0, pP.jsxs)("div", {
-          className: "brv-seekbar-track",
-          children: [(0, pP.jsx)(nP, {
-            draw: rP,
-            className: "brv-seekbar-canvas"
-          }), SP.map((PP => {
-            const JP = NP(PP.startMs);
-            return (0, pP.jsx)("div", {
-              className: "brv-seekbar-inactive",
-              style: {
-                left: `${JP}%`,
-                width: NP(PP.endMs) - JP + "%"
-              }
-            }, PP.startMs)
-          })), wP.map((PP => {
-            const JP = NP(PP.startMs);
-            return (0, pP.jsx)("div", {
-              className: "brv-seekbar-video-gap",
-              style: {
-                left: `${JP}%`,
-                width: NP(PP.endMs) - JP + "%"
-              }
-            }, PP.startMs)
-          })), (0, pP.jsx)("div", {
-            className: "brv-seekbar-progress"
-          }), null !== kP && (0, pP.jsx)("div", {
-            className: "brv-seekbar-hover",
-            style: {
-              left: kP.px
+        }
+      }, pt = new WeakMap, ht = new WeakMap, Ut = new WeakMap, (() => {
+        const pt = "function" === typeof Symbol && Symbol.metadata ? Object.create(it[Symbol.metadata] ?? null) : void 0;
+        mt = [(0, At.A)("detailTexture"), (0, At.g)("_markAllSubMeshesAsTexturesDirty")], Tt = [(0, At.I)()], Ot = [(0, At.I)()], rt = [(0, At.I)()], ft = [(0, At.I)(), (0, At.g)("_markAllSubMeshesAsTexturesDirty")], Kt = [(0, At.I)(), (0, At.g)("_markAllSubMeshesAsTexturesDirty")], (0, Lt.h)(tt, null, mt, {
+          kind: "accessor",
+          name: "texture",
+          static: !1,
+          private: !1,
+          access: {
+            has: tt => "texture" in tt,
+            get: tt => tt.texture,
+            set: (tt, pt) => {
+              tt.texture = pt
             }
-          })]
-        }), fP.inputRecorded && (0, pP.jsx)(nP, {
-          draw: XP,
-          className: "brv-seekbar-input"
-        }), (0, pP.jsx)("div", {
-          className: "brv-seekbar-markers",
-          children: sP.map(((PP, JP) => {
-            var RP;
-            const AP = NP(PP.atMs),
-              fP = void 0 !== PP.endMs;
-            return (0, pP.jsx)("div", {
-              className: `brv-marker brv-marker-${PP.kind}${fP?" brv-marker-range":""}`,
-              style: {
-                left: `${AP}%`,
-                width: fP ? NP(null !== (RP = PP.endMs) && void 0 !== RP ? RP : PP.atMs) - AP + "%" : void 0
-              }
-            }, JP)
-          }))
-        }), (0, pP.jsx)("div", {
-          className: "brv-seekbar-playhead"
-        }), null !== kP && (0, pP.jsxs)("div", {
-          className: "brv-tooltip",
-          style: {
-            left: kP.px
           },
-          children: [LP(kP.positionMs), null !== qP && ` \xb7 ${IP.fps(qP)}`, void 0 !== dP && ` \xb7 ${ZP(dP,IP)}`, eP && ` \xb7 ${IP.videoGap}`, void 0 !== KP && ` \xb7 ${IP.unboundKeys((BP=KP.keys,BP.map((PP=>{let[JP,RP]=PP;return RP>1?`${vP(JP)} \xd7${RP}`:vP(JP)})).join(", ")))}`]
-        })]
-      });
-      var BP
-    }
-    var TP = RP(6364),
-      hP = RP(1442),
-      aP = RP(6212),
-      YP = RP(1797),
-      iP = RP(1784),
-      WP = RP(1706),
-      mP = RP(8576),
-      OP = RP(7154),
-      rP = RP(7145);
-    const XP = [.5, 1, 2, 4, 8, 16];
-    var oP = RP(45034);
-
-    function NP(PP) {
-      const JP = PP.filter((PP => PP.endMs > PP.startMs)).sort(((PP, JP) => PP.startMs - JP.startMs)),
-        RP = [];
-      for (const AP of JP) {
-        const PP = RP.at(-1);
-        void 0 !== PP && AP.startMs <= PP.endMs ? PP.endMs = Math.max(PP.endMs, AP.endMs) : RP.push({
-          ...AP
-        })
-      }
-      return RP
-    }
-    class cP {
-      constructor(PP) {
-        this.Dp = void 0, this.durationMs = void 0, this.positionStarts = void 0, this.Dp = NP(PP), this.positionStarts = [];
-        let JP = 0;
-        for (const RP of this.Dp) this.positionStarts.push(JP), JP += RP.endMs - RP.startMs;
-        this.durationMs = JP
-      }
-      get startMs() {
-        var PP, JP;
-        return null !== (PP = null === (JP = this.Dp[0]) || void 0 === JP ? void 0 : JP.startMs) && void 0 !== PP ? PP : 0
-      }
-      get endMs() {
-        var PP, JP;
-        return null !== (PP = null === (JP = this.Dp.at(-1)) || void 0 === JP ? void 0 : JP.endMs) && void 0 !== PP ? PP : 0
-      }
-      toPosition(PP) {
-        for (let JP = 0; JP < this.Dp.length; JP++) {
-          const RP = this.Dp[JP];
-          if (PP < RP.endMs) return this.positionStarts[JP] + Math.max(0, PP - RP.startMs)
-        }
-        return this.durationMs
-      }
-      toTime(PP) {
-        const JP = Math.max(0, Math.min(this.durationMs, PP));
-        for (let RP = this.Dp.length - 1; RP >= 0; RP--)
-          if (JP >= this.positionStarts[RP]) return this.Dp[RP].startMs + (JP - this.positionStarts[RP]);
-        return this.startMs
-      }
-      contains(PP) {
-        return this.Dp.some((JP => PP >= JP.startMs && PP < JP.endMs))
-      }
-      nextPlayableTime(PP) {
-        for (const JP of this.Dp) {
-          if (PP < JP.startMs) return JP.startMs;
-          if (PP < JP.endMs) return PP
-        }
-        return null
-      }
-    }
-
-    function FP(PP) {
-      return [...PP].sort(((PP, JP) => PP.startMs - JP.startMs))
-    }
-
-    function kP(PP, JP) {
-      let RP = 1 / 0,
-        AP = -1 / 0;
-      const fP = PP => {
-        RP = Math.min(RP, PP), AP = Math.max(AP, PP)
-      };
-      for (const sP of [...PP.videoSegments, ...PP.telemetryChunks]) fP(sP.startMs), fP(sP.endMs);
-      for (const sP of PP.domEvents) fP(JP.toEpoch(sP.timestamp));
-      return RP < AP ? {
-        startMs: RP,
-        endMs: AP
-      } : {
-        startMs: 0,
-        endMs: 0
-      }
-    }
-    class qP {
-      constructor(PP, JP) {
-        this.wallNowMs = JP, this.anchorTimeMs = void 0, this.anchorWallMs = void 0, this.playingState = !1, this.speedState = 1, this.anchorTimeMs = PP, this.anchorWallMs = JP()
-      }
-      get playing() {
-        return this.playingState
-      }
-      get speed() {
-        return this.speedState
-      }
-      timeMs() {
-        return this.timeAtWall(this.wallNowMs())
-      }
-      timeAtWall(PP) {
-        return this.playingState ? this.anchorTimeMs + (PP - this.anchorWallMs) * this.speedState : this.anchorTimeMs
-      }
-      play() {
-        this.reanchor(), this.playingState = !0
-      }
-      pause() {
-        this.reanchor(), this.playingState = !1
-      }
-      seek(PP) {
-        this.anchorTimeMs = PP, this.anchorWallMs = this.wallNowMs()
-      }
-      setSpeed(PP) {
-        this.reanchor(), this.speedState = PP
-      }
-      reanchor() {
-        const PP = this.wallNowMs();
-        this.anchorTimeMs = this.timeAtWall(PP), this.anchorWallMs = PP
-      }
-    }
-    const eP = "bloxd-clock";
-    class dP {
-      constructor(PP) {
-        this.samples = void 0, this.samples = [];
-        for (const RP of PP) {
-          var JP;
-          const PP = RP.data;
-          RP.type === oP.c.Custom && (null === PP || void 0 === PP ? void 0 : PP.tag) === eP && "number" === typeof(null === (JP = PP.payload) || void 0 === JP ? void 0 : JP.epochMs) && this.samples.push({
-            domMs: RP.timestamp,
-            offsetMs: PP.payload.epochMs - RP.timestamp
-          })
-        }
-        this.samples.sort(((PP, JP) => PP.domMs - JP.domMs))
-      }
-      toEpoch(PP) {
-        return PP + this.offsetAtDom(PP)
-      }
-      toDom(PP) {
-        return PP - this.offsetAtDom(PP)
-      }
-      offsetAtDom(PP) {
-        var JP, RP;
-        let AP = 0,
-          fP = this.samples.length - 1;
-        for (; AP < fP;) {
-          const JP = Math.ceil((AP + fP) / 2);
-          this.samples[JP].domMs <= PP ? AP = JP : fP = JP - 1
-        }
-        return null !== (JP = null === (RP = this.samples[AP]) || void 0 === RP ? void 0 : RP.offsetMs) && void 0 !== JP ? JP : 0
-      }
-    }
-    const KP = new Set([oP.g.MouseMove, oP.g.MouseInteraction, oP.g.Scroll, oP.g.Input, oP.g.TouchMove, oP.g.Drag]),
-      BP = "bloxd-active",
-      QP = "player_death",
-      CP = "error",
-      MP = {
-        $exception: "error",
-        [CP]: "error",
-        death: "death",
-        [QP]: "death"
-      };
-
-    function UP(PP, JP, RP) {
-      return function(PP, JP) {
-        const RP = [];
-        for (const AP of PP) {
-          let PP = AP.startMs;
-          for (const fP of JP) fP.endMs <= PP || fP.startMs >= AP.endMs || (fP.startMs > PP && RP.push({
-            startMs: PP,
-            endMs: fP.startMs
-          }), PP = Math.max(PP, fP.endMs));
-          PP < AP.endMs && RP.push({
-            startMs: PP,
-            endMs: AP.endMs
-          })
-        }
-        return RP
-      }(function(PP) {
-        const JP = [];
-        for (const RP of PP) {
-          const PP = JP.at(-1);
-          void 0 !== PP && RP.atMs - PP.endMs <= 5e3 ? PP.endMs = RP.atMs : JP.push({
-            startMs: RP.atMs,
-            endMs: RP.atMs
-          })
-        }
-        return JP
-      }(PP), NP([...JP, ...RP])).filter((PP => PP.endMs - PP.startMs >= 1e3))
-    }
-
-    function tP(PP) {
-      var JP, RP, AP;
-      return PP.type === oP.c.IncrementalSnapshot ? KP.has(null !== (RP = null === (AP = PP.data) || void 0 === AP ? void 0 : AP.source) && void 0 !== RP ? RP : -1) : PP.type === oP.c.Custom && (null === (JP = PP.data) || void 0 === JP ? void 0 : JP.tag) === BP
-    }
-    const bP = {
-        [oP.i.MouseDown]: "mouse",
-        [oP.i.TouchStart]: "touch"
-      },
-      VP = {
-        [oP.i.MouseUp]: "mouse",
-        [oP.i.TouchEnd]: "touch",
-        [oP.i.TouchCancel]: "touch"
-      };
-
-    function EP(PP) {
-      var JP, RP;
-      const AP = PP.data;
-      if (PP.type !== oP.c.IncrementalSnapshot || (null === AP || void 0 === AP ? void 0 : AP.source) !== oP.g.MouseInteraction) return null;
-      const fP = bP[null !== (JP = AP.type) && void 0 !== JP ? JP : -1],
-        sP = null !== fP && void 0 !== fP ? fP : VP[null !== (RP = AP.type) && void 0 !== RP ? RP : -1];
-      return void 0 === sP ? null : {
-        kind: 1 === AP.pointerType ? "touch" : sP,
-        change: void 0 === fP ? -1 : 1
-      }
-    }
-
-    function uP(PP) {
-      var JP;
-      return PP.type === oP.c.IncrementalSnapshot && (null === (JP = PP.data) || void 0 === JP ? void 0 : JP.source) === oP.g.Scroll
-    }
-
-    function PJ(PP, JP, RP) {
-      const AP = [],
-        fP = {},
-        sP = (PP, JP) => {
-          const RP = fP[PP];
-          void 0 !== RP && (AP.push({
-            startMs: RP.sinceMs,
-            endMs: Math.min(JP, RP.sinceMs + 6e4)
-          }), delete fP[PP])
-        };
-      let SP = 0;
-      const GP = PP => {
-        for (; SP < RP.length && RP[SP].startMs <= PP; SP++) sP("mouse", RP[SP].startMs), sP("touch", RP[SP].startMs)
-      };
-      for (const lP of PP) {
-        const PP = JP.toEpoch(lP.timestamp);
-        GP(PP);
-        for (const JP of ["mouse", "touch"]) void 0 !== fP[JP] && PP - fP[JP].sinceMs > 6e4 && sP(JP, PP);
-        if (uP(lP)) sP("touch", PP);
-        else {
-          const JP = EP(lP),
-            RP = null === JP ? void 0 : fP[JP.kind];
-          1 === (null === JP || void 0 === JP ? void 0 : JP.change) && void 0 === RP ? fP[JP.kind] = {
-            count: 1,
-            sinceMs: PP
-          } : null !== JP && void 0 !== RP && (RP.count += JP.change, 0 === RP.count && sP(JP.kind, PP))
-        }
-        tP(lP) && AP.push({
-          startMs: PP,
-          endMs: PP
-        })
-      }
-      return GP(1 / 0), sP("mouse", 1 / 0), sP("touch", 1 / 0), AP.sort(((PP, JP) => PP.startMs - JP.startMs))
-    }
-
-    function JJ(PP, JP) {
-      const RP = [];
-      for (const SP of PP)
-        if (SP.type === oP.c.Custom) {
-          var AP;
-          const PP = null === (AP = SP.data) || void 0 === AP ? void 0 : AP.tag,
-            fP = void 0 === PP ? void 0 : MP[PP];
-          void 0 !== fP && RP.push({
-            kind: fP,
-            atMs: JP.toEpoch(SP.timestamp)
-          })
-        } else if (SP.type === oP.c.Plugin) {
-        var fP, sP;
-        const PP = SP.data;
-        "rrweb/console@1" !== (null === PP || void 0 === PP ? void 0 : PP.plugin) || "error" !== (null === (fP = PP.payload) || void 0 === fP ? void 0 : fP.level) && "assert" !== (null === (sP = PP.payload) || void 0 === sP ? void 0 : sP.level) || RP.push({
-          kind: "error",
-          atMs: JP.toEpoch(SP.timestamp)
-        })
-      }
-      return RP
-    }
-    const RJ = 3e6;
-    class AJ {
-      constructor(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
-          AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : RJ;
-        this.fetchUrls = PP, this.onUrls = JP, this.wallNowMs = RP, this.refreshableAfterMs = AP, this.lastRefreshWallMs = -1 / 0, this.urlsFetchedAtWallMs = void 0, this.inFlight = !1, this.timer = null, this.destroyed = !1, this.urlsFetchedAtWallMs = RP()
-      }
-      get refreshing() {
-        return this.inFlight
-      }
-      request() {
-        if (null === this.fetchUrls || this.destroyed || null !== this.timer || this.inFlight) return;
-        if (this.wallNowMs() - this.urlsFetchedAtWallMs < this.refreshableAfterMs) return;
-        const PP = this.lastRefreshWallMs + 6e4 - this.wallNowMs();
-        PP > 0 ? this.timer = setTimeout((() => {
-          this.timer = null, this.request()
-        }), PP) : this.start(this.fetchUrls)
-      }
-      destroy() {
-        this.destroyed = !0, null !== this.timer && clearTimeout(this.timer)
-      }
-      start(PP) {
-        this.inFlight = !0;
-        const JP = this.wallNowMs();
-        this.lastRefreshWallMs = JP;
-        let RP = !1;
-        PP().then((PP => {
-          this.destroyed || (this.urlsFetchedAtWallMs = JP, this.onUrls(PP))
-        })).catch((PP => {
-          console.error("Failed to refresh the replay's URLs.", PP), RP = !0
-        })).finally((() => {
-          this.inFlight = !1, RP && this.request()
-        }))
-      }
-    }
-    class fJ {
-      constructor(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
-          AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : RJ;
-        this.source = PP, this.description = JP, this.wallNowMs = RP, this.refreshableAfterMs = AP, this.entries = new Map, this.unavailable = new Set, this.inFlight = !1, this.failedFetches = 0, this.retryAtWallMs = -1 / 0, this.destroyed = !1
-      }
-      reset(PP) {
-        this.entries.clear(), this.unavailable.clear(), this.failedFetches = 0, this.retryAtWallMs = -1 / 0;
-        const JP = this.wallNowMs();
-        for (const RP of PP) this.entries.set(RP.sequence, {
-          urls: RP,
-          fetchedAtWallMs: JP
-        })
-      }
-      get(PP) {
-        const JP = this.getFresh(PP);
-        return null !== JP ? JP : null === this.source || this.unavailable.has(PP) || this.failedFetches > 0 ? "failed" : "pending"
-      }
-      needs(PP) {
-        return null === this.getFresh(PP) && !this.unavailable.has(PP)
-      }
-      request(PP) {
-        if (null === this.source || this.inFlight || this.failedFetches >= 3 || this.wallNowMs() < this.retryAtWallMs) return;
-        const JP = PP.filter((PP => this.needs(PP)));
-        JP.length > 0 && this.fetch(this.source, JP.slice(0, this.source.maxSequences))
-      }
-      destroy() {
-        this.destroyed = !0
-      }
-      getFresh(PP) {
-        const JP = this.entries.get(PP);
-        return void 0 === JP ? null : null === this.source || this.wallNowMs() - JP.fetchedAtWallMs < this.refreshableAfterMs ? JP.urls : null
-      }
-      fetch(PP, JP) {
-        this.inFlight = !0;
-        const RP = this.wallNowMs();
-        PP.load(JP).then((PP => {
-          if (this.destroyed) return;
-          this.failedFetches = 0;
-          const AP = new Set;
-          for (const JP of PP) this.entries.set(JP.sequence, {
-            urls: JP,
-            fetchedAtWallMs: RP
-          }), AP.add(JP.sequence);
-          for (const RP of JP) AP.has(RP) || (console.warn(`Replay sequence ${RP} has no ${this.description}.`), this.unavailable.add(RP))
-        })).catch((PP => {
-          console.error(`Failed to fetch the replay's ${this.description}.`, PP), this.failedFetches++, this.retryAtWallMs = this.wallNowMs() + 6e4
-        })).finally((() => {
-          this.inFlight = !1
-        }))
-      }
-    }
-    class sJ {
-      constructor(PP, JP, RP, AP) {
-        let fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          sP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now,
-          SP = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : RJ;
-        this.load = JP, this.onLoaded = RP, this.onFailed = AP, this.chunks = void 0, this.urls = void 0, this.loading = 0, this.merged = SJ([]), this.hidden = [], this.destroyed = !1, this.chunks = [...PP].sort(((PP, JP) => PP.startMs - JP.startMs)).map((PP => ({
-          chunk: PP,
-          status: "idle",
-          attempts: 0,
-          telemetry: null
-        }))), this.urls = new fJ(fP, "telemetry URLs", sP, SP), this.urls.reset(wJ(PP))
-      }
-      get telemetry() {
-        return this.merged
-      }
-      get hiddenRanges() {
-        return this.hidden
-      }
-      get loadedCount() {
-        return this.chunks.filter((PP => "loaded" === PP.status)).length
-      }
-      update(PP, JP, RP) {
-        if (null === this.load || this.destroyed) return;
-        const AP = JP.toPosition(PP),
-          fP = JP.toTime(AP - 1e4),
-          sP = JP.toTime(AP + 6e4 * Math.max(1, RP)),
-          SP = JP.toTime(AP + 12e4 * Math.max(1, RP)),
-          GP = this.chunks.filter((PP => "idle" === PP.status && PP.chunk.endMs >= fP && PP.chunk.startMs <= SP)).sort(((JP, RP) => IJ(PP, JP.chunk) - IJ(PP, RP.chunk)));
-        this.urls.request(GP.flatMap((PP => {
-          var JP;
-          let {
-            chunk: RP
-          } = PP;
-          return null !== (JP = RP.sequence) && void 0 !== JP ? JP : []
-        })));
-        for (const lP of GP) {
-          if (this.loading >= 3) return;
-          const PP = lP.chunk.startMs <= sP ? this.getUrl(lP.chunk) : null;
-          null !== PP && this.startLoad(lP, PP, this.load)
-        }
-      }
-      replaceUrls(PP) {
-        this.urls.reset(wJ(PP));
-        for (const JP of this.chunks) {
-          const RP = PP.find((PP => PP.startMs === JP.chunk.startMs && PP.endMs === JP.chunk.endMs));
-          void 0 !== RP && (JP.chunk = RP, "failed" === JP.status && (JP.status = "idle"))
-        }
-      }
-      destroy() {
-        this.destroyed = !0, this.urls.destroy()
-      }
-      getUrl(PP) {
-        var JP;
-        if (void 0 === PP.sequence) return null !== (JP = PP.url) && void 0 !== JP ? JP : null;
-        const RP = this.urls.get(PP.sequence);
-        return "string" === typeof RP ? null : RP.url
-      }
-      startLoad(PP, JP, RP) {
-        PP.status = "loading", PP.attempts++, this.loading++, RP(JP).then((JP => {
-          this.destroyed || (PP.status = "loaded", PP.telemetry = JP, this.merge(), this.onLoaded())
-        })).catch((JP => {
-          this.destroyed || (console.error(`Failed to load replay telemetry for ${PP.chunk.startMs}-${PP.chunk.endMs}.`, JP), PP.status = PP.attempts < 2 ? "idle" : "failed", this.onFailed())
-        })).finally((() => {
-          this.loading--
-        }))
-      }
-      merge() {
-        const PP = function(PP) {
-          const JP = [];
-          let RP = !1;
-          for (const AP of PP) {
-            const PP = JP.at(-1);
-            if (null === AP.telemetry) {
-              RP = !1;
-              continue
+          metadata: pt
+        }, qt, ot), (0, Lt.h)(tt, null, ft, {
+          kind: "accessor",
+          name: "normalBlendMethod",
+          static: !1,
+          private: !1,
+          access: {
+            has: tt => "normalBlendMethod" in tt,
+            get: tt => tt.normalBlendMethod,
+            set: (tt, pt) => {
+              tt.normalBlendMethod = pt
             }
-            const fP = GJ(AP.telemetry, AP.chunk);
-            void 0 !== PP && RP && AP.chunk.startMs <= PP.endMs + 1e3 ? (PP.telemetry.push(fP), PP.endMs = AP.chunk.endMs) : (JP.push({
-              telemetry: [fP],
-              endMs: AP.chunk.endMs
-            }), RP = !0)
-          }
-          return JP.map((PP => ({
-            telemetry: lJ(SJ(PP.telemetry), PP.endMs),
-            endMs: PP.endMs
-          })))
-        }(this.chunks);
-        this.merged = SJ(PP.map((PP => PP.telemetry))), this.hidden = PP.flatMap((PP => function(PP, JP) {
-          const RP = [];
-          let AP = null;
-          for (const {
-              atMs: fP,
-              event: sP
+          },
+          metadata: pt
+        }, Ct, jt), (0, Lt.h)(tt, null, Kt, {
+          kind: "accessor",
+          name: "isEnabled",
+          static: !1,
+          private: !1,
+          access: {
+            has: tt => "isEnabled" in tt,
+            get: tt => tt.isEnabled,
+            set: (tt, pt) => {
+              tt.isEnabled = pt
             }
-            of PP.events) "hidden" === sP && null === AP ? AP = fP : "visible" === sP && null !== AP && (RP.push({
-            startMs: AP,
-            endMs: fP
-          }), AP = null);
-          return null !== AP && RP.push({
-            startMs: AP,
-            endMs: JP
-          }), NP(RP)
-        }(PP.telemetry, PP.endMs)))
+          },
+          metadata: pt
+        }, lt, Xt), (0, Lt.h)(null, null, Tt, {
+          kind: "field",
+          name: "diffuseBlendLevel",
+          static: !1,
+          private: !1,
+          access: {
+            has: tt => "diffuseBlendLevel" in tt,
+            get: tt => tt.diffuseBlendLevel,
+            set: (tt, pt) => {
+              tt.diffuseBlendLevel = pt
+            }
+          },
+          metadata: pt
+        }, It, Qt), (0, Lt.h)(null, null, Ot, {
+          kind: "field",
+          name: "roughnessBlendLevel",
+          static: !1,
+          private: !1,
+          access: {
+            has: tt => "roughnessBlendLevel" in tt,
+            get: tt => tt.roughnessBlendLevel,
+            set: (tt, pt) => {
+              tt.roughnessBlendLevel = pt
+            }
+          },
+          metadata: pt
+        }, Yt, Bt), (0, Lt.h)(null, null, rt, {
+          kind: "field",
+          name: "bumpLevel",
+          static: !1,
+          private: !1,
+          access: {
+            has: tt => "bumpLevel" in tt,
+            get: tt => tt.bumpLevel,
+            set: (tt, pt) => {
+              tt.bumpLevel = pt
+            }
+          },
+          metadata: pt
+        }, Dt, Mt), pt && Object.defineProperty(tt, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: pt
+        })
+      })(), tt
+    })()
+  },
+  45111: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Lt
+    });
+    class Lt {
+      constructor(tt) {
+        if (this.VERTEXOUTPUT_INVARIANT = !1, this._keys = [], this._isDirty = !0, this._areLightsDirty = !0, this._areLightsDisposed = !1, this._areAttributesDirty = !0, this._areTexturesDirty = !0, this._areFresnelDirty = !0, this._areMiscDirty = !0, this._arePrePassDirty = !0, this._areImageProcessingDirty = !0, this._normals = !1, this._uvs = !1, this._needNormals = !1, this._needUVs = !1, this._externalProperties = tt, tt)
+          for (const pt in tt) Object.prototype.hasOwnProperty.call(tt, pt) && this._setDefaultValue(pt)
       }
-    }
-
-    function SJ(PP) {
-      return {
-        inputRecorded: PP.some((PP => PP.keys.length > 0)),
-        frames: PP.flatMap((PP => PP.frames)),
-        states: PP.flatMap((PP => PP.states)),
-        events: PP.flatMap((PP => PP.events)),
-        actions: PP.flatMap((PP => PP.actions)),
-        keys: PP.flatMap((PP => PP.keys))
+      get isDirty() {
+        return this._isDirty
       }
-    }
-
-    function GJ(PP, JP) {
-      const {
-        actions: RP
-      } = PP;
-      return !PP.inputRecorded || RP.length > 0 && RP[0].atMs <= JP.startMs + 1 ? PP : {
-        ...PP,
-        actions: [{
-          atMs: JP.startMs,
-          bits: 0
-        }, ...RP]
+      markAsProcessed() {
+        this._isDirty = !1, this._areAttributesDirty = !1, this._areTexturesDirty = !1, this._areFresnelDirty = !1, this._areLightsDirty = !1, this._areLightsDisposed = !1, this._areMiscDirty = !1, this._arePrePassDirty = !1, this._areImageProcessingDirty = !1
       }
-    }
-
-    function lJ(PP, JP) {
-      const RP = PP.actions.at(-1);
-      return void 0 === RP || 0 === RP.bits ? PP : {
-        ...PP,
-        actions: [...PP.actions, {
-          atMs: JP,
-          bits: 0
-        }]
+      markAsUnprocessed() {
+        this._isDirty = !0
       }
-    }
-
-    function wJ(PP) {
-      return PP.flatMap((PP => {
-        let {
-          sequence: JP,
-          url: RP
-        } = PP;
-        return void 0 === JP || void 0 === RP ? [] : [{
-          sequence: JP,
-          url: RP
-        }]
-      }))
-    }
-
-    function IJ(PP, JP) {
-      return PP < JP.startMs ? JP.startMs - PP : PP > JP.endMs ? 2 * (PP - JP.endMs) : 0
-    }
-    class gJ {
-      constructor(PP, JP, RP, AP) {
-        this.data = PP, this.domClock = JP, this.timeline = RP, this.options = AP, this.telemetry = void 0, this.activity = null, this.markerList = [], this.inactiveRangeList = [], this.videoGapRanges = [], this.telemetry = new sJ(PP.telemetryChunks, AP.loadTelemetryChunk, (() => {
-          this.rebuild()
-        }), AP.onTelemetryFailed, AP.telemetryUrls), this.rebuild()
+      markAllAsDirty() {
+        this._areTexturesDirty = !0, this._areAttributesDirty = !0, this._areLightsDirty = !0, this._areFresnelDirty = !0, this._areMiscDirty = !0, this._arePrePassDirty = !0, this._areImageProcessingDirty = !0, this._isDirty = !0
       }
-      get markers() {
-        return this.markerList
+      markAsImageProcessingDirty() {
+        this._areImageProcessingDirty = !0, this._isDirty = !0
       }
-      get inactiveRanges() {
-        return this.inactiveRangeList
+      markAsLightDirty() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._areLightsDirty = !0, this._areLightsDisposed = this._areLightsDisposed || tt, this._isDirty = !0
       }
-      get videoGaps() {
-        return this.videoGapRanges
+      markAsAttributesDirty() {
+        this._areAttributesDirty = !0, this._isDirty = !0
       }
-      get frames() {
-        return this.telemetry.telemetry.frames
+      markAsTexturesDirty() {
+        this._areTexturesDirty = !0, this._isDirty = !0
       }
-      get input() {
-        return this.telemetry.telemetry
+      markAsFresnelDirty() {
+        this._areFresnelDirty = !0, this._isDirty = !0
       }
-      get telemetryChunksLoaded() {
-        return this.telemetry.loadedCount
+      markAsMiscDirty() {
+        this._areMiscDirty = !0, this._isDirty = !0
       }
-      update(PP, JP) {
-        this.telemetry.update(PP, this.timeline, JP)
-      }
-      replaceTelemetryUrls(PP) {
-        this.telemetry.replaceUrls(PP)
-      }
-      destroy() {
-        this.telemetry.destroy()
-      }
-      isHiddenAt(PP) {
-        return this.telemetry.hiddenRanges.some(jJ(PP))
-      }
-      isVideoGapAt(PP) {
-        return this.videoGapRanges.some(jJ(PP))
+      markAsPrePassDirty() {
+        this._arePrePassDirty = !0, this._isDirty = !0
       }
       rebuild() {
-        const PP = this.telemetry.telemetry,
-          JP = this.telemetry.hiddenRanges;
-        var RP, AP;
-        this.videoGapRanges = UP(PP.frames, this.data.videoSegments, JP), null !== this.activity && (RP = this.activity.hidden, AP = JP, RP.length === AP.length && RP.every(((PP, JP) => PP.startMs === AP[JP].startMs && PP.endMs === AP[JP].endMs))) || (this.activity = {
-          hidden: JP,
-          Dp: PJ(this.data.domEvents, this.domClock, JP)
-        }), this.inactiveRangeList = function(PP, JP, RP, AP) {
-          const fP = [...JP];
-          if (PP.length > 0) {
-            let JP = RP.startMs;
-            for (const sP of [...PP, {
-                startMs: RP.endMs,
-                endMs: RP.endMs
-              }]) {
-              const PP = sP.startMs - 1e3;
-              PP - JP >= AP && fP.push({
-                startMs: JP,
-                endMs: PP
-              }), JP = Math.max(JP, sP.endMs)
-            }
+        this._keys.length = 0;
+        for (const tt of Object.keys(this)) "_" !== tt[0] && this._keys.push(tt);
+        if (this._externalProperties)
+          for (const tt in this._externalProperties) - 1 === this._keys.indexOf(tt) && this._keys.push(tt)
+      }
+      isEqual(tt) {
+        if (this._keys.length !== tt._keys.length) return !1;
+        for (let pt = 0; pt < this._keys.length; pt++) {
+          const ht = this._keys[pt];
+          if (this[ht] !== tt[ht]) return !1
+        }
+        return !0
+      }
+      cloneTo(tt) {
+        this._keys.length !== tt._keys.length && (tt._keys = this._keys.slice(0));
+        for (let pt = 0; pt < this._keys.length; pt++) {
+          const ht = this._keys[pt];
+          tt[ht] = this[ht]
+        }
+      }
+      reset() {
+        for (const tt of this._keys) this._setDefaultValue(tt)
+      }
+      _setDefaultValue(tt) {
+        const pt = this._externalProperties?.[tt]?.type ?? typeof this[tt],
+          ht = this._externalProperties?.[tt]?.default;
+        switch (pt) {
+          case "number":
+            this[tt] = ht ?? 0;
+            break;
+          case "string":
+            this[tt] = ht ?? "";
+            break;
+          default:
+            this[tt] = ht ?? !1
+        }
+      }
+      toString() {
+        let tt = "";
+        for (let pt = 0; pt < this._keys.length; pt++) {
+          const ht = this._keys[pt],
+            Lt = this[ht];
+          switch (typeof Lt) {
+            case "number":
+            case "string":
+              tt += "#define " + ht + " " + Lt + "\n";
+              break;
+            default:
+              Lt && (tt += "#define " + ht + "\n")
           }
-          return NP(fP).filter((PP => PP.endMs - PP.startMs >= AP))
-        }(this.activity.Dp, JP, this.timeline, this.options.inactivityThresholdMs), this.markerList = function(PP) {
-          const {
-            timeline: JP
-          } = PP;
-          return [...JJ(PP.domEvents, PP.domClock), ...PP.telemetry.events.filter((PP => {
-            let {
-              event: JP
-            } = PP;
-            return "contextLost" === JP
-          })).map((PP => {
-            let {
-              atMs: JP
-            } = PP;
-            return {
-              kind: "graphicsCrash",
-              atMs: JP
-            }
-          })), ...PP.hidden.map((PP => ({
-            kind: "hidden",
-            atMs: PP.startMs,
-            endMs: PP.endMs
-          }))), ...PP.extraMarkers].filter((PP => PP.atMs >= JP.startMs && PP.atMs <= JP.endMs && (JP.contains(PP.atMs) || JP.contains(PP.atMs - 1)))).sort(((PP, JP) => PP.atMs - JP.atMs))
-        }({
-          domEvents: this.data.domEvents,
-          domClock: this.domClock,
-          telemetry: PP,
-          extraMarkers: this.data.markers,
-          hidden: JP,
-          timeline: this.timeline
-        })
+        }
+        return tt
       }
     }
+  },
+  45213: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Ut,
+      g: () => bt,
+      k: () => At
+    });
+    var Lt, Rt = ht(41225);
 
-    function jJ(PP) {
-      return JP => PP >= JP.startMs && PP < JP.endMs
+    function At(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 16777215;
+      const Lt = pt(tt);
+      if (!Number.isInteger(Lt) || Lt < 0 || Lt > ht) throw new Error(`Invalid geometry object ID ${Lt} for mesh "${tt.name}". Object IDs must be integers between 0 and 0x${ht.toString(16).toUpperCase()}.`);
+      return Lt
     }
-    class vJ {
-      constructor() {
-        this.addedAt = new Map, this.settleQueued = !1, this.plugin = {
-          handler: (PP, JP, RP) => {
-            let {
-              replayer: AP
-            } = RP;
-            this.record(PP), JP && !this.settleQueued && (this.settleQueued = !0, queueMicrotask((() => {
-              this.settleQueued = !1, this.settle(AP)
-            })))
+
+    function bt(tt, pt) {
+      const ht = pt(tt);
+      if (!Number.isInteger(ht) || ht < 0 || ht > 255 || 0 !== ht && 0 === (63 & ht)) throw new Error(`Invalid geometry mesh-blending tag ${ht} for mesh "${tt.name}". Tags must be 0 or contain a group ID between 1 and 63.`);
+      return ht
+    }! function(tt) {
+      tt[tt.Zero = 0] = "Zero", tt[tt.One = 1] = "One", tt[tt.MaxViewZ = 2] = "MaxViewZ", tt[tt.NoClear = 3] = "NoClear"
+    }(Lt || (Lt = {}));
+    class Ut {
+      static CreateConfiguration(tt) {
+        return Ut._Configurations[tt] = {
+          defines: {},
+          previousWorldMatrices: {},
+          previousViewProjection: Rt.c.Zero(),
+          currentViewProjection: Rt.c.Zero(),
+          previousBones: {},
+          lastUpdateFrameId: -1,
+          excludedSkinnedMesh: [],
+          reverseCulling: !1,
+          objectIdIsRedFormat: !1
+        }, Ut._Configurations[tt]
+      }
+      static DeleteConfiguration(tt) {
+        delete Ut._Configurations[tt]
+      }
+      static GetConfiguration(tt) {
+        return Ut._Configurations[tt]
+      }
+      static _PrepareConfiguration(tt, pt, ht) {
+        const Lt = Ut._Configurations[tt];
+        Lt._attachments = pt, Lt._colorAttachments = ht, Lt._mrtCount = pt.length;
+        let Rt = "#define PREPASS\n";
+        for (const At of Ut.GeometryTextureDescriptions) {
+          const tt = Lt.defines[At.defineIndex];
+          void 0 !== tt && (Rt += `#define ${At.define}\n#define ${At.defineIndex} ${tt}\n`)
+        }
+        Lt.objectIdIsRedFormat && (Rt += "#define PREPASS_OBJECT_ID_R8\n"), Lt._defines = Rt + `#define SCENE_MRT_COUNT ${pt.length}\n`
+      }
+      static _PrepareStringDefines(tt, pt) {
+        const ht = Ut._Configurations[tt];
+        return !!ht?._defines && (pt.push(ht._defines), !0)
+      }
+      static _BindAttachmentsForEffect(tt, pt) {
+        const ht = Ut._Configurations[tt.currentRenderPassId];
+        return !ht?._attachments || (tt.bindAttachments(pt._multiTarget ? ht._attachments : ht._colorAttachments), pt._multiTarget || void 0 !== ht.defines.PREPASS_COLOR_INDEX)
+      }
+      static _RestoreAttachments(tt) {
+        const pt = Ut._Configurations[tt.currentRenderPassId];
+        pt?._colorAttachments && tt.bindAttachments(pt._colorAttachments)
+      }
+      static _BindColorAttachments(tt) {
+        const pt = Ut._Configurations[tt.currentRenderPassId];
+        return !pt?._colorAttachments || (tt.bindAttachments(pt._colorAttachments), void 0 !== pt.defines.PREPASS_COLOR_INDEX)
+      }
+      static _IsColorAttachmentEnabled(tt) {
+        const pt = Ut._Configurations[tt.currentRenderPassId];
+        return !pt?._colorAttachments || void 0 !== pt.defines.PREPASS_COLOR_INDEX
+      }
+      static _BindZeroAlphaDiscard(tt, pt) {
+        const ht = Ut._Configurations[tt.currentRenderPassId];
+        if (!ht) return;
+        const Lt = tt.getAlphaMode(),
+          Rt = void 0 === ht.defines.PREPASS_COLOR_INDEX || 2 === Lt || 1 === Lt || 17 === Lt;
+        pt.setFloat("geometryZeroAlphaDiscard", Rt ? 1 : 0)
+      }
+      static AddUniformsAndSamplers(tt, pt) {
+        tt.push("previousWorld", "previousViewProjection", "mPreviousBones", "objectId", "meshBlendTag")
+      }
+      static MarkAsDirty(tt, pt) {
+        for (const ht of pt)
+          if (ht.FX)
+            for (const pt of ht.FX) pt._removeDrawWrapper(tt)
+      }
+      static PrepareDefines(tt, pt, ht) {
+        if (!ht._arePrePassDirty) return;
+        const Lt = Ut._Configurations[tt];
+        if (!Lt) return;
+        ht.PREPASS = !0;
+        let Rt = 0;
+        for (let At = 0; At < Ut.GeometryTextureDescriptions.length; At++) {
+          const tt = Ut.GeometryTextureDescriptions[At],
+            pt = tt.define,
+            bt = tt.defineIndex,
+            Gt = Lt.defines[bt];
+          void 0 !== Gt ? (ht[pt] = !0, ht[bt] = Gt, Rt++) : (ht[pt] = !1, delete ht[bt])
+        }
+        ht.PREPASS_OBJECT_ID_R8 = Lt.objectIdIsRedFormat, ht.SCENE_MRT_COUNT = Lt._mrtCount ?? Rt, ht.BONES_VELOCITY_ENABLED = pt.useBones && pt.computeBonesUsingShaders && pt.skeleton && !pt.skeleton.isUsingTextureForMatrices && -1 === Lt.excludedSkinnedMesh.indexOf(pt)
+      }
+      static Bind(tt, pt, ht, Lt, Rt) {
+        const Gt = Ut._Configurations[tt];
+        if (!Gt) return;
+        const et = ht.bJ(),
+          kt = et.Vr();
+        if (Gt.reverseCulling && kt.setStateCullFaceType(et._mirroredCameraPosition ? Rt.cullBackFaces : !Rt.cullBackFaces), void 0 !== Gt.defines.PREPASS_OBJECT_ID_INDEX) {
+          const tt = Gt.objectIdIsRedFormat ? 255 : 16777215;
+          let Lt = ht.uniqueId;
+          if (Gt.objectIdProvider) Lt = At(ht, Gt.objectIdProvider, tt);
+          else if (Lt > tt) throw new Error(`Invalid geometry object ID ${Lt} for mesh "${ht.name}". Object IDs must be integers between 0 and 0x${tt.toString(16).toUpperCase()}.`);
+          pt.setFloat("objectId", Lt)
+        }
+        if (void 0 !== Gt.defines.PREPASS_MESH_BLEND_TAG_INDEX) {
+          const tt = Gt.meshBlendTagProvider ? bt(ht, Gt.meshBlendTagProvider) : ht.meshBlendingTag;
+          pt.setInt("meshBlendTag", tt)
+        }
+        if (void 0 !== Gt.defines.PREPASS_VELOCITY_INDEX || void 0 !== Gt.defines.PREPASS_VELOCITY_LINEAR_INDEX) {
+          const tt = Gt._currentWorldMatrices ?? (Gt._currentWorldMatrices = {}),
+            Rt = Gt._worldMatrixFrameIds ?? (Gt._worldMatrixFrameIds = {});
+          if (tt[ht.uniqueId] || (tt[ht.uniqueId] = Lt.clone(), Gt.previousWorldMatrices[ht.uniqueId] = Lt.clone()), Rt[ht.uniqueId] !== kt.frameId && (Gt.previousWorldMatrices[ht.uniqueId].Jw(tt[ht.uniqueId]), Rt[ht.uniqueId] = kt.frameId), tt[ht.uniqueId].Jw(Lt), -1 === Gt.lastUpdateFrameId ? (Gt.lastUpdateFrameId = kt.frameId, Gt.previousViewProjection.Jw(et.getTransformMatrix()), Gt.currentViewProjection.Jw(et.getTransformMatrix())) : Gt.currentViewProjection.updateFlag !== et.getTransformMatrix().updateFlag ? (Gt.lastUpdateFrameId = kt.frameId, Gt.previousViewProjection.Jw(Gt.currentViewProjection), Gt.currentViewProjection.Jw(et.getTransformMatrix())) : Gt.lastUpdateFrameId !== kt.frameId && (Gt.lastUpdateFrameId = kt.frameId, Gt.previousViewProjection.Jw(Gt.currentViewProjection)), pt.setMatrix("previousWorld", Gt.previousWorldMatrices[ht.uniqueId]), pt.setMatrix("previousViewProjection", Gt.previousViewProjection), ht.useBones && ht.computeBonesUsingShaders && ht.skeleton) {
+            const tt = ht.skeleton;
+            if (!tt.isUsingTextureForMatrices || -1 === pt.getUniformIndex("boneTextureInfo")) {
+              const Lt = tt.getTransformMatrices(ht);
+              Lt && (Gt.previousBones[ht.uniqueId] || (Gt.previousBones[ht.uniqueId] = Lt.slice()), pt.setMatrices("mPreviousBones", Gt.previousBones[ht.uniqueId]), Gt.previousBones[ht.uniqueId].set(Lt))
+            }
           }
         }
       }
-      settle(PP) {
-        const JP = PP.iframe.contentDocument;
-        if (null === JP || void 0 === JP || !JP.documentElement.classList.contains("rrweb-paused")) return;
-        const RP = PP.getMetaData().startTime + PP.getCurrentTime();
-        ! function(PP, JP, RP, AP) {
-          for (const fP of PP) {
-            const PP = fP.effect,
-              sP = RP.get(JP.getId(PP.target)),
-              SP = void 0 === sP ? 1 / 0 : AP - sP,
-              GP = Math.min(Math.max(SP, Number(fP.currentTime)), Number(PP.getComputedTiming().endTime));
-            Number.isFinite(GP) && (fP.currentTime = GP)
-          }
-        }(JP.getAnimations(), PP.getMirror(), this.addedAt, RP)
+    }
+    Ut.GeometryTextureDescriptions = [{
+      type: 0,
+      name: "IrradianceLegacy",
+      clearType: 0,
+      define: "PREPASS_IRRADIANCE_LEGACY",
+      defineIndex: "PREPASS_IRRADIANCE_LEGACY_INDEX"
+    }, {
+      type: 1,
+      name: "WorldPosition",
+      clearType: 0,
+      define: "PREPASS_POSITION",
+      defineIndex: "PREPASS_POSITION_INDEX"
+    }, {
+      type: 2,
+      name: "Velocity",
+      clearType: 0,
+      define: "PREPASS_VELOCITY",
+      defineIndex: "PREPASS_VELOCITY_INDEX"
+    }, {
+      type: 3,
+      name: "Reflectivity",
+      clearType: 0,
+      define: "PREPASS_REFLECTIVITY",
+      defineIndex: "PREPASS_REFLECTIVITY_INDEX"
+    }, {
+      type: 5,
+      name: "ViewDepth",
+      clearType: 2,
+      define: "PREPASS_DEPTH",
+      defineIndex: "PREPASS_DEPTH_INDEX"
+    }, {
+      type: 6,
+      name: "ViewNormal",
+      clearType: 0,
+      define: "PREPASS_NORMAL",
+      defineIndex: "PREPASS_NORMAL_INDEX"
+    }, {
+      type: 7,
+      name: "AlbedoSqrt",
+      clearType: 0,
+      define: "PREPASS_ALBEDO_SQRT",
+      defineIndex: "PREPASS_ALBEDO_SQRT_INDEX"
+    }, {
+      type: 8,
+      name: "WorldNormal",
+      clearType: 0,
+      define: "PREPASS_WORLD_NORMAL",
+      defineIndex: "PREPASS_WORLD_NORMAL_INDEX"
+    }, {
+      type: 9,
+      name: "LocalPosition",
+      clearType: 0,
+      define: "PREPASS_LOCAL_POSITION",
+      defineIndex: "PREPASS_LOCAL_POSITION_INDEX"
+    }, {
+      type: 10,
+      name: "ScreenDepth",
+      clearType: 1,
+      define: "PREPASS_SCREENSPACE_DEPTH",
+      defineIndex: "PREPASS_SCREENSPACE_DEPTH_INDEX"
+    }, {
+      type: 11,
+      name: "LinearVelocity",
+      clearType: 0,
+      define: "PREPASS_VELOCITY_LINEAR",
+      defineIndex: "PREPASS_VELOCITY_LINEAR_INDEX"
+    }, {
+      type: 12,
+      name: "Albedo",
+      clearType: 0,
+      define: "PREPASS_ALBEDO",
+      defineIndex: "PREPASS_ALBEDO_INDEX"
+    }, {
+      type: 13,
+      name: "NormalizedViewDepth",
+      clearType: 1,
+      define: "PREPASS_NORMALIZED_VIEW_DEPTH",
+      defineIndex: "PREPASS_NORMALIZED_VIEW_DEPTH_INDEX"
+    }, {
+      type: 4,
+      name: "Color",
+      clearType: 3,
+      define: "PREPASS_COLOR",
+      defineIndex: "PREPASS_COLOR_INDEX"
+    }, {
+      type: 14,
+      name: "Irradiance",
+      clearType: 0,
+      define: "PREPASS_IRRADIANCE",
+      defineIndex: "PREPASS_IRRADIANCE_INDEX"
+    }, {
+      type: 15,
+      name: "ObjectId",
+      clearType: 0,
+      define: "PREPASS_OBJECT_ID",
+      defineIndex: "PREPASS_OBJECT_ID_INDEX"
+    }, {
+      type: 16,
+      name: "MeshBlendTag",
+      clearType: 0,
+      define: "PREPASS_MESH_BLEND_TAG",
+      defineIndex: "PREPASS_MESH_BLEND_TAG_INDEX"
+    }], Ut._Configurations = {}
+  },
+  45200: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Tt,
+      g: () => rt
+    });
+    var Lt = ht(44827),
+      Rt = ht(44835),
+      At = ht(44725),
+      bt = ht(44701);
+    const Ut = new RegExp("^([gimus]+)!");
+    class Gt {
+      constructor(tt) {
+        this._plugins = [], this._activePlugins = [], this._activePluginsForExtraEvents = [], this._material = tt, this._scene = tt.bJ(), this._engine = this._scene.Vr()
       }
-      record(PP) {
-        if (PP.type === oP.c.FullSnapshot) this.addedAt.clear();
-        else if (PP.type === oP.c.IncrementalSnapshot && PP.data.source === oP.g.Mutation) {
-          for (const {
-              id: JP
+      _addPlugin(tt) {
+        for (let Lt = 0; Lt < this._plugins.length; ++Lt)
+          if (this._plugins[Lt].name === tt.name) return !1;
+        if (this._material._uniformBufferLayoutBuilt && (this._material.resetDrawCache(), this._material._createUniformBuffer()), !tt.isCompatible(this._material.shaderLanguage)) throw `The plugin "${tt.name}" can't be added to the material "${this._material.name}" because the plugin is not compatible with the shader language of the material.`;
+        const pt = tt.getClassName();
+        Gt._MaterialPluginClassToMainDefine[pt] || (Gt._MaterialPluginClassToMainDefine[pt] = "MATERIALPLUGIN_" + ++Gt._MaterialPluginCounter), this._material._callbackPluginEventGeneric = (tt, pt) => this._handlePluginEvent(tt, pt), this._plugins.push(tt), this._plugins.sort(((tt, pt) => tt.priority - pt.priority)), this._codeInjectionPoints = {};
+        const ht = {};
+        ht[Gt._MaterialPluginClassToMainDefine[pt]] = {
+          type: "boolean",
+          default: !0
+        };
+        for (const Lt of this._plugins) Lt.collectDefines(ht), this._collectPointNames("vertex", Lt.getCustomCode("vertex", this._material.shaderLanguage)), this._collectPointNames("fragment", Lt.getCustomCode("fragment", this._material.shaderLanguage));
+        return this._defineNamesFromPlugins = ht, !0
+      }
+      _activatePlugin(tt) {
+        -1 === this._activePlugins.indexOf(tt) && (this._activePlugins.push(tt), this._activePlugins.sort(((tt, pt) => tt.priority - pt.priority)), this._material._callbackPluginEventIsReadyForSubMesh = this._handlePluginEventIsReadyForSubMesh.bind(this), this._material._callbackPluginEventPrepareDefinesBeforeAttributes = this._handlePluginEventPrepareDefinesBeforeAttributes.bind(this), this._material._callbackPluginEventPrepareDefines = this._handlePluginEventPrepareDefines.bind(this), this._material._callbackPluginEventBindForSubMesh = this._handlePluginEventBindForSubMesh.bind(this), tt.registerForExtraEvents && (this._activePluginsForExtraEvents.push(tt), this._activePluginsForExtraEvents.sort(((tt, pt) => tt.priority - pt.priority)), this._material._callbackPluginEventHasRenderTargetTextures = this._handlePluginEventHasRenderTargetTextures.bind(this), this._material._callbackPluginEventFillRenderTargetTextures = this._handlePluginEventFillRenderTargetTextures.bind(this), this._material._callbackPluginEventHardBindForSubMesh = this._handlePluginEventHardBindForSubMesh.bind(this)))
+      }
+      getPlugin(tt) {
+        for (let pt = 0; pt < this._plugins.length; ++pt)
+          if (this._plugins[pt].name === tt) return this._plugins[pt];
+        return null
+      }
+      _handlePluginEventIsReadyForSubMesh(tt) {
+        let pt = !0;
+        for (const ht of this._activePlugins) pt = pt && ht.isReadyForSubMesh(tt.defines, this._scene, this._engine, tt.subMesh);
+        tt.isReadyForSubMesh = pt
+      }
+      _handlePluginEventPrepareDefinesBeforeAttributes(tt) {
+        for (const pt of this._activePlugins) pt.prepareDefinesBeforeAttributes(tt.defines, this._scene, tt.mesh)
+      }
+      _handlePluginEventPrepareDefines(tt) {
+        for (const pt of this._activePlugins) pt.prepareDefines(tt.defines, this._scene, tt.mesh)
+      }
+      _handlePluginEventHardBindForSubMesh(tt) {
+        for (const pt of this._activePluginsForExtraEvents) pt.hardBindForSubMesh(this._material._uniformBuffer, this._scene, this._engine, tt.subMesh)
+      }
+      _handlePluginEventBindForSubMesh(tt) {
+        for (const pt of this._activePlugins) pt.bindForSubMesh(this._material._uniformBuffer, this._scene, this._engine, tt.subMesh)
+      }
+      _handlePluginEventHasRenderTargetTextures(tt) {
+        let pt = !1;
+        for (const ht of this._activePluginsForExtraEvents)
+          if (pt = ht.hasRenderTargetTextures(), pt) break;
+        tt.hasRenderTargetTextures = pt
+      }
+      _handlePluginEventFillRenderTargetTextures(tt) {
+        for (const pt of this._activePluginsForExtraEvents) pt.fillRenderTargetTextures(tt.renderTargets)
+      }
+      _handlePluginEvent(tt, pt) {
+        switch (tt) {
+          case 512: {
+            const tt = pt;
+            for (const pt of this._activePlugins) pt.getActiveTextures(tt.activeTextures);
+            break
+          }
+          case 256: {
+            const tt = pt;
+            for (const pt of this._activePlugins) pt.getAnimatables(tt.animatables);
+            break
+          }
+          case 1024: {
+            const tt = pt;
+            let ht = !1;
+            for (const pt of this._activePlugins)
+              if (ht = pt.hasTexture(tt.texture), ht) break;
+            tt.hasTexture = ht;
+            break
+          }
+          case 2: {
+            const tt = pt;
+            for (const pt of this._plugins) pt.dispose(tt.forceDisposeTextures);
+            break
+          }
+          case 4:
+            pt.defineNames = this._defineNamesFromPlugins;
+            break;
+          case 128: {
+            const tt = pt;
+            for (const pt of this._activePlugins) tt.fallbackRank = pt.addFallbacks(tt.defines, tt.fallbacks, tt.fallbackRank), pt.getAttributes(tt.attributes, this._scene, tt.mesh);
+            this._uniformList.length > 0 && tt.uniforms.push(...this._uniformList), this._samplerList.length > 0 && tt.samplers.push(...this._samplerList), this._uboList.length > 0 && tt.uniformBuffersNames.push(...this._uboList), tt.customCode = this._injectCustomCode(tt, tt.customCode);
+            break
+          }
+          case 8: {
+            const tt = pt;
+            this._uboDeclaration = "", this._vertexDeclaration = "", this._fragmentDeclaration = "", this._uniformList = [], this._samplerList = [], this._uboList = [];
+            const ht = 1 === this._material.shaderLanguage;
+            for (const pt of this._plugins) {
+              const Lt = pt.getUniforms(this._material.shaderLanguage);
+              if (Lt) {
+                if (Lt.ubo)
+                  for (const pt of Lt.ubo) {
+                    if (pt.size && pt.type) {
+                      const Lt = pt.arraySize ?? 0;
+                      if (tt.ubo.addUniform(pt.name, pt.size, Lt), ht) {
+                        let tt;
+                        switch (pt.type) {
+                          case "mat4":
+                            tt = "mat4x4f";
+                            break;
+                          case "float":
+                            tt = "f32";
+                            break;
+                          default:
+                            tt = `${pt.type}f`
+                        }
+                        this._uboDeclaration += Lt > 0 ? `uniform ${pt.name}: array<${tt}, ${Lt}>;\n` : `uniform ${pt.name}: ${tt};\n`
+                      } else this._uboDeclaration += `${pt.type} ${pt.name}${Lt>0?`[${Lt}]`:""};\n`
+                    }
+                    this._uniformList.push(pt.name)
+                  }
+                Lt.vertex && (this._vertexDeclaration += Lt.vertex + "\n"), Lt.fragment && (this._fragmentDeclaration += Lt.fragment + "\n"), Lt.externalUniforms && this._uniformList.push(...Lt.externalUniforms)
+              }
+              pt.getSamplers(this._samplerList), pt.getUniformBuffersNames(this._uboList)
             }
-            of PP.data.removes) this.addedAt.delete(JP);
-          for (const {
-              node: JP
+            break
+          }
+        }
+      }
+      _collectPointNames(tt, pt) {
+        if (pt)
+          for (const ht in pt) this._codeInjectionPoints[tt] || (this._codeInjectionPoints[tt] = {}), this._codeInjectionPoints[tt][ht] = !0
+      }
+      _injectCustomCode(tt, pt) {
+        return (ht, Lt) => {
+          pt && (Lt = pt(ht, Lt)), this._uboDeclaration && (Lt = Lt.replace("#define ADDITIONAL_UBO_DECLARATION", this._uboDeclaration)), this._vertexDeclaration && (Lt = Lt.replace("#define ADDITIONAL_VERTEX_DECLARATION", this._vertexDeclaration)), this._fragmentDeclaration && (Lt = Lt.replace("#define ADDITIONAL_FRAGMENT_DECLARATION", this._fragmentDeclaration));
+          const Rt = this._codeInjectionPoints?.[ht];
+          if (!Rt) return Lt;
+          let Gt = null;
+          for (let pt in Rt) {
+            let Rt = "";
+            for (const Lt of this._activePlugins) {
+              const Ut = this._material.shaderLanguage;
+              let et = Lt.getCustomCode(ht, Ut)?.[pt];
+              et && (Lt.resolveIncludes && (null === Gt && (Gt = {
+                defines: [],
+                indexParameters: tt.indexParameters,
+                isFragment: !1,
+                shouldUseHighPrecisionShader: this._engine._shouldUseHighPrecisionShader,
+                processor: void 0,
+                supportsUniformBuffers: this._engine.supportsUniformBuffers,
+                shadersRepository: bt.d.GetShadersRepository(Ut),
+                includesShadersStore: bt.d.GetIncludesShadersStore(Ut),
+                version: void 0,
+                platformName: this._engine.shaderPlatformName,
+                processingContext: void 0,
+                isNDCHalfZRange: this._engine.isNDCHalfZRange,
+                RUt: this._engine.RUt,
+                processCodeAfterIncludes: void 0
+              }), Gt.isFragment = "fragment" === ht, (0, At.h)(et, Gt, (tt => et = tt))), Rt += et + "\n")
             }
-            of PP.data.adds) this.addedAt.set(JP.id, PP.timestamp)
+            if (Rt.length > 0)
+              if ("!" === pt.charAt(0)) {
+                pt = pt.substring(1);
+                let tt = "g";
+                if ("!" === pt.charAt(0)) tt = "", pt = pt.substring(1);
+                else {
+                  const ht = Ut.exec(pt);
+                  ht && ht.length >= 2 && (tt = ht[1], pt = pt.substring(tt.length + 1))
+                }
+                tt.indexOf("g") < 0 && (tt += "g");
+                const ht = new RegExp(pt, tt);
+                let At = ht.exec(Lt);
+                for (; null !== At;) {
+                  const {
+                    index: tt
+                  } = At, pt = et(Rt, At);
+                  Lt = Lt.substring(0, tt) + pt + Lt.substring(tt + At[0].length), ht.lastIndex = tt + pt.length, At = ht.exec(Lt)
+                }
+              } else {
+                const tt = "#define " + pt;
+                Lt = Lt.replace(tt, "\n" + Rt + "\n" + tt)
+              }
+          }
+          return Lt
         }
       }
     }
-    const yJ = new Set(["src", "href", "xlink:href", "poster", "data", "background", "lowsrc", "dynsrc", "manifest", "icon", "action", "formaction", "ping", "codebase", "archive", "longdesc", "rr_src", "rr_dataurl"]),
-      zJ = new Set(["srcset", "imagesrcset"]),
-      pJ = new Set(["to", "from", "by", "values"]),
-      xJ = new Set(["srcdoc", "http-equiv", "attributionsrc"]),
-      LJ = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^"')\s]*))\s*\)|@import\s*(?:"([^"]*)"|'([^']*)')|"\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^"]*)"|'\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^']*)'/gi,
-      HJ = /url\(|@import|image-set|\\|["']\s*(?:[a-z][a-z\d+.-]*:|\/\/)/i,
-      ZJ = /\\(?:([\da-f]{1,6})\s?|(.))/gis,
-      nJ = /url\(|@import(?!\s*"")|\/\\|\\[/\\]/i,
-      DJ = /^(?:[a-z][a-z\d+.-]*:|\/\/|\\\\)/i,
-      TJ = /^data:image\/(?!svg)/i,
-      hJ = "about:invalid";
+    Gt._MaterialPluginClassToMainDefine = {}, Gt._MaterialPluginCounter = 0;
 
-    function aJ(PP, JP) {
-      let {
-        hosts: RP
-      } = JP, AP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const fP = PP.trim();
-      if (/[\\\u0000-\u001f]/.test(fP)) return !1;
-      if (!DJ.test(fP)) return !0;
-      let sP;
-      try {
-        sP = new URL(fP.startsWith("//") ? `https:${fP}` : fP)
-      } catch {
-        return !1
-      }
-      return "data:" === sP.protocol ? AP ? "text/css" !== fP.slice(5).split(/[,;]/)[0].trim().toLowerCase() : TJ.test(fP) : "blob:" === sP.protocol || ("http:" === sP.protocol || "https:" === sP.protocol) && RP.some((PP => sP.hostname === PP || sP.hostname.endsWith(`.${PP}`)))
-    }
-
-    function YJ(PP, JP) {
-      return PP.replace(LJ, (function(PP) {
-        for (var RP = arguments.length, AP = new Array(RP > 1 ? RP - 1 : 0), fP = 1; fP < RP; fP++) AP[fP - 1] = arguments[fP];
-        if (aJ(AP.slice(0, 7).find((PP => "string" === typeof PP)), JP, !0)) return PP;
-        const sP = PP.slice(0, 4).toLowerCase();
-        return "url(" === sP ? `url("${hJ}")` : "@imp" === sP ? `@import "${hJ}"` : `"${hJ}"`
+    function et(tt, pt) {
+      return tt.replace(/\$(\d+)/g, ((tt, ht) => {
+        const Lt = Number(ht);
+        return Lt < pt.length ? pt[Lt] : ""
       }))
     }
-
-    function iJ(PP) {
-      return nJ.test(PP.replace(LJ, '""'))
-    }
-
-    function WJ(PP) {
-      let JP = "between";
-      for (let RP = 0; RP < PP.length; RP++) {
-        const AP = PP[RP];
-        if ("/" === AP && "*" === PP[RP + 1]) {
-          if (RP = PP.indexOf("*/", RP + 2), -1 === RP) return "open";
-          RP++, JP = "between"
-        } else if ('"' === AP || "'" === AP) {
-          for (RP++; RP < PP.length && PP[RP] !== AP && !/[\n\r\f]/.test(PP[RP]); RP++) "\\" === PP[RP] && RP++;
-          if (RP >= PP.length) return "open";
-          JP = "token"
-        } else "\\" === AP ? (RP++, JP = "token") : ";" === AP || "{" === AP || "}" === AP ? JP = "between" : /\s/.test(AP) || (JP = "token")
-      }
-      return JP
-    }
-
-    function mJ(PP, JP) {
-      const RP = YJ(PP, JP);
-      if (iJ(RP) || "open" === WJ(RP)) return "";
-      if (!RP.includes("\\")) return RP;
-      const AP = function(PP) {
-        return PP.replace(ZJ, ((PP, JP, RP) => void 0 !== JP ? String.fromCodePoint(Math.min(parseInt(JP, 16), 1114111)) : null !== RP && void 0 !== RP ? RP : ""))
-      }(RP);
-      return YJ(AP, JP) !== AP || iJ(AP) ? "" : RP
-    }
-
-    function OJ(PP, JP) {
-      const RP = HJ.test(PP) ? mJ(PP, JP) : PP;
-      return RP.split("/* rr_split */").every((PP => "between" === WJ(PP))) ? RP : ""
-    }
-
-    function rJ(PP, JP, RP) {
-      if ("string" === typeof JP) {
-        const AP = PP.toLowerCase();
-        if (xJ.has(AP)) return null;
-        if (zJ.has(AP)) return function(PP, JP) {
-          return PP.split(",").every((PP => {
-            const RP = PP.trim().split(/\s+/)[0];
-            return void 0 === RP || "" === RP || aJ(RP, JP)
-          }))
-        }(JP, RP) ? JP : null;
-        if (pJ.has(AP)) {
-          return JP.split(";").every((PP => aJ(PP, RP))) ? rJ("", JP, RP) : null
-        }
-        return yJ.has(AP) ? aJ(JP, RP) ? JP : null : "_csstext" === AP ? OJ(JP, RP) : HJ.test(JP) ? mJ(JP, RP) : JP
-      }
-      if (Array.isArray(JP)) return JP.map((PP => rJ("", PP, RP)));
-      if (null !== JP && "object" === typeof JP) {
-        const AP = "style" === PP.toLowerCase(),
-          fP = {};
-        for (const [PP, SP] of Object.entries(JP)) fP[PP] = rJ(AP ? "" : PP, SP, RP);
-        const {
-          id: sP
-        } = fP;
-        if ("number" === typeof sP && RP.styleTextIds.has(sP))
-          for (const PP of ["textContent", "value"]) {
-            const JP = fP[PP];
-            "string" === typeof JP && (fP[PP] = OJ(JP, RP))
+    var kt = ht(44854),
+      mt = ht(41278);
+    let Tt = (() => {
+        var tt;
+        let pt, ht, At, bt, Ut = [],
+          et = [],
+          mt = [],
+          Tt = [],
+          Ot = [],
+          rt = [],
+          ft = [],
+          Kt = [];
+        return tt = class {
+          isCompatible(tt) {
+            return 0 === tt
           }
-        return fP
-      }
-      return JP
-    }
-
-    function XJ(PP, JP) {
-      const RP = (PP, AP) => {
-        if (null === PP || "object" !== typeof PP) return;
-        const fP = PP;
-        if (JP(fP, AP), Array.isArray(fP.childNodes))
-          for (const JP of fP.childNodes) RP(JP, fP.id)
-      };
-      for (const AP of PP) {
-        const PP = AP.data;
-        if (AP.type === oP.c.FullSnapshot) RP(null === PP || void 0 === PP ? void 0 : PP.node, null);
-        else if (AP.type === oP.c.IncrementalSnapshot && Array.isArray(null === PP || void 0 === PP ? void 0 : PP.adds))
-          for (const JP of PP.adds) RP(null === JP || void 0 === JP ? void 0 : JP.node, null === JP || void 0 === JP ? void 0 : JP.parentId)
-      }
-    }
-
-    function oJ(PP) {
-      const JP = new Set,
-        RP = [];
-      XJ(PP, ((PP, AP) => {
-        let {
-          id: fP,
-          tagName: sP
-        } = PP;
-        "number" === typeof fP && ("string" === typeof sP && "style" === sP.toLowerCase() && JP.add(fP), RP.push({
-          id: fP,
-          parentId: AP
-        }))
-      }));
-      const AP = new Set;
-      for (const {
-          id: fP,
-          parentId: sP
-        }
-        of RP) "number" === typeof sP && JP.has(sP) && AP.add(fP);
-      return AP
-    }
-    const NJ = {
-        coarse: {
-          pointer: "coarse",
-          "any-pointer": "coarse",
-          hover: "none",
-          "any-hover": "none"
-        },
-        fine: {
-          pointer: "fine",
-          "any-pointer": "fine",
-          hover: "hover",
-          "any-hover": "hover"
-        }
-      },
-      cJ = {
-        pointer: ["none", "coarse", "fine"],
-        "any-pointer": ["none", "coarse", "fine"],
-        hover: ["none", "hover"],
-        "any-hover": ["none", "hover"]
-      },
-      FJ = "(min-width: 0px)",
-      kJ = "(not (min-width: 0px))",
-      qJ = /@media\b[^{;]*/gi,
-      eJ = /\(\s*((?:any-)?(?:pointer|hover))\s*(?::\s*([a-z]+)\s*)?\)/gi,
-      dJ = /([{;]\s*)(mask-clip\s*:\s*([^;}]*\btext\b[^;}]*))/gi,
-      KJ = new Set(["_cssText", "rule", "replace", "replaceSync"]);
-
-    function BJ(PP) {
-      const JP = PP.attributes,
-        RP = null === JP || void 0 === JP ? void 0 : JP.rel,
-        AP = null === JP || void 0 === JP ? void 0 : JP.href;
-      return "link" === PP.tagName && "string" === typeof RP && RP.toLowerCase().split(/\s+/).includes("stylesheet") && "string" === typeof AP ? AP : null
-    }
-
-    function QJ(PP) {
-      const JP = new Map;
-      XJ(PP, (PP => {
-        const RP = BJ(PP);
-        null !== RP && JP.set(PP.id, RP)
-      }));
-      const RP = new Map;
-      for (const fP of PP) {
-        const PP = fP.data;
-        if (fP.type === oP.c.IncrementalSnapshot && (null === PP || void 0 === PP ? void 0 : PP.source) === oP.g.Mutation)
-          for (const fP of null !== (AP = PP.attributes) && void 0 !== AP ? AP : []) {
-            var AP;
-            const PP = fP.attributes._cssText,
-              sP = JP.get(fP.id);
-            "string" !== typeof PP || void 0 === sP || RP.has(sP) || RP.set(sP, PP)
+          _enable(tt) {
+            tt && this._pluginManager._activatePlugin(this)
           }
-      }
-      return RP
-    }
-
-    function CJ(PP, JP, RP) {
-      var AP;
-      if ("string" === typeof PP) {
-        if (!JP) return PP;
-        const AP = function(PP) {
-          return PP.replace(dJ, "$1-webkit-mask-clip: $3; $2")
-        }(PP);
-        return null === RP.pointer ? AP : function(PP, JP) {
-          return PP.replace(qJ, (PP => PP.replace(eJ, ((PP, RP, AP) => {
-            const fP = RP.toLowerCase(),
-              sP = NJ[JP][fP];
-            if (void 0 === AP) return "none" === sP ? kJ : FJ;
-            const SP = AP.toLowerCase();
-            return cJ[fP].includes(SP) ? SP === sP ? FJ : kJ : PP
-          }))))
-        }(AP, RP.pointer)
-      }
-      if (Array.isArray(PP)) {
-        let JP = !1;
-        const AP = PP.map((PP => {
-          const AP = CJ(PP, !1, RP);
-          return JP ||= AP !== PP, AP
-        }));
-        return JP ? AP : PP
-      }
-      if (null === PP || "object" !== typeof PP) return PP;
-      const fP = function(PP, JP) {
-          const RP = PP.attributes,
-            AP = BJ(PP),
-            fP = null !== AP && void 0 === (null === RP || void 0 === RP ? void 0 : RP._cssText) ? JP.sheets.get(AP) : void 0;
-          return void 0 === fP ? PP : {
-            ...PP,
-            attributes: {
-              ...RP,
-              _cssText: fP
-            }
+          constructor(tt, pt, ht, Rt) {
+            let At = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+              bt = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+              kt = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+            this.name = (0, Lt.l)(this, Ut, void 0), this.priority = ((0, Lt.l)(this, et), (0, Lt.l)(this, mt, 500)), this.resolveIncludes = ((0, Lt.l)(this, Tt), (0, Lt.l)(this, Ot, !1)), this.registerForExtraEvents = ((0, Lt.l)(this, rt), (0, Lt.l)(this, ft, !1)), this.doNotSerialize = ((0, Lt.l)(this, Kt), !1), this._material = tt, this.name = pt, this.priority = ht, this.resolveIncludes = kt, tt.pluginManager || (tt.pluginManager = new Gt(tt), tt.iJ.add((() => {
+              tt.pluginManager = void 0
+            }))), this._pluginDefineNames = Rt, this._pluginManager = tt.pluginManager, At && this._pluginManager._addPlugin(this), bt && this._enable(!0), this.markAllDefinesAsDirty = tt._dirtyCallbacks[127]
           }
-        }(PP, RP),
-        {
-          id: sP
-        } = fP,
-        SP = "number" === typeof sP && RP.styleTextIds.has(sP);
-      let GP = null;
-      for (const [lP, wP] of Object.entries(fP)) {
-        const PP = CJ(wP, KJ.has(lP) || SP && ("textContent" === lP || "value" === lP), RP);
-        PP !== wP && (GP ??= {
-          ...fP
-        }, GP[lP] = PP)
-      }
-      return null !== (AP = GP) && void 0 !== AP ? AP : fP
-    }
-    const MJ = "brv-styles",
-      UJ = [".brv-video-layer { position: absolute !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }", ".brv-video-layer { overflow: hidden !important; pointer-events: none !important; background: none !important; transform: none !important; }", ".brv-video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-video { object-fit: fill !important; visibility: hidden !important; }", ".brv-video.brv-video-shown { visibility: visible !important; }", ".brv-still { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-still { object-fit: fill !important; visibility: hidden !important; max-width: none !important; }", ".brv-still.brv-still-shown { visibility: visible !important; }"],
-      tJ = `\n.brv-player {\n\t--brv-bg: #22283b;\n\t--brv-panel: #2b3249;\n\t--brv-text: #f2f2f2;\n\t--brv-muted: #a4a4a4;\n\t--brv-accent: #ffb914;\n\t--brv-track: #3c4b68;\n\t--brv-fps: #1dd06d;\n\t--brv-low-fps: #e34f4f;\n\t--brv-inactive: rgba(164, 164, 164, 0.18);\n\t--brv-video-gap: rgba(10, 12, 20, 0.62);\n\t--brv-marker-error: #fc6464;\n\t--brv-marker-death: #6ec1ff;\n\t--brv-marker-note: #fcd373;\n\t--brv-key-press: #a4a4a4;\n\t--brv-key-unbound: #ff5a5a;\n\tdisplay: flex;\n\tflex-direction: column;\n\tmin-height: 0;\n\tbackground: var(--brv-bg);\n\tcolor: var(--brv-text);\n\tfont: inherit;\n\toutline: none;\n\tuser-select: none;\n}\n.brv-player:focus-visible { box-shadow: inset 0 0 0 2px var(--brv-accent); }\n.brv-player:fullscreen { width: 100%; height: 100%; }\n.brv-viewport { position: relative; flex: 1 1 auto; min-height: 12rem; overflow: hidden; background: #000; cursor: pointer; }\n.brv-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.brv-stage .replayer-wrapper { position: relative; }\n.brv-stage .replayer-wrapper > iframe { position: relative; z-index: 1; display: block; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }\n.brv-stage .replayer-mouse { position: absolute; z-index: 2; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain; transition: left 0.05s linear, top 0.05s linear; }\n.brv-stage .replayer-mouse.touch-device { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: none; border: 3px solid transparent; border-radius: 50%; }\n.brv-stage .replayer-mouse.touch-device.touch-active { border-color: color-mix(in srgb, var(--brv-accent) 90%, transparent); }\n.brv-stage .replayer-mouse-tail { position: absolute; pointer-events: none; }\n${UJ.join("\n")}\n.brv-video-layer { z-index: 0; }\n.brv-stage-video-only .brv-video-layer { inset: 0; }\n.brv-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; color: var(--brv-text); background: rgba(0, 0, 0, 0.55); pointer-events: none; }\n.brv-seekbar { position: relative; height: 2.75rem; margin: 0.5rem 0.75rem 0; cursor: pointer; touch-action: none; }\n.brv-seekbar-track { position: absolute; left: 0; right: 0; top: 0; height: 1.75rem; background: var(--brv-track); overflow: hidden; }\n.brv-seekbar-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; }\n.brv-seekbar-video-gap { position: absolute; top: 0; bottom: 0; background: var(--brv-video-gap); box-shadow: inset 0 -2px 0 var(--brv-muted); }\n.brv-seekbar-inactive { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, var(--brv-inactive) 0 4px, transparent 4px 8px); }\n.brv-seekbar-progress { position: absolute; left: 0; top: 0; bottom: 0; width: var(--brv-position, 0); background: color-mix(in srgb, var(--brv-accent) 18%, transparent); pointer-events: none; }\n.brv-seekbar-hover { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255, 255, 255, 0.6); pointer-events: none; }\n.brv-seekbar-playhead { position: absolute; left: var(--brv-position, 0); top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--brv-accent); pointer-events: none; }\n.brv-seekbar-markers { position: absolute; left: 0; right: 0; top: 1.75rem; height: 1rem; }\n.brv-seekbar-with-input { height: 3.25rem; }\n.brv-seekbar-input { position: absolute; left: 0; top: calc(1.75rem + 2px); width: 100%; height: 0.4rem; background: color-mix(in srgb, var(--brv-track) 55%, transparent); }\n.brv-seekbar-with-input .brv-seekbar-markers { top: calc(2.15rem + 4px); }\n.brv-input { position: absolute; right: 0.75rem; bottom: 0.75rem; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; pointer-events: none; font-size: 0.8rem; }\n.brv-input-slot { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }\n.brv-input-press { padding: 0.15rem 0.5rem; color: var(--brv-text); background: rgba(0, 0, 0, 0.7); white-space: nowrap; }\n.brv-input-press-unbound { background: color-mix(in srgb, var(--brv-key-unbound) 85%, black); font-weight: bold; }\n.brv-input-devices { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0.4rem; background: rgba(0, 0, 0, 0.7); }\n.brv-keys { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }\n.brv-keys-row { display: flex; gap: 0.2rem; }\n.brv-key { min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; color: var(--brv-muted); border: 1px solid var(--brv-muted); font-size: 0.7rem; }\n.brv-key-wide { min-width: 4.5rem; }\n.brv-key-held { color: #000; background: var(--brv-accent); border-color: var(--brv-accent); }\n.brv-mouse { position: relative; width: 2.4rem; height: 3.4rem; border: 1px solid var(--brv-muted); border-radius: 1.05rem 1.05rem 0.9rem 0.9rem; overflow: hidden; } /* round by design: the mouse's body */\n.brv-mouse-left, .brv-mouse-right { position: absolute; top: 0; width: 50%; height: 45%; box-sizing: border-box; border-bottom: 1px solid var(--brv-muted); }\n.brv-mouse-left { left: 0; border-right: 1px solid var(--brv-muted); }\n.brv-mouse-right { right: 0; }\n.brv-mouse-middle { position: absolute; left: calc(50% - 0.2rem); top: 0.35rem; z-index: 1; width: 0.4rem; height: 0.7rem; box-sizing: border-box; border: 1px solid var(--brv-muted); border-radius: 0.2rem; background: var(--brv-bg); } /* round by design: the scroll wheel */\n.brv-mouse .brv-key-held { background: var(--brv-accent); }\n.brv-marker { position: absolute; top: 2px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--brv-marker-note); }\n.brv-marker-range { margin-left: 0; height: 4px; top: 4px; min-width: 3px; }\n.brv-marker-error, .brv-marker-graphicsCrash { background: var(--brv-marker-error); }\n.brv-marker-death { background: var(--brv-marker-death); }\n.brv-marker-hidden { background: var(--brv-muted); }\n.brv-tooltip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); padding: 0.2rem 0.45rem; white-space: nowrap; font-size: 0.75rem; background: rgba(0, 0, 0, 0.85); pointer-events: none; z-index: 4; }\n.brv-chapters { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0.25rem 0.75rem 0; }\n.brv-chapter { padding: 0.15rem 0.5rem; font: inherit; font-size: 0.75rem; color: var(--brv-text); background: var(--brv-panel); border: 1px solid transparent; cursor: pointer; }\n.brv-chapter.brv-chapter-current { border-color: var(--brv-accent); }\n.brv-controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem 0.75rem; }\n.brv-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.55rem; font: inherit; font-size: 0.85rem; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-button:hover { filter: brightness(1.2); }\n.brv-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }\n.brv-time { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--brv-muted); margin-right: auto; }\n.brv-speed { height: 2.25rem; padding: 0 0.4rem; font: inherit; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-speed:hover { filter: brightness(1.2); }\n.brv-speed option { color: var(--brv-text); background: var(--brv-bg); }\n.brv-switch { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.25rem; padding: 0 0.6rem; font: inherit; font-size: 0.85rem; color: var(--brv-muted); background: transparent; border: 0; cursor: pointer; }\n.brv-switch:hover { color: var(--brv-text); }\n.brv-switch[aria-checked="true"] { color: var(--brv-text); }\n.brv-switch-track { position: relative; width: 1.9rem; height: 1.05rem; background: var(--brv-track); transition: background 0.15s; }\n.brv-switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.05rem - 4px); height: calc(1.05rem - 4px); background: var(--brv-text); transition: transform 0.15s; }\n.brv-switch[aria-checked="true"] .brv-switch-track { background: var(--brv-accent); }\n.brv-switch[aria-checked="true"] .brv-switch-track::after { transform: translateX(0.85rem); }\n.brv-player button:focus-visible, .brv-speed:focus-visible { outline: 2px solid var(--brv-accent); outline-offset: 1px; }\n`;
-    class bJ {
-      static create(PP, JP, RP, AP, fP, sP, SP, GP) {
-        if (!JP.some((PP => PP.type === oP.c.FullSnapshot))) return null;
-        const lP = function(PP, JP) {
-          const RP = {
-            sheets: QJ(PP),
-            styleTextIds: oJ(PP),
-            pointer: JP
-          };
-          return PP.map((PP => {
-            if (PP.type !== oP.c.FullSnapshot && PP.type !== oP.c.IncrementalSnapshot) return PP;
-            const JP = CJ(PP.data, !1, RP);
-            return JP === PP.data ? PP : {
-              ...PP,
-              data: JP
-            }
-          }))
-        }(function(PP, JP) {
-          const RP = {
-            hosts: JP,
-            styleTextIds: oJ(PP)
-          };
-          return PP.map((PP => PP.type === oP.c.Meta ? PP : {
-            ...PP,
-            data: rJ("data", PP.data, RP)
-          }))
-        }(JP, sP), RP);
-        return new bJ(PP, lP, AP, fP, SP, GP)
-      }
-      constructor(PP, JP, RP, AP, fP, sP) {
-        var SP, GP, lP, wP;
-        this.domClock = RP, this.canvasSelectors = AP, this.videoLayer = fP, this.replayer = void 0, this.pausedAnimations = new vJ, this.firstDomMs = void 0, this.lastDomMs = void 0, this.lastCanvasRectMs = -1 / 0, this.lastDomCheckMs = -1 / 0, this.firstDomMs = null !== (SP = null === (GP = JP[0]) || void 0 === GP ? void 0 : GP.timestamp) && void 0 !== SP ? SP : 0, this.lastDomMs = null !== (lP = null === (wP = JP.at(-1)) || void 0 === wP ? void 0 : wP.timestamp) && void 0 !== lP ? lP : 0, this.replayer = new oP.m(JP, {
-          root: PP,
-          speed: 1,
-          skipInactive: !1,
-          mouseTail: !1,
-          showWarning: !1,
-          triggerFocus: !1,
-          pauseAnimation: !0,
-          plugins: [this.pausedAnimations.plugin],
-          insertStyleRules: UJ
-        }), this.replayer.on("resize", (PP => {
-          const {
-            width: JP,
-            height: RP
-          } = PP;
-          sP({
-            width: JP,
-            height: RP
-          })
-        })), this.replayer.on("fullsnapshot-rebuilded", (() => {
-          this.invalidateCanvasRect(), this.pausedAnimations.settle(this.replayer)
-        }))
-      }
-      sync(PP, JP) {
-        const RP = this.domOffsetAt(PP);
-        JP ? this.replayer.play(RP) : this.replayer.pause(RP), this.lastDomCheckMs = performance.now()
-      }
-      update(PP, JP, RP) {
-        RP - this.lastCanvasRectMs >= 250 && (this.lastCanvasRectMs = RP, this.placeVideoOverCanvas()), JP && RP - this.lastDomCheckMs >= 500 && (this.lastDomCheckMs = RP, this.checkDrift(PP))
-      }
-      setSpeed(PP) {
-        this.replayer.setConfig({
-          speed: PP
-        })
-      }
-      invalidateCanvasRect() {
-        this.lastCanvasRectMs = -1 / 0
-      }
-      destroy() {
-        this.replayer.destroy()
-      }
-      domOffsetAt(PP) {
-        return Math.max(0, Math.min(this.lastDomMs + 1, this.domClock.toDom(PP)) - this.firstDomMs)
-      }
-      checkDrift(PP) {
-        const JP = this.domOffsetAt(PP);
-        JP >= this.lastDomMs - this.firstDomMs || Math.abs(this.replayer.getCurrentTime() - JP) > 400 && this.replayer.play(JP)
-      }
-      placeVideoOverCanvas() {
-        const PP = this.replayer.iframe.contentDocument,
-          JP = null === PP ? null : function(PP, JP) {
-            for (const RP of JP) {
-              const JP = PP.querySelector(RP);
-              if (null !== JP) return JP
-            }
+          getClassName() {
+            return "MaterialPluginBase"
+          }
+          isReadyForSubMesh(tt, pt, ht, Lt) {
+            return !0
+          }
+          hardBindForSubMesh(tt, pt, ht, Lt) {}
+          bindForSubMesh(tt, pt, ht, Lt) {}
+          dispose(tt) {}
+          getCustomCode(tt) {
             return null
-          }(PP, this.canvasSelectors),
-          RP = this.videoLayer.element;
-        null !== JP ? (RP.previousSibling !== JP && JP.after(RP), RP.style.display = "", RP.style.left = `${JP.offsetLeft}px`, RP.style.top = `${JP.offsetTop}px`, RP.style.width = `${JP.offsetWidth}px`, RP.style.height = `${JP.offsetHeight}px`) : RP.style.display = "none"
-      }
-    }
-    const VJ = {
-      width: 1280,
-      height: 720
-    };
-    class EJ {
-      constructor(PP, JP) {
-        this.root = PP, this.onViewportChanged = JP, this.element = void 0, this.viewport = null, this.resizeObserver = void 0, this.element = document.createElement("div"), this.element.className = "brv-stage", PP.appendChild(this.element), this.resizeObserver = new ResizeObserver((() => {
-          this.fit()
-        })), this.resizeObserver.observe(PP)
-      }
-      setViewport(PP) {
-        var JP;
-        null === PP || PP.width <= 0 || PP.height <= 0 || PP.width === (null === (JP = this.viewport) || void 0 === JP ? void 0 : JP.width) && PP.height === this.viewport.height || (this.viewport = PP, this.element.style.width = `${PP.width}px`, this.element.style.height = `${PP.height}px`, this.onViewportChanged(), this.fit())
-      }
-      destroy() {
-        this.resizeObserver.disconnect(), this.element.remove()
-      }
-      fit() {
-        var PP;
-        const JP = null !== (PP = this.viewport) && void 0 !== PP ? PP : VJ,
-          RP = this.root.getBoundingClientRect(),
-          AP = Math.min(RP.width / JP.width, RP.height / JP.height),
-          fP = (RP.width - JP.width * AP) / 2,
-          sP = (RP.height - JP.height * AP) / 2;
-        this.element.style.transform = `translate(${fP}px, ${sP}px) scale(${AP})`
-      }
-    }
-    class uJ {
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : RJ;
-        this.urls = void 0, this.urls = new fJ(PP, "video URLs", JP, RP)
-      }
-      reset(PP) {
-        this.urls.reset(PP.flatMap((PP => {
-          var JP;
-          return null !== (JP = function(PP) {
-            return "url" in PP ? null === PP.url ? null : {
-              sequence: PP.sequence,
-              url: PP.url
-            } : void 0 === PP.partUrls ? null : {
-              sequence: PP.sequence,
-              partUrls: PP.partUrls
-            }
-          }(PP)) && void 0 !== JP ? JP : []
-        })))
-      }
-      get(PP) {
-        return this.urls.get(PP)
-      }
-      update(PP, JP, RP) {
-        this.urls.request(function(PP, JP, RP, AP) {
-          return PP.filter((PP => PP.endMs > JP && PP.startMs < JP + RP && AP(PP.sequence))).map((PP => PP.sequence))
-        }(PP, JP, 12e4 * Math.max(1, RP), (PP => this.urls.needs(PP))))
-      }
-      destroy() {
-        this.urls.destroy()
-      }
-    }
-    async function PR(PP, JP, RP) {
-      const AP = [];
-      let fP = PP.length,
-        sP = 0;
-      return await Promise.all(Array.from({
-        length: Math.min(3, PP.length)
-      }, (() => (async () => {
-        for (; sP < fP;) {
-          const GP = sP++;
-          try {
-            AP[GP] = await JP(PP[GP], RP)
-          } catch (SP) {
-            if (RP.aborted) throw SP;
-            console.warn(`Replay video part ${GP} failed to load; playing the parts before it.`, SP), fP = Math.min(fP, GP)
           }
-        }
-      })()))), AP.slice(0, fP)
-    }
+          collectDefines(tt) {
+            if (this._pluginDefineNames)
+              for (const pt of Object.keys(this._pluginDefineNames)) {
+                if ("_" === pt[0]) continue;
+                const ht = typeof this._pluginDefineNames[pt];
+                tt[pt] = {
+                  type: "number" === ht ? "number" : "string" === ht ? "string" : "boolean" === ht ? "boolean" : "object",
+                  default: this._pluginDefineNames[pt]
+                }
+              }
+          }
+          prepareDefinesBeforeAttributes(tt, pt, ht) {}
+          prepareDefines(tt, pt, ht) {}
+          hasTexture(tt) {
+            return !1
+          }
+          hasRenderTargetTextures() {
+            return !1
+          }
+          fillRenderTargetTextures(tt) {}
+          getActiveTextures(tt) {}
+          getAnimatables(tt) {}
+          addFallbacks(tt, pt, ht) {
+            return ht
+          }
+          getSamplers(tt) {}
+          getAttributes(tt, pt, ht) {}
+          getUniformBuffersNames(tt) {}
+          getUniforms() {
+            return {}
+          }
+          copyTo(tt) {
+            kt.d.Clone((() => tt), this)
+          }
+          serialize() {
+            return kt.d.Serialize(this)
+          }
+          parse(tt, pt, ht) {
+            kt.d.Parse((() => this), tt, pt, ht)
+          }
+        }, (() => {
+          const Gt = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+          pt = [(0, Rt.I)()], ht = [(0, Rt.I)()], At = [(0, Rt.I)()], bt = [(0, Rt.I)()], (0, Lt.h)(null, null, pt, {
+            kind: "field",
+            name: "name",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "name" in tt,
+              get: tt => tt.name,
+              set: (tt, pt) => {
+                tt.name = pt
+              }
+            },
+            metadata: Gt
+          }, Ut, et), (0, Lt.h)(null, null, ht, {
+            kind: "field",
+            name: "priority",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "priority" in tt,
+              get: tt => tt.priority,
+              set: (tt, pt) => {
+                tt.priority = pt
+              }
+            },
+            metadata: Gt
+          }, mt, Tt), (0, Lt.h)(null, null, At, {
+            kind: "field",
+            name: "resolveIncludes",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "resolveIncludes" in tt,
+              get: tt => tt.resolveIncludes,
+              set: (tt, pt) => {
+                tt.resolveIncludes = pt
+              }
+            },
+            metadata: Gt
+          }, Ot, rt), (0, Lt.h)(null, null, bt, {
+            kind: "field",
+            name: "registerForExtraEvents",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "registerForExtraEvents" in tt,
+              get: tt => tt.registerForExtraEvents,
+              set: (tt, pt) => {
+                tt.registerForExtraEvents = pt
+              }
+            },
+            metadata: Gt
+          }, ft, Kt), Gt && Object.defineProperty(tt, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: Gt
+          })
+        })(), tt
+      })(),
+      Ot = !1;
 
-    function JR(PP) {
-      const JP = [];
-      let RP = 0;
-      for (const IP of PP) JP.push(RP), RP += IP.byteLength;
-      let AP = 0;
-      const fP = RP => {
-          for (; JP[AP] > RP;) AP--;
-          for (; AP + 1 < JP.length && JP[AP + 1] <= RP;) AP++;
-          return PP[AP][RP - JP[AP]]
-        },
-        sP = PP => fP(PP) * 2 ** 24 + 65536 * fP(PP + 1) + 256 * fP(PP + 2) + fP(PP + 3);
-      let SP = 0,
-        GP = !1,
-        lP = !1,
-        wP = 0;
-      for (; SP + 8 <= RP;) {
-        const PP = String.fromCharCode(fP(SP + 4), fP(SP + 5), fP(SP + 6), fP(SP + 7));
-        let JP = sP(SP);
-        if (1 === JP) {
-          if (SP + 16 > RP) break;
-          JP = sP(SP + 8) * 2 ** 32 + sP(SP + 12)
-        } else 0 === JP && (JP = RP - SP);
-        if (JP < 8 || SP + JP > RP) break;
-        SP += JP, "moov" === PP ? GP = !0 : "moof" === PP ? lP = !0 : "mdat" === PP && lP ? (lP = !1, wP = SP) : !lP && wP > 0 && (wP = SP)
-      }
-      return GP && wP > 0 ? wP : null
+    function rt() {
+      Ot || (Ot = !0, (0, mt.e)("BABYLON.MaterialPluginBase", Tt))
     }
-    async function RR(PP, JP) {
-      const RP = await fetch(PP, {
-        signal: JP
-      });
-      if (!RP.ok) throw new Error(`HTTP ${RP.status}`);
-      return RP.arrayBuffer()
-    }
-    class AR {
+  },
+  45099: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Lt
+    });
+    class Lt {
       constructor() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : RR,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-        this.fetchPart = PP, this.capacity = JP, this.blobs = new Map
+        this.previousWorldMatrices = {}, this.previousBones = {}
       }
-      get(PP, JP) {
-        const RP = fR(PP, JP),
-          AP = this.blobs.get(RP);
-        return void 0 === AP ? null : (this.remember(RP, AP), AP)
+      static AddUniforms(tt) {
+        tt.push("previousWorld", "previousViewProjection", "mPreviousBones")
       }
-      async load(PP, JP, RP) {
-        const AP = await PR(JP, this.fetchPart, RP),
-          fP = function(PP) {
-            const JP = PP.map((PP => new Uint8Array(PP))),
-              RP = JR(JP);
-            return null === RP ? null : new Blob(function(PP, JP) {
-              const RP = [];
-              let AP = JP;
-              for (const fP of PP) {
-                if (AP <= 0) break;
-                RP.push(fP.byteLength <= AP ? fP : fP.subarray(0, AP)), AP -= fP.byteLength
-              }
-              return RP
-            }(JP, RP), {
-              type: "video/mp4"
-            })
-          }(AP);
-        return null !== fP && AP.length === JP.length && this.remember(fR(PP, JP.length), fP), fP
-      }
-      remember(PP, JP) {
-        this.blobs.delete(PP), this.blobs.set(PP, JP), this.blobs.size > this.capacity && this.blobs.delete(this.blobs.keys().next().value)
-      }
-    }
-
-    function fR(PP, JP) {
-      return `${PP}/${JP}`
-    }
-
-    function sR(PP) {
-      const JP = function(PP) {
-        return PP.map(((JP, RP) => {
-          const AP = PP[RP + 1];
-          return void 0 === AP ? JP.endMs : Math.min(JP.endMs, AP.startMs)
-        }))
-      }(PP);
-      return PP.map(((PP, RP) => ({
-        ...PP,
-        endMs: JP[RP]
-      }))).filter((PP => PP.endMs > PP.startMs))
-    }
-
-    function SR(PP, JP) {
-      let RP = 0,
-        AP = PP.length - 1;
-      for (; RP <= AP;) {
-        const fP = RP + AP >> 1,
-          sP = PP[fP];
-        if (JP < sP.startMs) AP = fP - 1;
-        else {
-          if (!(JP >= sP.endMs)) return sP;
-          RP = fP + 1
+      static AddSamplers(tt) {}
+      bindForSubMesh(tt, pt, ht, Lt, Rt) {
+        if (pt.prePassRenderer && pt.prePassRenderer.enabled && pt.prePassRenderer.currentRTisSceneRT && (-1 !== pt.prePassRenderer.getIndex(2) || -1 !== pt.prePassRenderer.getIndex(11))) {
+          this.previousWorldMatrices[ht.uniqueId] || (this.previousWorldMatrices[ht.uniqueId] = Lt.clone()), this.previousViewProjection || (this.previousViewProjection = pt.getTransformMatrix().clone(), this.currentViewProjection = pt.getTransformMatrix().clone());
+          const Rt = pt.Vr();
+          this.currentViewProjection.updateFlag !== pt.getTransformMatrix().updateFlag ? (this._lastUpdateFrameId = Rt.frameId, this.previousViewProjection.Jw(this.currentViewProjection), this.currentViewProjection.Jw(pt.getTransformMatrix())) : this._lastUpdateFrameId !== Rt.frameId && (this._lastUpdateFrameId = Rt.frameId, this.previousViewProjection.Jw(this.currentViewProjection)), tt.setMatrix("previousWorld", this.previousWorldMatrices[ht.uniqueId]), tt.setMatrix("previousViewProjection", this.previousViewProjection), this.previousWorldMatrices[ht.uniqueId] = Lt.clone()
         }
       }
-      return null
     }
-
-    function GR(PP, JP) {
-      return (JP - PP.startMs) / 1e3
-    }
-
-    function lR(PP) {
-      return Math.max(.4, .1 * PP)
-    }
-
-    function wR(PP) {
-      return Math.max(.0625, Math.min(16, PP))
-    }
-    class IR {
-      constructor(PP, JP, RP, AP, fP, sP, SP) {
-        this.still = JP, this.clock = RP, this.frameDurationS = AP, this.wallNowMs = fP, this.onLoadFailed = SP, this.element = void 0, this.slots = new Map, this.shown = null, this.seekLatencyS = .15, this.lastSeekWallMs = -1 / 0, this.lastPresented = null, this.stats = {
-          frames: 0,
-          sumAbsDriftMs: 0,
-          maxAbsDriftMs: 0,
-          withinOneFrame: 0,
-          seeks: 0
-        }, this.failed = new Set, this.segments = void 0, this.segmentUrls = void 0, this.blobs = new AR, this.stillImage = void 0, this.stillShown = !1, this.failedStillUrl = null, this.segments = sR(PP), this.segmentUrls = new uJ(sP), this.segmentUrls.reset(this.segments), this.element = document.createElement("div"), this.element.className = "brv-video-layer", this.stillImage = document.createElement("img"), this.stillImage.className = "brv-still", this.stillImage.alt = "", this.stillImage.addEventListener("error", (() => {
-          console.warn("Replay still failed to load."), this.failedStillUrl = this.stillImage.getAttribute("src"), this.stillImage.removeAttribute("src"), this.onLoadFailed()
-        })), this.element.appendChild(this.stillImage)
-      }
-      get visible() {
-        return null !== this.shown || this.stillShown
-      }
-      getVideoSizeAt(PP) {
-        var JP, RP;
-        const AP = null !== (JP = null !== (RP = SR(this.segments, PP)) && void 0 !== RP ? RP : this.segments.find((JP => JP.startMs > PP))) && void 0 !== JP ? JP : this.segments.at(-1);
-        return void 0 === AP ? null : {
-          width: AP.width,
-          height: AP.height
+  },
+  45224: (tt, pt, ht) => {
+    function Lt(tt) {
+      return class extends tt {
+        constructor() {
+          super(...arguments), this.PREPASS = !1, this.PREPASS_COLOR = !1, this.PREPASS_COLOR_INDEX = -1, this.PREPASS_IRRADIANCE_LEGACY = !1, this.PREPASS_IRRADIANCE_LEGACY_INDEX = -1, this.PREPASS_IRRADIANCE = !1, this.PREPASS_IRRADIANCE_INDEX = -1, this.PREPASS_ALBEDO = !1, this.PREPASS_ALBEDO_INDEX = -1, this.PREPASS_ALBEDO_SQRT = !1, this.PREPASS_ALBEDO_SQRT_INDEX = -1, this.PREPASS_DEPTH = !1, this.PREPASS_DEPTH_INDEX = -1, this.PREPASS_SCREENSPACE_DEPTH = !1, this.PREPASS_SCREENSPACE_DEPTH_INDEX = -1, this.PREPASS_NORMALIZED_VIEW_DEPTH = !1, this.PREPASS_NORMALIZED_VIEW_DEPTH_INDEX = -1, this.PREPASS_NORMAL = !1, this.PREPASS_NORMAL_INDEX = -1, this.PREPASS_NORMAL_WORLDSPACE = !1, this.PREPASS_WORLD_NORMAL = !1, this.PREPASS_WORLD_NORMAL_INDEX = -1, this.PREPASS_POSITION = !1, this.PREPASS_POSITION_INDEX = -1, this.PREPASS_LOCAL_POSITION = !1, this.PREPASS_LOCAL_POSITION_INDEX = -1, this.PREPASS_VELOCITY = !1, this.PREPASS_VELOCITY_INDEX = -1, this.PREPASS_VELOCITY_LINEAR = !1, this.PREPASS_VELOCITY_LINEAR_INDEX = -1, this.PREPASS_REFLECTIVITY = !1, this.PREPASS_REFLECTIVITY_INDEX = -1, this.PREPASS_OBJECT_ID = !1, this.PREPASS_OBJECT_ID_INDEX = -1, this.PREPASS_OBJECT_ID_R8 = !1, this.PREPASS_MESH_BLEND_TAG = !1, this.PREPASS_MESH_BLEND_TAG_INDEX = -1, this.SCENE_MRT_COUNT = 0
         }
       }
-      failedAt(PP) {
-        const JP = SR(this.segments, PP);
-        return null !== JP && this.failed.has(JP.sequence)
-      }
-      replaceSegments(PP, JP) {
-        for (const RP of this.slots.values()) this.release(RP);
-        this.slots.clear(), this.failed.clear(), this.segments = sR(PP), this.segmentUrls.reset(this.segments), this.still = JP
-      }
-      update(PP) {
-        var JP, RP;
-        this.segmentUrls.update(this.segments, PP, this.clock.speed);
-        const AP = SR(this.segments, PP),
-          fP = function(PP, JP) {
-            const RP = PP.find((PP => PP.startMs > JP));
-            return void 0 === RP ? null : RP.startMs - JP <= ("parts" in RP ? 15e3 : 8e3) ? RP : null
-          }(this.segments, PP);
-        this.evictExcept([AP, fP, null !== (JP = null === (RP = this.shown) || void 0 === RP ? void 0 : RP.segment) && void 0 !== JP ? JP : null]), null !== fP && this.getSlot(fP), this.showStill(null === AP ? function(PP, JP, RP) {
-          if (null === JP) return null;
-          const AP = PP.at(-1);
-          return void 0 === AP ? RP >= JP.atMs - 1e4 ? JP : null : RP >= AP.endMs && Math.abs(JP.atMs - AP.endMs) <= 1e4 ? JP : null
-        }(this.segments, this.still, PP) : null);
-        const sP = null === AP ? null : this.getSlot(AP);
-        if (null !== sP) {
-          this.sync(sP, GR(sP.segment, PP)), sP.video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && !sP.video.seeking && this.show(sP);
-          for (const PP of this.slots.values()) PP === sP || PP.video.paused || PP.video.pause()
-        } else {
-          null === AP && this.show(null);
-          for (const PP of this.slots.values()) PP.video.pause()
-        }
-      }
-      getSyncStats() {
-        const {
-          frames: PP,
-          sumAbsDriftMs: JP,
-          maxAbsDriftMs: RP,
-          withinOneFrame: AP,
-          seeks: fP
-        } = this.stats;
-        return {
-          frames: PP,
-          meanAbsDriftMs: 0 === PP ? 0 : JP / PP,
-          maxAbsDriftMs: RP,
-          withinOneFrame: 0 === PP ? 1 : AP / PP,
-          seeks: fP
-        }
-      }
-      resetSyncStats() {
-        this.stats = {
-          frames: 0,
-          sumAbsDriftMs: 0,
-          maxAbsDriftMs: 0,
-          withinOneFrame: 0,
-          seeks: 0
-        }
-      }
-      noteClockJump() {
-        this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null
-      }
-      destroy() {
-        for (const PP of this.slots.values()) this.release(PP);
-        this.slots.clear(), this.segmentUrls.destroy(), this.element.remove()
-      }
-      sync(PP, JP) {
-        const {
-          video: RP
-        } = PP;
-        if (RP.seeking) return;
-        const {
-          playing: AP,
-          speed: fP
-        } = this.clock, sP = AP && fP < 16, SP = function(PP) {
-          let {
-            targetS: JP,
-            currentS: RP,
-            playing: AP,
-            speed: fP,
-            frameDurationS: sP
-          } = PP;
-          const SP = RP - JP;
-          if (!AP) return Math.abs(SP) > sP / 2 ? {
-            kind: "seek",
-            mediaTimeS: JP
-          } : {
-            kind: "none"
-          };
-          if (Math.abs(SP) > lR(fP)) return {
-            kind: "seek",
-            mediaTimeS: JP
-          };
-          if (Math.abs(SP) < sP / 4) return {
-            kind: "rate",
-            playbackRate: wR(fP)
-          };
-          const GP = fP - SP / .5;
-          return {
-            kind: "rate",
-            playbackRate: wR(Math.max(.5 * fP, Math.min(1.5 * fP, GP)))
-          }
-        }({
-          targetS: JP,
-          currentS: RP.currentTime,
-          playing: sP,
-          speed: fP,
-          frameDurationS: this.frameDurationS
-        });
-        if ("seek" === SP.kind) {
-          const JP = this.seekLatencyS * fP,
-            GP = AP ? sP ? Math.min(JP, lR(fP) / 2) : JP : 0;
-          PP.seekStartedWallMs = this.wallNowMs(), this.stats.seeks++, sP && (this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null), RP.currentTime = Math.max(0, SP.mediaTimeS + GP)
-        } else "rate" === SP.kind && Math.abs(RP.playbackRate - SP.playbackRate) > .001 && (RP.playbackRate = SP.playbackRate);
-        sP && RP.paused && RP.currentTime < RP.duration ? (RP.playbackRate = wR(fP), RP.play().catch((PP => {
-          console.warn("Replay video refused to play.", PP)
-        }))) : sP || RP.paused || RP.pause()
-      }
-      getSlot(PP) {
-        const JP = this.slots.get(PP.sequence);
-        if (void 0 !== JP) return JP;
-        const RP = "parts" in PP ? this.blobs.get(PP.sequence, PP.parts) : null,
-          AP = null === RP ? this.segmentUrls.get(PP.sequence) : null;
-        if ("pending" === AP) return null;
-        if ("failed" === AP) return this.failed.has(PP.sequence) || (console.error(`Replay video segment ${PP.sequence} has no URLs to load.`), this.markFailed(PP)), null;
-        const fP = document.createElement("video");
-        fP.className = "brv-video", fP.muted = !0, fP.playsInline = !0, fP.preload = "auto", fP.disablePictureInPicture = !0;
-        const sP = {
-          segment: PP,
-          video: fP,
-          seekStartedWallMs: null,
-          objectUrl: null,
-          abort: new AbortController
-        };
-        return null !== RP ? this.playBlob(sP, RP) : null !== AP && ("url" in AP ? fP.src = AP.url : this.loadParts(sP, AP.partUrls)), fP.addEventListener("seeked", (() => {
-          if (null !== sP.seekStartedWallMs) {
-            const PP = (this.wallNowMs() - sP.seekStartedWallMs) / 1e3;
-            this.seekLatencyS = .7 * this.seekLatencyS + .3 * Math.min(1, PP), sP.seekStartedWallMs = null
-          }
-        })), fP.addEventListener("loadeddata", (() => {
-          this.slots.get(PP.sequence) === sP && this.failed.delete(PP.sequence)
-        })), fP.addEventListener("error", (() => {
-          this.slots.get(PP.sequence) === sP && (console.error(`Replay video segment ${PP.sequence} failed to load.`, fP.error), this.markFailed(PP))
-        })), this.watchFrames(sP), this.element.appendChild(fP), this.slots.set(PP.sequence, sP), sP
-      }
-      loadParts(PP, JP) {
-        this.blobs.load(PP.segment.sequence, JP, PP.abort.signal).then((JP => {
-          if (this.slots.get(PP.segment.sequence) === PP) return null === JP ? (console.error(`Replay video segment ${PP.segment.sequence} has no playable parts.`), void this.markFailed(PP.segment)) : void this.playBlob(PP, JP)
-        }), (JP => {
-          this.slots.get(PP.segment.sequence) === PP && (console.error(`Replay video segment ${PP.segment.sequence} failed to load.`, JP), this.markFailed(PP.segment))
-        }))
-      }
-      playBlob(PP, JP) {
-        PP.objectUrl = URL.createObjectURL(JP), PP.video.src = PP.objectUrl
-      }
-      markFailed(PP) {
-        this.failed.add(PP.sequence), this.onLoadFailed()
-      }
-      showStill(PP) {
-        const JP = null !== PP && PP.url !== this.failedStillUrl ? PP : null;
-        null !== JP && this.stillImage.getAttribute("src") !== JP.url && (this.stillImage.src = JP.url);
-        const RP = null !== JP && this.stillImage.complete && this.stillImage.naturalWidth > 0;
-        RP !== this.stillShown && (this.stillImage.classList.toggle("brv-still-shown", RP), this.stillShown = RP)
-      }
-      show(PP) {
-        var JP;
-        this.shown !== PP && (null === (JP = this.shown) || void 0 === JP || JP.video.classList.remove("brv-video-shown"), null === PP || void 0 === PP || PP.video.classList.add("brv-video-shown"), this.shown = PP)
-      }
-      evictExcept(PP) {
-        for (const [JP, RP] of this.slots) PP.includes(RP.segment) || (this.release(RP), this.slots.delete(JP))
-      }
-      release(PP) {
-        this.shown === PP && (this.shown = null), PP.abort.abort(), PP.video.pause(), PP.video.removeAttribute("src"), PP.video.load(), PP.video.remove(), null !== PP.objectUrl && URL.revokeObjectURL(PP.objectUrl)
-      }
-      watchFrames(PP) {
-        const {
-          video: JP
-        } = PP;
-        if ("function" !== typeof JP.requestVideoFrameCallback) return;
-        const RP = (AP, fP) => {
-          if (!this.slots.has(PP.segment.sequence)) return;
-          const sP = JP.ownerDocument.defaultView,
-            SP = null === sP ? 0 : sP.performance.timeOrigin - performance.timeOrigin,
-            GP = GR(PP.segment, this.clock.timeAtWall(fP.expectedDisplayTime + SP)),
-            lP = this.lastPresented,
-            wP = this.wallNowMs() - this.lastSeekWallMs > 1e3;
-          if (null !== lP && lP.slot === PP && wP && this.clock.playing && fP.mediaTime > lP.mediaTimeS) {
-            const PP = Math.abs(function(PP, JP, RP) {
-              return RP < PP ? 1e3 * (RP - PP) : 1e3 * Math.max(0, RP - JP)
-            }(lP.mediaTimeS, fP.mediaTime, lP.clockMediaTimeS));
-            this.stats.frames++, this.stats.sumAbsDriftMs += PP, this.stats.maxAbsDriftMs = Math.max(this.stats.maxAbsDriftMs, PP), PP <= 1e3 * this.frameDurationS && this.stats.withinOneFrame++
-          }
-          this.lastPresented = {
-            slot: PP,
-            mediaTimeS: fP.mediaTime,
-            clockMediaTimeS: GP
-          }, JP.requestVideoFrameCallback(RP)
-        };
-        JP.requestVideoFrameCallback(RP)
-      }
     }
-    const gR = 1 / 30,
-      jR = ["#noa-canvas", "#noa-container"];
-    class vR {
-      constructor(PP, JP) {
-        var RP, AP, fP, sP, SP, GP, lP, wP;
-        let IP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.timeline = void 0, this.chapters = void 0, this.lowFps = void 0, this.stage = void 0, this.clock = void 0, this.annotations = void 0, this.videoLayer = void 0, this.domLayer = void 0, this.listeners = new Set, this.skipInactive = !0, this.ended = !1, this.frame = 0, this.lastState = null, this.urlRefresher = void 0, this.cg = () => {
-          this.frame = requestAnimationFrame(this.cg);
-          const PP = performance.now();
-          this.applySkips();
-          const JP = this.clock.timeMs();
-          this.annotations.update(JP, this.clock.speed), this.videoLayer.update(JP), null === this.domLayer ? this.stage.setViewport(this.videoLayer.getVideoSizeAt(JP)) : this.domLayer.update(JP, this.clock.playing, PP);
-          const RP = this.getState();
-          (null === this.lastState || function(PP, JP) {
-            return Object.keys(PP).some((RP => "positionMs" === RP ? Math.floor(PP.positionMs / 1e3) !== Math.floor(JP.positionMs / 1e3) : PP[RP] !== JP[RP]))
-          }(RP, this.lastState)) && this.emitState(RP)
-        };
-        const gP = () => performance.now();
-        this.lowFps = null !== (RP = IP.lowFps) && void 0 !== RP ? RP : 25;
-        const jP = new dP(JP.domEvents);
-        this.timeline = new cP(JP.windows.length > 0 ? JP.windows : [kP(JP, jP)]), this.chapters = [...JP.chapters].sort(((PP, JP) => PP.startMs - JP.startMs)), this.annotations = new gJ(JP, jP, this.timeline, {
-          inactivityThresholdMs: null !== (AP = IP.inactivityThresholdMs) && void 0 !== AP ? AP : 1e4,
-          loadTelemetryChunk: null !== (fP = IP.loadTelemetryChunk) && void 0 !== fP ? fP : null,
-          telemetryUrls: null !== (sP = IP.telemetryUrls) && void 0 !== sP ? sP : null,
-          onTelemetryFailed: () => {
-            this.urlRefresher.request()
-          }
-        }), this.urlRefresher = new AJ(null !== (SP = IP.refreshUrls) && void 0 !== SP ? SP : null, (PP => {
-          this.videoLayer.replaceSegments(FP(PP.videoSegments), PP.still), this.videoLayer.noteClockJump(), this.annotations.replaceTelemetryUrls(PP.telemetryChunks)
-        })), this.clock = new qP(this.timeline.startMs, gP), this.stage = new EJ(PP, (() => {
-          var PP;
-          null === (PP = this.domLayer) || void 0 === PP || PP.invalidateCanvasRect()
-        })), this.videoLayer = new IR(FP(JP.videoSegments), JP.still, this.clock, gR, gP, null !== (GP = IP.segmentUrls) && void 0 !== GP ? GP : null, (() => {
-          this.urlRefresher.request()
-        })), this.domLayer = bJ.create(this.stage.element, JP.domEvents, JP.recordedPointer, jP, null !== (lP = IP.canvasSelectors) && void 0 !== lP ? lP : jR, null !== (wP = IP.resourceHosts) && void 0 !== wP ? wP : [], this.videoLayer, (PP => {
-          this.stage.setViewport(PP)
-        })), null === this.domLayer && (this.stage.element.classList.add("brv-stage-video-only"), this.stage.element.appendChild(this.videoLayer.element)), this.syncDom(), this.cg()
-      }
-      get markers() {
-        return this.annotations.markers
-      }
-      get inactiveRanges() {
-        return this.annotations.inactiveRanges
-      }
-      get videoGaps() {
-        return this.annotations.videoGaps
-      }
-      get frames() {
-        return this.annotations.frames
-      }
-      get input() {
-        return this.annotations.input
-      }
-      subscribe(PP) {
-        return this.listeners.add(PP), PP(this.getState()), () => {
-          this.listeners.delete(PP)
-        }
-      }
-      getState() {
-        const PP = this.clock.timeMs();
-        return {
-          positionMs: this.timeline.toPosition(PP),
-          durationMs: this.timeline.durationMs,
-          playing: this.clock.playing,
-          speed: this.clock.speed,
-          skipInactive: this.skipInactive,
-          ended: this.ended,
-          notice: this.getNotice(PP),
-          telemetryChunksLoaded: this.annotations.telemetryChunksLoaded
-        }
-      }
-      getPositionMs() {
-        return this.timeline.toPosition(this.clock.timeMs())
-      }
-      getSyncStats() {
-        return this.videoLayer.getSyncStats()
-      }
-      resetSyncStats() {
-        this.videoLayer.resetSyncStats()
-      }
-      play() {
-        this.ended && this.seekToTime(this.timeline.startMs), this.clock.play(), this.syncDom(), this.emit()
-      }
-      pause() {
-        this.clock.pause(), this.syncDom(), this.emit()
-      }
-      togglePlay() {
-        this.clock.playing ? this.pause() : this.play()
-      }
-      seekToPosition(PP) {
-        this.seekToTime(this.timeline.toTime(PP))
-      }
-      seekBy(PP) {
-        this.seekToPosition(this.timeline.toPosition(this.clock.timeMs()) + PP)
-      }
-      stepFrame(PP) {
-        this.clock.pause(), this.seekBy(PP * gR * 1e3)
-      }
-      setSpeed(PP) {
-        var JP;
-        this.clock.setSpeed(PP), null === (JP = this.domLayer) || void 0 === JP || JP.setSpeed(PP), this.emit()
-      }
-      setSkipInactive(PP) {
-        this.skipInactive = PP, this.emit()
-      }
-      goToChapter(PP) {
-        const JP = this.clock.timeMs(),
-          RP = 1 === PP ? this.chapters.find((PP => PP.startMs > JP + 500)) : this.chapters.findLast((PP => PP.startMs < JP - 2e3));
-        void 0 !== RP && this.seekToTime(RP.startMs)
-      }
-      destroy() {
-        var PP;
-        cancelAnimationFrame(this.frame), this.urlRefresher.destroy(), this.annotations.destroy(), null === (PP = this.domLayer) || void 0 === PP || PP.destroy(), this.videoLayer.destroy(), this.stage.destroy(), this.listeners.clear()
-      }
-      getNotice(PP) {
-        return this.annotations.isHiddenAt(PP) ? "tabHidden" : this.videoLayer.failedAt(PP) && !this.urlRefresher.refreshing ? "videoFailed" : null !== this.domLayer || this.videoLayer.visible ? this.annotations.isVideoGapAt(PP) ? "videoGap" : null : "nothingToShow"
-      }
-      applySkips() {
-        var PP;
-        if (!this.clock.playing) return;
-        const JP = this.clock.timeMs(),
-          RP = this.timeline.nextPlayableTime(JP);
-        if (null === RP) return this.clock.pause(), this.clock.seek(this.timeline.endMs), this.ended = !0, this.syncDom(), void this.emit();
-        const AP = this.skipInactive ? this.annotations.inactiveRanges.find((PP => RP >= PP.startMs && RP < PP.endMs - 500)) : void 0,
-          fP = null !== (PP = null === AP || void 0 === AP ? void 0 : AP.endMs) && void 0 !== PP ? PP : RP;
-        fP !== JP && this.seekToTime(fP)
-      }
-      seekToTime(PP) {
-        this.ended = !1, this.clock.seek(Math.max(this.timeline.startMs, Math.min(this.timeline.endMs, PP))), this.videoLayer.noteClockJump(), this.syncDom(), this.emit()
-      }
-      syncDom() {
-        var PP;
-        null === (PP = this.domLayer) || void 0 === PP || PP.sync(this.clock.timeMs(), this.clock.playing)
-      }
-      emit() {
-        this.emitState(this.getState())
-      }
-      emitState(PP) {
-        this.lastState = PP;
-        for (const JP of this.listeners) JP(PP)
-      }
-    }
-    const yR = 2500,
-      zR = 5;
-
-    function pR(PP) {
-      let {
-        label: JP,
-        held: RP,
-        wide: AP = !1
-      } = PP;
-      return (0, pP.jsx)("span", {
-        className: `brv-key${RP?" brv-key-held":""}${AP?" brv-key-wide":""}`,
-        children: JP
-      })
-    }
-    const xR = [{
-      action: "primary",
-      className: "brv-mouse-left"
-    }, {
-      action: "middle",
-      className: "brv-mouse-middle"
-    }, {
-      action: "secondary",
-      className: "brv-mouse-right"
-    }];
-
-    function LR(PP) {
-      const [JP, RP] = (0, AP.useState)({
-        bits: 0,
-        presses: []
-      });
-      return (0, AP.useEffect)((() => {
-        let JP = 0,
-          AP = "";
-        const fP = () => {
-          JP = requestAnimationFrame(fP);
-          const sP = PP.timeline.toTime(PP.getPositionMs()),
-            {
-              actions: SP,
-              keys: GP
-            } = PP.input,
-            jP = function(PP, JP) {
-              const RP = wP(PP, JP);
-              return RP < 0 ? 0 : PP[RP].bits
-            }(SP, sP),
-            vP = function(PP, JP, RP, AP) {
-              const fP = Math.floor(JP / RP) * RP,
-                sP = new Map;
-              for (let SP = wP(PP, fP + RP); SP >= 0 && PP[SP].atMs >= fP; SP--) {
-                const JP = PP[SP];
-                if (!JP.down || !JP.inPlay || JP.atMs === fP + RP) continue;
-                const AP = {
-                    code: JP.code,
-                    unbound: lP(JP)
-                  },
-                  GP = IP(AP),
-                  wP = sP.get(GP);
-                void 0 === wP ? sP.set(GP, {
-                  key: AP,
-                  presses: 1
-                }) : wP.presses++
-              }
-              return [...sP].sort(((PP, JP) => gP([PP[0], PP[1].presses], [JP[0], JP[1].presses]))).slice(0, AP).map((PP => {
-                let [, {
-                  key: JP
-                }] = PP;
-                return JP
-              }))
-            }(GP, sP, yR, zR),
-            yP = `${jP};${vP.map((PP=>IP(PP))).join(",")}`;
-          yP !== AP && (AP = yP, RP({
-            bits: jP,
-            presses: vP
-          }))
-        };
-        return fP(), () => {
-          cancelAnimationFrame(JP)
-        }
-      }), [PP]), JP
-    }
-
-    function HR(PP) {
-      let {
-        controller: JP,
-        labels: RP
-      } = PP;
-      const {
-        bits: AP,
-        presses: fP
-      } = LR(JP), sP = PP => function(PP, JP) {
-        return 0 !== (PP & 1 << SP.indexOf(JP))
-      }(AP, PP);
-      return (0, pP.jsxs)("div", {
-        className: "brv-input",
-        "aria-hidden": !0,
-        children: [(0, pP.jsx)("div", {
-          className: "brv-input-slot",
-          children: fP.map((PP => {
-            const JP = vP(PP.code);
-            return (0, pP.jsx)("span", {
-              className: PP.unbound ? "brv-input-press brv-input-press-unbound" : "brv-input-press",
-              children: PP.unbound ? RP.unboundKey(JP) : JP
-            }, IP(PP))
-          }))
-        }), (0, pP.jsxs)("div", {
-          className: "brv-input-devices",
-          children: [(0, pP.jsxs)("div", {
-            className: "brv-keys",
-            children: [(0, pP.jsx)("div", {
-              className: "brv-keys-row",
-              children: (0, pP.jsx)(pR, {
-                label: "W",
-                held: sP("forward")
-              })
-            }), (0, pP.jsxs)("div", {
-              className: "brv-keys-row",
-              children: [(0, pP.jsx)(pR, {
-                label: "A",
-                held: sP("left")
-              }), (0, pP.jsx)(pR, {
-                label: "S",
-                held: sP("backward")
-              }), (0, pP.jsx)(pR, {
-                label: "D",
-                held: sP("right")
-              })]
-            }), (0, pP.jsxs)("div", {
-              className: "brv-keys-row",
-              children: [(0, pP.jsx)(pR, {
-                label: "Shift",
-                held: sP("sprint")
-              }), (0, pP.jsx)(pR, {
-                label: "Ctrl",
-                held: sP("crouch")
-              }), (0, pP.jsx)(pR, {
-                label: "Space",
-                held: sP("jump"),
-                wide: !0
-              })]
-            })]
-          }), (0, pP.jsx)("div", {
-            className: "brv-mouse",
-            children: xR.map((PP => {
-              let {
-                action: JP,
-                className: RP
-              } = PP;
-              return (0, pP.jsx)("span", {
-                className: `${RP}${sP(JP)?" brv-key-held":""}`
-              }, JP)
-            }))
-          })]
-        })]
-      })
-    }
-    const ZR = {
-      play: "Play (space)",
-      pause: "Pause (space)",
-      speed: "Playback speed",
-      skipInactive: "Skip idle",
-      fullscreen: "Fullscreen (F)",
-      tabHidden: "They switched to another tab.",
-      videoFailed: "The video couldn't load.",
-      nothingToShow: "Nothing was recorded here.",
-      videoGap: "The game's video wasn't recorded here.",
-      error: "Error",
-      graphicsCrash: "The game's graphics crashed",
-      death: "Died",
-      fps: PP => `${PP} FPS`,
-      keys: "Keys",
-      unboundKey: PP => `${PP} does nothing here`,
-      unboundKeys: PP => `${PP} did nothing`
+    ht.d(pt, {
+      e: () => Lt
+    })
+  },
+  45088: (tt, pt, ht) => {
+    ht.d(pt, {
+      StandardMaterial: () => Lt.f
+    });
+    var Lt = ht(45097);
+    (0, Lt.c)()
+  },
+  45097: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => gt,
+      f: () => ut
+    });
+    var Lt = ht(44827),
+      Rt = ht(44835),
+      At = ht(44943),
+      bt = ht(44923),
+      Ut = ht(41329),
+      Gt = ht(44980),
+      et = ht(45099),
+      kt = ht(45103),
+      mt = ht(44946),
+      Tt = ht(45120),
+      Ot = ht(45111),
+      rt = ht(45179),
+      ft = ht(45176),
+      Kt = ht(45188),
+      it = ht(45192),
+      qt = ht(45170),
+      ot = ht(45205),
+      It = ht(45164),
+      Qt = ht(44854),
+      Yt = ht(45211),
+      Bt = ht(45213),
+      Dt = ht(45217),
+      Mt = ht(45224),
+      Ct = ht(45230),
+      jt = ht(41278),
+      lt = ht(44716);
+    const Xt = {
+      effect: null,
+      subMesh: null
     };
-
-    function nR(PP) {
-      let {
-        path: JP
-      } = PP;
-      return (0, pP.jsx)("svg", {
-        viewBox: "0 0 24 24",
-        "aria-hidden": !0,
-        children: (0, pP.jsx)("path", {
-          d: JP
-        })
-      })
-    }
-    const DR = {
-      play: "M7 4v16l13-8z",
-      pause: "M6 4h4v16H6zm8 0h4v16h-4z",
-      fullscreen: "M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"
-    };
-
-    function TR(PP) {
-      let {
-        label: JP,
-        onClick: RP,
-        children: AP
-      } = PP;
-      return (0, pP.jsx)("button", {
-        type: "button",
-        className: "brv-button",
-        title: JP,
-        "aria-label": JP,
-        onClick: RP,
-        children: AP
-      })
-    }
-
-    function hR(PP) {
-      if (!document.fullscreenEnabled) return;
-      (document.fullscreenElement === PP ? document.exitFullscreen() : PP.requestFullscreen()).catch((PP => {
-        console.warn("Couldn't toggle fullscreen.", PP)
-      }))
-    }
-
-    function aR(PP) {
-      let {
-        data: JP,
-        className: RP,
-        autoPlay: fP = !1,
-        options: sP,
-        labels: SP = ZR,
-        onController: GP
-      } = PP;
-      const lP = (0, AP.useRef)(null),
-        wP = (0, AP.useRef)(null),
-        IP = (0, AP.useRef)(sP);
-      IP.current = sP;
-      const gP = (0, AP.useRef)(fP);
-      gP.current = fP;
-      const jP = (0, AP.useRef)(GP);
-      jP.current = GP;
-      const [vP, yP] = (0, AP.useState)(null), [zP, xP] = (0, AP.useState)(null), [HP, ZP] = (0, AP.useState)(!0), nP = () => {
-        ZP((PP => !PP))
-      };
-      (0, AP.useEffect)((() => {
-        var PP;
-        ! function(PP) {
-          if (null !== PP.getElementById(MJ)) return;
-          const JP = PP.createElement("style");
-          JP.id = MJ, JP.textContent = tJ, PP.head.appendChild(JP)
-        }(document);
-        const RP = new vR(lP.current, JP, IP.current),
-          AP = RP.subscribe(xP);
-        return yP(RP), null === (PP = jP.current) || void 0 === PP || PP.call(jP, RP), gP.current && RP.play(), wP.current.focus({
-          preventScroll: !0
-        }), () => {
-          var PP;
-          AP(), RP.destroy(), null === (PP = jP.current) || void 0 === PP || PP.call(jP, null)
-        }
-      }), [JP]);
-      const TP = null !== vP && vP.input.inputRecorded,
-        hP = null === vP || null === zP ? void 0 : vP.chapters.findLast((PP => vP.timeline.toPosition(PP.startMs) <= zP.positionMs));
-      return (0, pP.jsxs)("div", {
-        ref: wP,
-        className: void 0 === RP ? "brv-player" : `brv-player ${RP}`,
-        tabIndex: 0,
-        onKeyDown: PP => {
-          if (PP.target instanceof HTMLSelectElement) return;
-          if (" " === PP.key && PP.target !== PP.currentTarget && PP.target instanceof HTMLButtonElement) return;
-          const JP = function(PP) {
-            let {
-              key: JP,
-              shiftKey: RP,
-              ctrlKey: AP,
-              metaKey: fP,
-              altKey: sP
-            } = PP;
-            if (AP || fP || sP) return null;
-            const SP = Number(JP) - 1;
-            if (/^[1-9]$/.test(JP) && SP < XP.length) return {
-              type: "setSpeed",
-              speed: XP[SP]
-            };
-            switch (JP.toLowerCase()) {
-              case " ":
-              case "k":
-                return {
-                  type: "togglePlay"
-                };
-              case "arrowleft":
-                return {
-                  type: "seekBy", deltaMs: RP ? -1e3 : -5e3
-                };
-              case "arrowright":
-                return {
-                  type: "seekBy", deltaMs: RP ? 1e3 : 5e3
-                };
-              case "j":
-                return {
-                  type: "seekBy", deltaMs: -1e4
-                };
-              case "l":
-                return {
-                  type: "seekBy", deltaMs: 1e4
-                };
-              case ",":
-                return {
-                  type: "stepFrame", direction: -1
-                };
-              case ".":
-                return {
-                  type: "stepFrame", direction: 1
-                };
-              case "n":
-                return {
-                  type: "chapter", direction: RP ? -1 : 1
-                };
-              case "s":
-                return {
-                  type: "toggleSkipInactive"
-                };
-              case "f":
-                return {
-                  type: "toggleFullscreen"
-                };
-              case "i":
-                return {
-                  type: "toggleKeys"
-                };
-              default:
-                return null
-            }
-          }(PP);
-          null !== JP && null !== vP && null !== zP && (PP.preventDefault(), function(PP, JP, RP, AP) {
-            switch (JP.type) {
-              case "togglePlay":
-                PP.togglePlay();
-                break;
-              case "seekBy":
-                PP.seekBy(JP.deltaMs);
-                break;
-              case "stepFrame":
-                PP.stepFrame(JP.direction);
-                break;
-              case "setSpeed":
-                PP.setSpeed(JP.speed);
-                break;
-              case "chapter":
-                PP.goToChapter(JP.direction);
-                break;
-              case "toggleSkipInactive":
-                PP.setSkipInactive(!RP.skipInactive);
-                break;
-              case "toggleFullscreen":
-                hR(AP.root);
-                break;
-              case "toggleKeys":
-                AP.toggleKeys()
-            }
-          }(vP, JP, zP, {
-            root: PP.currentTarget,
-            toggleKeys: nP
-          }))
-        },
-        children: [(0, pP.jsxs)("div", {
-          ref: lP,
-          className: "brv-viewport",
-          onClick: () => {
-            null === vP || void 0 === vP || vP.togglePlay()
-          },
-          children: [null !== zP && null !== zP.notice && (0, pP.jsx)("div", {
-            className: "brv-overlay",
-            children: SP[zP.notice]
-          }), null !== vP && HP && TP && (0, pP.jsx)(HR, {
-            controller: vP,
-            labels: SP
-          })]
-        }), null !== vP && null !== zP && (0, pP.jsxs)(pP.Fragment, {
-          children: [(0, pP.jsx)(DP, {
-            controller: vP,
-            frames: vP.frames,
-            input: vP.input,
-            markers: vP.markers,
-            inactiveRanges: vP.inactiveRanges,
-            videoGaps: vP.videoGaps,
-            labels: SP
-          }), vP.chapters.length > 1 && (0, pP.jsx)("div", {
-            className: "brv-chapters",
-            children: vP.chapters.map((PP => (0, pP.jsxs)("button", {
-              type: "button",
-              className: PP === hP ? "brv-chapter brv-chapter-current" : "brv-chapter",
-              onClick: () => {
-                vP.seekToPosition(vP.timeline.toPosition(PP.startMs))
-              },
-              children: [PP.label, " \xb7 ", LP(PP.endMs - PP.startMs)]
-            }, PP.startMs)))
-          }), (0, pP.jsxs)("div", {
-            className: "brv-controls",
-            children: [(0, pP.jsx)(TR, {
-              label: zP.playing ? SP.pause : SP.play,
-              onClick: () => {
-                vP.togglePlay()
-              },
-              children: (0, pP.jsx)(nR, {
-                path: zP.playing ? DR.pause : DR.play
-              })
-            }), (0, pP.jsxs)("span", {
-              className: "brv-time",
-              children: [LP(zP.positionMs), " / ", LP(zP.durationMs)]
-            }), (0, pP.jsx)("select", {
-              className: "brv-speed",
-              value: zP.speed,
-              title: `${SP.speed} (1-${XP.length})`,
-              "aria-label": SP.speed,
-              onChange: PP => {
-                vP.setSpeed(Number(PP.target.value))
-              },
-              children: XP.map((PP => (0, pP.jsxs)("option", {
-                value: PP,
-                children: [PP, "x"]
-              }, PP)))
-            }), (0, pP.jsxs)("button", {
-              type: "button",
-              role: "switch",
-              className: "brv-switch",
-              "aria-checked": zP.skipInactive,
-              title: `${SP.skipInactive} (S)`,
-              onClick: () => {
-                vP.setSkipInactive(!zP.skipInactive)
-              },
-              children: [(0, pP.jsx)("span", {
-                className: "brv-switch-track",
-                "aria-hidden": !0
-              }), SP.skipInactive]
-            }), TP && (0, pP.jsxs)("button", {
-              type: "button",
-              role: "switch",
-              className: "brv-switch",
-              "aria-checked": HP,
-              title: `${SP.keys} (I)`,
-              onClick: nP,
-              children: [(0, pP.jsx)("span", {
-                className: "brv-switch-track",
-                "aria-hidden": !0
-              }), SP.keys]
-            }), document.fullscreenEnabled && (0, pP.jsx)(TR, {
-              label: SP.fullscreen,
-              onClick: () => {
-                hR(wP.current)
-              },
-              children: (0, pP.jsx)(nR, {
-                path: DR.fullscreen
-              })
-            })]
-          })]
-        })]
-      })
-    }
-    var YR = RP(7137);
-    const iR = ["bloxd.io", window.location.hostname];
-
-    function WR(PP) {
-      let {
-        gameAnalyticsId: JP,
-        recordingId: RP,
-        userContext: fP,
-        autoPlay: sP
-      } = PP;
-      const {
-        t: SP
-      } = (0, hP.A)(), [GP, lP] = (0, AP.useState)({
-        status: "loading"
-      }), [wP, IP] = (0, AP.useState)(0), gP = (0, AP.useMemo)((() => function(PP) {
-        return {
-          play: PP("studio:replayPlay"),
-          pause: PP("studio:replayPause"),
-          speed: PP("studio:replaySpeed"),
-          skipInactive: PP("studio:replaySkipIdle"),
-          fullscreen: PP("studio:replayFullscreen"),
-          tabHidden: PP("studio:replayTabHidden"),
-          videoFailed: PP("studio:replayVideoFailed"),
-          nothingToShow: PP("studio:replayNothingToShow"),
-          videoGap: PP("studio:replayVideoGap"),
-          error: PP("general:error"),
-          graphicsCrash: PP("studio:replayMarkerGraphicsCrash"),
-          death: PP("studio:replayMarkerDeath"),
-          fps: JP => PP("studio:replayFps", {
-            fps: JP
-          }),
-          keys: PP("studio:replayKeys"),
-          unboundKey: JP => PP("studio:replayUnboundKey", {
-            key: JP
-          }),
-          unboundKeys: JP => PP("studio:replayUnboundKeys", {
-            keys: JP
-          })
-        }
-      }(SP)), [SP]), jP = (0, AP.useMemo)((() => ({
-        resourceHosts: iR,
-        loadTelemetryChunk: mP.w,
-        refreshUrls: async () => (0, mP.o)(await YR.e.getReplay(fP, JP, RP)),
-        segmentUrls: {
-          load: async PP => (await YR.e.getReplaySegmentUrls(fP, JP, RP, PP, [])).videoSegments,
-          maxSequences: rP.b
-        },
-        telemetryUrls: {
-          load: async PP => (await YR.e.getReplaySegmentUrls(fP, JP, RP, [], PP)).telemetrySegments,
-          maxSequences: rP.f
-        }
-      })), [JP, RP]);
-      return (0, AP.useEffect)((() => {
-        let PP = !1;
-        return lP({
-          status: "loading"
-        }), (0, mP.x)({
-          getReplay: () => YR.e.getReplay(fP, JP, RP),
-          loadDomEvents: mP.t,
-          onPreparing: () => {
-            lP({
-              status: "preparing"
-            })
-          },
-          wait: PP => new Promise((JP => {
-            setTimeout(JP, PP)
-          })),
-          isCancelled: () => PP
-        }).then((JP => {
-          if (!PP && null !== JP) {
-            const PP = (0, mP.r)(JP.replay, JP.domEvents, (PP => SP("studio:replayVisit", {
-              number: PP
-            })));
-            lP({
-              status: "loaded",
-              value: PP
-            })
-          }
-        })).catch((JP => {
-          console.error("Failed to load studio replay", JP), PP || lP({
-            status: "error",
-            message: (0, mP.k)(JP, SP("studio:replayLoadFailed"))
-          })
-        })), () => {
-          PP = !0
-        }
-      }), [JP, RP, wP]), "loading" === GP.status ? (0, pP.jsx)("div", {
-        className: "StudioReplaysMessage",
-        children: (0, pP.jsx)(YP.b, {})
-      }) : "preparing" === GP.status ? (0, pP.jsxs)("div", {
-        className: "StudioReplaysMessage",
-        children: [(0, pP.jsx)(YP.b, {}), SP("studio:replayPreparing")]
-      }) : "error" === GP.status ? (0, pP.jsxs)("div", {
-        className: "StudioReplaysMessage",
-        children: [GP.message, (0, pP.jsx)(iP.O, {
-          onClick: () => {
-            IP((PP => PP + 1))
-          },
-          children: SP("general:tryAgain")
-        })]
-      }) : (0, pP.jsx)(aR, {
-        className: "StudioReplayPlayer",
-        data: GP.value,
-        labels: gP,
-        options: jP,
-        autoPlay: sP || wP > 0
-      })
-    }
-
-    function mR(PP) {
-      let {
-        onPlay: JP
-      } = PP;
-      const {
-        t: RP
-      } = (0, hP.A)();
-      return (0, pP.jsx)("button", {
-        type: "button",
-        className: "StudioReplayPlaceholder",
-        "aria-label": RP("general:play"),
-        onClick: JP,
-        children: (0, pP.jsx)("span", {
-          className: "StudioReplayPlaceholderPlay",
-          children: (0, pP.jsx)(WP.b, {
-            name: "play"
-          })
-        })
-      })
-    }
-    const OR = mP.J.replay,
-      rR = mP.J.filters,
-      XR = mP.J.endedAt,
-      oR = {
-        newPlayers: "studio:replaysFilterNewPlayers",
-        quickQuits: "studio:replaysFilterQuickQuits",
-        neverMoved: "studio:replaysFilterNeverMoved",
-        leftAfterDying: "studio:replaysFilterLeftAfterDying",
-        unboundKeys: "studio:replaysFilterUnboundKeys",
-        lowFps: "studio:replaysFilterLowFps",
-        mobile: "studio:replaysFilterMobile",
-        chromebooks: "studio:replaysFilterChromebooks",
-        errors: "studio:replaysFilterErrors"
-      },
-      NR = {
-        mobile: "studio:replayTagMobile",
-        tablet: "studio:replayTagTablet",
-        chromebook: "studio:replayTagChromebook",
-        newPlayer: "studio:replayTagNewPlayer",
-        quickQuit: "studio:replayTagQuickQuit",
-        neverMoved: "studio:replayTagNeverMoved",
-        leftAfterDying: "studio:replayTagLeftAfterDying",
-        unboundKeys: "studio:replayTagUnboundKeys",
-        lowFps: "studio:replayTagLowFps",
-        error: "studio:replayTagError"
-      };
-
-    function cR(PP) {
-      let {
-        item: JP,
-        selected: RP,
-        onSelect: AP
-      } = PP;
-      const {
-        t: fP
-      } = (0, hP.A)(), SP = (0, mP.l)(JP);
-      return (0, pP.jsxs)("button", {
-        type: "button",
-        className: sP()("StudioReplayListItem", {
-          StudioReplayListItemSelected: RP
-        }),
-        onClick: AP,
-        children: [(0, pP.jsxs)("div", {
-          className: "StudioReplayListItemTop",
-          children: [(0, pP.jsx)("span", {
-            children: (0, mP.j)(JP.startedAtMs)
-          }), (0, pP.jsx)("span", {
-            className: "StudioReplayListItemDuration",
-            children: LP(JP.inGameDurationMs)
-          })]
-        }), SP.length > 0 && (0, pP.jsx)("div", {
-          className: "StudioReplayListItemTags",
-          children: SP.map((PP => (0, pP.jsx)("span", {
-            className: sP()("StudioReplayTag", `StudioReplayTag-${PP}`),
-            children: fP(NR[PP])
-          }, PP)))
-        })]
-      })
-    }
-
-    function FR(PP) {
-      let {
-        gameAnalyticsId: JP,
-        userContext: RP,
-        availability: AP
-      } = PP;
-      const {
-        t: fP
-      } = (0, hP.A)();
-      return "on" === AP ? (0, pP.jsx)(kR, {
-        gameAnalyticsId: JP,
-        userContext: RP
-      }) : "failed" === AP ? (0, pP.jsxs)("div", {
-        className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, pP.jsx)(WP.b, {
-          name: "face-dizzy"
-        }), fP("studio:replaysStartFailed"), (0, pP.jsx)(iP.O, {
-          onClick: () => {
-            TP.d.startNow()
-          },
-          children: fP("general:tryAgain")
-        })]
-      }) : (0, pP.jsx)("div", {
-        className: "StudioReplaysTab StudioReplaysMessage",
-        children: (0, pP.jsx)(YP.b, {})
-      })
-    }
-
-    function kR(PP) {
-      var JP, RP;
-      let {
-        gameAnalyticsId: fP,
-        userContext: SP
-      } = PP;
-      const {
-        t: GP
-      } = (0, hP.A)(), lP = function(PP, JP) {
-        const {
-          t: RP
-        } = (0, hP.A)(), [fP, sP] = (0, AP.useState)({
-          status: "loading"
-        });
-        return (0, AP.useEffect)((() => {
-          let AP = !1;
-          return sP({
-            status: "loading"
-          }), YR.e.listReplays(JP, PP).then((PP => {
-            AP || sP({
-              status: "loaded",
-              value: PP
-            })
-          })).catch((PP => {
-            console.error("Failed to list studio replays", PP), AP || sP({
-              status: "error",
-              message: (0, mP.k)(PP, RP("studio:replaysLoadFailed"))
-            })
-          })), () => {
-            AP = !0
-          }
-        }), [PP]), fP
-      }(fP, SP), [wP, IP] = (0, aP.q)(), gP = (0, mP.D)(wP.get(rR)), jP = (0, mP.B)(wP.get(XR)), vP = wP.get(OR), yP = "loaded" === lP.status ? (0, mP.c)(lP.value.recordings, gP, jP) : [], zP = "loaded" === lP.status ? (0, mP.N)(lP.value.recordings, yP, vP) : [], xP = null !== (JP = null !== vP && void 0 !== vP ? vP : null === (RP = zP[0]) || void 0 === RP ? void 0 : RP.recordingId) && void 0 !== JP ? JP : null, [LP, HP] = (0, AP.useState)(vP), [ZP, nP] = (0, AP.useState)(!1), DP = (0, AP.useRef)(null), TP = (0, AP.useRef)(null !== vP), rP = (0, AP.useRef)(null);
-
-      function XP(PP) {
-        PP === LP && PP === xP || (rP.current = null, TP.current = !0, nP(!0), HP(PP), IP((JP => {
-          (0, aP.i)(JP, OR, PP)
-        }), {
-          push: !0
-        }))
+    class st extends((0, Mt.e)((0, Dt.d)(Ot.d))) {}
+    class dt extends((0, kt.f)(st)) {
+      constructor(tt) {
+        super(tt), this.DIFFUSE = !1, this.DIFFUSEDIRECTUV = 0, this.BAKED_VERTEX_ANIMATION_TEXTURE = !1, this.AMBIENT = !1, this.AMBIENTDIRECTUV = 0, this.OPACITY = !1, this.OPACITYDIRECTUV = 0, this.OPACITYRGB = !1, this.REFLECTION = !1, this.EMISSIVE = !1, this.EMISSIVEDIRECTUV = 0, this.SPECULAR = !1, this.SPECULARDIRECTUV = 0, this.BUMP = !1, this.BUMPDIRECTUV = 0, this.PARALLAX = !1, this.PARALLAX_RHS = !1, this.PARALLAXOCCLUSION = !1, this.SPECULAROVERALPHA = !1, this.CLIPPLANE = !1, this.CLIPPLANE2 = !1, this.CLIPPLANE3 = !1, this.CLIPPLANE4 = !1, this.CLIPPLANE5 = !1, this.CLIPPLANE6 = !1, this.ALPHATEST = !1, this.DEPTHPREPASS = !1, this.ALPHAFROMDIFFUSE = !1, this.POINTSIZE = !1, this.FOG = !1, this.SPECULARTERM = !1, this.DIFFUSEFRESNEL = !1, this.OPACITYFRESNEL = !1, this.REFLECTIONFRESNEL = !1, this.REFRACTIONFRESNEL = !1, this.EMISSIVEFRESNEL = !1, this.FRESNEL = !1, this.NORMAL = !1, this.TANGENT = !1, this.VERTEXCOLOR = !1, this.VERTEXALPHA = !1, this.NUM_BONE_INFLUENCERS = 0, this.BonesPerMesh = 0, this.BONETEXTURE = !1, this.BONES_VELOCITY_ENABLED = !1, this.INSTANCES = !1, this.THIN_INSTANCES = !1, this.INSTANCESCOLOR = !1, this.GLOSSINESS = !1, this.ROUGHNESS = !1, this.EMISSIVEASILLUMINATION = !1, this.LINKEMISSIVEWITHDIFFUSE = !1, this.REFLECTIONFRESNELFROMSPECULAR = !1, this.LIGHTMAP = !1, this.LIGHTMAPDIRECTUV = 0, this.OBJECTSPACE_NORMALMAP = !1, this.USELIGHTMAPASSHADOWMAP = !1, this.REFLECTIONMAP_3D = !1, this.REFLECTIONMAP_SPHERICAL = !1, this.REFLECTIONMAP_PLANAR = !1, this.REFLECTIONMAP_CUBIC = !1, this.USE_LOCAL_REFLECTIONMAP_CUBIC = !1, this.USE_LOCAL_REFRACTIONMAP_CUBIC = !1, this.REFLECTIONMAP_PROJECTION = !1, this.REFLECTIONMAP_SKYBOX = !1, this.REFLECTIONMAP_EXPLICIT = !1, this.REFLECTIONMAP_EQUIRECTANGULAR = !1, this.REFLECTIONMAP_EQUIRECTANGULAR_FIXED = !1, this.REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED = !1, this.REFLECTIONMAP_OPPOSITEZ = !1, this.INVERTCUBICMAP = !1, this.LOGARITHMICDEPTH = !1, this.REFRACTION = !1, this.REFRACTIONMAP_3D = !1, this.REFLECTIONOVERALPHA = !1, this.TWOSIDEDLIGHTING = !1, this.SHADOWFLOAT = !1, this.MORPHTARGETS = !1, this.MORPHTARGETS_POSITION = !1, this.MORPHTARGETS_NORMAL = !1, this.MORPHTARGETS_TANGENT = !1, this.MORPHTARGETS_UV = !1, this.MORPHTARGETS_UV2 = !1, this.MORPHTARGETS_COLOR = !1, this.MORPHTARGETTEXTURE_HASPOSITIONS = !1, this.MORPHTARGETTEXTURE_HASNORMALS = !1, this.MORPHTARGETTEXTURE_HASTANGENTS = !1, this.MORPHTARGETTEXTURE_HASUVS = !1, this.MORPHTARGETTEXTURE_HASUV2S = !1, this.MORPHTARGETTEXTURE_HASCOLORS = !1, this.NUM_MORPH_INFLUENCERS = 0, this.MORPHTARGETS_TEXTURE = !1, this.NONUNIFORMSCALING = !1, this.PREMULTIPLYALPHA = !1, this.ALPHATEST_AFTERALLALPHACOMPUTATIONS = !1, this.ALPHABLEND = !0, this.RGBDLIGHTMAP = !1, this.RGBDREFLECTION = !1, this.RGBDREFRACTION = !1, this.MULTIVIEW = !1, this.ORDER_INDEPENDENT_TRANSPARENCY = !1, this.ORDER_INDEPENDENT_TRANSPARENCY_16BITS = !1, this.CAMERA_ORTHOGRAPHIC = !1, this.CAMERA_PERSPECTIVE = !1, this.AREALIGHTSUPPORTED = !0, this.USE_VERTEX_PULLING = !1, this.VERTEX_PULLING_USE_INDEX_BUFFER = !1, this.VERTEX_PULLING_INDEX_BUFFER_32BITS = !1, this.RIGHT_HANDED = !1, this.CLUSTLIGHT_SLICES = 0, this.CLUSTLIGHT_BATCH = 0, this.IS_REFLECTION_LINEAR = !1, this.IS_REFRACTION_LINEAR = !1, this.DECAL_AFTER_DETAIL = !1, this.TEXTURE_REPETITION_MODE = 0, this.rebuild()
       }
+    }
+    class Wt extends((0, Ct.d)(rt.e)) {}
+    let ut = (() => {
+        var tt, pt, kt, Ot, Dt, Mt, Ct, jt, lt, st, ut, Pt, gt, Ft, nt, vt, Zt, yt, Nt, wt, xt, Ht, Vt, ct, zt, Et, St, Jt, tp, pp, hp, Lp, Rp;
+        let Ap, bp, Up, Gp, ep, kp, mp, Tp, Op, rp, fp, Kp, ip, qp, op, Ip, Qp, Yp, Bp, Dp, Mp, Cp, jp, lp, Xp, sp, dp, Wp, Pp, gp, Fp, np, vp, Zp, yp, Np, wp, xp, Hp, Vp, cp, zp, ap, Ep, Sp, Jp, th, ph, hh, Lh, Rh, Ah, bh, Uh, Gh, eh, kh, mh, Th, Oh, rh, fh, Kh, ih, qh, oh, Ih, Qh, Yh, Bh, Dh, Mh, Ch, jh = Wt,
+          lh = [],
+          Xh = [],
+          sh = [],
+          dh = [],
+          Wh = [],
+          uh = [],
+          Ph = [],
+          gh = [],
+          Fh = [],
+          nh = [],
+          vh = [],
+          Zh = [],
+          yh = [],
+          Nh = [],
+          wh = [],
+          xh = [],
+          Hh = [],
+          Vh = [],
+          ch = [],
+          zh = [],
+          ah = [],
+          Eh = [],
+          Sh = [],
+          Jh = [],
+          tL = [],
+          pL = [],
+          hL = [],
+          LL = [],
+          RL = [],
+          AL = [],
+          bL = [],
+          UL = [],
+          GL = [],
+          eL = [],
+          kL = [],
+          mL = [],
+          TL = [],
+          OL = [],
+          rL = [],
+          fL = [],
+          KL = [],
+          iL = [],
+          qL = [],
+          oL = [],
+          IL = [],
+          QL = [],
+          YL = [],
+          BL = [],
+          DL = [],
+          ML = [],
+          CL = [],
+          jL = [],
+          lL = [],
+          XL = [],
+          sL = [],
+          dL = [],
+          WL = [],
+          uL = [],
+          PL = [],
+          gL = [],
+          FL = [],
+          nL = [],
+          vL = [],
+          ZL = [],
+          yL = [],
+          NL = [],
+          wL = [],
+          xL = [],
+          HL = [],
+          VL = [],
+          cL = [],
+          zL = [],
+          aL = [],
+          EL = [],
+          SL = [],
+          JL = [],
+          tR = [],
+          pR = [],
+          hR = [],
+          LR = [],
+          RR = [],
+          AR = [],
+          bR = [],
+          UR = [],
+          GR = [],
+          eR = [],
+          kR = [],
+          mR = [],
+          TR = [],
+          OR = [],
+          rR = [],
+          fR = [],
+          KR = [],
+          iR = [],
+          qR = [],
+          oR = [],
+          IR = [],
+          QR = [],
+          YR = [],
+          BR = [],
+          DR = [],
+          MR = [],
+          CR = [],
+          jR = [],
+          lR = [],
+          XR = [],
+          sR = [],
+          dR = [],
+          WR = [],
+          uR = [],
+          PR = [],
+          gR = [],
+          FR = [],
+          nR = [],
+          vR = [],
+          ZR = [],
+          yR = [],
+          NR = [],
+          wR = [],
+          xR = [],
+          HR = [],
+          VR = [],
+          cR = [],
+          zR = [],
+          aR = [],
+          ER = [],
+          SR = [],
+          JR = [],
+          tA = [],
+          pA = [],
+          hA = [],
+          LA = [],
+          RA = [],
+          AA = [],
+          bA = [],
+          UA = [],
+          GA = [],
+          eA = [],
+          kA = [],
+          mA = [],
+          TA = [],
+          OA = [],
+          rA = [],
+          fA = [],
+          KA = [],
+          iA = [];
+        return tt = class extends jh {
+          get diffuseTexture() {
+            return (0, Lt.c)(this, pt, "f")
+          }
+          set diffuseTexture(tt) {
+            (0, Lt.e)(this, pt, tt, "f")
+          }
+          get ambientTexture() {
+            return (0, Lt.c)(this, kt, "f")
+          }
+          set ambientTexture(tt) {
+            (0, Lt.e)(this, kt, tt, "f")
+          }
+          get opacityTexture() {
+            return (0, Lt.c)(this, Ot, "f")
+          }
+          set opacityTexture(tt) {
+            (0, Lt.e)(this, Ot, tt, "f")
+          }
+          get reflectionTexture() {
+            return (0, Lt.c)(this, Dt, "f")
+          }
+          set reflectionTexture(tt) {
+            (0, Lt.e)(this, Dt, tt, "f")
+          }
+          get emissiveTexture() {
+            return (0, Lt.c)(this, Mt, "f")
+          }
+          set emissiveTexture(tt) {
+            (0, Lt.e)(this, Mt, tt, "f")
+          }
+          get specularTexture() {
+            return (0, Lt.c)(this, Ct, "f")
+          }
+          set specularTexture(tt) {
+            (0, Lt.e)(this, Ct, tt, "f")
+          }
+          get bumpTexture() {
+            return (0, Lt.c)(this, jt, "f")
+          }
+          set bumpTexture(tt) {
+            (0, Lt.e)(this, jt, tt, "f")
+          }
+          get lightmapTexture() {
+            return (0, Lt.c)(this, lt, "f")
+          }
+          set lightmapTexture(tt) {
+            (0, Lt.e)(this, lt, tt, "f")
+          }
+          get refractionTexture() {
+            return (0, Lt.c)(this, st, "f")
+          }
+          set refractionTexture(tt) {
+            (0, Lt.e)(this, st, tt, "f")
+          }
+          get useAlphaFromDiffuseTexture() {
+            return (0, Lt.c)(this, ut, "f")
+          }
+          set useAlphaFromDiffuseTexture(tt) {
+            (0, Lt.e)(this, ut, tt, "f")
+          }
+          get useEmissiveAsIllumination() {
+            return (0, Lt.c)(this, Pt, "f")
+          }
+          set useEmissiveAsIllumination(tt) {
+            (0, Lt.e)(this, Pt, tt, "f")
+          }
+          get linkEmissiveWithDiffuse() {
+            return (0, Lt.c)(this, gt, "f")
+          }
+          set linkEmissiveWithDiffuse(tt) {
+            (0, Lt.e)(this, gt, tt, "f")
+          }
+          get useSpecularOverAlpha() {
+            return (0, Lt.c)(this, Ft, "f")
+          }
+          set useSpecularOverAlpha(tt) {
+            (0, Lt.e)(this, Ft, tt, "f")
+          }
+          get useReflectionOverAlpha() {
+            return (0, Lt.c)(this, nt, "f")
+          }
+          set useReflectionOverAlpha(tt) {
+            (0, Lt.e)(this, nt, tt, "f")
+          }
+          get disableLighting() {
+            return (0, Lt.c)(this, vt, "f")
+          }
+          set disableLighting(tt) {
+            (0, Lt.e)(this, vt, tt, "f")
+          }
+          get useObjectSpaceNormalMap() {
+            return (0, Lt.c)(this, Zt, "f")
+          }
+          set useObjectSpaceNormalMap(tt) {
+            (0, Lt.e)(this, Zt, tt, "f")
+          }
+          get useParallax() {
+            return (0, Lt.c)(this, yt, "f")
+          }
+          set useParallax(tt) {
+            (0, Lt.e)(this, yt, tt, "f")
+          }
+          get useParallaxOcclusion() {
+            return (0, Lt.c)(this, Nt, "f")
+          }
+          set useParallaxOcclusion(tt) {
+            (0, Lt.e)(this, Nt, tt, "f")
+          }
+          get roughness() {
+            return (0, Lt.c)(this, wt, "f")
+          }
+          set roughness(tt) {
+            (0, Lt.e)(this, wt, tt, "f")
+          }
+          get useLightmapAsShadowmap() {
+            return (0, Lt.c)(this, xt, "f")
+          }
+          set useLightmapAsShadowmap(tt) {
+            (0, Lt.e)(this, xt, tt, "f")
+          }
+          get diffuseFresnelParameters() {
+            return (0, Lt.c)(this, Ht, "f")
+          }
+          set diffuseFresnelParameters(tt) {
+            (0, Lt.e)(this, Ht, tt, "f")
+          }
+          get opacityFresnelParameters() {
+            return (0, Lt.c)(this, Vt, "f")
+          }
+          set opacityFresnelParameters(tt) {
+            (0, Lt.e)(this, Vt, tt, "f")
+          }
+          get reflectionFresnelParameters() {
+            return (0, Lt.c)(this, ct, "f")
+          }
+          set reflectionFresnelParameters(tt) {
+            (0, Lt.e)(this, ct, tt, "f")
+          }
+          get refractionFresnelParameters() {
+            return (0, Lt.c)(this, zt, "f")
+          }
+          set refractionFresnelParameters(tt) {
+            (0, Lt.e)(this, zt, tt, "f")
+          }
+          get emissiveFresnelParameters() {
+            return (0, Lt.c)(this, Et, "f")
+          }
+          set emissiveFresnelParameters(tt) {
+            (0, Lt.e)(this, Et, tt, "f")
+          }
+          get useReflectionFresnelFromSpecular() {
+            return (0, Lt.c)(this, St, "f")
+          }
+          set useReflectionFresnelFromSpecular(tt) {
+            (0, Lt.e)(this, St, tt, "f")
+          }
+          get useGlossinessFromSpecularMapAlpha() {
+            return (0, Lt.c)(this, Jt, "f")
+          }
+          set useGlossinessFromSpecularMapAlpha(tt) {
+            (0, Lt.e)(this, Jt, tt, "f")
+          }
+          get maxSimultaneousLights() {
+            return (0, Lt.c)(this, tp, "f")
+          }
+          set maxSimultaneousLights(tt) {
+            (0, Lt.e)(this, tp, tt, "f")
+          }
+          get invertNormalMapX() {
+            return (0, Lt.c)(this, pp, "f")
+          }
+          set invertNormalMapX(tt) {
+            (0, Lt.e)(this, pp, tt, "f")
+          }
+          get invertNormalMapY() {
+            return (0, Lt.c)(this, hp, "f")
+          }
+          set invertNormalMapY(tt) {
+            (0, Lt.e)(this, hp, tt, "f")
+          }
+          get twoSidedLighting() {
+            return (0, Lt.c)(this, Lp, "f")
+          }
+          set twoSidedLighting(tt) {
+            (0, Lt.e)(this, Lp, tt, "f")
+          }
+          get applyDecalMapAfterDetailMap() {
+            return (0, Lt.c)(this, Rp, "f")
+          }
+          set applyDecalMapAfterDetailMap(tt) {
+            (0, Lt.e)(this, Rp, tt, "f")
+          }
+          get isPrePassCapable() {
+            return !this.disableDepthWrite
+          }
+          get canRenderToMRT() {
+            return !0
+          }
+          constructor(ht, Rt) {
+            super(ht, Rt, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] || tt.ForceGLSL), this._diffuseTexture = (0, Lt.l)(this, lh, null), pt.set(this, ((0, Lt.l)(this, Xh), (0, Lt.l)(this, sh, void 0))), this._ambientTexture = ((0, Lt.l)(this, dh), (0, Lt.l)(this, Wh, null)), kt.set(this, ((0, Lt.l)(this, uh), (0, Lt.l)(this, Ph, void 0))), this._opacityTexture = ((0, Lt.l)(this, gh), (0, Lt.l)(this, Fh, null)), Ot.set(this, ((0, Lt.l)(this, nh), (0, Lt.l)(this, vh, void 0))), this._reflectionTexture = ((0, Lt.l)(this, Zh), (0, Lt.l)(this, yh, null)), Dt.set(this, ((0, Lt.l)(this, Nh), (0, Lt.l)(this, wh, void 0))), this._emissiveTexture = ((0, Lt.l)(this, xh), (0, Lt.l)(this, Hh, null)), Mt.set(this, ((0, Lt.l)(this, Vh), (0, Lt.l)(this, ch, void 0))), this._specularTexture = ((0, Lt.l)(this, zh), (0, Lt.l)(this, ah, null)), Ct.set(this, ((0, Lt.l)(this, Eh), (0, Lt.l)(this, Sh, void 0))), this._bumpTexture = ((0, Lt.l)(this, Jh), (0, Lt.l)(this, tL, null)), jt.set(this, ((0, Lt.l)(this, pL), (0, Lt.l)(this, hL, void 0))), this._lightmapTexture = ((0, Lt.l)(this, LL), (0, Lt.l)(this, RL, null)), lt.set(this, ((0, Lt.l)(this, AL), (0, Lt.l)(this, bL, void 0))), this._refractionTexture = ((0, Lt.l)(this, UL), (0, Lt.l)(this, GL, null)), st.set(this, ((0, Lt.l)(this, eL), (0, Lt.l)(this, kL, void 0))), this.ambientColor = ((0, Lt.l)(this, mL), (0, Lt.l)(this, TL, new Ut.c(0, 0, 0))), this.diffuseColor = ((0, Lt.l)(this, OL), (0, Lt.l)(this, rL, new Ut.c(1, 1, 1))), this.specularColor = ((0, Lt.l)(this, fL), (0, Lt.l)(this, KL, new Ut.c(1, 1, 1))), this.emissiveColor = ((0, Lt.l)(this, iL), (0, Lt.l)(this, qL, new Ut.c(0, 0, 0))), this.specularPower = ((0, Lt.l)(this, oL), (0, Lt.l)(this, IL, 64)), this._useAlphaFromDiffuseTexture = ((0, Lt.l)(this, QL), (0, Lt.l)(this, YL, !1)), ut.set(this, ((0, Lt.l)(this, BL), (0, Lt.l)(this, DL, void 0))), this._useEmissiveAsIllumination = ((0, Lt.l)(this, ML), (0, Lt.l)(this, CL, !1)), Pt.set(this, ((0, Lt.l)(this, jL), (0, Lt.l)(this, lL, void 0))), this._linkEmissiveWithDiffuse = ((0, Lt.l)(this, XL), (0, Lt.l)(this, sL, !1)), gt.set(this, ((0, Lt.l)(this, dL), (0, Lt.l)(this, WL, void 0))), this._useSpecularOverAlpha = ((0, Lt.l)(this, uL), (0, Lt.l)(this, PL, !1)), Ft.set(this, ((0, Lt.l)(this, gL), (0, Lt.l)(this, FL, void 0))), this._useReflectionOverAlpha = ((0, Lt.l)(this, nL), (0, Lt.l)(this, vL, !1)), nt.set(this, ((0, Lt.l)(this, ZL), (0, Lt.l)(this, yL, void 0))), this._disableLighting = ((0, Lt.l)(this, NL), (0, Lt.l)(this, wL, !1)), vt.set(this, ((0, Lt.l)(this, xL), (0, Lt.l)(this, HL, void 0))), this._useObjectSpaceNormalMap = ((0, Lt.l)(this, VL), (0, Lt.l)(this, cL, !1)), Zt.set(this, ((0, Lt.l)(this, zL), (0, Lt.l)(this, aL, void 0))), this._useParallax = ((0, Lt.l)(this, EL), (0, Lt.l)(this, SL, !1)), yt.set(this, ((0, Lt.l)(this, JL), (0, Lt.l)(this, tR, void 0))), this._useParallaxOcclusion = ((0, Lt.l)(this, pR), (0, Lt.l)(this, hR, !1)), Nt.set(this, ((0, Lt.l)(this, LR), (0, Lt.l)(this, RR, void 0))), this.parallaxScaleBias = ((0, Lt.l)(this, AR), (0, Lt.l)(this, bR, .05)), this._roughness = ((0, Lt.l)(this, UR), (0, Lt.l)(this, GR, 0)), wt.set(this, ((0, Lt.l)(this, eR), (0, Lt.l)(this, kR, void 0))), this.indexOfRefraction = ((0, Lt.l)(this, mR), (0, Lt.l)(this, TR, .98)), this.invertRefractionY = ((0, Lt.l)(this, OR), (0, Lt.l)(this, rR, !0)), this.alphaCutOff = ((0, Lt.l)(this, fR), (0, Lt.l)(this, KR, .4)), this._useLightmapAsShadowmap = ((0, Lt.l)(this, iR), (0, Lt.l)(this, qR, !1)), xt.set(this, ((0, Lt.l)(this, oR), (0, Lt.l)(this, IR, void 0))), this._diffuseFresnelParameters = ((0, Lt.l)(this, QR), (0, Lt.l)(this, YR, void 0)), Ht.set(this, ((0, Lt.l)(this, BR), (0, Lt.l)(this, DR, void 0))), this._opacityFresnelParameters = ((0, Lt.l)(this, MR), (0, Lt.l)(this, CR, void 0)), Vt.set(this, ((0, Lt.l)(this, jR), (0, Lt.l)(this, lR, void 0))), this._reflectionFresnelParameters = ((0, Lt.l)(this, XR), (0, Lt.l)(this, sR, void 0)), ct.set(this, ((0, Lt.l)(this, dR), (0, Lt.l)(this, WR, void 0))), this._refractionFresnelParameters = ((0, Lt.l)(this, uR), (0, Lt.l)(this, PR, void 0)), zt.set(this, ((0, Lt.l)(this, gR), (0, Lt.l)(this, FR, void 0))), this._emissiveFresnelParameters = ((0, Lt.l)(this, nR), (0, Lt.l)(this, vR, void 0)), Et.set(this, ((0, Lt.l)(this, ZR), (0, Lt.l)(this, yR, void 0))), this._useReflectionFresnelFromSpecular = ((0, Lt.l)(this, NR), (0, Lt.l)(this, wR, !1)), St.set(this, ((0, Lt.l)(this, xR), (0, Lt.l)(this, HR, void 0))), this._useGlossinessFromSpecularMapAlpha = ((0, Lt.l)(this, VR), (0, Lt.l)(this, cR, !1)), Jt.set(this, ((0, Lt.l)(this, zR), (0, Lt.l)(this, aR, void 0))), this._maxSimultaneousLights = ((0, Lt.l)(this, ER), (0, Lt.l)(this, SR, 4)), tp.set(this, ((0, Lt.l)(this, JR), (0, Lt.l)(this, tA, void 0))), this._invertNormalMapX = ((0, Lt.l)(this, pA), (0, Lt.l)(this, hA, !1)), pp.set(this, ((0, Lt.l)(this, LA), (0, Lt.l)(this, RA, void 0))), this._invertNormalMapY = ((0, Lt.l)(this, AA), (0, Lt.l)(this, bA, !1)), hp.set(this, ((0, Lt.l)(this, UA), (0, Lt.l)(this, GA, void 0))), this._twoSidedLighting = ((0, Lt.l)(this, eA), (0, Lt.l)(this, kA, !1)), Lp.set(this, ((0, Lt.l)(this, mA), (0, Lt.l)(this, TA, void 0))), this._applyDecalMapAfterDetailMap = ((0, Lt.l)(this, OA), (0, Lt.l)(this, rA, !1)), Rp.set(this, ((0, Lt.l)(this, fA), (0, Lt.l)(this, KA, void 0))), this._vertexPullingMetadata = ((0, Lt.l)(this, iA), null), this._renderTargets = new At.f(16), this._globalAmbientColor = new Ut.c(0, 0, 0), this._cacheHasRenderTargetTextures = !1, this.detailMap = new it.e(this), this._attachImageProcessingConfiguration(null), this.prePassConfiguration = new et.c, this.getRenderTargetTextures = () => (this._renderTargets.reset(), tt.ReflectionTextureEnabled && this._reflectionTexture && this._reflectionTexture.isRenderTarget && this._renderTargets.push(this._reflectionTexture), tt.RefractionTextureEnabled && this._refractionTexture && this._refractionTexture.isRenderTarget && this._renderTargets.push(this._refractionTexture), this._eventInfo.renderTargets = this._renderTargets, this._callbackPluginEventFillRenderTargetTextures(this._eventInfo), this._renderTargets)
+          }
+          get hasRenderTargetTextures() {
+            return !!(tt.ReflectionTextureEnabled && this._reflectionTexture && this._reflectionTexture.isRenderTarget) || (!!(tt.RefractionTextureEnabled && this._refractionTexture && this._refractionTexture.isRenderTarget) || this._cacheHasRenderTargetTextures)
+          }
+          getClassName() {
+            return "StandardMaterial"
+          }
+          needAlphaBlending() {
+            return this._hasTransparencyMode ? this._transparencyModeIsBlend : !this._disableAlphaBlending && (this.alpha < 1 || null != this._opacityTexture || this._shouldUseAlphaFromDiffuseTexture() || this._opacityFresnelParameters && this._opacityFresnelParameters.isEnabled)
+          }
+          needAlphaTesting() {
+            return this._hasTransparencyMode ? this._transparencyModeIsTest : this._hasAlphaChannel() && (null == this._transparencyMode || this._transparencyMode === Tt.b.MATERIAL_ALPHATEST)
+          }
+          _shouldUseAlphaFromDiffuseTexture() {
+            return null != this._diffuseTexture && this._diffuseTexture.hasAlpha && this._useAlphaFromDiffuseTexture && this._transparencyMode !== Tt.b.MATERIAL_OPAQUE
+          }
+          _hasAlphaChannel() {
+            return null != this._diffuseTexture && this._diffuseTexture.hasAlpha || null != this._opacityTexture
+          }
+          getAlphaTestTexture() {
+            return this._diffuseTexture
+          }
+          isReadyForSubMesh(pt, ht) {
+            let Lt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+            this._uniformBufferLayoutBuilt || this.buildUniformLayout();
+            const Rt = ht._drawWrapper;
+            if (Rt.effect && this.isFrozen && Rt._wasPreviouslyReady && Rt._wasPreviouslyUsingInstances === Lt) return !0;
+            ht.materialDefines || (this._callbackPluginEventGeneric(4, this._eventInfo), ht.materialDefines = new dt(this._eventInfo.defineNames));
+            const At = this.bJ(),
+              bt = ht.materialDefines;
+            if (this._isReadyForSubMesh(ht)) return !0;
+            const Ut = At.Vr();
+            if (bt._needNormals = (0, It.ab)(At, pt, bt, !0, this._maxSimultaneousLights, this._disableLighting), !(0, It.b)(At, pt, this._maxSimultaneousLights, this._disableLighting)) return !1;
+            (0, It.hb)(At, bt);
+            const kt = this.needAlphaBlendingForMesh(pt) && this.bJ().useOrderIndependentTransparency;
+            if ((0, It.jb)(At, bt, this.canRenderToMRT && !kt), (0, It.ib)(At, bt, kt), Bt.c.PrepareDefines(Ut.currentRenderPassId, pt, bt), bt._areTexturesDirty) {
+              this._eventInfo.hasRenderTargetTextures = !1, this._callbackPluginEventHasRenderTargetTextures(this._eventInfo), this._cacheHasRenderTargetTextures = this._eventInfo.hasRenderTargetTextures, bt._needUVs = !1;
+              for (let tt = 1; tt <= 6; ++tt) bt["MAINUV" + tt] = !1;
+              if (At.texturesEnabled) {
+                if (bt.DIFFUSEDIRECTUV = 0, bt.BUMPDIRECTUV = 0, bt.AMBIENTDIRECTUV = 0, bt.OPACITYDIRECTUV = 0, bt.EMISSIVEDIRECTUV = 0, bt.SPECULARDIRECTUV = 0, bt.LIGHTMAPDIRECTUV = 0, this._diffuseTexture && tt.DiffuseTextureEnabled) {
+                  if (!this._diffuseTexture.isReadyOrNotBlocking()) return !1;
+                  (0, It.cb)(this._diffuseTexture, bt, "DIFFUSE")
+                } else bt.DIFFUSE = !1;
+                if (this._ambientTexture && tt.AmbientTextureEnabled) {
+                  if (!this._ambientTexture.isReadyOrNotBlocking()) return !1;
+                  (0, It.cb)(this._ambientTexture, bt, "AMBIENT")
+                } else bt.AMBIENT = !1;
+                if (this._opacityTexture && tt.OpacityTextureEnabled) {
+                  if (!this._opacityTexture.isReadyOrNotBlocking()) return !1;
+                  (0, It.cb)(this._opacityTexture, bt, "OPACITY"), bt.OPACITYRGB = this._opacityTexture.getAlphaFromRGB
+                } else bt.OPACITY = !1;
+                if (this._reflectionTexture && tt.ReflectionTextureEnabled ? (bt.ROUGHNESS = this._roughness > 0, bt.REFLECTIONOVERALPHA = this._useReflectionOverAlpha) : (bt.ROUGHNESS = !1, bt.REFLECTIONOVERALPHA = !1), !(0, It.Y)(At, this._reflectionTexture, bt)) return !1;
+                if (this._emissiveTexture && tt.EmissiveTextureEnabled) {
+                  if (!this._emissiveTexture.isReadyOrNotBlocking()) return !1;
+                  (0, It.cb)(this._emissiveTexture, bt, "EMISSIVE")
+                } else bt.EMISSIVE = !1;
+                if (this._lightmapTexture && tt.LightmapTextureEnabled) {
+                  if (!this._lightmapTexture.isReadyOrNotBlocking()) return !1;
+                  (0, It.cb)(this._lightmapTexture, bt, "LIGHTMAP"), bt.USELIGHTMAPASSHADOWMAP = this._useLightmapAsShadowmap, bt.RGBDLIGHTMAP = this._lightmapTexture.isRGBD
+                } else bt.LIGHTMAP = !1;
+                if (this._specularTexture && tt.SpecularTextureEnabled) {
+                  if (!this._specularTexture.isReadyOrNotBlocking()) return !1;
+                  (0, It.cb)(this._specularTexture, bt, "SPECULAR"), bt.GLOSSINESS = this._useGlossinessFromSpecularMapAlpha
+                } else bt.SPECULAR = !1;
+                if (At.Vr().getCaps().standardDerivatives && this._bumpTexture && tt.BumpTextureEnabled) {
+                  if (!this._bumpTexture.isReady()) return !1;
+                  (0, It.cb)(this._bumpTexture, bt, "BUMP"), bt.PARALLAX = this._useParallax, bt.PARALLAX_RHS = At.useRightHandedSystem, bt.PARALLAXOCCLUSION = this._useParallaxOcclusion, bt.OBJECTSPACE_NORMALMAP = this._useObjectSpaceNormalMap
+                } else bt.BUMP = !1, bt.PARALLAX = !1, bt.PARALLAX_RHS = !1, bt.PARALLAXOCCLUSION = !1;
+                if (this._refractionTexture && tt.RefractionTextureEnabled) {
+                  if (!this._refractionTexture.isReadyOrNotBlocking()) return !1;
+                  bt._needUVs = !0, bt.REFRACTION = !0, bt.REFRACTIONMAP_3D = this._refractionTexture.isCube, bt.RGBDREFRACTION = this._refractionTexture.isRGBD, bt.USE_LOCAL_REFRACTIONMAP_CUBIC = !!this._refractionTexture.boundingBoxSize
+                } else bt.REFRACTION = !1;
+                bt.TWOSIDEDLIGHTING = !this._backFaceCulling && this._twoSidedLighting
+              } else bt.DIFFUSE = !1, bt.AMBIENT = !1, bt.OPACITY = !1, bt.REFLECTION = !1, bt.EMISSIVE = !1, bt.LIGHTMAP = !1, bt.BUMP = !1, bt.REFRACTION = !1;
+              bt.ALPHAFROMDIFFUSE = this._shouldUseAlphaFromDiffuseTexture(), bt.EMISSIVEASILLUMINATION = this._useEmissiveAsIllumination, bt.LINKEMISSIVEWITHDIFFUSE = this._linkEmissiveWithDiffuse, bt.SPECULAROVERALPHA = this._useSpecularOverAlpha, bt.PREMULTIPLYALPHA = 7 === this.alphaMode || 8 === this.alphaMode, bt.ALPHATEST_AFTERALLALPHACOMPUTATIONS = null !== this.transparencyMode, bt.ALPHABLEND = null === this.transparencyMode || this.needAlphaBlendingForMesh(pt), bt.TEXTURE_REPETITION_MODE = Ut.version > 1 || Ut.isWebGPU ? this.textureRepetitionMode : 0
+            }
+            if (this._eventInfo.isReadyForSubMesh = !0, this._eventInfo.defines = bt, this._eventInfo.subMesh = ht, this._callbackPluginEventIsReadyForSubMesh(this._eventInfo), !this._eventInfo.isReadyForSubMesh) return !1;
+            if (bt._areImageProcessingDirty && this._imageProcessingConfiguration) {
+              if (!this._imageProcessingConfiguration.isReady()) return !1;
+              this._imageProcessingConfiguration.prepareDefines(bt), bt.IS_REFLECTION_LINEAR = null != this.reflectionTexture && !this.reflectionTexture.gammaSpace, bt.IS_REFRACTION_LINEAR = null != this.refractionTexture && !this.refractionTexture.gammaSpace
+            }
+            if (bt._areFresnelDirty && (tt.FresnelEnabled ? (this._diffuseFresnelParameters || this._opacityFresnelParameters || this._emissiveFresnelParameters || this._refractionFresnelParameters || this._reflectionFresnelParameters) && (bt.DIFFUSEFRESNEL = this._diffuseFresnelParameters && this._diffuseFresnelParameters.isEnabled, bt.OPACITYFRESNEL = this._opacityFresnelParameters && this._opacityFresnelParameters.isEnabled, bt.REFLECTIONFRESNEL = this._reflectionFresnelParameters && this._reflectionFresnelParameters.isEnabled, bt.REFLECTIONFRESNELFROMSPECULAR = this._useReflectionFresnelFromSpecular, bt.REFRACTIONFRESNEL = this._refractionFresnelParameters && this._refractionFresnelParameters.isEnabled, bt.EMISSIVEFRESNEL = this._emissiveFresnelParameters && this._emissiveFresnelParameters.isEnabled, bt._needNormals = !0, bt.FRESNEL = !0) : bt.FRESNEL = !1), bt.AREALIGHTUSED || bt.CLUSTLIGHT_BATCH)
+              for (let tt = 0; tt < pt.lightSources.length; tt++)
+                if (!pt.lightSources[tt]._isReady()) return !1;
+            (0, It.gb)(pt, At, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, this.needAlphaTestingForMesh(pt), bt, this._applyDecalMapAfterDetailMap, this._useVertexPulling, ht.getRenderingMesh(), this._isVertexOutputInvariant), (0, It.V)(At, Ut, this, bt, Lt, null, ht.getRenderingMesh().hasThinInstances), this._eventInfo.defines = bt, this._eventInfo.mesh = pt, this._callbackPluginEventPrepareDefinesBeforeAttributes(this._eventInfo), (0, It.S)(pt, bt, !0, !0, !0), this._callbackPluginEventPrepareDefines(this._eventInfo);
+            let Tt = !1;
+            if (bt.isDirty) {
+              const Lt = bt._areLightsDisposed;
+              bt.markAsProcessed();
+              const Rt = new Kt.e;
+              bt.REFLECTION && Rt.addFallback(0, "REFLECTION"), bt.SPECULAR && Rt.addFallback(0, "SPECULAR"), bt.BUMP && Rt.addFallback(0, "BUMP"), bt.PARALLAX && Rt.addFallback(1, "PARALLAX"), bt.PARALLAX_RHS && Rt.addFallback(1, "PARALLAX_RHS"), bt.PARALLAXOCCLUSION && Rt.addFallback(0, "PARALLAXOCCLUSION"), bt.SPECULAROVERALPHA && Rt.addFallback(0, "SPECULAROVERALPHA"), bt.FOG && Rt.addFallback(1, "FOG"), bt.POINTSIZE && Rt.addFallback(0, "POINTSIZE"), bt.LOGARITHMICDEPTH && Rt.addFallback(0, "LOGARITHMICDEPTH"), (0, It.z)(bt, Rt, this._maxSimultaneousLights), bt.SPECULARTERM && Rt.addFallback(0, "SPECULARTERM"), bt.DIFFUSEFRESNEL && Rt.addFallback(1, "DIFFUSEFRESNEL"), bt.OPACITYFRESNEL && Rt.addFallback(2, "OPACITYFRESNEL"), bt.REFLECTIONFRESNEL && Rt.addFallback(3, "REFLECTIONFRESNEL"), bt.EMISSIVEFRESNEL && Rt.addFallback(4, "EMISSIVEFRESNEL"), bt.FRESNEL && Rt.addFallback(4, "FRESNEL"), bt.MULTIVIEW && Rt.addFallback(0, "MULTIVIEW");
+              const kt = [Gt.l.PositionKind];
+              bt.NORMAL && kt.push(Gt.l.NormalKind), bt.TANGENT && kt.push(Gt.l.TangentKind);
+              for (let tt = 1; tt <= 6; ++tt) bt["UV" + tt] && kt.push(`uv${1===tt?"":tt}`);
+              bt.VERTEXCOLOR && kt.push(Gt.l.ColorKind), (0, It.H)(kt, pt, bt, Rt), (0, It.J)(kt, bt), (0, It.N)(kt, pt, bt), (0, It.D)(kt, pt, bt);
+              let Ot = "default";
+              const rt = ["world", "view", "viewProjection", "vEyePosition", "vLightsType", "vAmbientColor", "vDiffuseColor", "vSpecularColor", "vEmissiveColor", "visibility", "vFogInfos", "vFogColor", "pointSize", "vDiffuseInfos", "vAmbientInfos", "vOpacityInfos", "vEmissiveInfos", "vSpecularInfos", "vBumpInfos", "vLightmapInfos", "vRefractionInfos", "mBones", "diffuseMatrix", "ambientMatrix", "opacityMatrix", "emissiveMatrix", "specularMatrix", "bumpMatrix", "normalMatrix", "lightmapMatrix", "refractionMatrix", "diffuseLeftColor", "diffuseRightColor", "opacityParts", "reflectionLeftColor", "reflectionRightColor", "emissiveLeftColor", "emissiveRightColor", "refractionLeftColor", "refractionRightColor", "vRefractionPosition", "vRefractionSize", "logarithmicDepthConstant", "vTangentSpaceParams", "alphaCutOff", "boneTextureInfo", "morphTargetTextureInfo", "morphTargetTextureIndices", "cameraInfo", "vTextureRepetitionHexTilingParams"],
+                ft = ["diffuseSampler", "ambientSampler", "opacitySampler", "reflectionCubeSampler", "reflection2DSampler", "emissiveSampler", "specularSampler", "bumpSampler", "lightmapSampler", "refractionCubeSampler", "refraction2DSampler", "boneSampler", "morphTargets", "oitDepthSampler", "oitFrontColorSampler", "areaLightsLTC1Sampler", "areaLightsLTC2Sampler"];
+              (0, It.qb)(rt, ft, !1);
+              const it = ["Material", "Scene", "Mesh"],
+                Qt = {
+                  maxSimultaneousLights: this._maxSimultaneousLights,
+                  maxSimultaneousMorphTargets: bt.NUM_MORPH_INFLUENCERS
+                };
+              if (this._eventInfo.fallbacks = Rt, this._eventInfo.fallbackRank = 0, this._eventInfo.defines = bt, this._eventInfo.uniforms = rt, this._eventInfo.attributes = kt, this._eventInfo.samplers = ft, this._eventInfo.uniformBuffersNames = it, this._eventInfo.customCode = void 0, this._eventInfo.mesh = pt, this._eventInfo.indexParameters = Qt, this._callbackPluginEventGeneric(128, this._eventInfo), Bt.c.AddUniformsAndSamplers(rt, ft), et.c.AddUniforms(rt), et.c.AddSamplers(ft), mt.c && (mt.c.PrepareUniforms(rt, bt), mt.c.PrepareSamplers(ft, bt)), (0, It.sb)({
+                  uniformsNames: rt,
+                  uniformBuffersNames: it,
+                  samplers: ft,
+                  defines: bt,
+                  maxSimultaneousLights: this._maxSimultaneousLights,
+                  shaderLanguage: this._shaderLanguage
+                }), (0, qt.e)(rt), this._useVertexPulling) {
+                const tt = ht.getRenderingMesh(),
+                  pt = tt?.geometry;
+                pt && (this._vertexPullingMetadata = (0, ot.d)(pt), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((tt, pt) => {
+                  rt.push(`vp_${pt}_info`)
+                })))
+              } else this._vertexPullingMetadata = null;
+              const Yt = {};
+              this.customShaderNameResolve && (Ot = this.customShaderNameResolve(Ot, rt, it, ft, bt, kt, Yt));
+              const Dt = bt.toString(),
+                Mt = ht.effect,
+                Ct = At.Vr().createEffect(Ot, {
+                  attributes: kt,
+                  uniformsNames: rt,
+                  uniformBuffersNames: it,
+                  samplers: ft,
+                  defines: Dt,
+                  fallbacks: Rt,
+                  onCompiled: this.onCompiled,
+                  onError: this.onError,
+                  indexParameters: Qt,
+                  processFinalCode: Yt.processFinalCode,
+                  processCodeAfterIncludes: this._eventInfo.customCode,
+                  multiTarget: bt.PREPASS,
+                  shaderLanguage: this._shaderLanguage,
+                  extraInitializationsAsync: tt._ShaderLoader.getLoadCallback(this._shaderLanguage)
+                }, Ut);
+              if (this._eventInfo.customCode = void 0, Ct)
+                if (this._onEffectCreatedObservable && (Xt.effect = Ct, Xt.subMesh = ht, this._onEffectCreatedObservable.notifyObservers(Xt)), this.allowShaderHotSwapping && Mt && !Ct.isReady()) {
+                  if (bt.markAsUnprocessed(), Tt = this.isFrozen, Lt) return bt._areLightsDisposed = !0, !1
+                } else At.resetCachedMaterial(), ht.setEffect(Ct, bt, this._materialContext)
+            }
+            return !(!ht.effect || !ht.effect.isReady()) && (bt._renderId = At.getRenderId(), Rt._wasPreviouslyReady = !Tt, Rt._wasPreviouslyUsingInstances = Lt, this._checkScenePerformancePriority(), !0)
+          }
+          buildUniformLayout() {
+            const tt = this._uniformBuffer;
+            tt.addUniform("diffuseLeftColor", 4), tt.addUniform("diffuseRightColor", 4), tt.addUniform("opacityParts", 4), tt.addUniform("reflectionLeftColor", 4), tt.addUniform("reflectionRightColor", 4), tt.addUniform("refractionLeftColor", 4), tt.addUniform("refractionRightColor", 4), tt.addUniform("emissiveLeftColor", 4), tt.addUniform("emissiveRightColor", 4), tt.addUniform("vDiffuseInfos", 2), tt.addUniform("vAmbientInfos", 2), tt.addUniform("vOpacityInfos", 2), tt.addUniform("vEmissiveInfos", 2), tt.addUniform("vLightmapInfos", 2), tt.addUniform("vSpecularInfos", 2), tt.addUniform("vBumpInfos", 3), tt.addUniform("diffuseMatrix", 16), tt.addUniform("ambientMatrix", 16), tt.addUniform("opacityMatrix", 16), tt.addUniform("emissiveMatrix", 16), tt.addUniform("lightmapMatrix", 16), tt.addUniform("specularMatrix", 16), tt.addUniform("bumpMatrix", 16), tt.addUniform("vTangentSpaceParams", 2), tt.addUniform("pointSize", 1), tt.addUniform("alphaCutOff", 1), tt.addUniform("refractionMatrix", 16), tt.addUniform("vRefractionInfos", 4), tt.addUniform("vRefractionPosition", 3), tt.addUniform("vRefractionSize", 3), tt.addUniform("vSpecularColor", 4), tt.addUniform("vEmissiveColor", 3), tt.addUniform("vDiffuseColor", 4), tt.addUniform("vAmbientColor", 3), tt.addUniform("cameraInfo", 4), tt.addUniform("vTextureRepetitionHexTilingParams", 4), (0, It.mb)(tt, !1, !0), super.buildUniformLayout()
+          }
+          bindForSubMesh(pt, ht, Lt) {
+            const Rt = this.bJ(),
+              At = Lt.materialDefines;
+            if (!At) return;
+            const Gt = Lt.effect;
+            if (!Gt) return;
+            this._activeEffect = Gt, ht.getMeshUniformBuffer().bindToEffect(Gt, "Mesh"), ht.transferToEffect(pt), this._uniformBuffer.bindToEffect(Gt, "Material"), this.prePassConfiguration.bindForSubMesh(this._activeEffect, Rt, ht, pt, this.isFrozen), Bt.c.Bind(Rt.Vr().currentRenderPassId, this._activeEffect, ht, pt, this);
+            const et = Rt.activeCamera;
+            et ? this._uniformBuffer.updateFloat4("cameraInfo", et.minZ, et.maxZ, 0, 0) : this._uniformBuffer.updateFloat4("cameraInfo", 0, 0, 0, 0);
+            const kt = this.textureRepetitionHexTilingParams;
+            this._uniformBuffer.updateFloat4("vTextureRepetitionHexTilingParams", kt[0], kt[1], kt[2], kt[3]), this._eventInfo.subMesh = Lt, this._callbackPluginEventHardBindForSubMesh(this._eventInfo), At.OBJECTSPACE_NORMALMAP && (pt.toNormalMatrix(this._normalMatrix), this.bindOnlyNormalMatrix(this._normalMatrix));
+            const mt = this._mustRebind(Rt, Gt, Lt, ht.visibility),
+              Tt = Rt.Vr()._features.needToAlwaysBindUniformBuffers;
+            (0, It.c)(ht, Gt), this._vertexPullingMetadata && (0, ot.b)(Gt, this._vertexPullingMetadata);
+            const Ot = this._uniformBuffer;
+            if (mt) {
+              if (this.bindViewProjection(Gt), !Ot.useUbo || !this.isFrozen || !Ot.isSync || Lt._drawWrapper._forceRebindOnNextCall) {
+                if (tt.FresnelEnabled && At.FRESNEL) {
+                  if (this.diffuseFresnelParameters && this.diffuseFresnelParameters.isEnabled && (Ot.updateColor4("diffuseLeftColor", this.diffuseFresnelParameters.leftColor, this.diffuseFresnelParameters.power), Ot.updateColor4("diffuseRightColor", this.diffuseFresnelParameters.rightColor, this.diffuseFresnelParameters.bias)), this.opacityFresnelParameters && this.opacityFresnelParameters.isEnabled) {
+                    const tt = Ut.h.Color3[0];
+                    tt.set(this.opacityFresnelParameters.leftColor.toLuminance(), this.opacityFresnelParameters.rightColor.toLuminance(), this.opacityFresnelParameters.bias), Ot.updateColor4("opacityParts", tt, this.opacityFresnelParameters.power)
+                  }
+                  this.reflectionFresnelParameters && this.reflectionFresnelParameters.isEnabled && (Ot.updateColor4("reflectionLeftColor", this.reflectionFresnelParameters.leftColor, this.reflectionFresnelParameters.power), Ot.updateColor4("reflectionRightColor", this.reflectionFresnelParameters.rightColor, this.reflectionFresnelParameters.bias)), this.refractionFresnelParameters && this.refractionFresnelParameters.isEnabled && (Ot.updateColor4("refractionLeftColor", this.refractionFresnelParameters.leftColor, this.refractionFresnelParameters.power), Ot.updateColor4("refractionRightColor", this.refractionFresnelParameters.rightColor, this.refractionFresnelParameters.bias)), this.emissiveFresnelParameters && this.emissiveFresnelParameters.isEnabled && (Ot.updateColor4("emissiveLeftColor", this.emissiveFresnelParameters.leftColor, this.emissiveFresnelParameters.power), Ot.updateColor4("emissiveRightColor", this.emissiveFresnelParameters.rightColor, this.emissiveFresnelParameters.bias))
+                }
+                if (At.ALPHATEST && Ot.updateFloat("alphaCutOff", this.alphaCutOff), Rt.texturesEnabled && (this._diffuseTexture && tt.DiffuseTextureEnabled && (Ot.updateFloat2("vDiffuseInfos", this._diffuseTexture.coordinatesIndex, this._diffuseTexture.level), (0, It.y)(this._diffuseTexture, Ot, "diffuse")), this._ambientTexture && tt.AmbientTextureEnabled && (Ot.updateFloat2("vAmbientInfos", this._ambientTexture.coordinatesIndex, this._ambientTexture.level), (0, It.y)(this._ambientTexture, Ot, "ambient")), this._opacityTexture && tt.OpacityTextureEnabled && (Ot.updateFloat2("vOpacityInfos", this._opacityTexture.coordinatesIndex, this._opacityTexture.level), (0, It.y)(this._opacityTexture, Ot, "opacity")), (0, It.g)(Rt, At, Ot, Ut.c.White(), this._reflectionTexture, !1, !1, !0, !1, !1, !1, this.roughness), this._reflectionTexture && tt.ReflectionTextureEnabled || Ot.updateFloat2("vReflectionInfos", 0, this.roughness), this._emissiveTexture && tt.EmissiveTextureEnabled && (Ot.updateFloat2("vEmissiveInfos", this._emissiveTexture.coordinatesIndex, this._emissiveTexture.level), (0, It.y)(this._emissiveTexture, Ot, "emissive")), this._lightmapTexture && tt.LightmapTextureEnabled && (Ot.updateFloat2("vLightmapInfos", this._lightmapTexture.coordinatesIndex, this._lightmapTexture.level), (0, It.y)(this._lightmapTexture, Ot, "lightmap")), this._specularTexture && tt.SpecularTextureEnabled && (Ot.updateFloat2("vSpecularInfos", this._specularTexture.coordinatesIndex, this._specularTexture.level), (0, It.y)(this._specularTexture, Ot, "specular")), this._bumpTexture && Rt.Vr().getCaps().standardDerivatives && tt.BumpTextureEnabled && (Ot.updateFloat3("vBumpInfos", this._bumpTexture.coordinatesIndex, 1 / this._bumpTexture.level, this.parallaxScaleBias), (0, It.y)(this._bumpTexture, Ot, "bump"), Rt._mirroredCameraPosition ? Ot.updateFloat2("vTangentSpaceParams", this._invertNormalMapX ? 1 : -1, this._invertNormalMapY ? 1 : -1) : Ot.updateFloat2("vTangentSpaceParams", this._invertNormalMapX ? -1 : 1, this._invertNormalMapY ? -1 : 1)), this._refractionTexture && tt.RefractionTextureEnabled)) {
+                  let tt = 1;
+                  if (this._refractionTexture.isCube || (Ot.kLt("refractionMatrix", this._refractionTexture.getReflectionTextureMatrix()), this._refractionTexture.depth && (tt = this._refractionTexture.depth)), Ot.updateFloat4("vRefractionInfos", this._refractionTexture.level, this.indexOfRefraction, tt, this.invertRefractionY ? -1 : 1), this._refractionTexture.boundingBoxSize) {
+                    const tt = this._refractionTexture;
+                    Ot.updateVector3("vRefractionPosition", tt.boundingBoxPosition), Ot.updateVector3("vRefractionSize", tt.boundingBoxSize)
+                  }
+                }
+                this.pointsCloud && Ot.updateFloat("pointSize", this.pointSize), Ot.updateColor4("vSpecularColor", this.specularColor, this.specularPower), Ot.updateColor3("vEmissiveColor", tt.EmissiveTextureEnabled ? this.emissiveColor : Ut.c.BlackReadOnly), Ot.updateColor4("vDiffuseColor", this.diffuseColor, this.alpha), Rt.ambientColor.multiplyToRef(this.ambientColor, this._globalAmbientColor), Ot.updateColor3("vAmbientColor", this._globalAmbientColor)
+              }
+              Rt.texturesEnabled && (this._diffuseTexture && tt.DiffuseTextureEnabled && Gt.setTexture("diffuseSampler", this._diffuseTexture), this._ambientTexture && tt.AmbientTextureEnabled && Gt.setTexture("ambientSampler", this._ambientTexture), this._opacityTexture && tt.OpacityTextureEnabled && Gt.setTexture("opacitySampler", this._opacityTexture), this._reflectionTexture && tt.ReflectionTextureEnabled && (this._reflectionTexture.isCube ? Gt.setTexture("reflectionCubeSampler", this._reflectionTexture) : Gt.setTexture("reflection2DSampler", this._reflectionTexture)), this._emissiveTexture && tt.EmissiveTextureEnabled && Gt.setTexture("emissiveSampler", this._emissiveTexture), this._lightmapTexture && tt.LightmapTextureEnabled && Gt.setTexture("lightmapSampler", this._lightmapTexture), this._specularTexture && tt.SpecularTextureEnabled && Gt.setTexture("specularSampler", this._specularTexture), this._bumpTexture && Rt.Vr().getCaps().standardDerivatives && tt.BumpTextureEnabled && Gt.setTexture("bumpSampler", this._bumpTexture), this._refractionTexture && tt.RefractionTextureEnabled && (this._refractionTexture.isCube ? Gt.setTexture("refractionCubeSampler", this._refractionTexture) : Gt.setTexture("refraction2DSampler", this._refractionTexture))), this.bJ().useOrderIndependentTransparency && this.needAlphaBlendingForMesh(ht) && this.bJ().depthPeelingRenderer.bind(Gt), this._eventInfo.subMesh = Lt, this._callbackPluginEventBindForSubMesh(this._eventInfo), (0, qt.i)(Gt, this, Rt), this.bindEyePosition(Gt)
+            } else Tt && (this._needToBindSceneUbo = !0);
+            !mt && this.isFrozen && !Tt || !Rt.lightsEnabled || this._disableLighting || (0, It.n)(Rt, ht, Gt, At, this._maxSimultaneousLights), !mt && this.isFrozen || ((Rt.fogEnabled && ht.applyFog && Rt.fogMode !== bt.g.FOGMODE_NONE || this._reflectionTexture || this._refractionTexture || ht.receiveShadows || At.PREPASS || At.CLUSTLIGHT_BATCH) && this.bindView(Gt), (0, It.d)(Rt, ht, Gt), At.NUM_MORPH_INFLUENCERS && (0, It.t)(ht, Gt), At.BAKED_VERTEX_ANIMATION_TEXTURE && ht.bakedVertexAnimationManager?.bind(Gt, At.INSTANCES), this.useLogarithmicDepth && (0, It.q)(At, Gt, Rt), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(this._activeEffect)), this._afterBind(ht, this._activeEffect, Lt), Ot.update()
+          }
+          _canBindRunFollower(pt, ht, Lt, Rt, At) {
+            const bt = pt.prePassRenderer;
+            return this.isFrozen && this._storeEffectOnSubMeshes && this._uniformBufferLayoutBuilt && !this._needToBindSceneUbo && this.isReadyForSubMesh === tt.prototype.isReadyForSubMesh && this.bindForSubMesh === tt.prototype.bindForSubMesh && this._mustRebind === rt.e.prototype._mustRebind && !(!this.backFaceCulling && this.separateCullingPass) && !(this.pluginManager && 0 !== this.pluginManager._activePluginsForExtraEvents.length) && !this._vertexPullingMetadata && !ht._features.needToAlwaysBindUniformBuffers && !(bt && bt.enabled && bt.currentRTisSceneRT) && !Bt.c._Configurations[ht.currentRenderPassId] && !Rt.materialDefines?.OBJECTSPACE_NORMALMAP && !Lt.skeleton && !At._bonesComputationForcedToCPU
+          }
+          _bindRunFollower(tt, pt, ht, Lt) {
+            this._activeEffect = Lt, pt.getMeshUniformBuffer().bindToEffect(Lt, "Mesh"), pt.transferToEffect(tt);
+            const Rt = this._uniformBuffer;
+            Rt.bindToEffect(Lt, "Material");
+            const At = this._scene.activeCamera;
+            At ? Rt.updateFloat4("cameraInfo", At.minZ, At.maxZ, 0, 0) : Rt.updateFloat4("cameraInfo", 0, 0, 0, 0);
+            const bt = this.textureRepetitionHexTilingParams;
+            Rt.updateFloat4("vTextureRepetitionHexTilingParams", bt[0], bt[1], bt[2], bt[3]), this._afterBind(pt, Lt, ht), Rt.update()
+          }
+          getAnimatables() {
+            const tt = super.getAnimatables();
+            return this._diffuseTexture && this._diffuseTexture.animations && this._diffuseTexture.animations.length > 0 && tt.push(this._diffuseTexture), this._ambientTexture && this._ambientTexture.animations && this._ambientTexture.animations.length > 0 && tt.push(this._ambientTexture), this._opacityTexture && this._opacityTexture.animations && this._opacityTexture.animations.length > 0 && tt.push(this._opacityTexture), this._reflectionTexture && this._reflectionTexture.animations && this._reflectionTexture.animations.length > 0 && tt.push(this._reflectionTexture), this._emissiveTexture && this._emissiveTexture.animations && this._emissiveTexture.animations.length > 0 && tt.push(this._emissiveTexture), this._specularTexture && this._specularTexture.animations && this._specularTexture.animations.length > 0 && tt.push(this._specularTexture), this._bumpTexture && this._bumpTexture.animations && this._bumpTexture.animations.length > 0 && tt.push(this._bumpTexture), this._lightmapTexture && this._lightmapTexture.animations && this._lightmapTexture.animations.length > 0 && tt.push(this._lightmapTexture), this._refractionTexture && this._refractionTexture.animations && this._refractionTexture.animations.length > 0 && tt.push(this._refractionTexture), tt
+          }
+          getActiveTextures() {
+            const tt = super.getActiveTextures();
+            return this._diffuseTexture && tt.push(this._diffuseTexture), this._ambientTexture && tt.push(this._ambientTexture), this._opacityTexture && tt.push(this._opacityTexture), this._reflectionTexture && tt.push(this._reflectionTexture), this._emissiveTexture && tt.push(this._emissiveTexture), this._specularTexture && tt.push(this._specularTexture), this._bumpTexture && tt.push(this._bumpTexture), this._lightmapTexture && tt.push(this._lightmapTexture), this._refractionTexture && tt.push(this._refractionTexture), tt
+          }
+          hasTexture(tt) {
+            return !!super.hasTexture(tt) || (this._diffuseTexture === tt || (this._ambientTexture === tt || (this._opacityTexture === tt || (this._reflectionTexture === tt || (this._emissiveTexture === tt || (this._specularTexture === tt || (this._bumpTexture === tt || (this._lightmapTexture === tt || this._refractionTexture === tt))))))))
+          }
+          dispose(tt, pt) {
+            pt && (this._diffuseTexture?.dispose(), this._ambientTexture?.dispose(), this._opacityTexture?.dispose(), this._reflectionTexture?.dispose(), this._emissiveTexture?.dispose(), this._specularTexture?.dispose(), this._bumpTexture?.dispose(), this._lightmapTexture?.dispose(), this._refractionTexture?.dispose()), this._imageProcessingConfiguration && this._imageProcessingObserver && this._imageProcessingConfiguration.onUpdateParameters.remove(this._imageProcessingObserver), super.dispose(tt, pt)
+          }
+          clone(pt) {
+            let ht = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+              Lt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+            const Rt = Qt.d.Clone((() => new tt(pt, this.bJ())), this, {
+              cloneTexturesOnlyOnce: ht
+            });
+            return Rt.name = pt, Rt.id = pt, this.stencil.copyTo(Rt.stencil), this._clonePlugins(Rt, Lt), Rt
+          }
+          static Parse(pt, ht, Lt) {
+            const Rt = Qt.d.Parse((() => new tt(pt.name, ht)), pt, ht, Lt);
+            return pt.stencil && Rt.stencil.parse(pt.stencil, ht, Lt), Tt.b._ParsePlugins(pt, Rt, ht, Lt), Rt
+          }
+          static get DiffuseTextureEnabled() {
+            return ft.b.DiffuseTextureEnabled
+          }
+          static set DiffuseTextureEnabled(tt) {
+            ft.b.DiffuseTextureEnabled = tt
+          }
+          static get DetailTextureEnabled() {
+            return ft.b.DetailTextureEnabled
+          }
+          static set DetailTextureEnabled(tt) {
+            ft.b.DetailTextureEnabled = tt
+          }
+          static get AmbientTextureEnabled() {
+            return ft.b.AmbientTextureEnabled
+          }
+          static set AmbientTextureEnabled(tt) {
+            ft.b.AmbientTextureEnabled = tt
+          }
+          static get OpacityTextureEnabled() {
+            return ft.b.OpacityTextureEnabled
+          }
+          static set OpacityTextureEnabled(tt) {
+            ft.b.OpacityTextureEnabled = tt
+          }
+          static get ReflectionTextureEnabled() {
+            return ft.b.ReflectionTextureEnabled
+          }
+          static set ReflectionTextureEnabled(tt) {
+            ft.b.ReflectionTextureEnabled = tt
+          }
+          static get EmissiveTextureEnabled() {
+            return ft.b.EmissiveTextureEnabled
+          }
+          static set EmissiveTextureEnabled(tt) {
+            ft.b.EmissiveTextureEnabled = tt
+          }
+          static get SpecularTextureEnabled() {
+            return ft.b.SpecularTextureEnabled
+          }
+          static set SpecularTextureEnabled(tt) {
+            ft.b.SpecularTextureEnabled = tt
+          }
+          static get BumpTextureEnabled() {
+            return ft.b.BumpTextureEnabled
+          }
+          static set BumpTextureEnabled(tt) {
+            ft.b.BumpTextureEnabled = tt
+          }
+          static get LightmapTextureEnabled() {
+            return ft.b.LightmapTextureEnabled
+          }
+          static set LightmapTextureEnabled(tt) {
+            ft.b.LightmapTextureEnabled = tt
+          }
+          static get RefractionTextureEnabled() {
+            return ft.b.RefractionTextureEnabled
+          }
+          static set RefractionTextureEnabled(tt) {
+            ft.b.RefractionTextureEnabled = tt
+          }
+          static get ColorGradingTextureEnabled() {
+            return ft.b.ColorGradingTextureEnabled
+          }
+          static set ColorGradingTextureEnabled(tt) {
+            ft.b.ColorGradingTextureEnabled = tt
+          }
+          static get FresnelEnabled() {
+            return ft.b.FresnelEnabled
+          }
+          static set FresnelEnabled(tt) {
+            ft.b.FresnelEnabled = tt
+          }
+        }, pt = new WeakMap, kt = new WeakMap, Ot = new WeakMap, Dt = new WeakMap, Mt = new WeakMap, Ct = new WeakMap, jt = new WeakMap, lt = new WeakMap, st = new WeakMap, ut = new WeakMap, Pt = new WeakMap, gt = new WeakMap, Ft = new WeakMap, nt = new WeakMap, vt = new WeakMap, Zt = new WeakMap, yt = new WeakMap, Nt = new WeakMap, wt = new WeakMap, xt = new WeakMap, Ht = new WeakMap, Vt = new WeakMap, ct = new WeakMap, zt = new WeakMap, Et = new WeakMap, St = new WeakMap, Jt = new WeakMap, tp = new WeakMap, pp = new WeakMap, hp = new WeakMap, Lp = new WeakMap, Rp = new WeakMap, (() => {
+          const pt = "function" === typeof Symbol && Symbol.metadata ? Object.create(jh[Symbol.metadata] ?? null) : void 0;
+          Ap = [(0, Rt.A)("diffuseTexture")], bp = [(0, Rt.g)("_markAllSubMeshesAsTexturesAndMiscDirty")], Up = [(0, Rt.A)("ambientTexture")], Gp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], ep = [(0, Rt.A)("opacityTexture")], kp = [(0, Rt.g)("_markAllSubMeshesAsTexturesAndMiscDirty")], mp = [(0, Rt.A)("reflectionTexture")], Tp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], Op = [(0, Rt.A)("emissiveTexture")], rp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], fp = [(0, Rt.A)("specularTexture")], Kp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], ip = [(0, Rt.A)("bumpTexture")], qp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], op = [(0, Rt.A)("lightmapTexture")], Ip = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], Qp = [(0, Rt.A)("refractionTexture")], Yp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], Bp = [(0, Rt.m)("ambient")], Dp = [(0, Rt.m)("diffuse")], Mp = [(0, Rt.m)("specular")], Cp = [(0, Rt.m)("emissive")], jp = [(0, Rt.I)()], lp = [(0, Rt.I)("useAlphaFromDiffuseTexture")], Xp = [() => ({
+            init(tt) {
+              return void 0 === tt && "_useAlphaFromDiffuseTexture" in this || (this._useAlphaFromDiffuseTexture = tt), tt
+            },
+            get() {
+              return this._useAlphaFromDiffuseTexture
+            },
+            set(tt) {
+              this._useAlphaFromDiffuseTexture = tt
+            }
+          })], sp = [(0, Rt.I)("useEmissiveAsIllumination")], dp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], Wp = [(0, Rt.I)("linkEmissiveWithDiffuse")], Pp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], gp = [(0, Rt.I)("useSpecularOverAlpha")], Fp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], np = [(0, Rt.I)("useReflectionOverAlpha")], vp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], Zp = [(0, Rt.I)("disableLighting")], yp = [(0, Rt.g)("_markAllSubMeshesAsLightsDirty")], Np = [(0, Rt.I)("useObjectSpaceNormalMap")], wp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], xp = [(0, Rt.I)("useParallax")], Hp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], Vp = [(0, Rt.I)("useParallaxOcclusion")], cp = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], zp = [(0, Rt.I)()], ap = [(0, Rt.I)("roughness")], Ep = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], Sp = [(0, Rt.I)()], Jp = [(0, Rt.I)()], th = [(0, Rt.I)()], ph = [(0, Rt.I)("useLightmapAsShadowmap")], hh = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], Lh = [(0, Rt.p)("diffuseFresnelParameters")], Rh = [(0, Rt.g)("_markAllSubMeshesAsFresnelDirty")], Ah = [(0, Rt.p)("opacityFresnelParameters")], bh = [(0, Rt.g)("_markAllSubMeshesAsFresnelAndMiscDirty")], Uh = [(0, Rt.p)("reflectionFresnelParameters")], Gh = [(0, Rt.g)("_markAllSubMeshesAsFresnelDirty")], eh = [(0, Rt.p)("refractionFresnelParameters")], kh = [(0, Rt.g)("_markAllSubMeshesAsFresnelDirty")], mh = [(0, Rt.p)("emissiveFresnelParameters")], Th = [(0, Rt.g)("_markAllSubMeshesAsFresnelDirty")], Oh = [(0, Rt.I)("useReflectionFresnelFromSpecular")], rh = [(0, Rt.g)("_markAllSubMeshesAsFresnelDirty")], fh = [(0, Rt.I)("useGlossinessFromSpecularMapAlpha")], Kh = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], ih = [(0, Rt.I)("maxSimultaneousLights")], qh = [(0, Rt.g)("_markAllSubMeshesAsLightsDirty")], oh = [(0, Rt.I)("invertNormalMapX")], Ih = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], Qh = [(0, Rt.I)("invertNormalMapY")], Yh = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], Bh = [(0, Rt.I)("twoSidedLighting")], Dh = [(0, Rt.g)("_markAllSubMeshesAsTexturesDirty")], Mh = [(0, Rt.I)("applyDecalMapAfterDetailMap")], Ch = [(0, Rt.g)("_markAllSubMeshesAsMiscDirty")], (0, Lt.h)(tt, null, bp, {
+            kind: "accessor",
+            name: "diffuseTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "diffuseTexture" in tt,
+              get: tt => tt.diffuseTexture,
+              set: (tt, pt) => {
+                tt.diffuseTexture = pt
+              }
+            },
+            metadata: pt
+          }, sh, dh), (0, Lt.h)(tt, null, Gp, {
+            kind: "accessor",
+            name: "ambientTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "ambientTexture" in tt,
+              get: tt => tt.ambientTexture,
+              set: (tt, pt) => {
+                tt.ambientTexture = pt
+              }
+            },
+            metadata: pt
+          }, Ph, gh), (0, Lt.h)(tt, null, kp, {
+            kind: "accessor",
+            name: "opacityTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "opacityTexture" in tt,
+              get: tt => tt.opacityTexture,
+              set: (tt, pt) => {
+                tt.opacityTexture = pt
+              }
+            },
+            metadata: pt
+          }, vh, Zh), (0, Lt.h)(tt, null, Tp, {
+            kind: "accessor",
+            name: "reflectionTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "reflectionTexture" in tt,
+              get: tt => tt.reflectionTexture,
+              set: (tt, pt) => {
+                tt.reflectionTexture = pt
+              }
+            },
+            metadata: pt
+          }, wh, xh), (0, Lt.h)(tt, null, rp, {
+            kind: "accessor",
+            name: "emissiveTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "emissiveTexture" in tt,
+              get: tt => tt.emissiveTexture,
+              set: (tt, pt) => {
+                tt.emissiveTexture = pt
+              }
+            },
+            metadata: pt
+          }, ch, zh), (0, Lt.h)(tt, null, Kp, {
+            kind: "accessor",
+            name: "specularTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "specularTexture" in tt,
+              get: tt => tt.specularTexture,
+              set: (tt, pt) => {
+                tt.specularTexture = pt
+              }
+            },
+            metadata: pt
+          }, Sh, Jh), (0, Lt.h)(tt, null, qp, {
+            kind: "accessor",
+            name: "bumpTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "bumpTexture" in tt,
+              get: tt => tt.bumpTexture,
+              set: (tt, pt) => {
+                tt.bumpTexture = pt
+              }
+            },
+            metadata: pt
+          }, hL, LL), (0, Lt.h)(tt, null, Ip, {
+            kind: "accessor",
+            name: "lightmapTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "lightmapTexture" in tt,
+              get: tt => tt.lightmapTexture,
+              set: (tt, pt) => {
+                tt.lightmapTexture = pt
+              }
+            },
+            metadata: pt
+          }, bL, UL), (0, Lt.h)(tt, null, Yp, {
+            kind: "accessor",
+            name: "refractionTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "refractionTexture" in tt,
+              get: tt => tt.refractionTexture,
+              set: (tt, pt) => {
+                tt.refractionTexture = pt
+              }
+            },
+            metadata: pt
+          }, kL, mL), (0, Lt.h)(tt, null, Xp, {
+            kind: "accessor",
+            name: "useAlphaFromDiffuseTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "useAlphaFromDiffuseTexture" in tt,
+              get: tt => tt.useAlphaFromDiffuseTexture,
+              set: (tt, pt) => {
+                tt.useAlphaFromDiffuseTexture = pt
+              }
+            },
+            metadata: pt
+          }, DL, ML), (0, Lt.h)(tt, null, dp, {
+            kind: "accessor",
+            name: "useEmissiveAsIllumination",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "useEmissiveAsIllumination" in tt,
+              get: tt => tt.useEmissiveAsIllumination,
+              set: (tt, pt) => {
+                tt.useEmissiveAsIllumination = pt
+              }
+            },
+            metadata: pt
+          }, lL, XL), (0, Lt.h)(tt, null, Pp, {
+            kind: "accessor",
+            name: "linkEmissiveWithDiffuse",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "linkEmissiveWithDiffuse" in tt,
+              get: tt => tt.linkEmissiveWithDiffuse,
+              set: (tt, pt) => {
+                tt.linkEmissiveWithDiffuse = pt
+              }
+            },
+            metadata: pt
+          }, WL, uL), (0, Lt.h)(tt, null, Fp, {
+            kind: "accessor",
+            name: "useSpecularOverAlpha",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "useSpecularOverAlpha" in tt,
+              get: tt => tt.useSpecularOverAlpha,
+              set: (tt, pt) => {
+                tt.useSpecularOverAlpha = pt
+              }
+            },
+            metadata: pt
+          }, FL, nL), (0, Lt.h)(tt, null, vp, {
+            kind: "accessor",
+            name: "useReflectionOverAlpha",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "useReflectionOverAlpha" in tt,
+              get: tt => tt.useReflectionOverAlpha,
+              set: (tt, pt) => {
+                tt.useReflectionOverAlpha = pt
+              }
+            },
+            metadata: pt
+          }, yL, NL), (0, Lt.h)(tt, null, yp, {
+            kind: "accessor",
+            name: "disableLighting",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "disableLighting" in tt,
+              get: tt => tt.disableLighting,
+              set: (tt, pt) => {
+                tt.disableLighting = pt
+              }
+            },
+            metadata: pt
+          }, HL, VL), (0, Lt.h)(tt, null, wp, {
+            kind: "accessor",
+            name: "useObjectSpaceNormalMap",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "useObjectSpaceNormalMap" in tt,
+              get: tt => tt.useObjectSpaceNormalMap,
+              set: (tt, pt) => {
+                tt.useObjectSpaceNormalMap = pt
+              }
+            },
+            metadata: pt
+          }, aL, EL), (0, Lt.h)(tt, null, Hp, {
+            kind: "accessor",
+            name: "useParallax",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "useParallax" in tt,
+              get: tt => tt.useParallax,
+              set: (tt, pt) => {
+                tt.useParallax = pt
+              }
+            },
+            metadata: pt
+          }, tR, pR), (0, Lt.h)(tt, null, cp, {
+            kind: "accessor",
+            name: "useParallaxOcclusion",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "useParallaxOcclusion" in tt,
+              get: tt => tt.useParallaxOcclusion,
+              set: (tt, pt) => {
+                tt.useParallaxOcclusion = pt
+              }
+            },
+            metadata: pt
+          }, RR, AR), (0, Lt.h)(tt, null, Ep, {
+            kind: "accessor",
+            name: "roughness",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "roughness" in tt,
+              get: tt => tt.roughness,
+              set: (tt, pt) => {
+                tt.roughness = pt
+              }
+            },
+            metadata: pt
+          }, kR, mR), (0, Lt.h)(tt, null, hh, {
+            kind: "accessor",
+            name: "useLightmapAsShadowmap",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "useLightmapAsShadowmap" in tt,
+              get: tt => tt.useLightmapAsShadowmap,
+              set: (tt, pt) => {
+                tt.useLightmapAsShadowmap = pt
+              }
+            },
+            metadata: pt
+          }, IR, QR), (0, Lt.h)(tt, null, Rh, {
+            kind: "accessor",
+            name: "diffuseFresnelParameters",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "diffuseFresnelParameters" in tt,
+              get: tt => tt.diffuseFresnelParameters,
+              set: (tt, pt) => {
+                tt.diffuseFresnelParameters = pt
+              }
+            },
+            metadata: pt
+          }, DR, MR), (0, Lt.h)(tt, null, bh, {
+            kind: "accessor",
+            name: "opacityFresnelParameters",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "opacityFresnelParameters" in tt,
+              get: tt => tt.opacityFresnelParameters,
+              set: (tt, pt) => {
+                tt.opacityFresnelParameters = pt
+              }
+            },
+            metadata: pt
+          }, lR, XR), (0, Lt.h)(tt, null, Gh, {
+            kind: "accessor",
+            name: "reflectionFresnelParameters",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "reflectionFresnelParameters" in tt,
+              get: tt => tt.reflectionFresnelParameters,
+              set: (tt, pt) => {
+                tt.reflectionFresnelParameters = pt
+              }
+            },
+            metadata: pt
+          }, WR, uR), (0, Lt.h)(tt, null, kh, {
+            kind: "accessor",
+            name: "refractionFresnelParameters",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "refractionFresnelParameters" in tt,
+              get: tt => tt.refractionFresnelParameters,
+              set: (tt, pt) => {
+                tt.refractionFresnelParameters = pt
+              }
+            },
+            metadata: pt
+          }, FR, nR), (0, Lt.h)(tt, null, Th, {
+            kind: "accessor",
+            name: "emissiveFresnelParameters",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "emissiveFresnelParameters" in tt,
+              get: tt => tt.emissiveFresnelParameters,
+              set: (tt, pt) => {
+                tt.emissiveFresnelParameters = pt
+              }
+            },
+            metadata: pt
+          }, yR, NR), (0, Lt.h)(tt, null, rh, {
+            kind: "accessor",
+            name: "useReflectionFresnelFromSpecular",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "useReflectionFresnelFromSpecular" in tt,
+              get: tt => tt.useReflectionFresnelFromSpecular,
+              set: (tt, pt) => {
+                tt.useReflectionFresnelFromSpecular = pt
+              }
+            },
+            metadata: pt
+          }, HR, VR), (0, Lt.h)(tt, null, Kh, {
+            kind: "accessor",
+            name: "useGlossinessFromSpecularMapAlpha",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "useGlossinessFromSpecularMapAlpha" in tt,
+              get: tt => tt.useGlossinessFromSpecularMapAlpha,
+              set: (tt, pt) => {
+                tt.useGlossinessFromSpecularMapAlpha = pt
+              }
+            },
+            metadata: pt
+          }, aR, ER), (0, Lt.h)(tt, null, qh, {
+            kind: "accessor",
+            name: "maxSimultaneousLights",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "maxSimultaneousLights" in tt,
+              get: tt => tt.maxSimultaneousLights,
+              set: (tt, pt) => {
+                tt.maxSimultaneousLights = pt
+              }
+            },
+            metadata: pt
+          }, tA, pA), (0, Lt.h)(tt, null, Ih, {
+            kind: "accessor",
+            name: "invertNormalMapX",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "invertNormalMapX" in tt,
+              get: tt => tt.invertNormalMapX,
+              set: (tt, pt) => {
+                tt.invertNormalMapX = pt
+              }
+            },
+            metadata: pt
+          }, RA, AA), (0, Lt.h)(tt, null, Yh, {
+            kind: "accessor",
+            name: "invertNormalMapY",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "invertNormalMapY" in tt,
+              get: tt => tt.invertNormalMapY,
+              set: (tt, pt) => {
+                tt.invertNormalMapY = pt
+              }
+            },
+            metadata: pt
+          }, GA, eA), (0, Lt.h)(tt, null, Dh, {
+            kind: "accessor",
+            name: "twoSidedLighting",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "twoSidedLighting" in tt,
+              get: tt => tt.twoSidedLighting,
+              set: (tt, pt) => {
+                tt.twoSidedLighting = pt
+              }
+            },
+            metadata: pt
+          }, TA, OA), (0, Lt.h)(tt, null, Ch, {
+            kind: "accessor",
+            name: "applyDecalMapAfterDetailMap",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "applyDecalMapAfterDetailMap" in tt,
+              get: tt => tt.applyDecalMapAfterDetailMap,
+              set: (tt, pt) => {
+                tt.applyDecalMapAfterDetailMap = pt
+              }
+            },
+            metadata: pt
+          }, KA, iA), (0, Lt.h)(null, null, Ap, {
+            kind: "field",
+            name: "_diffuseTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_diffuseTexture" in tt,
+              get: tt => tt._diffuseTexture,
+              set: (tt, pt) => {
+                tt._diffuseTexture = pt
+              }
+            },
+            metadata: pt
+          }, lh, Xh), (0, Lt.h)(null, null, Up, {
+            kind: "field",
+            name: "_ambientTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_ambientTexture" in tt,
+              get: tt => tt._ambientTexture,
+              set: (tt, pt) => {
+                tt._ambientTexture = pt
+              }
+            },
+            metadata: pt
+          }, Wh, uh), (0, Lt.h)(null, null, ep, {
+            kind: "field",
+            name: "_opacityTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_opacityTexture" in tt,
+              get: tt => tt._opacityTexture,
+              set: (tt, pt) => {
+                tt._opacityTexture = pt
+              }
+            },
+            metadata: pt
+          }, Fh, nh), (0, Lt.h)(null, null, mp, {
+            kind: "field",
+            name: "_reflectionTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_reflectionTexture" in tt,
+              get: tt => tt._reflectionTexture,
+              set: (tt, pt) => {
+                tt._reflectionTexture = pt
+              }
+            },
+            metadata: pt
+          }, yh, Nh), (0, Lt.h)(null, null, Op, {
+            kind: "field",
+            name: "_emissiveTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_emissiveTexture" in tt,
+              get: tt => tt._emissiveTexture,
+              set: (tt, pt) => {
+                tt._emissiveTexture = pt
+              }
+            },
+            metadata: pt
+          }, Hh, Vh), (0, Lt.h)(null, null, fp, {
+            kind: "field",
+            name: "_specularTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_specularTexture" in tt,
+              get: tt => tt._specularTexture,
+              set: (tt, pt) => {
+                tt._specularTexture = pt
+              }
+            },
+            metadata: pt
+          }, ah, Eh), (0, Lt.h)(null, null, ip, {
+            kind: "field",
+            name: "_bumpTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_bumpTexture" in tt,
+              get: tt => tt._bumpTexture,
+              set: (tt, pt) => {
+                tt._bumpTexture = pt
+              }
+            },
+            metadata: pt
+          }, tL, pL), (0, Lt.h)(null, null, op, {
+            kind: "field",
+            name: "_lightmapTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_lightmapTexture" in tt,
+              get: tt => tt._lightmapTexture,
+              set: (tt, pt) => {
+                tt._lightmapTexture = pt
+              }
+            },
+            metadata: pt
+          }, RL, AL), (0, Lt.h)(null, null, Qp, {
+            kind: "field",
+            name: "_refractionTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_refractionTexture" in tt,
+              get: tt => tt._refractionTexture,
+              set: (tt, pt) => {
+                tt._refractionTexture = pt
+              }
+            },
+            metadata: pt
+          }, GL, eL), (0, Lt.h)(null, null, Bp, {
+            kind: "field",
+            name: "ambientColor",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "ambientColor" in tt,
+              get: tt => tt.ambientColor,
+              set: (tt, pt) => {
+                tt.ambientColor = pt
+              }
+            },
+            metadata: pt
+          }, TL, OL), (0, Lt.h)(null, null, Dp, {
+            kind: "field",
+            name: "diffuseColor",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "diffuseColor" in tt,
+              get: tt => tt.diffuseColor,
+              set: (tt, pt) => {
+                tt.diffuseColor = pt
+              }
+            },
+            metadata: pt
+          }, rL, fL), (0, Lt.h)(null, null, Mp, {
+            kind: "field",
+            name: "specularColor",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "specularColor" in tt,
+              get: tt => tt.specularColor,
+              set: (tt, pt) => {
+                tt.specularColor = pt
+              }
+            },
+            metadata: pt
+          }, KL, iL), (0, Lt.h)(null, null, Cp, {
+            kind: "field",
+            name: "emissiveColor",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "emissiveColor" in tt,
+              get: tt => tt.emissiveColor,
+              set: (tt, pt) => {
+                tt.emissiveColor = pt
+              }
+            },
+            metadata: pt
+          }, qL, oL), (0, Lt.h)(null, null, jp, {
+            kind: "field",
+            name: "specularPower",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "specularPower" in tt,
+              get: tt => tt.specularPower,
+              set: (tt, pt) => {
+                tt.specularPower = pt
+              }
+            },
+            metadata: pt
+          }, IL, QL), (0, Lt.h)(null, null, lp, {
+            kind: "field",
+            name: "_useAlphaFromDiffuseTexture",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_useAlphaFromDiffuseTexture" in tt,
+              get: tt => tt._useAlphaFromDiffuseTexture,
+              set: (tt, pt) => {
+                tt._useAlphaFromDiffuseTexture = pt
+              }
+            },
+            metadata: pt
+          }, YL, BL), (0, Lt.h)(null, null, sp, {
+            kind: "field",
+            name: "_useEmissiveAsIllumination",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_useEmissiveAsIllumination" in tt,
+              get: tt => tt._useEmissiveAsIllumination,
+              set: (tt, pt) => {
+                tt._useEmissiveAsIllumination = pt
+              }
+            },
+            metadata: pt
+          }, CL, jL), (0, Lt.h)(null, null, Wp, {
+            kind: "field",
+            name: "_linkEmissiveWithDiffuse",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_linkEmissiveWithDiffuse" in tt,
+              get: tt => tt._linkEmissiveWithDiffuse,
+              set: (tt, pt) => {
+                tt._linkEmissiveWithDiffuse = pt
+              }
+            },
+            metadata: pt
+          }, sL, dL), (0, Lt.h)(null, null, gp, {
+            kind: "field",
+            name: "_useSpecularOverAlpha",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_useSpecularOverAlpha" in tt,
+              get: tt => tt._useSpecularOverAlpha,
+              set: (tt, pt) => {
+                tt._useSpecularOverAlpha = pt
+              }
+            },
+            metadata: pt
+          }, PL, gL), (0, Lt.h)(null, null, np, {
+            kind: "field",
+            name: "_useReflectionOverAlpha",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_useReflectionOverAlpha" in tt,
+              get: tt => tt._useReflectionOverAlpha,
+              set: (tt, pt) => {
+                tt._useReflectionOverAlpha = pt
+              }
+            },
+            metadata: pt
+          }, vL, ZL), (0, Lt.h)(null, null, Zp, {
+            kind: "field",
+            name: "_disableLighting",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_disableLighting" in tt,
+              get: tt => tt._disableLighting,
+              set: (tt, pt) => {
+                tt._disableLighting = pt
+              }
+            },
+            metadata: pt
+          }, wL, xL), (0, Lt.h)(null, null, Np, {
+            kind: "field",
+            name: "_useObjectSpaceNormalMap",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_useObjectSpaceNormalMap" in tt,
+              get: tt => tt._useObjectSpaceNormalMap,
+              set: (tt, pt) => {
+                tt._useObjectSpaceNormalMap = pt
+              }
+            },
+            metadata: pt
+          }, cL, zL), (0, Lt.h)(null, null, xp, {
+            kind: "field",
+            name: "_useParallax",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_useParallax" in tt,
+              get: tt => tt._useParallax,
+              set: (tt, pt) => {
+                tt._useParallax = pt
+              }
+            },
+            metadata: pt
+          }, SL, JL), (0, Lt.h)(null, null, Vp, {
+            kind: "field",
+            name: "_useParallaxOcclusion",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_useParallaxOcclusion" in tt,
+              get: tt => tt._useParallaxOcclusion,
+              set: (tt, pt) => {
+                tt._useParallaxOcclusion = pt
+              }
+            },
+            metadata: pt
+          }, hR, LR), (0, Lt.h)(null, null, zp, {
+            kind: "field",
+            name: "parallaxScaleBias",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "parallaxScaleBias" in tt,
+              get: tt => tt.parallaxScaleBias,
+              set: (tt, pt) => {
+                tt.parallaxScaleBias = pt
+              }
+            },
+            metadata: pt
+          }, bR, UR), (0, Lt.h)(null, null, ap, {
+            kind: "field",
+            name: "_roughness",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_roughness" in tt,
+              get: tt => tt._roughness,
+              set: (tt, pt) => {
+                tt._roughness = pt
+              }
+            },
+            metadata: pt
+          }, GR, eR), (0, Lt.h)(null, null, Sp, {
+            kind: "field",
+            name: "indexOfRefraction",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "indexOfRefraction" in tt,
+              get: tt => tt.indexOfRefraction,
+              set: (tt, pt) => {
+                tt.indexOfRefraction = pt
+              }
+            },
+            metadata: pt
+          }, TR, OR), (0, Lt.h)(null, null, Jp, {
+            kind: "field",
+            name: "invertRefractionY",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "invertRefractionY" in tt,
+              get: tt => tt.invertRefractionY,
+              set: (tt, pt) => {
+                tt.invertRefractionY = pt
+              }
+            },
+            metadata: pt
+          }, rR, fR), (0, Lt.h)(null, null, th, {
+            kind: "field",
+            name: "alphaCutOff",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "alphaCutOff" in tt,
+              get: tt => tt.alphaCutOff,
+              set: (tt, pt) => {
+                tt.alphaCutOff = pt
+              }
+            },
+            metadata: pt
+          }, KR, iR), (0, Lt.h)(null, null, ph, {
+            kind: "field",
+            name: "_useLightmapAsShadowmap",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_useLightmapAsShadowmap" in tt,
+              get: tt => tt._useLightmapAsShadowmap,
+              set: (tt, pt) => {
+                tt._useLightmapAsShadowmap = pt
+              }
+            },
+            metadata: pt
+          }, qR, oR), (0, Lt.h)(null, null, Lh, {
+            kind: "field",
+            name: "_diffuseFresnelParameters",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_diffuseFresnelParameters" in tt,
+              get: tt => tt._diffuseFresnelParameters,
+              set: (tt, pt) => {
+                tt._diffuseFresnelParameters = pt
+              }
+            },
+            metadata: pt
+          }, YR, BR), (0, Lt.h)(null, null, Ah, {
+            kind: "field",
+            name: "_opacityFresnelParameters",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_opacityFresnelParameters" in tt,
+              get: tt => tt._opacityFresnelParameters,
+              set: (tt, pt) => {
+                tt._opacityFresnelParameters = pt
+              }
+            },
+            metadata: pt
+          }, CR, jR), (0, Lt.h)(null, null, Uh, {
+            kind: "field",
+            name: "_reflectionFresnelParameters",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_reflectionFresnelParameters" in tt,
+              get: tt => tt._reflectionFresnelParameters,
+              set: (tt, pt) => {
+                tt._reflectionFresnelParameters = pt
+              }
+            },
+            metadata: pt
+          }, sR, dR), (0, Lt.h)(null, null, eh, {
+            kind: "field",
+            name: "_refractionFresnelParameters",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_refractionFresnelParameters" in tt,
+              get: tt => tt._refractionFresnelParameters,
+              set: (tt, pt) => {
+                tt._refractionFresnelParameters = pt
+              }
+            },
+            metadata: pt
+          }, PR, gR), (0, Lt.h)(null, null, mh, {
+            kind: "field",
+            name: "_emissiveFresnelParameters",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_emissiveFresnelParameters" in tt,
+              get: tt => tt._emissiveFresnelParameters,
+              set: (tt, pt) => {
+                tt._emissiveFresnelParameters = pt
+              }
+            },
+            metadata: pt
+          }, vR, ZR), (0, Lt.h)(null, null, Oh, {
+            kind: "field",
+            name: "_useReflectionFresnelFromSpecular",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_useReflectionFresnelFromSpecular" in tt,
+              get: tt => tt._useReflectionFresnelFromSpecular,
+              set: (tt, pt) => {
+                tt._useReflectionFresnelFromSpecular = pt
+              }
+            },
+            metadata: pt
+          }, wR, xR), (0, Lt.h)(null, null, fh, {
+            kind: "field",
+            name: "_useGlossinessFromSpecularMapAlpha",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_useGlossinessFromSpecularMapAlpha" in tt,
+              get: tt => tt._useGlossinessFromSpecularMapAlpha,
+              set: (tt, pt) => {
+                tt._useGlossinessFromSpecularMapAlpha = pt
+              }
+            },
+            metadata: pt
+          }, cR, zR), (0, Lt.h)(null, null, ih, {
+            kind: "field",
+            name: "_maxSimultaneousLights",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_maxSimultaneousLights" in tt,
+              get: tt => tt._maxSimultaneousLights,
+              set: (tt, pt) => {
+                tt._maxSimultaneousLights = pt
+              }
+            },
+            metadata: pt
+          }, SR, JR), (0, Lt.h)(null, null, oh, {
+            kind: "field",
+            name: "_invertNormalMapX",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_invertNormalMapX" in tt,
+              get: tt => tt._invertNormalMapX,
+              set: (tt, pt) => {
+                tt._invertNormalMapX = pt
+              }
+            },
+            metadata: pt
+          }, hA, LA), (0, Lt.h)(null, null, Qh, {
+            kind: "field",
+            name: "_invertNormalMapY",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_invertNormalMapY" in tt,
+              get: tt => tt._invertNormalMapY,
+              set: (tt, pt) => {
+                tt._invertNormalMapY = pt
+              }
+            },
+            metadata: pt
+          }, bA, UA), (0, Lt.h)(null, null, Bh, {
+            kind: "field",
+            name: "_twoSidedLighting",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_twoSidedLighting" in tt,
+              get: tt => tt._twoSidedLighting,
+              set: (tt, pt) => {
+                tt._twoSidedLighting = pt
+              }
+            },
+            metadata: pt
+          }, kA, mA), (0, Lt.h)(null, null, Mh, {
+            kind: "field",
+            name: "_applyDecalMapAfterDetailMap",
+            static: !1,
+            private: !1,
+            access: {
+              has: tt => "_applyDecalMapAfterDetailMap" in tt,
+              get: tt => tt._applyDecalMapAfterDetailMap,
+              set: (tt, pt) => {
+                tt._applyDecalMapAfterDetailMap = pt
+              }
+            },
+            metadata: pt
+          }, rA, fA), pt && Object.defineProperty(tt, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: pt
+          })
+        })(), tt.ForceGLSL = !1, tt._ShaderLoader = new Yt.e((() => [Promise.all([ht.e(683), ht.e(682)]).then((() => ht(58035))), Promise.all([ht.e(688), ht.e(684), ht.e(697), ht.e(687)]).then((() => ht(58217)))]), (() => [Promise.all([ht.e(704), ht.e(699)]).then((() => ht(58371))), Promise.all([ht.e(705), ht.e(715), ht.e(701)]).then((() => ht(58561)))])), tt
+      })(),
+      Pt = !1;
 
-      function oP(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        xP !== LP && (rP.current = xP), IP((RP => {
-          (0, aP.i)(RP, OR, xP), (0, aP.i)(RP, rR, (0, mP.i)(PP)), JP && (0, aP.i)(RP, XR, null)
-        }))
+    function gt() {
+      Pt || (Pt = !0, (0, mt.g)(), (0, jt.e)("BABYLON.StandardMaterial", ut), bt.g.DefaultMaterialFactory = tt => new ut("default material", tt))
+    }
+    Object.getOwnPropertyDescriptor(ut.prototype, "decalMap") || Object.defineProperty(ut.prototype, "decalMap", (0, lt.g)("StandardMaterial", "decalMap"))
+  },
+  45217: (tt, pt, ht) => {
+    function Lt(tt) {
+      return class extends tt {
+        constructor() {
+          super(...arguments), this.MAINUV1 = !1, this.MAINUV2 = !1, this.MAINUV3 = !1, this.MAINUV4 = !1, this.MAINUV5 = !1, this.MAINUV6 = !1, this.UV1 = !1, this.UV2 = !1, this.UV3 = !1, this.UV4 = !1, this.UV5 = !1, this.UV6 = !1
+        }
       }
-      if ((0, AP.useEffect)((() => {
-          null !== vP && vP !== rP.current && HP(vP)
-        }), [vP]), (0, AP.useEffect)((() => {
-          TP.current && null !== DP.current && (TP.current = !1, DP.current.scrollIntoView({
-            block: "nearest",
-            behavior: "smooth"
-          }))
-        }), [LP, lP.status]), "loading" === lP.status) return (0, pP.jsx)("div", {
-        className: "StudioReplaysTab StudioReplaysMessage",
-        children: (0, pP.jsx)(YP.b, {})
-      });
-      if ("error" === lP.status) return (0, pP.jsxs)("div", {
-        className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, pP.jsx)(WP.b, {
-          name: "face-dizzy"
-        }), lP.message]
-      });
-      const {
-        recordings: NP,
-        dailyQuota: cP
-      } = lP.value;
-      if (0 === NP.length) return (0, pP.jsxs)("div", {
-        className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, pP.jsx)(WP.b, {
-          name: "video"
-        }), GP(0 === cP ? "studio:replaysOff" : "studio:replaysEmpty")]
-      });
-      const FP = mP.G.filter((PP => NP.some((JP => (0, mP.z)(JP, PP))))),
-        kP = xP !== LP;
-      return (0, pP.jsxs)("div", {
-        className: "StudioReplaysTab",
-        children: [(0, pP.jsxs)("div", {
-          className: "StudioReplaysToolbar",
-          children: [null !== jP && (0, pP.jsxs)(iP.O, {
-            active: !0,
-            onClick: () => {
-              oP(gP, !0)
-            },
-            children: [GP("studio:replaysFilterEndedAt", {
-              minutes: (0, OP.F)(jP.minute, jP.orLonger ? jP.minute : 1 / 0)
-            }), (0, pP.jsx)(WP.b, {
-              name: "xmark"
-            })]
-          }), FP.map((PP => (0, pP.jsx)(iP.O, {
-            active: gP.includes(PP),
-            onClick: () => {
-              ! function(PP) {
-                oP(gP.includes(PP) ? gP.filter((JP => JP !== PP)) : [...gP, PP])
-              }(PP)
-            },
-            children: GP(oR[PP])
-          }, PP))), cP > 0 && (0, pP.jsx)("span", {
-            className: "StudioReplaysQuota",
-            children: GP("studio:replaysQuota", {
-              count: cP
-            })
-          })]
-        }), (0, pP.jsxs)("div", {
-          className: "StudioReplaysBody",
-          children: [(0, pP.jsxs)("div", {
-            className: "StudioReplaysList",
-            children: [0 === yP.length && (0, pP.jsxs)("div", {
-              className: "StudioReplaysListEmpty",
-              children: [GP("studio:replaysNoMatch"), (0, pP.jsx)(iP.O, {
-                onClick: () => {
-                  oP([], !0)
-                },
-                children: GP("studio:replaysClearFilters")
-              })]
-            }), zP.map((PP => (0, pP.jsx)(cR, {
-              item: PP,
-              selected: PP.recordingId === xP,
-              onSelect: () => {
-                XP(PP.recordingId)
-              }
-            }, PP.recordingId)))]
-          }), null !== xP && (0, pP.jsxs)("div", {
-            ref: DP,
-            className: sP()("StudioReplayViewer", {
-              StudioReplayViewerWaiting: kP
-            }),
-            children: [!kP && (0, pP.jsx)(WR, {
-              gameAnalyticsId: fP,
-              recordingId: xP,
-              userContext: SP,
-              autoPlay: ZP
-            }, xP), kP && (0, pP.jsx)(mR, {
-              onPlay: () => {
-                XP(xP)
-              }
-            })]
-          })]
-        })]
-      })
+    }
+    ht.d(pt, {
+      d: () => Lt
+    })
+  },
+  45211: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Lt
+    });
+    class Lt {
+      constructor(tt, pt) {
+        this._webGL = {
+          load: tt,
+          loaded: !1,
+          loadPromise: null
+        }, this._webGPU = {
+          load: pt,
+          loaded: !1,
+          loadPromise: null
+        }
+      }
+      getLoadCallback(tt) {
+        const pt = 1 === tt ? this._webGPU : this._webGL;
+        return pt.loaded ? void 0 : async () => {
+          await this._loadAsync(pt)
+        }
+      }
+      async _loadAsync(tt) {
+        if (tt.loaded) return;
+        let pt = tt.loadPromise;
+        const ht = null === pt;
+        ht && (pt = Promise.all(tt.load()), tt.loadPromise = pt);
+        let Lt = !1;
+        try {
+          await pt, Lt = !0
+        } finally {
+          ht && this._completeLoad(tt, Lt)
+        }
+      }
+      _completeLoad(tt, pt) {
+        tt.loaded = pt, tt.loadPromise = null
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

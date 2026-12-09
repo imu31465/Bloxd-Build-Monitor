@@ -1,11 +1,11 @@
 export const id = 95;
 export const ids = [95];
 export const modules = {
-  37130: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  37459: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Lt
     });
-    const AP = {
+    const Lt = {
       "AK-47": {
         gunType: "semi_automatic",
         scopeType: "none",
@@ -524,8 +524,8 @@ export const modules = {
         aimZoomFactor: 2.8
       }
     };
-    for (const fP of Object.values(AP)) fP.msPerRound = 60 / fP.fireRate * 1e3, fP.msPerRoundTouchScreen = void 0 !== fP.fireRateWithHeldTouch ? 60 / fP.fireRateWithHeldTouch * 1e3 : fP.msPerRound, fP.cadenceMs ??= fP.msPerRound, fP.altYVelocityInaccuracy ??= fP.yVelocityInaccuracy, fP.altInaccuracyFromJump ??= fP.inaccuracyFromJump
+    for (const Rt of Object.values(Lt)) Rt.msPerRound = 60 / Rt.fireRate * 1e3, Rt.msPerRoundTouchScreen = void 0 !== Rt.fireRateWithHeldTouch ? 60 / Rt.fireRateWithHeldTouch * 1e3 : Rt.msPerRound, Rt.cadenceMs ??= Rt.msPerRound, Rt.altYVelocityInaccuracy ??= Rt.yVelocityInaccuracy, Rt.altInaccuracyFromJump ??= Rt.inaccuracyFromJump
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

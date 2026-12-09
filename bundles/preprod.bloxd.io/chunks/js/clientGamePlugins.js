@@ -1,87 +1,87 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  41995: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => jP,
-      c: () => AP,
-      g: () => IP,
-      j: () => fP,
-      n: () => SP,
-      p: () => GP,
-      q: () => lP,
-      u: () => wP,
-      x: () => sP
+  42263: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Tt,
+      d: () => Lt,
+      e: () => kt,
+      g: () => Rt,
+      h: () => bt,
+      i: () => Ut,
+      j: () => Gt,
+      n: () => et,
+      p: () => At
     });
-    const AP = 1.001,
-      fP = .501,
-      sP = .025,
-      SP = .75,
-      GP = .375,
-      lP = 1 - (1 - SP) / (1 - GP);
+    const Lt = 1.001,
+      Rt = .501,
+      At = .025,
+      bt = .75,
+      Ut = .375,
+      Gt = 1 - (1 - bt) / (1 - Ut);
 
-    function wP(PP) {
-      return PP * (1 - GP) / (1 - GP * PP)
+    function et(tt) {
+      return tt * (1 - Ut) / (1 - Ut * tt)
     }
-    const IP = .08,
-      gP = 4;
+    const kt = .08,
+      mt = 4;
 
-    function jP() {
-      const PP = fP,
-        JP = sP,
-        RP = PP - JP / 2,
-        AP = (2 * PP - 2 * JP) / (2 * gP - 1),
-        SP = [];
-      for (const fP of [-RP, RP])
-        for (const sP of [-RP, RP])
-          for (let RP = 0; RP < gP; RP++) {
-            const GP = -PP + JP + AP * (2 * RP + .5);
-            SP.push([AP, JP, JP, GP, fP, sP]), SP.push([JP, AP, JP, fP, GP, sP]), SP.push([JP, JP, AP, fP, sP, GP])
+    function Tt() {
+      const tt = Rt,
+        pt = At,
+        ht = tt - pt / 2,
+        Lt = (2 * tt - 2 * pt) / (2 * mt - 1),
+        bt = [];
+      for (const Rt of [-ht, ht])
+        for (const At of [-ht, ht])
+          for (let ht = 0; ht < mt; ht++) {
+            const Ut = -tt + pt + Lt * (2 * ht + .5);
+            bt.push([Lt, pt, pt, Ut, Rt, At]), bt.push([pt, Lt, pt, Rt, Ut, At]), bt.push([pt, pt, Lt, Rt, At, Ut])
           }
-      for (const fP of [-RP, RP])
-        for (const PP of [-RP, RP])
-          for (const AP of [-RP, RP]) SP.push([JP, JP, JP, fP, PP, AP]);
-      return SP
+      for (const Rt of [-ht, ht])
+        for (const tt of [-ht, ht])
+          for (const Lt of [-ht, ht]) bt.push([pt, pt, pt, Rt, tt, Lt]);
+      return bt
     }
   },
-  43232: (PP, JP, RP) => {
-    function AP(PP) {
-      return void 0 === PP ? void 0 : [PP[0], PP[1], PP[2]]
+  43523: (tt, pt, ht) => {
+    function Lt(tt) {
+      return void 0 === tt ? void 0 : [tt[0], tt[1], tt[2]]
     }
 
-    function fP(PP) {
-      const JP = PP.particles;
+    function Rt(tt) {
+      const pt = tt.particles;
       return {
         opts: {
-          texture: JP.texture,
-          capacity: JP.capacity,
-          minLifeTime: JP.minLifeTime,
-          maxLifeTime: JP.maxLifeTime,
-          minSize: JP.minSize,
-          maxSize: JP.maxSize,
-          minEmitPower: JP.minEmitPower,
-          maxEmitPower: JP.maxEmitPower,
-          emitRate: JP.emitRate,
-          gravity: AP(JP.gravity),
-          dir1: AP(JP.dir1),
-          dir2: AP(JP.dir2),
-          colorGradients: JP.colorGradients,
-          blendMode: JP.blendMode
+          texture: pt.texture,
+          capacity: pt.capacity,
+          minLifeTime: pt.minLifeTime,
+          maxLifeTime: pt.maxLifeTime,
+          minSize: pt.minSize,
+          maxSize: pt.maxSize,
+          minEmitPower: pt.minEmitPower,
+          maxEmitPower: pt.maxEmitPower,
+          emitRate: pt.emitRate,
+          gravity: Lt(pt.gravity),
+          dir1: Lt(pt.dir1),
+          dir2: Lt(pt.dir2),
+          colorGradients: pt.colorGradients,
+          blendMode: pt.blendMode
         },
-        half: [JP.width / 2, JP.height / 2, JP.depth / 2]
+        half: [pt.width / 2, pt.height / 2, pt.depth / 2]
       }
     }
-    RP.d(JP, {
-      e: () => fP
+    ht.d(pt, {
+      c: () => Rt
     })
   },
-  43223: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP,
-      h: () => AP
+  43514: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Rt,
+      g: () => Lt
     });
-    const AP = 130,
-      fP = {
+    const Lt = 130,
+      Rt = {
         hat: {
           hat_0_0: 141,
           hat_0_1: 141,
@@ -236,440 +236,440 @@ export const modules = {
         }
       }
   },
-  41167: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => sP,
-      f: () => wP,
-      h: () => lP,
-      l: () => SP
+  41419: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At,
+      d: () => et,
+      h: () => Gt,
+      j: () => bt
     });
-    var AP = RP(151);
-    const fP = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
-      sP = "PetRoot";
-    let SP = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      GP = fP;
+    var Lt = ht(131);
+    const Rt = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
+      At = "PetRoot";
+    let bt = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      Ut = Rt;
     new Map, new Map, new Map;
 
-    function lP(PP) {
-      var JP;
-      return null !== (JP = (0, AP.b)(SP, PP)) && void 0 !== JP ? JP : null
+    function Gt(tt) {
+      var pt;
+      return null !== (pt = (0, Lt.b)(bt, tt)) && void 0 !== pt ? pt : null
     }
 
-    function wP(PP) {
-      var JP;
-      return null !== (JP = (0, AP.b)(GP, PP)) && void 0 !== JP ? JP : null
+    function et(tt) {
+      var pt;
+      return null !== (pt = (0, Lt.b)(Ut, tt)) && void 0 !== pt ? pt : null
     }
   },
-  43220: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => GP,
-      g: () => wP,
-      h: () => lP,
-      i: () => gP
+  43507: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Ut,
+      f: () => et,
+      i: () => Gt,
+      m: () => mt
     });
-    var AP = RP(151),
-      fP = RP(2951),
-      sP = RP(43223);
-    const SP = ["hat", "head"];
-    class GP {
+    var Lt = ht(131),
+      Rt = ht(2945),
+      At = ht(43514);
+    const bt = ["hat", "head"];
+    class Ut {
       constructor() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = PP, this.pose = {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = tt, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.Yp = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.sK = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(PP) {
-        var JP;
+      step(tt) {
+        var pt;
         const {
-          feet: RP,
-          heading: AP,
-          tuning: fP
-        } = PP, sP = Math.min(Math.max(PP.dt, 0), .1), {
-          pose: SP,
-          Yp: GP,
-          target: wP
+          feet: ht,
+          heading: Lt,
+          tuning: Rt
+        } = tt, At = Math.min(Math.max(tt.dt, 0), .1), {
+          pose: bt,
+          sK: Ut,
+          target: et
         } = this;
-        if (this.started && sP > 0) {
-          const PP = Math.hypot(RP[0] - this.lastFeet[0], RP[1] - this.lastFeet[1], RP[2] - this.lastFeet[2]);
-          this.speed += (PP / sP - this.speed) * Math.min(sP / .15, 1)
+        if (this.started && At > 0) {
+          const tt = Math.hypot(ht[0] - this.lastFeet[0], ht[1] - this.lastFeet[1], ht[2] - this.lastFeet[2]);
+          this.speed += (tt / At - this.speed) * Math.min(At / .15, 1)
         }
-        this.lastFeet[0] = RP[0], this.lastFeet[1] = RP[1], this.lastFeet[2] = RP[2];
-        const IP = this.speed > .3;
-        this.stillS = IP ? 0 : this.stillS + sP;
-        const jP = this.stillS >= .6 && !this.tricking(fP) ? "perched" : "flying";
-        "flying" === jP && "perched" === SP.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += sP, this.stepTrick(fP, "flying" === jP && IP && this.sinceTakeOffS >= .4, sP), SP.mode = jP, SP.moving = IP;
-        const vP = Math.sin(AP),
-          yP = Math.cos(AP);
-        "perched" === jP ? (gP(wP, RP, fP.perchOffset, vP, yP), wP[1] += PP.headTopY - RP[1]) : (gP(wP, RP, fP.followOffset, vP, yP), wP[1] += lP(fP, PP.timeS));
+        this.lastFeet[0] = ht[0], this.lastFeet[1] = ht[1], this.lastFeet[2] = ht[2];
+        const kt = this.speed > .3;
+        this.stillS = kt ? 0 : this.stillS + At;
+        const Tt = this.stillS >= .6 && !this.tricking(Rt) ? "perched" : "flying";
+        "flying" === Tt && "perched" === bt.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += At, this.stepTrick(Rt, "flying" === Tt && kt && this.sinceTakeOffS >= .4, At), bt.mode = Tt, bt.moving = kt;
+        const Ot = Math.sin(Lt),
+          rt = Math.cos(Lt);
+        "perched" === Tt ? (mt(et, ht, Rt.perchOffset, Ot, rt), et[1] += tt.headTopY - ht[1]) : (mt(et, ht, Rt.followOffset, Ot, rt), et[1] += Gt(Rt, tt.timeS));
         const {
-          pos: zP
-        } = SP, pP = Math.hypot(wP[0] - zP[0], wP[1] - zP[1], wP[2] - zP[2]);
-        if (!this.started || pP > 8 || "perched" === jP && (this.perchLocked || pP < .05)) this.perchLocked = this.started && "perched" === jP, zP[0] = wP[0], zP[1] = wP[1], zP[2] = wP[2], GP[0] = GP[1] = GP[2] = 0;
+          pos: ft
+        } = bt, Kt = Math.hypot(et[0] - ft[0], et[1] - ft[1], et[2] - ft[2]);
+        if (!this.started || Kt > 8 || "perched" === Tt && (this.perchLocked || Kt < .05)) this.perchLocked = this.started && "perched" === Tt, ft[0] = et[0], ft[1] = et[1], ft[2] = et[2], Ut[0] = Ut[1] = Ut[2] = 0;
         else {
-          const PP = fP.followStiffness;
-          for (let JP = 0; JP < 3; JP++) GP[JP] += (PP * PP * (wP[JP] - zP[JP]) - 2 * PP * GP[JP]) * sP, zP[JP] += GP[JP] * sP
+          const tt = Rt.followStiffness;
+          for (let pt = 0; pt < 3; pt++) Ut[pt] += (tt * tt * (et[pt] - ft[pt]) - 2 * tt * Ut[pt]) * At, ft[pt] += Ut[pt] * At
         }
-        const xP = AP + fP.yawOffset;
-        var LP;
-        return this.started ? SP.yaw += ((LP = xP - SP.yaw) - 2 * Math.PI * Math.round(LP / (2 * Math.PI))) * Math.min(8 * sP, 1) : SP.yaw = xP, this.started = !0, SP.seated = "perched" === jP && this.perchLocked, SP.clip = null === (JP = fP.clips) || void 0 === JP ? void 0 : JP[this.xP(jP, fP)], SP
+        const it = Lt + Rt.yawOffset;
+        var qt;
+        return this.started ? bt.yaw += ((qt = it - bt.yaw) - 2 * Math.PI * Math.round(qt / (2 * Math.PI))) * Math.min(8 * At, 1) : bt.yaw = it, this.started = !0, bt.seated = "perched" === Tt && this.perchLocked, bt.clip = null === (pt = Rt.clips) || void 0 === pt ? void 0 : pt[this.zh(Tt, Rt)], bt
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(PP) {
-        return void 0 !== PP.trick && this.trickS < PP.trick.lengthS
+      tricking(tt) {
+        return void 0 !== tt.trick && this.trickS < tt.trick.lengthS
       }
-      stepTrick(PP, JP, RP) {
-        var AP;
-        this.trickS += RP;
+      stepTrick(tt, pt, ht) {
+        var Lt;
+        this.trickS += ht;
         const {
-          trick: fP
-        } = PP;
-        fP && void 0 !== (null === (AP = PP.clips) || void 0 === AP ? void 0 : AP.trick) && JP && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(fP)), this.untilTrickS -= RP, this.untilTrickS <= 0 && !this.tricking(PP) && (this.trickS = 0, this.untilTrickS = this.trickGap(fP)))
+          trick: Rt
+        } = tt;
+        Rt && void 0 !== (null === (Lt = tt.clips) || void 0 === Lt ? void 0 : Lt.trick) && pt && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Rt)), this.untilTrickS -= ht, this.untilTrickS <= 0 && !this.tricking(tt) && (this.trickS = 0, this.untilTrickS = this.trickGap(Rt)))
       }
-      trickGap(PP) {
+      trickGap(tt) {
         let {
-          minGapS: JP,
-          maxGapS: RP
-        } = PP;
-        return JP + (RP - JP) * this.random()
+          minGapS: pt,
+          maxGapS: ht
+        } = tt;
+        return pt + (ht - pt) * this.random()
       }
-      xP(PP, JP) {
-        return "perched" === PP ? this.perchLocked ? "perch" : "land" : this.tricking(JP) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      zh(tt, pt) {
+        return "perched" === tt ? this.perchLocked ? "perch" : "land" : this.tricking(pt) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function lP(PP, JP) {
-      return PP.bobAmplitude * Math.sin(2 * Math.PI * PP.bobHz * JP)
+    function Gt(tt, pt) {
+      return tt.bobAmplitude * Math.sin(2 * Math.PI * tt.bobHz * pt)
     }
 
-    function wP(PP, JP) {
-      let RP = sP.h;
-      for (const GP of SP) {
-        const SP = PP[GP];
-        if (void 0 === SP) continue;
-        const lP = (0, AP.b)(sP.e[GP], SP);
-        void 0 !== lP && lP > RP && !IP((0, AP.b)(fP.f[GP], SP), JP) && (RP = lP)
+    function et(tt, pt) {
+      let ht = At.g;
+      for (const Ut of bt) {
+        const bt = tt[Ut];
+        if (void 0 === bt) continue;
+        const Gt = (0, Lt.b)(At.c[Ut], bt);
+        void 0 !== Gt && Gt > ht && !kt((0, Lt.b)(Rt.d[Ut], bt), pt) && (ht = Gt)
       }
-      return (RP - sP.h) / 64
+      return (ht - At.g) / 64
     }
 
-    function IP(PP, JP) {
-      var RP;
-      const AP = null !== (RP = null === PP || void 0 === PP ? void 0 : PP.attachments) && void 0 !== RP ? RP : [];
-      return AP.length > 0 && AP.every((PP => {
-        var RP, AP;
-        return null !== (RP = null === (AP = PP.hideOnArmourPartsEquip) || void 0 === AP ? void 0 : AP.some(JP)) && void 0 !== RP && RP
+    function kt(tt, pt) {
+      var ht;
+      const Lt = null !== (ht = null === tt || void 0 === tt ? void 0 : tt.attachments) && void 0 !== ht ? ht : [];
+      return Lt.length > 0 && Lt.every((tt => {
+        var ht, Lt;
+        return null !== (ht = null === (Lt = tt.hideOnArmourPartsEquip) || void 0 === Lt ? void 0 : Lt.some(pt)) && void 0 !== ht && ht
       }))
     }
 
-    function gP(PP, JP, RP, AP, fP) {
-      const [sP, SP, GP] = RP;
-      PP[0] = JP[0] + sP * fP + GP * AP, PP[1] = JP[1] + SP, PP[2] = JP[2] - sP * AP + GP * fP
+    function mt(tt, pt, ht, Lt, Rt) {
+      const [At, bt, Ut] = ht;
+      tt[0] = pt[0] + At * Rt + Ut * Lt, tt[1] = pt[1] + bt, tt[2] = pt[2] - At * Lt + Ut * Rt
     }
   },
-  6908: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => oP,
-      i: () => XP
+  7193: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => ut,
+      e: () => Wt
     });
-    var AP = RP(6917),
-      fP = RP(445);
-    const sP = 120,
-      SP = 260,
-      GP = 1.15,
-      lP = 1.2,
-      wP = 2,
-      IP = 1.08,
-      gP = .8,
-      jP = .95,
-      vP = 8,
-      yP = "[\"')\\]\u300d\u300f\uff09]*",
-      zP = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${yP}$`),
-      pP = new RegExp(`[?\uff1f]${yP}$`),
-      xP = new RegExp(`[!\uff01]${yP}$`),
-      LP = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      HP = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      ZP = new RegExp(`[${HP}]`),
-      nP = new RegExp(`[${HP}]|[^${HP}]+`, "g"),
-      DP = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var Lt = ht(7195),
+      Rt = ht(424);
+    const At = 120,
+      bt = 260,
+      Ut = 1.15,
+      Gt = 1.2,
+      et = 2,
+      kt = 1.08,
+      mt = .8,
+      Tt = .95,
+      Ot = 8,
+      rt = "[\"')\\]\u300d\u300f\uff09]*",
+      ft = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${rt}$`),
+      Kt = new RegExp(`[?\uff1f]${rt}$`),
+      it = new RegExp(`[!\uff01]${rt}$`),
+      qt = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      ot = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      It = new RegExp(`[${ot}]`),
+      Qt = new RegExp(`[${ot}]|[^${ot}]+`, "g"),
+      Yt = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function TP(PP) {
-      let JP = 2166136261;
-      for (let RP = 0; RP < PP.length; RP++) JP ^= PP.charCodeAt(RP), JP = Math.imul(JP, 16777619);
-      return (JP >>> 0) / 4294967295 * 2 - 1
+    function Bt(tt) {
+      let pt = 2166136261;
+      for (let ht = 0; ht < tt.length; ht++) pt ^= tt.charCodeAt(ht), pt = Math.imul(pt, 16777619);
+      return (pt >>> 0) / 4294967295 * 2 - 1
     }
 
-    function hP(PP) {
-      var JP;
-      if (ZP.test(PP)) return 1;
-      const RP = PP.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        AP = RP.replace(/[^0-9]/g, "");
-      if (AP.length > 0 && !/\p{L}/u.test(RP)) return Math.min(AP.length, 4);
-      const fP = null !== (JP = RP.match(DP)) && void 0 !== JP ? JP : [];
-      if (0 === fP.length) {
-        var sP, SP;
-        const PP = null !== (sP = null === (SP = RP.match(/\p{L}/gu)) || void 0 === SP ? void 0 : SP.length) && void 0 !== sP ? sP : 0;
-        return 0 === PP ? 0 : Math.min(Math.max(1, Math.round(PP / 2.5)), vP)
+    function Dt(tt) {
+      var pt;
+      if (It.test(tt)) return 1;
+      const ht = tt.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        Lt = ht.replace(/[^0-9]/g, "");
+      if (Lt.length > 0 && !/\p{L}/u.test(ht)) return Math.min(Lt.length, 4);
+      const Rt = null !== (pt = ht.match(Yt)) && void 0 !== pt ? pt : [];
+      if (0 === Rt.length) {
+        var At, bt;
+        const tt = null !== (At = null === (bt = ht.match(/\p{L}/gu)) || void 0 === bt ? void 0 : bt.length) && void 0 !== At ? At : 0;
+        return 0 === tt ? 0 : Math.min(Math.max(1, Math.round(tt / 2.5)), Ot)
       }
-      const GP = RP.replace(/[^\p{L}]/gu, ""),
-        lP = fP.length > 1 && "e" === fP.at(-1) && GP.endsWith("e") && !GP.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(PP.replace(/[^\p{L}]/gu, ""));
-      return Math.min(fP.length - (lP ? 1 : 0), vP)
+      const Ut = ht.replace(/[^\p{L}]/gu, ""),
+        Gt = Rt.length > 1 && "e" === Rt.at(-1) && Ut.endsWith("e") && !Ut.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(tt.replace(/[^\p{L}]/gu, ""));
+      return Math.min(Rt.length - (Gt ? 1 : 0), Ot)
     }
 
-    function aP(PP) {
-      return PP.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function Mt(tt) {
+      return tt.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function YP(PP) {
-      const JP = PP.replace(/[^\p{L}]/gu, "");
-      return JP.length >= 2 && JP === JP.toUpperCase() && JP !== JP.toLowerCase()
+    function Ct(tt) {
+      const pt = tt.replace(/[^\p{L}]/gu, "");
+      return pt.length >= 2 && pt === pt.toUpperCase() && pt !== pt.toLowerCase()
     }
 
-    function iP(PP, JP) {
-      var RP;
-      const vP = JP && (0, AP.i)(JP),
-        yP = null !== (RP = null === vP || void 0 === vP ? void 0 : vP.syllableMs) && void 0 !== RP ? RP : AP.c,
-        HP = function(PP) {
-          const JP = [];
-          for (const AP of (0, fP.nc)(PP))
-            if ("string" === typeof AP)
-              for (const PP of AP.split(/(\s+)/)) {
-                if ("" === PP) continue;
-                if (/^\s+$/.test(PP)) {
-                  JP.push({
+    function jt(tt, pt) {
+      var ht;
+      const Ot = pt && (0, Lt.l)(pt),
+        rt = null !== (ht = null === Ot || void 0 === Ot ? void 0 : Ot.syllableMs) && void 0 !== ht ? ht : Lt.d,
+        ot = function(tt) {
+          const pt = [];
+          for (const Lt of (0, Rt.mc)(tt))
+            if ("string" === typeof Lt)
+              for (const tt of Lt.split(/(\s+)/)) {
+                if ("" === tt) continue;
+                if (/^\s+$/.test(tt)) {
+                  pt.push({
                     kind: "space",
-                    text: PP
+                    text: tt
                   });
                   continue
                 }
-                if (!ZP.test(PP)) {
-                  JP.push({
+                if (!It.test(tt)) {
+                  pt.push({
                     kind: "word",
-                    text: PP,
+                    text: tt,
                     delayMs: 0
                   });
                   continue
                 }
-                let AP = !0;
-                for (const fP of null !== (RP = PP.match(nP)) && void 0 !== RP ? RP : []) {
-                  var RP;
-                  const PP = JP.at(-1);
-                  AP || "word" !== (null === PP || void 0 === PP ? void 0 : PP.kind) || ZP.test(fP) || /[\p{L}\p{N}]/u.test(fP) ? (AP || JP.push({
+                let Lt = !0;
+                for (const Rt of null !== (ht = tt.match(Qt)) && void 0 !== ht ? ht : []) {
+                  var ht;
+                  const tt = pt.at(-1);
+                  Lt || "word" !== (null === tt || void 0 === tt ? void 0 : tt.kind) || It.test(Rt) || /[\p{L}\p{N}]/u.test(Rt) ? (Lt || pt.push({
                     kind: "space",
                     text: "\u200b"
-                  }), JP.push({
+                  }), pt.push({
                     kind: "word",
-                    text: fP,
+                    text: Rt,
                     delayMs: 0
-                  }), AP = !1) : PP.text += fP
+                  }), Lt = !1) : tt.text += Rt
                 }
-              } else JP.push({
+              } else pt.push({
                 kind: "icon",
-                text: AP.icon,
+                text: Lt.icon,
                 delayMs: 0
               });
-          return JP
-        }(PP),
-        DP = [];
-      let iP = [];
-      for (const AP of HP) "space" !== AP.kind && (iP.push(AP), zP.test(AP.text) && (DP.push(iP), iP = []));
-      DP.push(iP);
-      const WP = [];
-      let mP = 0;
-      for (const AP of DP) {
-        var OP, rP;
-        const PP = null !== (OP = null === (rP = AP.at(-1)) || void 0 === rP ? void 0 : rP.text) && void 0 !== OP ? OP : "",
-          JP = pP.test(PP),
-          RP = xP.test(PP),
-          fP = AP.map((PP => "word" === PP.kind ? hP(PP.text) : 1)),
-          HP = fP.findLastIndex((PP => PP > 0));
-        for (const [pP, xP] of AP.entries()) {
-          const PP = "word" === xP.kind,
-            AP = fP[pP];
-          xP.delayMs = mP;
-          for (let fP = 0; vP && fP < AP; fP++) {
+          return pt
+        }(tt),
+        Yt = [];
+      let jt = [];
+      for (const Lt of ot) "space" !== Lt.kind && (jt.push(Lt), ft.test(Lt.text) && (Yt.push(jt), jt = []));
+      Yt.push(jt);
+      const lt = [];
+      let Xt = 0;
+      for (const Lt of Yt) {
+        var st, dt;
+        const tt = null !== (st = null === (dt = Lt.at(-1)) || void 0 === dt ? void 0 : dt.text) && void 0 !== st ? st : "",
+          pt = Kt.test(tt),
+          ht = it.test(tt),
+          Rt = Lt.map((tt => "word" === tt.kind ? Dt(tt.text) : 1)),
+          ot = Rt.findLastIndex((tt => tt > 0));
+        for (const [Kt, it] of Lt.entries()) {
+          const tt = "word" === it.kind,
+            Lt = Rt[Kt];
+          it.delayMs = Xt;
+          for (let Rt = 0; Ot && Rt < Lt; Rt++) {
             const {
-              intonation: sP
-            } = vP;
-            let SP = HP > 0 ? -sP.declineSemitones * (pP / HP) : 0;
-            SP += TP(`${aP(xP.text)}|${fP}`) * sP.variationSemitones;
-            const zP = Math.min(1, sP.variationSemitones);
-            let LP = vP.glideSemitones,
-              ZP = 1;
-            RP && (SP += sP.exclaimLiftSemitones, ZP *= GP), JP && pP === HP && (SP += sP.questionRiseSemitones * (AP > 1 ? .5 + .5 * fP / (AP - 1) : 1), fP === AP - 1 && (LP = Math.abs(LP) + sP.questionRiseSemitones / 2)), PP && YP(xP.text) && (SP += wP * zP, ZP *= lP), AP > 1 && 0 === fP && (SP += gP * zP, ZP *= IP), WP.push({
-              atMs: mP + fP * yP,
-              semitones: SP,
-              glideSemitones: LP,
-              durationMs: fP < AP - 1 ? Math.min(vP.durationMs, yP * jP) : vP.durationMs,
-              level: ZP
+              intonation: At
+            } = Ot;
+            let bt = ot > 0 ? -At.declineSemitones * (Kt / ot) : 0;
+            bt += Bt(`${Mt(it.text)}|${Rt}`) * At.variationSemitones;
+            const ft = Math.min(1, At.variationSemitones);
+            let qt = Ot.glideSemitones,
+              It = 1;
+            ht && (bt += At.exclaimLiftSemitones, It *= Ut), pt && Kt === ot && (bt += At.questionRiseSemitones * (Lt > 1 ? .5 + .5 * Rt / (Lt - 1) : 1), Rt === Lt - 1 && (qt = Math.abs(qt) + At.questionRiseSemitones / 2)), tt && Ct(it.text) && (bt += et * ft, It *= Gt), Lt > 1 && 0 === Rt && (bt += mt * ft, It *= kt), lt.push({
+              atMs: Xt + Rt * rt,
+              semitones: bt,
+              glideSemitones: qt,
+              durationMs: Rt < Lt - 1 ? Math.min(Ot.durationMs, rt * Tt) : Ot.durationMs,
+              level: It
             })
           }
-          mP += AP * yP + (zP.test(xP.text) ? SP : LP.test(xP.text) ? sP : 0)
+          Xt += Lt * rt + (ft.test(it.text) ? bt : qt.test(it.text) ? At : 0)
         }
       }
       return {
-        pieces: HP.map((PP => "space" === PP.kind ? PP : "icon" === PP.kind ? {
+        pieces: ot.map((tt => "space" === tt.kind ? tt : "icon" === tt.kind ? {
           kind: "icon",
-          icon: PP.text,
-          delayMs: PP.delayMs
+          icon: tt.text,
+          delayMs: tt.delayMs
         } : {
           kind: "word",
-          text: PP.text,
-          delayMs: PP.delayMs
+          text: tt.text,
+          delayMs: tt.delayMs
         })),
-        blips: WP
+        blips: lt
       }
     }
-    var WP = RP(1442),
-      mP = RP(1486),
-      OP = RP(2412);
+    var lt = ht(1418),
+      Xt = ht(1460),
+      st = ht(2395);
 
-    function rP(PP) {
-      if ("string" === typeof PP) return PP;
-      const JP = mP.g.get().getCurrentLanguageCode();
-      return (0, WP.t)(JP, PP.translationKey, (0, WP.q)(PP.params, OP.b.shown))
+    function dt(tt) {
+      if ("string" === typeof tt) return tt;
+      const pt = Xt.f.get().getCurrentLanguageCode();
+      return (0, lt.r)(pt, tt.translationKey, (0, lt.q)(tt.params, st.e.shown))
     }
 
-    function XP(PP) {
-      const JP = void 0 === PP.voice ? null : (0, AP.l)(PP.voice),
-        RP = JP && (0, AP.i)(JP);
+    function Wt(tt) {
+      const pt = void 0 === tt.voice ? null : (0, Lt.n)(tt.voice),
+        ht = pt && (0, Lt.l)(pt);
       return {
-        plan: iP(rP(PP.line), RP),
-        synth: RP
+        plan: jt(dt(tt.line), ht),
+        synth: ht
       }
     }
 
-    function oP(PP) {
-      const JP = [];
-      let RP = [];
-      for (const [fP, sP] of PP.entries()) {
-        var AP;
-        "space" === sP.kind && (" " !== sP.text || "icon" !== (null === (AP = PP[fP + 1]) || void 0 === AP ? void 0 : AP.kind)) ? (RP.length > 0 && JP.push(RP), JP.push([sP]), RP = []) : RP.push(sP)
+    function ut(tt) {
+      const pt = [];
+      let ht = [];
+      for (const [Rt, At] of tt.entries()) {
+        var Lt;
+        "space" === At.kind && (" " !== At.text || "icon" !== (null === (Lt = tt[Rt + 1]) || void 0 === Lt ? void 0 : Lt.kind)) ? (ht.length > 0 && pt.push(ht), pt.push([At]), ht = []) : ht.push(At)
       }
-      return RP.length > 0 && JP.push(RP), JP
+      return ht.length > 0 && pt.push(ht), pt
     }
   },
-  6919: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => IP,
-      f: () => gP
+  7197: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => kt,
+      d: () => mt
     });
-    var AP = RP(6921),
-      fP = RP(16);
-    const sP = .25,
-      SP = .85,
-      GP = .02,
-      lP = .01;
+    var Lt = ht(7199),
+      Rt = ht(22);
+    const At = .25,
+      bt = .85,
+      Ut = .02,
+      Gt = .01;
 
-    function wP(PP, JP, RP, AP, fP, sP, GP) {
+    function et(tt, pt, ht, Lt, Rt, At, Ut) {
       const {
-        waveform: lP,
-        pitchHz: wP,
-        attackMs: IP,
-        releaseMs: gP,
-        lowpassHz: jP
-      } = RP, vP = fP + AP.durationMs / 1e3, yP = wP * 2 ** (AP.semitones / 12), zP = PP.createOscillator();
-      zP.type = lP, zP.frequency.setValueAtTime(yP, fP), zP.frequency.exponentialRampToValueAtTime(yP * 2 ** (AP.glideSemitones / 12), vP);
-      const pP = fP + Math.min(IP, AP.durationMs) / 1e3,
-        xP = PP.createGain();
-      xP.gain.setValueAtTime(0, fP), xP.gain.linearRampToValueAtTime(sP, pP), xP.gain.linearRampToValueAtTime(sP * SP, Math.max(pP, vP - gP / 1e3)), xP.gain.linearRampToValueAtTime(0, vP);
-      const LP = [zP];
-      if (null !== jP) {
-        const JP = PP.createBiquadFilter();
-        JP.type = "lowpass", JP.frequency.value = jP, LP.push(JP)
+        waveform: Gt,
+        pitchHz: et,
+        attackMs: kt,
+        releaseMs: mt,
+        lowpassHz: Tt
+      } = ht, Ot = Rt + Lt.durationMs / 1e3, rt = et * 2 ** (Lt.semitones / 12), ft = tt.createOscillator();
+      ft.type = Gt, ft.frequency.setValueAtTime(rt, Rt), ft.frequency.exponentialRampToValueAtTime(rt * 2 ** (Lt.glideSemitones / 12), Ot);
+      const Kt = Rt + Math.min(kt, Lt.durationMs) / 1e3,
+        it = tt.createGain();
+      it.gain.setValueAtTime(0, Rt), it.gain.linearRampToValueAtTime(At, Kt), it.gain.linearRampToValueAtTime(At * bt, Math.max(Kt, Ot - mt / 1e3)), it.gain.linearRampToValueAtTime(0, Ot);
+      const qt = [ft];
+      if (null !== Tt) {
+        const pt = tt.createBiquadFilter();
+        pt.type = "lowpass", pt.frequency.value = Tt, qt.push(pt)
       }
-      LP.push(xP, JP);
-      for (let SP = 1; SP < LP.length; SP++) LP[SP - 1].connect(LP[SP]);
-      return zP.onended = () => {
-        for (const PP of LP.slice(0, -1)) PP.disconnect();
-        GP()
-      }, zP.start(fP), zP.stop(vP), zP
+      qt.push(it, pt);
+      for (let bt = 1; bt < qt.length; bt++) qt[bt - 1].connect(qt[bt]);
+      return ft.onended = () => {
+        for (const tt of qt.slice(0, -1)) tt.disconnect();
+        Ut()
+      }, ft.start(Rt), ft.stop(Ot), ft
     }
 
-    function IP(PP, JP, RP, AP, fP, SP) {
-      if (0 === AP.length) return SP(), () => {};
-      const IP = sP * RP.volume * fP,
-        gP = PP.createGain();
-      gP.connect(JP);
-      const jP = PP.currentTime + GP,
-        vP = new Set;
-      for (const sP of AP) {
-        const JP = wP(PP, gP, RP, sP, jP + sP.atMs / 1e3, IP * sP.level, (() => {
-          vP.delete(JP), 0 === vP.size && (gP.disconnect(), SP())
+    function kt(tt, pt, ht, Lt, Rt, bt) {
+      if (0 === Lt.length) return bt(), () => {};
+      const kt = At * ht.volume * Rt,
+        mt = tt.createGain();
+      mt.connect(pt);
+      const Tt = tt.currentTime + Ut,
+        Ot = new Set;
+      for (const At of Lt) {
+        const pt = et(tt, mt, ht, At, Tt + At.atMs / 1e3, kt * At.level, (() => {
+          Ot.delete(pt), 0 === Ot.size && (mt.disconnect(), bt())
         }));
-        vP.add(JP)
+        Ot.add(pt)
       }
       return () => {
-        const JP = PP.currentTime;
-        gP.gain.setTargetAtTime(0, JP, lP);
-        for (const PP of vP) try {
-          PP.stop(JP + 5 * lP)
+        const pt = tt.currentTime;
+        mt.gain.setTargetAtTime(0, pt, Gt);
+        for (const tt of Ot) try {
+          tt.stop(pt + 5 * Gt)
         } catch {}
       }
     }
 
-    function gP(PP, JP) {
-      var RP;
-      const sP = AP.Howler.ctx,
-        SP = AP.Howler.masterGain;
-      if (!sP || !SP || !fP.e.get("soundOnFromAd")) return () => {};
-      const GP = AP.Howler;
-      return null === (RP = GP._autoResume) || void 0 === RP || RP.call(GP), IP(sP, SP, PP, JP, fP.e.get("soundVolume"), (() => {
-        var PP;
-        null === (PP = GP._autoSuspend) || void 0 === PP || PP.call(GP)
+    function mt(tt, pt) {
+      var ht;
+      const At = Lt.Howler.ctx,
+        bt = Lt.Howler.masterGain;
+      if (!At || !bt || !Rt.b.get("soundOnFromAd")) return () => {};
+      const Ut = Lt.Howler;
+      return null === (ht = Ut._autoResume) || void 0 === ht || ht.call(Ut), kt(At, bt, tt, pt, Rt.b.get("soundVolume"), (() => {
+        var tt;
+        null === (tt = Ut._autoSuspend) || void 0 === tt || tt.call(Ut)
       }))
     }
   },
-  43216: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      closeClientGame: () => YJ,
-      createDefaultClientPlugins: () => aJ
+  43504: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      closeClientGame: () => jp,
+      createDefaultClientPlugins: () => Cp
     });
-    var AP = RP(457);
+    var Lt = ht(432);
 
-    function fP() {
-      let PP;
+    function Rt() {
+      let tt;
       return {
-        onCreate(JP) {
-          PP = JP
+        onCreate(pt) {
+          tt = pt
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(JP, RP, fP, sP, SP, GP) {
-          var lP, wP;
-          if ("Iron Chest" !== PP.getMetaInfo(SP).rootName) return;
-          if (!PP.hasEffect(JP, "Thief")) return;
-          const IP = PP.getBlockData(RP, fP, sP);
-          return PP.getPlayerDbId(JP) !== (null === IP || void 0 === IP || null === (lP = IP.persisted) || void 0 === lP || null === (wP = lP.shared) || void 0 === wP ? void 0 : wP.ownerDbId) ? (PP.sendMessage(JP, [{
+        onPlayerAttemptAltAction(pt, ht, Rt, At, bt, Ut) {
+          var Gt, et;
+          if ("Iron Chest" !== tt.getMetaInfo(bt).rootName) return;
+          if (!tt.hasEffect(pt, "Thief")) return;
+          const kt = tt.getBlockData(ht, Rt, At);
+          return tt.getPlayerDbId(pt) !== (null === kt || void 0 === kt || null === (Gt = kt.persisted) || void 0 === Gt || null === (et = Gt.shared) || void 0 === et ? void 0 : et.ownerDbId) ? (tt.sendMessage(pt, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: AP.M.redUiText
+              color: Lt.I.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var sP = RP(3587),
-      SP = RP(795);
-    const GP = 8.4,
-      lP = 1e-4,
-      wP = .15,
-      IP = .04,
-      gP = [.12, .04, .12],
-      jP = 26,
-      vP = {
+    var At = ht(3658),
+      bt = ht(752);
+    const Ut = 8.4,
+      Gt = 1e-4,
+      et = .15,
+      kt = .04,
+      mt = [.12, .04, .12],
+      Tt = 26,
+      Ot = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: lP,
-        maxLifeTime: lP,
+        minLifeTime: Gt,
+        maxLifeTime: Gt,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -682,9 +682,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: sP.g.Standard
+        blendMode: At.h.Standard
       },
-      yP = {
+      rt = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -694,7 +694,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: jP,
+        emitRate: Tt,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -708,159 +708,159 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: sP.g.Standard
+        blendMode: At.h.Standard
       },
-      zP = [0, 0, 0],
-      pP = [0, 0, 0];
+      ft = [0, 0, 0],
+      Kt = [0, 0, 0];
 
-    function xP(PP) {
-      const JP = new Map;
-      let RP = null;
+    function it(tt) {
+      const pt = new Map;
+      let ht = null;
 
-      function AP(PP) {
-        var JP, RP;
-        null === (JP = PP.bubbles) || void 0 === JP || JP.stop(), null === (RP = PP.fish) || void 0 === RP || RP.stop()
+      function Lt(tt) {
+        var pt, ht;
+        null === (pt = tt.bubbles) || void 0 === pt || pt.stop(), null === (ht = tt.fish) || void 0 === ht || ht.stop()
       }
 
-      function fP(RP) {
-        if (!RP.readDrawnPosition(PP, pP)) {
-          for (const PP of JP.values()) {
-            var AP;
-            null === (AP = PP.bubbles) || void 0 === AP || AP.setEmitRate(0)
+      function Rt(ht) {
+        if (!ht.readDrawnPosition(tt, Kt)) {
+          for (const tt of pt.values()) {
+            var Lt;
+            null === (Lt = tt.bubbles) || void 0 === Lt || Lt.setEmitRate(0)
           }
           return
         }
-        const fP = performance.now();
-        for (const [PP, SP] of JP) {
-          var sP;
-          if (null === (sP = SP.bubbles) || void 0 === sP || sP.setEmitRate(0), !RP.readDrawnPosition(PP, zP)) continue;
-          if (!((zP[0] - pP[0]) ** 2 + (zP[1] - pP[1]) ** 2 + (zP[2] - pP[2]) ** 2 < 900)) continue;
-          const JP = Math.max(0, SP.biteAt - fP),
-            AP = SP.approachDurationMs > 0 ? Math.min(1, 1 - JP / SP.approachDurationMs) : 1,
-            lP = (SP.approachDurationMs - JP) / 1e3,
-            xP = SP.phase + .25 * Math.sin(1.7 * lP + SP.phase),
-            LP = Math.min(SP.approachDurationMs / 3e3 * 2.8, GP) * (1 - AP) * (1 + .15 * Math.sin(2.1 * lP + SP.phase)),
-            HP = Math.min(1, 4 * (1 - AP)),
-            ZP = (.45 * Math.sin(4.1 * lP + SP.phase) + .18 * Math.sin(9.7 * lP + 2 * SP.phase)) * HP,
-            nP = zP[0] + Math.cos(xP) * LP - Math.sin(xP) * ZP,
-            DP = Math.ceil(SP.surfaceY),
-            TP = zP[2] + Math.sin(xP) * LP + Math.cos(xP) * ZP,
+        const Rt = performance.now();
+        for (const [tt, bt] of pt) {
+          var At;
+          if (null === (At = bt.bubbles) || void 0 === At || At.setEmitRate(0), !ht.readDrawnPosition(tt, ft)) continue;
+          if (!((ft[0] - Kt[0]) ** 2 + (ft[1] - Kt[1]) ** 2 + (ft[2] - Kt[2]) ** 2 < 900)) continue;
+          const pt = Math.max(0, bt.biteAt - Rt),
+            Lt = bt.approachDurationMs > 0 ? Math.min(1, 1 - pt / bt.approachDurationMs) : 1,
+            Gt = (bt.approachDurationMs - pt) / 1e3,
+            it = bt.phase + .25 * Math.sin(1.7 * Gt + bt.phase),
+            qt = Math.min(bt.approachDurationMs / 3e3 * 2.8, Ut) * (1 - Lt) * (1 + .15 * Math.sin(2.1 * Gt + bt.phase)),
+            ot = Math.min(1, 4 * (1 - Lt)),
+            It = (.45 * Math.sin(4.1 * Gt + bt.phase) + .18 * Math.sin(9.7 * Gt + 2 * bt.phase)) * ot,
+            Qt = ft[0] + Math.cos(it) * qt - Math.sin(it) * It,
+            Yt = Math.ceil(bt.surfaceY),
+            Bt = ft[2] + Math.sin(it) * qt + Math.cos(it) * It,
             {
-              fishAt: hP,
-              bubblesAt: aP
-            } = SP;
-          hP[0] = aP[0] = nP, hP[1] = DP + wP, aP[1] = DP + IP, hP[2] = aP[2] = TP, SP.fish ??= RP.createParticles(vP, {
-            pos: hP
-          }), SP.fish.moveTo(hP), SP.fish.emit(1), SP.bubbles ??= RP.createParticles(yP, {
-            pos: aP,
-            half: gP
-          }), SP.bubbles.moveTo(aP), SP.bubbles.setEmitRate(jP + 32 * (.5 + .5 * Math.sin(9 * lP + SP.phase)) ** 4 + 13 * AP)
+              fishAt: Dt,
+              bubblesAt: Mt
+            } = bt;
+          Dt[0] = Mt[0] = Qt, Dt[1] = Yt + et, Mt[1] = Yt + kt, Dt[2] = Mt[2] = Bt, bt.fish ??= ht.createParticles(Ot, {
+            pos: Dt
+          }), bt.fish.moveTo(Dt), bt.fish.emit(1), bt.bubbles ??= ht.createParticles(rt, {
+            pos: Mt,
+            half: mt
+          }), bt.bubbles.moveTo(Mt), bt.bubbles.setEmitRate(Tt + 32 * (.5 + .5 * Math.sin(9 * Gt + bt.phase)) ** 4 + 13 * Lt)
         }
       }
       return {
-        onCreate(PP) {
-          RP = PP
+        onCreate(tt) {
+          ht = tt
         },
         onAfterRender() {
-          RP && fP(RP)
+          ht && Rt(ht)
         },
         onClose() {
-          for (const PP of JP.values()) AP(PP);
-          JP.clear(), RP = null
+          for (const tt of pt.values()) Lt(tt);
+          pt.clear(), ht = null
         },
-        onReceivedMessageFromServer(PP, RP) {
-          if (PP !== SP.x) return;
+        onReceivedMessageFromServer(tt, ht) {
+          if (tt !== bt.C) return;
           const {
-            hookId: fP,
-            waiting: sP
-          } = RP;
-          if (sP) JP.has(fP) || JP.set(fP, {
+            hookId: Rt,
+            waiting: At
+          } = ht;
+          if (At) pt.has(Rt) || pt.set(Rt, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + sP.remainingMs,
-            approachDurationMs: sP.durationMs,
-            surfaceY: sP.surfaceY,
+            biteAt: performance.now() + At.remainingMs,
+            approachDurationMs: At.durationMs,
+            surfaceY: At.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const PP = JP.get(fP);
-            PP && AP(PP), JP.delete(fP)
+            const tt = pt.get(Rt);
+            tt && Lt(tt), pt.delete(Rt)
           }
         }
       }
     }
-    var LP = RP(6919),
-      HP = RP(6908);
+    var qt = ht(7197),
+      ot = ht(7193);
 
-    function ZP(PP) {
-      let JP, RP = null,
-        AP = null;
-      const fP = () => {
-        var PP;
-        null === (PP = AP) || void 0 === PP || PP(), AP = null
+    function It(tt) {
+      let pt, ht = null,
+        Lt = null;
+      const Rt = () => {
+        var tt;
+        null === (tt = Lt) || void 0 === tt || tt(), Lt = null
       };
       return {
-        onCreate(AP) {
-          JP = AP, RP = JP.getClientOption(PP, "dialogue")
+        onCreate(Lt) {
+          pt = Lt, ht = pt.getClientOption(tt, "dialogue")
         },
         onAfterRender() {
-          if (!JP) return;
-          const sP = JP.getClientOption(PP, "dialogue");
-          if (sP === RP) return;
-          if (RP = sP, fP(), !sP || !1 === sP.animateIn) return;
+          if (!pt) return;
+          const At = pt.getClientOption(tt, "dialogue");
+          if (At === ht) return;
+          if (ht = At, Rt(), !At || !1 === At.animateIn) return;
           const {
-            plan: SP,
-            synth: GP
-          } = (0, HP.i)(sP);
-          GP && (AP = (0, LP.f)(GP, SP.blips))
+            plan: bt,
+            synth: Ut
+          } = (0, ot.e)(At);
+          Ut && (Lt = (0, qt.d)(Ut, bt.blips))
         },
-        onClose: fP
+        onClose: Rt
       }
     }
-    var nP = RP(42490);
-    const DP = [
+    var Qt = ht(42776);
+    const Yt = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      TP = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      hP = [0, 1, 2, 0, 2, 3];
+      Bt = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      Dt = [0, 1, 2, 0, 2, 3];
 
-    function aP(PP, JP, RP) {
-      var AP;
-      let [fP, sP, SP] = JP;
-      if (PP.hasPackModel("Furnace")) return null;
-      const GP = ((null !== (AP = PP.getMetaInfo(RP).rot) && void 0 !== AP ? AP : 1) - 1) * Math.PI / 2,
-        lP = Math.PI + GP,
-        wP = Math.cos(lP),
-        IP = Math.sin(lP),
-        gP = [];
-      for (const [yP, zP] of DP) gP.push(yP * wP, zP, -yP * IP);
-      const jP = {
-          positions: gP,
-          indices: hP,
-          uvs: TP
+    function Mt(tt, pt, ht) {
+      var Lt;
+      let [Rt, At, bt] = pt;
+      if (tt.hasPackModel("Furnace")) return null;
+      const Ut = ((null !== (Lt = tt.getMetaInfo(ht).rot) && void 0 !== Lt ? Lt : 1) - 1) * Math.PI / 2,
+        Gt = Math.PI + Ut,
+        et = Math.cos(Gt),
+        kt = Math.sin(Gt),
+        mt = [];
+      for (const [rt, ft] of Yt) mt.push(rt * et, ft, -rt * kt);
+      const Tt = {
+          positions: mt,
+          indices: Dt,
+          uvs: Bt
         },
-        vP = [fP + .5 + .51 * Math.sin(GP), sP + .375, SP + .5 + .51 * Math.cos(GP)];
-      return PP.createGameMesh(jP, {
+        Ot = [Rt + .5 + .51 * Math.sin(Ut), At + .375, bt + .5 + .51 * Math.cos(Ut)];
+      return tt.createGameMesh(Tt, {
         kind: "furnaceFire"
-      }, vP)
+      }, Ot)
     }
 
-    function YP(PP) {
-      return Math.floor(PP / 200) % 3
+    function Ct(tt) {
+      return Math.floor(tt / 200) % 3
     }
 
-    function iP(PP, JP, RP) {
-      PP.setGameMesh(JP, {
-        uvOffset: [0, RP / 3]
+    function jt(tt, pt, ht) {
+      tt.setGameMesh(pt, {
+        uvOffset: [0, ht / 3]
       })
     }
-    const WP = [.12, .025, .12],
-      mP = [{
+    const lt = [.12, .025, .12],
+      Xt = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -873,7 +873,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: sP.g.Standard,
+          blendMode: At.h.Standard,
           soft: !0
         },
         perSecond: 7
@@ -890,144 +890,144 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: sP.g.Add,
+          blendMode: At.h.Add,
           soft: !1
         },
         perSecond: 6
       }];
-    class OP {
+    class st {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(PP, JP) {
-        const RP = PP.getBlockId(JP[0], JP[1], JP[2]);
-        if ("Furnace" !== PP.getMetaInfo(RP).rootName) return;
-        const AP = performance.now();
-        let fP = this.smokes.find((PP => PP.pos[0] === JP[0] && PP.pos[1] === JP[1] && PP.pos[2] === JP[2] && PP.lG === RP));
-        if (fP || (fP = {
-            pos: [JP[0], JP[1], JP[2]],
-            lG: RP,
-            endMs: AP,
+      start(tt, pt) {
+        const ht = tt.getBlockId(pt[0], pt[1], pt[2]);
+        if ("Furnace" !== tt.getMetaInfo(ht).rootName) return;
+        const Lt = performance.now();
+        let Rt = this.smokes.find((tt => tt.pos[0] === pt[0] && tt.pos[1] === pt[1] && tt.pos[2] === pt[2] && tt.Vk === ht));
+        if (Rt || (Rt = {
+            pos: [pt[0], pt[1], pt[2]],
+            Vk: ht,
+            endMs: Lt,
             lastBurstMs: -1 / 0,
-            pending: new Array(mP.length).fill(0),
-            fire: aP(PP, JP, RP)
-          }, this.smokes.push(fP), null !== fP.fire && (iP(PP, fP.fire, YP(AP)), this.shownFireFrame = -1)), fP.endMs = AP + 6e3, this.smokes.length > 4) {
-          const JP = this.smokes.reduce(((PP, JP) => JP.endMs < PP.endMs ? JP : PP));
-          rP(PP, JP), this.smokes.splice(this.smokes.indexOf(JP), 1)
+            pending: new Array(Xt.length).fill(0),
+            fire: Mt(tt, pt, ht)
+          }, this.smokes.push(Rt), null !== Rt.fire && (jt(tt, Rt.fire, Ct(Lt)), this.shownFireFrame = -1)), Rt.endMs = Lt + 6e3, this.smokes.length > 4) {
+          const pt = this.smokes.reduce(((tt, pt) => pt.endMs < tt.endMs ? pt : tt));
+          dt(tt, pt), this.smokes.splice(this.smokes.indexOf(pt), 1)
         }
-        AP - fP.lastBurstMs >= 300 && (fP.lastBurstMs = AP, mP.forEach(((PP, JP) => {
-          fP.pending[JP] += PP.style.count
+        Lt - Rt.lastBurstMs >= 300 && (Rt.lastBurstMs = Lt, Xt.forEach(((tt, pt) => {
+          Rt.pending[pt] += tt.style.count
         })))
       }
-      onAfterRender(PP, JP) {
+      onAfterRender(tt, pt) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const RP = performance.now();
-        this.smokes = this.smokes.filter((JP => {
-          const [AP, fP, sP] = JP.pos, SP = RP < JP.endMs && PP.getBlockId(AP, fP, sP) === JP.lG;
-          return SP || rP(PP, JP), SP
+        const ht = performance.now();
+        this.smokes = this.smokes.filter((pt => {
+          const [Lt, Rt, At] = pt.pos, bt = ht < pt.endMs && tt.getBlockId(Lt, Rt, At) === pt.Vk;
+          return bt || dt(tt, pt), bt
         }));
-        const AP = YP(RP);
-        if (AP !== this.shownFireFrame) {
-          this.shownFireFrame = AP;
-          for (const JP of this.smokes) null !== JP.fire && iP(PP, JP.fire, AP)
+        const Lt = Ct(ht);
+        if (Lt !== this.shownFireFrame) {
+          this.shownFireFrame = Lt;
+          for (const pt of this.smokes) null !== pt.fire && jt(tt, pt.fire, Lt)
         }
-        if (!PP.particlesEnabled()) {
-          for (const PP of this.smokes) PP.pending.fill(0);
+        if (!tt.particlesEnabled()) {
+          for (const tt of this.smokes) tt.pending.fill(0);
           return
         }
-        const fP = Math.min(JP, 250) / 1e3;
-        for (const sP of this.smokes) {
-          const [JP, AP, SP] = sP.pos;
-          if (0 !== PP.getBlockId(JP, AP + 1, SP)) {
-            sP.pending.fill(0);
+        const Rt = Math.min(pt, 250) / 1e3;
+        for (const At of this.smokes) {
+          const [pt, Lt, bt] = At.pos;
+          if (0 !== tt.getBlockId(pt, Lt + 1, bt)) {
+            At.pending.fill(0);
             continue
           }
-          const GP = (sP.endMs - RP) / 6e3,
-            lP = this.centre;
-          lP[0] = JP + .5, lP[1] = AP + 1.275, lP[2] = SP + .5, mP.forEach(((JP, RP) => {
-            sP.pending[RP] += JP.perSecond * GP * fP;
-            const AP = Math.floor(sP.pending[RP]);
-            AP > 0 && this.emit(PP, RP, lP, AP) && (sP.pending[RP] -= AP)
+          const Ut = (At.endMs - ht) / 6e3,
+            Gt = this.centre;
+          Gt[0] = pt + .5, Gt[1] = Lt + 1.275, Gt[2] = bt + .5, Xt.forEach(((pt, ht) => {
+            At.pending[ht] += pt.perSecond * Ut * Rt;
+            const Lt = Math.floor(At.pending[ht]);
+            Lt > 0 && this.emit(tt, ht, Gt, Lt) && (At.pending[ht] -= Lt)
           }))
         }
       }
-      dispose(PP) {
-        for (const RP of this.smokes) rP(PP, RP);
+      dispose(tt) {
+        for (const ht of this.smokes) dt(tt, ht);
         this.smokes = [];
-        for (const RP of null !== (JP = this.puffers) && void 0 !== JP ? JP : []) {
-          var JP;
-          RP.dispose()
+        for (const ht of null !== (pt = this.puffers) && void 0 !== pt ? pt : []) {
+          var pt;
+          ht.dispose()
         }
         this.puffers = null
       }
-      emit(PP, JP, RP, AP) {
-        return this.puffers ??= mP.map((PP => {
+      emit(tt, pt, ht, Lt) {
+        return this.puffers ??= Xt.map((tt => {
           let {
-            style: JP,
-            perSecond: RP
-          } = PP;
-          const AP = (JP.count / .3 + RP) * JP.life[1];
-          return new nP.i(JP, Math.ceil(4 * AP), WP)
-        })), this.puffers[JP].emit(PP, RP, this.renderFrame, AP)
+            style: pt,
+            perSecond: ht
+          } = tt;
+          const Lt = (pt.count / .3 + ht) * pt.life[1];
+          return new Qt.f(pt, Math.ceil(4 * Lt), lt)
+        })), this.puffers[pt].emit(tt, ht, this.renderFrame, Lt)
       }
     }
 
-    function rP(PP, JP) {
-      null !== JP.fire && (PP.disposeGameMesh(JP.fire), JP.fire = null)
+    function dt(tt, pt) {
+      null !== pt.fire && (tt.disposeGameMesh(pt.fire), pt.fire = null)
     }
 
-    function XP() {
-      let PP;
-      const JP = new OP;
+    function Wt() {
+      let tt;
+      const pt = new st;
       return {
-        onCreate(JP) {
-          PP = JP
+        onCreate(pt) {
+          tt = pt
         },
-        onReceivedMessageFromServer(RP, AP) {
-          RP === SP.z && JP.start(PP, AP)
+        onReceivedMessageFromServer(ht, Lt) {
+          ht === bt.F && pt.start(tt, Lt)
         },
-        onAfterRender(RP) {
-          JP.onAfterRender(PP, RP)
+        onAfterRender(ht) {
+          pt.onAfterRender(tt, ht)
         },
         onClose() {
-          JP.dispose(PP)
+          pt.dispose(tt)
         }
       }
     }
-    var oP = RP(898),
-      NP = RP(41167),
-      cP = RP(43220),
-      FP = RP(43232);
-    class kP {
-      constructor(PP, JP, RP) {
-        this.api = PP, this.wearer = JP, this.name = RP, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new cP.d, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new qP(PP, {
+    var ut = ht(864),
+      Pt = ht(41419),
+      gt = ht(43507),
+      Ft = ht(43523);
+    class nt {
+      constructor(tt, pt, ht) {
+        this.api = tt, this.wearer = pt, this.name = ht, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new gt.c, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new vt(tt, {
           local: !1
         })
       }
-      update(PP) {
-        var JP;
-        const RP = (0, NP.h)(this.name);
-        if (!RP) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === RP.model && this.madeFrom.scale === RP.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(RP.model, RP.scale), this.madeFrom = RP, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (!(PP.drawn && !PP.ownFirstPerson)) return this.trail.update(this.trailOf(RP), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const AP = this.motion.step({
-          dt: PP.dt,
-          feet: PP.feet,
-          heading: PP.heading,
-          headTopY: PP.headTopY + this.rise,
-          tuning: RP,
-          timeS: PP.timeS
+      update(tt) {
+        var pt;
+        const ht = (0, Pt.h)(this.name);
+        if (!ht) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === ht.model && this.madeFrom.scale === ht.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(ht.model, ht.scale), this.madeFrom = ht, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (!(tt.drawn && !tt.ownFirstPerson)) return this.trail.update(this.trailOf(ht), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const Lt = this.motion.step({
+          dt: tt.dt,
+          feet: tt.feet,
+          heading: tt.heading,
+          headTopY: tt.headTopY + this.rise,
+          tuning: ht,
+          timeS: tt.timeS
         });
-        this.model.setPose(AP.pos, AP.yaw + Math.PI), this.model.setClip(null !== (JP = AP.clip) && void 0 !== JP ? JP : null);
-        const fP = AP.seated ? RP : null;
-        fP !== this.perchedWith && (this.perchedWith = fP, this.setPerch()), this.setShown(!0), this.raiseNametag(RP.nametagRaise + this.rise), this.trail.update(this.trailOf(RP), "flying" === AP.mode && AP.moving ? AP.pos : null, AP.yaw)
+        this.model.setPose(Lt.pos, Lt.yaw + Math.PI), this.model.setClip(null !== (pt = Lt.clip) && void 0 !== pt ? pt : null);
+        const Rt = Lt.seated ? ht : null;
+        Rt !== this.perchedWith && (this.perchedWith = Rt, this.setPerch()), this.setShown(!0), this.raiseNametag(ht.nametagRaise + this.rise), this.trail.update(this.trailOf(ht), "flying" === Lt.mode && Lt.moving ? Lt.pos : null, Lt.yaw)
       }
-      allowTrail(PP) {
-        this.trailAllowed = PP
+      allowTrail(tt) {
+        this.trailAllowed = tt
       }
-      wearOver(PP) {
-        PP !== this.rise && (this.rise = PP, this.setPerch())
+      wearOver(tt) {
+        tt !== this.rise && (this.rise = tt, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -1035,101 +1035,101 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(PP) {
-        var JP;
-        return this.trailAllowed && null !== (JP = PP.trail) && void 0 !== JP ? JP : null
+      trailOf(tt) {
+        var pt;
+        return this.trailAllowed && null !== (pt = tt.trail) && void 0 !== pt ? pt : null
       }
-      raiseNametag(PP) {
-        PP !== this.raised && (this.raised = PP, this.api.setNametagOffset(this.wearer, PP))
+      raiseNametag(tt) {
+        tt !== this.raised && (this.raised = tt, this.api.setNametagOffset(this.wearer, tt))
       }
       freeModel() {
-        var PP;
-        null === (PP = this.model) || void 0 === PP || PP.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var tt;
+        null === (tt = this.model) || void 0 === tt || tt.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var PP;
-        const JP = this.perchedWith;
-        var RP;
-        if (!JP) return void(null === (RP = this.model) || void 0 === RP || RP.setPerch(null));
-        const [AP, fP, sP] = JP.perchOffset;
-        null === (PP = this.model) || void 0 === PP || PP.setPerch({
-          vP: this.wearer,
-          offset: [AP, fP + this.rise, sP],
-          yaw: JP.yawOffset
+        var tt;
+        const pt = this.perchedWith;
+        var ht;
+        if (!pt) return void(null === (ht = this.model) || void 0 === ht || ht.setPerch(null));
+        const [Lt, Rt, At] = pt.perchOffset;
+        null === (tt = this.model) || void 0 === tt || tt.setPerch({
+          wh: this.wearer,
+          offset: [Lt, Rt + this.rise, At],
+          yaw: pt.yawOffset
         })
       }
-      setShown(PP) {
-        this.model && PP !== this.shown && (this.shown = PP, this.model.setVisible(PP))
+      setShown(tt) {
+        this.model && tt !== this.shown && (this.shown = tt, this.model.setVisible(tt))
       }
     }
-    class qP {
-      constructor(PP, JP) {
-        this.api = PP, this.opts = JP, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class vt {
+      constructor(tt, pt) {
+        this.api = tt, this.opts = pt, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(PP, JP, RP) {
-        let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== JP;
-        if (PP !== this.madeFrom && this.stop(), !PP) return;
-        const fP = AP && null !== JP;
-        if (JP) {
+      update(tt, pt, ht) {
+        let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== pt;
+        if (tt !== this.madeFrom && this.stop(), !tt) return;
+        const Rt = Lt && null !== pt;
+        if (pt) {
           const {
-            centre: AP
+            centre: Lt
           } = this;
-          if ((0, cP.i)(AP, JP, PP.offset, Math.sin(RP), Math.cos(RP)), this.particles) this.particles.moveTo(AP, this.half);
-          else if (fP) {
-            const JP = (0, FP.e)(PP);
-            this.half = JP.half, this.particles = this.api.createParticles({
-              ...JP.opts,
+          if ((0, gt.m)(Lt, pt, tt.offset, Math.sin(ht), Math.cos(ht)), this.particles) this.particles.moveTo(Lt, this.half);
+          else if (Rt) {
+            const pt = (0, Ft.c)(tt);
+            this.half = pt.half, this.particles = this.api.createParticles({
+              ...pt.opts,
               isLocal: this.opts.local
             }, {
-              pos: AP,
-              half: JP.half
-            }), this.madeFrom = PP, this.emitting = !0
+              pos: Lt,
+              half: pt.half
+            }), this.madeFrom = tt, this.emitting = !0
           }
         }
-        this.particles && fP !== this.emitting && (this.emitting = fP, this.particles.setEmitRate(fP ? PP.particles.emitRate : 0))
+        this.particles && Rt !== this.emitting && (this.emitting = Rt, this.particles.setEmitRate(Rt ? tt.particles.emitRate : 0))
       }
       stop() {
-        var PP;
-        null === (PP = this.particles) || void 0 === PP || PP.stop(), this.particles = null, this.madeFrom = null
+        var tt;
+        null === (tt = this.particles) || void 0 === tt || tt.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class eP {
-      constructor(PP, JP) {
-        this.name = JP, this.particles = void 0, this.particles = new qP(PP, {
+    class Zt {
+      constructor(tt, pt) {
+        this.name = pt, this.particles = void 0, this.particles = new vt(tt, {
           local: !0
         })
       }
-      update(PP) {
-        const JP = (0, NP.f)(this.name),
-          RP = null !== JP && (PP.ownFirstPerson ? JP.ownInFirstPerson : PP.drawn);
-        this.particles.update(JP, PP.placed ? PP.feet : null, PP.heading, RP)
+      update(tt) {
+        const pt = (0, Pt.d)(this.name),
+          ht = null !== pt && (tt.ownFirstPerson ? pt.ownInFirstPerson : tt.drawn);
+        this.particles.update(pt, tt.placed ? tt.feet : null, tt.heading, ht)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const dP = .25,
-      KP = 48,
-      BP = 4,
-      QP = 24,
-      CP = 12,
-      MP = 12,
-      UP = .6,
-      tP = 1 / oP.d.playerEyeToHeightRatio;
+    const yt = .25,
+      Nt = 48,
+      wt = 4,
+      xt = 24,
+      Ht = 12,
+      Vt = 12,
+      ct = .6,
+      zt = 1 / ut.e.playerEyeToHeightRatio;
 
-    function bP(PP, JP, RP) {
-      const AP = PP.filter((PP => PP[JP] <= KP));
-      return AP.sort(((PP, RP) => PP[JP] - RP[JP])), new Set(AP.slice(0, RP).map((PP => PP.id)))
+    function Et(tt, pt, ht) {
+      const Lt = tt.filter((tt => tt[pt] <= Nt));
+      return Lt.sort(((tt, ht) => tt[pt] - ht[pt])), new Set(Lt.slice(0, ht).map((tt => tt.id)))
     }
 
-    function VP() {
-      let PP;
-      const JP = new Map;
-      let RP = 0,
-        AP = 0;
-      const fP = [0, 0, 0],
-        sP = {
-          feet: fP,
+    function St() {
+      let tt;
+      const pt = new Map;
+      let ht = 0,
+        Lt = 0;
+      const Rt = [0, 0, 0],
+        At = {
+          feet: Rt,
           placed: !1,
           heading: 0,
           headTopY: 0,
@@ -1139,101 +1139,101 @@ export const modules = {
           timeS: 0
         };
 
-      function SP(PP) {
-        var JP, RP;
-        null === (JP = PP.pet) || void 0 === JP || JP.dispose(), null === (RP = PP.aura) || void 0 === RP || RP.stop()
+      function bt(tt) {
+        var pt, ht;
+        null === (pt = tt.pet) || void 0 === pt || pt.dispose(), null === (ht = tt.aura) || void 0 === ht || ht.stop()
       }
 
-      function GP(JP, RP) {
-        var AP, SP;
+      function Ut(pt, ht) {
+        var Lt, bt;
         const {
-          id: GP
-        } = JP, lP = PP.readDrawnPosition(GP, fP) ? PP.getDrawnHeading(GP) : null, wP = null === lP ? null : PP.getDrawnEyeHeight(GP);
-        if (sP.placed = null !== lP && null !== wP, null === lP || null === wP) sP.drawn = !1, sP.ownFirstPerson = !1;
+          id: Ut
+        } = pt, Gt = tt.readDrawnPosition(Ut, Rt) ? tt.getDrawnHeading(Ut) : null, et = null === Gt ? null : tt.getDrawnEyeHeight(Ut);
+        if (At.placed = null !== Gt && null !== et, null === Gt || null === et) At.drawn = !1, At.ownFirstPerson = !1;
         else {
-          const JP = RP.cameraPosition;
-          sP.heading = lP, sP.headTopY = fP[1] + wP * tP, sP.drawn = PP.isAlive(GP) && PP.isEntityDrawn(GP), sP.ownFirstPerson = PP.isLocalPlayer(GP) && PP.isAlive(GP) && Math.hypot(JP[0] - fP[0], JP[1] - fP[1] - wP, JP[2] - fP[2]) < UP
+          const pt = ht.cameraPosition;
+          At.heading = Gt, At.headTopY = Rt[1] + et * zt, At.drawn = tt.isAlive(Ut) && tt.isEntityDrawn(Ut), At.ownFirstPerson = tt.isLocalPlayer(Ut) && tt.isAlive(Ut) && Math.hypot(pt[0] - Rt[0], pt[1] - Rt[1] - et, pt[2] - Rt[2]) < ct
         }
-        null === (AP = JP.pet) || void 0 === AP || AP.update(sP), null === (SP = JP.aura) || void 0 === SP || SP.update(sP)
+        null === (Lt = pt.pet) || void 0 === Lt || Lt.update(At), null === (bt = pt.aura) || void 0 === bt || bt.update(At)
       }
       return {
-        onCreate(JP) {
-          PP = JP
+        onCreate(pt) {
+          tt = pt
         },
-        onAfterRender(lP, wP) {
-          const IP = lP / 1e3;
-          AP += IP, RP -= IP, RP <= 0 && (RP = dP, function(RP) {
-            const AP = [];
-            for (const SP of PP.getPlayerIds()) {
-              const sP = PP.getPlayerCosmetics(SP);
-              if (!sP) continue;
-              const GP = void 0 !== sP.pet && (0, NP.h)(sP.pet) ? sP.pet : null,
-                lP = void 0 !== sP.aura && (0, NP.f)(sP.aura) ? sP.aura : null;
-              if (null === GP && null === lP || !PP.readDrawnPosition(SP, fP)) continue;
-              const wP = Math.hypot(fP[0] - RP[0], fP[1] - RP[1], fP[2] - RP[2]),
-                IP = JP.get(SP);
-              AP.push({
-                id: SP,
-                pet: GP,
-                aura: lP,
-                rise: null === GP ? 0 : (0, cP.g)(sP, (JP => PP.isArmourPartWorn(SP, JP))),
-                petDist: null === GP ? 1 / 0 : wP - (null !== IP && void 0 !== IP && IP.pet ? BP : 0),
-                auraDist: null === lP ? 1 / 0 : wP - (null !== IP && void 0 !== IP && IP.aura ? BP : 0)
+        onAfterRender(Gt, et) {
+          const kt = Gt / 1e3;
+          Lt += kt, ht -= kt, ht <= 0 && (ht = yt, function(ht) {
+            const Lt = [];
+            for (const bt of tt.getPlayerIds()) {
+              const At = tt.getPlayerCosmetics(bt);
+              if (!At) continue;
+              const Ut = void 0 !== At.pet && (0, Pt.h)(At.pet) ? At.pet : null,
+                Gt = void 0 !== At.aura && (0, Pt.d)(At.aura) ? At.aura : null;
+              if (null === Ut && null === Gt || !tt.readDrawnPosition(bt, Rt)) continue;
+              const et = Math.hypot(Rt[0] - ht[0], Rt[1] - ht[1], Rt[2] - ht[2]),
+                kt = pt.get(bt);
+              Lt.push({
+                id: bt,
+                pet: Ut,
+                aura: Gt,
+                rise: null === Ut ? 0 : (0, gt.f)(At, (pt => tt.isArmourPartWorn(bt, pt))),
+                petDist: null === Ut ? 1 / 0 : et - (null !== kt && void 0 !== kt && kt.pet ? wt : 0),
+                auraDist: null === Gt ? 1 / 0 : et - (null !== kt && void 0 !== kt && kt.aura ? wt : 0)
               })
             }
-            const sP = bP(AP, "petDist", QP),
-              GP = PP.particlesEnabled(),
-              lP = GP ? bP(AP, "auraDist", CP) : new Set,
-              wP = GP ? bP(AP.filter((PP => {
-                var JP;
-                return null !== PP.pet && sP.has(PP.id) && void 0 !== (null === (JP = (0, NP.h)(PP.pet)) || void 0 === JP ? void 0 : JP.trail)
-              })), "petDist", MP) : new Set,
-              IP = new Set;
+            const At = Et(Lt, "petDist", xt),
+              Ut = tt.particlesEnabled(),
+              Gt = Ut ? Et(Lt, "auraDist", Ht) : new Set,
+              et = Ut ? Et(Lt.filter((tt => {
+                var pt;
+                return null !== tt.pet && At.has(tt.id) && void 0 !== (null === (pt = (0, Pt.h)(tt.pet)) || void 0 === pt ? void 0 : pt.trail)
+              })), "petDist", Vt) : new Set,
+              kt = new Set;
             for (const {
-                id: fP,
-                pet: SP,
-                aura: HP,
-                rise: ZP
+                id: Rt,
+                pet: bt,
+                aura: ot,
+                rise: It
               }
-              of AP) {
-              var gP, jP, vP, yP, zP;
-              const RP = null !== (gP = JP.get(fP)) && void 0 !== gP ? gP : {
-                  id: fP,
+              of Lt) {
+              var mt, Tt, Ot, rt, ft;
+              const ht = null !== (mt = pt.get(Rt)) && void 0 !== mt ? mt : {
+                  id: Rt,
                   pet: null,
                   aura: null
                 },
-                AP = sP.has(fP) ? SP : null,
-                GP = lP.has(fP) ? HP : null;
-              var pP, xP, LP;
-              (null === (jP = RP.pet) || void 0 === jP ? void 0 : jP.name) !== AP ? (null === (pP = RP.pet) || void 0 === pP || pP.dispose(), RP.pet = null === AP ? null : new kP(PP, fP, AP)) : null === (xP = RP.pet) || void 0 === xP || xP.refreshNametag(), null === (vP = RP.pet) || void 0 === vP || vP.wearOver(ZP), null === (yP = RP.pet) || void 0 === yP || yP.allowTrail(wP.has(fP)), (null === (zP = RP.aura) || void 0 === zP ? void 0 : zP.name) !== GP && (null === (LP = RP.aura) || void 0 === LP || LP.stop(), RP.aura = null === GP ? null : new eP(PP, GP)), (RP.pet || RP.aura) && (JP.set(fP, RP), IP.add(fP))
+                Lt = At.has(Rt) ? bt : null,
+                Ut = Gt.has(Rt) ? ot : null;
+              var Kt, it, qt;
+              (null === (Tt = ht.pet) || void 0 === Tt ? void 0 : Tt.name) !== Lt ? (null === (Kt = ht.pet) || void 0 === Kt || Kt.dispose(), ht.pet = null === Lt ? null : new nt(tt, Rt, Lt)) : null === (it = ht.pet) || void 0 === it || it.refreshNametag(), null === (Ot = ht.pet) || void 0 === Ot || Ot.wearOver(It), null === (rt = ht.pet) || void 0 === rt || rt.allowTrail(et.has(Rt)), (null === (ft = ht.aura) || void 0 === ft ? void 0 : ft.name) !== Ut && (null === (qt = ht.aura) || void 0 === qt || qt.stop(), ht.aura = null === Ut ? null : new Zt(tt, Ut)), (ht.pet || ht.aura) && (pt.set(Rt, ht), kt.add(Rt))
             }
-            for (const [PP, fP] of JP) IP.has(PP) || (SP(fP), JP.delete(PP))
-          }(wP.cameraPosition)), sP.dt = IP, sP.timeS = AP;
-          for (const PP of JP.values()) GP(PP, wP)
+            for (const [tt, Rt] of pt) kt.has(tt) || (bt(Rt), pt.delete(tt))
+          }(et.cameraPosition)), At.dt = kt, At.timeS = Lt;
+          for (const tt of pt.values()) Ut(tt, et)
         },
         onClose() {
-          for (const PP of JP.values()) SP(PP);
-          JP.clear()
+          for (const tt of pt.values()) bt(tt);
+          pt.clear()
         }
       }
     }
-    var EP = RP(11067);
-    const uP = "skyblockLoot",
-      PJ = "autoPickupClick";
-    var JJ = RP(2060);
+    var Jt = ht(11341);
+    const tp = "skyblockLoot",
+      pp = "autoPickupClick";
+    var hp = ht(2066);
 
-    function RJ(PP, JP) {
+    function Lp(tt, pt) {
       return [{
         timeFraction: 0,
-        minColor: [255 * PP[0], 255 * PP[1], 255 * PP[2], 1],
-        maxColor: [255 * JP[0], 255 * JP[1], 255 * JP[2], 1]
+        minColor: [255 * tt[0], 255 * tt[1], 255 * tt[2], 1],
+        maxColor: [255 * pt[0], 255 * pt[1], 255 * pt[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const AJ = [0, 0, 0],
-      fJ = {
+    const Rp = [0, 0, 0],
+      Ap = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1244,20 +1244,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: AJ,
-        dir2: AJ,
-        blendMode: sP.g.OneOne
+        dir1: Rp,
+        dir2: Rp,
+        blendMode: At.h.OneOne
       },
-      sJ = {
-        ...fJ,
-        colorGradients: RJ([1, .88, .38], [1, .65, .15])
+      bp = {
+        ...Ap,
+        colorGradients: Lp([1, .88, .38], [1, .65, .15])
       },
-      SJ = {
-        ...fJ,
-        colorGradients: RJ([.55, .95, 1], [.9, 1, 1])
+      Up = {
+        ...Ap,
+        colorGradients: Lp([.55, .95, 1], [.9, 1, 1])
       },
-      GJ = [.5, .5, .5],
-      lJ = {
+      Gp = [.5, .5, .5],
+      ep = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1268,24 +1268,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: RJ([1, .12, .12], [1, .35, .2]),
-        blendMode: sP.g.OneOne
+        colorGradients: Lp([1, .12, .12], [1, .35, .2]),
+        blendMode: At.h.OneOne
       };
-    class wJ {
+    class kp {
       constructor() {
         this.drops = new Map
       }
-      Xg(PP, JP) {
-        if ("overflowFlash" === JP.kind) {
-          const [RP, AP, fP] = JP.position, sP = PP.createParticles(lJ, {
-            pos: [RP, AP, fP],
-            half: GJ
+      dm(tt, pt) {
+        if ("overflowFlash" === pt.kind) {
+          const [ht, Lt, Rt] = pt.position, At = tt.createParticles(ep, {
+            pos: [ht, Lt, Rt],
+            half: Gp
           });
-          return sP.emit(18), void sP.stop()
+          return At.emit(18), void At.stop()
         }
-        this.drops.has(JP.itemId) || this.drops.set(JP.itemId, {
-          owner: JP.owner,
-          cosmetic: JP.cosmetic,
+        this.drops.has(pt.itemId) || this.drops.set(pt.itemId, {
+          owner: pt.owner,
+          cosmetic: pt.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1294,370 +1294,370 @@ export const modules = {
           particles: null
         })
       }
-      cg(PP) {
+      Pm(tt) {
         if (0 === this.drops.size) return;
-        const JP = performance.now(),
-          RP = PP.getCameraPosition();
-        let AP = 0;
-        for (const sP of this.drops.values()) null !== sP.particles && AP++;
-        for (const [sP, SP] of this.drops) {
-          const GP = PP.getPositionView(sP);
-          if (null === GP) {
-            var fP;
-            if (SP.seen || JP - SP.markedAt > 5e3) null !== SP.particles && AP--, null === (fP = SP.particles) || void 0 === fP || fP.stop(), this.drops.delete(sP);
+        const pt = performance.now(),
+          ht = tt.getCameraPosition();
+        let Lt = 0;
+        for (const At of this.drops.values()) null !== At.particles && Lt++;
+        for (const [At, bt] of this.drops) {
+          const Ut = tt.getPositionView(At);
+          if (null === Ut) {
+            var Rt;
+            if (bt.seen || pt - bt.markedAt > 5e3) null !== bt.particles && Lt--, null === (Rt = bt.particles) || void 0 === Rt || Rt.stop(), this.drops.delete(At);
             continue
           }
-          SP.cosmetic || !PP.isLocalPlayer(SP.owner) || SP.pickupDelayCleared || (PP.clearPickupDelay(sP), SP.pickupDelayCleared = !0);
-          const lP = SP.lastPosition,
-            wP = SP.seen && (GP[0] - lP[0]) ** 2 + (GP[1] - lP[1]) ** 2 + (GP[2] - lP[2]) ** 2 > 4e-4,
-            IP = (GP[0] - RP[0]) ** 2 + (GP[1] - RP[1]) ** 2 + (GP[2] - RP[2]) ** 2 < 2025;
-          SP.seen = !0, lP[0] = GP[0], lP[1] = GP[1], lP[2] = GP[2], wP && (SP.lastMovingAt = JP), null !== SP.particles && (!IP || JP - SP.lastMovingAt > 500) && (SP.particles.stop(), SP.particles = null, AP--), wP && IP && null === SP.particles && AP < 32 && (SP.particles = PP.createParticles(SP.cosmetic ? SJ : sJ, {
-            pos: GP
-          }), AP++), null !== SP.particles && (SP.particles.moveTo(GP), SP.particles.setEmitRate(wP ? 12 : 0)), !wP && null === SP.particles && JP - Math.max(SP.lastMovingAt, SP.markedAt) > 2e3 && this.drops.delete(sP)
+          bt.cosmetic || !tt.isLocalPlayer(bt.owner) || bt.pickupDelayCleared || (tt.clearPickupDelay(At), bt.pickupDelayCleared = !0);
+          const Gt = bt.lastPosition,
+            et = bt.seen && (Ut[0] - Gt[0]) ** 2 + (Ut[1] - Gt[1]) ** 2 + (Ut[2] - Gt[2]) ** 2 > 4e-4,
+            kt = (Ut[0] - ht[0]) ** 2 + (Ut[1] - ht[1]) ** 2 + (Ut[2] - ht[2]) ** 2 < 2025;
+          bt.seen = !0, Gt[0] = Ut[0], Gt[1] = Ut[1], Gt[2] = Ut[2], et && (bt.lastMovingAt = pt), null !== bt.particles && (!kt || pt - bt.lastMovingAt > 500) && (bt.particles.stop(), bt.particles = null, Lt--), et && kt && null === bt.particles && Lt < 32 && (bt.particles = tt.createParticles(bt.cosmetic ? Up : bp, {
+            pos: Ut
+          }), Lt++), null !== bt.particles && (bt.particles.moveTo(Ut), bt.particles.setEmitRate(et ? 12 : 0)), !et && null === bt.particles && pt - Math.max(bt.lastMovingAt, bt.markedAt) > 2e3 && this.drops.delete(At)
         }
       }
       dispose() {
-        for (const JP of this.drops.values()) {
-          var PP;
-          null === (PP = JP.particles) || void 0 === PP || PP.stop()
+        for (const pt of this.drops.values()) {
+          var tt;
+          null === (tt = pt.particles) || void 0 === tt || tt.stop()
         }
         this.drops.clear()
       }
     }
-    const IJ = new Set;
+    const mp = new Set;
 
-    function gJ() {
-      let PP;
-      const JP = new wJ;
+    function Tp() {
+      let tt;
+      const pt = new kp;
       return {
-        onCreate(JP) {
-          PP = JP
+        onCreate(pt) {
+          tt = pt
         },
-        onReceivedMessageFromServer(RP, AP) {
-          if (RP === uP) JP.Xg(PP, AP);
-          else if (RP === PJ) {
-            const PP = AP,
-              JP = `${PP.id}|${PP.value}`;
-            IJ.has(JP) || (IJ.add(JP), (0, JJ.i)({
-              id: PP.id,
-              value: PP.value
+        onReceivedMessageFromServer(ht, Lt) {
+          if (ht === tp) pt.dm(tt, Lt);
+          else if (ht === pp) {
+            const tt = Lt,
+              pt = `${tt.id}|${tt.value}`;
+            mp.has(pt) || (mp.add(pt), (0, hp.g)({
+              id: tt.id,
+              value: tt.value
             }))
           }
         },
-        cg() {
-          JP.cg(PP)
+        Pm() {
+          pt.Pm(tt)
         },
         onClose() {
-          JP.dispose()
+          pt.dispose()
         }
       }
     }
-    var jJ = RP(42481),
-      vJ = RP(40778);
-    const yJ = "worldBuilderSelection";
-    var zJ = RP(41995),
-      pJ = RP(42461);
-    const xJ = .06,
-      LJ = .02,
-      HJ = {
+    var Op = ht(42771),
+      rp = ht(41038);
+    const fp = "worldBuilderSelection";
+    var Kp = ht(42263),
+      ip = ht(42736);
+    const qp = .06,
+      op = .02,
+      Ip = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      ZJ = {
+      Qp = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      nJ = (zJ.j + LJ) / zJ.j,
-      DJ = (0, zJ.b)().map((PP => {
-        let [JP, RP, AP, fP, sP, SP] = PP;
-        return [JP * nJ, RP * nJ, AP * nJ, fP * nJ, sP * nJ, SP * nJ]
+      Yp = (Kp.g + op) / Kp.g,
+      Bp = (0, Kp.c)().map((tt => {
+        let [pt, ht, Lt, Rt, At, bt] = tt;
+        return [pt * Yp, ht * Yp, Lt * Yp, Rt * Yp, At * Yp, bt * Yp]
       })),
-      TJ = [{
+      Dp = [{
         rgb: [1, .45, .35],
-        alpha: zJ.n
+        alpha: Kp.h
       }, {
         rgb: [.35, .65, 1],
-        alpha: zJ.n
+        alpha: Kp.h
       }];
 
-    function hJ() {
-      let PP, JP = [];
-      const RP = [null, null];
+    function Mp() {
+      let tt, pt = [];
+      const ht = [null, null];
 
-      function fP(JP, AP) {
-        const fP = RP[JP];
-        null !== fP ? PP.setGameMesh(fP, AP ? {
-          anchor: AP,
+      function Rt(pt, Lt) {
+        const Rt = ht[pt];
+        null !== Rt ? tt.setGameMesh(Rt, Lt ? {
+          anchor: Lt,
           visible: !0
         } : {
           visible: !1
-        }) : AP && (RP[JP] = (0, pJ.o)(PP, DJ, TJ[JP], AP))
+        }) : Lt && (ht[pt] = (0, ip.m)(tt, Bp, Dp[pt], Lt))
       }
       return {
-        onCreate(JP) {
-          PP = JP
+        onCreate(pt) {
+          tt = pt
         },
-        onReceivedMessageFromServer(RP, sP) {
-          RP === yJ && function(RP) {
-            let [sP, SP] = RP;
-            for (const AP of JP) PP.disposeGameMesh(AP);
-            if (JP = [], sP && SP) {
+        onReceivedMessageFromServer(ht, At) {
+          ht === fp && function(ht) {
+            let [At, bt] = ht;
+            for (const Lt of pt) tt.disposeGameMesh(Lt);
+            if (pt = [], At && bt) {
               const {
-                low: RP,
-                high: fP
-              } = (0, AP.kc)(sP, SP), GP = [fP[0] + 1, fP[1] + 1, fP[2] + 1], lP = [(RP[0] + GP[0]) / 2, (RP[1] + GP[1]) / 2, (RP[2] + GP[2]) / 2], wP = [GP[0] - RP[0] + 2 * LJ, GP[1] - RP[1] + 2 * LJ, GP[2] - RP[2] + 2 * LJ];
-              JP = [(0, pJ.m)(PP, [
-                [lP, wP]
-              ], ZJ), (0, pJ.m)(PP, (0, pJ.r)(RP, GP, xJ), HJ)]
+                low: ht,
+                high: Rt
+              } = (0, Lt.ic)(At, bt), Ut = [Rt[0] + 1, Rt[1] + 1, Rt[2] + 1], Gt = [(ht[0] + Ut[0]) / 2, (ht[1] + Ut[1]) / 2, (ht[2] + Ut[2]) / 2], et = [Ut[0] - ht[0] + 2 * op, Ut[1] - ht[1] + 2 * op, Ut[2] - ht[2] + 2 * op];
+              pt = [(0, ip.j)(tt, [
+                [Gt, et]
+              ], Qp), (0, ip.j)(tt, (0, ip.o)(ht, Ut, qp), Ip)]
             }
-            fP(0, sP), fP(1, (0, vJ.e)(sP, SP) ? null : SP)
-          }(sP)
+            Rt(0, At), Rt(1, (0, rp.c)(At, bt) ? null : bt)
+          }(At)
         }
       }
     }
 
-    function aJ(PP, JP, RP, AP) {
+    function Cp(tt, pt, ht, Lt) {
       return {
-        cosmeticCompanions: VP(),
-        dialogue: ZP(AP.localPlayerId),
-        fishing: xP(AP.localPlayerId),
-        furnaceSmoke: XP(),
-        ironChest: fP(),
-        lavaParticles: (0, jJ.e)(AP.localPlayerId),
-        localBlockBroken: (0, EP.e)(),
-        magnetLoot: gJ(),
-        worldBuilderSelection: hJ()
+        cosmeticCompanions: St(),
+        dialogue: It(Lt.localPlayerId),
+        fishing: it(Lt.localPlayerId),
+        furnaceSmoke: Wt(),
+        ironChest: Rt(),
+        lavaParticles: (0, Op.e)(Lt.localPlayerId),
+        localBlockBroken: (0, Jt.b)(),
+        magnetLoot: Tp(),
+        worldBuilderSelection: Mp()
       }
     }
 
-    function YJ(PP, JP) {
-      for (const fP of [PP, ...null !== JP && void 0 !== JP ? JP : []]) try {
-        var RP;
-        null === fP || void 0 === fP || null === (RP = fP.onClose) || void 0 === RP || RP.call(fP)
-      } catch (AP) {
-        console.error("Error in client onClose callback", AP)
+    function jp(tt, pt) {
+      for (const Rt of [tt, ...null !== pt && void 0 !== pt ? pt : []]) try {
+        var ht;
+        null === Rt || void 0 === Rt || null === (ht = Rt.onClose) || void 0 === ht || ht.call(Rt)
+      } catch (Lt) {
+        console.error("Error in client onClose callback", Lt)
       }
     }
   },
-  42461: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => lP,
-      f: () => SP,
-      i: () => GP,
-      k: () => wP,
-      m: () => gP,
-      o: () => jP,
-      r: () => IP
+  42736: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Gt,
+      f: () => bt,
+      g: () => Ut,
+      h: () => et,
+      j: () => mt,
+      m: () => Tt,
+      o: () => kt
     });
-    const AP = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      fP = [0, 1, 2, 0, 2, 3],
-      sP = [4, 5];
+    const Lt = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      Rt = [0, 1, 2, 0, 2, 3],
+      At = [4, 5];
 
-    function SP(PP, JP, RP, AP, fP) {
-      for (let SP = 0; SP < 6; SP++) sP.includes(SP) === fP && vP(PP, JP, RP, AP, SP)
+    function bt(tt, pt, ht, Lt, Rt) {
+      for (let bt = 0; bt < 6; bt++) At.includes(bt) === Rt && Ot(tt, pt, ht, Lt, bt)
     }
 
-    function GP(PP, JP, RP, AP) {
-      for (let fP = 0; fP < 6; fP++) vP(PP, JP, RP, AP, fP)
+    function Ut(tt, pt, ht, Lt) {
+      for (let Rt = 0; Rt < 6; Rt++) Ot(tt, pt, ht, Lt, Rt)
     }
 
-    function lP(PP, JP, RP, AP, fP) {
-      for (let sP = 0; sP < 3; sP++) {
-        const [SP, lP] = [(sP + 1) % 3, (sP + 2) % 3];
-        for (const wP of [-1, 1])
-          for (const IP of [-1, 1]) {
-            const gP = [RP[0], RP[1], RP[2]];
-            gP[SP] += wP * AP[SP] / 2, gP[lP] += IP * AP[lP] / 2;
-            const jP = [fP, fP, fP];
-            jP[sP] = AP[sP] + fP, GP(PP, JP, gP, jP)
+    function Gt(tt, pt, ht, Lt, Rt) {
+      for (let At = 0; At < 3; At++) {
+        const [bt, Gt] = [(At + 1) % 3, (At + 2) % 3];
+        for (const et of [-1, 1])
+          for (const kt of [-1, 1]) {
+            const mt = [ht[0], ht[1], ht[2]];
+            mt[bt] += et * Lt[bt] / 2, mt[Gt] += kt * Lt[Gt] / 2;
+            const Tt = [Rt, Rt, Rt];
+            Tt[At] = Lt[At] + Rt, Ut(tt, pt, mt, Tt)
           }
       }
     }
 
-    function wP(PP, JP, RP, sP, SP) {
-      for (let GP = 0; GP < 6; GP++)
-        for (const lP of [0, 1]) {
-          const [wP, IP, gP] = [lP + 2, lP + 1, (lP + 3) % 4], jP = PP.length / 3;
-          for (const [JP, fP] of [
-              [lP, IP],
-              [wP, IP],
-              [wP, gP],
-              [lP, gP]
+    function et(tt, pt, ht, At, bt) {
+      for (let Ut = 0; Ut < 6; Ut++)
+        for (const Gt of [0, 1]) {
+          const [et, kt, mt] = [Gt + 2, Gt + 1, (Gt + 3) % 4], Tt = tt.length / 3;
+          for (const [pt, Rt] of [
+              [Gt, kt],
+              [et, kt],
+              [et, mt],
+              [Gt, mt]
             ])
-            for (let lP = 0; lP < 3; lP++) {
-              const wP = AP[3 * (4 * GP + JP) + lP],
-                IP = AP[3 * (4 * GP + fP) + lP];
-              PP.push((wP + (IP - wP) * SP) * sP / 2 + RP[lP])
+            for (let Gt = 0; Gt < 3; Gt++) {
+              const et = Lt[3 * (4 * Ut + pt) + Gt],
+                kt = Lt[3 * (4 * Ut + Rt) + Gt];
+              tt.push((et + (kt - et) * bt) * At / 2 + ht[Gt])
             }
-          for (const PP of fP) JP.push(jP + PP)
+          for (const tt of Rt) pt.push(Tt + tt)
         }
     }
 
-    function IP(PP, JP, RP) {
-      const AP = [JP[0] - PP[0], JP[1] - PP[1], JP[2] - PP[2]],
-        fP = [(PP[0] + JP[0]) / 2, (PP[1] + JP[1]) / 2, (PP[2] + JP[2]) / 2],
-        sP = [];
-      for (let SP = 0; SP < 3; SP++) {
-        const GP = (SP + 1) % 3,
-          lP = (SP + 2) % 3;
-        for (const wP of [PP[GP], JP[GP]])
-          for (const IP of [PP[lP], JP[lP]]) {
-            const PP = [0, 0, 0],
-              JP = [RP, RP, RP];
-            PP[SP] = fP[SP], JP[SP] = AP[SP] + RP, PP[GP] = wP, PP[lP] = IP, sP.push([PP, JP])
+    function kt(tt, pt, ht) {
+      const Lt = [pt[0] - tt[0], pt[1] - tt[1], pt[2] - tt[2]],
+        Rt = [(tt[0] + pt[0]) / 2, (tt[1] + pt[1]) / 2, (tt[2] + pt[2]) / 2],
+        At = [];
+      for (let bt = 0; bt < 3; bt++) {
+        const Ut = (bt + 1) % 3,
+          Gt = (bt + 2) % 3;
+        for (const et of [tt[Ut], pt[Ut]])
+          for (const kt of [tt[Gt], pt[Gt]]) {
+            const tt = [0, 0, 0],
+              pt = [ht, ht, ht];
+            tt[bt] = Rt[bt], pt[bt] = Lt[bt] + ht, tt[Ut] = et, tt[Gt] = kt, At.push([tt, pt])
           }
       }
-      return sP
+      return At
     }
 
-    function gP(PP, JP, RP) {
-      const AP = JP[0][0],
-        fP = [],
-        sP = [];
-      for (const [SP, lP] of JP) GP(fP, sP, [SP[0] - AP[0], SP[1] - AP[1], SP[2] - AP[2]], lP);
-      return PP.createGameMesh({
-        positions: fP,
-        indices: sP
-      }, RP, AP)
+    function mt(tt, pt, ht) {
+      const Lt = pt[0][0],
+        Rt = [],
+        At = [];
+      for (const [bt, Gt] of pt) Ut(Rt, At, [bt[0] - Lt[0], bt[1] - Lt[1], bt[2] - Lt[2]], Gt);
+      return tt.createGameMesh({
+        positions: Rt,
+        indices: At
+      }, ht, Lt)
     }
 
-    function jP(PP, JP, RP, AP) {
-      const fP = [],
-        sP = [];
-      for (const [SP, lP, wP, IP, gP, jP] of JP) GP(fP, sP, [IP + .5, gP + .5, jP + .5], [SP, lP, wP]);
-      return PP.createGameMesh({
-        positions: fP,
-        indices: sP
-      }, RP, AP)
+    function Tt(tt, pt, ht, Lt) {
+      const Rt = [],
+        At = [];
+      for (const [bt, Gt, et, kt, mt, Tt] of pt) Ut(Rt, At, [kt + .5, mt + .5, Tt + .5], [bt, Gt, et]);
+      return tt.createGameMesh({
+        positions: Rt,
+        indices: At
+      }, ht, Lt)
     }
 
-    function vP(PP, JP, RP, sP, SP) {
-      let [GP, lP, wP] = RP, [IP, gP, jP] = sP;
-      const vP = PP.length / 3;
-      for (let fP = 4 * SP; fP < 4 * SP + 4; fP++) PP.push(AP[3 * fP] * IP / 2 + GP, AP[3 * fP + 1] * gP / 2 + lP, AP[3 * fP + 2] * jP / 2 + wP);
-      for (const AP of fP) JP.push(vP + AP)
+    function Ot(tt, pt, ht, At, bt) {
+      let [Ut, Gt, et] = ht, [kt, mt, Tt] = At;
+      const Ot = tt.length / 3;
+      for (let Rt = 4 * bt; Rt < 4 * bt + 4; Rt++) tt.push(Lt[3 * Rt] * kt / 2 + Ut, Lt[3 * Rt + 1] * mt / 2 + Gt, Lt[3 * Rt + 2] * Tt / 2 + et);
+      for (const Lt of Rt) pt.push(Ot + Lt)
     }
   },
-  42481: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => BP
+  42771: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => wt
     });
-    var AP = RP(940),
-      fP = RP(115),
-      sP = RP(3587),
-      SP = RP(41715),
-      GP = RP(42490),
-      lP = RP(898),
-      wP = RP(40004),
-      IP = RP(23);
-    const gP = [.5, .75],
-      jP = [.9, 1.1],
-      vP = lP.d.nx * lP.d.playerEyeToHeightRatio;
-    class yP {
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pP;
-        this.localPlayerId = PP, this.ambientLoops = JP, this.loops = [null, null], this.levels = [0, 0], this.volumeWatch = null, this.adWatch = null, this.placed = [
+    var Lt = ht(900),
+      Rt = ht(97),
+      At = ht(3658),
+      bt = ht(41982),
+      Ut = ht(42776),
+      Gt = ht(864),
+      et = ht(40308),
+      kt = ht(26);
+    const mt = [.5, .75],
+      Tt = [.9, 1.1],
+      Ot = Gt.e.Di * Gt.e.playerEyeToHeightRatio;
+    class rt {
+      constructor(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Kt;
+        this.localPlayerId = tt, this.ambientLoops = pt, this.loops = [null, null], this.levels = [0, 0], this.volumeWatch = null, this.adWatch = null, this.placed = [
           [0, 0, 0],
           [0, 0, 0]
         ], this.ear = [0, 0, 0], this.upStretch = 1, this.downStretch = 1, this.nearest = [0, 0, 0], this.nearestSq = 1 / 0, this.nearestCell = [0, 0, 0], this.nearestId = 0, this.firstCell = [0, 0, 0], this.firstId = 0, this.secondCell = [0, 0, 0], this.secondId = 0, this.second = [0, 0, 0], this.popAt = [0, 0, 0], this.popSettings = {
-          aJ: this.popAt,
+          gA: this.popAt,
           maxHearDist: 6,
           refDistance: 2
         }, this.loopsOn = !0, this.relevel = () => {
-          var PP, JP;
-          null === (PP = this.loops[0]) || void 0 === PP || PP.setRelativeVolume(this.levels[0]), null === (JP = this.loops[1]) || void 0 === JP || JP.setRelativeVolume(this.levels[1])
+          var tt, pt;
+          null === (tt = this.loops[0]) || void 0 === tt || tt.setRelativeVolume(this.levels[0]), null === (pt = this.loops[1]) || void 0 === pt || pt.setRelativeVolume(this.levels[1])
         }
       }
-      beginSweep(PP, JP, RP) {
-        HP(this.ear, PP[0], PP[1] + vP, PP[2]), this.downStretch = Math.max(1, 9 / Math.max(this.ear[1] - JP, .001)), this.upStretch = Math.max(1, 9 / Math.max(RP + 2 - this.ear[1], .001)), this.nearestSq = 1 / 0, this.loopsOn = this.ambientLoops()
+      beginSweep(tt, pt, ht) {
+        ot(this.ear, tt[0], tt[1] + Ot, tt[2]), this.downStretch = Math.max(1, 9 / Math.max(this.ear[1] - pt, .001)), this.upStretch = Math.max(1, 9 / Math.max(ht + 2 - this.ear[1], .001)), this.nearestSq = 1 / 0, this.loopsOn = this.ambientLoops()
       }
-      offer(PP, JP, RP, AP) {
+      offer(tt, pt, ht, Lt) {
         if (!this.loopsOn) return;
-        const fP = this.earSq(PP + .5, JP + 1, RP + .5);
-        fP < this.nearestSq && (this.nearestSq = fP, HP(this.nearest, PP + .5, JP + 1, RP + .5), HP(this.nearestCell, PP, JP, RP), this.nearestId = AP)
+        const Rt = this.earSq(tt + .5, pt + 1, ht + .5);
+        Rt < this.nearestSq && (this.nearestSq = Rt, ot(this.nearest, tt + .5, pt + 1, ht + .5), ot(this.nearestCell, tt, pt, ht), this.nearestId = Lt)
       }
-      endSweep(PP, JP, RP) {
-        !this.loopsOn || this.nearestSq >= 81 ? this.stop() : (this.loops[1] && xP(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < xP(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), LP(this.secondCell, this.firstCell), this.secondId = this.firstId, LP(this.second, this.placed[1])), this.place(PP, 0, this.nearest), LP(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(PP, JP, RP) ? this.place(PP, 1, this.second) : this.stopLoop(1))
+      endSweep(tt, pt, ht) {
+        !this.loopsOn || this.nearestSq >= 81 ? this.stop() : (this.loops[1] && it(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < it(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), qt(this.secondCell, this.firstCell), this.secondId = this.firstId, qt(this.second, this.placed[1])), this.place(tt, 0, this.nearest), qt(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(tt, pt, ht) ? this.place(tt, 1, this.second) : this.stopLoop(1))
       }
-      pop(PP, JP) {
-        var RP;
-        if (xP(JP[0], JP[1], JP[2], this.ear) > 36) return;
-        const AP = (0, wP.h)("lavaPop");
-        AP && (LP(this.popAt, JP), null === (RP = PP.playSound(this.localPlayerId, AP, ZP(gP), ZP(jP), this.popSettings)) || void 0 === RP || RP.setPannerAttr(zP))
+      pop(tt, pt) {
+        var ht;
+        if (it(pt[0], pt[1], pt[2], this.ear) > 36) return;
+        const Lt = (0, et.e)("lavaPop");
+        Lt && (qt(this.popAt, pt), null === (ht = tt.playSound(this.localPlayerId, Lt, It(mt), It(Tt), this.popSettings)) || void 0 === ht || ht.setPannerAttr(ft))
       }
-      loopAt(PP) {
-        return this.loops[PP] ? this.placed[PP] : null
+      loopAt(tt) {
+        return this.loops[tt] ? this.placed[tt] : null
       }
       stop() {
-        this.stopLoop(0), this.stopLoop(1), this.volumeWatch && (IP.m.unsubscribe(this.volumeWatch), this.volumeWatch = null), this.adWatch && (IP.m.unsubscribe(this.adWatch), this.adWatch = null)
+        this.stopLoop(0), this.stopLoop(1), this.volumeWatch && (kt.m.unsubscribe(this.volumeWatch), this.volumeWatch = null), this.adWatch && (kt.m.unsubscribe(this.adWatch), this.adWatch = null)
       }
-      pickSecond(PP, JP, RP) {
+      pickSecond(tt, pt, ht) {
         let {
-          xs: AP,
-          ys: fP,
-          zs: sP,
-          blockIds: SP
-        } = JP, GP = -1, lP = 81;
-        for (let zP = 0; zP < RP; zP++) {
-          const PP = AP[zP] + .5,
-            JP = fP[zP] + 1,
-            RP = sP[zP] + .5;
-          if (xP(PP, JP, RP, this.nearest) < 25) continue;
-          const SP = this.earSq(PP, JP, RP);
-          SP < lP && (lP = SP, GP = zP)
+          xs: Lt,
+          ys: Rt,
+          zs: At,
+          blockIds: bt
+        } = pt, Ut = -1, Gt = 81;
+        for (let ft = 0; ft < ht; ft++) {
+          const tt = Lt[ft] + .5,
+            pt = Rt[ft] + 1,
+            ht = At[ft] + .5;
+          if (it(tt, pt, ht, this.nearest) < 25) continue;
+          const bt = this.earSq(tt, pt, ht);
+          bt < Gt && (Gt = bt, Ut = ft)
         }
-        const [wP, IP, gP] = this.secondCell, [jP, vP, yP] = this.second;
-        return !!(this.loops[1] && PP.getBlockId(wP, IP, gP) === this.secondId && 0 === PP.getBlockId(wP, IP + 1, gP) && xP(jP, vP, yP, this.nearest) >= 25 && Math.sqrt(this.earSq(jP, vP, yP)) < Math.min(9, Math.sqrt(lP) + 2)) || !(GP < 0) && (HP(this.secondCell, AP[GP], fP[GP], sP[GP]), this.secondId = SP[GP], HP(this.second, AP[GP] + .5, fP[GP] + 1, sP[GP] + .5), !0)
+        const [et, kt, mt] = this.secondCell, [Tt, Ot, rt] = this.second;
+        return !!(this.loops[1] && tt.getBlockId(et, kt, mt) === this.secondId && 0 === tt.getBlockId(et, kt + 1, mt) && it(Tt, Ot, rt, this.nearest) >= 25 && Math.sqrt(this.earSq(Tt, Ot, rt)) < Math.min(9, Math.sqrt(Gt) + 2)) || !(Ut < 0) && (ot(this.secondCell, Lt[Ut], Rt[Ut], At[Ut]), this.secondId = bt[Ut], ot(this.second, Lt[Ut] + .5, Rt[Ut] + 1, At[Ut] + .5), !0)
       }
-      place(PP, JP, RP) {
-        const AP = Math.sqrt(this.earSq(RP[0], RP[1], RP[2])),
-          fP = Math.max(0, Math.min(1, (9 - AP) / 5)),
-          sP = Math.sqrt(xP(RP[0], RP[1] + vP, RP[2], this.ear)),
-          SP = .6 * fP * Math.min(1, 4 / sP);
-        LP(this.placed[JP], RP);
-        const GP = this.loops[JP];
-        GP ? Math.abs(SP - this.levels[JP]) > .002 && (this.levels[JP] = SP, GP.setRelativeVolume(SP)) : (this.levels[JP] = SP, this.loops[JP] = PP.playSound(this.localPlayerId, "lavaNear", SP, 1, void 0, !0), this.volumeWatch ??= IP.m.subscribe("appManagerUpdated|soundVolume", this.relevel), this.adWatch ??= IP.m.subscribe("appManagerUpdated|soundOnFromAd", this.relevel))
+      place(tt, pt, ht) {
+        const Lt = Math.sqrt(this.earSq(ht[0], ht[1], ht[2])),
+          Rt = Math.max(0, Math.min(1, (9 - Lt) / 5)),
+          At = Math.sqrt(it(ht[0], ht[1] + Ot, ht[2], this.ear)),
+          bt = .6 * Rt * Math.min(1, 4 / At);
+        qt(this.placed[pt], ht);
+        const Ut = this.loops[pt];
+        Ut ? Math.abs(bt - this.levels[pt]) > .002 && (this.levels[pt] = bt, Ut.setRelativeVolume(bt)) : (this.levels[pt] = bt, this.loops[pt] = tt.playSound(this.localPlayerId, "lavaNear", bt, 1, void 0, !0), this.volumeWatch ??= kt.m.subscribe("appManagerUpdated|soundVolume", this.relevel), this.adWatch ??= kt.m.subscribe("appManagerUpdated|soundOnFromAd", this.relevel))
       }
-      earSq(PP, JP, RP) {
-        const AP = JP - this.ear[1];
-        return (PP - this.ear[0]) ** 2 + (AP * (AP > 0 ? this.upStretch : this.downStretch)) ** 2 + (RP - this.ear[2]) ** 2
+      earSq(tt, pt, ht) {
+        const Lt = pt - this.ear[1];
+        return (tt - this.ear[0]) ** 2 + (Lt * (Lt > 0 ? this.upStretch : this.downStretch)) ** 2 + (ht - this.ear[2]) ** 2
       }
-      stopLoop(PP) {
-        var JP;
-        null === (JP = this.loops[PP]) || void 0 === JP || JP.stop(), this.loops[PP] = null
+      stopLoop(tt) {
+        var pt;
+        null === (pt = this.loops[tt]) || void 0 === pt || pt.stop(), this.loops[tt] = null
       }
     }
-    const zP = {
+    const ft = {
       panningModel: "equalpower",
       refDistance: 2
     };
 
-    function pP() {
+    function Kt() {
       return !0
     }
 
-    function xP(PP, JP, RP, AP) {
-      return (PP - AP[0]) ** 2 + (JP - AP[1]) ** 2 + (RP - AP[2]) ** 2
+    function it(tt, pt, ht, Lt) {
+      return (tt - Lt[0]) ** 2 + (pt - Lt[1]) ** 2 + (ht - Lt[2]) ** 2
     }
 
-    function LP(PP, JP) {
-      PP[0] = JP[0], PP[1] = JP[1], PP[2] = JP[2]
+    function qt(tt, pt) {
+      tt[0] = pt[0], tt[1] = pt[1], tt[2] = pt[2]
     }
 
-    function HP(PP, JP, RP, AP) {
-      PP[0] = JP, PP[1] = RP, PP[2] = AP
+    function ot(tt, pt, ht, Lt) {
+      tt[0] = pt, tt[1] = ht, tt[2] = Lt
     }
 
-    function ZP(PP) {
-      let [JP, RP] = PP;
-      return JP + Math.random() * (RP - JP)
+    function It(tt) {
+      let [pt, ht] = tt;
+      return pt + Math.random() * (ht - pt)
     }
-    const nP = 17,
-      DP = Math.ceil(4.25),
-      TP = 64,
-      hP = 6 - .3 * Math.SQRT2,
-      aP = {
+    const Qt = 17,
+      Yt = Math.ceil(4.25),
+      Bt = 64,
+      Dt = 6 - .3 * Math.SQRT2,
+      Mt = {
         colours: [
           [255, 205, 95],
           [255, 120, 35]
@@ -1669,10 +1669,10 @@ export const modules = {
         lift: -.1,
         spread: .3,
         count: 1,
-        blendMode: sP.g.Add,
+        blendMode: At.h.Add,
         soft: !1
       },
-      YP = {
+      Ct = {
         colours: [
           [255, 185, 60],
           [255, 85, 20]
@@ -1684,10 +1684,10 @@ export const modules = {
         lift: -9,
         spread: .55,
         count: 6,
-        blendMode: sP.g.Add,
+        blendMode: At.h.Add,
         soft: !1
       },
-      iP = {
+      jt = {
         colours: [
           [72, 66, 64],
           [46, 43, 43]
@@ -1699,49 +1699,49 @@ export const modules = {
         lift: .1,
         spread: .15,
         count: 1,
-        blendMode: sP.g.Standard,
+        blendMode: At.h.Standard,
         soft: !1,
         texture: "pixel_puff_6"
       },
-      WP = {
-        ...iP,
+      lt = {
+        ...jt,
         size: [.165, .3],
         life: [2.2, 3.4],
         power: [.3, .5],
         lift: .08,
         spread: .12
       },
-      mP = [.45, 0, .45],
-      OP = [.04, 0, .04],
-      rP = [.08, 0, .08],
-      XP = [.35, 0, .35];
+      Xt = [.45, 0, .45],
+      st = [.04, 0, .04],
+      dt = [.08, 0, .08],
+      Wt = [.35, 0, .35];
 
-    function oP(PP, JP) {
-      return Math.ceil((JP * PP.life[1] + 1) * PP.count)
+    function ut(tt, pt) {
+      return Math.ceil((pt * tt.life[1] + 1) * tt.count)
     }
-    const NP = oP(aP, 4),
-      cP = oP(YP, .5),
-      FP = oP(iP, .5),
-      kP = oP(WP, .6);
+    const Pt = ut(Mt, 4),
+      gt = ut(Ct, .5),
+      Ft = ut(jt, .5),
+      nt = ut(lt, .6);
 
-    function qP(PP, JP, RP, AP, fP, sP, SP) {
-      PP.xs[JP] = RP, PP.ys[JP] = AP, PP.zs[JP] = fP, PP.blockIds[JP] = sP, PP.surfaceYs[JP] = SP
+    function vt(tt, pt, ht, Lt, Rt, At, bt) {
+      tt.xs[pt] = ht, tt.ys[pt] = Lt, tt.zs[pt] = Rt, tt.blockIds[pt] = At, tt.surfaceYs[pt] = bt
     }
 
-    function eP() {
+    function Zt() {
       return {
-        xs: new Int32Array(TP),
-        ys: new Int32Array(TP),
-        zs: new Int32Array(TP),
-        blockIds: new Uint16Array(TP),
-        surfaceYs: new Float32Array(TP)
+        xs: new Int32Array(Bt),
+        ys: new Int32Array(Bt),
+        zs: new Int32Array(Bt),
+        blockIds: new Uint16Array(Bt),
+        surfaceYs: new Float32Array(Bt)
       }
     }
-    class dP {
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.localPlayerId = PP, this.sounds = JP, this.lava = new Uint8Array(65536), this.fluidColumn = (0, SP.v)(), this.embers = new GP.i(aP, NP, mP), this.pops = new GP.i(YP, cP, OP), this.popSmoke = new GP.i(iP, FP, rP), this.smoke = new GP.i(WP, kP, XP), this.live = eP(), this.count = 0, this.next = eP(), this.seen = 0, this.nearLive = eP(), this.nearCount = 0, this.nearNext = eP(), this.nearSeen = 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(DP * nP), this.heights = new Int32Array(DP * nP), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0];
-        for (const RP of (0, SP.p)("lava")) this.lava[RP] = 1
+    class yt {
+      constructor(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.localPlayerId = tt, this.sounds = pt, this.lava = new Uint8Array(65536), this.fluidColumn = (0, bt.q)(), this.embers = new Ut.f(Mt, Pt, Xt), this.pops = new Ut.f(Ct, gt, st), this.popSmoke = new Ut.f(jt, Ft, dt), this.smoke = new Ut.f(lt, nt, Wt), this.live = Zt(), this.count = 0, this.next = Zt(), this.seen = 0, this.nearLive = Zt(), this.nearCount = 0, this.nearNext = Zt(), this.nearSeen = 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(Yt * Qt), this.heights = new Int32Array(Yt * Qt), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0];
+        for (const ht of (0, bt.i)("lava")) this.lava[ht] = 1
       }
       get sourceCount() {
         return this.count
@@ -1749,318 +1749,318 @@ export const modules = {
       drawNoParticles() {
         this.embers.hide(), this.pops.hide(), this.popSmoke.hide(), this.smoke.hide()
       }
-      onAfterRender(PP, JP) {
+      onAfterRender(tt, pt) {
         this.frame++;
-        const RP = PP.particlesEnabled();
-        if (RP || this.sounds) {
-          if (this.band < 4) this.sweepBand(PP);
+        const ht = tt.particlesEnabled();
+        if (ht || this.sounds) {
+          if (this.band < 4) this.sweepBand(tt);
           else {
-            const JP = performance.now();
-            if (JP - this.lastSweepMs >= 500) {
-              const RP = PP.getPositionView(this.localPlayerId);
-              if (!RP) return void this.reset();
-              this.lastSweepMs = JP, this.startSweep(RP), this.sweepBand(PP)
+            const pt = performance.now();
+            if (pt - this.lastSweepMs >= 500) {
+              const ht = tt.getPositionView(this.localPlayerId);
+              if (!ht) return void this.reset();
+              this.lastSweepMs = pt, this.startSweep(ht), this.sweepBand(tt)
             }
           }
-          this.emit(PP, Math.min(JP, 250) / 1e3, RP)
+          this.emit(tt, Math.min(pt, 250) / 1e3, ht)
         } else this.reset()
       }
       dispose() {
         this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset()
       }
       reset() {
-        var PP;
-        this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, null === (PP = this.sounds) || void 0 === PP || PP.stop()
+        var tt;
+        this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, null === (tt = this.sounds) || void 0 === tt || tt.stop()
       }
-      startSweep(PP) {
-        var JP;
-        this.x0 = Math.floor(PP[0]) - 8, this.y0 = Math.floor(PP[1]) - 5, this.z0 = Math.floor(PP[2]) - 8, this.seen = 0, this.nearSeen = 0, this.ear[0] = PP[0], this.ear[1] = PP[1] + vP, this.ear[2] = PP[2], this.feetY = PP[1], this.band = 0, null === (JP = this.sounds) || void 0 === JP || JP.beginSweep(PP, this.y0, this.y0 + 5 + 3)
+      startSweep(tt) {
+        var pt;
+        this.x0 = Math.floor(tt[0]) - 8, this.y0 = Math.floor(tt[1]) - 5, this.z0 = Math.floor(tt[2]) - 8, this.seen = 0, this.nearSeen = 0, this.ear[0] = tt[0], this.ear[1] = tt[1] + Ot, this.ear[2] = tt[2], this.feetY = tt[1], this.band = 0, null === (pt = this.sounds) || void 0 === pt || pt.beginSweep(tt, this.y0, this.y0 + 5 + 3)
       }
-      sweepBand(PP) {
+      sweepBand(tt) {
         const {
-          ids: JP,
-          heights: RP,
-          next: AP,
-          nearNext: fP,
-          ear: sP,
-          x0: GP,
-          y0: lP
-        } = this, wP = this.z0 + this.band * DP, IP = Math.min(wP + DP, this.z0 + nP), gP = (IP - wP) * nP;
-        PP.readColumnTops(GP, wP, GP + nP, IP, lP, lP + 5 + 3 + 1, this.lava, JP, RP);
-        const jP = PP.drawsLoweredFluidTops();
-        for (let zP = 0; zP < gP; zP++) {
-          var vP;
-          const lP = JP[zP];
-          if (0 === lP) continue;
-          const IP = GP + zP % nP,
-            gP = RP[zP],
-            yP = wP + Math.floor(zP / nP);
-          if (!PP.isBlockInLoadedChunk(IP, gP + 1, yP) || 0 !== PP.getBlockId(IP, gP + 1, yP)) continue;
-          null === (vP = this.sounds) || void 0 === vP || vP.offer(IP, gP, yP, lP), this.seen++;
-          const pP = this.seen <= TP ? this.seen - 1 : Math.floor(Math.random() * this.seen),
-            xP = gP + 1 - (jP ? (this.fluidColumn[lP] & SP.d) / 16 : 0);
-          pP < TP && qP(AP, pP, IP, gP, yP, lP, xP);
-          const LP = IP + .5 - sP[0],
-            HP = yP + .5 - sP[2],
-            ZP = Math.max(Math.abs(xP - sP[1]), Math.abs(xP - this.feetY));
-          if (LP * LP + ZP * ZP + HP * HP <= hP * hP) {
+          ids: pt,
+          heights: ht,
+          next: Lt,
+          nearNext: Rt,
+          ear: At,
+          x0: Ut,
+          y0: Gt
+        } = this, et = this.z0 + this.band * Yt, kt = Math.min(et + Yt, this.z0 + Qt), mt = (kt - et) * Qt;
+        tt.readColumnTops(Ut, et, Ut + Qt, kt, Gt, Gt + 5 + 3 + 1, this.lava, pt, ht);
+        const Tt = tt.drawsLoweredFluidTops();
+        for (let ft = 0; ft < mt; ft++) {
+          var Ot;
+          const Gt = pt[ft];
+          if (0 === Gt) continue;
+          const kt = Ut + ft % Qt,
+            mt = ht[ft],
+            rt = et + Math.floor(ft / Qt);
+          if (!tt.isBlockInLoadedChunk(kt, mt + 1, rt) || 0 !== tt.getBlockId(kt, mt + 1, rt)) continue;
+          null === (Ot = this.sounds) || void 0 === Ot || Ot.offer(kt, mt, rt, Gt), this.seen++;
+          const Kt = this.seen <= Bt ? this.seen - 1 : Math.floor(Math.random() * this.seen),
+            it = mt + 1 - (Tt ? (this.fluidColumn[Gt] & bt.c) / 16 : 0);
+          Kt < Bt && vt(Lt, Kt, kt, mt, rt, Gt, it);
+          const qt = kt + .5 - At[0],
+            ot = rt + .5 - At[2],
+            It = Math.max(Math.abs(it - At[1]), Math.abs(it - this.feetY));
+          if (qt * qt + It * It + ot * ot <= Dt * Dt) {
             this.nearSeen++;
-            const PP = this.nearSeen <= TP ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
-            PP < TP && qP(fP, PP, IP, gP, yP, lP, xP)
+            const tt = this.nearSeen <= Bt ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
+            tt < Bt && vt(Rt, tt, kt, mt, rt, Gt, it)
           }
         }
-        var yP;
-        (this.band++, 4 === this.band) && (this.count = Math.min(this.seen, TP), this.next = this.live, this.live = AP, this.nearCount = Math.min(this.nearSeen, TP), this.nearNext = this.nearLive, this.nearLive = fP, null === (yP = this.sounds) || void 0 === yP || yP.endSweep(PP, AP, this.count))
+        var rt;
+        (this.band++, 4 === this.band) && (this.count = Math.min(this.seen, Bt), this.next = this.live, this.live = Lt, this.nearCount = Math.min(this.nearSeen, Bt), this.nearNext = this.nearLive, this.nearLive = Rt, null === (rt = this.sounds) || void 0 === rt || rt.endSweep(tt, Lt, this.count))
       }
-      emit(PP, JP, RP) {
-        const AP = this.count;
-        if (0 === AP) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
-        var fP;
-        (this.emberBudget = KP(this.emberBudget, AP, 3, 4, JP), this.popBudget = KP(this.popBudget, this.nearCount, 14, .5, JP), this.smokeBudget = KP(this.smokeBudget, AP, 6, .6, JP), RP && this.emberBudget >= 1 && this.pickCell(PP, this.live, AP, 0) && this.embers.emit(PP, this.centre, this.frame) && this.emberBudget--, RP && this.smokeBudget >= 1 && this.pickCell(PP, this.live, AP, 0) && this.smoke.emit(PP, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(PP, this.nearLive, this.nearCount, .3) && (!RP || this.pops.emit(PP, this.centre, this.frame))) && (RP && this.popSmoke.emit(PP, this.centre, this.frame), null === (fP = this.sounds) || void 0 === fP || fP.pop(PP, this.centre), this.popBudget--)
+      emit(tt, pt, ht) {
+        const Lt = this.count;
+        if (0 === Lt) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
+        var Rt;
+        (this.emberBudget = Nt(this.emberBudget, Lt, 3, 4, pt), this.popBudget = Nt(this.popBudget, this.nearCount, 14, .5, pt), this.smokeBudget = Nt(this.smokeBudget, Lt, 6, .6, pt), ht && this.emberBudget >= 1 && this.pickCell(tt, this.live, Lt, 0) && this.embers.emit(tt, this.centre, this.frame) && this.emberBudget--, ht && this.smokeBudget >= 1 && this.pickCell(tt, this.live, Lt, 0) && this.smoke.emit(tt, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(tt, this.nearLive, this.nearCount, .3) && (!ht || this.pops.emit(tt, this.centre, this.frame))) && (ht && this.popSmoke.emit(tt, this.centre, this.frame), null === (Rt = this.sounds) || void 0 === Rt || Rt.pop(tt, this.centre), this.popBudget--)
       }
-      pickCell(PP, JP, RP, AP) {
-        const fP = Math.floor(Math.random() * RP),
-          sP = JP.xs[fP],
-          SP = JP.ys[fP],
-          GP = JP.zs[fP];
-        if (PP.getBlockId(sP, SP, GP) !== JP.blockIds[fP] || 0 !== PP.getBlockId(sP, SP + 1, GP)) return !1;
-        const lP = this.centre;
-        return lP[0] = sP + .5 + AP * (2 * Math.random() - 1), lP[1] = JP.surfaceYs[fP], lP[2] = GP + .5 + AP * (2 * Math.random() - 1), !0
+      pickCell(tt, pt, ht, Lt) {
+        const Rt = Math.floor(Math.random() * ht),
+          At = pt.xs[Rt],
+          bt = pt.ys[Rt],
+          Ut = pt.zs[Rt];
+        if (tt.getBlockId(At, bt, Ut) !== pt.blockIds[Rt] || 0 !== tt.getBlockId(At, bt + 1, Ut)) return !1;
+        const Gt = this.centre;
+        return Gt[0] = At + .5 + Lt * (2 * Math.random() - 1), Gt[1] = pt.surfaceYs[Rt], Gt[2] = Ut + .5 + Lt * (2 * Math.random() - 1), !0
       }
     }
 
-    function KP(PP, JP, RP, AP, fP) {
-      return Math.min(PP + Math.min(JP / RP, AP) * fP, 2)
+    function Nt(tt, pt, ht, Lt, Rt) {
+      return Math.min(tt + Math.min(pt / ht, Lt) * Rt, 2)
     }
 
-    function BP(PP, JP) {
-      let RP;
-      const sP = new dP(PP, new yP(PP, JP));
+    function wt(tt, pt) {
+      let ht;
+      const At = new yt(tt, new rt(tt, pt));
       return {
-        onCreate(PP) {
-          RP = PP,
+        onCreate(tt) {
+          ht = tt,
             function() {
-              return "undefined" !== typeof window && (PP = (0, fP.isMobile)(), JP = (0, AP.b)(), PP && null !== JP && QP.has(JP));
-              var PP, JP
-            }() && sP.drawNoParticles()
+              return "undefined" !== typeof window && (tt = (0, Rt.isMobile)(), pt = (0, Lt.b)(), tt && null !== pt && xt.has(pt));
+              var tt, pt
+            }() && At.drawNoParticles()
         },
-        onAfterRender(PP) {
-          sP.onAfterRender(RP, PP)
+        onAfterRender(tt) {
+          At.onAfterRender(ht, tt)
         },
         onClose() {
-          sP.dispose()
+          At.dispose()
         }
       }
     }
-    const QP = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"])
+    const xt = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"])
   },
-  11067: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => sP,
-      h: () => fP
+  11341: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At,
+      e: () => Rt
     });
-    var AP = RP(23);
-    const fP = "localBlockBroken";
+    var Lt = ht(26);
+    const Rt = "localBlockBroken";
 
-    function sP() {
+    function At() {
       return {
-        onPlayerChangeBlock(PP, JP, RP, sP, SP, GP) {
-          "Air" === GP && AP.m.lg(fP)
+        onPlayerChangeBlock(tt, pt, ht, At, bt, Ut) {
+          "Air" === Ut && Lt.m.bm(Rt)
         }
       }
     }
   },
-  42490: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP,
-      i: () => sP
+  42776: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Lt,
+      f: () => At
     });
-    const AP = 1 / .6,
-      fP = {
+    const Lt = 1 / .6,
+      Rt = {
         kind: "smokePuff"
       };
-    class sP {
-      constructor(PP, JP, RP) {
-        this.style = PP, this.capacity = JP, this.half = RP, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class At {
+      constructor(tt, pt, ht) {
+        this.style = tt, this.capacity = pt, this.half = ht, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(PP, JP, RP) {
-        var AP;
-        let fP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (RP === this.lastFrame) return !1;
-        if (this.lastFrame = RP, this.hidden) return !0;
+      emit(tt, pt, ht) {
+        var Lt;
+        let Rt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (ht === this.lastFrame) return !1;
+        if (this.lastFrame = ht, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const sP = null !== (AP = this.particles) && void 0 !== AP ? AP : this.make(PP, JP, RP);
-        return sP && (sP.moveTo(JP, this.half), sP.emit(fP)), !0
+        const At = null !== (Lt = this.particles) && void 0 !== Lt ? Lt : this.make(tt, pt, ht);
+        return At && (At.moveTo(pt, this.half), At.emit(Rt)), !0
       }
-      make(PP, JP, RP) {
-        if (RP - this.failedFrame < this.retryFrames && RP >= this.failedFrame) return null;
-        const sP = PP.createParticles(function(PP, JP) {
-          var RP;
+      make(tt, pt, ht) {
+        if (ht - this.failedFrame < this.retryFrames && ht >= this.failedFrame) return null;
+        const At = tt.createParticles(function(tt, pt) {
+          var ht;
           const [
-            [sP, SP, GP],
-            [lP, wP, IP]
-          ] = PP.colours, [gP, jP] = "number" === typeof PP.alpha ? [PP.alpha, PP.alpha] : PP.alpha;
+            [At, bt, Ut],
+            [Gt, et, kt]
+          ] = tt.colours, [mt, Tt] = "number" === typeof tt.alpha ? [tt.alpha, tt.alpha] : tt.alpha;
           return {
-            texture: null !== (RP = PP.texture) && void 0 !== RP ? RP : PP.soft ? fP : "square_particle",
-            capacity: JP,
-            minLifeTime: PP.life[0] / AP,
-            maxLifeTime: PP.life[1] / AP,
-            minEmitPower: PP.power[0] * AP,
-            maxEmitPower: PP.power[1] * AP,
-            minSize: PP.size[0],
-            maxSize: PP.size[1],
+            texture: null !== (ht = tt.texture) && void 0 !== ht ? ht : tt.soft ? Rt : "square_particle",
+            capacity: pt,
+            minLifeTime: tt.life[0] / Lt,
+            maxLifeTime: tt.life[1] / Lt,
+            minEmitPower: tt.power[0] * Lt,
+            maxEmitPower: tt.power[1] * Lt,
+            minSize: tt.size[0],
+            maxSize: tt.size[1],
             emitRate: 0,
-            gravity: [0, PP.lift * AP * AP, 0],
-            dir1: [-PP.spread, 1, -PP.spread],
-            dir2: [PP.spread, 1, PP.spread],
+            gravity: [0, tt.lift * Lt * Lt, 0],
+            dir1: [-tt.spread, 1, -tt.spread],
+            dir2: [tt.spread, 1, tt.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [sP, SP, GP, gP],
-              maxColor: [lP, wP, IP, jP]
+              minColor: [At, bt, Ut, mt],
+              maxColor: [Gt, et, kt, Tt]
             }, {
               timeFraction: 1,
-              minColor: [sP, SP, GP, 0],
-              maxColor: [lP, wP, IP, 0]
+              minColor: [At, bt, Ut, 0],
+              maxColor: [Gt, et, kt, 0]
             }],
-            blendMode: PP.blendMode
+            blendMode: tt.blendMode
           }
         }(this.style, this.capacity), {
-          pos: JP,
+          pos: pt,
           half: this.half
         });
-        return sP.isLive() ? (this.retryFrames = 0, this.particles = sP, sP) : (sP.dispose(), this.failedFrame = RP, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return At.isLive() ? (this.retryFrames = 0, this.particles = At, At) : (At.dispose(), this.failedFrame = ht, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var PP;
-        null === (PP = this.particles) || void 0 === PP || PP.stop(), this.particles = null, this.retryFrames = 0
+        var tt;
+        null === (tt = this.particles) || void 0 === tt || tt.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  40778: (PP, JP, RP) => {
-    function AP(PP, JP) {
-      return null === PP || null === JP ? PP === JP : PP[0] === JP[0] && PP[1] === JP[1] && PP[2] === JP[2]
+  41038: (tt, pt, ht) => {
+    function Lt(tt, pt) {
+      return null === tt || null === pt ? tt === pt : tt[0] === pt[0] && tt[1] === pt[1] && tt[2] === pt[2]
     }
 
-    function fP(PP) {
-      return [PP[0] + .5, PP[1] + .5, PP[2] + .5]
+    function Rt(tt) {
+      return [tt[0] + .5, tt[1] + .5, tt[2] + .5]
     }
-    RP.d(JP, {
-      d: () => fP,
-      e: () => AP
+    ht.d(pt, {
+      b: () => Rt,
+      c: () => Lt
     })
   },
-  41715: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => pP,
-      h: () => zP,
-      l: () => HP,
-      p: () => vP,
-      t: () => gP,
-      u: () => GP,
-      v: () => xP,
-      x: () => lP,
-      z: () => jP
+  41982: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Kt,
+      g: () => ft,
+      h: () => ot,
+      i: () => Ot,
+      j: () => mt,
+      m: () => Ut,
+      q: () => it,
+      s: () => Gt,
+      v: () => Tt
     });
-    var AP = RP(11740),
-      fP = RP(11649);
-    const sP = AP.i.map((PP => {
-        const JP = (0, AP.e)(PP.source, PP.reach).map((PP => fP.f[PP].id)),
-          RP = "water" === PP.family;
+    var Lt = ht(12029),
+      Rt = ht(11932);
+    const At = Lt.p.map((tt => {
+        const pt = (0, Lt.k)(tt.source, tt.reach).map((tt => Rt.g[tt].id)),
+          ht = "water" === tt.family;
         return Object.freeze({
-          name: PP.kind,
-          family: PP.family,
-          reach: PP.reach,
-          stepTicks: RP ? 5 : 10,
-          slopeDistance: RP ? 4 : 2,
-          sourceId: fP.f[PP.source].id,
-          fallingId: fP.f[(0, AP.c)(PP.source)].id,
-          flowingIds: Object.freeze(JP),
-          makesSources: RP,
-          stillId: fP.f[PP.still].id
+          name: tt.kind,
+          family: tt.family,
+          reach: tt.reach,
+          stepTicks: ht ? 5 : 10,
+          slopeDistance: ht ? 4 : 2,
+          sourceId: Rt.g[tt.source].id,
+          fallingId: Rt.g[(0, Lt.h)(tt.source)].id,
+          flowingIds: Object.freeze(pt),
+          makesSources: ht,
+          stillId: Rt.g[tt.still].id
         })
       })),
-      SP = new Map;
-    for (const ZP of sP) SP.set(ZP.sourceId, Object.freeze({
-      kind: ZP,
+      bt = new Map;
+    for (const It of At) bt.set(It.sourceId, Object.freeze({
+      kind: It,
       state: "source",
-      distance: 0
-    })), SP.set(ZP.fallingId, Object.freeze({
-      kind: ZP,
+      LO: 0
+    })), bt.set(It.fallingId, Object.freeze({
+      kind: It,
       state: "falling",
-      distance: 0
-    })), ZP.flowingIds.forEach(((PP, JP) => {
-      SP.set(PP, Object.freeze({
-        kind: ZP,
+      LO: 0
+    })), It.flowingIds.forEach(((tt, pt) => {
+      bt.set(tt, Object.freeze({
+        kind: It,
         state: "flowing",
-        distance: JP + 1
+        LO: pt + 1
       }))
     }));
 
-    function GP(PP) {
-      return sP.find((JP => JP.name === PP))
+    function Ut(tt) {
+      return At.find((pt => pt.name === tt))
     }
 
-    function lP(PP) {
-      return null === PP ? void 0 : SP.get(PP)
+    function Gt(tt) {
+      return null === tt ? void 0 : bt.get(tt)
     }
-    const wP = new Uint8Array(65536);
-    for (const [ZP, nP] of SP) wP[ZP] = "source" === nP.state ? 1 : 2;
-    const IP = new Map;
-    for (const ZP of sP) IP.set(ZP.stillId, ZP.family);
+    const et = new Uint8Array(65536);
+    for (const [It, Qt] of bt) et[It] = "source" === Qt.state ? 1 : 2;
+    const kt = new Map;
+    for (const It of At) kt.set(It.stillId, It.family);
 
-    function gP(PP) {
-      var JP, RP;
-      return null !== (JP = null === (RP = lP(PP)) || void 0 === RP ? void 0 : RP.kind.family) && void 0 !== JP ? JP : jP(PP)
+    function mt(tt) {
+      var pt, ht;
+      return null !== (pt = null === (ht = Gt(tt)) || void 0 === ht ? void 0 : ht.kind.family) && void 0 !== pt ? pt : Tt(tt)
     }
 
-    function jP(PP) {
-      var JP;
-      return null === PP ? null : null !== (JP = IP.get(PP)) && void 0 !== JP ? JP : null
+    function Tt(tt) {
+      var pt;
+      return null === tt ? null : null !== (pt = kt.get(tt)) && void 0 !== pt ? pt : null
     }
-    fP.f.Obsidian.id, fP.f["Messy Stone"].id;
+    Rt.g.Obsidian.id, Rt.g["Messy Stone"].id;
 
-    function vP(PP) {
-      return sP.filter((JP => JP.family === PP)).flatMap((PP => [PP.stillId, PP.sourceId, PP.fallingId, ...PP.flowingIds]))
+    function Ot(tt) {
+      return At.filter((pt => pt.family === tt)).flatMap((tt => [tt.stillId, tt.sourceId, tt.fallingId, ...tt.flowingIds]))
     }
-    const yP = 64,
-      zP = 48,
-      pP = 15;
+    const rt = 64,
+      ft = 48,
+      Kt = 15;
 
-    function xP() {
-      let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : function() {
-        let PP = 0;
-        for (const JP of sP) PP = Math.max(PP, JP.stillId, JP.sourceId, JP.fallingId, ...JP.flowingIds);
-        return PP
+    function it() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : function() {
+        let tt = 0;
+        for (const pt of At) tt = Math.max(tt, pt.stillId, pt.sourceId, pt.fallingId, ...pt.flowingIds);
+        return tt
       }() + 1;
-      const JP = new Uint8Array(PP);
-      for (const AP of sP) {
-        const fP = ("water" === AP.family ? 1 : 2) << 4;
-        for (const RP of [AP.stillId, AP.sourceId]) RP < PP && (JP[RP] = fP);
-        for (const sP of [AP.fallingId, ...AP.flowingIds]) sP < PP && (JP[sP] = fP | yP | ("flowing" !== (RP = SP.get(sP)).state ? 0 : 2 + Math.round(12 * RP.distance / RP.kind.reach)))
+      const pt = new Uint8Array(tt);
+      for (const Lt of At) {
+        const Rt = ("water" === Lt.family ? 1 : 2) << 4;
+        for (const ht of [Lt.stillId, Lt.sourceId]) ht < tt && (pt[ht] = Rt);
+        for (const At of [Lt.fallingId, ...Lt.flowingIds]) At < tt && (pt[At] = Rt | rt | ("flowing" !== (ht = bt.get(At)).state ? 0 : 2 + Math.round(12 * ht.LO / ht.kind.reach)))
       }
-      var RP;
-      return JP
+      var ht;
+      return pt
     }
-    let LP = null;
+    let qt = null;
 
-    function HP() {
-      return LP ??= xP(), LP
+    function ot() {
+      return qt ??= it(), qt
     }
   },
-  6917: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => fP,
-      f: () => AP,
-      h: () => sP,
-      i: () => lP,
-      l: () => SP
+  7195: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Rt,
+      g: () => Lt,
+      k: () => At,
+      l: () => Gt,
+      n: () => bt
     });
-    const AP = ["sine", "triangle", "square", "sawtooth"],
-      fP = 55,
-      sP = {
+    const Lt = ["sine", "triangle", "square", "sawtooth"],
+      Rt = 55,
+      At = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -2199,39 +2199,39 @@ export const modules = {
         }
       };
 
-    function SP(PP) {
-      return "string" !== typeof PP ? PP : Object.hasOwn(sP, PP) ? sP[PP] : null
+    function bt(tt) {
+      return "string" !== typeof tt ? tt : Object.hasOwn(At, tt) ? At[tt] : null
     }
 
-    function GP(PP, JP, RP) {
-      return Math.min(RP, Math.max(JP, PP))
+    function Ut(tt, pt, ht) {
+      return Math.min(ht, Math.max(pt, tt))
     }
 
-    function lP(PP) {
-      const JP = GP(PP.durationMs, 10, 500),
-        RP = GP(PP.attackMs, 0, JP),
+    function Gt(tt) {
+      const pt = Ut(tt.durationMs, 10, 500),
+        ht = Ut(tt.attackMs, 0, pt),
         {
-          intonation: fP
-        } = PP;
+          intonation: Rt
+        } = tt;
       return {
-        waveform: AP.includes(PP.waveform) ? PP.waveform : "sine",
-        pitchHz: GP(PP.pitchHz, 20, 4e3),
-        glideSemitones: GP(PP.glideSemitones, -24, 24),
-        durationMs: JP,
-        attackMs: RP,
-        releaseMs: GP(PP.releaseMs, 0, JP - RP),
-        lowpassHz: null === PP.lowpassHz ? null : GP(PP.lowpassHz, 20, 2e4),
-        volume: GP(PP.volume, 0, 2),
+        waveform: Lt.includes(tt.waveform) ? tt.waveform : "sine",
+        pitchHz: Ut(tt.pitchHz, 20, 4e3),
+        glideSemitones: Ut(tt.glideSemitones, -24, 24),
+        durationMs: pt,
+        attackMs: ht,
+        releaseMs: Ut(tt.releaseMs, 0, pt - ht),
+        lowpassHz: null === tt.lowpassHz ? null : Ut(tt.lowpassHz, 20, 2e4),
+        volume: Ut(tt.volume, 0, 2),
         intonation: {
-          variationSemitones: GP(fP.variationSemitones, 0, 6),
-          declineSemitones: GP(fP.declineSemitones, 0, 12),
-          questionRiseSemitones: GP(fP.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: GP(fP.exclaimLiftSemitones, 0, 12)
+          variationSemitones: Ut(Rt.variationSemitones, 0, 6),
+          declineSemitones: Ut(Rt.declineSemitones, 0, 12),
+          questionRiseSemitones: Ut(Rt.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: Ut(Rt.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: GP(PP.syllableMs, 25, 200)
+        syllableMs: Ut(tt.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

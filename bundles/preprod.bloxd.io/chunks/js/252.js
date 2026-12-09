@@ -1,1465 +1,1961 @@
 export const id = 252;
 export const ids = [252];
 export const modules = {
-  39994: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      GiftOpening: () => SJ
-    });
-    var AP = RP(71),
-      fP = RP(1337),
-      sP = RP.n(fP),
-      SP = RP(1442),
-      GP = RP(16),
-      lP = RP(1826),
-      wP = RP(37190),
-      IP = RP(6166),
-      gP = RP(1784),
-      jP = RP(1706),
-      vP = RP(3825),
-      yP = RP(4400),
-      zP = RP(3816),
-      pP = RP(1357),
-      xP = RP(5290),
-      LP = RP(1536);
-    const HP = {
-      festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
-      sweater: "\u2744"
+  43776: (tt, pt, ht) => {
+    var Lt = {
+      "./breach-zero-uncaught.webp": 43782,
+      "./breach-zero.webp": 43787,
+      "./brood-father-uncaught.webp": 43796,
+      "./brood-father.webp": 43804,
+      "./carousel-uncaught.webp": 43808,
+      "./carousel.webp": 43816,
+      "./deadlock-uncaught.webp": 43825,
+      "./deadlock.webp": 43830,
+      "./doom-warlord-uncaught.webp": 43833,
+      "./doom-warlord.webp": 43838,
+      "./frost-revenant-uncaught.webp": 43844,
+      "./frost-revenant.webp": 43851,
+      "./hollow-choir-uncaught.webp": 43858,
+      "./hollow-choir.webp": 43862,
+      "./magma-warden-uncaught.webp": 43865,
+      "./magma-warden.webp": 43872,
+      "./patient-zero-uncaught.webp": 43875,
+      "./patient-zero.webp": 43884,
+      "./siege-engine-uncaught.webp": 43887,
+      "./siege-engine.webp": 43889,
+      "./warp-stalker-uncaught.webp": 43891,
+      "./warp-stalker.webp": 43896
     };
 
-    function ZP(PP) {
+    function Rt(tt) {
+      var pt = At(tt);
+      return ht(pt)
+    }
+
+    function At(tt) {
+      if (!ht.o(Lt, tt)) {
+        var pt = new Error("Cannot find module '" + tt + "'");
+        throw pt.code = "MODULE_NOT_FOUND", pt
+      }
+      return Lt[tt]
+    }
+    Rt.keys = function() {
+      return Object.keys(Lt)
+    }, Rt.resolve = At, tt.exports = Rt, Rt.id = 43776
+  },
+  37479: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt
+    });
+    var Lt = ht(1330),
+      Rt = ht.n(Lt),
+      At = ht(1504);
+
+    function bt(tt) {
       let {
-        wrap: JP,
-        className: RP,
-        rootRef: AP,
-        bodyRef: fP,
-        lidRef: SP,
-        seamRef: GP
-      } = PP;
-      const lP = HP[JP];
-      return (0, LP.jsxs)("div", {
-        className: sP()("GiftBox", `GiftBoxWrap_${JP}`, RP),
-        ref: AP,
-        children: [(0, LP.jsx)("div", {
-          className: "GiftBoxPlinth"
-        }), (0, LP.jsxs)("div", {
-          className: "GiftBoxBody",
-          ref: fP,
-          children: [(0, LP.jsxs)("div", {
-            className: "GiftBoxCube",
-            children: [(0, LP.jsxs)("div", {
-              className: "GiftBoxFace GiftBoxFront",
-              children: [lP && (0, LP.jsx)("span", {
-                className: "GiftBoxPrint",
-                children: lP
-              }), "blocks" === JP && (0, LP.jsxs)("svg", {
-                className: "GiftBoxCracks",
-                viewBox: "0 0 100 80",
-                "aria-hidden": !0,
-                children: [(0, LP.jsx)("polyline", {
-                  points: "50,0 44,18 56,30 47,48 58,62 52,80"
-                }), (0, LP.jsx)("polyline", {
-                  points: "44,18 24,26 14,44"
-                }), (0, LP.jsx)("polyline", {
-                  points: "56,30 78,36 90,58"
-                })]
-              })]
-            }), (0, LP.jsx)("div", {
-              className: "GiftBoxFace GiftBoxSide"
-            }), (0, LP.jsxs)("div", {
-              className: "GiftBoxLid",
-              ref: SP,
-              children: [(0, LP.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidFront"
-              }), (0, LP.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidSide"
-              }), (0, LP.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidTop"
-              }), (0, LP.jsxs)("div", {
-                className: "GiftBoxBow",
-                children: [(0, LP.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowLeft"
-                }), (0, LP.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowRight"
-                }), (0, LP.jsx)("div", {
-                  className: "GiftBoxBowKnot"
-                })]
-              })]
+        owned: pt,
+        total: ht
+      } = tt;
+      return ht <= 1 ? null : (0, At.jsx)("span", {
+        className: "TierPips",
+        children: Array.from({
+          length: ht
+        }, ((tt, ht) => (0, At.jsx)("span", {
+          className: Rt()("TierPip", {
+            Filled: ht < pt
+          })
+        }, ht)))
+      })
+    }
+  },
+  43773: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      default: () => Th
+    });
+    var Lt = ht(64);
+    var Rt = ht(22),
+      At = ht(2504),
+      bt = ht(26),
+      Ut = ht(3981),
+      Gt = ht(1330),
+      et = ht.n(Gt),
+      kt = ht(1760),
+      mt = ht(1418),
+      Tt = ht(6434),
+      Ot = ht(1780),
+      rt = ht(1762),
+      ft = ht(2509),
+      Kt = ht(1646),
+      it = ht(2353),
+      qt = ht(2444),
+      ot = ht(131);
+    const It = ht(43776),
+      Qt = Object.fromEntries(It.keys().map((tt => [tt.replace(/^\.\/(.*)\.webp$/, "$1"), It(tt)]))),
+      Yt = new Set;
+
+    function Bt(tt, pt) {
+      const ht = pt ? tt : `${tt}-uncaught`,
+        Lt = (0, ot.b)(Qt, ht);
+      return void 0 !== Lt || Yt.has(ht) || (Yt.add(ht), console.warn(`Containment Breach has no mugshot ${ht}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), Lt
+    }
+    var Dt = ht(1504);
+    const Mt = "containmentBreach",
+      Ct = "Gold Coin";
+
+    function jt(tt) {
+      let {
+        open: pt,
+        onDismiss: ht,
+        title: Lt,
+        className: Rt,
+        decor: At,
+        headerExtra: bt,
+        status: Ut,
+        statusRefused: Gt = !1,
+        children: kt
+      } = tt;
+      const mt = `${Rt}Title`;
+      return (0, Dt.jsx)(Tt.b, {
+        show: pt,
+        close: ht,
+        togglePointerLock: !1,
+        className: "ContainmentBoardOverlay",
+        children: (0, Dt.jsxs)("section", {
+          className: et()("ContainmentBoardPanel", Rt),
+          role: "dialog",
+          "aria-modal": "true",
+          "aria-labelledby": mt,
+          children: [At && (0, Dt.jsx)("div", {
+            className: "BoardDecor",
+            "aria-hidden": "true",
+            children: At
+          }), (0, Dt.jsxs)("header", {
+            className: "BoardHeader",
+            children: [(0, Dt.jsx)("h2", {
+              id: mt,
+              className: "VisuallyHidden",
+              children: Lt
+            }), bt, (0, Dt.jsx)(rt.k, {
+              onClick: ht
             })]
-          }), (0, LP.jsx)("div", {
-            className: "GiftBoxSeam",
-            ref: GP
+          }), (0, Dt.jsx)("div", {
+            className: "BoardBody",
+            children: kt
+          }), void 0 !== Ut && (0, Dt.jsx)("footer", {
+            className: et()("BoardStatus", {
+              Refused: Gt
+            }),
+            children: Ut
+          })]
+        })
+      })
+    }
+
+    function lt(tt) {
+      let {
+        itemName: pt
+      } = tt;
+      return (0, Dt.jsx)(ft.e, {
+        itemName: pt,
+        amount: 0
+      })
+    }
+
+    function Xt(tt) {
+      let {
+        anomalyId: pt,
+        caught: ht
+      } = tt;
+      const Rt = (0, Lt.useRef)(null);
+      return (0, Ot.c)(Rt, !ht), (0, Dt.jsx)("span", {
+        ref: Rt,
+        className: et()("BoardMugshot", {
+          Uncaught: !ht
+        }),
+        children: (0, Dt.jsx)("img", {
+          src: Bt(pt, ht),
+          alt: "",
+          draggable: !1
+        })
+      })
+    }
+
+    function st(tt) {
+      let {
+        itemName: pt,
+        amount: ht,
+        held: Lt,
+        inTile: Rt = !1
+      } = tt;
+      return (0, Dt.jsx)(Kt.d, {
+        delayShow: 200,
+        hoverOnly: Rt,
+        placement: "top",
+        tooltipClassName: "BoardChipTooltipBox",
+        tooltipInner: (0, Dt.jsx)(Wt, {
+          itemName: pt,
+          amount: ht,
+          held: Lt
+        }),
+        children: (0, Dt.jsxs)("span", {
+          className: et()("BoardChip", {
+            Short: void 0 !== Lt && Lt < ht
+          }),
+          children: [(0, Dt.jsx)("span", {
+            className: "BoardChipIcon",
+            children: (0, Dt.jsx)(lt, {
+              itemName: pt
+            })
+          }), ht.toLocaleString()]
+        })
+      })
+    }
+    const dt = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
+
+    function Wt(tt) {
+      var pt;
+      let {
+        itemName: ht,
+        amount: Lt,
+        held: Rt
+      } = tt;
+      const {
+        t: At
+      } = (0, mt.A)(), bt = (0, qt.h)("itemInfo", (tt => tt[ht])), {
+        lore: Ut,
+        droppedBy: Gt
+      } = function(tt) {
+        if ("string" !== typeof tt) return {
+          lore: tt,
+          droppedBy: null
+        };
+        const pt = dt.exec(tt);
+        return null === pt ? {
+          lore: tt,
+          droppedBy: null
+        } : {
+          lore: "" === pt[1] ? void 0 : pt[1],
+          droppedBy: pt[2]
+        }
+      }(null === bt || void 0 === bt ? void 0 : bt.description);
+      return (0, Dt.jsxs)("div", {
+        className: "BoardChipTooltip",
+        children: [(0, Dt.jsxs)("div", {
+          className: "BoardChipTooltipHeader",
+          children: [(0, Dt.jsx)("span", {
+            className: "BoardChipTooltipIcon",
+            children: (0, Dt.jsx)(lt, {
+              itemName: ht
+            })
+          }), (0, Dt.jsx)(it.c, {
+            text: null !== (pt = null === bt || void 0 === bt ? void 0 : bt.displayName) && void 0 !== pt ? pt : ht,
+            className: "BoardChipTooltipName"
+          })]
+        }), (void 0 !== Ut || null !== Gt) && (0, Dt.jsxs)("div", {
+          className: "BoardChipTooltipBody",
+          children: [void 0 !== Ut && (0, Dt.jsx)(it.c, {
+            text: Ut,
+            className: "BoardChipTooltipDescription"
+          }), null !== Gt && (0, Dt.jsxs)("span", {
+            className: "BoardChipTooltipSource",
+            children: [(0, Dt.jsx)("span", {
+              className: "BoardChipTooltipLabel",
+              children: At(`${Mt}:chipDroppedBy`)
+            }), Gt]
+          })]
+        }), void 0 !== Rt && (0, Dt.jsxs)("div", {
+          className: et()("BoardChipTooltipHeld", {
+            Short: Rt < Lt
+          }),
+          children: [(0, Dt.jsx)("span", {
+            className: "BoardChipTooltipLabel",
+            children: At(`${Mt}:chipYouHave`)
+          }), (0, Dt.jsxs)("span", {
+            className: "BoardChipTooltipCount",
+            children: [(0, Dt.jsx)("span", {
+              className: "BoardChipTooltipHeldAmount",
+              children: Rt.toLocaleString()
+            }), ` / ${Lt.toLocaleString()}`]
+          }), (0, Dt.jsx)("span", {
+            className: "BoardChipTooltipMeter",
+            children: (0, Dt.jsx)("span", {
+              style: {
+                width: (Lt > 0 ? 100 * Math.min(1, Rt / Lt) : 100) + "%"
+              }
+            })
           })]
         })]
       })
     }
-    var nP = RP(5905),
-      DP = RP(4559),
-      TP = RP(3661);
 
-    function hP(PP, JP) {
-      const [RP] = JP.cosmeticPacks;
-      return void 0 !== RP ? (0, TP.f)(RP) : JP.superDays > 0 ? PP("paymentHistory:superRankDays", {
-        count: JP.superDays
-      }) : JP.hyperDays > 0 ? PP("paymentHistory:hyperRankDays", {
-        count: JP.hyperDays
-      }) : void 0 !== JP.seasonPassLevel ? PP("paymentHistory:seasonPassLevel", {
-        level: JP.seasonPassLevel
-      }) : PP("paymentHistory:premiumCurrency", {
-        count: JP.premiumCurrency
-      })
-    }
-
-    function aP(PP) {
-      var JP, RP;
-      const {
-        t: AP
-      } = (0, SP.A)(), fP = (0, DP.e)(null !== (JP = PP.message) && void 0 !== JP ? JP : "");
-      return null === fP ? null : AP(fP.key, {
-        name: PP.recipientName,
-        tier: null !== (RP = PP.tierLabel) && void 0 !== RP ? RP : ""
-      })
-    }
-
-    function YP(PP) {
+    function ut(tt) {
       let {
-        gift: JP,
-        shown: RP
-      } = PP;
-      const {
-        t: AP
-      } = (0, SP.A)(), fP = aP(JP);
-      return (0, LP.jsxs)("div", {
-        className: sP()("GiftOpeningCard", {
-          GiftOpeningCardShown: RP
+        icon: pt,
+        name: ht,
+        selected: Lt,
+        locked: Rt,
+        className: At,
+        buttonRef: bt,
+        onSelect: Ut,
+        children: Gt
+      } = tt;
+      return (0, Dt.jsxs)("button", {
+        ref: bt,
+        type: "button",
+        className: et()("BoardTile", At, {
+          Selected: Lt,
+          Locked: Rt
         }),
-        children: [(0, LP.jsx)("div", {
-          className: "GiftOpeningItem SmallTextBold",
-          children: hP(AP, JP.items)
-        }), null !== fP && (0, LP.jsx)("div", {
-          className: "GiftOpeningCardMessage SmallTextLight",
-          children: fP
-        }), (0, LP.jsx)("div", {
-          className: "GiftOpeningFrom SmallTextLight",
-          children: JP.senderName
+        onClick: Ut,
+        children: [(0, Dt.jsx)("span", {
+          className: "BoardTileIcon",
+          children: pt
+        }), (0, Dt.jsx)("span", {
+          className: "BoardTileName",
+          children: ht
+        }), Gt]
+      })
+    }
+
+    function Pt(tt) {
+      let {
+        icon: pt,
+        name: ht,
+        children: Lt
+      } = tt;
+      return (0, Dt.jsxs)("header", {
+        className: "BoardDetailHeader",
+        children: [(0, Dt.jsx)("span", {
+          className: "BoardDetailIcon",
+          children: pt
+        }), (0, Dt.jsxs)("div", {
+          className: "BoardDetailHeading",
+          children: [(0, Dt.jsx)("h3", {
+            children: ht
+          }), (0, Dt.jsx)("span", {
+            className: "BoardDetailStatus",
+            children: Lt
+          })]
         })]
       })
     }
 
-    function iP(PP) {
+    function gt(tt) {
       let {
-        gift: JP
-      } = PP;
-      const RP = aP(JP);
-      return null === RP ? null : (0, LP.jsx)("div", {
-        className: "GiftOpeningIntroMessage SmallTextLight",
-        children: `"${RP}"`
+        coins: pt,
+        children: ht
+      } = tt;
+      return (0, Dt.jsxs)("div", {
+        className: "BoardWallet",
+        children: [(0, Dt.jsx)(st, {
+          itemName: Ct,
+          amount: pt
+        }), ht]
       })
     }
-
-    function WP(PP) {
-      let {
-        gift: JP,
-        preview: RP,
-        analyticsValue: AP,
-        onReplay: fP,
-        onClose: sP
-      } = PP;
-      const {
-        t: wP
-      } = (0, SP.A)(), {
-        gameState: IP
-      } = (0, GP.q)(["gameState"]), vP = !RP && JP.items.cosmeticPacks.length > 0 && !(0, GP.i)(IP);
-      return (0, LP.jsxs)("div", {
-        className: "GiftOpeningButtons",
-        children: [RP && (0, LP.jsxs)(gP.c, {
-          className: "GiftOpeningButton",
-          touchPressOn: "pointerup",
-          onClick: fP,
-          children: [(0, LP.jsx)(jP.b, {
-            name: "rotate-right"
-          }), " ", wP("giftOpening:replay")]
-        }), vP && (0, LP.jsx)(gP.c, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !0,
-          touchPressOn: "pointerup",
-          onClick: () => {
-            (0, lP.reportAnalyticsClick)({
-              id: "gift.open_customise",
-              value: AP
-            }), (0, TP.j)(), sP()
-          },
-          children: wP("general:customize")
-        }), (0, LP.jsx)(gP.c, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !vP,
-          touchPressOn: "pointerup",
-          onClick: sP,
-          children: wP(RP ? "giftOpening:back" : "giftOpening:done")
-        })]
-      })
-    }
-    var mP = RP(4e4);
-    const OP = {
-        1: "harp_pling",
-        2: "exp_levelup",
-        3: "trumpetFlare"
-      },
-      rP = {
-        wobble: "chestClose",
-        pop: "chestOpen",
-        sparkle: "exp_collect"
-      },
-      XP = {
-        wobble: .55,
-        pop: .8,
-        sparkle: .4,
-        sting: .7
-      };
-
-    function oP(PP, JP) {
-      return "sting" === PP ? OP[JP] : rP[PP]
-    }
-
-    function NP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      try {
-        mP.d.play(oP(PP, JP), XP[PP]).rate(Math.pow(2, 2 * RP / 12))
-      } catch (AP) {
-        console.warn("[gift-opening] a sound failed to play", AP)
-      }
-    }
-    const cP = "cubic-bezier(0.22, 1, 0.36, 1)";
-    class FP {
-      constructor(PP, JP) {
-        this.parts = PP, this.options = JP, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
-      }
-      setPhase(PP) {
-        this.phase = PP, this.options.onPhase(PP)
-      }
-      at(PP, JP) {
-        this.timers.push(setTimeout(JP, PP))
-      }
-      animate(PP, JP, RP) {
-        this.animations.push(PP.animate(JP, {
-          fill: "forwards",
-          ...RP
-        }))
-      }
-      markOpened() {
-        this.opened || (this.opened = !0, this.options.onOpened())
-      }
-      arrive() {
-        const {
-          timeline: PP,
-          reducedMotion: JP
-        } = this.options, RP = JP ? [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }] : [{
-          transform: "translateY(-140%) scale(0.9)",
-          opacity: 0,
-          easing: "cubic-bezier(0.55, 0, 1, 0.45)"
-        }, {
-          transform: "translateY(0) scale(1.14, 0.86)",
-          opacity: 1,
-          offset: .68
-        }, {
-          transform: "scale(0.95, 1.07)",
-          offset: .84
-        }, {
-          transform: "none"
-        }];
-        this.animate(this.parts.body, RP, {
-          duration: JP ? 200 : PP.arriveMs,
-          fill: "none"
-        }), this.at(JP ? 200 : PP.arriveMs, (() => {
-          this.setPhase("wait")
-        }))
-      }
-      tap() {
-        switch (this.phase) {
-          case "wait":
-            return void(this.options.reducedMotion ? this.openQuietly() : this.charge());
-          case "charge":
-            return this.clearTimers(), this.cancelAnimations(), void this.burst(this.options.timeline.burstAt);
-          case "reveal":
-          case "card":
-            return void this.skip()
+    var Ft = ht(42763);
+    const nt = "containmentCodexView";
+    class vt extends Ft.d {
+      constructor() {
+        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = tt => {
+          this.selectedId = tt, this.emit()
         }
       }
-      openQuietly() {
-        this.setPhase("reveal"), this.markOpened(), this.animate(this.parts.body, [{
-          opacity: 1
-        }, {
-          opacity: 0
-        }], {
-          duration: 300
-        }), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "scale(0.95)"
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 300
-        }), NP("sting", this.options.tier), this.at(300, (() => {
-          this.setPhase("done")
-        }))
+      dm(tt) {
+        this.entries = tt.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
       }
-      charge() {
-        const {
-          timeline: PP,
-          tier: JP,
-          fx: RP
-        } = this.options;
-        this.setPhase("charge");
-        const AP = PP.wobbles,
-          fP = PP.burstAt,
-          sP = (PP.chargeMs - 80) / AP.length,
-          SP = [{
-            transform: "none",
-            offset: 0
-          }, {
-            transform: "scale(1.06, 0.92)",
-            offset: 80 / fP
-          }];
-        AP.forEach(((PP, RP) => {
-          const AP = 80 + RP * sP;
-          SP.push({
-            transform: `rotate(${PP}deg) translateX(${.3*PP}px)`,
-            offset: (AP + .3 * sP) / fP
-          }), SP.push({
-            transform: `rotate(${-PP}deg) translateX(${.3*-PP}px)`,
-            offset: (AP + .75 * sP) / fP
-          }), this.at(AP, (() => {
-            NP("wobble", JP, RP)
-          }))
-        })), SP.push({
-          transform: "rotate(0deg)",
-          offset: PP.chargeMs / fP
-        }), SP.push({
-          transform: "scale(1.12, 0.84)",
-          offset: (PP.chargeMs + 40) / fP
-        }), SP.push({
-          transform: "scale(1.12, 0.84)",
-          offset: 1
-        }), this.animate(this.parts.body, SP, {
-          duration: fP
-        });
-        const GP = [{
-          opacity: 0,
-          transform: "translate(-50%, -50%) scale(0.6)"
-        }];
-        AP.forEach(((PP, JP) => {
-          const RP = (JP + 1) / (AP.length + .5);
-          GP.push({
-            opacity: RP,
-            transform: `translate(-50%, -50%) scale(${.7+.5*RP})`,
-            offset: (80 + (JP + 1) * sP) / fP
-          })
-        })), GP.push({
-          opacity: 1,
-          transform: "translate(-50%, -50%) scale(1.3)"
-        }), this.animate(this.parts.seam, GP, {
-          duration: fP,
-          easing: "linear"
-        });
-        const lP = this.parts.box.querySelector(".GiftBoxCracks");
-        lP && this.animate(lP, [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }], {
-          duration: fP,
-          easing: "steps(3, end)"
-        });
-        const {
-          x: wP,
-          y: IP
-        } = this.boxCentre();
-        null === RP || void 0 === RP || RP.charge(wP, IP, PP.chargeMs), this.at(fP, (() => {
-          this.burst(fP)
-        }))
-      }
-      boxCentre() {
-        const PP = this.parts.box.getBoundingClientRect();
+      buildSnapshot() {
         return {
-          x: PP.left + PP.width / 2,
-          y: PP.top + .45 * PP.height,
-          floorY: PP.bottom
+          open: this.open,
+          entries: this.entries,
+          selectedId: this.selectedId
         }
       }
-      burst(PP) {
-        const {
-          timeline: JP,
-          tier: RP,
-          fx: AP
-        } = this.options;
-        if (this.popped) return;
-        this.popped = !0, this.markOpened();
-        const fP = JP => Math.max(0, JP - PP),
-          sP = {
-            duration: 620,
-            easing: cP
-          };
-        this.animate(this.parts.lid, [{
-          transform: "translateY(-0.36em)"
-        }, {
-          transform: "translate(0.35em, -2.2em) rotateZ(26deg) rotateX(24deg)",
-          offset: .55
-        }, {
-          transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
-        }], sP);
-        for (const wP of this.parts.lid.querySelectorAll(":scope > *")) this.animate(wP, [{
-          opacity: 1
-        }, {
-          opacity: 1,
-          offset: .55
-        }, {
-          opacity: 0
-        }], sP);
-        if (this.animate(this.parts.body, [{
-            transform: "scale(1.12, 0.84)"
-          }, {
-            transform: "scale(0.94, 1.1)",
-            offset: .35
-          }, {
-            transform: "none"
-          }], {
-            duration: 260,
-            easing: "cubic-bezier(0.34, 1.56, 0.64, 1)"
-          }), this.animate(this.parts.seam, [{
-            opacity: 1,
-            transform: "translate(-50%, -50%) scale(1.3)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3)"
-          }], {
-            duration: 380,
-            easing: cP
-          }), JP.flashAlpha > 0 && this.animate(this.parts.flash, [{
-            opacity: 0
-          }, {
-            opacity: JP.flashAlpha,
-            offset: .2
-          }, {
-            opacity: 0
-          }], {
-            duration: 320,
-            easing: "ease-out"
-          }), this.animate(this.parts.ring, [{
-            opacity: .9,
-            transform: "translate(-50%, -50%) scale(0.2)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3.6)"
-          }], {
-            duration: 520,
-            easing: cP
-          }), this.animate(this.parts.beam, [{
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(0)"
-          }, {
-            opacity: 1,
-            transform: "translateX(-50%) scaleY(1)",
-            offset: .25
-          }, {
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
-          }], {
-            duration: 900,
-            easing: cP
-          }), JP.kickPx > 0) {
-          const PP = JP.kickPx;
-          this.animate(this.parts.shake, [{
-            transform: "none"
-          }, {
-            transform: `translate(${PP}px, ${-PP}px)`
-          }, {
-            transform: `translate(${.7*-PP}px, ${.5*PP}px)`
-          }, {
-            transform: `translate(${.4*PP}px, ${.3*PP}px)`
-          }, {
-            transform: "none"
-          }], {
-            duration: 300,
-            easing: "linear",
-            fill: "none"
+    }
+    const Zt = {
+        codexAnyDifficulty: `${Mt}:codexNeedsAny`,
+        codexNormalOnly: `${Mt}:codexNeedsNormal`,
+        codexHardOnly: `${Mt}:codexNeedsHard`
+      },
+      yt = {
+        codexContained: "Contained",
+        codexEncountered: "Sighted",
+        codexUnidentified: "Unknown"
+      },
+      Nt = {
+        codexContained: `${Mt}:codexContainedBadge`,
+        codexEncountered: `${Mt}:codexEncounteredBadge`,
+        codexUnidentified: `${Mt}:codexUnidentifiedBadge`
+      },
+      wt = ["94%", "81%", "88%", "46%", "72%"];
+
+    function xt(tt) {
+      let {
+        entry: pt
+      } = tt;
+      const {
+        t: ht
+      } = (0, mt.A)();
+      return (0, Dt.jsx)("span", {
+        className: et()("BoardBadge", yt[pt.codexEntryState]),
+        children: ht(Nt[pt.codexEntryState])
+      })
+    }
+
+    function Ht(tt) {
+      const {
+        t: pt
+      } = (0, mt.A)();
+      return "codexUnidentified" === tt.codexEntryState ? pt(`${Mt}:codexUnidentifiedName`) : tt.codexEntryName
+    }
+
+    function Vt(tt) {
+      let {
+        entry: pt
+      } = tt;
+      return "codexUnidentified" === pt.codexEntryState ? (0, Dt.jsx)(lt, {
+        itemName: "Book"
+      }) : (0, Dt.jsxs)("span", {
+        className: "CodexPhoto",
+        children: [(0, Dt.jsx)(Xt, {
+          anomalyId: pt.codexEntryId,
+          caught: "codexContained" === pt.codexEntryState
+        }), (0, Dt.jsx)("img", {
+          className: "CodexPaperclip",
+          src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
+          alt: "",
+          draggable: !1
+        })]
+      })
+    }
+
+    function ct(tt) {
+      let {
+        entry: pt,
+        selected: ht,
+        onSelect: Lt
+      } = tt;
+      const Rt = "codexUnidentified" === pt.codexEntryState;
+      return (0, Dt.jsxs)(ut, {
+        icon: (0, Dt.jsx)(Vt, {
+          entry: pt
+        }),
+        name: Ht(pt),
+        selected: ht,
+        locked: Rt,
+        className: et()("CodexFolder", yt[pt.codexEntryState]),
+        onSelect: () => {
+          Lt(pt.codexEntryId)
+        },
+        children: [!Rt && (0, Dt.jsx)(xt, {
+          entry: pt
+        }), Rt && (0, Dt.jsx)("img", {
+          className: "CodexSeal",
+          src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
+          alt: "",
+          draggable: !1
+        })]
+      })
+    }
+
+    function zt(tt) {
+      let {
+        count: pt
+      } = tt;
+      const ht = [];
+      for (let Lt = Math.min(pt, 25); Lt > 0; Lt -= 5) ht.push(Math.min(Lt, 5));
+      return (0, Dt.jsx)("span", {
+        className: "CodexTallyMarks",
+        "aria-hidden": "true",
+        children: ht.map(((tt, pt) => (0, Dt.jsx)("span", {
+          className: et()("CodexTallyGroup", {
+            Gate: 5 === tt
+          }),
+          children: Array.from({
+            length: Math.min(tt, 4)
+          }, ((tt, pt) => (0, Dt.jsx)("span", {
+            className: "CodexTallyMark"
+          }, pt)))
+        }, pt)))
+      })
+    }
+
+    function Et(tt) {
+      let {
+        contained: pt,
+        total: ht
+      } = tt;
+      const {
+        t: Lt
+      } = (0, mt.A)();
+      return (0, Dt.jsxs)("div", {
+        className: "CodexProgress",
+        children: [Lt(`${Mt}:codexProgress`, {
+          contained: String(pt),
+          total: String(ht)
+        }), (0, Dt.jsx)("span", {
+          className: "CodexProgressMeter",
+          children: (0, Dt.jsx)("span", {
+            style: {
+              width: pt / ht * 100 + "%"
+            }
           })
-        }
-        NP("pop", RP), NP("sparkle", RP, 2);
-        const {
-          x: SP,
-          y: GP,
-          floorY: lP
-        } = this.boxCentre();
-        null === AP || void 0 === AP || AP.burst(SP, GP, JP.burstParticles, lP), this.at(fP(JP.revealAt), (() => {
-          this.reveal()
-        })), this.at(fP(JP.cardAt), (() => {
-          this.setPhase("card")
-        })), this.at(fP(JP.buttonsAt), (() => {
-          this.setPhase("done")
+        })]
+      })
+    }
+
+    function St(tt) {
+      let {
+        entry: pt,
+        fileNumber: ht
+      } = tt;
+      const {
+        t: Lt
+      } = (0, mt.A)(), Rt = "codexContained" === pt.codexEntryState;
+      return (0, Dt.jsx)("section", {
+        className: "BoardDetail",
+        children: (0, Dt.jsxs)("article", {
+          className: et()("CodexDossier", yt[pt.codexEntryState]),
+          children: [(0, Dt.jsx)("span", {
+            className: "CodexFileNumber",
+            children: Lt(`${Mt}:codexFileNumber`, {
+              number: String(ht).padStart(3, "0")
+            })
+          }), (0, Dt.jsx)(Pt, {
+            icon: (0, Dt.jsx)(Vt, {
+              entry: pt
+            }),
+            name: Ht(pt),
+            children: (0, Dt.jsx)(xt, {
+              entry: pt
+            })
+          }), Rt && (0, Dt.jsxs)(Dt.Fragment, {
+            children: [(0, Dt.jsx)("p", {
+              className: "BoardDescription",
+              children: pt.codexEntryLore
+            }), (0, Dt.jsxs)("p", {
+              className: "CodexTally",
+              children: [Lt(`${Mt}:codexContainments`, {
+                count: String(pt.codexEntryContainedCount)
+              }), (0, Dt.jsx)(zt, {
+                count: pt.codexEntryContainedCount
+              })]
+            }), (0, Dt.jsx)("span", {
+              className: "CodexClosedStamp",
+              "aria-hidden": "true",
+              children: Lt(`${Mt}:codexContainedBadge`)
+            })]
+          }), !Rt && (0, Dt.jsxs)(Dt.Fragment, {
+            children: [(0, Dt.jsxs)("div", {
+              className: "CodexRedaction",
+              children: [wt.map((tt => (0, Dt.jsx)("span", {
+                className: "CodexRedactedLine",
+                style: {
+                  width: tt
+                }
+              }, tt))), (0, Dt.jsx)("p", {
+                className: "CodexRedacted",
+                children: Lt(`${Mt}:codexRedacted`)
+              })]
+            }), "" !== pt.codexEntryHint && (0, Dt.jsxs)("aside", {
+              className: "CodexNote",
+              children: [(0, Dt.jsx)("h4", {
+                children: Lt(`${Mt}:codexHintLabel`)
+              }), (0, Dt.jsx)("p", {
+                children: pt.codexEntryHint
+              })]
+            }), (0, Dt.jsx)("p", {
+              className: "CodexClearance",
+              children: Lt(Zt[pt.codexEntryDifficulty])
+            })]
+          })]
+        })
+      })
+    }
+
+    function Jt(tt) {
+      let {
+        controller: pt
+      } = tt;
+      const ht = (0, kt.i)(nt, pt.getSnapshot()),
+        {
+          t: Lt
+        } = (0, mt.A)();
+      if (0 === ht.entries.length) return null;
+      const Rt = ht.entries.find((tt => tt.codexEntryId === ht.selectedId)),
+        At = ht.entries.filter((tt => "codexContained" === tt.codexEntryState)).length,
+        bt = ht.entries.map((tt => tt.codexEntryId)).sort().indexOf(Rt.codexEntryId) + 1;
+      return (0, Dt.jsxs)(jt, {
+        open: ht.open,
+        onDismiss: pt.dismiss,
+        title: Lt(`${Mt}:codexTitle`),
+        className: "ContainmentCodexPanel",
+        headerExtra: (0, Dt.jsx)(Et, {
+          contained: At,
+          total: ht.entries.length
+        }),
+        children: [(0, Dt.jsx)("div", {
+          className: "BoardTiles",
+          children: ht.entries.map((tt => (0, Dt.jsx)(ct, {
+            entry: tt,
+            selected: tt === Rt,
+            onSelect: pt.select
+          }, tt.codexEntryId)))
+        }), (0, Dt.jsx)(St, {
+          entry: Rt,
+          fileNumber: bt
+        })]
+      })
+    }
+    var tp = ht(432),
+      pp = ht(37479);
+    class hp extends Ft.d {
+      constructor(tt, pt, ht, Lt, Rt, At) {
+        super(tt, pt, ht), this.requests = Lt, this.toRequest = Rt, this.predict = At, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = tt => {
+          this.selectedId = tt, this.emit()
+        }, this.act = (tt, pt) => {
+          if (!this.open || null === this.board || !this.requests.send(this.toRequest(tt, pt), this.rollBack)) return;
+          const ht = this.predict(this.board, tt, pt);
+          null !== ht && (this.board = ht.board, this.notice = ht.notice, this.emit())
+        }, this.rollBack = () => {
+          this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
+        }, this.unsubscribeRequests = Lt.subscribe((() => {
+          this.emit()
         }))
       }
-      reveal() {
-        const {
-          timeline: PP,
-          tier: JP,
-          fx: RP
-        } = this.options;
-        this.setPhase("reveal"), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "translateY(30%) scale(0.5)"
-        }, {
-          opacity: 1,
-          transform: "translateY(-4%) scale(1.08)",
-          offset: .6
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 520,
-          easing: cP
-        }), this.animate(this.parts.body, [{
-          opacity: 1,
-          transform: "none"
-        }, {
-          opacity: 0,
-          transform: "translateY(25%) scale(0.85)"
-        }], {
-          duration: 420,
-          delay: 120,
-          easing: "ease-in"
-        }), NP("sting", JP), null === RP || void 0 === RP || RP.linger(this.boxCentre().x, PP.buttonsAt - PP.revealAt + 1500, PP.rain)
-      }
-      skip() {
-        var PP;
-        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (PP = this.options.fx) || void 0 === PP || PP.clear());
-        this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
-      }
-      cancelAnimations() {
-        for (const PP of this.animations) PP.cancel();
-        this.animations = []
-      }
-      clearTimers() {
-        for (const PP of this.timers) clearTimeout(PP);
-        this.timers = []
+      dm(tt) {
+        const pt = this.messageOpens(tt);
+        if (pt && this.open) return this.board === this.confirmed && (this.board = tt), this.confirmed = tt, void this.emit();
+        this.board = tt, this.confirmed = tt;
+        const ht = this.requests.settle();
+        if (pt) return this.notice = null, this.selectedId = this.openingSelection(tt), void this.show();
+        const Lt = this.messageNotice(tt);
+        (null !== Lt || ht) && (this.notice = Lt), this.emit()
       }
       dispose() {
-        this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
+        this.unsubscribeRequests(), super.dispose()
+      }
+      onClosed() {
+        this.notice = null
       }
     }
-    var kP = RP(4568);
-    const qP = {
-      2: 500,
-      3: 1200
-    };
-    const eP = {
-      1: {
-        arriveMs: 450,
-        wobbles: [5, 9],
-        chargeMs: 500,
-        hitStopMs: 80,
-        revealAt: 700,
-        cardAt: 1050,
-        buttonsAt: 2400,
-        burstParticles: 50,
-        flashAlpha: .25,
-        kickPx: 0,
-        rain: !1
-      },
-      2: {
-        arriveMs: 450,
-        wobbles: [4, 7, 11],
-        chargeMs: 720,
-        hitStopMs: 100,
-        revealAt: 950,
-        cardAt: 1300,
-        buttonsAt: 3e3,
-        burstParticles: 90,
-        flashAlpha: .35,
-        kickPx: 0,
-        rain: !1
-      },
-      3: {
-        arriveMs: 450,
-        wobbles: [4, 8, 13],
-        chargeMs: 780,
-        hitStopMs: 140,
-        revealAt: 1050,
-        cardAt: 1450,
-        buttonsAt: 3400,
-        burstParticles: 140,
-        flashAlpha: .4,
-        kickPx: 4,
-        rain: !0
-      }
-    };
 
-    function dP(PP) {
-      const JP = eP[PP];
+    function Lp(tt, pt) {
+      return tt.loadoutCoins >= pt.loadoutCostCoins && pt.loadoutCostParts.every((pt => function(tt, pt) {
+        return Rp(tt, pt).loadoutHeldPartAmount
+      }(tt, pt.loadoutPartCurrency) >= pt.loadoutPartAmount))
+    }
+
+    function Rp(tt, pt) {
+      return tt.loadoutHeldParts.find((tt => tt.loadoutHeldPartCurrency === pt))
+    }
+
+    function Ap(tt, pt) {
+      return tt.loadoutSlots.find((tt => tt.loadoutSlotKind === pt))
+    }
+
+    function bp(tt) {
+      return tt.loadoutPerks.filter((tt => tt.loadoutPerkEquipped)).length >= tt.loadoutMaxPerks
+    }
+
+    function Up(tt, pt, ht) {
+      for (const Rt of tt.loadoutSlots) {
+        const Lt = Rt.loadoutSlotOptions.find((tt => tt.loadoutOptionId === ht));
+        if (Lt) return "loadoutArmour" === Rt.loadoutSlotKind ? ep(tt, Rt, Lt, pt) : Gp(tt, Rt, Lt, pt)
+      }
+      const Lt = tt.loadoutPerks.find((tt => tt.loadoutPerkId === ht));
+      return Lt ? function(tt, pt, ht) {
+        const Lt = pt.loadoutPerkOwned,
+          Rt = pt.loadoutPerkEquipped,
+          At = pt.loadoutPerkName,
+          bt = bp(tt);
+        if ("loadoutUnlock" === ht) {
+          if (Lt || !Lp(tt, pt.loadoutPerkCost)) return null;
+          const ht = {
+            ...pt,
+            loadoutPerkOwned: !0,
+            loadoutPerkEquipped: !bt
+          };
+          return {
+            board: mp(Tp(tt, pt.loadoutPerkCost), ht),
+            notice: Op(bt ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", At)
+          }
+        }
+        if ("loadoutUpgrade" === ht || !Lt || "loadoutEquip" === ht === Rt || !Rt && bt) return null;
+        return {
+          board: mp(tt, {
+            ...pt,
+            loadoutPerkEquipped: !Rt
+          }),
+          notice: Op(Rt ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", At)
+        }
+      }(tt, Lt, pt) : null
+    }
+
+    function Gp(tt, pt, ht, Lt) {
+      const Rt = ht.loadoutOptionOwnedTier,
+        At = ht.loadoutOptionName;
+      if ("loadoutEquip" === Lt) return 0 === Rt ? null : {
+        board: kp(tt, pt, ht.loadoutOptionId, null),
+        notice: Op("loadoutNoticeEquipped", At)
+      };
+      const bt = "loadoutUnlock" === Lt;
+      if (bt && 0 !== Rt || "loadoutUpgrade" === Lt && (0 === Rt || Rt >= ht.loadoutOptionTiers.length) || "loadoutUnequip" === Lt) return null;
+      const Ut = ht.loadoutOptionTiers[Rt].loadoutTierCost;
+      if (!Lp(tt, Ut)) return null;
+      const Gt = {
+          ...ht,
+          loadoutOptionOwnedTier: Rt + 1
+        },
+        et = bt ? ht.loadoutOptionId : pt.loadoutSlotEquippedId;
       return {
-        ...JP,
-        burstAt: JP.chargeMs + JP.hitStopMs
-      }
-    }
-    const KP = {
-      1: "#5ab8ff",
-      2: "#b673ff",
-      3: "#ffc83d"
-    };
-
-    function BP(PP, JP, RP) {
-      const AP = document.createElement("canvas"),
-        fP = Math.ceil(PP * JP);
-      AP.width = fP, AP.height = fP;
-      const sP = AP.getContext("2d");
-      return sP && RP(sP, fP), {
-        image: AP
+        board: kp(Tp(tt, Ut), pt, et, Gt),
+        notice: bt ? Op("loadoutNoticeUnlocked", At) : Op("loadoutNoticeUpgraded", At, Rt + 1)
       }
     }
 
-    function QP(PP, JP) {
-      return BP(16, JP, ((JP, RP) => {
-        JP.fillStyle = PP, JP.fillRect(.3 * RP, 0, .4 * RP, RP)
-      }))
+    function ep(tt, pt, ht, Lt) {
+      const Rt = ht.loadoutOptionOwnedTier > 0,
+        At = ht.loadoutOptionName;
+      if ("loadoutEquip" === Lt && Rt) return {
+        board: kp(tt, pt, ht.loadoutOptionId, null),
+        notice: Op("loadoutNoticeEquipped", At)
+      };
+      const bt = ht.loadoutOptionTiers[0].loadoutTierCost;
+      return "loadoutUnlock" !== Lt || Rt || !Lp(tt, bt) ? null : {
+        board: kp(Tp(tt, bt), pt, ht.loadoutOptionId, {
+          ...ht,
+          loadoutOptionOwnedTier: 1
+        }),
+        notice: Op("loadoutNoticeUnlocked", At)
+      }
     }
 
-    function CP(PP, JP, RP) {
-      return BP(14, RP, ((RP, AP) => {
-        RP.fillStyle = JP, RP.fillRect(0, 0, AP, AP), RP.fillStyle = PP, RP.fillRect(0, 0, AP, .35 * AP)
-      }))
+    function kp(tt, pt, ht, Lt) {
+      const Rt = {
+        ...pt,
+        loadoutSlotEquippedId: ht,
+        loadoutSlotOptions: pt.loadoutSlotOptions.map((tt => null !== Lt && tt.loadoutOptionId === Lt.loadoutOptionId ? Lt : tt))
+      };
+      return {
+        ...tt,
+        loadoutSlots: tt.loadoutSlots.map((tt => tt === pt ? Rt : tt))
+      }
     }
 
-    function MP(PP, JP) {
-      return BP(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, JP, ((JP, RP) => {
-        const AP = RP / 2;
-        JP.fillStyle = PP, JP.beginPath();
-        for (let PP = 0; PP < 10; PP++) {
-          const RP = PP % 2 === 0 ? AP : .45 * AP,
-            fP = -Math.PI / 2 + PP * Math.PI / 5;
-          JP.lineTo(AP + Math.cos(fP) * RP, AP + Math.sin(fP) * RP)
-        }
-        JP.closePath(), JP.fill()
-      }))
+    function mp(tt, pt) {
+      return {
+        ...tt,
+        loadoutPerks: tt.loadoutPerks.map((tt => tt.loadoutPerkId === pt.loadoutPerkId ? pt : tt))
+      }
     }
 
-    function UP(PP, JP) {
-      return BP(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, JP, ((JP, RP) => {
-        const AP = JP.createRadialGradient(RP / 2, RP / 2, 0, RP / 2, RP / 2, RP / 2);
-        AP.addColorStop(0, "rgba(255,255,255,1)"), AP.addColorStop(.25, PP), AP.addColorStop(1, "rgba(0,0,0,0)"), JP.fillStyle = AP, JP.fillRect(0, 0, RP, RP)
-      }))
-    }
-    const tP = {
-      classic: PP => [QP("#e63946", PP), QP("#ffffff", PP), QP("#ffd166", PP), QP("#2a9d8f", PP), MP("#ffd166", PP, 14)],
-      blocks: PP => [CP("#6abe30", "#8a5a33", PP), CP("#8a5a33", "#6d4426", PP), CP("#9da3a6", "#7b8083", PP), CP("#7ff3f0", "#3fb7c0", PP)],
-      sweater: PP => [UP("#ffffff", PP, 18), UP("#dff3ff", PP, 12), MP("#ffffff", PP, 12)],
-      festive: PP => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((JP => function(PP, JP) {
-        return BP(26, JP, ((JP, RP) => {
-          JP.font = `${Math.round(.8*RP)}px sans-serif`, JP.textAlign = "center", JP.textBaseline = "middle", JP.fillText(PP, RP / 2, RP / 2 + .05 * RP)
+    function Tp(tt, pt) {
+      return {
+        ...tt,
+        loadoutCoins: tt.loadoutCoins - pt.loadoutCostCoins,
+        loadoutHeldParts: tt.loadoutHeldParts.map((tt => {
+          const ht = pt.loadoutCostParts.find((pt => pt.loadoutPartCurrency === tt.loadoutHeldPartCurrency));
+          return ht ? {
+            ...tt,
+            loadoutHeldPartAmount: tt.loadoutHeldPartAmount - ht.loadoutPartAmount
+          } : tt
         }))
-      }(JP, PP)))
-    };
-    const bP = {
-      classic: {
-        gravity: 1e3,
-        speed: [380, 760],
-        lifeMs: [1e3, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !0
-      },
-      blocks: {
-        gravity: 1500,
-        speed: [320, 700],
-        lifeMs: [1100, 1500],
-        drag: .6,
-        bounce: !0,
-        flutter: !1
-      },
-      sweater: {
-        gravity: 260,
-        speed: [200, 480],
-        lifeMs: [1600, 2200],
-        drag: .2,
-        bounce: !1,
-        flutter: !1
-      },
-      festive: {
-        gravity: 900,
-        speed: [360, 700],
-        lifeMs: [1100, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !1
       }
-    };
-
-    function VP(PP) {
-      let [JP, RP] = PP;
-      return JP + Math.random() * (RP - JP)
     }
 
-    function EP(PP) {
-      return PP[Math.floor(Math.random() * PP.length)]
+    function Op(tt, pt) {
+      return {
+        loadoutNoticeKey: tt,
+        loadoutNoticeRefused: !1,
+        loadoutNoticeName: pt,
+        loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
+      }
     }
-    class uP {
-      constructor(PP, JP) {
-        var RP, AP, fP;
-        this.canvas = PP, this.options = JP, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.cg = PP => {
-          const JP = Math.min(PP - this.lastAt, 50);
-          this.lastAt = PP, this.spawnLingering(JP), this.step(JP), this.draw();
-          const RP = PP < this.embersUntil || PP < this.rainUntil;
-          this.frame = this.particles.length > 0 || RP ? requestAnimationFrame(this.cg) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
-        }, this.context = PP.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, JP.phone ? 1.5 : 2), this.sprites = (RP = JP.wrap, AP = KP[JP.tier], fP = this.scale, {
-          burst: tP[RP](fP),
-          spark: UP(AP, fP),
-          rain: [MP("#ffc83d", fP, 16), QP("#ffc83d", fP), QP("#fff1b8", fP)]
-        }), this.resize()
+    const rp = "containmentLoadoutView";
+    class fp extends hp {
+      constructor(tt, pt, ht, Lt) {
+        super(tt, pt, ht, Lt, ((tt, pt) => ({
+          messageType: "containmentLoadoutAction",
+          data: {
+            loadoutAction: tt,
+            loadoutOptionId: pt
+          }
+        })), Up), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = tt => {
+          this.slot = tt, this.selectedId = Kp(this.board, tt), this.emit()
+        }
       }
-      resize() {
+      messageOpens(tt) {
+        return tt.loadoutMessageOpens
+      }
+      messageNotice(tt) {
+        return tt.loadoutNotice
+      }
+      openingSelection(tt) {
+        return Kp(tt, this.slot)
+      }
+      buildSnapshot() {
+        return {
+          open: this.open,
+          loadout: this.board,
+          slot: this.slot,
+          selectedId: this.selectedId,
+          pending: this.requests.isPending(),
+          notice: this.notice
+        }
+      }
+    }
+
+    function Kp(tt, pt) {
+      if ("loadoutPerks" === pt) {
+        var ht;
+        const pt = tt.loadoutPerks;
+        return (null !== (ht = pt.find((tt => tt.loadoutPerkEquipped))) && void 0 !== ht ? ht : pt[0]).loadoutPerkId
+      }
+      return Ap(tt, pt).loadoutSlotEquippedId
+    }
+    const ip = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
+    var qp = ht(41020),
+      op = ht(1490);
+    const Ip = {
+        loadoutPrimary: `${Mt}:loadoutSlotPrimary`,
+        loadoutSecondary: `${Mt}:loadoutSlotSecondary`,
+        loadoutOffensive: `${Mt}:loadoutSlotOffensive`,
+        loadoutSelfHelp: `${Mt}:loadoutSlotSelfHelp`,
+        loadoutArmour: `${Mt}:loadoutSlotArmour`,
+        loadoutPerks: `${Mt}:loadoutSlotPerks`
+      },
+      Qp = {
+        section: "right",
+        BO: "bottom",
+        act: "top"
+      },
+      Yp = (0, Lt.createContext)({
+        step: null,
+        targetRef: () => {}
+      });
+
+    function Bp() {
+      const {
+        step: tt,
+        targetRef: pt
+      } = (0, Lt.useContext)(Yp);
+      return (ht, Lt) => (null === tt || void 0 === tt ? void 0 : tt.kind) === ht && tt.id === Lt ? pt : void 0
+    }
+
+    function Dp(tt, pt) {
+      const ht = pt.loadoutTargetId;
+      if ("loadoutPerks" === pt.loadoutTargetSection) {
+        const pt = tt.loadoutPerks.find((tt => tt.loadoutPerkId === ht));
+        return {
+          name: pt.loadoutPerkName,
+          owned: pt.loadoutPerkOwned,
+          equipped: pt.loadoutPerkEquipped
+        }
+      }
+      const Lt = Ap(tt, pt.loadoutTargetSection),
+        Rt = Lt.loadoutSlotOptions.find((tt => tt.loadoutOptionId === ht));
+      return {
+        name: Rt.loadoutOptionName,
+        owned: Rt.loadoutOptionOwnedTier > 0,
+        equipped: Lt.loadoutSlotEquippedId === ht
+      }
+    }
+
+    function Mp(tt, pt, ht, Lt) {
+      const [Rt, At] = tt(`${Mt}:${pt}`, {
+        [ht]: "\x01"
+      }).split("\x01");
+      return (0, Dt.jsxs)(Dt.Fragment, {
+        children: [Rt, (0, Dt.jsx)("span", {
+          className: "LoadoutWalkthroughName",
+          children: Lt
+        }), At]
+      })
+    }
+
+    function Cp(tt) {
+      let {
+        view: pt,
+        onDismiss: ht,
+        children: Rt
+      } = tt;
+      const {
+        t: At
+      } = (0, mt.A)(), bt = pt.loadout, Ut = pt.open ? bt.loadoutWalkthrough.map((tt => ({
+        target: tt,
+        info: Dp(bt, tt)
+      }))).find((tt => {
+        let {
+          info: pt
+        } = tt;
+        return !pt.equipped
+      })) : void 0;
+      let Gt = null,
+        et = null;
+      if (void 0 !== Ut) {
         const {
-          clientWidth: PP,
-          clientHeight: JP
-        } = this.canvas;
-        this.canvas.width = Math.round(PP * this.scale), this.canvas.height = Math.round(JP * this.scale)
+          target: tt,
+          info: ht
+        } = Ut;
+        pt.slot !== tt.loadoutTargetSection ? (Gt = {
+          kind: "section",
+          id: tt.loadoutTargetSection
+        }, et = Mp(At, "loadoutWalkthroughSection", "section", At(Ip[tt.loadoutTargetSection]))) : pt.selectedId !== tt.loadoutTargetId ? (Gt = {
+          kind: "BO",
+          id: tt.loadoutTargetId
+        }, et = Mp(At, "loadoutWalkthroughPick", "name", ht.name)) : (Gt = {
+          kind: "act",
+          id: tt.loadoutTargetId
+        }, et = Mp(At, ht.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", ht.name))
       }
-      count(PP) {
-        return Math.round(this.options.phone ? PP / 2 : PP)
-      }
-      add(PP) {
-        this.particles.push({
-          motion: "fall",
-          vx: 0,
-          vy: 0,
-          gravity: 0,
-          drag: 0,
-          rotation: Math.random() * Math.PI * 2,
-          spin: 0,
-          flutterSpeed: 0,
-          fromX: PP.x,
-          fromY: PP.y,
-          toX: PP.x,
-          toY: PP.y,
-          floorY: 1 / 0,
-          additive: !1,
-          ...PP,
-          flutter: Math.random() * Math.PI * 2,
-          ageMs: 0
-        }), this.wake()
-      }
-      charge(PP, JP, RP) {
-        for (let AP = 0; AP < this.count(18 + 8 * this.options.tier); AP++) {
-          const AP = Math.random() * Math.PI * 2,
-            fP = VP([120, 240]);
-          this.add({
-            sprite: this.sprites.spark,
-            motion: "converge",
-            x: PP,
-            y: JP,
-            fromX: PP + Math.cos(AP) * fP,
-            fromY: JP + Math.sin(AP) * fP,
-            size: VP([.5, 1]),
-            lifeMs: RP * VP([.55, 1]),
-            additive: !0
+      const kt = null === Gt ? null : function(tt) {
+          return `${tt.kind}:${tt.id}`
+        }(Gt),
+        [Tt, Ot] = (0, Lt.useState)(null),
+        rt = (0, Lt.useCallback)((tt => {
+          Ot((pt => null !== tt ? {
+            key: kt,
+            node: tt
+          } : (null === pt || void 0 === pt ? void 0 : pt.key) === kt ? null : pt))
+        }), [kt]),
+        ft = null !== kt && (null === Tt || void 0 === Tt ? void 0 : Tt.key) === kt ? Tt.node : null;
+      return (0, Dt.jsxs)(Yp.Provider, {
+        value: {
+          step: Gt,
+          targetRef: rt
+        },
+        children: [Rt, null !== Gt && null !== ft && (0, Dt.jsx)(jp, {
+          target: ft,
+          placement: Qp[Gt.kind],
+          onDismiss: ht,
+          children: et
+        }, kt)]
+      })
+    }
+
+    function jp(tt) {
+      let {
+        target: pt,
+        placement: ht,
+        onDismiss: Rt,
+        children: At
+      } = tt;
+      const {
+        t: bt
+      } = (0, mt.A)(), Ut = (0, Lt.useRef)(pt);
+      return Ut.current = pt, (0, op.q)("popup", Ut, Rt), (0, Dt.jsxs)(qp.f, {
+        target: pt,
+        placement: ht,
+        className: "LoadoutWalkthroughStep",
+        spotlightMargin: 10,
+        children: [(0, Dt.jsxs)("div", {
+          className: "LoadoutWalkthroughHeader",
+          children: [(0, Dt.jsx)("img", {
+            className: "LoadoutWalkthroughPortrait",
+            src: ip,
+            alt: "",
+            draggable: !1
+          }), (0, Dt.jsx)("span", {
+            className: "LoadoutWalkthroughSpeaker",
+            children: bt(`${Mt}:operatorName`)
+          }), (0, Dt.jsx)(rt.k, {
+            onClick: Rt,
+            ariaLabel: bt(`${Mt}:loadoutWalkthroughClose`),
+            padIgnore: !0
+          })]
+        }), (0, Dt.jsx)("p", {
+          className: "LoadoutWalkthroughText",
+          children: At
+        })]
+      })
+    }
+    const lp = new Set(["loadoutStatReload", "loadoutStatResupply"]);
+
+    function Xp(tt) {
+      let {
+        cost: pt,
+        loadout: ht
+      } = tt;
+      const {
+        t: Lt
+      } = (0, mt.A)();
+      return pt.loadoutCostCoins <= 0 && 0 === pt.loadoutCostParts.length ? (0, Dt.jsx)("span", {
+        className: "LoadoutCost",
+        children: Lt(`${Mt}:loadoutFree`)
+      }) : (0, Dt.jsxs)("span", {
+        className: "LoadoutCost",
+        children: [pt.loadoutCostCoins > 0 && (0, Dt.jsx)(st, {
+          itemName: Ct,
+          amount: pt.loadoutCostCoins,
+          held: ht.loadoutCoins
+        }), pt.loadoutCostParts.map((tt => {
+          const pt = Rp(ht, tt.loadoutPartCurrency);
+          return (0, Dt.jsx)(st, {
+            itemName: pt.loadoutHeldPartItem,
+            amount: tt.loadoutPartAmount,
+            held: pt.loadoutHeldPartAmount
+          }, tt.loadoutPartCurrency)
+        }))]
+      })
+    }
+    const sp = {
+      loadoutStatFireRate: `${Mt}:loadoutUnitPerMinute`,
+      loadoutStatReload: `${Mt}:loadoutUnitSeconds`,
+      loadoutStatResupply: `${Mt}:loadoutUnitSeconds`
+    };
+
+    function dp(tt) {
+      return "loadoutStatPotency" === tt.loadoutStatKind ? (0, tp.P)(tt.loadoutStatValue) : String(tt.loadoutStatValue)
+    }
+
+    function Wp(tt) {
+      var pt;
+      let {
+        option: ht
+      } = tt;
+      const {
+        t: Lt
+      } = (0, mt.A)(), Rt = ht.loadoutOptionTiers, At = null === (pt = Rt[0]) || void 0 === pt ? void 0 : pt.loadoutTierStats.map((tt => tt.loadoutStatKind));
+      if (!At || 0 === At.length) return null;
+      const bt = ht.loadoutOptionOwnedTier,
+        Ut = (tt, pt) => {
+          var ht;
+          return null === (ht = Rt[tt]) || void 0 === ht ? void 0 : ht.loadoutTierStats.find((tt => tt.loadoutStatKind === pt))
+        };
+      return (0, Dt.jsxs)("table", {
+        className: "LoadoutTierTable",
+        children: [(0, Dt.jsx)("thead", {
+          children: (0, Dt.jsxs)("tr", {
+            children: [(0, Dt.jsx)("th", {}), Rt.map(((tt, pt) => (0, Dt.jsx)("th", {
+              className: et()({
+                Current: pt + 1 === bt,
+                Next: pt === bt
+              }),
+              children: Lt(`${Mt}:loadoutTier`, {
+                tier: (0, tp.P)(pt + 1)
+              })
+            }, pt)))]
           })
-        }
-      }
-      burst(PP, JP, RP, AP) {
-        const fP = bP[this.options.wrap];
-        for (let sP = 0; sP < this.count(RP); sP++) {
-          const RP = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
-            sP = VP(fP.speed);
-          this.add({
-            sprite: EP(this.sprites.burst),
-            x: PP + 30 * (Math.random() - .5),
-            y: JP,
-            vx: Math.cos(RP) * sP,
-            vy: Math.sin(RP) * sP,
-            gravity: fP.gravity,
-            drag: fP.drag,
-            spin: 14 * (Math.random() - .5),
-            flutterSpeed: fP.flutter ? VP([8, 16]) : 0,
-            size: VP([.7, 1.15]),
-            lifeMs: VP(fP.lifeMs),
-            floorY: fP.bounce ? AP : 1 / 0
+        }), (0, Dt.jsx)("tbody", {
+          children: At.map((tt => {
+            const pt = sp[tt];
+            return (0, Dt.jsxs)("tr", {
+              children: [(0, Dt.jsxs)("th", {
+                scope: "row",
+                children: [Lt(`${Mt}:${tt}`), pt && (0, Dt.jsx)("span", {
+                  className: "LoadoutStatUnit",
+                  children: Lt(pt)
+                })]
+              }), Rt.map(((pt, ht) => {
+                const Lt = Ut(ht, tt),
+                  Rt = ht > 0 ? Ut(ht - 1, tt) : void 0,
+                  At = Lt && Rt ? Lt.loadoutStatValue - Rt.loadoutStatValue : 0,
+                  Gt = lp.has(tt) ? At < 0 : At > 0,
+                  kt = ht === bt;
+                return (0, Dt.jsxs)("td", {
+                  className: et()({
+                    Current: ht + 1 === bt,
+                    Next: kt,
+                    Gain: Gt,
+                    Owned: ht < bt
+                  }),
+                  children: [kt && Gt && (0, Dt.jsx)("span", {
+                    className: "LoadoutGainArrow",
+                    "aria-hidden": "true",
+                    children: At < 0 ? "\u25bc" : "\u25b2"
+                  }), Lt ? dp(Lt) : "-"]
+                }, ht)
+              }))]
+            }, tt)
+          }))
+        })]
+      })
+    }
+
+    function Pp(tt) {
+      let {
+        view: pt,
+        controller: ht,
+        slot: Lt,
+        option: Rt
+      } = tt;
+      const {
+        t: At
+      } = (0, mt.A)(), bt = pt.loadout, Ut = Rt.loadoutOptionOwnedTier, Gt = Rt.loadoutOptionTiers.length, et = Lt.loadoutSlotEquippedId === Rt.loadoutOptionId, kt = Ut < Gt ? Rt.loadoutOptionTiers[Ut].loadoutTierCost : null, Tt = null !== kt && Lp(bt, kt), Ot = Rt.loadoutOptionId, ft = Bp();
+      return (0, Dt.jsxs)(Dt.Fragment, {
+        children: [(0, Dt.jsx)(Fp, {
+          icon: Rt.loadoutOptionIcon,
+          name: Rt.loadoutOptionName,
+          status: 0 === Ut ? At(`${Mt}:loadoutLocked`) : Gt > 1 ? At(`${Mt}:loadoutTier`, {
+            tier: (0, tp.P)(Ut)
+          }) : null,
+          locked: 0 === Ut,
+          equipped: et
+        }), (0, Dt.jsx)("p", {
+          className: "BoardDescription",
+          children: Rt.loadoutOptionDescription
+        }), (0, Dt.jsx)(Wp, {
+          option: Rt
+        }), (0, Dt.jsxs)("div", {
+          ref: ft("act", Ot),
+          className: "BoardActions",
+          children: [null !== kt && (0, Dt.jsxs)("div", {
+            className: "LoadoutBuy",
+            children: [(0, Dt.jsx)(Xp, {
+              cost: kt,
+              loadout: bt
+            }), (0, Dt.jsx)(rt.m, {
+              disabled: !Tt || pt.pending,
+              onClick: () => {
+                ht.act(0 === Ut ? "loadoutUnlock" : "loadoutUpgrade", Ot)
+              },
+              children: 0 === Ut ? At(`${Mt}:loadoutUnlock`) : At(`${Mt}:loadoutUpgrade`, {
+                tier: (0, tp.P)(Ut + 1)
+              })
+            })]
+          }), null === kt && Gt > 1 && (0, Dt.jsx)("span", {
+            className: "BoardHint",
+            children: At(`${Mt}:loadoutMaxed`)
+          }), Ut > 0 && !et && (0, Dt.jsx)(rt.e, {
+            disabled: pt.pending,
+            onClick: () => {
+              ht.act("loadoutEquip", Ot)
+            },
+            children: At(`${Mt}:loadoutEquip`)
+          })]
+        })]
+      })
+    }
+
+    function gp(tt) {
+      let {
+        view: pt,
+        controller: ht,
+        perk: Lt
+      } = tt;
+      const {
+        t: Rt
+      } = (0, mt.A)(), At = pt.loadout, bt = bp(At), Ut = Lt.loadoutPerkId, Gt = Bp();
+      return (0, Dt.jsxs)(Dt.Fragment, {
+        children: [(0, Dt.jsx)(Fp, {
+          icon: Lt.loadoutPerkIcon,
+          name: Lt.loadoutPerkName,
+          status: Lt.loadoutPerkOwned ? null : Rt(`${Mt}:loadoutLocked`),
+          locked: !Lt.loadoutPerkOwned,
+          equipped: Lt.loadoutPerkEquipped
+        }), (0, Dt.jsx)("p", {
+          className: "BoardDescription",
+          children: Lt.loadoutPerkDescription
+        }), (0, Dt.jsxs)("div", {
+          ref: Gt("act", Ut),
+          className: "BoardActions",
+          children: [!Lt.loadoutPerkOwned && (0, Dt.jsxs)("div", {
+            className: "LoadoutBuy",
+            children: [(0, Dt.jsx)(Xp, {
+              cost: Lt.loadoutPerkCost,
+              loadout: At
+            }), (0, Dt.jsx)(rt.m, {
+              disabled: !Lp(At, Lt.loadoutPerkCost) || pt.pending,
+              onClick: () => {
+                ht.act("loadoutUnlock", Ut)
+              },
+              children: Rt(`${Mt}:loadoutUnlock`)
+            })]
+          }), Lt.loadoutPerkOwned && !Lt.loadoutPerkEquipped && (0, Dt.jsx)(rt.e, {
+            disabled: bt || pt.pending,
+            onClick: () => {
+              ht.act("loadoutEquip", Ut)
+            },
+            children: Rt(`${Mt}:loadoutEquip`)
+          }), Lt.loadoutPerkOwned && !Lt.loadoutPerkEquipped && bt && (0, Dt.jsx)("span", {
+            className: "BoardHint",
+            children: Rt(`${Mt}:loadoutSocketsFullHint`)
+          }), Lt.loadoutPerkEquipped && (0, Dt.jsx)(rt.S, {
+            disabled: pt.pending,
+            onClick: () => {
+              ht.act("loadoutUnequip", Ut)
+            },
+            children: Rt(`${Mt}:loadoutUnequip`)
+          })]
+        })]
+      })
+    }
+
+    function Fp(tt) {
+      let {
+        icon: pt,
+        name: ht,
+        status: Lt,
+        locked: Rt,
+        equipped: At
+      } = tt;
+      const {
+        t: bt
+      } = (0, mt.A)();
+      return (0, Dt.jsxs)(Pt, {
+        icon: (0, Dt.jsx)(lt, {
+          itemName: pt
+        }),
+        name: ht,
+        children: [null !== Lt && (0, Dt.jsx)("span", {
+          className: et()("LoadoutStatusText", {
+            Locked: Rt
+          }),
+          children: Lt
+        }), At && (0, Dt.jsx)("span", {
+          className: "BoardBadge",
+          children: bt(`${Mt}:loadoutEquippedBadge`)
+        })]
+      })
+    }
+
+    function np(tt) {
+      let {
+        view: pt,
+        controller: ht
+      } = tt;
+      const Lt = pt.loadout;
+      if ("loadoutPerks" === pt.slot) {
+        const tt = Lt.loadoutPerks.find((tt => tt.loadoutPerkId === pt.selectedId));
+        return (0, Dt.jsx)("section", {
+          className: "BoardDetail",
+          children: tt && (0, Dt.jsx)(gp, {
+            view: pt,
+            controller: ht,
+            perk: tt
           })
-        }
-        for (let sP = 0; sP < this.count(16 + 8 * this.options.tier); sP++) {
-          const RP = Math.random() * Math.PI * 2,
-            AP = VP([300, 900]);
-          this.add({
-            sprite: this.sprites.spark,
-            x: PP,
-            y: JP,
-            vx: Math.cos(RP) * AP,
-            vy: Math.sin(RP) * AP,
-            gravity: 200,
-            drag: .05,
-            size: VP([.4, .9]),
-            lifeMs: VP([350, 700]),
-            additive: !0
-          })
-        }
-      }
-      linger(PP, JP, RP) {
-        const AP = performance.now();
-        this.embersX = PP, this.embersUntil = AP + JP, this.rainUntil = RP ? AP + Math.min(JP, 1800) : 0, this.wake()
-      }
-      spawnLingering(PP) {
-        const {
-          clientWidth: JP,
-          clientHeight: RP
-        } = this.canvas, AP = performance.now(), fP = (AP < this.embersUntil ? this.count(14) : 0) + (AP < this.rainUntil ? this.count(50) : 0);
-        for (this.spawnCarry += fP * PP / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, AP < this.rainUntil && Math.random() < .75 ? this.add({
-          sprite: EP(this.sprites.rain),
-          x: Math.random() * JP,
-          y: -20,
-          vx: 60 * (Math.random() - .5),
-          vy: VP([160, 320]),
-          gravity: 500,
-          drag: .2,
-          spin: 8 * (Math.random() - .5),
-          flutterSpeed: VP([6, 12]),
-          size: VP([.6, 1]),
-          lifeMs: 2200
-        }) : this.add({
-          sprite: this.sprites.spark,
-          motion: "float",
-          x: this.embersX + (Math.random() - .5) * Math.min(JP, 420),
-          y: RP * VP([.55, .8]),
-          vx: 20 * (Math.random() - .5),
-          vy: -VP([30, 70]),
-          drag: .6,
-          size: VP([.3, .6]),
-          lifeMs: VP([1200, 2e3]),
-          additive: !0
         })
       }
-      clear() {
-        var PP;
-        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (PP = this.context) || void 0 === PP || PP.clearRect(0, 0, this.canvas.width, this.canvas.height)
-      }
-      stop() {
-        this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
-      }
-      wake() {
-        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.cg), this.canvas.style.visibility = "visible")
-      }
-      step(PP) {
-        const JP = PP / 1e3;
-        let RP = 0;
-        for (const AP of this.particles)
-          if (AP.ageMs += PP, !(AP.ageMs >= AP.lifeMs)) {
-            if ("converge" === AP.motion) {
-              const PP = AP.ageMs / AP.lifeMs,
-                JP = PP * PP * PP;
-              AP.x = AP.fromX + (AP.toX - AP.fromX) * JP, AP.y = AP.fromY + (AP.toY - AP.fromY) * JP
-            } else {
-              const PP = Math.pow(1 - AP.drag, JP);
-              AP.vx *= PP, AP.vy = AP.vy * PP + AP.gravity * JP, AP.x += AP.vx * JP, AP.y += AP.vy * JP, AP.y > AP.floorY && AP.vy > 0 && (AP.y = AP.floorY, AP.vy *= -.35, AP.vx *= .6, AP.floorY = 1 / 0)
-            }
-            AP.rotation += AP.spin * JP, AP.flutter += AP.flutterSpeed * JP, this.particles[RP++] = AP
-          } this.particles.length = RP
-      }
-      draw() {
-        const PP = this.context;
-        if (PP) {
-          PP.setTransform(1, 0, 0, 1, 0, 0), PP.clearRect(0, 0, this.canvas.width, this.canvas.height);
-          for (const JP of this.particles) {
-            const RP = JP.ageMs / JP.lifeMs,
-              AP = "converge" === JP.motion ? .35 + .65 * RP : Math.min(1, 4 * (1 - RP)),
-              fP = JP.size,
-              sP = Math.cos(JP.rotation) * fP,
-              SP = Math.sin(JP.rotation) * fP,
-              GP = 0 === JP.flutterSpeed ? 1 : Math.cos(JP.flutter);
-            PP.globalAlpha = AP, PP.globalCompositeOperation = JP.additive ? "lighter" : "source-over", PP.setTransform(sP * GP, SP * GP, -SP, sP, JP.x * this.scale, JP.y * this.scale);
-            const {
-              image: lP
-            } = JP.sprite;
-            PP.drawImage(lP, -lP.width / 2, -lP.height / 2)
-          }
-          PP.globalAlpha = 1, PP.globalCompositeOperation = "source-over"
-        }
-      }
+      const Rt = Ap(Lt, pt.slot),
+        At = Rt.loadoutSlotOptions.find((tt => tt.loadoutOptionId === pt.selectedId));
+      return (0, Dt.jsx)("section", {
+        className: "BoardDetail",
+        children: At && (0, Dt.jsx)(Pp, {
+          view: pt,
+          controller: ht,
+          slot: Rt,
+          option: At
+        })
+      })
     }
-    var PJ = RP(3787),
-      JJ = RP(1909),
-      RJ = RP(1918),
-      AJ = RP(2942);
-    var fJ = RP(4500);
-    const sJ = 5e3;
 
-    function SJ(PP) {
+    function vp(tt) {
       let {
-        request: JP
-      } = PP;
+        view: pt,
+        controller: ht
+      } = tt;
       const {
-        t: RP
-      } = (0, SP.A)(), {
-        userContext: fP
-      } = (0, pP.e)(), {
-        gift: HP,
-        preview: DP
-      } = JP, {
-        isTouchScreen: TP
-      } = (0, GP.q)(["isTouchScreen"]), hP = function(PP) {
-        var JP;
-        const RP = kP.j.find((JP => JP.id === PP));
-        return null !== (JP = null === RP || void 0 === RP ? void 0 : RP.id) && void 0 !== JP ? JP : "classic"
-      }(HP.wrap), aP = (OP = HP.gems) >= qP[3] ? 3 : OP >= qP[2] ? 2 : 1;
-      var OP;
-      const rP = `${hP}:t${aP}`,
-        [XP] = (0, AP.useState)((() => function(PP, JP) {
-          const [RP] = PP.cosmeticPacks;
-          let AP = null;
-          if ((0, PJ.h)(PP) ? AP = "rank" : void 0 === RP && PP.premiumCurrency > 0 && (AP = "gems"), void 0 === RP) return {
-            cosmetics: JP,
-            badge: AP
-          };
-          const fP = (0, JJ.i)(RP),
-            sP = void 0 === fP ? void 0 : RJ.c[fP];
-          if (void 0 !== sP) return {
-            cosmetics: sP.cosmetics,
-            badge: AP
-          };
-          const SP = {
-              ...JP
-            },
-            GP = new Set;
-          for (const lP of (0, AJ.h)(RP)) {
-            const [PP, JP] = lP.split("|");
-            GP.has(PP) || (GP.add(PP), SP[PP] = JP)
-          }
-          return {
-            cosmetics: SP,
-            badge: AP
-          }
-        }(HP.items, {
-          ...fP.getPlayerCosmetics()
-        }))),
-        [NP, cP] = (0, AP.useState)("arrive"),
-        [eP, BP] = (0, AP.useState)(0),
-        [QP, CP] = (0, AP.useState)(!1),
-        [MP, UP] = (0, AP.useState)(!1),
-        [tP, bP] = (0, AP.useState)(!1),
-        VP = (0, AP.useRef)(null),
-        EP = (0, AP.useRef)(null),
-        SJ = {
-          box: (0, AP.useRef)(null),
-          body: (0, AP.useRef)(null),
-          lid: (0, AP.useRef)(null),
-          seam: (0, AP.useRef)(null),
-          character: (0, AP.useRef)(null),
-          ring: (0, AP.useRef)(null),
-          beam: (0, AP.useRef)(null),
-          flash: (0, AP.useRef)(null),
-          shake: (0, AP.useRef)(null),
-          canvas: (0, AP.useRef)(null)
-        };
-      (0, xP.f)("paused"), (0, AP.useEffect)((() => {
-        const PP = setTimeout((() => {
-          bP(!0)
-        }), sJ);
-        return () => {
-          clearTimeout(PP)
-        }
-      }), []), (0, AP.useEffect)((() => {
-        const PP = (0, fJ.b)(),
-          RP = SJ.canvas.current,
-          AP = RP && !PP ? new uP(RP, {
-            wrap: hP,
-            tier: aP,
-            phone: TP
-          }) : null,
-          fP = () => {
-            null === AP || void 0 === AP || AP.resize()
-          };
-        window.addEventListener("resize", fP),
-          function(PP) {
-            for (const JP of ["wobble", "pop", "sparkle", "sting"]) mP.d.preload(oP(JP, PP))
-          }(aP), cP("arrive");
-        const sP = new FP({
-          box: SJ.box.current,
-          body: SJ.body.current,
-          lid: SJ.lid.current,
-          seam: SJ.seam.current,
-          character: SJ.character.current,
-          ring: SJ.ring.current,
-          beam: SJ.beam.current,
-          flash: SJ.flash.current,
-          shake: SJ.shake.current
-        }, {
-          tier: aP,
-          timeline: dP(aP),
-          reducedMotion: PP,
-          fx: AP,
-          onPhase: cP,
-          onOpened: () => {
-            var PP;
-            DP || ((0, lP.reportAnalyticsClick)({
-              id: "gift.open_anim",
-              value: rP
-            }), null === (PP = JP.onOpened) || void 0 === PP || PP.call(JP))
-          }
-        });
-        return EP.current = sP, sP.arrive(), () => {
-          window.removeEventListener("resize", fP), sP.dispose(), AP && (! function(PP) {
-            if (PP.frameMs.length < 10) return;
-            const JP = [...PP.frameMs].sort(((PP, JP) => PP - JP)),
-              RP = {
-                frames: JP.length,
-                medianFps: Math.round(1e3 / Math.max(JP[Math.floor(JP.length / 2)], 1)),
-                p95FrameMs: Math.round(JP[Math.floor(.95 * JP.length)])
-              };
-            window.giftOpeningFrames = RP, console.info("[gift-opening] frames", RP)
-          }(AP), AP.stop())
-        }
-      }), [eP]);
-      const GJ = () => {
-          (0, nP.e)(JP)
-        },
-        lJ = () => {
-          var PP;
-          DP || (0, lP.reportAnalyticsClick)({
-            id: "gift.open_skip",
-            value: `${rP}:${NP}`
-          }), null === (PP = EP.current) || void 0 === PP || PP.skip()
-        },
-        wJ = QP || MP || tP,
-        IJ = "arrive" === NP || "wait" === NP || "charge" === NP,
-        gJ = "charge" === NP || "reveal" === NP || "card" === NP || "wait" === NP && wJ,
-        jJ = {
-          "--gift-tier": KP[aP]
-        };
-      return (0, LP.jsx)(IP.e, {
-        className: "GiftOpeningScreen",
-        close: "done" === NP ? GJ : gJ ? lJ : () => {},
-        togglePointerLock: !0,
-        forcePointerUnlock: !0,
-        globallyUniqueKey: "giftOpening",
-        closeOnPressBackground: !1,
-        children: (0, LP.jsxs)("div", {
-          className: sP()("GiftOpening", `GiftOpeningTier${aP}`, `GiftOpeningPhase_${NP}`, {
-            GiftOpeningDrawn: QP
-          }),
-          style: jJ,
-          ref: SJ.shake,
-          children: [(0, LP.jsx)("div", {
-            className: "GiftOpeningBackdrop"
-          }), (0, LP.jsx)("div", {
-            className: "GiftOpeningRays"
-          }), (0, LP.jsxs)("div", {
-            className: "GiftOpeningStage",
-            children: [(0, LP.jsx)("div", {
-              className: "GiftOpeningBeam",
-              ref: SJ.beam
-            }), (0, LP.jsxs)("div", {
-              className: "GiftOpeningCharacter",
-              ref: SJ.character,
-              children: [(0, LP.jsx)(AP.Suspense, {
-                fallback: null,
-                children: (0, LP.jsx)(yP.d, {
-                  ref: VP,
-                  framing: "store",
-                  owner: "other",
-                  turntableFromYaw: IJ ? null : wP.d.store.yaw,
-                  onNoWebGl: () => {
-                    UP(!0)
-                  },
-                  onReady: () => {
-                    var PP, JP;
-                    null === (PP = VP.current) || void 0 === PP || PP.resetCamera(), null === (JP = VP.current) || void 0 === JP || JP.setAllCosmetics(XP.cosmetics)
-                  },
-                  onDrawn: () => {
-                    CP(!0)
-                  }
-                })
-              }), (MP || !IJ && !QP) && (0, LP.jsx)("div", {
-                className: "GiftOpeningHead",
-                children: (0, LP.jsx)(zP.b, {
-                  cosmetics: XP.cosmetics
-                })
-              }), XP.badge && (0, LP.jsx)("div", {
-                className: "GiftOpeningBadge",
-                children: "gems" === XP.badge ? (0, LP.jsx)(vP.g, {}) : (0, LP.jsx)(jP.b, {
-                  name: "bolt"
-                })
-              })]
-            }), (0, LP.jsx)(ZP, {
-              wrap: hP,
-              className: sP()("GiftOpeningBox", {
-                GiftOpeningBoxIdle: "wait" === NP
-              }),
-              rootRef: SJ.box,
-              bodyRef: SJ.body,
-              lidRef: SJ.lid,
-              seamRef: SJ.seam
-            }), (0, LP.jsx)("div", {
-              className: "GiftOpeningRing",
-              ref: SJ.ring
-            })]
-          }), (0, LP.jsx)("canvas", {
-            className: "GiftOpeningFx",
-            ref: SJ.canvas
-          }), (0, LP.jsx)("div", {
-            className: "GiftOpeningFlash",
-            ref: SJ.flash
-          }), IJ && (0, LP.jsxs)("div", {
-            className: "GiftOpeningTitle",
-            children: [(0, LP.jsx)("div", {
-              className: "SmallTextBold",
-              children: RP("giftOpening:sentYou", {
-                name: HP.senderName
-              })
-            }), (0, LP.jsx)(iP, {
-              gift: HP
-            })]
-          }), "wait" === NP && wJ && (0, LP.jsx)("div", {
-            className: "GiftOpeningHint SmallTextBold",
-            children: RP("giftOpening:tapToOpen")
-          }), (0, LP.jsx)(YP, {
-            gift: HP,
-            shown: "card" === NP || "done" === NP
-          }), "done" !== NP && (0, LP.jsx)("button", {
+        t: Lt
+      } = (0, mt.A)(), Rt = pt.loadout, At = Bp();
+      return (0, Dt.jsxs)("nav", {
+        className: "LoadoutKit",
+        "aria-label": Lt(`${Mt}:loadoutKit`),
+        children: [Rt.loadoutSlots.map((tt => {
+          const Rt = tt.loadoutSlotOptions.find((pt => pt.loadoutOptionId === tt.loadoutSlotEquippedId));
+          return (0, Dt.jsxs)("button", {
+            ref: At("section", tt.loadoutSlotKind),
             type: "button",
-            className: "GiftOpeningTap",
-            "data-pad-default-focus": !0,
-            "aria-label": RP("giftOpening:tapToOpen"),
+            className: et()("LoadoutKitSlot", {
+              Selected: pt.slot === tt.loadoutSlotKind
+            }),
             onClick: () => {
-              var PP;
-              ("wait" !== NP || wJ) && (null === (PP = EP.current) || void 0 === PP || PP.tap())
-            }
-          }), gJ && (0, LP.jsxs)(gP.f, {
-            className: "GiftOpeningSkip",
-            onClick: lJ,
-            children: [RP("giftOpening:skip"), " ", (0, LP.jsx)(jP.b, {
-              name: "arrow-right"
-            })]
-          }), "done" === NP && (0, LP.jsx)(WP, {
-            gift: HP,
-            preview: DP,
-            analyticsValue: rP,
-            onReplay: () => {
-              BP(eP + 1)
+              ht.selectSlot(tt.loadoutSlotKind)
             },
-            onClose: GJ
+            children: [(0, Dt.jsx)("span", {
+              className: "LoadoutKitIcon",
+              children: Rt && (0, Dt.jsx)(lt, {
+                itemName: Rt.loadoutOptionIcon
+              })
+            }), (0, Dt.jsxs)("span", {
+              className: "LoadoutKitText",
+              children: [(0, Dt.jsxs)("span", {
+                className: "LoadoutKitTop",
+                children: [(0, Dt.jsx)("span", {
+                  className: "LoadoutKitLabel",
+                  children: Lt(Ip[tt.loadoutSlotKind])
+                }), Rt && (0, Dt.jsx)(pp.c, {
+                  owned: Rt.loadoutOptionOwnedTier,
+                  total: Rt.loadoutOptionTiers.length
+                })]
+              }), (0, Dt.jsx)("span", {
+                className: "LoadoutKitName",
+                children: null === Rt || void 0 === Rt ? void 0 : Rt.loadoutOptionName
+              })]
+            })]
+          }, tt.loadoutSlotKind)
+        })), (0, Dt.jsx)(Zp, {
+          view: pt,
+          controller: ht
+        })]
+      })
+    }
+
+    function Zp(tt) {
+      let {
+        view: pt,
+        controller: ht
+      } = tt;
+      const {
+        t: Lt
+      } = (0, mt.A)(), Rt = pt.loadout, At = Rt.loadoutPerks.filter((tt => tt.loadoutPerkEquipped)), bt = Bp();
+      return (0, Dt.jsxs)("button", {
+        ref: bt("section", "loadoutPerks"),
+        type: "button",
+        className: et()("LoadoutKitSlot", "LoadoutPerks", {
+          Selected: "loadoutPerks" === pt.slot
+        }),
+        onClick: () => {
+          ht.selectSlot("loadoutPerks")
+        },
+        children: [(0, Dt.jsxs)("span", {
+          className: "LoadoutKitTop",
+          children: [(0, Dt.jsx)("span", {
+            className: "LoadoutKitLabel",
+            children: Lt(Ip.loadoutPerks)
+          }), (0, Dt.jsx)("span", {
+            className: "LoadoutPerkCount",
+            children: Lt(`${Mt}:loadoutPerkCount`, {
+              equipped: String(At.length),
+              max: String(Rt.loadoutMaxPerks)
+            })
+          })]
+        }), (0, Dt.jsx)("span", {
+          className: "LoadoutSockets",
+          children: Array.from({
+            length: Rt.loadoutMaxPerks
+          }, ((tt, pt) => {
+            const ht = At[pt];
+            return (0, Dt.jsxs)("span", {
+              className: et()("LoadoutSocket", {
+                Filled: ht,
+                Empty: !ht
+              }),
+              children: [(0, Dt.jsx)("span", {
+                className: "LoadoutSocketWell",
+                children: ht && (0, Dt.jsx)(lt, {
+                  itemName: ht.loadoutPerkIcon
+                })
+              }), (0, Dt.jsx)("span", {
+                className: "LoadoutSocketName",
+                children: ht ? ht.loadoutPerkName : Lt(`${Mt}:loadoutPerkSocketEmpty`)
+              })]
+            }, pt)
+          }))
+        })]
+      })
+    }
+
+    function yp(tt) {
+      let {
+        icon: pt,
+        name: ht,
+        selected: Lt,
+        equipped: Rt,
+        locked: At,
+        ownedTier: bt,
+        tiers: Ut,
+        buttonRef: Gt,
+        onSelect: et
+      } = tt;
+      const {
+        t: kt
+      } = (0, mt.A)();
+      return (0, Dt.jsxs)(ut, {
+        icon: (0, Dt.jsx)(lt, {
+          itemName: pt
+        }),
+        name: ht,
+        selected: Lt,
+        locked: At,
+        buttonRef: Gt,
+        onSelect: et,
+        children: [Rt && (0, Dt.jsx)("span", {
+          className: "BoardBadge",
+          children: kt(`${Mt}:loadoutEquippedBadge`)
+        }), At && (0, Dt.jsx)("span", {
+          className: "BoardBadge Muted",
+          children: kt(`${Mt}:loadoutLocked`)
+        }), !At && (0, Dt.jsx)(pp.c, {
+          owned: bt,
+          total: Ut
+        })]
+      })
+    }
+
+    function Np(tt) {
+      let {
+        view: pt,
+        controller: ht
+      } = tt;
+      const Lt = pt.loadout,
+        Rt = Bp();
+      if ("loadoutPerks" === pt.slot) return (0, Dt.jsx)("div", {
+        className: "BoardTiles",
+        children: Lt.loadoutPerks.map((tt => (0, Dt.jsx)(yp, {
+          icon: tt.loadoutPerkIcon,
+          name: tt.loadoutPerkName,
+          selected: pt.selectedId === tt.loadoutPerkId,
+          equipped: tt.loadoutPerkEquipped,
+          locked: !tt.loadoutPerkOwned,
+          ownedTier: 0,
+          tiers: 0,
+          buttonRef: Rt("BO", tt.loadoutPerkId),
+          onSelect: () => {
+            ht.select(tt.loadoutPerkId)
+          }
+        }, tt.loadoutPerkId)))
+      });
+      const At = Ap(Lt, pt.slot);
+      return (0, Dt.jsx)("div", {
+        className: "BoardTiles",
+        children: At.loadoutSlotOptions.map((tt => (0, Dt.jsx)(yp, {
+          icon: tt.loadoutOptionIcon,
+          name: tt.loadoutOptionName,
+          selected: pt.selectedId === tt.loadoutOptionId,
+          equipped: At.loadoutSlotEquippedId === tt.loadoutOptionId,
+          locked: 0 === tt.loadoutOptionOwnedTier,
+          ownedTier: tt.loadoutOptionOwnedTier,
+          tiers: tt.loadoutOptionTiers.length,
+          buttonRef: Rt("BO", tt.loadoutOptionId),
+          onSelect: () => {
+            ht.select(tt.loadoutOptionId)
+          }
+        }, tt.loadoutOptionId)))
+      })
+    }
+
+    function wp(tt) {
+      let {
+        loadout: pt
+      } = tt;
+      return (0, Dt.jsx)(gt, {
+        coins: pt.loadoutCoins,
+        children: pt.loadoutHeldParts.filter((tt => tt.loadoutHeldPartAmount > 0)).map((tt => (0, Dt.jsx)(st, {
+          itemName: tt.loadoutHeldPartItem,
+          amount: tt.loadoutHeldPartAmount
+        }, tt.loadoutHeldPartCurrency)))
+      })
+    }
+
+    function xp(tt) {
+      let {
+        controller: pt
+      } = tt;
+      const ht = (0, kt.i)(rp, pt.getSnapshot()),
+        {
+          t: Lt
+        } = (0, mt.A)();
+      if (null === ht.loadout) return null;
+      const Rt = ht.notice;
+      return (0, Dt.jsx)(Cp, {
+        view: ht,
+        onDismiss: pt.dismiss,
+        children: (0, Dt.jsxs)(jt, {
+          open: ht.open,
+          onDismiss: pt.dismiss,
+          title: Lt(`${Mt}:loadoutTitle`),
+          className: "ContainmentLoadoutPanel",
+          headerExtra: (0, Dt.jsx)(wp, {
+            loadout: ht.loadout
+          }),
+          statusRefused: null === Rt || void 0 === Rt ? void 0 : Rt.loadoutNoticeRefused,
+          status: (0, Dt.jsxs)(Dt.Fragment, {
+            children: [(0, Dt.jsx)("span", {
+              className: "LoadoutRadioBadge",
+              children: Lt(`${Mt}:loadoutRadioBadge`)
+            }), null !== Rt && Lt(`${Mt}:${Rt.loadoutNoticeKey}`, {
+              name: Rt.loadoutNoticeName,
+              tier: (0, tp.P)(Rt.loadoutNoticeTier),
+              max: String(ht.loadout.loadoutMaxPerks)
+            })]
+          }),
+          children: [(0, Dt.jsx)(vp, {
+            view: ht,
+            controller: pt
+          }), (0, Dt.jsx)(Np, {
+            view: ht,
+            controller: pt
+          }), (0, Dt.jsx)(np, {
+            view: ht,
+            controller: pt
           })]
         })
       })
     }
-  },
-  37190: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP
-    });
-    const AP = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      fP = {
-        ...AP,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      sP = {
-        player: AP,
-        store: fP,
-        showcase: {
-          ...fP,
-          target: [0, 1.9, 0]
-        }
+
+    function Hp(tt, pt, ht) {
+      const Lt = tt.locatorEntries.find((tt => tt.locatorEntryId === ht));
+      if (!Lt) return null;
+      const Rt = Lt.locatorEntryName;
+      if ("locatorDisarm" === pt) return Lt.locatorEntryArmed ? {
+        board: Vp(tt, null),
+        notice: cp("locatorNoticeDisarmed", Rt)
+      } : null;
+      if ("locatorArm" === pt) return Lt.locatorEntryOwned && !Lt.locatorEntryArmed ? {
+        board: Vp(tt, ht),
+        notice: cp("locatorNoticeArmed", Rt)
+      } : null;
+      if (Lt.locatorEntryOwned || tt.locatorCoins < Lt.locatorEntryPrice) return null;
+      const At = Vp({
+        ...tt,
+        locatorCoins: tt.locatorCoins - Lt.locatorEntryPrice
+      }, ht);
+      return {
+        board: {
+          ...At,
+          locatorEntries: At.locatorEntries.map((tt => tt.locatorEntryId === ht ? {
+            ...tt,
+            locatorEntryOwned: !0
+          } : tt))
+        },
+        notice: cp("locatorNoticeBought", Rt)
       }
-  },
-  40022: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => sP,
-      d: () => wP,
-      e: () => SP,
-      i: () => GP
-    });
-    var AP = RP(766),
-      fP = RP(3016);
-
-    function sP(PP) {
-      return PP === (0, fP.h)().uC ? (0, fP.h)().gM : PP
     }
 
-    function SP(PP, JP) {
-      const RP = sP(JP);
-      return String(RP) === String(PP.gM) ? PP.gM : RP
-    }
-
-    function GP(PP) {
-      return !(0, AP.J)(PP) && sP(PP) === (0, fP.h)().gM
-    }
-    const lP = "gravity";
-
-    function wP() {
-      return (0, fP.h)().physics[lP][1]
-    }
-  },
-  4e4: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => YP
-    });
-    var AP = RP(40004),
-      fP = RP(898),
-      sP = RP(6921),
-      SP = RP(40009),
-      GP = RP(40015),
-      lP = RP(40080),
-      wP = RP(40022),
-      IP = RP(467),
-      gP = RP.n(IP),
-      jP = RP(3016),
-      vP = RP(40074),
-      yP = RP(23),
-      zP = RP(16),
-      pP = RP(40027),
-      xP = RP(40031),
-      LP = RP(40039),
-      HP = RP(40044),
-      ZP = RP(40053),
-      nP = RP(40057),
-      DP = RP(40065);
-    const TP = new Set(["note"]);
-    const hP = {
-      stop: () => hP,
-      fade: () => hP,
-      rate: () => hP,
-      stopsAtOnce: () => !1,
-      isAlive: () => !1,
-      getDurationMs: () => 0,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => hP,
-      setPannerAttr: () => hP,
-      setPosition: () => hP,
-      setMuffle: () => hP
-    };
-    class aP {
-      constructor(PP) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new lP.i, this._howl = (0, GP.countDecodesAs)(new sP.Howl({
-          src: [...(0, AP.w)(PP).src],
-          pool: 15
-        }), "sound"), this._howl.once("loaderror", (() => {
-          this._loadFailed = !0
-        }))
-      }
-      play() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const JP = this._howl.play(SP.c);
-        PP && this._howl.loop(!0, JP);
-        let RP = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), JP);
-        const AP = {
-          stop: () => {
-            var PP;
-            return null === (PP = this.liveHowl()) || void 0 === PP || PP.stop(JP), AP
-          },
-          fade: (PP, RP, fP) => {
-            var sP;
-            return null === (sP = this.liveHowl()) || void 0 === sP || sP.fade(PP, RP, fP, JP), AP
-          },
-          rate: PP => {
-            var RP;
-            return null === (RP = this.liveHowl()) || void 0 === RP || RP.rate(PP, JP), AP
-          },
-          stopsAtOnce: () => this._howl.playing(JP) && !this._howl._playLock,
-          isAlive: () => {
-            const PP = this._howl._soundById(JP);
-            return !this._loadFailed && !!PP && !PP._ended
-          },
-          getDurationMs: () => this._howl._soundById(JP) ? 1e3 * this._howl.duration(JP) / this._howl.rate(JP) : 0,
-          getVolume: () => RP * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => RP,
-          setRelativeVolume: PP => {
-            var fP;
-            if (PP > 1) throw new Error("Volume should be <= 1");
-            return RP = zP.e.get("soundOnFromAd") ? PP : 0, null === (fP = this.liveHowl()) || void 0 === fP || fP.volume(Math.min(1, RP * this._volumeMultiplier.getTotalMultipliedVal()), JP), AP
-          },
-          setPannerAttr: PP => {
-            let {
-              coneInnerAngle: RP,
-              coneOuterAngle: fP = 360,
-              coneOuterGain: sP,
-              distanceModel: SP,
-              maxDistance: GP,
-              panningModel: lP,
-              refDistance: wP,
-              rolloffFactor: IP
-            } = PP;
-            return this._setPannerAttr({
-              id: JP,
-              coneInnerAngle: RP,
-              coneOuterAngle: fP,
-              coneOuterGain: sP,
-              distanceModel: SP,
-              maxDistance: GP,
-              panningModel: lP,
-              refDistance: wP,
-              rolloffFactor: IP
-            }), AP
-          },
-          setPosition: PP => {
-            var RP;
-            return null === (RP = this.liveHowl()) || void 0 === RP || RP.pos(PP[2], PP[1], PP[0], JP), AP
-          },
-          setMuffle: PP => {
-            const RP = this.liveHowl();
-            return RP && (0, DP.c)(RP, JP, PP), AP
+    function Vp(tt, pt) {
+      return {
+        ...tt,
+        locatorEntries: tt.locatorEntries.map((tt => {
+          const ht = tt.locatorEntryId === pt;
+          return tt.locatorEntryArmed === ht ? tt : {
+            ...tt,
+            locatorEntryArmed: ht
           }
-        };
-        return AP
-      }
-      liveHowl() {
-        return this._unloaded ? null : this._howl
-      }
-      loaded() {
-        return "loaded" === this._howl.state()
-      }
-      unloadOnceIdle() {
-        (0, SP.e)(this._howl, (() => {
-          this._unloaded = !0
         }))
-      }
-      setGlobalVolume(PP) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", PP), this._howl.volume(PP)
-      }
-      _setPannerAttr(PP) {
-        let {
-          id: JP,
-          coneInnerAngle: RP = 360,
-          coneOuterAngle: AP = 360,
-          coneOuterGain: fP = 0,
-          distanceModel: sP = "inverse",
-          maxDistance: SP = 1e3,
-          panningModel: GP = "HRTF",
-          refDistance: lP = vP.f,
-          rolloffFactor: wP = 1
-        } = PP;
-        const IP = this.liveHowl();
-        if (null === IP) return;
-        IP.pannerAttr({
-          coneOuterAngle: AP
-        }, JP);
-        const gP = {
-          coneInnerAngle: RP,
-          coneOuterAngle: AP,
-          coneOuterGain: fP,
-          distanceModel: sP,
-          maxDistance: SP,
-          panningModel: GP,
-          refDistance: lP,
-          rolloffFactor: wP
-        };
-        IP.pannerAttr(gP, JP)
       }
     }
-    const YP = new class {
-      constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new pP.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, yP.m.subscribe("appManagerUpdated|soundVolume", (PP => {
-          const JP = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const RP of JP) RP.setGlobalVolume(PP)
-        }))
+
+    function cp(tt, pt) {
+      return {
+        locatorNoticeKey: tt,
+        locatorNoticeRefused: !1,
+        locatorNoticeName: pt
       }
-      play(PP, JP) {
-        var RP;
-        let sP, SP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (RP = (0, jP.h)()) || void 0 === RP ? void 0 : RP.gM,
-          GP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : vP.c,
-          lP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : vP.f,
-          IP = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var yP;
-        (0, jP.h)() ? sP = !!Array.isArray(SP) || (0, wP.b)(SP) !== (null === (yP = (0, jP.h)()) || void 0 === yP ? void 0 : yP.gM): sP = !1;
-        const zP = (0, AP.n)(PP),
-          xP = this.loadSound(sP ? this.spatialSounds : this.stereoSounds, PP);
-        if (!sP) {
-          const PP = xP.play(IP);
-          return PP.setRelativeVolume(JP), PP
+    }
+    const zp = "containmentLocatorView";
+    class ap extends hp {
+      constructor(tt, pt, ht, Lt) {
+        super(tt, pt, ht, Lt, ((tt, pt) => ({
+          messageType: "containmentLocatorAction",
+          data: {
+            locatorAction: tt,
+            locatorAnomalyId: pt
+          }
+        })), Hp), this.snapshot = this.buildSnapshot()
+      }
+      messageOpens(tt) {
+        return tt.locatorMessageOpens
+      }
+      messageNotice(tt) {
+        return tt.locatorNotice
+      }
+      openingSelection(tt) {
+        var pt;
+        const ht = tt.locatorEntries;
+        return (null !== (pt = ht.find((tt => tt.locatorEntryArmed))) && void 0 !== pt ? pt : ht[0]).locatorEntryId
+      }
+      buildSnapshot() {
+        return {
+          open: this.open,
+          locators: this.board,
+          selectedId: this.selectedId,
+          pending: this.requests.isPending(),
+          notice: this.notice
         }
-        const LP = (0, jP.h)(),
-          HP = Array.isArray(SP) ? SP : LP.pY.YH(SP),
-          ZP = LP.pY.YH(LP.gM);
-        if (!HP || gP().sqrDist(HP, ZP) > GP * GP) return hP;
-        let DP;
-        if (!IP) {
-          if (!this.spatialVoices.admit({
-              group: TP.has(zP) ? null : (0, pP.k)(PP),
-              loudness: (0, pP.g)(JP, gP().qS(HP, ZP), lP),
-              startMs: performance.now(),
-              getDurationMs: () => {
-                var PP, JP;
-                return null !== (PP = null === (JP = DP) || void 0 === JP ? void 0 : JP.getDurationMs()) && void 0 !== PP ? PP : 0
-              },
-              isAlive: () => {
-                var PP, JP;
-                return null !== (PP = null === (JP = DP) || void 0 === JP ? void 0 : JP.isAlive()) && void 0 !== PP && PP
-              },
-              canStop: () => {
-                var PP, JP;
-                return null !== (PP = null === (JP = DP) || void 0 === JP ? void 0 : JP.stopsAtOnce()) && void 0 !== PP && PP
-              },
-              stop: () => {
-                var PP;
-                null === (PP = DP) || void 0 === PP || PP.stop()
-              }
-            })) return hP
+      }
+    }
+    const Ep = {
+        locatorContained: `${Mt}:locatorFlavourContained`,
+        locatorEncountered: `${Mt}:locatorFlavourEncountered`,
+        locatorUnseen: `${Mt}:locatorFlavourUnseen`
+      },
+      Sp = {
+        codexAnyDifficulty: null,
+        codexNormalOnly: `${Mt}:locatorAttunedNormal`,
+        codexHardOnly: `${Mt}:locatorAttunedHard`
+      };
+
+    function Jp() {
+      return (0, Dt.jsx)(Dt.Fragment, {
+        children: Array.from({
+          length: 5
+        }, ((tt, pt) => (0, Dt.jsx)("span", {
+          className: "LocatorFly",
+          children: (0, Dt.jsx)("img", {
+            src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
+            alt: "",
+            draggable: !1
+          })
+        }, pt)))
+      })
+    }
+
+    function th(tt) {
+      let {
+        entry: pt
+      } = tt;
+      const {
+        t: ht
+      } = (0, mt.A)();
+      return pt.locatorEntryArmed ? (0, Dt.jsx)("span", {
+        className: "BoardBadge Armed",
+        children: ht(`${Mt}:locatorArmedBadge`)
+      }) : pt.locatorEntryOwned ? (0, Dt.jsx)("span", {
+        className: "BoardBadge",
+        children: ht(`${Mt}:locatorOwnedBadge`)
+      }) : null
+    }
+
+    function ph(tt) {
+      let {
+        entry: pt,
+        coins: ht,
+        inTile: Lt = !1
+      } = tt;
+      return (0, Dt.jsx)(st, {
+        itemName: Ct,
+        amount: pt.locatorEntryPrice,
+        held: ht,
+        inTile: Lt
+      })
+    }
+
+    function hh(tt) {
+      let {
+        view: pt,
+        controller: ht,
+        entry: Lt
+      } = tt;
+      const {
+        t: Rt
+      } = (0, mt.A)(), At = Lt.locatorEntryId, bt = pt.locators.locatorEntries.find((tt => tt.locatorEntryArmed && tt !== Lt));
+      return (0, Dt.jsxs)("div", {
+        className: "BoardActions",
+        children: [Lt.locatorEntryArmed && (0, Dt.jsx)(rt.S, {
+          disabled: pt.pending,
+          onClick: () => {
+            ht.act("locatorDisarm", At)
+          },
+          children: Rt(`${Mt}:locatorDisarm`)
+        }), Lt.locatorEntryOwned && !Lt.locatorEntryArmed && (0, Dt.jsx)(rt.e, {
+          disabled: pt.pending,
+          onClick: () => {
+            ht.act("locatorArm", At)
+          },
+          children: Rt(`${Mt}:locatorArm`)
+        }), !Lt.locatorEntryOwned && (0, Dt.jsxs)("div", {
+          className: "LocatorBuy",
+          children: [(0, Dt.jsx)(ph, {
+            entry: Lt,
+            coins: pt.locators.locatorCoins
+          }), (0, Dt.jsx)(rt.m, {
+            disabled: pt.locators.locatorCoins < Lt.locatorEntryPrice || pt.pending,
+            onClick: () => {
+              ht.act("locatorBuy", At)
+            },
+            children: Rt(`${Mt}:locatorBuy`)
+          })]
+        }), bt && !Lt.locatorEntryArmed && (0, Dt.jsx)("span", {
+          className: "BoardHint",
+          children: Rt(`${Mt}:locatorReplacesHint`, {
+            name: bt.locatorEntryName
+          })
+        })]
+      })
+    }
+
+    function Lh(tt) {
+      let {
+        entry: pt
+      } = tt;
+      return "locatorUnseen" === pt.locatorEntryStanding ? (0, Dt.jsx)(lt, {
+        itemName: "Compass"
+      }) : (0, Dt.jsx)(Xt, {
+        anomalyId: pt.locatorEntryId,
+        caught: "locatorContained" === pt.locatorEntryStanding
+      })
+    }
+
+    function Rh(tt) {
+      let {
+        view: pt,
+        controller: ht,
+        entry: Lt
+      } = tt;
+      const {
+        t: Rt
+      } = (0, mt.A)(), At = Sp[Lt.locatorEntryDifficulty];
+      return (0, Dt.jsxs)("section", {
+        className: "BoardDetail",
+        children: [(0, Dt.jsxs)("div", {
+          className: et()("LocatorLabel", {
+            Armed: Lt.locatorEntryArmed
+          }),
+          children: [(0, Dt.jsx)(Pt, {
+            icon: (0, Dt.jsx)(Lh, {
+              entry: Lt
+            }),
+            name: Rt(`${Mt}:locatorName`, {
+              name: Lt.locatorEntryName
+            }),
+            children: (0, Dt.jsx)(th, {
+              entry: Lt
+            })
+          }), (0, Dt.jsx)("p", {
+            className: "BoardDescription",
+            children: Rt(Lt.locatorEntryArmed ? `${Mt}:locatorFlavourArmed` : Ep[Lt.locatorEntryStanding])
+          }), null !== At && (0, Dt.jsx)("p", {
+            className: "LocatorAttuned",
+            children: Rt(At)
+          }), (0, Dt.jsx)("p", {
+            className: "BoardDescription LocatorUsage",
+            children: Rt(`${Mt}:locatorUsage`)
+          })]
+        }), (0, Dt.jsx)(hh, {
+          view: pt,
+          controller: ht,
+          entry: Lt
+        })]
+      })
+    }
+
+    function Ah(tt) {
+      let {
+        controller: pt
+      } = tt;
+      const ht = (0, kt.i)(zp, pt.getSnapshot()),
+        {
+          t: Lt
+        } = (0, mt.A)(),
+        Rt = ht.locators;
+      if (null === Rt) return null;
+      const At = Rt.locatorEntries.find((tt => tt.locatorEntryId === ht.selectedId)),
+        bt = ht.notice;
+      return (0, Dt.jsxs)(jt, {
+        open: ht.open,
+        onDismiss: pt.dismiss,
+        title: Lt(`${Mt}:locatorTitle`),
+        className: "ContainmentLocatorPanel",
+        decor: (0, Dt.jsx)(Jp, {}),
+        headerExtra: (0, Dt.jsx)(gt, {
+          coins: Rt.locatorCoins
+        }),
+        statusRefused: null === bt || void 0 === bt ? void 0 : bt.locatorNoticeRefused,
+        status: (0, Dt.jsxs)(Dt.Fragment, {
+          children: [(0, Dt.jsx)("span", {
+            className: "LocatorKeeperBadge",
+            children: Lt(`${Mt}:locatorKeeperName`)
+          }), null !== bt && Lt(`${Mt}:${bt.locatorNoticeKey}`, {
+            name: bt.locatorNoticeName
+          })]
+        }),
+        children: [(0, Dt.jsx)("div", {
+          className: "BoardTiles",
+          children: Rt.locatorEntries.map((tt => (0, Dt.jsxs)(ut, {
+            icon: (0, Dt.jsx)(Lh, {
+              entry: tt
+            }),
+            name: tt.locatorEntryName,
+            selected: tt === At,
+            locked: !1,
+            className: et()("LocatorTag", {
+              Armed: tt.locatorEntryArmed
+            }),
+            onSelect: () => {
+              pt.select(tt.locatorEntryId)
+            },
+            children: [(0, Dt.jsx)(th, {
+              entry: tt
+            }), !tt.locatorEntryOwned && (0, Dt.jsx)(ph, {
+              entry: tt,
+              coins: Rt.locatorCoins,
+              inTile: !0
+            })]
+          }, tt.locatorEntryId)))
+        }), (0, Dt.jsx)(Rh, {
+          view: ht,
+          controller: pt,
+          entry: At
+        })]
+      })
+    }
+
+    function bh(tt) {
+      let {
+        loadout: pt,
+        codex: ht,
+        locator: Lt
+      } = tt;
+      return (0, Dt.jsxs)(Dt.Fragment, {
+        children: [(0, Dt.jsx)(xp, {
+          controller: pt
+        }), (0, Dt.jsx)(Jt, {
+          controller: ht
+        }), (0, Dt.jsx)(Ah, {
+          controller: Lt
+        })]
+      })
+    }
+    var Uh = ht(42693);
+    class Gh {
+      constructor(tt) {
+        this.sendMessageToServer = tt, this.replyTimer = null, this.listeners = new Set
+      }
+      isPending() {
+        return null !== this.replyTimer
+      }
+      send(tt, pt) {
+        return !this.isPending() && (this.replyTimer = setTimeout((() => {
+          this.replyTimer = null, pt(), this.notify()
+        }), Uh.b), this.sendMessageToServer(tt), this.notify(), !0)
+      }
+      settle() {
+        return null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null, !0)
+      }
+      subscribe(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
-        return DP = xP.play(IP), DP.setRelativeVolume(JP), DP.setPannerAttr({
-          refDistance: lP
-        }), DP.setPosition([HP[0], HP[1] + fP.d.nx * fP.d.playerEyeToHeightRatio, HP[2]]), !IP && (0, nP.g)() && (0, nP.e)(zP, PP, HP[0] - ZP[0], HP[2] - ZP[2]), DP
       }
-      preload(PP) {
-        const JP = (0, AP.q)(PP) ? [PP] : (0, AP.y)(PP);
-        if (0 === JP.length) throw new Error(`Invalid sound name ${PP} (no sound has it or starts with it)`);
-        for (const RP of JP) this.loadSound(this.stereoSounds, RP)
+      dispose() {
+        this.settle(), this.listeners.clear()
       }
-      preloadAtIdle(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HP.b;
-        const RP = PP.filter((PP => !this.idlePreloads.has(PP)));
-        for (const fP of RP) this.idlePreloads.add(fP);
-        const AP = this.idlePreloadGeneration;
-        (0, LP.d)(RP, {
-          ...JP,
-          NR: () => AP !== this.idlePreloadGeneration,
-          fetchFile: PP => {
-            this.idlePreloads.delete(PP);
-            try {
-              return this.preload(PP), Promise.resolve()
-            } catch (JP) {
-              return Promise.reject(JP)
+      notify() {
+        for (const tt of this.listeners) tt()
+      }
+    }
+    var eh = ht(42803);
+    const kh = new Map([
+      ["npc_general", ip],
+      ["npc_tentacle_guy", eh]
+    ]);
+
+    function mh(tt) {
+      const pt = kh.get(tt);
+      if (void 0 === pt) return null;
+      const ht = document.createElement("img");
+      return ht.src = pt, ht.alt = "", ht.draggable = !1, ht.style.imageRendering = "pixelated", ht
+    }
+    const Th = function() {
+      let tt, pt = !1,
+        ht = null,
+        Gt = null;
+      const et = [],
+        kt = tt => {
+          for (const pt of et) pt !== tt && pt.close();
+          (0, Ut.x)()
+        },
+        mt = tt => {
+          tt && (0, Ut.j)()
+        },
+        Tt = new Gh((pt => {
+          tt.sendMessageToServer(pt.messageType, pt.data)
+        })),
+        Ot = new fp((tt => {
+          bt.m.bm(rp, tt, !0)
+        }), kt, mt, Tt),
+        rt = new vt((tt => {
+          bt.m.bm(nt, tt, !0)
+        }), kt, mt),
+        ft = new ap((tt => {
+          bt.m.bm(zp, tt, !0)
+        }), kt, mt, Tt);
+      et.push(Ot, rt, ft);
+      return {
+        onCreate: pt => {
+          tt = pt, ht = (0, Ut.L)(null, {
+            content: (0, Lt.createElement)(bh, {
+              loadout: Ot,
+              codex: rt,
+              locator: ft
+            }),
+            onClose: () => {
+              for (const tt of et) tt.close()
             }
-          }
-        })
-      }
-      loadSound(PP, JP) {
-        const RP = PP[JP];
-        if (RP) return RP;
-        const fP = this.makeSound(PP, JP);
-        for (const SP of null !== (sP = (0, AP.t)(JP)) && void 0 !== sP ? sP : []) {
-          var sP;
-          PP[SP] || this.makeSound(PP, SP)
+          }), Gt = (0, At.i)(mh)
+        },
+        onReceivedMessageFromServer: (tt, pt) => {
+          "containmentLoadout" === tt ? Ot.dm(pt) : "containmentLoadoutClose" === tt ? Ot.isOpen() && (Ot.close(), (0, Ut.i)()) : "containmentCodex" === tt ? rt.dm(pt) : "containmentLocator" === tt && ft.dm(pt)
+        },
+        Pm: () => {
+          pt || Rt.b.get("loadingOverlayVisible") || (pt = !0, tt.sendMessageToServer("containmentEntered", null))
+        },
+        onClose: () => {
+          var tt, pt;
+          null === (tt = ht) || void 0 === tt || tt(), ht = null, null === (pt = Gt) || void 0 === pt || pt(), Gt = null;
+          for (const ht of et) ht.dispose();
+          Tt.dispose()
         }
-        return fP
-      }
-      makeSound(PP, JP) {
-        (0, HP.c)(JP);
-        const RP = new aP(JP);
-        return RP.setGlobalVolume(zP.e.get("soundVolume")), PP[JP] = RP, RP
-      }
-      freeSoundsAfterGame() {
-        (0, ZP.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
-      }
-      freeSounds() {
-        for (const PP of [this.stereoSounds, this.spatialSounds])
-          for (const [JP, RP] of Object.entries(PP)) !xP.b.has((0, AP.n)(JP)) && RP.loaded() && (RP.unloadOnceIdle(), delete PP[JP])
       }
     }
+  },
+  43782: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
+  },
+  43787: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
+  },
+  43796: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
+  },
+  43804: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/brood-father.e48391955a574c1155fa.webp"
+  },
+  43808: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
+  },
+  43816: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
+  },
+  43825: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
+  },
+  43830: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
+  },
+  43833: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
+  },
+  43838: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
+  },
+  43844: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
+  },
+  43851: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
+  },
+  43858: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
+  },
+  43862: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
+  },
+  43865: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
+  },
+  43872: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
+  },
+  43875: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
+  },
+  43884: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
+  },
+  43887: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
+  },
+  43889: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
+  },
+  43891: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
+  },
+  43896: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

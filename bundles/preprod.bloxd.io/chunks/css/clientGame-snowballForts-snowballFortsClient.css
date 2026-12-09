@@ -1,0 +1,301 @@
+.MatchStat {
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  flex-direction: column;
+  padding: .35rem .5rem
+}
+
+.MatchStat,
+.MatchStat b {
+  align-items: center;
+  display: flex
+}
+
+.MatchStat b {
+  gap: .3rem
+}
+
+.MatchStat b.Gold {
+  color: #ffb914
+}
+
+.MatchStat span {
+  color: #cfcfcf;
+  font-size: .75rem;
+  text-transform: uppercase
+}
+
+.MatchResultsTitle {
+  animation: MatchResultsTitlePop .5s cubic-bezier(.2, .8, .2, 1.2) both;
+  color: var(--result);
+  font-size: min(5.5rem, 12vw, 14vh);
+  letter-spacing: .06em;
+  line-height: 1;
+  text-transform: uppercase
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .MatchResultsTitle {
+    font-size: min(3.6rem, 16vh)
+  }
+}
+
+@keyframes MatchResultsTitlePop {
+  0% {
+    opacity: 0;
+    transform: scale(1.4)
+  }
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.LobbyStatusContainer {
+  display: flex;
+  justify-content: center;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+  top: .6rem;
+  z-index: 6
+}
+
+.LobbyStatusContainer .LobbyStatus {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  font-weight: 800;
+  gap: .35rem;
+  max-width: 60vw
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown,
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow {
+  align-items: center;
+  background: rgba(38, 52, 93, .85);
+  border: 1px solid #0f0f0f;
+  border-radius: 0;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  display: flex
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown {
+  gap: .6rem;
+  padding: .2rem 1rem
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead {
+  align-items: center;
+  display: flex;
+  font-size: max(1.1rem, 12px);
+  gap: .4rem;
+  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead .svg-inline--fa,
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead .svg-inline--fa path:only-of-type,
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead:after {
+  color: #cfcfcf;
+  content: "·"
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLabel {
+  color: #cfcfcf;
+  font-size: max(.85rem, 10px);
+  letter-spacing: .08em;
+  text-transform: uppercase
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime {
+  font-feature-settings: "tnum";
+  font-size: max(1.8rem, 18px);
+  font-variant-numeric: tabular-nums;
+  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime .svg-inline--fa,
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime .svg-inline--fa path:only-of-type,
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownTime.Soon {
+  color: #1dd06d
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow {
+  font-size: max(1rem, 11px);
+  gap: .8rem;
+  padding: .3rem .5rem
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyTeamHint {
+  color: #cfcfcf;
+  font-weight: 700;
+  min-width: 0;
+  text-align: center
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad {
+  align-items: center;
+  border: 2px solid transparent;
+  color: var(--team);
+  display: flex;
+  flex-shrink: 0;
+  gap: .4rem;
+  padding: .15rem .5rem;
+  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad .svg-inline--fa,
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad .svg-inline--fa path:only-of-type,
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.Mine {
+  background: #394980;
+  border-color: var(--team)
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad .LobbyPadCount {
+  font-feature-settings: "tnum";
+  color: #fff;
+  font-variant-numeric: tabular-nums
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPad.Full .LobbyPadCount {
+  color: #ff8a80
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyStatusRow .LobbyPlayers {
+  font-feature-settings: "tnum";
+  align-items: center;
+  display: flex;
+  font-variant-numeric: tabular-nums;
+  gap: .5rem;
+  padding: 0 .4rem
+}

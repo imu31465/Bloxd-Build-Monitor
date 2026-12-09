@@ -1,376 +1,376 @@
 export const id = 87;
 export const ids = [87];
 export const modules = {
-  68273: (PP, JP, RP) => {
-    PP.exports = RP.p + "static/media/bloxd_wasm_replay_bg.0cc30d15a4ad2cafe58b.wasm"
+  68453: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/bloxd_wasm_replay_bg.bb3d06b270b20beae125.wasm"
   },
-  8724: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => SP
+  8997: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt
     });
-    var AP = RP(3042),
-      fP = RP(6697),
-      sP = RP(6693);
+    var Lt = ht(3050),
+      Rt = ht(6987),
+      At = ht(6975);
 
-    function SP(PP, JP) {
-      const RP = Object.prototype.hasOwnProperty.call(fP.d, PP) ? fP.d[PP]() : void 0;
-      if (void 0 !== RP) return {
-        sha256: RP,
+    function bt(tt, pt) {
+      const ht = Object.prototype.hasOwnProperty.call(Rt.d, tt) ? Rt.d[tt]() : void 0;
+      if (void 0 !== ht) return {
+        sha256: ht,
         onMismatch: () => {
-          (0, sP.B)(PP, JP)
+          (0, At.y)(tt, pt)
         },
         onReloaded: () => {
-          (0, sP.B)(PP, "reload")
+          (0, At.y)(tt, "reload")
         }
       };
-      throw new AP.h(`${PP} has no release digest, so this build refuses it`)
+      throw new Lt.l(`${tt} has no release digest, so this build refuses it`)
     }
   },
-  68270: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      BloxdReplayWasmError: () => oP,
-      loadReplayModule: () => dP,
-      markReplayTrapped: () => QP,
-      replayMemoryBytes: () => BP,
-      unloadReplayModule: () => KP
+  68447: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      BloxdReplayWasmError: () => ut,
+      loadReplayModule: () => yt,
+      markReplayTrapped: () => xt,
+      replayMemoryBytes: () => wt,
+      unloadReplayModule: () => Nt
     });
-    var AP = {};
-    RP.r(AP), RP.d(AP, {
-      cwP: () => fP,
-      lgP: () => OP,
-      ES: () => sP,
-      default: () => mP,
-      initSync: () => WP,
-      BG: () => SP,
-      ZlP: () => GP,
-      FwP: () => lP
+    var Lt = {};
+    ht.r(Lt), ht.d(Lt, {
+      uet: () => Rt,
+      pmt: () => st,
+      ym: () => At,
+      default: () => Xt,
+      initSync: () => lt,
+      Nm: () => bt,
+      TGt: () => Ut,
+      Fet: () => Gt
     });
-    class fP {
+    class Rt {
       __destroy_into_raw() {
-        const PP = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, IP.unregister(this), PP
+        const tt = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, kt.unregister(this), tt
       }
       free() {
-        const PP = this.__destroy_into_raw();
-        aP.EQxa(PP, 0)
+        const tt = this.__destroy_into_raw();
+        Mt.Ksum(tt, 0)
       }
-      qwP(PP, JP, RP, AP, fP, sP) {
-        aP.eSd2(this.__wbg_ptr, PP, JP, RP, AP, fP, sP)
+      xet(tt, pt, ht, Lt, Rt, At) {
+        Mt.h8Kp(this.__wbg_ptr, tt, pt, ht, Lt, Rt, At)
       }
       close() {
-        aP.dVQk(this.__wbg_ptr)
+        Mt.sTJ2(this.__wbg_ptr)
       }
-      crop(PP, JP) {
-        aP.RdpI(this.__wbg_ptr, PP, JP)
+      crop(tt, pt) {
+        Mt.O7fO(this.__wbg_ptr, tt, pt)
       }
-      BwP(PP, JP) {
-        aP.QDz6(this.__wbg_ptr, PP, JP)
+      cet(tt, pt) {
+        Mt.NM4E(this.__wbg_ptr, tt, pt)
       }
-      CwP() {
-        return aP.OYYH(this.__wbg_ptr) >>> 0
+      aet() {
+        return Mt.QEWV(this.__wbg_ptr) >>> 0
       }
-      QwP() {
-        return aP.m30S(this.__wbg_ptr) >>> 0
+      zet() {
+        return Mt.iCKr(this.__wbg_ptr) >>> 0
       }
-      MwP() {
-        return aP.FKhJ(this.__wbg_ptr) >>> 0
+      Eet() {
+        return Mt.gpbz(this.__wbg_ptr) >>> 0
       }
-      UwP() {
-        return aP.Vb3t(this.__wbg_ptr) >>> 0
+      tkt() {
+        return Mt.TbKK(this.__wbg_ptr) >>> 0
       }
-      KwP(PP, JP) {
-        aP.fgim(this.__wbg_ptr, PP, JP)
+      Vet(tt, pt) {
+        Mt.Xre0(this.__wbg_ptr, tt, pt)
       }
       constructor() {
-        const PP = aP.FdRt();
-        return this.__wbg_ptr = PP, IP.register(this, this.__wbg_ptr, this), this
+        const tt = Mt.cXDf();
+        return this.__wbg_ptr = tt, kt.register(this, this.__wbg_ptr, this), this
       }
       open() {
-        aP.ocfk(this.__wbg_ptr)
+        Mt.vDC7(this.__wbg_ptr)
       }
-      OwP() {
-        return aP.nVM0(this.__wbg_ptr) >>> 0
+      Det() {
+        return Mt.CErh(this.__wbg_ptr) >>> 0
       }
       pause() {
-        aP.vbwS(this.__wbg_ptr)
+        Mt.EGGB(this.__wbg_ptr)
       }
       play() {
-        aP.aiN0(this.__wbg_ptr)
+        Mt.R2MY(this.__wbg_ptr)
       }
       save() {
-        return aP.xyXo(this.__wbg_ptr) >>> 0
+        return Mt.OdN4(this.__wbg_ptr) >>> 0
       }
-      twP() {
-        aP.qk3P(this.__wbg_ptr)
+      pkt() {
+        Mt.CCM6(this.__wbg_ptr)
       }
-      seek(PP, JP) {
-        aP.VvVw(this.__wbg_ptr, PP, JP)
+      seek(tt, pt) {
+        Mt.pIY4(this.__wbg_ptr, tt, pt)
       }
-      VwP(PP) {
-        aP.qhnJ(this.__wbg_ptr, PP)
+      Lkt(tt) {
+        Mt.cz8L(this.__wbg_ptr, tt)
       }
-      ewP(PP, JP) {
-        const RP = function(PP, JP) {
-            const RP = JP(8 * PP.length, 8) >>> 0;
+      Het(tt, pt) {
+        const ht = function(tt, pt) {
+            const ht = pt(8 * tt.length, 8) >>> 0;
             return function() {
-              null !== jP && 0 !== jP.byteLength || (jP = new Float64Array(aP.memory.buffer));
-              return jP
-            }().set(PP, RP / 8), YP = PP.length, RP
-          }(JP, aP.ehF7),
-          AP = YP;
-        aP.Shdx(this.__wbg_ptr, PP, RP, AP)
+              null !== Tt && 0 !== Tt.byteLength || (Tt = new Float64Array(Mt.memory.buffer));
+              return Tt
+            }().set(tt, ht / 8), Ct = tt.length, ht
+          }(pt, Mt.hNqn),
+          Lt = Ct;
+        Mt.V40C(this.__wbg_ptr, tt, ht, Lt)
       }
-      kwP(PP, JP) {
-        aP.j0Xp(this.__wbg_ptr, PP, JP)
+      Zet(tt, pt) {
+        Mt.XAeH(this.__wbg_ptr, tt, pt)
       }
-      bwP(PP) {
-        aP.ttEo(this.__wbg_ptr, PP)
+      hkt(tt) {
+        Mt.iVrd(this.__wbg_ptr, tt)
       }
-      stage(PP) {
-        return aP.IuE4(this.__wbg_ptr, PP) >>> 0
+      stage(tt) {
+        return Mt.aQ6d(this.__wbg_ptr, tt) >>> 0
       }
-      step(PP, JP) {
-        return aP.YEbe(this.__wbg_ptr, PP, JP) >>> 0
+      step(tt, pt) {
+        return Mt.wyPv(this.__wbg_ptr, tt, pt) >>> 0
       }
     }
 
-    function sP(PP, JP) {
-      const RP = function(PP, JP, RP) {
-          if (void 0 === RP) {
-            const RP = DP.encode(PP),
-              AP = JP(RP.length, 1) >>> 0;
-            return zP().subarray(AP, AP + RP.length).set(RP), YP = RP.length, AP
+    function At(tt, pt) {
+      const ht = function(tt, pt, ht) {
+          if (void 0 === ht) {
+            const ht = Yt.encode(tt),
+              Lt = pt(ht.length, 1) >>> 0;
+            return ft().subarray(Lt, Lt + ht.length).set(ht), Ct = ht.length, Lt
           }
-          let AP = PP.length,
-            fP = JP(AP, 1) >>> 0;
-          const sP = zP();
-          let SP = 0;
-          for (; SP < AP; SP++) {
-            const JP = PP.charCodeAt(SP);
-            if (JP > 127) break;
-            sP[fP + SP] = JP
+          let Lt = tt.length,
+            Rt = pt(Lt, 1) >>> 0;
+          const At = ft();
+          let bt = 0;
+          for (; bt < Lt; bt++) {
+            const pt = tt.charCodeAt(bt);
+            if (pt > 127) break;
+            At[Rt + bt] = pt
           }
-          if (SP !== AP) {
-            0 !== SP && (PP = PP.slice(SP)), fP = RP(fP, AP, AP = SP + 3 * PP.length, 1) >>> 0;
-            const JP = zP().subarray(fP + SP, fP + AP);
-            SP += DP.encodeInto(PP, JP).written, fP = RP(fP, AP, SP, 1) >>> 0
+          if (bt !== Lt) {
+            0 !== bt && (tt = tt.slice(bt)), Rt = ht(Rt, Lt, Lt = bt + 3 * tt.length, 1) >>> 0;
+            const pt = ft().subarray(Rt + bt, Rt + Lt);
+            bt += Yt.encodeInto(tt, pt).written, Rt = ht(Rt, Lt, bt, 1) >>> 0
           }
-          return YP = SP, fP
-        }(PP, aP.ehF7, aP.YDuJ),
-        AP = YP,
-        fP = aP.R0PL(RP, AP, JP);
-      if (fP[1]) throw LP(fP[0])
+          return Ct = bt, Rt
+        }(tt, Mt.hNqn, Mt.lRwk),
+        Lt = Ct,
+        Rt = Mt.al4H(ht, Lt, pt);
+      if (Rt[1]) throw qt(Rt[0])
     }
 
-    function SP() {
-      aP.riNG()
+    function bt() {
+      Mt.DGaa()
     }
 
-    function GP() {
-      return aP.yCDC() >>> 0
+    function Ut() {
+      return Mt.VgY6() >>> 0
     }
 
-    function lP() {
-      return LP(aP.VNqE())
+    function Gt() {
+      return qt(Mt.ZzNf())
     }
 
-    function wP() {
+    function et() {
       return {
         __proto__: null,
-        PGUI: {
+        JSla: {
           __proto__: null,
-          N5kh: function(PP, JP) {
-            return gP(Error(vP(PP, JP)))
+          mG8z: function(tt, pt) {
+            return mt(Error(Ot(tt, pt)))
           },
-          P9DS: function() {
-            return gP(aP.memory)
+          S608: function() {
+            return mt(Mt.memory)
           },
-          K2cl: function(PP, JP) {
-            throw new Error(vP(PP, JP))
+          I6nF: function(tt, pt) {
+            throw new Error(Ot(tt, pt))
           },
-          H9Kv: function(PP, JP) {
-            console.error(vP(PP, JP))
+          zhTS: function(tt, pt) {
+            console.error(Ot(tt, pt))
           },
-          HHPp: function() {
+          CxmA: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (fP.prototype[Symbol.dispose] = fP.prototype.free);
-    const IP = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (Rt.prototype[Symbol.dispose] = Rt.prototype.free);
+    const kt = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((PP => aP?.__wbg_replaymodule_free(PP, 1)));
+    } : new FinalizationRegistry((tt => Mt?.__wbg_replaymodule_free(tt, 1)));
 
-    function gP(PP) {
-      xP === pP.length && pP.push(pP.length + 1);
-      const JP = xP;
-      return xP = pP[JP], pP[JP] = PP, JP
+    function mt(tt) {
+      it === Kt.length && Kt.push(Kt.length + 1);
+      const pt = it;
+      return it = Kt[pt], Kt[pt] = tt, pt
     }
-    let jP = null;
+    let Tt = null;
 
-    function vP(PP, JP) {
-      return function(PP, JP) {
-        nP += JP, nP >= ZP && (HP = new TextDecoder("utf-8", {
+    function Ot(tt, pt) {
+      return function(tt, pt) {
+        Qt += pt, Qt >= It && (ot = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), HP.decode(), nP = JP);
-        return HP.decode(zP().subarray(PP, PP + JP))
-      }(PP >>> 0, JP)
+        }), ot.decode(), Qt = pt);
+        return ot.decode(ft().subarray(tt, tt + pt))
+      }(tt >>> 0, pt)
     }
-    let yP = null;
+    let rt = null;
 
-    function zP() {
-      return null !== yP && 0 !== yP.byteLength || (yP = new Uint8Array(aP.memory.buffer)), yP
+    function ft() {
+      return null !== rt && 0 !== rt.byteLength || (rt = new Uint8Array(Mt.memory.buffer)), rt
     }
-    let pP = new Array(1024).fill(void 0);
-    pP.push(void 0, null, !0, !1);
-    let xP = pP.length;
+    let Kt = new Array(1024).fill(void 0);
+    Kt.push(void 0, null, !0, !1);
+    let it = Kt.length;
 
-    function LP(PP) {
-      const JP = function(PP) {
-        return pP[PP]
-      }(PP);
-      return function(PP) {
-        PP < 1028 || (pP[PP] = xP, xP = PP)
-      }(PP), JP
+    function qt(tt) {
+      const pt = function(tt) {
+        return Kt[tt]
+      }(tt);
+      return function(tt) {
+        tt < 1028 || (Kt[tt] = it, it = tt)
+      }(tt), pt
     }
-    let HP = new TextDecoder("utf-8", {
+    let ot = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    HP.decode();
-    const ZP = 2146435072;
-    let nP = 0;
-    const DP = new TextEncoder;
-    "encodeInto" in DP || (DP.encodeInto = function(PP, JP) {
-      const RP = DP.encode(PP);
-      return JP.set(RP), {
-        read: PP.length,
-        written: RP.length
+    ot.decode();
+    const It = 2146435072;
+    let Qt = 0;
+    const Yt = new TextEncoder;
+    "encodeInto" in Yt || (Yt.encodeInto = function(tt, pt) {
+      const ht = Yt.encode(tt);
+      return pt.set(ht), {
+        read: tt.length,
+        written: ht.length
       }
     });
-    let TP, hP, aP, YP = 0;
+    let Bt, Dt, Mt, Ct = 0;
 
-    function iP(PP, JP) {
-      return hP = PP, aP = PP.exports, TP = JP, jP = null, yP = null, aP.ZzCo(), aP
+    function jt(tt, pt) {
+      return Dt = tt, Mt = tt.exports, Bt = pt, Tt = null, rt = null, Mt.lrkO(), Mt
     }
 
-    function WP(PP) {
-      if (void 0 !== aP) return aP;
-      void 0 !== PP && (Object.getPrototypeOf(PP) === Object.prototype ? ({
-        module: PP
-      } = PP) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const JP = wP();
-      PP instanceof WebAssembly.Module || (PP = new WebAssembly.Module(PP));
-      return iP(new WebAssembly.Instance(PP, JP), PP)
+    function lt(tt) {
+      if (void 0 !== Mt) return Mt;
+      void 0 !== tt && (Object.getPrototypeOf(tt) === Object.prototype ? ({
+        module: tt
+      } = tt) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const pt = et();
+      tt instanceof WebAssembly.Module || (tt = new WebAssembly.Module(tt));
+      return jt(new WebAssembly.Instance(tt, pt), tt)
     }
-    async function mP(PP) {
-      if (void 0 !== aP) return aP;
-      void 0 !== PP && (Object.getPrototypeOf(PP) === Object.prototype ? ({
-        module_or_path: PP
-      } = PP) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const JP = wP();
-      ("string" === typeof PP || "function" === typeof Request && PP instanceof Request || "function" === typeof URL && PP instanceof URL) && (PP = fetch(PP));
+    async function Xt(tt) {
+      if (void 0 !== Mt) return Mt;
+      void 0 !== tt && (Object.getPrototypeOf(tt) === Object.prototype ? ({
+        module_or_path: tt
+      } = tt) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const pt = et();
+      ("string" === typeof tt || "function" === typeof Request && tt instanceof Request || "function" === typeof URL && tt instanceof URL) && (tt = fetch(tt));
       const {
-        instance: RP,
-        module: AP
-      } = await async function(PP, JP) {
-        if ("function" === typeof Response && PP instanceof Response) {
-          if (!PP.ok) throw new Error(`failed to fetch Wasm: ${PP.status} ${PP.statusText} fetching '${PP.url}'`);
+        instance: ht,
+        module: Lt
+      } = await async function(tt, pt) {
+        if ("function" === typeof Response && tt instanceof Response) {
+          if (!tt.ok) throw new Error(`failed to fetch Wasm: ${tt.status} ${tt.statusText} fetching '${tt.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(PP, JP)
-          } catch (RP) {
-            if (! function(PP) {
-                switch (PP) {
+            return await WebAssembly.instantiateStreaming(tt, pt)
+          } catch (ht) {
+            if (! function(tt) {
+                switch (tt) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(PP.type) || "application/wasm" === PP.headers.get("Content-Type")) throw RP;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", RP)
+              }(tt.type) || "application/wasm" === tt.headers.get("Content-Type")) throw ht;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", ht)
           }
-          const AP = await PP.arrayBuffer();
-          return await WebAssembly.instantiate(AP, JP)
+          const Lt = await tt.arrayBuffer();
+          return await WebAssembly.instantiate(Lt, pt)
         } {
-          const RP = await WebAssembly.instantiate(PP, JP);
-          return RP instanceof WebAssembly.Instance ? {
-            instance: RP,
-            module: PP
-          } : RP
+          const ht = await WebAssembly.instantiate(tt, pt);
+          return ht instanceof WebAssembly.Instance ? {
+            instance: ht,
+            module: tt
+          } : ht
         }
-      }(await PP, JP);
-      return iP(RP, AP)
+      }(await tt, pt);
+      return jt(ht, Lt)
     }
 
-    function OP() {
-      aP = void 0, hP = void 0, jP = null, yP = null, pP = new Array(1024).fill(void 0), pP.push(void 0, null, !0, !1), xP = pP.length
+    function st() {
+      Mt = void 0, Dt = void 0, Tt = null, rt = null, Kt = new Array(1024).fill(void 0), Kt.push(void 0, null, !0, !1), it = Kt.length
     }
-    var rP = RP(3042),
-      XP = RP(8724);
-    class oP extends Error {
+    var dt = ht(3050),
+      Wt = ht(8997);
+    class ut extends Error {
       stage;
-      constructor(PP, JP) {
-        super((0, rP.D)(PP, JP), {
-          cause: JP
-        }), this.name = "BloxdReplayWasmError", this.stage = PP
+      constructor(tt, pt) {
+        super((0, dt.F)(tt, pt), {
+          cause: pt
+        }), this.name = "BloxdReplayWasmError", this.stage = tt
       }
     }
-    let NP = null,
-      cP = null,
-      FP = Promise.resolve(),
-      kP = 0,
-      qP = null,
-      eP = null;
+    let Pt = null,
+      gt = null,
+      Ft = Promise.resolve(),
+      nt = 0,
+      vt = null,
+      Zt = null;
 
-    function dP() {
-      if (eP) return Promise.reject(eP);
-      if (cP) return cP;
-      const PP = kP,
-        JP = FP,
-        fP = (async () => {
-          let fP;
-          await JP, NP ??= (0, rP.F)(new RP.U(RP(68273)), (0, XP.e)("bloxd_wasm_replay", "optional"));
+    function yt() {
+      if (Zt) return Promise.reject(Zt);
+      if (gt) return gt;
+      const tt = nt,
+        pt = Ft,
+        Rt = (async () => {
+          let Rt;
+          await pt, Pt ??= (0, dt.H)(new ht.U(ht(68453)), (0, Wt.c)("bloxd_wasm_replay", "optional"));
           try {
-            fP = await NP
-          } catch (sP) {
-            throw NP = null, new oP((0, rP.H)(sP), sP)
+            Rt = await Pt
+          } catch (At) {
+            throw Pt = null, new ut((0, dt.L)(At), At)
           }
-          if (PP !== kP) throw new oP("instantiate", new Error("unloaded while loading"));
+          if (tt !== nt) throw new ut("instantiate", new Error("unloaded while loading"));
           try {
-            await mP({
-              module_or_path: fP
+            await Xt({
+              module_or_path: Rt
             })
-          } catch (sP) {
-            throw OP(), new oP("instantiate", sP)
+          } catch (At) {
+            throw st(), new ut("instantiate", At)
           }
-          if (PP !== kP) throw OP(), new oP("instantiate", new Error("unloaded while loading"));
-          return qP = lP(), AP
+          if (tt !== nt) throw st(), new ut("instantiate", new Error("unloaded while loading"));
+          return vt = Gt(), Lt
         })();
-      return cP = fP, FP = fP.catch((() => {})), fP.catch((() => {
-        cP === fP && (cP = null)
-      })), fP
+      return gt = Rt, Ft = Rt.catch((() => {})), Rt.catch((() => {
+        gt === Rt && (gt = null)
+      })), Rt
     }
 
-    function KP() {
-      eP || CP()
+    function Nt() {
+      Zt || Ht()
     }
 
-    function BP() {
-      return qP?.buffer.byteLength ?? 0
+    function wt() {
+      return vt?.buffer.byteLength ?? 0
     }
 
-    function QP(PP) {
-      return eP || (eP = new oP("call", PP), CP()), eP
+    function xt(tt) {
+      return Zt || (Zt = new ut("call", tt), Ht()), Zt
     }
 
-    function CP() {
-      kP++, OP(), cP = null, qP = null
+    function Ht() {
+      nt++, st(), gt = null, vt = null
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);

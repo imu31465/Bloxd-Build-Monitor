@@ -1,17 +1,19 @@
 export const id = 719;
 export const ids = [719];
 export const modules = {
-  68333: (PP, JP, RP) => {
-    RP.d(JP, {
-      allocateF64Mat4: () => fP
+  68414: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      postprocessVertexShader: () => bt
     });
-    var AP = RP(57783);
-
-    function fP() {
-      return new AP.e(16)
+    var Lt = ht(44701);
+    const Rt = "postprocessVertexShader",
+      At = "attribute vec2 position;uniform vec2 scale;varying vec2 vUV;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd)*scale;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    Lt.d.ShadersStore[Rt] || (Lt.d.ShadersStore[Rt] = At);
+    const bt = {
+      name: Rt,
+      shader: At
     }
-    fP["@@MAT4_STORAGE_F64@@"] = !0
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const tt in modules) Object.freeze(modules[tt]);
