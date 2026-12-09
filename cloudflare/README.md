@@ -30,7 +30,7 @@ The Entries data-diff cursor is based on `lastRunAt` in `update-state.json`:
 - An unchanged or older `lastRunAt` is ignored.
 - A later extraction with `lastDiff.firstRun === true` does not send a notification.
 - A normal diff is eligible only when all four counters are present and finite: `added`, `removed`, `idChanged`, and `entryFilesChanged`.
-- If all four counters are zero, the Worker sends an explicit no-change notification.
+- If all four counters are zero, the Worker sends no notification (owner preference 2026-12-09: report only what changed). Zero counters are also omitted from change reports.
 - If one or more counters are non-zero, the Worker reports the corresponding additions, removals, ID changes, and property-file changes.
 - A first-run or incomplete diff sends no status notification. The cursor still advances to that `lastRunAt`, so the Worker does not keep retrying that same incomplete result. If Discord delivery itself fails, the cursor is not advanced and the notification remains eligible for retry.
 
