@@ -755,15 +755,48 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
   transform: translate(-50%, -50%)
 }
 
-.EmoteWheelOverlay.EmoteWheelPrewarm {
-  opacity: .004;
-  overflow: hidden;
-  pointer-events: none;
-  z-index: 19
+.EmoteWheelOverlay.EmoteWheelOverlayInPlace .EmoteWheel {
+  will-change: opacity
 }
 
-.EmoteWheelOverlay.EmoteWheelPrewarm * {
-  pointer-events: none
+.EmoteWheelOverlay.EmoteWheelOverlayClosed {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  clip-path: none !important;
+  filter: none !important;
+  -webkit-mask: none !important;
+  mask: none !important;
+  opacity: 1 !important;
+  outline: none !important;
+  overflow: visible !important;
+  pointer-events: none !important;
+  position: fixed !important;
+  transform: none !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed * {
+  pointer-events: none !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed .EmoteWheel {
+  display: block !important;
+  opacity: 0 !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed,
+.EmoteWheelOverlay.EmoteWheelOverlayClosed .EmoteWheel {
+  transition: none !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed.EmoteWheelOverlayClosedDrawing .EmoteWheel {
+  opacity: .004 !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed:not(.EmoteWheelOverlayClosedHighlight) * {
+  transition: none
 }
 
 .EmoteWheelOverlay.PadRadialWheel {

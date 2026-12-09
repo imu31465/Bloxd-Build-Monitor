@@ -970,7 +970,7 @@ html.HudPreviewDoc .HudPreviewGhost {
   opacity: .35
 }
 
-html.HudPreviewDoc .HotBarContainer.Touch :is(.HotBarArrow, .TouchInventoryKey).HudPreviewGhost {
+html.HudPreviewDoc .HotBarContainer.Touch .TouchInventoryKey.HudPreviewGhost {
   opacity: calc(var(--hud-key-opacity, 1)*.35)
 }
 
@@ -1018,7 +1018,7 @@ html.HudPreviewDoc .HudPreviewItem {
   align-items: center;
   color: #cfcfcf;
   display: flex;
-  font-size: calc(var(--hotbar-slot, 4.75rem)*.4);
+  font-size: calc(var(--hotbar-slot, 5.5rem)*.4);
   height: 100%;
   justify-content: center;
   width: 100%

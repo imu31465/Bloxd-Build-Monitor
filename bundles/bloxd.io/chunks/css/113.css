@@ -2798,6 +2798,12 @@ button.StudioAiStatChip:hover {
   font-size: .8rem
 }
 
+.StudioComparisonBar .StudioComparisonBarDevice {
+  align-items: center;
+  display: flex;
+  gap: .5rem
+}
+
 .StudioComparisonBar .StudioComparisonBarUnavailable {
   color: #cfcfcf;
   font-size: .8rem;

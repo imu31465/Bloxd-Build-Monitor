@@ -1,149 +1,186 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  8729: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      BloxdDiscordSDK: () => Ne,
-      DiscordLoginCancelledError: () => fe,
-      discordPopupTimeoutMs: () => we
+  9068: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => bt,
+      e: () => Ut
     });
-    var le = je(713),
-      Me = je(436),
-      ae = je(1336),
-      Re = je(1351),
-      ne = je.n(Re),
-      Ye = je(1426),
-      re = je(42),
-      oe = je(735),
-      Ke = je(2241),
-      ie = je(1638),
-      Ae = je(1432);
-    const we = 6e5;
-    class fe extends Error {
-      constructor() {
-        super(...arguments), this.name = ae.discordLoginCancelledErrorName
-      }
-    }
-    class Ne {
-      constructor() {
-        this.popupWindowPromise = null, this.popupWindowPromiseResolve = null, this.popupWindowPromiseReject = null, this.popupWindow = null, this.popupWindowCheckInterval = null, this.popupWindowTimeout = null, this.bloxdDiscordRefreshTokenKey = "4PSIDTCPM", this.discordRedirectUrl = Me.k[Ae.c.clientEnvironment];
-        const ee = new URL(this.discordRedirectUrl).origin;
-        window.addEventListener("message", (Qe => {
-          var je;
-          if (Qe.origin !== ee || "oauth_authentication_discord" !== (null === (je = Qe.data) || void 0 === je ? void 0 : je.type)) return;
-          if ("string" !== typeof Qe.data.code || !Qe.data.code) return void this.failPopup(new fe("Discord authentication was cancelled on Discord"));
-          const le = this.popupWindowPromiseResolve;
-          this.resetPopupState(), null === le || void 0 === le || le(Qe.data.code)
-        }))
-      }
-      resetPopupState() {
-        null !== this.popupWindowCheckInterval && window.clearInterval(this.popupWindowCheckInterval), null !== this.popupWindowTimeout && window.clearTimeout(this.popupWindowTimeout), this.popupWindowCheckInterval = null, this.popupWindowTimeout = null, this.popupWindowPromiseResolve = null, this.popupWindowPromiseReject = null, this.popupWindowPromise = null, this.popupWindow = null
-      }
-      failPopup(ee) {
-        var Qe;
-        const je = this.popupWindowPromiseReject;
-        null === (Qe = this.popupWindow) || void 0 === Qe || Qe.close(), this.resetPopupState(), null === je || void 0 === je || je(ee)
-      }
-      openDiscordOAuthWindow() {
-        const ee = Ae.c.discordClientID;
-        return window.open(`https://discord.com/oauth2/authorize?response_type=code&client_id=${ee}&scope=identify%20guilds&redirect_uri=${this.discordRedirectUrl}&integration_type=0`, "oauth_authentication", `popup,width=480,height=720,top=${window.screen.height/2-360},left=${window.screen.width/2-240}`)
-      }
-      async showDiscordAuthPrompt() {
-        return new Promise(((ee, Qe) => {
-          ie.NotificationProvider.showPromptPopup({
-            title: "Discord Login Required",
-            confirmText: "Continue",
-            confirmTooltip: "Open Discord login window",
-            cancelText: "Cancel",
-            cancelTooltip: "Cancel Discord login"
-          }).getResult().then((je => {
-            !0 === je ? ee() : Qe(new fe("Discord login was cancelled"))
-          })).catch(Qe)
-        }))
-      }
-      signInWithPopup() {
-        if (null !== this.popupWindowPromise) return this.popupWindowPromise;
-        const ee = new Promise(((ee, Qe) => {
-          this.popupWindowPromiseResolve = ee, this.popupWindowPromiseReject = Qe
-        }));
-        return this.popupWindowPromise = ee, re.c.removeItem(this.bloxdDiscordRefreshTokenKey), this.popupWindowTimeout = window.setTimeout((() => {
-          this.failPopup(new Error("Discord authentication timed out"))
-        }), we), this.openPopup(ee).catch((Qe => {
-          this.popupWindowPromise === ee && this.failPopup(Qe instanceof Error ? Qe : new Error(String(Qe)))
-        })), ee
-      }
-      async openPopup(ee) {
-        let Qe = this.openDiscordOAuthWindow();
-        if (!Qe) {
-          if (await this.showDiscordAuthPrompt(), this.popupWindowPromise !== ee) return;
-          Qe = this.openDiscordOAuthWindow()
-        }
-        if (console.log("Discord OAuth window opened:", Qe), !Qe) throw new Error("Failed to open Discord authentication popup - popup may have been blocked");
-        this.popupWindow = Qe;
-        const je = window.setInterval((() => {
-          Qe.closed && this.popupWindowPromise === ee && (window.clearInterval(je), this.popupWindowCheckInterval = null, window.setTimeout((() => {
-            this.popupWindowPromise === ee && this.failPopup(new fe("Discord authentication was cancelled - popup window was closed"))
-          }), 1e3))
-        }), 200);
-        this.popupWindowCheckInterval = je
-      }
-      async exchangeAuthorizationCodeForAccessToken(ee, Qe) {
-        const {
-          accessToken: je,
-          refreshToken: le
-        } = await ne()((async () => await (0, ae.postJsonWithMetricsCookiesAndJsonResponse)(`${Ye.clientSideServerUrls.indexUrl}/index/discord/log-event`, {
-          authorizationCode: ee,
-          bloxdClientEnvironment: Ae.c.clientEnvironment,
-          instanceId: null
-        }, {
-          retries: 0
-        }, Qe.getMetricsCookies()).catch(Ke.f)), {
-          retries: 3
-        });
-        return re.c.setItem(this.bloxdDiscordRefreshTokenKey, le), je
-      }
-      hasCurrentUser() {
-        const ee = re.c.getItem(this.bloxdDiscordRefreshTokenKey);
-        return !(0, oe.F)(ee)
-      }
-      async getCurrentUser(ee) {
-        const Qe = re.c.getItem(this.bloxdDiscordRefreshTokenKey);
-        if (!Qe) return null;
-        let je;
-        try {
-          const le = await ne()((async () => {
-            try {
-              return await (0, ae.postJsonWithMetricsCookiesAndJsonResponse)(`${Ye.clientSideServerUrls.indexUrl}/index/discord/collect-event`, {
-                refreshToken: Qe
-              }, {
-                retries: 0
-              }, ee.getMetricsCookies())
-            } catch (je) {
-              if (Pe(je)) throw new(ne().AbortError)(je);
-              (0, Ke.f)(je)
-            }
-          }), {
-            retries: 3
-          });
-          je = le.accessToken, re.c.setItem(this.bloxdDiscordRefreshTokenKey, le.refreshToken)
-        } catch (le) {
-          if (Pe(le)) return re.c.removeItem(this.bloxdDiscordRefreshTokenKey), null;
-          if ((0, Ke.e)(le)) throw le;
-          return console.error("Failed to refresh Discord access token:", le), null
-        }
-        return {
-          accessToken: je
-        }
-      }
-      signOut() {
-        this.failPopup(new fe("Signed out of Discord during login")), re.c.removeItem(this.bloxdDiscordRefreshTokenKey)
-      }
+    var Lt = ht(97);
+    const Rt = "AW-16469618203",
+      At = !(0, Lt.isMobileApp)();
+
+    function bt() {
+      At && window.gtag("config", Rt)
     }
 
-    function Pe(ee) {
-      return ee instanceof le.c && 435 === ee.httpCode && !(0, Ke.e)(ee)
+    function Ut() {
+      At && (window.gtag ? window.gtag("event", "conversion", {
+        send_to: `${Rt}/ipUBCJKWoJUZEJvcqa09`
+      }) : console.error("window.gtag not defined"))
+    }
+  },
+  9059: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      BloxdFirebaseSdk: () => Ot
+    });
+    var Lt = ht(1410),
+      Rt = ht(5349),
+      At = ht(9068),
+      bt = ht(111),
+      Ut = ht(97),
+      Gt = ht(2102),
+      et = ht(2538);
+    const kt = {
+      apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
+      authDomain: "bloxd-ee1aa.firebaseapp.com",
+      projectId: "bloxd-ee1aa",
+      storageBucket: "bloxd-ee1aa.appspot.com",
+      messagingSenderId: "758847442742",
+      appId: "1:758847442742:web:7bb74eb261641e30f02d97"
+    };
+    var mt = ht(2215),
+      Tt = ht(2132);
+    class Ot {
+      constructor() {}
+      static async setup() {
+        try {
+          return await Ot.setupInternal()
+        } catch (tt) {
+          return console.error("Failed to setup Firebase SDK:", tt), null
+        }
+      }
+      static async setupInternal() {
+        const tt = await Promise.all([ht.e(343), ht.e(342)]).then((() => ht(45352))),
+          pt = await Promise.all([ht.e(343), ht.e(344)]).then((() => ht(45383))),
+          rt = await Promise.all([ht.e(343), ht.e(345)]).then((() => ht(45386))),
+          ft = tt.initializeApp({
+            ...kt,
+            measurementId: Rt.bloxdGa4MeasurementId
+          });
+        (0, Rt.setUpGtag)(), window.gtag("config", Rt.bloxdGa4MeasurementId), (0, Rt.markBloxdGa4Configured)(), (0, At.d)();
+        const Kt = pt.getAnalytics(ft),
+          it = {
+            portal: bt.currentUrl.getSearchParam("portal") || "root",
+            loggedIn: !1
+          };
+        pt.setUserProperties(Kt, it);
+        const qt = rt.initializeAuth(ft, {
+          persistence: [rt.indexedDBLocalPersistence, rt.browserLocalPersistence, rt.browserSessionPersistence],
+          popupRedirectResolver: (0, Ut.isMobileApp)() ? void 0 : rt.browserPopupRedirectResolver
+        });
+        rt.useDeviceLanguage(qt);
+        const ot = new rt.GoogleAuthProvider;
+        ot.setCustomParameters({
+          prompt: "select_account"
+        });
+        const It = new rt.OAuthProvider(Lt.g[Lt.d.APPLE]),
+          Qt = new rt.OAuthProvider(Lt.g[Lt.d.MICROSOFT]);
+        Qt.setCustomParameters({
+          prompt: "select_account",
+          tenant: "consumers"
+        });
+        const Yt = {
+          [Lt.d.GOOGLE]: ot,
+          [Lt.d.APPLE]: It,
+          [Lt.d.MICROSOFT]: Qt
+        };
+        window.gtag("set", {
+          cookie_flags: "SameSite=None;Secure"
+        }), await new Promise((tt => {
+          const pt = rt.onIdTokenChanged(qt, (ht => {
+            pt(), tt()
+          }))
+        }));
+        class Bt extends Ot {
+          setUserProperties(tt) {
+            pt.setUserProperties(Kt, tt)
+          }
+          onIdTokenChanged(tt) {
+            rt.onIdTokenChanged(qt, tt)
+          }
+          canSignIn() {
+            return !0
+          }
+          async signInWithPopup(tt) {
+            var pt;
+            const ht = await rt.signInWithPopup(qt, Yt[tt]);
+            return null !== (pt = null === ht || void 0 === ht ? void 0 : ht.user) && void 0 !== pt ? pt : null
+          }
+          async getCurrentUser(tt) {
+            const pt = qt.currentUser;
+            if (!pt) return null;
+            const {
+              signInProvider: ht
+            } = await pt.getIdTokenResult(!1);
+            return ht === Lt.g[tt] ? pt : null
+          }
+          async signOut(tt) {
+            null !== await this.getCurrentUser(tt) && await rt.signOut(qt)
+          }
+        }
+        async function Dt(tt, pt) {
+          const ht = await Gt.appBridge.request(`${tt}.${pt}`, {});
+          if (null === ht) return null;
+          const Lt = "google" === tt ? rt.GoogleAuthProvider.credential(ht.idToken) : It.credential({
+            idToken: ht.idToken
+          });
+          return (await rt.signInWithCredential(qt, Lt)).user
+        }
+        class Mt extends Ot {
+          setUserProperties(tt) {
+            pt.setUserProperties(Kt, tt)
+          }
+          onIdTokenChanged(tt) {
+            rt.onIdTokenChanged(qt, tt)
+          }
+          canSignIn(tt) {
+            return null !== (0, et.b)(tt)
+          }
+          async signInWithPopup(tt) {
+            const pt = (0, et.b)(tt);
+            if (null === pt) return console.warn(`The app can't sign in with ${tt}; check canSignIn first`), null;
+            try {
+              return await Dt(pt, "signIn")
+            } catch (ht) {
+              if (ht instanceof Tt.e && "timeout" === ht.code) return null;
+              throw (0, mt.reportClientError)("login_failed", ht, `app_${pt}`), ht
+            }
+          }
+          async getCurrentUser(tt) {
+            const pt = qt.currentUser;
+            if (pt) {
+              const {
+                signInProvider: ht
+              } = await pt.getIdTokenResult(!1);
+              if (ht === Lt.g[tt]) return pt
+            }
+            const ht = (0, et.b)(tt);
+            if (null === ht) return null;
+            try {
+              return await Dt(ht, "getCurrentUser")
+            } catch (Rt) {
+              return console.error(`Failed to get the current ${tt} user from the app:`, Rt), null
+            }
+          }
+          async signOut(tt) {
+            const pt = (0, et.b)(tt);
+            null !== pt && Gt.appBridge.request(`${pt}.signOut`, {}).catch((pt => {
+              console.error(`Failed to sign out of ${tt} in the app:`, pt)
+            }));
+            const ht = qt.currentUser;
+            if (ht) {
+              const {
+                signInProvider: pt
+              } = await ht.getIdTokenResult(!1);
+              pt === Lt.g[tt] && await rt.signOut(qt)
+            }
+          }
+        }
+        return (0, Ut.isMobileApp)() ? (await Gt.appBridge.ready, new Mt) : new Bt
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

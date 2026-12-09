@@ -1,40 +1,40 @@
 export const id = 155;
 export const ids = [155];
 export const modules = {
-  8570: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      default: () => ie
+  8933: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      default: () => Tt
     });
-    var le = je(1782),
-      Me = je(69),
-      ae = je(127),
-      Re = je(1863),
-      ne = je(436),
-      Ye = je(439),
-      re = je(1019);
-    const oe = new URL(ne.k[Ye.d.PRODUCTION]).origin;
-    var Ke = je(1515);
+    var Lt = ht(1771),
+      Rt = ht(64),
+      At = ht(111),
+      bt = ht(1857),
+      Ut = ht(421),
+      Gt = ht(424),
+      et = ht(1026);
+    const kt = new URL(Ut.p[Gt.c.PRODUCTION]).origin;
+    var mt = ht(1504);
 
-    function ie() {
-      const ee = (0, Re.z)();
-      return (0, Me.useEffect)((() => {
-        const Qe = ae.currentUrl.getSearchParam("code");
-        ae.currentUrl.removeSearchParam("code"), null === Qe && (console.error("No authorization code found in the URL"), window.close());
-        const je = {
-          type: `oauth_authentication_${ee.providerName}`,
-          code: Qe
+    function Tt() {
+      const tt = (0, bt.w)();
+      return (0, Rt.useEffect)((() => {
+        const pt = At.currentUrl.getSearchParam("code");
+        At.currentUrl.removeSearchParam("code"), null === pt && (console.error("No authorization code found in the URL"), window.close());
+        const ht = {
+          type: `oauth_authentication_${tt.providerName}`,
+          code: pt
         };
-        for (const ee of (Me = window.location.origin) === oe ? [Me, `https://${re.b}`] : [Me]) {
-          var le;
-          null === (le = window.opener) || void 0 === le || le.postMessage(je, ee)
+        for (const tt of (Rt = window.location.origin) === kt ? [Rt, `https://${et.e}`] : [Rt]) {
+          var Lt;
+          null === (Lt = window.opener) || void 0 === Lt || Lt.postMessage(ht, tt)
         }
-        var Me;
+        var Rt;
         setTimeout((() => {
           window.close()
         }), 1e3)
-      })), (0, Ke.jsx)("div", {
+      })), (0, mt.jsx)("div", {
         className: "AuthCallback",
-        children: (0, Ke.jsx)(le.d, {
+        children: (0, mt.jsx)(Lt.b, {
           showFace: !0,
           loading: !0
         })
@@ -43,4 +43,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

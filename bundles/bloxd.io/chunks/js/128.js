@@ -1,26 +1,26 @@
 export const id = 128;
 export const ids = [128];
 export const modules = {
-  6925: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      default: () => ce
+  7214: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      default: () => It
     });
-    var le = je(1863),
-      Me = je(69),
-      ae = je(1412),
-      Re = je(1333),
-      ne = je(1329),
-      Ye = je(2589),
-      re = je(1850),
-      oe = je(1782),
-      Ke = je(1322),
-      ie = je(20),
-      Ae = je(1768),
-      we = je(1676),
-      fe = je(4739),
-      Ne = je(1876),
-      Pe = je(1515);
-    const me = [{
+    var Lt = ht(1857),
+      Rt = ht(64),
+      At = ht(1418),
+      bt = ht(1345),
+      Ut = ht(1339),
+      Gt = ht(2575),
+      et = ht(1847),
+      kt = ht(1771),
+      mt = ht(1334),
+      Tt = ht(22),
+      Ot = ht(1762),
+      rt = ht(1679),
+      ft = ht(4830),
+      Kt = ht(1874),
+      it = ht(1504);
+    const qt = [{
         id: "myGames",
         icon: "joystick",
         title: "studio:myGames"
@@ -33,77 +33,77 @@ export const modules = {
         icon: "file-lines",
         title: "general:docs"
       }],
-      pe = {
+      ot = {
         myGames: "/studio",
         leaderboard: "/studio/leaderboard",
         docs: "/studio/docs"
       };
 
-    function ce() {
+    function It() {
       const {
-        t: ee
-      } = (0, ae.F)(), Qe = (0, re.useNavigatePreserveSearch)(), je = (0, le.r)(), {
-        isUserContextUpdating: ce
-      } = (0, Re.c)(), ve = (0, Ye.c)("studio"), Se = (0, ne.l)(), he = (Ge = je.pathname).startsWith(Ne.z) ? null : Ge.startsWith(pe.docs) ? "docs" : Ge.startsWith(pe.leaderboard) ? "leaderboard" : "myGames";
-      var Ge;
-      const Fe = function(ee) {
-        return ee.startsWith(Ne.z) ? {
+        t: tt
+      } = (0, At.A)(), pt = (0, et.useNavigatePreserveSearch)(), ht = (0, Lt.p)(), {
+        isUserContextUpdating: It
+      } = (0, bt.d)(), Qt = (0, Gt.h)("studio"), Yt = (0, Ut.t)(), Bt = (Dt = ht.pathname).startsWith(Kt.w) ? null : Dt.startsWith(ot.docs) ? "docs" : Dt.startsWith(ot.leaderboard) ? "leaderboard" : "myGames";
+      var Dt;
+      const Mt = function(tt) {
+        return tt.startsWith(Kt.w) ? {
           title: "studio:backToStudio",
           icon: "arrow-left",
-          to: pe.myGames
+          to: ot.myGames
         } : {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         }
-      }(je.pathname);
-      return (0, Me.useEffect)((() => {
-        ie.d.set({
+      }(ht.pathname);
+      return (0, Rt.useEffect)((() => {
+        Tt.b.set({
           gameState: "studio",
           openEverythingMenuName: null
         })
-      }), []), (0, Pe.jsxs)("div", {
+      }), []), (0, it.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [ve && (0, Pe.jsx)("aside", {
+        children: [Qt && (0, it.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, Pe.jsx)(fe.d, {})
-        }), (0, Pe.jsxs)("div", {
+          children: (0, it.jsx)(ft.d, {})
+        }), (0, it.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, Pe.jsxs)("div", {
+          children: [(0, it.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, Pe.jsx)(Ke.c, {
+            children: [(0, it.jsx)(mt.e, {
               show: !0,
-              socialBarIsDocked: ve
-            }), (0, Pe.jsxs)("nav", {
+              socialBarIsDocked: Qt
+            }), (0, it.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, Pe.jsx)(Ae.e, {
-                icon: Fe.icon,
+              children: [(0, it.jsx)(Ot.c, {
+                icon: Mt.icon,
                 onClick: () => {
-                  Qe(Fe.to)
+                  pt(Mt.to)
                 },
-                children: ee(Fe.title)
-              }), (0, Pe.jsx)("div", {
+                children: tt(Mt.title)
+              }), (0, it.jsx)("div", {
                 className: "StudioNavTabs",
-                children: me.map((je => (0, Pe.jsxs)(Ae.$, {
-                  active: he === je.id,
-                  href: pe[je.id],
+                children: qt.map((ht => (0, it.jsxs)(Ot.S, {
+                  active: Bt === ht.id,
+                  href: ot[ht.id],
                   onClick: () => {
-                    Qe(pe[je.id])
+                    pt(ot[ht.id])
                   },
-                  children: [(0, Pe.jsx)(we.e, {
-                    name: je.icon
-                  }), !Se && ee(je.title)]
-                }, je.id)))
+                  children: [(0, it.jsx)(rt.e, {
+                    name: ht.icon
+                  }), !Yt && tt(ht.title)]
+                }, ht.id)))
               })]
             })]
-          }), (0, Pe.jsxs)("main", {
+          }), (0, it.jsxs)("main", {
             className: "StudioBottom",
-            children: [ce && (0, Pe.jsx)("div", {
+            children: [It && (0, it.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, Pe.jsx)(oe.d, {})
-            }), !ce && (0, Pe.jsx)("div", {
+              children: (0, it.jsx)(kt.b, {})
+            }), !It && (0, it.jsx)("div", {
               className: "StudioContent",
-              children: (0, Pe.jsx)(le.g, {})
+              children: (0, it.jsx)(Lt.d, {})
             })]
           })]
         })]
@@ -112,4 +112,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

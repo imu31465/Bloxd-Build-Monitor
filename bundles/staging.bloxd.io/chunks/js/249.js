@@ -1,702 +1,771 @@
 export const id = 249;
-export const ids = [249, 273];
+export const ids = [249];
 export const modules = {
-  39435: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => re,
-      h: () => Ye
+  40286: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      isMoreOptionsInFooter: () => Vt,
+      isOnboardingShort: () => ct,
+      showOnboardingPopup: () => zt
     });
-    var le = je(39422),
-      Me = je(39420);
-    const ae = 16,
-      Re = 40;
-    let ne = null;
+    var Lt = ht(64),
+      Rt = ht(1330),
+      At = ht.n(Rt),
+      bt = ht(1418),
+      Ut = ht(1492),
+      Gt = ht(1631),
+      et = ht(2623),
+      kt = ht(1762),
+      mt = ht(1188),
+      Tt = ht(6106),
+      Ot = ht(1901),
+      rt = ht(432),
+      ft = ht(1894),
+      Kt = ht(2945),
+      it = ht(1348),
+      qt = ht(37536),
+      ot = ht(3896),
+      It = ht(2680),
+      Qt = ht(1345),
+      Yt = ht(1679),
+      Bt = ht(1504);
+    const Dt = "OnboardingMorePanel";
 
-    function Ye(ee) {
-      const Qe = oe({
-        canvas: ee,
-        x: 0,
-        width: ee.width
-      }, Re);
-      if (null === Qe || !(0, le.d)(Qe.pixels)) return null;
-      const je = new Uint8Array(Qe.cols * Qe.rows);
-      for (let le = 0; le < je.length; le++) je[le] = 0 !== Qe.pixels[4 * le + 3] ? 1 : 0;
-      return {
-        cols: Qe.cols,
-        rows: Qe.rows,
-        drawn: je
-      }
-    }
-
-    function re(ee) {
-      const Qe = oe((0, Me.c)(ee), ae);
-      return null !== Qe && (0, le.d)(Qe.pixels)
-    }
-
-    function oe(ee, Qe) {
+    function Mt(tt) {
       let {
-        canvas: je,
-        x: le,
-        width: Me
-      } = ee;
-      if (0 === Me || 0 === je.height) return null;
-      if (ne ??= document.createElement("canvas").getContext("2d", {
-          willReadFrequently: !0
-        }), null === ne) return null;
-      const ae = ne.canvas;
-      ae.height = Math.min(je.height, Qe), ae.width = Math.max(1, Math.round(Me * ae.height / je.height));
-      const Re = ne;
-      return Re.imageSmoothingQuality = "high", Re.drawImage(je, le, 0, Me, je.height, 0, 0, ae.width, ae.height), {
-        cols: ae.width,
-        rows: ae.height,
-        pixels: Re.getImageData(0, 0, ae.width, ae.height).data
-      }
-    }
-  },
-  39439: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => ae,
-      h: () => ne
-    });
-    var le = je(767),
-      Me = je(4140);
-    const ae = 30,
-      Re = 1e4;
-
-    function ne(ee, Qe, je) {
-      for (const Re of le.v) {
-        var ae;
-        ee.setCosmetic(Re, null !== (ae = Qe.cosmetics[Re]) && void 0 !== ae ? ae : (0, Me.d)(Re))
-      }
-      const ne = Promise.all(le.v.map((Qe => ee.untilDrawn(Qe)))).then((() => !0)),
-        Ye = new Promise((ee => {
-          setTimeout((() => {
-            je((() => {
-              ee(!1)
-            }))
-          }), Re)
-        }));
-      return Promise.race([ne, Ye])
-    }
-  },
-  39446: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      rasterNametag: () => Re
-    });
-    var le = je(39455),
-      Me = je(39457),
-      ae = je(39552);
-    async function Re(ee) {
-      var Qe;
-      await ae.h.load();
-      const je = {
-          name: ee.name,
-          info: null,
-          colour: null !== (Qe = ee.nameColour) && void 0 !== Qe ? Qe : "default",
-          ranks: ee.ranks,
-          effects: [],
-          health: null,
-          gR: null,
-          hideNameSeed: null,
-          player: !ee.isYou && void 0 === ee.relation
-        },
-        Re = document.createElement("canvas");
-      Re.getContext("2d", {
-        willReadFrequently: !0
-      });
-      const [ne, Ye] = (0, Me.e)((0, Me.f)(le.c.Nametag, je), Re, !0);
-      return 0 === ne || 0 === Ye ? null : {
-        src: Re.toDataURL("image/png"),
-        width: ne,
-        height: Ye
-      }
-    }
-  },
-  39420: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => he,
-      d: () => Ge,
-      e: () => ge,
-      g: () => Fe
-    });
-    var le = je(39413),
-      Me = je(5608),
-      ae = je(39422),
-      Re = je(5616);
-    const ne = new(je(39426).e)(new URL(je.p + je.u(43), je.b), {
-      name: "figurePictureWorker",
-      type: "module"
-    });
-    var Ye = je(1162),
-      re = je(117);
-    const oe = 3e4,
-      Ke = 1e4;
-    let ie = null,
-      Ae = !1,
-      we = 0;
-    const fe = new Map;
-    const Ne = !1;
-
-    function Pe() {
-      return !Ae && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, re.isWebKit)()
-    }
-
-    function me(ee) {
-      var Qe;
-      Ae || console.warn(`[loading-character] pictures are taken on the page, as their worker ${ee}`), Ae = !0, null === (Qe = ie) || void 0 === Qe || Qe.then((ee => {
-        ee.terminate()
-      }), (() => {})), ie = null;
-      for (const je of fe.values()) je("failed");
-      fe.clear()
-    }
-
-    function pe() {
-      return ie ??= (async () => {
-        const ee = await async function() {
-          return await ne.ready(), ne.start()
-        }(), Qe = new Promise(((Qe, je) => {
-          ee.onmessage = je => {
-            var le;
-            let {
-              data: Me
-            } = je;
-            "started" !== Me.type ? "failed" !== Me.type ? (null === (le = fe.get(Me.id)) || void 0 === le || le(Me.url), fe.delete(Me.id)) : me(`failed a picture (${Me.message})`) : Qe(ee)
-          }, ee.onerror = ee => {
-            ee.preventDefault();
-            const Qe = ee.message || "its script did not load or run";
-            me(`stopped (${Qe})`), je(new Error(Qe))
-          }
-        }));
-        return (0, Ye.i)(Qe, oe, `did not start in ${oe/1e3} s`).catch((Qe => {
-          throw ee.terminate(), Qe
-        }))
-      })(), ie
-    }
-    const ce = 480,
-      ve = {
-        page: "bloxd-figure-picture-page",
-        snapshot: "bloxd-figure-picture-snapshot",
-        worker: "bloxd-figure-picture-worker",
-        keep: "bloxd-figure-picture-keep"
-      };
-
-    function Se(ee, Qe) {
-      try {
-        performance.measure(ee, {
-          start: Qe,
-          end: performance.now()
-        })
-      } catch {}
-    }
-
-    function he(ee) {
-      const Qe = Math.min(ee.width, Math.round(ee.height * Me.f));
-      return {
-        canvas: ee,
-        x: Math.round((ee.width - Qe) / 2),
-        width: Qe
-      }
-    }
-
-    function Ge(ee, Qe, je, Me) {
-      return new Promise((ae => {
-        let ne = !1;
-        const oe = Me => {
-          (0, le.c)((() => {
-            if (!Qe() || !ee.isConnected) return void ae();
-            const le = he(ee),
-              ie = Fe(le);
-            if (null === ie) return void ae();
-            if ("fK" === je.wanted(ie.height)) return je.fK(), void ae();
-            const ce = (0, Re.t)(),
-              Ge = () => {
-                Me > 1 && Qe() ? oe(Me - 1) : ae()
-              },
-              te = ee => {
-                const Qe = performance.now();
-                je.taken(ee, ie.height, ce), Se(ve.keep, Qe)
-              },
-              Be = performance.now(),
-              ze = !ne && Ne && Pe() ? function(ee, Qe) {
-                const {
-                  canvas: je,
-                  x: le,
-                  width: Me
-                } = ee;
-                try {
-                  if ((0, re.isBlink)()) {
-                    const ee = {
-                      resizeWidth: Qe.width,
-                      resizeHeight: Qe.height,
-                      resizeQuality: "low"
-                    };
-                    return createImageBitmap(je, le, 0, Me, je.height, ee).then((ee => ({
-                      bitmap: ee,
-                      crop: {
-                        x: 0,
-                        width: ee.width
-                      }
-                    })))
-                  }
-                  return createImageBitmap(je).then((ee => ({
-                    bitmap: ee,
-                    crop: {
-                      x: le,
-                      width: Me
-                    }
-                  })))
-                } catch {
-                  return null
-                }
-              }(le, ie) : null;
-            if (null === ze) {
-              const ee = ge(le);
-              return Se(ve.page, Be), null === ee ? void Ge() : (te(ee), void ae())
-            }
-            Se(ve.snapshot, Be);
-            (async () => {
-              let ee;
-              try {
-                ee = await ze
-              } catch {
-                return ne = !0, void Ge()
-              }
-              const Qe = await async function(ee, Qe, je, le) {
-                let Me = null;
-                if (!Ae) try {
-                  Me = await pe()
-                } catch (oe) {
-                  me(`did not start (${String(oe)})`)
-                }
-                if (null === Me || Ae) return ee.close(), "failed";
-                const ae = ++we,
-                  Re = new Promise((ee => {
-                    fe.set(ae, ee)
-                  })),
-                  ne = {
-                    type: "picture",
-                    id: ae,
-                    bitmap: ee,
-                    crop: Qe,
-                    width: je,
-                    height: le
-                  };
-                try {
-                  Me.postMessage(ne, [ee])
-                } catch (oe) {
-                  return fe.delete(ae), ee.close(), me(`refused a picture (${String(oe)})`), "failed"
-                }
-                const re = `did not answer in ${Ke/1e3} s`;
-                return (0, Ye.i)(Re, Ke, re).catch((() => (me(re), "failed")))
-              }(ee.bitmap, ee.crop, ie.width, ie.height).catch((() => "failed"));
-              Se(ve.worker, Be), null !== Qe && "failed" !== Qe ? (te(Qe), ae()) : Ge()
-            })()
-          }))
-        };
-        oe(Me)
-      }))
-    }
-
-    function Fe(ee) {
-      let {
-        canvas: Qe,
-        width: je
-      } = ee;
-      if (0 === je || 0 === Qe.height) return null;
-      const le = Math.min(1, ce / Qe.height);
-      return {
-        width: Math.max(1, Math.round(je * le)),
-        height: Math.max(1, Math.round(Qe.height * le))
-      }
-    }
-
-    function ge(ee) {
-      const Qe = Fe(ee);
-      if (null === Qe) return null;
+        open: pt,
+        onToggle: ht
+      } = tt;
       const {
-        canvas: je,
-        x: le,
-        width: Me
-      } = ee, Re = document.createElement("canvas");
-      Re.width = Qe.width, Re.height = Qe.height;
-      const ne = Re.getContext("2d", {
-        willReadFrequently: !0
-      });
-      return ne ? (ne.drawImage(je, le, 0, Me, je.height, 0, 0, Re.width, Re.height), (0, ae.d)(ne.getImageData(0, 0, Re.width, Re.height).data) ? Re.toDataURL("image/webp", .85) : null) : null
+        t: Lt
+      } = (0, bt.A)();
+      return (0, Bt.jsxs)("button", {
+        type: "button",
+        className: "OnboardingMoreOptions",
+        "aria-expanded": pt,
+        "aria-controls": pt ? Dt : void 0,
+        onClick: () => {
+          pt || (0, Tt.l)("more"), ht()
+        },
+        children: [Lt("homePage:onboardingMoreOptions"), (0, Bt.jsx)(Yt.e, {
+          name: pt ? "caret-up" : "caret-down"
+        })]
+      })
     }
-  },
-  39422: (ee, Qe, je) => {
-    function le(ee) {
-      for (let Qe = 3; Qe < ee.length; Qe += 4)
-        if (0 !== ee[Qe]) return !0;
-      return !1
-    }
-    je.d(Qe, {
-      d: () => le
-    })
-  },
-  37185: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ae
-    });
-    const le = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      Me = {
-        ...le,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      ae = {
-        player: le,
-        store: Me,
-        showcase: {
-          ...Me,
-          target: [0, 1.9, 0]
+    const Ct = Object.entries(Ot.b).filter((tt => {
+      let [, pt] = tt;
+      return "default" === pt.cosmeticPack
+    }));
+
+    function jt(tt) {
+      return ft.c.default.colourGroups[tt].colours.map(((tt, pt) => {
+        let {
+          rbg: ht,
+          order: Lt
+        } = tt;
+        return {
+          rbg: ht,
+          order: Lt,
+          index: pt
         }
-      }
-  },
-  37182: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ae,
-      f: () => re
-    });
-    var le = je(1902),
-      Me = je(37185);
+      })).sort(((tt, pt) => tt.order - pt.order))
+    }
+    const lt = jt("eyes"),
+      Xt = jt("skin");
 
-    function ae(ee) {
-      var Qe;
-      return {
-        ...Me.d.store,
-        yaw: Me.d.store.yaw + (null !== (Qe = le.d[ee].previewYaw) && void 0 !== Qe ? Qe : 0)
-      }
+    function st(tt, pt) {
+      var ht;
+      if (void 0 === pt || "default" !== (null === (ht = (0, Kt.j)(tt, pt)) || void 0 === ht ? void 0 : ht.cosmeticPack)) return null;
+      const Lt = (0, Kt.f)(pt);
+      return Lt && [Lt[0], Number(Lt[1])]
     }
 
-    function Re(ee, Qe) {
-      ee instanceof Promise ? ee.then(Qe).catch((ee => {
-        console.error("Couldn't open the preview", ee)
-      })) : Qe(ee)
+    function dt(tt, pt, ht) {
+      return `${tt}_${pt}_${ht}`
     }
-    class ne {
-      constructor(ee) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Re(ee, (ee => {
-          this.closed ? ee.close() : (this.opened = ee, null !== this.size && ee.resize(this.size.width, this.size.height), null !== this.view && ee.show(this.view))
+
+    function Wt(tt) {
+      let {
+        label: pt,
+        colours: ht,
+        picked: Lt,
+        onPick: Rt
+      } = tt;
+      const {
+        t: Ut
+      } = (0, bt.A)();
+      return (0, Bt.jsxs)("div", {
+        className: "OnboardingColours",
+        children: [(0, Bt.jsx)("div", {
+          className: "OnboardingColoursLabel",
+          children: pt
+        }), (0, Bt.jsx)("div", {
+          className: "OnboardingSwatches",
+          role: "radiogroup",
+          "aria-label": pt,
+          children: ht.map(((tt, pt) => {
+            let {
+              rbg: ht,
+              index: bt
+            } = tt;
+            return (0, Bt.jsx)("button", {
+              type: "button",
+              className: At()("OnboardingSwatch", {
+                OnboardingSwatchSelected: bt === Lt
+              }),
+              style: {
+                backgroundColor: `rgb(${ht.join(",")})`
+              },
+              role: "radio",
+              "aria-checked": bt === Lt,
+              "aria-label": Ut("homePage:onboardingColour", {
+                number: pt + 1
+              }),
+              onClick: () => {
+                Rt(bt)
+              }
+            }, bt)
+          }))
+        })]
+      })
+    }
+
+    function ut(tt) {
+      let {
+        moreOptions: pt,
+        onToggleMoreOptions: ht,
+        moreOptionsBelowPresets: Rt
+      } = tt;
+      const {
+        t: Ut
+      } = (0, bt.A)(), {
+        userContext: Gt,
+        isUserContextUpdating: et
+      } = (0, Qt.d)(), [, kt] = (0, Lt.useReducer)((tt => tt + 1), 0), mt = (0, Lt.useRef)({}), Ot = (0, Lt.useRef)(null), ft = (0, Lt.useRef)({}), Kt = (0, It.d)(), Yt = {
+        ...Gt.getPlayerCosmetics(),
+        ...Ot.current
+      }, jt = (0, Lt.useRef)(null);
+      (0, Lt.useEffect)((() => {
+        var tt;
+        pt && (null === (tt = jt.current) || void 0 === tt || tt.scrollIntoView({
+          block: "nearest"
         }))
-      }
-      show(ee) {
-        var Qe;
-        this.view = ee, null === (Qe = this.opened) || void 0 === Qe || Qe.show(ee)
-      }
-      resize(ee, Qe) {
-        var je;
-        this.size = {
-          width: ee,
-          height: Qe
-        }, null === (je = this.opened) || void 0 === je || je.resize(ee, Qe)
-      }
-      close() {
-        var ee;
-        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
-      }
-    }
-    class Ye {
-      constructor(ee) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(ee).then((ee => ee.ready)), Re(ee, (ee => {
-          if (this.closed) ee.close();
-          else {
-            this.opened = ee, null !== this.size && ee.resize(...this.size);
-            for (const [Qe, je] of this.cosmetics) ee.setCosmetic(Qe, je);
-            null !== this.armour && ee.setArmour(this.armour), this.still && ee.setStill(!0), this.parked && ee.setParked(!0)
-          }
-        }))
-      }
-      get dev() {
-        return this.opened.dev
-      }
-      isReady() {
-        var ee, Qe;
-        return null !== (ee = null === (Qe = this.opened) || void 0 === Qe ? void 0 : Qe.isReady()) && void 0 !== ee && ee
-      }
-      setCosmetic(ee, Qe) {
-        var je;
-        this.cosmetics.set(ee, Qe), null === (je = this.opened) || void 0 === je || je.setCosmetic(ee, Qe)
-      }
-      setNametag(ee) {
-        var Qe;
-        null === (Qe = this.opened) || void 0 === Qe || Qe.setNametag(ee)
-      }
-      playEmote(ee) {
-        var Qe;
-        null === (Qe = this.opened) || void 0 === Qe || Qe.playEmote(ee)
-      }
-      setArmour(ee) {
-        var Qe;
-        this.armour = ee, null === (Qe = this.opened) || void 0 === Qe || Qe.setArmour(ee)
-      }
-      setParked(ee) {
-        var Qe;
-        this.parked = ee, null === (Qe = this.opened) || void 0 === Qe || Qe.setParked(ee)
-      }
-      setStill(ee) {
-        var Qe;
-        this.still = ee, null === (Qe = this.opened) || void 0 === Qe || Qe.setStill(ee)
-      }
-      setOrbit(ee) {
-        var Qe;
-        null === (Qe = this.opened) || void 0 === Qe || Qe.setOrbit(ee)
-      }
-      resetCamera() {
-        var ee;
-        null === (ee = this.opened) || void 0 === ee || ee.resetCamera()
-      }
-      async untilDrawn(ee) {
-        var Qe;
-        await this.ready, await (null === (Qe = this.opened) || void 0 === Qe ? void 0 : Qe.untilDrawn(ee))
-      }
-      resize() {
-        for (var ee, Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
-        this.size = je, null === (ee = this.opened) || void 0 === ee || ee.resize(...je)
-      }
-      close() {
-        var ee;
-        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
-      }
-    }
-    const re = new class {
-      constructor() {
-        this.host = null, this.makeDefault = null
-      }
-      setHost(ee) {
-        this.host = ee
-      }
-      setDefaultHost(ee) {
-        this.makeDefault = ee
-      }
-      current() {
-        if (null === this.host) {
-          if (null === this.makeDefault) throw new Error("no preview host");
-          this.host = this.makeDefault()
-        }
-        return this.host
-      }
-      openMob(ee) {
-        return new ne(this.current().openMob(ee))
-      }
-      openPet(ee) {
-        return new ne(this.current().openPet(ee))
-      }
-      openMobLineup(ee) {
-        return new ne(this.current().openMobLineup(ee))
-      }
-      client() {
-        return this.current().client
-      }
-      sharesCharacter() {
-        return !0 === this.current().sharesCharacter
-      }
-      openCharacter(ee, Qe) {
-        return new Ye(this.current().openCharacter(ee, Qe))
-      }
-    }
-  },
-  37179: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => le.c,
-      f: () => le.f
-    });
-    var le = je(37182);
-    class Me {
-      constructor(ee) {
-        this.load = ee, this.loaded = null, this.loading = null
-      }
-      run(ee) {
-        return null !== this.loaded ? ee(this.loaded) : (this.loading ??= this.load().then((ee => (this.loaded = ee, ee)), (ee => {
-          throw this.loading = null, ee
-        })), this.loading.then(ee))
-      }
-    }
-    class ae {
-      constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Me((() => Promise.all([je.e(94), je.e(127), je.e(299), je.e(298), je.e(324), je.e(325), je.e(98), je.e(95), je.e(99), je.e(322), je.e(96), je.e(97), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(350), je.e(295), je.e(312), je.e(327), je.e(330), je.e(101), je.e(286), je.e(125), je.e(301), je.e(228), je.e(146), je.e(100), je.e(192)]).then((() => je(45497))))), this.characterScene = new Me((() => Promise.all([je.e(94), je.e(127), je.e(299), je.e(298), je.e(324), je.e(325), je.e(98), je.e(95), je.e(99), je.e(322), je.e(96), je.e(97), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(181), je.e(350), je.e(295), je.e(312), je.e(327), je.e(330), je.e(101), je.e(286), je.e(125), je.e(301), je.e(228), je.e(274), je.e(146), je.e(100), je.e(313), je.e(190)]).then((() => je(45594)))))
-      }
-      openMob(ee) {
-        return this.mobScene.run((Qe => Qe.openMobPreview(ee)))
-      }
-      openPet(ee) {
-        return this.mobScene.run((Qe => Qe.openPetPreview(ee)))
-      }
-      openMobLineup(ee) {
-        return this.mobScene.run((Qe => Qe.openMobLineupPreview(ee)))
-      }
-      openCharacter(ee, Qe) {
-        return this.characterScene.run((je => je.openCharacterPreview(ee, Qe)))
-      }
-    }
-    le.f.setDefaultHost((() => new ae))
-  },
-  39413: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => me,
-      g: () => Ke,
-      j: () => fe,
-      n: () => Ae,
-      o: () => ie,
-      r: () => pe,
-      s: () => Ne,
-      t: () => Pe,
-      u: () => we
-    });
-    const le = 30,
-      Me = 4;
-    let ae = 0,
-      Re = [],
-      ne = !1,
-      Ye = !1,
-      re = Number.NEGATIVE_INFINITY,
-      oe = [];
-
-    function Ke() {
-      0 === ae && (ne = !1, Ye = !1), ae++;
-      let ee = !1;
-      return () => {
-        ee || (ee = !0, ae--)
-      }
-    }
-
-    function ie() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : le;
-      ae + Re.length === 0 && (ne = !1);
-      const Qe = {
-        fps: ee
-      };
-      return Re.push(Qe), () => {
-        const ee = Re.indexOf(Qe);
-        ee >= 0 && Re.splice(ee, 1)
-      }
-    }
-
-    function Ae(ee) {
-      ee && (Ye = !0)
-    }
-
-    function we() {
-      return Ye
-    }
-
-    function fe(ee) {
-      ne = ee
-    }
-
-    function Ne() {
-      return ae > 0
-    }
-
-    function Pe(ee) {
-      return !(ae + Re.length > 0 && (ne || ee - re < 1e3 / Math.min(ae > 0 ? le : 1 / 0, ...Re.map((ee => ee.fps))) - Me)) && (re = ee, !0)
-    }
-
-    function me(ee) {
-      return oe.push(ee), () => {
-        oe = oe.filter((Qe => Qe !== ee))
-      }
-    }
-
-    function pe() {
-      if (0 === oe.length) return;
-      const ee = oe;
-      oe = [];
-      for (const je of ee) try {
-        je()
-      } catch (Qe) {
-        console.warn("[bloxd-previews] an after-draw callback threw", Qe)
-      }
-    }
-  },
-  39426: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Me
-    });
-    const le = {
-      wait: function(ee) {
-        return new Promise((Qe => {
-          setTimeout(Qe, ee)
-        }))
-      },
-      stallMs: 2e4
-    };
-    class Me {
-      constructor(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : le;
-        this.url = ee, this.options = Qe, this.timing = je, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ee
-      }
-      ready() {
-        if (null === this.fetched) {
-          const ee = new AbortController;
-          this.fetchAbort = ee, this.fetched = this.fetchWithRetries(ee.signal).then((Qe => (this.fetchAbort === ee && (this.fetchAbort = null), Qe)))
-        }
-        return this.fetched
-      }
-      cancel() {
-        null !== this.fetchAbort && (this.fetchAbort.abort(), this.fetchAbort = null, this.fetched = null)
-      }
-      forgetFailedFetch() {
-        this.fetched = null
-      }
-      get href() {
-        return this.url.href
-      }
-      start() {
-        return new Worker(this.scriptUrl, this.options)
-      }
-      async fetchWithRetries(ee) {
-        for (let Qe = 0;; Qe++) {
-          const je = new URL(this.url);
-          if (Qe > 0 && je.searchParams.set("cache-bust", `${Date.now()}-${Qe}`), await this.fetchWhole(je, ee)) return this.scriptUrl = je, !0;
-          if (Qe >= 3 || ee.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** Qe), ee.aborted) return !1
-        }
-      }
-      async fetchWhole(ee, Qe) {
-        const je = new AbortController;
-        let le;
-        const Me = () => {
-            clearTimeout(le), le = setTimeout((() => {
-              je.abort()
-            }), this.timing.stallMs)
-          },
-          ae = () => {
-            je.abort()
+      }), [pt]);
+      const ut = (tt, pt) => {
+          (0, qt.c)(tt, Object.entries(pt)), Kt.current ? kt() : tt.publishUpdateIfCurrent()
+        },
+        Pt = function(tt) {
+          let {
+            isDefault: pt = !1
+          } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          const ht = {
+            ...!et && Gt.isLoggedIn() ? ft.current : Ot.current,
+            ...tt
           };
-        Qe.addEventListener("abort", ae, {
-          once: !0
-        }), Me();
-        try {
-          var Re;
-          const Qe = await fetch(ee, {
-            signal: je.signal
-          });
-          if (!Qe.ok) return !1;
-          const le = null === (Re = Qe.body) || void 0 === Re ? void 0 : Re.getReader();
-          if (!le) return !1;
-          for (;;) {
-            const {
-              done: ee
-            } = await le.read();
-            if (ee) return !0;
-            Me()
-          }
-        } catch {
-          return !1
-        } finally {
-          clearTimeout(le), Qe.removeEventListener("abort", ae)
+          if (!et) return Ot.current = null, ft.current = {}, void ut(Gt, ht);
+          Ot.current = ht, pt || (ft.current = {
+            ...ft.current,
+            ...tt
+          }), kt(), it.userContextManager.getCurrentUserContext().then((tt => {
+            if (Ot.current !== ht) return;
+            Ot.current = null;
+            const pt = ft.current;
+            ft.current = {};
+            const Lt = tt.isLoggedIn() ? pt : ht;
+            0 !== Object.keys(Lt).length ? ut(tt, Lt) : Kt.current && kt()
+          })).catch((tt => {
+            console.warn("Couldn't put on the onboarding look held for the account", tt), Ot.current === ht && (Ot.current = null, ft.current = {}, Kt.current && kt())
+          }))
+        },
+        gt = (0, Lt.useRef)(!1);
+      (0, Lt.useEffect)((() => {
+        gt.current || (gt.current = !0, !et && Gt.isLoggedIn() || Pt((0, rt.qc)(Ct)[1].cosmetics, {
+          isDefault: !0
+        }))
+      }), []), (0, Lt.useEffect)((() => () => {
+        Gt.publishUpdateIfCurrent()
+      }), [Gt]);
+      const Ft = st("eyes", Yt.eyes),
+        nt = st("skin", Yt.skin);
+      return (0, Bt.jsxs)(Bt.Fragment, {
+        children: [(0, Bt.jsx)("div", {
+          className: "OnboardingPresets",
+          children: Ct.map(((tt, pt) => {
+            let [ht, {
+              cosmetics: Lt
+            }] = tt;
+            const Rt = function(tt, pt) {
+              return Object.entries(pt).every((pt => {
+                let [ht, Lt] = pt;
+                return "skin" === ht || ("eyes" === ht ? (null === (Rt = st("eyes", tt.eyes)) || void 0 === Rt ? void 0 : Rt[0]) === (null === (At = st("eyes", Lt)) || void 0 === At ? void 0 : At[0]) : tt[ht] === Lt);
+                var Rt, At
+              }))
+            }(Yt, Lt);
+            return (0, Bt.jsx)("button", {
+              type: "button",
+              className: At()("OnboardingPreset", {
+                OnboardingPresetSelected: Rt
+              }),
+              "aria-label": Ut("homePage:onboardingPreset", {
+                number: pt + 1
+              }),
+              "aria-pressed": Rt,
+              onClick: () => {
+                (0, Tt.l)(`preset.${ht}`);
+                const {
+                  eyes: tt,
+                  skin: pt
+                } = mt.current;
+                Pt({
+                  ...Lt,
+                  ...void 0 !== tt && {
+                    eyes: dt("eyes", st("eyes", Lt.eyes)[0], tt)
+                  },
+                  ...void 0 !== pt && {
+                    skin: dt("skin", "0", pt)
+                  }
+                })
+              },
+              children: (0, Bt.jsx)("div", {
+                className: "OnboardingPresetImage",
+                style: {
+                  backgroundImage: `url(/textures/charSkins/previews/character_${ht}_preview.png)`
+                }
+              })
+            }, ht)
+          }))
+        }), Rt && (0, Bt.jsx)(Mt, {
+          open: pt,
+          onToggle: ht
+        }), pt && (0, Bt.jsxs)("div", {
+          ref: jt,
+          id: Dt,
+          className: "OnboardingMore",
+          children: [(0, Bt.jsx)("div", {
+            className: "OnboardingMorePreview",
+            children: (0, Bt.jsx)(ot.d, {
+              cosmetics: Yt
+            })
+          }), (0, Bt.jsxs)("div", {
+            className: "OnboardingMoreColours",
+            children: [(0, Bt.jsx)(Wt, {
+              label: Ut("homePage:onboardingEyeColour"),
+              colours: lt,
+              picked: null === Ft || void 0 === Ft ? void 0 : Ft[1],
+              onPick: tt => {
+                var pt;
+                (0, Tt.l)("eyes"), mt.current.eyes = tt, Pt({
+                  eyes: dt("eyes", null !== (pt = null === Ft || void 0 === Ft ? void 0 : Ft[0]) && void 0 !== pt ? pt : "0", tt)
+                })
+              }
+            }), (0, Bt.jsx)(Wt, {
+              label: Ut("homePage:onboardingSkinColour"),
+              colours: Xt,
+              picked: null === nt || void 0 === nt ? void 0 : nt[1],
+              onPick: tt => {
+                (0, Tt.l)("skin"), mt.current.skin = tt, Pt({
+                  skin: dt("skin", "0", tt)
+                })
+              }
+            })]
+          })]
+        })]
+      })
+    }
+    var Pt = ht(914),
+      gt = ht(97),
+      Ft = ht(2613);
+
+    function nt(tt) {
+      let {
+        disabled: pt,
+        loading: ht,
+        onPress: Lt,
+        withIcon: Rt
+      } = tt;
+      const {
+        t: At
+      } = (0, bt.A)();
+      return (0, Bt.jsxs)(kt.e, {
+        className: "OnboardingSignInButton",
+        disabled: pt,
+        loading: ht,
+        onClick: Lt,
+        children: [Rt && (0, Bt.jsx)(Yt.e, {
+          name: "user"
+        }), At("appPrompts:signInAction")]
+      })
+    }
+
+    function vt(tt) {
+      const {
+        t: pt
+      } = (0, bt.A)();
+      return (0, Bt.jsxs)("div", {
+        className: "OnboardingSignIn",
+        children: [(0, Bt.jsx)(Yt.e, {
+          className: "OnboardingSignInIcon",
+          name: "user"
+        }), (0, Bt.jsxs)("div", {
+          className: "OnboardingSignInText",
+          children: [(0, Bt.jsx)("span", {
+            children: pt("appPrompts:signInTitle")
+          }), (0, Bt.jsx)("span", {
+            className: "OnboardingSignInOptional",
+            children: pt("appPrompts:optional")
+          })]
+        }), (0, Bt.jsx)(nt, {
+          ...tt,
+          withIcon: !1
+        })]
+      })
+    }
+    var Zt = ht(1479),
+      yt = ht(22),
+      Nt = ht(37277),
+      wt = ht(1771),
+      xt = ht(2084);
+
+    function Ht(tt) {
+      const {
+        t: pt
+      } = (0, bt.A)(), {
+        userContext: ht,
+        isUserContextUpdating: Rt
+      } = (0, Qt.d)(), At = Rt ? null : ht.getPlayerName(), Ut = (0, Lt.useRef)(null), [Gt, et] = (0, Lt.useState)((() => null === At ? (0, Zt.c)() : null)), [mt, Ot] = (0, Lt.useState)(null), [rt, ft] = (0, Lt.useState)(!1), [Kt, it] = (0, Lt.useState)(!1), qt = (0, Lt.useRef)("km"), ot = (0, It.d)(), Dt = (0, Lt.useRef)(null !== Gt), Mt = (0, Lt.useRef)(!1), Ct = (0, Lt.useRef)(null), jt = null !== Gt && void 0 !== Gt ? Gt : At, lt = (0, Lt.useRef)(null), Xt = tt => {
+        Ut.current && (Ut.current.value = tt), et(tt)
+      }, st = (0, Lt.useRef)(!1);
+      (0, Lt.useEffect)((() => {
+        var tt, pt;
+        !Kt && st.current && (st.current = !1, null === (tt = Ut.current) || void 0 === tt || tt.focus(), null === (pt = Ut.current) || void 0 === pt || pt.select())
+      }), [Kt]);
+      const dt = (0, Lt.useRef)(null);
+      (0, Lt.useEffect)((() => {
+        var tt;
+        null !== mt && (null === (tt = dt.current) || void 0 === tt || tt.scrollIntoView({
+          block: "nearest"
+        }))
+      }), [mt]);
+      const Wt = (tt, pt) => {
+        const ht = document.activeElement === Ut.current || st.current;
+        it(!0), Ot(null), tt.then((tt => {
+          ot.current && (it(!1), st.current = ht, pt(tt))
+        }))
+      };
+      (0, Lt.useEffect)((() => {
+        var tt, pt;
+        yt.b.get("isTouchScreen") || (null === (tt = Ut.current) || void 0 === tt || tt.focus(), null === (pt = Ut.current) || void 0 === pt || pt.select())
+      }), []);
+      const ut = () => {
+          (0, Tt.o)(qt.current), tt()
+        },
+        Pt = (tt, pt) => {
+          var ht, Lt;
+          if (Ct.current === tt) return qt.current = null !== (ht = null === (Lt = lt.current) || void 0 === Lt ? void 0 : Lt.outcome) && void 0 !== ht ? ht : "km", void ut();
+          Ct.current = tt, Ot(pt)
+        },
+        gt = tt => "refused" === tt.outcome ? tt.message : pt((0, Nt.d)(tt.failure)),
+        Ft = tt => !(tt.length >= Zt.e) && (Ot({
+          kind: "error",
+          message: pt("homePage:changeNameMinLengthError", {
+            length: Zt.e
+          })
+        }), !0),
+        nt = tt => {
+          var Lt, Rt, bt;
+          tt.toLowerCase() !== (null === (Lt = null !== (Rt = null === (bt = lt.current) || void 0 === bt ? void 0 : bt.name) && void 0 !== Rt ? Rt : At) || void 0 === Lt ? void 0 : Lt.toLowerCase()) ? Ft(tt) || Wt((0, Nt.b)(ht, tt), (ht => {
+            "taken" !== ht.outcome ? "refused" !== ht.outcome && "failed" !== ht.outcome ? ht.name !== tt ? (qt.current = "suffixed", lt.current = {
+              name: ht.name,
+              outcome: qt.current
+            }, Xt(ht.name), Ot({
+              kind: "suffixed",
+              taken: tt,
+              name: ht.name
+            })) : ut() : Pt(tt, {
+              kind: "error",
+              message: gt(ht)
+            }) : Pt(tt, {
+              kind: "error",
+              message: pt("homePage:onboardingNameAllTaken")
+            })
+          })) : ut()
+        };
+      (0, Lt.useEffect)((() => {
+        if (!Kt || null !== At || !Mt.current) return;
+        const tt = setTimeout((() => {
+          Mt.current = !1, it(!1), Pt(jt, {
+            kind: "noAccount"
+          })
+        }), 2e4);
+        return () => {
+          clearTimeout(tt)
         }
+      }), [Kt, At]), (0, Lt.useEffect)((() => {
+        if (null === At) return;
+        const tt = Dt.current && "km" === qt.current && ht.isLoggedIn();
+        Dt.current = !1, Ct.current = null, "noAccount" === (null === mt || void 0 === mt ? void 0 : mt.kind) && Ot(null), tt && Xt(At), Mt.current && (Mt.current = !1, it(!1), nt(tt ? At : jt))
+      }), [At]);
+      const vt = "error" === (null === mt || void 0 === mt ? void 0 : mt.kind) ? mt.message : "noAccount" === (null === mt || void 0 === mt ? void 0 : mt.kind) ? pt("homePage:onboardingNameNoAccount") : null;
+      return {
+        field: (0, Bt.jsxs)("div", {
+          className: "OnboardingNameField",
+          ref: dt,
+          onFocus: tt => {
+            tt.target === Ut.current && ft(!0)
+          },
+          children: [(0, Bt.jsx)("div", {
+            className: "OnboardingSubtitle",
+            children: pt("general:name")
+          }), null === jt && (0, Bt.jsx)(wt.b, {}), null !== jt && (0, Bt.jsxs)("div", {
+            className: "OnboardingNameRow",
+            children: [(0, Bt.jsx)(xt.b, {
+              className: "OnboardingNameInput",
+              ariaLabel: pt("general:name"),
+              maxLength: Zt.d,
+              defaultValue: jt,
+              domRef: Ut,
+              forcedText: Kt ? jt : null,
+              onEnter: () => {
+                var tt;
+                null === (tt = Ut.current) || void 0 === tt || tt.blur()
+              },
+              onValueChange: tt => {
+                const ht = (0, Zt.g)(tt);
+                ht !== tt && Ut.current && (Ut.current.value = ht), Ot(ht !== tt ? {
+                  kind: "error",
+                  message: pt("homePage:nameCharacters")
+                } : null), ht !== jt && (qt.current = "changed"), et(ht)
+              }
+            }), (0, Bt.jsx)(kt.e, {
+              className: "OnboardingRandomName",
+              ariaLabel: pt("homePage:onboardingRandomName"),
+              disabled: Kt,
+              onClick: () => {
+                (() => {
+                  if (Ot(null), null === At || ht.isLoggedIn()) return Xt((0, Zt.c)()), void(qt.current = "rolled");
+                  Wt((0, Nt.f)(ht), (tt => {
+                    var pt, Lt;
+                    if ("refused" === tt.outcome || "failed" === tt.outcome) return Xt(ht.getPlayerName()), qt.current = null !== (pt = null === (Lt = lt.current) || void 0 === Lt ? void 0 : Lt.outcome) && void 0 !== pt ? pt : "km", void Ot({
+                      kind: "error",
+                      message: gt(tt)
+                    });
+                    qt.current = "rolled", lt.current = {
+                      name: tt.name,
+                      outcome: "rolled"
+                    }, Xt(tt.name)
+                  }))
+                })()
+              },
+              children: (0, Bt.jsx)(Yt.e, {
+                name: "dice"
+              })
+            })]
+          }), "suffixed" === (null === mt || void 0 === mt ? void 0 : mt.kind) && (0, Bt.jsx)("div", {
+            className: "OnboardingNameNote",
+            children: pt("homePage:onboardingNameSuffixed", {
+              taken: mt.taken,
+              name: mt.name
+            })
+          }), null !== vt && (0, Bt.jsx)("div", {
+            className: "OnboardingNameNote OnboardingNameError",
+            children: vt
+          })]
+        }),
+        submit: () => {
+          if (!Kt && null !== jt) {
+            if (null === At) {
+              if (Ft(jt)) return;
+              return st.current = document.activeElement === Ut.current, Mt.current = !0, it(!0), void Ot(null)
+            }
+            nt(jt)
+          }
+        },
+        busy: Kt,
+        ready: null !== jt,
+        hadFocus: rt
+      }
+    }
+
+    function Vt(tt) {
+      return tt < 500
+    }
+
+    function ct(tt) {
+      return tt < 320
+    }
+
+    function zt() {
+      const tt = {
+          finished: !1,
+          signIn: !1
+        },
+        pt = {
+          press: null
+        };
+      return Gt.NotificationProvider.showCustomPopup({
+        body: ht => (0, Bt.jsx)(Et, {
+          onFinish: pt => {
+            tt.finished || ((0, Tt.i)(), pt && (0, Tt.w)(), tt.finished = !0, tt.signIn = pt, ht())
+          },
+          doneRef: pt
+        }),
+        middleScreenPopupClassName: "OnboardingPopup",
+        disableExitButton: !0,
+        ignoreBackgroundPress: !0,
+        aboveTouchKeyboard: !0,
+        dismiss: () => {
+          var tt;
+          null === (tt = pt.press) || void 0 === tt || tt.call(pt)
+        },
+        onClose: () => {
+          tt.finished || (0, Tt.f)(), tt.signIn && (0, et.f)()
+        }
+      })
+    }
+
+    function Et(tt) {
+      let {
+        onFinish: pt,
+        doneRef: ht
+      } = tt;
+      const {
+        t: Rt
+      } = (0, bt.A)(), [Gt, et] = (0, Lt.useState)(!1), Ot = (0, Lt.useRef)(!1), rt = Ht((() => {
+        pt(Ot.current)
+      })), ft = tt => {
+        Ot.current = tt, et(tt), rt.submit()
+      };
+      (0, Lt.useEffect)((() => {
+        !rt.busy && Gt && et(!1)
+      }), [rt.busy, Gt]);
+      const Kt = rt.busy ? Gt ? "signIn" : "done" : null,
+        it = tt => ({
+          loading: Kt === tt,
+          disabled: !rt.ready || null !== Kt && Kt !== tt
+        }),
+        qt = rt.ready && !rt.busy ? () => {
+          ft(!1)
+        } : null,
+        ot = function() {
+          const tt = "one_screen_signin" === Pt.c.onboarding_popup_v1 && (0, gt.isMobileApp)(),
+            [pt, ht] = (0, Lt.useState)(!1),
+            Rt = (0, It.d)();
+          (0, Lt.useEffect)((() => {
+            tt && (0, Ft.h)().then((tt => {
+              Rt.current && ht(tt)
+            }))
+          }), [tt, Rt]);
+          const {
+            userContext: At,
+            isUserContextUpdating: bt
+          } = (0, Qt.d)(), [Ut, Gt] = (0, Lt.useState)(!bt);
+          (0, Lt.useEffect)((() => {
+            bt || Gt(!0)
+          }), [bt]);
+          const et = tt && pt && Ut && !At.isLoggedIn(),
+            kt = (0, Lt.useRef)(!1);
+          return (0, Lt.useEffect)((() => {
+            et && !kt.current && (kt.current = !0, (0, Tt.s)())
+          }), [et]), et
+        }(),
+        Yt = () => {
+          ft(!0)
+        };
+      (0, Lt.useEffect)((() => (ht.press = qt, () => {
+        ht.press = null
+      })));
+      const [Dt, Ct] = (0, Lt.useState)(!1), jt = function(tt) {
+        const [pt, ht] = (0, Lt.useState)(!1);
+        return (0, Lt.useLayoutEffect)((() => {
+          if (tt) return (0, Ut.b)((tt => {
+            let {
+              height: pt
+            } = tt;
+            ht(ct(pt))
+          }))
+        }), [tt]), tt && pt
+      }(rt.hadFocus), lt = (0, Lt.useRef)(null);
+      (0, Lt.useLayoutEffect)((() => {
+        jt && lt.current && (lt.current.scrollTop = 0)
+      }), [jt]);
+      const Xt = (0, mt.m)(((tt, pt) => Vt(pt))) || jt,
+        st = () => {
+          Ct(!Dt)
+        };
+      return (0, Lt.useEffect)((() => {
+        (0, Tt.q)()
+      }), []), (0, Bt.jsxs)("div", {
+        className: At()("Onboarding", {
+          OnboardingShort: jt
+        }),
+        children: [(0, Bt.jsx)("div", {
+          className: "OnboardingTitle",
+          children: Rt("homePage:onboardingTitle")
+        }), (0, Bt.jsxs)("div", {
+          className: "OnboardingBody",
+          ref: lt,
+          children: [rt.field, (0, Bt.jsx)(ut, {
+            moreOptions: Dt,
+            onToggleMoreOptions: st,
+            moreOptionsBelowPresets: !Xt
+          })]
+        }), ot && !Xt && (0, Bt.jsx)(vt, {
+          ...it("signIn"),
+          onPress: Yt
+        }), (0, Bt.jsxs)("div", {
+          className: "OnboardingFooter",
+          children: [Xt && (0, Bt.jsx)(Mt, {
+            open: Dt,
+            onToggle: st
+          }), ot && Xt && (0, Bt.jsx)(nt, {
+            ...it("signIn"),
+            onPress: Yt,
+            withIcon: !0
+          }), (0, Bt.jsx)(kt.m, {
+            className: "OnboardingPrimaryButton",
+            padDefaultFocus: !0,
+            ...it("done"),
+            onClick: () => {
+              ft(!1)
+            },
+            children: Rt("homePage:onboardingDone")
+          })]
+        })]
+      })
+    }
+  },
+  37536: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt
+    });
+    var Lt = ht(2391),
+      Rt = ht(1823);
+    const At = new class {
+      constructor() {
+        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
+      }
+      save(tt, pt) {
+        tt !== this.userContext && this.sendHeld(), this.userContext = tt;
+        for (const [Lt, Rt] of pt) this.pending.set(Lt, Rt);
+        if (null !== this.timer) return;
+        const ht = this.lastSentAt + 1100 - Date.now();
+        ht <= 0 ? this.send(tt) : (this.timer = setTimeout((() => {
+          this.sendHeld()
+        }), ht), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+          "hidden" === document.visibilityState && this.sendHeld()
+        }))))
+      }
+      sendHeld() {
+        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
+      }
+      send(tt) {
+        const pt = Array.from(this.pending, (tt => {
+          let [pt, ht] = tt;
+          return {
+            HL: pt,
+            VL: ht
+          }
+        }));
+        this.pending.clear(), this.lastSentAt = Date.now(), Rt.d.updateCosmetics(tt, pt).catch((tt => {
+          console.error("Failed to update cosmetics", tt)
+        }))
+      }
+    };
+
+    function bt(tt, pt) {
+      for (const [ht, Lt] of pt) tt.setPlayerCosmetics(ht, Lt);
+      if (null === Lt.gameBridge.latest("connectedGame").websocketUrl) At.save(tt, pt);
+      else
+        for (const [ht, Rt] of pt) Lt.gameBridge.send("updateMyCosmetic", {
+          HL: ht,
+          VL: Rt
+        })
+    }
+  },
+  37277: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => qt,
+      d: () => et,
+      e: () => ft,
+      f: () => rt
+    });
+    var Lt = ht(707),
+      Rt = ht(1479),
+      At = ht(1429),
+      bt = ht(1348),
+      Ut = ht(2165);
+    const Gt = {
+      offline: "homePage:onboardingNameNoAccount",
+      outdated: "general:updatedReloading",
+      busy: "homePage:changeNameTooFast",
+      server: "homePage:changeNameFailed"
+    };
+
+    function et(tt) {
+      return Gt[tt]
+    }
+
+    function kt(tt) {
+      return (0, Ut.d)(tt) ? "outdated" : tt instanceof Lt.b ? 429 === tt.httpCode ? "busy" : "server" : "offline"
+    }
+
+    function mt(tt, pt, ht) {
+      return (0, bt.postJsonWithMetricsCookiesAndJsonResponse)(`${At.clientSideServerUrls.indexUrl}${pt}`, ht, {
+        retries: 3
+      }, tt.getMetricsCookies()).catch((tt => (console.error("Bad response from the server when trying to change name:", pt, tt), {
+        outcome: "failed",
+        failure: kt(tt)
+      })))
+    }
+
+    function Tt(tt) {
+      return "outcome" in tt && "failed" === tt.outcome
+    }
+
+    function Ot(tt) {
+      return console.error("Error when trying to get with new name from DB", tt), {
+        outcome: "refused",
+        message: tt
+      }
+    }
+    async function rt(tt) {
+      const pt = await mt(tt, "/index/name/random", {});
+      return Tt(pt) ? pt : "err" in pt ? Ot(pt.err) : (tt.setPlayerName(pt.name), {
+        outcome: "changed",
+        name: pt.name
+      })
+    }
+    async function ft(tt, pt) {
+      const ht = await mt(tt, "/index/name/update", {
+        name: pt
+      });
+      return Tt(ht) ? ht : "err" in ht ? Ot(ht.err) : ht.nameExists ? {
+        outcome: "taken"
+      } : (tt.setPlayerName(pt), {
+        outcome: "changed",
+        name: pt
+      })
+    }
+
+    function Kt(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const Lt = 1 === pt ? 1 : 10 ** (pt - 1),
+        At = String(Lt + Math.floor(ht() * (10 ** pt - Lt)));
+      return `${tt.slice(0,Rt.d-pt)}${At}`
+    }
+    const it = [1, 2, 3, 4];
+    async function qt(tt, pt) {
+      const ht = await ft(tt, pt);
+      if ("taken" !== ht.outcome) return ht;
+      for (const Lt of it) {
+        const ht = Kt(pt, Lt),
+          Rt = await ft(tt, ht);
+        if ("taken" !== Rt.outcome) return Rt
+      }
+      return {
+        outcome: "taken"
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

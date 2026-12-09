@@ -1,3010 +1,1176 @@
 export const id = 191;
 export const ids = [191];
 export const modules = {
-  37120: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Ke
-    });
-    var le = je(1315),
-      Me = je.n(le),
-      ae = je(1815),
-      Re = je(1813),
-      ne = je(2540),
-      Ye = je(2320),
-      re = je(1515);
-
-    function oe(ee) {
-      return Array.isArray(ee) ? ee.map((ee => "object" === typeof ee && "style" in ee && ee.style ? {
-        ...ee,
-        style: {
-          ...ee.style,
-          colour: void 0,
-          color: void 0
-        }
-      } : ee)) : ee
+  11446: (tt, pt, ht) => {
+    function Lt(tt, pt) {
+      return 0 === tt.length ? 0 : tt[Math.min(tt.length - 1, Math.floor(pt * tt.length))]
     }
 
-    function Ke(ee) {
-      var Qe, je;
-      let {
-        title: le,
-        buttonText: Ke,
-        onClick: ie,
-        analyticsClick: Ae,
-        touchPressOn: we,
-        compact: fe = !1
-      } = ee;
-      return (0, re.jsxs)("div", {
-        className: Me()("ShopHyperOffer", {
-          Compact: fe
-        }),
-        "data-pad-focusable": !0,
-        ...(0, ae.getAnalyticsClickAttributes)(Ae),
-        ...we ? (0, Re.g)(ie, we) : {
-          onClick: ie
-        },
-        children: [(0, re.jsx)(ne.c, {
-          className: "ShopHyperOfferLogo"
-        }), (0, re.jsx)("div", {
-          className: "ShopHyperOfferTitle",
-          children: (0, re.jsx)(Ye.e, {
-            text: null !== (Qe = oe(le)) && void 0 !== Qe ? Qe : ""
-          })
-        }), !fe && void 0 !== Ke && (0, re.jsx)("div", {
-          className: "ShopHyperOfferButton",
-          children: (0, re.jsx)(Ye.e, {
-            text: null !== (je = oe(Ke)) && void 0 !== je ? je : ""
-          })
-        })]
-      })
+    function Rt(tt) {
+      return tt.toFixed(1)
     }
+    ht.d(pt, {
+      c: () => Rt,
+      e: () => Lt
+    })
   },
-  11178: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Ye
+  45909: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Kt,
+      c: () => Tt,
+      g: () => rt,
+      k: () => Ot,
+      o: () => ft
     });
-    var le = je(20),
-      Me = je(2716),
-      ae = je(1638),
-      Re = je(1704),
-      ne = je(5799);
-    const Ye = async () => {
-      if ((0, Re.k)()) {
-        if (!0 !== await ae.NotificationProvider.showPromptPopup({
-            title: "controller:menusLeaveGameTitle",
-            confirmText: "controller:menusLeaveGameLeave",
-            cancelText: "controller:menusLeaveGameStay",
-            destructive: !0
-          }).getResult() || "inGame" !== le.d.get("gameState")) return
+    var Lt = ht(417),
+      Rt = ht(2945),
+      At = ht(131),
+      bt = ht(41223),
+      Ut = ht(41448),
+      Gt = ht(41301),
+      et = ht(41707);
+    class kt {
+      constructor(tt, pt) {
+        this.pose = tt, this.nodes = void 0, this.nodes = tt.boneNames.map((tt => pt.get(tt)))
       }
-      const ee = await (0, ne.c)();
-      "stay" !== ee && "inGame" === le.d.get("gameState") && ("save" === ee && (0, ne.f)(), (0, Me.f)())
+      get lengthSeconds() {
+        return this.pose.clip.lengthSeconds
+      }
+      write(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.pose.pose(tt, pt), (0, et.s)(this.pose, this.nodes)
+      }
     }
-  },
-  43316: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Me
-    });
-    const le = 1e3;
 
-    function Me(ee, Qe) {
-      const je = performance.now() + ee;
-      return 0 !== Qe && Math.abs(je - Qe) < le ? Qe : je
+    function mt(tt) {
+      tt.unfreezeWorldMatrix();
+      for (const pt of tt.getChildren()) mt(pt)
     }
-  },
-  43309: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ae,
-      e: () => Re
-    });
-    var le = je(28),
-      Me = je(1709);
-    class ae {
-      constructor(ee, Qe) {
-        this.sliceEvent = ee, this.slices = Qe, this.seq = 0
-      }
-      get(ee) {
-        return this.slices[ee]
-      }
-      set(ee, Qe) {
-        this.slices[ee] = Qe, le.i.iK(this.sliceEvent(ee), Qe, !0)
-      }
-      entry(ee) {
-        return {
-          seq: ++this.seq,
-          at: performance.now(),
-          wire: ee
+    async function Tt(tt, pt, ht, Lt) {
+      let {
+        keepTransforms: Rt,
+        backFaceCulling: At
+      } = Lt;
+      const bt = await (0, Gt.i)(pt, tt),
+        Ut = (0, Gt.f)(null !== ht && void 0 !== ht ? ht : pt, tt, void 0, At);
+      (0, Gt.k)(bt, Ut, {
+        keepTransforms: Rt,
+        backFaceCulling: At,
+        onProcessedMesh: pt => {
+          tt.LUt(pt, !1), pt.isVisible = !1
         }
+      });
+      for (const Gt of bt.rootNodes) mt(Gt);
+      return bt
+    }
+
+    function Ot(tt, pt) {
+      for (const ht of [tt, ...tt.getChildMeshes()]) "isVisible" in ht && (ht.isVisible = pt)
+    }
+
+    function rt(tt) {
+      const pt = new Map;
+      for (const ht of tt.getNodes()) pt.set(ht.name, ht);
+      return pt
+    }
+
+    function ft(tt, pt, ht, Lt) {
+      Ot(tt, !0), (0, Gt.s)(tt, pt.overlayColour), ht.attachTransformNode(tt, Lt, ht.getNamedNode(Lt, pt.destNode))
+    }
+    class Kt {
+      constructor(tt, pt, ht) {
+        this.bK = tt, this.thinInstMgr = pt, this.dJ = ht, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
       }
-    }
-
-    function Re(ee, Qe) {
-      return (0, Me.d)(ee.sliceEvent(Qe), (() => ee.get(Qe)))
-    }
-  },
-  43281: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      default: () => dQ
-    });
-    var le = je(69);
-    const Me = "bedwarsLobby";
-    var ae = je(3916),
-      Re = je(41897),
-      ne = je(43285),
-      Ye = je(1315),
-      re = je.n(Ye),
-      oe = je(439),
-      Ke = je(430),
-      ie = je(706),
-      Ae = je(20),
-      we = je(11178),
-      fe = je(2434),
-      Ne = je(1676),
-      Pe = je(2320),
-      me = je(1768),
-      pe = je(1412),
-      ce = je(43301),
-      ve = je(43307),
-      Se = je(2516),
-      he = je(40467),
-      Ge = je(43309),
-      Fe = je(37161),
-      ge = je(1515);
-    const te = "bedwarsOverlays:",
-      Be = {
-        void: `${te}diedVoid`,
-        fall: `${te}diedFall`,
-        mob: `${te}diedMob`,
-        other: "respawnPage:youDied"
-      };
-
-    function ze(ee, Qe) {
-      return ee(Be["player" === Qe ? "other" : Qe])
-    }
-
-    function Le(ee, Qe) {
-      const [, je, le, Me, ae] = Qe;
-      return "spectated" === je ? "" === Me ? ee(`${te}matchOver`) : ee(`${te}teamWins`, {
-        team: (0, Fe.o)(ee, Me)
-      }) : "win" === je ? ee(`${te}victory`) : 0 === le || ae.length <= 2 ? ee(`${te}defeat`) : ee(`${te}placeTitle`, {
-        place: String(le)
-      })
-    }
-
-    function Te(ee) {
-      var Qe;
-      const je = null === (Qe = (0, Ge.e)(ee, "hud").wire) || void 0 === Qe ? void 0 : Qe[0],
-        {
-          wire: le,
-          lobbyAt: Me
-        } = (0, Ge.e)(ee, "roundEnd"),
-        ae = (0, he.h)(Me) > 0;
-      return "ended" === je && "roundEnd" === le[0] && "spectated" !== le[1] && ae ? le : null
-    }
-
-    function Ue(ee) {
-      let {
-        result: Qe
-      } = ee;
-      const {
-        t: je
-      } = (0, pe.F)(), le = Qe[3];
-      return (0, ge.jsxs)("div", {
-        className: re()("BedwarsResultHeading", {
-          Won: "win" === Qe[1]
-        }),
-        children: [(0, ge.jsx)("div", {
-          className: "BedwarsResultHeadingTitle FullyFancyText",
-          children: Le(je, Qe)
-        }), "" !== le && (0, ge.jsx)("div", {
-          className: "BedwarsResultHeadingWinner SmallTextBold",
-          style: (0, Fe.r)(le),
-          children: je(`${te}teamWins`, {
-            team: (0, Fe.o)(je, le)
-          })
-        })]
-      })
-    }
-
-    function qe(ee) {
-      let {
-        team: Qe,
-        gone: je = !1
-      } = ee;
-      return (0, ge.jsx)("span", {
-        className: re()("BedwarsBedIcon", {
-          Gone: je
-        }),
-        children: (0, ge.jsx)(Se.c, {
-          itemName: (0, Fe.i)(Qe),
-          amount: 0
-        })
-      })
-    }
-
-    function Je(ee) {
-      var Qe;
-      let {
-        store: je,
-        variation: le
-      } = ee;
-      const {
-        t: Me
-      } = (0, pe.F)(), Re = (0, Ge.e)(je, "leaderboard"), ne = (0, Ge.e)(je, "spectators"), Ye = (0, ve.q)(), [, Ke = "", ie = "", fe = "", , Pe = []] = null !== (Qe = (0, Ge.e)(je, "hud").wire) && void 0 !== Qe ? Qe : [], Se = Pe.filter((ee => ee[3] > 0)), he = (0, Fe.I)(Se, fe);
-      return (0, ge.jsx)(ce.j, {
-        titleId: "bedwarsBoardTitle",
-        title: Me(`${te}mode_${null!==le&&void 0!==le?le:"4v4v4v4"}`),
-        className: re()("BedwarsBoard", {
-          BedwarsBoardCols3: Ce(Pe.length)
-        }),
-        leading: (0, ge.jsxs)(me.T, {
-          className: "BedwarsBoardLeave",
-          onClick: () => {
-            (0, we.c)()
-          },
-          children: [(0, ge.jsx)(Ne.e, {
-            name: "arrow-left"
-          }), " ", Me(`${te}leave`)]
-        }),
-        meta: (0, ge.jsxs)(ge.Fragment, {
-          children: [Ke && (0, ge.jsx)("span", {
-            children: Ke
-          }), ie && (0, ge.jsx)("span", {
-            className: "BedwarsBoardMutation",
-            children: ie
-          })]
-        }),
-        footer: (0, ge.jsxs)(ge.Fragment, {
-          children: [(0, ge.jsx)("span", {
-            className: "BedwarsBoardWatching",
-            children: ne.length > 0 && (0, ge.jsxs)(ge.Fragment, {
-              children: [(0, ge.jsx)(Ne.e, {
-                name: "eye"
-              }), " ", Me(`${te}watching`, {
-                count: ne.length
-              }), " ", (0, ge.jsx)("span", {
-                className: "BedwarsBoardWatchingNames",
-                children: ne.map(Ye).join(", ")
-              })]
-            })
-          }), (0, ge.jsx)(me.i, {
-            onClick: () => {
-              (0, ae.r)(), Ae.d.set({
-                openEverythingMenuName: oe.r.LOBBY_LEADERBOARD
-              })
-            },
-            children: Me(`${te}lobbyAndPlayers`)
-          })]
-        }),
-        children: he.map((ee => (0, ge.jsx)(We, {
-          team: ee,
-          mine: ee[0] === fe,
-          rows: Re.filter((Qe => Qe[2] === ee[0]))
-        }, ee[0])))
-      })
-    }
-
-    function We(ee) {
-      let {
-        team: [Qe, je, le, , Me],
-        mine: ae,
-        rows: Re
-      } = ee;
-      const {
-        t: ne
-      } = (0, pe.F)(), Ye = (0, ve.q)(), oe = (0, ve.l)(), Ke = (0, fe.m)("lobbyLeaderboardRows"), ie = (0, fe.m)("players"), Ae = [{
-        key: "name",
-        header: (0, ge.jsxs)("span", {
-          className: "MatchBoardTeam",
-          children: [(0, ge.jsxs)("span", {
-            className: "BedwarsBoardTeamName",
-            children: [(0, ge.jsx)(qe, {
-              team: Qe,
-              gone: "gone" === je
-            }), (0, Fe.o)(ne, Qe), ae && (0, ge.jsxs)("span", {
-              className: "MatchBoardYou",
-              children: [" \xb7 ", ne(`${te}you`)]
-            })]
-          }), (0, ge.jsxs)("span", {
-            className: "BedwarsBoardBed",
-            children: ["gone" !== je && (0, ge.jsxs)(ge.Fragment, {
-              children: [(0, ge.jsx)(Ne.e, {
-                name: "check"
-              }), " ", ne(`${te}bed`)]
-            }), "gone" === je && !Me && ne(`${te}alive`, {
-              players: String(le)
-            }), "gone" === je && Me && ne(`${te}out`)]
-          })]
-        })
-      }, {
-        key: "kills",
-        header: (0, ge.jsx)("abbr", {
-          title: ne(`${te}kills`),
-          children: ne(`${te}killsShort`)
-        })
-      }, {
-        key: "finalKills",
-        header: (0, ge.jsx)("abbr", {
-          title: ne(`${te}finalKills`),
-          children: ne(`${te}finalKillsShort`)
-        })
-      }, {
-        key: "beds",
-        header: (0, ge.jsx)("abbr", {
-          title: ne(`${te}bedsBroken`),
-          children: ne(`${te}bedsShort`)
-        })
-      }];
-      return (0, ge.jsx)(ce.f, {
-        className: re()("BedwarsBoardCard", {
-          Mine: ae
-        }),
-        columns: Ae,
-        teamStyle: (0, Fe.r)(Qe),
-        rows: Re,
-        getRowKey: ee => ee[0],
-        renderRow: ee => {
-          let [Qe, je, , le, Me, ae, Re] = ee;
-          return (0, ge.jsx)(ce.b, {
-            playerId: Qe,
-            name: ye(ie.byId[Qe], Ye(je)),
-            mine: Qe === oe,
-            dead: "alive" !== Re,
-            note: Ie(Ke[Qe]),
-            values: [le, Me, ae]
-          })
-        }
-      })
-    }
-
-    function Ce(ee) {
-      return 3 === ee || 5 === ee || 6 === ee
-    }
-
-    function ye(ee, Qe) {
-      var je;
-      if ((null === ee || void 0 === ee ? void 0 : ee.name) !== Qe) return Qe;
-      const le = null === (je = ee.cosmetics) || void 0 === je ? void 0 : je.nameColour;
-      return (0, ge.jsx)(Pe.e, {
-        text: (0, Ke.w)(ee.ranks, Qe, le === ie.b ? void 0 : le)
-      })
-    }
-
-    function Ie(ee) {
-      var Qe, je;
-      const le = null === ee || void 0 === ee || null === (Qe = ee.values) || void 0 === Qe ? void 0 : Qe.rank,
-        Me = null === ee || void 0 === ee || null === (je = ee.values) || void 0 === je ? void 0 : je.mmrDisplay;
-      return void 0 === le || void 0 === Me ? null : (0, ge.jsxs)(ge.Fragment, {
-        children: [(0, ge.jsx)(Pe.e, {
-          text: le
-        }), " \xb7 ", (0, ge.jsx)(Pe.e, {
-          text: Me
-        })]
-      })
-    }
-    var He = je(43316);
-    const se = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
-
-    function be(ee) {
-      return `bedwars:${ee}`
-    }
-    class de extends Ge.d {
-      constructor() {
-        super(be, {
-          hud: {
-            wire: null,
-            scheduleAt: [],
-            shrinkAt: 0
-          },
-          lobby: {
-            wire: ["none"],
-            startsAt: 0
-          },
-          roundEnd: {
-            wire: ["none"],
-            lobbyAt: 0
-          },
-          leaderboard: [],
-          spectators: [],
-          finalKills: [],
-          bedDestroyed: null,
-          teamEliminated: null,
-          eliminations: [],
-          upgrade: null,
-          alarm: null,
-          death: null
-        })
-      }
-      WK(ee, Qe) {
-        switch (ee) {
-          case "bedwarsHud":
-            return this.receiveHud(Qe), !0;
-          case Me: {
-            const ee = Qe;
-            return this.set("lobby", {
-              wire: ee,
-              startsAt: "lobby" === ee[0] ? (0, He.c)(ee[2], this.get("lobby").startsAt) : 0
-            }), !0
-          }
-          case "bedwarsRoundEnd": {
-            const ee = Qe;
-            return this.set("roundEnd", {
-              wire: ee,
-              lobbyAt: "roundEnd" === ee[0] ? performance.now() + ee[9] : 0
-            }), !0
-          }
-          case "bedwarsLeaderboard": {
-            const [ee, je] = Qe;
-            return this.set("leaderboard", ee), this.set("spectators", je), !0
-          }
-          case "bedwarsEvent":
-            return this.receiveEvent(Qe), !0;
-          default:
-            return !1
-        }
-      }
-      receiveHud(ee) {
-        var Qe;
-        const je = this.get("hud"),
-          le = (null === (Qe = je.wire) || void 0 === Qe ? void 0 : Qe[0]) === ee[0];
-        if (je.wire && !le && "lobby" === ee[0]) {
-          for (const ee of se) this.set(ee, null);
-          this.set("eliminations", [])
-        }
-        const Me = new Map(le && je.wire ? je.wire[6].map(((ee, Qe) => {
-            let [le] = ee;
-            return [le, je.scheduleAt[Qe]]
-          })) : []),
-          [ae, Re] = ee[7];
-        this.set("hud", {
-          wire: ee,
-          scheduleAt: ee[6].map((ee => {
-            var Qe;
-            let [je, le] = ee;
-            return (0, He.c)(le, null !== (Qe = Me.get(je)) && void 0 !== Qe ? Qe : 0)
-          })),
-          shrinkAt: "scheduled" === ae ? (0, He.c)(Re, je.shrinkAt) : 0
-        })
-      }
-      receiveEvent(ee) {
-        switch (ee[0]) {
-          case "finalKill":
-            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(ee)]);
-            break;
-          case "bedDestroyed":
-            this.set("bedDestroyed", this.entry(ee));
-            break;
-          case "teamEliminated": {
-            const Qe = this.entry(ee);
-            this.set("teamEliminated", Qe), this.set("eliminations", [...this.get("eliminations"), Qe]);
-            break
-          }
-          case "upgrade":
-            this.set("upgrade", this.entry(ee));
-            break;
-          case "alarm":
-            this.set("alarm", this.entry(ee));
-            break;
-          case "death":
-            this.set("death", this.entry(ee))
-        }
-      }
-    }
-    var ke = je(43325),
-      Oe = je(43327),
-      Xe = je(43329);
-
-    function xe(ee) {
-      let {
-        store: Qe,
-        votes: je
-      } = ee;
-      const le = (0, Ge.e)(Qe, "lobby");
-      if ("lobby" !== le.wire[0]) return null;
-      const Me = le.wire;
-      return (0, ge.jsx)(ke.c, {
-        status: (0, ge.jsx)(Ee, {
-          wire: Me,
-          startsAt: le.startsAt
-        }),
-        cards: Me[7].length > 0 && (0, ge.jsx)(Xe.b, {
-          maps: Me[7],
-          myVoteWeight: Me[8],
-          mapAdd: Me[9],
-          votes: je,
-          imageDir: "bedwars",
-          className: "BedwarsVoteStrip",
-          mutationLabel: ee => "" === ee ? null : ee
-        })
-      })
-    }
-    const Ee = (0, le.memo)((function(ee) {
-      let {
-        wire: Qe,
-        startsAt: je
-      } = ee;
-      const [, le, , Me, ae, Re, ne] = Qe, {
-        t: Ye
-      } = (0, pe.F)();
-      return (0, ge.jsxs)(Oe.l, {
-        waiting: "waiting" === le,
-        startsAt: je,
-        children: [Re.length > 0 && (0, ge.jsxs)("span", {
-          className: "BedwarsLobbyTeams",
-          children: [(0, ge.jsx)("span", {
-            className: "BedwarsLobbyPads",
-            children: Re.map((ee => {
-              let [Qe, je, le] = ee;
-              return (0, ge.jsx)(Oe.e, {
-                className: "BedwarsLobbyPad",
-                label: ne === Qe ? (0, Fe.o)(Ye, Qe) : void 0,
-                title: (0, Fe.o)(Ye, Qe),
-                count: je,
-                cap: le,
-                mine: ne === Qe,
-                style: (0, Fe.r)(Qe)
-              }, Qe)
-            }))
-          }), (0, ge.jsx)(Oe.n, {
-            onPad: "" !== ne
-          })]
-        }), 0 === Re.length && (0, ge.jsx)(Oe.i, {
-          count: Me,
-          max: ae
-        })]
-      })
-    }));
-    var Ve = je(1765),
-      ue = je(40248),
-      Ze = je(37294),
-      De = je(43338),
-      eQ = je(43343);
-
-    function QQ(ee) {
-      let {
-        moments: Qe
-      } = ee;
-      const {
-        t: je
-      } = (0, pe.F)(), {
-        isTouchScreen: le
-      } = (0, Ae.n)(["isTouchScreen"]), {
-        bedLost: Me,
-        stamp: ae
-      } = Qe;
-      return (0, ge.jsxs)(ge.Fragment, {
-        children: [null !== Me && (0, ge.jsx)("div", {
-          className: "BedwarsBedLostEdge"
-        }, Me), null !== ae && (0, ge.jsx)(eQ.b, {
-          place: le ? "BelowCrosshair" : "OverHotbar",
-          children: (0, ge.jsxs)("div", {
-            className: "BedwarsFinalKillStamp",
-            children: [(0, ge.jsxs)("b", {
-              className: "SmallTextBold",
-              children: [(0, ge.jsx)(Ne.e, {
-                name: "skull"
-              }), je(`${Fe.e}finalKill`)]
-            }), (0, ge.jsx)("span", {
-              className: "SmallTextBold",
-              children: ae.victimName
-            })]
-          }, ae.id)
-        })]
-      })
-    }
-
-    function jQ(ee) {
-      let {
-        myTeam: Qe
-      } = ee;
-      const {
-        t: je
-      } = (0, pe.F)();
-      return (0, ge.jsxs)("div", {
-        className: "BedwarsBedLostBanner",
-        children: [(0, ge.jsxs)("div", {
-          className: "BedwarsBedLostTitle FullyFancyText",
-          children: [(0, ge.jsx)("span", {
-            className: "BedwarsBedLostItem",
-            children: (0, ge.jsx)(Se.c, {
-              itemName: (0, Fe.i)(Qe),
-              amount: 0
-            })
-          }), je(`${Fe.e}yourBedDestroyed`)]
-        }), (0, ge.jsx)("div", {
-          className: "BedwarsBedLostSub SmallTextBold",
-          children: je(`${Fe.e}noMoreRespawns`)
-        })]
-      })
-    }
-
-    function lQ(ee) {
-      let {
-        hud: Qe,
-        wire: je,
-        moments: Me
-      } = ee;
-      const [ae, Re] = (0, le.useState)(null), [ne, Ye] = (0, le.useState)(null), {
-        top: re
-      } = (0, Ze.q)(ne, ae);
-      (0, De.e)(ne, re);
-      const [, , , oe, , Ke, ie, Ae] = je, we = "scheduled" === Ae[0] && (0 === ie.length || Qe.shrinkAt < Qe.scheduleAt[0]);
-      return (0, ge.jsxs)("div", {
-        ref: Re,
-        className: "BedwarsTopHud",
-        style: null === re ? void 0 : {
-          top: re
-        },
-        children: [(0, ge.jsxs)("div", {
-          ref: Ye,
-          className: "BedwarsTopStatus",
-          children: [(0, ge.jsx)("div", {
-            className: "BedwarsTeamStrip",
-            children: (0, Fe.I)(Ke, oe).map((ee => (0, ge.jsx)(MQ, {
-              team: ee,
-              mine: ee[0] === oe,
-              flashing: Me.flashes.has(ee[0])
-            }, ee[0])))
-          }), (0, ge.jsxs)("div", {
-            className: "BedwarsPhaseRow",
-            children: [ie.length > 0 && !we && (0, ge.jsx)(aQ, {
-              phase: ie[0][0],
-              endsAt: Qe.scheduleAt[0]
-            }), "collapsing" === Ae[0] && (0, ge.jsx)(RQ, {
-              endsAt: 0
-            }), we && (0, ge.jsx)(RQ, {
-              endsAt: Qe.shrinkAt
-            })]
-          })]
-        }), null !== Me.bedLost && (0, ge.jsx)(jQ, {
-          myTeam: oe
-        }, Me.bedLost), null !== Me.toast && (0, ge.jsx)(nQ, {
-          toast: Me.toast
-        }, Me.toast.id)]
-      })
-    }
-
-    function MQ(ee) {
-      let {
-        team: Qe,
-        mine: je,
-        flashing: le
-      } = ee;
-      const {
-        t: Me
-      } = (0, pe.F)(), {
-        isTouchScreen: ae
-      } = (0, Ae.n)(["isTouchScreen"]), [Re, ne, Ye, oe, Ke] = Qe, ie = "gone" !== ne;
-      return (0, ge.jsxs)("div", {
-        className: re()("BedwarsTeamChip", {
-          Mine: je,
-          Out: Ke,
-          NoBed: !ie && !Ke,
-          Flash: le
-        }),
-        style: (0, Fe.r)(Re),
-        children: [Ke && (0, ge.jsx)(Ne.e, {
-          name: "xmark",
-          className: "BedwarsTeamChipX"
-        }), !Ke && ie && (0, ge.jsx)("span", {
-          className: "BedwarsTeamChipBed",
-          children: (0, ge.jsx)(Se.c, {
-            itemName: (0, Fe.i)(Re),
-            amount: 0
-          })
-        }), !Ke && !ie && (0, ge.jsx)("span", {
-          className: "BedwarsTeamChipCount",
-          children: Ye
-        }), !Ke && oe > 1 && (0, ge.jsx)("span", {
-          className: "BedwarsTeamChipPips",
-          children: Array.from({
-            length: oe
-          }, ((ee, Qe) => (0, ge.jsx)("i", {
-            className: re()({
-              On: Qe < Ye
-            })
-          }, Qe)))
-        }), je && !ae && (0, ge.jsx)("span", {
-          className: "BedwarsYouTag",
-          children: Me(`${Fe.e}you`)
-        })]
-      })
-    }
-
-    function aQ(ee) {
-      let {
-        phase: Qe,
-        endsAt: je
-      } = ee;
-      const {
-        t: le
-      } = (0, pe.F)(), Me = (0, he.h)(je), ae = (0, Fe.C)(Qe);
-      return (0, ge.jsxs)("div", {
-        className: re()("BedwarsPhaseChip SmallTextBold", {
-          Red: "bedsGone" === Qe,
-          Pulse: Me <= 10
-        }),
-        children: [null !== ae && (0, ge.jsx)("span", {
-          className: "BedwarsPhaseItem",
-          children: (0, ge.jsx)(Se.c, {
-            itemName: ae,
-            amount: 0
-          })
-        }), null === ae && (0, ge.jsx)(Ne.e, {
-          name: "shield-halved",
-          className: "BedwarsPhaseIcon"
-        }), (0, ge.jsx)("span", {
-          children: (0, Fe.l)(le, Qe)
-        }), (0, ge.jsx)("b", {
-          children: (0, he.d)(Me)
-        })]
-      })
-    }
-
-    function RQ(ee) {
-      let {
-        endsAt: Qe
-      } = ee;
-      const {
-        t: je
-      } = (0, pe.F)(), le = (0, he.h)(Qe);
-      return (0, ge.jsxs)("div", {
-        className: re()("BedwarsPhaseChip Red SmallTextBold", {
-          Pulse: 0 !== Qe && le <= 10
-        }),
-        children: [(0, ge.jsx)(Ne.e, {
-          name: "triangle-exclamation",
-          className: "BedwarsPhaseIcon"
-        }), (0, ge.jsx)("span", {
-          children: je(0 === Qe ? `${Fe.e}arenaCollapsing` : `${Fe.e}arenaCollapse`)
-        }), 0 !== Qe && (0, ge.jsx)("b", {
-          children: (0, he.d)(le)
-        })]
-      })
-    }
-
-    function nQ(ee) {
-      let {
-        toast: Qe
-      } = ee;
-      const {
-        accent: je,
-        iconItem: le,
-        icon: Me = "arrow-up",
-        title: ae,
-        sub: Re
-      } = Qe, ne = "team" in je ? je.team : null;
-      return (0, ge.jsxs)("div", {
-        className: re()("BedwarsToast SmallTextBold", "tone" in je ? je.tone : "Team"),
-        style: null === ne ? void 0 : (0, Fe.r)(ne),
-        children: [null !== le && (0, ge.jsx)("span", {
-          className: "BedwarsToastItem",
-          children: (0, ge.jsx)(Se.c, {
-            itemName: le,
-            amount: 0
-          })
-        }), null === le && (0, ge.jsx)(Ne.e, {
-          name: Me,
-          className: "BedwarsToastIcon"
-        }), (0, ge.jsx)("span", {
-          className: "BedwarsToastTitle",
-          children: ae
-        }), "" !== Re && (0, ge.jsx)("span", {
-          className: "BedwarsToastSub",
-          children: Re
-        })]
-      })
-    }
-    var YQ = je(3888),
-      rQ = je(40440),
-      oQ = je(43352);
-    const KQ = "BedwarsWalletAboveBars";
-    let iQ = 1;
-
-    function AQ() {
-      const ee = (0, YQ.k)("currencyAmounts");
-      return ee ? (0, ge.jsx)(rQ.e, {
-        placement: "statBars",
-        children: (0, ge.jsx)(wQ, {
-          currencies: ee
-        })
-      }) : null
-    }
-
-    function wQ(ee) {
-      let {
-        currencies: Qe
-      } = ee;
-      const [je, Me] = (0, le.useState)(null), [ae, Re] = (0, le.useState)(null), ne = function(ee, Qe) {
-        const [je, Me] = (0, le.useState)(!1);
-        return (0, le.useLayoutEffect)((() => {
-          const je = null === ee || void 0 === ee ? void 0 : ee.closest(".BottomScreenStatBarList");
-          if (!ee || !Qe || !je) return;
-          const le = () => {
-            const le = je.getBoundingClientRect(),
-              ae = je.querySelector(".BottomScreenStatBarWrapper"),
-              Re = le.left + Qe.getBoundingClientRect().width,
-              ne = ae ? ae.getBoundingClientRect().left - 8 : le.right;
-            Me(ne - Re < ee.scrollWidth)
-          };
-          le();
-          const ae = new ResizeObserver(le);
-          ae.observe(je), ae.observe(ee), ae.observe(Qe);
-          const Re = new MutationObserver(le);
-          return Re.observe(je, {
-            childList: !0
-          }), () => {
-            ae.disconnect(), Re.disconnect()
-          }
-        }), [ee, Qe]), (0, le.useEffect)((() => (document.body.classList.toggle(KQ, je), () => {
-          document.body.classList.remove(KQ)
-        })), [je]), je
-      }(je, ae), Ye = function(ee) {
-        const Qe = (0, fe.i)("inventory", Fe.z),
-          je = (0, le.useRef)(!1);
-        null === Qe ? je.current = !1 : !je.current && (0, Fe.A)(ee, Qe) && (je.current = !0);
-        const Me = je.current ? Qe : null;
-        return (0, le.useMemo)((() => (0, Fe.L)(ee, Me)), [ee, Me])
-      }(Qe), Ke = function(ee) {
-        var Qe, je;
+      loadModel(tt) {
         const {
-          openEverythingMenuName: Me
-        } = (0, Ae.n)(["openEverythingMenuName"]), ae = Me === oe.r.SHOP, [Re, ne] = (0, le.useState)([]), Ye = (0, le.useRef)({}), re = (0, le.useRef)({}), Ke = (0, le.useRef)(0);
-        (0, le.useEffect)((() => {
-          let Qe = !1;
-          for (const le of Fe.c) {
-            const Me = ee[le],
-              Re = Ye.current[le];
-            var je;
-            if (Ye.current[le] = Me, void 0 !== Re && Me > Re && !ae) re.current[le] = (null !== (je = re.current[le]) && void 0 !== je ? je : 0) + Me - Re, Qe = !0
-          }
-          Qe && (window.clearTimeout(Ke.current), Ke.current = window.setTimeout((() => {
-            const ee = performance.now(),
-              Qe = Fe.c.flatMap((Qe => {
-                var je;
-                const le = null !== (je = re.current[Qe]) && void 0 !== je ? je : 0;
-                return le > 0 ? [{
-                  id: iQ++,
-                  currency: Qe,
-                  amount: le,
-                  until: ee + 1200
-                }] : []
+          modelGlb: pt,
+          texture: ht,
+          animation: Lt
+        } = tt, Rt = (0, Gt.h)(pt, ht);
+        return Rt in this.modelCache || (this.modelCache[Rt] = (async () => {
+          try {
+            const Rt = rt(await Tt(this.bK, pt, ht, (0, Ut.g)(tt))),
+              At = void 0 === Lt ? null : (0, et.n)(Lt, (tt => {
+                const pt = Rt.get(tt);
+                return pt ? (0, et.k)(pt) : null
               }));
-            re.current = {}, ne((je => [...je.filter((Qe => {
-              let {
-                until: je
-              } = Qe;
-              return je > ee
-            })), ...Qe]))
-          }), 600))
-        }), [ee, ae]), (0, le.useEffect)((() => () => {
-          window.clearTimeout(Ke.current)
-        }), []);
-        const ie = performance.now(),
-          we = Re.filter((ee => {
-            let {
-              until: Qe
-            } = ee;
-            return Qe > ie
-          }));
-        return (0, oQ.d)(null !== (Qe = null === (je = we[0]) || void 0 === je ? void 0 : je.until) && void 0 !== Qe ? Qe : 0), we
-      }((0, le.useMemo)((() => (0, Fe.L)(Qe, null)), [Qe]));
-      return (0, ge.jsxs)(ge.Fragment, {
-        children: [(0, ge.jsx)("span", {
-          ref: Re,
-          className: "BedwarsWalletReach"
-        }), (0, ge.jsx)("div", {
-          ref: Me,
-          className: re()("BedwarsWallet", {
-            AboveBars: ne
-          }),
-          children: Fe.c.map((ee => {
-            const Qe = Ye[ee];
-            return (0, ge.jsxs)("div", {
-              className: re()("BedwarsWalletChip", {
-                Zero: 0 === Qe
-              }),
-              children: [(0, ge.jsx)("span", {
-                className: "BedwarsWalletIcon",
-                children: (0, ge.jsx)(Se.c, {
-                  itemName: ee,
-                  amount: 0
-                })
-              }), (0, ge.jsx)("span", {
-                className: "BedwarsWalletAmount SmallTextBold",
-                children: Qe
-              }), Ke.filter((Qe => Qe.currency === ee)).map((ee => (0, ge.jsx)("span", {
-                className: "BedwarsWalletFloater SmallTextBold",
-                children: `+${ee.amount}`
-              }, ee.id)))]
-            }, ee)
-          }))
-        })]
-      })
-    }
-    var fQ = je(40516),
-      NQ = je(43359);
-    const PQ = {
-      shown: null,
-      waiting: []
-    };
-    let mQ = 1;
-
-    function pQ(ee) {
-      var Qe, je;
-      const {
-        t: Me
-      } = (0, pe.F)(), ae = (0, ve.q)(), Re = (0, ve.l)(), [ne, Ye] = (0, le.useState)(PQ), re = (0, le.useRef)(0), [, oe] = (0, le.useReducer)((ee => ee + 1), 0), [Ke, ie] = (0, le.useState)(new Map), [Ae, we] = (0, le.useState)(null), [Ne, Pe] = (0, le.useState)(null), me = (0, le.useRef)(null);
-      me.current ??= cQ(ee.get("hud"));
-      const ce = ee => {
-        const Qe = performance.now();
-        Ye((je => function(ee, Qe) {
-          return {
-            ...ee,
-            waiting: [...ee.waiting, Qe].slice(-4)
-          }
-        }(je, {
-          ...ee,
-          id: mQ++,
-          at: Qe
-        })))
-      };
-      (0, fQ.c)((() => {
-        const ee = performance.now(),
-          Qe = re.current <= ee;
-        re.current = ee + 4e3, Qe && oe()
-      }));
-      const Se = ee => {
-          ie((Qe => new Map(Qe).set(ee, performance.now() + 1600)))
-        },
-        he = (0, le.useRef)(null);
-      (0, fe.d)("localPlayerAliveSet", (Qe => {
-        var je;
-        if (!Qe) return void(he.current ??= performance.now());
-        const le = ee.get("death"),
-          Re = he.current;
-        if (he.current = null, null === Re || !le || !(0, NQ.e)(le.at, Re)) return;
-        const [, ne, oe, Ke, ie, Ae, , , we] = le.wire;
-        if (we || "match" !== (null === (je = ee.get("hud").wire) || void 0 === je ? void 0 : je[0])) return;
-        const fe = "player" === ne && "" !== oe,
-          Ne = {
-            id: mQ++,
-            at: performance.now(),
-            accent: fe ? {
-              team: ie
-            } : {
-              tone: "Red"
-            },
-            iconItem: fe && "" !== Ae ? Ae : null,
-            icon: "skull",
-            title: fe ? Me("respawnPage:killedBy", {
-              name: ae(Ke)
-            }) : ze(Me, ne),
-            sub: fe ? Ae : "" === Ke ? "" : Me(`${te}lastHitBy`, {
-              name: ae(Ke)
-            })
-          };
-        re.current = 0, Ye((ee => function(ee, Qe) {
-          return {
-            shown: {
-              toast: Qe,
-              until: Qe.at + 3e3
-            },
-            waiting: ee.waiting
-          }
-        }(ee, Ne)))
-      })), (0, Ve.e)(be("bedDestroyed"), (ee => {
-        if (!ee) return;
-        const [, Qe, je, , le, , Re] = ee.wire;
-        Re ? we({
-          until: performance.now() + 2500,
-          value: ee.seq
-        }) : (Se(Qe), "phase" !== je && ce({
-          accent: {
-            team: Qe
-          },
-          iconItem: (0, Fe.i)(Qe),
-          title: Me(`${Fe.e}bedDestroyed`, {
-            team: (0, Fe.o)(Me, Qe)
-          }),
-          sub: "" === le ? "" : Me(`${Fe.e}byPlayer`, {
-            name: ae(le)
-          })
-        }))
-      })), (0, Ve.e)(be("teamEliminated"), (Qe => {
-        var je;
-        const le = null === (je = ee.get("hud").wire) || void 0 === je ? void 0 : je[3];
-        if (!Qe || Qe.wire[1] === le) return;
-        const ae = Qe.wire[1];
-        Se(ae), ce({
-          accent: {
-            team: ae
-          },
-          iconItem: (0, Fe.i)(ae),
-          title: Me(`${Fe.e}teamEliminated`, {
-            team: (0, Fe.o)(Me, ae)
-          }),
-          sub: ""
-        })
-      })), (0, Ve.e)(be("finalKills"), (ee => {
-        const Qe = ee.at(-1);
-        Qe && Qe.wire[1] === Re && Pe({
-          until: performance.now() + 1800,
-          value: {
-            id: Qe.seq,
-            victimName: ae(Qe.wire[5])
-          }
-        })
-      })), (0, Ve.e)(be("upgrade"), (ee => {
-        if (!ee) return;
-        const [, Qe, je, le, ne] = ee.wire;
-        if (Qe === Re) return;
-        const Ye = (0, Fe.v)(Me, le, ne);
-        ce({
-          accent: {
-            tone: "Cyan"
-          },
-          iconItem: null,
-          title: "" === Qe ? Me(`${Fe.e}upgradeFree`, {
-            upgrade: Ye
-          }) : Me(`${Fe.e}upgradeBought`, {
-            name: ae(je),
-            upgrade: Ye
-          }),
-          sub: ""
-        })
-      })), (0, Ve.e)(be("hud"), (ee => {
-        var Qe;
-        const je = cQ(ee),
-          le = performance.now();
-        if ("match" === (null === (Qe = ee.wire) || void 0 === Qe ? void 0 : Qe[0]))
-          for (const [Re, ne] of null !== (ae = me.current) && void 0 !== ae ? ae : []) {
-            var ae;
-            !je.has(Re) && ne <= le + 2e3 && ce({
-              accent: {
-                tone: "bedsGone" === Re ? "Red" : "Cyan"
-              },
-              iconItem: (0, Fe.C)(Re),
-              title: (0, Fe.l)(Me, Re),
-              sub: Me(`${Fe.e}phaseReached_${Re}`)
-            })
-          }
-        me.current = je
-      }));
-      const Ge = performance.now(),
-        ge = re.current > Ge,
-        {
-          shown: Be
-        } = ne,
-        Le = null !== Be && Be.until > Ge;
-      (0, le.useEffect)((() => {
-        const ee = performance.now();
-        Ye((Qe => function(ee, Qe, je) {
-          const {
-            shown: le,
-            waiting: Me
-          } = ee, ae = null !== le && le.until > Qe;
-          if (je > Qe) return ae ? {
-            shown: null,
-            waiting: Me.length < 4 ? [le.toast, ...Me] : Me
-          } : ee;
-          if (ae) return ee;
-          const Re = Me.filter((ee => {
-            let {
-              at: le
-            } = ee;
-            return Qe - Math.max(le, je) < 15e3
-          }));
-          if (0 === Re.length) return null === le && 0 === Me.length ? ee : PQ;
-          const [ne, ...Ye] = Re;
-          return {
-            shown: {
-              toast: ne,
-              until: Qe + (Ye.length > 0 ? 2e3 : 3e3)
-            },
-            waiting: Ye
-          }
-        }(Qe, ee, re.current)))
-      }), [ne, Le, ge]);
-      const Te = new Map([...Ke].filter((ee => {
-          let [, Qe] = ee;
-          return Qe > Ge
-        }))),
-        Ue = [Le ? Be.until : 0, ...Te.values(), null !== (Qe = null === Ae || void 0 === Ae ? void 0 : Ae.until) && void 0 !== Qe ? Qe : 0, null !== (je = null === Ne || void 0 === Ne ? void 0 : Ne.until) && void 0 !== je ? je : 0, ge && ne.waiting.length > 0 ? re.current : 0].filter((ee => ee > Ge));
-      return (0, oQ.d)(Ue.length > 0 ? Math.min(...Ue) : 0), {
-        toast: Le ? Be.toast : null,
-        flashes: Te,
-        bedLost: Ae && Ae.until > Ge ? Ae.value : null,
-        stamp: Ne && Ne.until > Ge ? Ne.value : null
-      }
-    }
-
-    function cQ(ee) {
-      var Qe, je;
-      return new Map((null !== (Qe = null === (je = ee.wire) || void 0 === je ? void 0 : je[6]) && void 0 !== Qe ? Qe : []).map(((Qe, je) => {
-        let [le] = Qe;
-        return [le, ee.scheduleAt[je]]
-      })))
-    }
-
-    function vQ(ee) {
-      let {
-        store: Qe
-      } = ee;
-      const je = (0, Ge.e)(Qe, "hud"),
-        Me = (0, ve.o)(),
-        ae = pQ(Qe),
-        {
-          t: Re
-        } = (0, pe.F)();
-      ! function(ee, Qe) {
-        (0, le.useEffect)((() => (0, ue.s)({
-          mark: (je, le) => function(ee, Qe, je, le) {
-            const Me = null === Qe.victim.id ? (0, Fe.F)(Qe.withItem) : null;
-            if (null !== Me) return {
-              tag: null,
-              className: "BedwarsBedRow",
-              victimName: le(`${Fe.e}bedRow`, {
-                team: (0, Fe.o)(le, Me)
-              })
-            };
-            const ae = Qe.killer.id !== Qe.victim.id && ee.get("leaderboard").some((ee => {
-              let [je] = ee;
-              return je === Qe.killer.id
-            }));
-            return ee.get("finalKills").some((ee => {
-              let {
-                at: le,
-                wire: Me
-              } = ee;
-              return Me[4] === Qe.victim.id && (!ae || Me[1] === Qe.killer.id) && Math.abs(le - je) < 1e3
-            })) ? {
-              tag: le(`${Fe.e}finalTag`),
-              className: null,
-              victimName: null
-            } : null
-          }(ee, je, le, Qe)
-        })), [ee, Qe]), (0, Ve.e)(be("finalKills"), ue.m)
-      }(Qe, Re);
-      const ne = je.wire;
-      if (!ne || "match" !== ne[0] || Me) return null;
-      const Ye = ne[4];
-      return (0, ge.jsxs)("div", {
-        className: "BedwarsHud",
-        children: [(0, ge.jsx)(lQ, {
-          hud: je,
-          wire: ne,
-          moments: ae
-        }), !Ye && (0, ge.jsxs)(ge.Fragment, {
-          children: [(0, ge.jsx)(AQ, {}), (0, ge.jsx)(QQ, {
-            moments: ae
-          })]
-        })]
-      })
-    }
-    var SQ = je(43362),
-      hQ = je(37287),
-      GQ = je(43366);
-
-    function FQ(ee) {
-      var Qe;
-      let {
-        store: je,
-        state: le
-      } = ee;
-      const {
-        t: Me
-      } = (0, pe.F)(), ae = (0, ve.q)(), Re = (0, NQ.h)((0, Ge.e)(je, "death"), le.alive), ne = (0, Ge.e)(je, "hud").wire, Ye = Te(je);
-      (0, hQ.e)(le.showing);
-      const [, oe = "other", Ke = "", ie = "", Ae = "", we = "", fe = []] = null !== Re && void 0 !== Re ? Re : [], Ne = "player" === oe && "" !== Ke, Pe = null === ne || void 0 === ne || null === (Qe = ne[5].find((ee => {
-        let [Qe] = ee;
-        return Qe === ne[3]
-      }))) || void 0 === Qe ? void 0 : Qe[1], me = Ne && (0, ge.jsxs)(ge.Fragment, {
-        children: [we && (0, ge.jsxs)(ge.Fragment, {
-          children: [(0, ge.jsx)("span", {
-            className: "BedwarsDeathItem",
-            children: (0, ge.jsx)(Se.c, {
-              itemName: we,
-              amount: 0
-            })
-          }), (0, ge.jsx)("span", {
-            children: we
-          }), (0, ge.jsx)("span", {
-            children: "\xb7"
-          })]
-        }), (0, ge.jsx)(qe, {
-          team: Ae
-        }), (0, ge.jsx)("span", {
-          children: (0, Fe.o)(Me, Ae)
-        })]
-      }), ce = !Ne && "" !== ie && Me(`${te}lastHitBy`, {
-        name: ae(ie)
-      });
-      return (0, ge.jsxs)("div", {
-        className: "BedwarsDeathCard MatchDeathCard",
-        style: Ne ? (0, Fe.r)(Ae) : void 0,
-        children: [Ye && (0, ge.jsx)("div", {
-          className: "BedwarsDeathResult",
-          children: (0, ge.jsx)(Ue, {
-            result: Ye
-          })
-        }), (0, ge.jsx)(GQ.b, {
-          killerId: Ne ? Ke : null,
-          eyebrow: Ne && Me(`${te}killedBy`),
-          title: Ne ? ae(ie) : ze(Me, oe),
-          detail: me || ce,
-          state: le
-        }), (0, ge.jsxs)("div", {
-          className: "BedwarsDeathLife",
-          children: [ne && Pe && (0, ge.jsxs)("span", {
-            className: re()("BedwarsDeathChip SmallTextBold", "gone" === Pe ? "Bad" : "Good"),
-            children: [(0, ge.jsx)(qe, {
-              team: ne[3],
-              gone: "gone" === Pe
-            }), Me("gone" === Pe ? `${te}bedGoneLastLife` : `${te}bedSafe`)]
-          }), Re && fe.map((ee => (0, ge.jsx)(gQ, {
-            loss: ee
-          }, ee[0]))), Re && 0 === fe.length && (0, ge.jsx)("span", {
-            className: "BedwarsDeathChip SmallTextBold Dim",
-            children: Me(`${te}nothingLost`)
-          })]
-        }), (0, ge.jsx)("div", {
-          className: "BedwarsDeathStatus FullyFancyText",
-          children: le.status
-        })]
-      })
-    }
-
-    function gQ(ee) {
-      let {
-        loss: [Qe, je, le]
-      } = ee;
-      const {
-        t: Me
-      } = (0, pe.F)();
-      return (0, ge.jsxs)("span", {
-        className: "BedwarsDeathChip SmallTextBold",
-        children: ["" !== le && (0, ge.jsx)("span", {
-          className: "BedwarsDeathItem",
-          children: (0, ge.jsx)(Se.c, {
-            itemName: `${le} ${Qe}`,
-            amount: 0
-          })
-        }), Me(`${te}tool_${Qe}`), ": ", (0, ge.jsx)("s", {
-          children: je
-        }), "" !== le && ` \u2192 ${le}`]
-      })
-    }
-
-    function tQ(ee) {
-      var Qe;
-      let {
-        store: je,
-        actions: le,
-        showing: Me
-      } = ee;
-      const {
-        t: ae
-      } = (0, pe.F)(), Re = (0, Ge.e)(je, "hud").wire, ne = (0, Ge.e)(je, "eliminations"), Ye = (0, Ge.e)(je, "leaderboard"), re = Te(je), oe = (0, ve.l)(), Ke = null !== Re && (null !== re || "match" === Re[0] && Re[4]) && "" !== Re[3];
-      if ((0, hQ.e)(Me && Ke), !Re || !Ke) return (0, ge.jsx)(ge.Fragment, {
-        children: le
-      });
-      const ie = Re[3],
-        Ae = null === (Qe = ne.find((ee => ee.wire[1] === ie))) || void 0 === Qe ? void 0 : Qe.wire,
-        we = Ye.find((ee => ee[0] === oe));
-      return (0, ge.jsxs)("div", {
-        className: "BedwarsEliminated",
-        children: [(0, ge.jsxs)("div", {
-          className: "BedwarsEliminatedCard",
-          children: [re && (0, ge.jsx)(Ue, {
-            result: re
-          }), !re && (0, ge.jsxs)(ge.Fragment, {
-            children: [(0, ge.jsxs)("div", {
-              className: "BedwarsEliminatedTitle FullyFancyText",
-              children: [(0, ge.jsx)(Ne.e, {
-                name: "skull"
-              }), ae(`${te}eliminated`)]
-            }), (0, ge.jsxs)("div", {
-              className: "BedwarsEliminatedPlace FullyFancyText",
-              children: [Ae && (0, ge.jsxs)(ge.Fragment, {
-                children: ["#", Ae[2], " ", (0, ge.jsx)("span", {
-                  children: ae(`${te}ofTeams`, {
-                    teams: String(Ae[3])
-                  })
-                })]
-              }), !Ae && (0, ge.jsx)("span", {
-                children: ae(`${te}teamPlaysOn`)
-              })]
-            })]
-          }), we && (0, ge.jsxs)("div", {
-            className: "BedwarsEliminatedStats",
-            children: [(0, ge.jsx)(ve.h, {
-              value: String(we[4]),
-              label: ae(`${te}finalKills`)
-            }), (0, ge.jsx)(ve.h, {
-              value: String(we[5]),
-              label: ae(`${te}bedsBroken`)
-            }), (0, ge.jsx)(ve.h, {
-              value: String(we[3]),
-              label: ae(`${te}kills`)
-            })]
-          })]
-        }), (0, ge.jsx)("div", {
-          className: "BedwarsEliminatedActions",
-          children: le
-        })]
-      })
-    }
-    var BQ = je(2716),
-      zQ = je(37240),
-      LQ = je(5787),
-      TQ = je(40445),
-      UQ = je(37090),
-      qQ = je(6152),
-      JQ = je(43375);
-
-    function WQ(ee) {
-      var Qe;
-      let {
-        store: je
-      } = ee;
-      const Me = (0, Ge.e)(je, "roundEnd"),
-        [ae, , , Re = ""] = null !== (Qe = (0, Ge.e)(je, "hud").wire) && void 0 !== Qe ? Qe : [],
-        ne = (0, fe.m)("localPlayerAlive"),
-        Ye = (0, he.h)(Me.lobbyAt),
-        re = (0, ve.o)(),
-        [oe, Ke] = (0, le.useState)(0),
-        {
-          isUiHidden: ie
-        } = (0, Ae.n)(["isUiHidden"]),
-        we = !1 === (0, LQ.h)(),
-        Ne = "roundEnd" === Me.wire[0] && "ended" === ae && ne && Ye > 0 && !re && oe !== Me.lobbyAt && !ie && we;
-      return (0, hQ.l)(Ne), (0, ge.jsx)(UQ.e, {
-        showing: Ne,
-        globallyUniqueKey: "BedwarsResults",
-        children: "roundEnd" === Me.wire[0] && (0, ge.jsx)(CQ, {
-          wire: Me.wire,
-          myTeam: Re,
-          secondsLeft: Ye,
-          close: () => {
-            Ke(Me.lobbyAt)
-          }
-        })
-      })
-    }
-
-    function CQ(ee) {
-      let {
-        wire: Qe,
-        myTeam: je,
-        secondsLeft: Me,
-        close: ae
-      } = ee;
-      const {
-        t: Re
-      } = (0, pe.F)(), ne = (0, TQ.c)(), Ye = (0, zQ.m)(), [oe] = (0, le.useState)((() => performance.now())), Ke = (0, hQ.j)(oe), [, ie, , Ae, we, fe, Pe, ce, Se, he] = Qe;
-      return (0, ge.jsx)(qQ.d, {
-        close: ae,
-        togglePointerLock: !1,
-        closeOnPressBackground: !1,
-        className: "BedwarsResultsScreen MatchResultsScreen",
-        children: (0, ge.jsxs)("section", {
-          className: re()("BedwarsResults", "win" === ie ? "Won" : "Lost"),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": "bedwarsResultsTitle",
-          children: [(0, ge.jsxs)("header", {
-            id: "bedwarsResultsTitle",
-            className: "BedwarsResultsTop",
-            children: [(0, ge.jsx)(ve.e, {
-              children: Le(Re, Qe)
-            }), "spectated" !== ie && "" !== Ae && (0, ge.jsx)("div", {
-              className: "BedwarsResultsWhy SmallTextBold",
-              style: (0, Fe.r)(Ae),
-              children: Re(`${te}teamWins`, {
-                team: (0, Fe.o)(Re, Ae)
-              })
-            })]
-          }), (0, ge.jsxs)("div", {
-            className: "BedwarsResultsMid",
-            children: [fe && (0, ge.jsx)(yQ, {
-              mvp: fe
-            }), "spectated" !== ie && (0, ge.jsxs)("div", {
-              className: "BedwarsResultsYou",
-              children: [(0, ge.jsx)(ve.h, {
-                value: String(ce),
-                label: Re(`${te}finalKills`)
-              }), (0, ge.jsx)(ve.h, {
-                value: String(Se),
-                label: Re(`${te}bedsBroken`)
-              }), (0, ge.jsx)(ve.h, {
-                value: String(Pe),
-                label: Re(`${te}kills`)
-              })]
-            }), we.length > 0 && (0, ge.jsx)("ol", {
-              className: "BedwarsResultsPlaces",
-              children: we.map((ee => (0, ge.jsx)(IQ, {
-                entry: ee,
-                mine: ee[0] === je && "spectated" !== ie
-              }, ee[0])))
-            })]
-          }), (0, ge.jsxs)("div", {
-            className: "BedwarsResultsActions",
-            children: [(0, ge.jsxs)(me.T, {
-              onClick: BQ.f,
-              disabled: !Ke,
-              touchPressOn: "pointerup",
-              children: [(0, ge.jsx)(Ne.e, {
-                name: "door-open"
-              }), " ", Re(`${te}leave`)]
-            }), (0, ge.jsx)(me.i, {
-              onClick: ae,
-              disabled: !Ke,
-              touchPressOn: "pointerup",
-              children: Re("sessionBasedGame:stayInLobby")
-            }), (0, ge.jsxs)(me.t, {
-              className: "BedwarsResultsPlayAgain",
-              onClick: ne,
-              disabled: !Ke,
-              padDefaultFocus: !0,
-              touchPressOn: "pointerup",
-              children: [(0, ge.jsx)(JQ.c, {
-                secondsLeft: Me,
-                totalSeconds: Math.round(he / 1e3),
-                done: !1
-              }), Re("respawnPage:playAgain")]
-            })]
-          }), null !== Ye && (0, ge.jsx)(zQ.j, {
-            offer: Ye
-          })]
-        })
-      })
-    }
-
-    function yQ(ee) {
-      let {
-        mvp: [Qe, je, le, , , Me, ae]
-      } = ee;
-      const {
-        t: Re
-      } = (0, pe.F)(), ne = (0, ve.q)();
-      return (0, ge.jsxs)("div", {
-        className: "BedwarsResultsMvp",
-        style: (0, Fe.r)(le),
-        children: [(0, ge.jsx)("span", {
-          className: "BedwarsResultsCrown",
-          children: (0, ge.jsx)(Ne.e, {
-            name: "crown"
-          })
-        }), (0, ge.jsx)("div", {
-          className: "BedwarsResultsMvpHead",
-          children: (0, ge.jsx)(ve.b, {
-            playerId: Qe
-          })
-        }), (0, ge.jsx)("div", {
-          className: "BedwarsResultsMvpLabel SmallTextBold",
-          children: Re(`${te}mvp`)
-        }), (0, ge.jsx)("div", {
-          className: "BedwarsResultsMvpName SmallTextBold",
-          children: ne(je)
-        }), (0, ge.jsx)("div", {
-          className: "BedwarsResultsMvpStats SmallTextBold",
-          children: Re(`${te}mvpStats`, {
-            finalKills: String(Me),
-            beds: String(ae)
-          })
-        })]
-      })
-    }
-
-    function IQ(ee) {
-      let {
-        entry: [Qe, je],
-        mine: le
-      } = ee;
-      const {
-        t: Me
-      } = (0, pe.F)();
-      return (0, ge.jsxs)("li", {
-        className: re()("BedwarsResultsPlace SmallTextBold", {
-          Mine: le
-        }),
-        style: (0, Fe.r)(Qe),
-        children: [(0, ge.jsxs)("span", {
-          className: "BedwarsResultsPlaceNumber",
-          children: ["#", je]
-        }), (0, ge.jsx)(qe, {
-          team: Qe
-        }), (0, ge.jsx)("span", {
-          className: "BedwarsResultsPlaceTeam",
-          children: (0, Fe.o)(Me, Qe)
-        })]
-      })
-    }
-
-    function HQ(ee) {
-      var Qe, je;
-      let {
-        store: Me
-      } = ee;
-      const Re = "lobby" !== (null !== (Qe = null === (je = (0, Ge.e)(Me, "hud").wire) || void 0 === je ? void 0 : je[0]) && void 0 !== Qe ? Qe : "lobby");
-      return (0, SQ.e)(Re), (0, le.useEffect)((() => {
-        const ee = (0, ae.R)((ee => (0, ge.jsx)(FQ, {
-            store: Me,
-            state: ee
-          })), {
-            closesOnRespawn: !0
-          }),
-          Qe = (0, ae.L)(((ee, Qe) => (0, ge.jsx)(tQ, {
-            store: Me,
-            actions: ee,
-            showing: Qe
-          })));
-        return () => {
-          ee(), Qe()
-        }
-      }), [Me]), (0, ge.jsx)(WQ, {
-        store: Me
-      })
-    }
-
-    function sQ(ee) {
-      return (0, ge.jsxs)(ge.Fragment, {
-        children: [(0, ge.jsx)(vQ, {
-          ...ee
-        }), (0, ge.jsx)(HQ, {
-          ...ee
-        }), (0, ge.jsx)(xe, {
-          ...ee
-        })]
-      })
-    }
-    const bQ = "BedwarsUi",
-      dQ = function(ee, Qe, je) {
-        let Ye;
-        const re = new de;
-        let oe = null,
-          Ke = null;
-        return {
-          plugins: {
-            placeAgainstBeds: (0, Re.c)()
-          },
-          onCreate: ee => {
-            Ye = ee, document.body.classList.add(bQ), Ke = (0, ne.g)(Ye), oe = (0, ae.T)((0, le.createElement)(sQ, {
-              store: re,
-              votes: Ke
-            }), {
-              content: (0, le.createElement)(Je, {
-                store: re,
-                variation: je
-              })
-            })
-          },
-          onClose: () => {
-            var ee, Qe;
-            document.body.classList.remove(bQ), null === (ee = oe) || void 0 === ee || ee(), oe = null, null === (Qe = Ke) || void 0 === Qe || Qe.dispose(), Ke = null
-          },
-          onReceivedMessageFromServer: (ee, Qe) => {
-            if (re.WK(ee, Qe), ee === Me) {
-              var je;
-              const ee = re.get("lobby").wire;
-              null === (je = Ke) || void 0 === je || je.onCards("lobby" === ee[0] ? ee[7] : [])
+            return {
+              nodesByName: Rt,
+              bones: null === At ? null : new kt(At, Rt)
             }
-          },
-          onPlayerAltAction: (ee, Qe, je, le, Me, ae) => {
-            ((ee, Qe) => {
-              if (!Qe || "Mesh" !== Ye.getEntityType(Qe)) return;
-              const je = Ye.getEntityName(Qe);
-              "Upgrades" === je ? Ye.openShop(ee, !1, "Upgrades") : "Items" === je && Ye.openShop(ee, !1, "Recommended")
-            })(ee, ae)
+          } catch (At) {
+            throw delete this.modelCache[Rt], console.error(`Failed to load preview attachment ${Rt}:`, At), At
+          }
+        })()), this.modelCache[Rt]
+      }
+      async update(tt, pt) {
+        var ht;
+        const {
+          thinInstMgr: At,
+          dJ: bt
+        } = this;
+        this.cosmeticNames[tt] = pt;
+        const Ut = this.attachmentsByType[tt];
+        if (Ut)
+          for (const {
+              mesh: Rt,
+              destNode: et,
+              bones: kt,
+              walkPosed: mt
+            }
+            of Ut) {
+            null !== kt && (0, Lt.eb)(this.shownBones, kt), null === mt || void 0 === mt || mt.write(0, 0), Ot(Rt, !1);
+            const tt = At.getNamedNode(bt, et);
+            At.detachTransformNodeIfFound(Rt, bt, tt)
+          }
+        this.attachmentsByType[tt] = [];
+        const Gt = (0, Rt.j)(tt, pt);
+        if (null !== Gt && void 0 !== Gt && null !== (ht = Gt.attachments) && void 0 !== ht && ht.length)
+          for (const Lt of Gt.attachments) {
+            let ht;
+            try {
+              ht = await this.loadModel(Lt)
+            } catch {
+              continue
+            }
+            if (this.cosmeticNames[tt] !== pt) return;
+            const Rt = ht.nodesByName.get(Lt.modelNode);
+            Rt ? (ft(Rt, Lt, At, bt), this.attachmentsByType[tt].push({
+              mesh: Rt,
+              modelGlb: Lt.modelGlb,
+              destNode: Lt.destNode,
+              nodesByName: ht.nodesByName,
+              bones: ht.bones,
+              walkBones: new Map,
+              walkPosed: null
+            }), null !== ht.bones && this.shownBones.push(ht.bones)) : console.error(`Preview attachment node ${Lt.modelNode} not found in ${Lt.modelGlb}`)
+          }
+      }
+      writeWalk(tt, pt, ht) {
+        for (const Lt in this.attachmentsByType)
+          for (const Rt of this.attachmentsByType[Lt]) {
+            const Lt = null === Rt.bones ? (0, At.b)(tt.attachmentClips, Rt.modelGlb) : void 0,
+              bt = void 0 === Lt ? null : it(Rt, Lt);
+            null !== bt && (bt.write(pt * bt.lengthSeconds, ht), Rt.walkPosed = 0 === ht ? null : bt)
+          }
+      }
+      writePoses(tt) {
+        for (const pt of this.shownBones) pt.write(tt)
+      }
+    }
+
+    function it(tt, pt) {
+      let ht = tt.walkBones.get(pt);
+      if (void 0 === ht) {
+        const {
+          nodesByName: Lt
+        } = tt, Rt = (0, et.n)(pt, (tt => {
+          const pt = Lt.get(tt);
+          return pt ? (pt.rotationQuaternion ??= bt.Quaternion.FromEulerVector(pt.rotation), (0, et.k)(pt)) : null
+        }));
+        ht = null === Rt ? null : new kt(Rt, Lt), tt.walkBones.set(pt, ht)
+      }
+      return ht
+    }
+  },
+  45871: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      openMobLineupPreview: () => xt,
+      openMobPreview: () => wt,
+      openPetPreview: () => Ht
+    });
+    var Lt = ht(44670),
+      Rt = ht(44918),
+      At = ht(45880),
+      bt = ht(41327),
+      Ut = ht(41223),
+      Gt = ht(45076),
+      et = ht(45901),
+      kt = ht(42676),
+      mt = ht(41299),
+      Tt = ht(40455),
+      Ot = ht(41214),
+      rt = ht(42588),
+      ft = ht(42586),
+      Kt = ht(42302),
+      it = ht(41448),
+      qt = ht(41301),
+      ot = ht(3028),
+      It = ht(45909),
+      Qt = ht(2945);
+    const Yt = new Map;
+
+    function Bt(tt, pt) {
+      const ht = function(tt) {
+        return tt.flatMap((tt => {
+          var pt;
+          let [ht, Lt] = tt;
+          const Rt = void 0 === Lt || null === (pt = (0, Qt.j)(ht, Lt)) || void 0 === pt ? void 0 : pt.attachments;
+          return null !== Rt && void 0 !== Rt ? Rt : []
+        }))
+      }(pt).map((pt => function(tt, pt) {
+        const {
+          modelGlb: ht,
+          texture: Lt
+        } = pt, Rt = (0, it.g)(pt), At = `${(0,qt.h)(ht,Lt)}|${Rt.keepTransforms}`;
+        let bt = Yt.get(At);
+        return bt || (bt = (0, It.c)(tt, ht, Lt, Rt).then(It.g, (tt => {
+          throw Yt.delete(At), tt
+        })), Yt.set(At, bt)), bt
+      }(tt, pt).then((tt => ({
+        attachment: pt,
+        nodes: tt
+      })), (tt => (console.error(`Mob preview: could not load ${pt.modelGlb}`, tt), null)))));
+      return Promise.all(ht).then((tt => tt.filter((tt => null !== tt))))
+    }
+    var Dt = ht(6627),
+      Mt = ht(42355),
+      Ct = ht(42322),
+      jt = ht(41988),
+      lt = ht(41808);
+    ht(45915), ht(45324), ht(45922);
+    const Xt = Math.PI - Math.PI / 16,
+      st = 6,
+      dt = Math.PI / 4;
+    let Wt = null;
+    const ut = {},
+      Pt = new Map;
+
+    function gt() {
+      if (null !== Wt) return Wt;
+      const tt = document.createElement("canvas");
+      tt.classList.add("MobPreviewCanvas");
+      const pt = new Lt.c(tt, !0, {
+        preserveDrawingBuffer: !0
+      });
+      pt.RUt = (0, ot.d)().Wm.engine.RUt;
+      const ht = new Rt.c(pt);
+      ht.clearColor = new bt.d(0, 0, 0, 0), ht.ambientColor = new bt.Color3(1, 1, 1);
+      const et = new At.e("qi", Math.PI / 2, Math.PI / 2, 1, Ut.ar.Zero(), ht),
+        kt = new Gt.c("light", new Ut.ar(-.1, 1, -.3), ht);
+      return kt.diffuse = new bt.Color3(1, 1, 1), kt.specular = new bt.Color3(1, 1, 1), kt.groundColor = new bt.Color3(.5, .5, .5), ht.onBeforeCameraRenderObservable.add((() => {
+        const tt = (0, ot.d)();
+        tt.um && tt.Wm.QJ.flushWithoutCulling()
+      })), Wt = {
+        engine: pt,
+        bK: ht,
+        canvas: tt,
+        camera: et
+      }, Wt
+    }
+
+    function Ft(tt) {
+      return ut[tt] ??= (0, Kt.w)(tt, gt().bK, !0).catch((pt => {
+        throw delete ut[tt], pt
+      })), ut[tt]
+    }
+
+    function nt(tt) {
+      let pt = Pt.get(tt);
+      return pt || (pt = jt.q[tt].loadModel(gt().bK, !1).then((tt => (tt.RD(!1), tt)), (pt => {
+        throw Pt.delete(tt), pt
+      })), Pt.set(tt, pt)), pt
+    }
+
+    function vt(tt) {
+      var pt, ht, Lt;
+      let {
+        mobType: Rt,
+        variation: At,
+        animation: bt
+      } = tt, Gt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, it = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Qt = arguments.length > 3 ? arguments[3] : void 0;
+      const Yt = null !== (pt = null === Gt || void 0 === Gt ? void 0 : Gt.size) && void 0 !== pt ? pt : 1,
+        st = null !== (ht = null === Gt || void 0 === Gt ? void 0 : Gt.cosmetics) && void 0 !== ht ? ht : [],
+        dt = null !== (Lt = null === Gt || void 0 === Gt ? void 0 : Gt.bC) && void 0 !== Lt ? Lt : null;
+      let Wt = !1,
+        ut = null,
+        Pt = null;
+      const {
+        engine: vt,
+        bK: Zt
+      } = gt(), yt = Zt.onBeforeRenderObservable.add((() => {
+        var tt;
+        null === (tt = Pt) || void 0 === tt || tt.render(vt.getDeltaTime())
+      })), Nt = null === dt ? null : nt(dt).catch((tt => (console.error(`Mob preview: could not load ${dt}`, tt), null)));
+      return Promise.all([Ft(Rt), Nt, Bt(gt().bK, st)]).then((tt => {
+        var pt, ht, Lt, Bt;
+        let [Ft, nt, vt] = tt;
+        if (Wt) return;
+        const Zt = (0, ot.d)().Wm.QJ,
+          {
+            hitBoxDimensions: yt
+          } = (0, kt.h)(Rt),
+          Nt = Dt.b / Math.max(yt.height, yt.width);
+        if (ut = (0, Kt.l)(Rt, Nt * Yt, !0, !0), Zt.setPosition(ut, it, -yt.height * Nt / 2 + (null !== (pt = null === Gt || void 0 === Gt ? void 0 : Gt.lift) && void 0 !== pt ? pt : 0) * Dt.c, 0), Zt.setRotationEulerY(ut, Xt), Ft.meshApi instanceof Ct.e && st.length > 0) {
+          for (const [tt, pt] of st) Ft.meshApi.updatePlayerCosmetic(null, ut, tt, pt, !0);
+          ! function(tt, pt) {
+            const ht = (0, ot.d)().Wm.QJ;
+            for (const {
+                attachment: At,
+                nodes: bt
+              }
+              of tt) {
+              const tt = bt.get(At.modelNode);
+              if (!tt) {
+                console.error(`Mob preview: attachment node ${At.modelNode} not found in ${At.modelGlb}`);
+                continue
+              }
+              let Ut = null;
+              try {
+                Ut = (0, qt.b)(tt, `${tt.name}Worn`), (0, It.o)(Ut, At, ht, pt)
+              } catch (Rt) {
+                var Lt;
+                console.error(`Mob preview: could not wear ${At.modelNode} of ${At.modelGlb}`, Rt), null === (Lt = Ut) || void 0 === Lt || Lt.dispose()
+              }
+            }
+          }(vt, ut)
+        } else Ft.meshApi.updateVariation(ut, Rt, null !== At && void 0 !== At ? At : "default");
+        null !== dt && null !== nt && function(tt, pt, ht, Lt) {
+          var Rt;
+          const At = jt.q[tt],
+            bt = (0, rt.l)();
+          (0, rt.e)(At, null === (Rt = (0, Mt.b)(ht).meshMetadata.heldItemPositionParams) || void 0 === Rt ? void 0 : Rt.itemOffset, bt);
+          const Gt = lt.e * bt.sm.y,
+            kt = bt.usesQuaternion ? bt.quaternion : Ut.Quaternion.FromEulerVector(bt.rotation),
+            mt = new et.e(`${pt.name}Hand`, gt().bK);
+          mt.position.Jw((0, ft.e)(bt.position, kt, Gt, At.heldModelOffsetY())), mt.rotationQuaternion = kt, mt.sm.set(bt.sm.x, Gt, bt.sm.z), pt.clone(`${pt.name}Held`, mt).RD(!0);
+          const Tt = (0, ot.d)().Wm.QJ;
+          Tt.attachTransformNode(mt, Lt, Tt.getNamedNode(Lt, "ArmRightMesh"))
+        }(dt, nt, Rt, ut), Zt.set(ut, "aOpacity", 1);
+        const wt = null !== (ht = (0, Mt.b)(Rt).meshMetadata.lifeformTypeForModelOverride) && void 0 !== ht ? ht : Rt;
+        Pt = new Ot.AnimatorState, Pt.thinInstMgr = Zt, Pt.dJ = ut, Pt.Ubt = Zt.Bbt(ut, 0), Pt.modelLifeformType = wt, Pt.nodeNameAliases = null !== (Lt = null === (Bt = (0, mt.b)(wt)) || void 0 === Bt ? void 0 : Bt.nodeNameAliases) && void 0 !== Lt ? Lt : null, Pt.startAnimation(bt, Tt.c.Movement), null === Qt || void 0 === Qt || Qt()
+      })).catch((tt => {
+        console.error(`Mob preview: could not load ${Rt}`, tt)
+      })), () => {
+        Wt = !0, Zt.onBeforeRenderObservable.remove(yt), null !== ut && (0, ot.d)().Wm.QJ.delete(ut)
+      }
+    }
+
+    function Zt(tt) {
+      let {
+        mobType: pt,
+        variation: ht,
+        metaInfo: Lt,
+        tamed: Rt
+      } = tt, At = !1, bt = null, Ut = 0;
+      const Gt = (0, ot.d)(),
+        et = Gt.Wm.QJ,
+        kt = tt => {
+          Ut += dt * (tt / 1e3) % (2 * Math.PI), et.setRotationEulerY(bt, Ut)
+        };
+      return Ft(pt).then((tt => {
+        if (At) return;
+        bt = (0, Kt.l)(pt, st, !0, !0), et.setPosition(bt, 0, -st, 0), tt.meshApi.updateVariation(bt, pt, ht);
+        const Ut = {
+          wool: "Sheared" !== Lt,
+          saddle: "Saddled" === Lt,
+          antlers: "Antlers" === Lt,
+          collar: Rt
+        };
+        for (const [pt, ht] of Object.entries(Ut)) et.hasGroup(bt, pt) && tt.meshApi.setMeshGroupVisibility(bt, pt, ht);
+        et.set(bt, "aOpacity", 1), Gt.on("renderTickBegin", kt)
+      })).catch((tt => {
+        console.error(`Pet preview: could not load ${pt}`, tt)
+      })), () => {
+        At = !0, Gt.off("renderTickBegin", kt), null !== bt && et.delete(bt)
+      }
+    }
+    class yt {
+      constructor(tt, pt) {
+        let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
+        this.place = pt, this.remove = null;
+        const {
+          engine: Lt,
+          bK: Rt,
+          canvas: At,
+          camera: bt
+        } = gt();
+        tt.appendChild(At), bt.fov = ht, bt.radius = Dt.c / (2 * Math.tan(ht / 2)), Lt.resize(), Lt.runRenderLoop((() => {
+          Rt.render()
+        }))
+      }
+      show(tt) {
+        var pt;
+        null === (pt = this.remove) || void 0 === pt || pt.call(this), this.remove = this.place(tt)
+      }
+      resize(tt, pt) {
+        const {
+          engine: ht,
+          canvas: Lt
+        } = gt();
+        Lt.width = tt, Lt.height = pt, ht.resize()
+      }
+      close() {
+        var tt;
+        gt().engine.stopRenderLoop(), null === (tt = this.remove) || void 0 === tt || tt.call(this), this.remove = null
+      }
+    }
+    class Nt {
+      constructor(tt) {
+        this.preview = void 0, this.view = {
+          figures: [],
+          shown: []
+        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new yt(tt, (() => () => {}), .3)
+      }
+      show(tt) {
+        tt.figures !== this.view.figures && this.preload(tt.figures), this.view = tt, this.place()
+      }
+      resize(tt, pt) {
+        this.preview.resize(tt, pt), this.aspect = tt / pt, this.place()
+      }
+      close() {
+        this.preview.close();
+        for (const tt of this.placed) null === tt || void 0 === tt || tt.remove();
+        this.placed = [], this.drawnView = null
+      }
+      preload(tt) {
+        const pt = () => {};
+        Ft("NPC").catch(pt);
+        for (const {
+            bC: ht,
+            cosmetics: Lt
+          }
+          of tt) null !== ht && nt(ht).catch(pt), Bt(gt().bK, Lt).catch(pt)
+      }
+      place() {
+        const {
+          figures: tt,
+          shown: pt
+        } = this.view, ht = tt.map(((ht, Lt) => {
+          var Rt;
+          const At = null !== (Rt = this.placed[Lt]) && void 0 !== Rt ? Rt : null;
+          if (!pt[Lt]) return null === At || void 0 === At || At.remove(), null;
+          const bt = (Ut = (Lt + .5) / tt.length, Gt = this.aspect, (.5 - Ut) * Dt.c * Gt);
+          var Ut, Gt;
+          if (null !== At && At.figure === ht && At.x === bt) return At;
+          null === At || void 0 === At || At.remove();
+          const et = {
+            figure: ht,
+            x: bt,
+            placed: !1,
+            remove: () => {}
+          };
+          return et.remove = function(tt, pt, ht) {
+            return vt({
+              mobType: "NPC",
+              variation: null,
+              animation: tt.animation
+            }, tt, pt, ht)
+          }(ht, bt, (() => {
+            et.placed = !0, this.checkDrawn()
+          })), et
+        }));
+        for (const Lt of this.placed.slice(tt.length)) null === Lt || void 0 === Lt || Lt.remove();
+        this.placed = ht, this.checkDrawn()
+      }
+      checkDrawn() {
+        const {
+          view: tt
+        } = this;
+        this.placed.every(((pt, ht) => !tt.shown[ht] || !0 === (null === pt || void 0 === pt ? void 0 : pt.placed))) && this.drawnView !== tt && (this.drawnView = tt, gt().bK.onAfterRenderObservable.addOnce((() => {
+          var pt;
+          this.view === tt && this.drawnView === tt && (null === (pt = tt.onDrawn) || void 0 === pt || pt.call(tt))
+        })))
+      }
+    }
+
+    function wt(tt) {
+      return new yt(tt, vt)
+    }
+
+    function xt(tt) {
+      return new Nt(tt)
+    }
+
+    function Ht(tt) {
+      return new yt(tt, Zt)
+    }
+  },
+  43098: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Tt
+    });
+    var Lt = ht(41340),
+      Rt = ht(41463),
+      At = ht(41439),
+      bt = ht(41356),
+      Ut = ht(41342);
+
+    function Gt(tt) {
+      return `\n\t\t\t\t${(0,Ut.o)(tt,"mat2","rotate",[{name:"ang",type:"float"}],`\
+      n\ t\ t\ t\ t\ t$ {
+        (0, Ut.s)(tt, "float", "s", "sin(ang)")
+      }\
+      n\ t\ t\ t\ t\ t$ {
+        (0, Ut.s)(tt, "float", "c", "cos(ang)")
+      }\
+      n\ t\ t\ t\ t\ treturn $ {
+        (0, Ut.h)(tt, "mat2", "c", "s", "-s", "c")
+      };\
+      n\ t\ t\ t\ t`)}\n\t\t\t`
+    }
+
+    function et(tt, pt) {
+      let ht = (0, Ut.xb)(tt, "skele" + (pt - 1));
+      for (let Rt = pt - 2; Rt >= 0; Rt--) ht = (0, Ut.kb)(tt, `boneIdx == ${Rt}`, (0, Ut.xb)(tt, `skele${Rt}`), ht);
+      const Lt = "bone.yz + rotate(bone.x) * pivot - pivot";
+      return `\n\t\t\t\t${(0,Ut.s)(tt,"int","boneIdx",(0,Ut.sb)(tt,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,Ut.s)(tt,"vec3","bone",ht)}\n\t\t\t\t${(0,Ut.s)(tt,"vec2","pivot",(0,Ut.h)(tt,"vec2","0.0",`${(0,Ut.Ib)(tt,"position")}.z`))}\n\t\t\t\t${(0,Ut.V)(tt)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${Lt}));`:`positionUpdated.yz += ${Lt};`}\n\t\t`
+    }
+
+    function kt(tt) {
+      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,Ut.h)(tt,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
+    }
+    const mt = {
+        x: 0,
+        y: 0,
+        z: 0,
+        Gm(tt, pt) {
+          return this.x = tt[pt], this.y = tt[pt + 1], this.z = tt[pt + 2], this
+        }
+      },
+      Tt = {
+        name: "Cape",
+        className: "CapeMaterialPlugin",
+        priority: 200,
+        defines: (tt, pt) => ({
+          ...(0, Lt.b)("CAPE"),
+          BLOXD_CAPE_BONES: `${tt}`,
+          BLOXD_CAPE_MAX_Y: (0, Rt.rb)(pt)
+        }),
+        getUniforms(tt) {
+          return (0, At.b)(function(tt) {
+            const pt = [];
+            for (let ht = 0; ht < tt; ht++) pt.push({
+              name: `skele${ht}`,
+              type: "highp vec3"
+            });
+            return pt
+          }(this.skeleLen), "vertex", tt)
+        },
+        bind(tt) {
+          for (let pt = 0; pt < this.skeleLen; pt++) tt.updateVector3(`skele${pt}`, mt.Gm(this.skele, 3 * pt))
+        },
+        uniformsVersion() {
+          return this.bonesVersion
+        },
+        getCustomCode(tt, pt) {
+          return "vertex" !== tt ? null : {
+            CUSTOM_VERTEX_DEFINITIONS: Gt(pt),
+            CUSTOM_VERTEX_UPDATE_POSITION: et(pt, this.skeleLen),
+            CUSTOM_VERTEX_UPDATE_NORMAL: kt(pt)
           }
         }
-      }
+      };
+    (0, bt.j)(Tt)
   },
-  37161: (ee, Qe, je) => {
-    je.d(Qe, {
-      A: () => me,
-      C: () => ie,
-      F: () => Ye,
-      I: () => oe,
-      L: () => Pe,
-      c: () => ae,
-      e: () => Me,
-      i: () => ne,
-      l: () => Ke,
-      o: () => re,
-      r: () => Re,
-      v: () => we,
-      z: () => fe
+  42979: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => kt,
+      f: () => mt
     });
-    var le = je(450);
-    const Me = "bedwarsHud:",
-      ae = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
-
-    function Re(ee) {
-      if ("" !== ee) return {
-        "--team": (0, le.bb)(ee),
-        "--teamText": (0, le.cb)(ee)
-      }
-    }
-
-    function ne(ee) {
-      return `${(0,le.Z)(ee)} Bed`
-    }
-
-    function Ye(ee) {
-      const Qe = /^_?(\w+) Bed$/.exec(ee);
-      return Qe ? (0, le.S)(Qe[1]) : null
-    }
-
-    function re(ee, Qe) {
-      return ee(`${Me}team_${Qe}`)
-    }
-
-    function oe(ee, Qe) {
-      return [...ee.filter((ee => {
-        let [je] = ee;
-        return je === Qe
-      })), ...ee.filter((ee => {
-        let [je] = ee;
-        return je !== Qe
-      }))]
-    }
-
-    function Ke(ee, Qe) {
-      return ee(`${Me}phase_${Qe}`)
-    }
-
-    function ie(ee) {
-      switch (ee) {
-        case "moonstone2":
-        case "moonstone3":
-          return "Moonstone";
-        case "diamond2":
-        case "diamond3":
-          return "Diamond";
-        case "bedsGone":
-          return "Red Bed";
-        case "unfortifyBeds":
-          return null
-      }
-    }
-    const Ae = new Set(["armour", "damage", "generator"]);
-
-    function we(ee, Qe, je) {
-      return Ae.has(Qe) ? ee(`${Me}upgrade_${Qe}`, {
-        level: (0, le.T)(je)
-      }) : ee("alarm" === Qe && je >= 2 ? `${Me}upgrade_recallAlarm` : `${Me}upgrade_${Qe}`)
-    }
-
-    function fe(ee) {
-      return ee.chest ? null : ae.map((Qe => {
-        let je = 0;
-        for (const Me of ee.player) {
-          var le;
-          if ((null === Me || void 0 === Me ? void 0 : Me.name) === Qe) je += null !== (le = Me.amount) && void 0 !== le ? le : 1
-        }
-        return je
-      })).join(",")
-    }
-
-    function Ne(ee) {
-      return ee.split(",").map(Number)
-    }
-
-    function Pe(ee, Qe) {
-      const je = null === Qe ? void 0 : Ne(Qe);
-      return Object.fromEntries(ae.map(((Qe, le) => {
-        var Me;
-        const ae = ee[Qe],
-          Re = null !== (Me = null === ae || void 0 === ae ? void 0 : ae.amount) && void 0 !== Me ? Me : 0,
-          ne = null === ae || void 0 === ae ? void 0 : ae.inventoryAmount;
-        return [Qe, je && void 0 !== ne ? Math.max(0, Re + je[le] - ne) : Re]
-      })))
-    }
-
-    function me(ee, Qe) {
-      const je = Ne(Qe);
-      return ae.every(((Qe, le) => {
-        var Me;
-        return (null === (Me = ee[Qe]) || void 0 === Me ? void 0 : Me.inventoryAmount) === je[le]
-      }))
-    }
-  },
-  41897: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ne
-    });
-    var le = je(450),
-      Me = je(40737),
-      ae = je(6094);
-    const Re = ["Leaf Bed", "_Leaf Bed Head", ...le.Pc.flatMap((ee => [`${ee} Bed`, `_${ee} Bed Head`, `${ee} Strongbed`, `_${ee} Strongbed Head`]))];
-
-    function ne() {
-      let ee;
-      return {
-        onCreate(Qe) {
-          ee = Qe
+    var Lt = ht(41340),
+      Rt = ht(41439),
+      At = ht(41342),
+      bt = ht(41356);
+    const Ut = "bloxdTextLodBias",
+      Gt = [{
+        name: Ut,
+        type: "float"
+      }],
+      et = "bloxdTextSample",
+      kt = {
+        planes: -.5,
+        boards: -.5
+      },
+      mt = {
+        name: "TextSampler",
+        className: "TextSamplerMaterialPlugin",
+        priority: 60,
+        defines: () => (0, Lt.b)("TEXT_SAMPLER"),
+        getUniforms: tt => (0, Rt.b)(Gt, "fragment", tt),
+        bind(tt) {
+          tt.updateFloat(Ut, this.lodBias)
         },
-        altVetoBlocks: Re,
-        onPlayerAttemptAltAction(Qe, je, le, Re, ne, Ye) {
-          var re;
-          if ((0, Me.d)(ee.getMetaInfo(ne).rootName) && !ee.isEntityInteractable(Ye) && (0, ae.d)(null === (re = ee.wae(Qe)) || void 0 === re ? void 0 : re.typeObj.type)) return "preventAction"
+        uniformsVersion: () => 0,
+        getCustomCode(tt, pt) {
+          if ("fragment" !== tt) return null;
+          const ht = (0, At.A)(pt, `vec4 ${et}(sampler2D s, vec2 uv, float bias)`, `fn ${et}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
+            Lt = (0, At.A)(pt, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
+            Rt = `${(0,At.L)(pt,"vDiffuseUV")} + uvOffset`,
+            bt = (0, At.A)(pt, `${et}(diffuseSampler, ${Rt}, ${(0,At.xb)(pt,Ut)})`, `${et}(diffuseSampler, diffuseSamplerSampler, ${Rt}, ${(0,At.xb)(pt,Ut)})`);
+          return {
+            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${ht} {\n\t\t\t\t\t${(0,At.s)(pt,"vec4","texel",Lt)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,At.h)(pt,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,At.h)(pt,"vec3","0.0")}, ${(0,At.h)(pt,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
+            [(0, At.v)(pt)]: `baseColor = ${bt};`
+          }
         }
+      };
+    (0, bt.j)(mt)
+  },
+  45922: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      CapeMaterialPlugin: () => It,
+      HueTintMaterialPlugin: () => Qt,
+      LifeformMaterialPlugin: () => Yt,
+      OverlayMaterialPlugin: () => Bt
+    });
+    var Lt = ht(45927),
+      Rt = ht(42218);
+    class At extends((0, Lt.d)(Rt.e)) {}(0, Lt.f)(Rt.e, At);
+    var bt = ht(41455);
+    class Ut extends((0, Lt.d)(bt.h)) {}(0, Lt.f)(bt.h, Ut);
+    var Gt = ht(42044);
+    class et extends((0, Lt.d)(Gt.h)) {}(0, Lt.f)(Gt.h, et);
+    var kt = ht(41478),
+      mt = ht(45088),
+      Tt = ht(41470);
+    class Ot extends((0, Lt.d)(Tt.g)) {
+      constructor(tt, pt, ht) {
+        super(tt, pt, ht), (0, kt.j)(tt)
       }
+      dispose(tt) {
+        (0, kt.m)(this._material), super.dispose(tt)
+      }
+    }(0, Lt.f)(Tt.g, Ot), (0, Tt.j)({
+      disableUnusedSpecularTerm: Lt.c,
+      isLightingDisabled: tt => tt instanceof mt.StandardMaterial && tt.disableLighting
+    });
+    var rt = ht(42979);
+    class ft extends((0, Lt.d)(rt.f)) {}(0, Lt.f)(rt.f, ft);
+    var Kt = ht(43098),
+      it = ht(41332),
+      qt = ht(42326),
+      ot = ht(41465);
+    class It extends((0, Lt.d)(Kt.e)) {}(0, Lt.f)(Kt.e, It);
+    class Qt extends((0, Lt.d)(it.b)) {}(0, Lt.f)(it.b, Qt);
+    class Yt extends((0, Lt.d)(qt.k)) {}(0, Lt.f)(qt.k, Yt);
+    class Bt extends((0, Lt.d)(ot.b)) {}(0, Lt.f)(ot.b, Bt)
+  },
+  11523: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Rt,
+      f: () => bt,
+      g: () => Ut,
+      i: () => Gt
+    });
+    var Lt = ht(26);
+    const Rt = "touchSprintChanged";
+    let At = !0;
+
+    function bt() {
+      return At
+    }
+
+    function Ut(tt) {
+      tt !== At && (At = tt, Lt.m.bm(Rt, tt))
+    }
+
+    function Gt(tt, pt) {
+      return null !== tt && null !== pt && tt > pt
     }
   },
-  43343: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => ne
+  45927: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Nt,
+      d: () => ot,
+      f: () => Et
     });
-    var le = je(1315),
-      Me = je.n(le),
-      ae = je(40440),
-      Re = je(1515);
+    var Lt = ht(45088),
+      Rt = ht(45931),
+      At = ht(45983),
+      bt = ht(45939),
+      Ut = ht(42021),
+      Gt = ht(42024),
+      et = ht(42029),
+      kt = ht(42033),
+      mt = ht(41430),
+      Tt = ht(41384),
+      Ot = ht(41388),
+      rt = ht(45947),
+      ft = ht(41356),
+      Kt = ht(41376),
+      it = ht(41342);
 
-    function ne(ee) {
-      let {
-        place: Qe,
-        hidden: je = !1,
-        children: le
-      } = ee;
-      return "OverHotbar" !== Qe ? (0, Re.jsx)("div", {
-        className: Me()("ClientGameCentreSlot", Qe, {
-          Hidden: je
-        }),
-        children: le
-      }) : (0, Re.jsx)(ae.e, {
-        children: (0, Re.jsx)("div", {
-          className: "ClientGameOverHotbar",
-          children: (0, Re.jsx)("div", {
-            className: "ClientGameCentreSlot OverHotbar",
-            children: le
-          })
-        })
+    function qt(tt, pt) {
+      return Object.assign((function(tt, ht, Lt, Rt) {
+        return pt(this.featureState, tt, ht, Lt, Rt)
+      }), {
+        fm: tt
       })
     }
-  },
-  43325: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Re
-    });
-    var le = je(2434),
-      Me = je(43307),
-      ae = je(1515);
 
-    function Re(ee) {
-      let {
-        status: Qe,
-        cards: je
-      } = ee;
-      const Re = (0, le.m)("localPlayerAlive");
-      return (0, Me.o)() ? null : (0, ae.jsxs)(ae.Fragment, {
-        children: [Qe, Re && je]
-      })
-    }
-  },
-  43327: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => fe,
-      i: () => Pe,
-      l: () => Ae,
-      n: () => Ne
-    });
-    var le = je(69),
-      Me = je(1315),
-      ae = je.n(Me),
-      Re = je(1676),
-      ne = je(37294),
-      Ye = je(40467),
-      re = je(20),
-      oe = je(1412),
-      Ke = je(1515);
-    const ie = 10;
-
-    function Ae(ee) {
-      let {
-        waiting: Qe,
-        startsAt: je,
-        children: Me
-      } = ee;
-      const [ae, Re] = (0, le.useState)(null), [Ye, re] = (0, le.useState)(null), {
-        top: oe
-      } = (0, ne.q)(ae, Ye);
-      return (0, Ke.jsx)("div", {
-        ref: re,
-        className: "LobbyStatusContainer",
-        style: null === oe ? void 0 : {
-          top: oe
+    function ot(tt) {
+      const pt = class extends rt.e {
+          constructor(pt, ht) {
+            const Lt = (0, Kt.$)(pt),
+              Rt = Lt && (0, Kt.r)(Lt, tt.name);
+            for (var At = arguments.length, bt = new Array(At > 2 ? At - 2 : 0), Ut = 2; Ut < At; Ut++) bt[Ut - 2] = arguments[Ut];
+            super(pt, tt.name, tt.priority, Rt ? Rt.defines : tt.defines(...bt), !1), this.featureState = void 0, this.featureState = ht, this._pluginManager._addPlugin(this), this._enable(!0), (0, Kt.v)(this._material, tt, this.featureState, this._pluginDefineNames)
+          }
+          getClassName() {
+            return tt.className
+          }
+          isCompatible(tt) {
+            return tt === it.c.GLSL || tt === it.c.WGSL
+          }
         },
-        children: (0, Ke.jsxs)("div", {
-          ref: Re,
-          className: "LobbyStatus",
-          children: [(0, Ke.jsx)(we, {
-            waiting: Qe,
-            startsAt: je
-          }), void 0 !== Me && (0, Ke.jsx)("div", {
-            className: "LobbyStatusRow",
-            children: Me
-          })]
-        })
-      })
-    }
-
-    function we(ee) {
-      let {
-        waiting: Qe,
-        startsAt: je
-      } = ee;
-      const {
-        t: le
-      } = (0, oe.F)(), Me = (0, Ye.h)(Qe ? 0 : je);
-      return (0, Ke.jsxs)("div", {
-        className: "LobbyCountdown",
-        children: [Qe && (0, Ke.jsx)("span", {
-          className: "LobbyCountdownLabel",
-          children: le("clientGameLobby:waiting")
-        }), !Qe && (0, Ke.jsxs)(Ke.Fragment, {
-          children: [(0, Ke.jsx)("span", {
-            className: "LobbyCountdownLabel",
-            children: le("clientGameLobby:startingIn")
-          }), (0, Ke.jsx)("span", {
-            className: ae()("LobbyCountdownTime", {
-              Soon: Me < ie
-            }),
-            children: (0, Ye.d)(Me)
-          })]
-        })]
-      })
-    }
-
-    function fe(ee) {
-      let {
-        count: Qe,
-        cap: je,
-        mine: le,
-        style: Me,
-        label: Re,
-        className: ne,
-        title: Ye
-      } = ee;
-      const {
-        t: re
-      } = (0, oe.F)();
-      return (0, Ke.jsxs)("span", {
-        className: ae()("LobbyPad", ne, {
-          Mine: le,
-          Full: Qe >= je
-        }),
-        style: Me,
-        title: Ye,
-        children: [Re, (0, Ke.jsx)("span", {
-          className: "LobbyPadCount",
-          children: re("clientGameLobby:teamCount", {
-            count: Qe,
-            cap: je
-          })
-        })]
-      })
-    }
-
-    function Ne(ee) {
-      let {
-        onPad: Qe
-      } = ee;
-      const {
-        t: je
-      } = (0, oe.F)(), {
-        isTouchScreen: le
-      } = (0, re.n)(["isTouchScreen"]);
-      return (0, Ke.jsx)("span", {
-        className: "LobbyTeamHint",
-        children: je(le ? "clientGameLobby:teamHintTouch" : Qe ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
-      })
-    }
-
-    function Pe(ee) {
-      let {
-        count: Qe,
-        max: je
-      } = ee;
-      const {
-        t: le
-      } = (0, oe.F)();
-      return (0, Ke.jsxs)("span", {
-        className: "LobbyPlayers",
-        children: [(0, Ke.jsx)(Re.e, {
-          name: "user-group"
-        }), le("clientGameLobby:players", {
-          count: Qe,
-          max: je
-        })]
-      })
-    }
-  },
-  43285: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => Re,
-      g: () => Ye
-    });
-    var le = je(43293),
-      Me = je(42376),
-      ae = je(28);
-    const Re = "clientGame:mapVote";
-    class ne {
-      constructor(ee, Qe) {
-        this.iK = ee, this.api = Qe, this.view = {
-          hidden: !1,
-          pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = ee => {
-          this.unsent = !0, this.set({
-            hidden: !0,
-            pending: ee
-          }), this.flush()
-        }, this.addMap = (ee, Qe) => {
-          this.api.sendMessageToServer(le.f, {
-            lobbyMapKey: ee,
-            shownPrice: Qe
-          })
-        }, this.showAddMap = ee => {
-          this.api.sendMessageToServer(le.j, {
-            shown: ee
-          })
-        }, this.setHidden = ee => {
-          this.set({
-            ...this.view,
-            hidden: ee
+        ht = (0, ft.f)(tt);
+      for (const [Lt, Rt] of Object.entries(ft.c)) {
+        const At = tt[Lt];
+        if (At) {
+          const tt = ht[Lt];
+          Object.defineProperty(pt.prototype, Rt, {
+            value: qt(At, tt),
+            writable: !0,
+            configurable: !0
           })
         }
       }
-      getView() {
-        return this.view
+      return pt
+    }
+    class It extends(ot(Ut.b)) {}
+    var Qt = ht(44670),
+      Yt = ht(45954),
+      Bt = ht(45962);
+
+    function Dt(tt, pt, ht) {
+      return (0, Bt.f)(ht, pt.urls, (() => async function(tt, pt, ht) {
+        const {
+          width: Lt
+        } = tt[0].getSize(), Rt = tt.map(((tt, ht) => {
+          var Rt;
+          const At = Math.round(tt.getSize().height / Lt),
+            bt = null === pt || void 0 === pt ? void 0 : pt[ht];
+          return {
+            pixels: bt && bt.byteLength === Lt * Lt * At * 4 ? bt : null !== (Rt = Mt.get(tt.getInternalTexture())) && void 0 !== Rt ? Rt : tt._readPixelsSync(),
+            layers: At
+          }
+        })), At = Math.min(ht.Vr().getCaps().texture2DArrayMaxLayerCount, 256), Ut = (0, Bt.e)(Rt, Lt, At).map((tt => {
+          let {
+            pixels: pt,
+            layers: Rt
+          } = tt;
+          return {
+            atlas: new Yt.e(pt, Lt, Lt, Rt, Qt.c.TEXTUREFORMAT_RGBA, ht, !0, !1, bt.b.NEAREST_NEAREST_MIPLINEAR),
+            layers: Rt
+          }
+        }));
+        return tt.forEach(((tt, pt) => {
+          const Lt = tt.getInternalTexture();
+          Mt.has(Lt) || (! function(tt, pt) {
+            const ht = pt.createRawTexture(new Uint8Array(4), 1, 1, Qt.c.TEXTUREFORMAT_RGBA, !1, !1, bt.b.NEAREST_SAMPLINGMODE);
+            tt._hardwareTexture.release(), pt.unbindAllTextures(), ht._swapAndDie(tt, !1)
+          }(Lt, ht.Vr()), Mt.set(Lt, Rt[pt].pixels))
+        })), Ut
+      }(tt, pt.pixels, ht)))
+    }
+    const Mt = new WeakMap;
+    var Ct = ht(42038);
+    class jt extends(ot(Gt.e)) {
+      constructor(tt, pt) {
+        super(tt, pt), this.loaded = new Set, this.mirrors = void 0, this.mirrors = pt.textures.map((tt => tt.mirror)), pt.useWebGL2 && !pt.imagesPerAtlas.length && pt.textureAtlases.splice(0, pt.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((tt, pt) => {
+          tt.onLoadObservable.add((tt => {
+            this.setTextureArrayData(tt, pt).catch((tt => {
+              console.error(`Failed to build the texture arrays, at atlas ${pt}`, tt)
+            }))
+          }))
+        })), (0, Ct.j)(pt, tt.shaderLanguage)
       }
-      onCards(ee) {
-        const Qe = ee.map((ee => ee[0])).join("\n");
-        if (Qe !== this.cardsKey) return this.cardsKey = Qe, this.unsent = !1, void this.set({
-          hidden: !1,
-          pending: null
-        });
-        const je = this.view.pending;
-        if (null === je) return;
-        const le = ee.find((ee => ee[0] === je));
-        (!le || le[6] && !this.unsent) && (this.unsent = !1, this.set({
-          ...this.view,
-          pending: null
+      async setTextureArrayData(tt, pt) {
+        const ht = this.featureState,
+          {
+            width: Lt,
+            height: Rt
+          } = tt.getSize(),
+          At = this._material.shaderLanguage;
+        if (!ht.useWebGL2) return void(0, Ct.h)(this._material, ht, pt, Lt, Math.round(Rt / Lt), At);
+        if (this.loaded.add(pt), this.loaded.size < this.mirrors.length) return;
+        const bt = await Dt(this.mirrors, ht.sources, this._material.bJ());
+        (0, Ct.d)(this._material, ht, bt, Lt, At)
+      }
+    }
+    var lt = ht(45968),
+      Xt = ht(45141),
+      st = ht(41223),
+      dt = ht(45972),
+      Wt = ht(45254),
+      ut = ht(45129),
+      Pt = ht(45901),
+      gt = ht(41665),
+      Ft = ht(45978);
+    class nt extends lt.c {
+      getData() {
+        return null
+      }
+      _rebuild() {}
+      restore() {
+        super._rebuild()
+      }
+    }
+    const vt = {
+      Mesh: dt.d,
+      TransformNode: Pt.e,
+      Um: lt.c,
+      VertexBuffer: lt.g,
+      BoundingInfo: Xt.b,
+      ar: st.ar,
+      ArenaBuffer: nt,
+      SubMesh: ut.d,
+      VertexData: Wt.b,
+      MirroredGeometry: Ft.b,
+      meshFromArrays: Ft.c,
+      plainMeshFromArrays: Ft.e
+    };
+    (0, gt.f)(vt);
+    var Zt = ht(41478);
+    class yt extends(ot(kt.i)) {
+      constructor(tt, pt) {
+        if (super(tt, pt), tt instanceof Lt.StandardMaterial && pt.dirLightCount > 0) {
+          const pt = tt,
+            ht = pt._blockDirtyMechanism;
+          pt._blockDirtyMechanism = !0, tt.disableLighting = !0, pt._blockDirtyMechanism = ht;
+          const Lt = (0, Kt.$)(tt);
+          Lt && (Lt.disableLighting = !0, (0, Kt.Z)(Lt))
+        }(0, Zt.j)(tt)
+      }
+      dispose(tt) {
+        (0, Zt.m)(this._material), super.dispose(tt)
+      }
+    }
+
+    function Nt(tt, pt) {
+      if (!(pt instanceof Lt.StandardMaterial) || pt.specularTexture) return;
+      const {
+        r: ht,
+        g: Rt,
+        b: At
+      } = pt.specularColor;
+      0 === ht && 0 === Rt && 0 === At && (tt.SPECULARTERM = !1)
+    }(0, kt.f)({
+      disableUnusedSpecularTerm: Nt
+    });
+    var wt = ht(41398),
+      xt = ht(41680);
+    const Ht = new RegExp(`^#define ${et.b}\\s*$`, "m");
+    class Vt extends(ot(et.d)) {
+      constructor(tt, pt) {
+        super(tt, pt), this.Wr = !1, pt.ditherOnlyWhileFading && (xt.e.add(tt), this.prewarmDitherTwins(tt))
+      }
+      prewarmDitherTwins(tt) {
+        const pt = new WeakSet;
+        tt.onEffectCreatedObservable.add((ht => {
+          let {
+            effect: Lt,
+            subMesh: Rt
+          } = ht;
+          if (this.featureState.prewarmingDither || pt.has(Lt)) return;
+          pt.add(Lt);
+          const At = null === Rt || void 0 === Rt ? void 0 : Rt.getMesh();
+          At && !Ht.test(Lt.defines) && tt.bJ().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(At) || pt.delete(Lt)
+          }))
         }))
+      }
+      prewarmDither(tt) {
+        if (this.Wr || tt.mF()) return !1;
+        const pt = new ut.d(0, 0, 0, 0, 0, tt, void 0, !1, !1);
+        this.featureState.prewarmingDither = !0;
+        try {
+          this._material.isReadyForSubMesh(tt, pt)
+        } finally {
+          this.featureState.prewarmingDither = !1
+        }
+        return null !== pt.effect
+      }
+      dispose(tt) {
+        this.Wr = !0, super.dispose(tt)
+      }
+    }
+    class ct extends(ot(mt.c)) {}
+    const zt = new Map;
+
+    function Et(tt, pt) {
+      zt.set(tt, pt)
+    }
+    Et(Ut.b, It), Et(Gt.e, jt), Et(et.d, Vt), Et(kt.i, yt), Et(mt.c, ct), (0, Tt.b)({
+      create: (tt, pt) => {
+        const ht = new Lt.StandardMaterial(tt.name, pt);
+        return (0, wt.m)(tt, ht), ht.detailMap._pluginDefineNames
+      },
+      write: (tt, pt, ht) => {
+        (0, wt.V)(tt.mirror, pt, ht)
+      },
+      addFeature: (tt, pt, ht) => {
+        const Lt = zt.get(pt.feature);
+        if (!Lt) throw new Error(`${pt.feature.name} has no plugin class (registerPluginClass)`);
+        new Lt(tt.mirror, pt.state, ...ht)
+      },
+      texture: (tt, pt, ht) => {
+        let {
+          url: Lt,
+          noMipmap: Rt,
+          invertY: At,
+          samplingMode: Ut,
+          data: Gt,
+          sets: et
+        } = ht;
+        if (!Gt) {
+          const ht = new bt.b(Lt, pt, Rt, At, Ut, null, ((tt, pt) => {
+            (0, Ot.Q)(Lt, (0, Ot.ab)(tt, pt))
+          }));
+          return Object.assign(ht, et), void(0, Ot.F)(tt, ht)
+        }
+        const kt = {},
+          mt = new Promise(((tt, pt) => {
+            kt.onLoad = tt, kt.onError = (tt, ht) => {
+              pt(new Error(`${Gt.context}: ${(null===ht||void 0===ht?void 0:ht.message)||tt||"Failed to load texture"}`))
+            }
+          })),
+          {
+            mimeType: Tt,
+            bytes: rt,
+            label: ft
+          } = Gt,
+          Kt = {
+            noMipmap: Rt,
+            invertY: !1,
+            samplingMode: Ut,
+            ...kt,
+            mimeType: Tt,
+            loaderOptions: void 0,
+            useSRGBBuffer: !1
+          },
+          it = new bt.b(null, pt, Kt);
+        wt.q.set(it, mt), Object.assign(it, et), it.updateURL(Lt, rt);
+        const qt = it.getInternalTexture();
+        qt && (qt.label = ft), tt.uvSet = it.coordinatesIndex, tt.matrix.set((0, wt.M)(it)), (0, Ot.F)(tt, it)
+      },
+      cube: (tt, pt, ht) => {
+        let {
+          rootUrl: Lt,
+          files: At,
+          noMipmap: Ut,
+          luminance: Gt
+        } = ht;
+        const {
+          samplingMode: et
+        } = tt.sampler, kt = et === (0, Ot.x)(Ut) ? null : () => {
+          (0, wt.L)(mt, et)
+        }, mt = new Rt.d(Lt, pt, null, Ut, At, kt, null, (0, Ot.v)(Gt));
+        mt.coordinatesMode = bt.b.SKYBOX_MODE, (0, Ot.F)(tt, mt)
+      },
+      canvas: (tt, pt, ht) => {
+        let {
+          width: Lt,
+          height: Rt,
+          mipmaps: Ut,
+          samplingMode: Gt,
+          hasAlpha: et = !1,
+          wrap: kt = bt.b.CLAMP_ADDRESSMODE
+        } = ht;
+        const mt = new At.d(pt, {
+          width: Lt,
+          height: Rt
+        }, tt, Ut, Gt);
+        mt.hasAlpha = et, mt.wrapU = kt, mt.wrapV = kt;
+        const Tt = (0, wt.z)(mt);
+        return (0, wt.A)(Tt, mt), Tt
+      }
+    })
+  },
+  45978: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => kt,
+      c: () => mt,
+      e: () => Tt
+    });
+    var Lt = ht(45968),
+      Rt = ht(44897),
+      At = ht(45141),
+      bt = ht(45261),
+      Ut = ht(45972),
+      Gt = ht(45254),
+      et = ht(41533);
+    class kt extends bt.c {
+      constructor() {
+        super(...arguments), this.model = null, this.onGeometryUpdated = (tt, pt) => {
+          this.releaseUnlessInstanced(pt)
+        }, this.onLinked = null
+      }
+      link(tt) {
+        var pt;
+        (0, et.m)(tt), this.model = tt, null === (pt = this.onLinked) || void 0 === pt || pt.call(this, tt)
+      }
+      relink() {
+        this.release();
+        const tt = [];
+        for (const Rt of Object.values(this._vertexBuffers))
+          if (!Rt.getIsInstanced()) {
+            const {
+              byteOffset: pt,
+              byteStride: ht,
+              type: Lt,
+              normalized: At
+            } = Rt;
+            tt.push({
+              kind: Rt.getKind(),
+              data: Rt.getData(),
+              offset: pt,
+              stride: ht,
+              components: Rt.getSize(),
+              glType: Lt,
+              isNormalized: At
+            })
+          } const pt = this._indices.length ? this._indices : null,
+          {
+            minimum: ht,
+            maximum: Lt
+          } = this.extend;
+        this.link(new et.g(tt, pt, this.getTotalVertices(), new Float64Array(ht.bUt()), new Float64Array(Lt.bUt())))
+      }
+      copy(tt) {
+        if (!this.model) return super.copy(tt);
+        const pt = new kt(tt, this.bJ()),
+          ht = this.UUt(void 0, !0);
+        ht && pt.setIndices(ht);
+        let bt = !1;
+        for (const At in this._vertexBuffers) {
+          const tt = this._vertexBuffers[At],
+            ht = tt.getData();
+          if (!ht) continue;
+          const Ut = tt.getSize(),
+            {
+              type: Gt,
+              byteOffset: et,
+              byteStride: kt,
+              normalized: mt
+            } = tt;
+          bt ||= tt.isUpdatable();
+          const Tt = tt.getIsInstanced() ? (ht instanceof Array ? 4 * ht.length : ht.byteLength) / kt : this.getTotalVertices(),
+            Ot = (0, Rt.t)(ht, Ut, Gt, et, kt, Tt, !0),
+            rt = {
+              updatable: tt.isUpdatable(),
+              stride: Ut,
+              type: Gt,
+              normalized: mt,
+              takeBufferOwnership: !0,
+              instanced: tt.getIsInstanced()
+            };
+          pt.setVerticesBuffer(new Lt.g(this.Vr(), Ot, At, rt), Tt)
+        }
+        return pt._updatable = bt, pt._boundingInfo = new At.b(this.extend.minimum, this.extend.maximum), pt.relink(), pt
+      }
+      static mergeMeshes(tt, pt, ht, Lt, Rt, At) {
+        const Gt = tt[0].bJ(),
+          et = new Ut.d(tt[0].name + "_merged", Gt),
+          mt = new kt(bt.c.RandomId(), Gt, void 0, !1, et);
+        try {
+          if (!Ut.d.MergeMeshes(tt, pt, ht, et, Rt, At)) return et.dispose(), null
+        } catch (Tt) {
+          throw et.dispose(), Tt
+        }
+        return mt.relink(), et
+      }
+      removeVerticesData(tt) {
+        this.releaseUnlessInstanced(tt), super.removeVerticesData(tt)
       }
       dispose() {
-        this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
+        this.release(), super.dispose()
       }
-      flush() {
-        const ee = this.view.pending;
-        this.unsent && null !== ee && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(le.n, {
-          lobbyMapKey: ee
-        }), this.spacingTimer = setTimeout((() => {
-          this.spacingTimer = null, this.flush()
-        }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== ee || this.set({
-            ...this.view,
-            pending: null
-          })
-        }), Me.e))
+      releaseUnlessInstanced(tt) {
+        var pt;
+        tt && null !== (pt = this.getVertexBuffer(tt)) && void 0 !== pt && pt.getIsInstanced() || this.release()
       }
-      clearPendingTimer() {
-        null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
-      }
-      set(ee) {
-        this.view = ee, this.iK(ee)
+      release() {
+        this.model && ((0, et.q)(this.model), this.model = null)
       }
     }
 
-    function Ye(ee) {
-      return new ne((ee => {
-        ae.i.iK(Re, ee, !0)
-      }), ee)
+    function mt(tt, pt, ht) {
+      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new Ut.d(tt, ht);
+      const Rt = (0, et.k)(pt),
+        {
+          positions: At,
+          normals: mt,
+          uvs: Tt,
+          indices: Ot,
+          named: rt = {}
+        } = pt,
+        ft = new Gt.b;
+      ft.positions = At, ft.normals = null !== mt && void 0 !== mt ? mt : null, ft.uvs = null !== Tt && void 0 !== Tt ? Tt : null, ft.indices = Ot;
+      const Kt = new kt(bt.c.RandomId(), ht, ft, !1, Lt);
+      for (const {
+          kind: bt,
+          components: Ut
+        }
+        of Rt.vertexAttributes) bt in rt && Lt.setVerticesData(bt, rt[bt], !1, Ut);
+      return Kt.link(Rt), Lt
+    }
+
+    function Tt(tt, pt, ht) {
+      let Lt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Rt = new Ut.d(tt, ht),
+        {
+          positions: At,
+          normals: bt,
+          uvs: et,
+          indices: kt
+        } = pt;
+      return Object.assign(new Gt.b, {
+        positions: At,
+        normals: bt,
+        uvs: et,
+        indices: kt
+      }).applyToMesh(Rt, Lt), Rt
     }
   },
-  43329: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => iQ
-    });
-    var le = je(69),
-      Me = je(1315),
-      ae = je.n(Me),
-      Re = je(43293),
-      ne = je(40440),
-      Ye = je(1676),
-      re = je(37120),
-      oe = je(2471),
-      Ke = je(2456),
-      ie = je(6941),
-      Ae = je(3830),
-      we = je(2328),
-      fe = je(6160),
-      Ne = je(4743),
-      Pe = je(1765),
-      me = je(1521),
-      pe = je(1532),
-      ce = je(20),
-      ve = je(2434),
-      Se = je(1412),
-      he = je(1813),
-      Ge = je(43285),
-      Fe = je(957),
-      ge = je(151);
-    const te = {
-      [Re.c]: {
-        price: 150,
-        games: ["bedwars", "shooting"],
-        liveFlag: Fe.r
-      }
-    };
-    new RegExp("^[A-Za-z0-9_-]{1,64}$");
-
-    function Be(ee) {
-      var Qe;
-      let je = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : te;
-      return null !== (Qe = (0, ge.c)(je, ee)) && void 0 !== Qe ? Qe : null
-    }
-    var ze = je(42376),
-      Le = je(2039),
-      Te = je(4287);
-    var Ue = je(3838),
-      qe = je(2379),
-      Je = je(1583),
-      We = je(1486),
-      Ce = je(4205),
-      ye = je(1515);
-    const Ie = 1e4,
-      He = 6e4;
-    let se = null;
-
-    function be() {
-      var ee, Qe;
-      return null !== (ee = null === (Qe = Be(Re.c)) || void 0 === Qe ? void 0 : Qe.price) && void 0 !== ee ? ee : null
-    }
-
-    function de(ee, Qe, je, Me) {
-      const {
-        t: ae
-      } = (0, Se.F)(), [ne, Ye] = (0, le.useState)(!1), [re, oe] = (0, le.useState)(!1), Ke = Me && "open" === (null === ee || void 0 === ee ? void 0 : ee[0]) ? ee[1] : null, ie = Me && "pending" === (null === ee || void 0 === ee ? void 0 : ee[0]);
-      (0, le.useEffect)((() => {
-        if (!Me) return;
-        Qe.showAddMap(!0);
-        const ee = setInterval((() => {
-          Qe.showAddMap(!0)
-        }), Ie);
-        return () => {
-          clearInterval(ee), Qe.showAddMap(!1)
-        }
-      }), [Me, Qe]), (0, le.useEffect)((() => {
-        if (!re) return;
-        const ee = setTimeout((() => {
-          oe(!1)
-        }), ze.e);
-        return () => {
-          clearTimeout(ee)
-        }
-      }), [re, ee]);
-      const Ae = ie || void 0 !== ee && null !== ee && "open" !== ee[0];
-      (0, le.useEffect)((() => {
-        Ae && re && oe(!1)
-      }), [Ae, re]), (0, le.useEffect)((() => {
-        null === Ke && Ye(!1)
-      }), [Ke]);
-      return {
-        maps: Ke,
-        adding: ie || re,
-        pickerOpen: ne && null !== Ke,
-        pressAdd: () => {
-          (0, Le.h)({
-            id: "map_vote.add_map"
-          }), Ye(!0)
-        },
-        pressBack: () => {
-          (0, Le.h)({
-            id: "map_vote.add_map_back"
-          }), Ye(!1)
-        },
-        buy: ee => {
-          const [le, Me, ne] = ee;
-          (0, Le.h)({
-            id: "map_vote.add_map_pick",
-            value: le
-          });
-          const re = function() {
-            var ee, Qe;
-            const je = null !== (ee = null === (Qe = Ce.premiumCurrencyWalletStore.getState().data) || void 0 === Qe ? void 0 : Qe.balance) && void 0 !== ee ? ee : null,
-              le = be();
-            if (null === je || null === le) return null;
-            return je < le ? "short" : "decline"
-          }();
-          (async function(ee, Qe, je) {
-            const le = Be(ee);
-            return null === le ? null : await (0, Te.q)(Qe, je, le.price, `inGameItem:${ee}`) ? le.price : null
-          })(Re.c, ae("mapPick:confirmTitle", {
-            map: Me
-          }), (0, ye.jsx)(ke, {
-            name: Me,
-            src: `/textures/games/${je}/${ne}`
-          })).then((ee => {
-            (0, Le.h)({
-              id: "map_vote.add_map_confirm",
-              value: null !== ee ? "buy" : null !== re && void 0 !== re ? re : "unknown"
-            }), null !== ee && (Ye(!1), oe(!0), Qe.addMap(le, ee))
-          }))
-        }
-      }
-    }
-
-    function ke(ee) {
-      let {
-        name: Qe,
-        src: je
-      } = ee;
-      const {
-        t: le
-      } = (0, Se.F)();
-      return (0, ye.jsxs)("div", {
-        className: "MapAddConfirmCard",
-        children: [(0, ye.jsx)("img", {
-          alt: "",
-          src: je
-        }), (0, ye.jsx)("div", {
-          className: "MapAddConfirmName",
-          children: Qe
-        }), (0, ye.jsx)("div", {
-          className: "MapAddConfirmText",
-          children: le("mapPick:confirmText")
-        })]
-      })
-    }
-
-    function Oe(ee) {
-      let {
-        price: Qe
-      } = ee;
-      return (0, ye.jsxs)("span", {
-        className: "MapAddPrice",
-        children: [(0, ye.jsx)(Ue.i, {}), Qe]
-      })
-    }
-
-    function Xe(ee) {
-      let {
-        adding: Qe,
-        price: je,
-        onOpen: le
-      } = ee;
-      const {
-        t: Me
-      } = (0, Se.F)();
-      return (0, ye.jsxs)("button", {
-        type: "button",
-        className: "MapAddHeaderButton",
-        disabled: Qe,
-        ...(0, he.g)(le, "pointerup"),
-        children: [(0, ye.jsx)(Ye.e, {
-          name: "plus"
-        }), Me(Qe ? "mapPick:adding" : "mapPick:addMapShort"), !Qe && (0, ye.jsx)(Oe, {
-          price: je
-        })]
-      })
-    }
-
-    function xe(ee) {
-      let {
-        maps: Qe,
-        imageDir: je,
-        onPick: le,
-        onBack: Me
-      } = ee;
-      const {
-        t: ae
-      } = (0, Se.F)();
-      return (0, ye.jsxs)("div", {
-        className: "MapAddPicker",
-        children: [(0, ye.jsxs)("div", {
-          className: "MapVoteHeader MapAddPickerHeader",
-          children: [(0, ye.jsx)("span", {
-            className: "MapVoteTitle",
-            children: ae("mapPick:pickTitle")
-          }), (0, ye.jsxs)("button", {
-            type: "button",
-            className: "MapVoteHide",
-            ...(0, he.g)(Me, "pointerup"),
-            children: [(0, ye.jsx)(Ye.e, {
-              name: "arrow-left"
-            }), ae("mapPick:back")]
-          })]
-        }), (0, ye.jsx)("div", {
-          className: "MapAddPickerMaps",
-          children: Qe.map((ee => {
-            const [Qe, Me, ae] = ee;
-            return (0, ye.jsx)(Ee, {
-              name: Me,
-              src: `/textures/games/${je}/${ae}`,
-              onPick: () => {
-                le(ee)
-              }
-            }, Qe)
-          }))
-        })]
-      })
-    }
-
-    function Ee(ee) {
-      let {
-        name: Qe,
-        src: je,
-        onPick: Me
-      } = ee;
-      const [ae, Re] = (0, le.useState)(!1);
-      return (0, ye.jsxs)("button", {
-        type: "button",
-        className: "MapAddPickerMap",
-        ...(0, he.g)(Me, "pointerup"),
-        children: [(0, ye.jsx)("span", {
-          className: "MapAddPickerMapImage",
-          children: !ae && (0, ye.jsx)("img", {
-            alt: "",
-            src: je,
-            onError: () => {
-              Re(!0)
-            }
-          })
-        }), (0, ye.jsx)("span", {
-          className: "MapAddPickerMapName",
-          children: Qe
-        })]
-      })
-    }
-
-    function Ve(ee) {
-      var Qe;
-      let {
-        addedBy: je
-      } = ee;
-      const {
-        t: le
-      } = (0, Se.F)(), Me = null === (Qe = (0, ve.m)("players").byId[je]) || void 0 === Qe ? void 0 : Qe.name, ae = Me ? le("mapPick:addedBy", {
-        player: (0, We.g)(Me, qe.gameBridge.latest("hiddenPlayerNames"))
-      }) : le("mapPick:addedTag");
-      return (0, ye.jsxs)("span", {
-        className: "MapVoteCardAdded",
-        children: [(0, ye.jsx)(Ye.e, {
-          name: "plus"
-        }), (0, ye.jsx)("span", {
-          className: "MapVoteCardAddedText",
-          children: ae
-        })]
-      })
-    }
-    var ue = je(4005),
-      Ze = je(2538),
-      De = je(5546),
-      eQ = je(1329),
-      QQ = je(28);
-    const jQ = 4,
-      lQ = 1e3,
-      MQ = [".LobbyStatus"],
-      aQ = [...MQ, ".ChatIconWrapper", ".ChatInputWrapper"],
-      RQ = [...aQ, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      nQ = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      YQ = [...nQ, ".HotBarContainer.Touch .TouchInventoryKey"];
-    const rQ = "mapVoteStrip",
-      oQ = 8;
-
-    function KQ() {
-      const ee = (0, me.l)();
-      return 1 === ee.length && ee[0] === rQ && ((0, me.n)(rQ), !0)
-    }
-
-    function iQ(ee) {
-      var Qe, je, Me, ie, Ae;
-      let {
-        maps: me,
-        myVoteWeight: ve,
-        votes: ge,
-        imageDir: te,
-        mutationLabel: Be,
-        className: ze,
-        mapAdd: Te
-      } = ee;
-      const {
-        t: Ue
-      } = (0, Se.F)(), qe = ve > 1, We = (0, oe.c)(), Ce = !qe && We, [Ie, ke] = (0, le.useState)(null), Oe = (0, Pe.f)(Ge.d, ge.getView()), {
-        isTouchScreen: Ee,
-        openInGameMenuName: Ve,
-        openEverythingMenuName: oQ,
-        loadingOverlayVisible: iQ
-      } = (0, ce.n)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), wQ = function(ee, Qe) {
-        const [je, Me] = (0, le.useState)(null);
-        return (0, le.useLayoutEffect)((() => {
-          if (!ee) return;
-          const je = () => {
-            const je = ee.getBoundingClientRect(),
-              le = ee => [...document.querySelectorAll(ee.join(","))].flatMap((ee => {
-                const Qe = ee.getBoundingClientRect(),
-                  le = (Qe.left + Qe.right) / 2,
-                  Me = (0, Ze.e)(ee) && !ee.closest(".HudPreviewStage");
-                return Qe.width > 0 && Qe.height > 0 && le > je.left && le < je.right && Me ? [Qe] : []
-              })),
-              ae = Qe && matchMedia("(orientation: portrait)").matches,
-              Re = Qe && ((0, eQ.j)(window.innerWidth, window.innerHeight) || matchMedia(eQ.d).matches);
-            let ne = ae ? aQ : MQ;
-            Re && (ne = RQ);
-            let Ye = 0;
-            for (const ee of le(ne)) Ye = Math.max(Ye, ee.bottom);
-            let re = ae && !Re ? window.innerHeight / 2 : window.innerHeight;
-            for (const ee of le(Re ? nQ : YQ)) re = Math.min(re, ee.top);
-            const oe = {
-              top: Ye + jQ,
-              bottom: Math.max(Ye + jQ, re - jQ)
-            };
-            Me((ee => (null === ee || void 0 === ee ? void 0 : ee.top) === oe.top && ee.bottom === oe.bottom ? ee : oe))
-          };
-          let le = 0;
-          const ae = () => {
-            cancelAnimationFrame(le), le = requestAnimationFrame(je)
-          };
-          je();
-          const Re = setInterval(je, lQ);
-          window.addEventListener("resize", ae);
-          const ne = [(0, QQ.k)(ue.e, ae), (0, QQ.k)(De.d, ae)];
-          return () => {
-            clearInterval(Re), cancelAnimationFrame(le), window.removeEventListener("resize", ae);
-            for (const ee of ne) ee()
-          }
-        }), [ee, Qe]), je
-      }(Ie, Ee), fQ = function() {
-        const ee = !1,
-          [Qe, je] = (0, le.useState)(!0 === se);
-        return (0, le.useEffect)((() => {
-          let ee = !0;
-          return (0, Je.n)(Fe.r, {
-            maxAgeMs: He
-          }).catch((() => null)).then((Qe => {
-            se = null !== Qe && void 0 !== Qe ? Qe : se, ee && je(!0 === se)
-          })), () => {
-            ee = !1
-          }
-        }), [ee]), Qe
-      }(), NQ = de(Te, ge, te, fQ), PQ = be(), mQ = fQ && null !== PQ && (null !== NQ.maps || NQ.adding), pQ = null !== Ve || null !== oQ;
-      ! function(ee) {
-        const Qe = (0, le.useRef)(!1);
-        (0, le.useEffect)((() => {
-          ee && !Qe.current && (Qe.current = !0, (0, Le.h)({
-            id: "map_vote.add_map_shown"
-          }))
-        }), [ee])
-      }(mQ && !NQ.adding && !Oe.hidden && !iQ && !pQ);
-      const cQ = (0, Ne.b)(),
-        vQ = !Ee && !Oe.hidden && !pQ && !cQ;
-      (0, fe.b)(!0, vQ, rQ, !0);
-      const SQ = vQ && !iQ;
-      (0, le.useEffect)((() => {
-        if (!SQ) return;
-        const ee = ee => {
-          var Qe;
-          ee.isTrusted && "mouse" === ee.pointerType && ee.target === (null === (Qe = (0, pe.ab)().gameRender()) || void 0 === Qe ? void 0 : Qe.canvas) && KQ() && ge.setHidden(!0)
-        };
-        return window.addEventListener("pointerdown", ee, {
-          capture: !0
-        }), () => {
-          window.removeEventListener("pointerdown", ee, {
-            capture: !0
-          })
-        }
-      }), [SQ, ge]);
-      const hQ = Ce && !iQ;
-      (0, le.useEffect)((() => {
-        hQ && (0, Ke.d)()
-      }), [hQ]);
-      const GQ = null !== (Qe = null !== (je = Oe.pending) && void 0 !== je ? je : null === (Me = me.find((ee => ee[6]))) || void 0 === Me ? void 0 : Me[0]) && void 0 !== Qe ? Qe : null,
-        FQ = null !== (ie = null === (Ae = me.find((ee => ee[0] === GQ))) || void 0 === Ae ? void 0 : Ae[1]) && void 0 !== ie ? ie : null;
-      return iQ ? null : Oe.hidden ? (0, ye.jsx)(ne.e, {
-        children: (0, ye.jsxs)("button", {
-          type: "button",
-          className: "MapVoteChip",
-          "data-over-keys": "",
-          ...(0, he.g)((() => {
-            ge.setHidden(!1)
-          }), "pointerup"),
-          children: [(0, ye.jsx)("span", {
-            className: "MapVoteChipLabel",
-            children: Ue("clientGameLobby:mapVote")
-          }), (0, ye.jsx)("span", {
-            className: "MapVoteChipVote",
-            children: null !== FQ && void 0 !== FQ ? FQ : Ue("clientGameLobby:notVoted")
-          }), !Ee && (0, ye.jsxs)("span", {
-            className: "MapVoteChipShop",
-            children: [Ue("clientGameLobby:voteInShop"), (0, ye.jsx)(we.b, {
-              noaAction: "OpenShop",
-              padHidesKey: !0
-            })]
-          }), (0, ye.jsx)(Ye.e, {
-            name: "angle-up"
-          })]
+  45962: (tt, pt, ht) => {
+    function Lt(tt, pt, ht) {
+      const Lt = pt * pt * 4,
+        Rt = tt[0].layers,
+        At = Rt * (tt.length - 1) + tt[tt.length - 1].layers,
+        bt = new Uint8Array(At * Lt);
+      tt.forEach(((pt, ht) => {
+        const At = ht + 1 < tt.length ? Math.min(pt.layers, Rt) : pt.layers;
+        bt.set(new Uint8Array(pt.pixels.buffer, pt.pixels.byteOffset, At * Lt), ht * Rt * Lt)
+      }));
+      const Ut = Math.max(1, Math.min(At, ht || At));
+      if (Ut === At) return [{
+        pixels: bt,
+        layers: At
+      }];
+      const Gt = [];
+      for (let et = 0; et < At; et += Ut) {
+        const tt = Math.min(At, et + Ut);
+        Gt.push({
+          pixels: bt.slice(et * Lt, tt * Lt),
+          layers: tt - et
         })
-      }) : (0, ye.jsx)("div", {
-        className: ae()("MapVoteOverlay", {
-          Touch: Ee
-        }),
-        style: null === wQ ? void 0 : {
-          top: wQ.top,
-          height: wQ.bottom - wQ.top
-        },
-        children: (0, ye.jsxs)("div", {
-          ref: ke,
-          className: ae()("MapVoteStrip", ze, {
-            Touch: Ee
-          }),
-          children: [(0, ye.jsxs)("div", {
-            className: "MapVoteHeader",
-            children: [(0, ye.jsx)("span", {
-              className: "MapVoteTitle",
-              children: Ue("clientGameLobby:voteTitle")
-            }), (0, ye.jsx)("span", {
-              className: "MapVoteHint",
-              children: Ue("clientGameLobby:voteHint")
-            }), Ce && (0, ye.jsx)(re.c, {
-              title: Ue("hyperMapVote:popupTitle"),
-              compact: !0,
-              analyticsClick: {
-                id: "map_vote.get_hyper",
-                value: "strip"
-              },
-              touchPressOn: "pointerup",
-              onClick: () => {
-                (0, Ke.c)()
-              }
-            }), mQ && (0, ye.jsx)(Xe, {
-              adding: NQ.adding,
-              price: PQ,
-              onOpen: () => {
-                NQ.adding || NQ.pressAdd()
-              }
-            }), (0, ye.jsxs)("button", {
-              type: "button",
-              className: "MapVoteHide",
-              ...(0, he.g)((() => {
-                ge.setHidden(!0)
-              }), "pointerup"),
-              children: [Ue("clientGameLobby:hide"), (0, ye.jsx)(Ye.e, {
-                name: "angle-down"
-              })]
-            })]
-          }), qe && (0, ye.jsx)("div", {
-            className: "MapVoteHyperLine",
-            children: Ue("hyperMapVote:yourVoteCounts")
-          }), NQ.pickerOpen && null !== NQ.maps && (0, ye.jsx)(xe, {
-            maps: NQ.maps,
-            imageDir: te,
-            onPick: NQ.buy,
-            onBack: NQ.pressBack
-          }), (0, ye.jsx)("div", {
-            className: "MapVoteCards",
-            hidden: NQ.pickerOpen,
-            style: {
-              "--map-cards": me.length
-            },
-            children: me.map(((ee, Qe) => (0, ye.jsx)(AQ, {
-              map: ee,
-              chance: (0, Re.r)(me, Qe),
-              mine: GQ === ee[0],
-              onVote: ee => {
-                ge.vote(ee), KQ()
-              },
-              showHeads: !Ee,
-              imageDir: te,
-              mutationLabel: Be(ee[3]),
-              addShown: fQ
-            }, ee[0])))
-          })]
-        })
-      })
+      }
+      return Gt
     }
-
-    function AQ(ee) {
-      let {
-        map: Qe,
-        chance: je,
-        mine: Me,
-        onVote: Re,
-        showHeads: ne,
-        imageDir: re,
-        mutationLabel: oe,
-        addShown: Ke
-      } = ee;
-      const {
-        t: Ae
-      } = (0, Se.F)(), [we, fe, Ne, , Pe, , , me, pe, ce] = Qe, [ve, Ge] = (0, le.useState)(!1);
-      return (0, ye.jsxs)("button", {
-        type: "button",
-        className: ae()("MapVoteCard", {
-          Mine: Me
-        }),
-        "aria-pressed": Me,
-        ...(0, he.g)((() => {
-          Me || Re(we)
-        }), "pointerup"),
-        children: [(0, ye.jsxs)("div", {
-          className: "MapVoteCardImage",
-          children: [null !== pe && (0, ye.jsx)(ie.b, {
-            game: {
-              schematicId: pe
-            }
-          }), null === pe && !ve && (0, ye.jsx)("img", {
-            alt: "",
-            src: `/textures/games/${re}/${Ne}`,
-            onError: () => {
-              Ge(!0)
-            }
-          }), Pe && (0, ye.jsx)("span", {
-            className: "MapVoteCardNew",
-            children: Ae("clientGameLobby:new")
-          }), ce && Ke && (0, ye.jsx)(Ve, {
-            addedBy: ce
-          }), null !== oe && (0, ye.jsx)("span", {
-            className: "MapVoteCardMutation",
-            children: oe
-          }), !Me && (0, ye.jsx)("span", {
-            className: "MapVoteCardVoteLabel",
-            children: Ae("clientGameLobby:vote")
-          }), Me && (0, ye.jsx)("span", {
-            className: "MapVoteCardCheck",
-            children: (0, ye.jsx)(Ye.e, {
-              name: "check"
-            })
-          })]
-        }), (0, ye.jsxs)("div", {
-          className: "MapVoteCardInfo",
-          children: [(0, ye.jsx)("span", {
-            className: "MapVoteCardName",
-            children: fe
-          }), (0, ye.jsxs)("span", {
-            className: "MapVoteCardVotes",
-            children: [me.length, (0, ye.jsx)(Ye.e, {
-              name: "user"
-            })]
-          })]
-        }), (0, ye.jsx)("div", {
-          className: "MapVoteCardBar",
-          children: (0, ye.jsx)("i", {
-            style: {
-              width: `${je}%`
-            }
-          })
-        }), (0, ye.jsxs)("div", {
-          className: "MapVoteCardFooter",
-          children: [ne && (0, ye.jsx)(wQ, {
-            voters: me
-          }), (0, ye.jsx)("span", {
-            className: "MapVoteCardChance",
-            children: Ae("clientGameLobby:chance", {
-              percent: je
-            })
-          })]
-        })]
-      })
-    }
-
-    function wQ(ee) {
-      let {
-        voters: Qe
-      } = ee;
-      const je = (0, ve.m)("players");
-      return (0, ye.jsx)("span", {
-        className: "MapVoteCardHeads",
-        children: Qe.slice(0, oQ).map((ee => {
-          var Qe;
-          const le = null === (Qe = je.byId[ee]) || void 0 === Qe ? void 0 : Qe.cosmetics;
-          return le && (0, ye.jsx)(Ae.d, {
-            cosmetics: le
-          }, ee)
-        }))
-      })
-    }
-  },
-  43301: (ee, Qe, je) => {
-    je.d(Qe, {
-      j: () => ie,
-      b: () => we,
-      f: () => Ae
+    ht.d(pt, {
+      e: () => Lt,
+      f: () => At
     });
-    var le = je(1315),
-      Me = je.n(le),
-      ae = je(1676),
-      Re = je(1768),
-      ne = je(6152),
-      Ye = je(6950),
-      re = je(3916),
-      oe = je(43307),
-      Ke = je(1515);
+    const Rt = new WeakMap;
 
-    function ie(ee) {
-      let {
-        titleId: Qe,
-        title: je,
-        meta: le,
-        leading: Ye,
-        className: oe,
-        children: ie,
-        footer: Ae
-      } = ee;
-      return (0, Ke.jsx)(ne.d, {
-        close: re.s,
-        togglePointerLock: !1,
-        className: "MatchBoardOverlay",
-        children: (0, Ke.jsxs)("section", {
-          className: Me()("MatchBoard", oe),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": Qe,
-          children: [(0, Ke.jsxs)("header", {
-            className: "MatchBoardHeader",
-            children: [Ye, (0, Ke.jsxs)("h2", {
-              id: Qe,
-              className: "SmallTextBold",
-              children: [(0, Ke.jsx)(ae.e, {
-                name: "list"
-              }), je]
-            }), (0, Ke.jsx)("div", {
-              className: "MatchBoardMeta SmallTextBold",
-              children: le
-            }), (0, Ke.jsx)(Re.p, {
-              className: "MatchBoardClose",
-              onClick: re.s
-            })]
-          }), (0, Ke.jsx)("div", {
-            className: "MatchBoardColumns",
-            children: ie
-          }), Ae && (0, Ke.jsx)("footer", {
-            className: "MatchBoardFooter SmallTextBold",
-            children: Ae
-          })]
-        })
-      })
+    function At(tt, pt, ht) {
+      var Lt, At;
+      const bt = null !== (Lt = Rt.get(tt)) && void 0 !== Lt ? Lt : new Map;
+      Rt.set(tt, bt);
+      const Ut = null !== (At = bt.get(pt[0])) && void 0 !== At ? At : [];
+      bt.set(pt[0], Ut);
+      const Gt = Ut.find((tt => tt.urls.length === pt.length && tt.urls.every(((tt, ht) => tt === pt[ht]))));
+      if (Gt) return Gt.built;
+      const et = {
+        urls: [...pt],
+        built: ht()
+      };
+      return Ut.push(et), et.built.catch((() => {
+        Ut.splice(Ut.indexOf(et), 1)
+      })), et.built
     }
-
-    function Ae(ee) {
-      let {
-        columns: Qe,
-        teamStyle: je,
-        rows: le,
-        getRowKey: ae,
-        renderRow: Re,
-        className: ne
-      } = ee;
-      return (0, Ke.jsx)("div", {
-        className: Me()("MatchBoardColumn", ne),
-        style: je,
-        children: (0, Ke.jsx)(Ye.b, {
-          className: Me()("MatchBoardTable", {
-            Team: void 0 !== je
-          }),
-          columns: Qe,
-          rows: le,
-          getRowKey: ae,
-          renderRow: Re
-        })
-      })
-    }
-
-    function we(ee) {
-      let {
-        playerId: Qe,
-        name: je,
-        mine: le,
-        dead: ae,
-        values: Re,
-        lead: ne,
-        note: Ye,
-        style: re
-      } = ee;
-      return (0, Ke.jsxs)("tr", {
-        className: Me()({
-          Mine: le,
-          Dead: ae
-        }),
-        style: re,
-        children: [(0, Ke.jsx)("td", {
-          children: (0, Ke.jsxs)("span", {
-            className: "MatchBoardName",
-            children: [ne, (0, Ke.jsx)(oe.b, {
-              playerId: Qe
-            }), (0, Ke.jsx)("span", {
-              className: "MatchBoardNameText",
-              children: je
-            }), Ye && (0, Ke.jsx)("small", {
-              className: "MatchBoardNote",
-              children: Ye
-            })]
-          })
-        }), Re.map(((ee, Qe) => (0, Ke.jsx)("td", {
-          children: ee
-        }, Qe)))]
-      })
-    }
-  },
-  43375: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => re
-    });
-    var le = je(1315),
-      Me = je.n(le),
-      ae = je(1676),
-      Re = je(1515);
-    const ne = 19,
-      Ye = 2 * Math.PI * ne;
-
-    function re(ee) {
-      let {
-        secondsLeft: Qe,
-        totalSeconds: je,
-        done: le,
-        className: re
-      } = ee;
-      const oe = je > 0 ? Math.min(1, Qe / je) : 0;
-      return (0, Re.jsxs)("div", {
-        className: Me()("MatchCountdownRing", re),
-        children: [(0, Re.jsxs)("svg", {
-          viewBox: "0 0 44 44",
-          children: [(0, Re.jsx)("circle", {
-            className: "MatchCountdownRingTrack",
-            cx: "22",
-            cy: "22",
-            r: ne
-          }), (0, Re.jsx)("circle", {
-            className: "MatchCountdownRingFill",
-            cx: "22",
-            cy: "22",
-            r: ne,
-            strokeDasharray: Ye,
-            strokeDashoffset: Ye * (1 - (le ? 0 : oe))
-          })]
-        }), (0, Re.jsxs)("b", {
-          className: "FullyFancyText",
-          children: [le && (0, Re.jsx)(ae.e, {
-            name: "check"
-          }), !le && Qe]
-        })]
-      })
-    }
-  },
-  43366: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => ne
-    });
-    var le = je(1676),
-      Me = je(43375),
-      ae = je(43307),
-      Re = je(1515);
-
-    function ne(ee) {
-      let {
-        killerId: Qe,
-        eyebrow: je,
-        title: ne,
-        detail: Ye,
-        state: re
-      } = ee;
-      return (0, Re.jsxs)("div", {
-        className: "MatchDeathKiller",
-        children: [null !== Qe && (0, Re.jsx)("div", {
-          className: "MatchDeathHead",
-          children: (0, Re.jsx)(ae.b, {
-            playerId: Qe
-          })
-        }), null === Qe && (0, Re.jsx)("div", {
-          className: "MatchDeathHead MatchDeathSkull",
-          children: (0, Re.jsx)(le.e, {
-            name: "skull"
-          })
-        }), (0, Re.jsxs)("div", {
-          className: "MatchDeathWho",
-          children: [je && (0, Re.jsx)("div", {
-            className: "MatchDeathEyebrow SmallTextBold",
-            children: je
-          }), (0, Re.jsx)("div", {
-            className: "MatchDeathName FullyFancyText",
-            children: ne
-          }), Ye && (0, Re.jsx)("div", {
-            className: "MatchDeathDetail SmallTextBold",
-            children: Ye
-          })]
-        }), (0, Re.jsx)(Me.c, {
-          secondsLeft: re.secondsLeft,
-          totalSeconds: re.totalSeconds,
-          done: re.alive || re.secondsLeft <= 0
-        })]
-      })
-    }
-  },
-  43307: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Ke,
-      e: () => fe,
-      h: () => we,
-      l: () => ie,
-      o: () => Ae,
-      q: () => oe
-    });
-    var le = je(69),
-      Me = je(1315),
-      ae = je.n(Me),
-      Re = je(2434),
-      ne = je(3830),
-      Ye = je(1486),
-      re = je(1515);
-
-    function oe() {
-      const ee = (0, Re.m)("hiddenPlayerNames");
-      return (0, le.useCallback)((Qe => "" === Qe ? "" : (0, Ye.g)(Qe, ee)), [ee])
-    }
-
-    function Ke(ee) {
-      var Qe;
-      let {
-        playerId: je
-      } = ee;
-      const le = null === (Qe = (0, Re.m)("players").byId[je]) || void 0 === Qe ? void 0 : Qe.cosmetics;
-      return (0, re.jsx)(ne.d, {
-        cosmetics: null !== le && void 0 !== le ? le : {}
-      })
-    }
-
-    function ie() {
-      return (0, Re.i)("players", (ee => ee.localId))
-    }
-
-    function Ae() {
-      return (0, Re.i)("connectedGame", (ee => ee.replay))
-    }
-
-    function we(ee) {
-      let {
-        icon: Qe,
-        value: je,
-        label: le,
-        gold: Me = !1
-      } = ee;
-      return (0, re.jsxs)("div", {
-        className: "MatchStat",
-        children: [(0, re.jsxs)("b", {
-          className: ae()("FullyFancyText", {
-            Gold: Me
-          }),
-          children: [Qe, je]
-        }), (0, re.jsx)("span", {
-          className: "SmallTextBold",
-          children: le
-        })]
-      })
-    }
-
-    function fe(ee) {
-      let {
-        children: Qe
-      } = ee;
-      return (0, re.jsx)("div", {
-        className: "MatchResultsTitle FullyFancyText",
-        children: Qe
-      })
-    }
-  },
-  43362: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => ae
-    });
-    var le = je(69),
-      Me = je(3916);
-
-    function ae(ee) {
-      (0, le.useEffect)((() => {
-        if (!ee) return;
-        const Qe = (0, Me.O)(Me.H);
-        return () => {
-          Qe(), (0, Me.r)()
-        }
-      }), [ee])
-    }
-  },
-  43359: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => ae,
-      h: () => Re
-    });
-    var le = je(69);
-    const Me = 3e3;
-
-    function ae(ee, Qe) {
-      return ee >= Qe - Me
-    }
-
-    function Re(ee, Qe) {
-      var je;
-      const Me = (0, le.useRef)(performance.now()),
-        Re = (0, le.useRef)(Qe);
-      !Qe && Re.current && (Me.current = performance.now()), Re.current = Qe;
-      const ne = (0, le.useRef)(null);
-      return ee && ae(ee.at, Me.current) && (ne.current = {
-        diedAt: Me.current,
-        wire: ee.wire
-      }), (null === (je = ne.current) || void 0 === je ? void 0 : je.diedAt) === Me.current ? ne.current.wire : null
-    }
-  },
-  43338: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Ye
-    });
-    var le = je(69),
-      Me = je(37294),
-      ae = je(2119);
-    const Re = "--clientGameKillfeedOffset",
-      ne = .3;
-
-    function Ye(ee, Qe) {
-      (0, le.useLayoutEffect)((() => {
-        if (!ee || null === Qe) return;
-        let je = null;
-        const le = ee => {
-            je = ee, null === ee ? document.body.style.removeProperty(Re) : document.body.style.setProperty(Re, `${ee}px`)
-          },
-          Ye = () => {
-            var Qe;
-            const Re = document.querySelector(".InGameUi .Killfeed");
-            if (!Re) return void le(null);
-            const Ye = ne * (0, ae.getRemInPx)(),
-              re = Re.getBoundingClientRect().top - (null !== (Qe = je) && void 0 !== Qe ? Qe : Ye);
-            le(Math.max(Math.ceil(Ye), Math.ceil(ee.getBoundingClientRect().bottom + Me.d - re)))
-          },
-          re = new ResizeObserver(Ye);
-        re.observe(ee);
-        const oe = document.querySelector(`.InGameUi .${Me.j}`);
-        return oe && re.observe(oe), Ye(), window.addEventListener("resize", Ye), () => {
-          re.disconnect(), window.removeEventListener("resize", Ye), le(null)
-        }
-      }), [ee, Qe])
-    }
-  },
-  43352: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => Me
-    });
-    var le = je(69);
-
-    function Me(ee) {
-      const [Qe, je] = (0, le.useReducer)((ee => ee + 1), 0);
-      (0, le.useEffect)((() => {
-        const Qe = ee - performance.now();
-        if (0 === ee || Qe <= 0) return;
-        const le = window.setTimeout(je, Math.ceil(Qe));
-        return () => {
-          window.clearTimeout(le)
-        }
-      }), [ee, Qe])
-    }
-  },
-  43293: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ne,
-      f: () => ae,
-      j: () => Re,
-      n: () => le,
-      r: () => Me
-    });
-    const le = "lobbyMapVote";
-
-    function Me(ee, Qe) {
-      const je = ee.reduce(((ee, Qe) => ee + Qe[5]), 0);
-      return 0 === je ? 0 === ee.length ? 0 : Math.round(100 / ee.length) : Math.round(ee[Qe][5] / je * 100)
-    }
-    const ae = "lobbyMapAdd",
-      Re = "lobbyMapAddShown",
-      ne = "addMapToVote"
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

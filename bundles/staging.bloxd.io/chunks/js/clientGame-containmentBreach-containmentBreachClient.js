@@ -1,286 +1,286 @@
 export const id = 17;
 export const ids = [17];
 export const modules = {
-  40686: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Ge,
-      g: () => Se,
-      i: () => he,
-      j: () => we
+  41020: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Dt,
+      f: () => Yt,
+      j: () => Bt,
+      m: () => rt
     });
-    var le = je(1315),
-      Me = je.n(le),
-      ae = je(69),
-      Re = je(89),
-      ne = je(1657),
-      Ye = je(1768),
-      re = je(1652),
-      oe = je(1504),
-      Ke = je(1412),
-      ie = je(40695),
-      Ae = je(1515);
+    var Lt = ht(1330),
+      Rt = ht.n(Lt),
+      At = ht(64),
+      bt = ht(77),
+      Ut = ht(1648),
+      Gt = ht(1762),
+      et = ht(1646),
+      kt = ht(1490),
+      mt = ht(1418),
+      Tt = ht(41029),
+      Ot = ht(1504);
 
-    function we(ee) {
-      const [Qe, je] = (0, ae.useState)((() => (0, ie.q)(ee)));
-      return (0, ae.useEffect)((() => (je((0, ie.q)(ee)), (0, ie.P)((() => {
-        je((0, ie.q)(ee))
-      })))), [ee]), Qe
+    function rt(tt) {
+      const [pt, ht] = (0, At.useState)((() => (0, Tt.l)(tt)));
+      return (0, At.useEffect)((() => (ht((0, Tt.l)(tt)), (0, Tt.K)((() => {
+        ht((0, Tt.l)(tt))
+      })))), [tt]), pt
     }
 
-    function fe(ee, Qe) {
-      "function" === typeof ee ? ee(Qe) : ee && (ee.current = Qe)
+    function ft(tt, pt) {
+      "function" === typeof tt ? tt(pt) : tt && (tt.current = pt)
     }
 
-    function Ne(ee) {
+    function Kt(tt) {
       let {
-        tutorial: Qe,
-        step: je,
-        enabled: le = !0
-      } = ee;
-      const Me = we(Qe);
-      return le && Me === je
+        tutorial: pt,
+        step: ht,
+        enabled: Lt = !0
+      } = tt;
+      const Rt = rt(pt);
+      return Lt && Rt === ht
     }
 
-    function Pe(ee, Qe) {
-      const je = (0, ie.u)(ee),
-        le = je.indexOf(Qe);
-      return !je.slice(le + 1).some((Qe => (0, ie.D)(ee, Qe)))
+    function it(tt, pt) {
+      const ht = (0, Tt.m)(tt),
+        Lt = ht.indexOf(pt);
+      return !ht.slice(Lt + 1).some((pt => (0, Tt.v)(tt, pt)))
     }
 
-    function me(ee, Qe, je, le) {
+    function qt(tt, pt, ht, Lt) {
       let {
-        tutorial: Me,
-        step: ae,
-        waitForClick: Re = !1,
-        onPrevious: ne
-      } = ee;
-      const Ye = Qe && (0, ie.z)(Me, ae),
-        re = Qe && !Pe(Me, ae),
-        Ke = Re ? le : je;
-      let Ae = null;
-      Ye ? Ae = () => {
-        null === ne || void 0 === ne || ne(), (0, ie.y)(Me, ae)
-      } : re && (Ae = () => {
-        (0, ie.m)(Me)
-      }), (0, oe.u)("popup", null !== Ke && void 0 !== Ke ? Ke : je, Ae, Qe && null !== Ke, null, Ye ? void 0 : "controller:menusSkipTutorial")
+        tutorial: Rt,
+        step: At,
+        waitForClick: bt = !1,
+        onPrevious: Ut
+      } = tt;
+      const Gt = pt && (0, Tt.u)(Rt, At),
+        et = pt && !it(Rt, At),
+        mt = bt ? Lt : ht;
+      let Ot = null;
+      Gt ? Ot = () => {
+        null === Ut || void 0 === Ut || Ut(), (0, Tt.q)(Rt, At)
+      } : et && (Ot = () => {
+        (0, Tt.k)(Rt)
+      }), (0, kt.q)("popup", null !== mt && void 0 !== mt ? mt : ht, Ot, pt && null !== mt, null, Gt ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function pe(ee) {
+    function ot(tt) {
       let {
-        tutorial: Qe,
-        step: je,
-        text: le,
-        waitForClick: Me = !1,
-        onPrevious: ae
-      } = ee;
+        tutorial: pt,
+        step: ht,
+        text: Lt,
+        waitForClick: Rt = !1,
+        onPrevious: At
+      } = tt;
       const {
-        t: Re
-      } = (0, Ke.F)(), ne = Pe(Qe, je);
-      return (0, Ae.jsxs)(Ae.Fragment, {
-        children: [(0, Ae.jsx)("div", {
+        t: bt
+      } = (0, mt.A)(), Ut = it(pt, ht);
+      return (0, Ot.jsxs)(Ot.Fragment, {
+        children: [(0, Ot.jsx)("div", {
           className: "TutorialStepText",
-          children: le
-        }), (0, Ae.jsxs)("div", {
+          children: Lt
+        }), (0, Ot.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, ie.z)(Qe, je) && (0, Ae.jsx)(Ye.m, {
+          children: [(0, Tt.u)(pt, ht) && (0, Ot.jsx)(Gt.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === ae || void 0 === ae || ae(), (0, ie.y)(Qe, je)
+              null === At || void 0 === At || At(), (0, Tt.q)(pt, ht)
             },
-            children: Re("tutorial:back")
-          }), !Me && (0, Ae.jsx)(Ye.i, {
+            children: bt("tutorial:back")
+          }), !Rt && (0, Ot.jsx)(Gt.e, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, ie.h)(je)
+              (0, Tt.f)(ht)
             },
             padDefaultFocus: !0,
-            children: Re(ne ? "tutorial:done" : "tutorial:next")
-          }), !ne && (0, Ae.jsx)(Ye.m, {
+            children: bt(Ut ? "tutorial:done" : "tutorial:next")
+          }), !Ut && (0, Ot.jsx)(Gt.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, ie.m)(Qe)
+              (0, Tt.k)(pt)
             },
-            children: Re("tutorial:skip")
+            children: bt("tutorial:skip")
           })]
         })]
       })
     }
-    const ce = 6;
+    const It = 6;
 
-    function ve(ee) {
+    function Qt(tt) {
       let {
-        rect: Qe,
-        margin: je
-      } = ee;
-      const le = Math.max(0, Qe.top - je),
-        Me = Qe.bottom + je,
-        ae = Math.max(0, Qe.left - je),
-        Re = Qe.right + je;
-      return (0, Ae.jsxs)(Ae.Fragment, {
-        children: [(0, Ae.jsx)("div", {
+        rect: pt,
+        margin: ht
+      } = tt;
+      const Lt = Math.max(0, pt.top - ht),
+        Rt = pt.bottom + ht,
+        At = Math.max(0, pt.left - ht),
+        bt = pt.right + ht;
+      return (0, Ot.jsxs)(Ot.Fragment, {
+        children: [(0, Ot.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: le
+            height: Lt
           }
-        }), (0, Ae.jsx)("div", {
+        }), (0, Ot.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Me,
+            top: Rt,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, Ae.jsx)("div", {
+        }), (0, Ot.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: le,
+            top: Lt,
             left: 0,
-            width: ae,
-            height: Me - le
+            width: At,
+            height: Rt - Lt
           }
-        }), (0, Ae.jsx)("div", {
+        }), (0, Ot.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: le,
-            left: Re,
+            top: Lt,
+            left: bt,
             right: 0,
-            height: Me - le
+            height: Rt - Lt
           }
         })]
       })
     }
 
-    function Se(ee) {
+    function Yt(tt) {
       let {
-        target: Qe,
-        placement: je,
-        boxRef: le,
-        className: Ye,
-        spotlight: oe = !0,
-        spotlightMargin: Ke = ce,
-        children: ie
-      } = ee;
+        target: pt,
+        placement: ht,
+        boxRef: Lt,
+        className: Gt,
+        spotlight: kt = !0,
+        spotlightMargin: mt = It,
+        children: Tt
+      } = tt;
       const {
-        getArrowProps: we,
-        getTooltipProps: fe,
-        setTooltipRef: Ne,
-        setTriggerRef: Pe,
-        update: me
-      } = (0, ne.c)({
-        placement: je,
+        getArrowProps: rt,
+        getTooltipProps: ft,
+        setTooltipRef: Kt,
+        setTriggerRef: it,
+        update: qt
+      } = (0, Ut.c)({
+        placement: ht,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, Ke]
+        offset: [0, mt]
       });
-      (0, ae.useLayoutEffect)((() => {
-        Pe(Qe)
-      }), [Qe, Pe]);
-      const pe = function(ee, Qe) {
-        const [je, le] = (0, ae.useState)(null);
-        return (0, ae.useEffect)((() => {
-          if (!Qe || !ee) return void le(null);
-          let je = 0,
-            Me = null;
-          const ae = () => {
-            const Qe = ee.getBoundingClientRect();
-            Me && Qe.left === Me.left && Qe.top === Me.top && Qe.width === Me.width && Qe.height === Me.height || (Me = Qe, le(Qe)), je = requestAnimationFrame(ae)
+      (0, At.useLayoutEffect)((() => {
+        it(pt)
+      }), [pt, it]);
+      const ot = function(tt, pt) {
+        const [ht, Lt] = (0, At.useState)(null);
+        return (0, At.useEffect)((() => {
+          if (!pt || !tt) return void Lt(null);
+          let ht = 0,
+            Rt = null;
+          const At = () => {
+            const pt = tt.getBoundingClientRect();
+            Rt && pt.left === Rt.left && pt.top === Rt.top && pt.width === Rt.width && pt.height === Rt.height || (Rt = pt, Lt(pt)), ht = requestAnimationFrame(At)
           };
-          return ae(), () => {
-            cancelAnimationFrame(je)
+          return At(), () => {
+            cancelAnimationFrame(ht)
           }
-        }), [ee, Qe]), je
-      }(Qe, oe);
-      (0, ae.useEffect)((() => {
-        null === me || void 0 === me || me()
-      }), [pe, me]), (0, ae.useEffect)((() => {
-        if (oe || !Qe || !me) return;
-        const ee = new ResizeObserver((() => {
-          me()
+        }), [tt, pt]), ht
+      }(pt, kt);
+      (0, At.useEffect)((() => {
+        null === qt || void 0 === qt || qt()
+      }), [ot, qt]), (0, At.useEffect)((() => {
+        if (kt || !pt || !qt) return;
+        const tt = new ResizeObserver((() => {
+          qt()
         }));
-        return ee.observe(Qe), Qe.parentElement && ee.observe(Qe.parentElement), () => {
-          ee.disconnect()
+        return tt.observe(pt), pt.parentElement && tt.observe(pt.parentElement), () => {
+          tt.disconnect()
         }
-      }), [Qe, oe, me]), (0, ae.useEffect)((() => {
-        oe && (null === Qe || void 0 === Qe || Qe.scrollIntoView({
+      }), [pt, kt, qt]), (0, At.useEffect)((() => {
+        kt && (null === pt || void 0 === pt || pt.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [Qe, oe]);
-      const Se = (0, ae.useCallback)((ee => {
-        Ne(ee), le && (le.current = ee)
-      }), [Ne, le]);
-      return (0, Re.createPortal)((0, Ae.jsxs)(Ae.Fragment, {
-        children: [pe && (0, Ae.jsx)(ve, {
-          rect: pe,
-          margin: Ke
-        }), (0, Ae.jsxs)("div", {
-          ref: Se,
-          ...fe({
-            className: Me()("tooltip-container SmallTextLight TutorialStep", Ye)
+      }), [pt, kt]);
+      const Yt = (0, At.useCallback)((tt => {
+        Kt(tt), Lt && (Lt.current = tt)
+      }), [Kt, Lt]);
+      return (0, bt.createPortal)((0, Ot.jsxs)(Ot.Fragment, {
+        children: [ot && (0, Ot.jsx)(Qt, {
+          rect: ot,
+          margin: mt
+        }), (0, Ot.jsxs)("div", {
+          ref: Yt,
+          ...ft({
+            className: Rt()("tooltip-container SmallTextLight TutorialStep", Gt)
           }),
-          children: [ie, (0, Ae.jsx)("div", {
-            ...we({
+          children: [Tt, (0, Ot.jsx)("div", {
+            ...rt({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, re.m)())
+      }), (0, et.f)())
     }
-    const he = (0, ae.forwardRef)((function(ee, Qe) {
+    const Bt = (0, At.forwardRef)((function(tt, pt) {
       let {
-        placement: je = "right",
-        children: le,
-        ...Me
-      } = ee;
-      const Re = Ne(Me),
-        ne = (0, ae.useRef)(null),
-        Ye = (0, ae.useRef)(null);
-      me(Me, Re, ne, Ye);
-      const [re, oe] = (0, ae.useState)(null), Ke = le.ref, ie = (0, ae.useCallback)((ee => {
-        Ye.current = ee, oe(ee), fe(Qe, ee), fe(Ke, ee)
-      }), [Qe, Ke]);
-      return (0, Ae.jsxs)(Ae.Fragment, {
-        children: [(0, ae.cloneElement)(le, {
-          ref: ie
-        }), Re && (0, Ae.jsx)(Se, {
-          target: re,
-          placement: je,
-          boxRef: ne,
-          children: (0, Ae.jsx)(pe, {
-            ...Me
+        placement: ht = "right",
+        children: Lt,
+        ...Rt
+      } = tt;
+      const bt = Kt(Rt),
+        Ut = (0, At.useRef)(null),
+        Gt = (0, At.useRef)(null);
+      qt(Rt, bt, Ut, Gt);
+      const [et, kt] = (0, At.useState)(null), mt = Lt.ref, Tt = (0, At.useCallback)((tt => {
+        Gt.current = tt, kt(tt), ft(pt, tt), ft(mt, tt)
+      }), [pt, mt]);
+      return (0, Ot.jsxs)(Ot.Fragment, {
+        children: [(0, At.cloneElement)(Lt, {
+          ref: Tt
+        }), bt && (0, Ot.jsx)(Yt, {
+          target: et,
+          placement: ht,
+          boxRef: Ut,
+          children: (0, Ot.jsx)(ot, {
+            ...Rt
           })
         })]
       })
     }));
 
-    function Ge(ee) {
-      const Qe = Ne(ee),
-        je = (0, ae.useRef)(null);
-      return me(ee, Qe, je, null), Qe ? (0, Re.createPortal)((0, Ae.jsx)("div", {
+    function Dt(tt) {
+      const pt = Kt(tt),
+        ht = (0, At.useRef)(null);
+      return qt(tt, pt, ht, null), pt ? (0, bt.createPortal)((0, Ot.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Ae.jsx)("div", {
-          ref: je,
+        children: (0, Ot.jsx)("div", {
+          ref: ht,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, Ae.jsx)(pe, {
-            ...ee
+          children: (0, Ot.jsx)(ot, {
+            ...tt
           })
         })
-      }), (0, re.m)()) : null
+      }), (0, et.f)()) : null
     }
   },
-  42446: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => le
+  42763: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Lt
     });
-    class le {
-      constructor(ee, Qe, je) {
-        this.iK = ee, this.beforeOpen = Qe, this.afterClose = je, this.open = !1, this.sw = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
-          this.isEnabled() && !this.sw && (this.open = !0, this.beforeOpen(this), this.emit())
+    class Lt {
+      constructor(tt, pt, ht) {
+        this.bm = tt, this.beforeOpen = pt, this.afterClose = ht, this.open = !1, this.Wr = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
+          this.isEnabled() && !this.Wr && (this.open = !0, this.beforeOpen(this), this.emit())
         }, this.close = () => {
           this.closePanel(!1)
         }, this.dismiss = () => {
@@ -293,187 +293,187 @@ export const modules = {
       showOrRefresh() {
         this.open ? this.emit() : this.show()
       }
-      closePanel(ee) {
-        this.open = !1, this.onClosed(), this.emit(), this.afterClose(ee)
+      closePanel(tt) {
+        this.open = !1, this.onClosed(), this.emit(), this.afterClose(tt)
       }
       onClosed() {}
       dispose() {
-        this.open = !1, this.emit(), this.sw = !0
+        this.open = !1, this.emit(), this.Wr = !0
       }
       isEnabled() {
         return !0
       }
       emit() {
-        this.sw || (this.snapshot = this.buildSnapshot(), this.iK(this.snapshot))
+        this.Wr || (this.snapshot = this.buildSnapshot(), this.bm(this.snapshot))
       }
     }
   },
-  40695: (ee, Qe, je) => {
-    je.d(Qe, {
-      D: () => Fe,
-      H: () => Je,
-      J: () => We,
-      K: () => Ce,
-      O: () => qe,
-      P: () => ye,
-      d: () => Ye,
-      h: () => Be,
-      i: () => ne,
-      m: () => Ue,
-      q: () => ge,
-      u: () => Se,
-      y: () => Te,
-      z: () => Le
+  41029: (tt, pt, ht) => {
+    ht.d(pt, {
+      B: () => gt,
+      F: () => Ft,
+      H: () => ut,
+      K: () => nt,
+      b: () => Gt,
+      f: () => lt,
+      i: () => Ut,
+      k: () => Wt,
+      l: () => Ct,
+      m: () => Yt,
+      q: () => dt,
+      u: () => st,
+      v: () => Mt,
+      z: () => Pt
     });
-    var le = je(42);
-    const Me = {
+    var Lt = ht(39);
+    const Rt = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      ae = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      Re = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      ne = ae.filter((ee => "docsButton" !== ee)),
-      Ye = Re.filter((ee => "aiHelperButton" !== ee)),
-      re = "codeEditorTutorials",
-      oe = {
+      At = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      bt = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      Ut = At.filter((tt => "docsButton" !== tt)),
+      Gt = bt.filter((tt => "aiHelperButton" !== tt)),
+      et = "codeEditorTutorials",
+      kt = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      Ke = {
+      mt = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let ie = null,
-      Ae = null;
-    const we = new Set,
-      fe = new Set;
-    let Ne = null;
-    const Pe = new Set,
-      me = new Set;
+    let Tt = null,
+      Ot = null;
+    const rt = new Set,
+      ft = new Set;
+    let Kt = null;
+    const it = new Set,
+      qt = new Set;
 
-    function pe() {
-      me.forEach((ee => {
-        ee()
+    function ot() {
+      qt.forEach((tt => {
+        tt()
       }))
     }
 
-    function ce() {
-      if (!ie) {
-        const ee = le.i.getItem(re);
-        ie = {
+    function It() {
+      if (!Tt) {
+        const tt = Lt.g.getItem(et);
+        Tt = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof ee && null !== ee ? ee : {}
+          ..."object" === typeof tt && null !== tt ? tt : {}
         }
       }
-      return ie
+      return Tt
     }
 
-    function ve(ee) {
-      const Qe = ce();
-      Qe[ee] || (ie = {
-        ...Qe,
-        [ee]: !0
-      }, le.i.setItem(re, ie))
+    function Qt(tt) {
+      const pt = It();
+      pt[tt] || (Tt = {
+        ...pt,
+        [tt]: !0
+      }, Lt.g.setItem(et, Tt))
     }
 
-    function Se(ee) {
-      return "docsOverview" === ee ? ae : "aiHelperOverview" === ee ? Re : Ae ? Me[Ae] : []
+    function Yt(tt) {
+      return "docsOverview" === tt ? At : "aiHelperOverview" === tt ? bt : Ot ? Rt[Ot] : []
     }
 
-    function he(ee) {
-      return ("worldCodeButton" !== ee || !ce().worldCodeIntroShown) && !Pe.has(ee)
+    function Bt(tt) {
+      return ("worldCodeButton" !== tt || !It().worldCodeIntroShown) && !it.has(tt)
     }
 
-    function Ge(ee) {
-      var Qe;
-      return (null === (Qe = Ne) || void 0 === Qe ? void 0 : Qe.name) === ee ? Ne.stepsDone : we
+    function Dt(tt) {
+      var pt;
+      return (null === (pt = Kt) || void 0 === pt ? void 0 : pt.name) === tt ? Kt.stepsDone : rt
     }
 
-    function Fe(ee, Qe) {
-      if (! function(ee) {
-          return Ne ? Ne.name === ee : "welcome" === ee
-        }(ee) || !he(Qe) || Ge(ee).has(Qe)) return !1;
-      if (Ne) return !0;
-      const je = oe[Qe];
-      return je ? !ce()[je] || fe.has(Qe) : !ce()[Ke[ee]]
+    function Mt(tt, pt) {
+      if (! function(tt) {
+          return Kt ? Kt.name === tt : "welcome" === tt
+        }(tt) || !Bt(pt) || Dt(tt).has(pt)) return !1;
+      if (Kt) return !0;
+      const ht = kt[pt];
+      return ht ? !It()[ht] || ft.has(pt) : !It()[mt[tt]]
     }
 
-    function ge(ee) {
-      var Qe;
-      return null !== (Qe = Se(ee).find((Qe => Fe(ee, Qe)))) && void 0 !== Qe ? Qe : null
+    function Ct(tt) {
+      var pt;
+      return null !== (pt = Yt(tt).find((pt => Mt(tt, pt)))) && void 0 !== pt ? pt : null
     }
 
-    function te(ee) {
-      var Qe;
-      ve(Ke[ee]), (null === (Qe = Ne) || void 0 === Qe ? void 0 : Qe.name) === ee && (Ne = null)
+    function jt(tt) {
+      var pt;
+      Qt(mt[tt]), (null === (pt = Kt) || void 0 === pt ? void 0 : pt.name) === tt && (Kt = null)
     }
 
-    function Be(ee) {
-      const Qe = (Ne ? [Ne.name] : ["welcome", "docsOverview"]).find((Qe => ge(Qe) === ee));
-      if (!Qe) return;
-      Ge(Qe).add(ee);
-      const je = oe[ee];
-      je && (ve(je), Ne || fe.add(ee)), null === ge(Qe) && te(Qe), pe()
+    function lt(tt) {
+      const pt = (Kt ? [Kt.name] : ["welcome", "docsOverview"]).find((pt => Ct(pt) === tt));
+      if (!pt) return;
+      Dt(pt).add(tt);
+      const ht = kt[tt];
+      ht && (Qt(ht), Kt || ft.add(tt)), null === Ct(pt) && jt(pt), ot()
     }
 
-    function ze(ee, Qe) {
-      const je = Se(ee),
-        le = Ge(ee);
-      for (let Me = je.indexOf(Qe) - 1; Me >= 0; Me--)
-        if (le.has(je[Me]) && he(je[Me])) return je[Me];
+    function Xt(tt, pt) {
+      const ht = Yt(tt),
+        Lt = Dt(tt);
+      for (let Rt = ht.indexOf(pt) - 1; Rt >= 0; Rt--)
+        if (Lt.has(ht[Rt]) && Bt(ht[Rt])) return ht[Rt];
       return null
     }
 
-    function Le(ee, Qe) {
-      return null !== ze(ee, Qe)
+    function st(tt, pt) {
+      return null !== Xt(tt, pt)
     }
 
-    function Te(ee, Qe) {
-      const je = ze(ee, Qe);
-      je && (Ge(ee).delete(je), pe())
+    function dt(tt, pt) {
+      const ht = Xt(tt, pt);
+      ht && (Dt(tt).delete(ht), ot())
     }
 
-    function Ue(ee) {
-      te(ee), "welcome" === ee && Se("welcome").forEach((ee => {
-        const Qe = oe[ee];
-        Qe && ve(Qe)
-      })), pe()
+    function Wt(tt) {
+      jt(tt), "welcome" === tt && Yt("welcome").forEach((tt => {
+        const pt = kt[tt];
+        pt && Qt(pt)
+      })), ot()
     }
 
-    function qe(ee) {
-      Ne = {
-        name: ee,
+    function ut(tt) {
+      Kt = {
+        name: tt,
         stepsDone: new Set
-      }, pe()
+      }, ot()
     }
 
-    function Je() {
-      (Ne || 0 !== we.size || 0 !== fe.size) && (Ne = null, we.clear(), fe.clear(), pe())
+    function Pt() {
+      (Kt || 0 !== rt.size || 0 !== ft.size) && (Kt = null, rt.clear(), ft.clear(), ot())
     }
 
-    function We(ee, Qe) {
-      const je = Qe ? ee : Ae === ee ? null : Ae;
-      je !== Ae && (Ae = je, pe())
+    function gt(tt, pt) {
+      const ht = pt ? tt : Ot === tt ? null : Ot;
+      ht !== Ot && (Ot = ht, ot())
     }
 
-    function Ce(ee, Qe) {
-      Pe.has(ee) === Qe && (Qe ? Pe.delete(ee) : Pe.add(ee), pe())
+    function Ft(tt, pt) {
+      it.has(tt) === pt && (pt ? it.delete(tt) : it.add(tt), ot())
     }
 
-    function ye(ee) {
-      return me.add(ee), () => {
-        me.delete(ee)
+    function nt(tt) {
+      return qt.add(tt), () => {
+        qt.delete(tt)
       }
     }
   },
-  42484: ee => {
-    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  42803: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

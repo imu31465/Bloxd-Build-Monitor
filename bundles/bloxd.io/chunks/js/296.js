@@ -1,842 +1,770 @@
 export const id = 296;
-export const ids = [296, 302, 306];
+export const ids = [296];
 export const modules = {
-  44665: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Re,
-      e: () => ne
+  44663: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      default: () => ct
     });
-    var le = je(42668),
-      Me = je(44441),
-      ae = je(44635),
-      Re = {};
-    class ne {
-      constructor(ee) {
-        this.attachedToElement = !1, this.attached = {}, this.camera = ee, this.checkInputs = () => {}
-      }
-      add(ee) {
-        const Qe = ee.getSimpleName();
-        this.attached[Qe] ? le.d.Warn("camera input of type " + Qe + " already exists on camera") : (this.attached[Qe] = ee, ee.camera = this.camera, ee.checkInputs && (this.checkInputs = this._addCheckInputs(ee.checkInputs.bind(ee))), this.attachedToElement && ee.attachControl(this.noPreventDefault))
-      }
-      remove(ee) {
-        for (const Qe in this.attached) {
-          const je = this.attached[Qe];
-          if (je === ee) return je.detachControl(), je.camera = null, delete this.attached[Qe], void this.rebuildInputCheck()
-        }
-      }
-      removeByType(ee) {
-        for (const Qe in this.attached) {
-          const je = this.attached[Qe];
-          je.getClassName() === ee && (je.detachControl(), je.camera = null, delete this.attached[Qe], this.rebuildInputCheck())
-        }
-      }
-      _addCheckInputs(ee) {
-        const Qe = this.checkInputs;
-        return () => {
-          Qe(), ee()
-        }
-      }
-      attachInput(ee) {
-        this.attachedToElement && ee.attachControl(this.noPreventDefault)
-      }
-      attachElement() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (!this.attachedToElement) {
-          ee = !ae.b.ForceAttachControlToAlwaysPreventDefault && ee, this.attachedToElement = !0, this.noPreventDefault = ee;
-          for (const Qe in this.attached) this.attached[Qe].attachControl(ee)
-        }
-      }
-      detachElement() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        for (const Qe in this.attached) this.attached[Qe].detachControl(), ee && (this.attached[Qe].camera = null);
-        this.attachedToElement = !1
-      }
-      rebuildInputCheck() {
-        this.checkInputs = () => {};
-        for (const ee in this.attached) {
-          const Qe = this.attached[ee];
-          Qe.checkInputs && (this.checkInputs = this._addCheckInputs(Qe.checkInputs.bind(Qe)))
-        }
-      }
-      clear() {
-        this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
-      }
-      serialize(ee) {
-        const Qe = {};
-        for (const je in this.attached) {
-          const ee = this.attached[je],
-            le = Me.c.Serialize(ee);
-          Qe[ee.getClassName()] = le
-        }
-        ee.inputsmgr = Qe
-      }
-      parse(ee) {
-        const Qe = ee.inputsmgr;
-        if (Qe) {
-          this.clear();
-          for (const ee in Qe) {
-            const je = Re[ee];
-            if (je) {
-              const le = Qe[ee],
-                ae = Me.c.Parse((() => new je), le, null);
-              this.add(ae)
+    ht(8822);
+    var Lt = ht(64),
+      Rt = ht(44670),
+      At = ht(44918),
+      bt = ht(45033),
+      Ut = ht(45076),
+      Gt = ht(45088),
+      et = ht(41327),
+      kt = ht(41223),
+      mt = ht(45238),
+      Tt = ht(45300),
+      Ot = (ht(45324), ht(417)),
+      rt = ht(864),
+      ft = ht(1418),
+      Kt = ht(22),
+      it = ht(5143),
+      qt = ht(1762),
+      ot = ht(1679),
+      It = ht(8820),
+      Qt = ht(8825),
+      Yt = ht(6335),
+      Bt = ht(40837),
+      Dt = ht(1504);
+    const Mt = 1.2,
+      Ct = .2,
+      jt = new Set(["Escape", "KeyG"]),
+      lt = {
+        ArrowLeft: -1,
+        ArrowRight: 1
+      },
+      Xt = "ArrowUp",
+      st = new Set([...Object.keys(lt), Xt, "ArrowDown"]),
+      dt = 32,
+      Wt = 1,
+      ut = 10,
+      Pt = "F4",
+      gt = "Period",
+      Ft = Math.PI / 2 - .001,
+      nt = Math.PI / 6,
+      vt = Math.PI / 6,
+      Zt = 1.08,
+      yt = [{
+        name: "X",
+        direction: [1, 0, 0],
+        colour: "#e5534b"
+      }, {
+        name: "Y",
+        direction: [0, 1, 0],
+        colour: "#57ab5a"
+      }, {
+        name: "Z",
+        direction: [0, 0, 1],
+        colour: "#539bf5"
+      }],
+      Nt = 24,
+      wt = 7,
+      xt = 4,
+      Ht = .01,
+      Vt = 4;
+
+    function ct(tt) {
+      let {
+        heatmap: pt,
+        scale: ht,
+        fullyOpaqueFrom: Wt,
+        bounds: nt,
+        fitBounds: vt,
+        schematic: Zt,
+        controls: yt,
+        onStepTime: Nt,
+        onShowAllTime: wt,
+        onTogglePlaying: xt,
+        getReadout: Vt = null
+      } = tt;
+      const {
+        t: ct
+      } = (0, ft.A)(), {
+        clientEscMenuOptions: bp
+      } = (0, Kt.l)(["clientEscMenuOptions"]), ep = (0, Lt.useRef)(null), kp = (0, Lt.useRef)(null), mp = (0, Lt.useRef)(null), Tp = (0, it.e)(ep), [Op, rp] = (0, Lt.useState)(!1), [fp, Kp] = (0, Lt.useState)(!1), [ip, qp] = (0, Lt.useState)(!0), op = (0, Lt.useRef)(!1), [Ip, Qp] = (0, Lt.useState)(!1), Yp = fp || !ip && Ip, [Bp, Dp] = (0, Lt.useState)(!1), [Mp, Cp] = (0, Lt.useState)(!0), [jp, lp] = (0, Lt.useState)(null), Xp = nt.min, [sp, dp] = (0, Lt.useState)(Xp);
+      sp[0] === Xp[0] && sp[1] === Xp[1] && sp[2] === Xp[2] || (dp(Xp), null !== jp && lp({
+        ...jp,
+        position: Up(jp.position, Up(sp, Gp(Xp, -1)))
+      }));
+      const Wp = (0, Lt.useMemo)((() => function(tt) {
+          return [tt.max[0] - tt.min[0] + 1, tt.max[1] - tt.min[1] + 1, tt.max[2] - tt.min[2] + 1]
+        }(nt)), [nt]),
+        Pp = (0, Lt.useMemo)((() => function(tt, pt) {
+          const ht = [],
+            Lt = [];
+          for (const [Rt, At] of Object.entries(tt.frequencies)) {
+            const tt = Number(Rt);
+            for (const [Rt, bt] of Object.entries(At)) {
+              const At = Number(Rt);
+              for (const [Rt, Ut] of Object.entries(bt)) Ut <= 0 || (ht.push(tt - pt[0], At - pt[1], Number(Rt) - pt[2]), Lt.push(Ut))
             }
           }
-        } else
-          for (const je in this.attached) {
-            const Qe = Re[this.attached[je].getClassName()];
-            if (Qe) {
-              const le = Me.c.Parse((() => new Qe), ee, null);
-              this.remove(this.attached[je]), this.add(le)
+          return {
+            positions: Int32Array.from(ht),
+            values: Float64Array.from(Lt),
+            count: Lt.length
+          }
+        }(pt, Xp)), [pt, Xp]),
+        gp = Mt * bp.cameraFOV / 100,
+        Fp = Tp.height > 0 ? Tp.width / Tp.height : 1,
+        np = (0, Lt.useMemo)((() => function(tt, pt) {
+          return {
+            min: [tt.min[0] - pt[0], tt.min[1] - pt[1], tt.min[2] - pt[2]],
+            max: [tt.max[0] - pt[0] + 1, tt.max[1] - pt[1] + 1, tt.max[2] - pt[2] + 1]
+          }
+        }(vt, Xp)), [vt, Xp]),
+        vp = Lp(np, Fp, gp),
+        Zp = null !== jp && void 0 !== jp ? jp : vp,
+        yp = (0, Lt.useRef)({
+          fittedView: vp,
+          fieldOfView: gp,
+          mouseSensitivity: bp.mouseSensitivity,
+          canLock: ip
+        });
+      yp.current = {
+        fittedView: vp,
+        fieldOfView: gp,
+        mouseSensitivity: bp.mouseSensitivity,
+        canLock: ip
+      };
+      const Np = (0, Lt.useMemo)((() => {
+          if (!Yp) return null;
+          const tt = (tt, ht, Lt) => {
+              var Rt, At, bt;
+              return null !== (Rt = null === (At = pt.frequencies[tt + Xp[0]]) || void 0 === At || null === (bt = At[ht + Xp[1]]) || void 0 === bt ? void 0 : bt[Lt + Xp[2]]) && void 0 !== Rt ? Rt : 0
+            },
+            Lt = function(tt, pt, ht, Lt) {
+              let Rt = 0,
+                At = 1 / 0;
+              for (const mt of [0, 1, 2]) {
+                if (0 === pt[mt]) {
+                  if (tt[mt] < 0 || tt[mt] > ht[mt]) return null;
+                  continue
+                }
+                const Lt = (0 - tt[mt]) / pt[mt],
+                  bt = (ht[mt] - tt[mt]) / pt[mt];
+                Rt = Math.max(Rt, Math.min(Lt, bt)), At = Math.min(At, Math.max(Lt, bt))
+              }
+              if (Rt > At) return null;
+              const bt = [0, 1, 2].map((Lt => Math.min(ht[Lt] - 1, Math.max(0, Math.floor(tt[Lt] + pt[Lt] * Rt))))),
+                Ut = [0, 1, 2].map((tt => Math.sign(pt[tt]))),
+                Gt = [0, 1, 2].map((ht => {
+                  if (0 === Ut[ht]) return 1 / 0;
+                  return ((Ut[ht] > 0 ? bt[ht] + 1 : bt[ht]) - tt[ht]) / pt[ht]
+                })),
+                et = [0, 1, 2].map((tt => 0 === Ut[tt] ? 1 / 0 : Math.abs(1 / pt[tt])));
+              let kt = null;
+              for (;;) {
+                const tt = Lt(bt[0], bt[1], bt[2]);
+                if (tt >= 1) return bt;
+                tt > 0 && (kt = [bt[0], bt[1], bt[2]]);
+                const pt = Gt[0] < Gt[1] ? Gt[0] < Gt[2] ? 0 : 2 : Gt[1] < Gt[2] ? 1 : 2;
+                if (Gt[pt] > At) return kt;
+                if (bt[pt] += Ut[pt], Gt[pt] += et[pt], bt[pt] < 0 || bt[pt] >= ht[pt]) return kt
+              }
+            }(Zp.position, pp(Zp), Wp, ((pt, Lt, Rt) => (0, It.u)(tt(pt, Lt, Rt), ht, Wt)));
+          return null === Lt ? null : {
+            x: Lt[0] + Xp[0],
+            y: Lt[1] + Xp[1],
+            z: Lt[2] + Xp[2],
+            value: tt(Lt[0], Lt[1], Lt[2])
+          }
+        }), [Yp, pt, Xp, Zp, Wp, ht, Wt]),
+        {
+          keyHandlers: wp
+        } = (0, Qt.e)({
+          isEnabled: Yp,
+          claimedKeyCodes: st,
+          xT: tt => {
+            lp((pt => function(tt, pt) {
+              const ht = [Math.sin(tt.heading), 0, Math.cos(tt.heading)],
+                Lt = Up(Up(Gp(ht, pt.forward), Gp(hp(tt.heading), pt.right)), [0, pt.up, 0]);
+              return {
+                ...tt,
+                position: Up(tt.position, Lt)
+              }
+            }(null !== pt && void 0 !== pt ? pt : yp.current.fittedView, tt)))
+          },
+          onZoomChange: Dp
+        });
+      (0, Lt.useEffect)((() => {
+        const tt = kp.current;
+        if (!tt) return;
+        let pt;
+        try {
+          pt = function(tt, pt) {
+            const ht = new Rt.c(tt, !0, {
+                stencil: !1
+              }, !0),
+              Lt = new At.c(ht),
+              [Ot, rt, ft] = It.J;
+            Lt.clearColor = new et.d(Ot / 255, rt / 255, ft / 255, 1);
+            const Kt = new bt.b("Heatmap3DCamera", kt.ar.Zero(), Lt);
+            Kt.fov = pt, Kt.minZ = .05;
+            const it = new Ut.c("Heatmap3DLight", new kt.ar(.4, 1, -.6), Lt);
+            it.diffuse = et.Color3.White(), it.groundColor = et.Color3.Black(), it.specular = et.Color3.Black();
+            const qt = new Gt.StandardMaterial("Heatmap3DCellMaterial", Lt);
+            qt.diffuseColor = new et.Color3(.4, .4, .4), qt.emissiveColor = new et.Color3(.62, .62, .62), qt.specularColor = et.Color3.Black();
+            const ot = (0, mt.e)("Heatmap3DCells", {
+              size: 1
+            }, Lt);
+            ot.material = qt, ot.GK = !1, ot.zr = !0, ot.isVisible = !1;
+            const Qt = (0, mt.e)("Heatmap3DTranslucentCells", {
+              size: 1
+            }, Lt);
+            Qt.material = qt, Qt.hasVertexAlpha = !0, Qt.GK = !1, Qt.zr = !0, Qt.isVisible = !1;
+            const Yt = new Gt.StandardMaterial("Heatmap3DSchematicMaterial", Lt);
+            Yt.diffuseColor = new et.Color3(.6, .6, .6), Yt.emissiveColor = new et.Color3(.4, .4, .4), Yt.specularColor = et.Color3.Black();
+            const Bt = (0, mt.e)("Heatmap3DSchematicBlocks", {
+              size: 1
+            }, Lt);
+            Bt.material = Yt, Bt.GK = !1, Bt.zr = !0, Bt.isVisible = !1;
+            const Dt = (0, Tt.b)("Heatmap3DTarget", {
+              lines: tp([-.52, -.52, -.52], [.52, .52, .52])
+            }, Lt);
+            return Dt.color = new et.Color3(.06, .14, .23), Dt.renderingGroupId = 1, Dt.GK = !1, Dt.isVisible = !1, {
+              engine: ht,
+              bK: Lt,
+              camera: Kt,
+              cells: ot,
+              translucentCells: Qt,
+              translucent: {
+                IK: new Float32Array(0),
+                colours: new Float32Array(0),
+                count: 0
+              },
+              translucentSortedFrom: null,
+              schematicBlocks: Bt,
+              targetOutline: Dt,
+              chunkGrid: null,
+              chunkGridCentre: null,
+              chunkGridOrigin: null,
+              targetFieldOfView: pt,
+              needsRender: !0
             }
-          }
-      }
-    }
-  },
-  44667: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => le.c
-    });
-    var le = je(44675);
-    (0, le.e)()
-  },
-  44675: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => oe,
-      e: () => ie
-    });
-    var le = je(44416),
-      Me = je(44419),
-      ae = je(40916),
-      Re = je(41046),
-      ne = je(44679),
-      Ye = je(44643),
-      re = je(40959);
-    let oe = (() => {
-        var ee;
-        let Qe, je, Ye = ne.b,
-          re = [],
-          oe = [],
-          Ke = [],
-          ie = [];
-        return ee = class extends Ye {
-          constructor(ee, Qe, je, Me) {
-            super(ee, je, Me), this.groundColor = (0, le.k)(this, re, new Re.d(0, 0, 0)), this.direction = ((0, le.k)(this, oe), (0, le.k)(this, Ke, void 0)), (0, le.k)(this, ie), this.direction = Qe || ae.q.Up()
-          }
-          _buildUniformLayout() {
-            this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
-          }
-          getClassName() {
-            return "HemisphericLight"
-          }
-          setDirectionToTarget(ee) {
-            return this.direction = ae.q.Normalize(ee.subtract(ae.q.Zero())), this.direction
-          }
-          getShadowGenerator() {
-            return null
-          }
-          transferToEffect(ee, Qe) {
-            const je = ae.q.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", je.x, je.y, je.z, 0, Qe), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), Qe), this
-          }
-          transferToNodeMaterialEffect(ee, Qe) {
-            const je = ae.q.Normalize(this.direction);
-            return ee.setFloat3(Qe, je.x, je.y, je.z), this
-          }
-          computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = ae.b.Identity()), this._worldMatrix
-          }
-          getTypeID() {
-            return ne.b.LIGHTTYPEID_HEMISPHERICLIGHT
-          }
-          prepareLightSpecificDefines(ee, Qe) {
-            ee["HEMILIGHT" + Qe] = !0
-          }
-        }, (() => {
-          const ae = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ye[Symbol.metadata] ?? null) : void 0;
-          Qe = [(0, Me.l)()], je = [(0, Me.G)()], (0, le.h)(null, null, Qe, {
-            kind: "field",
-            name: "groundColor",
-            static: !1,
-            private: !1,
-            access: {
-              has: ee => "groundColor" in ee,
-              get: ee => ee.groundColor,
-              set: (ee, Qe) => {
-                ee.groundColor = Qe
-              }
-            },
-            metadata: ae
-          }, re, oe), (0, le.h)(null, null, je, {
-            kind: "field",
-            name: "direction",
-            static: !1,
-            private: !1,
-            access: {
-              has: ee => "direction" in ee,
-              get: ee => ee.direction,
-              set: (ee, Qe) => {
-                ee.direction = Qe
-              }
-            },
-            metadata: ae
-          }, Ke, ie), ae && Object.defineProperty(ee, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: ae
-          })
-        })(), ee
-      })(),
-      Ke = !1;
-
-    function ie() {
-      Ke || (Ke = !0, Ye.b.AddNodeConstructor("Light_Type_3", ((ee, Qe) => () => new oe(ee, ae.q.Zero(), Qe))), (0, re.e)("BABYLON.HemisphericLight", oe))
-    }
-  },
-  41040: (ee, Qe, je) => {
-    je.d(Qe, {
-      Color3: () => le.d,
-      e: () => le.h
-    });
-    var le = je(41046);
-    (0, le.j)()
-  },
-  41610: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Me
-    });
-    var le = je(41618);
-    class Me {
-      static GetPlanes(ee) {
-        const Qe = [];
-        for (let je = 0; je < 6; je++) Qe.push(new le.c(0, 0, 0, 0));
-        return Me.GetPlanesToRef(ee, Qe), Qe
-      }
-      static GetNearPlaneToRef(ee, Qe) {
-        const je = ee.m;
-        Qe.normal.x = je[3] + je[2], Qe.normal.y = je[7] + je[6], Qe.normal.z = je[11] + je[10], Qe.d = je[15] + je[14], Qe.normalize()
-      }
-      static GetFarPlaneToRef(ee, Qe) {
-        const je = ee.m;
-        Qe.normal.x = je[3] - je[2], Qe.normal.y = je[7] - je[6], Qe.normal.z = je[11] - je[10], Qe.d = je[15] - je[14], Qe.normalize()
-      }
-      static GetLeftPlaneToRef(ee, Qe) {
-        const je = ee.m;
-        Qe.normal.x = je[3] + je[0], Qe.normal.y = je[7] + je[4], Qe.normal.z = je[11] + je[8], Qe.d = je[15] + je[12], Qe.normalize()
-      }
-      static GetRightPlaneToRef(ee, Qe) {
-        const je = ee.m;
-        Qe.normal.x = je[3] - je[0], Qe.normal.y = je[7] - je[4], Qe.normal.z = je[11] - je[8], Qe.d = je[15] - je[12], Qe.normalize()
-      }
-      static GetTopPlaneToRef(ee, Qe) {
-        const je = ee.m;
-        Qe.normal.x = je[3] - je[1], Qe.normal.y = je[7] - je[5], Qe.normal.z = je[11] - je[9], Qe.d = je[15] - je[13], Qe.normalize()
-      }
-      static GetBottomPlaneToRef(ee, Qe) {
-        const je = ee.m;
-        Qe.normal.x = je[3] + je[1], Qe.normal.y = je[7] + je[5], Qe.normal.z = je[11] + je[9], Qe.d = je[15] + je[13], Qe.normalize()
-      }
-      static GetPlanesToRef(ee, Qe) {
-        Me.GetNearPlaneToRef(ee, Qe[0]), Me.GetFarPlaneToRef(ee, Qe[1]), Me.GetLeftPlaneToRef(ee, Qe[2]), Me.GetRightPlaneToRef(ee, Qe[3]), Me.GetTopPlaneToRef(ee, Qe[4]), Me.GetBottomPlaneToRef(ee, Qe[5])
-      }
-      static IsPointInFrustum(ee, Qe) {
-        for (let je = 0; je < 6; je++)
-          if (Qe[je].dotCoordinate(ee) < 0) return !1;
-        return !0
-      }
-    }
-  },
-  41618: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Me
-    });
-    var le = je(40916);
-    class Me {
-      constructor(ee, Qe, je, Me) {
-        this.normal = new le.q(ee, Qe, je), this.d = Me
-      }
-      XRe() {
-        return [this.normal.x, this.normal.y, this.normal.z, this.d]
-      }
-      clone() {
-        return new Me(this.normal.x, this.normal.y, this.normal.z, this.d)
-      }
-      getClassName() {
-        return "Plane"
-      }
-      getHashCode() {
-        let ee = this.normal.getHashCode();
-        return ee = 397 * ee ^ this.d, ee
-      }
-      normalize() {
-        const ee = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let Qe = 0;
-        return 0 !== ee && (Qe = 1 / ee), this.normal.x *= Qe, this.normal.y *= Qe, this.normal.z *= Qe, this.d *= Qe, this
-      }
-      transform(ee) {
-        const Qe = Me._TmpMatrix;
-        ee.invertToRef(Qe);
-        const je = Qe.m,
-          le = this.normal.x,
-          ae = this.normal.y,
-          Re = this.normal.z,
-          ne = this.d,
-          Ye = le * je[0] + ae * je[1] + Re * je[2] + ne * je[3],
-          re = le * je[4] + ae * je[5] + Re * je[6] + ne * je[7],
-          oe = le * je[8] + ae * je[9] + Re * je[10] + ne * je[11],
-          Ke = le * je[12] + ae * je[13] + Re * je[14] + ne * je[15];
-        return new Me(Ye, re, oe, Ke)
-      }
-      dotCoordinate(ee) {
-        return this.normal.x * ee.x + this.normal.y * ee.y + this.normal.z * ee.z + this.d
-      }
-      copyFromPoints(ee, Qe, je) {
-        const le = Qe.x - ee.x,
-          Me = Qe.y - ee.y,
-          ae = Qe.z - ee.z,
-          Re = je.x - ee.x,
-          ne = je.y - ee.y,
-          Ye = je.z - ee.z,
-          re = Me * Ye - ae * ne,
-          oe = ae * Re - le * Ye,
-          Ke = le * ne - Me * Re,
-          ie = Math.sqrt(re * re + oe * oe + Ke * Ke);
-        let Ae;
-        return Ae = 0 !== ie ? 1 / ie : 0, this.normal.x = re * Ae, this.normal.y = oe * Ae, this.normal.z = Ke * Ae, this.d = -(this.normal.x * ee.x + this.normal.y * ee.y + this.normal.z * ee.z), this
-      }
-      isFrontFacingTo(ee, Qe) {
-        return le.q.Dot(this.normal, ee) <= Qe
-      }
-      signedDistanceTo(ee) {
-        return le.q.Dot(ee, this.normal) + this.d
-      }
-      static FromArray(ee) {
-        return new Me(ee[0], ee[1], ee[2], ee[3])
-      }
-      static FromPoints(ee, Qe, je) {
-        const le = new Me(0, 0, 0, 0);
-        return le.copyFromPoints(ee, Qe, je), le
-      }
-      static FromPositionAndNormal(ee, Qe) {
-        const je = new Me(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(ee, Qe, je)
-      }
-      static FromPositionAndNormalToRef(ee, Qe, je) {
-        return je.normal.fC(Qe), je.normal.normalize(), je.d = -ee.dot(je.normal), je
-      }
-      static SignedDistanceToPlaneFromPositionAndNormal(ee, Qe, je) {
-        const Me = -(Qe.x * ee.x + Qe.y * ee.y + Qe.z * ee.z);
-        return le.q.Dot(je, Qe) + Me
-      }
-    }
-    Me._TmpMatrix = le.b.Identity()
-  },
-  40907: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      Matrix: () => le.b,
-      Quaternion: () => le.f,
-      RegisterMathVector: () => le.j,
-      TmpVectors: () => le.m,
-      Vector2: () => le.o,
-      Qf: () => le.q,
-      Vector4: () => le.u
-    });
-    var le = je(40916);
-    (0, le.j)()
-  },
-  41958: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => le
-    });
-    class le {
-      constructor(ee, Qe, je, le) {
-        this.x = ee, this.y = Qe, this.width = je, this.height = le
-      }
-      toGlobal(ee, Qe) {
-        return new le(this.x * ee, this.y * Qe, this.width * ee, this.height * Qe)
-      }
-      toGlobalToRef(ee, Qe, je) {
-        return je.x = this.x * ee, je.y = this.y * Qe, je.width = this.width * ee, je.height = this.height * Qe, this
-      }
-      clone() {
-        return new le(this.x, this.y, this.width, this.height)
-      }
-    }
-  },
-  44831: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => re
-    });
-    var le = je(40916),
-      Me = je(41046),
-      ae = je(44840),
-      Re = je(44852),
-      ne = je(44871);
-
-    function Ye(ee) {
-      let Qe = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
-      const je = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
-        ae = [],
-        Ye = ee.width || ee.size || 1,
-        re = ee.height || ee.size || 1,
-        oe = ee.depth || ee.size || 1,
-        Ke = ee.wrap || !1;
-      let ie = void 0 === ee.topBaseAt ? 1 : ee.topBaseAt,
-        Ae = void 0 === ee.bottomBaseAt ? 0 : ee.bottomBaseAt;
-      ie = (ie + 4) % 4, Ae = (Ae + 4) % 4;
-      let we = [2, 0, 3, 1][ie],
-        fe = [2, 0, 1, 3][Ae],
-        Ne = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
-      if (Ke) {
-        Qe = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], Ne = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
-        let ee = [
-            [1, 1, 1],
-            [-1, 1, 1],
-            [-1, 1, -1],
-            [1, 1, -1]
-          ],
-          je = [
-            [-1, -1, 1],
-            [1, -1, 1],
-            [1, -1, -1],
-            [-1, -1, -1]
-          ];
-        const le = [17, 18, 19, 16],
-          Me = [22, 23, 20, 21];
-        for (; we > 0;) ee.unshift(ee.pop()), le.unshift(le.pop()), we--;
-        for (; fe > 0;) je.unshift(je.pop()), Me.unshift(Me.pop()), fe--;
-        ee = ee.flat(), je = je.flat(), Ne = Ne.concat(ee).concat(je), Qe.push(le[0], le[2], le[3], le[0], le[1], le[2]), Qe.push(Me[0], Me[2], Me[3], Me[0], Me[1], Me[2])
-      }
-      const Pe = [Ye / 2, re / 2, oe / 2],
-        me = Ne.reduce(((ee, Qe, je) => ee.concat(Qe * Pe[je % 3])), []),
-        pe = 0 === ee.sideOrientation ? 0 : ee.sideOrientation || Re.b.DEFAULTSIDE,
-        ce = ee.faceUV || new Array(6),
-        ve = ee.faceColors,
-        Se = [];
-      for (let Re = 0; Re < 6; Re++) void 0 === ce[Re] && (ce[Re] = new le.u(0, 0, 1, 1)), ve && void 0 === ve[Re] && (ve[Re] = new Me.h(1, 1, 1, 1));
-      for (let le = 0; le < 6; le++)
-        if (ae.push(ce[le].z, ne.e ? 1 - ce[le].w : ce[le].w), ae.push(ce[le].x, ne.e ? 1 - ce[le].w : ce[le].w), ae.push(ce[le].x, ne.e ? 1 - ce[le].y : ce[le].y), ae.push(ce[le].z, ne.e ? 1 - ce[le].y : ce[le].y), ve)
-          for (let ee = 0; ee < 4; ee++) Se.push(ve[le].r, ve[le].g, ve[le].b, ve[le].a);
-      Re.b._ComputeSides(pe, me, Qe, je, ae, ee.frontUVs, ee.backUVs);
-      const he = new Re.b;
-      if (he.indices = Qe, he.positions = me, he.normals = je, he.uvs = ae, ve) {
-        const ee = pe === Re.b.DOUBLESIDE ? Se.concat(Se) : Se;
-        he.colors = ee
-      }
-      return he
-    }
-
-    function re(ee) {
-      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const le = new ae.b(ee, je);
-      Qe.sideOrientation = ae.b._GetDefaultSideOrientation(Qe.sideOrientation), le._originalBuilderSideOrientation = Qe.sideOrientation;
-      return Ye(Qe).applyToMesh(le, Qe.updatable), le
-    }
-    let oe = !1;
-    oe || (oe = !0, Re.b.CreateBox = Ye, ae.b.CreateBox = function(ee, Qe) {
-      return re(ee, {
-        size: Qe,
-        sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
-        updatable: arguments.length > 3 ? arguments[3] : void 0
-      }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    })
-  },
-  44895: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Ke
-    });
-    var le = je(40916),
-      Me = je(44840),
-      ae = je(44852),
-      Re = je(44899),
-      ne = je(44558),
-      Ye = je(42668);
-
-    function re(ee) {
-      const Qe = [],
-        je = [],
-        le = ee.lines,
-        Me = ee.colors,
-        Re = [];
-      let ne = 0;
-      for (let ae = 0; ae < le.length; ae++) {
-        const ee = le[ae];
-        for (let le = 0; le < ee.length; le++) {
-          const {
-            x: Ye,
-            y: re,
-            z: oe
-          } = ee[le];
-          if (je.push(Ye, re, oe), Me) {
-            const ee = Me[ae],
-              {
-                r: Qe,
-                g: je,
-                b: ne,
-                a: Ye
-              } = ee[le];
-            Re.push(Qe, je, ne, Ye)
-          }
-          le > 0 && (Qe.push(ne - 1), Qe.push(ne)), ne++
+          }(tt, yp.current.fieldOfView)
+        } catch (ht) {
+          return console.error("Failed to start the 3D heatmap", ht), void rp(!0)
         }
-      }
-      const Ye = new ae.b;
-      return Ye.indices = Qe, Ye.positions = je, Me && (Ye.colors = Re), Ye
-    }
-
-    function oe(ee) {
-      const Qe = ee.dashSize || 3,
-        je = ee.gapSize || 1,
-        Me = ee.dashNb || 200,
-        Re = ee.points,
-        ne = [],
-        Ye = [],
-        re = le.q.Zero();
-      let oe, Ke, ie, Ae = 0,
-        we = 0;
-      for (ie = 0; ie < Re.length - 1; ie++) Re[ie + 1].subtractToRef(Re[ie], re), Ae += re.length();
-      const fe = Ae / Me,
-        Ne = Qe * fe / (Qe + je);
-      for (ie = 0; ie < Re.length - 1; ie++) {
-        Re[ie + 1].subtractToRef(Re[ie], re), oe = Math.floor(re.length() / fe), re.normalize();
-        for (let ee = 0; ee < oe; ee++) Ke = fe * ee, ne.push(Re[ie].x + Ke * re.x, Re[ie].y + Ke * re.y, Re[ie].z + Ke * re.z), ne.push(Re[ie].x + (Ke + Ne) * re.x, Re[ie].y + (Ke + Ne) * re.y, Re[ie].z + (Ke + Ne) * re.z), Ye.push(we, we + 1), we += 2
-      }
-      const Pe = new ae.b;
-      return Pe.positions = ne, Pe.indices = Ye, Pe
-    }
-
-    function Ke(ee, Qe) {
-      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const le = Qe.instance,
-        Me = Qe.lines,
-        ae = Qe.colors;
-      if (le) {
-        const ee = le.getVerticesData(ne.m.PositionKind);
-        let Qe, je;
-        ae && (Qe = le.getVerticesData(ne.m.ColorKind));
-        let Re = 0,
-          Ye = 0;
-        for (let le = 0; le < Me.length; le++) {
-          const ne = Me[le];
-          for (let Me = 0; Me < ne.length; Me++) ee[Re] = ne[Me].x, ee[Re + 1] = ne[Me].y, ee[Re + 2] = ne[Me].z, ae && Qe && (je = ae[le], Qe[Ye] = je[Me].r, Qe[Ye + 1] = je[Me].g, Qe[Ye + 2] = je[Me].b, Qe[Ye + 3] = je[Me].a, Ye += 4), Re += 3
+        return mp.current = pt, pt.engine.runRenderLoop((() => {
+          const tt = pt.camera;
+          tt.fov !== pt.targetFieldOfView && (tt.fov += (pt.targetFieldOfView - tt.fov) * (tt.fov > pt.targetFieldOfView ? .3 : .2), Math.abs(pt.targetFieldOfView - tt.fov) < 5e-4 && (tt.fov = pt.targetFieldOfView), pt.needsRender = !0), pt.needsRender && (pt.bK.render(), pt.needsRender = !pt.bK.isReady() || !pt.engine.areAllEffectsReady())
+        })), () => {
+          mp.current = null, pt.engine.dispose()
         }
-        return le.updateVerticesData(ne.m.PositionKind, ee, !1, !1), ae && Qe && le.updateVerticesData(ne.m.ColorKind, Qe, !1, !1), le.refreshBoundingInfo(), le
-      }
-      const Ye = !!ae,
-        oe = new Re.e(ee, je, null, void 0, void 0, Ye, Qe.useVertexAlpha, Qe.material);
-      return re(Qe).applyToMesh(oe, Qe.updatable), oe
-    }
-
-    function ie(ee, Qe) {
-      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const le = Qe.colors ? [Qe.colors] : null;
-      return Ke(ee, {
-        lines: [Qe.points],
-        updatable: Qe.updatable,
-        instance: Qe.instance,
-        colors: le,
-        useVertexAlpha: Qe.useVertexAlpha,
-        material: Qe.material
-      }, je)
-    }
-
-    function Ae(ee, Qe) {
-      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const ae = Qe.points,
-        ne = Qe.instance,
-        re = Qe.gapSize || 1,
-        Ke = Qe.dashSize || 3;
-      if (ne) {
-        const ee = ee => {
-          const Qe = le.q.Zero(),
-            je = ee.length / 6;
-          let Me, Re, Ye, re, oe = 0,
-            Ke = 0;
-          for (Ye = 0; Ye < ae.length - 1; Ye++) ae[Ye + 1].subtractToRef(ae[Ye], Qe), oe += Qe.length();
-          const ie = oe / je,
-            Ae = ne._creationDataStorage.dashSize,
-            we = Ae * ie / (Ae + ne._creationDataStorage.gapSize);
-          for (Ye = 0; Ye < ae.length - 1; Ye++)
-            for (ae[Ye + 1].subtractToRef(ae[Ye], Qe), Me = Math.floor(Qe.length() / ie), Qe.normalize(), re = 0; re < Me && Ke < ee.length;) Re = ie * re, ee[Ke] = ae[Ye].x + Re * Qe.x, ee[Ke + 1] = ae[Ye].y + Re * Qe.y, ee[Ke + 2] = ae[Ye].z + Re * Qe.z, ee[Ke + 3] = ae[Ye].x + (Re + we) * Qe.x, ee[Ke + 4] = ae[Ye].y + (Re + we) * Qe.y, ee[Ke + 5] = ae[Ye].z + (Re + we) * Qe.z, Ke += 6, re++;
-          for (; Ke < ee.length;) ee[Ke] = ae[Ye].x, ee[Ke + 1] = ae[Ye].y, ee[Ke + 2] = ae[Ye].z, Ke += 3
-        };
-        return (Qe.dashNb || Qe.dashSize || Qe.gapSize || Qe.useVertexAlpha || Qe.material) && Ye.d.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), ne.updateMeshPositions(ee, !1), ne
-      }
-      const ie = new Re.e(ee, je, null, void 0, void 0, void 0, Qe.useVertexAlpha, Qe.material);
-      return oe(Qe).applyToMesh(ie, Qe.updatable), ie._creationDataStorage = new Me.f, ie._creationDataStorage.dashSize = Ke, ie._creationDataStorage.gapSize = re, ie
-    }
-    let we = !1;
-    we || (we = !0, ae.b.CreateLineSystem = re, ae.b.CreateDashedLines = oe, Me.b.CreateLines = function(ee, Qe) {
-      return ie(ee, {
-        points: Qe,
-        updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-        instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
-      }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }, Me.b.CreateDashedLines = function(ee, Qe, je, le, Me) {
-      return Ae(ee, {
-        points: Qe,
-        dashSize: je,
-        gapSize: le,
-        dashNb: Me,
-        updatable: arguments.length > 6 ? arguments[6] : void 0,
-        instance: arguments.length > 7 ? arguments[7] : void 0
-      }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
-    })
-  },
-  44899: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => ie,
-      i: () => fe
-    });
-    var le, Me, ae = je(41046),
-      Re = je(44558),
-      ne = je(44840),
-      Ye = je(44902),
-      re = je(44709),
-      oe = je(44909),
-      Ke = je(44307);
-    class ie extends ne.b {
-      _isShaderMaterial(ee) {
-        return !!ee && "ShaderMaterial" === ee.getClassName()
-      }
-      constructor(ee) {
-        let Qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          le = arguments.length > 5 ? arguments[5] : void 0,
-          Me = arguments.length > 6 ? arguments[6] : void 0,
-          ne = arguments.length > 7 ? arguments[7] : void 0;
-        super(ee, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, Qe, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = le, this.useVertexAlpha = Me, this.color = new ae.d(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, Qe && (this.color = Qe.color.clone(), this.alpha = Qe.alpha, this.useVertexColor = Qe.useVertexColor, this.useVertexAlpha = Qe.useVertexAlpha), this.intersectionThreshold = .1;
-        const Ye = {
-          attributes: [Re.m.PositionKind],
-          uniforms: ["world", "viewProjection"],
-          needAlphaBlending: !0,
-          defines: [],
-          useClipPlane: null,
-          shaderLanguage: 0
-        };
-        if (this.useVertexAlpha ? Ye.defines.push("#define VERTEXALPHA") : Ye.needAlphaBlending = !1, this.useVertexColor ? (Ye.defines.push("#define VERTEXCOLOR"), Ye.attributes.push(Re.m.ColorKind)) : (Ye.uniforms.push("color"), this._color4 = new ae.h), ne) this.material = ne;
-        else {
-          this.yE().Dw().isWebGPU && !ie.ForceGLSL && (this._shaderLanguage = 1), Ye.shaderLanguage = this._shaderLanguage, Ye.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([je.e(706).then((() => je(58324))), je.e(712).then((() => je(58332)))]) : await Promise.all([je.e(688).then((() => je(58340))), je.e(694).then((() => je(58346)))])
+      }), []), (0, Lt.useEffect)((() => {
+        const tt = kp.current;
+        if (!tt) return;
+        const pt = () => {
+            op.current = !1, Kp(document.pointerLockElement === tt)
+          },
+          ht = () => {
+            op.current && (op.current = !1, qp(!1))
+          },
+          Lt = pt => {
+            const ht = !yp.current.canLock && document.activeElement === tt && 0 !== (1 & pt.buttons);
+            if (document.pointerLockElement !== tt && !ht) return;
+            const Lt = yp.current.mouseSensitivity * Bt.d;
+            lp((tt => function(tt, pt, ht) {
+              const Lt = 2 * Math.PI;
+              return {
+                ...tt,
+                heading: ((tt.heading + pt) % Lt + Lt) % Lt,
+                pitch: Math.max(-Ft, Math.min(Ft, tt.pitch + ht))
+              }
+            }(null !== tt && void 0 !== tt ? tt : yp.current.fittedView, pt.movementX * Lt, pt.movementY * Lt)))
           };
-          const ee = new oe.t("colorShader", this.yE(), "color", Ye, !1);
-          ee.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(ee)
+        return document.addEventListener("pointerlockchange", pt), document.addEventListener("pointerlockerror", ht), document.addEventListener("pointermove", Lt), () => {
+          document.removeEventListener("pointerlockchange", pt), document.removeEventListener("pointerlockerror", ht), document.removeEventListener("pointermove", Lt), document.pointerLockElement === tt && (0, Yt.c)()
         }
-      }
-      getClassName() {
-        return "LinesMesh"
-      }
-      get material() {
-        return this._internalAbstractMeshDataInfo._material
-      }
-      set material(ee) {
-        const Qe = this.material;
-        if (Qe === ee) return;
-        const je = Qe && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(ee), je && Qe?.dispose()
-      }
-      _setInternalMaterial(ee) {
-        this._setMaterial(ee), this.material && (this.material.fillMode = re.b.LineListDrawMode, this.material.disableLighting = !0)
-      }
-      get checkCollisions() {
-        return !1
-      }
-      set checkCollisions(ee) {}
-      _bind(ee, Qe) {
-        if (!this._geometry) return this;
-        const je = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(Qe, je) : this._geometry._bind(Qe, je, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+      }), []), (0, Lt.useEffect)((() => {
+        const tt = mp.current;
+        null !== tt && 0 !== Tp.width && 0 !== Tp.height && (tt.engine.resize(), tt.needsRender = !0)
+      }), [Tp.width, Tp.height]), (0, Lt.useEffect)((() => {
+        const tt = mp.current;
+        null !== tt && (tt.targetFieldOfView = gp * (Bp ? Ct : 1))
+      }), [gp, Bp]), (0, Lt.useEffect)((() => {
+        const tt = mp.current;
+        null !== tt && function(tt, pt, ht, Lt) {
+          const Rt = [],
+            At = [],
+            bt = [],
+            Ut = [];
+          for (let Gt = 0; Gt < pt.count; Gt++) {
+            const tt = pt.values[Gt],
+              et = (0, It.u)(tt, ht, Lt);
+            if (et <= 0) continue;
+            const [kt, mt, Tt] = (0, It.m)((0, It.C)(tt, ht)), Ot = et >= 1;
+            (Ot ? Rt : bt).push(pt.positions[3 * Gt] + .5, pt.positions[3 * Gt + 1] + .5, pt.positions[3 * Gt + 2] + .5), (Ot ? At : Ut).push(kt / 255, mt / 255, Tt / 255, et)
+          }
+          St(tt.cells, Float32Array.from(Rt), Float32Array.from(At), At.length / 4), tt.translucent = {
+            IK: Float32Array.from(bt),
+            colours: Float32Array.from(Ut),
+            count: Ut.length / 4
+          }, tt.translucentSortedFrom = null, Jt(tt), tt.needsRender = !0
+        }(tt, Pp, ht, Wt)
+      }), [Pp, ht, Wt]), (0, Lt.useEffect)((() => {
+        const tt = mp.current;
+        null !== tt && function(tt, pt) {
+          tt.chunkGridOrigin = pt, tt.chunkGridCentre = null, Et(tt)
+        }(tt, nt.min)
+      }), [nt]), (0, Lt.useEffect)((() => {
+        const tt = mp.current;
+        null !== tt && function(tt, pt, ht) {
+          const Lt = [],
+            Rt = [];
+          if (null !== pt) {
+            const {
+              positions: tt,
+              colours: At,
+              count: bt
+            } = pt.surface;
+            for (let pt = 0; pt < bt; pt++) {
+              const bt = [tt[3 * pt], tt[3 * pt + 1], tt[3 * pt + 2]];
+              [0, 1, 2].every((tt => bt[tt] >= ht.min[tt] - dt && bt[tt] <= ht.max[tt] + dt)) && (Lt.push(bt[0] - ht.min[0] + .5, bt[1] - ht.min[1] + .5, bt[2] - ht.min[2] + .5), Rt.push(At[3 * pt] / 255, At[3 * pt + 1] / 255, At[3 * pt + 2] / 255, 1))
+            }
+          }
+          St(tt.schematicBlocks, Float32Array.from(Lt), Float32Array.from(Rt), Rt.length / 4), tt.needsRender = !0
+        }(tt, Zt, nt)
+      }), [Zt, nt]), (0, Lt.useEffect)((() => {
+        const tt = mp.current;
+        null !== tt && null !== tt.chunkGrid && (tt.chunkGrid.isVisible = Mp, tt.needsRender = !0)
+      }), [Mp, nt]), (0, Lt.useEffect)((() => {
+        const tt = mp.current;
+        null !== tt && function(tt, pt, ht) {
           const {
-            r: ee,
-            g: Qe,
-            b: je
-          } = this.color;
-          this._color4.set(ee, Qe, je, this.alpha), this.material.setColor4("color", this._color4)
-        }
-        return this
-      }
-      _draw(ee, Qe, je) {
-        if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const le = this.yE().Dw();
-        return this._unIndexed ? le.drawArraysType(re.b.LineListDrawMode, ee.verticesStart, ee.verticesCount, je) : le.drawElementsType(re.b.LineListDrawMode, ee.indexStart, ee.indexCount, je), this
-      }
-      dispose(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || Qe) && this.material?.dispose(!1, !1, !0), super.dispose(ee)
-      }
-      clone(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          je = arguments.length > 2 ? arguments[2] : void 0;
-        if (Qe && void 0 === Qe._addToSceneRootNodes) {
-          const je = Qe;
-          return je.source = this, new ie(ee, this.yE(), je.parent, je.source, je.doNotCloneChildren)
-        }
-        return new ie(ee, this.yE(), Qe, this, je)
-      }
-      createInstance(ee) {
-        const Qe = new Ae(ee, this);
-        if (this.eZ) {
-          Qe.eZ = {};
-          for (const ee in this.eZ) Qe.eZ[ee] = this.eZ[ee]
-        }
-        return Qe
-      }
-      serialize(ee) {
-        super.serialize(ee), ee.color = this.color.XRe(), ee.alpha = this.alpha
-      }
-      static Parse(ee, Qe) {
-        const je = new ie(ee.name, Qe);
-        return je.color = ae.d.FromArray(ee.color), je.alpha = ee.alpha, je
-      }
+            camera: Lt
+          } = tt;
+          Lt.position.set(pt.position[0], pt.position[1], pt.position[2]), Lt.rotation.set(pt.pitch, pt.heading, 0);
+          const Rt = (ut + 1) * rt.e.Bm * Math.sqrt(3);
+          Lt.maxZ = Math.max(Rt, Math.hypot(...Up(pt.position, Gp(Ap({
+            min: [0, 0, 0],
+            max: ht
+          }), -1))) + 2 * Math.hypot(...ht)), Et(tt), Jt(tt), tt.needsRender = !0
+        }(tt, Zp, Wp)
+      }), [Zp, Wp]), (0, Lt.useEffect)((() => {
+        const tt = mp.current;
+        null !== tt && (tt.targetOutline.isVisible = null !== Np, null !== Np && tt.targetOutline.position.set(Np.x - Xp[0] + .5, Np.y - Xp[1] + .5, Np.z - Xp[2] + .5), tt.needsRender = !0)
+      }), [Np, Xp]);
+      return (0, Dt.jsxs)("div", {
+        className: "StudioHeatmapMap StudioHeatmap3D",
+        ref: ep,
+        children: [(0, Dt.jsx)("canvas", {
+          className: "StudioHeatmapMapCanvas",
+          ref: kp,
+          style: {
+            width: `${Tp.width}px`,
+            height: `${Tp.height}px`
+          },
+          tabIndex: 0,
+          "aria-label": ct("3D heatmap"),
+          onClick: () => {
+            const tt = kp.current;
+            if (null === tt) return;
+            if (tt.focus({
+                preventScroll: !0
+              }), fp || !ip) return;
+            const pt = tt.requestPointerLock();
+            pt instanceof Promise ? pt.catch((tt => {
+              tt instanceof DOMException && ("WrongDocumentError" === tt.name || "NotSupportedError" === tt.name) && qp(!1)
+            })) : op.current = !0
+          },
+          ...wp,
+          onKeyDown: tt => {
+            if (Yp && jt.has(tt.code)) return tt.preventDefault(), void(() => {
+              const tt = kp.current;
+              null !== tt && document.pointerLockElement === tt ? (0, Yt.c)() : null === tt || void 0 === tt || tt.blur()
+            })();
+            const pt = lt[tt.code];
+            return Yp && void 0 !== pt ? (tt.preventDefault(), void Nt(pt)) : Yp && (0, Qt.c)("replayPlayPause", tt.code) && !(0, Qt.c)("Zoom", tt.code) ? (tt.preventDefault(), void(tt.repeat || xt())) : Yp && tt.code === Xt ? (tt.preventDefault(), void wt()) : Yp && tt.code === gt ? (tt.preventDefault(), void lp(null)) : Yp && tt.code === Pt ? (tt.preventDefault(), void Cp((tt => !tt))) : void wp.onKeyDown(tt)
+          },
+          onFocus: () => {
+            Qp(!0)
+          },
+          onBlur: () => {
+            Qp(!1), wp.onBlur()
+          }
+        }), Op && (0, Dt.jsx)("div", {
+          className: "StudioHeatmap3DUnavailable SmallTextLight",
+          children: ct("3D view isn't available in this browser.")
+        }), Yp && (0, Dt.jsx)("div", {
+          className: "StudioHeatmap3DCrosshair"
+        }), (0, Dt.jsx)("div", {
+          className: "StudioHeatmap3DCoordinates SmallTextLight",
+          children: Zp.position.map(((tt, pt) => (tt + Xp[pt]).toFixed(2))).join(" ")
+        }), Mp && (0, Dt.jsx)(zt, {
+          heading: Zp.heading,
+          pitch: Zp.pitch,
+          onViewFrom: tt => {
+            const pt = Gp(tt, -1),
+              ht = 0 === pt[1] ? {
+                heading: Math.atan2(pt[0], pt[2]),
+                pitch: 0
+              } : {
+                heading: Zp.heading,
+                pitch: pt[1] < 0 ? Ft : -Ft
+              };
+            lp(Lp(np, Fp, gp, ht))
+          },
+          onTurn: (tt, pt) => {
+            lp((ht => function(tt, pt, ht, Lt) {
+              return Rp(tt, pt, {
+                heading: tt.heading + ht * Ht,
+                pitch: Math.max(-Ft, Math.min(Ft, tt.pitch + Lt * Ht))
+              })
+            }(null !== ht && void 0 !== ht ? ht : yp.current.fittedView, Ap(np), tt, pt)))
+          },
+          onFlip: () => {
+            lp((tt => function(tt, pt) {
+              return Rp(tt, pt, {
+                heading: tt.heading + Math.PI,
+                pitch: -tt.pitch
+              })
+            }(null !== tt && void 0 !== tt ? tt : yp.current.fittedView, Ap(np))))
+          }
+        }), null !== Np && (0, Dt.jsx)("div", {
+          className: "StudioHeatmapMapReadout SmallTextLight",
+          children: null === Vt ? ct("studio:heatmapBlockReadout", {
+            x: Np.x,
+            y: Np.y,
+            z: Np.z,
+            count: (0, Ot.N)(Np.value)
+          }) : Vt(Np.x, Np.y, Np.z, Np.value)
+        }), (0, Dt.jsxs)("div", {
+          className: "StudioHeatmapMapControls",
+          children: [yt, (0, Dt.jsx)(qt.S, {
+            active: null === jp,
+            onClick: () => {
+              lp(null)
+            },
+            children: (0, Dt.jsx)(ot.e, {
+              name: "eye"
+            })
+          })]
+        })]
+      })
     }
-    ie.ForceGLSL = !1;
-    class Ae extends Ye.d {
-      constructor(ee, Qe) {
-        super(ee, Qe), this.intersectionThreshold = Qe.intersectionThreshold
-      }
-      getClassName() {
-        return "InstancedLinesMesh"
-      }
-    }
-    let we = !1;
 
-    function fe() {
-      we || (we = !0, ne.b._LinesMeshParser = (ee, Qe) => ie.Parse(ee, Qe))
-    }(le = ie.prototype).enableEdgesRendering ?? (le.enableEdgesRendering = (0, Ke.k)("LinesMesh", "enableEdgesRendering")), (Me = Ae.prototype).enableEdgesRendering ?? (Me.enableEdgesRendering = (0, Ke.k)("InstancedLinesMesh", "enableEdgesRendering"))
-  },
-  42664: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ae
-    });
-    var le = je(42668);
-    const Me = (ee, Qe, je) => ee ? ee.getClassName && "Mesh" === ee.getClassName() ? null : !ee.getClassName || "SubMesh" !== ee.getClassName() && "PhysicsBody" !== ee.getClassName() ? ee.clone ? ee.clone() : Array.isArray(ee) ? ee.slice() : je && "object" === typeof ee ? {
-      ...ee
-    } : null : ee.clone(Qe) : null;
-    class ae {
-      static DeepCopy(ee, Qe, je, ae) {
-        let Re = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const ne = function(ee) {
-          const Qe = [];
-          do {
-            const je = Object.getOwnPropertyNames(ee);
-            for (const ee of je) - 1 === Qe.indexOf(ee) && Qe.push(ee)
-          } while (ee = Object.getPrototypeOf(ee));
-          return Qe
-        }(ee);
-        for (const re of ne) {
-          if ("_" === re[0] && (!ae || -1 === ae.indexOf(re))) continue;
-          if (re.endsWith("Observable")) continue;
-          if (je && -1 !== je.indexOf(re)) continue;
-          const ne = ee[re],
-            oe = typeof ne;
-          if ("function" !== oe) try {
-            if ("object" === oe)
-              if (ne instanceof Uint8Array) Qe[re] = Uint8Array.from(ne);
-              else if (ne instanceof Array) {
-              if (Qe[re] = [], ne.length > 0)
-                if ("object" == typeof ne[0])
-                  for (let ee = 0; ee < ne.length; ee++) {
-                    const je = Me(ne[ee], Qe, Re); - 1 === Qe[re].indexOf(je) && Qe[re].push(je)
-                  } else Qe[re] = ne.slice(0)
-            } else Qe[re] = Me(ne, Qe, Re);
-            else Qe[re] = ne
-          } catch (Ye) {
-            le.d.Warn(Ye.message)
-          }
+    function zt(tt) {
+      let {
+        heading: pt,
+        pitch: ht,
+        onViewFrom: Rt,
+        onTurn: At,
+        onFlip: bt
+      } = tt;
+      const {
+        t: Ut
+      } = (0, ft.A)(), Gt = (0, Lt.useRef)(null), et = pp({
+        heading: pt,
+        pitch: ht
+      }), kt = hp(pt), mt = kp(et, kt), Tt = Nt + wt + 2, Ot = yt.flatMap((tt => [1, -1].map((pt => {
+        const ht = Gp(tt.direction, pt);
+        return {
+          ...tt,
+          sign: pt,
+          direction: ht,
+          endX: Tt + ep(ht, kt) * Nt,
+          endY: Tt - ep(ht, mt) * Nt,
+          depth: ep(ht, et)
         }
-      }
-    }
-  },
-  41789: (ee, Qe, je) => {
-    function le() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ee => {
-        const Qe = 16 * Math.random() | 0;
-        return ("x" === ee ? Qe : 3 & Qe | 8).toString(16)
-      }))
-    }
-    je.d(Qe, {
-      d: () => le
-    })
-  },
-  42668: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => le
-    });
-    class le {
-      static _CheckLimit(ee, Qe) {
-        let je = le._LogLimitOutputs[ee];
-        return je ? je.current++ : (je = {
-          limit: Qe,
-          current: 1
-        }, le._LogLimitOutputs[ee] = je), je.current <= je.limit
-      }
-      static _GenerateLimitMessage(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const je = le._LogLimitOutputs[ee];
-        if (!je || !le.MessageLimitReached) return;
-        const Me = this._Levels[Qe];
-        je.current === je.limit && le[Me.name](le.MessageLimitReached.replace(/%LIMIT%/g, "" + je.limit).replace(/%TYPE%/g, Me.name ?? ""))
-      }
-      static _AddLogEntry(ee) {
-        le._LogCache = ee + le._LogCache, le.OnNewCacheEntry && le.OnNewCacheEntry(ee)
-      }
-      static _FormatMessage(ee) {
-        const Qe = ee => ee < 10 ? "0" + ee : "" + ee,
-          je = new Date;
-        return "[" + Qe(je.getHours()) + ":" + Qe(je.getMinutes()) + ":" + Qe(je.getSeconds()) + "]: " + ee
-      }
-      static _LogDisabled(ee, Qe) {}
-      static _LogEnabled() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Qe = arguments.length > 1 ? arguments[1] : void 0,
-          je = arguments.length > 2 ? arguments[2] : void 0;
-        const Me = Array.isArray(Qe) ? Qe[0] : Qe;
-        if (void 0 !== je && !le._CheckLimit(Me, je)) return;
-        const ae = le._FormatMessage(Me),
-          Re = this._Levels[ee],
-          ne = Array.isArray(Qe) ? Qe.slice(1) : [];
-        Re.logFunc && Re.logFunc("BJS - " + ae, ...ne);
-        const Ye = `<div style='color:${Re.color}'>${ae}</div><br>`;
-        le._AddLogEntry(Ye), le._GenerateLimitMessage(Me, ee)
-      }
-      static get LogCache() {
-        return le._LogCache
-      }
-      static ClearLogCache() {
-        le._LogCache = "", le._LogLimitOutputs = {}, le.errorsCount = 0
-      }
-      static set LogLevels(ee) {
-        le.Log = le._LogDisabled, le.Warn = le._LogDisabled, le.Error = le._LogDisabled;
-        const Qe = [le.MessageLogLevel, le.WarningLogLevel, le.ErrorLogLevel];
-        for (const je of Qe)
-          if ((ee & je) === je) {
-            const ee = this._Levels[je];
-            le[ee.name] = le._LogEnabled.bind(le, je)
+      })))).sort(((tt, pt) => pt.depth - tt.depth));
+      return (0, Dt.jsxs)("svg", {
+        className: "StudioHeatmap3DGizmo",
+        width: 2 * Tt,
+        height: 2 * Tt,
+        "aria-hidden": !0,
+        onPointerDown: tt => {
+          var pt, ht;
+          tt.currentTarget.setPointerCapture(tt.pointerId);
+          const Lt = tt.target,
+            Rt = Lt.getAttribute("data-end");
+          Gt.current = {
+            pointerId: tt.pointerId,
+            x: tt.clientX,
+            y: tt.clientY,
+            travel: 0,
+            side: null === Rt ? null : null !== (pt = null === (ht = Ot[Number(Rt)]) || void 0 === ht ? void 0 : ht.direction) && void 0 !== pt ? pt : null,
+            isOnMiddle: Lt.hasAttribute("data-middle")
           }
+        },
+        onPointerMove: tt => {
+          const pt = Gt.current;
+          if (null === pt || pt.pointerId !== tt.pointerId) return;
+          const ht = tt.clientX - pt.x,
+            Lt = tt.clientY - pt.y;
+          pt.x = tt.clientX, pt.y = tt.clientY, pt.travel += Math.abs(ht) + Math.abs(Lt), pt.travel >= Vt && At(ht, Lt)
+        },
+        onPointerUp: tt => {
+          const pt = Gt.current;
+          Gt.current = null, null === pt || pt.pointerId !== tt.pointerId || pt.travel >= Vt || (null !== pt.side ? Rt(pt.side) : pt.isOnMiddle && bt())
+        },
+        onPointerCancel: () => {
+          Gt.current = null
+        },
+        children: [Ot.map(((tt, pt) => {
+          const ht = tt.sign > 0;
+          return (0, Dt.jsxs)("g", {
+            children: [(0, Dt.jsx)("line", {
+              x1: Tt,
+              y1: Tt,
+              x2: tt.endX,
+              y2: tt.endY,
+              stroke: tt.colour,
+              strokeOpacity: ht ? 1 : .5,
+              strokeWidth: 2,
+              strokeLinecap: "round"
+            }), (0, Dt.jsx)("circle", {
+              className: "StudioHeatmap3DGizmoEnd",
+              "data-end": pt,
+              cx: tt.endX,
+              cy: tt.endY,
+              r: ht ? wt : wt - 1,
+              fill: tt.colour,
+              fillOpacity: ht ? 1 : .3,
+              stroke: tt.colour,
+              strokeWidth: ht ? 0 : 1.5,
+              children: (0, Dt.jsx)("title", {
+                children: `${Ut("View from")} ${ht?"+":"\u2212"}${tt.name}`
+              })
+            }), ht && (0, Dt.jsx)("text", {
+              pointerEvents: "none",
+              x: tt.endX,
+              y: tt.endY,
+              fill: "#151515",
+              fontSize: 9,
+              fontWeight: "bold",
+              textAnchor: "middle",
+              dominantBaseline: "central",
+              children: tt.name
+            })]
+          }, `${ht?"+":"-"}${tt.name}`)
+        })), (0, Dt.jsx)("circle", {
+          className: "StudioHeatmap3DGizmoEnd",
+          "data-middle": !0,
+          cx: Tt,
+          cy: Tt,
+          r: xt,
+          fill: "#d0d0d0",
+          fillOpacity: .85,
+          children: (0, Dt.jsx)("title", {
+            children: Ut("View from the opposite side")
+          })
+        })]
+      })
+    }
+
+    function Et(tt) {
+      var pt, ht, Lt;
+      const {
+        chunkGridOrigin: Rt,
+        camera: At
+      } = tt;
+      if (null === Rt) return;
+      const bt = [At.position.x, At.position.y, At.position.z],
+        Ut = [0, 2].map((tt => Math.floor((bt[tt] + Rt[tt]) / rt.e.Bm))),
+        Gt = tt.chunkGridCentre;
+      if (null !== Gt && Gt.every(((tt, pt) => tt === Ut[pt]))) return;
+      const mt = null === (pt = null === (ht = tt.chunkGrid) || void 0 === ht ? void 0 : ht.isVisible) || void 0 === pt || pt;
+      null === (Lt = tt.chunkGrid) || void 0 === Lt || Lt.dispose();
+      const [Ot, ft] = [0, 2].map(((tt, pt) => {
+        const ht = [];
+        for (let Lt = Ut[pt] - ut; Lt <= Ut[pt] + ut + 1; Lt++) ht.push(Lt * rt.e.Bm - Rt[tt]);
+        return ht
+      })), Kt = -Rt[1], it = [];
+      for (const et of ft) it.push([new kt.ar(Ot[0], Kt, et), new kt.ar(Ot[Ot.length - 1], Kt, et)]);
+      for (const et of Ot) it.push([new kt.ar(et, Kt, ft[0]), new kt.ar(et, Kt, ft[ft.length - 1])]);
+      const qt = (0, Tt.b)("Heatmap3DChunkGrid", {
+        lines: it
+      }, tt.bK);
+      qt.color = new et.Color3(.45, .6, .78), qt.GK = !1, qt.isVisible = mt, tt.chunkGrid = qt, tt.chunkGridCentre = Ut, tt.needsRender = !0
+    }
+
+    function St(tt, pt, ht, Lt) {
+      tt.qLt("matrix", function(tt, pt) {
+        const ht = new Float32Array(16 * pt);
+        for (let Lt = 0; Lt < pt; Lt++) {
+          const pt = 16 * Lt;
+          ht[pt] = 1, ht[pt + 5] = 1, ht[pt + 10] = 1, ht[pt + 12] = tt[3 * Lt], ht[pt + 13] = tt[3 * Lt + 1], ht[pt + 14] = tt[3 * Lt + 2], ht[pt + 15] = 1
+        }
+        return ht
+      }(pt, Lt), 16, !0), tt.qLt("color", ht, 4, !0), tt.isVisible = Lt > 0
+    }
+
+    function Jt(tt) {
+      const {
+        camera: pt,
+        translucent: ht
+      } = tt, Lt = [pt.position.x, pt.position.y, pt.position.z], Rt = tt.translucentSortedFrom;
+      if (null !== Rt && Math.hypot(Lt[0] - Rt[0], Lt[1] - Rt[1], Lt[2] - Rt[2]) < Wt) return;
+      tt.translucentSortedFrom = Lt;
+      const At = new Float64Array(ht.count),
+        bt = new Uint32Array(ht.count);
+      for (let et = 0; et < ht.count; et++) {
+        const tt = ht.IK[3 * et] - Lt[0],
+          pt = ht.IK[3 * et + 1] - Lt[1],
+          Rt = ht.IK[3 * et + 2] - Lt[2];
+        At[et] = tt * tt + pt * pt + Rt * Rt, bt[et] = et
+      }
+      bt.sort(((tt, pt) => At[pt] - At[tt]));
+      const Ut = new Float32Array(3 * ht.count),
+        Gt = new Float32Array(4 * ht.count);
+      bt.forEach(((tt, pt) => {
+        Ut.set(ht.IK.subarray(3 * tt, 3 * tt + 3), 3 * pt), Gt.set(ht.colours.subarray(4 * tt, 4 * tt + 4), 4 * pt)
+      })), St(tt.translucentCells, Ut, Gt, ht.count), tt.needsRender = !0
+    }
+
+    function tp(tt, pt) {
+      const ht = (ht, Lt, Rt) => new kt.ar(0 === ht ? tt[0] : pt[0], 0 === Lt ? tt[1] : pt[1], 0 === Rt ? tt[2] : pt[2]),
+        Lt = [];
+      for (const Rt of [0, 1])
+        for (const tt of [0, 1]) Lt.push([ht(0, Rt, tt), ht(1, Rt, tt)], [ht(Rt, 0, tt), ht(Rt, 1, tt)], [ht(Rt, tt, 0), ht(Rt, tt, 1)]);
+      return Lt
+    }
+
+    function pp(tt) {
+      return [Math.sin(tt.heading) * Math.cos(tt.pitch), -Math.sin(tt.pitch), Math.cos(tt.heading) * Math.cos(tt.pitch)]
+    }
+
+    function hp(tt) {
+      return [Math.cos(tt), 0, -Math.sin(tt)]
+    }
+
+    function Lp(tt, pt, ht) {
+      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: nt,
+        pitch: vt
+      };
+      const Rt = [tt.max[0] - tt.min[0], tt.max[1] - tt.min[1], tt.max[2] - tt.min[2]],
+        At = pp(Lt),
+        bt = hp(Lt.heading),
+        Ut = kp(At, bt),
+        Gt = Math.tan(ht / 2),
+        et = Gt * pt;
+      let kt = 1;
+      for (const mt of [-Rt[0] / 2, Rt[0] / 2])
+        for (const tt of [-Rt[1] / 2, Rt[1] / 2])
+          for (const pt of [-Rt[2] / 2, Rt[2] / 2]) {
+            const ht = [mt, tt, pt],
+              Lt = ep(ht, At);
+            kt = Math.max(kt, Math.abs(ep(ht, bt)) / et - Lt, Math.abs(ep(ht, Ut)) / Gt - Lt)
+          }
+      return {
+        position: Up([tt.min[0] + Rt[0] / 2, tt.min[1] + Rt[1] / 2, tt.min[2] + Rt[2] / 2], Gp(At, -kt * Zt)),
+        heading: Lt.heading,
+        pitch: Lt.pitch
       }
     }
-    le.NoneLogLevel = 0, le.MessageLogLevel = 1, le.WarningLogLevel = 2, le.ErrorLogLevel = 4, le.AllLogLevel = 7, le.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", le._LogCache = "", le._LogLimitOutputs = {}, le._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], le.errorsCount = 0, le.Log = le._LogEnabled.bind(le, le.MessageLogLevel), le.Warn = le._LogEnabled.bind(le, le.WarningLogLevel), le.Error = le._LogEnabled.bind(le, le.ErrorLogLevel)
+
+    function Rp(tt, pt, ht) {
+      const Lt = bp(tt),
+        Rt = bp(ht),
+        At = Up(tt.position, Gp(pt, -1)),
+        bt = [0, 1, 2].reduce(((tt, pt) => Up(tt, Gp(Rt[pt], ep(At, Lt[pt])))), [0, 0, 0]);
+      return {
+        position: Up(pt, bt),
+        heading: ht.heading,
+        pitch: ht.pitch
+      }
+    }
+
+    function Ap(tt) {
+      return Gp(Up(tt.min, tt.max), .5)
+    }
+
+    function bp(tt) {
+      const pt = pp(tt),
+        ht = hp(tt.heading);
+      return [pt, ht, kp(pt, ht)]
+    }
+
+    function Up(tt, pt) {
+      return [tt[0] + pt[0], tt[1] + pt[1], tt[2] + pt[2]]
+    }
+
+    function Gp(tt, pt) {
+      return [tt[0] * pt, tt[1] * pt, tt[2] * pt]
+    }
+
+    function ep(tt, pt) {
+      return tt[0] * pt[0] + tt[1] * pt[1] + tt[2] * pt[2]
+    }
+
+    function kp(tt, pt) {
+      return [tt[1] * pt[2] - tt[2] * pt[1], tt[2] * pt[0] - tt[0] * pt[2], tt[0] * pt[1] - tt[1] * pt[0]]
+    }
   },
-  44504: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => le.i
+  40837: (tt, pt, ht) => {
+    ht.d(pt, {
+      C: () => Gt,
+      D: () => mt,
+      c: () => Lt,
+      d: () => Rt,
+      h: () => rt,
+      j: () => Ot,
+      m: () => Ut,
+      p: () => Kt,
+      s: () => Tt,
+      t: () => et,
+      v: () => it,
+      y: () => kt
     });
-    var le = je(44513);
-    (0, le.e)()
+    const Lt = Math.PI / 2 - .001,
+      Rt = .0066 * Math.PI / 180,
+      At = 2 * Math.PI,
+      bt = 1e-9;
+
+    function Ut(tt, pt) {
+      pt.heading = tt.heading, pt.pitch = tt.pitch
+    }
+
+    function Gt(tt, pt) {
+      const ht = pt - tt;
+      return ht - At * Math.floor((ht + Math.PI) / At)
+    }
+
+    function et(tt, pt, ht) {
+      return tt + Gt(tt, pt) * ht
+    }
+
+    function kt(tt) {
+      if (!Number.isFinite(tt)) return tt;
+      const pt = tt - At * Math.floor(tt / At);
+      return pt < At ? pt : 0
+    }
+
+    function mt(tt, pt) {
+      return tt + Gt(tt, pt)
+    }
+
+    function Tt(tt) {
+      return tt < .5 ? 4 * tt * tt * tt : 1 - (-2 * tt + 2) ** 3 / 2
+    }
+
+    function Ot(tt) {
+      return Math.max(-Lt, Math.min(Lt, tt))
+    }
+
+    function rt(tt, pt, ht) {
+      const Lt = Math.cos(pt);
+      return ht[0] = Lt * Math.sin(tt), ht[1] = -Math.sin(pt), ht[2] = Lt * Math.cos(tt), ht
+    }
+
+    function ft(tt, pt, ht, Lt) {
+      const Rt = Math.sqrt(tt * tt + ht * ht);
+      return Rt < bt && Math.abs(pt) < bt || (Rt >= bt && (Lt.heading = Math.atan2(tt, ht)), Lt.pitch = Ot(Math.atan2(-pt, Rt) + 0)), Lt
+    }
+
+    function Kt(tt, pt) {
+      return ft(tt[0], tt[1], tt[2], pt)
+    }
+
+    function it(tt, pt, ht) {
+      return ft(pt[0] - tt[0], pt[1] - tt[1], pt[2] - tt[2], ht)
+    }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,166 +1,166 @@
 export const id = 52;
 export const ids = [52];
 export const modules = {
-  6754: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      startMemoryDebug: () => he
+  7058: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      startMemoryDebug: () => Bt
     });
-    var le = je(2999),
-      Me = je(4462);
-    const ae = 6e4,
-      Re = 5,
-      ne = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const Ye = 900,
-      re = 30;
-    const oe = 2e3,
-      Ke = 20,
-      ie = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
-    class Ae {
-      constructor(ee) {
-        this.startMs = ee, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
+    var Lt = ht(3042),
+      Rt = ht(2792);
+    const At = 6e4,
+      bt = 5,
+      Ut = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const Gt = 900,
+      et = 30;
+    const kt = 2e3,
+      mt = 20,
+      Tt = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
+    class Ot {
+      constructor(tt) {
+        this.startMs = tt, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
       }
-      sample(ee) {
+      sample(tt) {
         this.samples++;
-        for (const je of ie) {
-          const le = we(ee[je]);
-          var Qe;
-          if (null !== le) this.peak.set(je, Math.max(null !== (Qe = this.peak.get(je)) && void 0 !== Qe ? Qe : le, le))
+        for (const ht of Tt) {
+          const Lt = rt(tt[ht]);
+          var pt;
+          if (null !== Lt) this.peak.set(ht, Math.max(null !== (pt = this.peak.get(ht)) && void 0 !== pt ? pt : Lt, Lt))
         }
       }
-      inGame(ee, Qe) {
-        this.sample(Qe), null === this.inGameMs && (this.inGameMs = ee, this.inGameFootprintMiB = we(Qe.footprintMiB), this.inGameGpuMiB = we(Qe.gpuMiB))
+      inGame(tt, pt) {
+        this.sample(pt), null === this.inGameMs && (this.inGameMs = tt, this.inGameFootprintMiB = rt(pt.footprintMiB), this.inGameGpuMiB = rt(pt.gpuMiB))
       }
-      due(ee) {
-        return null !== this.inGameMs ? ee - this.inGameMs >= 6e4 ? "settled" : null : ee - this.startMs >= 3e5 ? "unplayable" : null
+      due(tt) {
+        return null !== this.inGameMs ? tt - this.inGameMs >= 6e4 ? "settled" : null : tt - this.startMs >= 3e5 ? "unplayable" : null
       }
-      line(ee, Qe) {
-        const je = [`join peak (${ee}): joinS=${fe(Qe-this.startMs)}`];
-        null !== this.inGameMs && je.push(`inGameS=${fe(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && je.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && je.push(`inGameGpuMiB=${this.inGameGpuMiB}`), je.push(`samples=${this.samples}`);
-        for (const le of ie) {
-          const ee = this.peak.get(le);
-          void 0 !== ee && je.push(`${le}=${ee}`)
+      line(tt, pt) {
+        const ht = [`join peak (${tt}): joinS=${ft(pt-this.startMs)}`];
+        null !== this.inGameMs && ht.push(`inGameS=${ft(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && ht.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && ht.push(`inGameGpuMiB=${this.inGameGpuMiB}`), ht.push(`samples=${this.samples}`);
+        for (const Lt of Tt) {
+          const tt = this.peak.get(Lt);
+          void 0 !== tt && ht.push(`${Lt}=${tt}`)
         }
-        return je.join(" ")
+        return ht.join(" ")
       }
     }
 
-    function we(ee) {
-      return "number" === typeof ee && Number.isFinite(ee) ? ee : null
+    function rt(tt) {
+      return "number" === typeof tt && Number.isFinite(tt) ? tt : null
     }
 
-    function fe(ee) {
-      return Math.round(ee / 100) / 10
+    function ft(tt) {
+      return Math.round(tt / 100) / 10
     }
-    var Ne = je(20),
-      Pe = je(1028),
-      me = je(28);
-    const pe = [];
-    let ce = 0,
-      ve = null,
-      Se = 0;
+    var Kt = ht(22),
+      it = ht(1028),
+      qt = ht(26);
+    const ot = [];
+    let It = 0,
+      Qt = null,
+      Yt = 0;
 
-    function he() {
-      (0, Me.z)() && (0, Me.I)(ge), Fe(), setInterval(Fe, ae),
+    function Bt() {
+      (0, Rt.q)() && (0, Rt.x)(Ct), Mt(), setInterval(Mt, At),
         function() {
-          let ee = Ne.d.get("gameState");
-          (0, Ne.g)(ee) && Be();
-          me.i.subscribe("appManagerUpdated|gameState", (Qe => {
-            const je = function(ee, Qe, je, le) {
-              return le.loading(Qe) && !le.loading(ee) ? je ? "restart" : "start" : je ? le.inGame(Qe) ? "inGame" : le.loading(Qe) ? null : "end" : null
-            }(ee, Qe, null !== ve, te);
-            if (ee = Qe, "restart" !== je && "end" !== je || ze("left"), "start" === je || "restart" === je) Be();
-            else if ("inGame" === je) {
-              var le;
-              null === (le = ve) || void 0 === le || le.peak.inGame(performance.now(), Ge().snapshot)
+          let tt = Kt.b.get("gameState");
+          (0, Kt.g)(tt) && lt();
+          qt.m.subscribe("appManagerUpdated|gameState", (pt => {
+            const ht = function(tt, pt, ht, Lt) {
+              return Lt.loading(pt) && !Lt.loading(tt) ? ht ? "restart" : "start" : ht ? Lt.inGame(pt) ? "inGame" : Lt.loading(pt) ? null : "end" : null
+            }(tt, pt, null !== Qt, jt);
+            if (tt = pt, "restart" !== ht && "end" !== ht || Xt("left"), "start" === ht || "restart" === ht) lt();
+            else if ("inGame" === ht) {
+              var Lt;
+              null === (Lt = Qt) || void 0 === Lt || Lt.peak.inGame(performance.now(), Dt().snapshot)
             }
           }))
         }()
     }
 
-    function Ge() {
-      var ee;
+    function Dt() {
+      var tt;
       const {
-        client: Qe,
-        playedS: je,
-        snapshot: Me
-      } = (0, Pe.q)(), ae = null !== (ee = Me.wasmMainMiB) && void 0 !== ee ? ee : function() {
+        client: pt,
+        playedS: ht,
+        snapshot: Rt
+      } = (0, it.r)(), At = null !== (tt = Rt.wasmMainMiB) && void 0 !== tt ? tt : function() {
         try {
-          return (0, Pe.Y)((0, le.z)().buffer.byteLength)
+          return (0, it.T)((0, Lt.o)().buffer.byteLength)
         } catch {
           return null
         }
       }();
       return {
-        client: Qe,
-        playedS: je,
+        client: pt,
+        playedS: ht,
         hidden: document.hidden,
         snapshot: {
-          ...Me,
-          wasmMainMiB: ae
+          ...Rt,
+          wasmMainMiB: At
         }
       }
     }
 
-    function Fe() {
-      const ee = Ge(),
-        Qe = function(ee) {
+    function Mt() {
+      const tt = Dt(),
+        pt = function(tt) {
           let {
-            client: Qe,
-            playedS: je,
-            hidden: le,
-            snapshot: Me
-          } = ee;
-          const ae = [`client=${null!==Qe&&void 0!==Qe?Qe:"none"}`];
-          null !== je && ae.push(`playedS=${je}`);
-          const Re = Me.pageAgeS;
-          "number" === typeof Re && ae.push(`pageAgeS=${Re}`), ae.push("hidden=" + (le ? 1 : 0));
-          for (const Ye of ne) {
-            const ee = Me[Ye];
-            "number" === typeof ee && Number.isFinite(ee) && ae.push(`${Ye}=${ee}`)
+            client: pt,
+            playedS: ht,
+            hidden: Lt,
+            snapshot: Rt
+          } = tt;
+          const At = [`client=${null!==pt&&void 0!==pt?pt:"none"}`];
+          null !== ht && At.push(`playedS=${ht}`);
+          const bt = Rt.pageAgeS;
+          "number" === typeof bt && At.push(`pageAgeS=${bt}`), At.push("hidden=" + (Lt ? 1 : 0));
+          for (const Gt of Ut) {
+            const tt = Rt[Gt];
+            "number" === typeof tt && Number.isFinite(tt) && At.push(`${Gt}=${tt}`)
           }
-          return ae.join(" ")
-        }(ee);
-      if (!(0, Me.z)()) return void(0, Me.p)("memory", Qe);
-      pe.push(Qe);
-      const je = ce < re && function(ee) {
+          return At.join(" ")
+        }(tt);
+      if (!(0, Rt.q)()) return void(0, Rt.j)("memory", pt);
+      ot.push(pt);
+      const ht = It < et && function(tt) {
         let {
-          client: Qe,
-          playedS: je,
-          hidden: le,
-          snapshot: Me
-        } = ee;
-        return "home" === Qe && !0 === Me.afterJoin && !le && null !== je && je < Ye
-      }(ee);
-      je && ce++, (je || pe.length >= Re) && ge()
+          client: pt,
+          playedS: ht,
+          hidden: Lt,
+          snapshot: Rt
+        } = tt;
+        return "home" === pt && !0 === Rt.afterJoin && !Lt && null !== ht && ht < Gt
+      }(tt);
+      ht && It++, (ht || ot.length >= bt) && Ct()
     }
 
-    function ge() {
-      for (const ee of pe.splice(0))(0, Me.p)("memory", ee)
+    function Ct() {
+      for (const tt of ot.splice(0))(0, Rt.j)("memory", tt)
     }
-    const te = {
-      loading: Ne.g,
-      inGame: ee => "inGame" === ee
+    const jt = {
+      loading: Kt.g,
+      inGame: tt => "inGame" === tt
     };
 
-    function Be() {
-      if (Se >= Ke) return;
-      const ee = new Ae(performance.now());
-      ee.sample(Ge().snapshot);
-      const Qe = setInterval((() => {
-        ee.sample(Ge().snapshot);
-        const Qe = ee.due(performance.now());
-        null !== Qe && ze(Qe)
-      }), oe);
-      ve = {
-        peak: ee,
-        timer: Qe
+    function lt() {
+      if (Yt >= mt) return;
+      const tt = new Ot(performance.now());
+      tt.sample(Dt().snapshot);
+      const pt = setInterval((() => {
+        tt.sample(Dt().snapshot);
+        const pt = tt.due(performance.now());
+        null !== pt && Xt(pt)
+      }), kt);
+      Qt = {
+        peak: tt,
+        timer: pt
       }
     }
 
-    function ze(ee) {
-      null !== ve && (clearInterval(ve.timer), Se++, (0, Me.p)("memory", ve.peak.line(ee, performance.now())), ve = null)
+    function Xt(tt) {
+      null !== Qt && (clearInterval(Qt.timer), Yt++, (0, Rt.j)("memory", Qt.peak.line(tt, performance.now())), Qt = null)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

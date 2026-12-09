@@ -1,796 +1,769 @@
 export const id = 164;
 export const ids = [164];
 export const modules = {
-  8649: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      loadPageShaderPackCompiler: () => wQ
+  39718: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Jt,
+      g: () => Lp,
+      k: () => zt,
+      l: () => pp,
+      n: () => Et,
+      q: () => St
     });
-    var le = {};
-    je.r(le), je.d(le, {
-      TRe: () => Me,
-      Wk: () => ae,
-      default: () => Oe,
-      URe: () => Re,
-      qRe: () => ne,
-      initSync: () => ke,
-      Do: () => Ye,
-      JRe: () => re,
-      WRe: () => oe,
-      CRe: () => Ke,
-      jU: () => ie,
-      yRe: () => Ae,
-      Zk: () => we,
-      IRe: () => fe
-    });
-    class Me {
-      static __wrap(ee) {
-        const Qe = Object.create(Me.prototype);
-        return Qe.__wbg_ptr = ee, Pe.register(Qe, Qe.__wbg_ptr, Qe), Qe
-      }
-      __destroy_into_raw() {
-        const ee = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Pe.unregister(this), ee
-      }
-      free() {
-        const ee = this.__destroy_into_raw();
-        se.hlI4(ee, 0)
-      }
-      get HRe() {
-        let ee, Qe;
+    var Lt = ht(3042),
+      Rt = ht(3063),
+      At = ht(39684),
+      bt = ht(8997),
+      Ut = ht(6975),
+      Gt = ht(3058),
+      et = ht(3050),
+      kt = ht(39724),
+      mt = ht(39730);
+    const Tt = Reflect.apply,
+      Ot = "undefined" === typeof Worker ? void 0 : Worker,
+      rt = Ot?.prototype.postMessage,
+      ft = Ot?.prototype.terminate,
+      Kt = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      it = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      qt = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      ot = function() {
         try {
-          const je = se.Fvnz(this.__wbg_ptr);
-          return ee = je[0], Qe = je[1], he(je[0], je[1])
-        } finally {
-          se.OiXv(ee, Qe, 1)
+          return (0, Ut.j)(Ot, "Worker", !0) && (0, Ut.j)(rt, "postMessage") && (0, Ut.j)(ft, "terminate") && (0, Ut.j)(qt, "buffer") && void 0 !== Kt && void 0 !== it
+        } catch {
+          return !1
+        }
+      }();
+    let It = !1;
+
+    function Qt() {
+      return ot && !It
+    }
+    class Yt {
+      worker = null;
+      failed = !1;
+      constructor() {
+        if (Qt()) try {
+          this.worker = Dt(), Tt(Kt, this.worker, ["error", () => {
+            this.failed = !0
+          }])
+        } catch {
+          this.stop()
         }
       }
-      get features() {
-        const ee = se.GNCi(this.__wbg_ptr);
-        var Qe = pe(ee[0], ee[1]);
-        return se.OiXv(ee[0], 4 * ee[1], 4), Qe
+      take() {
+        const tt = this.worker;
+        if (this.worker = null, null !== tt && this.failed) throw Tt(ft, tt, []), new Error("it did not run");
+        return tt
       }
-      get hooks() {
-        const ee = se.YtEP(this.__wbg_ptr);
-        var Qe = ce(ee[0], ee[1]).slice();
-        return se.OiXv(ee[0], 1 * ee[1], 1), Qe
+      stop() {
+        const tt = this.worker;
+        this.worker = null, null !== tt && Tt(ft, tt, [])
       }
-      mapValidationMessage(ee, Qe, je, le, Me) {
-        let ae, Re;
+    }
+    class Bt {
+      decoded;
+      worker;
+      reject;
+      constructor(tt, pt, ht, Lt, At) {
         try {
-          const re = se.gWbu(this.__wbg_ptr, ee, Qe, je, me(le), me(Me));
-          var ne = re[0],
-            Ye = re[1];
-          if (re[3]) throw ne = 0, Ye = 0, qe(re[2]);
-          return ae = ne, Re = Ye, he(ne, Ye)
-        } finally {
-          se.OiXv(ae, Re, 1)
+          this.worker = At?.take() ?? Dt()
+        } catch (Ut) {
+          throw It = !0, new Error(`The zstd decoder's worker did not start: ${(0,Gt.h)(Ut)}`)
         }
+        const bt = this.worker;
+        this.decoded = (0, Rt.f)(((pt, Rt) => {
+          this.reject = Rt;
+          const At = (tt, pt) => {
+            Tt(Kt, bt, [tt, pt])
+          };
+          At("message", (tt => {
+            Lt();
+            try {
+              const Lt = Tt(it, tt, []);
+              if (!0 === Lt) pt();
+              else {
+                if ("string" === typeof Lt) throw Lt.startsWith(Gt.e) && (It = !0), new Error(Lt);
+                ht(Lt, Tt(et.v, Lt, []))
+              }
+            } catch (Ut) {
+              Rt(Ut)
+            }
+          })), At("error", (() => {
+            It = !0, Rt(new Error("The zstd decoder's worker did not run"))
+          })), At("messageerror", (() => {
+            Rt(new Error(`${tt}'s decoder sent a piece that could not be read`))
+          }))
+        })), (0, et.X)(this.decoded), Tt(rt, bt, [
+          [tt, pt]
+        ])
       }
-      get moduleCodes() {
-        const ee = se.JKZM(this.__wbg_ptr);
-        var Qe = pe(ee[0], ee[1]);
-        return se.OiXv(ee[0], 4 * ee[1], 4), Qe
+      push(tt) {
+        Tt(rt, this.worker, [tt, [Tt(qt, tt, [])]])
       }
-      get sRe() {
-        let ee, Qe;
+      end() {
+        Tt(rt, this.worker, [null])
+      }
+      markWorkerFailed() {
+        It = !0
+      }
+      fail(tt) {
+        this.reject(tt), this.terminate()
+      }
+      terminate() {
+        Tt(ft, this.worker, [])
+      }
+    }
+
+    function Dt() {
+      if (globalThis.Worker !== Ot) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(ht.p + ht.u(89), ht.b), {
+        name: "wasmZstdDecoder",
+        type: "module"
+      })
+    }
+    const Mt = Reflect.apply,
+      Ct = ArrayBuffer,
+      jt = "undefined" === typeof Response ? void 0 : Response,
+      lt = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      Xt = function() {
+        let tt;
+        void 0 !== lt && new lt({
+          __proto__: null,
+          start(pt) {
+            const {
+              enqueue: ht,
+              close: Lt,
+              error: Rt
+            } = Object.getPrototypeOf(pt);
+            tt = {
+              enqueue: ht,
+              close: Lt,
+              error: Rt
+            }
+          }
+        }, {
+          __proto__: null
+        });
+        return tt
+      }(),
+      st = function() {
         try {
-          const je = se.w3I1(this.__wbg_ptr);
-          return ee = je[0], Qe = je[1], he(je[0], je[1])
-        } finally {
-          se.OiXv(ee, Qe, 1)
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== Xt && (0, Ut.j)(jt, "Response", !0) && (0, Ut.j)(lt, "ReadableStream", !0) && (0, Ut.j)(Xt.enqueue, "enqueue") && (0, Ut.j)(Xt.close, "close") && (0, Ut.j)(Xt.error, "error") && (0, Ut.j)(et.ab, "body") && (0, Ut.j)(et.P, "getReader") && (0, Ut.j)(et.Z, "read")
+        } catch {
+          return !1
         }
-      }
-      get reads() {
-        const ee = se.fsWH(this.__wbg_ptr);
-        var Qe = pe(ee[0], ee[1]);
-        return se.OiXv(ee[0], 4 * ee[1], 4), Qe
-      }
-      get validationModuleCodes() {
-        const ee = se.HQNj(this.__wbg_ptr);
-        var Qe = pe(ee[0], ee[1]);
-        return se.OiXv(ee[0], 4 * ee[1], 4), Qe
-      }
-      get validationModuleKeys() {
-        const ee = se.KP7Z(this.__wbg_ptr);
-        var Qe = ce(ee[0], ee[1]).slice();
-        return se.OiXv(ee[0], 1 * ee[1], 1), Qe
-      }
-      get variantFlags() {
-        const ee = se.qLyw(this.__wbg_ptr);
-        var Qe, je, le = (Qe = ee[0], je = ee[1], Qe >>>= 0, (null !== Ge && 0 !== Ge.byteLength || (Ge = new Uint16Array(se.memory.buffer)), Ge).subarray(Qe / 2, Qe / 2 + je)).slice();
-        return se.OiXv(ee[0], 2 * ee[1], 2), le
-      }
-      get bRe() {
-        let ee, Qe;
+      }();
+    async function dt(tt, pt, ht, Lt, At, bt, Ut) {
+      const kt = new Ct(pt),
+        {
+          controller: mt,
+          compiled: Tt
+        } = function(tt) {
+          try {
+            let tt;
+            const pt = new lt({
+                __proto__: null,
+                start(pt) {
+                  tt = pt
+                }
+              }, {
+                __proto__: null
+              }),
+              ht = new jt(pt, {
+                __proto__: null,
+                headers: {
+                  __proto__: null,
+                  "Content-Type": "application/wasm"
+                }
+              });
+            return {
+              controller: tt,
+              compiled: (0, et.X)((0, et.B)((0, et.db)(ht)))
+            }
+          } catch (pt) {
+            throw new Error(`${tt} could not be streamed into a compile: ${(0,Gt.h)(pt)}`)
+          }
+        }(tt),
+        {
+          enqueue: Ot,
+          close: rt,
+          error: ft
+        } = Xt,
+        Kt = tt => {
+          try {
+            Mt(ft, mt, [tt])
+          } catch {}
+        };
+      let it = 0;
+      const qt = (ht, Lt) => {
+        if (it + Lt > pt) throw new Error(`${tt} decoded past its module's ${pt} bytes`);
+        Mt(et.bb, new et.p(kt), [new et.p(ht), it]);
         try {
-          const je = se.CU9P(this.__wbg_ptr);
-          return ee = je[0], Qe = je[1], he(je[0], je[1])
-        } finally {
-          se.OiXv(ee, Qe, 1)
+          Mt(Ot, mt, [new et.p(kt, it, Lt)])
+        } catch {}
+        it += Lt
+      };
+      let ot, It;
+      try {
+        ot = new Bt(tt, pt, qt, Lt, Ut)
+      } catch (st) {
+        throw Kt(st), st
+      }
+      const Qt = tt => {
+        ot.fail(tt), void 0 !== It && Wt(It)
+      };
+      let Yt = !1;
+      ht.addEventListener("abort", (() => {
+        Yt && ot.markWorkerFailed(), Qt(new Error(`${tt} stalled`))
+      }), {
+        once: !0
+      }), (0, Rt.q)(Tt, (() => {}), Qt);
+      try {
+        let bt;
+        try {
+          bt = await fetch(tt, {
+            signal: ht
+          })
+        } catch (st) {
+          throw new Error(`Fetching ${tt} failed: ${(0,Gt.h)(st)}`)
         }
+        const {
+          ok: Ut,
+          status: kt,
+          body: mt
+        } = function(tt, pt) {
+          try {
+            const {
+              ok: tt,
+              status: ht
+            } = pt;
+            return {
+              ok: tt,
+              status: ht,
+              body: Mt(et.ab, pt, [])
+            }
+          } catch {
+            throw new Error(`${tt} came in a response a page script made`)
+          }
+        }(tt, bt);
+        if (!Ut) throw new Error(`Fetching ${tt} failed: HTTP ${kt}`);
+        Lt();
+        const Tt = Mt(et.P, mt, []);
+        It = Tt;
+        const Ot = () => {
+          Wt(Tt)
+        };
+        for ((0, Rt.q)(ot.decoded, Ot, Ot);;) {
+          let pt;
+          try {
+            pt = await Mt(et.Z, Tt, [])
+          } catch (st) {
+            throw new Error(`Downloading ${tt} failed: ${(0,Gt.h)(st)}`)
+          }
+          if (pt.done) break;
+          Lt(), ot.push(pt.value)
+        }
+        if (Yt = !0, ot.end(), await ot.decoded, At(), it !== pt) throw new Error(`${tt} ended before its module did`)
+      } catch (st) {
+        throw Kt(st), Qt(st), st
       }
-    }
-
-    function ae(ee, Qe, je, le, ae, Re, ne) {
-      const Ye = Ue(ee, se.q05Z),
-        re = be,
-        oe = Ue(Qe, se.q05Z),
-        Ke = be,
-        ie = Ue(je, se.q05Z),
-        Ae = be,
-        we = Te(le, se.q05Z),
-        fe = be,
-        Ne = Ue(ae, se.q05Z),
-        Pe = be,
-        me = Ue(Re, se.q05Z),
-        pe = be,
-        ce = Ue(ne, se.q05Z),
-        ve = be,
-        Se = se.udgI(Ye, re, oe, Ke, ie, Ae, we, fe, Ne, Pe, me, pe, ce, ve);
-      if (Se[2]) throw qe(Se[1]);
-      return Me.__wrap(Se[0])
-    }
-
-    function Re() {
-      const ee = se.qqxY();
-      var Qe = pe(ee[0], ee[1]);
-      return se.OiXv(ee[0], 4 * ee[1], 4), Qe
-    }
-
-    function ne() {
-      const ee = se.trNv();
-      var Qe = pe(ee[0], ee[1]);
-      return se.OiXv(ee[0], 4 * ee[1], 4), Qe
-    }
-
-    function Ye() {
-      se.AUB7()
-    }
-
-    function re(ee, Qe, je, le, Me) {
-      let ae, Re;
+      ot.terminate();
       try {
-        const re = Ue(ee, se.q05Z),
-          oe = be,
-          Ke = Te(Qe, se.q05Z),
-          ie = be,
-          Ae = Ue(je, se.q05Z),
-          we = be,
-          fe = Te(le, se.q05Z),
-          Ne = be,
-          Pe = function(ee, Qe) {
-            const je = Qe(1 * ee.length, 1) >>> 0;
-            return te().set(ee, je / 1), be = ee.length, je
-          }(Me, se.q05Z),
-          me = be,
-          pe = se.ayBR(re, oe, Ke, ie, Ae, we, fe, Ne, Pe, me);
-        var ne = pe[0],
-          Ye = pe[1];
-        if (pe[3]) throw ne = 0, Ye = 0, qe(pe[2]);
-        return ae = ne, Re = Ye, he(ne, Ye)
-      } finally {
-        se.OiXv(ae, Re, 1)
-      }
+        Mt(rt, mt, [])
+      } catch {}
+      const Dt = await Tt;
+      return void 0 !== bt && await (0, et.y)(tt, new et.p(kt), {
+        sha256: bt.sha256,
+        onMismatch: () => {}
+      }), Dt
     }
 
-    function oe() {
-      let ee, Qe;
+    function Wt(tt) {
       try {
-        const je = se.qUiF();
-        return ee = je[0], Qe = je[1], he(je[0], je[1])
-      } finally {
-        se.OiXv(ee, Qe, 1)
-      }
+        (0, et.X)(tt.cancel())
+      } catch {}
     }
+    const ut = ".zst.bin",
+      Pt = 1e3;
+    let gt = null;
 
-    function Ke(ee) {
-      let Qe, je;
+    function Ft(tt) {
+      return gt ??= function() {
+        const tt = new Map,
+          pt = "bloxd_wasm_webgpu:5800113,bloxd_wasm_webgl:6362095,bloxd_wasm_webgl1:5210713,bloxd_wasm_workers:222024,bloxd_wasm_models:479401,bloxd_wasm_client:3845584";
+        for (const ht of pt?.split(",") ?? []) {
+          const [pt = "", Lt] = ht.split(":"), Rt = Number(Lt);
+          Number.isInteger(Rt) && Rt > 0 && tt.set(pt, Rt)
+        }
+        return tt
+      }(), gt.get(tt)
+    }
+    async function nt(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const Lt = Ft(tt.name);
+      if (void 0 === Lt) return vt(await Zt(tt, pt, ht), "cold-wasm");
+      const At = st ? new Yt : null;
+      let bt;
       try {
-        const ae = se.WCDz(ee);
-        var le = ae[0],
-          Me = ae[1];
-        if (ae[3]) throw le = 0, Me = 0, qe(ae[2]);
-        return Qe = le, je = Me, he(le, Me)
+        if ((0, mt.c)(tt.url()) && await async function(tt) {
+            const pt = new AbortController;
+            let ht;
+            const Lt = (0, Rt.f)((tt => {
+              ht = setTimeout((() => {
+                pt.abort(), tt(null)
+              }), Pt)
+            }));
+            try {
+              const ht = fetch(tt.href, {
+                  cache: "only-if-cached",
+                  mode: "same-origin",
+                  signal: pt.signal
+                }),
+                At = await (0, Rt.o)([ht, Lt]);
+              return !!At?.ok && ((0, et.X)(At.body.cancel()), !0)
+            } catch {
+              return !1
+            } finally {
+              clearTimeout(ht)
+            }
+          }(tt.url())) return At?.stop(), await async function(tt, pt, ht, Lt) {
+          let Rt = !1;
+          const At = ht && {
+            sha256: ht.sha256,
+            onMismatch: () => {
+              Rt = !0
+            }
+          };
+          try {
+            return vt(await Zt(tt, At, {
+              ...Lt,
+              reloadOnMismatch: !1
+            }), "warm")
+          } catch (bt) {
+            const At = await yt(tt, pt, ht, null);
+            if (null === At) {
+              if (!Rt) throw bt;
+              console.warn(`${(0,Gt.h)(bt)}: downloading it again past the HTTP cache`);
+              const pt = await Zt(tt, ht, {
+                ...Lt,
+                reload: !0
+              });
+              return ht?.onReloaded?.(), vt(pt, "warm-reloaded")
+            }
+            return console.warn(`${tt.url().href} from the HTTP cache failed: ${(0,Gt.h)(bt)}: loaded its copy instead`), (0, kt.i)(tt), vt(At, Rt ? "warm-refused" : "warm-broken")
+          }
+        }(tt, Lt, pt, ht);
+        bt = await yt(tt, Lt, pt, At)
       } finally {
-        se.OiXv(Qe, je, 1)
+        At?.stop()
       }
+      return null !== bt ? ((0, kt.j)(tt), vt(bt, "cold-worker")) : vt(await Zt(tt, pt, ht), "cold-wasm")
     }
 
-    function ie() {
-      return se.ezse() >>> 0
-    }
-
-    function Ae() {
-      let ee, Qe;
-      try {
-        const je = se.AJBf();
-        return ee = je[0], Qe = je[1], he(je[0], je[1])
-      } finally {
-        se.OiXv(ee, Qe, 1)
-      }
-    }
-
-    function we(ee, Qe) {
-      let je, le;
-      try {
-        const Re = Ue(ee, se.q05Z),
-          ne = be,
-          Ye = Te(Qe, se.q05Z),
-          re = be,
-          oe = se.xQq7(Re, ne, Ye, re);
-        var Me = oe[0],
-          ae = oe[1];
-        if (oe[3]) throw Me = 0, ae = 0, qe(oe[2]);
-        return je = Me, le = ae, he(Me, ae)
-      } finally {
-        se.OiXv(je, le, 1)
-      }
-    }
-
-    function fe(ee) {
-      let Qe, je;
-      try {
-        const ae = se.lCNy(me(ee));
-        var le = ae[0],
-          Me = ae[1];
-        if (ae[3]) throw le = 0, Me = 0, qe(ae[2]);
-        return Qe = le, je = Me, he(le, Me)
-      } finally {
-        se.OiXv(Qe, je, 1)
-      }
-    }
-
-    function Ne() {
+    function vt(tt, pt) {
       return {
         __proto__: null,
-        HioJ: {
-          __proto__: null,
-          xzMx: function(ee, Qe) {
-            return me(Error(he(ee, Qe)))
-          },
-          sCOG: function(ee) {
-            return null === Be(ee)
-          },
-          Vklk: function(ee) {
-            return "string" === typeof Be(ee)
-          },
-          lsEj: function(ee, Qe) {
-            const je = Be(Qe),
-              le = "string" === typeof je ? je : void 0;
-            var Me, ae = void 0 === (Me = le) || null === Me ? 0 : function(ee, Qe, je) {
-                if (void 0 === je) {
-                  const je = ye.encode(ee),
-                    le = Qe(je.length, 1) >>> 0;
-                  return te().subarray(le, le + je.length).set(je), be = je.length, le
-                }
-                let le = ee.length,
-                  Me = Qe(le, 1) >>> 0;
-                const ae = te();
-                let Re = 0;
-                for (; Re < le; Re++) {
-                  const Qe = ee.charCodeAt(Re);
-                  if (Qe > 127) break;
-                  ae[Me + Re] = Qe
-                }
-                if (Re !== le) {
-                  0 !== Re && (ee = ee.slice(Re)), Me = je(Me, le, le = Re + 3 * ee.length, 1) >>> 0;
-                  const Qe = te().subarray(Me + Re, Me + le);
-                  Re += ye.encodeInto(ee, Qe).written, Me = je(Me, le, Re, 1) >>> 0
-                }
-                return be = Re, Me
-              }(le, se.q05Z, se.qmT9),
-              Re = be;
-            Se().setInt32(ee + 4, Re, !0), Se().setInt32(ee + 0, ae, !0)
-          },
-          QzDg: function(ee, Qe) {
-            throw new Error(he(ee, Qe))
-          },
-          uPEy: function(ee, Qe) {
-            return Be(ee).charCodeAt(Qe >>> 0)
-          },
-          mEBP: function(ee, Qe) {
-            console.error(he(ee, Qe))
-          },
-          kdtG: function(ee) {
-            return Be(ee).length
-          },
-          le65: function(ee, Qe) {
-            return me(he(ee, Qe))
-          },
-          FrOV: function(ee) {
-            qe(ee)
-          }
-        }
+        module: tt,
+        path: pt
       }
     }
-    Symbol.dispose && (Me.prototype[Symbol.dispose] = Me.prototype.free);
-    const Pe = "undefined" === typeof FinalizationRegistry ? {
-      register: () => {},
-      unregister: () => {}
-    } : new FinalizationRegistry((ee => se.hlI4(ee, 1)));
 
-    function me(ee) {
-      Le === ze.length && ze.push(ze.length + 1);
-      const Qe = Le;
-      return Le = ze[Qe], ze[Qe] = ee, Qe
-    }
-
-    function pe(ee, Qe) {
-      ee >>>= 0;
-      const je = Se(),
-        le = [];
-      for (let Me = ee; Me < ee + 4 * Qe; Me += 4) le.push(qe(je.getUint32(Me, !0)));
-      return le
-    }
-
-    function ce(ee, Qe) {
-      return ee >>>= 0, te().subarray(ee / 1, ee / 1 + Qe)
-    }
-    let ve = null;
-
-    function Se() {
-      return null !== ve && ve.buffer === se.memory.buffer || (ve = new DataView(se.memory.buffer)), ve
-    }
-
-    function he(ee, Qe) {
-      return function(ee, Qe) {
-        Ce += Qe, Ce >= We && (Je = new TextDecoder("utf-8", {
-          ignoreBOM: !0,
-          fatal: !0
-        }), Je.decode(), Ce = Qe);
-        return Je.decode(te().subarray(ee, ee + Qe))
-      }(ee >>> 0, Qe)
-    }
-    let Ge = null;
-    let Fe = null;
-    let ge = null;
-
-    function te() {
-      return null !== ge && 0 !== ge.byteLength || (ge = new Uint8Array(se.memory.buffer)), ge
-    }
-
-    function Be(ee) {
-      return ze[ee]
-    }
-    let ze = new Array(1024).fill(void 0);
-    ze.push(void 0, null, !0, !1);
-    let Le = ze.length;
-
-    function Te(ee, Qe) {
-      const je = Qe(4 * ee.length, 4) >>> 0;
-      return (null !== Fe && 0 !== Fe.byteLength || (Fe = new Uint32Array(se.memory.buffer)), Fe).set(ee, je / 4), be = ee.length, je
-    }
-
-    function Ue(ee, Qe) {
-      const je = Qe(4 * ee.length, 4) >>> 0,
-        le = Se();
-      for (let Me = 0; Me < ee.length; Me++) le.setUint32(je + 4 * Me, me(ee[Me]), !0);
-      return be = ee.length, je
-    }
-
-    function qe(ee) {
-      const Qe = Be(ee);
-      return function(ee) {
-        ee < 1028 || (ze[ee] = Le, Le = ee)
-      }(ee), Qe
-    }
-    let Je = new TextDecoder("utf-8", {
-      ignoreBOM: !0,
-      fatal: !0
-    });
-    Je.decode();
-    const We = 2146435072;
-    let Ce = 0;
-    const ye = new TextEncoder;
-    "encodeInto" in ye || (ye.encodeInto = function(ee, Qe) {
-      const je = ye.encode(ee);
-      return Qe.set(je), {
-        read: ee.length,
-        written: je.length
-      }
-    });
-    let Ie, He, se, be = 0;
-
-    function de(ee, Qe) {
-      return He = ee, se = ee.exports, Ie = Qe, ve = null, Ge = null, Fe = null, ge = null, se.AjOE(), se
-    }
-
-    function ke(ee) {
-      if (void 0 !== se) return se;
-      void 0 !== ee && (Object.getPrototypeOf(ee) === Object.prototype ? ({
-        module: ee
-      } = ee) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const Qe = Ne();
-      ee instanceof WebAssembly.Module || (ee = new WebAssembly.Module(ee));
-      return de(new WebAssembly.Instance(ee, Qe), ee)
-    }
-    async function Oe(ee) {
-      if (void 0 !== se) return se;
-      void 0 !== ee && (Object.getPrototypeOf(ee) === Object.prototype ? ({
-        module_or_path: ee
-      } = ee) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const Qe = Ne();
-      ("string" === typeof ee || "function" === typeof Request && ee instanceof Request || "function" === typeof URL && ee instanceof URL) && (ee = fetch(ee));
-      const {
-        instance: je,
-        module: le
-      } = await async function(ee, Qe) {
-        if ("function" === typeof Response && ee instanceof Response) {
-          if (!ee.ok) throw new Error(`failed to fetch Wasm: ${ee.status} ${ee.statusText} fetching '${ee.url}'`);
-          if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(ee, Qe)
-          } catch (je) {
-            if (! function(ee) {
-                switch (ee) {
-                  case "basic":
-                  case "cors":
-                  case "default":
-                    return !0
-                }
-                return !1
-              }(ee.type) || "application/wasm" === ee.headers.get("Content-Type")) throw je;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", je)
-          }
-          const le = await ee.arrayBuffer();
-          return await WebAssembly.instantiate(le, Qe)
-        } {
-          const je = await WebAssembly.instantiate(ee, Qe);
-          return je instanceof WebAssembly.Instance ? {
-            instance: je,
-            module: ee
-          } : je
+    function Zt(tt, pt, ht) {
+      return void 0 === Ft(tt.name) ? (0, et.H)(tt.url(), pt, ht) : (0, et.H)(tt.url(), pt, {
+        ...ht,
+        hideThen: !0,
+        onDownloaded: () => {
+          (0, mt.k)(tt.url()), ht.onDownloaded?.()
         }
-      }(await ee, Qe);
-      return de(je, le)
+      })
     }
-    var Xe = je(3003),
-      xe = je(8658);
-    class Ee extends Error {
-      stage;
-      constructor(ee, Qe) {
-        super((0, Xe.E)(ee, Qe), {
-          cause: Qe
-        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = ee
-      }
-    }
-    let Ve = null,
-      ue = null;
-
-    function Ze() {
-      return Ve ? Promise.resolve(Ve) : (ue || (ue = async function() {
-        let ee;
-        try {
-          ee = await (0, Xe.F)(new je.U(je(8667)), (0, xe.e)("bloxd_wasm_shader_pack", "optional"))
-        } catch (Qe) {
-          throw new Ee((0, Xe.I)(Qe), Qe)
-        }
-        try {
-          await Oe({
-            module_or_path: ee
-          })
-        } catch (Qe) {
-          throw new Ee("instantiate", Qe)
-        }
-        return Ve = le, Ve
-      }(), ue.then(void 0, (() => {
-        ue = null
-      }))), ue)
-    }
-    var De = je(8669);
-
-    function eQ(ee) {
-      let [Qe, je, le, Me] = ee;
-      const ae = {
-        file: Qe,
-        line: je,
-        message: le
-      };
-      return Me && (ae.variants = Me.map(De.i)), ae
-    }
-
-    function QQ(ee) {
-      return JSON.parse(ee).map(eQ)
-    }
-
-    function jQ(ee, Qe) {
-      if (!Number.isInteger(ee) || ee < 0 || ee > 4294967295) throw new Error(`${Qe} ${ee} is not a whole number from 0 to 4294967295`);
-      return ee
-    }
-
-    function lQ(ee) {
-      return [ee.named.map((ee => ee.name)), Uint32Array.from(ee.named, (ee => jQ(ee.id, "Texture ID")))]
-    }
-    const MQ = new WeakMap;
-    const aQ = new WeakMap,
-      RQ = new WeakSet;
-
-    function nQ(ee, Qe) {
-      if (RQ.has(ee)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+    async function yt(tt, pt, ht, Lt) {
+      if (!st || !Qt()) return null;
+      const Rt = tt.url(),
+        At = `${Rt.href}${ut}`;
       try {
-        return Qe()
-      } catch (je) {
-        throw je instanceof WebAssembly.RuntimeError && RQ.add(ee), je
+        return await (0, et.cb)(At, ((tt, Rt, bt) => dt(At, pt, tt, Rt, bt, ht, Lt)))
+      } catch (bt) {
+        return console.warn(`${(0,Gt.h)(bt)}: loading ${Rt.href} instead`), null
       }
     }
+    let Nt = null,
+      wt = !1;
+    const xt = new Map,
+      Ht = new Map;
+    let Vt = null;
 
-    function YQ(ee) {
-      let Qe = aQ.get(ee);
-      if (!Qe) {
-        let je, le;
-        Qe = {
-          Wk: (Qe, je) => nQ(ee, (() => function(ee, Qe, je) {
-            const le = ee.Wk(Qe.map((ee => ee.path)), Qe.map((ee => ee.source)), ...lQ(je), je.aliases.map((ee => ee.name)), je.aliases.map((ee => ee.texture)), je.aliases.map((ee => ee.kind)));
-            let Me = !1;
-            try {
-              const ee = le.validationModuleCodes,
-                Qe = Array.from(le.validationModuleKeys, ((Qe, je) => ({
-                  key: (0, De.i)(Qe),
-                  code: ee[je]
-                }))),
-                je = {
-                  errors: QQ(le.HRe),
-                  offInStrict: QQ(le.sRe),
-                  warnings: QQ(le.bRe),
-                  variants: (0, De.c)(le),
-                  validationModules: Qe,
-                  features: le.features
-                };
-              return Qe.forEach(((ee, Qe) => {
-                MQ.set(ee, {
-                  pack: le,
-                  index: Qe
-                })
-              })), Me = Qe.length > 0, je
-            } finally {
-              Me || le.free()
-            }
-          }(ee, Qe, je))),
-          mapValidationMessage: (Qe, je) => {
-            const le = MQ.get(Qe);
-            if (!le) throw new Error("mapValidationMessage takes a validation module this compiler made");
-            return eQ(JSON.parse(nQ(ee, (() => le.pack.mapValidationMessage(le.index, je.lineNum, je.linePos, je.message, je.type)))))
-          },
-          JRe: Qe => nQ(ee, (() => function(ee, Qe) {
-            const je = new Int32Array(Qe.length),
-              le = [];
-            return Qe.forEach(((ee, Qe) => {
-              je[Qe] = ee.variants ? ee.variants.length : -1;
-              for (const je of ee.variants ?? []) le.push((0, De.e)(je))
-            })), QQ(ee.JRe(Qe.map((ee => ee.file)), Uint32Array.from(Qe, (ee => jQ(ee.line, "Diagnostic line"))), Qe.map((ee => ee.message)), je, Uint8Array.from(le)))
-          }(ee, Qe))),
-          Zk: Qe => nQ(ee, (() => ee.Zk(...lQ(Qe)))),
-          get SHADER_PACK_HEADER_VERSION() {
-            return je ??= nQ(ee, (() => ee.yRe())), je
-          },
-          get DEFAULT_SHADER_PACK_FILES() {
-            return le ??= nQ(ee, (() => {
-              const Qe = ee.qRe();
-              return ee.URe().map(((ee, je) => ({
-                path: ee,
-                source: Qe[je]
-              })))
-            })), le
-          },
-          IRe: Qe => nQ(ee, (() => ee.IRe(Qe))),
-          resolveHeader: Qe => nQ(ee, (() => ee.CRe((0, De.e)(Qe)))),
-          WRe: () => nQ(ee, (() => ee.WRe()))
-        }, aQ.set(ee, Qe)
-      }
-      return Qe
+    function ct(tt) {
+      const pt = pt => tt.filter((tt => xt.get(tt)?.state === pt)).length,
+        ht = pt("compiled");
+      return ht > 0 && ht === tt.length ? "compiled" : ht + pt("compiling") > 0 ? "compiling" : "none"
     }
-    var rQ = je(5372),
-      oQ = je(976),
-      KQ = je(5014);
-    const iQ = "bloxdShaderPackWasmFailureReported";
-    let AQ = null;
 
-    function wQ() {
-      return AQ ??= async function() {
-        if ("undefined" === typeof WebAssembly) return fQ("unsupported", "This browser has no WebAssembly"), null;
-        const ee = (0, KQ.loadShaderPackTextures)().then((() => !0), (ee => (console.error("Could not load the shader pack textures, so shader packs can't run", ee), !1)));
-        try {
-          await (0, oQ.o)();
-          const Qe = await async function() {
-            let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ze;
-            return YQ(await ee())
-          }();
-          return await ee ? Qe : null
-        } catch (Qe) {
-          const ee = Qe instanceof Error ? Qe.message : String(Qe);
-          return fQ(rQ.b[Qe instanceof Ee ? Qe.stage : "instantiate"], ee), null
+    function zt() {
+      return Vt ?? ct([...xt.keys()])
+    }
+
+    function Et(tt, pt, ht) {
+      return null === Nt ? Nt = tp(tt, pt, ht?.memoryMaximumBytes) : tt !== Nt.build ? console.warn(`Bloxd wasm: ${tt.name} was asked for after ${Nt.build.name} started loading, which this thread keeps`) : pt.name !== Nt.workers.name && console.warn(`Bloxd wasm: ${pt.name} was asked for workers after ${Nt.workers.name}, which this thread keeps`), ht?.reloadFailedDownload && !wt && (0, Lt.Z)() && (wt = !0, Nt = tp(Nt.build, Nt.workers, Nt.memoryMaximumBytes)), Nt.loaded
+    }
+
+    function St(tt) {
+      return null === Nt ? (0, Rt.f)((tt => {
+        tt(!1)
+      })) : ((0, Lt.Y)() && (Nt = tp(Nt.build, Nt.workers, tt ?? Nt.memoryMaximumBytes)), Nt.loaded)
+    }
+
+    function Jt(tt, pt) {
+      if (null !== Nt) return (0, Rt.d)([]);
+      const ht = tt.filter((tt => !xt.has(tt.name))).map((tt => {
+        const ht = new AbortController,
+          Lt = () => {
+            Ut.downloaded = !1, null !== Nt && ht.abort()
+          },
+          Ut = {
+            compiled: (0, At.b)((() => Zt(tt, (0, bt.c)(tt.name, "ahead"), {
+              priority: pt,
+              pA: ht.signal,
+              onDownloaded: () => {
+                Ut.downloaded = !0
+              },
+              onRefetch: Lt,
+              retries: {
+                onRetry: Lt
+              }
+            }))),
+            cancel: ht,
+            downloaded: !1,
+            state: "compiling"
+          };
+        return xt.set(tt.name, Ut), (0, Rt.f)((pt => {
+          (0, Rt.q)(Ut.compiled, (() => {
+            Ut.downloaded = !0, Ut.state = "compiled", pt()
+          }), (Lt => {
+            Ut.state = "failed", ht.signal.aborted || console.warn(`Bloxd wasm: ${tt.name}'s compile ahead of the load failed: the load compiles it afresh`, Lt), pt()
+          }))
+        }))
+      }));
+      return (0, Rt.d)(ht)
+    }
+
+    function tp(tt, pt, ht) {
+      Vt ??= ct(pt.name === tt.name ? [tt.name] : [tt.name, pt.name]);
+      const At = (0, Lt.E)((async () => {
+        (0, Ut.A)(), Ht.clear();
+        const ht = hp(tt),
+          Lt = pt.name === tt.name ? ht : hp(pt);
+        for (const {
+            cancel: tt
+          }
+          of xt.values()) tt.abort();
+        xt.clear(), await (0, Rt.d)([ht, Lt]);
+        const At = await ht,
+          bt = await Lt;
+        return (0, Ut.A)(), {
+          module: At,
+          workerModule: bt
         }
-      }(), AQ
-    }
-
-    function fQ(ee, Qe) {
-      (0, rQ.g)(iQ, `Shader pack wasm ${ee}, so shader packs can't run: ${Qe}`, Qe, `shader_pack_${ee}`)
-    }
-  },
-  8667: (ee, Qe, je) => {
-    ee.exports = je.p + "static/media/bloxd_wasm_shader_pack_bg.10a78bacc9d03747c7d5.wasm"
-  },
-  8658: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Re
-    });
-    var le = je(3003),
-      Me = je(6681),
-      ae = je(6669);
-
-    function Re(ee, Qe) {
-      const je = Object.prototype.hasOwnProperty.call(Me.e, ee) ? Me.e[ee]() : void 0;
-      if (void 0 !== je) return {
-        sha256: je,
-        onMismatch: () => {
-          (0, ae.x)(ee, Qe)
-        },
-        onReloaded: () => {
-          (0, ae.x)(ee, "reload")
-        }
-      };
-      throw new le.h(`${ee} has no release digest, so this build refuses it`)
-    }
-  },
-  8669: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => te,
-      c: () => Be,
-      e: () => Ge,
-      i: () => he
-    });
-    var le = je(8677);
-    const Me = 8,
-      ae = 3,
-      Re = 1,
-      ne = 2,
-      Ye = 4,
-      re = 8,
-      oe = 16,
-      Ke = 32,
-      ie = 64,
-      Ae = 128,
-      we = 256,
-      fe = 512,
-      Ne = 1024,
-      Pe = 2048,
-      me = 16384,
-      pe = 32768,
-      ce = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", le.m, le.k];
-
-    function ve(ee) {
-      if (!ee) return 0;
-      const Qe = ce.indexOf(ee);
-      if (Qe <= 0) throw new Error(`"${ee}" is not a shader pack hook function`);
-      return Qe
-    }
-
-    function Se(ee) {
-      if (0 === ee) return null;
-      const Qe = ce[ee];
-      if (void 0 === Qe) throw new Error(`${ee} is not a shader pack hook function id`);
-      return Qe
-    }
-
-    function he(ee) {
-      const Qe = le.e.length;
+      }), tt, ht);
       return {
-        strict: ee >= Qe,
-        program: le.e[ee % Qe]
+        build: tt,
+        workers: pt,
+        memoryMaximumBytes: ht,
+        loaded: At
       }
     }
 
-    function Ge(ee) {
-      return Number(ee.strict) * le.e.length + le.e.indexOf(ee.program)
+    function pp(tt) {
+      return Ht.get(tt)
     }
 
-    function Fe(ee) {
-      return "" === ee ? [] : ee.split(" ")
-    }
-
-    function ge(ee) {
-      if (null === ee) return 0;
-      if (ee === le.m) return we;
-      if (ee === le.k) return fe;
-      throw new Error(`"${ee}" is not what bloxdSky calls`)
-    }
-
-    function te(ee) {
-      const Qe = {
-        variantFlags: new Uint16Array(Me),
-        hooks: new Uint8Array(Me * ae),
-        moduleCodes: Array(Me).fill(""),
-        reads: Array(2 * Me).fill("")
-      };
-      for (const je of ee) {
-        const ee = Ge(je.key),
-          le = (ee, Qe) => null === je.hooks.surface || je.reads.fragment.includes(ee) ? 0 : Qe;
-        Qe.variantFlags[ee] = (je.sceneDepth ? Re : 0) | (je.movesVertices ? ne : 0) | (je.sunShadow ? Ye : 0) | (je.airShadow ? re : 0) | (je.discards ? oe : 0) | le("localPosition", Ke) | le("enchantSpeed", ie) | le("enchantTier", Ae) | ge(je.sky) | (je.noise ? Ne : 0) | (je.stars ? Pe : 0) | (je.texel ? me : 0) | (je.skyCells ? pe : 0), Qe.hooks[ee * ae] = ve(je.hooks.vertex), Qe.hooks[ee * ae + 1] = ve(je.hooks.surface), Qe.hooks[ee * ae + 2] = ve(je.hooks.light), Qe.moduleCodes[ee] = je.moduleCode, Qe.reads[2 * ee] = je.reads.vertex.join(" "), Qe.reads[2 * ee + 1] = je.reads.fragment.join(" ")
-      }
-      if (ee.some((ee => void 0 !== ee.retryModuleCode))) {
-        const je = Array(Me).fill("");
-        for (const Qe of ee) je[Ge(Qe.key)] = Qe.retryModuleCode ?? "";
-        Qe.moduleCodes.push(...je)
-      }
-      return Qe
-    }
-
-    function Be(ee) {
-      const {
-        hooks: Qe,
-        moduleCodes: je,
-        reads: Ke
-      } = ee;
-      return Array.from(ee.variantFlags, ((ee, ie) => {
-        const Ae = ie * ae,
-          ce = je[Me + ie];
-        return {
-          key: he(ie),
-          hooks: {
-            vertex: Se(Qe[Ae]),
-            surface: Se(Qe[Ae + 1]),
-            light: Se(Qe[Ae + 2])
+    function hp(tt) {
+      let pt = performance.now();
+      const ht = xt.get(tt.name);
+      xt.delete(tt.name);
+      const Lt = !0 === ht?.downloaded ? ht : void 0;
+      return void 0 !== ht && void 0 === Lt && ht.cancel.abort(), (0, Rt.f)(((ht, bt) => {
+        const Ut = (Lt, Rt) => {
+            Ht.set(tt.name, {
+              path: Rt,
+              ms: performance.now() - pt
+            }), ht(Lt)
           },
-          moduleCode: je[ie],
-          sceneDepth: 0 !== (ee & Re),
-          sunShadow: 0 !== (ee & Ye),
-          airShadow: 0 !== (ee & re),
-          movesVertices: 0 !== (ee & ne),
-          discards: 0 !== (ee & oe),
-          sky: 0 !== (ee & we) ? le.m : 0 !== (ee & fe) ? le.k : null,
-          noise: 0 !== (ee & Ne),
-          stars: 0 !== (ee & Pe),
-          texel: 0 !== (ee & me),
-          skyCells: 0 !== (ee & pe),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(je[ie]),
-          reads: {
-            vertex: Fe(Ke[2 * ie]),
-            fragment: Fe(Ke[2 * ie + 1])
-          },
-          ...ce ? {
-            retryModuleCode: ce
-          } : {}
-        }
+          Gt = () => {
+            (0, Rt.q)(Rp(tt, "load", {}, (() => {
+              (0, At.f)() && (pt = performance.now())
+            })), (tt => {
+              let {
+                module: pt,
+                path: ht
+              } = tt;
+              Ut(pt, ht)
+            }), bt)
+          };
+        void 0 === Lt ? Gt() : (0, Rt.q)(Lt.compiled, (tt => {
+          Ut(tt, "ahead")
+        }), Gt)
       }))
     }
+    async function Lp(tt, pt) {
+      const {
+        module: ht
+      } = await Rp(tt, "optional", {
+        retries: pt
+      });
+      return ht
+    }
+    async function Rp(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        Lt = arguments.length > 3 ? arguments[3] : void 0;
+      const Rt = () => (Lt?.(), nt(tt, (0, bt.c)(tt.name, pt), ht));
+      return await ("optional" === pt ? (0, At.d)(Rt) : (0, At.b)(Rt))
+    }
   },
-  8677: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => le,
-      h: () => ae,
-      k: () => Re,
-      m: () => Me,
-      q: () => re,
-      r: () => oe,
-      t: () => ne,
-      x: () => Ye
+  39684: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Gt,
+      d: () => et,
+      f: () => kt,
+      j: () => At
     });
-    const le = ["terrain", "liquid", "model", "sky"],
-      Me = "bloxdSkyLight",
-      ae = "bloxdSky",
-      Re = "bloxdDefaultSkyLight";
+    var Lt = ht(3063);
+    let Rt = null;
 
-    function ne() {
-      const ee = [];
-      for (const Qe of [!1, !0])
-        for (const je of le) ee.push({
-          strict: Qe,
-          program: je
-        });
-      return ee
+    function At() {
+      if (null === Rt) {
+        const tt = (0, Lt.f)((tt => {
+          tt()
+        }));
+        Rt = {
+          core: tt,
+          optional: tt
+        }
+      }
     }
 
-    function Ye(ee) {
-      return `${ee.strict?"strict":"allow"}.${ee.program}`
+    function bt(tt) {
+      return (0, Lt.f)((pt => {
+        const ht = () => {
+          pt()
+        };
+        (0, Lt.q)(tt, ht, ht)
+      }))
     }
 
-    function re(ee) {
-      return !ee.hooks.vertex && !ee.hooks.surface && !ee.hooks.light
+    function Ut(tt, pt) {
+      return (0, Lt.f)(((ht, Rt) => {
+        const At = () => {
+          let tt;
+          try {
+            tt = pt()
+          } catch (At) {
+            return void Rt(At)
+          }(0, Lt.q)(tt, ht, Rt)
+        };
+        (0, Lt.q)(tt, At, At)
+      }))
     }
 
-    function oe(ee, Qe) {
-      return "off" !== Qe && (null === ee || ee.some((ee => ee.key.strict === ("strict" === Qe) && !re(ee))))
+    function Gt(tt) {
+      if (null === Rt) return tt();
+      const pt = Ut(Rt.core, tt);
+      return Rt.core = bt(pt), pt
+    }
+
+    function et(tt) {
+      if (null === Rt) return tt();
+      const pt = Rt.optional,
+        ht = Ut((0, Lt.f)((tt => {
+          const ht = () => {
+              tt()
+            },
+            At = () => {
+              (0, Lt.q)((0, Lt.f)((tt => {
+                const pt = () => {
+                  const ht = Rt?.core;
+                  if (void 0 === ht) return void tt();
+                  const At = () => {
+                    Rt?.core === ht ? tt() : pt()
+                  };
+                  (0, Lt.q)(ht, At, At)
+                };
+                pt()
+              })), ht, ht)
+            };
+          (0, Lt.q)(pt, At, At)
+        })), tt);
+      return Rt.optional = bt(ht), ht
+    }
+
+    function kt() {
+      return null !== Rt
+    }
+  },
+  8997: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt
+    });
+    var Lt = ht(3050),
+      Rt = ht(6987),
+      At = ht(6975);
+
+    function bt(tt, pt) {
+      const ht = Object.prototype.hasOwnProperty.call(Rt.d, tt) ? Rt.d[tt]() : void 0;
+      if (void 0 !== ht) return {
+        sha256: ht,
+        onMismatch: () => {
+          (0, At.y)(tt, pt)
+        },
+        onReloaded: () => {
+          (0, At.y)(tt, "reload")
+        }
+      };
+      throw new Lt.l(`${tt} has no release digest, so this build refuses it`)
+    }
+  },
+  39724: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => kt,
+      f: () => mt,
+      i: () => et,
+      j: () => Gt
+    });
+    var Lt = ht(3058),
+      Rt = ht(3050),
+      At = ht(39730);
+    const bt = new Map;
+    let Ut = null;
+
+    function Gt(tt) {
+      const pt = tt.url();
+      bt.set(pt.href, {
+        url: pt,
+        replace: !0 === bt.get(pt.href)?.replace
+      })
+    }
+
+    function et(tt) {
+      const pt = tt.url();
+      (0, At.h)(pt), bt.set(pt.href, {
+        url: pt,
+        replace: !0
+      })
+    }
+
+    function kt() {
+      let tt = 0;
+      for (const {
+          url: pt,
+          replace: ht
+        }
+        of bt.values())(0, At.d)(pt, ht) && tt++;
+      return {
+        due: bt.size - tt,
+        filledBefore: tt
+      }
+    }
+
+    function mt() {
+      return Ut ??= async function() {
+        const tt = {
+          downloaded: 0,
+          failed: 0
+        };
+        for (const [ht, {
+            url: Ut,
+            replace: Gt
+          }] of [...bt])
+          if ((0, At.d)(Ut, Gt)) bt.delete(ht);
+          else {
+            try {
+              await (0, Rt.J)(Ut, {
+                priority: "low",
+                cache: Gt ? "reload" : "default",
+                keep: !1
+              })
+            } catch (pt) {
+              console.warn(`Bloxd wasm: ${ht} didn't download for the HTTP cache: its next load takes its copy again: ${(0,Lt.h)(pt)}`), tt.failed++;
+              continue
+            }
+            bt.delete(ht), (0, At.l)(Ut, Gt), tt.downloaded++
+          } return tt
+      }().finally((() => {
+        Ut = null
+      })), Ut
+    }
+  },
+  39730: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => mt,
+      d: () => ft,
+      h: () => Ot,
+      k: () => Tt,
+      l: () => Kt
+    });
+    const Lt = "bloxd-wasmDownloaded",
+      Rt = "bloxd-wasmFilled",
+      At = 12;
+
+    function bt(tt) {
+      return tt.pathname.slice(tt.pathname.lastIndexOf("/") + 1)
+    }
+
+    function Ut(tt) {
+      try {
+        if ("undefined" === typeof localStorage) return null;
+        const pt = JSON.parse(localStorage.getItem(tt) ?? "[]");
+        return Array.isArray(pt) ? pt.filter((tt => "string" === typeof tt)) : []
+      } catch (pt) {
+        return console.warn(`Bloxd wasm: the record ${tt} could not be read: taking it as empty`, pt), null
+      }
+    }
+
+    function Gt(tt, pt, ht) {
+      try {
+        localStorage.setItem(tt, JSON.stringify(pt.slice(-At)))
+      } catch (Lt) {
+        console.warn(`Bloxd wasm: ${ht}`, Lt)
+      }
+    }
+
+    function et(tt, pt) {
+      return tt.filter((tt => tt !== pt))
+    }
+
+    function kt(tt, pt, ht) {
+      const Lt = Ut(tt);
+      null !== Lt && Gt(tt, [...et(Lt, pt), pt], ht)
+    }
+
+    function mt(tt) {
+      return function(tt, pt) {
+        return Ut(tt)?.includes(bt(pt)) ?? !1
+      }(Lt, tt)
+    }
+
+    function Tt(tt) {
+      kt(Lt, bt(tt), `${bt(tt)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
+    }
+
+    function Ot(tt) {
+      const pt = Ut(Lt),
+        ht = bt(tt);
+      !0 === pt?.includes(ht) && Gt(Lt, et(pt, ht), `${ht} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
+    }
+
+    function rt(tt, pt) {
+      return pt ? `${bt(tt)}#replace` : bt(tt)
+    }
+
+    function ft(tt, pt) {
+      return Ut(Rt)?.includes(rt(tt, pt)) ?? !1
+    }
+
+    function Kt(tt, pt) {
+      kt(Rt, rt(tt, pt), `${bt(tt)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), Tt(tt)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

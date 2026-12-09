@@ -1,377 +1,377 @@
 export const id = 10;
 export const ids = [10];
 export const modules = {
-  40440: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Ne,
-      e: () => me,
-      f: () => Ae,
-      h: () => ce,
-      i: () => ie,
-      j: () => pe,
-      l: () => Pe
+  40774: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Kt,
+      i: () => qt,
+      j: () => Ot,
+      k: () => It,
+      l: () => Tt,
+      m: () => ot,
+      q: () => it
     });
-    var le = je(37090),
-      Me = je(3916),
-      ae = je(3923),
-      Re = je(11034),
-      ne = je(1765),
-      Ye = je(39934),
-      re = je(69),
-      oe = je(89),
-      Ke = je(1515);
+    var Lt = ht(37430),
+      Rt = ht(3981),
+      At = ht(3986),
+      bt = ht(11320),
+      Ut = ht(1760),
+      Gt = ht(40267),
+      et = ht(64),
+      kt = ht(77),
+      mt = ht(1504);
 
-    function ie() {
-      var ee;
-      return (0, ne.f)(Me.g, (0, Me.D)()), (0, Ke.jsx)(Ke.Fragment, {
-        children: null === (ee = (0, Me.D)()) || void 0 === ee ? void 0 : ee.content
+    function Tt() {
+      var tt;
+      return (0, Ut.i)(Rt.e, (0, Rt.v)()), (0, mt.jsx)(mt.Fragment, {
+        children: null === (tt = (0, Rt.v)()) || void 0 === tt ? void 0 : tt.content
       })
     }
 
-    function Ae(ee) {
-      var Qe;
+    function Ot(tt) {
+      var pt;
       let {
-        show: je
-      } = ee;
-      (0, ne.f)(Me.g, (0, Me.D)());
-      const Ye = null === (Qe = (0, Me.D)()) || void 0 === Qe ? void 0 : Qe.menu;
-      return (0, re.useEffect)((() => {
-        var ee;
-        je || (null === Ye || void 0 === Ye || null === (ee = Ye.onClose) || void 0 === ee || ee.call(Ye), (0, ae.p)())
-      }), [je, Ye]), (0, re.useEffect)((() => je ? (0, Re.f)(ae.y, ae.f) : void 0), [je]), (0, Ke.jsx)(le.e, {
-        showing: je,
+        show: ht
+      } = tt;
+      (0, Ut.i)(Rt.e, (0, Rt.v)());
+      const Gt = null === (pt = (0, Rt.v)()) || void 0 === pt ? void 0 : pt.menu;
+      return (0, et.useEffect)((() => {
+        var tt;
+        ht || (null === Gt || void 0 === Gt || null === (tt = Gt.onClose) || void 0 === tt || tt.call(Gt), (0, At.r)())
+      }), [ht, Gt]), (0, et.useEffect)((() => ht ? (0, bt.d)(At.B, At.g) : void 0), [ht]), (0, mt.jsx)(Lt.c, {
+        showing: ht,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Ye || void 0 === Ye ? void 0 : Ye.content
+        children: null === Gt || void 0 === Gt ? void 0 : Gt.content
       })
     }
-    const we = new Map;
+    const rt = new Map;
 
-    function fe(ee) {
-      let Qe = we.get(ee);
-      return Qe || (Qe = new Ye.d, we.set(ee, Qe)), Qe
+    function ft(tt) {
+      let pt = rt.get(tt);
+      return pt || (pt = new Gt.d, rt.set(tt, pt)), pt
     }
 
-    function Ne(ee) {
+    function Kt(tt) {
       let {
-        placement: Qe = "bottom"
-      } = ee;
-      const je = (0, re.useRef)(null);
-      return (0, re.useLayoutEffect)((() => fe(Qe).claim(je.current)), [Qe]), (0, Ke.jsx)("div", {
-        ref: je,
-        id: `clientGameHud-${Qe}`,
+        placement: pt = "bottom"
+      } = tt;
+      const ht = (0, et.useRef)(null);
+      return (0, et.useLayoutEffect)((() => ft(pt).claim(ht.current)), [pt]), (0, mt.jsx)("div", {
+        ref: ht,
+        id: `clientGameHud-${pt}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Pe(ee) {
-      return (0, Ye.h)(fe(ee))
+    function it(tt) {
+      return (0, Gt.h)(ft(tt))
     }
 
-    function me(ee) {
+    function qt(tt) {
       let {
-        children: Qe,
-        placement: je = "bottom"
-      } = ee;
-      const le = Pe(je);
-      return le ? (0, oe.createPortal)(Qe, le) : null
+        children: pt,
+        placement: ht = "bottom"
+      } = tt;
+      const Lt = it(ht);
+      return Lt ? (0, kt.createPortal)(pt, Lt) : null
     }
-    const pe = new Ye.d;
+    const ot = new Gt.d;
 
-    function ce() {
-      const ee = (0, Ye.h)(pe);
-      return (0, Ke.jsx)("div", {
+    function It() {
+      const tt = (0, Gt.h)(ot);
+      return (0, mt.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === ee ? void 0 : {
-          "--top-hud-floor": `${ee}px`
+        style: null === tt ? void 0 : {
+          "--top-hud-floor": `${tt}px`
         },
-        children: (0, Ke.jsx)(Ne, {
+        children: (0, mt.jsx)(Kt, {
           placement: "topCentre"
         })
       })
     }
   },
-  6941: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => ie
+  7235: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Tt
     });
-    var le = je(1315),
-      Me = je.n(le),
-      ae = je(1676),
-      Re = je(1782),
-      ne = je(4625),
-      Ye = je(799),
-      re = je(4581),
-      oe = je(5683),
-      Ke = je(1515);
+    var Lt = ht(1330),
+      Rt = ht.n(Lt),
+      At = ht(1679),
+      bt = ht(1771),
+      Ut = ht(4685),
+      Gt = ht(781),
+      et = ht(4649),
+      kt = ht(5950),
+      mt = ht(1504);
 
-    function ie(ee) {
+    function Tt(tt) {
       let {
-        game: Qe
-      } = ee;
-      const je = (0, Ye.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        le = (0, re.g)(Qe, je),
-        ie = (0, ne.c)(le),
-        Ae = void 0 !== ie.blurhash;
-      return (0, Ke.jsxs)("div", {
+        game: pt
+      } = tt;
+      const ht = (0, Gt.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Lt = (0, et.h)(pt, ht),
+        Tt = (0, Ut.d)(Lt),
+        Ot = void 0 !== Tt.blurhash;
+      return (0, mt.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [ie.isLoading && !Ae && (0, Ke.jsx)(Re.d, {
+        children: [Tt.isLoading && !Ot && (0, mt.jsx)(bt.b, {
           loaderType: "Secondary"
-        }), !ie.failed && (null !== ie.src || Ae) && (0, Ke.jsx)("div", {
-          className: Me()("SchematicImage", oe.h, {
-            SchematicImageFadeIn: ie.fadeIn && !Ae
+        }), !Tt.failed && (null !== Tt.src || Ot) && (0, mt.jsx)("div", {
+          className: Rt()("SchematicImage", kt.l, {
+            SchematicImageFadeIn: Tt.fadeIn && !Ot
           }),
-          style: (0, oe.e)(ie),
-          children: (0, Ke.jsx)(oe.d, {
-            image: ie
+          style: (0, kt.h)(Tt),
+          children: (0, mt.jsx)(kt.e, {
+            image: Tt
           })
-        }), ie.failed && (0, Ke.jsx)("div", {
+        }), Tt.failed && (0, mt.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Ke.jsx)(ae.e, {
+          children: (0, mt.jsx)(At.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6950: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => ne
+  7243: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Ut
     });
-    var le = je(69),
-      Me = je(1315),
-      ae = je.n(Me),
-      Re = je(1515);
+    var Lt = ht(64),
+      Rt = ht(1330),
+      At = ht.n(Rt),
+      bt = ht(1504);
 
-    function ne(ee) {
+    function Ut(tt) {
       let {
-        columns: Qe,
-        rows: je,
-        getRowKey: Me,
-        renderRow: ne,
-        className: Ye
-      } = ee;
-      return (0, Re.jsxs)("table", {
-        className: ae()("Table", Ye),
-        children: [(0, Re.jsx)("thead", {
-          children: (0, Re.jsx)("tr", {
-            children: Qe.map((ee => (0, Re.jsx)("th", {
-              children: ee.header
-            }, ee.key)))
+        columns: pt,
+        rows: ht,
+        getRowKey: Rt,
+        renderRow: Ut,
+        className: Gt
+      } = tt;
+      return (0, bt.jsxs)("table", {
+        className: At()("Table", Gt),
+        children: [(0, bt.jsx)("thead", {
+          children: (0, bt.jsx)("tr", {
+            children: pt.map((tt => (0, bt.jsx)("th", {
+              children: tt.header
+            }, tt.key)))
           })
-        }), (0, Re.jsx)("tbody", {
-          children: je.map(((ee, Qe) => (0, Re.jsx)(le.Fragment, {
-            children: ne(ee, Qe)
-          }, Me(ee))))
+        }), (0, bt.jsx)("tbody", {
+          children: ht.map(((tt, pt) => (0, bt.jsx)(Lt.Fragment, {
+            children: Ut(tt, pt)
+          }, Rt(tt))))
         })]
       })
     }
   },
-  40516: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Re
+  40850: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => bt
     });
-    var le = je(11042),
-      Me = je(2434),
-      ae = je(1765);
+    var Lt = ht(11334),
+      Rt = ht(2444),
+      At = ht(1760);
 
-    function Re(ee) {
-      (0, Me.d)("shotDamageToShow", ee);
-      const Qe = (0, le.j)(ee);
-      (0, ae.e)("yourAttackHit", Qe), (0, ae.e)("localGunHitmarker", ee), (0, ae.e)("damagedByOtherPlayer", Qe)
+    function bt(tt) {
+      (0, Rt.b)("shotDamageToShow", tt);
+      const pt = (0, Lt.j)(tt);
+      (0, At.e)("yourAttackHit", pt), (0, At.e)("localGunHitmarker", tt), (0, At.e)("damagedByOtherPlayer", pt)
     }
   },
-  40467: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => Re,
-      f: () => Me,
-      h: () => ae
+  40803: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => bt,
+      i: () => Rt,
+      l: () => At
     });
-    var le = je(69);
+    var Lt = ht(64);
 
-    function Me(ee) {
-      return ne(ee, Ye)
+    function Rt(tt) {
+      return Ut(tt, Gt)
     }
 
-    function ae(ee) {
-      return ne(ee, re)
+    function At(tt) {
+      return Ut(tt, et)
     }
 
-    function Re(ee) {
-      return `${Math.floor(ee/60)}:${String(ee%60).padStart(2,"0")}`
+    function bt(tt) {
+      return `${Math.floor(tt/60)}:${String(tt%60).padStart(2,"0")}`
     }
 
-    function ne(ee, Qe) {
-      const [, je] = (0, le.useState)(null);
-      return (0, le.useEffect)((() => {
-        if (0 === ee) return;
-        const le = window.setInterval((() => {
-          const le = Qe(ee);
-          je((Qe => (null === Qe || void 0 === Qe ? void 0 : Qe.endsAt) === ee && Qe.value === le ? Qe : {
-            endsAt: ee,
-            value: le
+    function Ut(tt, pt) {
+      const [, ht] = (0, Lt.useState)(null);
+      return (0, Lt.useEffect)((() => {
+        if (0 === tt) return;
+        const Lt = window.setInterval((() => {
+          const Lt = pt(tt);
+          ht((pt => (null === pt || void 0 === pt ? void 0 : pt.endsAt) === tt && pt.value === Lt ? pt : {
+            endsAt: tt,
+            value: Lt
           }))
         }), 250);
         return () => {
-          window.clearInterval(le)
+          window.clearInterval(Lt)
         }
-      }), [ee, Qe]), Qe(ee)
+      }), [tt, pt]), pt(tt)
     }
 
-    function Ye(ee) {
-      return (ee - performance.now()) / 1e3
+    function Gt(tt) {
+      return (tt - performance.now()) / 1e3
     }
 
-    function re(ee) {
-      return Math.max(0, Math.ceil(Ye(ee)))
+    function et(tt) {
+      return Math.max(0, Math.ceil(Gt(tt)))
     }
   },
-  40445: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Ye
+  40782: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Gt
     });
-    var le = je(136),
-      Me = je(20),
-      ae = je(2434),
-      Re = je(1616),
-      ne = je(1850);
+    var Lt = ht(118),
+      Rt = ht(22),
+      At = ht(2444),
+      bt = ht(1605),
+      Ut = ht(1847);
 
-    function Ye() {
-      const ee = (0, ne.useNavigatePreserveSearch)(),
+    function Gt() {
+      const tt = (0, Ut.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: Qe,
-          review: je
-        } = (0, ae.m)("connectedGame");
+          gameNameWithVariation: pt,
+          review: ht
+        } = (0, At.i)("connectedGame");
       return () => {
-        je ? (0, ne.navigateToHomePage)() : (0, Re.W)((() => {
-          (0, Me.k)("inGameReplay"), ee((0, le.b)(Qe))
+        ht ? (0, Ut.navigateToHomePage)() : (0, bt.U)((() => {
+          (0, Rt.k)("inGameReplay"), tt((0, Lt.e)(pt))
         }), "video_start")
       }
     }
   },
-  11034: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => ae,
-      f: () => Me
+  11320: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At,
+      d: () => Rt
     });
-    let le = null;
-    const Me = function(ee) {
-        const Qe = {
-          cycle: ee,
+    let Lt = null;
+    const Rt = function(tt) {
+        const pt = {
+          cycle: tt,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return le = Qe, () => {
-          le === Qe && (le = null)
+        return Lt = pt, () => {
+          Lt === pt && (Lt = null)
         }
       },
-      ae = () => {
-        var ee;
-        return null !== (ee = le) && void 0 !== ee && ee.canCycle() ? le.cycle : null
+      At = () => {
+        var tt;
+        return null !== (tt = Lt) && void 0 !== tt && tt.canCycle() ? Lt.cycle : null
       }
   },
-  40248: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => oe,
-      f: () => ae,
-      h: () => ie,
-      j: () => ne,
-      m: () => Ye,
-      o: () => Ae,
-      s: () => re
+  40585: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => kt,
+      f: () => At,
+      i: () => Tt,
+      j: () => Ut,
+      k: () => Gt,
+      o: () => Ot,
+      r: () => et
     });
-    var le = je(28),
-      Me = je(1624);
-    const ae = "clientGameKillfeedChanged";
-    let Re = null;
+    var Lt = ht(26),
+      Rt = ht(1613);
+    const At = "clientGameKillfeedChanged";
+    let bt = null;
 
-    function ne() {
-      return (0, Me.h)() ? null : Re
+    function Ut() {
+      return (0, Rt.e)() ? null : bt
     }
 
-    function Ye() {
-      le.i.iK(ae)
+    function Gt() {
+      Lt.m.bm(At)
     }
 
-    function re(ee) {
-      return Re = ee, Ye(), () => {
-        Re === ee && (Re = null, Ye())
+    function et(tt) {
+      return bt = tt, Gt(), () => {
+        bt === tt && (bt = null, Gt())
       }
     }
-    const oe = "clientGameHeldItemLabelChanged";
-    let Ke = null;
+    const kt = "clientGameHeldItemLabelChanged";
+    let mt = null;
 
-    function ie() {
-      return (0, Me.h)() ? null : Ke
+    function Tt() {
+      return (0, Rt.e)() ? null : mt
     }
 
-    function Ae(ee) {
-      return Ke = ee, le.i.iK(oe), () => {
-        Ke === ee && (Ke = null, le.i.iK(oe))
+    function Ot(tt) {
+      return mt = tt, Lt.m.bm(kt), () => {
+        mt === tt && (mt = null, Lt.m.bm(kt))
       }
     }
   },
-  39934: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => Me,
-      h: () => ae
+  40267: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Rt,
+      h: () => At
     });
-    var le = je(69);
-    class Me {
+    var Lt = ht(64);
+    class Rt {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(ee) {
-        if (ee !== this.value) {
-          this.value = ee;
-          for (const ee of this.listeners) ee()
+      set(tt) {
+        if (tt !== this.value) {
+          this.value = tt;
+          for (const tt of this.listeners) tt()
         }
       }
-      claim(ee) {
-        return this.set(ee), () => {
-          this.value === ee && this.set(null)
+      claim(tt) {
+        return this.set(tt), () => {
+          this.value === tt && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(ee) {
-        return this.listeners.add(ee), () => {
-          this.listeners.delete(ee)
+      subscribe(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
       }
     }
 
-    function ae(ee) {
-      const [Qe, je] = (0, le.useState)((() => ee.get()));
-      return (0, le.useEffect)((() => (je(ee.get()), ee.subscribe((() => {
-        je(ee.get())
-      })))), [ee]), Qe
+    function At(tt) {
+      const [pt, ht] = (0, Lt.useState)((() => tt.get()));
+      return (0, Lt.useEffect)((() => (ht(tt.get()), tt.subscribe((() => {
+        ht(tt.get())
+      })))), [tt]), pt
     }
   },
-  40737: (ee, Qe, je) => {
-    function le(ee) {
-      return ee.includes("Leaf Bed")
+  41070: (tt, pt, ht) => {
+    function Lt(tt) {
+      return tt.includes("Leaf Bed")
     }
 
-    function Me(ee) {
-      return / Bed(?: Head)?(?:\||$)/.test(ee) && !le(ee)
+    function Rt(tt) {
+      return / Bed(?: Head)?(?:\||$)/.test(tt) && !Lt(tt)
     }
 
-    function ae(ee) {
-      return ee.includes(" Strongbed")
+    function At(tt) {
+      return tt.includes(" Strongbed")
     }
 
-    function Re(ee) {
-      return le(ee) || Me(ee) || ae(ee)
+    function bt(tt) {
+      return Lt(tt) || Rt(tt) || At(tt)
     }
-    je.d(Qe, {
-      d: () => Re,
-      h: () => le,
-      k: () => ae,
-      o: () => Me
+    ht.d(pt, {
+      d: () => bt,
+      h: () => Lt,
+      i: () => At,
+      j: () => Rt
     })
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

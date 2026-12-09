@@ -4,7 +4,7 @@ html {
 
 @media(orientation:landscape)and (max-height:500px) {
   html {
-    --touch-hotbar-right-reserve: calc(19.125rem + var(--hud-inset-right) + max(2.25rem, 18px))
+    --touch-hotbar-right-reserve: calc(21.375rem + var(--hud-inset-right))
   }
 }
 
@@ -21,55 +21,55 @@ html {
 }
 
 html.TouchHotbar {
-  --touch-hotbar-row-reach: calc(calc(max(12px, var(--hud-safe-bottom, 0px)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + max(clamp(40px, 5.5rem, 52px), min(max(min(24px, min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (0px)) / 10)), min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (0px)) / 10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10)))
+  --touch-hotbar-row-reach: calc(calc(max(12px, var(--hud-safe-bottom, 0px)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + max(clamp(40px, 5.5rem, 52px), min(max(min(24px, min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (0px)) / 10)), min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (0px)) / 10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10)))
 }
 
 @media(orientation:portrait) {
   html.TouchHotbar {
-    --touch-hotbar-row-reach: calc(calc(max(12px, var(--hud-safe-bottom, 0px)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + max(clamp(40px, 5.5rem, 52px), min(max(min(24px, min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10)), min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10) * var(--hud-hotbar-scale, 1)), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10) + calc(4.4rem + 2px + 0.5rem)))
+    --touch-hotbar-row-reach: calc(calc(max(12px, var(--hud-safe-bottom, 0px)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + max(clamp(40px, 5.5rem, 52px), min(max(min(24px, min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10)), min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10) * var(--hud-hotbar-scale, 1)), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10) + calc(4.4rem + 2px + 0.5rem)))
   }
 }
 
 html.TouchHotbarKeysAbove {
-  --touch-hotbar-row-reach: calc(calc(max(12px, var(--hud-safe-bottom, 0px)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + min(max(min(24px, min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (0px)) / 10)), min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (0px)) / 10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10))
+  --touch-hotbar-row-reach: calc(calc(max(12px, var(--hud-safe-bottom, 0px)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + min(max(min(24px, min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (0px)) / 10)), min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (0px)) / 10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10))
 }
 
 @media(orientation:portrait) {
   html.TouchHotbarKeysAbove {
-    --touch-hotbar-row-reach: calc(calc(max(12px, var(--hud-safe-bottom, 0px)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + min(max(min(24px, min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10)), min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10) * var(--hud-hotbar-scale, 1)), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10) + calc(4.4rem + 2px + 0.5rem))
+    --touch-hotbar-row-reach: calc(calc(max(12px, var(--hud-safe-bottom, 0px)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + min(max(min(24px, min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10)), min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10) * var(--hud-hotbar-scale, 1)), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10) + calc(4.4rem + 2px + 0.5rem))
   }
 }
 
 @media(orientation:portrait)and (max-width:600px) {
   html.TouchHotbarKeysAbove {
-    --touch-hotbar-row-reach: calc(calc(max(12px, var(--hud-safe-bottom, 0px)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + min(max(min(24px, min(4.75rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10)), min(4.75rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) + calc(4.4rem + 2px + 0.5rem))
+    --touch-hotbar-row-reach: calc(calc(max(12px, var(--hud-safe-bottom, 0px)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + min(max(min(24px, min(5.5rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10)), min(5.5rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) + calc(4.4rem + 2px + 0.5rem))
   }
 }
 
 @media(orientation:portrait) {
   html.TouchHotbar {
-    --touch-cluster-row-reach: calc(max(12px, var(--hud-safe-bottom, 0px)) + max(clamp(40px, 5.5rem, 52px), min(max(min(24px, min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10)), min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10) * 1), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10) + calc(4.4rem + 2px + 0.5rem)))
+    --touch-cluster-row-reach: calc(max(12px, var(--hud-safe-bottom, 0px)) + max(clamp(40px, 5.5rem, 52px), min(max(min(24px, min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10)), min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10) * 1), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10) + calc(4.4rem + 2px + 0.5rem)))
   }
 
   html.TouchHotbarKeysAbove {
-    --touch-cluster-row-reach: calc(max(12px, var(--hud-safe-bottom, 0px)) + min(max(min(24px, min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10)), min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10) * 1), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10) + calc(4.4rem + 2px + 0.5rem))
+    --touch-cluster-row-reach: calc(max(12px, var(--hud-safe-bottom, 0px)) + min(max(min(24px, min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10)), min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10) * 1), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10) + calc(4.4rem + 2px + 0.5rem))
   }
 }
 
 @media(orientation:portrait)and (max-width:600px) {
   html.TouchHotbarKeysAbove {
-    --touch-cluster-row-reach: calc(max(12px, var(--hud-safe-bottom, 0px)) + min(4.75rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) + calc(4.4rem + 2px + 0.5rem))
+    --touch-cluster-row-reach: calc(max(12px, var(--hud-safe-bottom, 0px)) + min(5.5rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) + calc(4.4rem + 2px + 0.5rem))
   }
 }
 
 html.TouchHotbar {
-  --hotbar-ends-width: calc((clamp(40px, 5.5rem, 52px) + 0.3rem)*2);
-  --touch-hotbar-default-width: calc(10*min(max(min(24px, min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (var(--hotbar-ends-width))) / 10)), min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (var(--hotbar-ends-width))) / 10) * 1), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (var(--hotbar-ends-width))) / 10) + calc(7.8rem + 24px))
+  --hotbar-ends-width: calc((clamp(40px, 5.5rem, 52px) + 10px)*2);
+  --touch-hotbar-default-width: calc(10*min(max(min(24px, min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (var(--hotbar-ends-width))) / 10)), min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (var(--hotbar-ends-width))) / 10) * 1), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (var(--hotbar-ends-width))) / 10) + 1.8rem)
 }
 
 @media(orientation:portrait) {
   html.TouchHotbar {
-    --touch-hotbar-default-width: calc(10*min(max(min(24px, min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (var(--hotbar-ends-width))) / 10)), min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (var(--hotbar-ends-width))) / 10) * 1), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (var(--hotbar-ends-width))) / 10) + calc(7.8rem + 24px))
+    --touch-hotbar-default-width: calc(10*min(max(min(24px, min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (var(--hotbar-ends-width))) / 10)), min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (var(--hotbar-ends-width))) / 10) * 1), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (var(--hotbar-ends-width))) / 10) + 1.8rem)
   }
 }
 
@@ -78,18 +78,18 @@ html.TouchHotbar.TouchHotbarKeysAbove {
 }
 
 html.TouchHotbar body {
-  --touch-hotbar-slots-top: calc(calc(max(12px, var(--hud-inset-bottom)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + min(max(min(24px, min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (0px)) / 10)), min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (0px)) / 10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10))
+  --touch-hotbar-slots-top: calc(calc(max(12px, var(--hud-inset-bottom)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + min(max(min(24px, min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (0px)) / 10)), min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (0px)) / 10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10))
 }
 
 @media(orientation:portrait) {
   html.TouchHotbar body {
-    --touch-hotbar-slots-top: calc(calc(max(12px, var(--hud-inset-bottom)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + min(max(min(24px, min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10)), min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10) * var(--hud-hotbar-scale, 1)), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (0px)) / 10))
+    --touch-hotbar-slots-top: calc(calc(max(12px, var(--hud-inset-bottom)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + min(max(min(24px, min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10)), min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10) * var(--hud-hotbar-scale, 1)), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (0px)) / 10))
   }
 }
 
 @media(orientation:portrait)and (max-width:600px) {
   html.TouchHotbar body {
-    --touch-hotbar-slots-top: calc(calc(max(12px, var(--hud-inset-bottom)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + min(max(min(24px, min(4.75rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10)), min(4.75rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10))
+    --touch-hotbar-slots-top: calc(calc(max(12px, var(--hud-inset-bottom)) + calc(-1 * var(--hud-hotbar-dy, 0) * var(--hud-viewport-height))) + min(max(min(24px, min(5.5rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10)), min(5.5rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10))
   }
 }
 
@@ -117,12 +117,12 @@ html.TouchHotbarKeysAbove.TouchHotbarHasShop body {
 }
 
 :root {
-  --touch-hotbar-ends-spare: calc(min(max(min(24px, min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (calc(2 * (clamp(40px, 5.5rem, 52px) + 0.3rem)))) / 10)), min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (calc(2 * (clamp(40px, 5.5rem, 52px) + 0.3rem)))) / 10) * 1), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (calc(2 * (clamp(40px, 5.5rem, 52px) + 0.3rem)))) / 10) - 27px)
+  --touch-hotbar-ends-spare: calc(min(max(min(24px, min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (calc(2 * (clamp(40px, 5.5rem, 52px) + 10px)))) / 10)), min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (calc(2 * (clamp(40px, 5.5rem, 52px) + 10px)))) / 10) * 1), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (calc(2 * (clamp(40px, 5.5rem, 52px) + 10px)))) / 10) - 33px)
 }
 
 @media(orientation:portrait) {
   :root {
-    --touch-hotbar-ends-spare: calc(min(max(min(24px, min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (calc(2 * (clamp(40px, 5.5rem, 52px) + 0.3rem)))) / 10)), min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (calc(2 * (clamp(40px, 5.5rem, 52px) + 0.3rem)))) / 10) * 1), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (calc(2 * (clamp(40px, 5.5rem, 52px) + 0.3rem)))) / 10) - 27px)
+    --touch-hotbar-ends-spare: calc(min(max(min(24px, min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (calc(2 * (clamp(40px, 5.5rem, 52px) + 10px)))) / 10)), min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (calc(2 * (clamp(40px, 5.5rem, 52px) + 10px)))) / 10) * 1), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (calc(2 * (clamp(40px, 5.5rem, 52px) + 10px)))) / 10) - 33px)
   }
 }
 
@@ -133,7 +133,7 @@ html.TouchHotbarKeysAbove.TouchHotbarHasShop body {
 }
 
 html.TouchHotbar .BottomMiddleElements {
-  --hotbar-slot: min(max(min(24px, min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (var(--hotbar-ends-width)))/10)), min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (var(--hotbar-ends-width)))/10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (var(--hotbar-ends-width)))/10);
+  --hotbar-slot: min(max(min(24px, min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (var(--hotbar-ends-width)))/10)), min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (var(--hotbar-ends-width)))/10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (var(--hotbar-ends-width)))/10);
   --hotbar-slots-width: calc(var(--hotbar-slot)*10 + 1.8rem);
   left: calc((158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left) - var(--touch-hotbar-right-reserve) + var(--hud-inset-right) - var(--hud-inset-left))/2 - .75rem + var(--hud-hotbar-dx, 0)*100vw);
   position: relative;
@@ -142,14 +142,14 @@ html.TouchHotbar .BottomMiddleElements {
 
 @media(orientation:portrait) {
   html.TouchHotbar .BottomMiddleElements {
-    --hotbar-slot: min(max(min(24px, min(4.75rem, calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 9.3rem - 24px - var(--hotbar-ends-width))/10)), min(4.75rem, calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 9.3rem - 24px - var(--hotbar-ends-width))/10) * var(--hud-hotbar-scale, 1)), calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 9.3rem - 24px - var(--hotbar-ends-width))/10);
+    --hotbar-slot: min(max(min(24px, min(5.5rem, calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 3.3rem - var(--hotbar-ends-width))/10)), min(5.5rem, calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 3.3rem - var(--hotbar-ends-width))/10) * var(--hud-hotbar-scale, 1)), calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 3.3rem - var(--hotbar-ends-width))/10);
     left: calc(-.75rem + var(--hud-hotbar-dx, 0)*100vw)
   }
 }
 
 @media(orientation:portrait)and (max-width:600px) {
   html.TouchHotbar .BottomMiddleElements {
-    --hotbar-slot: min(max(min(24px, min(4.75rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem)/10)), min(4.75rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem)/10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem)/10)
+    --hotbar-slot: min(max(min(24px, min(5.5rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem)/10)), min(5.5rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem)/10) * var(--hud-hotbar-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem)/10)
   }
 }
 
@@ -174,7 +174,7 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove) .BottomMiddleElements {
 
   html.TouchHotbar.TouchHotbarKeysAbove:not(.HudMove-inventory):not(.HudLocked-inventory) .BottomMiddleElements:not(.TouchInventoryOpen) .HotBarContainer.Touch.KeysAbove .TouchInventoryKeys,
   html.TouchHotbar.TouchHotbarKeysAbove:not(.HudMove-inventory):not(.HudLocked-inventory):not(.HudMove-shop):not(.HudMove-bag) .BottomMiddleElements.TouchInventoryOpen:not(.KeysAboveUp):not(:has(.ShieldBar)) .HotBarContainer.Touch.KeysAbove .TouchInventoryKeys {
-    left: calc(3rem + 12px + var(--touch-keys-above-shift, 0px))
+    left: var(--touch-keys-above-shift, 0)
   }
 
   html.TouchHotbar.TouchHotbarKeysAbove:not(.HudMove-inventory):not(.HudLocked-inventory) .BottomMiddleElements.KeysAboveUp:not(.TouchInventoryOpen) {
@@ -197,8 +197,16 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove) .BottomMiddleElements {
 
 .BottomMiddleElements.TouchInventoryOpen .HotBarRow>:not(.HotBarContainer),
 .BottomMiddleElements.TouchInventoryOpen .SelectedItemName,
-.BottomMiddleElements.TouchInventoryOpen>:not(.HotBarRow, .BottomScreenStatBarList, .AuraBarWrapper),
-.HotBarContainer.Touch.PopupOpen .HotBarArrow,
+.BottomMiddleElements.TouchInventoryOpen>:not(.HotBarRow, .BottomScreenStatBarList, .AuraBarWrapper) {
+  visibility: hidden
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .BottomMiddleElements.TouchInventoryOpen>.BottomScreenStatBarList {
+    visibility: hidden
+  }
+}
+
 .HotBarContainer.Touch.PopupOpen .TouchInventoryKeys {
   visibility: hidden
 }
@@ -209,21 +217,20 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove) .BottomMiddleElements {
 
 .HotBarContainer.Touch .HotBar {
   align-items: center;
-  gap: 12px;
   height: auto;
   width: auto
 }
 
 .HotBarContainer.Touch .HotBar .HotBarGameItemsContainer .InvenItem {
-  height: calc(var(--hotbar-slot, 4.75rem) - .5rem);
+  height: calc(var(--hotbar-slot, 5.5rem) - .5rem);
+  transform-origin: 50% 100%;
   transition: transform .12s;
-  width: calc(var(--hotbar-slot, 4.75rem) - .5rem)
+  width: calc(var(--hotbar-slot, 5.5rem) - .5rem)
 }
 
 .HotBarContainer.Touch .HotBar .HotBarGameItemsContainer .InvenItem.Selected {
   contain: size layout style;
   transform: scale(1.1);
-  transform-origin: 50% 100%;
   z-index: 1
 }
 
@@ -247,96 +254,19 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove) .BottomMiddleElements {
   }
 }
 
-.HotBarContainer.Touch .HotBarArrow {
-  align-items: center;
-  background-color: var(--hud-key-face, rgba(60, 75, 104, .72));
-  border: 2px solid #0f0f0f;
-  box-shadow: inset 0 1.5px 0 var(--hud-key-bevel, #586e99), 0 3px 0 #1a1f2e;
-  box-sizing: border-box;
-  color: #fff;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  pointer-events: auto;
-  text-shadow: -1px -1px 0 #000, -1px 0 0 #000, -1px 1px 0 #000, 0 -1px 0 #000, 0 0 0 #000, 0 1px 0 #000, 1px -1px 0 #000, 1px 0 0 #000, 1px 1px 0 #000
+.HotBarContainer.Touch .HotBar .HotBarGameItemsContainer .InvenItem.Selected:first-child:before {
+  left: -.25rem
 }
 
-.HotBarContainer.Touch .HotBarArrow .svg-inline--fa,
-.HotBarContainer.Touch .HotBarArrow.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.HotBarContainer.Touch .HotBarArrow .svg-inline--fa path:only-of-type,
-.HotBarContainer.Touch .HotBarArrow.svg-inline--fa path:only-of-type {
-  stroke: #000;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.HotBarContainer.Touch .HotBarArrow[data-pressing] {
-  background-color: var(--hud-key-pressed, rgba(75, 94, 130, .72));
-  box-shadow: inset 0 1.5px 0 var(--hud-key-bevel, #586e99), 0 1px 0 #1a1f2e;
-  transform: translateY(2px)
-}
-
-.HotBarContainer.Touch .HotBarArrow {
-  font-size: 2rem;
-  height: var(--hotbar-slot, 4.75rem);
-  position: relative;
-  width: 3rem
-}
-
-.HotBarContainer.Touch .HotBarArrow[data-pressing] {
-  transition: none
-}
-
-.HotBarContainer.Touch .HotBarArrow[data-pressing] .ScaleOnHover {
-  color: var(--hud-key-lit, #ffb914)
-}
-
-.HotBarContainer.Touch .HotBarArrow {
-  --arrow-outer-reach: 6px
-}
-
-.HotBarContainer.Touch .HotBarArrow>.UiItemIcon {
-  align-items: center;
-  box-sizing: border-box;
-  display: flex;
-  inset-block: calc(-1*max(6px, (44px - var(--hotbar-slot, 4.75rem))/2) - 2px);
-  justify-content: center;
-  position: absolute
-}
-
-.HotBarContainer.Touch .HotBarArrow.Previous>.UiItemIcon {
-  left: calc((var(--arrow-outer-reach) + 2px)*-1);
-  padding: 0 6px 0 var(--arrow-outer-reach);
-  right: -8px
-}
-
-.HotBarContainer.Touch .HotBarArrow.Next>.UiItemIcon {
-  left: -8px;
-  padding: 0 var(--arrow-outer-reach) 0 6px;
-  right: calc((var(--arrow-outer-reach) + 2px)*-1)
-}
-
-html.TouchHotbarKeysAbove .HotBarContainer.Touch .HotBarArrow,
-html:not(.TouchHotbarHasBag) .HotBarContainer.Touch .HotBarArrow.Next,
-html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
-  --arrow-outer-reach: 14px
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .HotBarContainer.Touch .HotBarArrow {
-    display: none
-  }
+.HotBarContainer.Touch .HotBar .HotBarGameItemsContainer .InvenItem.Selected:last-child:before {
+  right: -.25rem
 }
 
 .HotBarContainer.Touch .TouchInventoryKeys {
-  --key-gap-reach: 0.15rem;
+  --key-gap-reach: 5px;
   align-items: flex-end;
   display: flex;
-  inset: auto calc(var(--locked-ends-shift, 0px) - clamp(40px, 5.5rem, 52px) - .3rem) 0;
+  inset: auto calc(var(--locked-ends-shift, 0px) - clamp(40px, 5.5rem, 52px) - 10px) 0;
   pointer-events: none;
   position: absolute;
   z-index: 1
@@ -461,7 +391,7 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
   align-items: flex-start;
   flex-direction: column;
   gap: 6px;
-  inset: auto auto calc(100% + 4px + 1.9rem) calc(3rem + 12px)
+  inset: auto auto calc(100% + 4px + 1.9rem) 0
 }
 
 .HotBarContainer.Touch.KeysAbove .TouchInventoryKeys.NoAuraBar {
@@ -509,7 +439,7 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
 }
 
 .BottomMiddleElements.NameOverSlots .HotBarContainer.Touch .SelectedItemName.NoAuraBar {
-  bottom: calc(100% + var(--hotbar-slot, 4.75rem)*.1 + .25rem + 4px);
+  bottom: calc(100% + var(--hotbar-slot, 5.5rem)*.1 + .25rem + 4px);
   margin-left: 0;
   margin-right: calc(var(--hotbar-slots-width, 42rem) - var(--selected-name-room));
   overflow-wrap: anywhere;
@@ -522,7 +452,6 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
   }
 }
 
-.HudHide-arrows .HotBarContainer.Touch .HotBarArrow,
 .HudHide-bag .HotBarContainer.Touch .TouchInventoryKey.BagKey,
 .HudHide-inventory .HotBarContainer.Touch .TouchInventoryKeys,
 .HudHide-shop .HotBarContainer.Touch .TouchInventoryKey.ShopKey {
@@ -580,13 +509,13 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
 }
 
 .HudLocked-inventory .HotBarContainer.Touch:not(.KeysAbove) .TouchInventoryKeys {
-  --locked-ends-shift: calc((var(--hotbar-slots-width) + 6rem + 24px - var(--locked-ends-width))/2);
-  --locked-ends-width: calc(10*min(max(min(24px, min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (var(--hotbar-ends-width))) / 10)), min(4.75rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - calc(7.8rem + 24px) - (var(--hotbar-ends-width))) / 10) * var(--hud-locked-ends-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (var(--hotbar-ends-width))) / 10) + calc(7.8rem + 24px))
+  --locked-ends-shift: calc((var(--hotbar-slots-width) - var(--locked-ends-width))/2);
+  --locked-ends-width: calc(10*min(max(min(24px, min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (var(--hotbar-ends-width))) / 10)), min(5.5rem, (100vw - calc(158px + var(--notchLeft) + var(--hud-inset-left) - var(--hud-auto-inset-left)) - var(--touch-hotbar-right-reserve) - 1.8rem - (var(--hotbar-ends-width))) / 10) * var(--hud-locked-ends-scale, 1)), (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (var(--hotbar-ends-width))) / 10) + 1.8rem)
 }
 
 @media(orientation:portrait) {
   .HudLocked-inventory .HotBarContainer.Touch:not(.KeysAbove) .TouchInventoryKeys {
-    --locked-ends-width: calc(10*min(max(min(24px, min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (var(--hotbar-ends-width))) / 10)), min(4.75rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (var(--hotbar-ends-width))) / 10) * var(--hud-locked-ends-scale, 1)), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - calc(7.8rem + 24px) - (var(--hotbar-ends-width))) / 10) + calc(7.8rem + 24px))
+    --locked-ends-width: calc(10*min(max(min(24px, min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (var(--hotbar-ends-width))) / 10)), min(5.5rem, calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (var(--hotbar-ends-width))) / 10) * var(--hud-locked-ends-scale, 1)), calc(calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem - (var(--hotbar-ends-width))) / 10) + 1.8rem)
   }
 }
 
@@ -606,12 +535,10 @@ html:not(.TouchHotbarHasShop) .HotBarContainer.Touch .HotBarArrow.Previous {
   translate: calc(var(--shop-ring-clear-x, 0px) + var(--hud-shop-dx, 0)*100vw) calc(clamp(40px, 5.5rem, 52px) + 6px - max(var(--bag-key-scale, 1) * clamp(40px, 5.5rem, 52px) + 6px, 36px) + var(--shop-ring-clear-y, 0px) + var(--hud-shop-dy, 0)*var(--hud-viewport-height))
 }
 
-.HotBarContainer.Touch .HotBarArrow,
 .HotBarContainer.Touch .TouchInventoryKey {
   opacity: var(--hud-key-opacity, 1)
 }
 
-.HotBarContainer.Touch .HotBarArrow[data-pressing],
 .HotBarContainer.Touch .TouchInventoryKey[data-pressing] {
   opacity: 1;
   transition: none
@@ -647,11 +574,7 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
   padding-top: calc(clamp(40px, 5.5rem, 52px)*max(1, var(--hud-inventory-scale, 1) * var(--hud-shop-scale, 1)) + 4px + .5rem)
 }
 
-html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLocked-inventory):not(.HudMove-shop) .BottomMiddleElements:not(.TouchInventoryOpen) .HotBarContainer.Touch .HotBarArrow.Previous {
-  --arrow-outer-reach: 14px
-}
-
-html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLocked-inventory):not(.HudMove-shop).TouchHotbarHasBag .BottomMiddleElements:not(.TouchInventoryOpen):not(.ShopOverSlots):not(.ShopAboveUp) {
+html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLocked-inventory):not(.HudMove-shop) .BottomMiddleElements:not(.TouchInventoryOpen):not(.ShopOverSlots):not(.ShopAboveUp) {
   padding-top: calc(clamp(40px, 5.5rem, 52px)*max(1, var(--hud-inventory-scale, 1) * var(--hud-shop-scale, 1)) + 4px + clamp(40px, 5.5rem, 52px)*max(1, var(--hud-inventory-scale, 1) * var(--hud-bag-scale, 1)) - clamp(40px, 5.5rem, 52px))
 }
 
@@ -667,14 +590,9 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
   right: 0
 }
 
-html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLocked-inventory):not(.HudMove-shop):not(.TouchHotbarHasBag) .HotBarContainer.Touch .TouchInventoryKeys:not(.InventoryOpen) .TouchInventoryKey.ShopKey {
-  bottom: calc(100% + 6px + max(6px, (44px - var(--hotbar-slot, 4.75rem))/2) + calc(-1 * var(--shop-ring-clear-y, 0px)));
-  right: calc(clamp(40px, 5.5rem, 52px) + .3rem)
-}
-
 html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLocked-inventory):not(.HudMove-shop) .BottomMiddleElements.ShopOverSlots .HotBarContainer.Touch .TouchInventoryKeys:not(.InventoryOpen) .TouchInventoryKey.ShopKey {
   bottom: calc(100% + 4px + 1.9rem);
-  left: calc(clamp(40px, 5.5rem, 52px) + 3.3rem + 12px + var(--touch-shop-above-shift, 0px));
+  left: calc(clamp(40px, 5.5rem, 52px) + 10px + var(--touch-shop-above-shift, 0px));
   right: auto;
   transform-origin: 0 100%
 }
@@ -713,11 +631,7 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
     padding-top: calc(clamp(40px, 5.5rem, 52px)*max(1, var(--hud-inventory-scale, 1) * var(--hud-shop-scale, 1)) + 4px + .5rem)
   }
 
-  html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLocked-inventory).HudMove-shop .BottomMiddleElements:not(.TouchInventoryOpen) .HotBarContainer.Touch .HotBarArrow.Previous {
-    --arrow-outer-reach: 14px
-  }
-
-  html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLocked-inventory).HudMove-shop.TouchHotbarHasBag .BottomMiddleElements:not(.TouchInventoryOpen):not(.ShopOverSlots):not(.ShopAboveUp) {
+  html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLocked-inventory).HudMove-shop .BottomMiddleElements:not(.TouchInventoryOpen):not(.ShopOverSlots):not(.ShopAboveUp) {
     padding-top: calc(clamp(40px, 5.5rem, 52px)*max(1, var(--hud-inventory-scale, 1) * var(--hud-shop-scale, 1)) + 4px + clamp(40px, 5.5rem, 52px)*max(1, var(--hud-inventory-scale, 1) * var(--hud-bag-scale, 1)) - clamp(40px, 5.5rem, 52px))
   }
 
@@ -733,14 +647,9 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
     right: 0
   }
 
-  html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLocked-inventory).HudMove-shop:not(.TouchHotbarHasBag) .HotBarContainer.Touch .TouchInventoryKeys:not(.InventoryOpen) .TouchInventoryKey.ShopKey {
-    bottom: calc(100% + 6px + max(6px, (44px - var(--hotbar-slot, 4.75rem))/2) + calc(-1 * var(--shop-ring-clear-y, 0px)));
-    right: calc(clamp(40px, 5.5rem, 52px) + .3rem)
-  }
-
   html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLocked-inventory).HudMove-shop .BottomMiddleElements.ShopOverSlots .HotBarContainer.Touch .TouchInventoryKeys:not(.InventoryOpen) .TouchInventoryKey.ShopKey {
     bottom: calc(100% + 4px + 1.9rem);
-    left: calc(clamp(40px, 5.5rem, 52px) + 3.3rem + 12px + var(--touch-shop-above-shift, 0px));
+    left: calc(clamp(40px, 5.5rem, 52px) + 10px + var(--touch-shop-above-shift, 0px));
     right: auto;
     transform-origin: 0 100%
   }
@@ -1054,6 +963,11 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
   position: relative;
   word-break: break-word;
   z-index: 5
+}
+
+.Chat.UnderTouchInventory:not(.Chatting) .ChatMessages,
+.Chat.UnderTouchInventory:not(.Chatting) .ChatMessages * {
+  visibility: hidden
 }
 
 .Chat .ChatIcons {
@@ -5559,7 +5473,7 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
 @media(orientation:portrait)and (max-width:600px) {
   .TouchSprintHit {
     --sprint-key: calc(min(10px, 2.9vw)*4*var(--hud-sprint-scale, 1));
-    --sprint-reach: calc(calc(max(12px, var(--hud-inset-bottom)) + min(4.75rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) + 160px + calc(2 * clamp(40px, 5.5rem, 52px) + 6px)) + var(--sprint-gap) + var(--sprint-key) / 2 - (var(--sprint-home-base) + var(--hud-inset-bottom) - var(--hud-auto-inset-bottom)))
+    --sprint-reach: calc(calc(max(12px, var(--hud-inset-bottom)) + min(5.5rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) + 160px + calc(2 * clamp(40px, 5.5rem, 52px) + 6px)) + var(--sprint-gap) + var(--sprint-key) / 2 - (var(--sprint-home-base) + var(--hud-inset-bottom) - var(--hud-auto-inset-bottom)))
   }
 }
 
@@ -5713,6 +5627,11 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
 
 .TouchMovementWrapper.Hidden {
   display: none
+}
+
+.TouchMovementWrapper.UnderInventory {
+  opacity: 0;
+  visibility: hidden
 }
 
 @media(orientation:portrait)and (max-width:600px) {
@@ -6394,7 +6313,7 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
 }
 
 @media(orientation:portrait)and (max-width:600px) {
-  :where(.InGameUi:not(:has(.Chat.Chatting))) .RightElements:where(:has(.NotificationToasts-inGame>.NotificationToastContainer, .UiRequests>.UiRequestContainer)) {
+  :where(.InGameUi:not(:has(.Chat.Chatting))) .RightElements:where(:has(.NotificationToasts-inGame>.NotificationToastContainer, .NotificationToasts-inGame>.PlayRequestTopBar, .UiRequests>.UiRequestContainer)) {
     z-index: 4
   }
 }
@@ -10732,7 +10651,7 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
 
 @media(orientation:portrait)and (max-width:600px) {
   html.TouchHotbarKeysAbove .BottomLeftElements.Touch>.EffectInfosWrapper {
-    --effects-keys-above-reach: calc(max(12px, var(--hud-inset-bottom)) + min(4.75rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) + 160px + calc(2 * clamp(40px, 5.5rem, 52px) + 6px))
+    --effects-keys-above-reach: calc(max(12px, var(--hud-inset-bottom)) + min(5.5rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) + 160px + calc(2 * clamp(40px, 5.5rem, 52px) + 6px))
   }
 }
 
@@ -10774,7 +10693,7 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
 @media(orientation:portrait)and (max-width:600px) {
   .InGameUi:has(.TouchMovementWrapper:not(.Hidden) .TouchSprintHit) .BottomLeftElements.Touch>.EffectInfosWrapper {
     --sprint-key: calc(min(10px, 2.9vw)*4*1);
-    --sprint-reach: calc(calc(max(12px, var(--hud-inset-bottom)) + min(4.75rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) + 160px + calc(2 * clamp(40px, 5.5rem, 52px) + 6px)) + var(--sprint-gap) + var(--sprint-key) / 2 - (var(--sprint-home-base) + var(--hud-inset-bottom) - var(--hud-auto-inset-bottom)))
+    --sprint-reach: calc(calc(max(12px, var(--hud-inset-bottom)) + min(5.5rem, (calc(100vw - var(--hud-inset-left) - var(--hud-inset-right) - 1.5rem) - 1.8rem) / 10) + 160px + calc(2 * clamp(40px, 5.5rem, 52px) + 6px)) + var(--sprint-gap) + var(--sprint-key) / 2 - (var(--sprint-home-base) + var(--hud-inset-bottom) - var(--hud-auto-inset-bottom)))
   }
 }
 
@@ -12530,15 +12449,48 @@ html.ScreenshotMode :is(#root, .WasmCameraLayer) * {
   transform: translate(-50%, -50%)
 }
 
-.EmoteWheelOverlay.EmoteWheelPrewarm {
-  opacity: .004;
-  overflow: hidden;
-  pointer-events: none;
-  z-index: 19
+.EmoteWheelOverlay.EmoteWheelOverlayInPlace .EmoteWheel {
+  will-change: opacity
 }
 
-.EmoteWheelOverlay.EmoteWheelPrewarm * {
-  pointer-events: none
+.EmoteWheelOverlay.EmoteWheelOverlayClosed {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  clip-path: none !important;
+  filter: none !important;
+  -webkit-mask: none !important;
+  mask: none !important;
+  opacity: 1 !important;
+  outline: none !important;
+  overflow: visible !important;
+  pointer-events: none !important;
+  position: fixed !important;
+  transform: none !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed * {
+  pointer-events: none !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed .EmoteWheel {
+  display: block !important;
+  opacity: 0 !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed,
+.EmoteWheelOverlay.EmoteWheelOverlayClosed .EmoteWheel {
+  transition: none !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed.EmoteWheelOverlayClosedDrawing .EmoteWheel {
+  opacity: .004 !important
+}
+
+.EmoteWheelOverlay.EmoteWheelOverlayClosed:not(.EmoteWheelOverlayClosedHighlight) * {
+  transition: none
 }
 
 .ReplayTooltip {

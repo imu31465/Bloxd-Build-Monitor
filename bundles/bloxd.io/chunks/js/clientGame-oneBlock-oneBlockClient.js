@@ -1,348 +1,348 @@
 export const id = 27;
 export const ids = [27];
 export const modules = {
-  37294: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => Ye,
-      g: () => re,
-      j: () => oe,
-      k: () => Ke,
-      m: () => ie,
-      q: () => pe
+  37614: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Gt,
+      f: () => et,
+      i: () => kt,
+      k: () => mt,
+      o: () => Tt,
+      r: () => ot
     });
-    var le = je(69),
-      Me = je(4449),
-      ae = je(4005),
-      Re = je(28),
-      ne = je(5784);
-    const Ye = 8,
-      re = "InGameHeaderContainer",
-      oe = "TopRightElements",
-      Ke = "TopRightAlerts";
+    var Lt = ht(64),
+      Rt = ht(4547),
+      At = ht(4079),
+      bt = ht(26),
+      Ut = ht(6046);
+    const Gt = 8,
+      et = "InGameHeaderContainer",
+      kt = "TopRightElements",
+      mt = "TopRightAlerts";
 
-    function ie(ee) {
-      const [Qe] = (0, Me.e)(), [je, ae] = (0, le.useState)(!1);
-      return (0, le.useLayoutEffect)((() => {
-        if (!ee) return;
-        const Qe = document.querySelector(`.${re}`),
-          je = document.querySelector(`.${oe}`),
-          le = () => {
-            const le = ee.getBoundingClientRect(),
-              Me = Qe ? Qe.getBoundingClientRect().right : 0,
-              Re = je ? je.getBoundingClientRect().left : window.innerWidth,
-              ne = le.left < Me + Ye,
-              re = le.right > Re - Ye;
-            ae(ne || re)
+    function Tt(tt) {
+      const [pt] = (0, Rt.c)(), [ht, At] = (0, Lt.useState)(!1);
+      return (0, Lt.useLayoutEffect)((() => {
+        if (!tt) return;
+        const pt = document.querySelector(`.${et}`),
+          ht = document.querySelector(`.${kt}`),
+          Lt = () => {
+            const Lt = tt.getBoundingClientRect(),
+              Rt = pt ? pt.getBoundingClientRect().right : 0,
+              bt = ht ? ht.getBoundingClientRect().left : window.innerWidth,
+              Ut = Lt.left < Rt + Gt,
+              et = Lt.right > bt - Gt;
+            At(Ut || et)
           };
-        le();
-        const Me = new ResizeObserver(le);
-        return Me.observe(ee), Qe && Me.observe(Qe), je && Me.observe(je), () => {
-          Me.disconnect()
+        Lt();
+        const Rt = new ResizeObserver(Lt);
+        return Rt.observe(tt), pt && Rt.observe(pt), ht && Rt.observe(ht), () => {
+          Rt.disconnect()
         }
-      }), [ee, Qe]), je
+      }), [tt, pt]), ht
     }
-    const Ae = `.InGameUi .${re}`,
-      we = [Ae, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      fe = `.InGameUi .${oe}`,
-      Ne = `${fe} .${ne.e}`,
-      Pe = 1e3,
-      me = {
+    const Ot = `.InGameUi .${et}`,
+      rt = [Ot, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      ft = `.InGameUi .${kt}`,
+      Kt = `${ft} .${Ut.c}`,
+      it = 1e3,
+      qt = {
         top: null,
         bottom: null,
         belowToasts: null
       };
 
-    function pe(ee) {
-      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee,
-        je = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [ne, re] = (0, le.useState)(me), oe = (0, le.useRef)(null);
-      return (0, le.useLayoutEffect)((() => {
-        if (!ee) return;
-        const le = new ResizeObserver((() => {
-          ce()
+    function ot(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tt,
+        ht = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        Rt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [Ut, et] = (0, Lt.useState)(qt), kt = (0, Lt.useRef)(null);
+      return (0, Lt.useLayoutEffect)((() => {
+        if (!tt) return;
+        const Lt = new ResizeObserver((() => {
+          It()
         }));
-        le.observe(ee), Qe && Qe !== ee && le.observe(Qe);
-        let ne = [],
-          ie = null;
+        Lt.observe(tt), pt && pt !== tt && Lt.observe(pt);
+        let Ut = [],
+          Tt = null;
 
-        function me(ee, Qe, je) {
-          re((le => le.top === ee && le.bottom === Qe && le.belowToasts === je ? le : {
-            top: ee,
-            bottom: Qe,
-            belowToasts: je
+        function qt(tt, pt, ht) {
+          et((Lt => Lt.top === tt && Lt.bottom === pt && Lt.belowToasts === ht ? Lt : {
+            top: tt,
+            bottom: pt,
+            belowToasts: ht
           }))
         }
 
-        function pe(ee) {
-          var je, le;
-          const Me = null !== (je = null === Qe || void 0 === Qe || null === (le = Qe.offsetParent) || void 0 === le ? void 0 : le.getBoundingClientRect().top) && void 0 !== je ? je : 0;
-          return Math.ceil(ee + Ye / 2) - Math.round(Me)
+        function ot(tt) {
+          var ht, Lt;
+          const Rt = null !== (ht = null === pt || void 0 === pt || null === (Lt = pt.offsetParent) || void 0 === Lt ? void 0 : Lt.getBoundingClientRect().top) && void 0 !== ht ? ht : 0;
+          return Math.ceil(tt + Gt / 2) - Math.round(Rt)
         }
 
-        function ce() {
-          var Qe;
-          const ae = ee.getBoundingClientRect(),
-            Re = Math.ceil(ae.bottom),
-            re = function() {
-              var ee, Qe;
-              const je = we.map((ee => document.querySelector(ee))).filter((ee => null !== ee));
-              ie = Me ? document.querySelector(Ne) : null;
-              const ae = null === (ee = ie) || void 0 === ee ? void 0 : ee.closest(fe),
-                Re = null === (Qe = ie) || void 0 === Qe ? void 0 : Qe.closest(`.${Ke}`),
-                Ye = ie && ae && Re ? [...je, ie, ae, Re] : je;
-              for (const Me of Ye) ne.includes(Me) || le.observe(Me);
-              for (const Me of ne) Ye.includes(Me) || le.unobserve(Me);
-              return ne = Ye, je
+        function It() {
+          var pt;
+          const At = tt.getBoundingClientRect(),
+            bt = Math.ceil(At.bottom),
+            et = function() {
+              var tt, pt;
+              const ht = rt.map((tt => document.querySelector(tt))).filter((tt => null !== tt));
+              Tt = Rt ? document.querySelector(Kt) : null;
+              const At = null === (tt = Tt) || void 0 === tt ? void 0 : tt.closest(ft),
+                bt = null === (pt = Tt) || void 0 === pt ? void 0 : pt.closest(`.${mt}`),
+                Gt = Tt && At && bt ? [...ht, Tt, At, bt] : ht;
+              for (const Rt of Gt) Ut.includes(Rt) || Lt.observe(Rt);
+              for (const Rt of Ut) Gt.includes(Rt) || Lt.unobserve(Rt);
+              return Ut = Gt, ht
             }(),
-            oe = function(ee) {
-              if (!ie) return null;
-              const Qe = ie.getBoundingClientRect();
-              return Qe.height <= 0 ? null : Array.from(ie.querySelectorAll(".NotificationToast")).some((Qe => {
-                const je = Qe.getBoundingClientRect();
-                return je.width > 0 && ee.left < je.right + Ye && ee.right > je.left - Ye
-              })) ? pe(Qe.bottom) : null
-            }(ae),
-            Pe = re.filter((ee => {
-              const Qe = ee.getBoundingClientRect();
-              return Qe.width > 0 && Qe.height > 0 && ae.left < Qe.right + Ye && ae.right > Qe.left - Ye
+            kt = function(tt) {
+              if (!Tt) return null;
+              const pt = Tt.getBoundingClientRect();
+              return pt.height <= 0 ? null : Array.from(Tt.querySelectorAll(".NotificationToast")).some((pt => {
+                const ht = pt.getBoundingClientRect();
+                return ht.width > 0 && tt.left < ht.right + Gt && tt.right > ht.left - Gt
+              })) ? ot(pt.bottom) : null
+            }(At),
+            it = et.filter((tt => {
+              const pt = tt.getBoundingClientRect();
+              return pt.width > 0 && pt.height > 0 && At.left < pt.right + Gt && At.right > pt.left - Gt
             }));
-          if (0 === Pe.length && !je) return void me(null, Re, oe);
-          const ce = re.find((ee => ee.matches(Ae)));
-          me(pe(Math.max(null !== (Qe = null === ce || void 0 === ce ? void 0 : ce.getBoundingClientRect().bottom) && void 0 !== Qe ? Qe : 0, ...Pe.map((ee => ee.getBoundingClientRect().bottom)))), Re, oe)
+          if (0 === it.length && !ht) return void qt(null, bt, kt);
+          const It = et.find((tt => tt.matches(Ot)));
+          qt(ot(Math.max(null !== (pt = null === It || void 0 === It ? void 0 : It.getBoundingClientRect().bottom) && void 0 !== pt ? pt : 0, ...it.map((tt => tt.getBoundingClientRect().bottom)))), bt, kt)
         }
-        oe.current = ce;
-        const ve = setInterval(ce, Pe);
-        ce(), window.addEventListener("resize", ce);
-        const Se = (0, Re.k)(ae.e, ce);
+        kt.current = It;
+        const Qt = setInterval(It, it);
+        It(), window.addEventListener("resize", It);
+        const Yt = (0, bt.o)(At.f, It);
         return () => {
-          oe.current = null, le.disconnect(), clearInterval(ve), window.removeEventListener("resize", ce), Se()
+          kt.current = null, Lt.disconnect(), clearInterval(Qt), window.removeEventListener("resize", It), Yt()
         }
-      }), [ee, Qe, je, Me]), (0, le.useLayoutEffect)((() => {
-        var ee;
-        null === (ee = oe.current) || void 0 === ee || ee.call(oe)
-      }), [ne.top, ne.belowToasts]), ne
+      }), [tt, pt, ht, Rt]), (0, Lt.useLayoutEffect)((() => {
+        var tt;
+        null === (tt = kt.current) || void 0 === tt || tt.call(kt)
+      }), [Ut.top, Ut.belowToasts]), Ut
     }
   },
-  42416: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Ye,
-      d: () => Re,
-      e: () => ne,
-      h: () => re,
-      j: () => Ke,
-      m: () => ie,
-      p: () => oe
+  42736: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Gt,
+      f: () => bt,
+      g: () => Ut,
+      h: () => et,
+      j: () => mt,
+      m: () => Tt,
+      o: () => kt
     });
-    const le = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      Me = [0, 1, 2, 0, 2, 3],
-      ae = [4, 5];
+    const Lt = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      Rt = [0, 1, 2, 0, 2, 3],
+      At = [4, 5];
 
-    function Re(ee, Qe, je, le, Me) {
-      for (let Re = 0; Re < 6; Re++) ae.includes(Re) === Me && Ae(ee, Qe, je, le, Re)
+    function bt(tt, pt, ht, Lt, Rt) {
+      for (let bt = 0; bt < 6; bt++) At.includes(bt) === Rt && Ot(tt, pt, ht, Lt, bt)
     }
 
-    function ne(ee, Qe, je, le) {
-      for (let Me = 0; Me < 6; Me++) Ae(ee, Qe, je, le, Me)
+    function Ut(tt, pt, ht, Lt) {
+      for (let Rt = 0; Rt < 6; Rt++) Ot(tt, pt, ht, Lt, Rt)
     }
 
-    function Ye(ee, Qe, je, le, Me) {
-      for (let ae = 0; ae < 3; ae++) {
-        const [Re, Ye] = [(ae + 1) % 3, (ae + 2) % 3];
-        for (const re of [-1, 1])
-          for (const oe of [-1, 1]) {
-            const Ke = [je[0], je[1], je[2]];
-            Ke[Re] += re * le[Re] / 2, Ke[Ye] += oe * le[Ye] / 2;
-            const ie = [Me, Me, Me];
-            ie[ae] = le[ae] + Me, ne(ee, Qe, Ke, ie)
+    function Gt(tt, pt, ht, Lt, Rt) {
+      for (let At = 0; At < 3; At++) {
+        const [bt, Gt] = [(At + 1) % 3, (At + 2) % 3];
+        for (const et of [-1, 1])
+          for (const kt of [-1, 1]) {
+            const mt = [ht[0], ht[1], ht[2]];
+            mt[bt] += et * Lt[bt] / 2, mt[Gt] += kt * Lt[Gt] / 2;
+            const Tt = [Rt, Rt, Rt];
+            Tt[At] = Lt[At] + Rt, Ut(tt, pt, mt, Tt)
           }
       }
     }
 
-    function re(ee, Qe, je, ae, Re) {
-      for (let ne = 0; ne < 6; ne++)
-        for (const Ye of [0, 1]) {
-          const [re, oe, Ke] = [Ye + 2, Ye + 1, (Ye + 3) % 4], ie = ee.length / 3;
-          for (const [Qe, Me] of [
-              [Ye, oe],
-              [re, oe],
-              [re, Ke],
-              [Ye, Ke]
+    function et(tt, pt, ht, At, bt) {
+      for (let Ut = 0; Ut < 6; Ut++)
+        for (const Gt of [0, 1]) {
+          const [et, kt, mt] = [Gt + 2, Gt + 1, (Gt + 3) % 4], Tt = tt.length / 3;
+          for (const [pt, Rt] of [
+              [Gt, kt],
+              [et, kt],
+              [et, mt],
+              [Gt, mt]
             ])
-            for (let Ye = 0; Ye < 3; Ye++) {
-              const re = le[3 * (4 * ne + Qe) + Ye],
-                oe = le[3 * (4 * ne + Me) + Ye];
-              ee.push((re + (oe - re) * Re) * ae / 2 + je[Ye])
+            for (let Gt = 0; Gt < 3; Gt++) {
+              const et = Lt[3 * (4 * Ut + pt) + Gt],
+                kt = Lt[3 * (4 * Ut + Rt) + Gt];
+              tt.push((et + (kt - et) * bt) * At / 2 + ht[Gt])
             }
-          for (const ee of Me) Qe.push(ie + ee)
+          for (const tt of Rt) pt.push(Tt + tt)
         }
     }
 
-    function oe(ee, Qe, je) {
-      const le = [Qe[0] - ee[0], Qe[1] - ee[1], Qe[2] - ee[2]],
-        Me = [(ee[0] + Qe[0]) / 2, (ee[1] + Qe[1]) / 2, (ee[2] + Qe[2]) / 2],
-        ae = [];
-      for (let Re = 0; Re < 3; Re++) {
-        const ne = (Re + 1) % 3,
-          Ye = (Re + 2) % 3;
-        for (const re of [ee[ne], Qe[ne]])
-          for (const oe of [ee[Ye], Qe[Ye]]) {
-            const ee = [0, 0, 0],
-              Qe = [je, je, je];
-            ee[Re] = Me[Re], Qe[Re] = le[Re] + je, ee[ne] = re, ee[Ye] = oe, ae.push([ee, Qe])
+    function kt(tt, pt, ht) {
+      const Lt = [pt[0] - tt[0], pt[1] - tt[1], pt[2] - tt[2]],
+        Rt = [(tt[0] + pt[0]) / 2, (tt[1] + pt[1]) / 2, (tt[2] + pt[2]) / 2],
+        At = [];
+      for (let bt = 0; bt < 3; bt++) {
+        const Ut = (bt + 1) % 3,
+          Gt = (bt + 2) % 3;
+        for (const et of [tt[Ut], pt[Ut]])
+          for (const kt of [tt[Gt], pt[Gt]]) {
+            const tt = [0, 0, 0],
+              pt = [ht, ht, ht];
+            tt[bt] = Rt[bt], pt[bt] = Lt[bt] + ht, tt[Ut] = et, tt[Gt] = kt, At.push([tt, pt])
           }
       }
-      return ae
+      return At
     }
 
-    function Ke(ee, Qe, je) {
-      const le = Qe[0][0],
-        Me = [],
-        ae = [];
-      for (const [Re, Ye] of Qe) ne(Me, ae, [Re[0] - le[0], Re[1] - le[1], Re[2] - le[2]], Ye);
-      return ee.createGameMesh({
-        positions: Me,
-        indices: ae
-      }, je, le)
+    function mt(tt, pt, ht) {
+      const Lt = pt[0][0],
+        Rt = [],
+        At = [];
+      for (const [bt, Gt] of pt) Ut(Rt, At, [bt[0] - Lt[0], bt[1] - Lt[1], bt[2] - Lt[2]], Gt);
+      return tt.createGameMesh({
+        positions: Rt,
+        indices: At
+      }, ht, Lt)
     }
 
-    function ie(ee, Qe, je, le) {
-      const Me = [],
-        ae = [];
-      for (const [Re, Ye, re, oe, Ke, ie] of Qe) ne(Me, ae, [oe + .5, Ke + .5, ie + .5], [Re, Ye, re]);
-      return ee.createGameMesh({
-        positions: Me,
-        indices: ae
-      }, je, le)
+    function Tt(tt, pt, ht, Lt) {
+      const Rt = [],
+        At = [];
+      for (const [bt, Gt, et, kt, mt, Tt] of pt) Ut(Rt, At, [kt + .5, mt + .5, Tt + .5], [bt, Gt, et]);
+      return tt.createGameMesh({
+        positions: Rt,
+        indices: At
+      }, ht, Lt)
     }
 
-    function Ae(ee, Qe, je, ae, Re) {
-      let [ne, Ye, re] = je, [oe, Ke, ie] = ae;
-      const Ae = ee.length / 3;
-      for (let Me = 4 * Re; Me < 4 * Re + 4; Me++) ee.push(le[3 * Me] * oe / 2 + ne, le[3 * Me + 1] * Ke / 2 + Ye, le[3 * Me + 2] * ie / 2 + re);
-      for (const le of Me) Qe.push(Ae + le)
+    function Ot(tt, pt, ht, At, bt) {
+      let [Ut, Gt, et] = ht, [kt, mt, Tt] = At;
+      const Ot = tt.length / 3;
+      for (let Rt = 4 * bt; Rt < 4 * bt + 4; Rt++) tt.push(Lt[3 * Rt] * kt / 2 + Ut, Lt[3 * Rt + 1] * mt / 2 + Gt, Lt[3 * Rt + 2] * Tt / 2 + et);
+      for (const Lt of Rt) pt.push(Ot + Lt)
     }
   },
-  43656: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      default: () => Je
+  44007: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      default: () => Pt
     });
-    var le = je(69),
-      Me = je(3916),
-      ae = je(43659);
-    const Re = [1, .62, .05],
-      ne = [.35, .45, .55, .65, .55, .45].map((ee => ({
+    var Lt = ht(64),
+      Rt = ht(3981),
+      At = ht(44010);
+    const bt = [1, .62, .05],
+      Ut = [.35, .45, .55, .65, .55, .45].map((tt => ({
         size: .85,
-        alpha: ee,
+        alpha: tt,
         crossed: !1
       })));
-    class Ye {
-      constructor(ee) {
-        this.api = ee, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new ae.r(ee)
+    class Gt {
+      constructor(tt) {
+        this.api = tt, this.cells = [], this.meshes = void 0, this.pulseMs = 0, this.shown = "", this.meshes = new At.n(tt)
       }
-      WK(ee) {
-        this.cells = ee, this.shown = "", 0 === ee.length && this.meshes.dispose()
+      dm(tt) {
+        this.cells = tt, this.shown = "", 0 === tt.length && this.meshes.dispose()
       }
-      afterRender(ee) {
+      afterRender(tt) {
         if (0 === this.cells.length) return;
-        this.pulseMs += ee;
-        const Qe = ne[Math.floor(this.pulseMs / 160) % ne.length],
-          je = new ae.p,
-          le = [];
-        for (let ae = 0; ae < this.cells.length; ae += 3) {
-          const [ee, Me, ne] = [this.cells[ae], this.cells[ae + 1], this.cells[ae + 2]];
-          this.api.isBlockInLoadedChunk(ee, Me, ne) && 0 === this.api.getBlockId(ee, Me, ne) && (je.add(ee, Me, ne, Re, Qe), le.push(ee, Me, ne))
+        this.pulseMs += tt;
+        const pt = Ut[Math.floor(this.pulseMs / 160) % Ut.length],
+          ht = new At.k,
+          Lt = [];
+        for (let At = 0; At < this.cells.length; At += 3) {
+          const [tt, Rt, Ut] = [this.cells[At], this.cells[At + 1], this.cells[At + 2]];
+          this.api.isBlockInLoadedChunk(tt, Rt, Ut) && 0 === this.api.getBlockId(tt, Rt, Ut) && (ht.add(tt, Rt, Ut, bt, pt), Lt.push(tt, Rt, Ut))
         }
-        const Me = `${ne.indexOf(Qe)}|${le.join(",")}`;
-        Me !== this.shown && (this.shown = Me, this.meshes.show(je.toArray()))
+        const Rt = `${Ut.indexOf(pt)}|${Lt.join(",")}`;
+        Rt !== this.shown && (this.shown = Rt, this.meshes.show(ht.toArray()))
       }
       dispose() {
         this.meshes.dispose(), this.cells = []
       }
     }
-    var re = je(28),
-      oe = je(42391);
-    const Ke = "obQuestCardChanged",
-      ie = "obBlockPop",
-      Ae = "obPhaseParty";
-    class we {
-      constructor(ee) {
-        this.getOneBlockPos = ee, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
+    var et = ht(26),
+      kt = ht(42711);
+    const mt = "obQuestCardChanged",
+      Tt = "obBlockPop",
+      Ot = "obPhaseParty";
+    class rt {
+      constructor(tt) {
+        this.getOneBlockPos = tt, this.card = ["none"], this.pointer = null, this.pending = null, this.holdTimeout = null
       }
       getCard() {
         return this.card
       }
-      receiveCard(ee) {
-        null === this.holdTimeout ? (this.card = ee, re.i.iK(Ke, ee, !0), "task" === ee[0] && ee[4] && (this.holdTimeout = setTimeout((() => {
+      receiveCard(tt) {
+        null === this.holdTimeout ? (this.card = tt, et.m.bm(mt, tt, !0), "task" === tt[0] && tt[4] && (this.holdTimeout = setTimeout((() => {
           this.holdTimeout = null;
-          const ee = this.pending;
-          this.pending = null, null !== ee && this.receiveCard(ee)
-        }), 1e3))) : this.pending = ee
+          const tt = this.pending;
+          this.pending = null, null !== tt && this.receiveCard(tt)
+        }), 1e3))) : this.pending = tt
       }
       dispose() {
         null !== this.holdTimeout && (clearTimeout(this.holdTimeout), this.holdTimeout = null), this.pending = null
       }
-      receivePop(ee) {
-        re.i.iK(ie, ee, !0)
+      receivePop(tt) {
+        et.m.bm(Tt, tt, !0)
       }
-      receiveParty(ee) {
-        re.i.iK(Ae, ee, !0)
+      receiveParty(tt) {
+        et.m.bm(Ot, tt, !0)
       }
-      setPointer(ee) {
-        this.pointer = ee
+      setPointer(tt) {
+        this.pointer = tt
       }
-      afterRender(ee) {
-        const Qe = this.pointer;
-        if (null === Qe) return;
-        const je = this.getOneBlockPos(),
-          le = null === je ? null : ee.projectWorldPosToViewport([je[0] + .5, je[1] + 1.9, je[2] + .5]),
-          Me = null !== le && le.x >= 0 && le.x <= 100 && le.y >= 0 && le.y <= 100;
-        (0, oe.e)(Qe, !Me), Me && (0, oe.b)(Qe, Math.round(100 * le.x) / 100, Math.round(100 * le.y) / 100)
+      afterRender(tt) {
+        const pt = this.pointer;
+        if (null === pt) return;
+        const ht = this.getOneBlockPos(),
+          Lt = null === ht ? null : tt.projectWorldPosToViewport([ht[0] + .5, ht[1] + 1.9, ht[2] + .5]),
+          Rt = null !== Lt && Lt.x >= 0 && Lt.x <= 100 && Lt.y >= 0 && Lt.y <= 100;
+        (0, kt.f)(pt, !Rt), Rt && (0, kt.d)(pt, Math.round(100 * Lt.x) / 100, Math.round(100 * Lt.y) / 100)
       }
     }
-    var fe = je(2516),
-      Ne = je(1765),
-      Pe = je(1412),
-      me = je(1515);
-    let pe = 1;
+    var ft = ht(2509),
+      Kt = ht(1760),
+      it = ht(1418),
+      qt = ht(1504);
+    let ot = 1;
 
-    function ce() {
-      const [ee, Qe] = (0, le.useState)([]), [je, Me] = (0, le.useState)(null);
-      return (0, Ne.e)(ie, (() => {
-        const ee = {
-          id: pe++,
+    function It() {
+      const [tt, pt] = (0, Lt.useState)([]), [ht, Rt] = (0, Lt.useState)(null);
+      return (0, Kt.e)(Tt, (() => {
+        const tt = {
+          id: ot++,
           driftRem: 6 * (Math.random() - .5)
         };
-        Qe((Qe => [...Qe.slice(-4), ee])), setTimeout((() => {
-          Qe((Qe => Qe.filter((Qe => Qe.id !== ee.id))))
+        pt((pt => [...pt.slice(-4), tt])), setTimeout((() => {
+          pt((pt => pt.filter((pt => pt.id !== tt.id))))
         }), 900)
-      })), (0, Ne.e)(Ae, (ee => {
-        Me({
-          id: pe++,
-          wire: ee
+      })), (0, Kt.e)(Ot, (tt => {
+        Rt({
+          id: ot++,
+          wire: tt
         })
-      })), (0, me.jsxs)(me.Fragment, {
-        children: [(0, me.jsx)("div", {
+      })), (0, qt.jsxs)(qt.Fragment, {
+        children: [(0, qt.jsx)("div", {
           className: "OBBlockPops",
-          children: ee.map((ee => (0, me.jsx)("div", {
+          children: tt.map((tt => (0, qt.jsx)("div", {
             className: "OBBlockPop",
             style: {
-              "--ob-pop-drift": `${ee.driftRem}rem`
+              "--ob-pop-drift": `${tt.driftRem}rem`
             },
-            children: (0, me.jsx)("span", {
+            children: (0, qt.jsx)("span", {
               className: "OBBlockPopPlus",
               children: "+1"
             })
-          }, ee.id)))
-        }), null !== je && (0, me.jsx)(Se, {
-          wire: je.wire,
+          }, tt.id)))
+        }), null !== ht && (0, qt.jsx)(Yt, {
+          wire: ht.wire,
           onDone: () => {
-            Me((ee => (null === ee || void 0 === ee ? void 0 : ee.id) === je.id ? null : ee))
+            Rt((tt => (null === tt || void 0 === tt ? void 0 : tt.id) === ht.id ? null : tt))
           }
-        }, je.id)]
+        }, ht.id)]
       })
     }
-    const ve = {
+    const Qt = {
       Forest: "oneblockGame:phaseForest",
       Plains: "oneblockGame:phasePlains",
       Hills: "oneblockGame:phaseHills",
@@ -364,74 +364,74 @@ export const modules = {
       Abyss: "oneblockGame:phaseAbyss"
     };
 
-    function Se(ee) {
+    function Yt(tt) {
       let {
-        wire: Qe,
-        onDone: je
-      } = ee;
+        wire: pt,
+        onDone: ht
+      } = tt;
       const {
-        t: Me
-      } = (0, Pe.F)(), [ae, Re, ne, Ye] = Qe, re = Object.hasOwn(ve, ae) ? Me(ve[ae]) : ae, oe = (0, le.useRef)(je);
-      return oe.current = je, (0, le.useEffect)((() => {
-        const ee = setTimeout((() => {
-          oe.current()
+        t: Rt
+      } = (0, it.A)(), [At, bt, Ut, Gt] = pt, et = Object.hasOwn(Qt, At) ? Rt(Qt[At]) : At, kt = (0, Lt.useRef)(ht);
+      return kt.current = ht, (0, Lt.useEffect)((() => {
+        const tt = setTimeout((() => {
+          kt.current()
         }), 5200);
         return () => {
-          clearTimeout(ee)
+          clearTimeout(tt)
         }
-      }), []), (0, me.jsxs)("div", {
+      }), []), (0, qt.jsxs)("div", {
         className: "OBPhaseParty",
         role: "status",
-        children: [(0, me.jsx)("div", {
+        children: [(0, qt.jsx)("div", {
           className: "OBPhasePartyConfetti",
           children: Array.from({
             length: 26
-          }, ((ee, Qe) => (0, me.jsx)("span", {
+          }, ((tt, pt) => (0, qt.jsx)("span", {
             style: {
-              "--ob-confetti-x": 37 * Qe % 100 + "%",
-              "--ob-confetti-delay": Qe % 7 * 90 + "ms",
-              "--ob-confetti-spin": "" + (Qe % 2 === 0 ? 1 : -1)
+              "--ob-confetti-x": 37 * pt % 100 + "%",
+              "--ob-confetti-delay": pt % 7 * 90 + "ms",
+              "--ob-confetti-spin": "" + (pt % 2 === 0 ? 1 : -1)
             }
-          }, Qe)))
-        }), (0, me.jsxs)("div", {
+          }, pt)))
+        }), (0, qt.jsxs)("div", {
           className: "OBPhasePartyPanel",
           style: {
-            "--ob-phase-colour": Re
+            "--ob-phase-colour": bt
           },
-          children: [(0, me.jsx)("div", {
+          children: [(0, qt.jsx)("div", {
             className: "OBPhasePartyTitle",
-            children: Me("oneblockGame:obPartyUnlocked", {
-              phase: re
+            children: Rt("oneblockGame:obPartyUnlocked", {
+              phase: et
             })
-          }), ne.length > 0 && (0, me.jsxs)("div", {
+          }), Ut.length > 0 && (0, qt.jsxs)("div", {
             className: "OBPhasePartyNew",
-            children: [(0, me.jsx)("span", {
+            children: [(0, qt.jsx)("span", {
               className: "OBPhasePartyNewLabel",
-              children: Me("oneblockGame:obPartyNewBlocks")
-            }), ne.map((ee => (0, me.jsx)("span", {
+              children: Rt("oneblockGame:obPartyNewBlocks")
+            }), Ut.map((tt => (0, qt.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, me.jsx)(fe.c, {
-                itemName: ee,
+              children: (0, qt.jsx)(ft.e, {
+                itemName: tt,
                 amount: 1
               })
-            }, ee)))]
-          }), Ye && (0, me.jsxs)("div", {
+            }, tt)))]
+          }), Gt && (0, qt.jsxs)("div", {
             className: "OBPhasePartyGift",
-            children: [(0, me.jsx)("span", {
+            children: [(0, qt.jsx)("span", {
               className: "OBPhasePartyBlock",
-              children: (0, me.jsx)(fe.c, {
+              children: (0, qt.jsx)(ft.e, {
                 itemName: "Chest",
                 amount: 1
               })
-            }), Me("oneblockGame:obPartyGift")]
+            }), Rt("oneblockGame:obPartyGift")]
           })]
         })]
       })
     }
-    var he = je(1315),
-      Ge = je.n(he),
-      Fe = je(37294);
-    const ge = {
+    var Bt = ht(1330),
+      Dt = ht.n(Bt),
+      Mt = ht(37614);
+    const Ct = {
       mine_1: {
         icon: "Wood Pickaxe",
         key: "oneblockGame:obCardMineFirst",
@@ -469,145 +469,145 @@ export const modules = {
       }
     };
 
-    function te(ee) {
+    function jt(tt) {
       let {
-        hud: Qe
-      } = ee;
-      const je = (0, Ne.f)(Ke, Qe.getCard());
-      if ("none" === je[0] || void 0 === ge[je[1]]) return null;
-      const [, le, Me, ae, Re, ne, Ye, re, oe, ie] = je;
-      return (0, me.jsxs)(me.Fragment, {
-        children: [(0, me.jsx)(Be, {
-          task: ge[le],
-          progress: Me,
-          goal: ae,
-          completed: Re,
-          mineFirst: ne,
-          pickBlockKey: ie,
-          plains: "reach_plains" === le ? null : {
-            blocksMined: Ye,
-            plainsAt: re
+        hud: pt
+      } = tt;
+      const ht = (0, Kt.i)(mt, pt.getCard());
+      if ("none" === ht[0] || void 0 === Ct[ht[1]]) return null;
+      const [, Lt, Rt, At, bt, Ut, Gt, et, kt, Tt] = ht;
+      return (0, qt.jsxs)(qt.Fragment, {
+        children: [(0, qt.jsx)(lt, {
+          task: Ct[Lt],
+          progress: Rt,
+          goal: At,
+          completed: bt,
+          mineFirst: Ut,
+          pickBlockKey: Tt,
+          plains: "reach_plains" === Lt ? null : {
+            blocksMined: Gt,
+            plainsAt: et
           },
-          touch: oe
-        }, le), "mine_1" === le && 0 === Me && !Re && (0, me.jsx)(Le, {
-          hud: Qe
+          touch: kt
+        }, Lt), "mine_1" === Lt && 0 === Rt && !bt && (0, qt.jsx)(st, {
+          hud: pt
         })]
       })
     }
 
-    function Be(ee) {
+    function lt(tt) {
       let {
-        task: Qe,
-        progress: je,
-        goal: Me,
-        completed: ae,
-        mineFirst: Re,
-        pickBlockKey: ne,
-        plains: Ye,
-        touch: re
-      } = ee;
+        task: pt,
+        progress: ht,
+        goal: Rt,
+        completed: At,
+        mineFirst: bt,
+        pickBlockKey: Ut,
+        plains: Gt,
+        touch: et
+      } = tt;
       const {
-        t: oe
-      } = (0, Pe.F)(), [Ke, ie] = (0, le.useState)(null), Ae = (0, Fe.m)(Ke);
-      let we = oe(re && Qe.touchKey ? Qe.touchKey : Qe.key);
-      return null !== ne ? we = oe("oneblockGame:obPickABlock", {
-        key: ne
-      }) : Re > 0 && (we = oe("oneblockGame:obMineFirst", {
-        count: Re
-      })), (0, me.jsx)("div", {
-        className: Ge()("OBQuestCardContainer", {
-          Below: Ae
+        t: kt
+      } = (0, it.A)(), [mt, Tt] = (0, Lt.useState)(null), Ot = (0, Mt.o)(mt);
+      let rt = kt(et && pt.touchKey ? pt.touchKey : pt.key);
+      return null !== Ut ? rt = kt("oneblockGame:obPickABlock", {
+        key: Ut
+      }) : bt > 0 && (rt = kt("oneblockGame:obMineFirst", {
+        count: bt
+      })), (0, qt.jsx)("div", {
+        className: Dt()("OBQuestCardContainer", {
+          Below: Ot
         }),
-        children: (0, me.jsxs)("div", {
-          ref: ie,
-          className: Ge()("OBQuestCard", {
-            Completed: ae,
-            Short: Re > 0 || null !== ne
+        children: (0, qt.jsxs)("div", {
+          ref: Tt,
+          className: Dt()("OBQuestCard", {
+            Completed: At,
+            Short: bt > 0 || null !== Ut
           }),
           role: "status",
-          children: [(0, me.jsxs)("span", {
+          children: [(0, qt.jsxs)("span", {
             className: "OBQuestCardIcon",
-            children: [(0, me.jsx)(fe.c, {
-              itemName: Qe.icon,
+            children: [(0, qt.jsx)(ft.e, {
+              itemName: pt.icon,
               amount: 1
-            }), ae && (0, me.jsx)("span", {
+            }), At && (0, qt.jsx)("span", {
               className: "OBQuestCardTick"
             })]
-          }), (0, me.jsxs)("div", {
+          }), (0, qt.jsxs)("div", {
             className: "OBQuestCardBody",
-            children: [(0, me.jsx)("div", {
+            children: [(0, qt.jsx)("div", {
               className: "OBQuestCardLine SmallTextBold",
-              children: we
-            }), Me > 1 && (0, me.jsx)(ze, {
+              children: rt
+            }), Rt > 1 && (0, qt.jsx)(Xt, {
               className: "OBQuestCardTaskBar",
-              progress: je,
-              goal: Me
-            }), null !== Ye && Ye.blocksMined < Ye.plainsAt && (0, me.jsxs)("div", {
+              progress: ht,
+              goal: Rt
+            }), null !== Gt && Gt.blocksMined < Gt.plainsAt && (0, qt.jsxs)("div", {
               className: "OBQuestCardPlains",
-              children: [(0, me.jsx)("span", {
+              children: [(0, qt.jsx)("span", {
                 className: "OBQuestCardPlainsLabel",
-                children: oe("oneblockGame:obCardPlainsIn", {
-                  count: Ye.plainsAt - Ye.blocksMined
+                children: kt("oneblockGame:obCardPlainsIn", {
+                  count: Gt.plainsAt - Gt.blocksMined
                 })
-              }), (0, me.jsx)(ze, {
+              }), (0, qt.jsx)(Xt, {
                 className: "OBQuestCardPlainsBar",
-                progress: Ye.blocksMined,
-                goal: Ye.plainsAt,
+                progress: Gt.blocksMined,
+                goal: Gt.plainsAt,
                 hideCount: !0
               })]
             })]
-          }), ae && (0, me.jsx)("span", {
+          }), At && (0, qt.jsx)("span", {
             className: "OBQuestCardBurst"
           })]
         })
       })
     }
 
-    function ze(ee) {
+    function Xt(tt) {
       let {
-        className: Qe,
-        progress: je,
-        goal: le,
-        hideCount: Me = !1
-      } = ee;
-      const ae = Math.min(je, le);
-      return (0, me.jsxs)("div", {
-        className: Ge()("OBQuestCardBar", Qe),
-        children: [(0, me.jsx)("div", {
+        className: pt,
+        progress: ht,
+        goal: Lt,
+        hideCount: Rt = !1
+      } = tt;
+      const At = Math.min(ht, Lt);
+      return (0, qt.jsxs)("div", {
+        className: Dt()("OBQuestCardBar", pt),
+        children: [(0, qt.jsx)("div", {
           className: "OBQuestCardBarTrack",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": le,
-          "aria-valuenow": ae,
-          children: (0, me.jsx)("div", {
+          "aria-valuemax": Lt,
+          "aria-valuenow": At,
+          children: (0, qt.jsx)("div", {
             className: "OBQuestCardBarFill",
             style: {
-              transform: `scaleX(${le>0?ae/le:0})`
+              transform: `scaleX(${Lt>0?At/Lt:0})`
             }
           })
-        }), !Me && (0, me.jsxs)("span", {
+        }), !Rt && (0, qt.jsxs)("span", {
           className: "OBQuestCardBarCount",
-          children: [ae, "/", le]
+          children: [At, "/", Lt]
         })]
       })
     }
 
-    function Le(ee) {
+    function st(tt) {
       let {
-        hud: Qe
-      } = ee;
-      return (0, me.jsx)("div", {
-        ref: ee => {
-          Qe.setPointer(ee)
+        hud: pt
+      } = tt;
+      return (0, qt.jsx)("div", {
+        ref: tt => {
+          pt.setPointer(tt)
         },
         className: "OBBlockPointer",
         hidden: !0,
-        children: (0, me.jsx)("span", {
+        children: (0, qt.jsx)("span", {
           className: "OBBlockPointerArrow"
         })
       })
     }
-    const Te = {
+    const dt = {
       Maverick: "Portal Config",
       "Bling Bling": "Bank",
       Fred: "Farmer",
@@ -616,243 +616,243 @@ export const modules = {
       Gill: "Farmer's Guild",
       Wren: "Travelling Trader"
     };
-    const Ue = 6400;
+    const Wt = 6400;
 
-    function qe(ee, Qe) {
-      const je = Math.ceil((ee - 3200) / Ue);
-      if (je !== Math.ceil((Qe - 3200) / Ue) || je <= 0) return null;
-      const le = je * Ue + 6;
-      return [le, 10, le]
+    function ut(tt, pt) {
+      const ht = Math.ceil((tt - 3200) / Wt);
+      if (ht !== Math.ceil((pt - 3200) / Wt) || ht <= 0) return null;
+      const Lt = ht * Wt + 6;
+      return [Lt, 10, Lt]
     }
-    const Je = function(ee, Qe, je, ae) {
-      let Re, {
-          localPlayerId: ne
-        } = ae,
-        re = [],
-        oe = null,
-        Ke = null;
-      const ie = new we((() => {
-        const ee = Re.getPositionView(ne);
-        return null === ee ? null : qe(ee[0], ee[2])
+    const Pt = function(tt, pt, ht, At) {
+      let bt, {
+          localPlayerId: Ut
+        } = At,
+        et = [],
+        kt = null,
+        mt = null;
+      const Tt = new rt((() => {
+        const tt = bt.getPositionView(Ut);
+        return null === tt ? null : ut(tt[0], tt[2])
       }));
       return {
-        onCreate: ee => {
-          Re = ee, oe = new Ye(Re), Ke = (0, Me.T)((0, le.createElement)(le.Fragment, null, (0, le.createElement)(te, {
-            hud: ie
-          }), (0, le.createElement)(ce)))
+        onCreate: tt => {
+          bt = tt, kt = new Gt(bt), mt = (0, Rt.L)((0, Lt.createElement)(Lt.Fragment, null, (0, Lt.createElement)(jt, {
+            hud: Tt
+          }), (0, Lt.createElement)(It)))
         },
         onClose: () => {
-          var ee, Qe;
-          null === (ee = Ke) || void 0 === ee || ee(), ie.dispose(), null === (Qe = oe) || void 0 === Qe || Qe.dispose(), oe = null
+          var tt, pt;
+          null === (tt = mt) || void 0 === tt || tt(), Tt.dispose(), null === (pt = kt) || void 0 === pt || pt.dispose(), kt = null
         },
-        onReceivedMessageFromServer: (ee, Qe) => {
-          if ("oneBlockNextBlocks" === ee) re = Qe.blocks.map((ee => Re.blockNameToBlockId(ee)));
-          else if ("obQuestCard" === ee) ie.receiveCard(Qe);
-          else if ("obGhostLedge" === ee) {
-            var je;
-            null === (je = oe) || void 0 === je || je.WK(Qe)
-          } else "obBlockPop" === ee ? ie.receivePop(Qe) : "obPhaseParty" === ee && ie.receiveParty(Qe)
+        onReceivedMessageFromServer: (tt, pt) => {
+          if ("oneBlockNextBlocks" === tt) et = pt.blocks.map((tt => bt.blockNameToBlockId(tt)));
+          else if ("obQuestCard" === tt) Tt.receiveCard(pt);
+          else if ("obGhostLedge" === tt) {
+            var ht;
+            null === (ht = kt) || void 0 === ht || ht.dm(pt)
+          } else "obBlockPop" === tt ? Tt.receivePop(pt) : "obPhaseParty" === tt && Tt.receiveParty(pt)
         },
-        onAfterRender: (ee, Qe) => {
-          var je;
-          null === (je = oe) || void 0 === je || je.afterRender(ee), ie.afterRender(Qe)
+        onAfterRender: (tt, pt) => {
+          var ht;
+          null === (ht = kt) || void 0 === ht || ht.afterRender(tt), Tt.afterRender(pt)
         },
-        IK: () => {
-          if (0 === re.length) return;
-          const ee = Re.getPositionView(ne),
-            Qe = qe(ee[0], ee[2]);
-          if (!Qe) return;
-          const [je, le, Me] = Qe;
-          if (Re.isBlockInLoadedChunk(je, le, Me) && 0 === Re.getBlockId(je, le, Me)) {
-            const ee = re.shift();
-            Re.setBlockId(je, le, Me, ee)
+        Pm: () => {
+          if (0 === et.length) return;
+          const tt = bt.getPositionView(Ut),
+            pt = ut(tt[0], tt[2]);
+          if (!pt) return;
+          const [ht, Lt, Rt] = pt;
+          if (bt.isBlockInLoadedChunk(ht, Lt, Rt) && 0 === bt.getBlockId(ht, Lt, Rt)) {
+            const tt = et.shift();
+            bt.setBlockId(ht, Lt, Rt, tt)
           }
         },
-        onPlayerAltAction: (ee, Qe, je, le, Me, ae) => {
-          ! function(ee, Qe, je, le) {
-            if (!je || "Mesh" !== ee.getEntityType(je)) return !1;
-            const Me = Te[ee.getEntityName(je)];
-            !!Me && ee.openShop(Qe, le, Me)
-          }(Re, ee, ae, !1)
+        onPlayerAltAction: (tt, pt, ht, Lt, Rt, At) => {
+          ! function(tt, pt, ht, Lt) {
+            if (!ht || "Mesh" !== tt.getEntityType(ht)) return !1;
+            const Rt = dt[tt.getEntityName(ht)];
+            !!Rt && tt.openShop(pt, Lt, Rt)
+          }(bt, tt, At, !1)
         }
       }
     }
   },
-  43659: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ne,
-      h: () => Ye,
-      l: () => Re,
-      p: () => re,
-      r: () => oe
+  44010: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Ut,
+      f: () => Gt,
+      i: () => bt,
+      k: () => et,
+      n: () => kt
     });
-    var le = je(43661),
-      Me = je(42416);
-    const ae = .35,
-      Re = {
+    var Lt = ht(44015),
+      Rt = ht(42736);
+    const At = .35,
+      bt = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      ne = {
+      Ut = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      Ye = [.95, .2, .15];
-    class re {
+      Gt = [.95, .2, .15];
+    class et {
       constructor() {
         this.groups = []
       }
-      add(ee, Qe, je, Me, ae) {
-        let Re = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : le.e;
-        for (const le of this.groups)
-          if (ie(le, Me, ae)) return le.cells.push(ee, Qe, je), void le.boxes.push(Re);
+      add(tt, pt, ht, Rt, At) {
+        let bt = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Lt.c;
+        for (const Lt of this.groups)
+          if (Tt(Lt, Rt, At)) return Lt.cells.push(tt, pt, ht), void Lt.boxes.push(bt);
         this.groups.push({
-          rgb: Me,
-          look: ae,
-          cells: [ee, Qe, je],
-          boxes: [Re]
+          rgb: Rt,
+          look: At,
+          cells: [tt, pt, ht],
+          boxes: [bt]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class oe {
-      constructor(ee) {
-        this.api = ee, this.shown = []
+    class kt {
+      constructor(tt) {
+        this.api = tt, this.shown = []
       }
-      show(ee) {
-        const Qe = [];
-        for (const je of ee) {
-          const ee = this.shown.findIndex((ee => {
+      show(tt) {
+        const pt = [];
+        for (const ht of tt) {
+          const tt = this.shown.findIndex((tt => {
             let {
-              group: Qe
-            } = ee;
-            return ie(Qe, je.rgb, je.look) && Ae(Qe, je)
-          })); - 1 === ee ? Qe.push(this.build(je)) : (Qe.push(this.shown[ee]), this.shown.splice(ee, 1))
+              group: pt
+            } = tt;
+            return Tt(pt, ht.rgb, ht.look) && Ot(pt, ht)
+          })); - 1 === tt ? pt.push(this.build(ht)) : (pt.push(this.shown[tt]), this.shown.splice(tt, 1))
         }
-        this.dispose(), this.shown = Qe
+        this.dispose(), this.shown = pt
       }
       dispose() {
         for (const {
-            meshes: ee
+            meshes: tt
           }
           of this.shown)
-          for (const Qe of ee) this.api.disposeGameMesh(Qe);
+          for (const pt of tt) this.api.disposeGameMesh(pt);
         this.shown = []
       }
-      build(ee) {
+      build(tt) {
         const {
-          rgb: Qe,
-          look: je,
-          boxes: le
-        } = ee, Re = [Qe[0] + (1 - Qe[0]) * ae, Qe[1] + (1 - Qe[1]) * ae, Qe[2] + (1 - Qe[2]) * ae], ne = [this.buildMesh(ee.cells, Qe, je.alpha, ((ee, Qe, Me, ae) => {
-          Ke(ee, Qe, Me, le[ae], je.size, !1)
-        })), this.buildMesh(ee.cells, Re, je.alpha, ((ee, Qe, Me, ae) => {
-          Ke(ee, Qe, Me, le[ae], je.size, !0)
+          rgb: pt,
+          look: ht,
+          boxes: Lt
+        } = tt, bt = [pt[0] + (1 - pt[0]) * At, pt[1] + (1 - pt[1]) * At, pt[2] + (1 - pt[2]) * At], Ut = [this.buildMesh(tt.cells, pt, ht.alpha, ((tt, pt, Rt, At) => {
+          mt(tt, pt, Rt, Lt[At], ht.size, !1)
+        })), this.buildMesh(tt.cells, bt, ht.alpha, ((tt, pt, Rt, At) => {
+          mt(tt, pt, Rt, Lt[At], ht.size, !0)
         }))];
-        return je.crossed && ne.push(this.buildMesh(ee.cells, Qe, .9, ((ee, Qe, le) => {
-          (0, Me.h)(ee, Qe, le, je.size + .01, .12)
+        return ht.crossed && Ut.push(this.buildMesh(tt.cells, pt, .9, ((tt, pt, Lt) => {
+          (0, Rt.h)(tt, pt, Lt, ht.size + .01, .12)
         }))), {
-          group: ee,
-          meshes: ne
+          group: tt,
+          meshes: Ut
         }
       }
-      buildMesh(ee, Qe, je, le) {
-        const Me = [ee[0], ee[1], ee[2]],
-          ae = [],
-          Re = [];
-        for (let ne = 0; ne < ee.length; ne += 3) le(ae, Re, [ee[ne] - Me[0] + .5, ee[ne + 1] - Me[1] + .5, ee[ne + 2] - Me[2] + .5], ne / 3);
+      buildMesh(tt, pt, ht, Lt) {
+        const Rt = [tt[0], tt[1], tt[2]],
+          At = [],
+          bt = [];
+        for (let Ut = 0; Ut < tt.length; Ut += 3) Lt(At, bt, [tt[Ut] - Rt[0] + .5, tt[Ut + 1] - Rt[1] + .5, tt[Ut + 2] - Rt[2] + .5], Ut / 3);
         return this.api.createGameMesh({
-          positions: ae,
-          indices: Re
+          positions: At,
+          indices: bt
         }, {
-          rgb: [Qe[0], Qe[1], Qe[2]],
-          alpha: je
-        }, Me)
+          rgb: [pt[0], pt[1], pt[2]],
+          alpha: ht
+        }, Rt)
       }
     }
 
-    function Ke(ee, Qe, je, le, ae, Re) {
-      for (let ne = 0; ne < le.length; ne += 6) {
-        const Ye = [0, 0, 0],
-          re = [0, 0, 0];
-        for (let ee = 0; ee < 3; ee++) Ye[ee] = je[ee] + ((le[ne + ee] + le[ne + ee + 3]) / 2 - .5) * ae, re[ee] = (le[ne + ee + 3] - le[ne + ee]) * ae;
-        (0, Me.d)(ee, Qe, Ye, re, Re)
+    function mt(tt, pt, ht, Lt, At, bt) {
+      for (let Ut = 0; Ut < Lt.length; Ut += 6) {
+        const Gt = [0, 0, 0],
+          et = [0, 0, 0];
+        for (let tt = 0; tt < 3; tt++) Gt[tt] = ht[tt] + ((Lt[Ut + tt] + Lt[Ut + tt + 3]) / 2 - .5) * At, et[tt] = (Lt[Ut + tt + 3] - Lt[Ut + tt]) * At;
+        (0, Rt.f)(tt, pt, Gt, et, bt)
       }
     }
 
-    function ie(ee, Qe, je) {
-      return ee.rgb[0] === Qe[0] && ee.rgb[1] === Qe[1] && ee.rgb[2] === Qe[2] && ee.look === je
+    function Tt(tt, pt, ht) {
+      return tt.rgb[0] === pt[0] && tt.rgb[1] === pt[1] && tt.rgb[2] === pt[2] && tt.look === ht
     }
 
-    function Ae(ee, Qe) {
-      if (ee.cells.length !== Qe.cells.length) return !1;
-      for (let je = 0; je < ee.cells.length; je++)
-        if (ee.cells[je] !== Qe.cells[je]) return !1;
-      return ee.boxes.every(((ee, je) => ee === Qe.boxes[je]))
+    function Ot(tt, pt) {
+      if (tt.cells.length !== pt.cells.length) return !1;
+      for (let ht = 0; ht < tt.cells.length; ht++)
+        if (tt.cells[ht] !== pt.cells[ht]) return !1;
+      return tt.boxes.every(((tt, ht) => tt === pt.boxes[ht]))
     }
   },
-  42391: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Re,
-      e: () => ae
+  42711: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => bt,
+      f: () => At
     });
-    const le = new WeakMap;
+    const Lt = new WeakMap;
 
-    function Me(ee) {
-      let Qe = le.get(ee);
-      return Qe || (Qe = {
-        hidden: ee.hidden,
+    function Rt(tt) {
+      let pt = Lt.get(tt);
+      return pt || (pt = {
+        hidden: tt.hidden,
         x: NaN,
         y: NaN
-      }, le.set(ee, Qe)), Qe
+      }, Lt.set(tt, pt)), pt
     }
 
-    function ae(ee, Qe) {
-      const je = Me(ee);
-      je.hidden !== Qe && (je.hidden = Qe, ee.hidden = Qe)
+    function At(tt, pt) {
+      const ht = Rt(tt);
+      ht.hidden !== pt && (ht.hidden = pt, tt.hidden = pt)
     }
 
-    function Re(ee, Qe, je) {
-      const le = Me(ee);
-      le.x === Qe && le.y === je || (le.x = Qe, le.y = je, ee.style.translate = `${Qe}vw ${je}vh`)
+    function bt(tt, pt, ht) {
+      const Lt = Rt(tt);
+      Lt.x === pt && Lt.y === ht || (Lt.x = pt, Lt.y = ht, tt.style.translate = `${pt}vw ${ht}vh`)
     }
   },
-  43661: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Re,
-      i: () => Ke
+  44015: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt,
+      e: () => mt
     });
-    var le = je(11649),
-      Me = je(11670),
-      ae = je(11682);
-    const Re = [0, 0, 0, 1, 1, 1],
-      ne = (0, Me.e)([
+    var Lt = ht(11932),
+      Rt = ht(11967),
+      At = ht(11984);
+    const bt = [0, 0, 0, 1, 1, 1],
+      Ut = (0, Rt.b)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      Ye = (0, Me.e)([
+      Gt = (0, Rt.b)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      re = (0, Me.e)([
+      et = (0, Rt.b)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      oe = [0, 1, 2, 3].map((ee => (0, Me.e)((0, Me.n)([
+      kt = [0, 1, 2, 3].map((tt => (0, Rt.b)((0, Rt.i)([
         [3, 2, 0, 5, 7, 3]
-      ], ee))));
+      ], tt))));
 
-    function Ke(ee) {
+    function mt(tt) {
       const {
-        BN: Qe,
-        model: je,
-        blockModel: Me,
-        meta: Ke
-      } = le.l[ee];
-      return void 0 !== Qe ? Qe : "CentreCross" === je ? ne : null !== Me && void 0 !== Me && Me.startsWith("torch") ? Ke.halfblockPlacement === ae.b.side ? oe[Ke.rot - 1] : Ke.halfblockPlacement === ae.b.top ? re : Ye : Re
+        jK: pt,
+        model: ht,
+        blockModel: Rt,
+        meta: mt
+      } = Lt.g[tt];
+      return void 0 !== pt ? pt : "CentreCross" === ht ? Ut : null !== Rt && void 0 !== Rt && Rt.startsWith("torch") ? mt.halfblockPlacement === At.c.side ? kt[mt.rot - 1] : mt.halfblockPlacement === At.c.top ? et : Gt : bt
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

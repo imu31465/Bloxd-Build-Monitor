@@ -1,1465 +1,1961 @@
 export const id = 252;
 export const ids = [252];
 export const modules = {
-  39968: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      GiftOpening: () => RQ
-    });
-    var le = je(69),
-      Me = je(1315),
-      ae = je.n(Me),
-      Re = je(1412),
-      ne = je(20),
-      Ye = je(1815),
-      re = je(37185),
-      oe = je(6152),
-      Ke = je(1768),
-      ie = je(1676),
-      Ae = je(3838),
-      we = je(4377),
-      fe = je(3830),
-      Ne = je(1333),
-      Pe = je(5280),
-      me = je(1515);
-    const pe = {
-      festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
-      sweater: "\u2744"
+  43776: (tt, pt, ht) => {
+    var Lt = {
+      "./breach-zero-uncaught.webp": 43782,
+      "./breach-zero.webp": 43787,
+      "./brood-father-uncaught.webp": 43796,
+      "./brood-father.webp": 43804,
+      "./carousel-uncaught.webp": 43808,
+      "./carousel.webp": 43816,
+      "./deadlock-uncaught.webp": 43825,
+      "./deadlock.webp": 43830,
+      "./doom-warlord-uncaught.webp": 43833,
+      "./doom-warlord.webp": 43838,
+      "./frost-revenant-uncaught.webp": 43844,
+      "./frost-revenant.webp": 43851,
+      "./hollow-choir-uncaught.webp": 43858,
+      "./hollow-choir.webp": 43862,
+      "./magma-warden-uncaught.webp": 43865,
+      "./magma-warden.webp": 43872,
+      "./patient-zero-uncaught.webp": 43875,
+      "./patient-zero.webp": 43884,
+      "./siege-engine-uncaught.webp": 43887,
+      "./siege-engine.webp": 43889,
+      "./warp-stalker-uncaught.webp": 43891,
+      "./warp-stalker.webp": 43896
     };
 
-    function ce(ee) {
+    function Rt(tt) {
+      var pt = At(tt);
+      return ht(pt)
+    }
+
+    function At(tt) {
+      if (!ht.o(Lt, tt)) {
+        var pt = new Error("Cannot find module '" + tt + "'");
+        throw pt.code = "MODULE_NOT_FOUND", pt
+      }
+      return Lt[tt]
+    }
+    Rt.keys = function() {
+      return Object.keys(Lt)
+    }, Rt.resolve = At, tt.exports = Rt, Rt.id = 43776
+  },
+  37479: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt
+    });
+    var Lt = ht(1330),
+      Rt = ht.n(Lt),
+      At = ht(1504);
+
+    function bt(tt) {
       let {
-        wrap: Qe,
-        className: je,
-        rootRef: le,
-        bodyRef: Me,
-        lidRef: Re,
-        seamRef: ne
-      } = ee;
-      const Ye = pe[Qe];
-      return (0, me.jsxs)("div", {
-        className: ae()("GiftBox", `GiftBoxWrap_${Qe}`, je),
-        ref: le,
-        children: [(0, me.jsx)("div", {
-          className: "GiftBoxPlinth"
-        }), (0, me.jsxs)("div", {
-          className: "GiftBoxBody",
-          ref: Me,
-          children: [(0, me.jsxs)("div", {
-            className: "GiftBoxCube",
-            children: [(0, me.jsxs)("div", {
-              className: "GiftBoxFace GiftBoxFront",
-              children: [Ye && (0, me.jsx)("span", {
-                className: "GiftBoxPrint",
-                children: Ye
-              }), "blocks" === Qe && (0, me.jsxs)("svg", {
-                className: "GiftBoxCracks",
-                viewBox: "0 0 100 80",
-                "aria-hidden": !0,
-                children: [(0, me.jsx)("polyline", {
-                  points: "50,0 44,18 56,30 47,48 58,62 52,80"
-                }), (0, me.jsx)("polyline", {
-                  points: "44,18 24,26 14,44"
-                }), (0, me.jsx)("polyline", {
-                  points: "56,30 78,36 90,58"
-                })]
-              })]
-            }), (0, me.jsx)("div", {
-              className: "GiftBoxFace GiftBoxSide"
-            }), (0, me.jsxs)("div", {
-              className: "GiftBoxLid",
-              ref: Re,
-              children: [(0, me.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidFront"
-              }), (0, me.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidSide"
-              }), (0, me.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidTop"
-              }), (0, me.jsxs)("div", {
-                className: "GiftBoxBow",
-                children: [(0, me.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowLeft"
-                }), (0, me.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowRight"
-                }), (0, me.jsx)("div", {
-                  className: "GiftBoxBowKnot"
-                })]
-              })]
+        owned: pt,
+        total: ht
+      } = tt;
+      return ht <= 1 ? null : (0, At.jsx)("span", {
+        className: "TierPips",
+        children: Array.from({
+          length: ht
+        }, ((tt, ht) => (0, At.jsx)("span", {
+          className: Rt()("TierPip", {
+            Filled: ht < pt
+          })
+        }, ht)))
+      })
+    }
+  },
+  43773: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      default: () => Th
+    });
+    var Lt = ht(64);
+    var Rt = ht(22),
+      At = ht(2504),
+      bt = ht(26),
+      Ut = ht(3981),
+      Gt = ht(1330),
+      et = ht.n(Gt),
+      kt = ht(1760),
+      mt = ht(1418),
+      Tt = ht(6434),
+      Ot = ht(1780),
+      rt = ht(1762),
+      ft = ht(2509),
+      Kt = ht(1646),
+      it = ht(2353),
+      qt = ht(2444),
+      ot = ht(131);
+    const It = ht(43776),
+      Qt = Object.fromEntries(It.keys().map((tt => [tt.replace(/^\.\/(.*)\.webp$/, "$1"), It(tt)]))),
+      Yt = new Set;
+
+    function Bt(tt, pt) {
+      const ht = pt ? tt : `${tt}-uncaught`,
+        Lt = (0, ot.b)(Qt, ht);
+      return void 0 !== Lt || Yt.has(ht) || (Yt.add(ht), console.warn(`Containment Breach has no mugshot ${ht}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), Lt
+    }
+    var Dt = ht(1504);
+    const Mt = "containmentBreach",
+      Ct = "Gold Coin";
+
+    function jt(tt) {
+      let {
+        open: pt,
+        onDismiss: ht,
+        title: Lt,
+        className: Rt,
+        decor: At,
+        headerExtra: bt,
+        status: Ut,
+        statusRefused: Gt = !1,
+        children: kt
+      } = tt;
+      const mt = `${Rt}Title`;
+      return (0, Dt.jsx)(Tt.b, {
+        show: pt,
+        close: ht,
+        togglePointerLock: !1,
+        className: "ContainmentBoardOverlay",
+        children: (0, Dt.jsxs)("section", {
+          className: et()("ContainmentBoardPanel", Rt),
+          role: "dialog",
+          "aria-modal": "true",
+          "aria-labelledby": mt,
+          children: [At && (0, Dt.jsx)("div", {
+            className: "BoardDecor",
+            "aria-hidden": "true",
+            children: At
+          }), (0, Dt.jsxs)("header", {
+            className: "BoardHeader",
+            children: [(0, Dt.jsx)("h2", {
+              id: mt,
+              className: "VisuallyHidden",
+              children: Lt
+            }), bt, (0, Dt.jsx)(rt.k, {
+              onClick: ht
             })]
-          }), (0, me.jsx)("div", {
-            className: "GiftBoxSeam",
-            ref: ne
+          }), (0, Dt.jsx)("div", {
+            className: "BoardBody",
+            children: kt
+          }), void 0 !== Ut && (0, Dt.jsx)("footer", {
+            className: et()("BoardStatus", {
+              Refused: Gt
+            }),
+            children: Ut
+          })]
+        })
+      })
+    }
+
+    function lt(tt) {
+      let {
+        itemName: pt
+      } = tt;
+      return (0, Dt.jsx)(ft.e, {
+        itemName: pt,
+        amount: 0
+      })
+    }
+
+    function Xt(tt) {
+      let {
+        anomalyId: pt,
+        caught: ht
+      } = tt;
+      const Rt = (0, Lt.useRef)(null);
+      return (0, Ot.c)(Rt, !ht), (0, Dt.jsx)("span", {
+        ref: Rt,
+        className: et()("BoardMugshot", {
+          Uncaught: !ht
+        }),
+        children: (0, Dt.jsx)("img", {
+          src: Bt(pt, ht),
+          alt: "",
+          draggable: !1
+        })
+      })
+    }
+
+    function st(tt) {
+      let {
+        itemName: pt,
+        amount: ht,
+        held: Lt,
+        inTile: Rt = !1
+      } = tt;
+      return (0, Dt.jsx)(Kt.d, {
+        delayShow: 200,
+        hoverOnly: Rt,
+        placement: "top",
+        tooltipClassName: "BoardChipTooltipBox",
+        tooltipInner: (0, Dt.jsx)(Wt, {
+          itemName: pt,
+          amount: ht,
+          held: Lt
+        }),
+        children: (0, Dt.jsxs)("span", {
+          className: et()("BoardChip", {
+            Short: void 0 !== Lt && Lt < ht
+          }),
+          children: [(0, Dt.jsx)("span", {
+            className: "BoardChipIcon",
+            children: (0, Dt.jsx)(lt, {
+              itemName: pt
+            })
+          }), ht.toLocaleString()]
+        })
+      })
+    }
+    const dt = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
+
+    function Wt(tt) {
+      var pt;
+      let {
+        itemName: ht,
+        amount: Lt,
+        held: Rt
+      } = tt;
+      const {
+        t: At
+      } = (0, mt.A)(), bt = (0, qt.h)("itemInfo", (tt => tt[ht])), {
+        lore: Ut,
+        droppedBy: Gt
+      } = function(tt) {
+        if ("string" !== typeof tt) return {
+          lore: tt,
+          droppedBy: null
+        };
+        const pt = dt.exec(tt);
+        return null === pt ? {
+          lore: tt,
+          droppedBy: null
+        } : {
+          lore: "" === pt[1] ? void 0 : pt[1],
+          droppedBy: pt[2]
+        }
+      }(null === bt || void 0 === bt ? void 0 : bt.description);
+      return (0, Dt.jsxs)("div", {
+        className: "BoardChipTooltip",
+        children: [(0, Dt.jsxs)("div", {
+          className: "BoardChipTooltipHeader",
+          children: [(0, Dt.jsx)("span", {
+            className: "BoardChipTooltipIcon",
+            children: (0, Dt.jsx)(lt, {
+              itemName: ht
+            })
+          }), (0, Dt.jsx)(it.c, {
+            text: null !== (pt = null === bt || void 0 === bt ? void 0 : bt.displayName) && void 0 !== pt ? pt : ht,
+            className: "BoardChipTooltipName"
+          })]
+        }), (void 0 !== Ut || null !== Gt) && (0, Dt.jsxs)("div", {
+          className: "BoardChipTooltipBody",
+          children: [void 0 !== Ut && (0, Dt.jsx)(it.c, {
+            text: Ut,
+            className: "BoardChipTooltipDescription"
+          }), null !== Gt && (0, Dt.jsxs)("span", {
+            className: "BoardChipTooltipSource",
+            children: [(0, Dt.jsx)("span", {
+              className: "BoardChipTooltipLabel",
+              children: At(`${Mt}:chipDroppedBy`)
+            }), Gt]
+          })]
+        }), void 0 !== Rt && (0, Dt.jsxs)("div", {
+          className: et()("BoardChipTooltipHeld", {
+            Short: Rt < Lt
+          }),
+          children: [(0, Dt.jsx)("span", {
+            className: "BoardChipTooltipLabel",
+            children: At(`${Mt}:chipYouHave`)
+          }), (0, Dt.jsxs)("span", {
+            className: "BoardChipTooltipCount",
+            children: [(0, Dt.jsx)("span", {
+              className: "BoardChipTooltipHeldAmount",
+              children: Rt.toLocaleString()
+            }), ` / ${Lt.toLocaleString()}`]
+          }), (0, Dt.jsx)("span", {
+            className: "BoardChipTooltipMeter",
+            children: (0, Dt.jsx)("span", {
+              style: {
+                width: (Lt > 0 ? 100 * Math.min(1, Rt / Lt) : 100) + "%"
+              }
+            })
           })]
         })]
       })
     }
-    var ve = je(5874),
-      Se = je(4532),
-      he = je(3681);
 
-    function Ge(ee, Qe) {
-      const [je] = Qe.cosmeticPacks;
-      return void 0 !== je ? (0, he.i)(je) : Qe.superDays > 0 ? ee("paymentHistory:superRankDays", {
-        count: Qe.superDays
-      }) : Qe.hyperDays > 0 ? ee("paymentHistory:hyperRankDays", {
-        count: Qe.hyperDays
-      }) : void 0 !== Qe.seasonPassLevel ? ee("paymentHistory:seasonPassLevel", {
-        level: Qe.seasonPassLevel
-      }) : ee("paymentHistory:premiumCurrency", {
-        count: Qe.premiumCurrency
-      })
-    }
-
-    function Fe(ee) {
-      var Qe, je;
-      const {
-        t: le
-      } = (0, Re.F)(), Me = (0, Se.f)(null !== (Qe = ee.message) && void 0 !== Qe ? Qe : "");
-      return null === Me ? null : le(Me.key, {
-        name: ee.recipientName,
-        tier: null !== (je = ee.tierLabel) && void 0 !== je ? je : ""
-      })
-    }
-
-    function ge(ee) {
+    function ut(tt) {
       let {
-        gift: Qe,
-        shown: je
-      } = ee;
-      const {
-        t: le
-      } = (0, Re.F)(), Me = Fe(Qe);
-      return (0, me.jsxs)("div", {
-        className: ae()("GiftOpeningCard", {
-          GiftOpeningCardShown: je
+        icon: pt,
+        name: ht,
+        selected: Lt,
+        locked: Rt,
+        className: At,
+        buttonRef: bt,
+        onSelect: Ut,
+        children: Gt
+      } = tt;
+      return (0, Dt.jsxs)("button", {
+        ref: bt,
+        type: "button",
+        className: et()("BoardTile", At, {
+          Selected: Lt,
+          Locked: Rt
         }),
-        children: [(0, me.jsx)("div", {
-          className: "GiftOpeningItem SmallTextBold",
-          children: Ge(le, Qe.items)
-        }), null !== Me && (0, me.jsx)("div", {
-          className: "GiftOpeningCardMessage SmallTextLight",
-          children: Me
-        }), (0, me.jsx)("div", {
-          className: "GiftOpeningFrom SmallTextLight",
-          children: Qe.senderName
+        onClick: Ut,
+        children: [(0, Dt.jsx)("span", {
+          className: "BoardTileIcon",
+          children: pt
+        }), (0, Dt.jsx)("span", {
+          className: "BoardTileName",
+          children: ht
+        }), Gt]
+      })
+    }
+
+    function Pt(tt) {
+      let {
+        icon: pt,
+        name: ht,
+        children: Lt
+      } = tt;
+      return (0, Dt.jsxs)("header", {
+        className: "BoardDetailHeader",
+        children: [(0, Dt.jsx)("span", {
+          className: "BoardDetailIcon",
+          children: pt
+        }), (0, Dt.jsxs)("div", {
+          className: "BoardDetailHeading",
+          children: [(0, Dt.jsx)("h3", {
+            children: ht
+          }), (0, Dt.jsx)("span", {
+            className: "BoardDetailStatus",
+            children: Lt
+          })]
         })]
       })
     }
 
-    function te(ee) {
+    function gt(tt) {
       let {
-        gift: Qe
-      } = ee;
-      const je = Fe(Qe);
-      return null === je ? null : (0, me.jsx)("div", {
-        className: "GiftOpeningIntroMessage SmallTextLight",
-        children: `"${je}"`
+        coins: pt,
+        children: ht
+      } = tt;
+      return (0, Dt.jsxs)("div", {
+        className: "BoardWallet",
+        children: [(0, Dt.jsx)(st, {
+          itemName: Ct,
+          amount: pt
+        }), ht]
       })
     }
-
-    function Be(ee) {
-      let {
-        gift: Qe,
-        preview: je,
-        analyticsValue: le,
-        onReplay: Me,
-        onClose: ae
-      } = ee;
-      const {
-        t: re
-      } = (0, Re.F)(), {
-        gameState: oe
-      } = (0, ne.n)(["gameState"]), Ae = !je && Qe.items.cosmeticPacks.length > 0 && !(0, ne.f)(oe);
-      return (0, me.jsxs)("div", {
-        className: "GiftOpeningButtons",
-        children: [je && (0, me.jsxs)(Ke.i, {
-          className: "GiftOpeningButton",
-          touchPressOn: "pointerup",
-          onClick: Me,
-          children: [(0, me.jsx)(ie.e, {
-            name: "rotate-right"
-          }), " ", re("giftOpening:replay")]
-        }), Ae && (0, me.jsx)(Ke.i, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !0,
-          touchPressOn: "pointerup",
-          onClick: () => {
-            (0, Ye.reportAnalyticsClick)({
-              id: "gift.open_customise",
-              value: le
-            }), (0, he.k)(), ae()
-          },
-          children: re("general:customize")
-        }), (0, me.jsx)(Ke.i, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !Ae,
-          touchPressOn: "pointerup",
-          onClick: ae,
-          children: re(je ? "giftOpening:back" : "giftOpening:done")
-        })]
-      })
-    }
-    var ze = je(39972);
-    const Le = {
-        1: "harp_pling",
-        2: "exp_levelup",
-        3: "trumpetFlare"
-      },
-      Te = {
-        wobble: "chestClose",
-        pop: "chestOpen",
-        sparkle: "exp_collect"
-      },
-      Ue = {
-        wobble: .55,
-        pop: .8,
-        sparkle: .4,
-        sting: .7
-      };
-
-    function qe(ee, Qe) {
-      return "sting" === ee ? Le[Qe] : Te[ee]
-    }
-
-    function Je(ee, Qe) {
-      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      try {
-        ze.e.play(qe(ee, Qe), Ue[ee]).rate(Math.pow(2, 2 * je / 12))
-      } catch (le) {
-        console.warn("[gift-opening] a sound failed to play", le)
-      }
-    }
-    const We = "cubic-bezier(0.22, 1, 0.36, 1)";
-    class Ce {
-      constructor(ee, Qe) {
-        this.parts = ee, this.options = Qe, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
-      }
-      setPhase(ee) {
-        this.phase = ee, this.options.onPhase(ee)
-      }
-      at(ee, Qe) {
-        this.timers.push(setTimeout(Qe, ee))
-      }
-      animate(ee, Qe, je) {
-        this.animations.push(ee.animate(Qe, {
-          fill: "forwards",
-          ...je
-        }))
-      }
-      markOpened() {
-        this.opened || (this.opened = !0, this.options.onOpened())
-      }
-      arrive() {
-        const {
-          timeline: ee,
-          reducedMotion: Qe
-        } = this.options, je = Qe ? [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }] : [{
-          transform: "translateY(-140%) scale(0.9)",
-          opacity: 0,
-          easing: "cubic-bezier(0.55, 0, 1, 0.45)"
-        }, {
-          transform: "translateY(0) scale(1.14, 0.86)",
-          opacity: 1,
-          offset: .68
-        }, {
-          transform: "scale(0.95, 1.07)",
-          offset: .84
-        }, {
-          transform: "none"
-        }];
-        this.animate(this.parts.body, je, {
-          duration: Qe ? 200 : ee.arriveMs,
-          fill: "none"
-        }), this.at(Qe ? 200 : ee.arriveMs, (() => {
-          this.setPhase("wait")
-        }))
-      }
-      tap() {
-        switch (this.phase) {
-          case "wait":
-            return void(this.options.reducedMotion ? this.openQuietly() : this.charge());
-          case "charge":
-            return this.clearTimers(), this.cancelAnimations(), void this.burst(this.options.timeline.burstAt);
-          case "reveal":
-          case "card":
-            return void this.skip()
+    var Ft = ht(42763);
+    const nt = "containmentCodexView";
+    class vt extends Ft.d {
+      constructor() {
+        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = tt => {
+          this.selectedId = tt, this.emit()
         }
       }
-      openQuietly() {
-        this.setPhase("reveal"), this.markOpened(), this.animate(this.parts.body, [{
-          opacity: 1
-        }, {
-          opacity: 0
-        }], {
-          duration: 300
-        }), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "scale(0.95)"
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 300
-        }), Je("sting", this.options.tier), this.at(300, (() => {
-          this.setPhase("done")
-        }))
+      dm(tt) {
+        this.entries = tt.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
       }
-      charge() {
-        const {
-          timeline: ee,
-          tier: Qe,
-          fx: je
-        } = this.options;
-        this.setPhase("charge");
-        const le = ee.wobbles,
-          Me = ee.burstAt,
-          ae = (ee.chargeMs - 80) / le.length,
-          Re = [{
-            transform: "none",
-            offset: 0
-          }, {
-            transform: "scale(1.06, 0.92)",
-            offset: 80 / Me
-          }];
-        le.forEach(((ee, je) => {
-          const le = 80 + je * ae;
-          Re.push({
-            transform: `rotate(${ee}deg) translateX(${.3*ee}px)`,
-            offset: (le + .3 * ae) / Me
-          }), Re.push({
-            transform: `rotate(${-ee}deg) translateX(${.3*-ee}px)`,
-            offset: (le + .75 * ae) / Me
-          }), this.at(le, (() => {
-            Je("wobble", Qe, je)
-          }))
-        })), Re.push({
-          transform: "rotate(0deg)",
-          offset: ee.chargeMs / Me
-        }), Re.push({
-          transform: "scale(1.12, 0.84)",
-          offset: (ee.chargeMs + 40) / Me
-        }), Re.push({
-          transform: "scale(1.12, 0.84)",
-          offset: 1
-        }), this.animate(this.parts.body, Re, {
-          duration: Me
-        });
-        const ne = [{
-          opacity: 0,
-          transform: "translate(-50%, -50%) scale(0.6)"
-        }];
-        le.forEach(((ee, Qe) => {
-          const je = (Qe + 1) / (le.length + .5);
-          ne.push({
-            opacity: je,
-            transform: `translate(-50%, -50%) scale(${.7+.5*je})`,
-            offset: (80 + (Qe + 1) * ae) / Me
-          })
-        })), ne.push({
-          opacity: 1,
-          transform: "translate(-50%, -50%) scale(1.3)"
-        }), this.animate(this.parts.seam, ne, {
-          duration: Me,
-          easing: "linear"
-        });
-        const Ye = this.parts.box.querySelector(".GiftBoxCracks");
-        Ye && this.animate(Ye, [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }], {
-          duration: Me,
-          easing: "steps(3, end)"
-        });
-        const {
-          x: re,
-          y: oe
-        } = this.boxCentre();
-        null === je || void 0 === je || je.charge(re, oe, ee.chargeMs), this.at(Me, (() => {
-          this.burst(Me)
-        }))
-      }
-      boxCentre() {
-        const ee = this.parts.box.getBoundingClientRect();
+      buildSnapshot() {
         return {
-          x: ee.left + ee.width / 2,
-          y: ee.top + .45 * ee.height,
-          floorY: ee.bottom
+          open: this.open,
+          entries: this.entries,
+          selectedId: this.selectedId
         }
       }
-      burst(ee) {
-        const {
-          timeline: Qe,
-          tier: je,
-          fx: le
-        } = this.options;
-        if (this.popped) return;
-        this.popped = !0, this.markOpened();
-        const Me = Qe => Math.max(0, Qe - ee),
-          ae = {
-            duration: 620,
-            easing: We
-          };
-        this.animate(this.parts.lid, [{
-          transform: "translateY(-0.36em)"
-        }, {
-          transform: "translate(0.35em, -2.2em) rotateZ(26deg) rotateX(24deg)",
-          offset: .55
-        }, {
-          transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
-        }], ae);
-        for (const re of this.parts.lid.querySelectorAll(":scope > *")) this.animate(re, [{
-          opacity: 1
-        }, {
-          opacity: 1,
-          offset: .55
-        }, {
-          opacity: 0
-        }], ae);
-        if (this.animate(this.parts.body, [{
-            transform: "scale(1.12, 0.84)"
-          }, {
-            transform: "scale(0.94, 1.1)",
-            offset: .35
-          }, {
-            transform: "none"
-          }], {
-            duration: 260,
-            easing: "cubic-bezier(0.34, 1.56, 0.64, 1)"
-          }), this.animate(this.parts.seam, [{
-            opacity: 1,
-            transform: "translate(-50%, -50%) scale(1.3)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3)"
-          }], {
-            duration: 380,
-            easing: We
-          }), Qe.flashAlpha > 0 && this.animate(this.parts.flash, [{
-            opacity: 0
-          }, {
-            opacity: Qe.flashAlpha,
-            offset: .2
-          }, {
-            opacity: 0
-          }], {
-            duration: 320,
-            easing: "ease-out"
-          }), this.animate(this.parts.ring, [{
-            opacity: .9,
-            transform: "translate(-50%, -50%) scale(0.2)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3.6)"
-          }], {
-            duration: 520,
-            easing: We
-          }), this.animate(this.parts.beam, [{
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(0)"
-          }, {
-            opacity: 1,
-            transform: "translateX(-50%) scaleY(1)",
-            offset: .25
-          }, {
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
-          }], {
-            duration: 900,
-            easing: We
-          }), Qe.kickPx > 0) {
-          const ee = Qe.kickPx;
-          this.animate(this.parts.shake, [{
-            transform: "none"
-          }, {
-            transform: `translate(${ee}px, ${-ee}px)`
-          }, {
-            transform: `translate(${.7*-ee}px, ${.5*ee}px)`
-          }, {
-            transform: `translate(${.4*ee}px, ${.3*ee}px)`
-          }, {
-            transform: "none"
-          }], {
-            duration: 300,
-            easing: "linear",
-            fill: "none"
+    }
+    const Zt = {
+        codexAnyDifficulty: `${Mt}:codexNeedsAny`,
+        codexNormalOnly: `${Mt}:codexNeedsNormal`,
+        codexHardOnly: `${Mt}:codexNeedsHard`
+      },
+      yt = {
+        codexContained: "Contained",
+        codexEncountered: "Sighted",
+        codexUnidentified: "Unknown"
+      },
+      Nt = {
+        codexContained: `${Mt}:codexContainedBadge`,
+        codexEncountered: `${Mt}:codexEncounteredBadge`,
+        codexUnidentified: `${Mt}:codexUnidentifiedBadge`
+      },
+      wt = ["94%", "81%", "88%", "46%", "72%"];
+
+    function xt(tt) {
+      let {
+        entry: pt
+      } = tt;
+      const {
+        t: ht
+      } = (0, mt.A)();
+      return (0, Dt.jsx)("span", {
+        className: et()("BoardBadge", yt[pt.codexEntryState]),
+        children: ht(Nt[pt.codexEntryState])
+      })
+    }
+
+    function Ht(tt) {
+      const {
+        t: pt
+      } = (0, mt.A)();
+      return "codexUnidentified" === tt.codexEntryState ? pt(`${Mt}:codexUnidentifiedName`) : tt.codexEntryName
+    }
+
+    function Vt(tt) {
+      let {
+        entry: pt
+      } = tt;
+      return "codexUnidentified" === pt.codexEntryState ? (0, Dt.jsx)(lt, {
+        itemName: "Book"
+      }) : (0, Dt.jsxs)("span", {
+        className: "CodexPhoto",
+        children: [(0, Dt.jsx)(Xt, {
+          anomalyId: pt.codexEntryId,
+          caught: "codexContained" === pt.codexEntryState
+        }), (0, Dt.jsx)("img", {
+          className: "CodexPaperclip",
+          src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
+          alt: "",
+          draggable: !1
+        })]
+      })
+    }
+
+    function ct(tt) {
+      let {
+        entry: pt,
+        selected: ht,
+        onSelect: Lt
+      } = tt;
+      const Rt = "codexUnidentified" === pt.codexEntryState;
+      return (0, Dt.jsxs)(ut, {
+        icon: (0, Dt.jsx)(Vt, {
+          entry: pt
+        }),
+        name: Ht(pt),
+        selected: ht,
+        locked: Rt,
+        className: et()("CodexFolder", yt[pt.codexEntryState]),
+        onSelect: () => {
+          Lt(pt.codexEntryId)
+        },
+        children: [!Rt && (0, Dt.jsx)(xt, {
+          entry: pt
+        }), Rt && (0, Dt.jsx)("img", {
+          className: "CodexSeal",
+          src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
+          alt: "",
+          draggable: !1
+        })]
+      })
+    }
+
+    function zt(tt) {
+      let {
+        count: pt
+      } = tt;
+      const ht = [];
+      for (let Lt = Math.min(pt, 25); Lt > 0; Lt -= 5) ht.push(Math.min(Lt, 5));
+      return (0, Dt.jsx)("span", {
+        className: "CodexTallyMarks",
+        "aria-hidden": "true",
+        children: ht.map(((tt, pt) => (0, Dt.jsx)("span", {
+          className: et()("CodexTallyGroup", {
+            Gate: 5 === tt
+          }),
+          children: Array.from({
+            length: Math.min(tt, 4)
+          }, ((tt, pt) => (0, Dt.jsx)("span", {
+            className: "CodexTallyMark"
+          }, pt)))
+        }, pt)))
+      })
+    }
+
+    function Et(tt) {
+      let {
+        contained: pt,
+        total: ht
+      } = tt;
+      const {
+        t: Lt
+      } = (0, mt.A)();
+      return (0, Dt.jsxs)("div", {
+        className: "CodexProgress",
+        children: [Lt(`${Mt}:codexProgress`, {
+          contained: String(pt),
+          total: String(ht)
+        }), (0, Dt.jsx)("span", {
+          className: "CodexProgressMeter",
+          children: (0, Dt.jsx)("span", {
+            style: {
+              width: pt / ht * 100 + "%"
+            }
           })
-        }
-        Je("pop", je), Je("sparkle", je, 2);
-        const {
-          x: Re,
-          y: ne,
-          floorY: Ye
-        } = this.boxCentre();
-        null === le || void 0 === le || le.burst(Re, ne, Qe.burstParticles, Ye), this.at(Me(Qe.revealAt), (() => {
-          this.reveal()
-        })), this.at(Me(Qe.cardAt), (() => {
-          this.setPhase("card")
-        })), this.at(Me(Qe.buttonsAt), (() => {
-          this.setPhase("done")
+        })]
+      })
+    }
+
+    function St(tt) {
+      let {
+        entry: pt,
+        fileNumber: ht
+      } = tt;
+      const {
+        t: Lt
+      } = (0, mt.A)(), Rt = "codexContained" === pt.codexEntryState;
+      return (0, Dt.jsx)("section", {
+        className: "BoardDetail",
+        children: (0, Dt.jsxs)("article", {
+          className: et()("CodexDossier", yt[pt.codexEntryState]),
+          children: [(0, Dt.jsx)("span", {
+            className: "CodexFileNumber",
+            children: Lt(`${Mt}:codexFileNumber`, {
+              number: String(ht).padStart(3, "0")
+            })
+          }), (0, Dt.jsx)(Pt, {
+            icon: (0, Dt.jsx)(Vt, {
+              entry: pt
+            }),
+            name: Ht(pt),
+            children: (0, Dt.jsx)(xt, {
+              entry: pt
+            })
+          }), Rt && (0, Dt.jsxs)(Dt.Fragment, {
+            children: [(0, Dt.jsx)("p", {
+              className: "BoardDescription",
+              children: pt.codexEntryLore
+            }), (0, Dt.jsxs)("p", {
+              className: "CodexTally",
+              children: [Lt(`${Mt}:codexContainments`, {
+                count: String(pt.codexEntryContainedCount)
+              }), (0, Dt.jsx)(zt, {
+                count: pt.codexEntryContainedCount
+              })]
+            }), (0, Dt.jsx)("span", {
+              className: "CodexClosedStamp",
+              "aria-hidden": "true",
+              children: Lt(`${Mt}:codexContainedBadge`)
+            })]
+          }), !Rt && (0, Dt.jsxs)(Dt.Fragment, {
+            children: [(0, Dt.jsxs)("div", {
+              className: "CodexRedaction",
+              children: [wt.map((tt => (0, Dt.jsx)("span", {
+                className: "CodexRedactedLine",
+                style: {
+                  width: tt
+                }
+              }, tt))), (0, Dt.jsx)("p", {
+                className: "CodexRedacted",
+                children: Lt(`${Mt}:codexRedacted`)
+              })]
+            }), "" !== pt.codexEntryHint && (0, Dt.jsxs)("aside", {
+              className: "CodexNote",
+              children: [(0, Dt.jsx)("h4", {
+                children: Lt(`${Mt}:codexHintLabel`)
+              }), (0, Dt.jsx)("p", {
+                children: pt.codexEntryHint
+              })]
+            }), (0, Dt.jsx)("p", {
+              className: "CodexClearance",
+              children: Lt(Zt[pt.codexEntryDifficulty])
+            })]
+          })]
+        })
+      })
+    }
+
+    function Jt(tt) {
+      let {
+        controller: pt
+      } = tt;
+      const ht = (0, kt.i)(nt, pt.getSnapshot()),
+        {
+          t: Lt
+        } = (0, mt.A)();
+      if (0 === ht.entries.length) return null;
+      const Rt = ht.entries.find((tt => tt.codexEntryId === ht.selectedId)),
+        At = ht.entries.filter((tt => "codexContained" === tt.codexEntryState)).length,
+        bt = ht.entries.map((tt => tt.codexEntryId)).sort().indexOf(Rt.codexEntryId) + 1;
+      return (0, Dt.jsxs)(jt, {
+        open: ht.open,
+        onDismiss: pt.dismiss,
+        title: Lt(`${Mt}:codexTitle`),
+        className: "ContainmentCodexPanel",
+        headerExtra: (0, Dt.jsx)(Et, {
+          contained: At,
+          total: ht.entries.length
+        }),
+        children: [(0, Dt.jsx)("div", {
+          className: "BoardTiles",
+          children: ht.entries.map((tt => (0, Dt.jsx)(ct, {
+            entry: tt,
+            selected: tt === Rt,
+            onSelect: pt.select
+          }, tt.codexEntryId)))
+        }), (0, Dt.jsx)(St, {
+          entry: Rt,
+          fileNumber: bt
+        })]
+      })
+    }
+    var tp = ht(432),
+      pp = ht(37479);
+    class hp extends Ft.d {
+      constructor(tt, pt, ht, Lt, Rt, At) {
+        super(tt, pt, ht), this.requests = Lt, this.toRequest = Rt, this.predict = At, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = tt => {
+          this.selectedId = tt, this.emit()
+        }, this.act = (tt, pt) => {
+          if (!this.open || null === this.board || !this.requests.send(this.toRequest(tt, pt), this.rollBack)) return;
+          const ht = this.predict(this.board, tt, pt);
+          null !== ht && (this.board = ht.board, this.notice = ht.notice, this.emit())
+        }, this.rollBack = () => {
+          this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
+        }, this.unsubscribeRequests = Lt.subscribe((() => {
+          this.emit()
         }))
       }
-      reveal() {
-        const {
-          timeline: ee,
-          tier: Qe,
-          fx: je
-        } = this.options;
-        this.setPhase("reveal"), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "translateY(30%) scale(0.5)"
-        }, {
-          opacity: 1,
-          transform: "translateY(-4%) scale(1.08)",
-          offset: .6
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 520,
-          easing: We
-        }), this.animate(this.parts.body, [{
-          opacity: 1,
-          transform: "none"
-        }, {
-          opacity: 0,
-          transform: "translateY(25%) scale(0.85)"
-        }], {
-          duration: 420,
-          delay: 120,
-          easing: "ease-in"
-        }), Je("sting", Qe), null === je || void 0 === je || je.linger(this.boxCentre().x, ee.buttonsAt - ee.revealAt + 1500, ee.rain)
-      }
-      skip() {
-        var ee;
-        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (ee = this.options.fx) || void 0 === ee || ee.clear());
-        this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
-      }
-      cancelAnimations() {
-        for (const ee of this.animations) ee.cancel();
-        this.animations = []
-      }
-      clearTimers() {
-        for (const ee of this.timers) clearTimeout(ee);
-        this.timers = []
+      dm(tt) {
+        const pt = this.messageOpens(tt);
+        if (pt && this.open) return this.board === this.confirmed && (this.board = tt), this.confirmed = tt, void this.emit();
+        this.board = tt, this.confirmed = tt;
+        const ht = this.requests.settle();
+        if (pt) return this.notice = null, this.selectedId = this.openingSelection(tt), void this.show();
+        const Lt = this.messageNotice(tt);
+        (null !== Lt || ht) && (this.notice = Lt), this.emit()
       }
       dispose() {
-        this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
+        this.unsubscribeRequests(), super.dispose()
+      }
+      onClosed() {
+        this.notice = null
       }
     }
-    var ye = je(4534);
-    const Ie = {
-      2: 500,
-      3: 1200
-    };
-    const He = {
-      1: {
-        arriveMs: 450,
-        wobbles: [5, 9],
-        chargeMs: 500,
-        hitStopMs: 80,
-        revealAt: 700,
-        cardAt: 1050,
-        buttonsAt: 2400,
-        burstParticles: 50,
-        flashAlpha: .25,
-        kickPx: 0,
-        rain: !1
-      },
-      2: {
-        arriveMs: 450,
-        wobbles: [4, 7, 11],
-        chargeMs: 720,
-        hitStopMs: 100,
-        revealAt: 950,
-        cardAt: 1300,
-        buttonsAt: 3e3,
-        burstParticles: 90,
-        flashAlpha: .35,
-        kickPx: 0,
-        rain: !1
-      },
-      3: {
-        arriveMs: 450,
-        wobbles: [4, 8, 13],
-        chargeMs: 780,
-        hitStopMs: 140,
-        revealAt: 1050,
-        cardAt: 1450,
-        buttonsAt: 3400,
-        burstParticles: 140,
-        flashAlpha: .4,
-        kickPx: 4,
-        rain: !0
-      }
-    };
 
-    function se(ee) {
-      const Qe = He[ee];
+    function Lp(tt, pt) {
+      return tt.loadoutCoins >= pt.loadoutCostCoins && pt.loadoutCostParts.every((pt => function(tt, pt) {
+        return Rp(tt, pt).loadoutHeldPartAmount
+      }(tt, pt.loadoutPartCurrency) >= pt.loadoutPartAmount))
+    }
+
+    function Rp(tt, pt) {
+      return tt.loadoutHeldParts.find((tt => tt.loadoutHeldPartCurrency === pt))
+    }
+
+    function Ap(tt, pt) {
+      return tt.loadoutSlots.find((tt => tt.loadoutSlotKind === pt))
+    }
+
+    function bp(tt) {
+      return tt.loadoutPerks.filter((tt => tt.loadoutPerkEquipped)).length >= tt.loadoutMaxPerks
+    }
+
+    function Up(tt, pt, ht) {
+      for (const Rt of tt.loadoutSlots) {
+        const Lt = Rt.loadoutSlotOptions.find((tt => tt.loadoutOptionId === ht));
+        if (Lt) return "loadoutArmour" === Rt.loadoutSlotKind ? ep(tt, Rt, Lt, pt) : Gp(tt, Rt, Lt, pt)
+      }
+      const Lt = tt.loadoutPerks.find((tt => tt.loadoutPerkId === ht));
+      return Lt ? function(tt, pt, ht) {
+        const Lt = pt.loadoutPerkOwned,
+          Rt = pt.loadoutPerkEquipped,
+          At = pt.loadoutPerkName,
+          bt = bp(tt);
+        if ("loadoutUnlock" === ht) {
+          if (Lt || !Lp(tt, pt.loadoutPerkCost)) return null;
+          const ht = {
+            ...pt,
+            loadoutPerkOwned: !0,
+            loadoutPerkEquipped: !bt
+          };
+          return {
+            board: mp(Tp(tt, pt.loadoutPerkCost), ht),
+            notice: Op(bt ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", At)
+          }
+        }
+        if ("loadoutUpgrade" === ht || !Lt || "loadoutEquip" === ht === Rt || !Rt && bt) return null;
+        return {
+          board: mp(tt, {
+            ...pt,
+            loadoutPerkEquipped: !Rt
+          }),
+          notice: Op(Rt ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", At)
+        }
+      }(tt, Lt, pt) : null
+    }
+
+    function Gp(tt, pt, ht, Lt) {
+      const Rt = ht.loadoutOptionOwnedTier,
+        At = ht.loadoutOptionName;
+      if ("loadoutEquip" === Lt) return 0 === Rt ? null : {
+        board: kp(tt, pt, ht.loadoutOptionId, null),
+        notice: Op("loadoutNoticeEquipped", At)
+      };
+      const bt = "loadoutUnlock" === Lt;
+      if (bt && 0 !== Rt || "loadoutUpgrade" === Lt && (0 === Rt || Rt >= ht.loadoutOptionTiers.length) || "loadoutUnequip" === Lt) return null;
+      const Ut = ht.loadoutOptionTiers[Rt].loadoutTierCost;
+      if (!Lp(tt, Ut)) return null;
+      const Gt = {
+          ...ht,
+          loadoutOptionOwnedTier: Rt + 1
+        },
+        et = bt ? ht.loadoutOptionId : pt.loadoutSlotEquippedId;
       return {
-        ...Qe,
-        burstAt: Qe.chargeMs + Qe.hitStopMs
-      }
-    }
-    const be = {
-      1: "#5ab8ff",
-      2: "#b673ff",
-      3: "#ffc83d"
-    };
-
-    function de(ee, Qe, je) {
-      const le = document.createElement("canvas"),
-        Me = Math.ceil(ee * Qe);
-      le.width = Me, le.height = Me;
-      const ae = le.getContext("2d");
-      return ae && je(ae, Me), {
-        image: le
+        board: kp(Tp(tt, Ut), pt, et, Gt),
+        notice: bt ? Op("loadoutNoticeUnlocked", At) : Op("loadoutNoticeUpgraded", At, Rt + 1)
       }
     }
 
-    function ke(ee, Qe) {
-      return de(16, Qe, ((Qe, je) => {
-        Qe.fillStyle = ee, Qe.fillRect(.3 * je, 0, .4 * je, je)
-      }))
+    function ep(tt, pt, ht, Lt) {
+      const Rt = ht.loadoutOptionOwnedTier > 0,
+        At = ht.loadoutOptionName;
+      if ("loadoutEquip" === Lt && Rt) return {
+        board: kp(tt, pt, ht.loadoutOptionId, null),
+        notice: Op("loadoutNoticeEquipped", At)
+      };
+      const bt = ht.loadoutOptionTiers[0].loadoutTierCost;
+      return "loadoutUnlock" !== Lt || Rt || !Lp(tt, bt) ? null : {
+        board: kp(Tp(tt, bt), pt, ht.loadoutOptionId, {
+          ...ht,
+          loadoutOptionOwnedTier: 1
+        }),
+        notice: Op("loadoutNoticeUnlocked", At)
+      }
     }
 
-    function Oe(ee, Qe, je) {
-      return de(14, je, ((je, le) => {
-        je.fillStyle = Qe, je.fillRect(0, 0, le, le), je.fillStyle = ee, je.fillRect(0, 0, le, .35 * le)
-      }))
+    function kp(tt, pt, ht, Lt) {
+      const Rt = {
+        ...pt,
+        loadoutSlotEquippedId: ht,
+        loadoutSlotOptions: pt.loadoutSlotOptions.map((tt => null !== Lt && tt.loadoutOptionId === Lt.loadoutOptionId ? Lt : tt))
+      };
+      return {
+        ...tt,
+        loadoutSlots: tt.loadoutSlots.map((tt => tt === pt ? Rt : tt))
+      }
     }
 
-    function Xe(ee, Qe) {
-      return de(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, Qe, ((Qe, je) => {
-        const le = je / 2;
-        Qe.fillStyle = ee, Qe.beginPath();
-        for (let ee = 0; ee < 10; ee++) {
-          const je = ee % 2 === 0 ? le : .45 * le,
-            Me = -Math.PI / 2 + ee * Math.PI / 5;
-          Qe.lineTo(le + Math.cos(Me) * je, le + Math.sin(Me) * je)
-        }
-        Qe.closePath(), Qe.fill()
-      }))
+    function mp(tt, pt) {
+      return {
+        ...tt,
+        loadoutPerks: tt.loadoutPerks.map((tt => tt.loadoutPerkId === pt.loadoutPerkId ? pt : tt))
+      }
     }
 
-    function xe(ee, Qe) {
-      return de(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, Qe, ((Qe, je) => {
-        const le = Qe.createRadialGradient(je / 2, je / 2, 0, je / 2, je / 2, je / 2);
-        le.addColorStop(0, "rgba(255,255,255,1)"), le.addColorStop(.25, ee), le.addColorStop(1, "rgba(0,0,0,0)"), Qe.fillStyle = le, Qe.fillRect(0, 0, je, je)
-      }))
-    }
-    const Ee = {
-      classic: ee => [ke("#e63946", ee), ke("#ffffff", ee), ke("#ffd166", ee), ke("#2a9d8f", ee), Xe("#ffd166", ee, 14)],
-      blocks: ee => [Oe("#6abe30", "#8a5a33", ee), Oe("#8a5a33", "#6d4426", ee), Oe("#9da3a6", "#7b8083", ee), Oe("#7ff3f0", "#3fb7c0", ee)],
-      sweater: ee => [xe("#ffffff", ee, 18), xe("#dff3ff", ee, 12), Xe("#ffffff", ee, 12)],
-      festive: ee => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((Qe => function(ee, Qe) {
-        return de(26, Qe, ((Qe, je) => {
-          Qe.font = `${Math.round(.8*je)}px sans-serif`, Qe.textAlign = "center", Qe.textBaseline = "middle", Qe.fillText(ee, je / 2, je / 2 + .05 * je)
+    function Tp(tt, pt) {
+      return {
+        ...tt,
+        loadoutCoins: tt.loadoutCoins - pt.loadoutCostCoins,
+        loadoutHeldParts: tt.loadoutHeldParts.map((tt => {
+          const ht = pt.loadoutCostParts.find((pt => pt.loadoutPartCurrency === tt.loadoutHeldPartCurrency));
+          return ht ? {
+            ...tt,
+            loadoutHeldPartAmount: tt.loadoutHeldPartAmount - ht.loadoutPartAmount
+          } : tt
         }))
-      }(Qe, ee)))
-    };
-    const Ve = {
-      classic: {
-        gravity: 1e3,
-        speed: [380, 760],
-        lifeMs: [1e3, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !0
-      },
-      blocks: {
-        gravity: 1500,
-        speed: [320, 700],
-        lifeMs: [1100, 1500],
-        drag: .6,
-        bounce: !0,
-        flutter: !1
-      },
-      sweater: {
-        gravity: 260,
-        speed: [200, 480],
-        lifeMs: [1600, 2200],
-        drag: .2,
-        bounce: !1,
-        flutter: !1
-      },
-      festive: {
-        gravity: 900,
-        speed: [360, 700],
-        lifeMs: [1100, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !1
       }
-    };
-
-    function ue(ee) {
-      let [Qe, je] = ee;
-      return Qe + Math.random() * (je - Qe)
     }
 
-    function Ze(ee) {
-      return ee[Math.floor(Math.random() * ee.length)]
+    function Op(tt, pt) {
+      return {
+        loadoutNoticeKey: tt,
+        loadoutNoticeRefused: !1,
+        loadoutNoticeName: pt,
+        loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
+      }
     }
-    class De {
-      constructor(ee, Qe) {
-        var je, le, Me;
-        this.canvas = ee, this.options = Qe, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.IK = ee => {
-          const Qe = Math.min(ee - this.lastAt, 50);
-          this.lastAt = ee, this.spawnLingering(Qe), this.step(Qe), this.draw();
-          const je = ee < this.embersUntil || ee < this.rainUntil;
-          this.frame = this.particles.length > 0 || je ? requestAnimationFrame(this.IK) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
-        }, this.context = ee.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, Qe.phone ? 1.5 : 2), this.sprites = (je = Qe.wrap, le = be[Qe.tier], Me = this.scale, {
-          burst: Ee[je](Me),
-          spark: xe(le, Me),
-          rain: [Xe("#ffc83d", Me, 16), ke("#ffc83d", Me), ke("#fff1b8", Me)]
-        }), this.resize()
+    const rp = "containmentLoadoutView";
+    class fp extends hp {
+      constructor(tt, pt, ht, Lt) {
+        super(tt, pt, ht, Lt, ((tt, pt) => ({
+          messageType: "containmentLoadoutAction",
+          data: {
+            loadoutAction: tt,
+            loadoutOptionId: pt
+          }
+        })), Up), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = tt => {
+          this.slot = tt, this.selectedId = Kp(this.board, tt), this.emit()
+        }
       }
-      resize() {
+      messageOpens(tt) {
+        return tt.loadoutMessageOpens
+      }
+      messageNotice(tt) {
+        return tt.loadoutNotice
+      }
+      openingSelection(tt) {
+        return Kp(tt, this.slot)
+      }
+      buildSnapshot() {
+        return {
+          open: this.open,
+          loadout: this.board,
+          slot: this.slot,
+          selectedId: this.selectedId,
+          pending: this.requests.isPending(),
+          notice: this.notice
+        }
+      }
+    }
+
+    function Kp(tt, pt) {
+      if ("loadoutPerks" === pt) {
+        var ht;
+        const pt = tt.loadoutPerks;
+        return (null !== (ht = pt.find((tt => tt.loadoutPerkEquipped))) && void 0 !== ht ? ht : pt[0]).loadoutPerkId
+      }
+      return Ap(tt, pt).loadoutSlotEquippedId
+    }
+    const ip = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
+    var qp = ht(41020),
+      op = ht(1490);
+    const Ip = {
+        loadoutPrimary: `${Mt}:loadoutSlotPrimary`,
+        loadoutSecondary: `${Mt}:loadoutSlotSecondary`,
+        loadoutOffensive: `${Mt}:loadoutSlotOffensive`,
+        loadoutSelfHelp: `${Mt}:loadoutSlotSelfHelp`,
+        loadoutArmour: `${Mt}:loadoutSlotArmour`,
+        loadoutPerks: `${Mt}:loadoutSlotPerks`
+      },
+      Qp = {
+        section: "right",
+        BO: "bottom",
+        act: "top"
+      },
+      Yp = (0, Lt.createContext)({
+        step: null,
+        targetRef: () => {}
+      });
+
+    function Bp() {
+      const {
+        step: tt,
+        targetRef: pt
+      } = (0, Lt.useContext)(Yp);
+      return (ht, Lt) => (null === tt || void 0 === tt ? void 0 : tt.kind) === ht && tt.id === Lt ? pt : void 0
+    }
+
+    function Dp(tt, pt) {
+      const ht = pt.loadoutTargetId;
+      if ("loadoutPerks" === pt.loadoutTargetSection) {
+        const pt = tt.loadoutPerks.find((tt => tt.loadoutPerkId === ht));
+        return {
+          name: pt.loadoutPerkName,
+          owned: pt.loadoutPerkOwned,
+          equipped: pt.loadoutPerkEquipped
+        }
+      }
+      const Lt = Ap(tt, pt.loadoutTargetSection),
+        Rt = Lt.loadoutSlotOptions.find((tt => tt.loadoutOptionId === ht));
+      return {
+        name: Rt.loadoutOptionName,
+        owned: Rt.loadoutOptionOwnedTier > 0,
+        equipped: Lt.loadoutSlotEquippedId === ht
+      }
+    }
+
+    function Mp(tt, pt, ht, Lt) {
+      const [Rt, At] = tt(`${Mt}:${pt}`, {
+        [ht]: "\x01"
+      }).split("\x01");
+      return (0, Dt.jsxs)(Dt.Fragment, {
+        children: [Rt, (0, Dt.jsx)("span", {
+          className: "LoadoutWalkthroughName",
+          children: Lt
+        }), At]
+      })
+    }
+
+    function Cp(tt) {
+      let {
+        view: pt,
+        onDismiss: ht,
+        children: Rt
+      } = tt;
+      const {
+        t: At
+      } = (0, mt.A)(), bt = pt.loadout, Ut = pt.open ? bt.loadoutWalkthrough.map((tt => ({
+        target: tt,
+        info: Dp(bt, tt)
+      }))).find((tt => {
+        let {
+          info: pt
+        } = tt;
+        return !pt.equipped
+      })) : void 0;
+      let Gt = null,
+        et = null;
+      if (void 0 !== Ut) {
         const {
-          clientWidth: ee,
-          clientHeight: Qe
-        } = this.canvas;
-        this.canvas.width = Math.round(ee * this.scale), this.canvas.height = Math.round(Qe * this.scale)
+          target: tt,
+          info: ht
+        } = Ut;
+        pt.slot !== tt.loadoutTargetSection ? (Gt = {
+          kind: "section",
+          id: tt.loadoutTargetSection
+        }, et = Mp(At, "loadoutWalkthroughSection", "section", At(Ip[tt.loadoutTargetSection]))) : pt.selectedId !== tt.loadoutTargetId ? (Gt = {
+          kind: "BO",
+          id: tt.loadoutTargetId
+        }, et = Mp(At, "loadoutWalkthroughPick", "name", ht.name)) : (Gt = {
+          kind: "act",
+          id: tt.loadoutTargetId
+        }, et = Mp(At, ht.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", ht.name))
       }
-      count(ee) {
-        return Math.round(this.options.phone ? ee / 2 : ee)
-      }
-      add(ee) {
-        this.particles.push({
-          motion: "fall",
-          Iy: 0,
-          Fy: 0,
-          gravity: 0,
-          drag: 0,
-          rotation: Math.random() * Math.PI * 2,
-          spin: 0,
-          flutterSpeed: 0,
-          fromX: ee.x,
-          fromY: ee.y,
-          toX: ee.x,
-          toY: ee.y,
-          floorY: 1 / 0,
-          additive: !1,
-          ...ee,
-          flutter: Math.random() * Math.PI * 2,
-          ageMs: 0
-        }), this.wake()
-      }
-      charge(ee, Qe, je) {
-        for (let le = 0; le < this.count(18 + 8 * this.options.tier); le++) {
-          const le = Math.random() * Math.PI * 2,
-            Me = ue([120, 240]);
-          this.add({
-            sprite: this.sprites.spark,
-            motion: "converge",
-            x: ee,
-            y: Qe,
-            fromX: ee + Math.cos(le) * Me,
-            fromY: Qe + Math.sin(le) * Me,
-            size: ue([.5, 1]),
-            lifeMs: je * ue([.55, 1]),
-            additive: !0
+      const kt = null === Gt ? null : function(tt) {
+          return `${tt.kind}:${tt.id}`
+        }(Gt),
+        [Tt, Ot] = (0, Lt.useState)(null),
+        rt = (0, Lt.useCallback)((tt => {
+          Ot((pt => null !== tt ? {
+            key: kt,
+            node: tt
+          } : (null === pt || void 0 === pt ? void 0 : pt.key) === kt ? null : pt))
+        }), [kt]),
+        ft = null !== kt && (null === Tt || void 0 === Tt ? void 0 : Tt.key) === kt ? Tt.node : null;
+      return (0, Dt.jsxs)(Yp.Provider, {
+        value: {
+          step: Gt,
+          targetRef: rt
+        },
+        children: [Rt, null !== Gt && null !== ft && (0, Dt.jsx)(jp, {
+          target: ft,
+          placement: Qp[Gt.kind],
+          onDismiss: ht,
+          children: et
+        }, kt)]
+      })
+    }
+
+    function jp(tt) {
+      let {
+        target: pt,
+        placement: ht,
+        onDismiss: Rt,
+        children: At
+      } = tt;
+      const {
+        t: bt
+      } = (0, mt.A)(), Ut = (0, Lt.useRef)(pt);
+      return Ut.current = pt, (0, op.q)("popup", Ut, Rt), (0, Dt.jsxs)(qp.f, {
+        target: pt,
+        placement: ht,
+        className: "LoadoutWalkthroughStep",
+        spotlightMargin: 10,
+        children: [(0, Dt.jsxs)("div", {
+          className: "LoadoutWalkthroughHeader",
+          children: [(0, Dt.jsx)("img", {
+            className: "LoadoutWalkthroughPortrait",
+            src: ip,
+            alt: "",
+            draggable: !1
+          }), (0, Dt.jsx)("span", {
+            className: "LoadoutWalkthroughSpeaker",
+            children: bt(`${Mt}:operatorName`)
+          }), (0, Dt.jsx)(rt.k, {
+            onClick: Rt,
+            ariaLabel: bt(`${Mt}:loadoutWalkthroughClose`),
+            padIgnore: !0
+          })]
+        }), (0, Dt.jsx)("p", {
+          className: "LoadoutWalkthroughText",
+          children: At
+        })]
+      })
+    }
+    const lp = new Set(["loadoutStatReload", "loadoutStatResupply"]);
+
+    function Xp(tt) {
+      let {
+        cost: pt,
+        loadout: ht
+      } = tt;
+      const {
+        t: Lt
+      } = (0, mt.A)();
+      return pt.loadoutCostCoins <= 0 && 0 === pt.loadoutCostParts.length ? (0, Dt.jsx)("span", {
+        className: "LoadoutCost",
+        children: Lt(`${Mt}:loadoutFree`)
+      }) : (0, Dt.jsxs)("span", {
+        className: "LoadoutCost",
+        children: [pt.loadoutCostCoins > 0 && (0, Dt.jsx)(st, {
+          itemName: Ct,
+          amount: pt.loadoutCostCoins,
+          held: ht.loadoutCoins
+        }), pt.loadoutCostParts.map((tt => {
+          const pt = Rp(ht, tt.loadoutPartCurrency);
+          return (0, Dt.jsx)(st, {
+            itemName: pt.loadoutHeldPartItem,
+            amount: tt.loadoutPartAmount,
+            held: pt.loadoutHeldPartAmount
+          }, tt.loadoutPartCurrency)
+        }))]
+      })
+    }
+    const sp = {
+      loadoutStatFireRate: `${Mt}:loadoutUnitPerMinute`,
+      loadoutStatReload: `${Mt}:loadoutUnitSeconds`,
+      loadoutStatResupply: `${Mt}:loadoutUnitSeconds`
+    };
+
+    function dp(tt) {
+      return "loadoutStatPotency" === tt.loadoutStatKind ? (0, tp.P)(tt.loadoutStatValue) : String(tt.loadoutStatValue)
+    }
+
+    function Wp(tt) {
+      var pt;
+      let {
+        option: ht
+      } = tt;
+      const {
+        t: Lt
+      } = (0, mt.A)(), Rt = ht.loadoutOptionTiers, At = null === (pt = Rt[0]) || void 0 === pt ? void 0 : pt.loadoutTierStats.map((tt => tt.loadoutStatKind));
+      if (!At || 0 === At.length) return null;
+      const bt = ht.loadoutOptionOwnedTier,
+        Ut = (tt, pt) => {
+          var ht;
+          return null === (ht = Rt[tt]) || void 0 === ht ? void 0 : ht.loadoutTierStats.find((tt => tt.loadoutStatKind === pt))
+        };
+      return (0, Dt.jsxs)("table", {
+        className: "LoadoutTierTable",
+        children: [(0, Dt.jsx)("thead", {
+          children: (0, Dt.jsxs)("tr", {
+            children: [(0, Dt.jsx)("th", {}), Rt.map(((tt, pt) => (0, Dt.jsx)("th", {
+              className: et()({
+                Current: pt + 1 === bt,
+                Next: pt === bt
+              }),
+              children: Lt(`${Mt}:loadoutTier`, {
+                tier: (0, tp.P)(pt + 1)
+              })
+            }, pt)))]
           })
-        }
-      }
-      burst(ee, Qe, je, le) {
-        const Me = Ve[this.options.wrap];
-        for (let ae = 0; ae < this.count(je); ae++) {
-          const je = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
-            ae = ue(Me.speed);
-          this.add({
-            sprite: Ze(this.sprites.burst),
-            x: ee + 30 * (Math.random() - .5),
-            y: Qe,
-            Iy: Math.cos(je) * ae,
-            Fy: Math.sin(je) * ae,
-            gravity: Me.gravity,
-            drag: Me.drag,
-            spin: 14 * (Math.random() - .5),
-            flutterSpeed: Me.flutter ? ue([8, 16]) : 0,
-            size: ue([.7, 1.15]),
-            lifeMs: ue(Me.lifeMs),
-            floorY: Me.bounce ? le : 1 / 0
+        }), (0, Dt.jsx)("tbody", {
+          children: At.map((tt => {
+            const pt = sp[tt];
+            return (0, Dt.jsxs)("tr", {
+              children: [(0, Dt.jsxs)("th", {
+                scope: "row",
+                children: [Lt(`${Mt}:${tt}`), pt && (0, Dt.jsx)("span", {
+                  className: "LoadoutStatUnit",
+                  children: Lt(pt)
+                })]
+              }), Rt.map(((pt, ht) => {
+                const Lt = Ut(ht, tt),
+                  Rt = ht > 0 ? Ut(ht - 1, tt) : void 0,
+                  At = Lt && Rt ? Lt.loadoutStatValue - Rt.loadoutStatValue : 0,
+                  Gt = lp.has(tt) ? At < 0 : At > 0,
+                  kt = ht === bt;
+                return (0, Dt.jsxs)("td", {
+                  className: et()({
+                    Current: ht + 1 === bt,
+                    Next: kt,
+                    Gain: Gt,
+                    Owned: ht < bt
+                  }),
+                  children: [kt && Gt && (0, Dt.jsx)("span", {
+                    className: "LoadoutGainArrow",
+                    "aria-hidden": "true",
+                    children: At < 0 ? "\u25bc" : "\u25b2"
+                  }), Lt ? dp(Lt) : "-"]
+                }, ht)
+              }))]
+            }, tt)
+          }))
+        })]
+      })
+    }
+
+    function Pp(tt) {
+      let {
+        view: pt,
+        controller: ht,
+        slot: Lt,
+        option: Rt
+      } = tt;
+      const {
+        t: At
+      } = (0, mt.A)(), bt = pt.loadout, Ut = Rt.loadoutOptionOwnedTier, Gt = Rt.loadoutOptionTiers.length, et = Lt.loadoutSlotEquippedId === Rt.loadoutOptionId, kt = Ut < Gt ? Rt.loadoutOptionTiers[Ut].loadoutTierCost : null, Tt = null !== kt && Lp(bt, kt), Ot = Rt.loadoutOptionId, ft = Bp();
+      return (0, Dt.jsxs)(Dt.Fragment, {
+        children: [(0, Dt.jsx)(Fp, {
+          icon: Rt.loadoutOptionIcon,
+          name: Rt.loadoutOptionName,
+          status: 0 === Ut ? At(`${Mt}:loadoutLocked`) : Gt > 1 ? At(`${Mt}:loadoutTier`, {
+            tier: (0, tp.P)(Ut)
+          }) : null,
+          locked: 0 === Ut,
+          equipped: et
+        }), (0, Dt.jsx)("p", {
+          className: "BoardDescription",
+          children: Rt.loadoutOptionDescription
+        }), (0, Dt.jsx)(Wp, {
+          option: Rt
+        }), (0, Dt.jsxs)("div", {
+          ref: ft("act", Ot),
+          className: "BoardActions",
+          children: [null !== kt && (0, Dt.jsxs)("div", {
+            className: "LoadoutBuy",
+            children: [(0, Dt.jsx)(Xp, {
+              cost: kt,
+              loadout: bt
+            }), (0, Dt.jsx)(rt.m, {
+              disabled: !Tt || pt.pending,
+              onClick: () => {
+                ht.act(0 === Ut ? "loadoutUnlock" : "loadoutUpgrade", Ot)
+              },
+              children: 0 === Ut ? At(`${Mt}:loadoutUnlock`) : At(`${Mt}:loadoutUpgrade`, {
+                tier: (0, tp.P)(Ut + 1)
+              })
+            })]
+          }), null === kt && Gt > 1 && (0, Dt.jsx)("span", {
+            className: "BoardHint",
+            children: At(`${Mt}:loadoutMaxed`)
+          }), Ut > 0 && !et && (0, Dt.jsx)(rt.e, {
+            disabled: pt.pending,
+            onClick: () => {
+              ht.act("loadoutEquip", Ot)
+            },
+            children: At(`${Mt}:loadoutEquip`)
+          })]
+        })]
+      })
+    }
+
+    function gp(tt) {
+      let {
+        view: pt,
+        controller: ht,
+        perk: Lt
+      } = tt;
+      const {
+        t: Rt
+      } = (0, mt.A)(), At = pt.loadout, bt = bp(At), Ut = Lt.loadoutPerkId, Gt = Bp();
+      return (0, Dt.jsxs)(Dt.Fragment, {
+        children: [(0, Dt.jsx)(Fp, {
+          icon: Lt.loadoutPerkIcon,
+          name: Lt.loadoutPerkName,
+          status: Lt.loadoutPerkOwned ? null : Rt(`${Mt}:loadoutLocked`),
+          locked: !Lt.loadoutPerkOwned,
+          equipped: Lt.loadoutPerkEquipped
+        }), (0, Dt.jsx)("p", {
+          className: "BoardDescription",
+          children: Lt.loadoutPerkDescription
+        }), (0, Dt.jsxs)("div", {
+          ref: Gt("act", Ut),
+          className: "BoardActions",
+          children: [!Lt.loadoutPerkOwned && (0, Dt.jsxs)("div", {
+            className: "LoadoutBuy",
+            children: [(0, Dt.jsx)(Xp, {
+              cost: Lt.loadoutPerkCost,
+              loadout: At
+            }), (0, Dt.jsx)(rt.m, {
+              disabled: !Lp(At, Lt.loadoutPerkCost) || pt.pending,
+              onClick: () => {
+                ht.act("loadoutUnlock", Ut)
+              },
+              children: Rt(`${Mt}:loadoutUnlock`)
+            })]
+          }), Lt.loadoutPerkOwned && !Lt.loadoutPerkEquipped && (0, Dt.jsx)(rt.e, {
+            disabled: bt || pt.pending,
+            onClick: () => {
+              ht.act("loadoutEquip", Ut)
+            },
+            children: Rt(`${Mt}:loadoutEquip`)
+          }), Lt.loadoutPerkOwned && !Lt.loadoutPerkEquipped && bt && (0, Dt.jsx)("span", {
+            className: "BoardHint",
+            children: Rt(`${Mt}:loadoutSocketsFullHint`)
+          }), Lt.loadoutPerkEquipped && (0, Dt.jsx)(rt.S, {
+            disabled: pt.pending,
+            onClick: () => {
+              ht.act("loadoutUnequip", Ut)
+            },
+            children: Rt(`${Mt}:loadoutUnequip`)
+          })]
+        })]
+      })
+    }
+
+    function Fp(tt) {
+      let {
+        icon: pt,
+        name: ht,
+        status: Lt,
+        locked: Rt,
+        equipped: At
+      } = tt;
+      const {
+        t: bt
+      } = (0, mt.A)();
+      return (0, Dt.jsxs)(Pt, {
+        icon: (0, Dt.jsx)(lt, {
+          itemName: pt
+        }),
+        name: ht,
+        children: [null !== Lt && (0, Dt.jsx)("span", {
+          className: et()("LoadoutStatusText", {
+            Locked: Rt
+          }),
+          children: Lt
+        }), At && (0, Dt.jsx)("span", {
+          className: "BoardBadge",
+          children: bt(`${Mt}:loadoutEquippedBadge`)
+        })]
+      })
+    }
+
+    function np(tt) {
+      let {
+        view: pt,
+        controller: ht
+      } = tt;
+      const Lt = pt.loadout;
+      if ("loadoutPerks" === pt.slot) {
+        const tt = Lt.loadoutPerks.find((tt => tt.loadoutPerkId === pt.selectedId));
+        return (0, Dt.jsx)("section", {
+          className: "BoardDetail",
+          children: tt && (0, Dt.jsx)(gp, {
+            view: pt,
+            controller: ht,
+            perk: tt
           })
-        }
-        for (let ae = 0; ae < this.count(16 + 8 * this.options.tier); ae++) {
-          const je = Math.random() * Math.PI * 2,
-            le = ue([300, 900]);
-          this.add({
-            sprite: this.sprites.spark,
-            x: ee,
-            y: Qe,
-            Iy: Math.cos(je) * le,
-            Fy: Math.sin(je) * le,
-            gravity: 200,
-            drag: .05,
-            size: ue([.4, .9]),
-            lifeMs: ue([350, 700]),
-            additive: !0
-          })
-        }
-      }
-      linger(ee, Qe, je) {
-        const le = performance.now();
-        this.embersX = ee, this.embersUntil = le + Qe, this.rainUntil = je ? le + Math.min(Qe, 1800) : 0, this.wake()
-      }
-      spawnLingering(ee) {
-        const {
-          clientWidth: Qe,
-          clientHeight: je
-        } = this.canvas, le = performance.now(), Me = (le < this.embersUntil ? this.count(14) : 0) + (le < this.rainUntil ? this.count(50) : 0);
-        for (this.spawnCarry += Me * ee / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, le < this.rainUntil && Math.random() < .75 ? this.add({
-          sprite: Ze(this.sprites.rain),
-          x: Math.random() * Qe,
-          y: -20,
-          Iy: 60 * (Math.random() - .5),
-          Fy: ue([160, 320]),
-          gravity: 500,
-          drag: .2,
-          spin: 8 * (Math.random() - .5),
-          flutterSpeed: ue([6, 12]),
-          size: ue([.6, 1]),
-          lifeMs: 2200
-        }) : this.add({
-          sprite: this.sprites.spark,
-          motion: "float",
-          x: this.embersX + (Math.random() - .5) * Math.min(Qe, 420),
-          y: je * ue([.55, .8]),
-          Iy: 20 * (Math.random() - .5),
-          Fy: -ue([30, 70]),
-          drag: .6,
-          size: ue([.3, .6]),
-          lifeMs: ue([1200, 2e3]),
-          additive: !0
         })
       }
-      clear() {
-        var ee;
-        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (ee = this.context) || void 0 === ee || ee.clearRect(0, 0, this.canvas.width, this.canvas.height)
-      }
-      stop() {
-        this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
-      }
-      wake() {
-        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.IK), this.canvas.style.visibility = "visible")
-      }
-      step(ee) {
-        const Qe = ee / 1e3;
-        let je = 0;
-        for (const le of this.particles)
-          if (le.ageMs += ee, !(le.ageMs >= le.lifeMs)) {
-            if ("converge" === le.motion) {
-              const ee = le.ageMs / le.lifeMs,
-                Qe = ee * ee * ee;
-              le.x = le.fromX + (le.toX - le.fromX) * Qe, le.y = le.fromY + (le.toY - le.fromY) * Qe
-            } else {
-              const ee = Math.pow(1 - le.drag, Qe);
-              le.Iy *= ee, le.Fy = le.Fy * ee + le.gravity * Qe, le.x += le.Iy * Qe, le.y += le.Fy * Qe, le.y > le.floorY && le.Fy > 0 && (le.y = le.floorY, le.Fy *= -.35, le.Iy *= .6, le.floorY = 1 / 0)
-            }
-            le.rotation += le.spin * Qe, le.flutter += le.flutterSpeed * Qe, this.particles[je++] = le
-          } this.particles.length = je
-      }
-      draw() {
-        const ee = this.context;
-        if (ee) {
-          ee.setTransform(1, 0, 0, 1, 0, 0), ee.clearRect(0, 0, this.canvas.width, this.canvas.height);
-          for (const Qe of this.particles) {
-            const je = Qe.ageMs / Qe.lifeMs,
-              le = "converge" === Qe.motion ? .35 + .65 * je : Math.min(1, 4 * (1 - je)),
-              Me = Qe.size,
-              ae = Math.cos(Qe.rotation) * Me,
-              Re = Math.sin(Qe.rotation) * Me,
-              ne = 0 === Qe.flutterSpeed ? 1 : Math.cos(Qe.flutter);
-            ee.globalAlpha = le, ee.globalCompositeOperation = Qe.additive ? "lighter" : "source-over", ee.setTransform(ae * ne, Re * ne, -Re, ae, Qe.x * this.scale, Qe.y * this.scale);
-            const {
-              image: Ye
-            } = Qe.sprite;
-            ee.drawImage(Ye, -Ye.width / 2, -Ye.height / 2)
-          }
-          ee.globalAlpha = 1, ee.globalCompositeOperation = "source-over"
-        }
-      }
+      const Rt = Ap(Lt, pt.slot),
+        At = Rt.loadoutSlotOptions.find((tt => tt.loadoutOptionId === pt.selectedId));
+      return (0, Dt.jsx)("section", {
+        className: "BoardDetail",
+        children: At && (0, Dt.jsx)(Pp, {
+          view: pt,
+          controller: ht,
+          slot: Rt,
+          option: At
+        })
+      })
     }
-    var eQ = je(3808),
-      QQ = je(1893),
-      jQ = je(1902),
-      lQ = je(2906);
-    var MQ = je(4476);
-    const aQ = 5e3;
 
-    function RQ(ee) {
+    function vp(tt) {
       let {
-        request: Qe
-      } = ee;
+        view: pt,
+        controller: ht
+      } = tt;
       const {
-        t: je
-      } = (0, Re.F)(), {
-        userContext: Me
-      } = (0, Ne.c)(), {
-        gift: pe,
-        preview: Se
-      } = Qe, {
-        isTouchScreen: he
-      } = (0, ne.n)(["isTouchScreen"]), Ge = function(ee) {
-        var Qe;
-        const je = ye.h.find((Qe => Qe.id === ee));
-        return null !== (Qe = null === je || void 0 === je ? void 0 : je.id) && void 0 !== Qe ? Qe : "classic"
-      }(pe.wrap), Fe = (Le = pe.gems) >= Ie[3] ? 3 : Le >= Ie[2] ? 2 : 1;
-      var Le;
-      const Te = `${Ge}:t${Fe}`,
-        [Ue] = (0, le.useState)((() => function(ee, Qe) {
-          const [je] = ee.cosmeticPacks;
-          let le = null;
-          if ((0, eQ.g)(ee) ? le = "rank" : void 0 === je && ee.premiumCurrency > 0 && (le = "gems"), void 0 === je) return {
-            cosmetics: Qe,
-            badge: le
-          };
-          const Me = (0, QQ.f)(je),
-            ae = void 0 === Me ? void 0 : jQ.d[Me];
-          if (void 0 !== ae) return {
-            cosmetics: ae.cosmetics,
-            badge: le
-          };
-          const Re = {
-              ...Qe
-            },
-            ne = new Set;
-          for (const Ye of (0, lQ.i)(je)) {
-            const [ee, Qe] = Ye.split("|");
-            ne.has(ee) || (ne.add(ee), Re[ee] = Qe)
-          }
-          return {
-            cosmetics: Re,
-            badge: le
-          }
-        }(pe.items, {
-          ...Me.getPlayerCosmetics()
-        }))),
-        [Je, We] = (0, le.useState)("arrive"),
-        [He, de] = (0, le.useState)(0),
-        [ke, Oe] = (0, le.useState)(!1),
-        [Xe, xe] = (0, le.useState)(!1),
-        [Ee, Ve] = (0, le.useState)(!1),
-        ue = (0, le.useRef)(null),
-        Ze = (0, le.useRef)(null),
-        RQ = {
-          box: (0, le.useRef)(null),
-          body: (0, le.useRef)(null),
-          lid: (0, le.useRef)(null),
-          seam: (0, le.useRef)(null),
-          character: (0, le.useRef)(null),
-          ring: (0, le.useRef)(null),
-          beam: (0, le.useRef)(null),
-          flash: (0, le.useRef)(null),
-          shake: (0, le.useRef)(null),
-          canvas: (0, le.useRef)(null)
-        };
-      (0, Pe.d)("paused"), (0, le.useEffect)((() => {
-        const ee = setTimeout((() => {
-          Ve(!0)
-        }), aQ);
-        return () => {
-          clearTimeout(ee)
-        }
-      }), []), (0, le.useEffect)((() => {
-        const ee = (0, MQ.b)(),
-          je = RQ.canvas.current,
-          le = je && !ee ? new De(je, {
-            wrap: Ge,
-            tier: Fe,
-            phone: he
-          }) : null,
-          Me = () => {
-            null === le || void 0 === le || le.resize()
-          };
-        window.addEventListener("resize", Me),
-          function(ee) {
-            for (const Qe of ["wobble", "pop", "sparkle", "sting"]) ze.e.preload(qe(Qe, ee))
-          }(Fe), We("arrive");
-        const ae = new Ce({
-          box: RQ.box.current,
-          body: RQ.body.current,
-          lid: RQ.lid.current,
-          seam: RQ.seam.current,
-          character: RQ.character.current,
-          ring: RQ.ring.current,
-          beam: RQ.beam.current,
-          flash: RQ.flash.current,
-          shake: RQ.shake.current
-        }, {
-          tier: Fe,
-          timeline: se(Fe),
-          reducedMotion: ee,
-          fx: le,
-          onPhase: We,
-          onOpened: () => {
-            var ee;
-            Se || ((0, Ye.reportAnalyticsClick)({
-              id: "gift.open_anim",
-              value: Te
-            }), null === (ee = Qe.onOpened) || void 0 === ee || ee.call(Qe))
-          }
-        });
-        return Ze.current = ae, ae.arrive(), () => {
-          window.removeEventListener("resize", Me), ae.dispose(), le && (! function(ee) {
-            if (ee.frameMs.length < 10) return;
-            const Qe = [...ee.frameMs].sort(((ee, Qe) => ee - Qe)),
-              je = {
-                frames: Qe.length,
-                medianFps: Math.round(1e3 / Math.max(Qe[Math.floor(Qe.length / 2)], 1)),
-                p95FrameMs: Math.round(Qe[Math.floor(.95 * Qe.length)])
-              };
-            window.giftOpeningFrames = je, console.info("[gift-opening] frames", je)
-          }(le), le.stop())
-        }
-      }), [He]);
-      const nQ = () => {
-          (0, ve.c)(Qe)
-        },
-        YQ = () => {
-          var ee;
-          Se || (0, Ye.reportAnalyticsClick)({
-            id: "gift.open_skip",
-            value: `${Te}:${Je}`
-          }), null === (ee = Ze.current) || void 0 === ee || ee.skip()
-        },
-        rQ = ke || Xe || Ee,
-        oQ = "arrive" === Je || "wait" === Je || "charge" === Je,
-        KQ = "charge" === Je || "reveal" === Je || "card" === Je || "wait" === Je && rQ,
-        iQ = {
-          "--gift-tier": be[Fe]
-        };
-      return (0, me.jsx)(oe.d, {
-        className: "GiftOpeningScreen",
-        close: "done" === Je ? nQ : KQ ? YQ : () => {},
-        togglePointerLock: !0,
-        forcePointerUnlock: !0,
-        globallyUniqueKey: "giftOpening",
-        closeOnPressBackground: !1,
-        children: (0, me.jsxs)("div", {
-          className: ae()("GiftOpening", `GiftOpeningTier${Fe}`, `GiftOpeningPhase_${Je}`, {
-            GiftOpeningDrawn: ke
-          }),
-          style: iQ,
-          ref: RQ.shake,
-          children: [(0, me.jsx)("div", {
-            className: "GiftOpeningBackdrop"
-          }), (0, me.jsx)("div", {
-            className: "GiftOpeningRays"
-          }), (0, me.jsxs)("div", {
-            className: "GiftOpeningStage",
-            children: [(0, me.jsx)("div", {
-              className: "GiftOpeningBeam",
-              ref: RQ.beam
-            }), (0, me.jsxs)("div", {
-              className: "GiftOpeningCharacter",
-              ref: RQ.character,
-              children: [(0, me.jsx)(le.Suspense, {
-                fallback: null,
-                children: (0, me.jsx)(we.b, {
-                  ref: ue,
-                  framing: "store",
-                  owner: "other",
-                  turntableFromYaw: oQ ? null : re.d.store.yaw,
-                  onNoWebGl: () => {
-                    xe(!0)
-                  },
-                  onReady: () => {
-                    var ee, Qe;
-                    null === (ee = ue.current) || void 0 === ee || ee.resetCamera(), null === (Qe = ue.current) || void 0 === Qe || Qe.setAllCosmetics(Ue.cosmetics)
-                  },
-                  onDrawn: () => {
-                    Oe(!0)
-                  }
-                })
-              }), (Xe || !oQ && !ke) && (0, me.jsx)("div", {
-                className: "GiftOpeningHead",
-                children: (0, me.jsx)(fe.d, {
-                  cosmetics: Ue.cosmetics
-                })
-              }), Ue.badge && (0, me.jsx)("div", {
-                className: "GiftOpeningBadge",
-                children: "gems" === Ue.badge ? (0, me.jsx)(Ae.i, {}) : (0, me.jsx)(ie.e, {
-                  name: "bolt"
-                })
-              })]
-            }), (0, me.jsx)(ce, {
-              wrap: Ge,
-              className: ae()("GiftOpeningBox", {
-                GiftOpeningBoxIdle: "wait" === Je
-              }),
-              rootRef: RQ.box,
-              bodyRef: RQ.body,
-              lidRef: RQ.lid,
-              seamRef: RQ.seam
-            }), (0, me.jsx)("div", {
-              className: "GiftOpeningRing",
-              ref: RQ.ring
-            })]
-          }), (0, me.jsx)("canvas", {
-            className: "GiftOpeningFx",
-            ref: RQ.canvas
-          }), (0, me.jsx)("div", {
-            className: "GiftOpeningFlash",
-            ref: RQ.flash
-          }), oQ && (0, me.jsxs)("div", {
-            className: "GiftOpeningTitle",
-            children: [(0, me.jsx)("div", {
-              className: "SmallTextBold",
-              children: je("giftOpening:sentYou", {
-                name: pe.senderName
-              })
-            }), (0, me.jsx)(te, {
-              gift: pe
-            })]
-          }), "wait" === Je && rQ && (0, me.jsx)("div", {
-            className: "GiftOpeningHint SmallTextBold",
-            children: je("giftOpening:tapToOpen")
-          }), (0, me.jsx)(ge, {
-            gift: pe,
-            shown: "card" === Je || "done" === Je
-          }), "done" !== Je && (0, me.jsx)("button", {
+        t: Lt
+      } = (0, mt.A)(), Rt = pt.loadout, At = Bp();
+      return (0, Dt.jsxs)("nav", {
+        className: "LoadoutKit",
+        "aria-label": Lt(`${Mt}:loadoutKit`),
+        children: [Rt.loadoutSlots.map((tt => {
+          const Rt = tt.loadoutSlotOptions.find((pt => pt.loadoutOptionId === tt.loadoutSlotEquippedId));
+          return (0, Dt.jsxs)("button", {
+            ref: At("section", tt.loadoutSlotKind),
             type: "button",
-            className: "GiftOpeningTap",
-            "data-pad-default-focus": !0,
-            "aria-label": je("giftOpening:tapToOpen"),
+            className: et()("LoadoutKitSlot", {
+              Selected: pt.slot === tt.loadoutSlotKind
+            }),
             onClick: () => {
-              var ee;
-              ("wait" !== Je || rQ) && (null === (ee = Ze.current) || void 0 === ee || ee.tap())
-            }
-          }), KQ && (0, me.jsxs)(Ke.m, {
-            className: "GiftOpeningSkip",
-            onClick: YQ,
-            children: [je("giftOpening:skip"), " ", (0, me.jsx)(ie.e, {
-              name: "arrow-right"
-            })]
-          }), "done" === Je && (0, me.jsx)(Be, {
-            gift: pe,
-            preview: Se,
-            analyticsValue: Te,
-            onReplay: () => {
-              de(He + 1)
+              ht.selectSlot(tt.loadoutSlotKind)
             },
-            onClose: nQ
+            children: [(0, Dt.jsx)("span", {
+              className: "LoadoutKitIcon",
+              children: Rt && (0, Dt.jsx)(lt, {
+                itemName: Rt.loadoutOptionIcon
+              })
+            }), (0, Dt.jsxs)("span", {
+              className: "LoadoutKitText",
+              children: [(0, Dt.jsxs)("span", {
+                className: "LoadoutKitTop",
+                children: [(0, Dt.jsx)("span", {
+                  className: "LoadoutKitLabel",
+                  children: Lt(Ip[tt.loadoutSlotKind])
+                }), Rt && (0, Dt.jsx)(pp.c, {
+                  owned: Rt.loadoutOptionOwnedTier,
+                  total: Rt.loadoutOptionTiers.length
+                })]
+              }), (0, Dt.jsx)("span", {
+                className: "LoadoutKitName",
+                children: null === Rt || void 0 === Rt ? void 0 : Rt.loadoutOptionName
+              })]
+            })]
+          }, tt.loadoutSlotKind)
+        })), (0, Dt.jsx)(Zp, {
+          view: pt,
+          controller: ht
+        })]
+      })
+    }
+
+    function Zp(tt) {
+      let {
+        view: pt,
+        controller: ht
+      } = tt;
+      const {
+        t: Lt
+      } = (0, mt.A)(), Rt = pt.loadout, At = Rt.loadoutPerks.filter((tt => tt.loadoutPerkEquipped)), bt = Bp();
+      return (0, Dt.jsxs)("button", {
+        ref: bt("section", "loadoutPerks"),
+        type: "button",
+        className: et()("LoadoutKitSlot", "LoadoutPerks", {
+          Selected: "loadoutPerks" === pt.slot
+        }),
+        onClick: () => {
+          ht.selectSlot("loadoutPerks")
+        },
+        children: [(0, Dt.jsxs)("span", {
+          className: "LoadoutKitTop",
+          children: [(0, Dt.jsx)("span", {
+            className: "LoadoutKitLabel",
+            children: Lt(Ip.loadoutPerks)
+          }), (0, Dt.jsx)("span", {
+            className: "LoadoutPerkCount",
+            children: Lt(`${Mt}:loadoutPerkCount`, {
+              equipped: String(At.length),
+              max: String(Rt.loadoutMaxPerks)
+            })
+          })]
+        }), (0, Dt.jsx)("span", {
+          className: "LoadoutSockets",
+          children: Array.from({
+            length: Rt.loadoutMaxPerks
+          }, ((tt, pt) => {
+            const ht = At[pt];
+            return (0, Dt.jsxs)("span", {
+              className: et()("LoadoutSocket", {
+                Filled: ht,
+                Empty: !ht
+              }),
+              children: [(0, Dt.jsx)("span", {
+                className: "LoadoutSocketWell",
+                children: ht && (0, Dt.jsx)(lt, {
+                  itemName: ht.loadoutPerkIcon
+                })
+              }), (0, Dt.jsx)("span", {
+                className: "LoadoutSocketName",
+                children: ht ? ht.loadoutPerkName : Lt(`${Mt}:loadoutPerkSocketEmpty`)
+              })]
+            }, pt)
+          }))
+        })]
+      })
+    }
+
+    function yp(tt) {
+      let {
+        icon: pt,
+        name: ht,
+        selected: Lt,
+        equipped: Rt,
+        locked: At,
+        ownedTier: bt,
+        tiers: Ut,
+        buttonRef: Gt,
+        onSelect: et
+      } = tt;
+      const {
+        t: kt
+      } = (0, mt.A)();
+      return (0, Dt.jsxs)(ut, {
+        icon: (0, Dt.jsx)(lt, {
+          itemName: pt
+        }),
+        name: ht,
+        selected: Lt,
+        locked: At,
+        buttonRef: Gt,
+        onSelect: et,
+        children: [Rt && (0, Dt.jsx)("span", {
+          className: "BoardBadge",
+          children: kt(`${Mt}:loadoutEquippedBadge`)
+        }), At && (0, Dt.jsx)("span", {
+          className: "BoardBadge Muted",
+          children: kt(`${Mt}:loadoutLocked`)
+        }), !At && (0, Dt.jsx)(pp.c, {
+          owned: bt,
+          total: Ut
+        })]
+      })
+    }
+
+    function Np(tt) {
+      let {
+        view: pt,
+        controller: ht
+      } = tt;
+      const Lt = pt.loadout,
+        Rt = Bp();
+      if ("loadoutPerks" === pt.slot) return (0, Dt.jsx)("div", {
+        className: "BoardTiles",
+        children: Lt.loadoutPerks.map((tt => (0, Dt.jsx)(yp, {
+          icon: tt.loadoutPerkIcon,
+          name: tt.loadoutPerkName,
+          selected: pt.selectedId === tt.loadoutPerkId,
+          equipped: tt.loadoutPerkEquipped,
+          locked: !tt.loadoutPerkOwned,
+          ownedTier: 0,
+          tiers: 0,
+          buttonRef: Rt("BO", tt.loadoutPerkId),
+          onSelect: () => {
+            ht.select(tt.loadoutPerkId)
+          }
+        }, tt.loadoutPerkId)))
+      });
+      const At = Ap(Lt, pt.slot);
+      return (0, Dt.jsx)("div", {
+        className: "BoardTiles",
+        children: At.loadoutSlotOptions.map((tt => (0, Dt.jsx)(yp, {
+          icon: tt.loadoutOptionIcon,
+          name: tt.loadoutOptionName,
+          selected: pt.selectedId === tt.loadoutOptionId,
+          equipped: At.loadoutSlotEquippedId === tt.loadoutOptionId,
+          locked: 0 === tt.loadoutOptionOwnedTier,
+          ownedTier: tt.loadoutOptionOwnedTier,
+          tiers: tt.loadoutOptionTiers.length,
+          buttonRef: Rt("BO", tt.loadoutOptionId),
+          onSelect: () => {
+            ht.select(tt.loadoutOptionId)
+          }
+        }, tt.loadoutOptionId)))
+      })
+    }
+
+    function wp(tt) {
+      let {
+        loadout: pt
+      } = tt;
+      return (0, Dt.jsx)(gt, {
+        coins: pt.loadoutCoins,
+        children: pt.loadoutHeldParts.filter((tt => tt.loadoutHeldPartAmount > 0)).map((tt => (0, Dt.jsx)(st, {
+          itemName: tt.loadoutHeldPartItem,
+          amount: tt.loadoutHeldPartAmount
+        }, tt.loadoutHeldPartCurrency)))
+      })
+    }
+
+    function xp(tt) {
+      let {
+        controller: pt
+      } = tt;
+      const ht = (0, kt.i)(rp, pt.getSnapshot()),
+        {
+          t: Lt
+        } = (0, mt.A)();
+      if (null === ht.loadout) return null;
+      const Rt = ht.notice;
+      return (0, Dt.jsx)(Cp, {
+        view: ht,
+        onDismiss: pt.dismiss,
+        children: (0, Dt.jsxs)(jt, {
+          open: ht.open,
+          onDismiss: pt.dismiss,
+          title: Lt(`${Mt}:loadoutTitle`),
+          className: "ContainmentLoadoutPanel",
+          headerExtra: (0, Dt.jsx)(wp, {
+            loadout: ht.loadout
+          }),
+          statusRefused: null === Rt || void 0 === Rt ? void 0 : Rt.loadoutNoticeRefused,
+          status: (0, Dt.jsxs)(Dt.Fragment, {
+            children: [(0, Dt.jsx)("span", {
+              className: "LoadoutRadioBadge",
+              children: Lt(`${Mt}:loadoutRadioBadge`)
+            }), null !== Rt && Lt(`${Mt}:${Rt.loadoutNoticeKey}`, {
+              name: Rt.loadoutNoticeName,
+              tier: (0, tp.P)(Rt.loadoutNoticeTier),
+              max: String(ht.loadout.loadoutMaxPerks)
+            })]
+          }),
+          children: [(0, Dt.jsx)(vp, {
+            view: ht,
+            controller: pt
+          }), (0, Dt.jsx)(Np, {
+            view: ht,
+            controller: pt
+          }), (0, Dt.jsx)(np, {
+            view: ht,
+            controller: pt
           })]
         })
       })
     }
-  },
-  37185: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ae
-    });
-    const le = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      Me = {
-        ...le,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      ae = {
-        player: le,
-        store: Me,
-        showcase: {
-          ...Me,
-          target: [0, 1.9, 0]
-        }
+
+    function Hp(tt, pt, ht) {
+      const Lt = tt.locatorEntries.find((tt => tt.locatorEntryId === ht));
+      if (!Lt) return null;
+      const Rt = Lt.locatorEntryName;
+      if ("locatorDisarm" === pt) return Lt.locatorEntryArmed ? {
+        board: Vp(tt, null),
+        notice: cp("locatorNoticeDisarmed", Rt)
+      } : null;
+      if ("locatorArm" === pt) return Lt.locatorEntryOwned && !Lt.locatorEntryArmed ? {
+        board: Vp(tt, ht),
+        notice: cp("locatorNoticeArmed", Rt)
+      } : null;
+      if (Lt.locatorEntryOwned || tt.locatorCoins < Lt.locatorEntryPrice) return null;
+      const At = Vp({
+        ...tt,
+        locatorCoins: tt.locatorCoins - Lt.locatorEntryPrice
+      }, ht);
+      return {
+        board: {
+          ...At,
+          locatorEntries: At.locatorEntries.map((tt => tt.locatorEntryId === ht ? {
+            ...tt,
+            locatorEntryOwned: !0
+          } : tt))
+        },
+        notice: cp("locatorNoticeBought", Rt)
       }
-  },
-  39995: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ae,
-      g: () => re,
-      j: () => Re,
-      k: () => ne
-    });
-    var le = je(735),
-      Me = je(2981);
-
-    function ae(ee) {
-      return ee === (0, Me.i)().Ix ? (0, Me.i)().TE : ee
     }
 
-    function Re(ee, Qe) {
-      const je = ae(Qe);
-      return String(je) === String(ee.TE) ? ee.TE : je
-    }
-
-    function ne(ee) {
-      return !(0, le.F)(ee) && ae(ee) === (0, Me.i)().TE
-    }
-    const Ye = "gravity";
-
-    function re() {
-      return (0, Me.i)().physics[Ye][1]
-    }
-  },
-  39972: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => ge
-    });
-    var le = je(39981),
-      Me = je(862),
-      ae = je(6908),
-      Re = je(39983),
-      ne = je(39989),
-      Ye = je(40057),
-      re = je(39995),
-      oe = je(458),
-      Ke = je.n(oe),
-      ie = je(2981),
-      Ae = je(40048),
-      we = je(28),
-      fe = je(20),
-      Ne = je(39998),
-      Pe = je(40007),
-      me = je(40016),
-      pe = je(40019),
-      ce = je(40030),
-      ve = je(40037),
-      Se = je(40042);
-    const he = new Set(["note"]);
-    const Ge = {
-      stop: () => Ge,
-      fade: () => Ge,
-      rate: () => Ge,
-      stopsAtOnce: () => !1,
-      isAlive: () => !1,
-      getDurationMs: () => 0,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => Ge,
-      setPannerAttr: () => Ge,
-      setPosition: () => Ge,
-      setMuffle: () => Ge
-    };
-    class Fe {
-      constructor(ee) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new Ye.g, this._howl = (0, ne.countDecodesAs)(new ae.Howl({
-          src: [...(0, le.u)(ee).src],
-          pool: 15
-        }), "sound"), this._howl.once("loaderror", (() => {
-          this._loadFailed = !0
-        }))
-      }
-      play() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Qe = this._howl.play(Re.b);
-        ee && this._howl.loop(!0, Qe);
-        let je = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), Qe);
-        const le = {
-          stop: () => {
-            var ee;
-            return null === (ee = this.liveHowl()) || void 0 === ee || ee.stop(Qe), le
-          },
-          fade: (ee, je, Me) => {
-            var ae;
-            return null === (ae = this.liveHowl()) || void 0 === ae || ae.fade(ee, je, Me, Qe), le
-          },
-          rate: ee => {
-            var je;
-            return null === (je = this.liveHowl()) || void 0 === je || je.rate(ee, Qe), le
-          },
-          stopsAtOnce: () => this._howl.playing(Qe) && !this._howl._playLock,
-          isAlive: () => {
-            const ee = this._howl._soundById(Qe);
-            return !this._loadFailed && !!ee && !ee._ended
-          },
-          getDurationMs: () => this._howl._soundById(Qe) ? 1e3 * this._howl.duration(Qe) / this._howl.rate(Qe) : 0,
-          getVolume: () => je * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => je,
-          setRelativeVolume: ee => {
-            var Me;
-            if (ee > 1) throw new Error("Volume should be <= 1");
-            return je = fe.d.get("soundOnFromAd") ? ee : 0, null === (Me = this.liveHowl()) || void 0 === Me || Me.volume(Math.min(1, je * this._volumeMultiplier.getTotalMultipliedVal()), Qe), le
-          },
-          setPannerAttr: ee => {
-            let {
-              coneInnerAngle: je,
-              coneOuterAngle: Me = 360,
-              coneOuterGain: ae,
-              distanceModel: Re,
-              maxDistance: ne,
-              panningModel: Ye,
-              refDistance: re,
-              rolloffFactor: oe
-            } = ee;
-            return this._setPannerAttr({
-              id: Qe,
-              coneInnerAngle: je,
-              coneOuterAngle: Me,
-              coneOuterGain: ae,
-              distanceModel: Re,
-              maxDistance: ne,
-              panningModel: Ye,
-              refDistance: re,
-              rolloffFactor: oe
-            }), le
-          },
-          setPosition: ee => {
-            var je;
-            return null === (je = this.liveHowl()) || void 0 === je || je.pos(ee[2], ee[1], ee[0], Qe), le
-          },
-          setMuffle: ee => {
-            const je = this.liveHowl();
-            return je && (0, Se.c)(je, Qe, ee), le
+    function Vp(tt, pt) {
+      return {
+        ...tt,
+        locatorEntries: tt.locatorEntries.map((tt => {
+          const ht = tt.locatorEntryId === pt;
+          return tt.locatorEntryArmed === ht ? tt : {
+            ...tt,
+            locatorEntryArmed: ht
           }
-        };
-        return le
-      }
-      liveHowl() {
-        return this._unloaded ? null : this._howl
-      }
-      loaded() {
-        return "loaded" === this._howl.state()
-      }
-      unloadOnceIdle() {
-        (0, Re.e)(this._howl, (() => {
-          this._unloaded = !0
         }))
-      }
-      setGlobalVolume(ee) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", ee), this._howl.volume(ee)
-      }
-      _setPannerAttr(ee) {
-        let {
-          id: Qe,
-          coneInnerAngle: je = 360,
-          coneOuterAngle: le = 360,
-          coneOuterGain: Me = 0,
-          distanceModel: ae = "inverse",
-          maxDistance: Re = 1e3,
-          panningModel: ne = "HRTF",
-          refDistance: Ye = Ae.l,
-          rolloffFactor: re = 1
-        } = ee;
-        const oe = this.liveHowl();
-        if (null === oe) return;
-        oe.pannerAttr({
-          coneOuterAngle: le
-        }, Qe);
-        const Ke = {
-          coneInnerAngle: je,
-          coneOuterAngle: le,
-          coneOuterGain: Me,
-          distanceModel: ae,
-          maxDistance: Re,
-          panningModel: ne,
-          refDistance: Ye,
-          rolloffFactor: re
-        };
-        oe.pannerAttr(Ke, Qe)
       }
     }
-    const ge = new class {
-      constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Ne.b, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, we.i.subscribe("appManagerUpdated|soundVolume", (ee => {
-          const Qe = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const je of Qe) je.setGlobalVolume(ee)
-        }))
+
+    function cp(tt, pt) {
+      return {
+        locatorNoticeKey: tt,
+        locatorNoticeRefused: !1,
+        locatorNoticeName: pt
       }
-      play(ee, Qe) {
-        var je;
-        let ae, Re = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (je = (0, ie.i)()) || void 0 === je ? void 0 : je.TE,
-          ne = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ae.h,
-          Ye = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Ae.l,
-          oe = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var we;
-        (0, ie.i)() ? ae = !!Array.isArray(Re) || (0, re.c)(Re) !== (null === (we = (0, ie.i)()) || void 0 === we ? void 0 : we.TE): ae = !1;
-        const fe = (0, le.j)(ee),
-          Pe = this.loadSound(ae ? this.spatialSounds : this.stereoSounds, ee);
-        if (!ae) {
-          const ee = Pe.play(oe);
-          return ee.setRelativeVolume(Qe), ee
+    }
+    const zp = "containmentLocatorView";
+    class ap extends hp {
+      constructor(tt, pt, ht, Lt) {
+        super(tt, pt, ht, Lt, ((tt, pt) => ({
+          messageType: "containmentLocatorAction",
+          data: {
+            locatorAction: tt,
+            locatorAnomalyId: pt
+          }
+        })), Hp), this.snapshot = this.buildSnapshot()
+      }
+      messageOpens(tt) {
+        return tt.locatorMessageOpens
+      }
+      messageNotice(tt) {
+        return tt.locatorNotice
+      }
+      openingSelection(tt) {
+        var pt;
+        const ht = tt.locatorEntries;
+        return (null !== (pt = ht.find((tt => tt.locatorEntryArmed))) && void 0 !== pt ? pt : ht[0]).locatorEntryId
+      }
+      buildSnapshot() {
+        return {
+          open: this.open,
+          locators: this.board,
+          selectedId: this.selectedId,
+          pending: this.requests.isPending(),
+          notice: this.notice
         }
-        const me = (0, ie.i)(),
-          pe = Array.isArray(Re) ? Re : me.qL.nG(Re),
-          ce = me.qL.nG(me.TE);
-        if (!pe || Ke().sqrDist(pe, ce) > ne * ne) return Ge;
-        let Se;
-        if (!oe) {
-          if (!this.spatialVoices.admit({
-              group: he.has(fe) ? null : (0, Ne.f)(ee),
-              loudness: (0, Ne.e)(Qe, Ke().gR(pe, ce), Ye),
-              startMs: performance.now(),
-              getDurationMs: () => {
-                var ee, Qe;
-                return null !== (ee = null === (Qe = Se) || void 0 === Qe ? void 0 : Qe.getDurationMs()) && void 0 !== ee ? ee : 0
-              },
-              isAlive: () => {
-                var ee, Qe;
-                return null !== (ee = null === (Qe = Se) || void 0 === Qe ? void 0 : Qe.isAlive()) && void 0 !== ee && ee
-              },
-              canStop: () => {
-                var ee, Qe;
-                return null !== (ee = null === (Qe = Se) || void 0 === Qe ? void 0 : Qe.stopsAtOnce()) && void 0 !== ee && ee
-              },
-              stop: () => {
-                var ee;
-                null === (ee = Se) || void 0 === ee || ee.stop()
-              }
-            })) return Ge
+      }
+    }
+    const Ep = {
+        locatorContained: `${Mt}:locatorFlavourContained`,
+        locatorEncountered: `${Mt}:locatorFlavourEncountered`,
+        locatorUnseen: `${Mt}:locatorFlavourUnseen`
+      },
+      Sp = {
+        codexAnyDifficulty: null,
+        codexNormalOnly: `${Mt}:locatorAttunedNormal`,
+        codexHardOnly: `${Mt}:locatorAttunedHard`
+      };
+
+    function Jp() {
+      return (0, Dt.jsx)(Dt.Fragment, {
+        children: Array.from({
+          length: 5
+        }, ((tt, pt) => (0, Dt.jsx)("span", {
+          className: "LocatorFly",
+          children: (0, Dt.jsx)("img", {
+            src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
+            alt: "",
+            draggable: !1
+          })
+        }, pt)))
+      })
+    }
+
+    function th(tt) {
+      let {
+        entry: pt
+      } = tt;
+      const {
+        t: ht
+      } = (0, mt.A)();
+      return pt.locatorEntryArmed ? (0, Dt.jsx)("span", {
+        className: "BoardBadge Armed",
+        children: ht(`${Mt}:locatorArmedBadge`)
+      }) : pt.locatorEntryOwned ? (0, Dt.jsx)("span", {
+        className: "BoardBadge",
+        children: ht(`${Mt}:locatorOwnedBadge`)
+      }) : null
+    }
+
+    function ph(tt) {
+      let {
+        entry: pt,
+        coins: ht,
+        inTile: Lt = !1
+      } = tt;
+      return (0, Dt.jsx)(st, {
+        itemName: Ct,
+        amount: pt.locatorEntryPrice,
+        held: ht,
+        inTile: Lt
+      })
+    }
+
+    function hh(tt) {
+      let {
+        view: pt,
+        controller: ht,
+        entry: Lt
+      } = tt;
+      const {
+        t: Rt
+      } = (0, mt.A)(), At = Lt.locatorEntryId, bt = pt.locators.locatorEntries.find((tt => tt.locatorEntryArmed && tt !== Lt));
+      return (0, Dt.jsxs)("div", {
+        className: "BoardActions",
+        children: [Lt.locatorEntryArmed && (0, Dt.jsx)(rt.S, {
+          disabled: pt.pending,
+          onClick: () => {
+            ht.act("locatorDisarm", At)
+          },
+          children: Rt(`${Mt}:locatorDisarm`)
+        }), Lt.locatorEntryOwned && !Lt.locatorEntryArmed && (0, Dt.jsx)(rt.e, {
+          disabled: pt.pending,
+          onClick: () => {
+            ht.act("locatorArm", At)
+          },
+          children: Rt(`${Mt}:locatorArm`)
+        }), !Lt.locatorEntryOwned && (0, Dt.jsxs)("div", {
+          className: "LocatorBuy",
+          children: [(0, Dt.jsx)(ph, {
+            entry: Lt,
+            coins: pt.locators.locatorCoins
+          }), (0, Dt.jsx)(rt.m, {
+            disabled: pt.locators.locatorCoins < Lt.locatorEntryPrice || pt.pending,
+            onClick: () => {
+              ht.act("locatorBuy", At)
+            },
+            children: Rt(`${Mt}:locatorBuy`)
+          })]
+        }), bt && !Lt.locatorEntryArmed && (0, Dt.jsx)("span", {
+          className: "BoardHint",
+          children: Rt(`${Mt}:locatorReplacesHint`, {
+            name: bt.locatorEntryName
+          })
+        })]
+      })
+    }
+
+    function Lh(tt) {
+      let {
+        entry: pt
+      } = tt;
+      return "locatorUnseen" === pt.locatorEntryStanding ? (0, Dt.jsx)(lt, {
+        itemName: "Compass"
+      }) : (0, Dt.jsx)(Xt, {
+        anomalyId: pt.locatorEntryId,
+        caught: "locatorContained" === pt.locatorEntryStanding
+      })
+    }
+
+    function Rh(tt) {
+      let {
+        view: pt,
+        controller: ht,
+        entry: Lt
+      } = tt;
+      const {
+        t: Rt
+      } = (0, mt.A)(), At = Sp[Lt.locatorEntryDifficulty];
+      return (0, Dt.jsxs)("section", {
+        className: "BoardDetail",
+        children: [(0, Dt.jsxs)("div", {
+          className: et()("LocatorLabel", {
+            Armed: Lt.locatorEntryArmed
+          }),
+          children: [(0, Dt.jsx)(Pt, {
+            icon: (0, Dt.jsx)(Lh, {
+              entry: Lt
+            }),
+            name: Rt(`${Mt}:locatorName`, {
+              name: Lt.locatorEntryName
+            }),
+            children: (0, Dt.jsx)(th, {
+              entry: Lt
+            })
+          }), (0, Dt.jsx)("p", {
+            className: "BoardDescription",
+            children: Rt(Lt.locatorEntryArmed ? `${Mt}:locatorFlavourArmed` : Ep[Lt.locatorEntryStanding])
+          }), null !== At && (0, Dt.jsx)("p", {
+            className: "LocatorAttuned",
+            children: Rt(At)
+          }), (0, Dt.jsx)("p", {
+            className: "BoardDescription LocatorUsage",
+            children: Rt(`${Mt}:locatorUsage`)
+          })]
+        }), (0, Dt.jsx)(hh, {
+          view: pt,
+          controller: ht,
+          entry: Lt
+        })]
+      })
+    }
+
+    function Ah(tt) {
+      let {
+        controller: pt
+      } = tt;
+      const ht = (0, kt.i)(zp, pt.getSnapshot()),
+        {
+          t: Lt
+        } = (0, mt.A)(),
+        Rt = ht.locators;
+      if (null === Rt) return null;
+      const At = Rt.locatorEntries.find((tt => tt.locatorEntryId === ht.selectedId)),
+        bt = ht.notice;
+      return (0, Dt.jsxs)(jt, {
+        open: ht.open,
+        onDismiss: pt.dismiss,
+        title: Lt(`${Mt}:locatorTitle`),
+        className: "ContainmentLocatorPanel",
+        decor: (0, Dt.jsx)(Jp, {}),
+        headerExtra: (0, Dt.jsx)(gt, {
+          coins: Rt.locatorCoins
+        }),
+        statusRefused: null === bt || void 0 === bt ? void 0 : bt.locatorNoticeRefused,
+        status: (0, Dt.jsxs)(Dt.Fragment, {
+          children: [(0, Dt.jsx)("span", {
+            className: "LocatorKeeperBadge",
+            children: Lt(`${Mt}:locatorKeeperName`)
+          }), null !== bt && Lt(`${Mt}:${bt.locatorNoticeKey}`, {
+            name: bt.locatorNoticeName
+          })]
+        }),
+        children: [(0, Dt.jsx)("div", {
+          className: "BoardTiles",
+          children: Rt.locatorEntries.map((tt => (0, Dt.jsxs)(ut, {
+            icon: (0, Dt.jsx)(Lh, {
+              entry: tt
+            }),
+            name: tt.locatorEntryName,
+            selected: tt === At,
+            locked: !1,
+            className: et()("LocatorTag", {
+              Armed: tt.locatorEntryArmed
+            }),
+            onSelect: () => {
+              pt.select(tt.locatorEntryId)
+            },
+            children: [(0, Dt.jsx)(th, {
+              entry: tt
+            }), !tt.locatorEntryOwned && (0, Dt.jsx)(ph, {
+              entry: tt,
+              coins: Rt.locatorCoins,
+              inTile: !0
+            })]
+          }, tt.locatorEntryId)))
+        }), (0, Dt.jsx)(Rh, {
+          view: ht,
+          controller: pt,
+          entry: At
+        })]
+      })
+    }
+
+    function bh(tt) {
+      let {
+        loadout: pt,
+        codex: ht,
+        locator: Lt
+      } = tt;
+      return (0, Dt.jsxs)(Dt.Fragment, {
+        children: [(0, Dt.jsx)(xp, {
+          controller: pt
+        }), (0, Dt.jsx)(Jt, {
+          controller: ht
+        }), (0, Dt.jsx)(Ah, {
+          controller: Lt
+        })]
+      })
+    }
+    var Uh = ht(42693);
+    class Gh {
+      constructor(tt) {
+        this.sendMessageToServer = tt, this.replyTimer = null, this.listeners = new Set
+      }
+      isPending() {
+        return null !== this.replyTimer
+      }
+      send(tt, pt) {
+        return !this.isPending() && (this.replyTimer = setTimeout((() => {
+          this.replyTimer = null, pt(), this.notify()
+        }), Uh.b), this.sendMessageToServer(tt), this.notify(), !0)
+      }
+      settle() {
+        return null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null, !0)
+      }
+      subscribe(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
-        return Se = Pe.play(oe), Se.setRelativeVolume(Qe), Se.setPannerAttr({
-          refDistance: Ye
-        }), Se.setPosition([pe[0], pe[1] + Me.h.hP * Me.h.playerEyeToHeightRatio, pe[2]]), !oe && (0, ve.h)() && (0, ve.f)(fe, ee, pe[0] - ce[0], pe[2] - ce[2]), Se
       }
-      preload(ee) {
-        const Qe = (0, le.m)(ee) ? [ee] : (0, le.y)(ee);
-        if (0 === Qe.length) throw new Error(`Invalid sound name ${ee} (no sound has it or starts with it)`);
-        for (const je of Qe) this.loadSound(this.stereoSounds, je)
+      dispose() {
+        this.settle(), this.listeners.clear()
       }
-      preloadAtIdle(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pe.e;
-        const je = ee.filter((ee => !this.idlePreloads.has(ee)));
-        for (const Me of je) this.idlePreloads.add(Me);
-        const le = this.idlePreloadGeneration;
-        (0, me.d)(je, {
-          ...Qe,
-          sj: () => le !== this.idlePreloadGeneration,
-          fetchFile: ee => {
-            this.idlePreloads.delete(ee);
-            try {
-              return this.preload(ee), Promise.resolve()
-            } catch (Qe) {
-              return Promise.reject(Qe)
+      notify() {
+        for (const tt of this.listeners) tt()
+      }
+    }
+    var eh = ht(42803);
+    const kh = new Map([
+      ["npc_general", ip],
+      ["npc_tentacle_guy", eh]
+    ]);
+
+    function mh(tt) {
+      const pt = kh.get(tt);
+      if (void 0 === pt) return null;
+      const ht = document.createElement("img");
+      return ht.src = pt, ht.alt = "", ht.draggable = !1, ht.style.imageRendering = "pixelated", ht
+    }
+    const Th = function() {
+      let tt, pt = !1,
+        ht = null,
+        Gt = null;
+      const et = [],
+        kt = tt => {
+          for (const pt of et) pt !== tt && pt.close();
+          (0, Ut.x)()
+        },
+        mt = tt => {
+          tt && (0, Ut.j)()
+        },
+        Tt = new Gh((pt => {
+          tt.sendMessageToServer(pt.messageType, pt.data)
+        })),
+        Ot = new fp((tt => {
+          bt.m.bm(rp, tt, !0)
+        }), kt, mt, Tt),
+        rt = new vt((tt => {
+          bt.m.bm(nt, tt, !0)
+        }), kt, mt),
+        ft = new ap((tt => {
+          bt.m.bm(zp, tt, !0)
+        }), kt, mt, Tt);
+      et.push(Ot, rt, ft);
+      return {
+        onCreate: pt => {
+          tt = pt, ht = (0, Ut.L)(null, {
+            content: (0, Lt.createElement)(bh, {
+              loadout: Ot,
+              codex: rt,
+              locator: ft
+            }),
+            onClose: () => {
+              for (const tt of et) tt.close()
             }
-          }
-        })
-      }
-      loadSound(ee, Qe) {
-        const je = ee[Qe];
-        if (je) return je;
-        const Me = this.makeSound(ee, Qe);
-        for (const Re of null !== (ae = (0, le.q)(Qe)) && void 0 !== ae ? ae : []) {
-          var ae;
-          ee[Re] || this.makeSound(ee, Re)
+          }), Gt = (0, At.i)(mh)
+        },
+        onReceivedMessageFromServer: (tt, pt) => {
+          "containmentLoadout" === tt ? Ot.dm(pt) : "containmentLoadoutClose" === tt ? Ot.isOpen() && (Ot.close(), (0, Ut.i)()) : "containmentCodex" === tt ? rt.dm(pt) : "containmentLocator" === tt && ft.dm(pt)
+        },
+        Pm: () => {
+          pt || Rt.b.get("loadingOverlayVisible") || (pt = !0, tt.sendMessageToServer("containmentEntered", null))
+        },
+        onClose: () => {
+          var tt, pt;
+          null === (tt = ht) || void 0 === tt || tt(), ht = null, null === (pt = Gt) || void 0 === pt || pt(), Gt = null;
+          for (const ht of et) ht.dispose();
+          Tt.dispose()
         }
-        return Me
-      }
-      makeSound(ee, Qe) {
-        (0, pe.h)(Qe);
-        const je = new Fe(Qe);
-        return je.setGlobalVolume(fe.d.get("soundVolume")), ee[Qe] = je, je
-      }
-      freeSoundsAfterGame() {
-        (0, ce.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
-      }
-      freeSounds() {
-        for (const ee of [this.stereoSounds, this.spatialSounds])
-          for (const [Qe, je] of Object.entries(ee)) !Pe.d.has((0, le.j)(Qe)) && je.loaded() && (je.unloadOnceIdle(), delete ee[Qe])
       }
     }
+  },
+  43782: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
+  },
+  43787: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
+  },
+  43796: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
+  },
+  43804: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/brood-father.e48391955a574c1155fa.webp"
+  },
+  43808: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
+  },
+  43816: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
+  },
+  43825: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
+  },
+  43830: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
+  },
+  43833: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
+  },
+  43838: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
+  },
+  43844: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
+  },
+  43851: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
+  },
+  43858: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
+  },
+  43862: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
+  },
+  43865: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
+  },
+  43872: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
+  },
+  43875: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
+  },
+  43884: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
+  },
+  43887: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
+  },
+  43889: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
+  },
+  43891: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
+  },
+  43896: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

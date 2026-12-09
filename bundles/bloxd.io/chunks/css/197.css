@@ -240,6 +240,19 @@
     width: min-content
   }
 
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer.EverythingMenuTabListButtonContainerStart:has(>.PlayWithFriendsButton) {
+    display: contents
+  }
+
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer.EverythingMenuTabListButtonContainerStart:has(>.PlayWithFriendsButton) .PlayWithFriendsButton {
+    height: 4rem;
+    order: 2
+  }
+
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList:has(.PlayWithFriendsButton) .EverythingMenuTabListInner {
+    flex-basis: calc(100% - 44px - 0.4rem)
+  }
+
   .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner {
     flex: 1 0 100%;
     gap: .3rem;
@@ -6090,6 +6103,22 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   font-size: 1.25rem
 }
 
+@media(orientation:portrait) {
+  .Store:not(.StorePortrait) .StoreSuperRankTile.StoreHyperRankTile {
+    container-type: inline-size
+  }
+
+  .Store:not(.StorePortrait) .StoreSuperRankTile.StoreHyperRankTile .HyperRankTilePerks {
+    font-size: min(1.4rem, 1.85vw);
+    font-size: min(1.4rem, 2cqi);
+    gap: .25em 1.15em
+  }
+
+  .Store:not(.StorePortrait) .StoreSuperRankTile.StoreHyperRankTile .HyperRankTilePerks li {
+    gap: .36em
+  }
+}
+
 .StorePortrait .StoreSuperRankTile.StoreHyperRankTile {
   container-type: inline-size;
   height: 27rem
@@ -6110,10 +6139,19 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 }
 
 .StorePortrait .StoreSuperRankTile.StoreHyperRankTile .HyperRankTilePerks {
-  font-size: 1.25rem;
+  font-size: min(1.25rem, 3.4vw);
+  font-size: min(1.25rem, 3.7cqi);
   gap: .2rem;
   grid-template-columns: max-content;
+  margin-bottom: 0;
   margin-top: auto
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile .StoreSubscribe .StoreSubscribeCta {
+  max-width: calc(94vw - 2rem);
+  max-width: calc(100cqi - 2rem);
+  min-width: 100%;
+  width: max-content
 }
 
 .StorePortrait .StoreSuperRankTile.StoreHyperRankTile .StoreHyperRankTileStage {
@@ -6271,12 +6309,6 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   }
 }
 
-@keyframes storeCharacterRays {
-  to {
-    rotate: 1turn
-  }
-}
-
 .StoreCharacterGrid {
   grid-gap: var(--storeGap);
   display: grid;
@@ -6313,6 +6345,17 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
 }
 
 .StoreCharacterCard .StoreCharacterRays {
+  pointer-events: none;
+  z-index: 0
+}
+
+@keyframes spinningRays {
+  to {
+    rotate: 1turn
+  }
+}
+
+.StoreCharacterCard .StoreCharacterRays {
   aspect-ratio: 1;
   background: repeating-conic-gradient(var(--raysColour) 0deg 9deg, transparent 9deg 30deg);
   left: 50%;
@@ -6321,21 +6364,16 @@ html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
   position: absolute;
   top: 40%;
   translate: -50% -50%;
-  width: 170%;
-  z-index: 0
+  width: 170%
 }
 
 @media(prefers-reduced-motion:no-preference) {
   .StoreCharacterCard .StoreCharacterRays {
     animation-duration: 40s;
     animation-iteration-count: infinite;
-    animation-name: storeCharacterRays;
+    animation-name: spinningRays;
     animation-timing-function: linear
   }
-}
-
-.StoreCharacterCard .StoreCharacterRays {
-  pointer-events: none
 }
 
 .StoreCharacterCard .StoreCharacterLink {
@@ -8048,6 +8086,7 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
     background-color: #303a59;
     border-top: 1px solid #0f0f0f;
     display: flex;
+    flex-wrap: wrap;
     gap: .6rem;
     padding: .6rem 1rem
   }
@@ -8059,6 +8098,10 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
   .SeasonPassScreen .SeasonPassScreenActions>* {
     flex: 1 1;
     min-width: 0
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions>.SeasonPassHyperUpsellWithTierGift {
+    flex-basis: 100%
   }
 
   .SeasonPassScreen .SeasonPassScreenActions .SeasonPassClaimAllButton,
@@ -8081,6 +8124,70 @@ html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before
     height: 34px;
     padding: 0;
     width: 34px
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell .SeasonPassHyperUpsellTierGift {
+    box-sizing: border-box;
+    font-size: 13px;
+    height: 34px;
+    padding: 0 8px
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift {
+    flex-wrap: wrap
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellButtonWrapper {
+    flex-basis: 100%
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellGifts {
+    flex: 1 1 100%;
+    min-width: 0
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellGift {
+    flex: 2 1;
+    font-size: 14px;
+    min-width: 0;
+    padding: 0 8px;
+    width: auto
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellGiftTextFull {
+    display: inline
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellTierGift {
+    flex: 1 1;
+    font-size: 12px;
+    min-width: 0
+  }
+}
+
+@media(max-width:700px)and (orientation:landscape) {
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellButtonWrapper {
+    flex-basis: auto
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellGift,
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellGifts,
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellTierGift {
+    flex: 0 0 auto
+  }
+}
+
+@media(max-width:700px) {
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift>.SeasonPassHyperUpsellButton {
+    flex: 1 1;
+    min-width: 0
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift>.SeasonPassHyperUpsellButtonTierGift {
+    box-sizing: border-box;
+    font-size: 12px;
+    height: 34px;
+    padding: 0 10px
   }
 
   .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonWrapper {
@@ -8533,8 +8640,10 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
   width: 100%
 }
 
-.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper .SeasonPassHyperUpsell .SeasonPassHyperUpsellGift {
-  align-self: center
+.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper .SeasonPassHyperUpsell .SeasonPassHyperUpsellGifts {
+  align-self: center;
+  flex-wrap: wrap;
+  justify-content: center
 }
 
 @media(pointer:coarse) {
@@ -8641,7 +8750,9 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
 }
 
 @media(max-height:380px) {
-  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellGift {
+
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonTierGift,
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellGifts {
     display: none
   }
 }
@@ -8674,8 +8785,15 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
     font-size: .6rem
   }
 
-  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellText {
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonTierGift,
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellGiftTextFull,
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellText,
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellTierGift {
     display: none
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellGiftTextShort {
+    display: inline
   }
 
   .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsellButton .ButtonBody {
@@ -9309,6 +9427,13 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
   text-align: center
 }
 
+.PromptGenericPopup.SeasonPassRewardPreview .SeasonGiftingPrizeTopPlaces {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .35rem
+}
+
 .PromptGenericPopup.SeasonPassRewardPreview .SeasonPassRewardPreviewState {
   align-items: center;
   color: #cfcfcf;
@@ -9386,7 +9511,9 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
   font-size: 1rem
 }
 
-.SeasonPassHyperUpsell .SeasonPassHyperUpsellGift {
+.SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonTierGift,
+.SeasonPassHyperUpsell .SeasonPassHyperUpsellGift,
+.SeasonPassHyperUpsell .SeasonPassHyperUpsellTierGift {
   align-items: center;
   align-self: center;
   display: flex;
@@ -9399,10 +9526,35 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
 }
 
 @media(pointer:coarse) {
-  .SeasonPassHyperUpsell .SeasonPassHyperUpsellGift:before {
+
+  .SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonTierGift:before,
+  .SeasonPassHyperUpsell .SeasonPassHyperUpsellGift:before,
+  .SeasonPassHyperUpsell .SeasonPassHyperUpsellTierGift:before {
     content: "";
     inset: min(0px, (100% - 44px)/2) max(12px/-2, min(0px, (100% - 44px)/2)) min(0px, (100% - 44px)/2);
     position: absolute
+  }
+}
+
+.SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonTierGift,
+.SeasonPassHyperUpsell .SeasonPassHyperUpsellTierGift {
+  font-size: max(.75rem, 10px)
+}
+
+.SeasonPassHyperUpsell .SeasonPassHyperUpsellGiftTextShort {
+  display: none
+}
+
+.SeasonPassHyperUpsell .SeasonPassHyperUpsellGifts {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: .6rem
+}
+
+@media(pointer:coarse) {
+  .SeasonPassHyperUpsell .SeasonPassHyperUpsellGifts {
+    gap: 12px
   }
 }
 
@@ -9957,6 +10109,10 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
   min-height: 2.75rem
 }
 
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerCta.SeasonGiftingExplainerTierGift {
+  margin-top: 0
+}
+
 @media(max-width:900px) {
   .SeasonGifting .SeasonGiftingExplainer {
     gap: .6rem
@@ -10073,6 +10229,33 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
   font-size: 1.1rem
 }
 
+.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingRowPrize {
+  align-items: center;
+  background: none;
+  border: none;
+  border-radius: 0;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  flex-shrink: 0;
+  font-size: 1rem;
+  justify-content: center;
+  margin: 0;
+  min-height: 1.6rem;
+  min-width: 1.6rem;
+  padding: 0
+}
+
+.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingRowPrize.SeasonGiftingRowCrown {
+  color: #ffb914;
+  font-size: 1.1rem
+}
+
+.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingRowPrize:focus-visible,
+.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingRowPrize:hover {
+  background-color: hsla(0, 0%, 100%, .12)
+}
+
 .SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRow .SeasonGiftingRowCape {
   flex-shrink: 0;
   height: 1.25rem;
@@ -10084,6 +10267,14 @@ html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.S
 .SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingOwnRow {
   margin-top: auto;
   min-height: 2.5rem
+}
+
+.SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingOwnRow.SeasonGiftingOwnRowPinned {
+  background-color: #303a59;
+  background-image: linear-gradient(rgba(255, 185, 20, .15), rgba(255, 185, 20, .15));
+  bottom: 0;
+  position: sticky;
+  z-index: 2
 }
 
 .SeasonGifting .SeasonGiftingLeaderboard .SeasonGiftingRowGems {

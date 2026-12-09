@@ -1,492 +1,376 @@
 export const id = 162;
-export const ids = [162, 163, 168];
+export const ids = [162, 167];
 export const modules = {
-  8691: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      SHADER_PACK_PRESETS: () => ne,
-      isShaderPackPreset: () => Ye,
-      loadShaderPackPreset: () => re,
-      toStoredPreset: () => oe,
-      turnOffFailedPreset: () => ie,
-      withCurrentPreset: () => Ke
+  9023: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      SHADER_PACK_PRESETS: () => Ut,
+      isShaderPackPreset: () => Gt,
+      loadShaderPackPreset: () => et,
+      toStoredPreset: () => kt,
+      turnOffFailedPreset: () => Tt,
+      withCurrentPreset: () => mt
     });
-    var le = je(8645),
-      Me = je(8699),
-      ae = je(5e3),
-      Re = je(1048);
-    const ne = ["low", "high", "ultra"];
+    var Lt = ht(8985),
+      Rt = ht(9026),
+      At = ht(5215),
+      bt = ht(1042);
+    const Ut = ["low", "high", "ultra"];
 
-    function Ye(ee) {
-      return ne.includes(ee)
+    function Gt(tt) {
+      return Ut.includes(tt)
     }
-    async function re(ee) {
+    async function et(tt) {
       const {
-        PRESET_SOURCES: Qe
-      } = await je.e(236).then((() => je(36857)));
-      return (0, le.c)(Qe[ee])
+        PRESET_SOURCES: pt
+      } = await ht.e(242).then((() => ht(37170)));
+      return (0, Lt.i)(pt[tt])
     }
 
-    function oe(ee, Qe, je) {
+    function kt(tt, pt, ht) {
       return {
-        ...(0, Me.toStoredShaderPack)(ee, Qe),
-        preset: je
+        ...(0, Rt.toStoredShaderPack)(tt, pt),
+        preset: ht
       }
     }
-    async function Ke(ee, Qe) {
-      var je;
-      if (!Ye(ee.preset)) return ee;
-      let le;
+    async function mt(tt, pt) {
+      var ht;
+      if (!Gt(tt.preset)) return tt;
+      let Lt;
       try {
-        le = oe(await re(ee.preset), null, ee.preset)
-      } catch (Ke) {
-        return console.error(`Failed to load shader pack preset ${ee.preset}`, Ke), ee
+        Lt = kt(await et(tt.preset), null, tt.preset)
+      } catch (mt) {
+        return console.error(`Failed to load shader pack preset ${tt.preset}`, mt), tt
       }
-      const ae = null === (je = ee.validation) || void 0 === je ? void 0 : je.failedInGame,
-        ne = void 0 !== ae && (!0 === ae || ae.clientBuild !== (0, Re.c)());
-      return Ae(ee, le) && !ne ? ee : await (0, Me.replaceShaderPack)(ee, le, Qe) ? le : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), ee)
+      const At = null === (ht = tt.validation) || void 0 === ht ? void 0 : ht.failedInGame,
+        Ut = void 0 !== At && (!0 === At || At.clientBuild !== (0, bt.h)());
+      return Ot(tt, Lt) && !Ut ? tt : await (0, Rt.replaceShaderPack)(tt, Lt, pt) ? Lt : (console.warn("Didn't update the shader pack preset: the stored pack changed or couldn't be written"), tt)
     }
-    async function ie(ee) {
-      var Qe;
-      const je = await (0, ae.h)(!0);
-      Ye(ee.preset) && (null === je || void 0 === je ? void 0 : je.preset) === ee.preset && !0 === (null === (Qe = je.validation) || void 0 === Qe ? void 0 : Qe.ok) && Ae(je, ee) && await (0, Me.replaceShaderPack)(je, {
-        ...je,
+    async function Tt(tt) {
+      var pt;
+      const ht = await (0, At.d)(!0);
+      Gt(tt.preset) && (null === ht || void 0 === ht ? void 0 : ht.preset) === tt.preset && !0 === (null === (pt = ht.validation) || void 0 === pt ? void 0 : pt.ok) && Ot(ht, tt) && await (0, Rt.replaceShaderPack)(ht, {
+        ...ht,
         validation: {
-          ...je.validation,
+          ...ht.validation,
           ok: !1,
           failedInGame: {
-            clientBuild: (0, Re.c)()
+            clientBuild: (0, bt.h)()
           }
         }
       }, null)
     }
 
-    function Ae(ee, Qe) {
-      const je = Object.keys(ee.files);
-      return JSON.stringify(ee.manifest) === JSON.stringify(Qe.manifest) && je.length === Object.keys(Qe.files).length && je.every((je => Object.hasOwn(Qe.files, je) && ee.files[je] === Qe.files[je]))
+    function Ot(tt, pt) {
+      const ht = Object.keys(tt.files);
+      return JSON.stringify(tt.manifest) === JSON.stringify(pt.manifest) && ht.length === Object.keys(pt.files).length && ht.every((ht => Object.hasOwn(pt.files, ht) && tt.files[ht] === pt.files[ht]))
     }
   },
-  8645: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => re,
-      c: () => oe
+  8985: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => et,
+      i: () => kt
     });
-    var le = je(4986),
-      Me = je(4982),
-      ae = je(5324);
-    const Re = 33554432,
-      ne = 1024,
-      Ye = 65536;
-    async function re(ee) {
-      const Qe = (0, ae.p)(ee);
-      if (Qe) {
-        if (Qe.size > Re) throw new ae.b("shaderPack:loadZipTooBig", {
-          megabytes: String(Re / 1048576)
+    var Lt = ht(5210),
+      Rt = ht(5203),
+      At = ht(5549);
+    const bt = 33554432,
+      Ut = 1024,
+      Gt = 65536;
+    async function et(tt) {
+      const pt = (0, At.t)(tt);
+      if (pt) {
+        if (pt.size > bt) throw new At.c("shaderPack:loadZipTooBig", {
+          megabytes: String(bt / 1048576)
         });
-        return async function(ee) {
-          return Ke((0, ae.g)(ee, ne).map((Qe => ({
-            path: Qe.path,
-            read: je => (0, ae.m)(ee, Qe, je)
+        return async function(tt) {
+          return mt((0, At.k)(tt, Ut).map((pt => ({
+            path: pt.path,
+            read: ht => (0, At.s)(tt, pt, ht)
           }))))
-        }(new Uint8Array(await Qe.arrayBuffer()))
+        }(new Uint8Array(await pt.arrayBuffer()))
       }
-      return Ke(ee.map((ee => ({
-        path: (0, ae.k)(ee),
-        read: Qe => async function(ee, Qe) {
-          return ee.size > Qe ? null : new Uint8Array(await ee.arrayBuffer())
-        }(ee, Qe)
+      return mt(tt.map((tt => ({
+        path: (0, At.o)(tt),
+        read: pt => async function(tt, pt) {
+          return tt.size > pt ? null : new Uint8Array(await tt.arrayBuffer())
+        }(tt, pt)
       }))))
     }
-    async function oe(ee) {
-      return Ke(Object.keys(ee).map((Qe => {
-        const je = (new TextEncoder).encode(ee[Qe]);
+    async function kt(tt) {
+      return mt(Object.keys(tt).map((pt => {
+        const ht = (new TextEncoder).encode(tt[pt]);
         return {
-          path: Qe,
-          read: async ee => je.byteLength > ee ? null : je
+          path: pt,
+          read: async tt => ht.byteLength > tt ? null : ht
         }
       })))
     }
-    async function Ke(ee) {
-      const Qe = function(ee) {
-          const Qe = ee.length > 0 ? ee[0].path.indexOf("/") : -1;
-          if (-1 === Qe) return ee;
-          const je = ee[0].path.slice(0, Qe + 1);
-          if (!ee.every((ee => ee.path.startsWith(je)))) return ee;
-          return ee.map((ee => ({
-            ...ee,
-            path: ee.path.slice(je.length)
+    async function mt(tt) {
+      const pt = function(tt) {
+          const pt = tt.length > 0 ? tt[0].path.indexOf("/") : -1;
+          if (-1 === pt) return tt;
+          const ht = tt[0].path.slice(0, pt + 1);
+          if (!tt.every((tt => tt.path.startsWith(ht)))) return tt;
+          return tt.map((tt => ({
+            ...tt,
+            path: tt.path.slice(ht.length)
           })))
-        }(ee.filter((ee => !(0, ae.f)(ee.path)))),
-        je = Qe.filter((ee => "pack.json" === ee.path.toLowerCase()));
-      if (0 === je.length) throw new ae.b("shaderPack:loadNoManifest");
-      if (je.length > 1) throw new ae.b("shaderPack:loadDuplicateManifest");
-      const Re = je[0],
-        ne = await Re.read(Ye);
-      if (null === ne) throw new ae.b("shaderPack:loadManifestTooBig", {
-        kilobytes: String(Ye / 1024)
+        }(tt.filter((tt => !(0, At.g)(tt.path)))),
+        ht = pt.filter((tt => "pack.json" === tt.path.toLowerCase()));
+      if (0 === ht.length) throw new At.c("shaderPack:loadNoManifest");
+      if (ht.length > 1) throw new At.c("shaderPack:loadDuplicateManifest");
+      const bt = ht[0],
+        Ut = await bt.read(Gt);
+      if (null === Ut) throw new At.c("shaderPack:loadManifestTooBig", {
+        kilobytes: String(Gt / 1024)
       });
-      const re = function(ee) {
-          let Qe;
+      const et = function(tt) {
+          let pt;
           try {
-            Qe = JSON.parse(ee)
-          } catch (re) {
-            throw new ae.b("shaderPack:loadManifestNotJson", {
-              error: re.message
+            pt = JSON.parse(tt)
+          } catch (et) {
+            throw new At.c("shaderPack:loadManifestNotJson", {
+              error: et.message
             }, {
-              cause: re
+              cause: et
             })
           }
-          if ("object" !== typeof Qe || null === Qe || Array.isArray(Qe)) throw new ae.b("shaderPack:loadManifestNotObject");
+          if ("object" !== typeof pt || null === pt || Array.isArray(pt)) throw new At.c("shaderPack:loadManifestNotObject");
           const {
-            apiVersion: je,
-            name: le,
-            author: Re,
-            description: ne,
-            keepCircleShadows: Ye
-          } = Qe;
-          if (void 0 === je) throw new ae.b("shaderPack:loadNoApiVersion", {
-            version: String(Me.e)
+            apiVersion: ht,
+            name: Lt,
+            author: bt,
+            description: Ut,
+            keepCircleShadows: Gt
+          } = pt;
+          if (void 0 === ht) throw new At.c("shaderPack:loadNoApiVersion", {
+            version: String(Rt.b)
           });
-          if (!(0, Me.g)(je)) throw new ae.b("shaderPack:loadWrongApiVersion", {
-            packVersion: JSON.stringify(je),
-            version: String(Me.e)
+          if (!(0, Rt.h)(ht)) throw new At.c("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(ht),
+            version: String(Rt.b)
           });
-          if ("string" !== typeof le || "" === le.trim()) throw new ae.b("shaderPack:loadNoName");
-          if (void 0 !== Re && null !== Re && "string" !== typeof Re) throw new ae.b("shaderPack:loadAuthorNotString");
-          if (void 0 !== ne && null !== ne && "string" !== typeof ne) throw new ae.b("shaderPack:loadDescriptionNotString");
-          if (void 0 !== Ye && "boolean" !== typeof Ye) throw new ae.b("shaderPack:loadKeepCircleShadowsNotBoolean");
+          if ("string" !== typeof Lt || "" === Lt.trim()) throw new At.c("shaderPack:loadNoName");
+          if (void 0 !== bt && null !== bt && "string" !== typeof bt) throw new At.c("shaderPack:loadAuthorNotString");
+          if (void 0 !== Ut && null !== Ut && "string" !== typeof Ut) throw new At.c("shaderPack:loadDescriptionNotString");
+          if (void 0 !== Gt && "boolean" !== typeof Gt) throw new At.c("shaderPack:loadKeepCircleShadowsNotBoolean");
           return {
-            apiVersion: je,
-            name: le,
-            author: "string" === typeof Re ? Re : null,
-            description: "string" === typeof ne && "" !== ne.trim() ? ne : null,
-            keepCircleShadows: !0 === Ye
+            apiVersion: ht,
+            name: Lt,
+            author: "string" === typeof bt ? bt : null,
+            description: "string" === typeof Ut && "" !== Ut.trim() ? Ut : null,
+            keepCircleShadows: !0 === Gt
           }
-        }(ie(ne, Re.path)),
-        oe = Qe.filter((ee => ee.path.toLowerCase().endsWith(".wgsl"))).sort(((ee, Qe) => (0, le.p)(ee.path, Qe.path)));
-      if (0 === oe.length) throw new ae.b("shaderPack:loadNoWgsl");
-      if (oe.length > le.e) throw new ae.b("shaderPack:loadTooManyWgsl", {
-        count: String(le.e)
+        }(Tt(Ut, bt.path)),
+        kt = pt.filter((tt => tt.path.toLowerCase().endsWith(".wgsl"))).sort(((tt, pt) => (0, Lt.p)(tt.path, pt.path)));
+      if (0 === kt.length) throw new At.c("shaderPack:loadNoWgsl");
+      if (kt.length > Lt.e) throw new At.c("shaderPack:loadTooManyWgsl", {
+        count: String(Lt.e)
       });
-      const Ke = oe.find(((ee, Qe) => Qe > 0 && ee.path === oe[Qe - 1].path));
-      if (Ke) throw new ae.b("shaderPack:loadDuplicatePath", {
-        path: Ke.path
+      const mt = kt.find(((tt, pt) => pt > 0 && tt.path === kt[pt - 1].path));
+      if (mt) throw new At.c("shaderPack:loadDuplicatePath", {
+        path: mt.path
       });
-      const Ae = [];
-      let we = le.h;
-      for (const Me of oe) {
-        const ee = await Me.read(we);
-        if (null === ee) throw new ae.b("shaderPack:loadSourceTooBig", {
-          kilobytes: String(le.h / 1024)
+      const Ot = [];
+      let rt = Lt.h;
+      for (const Rt of kt) {
+        const tt = await Rt.read(rt);
+        if (null === tt) throw new At.c("shaderPack:loadSourceTooBig", {
+          kilobytes: String(Lt.h / 1024)
         });
-        we -= ee.byteLength, Ae.push({
-          path: Me.path,
-          source: ie(ee, Me.path)
+        rt -= tt.byteLength, Ot.push({
+          path: Rt.path,
+          source: Tt(tt, Rt.path)
         })
       }
       return {
-        manifest: re,
-        files: Ae
+        manifest: et,
+        files: Ot
       }
     }
 
-    function ie(ee, Qe) {
+    function Tt(tt, pt) {
       try {
         return new TextDecoder("utf-8", {
           fatal: !0
-        }).decode(ee)
-      } catch (je) {
-        throw new ae.b("shaderPack:loadNotUtf8", {
-          path: Qe
+        }).decode(tt)
+      } catch (ht) {
+        throw new At.c("shaderPack:loadNotUtf8", {
+          path: pt
         }, {
-          cause: je
+          cause: ht
         })
       }
     }
   },
-  8699: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      forgetOwnShaderPack: () => ce,
-      forgetShaderPackActiveHint: () => Ue,
-      isOtherApiVersion: () => Be,
-      isShaderPackActive: () => ge,
-      loadOwnShaderPack: () => pe,
-      pageShaderPackValidationVersion: () => ze,
-      reconcileStoredShaderPackHint: () => Te,
-      removeShaderPack: () => Fe,
-      replaceShaderPack: () => Se,
-      restoreOwnShaderPack: () => me,
-      saveShaderPack: () => Ne,
-      saveShaderPackIfNone: () => ve,
-      shaderPackNeedsCheck: () => Le,
-      storedPackOutcome: () => te,
-      storedShaderPackFiles: () => Ae,
-      switchShaderPack: () => Pe,
-      toStoredShaderPack: () => ie
+  9026: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      forgetOwnShaderPack: () => It,
+      forgetShaderPackActiveHint: () => Wt,
+      isOtherApiVersion: () => lt,
+      isShaderPackActive: () => Ct,
+      loadOwnShaderPack: () => ot,
+      pageShaderPackValidationVersion: () => Xt,
+      reconcileStoredShaderPackHint: () => dt,
+      removeShaderPack: () => Mt,
+      replaceShaderPack: () => Yt,
+      restoreOwnShaderPack: () => qt,
+      saveShaderPack: () => Kt,
+      saveShaderPackIfNone: () => Qt,
+      shaderPackNeedsCheck: () => st,
+      storedPackOutcome: () => jt,
+      storedShaderPackFiles: () => Ot,
+      switchShaderPack: () => it,
+      toStoredShaderPack: () => Tt
     });
-    var le = je(4986),
-      Me = je(4982),
-      ae = je(42),
-      Re = je(1122),
-      ne = je(5008),
-      Ye = je(5e3),
-      re = je(5014);
-    const oe = "shaderPackOwn";
-    let Ke = null;
+    var Lt = ht(5210),
+      Rt = ht(5203),
+      At = ht(39),
+      bt = ht(1104),
+      Ut = ht(5224),
+      Gt = ht(5215),
+      et = ht(5227);
+    const kt = "shaderPackOwn";
+    let mt = null;
 
-    function ie(ee, Qe, je) {
+    function Tt(tt, pt, ht) {
       return {
-        manifest: ee.manifest,
-        files: (0, le.C)(ee.files),
-        validation: Qe,
-        ...je && {
-          listing: je
+        manifest: tt.manifest,
+        files: (0, Lt.C)(tt.files),
+        validation: pt,
+        ...ht && {
+          listing: ht
         }
       }
     }
 
-    function Ae(ee) {
-      return Object.keys(ee.files).map((Qe => ({
-        path: Qe,
-        source: ee.files[Qe]
+    function Ot(tt) {
+      return Object.keys(tt.files).map((pt => ({
+        path: pt,
+        source: tt.files[pt]
       })))
     }
-    let we = Promise.resolve();
+    let rt = Promise.resolve();
 
-    function fe(ee) {
-      const Qe = we.then(ee);
-      return we = Qe.catch((() => {})), Qe
+    function ft(tt) {
+      const pt = rt.then(tt);
+      return rt = pt.catch((() => {})), pt
     }
 
-    function Ne(ee, Qe) {
-      return fe((async () => {
-        const je = await he(ee, Qe);
-        return je && void 0 === ee.preset && await ae.f.removeItem(oe), je
+    function Kt(tt, pt) {
+      return ft((async () => {
+        const ht = await Bt(tt, pt);
+        return ht && void 0 === tt.preset && await At.f.removeItem(kt), ht
       }))
     }
 
-    function Pe(ee, Qe) {
-      return fe((async () => {
-        const je = await (0, Ye.h)(!0);
-        return !(null !== je && void 0 === je.preset && !await ae.f.setItem(oe, je)) && (null === ee ? (await Ge(), !0) : he(ee, Qe))
+    function it(tt, pt) {
+      return ft((async () => {
+        const ht = await (0, Gt.d)(!0);
+        return !(null !== ht && void 0 === ht.preset && !await At.f.setItem(kt, ht)) && (null === tt ? (await Dt(), !0) : Bt(tt, pt))
       }))
     }
 
-    function me(ee) {
-      return fe((async () => {
-        var Qe;
-        const je = null !== (Qe = await ae.f.getItem(oe)) && void 0 !== Qe ? Qe : null;
-        return null !== je && await he(je, ee) ? (await ae.f.removeItem(oe), je) : null
+    function qt(tt) {
+      return ft((async () => {
+        var pt;
+        const ht = null !== (pt = await At.f.getItem(kt)) && void 0 !== pt ? pt : null;
+        return null !== ht && await Bt(ht, tt) ? (await At.f.removeItem(kt), ht) : null
       }))
     }
-    async function pe() {
-      var ee;
-      return null !== (ee = await ae.f.getItem(oe)) && void 0 !== ee ? ee : null
+    async function ot() {
+      var tt;
+      return null !== (tt = await At.f.getItem(kt)) && void 0 !== tt ? tt : null
     }
 
-    function ce() {
-      return fe((async () => {
-        await ae.f.removeItem(oe)
+    function It() {
+      return ft((async () => {
+        await At.f.removeItem(kt)
       }))
     }
 
-    function ve(ee, Qe) {
-      return fe((async () => null === await (0, Ye.h)(!0) && he(ee, Qe)))
+    function Qt(tt, pt) {
+      return ft((async () => null === await (0, Gt.d)(!0) && Bt(tt, pt)))
     }
 
-    function Se(ee, Qe, je) {
-      return fe((async () => JSON.stringify(await (0, Ye.h)()) === JSON.stringify(ee) && (null === Qe ? (await Ge(), !0) : he(Qe, je))))
+    function Yt(tt, pt, ht) {
+      return ft((async () => JSON.stringify(await (0, Gt.d)()) === JSON.stringify(tt) && (null === pt ? (await Dt(), !0) : Bt(pt, ht))))
     }
-    async function he(ee, Qe) {
-      const je = await ae.f.setItem(Ye.d, ee);
-      return je && qe(ee, Qe), je
+    async function Bt(tt, pt) {
+      const ht = await At.f.setItem(Gt.b, tt);
+      return ht && ut(tt, pt), ht
     }
-    async function Ge() {
-      await ae.f.removeItem(Ye.d), ae.i.removeItem(Re.d)
-    }
-
-    function Fe() {
-      return fe(Ge)
+    async function Dt() {
+      await At.f.removeItem(Gt.b), At.g.removeItem(bt.e)
     }
 
-    function ge(ee, Qe) {
-      return "active" === te(ee, Qe).kind
+    function Mt() {
+      return ft(Dt)
     }
 
-    function te(ee, Qe) {
-      var je;
-      if (null === ee) return {
+    function Ct(tt, pt) {
+      return "active" === jt(tt, pt).kind
+    }
+
+    function jt(tt, pt) {
+      var ht;
+      if (null === tt) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if (Be(ee)) return {
+      if (lt(tt)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (je = ee.validation) || void 0 === je ? void 0 : je.ok) && (ee.validation.failedInGame || !ee.validation.fromRecheck)) return {
+      if (!1 === (null === (ht = tt.validation) || void 0 === ht ? void 0 : ht.ok) && (tt.validation.failedInGame || !tt.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === Qe) return {
+      if (null === pt) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const le = Le(ee, Qe);
-      return !le && ee.validation.ok ? {
+      const Lt = st(tt, pt);
+      return !Lt && tt.validation.ok ? {
         kind: "active"
-      } : void 0 !== ee.preset ? {
+      } : void 0 !== tt.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: le ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: Lt ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function Be(ee) {
-      return !(0, Me.g)(ee.manifest.apiVersion)
+    function lt(tt) {
+      return !(0, Rt.h)(tt.manifest.apiVersion)
     }
 
-    function ze(ee) {
-      return Ke ??= ee.Zk((0, re.shaderPackTextures)()), Ke
+    function Xt(tt) {
+      return mt ??= tt.TE((0, et.shaderPackTextures)()), mt
     }
 
-    function Le(ee, Qe) {
-      var je;
-      return (null === (je = ee.validation) || void 0 === je ? void 0 : je.headerVersion) !== ze(Qe)
+    function st(tt, pt) {
+      var ht;
+      return (null === (ht = tt.validation) || void 0 === ht ? void 0 : ht.headerVersion) !== Xt(pt)
     }
 
-    function Te(ee) {
-      return fe((async () => {
-        qe(await (0, Ye.h)(!0), ee)
+    function dt(tt) {
+      return ft((async () => {
+        ut(await (0, Gt.d)(!0), tt)
       }))
     }
 
-    function Ue() {
-      return fe((async () => {
-        ae.i.removeItem(Re.d)
+    function Wt() {
+      return ft((async () => {
+        At.g.removeItem(bt.e)
       }))
     }
 
-    function qe(ee, Qe) {
-      null !== ee && ge(ee, Qe) && !(0, ne.shaderPackPresetTestStopsForcing)(ee) ? ae.i.setItem(Re.d, !0) : ae.i.removeItem(Re.d)
-    }
-  },
-  8683: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => oe,
-      f: () => Ae,
-      h: () => Ke
-    });
-    var le = je(8691),
-      Me = je(8699),
-      ae = je(5014),
-      Re = je(5225),
-      ne = je(788);
-    const Ye = 100,
-      re = ["Not implemented as constant expression", "invalid `switch` case selector value"];
-
-    function oe(ee) {
-      var Qe;
-      const je = null !== (Qe = ee.warnings) && void 0 !== Qe ? Qe : [],
-        le = ee.errors.length > 0 && 0 === ee.moreErrors && ee.errors.every((ee => null !== ee.file && re.some((Qe => ee.message.includes(Qe))) && je.some((Qe => Qe.file === ee.file && Qe.line === ee.line))));
-      return le ? {
-        forWarnings: le,
-        errors: je,
-        warnings: []
-      } : {
-        forWarnings: le,
-        errors: ee.errors,
-        warnings: je
-      }
-    }
-
-    function Ke(ee, Qe, je) {
-      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : we();
-      return ie(ee, ee.Wk(Qe, (0, ae.shaderPackTextures)()), je, le)
-    }
-    async function ie(ee, Qe, je, le) {
-      if (Qe.errors.length > 0) return fe(ee, Qe.errors, Qe);
-      const Me = await async function(ee) {
-        try {
-          return ee ? await (0, ne.O)(ee) : null
-        } catch (Qe) {
-          return console.error("Couldn't get a WebGPU adapter to validate the shader pack.", Qe), null
-        }
-      }(le);
-      if (!Me) return null;
-      if (je && "blink" === (0, Re.e)()) return fe(ee, [], Qe);
-      const ae = await async function(ee) {
-        try {
-          return await ee.requestDevice()
-        } catch (Qe) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Qe), null
-        }
-      }(Me);
-      if (!ae) return null;
-      let Ye = !1;
-      ae.lost.then((() => {
-        Ye = !0
-      }));
-      try {
-        const je = await Promise.all(Qe.validationModules.map((Qe => async function(ee, Qe, je) {
-          Qe.pushErrorScope("validation");
-          const le = Qe.createShaderModule({
-              code: je.code
-            }),
-            Me = Qe.popErrorScope(),
-            {
-              messages: ae
-            } = await le.getCompilationInfo(),
-            Re = ae.filter((ee => "error" === ee.type)).map((Qe => ee.mapValidationMessage(je, Qe))),
-            ne = await Me;
-          ne && 0 === Re.length && Re.push({
-            file: null,
-            line: 0,
-            message: ne.message,
-            variants: [je.key]
-          });
-          return Re
-        }(ee, ae, Qe))));
-        return Ye ? null : fe(ee, ee.JRe(je.flat()), Qe)
-      } catch (re) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", re), null
-      } finally {
-        ae.destroy()
-      }
-    }
-    async function Ae(ee, Qe) {
-      var je, Re;
-      let ne = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Qe.Wk((0, Me.storedShaderPackFiles)(ee), (0, ae.shaderPackTextures)());
-      if (!(0, Me.shaderPackNeedsCheck)(ee, Qe) || (0, Me.isOtherApiVersion)(ee) || null !== (je = ee.validation) && void 0 !== je && je.failedInGame) return ee;
-      const Ye = await ie(Qe, ne(), (0, le.isShaderPackPreset)(ee.preset), we());
-      if (!Ye) return ee;
-      const re = !1 === (null === (Re = ee.validation) || void 0 === Re ? void 0 : Re.ok) && !ee.validation.fromRecheck,
-        oe = {
-          ...ee,
-          validation: re ? Ye : {
-            ...Ye,
-            fromRecheck: !0
-          }
-        };
-      return await (0, Me.replaceShaderPack)(ee, oe, Qe) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), oe
-    }
-
-    function we() {
-      var ee;
-      return null !== (ee = navigator.gpu) && void 0 !== ee ? ee : null
-    }
-
-    function fe(ee, Qe, je) {
-      return {
-        headerVersion: (0, Me.pageShaderPackValidationVersion)(ee),
-        ok: 0 === Qe.length,
-        errors: Qe.slice(0, Ye),
-        moreErrors: Math.max(0, Qe.length - Ye),
-        offInStrict: je.offInStrict,
-        warnings: je.warnings
-      }
+    function ut(tt, pt) {
+      null !== tt && Ct(tt, pt) && !(0, Ut.shaderPackPresetTestStopsForcing)(tt) ? At.g.setItem(bt.e, !0) : At.g.removeItem(bt.e)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

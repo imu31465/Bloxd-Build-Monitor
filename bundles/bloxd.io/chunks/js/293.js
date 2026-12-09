@@ -1,241 +1,84 @@
 export const id = 293;
 export const ids = [293];
 export const modules = {
-  44229: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      getBlockFaces: () => ie,
-      getIngameIconUrl: () => fe,
-      getItemIconUrl: () => we,
-      getItemTextureUrl: () => Ae,
-      getParticleTextureUrl: () => Ne
+  40476: (tt, pt, ht) => {
+    ht.d(pt, {
+      settleGuestBackupConflict: () => Ot
     });
-    var le = je(6075),
-      Me = je(40840),
-      ae = je(11642),
-      Re = je(5315);
-    const ne = new Set,
-      Ye = new Set;
-    let re = null;
-
-    function oe(ee) {
-      ne.has(ee) || (ne.add(ee), Ye.add(ee), re ??= setTimeout((() => {
-        console.warn(`Docs gallery: no default texture for ${Ye.size} names`, [...Ye]), Ye.clear(), re = null
-      }), 1e3))
-    }
-
-    function Ke(ee, Qe) {
+    var Lt = ht(1410),
+      Rt = ht(2311),
+      At = ht(1532),
+      bt = ht(2266),
+      Ut = ht(22),
+      Gt = ht(2646),
+      et = ht(1429),
+      kt = ht(1159),
+      mt = ht(1348),
+      Tt = ht(2667);
+    async function Ot() {
       try {
-        return (0, ae.getDefaultTexture)(ee, Qe).url
-      } catch {
-        return oe(ee), null
+        await bt.d;
+        const pt = await mt.userContextManager.getCurrentUserContext(),
+          ht = kt.e.heldConflict();
+        if (null === ht) return;
+        if (!rt(pt, ht)) return void ft("held", ht);
+        let Lt;
+        try {
+          Lt = await (0, mt.postJsonWithMetricsCookiesAndJsonResponse)(`${et.clientSideServerUrls.indexUrl}/index/guest-backup/yield`, {
+            token: ht.backup.token,
+            unread: ht.unread
+          }, {
+            retries: 2
+          }, pt.getMetricsCookies())
+        } catch (tt) {
+          return console.error("Couldn't ask whether the page's guest gives way to the app's guest backup's:", tt), void ft("held", ht)
+        }
+        await async function(tt, pt) {
+          if ("reason" in pt) {
+            var ht;
+            return "hasProgress" === pt.reason && (null === (ht = kt.e.heldConflict()) || void 0 === ht ? void 0 : ht.pageAccountId) !== tt.pageAccountId ? void ft("held", tt) : (await kt.e.settle(), void ft("hasProgress" === pt.reason ? "km" : pt.reason, tt))
+          }
+          if (!rt(await mt.userContextManager.getCurrentUserContext(), tt)) return void ft("held", tt);
+          const {
+            backup: Lt
+          } = tt;
+          ft("yielded", tt);
+          const {
+            gameAccountReleased: Rt
+          } = pt, At = await (0, Tt.l)(Lt, {
+            leftKeepsGameAccount: !Rt,
+            gameAccountReleased: Rt
+          });
+          if (At !== Lt.accountId) return void console.error(`The app's guest backup gave the device ${Lt.accountId}, but it signed in as ${At}`);
+          (0, Gt.f)(await mt.userContextManager.getCurrentUserContext(), "welcomeBack")
+        }(ht, Lt)
+      } catch (tt) {
+        console.error("Failed to settle the app's guest backup's conflict:", tt)
       }
     }
 
-    function ie(ee) {
-      var Qe, je;
-      const ae = Me.m[ee];
-      if (!ae || ae.itemTexture || !ae.textureInfo) return null;
-      const {
-        textureInfo: ne,
-        texturePerSide: Ye
-      } = ae, re = ee => {
-        return "string" === typeof(Qe = Ye && Array.isArray(ne) ? ne[Ye[ee]] : ne) ? Ke(Qe, Re.k.BLOCK) : Qe && "object" === typeof Qe && "animTextures" in Qe ? Ke((0, le.l)(Qe), Re.k.BLOCK) : null;
-        var Qe
-      }, oe = re(2);
-      return oe ? {
-        top: oe,
-        left: null !== (Qe = re(4)) && void 0 !== Qe ? Qe : oe,
-        right: null !== (je = re(0)) && void 0 !== je ? je : oe
-      } : null
+    function rt(tt, pt) {
+      let {
+        whamm: ht,
+        type: At
+      } = tt;
+      return ht === pt.pageAccountId && null !== At && (At === Lt.d.ANONYMOUS || (0, Rt.d)(At)) && !(0, Ut.d)(Ut.b.get("gameState"))
     }
 
-    function Ae(ee) {
-      var Qe;
-      const je = Me.m[ee];
-      return Ke(null !== (Qe = null === je || void 0 === je ? void 0 : je.itemTexture) && void 0 !== Qe ? Qe : "string" === typeof(null === je || void 0 === je ? void 0 : je.textureInfo) ? je.textureInfo : ee, Re.k.ITEM)
-    }
-
-    function we(ee) {
-      var Qe, je;
-      return Me.m[ee] ? null !== (Qe = null === (je = ie(ee)) || void 0 === je ? void 0 : je.top) && void 0 !== Qe ? Qe : Ae(ee) : null
-    }
-
-    function fe(ee) {
-      return Ke(ee, Re.k.ICON)
-    }
-
-    function Ne(ee) {
-      try {
-        return je(5453)(`./${ee}.png`)
-      } catch {
-        return oe(ee), null
-      }
-    }
-  },
-  40862: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => le
-    });
-    const le = {
-      "skyblock:forged:astral-astral-astral": {
-        name: "Heart of the Cosmos",
-        lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
-        damageMultiplier: 1.8,
-        cooldownMultiplier: .8,
-        ability: "starfall"
-      },
-      "skyblock:forged:astral-moonstone-sanguine": {
-        name: "Eclipse Edge",
-        lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
-        damageMultiplier: 1.7,
-        cooldownMultiplier: .81,
-        ability: "eclipseField"
-      },
-      "skyblock:forged:astral-diamond-moonstone": {
-        name: "Starcutter",
-        lore: "A blade so sharp the Forge Mother swears it once cut a falling star in two.",
-        damageMultiplier: 1.65,
-        cooldownMultiplier: .83,
-        ability: "starfall"
-      },
-      "skyblock:forged:astral-sanguine-magmasteel": {
-        name: "Triune Flame",
-        lore: "Each of Lord Vulcan's three faces, bound into one burning edge.",
-        damageMultiplier: 1.65,
-        cooldownMultiplier: .83,
-        ability: "magmaWave"
-      },
-      "skyblock:forged:magmasteel-magmasteel-magmasteel": {
-        name: "Vulcan's Bane",
-        lore: "Forged in the heat of his own rift. It remembers the way down.",
-        damageMultiplier: 1.56,
-        cooldownMultiplier: .83,
-        ability: "magmaWave"
-      },
-      "skyblock:forged:magmasteel-astral-sanguine": {
-        name: "Comet's Wake",
-        lore: "It leaves a trail of fire through the air, like something falling from very far up.",
-        damageMultiplier: 1.56,
-        cooldownMultiplier: .83,
-        ability: "starfall"
-      },
-      "skyblock:forged:magmasteel-sanguine-astral": {
-        name: "Vulcan's Ruin",
-        lore: "The Forge Mother made only one, then sat down for a long while.",
-        damageMultiplier: 1.6,
-        cooldownMultiplier: .83,
-        ability: "warcry"
-      },
-      "skyblock:forged:magmasteel-iron-stone": {
-        name: "Forgehand",
-        lore: "A smith's sword: plain to look at, and it hits like a hammer.",
-        damageMultiplier: 1.4,
-        cooldownMultiplier: .9,
-        ability: "quake"
-      },
-      "skyblock:forged:sanguine-sanguine-sanguine": {
-        name: "Crimson Covenant",
-        lore: "It drinks, and so do you.",
-        damageMultiplier: 1.53,
-        cooldownMultiplier: .83,
-        ability: "bloodPact"
-      },
-      "skyblock:forged:sanguine-astral-moonstone": {
-        name: "Nightbloom",
-        lore: "A red flower that only opens after dark.",
-        damageMultiplier: 1.56,
-        cooldownMultiplier: .83,
-        ability: "eclipseField"
-      },
-      "skyblock:forged:sanguine-iron-wood": {
-        name: "Butcher's Oath",
-        lore: "Heavy, honest and always hungry.",
-        damageMultiplier: 1.35,
-        cooldownMultiplier: .95,
-        ability: "bloodPact"
-      },
-      "skyblock:forged:moonstone-moonstone-moonstone": {
-        name: "Lunar Requiem",
-        lore: "Swung, it leaves a pale arc that lingers like a second moon.",
-        damageMultiplier: 1.35,
-        cooldownMultiplier: .85,
-        ability: "moonDash"
-      },
-      "skyblock:forged:moonstone-astral-moonstone": {
-        name: "Silver Tide",
-        lore: "Pulled by the same moon that pulls the sea.",
-        damageMultiplier: 1.4,
-        cooldownMultiplier: .84,
-        ability: "moonDash"
-      },
-      "skyblock:forged:diamond-diamond-diamond": {
-        name: "Prism Fang",
-        lore: "Every facet catches a different light, and every strike finds a different weakness.",
-        damageMultiplier: 1.29,
-        cooldownMultiplier: .88,
-        ability: "gildedEdge",
-        traits: {
-          crit: 1.8
-        }
-      },
-      "skyblock:forged:diamond-moonstone-gold": {
-        name: "Jeweller's Pride",
-        lore: "Too pretty to fight with. Fight with it anyway.",
-        damageMultiplier: 1.24,
-        cooldownMultiplier: .91,
-        ability: "gildedEdge"
-      },
-      "skyblock:forged:gold-gold-gold": {
-        name: "King's Ransom",
-        lore: "Worth more than the treasure it guards.",
-        damageMultiplier: 1.18,
-        cooldownMultiplier: .91,
-        ability: "gildedEdge",
-        traits: {
-          coins: 2.5
-        }
-      },
-      "skyblock:forged:gold-moonstone-gold": {
-        name: "Midas Moon",
-        lore: "Mobs it fells seem to rattle with coins.",
-        damageMultiplier: 1.18,
-        cooldownMultiplier: .92,
-        ability: "gildedEdge",
-        traits: {
-          coins: 2,
-          bossBane: .6
-        }
-      },
-      "skyblock:forged:iron-iron-iron": {
-        name: "Old Faithful",
-        lore: "It has never let anyone down. It never will.",
-        damageMultiplier: 1.15,
-        cooldownMultiplier: .94,
-        ability: "warcry"
-      },
-      "skyblock:forged:iron-wood-wood": {
-        name: "Militia Blade",
-        lore: "Handed out at the outpost gate when the rift first opened.",
-        damageMultiplier: 1.09,
-        cooldownMultiplier: .97,
-        ability: "warcry"
-      },
-      "skyblock:forged:stone-stone-stone": {
-        name: "Quarryman's Cleaver",
-        lore: "Chipped from one block of stone, handle and all.",
-        damageMultiplier: 1.09,
-        cooldownMultiplier: .97,
-        ability: "quake"
-      },
-      "skyblock:forged:wood-wood-wood": {
-        name: "Lorenzo's Lesson",
-        lore: "Courage matters more than the blade. This one is mostly courage.",
-        damageMultiplier: 1.06,
-        cooldownMultiplier: .97,
-        ability: "warcry"
-      }
+    function ft(tt, pt) {
+      let {
+        unread: ht,
+        pageAccountId: Lt,
+        backup: Rt
+      } = pt;
+      (0, At.logClientLineFromEveryPage)("guest_backup_conflict", {
+        outcome: tt,
+        unread: ht ? "1" : "0",
+        page: Lt,
+        backup: Rt.accountId
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

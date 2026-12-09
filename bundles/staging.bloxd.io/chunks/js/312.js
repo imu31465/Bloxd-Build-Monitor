@@ -1,399 +1,260 @@
 export const id = 312;
-export const ids = [312];
+export const ids = [311, 312];
 export const modules = {
-  45509: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Re,
-      f: () => oe,
-      j: () => re
+  68405: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      RegisterShaderMaterial: () => Lt.d,
+      ShaderMaterial: () => Lt.o,
+      ShaderMaterialCreateFromSnippetAsync: () => Lt.f,
+      ShaderMaterialParse: () => Lt.m,
+      ShaderMaterialParseFromFileAsync: () => Lt.i,
+      ShaderMaterialParseFromSnippetAsync: () => Lt.j
     });
-    var le, Me = je(40951),
-      ae = je(40916);
-    ! function(ee) {
-      ee[ee.CW = 0] = "CW", ee[ee.CCW = 1] = "CCW"
-    }(le || (le = {}));
-    class Re {
-      static Interpolate(ee, Qe, je, le, Me) {
-        if (0 === ee) return 0;
-        const ae = 1 - 3 * le + 3 * Qe,
-          Re = 3 * le - 6 * Qe,
-          ne = 3 * Qe;
-        let Ye = ee;
-        for (let re = 0; re < 5; re++) {
-          const Qe = Ye * Ye;
-          Ye -= (ae * (Qe * Ye) + Re * Qe + ne * Ye - ee) * (1 / (3 * ae * Qe + 2 * Re * Ye + ne)), Ye = Math.min(1, Math.max(0, Ye))
-        }
-        return 3 * Math.pow(1 - Ye, 2) * Ye * je + 3 * (1 - Ye) * Math.pow(Ye, 2) * Me + Math.pow(Ye, 3)
+    var Lt = ht(45312);
+    (0, Lt.d)()
+  },
+  41955: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Rt
+    });
+    var Lt = ht(41957);
+    class Rt {
+      static GetPlanes(tt) {
+        const pt = [];
+        for (let ht = 0; ht < 6; ht++) pt.push(new Lt.d(0, 0, 0, 0));
+        return Rt.GetPlanesToRef(tt, pt), pt
       }
-    }
-    class ne {
-      constructor(ee) {
-        this._radians = ee, this._radians < 0 && (this._radians += 2 * Math.PI)
+      static GetNearPlaneToRef(tt, pt) {
+        const ht = tt.m;
+        pt.normal.x = ht[3] + ht[2], pt.normal.y = ht[7] + ht[6], pt.normal.z = ht[11] + ht[10], pt.d = ht[15] + ht[14], pt.normalize()
       }
-      degrees() {
-        return 180 * this._radians / Math.PI
+      static GetFarPlaneToRef(tt, pt) {
+        const ht = tt.m;
+        pt.normal.x = ht[3] - ht[2], pt.normal.y = ht[7] - ht[6], pt.normal.z = ht[11] - ht[10], pt.d = ht[15] - ht[14], pt.normalize()
       }
-      radians() {
-        return this._radians
+      static GetLeftPlaneToRef(tt, pt) {
+        const ht = tt.m;
+        pt.normal.x = ht[3] + ht[0], pt.normal.y = ht[7] + ht[4], pt.normal.z = ht[11] + ht[8], pt.d = ht[15] + ht[12], pt.normalize()
       }
-      static BetweenTwoPoints(ee, Qe) {
-        const je = Qe.subtract(ee),
-          le = Math.atan2(je.y, je.x);
-        return new ne(le)
+      static GetRightPlaneToRef(tt, pt) {
+        const ht = tt.m;
+        pt.normal.x = ht[3] - ht[0], pt.normal.y = ht[7] - ht[4], pt.normal.z = ht[11] - ht[8], pt.d = ht[15] - ht[12], pt.normalize()
       }
-      static BetweenTwoVectors(ee, Qe) {
-        let je = ee.lengthSquared() * Qe.lengthSquared();
-        if (0 === je) return new ne(Math.PI / 2);
-        je = Math.sqrt(je);
-        let le = ee.dot(Qe) / je;
-        le = (0, Me.Clamp)(le, -1, 1);
-        const ae = Math.acos(le);
-        return new ne(ae)
+      static GetTopPlaneToRef(tt, pt) {
+        const ht = tt.m;
+        pt.normal.x = ht[3] - ht[1], pt.normal.y = ht[7] - ht[5], pt.normal.z = ht[11] - ht[9], pt.d = ht[15] - ht[13], pt.normalize()
       }
-      static FromRadians(ee) {
-        return new ne(ee)
+      static GetBottomPlaneToRef(tt, pt) {
+        const ht = tt.m;
+        pt.normal.x = ht[3] + ht[1], pt.normal.y = ht[7] + ht[5], pt.normal.z = ht[11] + ht[9], pt.d = ht[15] + ht[13], pt.normalize()
       }
-      static FromDegrees(ee) {
-        return new ne(ee * Math.PI / 180)
+      static GetPlanesToRef(tt, pt) {
+        Rt.GetNearPlaneToRef(tt, pt[0]), Rt.GetFarPlaneToRef(tt, pt[1]), Rt.GetLeftPlaneToRef(tt, pt[2]), Rt.GetRightPlaneToRef(tt, pt[3]), Rt.GetTopPlaneToRef(tt, pt[4]), Rt.GetBottomPlaneToRef(tt, pt[5])
       }
-    }
-    class Ye {
-      constructor(ee, Qe, je) {
-        this.startPoint = ee, this.midPoint = Qe, this.endPoint = je;
-        const le = Math.pow(Qe.x, 2) + Math.pow(Qe.y, 2),
-          Me = (Math.pow(ee.x, 2) + Math.pow(ee.y, 2) - le) / 2,
-          Re = (le - Math.pow(je.x, 2) - Math.pow(je.y, 2)) / 2,
-          Ye = (ee.x - Qe.x) * (Qe.y - je.y) - (Qe.x - je.x) * (ee.y - Qe.y);
-        this.centerPoint = new ae.o((Me * (Qe.y - je.y) - Re * (ee.y - Qe.y)) / Ye, ((ee.x - Qe.x) * Re - (Qe.x - je.x) * Me) / Ye), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = ne.BetweenTwoPoints(this.centerPoint, this.startPoint);
-        const re = this.startAngle.degrees();
-        let oe = ne.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
-          Ke = ne.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
-        oe - re > 180 && (oe -= 360), oe - re < -180 && (oe += 360), Ke - oe > 180 && (Ke -= 360), Ke - oe < -180 && (Ke += 360), this.orientation = oe - re < 0 ? 0 : 1, this.angle = ne.FromDegrees(0 === this.orientation ? re - Ke : Ke - re)
-      }
-    }
-    class re {
-      constructor(ee, Qe) {
-        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new ae.o(ee, Qe))
-      }
-      addLineTo(ee, Qe) {
-        if (this.closed) return this;
-        const je = new ae.o(ee, Qe),
-          le = this._points[this._points.length - 1];
-        return this._points.push(je), this._length += je.subtract(le).length(), this
-      }
-      addArcTo(ee, Qe, je, le) {
-        let Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
-        if (this.closed) return this;
-        const Re = this._points[this._points.length - 1],
-          ne = new ae.o(ee, Qe),
-          re = new ae.o(je, le),
-          oe = new Ye(Re, ne, re);
-        let Ke = oe.angle.radians() / Me;
-        0 === oe.orientation && (Ke *= -1);
-        let ie = oe.startAngle.radians() + Ke;
-        for (let ae = 0; ae < Me; ae++) {
-          const ee = Math.cos(ie) * oe.radius + oe.centerPoint.x,
-            Qe = Math.sin(ie) * oe.radius + oe.centerPoint.y;
-          this.addLineTo(ee, Qe), ie += Ke
-        }
-        return this
-      }
-      addQuadraticCurveTo(ee, Qe, je, le) {
-        let Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
-        if (this.closed) return this;
-        const ae = (ee, Qe, je, le) => (1 - ee) * (1 - ee) * Qe + 2 * ee * (1 - ee) * je + ee * ee * le,
-          Re = this._points[this._points.length - 1];
-        for (let ne = 0; ne <= Me; ne++) {
-          const Ye = ne / Me,
-            re = ae(Ye, Re.x, ee, je),
-            oe = ae(Ye, Re.y, Qe, le);
-          this.addLineTo(re, oe)
-        }
-        return this
-      }
-      addBezierCurveTo(ee, Qe, je, le, Me, ae) {
-        let Re = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
-        if (this.closed) return this;
-        const ne = (ee, Qe, je, le, Me) => (1 - ee) * (1 - ee) * (1 - ee) * Qe + 3 * ee * (1 - ee) * (1 - ee) * je + 3 * ee * ee * (1 - ee) * le + ee * ee * ee * Me,
-          Ye = this._points[this._points.length - 1];
-        for (let re = 0; re <= Re; re++) {
-          const oe = re / Re,
-            Ke = ne(oe, Ye.x, ee, je, Me),
-            ie = ne(oe, Ye.y, Qe, le, ae);
-          this.addLineTo(Ke, ie)
-        }
-        return this
-      }
-      isPointInside(ee) {
-        let Qe = !1;
-        const je = this._points.length;
-        for (let le = je - 1, Me = 0; Me < je; le = Me++) {
-          let je = this._points[le],
-            ae = this._points[Me],
-            Re = ae.x - je.x,
-            ne = ae.y - je.y;
-          if (Math.abs(ne) > Number.EPSILON) {
-            if (ne < 0 && (je = this._points[Me], Re = -Re, ae = this._points[le], ne = -ne), ee.y < je.y || ee.y > ae.y) continue;
-            if (ee.y === je.y && ee.x === je.x) return !0;
-            {
-              const le = ne * (ee.x - je.x) - Re * (ee.y - je.y);
-              if (0 === le) return !0;
-              if (le < 0) continue;
-              Qe = !Qe
-            }
-          } else {
-            if (ee.y !== je.y) continue;
-            if (ae.x <= ee.x && ee.x <= je.x || je.x <= ee.x && ee.x <= ae.x) return !0
-          }
-        }
-        return Qe
-      }
-      close() {
-        return this.closed = !0, this
-      }
-      length() {
-        let ee = this._length;
-        if (this.closed) {
-          const Qe = this._points[this._points.length - 1];
-          ee += this._points[0].subtract(Qe).length()
-        }
-        return ee
-      }
-      area() {
-        const ee = this._points.length;
-        let Qe = 0;
-        for (let je = ee - 1, le = 0; le < ee; je = le++) Qe += this._points[je].x * this._points[le].y - this._points[le].x * this._points[je].y;
-        return .5 * Qe
-      }
-      getPoints() {
-        return this._points
-      }
-      getPointAtLengthPosition(ee) {
-        if (ee < 0 || ee > 1) return ae.o.Zero();
-        const Qe = ee * this.length();
-        let je = 0;
-        for (let le = 0; le < this._points.length; le++) {
-          const ee = (le + 1) % this._points.length,
-            Me = this._points[le],
-            Re = this._points[ee].subtract(Me),
-            ne = Re.length() + je;
-          if (Qe >= je && Qe <= ne) {
-            const ee = Re.normalize(),
-              le = Qe - je;
-            return new ae.o(Me.x + ee.x * le, Me.y + ee.y * le)
-          }
-          je = ne
-        }
-        return ae.o.Zero()
-      }
-      static StartingAt(ee, Qe) {
-        return new re(ee, Qe)
-      }
-    }
-    class oe {
-      static CreateQuadraticBezier(ee, Qe, je, le) {
-        le = le > 2 ? le : 3;
-        const Me = [],
-          Re = (ee, Qe, je, le) => (1 - ee) * (1 - ee) * Qe + 2 * ee * (1 - ee) * je + ee * ee * le;
-        for (let ne = 0; ne <= le; ne++) Me.push(new ae.q(Re(ne / le, ee.x, Qe.x, je.x), Re(ne / le, ee.y, Qe.y, je.y), Re(ne / le, ee.z, Qe.z, je.z)));
-        return new oe(Me)
-      }
-      static CreateCubicBezier(ee, Qe, je, le, Me) {
-        Me = Me > 3 ? Me : 4;
-        const Re = [],
-          ne = (ee, Qe, je, le, Me) => (1 - ee) * (1 - ee) * (1 - ee) * Qe + 3 * ee * (1 - ee) * (1 - ee) * je + 3 * ee * ee * (1 - ee) * le + ee * ee * ee * Me;
-        for (let Ye = 0; Ye <= Me; Ye++) Re.push(new ae.q(ne(Ye / Me, ee.x, Qe.x, je.x, le.x), ne(Ye / Me, ee.y, Qe.y, je.y, le.y), ne(Ye / Me, ee.z, Qe.z, je.z, le.z)));
-        return new oe(Re)
-      }
-      static CreateHermiteSpline(ee, Qe, je, le, Me) {
-        const Re = [],
-          ne = 1 / Me;
-        for (let Ye = 0; Ye <= Me; Ye++) Re.push(ae.q.Hermite(ee, Qe, je, le, Ye * ne));
-        return new oe(Re)
-      }
-      static CreateCatmullRomSpline(ee, Qe, je) {
-        const le = [],
-          Me = 1 / Qe;
-        let Re = 0;
-        if (je) {
-          const je = ee.length;
-          for (let ne = 0; ne < je; ne++) {
-            Re = 0;
-            for (let Ye = 0; Ye < Qe; Ye++) le.push(ae.q.CatmullRom(ee[ne % je], ee[(ne + 1) % je], ee[(ne + 2) % je], ee[(ne + 3) % je], Re)), Re += Me
-          }
-          le.push(le[0])
-        } else {
-          const je = [];
-          je.push(ee[0].clone()), je.push(...ee), je.push(ee[ee.length - 1].clone());
-          let ne = 0;
-          for (; ne < je.length - 3; ne++) {
-            Re = 0;
-            for (let ee = 0; ee < Qe; ee++) le.push(ae.q.CatmullRom(je[ne], je[ne + 1], je[ne + 2], je[ne + 3], Re)), Re += Me
-          }
-          ne--, le.push(ae.q.CatmullRom(je[ne], je[ne + 1], je[ne + 2], je[ne + 3], Re))
-        }
-        return new oe(le)
-      }
-      static ArcThru3Points(ee, Qe, je) {
-        let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
-          Me = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          Re = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const ne = [],
-          Ye = Qe.subtract(ee),
-          re = je.subtract(Qe),
-          Ke = ee.subtract(je),
-          ie = ae.q.Cross(Ye, re),
-          Ae = ie.length();
-        if (Ae < Math.pow(10, -8)) return new oe(ne);
-        const we = Ye.lengthSquared(),
-          fe = re.lengthSquared(),
-          Ne = Ke.lengthSquared(),
-          Pe = ie.lengthSquared(),
-          me = .5 * Ye.length() * re.length() * Ke.length() / Ae,
-          pe = -.5 * fe * ae.q.Dot(Ye, Ke) / Pe,
-          ce = -.5 * Ne * ae.q.Dot(Ye, re) / Pe,
-          ve = -.5 * we * ae.q.Dot(re, Ke) / Pe,
-          Se = ee.scale(pe).add(Qe.scale(ce)).add(je.scale(ve)),
-          he = ee.subtract(Se).normalize(),
-          Ge = ae.q.Cross(ie, he).normalize();
-        if (Re) {
-          const Qe = 2 * Math.PI / le;
-          for (let ee = 0; ee <= 2 * Math.PI; ee += Qe) ne.push(Se.add(he.scale(me * Math.cos(ee)).add(Ge.scale(me * Math.sin(ee)))));
-          ne.push(ee)
-        } else {
-          const Qe = 1 / le;
-          let ae, Re = 0;
-          do {
-            ae = Se.add(he.scale(me * Math.cos(Re)).add(Ge.scale(me * Math.sin(Re)))), ne.push(ae), Re += Qe
-          } while (!ae.equalsWithEpsilon(je, me * Qe * 1.1));
-          ne.push(je), Me && ne.push(ee)
-        }
-        return new oe(ne)
-      }
-      constructor(ee) {
-        this._length = 0, this._points = ee, this._length = this._computeLength(ee)
-      }
-      getPoints() {
-        return this._points
-      }
-      length() {
-        return this._length
-      }
-      continue (ee) {
-        const Qe = this._points[this._points.length - 1],
-          je = this._points.slice(),
-          le = ee.getPoints();
-        for (let Me = 1; Me < le.length; Me++) je.push(le[Me].subtract(le[0]).add(Qe));
-        return new oe(je)
-      }
-      _computeLength(ee) {
-        let Qe = 0;
-        for (let je = 1; je < ee.length; je++) Qe += ee[je].subtract(ee[je - 1]).length();
-        return Qe
+      static IsPointInFrustum(tt, pt) {
+        for (let ht = 0; ht < 6; ht++)
+          if (pt[ht].dotCoordinate(tt) < 0) return !1;
+        return !0
       }
     }
   },
-  42664: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ae
+  41957: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Rt
     });
-    var le = je(42668);
-    const Me = (ee, Qe, je) => ee ? ee.getClassName && "Mesh" === ee.getClassName() ? null : !ee.getClassName || "SubMesh" !== ee.getClassName() && "PhysicsBody" !== ee.getClassName() ? ee.clone ? ee.clone() : Array.isArray(ee) ? ee.slice() : je && "object" === typeof ee ? {
-      ...ee
-    } : null : ee.clone(Qe) : null;
-    class ae {
-      static DeepCopy(ee, Qe, je, ae) {
-        let Re = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const ne = function(ee) {
-          const Qe = [];
+    var Lt = ht(41225);
+    class Rt {
+      constructor(tt, pt, ht, Rt) {
+        this.normal = new Lt.s(tt, pt, ht), this.d = Rt
+      }
+      bUt() {
+        return [this.normal.x, this.normal.y, this.normal.z, this.d]
+      }
+      clone() {
+        return new Rt(this.normal.x, this.normal.y, this.normal.z, this.d)
+      }
+      getClassName() {
+        return "Plane"
+      }
+      getHashCode() {
+        let tt = this.normal.getHashCode();
+        return tt = 397 * tt ^ this.d, tt
+      }
+      normalize() {
+        const tt = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let pt = 0;
+        return 0 !== tt && (pt = 1 / tt), this.normal.x *= pt, this.normal.y *= pt, this.normal.z *= pt, this.d *= pt, this
+      }
+      transform(tt) {
+        const pt = Rt._TmpMatrix;
+        tt.invertToRef(pt);
+        const ht = pt.m,
+          Lt = this.normal.x,
+          At = this.normal.y,
+          bt = this.normal.z,
+          Ut = this.d,
+          Gt = Lt * ht[0] + At * ht[1] + bt * ht[2] + Ut * ht[3],
+          et = Lt * ht[4] + At * ht[5] + bt * ht[6] + Ut * ht[7],
+          kt = Lt * ht[8] + At * ht[9] + bt * ht[10] + Ut * ht[11],
+          mt = Lt * ht[12] + At * ht[13] + bt * ht[14] + Ut * ht[15];
+        return new Rt(Gt, et, kt, mt)
+      }
+      dotCoordinate(tt) {
+        return this.normal.x * tt.x + this.normal.y * tt.y + this.normal.z * tt.z + this.d
+      }
+      copyFromPoints(tt, pt, ht) {
+        const Lt = pt.x - tt.x,
+          Rt = pt.y - tt.y,
+          At = pt.z - tt.z,
+          bt = ht.x - tt.x,
+          Ut = ht.y - tt.y,
+          Gt = ht.z - tt.z,
+          et = Rt * Gt - At * Ut,
+          kt = At * bt - Lt * Gt,
+          mt = Lt * Ut - Rt * bt,
+          Tt = Math.sqrt(et * et + kt * kt + mt * mt);
+        let Ot;
+        return Ot = 0 !== Tt ? 1 / Tt : 0, this.normal.x = et * Ot, this.normal.y = kt * Ot, this.normal.z = mt * Ot, this.d = -(this.normal.x * tt.x + this.normal.y * tt.y + this.normal.z * tt.z), this
+      }
+      isFrontFacingTo(tt, pt) {
+        return Lt.s.Dot(this.normal, tt) <= pt
+      }
+      signedDistanceTo(tt) {
+        return Lt.s.Dot(tt, this.normal) + this.d
+      }
+      static FromArray(tt) {
+        return new Rt(tt[0], tt[1], tt[2], tt[3])
+      }
+      static FromPoints(tt, pt, ht) {
+        const Lt = new Rt(0, 0, 0, 0);
+        return Lt.copyFromPoints(tt, pt, ht), Lt
+      }
+      static FromPositionAndNormal(tt, pt) {
+        const ht = new Rt(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(tt, pt, ht)
+      }
+      static FromPositionAndNormalToRef(tt, pt, ht) {
+        return ht.normal.Jw(pt), ht.normal.normalize(), ht.d = -tt.dot(ht.normal), ht
+      }
+      static SignedDistanceToPlaneFromPositionAndNormal(tt, pt, ht) {
+        const Rt = -(pt.x * tt.x + pt.y * tt.y + pt.z * tt.z);
+        return Lt.s.Dot(ht, pt) + Rt
+      }
+    }
+    Rt._TmpMatrix = Lt.c.Identity()
+  },
+  42956: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At
+    });
+    var Lt = ht(42964);
+    const Rt = (tt, pt, ht) => tt ? tt.getClassName && "Mesh" === tt.getClassName() ? null : !tt.getClassName || "SubMesh" !== tt.getClassName() && "PhysicsBody" !== tt.getClassName() ? tt.clone ? tt.clone() : Array.isArray(tt) ? tt.slice() : ht && "object" === typeof tt ? {
+      ...tt
+    } : null : tt.clone(pt) : null;
+    class At {
+      static DeepCopy(tt, pt, ht, At) {
+        let bt = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Ut = function(tt) {
+          const pt = [];
           do {
-            const je = Object.getOwnPropertyNames(ee);
-            for (const ee of je) - 1 === Qe.indexOf(ee) && Qe.push(ee)
-          } while (ee = Object.getPrototypeOf(ee));
-          return Qe
-        }(ee);
-        for (const re of ne) {
-          if ("_" === re[0] && (!ae || -1 === ae.indexOf(re))) continue;
-          if (re.endsWith("Observable")) continue;
-          if (je && -1 !== je.indexOf(re)) continue;
-          const ne = ee[re],
-            oe = typeof ne;
-          if ("function" !== oe) try {
-            if ("object" === oe)
-              if (ne instanceof Uint8Array) Qe[re] = Uint8Array.from(ne);
-              else if (ne instanceof Array) {
-              if (Qe[re] = [], ne.length > 0)
-                if ("object" == typeof ne[0])
-                  for (let ee = 0; ee < ne.length; ee++) {
-                    const je = Me(ne[ee], Qe, Re); - 1 === Qe[re].indexOf(je) && Qe[re].push(je)
-                  } else Qe[re] = ne.slice(0)
-            } else Qe[re] = Me(ne, Qe, Re);
-            else Qe[re] = ne
-          } catch (Ye) {
-            le.d.Warn(Ye.message)
+            const ht = Object.getOwnPropertyNames(tt);
+            for (const tt of ht) - 1 === pt.indexOf(tt) && pt.push(tt)
+          } while (tt = Object.getPrototypeOf(tt));
+          return pt
+        }(tt);
+        for (const et of Ut) {
+          if ("_" === et[0] && (!At || -1 === At.indexOf(et))) continue;
+          if (et.endsWith("Observable")) continue;
+          if (ht && -1 !== ht.indexOf(et)) continue;
+          const Ut = tt[et],
+            kt = typeof Ut;
+          if ("function" !== kt) try {
+            if ("object" === kt)
+              if (Ut instanceof Uint8Array) pt[et] = Uint8Array.from(Ut);
+              else if (Ut instanceof Array) {
+              if (pt[et] = [], Ut.length > 0)
+                if ("object" == typeof Ut[0])
+                  for (let tt = 0; tt < Ut.length; tt++) {
+                    const ht = Rt(Ut[tt], pt, bt); - 1 === pt[et].indexOf(ht) && pt[et].push(ht)
+                  } else pt[et] = Ut.slice(0)
+            } else pt[et] = Rt(Ut, pt, bt);
+            else pt[et] = Ut
+          } catch (Gt) {
+            Lt.c.Warn(Gt.message)
           }
         }
       }
     }
   },
-  42668: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => le
+  42119: (tt, pt, ht) => {
+    function Lt() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (tt => {
+        const pt = 16 * Math.random() | 0;
+        return ("x" === tt ? pt : 3 & pt | 8).toString(16)
+      }))
+    }
+    ht.d(pt, {
+      e: () => Lt
+    })
+  },
+  42964: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Lt
     });
-    class le {
-      static _CheckLimit(ee, Qe) {
-        let je = le._LogLimitOutputs[ee];
-        return je ? je.current++ : (je = {
-          limit: Qe,
+    class Lt {
+      static _CheckLimit(tt, pt) {
+        let ht = Lt._LogLimitOutputs[tt];
+        return ht ? ht.current++ : (ht = {
+          limit: pt,
           current: 1
-        }, le._LogLimitOutputs[ee] = je), je.current <= je.limit
+        }, Lt._LogLimitOutputs[tt] = ht), ht.current <= ht.limit
       }
-      static _GenerateLimitMessage(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const je = le._LogLimitOutputs[ee];
-        if (!je || !le.MessageLimitReached) return;
-        const Me = this._Levels[Qe];
-        je.current === je.limit && le[Me.name](le.MessageLimitReached.replace(/%LIMIT%/g, "" + je.limit).replace(/%TYPE%/g, Me.name ?? ""))
+      static _GenerateLimitMessage(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const ht = Lt._LogLimitOutputs[tt];
+        if (!ht || !Lt.MessageLimitReached) return;
+        const Rt = this._Levels[pt];
+        ht.current === ht.limit && Lt[Rt.name](Lt.MessageLimitReached.replace(/%LIMIT%/g, "" + ht.limit).replace(/%TYPE%/g, Rt.name ?? ""))
       }
-      static _AddLogEntry(ee) {
-        le._LogCache = ee + le._LogCache, le.OnNewCacheEntry && le.OnNewCacheEntry(ee)
+      static _AddLogEntry(tt) {
+        Lt._LogCache = tt + Lt._LogCache, Lt.OnNewCacheEntry && Lt.OnNewCacheEntry(tt)
       }
-      static _FormatMessage(ee) {
-        const Qe = ee => ee < 10 ? "0" + ee : "" + ee,
-          je = new Date;
-        return "[" + Qe(je.getHours()) + ":" + Qe(je.getMinutes()) + ":" + Qe(je.getSeconds()) + "]: " + ee
+      static _FormatMessage(tt) {
+        const pt = tt => tt < 10 ? "0" + tt : "" + tt,
+          ht = new Date;
+        return "[" + pt(ht.getHours()) + ":" + pt(ht.getMinutes()) + ":" + pt(ht.getSeconds()) + "]: " + tt
       }
-      static _LogDisabled(ee, Qe) {}
+      static _LogDisabled(tt, pt) {}
       static _LogEnabled() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Qe = arguments.length > 1 ? arguments[1] : void 0,
-          je = arguments.length > 2 ? arguments[2] : void 0;
-        const Me = Array.isArray(Qe) ? Qe[0] : Qe;
-        if (void 0 !== je && !le._CheckLimit(Me, je)) return;
-        const ae = le._FormatMessage(Me),
-          Re = this._Levels[ee],
-          ne = Array.isArray(Qe) ? Qe.slice(1) : [];
-        Re.logFunc && Re.logFunc("BJS - " + ae, ...ne);
-        const Ye = `<div style='color:${Re.color}'>${ae}</div><br>`;
-        le._AddLogEntry(Ye), le._GenerateLimitMessage(Me, ee)
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          pt = arguments.length > 1 ? arguments[1] : void 0,
+          ht = arguments.length > 2 ? arguments[2] : void 0;
+        const Rt = Array.isArray(pt) ? pt[0] : pt;
+        if (void 0 !== ht && !Lt._CheckLimit(Rt, ht)) return;
+        const At = Lt._FormatMessage(Rt),
+          bt = this._Levels[tt],
+          Ut = Array.isArray(pt) ? pt.slice(1) : [];
+        bt.logFunc && bt.logFunc("BJS - " + At, ...Ut);
+        const Gt = `<div style='color:${bt.color}'>${At}</div><br>`;
+        Lt._AddLogEntry(Gt), Lt._GenerateLimitMessage(Rt, tt)
       }
       static get LogCache() {
-        return le._LogCache
+        return Lt._LogCache
       }
       static ClearLogCache() {
-        le._LogCache = "", le._LogLimitOutputs = {}, le.errorsCount = 0
+        Lt._LogCache = "", Lt._LogLimitOutputs = {}, Lt.errorsCount = 0
       }
-      static set LogLevels(ee) {
-        le.Log = le._LogDisabled, le.Warn = le._LogDisabled, le.Error = le._LogDisabled;
-        const Qe = [le.MessageLogLevel, le.WarningLogLevel, le.ErrorLogLevel];
-        for (const je of Qe)
-          if ((ee & je) === je) {
-            const ee = this._Levels[je];
-            le[ee.name] = le._LogEnabled.bind(le, je)
+      static set LogLevels(tt) {
+        Lt.Log = Lt._LogDisabled, Lt.Warn = Lt._LogDisabled, Lt.Error = Lt._LogDisabled;
+        const pt = [Lt.MessageLogLevel, Lt.WarningLogLevel, Lt.ErrorLogLevel];
+        for (const ht of pt)
+          if ((tt & ht) === ht) {
+            const tt = this._Levels[ht];
+            Lt[tt.name] = Lt._LogEnabled.bind(Lt, ht)
           }
       }
     }
-    le.NoneLogLevel = 0, le.MessageLogLevel = 1, le.WarningLogLevel = 2, le.ErrorLogLevel = 4, le.AllLogLevel = 7, le.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", le._LogCache = "", le._LogLimitOutputs = {}, le._Levels = [{}, {
+    Lt.NoneLogLevel = 0, Lt.MessageLogLevel = 1, Lt.WarningLogLevel = 2, Lt.ErrorLogLevel = 4, Lt.AllLogLevel = 7, Lt.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Lt._LogCache = "", Lt._LogLimitOutputs = {}, Lt._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -405,8 +266,8 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], le.errorsCount = 0, le.Log = le._LogEnabled.bind(le, le.MessageLogLevel), le.Warn = le._LogEnabled.bind(le, le.WarningLogLevel), le.Error = le._LogEnabled.bind(le, le.ErrorLogLevel)
+    }], Lt.errorsCount = 0, Lt.Log = Lt._LogEnabled.bind(Lt, Lt.MessageLogLevel), Lt.Warn = Lt._LogEnabled.bind(Lt, Lt.WarningLogLevel), Lt.Error = Lt._LogEnabled.bind(Lt, Lt.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

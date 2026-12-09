@@ -1,290 +1,290 @@
 export const id = 187;
 export const ids = [187];
 export const modules = {
-  40440: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Ne,
-      e: () => me,
-      f: () => Ae,
-      h: () => ce,
-      i: () => ie,
-      j: () => pe,
-      l: () => Pe
+  40774: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Kt,
+      i: () => qt,
+      j: () => Ot,
+      k: () => It,
+      l: () => Tt,
+      m: () => ot,
+      q: () => it
     });
-    var le = je(37090),
-      Me = je(3916),
-      ae = je(3923),
-      Re = je(11034),
-      ne = je(1765),
-      Ye = je(39934),
-      re = je(69),
-      oe = je(89),
-      Ke = je(1515);
+    var Lt = ht(37430),
+      Rt = ht(3981),
+      At = ht(3986),
+      bt = ht(11320),
+      Ut = ht(1760),
+      Gt = ht(40267),
+      et = ht(64),
+      kt = ht(77),
+      mt = ht(1504);
 
-    function ie() {
-      var ee;
-      return (0, ne.f)(Me.g, (0, Me.D)()), (0, Ke.jsx)(Ke.Fragment, {
-        children: null === (ee = (0, Me.D)()) || void 0 === ee ? void 0 : ee.content
+    function Tt() {
+      var tt;
+      return (0, Ut.i)(Rt.e, (0, Rt.v)()), (0, mt.jsx)(mt.Fragment, {
+        children: null === (tt = (0, Rt.v)()) || void 0 === tt ? void 0 : tt.content
       })
     }
 
-    function Ae(ee) {
-      var Qe;
+    function Ot(tt) {
+      var pt;
       let {
-        show: je
-      } = ee;
-      (0, ne.f)(Me.g, (0, Me.D)());
-      const Ye = null === (Qe = (0, Me.D)()) || void 0 === Qe ? void 0 : Qe.menu;
-      return (0, re.useEffect)((() => {
-        var ee;
-        je || (null === Ye || void 0 === Ye || null === (ee = Ye.onClose) || void 0 === ee || ee.call(Ye), (0, ae.p)())
-      }), [je, Ye]), (0, re.useEffect)((() => je ? (0, Re.f)(ae.y, ae.f) : void 0), [je]), (0, Ke.jsx)(le.e, {
-        showing: je,
+        show: ht
+      } = tt;
+      (0, Ut.i)(Rt.e, (0, Rt.v)());
+      const Gt = null === (pt = (0, Rt.v)()) || void 0 === pt ? void 0 : pt.menu;
+      return (0, et.useEffect)((() => {
+        var tt;
+        ht || (null === Gt || void 0 === Gt || null === (tt = Gt.onClose) || void 0 === tt || tt.call(Gt), (0, At.r)())
+      }), [ht, Gt]), (0, et.useEffect)((() => ht ? (0, bt.d)(At.B, At.g) : void 0), [ht]), (0, mt.jsx)(Lt.c, {
+        showing: ht,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Ye || void 0 === Ye ? void 0 : Ye.content
+        children: null === Gt || void 0 === Gt ? void 0 : Gt.content
       })
     }
-    const we = new Map;
+    const rt = new Map;
 
-    function fe(ee) {
-      let Qe = we.get(ee);
-      return Qe || (Qe = new Ye.d, we.set(ee, Qe)), Qe
+    function ft(tt) {
+      let pt = rt.get(tt);
+      return pt || (pt = new Gt.d, rt.set(tt, pt)), pt
     }
 
-    function Ne(ee) {
+    function Kt(tt) {
       let {
-        placement: Qe = "bottom"
-      } = ee;
-      const je = (0, re.useRef)(null);
-      return (0, re.useLayoutEffect)((() => fe(Qe).claim(je.current)), [Qe]), (0, Ke.jsx)("div", {
-        ref: je,
-        id: `clientGameHud-${Qe}`,
+        placement: pt = "bottom"
+      } = tt;
+      const ht = (0, et.useRef)(null);
+      return (0, et.useLayoutEffect)((() => ft(pt).claim(ht.current)), [pt]), (0, mt.jsx)("div", {
+        ref: ht,
+        id: `clientGameHud-${pt}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Pe(ee) {
-      return (0, Ye.h)(fe(ee))
+    function it(tt) {
+      return (0, Gt.h)(ft(tt))
     }
 
-    function me(ee) {
+    function qt(tt) {
       let {
-        children: Qe,
-        placement: je = "bottom"
-      } = ee;
-      const le = Pe(je);
-      return le ? (0, oe.createPortal)(Qe, le) : null
+        children: pt,
+        placement: ht = "bottom"
+      } = tt;
+      const Lt = it(ht);
+      return Lt ? (0, kt.createPortal)(pt, Lt) : null
     }
-    const pe = new Ye.d;
+    const ot = new Gt.d;
 
-    function ce() {
-      const ee = (0, Ye.h)(pe);
-      return (0, Ke.jsx)("div", {
+    function It() {
+      const tt = (0, Gt.h)(ot);
+      return (0, mt.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === ee ? void 0 : {
-          "--top-hud-floor": `${ee}px`
+        style: null === tt ? void 0 : {
+          "--top-hud-floor": `${tt}px`
         },
-        children: (0, Ke.jsx)(Ne, {
+        children: (0, mt.jsx)(Kt, {
           placement: "topCentre"
         })
       })
     }
   },
-  37090: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => ae
+  37430: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => At
     });
-    var le = je(6156),
-      Me = je(6160);
+    var Lt = ht(6443),
+      Rt = ht(6450);
 
-    function ae(ee) {
+    function At(tt) {
       let {
-        children: Qe,
-        showing: je,
-        globallyUniqueKey: ae,
-        alwaysMountChildren: Re = !1,
-        doGameplayStartStopOnShow: ne = !0,
-        keepsMovement: Ye = !1
-      } = ee;
-      return (0, Me.b)(!0, je, ae, Ye), (0, le.d)(ne, je), je || Re ? Qe : null
+        children: pt,
+        showing: ht,
+        globallyUniqueKey: At,
+        alwaysMountChildren: bt = !1,
+        doGameplayStartStopOnShow: Ut = !0,
+        keepsMovement: Gt = !1
+      } = tt;
+      return (0, Rt.b)(!0, ht, At, Gt), (0, Lt.d)(Ut, ht), ht || bt ? pt : null
     }
   },
-  11034: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => ae,
-      f: () => Me
+  11320: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At,
+      d: () => Rt
     });
-    let le = null;
-    const Me = function(ee) {
-        const Qe = {
-          cycle: ee,
+    let Lt = null;
+    const Rt = function(tt) {
+        const pt = {
+          cycle: tt,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return le = Qe, () => {
-          le === Qe && (le = null)
+        return Lt = pt, () => {
+          Lt === pt && (Lt = null)
         }
       },
-      ae = () => {
-        var ee;
-        return null !== (ee = le) && void 0 !== ee && ee.canCycle() ? le.cycle : null
+      At = () => {
+        var tt;
+        return null !== (tt = Lt) && void 0 !== tt && tt.canCycle() ? Lt.cycle : null
       }
   },
-  57558: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      Smp2OnboardingUi: () => fe
+  57923: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      Smp2OnboardingUi: () => ft
     });
-    var le = je(69),
-      Me = je(1315),
-      ae = je.n(Me),
-      Re = je(43410),
-      ne = je(28),
-      Ye = je(40440),
-      re = je(3665),
-      oe = je(2516),
-      Ke = je(4743),
-      ie = je(20),
-      Ae = je(43402),
-      we = je(1515);
+    var Lt = ht(64),
+      Rt = ht(1330),
+      At = ht.n(Rt),
+      bt = ht(43762),
+      Ut = ht(26),
+      Gt = ht(40774),
+      et = ht(3726),
+      kt = ht(2509),
+      mt = ht(4837),
+      Tt = ht(22),
+      Ot = ht(43755),
+      rt = ht(1504);
 
-    function fe(ee) {
+    function ft(tt) {
       let {
-        store: Qe
-      } = ee;
-      const je = function(ee) {
-          const [Qe, je] = (0, le.useState)((() => ee.get()));
-          return (0, le.useEffect)((() => {
-            const Qe = ne.i.subscribe(Ae.d, (ee => {
-              je(ee)
+        store: pt
+      } = tt;
+      const ht = function(tt) {
+          const [pt, ht] = (0, Lt.useState)((() => tt.get()));
+          return (0, Lt.useEffect)((() => {
+            const pt = Ut.m.subscribe(Ot.c, (tt => {
+              ht(tt)
             }));
-            return je(ee.get()), () => {
-              ne.i.unsubscribe(Qe)
+            return ht(tt.get()), () => {
+              Ut.m.unsubscribe(pt)
             }
-          }), [ee]), Qe
-        }(Qe),
-        Me = (0, Ke.b)(),
+          }), [tt]), pt
+        }(pt),
+        Rt = (0, mt.c)(),
         {
-          openInGameMenuName: ae,
-          openEverythingMenuName: Re
-        } = (0, ie.n)(["openInGameMenuName", "openEverythingMenuName"]),
-        fe = !Me && null === ae && null === Re;
-      (0, le.useEffect)((() => {
-        Qe.setShowing(fe)
-      }), [Qe, fe]);
-      const Pe = Boolean(je.path);
-      return (0, le.useEffect)((() => {
-        if (Pe) return (0, re.g)()
-      }), [Pe]), fe ? (0, we.jsxs)(we.Fragment, {
-        children: [je.path && (0, we.jsx)(Ye.e, {
+          openInGameMenuName: At,
+          openEverythingMenuName: bt
+        } = (0, Tt.l)(["openInGameMenuName", "openEverythingMenuName"]),
+        ft = !Rt && null === At && null === bt;
+      (0, Lt.useEffect)((() => {
+        pt.setShowing(ft)
+      }), [pt, ft]);
+      const it = Boolean(ht.path);
+      return (0, Lt.useEffect)((() => {
+        if (it) return (0, et.g)()
+      }), [it]), ft ? (0, rt.jsxs)(rt.Fragment, {
+        children: [ht.path && (0, rt.jsx)(Gt.i, {
           placement: "topRight",
-          children: (0, we.jsx)(Ne, {
-            path: je.path
+          children: (0, rt.jsx)(Kt, {
+            path: ht.path
           })
-        }), je.reward && (0, we.jsxs)("div", {
+        }), ht.reward && (0, rt.jsxs)("div", {
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${Ae.f}ms`
+            "--smp2-reward-show-ms": `${Ot.f}ms`
           },
-          children: [(0, we.jsx)("span", {
+          children: [(0, rt.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, we.jsx)("div", {
+          }), (0, rt.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, we.jsx)(oe.c, {
-              itemName: je.reward.icon,
+            children: (0, rt.jsx)(kt.e, {
+              itemName: ht.reward.icon,
               amount: 1
             })
-          }), (0, we.jsxs)("div", {
+          }), (0, rt.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, we.jsx)("strong", {
-              children: je.reward.title
-            }), (0, we.jsx)("span", {
-              children: je.reward.text
+            children: [(0, rt.jsx)("strong", {
+              children: ht.reward.title
+            }), (0, rt.jsx)("span", {
+              children: ht.reward.text
             })]
           })]
-        }, je.reward.id)]
+        }, ht.reward.id)]
       }) : null
     }
 
-    function Ne(ee) {
+    function Kt(tt) {
       let {
-        path: Qe
-      } = ee;
-      const je = Qe.steps[Qe.step],
-        le = (0, Re.j)(je);
-      return (0, we.jsxs)("div", {
+        path: pt
+      } = tt;
+      const ht = pt.steps[pt.step],
+        Lt = (0, bt.j)(ht);
+      return (0, rt.jsxs)("div", {
         className: "Smp2PathCard",
-        children: [(0, we.jsx)("span", {
+        children: [(0, rt.jsx)("span", {
           className: "Smp2PathTitle",
-          children: Qe.title
-        }), (0, we.jsx)("div", {
+          children: pt.title
+        }), (0, rt.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: Qe.steps.map(((ee, je) => (0, we.jsx)("span", {
-            className: ae()("Smp2PathSegment", {
-              Filled: je < Qe.step,
-              Current: je === Qe.step
+          children: pt.steps.map(((tt, ht) => (0, rt.jsx)("span", {
+            className: At()("Smp2PathSegment", {
+              Filled: ht < pt.step,
+              Current: ht === pt.step
             })
-          }, ee.key)))
-        }), (0, we.jsxs)("div", {
+          }, tt.key)))
+        }), (0, rt.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, we.jsx)("div", {
+          children: [(0, rt.jsx)("div", {
             className: "Smp2PathStepIcon",
-            children: (0, we.jsx)(oe.c, {
-              itemName: je.icon,
+            children: (0, rt.jsx)(kt.e, {
+              itemName: ht.icon,
               amount: 1
             })
-          }), (0, we.jsx)("span", {
+          }), (0, rt.jsx)("span", {
             className: "Smp2PathStepText",
-            children: je.text
-          }), le > 1 && (0, we.jsxs)("span", {
+            children: ht.text
+          }), Lt > 1 && (0, rt.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [Qe.progress, "/", le]
+            children: [pt.progress, "/", Lt]
           })]
-        }, `${Qe.step}`)]
+        }, `${pt.step}`)]
       })
     }
   },
-  39934: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => Me,
-      h: () => ae
+  40267: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Rt,
+      h: () => At
     });
-    var le = je(69);
-    class Me {
+    var Lt = ht(64);
+    class Rt {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(ee) {
-        if (ee !== this.value) {
-          this.value = ee;
-          for (const ee of this.listeners) ee()
+      set(tt) {
+        if (tt !== this.value) {
+          this.value = tt;
+          for (const tt of this.listeners) tt()
         }
       }
-      claim(ee) {
-        return this.set(ee), () => {
-          this.value === ee && this.set(null)
+      claim(tt) {
+        return this.set(tt), () => {
+          this.value === tt && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(ee) {
-        return this.listeners.add(ee), () => {
-          this.listeners.delete(ee)
+      subscribe(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
       }
     }
 
-    function ae(ee) {
-      const [Qe, je] = (0, le.useState)((() => ee.get()));
-      return (0, le.useEffect)((() => (je(ee.get()), ee.subscribe((() => {
-        je(ee.get())
-      })))), [ee]), Qe
+    function At(tt) {
+      const [pt, ht] = (0, Lt.useState)((() => tt.get()));
+      return (0, Lt.useEffect)((() => (ht(tt.get()), tt.subscribe((() => {
+        ht(tt.get())
+      })))), [tt]), pt
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

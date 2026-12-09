@@ -424,6 +424,32 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
   padding: .2rem 1rem
 }
 
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead {
+  align-items: center;
+  display: flex;
+  font-size: max(1.1rem, 12px);
+  gap: .4rem;
+  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead .svg-inline--fa,
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead .svg-inline--fa path:only-of-type,
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead.svg-inline--fa path:only-of-type {
+  stroke: #1a1f2e;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLead:after {
+  color: #cfcfcf;
+  content: "·"
+}
+
 .LobbyStatusContainer .LobbyStatus .LobbyCountdown .LobbyCountdownLabel {
   color: #cfcfcf;
   font-size: max(.85rem, 10px);

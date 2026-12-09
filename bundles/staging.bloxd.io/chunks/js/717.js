@@ -1,70 +1,68 @@
 export const id = 717;
 export const ids = [717];
 export const modules = {
-  68211: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      WorldCodeAiNotEnoughGems: () => ie
-    });
-    var le = je(1315),
-      Me = je.n(le),
-      ae = je(1412),
-      Re = je(4205),
-      ne = je(1768),
-      Ye = je(1645),
-      re = je(3838),
-      oe = (je(68208), je(1515));
-    const Ke = "\0";
-
-    function ie(ee) {
-      let {
-        gems: Qe,
-        onCancel: je,
-        onGetGems: le
-      } = ee;
-      const {
-        t: ie
-      } = (0, ae.F)(), Ae = (0, Re.usePremiumCurrencyBalance)(), we = ie("superBotXdTopUp:notEnoughCost", {
-        cost: `${Ke}cost${Ke}`,
-        balance: `${Ke}balance${Ke}`
-      });
-      return (0, oe.jsx)(Ye.i, {
-        className: "WorldCodeAiNotEnoughGems",
-        title: "homePage:premiumCurrencyNotEnough",
-        subtitle: (0, oe.jsx)(oe.Fragment, {
-          children: we.split(Ke).map(((ee, je) => je % 2 === 0 ? ee : (0, oe.jsx)(re.e, {
-            className: "WorldCodeAiGemAmount",
-            amount: "cost" === ee ? Qe : Ae
-          }, ee)))
-        }),
-        footer: (0, oe.jsxs)("div", {
-          className: Me()("WorldCodeAiNotEnoughGemsButtons", null === le && "WorldCodeAiNotEnoughGemsButtons-single"),
-          children: [null === le && (0, oe.jsx)(ne.i, {
-            padBack: !0,
-            padDefaultFocus: !0,
-            onClick: je,
-            children: ie("general:ok")
-          }), null !== le && (0, oe.jsxs)(oe.Fragment, {
-            children: [(0, oe.jsx)(ne.T, {
-              padBack: !0,
-              onClick: je,
-              children: ie("general:cancel")
-            }), (0, oe.jsx)(ne.t, {
-              padDefaultFocus: !0,
-              analyticsClick: {
-                id: "ai_helper.super_bot_get_super_gems"
-              },
-              onClick: le,
-              children: (0, oe.jsxs)("span", {
-                className: "WorldCodeAiNotEnoughGemsGet",
-                children: [(0, oe.jsx)(re.i, {}), " ", ie("homePage:getPremiumCurrency")]
-              })
-            })]
-          })]
-        })
-      })
+  58707: (tt, pt, ht) => {
+    function Lt(tt) {
+      return Math.floor(tt / 8)
     }
-  },
-  68208: () => {}
+
+    function Rt(tt) {
+      return 1 << tt % 8
+    }
+    ht.d(pt, {
+      OptimizeIndices: () => bt
+    });
+    class At {
+      constructor(tt) {
+        this.size = tt, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+      }
+      get(tt) {
+        if (tt >= this.size) throw new RangeError("Bit index out of range");
+        const pt = Lt(tt),
+          ht = Rt(tt);
+        return 0 !== (this._byteArray[pt] & ht)
+      }
+      set(tt, pt) {
+        if (tt >= this.size) throw new RangeError("Bit index out of range");
+        const ht = Lt(tt),
+          At = Rt(tt);
+        pt ? this._byteArray[ht] |= At : this._byteArray[ht] &= ~At
+      }
+    }
+
+    function bt(tt) {
+      const pt = [],
+        ht = tt.length / 3;
+      for (let At = 0; At < ht; At++) pt.push([tt[3 * At], tt[3 * At + 1], tt[3 * At + 2]]);
+      const Lt = new Map;
+      for (let At = 0; At < pt.length; At++) {
+        const tt = pt[At];
+        for (const pt of tt) {
+          let tt = Lt.get(pt);
+          tt || Lt.set(pt, tt = []), tt.push(At)
+        }
+      }
+      const Rt = new At(ht),
+        bt = [],
+        Ut = tt => {
+          const ht = [tt];
+          for (; ht.length > 0;) {
+            const tt = ht.pop();
+            if (!Rt.get(tt)) {
+              Rt.set(tt, !0), bt.push(pt[tt]);
+              for (const At of pt[tt]) {
+                const tt = Lt.get(At);
+                if (!tt) return;
+                for (const pt of tt) Rt.get(pt) || ht.push(pt)
+              }
+            }
+          }
+        };
+      for (let At = 0; At < ht; At++) Rt.get(At) || Ut(At);
+      let Gt = 0;
+      for (const At of bt) tt[Gt++] = At[0], tt[Gt++] = At[1], tt[Gt++] = At[2]
+    }
+  }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

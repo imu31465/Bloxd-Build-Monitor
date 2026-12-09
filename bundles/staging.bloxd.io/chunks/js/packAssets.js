@@ -1,115 +1,115 @@
 export const id = 58;
-export const ids = [58, 261];
+export const ids = [58, 266];
 export const modules = {
-  37339: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => fe,
-      e: () => we,
-      h: () => Pe,
-      k: () => Re,
-      n: () => ne,
-      r: () => ae,
-      s: () => Ne,
-      u: () => ie,
-      x: () => Ae,
-      z: () => Ye,
-      D: () => Ke
+  37652: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => ft,
+      h: () => rt,
+      k: () => it,
+      o: () => bt,
+      r: () => Ut,
+      s: () => At,
+      w: () => Kt,
+      A: () => Tt,
+      D: () => Ot,
+      F: () => Gt,
+      I: () => mt
     });
-    const le = 1179937895,
-      Me = 1313821514;
-    class ae extends Error {
-      constructor(ee) {
-        super(`GLB refused: it ${ee}`), this.reason = ee, this.name = "GlbRefused"
+    const Lt = 1179937895,
+      Rt = 1313821514;
+    class At extends Error {
+      constructor(tt) {
+        super(`GLB refused: it ${tt}`), this.reason = tt, this.name = "GlbRefused"
       }
     }
-    class Re extends Error {
-      constructor(ee) {
-        super(ee), this.name = "GlbError"
+    class bt extends Error {
+      constructor(tt) {
+        super(tt), this.name = "GlbError"
       }
     }
-    class ne extends Re {
-      constructor(ee, Qe, je) {
-        super(`fetching ${ee} failed: ${0===Qe?je:`${Qe} ${je}`}`), this.status = Qe
+    class Ut extends bt {
+      constructor(tt, pt, ht) {
+        super(`fetching ${tt} failed: ${0===pt?ht:`${pt} ${ht}`}`), this.status = pt
       }
     }
 
-    function Ye(ee) {
-      return Reflect.get(ee, "scene")
+    function Gt(tt) {
+      return Reflect.get(tt, "scene")
     }
-    const re = 5130562,
-      oe = "is not a binary glTF 2.0 file";
+    const et = 5130562,
+      kt = "is not a binary glTF 2.0 file";
 
-    function Ke(ee) {
-      var Qe;
-      const je = ee instanceof Uint8Array ? ee : new Uint8Array(ee),
-        Re = function(ee) {
-          const Qe = new DataView(ee.buffer, ee.byteOffset, ee.byteLength);
-          if (ee.byteLength < 20 || Qe.getUint32(0, !0) !== le || 2 !== Qe.getUint32(4, !0)) return null;
-          const je = Math.min(Qe.getUint32(8, !0), ee.byteLength),
-            ae = Qe.getUint32(12, !0);
-          if (Qe.getUint32(16, !0) !== Me || 20 + ae > je) return null;
-          let Re;
+    function mt(tt) {
+      var pt;
+      const ht = tt instanceof Uint8Array ? tt : new Uint8Array(tt),
+        bt = function(tt) {
+          const pt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
+          if (tt.byteLength < 20 || pt.getUint32(0, !0) !== Lt || 2 !== pt.getUint32(4, !0)) return null;
+          const ht = Math.min(pt.getUint32(8, !0), tt.byteLength),
+            At = pt.getUint32(12, !0);
+          if (pt.getUint32(16, !0) !== Rt || 20 + At > ht) return null;
+          let bt;
           try {
-            Re = JSON.parse((new TextDecoder).decode(ee.subarray(20, 20 + ae)))
+            bt = JSON.parse((new TextDecoder).decode(tt.subarray(20, 20 + At)))
           } catch {
             return null
           }
-          return "object" === typeof Re && null !== Re ? {
-            json: Re,
-            jsonEnd: 20 + ae,
-            length: je
+          return "object" === typeof bt && null !== bt ? {
+            json: bt,
+            jsonEnd: 20 + At,
+            length: ht
           } : null
-        }(je);
-      if (null === Re) throw new ae(oe);
-      const ne = Re.json,
+        }(ht);
+      if (null === bt) throw new At(kt);
+      const Ut = bt.json,
         {
-          jsonEnd: Ye,
-          length: Ke
-        } = Re,
-        ie = new DataView(je.buffer, je.byteOffset, je.byteLength);
-      let Ae = -1,
-        we = 0;
-      for (let le = Ye; le < Ke;) {
-        if (le + 8 > Ke) throw new ae(oe);
-        const ee = ie.getUint32(le, !0),
-          Qe = ie.getUint32(le + 4, !0);
-        if (le + 8 + ee > Ke || Qe === Me || Qe === re && -1 !== Ae) throw new ae(oe);
-        Qe === re && (Ae = le + 8, we = ee), le += 8 + ee
+          jsonEnd: Gt,
+          length: mt
+        } = bt,
+        Tt = new DataView(ht.buffer, ht.byteOffset, ht.byteLength);
+      let Ot = -1,
+        rt = 0;
+      for (let Lt = Gt; Lt < mt;) {
+        if (Lt + 8 > mt) throw new At(kt);
+        const tt = Tt.getUint32(Lt, !0),
+          pt = Tt.getUint32(Lt + 4, !0);
+        if (Lt + 8 + tt > mt || pt === Rt || pt === et && -1 !== Ot) throw new At(kt);
+        pt === et && (Ot = Lt + 8, rt = tt), Lt += 8 + tt
       }
-      let fe = null;
-      const Ne = null === (Qe = ne.buffers) || void 0 === Qe ? void 0 : Qe[0];
-      if (-1 !== Ae && Ne && void 0 === Ne.uri) {
-        if (!(Ne.byteLength >= 0) || Ne.byteLength > we) throw new ae(oe);
-        fe = new Uint8Array(je.buffer, je.byteOffset + Ae, Ne.byteLength)
+      let ft = null;
+      const Kt = null === (pt = Ut.buffers) || void 0 === pt ? void 0 : pt[0];
+      if (-1 !== Ot && Kt && void 0 === Kt.uri) {
+        if (!(Kt.byteLength >= 0) || Kt.byteLength > rt) throw new At(kt);
+        ft = new Uint8Array(ht.buffer, ht.byteOffset + Ot, Kt.byteLength)
       }
       return {
-        json: ne,
-        bin: fe,
-        fileBytes: je.byteLength
+        json: Ut,
+        bin: ft,
+        fileBytes: ht.byteLength
       }
     }
 
-    function ie(ee) {
-      const Qe = ee.slice(ee.indexOf(",") + 1),
-        je = Uint8Array.fromBase64;
-      if (je) return je(Qe).buffer;
-      const le = atob(Qe),
-        Me = new Uint8Array(le.length);
-      for (let ae = 0; ae < le.length; ae++) Me[ae] = le.charCodeAt(ae);
-      return Me.buffer
+    function Tt(tt) {
+      const pt = tt.slice(tt.indexOf(",") + 1),
+        ht = Uint8Array.fromBase64;
+      if (ht) return ht(pt).buffer;
+      const Lt = atob(pt),
+        Rt = new Uint8Array(Lt.length);
+      for (let At = 0; At < Lt.length; At++) Rt[At] = Lt.charCodeAt(At);
+      return Rt.buffer
     }
-    async function Ae(ee) {
-      if (ee.startsWith("data:")) return ie(ee);
-      const Qe = await fetch(ee);
-      if (!Qe.ok) throw new ne(ee, Qe.status, Qe.statusText);
+    async function Ot(tt) {
+      if (tt.startsWith("data:")) return Tt(tt);
+      const pt = await fetch(tt);
+      if (!pt.ok) throw new Ut(tt, pt.status, pt.statusText);
       try {
-        return await Qe.arrayBuffer()
-      } catch (je) {
-        if (je instanceof TypeError) throw new ne(ee, 0, `its download was cut off: ${je.message}`);
-        throw je
+        return await pt.arrayBuffer()
+      } catch (ht) {
+        if (ht instanceof TypeError) throw new Ut(tt, 0, `its download was cut off: ${ht.message}`);
+        throw ht
       }
     }
-    const we = {
+    const rt = {
         5120: "i8",
         5121: "u8",
         5122: "i16",
@@ -117,7 +117,7 @@ export const modules = {
         5125: "u32",
         5126: "f32"
       },
-      fe = {
+      ft = {
         5120: 1,
         5121: 1,
         5122: 2,
@@ -125,7 +125,7 @@ export const modules = {
         5125: 4,
         5126: 4
       },
-      Ne = {
+      Kt = {
         SCALAR: 1,
         VEC2: 2,
         VEC3: 3,
@@ -134,7 +134,7 @@ export const modules = {
         MAT3: 9,
         MAT4: 16
       },
-      Pe = [
+      it = [
         ["POSITION", "position"],
         ["NORMAL", "normal"],
         ["TANGENT", "tangent"],
@@ -147,291 +147,291 @@ export const modules = {
         ["COLOR_0", "color"]
       ]
   },
-  37322: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      packDisplayName: () => fe,
-      packModelMessage: () => Ne,
-      packModelSummary: () => me,
-      refusedPackModels: () => Pe
+  37640: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      packDisplayName: () => ft,
+      packModelMessage: () => Kt,
+      packModelSummary: () => qt,
+      refusedPackModels: () => it
     });
-    var le = je(37330),
-      Me = je(37339);
-    const ae = "DRACO",
-      Re = 0,
-      ne = 1,
-      Ye = 0,
-      re = 1,
-      oe = 32768;
+    var Lt = ht(37643),
+      Rt = ht(37652);
+    const At = "DRACO",
+      bt = 0,
+      Ut = 1,
+      Gt = 0,
+      et = 1,
+      kt = 32768;
 
-    function Ke(ee) {
-      const Qe = new DataView(ee.buffer, ee.byteOffset, ee.byteLength);
-      let je = 0;
-      const le = () => {
-          if (je >= ee.byteLength) throw new RangeError("past the stream");
-          return ee[je++]
+    function mt(tt) {
+      const pt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
+      let ht = 0;
+      const Lt = () => {
+          if (ht >= tt.byteLength) throw new RangeError("past the stream");
+          return tt[ht++]
         },
-        Me = () => {
-          if (je + 4 > ee.byteLength) throw new RangeError("past the stream");
-          const le = Qe.getUint32(je, !0);
-          return je += 4, le
+        Rt = () => {
+          if (ht + 4 > tt.byteLength) throw new RangeError("past the stream");
+          const Lt = pt.getUint32(ht, !0);
+          return ht += 4, Lt
         },
-        Ke = () => {
-          let ee = 0;
-          for (let Qe = 0; Qe < 35; Qe += 7) {
-            const je = le();
-            if (ee += (127 & je) * 2 ** Qe, 0 === (128 & je)) return ee
+        mt = () => {
+          let tt = 0;
+          for (let pt = 0; pt < 35; pt += 7) {
+            const ht = Lt();
+            if (tt += (127 & ht) * 2 ** pt, 0 === (128 & ht)) return tt
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let ee = 0; ee < ae.length; ee++)
-          if (le() !== ae.charCodeAt(ee)) return null;
-        const Qe = le(),
-          ie = le(),
-          Ae = le(),
-          we = le(),
-          fe = le() | le() << 8;
-        if (2 !== Qe) return null;
-        0 !== (fe & oe) && function(ee, Qe, je) {
-          const le = () => {
-              Qe(je())
+        for (let tt = 0; tt < At.length; tt++)
+          if (Lt() !== At.charCodeAt(tt)) return null;
+        const pt = Lt(),
+          Tt = Lt(),
+          Ot = Lt(),
+          rt = Lt(),
+          ft = Lt() | Lt() << 8;
+        if (2 !== pt) return null;
+        0 !== (ft & kt) && function(tt, pt, ht) {
+          const Lt = () => {
+              pt(ht())
             },
-            Me = () => {
-              let je = 1,
-                Me = !0;
-              for (; je > 0;) {
-                je--, Me || le(), Me = !1;
-                const ae = ee();
-                for (let je = 0; je < ae; je++) le(), Qe(ee());
-                je += ee()
+            Rt = () => {
+              let ht = 1,
+                Rt = !0;
+              for (; ht > 0;) {
+                ht--, Rt || Lt(), Rt = !1;
+                const At = tt();
+                for (let ht = 0; ht < At; ht++) Lt(), pt(tt());
+                ht += tt()
               }
             },
-            ae = ee();
-          for (let Re = 0; Re < ae; Re++) ee(), Me();
-          Me()
-        }(Ke, (Qe => {
-          if (je + Qe > ee.byteLength) throw new RangeError("past the stream");
-          je += Qe
-        }), le);
-        const Ne = ie < 2 ? Me : Ke;
-        if (Ae === Re) return {
+            At = tt();
+          for (let bt = 0; bt < At; bt++) tt(), Rt();
+          Rt()
+        }(mt, (pt => {
+          if (ht + pt > tt.byteLength) throw new RangeError("past the stream");
+          ht += pt
+        }), Lt);
+        const Kt = Tt < 2 ? Rt : mt;
+        if (Ot === bt) return {
           faces: 0,
-          vertices: Me(),
-          minor: ie
+          vertices: Rt(),
+          minor: Tt
         };
-        if (Ae !== ne) return null;
-        if (we === Ye) {
+        if (Ot !== Ut) return null;
+        if (rt === Gt) {
           return {
-            faces: Ne(),
-            vertices: Ne(),
-            minor: ie
+            faces: Kt(),
+            vertices: Kt(),
+            minor: Tt
           }
         }
-        if (we !== re) return null;
-        le(), ie < 2 && Ke();
-        const Pe = Ke();
+        if (rt !== et) return null;
+        Lt(), Tt < 2 && mt();
+        const it = mt();
         return {
-          faces: Ke(),
-          vertices: Pe,
-          minor: ie
+          faces: mt(),
+          vertices: it,
+          minor: Tt
         }
       } catch {
         return null
       }
     }
 
-    function ie(ee, Qe, je) {
-      var le, Me;
-      if (null === (le = null === (Me = ee.extensionsUsed) || void 0 === Me ? void 0 : Me.includes("KHR_draco_mesh_compression")) || void 0 === le || !le) return null;
-      for (const fe of null !== (ae = ee.meshes) && void 0 !== ae ? ae : []) {
-        var ae;
-        for (const le of fe.primitives) {
-          var Re, ne, Ye, re, oe, ie;
-          const Me = null === (Re = le.extensions) || void 0 === Re ? void 0 : Re.KHR_draco_mesh_compression;
-          if ("object" !== typeof Me || null === Me) continue;
-          const ae = null === (ne = ee.bufferViews) || void 0 === ne ? void 0 : ne[Me.bufferView];
-          if (null === Qe || void 0 === ae) return Ae;
-          const fe = null !== (Ye = ae.byteOffset) && void 0 !== Ye ? Ye : 0,
-            Ne = Ke(Qe.subarray(fe, fe + ae.byteLength));
-          if (null === Ne && !je) continue;
-          const Pe = null !== (re = ee.accessors) && void 0 !== re ? re : [],
-            me = null === (oe = Pe[le.attributes.POSITION]) || void 0 === oe ? void 0 : oe.count,
-            pe = void 0 === le.indices ? 0 : null === (ie = Pe[le.indices]) || void 0 === ie ? void 0 : ie.count;
-          if (null === Ne || void 0 === me || void 0 === pe || 3 * Ne.faces !== pe || Ne.vertices > me) return Ae;
-          if (je && Ne.minor < 2) return we
+    function Tt(tt, pt, ht) {
+      var Lt, Rt;
+      if (null === (Lt = null === (Rt = tt.extensionsUsed) || void 0 === Rt ? void 0 : Rt.includes("KHR_draco_mesh_compression")) || void 0 === Lt || !Lt) return null;
+      for (const ft of null !== (At = tt.meshes) && void 0 !== At ? At : []) {
+        var At;
+        for (const Lt of ft.primitives) {
+          var bt, Ut, Gt, et, kt, Tt;
+          const Rt = null === (bt = Lt.extensions) || void 0 === bt ? void 0 : bt.KHR_draco_mesh_compression;
+          if ("object" !== typeof Rt || null === Rt) continue;
+          const At = null === (Ut = tt.bufferViews) || void 0 === Ut ? void 0 : Ut[Rt.bufferView];
+          if (null === pt || void 0 === At) return Ot;
+          const ft = null !== (Gt = At.byteOffset) && void 0 !== Gt ? Gt : 0,
+            Kt = mt(pt.subarray(ft, ft + At.byteLength));
+          if (null === Kt && !ht) continue;
+          const it = null !== (et = tt.accessors) && void 0 !== et ? et : [],
+            qt = null === (kt = it[Lt.attributes.POSITION]) || void 0 === kt ? void 0 : kt.count,
+            ot = void 0 === Lt.indices ? 0 : null === (Tt = it[Lt.indices]) || void 0 === Tt ? void 0 : Tt.count;
+          if (null === Kt || void 0 === qt || void 0 === ot || 3 * Kt.faces !== ot || Kt.vertices > qt) return Ot;
+          if (ht && Kt.minor < 2) return rt
         }
       }
       return null
     }
-    const Ae = "has a Draco stream whose counts don't match its accessors",
-      we = "has a Draco stream too old to decode: export it again";
+    const Ot = "has a Draco stream whose counts don't match its accessors",
+      rt = "has a Draco stream too old to decode: export it again";
 
-    function fe(ee) {
-      var Qe;
-      return null !== (Qe = ee.name) && void 0 !== Qe ? Qe : ee.fromFolderName || ee.id
+    function ft(tt) {
+      var pt;
+      return null !== (pt = tt.name) && void 0 !== pt ? pt : tt.fromFolderName || tt.id
     }
 
-    function Ne(ee, Qe, je) {
-      return `Texture pack "${ee}": model "${Qe}" was not loaded because it ${je}. The default model is used instead.`
+    function Kt(tt, pt, ht) {
+      return `Texture pack "${tt}": model "${pt}" was not loaded because it ${ht}. The default model is used instead.`
     }
 
-    function Pe(ee, Qe, je) {
+    function it(tt, pt, ht) {
       let {
-        strictDraco: ae = !1
+        strictDraco: At = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Re = {};
-      for (const [ne, Ye] of Object.entries(Qe)) {
-        let Qe;
-        if (Ye.startsWith("data:")) try {
-          const ee = new Uint8Array((0, Me.u)(Ye));
-          if (Qe = (0, le.b)(ee), null === Qe) {
+      const bt = {};
+      for (const [Ut, Gt] of Object.entries(pt)) {
+        let pt;
+        if (Gt.startsWith("data:")) try {
+          const tt = new Uint8Array((0, Rt.A)(Gt));
+          if (pt = (0, Lt.e)(tt), null === pt) {
             const {
-              json: je,
-              bin: le
-            } = (0, Me.D)(ee);
-            Qe = ie(je, le, ae)
+              json: ht,
+              bin: Lt
+            } = (0, Rt.I)(tt);
+            pt = Tt(ht, Lt, At)
           }
         } catch {
-          Qe = "is not a binary glTF 2.0 file"
-        } else Qe = "loads data from outside the file";
-        Qe && (Re[ne] = Qe, je && console.warn(Ne(ee, ne, Qe)))
+          pt = "is not a binary glTF 2.0 file"
+        } else pt = "loads data from outside the file";
+        pt && (bt[Ut] = pt, ht && console.warn(Kt(tt, Ut, pt)))
       }
-      return Re
+      return bt
     }
 
-    function me(ee, Qe) {
-      const je = Object.keys(Qe);
-      if (0 === je.length) return null;
-      if (1 === je.length) return Ne(ee, je[0], Qe[je[0]]);
-      const le = je.map((ee => `"${ee}" ${Qe[ee]}`)).join("; ");
-      return `Texture pack "${ee}": ${je.length} models were not loaded (${le}). The default models are used instead.`
+    function qt(tt, pt) {
+      const ht = Object.keys(pt);
+      if (0 === ht.length) return null;
+      if (1 === ht.length) return Kt(tt, ht[0], pt[ht[0]]);
+      const Lt = ht.map((tt => `"${tt}" ${pt[tt]}`)).join("; ");
+      return `Texture pack "${tt}": ${ht.length} models were not loaded (${Lt}). The default models are used instead.`
     }
   },
-  68390: (ee, Qe, je) => {
-    je.d(Qe, {
-      packAssets: () => Pe
+  68653: (tt, pt, ht) => {
+    ht.d(pt, {
+      packAssets: () => it
     });
-    var le = je(2740),
-      Me = je(2724),
-      ae = je(37322),
-      Re = je(5359),
-      ne = je(5386);
+    var Lt = ht(2707),
+      Rt = ht(2695),
+      At = ht(37640),
+      bt = ht(5609),
+      Ut = ht(5642);
 
-    function Ye(ee, Qe, je, le) {
-      const Me = `${(0,Re.c)(ee,Qe)}|sheets${je}`;
-      return le === ne.e ? Me : `${Me}|layers${le}`
+    function Gt(tt, pt, ht, Lt) {
+      const Rt = `${(0,bt.b)(tt,pt)}|sheets${ht}`;
+      return Lt === Ut.e ? Rt : `${Rt}|layers${Lt}`
     }
-    var re = je(5390),
-      oe = je(5340),
-      Ke = je(5327),
-      ie = je(5368);
-    var Ae = je(58381);
-    const we = 256;
-    let fe = null,
-      Ne = null;
+    var et = ht(5651),
+      kt = ht(5567),
+      mt = ht(5551),
+      Tt = ht(5616);
+    var Ot = ht(58777);
+    const rt = 256;
+    let ft = null,
+      Kt = null;
 
-    function Pe(ee) {
-      var Qe;
-      let je = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ne.e;
-      if ((null === (Qe = fe) || void 0 === Qe ? void 0 : Qe.pack) === ee.pack && fe.maxLayerWidth === je) return fe.assets;
-      const Pe = (0, Ae.h)(ee.pack, (0, Ae.p)(ee));
-      if (null === Pe || !(0, Me.g)(Pe)) return Promise.resolve(null);
-      const pe = async function(ee, Qe, je) {
-        var Ae;
-        const fe = null !== (Ae = ee.textureOverrides) && void 0 !== Ae ? Ae : {},
+    function it(tt) {
+      var pt;
+      let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ut.e;
+      if ((null === (pt = ft) || void 0 === pt ? void 0 : pt.pack) === tt.pack && ft.maxLayerWidth === ht) return ft.assets;
+      const it = (0, Ot.d)(tt.pack, (0, Ot.j)(tt));
+      if (null === it || !(0, Rt.h)(it)) return Promise.resolve(null);
+      const ot = async function(tt, pt, ht) {
+        var Ot;
+        const ft = null !== (Ot = tt.textureOverrides) && void 0 !== Ot ? Ot : {},
           {
-            id: Pe,
-            version: pe
-          } = ee.metaData,
-          ce = Qe && Pe !== le.o.CUSTOM,
-          ve = {};
-        ce && (Ne = ve);
-        let Se, he, Ge = ce ? await async function(ee, Qe, je, le) {
-          const Me = Ye(ee, Qe, je, ne.e),
-            ae = Ye(ee, Qe, je, le),
-            re = await (0, Re.i)((ee => ee === Me || ee === ae));
-          return null !== re && (le === ne.e || re.blockAtlasWidth <= le) ? re : null
-        }(Pe, pe, we, je): null;
-        if (null === Ge) {
+            id: it,
+            version: ot
+          } = tt.metaData,
+          It = pt && it !== Lt.s.CUSTOM,
+          Qt = {};
+        It && (Kt = Qt);
+        let Yt, Bt, Dt = It ? await async function(tt, pt, ht, Lt) {
+          const Rt = Gt(tt, pt, ht, Ut.e),
+            At = Gt(tt, pt, ht, Lt),
+            et = await (0, bt.f)((tt => tt === Rt || tt === At));
+          return null !== et && (Lt === Ut.e || et.blockAtlasWidth <= Lt) ? et : null
+        }(it, ot, rt, ht): null;
+        if (null === Dt) {
           const {
-            blockMetadata: ee,
-            getDefaultTexture: Qe,
-            textureNameToIndex: ae
-          } = await (0, Me.o)(), ne = (0, oe.d)(ee, ((ee, je) => ({
-            url: me(fe, Qe, ee, "block" === je ? Ke.g.BLOCK : Ke.g.ITEM)
-          }))), re = await
-          function(ee, Qe, je, le, Me, ae) {
-            return (0, ie.d)((Re => Re.WasmTextureWorker.generateRequired(ee, Qe, je, le, Me, ae)))
-          }(ee, ae, ne, Pe === le.b, je, we), Ae = re.assets;
-          Ge = {
-            ...Ae,
+            blockMetadata: tt,
+            getDefaultTexture: pt,
+            textureNameToIndex: At
+          } = await (0, Rt.m)(), Ut = (0, kt.d)(tt, ((tt, ht) => ({
+            url: qt(ft, pt, tt, "block" === ht ? mt.g.BLOCK : mt.g.ITEM)
+          }))), et = await
+          function(tt, pt, ht, Lt, Rt, At) {
+            return (0, Tt.e)((bt => bt.WasmTextureWorker.generateRequired(tt, pt, ht, Lt, Rt, At)))
+          }(tt, At, Ut, it === Lt.c, ht, rt), Ot = et.assets;
+          Dt = {
+            ...Ot,
             averageColors: {}
-          }, Se = re.averageColors(), ce && (he = Se.then((async ee => {
-            null !== ee && Ne === ve && await
-            function(ee, Qe, je, le, Me) {
-              return (0, Re.l)(Ye(ee, Qe, le, Me), je)
-            }(Pe, pe, {
-              ...Ae,
-              averageColors: ee
-            }, we, re.layerCap)
+          }, Yt = et.averageColors(), It && (Bt = Yt.then((async tt => {
+            null !== tt && Kt === Qt && await
+            function(tt, pt, ht, Lt, Rt) {
+              return (0, bt.m)(Gt(tt, pt, Lt, Rt), ht)
+            }(it, ot, {
+              ...Ot,
+              averageColors: tt
+            }, rt, et.layerCap)
           })))
         }
-        return function(ee, Qe) {
-          var je, le;
-          let Me = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((ne = ee.averageColors, 0 === Object.keys(null !== ne && void 0 !== ne ? ne : {}).length ? null : ee.averageColors)),
-            Re = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var ne;
-          const Ye = null !== (je = Qe.textureOverrides) && void 0 !== je ? je : {},
-            oe = null !== (le = Qe.modelOverrides) && void 0 !== le ? le : {},
-            Ke = 0 === Object.keys(oe).length ? {} : (0, ae.refusedPackModels)((0, ae.packDisplayName)(Qe.metaData), oe, !0, {
+        return function(tt, pt) {
+          var ht, Lt;
+          let Rt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Ut = tt.averageColors, 0 === Object.keys(null !== Ut && void 0 !== Ut ? Ut : {}).length ? null : tt.averageColors)),
+            bt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var Ut;
+          const Gt = null !== (ht = pt.textureOverrides) && void 0 !== ht ? ht : {},
+            kt = null !== (Lt = pt.modelOverrides) && void 0 !== Lt ? Lt : {},
+            mt = 0 === Object.keys(kt).length ? {} : (0, At.refusedPackModels)((0, At.packDisplayName)(pt.metaData), kt, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: ie,
-              rotatedBlockTextures: Ae
-            } = ee,
-            we = ee => {
-              var Qe, je;
-              return null !== (Qe = null !== (je = ie[ee]) && void 0 !== je ? je : Ae[ee]) && void 0 !== Qe ? Qe : null
+              animatedBlockTextures: Tt,
+              rotatedBlockTextures: Ot
+            } = tt,
+            rt = tt => {
+              var pt, ht;
+              return null !== (pt = null !== (ht = Tt[tt]) && void 0 !== ht ? ht : Ot[tt]) && void 0 !== pt ? pt : null
             };
           return {
             terrain: {
-              atlasSheets: ee.blockAtlasArr,
-              texture: we
+              atlasSheets: tt.blockAtlasArr,
+              texture: rt
             },
-            sheetPixels: [...ee.blockAtlasPixels],
-            heldUntil: Re,
-            sheetLayout: ee.imagesPerAtlas,
-            sheetWidth: ee.blockAtlasWidth,
-            armourAtlasUrl: ee.armourAtlas,
-            texture: ee => {
-              var Qe, je;
-              return null !== (Qe = null !== (je = we(ee)) && void 0 !== je ? je : (0, re.b)(Ye, ee)) && void 0 !== Qe ? Qe : null
+            sheetPixels: [...tt.blockAtlasPixels],
+            heldUntil: bt,
+            sheetLayout: tt.imagesPerAtlas,
+            sheetWidth: tt.blockAtlasWidth,
+            armourAtlasUrl: tt.armourAtlas,
+            texture: tt => {
+              var pt, ht;
+              return null !== (pt = null !== (ht = rt(tt)) && void 0 !== ht ? ht : (0, et.e)(Gt, tt)) && void 0 !== pt ? pt : null
             },
-            model: ee => void 0 === Ke[ee] && oe[ee] || null,
-            averageColours: Me
+            model: tt => void 0 === mt[tt] && kt[tt] || null,
+            averageColours: Rt
           }
-        }(Ge, ee, Se, he)
-      }(Pe, null === ee.gameSource, je), ce = {
-        pack: ee.pack,
-        maxLayerWidth: je,
-        assets: pe
+        }(Dt, tt, Yt, Bt)
+      }(it, null === tt.gameSource, ht), It = {
+        pack: tt.pack,
+        maxLayerWidth: ht,
+        assets: ot
       };
-      return fe = ce, pe.catch((() => {
-        fe === ce && (fe = null)
-      })), pe
+      return ft = It, ot.catch((() => {
+        ft === It && (ft = null)
+      })), ot
     }
 
-    function me(ee, Qe, le, Me) {
-      const ae = (0, re.b)(ee, le);
-      if (ae) return ae;
+    function qt(tt, pt, Lt, Rt) {
+      const At = (0, et.e)(tt, Lt);
+      if (At) return At;
       try {
-        return Qe(le, Me).url
+        return pt(Lt, Rt).url
       } catch {
-        return je(5447)
+        return ht(5691)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,105 +1,105 @@
 export const id = 118;
 export const ids = [118];
 export const modules = {
-  43135: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Re,
-      h: () => Me
+  43467: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => bt,
+      f: () => Rt
     });
-    var le = je(42376);
-    const Me = {
+    var Lt = ht(42693);
+    const Rt = {
         now: () => performance.now(),
-        after: (ee, Qe) => {
-          const je = setTimeout(Qe, ee);
+        after: (tt, pt) => {
+          const ht = setTimeout(pt, tt);
           return () => {
-            clearTimeout(je)
+            clearTimeout(ht)
           }
         }
       },
-      ae = le.h / le.o * 1e3 + 200;
-    class Re {
-      constructor(ee, Qe, je) {
-        this.send = ee, this.isSuspended = Qe, this.clock = je, this.sentAt = [], this.held = [], this.cancelFlush = null
+      At = Lt.d / Lt.i * 1e3 + 200;
+    class bt {
+      constructor(tt, pt, ht) {
+        this.send = tt, this.isSuspended = pt, this.clock = ht, this.sentAt = [], this.held = [], this.cancelFlush = null
       }
-      push(ee, Qe) {
-        const je = (0, le.r)(ee, Qe);
-        null !== je && (0 !== this.held.length || this.isSuspended() || !this.canSend() ? this.held.length >= 100 ? console.warn(`Dropping game message ${JSON.stringify(ee)}: 100 are already waiting to be sent`) : (this.held.push({
-          message: je,
+      push(tt, pt) {
+        const ht = (0, Lt.j)(tt, pt);
+        null !== ht && (0 !== this.held.length || this.isSuspended() || !this.canSend() ? this.held.length >= 100 ? console.warn(`Dropping game message ${JSON.stringify(tt)}: 100 are already waiting to be sent`) : (this.held.push({
+          message: ht,
           heldAt: this.clock.now()
-        }), this.scheduleFlush()) : this.sendNow(je))
+        }), this.scheduleFlush()) : this.sendNow(ht))
       }
       clear() {
         this.held.length = 0, null !== this.cancelFlush && (this.cancelFlush(), this.cancelFlush = null)
       }
       canSend() {
-        return this.sentAt.length < le.h || this.clock.now() - this.sentAt[0] >= ae
+        return this.sentAt.length < Lt.d || this.clock.now() - this.sentAt[0] >= At
       }
-      sendNow(ee) {
-        this.sentAt.push(this.clock.now()), this.sentAt.length > le.h && this.sentAt.shift(), this.send(ee)
+      sendNow(tt) {
+        this.sentAt.push(this.clock.now()), this.sentAt.length > Lt.d && this.sentAt.shift(), this.send(tt)
       }
       dropIfExpired() {
-        if (0 === this.held.length || this.clock.now() - this.held[0].heldAt <= le.k) return;
-        const ee = this.held.map((ee => {
+        if (0 === this.held.length || this.clock.now() - this.held[0].heldAt <= Lt.h) return;
+        const tt = this.held.map((tt => {
           let {
-            message: Qe
-          } = ee;
-          return Qe.Oo
+            message: pt
+          } = tt;
+          return pt.te
         }));
-        this.held.length = 0, console.warn(`Dropping ${ee.length} game messages, the oldest held over ${le.k} ms: ${JSON.stringify(ee)}`)
+        this.held.length = 0, console.warn(`Dropping ${tt.length} game messages, the oldest held over ${Lt.h} ms: ${JSON.stringify(tt)}`)
       }
       scheduleFlush() {
         if (null !== this.cancelFlush) return;
-        const ee = this.isSuspended() ? 250 : this.sentAt[0] + ae - this.clock.now();
-        this.cancelFlush = this.clock.after(ee, (() => {
+        const tt = this.isSuspended() ? 250 : this.sentAt[0] + At - this.clock.now();
+        this.cancelFlush = this.clock.after(tt, (() => {
           for (this.cancelFlush = null, this.dropIfExpired(); this.held.length > 0 && !this.isSuspended() && this.canSend();) {
-            const ee = this.held[0];
-            this.held.shift(), this.sendNow(ee.message)
+            const tt = this.held[0];
+            this.held.shift(), this.sendNow(tt.message)
           }
           this.held.length > 0 && this.scheduleFlush()
         }))
       }
     }
   },
-  42643: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ae,
-      d: () => Me
+  42943: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At,
+      e: () => Rt
     });
-    const le = new Map;
+    const Lt = new Map;
 
-    function Me(ee, Qe) {
-      le.set(ee, Qe)
+    function Rt(tt, pt) {
+      Lt.set(tt, pt)
     }
 
-    function ae(ee) {
-      return ee ? le.get(ee) : void 0
+    function At(tt) {
+      return tt ? Lt.get(tt) : void 0
     }
   },
-  43828: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Me
+  44194: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Rt
     });
-    var le = je(42089);
+    var Lt = ht(42423);
 
-    function Me(ee, Qe, je) {
-      var Me, ae, Re, ne, Ye, re, oe;
-      const Ke = (0, le.c)(ee, Qe, je[0], je[1], je[2]),
-        ie = Ke ? null !== (Me = Ke.textCell) && void 0 !== Me ? Me : Ke.rect.anchor : je,
-        Ae = Qe(ie[0], ie[1], ie[2]);
+    function Rt(tt, pt, ht) {
+      var Rt, At, bt, Ut, Gt, et, kt;
+      const mt = (0, Lt.d)(tt, pt, ht[0], ht[1], ht[2]),
+        Tt = mt ? null !== (Rt = mt.textCell) && void 0 !== Rt ? Rt : mt.rect.anchor : ht,
+        Ot = pt(Tt[0], Tt[1], Tt[2]);
       return {
-        pos: [je[0], je[1], je[2]],
-        noticeboardSpan: Ke && {
-          width: Ke.rect.width,
-          height: Ke.rect.height
+        pos: [ht[0], ht[1], ht[2]],
+        noticeboardSpan: mt && {
+          width: mt.rect.width,
+          height: mt.rect.height
         },
-        text: null !== (ae = null === Ae || void 0 === Ae || null === (Re = Ae.persisted) || void 0 === Re || null === (ne = Re.shared) || void 0 === ne ? void 0 : ne.text) && void 0 !== ae ? ae : "",
-        textSize: null !== (Ye = null === Ae || void 0 === Ae || null === (re = Ae.persisted) || void 0 === re || null === (oe = re.shared) || void 0 === oe ? void 0 : oe.textSize) && void 0 !== Ye ? Ye : null
+        text: null !== (At = null === Ot || void 0 === Ot || null === (bt = Ot.persisted) || void 0 === bt || null === (Ut = bt.shared) || void 0 === Ut ? void 0 : Ut.text) && void 0 !== At ? At : "",
+        textSize: null !== (Gt = null === Ot || void 0 === Ot || null === (et = Ot.persisted) || void 0 === et || null === (kt = et.shared) || void 0 === kt ? void 0 : kt.textSize) && void 0 !== Gt ? Gt : null
       }
     }
   },
-  42406: (ee, Qe, je) => {
-    function le(ee) {
-      switch (ee.kind) {
+  42727: (tt, pt, ht) => {
+    function Lt(tt) {
+      switch (tt.kind) {
         case void 0:
         case "flatEmissive":
           return !1;
@@ -108,402 +108,402 @@ export const modules = {
           return !0
       }
     }
-    je.d(Qe, {
-      b: () => Me,
-      e: () => ae,
-      f: () => le
+    ht.d(pt, {
+      e: () => Rt,
+      g: () => At,
+      i: () => Lt
     });
-    const Me = 4,
-      ae = 3
+    const Rt = 4,
+      At = 3
   },
-  43194: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Me,
-      f: () => ae
+  43534: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Rt,
+      d: () => At
     });
-    var le = je(450);
-    const Me = new Set(["bedwars", "bridgeBattle", "buildAFactory2", "carDash", "classic", "clutch", "containmentBreach", "cooking", "defusal", "frontline", "goalRush", "greenville", "hideseek", "luckyBedwars", "murderMystery", "ninetyNineNights", "oneBlock", "plots", "pvpCiv", "secretSanta", "shooting", "skyIslands", "skyblock", "snowballForts", "tsunami"]);
-    class ae {
-      constructor(ee) {
-        this.importGame = ee, this.loads = new Map, this.loaded = new Map
+    var Lt = ht(432);
+    const Rt = new Set(["bedwars", "bridgeBattle", "buildAFactory2", "carDash", "classic", "clutch", "containmentBreach", "cooking", "defusal", "frontline", "goalRush", "greenville", "hideseek", "luckyBedwars", "murderMystery", "ninetyNineNights", "oneBlock", "plots", "pvpCiv", "secretSanta", "shooting", "skyIslands", "skyblock", "snowballForts", "tsunami"]);
+    class At {
+      constructor(tt) {
+        this.importGame = tt, this.loads = new Map, this.loaded = new Map
       }
-      load(ee) {
-        const Qe = (0, le.dc)(ee);
-        if (!Me.has(Qe)) return Promise.resolve(void 0);
-        let je = this.loads.get(Qe);
-        return je || (je = this.importGame(Qe).then((ee => {
-          const je = ee.default;
-          if ("function" !== typeof je) throw new Error(`${Qe}'s client code has no default-exported factory`);
-          return this.loaded.set(Qe, je), je
-        })).catch((ee => {
-          throw this.loads.delete(Qe), ee
-        })), this.loads.set(Qe, je)), je
+      load(tt) {
+        const pt = (0, Lt.gc)(tt);
+        if (!Rt.has(pt)) return Promise.resolve(void 0);
+        let ht = this.loads.get(pt);
+        return ht || (ht = this.importGame(pt).then((tt => {
+          const ht = tt.default;
+          if ("function" !== typeof ht) throw new Error(`${pt}'s client code has no default-exported factory`);
+          return this.loaded.set(pt, ht), ht
+        })).catch((tt => {
+          throw this.loads.delete(pt), tt
+        })), this.loads.set(pt, ht)), ht
       }
-      loadedFactory(ee) {
-        const Qe = (0, le.dc)(ee);
-        if (!Me.has(Qe)) return;
-        const je = this.loaded.get(Qe);
-        if (!je) throw new Error(`${Qe}'s client code started before it loaded`);
-        return je
+      loadedFactory(tt) {
+        const pt = (0, Lt.gc)(tt);
+        if (!Rt.has(pt)) return;
+        const ht = this.loaded.get(pt);
+        if (!ht) throw new Error(`${pt}'s client code started before it loaded`);
+        return ht
       }
     }
   },
-  43188: (ee, Qe, je) => {
-    function le(ee, Qe) {
+  43525: (tt, pt, ht) => {
+    function Lt(tt, pt) {
       return Object.values({
-        ...ee,
-        ...Qe
-      }).filter((ee => null !== ee))
+        ...tt,
+        ...pt
+      }).filter((tt => null !== tt))
     }
-    je.d(Qe, {
-      d: () => le
+    ht.d(pt, {
+      b: () => Lt
     })
   },
-  43831: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Re
+  44200: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt
     });
-    var le = je(11753),
-      Me = je(37130),
-      ae = je(5422);
+    var Lt = ht(12051),
+      Rt = ht(37457),
+      At = ht(5678);
 
-    function Re(ee) {
-      if (ee === le.d) return 0;
-      const Qe = (0, ae.b)(ee);
-      if (void 0 !== Qe && Qe <= Me.MAX_BLOCK_ID) return Qe;
-      const je = (0, ae.b)(ee.split("|")[0]);
-      if (void 0 !== je && je <= Me.MAX_BLOCK_ID && (0, Me.rootMetaDescOf)(je) === ee) return je;
-      throw new Error(`Invalid block name. You sent ${ee}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`)
+    function bt(tt) {
+      if (tt === Lt.b) return 0;
+      const pt = (0, At.c)(tt);
+      if (void 0 !== pt && pt <= Rt.MAX_BLOCK_ID) return pt;
+      const ht = (0, At.c)(tt.split("|")[0]);
+      if (void 0 !== ht && ht <= Rt.MAX_BLOCK_ID && (0, Rt.rootMetaDescOf)(ht) === tt) return ht;
+      throw new Error(`Invalid block name. You sent ${tt}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`)
     }
   },
-  43237: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => Me
+  43580: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Rt
     });
-    var le = je(20);
-    class Me {
-      constructor(ee) {
-        this.screen = ee, this.hidesHud = !1
+    var Lt = ht(22);
+    class Rt {
+      constructor(tt) {
+        this.screen = tt, this.hidesHud = !1
       }
-      show(ee, Qe) {
-        this.screen.setFade(ee.colour, ee.alpha), this.screen.setLetterbox(!0 === Qe.letterbox, ee.alpha < 1), this.setHudHidden(!0 === Qe.hideHud)
+      show(tt, pt) {
+        this.screen.setFade(tt.colour, tt.alpha), this.screen.setLetterbox(!0 === pt.letterbox, tt.alpha < 1), this.setHudHidden(!0 === pt.hideHud)
       }
       clear() {
         this.screen.clear(), this.setHudHidden(!1)
       }
-      setHudHidden(ee) {
-        this.hidesHud !== ee && (this.hidesHud = ee, le.d.set({
-          isUiHiddenByCamera: ee
+      setHudHidden(tt) {
+        this.hidesHud !== tt && (this.hidesHud = tt, Lt.b.set({
+          isUiHiddenByCamera: tt
         }))
       }
     }
   },
-  43233: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => ae,
-      c: () => Me
+  43571: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => At,
+      i: () => Rt
     });
-    var le = je(40503);
+    var Lt = ht(40837);
 
-    function Me(ee) {
-      var Qe;
-      const je = "default" === ee.mode ? "movement" : null !== (Qe = ee.playerFacing) && void 0 !== Qe ? Qe : "movement";
-      return "cursor" === je ? {
-        facing: je,
+    function Rt(tt) {
+      var pt;
+      const ht = "default" === tt.mode ? "movement" : null !== (pt = tt.playerFacing) && void 0 !== pt ? pt : "movement";
+      return "cursor" === ht ? {
+        facing: ht,
         mouseTurns: null
       } : {
-        facing: je,
-        mouseTurns: "default" !== ee.mode && void 0 !== ee.playerLook ? "look" : "view"
+        facing: ht,
+        mouseTurns: "default" !== tt.mode && void 0 !== tt.playerLook ? "look" : "view"
       }
     }
 
-    function ae(ee, Qe, je, Me, ae, Re) {
-      return Re.WH = 0, Re.IH = 0, Re.pointedAt = void 0, void 0 !== Me ? ae ? (Re.pointedAt = Me, ee) : (0, le.F)(Me.heading) : ae ? (Re.WH = Qe, Re.IH = je, ee) : (0, le.F)(ee + Qe)
+    function At(tt, pt, ht, Rt, At, bt) {
+      return bt.rV = 0, bt.KV = 0, bt.pointedAt = void 0, void 0 !== Rt ? At ? (bt.pointedAt = Rt, tt) : (0, Lt.y)(Rt.heading) : At ? (bt.rV = pt, bt.KV = ht, tt) : (0, Lt.y)(tt + pt)
     }
   },
-  43217: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => xe
+  43553: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => ct
     });
-    var le = je(43224),
-      Me = je(40503),
-      ae = je(40789);
+    var Lt = ht(43562),
+      Rt = ht(40837),
+      At = ht(41112);
 
-    function Re(ee, Qe, je, le) {
-      if (!(le > 0)) return Qe;
-      const Me = Qe > ee ? Math.min(Qe, ee + je / le) : Math.max(Qe, ee - je / le);
-      return Math.abs(Qe - Me) < 1e-9 ? Qe : Me
+    function bt(tt, pt, ht, Lt) {
+      if (!(Lt > 0)) return pt;
+      const Rt = pt > tt ? Math.min(pt, tt + ht / Lt) : Math.max(pt, tt - ht / Lt);
+      return Math.abs(pt - Rt) < 1e-9 ? pt : Rt
     }
-    class ne {
+    class Ut {
       constructor() {
-        this.phase = null, this.outMs = 0, this.holdMs = 0, this.inMs = 0, this.ZH = 0, this.sinceTurnMs = 1 / 0, this.clearMs = 1 / 0, this.waiting = null, this.screen = {
-          colour: le.e,
+        this.phase = null, this.outMs = 0, this.holdMs = 0, this.inMs = 0, this.QV = 0, this.sinceTurnMs = 1 / 0, this.clearMs = 1 / 0, this.waiting = null, this.screen = {
+          colour: Lt.c,
           alpha: 0
         }
       }
       getScreen() {
         return this.screen
       }
-      fadeOut(ee) {
-        !this.isGoingOut() && this.sinceTurnMs < le.m.minFadeTurnMs ? this.waiting = {
+      fadeOut(tt) {
+        !this.isGoingOut() && this.sinceTurnMs < Lt.j.minFadeTurnMs ? this.waiting = {
           turn: "out",
-          transition: ee
-        } : (this.waiting = null, this.startOut(ee))
+          transition: tt
+        } : (this.waiting = null, this.startOut(tt))
       }
-      fadeIn(ee) {
-        this.isGoingOut() ? this.sinceTurnMs < le.m.minFadeTurnMs ? this.waiting = {
+      fadeIn(tt) {
+        this.isGoingOut() ? this.sinceTurnMs < Lt.j.minFadeTurnMs ? this.waiting = {
           turn: "in",
-          minMs: ee
-        } : (this.waiting = null, this.startIn(ee)) : this.waiting = null
+          minMs: tt
+        } : (this.waiting = null, this.startIn(tt)) : this.waiting = null
       }
-      advance(ee) {
-        const Qe = this.waiting;
-        if (null === Qe) return this.step(ee);
-        const je = le.m.minFadeTurnMs - this.sinceTurnMs;
-        if (je > ee) return this.step(ee);
-        const Me = this.step(je);
-        return this.waiting = null, "out" === Qe.turn ? this.startOut(Qe.transition) : this.startIn(Qe.minMs), this.step(ee - je) || Me
+      advance(tt) {
+        const pt = this.waiting;
+        if (null === pt) return this.step(tt);
+        const ht = Lt.j.minFadeTurnMs - this.sinceTurnMs;
+        if (ht > tt) return this.step(tt);
+        const Rt = this.step(ht);
+        return this.waiting = null, "out" === pt.turn ? this.startOut(pt.transition) : this.startIn(pt.minMs), this.step(tt - ht) || Rt
       }
       isGoingOut() {
         return "out" === this.phase || "hold" === this.phase
       }
-      startOut(ee) {
-        ("in" === this.phase || null === this.phase && this.clearMs < le.m.minFadeTurnMs) && (this.sinceTurnMs = 0), this.phase = "out", 0 === this.screen.alpha && (this.screen.colour = ee.colour), this.outMs = ee.outMs, this.holdMs = ee.holdMs, this.inMs = ee.inMs
+      startOut(tt) {
+        ("in" === this.phase || null === this.phase && this.clearMs < Lt.j.minFadeTurnMs) && (this.sinceTurnMs = 0), this.phase = "out", 0 === this.screen.alpha && (this.screen.colour = tt.colour), this.outMs = tt.outMs, this.holdMs = tt.holdMs, this.inMs = tt.inMs
       }
-      startIn(ee) {
-        this.isGoingOut() && (this.sinceTurnMs = 0), this.phase = "in", this.inMs = Math.max(ee, this.inMs)
+      startIn(tt) {
+        this.isGoingOut() && (this.sinceTurnMs = 0), this.phase = "in", this.inMs = Math.max(tt, this.inMs)
       }
-      step(ee) {
-        const Qe = this.screen;
-        this.sinceTurnMs += ee, null === this.phase && (this.clearMs += ee);
-        let je = !1,
-          Me = ee;
+      step(tt) {
+        const pt = this.screen;
+        this.sinceTurnMs += tt, null === this.phase && (this.clearMs += tt);
+        let ht = !1,
+          Rt = tt;
         if ("out" === this.phase) {
-          const le = (1 - Qe.alpha) * this.outMs;
-          if (Qe.alpha = Re(Qe.alpha, 1, ee, this.outMs), Qe.alpha < 1) return !1;
-          this.phase = "hold", this.ZH = 0, Me = Math.max(0, ee - le), je = !0
+          const Lt = (1 - pt.alpha) * this.outMs;
+          if (pt.alpha = bt(pt.alpha, 1, tt, this.outMs), pt.alpha < 1) return !1;
+          this.phase = "hold", this.QV = 0, Rt = Math.max(0, tt - Lt), ht = !0
         }
-        let ae = ee;
+        let At = tt;
         if ("hold" === this.phase) {
-          this.ZH += Me;
-          const ee = Math.min(this.ZH - this.holdMs, this.sinceTurnMs - le.m.minFadeTurnMs);
-          if (ee < 0 || je) return je;
-          this.phase = "in", this.sinceTurnMs = ee, ae = ee
+          this.QV += Rt;
+          const tt = Math.min(this.QV - this.holdMs, this.sinceTurnMs - Lt.j.minFadeTurnMs);
+          if (tt < 0 || ht) return ht;
+          this.phase = "in", this.sinceTurnMs = tt, At = tt
         }
-        return "in" === this.phase && (Qe.alpha = Re(Qe.alpha, 0, ae, this.inMs), Qe.alpha <= 0 && (this.phase = null, this.clearMs = 0)), je
+        return "in" === this.phase && (pt.alpha = bt(pt.alpha, 0, At, this.inMs), pt.alpha <= 0 && (this.phase = null, this.clearMs = 0)), ht
       }
     }
-    var Ye = je(43206),
-      re = je(43230),
-      oe = je(40800),
-      Ke = je(2311),
-      ie = je(40320);
+    var Gt = ht(43547),
+      et = ht(43566),
+      kt = ht(41125),
+      mt = ht(2345),
+      Tt = ht(40636);
 
-    function Ae(ee, Qe) {
-      for (let je = 0; je < Qe.length; je++) Qe[je] = ee[je]
+    function Ot(tt, pt) {
+      for (let ht = 0; ht < pt.length; ht++) pt[ht] = tt[ht]
     }
 
-    function we(ee, Qe) {
-      var je;
-      return null !== (je = ee.fov) && void 0 !== je ? je : Qe.getDefaultFov()
+    function rt(tt, pt) {
+      var ht;
+      return null !== (ht = tt.fov) && void 0 !== ht ? ht : pt.getDefaultFov()
     }
 
-    function fe(ee, Qe, je, le, Me) {
-      const ae = 2 / le,
-        Re = Math.exp(-ae * Me);
-      for (let ne = 0; ne < ee.length; ne++) {
-        const le = ee[ne] - je[ne],
-          Ye = (Qe[ne] + ae * le) * Me;
-        ee[ne] = je[ne] + (le + Ye) * Re, Qe[ne] = (Qe[ne] - ae * Ye) * Re
+    function ft(tt, pt, ht, Lt, Rt) {
+      const At = 2 / Lt,
+        bt = Math.exp(-At * Rt);
+      for (let Ut = 0; Ut < tt.length; Ut++) {
+        const Lt = tt[Ut] - ht[Ut],
+          Gt = (pt[Ut] + At * Lt) * Rt;
+        tt[Ut] = ht[Ut] + (Lt + Gt) * bt, pt[Ut] = (pt[Ut] - At * Gt) * bt
       }
     }
-    class Ne {
-      constructor(ee, Qe, je, le) {
-        var ae, Re, ne, Ye, re;
-        this.settings = ee, this.dK = Qe, this.targets = je, this.base = void 0, this.closestDistance = void 0, this.furthestDistance = void 0, this.goal = void 0, this.framedTargets = !1, this.smoothed = [0, 0, 0, 0, 0, 0], this.TN = [0, 0, 0, 0, 0, 0], this.started = !1, this.angles = {
+    class Kt {
+      constructor(tt, pt, ht, Lt) {
+        var At, bt, Ut, Gt, et;
+        this.settings = tt, this.Zm = pt, this.targets = ht, this.base = void 0, this.closestDistance = void 0, this.furthestDistance = void 0, this.goal = void 0, this.framedTargets = !1, this.smoothed = [0, 0, 0, 0, 0, 0], this.sK = [0, 0, 0, 0, 0, 0], this.started = !1, this.angles = {
           heading: 0,
           pitch: 0
         }, this.points = [], this.forward = [0, 0, 0], this.base = {
-          heading: (0, Me.F)((0, Ke.l)(null !== (ae = ee.viewHeading) && void 0 !== ae ? ae : 0)),
-          pitch: (0, Me.m)((0, Ke.l)(null !== (Re = ee.viewElevation) && void 0 !== Re ? Re : 45))
-        }, this.closestDistance = null !== (ne = ee.closestDistance) && void 0 !== ne ? ne : Math.min(6, null !== (Ye = ee.furthestDistance) && void 0 !== Ye ? Ye : 1 / 0), this.furthestDistance = null !== (re = ee.furthestDistance) && void 0 !== re ? re : Math.max(64, this.closestDistance);
-        const oe = (0, Me.k)(this.base.heading, this.base.pitch, this.forward),
-          ie = le.position,
-          Ae = this.closestDistance;
-        this.goal = [ie[0] + oe[0] * Ae, ie[1] + oe[1] * Ae, ie[2] + oe[2] * Ae, Ae, this.base.heading, this.base.pitch]
+          heading: (0, Rt.y)((0, mt.f)(null !== (At = tt.viewHeading) && void 0 !== At ? At : 0)),
+          pitch: (0, Rt.j)((0, mt.f)(null !== (bt = tt.viewElevation) && void 0 !== bt ? bt : 45))
+        }, this.closestDistance = null !== (Ut = tt.closestDistance) && void 0 !== Ut ? Ut : Math.min(6, null !== (Gt = tt.furthestDistance) && void 0 !== Gt ? Gt : 1 / 0), this.furthestDistance = null !== (et = tt.furthestDistance) && void 0 !== et ? et : Math.max(64, this.closestDistance);
+        const kt = (0, Rt.h)(this.base.heading, this.base.pitch, this.forward),
+          Tt = Lt.position,
+          Ot = this.closestDistance;
+        this.goal = [Tt[0] + kt[0] * Ot, Tt[1] + kt[1] * Ot, Tt[2] + kt[2] * Ot, Ot, this.base.heading, this.base.pitch]
       }
-      update(ee, Qe, je) {
-        var le, ae;
-        this.placeGoal(null !== (le = this.settings.fov) && void 0 !== le ? le : this.dK.getBaseFov()), this.goal[4] = (0, Me.I)(this.smoothed[4], this.base.heading), this.goal[5] = this.base.pitch;
-        const Re = null !== (ae = this.settings.smoothMs) && void 0 !== ae ? ae : 400;
-        !this.started || Re < 1 ? (Ae(this.goal, this.smoothed), this.TN.fill(0), this.started = !0) : fe(this.smoothed, this.TN, this.goal, Re, ee), this.angles.heading = this.smoothed[4], this.angles.pitch = (0, Me.m)(this.smoothed[5]), Qe.apply(this.angles, je);
-        const ne = (0, Me.k)(je.heading, je.pitch, this.forward);
-        for (let Me = 0; Me < 3; Me++) je.position[Me] = this.smoothed[Me] - ne[Me] * this.smoothed[3];
-        je.fov = we(this.settings, this.dK)
+      update(tt, pt, ht) {
+        var Lt, At;
+        this.placeGoal(null !== (Lt = this.settings.fov) && void 0 !== Lt ? Lt : this.Zm.getBaseFov()), this.goal[4] = (0, Rt.D)(this.smoothed[4], this.base.heading), this.goal[5] = this.base.pitch;
+        const bt = null !== (At = this.settings.smoothMs) && void 0 !== At ? At : 400;
+        !this.started || bt < 1 ? (Ot(this.goal, this.smoothed), this.sK.fill(0), this.started = !0) : ft(this.smoothed, this.sK, this.goal, bt, tt), this.angles.heading = this.smoothed[4], this.angles.pitch = (0, Rt.j)(this.smoothed[5]), pt.apply(this.angles, ht);
+        const Ut = (0, Rt.h)(ht.heading, ht.pitch, this.forward);
+        for (let Rt = 0; Rt < 3; Rt++) ht.position[Rt] = this.smoothed[Rt] - Ut[Rt] * this.smoothed[3];
+        ht.fov = rt(this.settings, this.Zm)
       }
-      continueFrom(ee) {
-        ee instanceof Ne && (Ae(ee.goal, this.goal), Ae(ee.smoothed, this.smoothed), Ae(ee.TN, this.TN), this.framedTargets = ee.framedTargets, this.started = ee.started)
+      continueFrom(tt) {
+        tt instanceof Kt && (Ot(tt.goal, this.goal), Ot(tt.smoothed, this.smoothed), Ot(tt.sK, this.sK), this.framedTargets = tt.framedTargets, this.started = tt.started)
       }
       reset() {
-        this.TN.fill(0), this.started = !1
+        this.sK.fill(0), this.started = !1
       }
-      placeGoal(ee) {
-        var Qe;
-        let je = 0;
-        for (const oe of this.settings.targets) {
-          const ee = this.targets.currentAimPoint(oe);
-          ee && (0, Ye.g)(ee, this.pointAt(je++))
+      placeGoal(tt) {
+        var pt;
+        let ht = 0;
+        for (const kt of this.settings.targets) {
+          const tt = this.targets.currentAimPoint(kt);
+          tt && (0, Gt.e)(tt, this.pointAt(ht++))
         }
-        if (je > 0) this.framedTargets = !0;
+        if (ht > 0) this.framedTargets = !0;
         else if (!this.framedTargets) {
-          const ee = this.targets.aimPoint(this.dK.localPlayerId);
-          ee && (0, Ye.g)(ee, this.pointAt(je++))
+          const tt = this.targets.aimPoint(this.Zm.localPlayerId);
+          tt && (0, Gt.e)(tt, this.pointAt(ht++))
         }
-        const le = this.goal;
-        if (0 === je) return void(le[3] = this.withinDistances(le[3]));
-        for (let Ye = 0; Ye < 3; Ye++) {
-          let ee = 1 / 0,
-            Qe = -1 / 0;
-          for (let le = 0; le < je; le++) ee = Math.min(ee, this.points[le][Ye]), Qe = Math.max(Qe, this.points[le][Ye]);
-          le[Ye] = (ee + Qe) / 2
+        const Lt = this.goal;
+        if (0 === ht) return void(Lt[3] = this.withinDistances(Lt[3]));
+        for (let Gt = 0; Gt < 3; Gt++) {
+          let tt = 1 / 0,
+            pt = -1 / 0;
+          for (let Lt = 0; Lt < ht; Lt++) tt = Math.min(tt, this.points[Lt][Gt]), pt = Math.max(pt, this.points[Lt][Gt]);
+          Lt[Gt] = (tt + pt) / 2
         }
-        let Me = 0;
-        for (let Ye = 0; Ye < je; Ye++) {
-          const ee = this.points[Ye];
-          Me = Math.max(Me, Math.hypot(ee[0] - le[0], ee[1] - le[1], ee[2] - le[2]))
+        let Rt = 0;
+        for (let Gt = 0; Gt < ht; Gt++) {
+          const tt = this.points[Gt];
+          Rt = Math.max(Rt, Math.hypot(tt[0] - Lt[0], tt[1] - Lt[1], tt[2] - Lt[2]))
         }
-        const ae = Math.tan((0, Ke.l)(ee) / 2),
-          Re = Math.atan(ae * (!0 === this.settings.letterbox ? ie.e : 1)),
-          ne = Math.atan(ae * this.dK.getAspectRatio()),
-          re = (Me + (null !== (Qe = this.settings.padding) && void 0 !== Qe ? Qe : 2)) / Math.sin(Math.min(Re, ne));
-        le[3] = this.withinDistances(re)
+        const At = Math.tan((0, mt.f)(tt) / 2),
+          bt = Math.atan(At * (!0 === this.settings.letterbox ? Tt.d : 1)),
+          Ut = Math.atan(At * this.Zm.getAspectRatio()),
+          et = (Rt + (null !== (pt = this.settings.padding) && void 0 !== pt ? pt : 2)) / Math.sin(Math.min(bt, Ut));
+        Lt[3] = this.withinDistances(et)
       }
-      withinDistances(ee) {
-        return Math.min(this.furthestDistance, Math.max(this.closestDistance, ee))
+      withinDistances(tt) {
+        return Math.min(this.furthestDistance, Math.max(this.closestDistance, tt))
       }
-      pointAt(ee) {
-        return ee === this.points.length && this.points.push([0, 0, 0]), this.points[ee]
+      pointAt(tt) {
+        return tt === this.points.length && this.points.push([0, 0, 0]), this.points[tt]
       }
     }
-    class Pe {
-      constructor(ee) {
-        this.limits = ee, this.yawOffset = 0, this.pitchOffset = 0, this.SN = 0, this.pointedAt = null
+    class it {
+      constructor(tt) {
+        this.limits = tt, this.yawOffset = 0, this.pitchOffset = 0, this.QK = 0, this.pointedAt = null
       }
-      continueFrom(ee) {
-        this.limits && (this.yawOffset = ee.yawOffset, this.pitchOffset = ee.pitchOffset, this.SN = ee.SN)
+      continueFrom(tt) {
+        this.limits && (this.yawOffset = tt.yawOffset, this.pitchOffset = tt.pitchOffset, this.QK = tt.QK)
       }
-      update(ee, Qe) {
-        const je = this.limits;
-        if (!je) return;
-        const le = Number.isFinite(Qe.WH) ? Qe.WH : 0,
-          Me = Number.isFinite(Qe.IH) ? Qe.IH : 0;
-        if (Qe.pointedAt) this.SN = 0, this.pointedAt = {
-          heading: Qe.pointedAt.heading,
-          pitch: Qe.pointedAt.pitch
+      update(tt, pt) {
+        const ht = this.limits;
+        if (!ht) return;
+        const Lt = Number.isFinite(pt.rV) ? pt.rV : 0,
+          Rt = Number.isFinite(pt.KV) ? pt.KV : 0;
+        if (pt.pointedAt) this.QK = 0, this.pointedAt = {
+          heading: pt.pointedAt.heading,
+          pitch: pt.pointedAt.pitch
         };
-        else if (0 !== le || 0 !== Me) this.SN = 0, this.yawOffset += le, this.pitchOffset += Me;
+        else if (0 !== Lt || 0 !== Rt) this.QK = 0, this.yawOffset += Lt, this.pitchOffset += Rt;
         else {
-          const Qe = Math.max(0, this.SN + ee - 200) - Math.max(0, this.SN - 200);
-          if (this.SN += ee, void 0 !== je.returnMs && Qe > 0) {
-            const ee = je.returnMs > 0 ? Math.exp(-3 * Qe / je.returnMs) : 0;
-            this.yawOffset *= ee, this.pitchOffset *= ee
+          const pt = Math.max(0, this.QK + tt - 200) - Math.max(0, this.QK - 200);
+          if (this.QK += tt, void 0 !== ht.returnMs && pt > 0) {
+            const tt = ht.returnMs > 0 ? Math.exp(-3 * pt / ht.returnMs) : 0;
+            this.yawOffset *= tt, this.pitchOffset *= tt
           }
         }
-        this.clampOffsets(je)
+        this.clampOffsets(ht)
       }
-      clampOffsets(ee) {
-        if (ee.maxYaw >= 180) this.yawOffset = (0, Me.G)(0, this.yawOffset);
+      clampOffsets(tt) {
+        if (tt.maxYaw >= 180) this.yawOffset = (0, Rt.C)(0, this.yawOffset);
         else {
-          const Qe = (0, Ke.l)(ee.maxYaw);
-          this.yawOffset = Math.max(-Qe, Math.min(Qe, this.yawOffset))
+          const pt = (0, mt.f)(tt.maxYaw);
+          this.yawOffset = Math.max(-pt, Math.min(pt, this.yawOffset))
         }
-        const Qe = (0, Ke.l)(ee.maxPitch);
-        this.pitchOffset = Math.max(-Qe, Math.min(Qe, this.pitchOffset))
+        const pt = (0, mt.f)(tt.maxPitch);
+        this.pitchOffset = Math.max(-pt, Math.min(pt, this.pitchOffset))
       }
-      apply(ee, Qe) {
-        this.pointedAt && this.limits && (this.yawOffset = (0, Me.G)(ee.heading, this.pointedAt.heading), this.pitchOffset = this.pointedAt.pitch - ee.pitch, this.pointedAt = null, this.clampOffsets(this.limits));
-        const je = (0, Me.m)(ee.pitch + this.pitchOffset);
-        this.pitchOffset = je - ee.pitch, Qe.heading = (0, Me.F)(ee.heading + this.yawOffset), Qe.pitch = je
+      apply(tt, pt) {
+        this.pointedAt && this.limits && (this.yawOffset = (0, Rt.C)(tt.heading, this.pointedAt.heading), this.pitchOffset = this.pointedAt.pitch - tt.pitch, this.pointedAt = null, this.clampOffsets(this.limits));
+        const ht = (0, Rt.j)(tt.pitch + this.pitchOffset);
+        this.pitchOffset = ht - tt.pitch, pt.heading = (0, Rt.y)(tt.heading + this.yawOffset), pt.pitch = ht
       }
-      unapply(ee, Qe) {
-        Qe.heading = (0, Me.F)(ee.heading - this.yawOffset), Qe.pitch = (0, Me.m)(ee.pitch - this.pitchOffset)
+      unapply(tt, pt) {
+        pt.heading = (0, Rt.y)(tt.heading - this.yawOffset), pt.pitch = (0, Rt.j)(tt.pitch - this.pitchOffset)
       }
     }
-    const me = 1e-6;
+    const qt = 1e-6;
 
-    function pe(ee) {
-      return Math.sqrt(ee[0] * ee[0] + ee[1] * ee[1] + ee[2] * ee[2])
+    function ot(tt) {
+      return Math.sqrt(tt[0] * tt[0] + tt[1] * tt[1] + tt[2] * tt[2])
     }
 
-    function ce(ee, Qe, je, le, Me) {
-      const ae = Me * Me,
-        Re = ae * Me;
-      return (2 * Re - 3 * ae + 1) * ee + (Re - 2 * ae + Me) * Qe + (-2 * Re + 3 * ae) * je + (Re - ae) * le
+    function It(tt, pt, ht, Lt, Rt) {
+      const At = Rt * Rt,
+        bt = At * Rt;
+      return (2 * bt - 3 * At + 1) * tt + (bt - 2 * At + Rt) * pt + (-2 * bt + 3 * At) * ht + (bt - At) * Lt
     }
 
-    function ve(ee, Qe, je, le, Me) {
-      const ae = Me * Me;
-      return (6 * ae - 6 * Me) * ee + (3 * ae - 4 * Me + 1) * Qe + (-6 * ae + 6 * Me) * je + (3 * ae - 2 * Me) * le
+    function Qt(tt, pt, ht, Lt, Rt) {
+      const At = Rt * Rt;
+      return (6 * At - 6 * Rt) * tt + (3 * At - 4 * Rt + 1) * pt + (-6 * At + 6 * Rt) * ht + (3 * At - 2 * Rt) * Lt
     }
 
-    function Se(ee, Qe) {
-      const je = Qe[0] - ee[0],
-        le = Qe[1] - ee[1],
-        Me = Qe[2] - ee[2];
-      return Math.sqrt(je * je + le * le + Me * Me)
+    function Yt(tt, pt) {
+      const ht = pt[0] - tt[0],
+        Lt = pt[1] - tt[1],
+        Rt = pt[2] - tt[2];
+      return Math.sqrt(ht * ht + Lt * Lt + Rt * Rt)
     }
 
-    function he(ee, Qe, je, le, Me, ae) {
-      for (let Re = 0; Re < 3; Re++) ae[Re] = Me ? ee[Re] * le : je[Re] - Qe[Re];
-      return Me && function(ee, Qe) {
-        const je = pe(ee);
-        if (je > Qe) {
-          const le = Qe / je;
-          ee[0] *= le, ee[1] *= le, ee[2] *= le
+    function Bt(tt, pt, ht, Lt, Rt, At) {
+      for (let bt = 0; bt < 3; bt++) At[bt] = Rt ? tt[bt] * Lt : ht[bt] - pt[bt];
+      return Rt && function(tt, pt) {
+        const ht = ot(tt);
+        if (ht > pt) {
+          const Lt = pt / ht;
+          tt[0] *= Lt, tt[1] *= Lt, tt[2] *= Lt
         }
-      }(ae, 3 * Se(Qe, je)), ae
+      }(At, 3 * Yt(pt, ht)), At
     }
 
-    function Ge(ee, Qe, je, le) {
-      for (let Me = 0; Me < 3; Me++) le[Me] = 6 * (Qe[Me] - ee[Me]) - 2 * je[Me];
-      if (pe(le) < me)
-        for (let Me = 0; Me < 3; Me++) le[Me] = Qe[Me] - ee[Me];
-      return le
+    function Dt(tt, pt, ht, Lt) {
+      for (let Rt = 0; Rt < 3; Rt++) Lt[Rt] = 6 * (pt[Rt] - tt[Rt]) - 2 * ht[Rt];
+      if (ot(Lt) < qt)
+        for (let Rt = 0; Rt < 3; Rt++) Lt[Rt] = pt[Rt] - tt[Rt];
+      return Lt
     }
 
-    function Fe(ee, Qe) {
-      return [2 * Qe[0] - ee[0], 2 * Qe[1] - ee[1], 2 * Qe[2] - ee[2]]
+    function Mt(tt, pt) {
+      return [2 * pt[0] - tt[0], 2 * pt[1] - tt[1], 2 * pt[2] - tt[2]]
     }
 
-    function ge(ee, Qe, je, le, Me, ae, Re) {
-      if (!ae && !Re) return 0;
-      const ne = ae ? ee : 2 * Qe - je,
-        Ye = Re ? je : 2 * Qe - ee,
-        re = ae ? le : Me,
-        oe = Re ? Me : le,
-        Ke = (Qe - ne) / re,
-        ie = (Ye - Qe) / oe;
-      if (Ke * ie <= 0) return 0;
-      const Ae = (Ye - ne) / (re + oe),
-        we = 3 * Math.min(Math.abs(Ke), Math.abs(ie));
-      return Math.max(-we, Math.min(we, Ae))
+    function Ct(tt, pt, ht, Lt, Rt, At, bt) {
+      if (!At && !bt) return 0;
+      const Ut = At ? tt : 2 * pt - ht,
+        Gt = bt ? ht : 2 * pt - tt,
+        et = At ? Lt : Rt,
+        kt = bt ? Rt : Lt,
+        mt = (pt - Ut) / et,
+        Tt = (Gt - pt) / kt;
+      if (mt * Tt <= 0) return 0;
+      const Ot = (Gt - Ut) / (et + kt),
+        rt = 3 * Math.min(Math.abs(mt), Math.abs(Tt));
+      return Math.max(-rt, Math.min(rt, Ot))
     }
 
-    function te(ee, Qe, je, le, Me, ae, Re) {
+    function jt(tt, pt, ht, Lt, Rt, At, bt) {
       const {
-        u: ne,
-        segmentMs: Ye
-      } = ee;
-      if (!ee.curved) return je + (le - je) * ne;
-      return ce(je, ge(Qe, je, le, ee.beforeMs, Ye, ae, !0) * Ye, le, ge(je, le, Me, Ye, ee.afterMs, !0, Re) * Ye, ne)
+        u: Ut,
+        segmentMs: Gt
+      } = tt;
+      if (!tt.curved) return ht + (Lt - ht) * Ut;
+      return It(ht, Ct(pt, ht, Lt, tt.beforeMs, Gt, At, !0) * Gt, Lt, Ct(ht, Lt, Rt, Gt, tt.afterMs, !0, bt) * Gt, Ut)
     }
 
-    function Be(ee) {
-      return Math.abs(ee.pitch) >= Me.e
+    function lt(tt) {
+      return Math.abs(tt.pitch) >= Rt.c
     }
-    class ze {
-      constructor(ee, Qe, je, le, Me) {
-        this.nodes = ee, this.prevNodes = je, this.nextNodes = le, this.tangents = void 0, this.derivative = [0, 0, 0], this.beforeAngles = {
+    class Xt {
+      constructor(tt, pt, ht, Lt, Rt) {
+        this.nodes = tt, this.prevNodes = ht, this.nextNodes = Lt, this.tangents = void 0, this.derivative = [0, 0, 0], this.beforeAngles = {
           heading: 0,
           pitch: 0
         }, this.fromAngles = {
@@ -518,84 +518,84 @@ export const modules = {
         }, this.borrowedAngles = {
           heading: 0,
           pitch: 0
-        }, this.tangents = ee.map(((ee, je) => this.nodeTangent(Qe, Me, je)))
+        }, this.tangents = tt.map(((tt, ht) => this.nodeTangent(pt, Rt, ht)))
       }
-      sample(ee, Qe, je) {
+      sample(tt, pt, ht) {
         const {
-          index: le,
-          toIndex: ae,
-          segmentMs: Re,
-          curved: ne
-        } = ee, Ye = this.fromAngles, re = this.toAngles, oe = this.nodeAngles(le, je.position, Qe, Ye), Ke = this.nodeAngles(ae, je.position, Qe, re);
-        if (Re > 0 && "aim" !== oe && "aim" !== Ke && this.liveTangent(ee, Ye)) return je.heading = (0, Me.F)(Ye.heading), void(je.pitch = Ye.pitch);
-        if ("none" === oe && "none" === Ke) return;
-        !ne && Re > 0 && ("tangent" === oe && this.liveTangent(ee, Ye), "tangent" === Ke && this.liveTangent(ee, re)), "none" === oe ? (0, Me.o)(re, Ye) : "none" === Ke && (0, Me.o)(Ye, re);
-        const ie = ne && ee.beforeIndex >= 0 && "none" !== this.nodeAngles(ee.beforeIndex, je.position, Qe, this.beforeAngles),
-          Ae = ne && ee.afterIndex >= 0 && "none" !== this.nodeAngles(ee.afterIndex, je.position, Qe, this.afterAngles),
-          we = (0, Me.I)(Ye.heading, re.heading),
-          fe = te(ee, ie ? (0, Me.I)(Ye.heading, this.beforeAngles.heading) : 0, Ye.heading, we, Ae ? (0, Me.I)(we, this.afterAngles.heading) : 0, ie, Ae);
-        je.heading = (0, Me.F)(fe), je.pitch = (0, Me.m)(te(ee, this.beforeAngles.pitch, Ye.pitch, re.pitch, this.afterAngles.pitch, ie, Ae))
+          index: Lt,
+          toIndex: At,
+          segmentMs: bt,
+          curved: Ut
+        } = tt, Gt = this.fromAngles, et = this.toAngles, kt = this.nodeAngles(Lt, ht.position, pt, Gt), mt = this.nodeAngles(At, ht.position, pt, et);
+        if (bt > 0 && "aim" !== kt && "aim" !== mt && this.liveTangent(tt, Gt)) return ht.heading = (0, Rt.y)(Gt.heading), void(ht.pitch = Gt.pitch);
+        if ("none" === kt && "none" === mt) return;
+        !Ut && bt > 0 && ("tangent" === kt && this.liveTangent(tt, Gt), "tangent" === mt && this.liveTangent(tt, et)), "none" === kt ? (0, Rt.m)(et, Gt) : "none" === mt && (0, Rt.m)(Gt, et);
+        const Tt = Ut && tt.beforeIndex >= 0 && "none" !== this.nodeAngles(tt.beforeIndex, ht.position, pt, this.beforeAngles),
+          Ot = Ut && tt.afterIndex >= 0 && "none" !== this.nodeAngles(tt.afterIndex, ht.position, pt, this.afterAngles),
+          rt = (0, Rt.D)(Gt.heading, et.heading),
+          ft = jt(tt, Tt ? (0, Rt.D)(Gt.heading, this.beforeAngles.heading) : 0, Gt.heading, rt, Ot ? (0, Rt.D)(rt, this.afterAngles.heading) : 0, Tt, Ot);
+        ht.heading = (0, Rt.y)(ft), ht.pitch = (0, Rt.j)(jt(tt, this.beforeAngles.pitch, Gt.pitch, et.pitch, this.afterAngles.pitch, Tt, Ot))
       }
-      nodeAngles(ee, Qe, je, le) {
-        const Me = this.rawNodeAngles(ee, Qe, je, le);
-        return "none" !== Me && Be(le) && !this.borrowHeading(this.prevNodes[ee], Qe, je, le) && this.borrowHeading(this.nextNodes[ee], Qe, je, le), Me
+      nodeAngles(tt, pt, ht, Lt) {
+        const Rt = this.rawNodeAngles(tt, pt, ht, Lt);
+        return "none" !== Rt && lt(Lt) && !this.borrowHeading(this.prevNodes[tt], pt, ht, Lt) && this.borrowHeading(this.nextNodes[tt], pt, ht, Lt), Rt
       }
-      borrowHeading(ee, Qe, je, le) {
-        const Me = this.borrowedAngles;
-        return !(ee < 0 || "none" === this.rawNodeAngles(ee, Qe, je, Me) || Be(Me)) && (le.heading = Me.heading, !0)
+      borrowHeading(tt, pt, ht, Lt) {
+        const Rt = this.borrowedAngles;
+        return !(tt < 0 || "none" === this.rawNodeAngles(tt, pt, ht, Rt) || lt(Rt)) && (Lt.heading = Rt.heading, !0)
       }
-      rawNodeAngles(ee, Qe, je, le) {
-        const ae = this.nodes[ee].keyframe;
-        if (ae.lookDirection) return (0, Me.s)(ae.lookDirection, le), "aim";
-        if (void 0 !== ae.lookAt) {
-          const ee = je(ae.lookAt);
-          if (ee) return (0, Me.C)(Qe, ee, le), "aim"
+      rawNodeAngles(tt, pt, ht, Lt) {
+        const At = this.nodes[tt].keyframe;
+        if (At.lookDirection) return (0, Rt.p)(At.lookDirection, Lt), "aim";
+        if (void 0 !== At.lookAt) {
+          const tt = ht(At.lookAt);
+          if (tt) return (0, Rt.v)(pt, tt, Lt), "aim"
         }
-        const Re = this.tangents[ee];
-        return Re ? ((0, Me.o)(Re, le), "tangent") : "none"
+        const bt = this.tangents[tt];
+        return bt ? ((0, Rt.m)(bt, Lt), "tangent") : "none"
       }
-      liveTangent(ee, Qe) {
-        const je = this.nodes[ee.index].position,
-          le = this.nodes[ee.toIndex].position,
-          ae = this.derivative;
-        for (let Me = 0; Me < 3; Me++) ae[Me] = ve(je[Me], ee.fromTangent[Me], le[Me], ee.toTangent[Me], ee.u);
-        return pe(ae) > 1e-9 ? ((0, Me.s)(ae, Qe), !0) : !(Se(je, le) < me) && ((0, Me.s)(Ge(je, le, ee.u < .5 ? ee.toTangent : ee.fromTangent, ae), Qe), !0)
+      liveTangent(tt, pt) {
+        const ht = this.nodes[tt.index].position,
+          Lt = this.nodes[tt.toIndex].position,
+          At = this.derivative;
+        for (let Rt = 0; Rt < 3; Rt++) At[Rt] = Qt(ht[Rt], tt.fromTangent[Rt], Lt[Rt], tt.toTangent[Rt], tt.u);
+        return ot(At) > 1e-9 ? ((0, Rt.p)(At, pt), !0) : !(Yt(ht, Lt) < qt) && ((0, Rt.p)(Dt(ht, Lt, tt.u < .5 ? tt.toTangent : tt.fromTangent, At), pt), !0)
       }
-      nodeTangent(ee, Qe, je) {
-        var le;
-        const ae = ee[je];
-        if (pe(ae) > 1e-9) return (0, Me.s)(ae, {
+      nodeTangent(tt, pt, ht) {
+        var Lt;
+        const At = tt[ht];
+        if (ot(At) > 1e-9) return (0, Rt.p)(At, {
           heading: 0,
           pitch: 0
         });
-        const Re = null !== (le = this.restDirectionTo(je, je + 1, ee, Qe)) && void 0 !== le ? le : this.restDirectionTo(je, je - 1, ee, Qe);
-        return Re ? (0, Me.s)(Re, {
+        const bt = null !== (Lt = this.restDirectionTo(ht, ht + 1, tt, pt)) && void 0 !== Lt ? Lt : this.restDirectionTo(ht, ht - 1, tt, pt);
+        return bt ? (0, Rt.p)(bt, {
           heading: 0,
           pitch: 0
         }) : null
       }
-      restDirectionTo(ee, Qe, je, le) {
-        const Me = this.nodes[ee],
-          ae = this.nodes[Qe];
-        if (!ae || Se(Me.position, ae.position) < me) return null;
-        const [Re, ne] = Qe > ee ? [Me, ae] : [ae, Me], Ye = he(je[Qe], Re.position, ne.position, ne.timeMs - Re.timeMs, le, [0, 0, 0]);
-        return Ge(Re.position, ne.position, Ye, [0, 0, 0])
+      restDirectionTo(tt, pt, ht, Lt) {
+        const Rt = this.nodes[tt],
+          At = this.nodes[pt];
+        if (!At || Yt(Rt.position, At.position) < qt) return null;
+        const [bt, Ut] = pt > tt ? [Rt, At] : [At, Rt], Gt = Bt(ht[pt], bt.position, Ut.position, Ut.timeMs - bt.timeMs, Lt, [0, 0, 0]);
+        return Dt(bt.position, Ut.position, Gt, [0, 0, 0])
       }
     }
 
-    function Le(ee, Qe) {
-      const je = ee.lookDirection || Qe.lookDirection ? function(ee, Qe) {
-        if (!ee || !Qe) return ee === Qe;
-        const je = pe(ee),
-          le = pe(Qe);
-        return Math.hypot(ee[0] / je - Qe[0] / le, ee[1] / je - Qe[1] / le, ee[2] / je - Qe[2] / le) < me
-      }(ee.lookDirection, Qe.lookDirection) : (le = ee.lookAt, Me = Qe.lookAt, "object" !== typeof le || "object" !== typeof Me ? le === Me : Se(le, Me) < me);
-      var le, Me;
-      return Se(ee.position, Qe.position) < me && ee.fov === Qe.fov && je
+    function st(tt, pt) {
+      const ht = tt.lookDirection || pt.lookDirection ? function(tt, pt) {
+        if (!tt || !pt) return tt === pt;
+        const ht = ot(tt),
+          Lt = ot(pt);
+        return Math.hypot(tt[0] / ht - pt[0] / Lt, tt[1] / ht - pt[1] / Lt, tt[2] / ht - pt[2] / Lt) < qt
+      }(tt.lookDirection, pt.lookDirection) : (Lt = tt.lookAt, Rt = pt.lookAt, "object" !== typeof Lt || "object" !== typeof Rt ? Lt === Rt : Yt(Lt, Rt) < qt);
+      var Lt, Rt;
+      return Yt(tt.position, pt.position) < qt && tt.fov === pt.fov && ht
     }
-    class Te {
-      constructor(ee, Qe, je) {
-        if (this.smooth = Qe, this.nodes = void 0, this.velocities = void 0, this.prevNodes = void 0, this.nextNodes = void 0, this.prevGaps = void 0, this.nextGaps = void 0, this.loopMs = void 0, this.aim = void 0, this.segment = {
+    class dt {
+      constructor(tt, pt, ht) {
+        if (this.smooth = pt, this.nodes = void 0, this.velocities = void 0, this.prevNodes = void 0, this.nextNodes = void 0, this.prevGaps = void 0, this.nextGaps = void 0, this.loopMs = void 0, this.aim = void 0, this.segment = {
             index: 0,
             toIndex: 0,
             u: 0,
@@ -607,366 +607,366 @@ export const modules = {
             afterMs: 0,
             fromTangent: [0, 0, 0],
             toTangent: [0, 0, 0]
-          }, 0 === ee.length) throw new Error("A camera path needs at least one keyframe");
-        for (let ae = 1; ae < ee.length; ae++)
-          if (!(ee[ae].timeMs > ee[ae - 1].timeMs)) throw new Error("Camera path keyframe times must strictly increase");
-        this.nodes = ee.map((ee => {
-          var Qe;
+          }, 0 === tt.length) throw new Error("A camera path needs at least one keyframe");
+        for (let At = 1; At < tt.length; At++)
+          if (!(tt[At].timeMs > tt[At - 1].timeMs)) throw new Error("Camera path keyframe times must strictly increase");
+        this.nodes = tt.map((tt => {
+          var pt;
           return {
-            timeMs: ee.timeMs,
-            position: [...ee.position],
-            keyframe: ee,
-            easing: (0, ae.l)(null !== (Qe = ee.easing) && void 0 !== Qe ? Qe : "linear")
+            timeMs: tt.timeMs,
+            position: [...tt.position],
+            keyframe: tt,
+            easing: (0, At.q)(null !== (pt = tt.easing) && void 0 !== pt ? pt : "linear")
           }
         }));
-        const le = this.nodes[0],
-          Me = this.nodes[this.nodes.length - 1],
-          Re = je && this.nodes.length > 1;
-        Re && !Le(le.keyframe, Me.keyframe) && this.nodes.push({
-          ...le,
-          timeMs: Me.timeMs + (Me.timeMs - le.timeMs) / (this.nodes.length - 1)
-        }), this.loopMs = Re ? this.nodes[this.nodes.length - 1].timeMs - le.timeMs : 0, this.prevNodes = this.nodes.map(((ee, Qe) => this.neighbour(Qe, -1))), this.nextNodes = this.nodes.map(((ee, Qe) => this.neighbour(Qe, 1))), this.prevGaps = this.prevNodes.map(((ee, Qe) => ee >= 0 ? this.gapMs(Qe, -1) : 0)), this.nextGaps = this.nextNodes.map(((ee, Qe) => ee >= 0 ? this.gapMs(Qe, 1) : 0)), this.velocities = this.nodes.map(((ee, Qe) => {
-          const je = this.prevNodes[Qe],
-            le = this.nextNodes[Qe];
-          return function(ee, Qe, je, le, Me, ae) {
-            if (ae[0] = 0, ae[1] = 0, ae[2] = 0, !ee && !je) return ae;
-            const Re = null !== ee && void 0 !== ee ? ee : Fe(null !== je && void 0 !== je ? je : Qe, Qe),
-              ne = null !== je && void 0 !== je ? je : Fe(null !== ee && void 0 !== ee ? ee : Qe, Qe),
-              Ye = ee ? le : Me,
-              re = je ? Me : le,
-              oe = Se(Re, Qe),
-              Ke = Se(Qe, ne);
-            if (oe < me || Ke < me) return ae;
-            const ie = Math.sqrt(oe),
-              Ae = Math.sqrt(Ke),
-              we = (ie + Ae) / (Ye + re);
-            for (let fe = 0; fe < 3; fe++) {
-              const ee = (Qe[fe] - Re[fe]) / ie - (ne[fe] - Re[fe]) / (ie + Ae) + (ne[fe] - Qe[fe]) / Ae;
-              ae[fe] = ee * we
+        const Lt = this.nodes[0],
+          Rt = this.nodes[this.nodes.length - 1],
+          bt = ht && this.nodes.length > 1;
+        bt && !st(Lt.keyframe, Rt.keyframe) && this.nodes.push({
+          ...Lt,
+          timeMs: Rt.timeMs + (Rt.timeMs - Lt.timeMs) / (this.nodes.length - 1)
+        }), this.loopMs = bt ? this.nodes[this.nodes.length - 1].timeMs - Lt.timeMs : 0, this.prevNodes = this.nodes.map(((tt, pt) => this.neighbour(pt, -1))), this.nextNodes = this.nodes.map(((tt, pt) => this.neighbour(pt, 1))), this.prevGaps = this.prevNodes.map(((tt, pt) => tt >= 0 ? this.gapMs(pt, -1) : 0)), this.nextGaps = this.nextNodes.map(((tt, pt) => tt >= 0 ? this.gapMs(pt, 1) : 0)), this.velocities = this.nodes.map(((tt, pt) => {
+          const ht = this.prevNodes[pt],
+            Lt = this.nextNodes[pt];
+          return function(tt, pt, ht, Lt, Rt, At) {
+            if (At[0] = 0, At[1] = 0, At[2] = 0, !tt && !ht) return At;
+            const bt = null !== tt && void 0 !== tt ? tt : Mt(null !== ht && void 0 !== ht ? ht : pt, pt),
+              Ut = null !== ht && void 0 !== ht ? ht : Mt(null !== tt && void 0 !== tt ? tt : pt, pt),
+              Gt = tt ? Lt : Rt,
+              et = ht ? Rt : Lt,
+              kt = Yt(bt, pt),
+              mt = Yt(pt, Ut);
+            if (kt < qt || mt < qt) return At;
+            const Tt = Math.sqrt(kt),
+              Ot = Math.sqrt(mt),
+              rt = (Tt + Ot) / (Gt + et);
+            for (let ft = 0; ft < 3; ft++) {
+              const tt = (pt[ft] - bt[ft]) / Tt - (Ut[ft] - bt[ft]) / (Tt + Ot) + (Ut[ft] - pt[ft]) / Ot;
+              At[ft] = tt * rt
             }
-            return ae
-          }(je >= 0 ? this.nodes[je].position : null, ee.position, le >= 0 ? this.nodes[le].position : null, this.prevGaps[Qe], this.nextGaps[Qe], [0, 0, 0])
-        })), this.aim = new ze(this.nodes, this.velocities, this.prevNodes, this.nextNodes, Qe)
+            return At
+          }(ht >= 0 ? this.nodes[ht].position : null, tt.position, Lt >= 0 ? this.nodes[Lt].position : null, this.prevGaps[pt], this.nextGaps[pt], [0, 0, 0])
+        })), this.aim = new Xt(this.nodes, this.velocities, this.prevNodes, this.nextNodes, pt)
       }
-      sample(ee, Qe, je, le) {
-        const Me = this.findSegment(this.pathTime(ee));
-        this.samplePosition(Me, le.position), this.aim.sample(Me, Qe, le);
+      sample(tt, pt, ht, Lt) {
+        const Rt = this.findSegment(this.pathTime(tt));
+        this.samplePosition(Rt, Lt.position), this.aim.sample(Rt, pt, Lt);
         const {
-          beforeIndex: ae,
-          afterIndex: Re
-        } = Me;
-        le.fov = te(Me, ae >= 0 ? this.fovAt(ae, je) : 0, this.fovAt(Me.index, je), this.fovAt(Me.toIndex, je), Re >= 0 ? this.fovAt(Re, je) : 0, ae >= 0, Re >= 0)
+          beforeIndex: At,
+          afterIndex: bt
+        } = Rt;
+        Lt.fov = jt(Rt, At >= 0 ? this.fovAt(At, ht) : 0, this.fovAt(Rt.index, ht), this.fovAt(Rt.toIndex, ht), bt >= 0 ? this.fovAt(bt, ht) : 0, At >= 0, bt >= 0)
       }
-      pathTime(ee) {
-        const Qe = this.nodes[0].timeMs;
-        if (this.loopMs <= 0 || ee <= Qe) return ee;
-        const je = ee - Qe;
-        return Qe + je - this.loopMs * Math.floor(je / this.loopMs)
+      pathTime(tt) {
+        const pt = this.nodes[0].timeMs;
+        if (this.loopMs <= 0 || tt <= pt) return tt;
+        const ht = tt - pt;
+        return pt + ht - this.loopMs * Math.floor(ht / this.loopMs)
       }
-      findSegment(ee) {
-        const Qe = this.nodes,
-          je = this.segment;
-        let le = je.index;
-        for (ee < Qe[le].timeMs && (le = 0); le < Qe.length - 2 && Qe[le + 1].timeMs <= ee;) le++;
-        const Me = Math.min(le + 1, Qe.length - 1),
-          Re = Qe[Me].timeMs - Qe[le].timeMs;
-        return je.index = le, je.toIndex = Me, je.segmentMs = Re, je.u = Re > 0 ? (0, ae.j)((ee - Qe[le].timeMs) / Re, Qe[le].easing) : 1, je.curved = this.smooth && Re > 0, je.beforeIndex = this.prevNodes[le], je.afterIndex = this.nextNodes[Me], je.beforeMs = this.prevGaps[le], je.afterMs = this.nextGaps[Me], je
+      findSegment(tt) {
+        const pt = this.nodes,
+          ht = this.segment;
+        let Lt = ht.index;
+        for (tt < pt[Lt].timeMs && (Lt = 0); Lt < pt.length - 2 && pt[Lt + 1].timeMs <= tt;) Lt++;
+        const Rt = Math.min(Lt + 1, pt.length - 1),
+          bt = pt[Rt].timeMs - pt[Lt].timeMs;
+        return ht.index = Lt, ht.toIndex = Rt, ht.segmentMs = bt, ht.u = bt > 0 ? (0, At.n)((tt - pt[Lt].timeMs) / bt, pt[Lt].easing) : 1, ht.curved = this.smooth && bt > 0, ht.beforeIndex = this.prevNodes[Lt], ht.afterIndex = this.nextNodes[Rt], ht.beforeMs = this.prevGaps[Lt], ht.afterMs = this.nextGaps[Rt], ht
       }
-      samplePosition(ee, Qe) {
+      samplePosition(tt, pt) {
         const {
-          fromTangent: je,
-          toTangent: le,
-          curved: Me
-        } = ee, ae = this.nodes[ee.index].position, Re = this.nodes[ee.toIndex].position;
-        he(this.velocities[ee.index], ae, Re, ee.segmentMs, Me, je), he(this.velocities[ee.toIndex], ae, Re, ee.segmentMs, Me, le);
-        const ne = ee.u;
-        for (let Ye = 0; Ye < 3; Ye++) Qe[Ye] = Me ? ce(ae[Ye], je[Ye], Re[Ye], le[Ye], ne) : ae[Ye] + (Re[Ye] - ae[Ye]) * ne
+          fromTangent: ht,
+          toTangent: Lt,
+          curved: Rt
+        } = tt, At = this.nodes[tt.index].position, bt = this.nodes[tt.toIndex].position;
+        Bt(this.velocities[tt.index], At, bt, tt.segmentMs, Rt, ht), Bt(this.velocities[tt.toIndex], At, bt, tt.segmentMs, Rt, Lt);
+        const Ut = tt.u;
+        for (let Gt = 0; Gt < 3; Gt++) pt[Gt] = Rt ? It(At[Gt], ht[Gt], bt[Gt], Lt[Gt], Ut) : At[Gt] + (bt[Gt] - At[Gt]) * Ut
       }
-      fovAt(ee, Qe) {
-        var je;
-        return null !== (je = this.nodes[ee].keyframe.fov) && void 0 !== je ? je : Qe
+      fovAt(tt, pt) {
+        var ht;
+        return null !== (ht = this.nodes[tt].keyframe.fov) && void 0 !== ht ? ht : pt
       }
-      neighbour(ee, Qe) {
-        const je = this.nodes.length - 1,
-          le = ee + Qe;
-        return le >= 0 && le <= je ? le : this.loopMs <= 0 || je < 2 ? -1 : le < 0 ? je - 1 : 1
+      neighbour(tt, pt) {
+        const ht = this.nodes.length - 1,
+          Lt = tt + pt;
+        return Lt >= 0 && Lt <= ht ? Lt : this.loopMs <= 0 || ht < 2 ? -1 : Lt < 0 ? ht - 1 : 1
       }
-      gapMs(ee, Qe) {
-        const je = this.nodes.length - 1;
-        if (1 === Qe) {
-          const Qe = ee === je ? 0 : ee;
-          return this.nodes[Qe + 1].timeMs - this.nodes[Qe].timeMs
+      gapMs(tt, pt) {
+        const ht = this.nodes.length - 1;
+        if (1 === pt) {
+          const pt = tt === ht ? 0 : tt;
+          return this.nodes[pt + 1].timeMs - this.nodes[pt].timeMs
         }
-        const le = 0 === ee ? je : ee;
-        return this.nodes[le].timeMs - this.nodes[le - 1].timeMs
+        const Lt = 0 === tt ? ht : tt;
+        return this.nodes[Lt].timeMs - this.nodes[Lt - 1].timeMs
       }
     }
 
-    function Ue(ee, Qe, je) {
-      return null !== je && Number.isFinite(je) ? (ee.set(Qe, je), je) : ee.get(Qe)
+    function Wt(tt, pt, ht) {
+      return null !== ht && Number.isFinite(ht) ? (tt.set(pt, ht), ht) : tt.get(pt)
     }
-    class qe {
-      constructor(ee) {
-        this.dK = ee, this.lastFeet = new Map, this.lastAimPoints = new Map, this.lastHeadings = new Map, this.lastPitches = new Map, this.lastLookHeadings = new Map, this.readFeet = void 0, this.readAimPoint = void 0, this.readFeet = Qe => ee.getEntityPosition(Qe), this.readAimPoint = Qe => ee.getEntityAimPoint(Qe)
+    class ut {
+      constructor(tt) {
+        this.Zm = tt, this.lastFeet = new Map, this.lastAimPoints = new Map, this.lastHeadings = new Map, this.lastPitches = new Map, this.lastLookHeadings = new Map, this.readFeet = void 0, this.readAimPoint = void 0, this.readFeet = pt => tt.getEntityPosition(pt), this.readAimPoint = pt => tt.getEntityAimPoint(pt)
       }
-      aimPoint(ee) {
-        return "string" !== typeof ee ? (0, Ye.o)(ee, 3) ? ee : null : this.resolve(ee, this.readAimPoint, this.lastAimPoints)
+      aimPoint(tt) {
+        return "string" !== typeof tt ? (0, Gt.k)(tt, 3) ? tt : null : this.resolve(tt, this.readAimPoint, this.lastAimPoints)
       }
-      currentAimPoint(ee) {
-        const Qe = "string" === typeof ee ? this.dK.getEntityAimPoint(ee) : ee;
-        return Qe && (0, Ye.o)(Qe, 3) ? Qe : null
+      currentAimPoint(tt) {
+        const pt = "string" === typeof tt ? this.Zm.getEntityAimPoint(tt) : tt;
+        return pt && (0, Gt.k)(pt, 3) ? pt : null
       }
-      feetPosition(ee) {
-        return this.resolve(ee, this.readFeet, this.lastFeet)
+      feetPosition(tt) {
+        return this.resolve(tt, this.readFeet, this.lastFeet)
       }
-      heading(ee) {
-        const Qe = Ue(this.lastHeadings, ee, this.dK.getEntityHeading(ee));
-        return void 0 !== Qe ? Qe : ee === this.dK.localPlayerId ? 0 : this.heading(this.dK.localPlayerId)
+      heading(tt) {
+        const pt = Wt(this.lastHeadings, tt, this.Zm.getEntityHeading(tt));
+        return void 0 !== pt ? pt : tt === this.Zm.localPlayerId ? 0 : this.heading(this.Zm.localPlayerId)
       }
-      pitch(ee) {
-        var Qe;
-        return null !== (Qe = Ue(this.lastPitches, ee, this.dK.getEntityPitch(ee))) && void 0 !== Qe ? Qe : 0
+      pitch(tt) {
+        var pt;
+        return null !== (pt = Wt(this.lastPitches, tt, this.Zm.getEntityPitch(tt))) && void 0 !== pt ? pt : 0
       }
-      lookHeading(ee) {
-        var Qe;
-        return null !== (Qe = Ue(this.lastLookHeadings, ee, this.dK.getEntityLookHeading(ee))) && void 0 !== Qe ? Qe : this.heading(ee)
+      lookHeading(tt) {
+        var pt;
+        return null !== (pt = Wt(this.lastLookHeadings, tt, this.Zm.getEntityLookHeading(tt))) && void 0 !== pt ? pt : this.heading(tt)
       }
-      resolve(ee, Qe, je) {
-        const le = Qe(ee);
-        let Me = je.get(ee);
-        return le && (0, Ye.o)(le, 3) ? (Me || (Me = [0, 0, 0], je.set(ee, Me)), Me[0] = le[0], Me[1] = le[1], Me[2] = le[2], Me) : Me || (ee === this.dK.localPlayerId ? null : this.resolve(this.dK.localPlayerId, Qe, je))
+      resolve(tt, pt, ht) {
+        const Lt = pt(tt);
+        let Rt = ht.get(tt);
+        return Lt && (0, Gt.k)(Lt, 3) ? (Rt || (Rt = [0, 0, 0], ht.set(tt, Rt)), Rt[0] = Lt[0], Rt[1] = Lt[1], Rt[2] = Lt[2], Rt) : Rt || (tt === this.Zm.localPlayerId ? null : this.resolve(this.Zm.localPlayerId, pt, ht))
       }
     }
-    const Je = 20 * Math.PI / 180,
-      We = Math.cos(Je);
-    class Ce {
+    const Pt = 20 * Math.PI / 180,
+      gt = Math.cos(Pt);
+    class Ft {
       constructor() {
-        this.distance = -1, this.nearest = new Float64Array(8).fill(1 / 0), this.nearestDir = new Float64Array(24), this.slice = 0, this.sliceLeftMs = 50
+        this.LO = -1, this.nearest = new Float64Array(8).fill(1 / 0), this.nearestDir = new Float64Array(24), this.slice = 0, this.sliceLeftMs = 50
       }
-      update(ee, Qe, je, le) {
-        this.advance(le);
-        const Me = this.slice;
-        ee < Qe && (ee < this.nearest[Me] || !this.holdsAlong(Me, je)) && (this.nearest[Me] = ee, this.nearestDir.set(je, 3 * Me));
-        let ae = Math.min(ee, Qe);
-        for (let Ye = 0; Ye < 8; Ye++) this.nearest[Ye] < ae && this.holdsAlong(Ye, je) && (ae = this.nearest[Ye]);
-        const Re = this.distance,
-          ne = Re < 0 || ae <= Re ? ae : ae + (Re - ae) * Math.exp(-le / 150);
-        return Qe - ne < .001 ? (this.reset(), Qe) : (this.distance = ne, ne)
+      update(tt, pt, ht, Lt) {
+        this.advance(Lt);
+        const Rt = this.slice;
+        tt < pt && (tt < this.nearest[Rt] || !this.holdsAlong(Rt, ht)) && (this.nearest[Rt] = tt, this.nearestDir.set(ht, 3 * Rt));
+        let At = Math.min(tt, pt);
+        for (let Gt = 0; Gt < 8; Gt++) this.nearest[Gt] < At && this.holdsAlong(Gt, ht) && (At = this.nearest[Gt]);
+        const bt = this.LO,
+          Ut = bt < 0 || At <= bt ? At : At + (bt - At) * Math.exp(-Lt / 150);
+        return pt - Ut < .001 ? (this.reset(), pt) : (this.LO = Ut, Ut)
       }
       reset() {
-        this.distance = -1, this.clearHold()
+        this.LO = -1, this.clearHold()
       }
-      fC(ee) {
-        this.distance = ee.distance, this.nearest.set(ee.nearest), this.nearestDir.set(ee.nearestDir), this.slice = ee.slice, this.sliceLeftMs = ee.sliceLeftMs
+      Jw(tt) {
+        this.LO = tt.LO, this.nearest.set(tt.nearest), this.nearestDir.set(tt.nearestDir), this.slice = tt.slice, this.sliceLeftMs = tt.sliceLeftMs
       }
       clearHold() {
         this.nearest.fill(1 / 0), this.slice = 0, this.sliceLeftMs = 50
       }
-      holdsAlong(ee, Qe) {
-        const je = 3 * ee;
-        return Qe[0] * this.nearestDir[je] + Qe[1] * this.nearestDir[je + 1] + Qe[2] * this.nearestDir[je + 2] >= We
+      holdsAlong(tt, pt) {
+        const ht = 3 * tt;
+        return pt[0] * this.nearestDir[ht] + pt[1] * this.nearestDir[ht + 1] + pt[2] * this.nearestDir[ht + 2] >= gt
       }
-      advance(ee) {
-        if (ee >= 400) this.clearHold();
+      advance(tt) {
+        if (tt >= 400) this.clearHold();
         else
-          for (this.sliceLeftMs -= ee; this.sliceLeftMs <= 0;) this.slice = (this.slice + 1) % 8, this.nearest[this.slice] = 1 / 0, this.sliceLeftMs += 50
+          for (this.sliceLeftMs -= tt; this.sliceLeftMs <= 0;) this.slice = (this.slice + 1) % 8, this.nearest[this.slice] = 1 / 0, this.sliceLeftMs += 50
       }
     }
 
-    function ye(ee) {
+    function nt(tt) {
       return {
-        heading: ee.heading,
-        pitch: ee.pitch
+        heading: tt.heading,
+        pitch: tt.pitch
       }
     }
 
-    function Ie(ee, Qe) {
-      Number.isFinite(ee.heading) && Number.isFinite(ee.pitch) || (0, Me.o)(Qe, ee)
+    function vt(tt, pt) {
+      Number.isFinite(tt.heading) && Number.isFinite(tt.pitch) || (0, Rt.m)(pt, tt)
     }
 
-    function He(ee, Qe, je, le, ae) {
-      if (Qe) return void(0, Me.s)(Qe, ae);
-      const Re = le.aimPoint(je);
-      Re && (0, Me.C)(ee, Re, ae)
+    function Zt(tt, pt, ht, Lt, At) {
+      if (pt) return void(0, Rt.p)(pt, At);
+      const bt = Lt.aimPoint(ht);
+      bt && (0, Rt.v)(tt, bt, At)
     }
-    class se {
-      constructor(ee, Qe, je, le) {
-        this.settings = ee, this.dK = Qe, this.targets = je, this.base = void 0, this.base = ye(le)
+    class yt {
+      constructor(tt, pt, ht, Lt) {
+        this.settings = tt, this.Zm = pt, this.targets = ht, this.base = void 0, this.base = nt(Lt)
       }
-      update(ee, Qe, je) {
-        var le;
-        const Me = this.settings;
-        (0, Ye.g)(Me.position, je.position), He(Me.position, Me.lookDirection, null !== (le = Me.lookAt) && void 0 !== le ? le : this.dK.localPlayerId, this.targets, this.base), Qe.apply(this.base, je), je.fov = we(Me, this.dK)
+      update(tt, pt, ht) {
+        var Lt;
+        const Rt = this.settings;
+        (0, Gt.e)(Rt.position, ht.position), Zt(Rt.position, Rt.lookDirection, null !== (Lt = Rt.lookAt) && void 0 !== Lt ? Lt : this.Zm.localPlayerId, this.targets, this.base), pt.apply(this.base, ht), ht.fov = rt(Rt, this.Zm)
       }
-      continueFrom(ee) {
-        ee instanceof se && (0, Me.o)(ee.base, this.base)
+      continueFrom(tt) {
+        tt instanceof yt && (0, Rt.m)(tt.base, this.base)
       }
-      reset(ee) {
-        Ie(this.base, ee)
+      reset(tt) {
+        vt(this.base, tt)
       }
     }
-    class be {
-      constructor(ee, Qe, je, le) {
-        this.settings = ee, this.dK = Qe, this.targets = je, this.base = void 0, this.goal = void 0, this.lastFeet = [0, 0, 0], this.foundFeet = !1, this.smoothed = [0, 0, 0], this.TN = [0, 0, 0], this.started = !1, this.pull = new Ce, this.toCamera = [0, 0, 0], this.aimOrigin = [0, 0, 0], this.eyeHeading = NaN, this.eyePitch = NaN, this.drag = new oe.b, this.dragged = {
+    class Nt {
+      constructor(tt, pt, ht, Lt) {
+        this.settings = tt, this.Zm = pt, this.targets = ht, this.base = void 0, this.goal = void 0, this.lastFeet = [0, 0, 0], this.foundFeet = !1, this.smoothed = [0, 0, 0], this.sK = [0, 0, 0], this.started = !1, this.pull = new Ft, this.toCamera = [0, 0, 0], this.aimOrigin = [0, 0, 0], this.eyeHeading = NaN, this.eyePitch = NaN, this.drag = new kt.e, this.dragged = {
           heading: 0,
           pitch: 0
-        }, this.base = ye(le), this.goal = [...le.position]
+        }, this.base = nt(Lt), this.goal = [...Lt.position]
       }
-      update(ee, Qe, je, le) {
-        var ae, Re;
-        const ne = this.settings,
-          re = null !== (ae = ne.target) && void 0 !== ae ? ae : this.dK.localPlayerId,
-          oe = this.targets.feetPosition(re),
-          Ke = "eye" === ne.anchor,
-          ie = Ke && !ne.lookDirection && void 0 === ne.lookAt;
-        this.drag.update(le);
-        let Ae = !1;
-        var Ne, Pe;
-        oe && (Ae = this.foundFeet && Se(this.lastFeet, oe) > 32 + .1 * ee, (0, Ye.g)(oe, this.lastFeet), this.foundFeet = !0, this.placeGoal(null !== (Ne = Ke ? this.targets.aimPoint(re) : null) && void 0 !== Ne ? Ne : oe, re), ie || this.drag.orbit(this.goal, null !== (Pe = this.targets.aimPoint(re)) && void 0 !== Pe ? Pe : oe));
-        const me = null !== (Re = ne.smoothMs) && void 0 !== Re ? Re : 0;
-        !this.started || me < 1 || Ae ? ((0, Ye.g)(this.goal, this.smoothed), this.TN.fill(0), this.started = !0) : fe(this.smoothed, this.TN, this.goal, me, ee), Ae && this.pull.reset(), (0, Ye.g)(this.smoothed, je.position);
-        const pe = !0 === ne.avoidTerrain ? this.pullIn(re, ee, je) : 1;
-        let ce = this.goal;
-        if ("target" === ne.offsetSpace) ce = je.position;
-        else if (pe < 1) {
-          ce = this.aimOrigin;
-          for (let ee = 0; ee < 3; ee++) ce[ee] = je.position[ee] + (this.goal[ee] - this.smoothed[ee]) * pe
+      update(tt, pt, ht, Lt) {
+        var At, bt;
+        const Ut = this.settings,
+          et = null !== (At = Ut.target) && void 0 !== At ? At : this.Zm.localPlayerId,
+          kt = this.targets.feetPosition(et),
+          mt = "eye" === Ut.anchor,
+          Tt = mt && !Ut.lookDirection && void 0 === Ut.lookAt;
+        this.drag.update(Lt);
+        let Ot = !1;
+        var Kt, it;
+        kt && (Ot = this.foundFeet && Yt(this.lastFeet, kt) > 32 + .1 * tt, (0, Gt.e)(kt, this.lastFeet), this.foundFeet = !0, this.placeGoal(null !== (Kt = mt ? this.targets.aimPoint(et) : null) && void 0 !== Kt ? Kt : kt, et), Tt || this.drag.orbit(this.goal, null !== (it = this.targets.aimPoint(et)) && void 0 !== it ? it : kt));
+        const qt = null !== (bt = Ut.smoothMs) && void 0 !== bt ? bt : 0;
+        !this.started || qt < 1 || Ot ? ((0, Gt.e)(this.goal, this.smoothed), this.sK.fill(0), this.started = !0) : ft(this.smoothed, this.sK, this.goal, qt, tt), Ot && this.pull.reset(), (0, Gt.e)(this.smoothed, ht.position);
+        const ot = !0 === Ut.avoidTerrain ? this.pullIn(et, tt, ht) : 1;
+        let It = this.goal;
+        if ("target" === Ut.offsetSpace) It = ht.position;
+        else if (ot < 1) {
+          It = this.aimOrigin;
+          for (let tt = 0; tt < 3; tt++) It[tt] = ht.position[tt] + (this.goal[tt] - this.smoothed[tt]) * ot
         }
-        if (ie) {
-          const Qe = this.targets.lookHeading(re),
-            je = this.targets.pitch(re),
-            le = 1 - Math.exp(-ee / 50),
-            ae = (0, Me.F)(this.eyeHeading + (0, Me.G)(this.eyeHeading, Qe) * le),
-            Re = this.eyePitch + (je - this.eyePitch) * le,
-            ne = re !== this.dK.localPlayerId && Number.isFinite(ae) && Number.isFinite(Re) && !Ae;
-          this.eyeHeading = ne ? ae : (0, Me.F)(Qe), this.eyePitch = ne ? Re : je, this.base.heading = this.eyeHeading, this.base.pitch = this.eyePitch
+        if (Tt) {
+          const pt = this.targets.lookHeading(et),
+            ht = this.targets.pitch(et),
+            Lt = 1 - Math.exp(-tt / 50),
+            At = (0, Rt.y)(this.eyeHeading + (0, Rt.C)(this.eyeHeading, pt) * Lt),
+            bt = this.eyePitch + (ht - this.eyePitch) * Lt,
+            Ut = et !== this.Zm.localPlayerId && Number.isFinite(At) && Number.isFinite(bt) && !Ot;
+          this.eyeHeading = Ut ? At : (0, Rt.y)(pt), this.eyePitch = Ut ? bt : ht, this.base.heading = this.eyeHeading, this.base.pitch = this.eyePitch
         } else {
-          var ve;
-          this.eyeHeading = NaN, this.eyePitch = NaN, He(ce, ne.lookDirection, null !== (ve = ne.lookAt) && void 0 !== ve ? ve : re, this.targets, this.base)
+          var Qt;
+          this.eyeHeading = NaN, this.eyePitch = NaN, Zt(It, Ut.lookDirection, null !== (Qt = Ut.lookAt) && void 0 !== Qt ? Qt : et, this.targets, this.base)
         }
-        Qe.apply(ie && this.drag.turned ? this.drag.look(this.base, this.dragged) : this.base, je), je.fov = we(ne, this.dK)
+        pt.apply(Tt && this.drag.turned ? this.drag.look(this.base, this.dragged) : this.base, ht), ht.fov = rt(Ut, this.Zm)
       }
-      continueFrom(ee) {
-        ee instanceof be && (0, le.t)(ee.settings.target, this.settings.target) && ((0, Me.o)(ee.base, this.base), (0, Ye.g)(ee.goal, this.goal), (0, Ye.g)(ee.lastFeet, this.lastFeet), this.foundFeet = ee.foundFeet, (0, Ye.g)(ee.smoothed, this.smoothed), (0, Ye.g)(ee.TN, this.TN), this.started = ee.started, this.eyeHeading = ee.eyeHeading, this.eyePitch = ee.eyePitch, ee.settings.anchor === this.settings.anchor && this.drag.fC(ee.drag), !0 === ee.settings.avoidTerrain && this.pull.fC(ee.pull))
+      continueFrom(tt) {
+        tt instanceof Nt && (0, Lt.q)(tt.settings.target, this.settings.target) && ((0, Rt.m)(tt.base, this.base), (0, Gt.e)(tt.goal, this.goal), (0, Gt.e)(tt.lastFeet, this.lastFeet), this.foundFeet = tt.foundFeet, (0, Gt.e)(tt.smoothed, this.smoothed), (0, Gt.e)(tt.sK, this.sK), this.started = tt.started, this.eyeHeading = tt.eyeHeading, this.eyePitch = tt.eyePitch, tt.settings.anchor === this.settings.anchor && this.drag.Jw(tt.drag), !0 === tt.settings.avoidTerrain && this.pull.Jw(tt.pull))
       }
-      reset(ee) {
-        Ie(this.base, ee), this.TN.fill(0), this.started = !1, this.pull.reset(), this.eyeHeading = NaN, this.eyePitch = NaN
+      reset(tt) {
+        vt(this.base, tt), this.sK.fill(0), this.started = !1, this.pull.reset(), this.eyeHeading = NaN, this.eyePitch = NaN
       }
-      pullIn(ee, Qe, je) {
-        const le = this.targets.aimPoint(ee),
-          Me = je.position,
-          ae = le ? Se(le, Me) : NaN;
-        if (!le || !(ae > 0)) return this.pull.reset(), 1;
-        const Re = this.toCamera;
-        for (let Ye = 0; Ye < 3; Ye++) Re[Ye] = (Me[Ye] - le[Ye]) / ae;
-        const ne = this.pull.update(function(ee, Qe, je, le) {
-          const Me = ee.raycastTerrain(Qe, je, le);
-          return null !== Me && Number.isFinite(Me) ? Math.min(le, Math.max(0, Me - .2)) : le
-        }(this.dK, le, Re, ae), ae, Re, Qe);
-        if (ne >= ae) return 1;
-        for (let Ye = 0; Ye < 3; Ye++) Me[Ye] = le[Ye] + Re[Ye] * ne;
-        return ne / ae
+      pullIn(tt, pt, ht) {
+        const Lt = this.targets.aimPoint(tt),
+          Rt = ht.position,
+          At = Lt ? Yt(Lt, Rt) : NaN;
+        if (!Lt || !(At > 0)) return this.pull.reset(), 1;
+        const bt = this.toCamera;
+        for (let Gt = 0; Gt < 3; Gt++) bt[Gt] = (Rt[Gt] - Lt[Gt]) / At;
+        const Ut = this.pull.update(function(tt, pt, ht, Lt) {
+          const Rt = tt.raycastTerrain(pt, ht, Lt);
+          return null !== Rt && Number.isFinite(Rt) ? Math.min(Lt, Math.max(0, Rt - .2)) : Lt
+        }(this.Zm, Lt, bt, At), At, bt, pt);
+        if (Ut >= At) return 1;
+        for (let Gt = 0; Gt < 3; Gt++) Rt[Gt] = Lt[Gt] + bt[Gt] * Ut;
+        return Ut / At
       }
-      placeGoal(ee, Qe) {
-        const je = this.settings.offset;
-        let le = je[0],
-          Me = je[2];
+      placeGoal(tt, pt) {
+        const ht = this.settings.offset;
+        let Lt = ht[0],
+          Rt = ht[2];
         if ("target" === this.settings.offsetSpace) {
-          const ee = this.targets.heading(Qe),
-            ae = Math.cos(ee),
-            Re = Math.sin(ee);
-          le = je[0] * ae + je[2] * Re, Me = -je[0] * Re + je[2] * ae
+          const tt = this.targets.heading(pt),
+            At = Math.cos(tt),
+            bt = Math.sin(tt);
+          Lt = ht[0] * At + ht[2] * bt, Rt = -ht[0] * bt + ht[2] * At
         }
-        this.goal[0] = ee[0] + le, this.goal[1] = ee[1] + je[1], this.goal[2] = ee[2] + Me
+        this.goal[0] = tt[0] + Lt, this.goal[1] = tt[1] + ht[1], this.goal[2] = tt[2] + Rt
       }
     }
-    class de {
-      constructor(ee, Qe, je, le) {
-        var Me, ae;
-        this.settings = ee, this.dK = Qe, this.sampler = void 0, this.base = void 0, this.resolveTarget = void 0, this.elapsedMs = 0, this.sampler = ee.keyframes.length > 0 ? new Te(ee.keyframes, null === (Me = ee.smooth) || void 0 === Me || Me, null !== (ae = ee.loop) && void 0 !== ae && ae) : null, this.base = (0, Ye.f)(le, (0, Ye.j)()), this.resolveTarget = ee => je.aimPoint(ee)
+    class wt {
+      constructor(tt, pt, ht, Lt) {
+        var Rt, At;
+        this.settings = tt, this.Zm = pt, this.sampler = void 0, this.base = void 0, this.resolveTarget = void 0, this.elapsedMs = 0, this.sampler = tt.keyframes.length > 0 ? new dt(tt.keyframes, null === (Rt = tt.smooth) || void 0 === Rt || Rt, null !== (At = tt.loop) && void 0 !== At && At) : null, this.base = (0, Gt.c)(Lt, (0, Gt.i)()), this.resolveTarget = tt => ht.aimPoint(tt)
       }
-      update(ee, Qe, je) {
-        this.elapsedMs += ee;
-        const le = we(this.settings, this.dK);
-        this.sampler ? this.sampler.sample(this.elapsedMs, this.resolveTarget, le, this.base) : this.base.fov = le, (0, Ye.g)(this.base.position, je.position), je.fov = this.base.fov, Qe.apply(this.base, je)
+      update(tt, pt, ht) {
+        this.elapsedMs += tt;
+        const Lt = rt(this.settings, this.Zm);
+        this.sampler ? this.sampler.sample(this.elapsedMs, this.resolveTarget, Lt, this.base) : this.base.fov = Lt, (0, Gt.e)(this.base.position, ht.position), ht.fov = this.base.fov, pt.apply(this.base, ht)
       }
-      continueFrom(ee) {
-        ee instanceof de && (0, le.t)(ee.settings.keyframes, this.settings.keyframes) && (this.elapsedMs = ee.elapsedMs, (0, Ye.f)(ee.base, this.base))
+      continueFrom(tt) {
+        tt instanceof wt && (0, Lt.q)(tt.settings.keyframes, this.settings.keyframes) && (this.elapsedMs = tt.elapsedMs, (0, Gt.c)(tt.base, this.base))
       }
-      reset(ee) {
-        Ie(this.base, ee), Number.isFinite(this.elapsedMs) || (this.elapsedMs = 0)
+      reset(tt) {
+        vt(this.base, tt), Number.isFinite(this.elapsedMs) || (this.elapsedMs = 0)
       }
     }
 
-    function ke(ee, Qe) {
-      return (0, le.x)(ee, Qe)
+    function xt(tt, pt) {
+      return (0, Lt.u)(tt, pt)
     }
-    class Oe {
-      constructor(ee, Qe, je) {
-        var le;
-        this.settings = ee, this.dK = Qe, this.pose = void 0, this.lastGoodPose = void 0, this.look = void 0, this.targets = void 0, this.mode = void 0, this.warnedNonFinite = !1;
-        const Me = null !== je && je.settings.mode === ee.mode,
-          ae = Me ? je.pose : Qe.getDefaultPose();
-        this.pose = (0, Ye.f)(ae, (0, Ye.j)()), this.lastGoodPose = (0, Ye.f)(Me ? je.lastGoodPose : ae, (0, Ye.j)()), this.look = new Pe(ee.playerLook), this.targets = null !== (le = null === je || void 0 === je ? void 0 : je.targets) && void 0 !== le ? le : new qe(Qe);
-        const Re = (0, Ye.f)(ae, (0, Ye.j)());
-        Me && je.look.unapply(Re, Re), this.mode = function(ee, Qe, je, le) {
-          switch (ee.mode) {
+    class Ht {
+      constructor(tt, pt, ht) {
+        var Lt;
+        this.settings = tt, this.Zm = pt, this.pose = void 0, this.lastGoodPose = void 0, this.look = void 0, this.targets = void 0, this.mode = void 0, this.warnedNonFinite = !1;
+        const Rt = null !== ht && ht.settings.mode === tt.mode,
+          At = Rt ? ht.pose : pt.getDefaultPose();
+        this.pose = (0, Gt.c)(At, (0, Gt.i)()), this.lastGoodPose = (0, Gt.c)(Rt ? ht.lastGoodPose : At, (0, Gt.i)()), this.look = new it(tt.playerLook), this.targets = null !== (Lt = null === ht || void 0 === ht ? void 0 : ht.targets) && void 0 !== Lt ? Lt : new ut(pt);
+        const bt = (0, Gt.c)(At, (0, Gt.i)());
+        Rt && ht.look.unapply(bt, bt), this.mode = function(tt, pt, ht, Lt) {
+          switch (tt.mode) {
             case "fixed":
-              return new se(ee, Qe, je, le);
+              return new yt(tt, pt, ht, Lt);
             case "follow":
-              return new be(ee, Qe, je, le);
+              return new Nt(tt, pt, ht, Lt);
             case "path":
-              return new de(ee, Qe, je, le);
+              return new wt(tt, pt, ht, Lt);
             case "frame":
-              return new Ne(ee, Qe, je, le)
+              return new Kt(tt, pt, ht, Lt)
           }
-        }(ee, Qe, this.targets, Re), Me && (this.look.continueFrom(je.look), this.mode.continueFrom(je.mode))
+        }(tt, pt, this.targets, bt), Rt && (this.look.continueFrom(ht.look), this.mode.continueFrom(ht.mode))
       }
-      update(ee, Qe) {
-        return this.look.update(ee, Qe), this.mode.update(ee, this.look, this.pose, Qe), (0, Ye.l)(this.pose) ? (0, Ye.f)(this.pose, this.lastGoodPose) : (this.warnedNonFinite || (console.warn("Scripted camera produced a non-finite pose; holding the last good one"), this.warnedNonFinite = !0), (0, Ye.f)(this.lastGoodPose, this.pose), this.mode.reset((0, Ye.l)(this.lastGoodPose) ? this.lastGoodPose : this.dK.getDefaultPose())), this.pose
+      update(tt, pt) {
+        return this.look.update(tt, pt), this.mode.update(tt, this.look, this.pose, pt), (0, Gt.j)(this.pose) ? (0, Gt.c)(this.pose, this.lastGoodPose) : (this.warnedNonFinite || (console.warn("Scripted camera produced a non-finite pose; holding the last good one"), this.warnedNonFinite = !0), (0, Gt.c)(this.lastGoodPose, this.pose), this.mode.reset((0, Gt.j)(this.lastGoodPose) ? this.lastGoodPose : this.Zm.getDefaultPose())), this.pose
       }
     }
 
-    function Xe(ee) {
-      return [0, 0, ee[2], ee[3]]
+    function Vt(tt) {
+      return [0, 0, tt[2], tt[3]]
     }
-    class xe {
-      constructor(ee) {
-        this.dK = ee, this.settings = {
+    class ct {
+      constructor(tt) {
+        this.Zm = tt, this.settings = {
           mode: "default"
-        }, this.pending = null, this.fade = new ne, this.shot = null, this.blend = null, this.mixed = (0, Ye.j)(), this.output = (0, Ye.j)(), this.hasOutput = !1, this.loadingPositions = [], this.loadingSlots = Array.from({
+        }, this.pending = null, this.fade = new Ut, this.shot = null, this.blend = null, this.mixed = (0, Gt.i)(), this.output = (0, Gt.i)(), this.hasOutput = !1, this.loadingPositions = [], this.loadingSlots = Array.from({
           length: 3
         }, (() => [0, 0, 0]))
       }
-      setSettings(ee) {
-        const Qe = (0, re.b)(ee);
-        if ((0, le.t)(Qe, this.pending ? this.pending.settings : this.settings)) return;
-        const je = ke(this.settings, Qe);
-        if (void 0 !== Qe.transition && !je) return this.pending = {
-          settings: Qe,
-          shot: "default" === Qe.mode ? null : new Oe(Qe, this.dK, null)
-        }, void this.fade.fadeOut(Qe.transition);
-        const Me = null !== this.pending;
-        this.pending = null, !Me && je || this.fade.fadeIn(le.m.minTransitionFadeMs), this.show(Qe, !1)
+      setSettings(tt) {
+        const pt = (0, et.b)(tt);
+        if ((0, Lt.q)(pt, this.pending ? this.pending.settings : this.settings)) return;
+        const ht = xt(this.settings, pt);
+        if (void 0 !== pt.transition && !ht) return this.pending = {
+          settings: pt,
+          shot: "default" === pt.mode ? null : new Ht(pt, this.Zm, null)
+        }, void this.fade.fadeOut(pt.transition);
+        const Rt = null !== this.pending;
+        this.pending = null, !Rt && ht || this.fade.fadeIn(Lt.j.minTransitionFadeMs), this.show(pt, !1)
       }
-      show(ee, Qe) {
-        var je, Me;
-        if ((0, le.t)(ee, this.settings)) return;
-        const Re = !Qe && ke(this.settings, ee);
-        this.settings = ee;
-        const ne = null !== this.blend && this.blend.elapsedMs > 0,
-          re = (0, Ye.f)(this.hasOutput ? this.output : this.dK.getDefaultPose(), (0, Ye.j)());
-        if (this.shot = "default" === ee.mode ? null : new Oe(ee, this.dK, Qe ? null : this.shot), Re) return;
-        const oe = Qe || !this.shot && !this.hasOutput ? 0 : null !== (je = ee.blendInMs) && void 0 !== je ? je : 0;
-        if (oe <= 0) return void(this.blend = null);
-        const Ke = (0, ae.l)(null !== (Me = ee.blendEasing) && void 0 !== Me ? Me : "easeInOut");
+      show(tt, pt) {
+        var ht, Rt;
+        if ((0, Lt.q)(tt, this.settings)) return;
+        const bt = !pt && xt(this.settings, tt);
+        this.settings = tt;
+        const Ut = null !== this.blend && this.blend.elapsedMs > 0,
+          et = (0, Gt.c)(this.hasOutput ? this.output : this.Zm.getDefaultPose(), (0, Gt.i)());
+        if (this.shot = "default" === tt.mode ? null : new Ht(tt, this.Zm, pt ? null : this.shot), bt) return;
+        const kt = pt || !this.shot && !this.hasOutput ? 0 : null !== (ht = tt.blendInMs) && void 0 !== ht ? ht : 0;
+        if (kt <= 0) return void(this.blend = null);
+        const mt = (0, At.q)(null !== (Rt = tt.blendEasing) && void 0 !== Rt ? Rt : "easeInOut");
         this.blend = {
-          from: re,
+          from: et,
           fromScripted: this.hasOutput,
           headingDelta: NaN,
           elapsedMs: 0,
-          durationMs: oe,
-          easing: ne ? Xe(Ke) : Ke
+          durationMs: kt,
+          easing: Ut ? Vt(mt) : mt
         }
       }
       getSettings() {
@@ -981,66 +981,66 @@ export const modules = {
       isActive() {
         return null !== this.shot || null !== this.blend
       }
-      update(ee, Qe) {
-        const je = Number.isFinite(ee) && ee > 0 ? ee : 0;
-        if (this.fade.advance(je) && null !== this.pending) {
+      update(tt, pt) {
+        const ht = Number.isFinite(tt) && tt > 0 ? tt : 0;
+        if (this.fade.advance(ht) && null !== this.pending) {
           const {
-            settings: ee
+            settings: tt
           } = this.pending;
-          this.pending = null, this.show(ee, !0)
+          this.pending = null, this.show(tt, !0)
         }
         this.loadingPositions.length = 0;
-        const le = this.pending;
-        if (null !== le && void 0 !== le && le.shot) {
-          const ee = "path" === le.settings.mode ? 0 : je;
-          this.noteLoadingPosition(le.shot.update(ee, Ye.c).position)
+        const Lt = this.pending;
+        if (null !== Lt && void 0 !== Lt && Lt.shot) {
+          const tt = "path" === Lt.settings.mode ? 0 : ht;
+          this.noteLoadingPosition(Lt.shot.update(tt, Gt.b).position)
         }
         if (!this.isActive()) return this.hasOutput = !1, null;
-        const Re = this.shot ? this.shot.update(je, Qe) : this.dK.getDefaultPose();
-        this.shot && this.noteLoadingPosition(Re.position);
-        const ne = this.blend;
-        if (!ne) return this.writeOutput(Re);
-        ne.elapsedMs += je;
-        const re = Math.min(1, ne.elapsedMs / ne.durationMs);
-        if (ne.headingDelta = Number.isFinite(ne.headingDelta) ? (0, Me.I)(ne.headingDelta, Re.heading - ne.from.heading) : (0, Me.G)(ne.from.heading, Re.heading), (0, Ye.s)(ne.from, Re, ne.headingDelta, (0, ae.j)(re, ne.easing), this.mixed), re >= 1) {
+        const bt = this.shot ? this.shot.update(ht, pt) : this.Zm.getDefaultPose();
+        this.shot && this.noteLoadingPosition(bt.position);
+        const Ut = this.blend;
+        if (!Ut) return this.writeOutput(bt);
+        Ut.elapsedMs += ht;
+        const et = Math.min(1, Ut.elapsedMs / Ut.durationMs);
+        if (Ut.headingDelta = Number.isFinite(Ut.headingDelta) ? (0, Rt.D)(Ut.headingDelta, bt.heading - Ut.from.heading) : (0, Rt.C)(Ut.from.heading, bt.heading), (0, Gt.l)(Ut.from, bt, Ut.headingDelta, (0, At.n)(et, Ut.easing), this.mixed), et >= 1) {
           if (this.blend = null, !this.shot) return this.hasOutput = !1, null
-        } else ne.fromScripted && this.noteLoadingPosition(ne.from.position);
+        } else Ut.fromScripted && this.noteLoadingPosition(Ut.from.position);
         return this.writeOutput(this.mixed)
       }
-      noteLoadingPosition(ee) {
-        if (ee.every(Number.isFinite)) {
-          const Qe = this.loadingPositions;
-          Qe.push((0, Ye.g)(ee, this.loadingSlots[Qe.length]))
+      noteLoadingPosition(tt) {
+        if (tt.every(Number.isFinite)) {
+          const pt = this.loadingPositions;
+          pt.push((0, Gt.e)(tt, this.loadingSlots[pt.length]))
         }
       }
-      writeOutput(ee) {
-        const Qe = this.output;
-        (0, Ye.l)(ee) ? (0, Ye.f)(ee, Qe) : this.hasOutput || (0, Ye.f)(this.dK.getDefaultPose(), Qe), Qe.pitch = (0, Me.m)(Qe.pitch);
-        const je = this.dK.getDefaultFov(),
-          ae = Number.isFinite(je) && je > 0 && je < 180,
-          Re = ae ? Math.min(le.m.minFov, je) : le.m.minFov,
-          ne = ae ? Math.max(le.m.maxFov, je) : le.m.maxFov;
-        return Qe.fov = Number.isFinite(Qe.fov) ? Math.min(ne, Math.max(Re, Qe.fov)) : ne, this.hasOutput = !0, Qe
+      writeOutput(tt) {
+        const pt = this.output;
+        (0, Gt.j)(tt) ? (0, Gt.c)(tt, pt) : this.hasOutput || (0, Gt.c)(this.Zm.getDefaultPose(), pt), pt.pitch = (0, Rt.j)(pt.pitch);
+        const ht = this.Zm.getDefaultFov(),
+          At = Number.isFinite(ht) && ht > 0 && ht < 180,
+          bt = At ? Math.min(Lt.j.minFov, ht) : Lt.j.minFov,
+          Ut = At ? Math.max(Lt.j.maxFov, ht) : Lt.j.maxFov;
+        return pt.fov = Number.isFinite(pt.fov) ? Math.min(Ut, Math.max(bt, pt.fov)) : Ut, this.hasOutput = !0, pt
       }
     }
   },
-  43206: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Me,
-      f: () => ne,
-      g: () => Re,
-      j: () => ae,
-      l: () => re,
-      o: () => Ye,
-      s: () => oe
+  43547: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Rt,
+      c: () => Ut,
+      e: () => bt,
+      i: () => At,
+      j: () => et,
+      k: () => Gt,
+      l: () => kt
     });
-    var le = je(40503);
-    const Me = {
-      WH: 0,
-      IH: 0
+    var Lt = ht(40837);
+    const Rt = {
+      rV: 0,
+      KV: 0
     };
 
-    function ae() {
+    function At() {
       return {
         position: [0, 0, 0],
         heading: 0,
@@ -1049,186 +1049,186 @@ export const modules = {
       }
     }
 
-    function Re(ee, Qe) {
-      return Qe[0] = ee[0], Qe[1] = ee[1], Qe[2] = ee[2], Qe
+    function bt(tt, pt) {
+      return pt[0] = tt[0], pt[1] = tt[1], pt[2] = tt[2], pt
     }
 
-    function ne(ee, Qe) {
-      return Re(ee.position, Qe.position), Qe.heading = ee.heading, Qe.pitch = ee.pitch, Qe.fov = ee.fov, Qe
+    function Ut(tt, pt) {
+      return bt(tt.position, pt.position), pt.heading = tt.heading, pt.pitch = tt.pitch, pt.fov = tt.fov, pt
     }
 
-    function Ye(ee, Qe) {
-      return Array.isArray(ee) && ee.length === Qe && ee.every(Number.isFinite)
+    function Gt(tt, pt) {
+      return Array.isArray(tt) && tt.length === pt && tt.every(Number.isFinite)
     }
 
-    function re(ee) {
-      return Ye(ee.position, 3) && Number.isFinite(ee.heading) && Number.isFinite(ee.pitch) && Number.isFinite(ee.fov)
+    function et(tt) {
+      return Gt(tt.position, 3) && Number.isFinite(tt.heading) && Number.isFinite(tt.pitch) && Number.isFinite(tt.fov)
     }
 
-    function oe(ee, Qe, je, Me, ae) {
-      for (let le = 0; le < 3; le++) ae.position[le] = ee.position[le] + (Qe.position[le] - ee.position[le]) * Me;
-      return ae.heading = (0, le.F)(ee.heading + je * Me), ae.pitch = ee.pitch + (Qe.pitch - ee.pitch) * Me, ae.fov = ee.fov + (Qe.fov - ee.fov) * Me, ae
+    function kt(tt, pt, ht, Rt, At) {
+      for (let Lt = 0; Lt < 3; Lt++) At.position[Lt] = tt.position[Lt] + (pt.position[Lt] - tt.position[Lt]) * Rt;
+      return At.heading = (0, Lt.y)(tt.heading + ht * Rt), At.pitch = tt.pitch + (pt.pitch - tt.pitch) * Rt, At.fov = tt.fov + (pt.fov - tt.fov) * Rt, At
     }
   },
-  43230: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Ge,
-      f: () => Ae
+  43566: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Dt,
+      c: () => Ot
     });
-    var le = je(43224),
-      Me = je(43206);
-    const ae = le.i,
-      Re = le.o,
-      ne = le.j;
+    var Lt = ht(43562),
+      Rt = ht(43547);
+    const At = Lt.e,
+      bt = Lt.k,
+      Ut = Lt.g;
 
-    function Ye(ee, Qe, je, le) {
-      return Number.isFinite(ee) ? Math.min(je, Math.max(Qe, ee)) : le
+    function Gt(tt, pt, ht, Lt) {
+      return Number.isFinite(tt) ? Math.min(ht, Math.max(pt, tt)) : Lt
     }
 
-    function re(ee, Qe, je) {
-      return void 0 !== ee && Number.isFinite(ee) ? Math.min(je, Math.max(Qe, ee)) : void 0
+    function et(tt, pt, ht) {
+      return void 0 !== tt && Number.isFinite(tt) ? Math.min(ht, Math.max(pt, tt)) : void 0
     }
 
-    function oe(ee) {
-      const Qe = le.m.maxCoordinate;
-      return [Math.min(Qe, Math.max(-Qe, ee[0])), Math.min(Qe, Math.max(-Qe, ee[1])), Math.min(Qe, Math.max(-Qe, ee[2]))]
+    function kt(tt) {
+      const pt = Lt.j.maxCoordinate;
+      return [Math.min(pt, Math.max(-pt, tt[0])), Math.min(pt, Math.max(-pt, tt[1])), Math.min(pt, Math.max(-pt, tt[2]))]
     }
 
-    function Ke(ee) {
-      return "string" === typeof ee ? ee : (0, Me.o)(ee, 3) ? oe(ee) : void 0
+    function mt(tt) {
+      return "string" === typeof tt ? tt : (0, Rt.k)(tt, 3) ? kt(tt) : void 0
     }
-    const ie = new RegExp(le.q);
+    const Tt = new RegExp(Lt.n);
 
-    function Ae(ee) {
-      return "string" === typeof ee && ie.test(ee)
+    function Ot(tt) {
+      return "string" === typeof tt && Tt.test(tt)
     }
 
-    function we(ee) {
-      const Qe = [];
-      if (!Array.isArray(ee)) return Qe;
-      for (const je of ee.slice(0, le.m.maxFrameTargets)) {
-        const ee = Ke(je);
-        void 0 === ee || "string" === typeof ee && !Ae(ee) || Qe.push(ee)
+    function rt(tt) {
+      const pt = [];
+      if (!Array.isArray(tt)) return pt;
+      for (const ht of tt.slice(0, Lt.j.maxFrameTargets)) {
+        const tt = mt(ht);
+        void 0 === tt || "string" === typeof tt && !Ot(tt) || pt.push(tt)
       }
-      return Qe
+      return pt
     }
 
-    function fe(ee) {
-      if (!(0, Me.o)(ee, 3)) return;
-      const Qe = Math.max(Math.abs(ee[0]), Math.abs(ee[1]), Math.abs(ee[2])),
-        je = Math.hypot(ee[0] / Qe, ee[1] / Qe, ee[2] / Qe);
-      return 0 === Qe || Qe * je < le.m.minDirectionLength ? void 0 : [ee[0] / Qe / je, ee[1] / Qe / je, ee[2] / Qe / je]
+    function ft(tt) {
+      if (!(0, Rt.k)(tt, 3)) return;
+      const pt = Math.max(Math.abs(tt[0]), Math.abs(tt[1]), Math.abs(tt[2])),
+        ht = Math.hypot(tt[0] / pt, tt[1] / pt, tt[2] / pt);
+      return 0 === pt || pt * ht < Lt.j.minDirectionLength ? void 0 : [tt[0] / pt / ht, tt[1] / pt / ht, tt[2] / pt / ht]
     }
 
-    function Ne(ee) {
-      if (void 0 !== ee) return "string" === typeof ee ? ae.includes(ee) ? ee : void 0 : (0, Me.o)(ee, 4) ? [Ye(ee[0], 0, 1, 0), Ye(ee[1], le.m.minEasingY, le.m.maxEasingY, 0), Ye(ee[2], 0, 1, 1), Ye(ee[3], le.m.minEasingY, le.m.maxEasingY, 1)] : "linear"
+    function Kt(tt) {
+      if (void 0 !== tt) return "string" === typeof tt ? At.includes(tt) ? tt : void 0 : (0, Rt.k)(tt, 4) ? [Gt(tt[0], 0, 1, 0), Gt(tt[1], Lt.j.minEasingY, Lt.j.maxEasingY, 0), Gt(tt[2], 0, 1, 1), Gt(tt[3], Lt.j.minEasingY, Lt.j.maxEasingY, 1)] : "linear"
     }
 
-    function Pe(ee) {
-      if (ee) return {
-        maxYaw: Ye(ee.maxYaw, 0, le.m.maxPlayerLook, 0),
-        maxPitch: Ye(ee.maxPitch, 0, le.m.maxPlayerLook, 0),
-        returnMs: re(ee.returnMs, 0, le.m.maxReturnMs)
+    function it(tt) {
+      if (tt) return {
+        maxYaw: Gt(tt.maxYaw, 0, Lt.j.maxPlayerLook, 0),
+        maxPitch: Gt(tt.maxPitch, 0, Lt.j.maxPlayerLook, 0),
+        returnMs: et(tt.returnMs, 0, Lt.j.maxReturnMs)
       }
     }
-    const me = new RegExp(le.b);
+    const qt = new RegExp(Lt.b);
 
-    function pe(ee) {
-      var Qe;
-      if ("object" !== typeof ee || null === ee) return;
-      const je = le.m.maxTransitionMs,
-        Me = le.m.minTransitionFadeMs;
+    function ot(tt) {
+      var pt;
+      if ("object" !== typeof tt || null === tt) return;
+      const ht = Lt.j.maxTransitionMs,
+        Rt = Lt.j.minTransitionFadeMs;
       return {
-        colour: "string" === typeof ee.colour && me.test(ee.colour) ? ee.colour : le.e,
-        outMs: Ye(ee.outMs, Me, je, Me),
-        holdMs: Ye(null !== (Qe = ee.holdMs) && void 0 !== Qe ? Qe : 0, 0, je, 0),
-        inMs: Ye(ee.inMs, Me, je, Me)
+        colour: "string" === typeof tt.colour && qt.test(tt.colour) ? tt.colour : Lt.c,
+        outMs: Gt(tt.outMs, Rt, ht, Rt),
+        holdMs: Gt(null !== (pt = tt.holdMs) && void 0 !== pt ? pt : 0, 0, ht, 0),
+        inMs: Gt(tt.inMs, Rt, ht, Rt)
       }
     }
 
-    function ce(ee) {
-      return !0 === ee || void 0
+    function It(tt) {
+      return !0 === tt || void 0
     }
 
-    function ve(ee) {
-      if ("object" !== typeof ee || null === ee) return !1;
-      const Qe = ee.lookAt;
-      return Number.isFinite(ee.timeMs) && (0, Me.o)(ee.position, 3) && (void 0 === Qe || "string" === typeof Qe || (0, Me.o)(Qe, 3))
+    function Qt(tt) {
+      if ("object" !== typeof tt || null === tt) return !1;
+      const pt = tt.lookAt;
+      return Number.isFinite(tt.timeMs) && (0, Rt.k)(tt.position, 3) && (void 0 === pt || "string" === typeof pt || (0, Rt.k)(pt, 3))
     }
 
-    function Se(ee) {
+    function Yt(tt) {
       return {
-        ...ee,
-        timeMs: Ye(ee.timeMs, 0, le.m.maxPathMs, 0),
-        position: oe(ee.position),
-        lookAt: Ke(ee.lookAt),
-        lookDirection: fe(ee.lookDirection),
-        fov: re(ee.fov, le.m.minFov, le.m.maxFov),
-        easing: Ne(ee.easing)
+        ...tt,
+        timeMs: Gt(tt.timeMs, 0, Lt.j.maxPathMs, 0),
+        position: kt(tt.position),
+        lookAt: mt(tt.lookAt),
+        lookDirection: ft(tt.lookDirection),
+        fov: et(tt.fov, Lt.j.minFov, Lt.j.maxFov),
+        easing: Kt(tt.easing)
       }
     }
 
-    function he(ee) {
-      const Qe = [];
-      if (!Array.isArray(ee)) return Qe;
-      for (const je of ee.slice(0, le.m.maxKeyframes)) {
-        if (!ve(je)) continue;
-        const ee = Se(je);
-        (0 === Qe.length || ee.timeMs > Qe[Qe.length - 1].timeMs) && Qe.push(ee)
+    function Bt(tt) {
+      const pt = [];
+      if (!Array.isArray(tt)) return pt;
+      for (const ht of tt.slice(0, Lt.j.maxKeyframes)) {
+        if (!Qt(ht)) continue;
+        const tt = Yt(ht);
+        (0 === pt.length || tt.timeMs > pt[pt.length - 1].timeMs) && pt.push(tt)
       }
-      return Qe
+      return pt
     }
 
-    function Ge(ee) {
-      if ("object" !== typeof ee || null === ee) return {
+    function Dt(tt) {
+      if ("object" !== typeof tt || null === tt) return {
         mode: "default"
       };
-      const Qe = {
-          blendInMs: re(ee.blendInMs, 0, le.m.maxBlendInMs),
-          blendEasing: Ne(ee.blendEasing),
-          transition: pe(ee.transition),
-          letterbox: ce(ee.letterbox),
-          hideHud: ce(ee.hideHud)
+      const pt = {
+          blendInMs: et(tt.blendInMs, 0, Lt.j.maxBlendInMs),
+          blendEasing: Kt(tt.blendEasing),
+          transition: ot(tt.transition),
+          letterbox: It(tt.letterbox),
+          hideHud: It(tt.hideHud)
         },
-        je = {
+        ht = {
           mode: "default",
-          ...Qe
+          ...pt
         };
-      if ("default" === ee.mode || "fixed" === ee.mode && !(0, Me.o)(ee.position, 3)) return je;
-      const ae = {
-        ...Qe,
-        fov: re(ee.fov, le.m.minFov, le.m.maxFov),
-        playerFacing: (ie = ee.playerFacing, Re.includes(ie) ? ie : void 0),
-        playerLook: Pe(ee.playerLook)
+      if ("default" === tt.mode || "fixed" === tt.mode && !(0, Rt.k)(tt.position, 3)) return ht;
+      const At = {
+        ...pt,
+        fov: et(tt.fov, Lt.j.minFov, Lt.j.maxFov),
+        playerFacing: (Tt = tt.playerFacing, bt.includes(Tt) ? Tt : void 0),
+        playerLook: it(tt.playerLook)
       };
-      var ie, Ae, me;
-      switch (ee.mode) {
+      var Tt, Ot, qt;
+      switch (tt.mode) {
         case "fixed":
           return {
-            ...ee, ...ae, position: oe(ee.position), lookAt: Ke(ee.lookAt), lookDirection: fe(ee.lookDirection)
+            ...tt, ...At, position: kt(tt.position), lookAt: mt(tt.lookAt), lookDirection: ft(tt.lookDirection)
           };
         case "follow":
           return {
-            ...ee, ...ae, target: "string" === typeof ee.target ? ee.target : void 0, anchor: (me = ee.anchor, ne.includes(me) ? me : void 0), lookAt: Ke(ee.lookAt), offset: (Ae = ee.offset, Array.isArray(Ae) ? [Ye(Ae[0], -le.m.maxOffset, le.m.maxOffset, 0), Ye(Ae[1], -le.m.maxOffset, le.m.maxOffset, 0), Ye(Ae[2], -le.m.maxOffset, le.m.maxOffset, 0)] : [0, 0, 0]), lookDirection: fe(ee.lookDirection), smoothMs: re(ee.smoothMs, 0, le.m.maxSmoothMs)
+            ...tt, ...At, target: "string" === typeof tt.target ? tt.target : void 0, anchor: (qt = tt.anchor, Ut.includes(qt) ? qt : void 0), lookAt: mt(tt.lookAt), offset: (Ot = tt.offset, Array.isArray(Ot) ? [Gt(Ot[0], -Lt.j.maxOffset, Lt.j.maxOffset, 0), Gt(Ot[1], -Lt.j.maxOffset, Lt.j.maxOffset, 0), Gt(Ot[2], -Lt.j.maxOffset, Lt.j.maxOffset, 0)] : [0, 0, 0]), lookDirection: ft(tt.lookDirection), smoothMs: et(tt.smoothMs, 0, Lt.j.maxSmoothMs)
           };
         case "path":
           return {
-            ...ee, ...ae, keyframes: he(ee.keyframes)
+            ...tt, ...At, keyframes: Bt(tt.keyframes)
           };
         case "frame":
           return {
-            ...ee, ...ae, targets: we(ee.targets), viewHeading: re(ee.viewHeading, -le.m.maxFrameHeading, le.m.maxFrameHeading), viewElevation: re(ee.viewElevation, 0, le.m.maxFrameElevation), padding: re(ee.padding, 0, le.m.maxFrameDistance), closestDistance: re(ee.closestDistance, 0, le.m.maxFrameDistance), furthestDistance: re(ee.furthestDistance, 0, le.m.maxFrameDistance), smoothMs: re(ee.smoothMs, 0, le.m.maxSmoothMs)
+            ...tt, ...At, targets: rt(tt.targets), viewHeading: et(tt.viewHeading, -Lt.j.maxFrameHeading, Lt.j.maxFrameHeading), viewElevation: et(tt.viewElevation, 0, Lt.j.maxFrameElevation), padding: et(tt.padding, 0, Lt.j.maxFrameDistance), closestDistance: et(tt.closestDistance, 0, Lt.j.maxFrameDistance), furthestDistance: et(tt.furthestDistance, 0, Lt.j.maxFrameDistance), smoothMs: et(tt.smoothMs, 0, Lt.j.maxSmoothMs)
           };
         default:
-          return je
+          return ht
       }
     }
   },
-  43252: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => le
+  43600: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Lt
     });
-    const le = {
+    const Lt = {
       message: [{
         translationKey: "general:bunnyHoppingDisabled"
       }],
@@ -1236,394 +1236,394 @@ export const modules = {
       type: "Error"
     }
   },
-  42966: (ee, Qe, je) => {
-    function le(ee, Qe) {
-      return Number.isFinite(ee) ? ee : Qe
+  43293: (tt, pt, ht) => {
+    function Lt(tt, pt) {
+      return Number.isFinite(tt) ? tt : pt
     }
-    je.d(Qe, {
-      c: () => le
+    ht.d(pt, {
+      e: () => Lt
     })
   },
-  43142: (ee, Qe, je) => {
-    function le(ee, Qe) {
-      return Qe.set(ee), Qe
+  43482: (tt, pt, ht) => {
+    function Lt(tt, pt) {
+      return pt.set(tt), pt
     }
-    je.d(Qe, {
-      d: () => le
+    ht.d(pt, {
+      b: () => Lt
     })
   },
-  42958: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => Re,
-      h: () => ne
+  43284: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => bt,
+      e: () => Ut
     });
-    var le = je(42966);
-    const Me = "lavaEnter",
-      ae = "lavaExit",
-      Re = [Me, ae];
-    class ne {
-      constructor(ee) {
-        this.host = ee, this.primed = !1, this.bodyIn = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.lastEnterMs = -1 / 0, this.exitPending = !1, this.lastJumpMs = -1 / 0, this.prevEligible = !1, this.prevVy = 0, this.prevHspeed = 0
+    var Lt = ht(43293);
+    const Rt = "lavaEnter",
+      At = "lavaExit",
+      bt = [Rt, At];
+    class Ut {
+      constructor(tt) {
+        this.host = tt, this.primed = !1, this.bodyIn = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.lastEnterMs = -1 / 0, this.exitPending = !1, this.lastJumpMs = -1 / 0, this.prevEligible = !1, this.prevVy = 0, this.prevHspeed = 0
       }
       get wantsEligible() {
         return this.bodyIn || this.exitPending
       }
-      IK(ee) {
-        const Qe = ee.bodyInLava,
-          je = this.prevVy,
-          Me = this.prevHspeed;
-        this.prevVy = (0, le.c)(ee.Fy, 0), this.prevHspeed = (0, le.c)(ee.hspeed, 0);
-        const Re = this.prevEligible;
-        this.prevEligible = ee.eligible, this.primed || (this.primed = !0, this.bodyIn = Qe, this.inSinceMs = Qe ? ee.nowMs : 1 / 0, this.outSinceMs = Qe ? 1 / 0 : -1 / 0, this.lastJumpMs = ee.nowMs), ee.jumped && (this.lastJumpMs = ee.nowMs), Qe !== this.bodyIn && (this.bodyIn = Qe, Qe ? this.enter(ee, je, Me) : (this.outSinceMs = ee.nowMs, this.exitPending = ee.eligible && Re && !ee.jumped && ee.nowMs - this.inSinceMs >= 300, this.inSinceMs = 1 / 0)), this.exitPending && (!ee.eligible || ee.jumped ? this.exitPending = !1 : ee.nowMs - this.outSinceMs >= 700 && (this.exitPending = !1, this.host.play(ae, .22, .95 + .1 * this.host.random())))
+      Pm(tt) {
+        const pt = tt.bodyInLava,
+          ht = this.prevVy,
+          Rt = this.prevHspeed;
+        this.prevVy = (0, Lt.e)(tt.uH, 0), this.prevHspeed = (0, Lt.e)(tt.hspeed, 0);
+        const bt = this.prevEligible;
+        this.prevEligible = tt.eligible, this.primed || (this.primed = !0, this.bodyIn = pt, this.inSinceMs = pt ? tt.nowMs : 1 / 0, this.outSinceMs = pt ? 1 / 0 : -1 / 0, this.lastJumpMs = tt.nowMs), tt.jumped && (this.lastJumpMs = tt.nowMs), pt !== this.bodyIn && (this.bodyIn = pt, pt ? this.enter(tt, ht, Rt) : (this.outSinceMs = tt.nowMs, this.exitPending = tt.eligible && bt && !tt.jumped && tt.nowMs - this.inSinceMs >= 300, this.inSinceMs = 1 / 0)), this.exitPending && (!tt.eligible || tt.jumped ? this.exitPending = !1 : tt.nowMs - this.outSinceMs >= 700 && (this.exitPending = !1, this.host.play(At, .22, .95 + .1 * this.host.random())))
       }
       reset() {
         this.primed = !1, this.bodyIn = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.lastEnterMs = -1 / 0, this.exitPending = !1, this.lastJumpMs = -1 / 0, this.prevEligible = !1, this.prevVy = 0, this.prevHspeed = 0
       }
-      enter(ee, Qe, je) {
-        const ae = ee.nowMs - this.outSinceMs;
-        if (this.outSinceMs = 1 / 0, this.inSinceMs = ee.nowMs, this.exitPending = !1, !ee.eligible || !(ee.nowMs - this.lastJumpMs >= 1e3) || !(ae >= 1e3) || !(ee.nowMs - this.lastEnterMs >= 1e3)) return;
-        this.lastEnterMs = ee.nowMs;
-        const Re = Math.max(-Math.min((0, le.c)(ee.Fy, Qe), Qe), .5 * Math.max((0, le.c)(ee.hspeed, je), je)),
-          ne = Math.min(1, Math.max(0, (0, le.c)(Re, 0) / 15));
-        this.host.play(Me, .3 + (.55 - .3) * ne, .95 + .1 * this.host.random())
+      enter(tt, pt, ht) {
+        const At = tt.nowMs - this.outSinceMs;
+        if (this.outSinceMs = 1 / 0, this.inSinceMs = tt.nowMs, this.exitPending = !1, !tt.eligible || !(tt.nowMs - this.lastJumpMs >= 1e3) || !(At >= 1e3) || !(tt.nowMs - this.lastEnterMs >= 1e3)) return;
+        this.lastEnterMs = tt.nowMs;
+        const bt = Math.max(-Math.min((0, Lt.e)(tt.uH, pt), pt), .5 * Math.max((0, Lt.e)(tt.hspeed, ht), ht)),
+          Ut = Math.min(1, Math.max(0, (0, Lt.e)(bt, 0) / 15));
+        this.host.play(Rt, .3 + (.55 - .3) * Ut, .95 + .1 * this.host.random())
       }
     }
   },
-  42973: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ae
+  43298: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => At
     });
-    var le = je(42958),
-      Me = je(42982);
-    const ae = [...le.d, ...Me.f]
+    var Lt = ht(43284),
+      Rt = ht(43302);
+    const At = [...Lt.b, ...Rt.h]
   },
-  43139: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => Re
+  43473: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => bt
     });
-    var le = je(3946),
-      Me = je.n(le);
-    const ae = [1, 1, 1];
+    var Lt = ht(4015),
+      Rt = ht.n(Lt);
+    const At = [1, 1, 1];
 
-    function Re(ee) {
-      if (!ee) return [...ae];
+    function bt(tt) {
+      if (!tt) return [...At];
       try {
-        const [Qe, je, le] = Me()(ee).rgb().array();
-        return [Qe / 255, je / 255, le / 255]
-      } catch (Qe) {
-        return console.warn(`Invalid groundArrowPath colour "${ee}":`, Qe), [...ae]
+        const [pt, ht, Lt] = Rt()(tt).rgb().array();
+        return [pt / 255, ht / 255, Lt / 255]
+      } catch (pt) {
+        return console.warn(`Invalid groundArrowPath colour "${tt}":`, pt), [...At]
       }
     }
   },
-  43250: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ne,
-      g: () => re,
-      j: () => Ye
+  43593: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Ut,
+      e: () => et,
+      h: () => Gt
     });
-    var le = je(938),
-      Me = je(5110);
-    const ae = /\/textures\/skyBoxes\/(space_blue|space_lightblue|space_red_2|space_white)\/(_[np][xyz]\.jpg)$/,
-      Re = 512;
+    var Lt = ht(938),
+      Rt = ht(5336);
+    const At = /\/textures\/skyBoxes\/(space_blue|space_lightblue|space_red_2|space_white)\/(_[np][xyz]\.jpg)$/,
+      bt = 512;
 
-    function ne(ee) {
-      var Qe;
-      const je = Math.min(screen.width, screen.height) * (null !== (Qe = (0, le.d)()) && void 0 !== Qe ? Qe : (0, Me.m)());
-      return Math.max(window.innerHeight * (0, Me.m)(), je) / (0, Me.n)(ee)
+    function Ut(tt) {
+      var pt;
+      const ht = Math.min(screen.width, screen.height) * (null !== (pt = (0, Lt.b)()) && void 0 !== pt ? pt : (0, Rt.n)());
+      return Math.max(window.innerHeight * (0, Rt.n)(), ht) / (0, Rt.q)(tt)
     }
 
-    function Ye(ee, Qe, je) {
-      return Qe / (2 * Math.tan(je / 2)) > Re ? ee : re(ee)
+    function Gt(tt, pt, ht) {
+      return pt / (2 * Math.tan(ht / 2)) > bt ? tt : et(tt)
     }
 
-    function re(ee) {
-      return ee.map((ee => ee.replace(ae, "/textures/skyBoxes/$1/1024/$2")))
+    function et(tt) {
+      return tt.map((tt => tt.replace(At, "/textures/skyBoxes/$1/1024/$2")))
     }
   },
-  42982: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => oe,
-      f: () => Ke,
-      j: () => ie
+  43302: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => kt,
+      h: () => mt,
+      l: () => Tt
     });
-    var le = je(42966);
-    const Me = "waterEnter",
-      ae = "waterDive",
-      Re = "waterSwim",
-      ne = "waterUnder",
-      Ye = "waterMove",
-      re = "waterBubble",
-      oe = [ne, Ye],
-      Ke = [Me, ae, Re, re, ...oe];
-    class ie {
-      constructor(ee) {
-        this.host = ee, this.primed = !1, this.bodyIn = !1, this.eyeIn = !1, this.outSinceMs = -1 / 0, this.outY = 0, this.outPeak = -1 / 0, this.outLanded = !1, this.floorMs = -1 / 0, this.floorY = 0, this.lastSplashMs = -1 / 0, this.swum = 0, this.eyeOutSinceMs = -1 / 0, this.eyeInSinceMs = 1 / 0, this.looping = !1, this.loopQuietSinceMs = 1 / 0, this.speed = 0, this.speedMs = -1 / 0, this.moveLevel = 0, this.moveMs = -1 / 0, this.nextBubbleMs = 1 / 0, this.prevHspeed = 0
+    var Lt = ht(43293);
+    const Rt = "waterEnter",
+      At = "waterDive",
+      bt = "waterSwim",
+      Ut = "waterUnder",
+      Gt = "waterMove",
+      et = "waterBubble",
+      kt = [Ut, Gt],
+      mt = [Rt, At, bt, et, ...kt];
+    class Tt {
+      constructor(tt) {
+        this.host = tt, this.primed = !1, this.bodyIn = !1, this.eyeIn = !1, this.outSinceMs = -1 / 0, this.outY = 0, this.outPeak = -1 / 0, this.outLanded = !1, this.floorMs = -1 / 0, this.floorY = 0, this.lastSplashMs = -1 / 0, this.swum = 0, this.eyeOutSinceMs = -1 / 0, this.eyeInSinceMs = 1 / 0, this.looping = !1, this.loopQuietSinceMs = 1 / 0, this.speed = 0, this.speedMs = -1 / 0, this.moveLevel = 0, this.moveMs = -1 / 0, this.nextBubbleMs = 1 / 0, this.prevHspeed = 0
       }
-      IK(ee) {
-        const Qe = ee.eligible && ee.bodyInWater,
-          je = ee.eligible && ee.eyeInWater;
-        this.primed || (this.primed = !0, this.bodyIn = Qe, this.outSinceMs = Qe ? 1 / 0 : -1 / 0, this.left(ee.y, !1)), Qe !== this.bodyIn ? (this.bodyIn = Qe, Qe ? this.enter(ee) : (this.outSinceMs = ee.nowMs, this.left(ee.y, ee.onGround || ee.nowMs - this.floorMs <= 500 && ee.y - this.floorY <= 1.5))) : Qe || (ee.jumped && this.left(ee.y, !1), ee.y > this.outPeak && (this.outPeak = ee.y), this.outLanded ||= ee.onGround), Qe && ee.onGround && (this.floorMs = ee.nowMs, this.floorY = ee.y), Qe && !ee.onGround && ee.hspeed >= 1 && ee.gR > 0 && (this.swum += ee.gR, this.swum >= 3 && (this.swum = 0, this.host.play(Re, .1, .9 + .2 * this.host.random()))), this.swimSpeed(ee, Qe), this.eye(je, Qe, ee.nowMs), this.prevHspeed = (0, le.c)(ee.hspeed, 0)
+      Pm(tt) {
+        const pt = tt.eligible && tt.bodyInWater,
+          ht = tt.eligible && tt.eyeInWater;
+        this.primed || (this.primed = !0, this.bodyIn = pt, this.outSinceMs = pt ? 1 / 0 : -1 / 0, this.left(tt.y, !1)), pt !== this.bodyIn ? (this.bodyIn = pt, pt ? this.enter(tt) : (this.outSinceMs = tt.nowMs, this.left(tt.y, tt.onGround || tt.nowMs - this.floorMs <= 500 && tt.y - this.floorY <= 1.5))) : pt || (tt.jumped && this.left(tt.y, !1), tt.y > this.outPeak && (this.outPeak = tt.y), this.outLanded ||= tt.onGround), pt && tt.onGround && (this.floorMs = tt.nowMs, this.floorY = tt.y), pt && !tt.onGround && tt.hspeed >= 1 && tt.ub > 0 && (this.swum += tt.ub, this.swum >= 3 && (this.swum = 0, this.host.play(bt, .1, .9 + .2 * this.host.random()))), this.swimSpeed(tt, pt), this.eye(ht, pt, tt.nowMs), this.prevHspeed = (0, Lt.e)(tt.hspeed, 0)
       }
       reset() {
         if (this.looping) {
-          for (const ee of oe) this.host.stopLoop(ee);
+          for (const tt of kt) this.host.stopLoop(tt);
           this.looping = !1
         }
         this.eyeIn = !1, this.host.muffle(!1), this.primed = !1, this.bodyIn = !1, this.swum = 0, this.loopQuietSinceMs = 1 / 0, this.eyeOutSinceMs = -1 / 0, this.eyeInSinceMs = 1 / 0, this.outPeak = -1 / 0, this.outLanded = !1, this.floorMs = -1 / 0, this.speed = 0, this.speedMs = -1 / 0, this.moveLevel = 0, this.moveMs = -1 / 0, this.nextBubbleMs = 1 / 0, this.prevHspeed = 0
       }
-      left(ee, Qe) {
-        this.outY = ee, this.outPeak = ee, this.outLanded = Qe
+      left(tt, pt) {
+        this.outY = tt, this.outPeak = tt, this.outLanded = pt
       }
-      enter(ee) {
-        const Qe = ee.nowMs - this.outSinceMs;
+      enter(tt) {
+        const pt = tt.nowMs - this.outSinceMs;
         this.outSinceMs = 1 / 0;
-        const je = Qe >= 1e3,
-          le = this.outLanded || this.outPeak - this.outY >= 1;
-        (je || le) && (this.swum = 0);
-        const Re = ee.nowMs - this.lastSplashMs;
-        if (ee.jumped || !je && !le || !(Re >= 500)) return;
-        const ne = -Math.min(ee.Fy, ee.prevVy),
-          Ye = je ? Math.max(ne, Math.min(.5 * Math.max(ee.hspeed, this.prevHspeed), 14)) : ne;
-        if (!(Ye >= 2)) return;
-        this.lastSplashMs = ee.nowMs;
-        const re = Re >= 1e3 ? 1 : .5,
-          oe = this.host.random();
-        Ye >= 15 ? this.host.play(ae, re * (.35 + .25 * Math.min(1, (Ye - 15) / 9)), .92 + .08 * oe) : this.host.play(Me, re * (.1 + (Ye - 2) / 13 * .3), .95 + .15 * oe)
+        const ht = pt >= 1e3,
+          Lt = this.outLanded || this.outPeak - this.outY >= 1;
+        (ht || Lt) && (this.swum = 0);
+        const bt = tt.nowMs - this.lastSplashMs;
+        if (tt.jumped || !ht && !Lt || !(bt >= 500)) return;
+        const Ut = -Math.min(tt.uH, tt.prevVy),
+          Gt = ht ? Math.max(Ut, Math.min(.5 * Math.max(tt.hspeed, this.prevHspeed), 14)) : Ut;
+        if (!(Gt >= 2)) return;
+        this.lastSplashMs = tt.nowMs;
+        const et = bt >= 1e3 ? 1 : .5,
+          kt = this.host.random();
+        Gt >= 15 ? this.host.play(At, et * (.35 + .25 * Math.min(1, (Gt - 15) / 9)), .92 + .08 * kt) : this.host.play(Rt, et * (.1 + (Gt - 2) / 13 * .3), .95 + .15 * kt)
       }
-      swimSpeed(ee, Qe) {
-        if (!Qe && !this.eyeIn) return this.speed = 0, void(this.speedMs = ee.nowMs);
-        const je = Math.max(ee.hspeed, .5 * Math.abs(ee.Fy)),
-          le = Math.max(0, Math.min(1, (ee.nowMs - this.speedMs) / 250));
-        this.speed += ((Number.isFinite(je) ? je : 0) - this.speed) * (Number.isNaN(le) ? 1 : le), this.speedMs = ee.nowMs
+      swimSpeed(tt, pt) {
+        if (!pt && !this.eyeIn) return this.speed = 0, void(this.speedMs = tt.nowMs);
+        const ht = Math.max(tt.hspeed, .5 * Math.abs(tt.uH)),
+          Lt = Math.max(0, Math.min(1, (tt.nowMs - this.speedMs) / 250));
+        this.speed += ((Number.isFinite(ht) ? ht : 0) - this.speed) * (Number.isNaN(Lt) ? 1 : Lt), this.speedMs = tt.nowMs
       }
-      swimLayer(ee) {
-        const Qe = Math.max(0, Math.min(1, (this.speed - 1) / 4.5)),
-          je = .16 * Qe * Math.sqrt(Qe),
-          le = Math.abs(je - this.moveLevel);
-        !(le >= .02 || le > 0 && (je <= 0 || je >= .16)) || ee - this.moveMs < 300 || (this.moveLevel = je, this.moveMs = ee, this.host.fadeLoop(Ye, je, 300))
+      swimLayer(tt) {
+        const pt = Math.max(0, Math.min(1, (this.speed - 1) / 4.5)),
+          ht = .16 * pt * Math.sqrt(pt),
+          Lt = Math.abs(ht - this.moveLevel);
+        !(Lt >= .02 || Lt > 0 && (ht <= 0 || ht >= .16)) || tt - this.moveMs < 300 || (this.moveLevel = ht, this.moveMs = tt, this.host.fadeLoop(Gt, ht, 300))
       }
-      eye(ee, Qe, je) {
-        if (ee) {
+      eye(tt, pt, ht) {
+        if (tt) {
           if (this.eyeOutSinceMs = -1 / 0, !this.eyeIn) {
-            if (this.eyeInSinceMs === 1 / 0 && (this.eyeInSinceMs = je), !(je - this.eyeInSinceMs >= 200)) return;
+            if (this.eyeInSinceMs === 1 / 0 && (this.eyeInSinceMs = ht), !(ht - this.eyeInSinceMs >= 200)) return;
             if (this.eyeIn = !0, this.host.muffle(!0), !this.looping) {
-              for (const ee of oe) this.host.startLoop(ee);
+              for (const tt of kt) this.host.startLoop(tt);
               this.looping = !0
             }
-            this.host.fadeLoop(ne, .06, 300), this.loopQuietSinceMs = 1 / 0, this.moveMs = -1 / 0, this.nextBubbleMs = je + 1500 * (1 + this.host.random())
+            this.host.fadeLoop(Ut, .06, 300), this.loopQuietSinceMs = 1 / 0, this.moveMs = -1 / 0, this.nextBubbleMs = ht + 1500 * (1 + this.host.random())
           }
-          if (this.swimLayer(je), je >= this.nextBubbleMs) {
-            this.nextBubbleMs = je + 3e3 * (1 + 2 * this.host.random());
-            const ee = .08 * (.5 + .5 * this.host.random());
-            this.host.play(re, ee, .75 + .6 * this.host.random())
+          if (this.swimLayer(ht), ht >= this.nextBubbleMs) {
+            this.nextBubbleMs = ht + 3e3 * (1 + 2 * this.host.random());
+            const tt = .08 * (.5 + .5 * this.host.random());
+            this.host.play(et, tt, .75 + .6 * this.host.random())
           }
         } else {
-          if (this.eyeInSinceMs = 1 / 0, this.eyeIn) return this.eyeOutSinceMs === -1 / 0 && (this.eyeOutSinceMs = je), je - this.eyeOutSinceMs >= (Qe ? 1e3 : 150) ? (this.eyeIn = !1, this.host.muffle(!1), this.host.fadeLoop(ne, 0, 250), this.moveLevel > 0 && (this.host.fadeLoop(Ye, 0, 250), this.moveLevel = 0), void(this.loopQuietSinceMs = je)) : void this.swimLayer(je);
-          if (this.looping && je - this.loopQuietSinceMs >= 3e3) {
-            for (const ee of oe) this.host.stopLoop(ee);
+          if (this.eyeInSinceMs = 1 / 0, this.eyeIn) return this.eyeOutSinceMs === -1 / 0 && (this.eyeOutSinceMs = ht), ht - this.eyeOutSinceMs >= (pt ? 1e3 : 150) ? (this.eyeIn = !1, this.host.muffle(!1), this.host.fadeLoop(Ut, 0, 250), this.moveLevel > 0 && (this.host.fadeLoop(Gt, 0, 250), this.moveLevel = 0), void(this.loopQuietSinceMs = ht)) : void this.swimLayer(ht);
+          if (this.looping && ht - this.loopQuietSinceMs >= 3e3) {
+            for (const tt of kt) this.host.stopLoop(tt);
             this.looping = !1, this.loopQuietSinceMs = 1 / 0
           }
         }
       }
     }
   },
-  6823: (ee, Qe, je) => {
-    je.d(Qe, {
-      B: () => ge,
-      E: () => te,
-      G: () => Be,
-      J: () => me,
-      N: () => Re,
-      Q: () => ne,
-      T: () => Fe,
-      d: () => Ge,
-      h: () => ce,
-      l: () => Le,
-      p: () => ze,
-      q: () => Pe,
-      t: () => Se,
-      v: () => pe,
-      x: () => ve
+  7131: (tt, pt, ht) => {
+    ht.d(pt, {
+      B: () => jt,
+      D: () => lt,
+      F: () => qt,
+      I: () => bt,
+      K: () => Ut,
+      L: () => Mt,
+      c: () => Dt,
+      g: () => It,
+      i: () => st,
+      l: () => Xt,
+      o: () => it,
+      q: () => Yt,
+      u: () => ot,
+      v: () => Qt,
+      y: () => Ct
     });
-    var le = je(6827);
-    const Me = {
+    var Lt = ht(7136);
+    const Rt = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let ae = Me;
+    let At = Rt;
 
-    function Re(ee) {
-      ae = null !== ee && void 0 !== ee ? ee : Me
+    function bt(tt) {
+      At = null !== tt && void 0 !== tt ? tt : Rt
     }
 
-    function ne() {
-      return ae
+    function Ut() {
+      return At
     }
-    const Ye = new Set,
-      re = new Set;
-    let oe = -1;
-    const Ke = new Set,
-      ie = new Set;
-    let Ae = 0,
-      we = 0;
-    const fe = new Set,
-      Ne = new Set;
+    const Gt = new Set,
+      et = new Set;
+    let kt = -1;
+    const mt = new Set,
+      Tt = new Set;
+    let Ot = 0,
+      rt = 0;
+    const ft = new Set,
+      Kt = new Set;
 
-    function Pe(ee) {
-      return Ye.add(ee), () => {
-        Ye.delete(ee)
+    function it(tt) {
+      return Gt.add(tt), () => {
+        Gt.delete(tt)
       }
     }
 
-    function me(ee, Qe) {
-      for (const le of Ye) try {
-        le(ee)
-      } catch (je) {
-        Qe(je)
+    function qt(tt, pt) {
+      for (const Lt of Gt) try {
+        Lt(tt)
+      } catch (ht) {
+        pt(ht)
       }
     }
 
-    function pe(ee) {
-      return re.add(ee), () => {
-        re.delete(ee)
+    function ot(tt) {
+      return et.add(tt), () => {
+        et.delete(tt)
       }
     }
 
-    function ce(ee, Qe) {
-      const je = oe < 0 ? 0 : ee - oe;
-      oe = ee;
-      for (const Me of re) try {
-        Me(je)
-      } catch (le) {
-        Qe(le)
+    function It(tt, pt) {
+      const ht = kt < 0 ? 0 : tt - kt;
+      kt = tt;
+      for (const Rt of et) try {
+        Rt(ht)
+      } catch (Lt) {
+        pt(Lt)
       }
     }
 
-    function ve(ee) {
-      return Ke.add(ee), () => {
-        Ke.delete(ee)
+    function Qt(tt) {
+      return mt.add(tt), () => {
+        mt.delete(tt)
       }
     }
 
-    function Se(ee) {
-      return ie.add(ee), () => {
-        ie.delete(ee)
+    function Yt(tt) {
+      return Tt.add(tt), () => {
+        Tt.delete(tt)
       }
     }
-    let he = 0;
+    let Bt = 0;
 
-    function Ge(ee) {
-      he += ee
+    function Dt(tt) {
+      Bt += tt
     }
 
-    function Fe() {
-      const ee = he;
-      return he = 0, ee
+    function Mt() {
+      const tt = Bt;
+      return Bt = 0, tt
     }
 
-    function ge(ee) {
-      return fe.add(ee), () => {
-        fe.delete(ee)
-      }
-    }
-
-    function te(ee) {
-      return Ne.add(ee), () => {
-        Ne.delete(ee)
+    function Ct(tt) {
+      return ft.add(tt), () => {
+        ft.delete(tt)
       }
     }
 
-    function Be() {
-      Ae = 0, we = 0, oe = -1
+    function jt(tt) {
+      return Kt.add(tt), () => {
+        Kt.delete(tt)
+      }
     }
 
-    function ze(ee, Qe) {
-      if ("paced" === ee) return we += Qe, null;
-      if ("drawn" !== ee && "skipped" !== ee) return null;
-      const je = Qe + we;
-      return we = 0, je
+    function lt() {
+      Ot = 0, rt = 0, kt = -1
     }
 
-    function Le(ee, Qe, je, Me) {
-      const ae = (0, le.h)(Qe),
-        Re = ee > 0 ? performance.now() : 0;
-      for (let le = 0; le < ee; le++)
-        for (const ee of fe) try {
-          ee()
-        } catch (ne) {
-          Me(ne)
+    function Xt(tt, pt) {
+      if ("paced" === tt) return rt += pt, null;
+      if ("drawn" !== tt && "skipped" !== tt) return null;
+      const ht = pt + rt;
+      return rt = 0, ht
+    }
+
+    function st(tt, pt, ht, Rt) {
+      const At = (0, Lt.f)(pt),
+        bt = tt > 0 ? performance.now() : 0;
+      for (let Lt = 0; Lt < tt; Lt++)
+        for (const tt of ft) try {
+          tt()
+        } catch (Ut) {
+          Rt(Ut)
         }
-      if (ee > 0 && Ge(performance.now() - Re), null !== je) {
-        for (const ee of Ke) try {
-          ee(je)
-        } catch (ne) {
-          Me(ne)
+      if (tt > 0 && Dt(performance.now() - bt), null !== ht) {
+        for (const tt of mt) try {
+          tt(ht)
+        } catch (Ut) {
+          Rt(Ut)
         }
-        Ae += je
+        Ot += ht
       }
-      if ("drawn" === Qe) {
-        const ee = Ae;
-        Ae = 0;
-        for (const Qe of ie) try {
-          Qe(ee)
-        } catch (ne) {
-          Me(ne)
+      if ("drawn" === pt) {
+        const tt = Ot;
+        Ot = 0;
+        for (const pt of Tt) try {
+          pt(tt)
+        } catch (Ut) {
+          Rt(Ut)
         }
       }
-      for (const le of Ne) try {
-        le(ee, ae)
-      } catch (ne) {
-        Me(ne)
+      for (const Lt of Kt) try {
+        Lt(tt, At)
+      } catch (Ut) {
+        Rt(Ut)
       }
     }
   },
-  6842: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => Ye,
-      g: () => ae,
-      i: () => ne
+  7150: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Gt,
+      d: () => At,
+      f: () => Ut
     });
-    var le = je(3845),
-      Me = je(6849);
+    var Lt = ht(3914),
+      Rt = ht(7153);
 
-    function ae(ee) {
+    function At(tt) {
       let {
-        action: Qe,
-        flags: je
-      } = ee;
-      return "mid-fire" === Qe && 0 !== (je & le.c.AltLeftClick)
+        action: pt,
+        flags: ht
+      } = tt;
+      return "mid-fire" === pt && 0 !== (ht & Lt.c.AltLeftClick)
     }
-    const Re = new Set;
+    const bt = new Set;
 
-    function ne(ee) {
-      return Re.add(ee), () => {
-        Re.delete(ee)
+    function Ut(tt) {
+      return bt.add(tt), () => {
+        bt.delete(tt)
       }
     }
 
-    function Ye(ee) {
-      const Qe = Me.b[255 & ee];
-      if (void 0 === Qe) return;
-      const je = ee >>> 8 & 255,
-        ae = {
-          action: Qe,
-          down: 0 !== (je & le.c.Down),
-          flags: je,
-          press: ee >>> 16
+    function Gt(tt) {
+      const pt = Rt.b[255 & tt];
+      if (void 0 === pt) return;
+      const ht = tt >>> 8 & 255,
+        At = {
+          action: pt,
+          down: 0 !== (ht & Lt.c.Down),
+          flags: ht,
+          press: tt >>> 16
         };
-      for (const le of Re) le(ae)
+      for (const Lt of bt) Lt(At)
     }
   },
-  6849: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Me,
-      c: () => ae,
-      g: () => Re,
-      i: () => le,
-      l: () => ne
+  7153: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Rt,
+      c: () => At,
+      d: () => bt,
+      f: () => Lt,
+      g: () => Ut
     });
-    const le = {
+    const Lt = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -1821,8 +1821,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      Me = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      ae = {
+      Rt = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      At = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -1885,7 +1885,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      Re = {
+      bt = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -1893,95 +1893,95 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      ne = [16]
+      Ut = [16]
   },
-  6856: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ne,
-      g: () => Re,
-      i: () => re
+  7160: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Ut,
+      f: () => bt,
+      h: () => et
     });
-    var le = je(3845),
-      Me = je(3852);
-    const ae = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+    var Lt = ht(3914),
+      Rt = ht(3918);
+    const At = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function Re(ee) {
-      return ee instanceof HTMLElement && (!!(ee.isContentEditable || ee instanceof HTMLTextAreaElement || ee instanceof HTMLSelectElement) || ee instanceof HTMLInputElement && !ae.has(ee.type))
+    function bt(tt) {
+      return tt instanceof HTMLElement && (!!(tt.isContentEditable || tt instanceof HTMLTextAreaElement || tt instanceof HTMLSelectElement) || tt instanceof HTMLInputElement && !At.has(tt.type))
     }
 
-    function ne(ee) {
-      let Qe = null;
-      const je = je => {
-          const Me = Re(je);
-          Me !== Qe && (Qe = Me, ee(le.h.UiCapture, le.B.Keyboard, 0, 0, Me ? le.B.Keyboard : 0))
+    function Ut(tt) {
+      let pt = null;
+      const ht = ht => {
+          const Rt = bt(ht);
+          Rt !== pt && (pt = Rt, tt(Lt.f.UiCapture, Lt.w.Keyboard, 0, 0, Rt ? Lt.w.Keyboard : 0))
         },
-        Me = ee => {
-          je(ee.target)
+        Rt = tt => {
+          ht(tt.target)
         },
-        ae = ee => {
-          je(ee.relatedTarget)
+        At = tt => {
+          ht(tt.relatedTarget)
         },
-        ne = () => {
-          je(document.activeElement)
+        Ut = () => {
+          ht(document.activeElement)
         },
-        Ye = {
+        Gt = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", Me, Ye), document.addEventListener("focusout", ae, Ye), document.addEventListener("keydown", ne, Ye), je(document.activeElement), () => {
-        document.removeEventListener("focusin", Me, Ye), document.removeEventListener("focusout", ae, Ye), document.removeEventListener("keydown", ne, Ye)
+      return document.addEventListener("focusin", Rt, Gt), document.addEventListener("focusout", At, Gt), document.addEventListener("keydown", Ut, Gt), ht(document.activeElement), () => {
+        document.removeEventListener("focusin", Rt, Gt), document.removeEventListener("focusout", At, Gt), document.removeEventListener("keydown", Ut, Gt)
       }
     }
-    const Ye = new Map;
+    const Gt = new Map;
 
-    function re(ee, Qe) {
-      var je;
-      let le = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      Ye.set(le, (null !== (je = Ye.get(le)) && void 0 !== je ? je : 0) & ~ee | Qe & ee);
-      let ae = 0;
-      for (const Me of Ye.values()) ae |= Me;
-      return (0, Me.E)(ee, ae & ee)
+    function et(tt, pt) {
+      var ht;
+      let Lt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      Gt.set(Lt, (null !== (ht = Gt.get(Lt)) && void 0 !== ht ? ht : 0) & ~tt | pt & tt);
+      let At = 0;
+      for (const Rt of Gt.values()) At |= Rt;
+      return (0, Rt.x)(tt, At & tt)
     }
   },
-  43129: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Me
+  43460: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Rt
     });
-    var le = je(862);
+    var Lt = ht(864);
 
-    function Me(ee, Qe, je, Me, ae, Re, ne, Ye, re, oe, Ke) {
-      const ie = le.h.tK,
-        Ae = ae - je;
-      let we = Ae * (Re - Me);
-      oe.fill(0, 0, we);
-      for (let le = Math.floor((Ye - 1) / ie);
-        (le + 1) * ie > ne; le--) {
-        const fe = le * ie;
-        for (let Ne = Math.floor(je / ie); Ne * ie < ae; Ne++) {
-          const Pe = Ne * ie,
-            me = Math.max(je - Pe, 0),
-            pe = Math.min(ae - Pe, ie);
-          for (let ae = Math.floor(Me / ie); ae * ie < Re; ae++) {
-            const ce = ee(Ne, le, ae);
-            if (!ce) continue;
-            const ve = ae * ie,
-              Se = Math.max(Me - ve, 0),
-              he = Math.min(Re - ve, ie),
-              Ge = ce.rw,
-              Fe = ce.wA,
-              ge = Fe.data;
-            for (let ee = Math.min(Ye - 1 - fe, ie - 1); ee >= Math.max(ne - fe, 0); ee--) {
-              const le = Ge[ee],
-                ae = le === Qe;
-              if (ae || 0 !== re[le]) {
-                for (let Qe = me; Qe < pe; Qe++)
-                  for (let Re = Se; Re < he; Re++) {
-                    const ne = (ve + Re - Me) * Ae + Pe + Qe - je;
-                    if (0 !== oe[ne]) continue;
-                    const Ye = ae ? ge[Fe.index(Qe, ee, Re)] : le;
-                    0 !== re[Ye] && (oe[ne] = Ye, Ke[ne] = fe + ee, we--)
+    function Rt(tt, pt, ht, Rt, At, bt, Ut, Gt, et, kt, mt) {
+      const Tt = Lt.e.Bm,
+        Ot = At - ht;
+      let rt = Ot * (bt - Rt);
+      kt.fill(0, 0, rt);
+      for (let Lt = Math.floor((Gt - 1) / Tt);
+        (Lt + 1) * Tt > Ut; Lt--) {
+        const ft = Lt * Tt;
+        for (let Kt = Math.floor(ht / Tt); Kt * Tt < At; Kt++) {
+          const it = Kt * Tt,
+            qt = Math.max(ht - it, 0),
+            ot = Math.min(At - it, Tt);
+          for (let At = Math.floor(Rt / Tt); At * Tt < bt; At++) {
+            const It = tt(Kt, Lt, At);
+            if (!It) continue;
+            const Qt = At * Tt,
+              Yt = Math.max(Rt - Qt, 0),
+              Bt = Math.min(bt - Qt, Tt),
+              Dt = It.tr,
+              Mt = It.bO,
+              Ct = Mt.data;
+            for (let tt = Math.min(Gt - 1 - ft, Tt - 1); tt >= Math.max(Ut - ft, 0); tt--) {
+              const Lt = Dt[tt],
+                At = Lt === pt;
+              if (At || 0 !== et[Lt]) {
+                for (let pt = qt; pt < ot; pt++)
+                  for (let bt = Yt; bt < Bt; bt++) {
+                    const Ut = (Qt + bt - Rt) * Ot + it + pt - ht;
+                    if (0 !== kt[Ut]) continue;
+                    const Gt = At ? Ct[Mt.index(pt, tt, bt)] : Lt;
+                    0 !== et[Gt] && (kt[Ut] = Gt, mt[Ut] = ft + tt, rt--)
                   }
-                if (0 === we) return
+                if (0 === rt) return
               }
             }
           }
@@ -1989,15 +1989,15 @@ export const modules = {
       }
     }
   },
-  36826: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => ae,
-      c: () => ne,
-      g: () => Re,
-      h: () => Me,
-      l: () => le
+  37101: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => At,
+      h: () => Ut,
+      k: () => bt,
+      l: () => Rt,
+      n: () => Lt
     });
-    const le = {
+    const Lt = {
         default: {
           type: "earth",
           vertexTint: [137, 207, 240]
@@ -2084,83 +2084,83 @@ export const modules = {
           pz: "/textures/skyBoxes/space_white/_pz.jpg"
         }
       },
-      Me = "/textures/dayNight/sun.png",
-      ae = "/textures/dayNight/moon.png",
-      Re = "/textures/dayNight/stars",
-      ne = ["_px.png", "_py.png", "_pz.png", "_nx.png", "_ny.png", "_nz.png"]
+      Rt = "/textures/dayNight/sun.png",
+      At = "/textures/dayNight/moon.png",
+      bt = "/textures/dayNight/stars",
+      Ut = ["_px.png", "_py.png", "_pz.png", "_nx.png", "_ny.png", "_nz.png"]
   },
-  42376: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Ye,
-      h: () => ae,
-      k: () => ne,
-      o: () => Re,
-      r: () => re
+  42693: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Gt,
+      d: () => At,
+      h: () => Ut,
+      i: () => bt,
+      j: () => et
     });
-    const le = 64,
-      Me = 8e3,
-      ae = 20,
-      Re = 10,
-      ne = 5e3,
-      Ye = ne + 3e3;
+    const Lt = 64,
+      Rt = 8e3,
+      At = 20,
+      bt = 10,
+      Ut = 5e3,
+      Gt = Ut + 3e3;
 
-    function re(ee, Qe) {
-      const je = JSON.stringify(Qe);
-      return 0 === ee.length || ee.length > le || je.length > Me ? (console.error(`Not sending game message ${JSON.stringify(ee.slice(0,le))}: its type must be 1-${le} characters and its data's JSON at most ${Me} (${je.length})`), null) : {
-        Oo: ee,
-        Xo: je
+    function et(tt, pt) {
+      const ht = JSON.stringify(pt);
+      return 0 === tt.length || tt.length > Lt || ht.length > Rt ? (console.error(`Not sending game message ${JSON.stringify(tt.slice(0,Lt))}: its type must be 1-${Lt} characters and its data's JSON at most ${Rt} (${ht.length})`), null) : {
+        te: tt,
+        pe: ht
       }
     }
   },
-  43265: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ae,
-      d: () => ne
+  43616: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => At,
+      e: () => Ut
     });
-    var le = je(450),
-      Me = je(6075);
-    const ae = new Set(Me.p),
-      Re = new Map;
+    var Lt = ht(432),
+      Rt = ht(6360);
+    const At = new Set(Rt.p),
+      bt = new Map;
 
-    function ne(ee, Qe) {
-      let je = Re.get(Qe);
-      void 0 === je && (je = new Map, Re.set(Qe, je));
-      let Me = je.get(ee);
-      return void 0 === Me && (Me = `${ee}${(0,le.z)(Qe)}`, je.set(ee, Me)), Me
+    function Ut(tt, pt) {
+      let ht = bt.get(pt);
+      void 0 === ht && (ht = new Map, bt.set(pt, ht));
+      let Rt = ht.get(tt);
+      return void 0 === Rt && (Rt = `${tt}${(0,Lt.x)(pt)}`, ht.set(tt, Rt)), Rt
     }
   },
-  43224: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Ke,
-      e: () => ie,
-      i: () => le,
-      j: () => Me,
-      m: () => re,
-      o: () => ae,
-      q: () => oe,
-      t: () => Ye,
-      x: () => ne
+  43562: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => mt,
+      c: () => Tt,
+      e: () => Lt,
+      g: () => Rt,
+      j: () => et,
+      k: () => At,
+      n: () => kt,
+      q: () => Gt,
+      u: () => Ut
     });
-    const le = ["linear", "easeIn", "easeOut", "easeInOut"],
-      Me = ["feet", "eye"],
-      ae = ["movement", "camera", "cursor"],
-      Re = ["targets", "playerFacing", "blendInMs", "blendEasing", "transition", "letterbox", "hideHud"];
+    const Lt = ["linear", "easeIn", "easeOut", "easeInOut"],
+      Rt = ["feet", "eye"],
+      At = ["movement", "camera", "cursor"],
+      bt = ["targets", "playerFacing", "blendInMs", "blendEasing", "transition", "letterbox", "hideHud"];
 
-    function ne(ee, Qe) {
-      return Ye(ee, Qe, Re)
+    function Ut(tt, pt) {
+      return Gt(tt, pt, bt)
     }
 
-    function Ye(ee, Qe) {
-      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      if (ee === Qe || Number.isNaN(ee) && Number.isNaN(Qe)) return !0;
-      if ("object" !== typeof ee || "object" !== typeof Qe || null === ee || null === Qe || Array.isArray(ee) !== Array.isArray(Qe)) return !1;
-      const le = ee,
-        Me = Qe;
-      for (const ae of new Set([...Object.keys(le), ...Object.keys(Me)]))
-        if (!je.includes(ae) && !Ye(le[ae], Me[ae])) return !1;
+    function Gt(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      if (tt === pt || Number.isNaN(tt) && Number.isNaN(pt)) return !0;
+      if ("object" !== typeof tt || "object" !== typeof pt || null === tt || null === pt || Array.isArray(tt) !== Array.isArray(pt)) return !1;
+      const Lt = tt,
+        Rt = pt;
+      for (const At of new Set([...Object.keys(Lt), ...Object.keys(Rt)]))
+        if (!ht.includes(At) && !Gt(Lt[At], Rt[At])) return !1;
       return !0
     }
-    const re = {
+    const et = {
         maxBlendInMs: 1e4,
         minFov: 10,
         maxFov: 120,
@@ -2182,10 +2182,10 @@ export const modules = {
         minEasingY: -1,
         maxEasingY: 2
       },
-      oe = "^-[1-9][0-9]*$",
-      Ke = "^#[0-9a-fA-F]{6}$",
-      ie = "#000000"
+      kt = "^-[1-9][0-9]*$",
+      mt = "^#[0-9a-fA-F]{6}$",
+      Tt = "#000000"
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

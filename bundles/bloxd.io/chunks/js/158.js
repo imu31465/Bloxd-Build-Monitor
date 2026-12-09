@@ -1,43 +1,43 @@
 export const id = 158;
 export const ids = [158];
 export const modules = {
-  45490: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      ShaderPackCategory: () => lQ
+  45865: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      ShaderPackCategory: () => Rp
     });
-    var le = je(69),
-      Me = je(1768),
-      ae = je(1412),
-      Re = je(117),
-      ne = je(8649),
-      Ye = je(988),
-      re = je(4978),
-      oe = je(8699),
-      Ke = je(8683),
-      ie = je(5e3),
-      Ae = je(8691),
-      we = je(5008),
-      fe = je(8583),
-      Ne = je(7046),
-      Pe = je(4521),
-      me = je(7088),
-      pe = je(4976);
-    const ce = ["none", ...Ae.SHADER_PACK_PRESETS, "custom"];
+    var Lt = ht(64),
+      Rt = ht(1762),
+      At = ht(1418),
+      bt = ht(97),
+      Ut = ht(8993),
+      Gt = ht(983),
+      et = ht(5200),
+      kt = ht(9026),
+      mt = ht(9016),
+      Tt = ht(5215),
+      Ot = ht(9023),
+      rt = ht(5224),
+      ft = ht(8947),
+      Kt = ht(7327),
+      it = ht(4587),
+      qt = ht(7360),
+      ot = ht(5195);
+    const It = ["none", ...Ot.SHADER_PACK_PRESETS, "custom"];
 
-    function ve(ee) {
-      return null === ee ? "none" : (0, Ae.isShaderPackPreset)(ee.preset) ? ee.preset : "custom"
+    function Qt(tt) {
+      return null === tt ? "none" : (0, Ot.isShaderPackPreset)(tt.preset) ? tt.preset : "custom"
     }
 
-    function Se(ee, Qe) {
-      return ee ? "checking" : !1 === Qe ? "noWebGpu" : "unchecked"
+    function Yt(tt, pt) {
+      return tt ? "checking" : !1 === pt ? "noWebGpu" : "unchecked"
     }
 
-    function he(ee, Qe) {
-      const je = (0, oe.storedPackOutcome)(ee, Qe);
-      return "none" !== je.kind || "noCompiler" === je.reason || "presetOff" === je.reason && null !== ee && null !== Qe && (0, oe.shaderPackNeedsCheck)(ee, Qe)
+    function Bt(tt, pt) {
+      const ht = (0, kt.storedPackOutcome)(tt, pt);
+      return "none" !== ht.kind || "noCompiler" === ht.reason || "presetOff" === ht.reason && null !== tt && null !== pt && (0, kt.shaderPackNeedsCheck)(tt, pt)
     }
-    var Ge = je(1515);
-    const Fe = {
+    var Dt = ht(1504);
+    const Mt = {
       none: {
         title: "shaderPack:choiceNone",
         subtitle: "shaderPack:noneSubtitle"
@@ -60,123 +60,123 @@ export const modules = {
       }
     };
 
-    function ge(ee) {
+    function Ct(tt) {
       let {
-        value: Qe,
-        onChange: je,
-        busy: le,
-        presetsDisabled: Me,
-        onlyNone: ae,
-        ownPackName: Re,
-        t: ne
-      } = ee;
-      const Ye = ce.map((ee => {
-        const Qe = Fe[ee];
+        value: pt,
+        onChange: ht,
+        busy: Lt,
+        presetsDisabled: Rt,
+        onlyNone: At,
+        ownPackName: bt,
+        t: Ut
+      } = tt;
+      const Gt = It.map((tt => {
+        const pt = Mt[tt];
         return {
-          value: ee,
-          label: (0, Ge.jsxs)(Ge.Fragment, {
-            children: [(0, Ge.jsx)("span", {
+          value: tt,
+          label: (0, Dt.jsxs)(Dt.Fragment, {
+            children: [(0, Dt.jsx)("span", {
               className: "ShaderPackChoiceTitle",
-              children: ne(Qe.title)
-            }), (0, Ge.jsx)("span", {
+              children: Ut(pt.title)
+            }), (0, Dt.jsx)("span", {
               className: "ShaderPackChoiceSubtitle",
-              children: "custom" === ee && null !== Re ? (0, me.h)(ne, "shaderPack:customSubtitlePack", {
-                name: Re
-              }) : ne(Qe.subtitle)
+              children: "custom" === tt && null !== bt ? (0, qt.i)(Ut, "shaderPack:customSubtitlePack", {
+                name: bt
+              }) : Ut(pt.subtitle)
             })]
           }),
-          disabled: le || ae && "none" !== ee || (0, Ae.isShaderPackPreset)(ee) && Me
+          disabled: Lt || At && "none" !== tt || (0, Ot.isShaderPackPreset)(tt) && Rt
         }
       }));
-      return (0, Ge.jsx)(Pe.b, {
+      return (0, Dt.jsx)(it.c, {
         className: "ShaderPackChoices",
-        options: Ye,
-        value: Qe,
-        onChange: je,
-        ariaLabel: ne("settingsMenu:shaderPack")
+        options: Gt,
+        value: pt,
+        onChange: ht,
+        ariaLabel: Ut("settingsMenu:shaderPack")
       })
     }
-    var te = je(8643),
-      Be = je(1863),
-      ze = je(1850),
-      Le = je(20),
-      Te = je(2379),
-      Ue = je(1974),
-      qe = je(127),
-      Je = je(37270);
+    var jt = ht(8982),
+      lt = ht(1857),
+      Xt = ht(1847),
+      st = ht(22),
+      dt = ht(2391),
+      Wt = ht(1982),
+      ut = ht(111),
+      Pt = ht(37594);
 
-    function We() {
+    function gt() {
       const {
-        gameState: ee
-      } = (0, Le.n)(["gameState"]);
-      return "landingPage" === ee || "studio" === ee ? "inPlace" : Re.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
+        gameState: tt
+      } = (0, st.l)(["gameState"]);
+      return "landingPage" === tt || "studio" === tt ? "inPlace" : bt.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
     }
 
-    function Ce() {
+    function Ft() {
       const {
-        pathname: ee,
-        search: Qe
-      } = (0, Be.r)();
+        pathname: tt,
+        search: pt
+      } = (0, lt.p)();
       return function() {
-        let je = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : `${ee}${Qe}`;
-        (0, fe.J)(je), (0, Ue.f)()
+        let ht = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : `${tt}${pt}`;
+        (0, ft.D)(ht), (0, Wt.d)()
       }
     }
 
-    function ye(ee) {
-      const Qe = Ce(),
-        je = (0, ze.useNavigatePreserveSearch)(),
-        Me = (0, le.useRef)(!1);
-      return le => {
-        if ("newTab" !== ee) return "inPlace" === ee ? (Qe(), void je(le)) : void(Me.current || (Me.current = !0, async function() {
-          const ee = "shaderPackListing:leaveGameToBrowse";
-          return Te.gameBridge.latest("connectedGame").replay ? (0, Je.e)(ee) : (0, Je.h)(ee)
-        }().then((ee => {
-          ee && (Qe("/"), je(le))
+    function nt(tt) {
+      const pt = Ft(),
+        ht = (0, Xt.useNavigatePreserveSearch)(),
+        Rt = (0, Lt.useRef)(!1);
+      return Lt => {
+        if ("newTab" !== tt) return "inPlace" === tt ? (pt(), void ht(Lt)) : void(Rt.current || (Rt.current = !0, async function() {
+          const tt = "shaderPackListing:leaveGameToBrowse";
+          return dt.gameBridge.latest("connectedGame").replay ? (0, Pt.c)(tt) : (0, Pt.f)(tt)
+        }().then((tt => {
+          tt && (pt("/"), ht(Lt))
         })).finally((() => {
-          Me.current = !1
+          Rt.current = !1
         }))));
-        window.open(qe.currentUrl.mergeSearchParamsInto(le), "_blank", "noopener")
+        window.open(ut.currentUrl.mergeSearchParamsInto(Lt), "_blank", "noopener")
       }
     }
 
-    function Ie(ee) {
+    function vt(tt) {
       let {
-        to: Qe,
-        className: je,
-        children: le
-      } = ee;
-      const Me = We(),
-        ae = Ce(),
-        Re = ye(Me);
-      return "leaveGame" === Me ? (0, Ge.jsx)("a", {
-        className: je,
+        to: pt,
+        className: ht,
+        children: Lt
+      } = tt;
+      const Rt = gt(),
+        At = Ft(),
+        bt = nt(Rt);
+      return "leaveGame" === Rt ? (0, Dt.jsx)("a", {
+        className: ht,
         role: "link",
         tabIndex: 0,
         "data-pad-focusable": !0,
         onClick: () => {
-          Re(Qe)
+          bt(pt)
         },
-        onKeyDown: ee => {
-          "Enter" === ee.key && ee.target === ee.currentTarget && (ee.preventDefault(), Re(Qe))
+        onKeyDown: tt => {
+          "Enter" === tt.key && tt.target === tt.currentTarget && (tt.preventDefault(), bt(pt))
         },
-        children: le
-      }) : (0, Ge.jsx)(ze.LinkPreserveSearch, {
-        to: Qe,
-        className: je,
-        target: "newTab" === Me ? "_blank" : void 0,
+        children: Lt
+      }) : (0, Dt.jsx)(Xt.LinkPreserveSearch, {
+        to: pt,
+        className: ht,
+        target: "newTab" === Rt ? "_blank" : void 0,
         onClick: () => {
-          "inPlace" === Me && ae()
+          "inPlace" === Rt && At()
         },
-        children: le
+        children: Lt
       })
     }
-    var He = je(1315),
-      se = je.n(He),
-      be = je(4982),
-      de = je(1676),
-      ke = je(8639);
-    const Oe = {
+    var Zt = ht(1330),
+      yt = ht.n(Zt),
+      Nt = ht(5203),
+      wt = ht(1679),
+      xt = ht(8979);
+    const Ht = {
         ready: "shaderPack:statusReady",
         readyAfterReload: "shaderPack:statusReadyAfterReload",
         noWebGpu: "shaderPack:statusNoWebGpu",
@@ -188,128 +188,128 @@ export const modules = {
         unchecked: "shaderPack:statusUnchecked",
         noCompiler: "shaderPack:statusNoCompiler"
       },
-      Xe = {
+      Vt = {
         failed: "shaderPack:statusFailedPreset",
         failedRecheck: "shaderPack:statusFailedRecheckPreset",
         unchecked: "shaderPack:statusUncheckedPreset",
         noWebGpu: "shaderPack:statusOffNoWebGpu"
       };
 
-    function xe(ee, Qe, je) {
-      const le = void 0 !== Qe.preset ? Xe[ee] : void 0;
-      return void 0 !== le ? le : "failed" === ee && je ? "shaderPack:notThisBrowser" : "failedRecheck" === ee && Qe.listing ? "shaderPack:statusFailedRecheckListed" : Oe[ee]
+    function ct(tt, pt, ht) {
+      const Lt = void 0 !== pt.preset ? Vt[tt] : void 0;
+      return void 0 !== Lt ? Lt : "failed" === tt && ht ? "shaderPack:notThisBrowser" : "failedRecheck" === tt && pt.listing ? "shaderPack:statusFailedRecheckListed" : Ht[tt]
     }
 
-    function Ee(ee) {
-      var Qe, je;
+    function zt(tt) {
+      var pt, ht;
       let {
-        stored: le,
-        checking: Me,
-        webGpuUsable: ae,
-        changePending: Re,
-        compiler: ne,
-        t: Ye
-      } = ee;
-      const re = function(ee, Qe, je, le, Me) {
-          const ae = (0, oe.storedPackOutcome)(ee, Me);
-          return "none" === ae.kind ? "noCompiler" === ae.reason ? Qe ? "checking" : "noCompiler" : "presetOff" === ae.reason ? (0, oe.shaderPackNeedsCheck)(ee, Me) ? Se(Qe, je) : "failedRecheck" : "otherApiVersion" === ae.reason ? "wrongApiVersion" : "failed" : (0, pe.h)() ? "harnessBuild" : "blocked" === ae.kind ? (0, oe.shaderPackNeedsCheck)(ee, Me) ? Se(Qe, je) : "failedRecheck" : !1 === je ? "offNoWebGpu" : le ? "readyAfterReload" : "ready"
-        }(le, Me, ae, Re, ne),
-        ie = "failed" === re || "failedRecheck" === re,
-        Ae = ie || "wrongApiVersion" === re || "noCompiler" === re,
-        we = "ready" === re || "readyAfterReload" === re,
-        fe = we ? le.validation.offInStrict : [],
-        Ne = ie ? (0, Ke.d)(le.validation) : null,
-        Pe = null !== (Qe = null === Ne || void 0 === Ne ? void 0 : Ne.warnings) && void 0 !== Qe ? Qe : we && null !== (je = le.validation.warnings) && void 0 !== je ? je : [];
-      return (0, Ge.jsxs)(Ge.Fragment, {
-        children: [(0, Ge.jsxs)("div", {
-          className: se()("ShaderPackStatus", {
-            Ready: "ready" === re,
-            Failed: Ae
+        stored: Lt,
+        checking: Rt,
+        webGpuUsable: At,
+        changePending: bt,
+        compiler: Ut,
+        t: Gt
+      } = tt;
+      const et = function(tt, pt, ht, Lt, Rt) {
+          const At = (0, kt.storedPackOutcome)(tt, Rt);
+          return "none" === At.kind ? "noCompiler" === At.reason ? pt ? "checking" : "noCompiler" : "presetOff" === At.reason ? (0, kt.shaderPackNeedsCheck)(tt, Rt) ? Yt(pt, ht) : "failedRecheck" : "otherApiVersion" === At.reason ? "wrongApiVersion" : "failed" : (0, ot.g)() ? "harnessBuild" : "blocked" === At.kind ? (0, kt.shaderPackNeedsCheck)(tt, Rt) ? Yt(pt, ht) : "failedRecheck" : !1 === ht ? "offNoWebGpu" : Lt ? "readyAfterReload" : "ready"
+        }(Lt, Rt, At, bt, Ut),
+        Tt = "failed" === et || "failedRecheck" === et,
+        Ot = Tt || "wrongApiVersion" === et || "noCompiler" === et,
+        rt = "ready" === et || "readyAfterReload" === et,
+        ft = rt ? Lt.validation.offInStrict : [],
+        Kt = Tt ? (0, mt.c)(Lt.validation) : null,
+        it = null !== (pt = null === Kt || void 0 === Kt ? void 0 : Kt.warnings) && void 0 !== pt ? pt : rt && null !== (ht = Lt.validation.warnings) && void 0 !== ht ? ht : [];
+      return (0, Dt.jsxs)(Dt.Fragment, {
+        children: [(0, Dt.jsxs)("div", {
+          className: yt()("ShaderPackStatus", {
+            Ready: "ready" === et,
+            Failed: Ot
           }),
-          children: ["ready" === re && (0, Ge.jsx)(de.e, {
+          children: ["ready" === et && (0, Dt.jsx)(wt.e, {
             name: "circle-check"
-          }), Ae && (0, Ge.jsx)(de.e, {
+          }), Ot && (0, Dt.jsx)(wt.e, {
             name: "triangle-exclamation"
-          }), "harnessBuild" === re ? (0, pe.e)() : Ye(xe(re, le, !0 === (null === Ne || void 0 === Ne ? void 0 : Ne.forWarnings)), {
-            packVersion: String(le.manifest.apiVersion),
-            version: String(be.e)
+          }), "harnessBuild" === et ? (0, ot.e)() : Gt(ct(et, Lt, !0 === (null === Kt || void 0 === Kt ? void 0 : Kt.forWarnings)), {
+            packVersion: String(Lt.manifest.apiVersion),
+            version: String(Nt.b)
           })]
-        }), Ne && (0, Ge.jsx)(ke.c, {
-          diagnostics: Ne.errors,
-          more: le.validation.moreErrors,
-          t: Ye
-        }), (0, Ge.jsx)(ke.d, {
+        }), Kt && (0, Dt.jsx)(xt.d, {
+          diagnostics: Kt.errors,
+          more: Lt.validation.moreErrors,
+          t: Gt
+        }), (0, Dt.jsx)(xt.e, {
           className: "ShaderPackStatus OffInStrict",
           label: "shaderPack:offInStrict",
-          diagnostics: fe,
-          t: Ye
-        }), (0, Ge.jsx)(ke.d, {
+          diagnostics: ft,
+          t: Gt
+        }), (0, Dt.jsx)(xt.e, {
           className: "ShaderPackStatus NotEveryBrowser",
           label: "shaderPack:notEveryBrowser",
-          diagnostics: Pe,
-          t: Ye
+          diagnostics: it,
+          t: Gt
         })]
       })
     }
-    var Ve = je(1815),
-      ue = je(1117);
+    var Et = ht(1797),
+      St = ht(1095);
 
-    function Ze(ee) {
+    function Jt(tt) {
       let {
-        pack: Qe,
-        keptAside: je,
-        removeDisabled: le,
-        YH: ae,
-        paused: Re,
-        t: ne,
-        ...Ye
-      } = ee;
+        pack: pt,
+        keptAside: ht,
+        removeDisabled: Lt,
+        tV: At,
+        paused: bt,
+        t: Ut,
+        ...Gt
+      } = tt;
       const {
-        name: re,
-        author: oe,
-        description: Ke
-      } = Qe.manifest;
-      return (0, Ge.jsxs)("div", {
-        className: se()("SettingBox ShaderPackSummary", {
-          KeptAside: je
+        name: et,
+        author: kt,
+        description: mt
+      } = pt.manifest;
+      return (0, Dt.jsxs)("div", {
+        className: yt()("SettingBox ShaderPackSummary", {
+          KeptAside: ht
         }),
-        children: [(0, Ge.jsxs)("div", {
+        children: [(0, Dt.jsxs)("div", {
           className: "ShaderPackSummaryHeader",
-          children: [(0, Ge.jsxs)("div", {
-            children: [(0, Ge.jsx)("div", {
+          children: [(0, Dt.jsxs)("div", {
+            children: [(0, Dt.jsx)("div", {
               className: "ShaderPackName",
-              children: re
-            }), oe && (0, Ge.jsx)("div", {
+              children: et
+            }), kt && (0, Dt.jsx)("div", {
               className: "ShaderPackAuthor",
-              children: (0, me.h)(ne, "shaderPack:byAuthor", {
-                author: oe
+              children: (0, qt.i)(Ut, "shaderPack:byAuthor", {
+                author: kt
               })
-            }), Ke && (0, Ge.jsx)("div", {
+            }), mt && (0, Dt.jsx)("div", {
               className: "ShaderPackDescription",
-              children: Ke
-            }), Qe.listing && (0, Ge.jsx)("div", {
+              children: mt
+            }), pt.listing && (0, Dt.jsx)("div", {
               className: "ShaderPackAuthor",
-              children: (0, Ge.jsx)(Ie, {
-                to: (0, fe.ab)(Qe.listing.packId),
+              children: (0, Dt.jsx)(vt, {
+                to: (0, ft.V)(pt.listing.packId),
                 className: "ShaderPackListingLink",
-                children: ne("shaderPackListing:openPackPage")
+                children: Ut("shaderPackListing:openPackPage")
               })
             })]
-          }), (0, Ge.jsx)(Me.V, {
-            disabled: le,
-            onClick: ae,
-            children: ne("shaderPack:removePack")
+          }), (0, Dt.jsx)(Rt.N, {
+            disabled: Lt,
+            onClick: At,
+            children: Ut("shaderPack:removePack")
           })]
-        }), !je && !Re && (0, Ge.jsx)(Ee, {
-          stored: Qe,
-          t: ne,
-          ...Ye
+        }), !ht && !bt && (0, Dt.jsx)(zt, {
+          stored: pt,
+          t: Ut,
+          ...Gt
         })]
       })
     }
-    var De = je(37031),
-      eQ = je(1019);
-    const QQ = {
+    var tp = ht(37369),
+      pp = ht(1026);
+    const hp = {
       none: "settings.shader_pack_preset.none",
       low: "settings.shader_pack_preset.low",
       high: "settings.shader_pack_preset.high",
@@ -317,184 +317,184 @@ export const modules = {
       custom: "settings.shader_pack_preset.custom"
     };
 
-    function jQ(ee) {
-      return null !== ee && void 0 === ee.preset ? ee : null
+    function Lp(tt) {
+      return null !== tt && void 0 === tt.preset ? tt : null
     }
 
-    function lQ(ee) {
-      var Qe;
+    function Rp(tt) {
+      var pt;
       let {
-        setApplySettingsCallback: je
-      } = ee;
+        setApplySettingsCallback: ht
+      } = tt;
       const {
-        t: Pe
-      } = (0, ae.F)(), me = ye(We()), [pe, ce] = (0, le.useState)(null), [Se, Fe] = (0, le.useState)(null), [Be, ze] = (0, le.useState)(null), [Le, Te] = (0, le.useState)(null), [Ue] = (0, le.useState)(Ye.i), [qe, Je] = (0, le.useState)(!1), [Ce, He] = (0, le.useState)(!0), [se, be] = (0, le.useState)(!1), de = (0, ue.b)(), [ke, Oe] = (0, le.useState)(null), {
-        loading: Xe,
-        error: xe,
-        setError: lQ,
-        onFiles: MQ
-      } = (0, te.f)((async ee => {
-        const Qe = await (0, ne.loadPageShaderPackCompiler)();
-        if (!Qe) return void lQ(Pe("shaderPack:compilerUnavailable"));
-        ze(Qe);
-        const je = (0, oe.toStoredShaderPack)(ee, await (0, Ke.h)(Qe, ee.files, !1));
-        (0, we.noteShaderPackChosen)(), await (0, oe.saveShaderPack)(je, Qe) ? (Fe(null), ce(je), aQ(pe, je, Qe)) : lQ(Pe("shaderPack:saveFailed"))
+        t: it
+      } = (0, At.A)(), qt = nt(gt()), [ot, It] = (0, Lt.useState)(null), [Yt, Mt] = (0, Lt.useState)(null), [lt, Xt] = (0, Lt.useState)(null), [st, dt] = (0, Lt.useState)(null), [Wt] = (0, Lt.useState)(Gt.k), [ut, Pt] = (0, Lt.useState)(!1), [Ft, Zt] = (0, Lt.useState)(!0), [yt, Nt] = (0, Lt.useState)(!1), wt = (0, St.e)(), [xt, Ht] = (0, Lt.useState)(null), {
+        loading: Vt,
+        error: ct,
+        setError: Rp,
+        onFiles: Ap
+      } = (0, jt.e)((async tt => {
+        const pt = await (0, Ut.loadPageShaderPackCompiler)();
+        if (!pt) return void Rp(it("shaderPack:compilerUnavailable"));
+        Xt(pt);
+        const ht = (0, kt.toStoredShaderPack)(tt, await (0, mt.h)(pt, tt.files, !1));
+        (0, rt.noteShaderPackChosen)(), await (0, kt.saveShaderPack)(ht, pt) ? (Mt(null), It(ht), bp(ot, ht, pt)) : Rp(it("shaderPack:saveFailed"))
       }));
 
-      function aQ(ee, Qe, le) {
-        (function(ee, Qe, je, le) {
-          return je || he(ee, le) || he(Qe, le)
-        })(ee, Qe, (0, re.d)(), le) && ((0, re.g)(), je((() => Ne.j)))
+      function bp(tt, pt, Lt) {
+        (function(tt, pt, ht, Lt) {
+          return ht || Bt(tt, Lt) || Bt(pt, Lt)
+        })(tt, pt, (0, et.c)(), Lt) && ((0, et.d)(), ht((() => Kt.n)))
       }
-      async function RQ(ee, Qe) {
-        He(!0), Oe(ee), lQ(null), (0, we.noteShaderPackChosen)();
+      async function Up(tt, pt) {
+        Zt(!0), Ht(tt), Rp(null), (0, rt.noteShaderPackChosen)();
         try {
-          await Qe()
-        } catch (je) {
-          console.error("Failed to change the shader pack", je), lQ(Pe("shaderPack:unexpectedError"))
+          await pt()
+        } catch (ht) {
+          console.error("Failed to change the shader pack", ht), Rp(it("shaderPack:unexpectedError"))
         } finally {
-          He(!1), Oe(null)
+          Zt(!1), Ht(null)
         }
-      }(0, le.useEffect)((() => {
-        let ee = !1;
+      }(0, Lt.useEffect)((() => {
+        let tt = !1;
         return async function() {
-          const Qe = (0, Re.hasUsableWebGpuAdapter)(),
-            [je, le] = await Promise.all([(0, ie.h)(), (0, oe.loadOwnShaderPack)()]);
-          if (ee) return;
-          ce(je), Fe(le), be(!0), He(!1);
-          const Me = null !== je ? (0, ne.loadPageShaderPackCompiler)() : null,
-            ae = await Qe;
-          if (ee) return;
-          Te(ae), !ae && eQ.t && (0, De.f)(!0).then((Qe => {
-            ee || Je(Qe)
+          const pt = (0, bt.hasUsableWebGpuAdapter)(),
+            [ht, Lt] = await Promise.all([(0, Tt.d)(), (0, kt.loadOwnShaderPack)()]);
+          if (tt) return;
+          It(ht), Mt(Lt), Nt(!0), Zt(!1);
+          const Rt = null !== ht ? (0, Ut.loadPageShaderPackCompiler)() : null,
+            At = await pt;
+          if (tt) return;
+          dt(At), !At && pp.A && (0, tp.f)(!0).then((pt => {
+            tt || Pt(pt)
           }));
-          const Ye = await Me;
-          if (ee) return;
-          if (ze(Ye), null === je || null === Ye) return;
-          const re = await (0, Ae.withCurrentPreset)(je, Ye),
-            we = ae && !(0, ue.b)() && (0, oe.shaderPackNeedsCheck)(re, Ye) ? await (0, Ke.f)(re, Ye) : re;
-          ee || we === je || ce((ee => ee === je ? we : ee))
-        }().catch((Qe => {
-          console.error("Failed to load the stored shader pack", Qe), ee || lQ(Pe("shaderPack:unexpectedError"))
+          const Gt = await Rt;
+          if (tt) return;
+          if (Xt(Gt), null === ht || null === Gt) return;
+          const et = await (0, Ot.withCurrentPreset)(ht, Gt),
+            rt = At && !(0, St.e)() && (0, kt.shaderPackNeedsCheck)(et, Gt) ? await (0, mt.g)(et, Gt) : et;
+          tt || rt === ht || It((tt => tt === ht ? rt : tt))
+        }().catch((pt => {
+          console.error("Failed to load the stored shader pack", pt), tt || Rp(it("shaderPack:unexpectedError"))
         })).finally((() => {
-          ee || (He(!1), be(!1))
+          tt || (Zt(!1), Nt(!1))
         })), () => {
-          ee = !0
+          tt = !0
         }
       }), []);
-      const nQ = null !== ke && void 0 !== ke ? ke : Ce ? null : ve(pe),
-        YQ = jQ(pe),
-        rQ = null !== YQ && void 0 !== YQ ? YQ : Se,
-        oQ = {
-          checking: se,
-          webGpuUsable: Le,
-          changePending: (0, re.d)(),
-          compiler: Be,
-          t: Pe
+      const Gp = null !== xt && void 0 !== xt ? xt : Ft ? null : Qt(ot),
+        ep = Lp(ot),
+        kp = null !== ep && void 0 !== ep ? ep : Yt,
+        mp = {
+          checking: yt,
+          webGpuUsable: st,
+          changePending: (0, et.c)(),
+          compiler: lt,
+          t: it
         };
-      return (0, Ge.jsxs)("div", {
+      return (0, Dt.jsxs)("div", {
         className: "ShaderPackCategory SettingsMenuRightInner",
-        children: [(0, Ge.jsx)("div", {
+        children: [(0, Dt.jsx)("div", {
           className: "ShaderPackIntro",
-          children: Pe("shaderPack:intro")
-        }), (0, Ge.jsx)(ge, {
-          value: nQ,
-          onChange: function(ee) {
-            const Qe = ve(pe);
-            ee !== Qe && ("custom" === ee && null === Se || (0, Ve.reportAnalyticsClick)({
-              id: QQ[ee],
-              value: Qe
-            }), "custom" !== ee ? function(ee) {
-              RQ(ee, (async () => {
-                let Qe = Be,
-                  je = null;
-                if ("none" !== ee) {
-                  if (Qe = await (0, ne.loadPageShaderPackCompiler)(), !Qe) return void lQ(Pe("shaderPack:compilerUnavailable"));
-                  ze(Qe);
-                  const le = await (0, Ae.loadShaderPackPreset)(ee);
-                  je = (0, Ae.toStoredPreset)(le, await (0, Ke.h)(Qe, le.files, !0), ee)
+          children: it("shaderPack:intro")
+        }), (0, Dt.jsx)(Ct, {
+          value: Gp,
+          onChange: function(tt) {
+            const pt = Qt(ot);
+            tt !== pt && ("custom" === tt && null === Yt || (0, Et.reportAnalyticsClick)({
+              id: hp[tt],
+              value: pt
+            }), "custom" !== tt ? function(tt) {
+              Up(tt, (async () => {
+                let pt = lt,
+                  ht = null;
+                if ("none" !== tt) {
+                  if (pt = await (0, Ut.loadPageShaderPackCompiler)(), !pt) return void Rp(it("shaderPack:compilerUnavailable"));
+                  Xt(pt);
+                  const Lt = await (0, Ot.loadShaderPackPreset)(tt);
+                  ht = (0, Ot.toStoredPreset)(Lt, await (0, mt.h)(pt, Lt.files, !0), tt)
                 }
-                if (!await (0, oe.switchShaderPack)(je, Qe)) return void lQ(Pe("shaderPack:saveFailed"));
-                "low" === ee && (0, we.noteLowPresetChosen)();
-                const le = jQ(pe);
-                null !== le && Fe(le), ce(je), aQ(de ? null : pe, je, Qe)
+                if (!await (0, kt.switchShaderPack)(ht, pt)) return void Rp(it("shaderPack:saveFailed"));
+                "low" === tt && (0, rt.noteLowPresetChosen)();
+                const Lt = Lp(ot);
+                null !== Lt && Mt(Lt), It(ht), bp(wt ? null : ot, ht, pt)
               }))
-            }(ee) : null !== Se ? RQ("custom", (async () => {
-              const ee = null !== Be && void 0 !== Be ? Be : await (0, ne.loadPageShaderPackCompiler)();
-              ze(ee);
-              const Qe = await (0, oe.restoreOwnShaderPack)(ee);
-              if (null !== Qe) {
-                if (Fe(null), ce(Qe), aQ(pe, Qe, ee), Le && null !== ee && (0, oe.shaderPackNeedsCheck)(Qe, ee)) {
-                  be(!0);
+            }(tt) : null !== Yt ? Up("custom", (async () => {
+              const tt = null !== lt && void 0 !== lt ? lt : await (0, Ut.loadPageShaderPackCompiler)();
+              Xt(tt);
+              const pt = await (0, kt.restoreOwnShaderPack)(tt);
+              if (null !== pt) {
+                if (Mt(null), It(pt), bp(ot, pt, tt), st && null !== tt && (0, kt.shaderPackNeedsCheck)(pt, tt)) {
+                  Nt(!0);
                   try {
-                    const je = await (0, Ke.f)(Qe, ee);
-                    ce((ee => ee === Qe ? je : ee))
+                    const ht = await (0, mt.g)(pt, tt);
+                    It((tt => tt === pt ? ht : tt))
                   } finally {
-                    be(!1)
+                    Nt(!1)
                   }
                 }
-              } else lQ(Pe("shaderPack:saveFailed"))
-            })) : me(fe.W))
+              } else Rp(it("shaderPack:saveFailed"))
+            })) : qt(ft.Q))
           },
-          busy: Ce || Xe,
-          presetsDisabled: se || !0 !== Le,
-          onlyNone: de,
-          ownPackName: null !== (Qe = null === rQ || void 0 === rQ ? void 0 : rQ.manifest.name) && void 0 !== Qe ? Qe : null,
-          t: Pe
-        }), de ? (0, Ge.jsx)("div", {
+          busy: Ft || Vt,
+          presetsDisabled: yt || !0 !== st,
+          onlyNone: wt,
+          ownPackName: null !== (pt = null === kp || void 0 === kp ? void 0 : kp.manifest.name) && void 0 !== pt ? pt : null,
+          t: it
+        }), wt ? (0, Dt.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: Pe(null !== pe ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
-        }) : !1 === Le && (0, Ge.jsx)("div", {
+          children: it(null !== ot ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
+        }) : !1 === st && (0, Dt.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: Pe(Ue ? "shaderPack:needsWebGpuDisabledUntilRestart" : qe ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
-        }), null !== xe && (0, Ge.jsxs)("div", {
+          children: it(Wt ? "shaderPack:needsWebGpuDisabledUntilRestart" : ut ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
+        }), null !== ct && (0, Dt.jsxs)("div", {
           className: "ShaderPackCategoryError",
-          children: [Pe("general:error"), ": ", xe]
-        }), (0, Ae.isShaderPackPreset)(nQ) && !de && (0, Ge.jsx)("div", {
+          children: [it("general:error"), ": ", ct]
+        }), (0, Ot.isShaderPackPreset)(Gp) && !wt && (0, Dt.jsx)("div", {
           className: "SettingBox ShaderPackSummary",
-          children: (null === pe || void 0 === pe ? void 0 : pe.preset) === nQ && null === ke ? (0, Ge.jsx)(Ee, {
-            stored: pe,
-            ...oQ
-          }) : (0, Ge.jsx)("div", {
+          children: (null === ot || void 0 === ot ? void 0 : ot.preset) === Gp && null === xt ? (0, Dt.jsx)(zt, {
+            stored: ot,
+            ...mp
+          }) : (0, Dt.jsx)("div", {
             className: "ShaderPackStatus",
-            children: Pe("shaderPack:statusChecking")
+            children: it("shaderPack:statusChecking")
           })
-        }), (0, Ge.jsx)(Ie, {
-          to: fe.W,
+        }), (0, Dt.jsx)(vt, {
+          to: ft.Q,
           className: "ShaderPackBrowseLink",
-          children: (0, Ge.jsx)(Me.t, {
+          children: (0, Dt.jsx)(Rt.m, {
             className: "ShaderPackBrowseButton",
-            children: Pe("shaderPackListing:browse")
+            children: it("shaderPackListing:browse")
           })
-        }), rQ && (0, Ge.jsx)(Ze, {
-          pack: rQ,
-          keptAside: null === YQ,
-          removeDisabled: Ce || Xe,
-          YH: function() {
-            return RQ(null, (async () => {
-              if (null === jQ(pe)) return await (0, oe.forgetOwnShaderPack)(), void Fe(null);
-              await (0, oe.removeShaderPack)(), ce(null), aQ(de ? null : pe, null, Be)
+        }), kp && (0, Dt.jsx)(Jt, {
+          pack: kp,
+          keptAside: null === ep,
+          removeDisabled: Ft || Vt,
+          tV: function() {
+            return Up(null, (async () => {
+              if (null === Lp(ot)) return await (0, kt.forgetOwnShaderPack)(), void Mt(null);
+              await (0, kt.removeShaderPack)(), It(null), bp(wt ? null : ot, null, lt)
             }))
           },
-          paused: de,
-          ...oQ
-        }), (0, Ge.jsx)(te.c, {
-          busy: Ce || Xe || se,
-          disabled: Ce || Xe || se || !0 !== Le || de,
-          onFiles: MQ
+          paused: wt,
+          ...mp
+        }), (0, Dt.jsx)(jt.b, {
+          busy: Ft || Vt || yt,
+          disabled: Ft || Vt || yt || !0 !== st || wt,
+          onFiles: Ap
         })]
       })
     }
   },
-  8639: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ne,
-      d: () => Ye
+  8979: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Ut,
+      e: () => Gt
     });
-    var le = je(1676),
-      Me = je(7088),
-      ae = je(1515);
-    const Re = {
+    var Lt = ht(1679),
+      Rt = ht(7360),
+      At = ht(1504);
+    const bt = {
       strict: "shaderPack:variantStrict",
       nonStrict: "shaderPack:variantNonStrict",
       terrain: "shaderPack:variantTerrain",
@@ -503,206 +503,206 @@ export const modules = {
       sky: "shaderPack:variantSky"
     };
 
-    function ne(ee) {
+    function Ut(tt) {
       let {
-        diagnostics: Qe,
-        more: je = 0,
-        t: le
-      } = ee;
-      return (0, ae.jsxs)("ul", {
+        diagnostics: pt,
+        more: ht = 0,
+        t: Lt
+      } = tt;
+      return (0, At.jsxs)("ul", {
         className: "ShaderPackDiagnostics",
-        children: [Qe.map(((ee, Qe) => {
-          const je = (0, Me.d)(ee),
-            ne = function(ee, Qe) {
-              const je = (0, Me.c)(null !== ee && void 0 !== ee ? ee : []);
-              if (0 === je.length) return null;
-              return je.map((ee => ee.map((ee => Qe(Re[ee]))).join(", "))).join("; ")
-            }(ee.variants, le);
-          return (0, ae.jsxs)("li", {
-            children: [je && (0, ae.jsx)("span", {
+        children: [pt.map(((tt, pt) => {
+          const ht = (0, Rt.g)(tt),
+            Ut = function(tt, pt) {
+              const ht = (0, Rt.e)(null !== tt && void 0 !== tt ? tt : []);
+              if (0 === ht.length) return null;
+              return ht.map((tt => tt.map((tt => pt(bt[tt]))).join(", "))).join("; ")
+            }(tt.variants, Lt);
+          return (0, At.jsxs)("li", {
+            children: [ht && (0, At.jsx)("span", {
               className: "ShaderPackDiagnosticLocation",
-              children: je
-            }), ee.message, ne && (0, ae.jsx)("span", {
+              children: ht
+            }), tt.message, Ut && (0, At.jsx)("span", {
               className: "ShaderPackDiagnosticVariants",
-              children: le("shaderPack:onlyIn", {
-                variants: ne
+              children: Lt("shaderPack:onlyIn", {
+                variants: Ut
               })
             })]
-          }, Qe)
-        })), je > 0 && (0, ae.jsx)("li", {
-          children: le("shaderPack:moreErrors", {
-            count: String(je)
+          }, pt)
+        })), ht > 0 && (0, At.jsx)("li", {
+          children: Lt("shaderPack:moreErrors", {
+            count: String(ht)
           })
         })]
       })
     }
 
-    function Ye(ee) {
+    function Gt(tt) {
       let {
-        className: Qe,
-        label: je,
-        diagnostics: Me,
-        t: Re
-      } = ee;
-      return 0 === Me.length ? null : (0, ae.jsxs)(ae.Fragment, {
-        children: [(0, ae.jsxs)("div", {
-          className: Qe,
-          children: [(0, ae.jsx)(le.e, {
+        className: pt,
+        label: ht,
+        diagnostics: Rt,
+        t: bt
+      } = tt;
+      return 0 === Rt.length ? null : (0, At.jsxs)(At.Fragment, {
+        children: [(0, At.jsxs)("div", {
+          className: pt,
+          children: [(0, At.jsx)(Lt.e, {
             name: "triangle-exclamation"
-          }), " ", Re(je)]
-        }), (0, ae.jsx)(ne, {
-          diagnostics: Me,
-          t: Re
+          }), " ", bt(ht)]
+        }), (0, At.jsx)(Ut, {
+          diagnostics: Rt,
+          t: bt
         })]
       })
     }
   },
-  8643: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => fe,
-      f: () => Ne
+  8982: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => ft,
+      e: () => Kt
     });
-    var le = je(69),
-      Me = je(1315),
-      ae = je.n(Me),
-      Re = je(7017),
-      ne = je(1782),
-      Ye = je(1676),
-      re = je(1412),
-      oe = je(8645),
-      Ke = je(5324),
-      ie = je(7088),
-      Ae = je(7090),
-      we = je(1515);
+    var Lt = ht(64),
+      Rt = ht(1330),
+      At = ht.n(Rt),
+      bt = ht(7298),
+      Ut = ht(1771),
+      Gt = ht(1679),
+      et = ht(1418),
+      kt = ht(8985),
+      mt = ht(5549),
+      Tt = ht(7360),
+      Ot = ht(7362),
+      rt = ht(1504);
 
-    function fe(ee) {
+    function ft(tt) {
       let {
-        busy: Qe,
-        disabled: je,
-        onFiles: le
-      } = ee;
+        busy: pt,
+        disabled: ht,
+        onFiles: Lt
+      } = tt;
       const {
-        t: Me
-      } = (0, re.F)(), {
-        getRootProps: oe,
-        getInputProps: Ke,
-        isDragActive: ie,
-        open: fe
-      } = (0, Re.b)({
-        onDrop: le,
+        t: Rt
+      } = (0, et.A)(), {
+        getRootProps: kt,
+        getInputProps: mt,
+        isDragActive: Tt,
+        open: ft
+      } = (0, bt.d)({
+        onDrop: Lt,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: je
+        disabled: ht
       });
-      return (0, we.jsxs)("div", {
-        ...oe({
-          className: ae()("ShaderPackDropZone", {
-            ActiveDrag: ie,
-            Disabled: je
+      return (0, rt.jsxs)("div", {
+        ...kt({
+          className: At()("ShaderPackDropZone", {
+            ActiveDrag: Tt,
+            Disabled: ht
           })
         }),
-        children: [(0, we.jsx)("input", {
-          ...Ke({
+        children: [(0, rt.jsx)("input", {
+          ...mt({
             webkitdirectory: "true"
           })
-        }), Qe && (0, we.jsx)(ne.d, {}), !Qe && (0, we.jsxs)(we.Fragment, {
-          children: [(0, we.jsx)("div", {
+        }), pt && (0, rt.jsx)(Ut.b, {}), !pt && (0, rt.jsxs)(rt.Fragment, {
+          children: [(0, rt.jsx)("div", {
             className: "ShaderPackDropZoneIcon",
-            children: (0, we.jsx)(Ye.e, {
+            children: (0, rt.jsx)(Gt.e, {
               name: "up-from-bracket"
             })
-          }), (0, we.jsx)("div", {
+          }), (0, rt.jsx)("div", {
             className: "ShaderPackDropZoneInstructions",
-            children: Me((0, Ae.d)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-          }), (0, we.jsx)(Ae.c, {
-            disabled: je,
-            openFolderPicker: fe,
-            onFiles: le
+            children: Rt((0, Ot.f)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+          }), (0, rt.jsx)(Ot.c, {
+            disabled: ht,
+            openFolderPicker: ft,
+            onFiles: Lt
           })]
         })]
       })
     }
 
-    function Ne(ee) {
+    function Kt(tt) {
       const {
-        t: Qe
-      } = (0, re.F)(), [je, Me] = (0, le.useState)(!1), [ae, Re] = (0, le.useState)(null), ne = (0, le.useRef)(!1);
+        t: pt
+      } = (0, et.A)(), [ht, Rt] = (0, Lt.useState)(!1), [At, bt] = (0, Lt.useState)(null), Ut = (0, Lt.useRef)(!1);
       return {
-        loading: je,
-        error: ae,
-        setError: Re,
-        onFiles: async function(je) {
-          if (!ne.current) {
-            ne.current = !0, Me(!0), Re(null);
+        loading: ht,
+        error: At,
+        setError: bt,
+        onFiles: async function(ht) {
+          if (!Ut.current) {
+            Ut.current = !0, Rt(!0), bt(null);
             try {
-              await ee(await (0, oe.b)(je))
-            } catch (le) {
-              le instanceof Ke.b ? Re((0, ie.h)(Qe, le.translationKey, le.params)) : (console.error("Failed to load the shader pack", le), Re(Qe("shaderPack:unexpectedError")))
+              await tt(await (0, kt.e)(ht))
+            } catch (Lt) {
+              Lt instanceof mt.c ? bt((0, Tt.i)(pt, Lt.translationKey, Lt.params)) : (console.error("Failed to load the shader pack", Lt), bt(pt("shaderPack:unexpectedError")))
             } finally {
-              ne.current = !1, Me(!1)
+              Ut.current = !1, Rt(!1)
             }
           }
         }
       }
     }
   },
-  8583: (ee, Qe, je) => {
-    je.d(Qe, {
-      A: () => we,
-      E: () => Pe,
-      H: () => te,
-      J: () => oe,
-      M: () => ze,
-      O: () => fe,
-      S: () => ye,
-      T: () => We,
-      W: () => Re,
-      Z: () => Ce,
-      ab: () => Ye,
-      cb: () => ne,
-      e: () => me,
-      fb: () => qe,
-      g: () => Fe,
-      i: () => Ne,
-      ib: () => Je,
-      jb: () => pe,
-      k: () => ie,
-      kb: () => Be,
-      l: () => Ke,
-      m: () => Le,
-      p: () => Ae,
-      t: () => Te,
-      x: () => Ie
+  8947: (tt, pt, ht) => {
+    ht.d(pt, {
+      D: () => kt,
+      G: () => Xt,
+      I: () => ft,
+      K: () => nt,
+      N: () => gt,
+      Q: () => bt,
+      R: () => Ft,
+      V: () => Gt,
+      W: () => Ut,
+      _: () => ut,
+      cb: () => Pt,
+      d: () => qt,
+      f: () => Mt,
+      fb: () => ot,
+      h: () => Kt,
+      ib: () => lt,
+      j: () => Tt,
+      m: () => mt,
+      p: () => st,
+      t: () => Ot,
+      u: () => dt,
+      v: () => vt,
+      w: () => rt,
+      x: () => it,
+      z: () => jt
     });
-    var le = je(8588),
-      Me = je(713),
-      ae = je(6190);
-    const Re = "/shader-packs",
-      ne = `${Re}/publish`;
+    var Lt = ht(8950),
+      Rt = ht(707),
+      At = ht(6486);
+    const bt = "/shader-packs",
+      Ut = `${bt}/publish`;
 
-    function Ye(ee) {
-      return `${Re}/${encodeURIComponent(ee)}`
+    function Gt(tt) {
+      return `${bt}/${encodeURIComponent(tt)}`
     }
-    let re = null;
+    let et = null;
 
-    function oe(ee) {
-      re = ee
-    }
-
-    function Ke() {
-      return re
+    function kt(tt) {
+      et = tt
     }
 
-    function ie() {
-      re = null
+    function mt() {
+      return et
     }
 
-    function Ae(ee) {
-      return ee.playerHasRank("developer") || ee.playerHasRank("admin")
+    function Tt() {
+      et = null
     }
-    const we = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      fe = {
+
+    function Ot(tt) {
+      return tt.playerHasRank("developer") || tt.playerHasRank("admin")
+    }
+    const rt = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      ft = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -711,89 +711,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function Ne(ee, Qe) {
-      return ee.withFeatures.includes(Qe) ? "with" : ee.withoutFeatures.includes(Qe) ? "without" : null
+    function Kt(tt, pt) {
+      return tt.withFeatures.includes(pt) ? "with" : tt.withoutFeatures.includes(pt) ? "without" : null
     }
 
-    function Pe(ee) {
-      return null === ee ? "with" : "with" === ee ? "without" : null
+    function it(tt) {
+      return null === tt ? "with" : "with" === tt ? "without" : null
     }
 
-    function me(ee) {
-      return "with" === ee ? "only" : null === ee ? "include" : void 0
+    function qt(tt) {
+      return "with" === tt ? "only" : null === tt ? "include" : void 0
     }
 
-    function pe(ee, Qe) {
-      const je = Ne(ee, Qe),
-        le = ee => ee.filter((ee => ee !== Qe));
+    function ot(tt, pt) {
+      const ht = Kt(tt, pt),
+        Lt = tt => tt.filter((tt => tt !== pt));
       return {
-        withFeatures: null === je ? [...ee.withFeatures, Qe] : le(ee.withFeatures),
-        withoutFeatures: "with" === je ? [...ee.withoutFeatures, Qe] : le(ee.withoutFeatures)
+        withFeatures: null === ht ? [...tt.withFeatures, pt] : Lt(tt.withFeatures),
+        withoutFeatures: "with" === ht ? [...tt.withoutFeatures, pt] : Lt(tt.withoutFeatures)
       }
     }
-    const ce = "section",
-      ve = "sort",
-      Se = "filters",
-      he = "q",
-      Ge = "banned",
-      Fe = "popular",
-      ge = "strict";
+    const It = "section",
+      Qt = "sort",
+      Yt = "filters",
+      Bt = "q",
+      Dt = "banned",
+      Mt = "popular",
+      Ct = "strict";
 
-    function te(ee) {
-      var Qe, je, Me;
-      const Re = ee.get(ce),
-        ne = (null !== (Qe = ee.get(Se)) && void 0 !== Qe ? Qe : ge).split(","),
-        Ye = ee.get(Ge);
+    function jt(tt) {
+      var pt, ht, Rt;
+      const bt = tt.get(It),
+        Ut = (null !== (pt = tt.get(Yt)) && void 0 !== pt ? pt : Ct).split(","),
+        Gt = tt.get(Dt);
       return {
-        section: "favourites" === Re || "mine" === Re ? Re : "explore",
-        sort: null !== (je = le.B.find((Qe => Qe === ee.get(ve)))) && void 0 !== je ? je : Fe,
-        withFeatures: we.filter((ee => ne.includes(ee) && !ne.includes(`-${ee}`))),
-        withoutFeatures: we.filter((ee => ne.includes(`-${ee}`))),
-        searchQuery: (null === (Me = ee.get(he)) || void 0 === Me ? void 0 : Me.slice(0, le.R)) || null,
-        pageNumber: (0, ae.e)(ee.get(ae.c)),
-        banned: "only" === Ye ? "with" : "include" === Ye ? null : "without"
+        section: "favourites" === bt || "mine" === bt ? bt : "explore",
+        sort: null !== (ht = Lt.v.find((pt => pt === tt.get(Qt)))) && void 0 !== ht ? ht : Mt,
+        withFeatures: rt.filter((tt => Ut.includes(tt) && !Ut.includes(`-${tt}`))),
+        withoutFeatures: rt.filter((tt => Ut.includes(`-${tt}`))),
+        searchQuery: (null === (Rt = tt.get(Bt)) || void 0 === Rt ? void 0 : Rt.slice(0, Lt.L)) || null,
+        pageNumber: (0, At.f)(tt.get(At.b)),
+        banned: "only" === Gt ? "with" : "include" === Gt ? null : "without"
       }
     }
 
-    function Be(ee, Qe) {
-      var je;
-      const le = Ue(Qe);
-      (0, ae.f)(ee, ce, "explore" === Qe.section ? null : Qe.section), (0, ae.f)(ee, ve, Qe.sort === Fe ? null : Qe.sort), (0, ae.f)(ee, Se, le === ge ? null : le), (0, ae.f)(ee, he, Qe.searchQuery), (0, ae.f)(ee, Ge, null !== (je = me(Qe.banned)) && void 0 !== je ? je : null), (0, ae.i)(ee, Qe.pageNumber)
+    function lt(tt, pt) {
+      var ht;
+      const Lt = Wt(pt);
+      (0, At.h)(tt, It, "explore" === pt.section ? null : pt.section), (0, At.h)(tt, Qt, pt.sort === Mt ? null : pt.sort), (0, At.h)(tt, Yt, Lt === Ct ? null : Lt), (0, At.h)(tt, Bt, pt.searchQuery), (0, At.h)(tt, Dt, null !== (ht = qt(pt.banned)) && void 0 !== ht ? ht : null), (0, At.k)(tt, pt.pageNumber)
     }
 
-    function ze(ee) {
-      const Qe = new URLSearchParams;
-      return Be(Qe, {
+    function Xt(tt) {
+      const pt = new URLSearchParams;
+      return lt(pt, {
         section: "explore",
-        sort: Fe,
-        withFeatures: "strict" === ee ? [ee] : [ee, "strict"],
+        sort: Mt,
+        withFeatures: "strict" === tt ? [tt] : [tt, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${Re}?${Qe.toString()}`
+      }), `${bt}?${pt.toString()}`
     }
 
-    function Le(ee) {
-      return Ue(ee) === ge
+    function st(tt) {
+      return Wt(tt) === Ct
     }
 
-    function Te(ee) {
-      return null !== ee.searchQuery || "with" === ee.banned || Ue(ee) !== ge
+    function dt(tt) {
+      return null !== tt.searchQuery || "with" === tt.banned || Wt(tt) !== Ct
     }
 
-    function Ue(ee) {
-      return we.flatMap((Qe => {
-        const je = Ne(ee, Qe);
-        return "with" === je ? [Qe] : "without" === je ? [`-${Qe}`] : []
+    function Wt(tt) {
+      return rt.flatMap((pt => {
+        const ht = Kt(tt, pt);
+        return "with" === ht ? [pt] : "without" === ht ? [`-${pt}`] : []
       })).join(",")
     }
-    const qe = {
+    const ut = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      Je = {
+      Pt = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -801,80 +801,80 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function We(ee) {
-      return Math.round(100 * Math.max(0, 1 - 1 / ee))
+    function gt(tt) {
+      return Math.round(100 * Math.max(0, 1 - 1 / tt))
     }
 
-    function Ce(ee, Qe, je, Me) {
-      const ae = [];
-      ee.isBanned && ae.push({
+    function Ft(tt, pt, ht, Rt) {
+      const At = [];
+      tt.isBanned && At.push({
         tone: "warning",
-        text: Me("shaderPackListing:ownerBanned"),
+        text: Rt("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: Re
-      } = ee;
-      if (null === ee.brokenError || Re && !Re.error || ae.push({
+        pending: bt
+      } = tt;
+      if (null === tt.brokenError || bt && !bt.error || At.push({
           tone: "warning",
-          text: Me("shaderPackListing:ownerBroken"),
-          detail: ee.brokenError
-        }), null !== Re && void 0 !== Re && Re.error) ae.push({
+          text: Rt("shaderPackListing:ownerBroken"),
+          detail: tt.brokenError
+        }), null !== bt && void 0 !== bt && bt.error) At.push({
         tone: "warning",
-        text: Me(Qe ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, le.n)(Re.error) ? null : Re.error
+        text: Rt(pt ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, Lt.k)(bt.error) ? null : bt.error
       });
-      else if (Re) {
-        const ee = null === Re.renderNotBefore ? 0 : Re.renderNotBefore - je,
-          le = String(Math.ceil(ee / 6e4)),
-          ne = Me(Qe ? ee > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : ee > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: le
+      else if (bt) {
+        const tt = null === bt.renderNotBefore ? 0 : bt.renderNotBefore - ht,
+          Lt = String(Math.ceil(tt / 6e4)),
+          Ut = Rt(pt ? tt > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : tt > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: Lt
           });
-        ae.push({
+        At.push({
           tone: "info",
-          text: ne,
+          text: Ut,
           detail: null
         })
       }
-      return ee.listed || ae.push({
+      return tt.listed || At.push({
         tone: "info",
-        text: Me("shaderPackListing:ownerUnlisted"),
+        text: Rt("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), ae
+      }), At
     }
 
-    function ye(ee) {
-      return Math.max(1, Math.round(ee / 1024))
+    function nt(tt) {
+      return Math.max(1, Math.round(tt / 1024))
     }
 
-    function Ie(ee, Qe, je) {
-      return ee instanceof Me.c && ee.errorMessageForUser ? ee.errorMessageForUser : Qe(je)
+    function vt(tt, pt, ht) {
+      return tt instanceof Rt.b && tt.errorMessageForUser ? tt.errorMessageForUser : pt(ht)
     }
   },
-  8588: (ee, Qe, je) => {
-    je.d(Qe, {
-      B: () => ae,
-      F: () => ne,
-      I: () => Re,
-      K: () => le,
-      N: () => ie,
-      R: () => oe,
-      U: () => ve,
-      W: () => Ke,
-      _: () => re,
-      d: () => fe,
-      f: () => Pe,
-      i: () => Ne,
-      l: () => Ae,
-      n: () => ce,
-      o: () => we,
-      q: () => he,
-      r: () => Ye,
-      u: () => Me,
-      y: () => Se
+  8950: (tt, pt, ht) => {
+    ht.d(pt, {
+      B: () => bt,
+      F: () => Lt,
+      I: () => Tt,
+      L: () => kt,
+      P: () => Qt,
+      Q: () => mt,
+      R: () => et,
+      b: () => ft,
+      c: () => it,
+      g: () => Kt,
+      h: () => Ot,
+      k: () => It,
+      o: () => rt,
+      q: () => Bt,
+      s: () => Gt,
+      t: () => Rt,
+      u: () => Yt,
+      v: () => At,
+      z: () => Ut
     });
-    const le = ["forest", "desert", "water", "night", "cave"];
-    const Me = {
+    const Lt = ["forest", "desert", "water", "night", "cave"];
+    const Rt = {
         full: {
           width: 3840,
           height: 2160
@@ -888,59 +888,59 @@ export const modules = {
           height: 360
         }
       },
-      ae = ["popular", "updated", "newest"],
-      Re = 3,
-      ne = 32,
-      Ye = 300;
+      At = ["popular", "updated", "newest"],
+      bt = 3,
+      Ut = 32,
+      Gt = 300;
 
-    function re(ee, Qe) {
-      return ee.slice(0, Qe).replace(/[\uD800-\uDBFF]$/, "")
+    function et(tt, pt) {
+      return tt.slice(0, pt).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const oe = 64,
-      Ke = 512,
-      ie = 18e5;
+    const kt = 64,
+      mt = 512,
+      Tt = 18e5;
 
-    function Ae(ee) {
-      const Qe = ee,
-        je = null === Qe || void 0 === Qe ? void 0 : Qe.files;
-      return "number" === typeof(null === Qe || void 0 === Qe ? void 0 : Qe.apiVersion) && "string" === typeof Qe.name && (null === Qe.author || "string" === typeof Qe.author) && (void 0 === Qe.keepCircleShadows || "boolean" === typeof Qe.keepCircleShadows) && "object" === typeof je && null !== je && Object.values(je).every((ee => "string" === typeof ee))
+    function Ot(tt) {
+      const pt = tt,
+        ht = null === pt || void 0 === pt ? void 0 : pt.files;
+      return "number" === typeof(null === pt || void 0 === pt ? void 0 : pt.apiVersion) && "string" === typeof pt.name && (null === pt.author || "string" === typeof pt.author) && (void 0 === pt.keepCircleShadows || "boolean" === typeof pt.keepCircleShadows) && "object" === typeof ht && null !== ht && Object.values(ht).every((tt => "string" === typeof tt))
     }
 
-    function we(ee, Qe) {
+    function rt(tt, pt) {
       return {
-        apiVersion: Qe.apiVersion,
-        name: ee.name,
-        author: ee.ownerName,
-        description: ee.description || null,
-        keepCircleShadows: !0 === Qe.keepCircleShadows
+        apiVersion: pt.apiVersion,
+        name: tt.name,
+        author: tt.ownerName,
+        description: tt.description || null,
+        keepCircleShadows: !0 === pt.keepCircleShadows
       }
     }
-    const fe = "Bloxdhub",
-      Ne = "https://bloxdhub.com/shaders";
+    const ft = "Bloxdhub",
+      Kt = "https://bloxdhub.com/shaders";
 
-    function Pe(ee) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(ee)}`
+    function it(tt) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(tt)}`
     }
-    const me = "Screenshot generation failed.",
-      pe = "Its screenshots couldn't be generated:";
+    const qt = "Screenshot generation failed.",
+      ot = "Its screenshots couldn't be generated:";
 
-    function ce(ee) {
-      var Qe;
-      return ee === me || null !== (Qe = null === ee || void 0 === ee ? void 0 : ee.startsWith(pe)) && void 0 !== Qe && Qe
-    }
-
-    function ve(ee, Qe) {
-      return `shaderPacks/${ee}/${Qe}.json`
+    function It(tt) {
+      var pt;
+      return tt === qt || null !== (pt = null === tt || void 0 === tt ? void 0 : tt.startsWith(ot)) && void 0 !== pt && pt
     }
 
-    function Se(ee, Qe, je, le) {
-      return null === Qe.renderId ? he(ee, Qe.baselineVersion, je, le) : `${ee}/${function(ee,Qe,je,le){return`shaderPacks/${ee}/${Qe}/${je}-${le}.webp`}(Qe.packId,Qe.renderId,je,le)}`
+    function Qt(tt, pt) {
+      return `shaderPacks/${tt}/${pt}.json`
     }
 
-    function he(ee, Qe, je, le) {
-      return `${ee}/${function(ee,Qe,je){return`shaderPacks/baseline/${ee}/${Qe}-${je}.webp`}(Qe,je,le)}`
+    function Yt(tt, pt, ht, Lt) {
+      return null === pt.renderId ? Bt(tt, pt.baselineVersion, ht, Lt) : `${tt}/${function(tt,pt,ht,Lt){return`shaderPacks/${tt}/${pt}/${ht}-${Lt}.webp`}(pt.packId,pt.renderId,ht,Lt)}`
+    }
+
+    function Bt(tt, pt, ht, Lt) {
+      return `${tt}/${function(tt,pt,ht){return`shaderPacks/baseline/${tt}/${pt}-${ht}.webp`}(pt,ht,Lt)}`
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

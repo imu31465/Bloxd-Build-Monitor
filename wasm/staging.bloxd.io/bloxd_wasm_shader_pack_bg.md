@@ -1,17 +1,17 @@
 # WASM module: `bloxd_wasm_shader_pack_bg`
 
-> environment **staging.bloxd.io** · build `pj3onf.6e808522` · analyzed 2026-12-09T10:25:53+09:00
-> source: https://staging.bloxd.io/static/media/bloxd_wasm_shader_pack_bg.10a78bacc9d03747c7d5.wasm
-> 355,388 bytes (347.1 KB) · sha256 `076023b6a410954a…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **staging.bloxd.io** · build `8wx45.6e265ffb` · analyzed 2026-12-10T00:58:12+09:00
+> source: https://staging.bloxd.io/static/media/bloxd_wasm_shader_pack_bg.397256a862125f854f58.wasm
+> 355,084 bytes (346.8 KB) · sha256 `abea048b51e02784…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 355,084 → 355,388 bytes (+304)
-- data bytes 60,838 → 61,142
-- name-section module id `47ef78d7d1e3f72d.1237` → `2e26826ddc79ed81.1237` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- size 355,388 → 355,084 bytes (-304)
+- data bytes 61,142 → 60,838
+- name-section module id `2e26826ddc79ed81.1237` → `da6df33a4b039cff.1237` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/30 names kept (identifier names are randomly assigned per build; compare signatures instead)
-- new embedded strings: `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
-- removed embedded strings: `    abs acos acosh asin asinh atan atan2 atanh ceil clamp co`; `    subgroupBroadcast subgroupBroadcastFirst subgroupElect s`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/`; `\' isn't declared. Packs can use their own names, and names `
+- new embedded strings: `    abs acos acosh asin asinh atan atan2 atanh ceil clamp co`; `    subgroupBroadcast subgroupBroadcastFirst subgroupElect s`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/`; `\' isn't declared. Packs can use their own names, and names `
+- removed embedded strings: `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
 
 ## Overview
 
@@ -22,10 +22,10 @@
 | Code bytes (function bodies) | 291,458 (284.6 KB) |
 | Total local variables | 2,085 |
 | Instructions (scanable bodies) | 143,402 |
-| Data segments / bytes | 128 / 61,142 |
+| Data segments / bytes | 128 / 60,838 |
 | Element segments / entries | 1 / 94 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `2e26826ddc79ed81.1237` |
+| name-section module id | `da6df33a4b039cff.1237` |
 | Sections | 12 |
 
 ## Sections
@@ -42,7 +42,7 @@
 | 9 | element | 191 | 1 |
 | 12 | datacount | 2 | — |
 | 10 | code | 291,921 | 276 |
-| 11 | data | 62,195 | 128 |
+| 11 | data | 61,891 | 128 |
 | 0 | custom:name | 29 | — |
 
 ## Types
@@ -55,16 +55,16 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `HioJ.mEBP` | func | `(i32 i32) -> ()` |
-| 1 | `HioJ.FrOV` | func | `(i32) -> ()` |
-| 2 | `HioJ.kdtG` | func | `(i32) -> (i32)` |
-| 3 | `HioJ.uPEy` | func | `(i32 i32) -> (f64)` |
-| 4 | `HioJ.QzDg` | func | `(i32 i32) -> ()` |
-| 5 | `HioJ.sCOG` | func | `(i32) -> (i32)` |
-| 6 | `HioJ.xzMx` | func | `(i32 i32) -> (i32)` |
-| 7 | `HioJ.Vklk` | func | `(i32) -> (i32)` |
-| 8 | `HioJ.lsEj` | func | `(i32 i32) -> ()` |
-| 9 | `HioJ.le65` | func | `(i32 i32) -> (i32)` |
+| 0 | `Z0WN.cIr1` | func | `(i32 i32) -> ()` |
+| 1 | `Z0WN.RDqk` | func | `(i32) -> ()` |
+| 2 | `Z0WN.bNgb` | func | `(i32) -> (i32)` |
+| 3 | `Z0WN.Lxak` | func | `(i32 i32) -> (f64)` |
+| 4 | `Z0WN.cJTX` | func | `(i32 i32) -> ()` |
+| 5 | `Z0WN.EM6Y` | func | `(i32) -> (i32)` |
+| 6 | `Z0WN.u65z` | func | `(i32 i32) -> (i32)` |
+| 7 | `Z0WN.CMSo` | func | `(i32) -> (i32)` |
+| 8 | `Z0WN.Xmci` | func | `(i32 i32) -> ()` |
+| 9 | `Z0WN.I1zH` | func | `(i32 i32) -> (i32)` |
 
 ## Exports
 
@@ -72,36 +72,36 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `qUiF` | func | 240 | `() -> (i32 i32)` |
-| `hlI4` | func | 156 | `(i32 i32) -> ()` |
-| `AUB7` | func | 281 | `() -> ()` |
-| `WCDz` | func | 219 | `(i32) -> (i32 i32 i32 i32)` |
-| `HQNj` | func | 232 | `(i32) -> (i32 i32)` |
-| `YtEP` | func | 233 | `(i32) -> (i32 i32)` |
-| `CU9P` | func | 229 | `(i32) -> (i32 i32)` |
-| `TnSY` | global | 2 | `` |
-| `AJBf` | func | 237 | `() -> (i32 i32)` |
-| `ezse` | func | 284 | `() -> (i32)` |
-| `udgI` | func | 201 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
-| `lCNy` | func | 220 | `(i32) -> (i32 i32 i32 i32)` |
-| `q05Z` | func | 211 | `(i32 i32) -> (i32)` |
-| `AjOE` | func | 281 | `() -> ()` |
-| `gWbu` | func | 209 | `(i32 i32 f64 f64 i32 i32) -> (i32 i32 i32 i32)` |
-| `Fvnz` | func | 226 | `(i32) -> (i32 i32)` |
-| `trNv` | func | 239 | `() -> (i32 i32)` |
-| `JKZM` | func | 227 | `(i32) -> (i32 i32)` |
+| `BSIf` | func | 237 | `() -> (i32 i32)` |
+| `uO6s` | func | 256 | `(i32 i32 i32) -> ()` |
+| `foLN` | func | 232 | `(i32) -> (i32 i32)` |
+| `zLtJ` | func | 226 | `(i32) -> (i32 i32)` |
+| `bqjB` | func | 239 | `() -> (i32 i32)` |
+| `Vge3` | func | 240 | `() -> (i32 i32)` |
+| `Zu1a` | func | 231 | `(i32) -> (i32 i32)` |
+| `uTIc` | func | 201 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
+| `EPHd` | func | 204 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `PzMk` | func | 234 | `(i32) -> (i32 i32)` |
+| `Fp6H` | func | 281 | `() -> ()` |
+| `e9A0` | func | 229 | `(i32) -> (i32 i32)` |
+| `zZ1J` | func | 228 | `(i32) -> (i32 i32)` |
+| `H8hQ` | func | 219 | `(i32) -> (i32 i32 i32 i32)` |
+| `uK4u` | func | 230 | `(i32) -> (i32 i32)` |
+| `ucf6` | global | 2 | `` |
+| `bd1m` | func | 213 | `(i32 i32 i32 i32) -> (i32)` |
+| `xMhA` | func | 220 | `(i32) -> (i32 i32 i32 i32)` |
+| `OMJ6` | func | 281 | `() -> ()` |
+| `WdEj` | func | 284 | `() -> (i32)` |
+| `zVpX` | func | 235 | `(i32) -> (i32 i32)` |
+| `J5TQ` | func | 238 | `() -> (i32 i32)` |
+| `hS2z` | func | 156 | `(i32 i32) -> ()` |
+| `Lwsu` | func | 233 | `(i32) -> (i32 i32)` |
+| `TvDs` | func | 209 | `(i32 i32 f64 f64 i32 i32) -> (i32 i32 i32 i32)` |
+| `Wn98` | func | 227 | `(i32) -> (i32 i32)` |
+| `lpfl` | func | 212 | `(i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `TEmQ` | global | 1 | `` |
+| `eBlT` | func | 211 | `(i32 i32) -> (i32)` |
 | `memory` | memory | 0 | `` |
-| `xQq7` | func | 212 | `(i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
-| `qLyw` | func | 228 | `(i32) -> (i32 i32)` |
-| `fsWH` | func | 234 | `(i32) -> (i32 i32)` |
-| `OiXv` | func | 256 | `(i32 i32 i32) -> ()` |
-| `w3I1` | func | 230 | `(i32) -> (i32 i32)` |
-| `KP7Z` | func | 231 | `(i32) -> (i32 i32)` |
-| `qmT9` | func | 213 | `(i32 i32 i32 i32) -> (i32)` |
-| `ayBR` | func | 204 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
-| `iAg2` | global | 1 | `` |
-| `qqxY` | func | 238 | `() -> (i32 i32)` |
-| `GNCi` | func | 235 | `(i32) -> (i32 i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -109,7 +109,7 @@
 
 - memory 0: min 18 pages · max ∞ · shared=False
 - table 0: funcref · min 95 · max 95
-- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1114112, `i32` = i32.const 1114692
+- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1113792, `i32` = i32.const 1114372
 
 ## Functions
 

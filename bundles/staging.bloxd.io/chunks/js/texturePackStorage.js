@@ -1,72 +1,72 @@
 export const id = 76;
 export const ids = [76];
 export const modules = {
-  37305: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      announceStoredTexturePack: () => Me.c,
-      takeOneShotTexturePack: () => le.j
+  37625: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      announceStoredTexturePack: () => Rt.c,
+      takeOneShotTexturePack: () => Lt.h
     });
-    var le = je(37311),
-      Me = je(37317)
+    var Lt = ht(37629),
+      Rt = ht(37634)
   },
-  37317: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Me,
-      g: () => ae
+  37634: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Rt,
+      f: () => At
     });
-    var le = je(5394);
+    var Lt = ht(5653);
 
-    function Me() {
+    function Rt() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const ee = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const tt = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const Qe = new BroadcastChannel(le.j);
-        Qe.postMessage({
-          stored: ee
-        }), Qe.close()
+        const pt = new BroadcastChannel(Lt.l);
+        pt.postMessage({
+          stored: tt
+        }), pt.close()
       } catch {
         return null
       }
-      return ee
+      return tt
     }
 
-    function ae(ee) {
-      const Qe = "object" === typeof ee && null !== ee ? ee.stored : null;
-      return "string" === typeof Qe ? Qe : null
+    function At(tt) {
+      const pt = "object" === typeof tt && null !== tt ? tt.stored : null;
+      return "string" === typeof pt ? pt : null
     }
   },
-  37311: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Re,
-      f: () => Me,
-      j: () => ae
+  37629: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => bt,
+      g: () => Rt,
+      h: () => At
     });
-    var le = je(5394);
-    async function Me(ee, Qe, je) {
-      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const ae = Re(await ee.getItem(le.e, Qe));
-      if (null === ae || Me()) return null;
-      const ne = await ee.getItem(le.i, Qe);
-      return Me() ? null : (await async function(ee) {
-        await Promise.all([ee.removeItem(le.e), ee.removeItem(le.i)])
-      }(ee).catch(je), {
-        pack: ae,
-        source: "string" === typeof ne ? ne : null
+    var Lt = ht(5653);
+    async function Rt(tt, pt, ht) {
+      let Rt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const At = bt(await tt.getItem(Lt.f, pt));
+      if (null === At || Rt()) return null;
+      const Ut = await tt.getItem(Lt.h, pt);
+      return Rt() ? null : (await async function(tt) {
+        await Promise.all([tt.removeItem(Lt.f), tt.removeItem(Lt.h)])
+      }(tt).catch(ht), {
+        pack: At,
+        source: "string" === typeof Ut ? Ut : null
       })
     }
 
-    function ae(ee) {
-      return (0, le.p)() ? Promise.resolve(null) : Me(ee, !1, (ee => {
-        console.error("Error removing temporary texture pack: ", ee)
-      }), le.p)
+    function At(tt) {
+      return (0, Lt.s)() ? Promise.resolve(null) : Rt(tt, !1, (tt => {
+        console.error("Error removing temporary texture pack: ", tt)
+      }), Lt.s)
     }
 
-    function Re(ee) {
-      if ("object" !== typeof ee || null === ee) return null;
-      const Qe = ee.metaData;
-      return "object" !== typeof Qe || null === Qe || "string" !== typeof Qe.id ? null : ee
+    function bt(tt) {
+      if ("object" !== typeof tt || null === tt) return null;
+      const pt = tt.metaData;
+      return "object" !== typeof pt || null === pt || "string" !== typeof pt.id ? null : tt
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,116 +1,116 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  43769: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      default: () => ne
+  44131: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      default: () => Ut
     });
-    var le = je(37165);
-    const Me = 1e3 / 3;
+    var Lt = ht(37490);
+    const Rt = 1e3 / 3;
 
-    function ae(ee, Qe, je) {
-      if ("parenthetical-seconds" === Qe) return ` (${ee}s)`;
-      const le = `${Math.floor(ee/60)}:${(ee%60).toString().padStart(2,"0")}`;
-      return je ? `${je}${le}` : le
+    function At(tt, pt, ht) {
+      if ("parenthetical-seconds" === pt) return ` (${tt}s)`;
+      const Lt = `${Math.floor(tt/60)}:${(tt%60).toString().padStart(2,"0")}`;
+      return ht ? `${ht}${Lt}` : Lt
     }
 
-    function Re(ee, Qe, je, Me, ae) {
-      var Re;
-      const ne = {
-        ...Me.baseNametag
+    function bt(tt, pt, ht, Rt, At) {
+      var bt;
+      const Ut = {
+        ...Rt.baseNametag
       };
-      ne.content = [...null !== (Re = Me.baseNametag.content) && void 0 !== Re ? Re : [], {
+      Ut.content = [...null !== (bt = Rt.baseNametag.content) && void 0 !== bt ? bt : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,le.c)(ae)}`
-      }], ee.setOtherEntitySetting(Qe, je, "nameTagInfo", ne)
+        str: `: ${(0,Lt.b)(At)}`
+      }], tt.setOtherEntitySetting(pt, ht, "nameTagInfo", Ut)
     }
-    const ne = function(ee, Qe, je, le) {
-      let ne, {
-        localPlayerId: Ye
-      } = le;
-      const re = new Map,
-        oe = new Map;
-      let Ke = 0,
-        ie = 0;
+    const Ut = function(tt, pt, ht, Lt) {
+      let Ut, {
+        localPlayerId: Gt
+      } = Lt;
+      const et = new Map,
+        kt = new Map;
+      let mt = 0,
+        Tt = 0;
       return {
-        onCreate: ee => {
-          ne = ee
+        onCreate: tt => {
+          Ut = tt
         },
-        IK: ee => {
-          const Qe = Date.now();
-          for (const [le, Me] of re) {
-            const ee = Math.floor((Qe - Me.startTime) / 1e3),
-              Re = Math.max(0, Me.remainingSeconds - ee);
-            if (Re === Me.lastRenderedSecond) continue;
-            Me.lastRenderedSecond = Re;
-            const oe = {
-                str: ae(Re, Me.format, Me.prefix),
-                style: Me.style
+        Pm: tt => {
+          const pt = Date.now();
+          for (const [Lt, Rt] of et) {
+            const tt = Math.floor((pt - Rt.startTime) / 1e3),
+              bt = Math.max(0, Rt.remainingSeconds - tt);
+            if (bt === Rt.lastRenderedSecond) continue;
+            Rt.lastRenderedSecond = bt;
+            const kt = {
+                str: At(bt, Rt.format, Rt.prefix),
+                style: Rt.style
               },
-              Ke = {
-                ...Me.baseNametag
+              mt = {
+                ...Rt.baseNametag
               };
-            var je;
-            if ("content" === Me.location) Ke.content = [...null !== (je = Me.baseNametag.content) && void 0 !== je ? je : [], oe];
-            else Ke.subtitle = [oe];
-            ne.setOtherEntitySetting(Ye, le, "nameTagInfo", Ke), Re <= 0 && re.delete(le)
+            var ht;
+            if ("content" === Rt.location) mt.content = [...null !== (ht = Rt.baseNametag.content) && void 0 !== ht ? ht : [], kt];
+            else mt.subtitle = [kt];
+            Ut.setOtherEntitySetting(Gt, Lt, "nameTagInfo", mt), bt <= 0 && et.delete(Lt)
           }
-          if (oe.size > 0 && Qe - Ke >= Me) {
-            Ke = Qe, ie = (ie + 1) % 3;
-            let ee = 0;
-            for (const [je, le] of oe) {
-              if (ee++ % 3 !== ie) continue;
-              const Me = Math.floor((Qe - le.startTime) / 1e3);
-              if (Me === le.lastRenderedSecond) continue;
-              le.lastRenderedSecond = Me;
-              const ae = le.accumulatedIncome + le.incomePerSecond * BigInt(Me);
-              Re(ne, Ye, je, le, ae)
+          if (kt.size > 0 && pt - mt >= Rt) {
+            mt = pt, Tt = (Tt + 1) % 3;
+            let tt = 0;
+            for (const [ht, Lt] of kt) {
+              if (tt++ % 3 !== Tt) continue;
+              const Rt = Math.floor((pt - Lt.startTime) / 1e3);
+              if (Rt === Lt.lastRenderedSecond) continue;
+              Lt.lastRenderedSecond = Rt;
+              const At = Lt.accumulatedIncome + Lt.incomePerSecond * BigInt(Rt);
+              bt(Ut, Gt, ht, Lt, At)
             }
           }
         },
-        onReceivedMessageFromServer: (ee, Qe) => {
-          if ("startCountdown" === ee) re.set(Qe.eId, {
-            baseNametag: Qe.baseNametag,
-            remainingSeconds: Qe.remainingSeconds,
+        onReceivedMessageFromServer: (tt, pt) => {
+          if ("startCountdown" === tt) et.set(pt.eId, {
+            baseNametag: pt.baseNametag,
+            remainingSeconds: pt.remainingSeconds,
             startTime: Date.now(),
-            format: Qe.format,
-            location: Qe.location,
-            prefix: Qe.prefix,
-            style: Qe.style,
+            format: pt.format,
+            location: pt.location,
+            prefix: pt.prefix,
+            style: pt.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === ee) re.delete(Qe.eId);
-          else if ("startIncomeTicking" === ee) {
-            const ee = {
-              baseNametag: Qe.baseNametag,
-              accumulatedIncome: BigInt(Qe.accumulatedIncome),
-              incomePerSecond: BigInt(Qe.incomePerSecond),
+          else if ("stopCountdown" === tt) et.delete(pt.eId);
+          else if ("startIncomeTicking" === tt) {
+            const tt = {
+              baseNametag: pt.baseNametag,
+              accumulatedIncome: BigInt(pt.accumulatedIncome),
+              incomePerSecond: BigInt(pt.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            oe.set(Qe.eId, ee), Re(ne, Ye, Qe.eId, ee, ee.accumulatedIncome)
-          } else "stopIncomeTicking" === ee && oe.delete(Qe.eId) && ne.setOtherEntitySetting(Ye, Qe.eId, "nameTagInfo", {
+            kt.set(pt.eId, tt), bt(Ut, Gt, pt.eId, tt, tt.accumulatedIncome)
+          } else "stopIncomeTicking" === tt && kt.delete(pt.eId) && Ut.setOtherEntitySetting(Gt, pt.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (ee, Qe, je, le, Me, ae) => {
-          if (ae && "Mesh" === ne.getEntityType(ae)) {
-            const Qe = ne.getEntityName(ae);
-            "Upgrades" === Qe ? ne.openShop(ee, !1, "Upgrades") : "Items" === Qe ? ne.openShop(ee, !1, "Items") : "Prestige" === Qe ? ne.openShop(ee, !1, "Prestige") : "Collections" === Qe ? ne.openShop(ee, !1, "Collections") : "Base Skins" === Qe ? ne.openShop(ee, !1, "Base Skins") : "Gauntlet" === Qe ? ne.openShop(ee, !1, "Gauntlet") : "Diamond Shop" === Qe && ne.openShop(ee, !1, "Diamond Shop")
+        onPlayerAltAction: (tt, pt, ht, Lt, Rt, At) => {
+          if (At && "Mesh" === Ut.getEntityType(At)) {
+            const pt = Ut.getEntityName(At);
+            "Upgrades" === pt ? Ut.openShop(tt, !1, "Upgrades") : "Items" === pt ? Ut.openShop(tt, !1, "Items") : "Prestige" === pt ? Ut.openShop(tt, !1, "Prestige") : "Collections" === pt ? Ut.openShop(tt, !1, "Collections") : "Base Skins" === pt ? Ut.openShop(tt, !1, "Base Skins") : "Gauntlet" === pt ? Ut.openShop(tt, !1, "Gauntlet") : "Diamond Shop" === pt && Ut.openShop(tt, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  37165: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Me,
-      e: () => Re
+  37490: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Rt,
+      e: () => bt
     });
-    const le = [{
+    const Lt = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function Me(ee) {
-      let Qe, je = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof ee) {
-        if (!Number.isFinite(ee)) return "0";
-        if (Math.abs(ee) < 100) {
-          const Qe = ee < 0 ? "-" : "",
-            je = Math.abs(ee);
-          return je >= 10 ? `${Qe}${je.toFixed(1).replace(/\.0$/,"")}` : `${Qe}${je.toFixed(2).replace(/\.?0+$/,"")}`
+    function Rt(tt) {
+      let pt, ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof tt) {
+        if (!Number.isFinite(tt)) return "0";
+        if (Math.abs(tt) < 100) {
+          const pt = tt < 0 ? "-" : "",
+            ht = Math.abs(tt);
+          return ht >= 10 ? `${pt}${ht.toFixed(1).replace(/\.0$/,"")}` : `${pt}${ht.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        Qe = BigInt(Math.floor(ee))
-      } else Qe = ee;
-      const Me = Qe < 0n ? -Qe : Qe,
-        ae = Qe < 0n ? "-" : "",
-        Re = Me.toString();
-      if (Re.length <= je) return `${ae}${Re}`;
-      const ne = 3 * Math.floor((Re.length - 1) / 3);
-      if (ne < 3) return `${ae}${Re}`;
-      if (ne > 3 * le.length) {
-        const ee = Re[0],
-          Qe = Re.slice(1, 3).replace(/0+$/, "");
-        return `${ae}${Qe?`${ee}.${Qe}`:ee}e${Re.length-1}`
+        pt = BigInt(Math.floor(tt))
+      } else pt = tt;
+      const Rt = pt < 0n ? -pt : pt,
+        At = pt < 0n ? "-" : "",
+        bt = Rt.toString();
+      if (bt.length <= ht) return `${At}${bt}`;
+      const Ut = 3 * Math.floor((bt.length - 1) / 3);
+      if (Ut < 3) return `${At}${bt}`;
+      if (Ut > 3 * Lt.length) {
+        const tt = bt[0],
+          pt = bt.slice(1, 3).replace(/0+$/, "");
+        return `${At}${pt?`${tt}.${pt}`:tt}e${bt.length-1}`
       }
       const {
-        threshold: Ye,
-        suffix: re
-      } = le[le.length - ne / 3], oe = Me / Ye, Ke = Number(1000n * (Me % Ye) / Ye), ie = Number(oe) + Ke / 1e3;
-      let Ae;
-      return Ae = ie >= 100 ? Math.floor(ie).toString() : ie >= 10 ? ie.toFixed(1).replace(/\.0$/, "") : ie.toFixed(2).replace(/\.?0+$/, ""), `${ae}${Ae}${re}`
+        threshold: Gt,
+        suffix: et
+      } = Lt[Lt.length - Ut / 3], kt = Rt / Gt, mt = Number(1000n * (Rt % Gt) / Gt), Tt = Number(kt) + mt / 1e3;
+      let Ot;
+      return Ot = Tt >= 100 ? Math.floor(Tt).toString() : Tt >= 10 ? Tt.toFixed(1).replace(/\.0$/, "") : Tt.toFixed(2).replace(/\.?0+$/, ""), `${At}${Ot}${et}`
     }
-    const ae = le.map((ee => {
+    const At = Lt.map((tt => {
       let {
-        threshold: Qe,
-        suffix: je
-      } = ee;
+        threshold: pt,
+        suffix: ht
+      } = tt;
       return {
-        threshold: Number(Qe),
-        suffix: je
+        threshold: Number(pt),
+        suffix: ht
       }
-    })).filter((ee => {
+    })).filter((tt => {
       let {
-        threshold: Qe
-      } = ee;
-      return Number.isFinite(Qe)
+        threshold: pt
+      } = tt;
+      return Number.isFinite(pt)
     }));
 
-    function Re(ee) {
-      const Qe = Math.abs(ee),
-        je = ee < 0 ? "-" : "";
+    function bt(tt) {
+      const pt = Math.abs(tt),
+        ht = tt < 0 ? "-" : "";
       for (const {
-          threshold: le,
-          suffix: Me
+          threshold: Lt,
+          suffix: Rt
         }
-        of ae)
-        if (Qe >= le) {
-          const ee = Qe / le;
-          if (ee >= 1e3) return `${je}${Qe.toExponential(2).replace("e+","e")}`;
-          let ae;
-          return ae = ee >= 100 ? Math.floor(ee).toString() : ee >= 10 ? ee.toFixed(1).replace(/\.0$/, "") : ee.toFixed(2).replace(/\.?0+$/, ""), `${je}${ae}${Me}`
-        } return `${je}${Qe}`
+        of At)
+        if (pt >= Lt) {
+          const tt = pt / Lt;
+          if (tt >= 1e3) return `${ht}${pt.toExponential(2).replace("e+","e")}`;
+          let At;
+          return At = tt >= 100 ? Math.floor(tt).toString() : tt >= 10 ? tt.toFixed(1).replace(/\.0$/, "") : tt.toFixed(2).replace(/\.?0+$/, ""), `${ht}${At}${Rt}`
+        } return `${ht}${pt}`
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

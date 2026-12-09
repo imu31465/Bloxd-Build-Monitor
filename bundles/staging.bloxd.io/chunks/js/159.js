@@ -1,115 +1,116 @@
 export const id = 159;
 export const ids = [159];
 export const modules = {
-  36873: (ee, Qe, je) => {
-    je.d(Qe, {
-      startHarnessShaderPack: () => Ke
+  37180: (tt, pt, ht) => {
+    ht.d(pt, {
+      startHarnessShaderPack: () => mt
     });
-    var le = je(8588),
-      Me = je(4986),
-      ae = je(8677),
-      Re = je(8649),
-      ne = je(4982),
-      Ye = je(4973),
-      re = je(5014),
-      oe = je(8683);
-    async function Ke(ee, Qe) {
+    var Lt = ht(8950),
+      Rt = ht(5210),
+      At = ht(9011),
+      bt = ht(8993),
+      Ut = ht(5203),
+      Gt = ht(5186),
+      et = ht(5227),
+      kt = ht(9016);
+    async function mt(tt, pt) {
       const {
-        stored: je,
-        info: Ke
-      } = await async function(ee, Qe) {
-        const je = await async function(ee) {
-          const Qe = await fetch(ee);
-          if (!Qe.ok) throw new Error(`Couldn't fetch the shader pack at ${ee}: HTTP ${Qe.status}`);
-          const je = await Qe.json();
-          if (!(0, le.l)(je)) throw new Error(`The shader pack at ${ee} isn't a shader pack listing source`);
-          return je
-        }(ee);
-        if (!(0, ne.g)(je.apiVersion)) throw new Error(`The pack is for shader pack API version ${je.apiVersion}; this build runs version ${ne.e}`);
-        const Ye = {
+        stored: ht,
+        info: mt
+      } = await async function(tt, pt) {
+        const ht = await async function(tt) {
+          const pt = await fetch(tt);
+          if (!pt.ok) throw new Error(`Couldn't fetch the shader pack at ${tt}: HTTP ${pt.status}`);
+          const ht = await pt.json();
+          if (!(0, Lt.h)(ht)) throw new Error(`The shader pack at ${tt} isn't a shader pack listing source`);
+          return ht
+        }(tt);
+        if (!(0, Ut.h)(ht.apiVersion)) throw new Error(`The pack is for shader pack API version ${ht.apiVersion}; this build runs version ${Ut.b}`);
+        const Gt = {
             manifest: {
-              apiVersion: je.apiVersion,
-              name: je.name,
-              author: je.author,
+              apiVersion: ht.apiVersion,
+              name: ht.name,
+              author: ht.author,
               description: null,
-              keepCircleShadows: !0 === je.keepCircleShadows
+              keepCircleShadows: !0 === ht.keepCircleShadows
             },
-            files: je.files,
+            files: ht.files,
             validation: null
           },
-          Ke = {
-            url: ee,
-            name: je.name,
+          mt = {
+            url: tt,
+            name: ht.name,
             features: [],
             errors: [],
-            runsInMode: !1
+            runsInMode: !1,
+            programsInMode: []
           },
-          ie = (0, Me.y)(je.files);
-        if ("string" === typeof ie) return Ke.errors = [{
+          Tt = (0, Rt.B)(ht.files);
+        if ("string" === typeof Tt) return mt.errors = [{
           file: null,
           line: 0,
-          message: ie
+          message: Tt
         }], {
-          stored: Ye,
-          info: Ke
+          stored: Gt,
+          info: mt
         };
-        const Ae = await (0, Re.loadPageShaderPackCompiler)();
-        if (!Ae) throw new Error("The shader pack compiler couldn't load");
-        const we = await (0, oe.h)(Ae, ie, !1);
-        if (!we) throw new Error("No WebGPU device could validate the shader pack");
-        if (Ke.errors = [...we.errors], we.ok) {
-          const ee = Ae.Wk(ie, (0, re.shaderPackTextures)());
-          Ke.features = (0, Me.u)(ee), Ke.runsInMode = (0, ae.r)(ee.variants, Qe)
+        const Ot = await (0, bt.loadPageShaderPackCompiler)();
+        if (!Ot) throw new Error("The shader pack compiler couldn't load");
+        const rt = await (0, kt.h)(Ot, Tt, !1);
+        if (!rt) throw new Error("No WebGPU device could validate the shader pack");
+        if (mt.errors = [...rt.errors], rt.ok) {
+          const tt = Ot.cV(Tt, (0, et.shaderPackTextures)());
+          mt.features = (0, Rt.x)(tt), mt.runsInMode = (0, At.o)(tt.variants, pt), mt.programsInMode = At.e.filter((ht => (0, At.o)(tt.variants.filter((tt => tt.key.program === ht)), pt)))
         }
         return {
           stored: {
-            ...Ye,
-            validation: we
+            ...Gt,
+            validation: rt
           },
-          info: Ke
+          info: mt
         }
-      }(ee, Qe), [ie] = Ke.errors;
-      if (ie) {
-        const ee = null === ie.file ? "" : `${ie.file}:${ie.line}: `,
-          Qe = Ke.errors.length > 1 ? ` (${Ke.errors.length-1} more)` : "";
+      }(tt, pt), [Tt] = mt.errors;
+      if (Tt) {
+        const tt = null === Tt.file ? "" : `${Tt.file}:${Tt.line}: `,
+          pt = mt.errors.length > 1 ? ` (${mt.errors.length-1} more)` : "";
         return {
-          info: Ke,
-          problem: `The shader pack doesn't compile: ${ee}${ie.message}${Qe}`
+          info: mt,
+          problem: `The shader pack doesn't compile: ${tt}${Tt.message}${pt}`
         }
       }
-      return Ke.runsInMode ? ((0, Ye.setHarnessUrlShaderPack)(je, Qe), {
-        info: Ke,
+      return mt.runsInMode ? ((0, Gt.setHarnessUrlShaderPack)(ht, pt), {
+        info: mt,
         problem: null
       }) : {
-        info: Ke,
-        problem: `The shader pack runs nothing in ${Qe} mode`
+        info: mt,
+        problem: `The shader pack runs nothing in ${pt} mode`
       }
     }
   },
-  8588: (ee, Qe, je) => {
-    je.d(Qe, {
-      B: () => ae,
-      F: () => ne,
-      I: () => Re,
-      K: () => le,
-      N: () => ie,
-      R: () => oe,
-      U: () => ve,
-      W: () => Ke,
-      _: () => re,
-      d: () => fe,
-      f: () => Pe,
-      i: () => Ne,
-      l: () => Ae,
-      n: () => ce,
-      o: () => we,
-      q: () => he,
-      r: () => Ye,
-      u: () => Me,
-      y: () => Se
+  8950: (tt, pt, ht) => {
+    ht.d(pt, {
+      B: () => bt,
+      F: () => Lt,
+      I: () => Tt,
+      L: () => kt,
+      P: () => Qt,
+      Q: () => mt,
+      R: () => et,
+      b: () => ft,
+      c: () => it,
+      g: () => Kt,
+      h: () => Ot,
+      k: () => It,
+      o: () => rt,
+      q: () => Bt,
+      s: () => Gt,
+      t: () => Rt,
+      u: () => Yt,
+      v: () => At,
+      z: () => Ut
     });
-    const le = ["forest", "desert", "water", "night", "cave"];
-    const Me = {
+    const Lt = ["forest", "desert", "water", "night", "cave"];
+    const Rt = {
         full: {
           width: 3840,
           height: 2160
@@ -123,59 +124,59 @@ export const modules = {
           height: 360
         }
       },
-      ae = ["popular", "updated", "newest"],
-      Re = 3,
-      ne = 32,
-      Ye = 300;
+      At = ["popular", "updated", "newest"],
+      bt = 3,
+      Ut = 32,
+      Gt = 300;
 
-    function re(ee, Qe) {
-      return ee.slice(0, Qe).replace(/[\uD800-\uDBFF]$/, "")
+    function et(tt, pt) {
+      return tt.slice(0, pt).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const oe = 64,
-      Ke = 512,
-      ie = 18e5;
+    const kt = 64,
+      mt = 512,
+      Tt = 18e5;
 
-    function Ae(ee) {
-      const Qe = ee,
-        je = null === Qe || void 0 === Qe ? void 0 : Qe.files;
-      return "number" === typeof(null === Qe || void 0 === Qe ? void 0 : Qe.apiVersion) && "string" === typeof Qe.name && (null === Qe.author || "string" === typeof Qe.author) && (void 0 === Qe.keepCircleShadows || "boolean" === typeof Qe.keepCircleShadows) && "object" === typeof je && null !== je && Object.values(je).every((ee => "string" === typeof ee))
+    function Ot(tt) {
+      const pt = tt,
+        ht = null === pt || void 0 === pt ? void 0 : pt.files;
+      return "number" === typeof(null === pt || void 0 === pt ? void 0 : pt.apiVersion) && "string" === typeof pt.name && (null === pt.author || "string" === typeof pt.author) && (void 0 === pt.keepCircleShadows || "boolean" === typeof pt.keepCircleShadows) && "object" === typeof ht && null !== ht && Object.values(ht).every((tt => "string" === typeof tt))
     }
 
-    function we(ee, Qe) {
+    function rt(tt, pt) {
       return {
-        apiVersion: Qe.apiVersion,
-        name: ee.name,
-        author: ee.ownerName,
-        description: ee.description || null,
-        keepCircleShadows: !0 === Qe.keepCircleShadows
+        apiVersion: pt.apiVersion,
+        name: tt.name,
+        author: tt.ownerName,
+        description: tt.description || null,
+        keepCircleShadows: !0 === pt.keepCircleShadows
       }
     }
-    const fe = "Bloxdhub",
-      Ne = "https://bloxdhub.com/shaders";
+    const ft = "Bloxdhub",
+      Kt = "https://bloxdhub.com/shaders";
 
-    function Pe(ee) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(ee)}`
+    function it(tt) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(tt)}`
     }
-    const me = "Screenshot generation failed.",
-      pe = "Its screenshots couldn't be generated:";
+    const qt = "Screenshot generation failed.",
+      ot = "Its screenshots couldn't be generated:";
 
-    function ce(ee) {
-      var Qe;
-      return ee === me || null !== (Qe = null === ee || void 0 === ee ? void 0 : ee.startsWith(pe)) && void 0 !== Qe && Qe
-    }
-
-    function ve(ee, Qe) {
-      return `shaderPacks/${ee}/${Qe}.json`
+    function It(tt) {
+      var pt;
+      return tt === qt || null !== (pt = null === tt || void 0 === tt ? void 0 : tt.startsWith(ot)) && void 0 !== pt && pt
     }
 
-    function Se(ee, Qe, je, le) {
-      return null === Qe.renderId ? he(ee, Qe.baselineVersion, je, le) : `${ee}/${function(ee,Qe,je,le){return`shaderPacks/${ee}/${Qe}/${je}-${le}.webp`}(Qe.packId,Qe.renderId,je,le)}`
+    function Qt(tt, pt) {
+      return `shaderPacks/${tt}/${pt}.json`
     }
 
-    function he(ee, Qe, je, le) {
-      return `${ee}/${function(ee,Qe,je){return`shaderPacks/baseline/${ee}/${Qe}-${je}.webp`}(Qe,je,le)}`
+    function Yt(tt, pt, ht, Lt) {
+      return null === pt.renderId ? Bt(tt, pt.baselineVersion, ht, Lt) : `${tt}/${function(tt,pt,ht,Lt){return`shaderPacks/${tt}/${pt}/${ht}-${Lt}.webp`}(pt.packId,pt.renderId,ht,Lt)}`
+    }
+
+    function Bt(tt, pt, ht, Lt) {
+      return `${tt}/${function(tt,pt,ht){return`shaderPacks/baseline/${tt}/${pt}-${ht}.webp`}(pt,ht,Lt)}`
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

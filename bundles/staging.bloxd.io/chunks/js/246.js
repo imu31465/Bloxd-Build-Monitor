@@ -1,230 +1,1353 @@
 export const id = 246;
-export const ids = [246];
+export const ids = [245, 246];
 export const modules = {
-  37130: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      MAX_BLOCK_ID: () => le,
-      armourReductionOf: () => se,
-      clipSizeOf: () => He,
-      creativeAltNames: () => RQ,
-      creativeCategoryOf: () => Ze,
-      creativeItemCategories: () => ne,
-      creativeItemCategoryIcons: () => Ye,
-      creativeItemIds: () => ue,
-      descriptionOf: () => Ce,
-      displayNameOf: () => We,
-      dropsNothing: () => ke,
-      enchantmentPerksOf: () => Ee,
-      gunTypeOf: () => de,
-      harvestsNullLevelOf: () => Oe,
-      isDevOnlyItem: () => jQ,
-      itemIsDisabled: () => MQ,
-      itemTypeNameOf: () => Ie,
-      itemTypeOf: () => ye,
-      rootMetaDescOf: () => xe,
-      scopeTypeOf: () => be,
-      showInCreativeInvenOf: () => lQ,
-      showOnlyInCreativeCategory: () => QQ,
-      showOnlyInCreativeSearch: () => eQ,
-      showsAimingUi: () => Xe
+  37208: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      CAPPED_COUNTS_VISIT_CAP: () => At,
+      reportCappedWasmFailure: () => Gt,
+      reportUncappedWasmFailure: () => Ut,
+      reportWasmCrash: () => Rt,
+      reportWasmFailure: () => bt
     });
-    const le = 8646,
-      Me = "''WL&M3GT%cM)MK$YE1aM2'I+F+O_*c^*=%'%%%%%%%K>F>%%)K=H=%%[*W5_5['[R$ZW$S%[X&NH&L5C$W$5,KS&%]]&I%^Z&NM&b7TK$Y6G,Y>%M%M7P6$WD%Vc$LZ$OY$%+Q[&;S$/G$N&W%F$W%F$S$N&G'.F$c%`'1+%)41(1(+49$(2=b$/`N,RN,K/CO-%%%HK1Q0EC$O(''P`&O$%-%%^R2-*)&%;NV/ZT%IT%3XM$%%%%%_U$%b73.%%`-T-%%%%%%L9$M8X7/$OE4/VE4T+%%%%SAQ<U6W<^7V]&&)*'OAO<Y6W<^7X]&+&)*'CG%%`)W<^7VW&C[&Tc%Wc%Tc%P;'O;Uc%PH%SH%]T$`T$J;^7S&ZX%S]%VX$ZF$U5W^/TF$aU/C$C$C$C$C$O7E7K<^7RX%33333`4E7K<^7_`$++++++O1K<^7_B$aR%%D'%b_$CH$%%%G3'Y*R?SH&]I&I>RO&KM&DC%L$/Q+C.Q0QH$''_b$TS$J-%%%%%%%%%)I%)$','G6b=E7K<^7NQ&%%%%%%%%%%%%%%%CW&S$S$S$S$S$S$S$S$S$S$S$S$S$S$S$G:+++++++++++++++S+%%%%Va$*$(50)2+,7:%)5>Q?^1S$]T$XG&333333333333333U[$333333333333333CN%)@G$))))X$`$))))P%W%]H(<3$3('<)%+.3$2+YJ2HH2*$&52)6%+/2%7&6MD%S$/G$N&W%F$W%F$S$N&G'.F$c%`'O['C%3S$R'S&R$S&R$C%R'S(2R$c&S)Xc&'+%)41(1(+49$(2=Q$S$/G$N&W%F$W%F$S$N&G'.F$c%`'C]&C%3S$R'S&R$S&R$C%R'S(2R$c&S)TI'+%)41(1(+49$(2=Q)S$/G$N&W%F$W%F$S$N&G'.F$c%`'C_&C%3S$R'S&R$S&R$C%R'S(2R$c&S)JW*34$*'9(-0,+.9('CZ$34$*'9(-0,+.9('M%%%%%%%%%%%%%%%%MM'cJ)%%%%%%%%%%%%%%%G-+++++++++++++++UZ(X-%%M.DE(//////G2E7K<^7_S%/Wa$M3MT%_b'//////QY$DY$///////////////////////`Y'3333333333MD*C&C&C&C&C&C&C&C&C&C&M.C$C$C$C$C$C$C$C$C$C$FW+333333333333333333333333333333^D-'RL2%SL2%%%%%%%%%'E8N7%IC%FC%IC%FC%''''''-+%)41(1(+49$(2=E$)$'%%/_%E+'%)%%)&)&)%'%%%%%%RO2)%WD22^,T,%%%[-%%%%%%%%%%%FJ1+GJ1(%%)$b<T%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%PJ2%%E>WO%b`+%%%ab.EC&HC&U6UA%%%%LU$'5[5H<%%'%%3`;%QH$M&%UD$W$/%%%^L*cR-`P1%cS2+S$MR2%M$@%.%5%+%O$)%H$%5%.%M$%+%+%+%+)))%+N%L$%5%.%3+%)%T%%.%5%-$S%%.%5%+%)))+%)c&D$-7S%,R%Q$,=F$O$4F$W%-)))-)]0'%'%+['$W.+%)41(1(+49$(2=M<%'+%)41(1(+49$(2=%%'+%)41(1(+49$(2=V_$%%%%%%%%%%%%'%%%%%%%%%%%%%%%XQ1%%%%%K`1+++++++++5UU$%%%%'%%%%3%%%%'%%%%'%%%%N$%%%%RV$EY$3JJ%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Y6)&[$&3Z$&[$>.'/'>3?.Z1'%*W2%'F3%%M0W%cO/--L+W+-D,%K*^3-VT(C[$G<G'+J'%%%%%%%%%%%%%%%U&%%%%%%%5%%6+1%%%%%%E'++++^N2%%%%%%PM2IU$C$C$C$SO$RN$C$C$[`0%%%H$'-.c)55&Y$*V%%%'%%%%%%%'%%%%%''%%%%%%%%%%%%%%%%%%%'%%'%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%M$%%%%%%%%%%%%%Y(Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$F(Y$Y$Y$V'Y$Y$Y$]'Y$Y$Y$Z'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$J(Y$Y$Y$D)Y$Y$Y$c'Y$Y$Y$_'Y$Y$Y$H(Y$Y$Y$c'Y$Y$Y$E$%%%%%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%%%TO6QX(%%%%%%%%%%%%%%%%",
-      ae = "S-$SW$$R&$CM2$)$'$)$4$)$X*$I6$-$%$%$RI1$GJ1$%%%$]5$b7$cM4$%$%$%$%$%$%$%$%$%$)$N+$EG&$ZT%$IT%$3$XM$$%$%$%$%$%$Z1$Y[$$`D1$'$'$'$-&+&%&)&4&1&(&1*(*+&4&9&$&(&2&=&E$&'&%&%&%&1%_%$D]3$%$D.$$$Uc&$S$$S$$S$$S$$S$$S$$S$&S$&S$$S$$S$$S$$S$$S$$S$$S$$^1$S$$]I($%$M/$+$N-$%$Z$$%$I6$3$Uc$$3$WR%$X$$T`%$F$$CC($R$$P_&$($I$$($W'$F$$WC'$R$$cZ&$F$$WE'$R$$SG-$($[<$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$%$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$ZX$$%$%$%$%$%$%$%$%$%$RG1$^P2'T%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$PJ2$%$%$E>$WO%$b`+$%$%$%$ab.$EC&$HC&$U6$UA$%$%$%$%$LU$$'$5$[5$H<$%$%$'$%$%$3$`;$%$QH$$M&$%$UD$$W$$/$%$%$%$^L*$FP0$QX($%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$L]%$`U1%%%S@&%'%'%'%'%%J[0$C$$C$$C$$SO$$RN$$C$$C$$``0%/%",
-      Re = "Crafting Table|Cauldron|Sign|Iron Nugget|Gold Nugget|Diamond Nugget|Moonstone Nugget|Iron Ingot|Gold Ingot|Draugr Knight Sword|Cooked Potato|Cooked Beef|Raw Lamb|Cooked Lamb|Gold Watermelon Stag Antlers|Bear Fur|Cave Golem Eye|Frost Golem Eye|Draugr Knight Heart|Fur Boots|Milk Bottle|Yellow Flower|Red Flower|Red Flower|Pink Flower|White Flower|Orange Flower|White Yellow Flower|Blue Flower|Blue Flower|Purple Flower|Black Flower|Cobblestone|Carved Cobblestone|Mossy Cobblestone|Snowy Cobblestone|Compressed Snow|Compressed Cobblestone|Extra Compressed Cobblestone|Super Compressed Cobblestone|Hyper Compressed Cobblestone|Ultra Compressed Cobblestone|Mega Compressed Cobblestone|Cobblestone Slab|Snowy Cobblestone Slab|Wood Hand Glider|Iron Hand Glider|Gold Hand Glider|Diamond Hand Glider|White Go Kart|White Cart|White Go Cart|Orange Go Kart|Orange Cart|Orange Go Cart|Magenta Go Kart|Magenta Cart|Magenta Go Cart|Light Blue Go Kart|Light Blue Cart|Light Blue Go Cart|Yellow Go Kart|Yellow Cart|Yellow Go Cart|Lime Go Kart|Lime Cart|Lime Go Cart|Pink Go Kart|Pink Cart|Pink Go Cart|Gray Go Kart|Gray Cart|Gray Go Cart|Grey Kart|Grey Go Kart|Grey Cart|Grey Go Cart|Light Gray Go Kart|Light Gray Cart|Light Gray Go Cart|Light Grey Kart|Light Grey Go Kart|Light Grey Cart|Light Grey Go Cart|Cyan Go Kart|Cyan Cart|Cyan Go Cart|Purple Go Kart|Purple Cart|Purple Go Cart|Blue Go Kart|Blue Cart|Blue Go Cart|Brown Go Kart|Brown Cart|Brown Go Cart|Green Go Kart|Green Cart|Green Go Cart|Red Go Kart|Red Cart|Red Go Cart|Black Go Kart|Black Cart|Black Go Cart|Off Road Jeep|Off Road Truck|Off Road Car|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Light Blue Car|Light Blue Sedan|Hoverboat|Grey Planks|Light Grey Planks|Light Grey Wool|Grey Wool|White Flag|Orange Flag|Magenta Flag|Light Blue Flag|Yellow Flag|Lime Flag|Pink Flag|Gray Flag|Grey Banner|Grey Flag|Light Gray Flag|Light Grey Banner|Light Grey Flag|Cyan Flag|Purple Flag|Blue Flag|Brown Flag|Green Flag|Red Flag|Black Flag|Draugr Flag|Skull Flag|Rainbow Flag|Grey Baked Clay|Light Grey Baked Clay|Grey Ceramic|Light Grey Ceramic|Grey Glass|Light Grey Glass|Grey Concrete|Light Grey Concrete|Grey Bed|Light Grey Bed|Grey Strongbed|Light Grey Strongbed|Small Grey Pod|Small Light Grey Pod|Grey Concrete Slab|Light Grey Concrete Slab|Grey Concrete Stairs|Light Grey Concrete Stairs|Grey Chalk|Light Grey Chalk|Grey Chalk Bricks|Light Grey Chalk Bricks|Grey Chalk Slab|Light Grey Chalk Slab|Grey Chalk Stairs|Light Grey Chalk Stairs|Grey Chalk Bricks Slab|Light Grey Chalk Bricks Slab|Grey Chalk Bricks Stairs|Light Grey Chalk Bricks Stairs|Grey Balloon|Light Grey Balloon|Firework|Rainbow Firework|White Firework|Orange Firework|Magenta Firework|Light Blue Firework|Yellow Firework|Lime Firework|Pink Firework|Gray Firework|Grey Firework|Grey Firecracker|Light Gray Firework|Light Grey Firework|Light Grey Firecracker|Cyan Firework|Purple Firework|Blue Firework|Brown Firework|Green Firework|Red Firework|Black Firework|Firework Pebble|Rainbow Firework Pebble|White Firework Pebble|Orange Firework Pebble|Magenta Firework Pebble|Light Blue Firework Pebble|Yellow Firework Pebble|Lime Firework Pebble|Pink Firework Pebble|Gray Firework Pebble|Grey Firework Pebble|Grey Firecracker Pebble|Light Gray Firework Pebble|Light Grey Firework Pebble|Light Grey Firecracker Pebble|Cyan Firework Pebble|Purple Firework Pebble|Blue Firework Pebble|Brown Firework Pebble|Green Firework Pebble|Red Firework Pebble|Black Firework Pebble|Grey Wood Helmet|Grey Wood Chestplate|Grey Wood Leggings|Grey Wood Boots|Grey Wood Gauntlets|Light Grey Wood Helmet|Light Grey Wood Chestplate|Light Grey Wood Leggings|Light Grey Wood Boots|Light Grey Wood Gauntlets|Command Block|Mob Net|Catcher Net|Pet Net|Pet Catcher|Mob Pig Spawn Egg|Mob Cow Spawn Egg|Mob Sheep Spawn Egg|Mob Horse Spawn Egg|Mob Camel Spawn Egg|Mob Iron Goofy Golem Spawn Egg|Mob Gold Goofy Golem Spawn Egg|Mob Diamond Goofy Golem Spawn Egg|Mob Moonstone Goofy Golem Spawn Egg|Mob Deer Spawn Egg|Mob Slime Spawn Egg|Mob Wolf Spawn Egg|Mob Wildcat Spawn Egg|Mob Spirit Golem Spawn Egg|Mob Spirit Wolf Spawn Egg|Mob Spirit Bear Spawn Egg|Mob Spirit Stag Spawn Egg|Mob Spirit Gorilla Spawn Egg|Mob Bear Spawn Egg|Mob Stag Spawn Egg|Mob Gold Watermelon Stag Spawn Egg|Mob Gorilla Spawn Egg|Mob Cave Golem Spawn Egg|Mob Draugr Zombie Spawn Egg|Mob Draugr Skeleton Spawn Egg|Mob Frost Golem Spawn Egg|Mob Frost Zombie Spawn Egg|Mob Frost Skeleton Spawn Egg|Mob Draugr Knight Spawn Egg|Mob Draugr Huntress Spawn Egg|Mob Magma Golem Spawn Egg|Mob Draugr Warper Spawn Egg|Mob Frost Wraith Spawn Egg|Mob Draugr Reaver Spawn Egg|Mob Stalker Spawn Egg|Mob Crone Spawn Egg|Mob Iron Guardian Spawn Egg|Mob Gold Guardian Spawn Egg|Mob Diamond Guardian Spawn Egg|Mob Moonstone Guardian Spawn Egg|Mob Tiki Terror Spawn Egg|Pig Mob Spawner Block|Cow Mob Spawner Block|Sheep Mob Spawner Block|Horse Mob Spawner Block|Camel Mob Spawner Block|Iron Goofy Golem Mob Spawner Block|Gold Goofy Golem Mob Spawner Block|Diamond Goofy Golem Mob Spawner Block|Moonstone Goofy Golem Mob Spawner Block|Deer Mob Spawner Block|Slime Mob Spawner Block|Wolf Mob Spawner Block|Wildcat Mob Spawner Block|Spirit Golem Mob Spawner Block|Spirit Wolf Mob Spawner Block|Spirit Bear Mob Spawner Block|Spirit Stag Mob Spawner Block|Spirit Gorilla Mob Spawner Block|Bear Mob Spawner Block|Stag Mob Spawner Block|Gold Watermelon Stag Mob Spawner Block|Gorilla Mob Spawner Block|Cave Golem Mob Spawner Block|Draugr Zombie Mob Spawner Block|Draugr Skeleton Mob Spawner Block|Frost Golem Mob Spawner Block|Frost Zombie Mob Spawner Block|Frost Skeleton Mob Spawner Block|Draugr Knight Mob Spawner Block|Draugr Huntress Mob Spawner Block|Magma Golem Mob Spawner Block|Draugr Warper Mob Spawner Block|Frost Wraith Mob Spawner Block|Draugr Reaver Mob Spawner Block|Stalker Mob Spawner Block|Crone Mob Spawner Block|Iron Guardian Mob Spawner Block|Gold Guardian Mob Spawner Block|Diamond Guardian Mob Spawner Block|Moonstone Guardian Mob Spawner Block|Tiki Terror Mob Spawner Block|Barrier|Yellow Light Block|White Light Block|Red Light Block|Purple Light Block|Pink Light Block|Orange Light Block|Magenta Light Block|Lime Light Block|Light Gray Light Block|Light Blue Light Block|Green Light Block|Gray Light Block|Cyan Light Block|Brown Light Block|Blue Light Block|Black Light Block|Sky Light Block|Empty Mob Spawner Block|XRay Vision Potion|X Ray Vision Potion|Splash XRay Vision Potion|Splash X Ray Vision Potion|Experience Orb|EXP Orb|Enchanting Orb|Experience Potion|Enchanting Potion|Bottle of Enchanting|EXP Potion|Experience Potion II|Enchanting Potion II|Bottle of Enchanting II|EXP Potion II|Splash Experience Potion|Splash Enchanting Potion|Splash Bottle of Enchanting|Splash EXP Potion|Splash Experience Potion II|Splash Enchanting Potion II|Splash Bottle of Enchanting II|Splash EXP Potion II|Enchanting Arrow|EXP Arrow|Sheep Painting|Cow Painting|Pig Painting|Horse Painting|Camel Painting|Wolf Painting|Deer Painting|Wildcat Painting|Cow Milk|Cows Milk|Sheep Milk|Sheeps Milk",
-      ne = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"],
-      Ye = {
-        building: "Stone Bricks",
-        colours: "Magenta Wool",
-        nature: "Grass Block",
-        decoration: "Lantern",
-        utility: "Workbench",
-        tools: "Iron Pickaxe",
-        combat: "Iron Sword",
-        food: "Apple",
-        mobs: "Pig Spawn Orb",
-        materials: "Iron Bar",
-        worldTools: "Code Block"
+    var Lt = ht(2215);
+
+    function Rt(tt) {
+      (0, Lt.reportClientError)("wasm_load", tt.message, tt.code)
+    }
+    const At = Lt.MAX_ERRORS_PER_VISIT - 4;
+
+    function bt(tt, pt, ht, Rt) {
+      (0, Lt.reportClientError)(tt, pt, ht, !1, Lt.MAX_ERRORS_PER_VISIT, {
+        context: Rt
+      })
+    }
+
+    function Ut(tt, pt, ht, Rt) {
+      (0, Lt.reportClientError)(tt, pt, ht, !1, 1 / 0, {
+        context: Rt
+      })
+    }
+
+    function Gt(tt, pt, ht, Rt) {
+      (0, Lt.reportClientError)(tt, pt, ht, !1, At, {
+        context: Rt
+      })
+    }
+  },
+  39658: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Bt,
+      h: () => Ct,
+      k: () => jt,
+      n: () => Dt
+    });
+    var Lt = ht(39680),
+      Rt = ht(3042),
+      At = ht(39708),
+      bt = ht(3050),
+      Ut = ht(37208),
+      Gt = ht(2230),
+      et = ht(5371),
+      kt = ht(5624),
+      mt = ht(5619),
+      Tt = ht(39662),
+      Ot = ht(2215),
+      rt = ht(39671),
+      ft = ht(39677),
+      Kt = ht(3038);
+    let it = !1;
+    const qt = 40;
+    var ot = ht(969),
+      It = ht(5959);
+    const Qt = "bloxdWasmFailureReported";
+
+    function Yt() {
+      return "undefined" === typeof WebAssembly
+    }
+
+    function Bt() {
+      return (0, Lt.e)()
+    }
+
+    function Dt() {
+      if (Yt()) return "this browser has no WebAssembly";
+      const tt = (0, Rt.k)();
+      return "compile" === tt || "instantiate" === tt ? `the core wasm didn't load here (${(0,Rt.h)()})` : null
+    }
+    async function Mt(tt) {
+      return await (0, ot.j)(), await (0, At.f)(At.e, void 0, tt)
+    }
+
+    function Ct() {
+      Yt() || (0, It.g)((() => {
+        Mt()
+      }))
+    }
+
+    function jt() {
+      if (Yt()) return async () => ((0, et.f)("unsupported", 0), lt("unsupported", "This browser has no WebAssembly"), !1);
+      const tt = {
+        reloadFailedDownload: !0
       };
-    var re = je(5422),
-      oe = je(5431);
-    const Ke = Object.freeze([]);
-
-    function ie(ee) {
-      let Qe = null;
-      return je => {
-        var le;
-        return Qe ??= (0, oe.y)(ee, 10218), null !== (le = Qe[je]) && void 0 !== le ? le : 0
+      return Mt(tt), async () => {
+        var pt;
+        const ht = performance.now();
+        await Mt(tt);
+        const Lt = (performance.now() - ht) / 1e3;
+        if ((0, Rt.R)()) return (0, et.f)("ready", Lt), it || (it = !0, (0, Rt.V)((() => {
+          if ("call" !== (0, Rt.k)()) return;
+          const tt = (0, Rt.j)(),
+            pt = (0, Tt.o)(tt, Rt.A, Rt._),
+            ht = (0, Rt.o)().buffer.byteLength,
+            Lt = (0, Tt.h)(pt.kind, pt.refusedBytes),
+            At = Lt ? "alloc_failed" : pt.kind,
+            bt = (0, rt.h)(ht),
+            Ut = Lt ? `_r${Math.floor(Math.log2(pt.refusedBytes))}` : "",
+            Gt = (0, Kt.c)();
+          null === Gt && console.warn("A JS client wasm call turned wasm off without naming its site: call markWasmFailedAt, not markBloxdWasmFailed");
+          const et = new Error((0, ft.b)(tt, ht, pt));
+          if (tt instanceof Error && void 0 !== tt.stack) {
+            const pt = tt.stack.split("\n"),
+              ht = pt.length > qt ? [...pt.slice(0, qt / 2), ...pt.slice(-qt / 2)] : pt;
+            et.stack = ht.join("\n")
+          }(0, Ot.reportClientError)("wasm_load", et, `wasm_call_${At}_${null!==Gt&&void 0!==Gt?Gt:"unnamed"}_m${bt}${Ut}`)
+        }))), (0, bt.T)(At.e.url()) && (0, Gt.b)((() => {
+          (0, Ut.reportCappedWasmFailure)("wasm_load", kt.c.message, kt.c.code)
+        })), !0;
+        const ot = mt.b[null !== (pt = (0, Rt.k)()) && void 0 !== pt ? pt : "call"];
+        return (0, et.f)(ot, Lt), lt(ot, (0, Rt.h)()), !1
       }
     }
 
-    function Ae(ee, Qe, je) {
-      const le = ie(ee);
-      let Me = null,
-        ae = [];
-      return ee => {
-        const Re = le(ee);
-        if (0 !== Re) return null === Me && (Me = Qe.split(oe.t), ae = new Array(Me.length)), ae[Re - 1] ??= je(Me[Re - 1])
+    function lt(tt, pt) {
+      (0, mt.f)(Qt, `Bloxd wasm ${tt}, so the game can't start: ${pt}`, pt, tt)
+    }
+  },
+  39677: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Ut,
+      c: () => et,
+      f: () => bt,
+      i: () => mt
+    });
+    var Lt = ht(39662),
+      Rt = ht(9);
+    const At = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+
+    function bt(tt) {
+      if (tt instanceof WebAssembly.RuntimeError) return !0;
+      const pt = tt instanceof Error ? tt.stack : void 0;
+      return "string" === typeof pt && At.test(pt)
+    }
+
+    function Ut(tt, pt, ht) {
+      var Rt;
+      const bt = tt instanceof Error ? tt.name : "thrown",
+        Ut = (tt instanceof Error && null !== (Rt = tt.stack) && void 0 !== Rt ? Rt : "").split("\n").filter((tt => At.test(tt))).slice(0, 8).map((tt => tt.trim())),
+        Gt = null === pt ? "wasm memory unknown" : `wasm memory ${Math.round(pt/2**20)} MB`,
+        et = null === ht.panic ? "" : `, panic: ${(0,Lt.l)(ht.panic)}`,
+        kt = `${bt}: ${tt instanceof Error?tt.message:String(tt)}`;
+      return `${(0,Lt.q)(ht.kind,ht.refusedBytes)} ${kt} (${Gt})${et}${Ut.length>0?` | ${Ut.join(" < ")}`:""}`
+    }
+    const Gt = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+
+    function et(tt) {
+      var pt;
+      let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(tt instanceof Error) || !Gt.test(tt.message)) return {};
+      if (!("detached" in ht)) return {
+        arrayBufferDetached: "absent"
+      };
+      return {
+        arrayBufferDetached: (0, Rt.R)(null === (pt = (0, Rt.N)(ht, "detached")) || void 0 === pt ? void 0 : pt.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
       }
     }
+    const kt = 500;
 
-    function we(ee) {
-      return ee
-    }
-
-    function fe(ee) {
-      return ee === oe.g ? null : (0, oe.C)(ee)
-    }
-    const Ne = Ae("T$$#&#$T'#$F$#$$%$B#$>#$##=$$1$.)$*#$(&$)#)$N$#$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$+##$&#$$%$*/$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$T$&$($$$*$(#$$1$$1$$1$$1$$1$$1$$)$$)$$)$$)$$)$*)$N2#$.($$1$$)$T$$$,#$4#$)##$V'#$)#[$$+#$#$($$'#%$&$$N)*$4#$$1$$)$:$$##1$##.$#*####*C%$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$,($$($&)$################################2R$$################1$##########-$####################/$##+$(#$$1$$)$T%$$########1$##+$################################################################-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#)$2&$(#$(#$$1$$)$<$$.#$####/$####/$####3$##)#'#'#'#)#'#'#'#'#'#'#'##$B#$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#1$###########$$R&$##)$**$**$0*$%##$%##$%#$#####$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%#)$9#9$9#1$$.$*)$*#$*#$*#$*#$*3#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#,F'$$5$$&$(2$##U$$&2$*5$X$#$H%.$##-$(2$####$&#######'$@#$##$2#######################################b?$1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#IW&$b$I*b$J*b$K*b$L*b$M*b$N*b$O*b$P*b$Q*b$R*b$S*b$T*b$U*b$V*b$W*b$X*b$Y*b$Z*b$[*b$]*b$^*b$_*b$`*b$a*b$b*b$c*b$C+b$D+b$E+b$F+b$G+b$H+Z'&$##b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b&$b&#;$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#########)$J&6$)#;$%#b$$)E,U&$##U&$$#$c&($I$#Y$$1#O%$####-$)I,Q'$b&#)$b&#G($&,$*0$#####N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,#N,#O,5##N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,#N,#O,#P,^$$##[+$'#5$$#$$#$$#$$#$$#$$#$$#$B#$$2$,#$$'$$#$##%$##3$##'$########`%$7###S%$##################+$###$##%$###$##%$###$##%$###$##+$###$##%$###$##%$###$##+$###$##'$##%$###$##%$###$##%$###$##%$###$##/$#######$###$##/$$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##S$$c&2$################################################################################################################################U)$2P'$###$##K%$##5$##O&$##C'$##+$##^&$##########A$############################%$########################)#)#######################################)#)#######################################)#)#######################################)#)###############Y)$##G$$############W'$##W$$$2$$#$$#$$#$$#$$#$$#$$#$", '*|forget-Me-Not|ladder|wheat|jackO\'Lantern|bookshelf|rice|cotton|rocket|cornSeeds|corn|chest|ice|yellowSpawnBlock|whiteSpawnBlock|redSpawnBlock|purpleSpawnBlock|pinkSpawnBlock|orangeSpawnBlock|magentaSpawnBlock|limeSpawnBlock|lightGraySpawnBlock|lightBlueSpawnBlock|greenSpawnBlock|graySpawnBlock|cyanSpawnBlock|brownSpawnBlock|blueSpawnBlock|blackSpawnBlock|redGeneratorSpawnBlock|blueGeneratorSpawnBlock|limeGeneratorSpawnBlock|yellowGeneratorSpawnBlock|cyanGeneratorSpawnBlock|whiteGeneratorSpawnBlock|pinkGeneratorSpawnBlock|grayGeneratorSpawnBlock|diamondGeneratorSpawnBlock|moonstoneGeneratorSpawnBlock|oreGeneratorSpawnBlock|redGoalBlock|blueGoalBlock|pigMobSpawnerBlock|cowMobSpawnerBlock|sheepMobSpawnerBlock|caveGolemMobSpawnerBlock|draugrZombieMobSpawnerBlock|draugrSkeletonMobSpawnerBlock|emptyMobSpawnerBlock|frostGolemMobSpawnerBlock|frostZombieMobSpawnerBlock|frostSkeletonMobSpawnerBlock|draugrKnightMobSpawnerBlock|wolfMobSpawnerBlock|bearMobSpawnerBlock|deerMobSpawnerBlock|stagMobSpawnerBlock|goldWatermelonStagMobSpawnerBlock|colouredChalk^colour=$t(colour:yellow)|colouredChalk^colour=$t(colour:white)|colouredChalk^colour=$t(colour:red)|colouredChalk^colour=$t(colour:purple)|colouredChalk^colour=$t(colour:pink)|colouredChalk^colour=$t(colour:orange)|colouredChalk^colour=$t(colour:magenta)|colouredChalk^colour=$t(colour:lime)|colouredChalk^colour=$t(colour:light_gray)|colouredChalk^colour=$t(colour:light_blue)|colouredChalk^colour=$t(colour:green)|colouredChalk^colour=$t(colour:gray)|colouredChalk^colour=$t(colour:cyan)|colouredChalk^colour=$t(colour:brown)|colouredChalk^colour=$t(colour:blue)|colouredChalk^colour=$t(colour:black)|colouredChalkBricks^colour=$t(colour:yellow)|colouredChalkBricks^colour=$t(colour:white)|colouredChalkBricks^colour=$t(colour:red)|colouredChalkBricks^colour=$t(colour:purple)|colouredChalkBricks^colour=$t(colour:pink)|colouredChalkBricks^colour=$t(colour:orange)|colouredChalkBricks^colour=$t(colour:magenta)|colouredChalkBricks^colour=$t(colour:lime)|colouredChalkBricks^colour=$t(colour:light_gray)|colouredChalkBricks^colour=$t(colour:light_blue)|colouredChalkBricks^colour=$t(colour:green)|colouredChalkBricks^colour=$t(colour:gray)|colouredChalkBricks^colour=$t(colour:cyan)|colouredChalkBricks^colour=$t(colour:brown)|colouredChalkBricks^colour=$t(colour:blue)|colouredChalkBricks^colour=$t(colour:black)|colouredChalkSlab^colour=$t(colour:yellow)|colouredChalkSlab^colour=$t(colour:white)|colouredChalkSlab^colour=$t(colour:red)|colouredChalkSlab^colour=$t(colour:purple)|colouredChalkSlab^colour=$t(colour:pink)|colouredChalkSlab^colour=$t(colour:orange)|colouredChalkSlab^colour=$t(colour:magenta)|colouredChalkSlab^colour=$t(colour:lime)|colouredChalkSlab^colour=$t(colour:light_gray)|colouredChalkSlab^colour=$t(colour:light_blue)|colouredChalkSlab^colour=$t(colour:green)|colouredChalkSlab^colour=$t(colour:gray)|colouredChalkSlab^colour=$t(colour:cyan)|colouredChalkSlab^colour=$t(colour:brown)|colouredChalkSlab^colour=$t(colour:blue)|colouredChalkSlab^colour=$t(colour:black)|colouredChalkBricksSlab^colour=$t(colour:yellow)|colouredChalkBricksSlab^colour=$t(colour:white)|colouredChalkBricksSlab^colour=$t(colour:red)|colouredChalkBricksSlab^colour=$t(colour:purple)|colouredChalkBricksSlab^colour=$t(colour:pink)|colouredChalkBricksSlab^colour=$t(colour:orange)|colouredChalkBricksSlab^colour=$t(colour:magenta)|colouredChalkBricksSlab^colour=$t(colour:lime)|colouredChalkBricksSlab^colour=$t(colour:light_gray)|colouredChalkBricksSlab^colour=$t(colour:light_blue)|colouredChalkBricksSlab^colour=$t(colour:green)|colouredChalkBricksSlab^colour=$t(colour:gray)|colouredChalkBricksSlab^colour=$t(colour:cyan)|colouredChalkBricksSlab^colour=$t(colour:brown)|colouredChalkBricksSlab^colour=$t(colour:blue)|colouredChalkBricksSlab^colour=$t(colour:black)|gorillaMobSpawnerBlock|wildcatMobSpawnerBlock|draugrHuntressMobSpawnerBlock|magmaGolemMobSpawnerBlock|lightbluePortal|lightgrayPortal|horseMobSpawnerBlock|tomato|carrotSeeds|potatoSeeds|strawberries|sugarCane|lettuce|coffeeBean|cauliflower|parsnip|blueberries|redCabbage|beetrootSeeds|whiteBanner|orangeBanner|magentaBanner|lightBlueBanner|yellowBanner|limeBanner|pinkBanner|grayBanner|lightGrayBanner|cyanBanner|purpleBanner|blueBanner|brownBanner|greenBanner|redBanner|blackBanner|draugrBanner|spiritGolemMobSpawnerBlock|spiritWolfMobSpawnerBlock|spiritBearMobSpawnerBlock|spiritStagMobSpawnerBlock|spiritGorillaMobSpawnerBlock|draugrWarperMobSpawnerBlock|smallMagentaPod|smallLightGrayPod|smallRedPod|frostWraithMobSpawnerBlock|draugrReaverMobSpawnerBlock|smallWhitePod|smallOrangePod|smallLightBluePod|smallYellowPod|smallLimePod|smallPinkPod|smallGrayPod|smallCyanPod|smallPurplePod|smallBluePod|smallBrownPod|smallGreenPod|smallBlackPod|skullBanner|rainbowBanner|directionalArrow^colour=$t(colour:white)|directionalArrow^colour=$t(colour:orange)|directionalArrow^colour=$t(colour:magenta)|directionalArrow^colour=$t(colour:light_blue)|directionalArrow^colour=$t(colour:yellow)|directionalArrow^colour=$t(colour:lime)|directionalArrow^colour=$t(colour:pink)|directionalArrow^colour=$t(colour:gray)|directionalArrow^colour=$t(colour:light_gray)|directionalArrow^colour=$t(colour:cyan)|directionalArrow^colour=$t(colour:purple)|directionalArrow^colour=$t(colour:blue)|directionalArrow^colour=$t(colour:brown)|directionalArrow^colour=$t(colour:green)|directionalArrow^colour=$t(colour:red)|directionalArrow^colour=$t(colour:black)|=Smoke Block|stalkerMobSpawnerBlock|croneMobSpawnerBlock|slimeMobSpawnerBlock|ironGuardianMobSpawnerBlock|goldGuardianMobSpawnerBlock|diamondGuardianMobSpawnerBlock|moonstoneGuardianMobSpawnerBlock|camelMobSpawnerBlock|=Rare Lucky Block|=Super Lucky Block|=Rare Weapon Lucky Block|=Super Weapon Lucky Block|=Building Lucky Block|=Rare Building Lucky Block|=Super Building Lucky Block|=Armour Lucky Block|=Rare Armour Lucky Block|=Super Armour Lucky Block|=Tools Lucky Block|=Rare Tools Lucky Block|=Super Tools Lucky Block|=Food Lucky Block|=Rare Food Lucky Block|=Super Food Lucky Block|=Potion Lucky Block|=Rare Potion Lucky Block|=Super Potion Lucky Block|=Block Destroyer TNT|colouredChalkStairs^colour=$t(colour:yellow)|colouredChalkStairs^colour=$t(colour:white)|colouredChalkStairs^colour=$t(colour:red)|colouredChalkStairs^colour=$t(colour:purple)|colouredChalkStairs^colour=$t(colour:pink)|colouredChalkStairs^colour=$t(colour:orange)|colouredChalkStairs^colour=$t(colour:magenta)|colouredChalkStairs^colour=$t(colour:lime)|colouredChalkStairs^colour=$t(colour:light_gray)|colouredChalkStairs^colour=$t(colour:light_blue)|colouredChalkStairs^colour=$t(colour:green)|colouredChalkStairs^colour=$t(colour:gray)|colouredChalkStairs^colour=$t(colour:cyan)|colouredChalkStairs^colour=$t(colour:brown)|colouredChalkStairs^colour=$t(colour:blue)|colouredChalkStairs^colour=$t(colour:black)|colouredChalkBricksStairs^colour=$t(colour:yellow)|colouredChalkBricksStairs^colour=$t(colour:white)|colouredChalkBricksStairs^colour=$t(colour:red)|colouredChalkBricksStairs^colour=$t(colour:purple)|colouredChalkBricksStairs^colour=$t(colour:pink)|colouredChalkBricksStairs^colour=$t(colour:orange)|colouredChalkBricksStairs^colour=$t(colour:magenta)|colouredChalkBricksStairs^colour=$t(colour:lime)|colouredChalkBricksStairs^colour=$t(colour:light_gray)|colouredChalkBricksStairs^colour=$t(colour:light_blue)|colouredChalkBricksStairs^colour=$t(colour:green)|colouredChalkBricksStairs^colour=$t(colour:gray)|colouredChalkBricksStairs^colour=$t(colour:cyan)|colouredChalkBricksStairs^colour=$t(colour:brown)|colouredChalkBricksStairs^colour=$t(colour:blue)|colouredChalkBricksStairs^colour=$t(colour:black)|tikiTerrorMobSpawnerBlock|mapleFence|pineFence|plumFence|cedarFence|aspenFence|jungleFence|palmFence|pearFence|cherryFence|spectralFence|mangoFence|noticeboard|mapleFenceGate|pineFenceGate|plumFenceGate|cedarFenceGate|aspenFenceGate|jungleFenceGate|palmFenceGate|pearFenceGate|cherryFenceGate|spectralFenceGate|mangoFenceGate|ironGoofyGolemMobSpawnerBlock|goldGoofyGolemMobSpawnerBlock|diamondGoofyGolemMobSpawnerBlock|moonstoneGoofyGolemMobSpawnerBlock|autoBench|homesteadCore|starframe|reactorFrame|collider|jetChestplate|atomicSpire|fluidPipe|waterPipe|=Dash Road|=Dash Lane Line|=Dash Centre Line|=Artisan Axe|bowlOfCranberries|=Snowball Launcher|=Bullet|rpg|=67 Base Projectile|=67 Boosted Projectile|=Capitano Grenade|=Scatter Pellet|=Compass|=Chunk Map|=Teleport Heart|=Frost Shard|=Molten Cog|=Choir Bell|=Siege Core|=Flywheel|=Radiant Spark|=Brood Sac|=Bandolier|slownessPotionII|splashSlownessPotionII|poisonPotionII|splashPoisonPotionII|weaknessPotionII|splashWeaknessPotionII|instantDamagePotionII|splashInstantDamagePotionII|speedPotionII|splashSpeedPotionII|defensePotionII|splashDefensePotionII|strengthPotionII|splashStrengthPotionII|jumpPotionII|splashJumpPotionII|splashKnockbackPotionII|regenerationPotionII|splashRegenerationPotionII|instantHealingPotionII|splashInstantHealingPotionII|hastePotionII|splashHastePotionII|shieldPotionII|splashShieldPotionII|xRayVisionPotion|splashXRayVisionPotion|arrowOfXRayVision|miningYieldPotionII|splashMiningYieldPotionII|=AK-47|=M16|=MP40|=TAR-21|=M1911|=One Shot Pistol|=Double Barrel|=AWP|=Deagle|=Striker-12|=VSR|=DMR|=Minigun|=FMR|=SKAR|=Block-19|=Mini Izu|=GPMG|yellowPaintballExplosive|whitePaintballExplosive|redPaintballExplosive|purplePaintballExplosive|pinkPaintballExplosive|orangePaintballExplosive|magentaPaintballExplosive|limePaintballExplosive|lightGrayPaintballExplosive|lightBluePaintballExplosive|greenPaintballExplosive|grayPaintballExplosive|cyanPaintballExplosive|brownPaintballExplosive|bluePaintballExplosive|blackPaintballExplosive|yellowStickyPaintballExplosive|whiteStickyPaintballExplosive|redStickyPaintballExplosive|purpleStickyPaintballExplosive|pinkStickyPaintballExplosive|orangeStickyPaintballExplosive|magentaStickyPaintballExplosive|limeStickyPaintballExplosive|lightGrayStickyPaintballExplosive|lightBlueStickyPaintballExplosive|greenStickyPaintballExplosive|grayStickyPaintballExplosive|cyanStickyPaintballExplosive|brownStickyPaintballExplosive|blueStickyPaintballExplosive|blackStickyPaintballExplosive|yellowSeekingPaintballExplosive|whiteSeekingPaintballExplosive|redSeekingPaintballExplosive|purpleSeekingPaintballExplosive|pinkSeekingPaintballExplosive|orangeSeekingPaintballExplosive|magentaSeekingPaintballExplosive|limeSeekingPaintballExplosive|lightGraySeekingPaintballExplosive|lightBlueSeekingPaintballExplosive|greenSeekingPaintballExplosive|graySeekingPaintballExplosive|cyanSeekingPaintballExplosive|brownSeekingPaintballExplosive|blueSeekingPaintballExplosive|blackSeekingPaintballExplosive|yellowQuickPaintballExplosive|whiteQuickPaintballExplosive|redQuickPaintballExplosive|purpleQuickPaintballExplosive|pinkQuickPaintballExplosive|orangeQuickPaintballExplosive|magentaQuickPaintballExplosive|limeQuickPaintballExplosive|lightGrayQuickPaintballExplosive|lightBlueQuickPaintballExplosive|greenQuickPaintballExplosive|grayQuickPaintballExplosive|cyanQuickPaintballExplosive|brownQuickPaintballExplosive|blueQuickPaintballExplosive|blackQuickPaintballExplosive|auraXpPotionII|splashAuraXpPotionII|worldBuilderWand|barnacleJaw|triPointedNeedlefish|cowsMilk|sheepsMilk|[{"str":"Common Lottery Ticket","style":{"color":"#4d4d4d"}}]|[{"str":"Uncommon Lottery Ticket","style":{"color":"#A9FF21"}}]|[{"str":"Rare Lottery Ticket","style":{"color":"#84E0FF"}}]|[{"str":"Epic Lottery Ticket","style":{"color":"#800080"}}]|[{"str":"Legendary Lottery Ticket","style":{"color":"#ffa500"}}]|=Sword Upgrade|=Armour Upgrade|=Tools Upgrade|=Clovers|=Void Wings|=Lucky Bomb|=Unlucky Bomb|=Swap Orb|=Golden Clover|=Sticky Bomb Launcher|=Impact Grenade Launcher|=Sticky Charge Launcher|=Cluster Bomb Launcher|=Rocket Launcher|=Amethite|=Amethite Fragment|=Amethite Pickaxe|=Amethite Axe|=Amethite Spade|=Amethite Sword|=Amethite Hoe|=Amethite Helmet|=Amethite Chestplate|=Amethite Leggings|=Amethite Boots|=Amethite Gauntlets|=Amethite Bow|=Amethite Crossbow|=Amethite Crossbow Charged|=Amethite Spear|=Amethite Dagger|=Amethite Boomerang|=Amethite Club|=Amethite Mace|=Amethite Whip|=Magmasteel|=Magmasteel Fragment|=Magmasteel Pickaxe|=Magmasteel Axe|=Magmasteel Spade|=Magmasteel Sword|=Magmasteel Hoe|=Magmasteel Helmet|=Magmasteel Chestplate|=Magmasteel Leggings|=Magmasteel Boots|=Magmasteel Gauntlets|=Magmasteel Bow|=Magmasteel Crossbow|=Magmasteel Crossbow Charged|=Magmasteel Spear|=Magmasteel Dagger|=Magmasteel Boomerang|=Magmasteel Club|=Magmasteel Mace|=Magmasteel Whip|=Rubellite|=Rubellite Fragment|=Rubellite Pickaxe|=Rubellite Axe|=Rubellite Spade|=Rubellite Sword|=Rubellite Hoe|=Rubellite Helmet|=Rubellite Chestplate|=Rubellite Leggings|=Rubellite Boots|=Rubellite Gauntlets|=Rubellite Bow|=Rubellite Crossbow|=Rubellite Crossbow Charged|=Rubellite Spear|=Rubellite Dagger|=Rubellite Boomerang|=Rubellite Club|=Rubellite Mace|=Rubellite Whip|=Serpentite|=Serpentite Fragment|=Serpentite Pickaxe|=Serpentite Axe|=Serpentite Spade|=Serpentite Sword|=Serpentite Hoe|=Serpentite Helmet|=Serpentite Chestplate|=Serpentite Leggings|=Serpentite Boots|=Serpentite Gauntlets|=Serpentite Bow|=Serpentite Crossbow|=Serpentite Crossbow Charged|=Serpentite Spear|=Serpentite Dagger|=Serpentite Boomerang|=Serpentite Club|=Serpentite Mace|=Serpentite Whip|=Cracked Rubellite Pickaxe|depositSeedCopper|depositSeedGold|depositSeedVoltite|depositSeedCoal|depositSeedIron|depositSeedStone|depositSeedUranium', fe),
-      Pe = Ae("$J$#$&$$F&$23$$J$$$A$$c$$,^'$&H2$$'$$'$$0$*9$$R$#49$$($$&$$%$$$#,C(##$$#$&U)#$#$$($B+#2R$$1#7$%#+$6#$$)$J$O$#*-$1#M1$$a$$&'#%$&)$$4$.&$(;$*%$$$$$#$$#$,Z/$$T&$&V$$$Z-$###$%/V$O$$&2$*5#X$#$V%.$&2$&#$*&$$5$$E$#c2R1$&$$cc$c]$$$R%$*G=$]/=$2:$J5-$b*#G$$,D&#%$+##$#4+#+##$+#%$$*$$*$$^%$$#$&#$$#$$#$&#$*#$&#$$#$$'$$^$###%8<#$########[%#$#$7###'#/$###$##/$##%$#D$#A#D$#A#D$#A#D$#A%$$#$*$$##################+$###$##$#$###$##$#$###$##$#$###$##$#$##$#$###$##$#$###$##$#$###$##&#$$#$###$##&#$##$#$###$##$#$###$##$#$###$##$#$###$##&#$&#$&#$$#$###$##&#$&#$2H$$A#B2#A#A#AL%A#A#A#A#b&####################################################################################$2P'$###$##$#$C$##$C$##$$%$$*$$($$#$$6$$%$(E%$$&$F$*$.##-#-#-#-#-#A$+#A#############################%$$###3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$###3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$#V'#3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$#V'#3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$1W'#63>#a&#b&#C'#D'#E'#C'$'V'#63>#a&#b&#C'#D'#E'#C'$'V'#63>#a&#b&#C'#D'#E'#C'$'W'#63>#a&#b&#C'#D'#E'#C'$,#W&$#######Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#6b$$+#)$", "*|emptyBookshelfDescription|=Prevents other factions from changing blocks and\nopening chests in the placed chunk|spikesDescription|fatMushroomDescription|spawnBlockDescription|teamGeneratorSpawnBlockDescription|goalBlockDescription|enchantingTableDescription|antlersDescription|ceilingClimbableDescription|jumpPadDescription|rocketShipDescription|=Place it to start a 30 second fuse. When it goes off, every placed block on the map is removed. Lucky blocks survive.|fluidPipeDescription|pickaxeDescription|axeDescription|spadeDescription|swordDescription|hoeDescription|throwableItemDescription|=Rapidly fires snowballs!|=The base projectile for the 67 character in Heroes v Brainrots|=The boosted projectile for the 67 character in Heroes v Brainrots|=A small explosive grenade thrown by Capitano Explovissimo in Heroes v Brainrots|=Primary spread shot from Scatter in Heroes v Brainrots|bowDescription|compassDescription|=Drop into any locked chunk to instantly unlock it.|foodDescription|watermelonSliceDescription|melonSliceDescription|rawFoodDescription|=The still-beating core of a Blink. Salvaged from a Warp Stalker.|=A splinter of cryogenic shell that never melts. Salvaged from a Frost Revenant.|=A gear from an overload mechanism, seized mid-cycle. Salvaged from a Magma Warden.|=The toll that calls the dead. Salvaged from a Hollow Choir.|=The firing heart of a barrage. Salvaged from a Siege Engine.|=The wheel a room-mill spins around. Salvaged from a Carousel.|=A mote of the failure state itself. Salvaged from Breach Zero.|=A sac filled with an acidic bile. Still full. Salvaged from a Broodfather.|=Her charge belt. Three still on it, and nobody has volunteered to count again. Salvaged from a Deadlock.|slownessPotionDescription|splashSlownessPotionDescription|poisonPotionDescription|splashPoisonPotionDescription|weaknessPotionDescription|splashWeaknessPotionDescription|instantDamagePotionDescription|splashInstantDamagePotionDescription|milkPotionDescription|speedPotionDescription|splashSpeedPotionDescription|defensePotionDescription|splashDefensePotionDescription|strengthPotionDescription|splashStrengthPotionDescription|jumpPotionDescription|splashJumpPotionDescription|splashKnockbackPotionDescription|regenerationPotionDescription|splashRegenerationPotionDescription|instantHealingPotionDescription|splashInstantHealingPotionDescription|hastePotionDescription|splashHastePotionDescription|shieldPotionDescription|splashShieldPotionDescription|miningYieldPotionDescription|splashMiningYieldPotionDescription|balloonDescription|popupTowerDescription|paintballGunDescription|paintballDescription|paintballExplosiveDescription|stickyPaintballExplosiveDescription|seekingPaintballExplosiveDescription|quickPaintballExplosiveDescription|paintBowDescription|pigSpawnOrbDescription^mob=Pig|cowSpawnOrbDescription^mob=Cow|sheepSpawnOrbDescription^mob=Sheep|horseSpawnOrbDescription^mob=Horse|camelSpawnOrbDescription^mob=Camel|ironGoofyGolemSpawnOrbDescription^mob=Iron Goofy Golem|goldGoofyGolemSpawnOrbDescription^mob=Gold Goofy Golem|diamondGoofyGolemSpawnOrbDescription^mob=Diamond Goofy Golem|moonstoneGoofyGolemSpawnOrbDescription^mob=Moonstone Goofy Golem|deerSpawnOrbDescription^mob=Deer|slimeSpawnOrbDescription^mob=Slime|wolfSpawnOrbDescription^mob=Wolf|wildcatSpawnOrbDescription^mob=Wildcat|spiritGolemSpawnOrbDescription^mob=Spirit Golem|spiritWolfSpawnOrbDescription^mob=Spirit Wolf|spiritBearSpawnOrbDescription^mob=Spirit Bear|spiritStagSpawnOrbDescription^mob=Spirit Stag|spiritGorillaSpawnOrbDescription^mob=Spirit Gorilla|bearSpawnOrbDescription^mob=Bear|stagSpawnOrbDescription^mob=Stag|goldWatermelonStagSpawnOrbDescription^mob=Gold Watermelon Stag|gorillaSpawnOrbDescription^mob=Gorilla|caveGolemSpawnOrbDescription^mob=Cave Golem|draugrZombieSpawnOrbDescription^mob=Draugr Zombie|draugrSkeletonSpawnOrbDescription^mob=Draugr Skeleton|frostGolemSpawnOrbDescription^mob=Frost Golem|frostZombieSpawnOrbDescription^mob=Frost Zombie|frostSkeletonSpawnOrbDescription^mob=Frost Skeleton|draugrKnightSpawnOrbDescription^mob=Draugr Knight|draugrHuntressSpawnOrbDescription^mob=Draugr Huntress|magmaGolemSpawnOrbDescription^mob=Magma Golem|draugrWarperSpawnOrbDescription^mob=Draugr Warper|frostWraithSpawnOrbDescription^mob=Frost Wraith|draugrReaverSpawnOrbDescription^mob=Draugr Reaver|stalkerSpawnOrbDescription^mob=Stalker|croneSpawnOrbDescription^mob=Crone|ironGuardianSpawnOrbDescription^mob=Iron Guardian|goldGuardianSpawnOrbDescription^mob=Gold Guardian|diamondGuardianSpawnOrbDescription^mob=Diamond Guardian|moonstoneGuardianSpawnOrbDescription^mob=Moonstone Guardian|tikiTerrorSpawnOrbDescription^mob=Tiki Terror|auraXpPotionDescription|splashAuraXpPotionDescription|firecrackerDescription|firecrackerPebbleDescription|spearDescription|daggerDescription|boomerangDescription|clubDescription|maceDescription|whipDescription|=Take it to the Lottery stall in the spawn hub to redeem it for a reward.|clockDescription|=Use to permanently advance your Sword tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Armour tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Pickaxe and Axe tier for this match. Share spare upgrades with your team.|=Earned from lucky blocks, kills and beds. Spend them at your base's Lucky Trader and Lucky Upgrades.|=Keep one in your inventory. Falling into the void uses it up and puts you back on solid ground.|=A random lucky effect for everyone it splashes, you included. Usually good!|=A random unlucky effect for everyone it splashes, you included. Usually bad!|=Throw near an enemy or mob to swap places with them.|=A shiny golden four-leaf clover.|=Sticks where it lands and goes off by itself.|=Bursts on the first thing it hits.|=Sticks where it lands. Set them all off with Attack.|=Splits into five bomblets.|=Flies straight and bursts on impact.|elementalShardDescription|forgeFragmentDescription|=Ruby calls it cracked, not beaten. A sturdy pickaxe ready for the stubborn stone in her mine.|swordBladeDescription|swordGuardDescription|swordHandleDescription|cagedMobDescription", fe),
-      me = new Map,
-      pe = new Map;
-    let ce = -1;
-
-    function ve(ee, Qe, je) {
-      ce !== (0, re.g)() && (ce = (0, re.g)(), me.clear(), pe.clear());
-      let le = ee.get(Qe);
-      return void 0 === le && (le = je(), void 0 !== le && ee.set(Qe, le)), le
-    }
-    const Se = Ae("_$IQ+###Y$#b'#%$=%/#I'%##7%))+%[%(#%9##%)(#%9(#%?(I$%'('%%('%%('%%('%#(%%%('%%('%%('%#(%%%('%#('%%('%%('%%('%%('%#(%%#(%%#(%%%('%#(%%%(#%I%##%%)M&%A)A%A)b&%b&(Q.%)(#%)(W%%#(1%#(-%#(#%#(Q$%#(G(%/(#%1('%I%$O&%+$+&3(-$%%+$+&3(-$%%+$+&3(-$%%+$+&3(-$?&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&+%#$;%#$I$%#$1%#$5%+&W$%#$O$%/&#$-%#$G%%", "Tool|Item|Armour|GrayscaleArmour|Chargeable|FullAuto|Directional|Gun", we),
-      he = Ae("J,##O$##$#%/$#%/$#%/$-%9$1%#$)%A$#%b&$1%-$[+%S%$%%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%9$M2#+%-$#%/$#%/$#%/$#%%$-&/$-%+$9%3$-%E$$b%%I%$A%#$%%=$b(&-$-&#%/$#%/$#%/$#%%$-&)%'$-%#$7%M'$E+%#$%%#$?%K)$5%#$-&#%%$#%+$#%/$#%/$#%/$#%%$-&Q$%#$-&'%#$C$%C%$b.&1%#$-&'%+$#%/$#%/$#%/$#%%$-&)%%$5%/$%%E$$O%%%$#%-$#%#$#%#$^<%#$b)%#$+%)$1%)$1%)$)%%$G*%#$I1%A$+%O$$#%#$A%)$U%%#$b%%A$E%%#$#%%$I$%'$5%%$#%#$-&U$%I$$bO$#)$bV('CQ$%+$Y/%G%$1&;$1&I($)&=$A&U%$#%#$-%1$7%^)$Y$&=$b&%1$b&%)$b*%5$)%+$5%A$)%I'$^$###Y$#b'#%(=)/#I')##7))-+)[%,#)9##)),#)9,#)?,I$)',')%,')%,')%,')#,%)%,')%,')%,')#,%)%,')#,')%,')%,')%,')%,')#,%)#,%)#,%)%,')#,%)%,#)I%##)%-M&)A-A)A-b&)b&,Q.)),#)),W%)#,1)#,-)#,#)#,Q$)#,G()/,#)1,')I%(O&)+(+*3,-(%)+(+*3,-(%)+(+*3,-(%)+(+*3,-(?*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*+)#(;)#(I$)#(1)#(5)+*W$)#(O$)/*#(-)#(G%)", "CubeBlock|TwoDBlock|SlabBlock|StairsBlock|TwoDTool|TwoDItem|TwoDArmour|GrayscaleTwoDArmour|Chargeable|FullAuto|Directional|Gun", we),
-      Ge = Ae(".O`+#%#%#%#%#%#%#%#%%%#%#%#%%%#%#%#", "30|20|16|1|2|5|7|12|8|100|21|24|22|75", Number),
-      Fe = Ae("&HR+#####%####################$#%#,#%#####,%&#)#,#.#%#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1$HD$'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$1'#*#&#/#,#'#*#&#/#,#'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$_$-#######&$U$######7#'#)#4", "0.07|0.09|0.11|0.13|0.18|0.21|0.24|0.22|0.1|0.14|0.16|0.19|0.05|0.06|0.08|0.25|0.12|0.2|0|0.27|0.15", Number),
-      ge = Ae(">O`+#%#)$)%9$", "none|sniper", we),
-      te = Ae("*O`+#%#%#%#%$%#)&%(%%%$%%)$)'%&", "semi_automatic|submachine|rifle|pistol|shotgun", we),
-      Be = ie("]%DY+#c&M.$4E2$44$44$44$49$4/$4/$4/$"),
-      ze = ie("$a&#$9$Z$K?$&;$$[($(c($6Y&$$)$$$$&G%$*$$$*$(V*$Z$V$$$#$$#$&+$$#$$%$$$$$$$$$$&$$$#$$($,E0$$T&$&V$$D$`-$(%$6*$$%$T$M$$$L%$6;$$$$$2$$W:$*D^%$$N%$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$2O'$2*$2*$2*$2*$2*$2*$2*$2*$2*$:*$0=$&^$$$N$$(Q$$$]$$.#$&6$$K%$:.$*I$$*&$*S+$V$,$H&&$"),
-      Le = Ae("$]Q+#######%#$ZD$$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%($]$(.1($'(.1($'(.1($'(.1($2(.+($((.+($((.+($((.+($C&($@$", "1|2|3|4|5", (ee => "" === ee ? null : Number(ee))),
-      Te = Ae("$F(#$%$$&#$)%$)%$0$$,$$%$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$@$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$I$%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$.#$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$2%$)%$)%$,&$.$$.$$'$$&$$%$$'$$7$$%$$%$$%$$%$$%$$%$$%$$5#$%#$9#$J$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$-&$'%$)%$)%$,&$'$$:$$G%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$B<$$R$$$%$$-$$%$$;&$0%$)%$)%$,&$'$$%$$%$$%$$%$$%$$&&$/$$%$$&$$F$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'$$%$$&&$/%$)%$)%$,&$'$$)$$N%$$,&$%#$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$;$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$%$$%$$%$$%$$%$$%$$%$$%$$'$$X$&$%*$5&$%*$I$$$&$$&$$&$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$&$$%$$*&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$U$&$'&$'$$)#$7$$%$$%$$%$$%$$?+$8$$%$$%$$%$$%+$7#$'#$+$$%$$%$$%$$%$$6&$'&$&$$&$$%$$%$$%$$9&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$Q^%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$V3$$b$$$F%%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$-$$%$$%$$%$$%$$%$$0$$%$$%$$%$$%$$%$$%$$%$$&$$%$$%$$%$$%$$P$$$*$$)$$)$$)$$)$$&$$>$$+$$)$$A$$8$$)$$)$$)$$)$$*$$B$$,$$%$$%$$%$$%$$&$$-$$?+$b$$$)+$O)$0G+#$[%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$+#*..:#.@#.,6.*#.&#.&%.$%.($.&$.&%.$%.&$.$%.&%.&%.&%.&%.$%.$$.$$.&$.$%.&$.$P).$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$^(.*&.$M$.$*.$(.$#.$:.0U%.2#.$J&.$%.$8.$%.$8.$%.$8.$%.$=.$%.$3.$%.$3.$%.$3.$%.", "meta,rot1|meta,rot1,closed|meta,rot1,bot|meta,rot1,books6|meta,rot1,books0|meta,rot1,empty|meta,rot1,top|meta,conn,none|meta,input,none|meta,output,none|meta,charging1|meta,dir1", (ee => ee.split(oe.p).join(oe.t))),
-      Ue = Ae(",IQ+####$/#+#+###+#4####1+##S(+$$#2A#$H%#$%0$%0$%0$%0$%0$%0$%0$%0$%0$U.0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0:C/(:.($Y$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$(?+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$'$,X$+$=(09+", "Break Speed,Momentum,Mining Yield,Mining Aura|Break Speed,Momentum|Break Speed,Momentum,Lumber Aura|Break Speed,Momentum,Digging Aura|Damage,Attack Speed,Critical Damage|Damage,Attack Speed,Critical Damage,Horizontal Knockback|Break Speed,Momentum,Farming Yield,Farming Aura|Protection,Health,Health Regen|Protection,Health,Health Regen,Knockback Resist|Protection,Health,Health Regen,Stomp Damage|Horizontal Knockback,Vertical Knockback,Damage|Firecracker Cooldown,Firecracker Boost,Gliding Speed|Arrow Speed,Arrow Damage,Quick Charge", (ee => Object.freeze(ee.split(",")))),
-      qe = Ae(",$#0#$-#-$&#%2#%(#$$$$'%B$##%b$&)$$#$#%A&$&#)%,$%#$#%$&%###%:#$$$$##$%)$%%#)$1).)$$#)$))%$#)$%$$&)B%&#)#&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%$$'$&#$$%%$/)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))&)$#)$%%#$,#%2%%($$$*$$#%#$#)$1)$1)$1)$1)$1)$1)$))$))$))$))$))$)$#%%$$#$$'%$'%$'%$'%$'%$'%$'%$'$$'$$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%(-$#%#$#)$1)$)$$$%$'$-%##*%$$%$$'$$'$#%$%%$%$$'$B#&#)$%)$%)$%)$%)$%)$%)$%)B%*#)$%)$9)$)$$($($$$%)#$&$$$-&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&&($$#%%$$')$1)$)$$$%$')$%$.$)%$$R%)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))*,$$0'B#'$R$)$%'4%'$%'6%'#%5#%%$'+#$#%'$$#%#$#)$1)$)$$$%$')$%)$%)$%)$%)$%)&%$*'$)+#*$%*$%+#)$%%C%&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$')&)$$'$(#$$#%#$#)$1)$)$$$%$')(%$$'*#$%+/$%+-)6#)#%#+$H$$$#$#).&$#*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*,9+$+*$1*$1*$1*$1*$1*$1*$*+&F$)#*$%*$$*$$*&%+#*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$9*$E$)$)*$&*$&*$&*$&*$6*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$3*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*B'&+)C$'$$)$&)#$$'$$'*(%$$Q'+$:%%+*&+'$$#$$'*$&$$%+$**$=%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$+$$K_%*$I$+#*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$F'*$1*$1*$1*$1*$1*$1*$1*$1*$1*$1**1+&:%#$.Q)%$+%*L2*<F%#,#,-(-,Y)(#,8##&#-*%##-*#,$#,$#,$#,$#,$#,$#,$#,B#,$2,,#,$',$#(&#(4#((#($&($%($%($%($%($%($%($%($%($%($*(#,@..D$#.'-%+'-$++%-+.#().#().#().#(%.#().#().#().#(%.#().#('.#().#().#().#().#(%.#(%.#(%.#().#(%.#(#.&#($#($#($#($#($%($#($#($#($#($#($#($#($#($#($#($#($#-%(#,#(B&,V%R)+.U'.K%((#-#.1-#.--#.#-#.Q$-#.G'-',$&,0*.#(1.#(#-,#(,#(,#(,#(,#(,#($8,$),&7,%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(L$&(#-%($%(8&(#-%($%(8&(#-%($%(8&(#-%($%(8&(+-", "nature|building|colours|worldTools|combat|utility|decoration|mobs|tools|materials|food", we),
-      Je = Ae("$b&#$R)#$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$_7%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$a$#$T%%$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$>#B#'$V$&4%'$%'6%'$)#$b%#$%)$G$%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$`'%$9%$9%$9%$9%$Q$%$9%$9%$9%$9%$9%$9%$9%$9%$9%$9%&U(&$&%$$%$$%$'%$$%$$%$$%$'%$$%$$%$$%$$%$$%$$%$$%$$%$9%$E$&D$[*$$$&$&&$P5%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%*CZ&)c'I>%&N$%<#%(G$&$%&&#&&Q)&$#&$#&$#&$#&$%&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&&,%<#%*W))$-)BS(%B$%&O*#", "6|2|8|10|17|9|32", Number);
-
-    function We(ee) {
-      const Qe = Ne(ee);
-      return null !== Qe ? Qe : ve(me, ee, (() => {
-        const Qe = (0, re.f)(ee);
-        return void 0 === Qe ? void 0 : (0, oe.G)(Qe)
-      }))
-    }
-
-    function Ce(ee) {
-      const Qe = Pe(ee);
-      return null !== Qe ? Qe : ve(pe, ee, (() => {
-        var Qe;
-        return null !== (Qe = (0, oe.E)(We(ee))) && void 0 !== Qe ? Qe : void 0
-      }))
-    }
-
-    function ye(ee) {
-      return Se(ee)
-    }
-
-    function Ie(ee) {
-      return he(ee)
-    }
-
-    function He(ee) {
-      return Ge(ee)
-    }
-
-    function se(ee) {
-      return Fe(ee)
-    }
-
-    function be(ee) {
-      return ge(ee)
-    }
-
-    function de(ee) {
-      return te(ee)
-    }
-
-    function ke(ee) {
-      return 0 !== ze(ee)
-    }
-
-    function Oe(ee) {
-      return Le(ee)
-    }
-
-    function Xe(ee) {
-      return 0 !== Be(ee)
-    }
-
-    function xe(ee) {
-      const Qe = Te(ee);
-      if (void 0 === Qe || Qe.startsWith(oe.s)) return null === Qe || void 0 === Qe ? void 0 : Qe.slice(oe.s.length);
-      const je = (0, re.f)(ee);
-      return void 0 === je ? void 0 : `${je}${oe.t}${Qe}`
-    }
-
-    function Ee(ee) {
-      var Qe;
-      return null !== (Qe = Ue(ee)) && void 0 !== Qe ? Qe : Ke
-    }
-    let Ve = null;
-
-    function ue() {
-      if (null === Ve) {
-        const ee = [],
-          Qe = new oe.w(Me);
-        let je = 0;
-        for (; !Qe.done;) je += (0, oe.I)(Qe.next()), ee.push(je);
-        Ve = Object.freeze(ee)
+    function mt(tt) {
+      let pt = "[object Object]";
+      try {
+        pt = String(tt)
+      } catch {}
+      if ("[object Object]" !== pt) return pt;
+      try {
+        var ht, Lt;
+        return null !== (ht = null === (Lt = JSON.stringify(tt)) || void 0 === Lt ? void 0 : Lt.slice(0, kt)) && void 0 !== ht ? ht : pt
+      } catch {
+        return pt
       }
-      return Ve
     }
-
-    function Ze(ee) {
-      return qe(ee)
+  },
+  39739: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/bloxd_wasm_bg.4d33b17341ed45975e7b.wasm"
+  },
+  39699: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/bloxd_wasm_textures_bg.90ad35b7f6fe7a5f4212.wasm"
+  },
+  39712: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      qt: () => Lt,
+      EnvelopeKind: () => Rt,
+      ip: () => At,
+      PhysicsEngine: () => bt,
+      oh: () => Ut,
+      SL: () => Gt,
+      TR: () => et,
+      SR: () => kt,
+      fA: () => mt,
+      BG: () => Tt,
+      EG: () => Ot,
+      le: () => rt,
+      ve: () => ft,
+      ym: () => Kt,
+      default: () => Dp,
+      initSync: () => Bp,
+      Nm: () => it,
+      wm: () => qt,
+      xm: () => ot,
+      Hm: () => It,
+      Vm: () => Qt,
+      zm: () => Yt,
+      am: () => Bt,
+      Em: () => Dt,
+      Sm: () => Mt,
+      Jm: () => Ct,
+      tT: () => jt,
+      pT: () => lt,
+      hT: () => Xt,
+      LT: () => st,
+      RT: () => dt
+    });
+    class Lt {
+      __destroy_into_raw() {
+        const tt = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, ut.unregister(this), tt
+      }
+      free() {
+        const tt = this.__destroy_into_raw();
+        Ip.UEno(tt, 0)
+      }
+      AT() {
+        const tt = Ip.HCSB(this.__wbg_ptr);
+        if (tt[2]) throw Op(tt[1]);
+        return tt[0] >>> 0
+      }
+      capacity() {
+        return Ip.ZIDe(this.__wbg_ptr) >>> 0
+      }
+      constructor() {
+        const tt = Ip.JeyI();
+        return this.__wbg_ptr = tt, ut.register(this, this.__wbg_ptr, this), this
+      }
+      bT() {
+        return Ip.CLYz(this.__wbg_ptr) >>> 0
+      }
+      UT(tt) {
+        const pt = Ip.EzB3(this.__wbg_ptr, tt);
+        if (pt[2]) throw Op(pt[1]);
+        return pt[0] >>> 0
+      }
+      GT(tt) {
+        const pt = Ip.Te1F(this.__wbg_ptr, tt);
+        if (pt[2]) throw Op(pt[1]);
+        return pt[0] >>> 0
+      }
     }
-
-    function De(ee, Qe) {
-      var je;
-      return 0 !== ((null !== (je = Je(ee)) && void 0 !== je ? je : 0) & Qe)
-    }
-
-    function eQ(ee) {
-      return De(ee, oe.e.OnlyInSearch)
-    }
-
-    function QQ(ee) {
-      return De(ee, oe.e.OnlyInCategory)
-    }
-
-    function jQ(ee) {
-      return De(ee, oe.e.DevOnly)
-    }
-
-    function lQ(ee) {
-      return !De(ee, oe.e.HiddenByDefault) && void 0
-    }
-
-    function MQ(ee, Qe, je, le) {
-      var Me;
-      const ae = null !== (Me = Je(ee)) && void 0 !== Me ? Me : 0;
-      return 0 !== (ae & oe.e.DisabledInPublicLobbies) && Qe || 0 !== (ae & oe.e.DisabledInProduction) && !0 || !je || !le && 0 !== (ae & oe.e.DevOnly)
-    }
-    let aQ = null;
-
-    function RQ() {
-      if (null === aQ) {
-        const ee = Re.split(oe.t),
-          Qe = new Map,
-          je = new oe.w(ae);
-        let le = 0,
-          Me = 0;
-        for (; !je.done;) {
-          le += (0, oe.I)(je.next());
-          const ae = je.next();
-          Qe.set(le, Object.freeze(ee.slice(Me, Me + ae))), Me += ae
+    Symbol.dispose && (Lt.prototype[Symbol.dispose] = Lt.prototype.free);
+    const Rt = Object.freeze({
+      Js: 0,
+      0: "Js",
+      Error: 1,
+      1: "Error",
+      LeaveRoom: 2,
+      2: "LeaveRoom",
+      RoomState: 3,
+      3: "RoomState",
+      RoomStatePatch: 4,
+      4: "RoomStatePatch",
+      RoomDataNone: 5,
+      5: "RoomDataNone",
+      RoomDataBin: 6,
+      6: "RoomDataBin",
+      RoomDataBytes: 7,
+      7: "RoomDataBytes",
+      Ignored: 8,
+      8: "Ignored",
+      StringType: 16,
+      16: "StringType"
+    });
+    class At {
+      __destroy_into_raw() {
+        const tt = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Pt.unregister(this), tt
+      }
+      free() {
+        const tt = this.__destroy_into_raw();
+        Ip.QJ1z(tt, 0)
+      }
+      mT(tt, pt) {
+        const ht = Ip.X53d(this.__wbg_ptr, tt, pt);
+        if (ht[2]) throw Op(ht[1]);
+        return ht[0] >>> 0
+      }
+      TT(tt) {
+        const pt = Ip.N9NY(this.__wbg_ptr, tt);
+        if (pt[2]) throw Op(pt[1]);
+        return pt[0] >>> 0
+      }
+      OT() {
+        Ip.Wzvi(this.__wbg_ptr)
+      }
+      static rT() {
+        return Ip.nkgB() >>> 0
+      }
+      fT() {
+        return Ip.rvx5(this.__wbg_ptr) >>> 0
+      }
+      KT() {
+        const tt = Ip.nqKp(this.__wbg_ptr);
+        return 0 === tt[0] ? void 0 : tt[1]
+      }
+      iT() {
+        return Ip.izRF(this.__wbg_ptr) >>> 0
+      }
+      qT() {
+        return Ip.Witc(this.__wbg_ptr) >>> 0
+      }
+      static kT() {
+        return Ip.yecZ() >>> 0
+      }
+      constructor() {
+        const tt = Ip.HNOX();
+        return this.__wbg_ptr = tt, Pt.register(this, this.__wbg_ptr, this), this
+      }
+      oT() {
+        return Ip.QHWs(this.__wbg_ptr) >>> 0
+      }
+      IT() {
+        return Ip.eo0p(this.__wbg_ptr) >>> 0
+      }
+      QT() {
+        return Ip.PpRE(this.__wbg_ptr) >>> 0
+      }
+      eT(tt) {
+        return Ip.kyie(this.__wbg_ptr, tt) >>> 0
+      }
+      reserve(tt, pt) {
+        const ht = Ip.mv16(this.__wbg_ptr, tt, pt);
+        if (ht[1]) throw Op(ht[0])
+      }
+      DT(tt, pt) {
+        const ht = ep(tt, Ip.PgOQ),
+          Lt = Qp;
+        Ip.iKN5(this.__wbg_ptr, ht, Lt, pt)
+      }
+      text() {
+        let tt, pt;
+        try {
+          const ht = Ip.PYcT(this.__wbg_ptr);
+          return tt = ht[0], pt = ht[1], St(ht[0], ht[1])
+        } finally {
+          Ip.y7pL(tt, pt, 1)
         }
-        aQ = Qe
       }
-      return aQ
+    }
+    Symbol.dispose && (At.prototype[Symbol.dispose] = At.prototype.free);
+    class bt {
+      __destroy_into_raw() {
+        const tt = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, gt.unregister(this), tt
+      }
+      free() {
+        const tt = this.__destroy_into_raw();
+        Ip.tlbR(tt, 0)
+      }
+      CT(tt, pt) {
+        wt(pt, Lt);
+        const ht = Ip.f1hQ(this.__wbg_ptr, tt, pt.__wbg_ptr);
+        if (ht[2]) throw Op(ht[1]);
+        return ht[0] >>> 0
+      }
+      jT() {
+        const tt = Ip.Xedh(this.__wbg_ptr);
+        if (tt[1]) throw Op(tt[0])
+      }
+      dT(tt, pt, ht, Lt, Rt, At, bt, Gt, et, kt, mt) {
+        wt(tt, Ut);
+        const Tt = Ip.rn9m(this.__wbg_ptr, tt.__wbg_ptr, pt, ht, Lt, Rt, At, bt, Gt, et, kt, mt);
+        if (Tt[2]) throw Op(Tt[1]);
+        return Tt[0]
+      }
+      WT() {
+        const tt = Ip.zGvz(this.__wbg_ptr);
+        var pt = xt(tt[0], tt[1]).slice();
+        return Ip.y7pL(tt[0], 8 * tt[1], 8), pt
+      }
+      uT() {
+        return Ip.UbDk(this.__wbg_ptr) >>> 0
+      }
+      PT() {
+        return Ip.XFFh(this.__wbg_ptr) >>> 0
+      }
+      gT() {
+        return Ip.WSHb(this.__wbg_ptr) >>> 0
+      }
+      constructor(tt, pt, ht, Lt, Rt, At, bt, Ut) {
+        const Gt = Ip.Z836(tt, pt, ht, Lt, Rt, At, bt, Ut);
+        if (Gt[2]) throw Op(Gt[1]);
+        return this.__wbg_ptr = Gt[0], gt.register(this, this.__wbg_ptr, this), this
+      }
+      vT(tt) {
+        wt(tt, Lt);
+        const pt = Ip.rC7I(this.__wbg_ptr, tt.__wbg_ptr);
+        if (pt[2]) throw Op(pt[1]);
+        return pt[0] >>> 0
+      }
+      ZT(tt) {
+        const pt = Ip.a8Oq(this.__wbg_ptr, tt);
+        if (pt[1]) throw Op(pt[0])
+      }
+      yT() {
+        return Ip.Fr6z(this.__wbg_ptr) >>> 0
+      }
+      resume(tt, pt) {
+        wt(tt, Ut), wt(pt, Lt);
+        const ht = Ip.mn8K(this.__wbg_ptr, tt.__wbg_ptr, pt.__wbg_ptr);
+        if (ht[2]) throw Op(ht[1]);
+        return ht[0] >>> 0
+      }
+      VT(tt) {
+        const pt = Ip.Y9g2(this.__wbg_ptr, tt);
+        if (pt[1]) throw Op(pt[0])
+      }
+      aT(tt, pt) {
+        wt(pt, Lt);
+        const ht = Ip.RVg3(this.__wbg_ptr, tt, pt.__wbg_ptr);
+        if (ht[1]) throw Op(ht[0])
+      }
+      JT(tt) {
+        const pt = mp(tt, Ip.PgOQ),
+          ht = Qp,
+          Lt = Ip.ejWp(this.__wbg_ptr, pt, ht);
+        if (Lt[1]) throw Op(Lt[0])
+      }
+      XT(tt, pt, ht, Lt, Rt, At) {
+        const bt = Ip.QzAn(this.__wbg_ptr, tt, pt, ht, Lt, Rt, At);
+        if (bt[1]) throw Op(bt[0])
+      }
+      sT(tt, pt, ht, Lt) {
+        const Rt = ep(tt, Ip.PgOQ),
+          At = Qp,
+          bt = mp(pt, Ip.PgOQ),
+          Ut = Qp,
+          Gt = mp(ht, Ip.PgOQ),
+          et = Qp,
+          kt = mp(Lt, Ip.PgOQ),
+          mt = Qp,
+          Tt = Ip.ACxj(this.__wbg_ptr, Rt, At, bt, Ut, Gt, et, kt, mt);
+        if (Tt[1]) throw Op(Tt[0])
+      }
+      pO(tt, pt) {
+        wt(pt, Lt);
+        const ht = Ip.OQW9(this.__wbg_ptr, tt, pt.__wbg_ptr);
+        if (ht[1]) throw Op(ht[0])
+      }
+      nT(tt, pt, ht) {
+        const Lt = Ip.hdLS(this.__wbg_ptr, tt, pt, ht);
+        if (Lt[1]) throw Op(Lt[0])
+      }
+      RO(tt, pt, ht, Lt, Rt, At, bt, Gt, et, kt) {
+        wt(tt, Ut);
+        return Ip.gyfr(this.__wbg_ptr, tt.__wbg_ptr, pt, ht, Lt, Rt, At, bt, Gt, et, kt)
+      }
+    }
+    Symbol.dispose && (bt.prototype[Symbol.dispose] = bt.prototype.free);
+    class Ut {
+      static __wrap(tt) {
+        const pt = Object.create(Ut.prototype);
+        return pt.__wbg_ptr = tt, Ft.register(pt, pt.__wbg_ptr, pt), pt
+      }
+      __destroy_into_raw() {
+        const tt = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Ft.unregister(this), tt
+      }
+      free() {
+        const tt = this.__destroy_into_raw();
+        Ip.RSPN(tt, 0)
+      }
+      UO(tt) {
+        const pt = Ip.y0mt(this.__wbg_ptr, tt);
+        if (pt[2]) throw Op(pt[1]);
+        return pt[0] >>> 0
+      }
+      GO(tt, pt, ht) {
+        return Ip.BIHu(this.__wbg_ptr, tt, pt, ht)
+      }
+      eO(tt, pt, ht) {
+        return Ip.bO2Z(this.__wbg_ptr, tt, pt, ht) >>> 0
+      }
+      kO(tt, pt, ht, Lt) {
+        return 0 !== Ip.G5cE(this.__wbg_ptr, tt, pt, ht, Lt)
+      }
+      mO() {
+        Ip.cXsJ(this.__wbg_ptr)
+      }
+      TO(tt) {
+        const pt = Ip.QkQa(this.__wbg_ptr, tt);
+        if (pt[3]) throw Op(pt[2]);
+        var ht = Vt(pt[0], pt[1]).slice();
+        return Ip.y7pL(pt[0], 1 * pt[1], 1), ht
+      }
+      evict(tt, pt) {
+        return Ip.Rcre(this.__wbg_ptr, tt, pt) >>> 0
+      }
+      OO() {
+        Ip.qDma(this.__wbg_ptr)
+      }
+      rO(tt, pt, ht) {
+        Ip.wwIo(this.__wbg_ptr, tt, pt, ht)
+      }
+      fO(tt) {
+        const pt = Ip.Kokf(this.__wbg_ptr, tt);
+        if (pt[1]) throw Op(pt[0])
+      }
+      KO() {
+        return Ip.fch6(this.__wbg_ptr) >>> 0
+      }
+      iO() {
+        return Ip.u98l(this.__wbg_ptr) >>> 0
+      }
+      qO(tt, pt, ht) {
+        Ip.aURH(this.__wbg_ptr, tt, pt, ht)
+      }
+      oO(tt, pt, ht) {
+        Ip.wpYQ(this.__wbg_ptr, tt, pt, ht)
+      }
+      IO() {
+        return Ip.y4RV(this.__wbg_ptr) >>> 0
+      }
+      QO() {
+        return Ip.Z73s(this.__wbg_ptr) >>> 0
+      }
+      constructor() {
+        const tt = Ip.MT9g();
+        return this.__wbg_ptr = tt, Ft.register(this, this.__wbg_ptr, this), this
+      }
+      static YO() {
+        const tt = Ip.W7QA();
+        return Ut.__wrap(tt)
+      }
+      BO() {
+        return Ip.C35s(this.__wbg_ptr) >>> 0
+      }
+      DO() {
+        return Ip.LjNS(this.__wbg_ptr) >>> 0
+      }
+      MO(tt, pt, ht, Lt) {
+        const Rt = Ip.a0OD(this.__wbg_ptr, tt, pt, ht, Lt);
+        if (Rt[1]) throw Op(Rt[0])
+      }
+      CO() {
+        return Ip.q8LA(this.__wbg_ptr) >>> 0
+      }
+      jO() {
+        return Ip.mEcp(this.__wbg_ptr) >>> 0
+      }
+      lO(tt, pt, ht, Lt) {
+        Ip.YYVK(this.__wbg_ptr, tt, pt, ht, Lt)
+      }
+      XO(tt) {
+        Ip.nZXZ(this.__wbg_ptr, tt)
+      }
+      dO(tt) {
+        const pt = kp(tt, Ip.PgOQ),
+          ht = Qp;
+        Ip.qE8C(this.__wbg_ptr, pt, ht)
+      }
+      uO(tt, pt, ht, Lt, Rt) {
+        const At = kp(pt, Ip.PgOQ),
+          bt = Qp,
+          Ut = ep(ht, Ip.PgOQ),
+          Gt = Qp,
+          et = mp(Lt, Ip.PgOQ),
+          kt = Qp,
+          mt = Ip.Nz5W(this.__wbg_ptr, tt, At, bt, Ut, Gt, et, kt, Rt);
+        if (mt[1]) throw Op(mt[0])
+      }
+      WO(tt, pt, ht, Lt) {
+        const Rt = kp(tt, Ip.PgOQ),
+          At = Qp,
+          bt = ep(pt, Ip.PgOQ),
+          Ut = Qp,
+          Gt = mp(ht, Ip.PgOQ),
+          et = Qp,
+          kt = kp(Lt, Ip.PgOQ),
+          mt = Qp,
+          Tt = Ip.v5zg(this.__wbg_ptr, Rt, At, bt, Ut, Gt, et, kt, mt);
+        if (Tt[1]) throw Op(Tt[0])
+      }
+      nO(tt) {
+        const pt = kp(tt, Ip.PgOQ),
+          ht = Qp,
+          Lt = Ip.MLA3(this.__wbg_ptr, pt, ht);
+        if (Lt[1]) throw Op(Lt[0])
+      }
+      vO() {
+        return Ip.LQbA(this.__wbg_ptr) >>> 0
+      }
+      ZO(tt) {
+        const pt = Ip.GaOX(this.__wbg_ptr, tt);
+        if (pt[2]) throw Op(pt[1]);
+        return pt[0] >>> 0
+      }
+      steer() {
+        return Ip.ew4l(this.__wbg_ptr) >>> 0
+      }
+      yO() {
+        const tt = Ip.MdPi(this.__wbg_ptr);
+        var pt = xt(tt[0], tt[1]).slice();
+        return Ip.y7pL(tt[0], 8 * tt[1], 8), pt
+      }
+      NO() {
+        return Ip.ikSw(this.__wbg_ptr) >>> 0
+      }
+      wT() {
+        const tt = Ip.t5A3(this.__wbg_ptr);
+        var pt, ht, Lt = (pt = tt[0], ht = tt[1], pt >>>= 0, (null !== Et && 0 !== Et.byteLength || (Et = new Int32Array(Ip.memory.buffer)), Et).subarray(pt / 4, pt / 4 + ht)).slice();
+        return Ip.y7pL(tt[0], 4 * tt[1], 4), Lt
+      }
+    }
+    Symbol.dispose && (Ut.prototype[Symbol.dispose] = Ut.prototype.free);
+    class Gt {
+      __destroy_into_raw() {
+        const tt = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, nt.unregister(this), tt
+      }
+      free() {
+        const tt = this.__destroy_into_raw();
+        Ip.fjPi(tt, 0)
+      }
+      Mm(tt) {
+        const pt = ep(tt, Ip.PgOQ),
+          ht = Qp,
+          Lt = Ip.VkkS(this.__wbg_ptr, pt, ht);
+        if (Lt[1]) throw Op(Lt[0])
+      }
+      wO() {
+        return Ip.fcXg(this.__wbg_ptr) >>> 0
+      }
+      xO() {
+        return Ip.hsdd(this.__wbg_ptr) >>> 0
+      }
+      constructor() {
+        const tt = Ip.Q0LI();
+        return this.__wbg_ptr = tt, nt.register(this, this.__wbg_ptr, this), this
+      }
+      run(tt, pt) {
+        wt(tt, Ut);
+        const ht = Ip.hQuU(this.__wbg_ptr, tt.__wbg_ptr, pt);
+        if (ht[2]) throw Op(ht[1]);
+        return ht[0] >>> 0
+      }
+      HO(tt) {
+        const pt = ep(tt, Ip.PgOQ),
+          ht = Qp;
+        Ip.R0gV(this.__wbg_ptr, pt, ht)
+      }
+      VO(tt) {
+        const pt = ep(tt, Ip.PgOQ),
+          ht = Qp;
+        Ip.mW2j(this.__wbg_ptr, pt, ht)
+      }
+    }
+    Symbol.dispose && (Gt.prototype[Symbol.dispose] = Gt.prototype.free);
+    class et {
+      __destroy_into_raw() {
+        const tt = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, vt.unregister(this), tt
+      }
+      free() {
+        const tt = this.__destroy_into_raw();
+        Ip.BGgV(tt, 0)
+      }
+      zO(tt, pt) {
+        const ht = kp(tt, Ip.PgOQ),
+          Lt = Qp;
+        return Ip.Kcm5(this.__wbg_ptr, ht, Lt, pt) >>> 0
+      }
+      aO(tt, pt, ht) {
+        wt(tt, Ut);
+        const Lt = kp(ht, Ip.PgOQ),
+          Rt = Qp,
+          At = Ip.oK1W(this.__wbg_ptr, tt.__wbg_ptr, pt, Lt, Rt);
+        if (At[2]) throw Op(At[1]);
+        return At[0] >>> 0
+      }
+      cO(tt) {
+        return Ip.Nvbj(this.__wbg_ptr, tt) >>> 0
+      }
+      constructor() {
+        const tt = Ip.jAaG();
+        return this.__wbg_ptr = tt, vt.register(this, this.__wbg_ptr, this), this
+      }
+      scan(tt, pt) {
+        wt(tt, Ut);
+        const ht = Ip.M85d(this.__wbg_ptr, tt.__wbg_ptr, pt);
+        if (ht[2]) throw Op(ht[1]);
+        return ht[0] >>> 0
+      }
+      JO(tt) {
+        const pt = kp(tt, Ip.PgOQ),
+          ht = Qp;
+        Ip.i8Bc(this.__wbg_ptr, pt, ht)
+      }
+      SO() {
+        return Ip.tcdq(this.__wbg_ptr) >>> 0
+      }
+      EO() {
+        return Ip.dPHB(this.__wbg_ptr) >>> 0
+      }
+    }
+    Symbol.dispose && (et.prototype[Symbol.dispose] = et.prototype.free);
+    class kt {
+      __destroy_into_raw() {
+        const tt = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Zt.unregister(this), tt
+      }
+      free() {
+        const tt = this.__destroy_into_raw();
+        Ip.zC30(tt, 0)
+      }
+      hr(tt) {
+        const pt = Ip.l5Vp(this.__wbg_ptr, tt);
+        if (pt[2]) throw Op(pt[1]);
+        return pt[0] >>> 0
+      }
+      compute(tt, pt, ht, Lt) {
+        var Rt = Up(Lt) ? 0 : Tp(Lt, Ip.PgOQ, Ip.hHSO),
+          At = Qp;
+        const bt = Ip.O10V(this.__wbg_ptr, tt, Up(pt) ? Number.MAX_SAFE_INTEGER : pt | 0, ht, Rt, At);
+        if (bt[2]) throw Op(bt[1]);
+        return bt[0] >>> 0
+      }
+      Rr(tt) {
+        const pt = Tp(tt, Ip.PgOQ, Ip.hHSO),
+          ht = Qp;
+        Ip.mJTM(this.__wbg_ptr, pt, ht)
+      }
+      Ar() {
+        return Ip.Vj8a(this.__wbg_ptr)
+      }
+      br(tt) {
+        return Ip.PhT0(this.__wbg_ptr, tt) >>> 0
+      }
+      Ur() {
+        return Ip.ChLc(this.__wbg_ptr) >>> 0
+      }
+      Gr() {
+        return Ip.uUT4(this.__wbg_ptr) >>> 0
+      }
+      er(tt, pt) {
+        const ht = Ip.zyT1(this.__wbg_ptr, tt, pt);
+        if (ht[1]) throw Op(ht[0])
+      }
+      kr() {
+        return Ip.TNvO(this.__wbg_ptr) >>> 0
+      }
+      mr() {
+        return Ip.trf5(this.__wbg_ptr) >>> 0
+      }
+      Tr() {
+        return Ip.diwn(this.__wbg_ptr) >>> 0
+      }
+      Lr(tt, pt, ht) {
+        const Lt = ep(tt, Ip.PgOQ),
+          Rt = Qp,
+          At = ep(pt, Ip.PgOQ),
+          bt = Qp,
+          Ut = Ip.ikv8(this.__wbg_ptr, Lt, Rt, At, bt, ht);
+        if (Ut[1]) throw Op(Ut[0])
+      }
+      rr() {
+        return Ip.yC0Z(this.__wbg_ptr) >>> 0
+      }
+      mesh(tt, pt, ht, Lt, Rt) {
+        const At = Ip.R2u4(this.__wbg_ptr, tt, pt, ht, Lt, Rt);
+        if (At[2]) throw Op(At[1]);
+        return At[0] >>> 0
+      }
+      constructor(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt, et, kt, mt, Tt, Ot, rt, ft, Kt, it, qt, ot, It) {
+        const Qt = Gp(tt, Ip.PgOQ),
+          Yt = Qp,
+          Bt = mp(pt, Ip.PgOQ),
+          Dt = Qp,
+          Mt = ep(ht, Ip.PgOQ),
+          Ct = Qp,
+          jt = kp(Lt, Ip.PgOQ),
+          lt = Qp,
+          Xt = kp(Rt, Ip.PgOQ),
+          st = Qp,
+          dt = ep(At, Ip.PgOQ),
+          Wt = Qp,
+          ut = ep(bt, Ip.PgOQ),
+          Pt = Qp,
+          gt = mp(Ut, Ip.PgOQ),
+          Ft = Qp,
+          nt = mp(Gt, Ip.PgOQ),
+          vt = Qp,
+          yt = kp(et, Ip.PgOQ),
+          Nt = Qp;
+        var wt = Up(kt) ? 0 : Gp(kt, Ip.PgOQ),
+          xt = Qp;
+        const Ht = ep(mt, Ip.PgOQ),
+          Vt = Qp,
+          ct = kp(Tt, Ip.PgOQ),
+          zt = Qp;
+        var Et = Up(Ot) ? 0 : kp(Ot, Ip.PgOQ),
+          St = Qp,
+          Jt = Up(rt) ? 0 : kp(rt, Ip.PgOQ),
+          tp = Qp;
+        const pp = mp(ft, Ip.PgOQ),
+          hp = Qp,
+          Lp = Ip.ffpX(Qt, Yt, Bt, Dt, Mt, Ct, jt, lt, Xt, st, dt, Wt, ut, Pt, gt, Ft, nt, vt, yt, Nt, wt, xt, Ht, Vt, ct, zt, Et, St, Jt, tp, pp, hp, Kt, it, qt, ot, It);
+        if (Lp[2]) throw Op(Lp[1]);
+        return this.__wbg_ptr = Lp[0], Zt.register(this, this.__wbg_ptr, this), this
+      }
+      Or(tt, pt) {
+        const ht = ep(tt, Ip.PgOQ),
+          Lt = Qp,
+          Rt = Ip.Lr1s(this.__wbg_ptr, ht, Lt, pt);
+        if (Rt[3]) throw Op(Rt[2]);
+        var At = Vt(Rt[0], Rt[1]).slice();
+        return Ip.y7pL(Rt[0], 1 * Rt[1], 1), At
+      }
+      Kr(tt) {
+        Ip.L26J(this.__wbg_ptr, Up(tt) ? 16777215 : tt)
+      }
+      ir(tt) {
+        return Ip.TqMM(this.__wbg_ptr, tt) >>> 0
+      }
+      Ir() {
+        return Ip.GlXD(this.__wbg_ptr) >>> 0
+      }
+      qr() {
+        const tt = Ip.R7UD(this.__wbg_ptr);
+        if (tt[2]) throw Op(tt[1]);
+        return 0 !== tt[0]
+      }
+      Qr() {
+        return Ip.NOMg(this.__wbg_ptr) >>> 0
+      }
+      Yr() {
+        return Ip.HoEr(this.__wbg_ptr) >>> 0
+      }
+    }
+    Symbol.dispose && (kt.prototype[Symbol.dispose] = kt.prototype.free);
+    class mt {
+      __destroy_into_raw() {
+        const tt = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, yt.unregister(this), tt
+      }
+      free() {
+        const tt = this.__destroy_into_raw();
+        Ip.DGY9(tt, 0)
+      }
+      compute(tt, pt, ht, Lt) {
+        var Rt = Up(Lt) ? 0 : Tp(Lt, Ip.PgOQ, Ip.hHSO),
+          At = Qp;
+        const bt = Ip.fwQu(this.__wbg_ptr, tt, Up(pt) ? Number.MAX_SAFE_INTEGER : pt | 0, ht, Rt, At);
+        if (bt[2]) throw Op(bt[1]);
+        return bt[0] >>> 0
+      }
+      Rr(tt) {
+        const pt = Tp(tt, Ip.PgOQ, Ip.hHSO),
+          ht = Qp;
+        Ip.jpxo(this.__wbg_ptr, pt, ht)
+      }
+      mr() {
+        return Ip.ZlyJ(this.__wbg_ptr) >>> 0
+      }
+      Tr() {
+        return Ip.bZns(this.__wbg_ptr) >>> 0
+      }
+      Br(tt) {
+        const pt = Ip.Xo0A(this.__wbg_ptr, tt);
+        if (pt[2]) throw Op(pt[1]);
+        return pt[0] >>> 0
+      }
+      constructor(tt, pt, ht, Lt, Rt, At) {
+        const bt = Gp(tt, Ip.PgOQ),
+          Ut = Qp,
+          Gt = mp(pt, Ip.PgOQ),
+          et = Qp,
+          kt = ep(ht, Ip.PgOQ),
+          mt = Qp,
+          Tt = kp(Lt, Ip.PgOQ),
+          Ot = Qp,
+          rt = Ip.HRhI(bt, Ut, Gt, et, kt, mt, Tt, Ot, Rt, At);
+        if (rt[2]) throw Op(rt[1]);
+        return this.__wbg_ptr = rt[0], yt.register(this, this.__wbg_ptr, this), this
+      }
+      Ir() {
+        return Ip.mqrQ(this.__wbg_ptr) >>> 0
+      }
+      qr() {
+        const tt = Ip.PE4P(this.__wbg_ptr);
+        if (tt[2]) throw Op(tt[1]);
+        return 0 !== tt[0]
+      }
+      Qr() {
+        return Ip.U7Kz(this.__wbg_ptr) >>> 0
+      }
+    }
+
+    function Tt() {
+      const tt = Ip.zRyR();
+      var pt = Ht(tt[0], tt[1]).slice();
+      return Ip.y7pL(tt[0], 4 * tt[1], 4), pt
+    }
+
+    function Ot(tt, pt) {
+      let ht, Lt;
+      try {
+        const Rt = Gp(tt, Ip.PgOQ),
+          At = Qp,
+          bt = Tp(pt, Ip.PgOQ, Ip.hHSO),
+          Ut = Qp,
+          Gt = Ip.ihW5(Rt, At, bt, Ut);
+        return ht = Gt[0], Lt = Gt[1], St(Gt[0], Gt[1])
+      } finally {
+        Ip.y7pL(ht, Lt, 1)
+      }
+    }
+
+    function rt() {
+      const tt = Ip.m2hV();
+      var pt = Ht(tt[0], tt[1]).slice();
+      return Ip.y7pL(tt[0], 4 * tt[1], 4), pt
+    }
+
+    function ft(tt) {
+      return 0 !== Ip.QcyN(tt)
+    }
+
+    function Kt(tt, pt) {
+      const ht = Tp(tt, Ip.PgOQ, Ip.hHSO),
+        Lt = Qp,
+        Rt = Ip.FVmG(ht, Lt, pt);
+      if (Rt[1]) throw Op(Rt[0])
+    }
+
+    function it() {
+      Ip.JrCG()
+    }
+
+    function qt() {
+      return Ip.JdEM() >>> 0
+    }
+
+    function ot(tt) {
+      return 0 !== Ip.Ahrv(tt)
+    }
+
+    function It(tt) {
+      return 0 !== Ip.BE8v(tt)
+    }
+
+    function Qt(tt) {
+      Ip.rQvs(tt)
+    }
+
+    function Yt() {
+      return Ip.oHlO() >>> 0
+    }
+
+    function Bt() {
+      return Ip.aTgO() >>> 0
+    }
+
+    function Dt() {
+      return 0 !== Ip.mXzr()
+    }
+
+    function Mt() {
+      const tt = Ip.LI1T();
+      var pt = Ht(tt[0], tt[1]).slice();
+      return Ip.y7pL(tt[0], 4 * tt[1], 4), pt
+    }
+
+    function Ct() {
+      const tt = Ip.Rpzs();
+      var pt = Ht(tt[0], tt[1]).slice();
+      return Ip.y7pL(tt[0], 4 * tt[1], 4), pt
+    }
+
+    function jt() {
+      const tt = Ip.LQ33();
+      var pt = Ht(tt[0], tt[1]).slice();
+      return Ip.y7pL(tt[0], 4 * tt[1], 4), pt
+    }
+
+    function lt() {
+      return Ip.MDMh() >>> 0
+    }
+
+    function Xt() {
+      Ip.vQ1R()
+    }
+
+    function st() {
+      let tt, pt;
+      try {
+        const ht = Ip.fzH9();
+        return tt = ht[0], pt = ht[1], St(ht[0], ht[1])
+      } finally {
+        Ip.y7pL(tt, pt, 1)
+      }
+    }
+
+    function dt(tt) {
+      Ip.zjhA(Nt(tt))
+    }
+
+    function Wt() {
+      return {
+        __proto__: null,
+        OOG2: {
+          __proto__: null,
+          fPuz: function(tt, pt) {
+            return Nt(Error(St(tt, pt)))
+          },
+          xeu2: function(tt, pt) {
+            throw new Error(St(tt, pt))
+          },
+          ZpQA: function(tt) {
+            Rp(tt).call()
+          },
+          aow8: function(tt, pt) {
+            console.error(St(tt, pt))
+          },
+          uW1F: function() {
+            return performance.now()
+          },
+          xWB6: function(tt) {
+            Op(tt)
+          }
+        }
+      }
+    }
+    Symbol.dispose && (mt.prototype[Symbol.dispose] = mt.prototype.free);
+    const ut = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((tt => Ip.UEno(tt, 1))),
+      Pt = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((tt => Ip.QJ1z(tt, 1))),
+      gt = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((tt => Ip.tlbR(tt, 1))),
+      Ft = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((tt => Ip.RSPN(tt, 1))),
+      nt = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((tt => Ip.fjPi(tt, 1))),
+      vt = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((tt => Ip.BGgV(tt, 1))),
+      Zt = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((tt => Ip.zC30(tt, 1))),
+      yt = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((tt => Ip.DGY9(tt, 1)));
+
+    function Nt(tt) {
+      bp === Ap.length && Ap.push(Ap.length + 1);
+      const pt = bp;
+      return bp = Ap[pt], Ap[pt] = tt, pt
+    }
+
+    function wt(tt, pt) {
+      if (!(tt instanceof pt)) throw new Error(`expected instance of ${pt.name}`)
+    }
+
+    function xt(tt, pt) {
+      return tt >>>= 0, zt().subarray(tt / 8, tt / 8 + pt)
+    }
+
+    function Ht(tt, pt) {
+      return tt >>>= 0, pp().subarray(tt / 4, tt / 4 + pt)
+    }
+
+    function Vt(tt, pt) {
+      return tt >>>= 0, Lp().subarray(tt / 1, tt / 1 + pt)
+    }
+    let ct = null;
+
+    function zt() {
+      return null !== ct && 0 !== ct.byteLength || (ct = new Float64Array(Ip.memory.buffer)), ct
+    }
+    let Et = null;
+
+    function St(tt, pt) {
+      return function(tt, pt) {
+        Kp += pt, Kp >= fp && (rp = new TextDecoder("utf-8", {
+          ignoreBOM: !0,
+          fatal: !0
+        }), rp.decode(), Kp = pt);
+        return rp.decode(Lp().subarray(tt, tt + pt))
+      }(tt >>> 0, pt)
+    }
+    let Jt = null;
+    let tp = null;
+
+    function pp() {
+      return null !== tp && 0 !== tp.byteLength || (tp = new Uint32Array(Ip.memory.buffer)), tp
+    }
+    let hp = null;
+
+    function Lp() {
+      return null !== hp && 0 !== hp.byteLength || (hp = new Uint8Array(Ip.memory.buffer)), hp
+    }
+
+    function Rp(tt) {
+      return Ap[tt]
+    }
+    let Ap = new Array(1024).fill(void 0);
+    Ap.push(void 0, null, !0, !1);
+    let bp = Ap.length;
+
+    function Up(tt) {
+      return void 0 === tt || null === tt
+    }
+
+    function Gp(tt, pt) {
+      const ht = pt(2 * tt.length, 2) >>> 0;
+      return (null !== Jt && 0 !== Jt.byteLength || (Jt = new Uint16Array(Ip.memory.buffer)), Jt).set(tt, ht / 2), Qp = tt.length, ht
+    }
+
+    function ep(tt, pt) {
+      const ht = pt(4 * tt.length, 4) >>> 0;
+      return pp().set(tt, ht / 4), Qp = tt.length, ht
+    }
+
+    function kp(tt, pt) {
+      const ht = pt(1 * tt.length, 1) >>> 0;
+      return Lp().set(tt, ht / 1), Qp = tt.length, ht
+    }
+
+    function mp(tt, pt) {
+      const ht = pt(8 * tt.length, 8) >>> 0;
+      return zt().set(tt, ht / 8), Qp = tt.length, ht
+    }
+
+    function Tp(tt, pt, ht) {
+      if (void 0 === ht) {
+        const ht = ip.encode(tt),
+          Lt = pt(ht.length, 1) >>> 0;
+        return Lp().subarray(Lt, Lt + ht.length).set(ht), Qp = ht.length, Lt
+      }
+      let Lt = tt.length,
+        Rt = pt(Lt, 1) >>> 0;
+      const At = Lp();
+      let bt = 0;
+      for (; bt < Lt; bt++) {
+        const pt = tt.charCodeAt(bt);
+        if (pt > 127) break;
+        At[Rt + bt] = pt
+      }
+      if (bt !== Lt) {
+        0 !== bt && (tt = tt.slice(bt)), Rt = ht(Rt, Lt, Lt = bt + 3 * tt.length, 1) >>> 0;
+        const pt = Lp().subarray(Rt + bt, Rt + Lt);
+        bt += ip.encodeInto(tt, pt).written, Rt = ht(Rt, Lt, bt, 1) >>> 0
+      }
+      return Qp = bt, Rt
+    }
+
+    function Op(tt) {
+      const pt = Rp(tt);
+      return function(tt) {
+        tt < 1028 || (Ap[tt] = bp, bp = tt)
+      }(tt), pt
+    }
+    let rp = new TextDecoder("utf-8", {
+      ignoreBOM: !0,
+      fatal: !0
+    });
+    rp.decode();
+    const fp = 2146435072;
+    let Kp = 0;
+    const ip = new TextEncoder;
+    "encodeInto" in ip || (ip.encodeInto = function(tt, pt) {
+      const ht = ip.encode(tt);
+      return pt.set(ht), {
+        read: tt.length,
+        written: ht.length
+      }
+    });
+    let qp, op, Ip, Qp = 0;
+
+    function Yp(tt, pt) {
+      return op = tt, Ip = tt.exports, qp = pt, ct = null, Et = null, Jt = null, tp = null, hp = null, Ip.Bfxe(), Ip
+    }
+
+    function Bp(tt) {
+      if (void 0 !== Ip) return Ip;
+      void 0 !== tt && (Object.getPrototypeOf(tt) === Object.prototype ? ({
+        module: tt
+      } = tt) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const pt = Wt();
+      tt instanceof WebAssembly.Module || (tt = new WebAssembly.Module(tt));
+      return Yp(new WebAssembly.Instance(tt, pt), tt)
+    }
+    async function Dp(tt) {
+      if (void 0 !== Ip) return Ip;
+      void 0 !== tt && (Object.getPrototypeOf(tt) === Object.prototype ? ({
+        module_or_path: tt
+      } = tt) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const pt = Wt();
+      ("string" === typeof tt || "function" === typeof Request && tt instanceof Request || "function" === typeof URL && tt instanceof URL) && (tt = fetch(tt));
+      const {
+        instance: ht,
+        module: Lt
+      } = await async function(tt, pt) {
+        if ("function" === typeof Response && tt instanceof Response) {
+          if (!tt.ok) throw new Error(`failed to fetch Wasm: ${tt.status} ${tt.statusText} fetching '${tt.url}'`);
+          if ("function" === typeof WebAssembly.instantiateStreaming) try {
+            return await WebAssembly.instantiateStreaming(tt, pt)
+          } catch (ht) {
+            if (! function(tt) {
+                switch (tt) {
+                  case "basic":
+                  case "cors":
+                  case "default":
+                    return !0
+                }
+                return !1
+              }(tt.type) || "application/wasm" === tt.headers.get("Content-Type")) throw ht;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", ht)
+          }
+          const Lt = await tt.arrayBuffer();
+          return await WebAssembly.instantiate(Lt, pt)
+        } {
+          const ht = await WebAssembly.instantiate(tt, pt);
+          return ht instanceof WebAssembly.Instance ? {
+            instance: ht,
+            module: tt
+          } : ht
+        }
+      }(await tt, pt);
+      return Yp(ht, Lt)
+    }
+  },
+  39708: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => bt,
+      f: () => Ut,
+      h: () => Gt
+    });
+    var Lt = ht(39712),
+      Rt = ht(3042),
+      At = ht(39718);
+    const bt = {
+      name: Rt.d,
+      url: () => new ht.U(ht(39739)),
+      init: Lt.default,
+      bindings: Lt
+    };
+
+    function Ut() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt,
+        pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bt,
+        ht = arguments.length > 2 ? arguments[2] : void 0;
+      return (0, At.n)(tt, pt, ht)
+    }
+
+    function Gt(tt) {
+      return (0, Rt.I)((() => tt), Lt, bt)
+    }
+  },
+  39690: (tt, pt, ht) => {
+    function Lt(tt, pt) {
+      return new Error(`${tt}: ${pt instanceof Error?`${pt.name}: ${pt.message}`:String(pt)}`, {
+        cause: pt
+      })
+    }
+    ht.d(pt, {
+      c: () => Lt
+    })
+  },
+  39680: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Ut,
+      e: () => et
+    });
+    var Lt = ht(3050),
+      Rt = ht(39684),
+      At = ht(8997),
+      bt = ht(39690);
+
+    function Ut() {
+      return new URL(new ht.U(ht(39699)).href, globalThis.location?.href).href
+    }
+    let Gt = null;
+
+    function et() {
+      return Gt ??= (async () => (0, Rt.b)((() => (0, Lt.H)(new URL(Ut()), (0, At.c)("bloxd_wasm_textures", "optional")))))().catch((tt => {
+        throw (0, bt.c)((0, Lt.L)(tt), tt)
+      })), Gt
+    }
+  },
+  39662: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Lt,
+      h: () => At,
+      l: () => Gt,
+      o: () => bt,
+      q: () => Rt
+    });
+    const Lt = /^alloc_failed (\d+) bytes$/;
+
+    function Rt(tt, pt) {
+      return At(tt, pt) ? `trap=alloc_failed ${pt} bytes` : `trap=${tt}`
+    }
+
+    function At(tt, pt) {
+      return "unreachable" === tt && pt > 0
+    }
+
+    function bt(tt, pt, ht) {
+      const Lt = function(tt) {
+        return tt instanceof WebAssembly.RuntimeError ? /unreachable/i.test(tt.message) ? "unreachable" : /out of bounds/i.test(tt.message) ? "out_of_bounds" : "runtime_error" : (tt instanceof RangeError || tt instanceof Error && "InternalError" === tt.name) && /call stack|recursion/i.test(tt.message) ? "stack_overflow" : "js_error"
+      }(tt);
+      if ("unreachable" !== Lt) return {
+        kind: Lt,
+        panic: null,
+        refusedBytes: 0
+      };
+      const Rt = pt(),
+        At = ht();
+      return {
+        kind: Lt,
+        panic: At > 0 ? null : Rt,
+        refusedBytes: At
+      }
+    }
+    const Ut = 300;
+
+    function Gt(tt) {
+      return tt.replace(/\s*\n\s*/g, " / ").slice(0, Ut)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

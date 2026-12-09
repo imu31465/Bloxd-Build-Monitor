@@ -1,87 +1,87 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  41918: (ee, Qe, je) => {
-    je.d(Qe, {
-      A: () => ae,
-      c: () => ie,
-      g: () => le,
-      h: () => oe,
-      l: () => Me,
-      o: () => Re,
-      q: () => ne,
-      t: () => Ye,
-      w: () => re
+  42263: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Tt,
+      d: () => Lt,
+      e: () => kt,
+      g: () => Rt,
+      h: () => bt,
+      i: () => Ut,
+      j: () => Gt,
+      n: () => et,
+      p: () => At
     });
-    const le = 1.001,
-      Me = .501,
-      ae = .025,
-      Re = .75,
-      ne = .375,
-      Ye = 1 - (1 - Re) / (1 - ne);
+    const Lt = 1.001,
+      Rt = .501,
+      At = .025,
+      bt = .75,
+      Ut = .375,
+      Gt = 1 - (1 - bt) / (1 - Ut);
 
-    function re(ee) {
-      return ee * (1 - ne) / (1 - ne * ee)
+    function et(tt) {
+      return tt * (1 - Ut) / (1 - Ut * tt)
     }
-    const oe = .08,
-      Ke = 4;
+    const kt = .08,
+      mt = 4;
 
-    function ie() {
-      const ee = Me,
-        Qe = ae,
-        je = ee - Qe / 2,
-        le = (2 * ee - 2 * Qe) / (2 * Ke - 1),
-        Re = [];
-      for (const Me of [-je, je])
-        for (const ae of [-je, je])
-          for (let je = 0; je < Ke; je++) {
-            const ne = -ee + Qe + le * (2 * je + .5);
-            Re.push([le, Qe, Qe, ne, Me, ae]), Re.push([Qe, le, Qe, Me, ne, ae]), Re.push([Qe, Qe, le, Me, ae, ne])
+    function Tt() {
+      const tt = Rt,
+        pt = At,
+        ht = tt - pt / 2,
+        Lt = (2 * tt - 2 * pt) / (2 * mt - 1),
+        bt = [];
+      for (const Rt of [-ht, ht])
+        for (const At of [-ht, ht])
+          for (let ht = 0; ht < mt; ht++) {
+            const Ut = -tt + pt + Lt * (2 * ht + .5);
+            bt.push([Lt, pt, pt, Ut, Rt, At]), bt.push([pt, Lt, pt, Rt, Ut, At]), bt.push([pt, pt, Lt, Rt, At, Ut])
           }
-      for (const Me of [-je, je])
-        for (const ee of [-je, je])
-          for (const le of [-je, je]) Re.push([Qe, Qe, Qe, Me, ee, le]);
-      return Re
+      for (const Rt of [-ht, ht])
+        for (const tt of [-ht, ht])
+          for (const Lt of [-ht, ht]) bt.push([pt, pt, pt, Rt, tt, Lt]);
+      return bt
     }
   },
-  43186: (ee, Qe, je) => {
-    function le(ee) {
-      return void 0 === ee ? void 0 : [ee[0], ee[1], ee[2]]
+  43523: (tt, pt, ht) => {
+    function Lt(tt) {
+      return void 0 === tt ? void 0 : [tt[0], tt[1], tt[2]]
     }
 
-    function Me(ee) {
-      const Qe = ee.particles;
+    function Rt(tt) {
+      const pt = tt.particles;
       return {
         opts: {
-          texture: Qe.texture,
-          capacity: Qe.capacity,
-          minLifeTime: Qe.minLifeTime,
-          maxLifeTime: Qe.maxLifeTime,
-          minSize: Qe.minSize,
-          maxSize: Qe.maxSize,
-          minEmitPower: Qe.minEmitPower,
-          maxEmitPower: Qe.maxEmitPower,
-          emitRate: Qe.emitRate,
-          gravity: le(Qe.gravity),
-          dir1: le(Qe.dir1),
-          dir2: le(Qe.dir2),
-          colorGradients: Qe.colorGradients,
-          blendMode: Qe.blendMode
+          texture: pt.texture,
+          capacity: pt.capacity,
+          minLifeTime: pt.minLifeTime,
+          maxLifeTime: pt.maxLifeTime,
+          minSize: pt.minSize,
+          maxSize: pt.maxSize,
+          minEmitPower: pt.minEmitPower,
+          maxEmitPower: pt.maxEmitPower,
+          emitRate: pt.emitRate,
+          gravity: Lt(pt.gravity),
+          dir1: Lt(pt.dir1),
+          dir2: Lt(pt.dir2),
+          colorGradients: pt.colorGradients,
+          blendMode: pt.blendMode
         },
-        half: [Qe.width / 2, Qe.height / 2, Qe.depth / 2]
+        half: [pt.width / 2, pt.height / 2, pt.depth / 2]
       }
     }
-    je.d(Qe, {
-      d: () => Me
+    ht.d(pt, {
+      c: () => Rt
     })
   },
-  43179: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Me,
-      i: () => le
+  43514: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Rt,
+      g: () => Lt
     });
-    const le = 130,
-      Me = {
+    const Lt = 130,
+      Rt = {
         hat: {
           hat_0_0: 141,
           hat_0_1: 141,
@@ -236,440 +236,440 @@ export const modules = {
         }
       }
   },
-  41135: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ae,
-      g: () => re,
-      h: () => Ye,
-      k: () => Re
+  41419: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At,
+      d: () => et,
+      h: () => Gt,
+      j: () => bt
     });
-    var le = je(151);
-    const Me = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
-      ae = "PetRoot";
-    let Re = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      ne = Me;
+    var Lt = ht(131);
+    const Rt = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
+      At = "PetRoot";
+    let bt = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      Ut = Rt;
     new Map, new Map, new Map;
 
-    function Ye(ee) {
-      var Qe;
-      return null !== (Qe = (0, le.c)(Re, ee)) && void 0 !== Qe ? Qe : null
+    function Gt(tt) {
+      var pt;
+      return null !== (pt = (0, Lt.b)(bt, tt)) && void 0 !== pt ? pt : null
     }
 
-    function re(ee) {
-      var Qe;
-      return null !== (Qe = (0, le.c)(ne, ee)) && void 0 !== Qe ? Qe : null
+    function et(tt) {
+      var pt;
+      return null !== (pt = (0, Lt.b)(Ut, tt)) && void 0 !== pt ? pt : null
     }
   },
-  43174: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ne,
-      f: () => re,
-      i: () => Ye,
-      k: () => Ke
+  43507: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Ut,
+      f: () => et,
+      i: () => Gt,
+      m: () => mt
     });
-    var le = je(151),
-      Me = je(2913),
-      ae = je(43179);
-    const Re = ["hat", "head"];
-    class ne {
+    var Lt = ht(131),
+      Rt = ht(2945),
+      At = ht(43514);
+    const bt = ["hat", "head"];
+    class Ut {
       constructor() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = ee, this.pose = {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = tt, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.TN = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.sK = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(ee) {
-        var Qe;
+      step(tt) {
+        var pt;
         const {
-          feet: je,
-          heading: le,
-          tuning: Me
-        } = ee, ae = Math.min(Math.max(ee.dt, 0), .1), {
-          pose: Re,
-          TN: ne,
-          target: re
+          feet: ht,
+          heading: Lt,
+          tuning: Rt
+        } = tt, At = Math.min(Math.max(tt.dt, 0), .1), {
+          pose: bt,
+          sK: Ut,
+          target: et
         } = this;
-        if (this.started && ae > 0) {
-          const ee = Math.hypot(je[0] - this.lastFeet[0], je[1] - this.lastFeet[1], je[2] - this.lastFeet[2]);
-          this.speed += (ee / ae - this.speed) * Math.min(ae / .15, 1)
+        if (this.started && At > 0) {
+          const tt = Math.hypot(ht[0] - this.lastFeet[0], ht[1] - this.lastFeet[1], ht[2] - this.lastFeet[2]);
+          this.speed += (tt / At - this.speed) * Math.min(At / .15, 1)
         }
-        this.lastFeet[0] = je[0], this.lastFeet[1] = je[1], this.lastFeet[2] = je[2];
-        const oe = this.speed > .3;
-        this.stillS = oe ? 0 : this.stillS + ae;
-        const ie = this.stillS >= .6 && !this.tricking(Me) ? "perched" : "flying";
-        "flying" === ie && "perched" === Re.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += ae, this.stepTrick(Me, "flying" === ie && oe && this.sinceTakeOffS >= .4, ae), Re.mode = ie, Re.moving = oe;
-        const Ae = Math.sin(le),
-          we = Math.cos(le);
-        "perched" === ie ? (Ke(re, je, Me.perchOffset, Ae, we), re[1] += ee.headTopY - je[1]) : (Ke(re, je, Me.followOffset, Ae, we), re[1] += Ye(Me, ee.timeS));
+        this.lastFeet[0] = ht[0], this.lastFeet[1] = ht[1], this.lastFeet[2] = ht[2];
+        const kt = this.speed > .3;
+        this.stillS = kt ? 0 : this.stillS + At;
+        const Tt = this.stillS >= .6 && !this.tricking(Rt) ? "perched" : "flying";
+        "flying" === Tt && "perched" === bt.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += At, this.stepTrick(Rt, "flying" === Tt && kt && this.sinceTakeOffS >= .4, At), bt.mode = Tt, bt.moving = kt;
+        const Ot = Math.sin(Lt),
+          rt = Math.cos(Lt);
+        "perched" === Tt ? (mt(et, ht, Rt.perchOffset, Ot, rt), et[1] += tt.headTopY - ht[1]) : (mt(et, ht, Rt.followOffset, Ot, rt), et[1] += Gt(Rt, tt.timeS));
         const {
-          pos: fe
-        } = Re, Ne = Math.hypot(re[0] - fe[0], re[1] - fe[1], re[2] - fe[2]);
-        if (!this.started || Ne > 8 || "perched" === ie && (this.perchLocked || Ne < .05)) this.perchLocked = this.started && "perched" === ie, fe[0] = re[0], fe[1] = re[1], fe[2] = re[2], ne[0] = ne[1] = ne[2] = 0;
+          pos: ft
+        } = bt, Kt = Math.hypot(et[0] - ft[0], et[1] - ft[1], et[2] - ft[2]);
+        if (!this.started || Kt > 8 || "perched" === Tt && (this.perchLocked || Kt < .05)) this.perchLocked = this.started && "perched" === Tt, ft[0] = et[0], ft[1] = et[1], ft[2] = et[2], Ut[0] = Ut[1] = Ut[2] = 0;
         else {
-          const ee = Me.followStiffness;
-          for (let Qe = 0; Qe < 3; Qe++) ne[Qe] += (ee * ee * (re[Qe] - fe[Qe]) - 2 * ee * ne[Qe]) * ae, fe[Qe] += ne[Qe] * ae
+          const tt = Rt.followStiffness;
+          for (let pt = 0; pt < 3; pt++) Ut[pt] += (tt * tt * (et[pt] - ft[pt]) - 2 * tt * Ut[pt]) * At, ft[pt] += Ut[pt] * At
         }
-        const Pe = le + Me.yawOffset;
-        var me;
-        return this.started ? Re.yaw += ((me = Pe - Re.yaw) - 2 * Math.PI * Math.round(me / (2 * Math.PI))) * Math.min(8 * ae, 1) : Re.yaw = Pe, this.started = !0, Re.seated = "perched" === ie && this.perchLocked, Re.clip = null === (Qe = Me.clips) || void 0 === Qe ? void 0 : Qe[this.Se(ie, Me)], Re
+        const it = Lt + Rt.yawOffset;
+        var qt;
+        return this.started ? bt.yaw += ((qt = it - bt.yaw) - 2 * Math.PI * Math.round(qt / (2 * Math.PI))) * Math.min(8 * At, 1) : bt.yaw = it, this.started = !0, bt.seated = "perched" === Tt && this.perchLocked, bt.clip = null === (pt = Rt.clips) || void 0 === pt ? void 0 : pt[this.zh(Tt, Rt)], bt
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(ee) {
-        return void 0 !== ee.trick && this.trickS < ee.trick.lengthS
+      tricking(tt) {
+        return void 0 !== tt.trick && this.trickS < tt.trick.lengthS
       }
-      stepTrick(ee, Qe, je) {
-        var le;
-        this.trickS += je;
+      stepTrick(tt, pt, ht) {
+        var Lt;
+        this.trickS += ht;
         const {
-          trick: Me
-        } = ee;
-        Me && void 0 !== (null === (le = ee.clips) || void 0 === le ? void 0 : le.trick) && Qe && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Me)), this.untilTrickS -= je, this.untilTrickS <= 0 && !this.tricking(ee) && (this.trickS = 0, this.untilTrickS = this.trickGap(Me)))
+          trick: Rt
+        } = tt;
+        Rt && void 0 !== (null === (Lt = tt.clips) || void 0 === Lt ? void 0 : Lt.trick) && pt && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Rt)), this.untilTrickS -= ht, this.untilTrickS <= 0 && !this.tricking(tt) && (this.trickS = 0, this.untilTrickS = this.trickGap(Rt)))
       }
-      trickGap(ee) {
+      trickGap(tt) {
         let {
-          minGapS: Qe,
-          maxGapS: je
-        } = ee;
-        return Qe + (je - Qe) * this.random()
+          minGapS: pt,
+          maxGapS: ht
+        } = tt;
+        return pt + (ht - pt) * this.random()
       }
-      Se(ee, Qe) {
-        return "perched" === ee ? this.perchLocked ? "perch" : "land" : this.tricking(Qe) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      zh(tt, pt) {
+        return "perched" === tt ? this.perchLocked ? "perch" : "land" : this.tricking(pt) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function Ye(ee, Qe) {
-      return ee.bobAmplitude * Math.sin(2 * Math.PI * ee.bobHz * Qe)
+    function Gt(tt, pt) {
+      return tt.bobAmplitude * Math.sin(2 * Math.PI * tt.bobHz * pt)
     }
 
-    function re(ee, Qe) {
-      let je = ae.i;
-      for (const ne of Re) {
-        const Re = ee[ne];
-        if (void 0 === Re) continue;
-        const Ye = (0, le.c)(ae.e[ne], Re);
-        void 0 !== Ye && Ye > je && !oe((0, le.c)(Me.g[ne], Re), Qe) && (je = Ye)
+    function et(tt, pt) {
+      let ht = At.g;
+      for (const Ut of bt) {
+        const bt = tt[Ut];
+        if (void 0 === bt) continue;
+        const Gt = (0, Lt.b)(At.c[Ut], bt);
+        void 0 !== Gt && Gt > ht && !kt((0, Lt.b)(Rt.d[Ut], bt), pt) && (ht = Gt)
       }
-      return (je - ae.i) / 64
+      return (ht - At.g) / 64
     }
 
-    function oe(ee, Qe) {
-      var je;
-      const le = null !== (je = null === ee || void 0 === ee ? void 0 : ee.attachments) && void 0 !== je ? je : [];
-      return le.length > 0 && le.every((ee => {
-        var je, le;
-        return null !== (je = null === (le = ee.hideOnArmourPartsEquip) || void 0 === le ? void 0 : le.some(Qe)) && void 0 !== je && je
+    function kt(tt, pt) {
+      var ht;
+      const Lt = null !== (ht = null === tt || void 0 === tt ? void 0 : tt.attachments) && void 0 !== ht ? ht : [];
+      return Lt.length > 0 && Lt.every((tt => {
+        var ht, Lt;
+        return null !== (ht = null === (Lt = tt.hideOnArmourPartsEquip) || void 0 === Lt ? void 0 : Lt.some(pt)) && void 0 !== ht && ht
       }))
     }
 
-    function Ke(ee, Qe, je, le, Me) {
-      const [ae, Re, ne] = je;
-      ee[0] = Qe[0] + ae * Me + ne * le, ee[1] = Qe[1] + Re, ee[2] = Qe[2] - ae * le + ne * Me
+    function mt(tt, pt, ht, Lt, Rt) {
+      const [At, bt, Ut] = ht;
+      tt[0] = pt[0] + At * Rt + Ut * Lt, tt[1] = pt[1] + bt, tt[2] = pt[2] - At * Lt + Ut * Rt
     }
   },
-  6892: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => qe,
-      c: () => Ue
+  7193: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => ut,
+      e: () => Wt
     });
-    var le = je(6896),
-      Me = je(439);
-    const ae = 120,
-      Re = 260,
-      ne = 1.15,
-      Ye = 1.2,
-      re = 2,
-      oe = 1.08,
-      Ke = .8,
-      ie = .95,
-      Ae = 8,
-      we = "[\"')\\]\u300d\u300f\uff09]*",
-      fe = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${we}$`),
-      Ne = new RegExp(`[?\uff1f]${we}$`),
-      Pe = new RegExp(`[!\uff01]${we}$`),
-      me = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      pe = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      ce = new RegExp(`[${pe}]`),
-      ve = new RegExp(`[${pe}]|[^${pe}]+`, "g"),
-      Se = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var Lt = ht(7195),
+      Rt = ht(424);
+    const At = 120,
+      bt = 260,
+      Ut = 1.15,
+      Gt = 1.2,
+      et = 2,
+      kt = 1.08,
+      mt = .8,
+      Tt = .95,
+      Ot = 8,
+      rt = "[\"')\\]\u300d\u300f\uff09]*",
+      ft = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${rt}$`),
+      Kt = new RegExp(`[?\uff1f]${rt}$`),
+      it = new RegExp(`[!\uff01]${rt}$`),
+      qt = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      ot = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      It = new RegExp(`[${ot}]`),
+      Qt = new RegExp(`[${ot}]|[^${ot}]+`, "g"),
+      Yt = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function he(ee) {
-      let Qe = 2166136261;
-      for (let je = 0; je < ee.length; je++) Qe ^= ee.charCodeAt(je), Qe = Math.imul(Qe, 16777619);
-      return (Qe >>> 0) / 4294967295 * 2 - 1
+    function Bt(tt) {
+      let pt = 2166136261;
+      for (let ht = 0; ht < tt.length; ht++) pt ^= tt.charCodeAt(ht), pt = Math.imul(pt, 16777619);
+      return (pt >>> 0) / 4294967295 * 2 - 1
     }
 
-    function Ge(ee) {
-      var Qe;
-      if (ce.test(ee)) return 1;
-      const je = ee.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        le = je.replace(/[^0-9]/g, "");
-      if (le.length > 0 && !/\p{L}/u.test(je)) return Math.min(le.length, 4);
-      const Me = null !== (Qe = je.match(Se)) && void 0 !== Qe ? Qe : [];
-      if (0 === Me.length) {
-        var ae, Re;
-        const ee = null !== (ae = null === (Re = je.match(/\p{L}/gu)) || void 0 === Re ? void 0 : Re.length) && void 0 !== ae ? ae : 0;
-        return 0 === ee ? 0 : Math.min(Math.max(1, Math.round(ee / 2.5)), Ae)
+    function Dt(tt) {
+      var pt;
+      if (It.test(tt)) return 1;
+      const ht = tt.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        Lt = ht.replace(/[^0-9]/g, "");
+      if (Lt.length > 0 && !/\p{L}/u.test(ht)) return Math.min(Lt.length, 4);
+      const Rt = null !== (pt = ht.match(Yt)) && void 0 !== pt ? pt : [];
+      if (0 === Rt.length) {
+        var At, bt;
+        const tt = null !== (At = null === (bt = ht.match(/\p{L}/gu)) || void 0 === bt ? void 0 : bt.length) && void 0 !== At ? At : 0;
+        return 0 === tt ? 0 : Math.min(Math.max(1, Math.round(tt / 2.5)), Ot)
       }
-      const ne = je.replace(/[^\p{L}]/gu, ""),
-        Ye = Me.length > 1 && "e" === Me.at(-1) && ne.endsWith("e") && !ne.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(ee.replace(/[^\p{L}]/gu, ""));
-      return Math.min(Me.length - (Ye ? 1 : 0), Ae)
+      const Ut = ht.replace(/[^\p{L}]/gu, ""),
+        Gt = Rt.length > 1 && "e" === Rt.at(-1) && Ut.endsWith("e") && !Ut.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(tt.replace(/[^\p{L}]/gu, ""));
+      return Math.min(Rt.length - (Gt ? 1 : 0), Ot)
     }
 
-    function Fe(ee) {
-      return ee.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function Mt(tt) {
+      return tt.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function ge(ee) {
-      const Qe = ee.replace(/[^\p{L}]/gu, "");
-      return Qe.length >= 2 && Qe === Qe.toUpperCase() && Qe !== Qe.toLowerCase()
+    function Ct(tt) {
+      const pt = tt.replace(/[^\p{L}]/gu, "");
+      return pt.length >= 2 && pt === pt.toUpperCase() && pt !== pt.toLowerCase()
     }
 
-    function te(ee, Qe) {
-      var je;
-      const Ae = Qe && (0, le.k)(Qe),
-        we = null !== (je = null === Ae || void 0 === Ae ? void 0 : Ae.syllableMs) && void 0 !== je ? je : le.e,
-        pe = function(ee) {
-          const Qe = [];
-          for (const le of (0, Me.ec)(ee))
-            if ("string" === typeof le)
-              for (const ee of le.split(/(\s+)/)) {
-                if ("" === ee) continue;
-                if (/^\s+$/.test(ee)) {
-                  Qe.push({
+    function jt(tt, pt) {
+      var ht;
+      const Ot = pt && (0, Lt.l)(pt),
+        rt = null !== (ht = null === Ot || void 0 === Ot ? void 0 : Ot.syllableMs) && void 0 !== ht ? ht : Lt.d,
+        ot = function(tt) {
+          const pt = [];
+          for (const Lt of (0, Rt.mc)(tt))
+            if ("string" === typeof Lt)
+              for (const tt of Lt.split(/(\s+)/)) {
+                if ("" === tt) continue;
+                if (/^\s+$/.test(tt)) {
+                  pt.push({
                     kind: "space",
-                    text: ee
+                    text: tt
                   });
                   continue
                 }
-                if (!ce.test(ee)) {
-                  Qe.push({
+                if (!It.test(tt)) {
+                  pt.push({
                     kind: "word",
-                    text: ee,
+                    text: tt,
                     delayMs: 0
                   });
                   continue
                 }
-                let le = !0;
-                for (const Me of null !== (je = ee.match(ve)) && void 0 !== je ? je : []) {
-                  var je;
-                  const ee = Qe.at(-1);
-                  le || "word" !== (null === ee || void 0 === ee ? void 0 : ee.kind) || ce.test(Me) || /[\p{L}\p{N}]/u.test(Me) ? (le || Qe.push({
+                let Lt = !0;
+                for (const Rt of null !== (ht = tt.match(Qt)) && void 0 !== ht ? ht : []) {
+                  var ht;
+                  const tt = pt.at(-1);
+                  Lt || "word" !== (null === tt || void 0 === tt ? void 0 : tt.kind) || It.test(Rt) || /[\p{L}\p{N}]/u.test(Rt) ? (Lt || pt.push({
                     kind: "space",
                     text: "\u200b"
-                  }), Qe.push({
+                  }), pt.push({
                     kind: "word",
-                    text: Me,
+                    text: Rt,
                     delayMs: 0
-                  }), le = !1) : ee.text += Me
+                  }), Lt = !1) : tt.text += Rt
                 }
-              } else Qe.push({
+              } else pt.push({
                 kind: "icon",
-                text: le.icon,
+                text: Lt.icon,
                 delayMs: 0
               });
-          return Qe
-        }(ee),
-        Se = [];
-      let te = [];
-      for (const le of pe) "space" !== le.kind && (te.push(le), fe.test(le.text) && (Se.push(te), te = []));
-      Se.push(te);
-      const Be = [];
-      let ze = 0;
-      for (const le of Se) {
-        var Le, Te;
-        const ee = null !== (Le = null === (Te = le.at(-1)) || void 0 === Te ? void 0 : Te.text) && void 0 !== Le ? Le : "",
-          Qe = Ne.test(ee),
-          je = Pe.test(ee),
-          Me = le.map((ee => "word" === ee.kind ? Ge(ee.text) : 1)),
-          pe = Me.findLastIndex((ee => ee > 0));
-        for (const [Ne, Pe] of le.entries()) {
-          const ee = "word" === Pe.kind,
-            le = Me[Ne];
-          Pe.delayMs = ze;
-          for (let Me = 0; Ae && Me < le; Me++) {
+          return pt
+        }(tt),
+        Yt = [];
+      let jt = [];
+      for (const Lt of ot) "space" !== Lt.kind && (jt.push(Lt), ft.test(Lt.text) && (Yt.push(jt), jt = []));
+      Yt.push(jt);
+      const lt = [];
+      let Xt = 0;
+      for (const Lt of Yt) {
+        var st, dt;
+        const tt = null !== (st = null === (dt = Lt.at(-1)) || void 0 === dt ? void 0 : dt.text) && void 0 !== st ? st : "",
+          pt = Kt.test(tt),
+          ht = it.test(tt),
+          Rt = Lt.map((tt => "word" === tt.kind ? Dt(tt.text) : 1)),
+          ot = Rt.findLastIndex((tt => tt > 0));
+        for (const [Kt, it] of Lt.entries()) {
+          const tt = "word" === it.kind,
+            Lt = Rt[Kt];
+          it.delayMs = Xt;
+          for (let Rt = 0; Ot && Rt < Lt; Rt++) {
             const {
-              intonation: ae
-            } = Ae;
-            let Re = pe > 0 ? -ae.declineSemitones * (Ne / pe) : 0;
-            Re += he(`${Fe(Pe.text)}|${Me}`) * ae.variationSemitones;
-            const fe = Math.min(1, ae.variationSemitones);
-            let me = Ae.glideSemitones,
-              ce = 1;
-            je && (Re += ae.exclaimLiftSemitones, ce *= ne), Qe && Ne === pe && (Re += ae.questionRiseSemitones * (le > 1 ? .5 + .5 * Me / (le - 1) : 1), Me === le - 1 && (me = Math.abs(me) + ae.questionRiseSemitones / 2)), ee && ge(Pe.text) && (Re += re * fe, ce *= Ye), le > 1 && 0 === Me && (Re += Ke * fe, ce *= oe), Be.push({
-              atMs: ze + Me * we,
-              semitones: Re,
-              glideSemitones: me,
-              durationMs: Me < le - 1 ? Math.min(Ae.durationMs, we * ie) : Ae.durationMs,
-              level: ce
+              intonation: At
+            } = Ot;
+            let bt = ot > 0 ? -At.declineSemitones * (Kt / ot) : 0;
+            bt += Bt(`${Mt(it.text)}|${Rt}`) * At.variationSemitones;
+            const ft = Math.min(1, At.variationSemitones);
+            let qt = Ot.glideSemitones,
+              It = 1;
+            ht && (bt += At.exclaimLiftSemitones, It *= Ut), pt && Kt === ot && (bt += At.questionRiseSemitones * (Lt > 1 ? .5 + .5 * Rt / (Lt - 1) : 1), Rt === Lt - 1 && (qt = Math.abs(qt) + At.questionRiseSemitones / 2)), tt && Ct(it.text) && (bt += et * ft, It *= Gt), Lt > 1 && 0 === Rt && (bt += mt * ft, It *= kt), lt.push({
+              atMs: Xt + Rt * rt,
+              semitones: bt,
+              glideSemitones: qt,
+              durationMs: Rt < Lt - 1 ? Math.min(Ot.durationMs, rt * Tt) : Ot.durationMs,
+              level: It
             })
           }
-          ze += le * we + (fe.test(Pe.text) ? Re : me.test(Pe.text) ? ae : 0)
+          Xt += Lt * rt + (ft.test(it.text) ? bt : qt.test(it.text) ? At : 0)
         }
       }
       return {
-        pieces: pe.map((ee => "space" === ee.kind ? ee : "icon" === ee.kind ? {
+        pieces: ot.map((tt => "space" === tt.kind ? tt : "icon" === tt.kind ? {
           kind: "icon",
-          icon: ee.text,
-          delayMs: ee.delayMs
+          icon: tt.text,
+          delayMs: tt.delayMs
         } : {
           kind: "word",
-          text: ee.text,
-          delayMs: ee.delayMs
+          text: tt.text,
+          delayMs: tt.delayMs
         })),
-        blips: Be
+        blips: lt
       }
     }
-    var Be = je(1412),
-      ze = je(1474),
-      Le = je(2388);
+    var lt = ht(1418),
+      Xt = ht(1460),
+      st = ht(2395);
 
-    function Te(ee) {
-      if ("string" === typeof ee) return ee;
-      const Qe = ze.h.get().getCurrentLanguageCode();
-      return (0, Be.w)(Qe, ee.translationKey, (0, Be.v)(ee.params, Le.e.shown))
+    function dt(tt) {
+      if ("string" === typeof tt) return tt;
+      const pt = Xt.f.get().getCurrentLanguageCode();
+      return (0, lt.r)(pt, tt.translationKey, (0, lt.q)(tt.params, st.e.shown))
     }
 
-    function Ue(ee) {
-      const Qe = void 0 === ee.voice ? null : (0, le.n)(ee.voice),
-        je = Qe && (0, le.k)(Qe);
+    function Wt(tt) {
+      const pt = void 0 === tt.voice ? null : (0, Lt.n)(tt.voice),
+        ht = pt && (0, Lt.l)(pt);
       return {
-        plan: te(Te(ee.line), je),
-        synth: je
+        plan: jt(dt(tt.line), ht),
+        synth: ht
       }
     }
 
-    function qe(ee) {
-      const Qe = [];
-      let je = [];
-      for (const [Me, ae] of ee.entries()) {
-        var le;
-        "space" === ae.kind && (" " !== ae.text || "icon" !== (null === (le = ee[Me + 1]) || void 0 === le ? void 0 : le.kind)) ? (je.length > 0 && Qe.push(je), Qe.push([ae]), je = []) : je.push(ae)
+    function ut(tt) {
+      const pt = [];
+      let ht = [];
+      for (const [Rt, At] of tt.entries()) {
+        var Lt;
+        "space" === At.kind && (" " !== At.text || "icon" !== (null === (Lt = tt[Rt + 1]) || void 0 === Lt ? void 0 : Lt.kind)) ? (ht.length > 0 && pt.push(ht), pt.push([At]), ht = []) : ht.push(At)
       }
-      return je.length > 0 && Qe.push(je), Qe
+      return ht.length > 0 && pt.push(ht), pt
     }
   },
-  6899: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => oe,
-      c: () => Ke
+  7197: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => kt,
+      d: () => mt
     });
-    var le = je(6908),
-      Me = je(20);
-    const ae = .25,
-      Re = .85,
-      ne = .02,
-      Ye = .01;
+    var Lt = ht(7199),
+      Rt = ht(22);
+    const At = .25,
+      bt = .85,
+      Ut = .02,
+      Gt = .01;
 
-    function re(ee, Qe, je, le, Me, ae, ne) {
+    function et(tt, pt, ht, Lt, Rt, At, Ut) {
       const {
-        waveform: Ye,
-        pitchHz: re,
-        attackMs: oe,
-        releaseMs: Ke,
-        lowpassHz: ie
-      } = je, Ae = Me + le.durationMs / 1e3, we = re * 2 ** (le.semitones / 12), fe = ee.createOscillator();
-      fe.type = Ye, fe.frequency.setValueAtTime(we, Me), fe.frequency.exponentialRampToValueAtTime(we * 2 ** (le.glideSemitones / 12), Ae);
-      const Ne = Me + Math.min(oe, le.durationMs) / 1e3,
-        Pe = ee.createGain();
-      Pe.gain.setValueAtTime(0, Me), Pe.gain.linearRampToValueAtTime(ae, Ne), Pe.gain.linearRampToValueAtTime(ae * Re, Math.max(Ne, Ae - Ke / 1e3)), Pe.gain.linearRampToValueAtTime(0, Ae);
-      const me = [fe];
-      if (null !== ie) {
-        const Qe = ee.createBiquadFilter();
-        Qe.type = "lowpass", Qe.frequency.value = ie, me.push(Qe)
+        waveform: Gt,
+        pitchHz: et,
+        attackMs: kt,
+        releaseMs: mt,
+        lowpassHz: Tt
+      } = ht, Ot = Rt + Lt.durationMs / 1e3, rt = et * 2 ** (Lt.semitones / 12), ft = tt.createOscillator();
+      ft.type = Gt, ft.frequency.setValueAtTime(rt, Rt), ft.frequency.exponentialRampToValueAtTime(rt * 2 ** (Lt.glideSemitones / 12), Ot);
+      const Kt = Rt + Math.min(kt, Lt.durationMs) / 1e3,
+        it = tt.createGain();
+      it.gain.setValueAtTime(0, Rt), it.gain.linearRampToValueAtTime(At, Kt), it.gain.linearRampToValueAtTime(At * bt, Math.max(Kt, Ot - mt / 1e3)), it.gain.linearRampToValueAtTime(0, Ot);
+      const qt = [ft];
+      if (null !== Tt) {
+        const pt = tt.createBiquadFilter();
+        pt.type = "lowpass", pt.frequency.value = Tt, qt.push(pt)
       }
-      me.push(Pe, Qe);
-      for (let Re = 1; Re < me.length; Re++) me[Re - 1].connect(me[Re]);
-      return fe.onended = () => {
-        for (const ee of me.slice(0, -1)) ee.disconnect();
-        ne()
-      }, fe.start(Me), fe.stop(Ae), fe
+      qt.push(it, pt);
+      for (let bt = 1; bt < qt.length; bt++) qt[bt - 1].connect(qt[bt]);
+      return ft.onended = () => {
+        for (const tt of qt.slice(0, -1)) tt.disconnect();
+        Ut()
+      }, ft.start(Rt), ft.stop(Ot), ft
     }
 
-    function oe(ee, Qe, je, le, Me, Re) {
-      if (0 === le.length) return Re(), () => {};
-      const oe = ae * je.volume * Me,
-        Ke = ee.createGain();
-      Ke.connect(Qe);
-      const ie = ee.currentTime + ne,
-        Ae = new Set;
-      for (const ae of le) {
-        const Qe = re(ee, Ke, je, ae, ie + ae.atMs / 1e3, oe * ae.level, (() => {
-          Ae.delete(Qe), 0 === Ae.size && (Ke.disconnect(), Re())
+    function kt(tt, pt, ht, Lt, Rt, bt) {
+      if (0 === Lt.length) return bt(), () => {};
+      const kt = At * ht.volume * Rt,
+        mt = tt.createGain();
+      mt.connect(pt);
+      const Tt = tt.currentTime + Ut,
+        Ot = new Set;
+      for (const At of Lt) {
+        const pt = et(tt, mt, ht, At, Tt + At.atMs / 1e3, kt * At.level, (() => {
+          Ot.delete(pt), 0 === Ot.size && (mt.disconnect(), bt())
         }));
-        Ae.add(Qe)
+        Ot.add(pt)
       }
       return () => {
-        const Qe = ee.currentTime;
-        Ke.gain.setTargetAtTime(0, Qe, Ye);
-        for (const ee of Ae) try {
-          ee.stop(Qe + 5 * Ye)
+        const pt = tt.currentTime;
+        mt.gain.setTargetAtTime(0, pt, Gt);
+        for (const tt of Ot) try {
+          tt.stop(pt + 5 * Gt)
         } catch {}
       }
     }
 
-    function Ke(ee, Qe) {
-      var je;
-      const ae = le.Howler.ctx,
-        Re = le.Howler.masterGain;
-      if (!ae || !Re || !Me.d.get("soundOnFromAd")) return () => {};
-      const ne = le.Howler;
-      return null === (je = ne._autoResume) || void 0 === je || je.call(ne), oe(ae, Re, ee, Qe, Me.d.get("soundVolume"), (() => {
-        var ee;
-        null === (ee = ne._autoSuspend) || void 0 === ee || ee.call(ne)
+    function mt(tt, pt) {
+      var ht;
+      const At = Lt.Howler.ctx,
+        bt = Lt.Howler.masterGain;
+      if (!At || !bt || !Rt.b.get("soundOnFromAd")) return () => {};
+      const Ut = Lt.Howler;
+      return null === (ht = Ut._autoResume) || void 0 === ht || ht.call(Ut), kt(At, bt, tt, pt, Rt.b.get("soundVolume"), (() => {
+        var tt;
+        null === (tt = Ut._autoSuspend) || void 0 === tt || tt.call(Ut)
       }))
     }
   },
-  43165: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      closeClientGame: () => gQ,
-      createDefaultClientPlugins: () => FQ
+  43504: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      closeClientGame: () => jp,
+      createDefaultClientPlugins: () => Cp
     });
-    var le = je(450);
+    var Lt = ht(432);
 
-    function Me() {
-      let ee;
+    function Rt() {
+      let tt;
       return {
-        onCreate(Qe) {
-          ee = Qe
+        onCreate(pt) {
+          tt = pt
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(Qe, je, Me, ae, Re, ne) {
-          var Ye, re;
-          if ("Iron Chest" !== ee.getMetaInfo(Re).rootName) return;
-          if (!ee.hasEffect(Qe, "Thief")) return;
-          const oe = ee.getBlockData(je, Me, ae);
-          return ee.getPlayerDbId(Qe) !== (null === oe || void 0 === oe || null === (Ye = oe.persisted) || void 0 === Ye || null === (re = Ye.shared) || void 0 === re ? void 0 : re.ownerDbId) ? (ee.sendMessage(Qe, [{
+        onPlayerAttemptAltAction(pt, ht, Rt, At, bt, Ut) {
+          var Gt, et;
+          if ("Iron Chest" !== tt.getMetaInfo(bt).rootName) return;
+          if (!tt.hasEffect(pt, "Thief")) return;
+          const kt = tt.getBlockData(ht, Rt, At);
+          return tt.getPlayerDbId(pt) !== (null === kt || void 0 === kt || null === (Gt = kt.persisted) || void 0 === Gt || null === (et = Gt.shared) || void 0 === et ? void 0 : et.ownerDbId) ? (tt.sendMessage(pt, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: le.K.redUiText
+              color: Lt.I.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var ae = je(3600),
-      Re = je(767);
-    const ne = 8.4,
-      Ye = 1e-4,
-      re = .15,
-      oe = .04,
-      Ke = [.12, .04, .12],
-      ie = 26,
-      Ae = {
+    var At = ht(3658),
+      bt = ht(752);
+    const Ut = 8.4,
+      Gt = 1e-4,
+      et = .15,
+      kt = .04,
+      mt = [.12, .04, .12],
+      Tt = 26,
+      Ot = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: Ye,
-        maxLifeTime: Ye,
+        minLifeTime: Gt,
+        maxLifeTime: Gt,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -682,9 +682,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: ae.e.Standard
+        blendMode: At.h.Standard
       },
-      we = {
+      rt = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -694,7 +694,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: ie,
+        emitRate: Tt,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -708,159 +708,159 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: ae.e.Standard
+        blendMode: At.h.Standard
       },
-      fe = [0, 0, 0],
-      Ne = [0, 0, 0];
+      ft = [0, 0, 0],
+      Kt = [0, 0, 0];
 
-    function Pe(ee) {
-      const Qe = new Map;
-      let je = null;
+    function it(tt) {
+      const pt = new Map;
+      let ht = null;
 
-      function le(ee) {
-        var Qe, je;
-        null === (Qe = ee.bubbles) || void 0 === Qe || Qe.stop(), null === (je = ee.fish) || void 0 === je || je.stop()
+      function Lt(tt) {
+        var pt, ht;
+        null === (pt = tt.bubbles) || void 0 === pt || pt.stop(), null === (ht = tt.fish) || void 0 === ht || ht.stop()
       }
 
-      function Me(je) {
-        if (!je.readDrawnPosition(ee, Ne)) {
-          for (const ee of Qe.values()) {
-            var le;
-            null === (le = ee.bubbles) || void 0 === le || le.setEmitRate(0)
+      function Rt(ht) {
+        if (!ht.readDrawnPosition(tt, Kt)) {
+          for (const tt of pt.values()) {
+            var Lt;
+            null === (Lt = tt.bubbles) || void 0 === Lt || Lt.setEmitRate(0)
           }
           return
         }
-        const Me = performance.now();
-        for (const [ee, Re] of Qe) {
-          var ae;
-          if (null === (ae = Re.bubbles) || void 0 === ae || ae.setEmitRate(0), !je.readDrawnPosition(ee, fe)) continue;
-          if (!((fe[0] - Ne[0]) ** 2 + (fe[1] - Ne[1]) ** 2 + (fe[2] - Ne[2]) ** 2 < 900)) continue;
-          const Qe = Math.max(0, Re.biteAt - Me),
-            le = Re.approachDurationMs > 0 ? Math.min(1, 1 - Qe / Re.approachDurationMs) : 1,
-            Ye = (Re.approachDurationMs - Qe) / 1e3,
-            Pe = Re.phase + .25 * Math.sin(1.7 * Ye + Re.phase),
-            me = Math.min(Re.approachDurationMs / 3e3 * 2.8, ne) * (1 - le) * (1 + .15 * Math.sin(2.1 * Ye + Re.phase)),
-            pe = Math.min(1, 4 * (1 - le)),
-            ce = (.45 * Math.sin(4.1 * Ye + Re.phase) + .18 * Math.sin(9.7 * Ye + 2 * Re.phase)) * pe,
-            ve = fe[0] + Math.cos(Pe) * me - Math.sin(Pe) * ce,
-            Se = Math.ceil(Re.surfaceY),
-            he = fe[2] + Math.sin(Pe) * me + Math.cos(Pe) * ce,
+        const Rt = performance.now();
+        for (const [tt, bt] of pt) {
+          var At;
+          if (null === (At = bt.bubbles) || void 0 === At || At.setEmitRate(0), !ht.readDrawnPosition(tt, ft)) continue;
+          if (!((ft[0] - Kt[0]) ** 2 + (ft[1] - Kt[1]) ** 2 + (ft[2] - Kt[2]) ** 2 < 900)) continue;
+          const pt = Math.max(0, bt.biteAt - Rt),
+            Lt = bt.approachDurationMs > 0 ? Math.min(1, 1 - pt / bt.approachDurationMs) : 1,
+            Gt = (bt.approachDurationMs - pt) / 1e3,
+            it = bt.phase + .25 * Math.sin(1.7 * Gt + bt.phase),
+            qt = Math.min(bt.approachDurationMs / 3e3 * 2.8, Ut) * (1 - Lt) * (1 + .15 * Math.sin(2.1 * Gt + bt.phase)),
+            ot = Math.min(1, 4 * (1 - Lt)),
+            It = (.45 * Math.sin(4.1 * Gt + bt.phase) + .18 * Math.sin(9.7 * Gt + 2 * bt.phase)) * ot,
+            Qt = ft[0] + Math.cos(it) * qt - Math.sin(it) * It,
+            Yt = Math.ceil(bt.surfaceY),
+            Bt = ft[2] + Math.sin(it) * qt + Math.cos(it) * It,
             {
-              fishAt: Ge,
-              bubblesAt: Fe
-            } = Re;
-          Ge[0] = Fe[0] = ve, Ge[1] = Se + re, Fe[1] = Se + oe, Ge[2] = Fe[2] = he, Re.fish ??= je.createParticles(Ae, {
-            pos: Ge
-          }), Re.fish.moveTo(Ge), Re.fish.emit(1), Re.bubbles ??= je.createParticles(we, {
-            pos: Fe,
-            half: Ke
-          }), Re.bubbles.moveTo(Fe), Re.bubbles.setEmitRate(ie + 32 * (.5 + .5 * Math.sin(9 * Ye + Re.phase)) ** 4 + 13 * le)
+              fishAt: Dt,
+              bubblesAt: Mt
+            } = bt;
+          Dt[0] = Mt[0] = Qt, Dt[1] = Yt + et, Mt[1] = Yt + kt, Dt[2] = Mt[2] = Bt, bt.fish ??= ht.createParticles(Ot, {
+            pos: Dt
+          }), bt.fish.moveTo(Dt), bt.fish.emit(1), bt.bubbles ??= ht.createParticles(rt, {
+            pos: Mt,
+            half: mt
+          }), bt.bubbles.moveTo(Mt), bt.bubbles.setEmitRate(Tt + 32 * (.5 + .5 * Math.sin(9 * Gt + bt.phase)) ** 4 + 13 * Lt)
         }
       }
       return {
-        onCreate(ee) {
-          je = ee
+        onCreate(tt) {
+          ht = tt
         },
         onAfterRender() {
-          je && Me(je)
+          ht && Rt(ht)
         },
         onClose() {
-          for (const ee of Qe.values()) le(ee);
-          Qe.clear(), je = null
+          for (const tt of pt.values()) Lt(tt);
+          pt.clear(), ht = null
         },
-        onReceivedMessageFromServer(ee, je) {
-          if (ee !== Re.C) return;
+        onReceivedMessageFromServer(tt, ht) {
+          if (tt !== bt.C) return;
           const {
-            hookId: Me,
-            waiting: ae
-          } = je;
-          if (ae) Qe.has(Me) || Qe.set(Me, {
+            hookId: Rt,
+            waiting: At
+          } = ht;
+          if (At) pt.has(Rt) || pt.set(Rt, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + ae.remainingMs,
-            approachDurationMs: ae.durationMs,
-            surfaceY: ae.surfaceY,
+            biteAt: performance.now() + At.remainingMs,
+            approachDurationMs: At.durationMs,
+            surfaceY: At.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const ee = Qe.get(Me);
-            ee && le(ee), Qe.delete(Me)
+            const tt = pt.get(Rt);
+            tt && Lt(tt), pt.delete(Rt)
           }
         }
       }
     }
-    var me = je(6899),
-      pe = je(6892);
+    var qt = ht(7197),
+      ot = ht(7193);
 
-    function ce(ee) {
-      let Qe, je = null,
-        le = null;
-      const Me = () => {
-        var ee;
-        null === (ee = le) || void 0 === ee || ee(), le = null
+    function It(tt) {
+      let pt, ht = null,
+        Lt = null;
+      const Rt = () => {
+        var tt;
+        null === (tt = Lt) || void 0 === tt || tt(), Lt = null
       };
       return {
-        onCreate(le) {
-          Qe = le, je = Qe.getClientOption(ee, "dialogue")
+        onCreate(Lt) {
+          pt = Lt, ht = pt.getClientOption(tt, "dialogue")
         },
         onAfterRender() {
-          if (!Qe) return;
-          const ae = Qe.getClientOption(ee, "dialogue");
-          if (ae === je) return;
-          if (je = ae, Me(), !ae || !1 === ae.animateIn) return;
+          if (!pt) return;
+          const At = pt.getClientOption(tt, "dialogue");
+          if (At === ht) return;
+          if (ht = At, Rt(), !At || !1 === At.animateIn) return;
           const {
-            plan: Re,
-            synth: ne
-          } = (0, pe.c)(ae);
-          ne && (le = (0, me.c)(ne, Re.blips))
+            plan: bt,
+            synth: Ut
+          } = (0, ot.e)(At);
+          Ut && (Lt = (0, qt.d)(Ut, bt.blips))
         },
-        onClose: Me
+        onClose: Rt
       }
     }
-    var ve = je(42458);
-    const Se = [
+    var Qt = ht(42776);
+    const Yt = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      he = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      Ge = [0, 1, 2, 0, 2, 3];
+      Bt = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      Dt = [0, 1, 2, 0, 2, 3];
 
-    function Fe(ee, Qe, je) {
-      var le;
-      let [Me, ae, Re] = Qe;
-      if (ee.hasPackModel("Furnace")) return null;
-      const ne = ((null !== (le = ee.getMetaInfo(je).rot) && void 0 !== le ? le : 1) - 1) * Math.PI / 2,
-        Ye = Math.PI + ne,
-        re = Math.cos(Ye),
-        oe = Math.sin(Ye),
-        Ke = [];
-      for (const [we, fe] of Se) Ke.push(we * re, fe, -we * oe);
-      const ie = {
-          positions: Ke,
-          indices: Ge,
-          uvs: he
+    function Mt(tt, pt, ht) {
+      var Lt;
+      let [Rt, At, bt] = pt;
+      if (tt.hasPackModel("Furnace")) return null;
+      const Ut = ((null !== (Lt = tt.getMetaInfo(ht).rot) && void 0 !== Lt ? Lt : 1) - 1) * Math.PI / 2,
+        Gt = Math.PI + Ut,
+        et = Math.cos(Gt),
+        kt = Math.sin(Gt),
+        mt = [];
+      for (const [rt, ft] of Yt) mt.push(rt * et, ft, -rt * kt);
+      const Tt = {
+          positions: mt,
+          indices: Dt,
+          uvs: Bt
         },
-        Ae = [Me + .5 + .51 * Math.sin(ne), ae + .375, Re + .5 + .51 * Math.cos(ne)];
-      return ee.createGameMesh(ie, {
+        Ot = [Rt + .5 + .51 * Math.sin(Ut), At + .375, bt + .5 + .51 * Math.cos(Ut)];
+      return tt.createGameMesh(Tt, {
         kind: "furnaceFire"
-      }, Ae)
+      }, Ot)
     }
 
-    function ge(ee) {
-      return Math.floor(ee / 200) % 3
+    function Ct(tt) {
+      return Math.floor(tt / 200) % 3
     }
 
-    function te(ee, Qe, je) {
-      ee.setGameMesh(Qe, {
-        uvOffset: [0, je / 3]
+    function jt(tt, pt, ht) {
+      tt.setGameMesh(pt, {
+        uvOffset: [0, ht / 3]
       })
     }
-    const Be = [.12, .025, .12],
-      ze = [{
+    const lt = [.12, .025, .12],
+      Xt = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -873,7 +873,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: ae.e.Standard,
+          blendMode: At.h.Standard,
           soft: !0
         },
         perSecond: 7
@@ -890,144 +890,144 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: ae.e.Add,
+          blendMode: At.h.Add,
           soft: !1
         },
         perSecond: 6
       }];
-    class Le {
+    class st {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(ee, Qe) {
-        const je = ee.getBlockId(Qe[0], Qe[1], Qe[2]);
-        if ("Furnace" !== ee.getMetaInfo(je).rootName) return;
-        const le = performance.now();
-        let Me = this.smokes.find((ee => ee.pos[0] === Qe[0] && ee.pos[1] === Qe[1] && ee.pos[2] === Qe[2] && ee.ER === je));
-        if (Me || (Me = {
-            pos: [Qe[0], Qe[1], Qe[2]],
-            ER: je,
-            endMs: le,
+      start(tt, pt) {
+        const ht = tt.getBlockId(pt[0], pt[1], pt[2]);
+        if ("Furnace" !== tt.getMetaInfo(ht).rootName) return;
+        const Lt = performance.now();
+        let Rt = this.smokes.find((tt => tt.pos[0] === pt[0] && tt.pos[1] === pt[1] && tt.pos[2] === pt[2] && tt.Vk === ht));
+        if (Rt || (Rt = {
+            pos: [pt[0], pt[1], pt[2]],
+            Vk: ht,
+            endMs: Lt,
             lastBurstMs: -1 / 0,
-            pending: new Array(ze.length).fill(0),
-            fire: Fe(ee, Qe, je)
-          }, this.smokes.push(Me), null !== Me.fire && (te(ee, Me.fire, ge(le)), this.shownFireFrame = -1)), Me.endMs = le + 6e3, this.smokes.length > 4) {
-          const Qe = this.smokes.reduce(((ee, Qe) => Qe.endMs < ee.endMs ? Qe : ee));
-          Te(ee, Qe), this.smokes.splice(this.smokes.indexOf(Qe), 1)
+            pending: new Array(Xt.length).fill(0),
+            fire: Mt(tt, pt, ht)
+          }, this.smokes.push(Rt), null !== Rt.fire && (jt(tt, Rt.fire, Ct(Lt)), this.shownFireFrame = -1)), Rt.endMs = Lt + 6e3, this.smokes.length > 4) {
+          const pt = this.smokes.reduce(((tt, pt) => pt.endMs < tt.endMs ? pt : tt));
+          dt(tt, pt), this.smokes.splice(this.smokes.indexOf(pt), 1)
         }
-        le - Me.lastBurstMs >= 300 && (Me.lastBurstMs = le, ze.forEach(((ee, Qe) => {
-          Me.pending[Qe] += ee.style.count
+        Lt - Rt.lastBurstMs >= 300 && (Rt.lastBurstMs = Lt, Xt.forEach(((tt, pt) => {
+          Rt.pending[pt] += tt.style.count
         })))
       }
-      onAfterRender(ee, Qe) {
+      onAfterRender(tt, pt) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const je = performance.now();
-        this.smokes = this.smokes.filter((Qe => {
-          const [le, Me, ae] = Qe.pos, Re = je < Qe.endMs && ee.getBlockId(le, Me, ae) === Qe.ER;
-          return Re || Te(ee, Qe), Re
+        const ht = performance.now();
+        this.smokes = this.smokes.filter((pt => {
+          const [Lt, Rt, At] = pt.pos, bt = ht < pt.endMs && tt.getBlockId(Lt, Rt, At) === pt.Vk;
+          return bt || dt(tt, pt), bt
         }));
-        const le = ge(je);
-        if (le !== this.shownFireFrame) {
-          this.shownFireFrame = le;
-          for (const Qe of this.smokes) null !== Qe.fire && te(ee, Qe.fire, le)
+        const Lt = Ct(ht);
+        if (Lt !== this.shownFireFrame) {
+          this.shownFireFrame = Lt;
+          for (const pt of this.smokes) null !== pt.fire && jt(tt, pt.fire, Lt)
         }
-        if (!ee.particlesEnabled()) {
-          for (const ee of this.smokes) ee.pending.fill(0);
+        if (!tt.particlesEnabled()) {
+          for (const tt of this.smokes) tt.pending.fill(0);
           return
         }
-        const Me = Math.min(Qe, 250) / 1e3;
-        for (const ae of this.smokes) {
-          const [Qe, le, Re] = ae.pos;
-          if (0 !== ee.getBlockId(Qe, le + 1, Re)) {
-            ae.pending.fill(0);
+        const Rt = Math.min(pt, 250) / 1e3;
+        for (const At of this.smokes) {
+          const [pt, Lt, bt] = At.pos;
+          if (0 !== tt.getBlockId(pt, Lt + 1, bt)) {
+            At.pending.fill(0);
             continue
           }
-          const ne = (ae.endMs - je) / 6e3,
-            Ye = this.centre;
-          Ye[0] = Qe + .5, Ye[1] = le + 1.275, Ye[2] = Re + .5, ze.forEach(((Qe, je) => {
-            ae.pending[je] += Qe.perSecond * ne * Me;
-            const le = Math.floor(ae.pending[je]);
-            le > 0 && this.emit(ee, je, Ye, le) && (ae.pending[je] -= le)
+          const Ut = (At.endMs - ht) / 6e3,
+            Gt = this.centre;
+          Gt[0] = pt + .5, Gt[1] = Lt + 1.275, Gt[2] = bt + .5, Xt.forEach(((pt, ht) => {
+            At.pending[ht] += pt.perSecond * Ut * Rt;
+            const Lt = Math.floor(At.pending[ht]);
+            Lt > 0 && this.emit(tt, ht, Gt, Lt) && (At.pending[ht] -= Lt)
           }))
         }
       }
-      dispose(ee) {
-        for (const je of this.smokes) Te(ee, je);
+      dispose(tt) {
+        for (const ht of this.smokes) dt(tt, ht);
         this.smokes = [];
-        for (const je of null !== (Qe = this.puffers) && void 0 !== Qe ? Qe : []) {
-          var Qe;
-          je.dispose()
+        for (const ht of null !== (pt = this.puffers) && void 0 !== pt ? pt : []) {
+          var pt;
+          ht.dispose()
         }
         this.puffers = null
       }
-      emit(ee, Qe, je, le) {
-        return this.puffers ??= ze.map((ee => {
+      emit(tt, pt, ht, Lt) {
+        return this.puffers ??= Xt.map((tt => {
           let {
-            style: Qe,
-            perSecond: je
-          } = ee;
-          const le = (Qe.count / .3 + je) * Qe.life[1];
-          return new ve.g(Qe, Math.ceil(4 * le), Be)
-        })), this.puffers[Qe].emit(ee, je, this.renderFrame, le)
+            style: pt,
+            perSecond: ht
+          } = tt;
+          const Lt = (pt.count / .3 + ht) * pt.life[1];
+          return new Qt.f(pt, Math.ceil(4 * Lt), lt)
+        })), this.puffers[pt].emit(tt, ht, this.renderFrame, Lt)
       }
     }
 
-    function Te(ee, Qe) {
-      null !== Qe.fire && (ee.disposeGameMesh(Qe.fire), Qe.fire = null)
+    function dt(tt, pt) {
+      null !== pt.fire && (tt.disposeGameMesh(pt.fire), pt.fire = null)
     }
 
-    function Ue() {
-      let ee;
-      const Qe = new Le;
+    function Wt() {
+      let tt;
+      const pt = new st;
       return {
-        onCreate(Qe) {
-          ee = Qe
+        onCreate(pt) {
+          tt = pt
         },
-        onReceivedMessageFromServer(je, le) {
-          je === Re.F && Qe.start(ee, le)
+        onReceivedMessageFromServer(ht, Lt) {
+          ht === bt.F && pt.start(tt, Lt)
         },
-        onAfterRender(je) {
-          Qe.onAfterRender(ee, je)
+        onAfterRender(ht) {
+          pt.onAfterRender(tt, ht)
         },
         onClose() {
-          Qe.dispose(ee)
+          pt.dispose(tt)
         }
       }
     }
-    var qe = je(862),
-      Je = je(41135),
-      We = je(43174),
-      Ce = je(43186);
-    class ye {
-      constructor(ee, Qe, je) {
-        this.api = ee, this.wearer = Qe, this.name = je, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new We.c, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new Ie(ee, {
+    var ut = ht(864),
+      Pt = ht(41419),
+      gt = ht(43507),
+      Ft = ht(43523);
+    class nt {
+      constructor(tt, pt, ht) {
+        this.api = tt, this.wearer = pt, this.name = ht, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new gt.c, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new vt(tt, {
           local: !1
         })
       }
-      update(ee) {
-        var Qe;
-        const je = (0, Je.h)(this.name);
-        if (!je) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === je.model && this.madeFrom.scale === je.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(je.model, je.scale), this.madeFrom = je, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (!(ee.drawn && !ee.ownFirstPerson)) return this.trail.update(this.trailOf(je), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const le = this.motion.step({
-          dt: ee.dt,
-          feet: ee.feet,
-          heading: ee.heading,
-          headTopY: ee.headTopY + this.rise,
-          tuning: je,
-          timeS: ee.timeS
+      update(tt) {
+        var pt;
+        const ht = (0, Pt.h)(this.name);
+        if (!ht) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === ht.model && this.madeFrom.scale === ht.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(ht.model, ht.scale), this.madeFrom = ht, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (!(tt.drawn && !tt.ownFirstPerson)) return this.trail.update(this.trailOf(ht), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const Lt = this.motion.step({
+          dt: tt.dt,
+          feet: tt.feet,
+          heading: tt.heading,
+          headTopY: tt.headTopY + this.rise,
+          tuning: ht,
+          timeS: tt.timeS
         });
-        this.model.setPose(le.pos, le.yaw + Math.PI), this.model.setClip(null !== (Qe = le.clip) && void 0 !== Qe ? Qe : null);
-        const Me = le.seated ? je : null;
-        Me !== this.perchedWith && (this.perchedWith = Me, this.setPerch()), this.setShown(!0), this.raiseNametag(je.nametagRaise + this.rise), this.trail.update(this.trailOf(je), "flying" === le.mode && le.moving ? le.pos : null, le.yaw)
+        this.model.setPose(Lt.pos, Lt.yaw + Math.PI), this.model.setClip(null !== (pt = Lt.clip) && void 0 !== pt ? pt : null);
+        const Rt = Lt.seated ? ht : null;
+        Rt !== this.perchedWith && (this.perchedWith = Rt, this.setPerch()), this.setShown(!0), this.raiseNametag(ht.nametagRaise + this.rise), this.trail.update(this.trailOf(ht), "flying" === Lt.mode && Lt.moving ? Lt.pos : null, Lt.yaw)
       }
-      allowTrail(ee) {
-        this.trailAllowed = ee
+      allowTrail(tt) {
+        this.trailAllowed = tt
       }
-      wearOver(ee) {
-        ee !== this.rise && (this.rise = ee, this.setPerch())
+      wearOver(tt) {
+        tt !== this.rise && (this.rise = tt, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -1035,101 +1035,101 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(ee) {
-        var Qe;
-        return this.trailAllowed && null !== (Qe = ee.trail) && void 0 !== Qe ? Qe : null
+      trailOf(tt) {
+        var pt;
+        return this.trailAllowed && null !== (pt = tt.trail) && void 0 !== pt ? pt : null
       }
-      raiseNametag(ee) {
-        ee !== this.raised && (this.raised = ee, this.api.setNametagOffset(this.wearer, ee))
+      raiseNametag(tt) {
+        tt !== this.raised && (this.raised = tt, this.api.setNametagOffset(this.wearer, tt))
       }
       freeModel() {
-        var ee;
-        null === (ee = this.model) || void 0 === ee || ee.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var tt;
+        null === (tt = this.model) || void 0 === tt || tt.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var ee;
-        const Qe = this.perchedWith;
-        var je;
-        if (!Qe) return void(null === (je = this.model) || void 0 === je || je.setPerch(null));
-        const [le, Me, ae] = Qe.perchOffset;
-        null === (ee = this.model) || void 0 === ee || ee.setPerch({
-          Ne: this.wearer,
-          offset: [le, Me + this.rise, ae],
-          yaw: Qe.yawOffset
+        var tt;
+        const pt = this.perchedWith;
+        var ht;
+        if (!pt) return void(null === (ht = this.model) || void 0 === ht || ht.setPerch(null));
+        const [Lt, Rt, At] = pt.perchOffset;
+        null === (tt = this.model) || void 0 === tt || tt.setPerch({
+          wh: this.wearer,
+          offset: [Lt, Rt + this.rise, At],
+          yaw: pt.yawOffset
         })
       }
-      setShown(ee) {
-        this.model && ee !== this.shown && (this.shown = ee, this.model.setVisible(ee))
+      setShown(tt) {
+        this.model && tt !== this.shown && (this.shown = tt, this.model.setVisible(tt))
       }
     }
-    class Ie {
-      constructor(ee, Qe) {
-        this.api = ee, this.opts = Qe, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class vt {
+      constructor(tt, pt) {
+        this.api = tt, this.opts = pt, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(ee, Qe, je) {
-        let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== Qe;
-        if (ee !== this.madeFrom && this.stop(), !ee) return;
-        const Me = le && null !== Qe;
-        if (Qe) {
+      update(tt, pt, ht) {
+        let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== pt;
+        if (tt !== this.madeFrom && this.stop(), !tt) return;
+        const Rt = Lt && null !== pt;
+        if (pt) {
           const {
-            centre: le
+            centre: Lt
           } = this;
-          if ((0, We.k)(le, Qe, ee.offset, Math.sin(je), Math.cos(je)), this.particles) this.particles.moveTo(le, this.half);
-          else if (Me) {
-            const Qe = (0, Ce.d)(ee);
-            this.half = Qe.half, this.particles = this.api.createParticles({
-              ...Qe.opts,
+          if ((0, gt.m)(Lt, pt, tt.offset, Math.sin(ht), Math.cos(ht)), this.particles) this.particles.moveTo(Lt, this.half);
+          else if (Rt) {
+            const pt = (0, Ft.c)(tt);
+            this.half = pt.half, this.particles = this.api.createParticles({
+              ...pt.opts,
               isLocal: this.opts.local
             }, {
-              pos: le,
-              half: Qe.half
-            }), this.madeFrom = ee, this.emitting = !0
+              pos: Lt,
+              half: pt.half
+            }), this.madeFrom = tt, this.emitting = !0
           }
         }
-        this.particles && Me !== this.emitting && (this.emitting = Me, this.particles.setEmitRate(Me ? ee.particles.emitRate : 0))
+        this.particles && Rt !== this.emitting && (this.emitting = Rt, this.particles.setEmitRate(Rt ? tt.particles.emitRate : 0))
       }
       stop() {
-        var ee;
-        null === (ee = this.particles) || void 0 === ee || ee.stop(), this.particles = null, this.madeFrom = null
+        var tt;
+        null === (tt = this.particles) || void 0 === tt || tt.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class He {
-      constructor(ee, Qe) {
-        this.name = Qe, this.particles = void 0, this.particles = new Ie(ee, {
+    class Zt {
+      constructor(tt, pt) {
+        this.name = pt, this.particles = void 0, this.particles = new vt(tt, {
           local: !0
         })
       }
-      update(ee) {
-        const Qe = (0, Je.g)(this.name),
-          je = null !== Qe && (ee.ownFirstPerson ? Qe.ownInFirstPerson : ee.drawn);
-        this.particles.update(Qe, ee.placed ? ee.feet : null, ee.heading, je)
+      update(tt) {
+        const pt = (0, Pt.d)(this.name),
+          ht = null !== pt && (tt.ownFirstPerson ? pt.ownInFirstPerson : tt.drawn);
+        this.particles.update(pt, tt.placed ? tt.feet : null, tt.heading, ht)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const se = .25,
-      be = 48,
-      de = 4,
-      ke = 24,
-      Oe = 12,
-      Xe = 12,
-      xe = .6,
-      Ee = 1 / qe.h.playerEyeToHeightRatio;
+    const yt = .25,
+      Nt = 48,
+      wt = 4,
+      xt = 24,
+      Ht = 12,
+      Vt = 12,
+      ct = .6,
+      zt = 1 / ut.e.playerEyeToHeightRatio;
 
-    function Ve(ee, Qe, je) {
-      const le = ee.filter((ee => ee[Qe] <= be));
-      return le.sort(((ee, je) => ee[Qe] - je[Qe])), new Set(le.slice(0, je).map((ee => ee.id)))
+    function Et(tt, pt, ht) {
+      const Lt = tt.filter((tt => tt[pt] <= Nt));
+      return Lt.sort(((tt, ht) => tt[pt] - ht[pt])), new Set(Lt.slice(0, ht).map((tt => tt.id)))
     }
 
-    function ue() {
-      let ee;
-      const Qe = new Map;
-      let je = 0,
-        le = 0;
-      const Me = [0, 0, 0],
-        ae = {
-          feet: Me,
+    function St() {
+      let tt;
+      const pt = new Map;
+      let ht = 0,
+        Lt = 0;
+      const Rt = [0, 0, 0],
+        At = {
+          feet: Rt,
           placed: !1,
           heading: 0,
           headTopY: 0,
@@ -1139,101 +1139,101 @@ export const modules = {
           timeS: 0
         };
 
-      function Re(ee) {
-        var Qe, je;
-        null === (Qe = ee.pet) || void 0 === Qe || Qe.dispose(), null === (je = ee.aura) || void 0 === je || je.stop()
+      function bt(tt) {
+        var pt, ht;
+        null === (pt = tt.pet) || void 0 === pt || pt.dispose(), null === (ht = tt.aura) || void 0 === ht || ht.stop()
       }
 
-      function ne(Qe, je) {
-        var le, Re;
+      function Ut(pt, ht) {
+        var Lt, bt;
         const {
-          id: ne
-        } = Qe, Ye = ee.readDrawnPosition(ne, Me) ? ee.getDrawnHeading(ne) : null, re = null === Ye ? null : ee.getDrawnEyeHeight(ne);
-        if (ae.placed = null !== Ye && null !== re, null === Ye || null === re) ae.drawn = !1, ae.ownFirstPerson = !1;
+          id: Ut
+        } = pt, Gt = tt.readDrawnPosition(Ut, Rt) ? tt.getDrawnHeading(Ut) : null, et = null === Gt ? null : tt.getDrawnEyeHeight(Ut);
+        if (At.placed = null !== Gt && null !== et, null === Gt || null === et) At.drawn = !1, At.ownFirstPerson = !1;
         else {
-          const Qe = je.cameraPosition;
-          ae.heading = Ye, ae.headTopY = Me[1] + re * Ee, ae.drawn = ee.isAlive(ne) && ee.isEntityDrawn(ne), ae.ownFirstPerson = ee.isLocalPlayer(ne) && ee.isAlive(ne) && Math.hypot(Qe[0] - Me[0], Qe[1] - Me[1] - re, Qe[2] - Me[2]) < xe
+          const pt = ht.cameraPosition;
+          At.heading = Gt, At.headTopY = Rt[1] + et * zt, At.drawn = tt.isAlive(Ut) && tt.isEntityDrawn(Ut), At.ownFirstPerson = tt.isLocalPlayer(Ut) && tt.isAlive(Ut) && Math.hypot(pt[0] - Rt[0], pt[1] - Rt[1] - et, pt[2] - Rt[2]) < ct
         }
-        null === (le = Qe.pet) || void 0 === le || le.update(ae), null === (Re = Qe.aura) || void 0 === Re || Re.update(ae)
+        null === (Lt = pt.pet) || void 0 === Lt || Lt.update(At), null === (bt = pt.aura) || void 0 === bt || bt.update(At)
       }
       return {
-        onCreate(Qe) {
-          ee = Qe
+        onCreate(pt) {
+          tt = pt
         },
-        onAfterRender(Ye, re) {
-          const oe = Ye / 1e3;
-          le += oe, je -= oe, je <= 0 && (je = se, function(je) {
-            const le = [];
-            for (const Re of ee.getPlayerIds()) {
-              const ae = ee.getPlayerCosmetics(Re);
-              if (!ae) continue;
-              const ne = void 0 !== ae.pet && (0, Je.h)(ae.pet) ? ae.pet : null,
-                Ye = void 0 !== ae.aura && (0, Je.g)(ae.aura) ? ae.aura : null;
-              if (null === ne && null === Ye || !ee.readDrawnPosition(Re, Me)) continue;
-              const re = Math.hypot(Me[0] - je[0], Me[1] - je[1], Me[2] - je[2]),
-                oe = Qe.get(Re);
-              le.push({
-                id: Re,
-                pet: ne,
-                aura: Ye,
-                rise: null === ne ? 0 : (0, We.f)(ae, (Qe => ee.isArmourPartWorn(Re, Qe))),
-                petDist: null === ne ? 1 / 0 : re - (null !== oe && void 0 !== oe && oe.pet ? de : 0),
-                auraDist: null === Ye ? 1 / 0 : re - (null !== oe && void 0 !== oe && oe.aura ? de : 0)
+        onAfterRender(Gt, et) {
+          const kt = Gt / 1e3;
+          Lt += kt, ht -= kt, ht <= 0 && (ht = yt, function(ht) {
+            const Lt = [];
+            for (const bt of tt.getPlayerIds()) {
+              const At = tt.getPlayerCosmetics(bt);
+              if (!At) continue;
+              const Ut = void 0 !== At.pet && (0, Pt.h)(At.pet) ? At.pet : null,
+                Gt = void 0 !== At.aura && (0, Pt.d)(At.aura) ? At.aura : null;
+              if (null === Ut && null === Gt || !tt.readDrawnPosition(bt, Rt)) continue;
+              const et = Math.hypot(Rt[0] - ht[0], Rt[1] - ht[1], Rt[2] - ht[2]),
+                kt = pt.get(bt);
+              Lt.push({
+                id: bt,
+                pet: Ut,
+                aura: Gt,
+                rise: null === Ut ? 0 : (0, gt.f)(At, (pt => tt.isArmourPartWorn(bt, pt))),
+                petDist: null === Ut ? 1 / 0 : et - (null !== kt && void 0 !== kt && kt.pet ? wt : 0),
+                auraDist: null === Gt ? 1 / 0 : et - (null !== kt && void 0 !== kt && kt.aura ? wt : 0)
               })
             }
-            const ae = Ve(le, "petDist", ke),
-              ne = ee.particlesEnabled(),
-              Ye = ne ? Ve(le, "auraDist", Oe) : new Set,
-              re = ne ? Ve(le.filter((ee => {
-                var Qe;
-                return null !== ee.pet && ae.has(ee.id) && void 0 !== (null === (Qe = (0, Je.h)(ee.pet)) || void 0 === Qe ? void 0 : Qe.trail)
-              })), "petDist", Xe) : new Set,
-              oe = new Set;
+            const At = Et(Lt, "petDist", xt),
+              Ut = tt.particlesEnabled(),
+              Gt = Ut ? Et(Lt, "auraDist", Ht) : new Set,
+              et = Ut ? Et(Lt.filter((tt => {
+                var pt;
+                return null !== tt.pet && At.has(tt.id) && void 0 !== (null === (pt = (0, Pt.h)(tt.pet)) || void 0 === pt ? void 0 : pt.trail)
+              })), "petDist", Vt) : new Set,
+              kt = new Set;
             for (const {
-                id: Me,
-                pet: Re,
-                aura: pe,
-                rise: ce
+                id: Rt,
+                pet: bt,
+                aura: ot,
+                rise: It
               }
-              of le) {
-              var Ke, ie, Ae, we, fe;
-              const je = null !== (Ke = Qe.get(Me)) && void 0 !== Ke ? Ke : {
-                  id: Me,
+              of Lt) {
+              var mt, Tt, Ot, rt, ft;
+              const ht = null !== (mt = pt.get(Rt)) && void 0 !== mt ? mt : {
+                  id: Rt,
                   pet: null,
                   aura: null
                 },
-                le = ae.has(Me) ? Re : null,
-                ne = Ye.has(Me) ? pe : null;
-              var Ne, Pe, me;
-              (null === (ie = je.pet) || void 0 === ie ? void 0 : ie.name) !== le ? (null === (Ne = je.pet) || void 0 === Ne || Ne.dispose(), je.pet = null === le ? null : new ye(ee, Me, le)) : null === (Pe = je.pet) || void 0 === Pe || Pe.refreshNametag(), null === (Ae = je.pet) || void 0 === Ae || Ae.wearOver(ce), null === (we = je.pet) || void 0 === we || we.allowTrail(re.has(Me)), (null === (fe = je.aura) || void 0 === fe ? void 0 : fe.name) !== ne && (null === (me = je.aura) || void 0 === me || me.stop(), je.aura = null === ne ? null : new He(ee, ne)), (je.pet || je.aura) && (Qe.set(Me, je), oe.add(Me))
+                Lt = At.has(Rt) ? bt : null,
+                Ut = Gt.has(Rt) ? ot : null;
+              var Kt, it, qt;
+              (null === (Tt = ht.pet) || void 0 === Tt ? void 0 : Tt.name) !== Lt ? (null === (Kt = ht.pet) || void 0 === Kt || Kt.dispose(), ht.pet = null === Lt ? null : new nt(tt, Rt, Lt)) : null === (it = ht.pet) || void 0 === it || it.refreshNametag(), null === (Ot = ht.pet) || void 0 === Ot || Ot.wearOver(It), null === (rt = ht.pet) || void 0 === rt || rt.allowTrail(et.has(Rt)), (null === (ft = ht.aura) || void 0 === ft ? void 0 : ft.name) !== Ut && (null === (qt = ht.aura) || void 0 === qt || qt.stop(), ht.aura = null === Ut ? null : new Zt(tt, Ut)), (ht.pet || ht.aura) && (pt.set(Rt, ht), kt.add(Rt))
             }
-            for (const [ee, Me] of Qe) oe.has(ee) || (Re(Me), Qe.delete(ee))
-          }(re.cameraPosition)), ae.dt = oe, ae.timeS = le;
-          for (const ee of Qe.values()) ne(ee, re)
+            for (const [tt, Rt] of pt) kt.has(tt) || (bt(Rt), pt.delete(tt))
+          }(et.cameraPosition)), At.dt = kt, At.timeS = Lt;
+          for (const tt of pt.values()) Ut(tt, et)
         },
         onClose() {
-          for (const ee of Qe.values()) Re(ee);
-          Qe.clear()
+          for (const tt of pt.values()) bt(tt);
+          pt.clear()
         }
       }
     }
-    var Ze = je(11044);
-    const De = "skyblockLoot",
-      eQ = "autoPickupClick";
-    var QQ = je(2039);
+    var Jt = ht(11341);
+    const tp = "skyblockLoot",
+      pp = "autoPickupClick";
+    var hp = ht(2066);
 
-    function jQ(ee, Qe) {
+    function Lp(tt, pt) {
       return [{
         timeFraction: 0,
-        minColor: [255 * ee[0], 255 * ee[1], 255 * ee[2], 1],
-        maxColor: [255 * Qe[0], 255 * Qe[1], 255 * Qe[2], 1]
+        minColor: [255 * tt[0], 255 * tt[1], 255 * tt[2], 1],
+        maxColor: [255 * pt[0], 255 * pt[1], 255 * pt[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const lQ = [0, 0, 0],
-      MQ = {
+    const Rp = [0, 0, 0],
+      Ap = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1244,20 +1244,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: lQ,
-        dir2: lQ,
-        blendMode: ae.e.OneOne
+        dir1: Rp,
+        dir2: Rp,
+        blendMode: At.h.OneOne
       },
-      aQ = {
-        ...MQ,
-        colorGradients: jQ([1, .88, .38], [1, .65, .15])
+      bp = {
+        ...Ap,
+        colorGradients: Lp([1, .88, .38], [1, .65, .15])
       },
-      RQ = {
-        ...MQ,
-        colorGradients: jQ([.55, .95, 1], [.9, 1, 1])
+      Up = {
+        ...Ap,
+        colorGradients: Lp([.55, .95, 1], [.9, 1, 1])
       },
-      nQ = [.5, .5, .5],
-      YQ = {
+      Gp = [.5, .5, .5],
+      ep = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1268,24 +1268,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: jQ([1, .12, .12], [1, .35, .2]),
-        blendMode: ae.e.OneOne
+        colorGradients: Lp([1, .12, .12], [1, .35, .2]),
+        blendMode: At.h.OneOne
       };
-    class rQ {
+    class kp {
       constructor() {
         this.drops = new Map
       }
-      WK(ee, Qe) {
-        if ("overflowFlash" === Qe.kind) {
-          const [je, le, Me] = Qe.position, ae = ee.createParticles(YQ, {
-            pos: [je, le, Me],
-            half: nQ
+      dm(tt, pt) {
+        if ("overflowFlash" === pt.kind) {
+          const [ht, Lt, Rt] = pt.position, At = tt.createParticles(ep, {
+            pos: [ht, Lt, Rt],
+            half: Gp
           });
-          return ae.emit(18), void ae.stop()
+          return At.emit(18), void At.stop()
         }
-        this.drops.has(Qe.itemId) || this.drops.set(Qe.itemId, {
-          owner: Qe.owner,
-          cosmetic: Qe.cosmetic,
+        this.drops.has(pt.itemId) || this.drops.set(pt.itemId, {
+          owner: pt.owner,
+          cosmetic: pt.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1294,370 +1294,370 @@ export const modules = {
           particles: null
         })
       }
-      IK(ee) {
+      Pm(tt) {
         if (0 === this.drops.size) return;
-        const Qe = performance.now(),
-          je = ee.getCameraPosition();
-        let le = 0;
-        for (const ae of this.drops.values()) null !== ae.particles && le++;
-        for (const [ae, Re] of this.drops) {
-          const ne = ee.getPositionView(ae);
-          if (null === ne) {
-            var Me;
-            if (Re.seen || Qe - Re.markedAt > 5e3) null !== Re.particles && le--, null === (Me = Re.particles) || void 0 === Me || Me.stop(), this.drops.delete(ae);
+        const pt = performance.now(),
+          ht = tt.getCameraPosition();
+        let Lt = 0;
+        for (const At of this.drops.values()) null !== At.particles && Lt++;
+        for (const [At, bt] of this.drops) {
+          const Ut = tt.getPositionView(At);
+          if (null === Ut) {
+            var Rt;
+            if (bt.seen || pt - bt.markedAt > 5e3) null !== bt.particles && Lt--, null === (Rt = bt.particles) || void 0 === Rt || Rt.stop(), this.drops.delete(At);
             continue
           }
-          Re.cosmetic || !ee.isLocalPlayer(Re.owner) || Re.pickupDelayCleared || (ee.clearPickupDelay(ae), Re.pickupDelayCleared = !0);
-          const Ye = Re.lastPosition,
-            re = Re.seen && (ne[0] - Ye[0]) ** 2 + (ne[1] - Ye[1]) ** 2 + (ne[2] - Ye[2]) ** 2 > 4e-4,
-            oe = (ne[0] - je[0]) ** 2 + (ne[1] - je[1]) ** 2 + (ne[2] - je[2]) ** 2 < 2025;
-          Re.seen = !0, Ye[0] = ne[0], Ye[1] = ne[1], Ye[2] = ne[2], re && (Re.lastMovingAt = Qe), null !== Re.particles && (!oe || Qe - Re.lastMovingAt > 500) && (Re.particles.stop(), Re.particles = null, le--), re && oe && null === Re.particles && le < 32 && (Re.particles = ee.createParticles(Re.cosmetic ? RQ : aQ, {
-            pos: ne
-          }), le++), null !== Re.particles && (Re.particles.moveTo(ne), Re.particles.setEmitRate(re ? 12 : 0)), !re && null === Re.particles && Qe - Math.max(Re.lastMovingAt, Re.markedAt) > 2e3 && this.drops.delete(ae)
+          bt.cosmetic || !tt.isLocalPlayer(bt.owner) || bt.pickupDelayCleared || (tt.clearPickupDelay(At), bt.pickupDelayCleared = !0);
+          const Gt = bt.lastPosition,
+            et = bt.seen && (Ut[0] - Gt[0]) ** 2 + (Ut[1] - Gt[1]) ** 2 + (Ut[2] - Gt[2]) ** 2 > 4e-4,
+            kt = (Ut[0] - ht[0]) ** 2 + (Ut[1] - ht[1]) ** 2 + (Ut[2] - ht[2]) ** 2 < 2025;
+          bt.seen = !0, Gt[0] = Ut[0], Gt[1] = Ut[1], Gt[2] = Ut[2], et && (bt.lastMovingAt = pt), null !== bt.particles && (!kt || pt - bt.lastMovingAt > 500) && (bt.particles.stop(), bt.particles = null, Lt--), et && kt && null === bt.particles && Lt < 32 && (bt.particles = tt.createParticles(bt.cosmetic ? Up : bp, {
+            pos: Ut
+          }), Lt++), null !== bt.particles && (bt.particles.moveTo(Ut), bt.particles.setEmitRate(et ? 12 : 0)), !et && null === bt.particles && pt - Math.max(bt.lastMovingAt, bt.markedAt) > 2e3 && this.drops.delete(At)
         }
       }
       dispose() {
-        for (const Qe of this.drops.values()) {
-          var ee;
-          null === (ee = Qe.particles) || void 0 === ee || ee.stop()
+        for (const pt of this.drops.values()) {
+          var tt;
+          null === (tt = pt.particles) || void 0 === tt || tt.stop()
         }
         this.drops.clear()
       }
     }
-    const oQ = new Set;
+    const mp = new Set;
 
-    function KQ() {
-      let ee;
-      const Qe = new rQ;
+    function Tp() {
+      let tt;
+      const pt = new kp;
       return {
-        onCreate(Qe) {
-          ee = Qe
+        onCreate(pt) {
+          tt = pt
         },
-        onReceivedMessageFromServer(je, le) {
-          if (je === De) Qe.WK(ee, le);
-          else if (je === eQ) {
-            const ee = le,
-              Qe = `${ee.id}|${ee.value}`;
-            oQ.has(Qe) || (oQ.add(Qe), (0, QQ.h)({
-              id: ee.id,
-              value: ee.value
+        onReceivedMessageFromServer(ht, Lt) {
+          if (ht === tp) pt.dm(tt, Lt);
+          else if (ht === pp) {
+            const tt = Lt,
+              pt = `${tt.id}|${tt.value}`;
+            mp.has(pt) || (mp.add(pt), (0, hp.g)({
+              id: tt.id,
+              value: tt.value
             }))
           }
         },
-        IK() {
-          Qe.IK(ee)
+        Pm() {
+          pt.Pm(tt)
         },
         onClose() {
-          Qe.dispose()
+          pt.dispose()
         }
       }
     }
-    var iQ = je(42451),
-      AQ = je(40704);
-    const wQ = "worldBuilderSelection";
-    var fQ = je(41918),
-      NQ = je(42416);
-    const PQ = .06,
-      mQ = .02,
-      pQ = {
+    var Op = ht(42771),
+      rp = ht(41038);
+    const fp = "worldBuilderSelection";
+    var Kp = ht(42263),
+      ip = ht(42736);
+    const qp = .06,
+      op = .02,
+      Ip = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      cQ = {
+      Qp = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      vQ = (fQ.l + mQ) / fQ.l,
-      SQ = (0, fQ.c)().map((ee => {
-        let [Qe, je, le, Me, ae, Re] = ee;
-        return [Qe * vQ, je * vQ, le * vQ, Me * vQ, ae * vQ, Re * vQ]
+      Yp = (Kp.g + op) / Kp.g,
+      Bp = (0, Kp.c)().map((tt => {
+        let [pt, ht, Lt, Rt, At, bt] = tt;
+        return [pt * Yp, ht * Yp, Lt * Yp, Rt * Yp, At * Yp, bt * Yp]
       })),
-      hQ = [{
+      Dp = [{
         rgb: [1, .45, .35],
-        alpha: fQ.o
+        alpha: Kp.h
       }, {
         rgb: [.35, .65, 1],
-        alpha: fQ.o
+        alpha: Kp.h
       }];
 
-    function GQ() {
-      let ee, Qe = [];
-      const je = [null, null];
+    function Mp() {
+      let tt, pt = [];
+      const ht = [null, null];
 
-      function Me(Qe, le) {
-        const Me = je[Qe];
-        null !== Me ? ee.setGameMesh(Me, le ? {
-          anchor: le,
+      function Rt(pt, Lt) {
+        const Rt = ht[pt];
+        null !== Rt ? tt.setGameMesh(Rt, Lt ? {
+          anchor: Lt,
           visible: !0
         } : {
           visible: !1
-        }) : le && (je[Qe] = (0, NQ.m)(ee, SQ, hQ[Qe], le))
+        }) : Lt && (ht[pt] = (0, ip.m)(tt, Bp, Dp[pt], Lt))
       }
       return {
-        onCreate(Qe) {
-          ee = Qe
+        onCreate(pt) {
+          tt = pt
         },
-        onReceivedMessageFromServer(je, ae) {
-          je === wQ && function(je) {
-            let [ae, Re] = je;
-            for (const le of Qe) ee.disposeGameMesh(le);
-            if (Qe = [], ae && Re) {
+        onReceivedMessageFromServer(ht, At) {
+          ht === fp && function(ht) {
+            let [At, bt] = ht;
+            for (const Lt of pt) tt.disposeGameMesh(Lt);
+            if (pt = [], At && bt) {
               const {
-                low: je,
-                high: Me
-              } = (0, le.ic)(ae, Re), ne = [Me[0] + 1, Me[1] + 1, Me[2] + 1], Ye = [(je[0] + ne[0]) / 2, (je[1] + ne[1]) / 2, (je[2] + ne[2]) / 2], re = [ne[0] - je[0] + 2 * mQ, ne[1] - je[1] + 2 * mQ, ne[2] - je[2] + 2 * mQ];
-              Qe = [(0, NQ.j)(ee, [
-                [Ye, re]
-              ], cQ), (0, NQ.j)(ee, (0, NQ.p)(je, ne, PQ), pQ)]
+                low: ht,
+                high: Rt
+              } = (0, Lt.ic)(At, bt), Ut = [Rt[0] + 1, Rt[1] + 1, Rt[2] + 1], Gt = [(ht[0] + Ut[0]) / 2, (ht[1] + Ut[1]) / 2, (ht[2] + Ut[2]) / 2], et = [Ut[0] - ht[0] + 2 * op, Ut[1] - ht[1] + 2 * op, Ut[2] - ht[2] + 2 * op];
+              pt = [(0, ip.j)(tt, [
+                [Gt, et]
+              ], Qp), (0, ip.j)(tt, (0, ip.o)(ht, Ut, qp), Ip)]
             }
-            Me(0, ae), Me(1, (0, AQ.d)(ae, Re) ? null : Re)
-          }(ae)
+            Rt(0, At), Rt(1, (0, rp.c)(At, bt) ? null : bt)
+          }(At)
         }
       }
     }
 
-    function FQ(ee, Qe, je, le) {
+    function Cp(tt, pt, ht, Lt) {
       return {
-        cosmeticCompanions: ue(),
-        dialogue: ce(le.localPlayerId),
-        fishing: Pe(le.localPlayerId),
-        furnaceSmoke: Ue(),
-        ironChest: Me(),
-        lavaParticles: (0, iQ.d)(le.localPlayerId),
-        localBlockBroken: (0, Ze.c)(),
-        magnetLoot: KQ(),
-        worldBuilderSelection: GQ()
+        cosmeticCompanions: St(),
+        dialogue: It(Lt.localPlayerId),
+        fishing: it(Lt.localPlayerId),
+        furnaceSmoke: Wt(),
+        ironChest: Rt(),
+        lavaParticles: (0, Op.e)(Lt.localPlayerId),
+        localBlockBroken: (0, Jt.b)(),
+        magnetLoot: Tp(),
+        worldBuilderSelection: Mp()
       }
     }
 
-    function gQ(ee, Qe) {
-      for (const Me of [ee, ...null !== Qe && void 0 !== Qe ? Qe : []]) try {
-        var je;
-        null === Me || void 0 === Me || null === (je = Me.onClose) || void 0 === je || je.call(Me)
-      } catch (le) {
-        console.error("Error in client onClose callback", le)
+    function jp(tt, pt) {
+      for (const Rt of [tt, ...null !== pt && void 0 !== pt ? pt : []]) try {
+        var ht;
+        null === Rt || void 0 === Rt || null === (ht = Rt.onClose) || void 0 === ht || ht.call(Rt)
+      } catch (Lt) {
+        console.error("Error in client onClose callback", Lt)
       }
     }
   },
-  42416: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Ye,
-      d: () => Re,
-      e: () => ne,
-      h: () => re,
-      j: () => Ke,
-      m: () => ie,
-      p: () => oe
+  42736: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Gt,
+      f: () => bt,
+      g: () => Ut,
+      h: () => et,
+      j: () => mt,
+      m: () => Tt,
+      o: () => kt
     });
-    const le = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      Me = [0, 1, 2, 0, 2, 3],
-      ae = [4, 5];
+    const Lt = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      Rt = [0, 1, 2, 0, 2, 3],
+      At = [4, 5];
 
-    function Re(ee, Qe, je, le, Me) {
-      for (let Re = 0; Re < 6; Re++) ae.includes(Re) === Me && Ae(ee, Qe, je, le, Re)
+    function bt(tt, pt, ht, Lt, Rt) {
+      for (let bt = 0; bt < 6; bt++) At.includes(bt) === Rt && Ot(tt, pt, ht, Lt, bt)
     }
 
-    function ne(ee, Qe, je, le) {
-      for (let Me = 0; Me < 6; Me++) Ae(ee, Qe, je, le, Me)
+    function Ut(tt, pt, ht, Lt) {
+      for (let Rt = 0; Rt < 6; Rt++) Ot(tt, pt, ht, Lt, Rt)
     }
 
-    function Ye(ee, Qe, je, le, Me) {
-      for (let ae = 0; ae < 3; ae++) {
-        const [Re, Ye] = [(ae + 1) % 3, (ae + 2) % 3];
-        for (const re of [-1, 1])
-          for (const oe of [-1, 1]) {
-            const Ke = [je[0], je[1], je[2]];
-            Ke[Re] += re * le[Re] / 2, Ke[Ye] += oe * le[Ye] / 2;
-            const ie = [Me, Me, Me];
-            ie[ae] = le[ae] + Me, ne(ee, Qe, Ke, ie)
+    function Gt(tt, pt, ht, Lt, Rt) {
+      for (let At = 0; At < 3; At++) {
+        const [bt, Gt] = [(At + 1) % 3, (At + 2) % 3];
+        for (const et of [-1, 1])
+          for (const kt of [-1, 1]) {
+            const mt = [ht[0], ht[1], ht[2]];
+            mt[bt] += et * Lt[bt] / 2, mt[Gt] += kt * Lt[Gt] / 2;
+            const Tt = [Rt, Rt, Rt];
+            Tt[At] = Lt[At] + Rt, Ut(tt, pt, mt, Tt)
           }
       }
     }
 
-    function re(ee, Qe, je, ae, Re) {
-      for (let ne = 0; ne < 6; ne++)
-        for (const Ye of [0, 1]) {
-          const [re, oe, Ke] = [Ye + 2, Ye + 1, (Ye + 3) % 4], ie = ee.length / 3;
-          for (const [Qe, Me] of [
-              [Ye, oe],
-              [re, oe],
-              [re, Ke],
-              [Ye, Ke]
+    function et(tt, pt, ht, At, bt) {
+      for (let Ut = 0; Ut < 6; Ut++)
+        for (const Gt of [0, 1]) {
+          const [et, kt, mt] = [Gt + 2, Gt + 1, (Gt + 3) % 4], Tt = tt.length / 3;
+          for (const [pt, Rt] of [
+              [Gt, kt],
+              [et, kt],
+              [et, mt],
+              [Gt, mt]
             ])
-            for (let Ye = 0; Ye < 3; Ye++) {
-              const re = le[3 * (4 * ne + Qe) + Ye],
-                oe = le[3 * (4 * ne + Me) + Ye];
-              ee.push((re + (oe - re) * Re) * ae / 2 + je[Ye])
+            for (let Gt = 0; Gt < 3; Gt++) {
+              const et = Lt[3 * (4 * Ut + pt) + Gt],
+                kt = Lt[3 * (4 * Ut + Rt) + Gt];
+              tt.push((et + (kt - et) * bt) * At / 2 + ht[Gt])
             }
-          for (const ee of Me) Qe.push(ie + ee)
+          for (const tt of Rt) pt.push(Tt + tt)
         }
     }
 
-    function oe(ee, Qe, je) {
-      const le = [Qe[0] - ee[0], Qe[1] - ee[1], Qe[2] - ee[2]],
-        Me = [(ee[0] + Qe[0]) / 2, (ee[1] + Qe[1]) / 2, (ee[2] + Qe[2]) / 2],
-        ae = [];
-      for (let Re = 0; Re < 3; Re++) {
-        const ne = (Re + 1) % 3,
-          Ye = (Re + 2) % 3;
-        for (const re of [ee[ne], Qe[ne]])
-          for (const oe of [ee[Ye], Qe[Ye]]) {
-            const ee = [0, 0, 0],
-              Qe = [je, je, je];
-            ee[Re] = Me[Re], Qe[Re] = le[Re] + je, ee[ne] = re, ee[Ye] = oe, ae.push([ee, Qe])
+    function kt(tt, pt, ht) {
+      const Lt = [pt[0] - tt[0], pt[1] - tt[1], pt[2] - tt[2]],
+        Rt = [(tt[0] + pt[0]) / 2, (tt[1] + pt[1]) / 2, (tt[2] + pt[2]) / 2],
+        At = [];
+      for (let bt = 0; bt < 3; bt++) {
+        const Ut = (bt + 1) % 3,
+          Gt = (bt + 2) % 3;
+        for (const et of [tt[Ut], pt[Ut]])
+          for (const kt of [tt[Gt], pt[Gt]]) {
+            const tt = [0, 0, 0],
+              pt = [ht, ht, ht];
+            tt[bt] = Rt[bt], pt[bt] = Lt[bt] + ht, tt[Ut] = et, tt[Gt] = kt, At.push([tt, pt])
           }
       }
-      return ae
+      return At
     }
 
-    function Ke(ee, Qe, je) {
-      const le = Qe[0][0],
-        Me = [],
-        ae = [];
-      for (const [Re, Ye] of Qe) ne(Me, ae, [Re[0] - le[0], Re[1] - le[1], Re[2] - le[2]], Ye);
-      return ee.createGameMesh({
-        positions: Me,
-        indices: ae
-      }, je, le)
+    function mt(tt, pt, ht) {
+      const Lt = pt[0][0],
+        Rt = [],
+        At = [];
+      for (const [bt, Gt] of pt) Ut(Rt, At, [bt[0] - Lt[0], bt[1] - Lt[1], bt[2] - Lt[2]], Gt);
+      return tt.createGameMesh({
+        positions: Rt,
+        indices: At
+      }, ht, Lt)
     }
 
-    function ie(ee, Qe, je, le) {
-      const Me = [],
-        ae = [];
-      for (const [Re, Ye, re, oe, Ke, ie] of Qe) ne(Me, ae, [oe + .5, Ke + .5, ie + .5], [Re, Ye, re]);
-      return ee.createGameMesh({
-        positions: Me,
-        indices: ae
-      }, je, le)
+    function Tt(tt, pt, ht, Lt) {
+      const Rt = [],
+        At = [];
+      for (const [bt, Gt, et, kt, mt, Tt] of pt) Ut(Rt, At, [kt + .5, mt + .5, Tt + .5], [bt, Gt, et]);
+      return tt.createGameMesh({
+        positions: Rt,
+        indices: At
+      }, ht, Lt)
     }
 
-    function Ae(ee, Qe, je, ae, Re) {
-      let [ne, Ye, re] = je, [oe, Ke, ie] = ae;
-      const Ae = ee.length / 3;
-      for (let Me = 4 * Re; Me < 4 * Re + 4; Me++) ee.push(le[3 * Me] * oe / 2 + ne, le[3 * Me + 1] * Ke / 2 + Ye, le[3 * Me + 2] * ie / 2 + re);
-      for (const le of Me) Qe.push(Ae + le)
+    function Ot(tt, pt, ht, At, bt) {
+      let [Ut, Gt, et] = ht, [kt, mt, Tt] = At;
+      const Ot = tt.length / 3;
+      for (let Rt = 4 * bt; Rt < 4 * bt + 4; Rt++) tt.push(Lt[3 * Rt] * kt / 2 + Ut, Lt[3 * Rt + 1] * mt / 2 + Gt, Lt[3 * Rt + 2] * Tt / 2 + et);
+      for (const Lt of Rt) pt.push(Ot + Lt)
     }
   },
-  42451: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => de
+  42771: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => wt
     });
-    var le = je(909),
-      Me = je(117),
-      ae = je(3600),
-      Re = je(41641),
-      ne = je(42458),
-      Ye = je(862),
-      re = je(39981),
-      oe = je(28);
-    const Ke = [.5, .75],
-      ie = [.9, 1.1],
-      Ae = Ye.h.hP * Ye.h.playerEyeToHeightRatio;
-    class we {
-      constructor(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ne;
-        this.localPlayerId = ee, this.ambientLoops = Qe, this.loops = [null, null], this.levels = [0, 0], this.volumeWatch = null, this.adWatch = null, this.placed = [
+    var Lt = ht(900),
+      Rt = ht(97),
+      At = ht(3658),
+      bt = ht(41982),
+      Ut = ht(42776),
+      Gt = ht(864),
+      et = ht(40308),
+      kt = ht(26);
+    const mt = [.5, .75],
+      Tt = [.9, 1.1],
+      Ot = Gt.e.Di * Gt.e.playerEyeToHeightRatio;
+    class rt {
+      constructor(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Kt;
+        this.localPlayerId = tt, this.ambientLoops = pt, this.loops = [null, null], this.levels = [0, 0], this.volumeWatch = null, this.adWatch = null, this.placed = [
           [0, 0, 0],
           [0, 0, 0]
         ], this.ear = [0, 0, 0], this.upStretch = 1, this.downStretch = 1, this.nearest = [0, 0, 0], this.nearestSq = 1 / 0, this.nearestCell = [0, 0, 0], this.nearestId = 0, this.firstCell = [0, 0, 0], this.firstId = 0, this.secondCell = [0, 0, 0], this.secondId = 0, this.second = [0, 0, 0], this.popAt = [0, 0, 0], this.popSettings = {
-          UQ: this.popAt,
+          gA: this.popAt,
           maxHearDist: 6,
           refDistance: 2
         }, this.loopsOn = !0, this.relevel = () => {
-          var ee, Qe;
-          null === (ee = this.loops[0]) || void 0 === ee || ee.setRelativeVolume(this.levels[0]), null === (Qe = this.loops[1]) || void 0 === Qe || Qe.setRelativeVolume(this.levels[1])
+          var tt, pt;
+          null === (tt = this.loops[0]) || void 0 === tt || tt.setRelativeVolume(this.levels[0]), null === (pt = this.loops[1]) || void 0 === pt || pt.setRelativeVolume(this.levels[1])
         }
       }
-      beginSweep(ee, Qe, je) {
-        pe(this.ear, ee[0], ee[1] + Ae, ee[2]), this.downStretch = Math.max(1, 9 / Math.max(this.ear[1] - Qe, .001)), this.upStretch = Math.max(1, 9 / Math.max(je + 2 - this.ear[1], .001)), this.nearestSq = 1 / 0, this.loopsOn = this.ambientLoops()
+      beginSweep(tt, pt, ht) {
+        ot(this.ear, tt[0], tt[1] + Ot, tt[2]), this.downStretch = Math.max(1, 9 / Math.max(this.ear[1] - pt, .001)), this.upStretch = Math.max(1, 9 / Math.max(ht + 2 - this.ear[1], .001)), this.nearestSq = 1 / 0, this.loopsOn = this.ambientLoops()
       }
-      offer(ee, Qe, je, le) {
+      offer(tt, pt, ht, Lt) {
         if (!this.loopsOn) return;
-        const Me = this.earSq(ee + .5, Qe + 1, je + .5);
-        Me < this.nearestSq && (this.nearestSq = Me, pe(this.nearest, ee + .5, Qe + 1, je + .5), pe(this.nearestCell, ee, Qe, je), this.nearestId = le)
+        const Rt = this.earSq(tt + .5, pt + 1, ht + .5);
+        Rt < this.nearestSq && (this.nearestSq = Rt, ot(this.nearest, tt + .5, pt + 1, ht + .5), ot(this.nearestCell, tt, pt, ht), this.nearestId = Lt)
       }
-      endSweep(ee, Qe, je) {
-        !this.loopsOn || this.nearestSq >= 81 ? this.stop() : (this.loops[1] && Pe(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < Pe(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), me(this.secondCell, this.firstCell), this.secondId = this.firstId, me(this.second, this.placed[1])), this.place(ee, 0, this.nearest), me(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(ee, Qe, je) ? this.place(ee, 1, this.second) : this.stopLoop(1))
+      endSweep(tt, pt, ht) {
+        !this.loopsOn || this.nearestSq >= 81 ? this.stop() : (this.loops[1] && it(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < it(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), qt(this.secondCell, this.firstCell), this.secondId = this.firstId, qt(this.second, this.placed[1])), this.place(tt, 0, this.nearest), qt(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(tt, pt, ht) ? this.place(tt, 1, this.second) : this.stopLoop(1))
       }
-      pop(ee, Qe) {
-        var je;
-        if (Pe(Qe[0], Qe[1], Qe[2], this.ear) > 36) return;
-        const le = (0, re.f)("lavaPop");
-        le && (me(this.popAt, Qe), null === (je = ee.playSound(this.localPlayerId, le, ce(Ke), ce(ie), this.popSettings)) || void 0 === je || je.setPannerAttr(fe))
+      pop(tt, pt) {
+        var ht;
+        if (it(pt[0], pt[1], pt[2], this.ear) > 36) return;
+        const Lt = (0, et.e)("lavaPop");
+        Lt && (qt(this.popAt, pt), null === (ht = tt.playSound(this.localPlayerId, Lt, It(mt), It(Tt), this.popSettings)) || void 0 === ht || ht.setPannerAttr(ft))
       }
-      loopAt(ee) {
-        return this.loops[ee] ? this.placed[ee] : null
+      loopAt(tt) {
+        return this.loops[tt] ? this.placed[tt] : null
       }
       stop() {
-        this.stopLoop(0), this.stopLoop(1), this.volumeWatch && (oe.i.unsubscribe(this.volumeWatch), this.volumeWatch = null), this.adWatch && (oe.i.unsubscribe(this.adWatch), this.adWatch = null)
+        this.stopLoop(0), this.stopLoop(1), this.volumeWatch && (kt.m.unsubscribe(this.volumeWatch), this.volumeWatch = null), this.adWatch && (kt.m.unsubscribe(this.adWatch), this.adWatch = null)
       }
-      pickSecond(ee, Qe, je) {
+      pickSecond(tt, pt, ht) {
         let {
-          xs: le,
-          ys: Me,
-          zs: ae,
-          blockIds: Re
-        } = Qe, ne = -1, Ye = 81;
-        for (let fe = 0; fe < je; fe++) {
-          const ee = le[fe] + .5,
-            Qe = Me[fe] + 1,
-            je = ae[fe] + .5;
-          if (Pe(ee, Qe, je, this.nearest) < 25) continue;
-          const Re = this.earSq(ee, Qe, je);
-          Re < Ye && (Ye = Re, ne = fe)
+          xs: Lt,
+          ys: Rt,
+          zs: At,
+          blockIds: bt
+        } = pt, Ut = -1, Gt = 81;
+        for (let ft = 0; ft < ht; ft++) {
+          const tt = Lt[ft] + .5,
+            pt = Rt[ft] + 1,
+            ht = At[ft] + .5;
+          if (it(tt, pt, ht, this.nearest) < 25) continue;
+          const bt = this.earSq(tt, pt, ht);
+          bt < Gt && (Gt = bt, Ut = ft)
         }
-        const [re, oe, Ke] = this.secondCell, [ie, Ae, we] = this.second;
-        return !!(this.loops[1] && ee.getBlockId(re, oe, Ke) === this.secondId && 0 === ee.getBlockId(re, oe + 1, Ke) && Pe(ie, Ae, we, this.nearest) >= 25 && Math.sqrt(this.earSq(ie, Ae, we)) < Math.min(9, Math.sqrt(Ye) + 2)) || !(ne < 0) && (pe(this.secondCell, le[ne], Me[ne], ae[ne]), this.secondId = Re[ne], pe(this.second, le[ne] + .5, Me[ne] + 1, ae[ne] + .5), !0)
+        const [et, kt, mt] = this.secondCell, [Tt, Ot, rt] = this.second;
+        return !!(this.loops[1] && tt.getBlockId(et, kt, mt) === this.secondId && 0 === tt.getBlockId(et, kt + 1, mt) && it(Tt, Ot, rt, this.nearest) >= 25 && Math.sqrt(this.earSq(Tt, Ot, rt)) < Math.min(9, Math.sqrt(Gt) + 2)) || !(Ut < 0) && (ot(this.secondCell, Lt[Ut], Rt[Ut], At[Ut]), this.secondId = bt[Ut], ot(this.second, Lt[Ut] + .5, Rt[Ut] + 1, At[Ut] + .5), !0)
       }
-      place(ee, Qe, je) {
-        const le = Math.sqrt(this.earSq(je[0], je[1], je[2])),
-          Me = Math.max(0, Math.min(1, (9 - le) / 5)),
-          ae = Math.sqrt(Pe(je[0], je[1] + Ae, je[2], this.ear)),
-          Re = .6 * Me * Math.min(1, 4 / ae);
-        me(this.placed[Qe], je);
-        const ne = this.loops[Qe];
-        ne ? Math.abs(Re - this.levels[Qe]) > .002 && (this.levels[Qe] = Re, ne.setRelativeVolume(Re)) : (this.levels[Qe] = Re, this.loops[Qe] = ee.playSound(this.localPlayerId, "lavaNear", Re, 1, void 0, !0), this.volumeWatch ??= oe.i.subscribe("appManagerUpdated|soundVolume", this.relevel), this.adWatch ??= oe.i.subscribe("appManagerUpdated|soundOnFromAd", this.relevel))
+      place(tt, pt, ht) {
+        const Lt = Math.sqrt(this.earSq(ht[0], ht[1], ht[2])),
+          Rt = Math.max(0, Math.min(1, (9 - Lt) / 5)),
+          At = Math.sqrt(it(ht[0], ht[1] + Ot, ht[2], this.ear)),
+          bt = .6 * Rt * Math.min(1, 4 / At);
+        qt(this.placed[pt], ht);
+        const Ut = this.loops[pt];
+        Ut ? Math.abs(bt - this.levels[pt]) > .002 && (this.levels[pt] = bt, Ut.setRelativeVolume(bt)) : (this.levels[pt] = bt, this.loops[pt] = tt.playSound(this.localPlayerId, "lavaNear", bt, 1, void 0, !0), this.volumeWatch ??= kt.m.subscribe("appManagerUpdated|soundVolume", this.relevel), this.adWatch ??= kt.m.subscribe("appManagerUpdated|soundOnFromAd", this.relevel))
       }
-      earSq(ee, Qe, je) {
-        const le = Qe - this.ear[1];
-        return (ee - this.ear[0]) ** 2 + (le * (le > 0 ? this.upStretch : this.downStretch)) ** 2 + (je - this.ear[2]) ** 2
+      earSq(tt, pt, ht) {
+        const Lt = pt - this.ear[1];
+        return (tt - this.ear[0]) ** 2 + (Lt * (Lt > 0 ? this.upStretch : this.downStretch)) ** 2 + (ht - this.ear[2]) ** 2
       }
-      stopLoop(ee) {
-        var Qe;
-        null === (Qe = this.loops[ee]) || void 0 === Qe || Qe.stop(), this.loops[ee] = null
+      stopLoop(tt) {
+        var pt;
+        null === (pt = this.loops[tt]) || void 0 === pt || pt.stop(), this.loops[tt] = null
       }
     }
-    const fe = {
+    const ft = {
       panningModel: "equalpower",
       refDistance: 2
     };
 
-    function Ne() {
+    function Kt() {
       return !0
     }
 
-    function Pe(ee, Qe, je, le) {
-      return (ee - le[0]) ** 2 + (Qe - le[1]) ** 2 + (je - le[2]) ** 2
+    function it(tt, pt, ht, Lt) {
+      return (tt - Lt[0]) ** 2 + (pt - Lt[1]) ** 2 + (ht - Lt[2]) ** 2
     }
 
-    function me(ee, Qe) {
-      ee[0] = Qe[0], ee[1] = Qe[1], ee[2] = Qe[2]
+    function qt(tt, pt) {
+      tt[0] = pt[0], tt[1] = pt[1], tt[2] = pt[2]
     }
 
-    function pe(ee, Qe, je, le) {
-      ee[0] = Qe, ee[1] = je, ee[2] = le
+    function ot(tt, pt, ht, Lt) {
+      tt[0] = pt, tt[1] = ht, tt[2] = Lt
     }
 
-    function ce(ee) {
-      let [Qe, je] = ee;
-      return Qe + Math.random() * (je - Qe)
+    function It(tt) {
+      let [pt, ht] = tt;
+      return pt + Math.random() * (ht - pt)
     }
-    const ve = 17,
-      Se = Math.ceil(4.25),
-      he = 64,
-      Ge = 6 - .3 * Math.SQRT2,
-      Fe = {
+    const Qt = 17,
+      Yt = Math.ceil(4.25),
+      Bt = 64,
+      Dt = 6 - .3 * Math.SQRT2,
+      Mt = {
         colours: [
           [255, 205, 95],
           [255, 120, 35]
@@ -1669,10 +1669,10 @@ export const modules = {
         lift: -.1,
         spread: .3,
         count: 1,
-        blendMode: ae.e.Add,
+        blendMode: At.h.Add,
         soft: !1
       },
-      ge = {
+      Ct = {
         colours: [
           [255, 185, 60],
           [255, 85, 20]
@@ -1684,10 +1684,10 @@ export const modules = {
         lift: -9,
         spread: .55,
         count: 6,
-        blendMode: ae.e.Add,
+        blendMode: At.h.Add,
         soft: !1
       },
-      te = {
+      jt = {
         colours: [
           [72, 66, 64],
           [46, 43, 43]
@@ -1699,49 +1699,49 @@ export const modules = {
         lift: .1,
         spread: .15,
         count: 1,
-        blendMode: ae.e.Standard,
+        blendMode: At.h.Standard,
         soft: !1,
         texture: "pixel_puff_6"
       },
-      Be = {
-        ...te,
+      lt = {
+        ...jt,
         size: [.165, .3],
         life: [2.2, 3.4],
         power: [.3, .5],
         lift: .08,
         spread: .12
       },
-      ze = [.45, 0, .45],
-      Le = [.04, 0, .04],
-      Te = [.08, 0, .08],
-      Ue = [.35, 0, .35];
+      Xt = [.45, 0, .45],
+      st = [.04, 0, .04],
+      dt = [.08, 0, .08],
+      Wt = [.35, 0, .35];
 
-    function qe(ee, Qe) {
-      return Math.ceil((Qe * ee.life[1] + 1) * ee.count)
+    function ut(tt, pt) {
+      return Math.ceil((pt * tt.life[1] + 1) * tt.count)
     }
-    const Je = qe(Fe, 4),
-      We = qe(ge, .5),
-      Ce = qe(te, .5),
-      ye = qe(Be, .6);
+    const Pt = ut(Mt, 4),
+      gt = ut(Ct, .5),
+      Ft = ut(jt, .5),
+      nt = ut(lt, .6);
 
-    function Ie(ee, Qe, je, le, Me, ae, Re) {
-      ee.xs[Qe] = je, ee.ys[Qe] = le, ee.zs[Qe] = Me, ee.blockIds[Qe] = ae, ee.surfaceYs[Qe] = Re
+    function vt(tt, pt, ht, Lt, Rt, At, bt) {
+      tt.xs[pt] = ht, tt.ys[pt] = Lt, tt.zs[pt] = Rt, tt.blockIds[pt] = At, tt.surfaceYs[pt] = bt
     }
 
-    function He() {
+    function Zt() {
       return {
-        xs: new Int32Array(he),
-        ys: new Int32Array(he),
-        zs: new Int32Array(he),
-        blockIds: new Uint16Array(he),
-        surfaceYs: new Float32Array(he)
+        xs: new Int32Array(Bt),
+        ys: new Int32Array(Bt),
+        zs: new Int32Array(Bt),
+        blockIds: new Uint16Array(Bt),
+        surfaceYs: new Float32Array(Bt)
       }
     }
-    class se {
-      constructor(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.localPlayerId = ee, this.sounds = Qe, this.lava = new Uint8Array(65536), this.fluidColumn = (0, Re.s)(), this.embers = new ne.g(Fe, Je, ze), this.pops = new ne.g(ge, We, Le), this.popSmoke = new ne.g(te, Ce, Te), this.smoke = new ne.g(Be, ye, Ue), this.live = He(), this.count = 0, this.next = He(), this.seen = 0, this.nearLive = He(), this.nearCount = 0, this.nearNext = He(), this.nearSeen = 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(Se * ve), this.heights = new Int32Array(Se * ve), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0];
-        for (const je of (0, Re.l)("lava")) this.lava[je] = 1
+    class yt {
+      constructor(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.localPlayerId = tt, this.sounds = pt, this.lava = new Uint8Array(65536), this.fluidColumn = (0, bt.q)(), this.embers = new Ut.f(Mt, Pt, Xt), this.pops = new Ut.f(Ct, gt, st), this.popSmoke = new Ut.f(jt, Ft, dt), this.smoke = new Ut.f(lt, nt, Wt), this.live = Zt(), this.count = 0, this.next = Zt(), this.seen = 0, this.nearLive = Zt(), this.nearCount = 0, this.nearNext = Zt(), this.nearSeen = 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(Yt * Qt), this.heights = new Int32Array(Yt * Qt), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0];
+        for (const ht of (0, bt.i)("lava")) this.lava[ht] = 1
       }
       get sourceCount() {
         return this.count
@@ -1749,318 +1749,318 @@ export const modules = {
       drawNoParticles() {
         this.embers.hide(), this.pops.hide(), this.popSmoke.hide(), this.smoke.hide()
       }
-      onAfterRender(ee, Qe) {
+      onAfterRender(tt, pt) {
         this.frame++;
-        const je = ee.particlesEnabled();
-        if (je || this.sounds) {
-          if (this.band < 4) this.sweepBand(ee);
+        const ht = tt.particlesEnabled();
+        if (ht || this.sounds) {
+          if (this.band < 4) this.sweepBand(tt);
           else {
-            const Qe = performance.now();
-            if (Qe - this.lastSweepMs >= 500) {
-              const je = ee.getPositionView(this.localPlayerId);
-              if (!je) return void this.reset();
-              this.lastSweepMs = Qe, this.startSweep(je), this.sweepBand(ee)
+            const pt = performance.now();
+            if (pt - this.lastSweepMs >= 500) {
+              const ht = tt.getPositionView(this.localPlayerId);
+              if (!ht) return void this.reset();
+              this.lastSweepMs = pt, this.startSweep(ht), this.sweepBand(tt)
             }
           }
-          this.emit(ee, Math.min(Qe, 250) / 1e3, je)
+          this.emit(tt, Math.min(pt, 250) / 1e3, ht)
         } else this.reset()
       }
       dispose() {
         this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset()
       }
       reset() {
-        var ee;
-        this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, null === (ee = this.sounds) || void 0 === ee || ee.stop()
+        var tt;
+        this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, null === (tt = this.sounds) || void 0 === tt || tt.stop()
       }
-      startSweep(ee) {
-        var Qe;
-        this.x0 = Math.floor(ee[0]) - 8, this.y0 = Math.floor(ee[1]) - 5, this.z0 = Math.floor(ee[2]) - 8, this.seen = 0, this.nearSeen = 0, this.ear[0] = ee[0], this.ear[1] = ee[1] + Ae, this.ear[2] = ee[2], this.feetY = ee[1], this.band = 0, null === (Qe = this.sounds) || void 0 === Qe || Qe.beginSweep(ee, this.y0, this.y0 + 5 + 3)
+      startSweep(tt) {
+        var pt;
+        this.x0 = Math.floor(tt[0]) - 8, this.y0 = Math.floor(tt[1]) - 5, this.z0 = Math.floor(tt[2]) - 8, this.seen = 0, this.nearSeen = 0, this.ear[0] = tt[0], this.ear[1] = tt[1] + Ot, this.ear[2] = tt[2], this.feetY = tt[1], this.band = 0, null === (pt = this.sounds) || void 0 === pt || pt.beginSweep(tt, this.y0, this.y0 + 5 + 3)
       }
-      sweepBand(ee) {
+      sweepBand(tt) {
         const {
-          ids: Qe,
-          heights: je,
-          next: le,
-          nearNext: Me,
-          ear: ae,
-          x0: ne,
-          y0: Ye
-        } = this, re = this.z0 + this.band * Se, oe = Math.min(re + Se, this.z0 + ve), Ke = (oe - re) * ve;
-        ee.readColumnTops(ne, re, ne + ve, oe, Ye, Ye + 5 + 3 + 1, this.lava, Qe, je);
-        const ie = ee.drawsLoweredFluidTops();
-        for (let fe = 0; fe < Ke; fe++) {
-          var Ae;
-          const Ye = Qe[fe];
-          if (0 === Ye) continue;
-          const oe = ne + fe % ve,
-            Ke = je[fe],
-            we = re + Math.floor(fe / ve);
-          if (!ee.isBlockInLoadedChunk(oe, Ke + 1, we) || 0 !== ee.getBlockId(oe, Ke + 1, we)) continue;
-          null === (Ae = this.sounds) || void 0 === Ae || Ae.offer(oe, Ke, we, Ye), this.seen++;
-          const Ne = this.seen <= he ? this.seen - 1 : Math.floor(Math.random() * this.seen),
-            Pe = Ke + 1 - (ie ? (this.fluidColumn[Ye] & Re.e) / 16 : 0);
-          Ne < he && Ie(le, Ne, oe, Ke, we, Ye, Pe);
-          const me = oe + .5 - ae[0],
-            pe = we + .5 - ae[2],
-            ce = Math.max(Math.abs(Pe - ae[1]), Math.abs(Pe - this.feetY));
-          if (me * me + ce * ce + pe * pe <= Ge * Ge) {
+          ids: pt,
+          heights: ht,
+          next: Lt,
+          nearNext: Rt,
+          ear: At,
+          x0: Ut,
+          y0: Gt
+        } = this, et = this.z0 + this.band * Yt, kt = Math.min(et + Yt, this.z0 + Qt), mt = (kt - et) * Qt;
+        tt.readColumnTops(Ut, et, Ut + Qt, kt, Gt, Gt + 5 + 3 + 1, this.lava, pt, ht);
+        const Tt = tt.drawsLoweredFluidTops();
+        for (let ft = 0; ft < mt; ft++) {
+          var Ot;
+          const Gt = pt[ft];
+          if (0 === Gt) continue;
+          const kt = Ut + ft % Qt,
+            mt = ht[ft],
+            rt = et + Math.floor(ft / Qt);
+          if (!tt.isBlockInLoadedChunk(kt, mt + 1, rt) || 0 !== tt.getBlockId(kt, mt + 1, rt)) continue;
+          null === (Ot = this.sounds) || void 0 === Ot || Ot.offer(kt, mt, rt, Gt), this.seen++;
+          const Kt = this.seen <= Bt ? this.seen - 1 : Math.floor(Math.random() * this.seen),
+            it = mt + 1 - (Tt ? (this.fluidColumn[Gt] & bt.c) / 16 : 0);
+          Kt < Bt && vt(Lt, Kt, kt, mt, rt, Gt, it);
+          const qt = kt + .5 - At[0],
+            ot = rt + .5 - At[2],
+            It = Math.max(Math.abs(it - At[1]), Math.abs(it - this.feetY));
+          if (qt * qt + It * It + ot * ot <= Dt * Dt) {
             this.nearSeen++;
-            const ee = this.nearSeen <= he ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
-            ee < he && Ie(Me, ee, oe, Ke, we, Ye, Pe)
+            const tt = this.nearSeen <= Bt ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
+            tt < Bt && vt(Rt, tt, kt, mt, rt, Gt, it)
           }
         }
-        var we;
-        (this.band++, 4 === this.band) && (this.count = Math.min(this.seen, he), this.next = this.live, this.live = le, this.nearCount = Math.min(this.nearSeen, he), this.nearNext = this.nearLive, this.nearLive = Me, null === (we = this.sounds) || void 0 === we || we.endSweep(ee, le, this.count))
+        var rt;
+        (this.band++, 4 === this.band) && (this.count = Math.min(this.seen, Bt), this.next = this.live, this.live = Lt, this.nearCount = Math.min(this.nearSeen, Bt), this.nearNext = this.nearLive, this.nearLive = Rt, null === (rt = this.sounds) || void 0 === rt || rt.endSweep(tt, Lt, this.count))
       }
-      emit(ee, Qe, je) {
-        const le = this.count;
-        if (0 === le) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
-        var Me;
-        (this.emberBudget = be(this.emberBudget, le, 3, 4, Qe), this.popBudget = be(this.popBudget, this.nearCount, 14, .5, Qe), this.smokeBudget = be(this.smokeBudget, le, 6, .6, Qe), je && this.emberBudget >= 1 && this.pickCell(ee, this.live, le, 0) && this.embers.emit(ee, this.centre, this.frame) && this.emberBudget--, je && this.smokeBudget >= 1 && this.pickCell(ee, this.live, le, 0) && this.smoke.emit(ee, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(ee, this.nearLive, this.nearCount, .3) && (!je || this.pops.emit(ee, this.centre, this.frame))) && (je && this.popSmoke.emit(ee, this.centre, this.frame), null === (Me = this.sounds) || void 0 === Me || Me.pop(ee, this.centre), this.popBudget--)
+      emit(tt, pt, ht) {
+        const Lt = this.count;
+        if (0 === Lt) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
+        var Rt;
+        (this.emberBudget = Nt(this.emberBudget, Lt, 3, 4, pt), this.popBudget = Nt(this.popBudget, this.nearCount, 14, .5, pt), this.smokeBudget = Nt(this.smokeBudget, Lt, 6, .6, pt), ht && this.emberBudget >= 1 && this.pickCell(tt, this.live, Lt, 0) && this.embers.emit(tt, this.centre, this.frame) && this.emberBudget--, ht && this.smokeBudget >= 1 && this.pickCell(tt, this.live, Lt, 0) && this.smoke.emit(tt, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(tt, this.nearLive, this.nearCount, .3) && (!ht || this.pops.emit(tt, this.centre, this.frame))) && (ht && this.popSmoke.emit(tt, this.centre, this.frame), null === (Rt = this.sounds) || void 0 === Rt || Rt.pop(tt, this.centre), this.popBudget--)
       }
-      pickCell(ee, Qe, je, le) {
-        const Me = Math.floor(Math.random() * je),
-          ae = Qe.xs[Me],
-          Re = Qe.ys[Me],
-          ne = Qe.zs[Me];
-        if (ee.getBlockId(ae, Re, ne) !== Qe.blockIds[Me] || 0 !== ee.getBlockId(ae, Re + 1, ne)) return !1;
-        const Ye = this.centre;
-        return Ye[0] = ae + .5 + le * (2 * Math.random() - 1), Ye[1] = Qe.surfaceYs[Me], Ye[2] = ne + .5 + le * (2 * Math.random() - 1), !0
+      pickCell(tt, pt, ht, Lt) {
+        const Rt = Math.floor(Math.random() * ht),
+          At = pt.xs[Rt],
+          bt = pt.ys[Rt],
+          Ut = pt.zs[Rt];
+        if (tt.getBlockId(At, bt, Ut) !== pt.blockIds[Rt] || 0 !== tt.getBlockId(At, bt + 1, Ut)) return !1;
+        const Gt = this.centre;
+        return Gt[0] = At + .5 + Lt * (2 * Math.random() - 1), Gt[1] = pt.surfaceYs[Rt], Gt[2] = Ut + .5 + Lt * (2 * Math.random() - 1), !0
       }
     }
 
-    function be(ee, Qe, je, le, Me) {
-      return Math.min(ee + Math.min(Qe / je, le) * Me, 2)
+    function Nt(tt, pt, ht, Lt, Rt) {
+      return Math.min(tt + Math.min(pt / ht, Lt) * Rt, 2)
     }
 
-    function de(ee, Qe) {
-      let je;
-      const ae = new se(ee, new we(ee, Qe));
+    function wt(tt, pt) {
+      let ht;
+      const At = new yt(tt, new rt(tt, pt));
       return {
-        onCreate(ee) {
-          je = ee,
+        onCreate(tt) {
+          ht = tt,
             function() {
-              return "undefined" !== typeof window && (ee = (0, Me.isMobile)(), Qe = (0, le.b)(), ee && null !== Qe && ke.has(Qe));
-              var ee, Qe
-            }() && ae.drawNoParticles()
+              return "undefined" !== typeof window && (tt = (0, Rt.isMobile)(), pt = (0, Lt.b)(), tt && null !== pt && xt.has(pt));
+              var tt, pt
+            }() && At.drawNoParticles()
         },
-        onAfterRender(ee) {
-          ae.onAfterRender(je, ee)
+        onAfterRender(tt) {
+          At.onAfterRender(ht, tt)
         },
         onClose() {
-          ae.dispose()
+          At.dispose()
         }
       }
     }
-    const ke = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"])
+    const xt = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"])
   },
-  11044: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ae,
-      d: () => Me
+  11341: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At,
+      e: () => Rt
     });
-    var le = je(28);
-    const Me = "localBlockBroken";
+    var Lt = ht(26);
+    const Rt = "localBlockBroken";
 
-    function ae() {
+    function At() {
       return {
-        onPlayerChangeBlock(ee, Qe, je, ae, Re, ne) {
-          "Air" === ne && le.i.iK(Me)
+        onPlayerChangeBlock(tt, pt, ht, At, bt, Ut) {
+          "Air" === Ut && Lt.m.bm(Rt)
         }
       }
     }
   },
-  42458: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => le,
-      g: () => ae
+  42776: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Lt,
+      f: () => At
     });
-    const le = 1 / .6,
-      Me = {
+    const Lt = 1 / .6,
+      Rt = {
         kind: "smokePuff"
       };
-    class ae {
-      constructor(ee, Qe, je) {
-        this.style = ee, this.capacity = Qe, this.half = je, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class At {
+      constructor(tt, pt, ht) {
+        this.style = tt, this.capacity = pt, this.half = ht, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(ee, Qe, je) {
-        var le;
-        let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (je === this.lastFrame) return !1;
-        if (this.lastFrame = je, this.hidden) return !0;
+      emit(tt, pt, ht) {
+        var Lt;
+        let Rt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (ht === this.lastFrame) return !1;
+        if (this.lastFrame = ht, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const ae = null !== (le = this.particles) && void 0 !== le ? le : this.make(ee, Qe, je);
-        return ae && (ae.moveTo(Qe, this.half), ae.emit(Me)), !0
+        const At = null !== (Lt = this.particles) && void 0 !== Lt ? Lt : this.make(tt, pt, ht);
+        return At && (At.moveTo(pt, this.half), At.emit(Rt)), !0
       }
-      make(ee, Qe, je) {
-        if (je - this.failedFrame < this.retryFrames && je >= this.failedFrame) return null;
-        const ae = ee.createParticles(function(ee, Qe) {
-          var je;
+      make(tt, pt, ht) {
+        if (ht - this.failedFrame < this.retryFrames && ht >= this.failedFrame) return null;
+        const At = tt.createParticles(function(tt, pt) {
+          var ht;
           const [
-            [ae, Re, ne],
-            [Ye, re, oe]
-          ] = ee.colours, [Ke, ie] = "number" === typeof ee.alpha ? [ee.alpha, ee.alpha] : ee.alpha;
+            [At, bt, Ut],
+            [Gt, et, kt]
+          ] = tt.colours, [mt, Tt] = "number" === typeof tt.alpha ? [tt.alpha, tt.alpha] : tt.alpha;
           return {
-            texture: null !== (je = ee.texture) && void 0 !== je ? je : ee.soft ? Me : "square_particle",
-            capacity: Qe,
-            minLifeTime: ee.life[0] / le,
-            maxLifeTime: ee.life[1] / le,
-            minEmitPower: ee.power[0] * le,
-            maxEmitPower: ee.power[1] * le,
-            minSize: ee.size[0],
-            maxSize: ee.size[1],
+            texture: null !== (ht = tt.texture) && void 0 !== ht ? ht : tt.soft ? Rt : "square_particle",
+            capacity: pt,
+            minLifeTime: tt.life[0] / Lt,
+            maxLifeTime: tt.life[1] / Lt,
+            minEmitPower: tt.power[0] * Lt,
+            maxEmitPower: tt.power[1] * Lt,
+            minSize: tt.size[0],
+            maxSize: tt.size[1],
             emitRate: 0,
-            gravity: [0, ee.lift * le * le, 0],
-            dir1: [-ee.spread, 1, -ee.spread],
-            dir2: [ee.spread, 1, ee.spread],
+            gravity: [0, tt.lift * Lt * Lt, 0],
+            dir1: [-tt.spread, 1, -tt.spread],
+            dir2: [tt.spread, 1, tt.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [ae, Re, ne, Ke],
-              maxColor: [Ye, re, oe, ie]
+              minColor: [At, bt, Ut, mt],
+              maxColor: [Gt, et, kt, Tt]
             }, {
               timeFraction: 1,
-              minColor: [ae, Re, ne, 0],
-              maxColor: [Ye, re, oe, 0]
+              minColor: [At, bt, Ut, 0],
+              maxColor: [Gt, et, kt, 0]
             }],
-            blendMode: ee.blendMode
+            blendMode: tt.blendMode
           }
         }(this.style, this.capacity), {
-          pos: Qe,
+          pos: pt,
           half: this.half
         });
-        return ae.isLive() ? (this.retryFrames = 0, this.particles = ae, ae) : (ae.dispose(), this.failedFrame = je, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return At.isLive() ? (this.retryFrames = 0, this.particles = At, At) : (At.dispose(), this.failedFrame = ht, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var ee;
-        null === (ee = this.particles) || void 0 === ee || ee.stop(), this.particles = null, this.retryFrames = 0
+        var tt;
+        null === (tt = this.particles) || void 0 === tt || tt.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  40704: (ee, Qe, je) => {
-    function le(ee, Qe) {
-      return null === ee || null === Qe ? ee === Qe : ee[0] === Qe[0] && ee[1] === Qe[1] && ee[2] === Qe[2]
+  41038: (tt, pt, ht) => {
+    function Lt(tt, pt) {
+      return null === tt || null === pt ? tt === pt : tt[0] === pt[0] && tt[1] === pt[1] && tt[2] === pt[2]
     }
 
-    function Me(ee) {
-      return [ee[0] + .5, ee[1] + .5, ee[2] + .5]
+    function Rt(tt) {
+      return [tt[0] + .5, tt[1] + .5, tt[2] + .5]
     }
-    je.d(Qe, {
-      b: () => Me,
-      d: () => le
+    ht.d(pt, {
+      b: () => Rt,
+      c: () => Lt
     })
   },
-  41641: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Ne,
-      f: () => fe,
-      j: () => pe,
-      l: () => Ae,
-      p: () => Ke,
-      r: () => ne,
-      s: () => Pe,
-      w: () => Ye,
-      y: () => ie
+  41982: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Kt,
+      g: () => ft,
+      h: () => ot,
+      i: () => Ot,
+      j: () => mt,
+      m: () => Ut,
+      q: () => it,
+      s: () => Gt,
+      v: () => Tt
     });
-    var le = je(11733),
-      Me = je(11649);
-    const ae = le.p.map((ee => {
-        const Qe = (0, le.k)(ee.source, ee.reach).map((ee => Me.l[ee].id)),
-          je = "water" === ee.family;
+    var Lt = ht(12029),
+      Rt = ht(11932);
+    const At = Lt.p.map((tt => {
+        const pt = (0, Lt.k)(tt.source, tt.reach).map((tt => Rt.g[tt].id)),
+          ht = "water" === tt.family;
         return Object.freeze({
-          name: ee.kind,
-          family: ee.family,
-          reach: ee.reach,
-          stepTicks: je ? 5 : 10,
-          slopeDistance: je ? 4 : 2,
-          sourceId: Me.l[ee.source].id,
-          fallingId: Me.l[(0, le.g)(ee.source)].id,
-          flowingIds: Object.freeze(Qe),
-          makesSources: je,
-          stillId: Me.l[ee.still].id
+          name: tt.kind,
+          family: tt.family,
+          reach: tt.reach,
+          stepTicks: ht ? 5 : 10,
+          slopeDistance: ht ? 4 : 2,
+          sourceId: Rt.g[tt.source].id,
+          fallingId: Rt.g[(0, Lt.h)(tt.source)].id,
+          flowingIds: Object.freeze(pt),
+          makesSources: ht,
+          stillId: Rt.g[tt.still].id
         })
       })),
-      Re = new Map;
-    for (const ce of ae) Re.set(ce.sourceId, Object.freeze({
-      kind: ce,
+      bt = new Map;
+    for (const It of At) bt.set(It.sourceId, Object.freeze({
+      kind: It,
       state: "source",
-      distance: 0
-    })), Re.set(ce.fallingId, Object.freeze({
-      kind: ce,
+      LO: 0
+    })), bt.set(It.fallingId, Object.freeze({
+      kind: It,
       state: "falling",
-      distance: 0
-    })), ce.flowingIds.forEach(((ee, Qe) => {
-      Re.set(ee, Object.freeze({
-        kind: ce,
+      LO: 0
+    })), It.flowingIds.forEach(((tt, pt) => {
+      bt.set(tt, Object.freeze({
+        kind: It,
         state: "flowing",
-        distance: Qe + 1
+        LO: pt + 1
       }))
     }));
 
-    function ne(ee) {
-      return ae.find((Qe => Qe.name === ee))
+    function Ut(tt) {
+      return At.find((pt => pt.name === tt))
     }
 
-    function Ye(ee) {
-      return null === ee ? void 0 : Re.get(ee)
+    function Gt(tt) {
+      return null === tt ? void 0 : bt.get(tt)
     }
-    const re = new Uint8Array(65536);
-    for (const [ce, ve] of Re) re[ce] = "source" === ve.state ? 1 : 2;
-    const oe = new Map;
-    for (const ce of ae) oe.set(ce.stillId, ce.family);
+    const et = new Uint8Array(65536);
+    for (const [It, Qt] of bt) et[It] = "source" === Qt.state ? 1 : 2;
+    const kt = new Map;
+    for (const It of At) kt.set(It.stillId, It.family);
 
-    function Ke(ee) {
-      var Qe, je;
-      return null !== (Qe = null === (je = Ye(ee)) || void 0 === je ? void 0 : je.kind.family) && void 0 !== Qe ? Qe : ie(ee)
+    function mt(tt) {
+      var pt, ht;
+      return null !== (pt = null === (ht = Gt(tt)) || void 0 === ht ? void 0 : ht.kind.family) && void 0 !== pt ? pt : Tt(tt)
     }
 
-    function ie(ee) {
-      var Qe;
-      return null === ee ? null : null !== (Qe = oe.get(ee)) && void 0 !== Qe ? Qe : null
+    function Tt(tt) {
+      var pt;
+      return null === tt ? null : null !== (pt = kt.get(tt)) && void 0 !== pt ? pt : null
     }
-    Me.l.Obsidian.id, Me.l["Messy Stone"].id;
+    Rt.g.Obsidian.id, Rt.g["Messy Stone"].id;
 
-    function Ae(ee) {
-      return ae.filter((Qe => Qe.family === ee)).flatMap((ee => [ee.stillId, ee.sourceId, ee.fallingId, ...ee.flowingIds]))
+    function Ot(tt) {
+      return At.filter((pt => pt.family === tt)).flatMap((tt => [tt.stillId, tt.sourceId, tt.fallingId, ...tt.flowingIds]))
     }
-    const we = 64,
-      fe = 48,
-      Ne = 15;
+    const rt = 64,
+      ft = 48,
+      Kt = 15;
 
-    function Pe() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : function() {
-        let ee = 0;
-        for (const Qe of ae) ee = Math.max(ee, Qe.stillId, Qe.sourceId, Qe.fallingId, ...Qe.flowingIds);
-        return ee
+    function it() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : function() {
+        let tt = 0;
+        for (const pt of At) tt = Math.max(tt, pt.stillId, pt.sourceId, pt.fallingId, ...pt.flowingIds);
+        return tt
       }() + 1;
-      const Qe = new Uint8Array(ee);
-      for (const le of ae) {
-        const Me = ("water" === le.family ? 1 : 2) << 4;
-        for (const je of [le.stillId, le.sourceId]) je < ee && (Qe[je] = Me);
-        for (const ae of [le.fallingId, ...le.flowingIds]) ae < ee && (Qe[ae] = Me | we | ("flowing" !== (je = Re.get(ae)).state ? 0 : 2 + Math.round(12 * je.distance / je.kind.reach)))
+      const pt = new Uint8Array(tt);
+      for (const Lt of At) {
+        const Rt = ("water" === Lt.family ? 1 : 2) << 4;
+        for (const ht of [Lt.stillId, Lt.sourceId]) ht < tt && (pt[ht] = Rt);
+        for (const At of [Lt.fallingId, ...Lt.flowingIds]) At < tt && (pt[At] = Rt | rt | ("flowing" !== (ht = bt.get(At)).state ? 0 : 2 + Math.round(12 * ht.LO / ht.kind.reach)))
       }
-      var je;
-      return Qe
+      var ht;
+      return pt
     }
-    let me = null;
+    let qt = null;
 
-    function pe() {
-      return me ??= Pe(), me
+    function ot() {
+      return qt ??= it(), qt
     }
   },
-  6896: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Me,
-      f: () => le,
-      j: () => ae,
-      k: () => Ye,
-      n: () => Re
+  7195: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Rt,
+      g: () => Lt,
+      k: () => At,
+      l: () => Gt,
+      n: () => bt
     });
-    const le = ["sine", "triangle", "square", "sawtooth"],
-      Me = 55,
-      ae = {
+    const Lt = ["sine", "triangle", "square", "sawtooth"],
+      Rt = 55,
+      At = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -2199,39 +2199,39 @@ export const modules = {
         }
       };
 
-    function Re(ee) {
-      return "string" !== typeof ee ? ee : Object.hasOwn(ae, ee) ? ae[ee] : null
+    function bt(tt) {
+      return "string" !== typeof tt ? tt : Object.hasOwn(At, tt) ? At[tt] : null
     }
 
-    function ne(ee, Qe, je) {
-      return Math.min(je, Math.max(Qe, ee))
+    function Ut(tt, pt, ht) {
+      return Math.min(ht, Math.max(pt, tt))
     }
 
-    function Ye(ee) {
-      const Qe = ne(ee.durationMs, 10, 500),
-        je = ne(ee.attackMs, 0, Qe),
+    function Gt(tt) {
+      const pt = Ut(tt.durationMs, 10, 500),
+        ht = Ut(tt.attackMs, 0, pt),
         {
-          intonation: Me
-        } = ee;
+          intonation: Rt
+        } = tt;
       return {
-        waveform: le.includes(ee.waveform) ? ee.waveform : "sine",
-        pitchHz: ne(ee.pitchHz, 20, 4e3),
-        glideSemitones: ne(ee.glideSemitones, -24, 24),
-        durationMs: Qe,
-        attackMs: je,
-        releaseMs: ne(ee.releaseMs, 0, Qe - je),
-        lowpassHz: null === ee.lowpassHz ? null : ne(ee.lowpassHz, 20, 2e4),
-        volume: ne(ee.volume, 0, 2),
+        waveform: Lt.includes(tt.waveform) ? tt.waveform : "sine",
+        pitchHz: Ut(tt.pitchHz, 20, 4e3),
+        glideSemitones: Ut(tt.glideSemitones, -24, 24),
+        durationMs: pt,
+        attackMs: ht,
+        releaseMs: Ut(tt.releaseMs, 0, pt - ht),
+        lowpassHz: null === tt.lowpassHz ? null : Ut(tt.lowpassHz, 20, 2e4),
+        volume: Ut(tt.volume, 0, 2),
         intonation: {
-          variationSemitones: ne(Me.variationSemitones, 0, 6),
-          declineSemitones: ne(Me.declineSemitones, 0, 12),
-          questionRiseSemitones: ne(Me.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: ne(Me.exclaimLiftSemitones, 0, 12)
+          variationSemitones: Ut(Rt.variationSemitones, 0, 6),
+          declineSemitones: Ut(Rt.declineSemitones, 0, 12),
+          questionRiseSemitones: Ut(Rt.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: Ut(Rt.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: ne(ee.syllableMs, 25, 200)
+        syllableMs: Ut(tt.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

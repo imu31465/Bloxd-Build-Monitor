@@ -1,66 +1,66 @@
 export const id = 241;
 export const ids = [241];
 export const modules = {
-  36955: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      ALL_DEV_TOOLS: () => Re,
-      coreDevTools: () => re,
-      devTools: () => Ye
+  37161: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      compilePagePack: () => kt,
+      prefetchCompiler: () => Gt,
+      reconcileHint: () => et
     });
-    var le = je(1019),
-      Me = je(1532),
-      ae = je(36959);
-    const Re = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function ne() {
-      const {
-        noaDevTools: ee
-      } = await je.e(304).then((() => je(45481)));
-      return ee
+    var Lt = ht(8993),
+      Rt = ht(9026),
+      At = ht(5227),
+      bt = ht(9016),
+      Ut = ht(9023);
+
+    function Gt() {
+      (0, Lt.loadPageShaderPackCompiler)()
     }
-    const Ye = new class {
-        constructor() {
-          this.loadHost = ne, this.tools = Re
-        }
-        setHost(ee) {
-          this.tools = null === ee ? Re : ee.tools, this.loadHost = null === ee ? ne : async () => ee
-        }
-        supports(ee) {
-          return this.tools.has(ee)
-        }
-        async downloadScene(ee, Qe) {
-          const je = await this.loadHost();
-          await je.downloadScene(ee, Qe)
-        }
-        async setAmbientLightIntensity(ee) {
-          const Qe = await this.loadHost();
-          await Qe.setAmbientLightIntensity(ee)
-        }
-        async capturePhoto(ee, Qe, je) {
-          return (await this.loadHost()).capturePhoto(ee, Qe, je)
-        }
-        async snapshotNextFrame() {
-          return (await this.loadHost()).snapshotNextFrame()
-        }
-      },
-      re = {
-        tools: ae.d,
-        downloadScene: async () => {
-          throw new Error("This client can't download the scene")
-        },
-        setAmbientLightIntensity: async () => {
-          throw new Error("This client can't set the ambient light")
-        },
-        capturePhoto: async () => {
-          throw new Error("No game is drawing yet")
-        },
-        snapshotNextFrame: async () => {
-          throw new Error("No game is drawing yet")
-        }
+    async function et() {
+      const tt = await (0, Lt.loadPageShaderPackCompiler)();
+      await (tt ? (0, Rt.reconcileStoredShaderPackHint)(tt) : (0, Rt.forgetShaderPackActiveHint)())
+    }
+    async function kt(tt) {
+      var pt;
+      const ht = await (0, Lt.loadPageShaderPackCompiler)();
+      if (!ht) return {
+        status: "none"
       };
-    le.t && Ye.setHost(re), (0, Me.W)((() => {
-      Ye.setHost(re)
-    }))
+      const Gt = await (0, Ut.withCurrentPreset)(tt, ht);
+      let et = null;
+      const kt = () => et ??= ht.cV((0, Rt.storedShaderPackFiles)(Gt), (0, At.shaderPackTextures)()),
+        mt = await (0, bt.g)(Gt, ht, kt),
+        Tt = (0, Rt.storedPackOutcome)(mt, ht);
+      if ("none" === Tt.kind || void 0 !== (null === (pt = tt.validation) || void 0 === pt ? void 0 : pt.failedInGame)) return {
+        status: "none"
+      };
+      const Ot = kt();
+      if ("blocked" === Tt.kind) return {
+        status: "blocked",
+        messageKey: Tt.messageKey,
+        variants: 0 === Ot.errors.length ? Ot.variants : null
+      };
+      if (Ot.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", Ot.errors), {
+        status: "none"
+      };
+      const {
+        name: rt,
+        keepCircleShadows: ft
+      } = mt.manifest, Kt = (0, Ut.isShaderPackPreset)(mt.preset) ? mt.preset : void 0;
+      return {
+        status: "active",
+        pack: {
+          name: rt,
+          variants: Ot.variants,
+          keepCircleShadows: !0 === ft,
+          ...Kt && {
+            preset: Kt,
+            presetCopy: mt
+          }
+        }
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

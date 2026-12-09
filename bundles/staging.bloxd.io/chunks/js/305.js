@@ -1,1130 +1,805 @@
 export const id = 305;
-export const ids = [305, 306];
+export const ids = [305];
 export const modules = {
-  44675: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => oe,
-      e: () => ie
+  41329: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => mt,
+      e: () => Tt,
+      g: () => ft,
+      h: () => Ot
     });
-    var le = je(44416),
-      Me = je(44419),
-      ae = je(40916),
-      Re = je(41046),
-      ne = je(44679),
-      Ye = je(44643),
-      re = je(40959);
-    let oe = (() => {
-        var ee;
-        let Qe, je, Ye = ne.b,
-          re = [],
-          oe = [],
-          Ke = [],
-          ie = [];
-        return ee = class extends Ye {
-          constructor(ee, Qe, je, Me) {
-            super(ee, je, Me), this.groundColor = (0, le.k)(this, re, new Re.d(0, 0, 0)), this.direction = ((0, le.k)(this, oe), (0, le.k)(this, Ke, void 0)), (0, le.k)(this, ie), this.direction = Qe || ae.q.Up()
-          }
-          _buildUniformLayout() {
-            this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
-          }
-          getClassName() {
-            return "HemisphericLight"
-          }
-          setDirectionToTarget(ee) {
-            return this.direction = ae.q.Normalize(ee.subtract(ae.q.Zero())), this.direction
-          }
-          getShadowGenerator() {
-            return null
-          }
-          transferToEffect(ee, Qe) {
-            const je = ae.q.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", je.x, je.y, je.z, 0, Qe), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), Qe), this
-          }
-          transferToNodeMaterialEffect(ee, Qe) {
-            const je = ae.q.Normalize(this.direction);
-            return ee.setFloat3(Qe, je.x, je.y, je.z), this
-          }
-          computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = ae.b.Identity()), this._worldMatrix
-          }
-          getTypeID() {
-            return ne.b.LIGHTTYPEID_HEMISPHERICLIGHT
-          }
-          prepareLightSpecificDefines(ee, Qe) {
-            ee["HEMILIGHT" + Qe] = !0
-          }
-        }, (() => {
-          const ae = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ye[Symbol.metadata] ?? null) : void 0;
-          Qe = [(0, Me.l)()], je = [(0, Me.G)()], (0, le.h)(null, null, Qe, {
-            kind: "field",
-            name: "groundColor",
-            static: !1,
-            private: !1,
-            access: {
-              has: ee => "groundColor" in ee,
-              get: ee => ee.groundColor,
-              set: (ee, Qe) => {
-                ee.groundColor = Qe
-              }
-            },
-            metadata: ae
-          }, re, oe), (0, le.h)(null, null, je, {
-            kind: "field",
-            name: "direction",
-            static: !1,
-            private: !1,
-            access: {
-              has: ee => "direction" in ee,
-              get: ee => ee.direction,
-              set: (ee, Qe) => {
-                ee.direction = Qe
-              }
-            },
-            metadata: ae
-          }, Ke, ie), ae && Object.defineProperty(ee, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: ae
-          })
-        })(), ee
-      })(),
-      Ke = !1;
+    var Lt = ht(41239),
+      Rt = ht(41232),
+      At = ht(41267),
+      bt = ht(41278);
 
-    function ie() {
-      Ke || (Ke = !0, Ye.b.AddNodeConstructor("Light_Type_3", ((ee, Qe) => () => new oe(ee, ae.q.Zero(), Qe))), (0, re.e)("BABYLON.HemisphericLight", oe))
+    function Ut(tt) {
+      return Math.pow(tt, Rt.i)
     }
-  },
-  41610: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Me
-    });
-    var le = je(41618);
-    class Me {
-      static GetPlanes(ee) {
-        const Qe = [];
-        for (let je = 0; je < 6; je++) Qe.push(new le.c(0, 0, 0, 0));
-        return Me.GetPlanesToRef(ee, Qe), Qe
-      }
-      static GetNearPlaneToRef(ee, Qe) {
-        const je = ee.m;
-        Qe.normal.x = je[3] + je[2], Qe.normal.y = je[7] + je[6], Qe.normal.z = je[11] + je[10], Qe.d = je[15] + je[14], Qe.normalize()
-      }
-      static GetFarPlaneToRef(ee, Qe) {
-        const je = ee.m;
-        Qe.normal.x = je[3] - je[2], Qe.normal.y = je[7] - je[6], Qe.normal.z = je[11] - je[10], Qe.d = je[15] - je[14], Qe.normalize()
-      }
-      static GetLeftPlaneToRef(ee, Qe) {
-        const je = ee.m;
-        Qe.normal.x = je[3] + je[0], Qe.normal.y = je[7] + je[4], Qe.normal.z = je[11] + je[8], Qe.d = je[15] + je[12], Qe.normalize()
-      }
-      static GetRightPlaneToRef(ee, Qe) {
-        const je = ee.m;
-        Qe.normal.x = je[3] - je[0], Qe.normal.y = je[7] - je[4], Qe.normal.z = je[11] - je[8], Qe.d = je[15] - je[12], Qe.normalize()
-      }
-      static GetTopPlaneToRef(ee, Qe) {
-        const je = ee.m;
-        Qe.normal.x = je[3] - je[1], Qe.normal.y = je[7] - je[5], Qe.normal.z = je[11] - je[9], Qe.d = je[15] - je[13], Qe.normalize()
-      }
-      static GetBottomPlaneToRef(ee, Qe) {
-        const je = ee.m;
-        Qe.normal.x = je[3] + je[1], Qe.normal.y = je[7] + je[5], Qe.normal.z = je[11] + je[9], Qe.d = je[15] + je[13], Qe.normalize()
-      }
-      static GetPlanesToRef(ee, Qe) {
-        Me.GetNearPlaneToRef(ee, Qe[0]), Me.GetFarPlaneToRef(ee, Qe[1]), Me.GetLeftPlaneToRef(ee, Qe[2]), Me.GetRightPlaneToRef(ee, Qe[3]), Me.GetTopPlaneToRef(ee, Qe[4]), Me.GetBottomPlaneToRef(ee, Qe[5])
-      }
-      static IsPointInFrustum(ee, Qe) {
-        for (let je = 0; je < 6; je++)
-          if (Qe[je].dotCoordinate(ee) < 0) return !1;
-        return !0
-      }
+
+    function Gt(tt) {
+      return tt <= .04045 ? .0773993808 * tt : Math.pow(.947867299 * (tt + .055), 2.4)
     }
-  },
-  41618: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Me
-    });
-    var le = je(40916);
-    class Me {
-      constructor(ee, Qe, je, Me) {
-        this.normal = new le.q(ee, Qe, je), this.d = Me
+
+    function et(tt) {
+      return Math.pow(tt, Rt.e)
+    }
+
+    function kt(tt) {
+      return tt <= .0031308 ? 12.92 * tt : 1.055 * Math.pow(tt, .41666) - .055
+    }
+    class mt {
+      constructor() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.r = tt, this.g = pt, this.b = ht
       }
-      XRe() {
-        return [this.normal.x, this.normal.y, this.normal.z, this.d]
-      }
-      clone() {
-        return new Me(this.normal.x, this.normal.y, this.normal.z, this.d)
+      toString() {
+        return "{R: " + this.r + " G:" + this.g + " B:" + this.b + "}"
       }
       getClassName() {
-        return "Plane"
+        return "Color3"
       }
       getHashCode() {
-        let ee = this.normal.getHashCode();
-        return ee = 397 * ee ^ this.d, ee
+        let tt = 255 * this.r | 0;
+        return tt = 397 * tt ^ 255 * this.g, tt = 397 * tt ^ 255 * this.b, tt
       }
-      normalize() {
-        const ee = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let Qe = 0;
-        return 0 !== ee && (Qe = 1 / ee), this.normal.x *= Qe, this.normal.y *= Qe, this.normal.z *= Qe, this.d *= Qe, this
+      toArray(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return tt[pt] = this.r, tt[pt + 1] = this.g, tt[pt + 2] = this.b, this
       }
-      transform(ee) {
-        const Qe = Me._TmpMatrix;
-        ee.invertToRef(Qe);
-        const je = Qe.m,
-          le = this.normal.x,
-          ae = this.normal.y,
-          Re = this.normal.z,
-          ne = this.d,
-          Ye = le * je[0] + ae * je[1] + Re * je[2] + ne * je[3],
-          re = le * je[4] + ae * je[5] + Re * je[6] + ne * je[7],
-          oe = le * je[8] + ae * je[9] + Re * je[10] + ne * je[11],
-          Ke = le * je[12] + ae * je[13] + Re * je[14] + ne * je[15];
-        return new Me(Ye, re, oe, Ke)
+      Gm(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return mt.FromArrayToRef(tt, pt, this), this
       }
-      dotCoordinate(ee) {
-        return this.normal.x * ee.x + this.normal.y * ee.y + this.normal.z * ee.z + this.d
+      toColor4() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        return new Tt(this.r, this.g, this.b, tt)
       }
-      copyFromPoints(ee, Qe, je) {
-        const le = Qe.x - ee.x,
-          Me = Qe.y - ee.y,
-          ae = Qe.z - ee.z,
-          Re = je.x - ee.x,
-          ne = je.y - ee.y,
-          Ye = je.z - ee.z,
-          re = Me * Ye - ae * ne,
-          oe = ae * Re - le * Ye,
-          Ke = le * ne - Me * Re,
-          ie = Math.sqrt(re * re + oe * oe + Ke * Ke);
-        let Ae;
-        return Ae = 0 !== ie ? 1 / ie : 0, this.normal.x = re * Ae, this.normal.y = oe * Ae, this.normal.z = Ke * Ae, this.d = -(this.normal.x * ee.x + this.normal.y * ee.y + this.normal.z * ee.z), this
+      bUt() {
+        return [this.r, this.g, this.b]
       }
-      isFrontFacingTo(ee, Qe) {
-        return le.q.Dot(this.normal, ee) <= Qe
+      toLuminance() {
+        return .3 * this.r + .59 * this.g + .11 * this.b
       }
-      signedDistanceTo(ee) {
-        return le.q.Dot(ee, this.normal) + this.d
+      multiply(tt) {
+        return new mt(this.r * tt.r, this.g * tt.g, this.b * tt.b)
       }
-      static FromArray(ee) {
-        return new Me(ee[0], ee[1], ee[2], ee[3])
+      multiplyToRef(tt, pt) {
+        return pt.r = this.r * tt.r, pt.g = this.g * tt.g, pt.b = this.b * tt.b, pt
       }
-      static FromPoints(ee, Qe, je) {
-        const le = new Me(0, 0, 0, 0);
-        return le.copyFromPoints(ee, Qe, je), le
+      multiplyInPlace(tt) {
+        return this.r *= tt.r, this.g *= tt.g, this.b *= tt.b, this
       }
-      static FromPositionAndNormal(ee, Qe) {
-        const je = new Me(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(ee, Qe, je)
+      multiplyByFloats(tt, pt, ht) {
+        return new mt(this.r * tt, this.g * pt, this.b * ht)
       }
-      static FromPositionAndNormalToRef(ee, Qe, je) {
-        return je.normal.fC(Qe), je.normal.normalize(), je.d = -ee.dot(je.normal), je
+      divide(tt) {
+        throw new ReferenceError("Can not divide a color")
       }
-      static SignedDistanceToPlaneFromPositionAndNormal(ee, Qe, je) {
-        const Me = -(Qe.x * ee.x + Qe.y * ee.y + Qe.z * ee.z);
-        return le.q.Dot(je, Qe) + Me
+      divideToRef(tt, pt) {
+        throw new ReferenceError("Can not divide a color")
       }
-    }
-    Me._TmpMatrix = le.b.Identity()
-  },
-  41958: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => le
-    });
-    class le {
-      constructor(ee, Qe, je, le) {
-        this.x = ee, this.y = Qe, this.width = je, this.height = le
+      divideInPlace(tt) {
+        throw new ReferenceError("Can not divide a color")
       }
-      toGlobal(ee, Qe) {
-        return new le(this.x * ee, this.y * Qe, this.width * ee, this.height * Qe)
+      minimizeInPlace(tt) {
+        return this.minimizeInPlaceFromFloats(tt.r, tt.g, tt.b)
       }
-      toGlobalToRef(ee, Qe, je) {
-        return je.x = this.x * ee, je.y = this.y * Qe, je.width = this.width * ee, je.height = this.height * Qe, this
+      maximizeInPlace(tt) {
+        return this.maximizeInPlaceFromFloats(tt.r, tt.g, tt.b)
+      }
+      minimizeInPlaceFromFloats(tt, pt, ht) {
+        return this.r = Math.min(tt, this.r), this.g = Math.min(pt, this.g), this.b = Math.min(ht, this.b), this
+      }
+      maximizeInPlaceFromFloats(tt, pt, ht) {
+        return this.r = Math.max(tt, this.r), this.g = Math.max(pt, this.g), this.b = Math.max(ht, this.b), this
+      }
+      floorToRef(tt) {
+        throw new ReferenceError("Can not floor a color")
+      }
+      floor() {
+        throw new ReferenceError("Can not floor a color")
+      }
+      fractToRef(tt) {
+        throw new ReferenceError("Can not fract a color")
+      }
+      fract() {
+        throw new ReferenceError("Can not fract a color")
+      }
+      equals(tt) {
+        return tt && this.r === tt.r && this.g === tt.g && this.b === tt.b
+      }
+      equalsFloats(tt, pt, ht) {
+        return this.Jkt(tt, pt, ht)
+      }
+      Jkt(tt, pt, ht) {
+        return this.r === tt && this.g === pt && this.b === ht
+      }
+      equalsWithEpsilon(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rt.d;
+        return (0, At.WithinEpsilon)(this.r, tt.r, pt) && (0, At.WithinEpsilon)(this.g, tt.g, pt) && (0, At.WithinEpsilon)(this.b, tt.b, pt)
+      }
+      Of() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateInPlace() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateToRef(tt) {
+        throw new ReferenceError("Can not negate a color")
+      }
+      scale(tt) {
+        return new mt(this.r * tt, this.g * tt, this.b * tt)
+      }
+      scaleInPlace(tt) {
+        return this.r *= tt, this.g *= tt, this.b *= tt, this
+      }
+      scaleToRef(tt, pt) {
+        return pt.r = this.r * tt, pt.g = this.g * tt, pt.b = this.b * tt, pt
+      }
+      scaleAndAddToRef(tt, pt) {
+        return pt.r += this.r * tt, pt.g += this.g * tt, pt.b += this.b * tt, pt
+      }
+      clampToRef() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          ht = arguments.length > 2 ? arguments[2] : void 0;
+        return ht.r = (0, At.Clamp)(this.r, tt, pt), ht.g = (0, At.Clamp)(this.g, tt, pt), ht.b = (0, At.Clamp)(this.b, tt, pt), ht
+      }
+      add(tt) {
+        return new mt(this.r + tt.r, this.g + tt.g, this.b + tt.b)
+      }
+      addInPlace(tt) {
+        return this.r += tt.r, this.g += tt.g, this.b += tt.b, this
+      }
+      addInPlaceFromFloats(tt, pt, ht) {
+        return this.r += tt, this.g += pt, this.b += ht, this
+      }
+      addToRef(tt, pt) {
+        return pt.r = this.r + tt.r, pt.g = this.g + tt.g, pt.b = this.b + tt.b, pt
+      }
+      subtract(tt) {
+        return new mt(this.r - tt.r, this.g - tt.g, this.b - tt.b)
+      }
+      subtractToRef(tt, pt) {
+        return pt.r = this.r - tt.r, pt.g = this.g - tt.g, pt.b = this.b - tt.b, pt
+      }
+      Ikt(tt) {
+        return this.r -= tt.r, this.g -= tt.g, this.b -= tt.b, this
+      }
+      subtractFromFloats(tt, pt, ht) {
+        return new mt(this.r - tt, this.g - pt, this.b - ht)
+      }
+      subtractFromFloatsToRef(tt, pt, ht, Lt) {
+        return Lt.r = this.r - tt, Lt.g = this.g - pt, Lt.b = this.b - ht, Lt
       }
       clone() {
-        return new le(this.x, this.y, this.width, this.height)
+        return new mt(this.r, this.g, this.b)
+      }
+      Jw(tt) {
+        return this.r = tt.r, this.g = tt.g, this.b = tt.b, this
+      }
+      MLt(tt, pt, ht) {
+        return this.r = tt, this.g = pt, this.b = ht, this
+      }
+      set(tt, pt, ht) {
+        return this.MLt(tt, pt, ht)
+      }
+      Eht(tt) {
+        return this.r = this.g = this.b = tt, this
+      }
+      toHexString() {
+        const tt = Math.round(255 * this.r),
+          pt = Math.round(255 * this.g),
+          ht = Math.round(255 * this.b);
+        return "#" + (0, At.ToHex)(tt) + (0, At.ToHex)(pt) + (0, At.ToHex)(ht)
+      }
+      fromHexString(tt) {
+        return "#" !== tt.substring(0, 1) || 7 !== tt.length || (this.r = parseInt(tt.substring(1, 3), 16) / 255, this.g = parseInt(tt.substring(3, 5), 16) / 255, this.b = parseInt(tt.substring(5, 7), 16) / 255), this
+      }
+      toHSV() {
+        return this.toHSVToRef(new mt)
+      }
+      toHSVToRef(tt) {
+        const pt = this.r,
+          ht = this.g,
+          Lt = this.b,
+          Rt = Math.max(pt, ht, Lt),
+          At = Math.min(pt, ht, Lt);
+        let bt = 0,
+          Ut = 0;
+        const Gt = Rt,
+          et = Rt - At;
+        return 0 !== Rt && (Ut = et / Rt), Rt != At && (Rt == pt ? (bt = (ht - Lt) / et, ht < Lt && (bt += 6)) : Rt == ht ? bt = (Lt - pt) / et + 2 : Rt == Lt && (bt = (pt - ht) / et + 4), bt *= 60), tt.r = bt, tt.g = Ut, tt.b = Gt, tt
+      }
+      toLinearSpace() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const pt = new mt;
+        return this.toLinearSpaceToRef(pt, tt), pt
+      }
+      toLinearSpaceToRef(tt) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (tt.r = Gt(this.r), tt.g = Gt(this.g), tt.b = Gt(this.b)) : (tt.r = Ut(this.r), tt.g = Ut(this.g), tt.b = Ut(this.b)), this
+      }
+      toGammaSpace() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const pt = new mt;
+        return this.toGammaSpaceToRef(pt, tt), pt
+      }
+      toGammaSpaceToRef(tt) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (tt.r = kt(this.r), tt.g = kt(this.g), tt.b = kt(this.b)) : (tt.r = et(this.r), tt.g = et(this.g), tt.b = et(this.b)), this
+      }
+      static HSVtoRGBToRef(tt, pt, ht, Lt) {
+        const Rt = ht * pt,
+          At = tt / 60,
+          bt = Rt * (1 - Math.abs(At % 2 - 1));
+        let Ut = 0,
+          Gt = 0,
+          et = 0;
+        At >= 0 && At <= 1 ? (Ut = Rt, Gt = bt) : At >= 1 && At <= 2 ? (Ut = bt, Gt = Rt) : At >= 2 && At <= 3 ? (Gt = Rt, et = bt) : At >= 3 && At <= 4 ? (Gt = bt, et = Rt) : At >= 4 && At <= 5 ? (Ut = bt, et = Rt) : At >= 5 && At <= 6 && (Ut = Rt, et = bt);
+        const kt = ht - Rt;
+        return Lt.r = Ut + kt, Lt.g = Gt + kt, Lt.b = et + kt, Lt
+      }
+      static FromHSV(tt, pt, ht) {
+        const Lt = new mt(0, 0, 0);
+        return mt.HSVtoRGBToRef(tt, pt, ht, Lt), Lt
+      }
+      static FromHexString(tt) {
+        return new mt(0, 0, 0).fromHexString(tt)
+      }
+      static FromArray(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new mt(tt[pt], tt[pt + 1], tt[pt + 2])
+      }
+      static FromArrayToRef(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          ht = arguments.length > 2 ? arguments[2] : void 0;
+        ht.r = tt[pt], ht.g = tt[pt + 1], ht.b = tt[pt + 2]
+      }
+      static FromInts(tt, pt, ht) {
+        return new mt(tt / 255, pt / 255, ht / 255)
+      }
+      static Lerp(tt, pt, ht) {
+        const Lt = new mt(0, 0, 0);
+        return mt.LerpToRef(tt, pt, ht, Lt), Lt
+      }
+      static LerpToRef(tt, pt, ht, Lt) {
+        Lt.r = tt.r + (pt.r - tt.r) * ht, Lt.g = tt.g + (pt.g - tt.g) * ht, Lt.b = tt.b + (pt.b - tt.b) * ht
+      }
+      static Hermite(tt, pt, ht, Lt, Rt) {
+        const At = Rt * Rt,
+          bt = Rt * At,
+          Ut = 2 * bt - 3 * At + 1,
+          Gt = -2 * bt + 3 * At,
+          et = bt - 2 * At + Rt,
+          kt = bt - At,
+          Tt = tt.r * Ut + ht.r * Gt + pt.r * et + Lt.r * kt,
+          Ot = tt.g * Ut + ht.g * Gt + pt.g * et + Lt.g * kt,
+          rt = tt.b * Ut + ht.b * Gt + pt.b * et + Lt.b * kt;
+        return new mt(Tt, Ot, rt)
+      }
+      static Hermite1stDerivative(tt, pt, ht, Lt, Rt) {
+        const At = mt.Black();
+        return this.Hermite1stDerivativeToRef(tt, pt, ht, Lt, Rt, At), At
+      }
+      static Hermite1stDerivativeToRef(tt, pt, ht, Lt, Rt, At) {
+        const bt = Rt * Rt;
+        At.r = 6 * (bt - Rt) * tt.r + (3 * bt - 4 * Rt + 1) * pt.r + 6 * (-bt + Rt) * ht.r + (3 * bt - 2 * Rt) * Lt.r, At.g = 6 * (bt - Rt) * tt.g + (3 * bt - 4 * Rt + 1) * pt.g + 6 * (-bt + Rt) * ht.g + (3 * bt - 2 * Rt) * Lt.g, At.b = 6 * (bt - Rt) * tt.b + (3 * bt - 4 * Rt + 1) * pt.b + 6 * (-bt + Rt) * ht.b + (3 * bt - 2 * Rt) * Lt.b
+      }
+      static Red() {
+        return new mt(1, 0, 0)
+      }
+      static Green() {
+        return new mt(0, 1, 0)
+      }
+      static Blue() {
+        return new mt(0, 0, 1)
+      }
+      static Black() {
+        return new mt(0, 0, 0)
+      }
+      static get BlackReadOnly() {
+        return mt._BlackReadOnly
+      }
+      static White() {
+        return new mt(1, 1, 1)
+      }
+      static Purple() {
+        return new mt(.5, 0, .5)
+      }
+      static Magenta() {
+        return new mt(1, 0, 1)
+      }
+      static Yellow() {
+        return new mt(1, 1, 0)
+      }
+      static Gray() {
+        return new mt(.5, .5, .5)
+      }
+      static Teal() {
+        return new mt(0, 1, 1)
+      }
+      static Random() {
+        return new mt(Math.random(), Math.random(), Math.random())
       }
     }
-  },
-  42664: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ae
-    });
-    var le = je(42668);
-    const Me = (ee, Qe, je) => ee ? ee.getClassName && "Mesh" === ee.getClassName() ? null : !ee.getClassName || "SubMesh" !== ee.getClassName() && "PhysicsBody" !== ee.getClassName() ? ee.clone ? ee.clone() : Array.isArray(ee) ? ee.slice() : je && "object" === typeof ee ? {
-      ...ee
-    } : null : ee.clone(Qe) : null;
-    class ae {
-      static DeepCopy(ee, Qe, je, ae) {
-        let Re = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const ne = function(ee) {
-          const Qe = [];
-          do {
-            const je = Object.getOwnPropertyNames(ee);
-            for (const ee of je) - 1 === Qe.indexOf(ee) && Qe.push(ee)
-          } while (ee = Object.getPrototypeOf(ee));
-          return Qe
-        }(ee);
-        for (const re of ne) {
-          if ("_" === re[0] && (!ae || -1 === ae.indexOf(re))) continue;
-          if (re.endsWith("Observable")) continue;
-          if (je && -1 !== je.indexOf(re)) continue;
-          const ne = ee[re],
-            oe = typeof ne;
-          if ("function" !== oe) try {
-            if ("object" === oe)
-              if (ne instanceof Uint8Array) Qe[re] = Uint8Array.from(ne);
-              else if (ne instanceof Array) {
-              if (Qe[re] = [], ne.length > 0)
-                if ("object" == typeof ne[0])
-                  for (let ee = 0; ee < ne.length; ee++) {
-                    const je = Me(ne[ee], Qe, Re); - 1 === Qe[re].indexOf(je) && Qe[re].push(je)
-                  } else Qe[re] = ne.slice(0)
-            } else Qe[re] = Me(ne, Qe, Re);
-            else Qe[re] = ne
-          } catch (Ye) {
-            le.d.Warn(Ye.message)
+    mt._V8PerformanceHack = new mt(.5, .5, .5), mt._BlackReadOnly = mt.Black();
+    class Tt {
+      constructor() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this.r = tt, this.g = pt, this.b = ht, this.a = Lt
+      }
+      bUt() {
+        return [this.r, this.g, this.b, this.a]
+      }
+      toArray(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return tt[pt] = this.r, tt[pt + 1] = this.g, tt[pt + 2] = this.b, tt[pt + 3] = this.a, this
+      }
+      Gm(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.r = tt[pt], this.g = tt[pt + 1], this.b = tt[pt + 2], this.a = tt[pt + 3], this
+      }
+      equals(tt) {
+        return tt && this.r === tt.r && this.g === tt.g && this.b === tt.b && this.a === tt.a
+      }
+      add(tt) {
+        return new Tt(this.r + tt.r, this.g + tt.g, this.b + tt.b, this.a + tt.a)
+      }
+      addToRef(tt, pt) {
+        return pt.r = this.r + tt.r, pt.g = this.g + tt.g, pt.b = this.b + tt.b, pt.a = this.a + tt.a, pt
+      }
+      addInPlace(tt) {
+        return this.r += tt.r, this.g += tt.g, this.b += tt.b, this.a += tt.a, this
+      }
+      addInPlaceFromFloats(tt, pt, ht, Lt) {
+        return this.r += tt, this.g += pt, this.b += ht, this.a += Lt, this
+      }
+      subtract(tt) {
+        return new Tt(this.r - tt.r, this.g - tt.g, this.b - tt.b, this.a - tt.a)
+      }
+      subtractToRef(tt, pt) {
+        return pt.r = this.r - tt.r, pt.g = this.g - tt.g, pt.b = this.b - tt.b, pt.a = this.a - tt.a, pt
+      }
+      Ikt(tt) {
+        return this.r -= tt.r, this.g -= tt.g, this.b -= tt.b, this.a -= tt.a, this
+      }
+      subtractFromFloats(tt, pt, ht, Lt) {
+        return new Tt(this.r - tt, this.g - pt, this.b - ht, this.a - Lt)
+      }
+      subtractFromFloatsToRef(tt, pt, ht, Lt, Rt) {
+        return Rt.r = this.r - tt, Rt.g = this.g - pt, Rt.b = this.b - ht, Rt.a = this.a - Lt, Rt
+      }
+      scale(tt) {
+        return new Tt(this.r * tt, this.g * tt, this.b * tt, this.a * tt)
+      }
+      scaleInPlace(tt) {
+        return this.r *= tt, this.g *= tt, this.b *= tt, this.a *= tt, this
+      }
+      scaleToRef(tt, pt) {
+        return pt.r = this.r * tt, pt.g = this.g * tt, pt.b = this.b * tt, pt.a = this.a * tt, pt
+      }
+      scaleAndAddToRef(tt, pt) {
+        return pt.r += this.r * tt, pt.g += this.g * tt, pt.b += this.b * tt, pt.a += this.a * tt, pt
+      }
+      clampToRef() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          ht = arguments.length > 2 ? arguments[2] : void 0;
+        return ht.r = (0, At.Clamp)(this.r, tt, pt), ht.g = (0, At.Clamp)(this.g, tt, pt), ht.b = (0, At.Clamp)(this.b, tt, pt), ht.a = (0, At.Clamp)(this.a, tt, pt), ht
+      }
+      multiply(tt) {
+        return new Tt(this.r * tt.r, this.g * tt.g, this.b * tt.b, this.a * tt.a)
+      }
+      multiplyToRef(tt, pt) {
+        return pt.r = this.r * tt.r, pt.g = this.g * tt.g, pt.b = this.b * tt.b, pt.a = this.a * tt.a, pt
+      }
+      multiplyInPlace(tt) {
+        return this.r *= tt.r, this.g *= tt.g, this.b *= tt.b, this.a *= tt.a, this
+      }
+      multiplyByFloats(tt, pt, ht, Lt) {
+        return new Tt(this.r * tt, this.g * pt, this.b * ht, this.a * Lt)
+      }
+      divide(tt) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      divideToRef(tt, pt) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      divideInPlace(tt) {
+        throw new ReferenceError("Can not divide a color")
+      }
+      minimizeInPlace(tt) {
+        return this.r = Math.min(this.r, tt.r), this.g = Math.min(this.g, tt.g), this.b = Math.min(this.b, tt.b), this.a = Math.min(this.a, tt.a), this
+      }
+      maximizeInPlace(tt) {
+        return this.r = Math.max(this.r, tt.r), this.g = Math.max(this.g, tt.g), this.b = Math.max(this.b, tt.b), this.a = Math.max(this.a, tt.a), this
+      }
+      minimizeInPlaceFromFloats(tt, pt, ht, Lt) {
+        return this.r = Math.min(tt, this.r), this.g = Math.min(pt, this.g), this.b = Math.min(ht, this.b), this.a = Math.min(Lt, this.a), this
+      }
+      maximizeInPlaceFromFloats(tt, pt, ht, Lt) {
+        return this.r = Math.max(tt, this.r), this.g = Math.max(pt, this.g), this.b = Math.max(ht, this.b), this.a = Math.max(Lt, this.a), this
+      }
+      floorToRef(tt) {
+        throw new ReferenceError("Can not floor a color")
+      }
+      floor() {
+        throw new ReferenceError("Can not floor a color")
+      }
+      fractToRef(tt) {
+        throw new ReferenceError("Can not fract a color")
+      }
+      fract() {
+        throw new ReferenceError("Can not fract a color")
+      }
+      Of() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateInPlace() {
+        throw new ReferenceError("Can not negate a color")
+      }
+      negateToRef(tt) {
+        throw new ReferenceError("Can not negate a color")
+      }
+      equalsWithEpsilon(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rt.d;
+        return (0, At.WithinEpsilon)(this.r, tt.r, pt) && (0, At.WithinEpsilon)(this.g, tt.g, pt) && (0, At.WithinEpsilon)(this.b, tt.b, pt) && (0, At.WithinEpsilon)(this.a, tt.a, pt)
+      }
+      Jkt(tt, pt, ht, Lt) {
+        return this.r === tt && this.g === pt && this.b === ht && this.a === Lt
+      }
+      toString() {
+        return "{R: " + this.r + " G:" + this.g + " B:" + this.b + " A:" + this.a + "}"
+      }
+      getClassName() {
+        return "Color4"
+      }
+      getHashCode() {
+        let tt = 255 * this.r | 0;
+        return tt = 397 * tt ^ 255 * this.g, tt = 397 * tt ^ 255 * this.b, tt = 397 * tt ^ 255 * this.a, tt
+      }
+      clone() {
+        return (new Tt).Jw(this)
+      }
+      Jw(tt) {
+        return this.r = tt.r, this.g = tt.g, this.b = tt.b, this.a = tt.a, this
+      }
+      MLt(tt, pt, ht, Lt) {
+        return this.r = tt, this.g = pt, this.b = ht, this.a = Lt, this
+      }
+      set(tt, pt, ht, Lt) {
+        return this.MLt(tt, pt, ht, Lt)
+      }
+      Eht(tt) {
+        return this.r = this.g = this.b = this.a = tt, this
+      }
+      toHexString() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const pt = Math.round(255 * this.r),
+          ht = Math.round(255 * this.g),
+          Lt = Math.round(255 * this.b);
+        if (tt) return "#" + (0, At.ToHex)(pt) + (0, At.ToHex)(ht) + (0, At.ToHex)(Lt);
+        const Rt = Math.round(255 * this.a);
+        return "#" + (0, At.ToHex)(pt) + (0, At.ToHex)(ht) + (0, At.ToHex)(Lt) + (0, At.ToHex)(Rt)
+      }
+      fromHexString(tt) {
+        return "#" !== tt.substring(0, 1) || 9 !== tt.length && 7 !== tt.length || (this.r = parseInt(tt.substring(1, 3), 16) / 255, this.g = parseInt(tt.substring(3, 5), 16) / 255, this.b = parseInt(tt.substring(5, 7), 16) / 255, 9 === tt.length && (this.a = parseInt(tt.substring(7, 9), 16) / 255)), this
+      }
+      toLinearSpace() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const pt = new Tt;
+        return this.toLinearSpaceToRef(pt, tt), pt
+      }
+      toLinearSpaceToRef(tt) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (tt.r = Gt(this.r), tt.g = Gt(this.g), tt.b = Gt(this.b)) : (tt.r = Ut(this.r), tt.g = Ut(this.g), tt.b = Ut(this.b)), tt.a = this.a, this
+      }
+      toGammaSpace() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const pt = new Tt;
+        return this.toGammaSpaceToRef(pt, tt), pt
+      }
+      toGammaSpaceToRef(tt) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (tt.r = kt(this.r), tt.g = kt(this.g), tt.b = kt(this.b)) : (tt.r = et(this.r), tt.g = et(this.g), tt.b = et(this.b)), tt.a = this.a, this
+      }
+      static FromHexString(tt) {
+        return "#" !== tt.substring(0, 1) || 9 !== tt.length && 7 !== tt.length ? new Tt(0, 0, 0, 0) : new Tt(0, 0, 0, 1).fromHexString(tt)
+      }
+      static Lerp(tt, pt, ht) {
+        return Tt.LerpToRef(tt, pt, ht, new Tt)
+      }
+      static LerpToRef(tt, pt, ht, Lt) {
+        return Lt.r = tt.r + (pt.r - tt.r) * ht, Lt.g = tt.g + (pt.g - tt.g) * ht, Lt.b = tt.b + (pt.b - tt.b) * ht, Lt.a = tt.a + (pt.a - tt.a) * ht, Lt
+      }
+      static Hermite(tt, pt, ht, Lt, Rt) {
+        const At = Rt * Rt,
+          bt = Rt * At,
+          Ut = 2 * bt - 3 * At + 1,
+          Gt = -2 * bt + 3 * At,
+          et = bt - 2 * At + Rt,
+          kt = bt - At,
+          mt = tt.r * Ut + ht.r * Gt + pt.r * et + Lt.r * kt,
+          Ot = tt.g * Ut + ht.g * Gt + pt.g * et + Lt.g * kt,
+          rt = tt.b * Ut + ht.b * Gt + pt.b * et + Lt.b * kt,
+          ft = tt.a * Ut + ht.a * Gt + pt.a * et + Lt.a * kt;
+        return new Tt(mt, Ot, rt, ft)
+      }
+      static Hermite1stDerivative(tt, pt, ht, Lt, Rt) {
+        const At = new Tt;
+        return this.Hermite1stDerivativeToRef(tt, pt, ht, Lt, Rt, At), At
+      }
+      static Hermite1stDerivativeToRef(tt, pt, ht, Lt, Rt, At) {
+        const bt = Rt * Rt;
+        At.r = 6 * (bt - Rt) * tt.r + (3 * bt - 4 * Rt + 1) * pt.r + 6 * (-bt + Rt) * ht.r + (3 * bt - 2 * Rt) * Lt.r, At.g = 6 * (bt - Rt) * tt.g + (3 * bt - 4 * Rt + 1) * pt.g + 6 * (-bt + Rt) * ht.g + (3 * bt - 2 * Rt) * Lt.g, At.b = 6 * (bt - Rt) * tt.b + (3 * bt - 4 * Rt + 1) * pt.b + 6 * (-bt + Rt) * ht.b + (3 * bt - 2 * Rt) * Lt.b, At.a = 6 * (bt - Rt) * tt.a + (3 * bt - 4 * Rt + 1) * pt.a + 6 * (-bt + Rt) * ht.a + (3 * bt - 2 * Rt) * Lt.a
+      }
+      static FromColor3(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Tt(tt.r, tt.g, tt.b, pt)
+      }
+      static FromArray(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Tt(tt[pt], tt[pt + 1], tt[pt + 2], tt[pt + 3])
+      }
+      static FromArrayToRef(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          ht = arguments.length > 2 ? arguments[2] : void 0;
+        ht.r = tt[pt], ht.g = tt[pt + 1], ht.b = tt[pt + 2], ht.a = tt[pt + 3]
+      }
+      static FromInts(tt, pt, ht, Lt) {
+        return new Tt(tt / 255, pt / 255, ht / 255, Lt / 255)
+      }
+      static CheckColors4(tt, pt) {
+        if (tt.length === 3 * pt) {
+          const pt = [];
+          for (let ht = 0; ht < tt.length; ht += 3) {
+            const Lt = ht / 3 * 4;
+            pt[Lt] = tt[ht], pt[Lt + 1] = tt[ht + 1], pt[Lt + 2] = tt[ht + 2], pt[Lt + 3] = 1
           }
+          return pt
         }
+        return tt
       }
     }
-  },
-  41789: (ee, Qe, je) => {
-    function le() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ee => {
-        const Qe = 16 * Math.random() | 0;
-        return ("x" === ee ? Qe : 3 & Qe | 8).toString(16)
-      }))
+    Tt._V8PerformanceHack = new Tt(.5, .5, .5, .5);
+    class Ot {}
+    Ot.Color3 = (0, Lt.c)(3, mt.Black), Ot.Color4 = (0, Lt.c)(3, (() => new Tt(0, 0, 0, 0)));
+    let rt = !1;
+
+    function ft() {
+      rt || (rt = !0, Object.defineProperties(mt.prototype, {
+        dimension: {
+          value: [3]
+        },
+        rank: {
+          value: 1
+        }
+      }), Object.defineProperties(Tt.prototype, {
+        dimension: {
+          value: [4]
+        },
+        rank: {
+          value: 1
+        }
+      }), (0, bt.e)("BABYLON.Color3", mt), (0, bt.e)("BABYLON.Color4", Tt))
     }
-    je.d(Qe, {
-      d: () => le
+  },
+  41232: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => At,
+      e: () => Lt,
+      i: () => Rt
+    });
+    const Lt = 1 / 2.2,
+      Rt = 2.2;
+    Math.sqrt(5);
+    let At = .001
+  },
+  41267: (tt, pt, ht) => {
+    function Lt(tt) {
+      return parseInt(tt.toString().replace(/\W/g, ""))
+    }
+
+    function Rt(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(tt - pt) <= ht
+    }
+
+    function At(tt, pt, ht) {
+      let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return tt < pt - Lt || tt > ht + Lt
+    }
+
+    function bt(tt, pt) {
+      return tt === pt ? tt : Math.random() * (pt - tt) + tt
+    }
+
+    function Ut(tt, pt, ht) {
+      return tt + (pt - tt) * ht
+    }
+
+    function Gt(tt, pt, ht) {
+      let Lt = Kt(pt - tt, 360);
+      return Lt > 180 && (Lt -= 360), tt + Lt * Tt(ht)
+    }
+
+    function et(tt, pt, ht) {
+      let Lt;
+      return Lt = tt != pt ? Tt((ht - tt) / (pt - tt)) : 0, Lt
+    }
+
+    function kt(tt, pt, ht, Lt, Rt) {
+      const At = Rt * Rt,
+        bt = Rt * At;
+      return tt * (2 * bt - 3 * At + 1) + ht * (-2 * bt + 3 * At) + pt * (bt - 2 * At + Rt) + Lt * (bt - At)
+    }
+
+    function mt(tt, pt, ht, Lt, Rt) {
+      const At = Rt * Rt;
+      return 6 * (At - Rt) * tt + (3 * At - 4 * Rt + 1) * pt + 6 * (-At + Rt) * ht + (3 * At - 2 * Rt) * Lt
+    }
+
+    function Tt(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(ht, Math.max(pt, tt))
+    }
+
+    function Ot(tt) {
+      return tt -= 2 * Math.PI * Math.floor((tt + Math.PI) / (2 * Math.PI))
+    }
+
+    function rt(tt) {
+      const pt = tt.toString(16);
+      return tt <= 15 ? ("0" + pt).toUpperCase() : pt.toUpperCase()
+    }
+
+    function ft(tt) {
+      if (Math.log2) return Math.floor(Math.log2(tt));
+      if (tt < 0) return NaN;
+      if (0 === tt) return -1 / 0;
+      let pt = 0;
+      if (tt < 1) {
+        for (; tt < 1;) pt++, tt *= 2;
+        pt = -pt
+      } else if (tt > 1)
+        for (; tt > 1;) pt++, tt = Math.floor(tt / 2);
+      return pt
+    }
+
+    function Kt(tt, pt) {
+      return tt - Math.floor(tt / pt) * pt
+    }
+
+    function it(tt, pt, ht) {
+      return (tt - pt) / (ht - pt)
+    }
+
+    function qt(tt, pt, ht) {
+      return tt * (ht - pt) + pt
+    }
+
+    function ot(tt, pt) {
+      let ht = Kt(pt - tt, 360);
+      return ht > 180 && (ht -= 360), ht
+    }
+
+    function It(tt, pt) {
+      const ht = Kt(tt, 2 * pt);
+      return pt - Math.abs(ht - pt)
+    }
+
+    function Qt(tt, pt, ht) {
+      let Lt = Tt(ht);
+      return Lt = -2 * Lt * Lt * Lt + 3 * Lt * Lt, pt * Lt + tt * (1 - Lt)
+    }
+
+    function Yt(tt, pt, ht) {
+      let Lt;
+      return Lt = Math.abs(pt - tt) <= ht ? pt : tt + Math.sign(pt - tt) * ht, Lt
+    }
+
+    function Bt(tt, pt, ht) {
+      const Lt = ot(tt, pt);
+      let Rt;
+      return Rt = -ht < Lt && Lt < ht ? pt : Yt(tt, pt = tt + Lt, ht), Rt
+    }
+
+    function Dt(tt, pt, ht) {
+      return (tt - pt) / (ht - pt)
+    }
+
+    function Mt(tt, pt, ht) {
+      return (ht - pt) * tt + pt
+    }
+
+    function Ct(tt, pt) {
+      const ht = tt % pt;
+      return 0 === ht ? pt : Ct(pt, ht)
+    }
+    ht.r(pt), ht.d(pt, {
+      Clamp: () => Tt,
+      DeltaAngle: () => ot,
+      Denormalize: () => qt,
+      ExtractAsInt: () => Lt,
+      Hermite: () => kt,
+      Hermite1stDerivative: () => mt,
+      HighestCommonFactor: () => Ct,
+      ILog2: () => ft,
+      InverseLerp: () => et,
+      Lerp: () => Ut,
+      LerpAngle: () => Gt,
+      MoveTowards: () => Yt,
+      MoveTowardsAngle: () => Bt,
+      Normalize: () => it,
+      NormalizeRadians: () => Ot,
+      OutsideRange: () => At,
+      PercentToRange: () => Mt,
+      PingPong: () => It,
+      RandomRange: () => bt,
+      RangeToPercent: () => Dt,
+      Repeat: () => Kt,
+      SmoothStep: () => Qt,
+      ToHex: () => rt,
+      WithinEpsilon: () => Rt
     })
   },
-  42668: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => le
+  41239: (tt, pt, ht) => {
+    function Lt(tt, pt) {
+      const ht = [];
+      for (let Lt = 0; Lt < tt; ++Lt) ht.push(pt());
+      return ht
+    }
+
+    function Rt(tt, pt) {
+      return Lt(tt, pt)
+    }
+    ht.d(pt, {
+      c: () => Lt,
+      f: () => Rt,
+      g: () => bt
     });
-    class le {
-      static _CheckLimit(ee, Qe) {
-        let je = le._LogLimitOutputs[ee];
-        return je ? je.current++ : (je = {
-          limit: Qe,
-          current: 1
-        }, le._LogLimitOutputs[ee] = je), je.current <= je.limit
-      }
-      static _GenerateLimitMessage(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const je = le._LogLimitOutputs[ee];
-        if (!je || !le.MessageLimitReached) return;
-        const Me = this._Levels[Qe];
-        je.current === je.limit && le[Me.name](le.MessageLimitReached.replace(/%LIMIT%/g, "" + je.limit).replace(/%TYPE%/g, Me.name ?? ""))
-      }
-      static _AddLogEntry(ee) {
-        le._LogCache = ee + le._LogCache, le.OnNewCacheEntry && le.OnNewCacheEntry(ee)
-      }
-      static _FormatMessage(ee) {
-        const Qe = ee => ee < 10 ? "0" + ee : "" + ee,
-          je = new Date;
-        return "[" + Qe(je.getHours()) + ":" + Qe(je.getMinutes()) + ":" + Qe(je.getSeconds()) + "]: " + ee
-      }
-      static _LogDisabled(ee, Qe) {}
-      static _LogEnabled() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          Qe = arguments.length > 1 ? arguments[1] : void 0,
-          je = arguments.length > 2 ? arguments[2] : void 0;
-        const Me = Array.isArray(Qe) ? Qe[0] : Qe;
-        if (void 0 !== je && !le._CheckLimit(Me, je)) return;
-        const ae = le._FormatMessage(Me),
-          Re = this._Levels[ee],
-          ne = Array.isArray(Qe) ? Qe.slice(1) : [];
-        Re.logFunc && Re.logFunc("BJS - " + ae, ...ne);
-        const Ye = `<div style='color:${Re.color}'>${ae}</div><br>`;
-        le._AddLogEntry(Ye), le._GenerateLimitMessage(Me, ee)
-      }
-      static get LogCache() {
-        return le._LogCache
-      }
-      static ClearLogCache() {
-        le._LogCache = "", le._LogLimitOutputs = {}, le.errorsCount = 0
-      }
-      static set LogLevels(ee) {
-        le.Log = le._LogDisabled, le.Warn = le._LogDisabled, le.Error = le._LogDisabled;
-        const Qe = [le.MessageLogLevel, le.WarningLogLevel, le.ErrorLogLevel];
-        for (const je of Qe)
-          if ((ee & je) === je) {
-            const ee = this._Levels[je];
-            le[ee.name] = le._LogEnabled.bind(le, je)
-          }
+    const At = ["push", "splice", "pop", "shift", "unshift"];
+
+    function bt(tt, pt) {
+      const ht = At.map((ht => function(tt, pt, ht) {
+        const Lt = tt[pt];
+        if ("function" !== typeof Lt) return null;
+        const Rt = function() {
+          const Lt = tt.length,
+            At = Rt.previous.apply(tt, arguments);
+          return ht(pt, Lt), At
+        };
+        return Lt.next = Rt, Rt.previous = Lt, tt[pt] = Rt, () => {
+          const ht = Rt.previous;
+          if (!ht) return;
+          const Lt = Rt.next;
+          Lt ? (ht.next = Lt, Lt.previous = ht) : (ht.next = void 0, tt[pt] = ht), Rt.next = void 0, Rt.previous = void 0
+        }
+      }(tt, ht, pt)));
+      return () => {
+        for (const tt of ht) tt?.()
       }
     }
-    le.NoneLogLevel = 0, le.MessageLogLevel = 1, le.WarningLogLevel = 2, le.ErrorLogLevel = 4, le.AllLogLevel = 7, le.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", le._LogCache = "", le._LogLimitOutputs = {}, le._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], le.errorsCount = 0, le.Log = le._LogEnabled.bind(le, le.MessageLogLevel), le.Warn = le._LogEnabled.bind(le, le.WarningLogLevel), le.Error = le._LogEnabled.bind(le, le.ErrorLogLevel)
   },
-  68143: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      CreateScreenshot: () => We,
-      CreateScreenshotAsync: () => Ce,
-      CreateScreenshotForFrameGraphAsync: () => se,
-      CreateScreenshotUsingRenderTarget: () => Ie,
-      CreateScreenshotUsingRenderTargetAsync: () => He,
-      CreateScreenshotWithResizeAsync: () => ye,
-      RegisterScreenshotTools: () => Oe,
-      ScreenshotTools: () => de
+  41278: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => At,
+      e: () => Rt
     });
-    var le = je(44912),
-      Me = je(57627),
-      ae = je(57604),
-      Re = je(44441),
-      ne = je(57611),
-      Ye = je(40933),
-      re = je(40916);
-    class oe extends ne.f {
-      static _GetDefines(ee) {
-        if (!ee) return null;
-        return ee.extractDriverInfo().toLowerCase().indexOf("mali") > -1 ? "#define MALI 1\n" : null
-      }
-      _gatherImports(ee, Qe) {
-        ee ? (this._webGPUReady = !0, Qe.push(Promise.all([je.e(737).then((() => je(68402))), je.e(738).then((() => je(68406)))]))) : Qe.push(Promise.all([je.e(739).then((() => je(68415))), je.e(740).then((() => je(68422)))]))
-      }
-      constructor(ee) {
-        const Qe = {
-          ...arguments.length > 2 ? arguments[2] : void 0,
-          name: ee,
-          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || Ye.b.LastCreatedEngine,
-          useShaderStore: !0,
-          useAsPostProcess: !0,
-          vertexShader: oe.VertexUrl,
-          fragmentShader: oe.FragmentUrl,
-          uniforms: oe.Uniforms
-        };
-        super({
-          ...Qe,
-          defines: oe._GetDefines(Qe.engine)
-        }), this.texelSize = new re.o(0, 0)
-      }
-      bind() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        super.bind(ee), this._drawWrapper.effect.setFloat2("texelSize", this.texelSize.x, this.texelSize.y)
-      }
-    }
-    oe.VertexUrl = "fxaa", oe.FragmentUrl = "fxaa", oe.Uniforms = ["texelSize"];
-    class Ke extends ae.e {
-      getClassName() {
-        return "FxaaPostProcess"
-      }
-      constructor(ee, Qe) {
-        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          Me = arguments.length > 3 ? arguments[3] : void 0,
-          ae = arguments.length > 4 ? arguments[4] : void 0,
-          Re = arguments.length > 5 ? arguments[5] : void 0,
-          ne = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
-        const Ye = {
-          uniforms: oe.Uniforms,
-          size: "number" === typeof Qe ? Qe : void 0,
-          camera: je,
-          samplingMode: Me || le.d.BILINEAR_SAMPLINGMODE,
-          engine: ae,
-          reusable: Re,
-          textureType: ne,
-          ...Qe
-        };
-        super(ee, oe.FragmentUrl, {
-          effectWrapper: "number" !== typeof Qe && Qe.effectWrapper ? void 0 : new oe(ee, ae, Ye),
-          ...Ye
-        }), this.onApplyObservable.add((ee => {
-          this._effectWrapper.texelSize = this.texelSize
-        }))
-      }
-      static _Parse(ee, Qe, je, le) {
-        return Re.c.Parse((() => new Ke(ee.name, ee.options, Qe, ee.renderTargetSamplingMode, je.Dw(), ee.reusable)), ee, je, le)
-      }
-    }
-    var ie = je(42668),
-      Ae = je(44522),
-      we = je(57636),
-      fe = je(57622),
-      Ne = je(44319);
-    const Pe = 0;
-    class me {
-      constructor(ee, Qe, je) {
-        this.name = ee, this._parentTask = Qe, this._context = je, this.disabled = !1
-      }
-      setInitializeFunc(ee) {
-        this._initFunc = ee
-      }
-      setExecuteFunc(ee) {
-        this._executeFunc = ee
-      }
-      _execute() {
-        this.disabled || this._executeFunc(this._context)
-      }
-      _initialize() {
-        this._initFunc?.(this._context)
-      }
-      _isValid() {
-        return void 0 !== this._executeFunc ? null : "Execute function is not set (call setExecuteFunc to set it)"
-      }
-      _dispose() {}
-    }
-    class pe extends me {
-      static IsObjectListPass(ee) {
-        return void 0 !== ee.setObjectList
-      }
-      get objectList() {
-        return this._objectList
-      }
-      setObjectList(ee) {
-        this._objectList = ee
-      }
-      constructor(ee, Qe, je, le) {
-        super(ee, Qe, je), this._engine = le
-      }
-      _isValid() {
-        const ee = super._isValid();
-        return ee || (void 0 !== this._objectList ? null : "Object list is not set (call setObjectList to set it)")
-      }
-    }
-    class ce extends me {
-      static IsRenderPass(ee) {
-        return void 0 !== ee.setRenderTarget
-      }
-      get renderTarget() {
-        return this._renderTarget
-      }
-      get renderTargetDepth() {
-        return this._renderTargetDepth
-      }
-      get frameGraphRenderTarget() {
-        return this._frameGraphRenderTarget
-      }
-      constructor(ee, Qe, je, le) {
-        super(ee, Qe, je), this._dependencies = new Set, this.depthReadOnly = !1, this.stencilReadOnly = !1, this._engine = le
-      }
-      setRenderTarget(ee) {
-        this._renderTarget = ee
-      }
-      setRenderTargetDepth(ee) {
-        this._renderTargetDepth = ee
-      }
-      addDependencies(ee) {
-        if (void 0 !== ee)
-          if (Array.isArray(ee))
-            for (const Qe of ee) this._dependencies.add(Qe);
-          else this._dependencies.add(ee)
-      }
-      collectDependencies(ee) {
-        const Qe = this._dependencies.keys();
-        for (let je = Qe.next(); !0 !== je.done; je = Qe.next()) ee.add(je.value);
-        if (void 0 !== this._renderTarget)
-          if (Array.isArray(this._renderTarget))
-            for (const je of this._renderTarget) void 0 !== je && ee.add(je);
-          else ee.add(this._renderTarget);
-        void 0 !== this._renderTargetDepth && ee.add(this._renderTargetDepth)
-      }
-      setOutputLayerAndFaceIndices(ee) {
-        const Qe = this.frameGraphRenderTarget.renderTargetWrapper;
-        if (Qe)
-          for (const je of ee) Qe.setLayerAndFaceIndex(je.targetIndex, je.layerIndex, je.faceIndex)
-      }
-      _initialize() {
-        this._frameGraphRenderTarget = this._context.createRenderTarget(this.name, this._renderTarget, this._renderTargetDepth, this.depthReadOnly, this.stencilReadOnly), super._initialize()
-      }
-      _execute() {
-        this._context.bindRenderTarget(this._frameGraphRenderTarget), super._execute(), this._context.restoreDefaultFramebuffer()
-      }
-      _isValid() {
-        const ee = super._isValid();
-        return ee || (void 0 !== this._renderTarget || void 0 !== this.renderTargetDepth ? null : "Render target and render target depth cannot both be undefined.")
-      }
-      _dispose() {
-        this._frameGraphRenderTarget?.dispose()
-      }
-    }
-    var ve = je(40942);
-    class Se {
-      get name() {
-        return this._name
-      }
-      set name(ee) {
-        this._name = ee
-      }
-      get disabled() {
-        return this._disabled
-      }
-      set disabled(ee) {
-        this._disabled = ee
-      }
-      get passes() {
-        return this._passes
-      }
-      get passesDisabled() {
-        return this._passesDisabled
-      }
-      getClassName() {
-        return "FrameGraphTask"
-      }
-      initAsync() {
-        return Promise.resolve()
-      }
-      isReady() {
-        return !0
-      }
-      dispose() {
-        this._reset(), this.onTexturesAllocatedObservable.clear(), this.onBeforeTaskExecute.clear(), this.onAfterTaskExecute.clear()
-      }
-      constructor(ee, Qe) {
-        this._passes = [], this._passesDisabled = [], this._disabled = !1, this.onTexturesAllocatedObservable = new ve.e, this.onBeforeTaskExecute = new ve.e, this.onAfterTaskExecute = new ve.e, this.name = ee, this._frameGraph = Qe, this._reset()
-      }
-      _reset() {
-        for (const ee of this._passes) ee._dispose();
-        for (const ee of this._passesDisabled) ee._dispose();
-        this._passes.length = 0, this._passesDisabled.length = 0
-      }
-      _addPass(ee, Qe) {
-        Qe ? this._passesDisabled.push(ee) : this._passes.push(ee)
-      }
-      _checkTask() {
-        let ee, Qe = null,
-          je = null;
-        for (const ne of this._passes) {
-          const le = ne._isValid();
-          if (le) throw new Error(`Pass "${ne.name}" is not valid. ${le}`);
-          if (ce.IsRenderPass(ne)) {
-            const ee = Array.isArray(ne.renderTarget) ? ne.renderTarget : [ne.renderTarget];
-            Qe = [];
-            for (const je of ee) void 0 !== je && Qe.push(this._frameGraph.textureManager.getTextureFromHandle(je));
-            je = void 0 !== ne.renderTargetDepth ? this._frameGraph.textureManager.getTextureFromHandle(ne.renderTargetDepth) : null
-          } else pe.IsObjectListPass(ne) && (ee = ne.objectList)
-        }
-        let le, Me = null,
-          ae = [],
-          Re = null;
-        for (const ne of this._passesDisabled) {
-          const ee = ne._isValid();
-          if (ee) throw new Error(`Pass "${ne.name}" is not valid. ${ee}`);
-          if (ce.IsRenderPass(ne)) {
-            const ee = Array.isArray(ne.renderTarget) ? ne.renderTarget : [ne.renderTarget];
-            Me = [];
-            for (const Qe of ee) void 0 !== Qe && Me.push(this._frameGraph.textureManager.getTextureFromHandle(Qe));
-            ae = ee, Re = void 0 !== ne.renderTargetDepth ? this._frameGraph.textureManager.getTextureFromHandle(ne.renderTargetDepth) : null
-          } else pe.IsObjectListPass(ne) && (le = ne.objectList)
-        }
-        if (this._passesDisabled.length > 0) {
-          if (!this._checkSameRenderTarget(Qe, Me)) {
-            let ee = !0;
-            for (const Qe of ae)
-              if (void 0 !== Qe && !this._frameGraph.textureManager.isHistoryTexture(Qe)) {
-                ee = !1;
-                break
-              } if (!ee) throw new Error(`The output texture of the task "${this.name}" is different when it is enabled or disabled.`)
-          }
-          if (je !== Re && null !== Re) throw new Error(`The output depth texture of the task "${this.name}" is different when it is enabled or disabled.`);
-          if (ee !== le && null !== le) throw new Error(`The output object list of the task "${this.name}" is different when it is enabled or disabled.`)
-        }
-      }
-      _execute() {
-        const ee = this._disabled && this._passesDisabled.length > 0 ? this._passesDisabled : this._passes;
-        this.onBeforeTaskExecute.notifyObservers(this), this._frameGraph.engine._debugPushGroup?.(`${this.getClassName()} (${this.name})`);
-        try {
-          for (const Qe of ee) Qe._execute()
-        } finally {
-          this._frameGraph.engine._debugPopGroup?.()
-        }
-        this.onAfterTaskExecute.notifyObservers(this)
-      }
-      _initializePasses() {
-        this._frameGraph.engine._debugPushGroup?.(`${this.getClassName()} (${this.name})`);
-        try {
-          for (const ee of this._passes) ee._initialize();
-          for (const ee of this._passesDisabled) ee._initialize()
-        } finally {
-          this._frameGraph.engine._debugPopGroup?.()
-        }
-      }
-      _checkSameRenderTarget(ee, Qe) {
-        if (null === ee || null === Qe) return ee === Qe;
-        if (ee.length !== Qe.length) return !1;
-        for (let je = 0; je < ee.length; je++)
-          if (ee[je] !== Qe[je]) return !1;
-        return !0
-      }
-    }
-    class he extends Se {
-      get alphaMode() {
-        return this.postProcess.alphaMode
-      }
-      set alphaMode(ee) {
-        this.postProcess.alphaMode = ee
-      }
-      get drawWrapper() {
-        return this._postProcessDrawWrapper
-      }
-      constructor(ee, Qe, je) {
-        super(ee, Qe), this.sourceSamplingMode = 2, this.depthReadOnly = !1, this.stencilReadOnly = !1, this.disableColorWrite = !1, this.drawBackFace = !1, this.depthTest = !0, this.postProcess = je, this._postProcessDrawWrapper = this.postProcess.drawWrapper, this.outputTexture = this._frameGraph.textureManager.createDanglingHandle(), this.outputDepthAttachmentTexture = this._frameGraph.textureManager.createDanglingHandle()
-      }
-      isReady() {
-        return this.postProcess.isReady()
-      }
-      getClassName() {
-        return "FrameGraphPostProcessTask"
-      }
-      record() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          Qe = arguments.length > 1 ? arguments[1] : void 0,
-          je = arguments.length > 2 ? arguments[2] : void 0;
-        if (void 0 === this.sourceTexture && void 0 === this.targetTexture) throw new Error(`FrameGraphPostProcessTask "${this.name}": sourceTexture or targetTexture is required`);
-        const le = void 0 !== this.sourceTexture ? this._frameGraph.textureManager.getTextureCreationOptions(this.sourceTexture) : void 0;
-        if (le && (le.options.samples = 1), this._frameGraph.textureManager.resolveDanglingHandle(this.outputTexture, this.targetTexture, this.name, le), void 0 !== this.depthAttachmentTexture && this._frameGraph.textureManager.resolveDanglingHandle(this.outputDepthAttachmentTexture, this.depthAttachmentTexture), le) {
-          const ee = this._frameGraph.textureManager.getTextureAbsoluteDimensions(le);
-          this._sourceWidth = ee.width, this._sourceHeight = ee.height
-        }
-        const Me = this._frameGraph.textureManager.getTextureDescription(this.outputTexture);
-        this._outputWidth = Me.size.width, this._outputHeight = Me.size.height;
-        const ae = this._frameGraph.addRenderPass(this.name);
-        if (ae.depthReadOnly = this.depthReadOnly, ae.stencilReadOnly = this.stencilReadOnly, ae.addDependencies(this.sourceTexture), ae.setRenderTarget(this.outputTexture), ae.setRenderTargetDepth(this.depthAttachmentTexture), ae.setExecuteFunc((ee => {
-            ee.pushDebugGroup(`Apply post-process (${this.name})`), void 0 !== this.sourceTexture && ee.setTextureSamplingMode(this.sourceTexture, this.sourceSamplingMode), Qe?.(ee), this.viewport && ee.setViewport(this.viewport), ee.applyFullScreenEffect(this._postProcessDrawWrapper, (() => {
-              void 0 !== this.sourceTexture && ee.bindTextureHandle(this._postProcessDrawWrapper.effect, "textureSampler", this.sourceTexture), je?.(ee), this.postProcess.bind()
-            }), this.stencilState, this.disableColorWrite, this.drawBackFace, this.depthTest, void 0 !== this.viewport), ee.restoreDefaultFramebuffer(), ee.popDebugGroup()
-          })), !ee) {
-          const ee = this._frameGraph.addRenderPass(this.name + "_disabled", !0);
-          ee.depthReadOnly = this.depthReadOnly, ee.stencilReadOnly = this.stencilReadOnly, ee.addDependencies(this.sourceTexture), ee.setRenderTarget(this.outputTexture), ee.setRenderTargetDepth(this.depthAttachmentTexture), ee.setExecuteFunc((ee => {
-            void 0 !== this.sourceTexture && 0 === this.alphaMode && (this.viewport && ee.setViewport(this.viewport), ee.copyTexture(this.sourceTexture, void 0, void 0 !== this.viewport))
-          }))
-        }
-        return ae
-      }
-      dispose() {
-        this.postProcess.dispose(), super.dispose()
-      }
-    }
-    class Ge extends he {
-      constructor(ee, Qe, je) {
-        super(ee, Qe, je || new oe(ee, Qe.engine))
-      }
-      getClassName() {
-        return "FrameGraphFXAATask"
-      }
-      record() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          Qe = arguments.length > 1 ? arguments[1] : void 0,
-          je = arguments.length > 2 ? arguments[2] : void 0;
-        const le = super.record(ee, Qe, je);
-        return this.postProcess.texelSize.x = 1 / this._sourceWidth, this.postProcess.texelSize.y = 1 / this._sourceHeight, le
-      }
-    }
-    var Fe = je(57634);
-    class ge extends he {
-      constructor(ee, Qe, je) {
-        super(ee, Qe, je || new Fe.e(ee, Qe.engine))
-      }
-      getClassName() {
-        return "FrameGraphPassTask"
-      }
-    }
-    var te = je(44513),
-      Be = je(44594),
-      ze = je(44554),
-      Le = je(44675),
-      Te = je(41046);
-    class Ue {
-      getRenderCamera(ee) {
-        if (this._renderCamera) return this._renderCamera;
-        {
-          let Qe;
-          return Qe = this.originalScene.activeCameras && this.originalScene.activeCameras.length > 1 ? this.originalScene.activeCameras[this.originalScene.activeCameras.length - 1] : this.originalScene.activeCamera, ee && Qe && Qe.isRigCamera ? Qe.rigParent : Qe
-        }
-      }
-      setRenderCamera(ee) {
-        this._renderCamera = ee
-      }
-      _getSharedGizmoLight() {
-        return this._sharedGizmoLight || (this._sharedGizmoLight = new Le.c("shared gizmo light", new re.q(0, 1, 0), this.utilityLayerScene), this._sharedGizmoLight.intensity = 2, this._sharedGizmoLight.groundColor = Te.d.Gray()), this._sharedGizmoLight
-      }
-      static get DefaultUtilityLayer() {
-        return null == Ue._DefaultUtilityLayer ? Ue._CreateDefaultUtilityLayerFromScene(Ye.b.LastCreatedScene) : Ue._DefaultUtilityLayer
-      }
-      static _CreateDefaultUtilityLayerFromScene(ee) {
-        return Ue._DefaultUtilityLayer = new Ue(ee), Ue._DefaultUtilityLayer.originalScene.sE.addOnce((() => {
-          Ue._DefaultUtilityLayer = null
-        })), Ue._DefaultUtilityLayer
-      }
-      static get DefaultKeepDepthUtilityLayer() {
-        return null == Ue._DefaultKeepDepthUtilityLayer ? Ue._CreateDefaultKeepUtilityLayerFromScene(Ye.b.LastCreatedScene) : Ue._DefaultKeepDepthUtilityLayer
-      }
-      static _CreateDefaultKeepUtilityLayerFromScene(ee) {
-        return Ue._DefaultKeepDepthUtilityLayer = new Ue(ee), Ue._DefaultKeepDepthUtilityLayer.utilityLayerScene.autoClearDepthAndStencil = !1, Ue._DefaultKeepDepthUtilityLayer.originalScene.sE.addOnce((() => {
-          Ue._DefaultKeepDepthUtilityLayer = null
-        })), Ue._DefaultKeepDepthUtilityLayer
-      }
-      constructor(ee) {
-        let Qe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          je = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this.originalScene = ee, this.handleEvents = Qe, this._pointerCaptures = {}, this._lastPointerEvents = {}, this._sharedGizmoLight = null, this._renderCamera = null, this.pickUtilitySceneFirst = !0, this.shouldRender = !0, this.onlyCheckPointerDownEvents = !0, this.processAllEvents = !1, this.pickingEnabled = !0, this.onPointerOutObservable = new ve.e, this.utilityLayerScene = new te.i(ee.Dw(), {
-          virtual: !0,
-          useFloatingOrigin: ee.floatingOriginMode
-        }), this.utilityLayerScene.useRightHandedSystem = ee.useRightHandedSystem, this.utilityLayerScene._allowPostProcessClearColor = !1, this.utilityLayerScene.postProcessesEnabled = !1, this.utilityLayerScene.detachControl(), Qe && (this._originalPointerObserver = ee.onPrePointerObservable.add((Qe => {
-          if (!this.utilityLayerScene.activeCamera) return;
-          if (!this.pickingEnabled) return;
-          if (!this.processAllEvents && Qe.type !== Be.c.POINTERMOVE && Qe.type !== Be.c.POINTERUP && Qe.type !== Be.c.POINTERDOWN && Qe.type !== Be.c.POINTERDOUBLETAP) return;
-          this.utilityLayerScene.pointerX = ee.pointerX, this.utilityLayerScene.pointerY = ee.pointerY;
-          const je = Qe.event;
-          if (ee.isPointerCaptured(je.pointerId)) return void(this._pointerCaptures[je.pointerId] = !1);
-          const le = je => {
-              let le;
-              if (Qe.nearInteractionPickingInfo) le = Qe.nearInteractionPickingInfo.pickedMesh.yE() == je ? Qe.nearInteractionPickingInfo : new ze.d;
-              else if (je !== this.utilityLayerScene && Qe.originalPickingInfo) le = Qe.originalPickingInfo;
-              else {
-                let Me = null;
-                this._renderCamera && (Me = je._activeCamera, je._activeCamera = this._renderCamera, Qe.ray = null), le = Qe.ray ? je.pickWithRay(Qe.ray) : je.UA(ee.pointerX, ee.pointerY), Me && (je._activeCamera = Me)
-              }
-              return le
-            },
-            Me = le(this.utilityLayerScene);
-          if (!Qe.ray && Me && (Qe.ray = Me.ray), Qe.originalPickingInfo?.aimTransform && Me && (Me.aimTransform = Qe.originalPickingInfo.aimTransform, Me.gripTransform = Qe.originalPickingInfo.gripTransform), this.utilityLayerScene.onPrePointerObservable.notifyObservers(Qe), this.onlyCheckPointerDownEvents && Qe.type != Be.c.POINTERDOWN) return Qe.skipOnPointerObservable || this.utilityLayerScene.onPointerObservable.notifyObservers(new Be.h(Qe.type, Qe.event, Me), Qe.type), void(Qe.type === Be.c.POINTERUP && this._pointerCaptures[je.pointerId] && (this._pointerCaptures[je.pointerId] = !1));
-          if (this.utilityLayerScene.autoClearDepthAndStencil || this.pickUtilitySceneFirst) Me && Me.hit && (Qe.skipOnPointerObservable || this.utilityLayerScene.onPointerObservable.notifyObservers(new Be.h(Qe.type, Qe.event, Me), Qe.type), Qe.skipOnPointerObservable = !0);
-          else {
-            const je = le(ee),
-              ae = Qe.event;
-            je && Me && (0 === Me.distance && je.pickedMesh ? this.mainSceneTrackerPredicate && this.mainSceneTrackerPredicate(je.pickedMesh) ? (this._notifyObservers(Qe, je, ae), Qe.skipOnPointerObservable = !0) : Qe.type === Be.c.POINTERDOWN ? (this._pointerCaptures[ae.pointerId] = !0, this._notifyObservers(Qe, je, ae)) : Qe.type !== Be.c.POINTERMOVE && Qe.type !== Be.c.POINTERUP || (this._lastPointerEvents[ae.pointerId] && (this.onPointerOutObservable.notifyObservers(ae.pointerId), delete this._lastPointerEvents[ae.pointerId]), this._notifyObservers(Qe, je, ae)) : !this._pointerCaptures[ae.pointerId] && (Me.distance < je.distance || 0 === je.distance) ? (this._notifyObservers(Qe, Me, ae), Qe.skipOnPointerObservable || (Qe.skipOnPointerObservable = Me.distance > 0)) : !this._pointerCaptures[ae.pointerId] && Me.distance >= je.distance && (this.mainSceneTrackerPredicate && this.mainSceneTrackerPredicate(je.pickedMesh) ? (this._notifyObservers(Qe, je, ae), Qe.skipOnPointerObservable = !0) : (Qe.type !== Be.c.POINTERMOVE && Qe.type !== Be.c.POINTERUP || this._lastPointerEvents[ae.pointerId] && (this.onPointerOutObservable.notifyObservers(ae.pointerId), delete this._lastPointerEvents[ae.pointerId]), this._notifyObservers(Qe, Me, ae))), Qe.type === Be.c.POINTERUP && this._pointerCaptures[ae.pointerId] && (this._pointerCaptures[ae.pointerId] = !1))
-          }
-        })), this._originalPointerObserver && ee.onPrePointerObservable.makeObserverTopPriority(this._originalPointerObserver)), this.utilityLayerScene.autoClear = !1, je || (this._afterRenderObserver = this.originalScene.onAfterRenderCameraObservable.add((ee => {
-          this.shouldRender && ee == this.getRenderCamera() && this.render()
-        }))), this._sceneDisposeObserver = this.originalScene.sE.add((() => {
-          this.dispose()
-        })), this._updateCamera()
-      }
-      _notifyObservers(ee, Qe, je) {
-        ee.skipOnPointerObservable || (this.utilityLayerScene.onPointerObservable.notifyObservers(new Be.h(ee.type, ee.event, Qe), ee.type), this._lastPointerEvents[je.pointerId] = !0)
-      }
-      render() {
-        if (this._updateCamera(), this.utilityLayerScene.activeCamera) {
-          const ee = this.utilityLayerScene.activeCamera.yE(),
-            Qe = this.utilityLayerScene.activeCamera;
-          Qe._scene = this.utilityLayerScene, Qe.leftCamera && (Qe.leftCamera._scene = this.utilityLayerScene), Qe.rightCamera && (Qe.rightCamera._scene = this.utilityLayerScene), this.utilityLayerScene.render(!1), Qe._scene = ee, Qe.leftCamera && (Qe.leftCamera._scene = ee), Qe.rightCamera && (Qe.rightCamera._scene = ee)
-        }
-      }
-      dispose() {
-        this.onPointerOutObservable.clear(), this._afterRenderObserver && this.originalScene.onAfterRenderCameraObservable.remove(this._afterRenderObserver), this._sceneDisposeObserver && this.originalScene.sE.remove(this._sceneDisposeObserver), this._originalPointerObserver && this.originalScene.onPrePointerObservable.remove(this._originalPointerObserver), this.utilityLayerScene.dispose()
-      }
-      _updateCamera() {
-        this.utilityLayerScene.cameraToUseForPointers = this.getRenderCamera(), this.utilityLayerScene.activeCamera = this.getRenderCamera()
-      }
-    }
-    Ue._DefaultUtilityLayer = null, Ue._DefaultKeepDepthUtilityLayer = null;
-    const qe = {
-      FindMainCamera: function(ee) {
-        return ee.findMainCamera()
-      },
-      FindMainObjectRenderer: function(ee) {
-        return ee.findMainObjectRenderer()
-      },
-      CreateUtilityLayerRenderer: function(ee) {
-        let Qe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const je = ee.KN,
-          le = new Ue(je, Qe, !0);
-        le.utilityLayerScene.activeCamera = je.activeCamera;
-        let Me = qe.FindMainCamera(je.frameGraph);
-        !Me && je.cameras.length > 0 && (Me = je.cameras[0]), Me && (le.setRenderCamera(Me), le.utilityLayerScene.activeCamera = Me);
-        const ae = je.onAfterRenderObservable.add((() => {
-          le.render()
-        }));
-        return le.utilityLayerScene.sE.addOnce((() => {
-          je.onAfterRenderObservable.remove(ae)
-        })), le
-      }
-    };
-    let Je = null;
+    const Lt = {};
 
-    function We(ee, Qe, je, le) {
-      let Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
-        ae = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Re = arguments.length > 6 ? arguments[6] : void 0,
-        ne = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-        Ye = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-      const {
-        height: re,
-        width: oe
-      } = be(ee, Qe, je);
-      if (!re || !oe) return void ie.d.Error("Invalid 'size' parameter !");
-      const Ke = Qe.yE();
-      let we = Ke.activeCamera !== Qe;
-      if (Ke.frameGraph) {
-        const ee = qe.FindMainObjectRenderer(Ke.frameGraph);
-        ee && (we = ee.camera !== Qe)
-      }
-      we ? Ie(ee, Qe, je, (ee => {
-        if (ae) {
-          const Qe = new Blob([ee]);
-          Ae.f.DownloadBlob(Qe), le && le("")
-        } else le && le(ee)
-      }), Me, 1, ee.getCreationOptions().antialias, void 0, void 0, void 0, void 0, Re) : ee.onEndFrameObservable.addOnce((() => {
-        Je || (Je = document.createElement("canvas")), Je.width = oe, Je.height = re;
-        const Qe = Je.getContext("2d"),
-          je = ee.getRenderingCanvas();
-        if (!Qe || !je) return void ie.d.Error("Failed to create screenshot. Rendering context or rendering canvas is not available.");
-        const we = je.width,
-          fe = je.height,
-          Ne = Je.width,
-          Pe = Je.height,
-          me = Ne / we,
-          pe = Pe / fe,
-          ce = ne ? Math.max(me, pe) : Math.min(me, pe),
-          ve = we * ce,
-          Se = fe * ce,
-          he = (Ne - ve) / 2,
-          Ge = (Pe - Se) / 2;
-        Qe.save(), Qe.fillStyle = Ye ? Ke.clearColor.toHexString() : "rgba(0, 0, 0, 0)", Qe.fillRect(0, 0, oe, re), Qe.restore(), Qe.drawImage(je, 0, 0, we, fe, he, Ge, ve, Se), ae ? (Ae.f.EncodeScreenshotCanvasData(Je, void 0, Me, void 0, Re), le && le("")) : Ae.f.EncodeScreenshotCanvasData(Je, le, Me, void 0, Re)
-      }))
-    }
-    async function Ce(ee, Qe, je) {
-      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
-        Me = arguments.length > 4 ? arguments[4] : void 0,
-        ae = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Re = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        ne = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-      return await new Promise(((Ye, re) => {
-        We(ee, Qe, je, (ee => {
-          "undefined" !== typeof ee ? Ye(ee) : re(new Error("Data is undefined"))
-        }), le, ne, Me, ae, Re)
-      }))
-    }
-    async function ye(ee, Qe, je, le) {
-      let Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
-        ae = arguments.length > 5 ? arguments[5] : void 0,
-        Re = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      return await new Promise((ne => {
-        We(ee, Qe, {
-          width: je,
-          height: le
-        }, (() => {
-          ne()
-        }), Me, !0, ae, Re)
-      }))
+    function Rt(tt, pt) {
+      Lt[tt] = pt
     }
 
-    function Ie(ee, Qe, ae, Re) {
-      let ne = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
-        Ye = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-        re = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        oe = arguments.length > 7 ? arguments[7] : void 0,
-        Ae = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-        Pe = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-        me = !(arguments.length > 10 && void 0 !== arguments[10]) || arguments[10],
-        pe = arguments.length > 11 ? arguments[11] : void 0,
-        ce = arguments.length > 12 ? arguments[12] : void 0,
-        ve = arguments.length > 13 ? arguments[13] : void 0,
-        Se = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : 3e4,
-        he = arguments.length > 15 ? arguments[15] : void 0;
-      const Ge = Qe.yE();
-      if (Ge.frameGraph) return void se(Ge.frameGraph, Qe, ae, ne, Ye, re, oe, pe, ve, !Re).then((ee => {
-        Re && Re(ee)
-      }));
-      const {
-        height: Fe,
-        width: ge,
-        finalWidth: te,
-        finalHeight: Be
-      } = be(ee, Qe, ae), ze = {
-        width: ge,
-        height: Fe
-      };
-      if (!Fe || !ge) return void ie.d.Error("Invalid 'size' parameter !");
-      ee.skipFrameRender = !0;
-      const Le = ee.getRenderWidth,
-        Te = ee.getRenderHeight;
-      ee.getRenderWidth = function() {
-        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && ee._currentRenderTarget ? ee._currentRenderTarget.width : ge
-      }, ee.getRenderHeight = function() {
-        return !(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && ee._currentRenderTarget ? ee._currentRenderTarget.height : Fe
-      }, ee.onResizeObservable.hasObservers() && ee.onResizeObservable.notifyObservers(ee);
-      const Ue = new Me.b("screenShot", ze, Ge, !1, !1, 0, !1, le.d.BILINEAR_SAMPLINGMODE, void 0, Pe, void 0, void 0, void 0, Ye);
-      Ue.renderList = Ge.meshes.slice(), Ue.samples = Ye, Ue.renderSprites = Ae, Ue.activeCamera = Qe, Ue.forceLayerMaskCheck = me, ce?.(Ue);
-      const qe = ve || we.DumpData,
-        Je = () => {
-          Ge.incrementRenderId(), Ge.resetCachedMaterial(), (0, Ne.h)((() => Ue.isReadyForRendering() && Qe.isReady(!0)), (() => {
-            ee.onEndFrameObservable.addOnce((() => {
-              te === ge && Be === Fe ? Ue.readPixels(void 0, void 0, void 0, !1).then((ee => {
-                qe(ge, Fe, ee, Re, ne, oe, !0, void 0, pe), Ue.dispose()
-              })) : (ee.isWebGPU ? je.e(733).then((() => je(68370))) : je.e(734).then((() => je(68373)))).then((async () => await (0, fe.d)("pass", Ue.getInternalTexture(), Ge, void 0, void 0, void 0, te, Be).then((Qe => {
-                ee._readTexturePixels(Qe, te, Be, -1, 0, null, !0, !1, 0, 0).then((ee => {
-                  qe(te, Be, ee, Re, ne, oe, !0, void 0, pe), Qe.dispose()
-                }))
-              }))))
-            })), Ge.incrementRenderId(), Ge.resetCachedMaterial();
-            const le = Ge.activeCamera,
-              Me = Ge.activeCameras,
-              ae = Qe.outputRenderTarget,
-              Ye = Ge.spritesEnabled;
-            Ge.activeCamera = Qe, Ge.activeCameras = null, Qe.outputRenderTarget = Ue, Ge.spritesEnabled = Ae;
-            const re = Ge.meshes;
-            Ge.meshes = Ue.renderList || Ge.meshes;
-            try {
-              Ge.render()
-            } finally {
-              Ge.activeCamera = le, Ge.activeCameras = Me, Qe.outputRenderTarget = ae, Ge.spritesEnabled = Ye, Ge.meshes = re, ee.getRenderWidth = Le, ee.getRenderHeight = Te, ee.onResizeObservable.hasObservers() && ee.onResizeObservable.notifyObservers(ee), Qe.getProjectionMatrix(!0), ee.skipFrameRender = !1
-            }
-          }), (() => {
-            ee.skipFrameRender = !1, ee.getRenderWidth = Le, ee.getRenderHeight = Te, he?.()
-          }), void 0, Se)
-        };
-      if (re) {
-        const ee = new Ke("antialiasing", 1, Ge.activeCamera);
-        Ue.addPostProcess(ee), ee.autoClear = !0, ee.onEffectCreatedObservable.addOnce((ee => {
-          ee.isReady() ? Je() : ee.onCompiled = () => {
-            Je()
-          }
-        }))
-      } else Je()
+    function At(tt) {
+      return Lt[tt]
     }
-    async function He(ee, Qe, je) {
-      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
-        Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        ae = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Re = arguments.length > 6 ? arguments[6] : void 0,
-        ne = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-        Ye = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-        re = !(arguments.length > 9 && void 0 !== arguments[9]) || arguments[9],
-        oe = arguments.length > 10 ? arguments[10] : void 0,
-        Ke = arguments.length > 11 ? arguments[11] : void 0,
-        ie = arguments.length > 12 ? arguments[12] : void 0;
-      return await new Promise(((Ae, we) => {
-        Ie(ee, Qe, je, (ee => {
-          "undefined" !== typeof ee ? Ae(ee) : we(new Error("Data is undefined"))
-        }), le, Me, ae, Re, ne, Ye, re, oe, Ke, ie)
-      }))
-    }
-    async function se(ee, Qe, je) {
-      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
-        Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        ae = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Re = arguments.length > 6 ? arguments[6] : void 0,
-        ne = arguments.length > 7 ? arguments[7] : void 0,
-        Ye = arguments.length > 8 ? arguments[8] : void 0,
-        re = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-        oe = arguments.length > 10 ? arguments[10] : void 0;
-      const Ke = ee.engine,
-        ie = ee.textureManager,
-        {
-          height: Ae,
-          width: fe,
-          finalWidth: Ne,
-          finalHeight: me
-        } = be(Ke, Qe, je),
-        pe = {
-          width: fe,
-          height: Ae
-        },
-        ce = Ye || we.DumpData,
-        ve = ee.tasks,
-        Se = ve.length,
-        he = ee.pausedExecution,
-        Fe = Ke.getCaps().parallelShaderCompile;
-      ie.setBackBufferTextures(0, 0, {
-        size: pe,
-        options: {
-          createMipMaps: !1,
-          samples: Me,
-          types: [0],
-          formats: [5],
-          useSRGBBuffers: [!1],
-          creationFlags: [0],
-          labels: ["screenshot color"]
-        },
-        sizeIsPercentage: !1
-      }, {
-        size: pe,
-        options: {
-          createMipMaps: !1,
-          samples: Me,
-          types: [0],
-          formats: [Ke.isStencilEnable ? 13 : 14],
-          useSRGBBuffers: [!1],
-          creationFlags: [0],
-          labels: ["screenshot depth"]
-        },
-        sizeIsPercentage: !1
-      });
-      let te = Pe;
-      if (ae) {
-        const Qe = new Ge("fxaa", ee);
-        Qe.sourceTexture = te, te = Qe.outputTexture, ee.addTask(Qe)
-      }
-      if (Ne !== fe || me !== Ae) {
-        const Qe = new ge("pass", ee);
-        Qe.sourceTexture = te, Qe.targetTexture = ee.textureManager.createRenderTargetTexture("pass_output", {
-          size: {
-            width: Ne,
-            height: me
-          },
-          options: {
-            createMipMaps: !1,
-            types: [0],
-            formats: [5],
-            samples: 1,
-            labels: ["screenshot_final_texture"],
-            useSRGBBuffers: [!1]
-          },
-          sizeIsPercentage: !1
-        }), te = Qe.outputTexture, ee.addTask(Qe)
-      }
-      const Be = qe.FindMainObjectRenderer(ee);
-      let ze = null;
-      Be && (ze = Be.camera, Be.camera = Qe), Ke.getCaps().parallelShaderCompile = void 0, await ee.buildAsync();
-      const Le = oe ?? (ie.hasHistoryTextures ? 32 : 1);
-      for (let we = 0; we < Le; ++we) ee.execute();
-      ee.pausedExecution = !0, Ke.getCaps().parallelShaderCompile = Fe;
-      for (let we = Se; we < ve.length; ++we) ee.tasks[we].dispose();
-      ee.tasks.length = Se, Be && ze && (Be.camera = ze);
-      const Te = ee.textureManager.getTextureFromHandle(te);
-      return Te.incrementReferences(), ie.resetBackBufferTextures(), await ee.buildAsync(), ee.pausedExecution = he, new Promise((ee => {
-        Ke._readTexturePixels(Te, Ne, me, -1, 0, null, !0, !1, 0, 0).then((async Qe => {
-          Te.dispose(), ce(Ne, me, Qe, re ? void 0 : Qe => ee(Qe), le, Re, !0, void 0, ne), re && ee(null)
-        }))
-      }))
-    }
-
-    function be(ee, Qe, je) {
-      let le = 0,
-        Me = 0,
-        ae = 0,
-        Re = 0;
-      if ("object" === typeof je) {
-        const ne = je.precision ? Math.abs(je.precision) : 1;
-        je.width && je.height ? (le = je.height * ne, Me = je.width * ne) : je.width && !je.height ? (Me = je.width * ne, le = Math.round(Me / ee.getAspectRatio(Qe))) : je.height && !je.width ? (le = je.height * ne, Me = Math.round(le * ee.getAspectRatio(Qe))) : (Me = Math.round(ee.getRenderWidth() * ne), le = Math.round(Me / ee.getAspectRatio(Qe))), je.finalWidth && je.finalHeight ? (Re = je.finalHeight, ae = je.finalWidth) : je.finalWidth && !je.finalHeight ? (ae = je.finalWidth, Re = Math.round(ae / ee.getAspectRatio(Qe))) : je.finalHeight && !je.finalWidth ? (Re = je.finalHeight, ae = Math.round(Re * ee.getAspectRatio(Qe))) : (ae = Me, Re = le)
-      } else isNaN(je) || (le = je, Me = je, ae = je, Re = je);
-      return Me && (Me = Math.floor(Me)), le && (le = Math.floor(le)), ae && (ae = Math.floor(ae)), Re && (Re = Math.floor(Re)), {
-        height: 0 | le,
-        width: 0 | Me,
-        finalWidth: 0 | ae,
-        finalHeight: 0 | Re
-      }
-    }
-    const de = {
-      CreateScreenshot: We,
-      CreateScreenshotAsync: Ce,
-      CreateScreenshotWithResizeAsync: ye,
-      CreateScreenshotUsingRenderTarget: Ie,
-      CreateScreenshotUsingRenderTargetAsync: He,
-      CreateScreenshotForFrameGraphAsync: se
-    };
-    let ke = !1;
-
-    function Oe() {
-      if (ke) return;
-      ke = !0;
-      Ae.f.CreateScreenshot = We, Ae.f.CreateScreenshotAsync = Ce, Ae.f.CreateScreenshotUsingRenderTarget = Ie, Ae.f.CreateScreenshotUsingRenderTargetAsync = He
-    }
-    Oe()
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

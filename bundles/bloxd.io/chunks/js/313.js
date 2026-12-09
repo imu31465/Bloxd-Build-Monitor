@@ -1,1293 +1,928 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  43186: (ee, Qe, je) => {
-    function le(ee) {
-      return void 0 === ee ? void 0 : [ee[0], ee[1], ee[2]]
+  45643: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => bt,
+      d: () => At
+    });
+    var Lt = ht(2707),
+      Rt = ht(741);
+
+    function At(tt, pt) {
+      return null !== tt.gameSource && (0, Lt.o)(pt, tt.gameSource)
     }
 
-    function Me(ee) {
-      const Qe = ee.particles;
-      return {
-        opts: {
-          texture: Qe.texture,
-          capacity: Qe.capacity,
-          minLifeTime: Qe.minLifeTime,
-          maxLifeTime: Qe.maxLifeTime,
-          minSize: Qe.minSize,
-          maxSize: Qe.maxSize,
-          minEmitPower: Qe.minEmitPower,
-          maxEmitPower: Qe.maxEmitPower,
-          emitRate: Qe.emitRate,
-          gravity: le(Qe.gravity),
-          dir1: le(Qe.dir1),
-          dir2: le(Qe.dir2),
-          colorGradients: Qe.colorGradients,
-          blendMode: Qe.blendMode
-        },
-        half: [Qe.width / 2, Qe.height / 2, Qe.depth / 2]
+    function bt(tt, pt) {
+      if (null === tt.gameSource || "" === tt.gameSource || null === pt) return !0;
+      const ht = (0, Rt.j)(pt) ? (0, Rt.o)(pt) : null;
+      return null !== ht && At(tt, ht)
+    }
+  },
+  45621: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Ut
+    });
+    var Lt = ht(709),
+      Rt = ht(45626),
+      At = ht(40167);
+    async function bt(tt) {
+      const pt = await (0, Rt.m)({
+        Helmet: ht(42170),
+        Chestplate: ht(42176),
+        Gauntlets: ht(42192),
+        Leggings: ht(42178),
+        Boots: ht(42186)
+      } [Lt.d[tt]]);
+      try {
+        return (0, At.r)(pt)
+      } finally {
+        pt.close()
       }
     }
-    je.d(Qe, {
-      d: () => Me
-    })
-  },
-  43179: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Me,
-      i: () => le
-    });
-    const le = 130,
-      Me = {
-        hat: {
-          hat_0_0: 141,
-          hat_0_1: 141,
-          hat_0_2: 141,
-          hat_0_3: 141,
-          hat_0_4: 141,
-          hat_0_5: 141,
-          hat_0_6: 141,
-          hat_13_0: 148,
-          hat_13_1: 148,
-          hat_13_2: 148,
-          hat_13_3: 148,
-          hat_13_4: 148,
-          hat_13_5: 148,
-          hat_13_6: 148,
-          hat_14_0: 170,
-          hat_14_1: 170,
-          hat_14_2: 170,
-          hat_14_3: 170,
-          hat_14_4: 170,
-          hat_14_5: 170,
-          hat_14_6: 170,
-          hat_15_0: 137,
-          hat_15_1: 137,
-          hat_15_2: 137,
-          hat_15_3: 137,
-          hat_15_4: 137,
-          hat_15_5: 137,
-          hat_15_6: 137,
-          hat_16_0: 138,
-          hat_16_1: 138,
-          hat_16_2: 138,
-          hat_16_3: 138,
-          hat_16_4: 138,
-          hat_16_5: 138,
-          hat_17_0: 164,
-          hat_17_1: 164,
-          hat_17_2: 164,
-          hat_17_3: 164,
-          hat_17_4: 164,
-          hat_18_0: 131,
-          hat_18_1: 131,
-          hat_18_2: 131,
-          hat_18_3: 131,
-          hat_18_4: 131,
-          hat_18_5: 131,
-          hat_19_0: 150,
-          hat_19_1: 150,
-          hat_19_2: 150,
-          hat_19_3: 150,
-          hat_19_4: 150,
-          hat_1_0: 133,
-          hat_1_1: 133,
-          hat_1_2: 133,
-          hat_1_3: 133,
-          hat_1_4: 133,
-          hat_1_5: 133,
-          hat_1_6: 133,
-          hat_20_0: 132,
-          hat_20_1: 132,
-          hat_20_2: 132,
-          hat_20_3: 132,
-          hat_20_4: 132,
-          hat_20_5: 132,
-          hat_22_0: 139,
-          hat_22_1: 139,
-          hat_22_2: 139,
-          hat_22_3: 139,
-          hat_22_4: 139,
-          hat_22_5: 139,
-          hat_22_6: 139,
-          hat_22_7: 139,
-          hat_23_0: 160,
-          hat_24_0: 136,
-          hat_24_1: 136,
-          hat_24_2: 136,
-          hat_25_0: 136,
-          hat_25_1: 136,
-          hat_25_2: 136,
-          hat_26_0: 147,
-          hat_27_0: 199,
-          hat_27_1: 199,
-          hat_27_2: 199,
-          hat_27_3: 199,
-          hat_27_4: 199,
-          hat_28_0: 161,
-          hat_28_1: 161,
-          hat_28_2: 161,
-          hat_29_0: 161,
-          hat_29_1: 161,
-          hat_29_2: 161,
-          hat_29_3: 161,
-          hat_2_0: 134,
-          hat_2_1: 134,
-          hat_2_2: 134,
-          hat_2_3: 134,
-          hat_2_4: 134,
-          hat_2_5: 134,
-          hat_2_6: 134,
-          hat_30_0: 172,
-          hat_30_1: 172,
-          hat_30_2: 172,
-          hat_31: 142,
-          hat_32: 154,
-          hat_33: 154,
-          hat_34: 153,
-          hat_35: 151,
-          hat_36: 170,
-          hat_37: 151,
-          hat_38: 168,
-          hat_39: 172,
-          hat_40: 141,
-          hat_41: 144,
-          hat_42: 162
-        },
-        head: {
-          head_10_0: 139,
-          head_10_1: 139,
-          head_10_2: 139,
-          head_10_3: 139,
-          head_10_4: 139,
-          head_10_5: 139,
-          head_10_6: 139,
-          head_11_0: 156,
-          head_11_1: 156,
-          head_11_2: 156,
-          head_11_3: 156,
-          head_11_4: 156,
-          head_11_5: 156,
-          head_11_6: 156,
-          head_14_0: 141,
-          head_14_1: 141,
-          head_14_2: 141,
-          head_14_3: 141,
-          head_14_4: 141,
-          head_14_5: 141,
-          head_15_0: 137,
-          head_15_1: 137,
-          head_15_2: 137,
-          head_15_3: 137,
-          head_15_4: 137,
-          head_15_5: 137,
-          head_21_0: 131,
-          head_21_1: 131,
-          head_21_2: 131,
-          head_21_3: 131,
-          head_21_4: 131,
-          head_26: 137
-        },
-        back: {
-          back_11: 135
-        }
-      }
-  },
-  43174: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ne,
-      f: () => re,
-      i: () => Ye,
-      k: () => Ke
-    });
-    var le = je(151),
-      Me = je(2913),
-      ae = je(43179);
-    const Re = ["hat", "head"];
-    class ne {
+    const Ut = new class {
       constructor() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = ee, this.pose = {
-          pos: [0, 0, 0],
-          yaw: 0,
-          mode: "flying",
-          seated: !1,
-          moving: !1,
-          clip: void 0
-        }, this.TN = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt,
+          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rt.u;
+        this.decode = tt, this.register = pt, this.decoded = new Map
       }
-      step(ee) {
-        var Qe;
+      warm() {
+        for (let tt = 0; tt < Lt.d.length; tt++) this.part(tt).catch((pt => {
+          console.warn(`The grayscale armour ${Lt.d[tt]} image didn't decode ahead of use`, pt)
+        }))
+      }
+      async load(tt, pt) {
         const {
-          feet: je,
-          heading: le,
-          tuning: Me
-        } = ee, ae = Math.min(Math.max(ee.dt, 0), .1), {
-          pose: Re,
-          TN: ne,
-          target: re
-        } = this;
-        if (this.started && ae > 0) {
-          const ee = Math.hypot(je[0] - this.lastFeet[0], je[1] - this.lastFeet[1], je[2] - this.lastFeet[2]);
-          this.speed += (ee / ae - this.speed) * Math.min(ae / .15, 1)
+          width: ht,
+          height: At,
+          pixels: bt
+        } = await this.part(tt), Ut = new ImageData(function(tt, pt) {
+          const ht = new Uint8ClampedArray(tt.length);
+          for (let Lt = 0; Lt < tt.length; Lt += 4) ht[Lt] = Math.round(tt[Lt] * pt[0] / 255), ht[Lt + 1] = Math.round(tt[Lt + 1] * pt[1] / 255), ht[Lt + 2] = Math.round(tt[Lt + 2] * pt[2] / 255), ht[Lt + 3] = tt[Lt + 3];
+          return ht
+        }(bt, function(tt) {
+          return [tt >>> 16 & 255, tt >>> 8 & 255, 255 & tt]
+        }(pt)), ht, At);
+        let Gt;
+        try {
+          Gt = await createImageBitmap(Ut, {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none"
+          })
+        } catch (et) {
+          throw new Rt.e("decode", `grayscale armour ${Lt.d[tt]}`, {
+            cause: et
+          })
         }
-        this.lastFeet[0] = je[0], this.lastFeet[1] = je[1], this.lastFeet[2] = je[2];
-        const oe = this.speed > .3;
-        this.stillS = oe ? 0 : this.stillS + ae;
-        const ie = this.stillS >= .6 && !this.tricking(Me) ? "perched" : "flying";
-        "flying" === ie && "perched" === Re.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += ae, this.stepTrick(Me, "flying" === ie && oe && this.sinceTakeOffS >= .4, ae), Re.mode = ie, Re.moving = oe;
-        const Ae = Math.sin(le),
-          we = Math.cos(le);
-        "perched" === ie ? (Ke(re, je, Me.perchOffset, Ae, we), re[1] += ee.headTopY - je[1]) : (Ke(re, je, Me.followOffset, Ae, we), re[1] += Ye(Me, ee.timeS));
-        const {
-          pos: fe
-        } = Re, Ne = Math.hypot(re[0] - fe[0], re[1] - fe[1], re[2] - fe[2]);
-        if (!this.started || Ne > 8 || "perched" === ie && (this.perchLocked || Ne < .05)) this.perchLocked = this.started && "perched" === ie, fe[0] = re[0], fe[1] = re[1], fe[2] = re[2], ne[0] = ne[1] = ne[2] = 0;
-        else {
-          const ee = Me.followStiffness;
-          for (let Qe = 0; Qe < 3; Qe++) ne[Qe] += (ee * ee * (re[Qe] - fe[Qe]) - 2 * ee * ne[Qe]) * ae, fe[Qe] += ne[Qe] * ae
+        return {
+          id: this.register(Gt),
+          width: ht,
+          height: At
         }
-        const Pe = le + Me.yawOffset;
-        var me;
-        return this.started ? Re.yaw += ((me = Pe - Re.yaw) - 2 * Math.PI * Math.round(me / (2 * Math.PI))) * Math.min(8 * ae, 1) : Re.yaw = Pe, this.started = !0, Re.seated = "perched" === ie && this.perchLocked, Re.clip = null === (Qe = Me.clips) || void 0 === Qe ? void 0 : Qe[this.Se(ie, Me)], Re
       }
-      reset() {
-        this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
-      }
-      tricking(ee) {
-        return void 0 !== ee.trick && this.trickS < ee.trick.lengthS
-      }
-      stepTrick(ee, Qe, je) {
-        var le;
-        this.trickS += je;
-        const {
-          trick: Me
-        } = ee;
-        Me && void 0 !== (null === (le = ee.clips) || void 0 === le ? void 0 : le.trick) && Qe && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Me)), this.untilTrickS -= je, this.untilTrickS <= 0 && !this.tricking(ee) && (this.trickS = 0, this.untilTrickS = this.trickGap(Me)))
-      }
-      trickGap(ee) {
-        let {
-          minGapS: Qe,
-          maxGapS: je
-        } = ee;
-        return Qe + (je - Qe) * this.random()
-      }
-      Se(ee, Qe) {
-        return "perched" === ee ? this.perchLocked ? "perch" : "land" : this.tricking(Qe) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
-      }
-    }
-
-    function Ye(ee, Qe) {
-      return ee.bobAmplitude * Math.sin(2 * Math.PI * ee.bobHz * Qe)
-    }
-
-    function re(ee, Qe) {
-      let je = ae.i;
-      for (const ne of Re) {
-        const Re = ee[ne];
-        if (void 0 === Re) continue;
-        const Ye = (0, le.c)(ae.e[ne], Re);
-        void 0 !== Ye && Ye > je && !oe((0, le.c)(Me.g[ne], Re), Qe) && (je = Ye)
-      }
-      return (je - ae.i) / 64
-    }
-
-    function oe(ee, Qe) {
-      var je;
-      const le = null !== (je = null === ee || void 0 === ee ? void 0 : ee.attachments) && void 0 !== je ? je : [];
-      return le.length > 0 && le.every((ee => {
-        var je, le;
-        return null !== (je = null === (le = ee.hideOnArmourPartsEquip) || void 0 === le ? void 0 : le.some(Qe)) && void 0 !== je && je
-      }))
-    }
-
-    function Ke(ee, Qe, je, le, Me) {
-      const [ae, Re, ne] = je;
-      ee[0] = Qe[0] + ae * Me + ne * le, ee[1] = Qe[1] + Re, ee[2] = Qe[2] - ae * le + ne * Me
-    }
-  },
-  42864: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Re
-    });
-    var le = je(458),
-      Me = je.n(le);
-    const ae = [0, 0, 0];
-
-    function Re(ee, Qe, je, le, Re, ne) {
-      const Ye = le ? ee.cameraRotationOffset : Me().ZERO;
-      Me().set(ae, Re[0], Re[1], 0), Me().nf(ae, ae, Me().ZERO, ee.GK + ee.FN[2] + Ye[2]), Me().ti(ae, ae, Me().ZERO, je + ee.FN[0] + Ye[0]), Me().GA(ae, ae, Me().ZERO, Qe + ee.FN[1] + Ye[1]), Me().add(ne, ne, ae)
-    }
-  },
-  43151: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ae
-    });
-    var le = je(40907),
-      Me = je(41745);
-
-    function ae(ee, Qe) {
-      var je;
-      ee.blendMode = Qe.blendMode, ee.minLifeTime = Qe.minLifeTime, ee.maxLifeTime = Qe.maxLifeTime, ee.minSize = Qe.minSize, ee.maxSize = Qe.maxSize, ee.minEmitPower = Qe.minEmitPower, ee.maxEmitPower = Qe.maxEmitPower;
-      const ae = null !== (je = Qe.gravity) && void 0 !== je ? je : [0, 0, 0];
-      ee.gravity = new le.Qf(ae[0], ae[1], ae[2]);
-      for (const le of Qe.colorGradients) ee.addColorGradient(le.timeFraction, (0, Me.l)(le.minColor), le.maxColor ? (0, Me.l)(le.maxColor) : void 0)
-    }
-  },
-  42724: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ce,
-      g: () => he,
-      h: () => Se,
-      i: () => Fe,
-      l: () => ge,
-      o: () => pe
-    });
-    var le = je(439),
-      Me = je(42736),
-      ae = je(4961),
-      Re = je(4968),
-      ne = je(42730),
-      Ye = je(42734),
-      re = je(20),
-      oe = je(127),
-      Ke = je(5110),
-      ie = je(117),
-      Ae = je(795),
-      we = je(42),
-      fe = je(976),
-      Ne = je(5695),
-      Pe = je(788);
-    const me = {
-      no_adapter: "start_no_adapter",
-      device: "device_failed"
-    };
-
-    function pe(ee) {
-      var Qe;
-      const je = null !== (Qe = oe.currentUrl.getSearchParam(ee)) && void 0 !== Qe ? Qe : we.i.getItem(ee);
-      return null === je || void 0 === je || "" === je ? null : "0" !== je && "false" !== je && !1 !== je && 0 !== je
-    }
-    async function ce(ee, Qe) {
-      (0, ae.x)(null);
-      const je = (0, Re.l)((0, Re.k)(Qe.useWebGpu, !0));
-      (0, ie.setWebGpuRequested)("lite" === je.requested && (0, ie.getWebGpuSupported)());
-      const ne = (0, Re.e)(je.source);
-      null !== ne && console.info(`Renderer: ${je.requested} from ${ne}`), null !== je.fallbackReason && console.warn(`Renderer: ${je.fallbackReason}`);
-      let oe = je.fallbackReason;
-      if ("webgl2" !== je.choice) {
-        const ne = await async function(ee, Qe, je, Re) {
-          const ne = await (0, ie.probeWebGpuAdapter)();
-          if ("usable" !== ne) return (0, ie.setWebGpuFallbackReason)(ne), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
-          if (je && !0 !== we.i.getItem(le.lc)) {
-            if (!0 === we.i.getItem(Pe.cb)) return (0, ie.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), Pe.i;
-            if (!Qe.packForcesWebGpu && !0 === we.i.getItem(Pe.V)) return (0, ie.setWebGpuFallbackReason)(Pe.d), console.info("The WebGPU adapter is a ChromeOS Intel gen-11 GPU, whose WebGPU can flash, rendering with WebGL."), Pe.g;
-            if (await (0, fe.o)(), (0, fe.h)()) return (0, ie.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), fe.d
-          }
-          let oe = "load_failed";
-          try {
-            const {
-              create: je
-            } = await (0, ae.q)(Re).load();
-            oe = "start_failed";
-            const le = re.d.antiAliasingOnWebGpuAdapter((0, Ae.g)()),
-              Me = (0, Ye.e)(ee),
-              ne = (0, Ye.b)(Me, {
-                size: ee => (0, Ke.l)(Me, ee)
-              });
-            return await je(ee, {
-              Xk: le,
-              sceneDepth: Qe.sceneDepth,
-              sunShadow: Qe.sunShadow,
-              bufferSize: ne
-            })
-          } catch (Ne) {
-            const ee = (0, Me.d)(Ne);
-            (0, ie.setWebGpuFallbackReason)(ee ? me[ee] : oe);
-            const Qe = null === Ne || void 0 === Ne ? void 0 : Ne.fallbackReason;
-            return "string" === typeof Qe ? (console.warn(`Lite could not start, falling back to WebGL: ${String(Ne)}`), Qe) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", Ne), "it failed to start (see the console)")
-          }
-        }(ee, Qe, "setting" === je.source, je.choice);
-        if ("lite" === je.choice && we.i.setItem(Pe.K, "string" === typeof ne), "string" !== typeof ne) return re.d.followGameGpu((0, Ae.g)(), ne.sampleCount > 1), (0, ie.setWebGpuFallbackReason)("none"), (0, Re.p)(je), (0, ae.x)(ne), {
-          lite: ne
-        };
-        oe = (0, Re.d)(je.choice, [ne]), ee.replaceWith(ee.cloneNode(!1))
-      } else "lite" === je.requested ? (0, ie.setWebGpuFallbackReason)("load_failed") : "default" === je.source && Qe.webGpuDefaultOffReason ? (0, ie.setWebGpuFallbackReason)(Qe.webGpuDefaultOffReason) : (0, ie.setWebGpuFallbackReason)("not_requested");
-      return (0, Re.p)({
-        ...je,
-        choice: "webgl2",
-        fallbackReason: oe
-      }), re.d.followGameGpu(null), {
-        lite: null
-      }
-    }
-
-    function ve() {
-      return Promise.all([je.e(324), je.e(325), je.e(322), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(334), je.e(350), je.e(333), je.e(327), je.e(328), je.e(311), je.e(0)]).then((() => je(57380)))
-    }
-    async function Se() {
-      return (await ve()).createSceneParticleSystem
-    }
-    async function he() {
-      Promise.all([je.e(324), je.e(666)]).then((() => je(57458))).then((ee => {
-        ee.installImageBitmapTextureLoader()
-      })).catch((() => {}));
-      const [ee, Qe] = await Promise.all([ve(), Promise.all([je.e(324), je.e(325), je.e(322), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(334), je.e(350), je.e(333), je.e(327), je.e(328), je.e(311), je.e(0)]).then((() => je(57471))), Promise.all([je.e(324), je.e(325), je.e(322), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(334), je.e(350), je.e(333), je.e(327), je.e(328), je.e(311), je.e(0)]).then((() => je(45538)))]);
-      return (0, ne.g)(Qe.SkyMaterial), ee.default
-    }
-
-    function Ge(ee) {
-      return "lite" === (0, Re.l)((0, Re.k)(ee, !1)).choice && (0, ie.getWebGpuSupported)() && !we.i.getItem(Pe.K)
-    }
-
-    function Fe(ee) {
-      Ge(ee) || he().catch((ee => {
-        console.warn("Failed to prefetch noa's Babylon backend.", ee)
-      }))
-    }
-
-    function ge(ee) {
-      (0, Ne.g)((() => {
-        Ge(ee) ? (0, ae.o)().load().catch((ee => {
-          console.warn("Failed to prefetch the Lite renderer.", ee)
-        })) : Fe(ee)
-      }))
-    }
-  },
-  42734: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => ne,
-      e: () => Re
-    });
-    var le = je(20),
-      Me = je(37024),
-      ae = je(5110);
-
-    function Re(ee) {
-      var Qe;
-      return null !== (Qe = ee.parentElement) && void 0 !== Qe ? Qe : ee
-    }
-
-    function ne(ee, Qe) {
-      if (ee.clientWidth <= 0 || ee.clientHeight <= 0 || Me.e.isHeld()) return null;
-      const je = (0, ae.m)(),
-        [Re, ne] = Qe.size(je);
-      return (0, ae.r)(Re, ne, je, le.d.get("clientEscMenuOptions").pixelScale)
-    }
-  },
-  42881: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => le,
-      i: () => Me
-    });
-    const le = 2.2;
-
-    function Me(ee) {
-      let Qe = 0;
-      return ee > 5 && (Qe = .12 * Math.min(ee - 5, 15), ee > 20 && (Qe += .01 * (ee - 20))), 1.4 + Qe
-    }
-  },
-  42859: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => ne,
-      e: () => Ye,
-      g: () => Re,
-      i: () => Ne,
-      j: () => we,
-      n: () => re,
-      q: () => Ke,
-      t: () => oe,
-      v: () => fe
-    });
-    var le = je(40907),
-      Me = je(41212),
-      ae = je(42864);
-    const Re = 0,
-      ne = 1,
-      Ye = 18;
-
-    function re(ee) {
-      return !1 !== ee && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
-    }
-
-    function oe(ee, Qe) {
-      return null !== ee && void 0 !== ee ? ee : Qe
-    }
-
-    function Ke(ee, Qe, je) {
-      return Qe && !je ? Math.max(1, ee / Ye) : 1
-    }
-    const ie = new WeakMap,
-      Ae = [0, 0, 0];
-
-    function we(ee) {
-      const Qe = ee.camera,
-        je = Math.min(Qe.Xee, Qe.lQe),
-        le = 0 !== je ? Qe.rQe() : ee.qL.Iee(Qe.Cee).oQe,
-        Me = je * ee.bloxd.iQe(ee.TE),
-        Re = Qe.vQe();
-      for (let ae = 0; ae < 3; ae++) Ae[ae] = le[ae] - Re[ae] * Me;
-      return (0, ae.e)(Qe, Qe.heading, Qe.pitch, 0 !== je, ee.CK.zQe().LQe, Ae), Ae
-    }
-
-    function fe(ee, Qe, je, Me) {
-      const ae = ee.qL.WMe(je),
-        Re = ae.offset;
-      Re[0] = Re[1] = Re[2] = 0;
-      const ne = ee.qL.WMe(Qe);
-      if (Me || !ne || !ae.mesh.isEnabled() || !ae.mesh.isVisible) return 1;
-      const Ye = ee.qL.Iee(je).oQe,
-        re = we(ee),
-        oe = ee.camera.vQe(),
-        Ke = re[0] - Ye[0],
-        Ae = re[1] - Ye[1],
-        fe = re[2] - Ye[2];
-      if (-(oe[0] * Ke + oe[1] * Ae + oe[2] * fe) <= 0 || Math.hypot(Ke, Ae, fe) < .1) return 1;
-      const Ne = ee.CK.yE().getFrameId();
-      let Pe = ie.get(ne);
-      if (Pe || (Pe = {
-          frame: -1,
-          minimum: new le.Qf,
-          maximum: new le.Qf,
-          valid: !1
-        }, ie.set(ne, Pe)), Pe.frame !== Ne)
-        if (Pe.frame = Ne, ne.QRe) Pe.valid = ee.CK.XE.getObjectBounds(ne.uE, Pe.minimum, Pe.maximum);
-        else {
-          Pe.minimum.yje(1 / 0), Pe.maximum.yje(-1 / 0), Pe.valid = !1;
-          const ee = [ne.mesh, ...ne.mesh.getChildMeshes(!1)];
-          for (const Qe of ee) {
-            if (!("getTotalVertices" in Qe) || !Qe.isEnabled() || !Qe.isVisible || !Qe.getTotalVertices()) continue;
-            Qe.computeWorldMatrix();
-            const ee = Qe.wZ().boundingBox;
-            Pe.minimum.minimizeInPlace(ee.minimumWorld), Pe.maximum.maximizeInPlace(ee.maximumWorld), Pe.valid = !0
-          }
-        } if (!Pe.valid) return 1;
-      const me = function(ee, Qe, je, le, Me) {
-        const ae = Qe[0] - ee[0],
-          Re = Qe[1] - ee[1],
-          ne = Qe[2] - ee[2],
-          Ye = Math.hypot(ae, Re, ne),
-          re = -(Me[0] * ae + Me[1] * Re + Me[2] * ne);
-        if (Ye < .1 || re <= 0) return 0;
-        const oe = (Math.abs(Me[0]) * (le.x - je.x) + Math.abs(Me[1]) * (le.y - je.y) + Math.abs(Me[2]) * (le.z - je.z)) / 2,
-          Ke = -(Me[0] * ((je.x + le.x) / 2 - ee[0]) + Me[1] * ((je.y + le.y) / 2 - ee[1]) + Me[2] * ((je.z + le.z) / 2 - ee[2]));
-        return Math.max(0, Math.min((Ke + oe + .01) / re, 2 * oe / re, 1 - .1 / re))
-      }(Ye, re, Pe.minimum, Pe.maximum, ee.camera.vQe());
-      for (let le = 0; le < 3; le++) Re[le] = (re[le] - Ye[le]) * me;
-      return 1 - me
-    }
-
-    function Ne(ee, Qe) {
-      const {
-        mesh: je,
-        offset: le
-      } = ee.qL.WMe(Qe), ae = ee.qL.Iee(Qe).oQe, Re = ae[0] + le[0], ne = ae[1] + le[1], Ye = ae[2] + le[2];
-      (0, Me.o)(je, Re, ne, Ye)
-    }
-  },
-  42788: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ie
-    });
-    var le = je(41061),
-      Me = je(41175),
-      ae = je(41160),
-      Re = je(41077),
-      ne = je(41069);
-
-    function Ye(ee) {
-      return `\n\t\t\t\t${(0,ne.s)(ee,"mat2","rotate",[{name:"ang",type:"float"}],`\
-      n\ t\ t\ t\ t\ t$ {
-        (0, ne.w)(ee, "float", "s", "sin(ang)")
-      }\
-      n\ t\ t\ t\ t\ t$ {
-        (0, ne.w)(ee, "float", "c", "cos(ang)")
-      }\
-      n\ t\ t\ t\ t\ treturn $ {
-        (0, ne.k)(ee, "mat2", "c", "s", "-s", "c")
-      };\
-      n\ t\ t\ t\ t`)}\n\t\t\t`
-    }
-
-    function re(ee, Qe) {
-      let je = (0, ne.pb)(ee, "skele" + (Qe - 1));
-      for (let Me = Qe - 2; Me >= 0; Me--) je = (0, ne.jb)(ee, `boneIdx == ${Me}`, (0, ne.pb)(ee, `skele${Me}`), je);
-      const le = "bone.yz + rotate(bone.x) * pivot - pivot";
-      return `\n\t\t\t\t${(0,ne.w)(ee,"int","boneIdx",(0,ne.lb)(ee,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,ne.w)(ee,"vec3","bone",je)}\n\t\t\t\t${(0,ne.w)(ee,"vec2","pivot",(0,ne.k)(ee,"vec2","0.0",`${(0,ne.vb)(ee,"position")}.z`))}\n\t\t\t\t${(0,ne.T)(ee)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${le}));`:`positionUpdated.yz += ${le};`}\n\t\t`
-    }
-
-    function oe(ee) {
-      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,ne.k)(ee,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
-    }
-    const Ke = {
-        x: 0,
-        y: 0,
-        z: 0,
-        wK(ee, Qe) {
-          return this.x = ee[Qe], this.y = ee[Qe + 1], this.z = ee[Qe + 2], this
-        }
-      },
-      ie = {
-        name: "Cape",
-        className: "CapeMaterialPlugin",
-        priority: 200,
-        defines: (ee, Qe) => ({
-          ...(0, le.b)("CAPE"),
-          BLOXD_CAPE_BONES: `${ee}`,
-          BLOXD_CAPE_MAX_Y: (0, Me.sb)(Qe)
-        }),
-        getUniforms(ee) {
-          return (0, ae.d)(function(ee) {
-            const Qe = [];
-            for (let je = 0; je < ee; je++) Qe.push({
-              name: `skele${je}`,
-              type: "highp vec3"
-            });
-            return Qe
-          }(this.skeleLen), "vertex", ee)
-        },
-        bind(ee) {
-          for (let Qe = 0; Qe < this.skeleLen; Qe++) ee.updateVector3(`skele${Qe}`, Ke.wK(this.skele, 3 * Qe))
-        },
-        uniformsVersion() {
-          return this.bonesVersion
-        },
-        getCustomCode(ee, Qe) {
-          return "vertex" !== ee ? null : {
-            CUSTOM_VERTEX_DEFINITIONS: Ye(Qe),
-            CUSTOM_VERTEX_UPDATE_POSITION: re(Qe, this.skeleLen),
-            CUSTOM_VERTEX_UPDATE_NORMAL: oe(Qe)
-          }
-        }
-      };
-    (0, Re.l)(ie)
-  },
-  42679: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => oe,
-      i: () => Ke
-    });
-    var le = je(41061),
-      Me = je(41160),
-      ae = je(41069),
-      Re = je(41077);
-    const ne = "bloxdTextLodBias",
-      Ye = [{
-        name: ne,
-        type: "float"
-      }],
-      re = "bloxdTextSample",
-      oe = {
-        planes: -.5,
-        boards: -.5
-      },
-      Ke = {
-        name: "TextSampler",
-        className: "TextSamplerMaterialPlugin",
-        priority: 60,
-        defines: () => (0, le.b)("TEXT_SAMPLER"),
-        getUniforms: ee => (0, Me.d)(Ye, "fragment", ee),
-        bind(ee) {
-          ee.updateFloat(ne, this.lodBias)
-        },
-        uniformsVersion: () => 0,
-        getCustomCode(ee, Qe) {
-          if ("fragment" !== ee) return null;
-          const je = (0, ae.A)(Qe, `vec4 ${re}(sampler2D s, vec2 uv, float bias)`, `fn ${re}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
-            le = (0, ae.A)(Qe, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
-            Me = `${(0,ae.J)(Qe,"vDiffuseUV")} + uvOffset`,
-            Re = (0, ae.A)(Qe, `${re}(diffuseSampler, ${Me}, ${(0,ae.pb)(Qe,ne)})`, `${re}(diffuseSampler, diffuseSamplerSampler, ${Me}, ${(0,ae.pb)(Qe,ne)})`);
-          return {
-            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${je} {\n\t\t\t\t\t${(0,ae.w)(Qe,"vec4","texel",le)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,ae.k)(Qe,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,ae.k)(Qe,"vec3","0.0")}, ${(0,ae.k)(Qe,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
-            [(0, ae.x)(Qe)]: `baseColor = ${Re};`
-          }
-        }
-      };
-    (0, Re.l)(Ke)
-  },
-  42730: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => re,
-      g: () => ne,
-      i: () => Ye
-    });
-    var le = je(41208),
-      Me = je(41087);
-    const ae = new Set;
-    let Re = null;
-
-    function ne(ee) {
-      Re = ee
-    }
-
-    function Ye(ee) {
-      if (!Re) throw new Error("No SkyMaterial: WebGL2's backend installs it");
-      return new Re("sky", ee)
-    }
-
-    function re(ee, Qe, je) {
-      if (!(0, le.h)(ee)) return void ee.material.forceCompilation(ee, Qe);
-      const Re = () => {
-        if (ee.mq()) return void ae.delete(ee);
-        const le = (0, Me.fb)(ee.material);
-        if (![null === le || void 0 === le ? void 0 : le.diffuseTexture, null === le || void 0 === le ? void 0 : le.opacityTexture, null === le || void 0 === le ? void 0 : le.emissiveTexture, null === le || void 0 === le ? void 0 : le.reflectionTexture].every((ee => !ee || je.prepareTexture(ee)))) return ae.add(ee), void setTimeout(Re, 16);
-        ae.delete(ee), Qe()
-      };
-      Re()
-    }
-  },
-  42855: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => se,
-      e: () => eQ,
-      f: () => Oe,
-      g: () => iQ,
-      j: () => YQ,
-      n: () => nQ,
-      o: () => ke,
-      q: () => Ze,
-      u: () => Xe,
-      v: () => aQ,
-      z: () => AQ
-    });
-    var le = je(1412),
-      Me = je(1474),
-      ae = je(439),
-      Re = je(706),
-      ne = je(2545),
-      Ye = je(1687),
-      re = je(6085),
-      oe = je(6118),
-      Ke = je(2981),
-      ie = je(41113),
-      Ae = je(41099),
-      we = je(41784),
-      fe = je(41369),
-      Ne = je(41245),
-      Pe = je(41032),
-      me = je(42859),
-      pe = je(41806),
-      ce = je(42677),
-      ve = je(41080),
-      Se = je(41183),
-      he = je(735),
-      Ge = je(1486),
-      Fe = je(2388),
-      ge = je(5315),
-      te = je(5312),
-      Be = je(2342),
-      ze = je(20),
-      Le = je(11167),
-      Te = je(6062),
-      Ue = je(6094),
-      qe = je(6101);
-
-    function Je(ee, Qe, je, le, Me, ae, Re, ne) {
-      for (const Ye of [-1, 1])
-        for (const ae of [-1, 1]) We(ee, Qe, je + ne * Ye, le + ne * ae, Me, Re);
-      We(ee, Qe, je, le, Me, ae)
-    }
-
-    function We(ee, Qe, je, le, Me, ae) {
-      ee.save(), ee.translate(je, le), ee.scale(Me, Me), ee.fillStyle = ae, ee.fill(Qe), ee.restore()
-    }
-    var Ce = je(39483),
-      ye = je(39493);
-    const Ie = Object.create(null),
-      He = Object.create(null),
-      se = {
-        DEFAULT_FONT_SIZE: 47,
-        DEFAULT_SUBTITLE_FONT_SIZE: 30,
-        HORIZONTAL_PADDING: 30,
-        VERTICAL_PADDING: 22,
-        TEXT_SHADOW_WIDTH: 2,
-        TEXT_PLANE_RATIO: .2 / 64,
-        LINE_SPACING: 8,
-        ICON_PADDING: 6,
-        ANIMATE_IN_DELAY: 40,
-        EFFECT_ICON_SIZE: 70
-      },
-      be = {
-        text: ee => `bolder ${ee}px 'Jetbrains Mono'`
-      },
-      de = 41;
-
-    function ke(ee, Qe) {
-      return ee.flatMap((ee => {
-        var je;
-        if ("object" === typeof ee && "chatTag" in ee) return [ee];
-        if (xe(ee)) return [ee];
-        if ((0, ae.Cb)(ee)) return [{
-          str: ""
-        }];
-        if ((0, ae.zb)(ee)) {
-          const je = (0, Le.d)(ee.action);
-          if (je) {
-            var Re;
-            const le = ee.style;
-            return [{
-              icon: (0, Le.g)(je),
-              style: {
-                fontSize: null !== (Re = null === le || void 0 === le ? void 0 : le.fontSize) && void 0 !== Re ? Re : `${Qe}px`,
-                opacity: null === le || void 0 === le ? void 0 : le.opacity
-              }
-            }]
-          }
-          const le = (0, Be.q)(ee.action, ze.d.get("isTouchScreen")),
-            Me = (0, Be.n)(ee.action);
-          null === le && null === Me && console.warn(`No key binding found for action: ${ee.action}`), ee = {
-            str: null !== le && void 0 !== le ? le : (0, Be.k)(Me),
-            style: ee.style
-          }
-        }
-        let ne;
-        return ne = "string" !== typeof ee && "str" in ee ? ee : {
-            str: ee
-          }, null !== (je = ne.style) && void 0 !== je && je.fontSize ? ne.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : ne.style ? ne.style.fontSize = `${Qe}px` : ne.style = {
-            fontSize: `${Qe}px`
-          },
-          function(ee) {
-            if ("object" !== typeof ee.str || !("translationKey" in ee.str)) return [ee];
-            const Qe = Me.h.get().getCurrentLanguageCode(),
-              je = (0, le.v)(ee.str.params, Fe.e.shown),
-              ae = (0, le.x)(Qe, ee.str.translationKey, je);
-            if (ae.every((ee => "string" === typeof ee))) return [ee];
-            return ae.map((Qe => "string" === typeof Qe ? {
-              str: Qe,
-              style: ee.style
-            } : {
-              icon: Qe.icon,
-              style: {
-                fontSize: ee.style.fontSize,
-                opacity: ee.style.opacity
-              }
-            }))
-          }(ne)
-      }))
-    }
-
-    function Oe(ee) {
-      const Qe = Object.keys(ee).length;
-      return {
-        width: se.EFFECT_ICON_SIZE * Qe,
-        height: Qe > 0 ? se.EFFECT_ICON_SIZE : 0
-      }
-    }
-
-    function Xe(ee) {
-      return ee && void 0 !== ee.str
-    }
-
-    function xe(ee) {
-      return ee && "object" === typeof ee && "icon" in ee && !("mainRGB" in ee)
-    }
-
-    function Ee(ee) {
-      return ee && "object" === typeof ee && "mainRGB" in ee
-    }
-
-    function Ve(ee) {
-      var Qe, je;
-      const le = null !== (Qe = Xe(ee) ? null === (je = ee.style) || void 0 === je ? void 0 : je.fontSize : void 0) && void 0 !== Qe ? Qe : `${se.DEFAULT_FONT_SIZE}px`;
-      return be.text(Number(le.replace("px", "")))
-    }
-
-    function ue(ee) {
-      var Qe;
-      const je = null !== (Qe = Object.hasOwn(ye.c, ee) ? ye.c[ee] : null) && void 0 !== Qe ? Qe : (0, Ye.e)(ee, (0, Ye.k)(ee));
-      return je || console.warn(`Unknown rank icon "${ee}" \u2014 not in the bundled Font Awesome subset.`), je
-    }
-
-    function Ze(ee) {
-      return Ee(ee) ? "" : De(ee)
-    }
-
-    function De(ee) {
-      if (!Xe(ee)) return "";
-      if ("string" === typeof ee.str) return ee.str;
-      if ("translationKey" in ee.str) {
-        const Qe = Me.h.get().getCurrentLanguageCode(),
-          je = (0, le.v)(ee.str.params, Fe.e.shown);
-        return (0, le.z)(Qe, ee.str.translationKey, je)
-      }
-      return "entityName" in ee.str ? (0, Ge.g)(ee.str.entityName, Fe.e.shown) : ""
-    }
-
-    function eQ(ee, Qe) {
-      if ((0, he.F)(ee) || 0 === ee.length) return {
-        width: 0,
-        height: 0,
-        sizeCache: []
-      };
-      let je = 0;
-      for (const Re of ee) {
-        const ee = KQ(Re);
-        je = Math.max(je, ee)
-      }
-      const le = je + se.VERTICAL_PADDING,
-        Me = [];
-      let ae = 0;
-      ae += lQ(void 0, ee[0]);
-      for (let Re = 0; Re < ee.length; Re++) {
-        const je = ee[Re],
-          le = {
-            x: ae,
-            width: 0
-          };
-        ae += QQ(je, Qe), ae += lQ(je, ee[Re + 1]), le.width = ae - le.x, Me.push(le)
-      }
-      return {
-        width: ae,
-        height: le,
-        sizeCache: Me
-      }
-    }
-
-    function QQ(ee, Qe) {
-      if (xe(ee)) return KQ(ee);
-      if (Ee(ee)) return ee.icon === Re.k ? ne.e + se.HORIZONTAL_PADDING : function(ee) {
-        const Qe = ue(ee);
-        if (!Qe) return de;
-        const [je, le] = Qe.icon;
-        return de * (je / le)
-      }(ee.icon) + se.HORIZONTAL_PADDING;
-      const je = Ve(ee);
-      return function(ee, Qe, je) {
-        return je.font = Qe, je.measureText(ee).width
-      }(De(ee), je, Qe)
-    }
-
-    function jQ(ee) {
-      return Xe(ee) || xe(ee)
-    }
-
-    function lQ(ee, Qe) {
-      const je = jQ(ee),
-        le = jQ(Qe);
-      return void 0 === ee && !le || !je && void 0 === Qe ? 0 : je !== le ? .5 * se.HORIZONTAL_PADDING : 0
-    }
-    let MQ;
-
-    function aQ() {
-      return MQ ??= document.createElement("canvas").getContext("2d"), MQ
-    }
-    const RQ = () => 0;
-
-    function nQ(ee, Qe, je, le, Me) {
-      let ae = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : RQ;
-      Qe += lQ(void 0, ee[0]);
-      for (let Re = 0; Re < ee.length; Re++) {
-        const ne = ee[Re],
-          Ye = YQ(ne, Qe, je, le, Me, void 0, ae);
-        Qe += 0 === Ye ? 0 : Ye + lQ(ne, ee[Re + 1])
-      }
-    }
-
-    function YQ(ee, Qe, je, le, Me, Ye) {
-      var Ae;
-      let we = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : RQ;
-      if (xe(ee)) {
-        const le = KQ(ee);
-        return function(ee, Qe, je, le, Me) {
-          var Re;
-          let ne = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : RQ;
-          const Ye = (0, ie.h)(Me);
-          je += se.VERTICAL_PADDING / 2;
-          const Ae = ne(),
-            we = (0, Le.m)(ee.icon),
-            fe = (0, Ce.h)(ee.icon);
-          if (fe) {
-            var Ne;
-            const Me = null !== (Ne = (0, ae.ac)(ee.style)) && void 0 !== Ne ? Ne : "white";
-            return void
-            function(ee, Qe, je, le, Me, ae, Re) {
-              let {
-                width: ne,
-                height: Ye,
-                path: re
-              } = Qe;
-              const oe = Me / Math.max(ne, Ye);
-              Je(ee, new Path2D(re), je + (Me - ne * oe) / 2, le + (Me - Ye * oe) / 2, oe, ae, "black", Re)
-            }(Ye, fe, Qe, je, le, Me, se.TEXT_SHADOW_WIDTH)
-          }
-          const Pe = ee => {
-            if (Ae === ne())
-              if (Ye.imageSmoothingEnabled = we, we && ee.width > ee.height) {
-                const Me = le * ee.height / ee.width;
-                Ye.drawImage(ee, Qe, je + (le - Me) / 2, le, Me)
-              } else Ye.drawImage(ee, Qe, je, le, le)
-          };
-          if (He[ee.icon]) return void Pe(He[ee.icon]);
-          if (Ie[ee.icon]) {
-            const Qe = Ie[ee.icon];
-            if (Qe.complete) return void Pe(Qe)
-          }
-          const me = (0, Te.j)(ee.icon, le);
-          if (me) return void Pe(me);
-          const pe = function(ee) {
-              const Qe = (0, Le.j)(ee);
-              if (null !== Qe) return {
-                url: Qe,
-                type: "padGlyph"
-              };
-              if (re.e.includes(ee)) return {
-                url: te.d.getTexture(ee, ge.k.ICON).url,
-                type: "ingameIcon"
-              };
-              {
-                var je;
-                const Qe = null === (je = Ke.k.itemsClient[ee]) || void 0 === je ? void 0 : je.type;
-                return oQ.includes(Qe) ? (console.error(new Error(`Invalid icon type ${Qe} is not supported in nametags`).stack), {
-                  url: "",
-                  type: ""
-                }) : (0, Ue.c)(Qe) ? {
-                  url: "",
-                  type: Qe
-                } : "GrayscaleArmour" === Qe || oe.d[ee] ? {
-                  url: (0, qe.g)(ee),
-                  type: Qe,
-                  tint: (0, oe.h)(ee)
-                } : {
-                  url: (0, qe.g)(ee),
-                  type: Qe
-                }
-              }
-            }(ee.icon),
-            ve = pe.tint;
-          let Se = pe.url;
-          if ((0, Ue.c)(null === (Re = Ke.k.itemsClient[ee.icon]) || void 0 === Re ? void 0 : Re.type)) {
-            const Qe = ee.icon;
-            if (!Ke.k.itemsClient[Qe].itemTexture) return void(0, Te.g)(Qe, le).then((ee => {
-              Pe(ee), (0, ce.o)(Me)
-            }), (() => {}));
-            Se = (0, qe.g)(Qe)
-          }
-          if (!Se) return;
-          const he = new Image;
-          we && (he.crossOrigin = "anonymous");
-          if (he.src = Se, ve) return void(he.onload = () => {
-            const Qe = function(ee, Qe) {
-              let [je, le, Me] = Qe;
-              const ae = document.createElement("canvas");
-              ae.width = ee.naturalWidth, ae.height = ee.naturalHeight;
-              const Re = ae.getContext("2d", {
-                willReadFrequently: !0
-              });
-              return Re.drawImage(ee, 0, 0), Re.globalCompositeOperation = "multiply", Re.fillStyle = `rgb(${je}, ${le}, ${Me})`, Re.fillRect(0, 0, ae.width, ae.height), Re.globalCompositeOperation = "destination-in", Re.drawImage(ee, 0, 0), ae
-            }(he, ve);
-            He[ee.icon] = Qe, Pe(Qe), (0, ce.o)(Me)
-          });
-          Ie[ee.icon] = he, he.onload = () => {
-            Pe(he), (0, ce.o)(Me)
-          }
-        }(ee, Qe, je, le, Me, we), le
-      }
-      const fe = (0, ie.h)(Me);
-      if (Ee(ee)) {
-        const Me = null !== Ye && void 0 !== Ye ? Ye : QQ(ee, fe);
-        return function(ee, Qe, je, le, Me, ae) {
-          var Ye, re;
-          if (ee.icon === Re.k) {
-            const ee = ae;
-            return void(0, ne.g)(ee, Qe, je, le, Me, ((Qe, je, le, Me, ae, Re) => {
-              Je(ee, Qe, je, le, Me, ae, Re, se.TEXT_SHADOW_WIDTH)
-            }))
-          }
-          ae.fillStyle = ee.mainRGB, ae.fillRect(Qe, je, le, Me);
-          const oe = ue(ee.icon);
-          if (!oe) return;
-          const Ke = (null === (Ye = ee.nameTag) || void 0 === Ye ? void 0 : Ye.iconRGB) || "white",
-            ie = (null === (re = ee.nameTag) || void 0 === re ? void 0 : re.iconShadowRGB) || "black",
-            [Ae, we, , , fe] = oe.icon,
-            Ne = "string" === typeof fe ? fe : fe.join(" "),
-            Pe = de / we,
-            me = Qe + (le - Ae * Pe) / 2,
-            pe = je + (Me - de) / 2,
-            ce = ae;
-          Je(ce, new Path2D(Ne), me, pe, Pe, Ke, ie, se.TEXT_SHADOW_WIDTH)
-        }(ee, Qe, je, Me, le, fe), Me
-      }
-      const Ne = De(ee);
-      if (0 === Ne.length) return 0;
-      const Pe = Ve(ee);
-      fe.font = Pe;
-      const me = null !== Ye && void 0 !== Ye ? Ye : QQ(ee, fe),
-        pe = Xe(ee) && null !== (Ae = (0, ae.ac)(ee.style)) && void 0 !== Ae ? Ae : "white";
-      let ve = je + le;
-      return ve -= se.VERTICAL_PADDING, ve += Xe(ee) ? 5 : 0,
-        function(ee, Qe, je, le, Me, ae, Re) {
-          let ne = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : se.TEXT_SHADOW_WIDTH;
-          for (const Ye of [-1, 1])
-            for (const Me of [-1, 1]) rQ(Re, ee, Qe + ne * Ye, je + ne * Me, le, ae);
-          rQ(Re, ee, Qe, je, le, Me)
-        }(Ne, Qe, ve, Pe, pe, "black", fe), me
-    }
-
-    function rQ(ee, Qe, je, le, Me, ae) {
-      ee.font = Me, ee.fillStyle = ae, ee.fillText(Qe, je, le)
-    }
-    const oQ = ["Gun"];
-
-    function KQ(ee) {
-      if (Xe(ee) || xe(ee)) {
-        var Qe, je;
-        const le = null !== (Qe = null === (je = ee.style) || void 0 === je ? void 0 : je.fontSize) && void 0 !== Qe ? Qe : `${se.DEFAULT_FONT_SIZE}px`;
-        return Number(le.replace("px", "")) || se.DEFAULT_FONT_SIZE
-      }
-      return se.DEFAULT_FONT_SIZE
-    }
-
-    function iQ(ee, Qe, je) {
-      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-        Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        ae = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const Re = ee.CK.yE(),
-        ne = (0, ce.h)(ee, `${je}Tex`, le, Me, {
-          mipped: Ae.h.nearestLinearMipLinear,
-          unmipped: Ae.h.nearestLinearMipNearest
-        }),
-        Ye = (0, we.q)(ee.CK, je, (0, fe.k)({
-          width: 1,
-          height: 1
+      part(tt) {
+        const pt = this.decoded.get(tt);
+        if (void 0 !== pt) return pt;
+        const ht = this.decode(tt).catch((pt => {
+          throw this.decoded.delete(tt), pt instanceof Rt.e ? pt : new Rt.e("decode", `grayscale armour ${Lt.d[tt]}`, {
+            cause: pt
+          })
         }));
-      Ye.metadata = new ee.CK.wN, Ye.metadata[Ne.G] = !0, Ye.billboardMode = Pe.e.BILLBOARDMODE_ALL, Ye.renderingGroupId = me.b;
-      const re = ee.qL.add([0, 0, 0], 1, 1, Ye, [0, 0, 0]);
-      let oe;
-      ee.qL.KV(re, ee.qL.names.iL, {
-        Jw: Qe
-      });
-      const {
-        mirror: Ke
-      } = (0, ve.c)({
-        name: `${je}Mat`,
-        KN: Re,
-        sets: {
-          specularColor: [0, 0, 0],
-          ambientColor: [1.3, 1.3, 1.3],
-          emissiveColor: [1, 1, 1],
-          ...(0, ce.k)(ne)
-        },
-        features: Qe => {
-          (0, ce.d)(Qe, "planes"), oe = (0, Se.b)(Qe, ee.CK, ae ? {
-            x: 1,
-            y: 1,
-            z: 1,
-            w: 1
-          } : void 0)
-        },
-        unrendered: !0,
-        freeze: !0
-      });
-      return Ye.material = Ke, ae ? ee.qL.WMe(re).Zoe = !1 : (0, pe.f)(Ye), Ye.sE.add((() => {
-        Ke.dispose(!1, !0)
-      })), {
-        planeEId: re,
-        plane: Ye,
-        texture: ne,
-        lightState: oe
+        return this.decoded.set(tt, ht), ht
       }
     }
-
-    function AQ(ee, Qe) {
-      let je = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        le = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Me = (0, me.n)(Qe, je, le);
-      return ee.renderingGroupId = Me ? me.b : me.g, Me
-    }
   },
-  42677: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => re,
-      h: () => Re,
-      k: () => Ye,
-      o: () => ne
+  45616: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => bt,
+      f: () => Kt,
+      i: () => kt,
+      l: () => mt,
+      o: () => ft
     });
-    var le = je(41113),
-      Me = je(41087),
-      ae = je(42679);
+    var Lt = ht(40156),
+      Rt = ht(45621),
+      At = ht(45626);
+    const bt = 396,
+      Ut = 1,
+      Gt = 2,
+      et = 3,
+      kt = {
+        Glb: 1,
+        LifeformAtlas: 2,
+        ArmourAtlas: 3,
+        Cape: 4,
+        GroupAtlas: 5,
+        Particle: 6,
+        AttachmentImage: 7,
+        BlockImage: 8,
+        GreyscaleArmour: 9
+      },
+      mt = {
+        File: 0,
+        Item: 1
+      },
+      Tt = 0,
+      Ot = 1,
+      rt = 2;
 
-    function Re(ee, Qe, je, Me, ae) {
-      const Re = function(ee) {
-          return !ee.CK.engine.needPOTTextures
-        }(ee),
-        ne = Re ? ae.mipped : ae.unmipped;
-      return (0, le.j)(ee.CK.yE(), Qe, {
-        width: je,
-        height: Me,
-        mipmaps: Re,
-        samplingMode: ne,
-        hasAlpha: !0
-      })
-    }
-
-    function ne(ee) {
-      (0, le.M)(ee, !0, !ee.sampler.noMipmap)
-    }
-
-    function Ye(ee) {
+    function ft(tt) {
+      const pt = (0, Lt.n)();
+      pt.catch((() => {}));
+      let Rt = null;
       return {
-        diffuseTexture: ee,
-        useAlphaFromDiffuseTexture: !0,
-        transparencyMode: Me.o.alphaTestAndBlend,
-        alphaCutOff: .05,
-        alphaMode: Me.d.premultiplied,
-        forceDepthWrite: !0
+        glbUrl: tt,
+        lifeformAtlasUrl: async tt => (await pt).lifeformAtlasUrl(tt),
+        armourAtlasUrl: async () => (await ht.e(268).then((() => ht(37657)))).armourAtlasUrl,
+        capeUrl: async tt => (await pt).capeUrl(tt),
+        attachmentImageUrl: async tt => (await pt).attachmentImageUrl(tt),
+        blockImageUrl: async tt => (await pt).blockImageUrl(tt),
+        groupAtlasUrl: async tt => (await pt).groupAtlasUrl(tt),
+        particleTextureUrl: async tt => (await pt).particleTextureUrl(tt),
+        particleItemUrl: async tt => (Rt ??= ht.e(49).then((() => ht(58824))).catch((tt => {
+          throw Rt = null, tt
+        })), (await Rt).particleItemUrl(tt))
+      }
+    }
+    class Kt {
+      constructor(tt, pt) {
+        var ht, bt, Ut, Gt;
+        let et = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = tt, this.onFailure = pt, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.Wr = !1, this.load = null !== (ht = et.load) && void 0 !== ht ? ht : (tt, pt, ht) => (0, At.p)(this, tt, et.fetchImage, pt, ht), this.release = null !== (bt = et.release) && void 0 !== bt ? bt : tt => {
+          (0, At.v)(this, tt)
+        }, this.fetchFile = null !== (Ut = et.fetchFile) && void 0 !== Ut ? Ut : tt => (0, Lt.g)(tt), this.greyscaleArmour = null !== (Gt = et.greyscaleArmour) && void 0 !== Gt ? Gt : Rt.e
+      }
+      get waiting() {
+        return this.ready.length
+      }
+      get inFlight() {
+        return this.loading.size
+      }
+      glbWritten(tt, pt) {
+        this.glbWrittenImages.set(tt, Bt(pt))
+      }
+      glbTaken(tt, pt) {
+        const ht = this.glbWrittenImages.get(tt);
+        this.glbWrittenImages.delete(tt), pt && this.setGlbImages(tt, void 0 !== ht && ht.length > 0 ? ht : void 0)
+      }
+      setGlbImages(tt, pt) {
+        var ht;
+        this.glbTakenCount.set(tt, (null !== (ht = this.glbTakenCount.get(tt)) && void 0 !== ht ? ht : 0) + 1), void 0 === pt ? this.glbImages.delete(tt) : this.glbImages.set(tt, pt);
+        const Lt = [];
+        for (const {
+            key: Rt
+          }
+          of this.loading.values()) Rt.kind === kt.Glb && Rt.word === tt && Lt.push(Rt);
+        for (let Rt = this.ready.length - 1; Rt >= 0; Rt--) {
+          const {
+            key: pt,
+            id: ht
+          } = this.ready[Rt];
+          pt.kind === kt.Glb && pt.word === tt && (this.ready.splice(Rt, 1), null !== ht && (this.answered.delete(ht), this.release(ht)), Lt.push(pt))
+        }
+        this.loadAgain(Lt)
+      }
+      onEvent(tt) {
+        if (this.Wr) return;
+        const pt = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
+        for (let ht = 0; ht + 8 <= tt.byteLength; ht += 8) {
+          const tt = pt.getUint8(ht),
+            Lt = pt.getUint32(ht + 4, !0);
+          if (tt === et) {
+            this.answered.delete(Lt), this.release(Lt);
+            continue
+          }
+          const Rt = {
+            kind: pt.getUint8(ht + 1),
+            index: pt.getUint8(ht + 2),
+            word: Lt
+          };
+          tt === Ut ? this.want(Rt) : tt === Gt && this.loading.delete(it(Rt))
+        }
+      }
+      reload(tt, pt) {
+        const ht = ht => tt.includes(ht.kind) && (void 0 === pt || pt(ht)),
+          Lt = new Map;
+        for (const Rt of this.answered.values()) ht(Rt) && Lt.set(it(Rt), Rt);
+        for (const [Rt, {
+            key: At
+          }] of this.loading) ht(At) && Lt.set(Rt, At);
+        this.loadAgain(Lt.values())
+      }
+      loadAgain(tt) {
+        for (const pt of tt) this.loading.delete(it(pt)), this.want(pt)
+      }
+      drain(tt) {
+        if (null !== tt)
+          for (; this.ready.length > 0;) {
+            if (!tt(bt, 0, this.ready[0].record)) return;
+            this.ready.shift()
+          }
+      }
+      dispose() {
+        this.Wr = !0, this.loading.clear(), this.ready.length = 0;
+        for (const tt of this.answered.keys()) this.release(tt);
+        this.answered.clear()
+      }
+      want(tt) {
+        const pt = it(tt);
+        if (this.loading.has(pt)) return;
+        const ht = {
+          key: tt
+        };
+        this.loading.set(pt, ht), this.loadKey(tt).then((Lt => {
+          this.Wr || this.loading.get(pt) !== ht ? this.release(Lt.id) : (this.loading.delete(pt), this.answered.set(Lt.id, tt), this.ready.push({
+            record: ot(tt, Tt, Lt),
+            key: tt,
+            id: Lt.id
+          }))
+        }), (Lt => {
+          if (this.Wr || this.loading.get(pt) !== ht) return;
+          this.loading.delete(pt), this.onFailure({
+            key: tt,
+            error: Lt
+          });
+          const Rt = Lt instanceof At.e && "decode" === Lt.stage ? Ot : rt;
+          this.ready.push({
+            record: ot(tt, Rt, null),
+            key: tt,
+            id: null
+          })
+        }))
+      }
+      async loadKey(tt) {
+        switch (tt.kind) {
+          case kt.Glb:
+            return this.load(await this.glbImage(tt), "none");
+          case kt.LifeformAtlas:
+            return this.load(qt(await this.sources.lifeformAtlasUrl(tt.word), tt), "none", !0);
+          case kt.ArmourAtlas:
+            return this.load(qt(await this.sources.armourAtlasUrl(), tt), "none");
+          case kt.Cape:
+            return this.load(qt(await this.sources.capeUrl(tt.word), tt), "none");
+          case kt.AttachmentImage:
+            return this.load(qt(await this.sources.attachmentImageUrl(tt.word), tt), "none");
+          case kt.GroupAtlas:
+            return this.load(qt(await this.sources.groupAtlasUrl(tt.word), tt), "none");
+          case kt.BlockImage:
+            return this.load(qt(await this.sources.blockImageUrl(tt.word), tt), "none");
+          case kt.Particle: {
+            const pt = await (tt.index === mt.Item ? this.sources.particleItemUrl(tt.word) : this.sources.particleTextureUrl(tt.word));
+            return this.load(qt(pt, tt), "flipY")
+          }
+          case kt.GreyscaleArmour:
+            return this.greyscaleArmour.load(tt.index, tt.word);
+          default:
+            throw new At.e("fetch", `image kind ${tt.kind}`, {
+              cause: null
+            })
+        }
+      }
+      async glbImage(tt) {
+        var pt;
+        let ht = this.glbImages.get(tt.word);
+        if (void 0 === ht) {
+          const pt = this.glbTakenCount.get(tt.word),
+            Lt = qt(await this.sources.glbUrl(tt.word), tt);
+          try {
+            ht = Bt(await this.fetchFile(Lt))
+          } catch (Rt) {
+            throw new At.e("fetch", Lt, {
+              cause: Rt
+            })
+          }
+          this.glbTakenCount.get(tt.word) === pt && this.glbImages.set(tt.word, ht)
+        }
+        const Lt = null === (pt = ht) || void 0 === pt ? void 0 : pt[tt.index];
+        if (!Lt) throw new At.e("decode", `image ${tt.index} of file ${2147483647&tt.word}`, {
+          cause: null
+        });
+        return Lt
       }
     }
 
-    function re(ee, Qe) {
-      ee.diffuseTexture.sampler.noMipmap || (0, Me.p)(ee, ae.i, {
-        lodBias: ae.e[Qe]
-      })
-    }
-  },
-  42736: (ee, Qe, je) => {
-    function le(ee, Qe) {
-      return "object" === typeof ee && null !== ee ? Object.assign(ee, {
-        startStep: Qe
-      }) : ee
+    function it(tt) {
+      let {
+        kind: pt,
+        index: ht,
+        word: Lt
+      } = tt;
+      return `${pt}:${ht}:${Lt}`
     }
 
-    function Me(ee) {
-      return "object" === typeof ee && null !== ee && "startStep" in ee ? ee.startStep : null
+    function qt(tt, pt) {
+      if (null === tt) throw new At.e("fetch", `no URL for image ${it(pt)}`, {
+        cause: null
+      });
+      return tt
     }
-    je.d(Qe, {
-      d: () => Me,
-      g: () => le
-    })
+
+    function ot(tt, pt, ht) {
+      var Lt, Rt, At;
+      const bt = new Uint8Array(16),
+        Ut = new DataView(bt.buffer);
+      return Ut.setUint8(0, tt.kind), Ut.setUint8(1, tt.index), Ut.setUint8(2, pt), Ut.setUint32(4, tt.word, !0), Ut.setUint32(8, null !== (Lt = null === ht || void 0 === ht ? void 0 : ht.id) && void 0 !== Lt ? Lt : 0, !0), Ut.setUint16(12, Math.min(null !== (Rt = null === ht || void 0 === ht ? void 0 : ht.width) && void 0 !== Rt ? Rt : 0, 65535), !0), Ut.setUint16(14, Math.min(null !== (At = null === ht || void 0 === ht ? void 0 : ht.height) && void 0 !== At ? At : 0, 65535), !0), bt
+    }
+    const It = 1179937895,
+      Qt = 1313821514,
+      Yt = 5130562;
+
+    function Bt(tt) {
+      var pt;
+      const ht = new DataView(tt.buffer, tt.byteOffset, tt.byteLength);
+      if (tt.byteLength < 20 || ht.getUint32(0, !0) !== It || ht.getUint32(16, !0) !== Qt) return [];
+      let Lt, Rt = 20 + ht.getUint32(12, !0);
+      try {
+        Lt = JSON.parse((new TextDecoder).decode(tt.subarray(20, Rt)))
+      } catch {
+        return []
+      }
+      for (; Rt + 8 <= tt.byteLength && ht.getUint32(Rt + 4, !0) !== Yt;) Rt += 8 + ht.getUint32(Rt, !0);
+      const At = null !== (pt = Lt.images) && void 0 !== pt ? pt : [];
+      if (0 === At.length || Rt + 8 > tt.byteLength) return At.map((() => null));
+      const bt = tt.subarray(Rt + 8, Math.min(tt.byteLength, Rt + 8 + ht.getUint32(Rt, !0)));
+      return At.map((tt => {
+        var pt, ht, Rt;
+        const At = void 0 === tt.bufferView || null === (pt = Lt.bufferViews) || void 0 === pt ? void 0 : pt[tt.bufferView];
+        if (!At || 0 !== (null !== (ht = At.buffer) && void 0 !== ht ? ht : 0) || void 0 === At.byteLength) return null;
+        const Ut = null !== (Rt = At.byteOffset) && void 0 !== Rt ? Rt : 0,
+          Gt = Ut + At.byteLength;
+        return Gt <= bt.byteLength ? bt.slice(Ut, Gt) : null
+      }))
+    }
   },
-  42795: (ee, Qe, je) => {
-    var le = {
-      "./cape_cow_cream.png": 30345,
-      "./cape_cow_normal.png": 30354,
-      "./cape_creator_level1.png": 30358,
-      "./cape_creator_level2.png": 30365,
-      "./cape_creator_level3.png": 30371,
-      "./cape_gift.png": 30377,
-      "./cape_none.png": 30381,
-      "./cape_pig.png": 30389,
-      "./cape_sheep.png": 30394,
-      "./cape_super.png": 30398,
-      "./cape_super_inverted.png": 30403,
-      "./cape_youtuber.png": 30410
+  45524: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => At
+    });
+    var Lt = ht(39684),
+      Rt = ht(2795);
+
+    function At() {
+      (0, Rt.e)() && (0, Lt.j)()
+    }
+  },
+  45628: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => kt,
+      c: () => At,
+      g: () => mt,
+      i: () => bt
+    });
+    var Lt = ht(45616),
+      Rt = ht(40156);
+    const At = new class {
+      constructor() {
+        this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
+      }
+      get current() {
+        return void 0 === this.session ? this.page : this.session
+      }
+      setPageFiles(tt) {
+        this.change((() => {
+          this.page = tt
+        }))
+      }
+      setSessionFiles(tt) {
+        const pt = void 0 !== this.session && void 0 === tt;
+        if (this.change((() => {
+            this.session = tt
+          })), pt)
+          for (const ht of [...this.pageListeners]) ht()
+      }
+      showsPage() {
+        return void 0 === this.session
+      }
+      onPageShown(tt) {
+        return this.pageListeners.add(tt), () => {
+          this.pageListeners.delete(tt)
+        }
+      }
+      setFollower(tt) {
+        this.follower = tt, this.startFollower()
+      }
+      wanted() {
+        this.isWanted = !0;
+        for (const tt of [...this.wantedListeners]) tt();
+        this.startFollower()
+      }
+      onWanted(tt) {
+        return this.wantedListeners.add(tt), () => {
+          this.wantedListeners.delete(tt)
+        }
+      }
+      onChange(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
+        }
+      }
+      startFollower() {
+        const tt = this.follower;
+        this.isWanted && null !== tt && (this.follower = null, tt((() => {
+          this.follower = tt
+        })))
+      }
+      change(tt) {
+        const pt = this.current;
+        if (tt(), this.current !== pt)
+          for (const ht of this.listeners) ht()
+      }
     };
 
-    function Me(ee) {
-      var Qe = ae(ee);
-      return je(Qe)
+    function bt(tt, pt) {
+      return {
+        ...tt,
+        armourAtlasUrl: () => {
+          var ht, Lt;
+          return null !== (ht = null === (Lt = pt()) || void 0 === Lt ? void 0 : Lt.armourAtlasUrl()) && void 0 !== ht ? ht : tt.armourAtlasUrl()
+        },
+        lifeformAtlasUrl: ht => Gt(pt(), (tt => tt.LIFEFORM_ATLAS_PATHS[ht]), (() => tt.lifeformAtlasUrl(ht))),
+        groupAtlasUrl: ht => Gt(pt(), (tt => tt.GROUP_ATLAS_PATHS[ht]), (() => tt.groupAtlasUrl(ht))),
+        particleItemUrl: Lt => et(pt(), (async () => {
+          const tt = await ht.e(49).then((() => ht(58824))).catch((() => null));
+          return (null === tt || void 0 === tt ? void 0 : tt.particleItemSprite(Lt)) || null
+        }), (() => tt.particleItemUrl(Lt))),
+        blockImageUrl: ht => et(pt(), (async () => {
+          var tt, pt;
+          return null !== (tt = null === (pt = await Ut()) || void 0 === pt ? void 0 : pt.blockImageName(ht)) && void 0 !== tt ? tt : null
+        }), (() => tt.blockImageUrl(ht)))
+      }
     }
 
-    function ae(ee) {
-      if (!je.o(le, ee)) {
-        var Qe = new Error("Cannot find module '" + ee + "'");
-        throw Qe.code = "MODULE_NOT_FOUND", Qe
-      }
-      return le[ee]
+    function Ut() {
+      return (0, Rt.n)().catch((() => null))
     }
-    Me.keys = function() {
-      return Object.keys(le)
-    }, Me.resolve = ae, ee.exports = Me, Me.id = 42795
+
+    function Gt(tt, pt, ht) {
+      return et(tt, (async () => {
+        var tt;
+        const ht = await Ut(),
+          Lt = null === ht ? null : pt(ht),
+          Rt = null !== (tt = null === Lt || void 0 === Lt ? void 0 : Lt.slice(Lt.lastIndexOf("/") + 1)) && void 0 !== tt ? tt : null;
+        return "Player_Atlas" === Rt ? null : Rt
+      }), ht)
+    }
+    async function et(tt, pt, ht) {
+      if (null !== tt) {
+        const ht = await pt(),
+          Lt = null === ht ? null : tt.textureUrl(ht);
+        if (null !== Lt) return Lt
+      }
+      return ht()
+    }
+    const kt = 0;
+
+    function mt(tt) {
+      const pt = [Lt.i.ArmourAtlas, Lt.i.LifeformAtlas, Lt.i.GroupAtlas, Lt.i.BlockImage, Lt.i.Particle];
+      tt.reload(pt, (tt => {
+        switch (tt.kind) {
+          case Lt.i.Particle:
+            return tt.index === Lt.l.Item;
+          case Lt.i.LifeformAtlas:
+            return tt.word !== kt;
+          default:
+            return !0
+        }
+      }))
+    }
+  },
+  45546: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Lt,
+      f: () => Ut,
+      g: () => Rt,
+      i: () => At
+    });
+    const Lt = 1e3;
+
+    function Rt() {
+      Gt((() => {
+        window.location.reload()
+      }))
+    }
+
+    function At() {
+      return new Promise((() => {}))
+    }
+
+    function bt(tt) {
+      Gt((() => {
+        window.location.replace(tt(window.location.href))
+      }))
+    }
+
+    function Ut(tt) {
+      Promise.resolve().then((() => ht(111))).then((pt => {
+        let {
+          currentUrl: ht
+        } = pt;
+        bt((() => ht.mergeSearchParamsInto(tt)))
+      }), (() => {
+        bt((() => tt))
+      }))
+    }
+
+    function Gt(tt) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => ht(2169))).then((pt => {
+        let {
+          prepareForUnloadWithoutConfirmation: ht
+        } = pt;
+        try {
+          ht()
+        } catch (Lt) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", Lt), window.onbeforeunload = null
+        }
+        tt()
+      }), (() => {
+        window.onbeforeunload = null, tt()
+      })) : tt()
+    }
+  },
+  45518: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => et,
+      f: () => kt
+    });
+    var Lt = ht(39718),
+      Rt = ht(45494),
+      At = ht(6240),
+      bt = ht(969),
+      Ut = ht(39987),
+      Gt = ht(45524);
+    async function et(tt, pt) {
+      return await Promise.all([(0, At.g)(void 0, !0), (0, bt.j)()]), (0, Gt.e)(), (0, Lt.n)(tt, Rt.f, {
+        ...pt,
+        memoryMaximumBytes: (0, Ut.p)()
+      })
+    }
+    async function kt() {
+      return await (0, At.g)(void 0, !0), (0, Lt.q)((0, Ut.p)())
+    }
+  },
+  45558: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Yt,
+      g: () => Tt,
+      j: () => ot,
+      k: () => Qt,
+      m: () => It,
+      n: () => Bt
+    });
+    var Lt = ht(833),
+      Rt = ht(22),
+      At = ht(26),
+      bt = ht(5336),
+      Ut = ht(1526),
+      Gt = ht(37345),
+      et = ht(938),
+      kt = ht(97),
+      mt = ht(826);
+
+    function Tt() {
+      var tt;
+      const pt = (0, bt.N)(),
+        ht = function(tt, pt) {
+          return {
+            sampleCount: tt.antiAliasing ? 4 : 1,
+            n: (0, bt.D)(tt.pixelScale, pt),
+            pixelated: (0, bt.z)(tt.pixelSmoothing)
+          }
+        }(Rt.b.get("clientEscMenuOptions"), pt);
+      return ht.sampleCount > 1 && (0, Gt.d)() && (ht.sampleCount = 1), ht.n = null !== (tt = (0, Gt.t)()) && void 0 !== tt ? tt : ht.n, Lt.f.includes((0, kt.getSoftwareRenderer)()) && (ht.sampleCount = 1, ht.n = Math.max(ht.n, (0, bt.D)(mt.o.pixelScale, pt))), ht
+    }
+    let Ot = null,
+      rt = null;
+    const ft = new Set;
+    let Kt = null;
+
+    function it() {
+      for (const tt of ft) tt()
+    }
+
+    function qt() {
+      if (null === Ot) {
+        const tt = document.createElement("div");
+        tt.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", tt.setAttribute("aria-hidden", "true"), document.body.append(tt), rt = tt, Ot = new bt.e(tt, it)
+      }
+      return Ot
+    }
+
+    function ot(tt) {
+      const pt = (0, bt.n)(),
+        [ht, Lt] = qt().size(pt);
+      return (0, bt.i)(ht, Lt, pt, tt.n)
+    }
+
+    function It(tt) {
+      var pt, ht, Lt, Rt;
+      const At = (0, bt.n)(),
+        [Gt, et] = qt().size(At);
+      if (Gt <= 0 || et <= 0) return null;
+      const kt = (0, bt.i)(Gt, et, At, Tt().n);
+      return (0, bt.h)(tt, kt), tt.style.left = `${null!==(pt=null===(ht=Kt)||void 0===ht?void 0:ht.rect.left)&&void 0!==pt?pt:0}px`, tt.style.top = `${null!==(Lt=null===(Rt=Kt)||void 0===Rt?void 0:Rt.rect.top)&&void 0!==Lt?Lt:0}px`, (0, Ut.Y)(tt.style, Kt), kt
+    }
+
+    function Qt(tt) {
+      Kt = tt, qt(), (0, Ut.P)(rt.style, tt, ""), it()
+    }
+
+    function Yt(tt, pt) {
+      tt.style.imageRendering = (0, bt.O)(pt.pixelated)
+    }
+
+    function Bt(tt, pt) {
+      const ht = (0, At.o)("appManagerUpdated|clientEscMenuOptions", (() => {
+          Yt(tt, Tt()), pt()
+        })),
+        Lt = (0, Gt.G)(pt),
+        Rt = (0, et.l)(pt);
+      return qt(), ft.add(pt), () => {
+        ht(), Lt(), Rt(), ft.delete(pt)
+      }
+    }
+  },
+  45635: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => At
+    });
+    var Lt = ht(45643),
+      Rt = ht(45628);
+    const At = new class {
+      constructor(tt) {
+        this.pack = tt, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, tt.onWanted((() => {
+          this.release()
+        }))
+      }
+      setGame(tt) {
+        if (void 0 === tt && null !== this.hold) return void(this.endedWhileHeld = !0);
+        this.hold = null, this.endedWhileHeld = !1;
+        const pt = this.inGame();
+        if (this.game = tt, this.update(), this.inGame() !== pt)
+          for (const ht of this.gameListeners) ht()
+      }
+      inGame() {
+        return void 0 !== this.game
+      }
+      onGameChange(tt) {
+        return this.gameListeners.add(tt), () => {
+          this.gameListeners.delete(tt)
+        }
+      }
+      unwantedLeave(tt) {
+        tt && void 0 !== this.game ? this.hold = {
+          game: this.game
+        } : this.release()
+      }
+      rejoinHold() {
+        return this.hold
+      }
+      releaseHold(tt) {
+        null !== tt && tt === this.hold && this.release()
+      }
+      release() {
+        if (null === this.hold) return;
+        const tt = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, tt && this.setGame(void 0)
+      }
+      setSettled(tt) {
+        this.settle = tt, this.update()
+      }
+      update() {
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, Lt.b)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+      }
+    }(Rt.c)
+  },
+  45626: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Ut,
+      i: () => It,
+      m: () => Gt,
+      p: () => Mt,
+      s: () => mt,
+      u: () => Dt,
+      v: () => jt,
+      w: () => lt
+    });
+    var Lt = ht(3050);
+    const Rt = 8388608,
+      At = 1e3,
+      bt = 3e4;
+    class Ut extends Error {
+      constructor(tt, pt, ht) {
+        super(`${"fetch"===tt?"fetching":"decoding"} ${pt} failed`, ht), this.stage = tt, this.source = pt, this.name = "ShellImageError"
+      }
+    }
+    async function Gt(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lt.J,
+        ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return Tt(await et(tt, pt), "string" === typeof tt ? tt : null, ht)
+    }
+    async function et(tt, pt) {
+      if ("string" !== typeof tt) return tt;
+      try {
+        return await pt(tt)
+      } catch (ht) {
+        throw new Ut("fetch", tt, {
+          cause: ht
+        })
+      }
+    }
+    let kt = null;
+
+    function mt(tt) {
+      kt = tt
+    }
+    async function Tt(tt, pt, ht) {
+      const Lt = kt,
+        Rt = null === Lt ? 0 : performance.now();
+      let At, bt = 0;
+      try {
+        const pt = new Blob([tt.slice()], {
+            type: "image/png"
+          }),
+          Rt = createImageBitmap(pt, {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none",
+            imageOrientation: ht
+          });
+        bt = null === Lt ? 0 : performance.now(), At = await Rt
+      } catch (Gt) {
+        throw new Ut("decode", null !== pt && void 0 !== pt ? pt : `${tt.byteLength} bytes`, {
+          cause: Gt
+        })
+      }
+      if (null !== Lt) try {
+        Lt({
+          url: pt,
+          bytes: tt.byteLength,
+          width: At.width,
+          height: At.height,
+          startMs: Rt,
+          returnedMs: bt,
+          resolvedMs: performance.now()
+        })
+      } catch (et) {
+        console.warn("an image decode listener threw", et)
+      }
+      return At
+    }
+    let Ot = null;
+    const rt = new Map;
+    let ft = 1;
+    const Kt = new Map,
+      it = new Map,
+      qt = new Map;
+    let ot = null;
+
+    function It(tt) {
+      var pt;
+      if (Ot = tt, null !== tt) {
+        null === (pt = tt.eUt) || void 0 === pt || pt.call(tt, Bt);
+        for (const [pt, ht] of rt) Qt(tt, pt, ht);
+        rt.clear()
+      }
+    }
+
+    function Qt(tt, pt, ht) {
+      Kt.has(pt) && void 0 !== tt.OUt ? tt.OUt(pt, ht) : tt.kUt(pt, ht)
+    }
+
+    function Yt(tt, pt) {
+      Ot ? Qt(Ot, tt, pt) : rt.set(tt, pt)
+    }
+
+    function Bt(tt) {
+      const pt = Kt.get(tt);
+      void 0 === pt || pt.decoding || (pt.decoding = !0, Tt(pt.bytes, pt.url, pt.orientation).then((ht => {
+        pt.decoding = !1, Kt.get(tt) === pt ? (pt.failures = 0, Yt(tt, ht)) : ht.close()
+      }), (ht => {
+        pt.decoding = !1, pt.failures++, 1 === pt.failures && console.warn(`shellImages: decoding image ${tt} again failed; trying again until it decodes`, ht), setTimeout((() => {
+          Bt(tt)
+        }), Math.min(At * 2 ** (pt.failures - 1), bt))
+      })))
+    }
+
+    function Dt(tt) {
+      const pt = ft++;
+      return Yt(pt, tt), pt
+    }
+    async function Mt(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Lt.J,
+        Rt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        At = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (At && "string" === typeof pt && function() {
+          if (null === ot) {
+            if ("undefined" === typeof window) return !1;
+            let tt = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === tt) try {
+              tt = window.localStorage.getItem("labAtlasReuse")
+            } catch {}
+            ot = "off" !== tt
+          }
+          return ot
+        }()) {
+        const Lt = function(tt, pt, ht, Lt) {
+          const Rt = `${ht} ${tt}`,
+            At = it.get(Rt);
+          if (void 0 === At) {
+            const At = {
+              key: Rt,
+              holders: new Set([Lt]),
+              loaded: Ct(tt, pt, ht, !0)
+            };
+            return it.set(Rt, At), At.loaded.then((tt => {
+              qt.set(tt.id, At)
+            }), (() => {
+              it.get(Rt) === At && it.delete(Rt)
+            })), At.loaded
+          }
+          if (At.holders.has(Lt)) return null;
+          return At.holders.add(Lt), At.loaded.catch((() => Ct(tt, pt, ht, !0)))
+        }(pt, ht, Rt, tt);
+        if (null !== Lt) return Lt
+      }
+      return Ct(pt, ht, Rt, At)
+    }
+    async function Ct(tt, pt, ht, Lt) {
+      const At = "string" === typeof tt ? tt : null,
+        bt = await et(tt, pt),
+        Ut = await Tt(bt, At, ht),
+        {
+          width: Gt,
+          height: kt
+        } = Ut,
+        mt = ft++;
+      return Lt && Gt * kt * 4 >= Rt && Kt.set(mt, {
+        bytes: bt.slice(),
+        url: At,
+        orientation: ht,
+        decoding: !1,
+        failures: 0
+      }), Yt(mt, Ut), {
+        id: mt,
+        width: Gt,
+        height: kt
+      }
+    }
+
+    function jt(tt, pt) {
+      const ht = qt.get(pt);
+      void 0 !== ht && (!ht.holders.delete(tt) || ht.holders.size > 0) || Xt(pt)
+    }
+
+    function lt(tt) {
+      const pt = qt.get(tt);
+      void 0 !== pt && pt.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${tt} is shared: releaseHeldImage releases it once its last holder does`) : Xt(tt)
+    }
+
+    function Xt(tt) {
+      var pt;
+      const ht = qt.get(tt);
+      void 0 !== ht && (qt.delete(tt), it.get(ht.key) === ht && it.delete(ht.key)), Kt.delete(tt);
+      const Lt = rt.get(tt);
+      if (Lt) return Lt.close(), void rt.delete(tt);
+      null === (pt = Ot) || void 0 === pt || pt.rUt(tt)
+    }
+  },
+  45509: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/bloxd_wasm_models_bg.547fdca1edfaa9779745.wasm"
+  },
+  45502: (tt, pt, ht) => {
+    tt.exports = ht.p + "static/media/bloxd_wasm_workers_bg.8ca00e8925505873701d.wasm"
+  },
+  42186: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  },
+  42176: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  },
+  42192: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  },
+  42170: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  },
+  42178: tt => {
+    tt.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  },
+  45494: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Rt,
+      f: () => Lt
+    });
+    const Lt = {
+      name: "bloxd_wasm_workers",
+      url: function() {
+        return new ht.U(ht(45502))
+      }
+    };
+    const Rt = {
+      name: "bloxd_wasm_models",
+      url: function() {
+        return new ht.U(ht(45509))
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

@@ -1,53 +1,53 @@
 export const id = 116;
 export const ids = [116];
 export const modules = {
-  6819: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ce,
-      g: () => Pe
+  7129: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => It,
+      f: () => it
     });
-    var le = je(1611),
-      Me = je(28);
-    var ae = je(450);
-    var Re = je(735);
-    var ne = je(3845),
-      Ye = je(6823),
-      re = je(6842),
-      oe = je(6856);
-    class Ke {
-      constructor(ee, Qe, je, le, Me, ae) {
-        this.id = ee, this.type = Qe, this.parameters = je, this.tearDownNotification = le, this.onDonePromise = Me, this.resolveRequest = ae
+    var Lt = ht(1602),
+      Rt = ht(26);
+    var At = ht(432);
+    var bt = ht(723);
+    var Ut = ht(3914),
+      Gt = ht(7131),
+      et = ht(7150),
+      kt = ht(7160);
+    class mt {
+      constructor(tt, pt, ht, Lt, Rt, At) {
+        this.id = tt, this.type = pt, this.parameters = ht, this.tearDownNotification = Lt, this.onDonePromise = Rt, this.resolveRequest = At
       }
     }
-    const ie = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
-    class Ae {
-      constructor(ee, Qe, je, le, Me, ae) {
-        this.id = ee, this.type = Qe, this.parameters = je, this.resolveRequest = le, this.onDonePromise = Me, this.tearDownNotification = ae, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
-        const Re = Pe[Qe];
-        if (!Re) throw console.error(`No QTE implementation registered for type: ${Qe}`), new Error(`No QTE implementation registered for type: ${Qe}`);
-        this.implementation = new Re(je, (ee => {
-          this.isCompleted = !0, this.resolveRequest(ee)
+    const Tt = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class Ot {
+      constructor(tt, pt, ht, Lt, Rt, At) {
+        this.id = tt, this.type = pt, this.parameters = ht, this.resolveRequest = Lt, this.onDonePromise = Rt, this.tearDownNotification = At, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const bt = it[pt];
+        if (!bt) throw console.error(`No QTE implementation registered for type: ${pt}`), new Error(`No QTE implementation registered for type: ${pt}`);
+        this.implementation = new bt(ht, (tt => {
+          this.isCompleted = !0, this.resolveRequest(tt)
         }), this.tearDownNotification), this.setupInputHandlers()
       }
       setupInputHandlers() {
-        this.mouseSub = Me.i.subscribe("QTEMouseState", (ee => {
+        this.mouseSub = Rt.m.subscribe("QTEMouseState", (tt => {
           let {
-            isDown: Qe
-          } = ee;
-          this.isCompleted || this.implementation.handleMouseInput(Qe)
-        })), this.stopInputActions = (0, re.i)((ee => {
-          this.isCompleted || !ie.has(ee.action) && !(0, re.g)(ee) || this.implementation.handleMouseInput(ee.down)
-        })), this.tickSub = Me.i.subscribe("noaTick", (ee => {
+            isDown: pt
+          } = tt;
+          this.isCompleted || this.implementation.handleMouseInput(pt)
+        })), this.stopInputActions = (0, et.f)((tt => {
+          this.isCompleted || !Tt.has(tt.action) && !(0, et.d)(tt) || this.implementation.handleMouseInput(tt.down)
+        })), this.tickSub = Rt.m.subscribe("noaTick", (tt => {
           if (this.isCompleted) return;
-          const Qe = ee / 1e3;
-          this.implementation.handleTick(Qe)
-        })), this.stopShellTicks = (0, Ye.B)((() => {
-          this.isCompleted || this.implementation.handleTick(ne.v / 1e3)
+          const pt = tt / 1e3;
+          this.implementation.handleTick(pt)
+        })), this.stopShellTicks = (0, Gt.y)((() => {
+          this.isCompleted || this.implementation.handleTick(Ut.r / 1e3)
         }))
       }
       cleanup() {
-        var ee, Qe;
-        this.mouseSub && (Me.i.unsubscribe(this.mouseSub), this.mouseSub = null), null === (ee = this.stopInputActions) || void 0 === ee || ee.call(this), this.stopInputActions = null, null === (Qe = this.stopShellTicks) || void 0 === Qe || Qe.call(this), this.stopShellTicks = null, this.tickSub && (Me.i.unsubscribe(this.tickSub), this.tickSub = null)
+        var tt, pt;
+        this.mouseSub && (Rt.m.unsubscribe(this.mouseSub), this.mouseSub = null), null === (tt = this.stopInputActions) || void 0 === tt || tt.call(this), this.stopInputActions = null, null === (pt = this.stopShellTicks) || void 0 === pt || pt.call(this), this.stopShellTicks = null, this.tickSub && (Rt.m.unsubscribe(this.tickSub), this.tickSub = null)
       }
       async waitUntilDone() {
         await this.onDonePromise
@@ -59,28 +59,28 @@ export const modules = {
         this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
       }
     }
-    const we = new le.b,
-      fe = new Map;
-    let Ne = null;
-    const Pe = {
+    const rt = new Lt.b,
+      ft = new Map;
+    let Kt = null;
+    const it = {
       progressBar: class {
-        constructor(ee, Qe, je) {
-          var le, Me, ae, Re;
-          this.resolveRequest = Qe, this.tearDownNotification = je, this.progress = 0, this.zM = void 0, this.LM = void 0, this.TM = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
-          const ne = ee;
-          this.zM = null !== (le = ne.zM) && void 0 !== le ? le : .075, this.LM = null !== (Me = ne.LM) && void 0 !== Me ? Me : 1, this.progress = null !== (ae = ne.BM) && void 0 !== ae ? ae : 30, this.TM = null !== (Re = ne.TM) && void 0 !== Re && Re, this.parameters = ne
+        constructor(tt, pt, ht) {
+          var Lt, Rt, At, bt;
+          this.resolveRequest = pt, this.tearDownNotification = ht, this.progress = 0, this.XR = void 0, this.sR = void 0, this.dR = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const Ut = tt;
+          this.XR = null !== (Lt = Ut.XR) && void 0 !== Lt ? Lt : .075, this.sR = null !== (Rt = Ut.sR) && void 0 !== Rt ? Rt : 1, this.progress = null !== (At = Ut.lR) && void 0 !== At ? At : 30, this.dR = null !== (bt = Ut.dR) && void 0 !== bt && bt, this.parameters = Ut
         }
-        handleMouseInput(ee) {
-          ee && !this.isCompleted && (this.clickCount++, this.progress += this.LM, this.progress >= 100 && this.complete(!0))
+        handleMouseInput(tt) {
+          tt && !this.isCompleted && (this.clickCount++, this.progress += this.sR, this.progress >= 100 && this.complete(!0))
         }
         handleTick() {
           if (!this.isCompleted)
-            if (this.progress -= this.zM, this.TM && this.progress <= 0) this.complete(!1);
+            if (this.progress -= this.XR, this.dR && this.progress <= 0) this.complete(!1);
             else if (this.progress <= 0) this.progress = 0;
           else if (this.progress >= 100) return void this.complete(!0)
         }
-        complete(ee) {
-          this.isCompleted = !0, this.resolveRequest(ee)
+        complete(tt) {
+          this.isCompleted = !0, this.resolveRequest(tt)
         }
         getState() {
           return {
@@ -98,30 +98,30 @@ export const modules = {
         }
       },
       timedClick: class {
-        constructor(ee, Qe, je) {
-          var le;
-          this.resolveRequest = Qe, this.tearDownNotification = je, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = ee, this.timeWindowMs = null !== (le = this.parameters.JM) && void 0 !== le ? le : 3e3, this.startTime = Date.now()
+        constructor(tt, pt, ht) {
+          var Lt;
+          this.resolveRequest = pt, this.tearDownNotification = ht, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = tt, this.timeWindowMs = null !== (Lt = this.parameters.PR) && void 0 !== Lt ? Lt : 3e3, this.startTime = Date.now()
         }
-        handleMouseInput(ee) {
-          if (!ee || this.isCompleted) return;
+        handleMouseInput(tt) {
+          if (!tt || this.isCompleted) return;
           Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
         }
         handleTick() {
           if (this.isCompleted) return;
           Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
         }
-        complete(ee) {
-          this.isCompleted = !0, this.resolveRequest(ee)
+        complete(tt) {
+          this.isCompleted = !0, this.resolveRequest(tt)
         }
         getState() {
-          const ee = Date.now() - this.startTime,
-            Qe = Math.max(0, this.timeWindowMs - ee);
+          const tt = Date.now() - this.startTime,
+            pt = Math.max(0, this.timeWindowMs - tt);
           return {
             type: this.type,
             parameters: this.parameters,
             state: {
-              timeRemaining: Qe,
-              JM: this.timeWindowMs
+              timeRemaining: pt,
+              PR: this.timeWindowMs
             },
             isActive: !0
           }
@@ -131,49 +131,49 @@ export const modules = {
         }
       },
       gravityBar: class {
-        constructor(ee, Qe, je) {
-          var le;
-          this.resolveRequest = Qe, this.tearDownNotification = je, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
-          const Me = ee;
+        constructor(tt, pt, ht) {
+          var Lt;
+          this.resolveRequest = pt, this.tearDownNotification = ht, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const Rt = tt;
           this.parameters = {
-            ...Me,
-            IM: ae.c.clamp(Me.IM, .05, 1)
-          }, this.progress = null !== (le = Me.BM) && void 0 !== le ? le : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+            ...Rt,
+            vR: At.d.clamp(Rt.vR, .05, 1)
+          }, this.progress = null !== (Lt = Rt.lR) && void 0 !== Lt ? Lt : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
-        handleMouseInput(ee) {
-          this.isMouseDown = ee
+        handleMouseInput(tt) {
+          this.isMouseDown = tt
         }
-        handleTick(ee) {
-          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(ee))
+        handleTick(tt) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(tt))
         }
         updateMover() {
           this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
-          const ee = Math.sign(this.moverTarget - this.moverPosition);
-          this.moverPosition += ee * this.parameters.HM * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+          const tt = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += tt * this.parameters.ZR * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
         }
         pickNewMoverTarget() {
           this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
         randomNumTicksUntilDirectionChange() {
-          const ee = ae.c.clamp(1 - .7 * this.parameters.sM, 0, 1.4);
-          return Math.floor(60 * ee + 40 * Math.random())
+          const tt = At.d.clamp(1 - .7 * this.parameters.yR, 0, 1.4);
+          return Math.floor(60 * tt + 40 * Math.random())
         }
         updateCatchZone() {
-          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.bM : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = ae.c.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
-          const ee = this.parameters.IM / 2,
-            Qe = ee,
-            je = 1 - ee;
-          this.catchZonePosition <= Qe ? (this.catchZonePosition = Qe, this.catchZoneVelocity = 0) : this.catchZonePosition >= je && (this.catchZonePosition = je, this.catchZoneVelocity = 0)
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.NR : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = At.d.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const tt = this.parameters.vR / 2,
+            pt = tt,
+            ht = 1 - tt;
+          this.catchZonePosition <= pt ? (this.catchZonePosition = pt, this.catchZoneVelocity = 0) : this.catchZonePosition >= ht && (this.catchZonePosition = ht, this.catchZoneVelocity = 0)
         }
         isMoverInCatchZone() {
-          const ee = this.parameters.IM / 2;
-          return this.moverPosition >= this.catchZonePosition - ee && this.moverPosition <= this.catchZonePosition + ee
+          const tt = this.parameters.vR / 2;
+          return this.moverPosition >= this.catchZonePosition - tt && this.moverPosition <= this.catchZonePosition + tt
         }
-        updateProgress(ee) {
-          this.isMoverInCatchZone() ? this.progress += this.parameters.dM * ee : this.progress -= this.parameters.kM * ee, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.TM && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        updateProgress(tt) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.wR * tt : this.progress -= this.parameters.xR * tt, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.dR && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
         }
-        complete(ee) {
-          this.isCompleted = !0, this.resolveRequest(ee)
+        complete(tt) {
+          this.isCompleted = !0, this.resolveRequest(tt)
         }
         getState() {
           return {
@@ -181,7 +181,7 @@ export const modules = {
             parameters: this.parameters,
             state: {
               catchZonePosition: this.catchZonePosition,
-              IM: this.parameters.IM,
+              vR: this.parameters.vR,
               moverPosition: this.moverPosition,
               progress: this.progress,
               isCatching: this.isMoverInCatchZone()
@@ -194,38 +194,38 @@ export const modules = {
         }
       },
       precisionBar: class {
-        constructor(ee, Qe, je) {
-          var le, Me, Re, ne, Ye;
-          this.resolveRequest = Qe, this.tearDownNotification = je, this.startTime = void 0, this.speed = void 0, this.XM = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
-          const re = ee;
+        constructor(tt, pt, ht) {
+          var Lt, Rt, bt, Ut, Gt;
+          this.resolveRequest = pt, this.tearDownNotification = ht, this.startTime = void 0, this.speed = void 0, this.VR = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const et = tt;
           this.parameters = {
-            ...re,
-            speed: null !== (le = re.speed) && void 0 !== le ? le : .5,
-            XM: ae.c.clamp(re.XM, .05, 1),
-            label: null !== (Me = re.label) && void 0 !== Me ? Me : [{
+            ...et,
+            speed: null !== (Lt = et.speed) && void 0 !== Lt ? Lt : .5,
+            VR: At.d.clamp(et.VR, .05, 1),
+            label: null !== (Rt = et.label) && void 0 !== Rt ? Rt : [{
               str: "Click when the marker is within the green zone."
             }],
-            icon: null !== (Re = re.icon) && void 0 !== Re ? Re : null,
-            scale: null !== (ne = re.scale) && void 0 !== ne ? ne : 1,
-            rotation: null !== (Ye = re.rotation) && void 0 !== Ye ? Ye : 0
-          }, this.speed = this.parameters.speed, this.XM = this.parameters.XM, this.startTime = Date.now()
+            icon: null !== (bt = et.icon) && void 0 !== bt ? bt : null,
+            scale: null !== (Ut = et.scale) && void 0 !== Ut ? Ut : 1,
+            rotation: null !== (Gt = et.rotation) && void 0 !== Gt ? Gt : 0
+          }, this.speed = this.parameters.speed, this.VR = this.parameters.VR, this.startTime = Date.now()
         }
-        handleMouseInput(ee) {
-          if (ee) {
+        handleMouseInput(tt) {
+          if (tt) {
             this.updateMarkerPosition();
-            const ee = Math.abs(this.markerPosition - .5) <= this.XM / 2;
-            this.complete(ee)
+            const tt = Math.abs(this.markerPosition - .5) <= this.VR / 2;
+            this.complete(tt)
           }
         }
         handleTick() {
           this.isCompleted || this.updateMarkerPosition()
         }
         updateMarkerPosition() {
-          const ee = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
-          this.markerPosition = ee <= .5 ? 2 * ee : 2 - 2 * ee
+          const tt = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = tt <= .5 ? 2 * tt : 2 - 2 * tt
         }
-        complete(ee) {
-          this.isCompleted = !0, this.resolveRequest(ee)
+        complete(tt) {
+          this.isCompleted = !0, this.resolveRequest(tt)
         }
         getState() {
           return this.updateMarkerPosition(), {
@@ -242,29 +242,29 @@ export const modules = {
         }
       },
       rhythmClick: class {
-        constructor(ee, Qe, je) {
-          this.resolveRequest = Qe, this.tearDownNotification = je, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = ee, this.shrinkStartTime = Date.now()
+        constructor(tt, pt, ht) {
+          this.resolveRequest = pt, this.tearDownNotification = ht, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = tt, this.shrinkStartTime = Date.now()
         }
-        handleMouseInput(ee) {
-          if (!ee || this.isCompleted) return;
-          const Qe = this.getOuterCircleProgress();
-          if (Qe <= this.parameters.uM && Qe >= -this.parameters.uM) {
-            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.EM) return void this.complete(!0)
+        handleMouseInput(tt) {
+          if (!tt || this.isCompleted) return;
+          const pt = this.getOuterCircleProgress();
+          if (pt <= this.parameters.ER && pt >= -this.parameters.ER) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.zR) return void this.complete(!0)
           } else this.handleMiss();
           this.shrinkStartTime = Date.now()
         }
         handleMiss() {
-          this.misses++, this.lastClickResult = !1, !(0, Re.F)(this.parameters.ZM) && this.misses > this.parameters.ZM ? this.complete(!1) : this.shrinkStartTime = Date.now()
+          this.misses++, this.lastClickResult = !1, !(0, bt.I)(this.parameters.JR) && this.misses > this.parameters.JR ? this.complete(!1) : this.shrinkStartTime = Date.now()
         }
         handleTick() {
           if (this.isCompleted) return;
-          this.getOuterCircleProgress() < -this.parameters.uM && this.handleMiss()
+          this.getOuterCircleProgress() < -this.parameters.ER && this.handleMiss()
         }
         getOuterCircleProgress() {
-          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.VM
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.aR
         }
-        complete(ee) {
-          this.isCompleted = !0, this.resolveRequest(ee)
+        complete(tt) {
+          this.isCompleted = !0, this.resolveRequest(tt)
         }
         getState() {
           return {
@@ -273,7 +273,7 @@ export const modules = {
             state: {
               outerCircleProgress: this.getOuterCircleProgress(),
               successes: this.successes,
-              EM: this.parameters.EM,
+              zR: this.parameters.zR,
               misses: this.misses,
               lastClickResult: this.lastClickResult
             },
@@ -286,61 +286,61 @@ export const modules = {
       }
     };
 
-    function me() {
-      (0, oe.i)(ne.B.Qte, Ne ? ne.B.Qte : 0), Ne ? Me.i.iK("qteStateUpdated", Ne.getState()) : Me.i.iK("qteStateUpdated", {
+    function qt() {
+      (0, kt.h)(Ut.w.Qte, Kt ? Ut.w.Qte : 0), Kt ? Rt.m.bm("qteStateUpdated", Kt.getState()) : Rt.m.bm("qteStateUpdated", {
         type: null,
         typeSpecificParameters: null,
         isActive: !1
       })
     }
-    class pe {
-      constructor(ee, Qe) {
-        this.resultPromise = ee, this.tearDownQTE = Qe
+    class ot {
+      constructor(tt, pt) {
+        this.resultPromise = tt, this.tearDownQTE = pt
       }
-      static create(ee, Qe, je) {
-        const le = Promise.race([ee, Qe]);
-        return new pe(le, je)
+      static create(tt, pt, ht) {
+        const Lt = Promise.race([tt, pt]);
+        return new ot(Lt, ht)
       }
       async getResult() {
         return await this.resultPromise
       }
     }
-    class ce {
-      static queueQTE(ee, Qe, je) {
-        let le, Me;
-        const ae = new Promise((ee => {
-            le = ee
+    class It {
+      static queueQTE(tt, pt, ht) {
+        let Lt, Rt;
+        const At = new Promise((tt => {
+            Lt = tt
           })),
-          Re = new Promise((ee => {
-            Me = () => {
-              ee("qteTornDown")
+          bt = new Promise((tt => {
+            Rt = () => {
+              tt("qteTornDown")
             }
           })),
-          ne = Promise.race([ae, Re]).then((() => {})),
-          Ye = new Ke(ee, Qe, je, Me, ne, le);
-        return fe.set(ee, Ye), we.enqueue(Ye), Ne || this.processNextQTE(), pe.create(ae, Re, Me)
+          Ut = Promise.race([At, bt]).then((() => {})),
+          Gt = new mt(tt, pt, ht, Rt, Ut, Lt);
+        return ft.set(tt, Gt), rt.enqueue(Gt), Kt || this.processNextQTE(), ot.create(At, bt, Rt)
       }
       static async processNextQTE() {
-        if (Ne || we.LK()) return void(we.LK() && Ne && (Ne = null, me()));
-        const ee = await we.dequeue();
-        if (!fe.has(ee.id)) return void await this.processNextQTE();
-        fe.delete(ee.id);
-        const Qe = new Ae(ee.id, ee.type, ee.parameters, ee.resolveRequest, ee.onDonePromise, ee.tearDownNotification);
-        Ne = Qe, me();
+        if (Kt || rt.Cm()) return void(rt.Cm() && Kt && (Kt = null, qt()));
+        const tt = await rt.dequeue();
+        if (!ft.has(tt.id)) return void await this.processNextQTE();
+        ft.delete(tt.id);
+        const pt = new Ot(tt.id, tt.type, tt.parameters, tt.resolveRequest, tt.onDonePromise, tt.tearDownNotification);
+        Kt = pt, qt();
         try {
-          await Qe.waitUntilDone()
-        } catch (je) {
-          console.error("Error while waiting for QTE to resolve:", je.stack)
+          await pt.waitUntilDone()
+        } catch (ht) {
+          console.error("Error while waiting for QTE to resolve:", ht.stack)
         }
-        Ne === Qe && (Ne.cleanup(), Ne = null, me()), await this.processNextQTE()
+        Kt === pt && (Kt.cleanup(), Kt = null, qt()), await this.processNextQTE()
       }
-      static cancelQTE(ee) {
-        if (Ne && Ne.id === ee) return Ne.tearDown(), Ne = null, me(), void this.processNextQTE();
-        const Qe = fe.get(ee);
-        Qe && (fe.delete(ee), Qe.tearDownNotification())
+      static cancelQTE(tt) {
+        if (Kt && Kt.id === tt) return Kt.tearDown(), Kt = null, qt(), void this.processNextQTE();
+        const pt = ft.get(tt);
+        pt && (ft.delete(tt), pt.tearDownNotification())
       }
       static getCurrentState() {
-        return Ne ? Ne.getState() : {
+        return Kt ? Kt.getState() : {
           type: null,
           parameters: null,
           state: null,
@@ -348,209 +348,209 @@ export const modules = {
         }
       }
       static reset() {
-        Ne && (Ne.tearDown(), Ne = null), fe.forEach(((ee, Qe) => {
-          this.cancelQTE(Qe)
-        })), we.emptyQueue(), fe.clear(), me()
+        Kt && (Kt.tearDown(), Kt = null), ft.forEach(((tt, pt) => {
+          this.cancelQTE(pt)
+        })), rt.emptyQueue(), ft.clear(), qt()
       }
     }
   },
-  6823: (ee, Qe, je) => {
-    je.d(Qe, {
-      B: () => ge,
-      E: () => te,
-      G: () => Be,
-      J: () => me,
-      N: () => Re,
-      Q: () => ne,
-      T: () => Fe,
-      d: () => Ge,
-      h: () => ce,
-      l: () => Le,
-      p: () => ze,
-      q: () => Pe,
-      t: () => Se,
-      v: () => pe,
-      x: () => ve
+  7131: (tt, pt, ht) => {
+    ht.d(pt, {
+      B: () => jt,
+      D: () => lt,
+      F: () => qt,
+      I: () => bt,
+      K: () => Ut,
+      L: () => Mt,
+      c: () => Dt,
+      g: () => It,
+      i: () => st,
+      l: () => Xt,
+      o: () => it,
+      q: () => Yt,
+      u: () => ot,
+      v: () => Qt,
+      y: () => Ct
     });
-    var le = je(6827);
-    const Me = {
+    var Lt = ht(7136);
+    const Rt = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let ae = Me;
+    let At = Rt;
 
-    function Re(ee) {
-      ae = null !== ee && void 0 !== ee ? ee : Me
+    function bt(tt) {
+      At = null !== tt && void 0 !== tt ? tt : Rt
     }
 
-    function ne() {
-      return ae
+    function Ut() {
+      return At
     }
-    const Ye = new Set,
-      re = new Set;
-    let oe = -1;
-    const Ke = new Set,
-      ie = new Set;
-    let Ae = 0,
-      we = 0;
-    const fe = new Set,
-      Ne = new Set;
+    const Gt = new Set,
+      et = new Set;
+    let kt = -1;
+    const mt = new Set,
+      Tt = new Set;
+    let Ot = 0,
+      rt = 0;
+    const ft = new Set,
+      Kt = new Set;
 
-    function Pe(ee) {
-      return Ye.add(ee), () => {
-        Ye.delete(ee)
+    function it(tt) {
+      return Gt.add(tt), () => {
+        Gt.delete(tt)
       }
     }
 
-    function me(ee, Qe) {
-      for (const le of Ye) try {
-        le(ee)
-      } catch (je) {
-        Qe(je)
+    function qt(tt, pt) {
+      for (const Lt of Gt) try {
+        Lt(tt)
+      } catch (ht) {
+        pt(ht)
       }
     }
 
-    function pe(ee) {
-      return re.add(ee), () => {
-        re.delete(ee)
+    function ot(tt) {
+      return et.add(tt), () => {
+        et.delete(tt)
       }
     }
 
-    function ce(ee, Qe) {
-      const je = oe < 0 ? 0 : ee - oe;
-      oe = ee;
-      for (const Me of re) try {
-        Me(je)
-      } catch (le) {
-        Qe(le)
+    function It(tt, pt) {
+      const ht = kt < 0 ? 0 : tt - kt;
+      kt = tt;
+      for (const Rt of et) try {
+        Rt(ht)
+      } catch (Lt) {
+        pt(Lt)
       }
     }
 
-    function ve(ee) {
-      return Ke.add(ee), () => {
-        Ke.delete(ee)
+    function Qt(tt) {
+      return mt.add(tt), () => {
+        mt.delete(tt)
       }
     }
 
-    function Se(ee) {
-      return ie.add(ee), () => {
-        ie.delete(ee)
+    function Yt(tt) {
+      return Tt.add(tt), () => {
+        Tt.delete(tt)
       }
     }
-    let he = 0;
+    let Bt = 0;
 
-    function Ge(ee) {
-      he += ee
+    function Dt(tt) {
+      Bt += tt
     }
 
-    function Fe() {
-      const ee = he;
-      return he = 0, ee
+    function Mt() {
+      const tt = Bt;
+      return Bt = 0, tt
     }
 
-    function ge(ee) {
-      return fe.add(ee), () => {
-        fe.delete(ee)
-      }
-    }
-
-    function te(ee) {
-      return Ne.add(ee), () => {
-        Ne.delete(ee)
+    function Ct(tt) {
+      return ft.add(tt), () => {
+        ft.delete(tt)
       }
     }
 
-    function Be() {
-      Ae = 0, we = 0, oe = -1
+    function jt(tt) {
+      return Kt.add(tt), () => {
+        Kt.delete(tt)
+      }
     }
 
-    function ze(ee, Qe) {
-      if ("paced" === ee) return we += Qe, null;
-      if ("drawn" !== ee && "skipped" !== ee) return null;
-      const je = Qe + we;
-      return we = 0, je
+    function lt() {
+      Ot = 0, rt = 0, kt = -1
     }
 
-    function Le(ee, Qe, je, Me) {
-      const ae = (0, le.h)(Qe),
-        Re = ee > 0 ? performance.now() : 0;
-      for (let le = 0; le < ee; le++)
-        for (const ee of fe) try {
-          ee()
-        } catch (ne) {
-          Me(ne)
+    function Xt(tt, pt) {
+      if ("paced" === tt) return rt += pt, null;
+      if ("drawn" !== tt && "skipped" !== tt) return null;
+      const ht = pt + rt;
+      return rt = 0, ht
+    }
+
+    function st(tt, pt, ht, Rt) {
+      const At = (0, Lt.f)(pt),
+        bt = tt > 0 ? performance.now() : 0;
+      for (let Lt = 0; Lt < tt; Lt++)
+        for (const tt of ft) try {
+          tt()
+        } catch (Ut) {
+          Rt(Ut)
         }
-      if (ee > 0 && Ge(performance.now() - Re), null !== je) {
-        for (const ee of Ke) try {
-          ee(je)
-        } catch (ne) {
-          Me(ne)
+      if (tt > 0 && Dt(performance.now() - bt), null !== ht) {
+        for (const tt of mt) try {
+          tt(ht)
+        } catch (Ut) {
+          Rt(Ut)
         }
-        Ae += je
+        Ot += ht
       }
-      if ("drawn" === Qe) {
-        const ee = Ae;
-        Ae = 0;
-        for (const Qe of ie) try {
-          Qe(ee)
-        } catch (ne) {
-          Me(ne)
+      if ("drawn" === pt) {
+        const tt = Ot;
+        Ot = 0;
+        for (const pt of Tt) try {
+          pt(tt)
+        } catch (Ut) {
+          Rt(Ut)
         }
       }
-      for (const le of Ne) try {
-        le(ee, ae)
-      } catch (ne) {
-        Me(ne)
+      for (const Lt of Kt) try {
+        Lt(tt, At)
+      } catch (Ut) {
+        Rt(Ut)
       }
     }
   },
-  6842: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => Ye,
-      g: () => ae,
-      i: () => ne
+  7150: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Gt,
+      d: () => At,
+      f: () => Ut
     });
-    var le = je(3845),
-      Me = je(6849);
+    var Lt = ht(3914),
+      Rt = ht(7153);
 
-    function ae(ee) {
+    function At(tt) {
       let {
-        action: Qe,
-        flags: je
-      } = ee;
-      return "mid-fire" === Qe && 0 !== (je & le.c.AltLeftClick)
+        action: pt,
+        flags: ht
+      } = tt;
+      return "mid-fire" === pt && 0 !== (ht & Lt.c.AltLeftClick)
     }
-    const Re = new Set;
+    const bt = new Set;
 
-    function ne(ee) {
-      return Re.add(ee), () => {
-        Re.delete(ee)
+    function Ut(tt) {
+      return bt.add(tt), () => {
+        bt.delete(tt)
       }
     }
 
-    function Ye(ee) {
-      const Qe = Me.b[255 & ee];
-      if (void 0 === Qe) return;
-      const je = ee >>> 8 & 255,
-        ae = {
-          action: Qe,
-          down: 0 !== (je & le.c.Down),
-          flags: je,
-          press: ee >>> 16
+    function Gt(tt) {
+      const pt = Rt.b[255 & tt];
+      if (void 0 === pt) return;
+      const ht = tt >>> 8 & 255,
+        At = {
+          action: pt,
+          down: 0 !== (ht & Lt.c.Down),
+          flags: ht,
+          press: tt >>> 16
         };
-      for (const le of Re) le(ae)
+      for (const Lt of bt) Lt(At)
     }
   },
-  6849: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Me,
-      c: () => ae,
-      g: () => Re,
-      i: () => le,
-      l: () => ne
+  7153: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Rt,
+      c: () => At,
+      d: () => bt,
+      f: () => Lt,
+      g: () => Ut
     });
-    const le = {
+    const Lt = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -748,8 +748,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      Me = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      ae = {
+      Rt = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      At = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -812,7 +812,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      Re = {
+      bt = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -820,56 +820,56 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      ne = [16]
+      Ut = [16]
   },
-  6856: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ne,
-      g: () => Re,
-      i: () => re
+  7160: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Ut,
+      f: () => bt,
+      h: () => et
     });
-    var le = je(3845),
-      Me = je(3852);
-    const ae = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+    var Lt = ht(3914),
+      Rt = ht(3918);
+    const At = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function Re(ee) {
-      return ee instanceof HTMLElement && (!!(ee.isContentEditable || ee instanceof HTMLTextAreaElement || ee instanceof HTMLSelectElement) || ee instanceof HTMLInputElement && !ae.has(ee.type))
+    function bt(tt) {
+      return tt instanceof HTMLElement && (!!(tt.isContentEditable || tt instanceof HTMLTextAreaElement || tt instanceof HTMLSelectElement) || tt instanceof HTMLInputElement && !At.has(tt.type))
     }
 
-    function ne(ee) {
-      let Qe = null;
-      const je = je => {
-          const Me = Re(je);
-          Me !== Qe && (Qe = Me, ee(le.h.UiCapture, le.B.Keyboard, 0, 0, Me ? le.B.Keyboard : 0))
+    function Ut(tt) {
+      let pt = null;
+      const ht = ht => {
+          const Rt = bt(ht);
+          Rt !== pt && (pt = Rt, tt(Lt.f.UiCapture, Lt.w.Keyboard, 0, 0, Rt ? Lt.w.Keyboard : 0))
         },
-        Me = ee => {
-          je(ee.target)
+        Rt = tt => {
+          ht(tt.target)
         },
-        ae = ee => {
-          je(ee.relatedTarget)
+        At = tt => {
+          ht(tt.relatedTarget)
         },
-        ne = () => {
-          je(document.activeElement)
+        Ut = () => {
+          ht(document.activeElement)
         },
-        Ye = {
+        Gt = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", Me, Ye), document.addEventListener("focusout", ae, Ye), document.addEventListener("keydown", ne, Ye), je(document.activeElement), () => {
-        document.removeEventListener("focusin", Me, Ye), document.removeEventListener("focusout", ae, Ye), document.removeEventListener("keydown", ne, Ye)
+      return document.addEventListener("focusin", Rt, Gt), document.addEventListener("focusout", At, Gt), document.addEventListener("keydown", Ut, Gt), ht(document.activeElement), () => {
+        document.removeEventListener("focusin", Rt, Gt), document.removeEventListener("focusout", At, Gt), document.removeEventListener("keydown", Ut, Gt)
       }
     }
-    const Ye = new Map;
+    const Gt = new Map;
 
-    function re(ee, Qe) {
-      var je;
-      let le = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      Ye.set(le, (null !== (je = Ye.get(le)) && void 0 !== je ? je : 0) & ~ee | Qe & ee);
-      let ae = 0;
-      for (const Me of Ye.values()) ae |= Me;
-      return (0, Me.E)(ee, ae & ee)
+    function et(tt, pt) {
+      var ht;
+      let Lt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      Gt.set(Lt, (null !== (ht = Gt.get(Lt)) && void 0 !== ht ? ht : 0) & ~tt | pt & tt);
+      let At = 0;
+      for (const Rt of Gt.values()) At |= Rt;
+      return (0, Rt.x)(tt, At & tt)
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

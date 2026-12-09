@@ -1,74 +1,74 @@
 export const id = 194;
 export const ids = [194];
 export const modules = {
-  43091: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ae,
-      e: () => Re
+  43409: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At,
+      c: () => bt
     });
-    var le = je(28);
-    let Me = !1;
+    var Lt = ht(26);
+    let Rt = !1;
 
-    function ae() {
-      return Me
+    function At() {
+      return Rt
     }
 
-    function Re(ee) {
-      Me !== ee && (Me = ee, le.i.iK("replayViewer|videoExportChanged"))
+    function bt(tt) {
+      Rt !== tt && (Rt = tt, Lt.m.bm("replayViewer|videoExportChanged"))
     }
   },
-  39947: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => oe,
-      f: () => ne,
-      i: () => re,
-      j: () => Ye,
-      k: () => pe
+  40282: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => kt,
+      g: () => Ut,
+      k: () => et,
+      l: () => Gt,
+      n: () => ot
     });
-    var le = je(742),
-      Me = je(2132),
-      ae = je(6839);
-    class Re {
-      constructor(ee, Qe) {
-        this.width = ee, this.capacity = Qe, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(ee * Qe)
+    var Lt = ht(732),
+      Rt = ht(2187),
+      At = ht(7145);
+    class bt {
+      constructor(tt, pt) {
+        this.width = tt, this.capacity = pt, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(tt * pt)
       }
-      push(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const je = this.data,
-          le = this.next * this.width;
-        for (let Me = 0; Me < this.width; Me++) je[le + Me] = ee[Qe + Me];
+      push(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const ht = this.data,
+          Lt = this.next * this.width;
+        for (let Rt = 0; Rt < this.width; Rt++) ht[Lt + Rt] = tt[pt + Rt];
         this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
       }
       rows() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const je = [],
-          le = (this.next - this.size + this.capacity) % this.capacity;
-        for (let Me = 0; Me < this.size; Me++) {
-          const ae = (le + Me) % this.capacity * this.width;
-          this.data[ae + ee] >= Qe && je.push(Array.from(this.data.subarray(ae, ae + this.width)))
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const ht = [],
+          Lt = (this.next - this.size + this.capacity) % this.capacity;
+        for (let Rt = 0; Rt < this.size; Rt++) {
+          const At = (Lt + Rt) % this.capacity * this.width;
+          this.data[At + tt] >= pt && ht.push(Array.from(this.data.subarray(At, At + this.width)))
         }
-        return je
+        return ht
       }
       lines() {
-        return this.rows().map((ee => ee.join(",")))
+        return this.rows().map((tt => tt.join(",")))
       }
     }
-    const ne = 16,
-      Ye = {
+    const Ut = 16,
+      Gt = {
         idle: 0,
-        fK: 1,
-        BX: 2,
-        vx: 3,
-        UN: 4
+        km: 1,
+        uE: 2,
+        bS: 3,
+        WK: 4
       },
-      re = {
+      et = {
         none: 0,
         skipped: 1,
         paced: 2,
         drawn: 3
       },
-      oe = {
+      kt = {
         lockGained: 1,
         lockLost: 2,
         lockError: 3,
@@ -82,91 +82,91 @@ export const modules = {
         stepsLost: 11,
         cameraSetsLost: 12
       },
-      Ke = 12e3,
-      ie = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
-      Ae = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      we = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      fe = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      Ne = ["nowMs", "change", "count"];
+      mt = 12e3,
+      Tt = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      Ot = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      rt = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      ft = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      Kt = ["nowMs", "change", "count"];
 
-    function Pe(ee) {
-      return "js" === ee ? oe.jsClient : oe.wasmClient
+    function it(tt) {
+      return "js" === tt ? kt.jsClient : kt.wasmClient
     }
-    class me {
+    class qt {
       constructor() {
-        this.steps = new Re(ne, Ke), this.events = new Re(Ae.length, Ke), this.frames = new Re(we.length, Ke), this.cameraSets = new Re(ae.e, 256), this.changes = new Re(Ne.length, 256)
+        this.steps = new bt(Ut, mt), this.events = new bt(Ot.length, mt), this.frames = new bt(rt.length, mt), this.cameraSets = new bt(At.e, 256), this.changes = new bt(Kt.length, 256)
       }
     }
-    const pe = new class {
+    const ot = new class {
       constructor() {
-        this.rings = null, this.sample = new Float64Array(Ae.length), this.startedClient = null, this.startedAtMs = 0
+        this.rings = null, this.sample = new Float64Array(Ot.length), this.startedClient = null, this.startedAtMs = 0
       }
       get client() {
         return this.startedClient
       }
-      start(ee, Qe) {
-        this.startedClient = ee, this.startedAtMs = performance.now(), null !== this.rings ? this.change(Pe(ee)) : Qe && this.allocate()
+      start(tt, pt) {
+        this.startedClient = tt, this.startedAtMs = performance.now(), null !== this.rings ? this.change(it(tt)) : pt && this.allocate()
       }
       lockGained() {
-        this.allocate(), this.change(oe.lockGained)
+        this.allocate(), this.change(kt.lockGained)
       }
       allocate() {
-        null === this.rings && (this.rings = new me, null !== this.startedClient && this.changeAt(this.startedAtMs, Pe(this.startedClient), 1))
+        null === this.rings && (this.rings = new qt, null !== this.startedClient && this.changeAt(this.startedAtMs, it(this.startedClient), 1))
       }
-      step(ee, Qe) {
-        var je;
-        ee[Qe + 6] !== Ye.UN && (null === (je = this.rings) || void 0 === je || je.steps.push(ee, Qe))
+      step(tt, pt) {
+        var ht;
+        tt[pt + 6] !== Gt.WK && (null === (ht = this.rings) || void 0 === ht || ht.steps.push(tt, pt))
       }
-      cameraSet(ee, Qe) {
-        var je;
-        null === (je = this.rings) || void 0 === je || je.cameraSets.push(ee, Qe)
+      cameraSet(tt, pt) {
+        var ht;
+        null === (ht = this.rings) || void 0 === ht || ht.cameraSets.push(tt, pt)
       }
-      mouseMove(ee, Qe) {
-        const je = this.rings;
-        if (null === je) return;
-        const le = this.sample;
-        le[0] = ee.timeStamp, le[1] = performance.now(), le[2] = ee.movementX, le[3] = ee.movementY, le[4] = Qe ? 1 : 0, je.events.push(le)
+      mouseMove(tt, pt) {
+        const ht = this.rings;
+        if (null === ht) return;
+        const Lt = this.sample;
+        Lt[0] = tt.timeStamp, Lt[1] = performance.now(), Lt[2] = tt.movementX, Lt[3] = tt.movementY, Lt[4] = pt ? 1 : 0, ht.events.push(Lt)
       }
-      frame(ee, Qe, je, le) {
-        const Me = this.rings;
-        if (null === Me || le === re.none) return;
-        const ae = this.sample;
-        ae[0] = performance.now(), ae[1] = ee, ae[2] = Qe, ae[3] = je, ae[4] = le, Me.frames.push(ae)
+      frame(tt, pt, ht, Lt) {
+        const Rt = this.rings;
+        if (null === Rt || Lt === et.none) return;
+        const At = this.sample;
+        At[0] = performance.now(), At[1] = tt, At[2] = pt, At[3] = ht, At[4] = Lt, Rt.frames.push(At)
       }
-      change(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), ee, Qe)
+      change(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), tt, pt)
       }
-      changeAt(ee, Qe, je) {
-        const le = this.rings;
-        if (null === le) return;
-        const Me = this.sample;
-        Me[0] = ee, Me[1] = Qe, Me[2] = je, le.changes.push(Me)
+      changeAt(tt, pt, ht) {
+        const Lt = this.rings;
+        if (null === Lt) return;
+        const Rt = this.sample;
+        Rt[0] = tt, Rt[1] = pt, Rt[2] = ht, Lt.changes.push(Rt)
       }
       dumpText() {
-        var ee, Qe;
-        const je = this.rings;
-        return [`look records (${this.startedClient}): ${ie.join(",")}`, ...null !== (ee = null === je || void 0 === je ? void 0 : je.steps.lines()) && void 0 !== ee ? ee : [], `mousemove events: ${Ae.join(",")}`, ...null !== (Qe = null === je || void 0 === je ? void 0 : je.events.lines()) && void 0 !== Qe ? Qe : []].join("\n")
+        var tt, pt;
+        const ht = this.rings;
+        return [`look records (${this.startedClient}): ${Tt.join(",")}`, ...null !== (tt = null === ht || void 0 === ht ? void 0 : ht.steps.lines()) && void 0 !== tt ? tt : [], `mousemove events: ${Ot.join(",")}`, ...null !== (pt = null === ht || void 0 === ht ? void 0 : ht.events.lines()) && void 0 !== pt ? pt : []].join("\n")
       }
-      toJson(ee, Qe) {
-        var je;
-        const Me = ee - 6e4,
-          ae = this.rings,
-          Re = function(ee, Qe) {
-            var je;
-            let le = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const ae = null !== (je = null === ee || void 0 === ee ? void 0 : ee.rows(le, Me)) && void 0 !== je ? je : [];
+      toJson(tt, pt) {
+        var ht;
+        const Rt = tt - 6e4,
+          At = this.rings,
+          bt = function(tt, pt) {
+            var ht;
+            let Lt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const At = null !== (ht = null === tt || void 0 === tt ? void 0 : tt.rows(Lt, Rt)) && void 0 !== ht ? ht : [];
             return {
-              columns: Qe,
-              fromMs: 0 === ae.length ? null : ae[0][le],
-              rows: ae
+              columns: pt,
+              fromMs: 0 === At.length ? null : At[0][Lt],
+              rows: At
             }
           };
         return {
-          version: le.b,
-          client: null !== (je = this.startedClient) && void 0 !== je ? je : "not started",
+          version: Lt.b,
+          client: null !== (ht = this.startedClient) && void 0 !== ht ? ht : "not started",
           savedAt: (new Date).toISOString(),
-          savedAtMs: ee,
+          savedAtMs: tt,
           keptMs: 6e4,
           page: window.location.href,
           userAgent: navigator.userAgent,
@@ -175,66 +175,66 @@ export const modules = {
             width: window.screen.width,
             height: window.screen.height
           },
-          mP: null !== document.pointerLockElement,
+          oi: null !== document.pointerLockElement,
           visibility: document.visibilityState,
-          ...Qe,
-          outcomes: Ye,
-          frameKinds: re,
-          changes: oe,
-          lookSteps: Re(null === ae || void 0 === ae ? void 0 : ae.steps, ie),
-          mouseMoves: Re(null === ae || void 0 === ae ? void 0 : ae.events, Ae, 1),
-          frames: Re(null === ae || void 0 === ae ? void 0 : ae.frames, we),
-          cameraSets: Re(null === ae || void 0 === ae ? void 0 : ae.cameraSets, fe),
-          pageChanges: Re(null === ae || void 0 === ae ? void 0 : ae.changes, Ne)
+          ...pt,
+          outcomes: Gt,
+          frameKinds: et,
+          changes: kt,
+          lookSteps: bt(null === At || void 0 === At ? void 0 : At.steps, Tt),
+          mouseMoves: bt(null === At || void 0 === At ? void 0 : At.events, Ot, 1),
+          frames: bt(null === At || void 0 === At ? void 0 : At.frames, rt),
+          cameraSets: bt(null === At || void 0 === At ? void 0 : At.cameraSets, ft),
+          pageChanges: bt(null === At || void 0 === At ? void 0 : At.changes, Kt)
         }
       }
-      save(ee) {
-        const Qe = JSON.stringify(this.toJson(performance.now(), ee));
-        (0, Me.c)(new Blob([Qe], {
+      save(tt) {
+        const pt = JSON.stringify(this.toJson(performance.now(), tt));
+        (0, Rt.b)(new Blob([pt], {
           type: "application/json"
         }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
   },
-  39940: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      LOOK_DEBUG_HEADER: () => oe,
-      endLookDebugTake: () => Pe,
-      noteLookDroppedCopy: () => me,
-      saveLookCapture: () => pe,
-      startLookDebug: () => Ne
+  40273: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      LOOK_DEBUG_HEADER: () => kt,
+      endLookDebugTake: () => it,
+      noteLookDroppedCopy: () => qt,
+      saveLookCapture: () => ot,
+      startLookDebug: () => Kt
     });
-    var le = je(6839),
-      Me = je(4462),
-      ae = je(2311);
-    const Re = new Map(Object.entries(le.j).map((ee => {
-      let [Qe, je] = ee;
-      return [je, Qe]
+    var Lt = ht(7145),
+      Rt = ht(2792),
+      At = ht(2345);
+    const bt = new Map(Object.entries(Lt.k).map((tt => {
+      let [pt, ht] = tt;
+      return [ht, pt]
     })));
 
-    function ne(ee) {
-      return (0, ae.E)(ee).toFixed(1)
+    function Ut(tt) {
+      return (0, At.u)(tt).toFixed(1)
     }
 
-    function Ye(ee, Qe) {
-      return `camera set by ${Re.get(ee[Qe+1])}: heading ${`${ne(ee[Qe+2])} -> ${ne(ee[Qe+4])}`} deg, pitch ${`${ne(ee[Qe+3])} -> ${ne(ee[Qe+5])}`} deg, at ${ee[Qe].toFixed(1)} ms`
+    function Gt(tt, pt) {
+      return `camera set by ${bt.get(tt[pt+1])}: heading ${`${Ut(tt[pt+2])} -> ${Ut(tt[pt+4])}`} deg, pitch ${`${Ut(tt[pt+3])} -> ${Ut(tt[pt+5])}`} deg, at ${tt[pt].toFixed(1)} ms`
     }
-    var re = je(39947);
-    const oe = 2;
+    var et = ht(40282);
+    const kt = 2;
 
-    function Ke(ee) {
-      return Number.isFinite(ee) ? String(Math.round(10 * ee) / 10) : String(ee)
+    function mt(tt) {
+      return Number.isFinite(tt) ? String(Math.round(10 * tt) / 10) : String(tt)
     }
 
-    function ie(ee) {
-      return Number.isFinite(ee) ? ee.toFixed(1) : String(ee)
+    function Tt(tt) {
+      return Number.isFinite(tt) ? tt.toFixed(1) : String(tt)
     }
-    class Ae {
+    class Ot {
       constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.BX = 0, this.pastLimit = 0, this.lockSkips = 0, this.UN = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+        this.frames = 0, this.looked = 0, this.idle = 0, this.uE = 0, this.pastLimit = 0, this.lockSkips = 0, this.WK = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
       }
       moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.BX > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.uE > 0 || this.dropped > 0 || this.cameraSets > 0
       }
       unlooked() {
         return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
@@ -243,190 +243,190 @@ export const modules = {
         return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
       }
       hasEvent() {
-        return this.BX > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.uE > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
       }
     }
-    class we {
+    class rt {
       constructor() {
-        var ee = this;
-        this.topicOn = (0, Me.v)("look"), this.remote = (0, Me.z)(), this.tally = new Ae, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(Qe) {
-          let je = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (re.k.step(Qe, je), !ee.topicOn) return;
-          const le = Qe[je],
-            Me = Qe[je + 1],
-            ae = Qe[je + 2],
-            Re = Qe[je + 3],
-            ne = Qe[je + 4],
-            Ye = Qe[je + 5],
-            oe = Qe[je + 6],
-            Ae = Qe[je + 7],
-            we = Qe[je + 8],
-            fe = Qe[je + 9],
-            Ne = ee.tally;
-          switch (Ne.frames++, Ne.menuFrames += Qe[je + 10], Ne.frozenFrames += Qe[je + 11], Ne.locklessFrames += Qe[je + 12], Ne.unpointedDrops += Qe[je + 13], Ne.menuDrops += Qe[je + 14], Ne.frozenDrops += Qe[je + 15], oe) {
-            case re.j.idle:
-              return void Ne.idle++;
-            case re.j.UN:
-              return void Ne.UN++;
-            case re.j.vx:
-              return Ne.lockSkips++, void(0 === ae && 0 === Re || ee.outlier(`lock skip dropped raw (${Ke(ae)}, ${Ke(Re)}) at ${ie(le)} ms`))
+        var tt = this;
+        this.topicOn = (0, Rt.m)("look"), this.remote = (0, Rt.q)(), this.tally = new Ot, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(pt) {
+          let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (et.n.step(pt, ht), !tt.topicOn) return;
+          const Lt = pt[ht],
+            Rt = pt[ht + 1],
+            At = pt[ht + 2],
+            bt = pt[ht + 3],
+            Ut = pt[ht + 4],
+            Gt = pt[ht + 5],
+            kt = pt[ht + 6],
+            Ot = pt[ht + 7],
+            rt = pt[ht + 8],
+            ft = pt[ht + 9],
+            Kt = tt.tally;
+          switch (Kt.frames++, Kt.menuFrames += pt[ht + 10], Kt.frozenFrames += pt[ht + 11], Kt.locklessFrames += pt[ht + 12], Kt.unpointedDrops += pt[ht + 13], Kt.menuDrops += pt[ht + 14], Kt.frozenDrops += pt[ht + 15], kt) {
+            case et.l.idle:
+              return void Kt.idle++;
+            case et.l.WK:
+              return void Kt.WK++;
+            case et.l.bS:
+              return Kt.lockSkips++, void(0 === At && 0 === bt || tt.outlier(`lock skip dropped raw (${mt(At)}, ${mt(bt)}) at ${Tt(Lt)} ms`))
           }
-          Ne.looked++, Number.isFinite(Me) && (Ne.dtMin = Math.min(Ne.dtMin, Me), Ne.dtMax = Math.max(Ne.dtMax, Me), Ne.dtSum += Me, Me > 0 && (Ne.peakRate = Math.max(Ne.peakRate, Math.hypot(ne, Ye) / Me))), Ne.raw[0] += ae, Ne.raw[1] += Re, 0 === ae && 0 === Re || Ne.rawFrames++, Ne.turned[0] += ne, Ne.turned[1] += Ye;
-          const Pe = Math.abs(ae) > fe || Math.abs(Re) > fe,
-            me = `raw (${Ke(ae)}, ${Ke(Re)}) over ${ie(Me)} ms, limit ${Ke(fe)}, filter v (${Ae.toFixed(3)}, ${we.toFixed(3)}) px/ms, at ${ie(le)} ms`;
-          oe === re.j.BX ? (Ne.BX++, ee.outlier(`spike put right: ${me} -> turned (${Ke(ne)}, ${Ke(Ye)})`)) : Pe ? (Ne.pastLimit++, ee.outlier(`kept past limit: ${me}`)) : Me > 50 && (Ne.longFrames++, ee.remote || ee.outlier(`long frame: ${me}, turned in full`))
-        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = ee => {
-          this.pointerType = ee.pointerType, this.pointerMoved = "pointermove" === ee.type
-        }, this.onMouseMove = ee => {
-          var Qe;
-          const je = null !== document.pointerLockElement;
-          if (re.k.mouseMove(ee, je), !this.topicOn) return;
-          const le = this.tally,
+          Kt.looked++, Number.isFinite(Rt) && (Kt.dtMin = Math.min(Kt.dtMin, Rt), Kt.dtMax = Math.max(Kt.dtMax, Rt), Kt.dtSum += Rt, Rt > 0 && (Kt.peakRate = Math.max(Kt.peakRate, Math.hypot(Ut, Gt) / Rt))), Kt.raw[0] += At, Kt.raw[1] += bt, 0 === At && 0 === bt || Kt.rawFrames++, Kt.turned[0] += Ut, Kt.turned[1] += Gt;
+          const it = Math.abs(At) > ft || Math.abs(bt) > ft,
+            qt = `raw (${mt(At)}, ${mt(bt)}) over ${Tt(Rt)} ms, limit ${mt(ft)}, filter v (${Ot.toFixed(3)}, ${rt.toFixed(3)}) px/ms, at ${Tt(Lt)} ms`;
+          kt === et.l.uE ? (Kt.uE++, tt.outlier(`spike put right: ${qt} -> turned (${mt(Ut)}, ${mt(Gt)})`)) : it ? (Kt.pastLimit++, tt.outlier(`kept past limit: ${qt}`)) : Rt > 50 && (Kt.longFrames++, tt.remote || tt.outlier(`long frame: ${qt}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = tt => {
+          this.pointerType = tt.pointerType, this.pointerMoved = "pointermove" === tt.type
+        }, this.onMouseMove = tt => {
+          var pt;
+          const ht = null !== document.pointerLockElement;
+          if (et.n.mouseMove(tt, ht), !this.topicOn) return;
+          const Lt = this.tally,
             {
-              movementX: Me,
-              movementY: ae
-            } = ee;
-          le.events++, le.pointers.set(this.pointerType, (null !== (Qe = le.pointers.get(this.pointerType)) && void 0 !== Qe ? Qe : 0) + 1);
-          const Re = Math.max(Math.abs(Me), Math.abs(ae));
-          le.eventMax = Math.max(le.eventMax, Re), Re > 0 && ("touch" !== this.pointerType || this.pointerMoved) && le.pointerMoves++, Re >= 200 && (le.bigEvents++, this.eventOutlier(`big mousemove (${Me}, ${ae}) at ${ie(ee.timeStamp)} ms, lock ${je?"held":"free"}`))
+              movementX: Rt,
+              movementY: At
+            } = tt;
+          Lt.events++, Lt.pointers.set(this.pointerType, (null !== (pt = Lt.pointers.get(this.pointerType)) && void 0 !== pt ? pt : 0) + 1);
+          const bt = Math.max(Math.abs(Rt), Math.abs(At));
+          Lt.eventMax = Math.max(Lt.eventMax, bt), bt > 0 && ("touch" !== this.pointerType || this.pointerMoved) && Lt.pointerMoves++, bt >= 200 && (Lt.bigEvents++, this.eventOutlier(`big mousemove (${Rt}, ${At}) at ${Tt(tt.timeStamp)} ms, lock ${ht?"held":"free"}`))
         }, this.onLockChange = () => {
-          const ee = document.pointerLockElement;
-          ee ? re.k.lockGained() : re.k.change(re.e.lockLost), this.topicOn && (0, Me.p)("look", `pointer lock ${ee?`gained (${ee.tagName.toLowerCase()})`:"lost"} at ${ie(performance.now())} ms`)
+          const tt = document.pointerLockElement;
+          tt ? et.n.lockGained() : et.n.change(et.d.lockLost), this.topicOn && (0, Rt.j)("look", `pointer lock ${tt?`gained (${tt.tagName.toLowerCase()})`:"lost"} at ${Tt(performance.now())} ms`)
         }, this.onLockError = () => {
-          re.k.change(re.e.lockError), this.topicOn && (0, Me.p)("look", `pointer lock request failed at ${ie(performance.now())} ms`)
+          et.n.change(et.d.lockError), this.topicOn && (0, Rt.j)("look", `pointer lock request failed at ${Tt(performance.now())} ms`)
         }, this.onVisibility = () => {
-          re.k.change("hidden" === document.visibilityState ? re.e.hidden : re.e.visible), this.topicOn && (0, Me.p)("look", `page ${document.visibilityState} at ${ie(performance.now())} ms`)
+          et.n.change("hidden" === document.visibilityState ? et.d.hidden : et.d.visible), this.topicOn && (0, Rt.j)("look", `page ${document.visibilityState} at ${Tt(performance.now())} ms`)
         }, this.onFocus = () => {
-          re.k.change(re.e.focus)
+          et.n.change(et.d.focus)
         }, this.onBlur = () => {
-          re.k.change(re.e.blur)
+          et.n.change(et.d.blur)
         }, this.flush = () => {
           if (this.takeRecords(), !this.topicOn) return;
-          const ee = this.tally;
-          if (this.tally = new Ae, !ee.moved()) return;
-          if (this.remote && !ee.hasEvent()) {
-            const Qe = performance.now();
-            if (!ee.unlooked() || Qe - this.unlookedAtMs < 1e4) return;
-            this.unlookedAtMs = Qe
+          const tt = this.tally;
+          if (this.tally = new Ot, !tt.moved()) return;
+          if (this.remote && !tt.hasEvent()) {
+            const pt = performance.now();
+            if (!tt.unlooked() || pt - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = pt
           }
-          const Qe = ee.looked > 0 ? ee.dtSum / ee.looked : NaN,
-            je = [`${ee.frames} frames (${ee.looked} looked, ${ee.idle} idle${"wasm"===re.k.client?`, ${ee.UN} carried`:""})`, `dt avg ${ie(Qe)} min ${ie(ee.dtMin)} max ${ie(ee.dtMax)}, ${ee.longFrames} long`, `${ee.events} mousemoves (max ${Ke(ee.eventMax)} px, ${ee.bigEvents} big)`, `raw (${Ke(ee.raw[0])}, ${Ke(ee.raw[1])}) turned (${Ke(ee.turned[0])}, ${Ke(ee.turned[1])})`, `peak ${ee.peakRate.toFixed(2)} px/ms`, `put right ${ee.BX}, past limit ${ee.pastLimit}, lock skips ${ee.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
-          ee.dropped > 0 && je.push(`${ee.dropped} doubled spike copies dropped`), ee.cameraSets > 0 && je.push(`${ee.cameraSets} camera sets`), ee.cameraSetsLost > 0 && je.push(`${ee.cameraSetsLost} camera set records lost`), ee.lost > 0 && je.push(`${ee.lost} records lost`), ee.suppressed > 0 && je.push(`${ee.suppressed} outlier lines not shown`), (0, Me.p)("look", `1s: ${je.join("; ")}`);
-          const le = [];
-          ee.events > 0 && le.push(`moves by pointer: ${Array.from(ee.pointers,(ee=>{let[Qe,je]=ee;return`${Qe} ${je}`})).join(", ")}`), "wasm" === re.k.client && le.push(`menu ${ee.menuFrames}, frozen ${ee.frozenFrames}, lockless ${ee.locklessFrames} frames`, `moves dropped: unpointed ${ee.unpointedDrops}, menu ${ee.menuDrops}, frozen ${ee.frozenDrops}`), le.length > 0 && (!this.remote || ee.inputWorthLogging()) && (0, Me.p)("look", `1s input: ${le.join("; ")}`)
+          const pt = tt.looked > 0 ? tt.dtSum / tt.looked : NaN,
+            ht = [`${tt.frames} frames (${tt.looked} looked, ${tt.idle} idle${"wasm"===et.n.client?`, ${tt.WK} carried`:""})`, `dt avg ${Tt(pt)} min ${Tt(tt.dtMin)} max ${Tt(tt.dtMax)}, ${tt.longFrames} long`, `${tt.events} mousemoves (max ${mt(tt.eventMax)} px, ${tt.bigEvents} big)`, `raw (${mt(tt.raw[0])}, ${mt(tt.raw[1])}) turned (${mt(tt.turned[0])}, ${mt(tt.turned[1])})`, `peak ${tt.peakRate.toFixed(2)} px/ms`, `put right ${tt.uE}, past limit ${tt.pastLimit}, lock skips ${tt.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          tt.dropped > 0 && ht.push(`${tt.dropped} doubled spike copies dropped`), tt.cameraSets > 0 && ht.push(`${tt.cameraSets} camera sets`), tt.cameraSetsLost > 0 && ht.push(`${tt.cameraSetsLost} camera set records lost`), tt.lost > 0 && ht.push(`${tt.lost} records lost`), tt.suppressed > 0 && ht.push(`${tt.suppressed} outlier lines not shown`), (0, Rt.j)("look", `1s: ${ht.join("; ")}`);
+          const Lt = [];
+          tt.events > 0 && Lt.push(`moves by pointer: ${Array.from(tt.pointers,(tt=>{let[pt,ht]=tt;return`${pt} ${ht}`})).join(", ")}`), "wasm" === et.n.client && Lt.push(`menu ${tt.menuFrames}, frozen ${tt.frozenFrames}, lockless ${tt.locklessFrames} frames`, `moves dropped: unpointed ${tt.unpointedDrops}, menu ${tt.menuDrops}, frozen ${tt.frozenDrops}`), Lt.length > 0 && (!this.remote || tt.inputWorthLogging()) && (0, Rt.j)("look", `1s input: ${Lt.join("; ")}`)
         }
       }
-      start(ee, Qe) {
-        if (re.k.start(ee, null !== document.pointerLockElement), this.takes = Qe, this.topicOn) {
+      start(tt, pt) {
+        if (et.n.start(tt, null !== document.pointerLockElement), this.takes = pt, this.topicOn) {
           const {
-            screen: Qe
+            screen: pt
           } = window;
-          (0, Me.p)("look", `start: ${ee} client, dpr ${window.devicePixelRatio}, screen ${Qe.width}x${Qe.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+          (0, Rt.j)("look", `start: ${tt} client, dpr ${window.devicePixelRatio}, screen ${pt.width}x${pt.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
         }
         if (!this.started) {
           if (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
               capture: !0,
               passive: !0
             }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
-            for (const ee of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(ee, this.onPointer, {
+            for (const tt of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(tt, this.onPointer, {
               capture: !0,
               passive: !0
             });
-          this.topicOn && !this.remote && (0, Me.l)("look", (() => re.k.dumpText()))
+          this.topicOn && !this.remote && (0, Rt.g)("look", (() => et.n.dumpText()))
         }
       }
-      outlier(ee) {
-        const Qe = this.tally;
-        Qe.outliers >= 20 ? Qe.suppressed++ : (Qe.outliers++, (0, Me.p)("look", ee))
+      outlier(tt) {
+        const pt = this.tally;
+        pt.outliers >= 20 ? pt.suppressed++ : (pt.outliers++, (0, Rt.j)("look", tt))
       }
-      eventOutlier(ee) {
-        const Qe = this.tally;
-        Qe.eventLines >= 10 ? Qe.suppressed++ : (Qe.eventLines++, (0, Me.p)("look", ee))
+      eventOutlier(tt) {
+        const pt = this.tally;
+        pt.eventLines >= 10 ? pt.suppressed++ : (pt.eventLines++, (0, Rt.j)("look", tt))
       }
       takeRecords() {
         if (null === this.takes) return;
-        const ee = this.takes.look();
-        if (ee.length >= oe) {
-          this.counted(re.e.stepsLost, ee[0]), this.counted(re.e.droppedCopies, ee[1]);
-          for (let Qe = oe; Qe + re.f <= ee.length; Qe += re.f) this.record(ee, Qe)
+        const tt = this.takes.look();
+        if (tt.length >= kt) {
+          this.counted(et.d.stepsLost, tt[0]), this.counted(et.d.droppedCopies, tt[1]);
+          for (let pt = kt; pt + et.g <= tt.length; pt += et.g) this.record(tt, pt)
         }
-        const Qe = this.takes.cameraSets();
-        if (Qe.length >= le.c) {
-          this.counted(re.e.cameraSetsLost, Qe[0]);
-          for (let ee = le.c; ee + le.e <= Qe.length; ee += le.e) re.k.cameraSet(Qe, ee), this.topicOn && (this.tally.cameraSets++, this.outlier(Ye(Qe, ee)))
+        const pt = this.takes.cameraSets();
+        if (pt.length >= Lt.c) {
+          this.counted(et.d.cameraSetsLost, pt[0]);
+          for (let tt = Lt.c; tt + Lt.e <= pt.length; tt += Lt.e) et.n.cameraSet(pt, tt), this.topicOn && (this.tally.cameraSets++, this.outlier(Gt(pt, tt)))
         }
       }
       droppedCopy() {
-        this.counted(re.e.droppedCopies, 1)
+        this.counted(et.d.droppedCopies, 1)
       }
-      counted(ee, Qe) {
-        if (0 === Qe) return;
-        if (re.k.change(ee, Qe), !this.topicOn) return;
-        const je = this.tally;
-        ee === re.e.droppedCopies ? je.dropped += Qe : ee === re.e.stepsLost ? je.lost += Qe : je.cameraSetsLost += Qe
+      counted(tt, pt) {
+        if (0 === pt) return;
+        if (et.n.change(tt, pt), !this.topicOn) return;
+        const ht = this.tally;
+        tt === et.d.droppedCopies ? ht.dropped += pt : tt === et.d.stepsLost ? ht.lost += pt : ht.cameraSetsLost += pt
       }
       endTake() {
         this.takeRecords(), this.takes = null
       }
     }
-    let fe = null;
+    let ft = null;
 
-    function Ne(ee) {
-      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return fe ??= new we, fe.start(ee, Qe), fe.record
+    function Kt(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return ft ??= new rt, ft.start(tt, pt), ft.record
     }
 
-    function Pe() {
-      var ee;
-      null === (ee = fe) || void 0 === ee || ee.endTake()
+    function it() {
+      var tt;
+      null === (tt = ft) || void 0 === tt || tt.endTake()
     }
 
-    function me() {
-      var ee;
-      null === (ee = fe) || void 0 === ee || ee.droppedCopy()
+    function qt() {
+      var tt;
+      null === (tt = ft) || void 0 === tt || tt.droppedCopy()
     }
-    async function pe(ee) {
-      var Qe;
-      null === (Qe = fe) || void 0 === Qe || Qe.takeRecords();
+    async function ot(tt) {
+      var pt;
+      null === (pt = ft) || void 0 === pt || pt.takeRecords();
       const {
-        clientHintsRead: le,
-        debugDeviceLines: Me
-      } = await je.e(38).then((() => je(36845)));
-      await le, re.k.save({
-        ...ee,
-        device: Me()
+        clientHintsRead: Lt,
+        debugDeviceLines: Rt
+      } = await ht.e(38).then((() => ht(37132)));
+      await Lt, et.n.save({
+        ...tt,
+        device: Rt()
       })
     }
   },
-  43058: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ne
+  43373: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Ut
     });
-    var le = je(28),
-      Me = je(1521),
-      ae = je(3062);
-    const Re = "Reconnecting";
-    class ne {
-      constructor(ee) {
-        this.hooks = ee, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
+    var Lt = ht(26),
+      Rt = ht(1516),
+      At = ht(3120);
+    const bt = "Reconnecting";
+    class Ut {
+      constructor(tt) {
+        this.hooks = tt, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
           "visible" === document.visibilityState && this.controller.retryNow()
-        }, this.onPageHide = ee => {
-          ee.persisted || this.leave()
-        }, this.controller = new ae.c((Qe => ee.reconnect(Qe)), {
-          isSessionLive: () => !this.ended && ee.isLive(),
-          onPhaseChanged: ee => {
-            this.onPhaseChanged(ee)
+        }, this.onPageHide = tt => {
+          tt.persisted || this.leave()
+        }, this.controller = new At.g((pt => tt.reconnect(pt)), {
+          isSessionLive: () => !this.ended && tt.isLive(),
+          onPhaseChanged: tt => {
+            this.onPhaseChanged(tt)
           },
-          onReconnected: Qe => {
-            ee.onReconnected(Qe)
+          onReconnected: pt => {
+            tt.onReconnected(pt)
           },
-          onGaveUp: Qe => {
-            !this.ended && ee.isLive() && ee.onGaveUp(this.sessionBased, Qe)
+          onGaveUp: pt => {
+            !this.ended && tt.isLive() && tt.onGaveUp(this.sessionBased, pt)
           }
         })
       }
-      onInitialInfo(ee, Qe) {
-        this.graceMs = ee, this.sessionBased = Qe
+      onInitialInfo(tt, pt) {
+        this.graceMs = tt, this.sessionBased = pt
       }
       canHoldSeat() {
         return this.graceMs > 0 && !this.ended
@@ -434,8 +434,8 @@ export const modules = {
       isResuming() {
         return "connected" !== this.controller.phase
       }
-      onConnectionLost(ee) {
-        this.ended || this.controller.onConnectionLost(ee, this.graceMs)
+      onConnectionLost(tt) {
+        this.ended || this.controller.onConnectionLost(tt, this.graceMs)
       }
       onResuming() {
         this.ended || this.controller.onResuming()
@@ -444,42 +444,42 @@ export const modules = {
         this.controller.stop()
       }
       leave() {
-        const ee = this.isResuming() && !this.controller.awaitingResumeOnRoom,
-          Qe = this.controller.heldToken;
-        this.end(), ee && "" !== Qe && this.hooks.releaseSeat(Qe)
+        const tt = this.isResuming() && !this.controller.awaitingResumeOnRoom,
+          pt = this.controller.heldToken;
+        this.end(), tt && "" !== pt && this.hooks.releaseSeat(pt)
       }
       end() {
         this.ended = !0, this.controller.stop()
       }
-      onPhaseChanged(ee) {
-        const Qe = (0, ae.y)(ee);
-        Qe !== this.stopped && (this.stopped = Qe, this.hooks.freeze(Qe));
-        const je = "frozen" === ee || "resuming" === ee && this.frozen;
-        je && !this.frozen ? (0, Me.p)(Re, {
+      onPhaseChanged(tt) {
+        const pt = (0, At.y)(tt);
+        pt !== this.stopped && (this.stopped = pt, this.hooks.freeze(pt));
+        const ht = "frozen" === tt || "resuming" === tt && this.frozen;
+        ht && !this.frozen ? (0, Rt.x)(bt, {
           overridesPause: !0
-        }) : !je && this.frozen && (0, Me.n)(Re), this.frozen = je, this.setListening("connected" !== ee), le.i.iK(ae.u, je ? "frozen" : ee)
+        }) : !ht && this.frozen && (0, Rt.u)(bt), this.frozen = ht, this.setListening("connected" !== tt), Lt.m.bm(At.v, ht ? "frozen" : tt)
       }
-      setListening(ee) {
-        ee !== this.listening && (this.listening = ee, ee ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
+      setListening(tt) {
+        tt !== this.listening && (this.listening = tt, tt ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
       }
     }
   },
-  43063: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Me
+  43376: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Rt
     });
-    var le = je(41529);
-    class Me {
-      constructor(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.onSilent = ee, this.now = Qe, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
-          var ee;
-          const Qe = this.now(),
-            je = Qe - this.lastCheckAt <= 2e3;
-          this.lastCheckAt = Qe;
-          const Me = "visible" === document.visibilityState;
-          !Me || je && this.wasVisible || (this.resumedAt = Qe), this.wasVisible = Me, Me && null !== (ee = le.e.serverSilenceExcused) && void 0 !== ee && ee.call(le.e) ? this.lastHeardAt = Qe : Me && Qe - this.lastHeardAt > 12e3 && Qe - this.resumedAt > 2e3 && this.onSilent()
-        }, this.lastHeardAt = Qe(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
+    var Lt = ht(41887);
+    class Rt {
+      constructor(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.onSilent = tt, this.now = pt, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
+          var tt;
+          const pt = this.now(),
+            ht = pt - this.lastCheckAt <= 2e3;
+          this.lastCheckAt = pt;
+          const Rt = "visible" === document.visibilityState;
+          !Rt || ht && this.wasVisible || (this.resumedAt = pt), this.wasVisible = Rt, Rt && null !== (tt = Lt.e.serverSilenceExcused) && void 0 !== tt && tt.call(Lt.e) ? this.lastHeardAt = pt : Rt && pt - this.lastHeardAt > 12e3 && pt - this.resumedAt > 2e3 && this.onSilent()
+        }, this.lastHeardAt = pt(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
       }
       heard() {
         this.lastHeardAt = this.now()
@@ -489,334 +489,334 @@ export const modules = {
       }
     }
   },
-  43078: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => ie,
-      f: () => Ae
+  43385: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Tt,
+      e: () => Ot
     });
-    var le = je(2086),
-      Me = je(862),
-      ae = je(2060),
-      Re = je(2215),
-      ne = je(1426),
-      Ye = je(799),
-      re = je(1336);
-    async function oe(ee, Qe) {
+    var Lt = ht(2132),
+      Rt = ht(864),
+      At = ht(2102),
+      bt = ht(2249),
+      Ut = ht(1429),
+      Gt = ht(781),
+      et = ht(1348);
+    async function kt(tt, pt) {
       const {
-        "3PSIDMCPP": je
-      } = await (0, re.postJsonWithMetricsCookiesAndJsonResponse)(`${ne.clientSideServerUrls.indexUrl}/index/app-attestation`, Qe, {
+        "3PSIDMCPP": ht
+      } = await (0, et.postJsonWithMetricsCookiesAndJsonResponse)(`${Ut.clientSideServerUrls.indexUrl}/index/app-attestation`, pt, {
         retries: 0
-      }, ee.getMetricsCookies());
-      ee.setAppAttestedAuthJwt(je)
+      }, tt.getMetricsCookies());
+      tt.setAppAttestedAuthJwt(ht)
     }
-    async function Ke(ee) {
-      if ("mobileAndroid" === Ye.siteUsed && await async function(ee) {
+    async function mt(tt) {
+      if ("mobileAndroid" === Gt.siteUsed && await async function(tt) {
           try {
-            return await oe(ee, {
-              trafficCode: await ee.getTrafficCode()
+            return await kt(tt, {
+              trafficCode: await tt.getTrafficCode()
             }), !0
-          } catch (Qe) {
-            return console.log("The traffic code didn't attest the app; asking it for a token:", Qe), !1
+          } catch (pt) {
+            return console.log("The traffic code didn't attest the app; asking it for a token:", pt), !1
           }
-        }(ee)) return !0;
+        }(tt)) return !0;
       try {
         const {
-          token: Qe
-        } = await (0, Re.b)();
-        return await oe(ee, {
-          appCheckToken: Qe
+          token: pt
+        } = await (0, bt.c)();
+        return await kt(tt, {
+          appCheckToken: pt
         }), !0
-      } catch (Qe) {
-        return Qe instanceof le.e && "failed" === Qe.code ? (console.warn("The app couldn't get an App Check token:", Qe), ee.markAppAttestationTried()) : console.error("Failed to attest the app:", Qe), !1
+      } catch (pt) {
+        return pt instanceof Lt.e && "failed" === pt.code ? (console.warn("The app couldn't get an App Check token:", pt), tt.markAppAttestationTried()) : console.error("Failed to attest the app:", pt), !1
       }
     }
-    async function ie(ee, Qe) {
-      return function(ee) {
-        return "object" === typeof ee && null !== ee && ee.code === Me.e.VpnIp.code
-      }(Qe) && function(ee) {
-        return ae.appBridge.supports("appCheck") && ee.isLoggedIn() && !ee.hasTriedAppAttestation()
-      }(ee) && await Ke(ee)
+    async function Tt(tt, pt) {
+      return function(tt) {
+        return "object" === typeof tt && null !== tt && tt.code === Rt.c.VpnIp.code
+      }(pt) && function(tt) {
+        return At.appBridge.supports("appCheck") && tt.isLoggedIn() && !tt.hasTriedAppAttestation()
+      }(tt) && await mt(tt)
     }
-    async function Ae(ee, Qe) {
+    async function Ot(tt, pt) {
       try {
-        return await Qe()
-      } catch (je) {
-        if (!await ie(ee, je)) throw je
+        return await pt()
+      } catch (ht) {
+        if (!await Tt(tt, ht)) throw ht
       }
-      return Qe()
+      return pt()
     }
   },
-  43072: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ie,
-      g: () => oe
+  43379: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Tt,
+      f: () => kt
     });
-    var le = je(862),
-      Me = je(2235),
-      ae = je(1441),
-      Re = je(11305);
-    const ne = [250, 500, 1e3, 2e3, 1250],
-      Ye = 406;
+    var Lt = ht(864),
+      Rt = ht(2270),
+      At = ht(1434),
+      bt = ht(11613);
+    const Ut = [250, 500, 1e3, 2e3, 1250],
+      Gt = 406;
 
-    function re(ee) {
-      if ("object" !== typeof ee || null === ee) return !1;
+    function et(tt) {
+      if ("object" !== typeof tt || null === tt) return !1;
       const {
-        code: Qe,
-        message: je
-      } = ee, Me = le.e.duplicateLobbyNameError;
-      return (Qe === Me.code || Qe === Ye) && (je === Me.text || je === Me.text + le.o)
+        code: pt,
+        message: ht
+      } = tt, Rt = Lt.c.duplicateLobbyNameError;
+      return (pt === Rt.code || pt === Gt) && (ht === Rt.text || ht === Rt.text + Lt.j)
     }
-    async function oe(ee, Qe) {
-      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Me.e;
-      for (let Me = 0;; Me++) {
-        let Re;
-        (0, ae.w)(Qe);
+    async function kt(tt, pt) {
+      let ht = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Rt.d;
+      for (let Rt = 0;; Rt++) {
+        let bt;
+        (0, At.s)(pt);
         try {
-          return await ee()
-        } catch (le) {
-          if (Re = ne[Me], void 0 === Re || !re(le)) throw le
+          return await tt()
+        } catch (Lt) {
+          if (bt = Ut[Rt], void 0 === bt || !et(Lt)) throw Lt
         }
-        await je(Re, Qe)
+        await ht(bt, pt)
       }
     }
-    const Ke = new Set([le.e.duplicateLobbyNameError.code, le.e.lobbyCantBeCreated.code, le.e.roomDisposedEarlyError.code, le.e.roomDisposedLateError.code, le.e.serverRoomLimitReached.code]);
+    const mt = new Set([Lt.c.duplicateLobbyNameError.code, Lt.c.lobbyCantBeCreated.code, Lt.c.roomDisposedEarlyError.code, Lt.c.roomDisposedLateError.code, Lt.c.serverRoomLimitReached.code]);
 
-    function ie(ee) {
-      if (re(ee)) return !0;
-      const Qe = (0, Re.h)(ee);
-      return "number" === typeof Qe && Ke.has(Qe)
+    function Tt(tt) {
+      if (et(tt)) return !0;
+      const pt = (0, bt.f)(tt);
+      return "number" === typeof pt && mt.has(pt)
     }
   },
-  11301: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => re,
-      e: () => Ye
+  11607: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => et,
+      e: () => Gt
     });
-    var le = je(450);
+    var Lt = ht(432);
 
-    function Me(ee) {
-      if (!ee.startsWith("{")) return ee;
-      let Qe;
+    function Rt(tt) {
+      if (!tt.startsWith("{")) return tt;
+      let pt;
       try {
-        Qe = JSON.parse(ee)
+        pt = JSON.parse(tt)
       } catch {
-        return ee
+        return tt
       }
-      return function(ee) {
-        if (null === (0, le.Xe)(ee)) return !1;
+      return function(tt) {
+        if (null === (0, Lt.$e)(tt)) return !1;
         const {
-          params: Qe
-        } = ee;
-        return void 0 === Qe || "object" === typeof Qe && null !== Qe && Object.values(Qe).every((ee => "string" === typeof ee))
-      }(Qe) ? Qe : ee
+          params: pt
+        } = tt;
+        return void 0 === pt || "object" === typeof pt && null !== pt && Object.values(pt).every((tt => "string" === typeof tt))
+      }(pt) ? pt : tt
     }
-    var ae = je(1412),
-      Re = je(1474);
+    var At = ht(1418),
+      bt = ht(1460);
 
-    function ne(ee) {
-      return (0, ae.z)(Re.h.get().getCurrentLanguageCode(), ee.translationKey, ee.params)
-    }
-
-    function Ye(ee) {
-      const Qe = Me(ee);
-      return "string" === typeof Qe ? Qe : ne(Qe)
+    function Ut(tt) {
+      return (0, At.w)(bt.f.get().getCurrentLanguageCode(), tt.translationKey, tt.params)
     }
 
-    function re(ee) {
-      const Qe = Me(ee);
-      return "string" === typeof Qe ? Qe : ne({
+    function Gt(tt) {
+      const pt = Rt(tt);
+      return "string" === typeof pt ? pt : Ut(pt)
+    }
+
+    function et(tt) {
+      const pt = Rt(tt);
+      return "string" === typeof pt ? pt : Ut({
         translationKey: "moderation:kicked",
         params: {
-          reason: ne(Qe)
+          reason: Ut(pt)
         }
       })
     }
   },
-  40175: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => ie,
-      c: () => oe,
-      g: () => Ae,
-      h: () => Ke
+  40510: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Tt,
+      f: () => kt,
+      j: () => Ot,
+      m: () => mt
     });
-    var le = je(450),
-      Me = je(1033),
-      ae = je(1045),
-      Re = je(42);
-    const ne = {
+    var Lt = ht(432),
+      Rt = ht(1033),
+      At = ht(1040),
+      bt = ht(39);
+    const Ut = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      Ye = "playSessionGameNameWithVariation",
-      re = "wasMatchmakePlayer";
+      Gt = "playSessionGameNameWithVariation",
+      et = "wasMatchmakePlayer";
 
-    function oe() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Re.k;
-      (0, ae.i)(ee, ne)
+    function kt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h;
+      (0, At.l)(tt, Ut)
     }
 
-    function Ke() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Re.k).setItem(re, !0)
+    function mt() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h).setItem(et, !0)
     }
 
-    function ie() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Re.k;
-      return (0, ae.b)(ee, ne)
+    function Tt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h;
+      return (0, At.e)(tt, Ut)
     }
 
-    function Ae(ee) {
-      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Re.k;
-      const je = (0, ae.b)(Qe, ne),
-        oe = function(ee) {
-          const Qe = ee.getItem(Ye);
-          return "string" !== typeof Qe ? null : Qe
-        }(Qe),
-        Ke = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Re.k).getItem(re)
-        }(Qe);
-      let ie;
-      return ie = null !== je && null !== oe && (0, ae.e)(Qe, ne) && function(ee, Qe, je) {
-          const Me = (0, le.dc)(ee),
-            ae = (0, le.dc)(Qe),
-            Re = (0, le.Zb)(ee),
-            ne = (0, le.Zb)(Qe);
-          return !(Me !== ae || !je) || Me === ae && Re === ne
-        }(oe, ee, Ke) ? je : (0, Me.g)(), (0, ae.k)(Qe, ne, ie), Qe.setItem(Ye, ee),
+    function Ot(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bt.h;
+      const ht = (0, At.e)(pt, Ut),
+        kt = function(tt) {
+          const pt = tt.getItem(Gt);
+          return "string" !== typeof pt ? null : pt
+        }(pt),
+        mt = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h).getItem(et)
+        }(pt);
+      let Tt;
+      return Tt = null !== ht && null !== kt && (0, At.h)(pt, Ut) && function(tt, pt, ht) {
+          const Rt = (0, Lt.gc)(tt),
+            At = (0, Lt.gc)(pt),
+            bt = (0, Lt._b)(tt),
+            Ut = (0, Lt._b)(pt);
+          return !(Rt !== At || !ht) || Rt === At && bt === Ut
+        }(kt, tt, mt) ? ht : (0, Rt.c)(), (0, At.p)(pt, Ut, Tt), pt.setItem(Gt, tt),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Re.k).removeItem(re)
-        }(Qe), ie
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : bt.h).removeItem(et)
+        }(pt), Tt
     }
   },
-  40171: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => he,
-      i: () => Ge
+  40506: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Bt,
+      e: () => Dt
     });
-    var le = je(746),
-      Me = je(151),
-      ae = je(999),
-      Re = je(742),
-      ne = je(3574),
-      Ye = je(450),
-      re = je(753),
-      oe = je(1019),
-      Ke = je(1065),
-      ie = je(6142),
-      Ae = je(117),
-      we = je(799),
-      fe = je(2119),
-      Ne = je(782),
-      Pe = je(40175),
-      me = je(42),
-      pe = je(1039),
-      ce = je(1002),
-      ve = je(39628),
-      Se = je(1624);
+    var Lt = ht(741),
+      Rt = ht(131),
+      At = ht(991),
+      bt = ht(732),
+      Ut = ht(3636),
+      Gt = ht(432),
+      et = ht(743),
+      kt = ht(1026),
+      mt = ht(1056),
+      Tt = ht(6429),
+      Ot = ht(97),
+      rt = ht(781),
+      ft = ht(2169),
+      Kt = ht(764),
+      it = ht(40510),
+      qt = ht(39),
+      ot = ht(1036),
+      It = ht(998),
+      Qt = ht(39987),
+      Yt = ht(1613);
 
-    function he() {
-      var ee, Qe;
-      return [...null !== (ee = navigator.languages) && void 0 !== ee ? ee : [null !== (Qe = navigator.language) && void 0 !== Qe ? Qe : "none"], "en-Gb"]
+    function Bt() {
+      var tt, pt;
+      return [...null !== (tt = navigator.languages) && void 0 !== tt ? tt : [null !== (pt = navigator.language) && void 0 !== pt ? pt : "none"], "EN-gb"]
     }
 
-    function Ge(ee, Qe, je, Ge, Fe) {
-      const ge = (0, le.j)(Qe) ? (0, le.p)(Qe) : null,
-        te = ee.isLoggedIn() && void 0 !== (0, Me.c)(ae.n, we.siteUsed) ? (0, ce.e)() : null,
+    function Dt(tt, pt, ht, Dt, Mt) {
+      const Ct = (0, Lt.j)(pt) ? (0, Lt.o)(pt) : null,
+        jt = tt.isLoggedIn() && void 0 !== (0, Rt.b)(At.l, rt.siteUsed) ? (0, It.f)() : null,
         {
-          review: Be
-        } = (0, Se.d)(),
-        ze = {
-          cookies: (0, fe.getAllCookiesForGameNameWithVariation)(Qe),
-          isMobile: (0, Ae.isMobile)(),
-          isUsingCustomGameTexturePack: null !== ge && Fe(ge),
+          review: lt
+        } = (0, Yt.d)(),
+        Xt = {
+          cookies: (0, ft.getAllCookiesForGameNameWithVariation)(pt),
+          isMobile: (0, Ot.isMobile)(),
+          isUsingCustomGameTexturePack: null !== Ct && Mt(Ct),
           generalCookies: {
-            joinDiscord: !!me.i.getItem("DiscordPressed"),
-            newGo: ie.b,
-            ...ee.getMetricsCookies(),
-            trafficCode: Ge,
-            compliance: Ae.compliance
+            joinDiscord: !!qt.g.getItem("DiscordPressed"),
+            newGo: Tt.e,
+            ...tt.getMetricsCookies(),
+            trafficCode: Dt,
+            compliance: Ot.compliance
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, Ae.getBrowserName)(),
-            version: (0, Ae.getBrowserVersion)(),
+            name: (0, Ot.getBrowserName)(),
+            version: (0, Ot.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, Ae.getPlatformType)(),
-            deviceType: (0, Ne.c)()
+            platformType: (0, Ot.getPlatformType)(),
+            deviceType: (0, Kt.d)()
           },
-          isLoggedIn: ee.isLoggedIn(),
-          lobbyName: je,
-          languages: he(),
-          version: Re.b,
-          siteUsed: we.siteUsed,
-          subsiteUsed: we.subsiteUsed,
-          playSessionId: (0, Pe.g)(Qe),
-          visitSessionId: (0, pe.getVisitSessionId)(),
-          clientReason: oe.l.reason,
-          budgetBasis: (0, ve.d)(),
-          utcOffsetMinutes: (0, ne.l)(),
-          ...null !== Ke.l && {
-            diagClaim: Ke.l.claimId
+          isLoggedIn: tt.isLoggedIn(),
+          lobbyName: ht,
+          languages: Bt(),
+          version: bt.b,
+          siteUsed: rt.siteUsed,
+          subsiteUsed: rt.subsiteUsed,
+          playSessionId: (0, it.j)(pt),
+          visitSessionId: (0, ot.getVisitSessionId)(),
+          clientReason: kt.p.reason,
+          budgetBasis: (0, Qt.j)(),
+          utcOffsetMinutes: (0, Ut.e)(),
+          ...null !== mt.j && {
+            diagClaim: mt.j.claimId
           },
-          ...null !== te && {
-            webGpuLoss: te
+          ...null !== jt && {
+            webGpuLoss: jt
           },
-          ...null !== Be && {
-            review: Be
+          ...null !== lt && {
+            review: lt
           }
         };
-      return null !== ge && (0, Ye.Mc)(ge) ? (ze.lobbyName = (0, le.h)(ge, (0, le.n)(Qe), je), {
-        roomName: `classic_${re.h}`,
-        joinOptions: ze
+      return null !== Ct && (0, Gt.Rc)(Ct) ? (Xt.lobbyName = (0, Lt.f)(Ct, (0, Lt.m)(pt), ht), {
+        roomName: `classic_${et.f}`,
+        joinOptions: Xt
       }) : {
-        roomName: Qe,
-        joinOptions: ze
+        roomName: pt,
+        joinOptions: Xt
       }
     }
   },
-  43089: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Ae,
-      c: () => ie
+  43400: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Ot,
+      f: () => Tt
     });
-    const le = "ue:",
-      Me = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
-      ae = "[A-Za-z0-9]{1,24}",
-      Re = 15,
-      ne = new RegExp(`^${ae}$`);
-    new RegExp(`^${le}(${[...Me,"other"].join("|")}):(?:n|k(${ae})|b(0|[1-9][0-9]?)):([01])([01])$`);
+    const Lt = "ue:",
+      Rt = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
+      At = "[A-Za-z0-9]{1,24}",
+      bt = 15,
+      Ut = new RegExp(`^${At}$`);
+    new RegExp(`^${Lt}(${[...Rt,"other"].join("|")}):(?:n|k(${At})|b(0|[1-9][0-9]?)):([01])([01])$`);
 
-    function Ye(ee, Qe, je, ae, Ye) {
-      const re = "string" === typeof ee && Me.includes(ee) ? ee : "other";
-      let oe = "n";
-      return "string" === typeof Qe ? oe = ne.test(Qe) ? `k${Qe}` : "n" : "number" === typeof je && Number.isInteger(je) && je >= 0 && je <= Re && (oe = `b${je}`), `${le}${re}:${oe}:${ae?1:0}${Ye?1:0}`
+    function Gt(tt, pt, ht, At, Gt) {
+      const et = "string" === typeof tt && Rt.includes(tt) ? tt : "other";
+      let kt = "n";
+      return "string" === typeof pt ? kt = Ut.test(pt) ? `k${pt}` : "n" : "number" === typeof ht && Number.isInteger(ht) && ht >= 0 && ht <= bt && (kt = `b${ht}`), `${Lt}${et}:${kt}:${At?1:0}${Gt?1:0}`
     }
-    var re = je(2043),
-      oe = je(2121);
-    let Ke = null;
+    var et = ht(2071),
+      kt = ht(2178);
+    let mt = null;
 
-    function ie(ee) {
-      const Qe = ee instanceof Element && ee !== document.body && ee !== document.documentElement && !(0, re.p)(ee) && !ee.closest("#root");
+    function Tt(tt) {
+      const pt = tt instanceof Element && tt !== document.body && tt !== document.documentElement && !(0, et.l)(tt) && !tt.closest("#root");
       return {
-        editable: (0, oe.d)(ee),
-        outsideView: Qe
+        editable: (0, kt.d)(tt),
+        outsideView: pt
       }
     }
 
-    function Ae(ee) {
-      return Ke ??= function(ee) {
+    function Ot(tt) {
+      return mt ??= function(tt) {
         try {
           const {
-            editable: Qe,
-            outsideView: je
-          } = ie(ee.target), le = ee;
-          return Ye(ee.type, le.code, le.button, Qe, je)
+            editable: pt,
+            outsideView: ht
+          } = Tt(tt.target), Lt = tt;
+          return Gt(tt.type, Lt.code, Lt.button, pt, ht)
         } catch {
-          return Ye(null, null, null, !1, !1)
+          return Gt(null, null, null, !1, !1)
         }
-      }(ee), Ke
+      }(tt), mt
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

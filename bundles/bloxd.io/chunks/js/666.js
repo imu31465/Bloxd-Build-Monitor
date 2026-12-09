@@ -1,76 +1,82 @@
 export const id = 666;
 export const ids = [666];
 export const modules = {
-  57458: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      installImageBitmapTextureLoader: () => re
+  57677: (tt, pt, ht) => {
+    ht.d(pt, {
+      collectImportedWorldCodePluginNames: () => et
     });
-    var le = je(44300),
-      Me = je(57462),
-      ae = je(5354);
+    var Lt = ht(3939),
+      Rt = ht(40971),
+      At = ht(57432),
+      bt = ht.n(At);
 
-    function Re(ee, Qe) {
-      if ("string" === typeof ee) {
-        const je = (0, ae.h)(ee);
-        return je ? new Blob([(0, ae.d)(je.base64)], {
-          type: je.mimeType || Qe
-        }) : null
-      }
-      return ee instanceof Blob ? ee : new Blob([ee], {
-        type: Qe
-      })
+    function Ut(tt) {
+      return bt().isImportDeclaration(tt) && bt().isStringLiteral(tt.moduleSpecifier) && function(tt) {
+        const pt = tt.importClause;
+        if (!pt) return !0;
+        if (pt.isTypeOnly) return !1;
+        const ht = pt.namedBindings;
+        return !(ht && !bt().isNamespaceImport(ht)) || !!pt.name || ht.elements.some((tt => !tt.isTypeOnly))
+      }(tt) || bt().isExportDeclaration(tt) && tt.moduleSpecifier && bt().isStringLiteral(tt.moduleSpecifier) && function(tt) {
+        return !tt.isTypeOnly && (!tt.exportClause || !bt().isNamedExports(tt.exportClause) || 0 === tt.exportClause.elements.length || tt.exportClause.elements.some((tt => !tt.isTypeOnly)))
+      }(tt) ? tt.moduleSpecifier.text : bt().isImportEqualsDeclaration(tt) && !tt.isTypeOnly && bt().isExternalModuleReference(tt.moduleReference) && tt.moduleReference.expression && bt().isStringLiteral(tt.moduleReference.expression) ? tt.moduleReference.expression.text : bt().isCallExpression(tt) && bt().isIdentifier(tt.expression) && "require" === tt.expression.text && 1 === tt.arguments.length && bt().isStringLiteral(tt.arguments[0]) ? tt.arguments[0].text : void 0
     }
-    const ne = function(ee, Qe, je, le) {
-      let ae, ne = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-        Ye = arguments.length > 5 ? arguments[5] : void 0,
-        re = arguments.length > 6 ? arguments[6] : void 0;
-      try {
-        ae = Re(ee, ne)
-      } catch {
-        ae = null
-      }
-      return ae ? (createImageBitmap(ae, {
-        premultiplyAlpha: "none",
-        colorSpaceConversion: "none",
-        ...Ye
-      }).then((ee => {
-        Qe(ee)
-      }), (() => {
-        (0, Me.d)(ee, Qe, je, le, ne, Ye, re)
-      })), null) : (0, Me.d)(ee, Qe, je, le, ne, Ye, re)
-    };
-    let Ye = "idle";
 
-    function re() {
-      "idle" === Ye && "function" === typeof createImageBitmap && (Ye = "pending", async function() {
-        const ee = document.createElement("canvas");
-        ee.width = 1, ee.height = 2;
-        const Qe = ee.getContext("2d");
-        if (!Qe) throw new Error("2d context unavailable");
-        Qe.fillStyle = "#f00", Qe.fillRect(0, 0, 1, 1), Qe.fillStyle = "#0f0", Qe.fillRect(0, 1, 1, 1);
-        const je = Re(ee.toDataURL(), "");
-        if (!je) throw new Error("toDataURL did not produce a base64 data URL");
-        const le = await createImageBitmap(je, {
-          premultiplyAlpha: "none",
-          colorSpaceConversion: "none",
-          imageOrientation: "flipY"
-        });
-        Qe.drawImage(le, 0, 0);
-        const Me = Qe.getImageData(0, 0, 1, 1).data;
-        return Me[1] > Me[0]
-      }().catch((() => (Ye = "idle", !1))).then((ee => {
-        "pending" === Ye && (Ye = "concluded"), ee && (le.c.loadImage = ne)
-      })))
+    function Gt(tt, pt, ht) {
+      if (!pt.startsWith("./") && !pt.startsWith("../")) return;
+      const Rt = ((tt.includes("/") ? tt.slice(0, tt.lastIndexOf("/") + 1) : "") + pt).split("/"),
+        At = [];
+      for (const Lt of Rt)
+        if ("" !== Lt && "." !== Lt)
+          if (".." !== Lt) At.push(Lt);
+          else {
+            if (0 === At.length) return;
+            At.pop()
+          } const bt = At.join("/");
+      for (const Ut of [bt, `${bt}.ts`, `${bt}.js`])
+        if (Ut in ht && !(0, Lt.m)(Ut)) return Ut
+    }
+
+    function et(tt) {
+      const pt = new Set,
+        ht = (0, Rt.b)(tt);
+      if (!ht) return [];
+      const Lt = [ht],
+        At = new Set;
+      for (; Lt.length > 0;) {
+        const ht = Lt.pop();
+        if (!ht || At.has(ht)) continue;
+        At.add(ht);
+        const et = bt().createSourceFile(ht, tt[ht], bt().ScriptTarget.Latest, !1),
+          kt = et => {
+            const mt = Ut(et),
+              Tt = mt ? (0, Rt.m)(mt) : null;
+            if (Tt) pt.add(Tt);
+            else if (mt) {
+              const pt = Gt(ht, mt, tt);
+              pt && !At.has(pt) && Lt.push(pt)
+            }
+            bt().forEachChild(et, kt)
+          };
+        kt(et)
+      }
+      return [...pt].sort()
     }
   },
-  57462: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => le.j,
-      d: () => le.p
-    });
-    var le = je(44462);
-    (0, le.u)()
-  }
+  57462: tt => {
+    function pt(tt) {
+      var pt = new Error("Cannot find module '" + tt + "'");
+      throw pt.code = "MODULE_NOT_FOUND", pt
+    }
+    pt.keys = () => [], pt.resolve = pt, pt.id = 57462, tt.exports = pt
+  },
+  57448: () => {},
+  57440: () => {},
+  57466: () => {},
+  57446: () => {},
+  57444: () => {},
+  57438: () => {},
+  57457: () => {}
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

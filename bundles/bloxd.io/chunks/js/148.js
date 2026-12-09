@@ -1,19 +1,19 @@
 export const id = 148;
 export const ids = [148];
 export const modules = {
-  8515: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Re,
-      h: () => Me,
-      j: () => ae
+  8860: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => bt,
+      i: () => Rt,
+      m: () => At
     });
-    var le = je(1162);
-    class Me extends Error {
-      constructor(ee) {
-        super("The game server didn't answer in time"), this.leg = ee, this.name = "SeatRequestTimedOut"
+    var Lt = ht(1166);
+    class Rt extends Error {
+      constructor(tt) {
+        super("The game server didn't answer in time"), this.leg = tt, this.name = "SeatRequestTimedOut"
       }
     }
-    const ae = new class {
+    const At = new class {
       constructor() {
         this.count = 0, this.answers = 0, this.waiting = new Set
       }
@@ -25,377 +25,378 @@ export const modules = {
       }
       add() {
         this.count++;
-        for (const ee of this.waiting) ee()
+        for (const tt of this.waiting) tt()
       }
       remove() {
         this.count--
       }
-      whenSlow(ee) {
-        return this.count > 0 || ee.aborted ? Promise.resolve(!ee.aborted) : new Promise((Qe => {
-          const je = () => {
-            this.waiting.delete(je), Qe(!ee.aborted)
+      whenSlow(tt) {
+        return this.count > 0 || tt.aborted ? Promise.resolve(!tt.aborted) : new Promise((pt => {
+          const ht = () => {
+            this.waiting.delete(ht), pt(!tt.aborted)
           };
-          this.waiting.add(je), ee.addEventListener("abort", je, {
+          this.waiting.add(ht), tt.addEventListener("abort", ht, {
             once: !0
           })
         }))
       }
     };
-    class Re {
-      constructor(ee) {
-        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new le.c(45e3, ee), this.slow = new le.c(8e3, (() => {
-          this.countedSlow = !0, ae.add()
+    class bt {
+      constructor(tt) {
+        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new Lt.e(45e3, tt), this.slow = new Lt.e(8e3, (() => {
+          this.countedSlow = !0, At.add()
         }))
       }
       restart() {
-        ae.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
+        At.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
       }
       stop() {
         this.timeout.stop(), this.slow.stop(), this.uncountSlow()
       }
       answered() {
-        this.stop(), ae.answer()
+        this.stop(), At.answer()
       }
       socketOpened() {
-        this.slow.stop(), this.uncountSlow(), ae.answer()
+        this.slow.stop(), this.uncountSlow(), At.answer()
       }
       uncountSlow() {
-        this.countedSlow && (this.countedSlow = !1, ae.remove())
+        this.countedSlow && (this.countedSlow = !1, At.remove())
       }
     }
   },
-  39329: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => le,
-      e: () => Me,
-      g: () => ae,
-      j: () => Re
+  39671: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Lt,
+      g: () => Rt,
+      h: () => At,
+      j: () => bt
     });
-    const le = 1024,
-      Me = 1024 * le;
+    const Lt = 1024,
+      Rt = 1024 * Lt;
 
-    function ae(ee) {
-      return 2 ** Math.floor(Math.log2(Math.max(1, ee / Me)))
+    function At(tt) {
+      return 2 ** Math.floor(Math.log2(Math.max(1, tt / Rt)))
     }
 
-    function Re(ee) {
-      return (ee / Me).toFixed(1)
+    function bt(tt) {
+      return (tt / Rt).toFixed(1)
     }
   },
-  39633: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => ae,
-      f: () => Ye,
-      i: () => ne,
-      j: () => Re,
-      l: () => re,
-      n: () => oe,
-      p: () => ie
+  39994: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At,
+      e: () => Gt,
+      f: () => Ut,
+      h: () => bt,
+      i: () => et,
+      m: () => kt,
+      q: () => Tt
     });
-    var le = je(862);
-    const Me = 32 * je(39329).e,
-      ae = 6144,
-      Re = 4608,
-      ne = 512,
-      Ye = function() {
-        const ee = ie(le.h.maxChunkHorizAddDistance + 1, le.h.maxChunkVertAddDistance + 1);
-        let Qe = ee;
-        for (; Ke(Qe) < ee;) Qe++;
-        return Qe
+    var Lt = ht(864);
+    const Rt = 32 * ht(39671).g,
+      At = 6144,
+      bt = 4608,
+      Ut = 512,
+      Gt = function() {
+        const tt = Tt(Lt.e.maxChunkHorizAddDistance + 1, Lt.e.maxChunkVertAddDistance + 1);
+        let pt = tt;
+        for (; mt(pt) < tt;) pt++;
+        return pt
       }();
 
-    function re(ee) {
-      return Math.floor(Me * ee / ae)
+    function et(tt) {
+      return Math.floor(Rt * tt / At)
     }
 
-    function oe(ee) {
-      const Qe = Ke(ee);
-      let je = le.h.maxChunkHorizAddDistance,
-        Me = le.h.maxChunkVertAddDistance;
-      if (ie(je + 1, Me + 1) <= Qe) return null;
-      for (; ie(je + 1, Me + 1) > Qe && (je > 0 || Me > 0);) je > Me ? je-- : Me--;
+    function kt(tt) {
+      const pt = mt(tt);
+      let ht = Lt.e.maxChunkHorizAddDistance,
+        Rt = Lt.e.maxChunkVertAddDistance;
+      if (Tt(ht + 1, Rt + 1) <= pt) return null;
+      for (; Tt(ht + 1, Rt + 1) > pt && (ht > 0 || Rt > 0);) ht > Rt ? ht-- : Rt--;
       return {
-        horizontal: je,
-        vertical: Me
+        horizontal: ht,
+        vertical: Rt
       }
     }
 
-    function Ke(ee) {
-      return ee - Math.floor(ee / 6)
+    function mt(tt) {
+      return tt - Math.floor(tt / 6)
     }
 
-    function ie(ee, Qe) {
-      const je = Math.max(ee, Qe);
-      let le = 0;
-      for (let Me = -je; Me <= je; Me++)
-        for (let ae = -je; ae <= je; ae++)
-          for (let Re = -je; Re <= je; Re++) Ae(ee, Qe, Me, ae, Re) && le++;
-      return le
+    function Tt(tt, pt) {
+      const ht = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && pt >= 2 && tt >= 2.5,
+        Lt = Math.max(tt, pt);
+      let Rt = 0;
+      for (let At = -Lt; At <= Lt; At++)
+        for (let bt = -Lt; bt <= Lt; bt++)
+          for (let Ut = -Lt; Ut <= Lt; Ut++) Ot(tt, pt, At, ht && 1 === Math.abs(bt) ? 0 : bt, Ut) && Rt++;
+      return Rt
     }
 
-    function Ae(ee, Qe, je, le, Me) {
-      const ae = je * je + Me * Me;
-      return ee === Qe ? ae + le * le <= ee * ee : ee > Qe ? Math.abs(le) <= Qe && ae + le * le <= ee * ee : ae <= ee * ee && ae + le * le <= Qe * Qe
+    function Ot(tt, pt, ht, Lt, Rt) {
+      const At = ht * ht + Rt * Rt;
+      return tt === pt ? At + Lt * Lt <= tt * tt : tt > pt ? Math.abs(Lt) <= pt && At + Lt * Lt <= tt * tt : At <= tt * tt && At + Lt * Lt <= pt * pt
     }
   },
-  39628: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => ze,
-      c: () => xe,
-      d: () => Xe,
-      e: () => Oe,
-      f: () => ye,
-      g: () => ke,
-      i: () => be
+  39987: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Xt,
+      f: () => ct,
+      j: () => Vt,
+      n: () => Ht,
+      p: () => nt,
+      t: () => xt,
+      w: () => Nt
     });
-    var le = je(862),
-      Me = je(117),
-      ae = je(799),
-      Re = je(931),
-      ne = je(5164),
-      Ye = je(5947),
-      re = je(1028),
-      oe = je(1050),
-      Ke = je(5953),
-      ie = je(4469),
-      Ae = je(5958),
-      we = je(39633),
-      fe = je(39640),
-      Ne = je(39643);
-    const Pe = 1048576,
-      me = 1024 * Pe,
-      pe = 400 * Pe,
-      ce = 147456,
-      ve = .5,
-      Se = 2048,
-      he = 1.5 * me,
-      Ge = 768 * Pe,
-      Fe = 560 * Pe;
+    var Lt = ht(864),
+      Rt = ht(97),
+      At = ht(781),
+      bt = ht(932),
+      Ut = ht(5398),
+      Gt = ht(6223),
+      et = ht(1028),
+      kt = ht(1048),
+      mt = ht(6230),
+      Tt = ht(2795),
+      Ot = ht(6240),
+      rt = ht(39994),
+      ft = ht(4e4),
+      Kt = ht(40002);
+    const it = 1048576,
+      qt = 1024 * it,
+      ot = 400 * it,
+      It = 147456,
+      Qt = .5,
+      Yt = 2048,
+      Bt = 1.5 * qt,
+      Dt = 768 * it,
+      Mt = 560 * it;
 
-    function ge(ee, Qe) {
+    function Ct(tt, pt) {
       const {
-        os: je,
-        deviceMemory: le
-      } = ee;
-      if (ee.oldIosLowMem) return {
-        footprintBytes: Fe,
+        os: ht,
+        deviceMemory: Lt
+      } = tt;
+      if (tt.oldIosLowMem) return {
+        footprintBytes: Mt,
         basis: "ios-old",
         namesLimit: !0
       };
-      if ("ios" === je) switch ((0, Re.f)(ee)) {
+      if ("ios" === ht) switch ((0, bt.h)(tt)) {
         case "ipad_m":
           return {
-            footprintBytes: Be(we.e, Qe), basis: "ipad-m", namesLimit: !1
+            footprintBytes: lt(rt.b, pt), basis: "ipad-m", namesLimit: !1
           };
         case "ipad":
           return {
-            footprintBytes: Ge, basis: "ipad", namesLimit: !0
+            footprintBytes: Dt, basis: "ipad", namesLimit: !0
           };
         case "iphone_6gb":
           return {
-            footprintBytes: he, basis: "iphone-6gb", namesLimit: !0
+            footprintBytes: Bt, basis: "iphone-6gb", namesLimit: !0
           };
         case "iphone":
           return {
-            footprintBytes: Ge, basis: "iphone", namesLimit: !0
+            footprintBytes: Dt, basis: "iphone", namesLimit: !0
           }
       }
-      return "number" === typeof le && Number.isFinite(le) && le > 0 ? {
-        footprintBytes: le * me * ve,
-        basis: `memory-${le}`,
+      return "number" === typeof Lt && Number.isFinite(Lt) && Lt > 0 ? {
+        footprintBytes: Lt * qt * Qt,
+        basis: `memory-${Lt}`,
         namesLimit: !0
-      } : "android" === je ? {
-        footprintBytes: Ge,
+      } : "android" === ht ? {
+        footprintBytes: Dt,
         basis: "android",
         namesLimit: !0
       } : {
-        footprintBytes: Be(we.j, Qe),
+        footprintBytes: lt(rt.h, pt),
         basis: "unreported",
         namesLimit: !1
       }
     }
 
-    function te(ee) {
-      var Qe;
-      return pe + (0, fe.g)(null !== (Qe = ee.jsFloor) && void 0 !== Qe ? Qe : null) - fe.d
+    function jt(tt) {
+      var pt;
+      return ot + (0, ft.f)(null !== (pt = tt.jsFloor) && void 0 !== pt ? pt : null) - ft.c
     }
 
-    function Be(ee) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pe) + ee * ce
+    function lt(tt) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ot) + tt * It
     }
 
-    function ze() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : We(),
-        Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ae.siteUsed;
-      if ("android" !== ee.os || "mobileAndroid" === Qe) return !0;
+    function Xt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gt(),
+        pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : At.siteUsed;
+      if ("android" !== tt.os || "mobileAndroid" === pt) return !0;
       const {
-        footprintBytes: je,
-        basis: le
-      } = ge(ee, te(ee));
-      return "android" === le || je > 2 * me
+        footprintBytes: ht,
+        basis: Lt
+      } = Ct(tt, jt(tt));
+      return "android" === Lt || ht > 2 * qt
     }
 
-    function Le(ee, Qe) {
-      const je = Math.min(ee, Be(we.e, Qe));
-      return Qe + Math.max(0, je - Qe) / 2
+    function st(tt, pt) {
+      const ht = Math.min(tt, lt(rt.b, pt));
+      return pt + Math.max(0, ht - pt) / 2
     }
 
-    function Te(ee, Qe, je) {
-      var Me, ae, Re, Ye, re;
-      let oe = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const ie = te(ee);
+    function dt(tt, pt, ht) {
+      var Rt, At, bt, Gt, et;
+      let kt = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Tt = jt(tt);
       let {
-        footprintBytes: fe,
-        basis: Ne,
-        namesLimit: Pe
-      } = ge(ee, ie);
-      je && (fe = Le(fe, ie), Ne += "+killed", Pe = !0), null !== Qe && Be(Qe, ie) < fe && (fe = Be(Qe, ie), Ne += "+learned", Pe = !0), Ne += (0, Ae.D)(null !== (Me = ee.x32) && void 0 !== Me ? Me : null) + (0, Ke.i)(null !== (ae = ee.lowRam) && void 0 !== ae ? ae : null) + (0, ne.g)(null !== (Re = ee.jsFloor) && void 0 !== Re ? Re : null), "fix" === ee.x32 && Be(Se, ie) < fe && (fe = Be(Se, ie), Pe = !0), oe && (fe = Le(fe, ie), Ne += "+refused", Pe = !0);
-      const me = function(ee) {
-          let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pe;
-          const je = Math.floor((ee - Qe) / ce);
-          return Math.min(we.e, Math.max(we.i, je))
-        }(fe, ie),
-        ve = Pe && me < we.e ? Math.min(me, we.f) : me,
-        he = (0, we.n)(ve);
+        footprintBytes: ft,
+        basis: Kt,
+        namesLimit: it
+      } = Ct(tt, Tt);
+      ht && (ft = st(ft, Tt), Kt += "+killed", it = !0), null !== pt && lt(pt, Tt) < ft && (ft = lt(pt, Tt), Kt += "+learned", it = !0), Kt += (0, Ot.x)(null !== (Rt = tt.x32) && void 0 !== Rt ? Rt : null) + (0, mt.j)(null !== (At = tt.lowRam) && void 0 !== At ? At : null) + (0, Ut.g)(null !== (bt = tt.jsFloor) && void 0 !== bt ? bt : null), "fix" === tt.x32 && lt(Yt, Tt) < ft && (ft = lt(Yt, Tt), it = !0), kt && (ft = st(ft, Tt), Kt += "+refused", it = !0);
+      const qt = function(tt) {
+          let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ot;
+          const ht = Math.floor((tt - pt) / It);
+          return Math.min(rt.b, Math.max(rt.f, ht))
+        }(ft, Tt),
+        Qt = it && qt < rt.b ? Math.min(qt, rt.e) : qt,
+        Bt = (0, rt.m)(Qt);
       return {
-        footprintBytes: fe,
-        shedFootprintBytes: Pe ? Math.max(fe, Be(ve, ie)) : null,
-        chunkCap: ve,
-        maxHorizDistance: null !== (Ye = null === he || void 0 === he ? void 0 : he.horizontal) && void 0 !== Ye ? Ye : le.h.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (re = null === he || void 0 === he ? void 0 : he.vertical) && void 0 !== re ? re : le.h.maxChunkVertAddDistance,
-        basis: Ne
+        footprintBytes: ft,
+        shedFootprintBytes: it ? Math.max(ft, lt(Qt, Tt)) : null,
+        chunkCap: Qt,
+        maxHorizDistance: null !== (Gt = null === Bt || void 0 === Bt ? void 0 : Bt.horizontal) && void 0 !== Gt ? Gt : Lt.e.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (et = null === Bt || void 0 === Bt ? void 0 : Bt.vertical) && void 0 !== et ? et : Lt.e.maxChunkVertAddDistance,
+        basis: Kt
       }
     }
-    let Ue = null,
-      qe = null,
-      Je = null;
+    let Wt = null,
+      ut = null,
+      Pt = null;
 
-    function We() {
-      var ee, Qe, je;
-      return Ue ??= {
-        os: (0, Me.getOperatingSystem)(),
+    function gt() {
+      var tt, pt, ht;
+      return Wt ??= {
+        os: (0, Rt.getOperatingSystem)(),
         deviceMemory: navigator.deviceMemory,
-        ...(0, Re.i)(),
-        oldIosLowMem: (0, ie.e)()
+        ...(0, bt.j)(),
+        oldIosLowMem: (0, Tt.e)()
       }, {
-        ...Ue,
-        x32: null !== (ee = (0, Ae.z)()) && void 0 !== ee ? ee : void 0,
-        lowRam: null !== (Qe = (0, Ke.e)()) && void 0 !== Qe ? Qe : void 0,
-        jsFloor: null !== (je = (0, ne.e)()) && void 0 !== je ? je : void 0
+        ...Wt,
+        x32: null !== (tt = (0, Ot.u)()) && void 0 !== tt ? tt : void 0,
+        lowRam: null !== (pt = (0, mt.h)()) && void 0 !== pt ? pt : void 0,
+        jsFloor: null !== (ht = (0, Ut.c)()) && void 0 !== ht ? ht : void 0
       }
     }
 
-    function Ce() {
-      return Te(We(), (0, Ye.h)(), (0, re.S)("wasm").length > 0, be())
+    function Ft() {
+      return dt(gt(), (0, Gt.d)(), (0, et.Q)("wasm").length > 0, Nt())
     }
 
-    function ye() {
-      return Je ??= (0, Ne.s)(Te(We(), null, !1, be()).chunkCap), Je
+    function nt() {
+      return Pt ??= (0, Kt.l)(dt(gt(), null, !1, Nt()).chunkCap), Pt
     }
-    const Ie = "wasmMemoryRecord",
-      He = {
+    const vt = "wasmMemoryRecord",
+      Zt = {
         halvedAt: null,
         reloadSpent: !1
       };
 
-    function se() {
-      let ee = null;
+    function yt() {
+      let tt = null;
       try {
-        var Qe;
-        ee = JSON.parse(null !== (Qe = (0, oe.l)((0, oe.v)(), Ie)) && void 0 !== Qe ? Qe : "null")
+        var pt;
+        tt = JSON.parse(null !== (pt = (0, kt.p)((0, kt.t)(), vt)) && void 0 !== pt ? pt : "null")
       } catch {
-        return He
+        return Zt
       }
-      if ("object" !== typeof ee || null === ee) return He;
+      if ("object" !== typeof tt || null === tt) return Zt;
       const {
-        halvedAt: je,
-        reloadSpent: le
-      } = ee;
+        halvedAt: ht,
+        reloadSpent: Lt
+      } = tt;
       return {
-        halvedAt: "number" === typeof je && Number.isFinite(je) ? je : null,
-        reloadSpent: !0 === le
+        halvedAt: "number" === typeof ht && Number.isFinite(ht) ? ht : null,
+        reloadSpent: !0 === Lt
       }
     }
 
-    function be() {
-      return null !== se().halvedAt
+    function Nt() {
+      return null !== yt().halvedAt
     }
 
-    function de(ee) {
-      const Qe = (0, oe.v)(),
-        je = JSON.stringify(ee);
+    function wt(tt) {
+      const pt = (0, kt.t)(),
+        ht = JSON.stringify(tt);
       try {
-        null === Qe || void 0 === Qe || Qe.setItem(Ie, je)
+        null === pt || void 0 === pt || pt.setItem(vt, ht)
       } catch {
         return !1
       }
-      return (0, oe.l)(Qe, Ie) === je
+      return (0, kt.p)(pt, vt) === ht
     }
 
-    function ke() {
-      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const je = se();
-      return null === je.halvedAt ? de({
-        halvedAt: ee,
-        reloadSpent: Qe
-      }) ? (Je = null, qe = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : je.reloadSpent ? "spent" : de({
-        ...je,
+    function xt() {
+      let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        pt = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const ht = yt();
+      return null === ht.halvedAt ? wt({
+        halvedAt: tt,
+        reloadSpent: pt
+      }) ? (Pt = null, ut = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : ht.reloadSpent ? "spent" : wt({
+        ...ht,
         reloadSpent: !0
       }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
     }
 
-    function Oe() {
-      return qe ??= Ce(), qe
+    function Ht() {
+      return ut ??= Ft(), ut
     }
 
-    function Xe() {
-      var ee;
-      return (null !== (ee = qe) && void 0 !== ee ? ee : Ce()).basis
+    function Vt() {
+      var tt;
+      return (null !== (tt = ut) && void 0 !== tt ? tt : Ft()).basis
     }
 
-    function xe(ee, Qe) {
-      return ee.setChunkCap(Qe.chunkCap)
+    function ct(tt, pt) {
+      return tt.setChunkCap(pt.chunkCap)
     }
   },
-  39640: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Ke,
-      d: () => Re,
-      g: () => oe,
-      h: () => re
+  4e4: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => mt,
+      c: () => bt,
+      f: () => kt,
+      h: () => et
     });
-    var le = je(39329);
-    const Me = 216 * le.e,
-      ae = 92 * le.c,
-      Re = 64 * le.e,
-      ne = 136 * le.e,
-      Ye = 16 * le.e;
+    var Lt = ht(39671);
+    const Rt = 216 * Lt.g,
+      At = 92 * Lt.d,
+      bt = 64 * Lt.g,
+      Ut = 136 * Lt.g,
+      Gt = 16 * Lt.g;
 
-    function re() {
-      var ee, Qe;
-      return null !== (ee = null === (Qe = performance.memory) || void 0 === Qe ? void 0 : Qe.fS) && void 0 !== ee ? ee : null
+    function et() {
+      var tt, pt;
+      return null !== (tt = null === (pt = performance.memory) || void 0 === pt ? void 0 : pt.kY) && void 0 !== tt ? tt : null
     }
 
-    function oe(ee) {
-      return "floor" === ee ? ne : Re
+    function kt(tt) {
+      return "floor" === tt ? Ut : bt
     }
-    class Ke {
-      constructor(ee, Qe) {
-        this.budgetBytes = ee, this.reads = Qe, this.estimate = null, this.shedAt = null
+    class mt {
+      constructor(tt, pt) {
+        this.budgetBytes = tt, this.reads = pt, this.estimate = null, this.shedAt = null
       }
-      read(ee) {
-        var Qe;
-        const je = this.reads.storedChunks(),
-          le = this.reads.gpuBytes(),
-          Re = Math.max(null !== (Qe = this.reads.jsHeapBytes()) && void 0 !== Qe ? Qe : 0, this.reads.jsHeapFloorBytes),
-          ne = Me + ee + Re + le + je * ae;
+      read(tt) {
+        var pt;
+        const ht = this.reads.storedChunks(),
+          Lt = this.reads.gpuBytes(),
+          bt = Math.max(null !== (pt = this.reads.jsHeapBytes()) && void 0 !== pt ? pt : 0, this.reads.jsHeapFloorBytes),
+          Ut = Rt + tt + bt + Lt + ht * At;
         this.estimate = {
-          wasmBytes: ee,
-          jsHeapBytes: Re,
-          gpuBytes: le,
-          storedChunks: je,
-          totalBytes: ne
+          wasmBytes: tt,
+          jsHeapBytes: bt,
+          gpuBytes: Lt,
+          storedChunks: ht,
+          totalBytes: Ut
         }
       }
       last() {
@@ -403,311 +404,311 @@ export const modules = {
       }
       takeShed() {
         const {
-          estimate: ee,
-          budgetBytes: Qe,
-          shedAt: je
+          estimate: tt,
+          budgetBytes: pt,
+          shedAt: ht
         } = this;
-        return !(null === ee || null === Qe || ee.totalBytes < Qe || null !== je && ee.totalBytes < je + Ye) && (this.shedAt = ee.totalBytes, !0)
+        return !(null === tt || null === pt || tt.totalBytes < pt || null !== ht && tt.totalBytes < ht + Gt) && (this.shedAt = tt.totalBytes, !0)
       }
       describe() {
         const {
-          estimate: ee,
-          budgetBytes: Qe
+          estimate: tt,
+          budgetBytes: pt
         } = this;
-        return null === ee ? null : `estimate ${(0,le.j)(ee.totalBytes)} MiB of budget ${null===Qe?"none":(0,le.j)(Qe)}: wasm ${(0,le.j)(ee.wasmBytes)} js ${(0,le.j)(ee.jsHeapBytes)} gpu ${(0,le.j)(ee.gpuBytes)} chunks ${ee.storedChunks}`
+        return null === tt ? null : `estimate ${(0,Lt.j)(tt.totalBytes)} MiB of budget ${null===pt?"none":(0,Lt.j)(pt)}: wasm ${(0,Lt.j)(tt.wasmBytes)} js ${(0,Lt.j)(tt.jsHeapBytes)} gpu ${(0,Lt.j)(tt.gpuBytes)} chunks ${tt.storedChunks}`
       }
       snapshot() {
         const {
-          estimate: ee,
-          budgetBytes: Qe
+          estimate: tt,
+          budgetBytes: pt
         } = this;
         return {
-          ...null === ee ? {} : {
-            footprintMiB: Number((0, le.j)(ee.totalBytes)),
-            footprintJsMiB: Number((0, le.j)(ee.jsHeapBytes)),
-            gpuMiB: Number((0, le.j)(ee.gpuBytes)),
-            storedChunks: ee.storedChunks
+          ...null === tt ? {} : {
+            footprintMiB: Number((0, Lt.j)(tt.totalBytes)),
+            footprintJsMiB: Number((0, Lt.j)(tt.jsHeapBytes)),
+            gpuMiB: Number((0, Lt.j)(tt.gpuBytes)),
+            storedChunks: tt.storedChunks
           },
-          footprintBudgetMiB: null === Qe ? -1 : Number((0, le.j)(Qe))
+          footprintBudgetMiB: null === pt ? -1 : Number((0, Lt.j)(pt))
         }
       }
     }
   },
-  39643: (ee, Qe, je) => {
-    je.d(Qe, {
-      A: () => Fe,
-      C: () => ie,
-      b: () => ge,
-      j: () => ve,
-      n: () => Ke,
-      r: () => Se,
-      s: () => me,
-      w: () => Ge
+  40002: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Ct,
+      e: () => Qt,
+      f: () => mt,
+      j: () => Yt,
+      l: () => qt,
+      m: () => Dt,
+      o: () => Mt,
+      s: () => Tt
     });
-    var le = je(39329),
-      Me = je(39633);
-    const ae = 64 * le.c,
-      Re = 40 * le.e,
-      ne = 36 * le.e,
-      Ye = 20 * le.e,
-      re = 2 * le.e,
-      oe = 5 * le.e;
+    var Lt = ht(39671),
+      Rt = ht(39994);
+    const At = 64 * Lt.d,
+      bt = 40 * Lt.g,
+      Ut = 36 * Lt.g,
+      Gt = 20 * Lt.g,
+      et = 2 * Lt.g,
+      kt = 5 * Lt.g;
 
-    function Ke(ee) {
-      return "footprint" !== ee && "gcPressure" !== ee
+    function mt(tt) {
+      return "footprint" !== tt && "gcPressure" !== tt
     }
 
-    function ie(ee) {
-      return Ke(ee) ? "wasm memory was refused" : "gcPressure" === ee ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
+    function Tt(tt) {
+      return mt(tt) ? "wasm memory was refused" : "gcPressure" === tt ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
     }
-    const Ae = 2 * le.e,
-      we = 4 * le.e,
-      fe = 35 * le.e + Ae + we,
-      Ne = 6.5 * le.e,
-      Pe = 132.5 * le.c;
+    const Ot = 2 * Lt.g,
+      rt = 4 * Lt.g,
+      ft = 35 * Lt.g + Ot + rt,
+      Kt = 6.5 * Lt.g,
+      it = 132.5 * Lt.d;
 
-    function me(ee) {
-      const Qe = Ne + (0, Me.l)(ee) + ee * Pe;
-      return Math.ceil((2 * fe + Qe) / ae) * ae
+    function qt(tt) {
+      const pt = Kt + (0, Rt.i)(tt) + tt * it;
+      return Math.ceil((2 * ft + pt) / At) * At
     }
-    me(Me.e), le.e, le.e, le.e;
-    const pe = {
-        targetBytes: Re,
-        leastBytes: Ye
+    qt(Rt.b), Lt.g, Lt.g, Lt.g;
+    const ot = {
+        targetBytes: bt,
+        leastBytes: Gt
       },
-      ce = {
-        targetBytes: ne,
-        leastBytes: Ye
+      It = {
+        targetBytes: Ut,
+        leastBytes: Gt
       };
 
-    function ve(ee) {
+    function Qt(tt) {
       return {
-        targetBytes: ee,
+        targetBytes: tt,
         leastBytes: 0
       }
     }
 
-    function Se(ee) {
-      return ee >= Me.e ? pe : ce
+    function Yt(tt) {
+      return tt >= Rt.b ? ot : It
     }
-    const he = 2 * ae;
+    const Bt = 2 * At;
 
-    function Ge(ee, Qe, je) {
-      return ee + Qe + he > je
+    function Dt(tt, pt, ht) {
+      return tt + pt + Bt > ht
     }
-    const Fe = {
+    const Mt = {
       now: () => performance.now(),
-      requestIdle: "function" === typeof requestIdleCallback ? ee => {
-        requestIdleCallback(ee)
+      requestIdle: "function" === typeof requestIdleCallback ? tt => {
+        requestIdleCallback(tt)
       } : null
     };
-    class ge {
-      constructor(ee, Qe, je) {
-        let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Fe;
-        this.memory = ee, this.readPeakStoredChunks = Qe, this.onError = je, this.clock = le, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
+    class Ct {
+      constructor(tt, pt, ht) {
+        let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Mt;
+        this.memory = tt, this.readPeakStoredChunks = pt, this.onError = ht, this.clock = Lt, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
           reserves: 0,
           allocations: 0
         }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
       }
-      setShed(ee, Qe, je) {
+      setShed(tt, pt, ht) {
         this.shedding = {
-          shed: ee,
-          cK: Qe,
-          readDistanceInUse: je
+          shed: tt,
+          Km: pt,
+          readDistanceInUse: ht
         }
       }
       shedDistanceInUse() {
         return this.distanceInUse
       }
-      setFootprint(ee) {
-        this.footprint = ee
+      setFootprint(tt) {
+        this.footprint = tt
       }
-      setGcPressure(ee) {
+      setGcPressure(tt) {
         this.gcPressure = {
-          highEpisode: ee,
+          highEpisode: tt,
           shedEpisode: null,
           nextAt: null
         }
       }
-      setCeiling(ee) {
-        this.ceilingBytes = ee, this.call((() => {
-          this.memory.setCeiling(ee)
+      setCeiling(tt) {
+        this.ceilingBytes = tt, this.call((() => {
+          this.memory.setCeiling(tt)
         }), void 0)
       }
-      ceilingMayRefuse(ee, Qe) {
-        var je;
-        return Ge(this.memory.memoryBytes(), ee, null !== (je = this.ceilingBytes) && void 0 !== je ? je : Qe)
+      ceilingMayRefuse(tt, pt) {
+        var ht;
+        return Dt(this.memory.memoryBytes(), tt, null !== (ht = this.ceilingBytes) && void 0 !== ht ? ht : pt)
       }
-      reserveAtJoin(ee) {
+      reserveAtJoin(tt) {
         let {
-          targetBytes: Qe,
-          leastBytes: je
-        } = ee;
-        const le = this.memory.memoryBytes(),
-          Me = le + je,
-          ae = Math.max(Qe + (this.ballastOn() ? oe : 0), Me),
-          Re = this.call((() => this.memory.reserveUpFront(ae) ? "target" : ae > Me && this.memory.reserveUpFront(Me) ? "least" : "none"), "none");
+          targetBytes: pt,
+          leastBytes: ht
+        } = tt;
+        const Lt = this.memory.memoryBytes(),
+          Rt = Lt + ht,
+          At = Math.max(pt + (this.ballastOn() ? kt : 0), Rt),
+          bt = this.call((() => this.memory.reserveUpFront(At) ? "target" : At > Rt && this.memory.reserveUpFront(Rt) ? "least" : "none"), "none");
         if (this.stopped) return !1;
-        if ("target" !== Re) {
-          const ee = "least" === Re ? `took ${Me} bytes instead` : "frames grow it in steps";
-          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${ae} bytes was refused at ${le} bytes; ${ee}`)
+        if ("target" !== bt) {
+          const tt = "least" === bt ? `took ${Rt} bytes instead` : "frames grow it in steps";
+          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${At} bytes was refused at ${Lt} bytes; ${tt}`)
         }
-        return this.joinReserveTaken = Re, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== Re && this.shedFor("joinReserve"), "none" !== Re
+        return this.joinReserveTaken = bt, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== bt && this.shedFor("joinReserve"), "none" !== bt
       }
       afterFrame() {
         if (this.stopped) return;
-        const ee = this.clock.now(),
-          Qe = null !== this.stepsHeldUntil && ee >= this.stepsHeldUntil;
-        if (Qe && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
-        if (null === this.stepsHeldUntil && ee >= this.ballastCheckAt && (this.takeBallast(ee), this.stopped)) return;
-        const je = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
-          le = Qe && "now" === je ? "none" : je,
+        const tt = this.clock.now(),
+          pt = null !== this.stepsHeldUntil && tt >= this.stepsHeldUntil;
+        if (pt && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
+        if (null === this.stepsHeldUntil && tt >= this.ballastCheckAt && (this.takeBallast(tt), this.stopped)) return;
+        const ht = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
+          Lt = pt && "now" === ht ? "none" : ht,
           {
-            requestIdle: Me
+            requestIdle: Rt
           } = this.clock;
-        "now" === le || null !== this.pendingSince && ee - this.pendingSince >= 500 ? this.step() : "idle" === le && null === this.pendingSince && (null === Me ? this.step() : (this.pendingSince = ee, Me((() => {
+        "now" === Lt || null !== this.pendingSince && tt - this.pendingSince >= 500 ? this.step() : "idle" === Lt && null === this.pendingSince && (null === Rt ? this.step() : (this.pendingSince = tt, Rt((() => {
           null !== this.pendingSince && this.step()
-        })))), ee - this.statsAt >= 1e3 && (this.statsAt = ee, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(ee))
+        })))), tt - this.statsAt >= 1e3 && (this.statsAt = tt, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(tt))
       }
       refreshStats() {
         this.call((() => {
-          var ee, Qe;
-          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (Qe = this.shedding.readDistanceInUse()) && void 0 !== Qe ? Qe : this.distanceInUse);
-          null === (ee = this.footprint) || void 0 === ee || ee.read(this.memory.memoryBytes() + this.workersMemoryBytes())
+          var tt, pt;
+          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (pt = this.shedding.readDistanceInUse()) && void 0 !== pt ? pt : this.distanceInUse);
+          null === (tt = this.footprint) || void 0 === tt || tt.read(this.memory.memoryBytes() + this.workersMemoryBytes())
         }), void 0)
       }
       stop() {
         this.stopped = !0, this.pendingSince = null
       }
-      noteMeshWorker(ee, Qe) {
-        this.noteWorker(`Mesh${ee}`, Qe)
+      noteMeshWorker(tt, pt) {
+        this.noteWorker(`Mesh${tt}`, pt)
       }
-      meshWorkerGone(ee) {
-        this.workerGone(`Mesh${ee}`)
+      meshWorkerGone(tt) {
+        this.workerGone(`Mesh${tt}`)
       }
-      noteWorldgen(ee) {
-        this.noteWorker("Worldgen", ee)
+      noteWorldgen(tt) {
+        this.noteWorker("Worldgen", tt)
       }
       worldgenGone() {
         this.workerGone("Worldgen")
       }
-      noteWorker(ee, Qe) {
-        const je = this.workers.get(ee);
-        null !== je && void 0 !== je && je.gone && (this.replacedRefusals.reserves += je.stats.reservesRefused, this.replacedRefusals.allocations += je.stats.allocationsRefused), this.workers.set(ee, {
-          stats: Qe,
+      noteWorker(tt, pt) {
+        const ht = this.workers.get(tt);
+        null !== ht && void 0 !== ht && ht.gone && (this.replacedRefusals.reserves += ht.stats.reservesRefused, this.replacedRefusals.allocations += ht.stats.allocationsRefused), this.workers.set(tt, {
+          stats: pt,
           gone: !1
         })
       }
-      workerGone(ee) {
-        const Qe = this.workers.get(ee);
-        Qe && (Qe.gone = !0)
+      workerGone(tt) {
+        const pt = this.workers.get(tt);
+        pt && (pt.gone = !0)
       }
       details() {
-        var ee, Qe;
-        const je = this.memory.memoryBytes(),
-          Me = {
-            wasmMemoryNow: `${(0,le.j)(je)} MiB`,
-            wasmMemoryMiB: String(Math.floor(je / le.e))
+        var tt, pt;
+        const ht = this.memory.memoryBytes(),
+          Rt = {
+            wasmMemoryNow: `${(0,Lt.j)(ht)} MiB`,
+            wasmMemoryMiB: String(Math.floor(ht / Lt.g))
           };
-        null !== this.joinReserveTaken && (Me.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (Me.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
-        const ae = this.main;
-        if (ae) {
-          Me.wasmMemoryMain = te(ae);
-          const ee = Math.max(0, ae.peakLiveBytes - this.ballastPeakBytes),
-            Qe = 0 === this.peakStoredChunks ? "-" : (ee / this.peakStoredChunks / le.c).toFixed(1);
-          Me.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${Qe} KiB`
+        null !== this.joinReserveTaken && (Rt.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (Rt.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
+        const At = this.main;
+        if (At) {
+          Rt.wasmMemoryMain = jt(At);
+          const tt = Math.max(0, At.peakLiveBytes - this.ballastPeakBytes),
+            pt = 0 === this.peakStoredChunks ? "-" : (tt / this.peakStoredChunks / Lt.d).toFixed(1);
+          Rt.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${pt} KiB`
         }
-        for (const [le, {
-            stats: ne,
-            gone: Ye
-          }] of this.workers) Me[`wasmMemory${le}`] = te(ne) + (Ye ? " (gone)" : "");
-        const Re = null !== (ee = null === (Qe = this.footprint) || void 0 === Qe ? void 0 : Qe.describe()) && void 0 !== ee ? ee : null;
-        return null !== Re && (Me.wasmMemoryFootprint = Re), Me
+        for (const [Lt, {
+            stats: Ut,
+            gone: Gt
+          }] of this.workers) Rt[`wasmMemory${Lt}`] = jt(Ut) + (Gt ? " (gone)" : "");
+        const bt = null !== (tt = null === (pt = this.footprint) || void 0 === pt ? void 0 : pt.describe()) && void 0 !== tt ? tt : null;
+        return null !== bt && (Rt.wasmMemoryFootprint = bt), Rt
       }
       pageKillSnapshot() {
-        var ee, Qe, je, Me, ae;
-        let Re = (null !== (ee = null === (Qe = this.main) || void 0 === Qe ? void 0 : Qe.reservesRefused) && void 0 !== ee ? ee : 0) + this.replacedRefusals.reserves,
-          ne = (null !== (je = null === (Me = this.main) || void 0 === Me ? void 0 : Me.allocationsRefused) && void 0 !== je ? je : 0) + this.replacedRefusals.allocations;
+        var tt, pt, ht, Rt, At;
+        let bt = (null !== (tt = null === (pt = this.main) || void 0 === pt ? void 0 : pt.reservesRefused) && void 0 !== tt ? tt : 0) + this.replacedRefusals.reserves,
+          Ut = (null !== (ht = null === (Rt = this.main) || void 0 === Rt ? void 0 : Rt.allocationsRefused) && void 0 !== ht ? ht : 0) + this.replacedRefusals.allocations;
         for (const {
-            stats: le
+            stats: Lt
           }
-          of this.workers.values()) Re += le.reservesRefused, ne += le.allocationsRefused;
+          of this.workers.values()) bt += Lt.reservesRefused, Ut += Lt.allocationsRefused;
         return {
-          wasmMainMiB: Number((0, le.j)(this.memory.memoryBytes())),
-          wasmWorkersMiB: Number((0, le.j)(this.workersMemoryBytes())),
+          wasmMainMiB: Number((0, Lt.j)(this.memory.memoryBytes())),
+          wasmWorkersMiB: Number((0, Lt.j)(this.workersMemoryBytes())),
           peakStoredChunks: this.peakStoredChunks,
-          refusedReserves: Re,
-          refusedAllocations: ne,
+          refusedReserves: bt,
+          refusedAllocations: Ut,
           sheds: this.sheds,
-          ...null === (ae = this.footprint) || void 0 === ae ? void 0 : ae.snapshot()
+          ...null === (At = this.footprint) || void 0 === At ? void 0 : At.snapshot()
         }
       }
       workersMemoryBytes() {
-        let ee = 0;
+        let tt = 0;
         for (const {
-            stats: Qe,
-            gone: je
+            stats: pt,
+            gone: ht
           }
-          of this.workers.values()) ee += je ? 0 : Qe.memoryBytes;
-        return ee
+          of this.workers.values()) tt += ht ? 0 : pt.memoryBytes;
+        return tt
       }
       checkFootprint() {
         null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
       }
-      checkGcPressure(ee) {
-        const Qe = this.gcPressure;
-        if (null === Qe) return;
-        if (null !== Qe.nextAt || "undefined" !== typeof document && document.hidden || (Qe.nextAt = ee + 6e4), null === Qe.nextAt || ee < Qe.nextAt) return;
+      checkGcPressure(tt) {
+        const pt = this.gcPressure;
+        if (null === pt) return;
+        if (null !== pt.nextAt || "undefined" !== typeof document && document.hidden || (pt.nextAt = tt + 6e4), null === pt.nextAt || tt < pt.nextAt) return;
         if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
-        const je = Qe.highEpisode();
-        null !== je && je !== Qe.shedEpisode && (Qe.shedEpisode = je, Qe.nextAt = ee + 3e4, this.shedFor("gcPressure"))
+        const ht = pt.highEpisode();
+        null !== ht && ht !== pt.shedEpisode && (pt.shedEpisode = ht, pt.nextAt = tt + 3e4, this.shedFor("gcPressure"))
       }
       step() {
-        this.pendingSince = null, this.call((() => this.memory.reserveAhead(re)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
+        this.pendingSince = null, this.call((() => this.memory.reserveAhead(et)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
       }
       ballastOn() {
         return null !== this.shedding
       }
-      takeBallast(ee) {
+      takeBallast(tt) {
         if (!this.ballastOn() || null === this.joinReserveTaken) return;
-        this.ballastCheckAt = ee + 1e3;
-        const Qe = this.call((() => this.memory.takeBallast()), 0);
-        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, Qe)
+        this.ballastCheckAt = tt + 1e3;
+        const pt = this.call((() => this.memory.takeBallast()), 0);
+        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, pt)
       }
       takePressure() {
         return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
       }
-      stopSteps(ee) {
-        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${ee}: frames grow on demand from here`)
+      stopSteps(tt) {
+        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${tt}: frames grow on demand from here`)
       }
-      shedFor(ee) {
+      shedFor(tt) {
         const {
-          shedding: Qe
+          shedding: pt
         } = this;
-        if (null === Qe) return;
+        if (null === pt) return;
         this.pendingSince = null;
-        const je = this.call((() => Qe.shed(ee)), null);
+        const ht = this.call((() => pt.shed(tt)), null);
         if (this.stopped) return;
-        if (null === je) return void(Ke(ee) && this.stopSteps("nothing is left to shed"));
-        this.sheds++, this.shedCap = je, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
-        const le = "gcPressure" === ee ? ++this.gcSheds : this.sheds - this.gcSheds;
-        Qe.cK(ee, le, this.details())
+        if (null === ht) return void(mt(tt) && this.stopSteps("nothing is left to shed"));
+        this.sheds++, this.shedCap = ht, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
+        const Lt = "gcPressure" === tt ? ++this.gcSheds : this.sheds - this.gcSheds;
+        pt.Km(tt, Lt, this.details())
       }
-      call(ee, Qe) {
-        if (this.stopped) return Qe;
+      call(tt, pt) {
+        if (this.stopped) return pt;
         try {
-          return ee()
-        } catch (je) {
-          return this.stop(), this.onError(je), Qe
+          return tt()
+        } catch (ht) {
+          return this.stop(), this.onError(ht), pt
         }
       }
     }
 
-    function te(ee) {
-      const Qe = (ee, Qe) => `${ee}/${(0,le.j)(Qe)}`;
-      return `memory ${(0,le.j)(ee.memoryBytes)} live ${(0,le.j)(ee.liveBytes)} peak ${(0,le.j)(ee.peakLiveBytes)} unused ${(0,le.j)(ee.unusedBytes)} ceiling ${(0,le.j)(ee.ceilingBytes)} MiB; grows upFront ${Qe(ee.grows.upFront,ee.grownBytes.upFront)} ahead ${Qe(ee.grows.ahead,ee.grownBytes.ahead)} inFrame ${Qe(ee.grows.onDemandInFrame,ee.grownBytes.onDemandInFrame)} other ${Qe(ee.grows.onDemand,ee.grownBytes.onDemand)}; refused reserves ${ee.reservesRefused} allocations ${ee.allocationsRefused}`
+    function jt(tt) {
+      const pt = (tt, pt) => `${tt}/${(0,Lt.j)(pt)}`;
+      return `memory ${(0,Lt.j)(tt.memoryBytes)} live ${(0,Lt.j)(tt.liveBytes)} peak ${(0,Lt.j)(tt.peakLiveBytes)} unused ${(0,Lt.j)(tt.unusedBytes)} ceiling ${(0,Lt.j)(tt.ceilingBytes)} MiB; grows upFront ${pt(tt.grows.upFront,tt.grownBytes.upFront)} ahead ${pt(tt.grows.ahead,tt.grownBytes.ahead)} inFrame ${pt(tt.grows.onDemandInFrame,tt.grownBytes.onDemandInFrame)} other ${pt(tt.grows.onDemand,tt.grownBytes.onDemand)}; refused reserves ${tt.reservesRefused} allocations ${tt.allocationsRefused}`
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

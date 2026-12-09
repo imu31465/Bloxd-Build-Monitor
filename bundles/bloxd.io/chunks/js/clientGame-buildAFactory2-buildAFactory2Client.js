@@ -1,183 +1,183 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  40440: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Ne,
-      e: () => me,
-      f: () => Ae,
-      h: () => ce,
-      i: () => ie,
-      j: () => pe,
-      l: () => Pe
+  40774: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Kt,
+      i: () => qt,
+      j: () => Ot,
+      k: () => It,
+      l: () => Tt,
+      m: () => ot,
+      q: () => it
     });
-    var le = je(37090),
-      Me = je(3916),
-      ae = je(3923),
-      Re = je(11034),
-      ne = je(1765),
-      Ye = je(39934),
-      re = je(69),
-      oe = je(89),
-      Ke = je(1515);
+    var Lt = ht(37430),
+      Rt = ht(3981),
+      At = ht(3986),
+      bt = ht(11320),
+      Ut = ht(1760),
+      Gt = ht(40267),
+      et = ht(64),
+      kt = ht(77),
+      mt = ht(1504);
 
-    function ie() {
-      var ee;
-      return (0, ne.f)(Me.g, (0, Me.D)()), (0, Ke.jsx)(Ke.Fragment, {
-        children: null === (ee = (0, Me.D)()) || void 0 === ee ? void 0 : ee.content
+    function Tt() {
+      var tt;
+      return (0, Ut.i)(Rt.e, (0, Rt.v)()), (0, mt.jsx)(mt.Fragment, {
+        children: null === (tt = (0, Rt.v)()) || void 0 === tt ? void 0 : tt.content
       })
     }
 
-    function Ae(ee) {
-      var Qe;
+    function Ot(tt) {
+      var pt;
       let {
-        show: je
-      } = ee;
-      (0, ne.f)(Me.g, (0, Me.D)());
-      const Ye = null === (Qe = (0, Me.D)()) || void 0 === Qe ? void 0 : Qe.menu;
-      return (0, re.useEffect)((() => {
-        var ee;
-        je || (null === Ye || void 0 === Ye || null === (ee = Ye.onClose) || void 0 === ee || ee.call(Ye), (0, ae.p)())
-      }), [je, Ye]), (0, re.useEffect)((() => je ? (0, Re.f)(ae.y, ae.f) : void 0), [je]), (0, Ke.jsx)(le.e, {
-        showing: je,
+        show: ht
+      } = tt;
+      (0, Ut.i)(Rt.e, (0, Rt.v)());
+      const Gt = null === (pt = (0, Rt.v)()) || void 0 === pt ? void 0 : pt.menu;
+      return (0, et.useEffect)((() => {
+        var tt;
+        ht || (null === Gt || void 0 === Gt || null === (tt = Gt.onClose) || void 0 === tt || tt.call(Gt), (0, At.r)())
+      }), [ht, Gt]), (0, et.useEffect)((() => ht ? (0, bt.d)(At.B, At.g) : void 0), [ht]), (0, mt.jsx)(Lt.c, {
+        showing: ht,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Ye || void 0 === Ye ? void 0 : Ye.content
+        children: null === Gt || void 0 === Gt ? void 0 : Gt.content
       })
     }
-    const we = new Map;
+    const rt = new Map;
 
-    function fe(ee) {
-      let Qe = we.get(ee);
-      return Qe || (Qe = new Ye.d, we.set(ee, Qe)), Qe
+    function ft(tt) {
+      let pt = rt.get(tt);
+      return pt || (pt = new Gt.d, rt.set(tt, pt)), pt
     }
 
-    function Ne(ee) {
+    function Kt(tt) {
       let {
-        placement: Qe = "bottom"
-      } = ee;
-      const je = (0, re.useRef)(null);
-      return (0, re.useLayoutEffect)((() => fe(Qe).claim(je.current)), [Qe]), (0, Ke.jsx)("div", {
-        ref: je,
-        id: `clientGameHud-${Qe}`,
+        placement: pt = "bottom"
+      } = tt;
+      const ht = (0, et.useRef)(null);
+      return (0, et.useLayoutEffect)((() => ft(pt).claim(ht.current)), [pt]), (0, mt.jsx)("div", {
+        ref: ht,
+        id: `clientGameHud-${pt}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Pe(ee) {
-      return (0, Ye.h)(fe(ee))
+    function it(tt) {
+      return (0, Gt.h)(ft(tt))
     }
 
-    function me(ee) {
+    function qt(tt) {
       let {
-        children: Qe,
-        placement: je = "bottom"
-      } = ee;
-      const le = Pe(je);
-      return le ? (0, oe.createPortal)(Qe, le) : null
+        children: pt,
+        placement: ht = "bottom"
+      } = tt;
+      const Lt = it(ht);
+      return Lt ? (0, kt.createPortal)(pt, Lt) : null
     }
-    const pe = new Ye.d;
+    const ot = new Gt.d;
 
-    function ce() {
-      const ee = (0, Ye.h)(pe);
-      return (0, Ke.jsx)("div", {
+    function It() {
+      const tt = (0, Gt.h)(ot);
+      return (0, mt.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === ee ? void 0 : {
-          "--top-hud-floor": `${ee}px`
+        style: null === tt ? void 0 : {
+          "--top-hud-floor": `${tt}px`
         },
-        children: (0, Ke.jsx)(Ne, {
+        children: (0, mt.jsx)(Kt, {
           placement: "topCentre"
         })
       })
     }
   },
-  37090: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => ae
+  37430: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => At
     });
-    var le = je(6156),
-      Me = je(6160);
+    var Lt = ht(6443),
+      Rt = ht(6450);
 
-    function ae(ee) {
+    function At(tt) {
       let {
-        children: Qe,
-        showing: je,
-        globallyUniqueKey: ae,
-        alwaysMountChildren: Re = !1,
-        doGameplayStartStopOnShow: ne = !0,
-        keepsMovement: Ye = !1
-      } = ee;
-      return (0, Me.b)(!0, je, ae, Ye), (0, le.d)(ne, je), je || Re ? Qe : null
+        children: pt,
+        showing: ht,
+        globallyUniqueKey: At,
+        alwaysMountChildren: bt = !1,
+        doGameplayStartStopOnShow: Ut = !0,
+        keepsMovement: Gt = !1
+      } = tt;
+      return (0, Rt.b)(!0, ht, At, Gt), (0, Lt.d)(Ut, ht), ht || bt ? pt : null
     }
   },
-  11034: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => ae,
-      f: () => Me
+  11320: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => At,
+      d: () => Rt
     });
-    let le = null;
-    const Me = function(ee) {
-        const Qe = {
-          cycle: ee,
+    let Lt = null;
+    const Rt = function(tt) {
+        const pt = {
+          cycle: tt,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return le = Qe, () => {
-          le === Qe && (le = null)
+        return Lt = pt, () => {
+          Lt === pt && (Lt = null)
         }
       },
-      ae = () => {
-        var ee;
-        return null !== (ee = le) && void 0 !== ee && ee.canCycle() ? le.cycle : null
+      At = () => {
+        var tt;
+        return null !== (tt = Lt) && void 0 !== tt && tt.canCycle() ? Lt.cycle : null
       }
   },
-  40597: (ee, Qe, je) => {
-    je.d(Qe, {
-      c: () => Me,
-      f: () => ae
+  40933: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Rt,
+      f: () => At
     });
-    const le = new Map;
+    const Lt = new Map;
 
-    function Me(ee) {
-      var Qe;
-      return null === ee ? null : null !== (Qe = le.get(ee)) && void 0 !== Qe ? Qe : null
+    function Rt(tt) {
+      var pt;
+      return null === tt ? null : null !== (pt = Lt.get(tt)) && void 0 !== pt ? pt : null
     }
 
-    function ae(ee, Qe) {
-      return le.set(ee, Qe), () => {
-        le.get(ee) === Qe && le.delete(ee)
+    function At(tt, pt) {
+      return Lt.set(tt, pt), () => {
+        Lt.get(tt) === pt && Lt.delete(tt)
       }
     }
   },
-  42399: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => Re
+  42725: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => bt
     });
-    var le = je(42406);
-    const Me = [0, 0, 0];
-    class ae {
-      constructor(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Me;
-        this.pool = ee, this.origin = Qe, this.count = 0, this.free = []
+    var Lt = ht(42727);
+    const Rt = [0, 0, 0];
+    class At {
+      constructor(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rt;
+        this.pool = tt, this.origin = pt, this.count = 0, this.free = []
       }
       take() {
-        var ee;
-        const Qe = null !== (ee = this.free.pop()) && void 0 !== ee ? ee : this.count++;
-        return Qe >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, Qe + 1)), this.hide(Qe), Qe
+        var tt;
+        const pt = null !== (tt = this.free.pop()) && void 0 !== tt ? tt : this.count++;
+        return pt >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, pt + 1)), this.hide(pt), pt
       }
-      release(ee) {
-        this.hide(ee), this.free.push(ee)
+      release(tt) {
+        this.hide(tt), this.free.push(tt)
       }
-      write(ee, Qe, je, Me) {
+      write(tt, pt, ht, Rt) {
         const {
-          records: ae
+          records: At
         } = this.pool, {
-          origin: Re
-        } = this, ne = ee * le.b;
-        ae[ne] = Qe - Re[0], ae[ne + 1] = je - Re[1], ae[ne + 2] = Me - Re[2], ae[ne + le.e] = 0, this.pool.markDirty(ee)
+          origin: bt
+        } = this, Ut = tt * Lt.e;
+        At[Ut] = pt - bt[0], At[Ut + 1] = ht - bt[1], At[Ut + 2] = Rt - bt[2], At[Ut + Lt.g] = 0, this.pool.markDirty(tt)
       }
-      hide(ee) {
-        this.pool.records[ee * le.b + le.e] = 1, this.pool.markDirty(ee)
+      hide(tt) {
+        this.pool.records[tt * Lt.e + Lt.g] = 1, this.pool.markDirty(tt)
       }
       commit() {
         this.pool.commit(this.count)
@@ -186,86 +186,86 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class Re {
-      constructor(ee, Qe, je) {
-        this.api = ee, this.model = Qe, this.initialCapacity = je, this.kinds = new Map, this.origin = [0, 0, 0]
+    class bt {
+      constructor(tt, pt, ht) {
+        this.api = tt, this.model = pt, this.initialCapacity = ht, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(ee) {
-        let Qe = this.kinds.get(ee);
-        if (void 0 === Qe) {
-          const je = this.api.createInstancePool({
+      kindOf(tt) {
+        let pt = this.kinds.get(tt);
+        if (void 0 === pt) {
+          const ht = this.api.createInstancePool({
             ...this.model,
-            item: ee
+            item: tt
           }, this.initialCapacity);
-          null === je || void 0 === je || je.setOrigin(this.origin[0], this.origin[1], this.origin[2]), Qe = je && new ae(je, this.origin), this.kinds.set(ee, Qe)
+          null === ht || void 0 === ht || ht.setOrigin(this.origin[0], this.origin[1], this.origin[2]), pt = ht && new At(ht, this.origin), this.kinds.set(tt, pt)
         }
-        return Qe
+        return pt
       }
-      follow(ee) {
+      follow(tt) {
         const {
-          origin: Qe
+          origin: pt
         } = this;
-        if (Math.abs(ee[0] - Qe[0]) <= 512 && Math.abs(ee[1] - Qe[1]) <= 512 && Math.abs(ee[2] - Qe[2]) <= 512) return !1;
-        Qe[0] = Math.floor(ee[0]), Qe[1] = Math.floor(ee[1]), Qe[2] = Math.floor(ee[2]);
-        for (const je of this.kinds.values()) null === je || void 0 === je || je.pool.setOrigin(Qe[0], Qe[1], Qe[2]);
+        if (Math.abs(tt[0] - pt[0]) <= 512 && Math.abs(tt[1] - pt[1]) <= 512 && Math.abs(tt[2] - pt[2]) <= 512) return !1;
+        pt[0] = Math.floor(tt[0]), pt[1] = Math.floor(tt[1]), pt[2] = Math.floor(tt[2]);
+        for (const ht of this.kinds.values()) null === ht || void 0 === ht || ht.pool.setOrigin(pt[0], pt[1], pt[2]);
         return !0
       }
       commit() {
-        for (const ee of this.kinds.values()) null === ee || void 0 === ee || ee.commit()
+        for (const tt of this.kinds.values()) null === tt || void 0 === tt || tt.commit()
       }
       dispose() {
-        for (const ee of this.kinds.values()) null === ee || void 0 === ee || ee.dispose();
+        for (const tt of this.kinds.values()) null === tt || void 0 === tt || tt.dispose();
         this.kinds.clear()
       }
     }
   },
-  39934: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => Me,
-      h: () => ae
+  40267: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Rt,
+      h: () => At
     });
-    var le = je(69);
-    class Me {
+    var Lt = ht(64);
+    class Rt {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(ee) {
-        if (ee !== this.value) {
-          this.value = ee;
-          for (const ee of this.listeners) ee()
+      set(tt) {
+        if (tt !== this.value) {
+          this.value = tt;
+          for (const tt of this.listeners) tt()
         }
       }
-      claim(ee) {
-        return this.set(ee), () => {
-          this.value === ee && this.set(null)
+      claim(tt) {
+        return this.set(tt), () => {
+          this.value === tt && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(ee) {
-        return this.listeners.add(ee), () => {
-          this.listeners.delete(ee)
+      subscribe(tt) {
+        return this.listeners.add(tt), () => {
+          this.listeners.delete(tt)
         }
       }
     }
 
-    function ae(ee) {
-      const [Qe, je] = (0, le.useState)((() => ee.get()));
-      return (0, le.useEffect)((() => (je(ee.get()), ee.subscribe((() => {
-        je(ee.get())
-      })))), [ee]), Qe
+    function At(tt) {
+      const [pt, ht] = (0, Lt.useState)((() => tt.get()));
+      return (0, Lt.useEffect)((() => (ht(tt.get()), tt.subscribe((() => {
+        ht(tt.get())
+      })))), [tt]), pt
     }
   },
-  42347: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => ae,
-      h: () => we
+  42676: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => At,
+      h: () => rt
     });
-    var le = je(862),
-      Me = je(41491);
-    const ae = 1.2,
-      Re = {
+    var Lt = ht(864),
+      Rt = ht(41846);
+    const At = 1.2,
+      bt = {
         poseRig: "golem",
         physicsBodyDimensions: {
           width: .5,
@@ -277,10 +277,10 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        RK: .5,
-        xMe: !1
+        He: .5,
+        JRt: !1
       },
-      ne = {
+      Ut = {
         physicsBodyDimensions: {
           width: .5,
           height: 2.5
@@ -291,24 +291,24 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        RK: .5,
-        xMe: !1
+        He: .5,
+        JRt: !1
       },
-      Ye = {
+      Gt = {
         physicsBodyDimensions: {
-          width: le.h.SP,
-          height: le.h.hP
+          width: Lt.e.Bi,
+          height: Lt.e.Di
         },
         hitBoxDimensions: {
-          width: le.h.SP + .4,
-          height: le.h.hP + .6
+          width: Lt.e.Bi + .4,
+          height: Lt.e.Di + .6
         },
-        eyeHeight: le.h.hP * le.h.playerEyeToHeightRatio,
-        rideHeight: le.h.hP - .3,
-        RK: .5,
-        xMe: !1
+        eyeHeight: Lt.e.Di * Lt.e.playerEyeToHeightRatio,
+        rideHeight: Lt.e.Di - .3,
+        He: .5,
+        JRt: !1
       },
-      re = {
+      et = {
         physicsBodyDimensions: {
           width: .5,
           height: .95
@@ -319,10 +319,10 @@ export const modules = {
         },
         eyeHeight: .9,
         rideHeight: .5,
-        RK: .5,
-        xMe: !1
+        He: .5,
+        JRt: !1
       },
-      oe = {
+      kt = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.8
@@ -333,10 +333,10 @@ export const modules = {
         },
         eyeHeight: 1.3,
         rideHeight: 1.3,
-        RK: .5,
-        xMe: !1
+        He: .5,
+        JRt: !1
       },
-      Ke = {
+      mt = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -347,10 +347,10 @@ export const modules = {
         },
         eyeHeight: 1.9,
         rideHeight: 1,
-        RK: .5,
-        xMe: !1
+        He: .5,
+        JRt: !1
       },
-      ie = {
+      Tt = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -361,24 +361,24 @@ export const modules = {
         },
         eyeHeight: 2,
         rideHeight: 1.8,
-        RK: .5,
-        xMe: !1
+        He: .5,
+        JRt: !1
       },
-      Ae = {
+      Ot = {
         Player: {
           defaultName: "Player",
           physicsBodyDimensions: {
-            width: le.h.SP,
-            height: le.h.hP
+            width: Lt.e.Bi,
+            height: Lt.e.Di
           },
           hitBoxDimensions: {
-            width: le.h.SP + .4,
-            height: le.h.hP + .6
+            width: Lt.e.Bi + .4,
+            height: Lt.e.Di + .6
           },
-          eyeHeight: le.h.hP * le.h.playerEyeToHeightRatio,
-          rideHeight: le.h.hP - .1,
-          RK: Me.e.RK,
-          xMe: !0
+          eyeHeight: Lt.e.Di * Lt.e.playerEyeToHeightRatio,
+          rideHeight: Lt.e.Di - .1,
+          He: Rt.f.He,
+          JRt: !0
         },
         Pig: {
           poseNameRise: {
@@ -394,8 +394,8 @@ export const modules = {
           },
           eyeHeight: .8,
           rideHeight: .5,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         Cow: {
           physicsBodyDimensions: {
@@ -408,8 +408,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: 1,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         Sheep: {
           physicsBodyDimensions: {
@@ -422,8 +422,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: .8,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         Horse: {
           physicsBodyDimensions: {
@@ -436,23 +436,23 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: .9,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         Camel: {
-          modelScale: ae,
+          modelScale: At,
           physicsBodyDimensions: {
-            width: .5 * ae,
-            height: 2.1 * ae
+            width: .5 * At,
+            height: 2.1 * At
           },
           hitBoxDimensions: {
-            width: 1.6 * ae,
-            height: 2.3 * ae
+            width: 1.6 * At,
+            height: 2.3 * At
           },
-          eyeHeight: 2.1 * ae,
-          rideHeight: 1.5 * ae,
-          RK: .5,
-          xMe: !1
+          eyeHeight: 2.1 * At,
+          rideHeight: 1.5 * At,
+          He: .5,
+          JRt: !1
         },
         Slime: {
           physicsBodyDimensions: {
@@ -465,37 +465,37 @@ export const modules = {
           },
           eyeHeight: .5,
           rideHeight: .5,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
-        "Cave Golem": Re,
+        "Cave Golem": bt,
         "Draugr Zombie": {
-          ...Ye,
+          ...Gt,
           defaultPose: "zombie"
         },
-        "Draugr Skeleton": Ye,
-        "Frost Golem": Re,
+        "Draugr Skeleton": Gt,
+        "Frost Golem": bt,
         "Frost Zombie": {
-          ...Ye,
+          ...Gt,
           defaultPose: "zombie"
         },
-        "Frost Skeleton": Ye,
+        "Frost Skeleton": Gt,
         "Draugr Knight": {
           physicsBodyDimensions: {
-            width: le.h.SP,
-            height: le.h.hP
+            width: Lt.e.Bi,
+            height: Lt.e.Di
           },
           hitBoxDimensions: {
-            width: le.h.SP + .4,
+            width: Lt.e.Bi + .4,
             height: 2.8
           },
           eyeHeight: 1.9,
           rideHeight: 1.8,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
-        Wolf: re,
-        Bear: oe,
+        Wolf: et,
+        Bear: kt,
         Deer: {
           physicsBodyDimensions: {
             width: .5,
@@ -507,10 +507,10 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: .8,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
-        Stag: Ke,
+        Stag: mt,
         "Gold Watermelon Stag": {
           physicsBodyDimensions: {
             width: .5,
@@ -522,10 +522,10 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 1,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
-        Gorilla: ie,
+        Gorilla: Tt,
         Wildcat: {
           physicsBodyDimensions: {
             width: .5,
@@ -537,16 +537,16 @@ export const modules = {
           },
           eyeHeight: .55,
           rideHeight: .4,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
-        "Draugr Huntress": Ye,
-        "Magma Golem": Re,
-        "Spirit Golem": Re,
-        "Spirit Wolf": re,
-        "Spirit Bear": oe,
-        "Spirit Stag": Ke,
-        "Spirit Gorilla": ie,
+        "Draugr Huntress": Gt,
+        "Magma Golem": bt,
+        "Spirit Golem": bt,
+        "Spirit Wolf": et,
+        "Spirit Bear": kt,
+        "Spirit Stag": mt,
+        "Spirit Gorilla": Tt,
         "Draugr Warper": {
           physicsBodyDimensions: {
             width: .5,
@@ -558,8 +558,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.8,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         "Frost Wraith": {
           poseRig: "wraith",
@@ -573,8 +573,8 @@ export const modules = {
           },
           eyeHeight: 2.3,
           rideHeight: 2.6,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         "Draugr Reaver": {
           physicsBodyDimensions: {
@@ -587,22 +587,22 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.5,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         NPC: {
           physicsBodyDimensions: {
-            width: le.h.SP,
-            height: le.h.hP
+            width: Lt.e.Bi,
+            height: Lt.e.Di
           },
           hitBoxDimensions: {
-            width: le.h.SP + .4,
-            height: le.h.hP + .6
+            width: Lt.e.Bi + .4,
+            height: Lt.e.Di + .6
           },
-          eyeHeight: le.h.hP * le.h.playerEyeToHeightRatio,
-          rideHeight: le.h.hP - .1,
-          RK: .5,
-          xMe: !1
+          eyeHeight: Lt.e.Di * Lt.e.playerEyeToHeightRatio,
+          rideHeight: Lt.e.Di - .1,
+          He: .5,
+          JRt: !1
         },
         67: {
           physicsBodyDimensions: {
@@ -615,22 +615,22 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 2.5,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         "Bobino Musculino": {
           physicsBodyDimensions: {
-            width: le.h.SP,
-            height: le.h.hP
+            width: Lt.e.Bi,
+            height: Lt.e.Di
           },
           hitBoxDimensions: {
-            width: le.h.SP + .4,
-            height: le.h.hP + .6
+            width: Lt.e.Bi + .4,
+            height: Lt.e.Di + .6
           },
-          eyeHeight: le.h.hP * le.h.playerEyeToHeightRatio,
-          rideHeight: le.h.hP - .1,
-          RK: .5,
-          xMe: !1
+          eyeHeight: Lt.e.Di * Lt.e.playerEyeToHeightRatio,
+          rideHeight: Lt.e.Di - .1,
+          He: .5,
+          JRt: !1
         },
         "Capitano Explovissimo": {
           physicsBodyDimensions: {
@@ -643,8 +643,8 @@ export const modules = {
           },
           eyeHeight: 1.5,
           rideHeight: 2,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         "Desert Fennec": {
           physicsBodyDimensions: {
@@ -657,8 +657,8 @@ export const modules = {
           },
           eyeHeight: .65,
           rideHeight: .6,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         "Armour Collector": {
           physicsBodyDimensions: {
@@ -671,8 +671,8 @@ export const modules = {
           },
           eyeHeight: 3.1,
           rideHeight: 3.6,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         "Furnace Knight": {
           physicsBodyDimensions: {
@@ -685,8 +685,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.45,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         "Lil Knight": {
           physicsBodyDimensions: {
@@ -699,8 +699,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.5,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         "Glass Gremlin": {
           physicsBodyDimensions: {
@@ -713,8 +713,8 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.55,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         "Glass Bro": {
           physicsBodyDimensions: {
@@ -727,8 +727,8 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: 2.1,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         "Lord Vulcan": {
           physicsBodyDimensions: {
@@ -741,16 +741,16 @@ export const modules = {
           },
           eyeHeight: 4.1,
           rideHeight: 5.4,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         Zombie: {
-          ...Ye,
+          ...Gt,
           defaultPose: "zombie"
         },
-        Skeleton: Ye,
+        Skeleton: Gt,
         Mummy: {
-          ...Ye,
+          ...Gt,
           defaultPose: "zombie"
         },
         Scorpion: {
@@ -764,8 +764,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .9,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         Vulcanite: {
           physicsBodyDimensions: {
@@ -778,8 +778,8 @@ export const modules = {
           },
           eyeHeight: 1.6,
           rideHeight: 2.1,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         "Evil Tome": {
           physicsBodyDimensions: {
@@ -792,8 +792,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .95,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         "Magma Toad": {
           physicsBodyDimensions: {
@@ -806,8 +806,8 @@ export const modules = {
           },
           eyeHeight: 1,
           rideHeight: 1.1,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         Stalker: {
           physicsBodyDimensions: {
@@ -820,8 +820,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.5,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
         Crone: {
           turnRate: 1.2,
@@ -835,17 +835,17 @@ export const modules = {
           },
           eyeHeight: 2.7,
           rideHeight: 2.8,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         },
-        "Iron Guardian": ne,
-        "Gold Guardian": ne,
-        "Diamond Guardian": ne,
-        "Moonstone Guardian": ne,
-        "Iron Goofy Golem": ne,
-        "Gold Goofy Golem": ne,
-        "Diamond Goofy Golem": ne,
-        "Moonstone Goofy Golem": ne,
+        "Iron Guardian": Ut,
+        "Gold Guardian": Ut,
+        "Diamond Guardian": Ut,
+        "Moonstone Guardian": Ut,
+        "Iron Goofy Golem": Ut,
+        "Gold Goofy Golem": Ut,
+        "Diamond Goofy Golem": Ut,
+        "Moonstone Goofy Golem": Ut,
         "Tiki Terror": {
           poseRig: "tiki",
           physicsBodyDimensions: {
@@ -858,52 +858,52 @@ export const modules = {
           },
           eyeHeight: 3.9,
           rideHeight: 4.3,
-          RK: .5,
-          xMe: !1
+          He: .5,
+          JRt: !1
         }
       };
 
-    function we(ee) {
-      return Ae[ee]
+    function rt(tt) {
+      return Ot[tt]
     }
   },
-  42315: (ee, Qe, je) => {
-    je.d(Qe, {
-      D: () => Se,
-      G: () => he,
-      K: () => ve,
-      N: () => ce,
-      P: () => ie,
-      Q: () => fe,
-      U: () => Pe,
-      Y: () => Me,
-      e: () => oe,
-      h: () => Ye,
-      l: () => pe,
-      p: () => re,
-      s: () => ne,
-      w: () => Re,
-      x: () => ae,
-      z: () => Ae
+  42627: (tt, pt, ht) => {
+    ht.d(pt, {
+      C: () => Bt,
+      E: () => Qt,
+      G: () => It,
+      K: () => Tt,
+      L: () => ft,
+      M: () => it,
+      O: () => Rt,
+      b: () => kt,
+      c: () => Gt,
+      g: () => ot,
+      j: () => et,
+      n: () => Ut,
+      r: () => bt,
+      v: () => At,
+      y: () => Ot,
+      z: () => Yt
     });
-    var le = je(11724);
+    var Lt = ht(12013);
 
-    function Me(ee) {
-      return Math.floor(ee).toLocaleString("en-US")
+    function Rt(tt) {
+      return Math.floor(tt).toLocaleString("en-US")
     }
-    const ae = 2e3,
-      Re = .005,
-      ne = .001,
-      Ye = 2,
-      re = "Fluid Tank",
-      oe = "Coolant Mixer",
-      Ke = 144;
+    const At = 2e3,
+      bt = .005,
+      Ut = .001,
+      Gt = 2,
+      et = "Fluid Tank",
+      kt = "Coolant Mixer",
+      mt = 144;
 
-    function ie(ee) {
-      const Qe = ee.split("|")[0];
-      return (0, le.k)(Qe) ? Qe === le.e ? "cryo" : "water" : null
+    function Tt(tt) {
+      const pt = tt.split("|")[0];
+      return (0, Lt.n)(pt) ? pt === Lt.d ? "cryo" : "water" : null
     }
-    const Ae = [
+    const Ot = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -911,43 +911,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      we = 63;
+      rt = 63;
 
-    function fe(ee) {
-      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const je = Qe ? function(ee, Qe, je) {
-        const le = Ae.findIndex((le => {
-          let [Me, ae, Re] = le;
-          return Me === ee && ae === Qe && Re === je
+    function ft(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const ht = pt ? function(tt, pt, ht) {
+        const Lt = Ot.findIndex((Lt => {
+          let [Rt, At, bt] = Lt;
+          return Rt === tt && At === pt && bt === ht
         }));
-        return le < 0 ? 0 : 1 << le
-      }(Qe[0], Qe[1], Qe[2]) : 0;
-      return "maker" === ee ? {
-        kind: ee,
-        faces: je
-      } : "user" === ee ? {
-        kind: ee,
-        faces: we & ~je
+        return Lt < 0 ? 0 : 1 << Lt
+      }(pt[0], pt[1], pt[2]) : 0;
+      return "maker" === tt ? {
+        kind: tt,
+        faces: ht
+      } : "user" === tt ? {
+        kind: tt,
+        faces: rt & ~ht
       } : {
-        kind: ee,
-        faces: we
+        kind: tt,
+        faces: rt
       }
     }
 
-    function Ne(ee) {
-      return "pipe" === ee || "tank" === ee || "maker" === ee
+    function Kt(tt) {
+      return "pipe" === tt || "tank" === tt || "maker" === tt
     }
 
-    function Pe(ee, Qe, je) {
-      return 0 !== (ee.faces & 1 << je) && 0 !== (Qe.faces & 1 << (1 ^ je)) && (Ne(ee.kind) || Ne(Qe.kind))
+    function it(tt, pt, ht) {
+      return 0 !== (tt.faces & 1 << ht) && 0 !== (pt.faces & 1 << (1 ^ ht)) && (Kt(tt.kind) || Kt(pt.kind))
     }
-    const me = (ee, Qe, je, le) => ({
-        input: ee,
-        inputAmount: le,
-        output: Qe,
-        outputAmount: je
+    const qt = (tt, pt, ht, Lt) => ({
+        input: tt,
+        inputAmount: Lt,
+        output: pt,
+        outputAmount: ht
       }),
-      pe = {
+      ot = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -966,7 +966,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [me("Uranium Grit", "Uranium Pellet", 1, 12), me("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [qt("Uranium Grit", "Uranium Pellet", 1, 12), qt("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -987,32 +987,32 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [me("Biomass", "", 0, 1)],
+          recipes: [qt("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: Ke,
+          cryoMade: mt,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function ce(ee, Qe) {
-      return 1e3 * (null !== Qe && void 0 !== Qe ? Qe : 0) / ee.opMs
+    function It(tt, pt) {
+      return 1e3 * (null !== pt && void 0 !== pt ? pt : 0) / tt.opMs
     }
 
-    function ve(ee) {
-      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const je = ce(pe["Coolant Mixer"], Ke) * Qe;
-      return ee <= 0 ? 0 : Math.ceil(ee / je - 1e-9)
+    function Qt(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const ht = It(ot["Coolant Mixer"], mt) * pt;
+      return tt <= 0 ? 0 : Math.ceil(tt / ht - 1e-9)
     }
-    const Se = "baf2Water",
-      he = "baf2WaterRequest"
+    const Yt = "baf2Water",
+      Bt = "baf2WaterRequest"
   },
-  40862: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => le
+  41186: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Lt
     });
-    const le = {
+    const Lt = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1172,35 +1172,35 @@ export const modules = {
       }
     }
   },
-  42307: (ee, Qe, je) => {
-    je.d(Qe, {
-      b: () => Fe,
-      f: () => ce,
-      j: () => pe
+  42624: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Mt,
+      f: () => It,
+      h: () => ot
     });
-    var le = je(11649),
-      Me = je(11662),
-      ae = je(11724),
-      Re = je(42315),
-      ne = je(11718);
-    const Ye = (0, Re.Q)("pipe"),
-      re = (0, Re.Q)("tank"),
-      oe = (0, Re.Q)("port"),
-      Ke = "Reactor Port";
+    var Lt = ht(11932),
+      Rt = ht(11959),
+      At = ht(12013),
+      bt = ht(42627),
+      Ut = ht(12010);
+    const Gt = (0, bt.L)("pipe"),
+      et = (0, bt.L)("tank"),
+      kt = (0, bt.L)("port"),
+      mt = "Reactor Port";
 
-    function ie(ee, Qe, je) {
-      const le = new Set([ae.i, ae.e, Ke, ...Qe, ...je, ...ee ? [Re.p] : []]);
+    function Tt(tt, pt, ht) {
+      const Lt = new Set([At.h, At.d, mt, ...pt, ...ht, ...tt ? [bt.j] : []]);
       return {
-        makers: new Set(Qe),
-        roots: le
+        makers: new Set(pt),
+        roots: Lt
       }
     }
-    const Ae = {
-        water: ie(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Re.e]),
-        cryo: ie(!1, [Re.e], [])
+    const Ot = {
+        water: Tt(!0, ["Condenser"], ["Centrifuge", "Synthesizer", bt.b]),
+        cryo: Tt(!1, [bt.b], [])
       },
-      we = new Set([...Ae.water.roots, ...Ae.cryo.roots]),
-      fe = {
+      rt = new Set([...Ot.water.roots, ...Ot.cryo.roots]),
+      ft = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -1208,120 +1208,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      Ne = Me.i.map((ee => fe[ee])),
-      Pe = Ne.map((ee => {
-        let [Qe, je, le] = ee;
-        return Re.z.findIndex((ee => {
-          let [Me, ae, Re] = ee;
-          return Me === Qe && ae === je && Re === le
+      Kt = Rt.h.map((tt => ft[tt])),
+      it = Kt.map((tt => {
+        let [pt, ht, Lt] = tt;
+        return bt.y.findIndex((tt => {
+          let [Rt, At, bt] = tt;
+          return Rt === pt && At === ht && bt === Lt
         }))
       }));
 
-    function me(ee) {
-      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const je = le.l[ee],
-        Me = null === je || void 0 === je ? void 0 : je.meta.rootName,
-        ie = Ae[Qe];
-      if (!Me || !ie.roots.has(Me)) return null;
-      if ((0, ae.k)(Me)) return (0, Re.P)(je.name) === Qe ? Ye : null;
-      if (Me === Re.p) return re;
-      if (Me === Ke) return je.name.endsWith("|Water") ? oe : null;
-      const [we, fe] = ne.c[(je.meta.rot || 1) - 1];
-      return (0, Re.Q)(ie.makers.has(Me) ? "maker" : "user", [-we, 0, -fe])
+    function qt(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const ht = Lt.g[tt],
+        Rt = null === ht || void 0 === ht ? void 0 : ht.meta.rootName,
+        Tt = Ot[pt];
+      if (!Rt || !Tt.roots.has(Rt)) return null;
+      if ((0, At.n)(Rt)) return (0, bt.K)(ht.name) === pt ? Gt : null;
+      if (Rt === bt.j) return et;
+      if (Rt === mt) return ht.name.endsWith("|Water") ? kt : null;
+      const [rt, ft] = Ut.d[(ht.meta.rot || 1) - 1];
+      return (0, bt.L)(Tt.makers.has(Rt) ? "maker" : "user", [-rt, 0, -ft])
     }
 
-    function pe(ee, Qe, je, Me) {
-      let ae = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function ot(tt, pt, ht, Rt) {
+      let At = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: ne
-      } = Ae[ae];
-      return Ne.some(((re, oe) => {
-        var Ke, ie;
-        let [Ae, we, fe] = re;
-        const Ne = ee(Qe + Ae, je + we, Me + fe),
-          pe = me(Ne, ae);
-        return null !== pe && ne.has(null !== (Ke = null === (ie = le.l[Ne]) || void 0 === ie ? void 0 : ie.meta.rootName) && void 0 !== Ke ? Ke : "") && !(0, Re.U)(Ye, pe, Pe[oe])
+        makers: Ut
+      } = Ot[At];
+      return Kt.some(((et, kt) => {
+        var mt, Tt;
+        let [Ot, rt, ft] = et;
+        const Kt = tt(pt + Ot, ht + rt, Rt + ft),
+          ot = qt(Kt, At);
+        return null !== ot && Ut.has(null !== (mt = null === (Tt = Lt.g[Kt]) || void 0 === Tt ? void 0 : Tt.meta.rootName) && void 0 !== mt ? mt : "") && !(0, bt.M)(Gt, ot, it[kt])
       }))
     }
 
-    function ce(ee) {
-      const Qe = le.l[ee];
-      return Qe ? (0, Re.P)(Qe.name) : null
+    function It(tt) {
+      const pt = Lt.g[tt];
+      return pt ? (0, bt.K)(pt.name) : null
     }
-    let ve = null;
+    let Qt = null;
 
-    function Se(ee) {
-      if (!ve) {
-        ve = new Map;
-        for (const ee of ["water", "cryo"])
-          for (let Qe = 0; Qe < 64; Qe++)
-            for (const je of [!1, !0]) ve.set((0, ae.l)(ee, Qe, je), {
-              HA: ee,
-              mask: Qe,
-              full: je
+    function Yt(tt) {
+      if (!Qt) {
+        Qt = new Map;
+        for (const tt of ["water", "cryo"])
+          for (let pt = 0; pt < 64; pt++)
+            for (const ht of [!1, !0]) Qt.set((0, At.o)(tt, pt, ht), {
+              sO: tt,
+              mask: pt,
+              full: ht
             })
       }
-      return ve.get(ee)
+      return Qt.get(tt)
     }
-    const he = new Map(Array.from({
-      length: ae.j + 1
-    }, ((ee, Qe) => [(0, ae.o)(Qe), Qe])));
+    const Bt = new Map(Array.from({
+      length: At.l + 1
+    }, ((tt, pt) => [(0, At.s)(pt), pt])));
 
-    function Ge(ee, Qe, je, Me, ae, Re) {
-      return Ne.some(((ne, Ye) => {
-        var re, oe, Ke;
-        let [ie, Ae, we] = ne;
-        if (0 === (Re >> Ye & 1)) return !1;
-        const fe = null !== (re = null === (oe = le.l[ee(Qe + ie, je + Ae, Me + we)]) || void 0 === oe ? void 0 : oe.name) && void 0 !== re ? re : "",
-          Ne = Se(fe);
-        return Ne ? Ne.HA === ae && Ne.full : (null !== (Ke = function(ee) {
-          var Qe;
-          return null !== (Qe = he.get(ee)) && void 0 !== Qe ? Qe : null
-        }(fe)) && void 0 !== Ke ? Ke : 0) > 0
+    function Dt(tt, pt, ht, Rt, At, bt) {
+      return Kt.some(((Ut, Gt) => {
+        var et, kt, mt;
+        let [Tt, Ot, rt] = Ut;
+        if (0 === (bt >> Gt & 1)) return !1;
+        const ft = null !== (et = null === (kt = Lt.g[tt(pt + Tt, ht + Ot, Rt + rt)]) || void 0 === kt ? void 0 : kt.name) && void 0 !== et ? et : "",
+          Kt = Yt(ft);
+        return Kt ? Kt.sO === At && Kt.full : (null !== (mt = function(tt) {
+          var pt;
+          return null !== (pt = Bt.get(tt)) && void 0 !== pt ? pt : null
+        }(ft)) && void 0 !== mt ? mt : 0) > 0
       }))
     }
-    class Fe {
+    class Mt {
       constructor() {
-        this.reshapeOffsets = Ne
+        this.reshapeOffsets = Kt
       }
-      handles(ee) {
-        return null !== ce(ee)
+      handles(tt) {
+        return null !== It(tt)
       }
-      affects(ee) {
-        var Qe, je;
-        return we.has(null !== (Qe = null === (je = le.l[ee]) || void 0 === je ? void 0 : je.meta.rootName) && void 0 !== Qe ? Qe : "")
+      affects(tt) {
+        var pt, ht;
+        return rt.has(null !== (pt = null === (ht = Lt.g[tt]) || void 0 === ht ? void 0 : ht.meta.rootName) && void 0 !== pt ? pt : "")
       }
-      placedBy(ee) {
-        var Qe;
-        return (null === (Qe = le.l[ee]) || void 0 === Qe ? void 0 : Qe.meta.rootName) === ae.e ? ae.i : null
+      placedBy(tt) {
+        var pt;
+        return (null === (pt = Lt.g[tt]) || void 0 === pt ? void 0 : pt.meta.rootName) === At.d ? At.h : null
       }
-      shape(ee, Qe, je, Me, ne, re) {
-        var oe, Ke, ie;
-        const Ae = null !== (oe = null === (Ke = le.l[ne]) || void 0 === Ke ? void 0 : Ke.name) && void 0 !== oe ? oe : "",
-          we = re || Ae !== ae.i ? null !== (ie = (0, Re.P)(Ae)) && void 0 !== ie ? ie : "water" : function(ee, Qe, je, le) {
-            return Ne.some(((Me, ae) => {
-              let [ne, re, oe] = Me;
-              const Ke = me(ee(Qe + ne, je + re, le + oe), "cryo");
-              return null !== Ke && "port" !== Ke.kind && (0, Re.U)(Ye, Ke, Pe[ae])
+      shape(tt, pt, ht, Rt, Ut, et) {
+        var kt, mt, Tt;
+        const Ot = null !== (kt = null === (mt = Lt.g[Ut]) || void 0 === mt ? void 0 : mt.name) && void 0 !== kt ? kt : "",
+          rt = et || Ot !== At.h ? null !== (Tt = (0, bt.K)(Ot)) && void 0 !== Tt ? Tt : "water" : function(tt, pt, ht, Lt) {
+            return Kt.some(((Rt, At) => {
+              let [Ut, et, kt] = Rt;
+              const mt = qt(tt(pt + Ut, ht + et, Lt + kt), "cryo");
+              return null !== mt && "port" !== mt.kind && (0, bt.M)(Gt, mt, it[At])
             })) ? "cryo" : "water"
-          }(ee, Qe, je, Me),
-          fe = function(ee, Qe, je, le) {
-            let Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              ae = 0;
-            return Ne.forEach(((ne, re) => {
-              let [oe, Ke, ie] = ne;
-              const Ae = me(ee(Qe + oe, je + Ke, le + ie), Me);
-              Ae && (0, Re.U)(Ye, Ae, Pe[re]) && (ae |= 1 << re)
-            })), ae
-          }(ee, Qe, je, Me, we),
-          pe = re ? function(ee) {
-            var Qe;
-            return !0 === (null === (Qe = Se(ee)) || void 0 === Qe ? void 0 : Qe.full)
-          }(Ae) : Ge(ee, Qe, je, Me, we, fe);
-        return (0, le.p)((0, ae.l)(we, fe, pe))
+          }(tt, pt, ht, Rt),
+          ft = function(tt, pt, ht, Lt) {
+            let Rt = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              At = 0;
+            return Kt.forEach(((Ut, et) => {
+              let [kt, mt, Tt] = Ut;
+              const Ot = qt(tt(pt + kt, ht + mt, Lt + Tt), Rt);
+              Ot && (0, bt.M)(Gt, Ot, it[et]) && (At |= 1 << et)
+            })), At
+          }(tt, pt, ht, Rt, rt),
+          ot = et ? function(tt) {
+            var pt;
+            return !0 === (null === (pt = Yt(tt)) || void 0 === pt ? void 0 : pt.full)
+          }(Ot) : Dt(tt, pt, ht, Rt, rt, ft);
+        return (0, Lt.h)((0, At.o)(rt, ft, ot))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

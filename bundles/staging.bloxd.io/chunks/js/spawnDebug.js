@@ -1,64 +1,64 @@
 export const id = 72;
 export const ids = [72];
 export const modules = {
-  57556: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      POLL_MS: () => Me,
-      SpawnDebug: () => Ye,
-      WATCH_MS: () => ae
+  57917: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      POLL_MS: () => Rt,
+      SpawnDebug: () => Gt,
+      WATCH_MS: () => At
     });
-    var le = je(4462);
-    const Me = 250,
-      ae = 6e4;
+    var Lt = ht(2792);
+    const Rt = 250,
+      At = 6e4;
 
-    function Re(ee) {
-      return `${ee[0].toFixed(1)}, ${ee[1].toFixed(1)}, ${ee[2].toFixed(1)}`
+    function bt(tt) {
+      return `${tt[0].toFixed(1)}, ${tt[1].toFixed(1)}, ${tt[2].toFixed(1)}`
     }
 
-    function ne(ee) {
-      return ee ? "stored" : "NOT stored"
+    function Ut(tt) {
+      return tt ? "stored" : "NOT stored"
     }
-    class Ye {
-      constructor(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
-        this.source = ee, this.now = Qe, this.position = [NaN, NaN, NaN], this.timer = null, this.joinedMs = 0, this.spawnMs = -1
+    class Gt {
+      constructor(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
+        this.source = tt, this.now = pt, this.position = [NaN, NaN, NaN], this.timer = null, this.joinedMs = 0, this.spawnMs = -1
       }
       joined() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.now();
-        this.stop(), this.joinedMs = ee, this.spawnMs = -1, this.timer = setInterval((() => {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.now();
+        this.stop(), this.joinedMs = tt, this.spawnMs = -1, this.timer = setInterval((() => {
           this.poll()
-        }), Me)
+        }), Rt)
       }
       left() {
-        null !== this.timer && this.spawnMs >= 0 && (0, le.p)("spawn", `left ${Math.round(this.now()-this.spawnMs)} ms after spawn, before the chunks were stored`), this.stop()
+        null !== this.timer && this.spawnMs >= 0 && (0, Lt.j)("spawn", `left ${Math.round(this.now()-this.spawnMs)} ms after spawn, before the chunks were stored`), this.stop()
       }
       stop() {
         null !== this.timer && (clearInterval(this.timer), this.timer = null)
       }
-      chunks(ee) {
-        return [this.source.chunkLoaded(ee[0], ee[1], ee[2]), this.source.chunkLoaded(ee[0], ee[1] - 1, ee[2])]
+      chunks(tt) {
+        return [this.source.chunkLoaded(tt[0], tt[1], tt[2]), this.source.chunkLoaded(tt[0], tt[1] - 1, tt[2])]
       }
       poll() {
-        const ee = this.now(),
-          Qe = this.position,
-          je = this.source.position(Qe) && Number.isFinite(Qe[0]) && Number.isFinite(Qe[1]) && Number.isFinite(Qe[2]);
+        const tt = this.now(),
+          pt = this.position,
+          ht = this.source.position(pt) && Number.isFinite(pt[0]) && Number.isFinite(pt[1]) && Number.isFinite(pt[2]);
         if (this.spawnMs < 0) {
-          if (je) {
-            this.spawnMs = ee;
-            const [je, Me] = this.chunks(Qe);
-            (0, le.p)("spawn", `spawn at ${Re(Qe)}, ${Math.round(ee-this.joinedMs)} ms after join: chunk ${ne(je)}, chunk under ${ne(Me)}`), je && Me && this.stop()
-          } else ee - this.joinedMs >= ae && ((0, le.p)("spawn", `no spawn position ${ae/1e3} s after join`), this.stop());
+          if (ht) {
+            this.spawnMs = tt;
+            const [ht, Rt] = this.chunks(pt);
+            (0, Lt.j)("spawn", `spawn at ${bt(pt)}, ${Math.round(tt-this.joinedMs)} ms after join: chunk ${Ut(ht)}, chunk under ${Ut(Rt)}`), ht && Rt && this.stop()
+          } else tt - this.joinedMs >= At && ((0, Lt.j)("spawn", `no spawn position ${At/1e3} s after join`), this.stop());
           return
         }
-        const [Me, Ye] = je ? this.chunks(Qe) : [!1, !1];
-        if (Me && Ye)(0, le.p)("spawn", `chunk and chunk under stored ${Math.round(ee-this.spawnMs)} ms after spawn, at ${Re(Qe)}`), this.stop();
-        else if (ee - this.spawnMs >= ae) {
-          const ee = je ? `at ${Re(Qe)}: chunk ${ne(Me)}, chunk under ${ne(Ye)}` : "position unknown";
-          (0, le.p)("spawn", `chunks still not both stored ${ae/1e3} s after spawn, ${ee}`), this.stop()
+        const [Rt, Gt] = ht ? this.chunks(pt) : [!1, !1];
+        if (Rt && Gt)(0, Lt.j)("spawn", `chunk and chunk under stored ${Math.round(tt-this.spawnMs)} ms after spawn, at ${bt(pt)}`), this.stop();
+        else if (tt - this.spawnMs >= At) {
+          const tt = ht ? `at ${bt(pt)}: chunk ${Ut(Rt)}, chunk under ${Ut(Gt)}` : "position unknown";
+          (0, Lt.j)("spawn", `chunks still not both stored ${At/1e3} s after spawn, ${tt}`), this.stop()
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

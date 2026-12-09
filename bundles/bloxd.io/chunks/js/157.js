@@ -1,131 +1,131 @@
 export const id = 157;
 export const ids = [157];
 export const modules = {
-  8602: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ie,
-      h: () => Ae,
-      k: () => Ke,
-      n: () => we
+  8959: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Tt,
+      f: () => Ot,
+      h: () => mt,
+      i: () => rt
     });
-    var le = je(69),
-      Me = je(8588),
-      ae = je(1837),
-      Re = je(8583),
-      ne = je(8608),
-      Ye = je(1333);
-    const re = "shaderPackListingView",
-      oe = "shaderPackListingFilterOpen";
+    var Lt = ht(64),
+      Rt = ht(8950),
+      At = ht(1823),
+      bt = ht(8947),
+      Ut = ht(8963),
+      Gt = ht(1345);
+    const et = "shaderPackListingView",
+      kt = "shaderPackListingFilterOpen";
 
-    function Ke() {
-      var ee;
-      const [Qe, je] = (0, ne.d)(re, Me.K[0]);
-      return [null !== (ee = Me.K.find((ee => ee === Qe))) && void 0 !== ee ? ee : Me.K[0], je]
+    function mt() {
+      var tt;
+      const [pt, ht] = (0, Ut.d)(et, Rt.F[0]);
+      return [null !== (tt = Rt.F.find((tt => tt === pt))) && void 0 !== tt ? tt : Rt.F[0], ht]
     }
 
-    function ie() {
-      (0, le.useEffect)((() => () => {
-        window.location.pathname.startsWith(Re.W) || (0, Re.k)()
+    function Tt() {
+      (0, Lt.useEffect)((() => () => {
+        window.location.pathname.startsWith(bt.Q) || (0, bt.j)()
       }), [])
     }
 
-    function Ae() {
-      return (0, ne.d)(oe, !1)
+    function Ot() {
+      return (0, Ut.d)(kt, !1)
     }
 
-    function we() {
+    function rt() {
       const {
-        userContext: ee,
-        isUserContextUpdating: Qe
-      } = (0, Ye.c)(), [je, Me] = (0, le.useState)(null), Re = (0, le.useRef)(new Set);
+        userContext: tt,
+        isUserContextUpdating: pt
+      } = (0, Gt.d)(), [ht, Rt] = (0, Lt.useState)(null), bt = (0, Lt.useRef)(new Set);
 
-      function ne(ee, Qe) {
-        Me((je => {
-          const le = new Set(je);
-          return Qe ? le.add(ee) : le.delete(ee), le
+      function Ut(tt, pt) {
+        Rt((ht => {
+          const Lt = new Set(ht);
+          return pt ? Lt.add(tt) : Lt.delete(tt), Lt
         }))
       }
-      return (0, le.useEffect)((() => {
-        if (Qe) return;
-        let je = !1;
-        return ae.b.getFavouriteShaderPacks(ee).then((ee => {
-          je || Me(new Set(ee))
-        })).catch((ee => {
-          console.error("Failed to get favourite shader packs", ee), je || Me(new Set)
+      return (0, Lt.useEffect)((() => {
+        if (pt) return;
+        let ht = !1;
+        return At.d.getFavouriteShaderPacks(tt).then((tt => {
+          ht || Rt(new Set(tt))
+        })).catch((tt => {
+          console.error("Failed to get favourite shader packs", tt), ht || Rt(new Set)
         })), () => {
-          je = !0
+          ht = !0
         }
-      }), [ee, Qe]), {
-        isFavourite: ee => null === je ? null : je.has(ee),
-        toggle: function(Qe) {
-          if (null === je || Re.current.has(Qe)) return;
-          Re.current.add(Qe);
-          const le = !je.has(Qe);
-          ne(Qe, le), (le ? ae.b.favouriteShaderPack(ee, Qe) : ae.b.unfavouriteShaderPack(ee, Qe)).catch((ee => {
-            console.error("Failed to change a favourite shader pack", ee), ne(Qe, !le)
+      }), [tt, pt]), {
+        isFavourite: tt => null === ht ? null : ht.has(tt),
+        toggle: function(pt) {
+          if (null === ht || bt.current.has(pt)) return;
+          bt.current.add(pt);
+          const Lt = !ht.has(pt);
+          Ut(pt, Lt), (Lt ? At.d.favouriteShaderPack(tt, pt) : At.d.unfavouriteShaderPack(tt, pt)).catch((tt => {
+            console.error("Failed to change a favourite shader pack", tt), Ut(pt, !Lt)
           })).finally((() => {
-            Re.current.delete(Qe)
+            bt.current.delete(pt)
           }))
         }
       }
     }
   },
-  8583: (ee, Qe, je) => {
-    je.d(Qe, {
-      A: () => we,
-      E: () => Pe,
-      H: () => te,
-      J: () => oe,
-      M: () => ze,
-      O: () => fe,
-      S: () => ye,
-      T: () => We,
-      W: () => Re,
-      Z: () => Ce,
-      ab: () => Ye,
-      cb: () => ne,
-      e: () => me,
-      fb: () => qe,
-      g: () => Fe,
-      i: () => Ne,
-      ib: () => Je,
-      jb: () => pe,
-      k: () => ie,
-      kb: () => Be,
-      l: () => Ke,
-      m: () => Le,
-      p: () => Ae,
-      t: () => Te,
-      x: () => Ie
+  8947: (tt, pt, ht) => {
+    ht.d(pt, {
+      D: () => kt,
+      G: () => Xt,
+      I: () => ft,
+      K: () => nt,
+      N: () => gt,
+      Q: () => bt,
+      R: () => Ft,
+      V: () => Gt,
+      W: () => Ut,
+      _: () => ut,
+      cb: () => Pt,
+      d: () => qt,
+      f: () => Mt,
+      fb: () => ot,
+      h: () => Kt,
+      ib: () => lt,
+      j: () => Tt,
+      m: () => mt,
+      p: () => st,
+      t: () => Ot,
+      u: () => dt,
+      v: () => vt,
+      w: () => rt,
+      x: () => it,
+      z: () => jt
     });
-    var le = je(8588),
-      Me = je(713),
-      ae = je(6190);
-    const Re = "/shader-packs",
-      ne = `${Re}/publish`;
+    var Lt = ht(8950),
+      Rt = ht(707),
+      At = ht(6486);
+    const bt = "/shader-packs",
+      Ut = `${bt}/publish`;
 
-    function Ye(ee) {
-      return `${Re}/${encodeURIComponent(ee)}`
+    function Gt(tt) {
+      return `${bt}/${encodeURIComponent(tt)}`
     }
-    let re = null;
+    let et = null;
 
-    function oe(ee) {
-      re = ee
-    }
-
-    function Ke() {
-      return re
+    function kt(tt) {
+      et = tt
     }
 
-    function ie() {
-      re = null
+    function mt() {
+      return et
     }
 
-    function Ae(ee) {
-      return ee.playerHasRank("developer") || ee.playerHasRank("admin")
+    function Tt() {
+      et = null
     }
-    const we = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      fe = {
+
+    function Ot(tt) {
+      return tt.playerHasRank("developer") || tt.playerHasRank("admin")
+    }
+    const rt = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      ft = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -134,89 +134,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function Ne(ee, Qe) {
-      return ee.withFeatures.includes(Qe) ? "with" : ee.withoutFeatures.includes(Qe) ? "without" : null
+    function Kt(tt, pt) {
+      return tt.withFeatures.includes(pt) ? "with" : tt.withoutFeatures.includes(pt) ? "without" : null
     }
 
-    function Pe(ee) {
-      return null === ee ? "with" : "with" === ee ? "without" : null
+    function it(tt) {
+      return null === tt ? "with" : "with" === tt ? "without" : null
     }
 
-    function me(ee) {
-      return "with" === ee ? "only" : null === ee ? "include" : void 0
+    function qt(tt) {
+      return "with" === tt ? "only" : null === tt ? "include" : void 0
     }
 
-    function pe(ee, Qe) {
-      const je = Ne(ee, Qe),
-        le = ee => ee.filter((ee => ee !== Qe));
+    function ot(tt, pt) {
+      const ht = Kt(tt, pt),
+        Lt = tt => tt.filter((tt => tt !== pt));
       return {
-        withFeatures: null === je ? [...ee.withFeatures, Qe] : le(ee.withFeatures),
-        withoutFeatures: "with" === je ? [...ee.withoutFeatures, Qe] : le(ee.withoutFeatures)
+        withFeatures: null === ht ? [...tt.withFeatures, pt] : Lt(tt.withFeatures),
+        withoutFeatures: "with" === ht ? [...tt.withoutFeatures, pt] : Lt(tt.withoutFeatures)
       }
     }
-    const ce = "section",
-      ve = "sort",
-      Se = "filters",
-      he = "q",
-      Ge = "banned",
-      Fe = "popular",
-      ge = "strict";
+    const It = "section",
+      Qt = "sort",
+      Yt = "filters",
+      Bt = "q",
+      Dt = "banned",
+      Mt = "popular",
+      Ct = "strict";
 
-    function te(ee) {
-      var Qe, je, Me;
-      const Re = ee.get(ce),
-        ne = (null !== (Qe = ee.get(Se)) && void 0 !== Qe ? Qe : ge).split(","),
-        Ye = ee.get(Ge);
+    function jt(tt) {
+      var pt, ht, Rt;
+      const bt = tt.get(It),
+        Ut = (null !== (pt = tt.get(Yt)) && void 0 !== pt ? pt : Ct).split(","),
+        Gt = tt.get(Dt);
       return {
-        section: "favourites" === Re || "mine" === Re ? Re : "explore",
-        sort: null !== (je = le.B.find((Qe => Qe === ee.get(ve)))) && void 0 !== je ? je : Fe,
-        withFeatures: we.filter((ee => ne.includes(ee) && !ne.includes(`-${ee}`))),
-        withoutFeatures: we.filter((ee => ne.includes(`-${ee}`))),
-        searchQuery: (null === (Me = ee.get(he)) || void 0 === Me ? void 0 : Me.slice(0, le.R)) || null,
-        pageNumber: (0, ae.e)(ee.get(ae.c)),
-        banned: "only" === Ye ? "with" : "include" === Ye ? null : "without"
+        section: "favourites" === bt || "mine" === bt ? bt : "explore",
+        sort: null !== (ht = Lt.v.find((pt => pt === tt.get(Qt)))) && void 0 !== ht ? ht : Mt,
+        withFeatures: rt.filter((tt => Ut.includes(tt) && !Ut.includes(`-${tt}`))),
+        withoutFeatures: rt.filter((tt => Ut.includes(`-${tt}`))),
+        searchQuery: (null === (Rt = tt.get(Bt)) || void 0 === Rt ? void 0 : Rt.slice(0, Lt.L)) || null,
+        pageNumber: (0, At.f)(tt.get(At.b)),
+        banned: "only" === Gt ? "with" : "include" === Gt ? null : "without"
       }
     }
 
-    function Be(ee, Qe) {
-      var je;
-      const le = Ue(Qe);
-      (0, ae.f)(ee, ce, "explore" === Qe.section ? null : Qe.section), (0, ae.f)(ee, ve, Qe.sort === Fe ? null : Qe.sort), (0, ae.f)(ee, Se, le === ge ? null : le), (0, ae.f)(ee, he, Qe.searchQuery), (0, ae.f)(ee, Ge, null !== (je = me(Qe.banned)) && void 0 !== je ? je : null), (0, ae.i)(ee, Qe.pageNumber)
+    function lt(tt, pt) {
+      var ht;
+      const Lt = Wt(pt);
+      (0, At.h)(tt, It, "explore" === pt.section ? null : pt.section), (0, At.h)(tt, Qt, pt.sort === Mt ? null : pt.sort), (0, At.h)(tt, Yt, Lt === Ct ? null : Lt), (0, At.h)(tt, Bt, pt.searchQuery), (0, At.h)(tt, Dt, null !== (ht = qt(pt.banned)) && void 0 !== ht ? ht : null), (0, At.k)(tt, pt.pageNumber)
     }
 
-    function ze(ee) {
-      const Qe = new URLSearchParams;
-      return Be(Qe, {
+    function Xt(tt) {
+      const pt = new URLSearchParams;
+      return lt(pt, {
         section: "explore",
-        sort: Fe,
-        withFeatures: "strict" === ee ? [ee] : [ee, "strict"],
+        sort: Mt,
+        withFeatures: "strict" === tt ? [tt] : [tt, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${Re}?${Qe.toString()}`
+      }), `${bt}?${pt.toString()}`
     }
 
-    function Le(ee) {
-      return Ue(ee) === ge
+    function st(tt) {
+      return Wt(tt) === Ct
     }
 
-    function Te(ee) {
-      return null !== ee.searchQuery || "with" === ee.banned || Ue(ee) !== ge
+    function dt(tt) {
+      return null !== tt.searchQuery || "with" === tt.banned || Wt(tt) !== Ct
     }
 
-    function Ue(ee) {
-      return we.flatMap((Qe => {
-        const je = Ne(ee, Qe);
-        return "with" === je ? [Qe] : "without" === je ? [`-${Qe}`] : []
+    function Wt(tt) {
+      return rt.flatMap((pt => {
+        const ht = Kt(tt, pt);
+        return "with" === ht ? [pt] : "without" === ht ? [`-${pt}`] : []
       })).join(",")
     }
-    const qe = {
+    const ut = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      Je = {
+      Pt = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -224,95 +224,95 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function We(ee) {
-      return Math.round(100 * Math.max(0, 1 - 1 / ee))
+    function gt(tt) {
+      return Math.round(100 * Math.max(0, 1 - 1 / tt))
     }
 
-    function Ce(ee, Qe, je, Me) {
-      const ae = [];
-      ee.isBanned && ae.push({
+    function Ft(tt, pt, ht, Rt) {
+      const At = [];
+      tt.isBanned && At.push({
         tone: "warning",
-        text: Me("shaderPackListing:ownerBanned"),
+        text: Rt("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: Re
-      } = ee;
-      if (null === ee.brokenError || Re && !Re.error || ae.push({
+        pending: bt
+      } = tt;
+      if (null === tt.brokenError || bt && !bt.error || At.push({
           tone: "warning",
-          text: Me("shaderPackListing:ownerBroken"),
-          detail: ee.brokenError
-        }), null !== Re && void 0 !== Re && Re.error) ae.push({
+          text: Rt("shaderPackListing:ownerBroken"),
+          detail: tt.brokenError
+        }), null !== bt && void 0 !== bt && bt.error) At.push({
         tone: "warning",
-        text: Me(Qe ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, le.n)(Re.error) ? null : Re.error
+        text: Rt(pt ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, Lt.k)(bt.error) ? null : bt.error
       });
-      else if (Re) {
-        const ee = null === Re.renderNotBefore ? 0 : Re.renderNotBefore - je,
-          le = String(Math.ceil(ee / 6e4)),
-          ne = Me(Qe ? ee > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : ee > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: le
+      else if (bt) {
+        const tt = null === bt.renderNotBefore ? 0 : bt.renderNotBefore - ht,
+          Lt = String(Math.ceil(tt / 6e4)),
+          Ut = Rt(pt ? tt > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : tt > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: Lt
           });
-        ae.push({
+        At.push({
           tone: "info",
-          text: ne,
+          text: Ut,
           detail: null
         })
       }
-      return ee.listed || ae.push({
+      return tt.listed || At.push({
         tone: "info",
-        text: Me("shaderPackListing:ownerUnlisted"),
+        text: Rt("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), ae
+      }), At
     }
 
-    function ye(ee) {
-      return Math.max(1, Math.round(ee / 1024))
+    function nt(tt) {
+      return Math.max(1, Math.round(tt / 1024))
     }
 
-    function Ie(ee, Qe, je) {
-      return ee instanceof Me.c && ee.errorMessageForUser ? ee.errorMessageForUser : Qe(je)
+    function vt(tt, pt, ht) {
+      return tt instanceof Rt.b && tt.errorMessageForUser ? tt.errorMessageForUser : pt(ht)
     }
   },
-  8608: (ee, Qe, je) => {
-    je.d(Qe, {
-      d: () => ae
+  8963: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => At
     });
-    var le = je(69),
-      Me = je(42);
+    var Lt = ht(64),
+      Rt = ht(39);
 
-    function ae(ee, Qe) {
-      var je;
-      const [ae, Re] = (0, le.useState)(null !== (je = Me.i.getItem(ee)) && void 0 !== je ? je : Qe);
-      return [ae, Qe => {
-        Me.i.setItem(ee, Qe), Re(Qe)
+    function At(tt, pt) {
+      var ht;
+      const [At, bt] = (0, Lt.useState)(null !== (ht = Rt.g.getItem(tt)) && void 0 !== ht ? ht : pt);
+      return [At, pt => {
+        Rt.g.setItem(tt, pt), bt(pt)
       }]
     }
   },
-  8588: (ee, Qe, je) => {
-    je.d(Qe, {
-      B: () => ae,
-      F: () => ne,
-      I: () => Re,
-      K: () => le,
-      N: () => ie,
-      R: () => oe,
-      U: () => ve,
-      W: () => Ke,
-      _: () => re,
-      d: () => fe,
-      f: () => Pe,
-      i: () => Ne,
-      l: () => Ae,
-      n: () => ce,
-      o: () => we,
-      q: () => he,
-      r: () => Ye,
-      u: () => Me,
-      y: () => Se
+  8950: (tt, pt, ht) => {
+    ht.d(pt, {
+      B: () => bt,
+      F: () => Lt,
+      I: () => Tt,
+      L: () => kt,
+      P: () => Qt,
+      Q: () => mt,
+      R: () => et,
+      b: () => ft,
+      c: () => it,
+      g: () => Kt,
+      h: () => Ot,
+      k: () => It,
+      o: () => rt,
+      q: () => Bt,
+      s: () => Gt,
+      t: () => Rt,
+      u: () => Yt,
+      v: () => At,
+      z: () => Ut
     });
-    const le = ["forest", "desert", "water", "night", "cave"];
-    const Me = {
+    const Lt = ["forest", "desert", "water", "night", "cave"];
+    const Rt = {
         full: {
           width: 3840,
           height: 2160
@@ -326,59 +326,59 @@ export const modules = {
           height: 360
         }
       },
-      ae = ["popular", "updated", "newest"],
-      Re = 3,
-      ne = 32,
-      Ye = 300;
+      At = ["popular", "updated", "newest"],
+      bt = 3,
+      Ut = 32,
+      Gt = 300;
 
-    function re(ee, Qe) {
-      return ee.slice(0, Qe).replace(/[\uD800-\uDBFF]$/, "")
+    function et(tt, pt) {
+      return tt.slice(0, pt).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const oe = 64,
-      Ke = 512,
-      ie = 18e5;
+    const kt = 64,
+      mt = 512,
+      Tt = 18e5;
 
-    function Ae(ee) {
-      const Qe = ee,
-        je = null === Qe || void 0 === Qe ? void 0 : Qe.files;
-      return "number" === typeof(null === Qe || void 0 === Qe ? void 0 : Qe.apiVersion) && "string" === typeof Qe.name && (null === Qe.author || "string" === typeof Qe.author) && (void 0 === Qe.keepCircleShadows || "boolean" === typeof Qe.keepCircleShadows) && "object" === typeof je && null !== je && Object.values(je).every((ee => "string" === typeof ee))
+    function Ot(tt) {
+      const pt = tt,
+        ht = null === pt || void 0 === pt ? void 0 : pt.files;
+      return "number" === typeof(null === pt || void 0 === pt ? void 0 : pt.apiVersion) && "string" === typeof pt.name && (null === pt.author || "string" === typeof pt.author) && (void 0 === pt.keepCircleShadows || "boolean" === typeof pt.keepCircleShadows) && "object" === typeof ht && null !== ht && Object.values(ht).every((tt => "string" === typeof tt))
     }
 
-    function we(ee, Qe) {
+    function rt(tt, pt) {
       return {
-        apiVersion: Qe.apiVersion,
-        name: ee.name,
-        author: ee.ownerName,
-        description: ee.description || null,
-        keepCircleShadows: !0 === Qe.keepCircleShadows
+        apiVersion: pt.apiVersion,
+        name: tt.name,
+        author: tt.ownerName,
+        description: tt.description || null,
+        keepCircleShadows: !0 === pt.keepCircleShadows
       }
     }
-    const fe = "Bloxdhub",
-      Ne = "https://bloxdhub.com/shaders";
+    const ft = "Bloxdhub",
+      Kt = "https://bloxdhub.com/shaders";
 
-    function Pe(ee) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(ee)}`
+    function it(tt) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(tt)}`
     }
-    const me = "Screenshot generation failed.",
-      pe = "Its screenshots couldn't be generated:";
+    const qt = "Screenshot generation failed.",
+      ot = "Its screenshots couldn't be generated:";
 
-    function ce(ee) {
-      var Qe;
-      return ee === me || null !== (Qe = null === ee || void 0 === ee ? void 0 : ee.startsWith(pe)) && void 0 !== Qe && Qe
-    }
-
-    function ve(ee, Qe) {
-      return `shaderPacks/${ee}/${Qe}.json`
+    function It(tt) {
+      var pt;
+      return tt === qt || null !== (pt = null === tt || void 0 === tt ? void 0 : tt.startsWith(ot)) && void 0 !== pt && pt
     }
 
-    function Se(ee, Qe, je, le) {
-      return null === Qe.renderId ? he(ee, Qe.baselineVersion, je, le) : `${ee}/${function(ee,Qe,je,le){return`shaderPacks/${ee}/${Qe}/${je}-${le}.webp`}(Qe.packId,Qe.renderId,je,le)}`
+    function Qt(tt, pt) {
+      return `shaderPacks/${tt}/${pt}.json`
     }
 
-    function he(ee, Qe, je, le) {
-      return `${ee}/${function(ee,Qe,je){return`shaderPacks/baseline/${ee}/${Qe}-${je}.webp`}(Qe,je,le)}`
+    function Yt(tt, pt, ht, Lt) {
+      return null === pt.renderId ? Bt(tt, pt.baselineVersion, ht, Lt) : `${tt}/${function(tt,pt,ht,Lt){return`shaderPacks/${tt}/${pt}/${ht}-${Lt}.webp`}(pt.packId,pt.renderId,ht,Lt)}`
+    }
+
+    function Bt(tt, pt, ht, Lt) {
+      return `${tt}/${function(tt,pt,ht){return`shaderPacks/baseline/${tt}/${pt}-${ht}.webp`}(pt,ht,Lt)}`
     }
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

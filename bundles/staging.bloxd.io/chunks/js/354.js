@@ -1,9 +1,632 @@
 export const id = 354;
 export const ids = [354];
 export const modules = {
-  55254: ee => {
-    ee.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAKGSURBVHic7Zk9bNNAFMf/MZFIwrUBCVVILF26tXNnKrEwIHViYSxLkNgIHxVCCFGgK6KwdOvClK1LRTuXBaF2i5BYkBBDoOGSGAkcBucF+2zHcXzGMX6/xbnn9y7n5/fu3fkKiMmr7Z2+s93r9Ubql8tlV7vVarna3W4XAFCpVMaSr9++VZhk3IQRx/h/oKiro9mjx/Z1TP320gNXe/7zS7fCtwDDgfzTxZuRx+iH1gg46NRx0Knr7DJxYkcA5bxhWvjRawMA5CkL+7IGAFgRWwAwbJOM7Ci3pWlF+l+yi4u2FIDjYZ04H3wa0eYAUbKziVJgpuyvd+nMJgADnUGbZnWyHxe1GkxK7quAdgfYbzg75D4CtM0B0rQcE17bc58mSGm65WlXgcQiYEVsearCvqxNXVWIHQG0thclA1dLrx13bN/+lRmY+T071LUGdmlXAa3rgDCmcYLU5gBa20fdDRK0to+6G4xL7qtAIe5+XiVr9rmPgKL6RSaMMA9nzZ4j4PzHFy7Bl++/RhpcODu6cGTNniNAXYFRW5XTWj1sxZY1+9xHADsg7QGkDTsg7QGkTVE9Yemes3ddZsBuTJWrZM0+9xGQezxHy+uPnvX9VW2ePLwbeBy9dmPbY3vtymmP3uXV654+GveWXLarT49iHXuPS+5TQMsnMb83T7zZ/QkA2Kgv4kRKVIVA8/3bflUIzC0sF/YaO762ew30ERAtOtHigI364vD3/c3jSLby3XMdQ5iYYljOq6j6QXPCndo8qkLEHV/iaP8sTg9+IqXurhNBS359bR4Oo4LynK5O1HtzC8v/ZKYfhZYI+HDc1NENwzAMwzAMwzAMwzAMwzAMwzAMkyR/AEdcALeTv4f4AAAAAElFTkSuQmCC","alphaCutoff":0.05,"vertices":[0.125,0.76263,0.2156,0.25,0.70644,0.0625,0.125,0.83144,0.1531,0.25,0.77526,0,0.125,0.65026,-0.0906,0,0.70644,0.0625,0.125,0.71907,-0.1531,0,0.77526,0,0.125,0.65026,-0.0906,0.25,0.70644,0.0625,0,0.70644,0.0625,0.125,0.76263,0.2156,0,0.77526,0,0.125,0.83144,0.1531,0.125,0.71907,-0.1531,0.25,0.77526,0,0,0.70644,0.0625,0.125,0.76263,0.2156,0,0.77526,0,0.125,0.83144,0.1531,0.25,0.70644,0.0625,0.125,0.65026,-0.0906,0.25,0.77526,0,0.125,0.71907,-0.1531,0.5,0.93119,0.6749,0.625,0.875,0.5218,0.5,1,0.6124,0.625,0.94381,0.4593,0.5,0.81881,0.3687,0.375,0.875,0.5218,0.5,0.88763,0.3062,0.375,0.94381,0.4593,0.5,0.81881,0.3687,0.625,0.875,0.5218,0.375,0.875,0.5218,0.5,0.93119,0.6749,0.375,0.94381,0.4593,0.5,1,0.6124,0.5,0.88763,0.3062,0.625,0.94381,0.4593,0.375,0.875,0.5218,0.5,0.93119,0.6749,0.375,0.94381,0.4593,0.5,1,0.6124,0.625,0.875,0.5218,0.5,0.81881,0.3687,0.625,0.94381,0.4593,0.5,0.88763,0.3062,0.5,0.59407,-0.2437,0.625,0.53788,-0.3968,0.5,0.66288,-0.3062,0.625,0.6067,-0.4593,0.5,0.4817,-0.5499,0.375,0.53788,-0.3968,0.5,0.55051,-0.6124,0.375,0.6067,-0.4593,0.5,0.4817,-0.5499,0.625,0.53788,-0.3968,0.375,0.53788,-0.3968,0.5,0.59407,-0.2437,0.375,0.6067,-0.4593,0.5,0.66288,-0.3062,0.5,0.55051,-0.6124,0.625,0.6067,-0.4593,0.375,0.53788,-0.3968,0.5,0.59407,-0.2437,0.375,0.6067,-0.4593,0.5,0.66288,-0.3062,0.625,0.53788,-0.3968,0.5,0.4817,-0.5499,0.625,0.6067,-0.4593,0.5,0.55051,-0.6124,0.875,0.76263,0.2156,1,0.70644,0.0625,0.875,0.83144,0.1531,1,0.77526,0,0.875,0.65026,-0.0906,0.75,0.70644,0.0625,0.875,0.71907,-0.1531,0.75,0.77526,0,0.875,0.65026,-0.0906,1,0.70644,0.0625,0.75,0.70644,0.0625,0.875,0.76263,0.2156,0.75,0.77526,0,0.875,0.83144,0.1531,0.875,0.71907,-0.1531,1,0.77526,0,0.75,0.70644,0.0625,0.875,0.76263,0.2156,0.75,0.77526,0,0.875,0.83144,0.1531,1,0.70644,0.0625,0.875,0.65026,-0.0906,1,0.77526,0,0.875,0.71907,-0.1531,0.5,0.44949,1.1124,1,0.22474,0.5,0.5,0.93119,0.6749,1,0.70644,0.0625,0.5,0,-0.1124,0,0.22474,0.5,0.5,0.4817,-0.5499,0,0.70644,0.0625,0.5,0,-0.1124,1,0.22474,0.5,0,0.22474,0.5,0.5,0.44949,1.1124,0,0.70644,0.0625,0.5,0.93119,0.6749,0.5,0.4817,-0.5499,1,0.70644,0.0625,0,0.22474,0.5,0.5,0.44949,1.1124,0,0.70644,0.0625,0.5,0.93119,0.6749,1,0.22474,0.5,0.5,0,-0.1124,1,0.70644,0.0625,0.5,0.4817,-0.5499,0.57322,0.3008,0.7072,0.57322,0.23198,0.7697,0.75,0.3008,0.7072,0.75,0.23198,0.7697,0.57322,0.19225,0.6615,0.57322,0.26107,0.599,0.75,0.19225,0.6615,0.75,0.26107,0.599,0.57322,0.19225,0.6615,0.57322,0.23198,0.7697,0.57322,0.26107,0.599,0.57322,0.3008,0.7072,0.75,0.26107,0.599,0.75,0.3008,0.7072,0.75,0.19225,0.6615,0.75,0.23198,0.7697,0.57322,0.26107,0.599,0.57322,0.3008,0.7072,0.75,0.26107,0.599,0.75,0.3008,0.7072,0.57322,0.23198,0.7697,0.57322,0.19225,0.6615,0.75,0.23198,0.7697,0.75,0.19225,0.6615,0.30806,0.33919,0.7806,0.30806,0.25318,0.8587,0.57322,0.33919,0.7806,0.57322,0.25318,0.8587,0.30806,0.15385,0.5881,0.30806,0.23987,0.51,0.57322,0.15385,0.5881,0.57322,0.23987,0.51,0.30806,0.15385,0.5881,0.30806,0.25318,0.8587,0.30806,0.23987,0.51,0.30806,0.33919,0.7806,0.57322,0.23987,0.51,0.57322,0.33919,0.7806,0.57322,0.15385,0.5881,0.57322,0.25318,0.8587,0.30806,0.23987,0.51,0.30806,0.33919,0.7806,0.57322,0.23987,0.51,0.57322,0.33919,0.7806,0.30806,0.25318,0.8587,0.30806,0.15385,0.5881,0.57322,0.25318,0.8587,0.57322,0.15385,0.5881],"uvs":[0.000244,0.547119,0.062256,0.547119,0.000244,0.577881,0.062256,0.577881,0.125244,0.547119,0.187256,0.547119,0.125244,0.577881,0.187256,0.577881,0.124756,0.546631,0.062744,0.546631,0.124756,0.484619,0.062744,0.484619,0.187256,0.484619,0.125244,0.484619,0.187256,0.546631,0.125244,0.546631,0.187744,0.547119,0.249756,0.547119,0.187744,0.577881,0.249756,0.577881,0.062744,0.547119,0.124756,0.547119,0.062744,0.577881,0.124756,0.577881,0.000244,0.547119,0.062256,0.547119,0.000244,0.577881,0.062256,0.577881,0.125244,0.547119,0.187256,0.547119,0.125244,0.577881,0.187256,0.577881,0.124756,0.546631,0.062744,0.546631,0.124756,0.484619,0.062744,0.484619,0.187256,0.484619,0.125244,0.484619,0.187256,0.546631,0.125244,0.546631,0.187744,0.547119,0.249756,0.547119,0.187744,0.577881,0.249756,0.577881,0.062744,0.547119,0.124756,0.547119,0.062744,0.577881,0.124756,0.577881,0.000244,0.547119,0.062256,0.547119,0.000244,0.577881,0.062256,0.577881,0.125244,0.547119,0.187256,0.547119,0.125244,0.577881,0.187256,0.577881,0.124756,0.546631,0.062744,0.546631,0.124756,0.484619,0.062744,0.484619,0.187256,0.484619,0.125244,0.484619,0.187256,0.546631,0.125244,0.546631,0.187744,0.547119,0.249756,0.547119,0.187744,0.577881,0.249756,0.577881,0.062744,0.547119,0.124756,0.547119,0.062744,0.577881,0.124756,0.577881,0.000244,0.547119,0.062256,0.547119,0.000244,0.577881,0.062256,0.577881,0.125244,0.547119,0.187256,0.547119,0.125244,0.577881,0.187256,0.577881,0.124756,0.546631,0.062744,0.546631,0.124756,0.484619,0.062744,0.484619,0.187256,0.484619,0.125244,0.484619,0.187256,0.546631,0.125244,0.546631,0.187744,0.547119,0.249756,0.547119,0.187744,0.577881,0.249756,0.577881,0.062744,0.547119,0.124756,0.547119,0.062744,0.577881,0.124756,0.577881,0.000244,0.250244,0.249756,0.250244,0.000244,0.468506,0.249756,0.468506,0.500244,0.250244,0.749756,0.250244,0.500244,0.468506,0.749756,0.468506,0.499756,0.249756,0.250244,0.249756,0.499756,0.000244,0.250244,0.000244,0.749756,0.000244,0.500244,0.000244,0.749756,0.249756,0.500244,0.249756,0.750244,0.250244,0.999756,0.250244,0.750244,0.468506,0.999756,0.468506,0.250244,0.250244,0.499756,0.250244,0.250244,0.468506,0.499756,0.468506,0.500244,0.515869,0.531006,0.515869,0.500244,0.577881,0.531006,0.577881,0.562744,0.515869,0.593506,0.515869,0.562744,0.577881,0.593506,0.577881,0.562256,0.515381,0.531494,0.515381,0.562256,0.484619,0.531494,0.484619,0.593506,0.484619,0.562744,0.484619,0.593506,0.515381,0.562744,0.515381,0.593994,0.515869,0.624756,0.515869,0.593994,0.577881,0.624756,0.577881,0.531494,0.515869,0.562256,0.515869,0.531494,0.577881,0.562256,0.577881,0.265869,0.515869,0.296631,0.515869,0.265869,0.609131,0.296631,0.609131,0.375244,0.515869,0.406006,0.515869,0.375244,0.609131,0.406006,0.609131,0.374756,0.515381,0.297119,0.515381,0.374756,0.484619,0.297119,0.484619,0.452881,0.484619,0.375244,0.484619,0.452881,0.515381,0.375244,0.515381,0.406494,0.515869,0.484131,0.515869,0.406494,0.609131,0.484131,0.609131,0.297119,0.515869,0.374756,0.515869,0.297119,0.609131,0.374756,0.609131],"indices":[0,2,1,2,3,1,8,10,9,10,11,9,16,18,17,18,19,17,24,26,25,26,27,25,32,34,33,34,35,33,40,42,41,42,43,41,48,50,49,50,51,49,56,58,57,58,59,57,64,66,65,66,67,65,72,74,73,74,75,73,80,82,81,82,83,81,88,90,89,90,91,89,96,98,97,98,99,97,104,106,105,106,107,105,112,114,113,114,115,113,120,122,121,122,123,121,128,130,129,130,131,129,140,142,141,142,143,141,144,146,145,146,147,145,152,154,153,154,155,153,164,166,165,166,167,165],"shades":[0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,0.85,0.85,1,1,0.7,0.7,0.85,0.85,1,1]}')
+  45890: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => ot,
+      e: () => Wt,
+      i: () => Kt,
+      k: () => it,
+      m: () => Tt,
+      o: () => ft,
+      r: () => rt,
+      t: () => Ot
+    });
+    var Lt = ht(41225),
+      Rt = ht(41329),
+      At = ht(41267),
+      bt = ht(45897),
+      Ut = ht(45047),
+      Gt = ht(44845),
+      et = ht(44877),
+      kt = ht(44854),
+      mt = ht(41278);
+    const Tt = Object.freeze(new Lt.g(0, 0, 0, 0)),
+      Ot = Object.freeze(Lt.s.Zero()),
+      rt = Object.freeze(Lt.p.Zero()),
+      ft = Object.freeze(Gt.e.Zero()),
+      Kt = Object.freeze(Rt.c.Black()),
+      it = Object.freeze(new Rt.e(0, 0, 0, 0)),
+      qt = {
+        key: 0,
+        repeatCount: 0,
+        Jh: 2
+      };
+    class ot {
+      static _PrepareAnimation(tt, pt, ht, At, bt, Ut, et, kt) {
+        let mt;
+        if (!isNaN(parseFloat(bt)) && isFinite(bt) ? mt = ot.ANIMATIONTYPE_FLOAT : bt instanceof Lt.g ? mt = ot.ANIMATIONTYPE_QUATERNION : bt instanceof Lt.s ? mt = ot.ANIMATIONTYPE_VECTOR3 : bt instanceof Lt.p ? mt = ot.ANIMATIONTYPE_VECTOR2 : bt instanceof Rt.c ? mt = ot.ANIMATIONTYPE_COLOR3 : bt instanceof Rt.e ? mt = ot.ANIMATIONTYPE_COLOR4 : bt instanceof Gt.e && (mt = ot.ANIMATIONTYPE_SIZE), void 0 == mt) return null;
+        const Tt = new ot(tt, pt, ht, mt, et),
+          Ot = [{
+            frame: 0,
+            value: bt
+          }, {
+            frame: At,
+            value: Ut
+          }];
+        return Tt.setKeys(Ot), void 0 !== kt && Tt.setEasingFunction(kt), Tt
+      }
+      get runtimeAnimations() {
+        return this._runtimeAnimations
+      }
+      get hasRunningRuntimeAnimations() {
+        for (const tt of this._runtimeAnimations)
+          if (!tt.isStopped()) return !0;
+        return !1
+      }
+      constructor(tt, pt, ht, Lt, Rt, At) {
+        this.name = tt, this.targetProperty = pt, this.framePerSecond = ht, this.dataType = Lt, this.Jh = Rt, this.enableBlending = At, this._easingFunction = null, this._runtimeAnimations = new Array, this._events = new Array, this.blendingSpeed = .01, this._ranges = {}, this._coreAnimation = null, this.targetPropertyPath = pt.split("."), this.dataType = Lt, this.Jh = void 0 === Rt ? ot.ANIMATIONLOOPMODE_CYCLE : Rt, this.uniqueId = ot._UniqueIdGenerator++
+      }
+      toString(tt) {
+        let pt = "Name: " + this.name + ", property: " + this.targetProperty;
+        if (pt += ", datatype: " + ["Float", "ar", "Quaternion", "Matrix", "Color3", "Vector2"][this.dataType], pt += ", nKeys: " + (this._keys ? this._keys.length : "none"), pt += ", nRanges: " + (this._ranges ? Object.keys(this._ranges).length : "none"), tt) {
+          pt += ", Ranges: {";
+          let tt = !0;
+          for (const ht in this._ranges) tt || (pt += ", "), tt = !1, pt += ht;
+          pt += "}"
+        }
+        return pt
+      }
+      addEvent(tt) {
+        this._events.push(tt), this._events.sort(((tt, pt) => tt.frame - pt.frame))
+      }
+      removeEvents(tt) {
+        for (let pt = 0; pt < this._events.length; pt++) this._events[pt].frame === tt && (this._events.splice(pt, 1), pt--)
+      }
+      getEvents() {
+        return this._events
+      }
+      createRange(tt, pt, ht) {
+        this._ranges[tt] || (this._ranges[tt] = new bt.b(tt, pt, ht))
+      }
+      deleteRange(tt) {
+        let pt = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const ht = this._ranges[tt];
+        if (ht) {
+          if (pt) {
+            const tt = ht.from,
+              pt = ht.to;
+            for (let ht = this._keys.length - 1; ht >= 0; ht--) this._keys[ht].frame >= tt && this._keys[ht].frame <= pt && this._keys.splice(ht, 1)
+          }
+          this._ranges[tt] = null
+        }
+      }
+      getRange(tt) {
+        return this._ranges[tt]
+      }
+      getKeys() {
+        return this._keys
+      }
+      getHighestFrame() {
+        let tt = 0;
+        for (let pt = 0, ht = this._keys.length; pt < ht; pt++) tt < this._keys[pt].frame && (tt = this._keys[pt].frame);
+        return tt
+      }
+      getEasingFunction() {
+        return this._easingFunction
+      }
+      setEasingFunction(tt) {
+        this._easingFunction = tt
+      }
+      floatInterpolateFunction(tt, pt, ht) {
+        return (0, At.Lerp)(tt, pt, ht)
+      }
+      floatInterpolateFunctionWithTangents(tt, pt, ht, Lt, Rt) {
+        return (0, At.Hermite)(tt, pt, ht, Lt, Rt)
+      }
+      quaternionInterpolateFunction(tt, pt, ht) {
+        return Lt.g.Slerp(tt, pt, ht)
+      }
+      quaternionInterpolateFunctionWithTangents(tt, pt, ht, Rt, At) {
+        return Lt.g.Hermite(tt, pt, ht, Rt, At).normalize()
+      }
+      vector3InterpolateFunction(tt, pt, ht) {
+        return Lt.s.Lerp(tt, pt, ht)
+      }
+      vector3InterpolateFunctionWithTangents(tt, pt, ht, Rt, At) {
+        return Lt.s.Hermite(tt, pt, ht, Rt, At)
+      }
+      vector2InterpolateFunction(tt, pt, ht) {
+        return Lt.p.Lerp(tt, pt, ht)
+      }
+      vector2InterpolateFunctionWithTangents(tt, pt, ht, Rt, At) {
+        return Lt.p.Hermite(tt, pt, ht, Rt, At)
+      }
+      sizeInterpolateFunction(tt, pt, ht) {
+        return Gt.e.Lerp(tt, pt, ht)
+      }
+      color3InterpolateFunction(tt, pt, ht) {
+        return Rt.c.Lerp(tt, pt, ht)
+      }
+      color3InterpolateFunctionWithTangents(tt, pt, ht, Lt, At) {
+        return Rt.c.Hermite(tt, pt, ht, Lt, At)
+      }
+      color4InterpolateFunction(tt, pt, ht) {
+        return Rt.e.Lerp(tt, pt, ht)
+      }
+      color4InterpolateFunctionWithTangents(tt, pt, ht, Lt, At) {
+        return Rt.e.Hermite(tt, pt, ht, Lt, At)
+      }
+      _getKeyValue(tt) {
+        return "function" === typeof tt ? tt() : tt
+      }
+      evaluate(tt) {
+        return qt.key = 0, this._interpolate(tt, qt)
+      }
+      _interpolate(tt, pt) {
+        let ht = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (pt.Jh === ot.ANIMATIONLOOPMODE_CONSTANT && pt.repeatCount > 0) return pt.highLimitValue.clone ? pt.highLimitValue.clone() : pt.highLimitValue;
+        const Lt = this._keys;
+        let Rt;
+        if (this._coreAnimation) Rt = this._coreAnimation._key;
+        else {
+          const At = Lt.length;
+          for (Rt = pt.key; Rt >= 0 && tt < Lt[Rt].frame;) --Rt;
+          for (; Rt + 1 <= At - 1 && tt >= Lt[Rt + 1].frame;) ++Rt;
+          if (pt.key = Rt, Rt < 0) return ht ? void 0 : this._getKeyValue(Lt[0].value);
+          if (Rt + 1 > At - 1) return ht ? void 0 : this._getKeyValue(Lt[At - 1].value);
+          this._key = Rt
+        }
+        const At = Lt[Rt],
+          bt = Lt[Rt + 1];
+        if (ht && (tt === At.frame || tt === bt.frame)) return;
+        const Ut = this._getKeyValue(At.value),
+          Gt = this._getKeyValue(bt.value);
+        if (1 === At.interpolation) return bt.frame > tt ? Ut : Gt;
+        const et = void 0 !== At.outTangent && void 0 !== bt.inTangent,
+          kt = bt.frame - At.frame;
+        let mt = (tt - At.frame) / kt;
+        const qt = At.easingFunction || this.getEasingFunction();
+        switch (qt && (mt = qt.ease(mt)), this.dataType) {
+          case ot.ANIMATIONTYPE_FLOAT: {
+            const tt = et ? this.floatInterpolateFunctionWithTangents(Ut, At.outTangent * kt, Gt, bt.inTangent * kt, mt) : this.floatInterpolateFunction(Ut, Gt, mt);
+            switch (pt.Jh) {
+              case ot.ANIMATIONLOOPMODE_CYCLE:
+              case ot.ANIMATIONLOOPMODE_CONSTANT:
+              case ot.ANIMATIONLOOPMODE_YOYO:
+                return tt;
+              case ot.ANIMATIONLOOPMODE_RELATIVE:
+              case ot.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return (pt.offsetValue ?? 0) * pt.repeatCount + tt
+            }
+            break
+          }
+          case ot.ANIMATIONTYPE_QUATERNION: {
+            const tt = et ? this.quaternionInterpolateFunctionWithTangents(Ut, At.outTangent.scale(kt), Gt, bt.inTangent.scale(kt), mt) : this.quaternionInterpolateFunction(Ut, Gt, mt);
+            switch (pt.Jh) {
+              case ot.ANIMATIONLOOPMODE_CYCLE:
+              case ot.ANIMATIONLOOPMODE_CONSTANT:
+              case ot.ANIMATIONLOOPMODE_YOYO:
+                return tt;
+              case ot.ANIMATIONLOOPMODE_RELATIVE:
+              case ot.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return tt.addInPlace((pt.offsetValue || Tt).scale(pt.repeatCount))
+            }
+            return tt
+          }
+          case ot.ANIMATIONTYPE_VECTOR3: {
+            const tt = et ? this.vector3InterpolateFunctionWithTangents(Ut, At.outTangent.scale(kt), Gt, bt.inTangent.scale(kt), mt) : this.vector3InterpolateFunction(Ut, Gt, mt);
+            switch (pt.Jh) {
+              case ot.ANIMATIONLOOPMODE_CYCLE:
+              case ot.ANIMATIONLOOPMODE_CONSTANT:
+              case ot.ANIMATIONLOOPMODE_YOYO:
+                return tt;
+              case ot.ANIMATIONLOOPMODE_RELATIVE:
+              case ot.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return tt.add((pt.offsetValue || Ot).scale(pt.repeatCount))
+            }
+            break
+          }
+          case ot.ANIMATIONTYPE_VECTOR2: {
+            const tt = et ? this.vector2InterpolateFunctionWithTangents(Ut, At.outTangent.scale(kt), Gt, bt.inTangent.scale(kt), mt) : this.vector2InterpolateFunction(Ut, Gt, mt);
+            switch (pt.Jh) {
+              case ot.ANIMATIONLOOPMODE_CYCLE:
+              case ot.ANIMATIONLOOPMODE_CONSTANT:
+              case ot.ANIMATIONLOOPMODE_YOYO:
+                return tt;
+              case ot.ANIMATIONLOOPMODE_RELATIVE:
+              case ot.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return tt.add((pt.offsetValue || rt).scale(pt.repeatCount))
+            }
+            break
+          }
+          case ot.ANIMATIONTYPE_SIZE:
+            switch (pt.Jh) {
+              case ot.ANIMATIONLOOPMODE_CYCLE:
+              case ot.ANIMATIONLOOPMODE_CONSTANT:
+              case ot.ANIMATIONLOOPMODE_YOYO:
+                return this.sizeInterpolateFunction(Ut, Gt, mt);
+              case ot.ANIMATIONLOOPMODE_RELATIVE:
+              case ot.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return this.sizeInterpolateFunction(Ut, Gt, mt).add((pt.offsetValue || ft).scale(pt.repeatCount))
+            }
+            break;
+          case ot.ANIMATIONTYPE_COLOR3: {
+            const tt = et ? this.color3InterpolateFunctionWithTangents(Ut, At.outTangent.scale(kt), Gt, bt.inTangent.scale(kt), mt) : this.color3InterpolateFunction(Ut, Gt, mt);
+            switch (pt.Jh) {
+              case ot.ANIMATIONLOOPMODE_CYCLE:
+              case ot.ANIMATIONLOOPMODE_CONSTANT:
+              case ot.ANIMATIONLOOPMODE_YOYO:
+                return tt;
+              case ot.ANIMATIONLOOPMODE_RELATIVE:
+              case ot.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return tt.add((pt.offsetValue || Kt).scale(pt.repeatCount))
+            }
+            break
+          }
+          case ot.ANIMATIONTYPE_COLOR4: {
+            const tt = et ? this.color4InterpolateFunctionWithTangents(Ut, At.outTangent.scale(kt), Gt, bt.inTangent.scale(kt), mt) : this.color4InterpolateFunction(Ut, Gt, mt);
+            switch (pt.Jh) {
+              case ot.ANIMATIONLOOPMODE_CYCLE:
+              case ot.ANIMATIONLOOPMODE_CONSTANT:
+              case ot.ANIMATIONLOOPMODE_YOYO:
+                return tt;
+              case ot.ANIMATIONLOOPMODE_RELATIVE:
+              case ot.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return tt.add((pt.offsetValue || it).scale(pt.repeatCount))
+            }
+            break
+          }
+          case ot.ANIMATIONTYPE_MATRIX:
+            switch (pt.Jh) {
+              case ot.ANIMATIONLOOPMODE_CYCLE:
+              case ot.ANIMATIONLOOPMODE_CONSTANT:
+              case ot.ANIMATIONLOOPMODE_YOYO:
+                return ot.AllowMatricesInterpolation ? this.matrixInterpolateFunction(Ut, Gt, mt, pt.workValue) : Ut;
+              case ot.ANIMATIONLOOPMODE_RELATIVE:
+              case ot.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return Ut
+            }
+        }
+        return 0
+      }
+      matrixInterpolateFunction(tt, pt, ht, Rt) {
+        return ot.AllowMatrixDecomposeForInterpolation ? Rt ? (Lt.c.DecomposeLerpToRef(tt, pt, ht, Rt), Rt) : Lt.c.DecomposeLerp(tt, pt, ht) : Rt ? (Lt.c.LerpToRef(tt, pt, ht, Rt), Rt) : Lt.c.Lerp(tt, pt, ht)
+      }
+      clone() {
+        let tt = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const pt = new ot(this.name, this.targetPropertyPath.join("."), this.framePerSecond, this.dataType, this.Jh);
+        if (pt.enableBlending = this.enableBlending, pt.blendingSpeed = this.blendingSpeed, this._keys && pt.setKeys(this._keys, !1, tt), this._ranges) {
+          pt._ranges = {};
+          for (const tt in this._ranges) {
+            const ht = this._ranges[tt];
+            ht && (pt._ranges[tt] = ht.clone())
+          }
+        }
+        return pt
+      }
+      setKeys(tt) {
+        let pt = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) this._keys = tt;
+        else if (this._keys = tt.slice(0), pt)
+          for (let ht = 0; ht < this._keys.length; ht++) {
+            const tt = this._keys[ht];
+            this._keys[ht] = {
+              frame: tt.frame,
+              value: tt.value.clone ? tt.value.clone() : tt.value,
+              inTangent: tt.inTangent && tt.inTangent.clone ? tt.inTangent.clone() : tt.inTangent,
+              outTangent: tt.outTangent && tt.outTangent.clone ? tt.outTangent.clone() : tt.outTangent,
+              interpolation: tt.interpolation,
+              lockedTangent: tt.lockedTangent,
+              easingFunction: tt.easingFunction
+            }
+          }
+      }
+      createKeyForFrame(tt) {
+        qt.key = 0;
+        const pt = this._interpolate(tt, qt, !0);
+        if (!pt) return this._keys[qt.key].frame === tt ? qt.key : qt.key + 1;
+        const ht = {
+          frame: tt,
+          value: pt.clone ? pt.clone() : pt
+        };
+        return this._keys.splice(qt.key + 1, 0, ht), qt.key + 1
+      }
+      serialize() {
+        const tt = {};
+        tt.name = this.name, tt.property = this.targetProperty, tt.framePerSecond = this.framePerSecond, tt.dataType = this.dataType, tt.loopBehavior = this.Jh, tt.enableBlending = this.enableBlending, tt.blendingSpeed = this.blendingSpeed;
+        const pt = this.dataType;
+        tt.keys = [];
+        const ht = this.getKeys();
+        for (let Lt = 0; Lt < ht.length; Lt++) {
+          const Rt = ht[Lt],
+            At = {};
+          switch (At.frame = Rt.frame, pt) {
+            case ot.ANIMATIONTYPE_FLOAT:
+              At.values = [Rt.value], void 0 !== Rt.inTangent && At.values.push(Rt.inTangent), void 0 !== Rt.outTangent && (void 0 === Rt.inTangent && At.values.push(void 0), At.values.push(Rt.outTangent)), void 0 !== Rt.interpolation && (void 0 === Rt.inTangent && At.values.push(void 0), void 0 === Rt.outTangent && At.values.push(void 0), At.values.push(Rt.interpolation));
+              break;
+            case ot.ANIMATIONTYPE_QUATERNION:
+            case ot.ANIMATIONTYPE_MATRIX:
+            case ot.ANIMATIONTYPE_VECTOR3:
+            case ot.ANIMATIONTYPE_COLOR3:
+            case ot.ANIMATIONTYPE_COLOR4:
+              At.values = Rt.value.bUt(), void 0 != Rt.inTangent && At.values.push(Rt.inTangent.bUt()), void 0 != Rt.outTangent && (void 0 === Rt.inTangent && At.values.push(void 0), At.values.push(Rt.outTangent.bUt())), void 0 !== Rt.interpolation && (void 0 === Rt.inTangent && At.values.push(void 0), void 0 === Rt.outTangent && At.values.push(void 0), At.values.push(Rt.interpolation))
+          }
+          tt.keys.push(At)
+        }
+        tt.CK = [];
+        for (const Lt in this._ranges) {
+          const pt = this._ranges[Lt];
+          if (!pt) continue;
+          const ht = {};
+          ht.name = Lt, ht.from = pt.from, ht.to = pt.to, tt.CK.push(ht)
+        }
+        return tt
+      }
+      static _UniversalLerp(tt, pt, ht) {
+        const Lt = tt.constructor;
+        return Lt.Lerp ? Lt.Lerp(tt, pt, ht) : Lt.Slerp ? Lt.Slerp(tt, pt, ht) : tt.toFixed ? tt * (1 - ht) + ht * pt : pt
+      }
+    }
+
+    function It(tt, pt, ht) {
+      let Rt;
+      Rt = "object" === typeof pt ? pt : {
+        referenceFrame: pt ?? 0,
+        range: ht,
+        cloneOriginalAnimation: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+        clonedAnimationName: arguments.length > 4 ? arguments[4] : void 0
+      };
+      let At = tt;
+      Rt.cloneOriginalAnimation && (At = tt.clone(), At.name = Rt.clonedAnimationName || At.name);
+      const bt = At.getKeys();
+      if (!bt.length) return At;
+      const Ut = Rt.referenceFrame && Rt.referenceFrame >= 0 ? Rt.referenceFrame : 0;
+      let Gt = 0;
+      const et = bt[0];
+      let kt = bt.length - 1;
+      const mt = bt[kt],
+        Tt = {
+          referenceValue: et.value,
+          referencePosition: Lt.n.ar[0],
+          referenceQuaternion: Lt.n.Quaternion[0],
+          referenceScaling: Lt.n.ar[1],
+          keyPosition: Lt.n.ar[2],
+          keyQuaternion: Lt.n.Quaternion[1],
+          keyScaling: Lt.n.ar[3]
+        };
+      let Ot = et.frame,
+        rt = mt.frame;
+      if (Rt.range) {
+        const tt = At.getRange(Rt.range);
+        tt && (Ot = tt.from, rt = tt.to)
+      } else Ot = Rt.fromFrame ?? Ot, rt = Rt.toFrame ?? rt;
+      Ot !== et.frame && (Gt = At.createKeyForFrame(Ot)), rt !== mt.frame && (kt = At.createKeyForFrame(rt));
+      const ft = At.getKeys();
+      if (1 === ft.length) {
+        const tt = At._getKeyValue(ft[0].value);
+        Tt.referenceValue = tt.clone ? tt.clone() : tt
+      } else if (Ut <= et.frame) {
+        const tt = At._getKeyValue(et.value);
+        Tt.referenceValue = tt.clone ? tt.clone() : tt
+      } else if (Ut >= mt.frame) {
+        const tt = At._getKeyValue(mt.value);
+        Tt.referenceValue = tt.clone ? tt.clone() : tt
+      } else {
+        qt.key = 0;
+        const tt = At._interpolate(Ut, qt);
+        Tt.referenceValue = tt.clone ? tt.clone() : tt
+      }
+      At.dataType === ot.ANIMATIONTYPE_QUATERNION ? Tt.referenceValue.normalize().conjugateInPlace() : At.dataType === ot.ANIMATIONTYPE_MATRIX && (Tt.referenceValue.decompose(Tt.referenceScaling, Tt.referenceQuaternion, Tt.referencePosition), Tt.referenceQuaternion.normalize().conjugateInPlace());
+      let Kt = Number.MAX_VALUE;
+      const it = Rt.clipKeys ? [] : null;
+      for (let qt = Gt; qt <= kt; qt++) {
+        let tt = ft[qt];
+        if ((it || Rt.cloneOriginalAnimation) && (tt = {
+            frame: tt.frame,
+            value: tt.value.clone ? tt.value.clone() : tt.value,
+            inTangent: tt.inTangent,
+            outTangent: tt.outTangent,
+            interpolation: tt.interpolation,
+            lockedTangent: tt.lockedTangent,
+            easingFunction: tt.easingFunction
+          }, it && (Kt === Number.MAX_VALUE && (Kt = tt.frame), tt.frame -= Kt, it.push(tt))), !qt || At.dataType === ot.ANIMATIONTYPE_FLOAT || tt.value !== et.value) switch (At.dataType) {
+          case ot.ANIMATIONTYPE_MATRIX:
+            tt.value.decompose(Tt.keyScaling, Tt.keyQuaternion, Tt.keyPosition), Tt.keyPosition.Ikt(Tt.referencePosition), Tt.keyScaling.divideInPlace(Tt.referenceScaling), Tt.referenceQuaternion.multiplyToRef(Tt.keyQuaternion, Tt.keyQuaternion), Lt.c.ComposeToRef(Tt.keyScaling, Tt.keyQuaternion, Tt.keyPosition, tt.value);
+            break;
+          case ot.ANIMATIONTYPE_QUATERNION:
+            Tt.referenceValue.multiplyToRef(tt.value, tt.value);
+            break;
+          case ot.ANIMATIONTYPE_VECTOR2:
+          case ot.ANIMATIONTYPE_VECTOR3:
+          case ot.ANIMATIONTYPE_COLOR3:
+          case ot.ANIMATIONTYPE_COLOR4:
+            tt.value.subtractToRef(Tt.referenceValue, tt.value);
+            break;
+          case ot.ANIMATIONTYPE_SIZE:
+            tt.value.width -= Tt.referenceValue.width, tt.value.height -= Tt.referenceValue.height;
+            break;
+          default:
+            tt.value -= Tt.referenceValue
+        }
+      }
+      return it && At.setKeys(it, !0), At
+    }
+
+    function Qt(tt, pt, ht, Lt) {
+      const Rt = new ot(tt + "Animation", tt, ht, pt, ot.ANIMATIONLOOPMODE_CONSTANT);
+      return Rt.setEasingFunction(Lt), Rt
+    }
+
+    function Yt(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt, et, kt) {
+      const mt = ot._PrepareAnimation(tt, ht, Lt, Rt, At, bt, Ut, Gt);
+      return mt ? (pt.bJ && (kt = pt.bJ()), kt ? kt.beginDirectAnimation(pt, [mt], 0, Rt, mt.Jh !== ot.ANIMATIONLOOPMODE_CONSTANT, 1, et) : null) : null
+    }
+
+    function Bt(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt, et, kt) {
+      const mt = ot._PrepareAnimation(tt, Lt, Rt, At, bt, Ut, Gt, et);
+      if (!mt) return null;
+      return pt.bJ().beginDirectHierarchyAnimation(pt, ht, [mt], 0, At, 1 === mt.Jh, 1, kt)
+    }
+
+    function Dt(tt, pt, ht, Lt, Rt, At, bt, Ut, Gt, et) {
+      const kt = ot._PrepareAnimation(tt, ht, Lt, Rt, At, bt, Ut, Gt);
+      return kt ? (pt.animations.push(kt), pt.bJ().beginAnimation(pt, 0, Rt, 1 === kt.Jh, 1, et)) : null
+    }
+
+    function Mt(tt, pt, ht, Lt, Rt, At, bt) {
+      let Ut = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+        Gt = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+        et = arguments.length > 9 ? arguments[9] : void 0;
+      if (bt <= 0) return ht[tt] = pt, Ut && Ut(), null;
+      const kt = Rt * (bt / 1e3);
+      At.setKeys(et ?? [{
+        frame: 0,
+        value: ht[tt].clone ? ht[tt].clone() : ht[tt]
+      }, {
+        frame: kt,
+        value: pt
+      }]), ht.animations || (ht.animations = []), ht.animations.push(At);
+      return Lt.beginAnimation(ht, 0, kt, !1, 1, Ut ?? void 0, void 0, Gt)
+    }
+
+    function Ct(tt, pt) {
+      kt.d.AppendSerializedAnimations(tt, pt)
+    }
+
+    function jt(tt) {
+      const pt = new ot(tt.name, tt.property, tt.framePerSecond, tt.dataType, tt.loopBehavior),
+        ht = tt.dataType,
+        At = [];
+      let bt, Ut;
+      for (tt.enableBlending && (pt.enableBlending = tt.enableBlending), tt.blendingSpeed && (pt.blendingSpeed = tt.blendingSpeed), Ut = 0; Ut < tt.keys.length; Ut++) {
+        const pt = tt.keys[Ut];
+        let Gt, et, kt;
+        switch (ht) {
+          case ot.ANIMATIONTYPE_FLOAT:
+            bt = pt.values[0], pt.values.length >= 2 && (Gt = pt.values[1]), pt.values.length >= 3 && (et = pt.values[2]), pt.values.length >= 4 && (kt = pt.values[3]);
+            break;
+          case ot.ANIMATIONTYPE_QUATERNION:
+            if (bt = Lt.g.FromArray(pt.values), pt.values.length >= 8) {
+              const tt = Lt.g.FromArray(pt.values.slice(4, 8));
+              tt.equals(Lt.g.Zero()) || (Gt = tt)
+            }
+            if (pt.values.length >= 12) {
+              const tt = Lt.g.FromArray(pt.values.slice(8, 12));
+              tt.equals(Lt.g.Zero()) || (et = tt)
+            }
+            pt.values.length >= 13 && (kt = pt.values[12]);
+            break;
+          case ot.ANIMATIONTYPE_MATRIX:
+            bt = Lt.c.FromArray(pt.values), pt.values.length >= 17 && (kt = pt.values[16]);
+            break;
+          case ot.ANIMATIONTYPE_COLOR3:
+            bt = Rt.c.FromArray(pt.values), pt.values[3] && (Gt = Rt.c.FromArray(pt.values[3])), pt.values[4] && (et = Rt.c.FromArray(pt.values[4])), pt.values[5] && (kt = pt.values[5]);
+            break;
+          case ot.ANIMATIONTYPE_COLOR4:
+            bt = Rt.e.FromArray(pt.values), pt.values[4] && (Gt = Rt.e.FromArray(pt.values[4])), pt.values[5] && (et = Rt.e.FromArray(pt.values[5])), pt.values[6] && (kt = pt.values[6]);
+            break;
+          case ot.ANIMATIONTYPE_VECTOR3:
+          default:
+            bt = Lt.s.FromArray(pt.values), pt.values[3] && (Gt = Lt.s.FromArray(pt.values[3])), pt.values[4] && (et = Lt.s.FromArray(pt.values[4])), pt.values[5] && (kt = pt.values[5])
+        }
+        const mt = {};
+        mt.frame = pt.frame, mt.value = bt, void 0 != Gt && (mt.inTangent = Gt), void 0 != et && (mt.outTangent = et), void 0 != kt && (mt.interpolation = kt), At.push(mt)
+      }
+      if (pt.setKeys(At), tt.CK)
+        for (Ut = 0; Ut < tt.CK.length; Ut++) bt = tt.CK[Ut], pt.createRange(bt.name, bt.from, bt.to);
+      return pt
+    }
+    async function lt(tt, pt) {
+      return await new Promise(((ht, Lt) => {
+        const Rt = new et.b;
+        Rt.addEventListener("readystatechange", (() => {
+          if (4 == Rt.readyState)
+            if (200 == Rt.status) {
+              let pt = JSON.parse(Rt.responseText);
+              if (pt.animations && (pt = pt.animations), pt.length) {
+                const tt = [];
+                for (const ht of pt) tt.push(jt(ht));
+                ht(tt)
+              } else {
+                const Lt = jt(pt);
+                tt && (Lt.name = tt), ht(Lt)
+              }
+            } else Lt("Unable to load the animation")
+        })), Rt.open("GET", pt), Rt.send()
+      }))
+    }
+    async function Xt(tt) {
+      const pt = this?.SnippetUrl ?? ot.SnippetUrl;
+      return await new Promise(((ht, Lt) => {
+        const Rt = new et.b;
+        Rt.addEventListener("readystatechange", (() => {
+          if (4 == Rt.readyState)
+            if (200 == Rt.status) {
+              const pt = JSON.parse(JSON.parse(Rt.responseText).jsonPayload);
+              if (pt.animations) {
+                const Lt = JSON.parse(pt.animations),
+                  Rt = [];
+                for (const pt of Lt.animations) {
+                  const ht = jt(pt);
+                  ht.snippetId = tt, Rt.push(ht)
+                }
+                ht(Rt)
+              } else {
+                const Lt = jt(JSON.parse(pt.animation));
+                Lt.snippetId = tt, ht(Lt)
+              }
+            } else Lt("Unable to load the snippet " + tt)
+        })), Rt.open("GET", pt + "/" + tt.replace(/#/g, "/")), Rt.send()
+      }))
+    }
+    ot._UniqueIdGenerator = 0, ot.AllowMatricesInterpolation = !1, ot.AllowMatrixDecomposeForInterpolation = !0, ot.InheritOriginalValueFromActiveAnimations = !1, ot.SnippetUrl = "https://snippet.babylonjs.com", ot.ANIMATIONTYPE_FLOAT = 0, ot.ANIMATIONTYPE_VECTOR3 = 1, ot.ANIMATIONTYPE_QUATERNION = 2, ot.ANIMATIONTYPE_MATRIX = 3, ot.ANIMATIONTYPE_COLOR3 = 4, ot.ANIMATIONTYPE_COLOR4 = 7, ot.ANIMATIONTYPE_VECTOR2 = 5, ot.ANIMATIONTYPE_SIZE = 6, ot.ANIMATIONLOOPMODE_RELATIVE = 0, ot.ANIMATIONLOOPMODE_CYCLE = 1, ot.ANIMATIONLOOPMODE_CONSTANT = 2, ot.ANIMATIONLOOPMODE_YOYO = 4, ot.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT = 5;
+    const st = Xt;
+    let dt = !1;
+
+    function Wt() {
+      dt || (dt = !0, ot.Parse = jt, ot.ParseFromFileAsync = lt, ot.ParseFromSnippetAsync = Xt, ot.CreateFromSnippetAsync = st, ot.CreateAnimation = Qt, ot.CreateAndStartAnimation = Yt, ot.CreateAndStartHierarchyAnimation = Bt, ot.CreateMergeAndStartAnimation = Dt, ot.MakeAnimationAdditive = It, ot.TransitionTo = Mt, ot.AppendSerializedAnimations = Ct, (0, mt.e)("BABYLON.Animation", ot), Ut.c._AnimationRangeFactory = (tt, pt, ht) => new bt.b(tt, pt, ht))
+    }
+  },
+  45897: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Lt
+    });
+    class Lt {
+      constructor(tt, pt, ht) {
+        this.name = tt, this.from = pt, this.to = ht
+      }
+      clone() {
+        return new Lt(this.name, this.from, this.to)
+      }
+    }
+  },
+  45968: (tt, pt, ht) => {
+    ht.d(pt, {
+      c: () => Lt.b,
+      g: () => Lt.l
+    });
+    var Lt = ht(44980);
+    (0, Lt.e)()
+  },
+  45939: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Lt.d
+    });
+    var Lt = ht(45318);
+    (0, Lt.b)()
+  },
+  45915: (tt, pt, ht) => {
+    ht.d(pt, {
+      b: () => Lt.c
+    });
+    var Lt = ht(45308);
+    (0, Lt.g)()
+  },
+  45972: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => Lt.b
+    });
+    var Lt = ht(45242);
+    (0, Lt.c)()
+  },
+  45901: (tt, pt, ht) => {
+    ht.d(pt, {
+      e: () => Lt.h
+    });
+    var Lt = ht(45285);
+    (0, Lt.e)()
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

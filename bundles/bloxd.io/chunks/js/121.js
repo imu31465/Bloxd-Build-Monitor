@@ -1,58 +1,58 @@
 export const id = 121;
 export const ids = [121];
 export const modules = {
-  39947: (ee, Qe, je) => {
-    je.d(Qe, {
-      e: () => oe,
-      f: () => ne,
-      i: () => re,
-      j: () => Ye,
-      k: () => pe
+  40282: (tt, pt, ht) => {
+    ht.d(pt, {
+      d: () => kt,
+      g: () => Ut,
+      k: () => et,
+      l: () => Gt,
+      n: () => ot
     });
-    var le = je(742),
-      Me = je(2132),
-      ae = je(6839);
-    class Re {
-      constructor(ee, Qe) {
-        this.width = ee, this.capacity = Qe, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(ee * Qe)
+    var Lt = ht(732),
+      Rt = ht(2187),
+      At = ht(7145);
+    class bt {
+      constructor(tt, pt) {
+        this.width = tt, this.capacity = pt, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(tt * pt)
       }
-      push(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const je = this.data,
-          le = this.next * this.width;
-        for (let Me = 0; Me < this.width; Me++) je[le + Me] = ee[Qe + Me];
+      push(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const ht = this.data,
+          Lt = this.next * this.width;
+        for (let Rt = 0; Rt < this.width; Rt++) ht[Lt + Rt] = tt[pt + Rt];
         this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
       }
       rows() {
-        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const je = [],
-          le = (this.next - this.size + this.capacity) % this.capacity;
-        for (let Me = 0; Me < this.size; Me++) {
-          const ae = (le + Me) % this.capacity * this.width;
-          this.data[ae + ee] >= Qe && je.push(Array.from(this.data.subarray(ae, ae + this.width)))
+        let tt = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const ht = [],
+          Lt = (this.next - this.size + this.capacity) % this.capacity;
+        for (let Rt = 0; Rt < this.size; Rt++) {
+          const At = (Lt + Rt) % this.capacity * this.width;
+          this.data[At + tt] >= pt && ht.push(Array.from(this.data.subarray(At, At + this.width)))
         }
-        return je
+        return ht
       }
       lines() {
-        return this.rows().map((ee => ee.join(",")))
+        return this.rows().map((tt => tt.join(",")))
       }
     }
-    const ne = 16,
-      Ye = {
+    const Ut = 16,
+      Gt = {
         idle: 0,
-        fK: 1,
-        BX: 2,
-        vx: 3,
-        UN: 4
+        km: 1,
+        uE: 2,
+        bS: 3,
+        WK: 4
       },
-      re = {
+      et = {
         none: 0,
         skipped: 1,
         paced: 2,
         drawn: 3
       },
-      oe = {
+      kt = {
         lockGained: 1,
         lockLost: 2,
         lockError: 3,
@@ -66,91 +66,91 @@ export const modules = {
         stepsLost: 11,
         cameraSetsLost: 12
       },
-      Ke = 12e3,
-      ie = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
-      Ae = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      we = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      fe = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      Ne = ["nowMs", "change", "count"];
+      mt = 12e3,
+      Tt = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      Ot = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      rt = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      ft = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      Kt = ["nowMs", "change", "count"];
 
-    function Pe(ee) {
-      return "js" === ee ? oe.jsClient : oe.wasmClient
+    function it(tt) {
+      return "js" === tt ? kt.jsClient : kt.wasmClient
     }
-    class me {
+    class qt {
       constructor() {
-        this.steps = new Re(ne, Ke), this.events = new Re(Ae.length, Ke), this.frames = new Re(we.length, Ke), this.cameraSets = new Re(ae.e, 256), this.changes = new Re(Ne.length, 256)
+        this.steps = new bt(Ut, mt), this.events = new bt(Ot.length, mt), this.frames = new bt(rt.length, mt), this.cameraSets = new bt(At.e, 256), this.changes = new bt(Kt.length, 256)
       }
     }
-    const pe = new class {
+    const ot = new class {
       constructor() {
-        this.rings = null, this.sample = new Float64Array(Ae.length), this.startedClient = null, this.startedAtMs = 0
+        this.rings = null, this.sample = new Float64Array(Ot.length), this.startedClient = null, this.startedAtMs = 0
       }
       get client() {
         return this.startedClient
       }
-      start(ee, Qe) {
-        this.startedClient = ee, this.startedAtMs = performance.now(), null !== this.rings ? this.change(Pe(ee)) : Qe && this.allocate()
+      start(tt, pt) {
+        this.startedClient = tt, this.startedAtMs = performance.now(), null !== this.rings ? this.change(it(tt)) : pt && this.allocate()
       }
       lockGained() {
-        this.allocate(), this.change(oe.lockGained)
+        this.allocate(), this.change(kt.lockGained)
       }
       allocate() {
-        null === this.rings && (this.rings = new me, null !== this.startedClient && this.changeAt(this.startedAtMs, Pe(this.startedClient), 1))
+        null === this.rings && (this.rings = new qt, null !== this.startedClient && this.changeAt(this.startedAtMs, it(this.startedClient), 1))
       }
-      step(ee, Qe) {
-        var je;
-        ee[Qe + 6] !== Ye.UN && (null === (je = this.rings) || void 0 === je || je.steps.push(ee, Qe))
+      step(tt, pt) {
+        var ht;
+        tt[pt + 6] !== Gt.WK && (null === (ht = this.rings) || void 0 === ht || ht.steps.push(tt, pt))
       }
-      cameraSet(ee, Qe) {
-        var je;
-        null === (je = this.rings) || void 0 === je || je.cameraSets.push(ee, Qe)
+      cameraSet(tt, pt) {
+        var ht;
+        null === (ht = this.rings) || void 0 === ht || ht.cameraSets.push(tt, pt)
       }
-      mouseMove(ee, Qe) {
-        const je = this.rings;
-        if (null === je) return;
-        const le = this.sample;
-        le[0] = ee.timeStamp, le[1] = performance.now(), le[2] = ee.movementX, le[3] = ee.movementY, le[4] = Qe ? 1 : 0, je.events.push(le)
+      mouseMove(tt, pt) {
+        const ht = this.rings;
+        if (null === ht) return;
+        const Lt = this.sample;
+        Lt[0] = tt.timeStamp, Lt[1] = performance.now(), Lt[2] = tt.movementX, Lt[3] = tt.movementY, Lt[4] = pt ? 1 : 0, ht.events.push(Lt)
       }
-      frame(ee, Qe, je, le) {
-        const Me = this.rings;
-        if (null === Me || le === re.none) return;
-        const ae = this.sample;
-        ae[0] = performance.now(), ae[1] = ee, ae[2] = Qe, ae[3] = je, ae[4] = le, Me.frames.push(ae)
+      frame(tt, pt, ht, Lt) {
+        const Rt = this.rings;
+        if (null === Rt || Lt === et.none) return;
+        const At = this.sample;
+        At[0] = performance.now(), At[1] = tt, At[2] = pt, At[3] = ht, At[4] = Lt, Rt.frames.push(At)
       }
-      change(ee) {
-        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), ee, Qe)
+      change(tt) {
+        let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), tt, pt)
       }
-      changeAt(ee, Qe, je) {
-        const le = this.rings;
-        if (null === le) return;
-        const Me = this.sample;
-        Me[0] = ee, Me[1] = Qe, Me[2] = je, le.changes.push(Me)
+      changeAt(tt, pt, ht) {
+        const Lt = this.rings;
+        if (null === Lt) return;
+        const Rt = this.sample;
+        Rt[0] = tt, Rt[1] = pt, Rt[2] = ht, Lt.changes.push(Rt)
       }
       dumpText() {
-        var ee, Qe;
-        const je = this.rings;
-        return [`look records (${this.startedClient}): ${ie.join(",")}`, ...null !== (ee = null === je || void 0 === je ? void 0 : je.steps.lines()) && void 0 !== ee ? ee : [], `mousemove events: ${Ae.join(",")}`, ...null !== (Qe = null === je || void 0 === je ? void 0 : je.events.lines()) && void 0 !== Qe ? Qe : []].join("\n")
+        var tt, pt;
+        const ht = this.rings;
+        return [`look records (${this.startedClient}): ${Tt.join(",")}`, ...null !== (tt = null === ht || void 0 === ht ? void 0 : ht.steps.lines()) && void 0 !== tt ? tt : [], `mousemove events: ${Ot.join(",")}`, ...null !== (pt = null === ht || void 0 === ht ? void 0 : ht.events.lines()) && void 0 !== pt ? pt : []].join("\n")
       }
-      toJson(ee, Qe) {
-        var je;
-        const Me = ee - 6e4,
-          ae = this.rings,
-          Re = function(ee, Qe) {
-            var je;
-            let le = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const ae = null !== (je = null === ee || void 0 === ee ? void 0 : ee.rows(le, Me)) && void 0 !== je ? je : [];
+      toJson(tt, pt) {
+        var ht;
+        const Rt = tt - 6e4,
+          At = this.rings,
+          bt = function(tt, pt) {
+            var ht;
+            let Lt = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const At = null !== (ht = null === tt || void 0 === tt ? void 0 : tt.rows(Lt, Rt)) && void 0 !== ht ? ht : [];
             return {
-              columns: Qe,
-              fromMs: 0 === ae.length ? null : ae[0][le],
-              rows: ae
+              columns: pt,
+              fromMs: 0 === At.length ? null : At[0][Lt],
+              rows: At
             }
           };
         return {
-          version: le.b,
-          client: null !== (je = this.startedClient) && void 0 !== je ? je : "not started",
+          version: Lt.b,
+          client: null !== (ht = this.startedClient) && void 0 !== ht ? ht : "not started",
           savedAt: (new Date).toISOString(),
-          savedAtMs: ee,
+          savedAtMs: tt,
           keptMs: 6e4,
           page: window.location.href,
           userAgent: navigator.userAgent,
@@ -159,66 +159,66 @@ export const modules = {
             width: window.screen.width,
             height: window.screen.height
           },
-          mP: null !== document.pointerLockElement,
+          oi: null !== document.pointerLockElement,
           visibility: document.visibilityState,
-          ...Qe,
-          outcomes: Ye,
-          frameKinds: re,
-          changes: oe,
-          lookSteps: Re(null === ae || void 0 === ae ? void 0 : ae.steps, ie),
-          mouseMoves: Re(null === ae || void 0 === ae ? void 0 : ae.events, Ae, 1),
-          frames: Re(null === ae || void 0 === ae ? void 0 : ae.frames, we),
-          cameraSets: Re(null === ae || void 0 === ae ? void 0 : ae.cameraSets, fe),
-          pageChanges: Re(null === ae || void 0 === ae ? void 0 : ae.changes, Ne)
+          ...pt,
+          outcomes: Gt,
+          frameKinds: et,
+          changes: kt,
+          lookSteps: bt(null === At || void 0 === At ? void 0 : At.steps, Tt),
+          mouseMoves: bt(null === At || void 0 === At ? void 0 : At.events, Ot, 1),
+          frames: bt(null === At || void 0 === At ? void 0 : At.frames, rt),
+          cameraSets: bt(null === At || void 0 === At ? void 0 : At.cameraSets, ft),
+          pageChanges: bt(null === At || void 0 === At ? void 0 : At.changes, Kt)
         }
       }
-      save(ee) {
-        const Qe = JSON.stringify(this.toJson(performance.now(), ee));
-        (0, Me.c)(new Blob([Qe], {
+      save(tt) {
+        const pt = JSON.stringify(this.toJson(performance.now(), tt));
+        (0, Rt.b)(new Blob([pt], {
           type: "application/json"
         }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
   },
-  39940: (ee, Qe, je) => {
-    je.r(Qe), je.d(Qe, {
-      LOOK_DEBUG_HEADER: () => oe,
-      endLookDebugTake: () => Pe,
-      noteLookDroppedCopy: () => me,
-      saveLookCapture: () => pe,
-      startLookDebug: () => Ne
+  40273: (tt, pt, ht) => {
+    ht.r(pt), ht.d(pt, {
+      LOOK_DEBUG_HEADER: () => kt,
+      endLookDebugTake: () => it,
+      noteLookDroppedCopy: () => qt,
+      saveLookCapture: () => ot,
+      startLookDebug: () => Kt
     });
-    var le = je(6839),
-      Me = je(4462),
-      ae = je(2311);
-    const Re = new Map(Object.entries(le.j).map((ee => {
-      let [Qe, je] = ee;
-      return [je, Qe]
+    var Lt = ht(7145),
+      Rt = ht(2792),
+      At = ht(2345);
+    const bt = new Map(Object.entries(Lt.k).map((tt => {
+      let [pt, ht] = tt;
+      return [ht, pt]
     })));
 
-    function ne(ee) {
-      return (0, ae.E)(ee).toFixed(1)
+    function Ut(tt) {
+      return (0, At.u)(tt).toFixed(1)
     }
 
-    function Ye(ee, Qe) {
-      return `camera set by ${Re.get(ee[Qe+1])}: heading ${`${ne(ee[Qe+2])} -> ${ne(ee[Qe+4])}`} deg, pitch ${`${ne(ee[Qe+3])} -> ${ne(ee[Qe+5])}`} deg, at ${ee[Qe].toFixed(1)} ms`
+    function Gt(tt, pt) {
+      return `camera set by ${bt.get(tt[pt+1])}: heading ${`${Ut(tt[pt+2])} -> ${Ut(tt[pt+4])}`} deg, pitch ${`${Ut(tt[pt+3])} -> ${Ut(tt[pt+5])}`} deg, at ${tt[pt].toFixed(1)} ms`
     }
-    var re = je(39947);
-    const oe = 2;
+    var et = ht(40282);
+    const kt = 2;
 
-    function Ke(ee) {
-      return Number.isFinite(ee) ? String(Math.round(10 * ee) / 10) : String(ee)
+    function mt(tt) {
+      return Number.isFinite(tt) ? String(Math.round(10 * tt) / 10) : String(tt)
     }
 
-    function ie(ee) {
-      return Number.isFinite(ee) ? ee.toFixed(1) : String(ee)
+    function Tt(tt) {
+      return Number.isFinite(tt) ? tt.toFixed(1) : String(tt)
     }
-    class Ae {
+    class Ot {
       constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.BX = 0, this.pastLimit = 0, this.lockSkips = 0, this.UN = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+        this.frames = 0, this.looked = 0, this.idle = 0, this.uE = 0, this.pastLimit = 0, this.lockSkips = 0, this.WK = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
       }
       moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.BX > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.uE > 0 || this.dropped > 0 || this.cameraSets > 0
       }
       unlooked() {
         return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
@@ -227,216 +227,216 @@ export const modules = {
         return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
       }
       hasEvent() {
-        return this.BX > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.uE > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
       }
     }
-    class we {
+    class rt {
       constructor() {
-        var ee = this;
-        this.topicOn = (0, Me.v)("look"), this.remote = (0, Me.z)(), this.tally = new Ae, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(Qe) {
-          let je = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (re.k.step(Qe, je), !ee.topicOn) return;
-          const le = Qe[je],
-            Me = Qe[je + 1],
-            ae = Qe[je + 2],
-            Re = Qe[je + 3],
-            ne = Qe[je + 4],
-            Ye = Qe[je + 5],
-            oe = Qe[je + 6],
-            Ae = Qe[je + 7],
-            we = Qe[je + 8],
-            fe = Qe[je + 9],
-            Ne = ee.tally;
-          switch (Ne.frames++, Ne.menuFrames += Qe[je + 10], Ne.frozenFrames += Qe[je + 11], Ne.locklessFrames += Qe[je + 12], Ne.unpointedDrops += Qe[je + 13], Ne.menuDrops += Qe[je + 14], Ne.frozenDrops += Qe[je + 15], oe) {
-            case re.j.idle:
-              return void Ne.idle++;
-            case re.j.UN:
-              return void Ne.UN++;
-            case re.j.vx:
-              return Ne.lockSkips++, void(0 === ae && 0 === Re || ee.outlier(`lock skip dropped raw (${Ke(ae)}, ${Ke(Re)}) at ${ie(le)} ms`))
+        var tt = this;
+        this.topicOn = (0, Rt.m)("look"), this.remote = (0, Rt.q)(), this.tally = new Ot, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(pt) {
+          let ht = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (et.n.step(pt, ht), !tt.topicOn) return;
+          const Lt = pt[ht],
+            Rt = pt[ht + 1],
+            At = pt[ht + 2],
+            bt = pt[ht + 3],
+            Ut = pt[ht + 4],
+            Gt = pt[ht + 5],
+            kt = pt[ht + 6],
+            Ot = pt[ht + 7],
+            rt = pt[ht + 8],
+            ft = pt[ht + 9],
+            Kt = tt.tally;
+          switch (Kt.frames++, Kt.menuFrames += pt[ht + 10], Kt.frozenFrames += pt[ht + 11], Kt.locklessFrames += pt[ht + 12], Kt.unpointedDrops += pt[ht + 13], Kt.menuDrops += pt[ht + 14], Kt.frozenDrops += pt[ht + 15], kt) {
+            case et.l.idle:
+              return void Kt.idle++;
+            case et.l.WK:
+              return void Kt.WK++;
+            case et.l.bS:
+              return Kt.lockSkips++, void(0 === At && 0 === bt || tt.outlier(`lock skip dropped raw (${mt(At)}, ${mt(bt)}) at ${Tt(Lt)} ms`))
           }
-          Ne.looked++, Number.isFinite(Me) && (Ne.dtMin = Math.min(Ne.dtMin, Me), Ne.dtMax = Math.max(Ne.dtMax, Me), Ne.dtSum += Me, Me > 0 && (Ne.peakRate = Math.max(Ne.peakRate, Math.hypot(ne, Ye) / Me))), Ne.raw[0] += ae, Ne.raw[1] += Re, 0 === ae && 0 === Re || Ne.rawFrames++, Ne.turned[0] += ne, Ne.turned[1] += Ye;
-          const Pe = Math.abs(ae) > fe || Math.abs(Re) > fe,
-            me = `raw (${Ke(ae)}, ${Ke(Re)}) over ${ie(Me)} ms, limit ${Ke(fe)}, filter v (${Ae.toFixed(3)}, ${we.toFixed(3)}) px/ms, at ${ie(le)} ms`;
-          oe === re.j.BX ? (Ne.BX++, ee.outlier(`spike put right: ${me} -> turned (${Ke(ne)}, ${Ke(Ye)})`)) : Pe ? (Ne.pastLimit++, ee.outlier(`kept past limit: ${me}`)) : Me > 50 && (Ne.longFrames++, ee.remote || ee.outlier(`long frame: ${me}, turned in full`))
-        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = ee => {
-          this.pointerType = ee.pointerType, this.pointerMoved = "pointermove" === ee.type
-        }, this.onMouseMove = ee => {
-          var Qe;
-          const je = null !== document.pointerLockElement;
-          if (re.k.mouseMove(ee, je), !this.topicOn) return;
-          const le = this.tally,
+          Kt.looked++, Number.isFinite(Rt) && (Kt.dtMin = Math.min(Kt.dtMin, Rt), Kt.dtMax = Math.max(Kt.dtMax, Rt), Kt.dtSum += Rt, Rt > 0 && (Kt.peakRate = Math.max(Kt.peakRate, Math.hypot(Ut, Gt) / Rt))), Kt.raw[0] += At, Kt.raw[1] += bt, 0 === At && 0 === bt || Kt.rawFrames++, Kt.turned[0] += Ut, Kt.turned[1] += Gt;
+          const it = Math.abs(At) > ft || Math.abs(bt) > ft,
+            qt = `raw (${mt(At)}, ${mt(bt)}) over ${Tt(Rt)} ms, limit ${mt(ft)}, filter v (${Ot.toFixed(3)}, ${rt.toFixed(3)}) px/ms, at ${Tt(Lt)} ms`;
+          kt === et.l.uE ? (Kt.uE++, tt.outlier(`spike put right: ${qt} -> turned (${mt(Ut)}, ${mt(Gt)})`)) : it ? (Kt.pastLimit++, tt.outlier(`kept past limit: ${qt}`)) : Rt > 50 && (Kt.longFrames++, tt.remote || tt.outlier(`long frame: ${qt}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = tt => {
+          this.pointerType = tt.pointerType, this.pointerMoved = "pointermove" === tt.type
+        }, this.onMouseMove = tt => {
+          var pt;
+          const ht = null !== document.pointerLockElement;
+          if (et.n.mouseMove(tt, ht), !this.topicOn) return;
+          const Lt = this.tally,
             {
-              movementX: Me,
-              movementY: ae
-            } = ee;
-          le.events++, le.pointers.set(this.pointerType, (null !== (Qe = le.pointers.get(this.pointerType)) && void 0 !== Qe ? Qe : 0) + 1);
-          const Re = Math.max(Math.abs(Me), Math.abs(ae));
-          le.eventMax = Math.max(le.eventMax, Re), Re > 0 && ("touch" !== this.pointerType || this.pointerMoved) && le.pointerMoves++, Re >= 200 && (le.bigEvents++, this.eventOutlier(`big mousemove (${Me}, ${ae}) at ${ie(ee.timeStamp)} ms, lock ${je?"held":"free"}`))
+              movementX: Rt,
+              movementY: At
+            } = tt;
+          Lt.events++, Lt.pointers.set(this.pointerType, (null !== (pt = Lt.pointers.get(this.pointerType)) && void 0 !== pt ? pt : 0) + 1);
+          const bt = Math.max(Math.abs(Rt), Math.abs(At));
+          Lt.eventMax = Math.max(Lt.eventMax, bt), bt > 0 && ("touch" !== this.pointerType || this.pointerMoved) && Lt.pointerMoves++, bt >= 200 && (Lt.bigEvents++, this.eventOutlier(`big mousemove (${Rt}, ${At}) at ${Tt(tt.timeStamp)} ms, lock ${ht?"held":"free"}`))
         }, this.onLockChange = () => {
-          const ee = document.pointerLockElement;
-          ee ? re.k.lockGained() : re.k.change(re.e.lockLost), this.topicOn && (0, Me.p)("look", `pointer lock ${ee?`gained (${ee.tagName.toLowerCase()})`:"lost"} at ${ie(performance.now())} ms`)
+          const tt = document.pointerLockElement;
+          tt ? et.n.lockGained() : et.n.change(et.d.lockLost), this.topicOn && (0, Rt.j)("look", `pointer lock ${tt?`gained (${tt.tagName.toLowerCase()})`:"lost"} at ${Tt(performance.now())} ms`)
         }, this.onLockError = () => {
-          re.k.change(re.e.lockError), this.topicOn && (0, Me.p)("look", `pointer lock request failed at ${ie(performance.now())} ms`)
+          et.n.change(et.d.lockError), this.topicOn && (0, Rt.j)("look", `pointer lock request failed at ${Tt(performance.now())} ms`)
         }, this.onVisibility = () => {
-          re.k.change("hidden" === document.visibilityState ? re.e.hidden : re.e.visible), this.topicOn && (0, Me.p)("look", `page ${document.visibilityState} at ${ie(performance.now())} ms`)
+          et.n.change("hidden" === document.visibilityState ? et.d.hidden : et.d.visible), this.topicOn && (0, Rt.j)("look", `page ${document.visibilityState} at ${Tt(performance.now())} ms`)
         }, this.onFocus = () => {
-          re.k.change(re.e.focus)
+          et.n.change(et.d.focus)
         }, this.onBlur = () => {
-          re.k.change(re.e.blur)
+          et.n.change(et.d.blur)
         }, this.flush = () => {
           if (this.takeRecords(), !this.topicOn) return;
-          const ee = this.tally;
-          if (this.tally = new Ae, !ee.moved()) return;
-          if (this.remote && !ee.hasEvent()) {
-            const Qe = performance.now();
-            if (!ee.unlooked() || Qe - this.unlookedAtMs < 1e4) return;
-            this.unlookedAtMs = Qe
+          const tt = this.tally;
+          if (this.tally = new Ot, !tt.moved()) return;
+          if (this.remote && !tt.hasEvent()) {
+            const pt = performance.now();
+            if (!tt.unlooked() || pt - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = pt
           }
-          const Qe = ee.looked > 0 ? ee.dtSum / ee.looked : NaN,
-            je = [`${ee.frames} frames (${ee.looked} looked, ${ee.idle} idle${"wasm"===re.k.client?`, ${ee.UN} carried`:""})`, `dt avg ${ie(Qe)} min ${ie(ee.dtMin)} max ${ie(ee.dtMax)}, ${ee.longFrames} long`, `${ee.events} mousemoves (max ${Ke(ee.eventMax)} px, ${ee.bigEvents} big)`, `raw (${Ke(ee.raw[0])}, ${Ke(ee.raw[1])}) turned (${Ke(ee.turned[0])}, ${Ke(ee.turned[1])})`, `peak ${ee.peakRate.toFixed(2)} px/ms`, `put right ${ee.BX}, past limit ${ee.pastLimit}, lock skips ${ee.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
-          ee.dropped > 0 && je.push(`${ee.dropped} doubled spike copies dropped`), ee.cameraSets > 0 && je.push(`${ee.cameraSets} camera sets`), ee.cameraSetsLost > 0 && je.push(`${ee.cameraSetsLost} camera set records lost`), ee.lost > 0 && je.push(`${ee.lost} records lost`), ee.suppressed > 0 && je.push(`${ee.suppressed} outlier lines not shown`), (0, Me.p)("look", `1s: ${je.join("; ")}`);
-          const le = [];
-          ee.events > 0 && le.push(`moves by pointer: ${Array.from(ee.pointers,(ee=>{let[Qe,je]=ee;return`${Qe} ${je}`})).join(", ")}`), "wasm" === re.k.client && le.push(`menu ${ee.menuFrames}, frozen ${ee.frozenFrames}, lockless ${ee.locklessFrames} frames`, `moves dropped: unpointed ${ee.unpointedDrops}, menu ${ee.menuDrops}, frozen ${ee.frozenDrops}`), le.length > 0 && (!this.remote || ee.inputWorthLogging()) && (0, Me.p)("look", `1s input: ${le.join("; ")}`)
+          const pt = tt.looked > 0 ? tt.dtSum / tt.looked : NaN,
+            ht = [`${tt.frames} frames (${tt.looked} looked, ${tt.idle} idle${"wasm"===et.n.client?`, ${tt.WK} carried`:""})`, `dt avg ${Tt(pt)} min ${Tt(tt.dtMin)} max ${Tt(tt.dtMax)}, ${tt.longFrames} long`, `${tt.events} mousemoves (max ${mt(tt.eventMax)} px, ${tt.bigEvents} big)`, `raw (${mt(tt.raw[0])}, ${mt(tt.raw[1])}) turned (${mt(tt.turned[0])}, ${mt(tt.turned[1])})`, `peak ${tt.peakRate.toFixed(2)} px/ms`, `put right ${tt.uE}, past limit ${tt.pastLimit}, lock skips ${tt.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          tt.dropped > 0 && ht.push(`${tt.dropped} doubled spike copies dropped`), tt.cameraSets > 0 && ht.push(`${tt.cameraSets} camera sets`), tt.cameraSetsLost > 0 && ht.push(`${tt.cameraSetsLost} camera set records lost`), tt.lost > 0 && ht.push(`${tt.lost} records lost`), tt.suppressed > 0 && ht.push(`${tt.suppressed} outlier lines not shown`), (0, Rt.j)("look", `1s: ${ht.join("; ")}`);
+          const Lt = [];
+          tt.events > 0 && Lt.push(`moves by pointer: ${Array.from(tt.pointers,(tt=>{let[pt,ht]=tt;return`${pt} ${ht}`})).join(", ")}`), "wasm" === et.n.client && Lt.push(`menu ${tt.menuFrames}, frozen ${tt.frozenFrames}, lockless ${tt.locklessFrames} frames`, `moves dropped: unpointed ${tt.unpointedDrops}, menu ${tt.menuDrops}, frozen ${tt.frozenDrops}`), Lt.length > 0 && (!this.remote || tt.inputWorthLogging()) && (0, Rt.j)("look", `1s input: ${Lt.join("; ")}`)
         }
       }
-      start(ee, Qe) {
-        if (re.k.start(ee, null !== document.pointerLockElement), this.takes = Qe, this.topicOn) {
+      start(tt, pt) {
+        if (et.n.start(tt, null !== document.pointerLockElement), this.takes = pt, this.topicOn) {
           const {
-            screen: Qe
+            screen: pt
           } = window;
-          (0, Me.p)("look", `start: ${ee} client, dpr ${window.devicePixelRatio}, screen ${Qe.width}x${Qe.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+          (0, Rt.j)("look", `start: ${tt} client, dpr ${window.devicePixelRatio}, screen ${pt.width}x${pt.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
         }
         if (!this.started) {
           if (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
               capture: !0,
               passive: !0
             }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
-            for (const ee of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(ee, this.onPointer, {
+            for (const tt of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(tt, this.onPointer, {
               capture: !0,
               passive: !0
             });
-          this.topicOn && !this.remote && (0, Me.l)("look", (() => re.k.dumpText()))
+          this.topicOn && !this.remote && (0, Rt.g)("look", (() => et.n.dumpText()))
         }
       }
-      outlier(ee) {
-        const Qe = this.tally;
-        Qe.outliers >= 20 ? Qe.suppressed++ : (Qe.outliers++, (0, Me.p)("look", ee))
+      outlier(tt) {
+        const pt = this.tally;
+        pt.outliers >= 20 ? pt.suppressed++ : (pt.outliers++, (0, Rt.j)("look", tt))
       }
-      eventOutlier(ee) {
-        const Qe = this.tally;
-        Qe.eventLines >= 10 ? Qe.suppressed++ : (Qe.eventLines++, (0, Me.p)("look", ee))
+      eventOutlier(tt) {
+        const pt = this.tally;
+        pt.eventLines >= 10 ? pt.suppressed++ : (pt.eventLines++, (0, Rt.j)("look", tt))
       }
       takeRecords() {
         if (null === this.takes) return;
-        const ee = this.takes.look();
-        if (ee.length >= oe) {
-          this.counted(re.e.stepsLost, ee[0]), this.counted(re.e.droppedCopies, ee[1]);
-          for (let Qe = oe; Qe + re.f <= ee.length; Qe += re.f) this.record(ee, Qe)
+        const tt = this.takes.look();
+        if (tt.length >= kt) {
+          this.counted(et.d.stepsLost, tt[0]), this.counted(et.d.droppedCopies, tt[1]);
+          for (let pt = kt; pt + et.g <= tt.length; pt += et.g) this.record(tt, pt)
         }
-        const Qe = this.takes.cameraSets();
-        if (Qe.length >= le.c) {
-          this.counted(re.e.cameraSetsLost, Qe[0]);
-          for (let ee = le.c; ee + le.e <= Qe.length; ee += le.e) re.k.cameraSet(Qe, ee), this.topicOn && (this.tally.cameraSets++, this.outlier(Ye(Qe, ee)))
+        const pt = this.takes.cameraSets();
+        if (pt.length >= Lt.c) {
+          this.counted(et.d.cameraSetsLost, pt[0]);
+          for (let tt = Lt.c; tt + Lt.e <= pt.length; tt += Lt.e) et.n.cameraSet(pt, tt), this.topicOn && (this.tally.cameraSets++, this.outlier(Gt(pt, tt)))
         }
       }
       droppedCopy() {
-        this.counted(re.e.droppedCopies, 1)
+        this.counted(et.d.droppedCopies, 1)
       }
-      counted(ee, Qe) {
-        if (0 === Qe) return;
-        if (re.k.change(ee, Qe), !this.topicOn) return;
-        const je = this.tally;
-        ee === re.e.droppedCopies ? je.dropped += Qe : ee === re.e.stepsLost ? je.lost += Qe : je.cameraSetsLost += Qe
+      counted(tt, pt) {
+        if (0 === pt) return;
+        if (et.n.change(tt, pt), !this.topicOn) return;
+        const ht = this.tally;
+        tt === et.d.droppedCopies ? ht.dropped += pt : tt === et.d.stepsLost ? ht.lost += pt : ht.cameraSetsLost += pt
       }
       endTake() {
         this.takeRecords(), this.takes = null
       }
     }
-    let fe = null;
+    let ft = null;
 
-    function Ne(ee) {
-      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return fe ??= new we, fe.start(ee, Qe), fe.record
+    function Kt(tt) {
+      let pt = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return ft ??= new rt, ft.start(tt, pt), ft.record
     }
 
-    function Pe() {
-      var ee;
-      null === (ee = fe) || void 0 === ee || ee.endTake()
+    function it() {
+      var tt;
+      null === (tt = ft) || void 0 === tt || tt.endTake()
     }
 
-    function me() {
-      var ee;
-      null === (ee = fe) || void 0 === ee || ee.droppedCopy()
+    function qt() {
+      var tt;
+      null === (tt = ft) || void 0 === tt || tt.droppedCopy()
     }
-    async function pe(ee) {
-      var Qe;
-      null === (Qe = fe) || void 0 === Qe || Qe.takeRecords();
+    async function ot(tt) {
+      var pt;
+      null === (pt = ft) || void 0 === pt || pt.takeRecords();
       const {
-        clientHintsRead: le,
-        debugDeviceLines: Me
-      } = await je.e(38).then((() => je(36845)));
-      await le, re.k.save({
-        ...ee,
-        device: Me()
+        clientHintsRead: Lt,
+        debugDeviceLines: Rt
+      } = await ht.e(38).then((() => ht(37132)));
+      await Lt, et.n.save({
+        ...tt,
+        device: Rt()
       })
     }
   },
-  6839: (ee, Qe, je) => {
-    je.d(Qe, {
-      A: () => he,
-      B: () => Re,
-      Bb: () => We,
-      C: () => ne,
-      D: () => le,
-      Db: () => Ie,
-      E: () => ae,
-      F: () => ve,
-      Fb: () => Ce,
-      Ib: () => Pe,
-      J: () => De,
-      Kb: () => ze,
-      Mb: () => Be,
-      N: () => ie,
-      Nb: () => ye,
-      O: () => Ae,
-      Q: () => Ke,
-      Rb: () => Oe,
-      S: () => oe,
-      Tb: () => He,
-      U: () => Ye,
-      Ub: () => be,
-      Vb: () => de,
-      Wb: () => ge,
-      Y: () => Se,
-      Z: () => re,
-      Zb: () => te,
-      _b: () => xe,
-      ac: () => Me,
-      bb: () => Ne,
-      c: () => pe,
-      cc: () => Ze,
-      e: () => me,
-      eb: () => fe,
-      i: () => ue,
-      ib: () => Le,
-      j: () => ce,
-      jb: () => Ue,
-      m: () => Ve,
-      mb: () => qe,
-      ob: () => Te,
-      q: () => we,
-      qb: () => Je,
-      rb: () => Xe,
-      t: () => Fe,
-      ub: () => ke,
-      w: () => Ee,
-      yb: () => se,
-      z: () => Ge
+  7145: (tt, pt, ht) => {
+    ht.d(pt, {
+      $: () => Gt,
+      $b: () => nt,
+      Ab: () => Vt,
+      B: () => Bt,
+      Bb: () => xt,
+      E: () => bt,
+      Eb: () => yt,
+      G: () => Ut,
+      H: () => Lt,
+      Ib: () => gt,
+      K: () => At,
+      Mb: () => vt,
+      N: () => Qt,
+      Qb: () => Ft,
+      R: () => tp,
+      T: () => Tt,
+      Ub: () => it,
+      W: () => Ot,
+      Wb: () => Xt,
+      X: () => mt,
+      Z: () => kt,
+      Zb: () => lt,
+      c: () => ot,
+      db: () => Yt,
+      dc: () => Ht,
+      e: () => qt,
+      g: () => St,
+      gb: () => et,
+      hc: () => Zt,
+      ib: () => Kt,
+      ic: () => Nt,
+      jc: () => wt,
+      k: () => It,
+      lc: () => Ct,
+      m: () => Et,
+      mb: () => ft,
+      pc: () => jt,
+      q: () => rt,
+      qb: () => st,
+      qc: () => ct,
+      rb: () => Wt,
+      s: () => Mt,
+      sb: () => ut,
+      sc: () => Rt,
+      ub: () => dt,
+      w: () => zt,
+      wc: () => Jt,
+      yb: () => Pt,
+      z: () => Dt
     });
-    const le = 32,
-      Me = 33.333333333333336,
-      ae = {
+    const Lt = 32,
+      Rt = 33.333333333333336,
+      At = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -470,42 +470,44 @@ export const modules = {
         PacingLagUs: 30,
         LoadSteps: 31
       },
-      Re = {
+      bt = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      ne = {
+      Ut = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      Ye = {
+      Gt = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      re = {
+      et = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      oe = {
+      kt = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
         MeshLanded: 8,
-        PlayerChunk: 16
+        PlayerChunk: 16,
+        WorldgenQueued: 128,
+        WorldgenGenerated: 256
       },
-      Ke = {
+      mt = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      ie = 14,
-      Ae = {
+      Tt = 14,
+      Ot = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -521,14 +523,14 @@ export const modules = {
         FirstViewGaps: 12,
         FirstViewGapMs: 13
       },
-      we = {
+      rt = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2
       },
-      fe = 8,
-      Ne = 1,
-      Pe = {
+      ft = 8,
+      Kt = 1,
+      it = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -537,16 +539,16 @@ export const modules = {
         Replaced: 5,
         Emptied: 6
       },
-      me = 6,
-      pe = 1,
-      ce = {
+      qt = 6,
+      ot = 1,
+      It = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      ve = {
+      Qt = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -574,12 +576,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      Se = {
+      Yt = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      he = {
+      Bt = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -633,7 +635,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      Ge = {
+      Dt = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -643,10 +645,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      Fe = 4,
-      ge = 4,
-      te = 65535,
-      Be = {
+      Mt = 4,
+      Ct = 4,
+      jt = 65535,
+      lt = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -659,7 +661,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      ze = {
+      Xt = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -667,12 +669,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      Le = 88,
-      Te = 0,
-      Ue = 24,
-      qe = 48,
-      Je = 80,
-      We = {
+      st = 88,
+      dt = 0,
+      Wt = 24,
+      ut = 48,
+      Pt = 80,
+      gt = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -683,18 +685,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      Ce = {
+      Ft = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      ye = {
+      nt = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      Ie = {
+      vt = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -712,34 +714,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      He = {
+      Zt = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      se = 65535,
-      be = {
+      yt = 65535,
+      Nt = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      de = {
+      wt = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      ke = 2,
-      Oe = {
+      xt = 2,
+      Ht = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      Xe = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      xe = {
+      Vt = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      ct = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -753,7 +755,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      Ee = {
+      zt = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -780,7 +782,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      Ve = {
+      Et = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -938,8 +940,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      ue = 8,
-      Ze = {
+      St = 8,
+      Jt = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -965,8 +967,8 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      De = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      tp = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   }
 };
 Object.freeze(modules);
-for (const ee in modules) Object.freeze(modules[ee]);
+for (const tt in modules) Object.freeze(modules[tt]);

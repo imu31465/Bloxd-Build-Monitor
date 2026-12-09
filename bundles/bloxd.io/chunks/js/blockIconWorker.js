@@ -1,331 +1,331 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var ee = __webpack_require__.u,
-        Qe = __webpack_require__.e,
-        je = {},
-        le = {};
-      __webpack_require__.u = function(Qe) {
-        return ee(Qe) + (je.hasOwnProperty(Qe) ? "?" + je[Qe] : "")
-      }, __webpack_require__.e = function(Me) {
-        return Qe(Me).catch((function(Qe) {
-          var ae = le.hasOwnProperty(Me) ? le[Me] : 4;
-          if (ae < 1) {
-            var Re = ee(Me);
-            if (Qe.message = "Loading chunk " + Me + " failed after 4 retries.\n(" + Re + ")", Qe.request = Re, je[Me] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete le[Me]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === Qe.code) {
-              var ne = __webpack_require__.miniCssF(Me);
-              Qe.message = Qe.message.replace("Loading chunk", "Loading CSS chunk").replace(Re, ne), Qe.request = ne, "function" === typeof reportError ? reportError(Qe) : console.error(Qe);
-              var Ye = [];
-              return __webpack_require__.f.j(Me, Ye), Promise.all(Ye)
+      var tt = __webpack_require__.u,
+        pt = __webpack_require__.e,
+        ht = {},
+        Lt = {};
+      __webpack_require__.u = function(pt) {
+        return tt(pt) + (ht.hasOwnProperty(pt) ? "?" + ht[pt] : "")
+      }, __webpack_require__.e = function(Rt) {
+        return pt(Rt).catch((function(pt) {
+          var At = Lt.hasOwnProperty(Rt) ? Lt[Rt] : 4;
+          if (At < 1) {
+            var bt = tt(Rt);
+            if (pt.message = "Loading chunk " + Rt + " failed after 4 retries.\n(" + bt + ")", pt.request = bt, ht[Rt] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Lt[Rt]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === pt.code) {
+              var Ut = __webpack_require__.miniCssF(Rt);
+              pt.message = pt.message.replace("Loading chunk", "Loading CSS chunk").replace(bt, Ut), pt.request = Ut, "function" === typeof reportError ? reportError(pt) : console.error(pt);
+              var Gt = [];
+              return __webpack_require__.f.j(Rt, Gt), Promise.all(Gt)
             }
-            throw Qe
+            throw pt
           }
-          return new Promise((function(ee) {
-            var Qe = 4 - ae + 1;
+          return new Promise((function(tt) {
+            var pt = 4 - At + 1;
             setTimeout((function() {
-              var Qe = "cache-bust=" + Date.now();
-              je[Me] = Qe, le[Me] = ae - 1, ee(__webpack_require__.e(Me))
-            }), function(ee) {
-              return 500 * Math.pow(2, ee)
-            }(Qe))
+              var pt = "cache-bust=" + Date.now();
+              ht[Rt] = pt, Lt[Rt] = At - 1, tt(__webpack_require__.e(Rt))
+            }), function(tt) {
+              return 500 * Math.pow(2, tt)
+            }(pt))
           }))
         }))
       }
     }
   })();
-  const ee = Math.SQRT1_2,
-    Qe = Math.SQRT1_2 / 2,
-    je = Math.sqrt(3) / 2,
-    le = 2 * ee,
-    Me = 2 * Qe + je;
+  const tt = Math.SQRT1_2,
+    pt = Math.SQRT1_2 / 2,
+    ht = Math.sqrt(3) / 2,
+    Lt = 2 * tt,
+    Rt = 2 * pt + ht;
 
-  function ae(Qe, je) {
-    const le = je > 0 ? je + 1 : 0,
-      ae = .6 * Qe - je / ee;
-    return Math.max(0, Math.min(ae, (Qe - 2 * le) / Me))
+  function At(pt, ht) {
+    const Lt = ht > 0 ? ht + 1 : 0,
+      At = .6 * pt - ht / tt;
+    return Math.max(0, Math.min(At, (pt - 2 * Lt) / Rt))
   }
-  const Re = [15, 15, 15],
-    ne = {
+  const bt = [15, 15, 15],
+    Ut = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function Ye(ee, Qe, je, Re) {
+  function Gt(tt, pt, ht, bt) {
     const {
-      vertices: ne,
-      uvs: Ye,
-      indices: re,
-      shades: oe
-    } = ee, ie = function(ee, Qe) {
-      const je = ae(ee, Qe),
-        Re = le * je,
-        ne = Me * je;
+      vertices: Ut,
+      uvs: Gt,
+      indices: et,
+      shades: kt
+    } = tt, Tt = function(tt, pt) {
+      const ht = At(tt, pt),
+        bt = Lt * ht,
+        Ut = Rt * ht;
       return {
-        left: (ee - Re) / 2,
-        top: (ee - ne) / 2,
-        width: Re,
-        height: ne
+        left: (tt - bt) / 2,
+        top: (tt - Ut) / 2,
+        width: bt,
+        height: Ut
       }
-    }(je, Re), Ae = new Float32Array(ne.length);
-    for (let le = 0; le < ne.length; le += 3) Ae[le] = ie.left + ne[le] * ie.width, Ae[le + 1] = ie.top + ne[le + 1] * ie.height, Ae[le + 2] = ne[le + 2];
-    const we = new Float32Array(je * je).fill(-1 / 0),
-      fe = new Uint8ClampedArray(je * je * 4),
-      Ne = 255 * ee.alphaCutoff;
-    for (let le = 0; le < re.length; le += 3) {
-      const [ee, Me, ae] = [re[le], re[le + 1], re[le + 2]], [Re, ne, Ke] = [3 * ee, 3 * Me, 3 * ae], [ie, Pe, me, pe, ce, ve] = [Ae[Re], Ae[Re + 1], Ae[ne], Ae[ne + 1], Ae[Ke], Ae[Ke + 1]], Se = (me - ie) * (ve - Pe) - (ce - ie) * (pe - Pe);
-      if (Math.abs(Se) < 1e-9) continue;
-      const he = oe[le / 3],
-        [Ge, Fe, ge, te, Be, ze] = [Ye[2 * ee], Ye[2 * ee + 1], Ye[2 * Me], Ye[2 * Me + 1], Ye[2 * ae], Ye[2 * ae + 1]],
-        Le = Math.max(0, Math.floor(Math.min(ie, me, ce))),
-        Te = Math.min(je - 1, Math.ceil(Math.max(ie, me, ce))),
-        Ue = Math.max(0, Math.floor(Math.min(Pe, pe, ve))),
-        qe = Math.min(je - 1, Math.ceil(Math.max(Pe, pe, ve)));
-      for (let le = Ue; le <= qe; le++)
-        for (let ee = Le; ee <= Te; ee++) {
-          const [Me, ae] = [ee + .5, le + .5], Ye = ((Me - ie) * (ve - Pe) - (ce - ie) * (ae - Pe)) / Se, re = ((me - ie) * (ae - Pe) - (Me - ie) * (pe - Pe)) / Se, oe = 1 - Ye - re;
-          if (oe < 0 || Ye < 0 || re < 0) continue;
-          const Le = oe * Ae[Re + 2] + Ye * Ae[ne + 2] + re * Ae[Ke + 2],
-            Te = le * je + ee;
-          if (Le <= we[Te]) continue;
-          const Ue = Math.max(0, Math.min(Qe.width - 1, Math.floor((oe * Ge + Ye * ge + re * Be) * Qe.width))),
-            qe = 4 * (Math.max(0, Math.min(Qe.height - 1, Math.floor((oe * Fe + Ye * te + re * ze) * Qe.height))) * Qe.width + Ue);
-          Qe.pixels[qe + 3] < Ne || (we[Te] = Le, fe[4 * Te] = Qe.pixels[qe] * he, fe[4 * Te + 1] = Qe.pixels[qe + 1] * he, fe[4 * Te + 2] = Qe.pixels[qe + 2] * he, fe[4 * Te + 3] = 255)
+    }(ht, bt), Ot = new Float32Array(Ut.length);
+    for (let Lt = 0; Lt < Ut.length; Lt += 3) Ot[Lt] = Tt.left + Ut[Lt] * Tt.width, Ot[Lt + 1] = Tt.top + Ut[Lt + 1] * Tt.height, Ot[Lt + 2] = Ut[Lt + 2];
+    const rt = new Float32Array(ht * ht).fill(-1 / 0),
+      ft = new Uint8ClampedArray(ht * ht * 4),
+      Kt = 255 * tt.alphaCutoff;
+    for (let Lt = 0; Lt < et.length; Lt += 3) {
+      const [tt, Rt, At] = [et[Lt], et[Lt + 1], et[Lt + 2]], [bt, Ut, mt] = [3 * tt, 3 * Rt, 3 * At], [Tt, it, qt, ot, It, Qt] = [Ot[bt], Ot[bt + 1], Ot[Ut], Ot[Ut + 1], Ot[mt], Ot[mt + 1]], Yt = (qt - Tt) * (Qt - it) - (It - Tt) * (ot - it);
+      if (Math.abs(Yt) < 1e-9) continue;
+      const Bt = kt[Lt / 3],
+        [Dt, Mt, Ct, jt, lt, Xt] = [Gt[2 * tt], Gt[2 * tt + 1], Gt[2 * Rt], Gt[2 * Rt + 1], Gt[2 * At], Gt[2 * At + 1]],
+        st = Math.max(0, Math.floor(Math.min(Tt, qt, It))),
+        dt = Math.min(ht - 1, Math.ceil(Math.max(Tt, qt, It))),
+        Wt = Math.max(0, Math.floor(Math.min(it, ot, Qt))),
+        ut = Math.min(ht - 1, Math.ceil(Math.max(it, ot, Qt)));
+      for (let Lt = Wt; Lt <= ut; Lt++)
+        for (let tt = st; tt <= dt; tt++) {
+          const [Rt, At] = [tt + .5, Lt + .5], Gt = ((Rt - Tt) * (Qt - it) - (It - Tt) * (At - it)) / Yt, et = ((qt - Tt) * (At - it) - (Rt - Tt) * (ot - it)) / Yt, kt = 1 - Gt - et;
+          if (kt < 0 || Gt < 0 || et < 0) continue;
+          const st = kt * Ot[bt + 2] + Gt * Ot[Ut + 2] + et * Ot[mt + 2],
+            dt = Lt * ht + tt;
+          if (st <= rt[dt]) continue;
+          const Wt = Math.max(0, Math.min(pt.width - 1, Math.floor((kt * Dt + Gt * Ct + et * lt) * pt.width))),
+            ut = 4 * (Math.max(0, Math.min(pt.height - 1, Math.floor((kt * Mt + Gt * jt + et * Xt) * pt.height))) * pt.width + Wt);
+          pt.pixels[ut + 3] < Kt || (rt[dt] = st, ft[4 * dt] = pt.pixels[ut] * Bt, ft[4 * dt + 1] = pt.pixels[ut + 1] * Bt, ft[4 * dt + 2] = pt.pixels[ut + 2] * Bt, ft[4 * dt + 3] = 255)
         }
     }
-    return Ke(fe, je, Re), fe
+    return mt(ft, ht, bt), ft
   }
-  let re = NaN,
-    oe = new Int32Array(0);
+  let et = NaN,
+    kt = new Int32Array(0);
 
-  function Ke(ee, Qe, je) {
-    let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Qe => 0 !== ee[4 * Qe + 3];
-    const Me = new Uint8Array(Qe * Qe);
-    for (let Re = 0; Re < Qe * Qe; Re++) Me[Re] = le(Re) ? 1 : 0;
-    const ae = (ee, je) => ee >= 0 && je >= 0 && ee < Qe && je < Qe && 0 === Me[je * Qe + ee],
-      ne = new Float32Array(Qe * Qe).fill(1 / 0),
-      Ye = function(ee) {
-        if (ee !== re) {
-          const Qe = Math.ceil(ee + 1),
-            je = [];
-          for (let le = -Qe; le <= Qe; le++)
-            for (let Me = -Qe; Me <= Qe; Me++) {
-              const Qe = Me * Me + le * le;
-              Qe > 0 && Qe < (ee + 1) ** 2 && je.push(Me, le, Qe)
+  function mt(tt, pt, ht) {
+    let Lt = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : pt => 0 !== tt[4 * pt + 3];
+    const Rt = new Uint8Array(pt * pt);
+    for (let bt = 0; bt < pt * pt; bt++) Rt[bt] = Lt(bt) ? 1 : 0;
+    const At = (tt, ht) => tt >= 0 && ht >= 0 && tt < pt && ht < pt && 0 === Rt[ht * pt + tt],
+      Ut = new Float32Array(pt * pt).fill(1 / 0),
+      Gt = function(tt) {
+        if (tt !== et) {
+          const pt = Math.ceil(tt + 1),
+            ht = [];
+          for (let Lt = -pt; Lt <= pt; Lt++)
+            for (let Rt = -pt; Rt <= pt; Rt++) {
+              const pt = Rt * Rt + Lt * Lt;
+              pt > 0 && pt < (tt + 1) ** 2 && ht.push(Rt, Lt, pt)
             }
-          re = ee, oe = Int32Array.from(je)
+          et = tt, kt = Int32Array.from(ht)
         }
-        return oe
-      }(je);
-    for (let Re = 0; Re < Qe; Re++)
-      for (let ee = 0; ee < Qe; ee++) {
-        if (1 === Me[Re * Qe + ee] && (ae(ee - 1, Re) || ae(ee + 1, Re) || ae(ee, Re - 1) || ae(ee, Re + 1)))
-          for (let je = 0; je < Ye.length; je += 3) {
-            const le = ee + Ye[je],
-              Me = Re + Ye[je + 1];
-            if (le >= 0 && Me >= 0 && le < Qe && Me < Qe) {
-              const ee = Me * Qe + le;
-              ne[ee] = Math.min(ne[ee], Ye[je + 2])
+        return kt
+      }(ht);
+    for (let bt = 0; bt < pt; bt++)
+      for (let tt = 0; tt < pt; tt++) {
+        if (1 === Rt[bt * pt + tt] && (At(tt - 1, bt) || At(tt + 1, bt) || At(tt, bt - 1) || At(tt, bt + 1)))
+          for (let ht = 0; ht < Gt.length; ht += 3) {
+            const Lt = tt + Gt[ht],
+              Rt = bt + Gt[ht + 1];
+            if (Lt >= 0 && Rt >= 0 && Lt < pt && Rt < pt) {
+              const tt = Rt * pt + Lt;
+              Ut[tt] = Math.min(Ut[tt], Gt[ht + 2])
             }
           }
       }
-    for (let re = 0; re < Qe * Qe; re++) 1 !== Me[re] && ne[re] !== 1 / 0 && (ee.set(Re, 4 * re), ee[4 * re + 3] = Math.round(255 * Math.min(1, je + 1 - Math.sqrt(ne[re]))))
+    for (let et = 0; et < pt * pt; et++) 1 !== Rt[et] && Ut[et] !== 1 / 0 && (tt.set(bt, 4 * et), tt[4 * et + 3] = Math.round(255 * Math.min(1, ht + 1 - Math.sqrt(Ut[et]))))
   }
-  const ie = {
+  const Tt = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    Ae = {
+    Ot = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    we = {
+    rt = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     };
-  const fe = 1e-6;
+  const ft = 1e-6;
 
-  function Ne(ee, Qe, je, le) {
+  function Kt(tt, pt, ht, Lt) {
     let {
-      origin: Me,
-      across: ae,
-      down: Re,
-      texture: ne,
-      rect: [Ye, re, oe, Ke],
-      shade: ie
-    } = le;
-    const Ae = ae.x * Re.y - ae.y * Re.x;
-    if (Math.abs(Ae) < 1e-9) return;
-    const we = [Me.x, Me.x + ae.x, Me.x + Re.x, Me.x + ae.x + Re.x],
-      Ne = [Me.y, Me.y + ae.y, Me.y + Re.y, Me.y + ae.y + Re.y],
-      Pe = Math.max(0, Math.floor(Math.min(...we))),
-      me = Math.min(je - 1, Math.ceil(Math.max(...we))),
-      pe = Math.max(0, Math.floor(Math.min(...Ne))),
-      ce = Math.min(je - 1, Math.ceil(Math.max(...Ne)));
-    for (let ve = pe; ve <= ce; ve++)
-      for (let le = Pe; le <= me; le++) {
-        const we = le + .5 - Me.x,
-          Ne = ve + .5 - Me.y,
-          Pe = (we * Re.y - Ne * Re.x) / Ae,
-          me = (ae.x * Ne - ae.y * we) / Ae;
-        if (Pe < -fe || Pe > 1 + fe || me < -fe || me > 1 + fe) continue;
-        const pe = ve * je + le;
-        Qe[pe] = 1;
-        const ce = Ye + Math.min(Math.max(Pe, 0), 1) * (oe - Ye),
-          Se = re + Math.min(Math.max(me, 0), 1) * (Ke - re),
-          he = Math.min(ne.width - 1, Math.floor(ce * ne.width)),
-          Ge = 4 * (Math.min(ne.height - 1, Math.floor(Se * ne.height)) * ne.width + he),
-          Fe = ne.pixels[Ge + 3] / 255;
-        if (0 === Fe) continue;
-        const ge = 4 * pe,
-          te = ee[ge + 3] / 255 * (1 - Fe),
-          Be = Fe + te;
-        for (let Qe = 0; Qe < 3; Qe++) ee[ge + Qe] = (ne.pixels[Ge + Qe] * ie * Fe + ee[ge + Qe] * te) / Be;
-        ee[ge + 3] = 255 * Be
+      origin: Rt,
+      across: At,
+      down: bt,
+      texture: Ut,
+      rect: [Gt, et, kt, mt],
+      shade: Tt
+    } = Lt;
+    const Ot = At.x * bt.y - At.y * bt.x;
+    if (Math.abs(Ot) < 1e-9) return;
+    const rt = [Rt.x, Rt.x + At.x, Rt.x + bt.x, Rt.x + At.x + bt.x],
+      Kt = [Rt.y, Rt.y + At.y, Rt.y + bt.y, Rt.y + At.y + bt.y],
+      it = Math.max(0, Math.floor(Math.min(...rt))),
+      qt = Math.min(ht - 1, Math.ceil(Math.max(...rt))),
+      ot = Math.max(0, Math.floor(Math.min(...Kt))),
+      It = Math.min(ht - 1, Math.ceil(Math.max(...Kt)));
+    for (let Qt = ot; Qt <= It; Qt++)
+      for (let Lt = it; Lt <= qt; Lt++) {
+        const rt = Lt + .5 - Rt.x,
+          Kt = Qt + .5 - Rt.y,
+          it = (rt * bt.y - Kt * bt.x) / Ot,
+          qt = (At.x * Kt - At.y * rt) / Ot;
+        if (it < -ft || it > 1 + ft || qt < -ft || qt > 1 + ft) continue;
+        const ot = Qt * ht + Lt;
+        pt[ot] = 1;
+        const It = Gt + Math.min(Math.max(it, 0), 1) * (kt - Gt),
+          Yt = et + Math.min(Math.max(qt, 0), 1) * (mt - et),
+          Bt = Math.min(Ut.width - 1, Math.floor(It * Ut.width)),
+          Dt = 4 * (Math.min(Ut.height - 1, Math.floor(Yt * Ut.height)) * Ut.width + Bt),
+          Mt = Ut.pixels[Dt + 3] / 255;
+        if (0 === Mt) continue;
+        const Ct = 4 * ot,
+          jt = tt[Ct + 3] / 255 * (1 - Mt),
+          lt = Mt + jt;
+        for (let pt = 0; pt < 3; pt++) tt[Ct + pt] = (Ut.pixels[Dt + pt] * Tt * Mt + tt[Ct + pt] * jt) / lt;
+        tt[Ct + 3] = 255 * lt
       }
   }
 
-  function Pe(ee, Qe, je) {
-    const le = ee.get(Qe);
-    if (void 0 === le) throw new Error(`no ${je} was sent for ${Qe.slice(0,100)}`);
-    return le
+  function it(tt, pt, ht) {
+    const Lt = tt.get(pt);
+    if (void 0 === Lt) throw new Error(`no ${ht} was sent for ${pt.slice(0,100)}`);
+    return Lt
   }
-  const me = {
-      pixelsOf(ee) {
-        const Qe = new OffscreenCanvas(ee.width, ee.height),
-          je = Qe.getContext("2d");
-        if (!je) throw new Error("no 2D context");
-        return je.drawImage(ee, 0, 0), ee.close(), {
-          width: Qe.width,
-          height: Qe.height,
-          pixels: je.getImageData(0, 0, Qe.width, Qe.height).data
+  const qt = {
+      pixelsOf(tt) {
+        const pt = new OffscreenCanvas(tt.width, tt.height),
+          ht = pt.getContext("2d");
+        if (!ht) throw new Error("no 2D context");
+        return ht.drawImage(tt, 0, 0), tt.close(), {
+          width: pt.width,
+          height: pt.height,
+          pixels: ht.getImageData(0, 0, pt.width, pt.height).data
         }
       },
-      async encode(ee, Qe) {
-        const je = new OffscreenCanvas(Qe, Qe),
-          le = je.getContext("2d");
-        if (!le) throw new Error("no 2D context");
-        le.putImageData(new ImageData(ee, Qe, Qe), 0, 0);
-        const Me = await je.convertToBlob();
-        return new Promise(((ee, Qe) => {
-          const je = new FileReader;
-          je.onload = () => {
-            ee(je.result)
-          }, je.onerror = () => {
-            var ee;
-            Qe(null !== (ee = je.error) && void 0 !== ee ? ee : new Error("the icon did not encode"))
-          }, je.readAsDataURL(Me)
+      async encode(tt, pt) {
+        const ht = new OffscreenCanvas(pt, pt),
+          Lt = ht.getContext("2d");
+        if (!Lt) throw new Error("no 2D context");
+        Lt.putImageData(new ImageData(tt, pt, pt), 0, 0);
+        const Rt = await ht.convertToBlob();
+        return new Promise(((tt, pt) => {
+          const ht = new FileReader;
+          ht.onload = () => {
+            tt(ht.result)
+          }, ht.onerror = () => {
+            var tt;
+            pt(null !== (tt = ht.error) && void 0 !== tt ? tt : new Error("the icon did not encode"))
+          }, ht.readAsDataURL(Rt)
         }))
       }
     },
-    pe = globalThis.WorkerGlobalScope;
-  void 0 !== pe && globalThis instanceof pe && function(le, Me) {
-    const Re = new Map,
-      re = new Map,
-      oe = (ee, Qe, je) => {
+    ot = globalThis.WorkerGlobalScope;
+  void 0 !== ot && globalThis instanceof ot && function(Lt, Rt) {
+    const bt = new Map,
+      et = new Map,
+      kt = (tt, pt, ht) => {
         (async () => {
           try {
-            le.postMessage({
+            Lt.postMessage({
               type: "drawn",
-              id: ee,
-              url: await Me.encode(je(), Qe)
+              id: tt,
+              url: await Rt.encode(ht(), pt)
             })
-          } catch (ae) {
-            le.postMessage({
+          } catch (At) {
+            Lt.postMessage({
               type: "failed",
-              message: String(ae)
+              message: String(At)
             })
           }
         })()
       };
-    le.onmessage = le => {
+    Lt.onmessage = Lt => {
       let {
-        data: fe
-      } = le;
-      if ("texture" === fe.type) Re.set(fe.url, Me.pixelsOf(fe.bitmap));
-      else if ("model" === fe.type) re.set(fe.name, {
-        geometry: fe.geometry,
-        texture: Me.pixelsOf(fe.bitmap)
+        data: ft
+      } = Lt;
+      if ("texture" === ft.type) bt.set(ft.url, Rt.pixelsOf(ft.bitmap));
+      else if ("model" === ft.type) et.set(ft.name, {
+        geometry: ft.geometry,
+        texture: Rt.pixelsOf(ft.bitmap)
       });
-      else if ("draw" === fe.type) {
+      else if ("draw" === ft.type) {
         const {
-          id: le,
-          top: Me,
-          left: Ye,
-          right: re,
-          itemType: me,
-          size: pe,
-          outlineWidth: ce
-        } = fe;
-        oe(le, pe, (() => function(le, Me, Re, Ye) {
-          const re = ae(Re, Ye),
-            oe = re * ee,
-            ie = re * Qe,
-            Ae = re * je,
-            we = Math.max(...Me.boxes.map((ee => ee[4]))),
-            fe = Re / 2,
-            Pe = ie + (Re - ie - ie - we * Ae) / 2,
-            me = (ee, Qe, je) => ({
-              x: fe + (ee - je) * oe,
-              y: Pe - ie + (ee + je) * ie + (we - Qe) * Ae
+          id: Lt,
+          top: Rt,
+          left: Gt,
+          right: et,
+          itemType: qt,
+          size: ot,
+          outlineWidth: It
+        } = ft;
+        kt(Lt, ot, (() => function(Lt, Rt, bt, Gt) {
+          const et = At(bt, Gt),
+            kt = et * tt,
+            Tt = et * pt,
+            Ot = et * ht,
+            rt = Math.max(...Rt.boxes.map((tt => tt[4]))),
+            ft = bt / 2,
+            it = Tt + (bt - Tt - Tt - rt * Ot) / 2,
+            qt = (tt, pt, ht) => ({
+              x: ft + (tt - ht) * kt,
+              y: it - Tt + (tt + ht) * Tt + (rt - pt) * Ot
             }),
-            pe = (ee, Qe, je, le, ae, Re) => ({
-              origin: ee,
+            ot = (tt, pt, ht, Lt, At, bt) => ({
+              origin: tt,
               across: {
-                x: Qe.x - ee.x,
-                y: Qe.y - ee.y
+                x: pt.x - tt.x,
+                y: pt.y - tt.y
               },
               down: {
-                x: je.x - ee.x,
-                y: je.y - ee.y
+                x: ht.x - tt.x,
+                y: ht.y - tt.y
               },
-              texture: le,
-              rect: Me.cropFaces ? ae : [0, 0, 1, 1],
-              shade: Re
+              texture: Lt,
+              rect: Rt.cropFaces ? At : [0, 0, 1, 1],
+              shade: bt
             }),
-            ce = new Uint8ClampedArray(Re * Re * 4),
-            ve = new Uint8Array(Re * Re),
-            Se = ne;
-          for (const [ee, Qe, je, ae, ne, Ke] of Me.boxes) {
-            const Me = pe(me(ae, ne, Ke), me(ae, ne, je), me(ae, Qe, Ke), le.right, [1 - Ke, 1 - ne, 1 - je, 1 - Qe], Se.right),
-              Ye = pe(me(ee, ne, Ke), me(ae, ne, Ke), me(ee, Qe, Ke), le.left, [ee, 1 - ne, ae, 1 - Qe], Se.left),
-              re = pe(me(ee, ne, je), me(ae, ne, je), me(ee, ne, Ke), le.top, [ee, je, ae, Ke], Se.top);
-            for (const ee of [Me, Ye, re]) Ne(ce, ve, Re, ee)
+            It = new Uint8ClampedArray(bt * bt * 4),
+            Qt = new Uint8Array(bt * bt),
+            Yt = Ut;
+          for (const [tt, pt, ht, At, Ut, mt] of Rt.boxes) {
+            const Rt = ot(qt(At, Ut, mt), qt(At, Ut, ht), qt(At, pt, mt), Lt.right, [1 - mt, 1 - Ut, 1 - ht, 1 - pt], Yt.right),
+              Gt = ot(qt(tt, Ut, mt), qt(At, Ut, mt), qt(tt, pt, mt), Lt.left, [tt, 1 - Ut, At, 1 - pt], Yt.left),
+              et = ot(qt(tt, Ut, ht), qt(At, Ut, ht), qt(tt, Ut, mt), Lt.top, [tt, ht, At, mt], Yt.top);
+            for (const tt of [Rt, Gt, et]) Kt(It, Qt, bt, tt)
           }
-          return Ke(ce, Re, Ye, (ee => 1 === ve[ee])), ce
+          return mt(It, bt, Gt, (tt => 1 === Qt[tt])), It
         }({
-          top: Pe(Re, Me, "texture"),
-          left: Pe(Re, Ye, "texture"),
-          right: Pe(Re, re, "texture")
-        }, function(ee) {
-          return "SlabBlock" === ee ? Ae : "StairsBlock" === ee ? we : ie
-        }(me), pe, ce)))
+          top: it(bt, Rt, "texture"),
+          left: it(bt, Gt, "texture"),
+          right: it(bt, et, "texture")
+        }, function(tt) {
+          return "SlabBlock" === tt ? Ot : "StairsBlock" === tt ? rt : Tt
+        }(qt), ot, It)))
       } else {
         const {
-          id: ee,
-          name: Qe,
-          size: je,
-          outlineWidth: le
-        } = fe;
-        oe(ee, je, (() => {
+          id: tt,
+          name: pt,
+          size: ht,
+          outlineWidth: Lt
+        } = ft;
+        kt(tt, ht, (() => {
           const {
-            geometry: ee,
-            texture: Me
-          } = Pe(re, Qe, "model");
-          return Ye(ee, Me, je, le)
+            geometry: tt,
+            texture: Rt
+          } = it(et, pt, "model");
+          return Gt(tt, Rt, ht, Lt)
         }))
       }
-    }, le.postMessage({
+    }, Lt.postMessage({
       type: "started"
     })
-  }(globalThis, me)
+  }(globalThis, qt)
 })();
