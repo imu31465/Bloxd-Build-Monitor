@@ -1,76 +1,76 @@
 export const id = 666;
 export const ids = [666];
 export const modules = {
-  57685: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      installImageBitmapTextureLoader: () => wP
+  57458: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      installImageBitmapTextureLoader: () => re
     });
-    var AP = RP(44422),
-      fP = RP(57690),
-      sP = RP(5370);
+    var le = je(44300),
+      Me = je(57462),
+      ae = je(5354);
 
-    function SP(PP, JP) {
-      if ("string" === typeof PP) {
-        const RP = (0, sP.i)(PP);
-        return RP ? new Blob([(0, sP.c)(RP.base64)], {
-          type: RP.mimeType || JP
+    function Re(ee, Qe) {
+      if ("string" === typeof ee) {
+        const je = (0, ae.h)(ee);
+        return je ? new Blob([(0, ae.d)(je.base64)], {
+          type: je.mimeType || Qe
         }) : null
       }
-      return PP instanceof Blob ? PP : new Blob([PP], {
-        type: JP
+      return ee instanceof Blob ? ee : new Blob([ee], {
+        type: Qe
       })
     }
-    const GP = function(PP, JP, RP, AP) {
-      let sP, GP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-        lP = arguments.length > 5 ? arguments[5] : void 0,
-        wP = arguments.length > 6 ? arguments[6] : void 0;
+    const ne = function(ee, Qe, je, le) {
+      let ae, ne = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+        Ye = arguments.length > 5 ? arguments[5] : void 0,
+        re = arguments.length > 6 ? arguments[6] : void 0;
       try {
-        sP = SP(PP, GP)
+        ae = Re(ee, ne)
       } catch {
-        sP = null
+        ae = null
       }
-      return sP ? (createImageBitmap(sP, {
+      return ae ? (createImageBitmap(ae, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none",
-        ...lP
-      }).then((PP => {
-        JP(PP)
+        ...Ye
+      }).then((ee => {
+        Qe(ee)
       }), (() => {
-        (0, fP.d)(PP, JP, RP, AP, GP, lP, wP)
-      })), null) : (0, fP.d)(PP, JP, RP, AP, GP, lP, wP)
+        (0, Me.d)(ee, Qe, je, le, ne, Ye, re)
+      })), null) : (0, Me.d)(ee, Qe, je, le, ne, Ye, re)
     };
-    let lP = "idle";
+    let Ye = "idle";
 
-    function wP() {
-      "idle" === lP && "function" === typeof createImageBitmap && (lP = "pending", async function() {
-        const PP = document.createElement("canvas");
-        PP.width = 1, PP.height = 2;
-        const JP = PP.getContext("2d");
-        if (!JP) throw new Error("2d context unavailable");
-        JP.fillStyle = "#f00", JP.fillRect(0, 0, 1, 1), JP.fillStyle = "#0f0", JP.fillRect(0, 1, 1, 1);
-        const RP = SP(PP.toDataURL(), "");
-        if (!RP) throw new Error("toDataURL did not produce a base64 data URL");
-        const AP = await createImageBitmap(RP, {
+    function re() {
+      "idle" === Ye && "function" === typeof createImageBitmap && (Ye = "pending", async function() {
+        const ee = document.createElement("canvas");
+        ee.width = 1, ee.height = 2;
+        const Qe = ee.getContext("2d");
+        if (!Qe) throw new Error("2d context unavailable");
+        Qe.fillStyle = "#f00", Qe.fillRect(0, 0, 1, 1), Qe.fillStyle = "#0f0", Qe.fillRect(0, 1, 1, 1);
+        const je = Re(ee.toDataURL(), "");
+        if (!je) throw new Error("toDataURL did not produce a base64 data URL");
+        const le = await createImageBitmap(je, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
           imageOrientation: "flipY"
         });
-        JP.drawImage(AP, 0, 0);
-        const fP = JP.getImageData(0, 0, 1, 1).data;
-        return fP[1] > fP[0]
-      }().catch((() => (lP = "idle", !1))).then((PP => {
-        "pending" === lP && (lP = "concluded"), PP && (AP.e.loadImage = GP)
+        Qe.drawImage(le, 0, 0);
+        const Me = Qe.getImageData(0, 0, 1, 1).data;
+        return Me[1] > Me[0]
+      }().catch((() => (Ye = "idle", !1))).then((ee => {
+        "pending" === Ye && (Ye = "concluded"), ee && (le.c.loadImage = ne)
       })))
     }
   },
-  57690: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => AP.h,
-      d: () => AP.q
+  57462: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => le.j,
+      d: () => le.p
     });
-    var AP = RP(44591);
-    (0, AP.v)()
+    var le = je(44462);
+    (0, le.u)()
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

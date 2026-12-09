@@ -1,827 +1,827 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  36886: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      g: () => SP
+  36908: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ne,
+      g: () => Re
     });
-    var AP = RP(940),
-      fP = RP(825),
-      sP = RP(36888);
+    var le = je(909),
+      Me = je(795),
+      ae = je(36913);
 
-    function SP() {
-      var PP, JP, RP;
-      return null !== (PP = (0, AP.i)(null !== (JP = null === (RP = (0, fP.o)()) || void 0 === RP ? void 0 : RP.renderer) && void 0 !== JP ? JP : null, (0, fP.k)())) && void 0 !== PP ? PP : "unknown"
+    function Re() {
+      var ee, Qe, je;
+      return null !== (ee = (0, le.l)(null !== (Qe = null === (je = (0, Me.h)()) || void 0 === je ? void 0 : je.renderer) && void 0 !== Qe ? Qe : null, (0, Me.g)())) && void 0 !== ee ? ee : "unknown"
     }
 
-    function GP(PP, JP, RP, AP, fP) {
-      const SP = null === JP ? "untimed" : `${Math.round(JP)} ms`;
-      return `frames stalled, ${RP}, gpu ${(0,sP.e)(fP)}, blocking ${SP}, drawn ${Math.round(PP)} ms apart, timers ${AP.timers}, timer gap ${Math.round(AP.longestGapMs)} ms`
+    function ne(ee, Qe, je, le, Me) {
+      const Re = null === Qe ? "untimed" : `${Math.round(Qe)} ms`;
+      return `frames stalled, ${je}, gpu ${(0,ae.e)(Me)}, blocking ${Re}, drawn ${Math.round(ee)} ms apart, timers ${le.timers}, timer gap ${Math.round(le.longestGapMs)} ms`
     }
   },
-  39800: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => lP
+  39749: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Ye
     });
-    var AP = RP(11304),
-      fP = RP(8550),
-      sP = RP(39802);
-    const SP = {
+    var le = je(11305),
+      Me = je(8515),
+      ae = je(39754);
+    const Re = {
         seat: "seat_timeout",
         socket_unopened: "socket_timeout_unopened",
         socket: "socket_timeout"
       },
-      GP = {
+      ne = {
         seat: "seat_lost",
         socket_unopened: "socket_unopened",
         socket: "socket_closed"
       };
 
-    function lP(PP, JP) {
-      if (PP instanceof fP.e) return {
-        at: SP[JP],
+    function Ye(ee, Qe) {
+      if (ee instanceof Me.h) return {
+        at: Re[Qe],
         code: 0
       };
-      const RP = (0, AP.g)(PP),
-        lP = "number" === typeof RP ? RP : 0;
-      return null !== (0, sP.f)(lP).name ? {
+      const je = (0, le.h)(ee),
+        Ye = "number" === typeof je ? je : 0;
+      return null !== (0, ae.f)(Ye).name ? {
         at: "refused",
-        code: lP
+        code: Ye
       } : {
-        at: GP[JP],
-        code: lP
+        at: ne[Qe],
+        code: Ye
       }
     }
   },
-  11304: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => sP,
-      e: () => lP,
-      g: () => SP,
-      k: () => IP,
-      l: () => gP,
-      n: () => vP,
-      q: () => jP
+  11305: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ae,
+      g: () => Ye,
+      h: () => Re,
+      l: () => oe,
+      n: () => Ke,
+      r: () => Ae,
+      t: () => ie
     });
-    var AP = RP(898),
-      fP = RP(6269);
+    var le = je(862),
+      Me = je(6265);
 
-    function sP(PP) {
-      return SP(PP) === AP.b.gameOrPluginOnPlayerAuthRejected.code
+    function ae(ee) {
+      return Re(ee) === le.e.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function SP(PP) {
-      return "object" === typeof PP && null !== PP ? PP.code : void 0
+    function Re(ee) {
+      return "object" === typeof ee && null !== ee ? ee.code : void 0
     }
-    const GP = new Set([AP.b.failedConnectionArgs.code, AP.b.failedConnectionArgs2.code, AP.b.failedConnectionArgs4.code, AP.b.failedConnectionArgs5.code]);
+    const ne = new Set([le.e.failedConnectionArgs.code, le.e.failedConnectionArgs2.code, le.e.failedConnectionArgs4.code, le.e.failedConnectionArgs5.code]);
 
-    function lP(PP) {
-      return "refused" === (null === PP || void 0 === PP ? void 0 : PP.at) && GP.has(PP.code)
+    function Ye(ee) {
+      return "refused" === (null === ee || void 0 === ee ? void 0 : ee.at) && ne.has(ee.code)
     }
-    let wP = 0;
+    let re = 0;
 
-    function IP() {
-      return wP++, 1 === wP ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function gP(PP) {
-      var JP;
-      return null !== (JP = Object.keys(fP.d).find((JP => fP.d[JP] === PP))) && void 0 !== JP ? JP : null
+    function oe() {
+      return re++, 1 === re ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function jP(PP) {
-      return "notWhitelisted" === PP ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function Ke(ee) {
+      var Qe;
+      return null !== (Qe = Object.keys(Me.c).find((Qe => Me.c[Qe] === ee))) && void 0 !== Qe ? Qe : null
     }
-    const vP = {
+
+    function ie(ee) {
+      return "notWhitelisted" === ee ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const Ae = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  36888: (PP, JP, RP) => {
-    function AP(PP) {
-      return String(PP).replace(/\d/g, (PP => String.fromCharCode(97 + Number(PP))))
+  36913: (ee, Qe, je) => {
+    function le(ee) {
+      return String(ee).replace(/\d/g, (ee => String.fromCharCode(97 + Number(ee))))
     }
-    RP.d(JP, {
-      e: () => AP
+    je.d(Qe, {
+      e: () => le
     })
   },
-  39802: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => SP,
-      f: () => wP,
-      h: () => GP,
-      l: () => sP
+  39754: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Re,
+      f: () => re,
+      j: () => ne,
+      l: () => ae
     });
-    var AP = RP(898),
-      fP = RP(3107);
+    var le = je(862),
+      Me = je(3062);
 
-    function sP(PP) {
-      const JP = PP.endsWith(AP.j);
+    function ae(ee) {
+      const Qe = ee.endsWith(le.o);
       return {
-        text: (JP ? PP.slice(0, -AP.j.length) : PP) || null,
-        dropsCache: JP
+        text: (Qe ? ee.slice(0, -le.o.length) : ee) || null,
+        dropsCache: Qe
       }
     }
-    const SP = "Either your internet isn't working or this is a bug.";
+    const Re = "Either your internet isn't working or this is a bug.";
 
-    function GP(PP, JP) {
-      const RP = wP(PP);
-      return null !== RP.name && "" === AP.b[RP.name].text && null !== JP ? JP : RP.reason
+    function ne(ee, Qe) {
+      const je = re(ee);
+      return null !== je.name && "" === le.e[je.name].text && null !== Qe ? Qe : je.reason
     }
-    const lP = "You were removed from the game.";
+    const Ye = "You were removed from the game.";
 
-    function wP(PP) {
-      var JP;
-      let RP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const sP = null !== (JP = Object.keys(AP.b).find((JP => AP.b[JP].code === PP))) && void 0 !== JP ? JP : null;
-      if (null === sP) return {
-        code: PP,
-        name: sP,
-        reason: null !== RP && void 0 !== RP ? RP : `${SP}\nCode: ${PP}`,
+    function re(ee) {
+      var Qe;
+      let je = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const ae = null !== (Qe = Object.keys(le.e).find((Qe => le.e[Qe].code === ee))) && void 0 !== Qe ? Qe : null;
+      if (null === ae) return {
+        code: ee,
+        name: ae,
+        reason: null !== je && void 0 !== je ? je : `${Re}\nCode: ${ee}`,
         canReconnect: !1,
         automaticallyReconnect: !1,
         requiresRefresh: !1
       };
       const {
-        text: GP,
-        canReconnect: wP = !1
-      } = AP.b[sP], IP = PP === AP.b.outdatedVersion.code || PP === AP.b.loadRecaptchaError.code;
+        text: ne,
+        canReconnect: re = !1
+      } = le.e[ae], oe = ee === le.e.outdatedVersion.code || ee === le.e.loadRecaptchaError.code;
       return {
-        code: PP,
-        name: sP,
-        reason: "" !== GP ? GP : null !== RP && void 0 !== RP ? RP : PP === AP.b.gameOrPluginKick.code ? lP : `Code: ${PP}`,
-        canReconnect: wP,
-        automaticallyReconnect: (0, fP.n)(PP),
-        requiresRefresh: IP
+        code: ee,
+        name: ae,
+        reason: "" !== ne ? ne : null !== je && void 0 !== je ? je : ee === le.e.gameOrPluginKick.code ? Ye : `Code: ${ee}`,
+        canReconnect: re,
+        automaticallyReconnect: (0, Me.o)(ee),
+        requiresRefresh: oe
       }
     }
   },
-  39748: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP,
-      h: () => IP,
-      j: () => SP,
-      k: () => fP,
-      l: () => GP,
-      m: () => wP
+  39696: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => le,
+      g: () => oe,
+      k: () => Re,
+      l: () => Me,
+      n: () => ne,
+      p: () => re
     });
-    class AP extends Error {
+    class le extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function fP(PP) {
-      return PP instanceof RangeError && /call stack/i.test(PP.message) || PP instanceof Error && "InternalError" === PP.name && /recursion/i.test(PP.message)
+    function Me(ee) {
+      return ee instanceof RangeError && /call stack/i.test(ee.message) || ee instanceof Error && "InternalError" === ee.name && /recursion/i.test(ee.message)
     }
-    const sP = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const ae = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function SP(PP) {
-      var JP;
-      return PP instanceof WebAssembly.RuntimeError || PP instanceof AP || fP(PP) && sP.test(null !== (JP = PP.stack) && void 0 !== JP ? JP : "")
-    }
-
-    function GP(PP, JP) {
-      if (SP(PP)) throw PP;
-      console.error(JP, PP)
+    function Re(ee) {
+      var Qe;
+      return ee instanceof WebAssembly.RuntimeError || ee instanceof le || Me(ee) && ae.test(null !== (Qe = ee.stack) && void 0 !== Qe ? Qe : "")
     }
 
-    function lP(PP, JP, RP, fP, sP) {
-      if (JP % fP !== 0 || JP + RP > PP.byteLength) throw new AP(`${sP}: ${RP} bytes at ${JP}, ${fP}-aligned, outside ${PP.byteLength} bytes of memory`)
+    function ne(ee, Qe) {
+      if (Re(ee)) throw ee;
+      console.error(Qe, ee)
     }
 
-    function wP(PP, JP, RP, AP, fP) {
-      return 0 === RP ? null : (lP(JP, RP, AP * PP.BYTES_PER_ELEMENT, PP.BYTES_PER_ELEMENT, fP), new PP(JP, RP, AP))
+    function Ye(ee, Qe, je, Me, ae) {
+      if (Qe % Me !== 0 || Qe + je > ee.byteLength) throw new le(`${ae}: ${je} bytes at ${Qe}, ${Me}-aligned, outside ${ee.byteLength} bytes of memory`)
     }
 
-    function IP(PP, JP, RP, AP, fP) {
-      return 0 === JP ? null : (lP(PP, JP, RP, AP, fP), new DataView(PP, JP, RP))
+    function re(ee, Qe, je, le, Me) {
+      return 0 === je ? null : (Ye(Qe, je, le * ee.BYTES_PER_ELEMENT, ee.BYTES_PER_ELEMENT, Me), new ee(Qe, je, le))
+    }
+
+    function oe(ee, Qe, je, le, Me) {
+      return 0 === Qe ? null : (Ye(ee, Qe, je, le, Me), new DataView(ee, Qe, je))
     }
   },
-  39660: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => rJ,
-      g: () => cJ,
-      h: () => aJ,
-      j: () => mJ,
-      l: () => nJ,
-      n: () => DJ,
-      p: () => WJ,
-      q: () => iJ,
-      t: () => NJ,
-      v: () => lJ,
-      z: () => IJ,
-      D: () => fJ,
-      F: () => yJ,
-      G: () => vJ,
-      H: () => gJ,
-      J: () => pJ,
-      L: () => xJ,
-      P: () => OJ,
-      R: () => zJ,
-      V: () => jJ,
-      Z: () => LJ,
-      _: () => kP,
-      $: () => TJ,
-      cb: () => YJ,
-      jb: () => eP,
-      fb: () => qP
+  39589: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => TQ,
+      g: () => WQ,
+      h: () => FQ,
+      j: () => zQ,
+      m: () => vQ,
+      q: () => SQ,
+      u: () => BQ,
+      y: () => tQ,
+      B: () => JQ,
+      E: () => YQ,
+      H: () => oQ,
+      I: () => MQ,
+      L: () => wQ,
+      P: () => AQ,
+      T: () => KQ,
+      V: () => NQ,
+      X: () => PQ,
+      $: () => LQ,
+      bb: () => fQ,
+      fb: () => iQ,
+      jb: () => mQ,
+      kb: () => ye,
+      ob: () => hQ,
+      sb: () => gQ,
+      zb: () => He,
+      vb: () => Ie
     });
-    var AP = RP(445),
-      fP = RP(934),
-      sP = RP(940),
-      SP = RP(16),
-      GP = RP(4492),
-      lP = RP(1102),
-      wP = RP(6155),
-      IP = RP(4983),
-      gP = RP(5014),
-      jP = RP(115),
-      vP = RP(832),
-      yP = RP(1031),
-      zP = RP(36),
-      pP = RP(1029),
-      xP = RP(814),
-      LP = RP(1049),
-      HP = RP(1147),
-      ZP = RP(1003),
-      nP = RP(1020),
-      DP = RP(825),
-      TP = RP(823),
-      hP = RP(6854),
-      aP = RP(39668),
-      YP = RP(1205),
-      iP = RP(39675);
-    const WP = 1e4;
-    class mP {
-      constructor(PP) {
-        var JP, RP;
-        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = PP => {
-          var JP;
-          PP.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (JP = this.wake) || void 0 === JP || JP.call(this)
+    var le = je(439),
+      Me = je(907),
+      ae = je(909),
+      Re = je(20),
+      ne = je(4462),
+      Ye = je(1065),
+      re = je(6140),
+      oe = je(4970),
+      Ke = je(4993),
+      ie = je(117),
+      Ae = je(799),
+      we = je(991),
+      fe = je(42),
+      Ne = je(988),
+      Pe = je(788),
+      me = je(1009),
+      pe = je(1103),
+      ce = je(963),
+      ve = je(976),
+      Se = je(795),
+      he = je(791),
+      Ge = je(6839),
+      Fe = je(39593),
+      ge = je(1162),
+      te = je(39601);
+    const Be = 1e4;
+    class ze {
+      constructor(ee) {
+        var Qe, je;
+        this.lossSeen = !1, this.restoredSeen = !1, this.wake = null, this.target = void 0, this.onLost = ee => {
+          var Qe;
+          ee.preventDefault(), this.lossSeen = !0, this.restoredSeen = !1, null === (Qe = this.wake) || void 0 === Qe || Qe.call(this)
         }, this.onRestored = () => {
-          var PP;
-          this.restoredSeen = !0, null === (PP = this.wake) || void 0 === PP || PP.call(this)
+          var ee;
+          this.restoredSeen = !0, null === (ee = this.wake) || void 0 === ee || ee.call(this)
         };
-        const AP = PP;
-        this.target = "function" === typeof(null === AP || void 0 === AP ? void 0 : AP.addEventListener) && "function" === typeof AP.removeEventListener ? AP : null, null === (JP = this.target) || void 0 === JP || JP.addEventListener("webglcontextlost", this.onLost), null === (RP = this.target) || void 0 === RP || RP.addEventListener("webglcontextrestored", this.onRestored)
+        const le = ee;
+        this.target = "function" === typeof(null === le || void 0 === le ? void 0 : le.addEventListener) && "function" === typeof le.removeEventListener ? le : null, null === (Qe = this.target) || void 0 === Qe || Qe.addEventListener("webglcontextlost", this.onLost), null === (je = this.target) || void 0 === je || je.addEventListener("webglcontextrestored", this.onRestored)
       }
       waitForRestore() {
         if (null === this.target) return Promise.resolve("no_loss_event");
-        const PP = Date.now();
-        return new Promise((JP => {
-          let RP = null;
-          const AP = PP => {
-              this.wake = null, null !== RP && clearTimeout(RP), JP(PP)
+        const ee = Date.now();
+        return new Promise((Qe => {
+          let je = null;
+          const le = ee => {
+              this.wake = null, null !== je && clearTimeout(je), Qe(ee)
             },
-            fP = () => {
-              if (this.restoredSeen) return void AP("restored");
-              null !== RP && clearTimeout(RP);
-              const JP = Date.now() - PP,
-                sP = this.lossSeen ? WP : 1e3;
-              JP >= sP ? AP(this.lossSeen ? "not_restored" : "no_loss_event") : RP = setTimeout(fP, sP - JP)
+            Me = () => {
+              if (this.restoredSeen) return void le("restored");
+              null !== je && clearTimeout(je);
+              const Qe = Date.now() - ee,
+                ae = this.lossSeen ? Be : 1e3;
+              Qe >= ae ? le(this.lossSeen ? "not_restored" : "no_loss_event") : je = setTimeout(Me, ae - Qe)
             };
-          this.wake = fP, fP()
+          this.wake = Me, Me()
         }))
       }
       stop() {
-        var PP, JP;
-        this.wake = null, null === (PP = this.target) || void 0 === PP || PP.removeEventListener("webglcontextlost", this.onLost), null === (JP = this.target) || void 0 === JP || JP.removeEventListener("webglcontextrestored", this.onRestored)
+        var ee, Qe;
+        this.wake = null, null === (ee = this.target) || void 0 === ee || ee.removeEventListener("webglcontextlost", this.onLost), null === (Qe = this.target) || void 0 === Qe || Qe.removeEventListener("webglcontextrestored", this.onRestored)
       }
     }
-    var OP = RP(39678),
-      rP = RP(37030),
-      XP = RP(39683),
-      oP = RP(39689);
-    const NP = "bloxd-webgpuOffAfterLoss",
-      cP = "context:webgl",
-      FP = "probe:threw";
+    var Le = je(39608),
+      Te = je(37031),
+      Ue = je(39614),
+      qe = je(39622);
+    const Je = "bloxd-webgpuOffAfterLoss",
+      We = "context:webgl",
+      Ce = "probe:threw";
 
-    function kP(PP) {
-      return PP.includes("Web page caused context loss and was blocked")
+    function ye(ee) {
+      return ee.includes("Web page caused context loss and was blocked")
     }
 
-    function qP() {
-      const PP = document.createElement("canvas");
-      let JP = "";
-      PP.addEventListener("webglcontextcreationerror", (PP => {
-        JP = PP.statusMessage
+    function Ie() {
+      const ee = document.createElement("canvas");
+      let Qe = "";
+      ee.addEventListener("webglcontextcreationerror", (ee => {
+        Qe = ee.statusMessage
       }));
       try {
-        var RP, AP;
-        null === (RP = PP.getContext("webgl")) || void 0 === RP || null === (AP = RP.getExtension("WEBGL_lose_context")) || void 0 === AP || AP.loseContext()
-      } catch (fP) {
-        return String(fP)
+        var je, le;
+        null === (je = ee.getContext("webgl")) || void 0 === je || null === (le = je.getExtension("WEBGL_lose_context")) || void 0 === le || le.loseContext()
+      } catch (Me) {
+        return String(Me)
       }
-      return JP
+      return Qe
     }
 
-    function eP(PP) {
-      let JP;
+    function He(ee) {
+      let Qe;
       try {
-        JP = PP.getContext("webgl", {
-          powerPreference: DP.b
+        Qe = ee.getContext("webgl", {
+          powerPreference: Se.b
         })
       } catch {
-        JP = null
+        Qe = null
       }
-      if (null === JP) return null;
-      let RP = null;
+      if (null === Qe) return null;
+      let je = null;
       try {
-        const PP = JP.getParameter(JP.MAX_TEXTURE_SIZE);
-        RP = "number" === typeof PP && PP > 0 ? PP : null
+        const ee = Qe.getParameter(Qe.MAX_TEXTURE_SIZE);
+        je = "number" === typeof ee && ee > 0 ? ee : null
       } catch {
-        RP = null
+        je = null
       }
       try {
-        var AP;
-        null === (AP = JP.getExtension("WEBGL_lose_context")) || void 0 === AP || AP.loseContext()
+        var le;
+        null === (le = Qe.getExtension("WEBGL_lose_context")) || void 0 === le || le.loseContext()
       } catch {}
-      return RP
+      return je
     }
-    const dP = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]);
+    const se = new Set(["android_arm", "chromeos_other", "chromeos_intel", "windows_intel_low", "ios"]);
 
-    function KP() {
-      return "ios" === (0, jP.getOperatingSystem)() ? "ios" : "other"
+    function be() {
+      return "ios" === (0, ie.getOperatingSystem)() ? "ios" : "other"
     }
-    const BP = "mali_valhall",
-      QP = "mali_bifrost",
-      CP = "adreno_6",
-      MP = new Map([
+    const de = "mali_valhall",
+      ke = "mali_bifrost",
+      Oe = "adreno_6",
+      Xe = new Map([
         ["intel_gen11", "gen11_low_webgl2"],
         ["intel_xe_lp", "n100_webgl2"]
       ]);
-    const UP = new Set(["nvidia_pre_turing"]),
-      tP = new Set(["intel_gen7_8"]),
-      bP = new Set(["intel_gen11"]);
-    const VP = new Set(["powervr_rogue"]);
+    const xe = new Set(["nvidia_pre_turing"]),
+      Ee = new Set(["intel_gen7_8"]),
+      Ve = new Set(["intel_gen11"]);
+    const ue = new Set(["powervr_rogue"]);
 
-    function EP(PP, JP, RP) {
-      if ("android_qualcomm" === PP && JP === CP && "mobileAndroid" === RP) return "adreno6_webgl2";
-      if (!dP.has(PP)) return null;
-      if ("android_arm" === PP && JP === QP) return "bifrost_webgl2";
-      const AP = "windows_intel_low" === PP ? MP.get(JP) : void 0;
-      return void 0 !== AP ? AP : "android_arm" === PP && JP === BP && "mobileAndroid" !== RP ? "webgpu_default" : "webgl_default"
+    function Ze(ee, Qe, je) {
+      if ("android_qualcomm" === ee && Qe === Oe && "mobileAndroid" === je) return "adreno6_webgl2";
+      if (!se.has(ee)) return null;
+      if ("android_arm" === ee && Qe === ke) return "bifrost_webgl2";
+      const le = "windows_intel_low" === ee ? Xe.get(Qe) : void 0;
+      return void 0 !== le ? le : "android_arm" === ee && Qe === de && "mobileAndroid" !== je ? "webgpu_default" : "webgl_default"
     }
 
-    function uP(PP) {
-      return function(PP) {
+    function De(ee) {
+      return function(ee) {
         try {
-          return PP()
+          return ee()
         } catch {
           return null
         }
       }((() => {
-        var JP, RP, AP, SP;
-        const GP = null !== (JP = null === (RP = PP.info) || void 0 === RP ? void 0 : RP.vendor) && void 0 !== JP ? JP : "";
-        return "windows" === (0, jP.getOperatingSystem)() && "" !== GP && "intel" !== (0, jP.normaliseGpuVendor)(GP) ? null : ((0, jP.seedGpuVendor)(GP), (0, HP.f)() ? "webgl_default" : EP((0, fP.j)(), function(PP, JP, RP) {
-          return RP !== QP || "" !== PP && !(0, sP.k)(PP, QP) ? (0, sP.f)(PP, JP) : QP
-        }(GP, null !== (AP = null === (SP = PP.info) || void 0 === SP ? void 0 : SP.architecture) && void 0 !== AP ? AP : "", (0, sP.m)()), vP.siteUsed))
+        var Qe, je, le, Re;
+        const ne = null !== (Qe = null === (je = ee.info) || void 0 === je ? void 0 : je.vendor) && void 0 !== Qe ? Qe : "";
+        return "windows" === (0, ie.getOperatingSystem)() && "" !== ne && "intel" !== (0, ie.normaliseGpuVendor)(ne) ? null : ((0, ie.seedGpuVendor)(ne), (0, pe.d)() ? "webgl_default" : Ze((0, Me.d)(), function(ee, Qe, je) {
+          return je !== ke || "" !== ee && !(0, ae.m)(ee, ke) ? (0, ae.h)(ee, Qe) : ke
+        }(ne, null !== (le = null === (Re = ee.info) || void 0 === Re ? void 0 : Re.architecture) && void 0 !== le ? le : "", (0, ae.q)()), Ae.siteUsed))
       }))
     }
 
-    function PJ() {
-      var PP;
+    function eQ() {
+      var ee;
       return {
-        gpu: null !== (PP = navigator.gpu) && void 0 !== PP ? PP : null,
-        webgl2: XP.h,
-        webgl1: () => function(PP) {
-          let JP, RP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aP.c;
+        gpu: null !== (ee = navigator.gpu) && void 0 !== ee ? ee : null,
+        webgl2: Ue.f,
+        webgl1: () => function(ee) {
+          let Qe, je = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Fe.e;
           try {
-            JP = PP.getContext("webgl")
+            Qe = ee.getContext("webgl")
           } catch {
-            JP = null
+            Qe = null
           }
-          if (null === JP) return [cP];
-          const AP = [];
+          if (null === Qe) return [We];
+          const le = [];
           try {
-            for (const fP of RP.extensions) null === JP.getExtension(fP) && AP.push(fP);
-            for (const [fP, sP] of Object.entries(RP.limits)) {
-              const PP = JP[fP],
-                RP = "number" === typeof PP ? JP.getParameter(PP) : null;
-              ("number" !== typeof RP || RP < sP) && AP.push(`limit:${fP}`)
+            for (const Me of je.extensions) null === Qe.getExtension(Me) && le.push(Me);
+            for (const [Me, ae] of Object.entries(je.limits)) {
+              const ee = Qe[Me],
+                je = "number" === typeof ee ? Qe.getParameter(ee) : null;
+              ("number" !== typeof je || je < ae) && le.push(`limit:${Me}`)
             }
-            const PP = JP.getShaderPrecisionFormat(JP.VERTEX_SHADER, JP.HIGH_FLOAT);
-            (null === PP || PP.precision < RP.vertexHighFloatBits) && AP.push("precision:vertex_high_float")
+            const ee = Qe.getShaderPrecisionFormat(Qe.VERTEX_SHADER, Qe.HIGH_FLOAT);
+            (null === ee || ee.precision < je.vertexHighFloatBits) && le.push("precision:vertex_high_float")
           } catch {
-            AP.push(FP)
+            le.push(Ce)
           }
           try {
-            var fP;
-            null === (fP = JP.getExtension("WEBGL_lose_context")) || void 0 === fP || fP.loseContext()
+            var Me;
+            null === (Me = Qe.getExtension("WEBGL_lose_context")) || void 0 === Me || Me.loseContext()
           } catch {}
-          return AP
+          return le
         }(document.createElement("canvas")),
-        webgl1First: () => RJ((() => function(PP, JP) {
-          if ("chrome_os" !== PP) return !1;
-          const RP = JP();
-          return null !== RP && VP.has((0, sP.h)(RP.vendor, RP.renderer))
-        }((0, jP.getOperatingSystem)(), DP.B))),
-        offAfterLoss: PP => RJ((() => PP ? (0, pP.E)() : SP.e.isWebGpuOffAfterLoss())),
-        fewWasmMemories: nP.e,
-        firefox148: ZP.b,
-        oldIntelDriver: PP => RJ((() => (0, xP.j)(PP))),
-        intelGen9: PP => RJ((() => (0, xP.z)(PP))),
-        storeIntelGen9Verdict: PP => {
-          zP.h.setItem(xP.Z, PP)
+        webgl1First: () => jQ((() => function(ee, Qe) {
+          if ("chrome_os" !== ee) return !1;
+          const je = Qe();
+          return null !== je && ue.has((0, ae.i)(je.vendor, je.renderer))
+        }((0, ie.getOperatingSystem)(), Se.q))),
+        offAfterLoss: ee => jQ((() => ee ? (0, Ne.G)() : Re.d.isWebGpuOffAfterLoss())),
+        fewWasmMemories: ve.h,
+        firefox148: ce.b,
+        oldIntelDriver: ee => jQ((() => (0, Pe.k)(ee))),
+        intelGen9: ee => jQ((() => (0, Pe.C)(ee))),
+        storeIntelGen9Verdict: ee => {
+          fe.i.setItem(Pe._, ee)
         },
-        gpuClassWebGlArm: uP,
-        storeGpuClassVerdict: PP => {
-          zP.h.setItem(xP.Y, PP)
+        gpuClassWebGlArm: De,
+        storeGpuClassVerdict: ee => {
+          fe.i.setItem(Pe.Y, ee)
         },
-        gpuClassOnWebGl: PP => (0, LP.d)(PP),
-        webGlDefaultFamily: PP => {
-          var JP;
-          const RP = (0, sP.f)(PP.vendor, PP.architecture);
-          return function(PP, JP) {
-            return tP.has(JP) || "chrome_os" === PP && bP.has(JP)
-          }(null !== (JP = (0, jP.pageOperatingSystem)()) && void 0 !== JP ? JP : "other", RP)
+        gpuClassOnWebGl: ee => (0, me.d)(ee),
+        webGlDefaultFamily: ee => {
+          var Qe;
+          const je = (0, ae.h)(ee.vendor, ee.architecture);
+          return function(ee, Qe) {
+            return Ee.has(Qe) || "chrome_os" === ee && Ve.has(Qe)
+          }(null !== (Qe = (0, ie.pageOperatingSystem)()) && void 0 !== Qe ? Qe : "other", je)
         },
-        storeWebGlDefaultFamilyVerdict: PP => {
-          zP.h.setItem(xP.gb, PP)
+        storeWebGlDefaultFamilyVerdict: ee => {
+          fe.i.setItem(Pe.gb, ee)
         },
-        override: () => JJ(),
+        override: () => QQ(),
         claimed: () => {
-          const PP = AJ((0, lP.g)());
-          return "webgpu" === PP && (0, HP.f)() ? null : PP
+          const ee = lQ((0, Ye.f)());
+          return "webgpu" === ee && (0, pe.d)() ? null : ee
         },
         webGpuSetting: () => {
-          if ((0, HP.f)()) return null;
-          const PP = zP.h.getItem(AP.sc);
-          return "boolean" === typeof PP ? PP : null
+          if ((0, pe.d)()) return null;
+          const ee = fe.i.getItem(le.lc);
+          return "boolean" === typeof ee ? ee : null
         },
-        heldBack: () => LP.h,
-        storeHoldbackSpared: PP => {
-          zP.h.setItem(xP.Q, PP)
+        heldBack: () => me.f,
+        storeHoldbackSpared: ee => {
+          fe.i.setItem(Pe.T, ee)
         },
-        intelGen9OnWebGl: () => LP.i,
-        xy: () => RJ((() => (0, gP.c)(jP.featureFlags.settings.canUseShaderPacks))),
-        windows: () => RJ((() => "windows" === (0, jP.getOperatingSystem)())),
-        defaultCompatibility: rP.d
+        intelGen9OnWebGl: () => me.j,
+        Uw: () => jQ((() => (0, Ke.e)(ie.featureFlags.settings.canUseShaderPacks))),
+        windows: () => jQ((() => "windows" === (0, ie.getOperatingSystem)())),
+        defaultCompatibility: Te.b
       }
     }
 
-    function JJ() {
-      let PP = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if ((0, GP.h)("render") && "webgl1" === (0, GP.f)("renderer")) return "webgl1";
-      const JP = [() => new URLSearchParams(window.location.search).get(IP.d), () => zP.h.getItem(IP.h), () => {
-        const JP = localStorage.getItem(NP);
-        return null !== JP && PP && localStorage.removeItem(NP), "1" === JP ? "webgl2" : null
+    function QQ() {
+      let ee = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if ((0, ne.v)("render") && "webgl1" === (0, ne.r)("renderer")) return "webgl1";
+      const Qe = [() => new URLSearchParams(window.location.search).get(oe.b), () => fe.i.getItem(oe.e), () => {
+        const Qe = localStorage.getItem(Je);
+        return null !== Qe && ee && localStorage.removeItem(Je), "1" === Qe ? "webgl2" : null
       }];
-      for (const RP of JP) {
-        let PP = null;
+      for (const je of Qe) {
+        let ee = null;
         try {
-          PP = AJ(RP())
+          ee = lQ(je())
         } catch {}
-        if (null !== PP) return PP
+        if (null !== ee) return ee
       }
       return null
     }
 
-    function RJ(PP) {
+    function jQ(ee) {
       try {
-        return PP()
+        return ee()
       } catch {
         return !1
       }
     }
 
-    function AJ(PP) {
-      return "lite" === PP ? "webgpu" : "webgl2" === PP || "babylon" === PP ? "webgl" : null
+    function lQ(ee) {
+      return "lite" === ee ? "webgpu" : "webgl2" === ee || "babylon" === ee ? "webgl" : null
     }
 
-    function fJ(PP) {
-      return "none" === PP || "compatibility_mode" === PP
+    function MQ(ee) {
+      return "none" === ee || "compatibility_mode" === ee
     }
-    async function sJ() {
-      let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : PJ();
-      const JP = await async function(PP) {
-        const JP = GJ(PP),
+    async function aQ() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eQ();
+      const Qe = await async function(ee) {
+        const Qe = nQ(ee),
           {
-            source: RP
-          } = JP,
-          AP = !JP.asked,
-          fP = "gpu" in JP && JP.heldBack,
-          SP = function(PP) {
-            let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-            return fP && !fJ(PP) ? {
+            source: je
+          } = Qe,
+          le = !Qe.asked,
+          Me = "gpu" in Qe && Qe.heldBack,
+          Re = function(ee) {
+            let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            return Me && !MQ(ee) ? {
               reason: "webgl_holdback",
               adapter: null,
-              source: RP
+              source: je
             } : {
-              reason: PP,
-              adapter: JP,
-              source: RP
+              reason: ee,
+              adapter: Qe,
+              source: je
             }
           };
-        if (!("gpu" in JP)) return SP(JP.refused);
-        let GP;
+        if (!("gpu" in Qe)) return Re(Qe.refused);
+        let ne;
         try {
-          GP = await (0, YP.k)((0, TP.o)(JP.gpu, {
-            compatibility: SJ(PP, JP)
-          }), XJ, `requestAdapter didn't settle in ${XJ/1e3} s`)
+          ne = await (0, ge.i)((0, he.r)(Qe.gpu, {
+            compatibility: RQ(ee, Qe)
+          }), UQ, `requestAdapter didn't settle in ${UQ/1e3} s`)
         } catch {
-          return SP("adapter_error")
+          return Re("adapter_error")
         }
-        if ("string" === typeof GP) return SP(GP);
+        if ("string" === typeof ne) return Re(ne);
         const {
-          adapter: lP,
-          compatibility: wP
-        } = GP, IP = (0, TP.b)(lP);
-        if ((0, TP.i)(lP)) return SP("software_adapter", IP);
-        const gP = PP.windows() && function(PP) {
-          return UP.has((0, sP.f)(PP.vendor, PP.architecture))
-        }(IP);
-        if (PP.storeHoldbackSpared(gP), fP && !gP) return SP("webgl_holdback");
-        const jP = PP.intelGen9(lP);
-        PP.storeIntelGen9Verdict(jP);
-        const vP = jP ? null : PP.gpuClassWebGlArm(lP);
-        PP.storeGpuClassVerdict(null !== vP && void 0 !== vP && vP);
-        const yP = PP.webGlDefaultFamily(IP);
-        if (PP.storeWebGlDefaultFamilyVerdict(yP), AP && PP.oldIntelDriver(lP)) return SP("old_intel_driver", IP);
-        if ("default" === RP && jP && PP.intelGen9OnWebGl()) return SP("intel_gen9", IP);
-        if ("default" === RP && null !== vP && PP.gpuClassOnWebGl(vP)) return SP("gpu_class_webgl", IP);
-        if ("default" === RP && yP) return SP("gpu_wasm_arm", IP);
-        return SP(wP ? "compatibility_mode" : "none", IP)
-      }(PP);
-      if (fJ(JP.reason)) return {
+          adapter: Ye,
+          compatibility: re
+        } = ne, oe = (0, he.c)(Ye);
+        if ((0, he.j)(Ye)) return Re("software_adapter", oe);
+        const Ke = ee.windows() && function(ee) {
+          return xe.has((0, ae.h)(ee.vendor, ee.architecture))
+        }(oe);
+        if (ee.storeHoldbackSpared(Ke), Me && !Ke) return Re("webgl_holdback");
+        const ie = ee.intelGen9(Ye);
+        ee.storeIntelGen9Verdict(ie);
+        const Ae = ie ? null : ee.gpuClassWebGlArm(Ye);
+        ee.storeGpuClassVerdict(null !== Ae && void 0 !== Ae && Ae);
+        const we = ee.webGlDefaultFamily(oe);
+        if (ee.storeWebGlDefaultFamilyVerdict(we), le && ee.oldIntelDriver(Ye)) return Re("old_intel_driver", oe);
+        if ("default" === je && ie && ee.intelGen9OnWebGl()) return Re("intel_gen9", oe);
+        if ("default" === je && null !== Ae && ee.gpuClassOnWebGl(Ae)) return Re("gpu_class_webgl", oe);
+        if ("default" === je && we) return Re("gpu_wasm_arm", oe);
+        return Re(re ? "compatibility_mode" : "none", oe)
+      }(ee);
+      if (MQ(Qe.reason)) return {
         backend: "webgpu",
-        ...JP
+        ...Qe
       };
-      const RP = "webgl1" === PP.override(),
-        AP = "not_requested" === JP.reason && ("override" === JP.source || "claim" === JP.source),
-        fP = !RP && !AP && PP.webgl1First();
-      if (!RP && !fP && PP.webgl2()) return {
+      const je = "webgl1" === ee.override(),
+        le = "not_requested" === Qe.reason && ("override" === Qe.source || "claim" === Qe.source),
+        Me = !je && !le && ee.webgl1First();
+      if (!je && !Me && ee.webgl2()) return {
         backend: "webgl",
-        ...JP
+        ...Qe
       };
-      const SP = PP.webgl1();
-      return 0 === SP.length ? {
+      const Re = ee.webgl1();
+      return 0 === Re.length ? {
         backend: "webgl1",
-        ...JP
-      } : fP && PP.webgl2() ? {
+        ...Qe
+      } : Me && ee.webgl2() ? {
         backend: "webgl",
-        ...JP
+        ...Qe
       } : {
-        missing: SP
+        missing: Re
       }
     }
 
-    function SJ(PP, JP) {
+    function RQ(ee, Qe) {
       let {
-        source: RP
-      } = JP;
-      return "pack" === RP || "claim" === RP ? void 0 : (0, rP.l)(RP, PP.defaultCompatibility)
+        source: je
+      } = Qe;
+      return "pack" === je || "claim" === je ? void 0 : (0, Te.j)(je, ee.defaultCompatibility)
     }
 
-    function GJ(PP) {
-      const JP = PP.override(),
-        RP = PP.webGpuSetting(),
-        AP = null === JP && !0 !== RP && PP.xy(),
-        fP = null !== JP || null !== RP || AP ? null : PP.claimed(),
-        sP = null !== JP ? "override" : !0 === RP ? "setting" : AP ? "pack" : !1 === RP ? "setting" : null !== fP ? "claim" : "default",
-        SP = function(PP) {
-          return "override" === PP || "setting" === PP
-        }(sP);
-      if ("webgl" === JP || "webgl1" === JP || "webgl" === fP || "setting" === sP && !1 === RP) return {
-        source: sP,
-        asked: SP,
+    function nQ(ee) {
+      const Qe = ee.override(),
+        je = ee.webGpuSetting(),
+        le = null === Qe && !0 !== je && ee.Uw(),
+        Me = null !== Qe || null !== je || le ? null : ee.claimed(),
+        ae = null !== Qe ? "override" : !0 === je ? "setting" : le ? "pack" : !1 === je ? "setting" : null !== Me ? "claim" : "default",
+        Re = function(ee) {
+          return "override" === ee || "setting" === ee
+        }(ae);
+      if ("webgl" === Qe || "webgl1" === Qe || "webgl" === Me || "setting" === ae && !1 === je) return {
+        source: ae,
+        asked: Re,
         refused: "not_requested"
       };
-      if (!PP.gpu) return {
-        source: sP,
-        asked: SP,
+      if (!ee.gpu) return {
+        source: ae,
+        asked: Re,
         refused: "no_webgpu_api"
       };
-      const GP = "default" === sP && PP.heldBack();
-      if (GP && !PP.windows()) return {
-        source: sP,
-        asked: SP,
+      const ne = "default" === ae && ee.heldBack();
+      if (ne && !ee.windows()) return {
+        source: ae,
+        asked: Re,
         refused: "webgl_holdback"
       };
-      const lP = SP ? null : function(PP, JP) {
-        if (PP.offAfterLoss(JP)) return "off_after_loss";
-        if (PP.fewWasmMemories()) return "few_wasm_memories";
-        return PP.firefox148() ? "firefox_148" : null
-      }(PP, "pack" === sP);
-      return null !== lP ? {
-        source: sP,
-        asked: SP,
-        refused: GP ? "webgl_holdback" : lP
+      const Ye = Re ? null : function(ee, Qe) {
+        if (ee.offAfterLoss(Qe)) return "off_after_loss";
+        if (ee.fewWasmMemories()) return "few_wasm_memories";
+        return ee.firefox148() ? "firefox_148" : null
+      }(ee, "pack" === ae);
+      return null !== Ye ? {
+        source: ae,
+        asked: Re,
+        refused: ne ? "webgl_holdback" : Ye
       } : {
-        source: sP,
-        asked: SP,
-        heldBack: GP,
-        gpu: PP.gpu
+        source: ae,
+        asked: Re,
+        heldBack: ne,
+        gpu: ee.gpu
       }
     }
 
-    function lJ() {
-      let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
-          ...PJ(),
-          override: () => JJ(!1)
+    function YQ() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+          ...eQ(),
+          override: () => QQ(!1)
         },
-        JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : jP.isWebKit,
-        RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : KP;
+        Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ie.isWebKit,
+        je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : be;
       try {
-        if (!JP()) return !1;
-        const AP = GJ(PP);
-        if (!("gpu" in AP) || AP.heldBack) return !1;
-        const fP = "default" === AP.source ? EP(RP(), "apple", vP.siteUsed) : null;
-        return null === fP || !PP.gpuClassOnWebGl(fP)
-      } catch (AP) {
-        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", AP), !1
+        if (!Qe()) return !1;
+        const le = nQ(ee);
+        if (!("gpu" in le) || le.heldBack) return !1;
+        const Me = "default" === le.source ? Ze(je(), "apple", Ae.siteUsed) : null;
+        return null === Me || !ee.gpuClassOnWebGl(Me)
+      } catch (le) {
+        return console.warn("[bloxd-wasm-client] the WebGPU guess failed: guessing WebGL2", le), !1
       }
     }
-    let wJ = !1;
-    async function IJ(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PJ();
-      if (null === PP) return null;
-      const RP = await sJ(JP);
-      return wJ = !("missing" in RP) && "webgpu" === RP.backend && "claim" === RP.source, "missing" in RP ? RP : {
-        ...RP,
-        load: PP[RP.backend]
+    let rQ = !1;
+    async function oQ(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eQ();
+      if (null === ee) return null;
+      const je = await aQ(Qe);
+      return rQ = !("missing" in je) && "webgpu" === je.backend && "claim" === je.source, "missing" in je ? je : {
+        ...je,
+        load: ee[je.backend]
       }
     }
-    async function gJ(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : PJ().gpu,
-        AP = arguments.length > 3 ? arguments[3] : void 0;
-      if ("webgpu" !== PP.backend) return !1;
-      const fP = ZJ(PP, JP, "indirectDraws", "off", "on");
-      if (null !== fP) return fP;
-      if (null !== PP.adapter && (0, xP.D)(PP.adapter, AP)) return !0;
-      if (null === RP) return !1;
+    async function KQ(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : eQ().gpu,
+        le = arguments.length > 3 ? arguments[3] : void 0;
+      if ("webgpu" !== ee.backend) return !1;
+      const Me = cQ(ee, Qe, "indirectDraws", "off", "on");
+      if (null !== Me) return Me;
+      if (null !== ee.adapter && (0, Pe.G)(ee.adapter, le)) return !0;
+      if (null === je) return !1;
       try {
-        var sP;
-        const PP = await (0, YP.k)(RP.requestAdapter({
+        var ae;
+        const ee = await (0, ge.i)(je.requestAdapter({
           powerPreference: "low-power"
-        }).then((async PP => (null !== PP && await (0, TP.f)(PP), PP))), XJ, `the low-power requestAdapter didn't settle in ${XJ/1e3} s`);
-        return (0, xP.D)(null !== (sP = null === PP || void 0 === PP ? void 0 : PP.info) && void 0 !== sP ? sP : {}, AP)
-      } catch (SP) {
-        return SP instanceof YP.e
+        }).then((async ee => (null !== ee && await (0, he.g)(ee), ee))), UQ, `the low-power requestAdapter didn't settle in ${UQ/1e3} s`);
+        return (0, Pe.G)(null !== (ae = null === ee || void 0 === ee ? void 0 : ee.info) && void 0 !== ae ? ae : {}, le)
+      } catch (Re) {
+        return Re instanceof ge.f
       }
     }
 
-    function jJ(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, jP.pageOperatingSystem)();
-      if ("webgpu" !== PP.backend) return !1;
-      const fP = ZJ(PP, JP, "terrainFetch", "texture", "storage");
-      return null !== fP ? fP : null !== PP.adapter && ((0, xP.v)(PP.adapter, RP) || (0, xP.r)(PP.adapter, AP))
+    function iQ(ee, Qe, je) {
+      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, ie.pageOperatingSystem)();
+      if ("webgpu" !== ee.backend) return !1;
+      const Me = cQ(ee, Qe, "terrainFetch", "texture", "storage");
+      return null !== Me ? Me : null !== ee.adapter && ((0, Pe.v)(ee.adapter, je) || (0, Pe.s)(ee.adapter, le))
     }
 
-    function vJ(PP, JP) {
-      if ("webgpu" !== PP.backend) return !1;
-      const RP = ZJ(PP, JP, "skyOrder", "early", "last");
-      return null !== RP ? RP : null !== PP.adapter && (0, sP.f)(PP.adapter.vendor, PP.adapter.architecture) === BP
+    function AQ(ee, Qe) {
+      if ("webgpu" !== ee.backend) return !1;
+      const je = cQ(ee, Qe, "skyOrder", "early", "last");
+      return null !== je ? je : null !== ee.adapter && (0, ae.h)(ee.adapter.vendor, ee.adapter.architecture) === de
     }
 
-    function yJ(PP, JP) {
-      if ("webgpu" !== PP.backend) return !1;
-      const RP = ZJ(PP, JP, "uploadCopies", "off", "on");
-      return null !== RP ? RP : null !== PP.adapter && "powervr_rogue" === (0, sP.f)(PP.adapter.vendor, PP.adapter.architecture)
+    function wQ(ee, Qe) {
+      if ("webgpu" !== ee.backend) return !1;
+      const je = cQ(ee, Qe, "uploadCopies", "off", "on");
+      return null !== je ? je : null !== ee.adapter && "powervr_rogue" === (0, ae.h)(ee.adapter.vendor, ee.adapter.architecture)
     }
 
-    function zJ(PP, JP, RP) {
-      if ("webgpu" !== PP.backend) return !1;
-      const AP = ZJ(PP, JP, "sceneDepth", "off", "on");
-      return null !== AP ? AP : null !== PP.adapter && (0, xP.x)(PP.adapter, RP)
+    function fQ(ee, Qe, je) {
+      if ("webgpu" !== ee.backend) return !1;
+      const le = cQ(ee, Qe, "sceneDepth", "off", "on");
+      return null !== le ? le : null !== ee.adapter && (0, Pe.z)(ee.adapter, je)
     }
 
-    function pJ(PP, JP) {
-      return "webgl" === PP.backend ? ZJ(PP, JP, "instancedTerrain", "1", "0") : null
+    function NQ(ee, Qe) {
+      return "webgl" === ee.backend ? cQ(ee, Qe, "instancedTerrain", "1", "0") : null
     }
 
-    function xJ(PP, JP) {
-      return "webgl" === PP.backend ? ZJ(PP, JP, "lifeformFold", "1", "0") : null
+    function PQ(ee, Qe) {
+      return "webgl" === ee.backend ? cQ(ee, Qe, "lifeformFold", "1", "0") : null
     }
 
-    function LJ(PP, JP) {
-      return "webgpu" !== PP.backend || JP && (null === PP.adapter || !(0, pP.G)(PP.adapter))
+    function mQ(ee, Qe) {
+      return "webgpu" !== ee.backend || Qe && (null === ee.adapter || !(0, Ne.J)(ee.adapter))
     }
 
-    function HJ(PP, JP, RP, AP) {
-      const fP = new URLSearchParams(JP).get(RP),
-        sP = null !== fP && void 0 !== fP ? fP : null === PP ? null : (0, lP.f)(RP);
-      return null !== sP && AP(sP) ? (wJ ||= null === fP && "webgpu" === (null === PP || void 0 === PP ? void 0 : PP.backend), sP) : null
+    function pQ(ee, Qe, je, le) {
+      const Me = new URLSearchParams(Qe).get(je),
+        ae = null !== Me && void 0 !== Me ? Me : null === ee ? null : (0, Ye.e)(je);
+      return null !== ae && le(ae) ? (rQ ||= null === Me && "webgpu" === (null === ee || void 0 === ee ? void 0 : ee.backend), ae) : null
     }
 
-    function ZJ(PP, JP, RP, AP, fP) {
-      const sP = HJ(PP, JP, RP, (PP => PP === AP || PP === fP));
-      return null === sP ? null : sP === AP
+    function cQ(ee, Qe, je, le, Me) {
+      const ae = pQ(ee, Qe, je, (ee => ee === le || ee === Me));
+      return null === ae ? null : ae === le
     }
 
-    function nJ(PP) {
-      return null !== PP && "missing" in PP
+    function vQ(ee) {
+      return null !== ee && "missing" in ee
     }
 
-    function DJ(PP) {
-      return 1 === PP.missing.length && PP.missing[0] === cP
+    function SQ(ee) {
+      return 1 === ee.missing.length && ee.missing[0] === We
     }
 
-    function TJ(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !YJ(),
-        RP = arguments.length > 2 ? arguments[2] : void 0;
-      return JP ? function(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SP.e,
-          RP = arguments.length > 2 ? arguments[2] : void 0;
+    function hQ(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : !gQ(),
+        je = arguments.length > 2 ? arguments[2] : void 0;
+      return Qe ? function(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Re.d,
+          je = arguments.length > 2 ? arguments[2] : void 0;
         try {
-          const AP = "start_failed" === PP || "pipeline_failed" === PP,
-            fP = (0, oP.g)(PP, RP),
-            sP = JP.turnOffWebGpuAfterDeviceLoss(AP ? "visible" : (0, pP.n)((0, yP.i)()), AP, fP);
-          return wJ && (0, lP.n)("webgpuLoss"), JP.isWebGpuOffAfterLoss() && "webgpu" === AJ(zP.h.getItem(IP.h)) && zP.h.removeItem(IP.h), (0, GP.h)("webgpuloss") && (0, wP.d)((JP => {
-            var RP;
-            JP.noteWebGpuLoss("wasm", sP ? PP : `${PP}, which storage didn't keep`, null !== (RP = fP.message) && void 0 !== RP ? RP : null)
-          })), sP
+          const le = "start_failed" === ee || "pipeline_failed" === ee,
+            Me = (0, qe.j)(ee, je),
+            ae = Qe.turnOffWebGpuAfterDeviceLoss(le ? "visible" : (0, Ne.j)((0, we.g)()), le, Me);
+          return rQ && (0, Ye.p)("webgpuLoss"), Qe.isWebGpuOffAfterLoss() && "webgpu" === lQ(fe.i.getItem(oe.e)) && fe.i.removeItem(oe.e), (0, ne.v)("webgpuloss") && (0, re.e)((Qe => {
+            var je;
+            Qe.noteWebGpuLoss("wasm", ae ? ee : `${ee}, which storage didn't keep`, null !== (je = Me.message) && void 0 !== je ? je : null)
+          })), ae
         } catch {
           return !1
         }
-      }(PP, SP.e, RP) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
+      }(ee, Re.d, je) ? null : "storage won't keep WebGPU off" : "the URL asks for WebGPU"
     }
-    const hJ = "framePacing";
+    const GQ = "framePacing";
 
-    function aJ(PP, JP) {
-      const RP = HJ("webgpu" === (null === JP || void 0 === JP ? void 0 : JP.backend) ? JP : null, PP, hJ, (PP => /^\d{1,9}$/.test(PP)));
-      return null === RP ? void 0 : Number(RP)
+    function FQ(ee, Qe) {
+      const je = pQ("webgpu" === (null === Qe || void 0 === Qe ? void 0 : Qe.backend) ? Qe : null, ee, GQ, (ee => /^\d{1,9}$/.test(ee)));
+      return null === je ? void 0 : Number(je)
     }
 
-    function YJ() {
-      let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
+    function gQ() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window.location.search;
       try {
-        return "webgpu" === AJ(new URLSearchParams(PP).get(IP.d))
+        return "webgpu" === lQ(new URLSearchParams(ee).get(oe.b))
       } catch {
         return !1
       }
     }
 
-    function iJ(PP) {
-      return !!WJ(PP) || PP instanceof Error && !(PP instanceof WebAssembly.RuntimeError) && PP.message.startsWith(`${hP.n.RenderSurfaceUnusable}:`)
+    function tQ(ee) {
+      return !!BQ(ee) || ee instanceof Error && !(ee instanceof WebAssembly.RuntimeError) && ee.message.startsWith(`${Ge.m.RenderSurfaceUnusable}:`)
     }
 
-    function WJ(PP) {
+    function BQ(ee) {
       const {
-        name: JP,
-        message: RP
-      } = null !== PP && void 0 !== PP ? PP : {};
-      return "InvalidStateError" === JP && "string" === typeof RP && RP.startsWith("GPUDevice.")
+        name: Qe,
+        message: je
+      } = null !== ee && void 0 !== ee ? ee : {};
+      return "InvalidStateError" === Qe && "string" === typeof je && je.startsWith("GPUDevice.")
     }
 
-    function mJ(PP) {
-      const JP = PP;
-      return "function" === typeof JP.wGP && "function" === typeof JP.vGP ? JP : null
+    function zQ(ee) {
+      const Qe = ee;
+      return "function" === typeof Qe.uRe && "function" === typeof Qe.ene ? Qe : null
     }
 
-    function OJ(PP) {
-      return "function" === typeof PP.Hx ? PP : null
+    function LQ(ee) {
+      return "function" === typeof ee.vP ? ee : null
     }
-    const rJ = "openRenderer";
-    const XJ = 5e3,
-      oJ = 15e3;
-    async function NJ(PP, JP, RP, AP, fP, sP) {
-      const SP = () => (0, YP.k)(function(PP, JP, RP, AP, fP, sP) {
-          const SP = (0, iP.g)(PP, JP, (() => PP.Hx(RP, AP, fP, sP.indirectHangs, sP.storagePullBreaks, sP.splitPassBreaks, sP.earlySky, sP.instancedTerrain, sP.cellLight, sP.framesAhead, sP.webGpuRestores, sP.bufferCopiesCrash, sP.khrWarmLinks, sP.heldFrames, sP.lifeformFold, sP.underwaterTwins, sP.khrWarmGate))),
+    const TQ = "openRenderer";
+    const UQ = 5e3,
+      qQ = 15e3;
+    async function JQ(ee, Qe, je, le, Me, ae) {
+      const Re = () => (0, ge.i)(function(ee, Qe, je, le, Me, ae) {
+          const Re = (0, te.c)(ee, Qe, (() => ee.vP(je, le, Me, ae.indirectHangs, ae.storagePullBreaks, ae.splitPassBreaks, ae.earlySky, ae.instancedTerrain, ae.cellLight, ae.framesAhead, ae.webGpuRestores, ae.bufferCopiesCrash, ae.khrWarmLinks, ae.heldFrames, ae.lifeformFold, ae.underwaterTwins, ae.khrWarmGate))),
             {
-              firstVertex: GP
-            } = sP;
-          return void 0 === GP ? SP : SP.then((PP => ((0, OP.b)(RP, GP), PP)))
-        }(PP, JP, RP, AP, fP, sP), oJ, `${hP.n.RenderSurfaceUnusable}: the renderer didn't open in ${oJ/1e3} s`, FJ),
-        GP = new mP(RP);
+              firstVertex: ne
+            } = ae;
+          return void 0 === ne ? Re : Re.then((ee => ((0, Le.b)(je, ne), ee)))
+        }(ee, Qe, je, le, Me, ae), qQ, `${Ge.m.RenderSurfaceUnusable}: the renderer didn't open in ${qQ/1e3} s`, CQ),
+        ne = new ze(je);
       try {
-        return await SP()
-      } catch (lP) {
-        if (! function(PP) {
-            return PP instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(PP.message)
-          }(lP)) throw lP;
-        const PP = await GP.waitForRestore();
-        if ("restored" !== PP) throw lP.message += "not_restored" === PP ? `; not restored in ${WP/1e3} s` : "; no loss event", lP;
-        return console.info("[bloxd-wasm-client] the WebGL context was handed over lost and the browser restored it: opening again"), await SP()
+        return await Re()
+      } catch (Ye) {
+        if (! function(ee) {
+            return ee instanceof Error && /GPU device creation failed: the WebGL[12]? context is lost/.test(ee.message)
+          }(Ye)) throw Ye;
+        const ee = await ne.waitForRestore();
+        if ("restored" !== ee) throw Ye.message += "not_restored" === ee ? `; not restored in ${Be/1e3} s` : "; no loss event", Ye;
+        return console.info("[bloxd-wasm-client] the WebGL context was handed over lost and the browser restored it: opening again"), await Re()
       } finally {
-        GP.stop()
+        ne.stop()
       }
     }
-    async function cJ(PP, JP, RP, AP, fP, sP) {
-      if ("function" !== typeof PP.qlP) throw new Error("this core has no set_renderer");
-      const SP = await NJ(JP, rJ, RP, fP, AP, sP);
+    async function WQ(ee, Qe, je, le, Me, ae) {
+      if ("function" !== typeof ee.vYe) throw new Error("this core has no set_renderer");
+      const Re = await JQ(Qe, TQ, je, Me, le, ae);
       try {
-        PP.qlP(SP)
-      } catch (GP) {
-        throw FJ(SP), GP
+        ee.vYe(Re)
+      } catch (ne) {
+        throw CQ(Re), ne
       }
     }
 
-    function FJ(PP) {
+    function CQ(ee) {
       try {
-        PP.free()
+        ee.free()
       } catch {}
     }
   },
-  39830: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  39803: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => le
     });
-    const AP = {
+    const le = {
       destroy_stage_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAK0lEQVQYlWP8//8/IwMewIRPknQFjIyM/wmaYGdn9w9FE7IjYSagiFHsCwCM7A/Ccc+NjAAAAABJRU5ErkJggg==",
       destroy_stage_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAQklEQVQYlYWPMQ4AIAgDOeO7+v9XWScMOGinpjmgYJt4aKQB/ASqKtwASeuGZxrbAEhyRJxe1JJ1debtRIZt6PfmBqYNG36KBWHbAAAAAElFTkSuQmCC",
       destroy_stage_2: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAARUlEQVQYlYWPwQnAMAwDdaVr2ftPVfWVIBJC9DI6LMvYRpIAjzn1rMaq9wQAbwnd/SWUJNkmb1eVkx07zPK5PaLTu37xA3+wH3UI6vmHAAAAAElFTkSuQmCC",
@@ -834,294 +834,294 @@ export const modules = {
       destroy_stage_9: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAUElEQVQYlW2OyQ3AMAgEhyhtQfF2X9m8IKvIvBDMHkgKSQGQmcJGUtBAZsr3hm6Aqnr4zUBOt4vfJh8gIuTPtdZFK1ztXUbtcXvvz/nU3F1eyBpW2eqlL9QAAAAASUVORK5CYII="
     }
   },
-  39733: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => yP,
-      h: () => zP,
-      k: () => jP,
-      l: () => gP
+  39674: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => we,
+      g: () => fe,
+      h: () => ie,
+      l: () => Ke
     });
-    const AP = 2e3,
-      fP = "unavailable";
-    let sP = () => Promise.resolve().then((() => RP(2220))),
-      SP = null,
-      GP = null,
-      lP = wP();
+    const le = 2e3,
+      Me = "unavailable";
+    let ae = () => Promise.resolve().then((() => je(2180))),
+      Re = null,
+      ne = null,
+      Ye = re();
 
-    function wP() {
-      let PP = () => {};
+    function re() {
+      let ee = () => {};
       return {
-        promise: new Promise((JP => {
-          PP = () => {
-            JP(null)
+        promise: new Promise((Qe => {
+          ee = () => {
+            Qe(null)
           }
         })),
-        resolve: PP
+        resolve: ee
       }
     }
 
-    function IP() {
-      if (null === SP) {
-        const PP = sP();
-        SP = PP, PP.then((JP => {
-          SP === PP && (GP = JP)
+    function oe() {
+      if (null === Re) {
+        const ee = ae();
+        Re = ee, ee.then((Qe => {
+          Re === ee && (ne = Qe)
         }), (() => {
-          SP === PP && (SP = null)
+          Re === ee && (Re = null)
         }))
       }
-      return SP
+      return Re
     }
 
-    function gP() {
-      IP().catch((() => {}))
+    function Ke() {
+      oe().catch((() => {}))
     }
 
-    function jP() {
-      lP.resolve()
+    function ie() {
+      Ye.resolve()
     }
 
-    function vP(PP, JP, RP, AP) {
-      if (null === PP) return {
-        errorKind: JP,
-        fingerprint: fP,
-        dedupe: `${JP}|${AP}`
+    function Ae(ee, Qe, je, le) {
+      if (null === ee) return {
+        errorKind: Qe,
+        fingerprint: Me,
+        dedupe: `${Qe}|${le}`
       };
       const {
-        fingerprint: sP
-      } = PP.clientErrorKey(JP, RP, AP);
+        fingerprint: ae
+      } = ee.clientErrorKey(Qe, je, le);
       return {
-        errorKind: JP,
-        fingerprint: sP,
-        dedupe: sP
+        errorKind: Qe,
+        fingerprint: ae,
+        dedupe: ae
       }
     }
 
-    function yP(PP, JP, RP, AP) {
-      return null === GP ? AP ? (gP(), vP(null, PP, JP, RP)) : null : vP(GP, PP, JP, RP)
+    function we(ee, Qe, je, le) {
+      return null === ne ? le ? (Ke(), Ae(null, ee, Qe, je)) : null : Ae(ne, ee, Qe, je)
     }
-    async function zP(PP, JP, RP) {
-      let fP;
-      const sP = new Promise((PP => {
-        fP = setTimeout((() => {
-          PP(null)
-        }), AP)
+    async function fe(ee, Qe, je) {
+      let Me;
+      const ae = new Promise((ee => {
+        Me = setTimeout((() => {
+          ee(null)
+        }), le)
       }));
       try {
-        return vP(await Promise.race([IP(), sP, lP.promise]), PP, JP, RP)
+        return Ae(await Promise.race([oe(), ae, Ye.promise]), ee, Qe, je)
       } catch {
-        return vP(null, PP, JP, RP)
+        return Ae(null, ee, Qe, je)
       } finally {
-        clearTimeout(fP)
+        clearTimeout(Me)
       }
     }
   },
-  39731: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      BUILT_IN_ANIMATIONS_SITE: () => PJ,
-      CAMERA_DIRECTOR_SITE: () => SJ,
-      CORE_ERRORS_SITE: () => BP,
-      EVENT_OVERFLOW_SITE: () => uP,
-      FIRST_VIEW_SITE: () => AJ,
-      GraphicsLostError: () => fR,
-      JOIN_SITE: () => CP,
-      LEAVE_SITE: () => MP,
-      MAIN_THREAD_SITE: () => fJ,
-      MODEL_FEED_SITE: () => UP,
-      MODEL_POOL_SITE: () => tP,
-      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => wJ,
-      NON_FATAL_REPORTS_PER_SESSION: () => WJ,
-      PREVIEW_ANIMATIONS_SITE: () => EP,
-      RENDER_RELOAD_SITE: () => VP,
-      REQUEST_DEVICE_SITE: () => sJ,
-      TEXTURE_NAMES_SITE: () => bP,
-      TEXTURE_PACK_FEED_SITE: () => JJ,
-      TEXTURE_PACK_SWAP_SITE: () => RJ,
-      TurnstilePageError: () => zR,
-      WASM_LOAD_SITE: () => QP,
-      countRenderLost: () => ER,
-      crashError: () => NJ,
-      crashReportsSettled: () => CJ,
-      deviceLossFields: () => VJ,
-      deviceLossWords: () => UR,
-      flushCrashReports: () => BJ,
-      joinFailureCode: () => pR,
-      loadRecoveryCode: () => wR,
-      lokiTransport: () => jJ,
-      modelFailureCode: () => TR,
-      readTrap: () => PR,
-      renderLoss: () => VR,
-      renderReloadMessage: () => tR,
-      reportCameraDirectorFault: () => BR,
-      reportCoreErrors: () => tJ,
-      reportCrash: () => cJ,
-      reportDataLoadFailure: () => fA,
-      reportDisconnect: () => nR,
-      reportDroppedRequiredLimits: () => gR,
-      reportEventOverflow: () => OR,
-      reportFirstViewNoTerrain: () => kR,
-      reportFirstViewUnshown: () => qR,
-      reportLightFault: () => oR,
-      reportLoadRecovery: () => IR,
-      reportLoadReload: () => vR,
-      reportMainStall: () => eR,
-      reportMemoryShed: () => cR,
-      reportModelFailure: () => hR,
-      reportModelPoolFailure: () => aR,
-      reportModelsModuleRetry: () => YR,
-      reportNoBackendRetry: () => GR,
-      reportPageJoinFailure: () => LR,
-      reportReconnectGaveUp: () => DR,
-      reportRenderRecovery: () => eJ,
-      reportRenderReload: () => JA,
-      reportReplayFault: () => KR,
-      reportStaleBuildReload: () => SA,
-      reportStoppedCore: () => RR,
-      reportTerrainTextureFailure: () => RA,
-      reportTexturePackFeedLoadFailure: () => WR,
-      reportTexturePackKeptOut: () => mR,
-      reportUnstreamedCoreLoad: () => yR,
-      reportUnusedSeat: () => ZR,
-      reportWorkerLost: () => rR,
-      reportWorkerStartTimeout: () => dR,
-      reportWorldgenGaveUp: () => NR,
-      reportWorldgenLoadFailure: () => iR,
-      reportWorldgenWorkerLost: () => XR,
-      resetCrashReports: () => MJ,
-      setCrashAdPreload: () => nJ,
-      setCrashBackend: () => ZJ,
-      setCrashScreen: () => xJ,
-      setCrashTransport: () => zJ,
-      showCrash: () => JR,
-      showJoinFailure: () => xR,
-      showUnsupported: () => sR,
-      unknownSkyWords: () => UJ,
-      unsupportedCrashScreen: () => SR,
-      warmCrashCounts: () => kJ
+  39667: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      BUILT_IN_ANIMATIONS_SITE: () => eQ,
+      CAMERA_DIRECTOR_SITE: () => RQ,
+      CORE_ERRORS_SITE: () => de,
+      EVENT_OVERFLOW_SITE: () => De,
+      FIRST_VIEW_SITE: () => lQ,
+      GraphicsLostError: () => Mj,
+      JOIN_SITE: () => Oe,
+      LEAVE_SITE: () => Xe,
+      MAIN_THREAD_SITE: () => MQ,
+      MODEL_FEED_SITE: () => xe,
+      MODEL_POOL_SITE: () => Ee,
+      NON_FATAL_LOKI_REPORTS_PER_PAGE: () => rQ,
+      NON_FATAL_REPORTS_PER_SESSION: () => BQ,
+      PREVIEW_ANIMATIONS_SITE: () => Ze,
+      RENDER_RELOAD_SITE: () => ue,
+      REQUEST_DEVICE_SITE: () => aQ,
+      TEXTURE_NAMES_SITE: () => Ve,
+      TEXTURE_PACK_FEED_SITE: () => QQ,
+      TEXTURE_PACK_SWAP_SITE: () => jQ,
+      TurnstilePageError: () => fj,
+      WASM_LOAD_SITE: () => ke,
+      countRenderLost: () => Zj,
+      crashError: () => JQ,
+      crashReportsSettled: () => OQ,
+      deviceLossFields: () => uQ,
+      deviceLossWords: () => xj,
+      flushCrashReports: () => dQ,
+      joinFailureCode: () => Nj,
+      loadRecoveryCode: () => rj,
+      lokiTransport: () => iQ,
+      modelFailureCode: () => hj,
+      readTrap: () => ej,
+      renderLoss: () => uj,
+      renderReloadMessage: () => Ej,
+      reportCameraDirectorFault: () => dj,
+      reportCoreErrors: () => EQ,
+      reportCrash: () => WQ,
+      reportDataLoadFailure: () => Ml,
+      reportDisconnect: () => vj,
+      reportDroppedRequiredLimits: () => Kj,
+      reportEventOverflow: () => Lj,
+      reportFirstViewNoTerrain: () => yj,
+      reportFirstViewUnshown: () => Ij,
+      reportLightFault: () => qj,
+      reportLoadRecovery: () => oj,
+      reportLoadReload: () => Aj,
+      reportMainStall: () => Hj,
+      reportMemoryShed: () => Wj,
+      reportModelFailure: () => Gj,
+      reportModelPoolFailure: () => Fj,
+      reportModelsModuleRetry: () => gj,
+      reportNoBackendRetry: () => nj,
+      reportPageJoinFailure: () => mj,
+      reportReconnectGaveUp: () => Sj,
+      reportRenderRecovery: () => HQ,
+      reportRenderReload: () => Ql,
+      reportReplayFault: () => bj,
+      reportStaleBuildReload: () => Rl,
+      reportStoppedCore: () => jj,
+      reportTerrainTextureFailure: () => jl,
+      reportTexturePackFeedLoadFailure: () => Bj,
+      reportTexturePackKeptOut: () => zj,
+      reportUnstreamedCoreLoad: () => wj,
+      reportUnusedSeat: () => cj,
+      reportWorkerLost: () => Tj,
+      reportWorkerStartTimeout: () => sj,
+      reportWorldgenGaveUp: () => Jj,
+      reportWorldgenLoadFailure: () => tj,
+      reportWorldgenWorkerLost: () => Uj,
+      resetCrashReports: () => XQ,
+      setCrashAdPreload: () => vQ,
+      setCrashBackend: () => cQ,
+      setCrashScreen: () => PQ,
+      setCrashTransport: () => fQ,
+      showCrash: () => Qj,
+      showJoinFailure: () => Pj,
+      showUnsupported: () => aj,
+      unknownSkyWords: () => xQ,
+      unsupportedCrashScreen: () => Rj,
+      warmCrashCounts: () => yQ
     });
-    var AP = RP(779),
-      fP = RP(134),
-      sP = RP(882),
-      SP = RP(1637),
-      GP = RP(1556),
-      lP = RP(2231),
-      wP = RP(940),
-      IP = RP(2228),
-      gP = RP(5846),
-      jP = RP(39733),
-      vP = RP(6846),
-      yP = RP(39736),
-      zP = RP(36888),
-      pP = RP(3107),
-      xP = RP(36886),
-      LP = RP(6006),
-      HP = RP(832),
-      ZP = RP(825),
-      nP = RP(3114),
-      DP = RP(8550),
-      TP = RP(1205),
-      hP = RP(39746),
-      aP = RP(39777),
-      YP = RP(39781),
-      iP = RP(39790),
-      WP = RP(39796),
-      mP = RP(39714),
-      OP = RP(3038),
-      rP = RP(3042),
-      XP = RP(39820),
-      oP = RP(39779),
-      NP = RP(39828),
-      cP = RP(39837),
-      FP = RP(5390),
-      kP = RP(39405),
-      qP = RP(39675),
-      eP = RP(39415),
-      dP = RP(39846);
-    const KP = "[bloxd-wasm-client]",
-      BP = "coreErrors",
-      QP = "wasmLoad",
-      CP = "join",
-      MP = "leave",
-      UP = "modelFeed",
-      tP = "modelWorkerPool",
-      bP = "textureNames",
-      VP = "renderReload",
-      EP = "previewAnimations",
-      uP = "eventOverflow",
-      PJ = "builtInAnimations",
-      JJ = "texturePackFeed",
-      RJ = "texturePackSwap",
-      AJ = "firstView",
-      fJ = "mainThread",
-      sJ = "requestDevice",
-      SJ = "cameraDirector",
-      GJ = 300,
-      lJ = 64,
-      wJ = 8;
-    let IJ = 0;
-    const gJ = new Set,
-      jJ = (PP, JP) => {
-        const RP = DJ[PP.kind],
-          AP = {
-            backend: LJ,
-            adPreload: HJ
+    var le = je(746),
+      Me = je(136),
+      ae = je(854),
+      Re = je(1624),
+      ne = je(1539),
+      Ye = je(2201),
+      re = je(909),
+      oe = je(2194),
+      Ke = je(5816),
+      ie = je(39674),
+      Ae = je(6834),
+      we = je(39678),
+      fe = je(36913),
+      Ne = je(3062),
+      Pe = je(36908),
+      me = je(5969),
+      pe = je(799),
+      ce = je(795),
+      ve = je(3067),
+      Se = je(8515),
+      he = je(1162),
+      Ge = je(39691),
+      Fe = je(39725),
+      ge = je(39735),
+      te = je(39742),
+      Be = je(39747),
+      ze = je(39643),
+      Le = je(2999),
+      Te = je(3003),
+      Ue = je(39777),
+      qe = je(39727),
+      Je = je(39800),
+      We = je(39811),
+      Ce = je(5376),
+      ye = je(39320),
+      Ie = je(39601),
+      He = je(39333),
+      se = je(39820);
+    const be = "[bloxd-wasm-client]",
+      de = "coreErrors",
+      ke = "wasmLoad",
+      Oe = "join",
+      Xe = "leave",
+      xe = "modelFeed",
+      Ee = "modelWorkerPool",
+      Ve = "textureNames",
+      ue = "renderReload",
+      Ze = "previewAnimations",
+      De = "eventOverflow",
+      eQ = "builtInAnimations",
+      QQ = "texturePackFeed",
+      jQ = "texturePackSwap",
+      lQ = "firstView",
+      MQ = "mainThread",
+      aQ = "requestDevice",
+      RQ = "cameraDirector",
+      nQ = 300,
+      YQ = 64,
+      rQ = 8;
+    let oQ = 0;
+    const KQ = new Set,
+      iQ = (ee, Qe) => {
+        const je = SQ[ee.kind],
+          le = {
+            backend: mQ,
+            adPreload: pQ
           };
-        if (null === RP) return void vJ(PP, JP, AP, null);
-        const fP = (0, jP.e)(RP, PP.message, PP.code, PP.fatal);
-        null === fP ? KJ("Loki", (async () => {
-          vJ(PP, JP, AP, await (0, jP.h)(RP, PP.message, PP.code))
-        })) : vJ(PP, JP, AP, fP)
+        if (null === je) return void AQ(ee, Qe, le, null);
+        const Me = (0, ie.c)(je, ee.message, ee.code, ee.fatal);
+        null === Me ? bQ("Loki", (async () => {
+          AQ(ee, Qe, le, await (0, ie.g)(je, ee.message, ee.code))
+        })) : AQ(ee, Qe, le, Me)
       };
 
-    function vJ(PP, JP, RP, AP) {
+    function AQ(ee, Qe, je, le) {
       let {
-        backend: fP,
-        adPreload: sP
-      } = RP;
+        backend: Me,
+        adPreload: ae
+      } = je;
       const {
-        kind: SP,
-        code: lP,
-        site: wP,
-        fatal: gP,
-        details: jP
-      } = PP;
-      if (!gP)
-        if (null === AP || (0, IP.b)(AP.errorKind) || gJ.has(AP.dedupe)) {
-          if (IJ >= wJ) return;
-          IJ++
-        } else gJ.add(AP.dedupe);
-      const vP = {
-        ...jP,
-        kind: SP,
-        code: lP,
-        site: wP,
-        fatal: String(gP),
-        backend: fP
+        kind: Re,
+        code: Ye,
+        site: re,
+        fatal: Ke,
+        details: ie
+      } = ee;
+      if (!Ke)
+        if (null === le || (0, oe.c)(le.errorKind) || KQ.has(le.dedupe)) {
+          if (oQ >= rQ) return;
+          oQ++
+        } else KQ.add(le.dedupe);
+      const Ae = {
+        ...ie,
+        kind: Re,
+        code: Ye,
+        site: re,
+        fatal: String(Ke),
+        backend: Me
       };
-      sP && (vP.adPreload = "true"), null !== AP && (vP.errorKind = AP.errorKind, vP.fingerprint = AP.fingerprint), JP instanceof Error && "string" === typeof JP.stack && (vP.causeStack = JP.stack.slice(0, 2e3)), (0, GP.kz)(NJ(PP, JP), vP)
+      ae && (Ae.adPreload = "true"), null !== le && (Ae.errorKind = le.errorKind, Ae.fingerprint = le.fingerprint), Qe instanceof Error && "string" === typeof Qe.stack && (Ae.causeStack = Qe.stack.slice(0, 2e3)), (0, ne.Ef)(JQ(ee, Qe), Ae)
     }
-    let yJ = jJ;
+    let wQ = iQ;
 
-    function zJ(PP) {
-      const JP = yJ;
-      return yJ = PP, JP
+    function fQ(ee) {
+      const Qe = wQ;
+      return wQ = ee, Qe
     }
-    let pJ = () => {};
+    let NQ = () => {};
 
-    function xJ(PP) {
-      const JP = pJ;
-      return pJ = PP, JP
+    function PQ(ee) {
+      const Qe = NQ;
+      return NQ = ee, Qe
     }
-    let LJ = "unpicked",
-      HJ = !1;
+    let mQ = "unpicked",
+      pQ = !1;
 
-    function ZJ(PP) {
-      LJ = PP
+    function cQ(ee) {
+      mQ = ee
     }
 
-    function nJ(PP) {
-      HJ = PP
+    function vQ(ee) {
+      pQ = ee
     }
-    const DJ = {
+    const SQ = {
         crash: "wasm_load",
         unsupported: "wasm_load",
         model: "wasm_load",
@@ -1147,7 +1147,7 @@ export const modules = {
         linkCensus: "wasm_load",
         linksReadAfterView: "wasm_load"
       },
-      TJ = {
+      hQ = {
         coreError: "wasm_load",
         recovered: "wasm_load",
         unstreamedLoad: "wasm_load",
@@ -1156,492 +1156,492 @@ export const modules = {
         mainStall: "wasm_load",
         texturePackKeptOut: "texture_pack"
       },
-      hJ = new Set(["unstreamedLoad"]),
-      aJ = new Set(["linkCensus", "linksReadAfterView"]);
+      GQ = new Set(["unstreamedLoad"]),
+      FQ = new Set(["linkCensus", "linksReadAfterView"]);
 
-    function YJ(PP) {
-      return aJ.has(PP) || hJ.has(PP)
+    function gQ(ee) {
+      return FQ.has(ee) || GQ.has(ee)
     }
-    let iJ = !1;
-    const WJ = 20,
-      mJ = new Map;
-    let OJ = 0,
-      rJ = 0;
-    const XJ = new Set,
-      oJ = new Set;
+    let tQ = !1;
+    const BQ = 20,
+      zQ = new Map;
+    let LQ = 0,
+      TQ = 0;
+    const UQ = new Set,
+      qQ = new Set;
 
-    function NJ(PP, JP) {
-      const RP = Object.assign(new Error(`${PP.code}: ${PP.message}`), {
+    function JQ(ee, Qe) {
+      const je = Object.assign(new Error(`${ee.code}: ${ee.message}`), {
         name: "WasmClientCrash",
-        cause: null !== JP && void 0 !== JP ? JP : void 0
+        cause: null !== Qe && void 0 !== Qe ? Qe : void 0
       });
-      return JP instanceof Error && JP.stack && (RP.stack = JP.stack), RP
+      return Qe instanceof Error && Qe.stack && (je.stack = Qe.stack), je
     }
 
-    function cJ(PP) {
-      var JP, AP;
+    function WQ(ee) {
+      var Qe, le;
       const {
-        kind: fP,
-        code: sP,
-        site: SP,
-        fatal: GP,
-        message: wP,
-        error: IP
-      } = PP, gP = !1 !== PP.toTransport && !hJ.has(fP), jP = !GP && gP && !aJ.has(fP), vP = {
-        kind: fP,
-        code: sP,
-        site: SP,
-        fatal: GP,
-        message: wP,
-        details: null !== (JP = PP.details) && void 0 !== JP ? JP : {}
-      }, yP = `${sP}@${SP}${void 0===PP.instance?"":`#${PP.instance}`}${GP?"!":""}`, zP = (null !== (AP = mJ.get(yP)) && void 0 !== AP ? AP : 0) + 1;
-      if (mJ.set(yP, zP), 1 === zP && (YJ(fP) || dJ((() => {
-          const JP = PP.countAs;
-          void 0 === JP || XJ.has(JP.errorKind) ? (0, lP.k)(fP, sP, wP) : (0, lP.j)(JP.errorKind, JP.code, `${JP.error.name}: ${JP.error.message}`)
-        }))), void 0 !== PP.countAs && 1 === zP && qJ(PP.countAs), zP > 1 ? 0 === (zP & zP - 1) && dJ((() => {
-          console.warn(`${KP} ${sP} at ${SP} reported ${zP} times`)
-        })) : jP && OJ >= WJ ? dJ((() => {
-          console.warn(`${KP} ${fP} ${sP} at ${SP}: ${wP} (not sent: the session's ${WJ} went)`, vP.details, null !== IP && void 0 !== IP ? IP : "")
-        })) : (jP && OJ++, function(PP, JP, AP, fP) {
-          var sP, SP;
+        kind: Me,
+        code: ae,
+        site: Re,
+        fatal: ne,
+        message: re,
+        error: oe
+      } = ee, Ke = !1 !== ee.toTransport && !GQ.has(Me), ie = !ne && Ke && !FQ.has(Me), Ae = {
+        kind: Me,
+        code: ae,
+        site: Re,
+        fatal: ne,
+        message: re,
+        details: null !== (Qe = ee.details) && void 0 !== Qe ? Qe : {}
+      }, we = `${ae}@${Re}${void 0===ee.instance?"":`#${ee.instance}`}${ne?"!":""}`, fe = (null !== (le = zQ.get(we)) && void 0 !== le ? le : 0) + 1;
+      if (zQ.set(we, fe), 1 === fe && (gQ(Me) || sQ((() => {
+          const Qe = ee.countAs;
+          void 0 === Qe || UQ.has(Qe.errorKind) ? (0, Ye.l)(Me, ae, re) : (0, Ye.h)(Qe.errorKind, Qe.code, `${Qe.error.name}: ${Qe.error.message}`)
+        }))), void 0 !== ee.countAs && 1 === fe && IQ(ee.countAs), fe > 1 ? 0 === (fe & fe - 1) && sQ((() => {
+          console.warn(`${be} ${ae} at ${Re} reported ${fe} times`)
+        })) : ie && LQ >= BQ ? sQ((() => {
+          console.warn(`${be} ${Me} ${ae} at ${Re}: ${re} (not sent: the session's ${BQ} went)`, Ae.details, null !== oe && void 0 !== oe ? oe : "")
+        })) : (ie && LQ++, function(ee, Qe, le, Me) {
+          var ae, Re;
           const {
-            kind: GP,
-            code: wP,
-            site: IP,
-            fatal: gP,
-            message: jP,
-            details: vP
-          } = PP;
-          dJ((() => {
-            (gP ? console.error : console.warn)(`${KP} ${GP} ${wP} at ${IP}: ${jP}`, vP, null !== JP && void 0 !== JP ? JP : "")
+            kind: ne,
+            code: re,
+            site: oe,
+            fatal: Ke,
+            message: ie,
+            details: Ae
+          } = ee;
+          sQ((() => {
+            (Ke ? console.error : console.warn)(`${be} ${ne} ${re} at ${oe}: ${ie}`, Ae, null !== Qe && void 0 !== Qe ? Qe : "")
           }));
-          const yP = TJ[GP],
-            zP = null !== (sP = null !== (SP = DJ[GP]) && void 0 !== SP ? SP : yP) && void 0 !== sP ? sP : null;
-          fP || null === zP || FJ((async () => {
+          const we = hQ[ne],
+            fe = null !== (ae = null !== (Re = SQ[ne]) && void 0 !== Re ? Re : we) && void 0 !== ae ? ae : null;
+          Me || null === fe || CQ((async () => {
             const {
-              reportCappedWasmFailure: JP,
-              reportUncappedWasmFailure: AP,
-              reportWasmFailure: fP
-            } = await RP.e(239).then((() => RP(36878))), sP = aJ.has(GP) ? AP : void 0 === yP ? fP : JP, SP = function(PP) {
+              reportCappedWasmFailure: Qe,
+              reportUncappedWasmFailure: le,
+              reportWasmFailure: Me
+            } = await je.e(239).then((() => je(36900))), ae = FQ.has(ne) ? le : void 0 === we ? Me : Qe, Re = function(ee) {
               let {
-                kind: JP,
-                site: RP,
-                fatal: AP,
-                details: fP
-              } = PP;
-              if ("crash" !== JP) return;
+                kind: Qe,
+                site: je,
+                fatal: le,
+                details: Me
+              } = ee;
+              if ("crash" !== Qe) return;
               return {
-                ...fP,
-                site: RP,
-                fatal: String(AP)
+                ...Me,
+                site: je,
+                fatal: String(le)
               }
-            }(PP), IP = () => {
-              void 0 === SP ? sP(zP, jP, wP) : sP(zP, jP, wP, SP)
+            }(ee), oe = () => {
+              void 0 === Re ? ae(fe, ie, re) : ae(fe, ie, re, Re)
             };
-            YJ(GP) ? (0, lP.d)(IP) : IP()
+            gQ(ne) ? (0, Ye.c)(oe) : oe()
           }));
-          AP && dJ((() => {
-            yJ(PP, JP)
+          le && sQ((() => {
+            wQ(ee, Qe)
           }))
-        }(vP, IP, gP, void 0 !== PP.countAs)), GP) {
-        var pP;
-        const JP = null !== (pP = PP.screen) && void 0 !== pP ? pP : {
-          text: (0, cP.g)(vP, !0),
+        }(Ae, oe, Ke, void 0 !== ee.countAs)), ne) {
+        var Ne;
+        const Qe = null !== (Ne = ee.screen) && void 0 !== Ne ? Ne : {
+          text: (0, We.g)(Ae, !0),
           reload: !0,
           stillBlocked: null
         };
-        dJ((() => {
-          pJ(JP)
+        sQ((() => {
+          NQ(Qe)
         }))
       }
-      return vP
+      return Ae
     }
 
-    function FJ(PP) {
-      KJ("counts", (async () => {
+    function CQ(ee) {
+      bQ("counts", (async () => {
         const {
-          peekVisitSessionId: JP
-        } = await Promise.resolve().then((() => RP(1070)));
-        null !== JP() && (await PP(), iJ = !0)
+          peekVisitSessionId: Qe
+        } = await Promise.resolve().then((() => je(1039)));
+        null !== Qe() && (await ee(), tQ = !0)
       }))
     }
 
-    function kJ() {
-      Promise.all([Promise.resolve().then((() => RP(1070))), RP.e(239).then((() => RP(36878)))]).catch((PP => {
-        console.warn(`${KP} the counts' modules didn't load ahead`, PP)
+    function yQ() {
+      Promise.all([Promise.resolve().then((() => je(1039))), je.e(239).then((() => je(36900)))]).catch((ee => {
+        console.warn(`${be} the counts' modules didn't load ahead`, ee)
       }))
     }
 
-    function qJ(PP) {
-      XJ.has(PP.errorKind) || (XJ.add(PP.errorKind), FJ((async () => {
+    function IQ(ee) {
+      UQ.has(ee.errorKind) || (UQ.add(ee.errorKind), CQ((async () => {
         const {
-          reportClientError: JP
-        } = await Promise.resolve().then((() => RP(2216)));
-        JP(PP.errorKind, PP.error, PP.code, !0, void 0, PP.fields)
+          reportClientError: Qe
+        } = await Promise.resolve().then((() => je(2174)));
+        Qe(ee.errorKind, ee.error, ee.code, !0, void 0, ee.fields)
       })))
     }
 
-    function eJ(PP, JP) {
-      KJ("render_lost", (async () => {
+    function HQ(ee, Qe) {
+      bQ("render_lost", (async () => {
         const [{
-          reportClientError: AP
+          reportClientError: le
         }, {
-          CAPPED_COUNTS_VISIT_CAP: fP
-        }] = await Promise.all([Promise.resolve().then((() => RP(2216))), RP.e(239).then((() => RP(36878)))]);
-        AP("render_lost", JP, PP, !0, fP)
+          CAPPED_COUNTS_VISIT_CAP: Me
+        }] = await Promise.all([Promise.resolve().then((() => je(2174))), je.e(239).then((() => je(36900)))]);
+        le("render_lost", Qe, ee, !0, Me)
       }))
     }
 
-    function dJ(PP) {
+    function sQ(ee) {
       try {
-        PP()
-      } catch (JP) {
+        ee()
+      } catch (Qe) {
         try {
-          console.warn(`${KP} could not send a report`, JP)
+          console.warn(`${be} could not send a report`, Qe)
         } catch {}
       }
     }
 
-    function KJ(PP, JP) {
+    function bQ(ee, Qe) {
       try {
-        const RP = JP().catch((JP => {
-          console.warn(`${KP} could not send the report to ${PP}`, JP)
+        const je = Qe().catch((Qe => {
+          console.warn(`${be} could not send the report to ${ee}`, Qe)
         })).finally((() => {
-          oJ.delete(RP)
+          qQ.delete(je)
         }));
-        oJ.add(RP)
-      } catch (RP) {
-        console.warn(`${KP} could not send the report to ${PP}`, RP)
+        qQ.add(je)
+      } catch (je) {
+        console.warn(`${be} could not send the report to ${ee}`, je)
       }
     }
-    async function BJ(PP) {
-      let JP;
-      (0, jP.k)();
-      const RP = new Promise((RP => {
-        JP = setTimeout(RP, PP)
+    async function dQ(ee) {
+      let Qe;
+      (0, ie.h)();
+      const je = new Promise((je => {
+        Qe = setTimeout(je, ee)
       }));
-      await Promise.race([QJ(), RP]), clearTimeout(JP)
+      await Promise.race([kQ(), je]), clearTimeout(Qe)
     }
-    async function QJ() {
-      if (await Promise.allSettled([...oJ]), iJ) try {
+    async function kQ() {
+      if (await Promise.allSettled([...qQ]), tQ) try {
         const {
-          flushClientAnalyticsEvents: PP
-        } = await Promise.resolve().then((() => RP(1835)));
-        await PP()
-      } catch (PP) {
-        console.warn(`${KP} could not send the counts`, PP)
+          flushClientAnalyticsEvents: ee
+        } = await Promise.resolve().then((() => je(1834)));
+        await ee()
+      } catch (ee) {
+        console.warn(`${be} could not send the counts`, ee)
       }
     }
-    async function CJ() {
-      for (; oJ.size > 0;) await Promise.allSettled([...oJ])
+    async function OQ() {
+      for (; qQ.size > 0;) await Promise.allSettled([...qQ])
     }
 
-    function MJ() {
-      mJ.clear(), OJ = 0, iJ = !1, IJ = 0, gJ.clear(), rJ = 0, XJ.clear(), (0, yP.v)()
+    function XQ() {
+      zQ.clear(), LQ = 0, tQ = !1, oQ = 0, KQ.clear(), TQ = 0, UQ.clear(), (0, we.B)()
     }
 
-    function UJ(PP) {
-      const JP = "object" === typeof PP && null !== PP ? PP.type : PP;
-      return "string" !== typeof JP ? "sky not named" : `sky ${JSON.stringify(Array.from(JP).slice(0,lJ).join(""))}`
+    function xQ(ee) {
+      const Qe = "object" === typeof ee && null !== ee ? ee.type : ee;
+      return "string" !== typeof Qe ? "sky not named" : `sky ${JSON.stringify(Array.from(Qe).slice(0,YQ).join(""))}`
     }
 
-    function tJ(PP, JP, RP, AP) {
-      rJ += JP;
+    function EQ(ee, Qe, je, le) {
+      TQ += Qe;
       for (const {
-          code: GP,
-          detail: lP
+          code: ne,
+          detail: Ye
         }
-        of PP) {
-        var fP, sP, SP;
-        const PP = (0, vP.be)(GP),
-          JP = (0, yP.g)(GP, lP),
-          wP = (0, yP.l)(GP, lP),
-          IP = JP ? "CORE-RenderLinkPending" : null !== wP ? (0, yP.k)(wP) : `CORE-${PP}`,
-          gP = (0, yP.e)(GP, lP),
-          jP = null === AP || void 0 === AP ? void 0 : AP(GP, lP),
-          pP = void 0 !== (null === gP || void 0 === gP ? void 0 : gP.gpuDetails),
-          xP = pP ? null === (fP = (0, ZP.x)()) || void 0 === fP ? void 0 : fP.renderer : void 0,
-          LP = pP ? ` ${(0,yP.p)()}` : "",
-          HP = Array.from([xP && `gpu ${(0,zP.e)(xP)}`, jP].filter(Boolean).join("; ")).slice(0, GJ).join(""),
-          nP = `core error ${PP}${null!==(sP=null===gP||void 0===gP?void 0:gP.words)&&void 0!==sP?sP:""}${LP}${HP?`: ${HP}`:""}`,
-          DP = {
-            errorCode: String(GP),
-            detail: String(lP),
-            droppedBefore: String(rJ),
-            wasmBuild: RP.wasm,
-            clientVersion: RP.client,
-            ...null === gP || void 0 === gP ? void 0 : gP.gpuDetails,
-            ...VJ(GP, lP)
+        of ee) {
+        var Me, ae, Re;
+        const ee = (0, Ae.fe)(ne),
+          Qe = (0, we.j)(ne, Ye),
+          re = (0, we.v)(ne, Ye),
+          oe = Qe ? "CORE-RenderLinkPending" : null !== re ? (0, we.s)(re) : `CORE-${ee}`,
+          Ke = (0, we.e)(ne, Ye),
+          ie = null === le || void 0 === le ? void 0 : le(ne, Ye),
+          Ne = void 0 !== (null === Ke || void 0 === Ke ? void 0 : Ke.gpuDetails),
+          Pe = Ne ? null === (Me = (0, ce.m)()) || void 0 === Me ? void 0 : Me.renderer : void 0,
+          me = Ne ? ` ${(0,we.y)()}` : "",
+          pe = Array.from([Pe && `gpu ${(0,fe.e)(Pe)}`, ie].filter(Boolean).join("; ")).slice(0, nQ).join(""),
+          ve = `core error ${ee}${null!==(ae=null===Ke||void 0===Ke?void 0:Ke.words)&&void 0!==ae?ae:""}${me}${pe?`: ${pe}`:""}`,
+          Se = {
+            errorCode: String(ne),
+            detail: String(Ye),
+            droppedBefore: String(TQ),
+            wasmBuild: je.wasm,
+            clientVersion: je.client,
+            ...null === Ke || void 0 === Ke ? void 0 : Ke.gpuDetails,
+            ...uQ(ne, Ye)
           };
-        (0, yP.j)(GP, lP) ? dJ((() => {
-          console.info(`${KP} coreError ${IP}: ${nP} (not sent: a session's underwater twins note, no failure)`, DP)
-        })): null !== gP && (0, yP.t)(gP) ? dJ((() => {
-          console.warn(`${KP} coreError ${IP}: ${nP} (not sent: the session's render warnings of its kind went)`, DP)
-        })) : bJ(GP) ? dJ((() => {
-          console.warn(`${KP} coreError ${IP}: ${nP} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, DP)
-        })) : cJ({
-          kind: JP || "recovered" === wP ? "recovered" : uJ(GP, lP),
-          code: IP,
-          site: BP,
+        (0, we.r)(ne, Ye) ? sQ((() => {
+          console.info(`${be} coreError ${oe}: ${ve} (not sent: a session's underwater twins note, no failure)`, Se)
+        })): null !== Ke && (0, we.A)(Ke) ? sQ((() => {
+          console.warn(`${be} coreError ${oe}: ${ve} (not sent: the session's render warnings of its kind went)`, Se)
+        })) : VQ(ne) ? sQ((() => {
+          console.warn(`${be} coreError ${oe}: ${ve} (not sent: World Code's own sound or clip name, a warning as in the JS client)`, Se)
+        })) : WQ({
+          kind: Qe || "recovered" === re ? "recovered" : DQ(ne, Ye),
+          code: oe,
+          site: de,
           fatal: !1,
-          message: nP,
-          details: DP,
-          instance: null !== (SP = null === gP || void 0 === gP ? void 0 : gP.instance) && void 0 !== SP ? SP : EJ(GP, lP)
+          message: ve,
+          details: Se,
+          instance: null !== (Re = null === Ke || void 0 === Ke ? void 0 : Ke.instance) && void 0 !== Re ? Re : ZQ(ne, Ye)
         })
       }
     }
 
-    function bJ(PP) {
-      if (PP !== vP.B.AudioUnknownSound && PP !== vP.B.PresentationClipUnplayable) return !1;
+    function VQ(ee) {
+      if (ee !== Ae.J.AudioUnknownSound && ee !== Ae.J.PresentationClipUnplayable) return !1;
       const {
-        gameNameWithVariation: JP,
-        lobbyName: RP
-      } = (0, SP.c)();
-      return null !== JP && (!!(0, AP.o)(JP) || PP === vP.B.AudioUnknownSound && (0, fP.g)(JP, RP))
+        gameNameWithVariation: Qe,
+        lobbyName: je
+      } = (0, Re.d)();
+      return null !== Qe && (!!(0, le.j)(Qe) || ee === Ae.J.AudioUnknownSound && (0, Me.e)(Qe, je))
     }
 
-    function VJ(PP, JP) {
-      if (PP !== vP.B.RenderDeviceLost) return;
-      const RP = JP >>> vP.L.LINKS_IN_FLIGHT_SHIFT & vP.L.LINKS_IN_FLIGHT_MAX,
-        AP = JP >>> vP.L.OLDEST_LINK_SHIFT & vP.L.OLDEST_LINK_MAX;
+    function uQ(ee, Qe) {
+      if (ee !== Ae.J.RenderDeviceLost) return;
+      const je = Qe >>> Ae.P.LINKS_IN_FLIGHT_SHIFT & Ae.P.LINKS_IN_FLIGHT_MAX,
+        le = Qe >>> Ae.P.OLDEST_LINK_SHIFT & Ae.P.OLDEST_LINK_MAX;
       return {
-        linksInFlight: String(RP),
-        oldestLinkMs: String(AP * vP.L.OLDEST_LINK_UNIT_MS)
+        linksInFlight: String(je),
+        oldestLinkMs: String(le * Ae.P.OLDEST_LINK_UNIT_MS)
       }
     }
 
-    function EJ(PP, JP) {
-      return PP === vP.B.RenderDeviceLost && 0 !== (JP & vP.L.RESTORE_UNHELD) ? "restoreUnheld" : void 0
+    function ZQ(ee, Qe) {
+      return ee === Ae.J.RenderDeviceLost && 0 !== (Qe & Ae.P.RESTORE_UNHELD) ? "restoreUnheld" : void 0
     }
 
-    function uJ(PP, JP) {
-      return PP === vP.B.JobsHeapGaveUp ? "meshHeap" : (0, yP.i)(PP, JP) ? "linksReadAfterView" : (0, yP.f)(PP, JP) ? "linkCensus" : "coreError"
+    function DQ(ee, Qe) {
+      return ee === Ae.J.JobsHeapGaveUp ? "meshHeap" : (0, we.n)(ee, Qe) ? "linksReadAfterView" : (0, we.h)(ee, Qe) ? "linkCensus" : "coreError"
     }
 
-    function PR(PP) {
-      return (0, kP.k)(PP instanceof qP.d ? PP.trap : PP, OP.H, OP.fb)
+    function ej(ee) {
+      return (0, ye.n)(ee instanceof Ie.b ? ee.trap : ee, Le.G, Le.gb)
     }
 
-    function JR(PP, JP, RP) {
-      return AR(PP, JP, RP, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
+    function Qj(ee, Qe, je) {
+      return lj(ee, Qe, je, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !0)
     }
 
-    function RR(PP, JP, RP) {
-      return AR(PP, JP, RP, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
+    function jj(ee, Qe, je) {
+      return lj(ee, Qe, je, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, !1)
     }
 
-    function AR(PP, JP, RP, AP, fP) {
+    function lj(ee, Qe, je, le, Me) {
       let {
-        memoryDetails: sP = {},
-        memoryStep: SP
-      } = AP;
+        memoryDetails: ae = {},
+        memoryStep: Re
+      } = le;
       const {
-        code: GP,
-        details: lP,
-        message: wP
-      } = (0, hP.O)(PP, JP), IP = [];
-      Object.assign(lP, (0, eP.e)(PP.error)), null !== RP && (lP.trapKind = RP.kind, null !== RP.panic && (lP.panic = (0, kP.i)(RP.panic)), RP.refusedBytes > 0 && (lP.refusedAllocation = String(RP.refusedBytes)), IP.push((0, kP.o)(RP.kind, RP.refusedBytes))), void 0 !== SP && IP.push(`memory=${SP}`);
-      const gP = PP.error instanceof fR;
-      return cJ({
+        code: ne,
+        details: Ye,
+        message: re
+      } = (0, Ge.Q)(ee, Qe), oe = [];
+      Object.assign(Ye, (0, He.c)(ee.error)), null !== je && (Ye.trapKind = je.kind, null !== je.panic && (Ye.panic = (0, ye.k)(je.panic)), je.refusedBytes > 0 && (Ye.refusedAllocation = String(je.refusedBytes)), oe.push((0, ye.r)(je.kind, je.refusedBytes))), void 0 !== Re && oe.push(`memory=${Re}`);
+      const Ke = ee.error instanceof Mj;
+      return WQ({
         kind: "crash",
-        code: GP,
-        site: PP.site,
-        fatal: fP,
-        message: [...IP, wP].join("; "),
+        code: ne,
+        site: ee.site,
+        fatal: Me,
+        message: [...oe, re].join("; "),
         details: {
-          ...lP,
-          ...sP,
-          ...void 0 === SP ? {} : {
-            memoryStep: SP
+          ...Ye,
+          ...ae,
+          ...void 0 === Re ? {} : {
+            memoryStep: Re
           }
         },
-        error: PP.error,
-        screen: gP ? SR("graphicsLost") : void 0
+        error: ee.error,
+        screen: Ke ? Rj("graphicsLost") : void 0
       })
     }
-    class fR extends Error {}
+    class Mj extends Error {}
 
-    function sR(PP, JP, RP) {
-      return cJ({
+    function aj(ee, Qe, je) {
+      return WQ({
         kind: "unsupported",
-        code: JP,
-        site: QP,
+        code: Qe,
+        site: ke,
         fatal: !0,
-        message: RP,
+        message: je,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          cause: PP,
-          status: JP
+          cause: ee,
+          status: Qe
         },
-        screen: SR(PP)
+        screen: Rj(ee)
       })
     }
 
-    function SR(PP) {
-      const JP = (0, sP.D)(HP.siteUsed),
-        RP = (0, cP.u)(PP, JP),
-        AP = "noContext" === PP || "graphicsLost" === PP ? (0, cP.p)(PP, JP) : null;
+    function Rj(ee) {
+      const Qe = (0, ae.B)(pe.siteUsed),
+        je = (0, We.u)(ee, Qe),
+        le = "noContext" === ee || "graphicsLost" === ee ? (0, We.o)(ee, Qe) : null;
       return {
-        text: RP,
-        reload: "general:tryAgain" === RP.confirm,
-        stillBlocked: AP
+        text: je,
+        reload: "general:tryAgain" === je.confirm,
+        stillBlocked: le
       }
     }
 
-    function GR(PP, JP, RP) {
-      return cJ({
+    function nj(ee, Qe, je) {
+      return WQ({
         kind: "recovered",
-        code: "reprobed" === PP ? "no_backend_reprobed" : "no_backend_wasm_reload",
-        site: QP,
+        code: "reprobed" === ee ? "no_backend_reprobed" : "no_backend_wasm_reload",
+        site: ke,
         fatal: !1,
-        message: RP,
+        message: je,
         details: {
           ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-          decline: JP,
-          step: PP
+          decline: Qe,
+          step: ee
         }
       })
     }
-    const lR = 9;
+    const Yj = 9;
 
-    function wR(PP) {
-      const JP = "recovered" === PP.outcome ? "recovered" : "gave_up",
-        RP = "load" === PP.step ? `wasm_load_${JP}${PP.oom?"_oom":""}` : `no_context_${JP}`;
-      return "recovered" === PP.outcome ? `${RP}_t${Math.min(PP.tries,lR)}` : "load" === PP.step ? `${RP}_${PP.stage}` : RP
+    function rj(ee) {
+      const Qe = "recovered" === ee.outcome ? "recovered" : "gave_up",
+        je = "load" === ee.step ? `wasm_load_${Qe}${ee.oom?"_oom":""}` : `no_context_${Qe}`;
+      return "recovered" === ee.outcome ? `${je}_t${Math.min(ee.tries,Yj)}` : "load" === ee.step ? `${je}_${ee.stage}` : je
     }
 
-    function IR(PP) {
+    function oj(ee) {
       const {
-        step: JP,
-        outcome: RP,
-        tries: AP,
-        detail: fP,
-        details: sP = {}
-      } = PP, SP = "load" === PP.step ? {
-        stage: PP.stage,
-        ...PP.oom ? {
+        step: Qe,
+        outcome: je,
+        tries: le,
+        detail: Me,
+        details: ae = {}
+      } = ee, Re = "load" === ee.step ? {
+        stage: ee.stage,
+        ...ee.oom ? {
           oom: "true"
         } : {}
       } : {};
-      return cJ({
+      return WQ({
         kind: "recovered",
-        code: wR(PP),
-        site: QP,
+        code: rj(ee),
+        site: ke,
         fatal: !1,
-        message: fP,
+        message: Me,
         details: {
-          ...sP,
-          step: JP,
-          outcome: RP,
-          tries: String(AP),
-          ...SP
+          ...ae,
+          step: Qe,
+          outcome: je,
+          tries: String(le),
+          ...Re
         }
       })
     }
 
-    function gR(PP) {
-      return cJ({
+    function Kj(ee) {
+      return WQ({
         kind: "recovered",
         code: "WEBGPU-unknownLimits",
-        site: sJ,
+        site: aQ,
         fatal: !1,
         message: "WebGPU dropped required limits the browser doesn't name",
         details: {
-          limits: PP.join(",")
+          limits: ee.join(",")
         }
       })
     }
-    const jR = "reload=wasm";
+    const ij = "reload=wasm";
 
-    function vR(PP, JP, RP) {
-      return cJ({
+    function Aj(ee, Qe, je) {
+      return WQ({
         kind: "unsupported",
-        code: JP,
-        site: QP,
+        code: Qe,
+        site: ke,
         fatal: !1,
-        message: [jR, RP].join("; "),
+        message: [ij, je].join("; "),
         details: {
-          cause: PP,
-          status: JP,
+          cause: ee,
+          status: Qe,
           fallback: "wasmReload"
         }
       })
     }
 
-    function yR() {
+    function wj() {
       const {
-        code: PP,
-        message: JP
-      } = FP.e;
-      return cJ({
+        code: ee,
+        message: Qe
+      } = Ce.d;
+      return WQ({
         kind: "unstreamedLoad",
-        code: PP,
-        site: QP,
+        code: ee,
+        site: ke,
         fatal: !1,
-        message: JP
+        message: Qe
       })
     }
-    class zR extends Error {
+    class fj extends Error {
       constructor() {
         super("the shell's page can't run the Turnstile check: join from /play"), this.name = "TurnstilePageError"
       }
     }
 
-    function pR(PP) {
-      return PP instanceof iP.m ? 0 === PP.code ? "JOIN-matchmake" : `JOIN-${PP.code}` : PP instanceof iP.d ? 0 === PP.code ? `JOIN-${PP.stage}` : `JOIN-${PP.stage}-${PP.code}` : PP instanceof YP.b ? "JOIN-gameCode" : PP instanceof zR ? "JOIN-turnstilePage" : PP instanceof iP.u ? "JOIN-trafficCheck" : PP instanceof DP.e ? "JOIN-timeout" : "JOIN-network"
+    function Nj(ee) {
+      return ee instanceof te.l ? 0 === ee.code ? "JOIN-matchmake" : `JOIN-${ee.code}` : ee instanceof te.d ? 0 === ee.code ? `JOIN-${ee.stage}` : `JOIN-${ee.stage}-${ee.code}` : ee instanceof ge.d ? "JOIN-gameCode" : ee instanceof fj ? "JOIN-turnstilePage" : ee instanceof te.y ? "JOIN-trafficCheck" : ee instanceof Se.h ? "JOIN-timeout" : "JOIN-network"
     }
 
-    function xR(PP, JP) {
-      const RP = (0, eP.j)(PP),
-        AP = {
-          wasmBuild: JP.wasm,
-          clientVersion: JP.client
+    function Pj(ee, Qe) {
+      const je = (0, He.h)(ee),
+        le = {
+          wasmBuild: Qe.wasm,
+          clientVersion: Qe.client
         },
-        fP = PP instanceof zR ? {
-          text: (0, cP.r)(),
+        Me = ee instanceof fj ? {
+          text: (0, We.q)(),
           reload: !1,
           stillBlocked: null
         } : void 0,
-        sP = (0, WP.f)(PP),
-        SP = "expected" !== sP;
-      return cJ({
+        ae = (0, Be.i)(ee),
+        Re = "expected" !== ae;
+      return WQ({
         kind: "join",
-        code: pR(PP),
-        site: CP,
+        code: Nj(ee),
+        site: Oe,
         fatal: !0,
-        message: RP,
-        details: AP,
-        error: PP,
-        screen: fP,
-        toTransport: SP,
-        instance: sP
+        message: je,
+        details: le,
+        error: ee,
+        screen: Me,
+        toTransport: Re,
+        instance: ae
       })
     }
 
-    function LR(PP, JP, RP) {
-      var AP;
-      const fP = (0, WP.f)(PP),
-        sP = {
-          cause: (PP instanceof iP.d || PP instanceof iP.m) && null !== (AP = PP.serverText) && void 0 !== AP ? AP : "",
-          sinceJoinStart: (0, nP.d)(RP.sinceJoinStartMs),
-          game: RP.game,
-          ...(0, nP.k)(),
-          wasmBuild: JP.wasm,
-          clientVersion: JP.client
+    function mj(ee, Qe, je) {
+      var le;
+      const Me = (0, Be.i)(ee),
+        ae = {
+          cause: (ee instanceof te.d || ee instanceof te.l) && null !== (le = ee.serverText) && void 0 !== le ? le : "",
+          sinceJoinStart: (0, ve.b)(je.sinceJoinStartMs),
+          game: je.game,
+          ...(0, ve.k)(),
+          wasmBuild: Qe.wasm,
+          clientVersion: Qe.client
         };
-      return cJ({
+      return WQ({
         kind: "pageJoin",
-        code: pR(PP),
-        site: CP,
+        code: Nj(ee),
+        site: Oe,
         fatal: !1,
-        message: (0, eP.j)(PP),
-        details: sP,
-        error: PP,
-        toTransport: "unrecognised" === fP,
-        instance: fP
+        message: (0, He.h)(ee),
+        details: ae,
+        error: ee,
+        toTransport: "unrecognised" === Me,
+        instance: Me
       })
     }
-    const HR = {
+    const pj = {
       renewed: {
         code: "CORE-seatRenewed",
         message: "the early seat outlasted the room's hold, so the join reserved another"
@@ -1660,674 +1660,674 @@ export const modules = {
       }
     };
 
-    function ZR(PP, JP) {
+    function cj(ee, Qe) {
       let {
-        unused: RP,
-        answered: AP,
-        jB: fP
-      } = PP;
+        unused: je,
+        answered: le,
+        ZH: Me
+      } = ee;
       const {
-        code: sP,
-        message: SP
-      } = HR[RP], GP = {
-        unused: RP,
-        answered: String(AP),
-        jB: String(fP),
-        wasmBuild: JP.wasm,
-        clientVersion: JP.client
+        code: ae,
+        message: Re
+      } = pj[je], ne = {
+        unused: je,
+        answered: String(le),
+        ZH: String(Me),
+        wasmBuild: Qe.wasm,
+        clientVersion: Qe.client
       };
-      return cJ({
+      return WQ({
         kind: "seat",
-        code: sP,
-        site: CP,
+        code: ae,
+        site: Oe,
         fatal: !1,
-        message: SP,
-        details: GP
+        message: Re,
+        details: ne
       })
     }
 
-    function nR(PP, JP, RP) {
-      var AP;
-      let fP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (AP = PP.name) && void 0 !== AP ? AP : String(PP.code);
-      const sP = {
-          closeCode: String(PP.code),
-          recognised: String(null !== PP.name),
-          closeReason: RP.closeReason,
-          sinceJoined: (0, nP.d)(RP.sinceJoinedMs),
-          game: RP.game,
-          ...(0, nP.k)(),
-          wasmBuild: JP.wasm,
-          clientVersion: JP.client
+    function vj(ee, Qe, je) {
+      var le;
+      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== (le = ee.name) && void 0 !== le ? le : String(ee.code);
+      const ae = {
+          closeCode: String(ee.code),
+          recognised: String(null !== ee.name),
+          closeReason: je.closeReason,
+          sinceJoined: (0, ve.b)(je.sinceJoinedMs),
+          game: je.game,
+          ...(0, ve.k)(),
+          wasmBuild: Qe.wasm,
+          clientVersion: Qe.client
         },
-        SP = null === PP.name && !(0, nP.f)(PP.code);
-      return cJ({
+        Re = null === ee.name && !(0, ve.f)(ee.code);
+      return WQ({
         kind: "disconnect",
-        code: fP,
-        site: MP,
+        code: Me,
+        site: Xe,
         fatal: !1,
         message: "Left room",
-        details: sP,
-        toTransport: SP
+        details: ae,
+        toTransport: Re
       })
     }
 
-    function DR(PP, JP) {
-      const RP = {
-        ...(0, pP.p)(PP),
-        wasmBuild: JP.wasm,
-        clientVersion: JP.client
+    function Sj(ee, Qe) {
+      const je = {
+        ...(0, Ne.s)(ee),
+        wasmBuild: Qe.wasm,
+        clientVersion: Qe.client
       };
-      return cJ({
+      return WQ({
         kind: "disconnect",
-        code: `reconnect-${PP.reason}`,
-        site: CP,
+        code: `reconnect-${ee.reason}`,
+        site: Oe,
         fatal: !1,
         message: "Reconnect failed",
-        details: RP
+        details: je
       })
     }
 
-    function TR(PP) {
-      return PP.error instanceof rP.e ? `MODEL-${PP.error.status}` : PP.error instanceof XP.m ? "MODEL-ring" : "MODEL-network"
+    function hj(ee) {
+      return ee.error instanceof Te.g ? `MODEL-${ee.error.status}` : ee.error instanceof Ue.l ? "MODEL-ring" : "MODEL-network"
     }
 
-    function hR(PP, JP) {
-      const RP = TR(PP),
-        AP = `model file ${PP.file} ${PP.startup?"(startup) ":""}could not load`,
-        fP = {
-          file: String(PP.file),
-          url: PP.url,
-          wasmBuild: JP.wasm,
-          clientVersion: JP.client
+    function Gj(ee, Qe) {
+      const je = hj(ee),
+        le = `model file ${ee.file} ${ee.startup?"(startup) ":""}could not load`,
+        Me = {
+          file: String(ee.file),
+          url: ee.url,
+          wasmBuild: Qe.wasm,
+          clientVersion: Qe.client
         };
-      return cJ({
-        kind: PP.startup ? "model" : "modelLate",
-        code: RP,
-        site: UP,
-        fatal: PP.startup,
-        message: AP,
-        details: fP,
-        error: PP.error
+      return WQ({
+        kind: ee.startup ? "model" : "modelLate",
+        code: je,
+        site: xe,
+        fatal: ee.startup,
+        message: le,
+        details: Me,
+        error: ee.error
       })
     }
 
-    function aR(PP, JP) {
-      const RP = {
-        wasmBuild: JP.wasm,
-        clientVersion: JP.client
+    function Fj(ee, Qe) {
+      const je = {
+        wasmBuild: Qe.wasm,
+        clientVersion: Qe.client
       };
-      return cJ({
+      return WQ({
         kind: "model",
         code: "CORE-modelWorkerPool",
-        site: tP,
+        site: Ee,
         fatal: !1,
         message: "the model workers could not start: no model can build",
-        details: RP,
-        error: PP
+        details: je,
+        error: ee
       })
     }
 
-    function YR(PP, JP, RP) {
-      const AP = {
-        delayMs: String(JP),
-        wasmBuild: RP.wasm,
-        clientVersion: RP.client
+    function gj(ee, Qe, je) {
+      const le = {
+        delayMs: String(Qe),
+        wasmBuild: je.wasm,
+        clientVersion: je.client
       };
-      PP instanceof rP.e && (AP.status = String(PP.status));
-      return cJ({
+      ee instanceof Te.g && (le.status = String(ee.status));
+      return WQ({
         kind: "recovered",
         code: "CORE-modelsModuleRetry",
-        site: tP,
+        site: Ee,
         fatal: !1,
         message: "the models module didn't download: fetching it again",
-        details: AP,
-        error: PP
+        details: le,
+        error: ee
       })
     }
 
-    function iR(PP, JP) {
-      const RP = {
-        wasmBuild: JP.wasm,
-        clientVersion: JP.client
+    function tj(ee, Qe) {
+      const je = {
+        wasmBuild: Qe.wasm,
+        clientVersion: Qe.client
       };
-      return cJ({
+      return WQ({
         kind: "worldgenLoad",
         code: "CORE-worldgenLoad",
-        site: hP.I,
+        site: Ge.M,
         fatal: !1,
         message: "world-gen worker code could not load",
-        details: RP,
-        error: PP
+        details: je,
+        error: ee
       })
     }
 
-    function WR(PP, JP) {
-      const RP = {
-        wasmBuild: JP.wasm,
-        clientVersion: JP.client
+    function Bj(ee, Qe) {
+      const je = {
+        wasmBuild: Qe.wasm,
+        clientVersion: Qe.client
       };
-      return cJ({
+      return WQ({
         kind: "texturePackLoad",
         code: "CORE-texturePackLoad",
-        site: JJ,
+        site: QQ,
         fatal: !1,
         message: "texture pack feed code could not load",
-        details: RP,
-        error: PP
+        details: je,
+        error: ee
       })
     }
 
-    function mR(PP, JP, RP, AP) {
-      const fP = {
-        wasmBuild: AP.wasm,
-        clientVersion: AP.client
+    function zj(ee, Qe, je, le) {
+      const Me = {
+        wasmBuild: le.wasm,
+        clientVersion: le.client
       };
-      return cJ({
+      return WQ({
         kind: "texturePackKeptOut",
-        code: (0, gP.g)("wasm", PP, JP),
-        site: RJ,
+        code: (0, Ke.f)("wasm", ee, Qe),
+        site: jQ,
         fatal: !1,
-        message: JP.detail,
-        details: fP,
-        error: RP
+        message: Qe.detail,
+        details: Me,
+        error: je
       })
     }
 
-    function OR(PP, JP) {
+    function Lj(ee, Qe) {
       const {
-        frames: RP,
-        acks: AP,
-        mask: fP,
-        outcome: sP
-      } = PP, SP = {
-        frames: String(RP),
-        acks: String(AP),
-        mask: String(fP),
-        outcome: null !== sP && void 0 !== sP ? sP : "resynced",
-        wasmBuild: JP.wasm,
-        clientVersion: JP.client
+        frames: je,
+        acks: le,
+        mask: Me,
+        outcome: ae
+      } = ee, Re = {
+        frames: String(je),
+        acks: String(le),
+        mask: String(Me),
+        outcome: null !== ae && void 0 !== ae ? ae : "resynced",
+        wasmBuild: Qe.wasm,
+        clientVersion: Qe.client
       };
-      return cJ({
+      return WQ({
         kind: "recovered",
-        code: "rejoined" === sP ? "CORE-eventOverflowRejoin" : "failed" === sP ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
-        site: uP,
+        code: "rejoined" === ae ? "CORE-eventOverflowRejoin" : "failed" === ae ? "CORE-eventOverflowFailed" : "CORE-eventOverflow",
+        site: De,
         fatal: !1,
-        message: `the event buffer refused records in ${RP} frames`,
-        details: SP
+        message: `the event buffer refused records in ${je} frames`,
+        details: Re
       })
     }
 
-    function rR(PP, JP, RP) {
-      return cJ({
+    function Tj(ee, Qe, je) {
+      return WQ({
         kind: "recovered",
         code: "CORE-workerLost",
-        site: PP,
+        site: ee,
         fatal: !1,
-        message: `a ${PP} worker was lost`,
+        message: `a ${ee} worker was lost`,
         details: {
-          reason: JP,
-          wasmBuild: RP.wasm,
-          clientVersion: RP.client
+          reason: Qe,
+          wasmBuild: je.wasm,
+          clientVersion: je.client
         }
       })
     }
 
-    function XR(PP, JP, RP, AP) {
-      const fP = {
-          reason: PP,
-          pageBuild: AP.build,
-          pageAgeMin: String(Math.floor(AP.ageMs / 6e4)),
-          wasmBuild: RP.wasm,
-          clientVersion: RP.client
+    function Uj(ee, Qe, je, le) {
+      const Me = {
+          reason: ee,
+          pageBuild: le.build,
+          pageAgeMin: String(Math.floor(le.ageMs / 6e4)),
+          wasmBuild: je.wasm,
+          clientVersion: je.client
         },
-        sP = JP ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
-      return cJ({
+        ae = Qe ? "a world-gen worker's code did not load" : "a world-gen worker was lost";
+      return WQ({
         kind: "recovered",
         code: "CORE-worldgenWorkerLost",
-        site: hP.I,
+        site: Ge.M,
         fatal: !1,
-        message: sP,
-        details: fP
+        message: ae,
+        details: Me
       })
     }
 
-    function oR(PP, JP, RP) {
-      const AP = {
-        wasmBuild: RP.wasm,
-        clientVersion: RP.client
+    function qj(ee, Qe, je) {
+      const le = {
+        wasmBuild: je.wasm,
+        clientVersion: je.client
       };
-      return cJ({
+      return WQ({
         kind: "recovered",
-        code: PP,
-        site: hP.w,
+        code: ee,
+        site: Ge.r,
         fatal: !1,
-        message: JP,
-        details: AP
+        message: Qe,
+        details: le
       })
     }
 
-    function NR(PP, JP) {
-      const RP = {
-        lastReason: PP,
-        wasmBuild: JP.wasm,
-        clientVersion: JP.client
+    function Jj(ee, Qe) {
+      const je = {
+        lastReason: ee,
+        wasmBuild: Qe.wasm,
+        clientVersion: Qe.client
       };
-      return cJ({
+      return WQ({
         kind: "recovered",
         code: "CORE-worldgenGaveUp",
-        site: hP.I,
+        site: Ge.M,
         fatal: !1,
         message: "no world-gen worker generated: chunks come whole",
-        details: RP
+        details: je
       })
     }
 
-    function cR(PP, JP, RP) {
-      return cJ({
+    function Wj(ee, Qe, je) {
+      return WQ({
         kind: "recovered",
         code: "CORE-memoryShed",
-        site: hP.s,
+        site: Ge.q,
         fatal: !1,
-        message: `${(0,mP.A)(PP)}: the session shed load`,
+        message: `${(0,ze.C)(ee)}: the session shed load`,
         details: {
-          cause: PP,
-          ...JP,
-          wasmBuild: RP.wasm,
-          clientVersion: RP.client
+          cause: ee,
+          ...Qe,
+          wasmBuild: je.wasm,
+          clientVersion: je.client
         }
       })
     }
 
-    function FR(PP, JP, RP, AP) {
-      var fP, sP;
+    function Cj(ee, Qe, je, le) {
+      var Me, ae;
       return {
-        game: PP,
-        cause: JP,
-        census: null === RP ? "none" : JSON.stringify(RP),
-        gpu: null !== (fP = null === (sP = (0, ZP.x)()) || void 0 === sP ? void 0 : sP.renderer) && void 0 !== fP ? fP : "",
-        browser: (0, yP.p)(),
-        wasmBuild: AP.wasm,
-        clientVersion: AP.client
+        game: ee,
+        cause: Qe,
+        census: null === je ? "none" : JSON.stringify(je),
+        gpu: null !== (Me = null === (ae = (0, ce.m)()) || void 0 === ae ? void 0 : ae.renderer) && void 0 !== Me ? Me : "",
+        browser: (0, we.y)(),
+        wasmBuild: le.wasm,
+        clientVersion: le.client
       }
     }
 
-    function kR(PP, JP, RP, AP) {
-      const fP = (0, yP.r)(),
-        sP = {
-          ...FR(PP, JP, RP, AP),
-          renderWarned: String(fP)
+    function yj(ee, Qe, je, le) {
+      const Me = (0, we.z)(),
+        ae = {
+          ...Cj(ee, Qe, je, le),
+          renderWarned: String(Me)
         },
-        SP = `first view drew no whole terrain in ${oP.g/1e3} s, ${JP}${fP?", render warned":""}`;
-      return cJ({
+        Re = `first view drew no whole terrain in ${qe.c/1e3} s, ${Qe}${Me?", render warned":""}`;
+      return WQ({
         kind: "noTerrain",
         code: "CORE-firstViewNoTerrain",
-        site: AJ,
+        site: lQ,
         fatal: !1,
-        message: SP,
-        details: sP
+        message: Re,
+        details: ae
       })
     }
 
-    function qR(PP, JP, RP, AP, fP) {
-      const sP = {
-          ...FR(PP, RP.cause, AP, fP),
-          waitedMs: String(Math.round(JP.waitedMs)),
-          visibleMs: String(Math.round(JP.visibleMs)),
-          drawnMs: String(Math.round(JP.drawnMs)),
-          frames: String(JP.frames),
-          renderPending: String(RP.renderPending),
-          viewWait: null === RP.wait ? "none" : RP.wait.slice(0, 6).join(",")
+    function Ij(ee, Qe, je, le, Me) {
+      const ae = {
+          ...Cj(ee, je.cause, le, Me),
+          waitedMs: String(Math.round(Qe.waitedMs)),
+          visibleMs: String(Math.round(Qe.visibleMs)),
+          drawnMs: String(Math.round(Qe.drawnMs)),
+          frames: String(Qe.frames),
+          renderPending: String(je.renderPending),
+          viewWait: null === je.wait ? "none" : je.wait.slice(0, 6).join(",")
         },
-        SP = (0, aP.i)(JP, RP);
-      return cJ({
+        Re = (0, Fe.i)(Qe, je);
+      return WQ({
         kind: "viewUnshown",
         code: "CORE-firstViewUnshown",
-        site: AJ,
+        site: lQ,
         fatal: !1,
-        message: SP,
-        details: sP
+        message: Re,
+        details: ae
       })
     }
 
-    function eR(PP, JP, RP, AP, fP) {
-      const sP = (0, xP.g)(),
-        SP = (0, xP.e)(PP, JP, RP, AP, sP),
-        GP = {
-          gpuModel: sP,
-          wasmBuild: fP.wasm,
-          clientVersion: fP.client
+    function Hj(ee, Qe, je, le, Me) {
+      const ae = (0, Pe.g)(),
+        Re = (0, Pe.d)(ee, Qe, je, le, ae),
+        ne = {
+          gpuModel: ae,
+          wasmBuild: Me.wasm,
+          clientVersion: Me.client
         };
-      return cJ({
+      return WQ({
         kind: "mainStall",
         code: "CORE-mainStall",
-        site: fJ,
+        site: MQ,
         fatal: !1,
-        message: SP,
-        details: GP
+        message: Re,
+        details: ne
       })
     }
 
-    function dR(PP, JP, RP) {
-      return cJ({
+    function sj(ee, Qe, je) {
+      return WQ({
         kind: "recovered",
         code: "CORE-workerStartTimeout",
-        site: PP,
+        site: ee,
         fatal: !1,
-        message: `a ${PP} worker did not start`,
+        message: `a ${ee} worker did not start`,
         details: {
-          waitedMs: String(Math.round(JP)),
-          wasmBuild: RP.wasm,
-          clientVersion: RP.client
+          waitedMs: String(Math.round(Qe)),
+          wasmBuild: je.wasm,
+          clientVersion: je.client
         }
       })
     }
 
-    function KR(PP, JP, RP) {
-      return cJ({
+    function bj(ee, Qe, je) {
+      return WQ({
         kind: "recovered",
         code: "CORE-replayFault",
-        site: PP,
+        site: ee,
         fatal: !1,
-        message: `the replay's ${PP} failed`,
+        message: `the replay's ${ee} failed`,
         details: {
-          wasmBuild: RP.wasm,
-          clientVersion: RP.client
+          wasmBuild: je.wasm,
+          clientVersion: je.client
         },
-        error: JP
+        error: Qe
       })
     }
 
-    function BR(PP, JP) {
-      const RP = {
-          wasmBuild: JP.wasm,
-          clientVersion: JP.client
+    function dj(ee, Qe) {
+      const je = {
+          wasmBuild: Qe.wasm,
+          clientVersion: Qe.client
         },
-        AP = PP instanceof Error ? PP.message : String(PP);
-      return cJ({
+        le = ee instanceof Error ? ee.message : String(ee);
+      return WQ({
         kind: "recovered",
         code: "CORE-cameraDirector",
-        site: SJ,
+        site: RQ,
         fatal: !1,
         message: "the scripted camera's director threw",
-        details: RP,
-        instance: AP,
-        error: PP
+        details: je,
+        instance: le,
+        error: ee
       })
     }
-    const QR = {
+    const kj = {
       lost: "render device was lost",
       frames_refused: "render device refused a frame",
       start_failed: "renderer couldn't start",
       pipeline_failed: "renderer's pipeline failed"
     };
 
-    function CR(PP) {
-      if (0 === PP) return "none";
-      const JP = [60, 600, 3600].find((JP => PP < JP));
-      return void 0 === JP ? "ge3600" : `lt${JP}`
+    function Oj(ee) {
+      if (0 === ee) return "none";
+      const Qe = [60, 600, 3600].find((Qe => ee < Qe));
+      return void 0 === Qe ? "ge3600" : `lt${Qe}`
     }
 
-    function MR(PP, JP) {
-      return null === PP ? "unbound" : (0, LP.g)(JP - PP)
+    function Xj(ee, Qe) {
+      return null === ee ? "unbound" : (0, me.i)(Qe - ee)
     }
 
-    function UR(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now();
-      return [0 !== (PP & vP.L.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (PP & vP.L.LINKS_RUNNING) ? "links running" : "", `frames ${(0,zP.e)(CR(PP&vP.L.FRAMES))}`, `up ${(0,zP.e)(MR(JP,RP))}`].filter(Boolean).join(", ")
+    function xj(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : performance.now();
+      return [0 !== (ee & Ae.P.RESTORE_UNHELD) ? "restore unheld" : "", 0 !== (ee & Ae.P.LINKS_RUNNING) ? "links running" : "", `frames ${(0,fe.e)(Oj(ee&Ae.P.FRAMES))}`, `up ${(0,fe.e)(Xj(Qe,je))}`].filter(Boolean).join(", ")
     }
 
-    function tR(PP, JP, RP) {
-      const AP = "lost" === JP && void 0 !== RP ? ` (${RP})` : "";
-      return `the ${PP} ${QR[JP]}${AP}`
+    function Ej(ee, Qe, je) {
+      const le = "lost" === Qe && void 0 !== je ? ` (${je})` : "";
+      return `the ${ee} ${kj[Qe]}${le}`
     }
-    const bR = {
+    const Vj = {
       adapter: null,
       boundAtMs: null,
       indirectHangs: null,
       restoresSkipped: null
     };
 
-    function VR(PP, JP, RP, AP) {
-      var fP;
+    function uj(ee, Qe, je, le) {
+      var Me;
       let {
-        restoreLost: sP = !1,
-        adapterRemembered: SP = !1
-      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, GP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
-      const lP = null === RP || void 0 === RP ? void 0 : RP.message,
-        wP = "pipeline_failed" === JP ? JP : RP instanceof TP.e ? "timeout" : (0, LP.l)("frames_refused" === JP, "string" === typeof lP ? lP : ""),
-        IP = null === AP.boundAtMs ? "unbound" : `up${(0,LP.f)(GP-AP.boundAtMs)}`,
-        gP = null === AP.adapter ? "no adapter" : (0, LP.k)(AP.adapter),
-        jP = `${!0===AP.indirectHangs?" ih":""}${!0===AP.restoresSkipped?" nr":""}${sP?" rl":""}${SP?" ar":""}`,
-        vP = `${wP} ${(0,TP.i)()?"hidden":"visible"} ${IP}${jP} ${gP}`;
-      if ("webgpu" !== PP || "lost" !== JP && "frames_refused" !== JP) return {
-        detail: vP,
+        restoreLost: ae = !1,
+        adapterRemembered: Re = !1
+      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, ne = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : performance.now();
+      const Ye = null === je || void 0 === je ? void 0 : je.message,
+        re = "pipeline_failed" === Qe ? Qe : je instanceof he.f ? "timeout" : (0, me.p)("frames_refused" === Qe, "string" === typeof Ye ? Ye : ""),
+        oe = null === le.boundAtMs ? "unbound" : `up${(0,me.h)(ne-le.boundAtMs)}`,
+        Ke = null === le.adapter ? "no adapter" : (0, me.m)(le.adapter),
+        ie = `${!0===le.indirectHangs?" ih":""}${!0===le.restoresSkipped?" nr":""}${ae?" rl":""}${Re?" ar":""}`,
+        Ae = `${re} ${(0,he.h)()?"hidden":"visible"} ${oe}${ie} ${Ke}`;
+      if ("webgpu" !== ee || "lost" !== Qe && "frames_refused" !== Qe) return {
+        detail: Ae,
         count: void 0
       };
       return {
-        detail: vP,
+        detail: Ae,
         count: {
           errorKind: "render_lost",
-          error: new Error(vP),
-          code: (0, LP.q)(wP, null !== (fP = AP.boundAtMs) && void 0 !== fP ? fP : GP, GP).code,
+          error: new Error(Ae),
+          code: (0, me.v)(re, null !== (Me = le.boundAtMs) && void 0 !== Me ? Me : ne, ne).code,
           fields: {
-            renderBackend: dP.d.webgpu
+            renderBackend: se.c.webgpu
           }
         }
       }
     }
 
-    function ER(PP, JP, RP) {
+    function Zj(ee, Qe, je) {
       const {
-        count: AP
-      } = VR("webgpu", PP, JP, RP);
-      void 0 !== AP && qJ(AP)
+        count: le
+      } = uj("webgpu", ee, Qe, je);
+      void 0 !== le && IQ(le)
     }
-    const uR = {
+    const Dj = {
       samples: null,
       sunShadows: null,
       renderDistance: null
     };
 
-    function PA(PP) {
-      var JP;
-      return null !== (JP = PP instanceof Error ? PP.reason : void 0) && void 0 !== JP ? JP : ""
+    function el(ee) {
+      var Qe;
+      return null !== (Qe = ee instanceof Error ? ee.reason : void 0) && void 0 !== Qe ? Qe : ""
     }
 
-    function JA(PP, JP, AP) {
-      var fP, sP, SP, GP, lP;
+    function Ql(ee, Qe, le) {
+      var Me, ae, Re, ne, Ye;
       let {
-        from: IP,
-        cause: gP = "lost",
-        restoreLost: jP = !1,
-        adapterRemembered: vP = !1,
-        error: pP,
-        context: xP = bR,
-        session: ZP = uR
-      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, nP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
+        from: oe,
+        cause: Ke = "lost",
+        restoreLost: ie = !1,
+        adapterRemembered: Ae = !1,
+        error: Ne,
+        context: Pe = Vj,
+        session: ce = Dj
+      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {}, ve = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : performance.now();
       const {
-        detail: DP,
-        count: TP
-      } = VR(PP, gP, pP, xP, {
-        restoreLost: jP,
-        adapterRemembered: vP
-      }, nP), hP = {
-        reloadFrom: null !== IP && void 0 !== IP ? IP : "",
-        losses: String(JP),
-        cause: gP,
-        detail: DP,
-        vendor: null !== (fP = null === (sP = xP.adapter) || void 0 === sP ? void 0 : sP.vendor) && void 0 !== fP ? fP : "",
-        architecture: null !== (SP = null === (GP = xP.adapter) || void 0 === GP ? void 0 : GP.architecture) && void 0 !== SP ? SP : "",
-        indirectHangs: String(xP.indirectHangs),
-        restoresSkipped: String(xP.restoresSkipped),
-        restoreLost: String(jP),
-        adapterRemembered: String(vP),
-        lossReason: PA(pP),
-        samples: String(ZP.samples),
-        sunShadows: String(ZP.sunShadows),
-        renderDistance: String(ZP.renderDistance),
-        gpuFamily: null !== (lP = (0, wP.c)()) && void 0 !== lP ? lP : "",
-        browser: (0, yP.p)(),
-        siteUsed: HP.siteUsed,
-        wasmBuild: AP.wasm,
-        clientVersion: AP.client
-      }, aP = "webgpu" !== PP && void 0 !== IP ? function(PP, JP, RP, AP) {
-        return `: ${PP}, ${JP?"restore lost":"not restored"}, up ${(0,zP.e)(MR(RP,AP))}`
-      }(IP, jP, xP.boundAtMs, nP) : "", YP = `${tR(PP,gP)}${aP}`, iP = cJ({
+        detail: Se,
+        count: he
+      } = uj(ee, Ke, Ne, Pe, {
+        restoreLost: ie,
+        adapterRemembered: Ae
+      }, ve), Ge = {
+        reloadFrom: null !== oe && void 0 !== oe ? oe : "",
+        losses: String(Qe),
+        cause: Ke,
+        detail: Se,
+        vendor: null !== (Me = null === (ae = Pe.adapter) || void 0 === ae ? void 0 : ae.vendor) && void 0 !== Me ? Me : "",
+        architecture: null !== (Re = null === (ne = Pe.adapter) || void 0 === ne ? void 0 : ne.architecture) && void 0 !== Re ? Re : "",
+        indirectHangs: String(Pe.indirectHangs),
+        restoresSkipped: String(Pe.restoresSkipped),
+        restoreLost: String(ie),
+        adapterRemembered: String(Ae),
+        lossReason: el(Ne),
+        samples: String(ce.samples),
+        sunShadows: String(ce.sunShadows),
+        renderDistance: String(ce.renderDistance),
+        gpuFamily: null !== (Ye = (0, re.e)()) && void 0 !== Ye ? Ye : "",
+        browser: (0, we.y)(),
+        siteUsed: pe.siteUsed,
+        wasmBuild: le.wasm,
+        clientVersion: le.client
+      }, Fe = "webgpu" !== ee && void 0 !== oe ? function(ee, Qe, je, le) {
+        return `: ${ee}, ${Qe?"restore lost":"not restored"}, up ${(0,fe.e)(Xj(je,le))}`
+      }(oe, ie, Pe.boundAtMs, ve) : "", ge = `${Ej(ee,Ke)}${Fe}`, te = WQ({
         kind: "recovered",
         code: "CORE-renderLost",
-        site: VP,
+        site: ue,
         fatal: !1,
-        message: YP,
-        details: hP,
-        error: pP,
-        countAs: TP
+        message: ge,
+        details: Ge,
+        error: Ne,
+        countAs: he
       });
-      return KJ("ga", (async () => {
+      return bQ("ga", (async () => {
         const {
-          logError: JP
-        } = await Promise.resolve().then((() => RP(5129))), AP = `${LP.e["webgpu"===PP?"WebGPU":"WebGL2"]}\n Error: ${DP}`;
-        JP("warning", AP), JP("error", AP)
-      })), iP
+          logError: Qe
+        } = await Promise.resolve().then((() => je(5121))), le = `${me.d["webgpu"===ee?"WebGPU":"WebGL2"]}\n Error: ${Se}`;
+        Qe("warning", le), Qe("error", le)
+      })), te
     }
 
-    function RA(PP, JP) {
-      var RP, AP;
-      const fP = null === PP.name ? "TEXTURE-sources" : null === PP.url ? "TEXTURE-nourl" : PP.error instanceof NP.e ? `TEXTURE-${PP.error.status}` : "TEXTURE-network",
-        sP = null === PP.name ? "terrain textures could not load" : `terrain texture ${PP.name} could not load`,
-        SP = {
-          texture: null !== (RP = PP.name) && void 0 !== RP ? RP : "",
-          url: null !== (AP = PP.url) && void 0 !== AP ? AP : "",
-          wasmBuild: JP.wasm,
-          clientVersion: JP.client
+    function jl(ee, Qe) {
+      var je, le;
+      const Me = null === ee.name ? "TEXTURE-sources" : null === ee.url ? "TEXTURE-nourl" : ee.error instanceof Je.c ? `TEXTURE-${ee.error.status}` : "TEXTURE-network",
+        ae = null === ee.name ? "terrain textures could not load" : `terrain texture ${ee.name} could not load`,
+        Re = {
+          texture: null !== (je = ee.name) && void 0 !== je ? je : "",
+          url: null !== (le = ee.url) && void 0 !== le ? le : "",
+          wasmBuild: Qe.wasm,
+          clientVersion: Qe.client
         };
-      return cJ({
+      return WQ({
         kind: "terrainTexture",
-        code: fP,
-        site: hP.H,
+        code: Me,
+        site: Ge.J,
         fatal: !1,
-        message: sP,
-        details: SP,
-        error: PP.error
+        message: ae,
+        details: Re,
+        error: ee.error
       })
     }
-    const AA = {
+    const ll = {
       previewAnimations: {
-        site: EP,
+        site: Ze,
         prefix: "ANIMS",
         name: "the previews' animations"
       },
       builtInAnimations: {
-        site: PJ,
+        site: eQ,
         prefix: "BUILTIN",
         name: "the built-in animations"
       }
     };
 
-    function fA(PP, JP, RP, AP) {
+    function Ml(ee, Qe, je, le) {
       const {
-        site: fP,
-        prefix: sP,
-        name: SP
-      } = AA[PP], {
-        stage: GP,
-        error: lP
-      } = RP;
-      return cJ({
-        kind: PP,
-        code: "decode" === GP ? null === lP ? `${sP}-decode` : `${sP}-trap` : lP instanceof rP.e ? `${sP}-${lP.status}` : `${sP}-network`,
-        site: fP,
+        site: Me,
+        prefix: ae,
+        name: Re
+      } = ll[ee], {
+        stage: ne,
+        error: Ye
+      } = je;
+      return WQ({
+        kind: ee,
+        code: "decode" === ne ? null === Ye ? `${ae}-decode` : `${ae}-trap` : Ye instanceof Te.g ? `${ae}-${Ye.status}` : `${ae}-network`,
+        site: Me,
         fatal: !1,
-        message: "decode" === GP ? `${SP} did not decode` : `${SP} could not load`,
+        message: "decode" === ne ? `${Re} did not decode` : `${Re} could not load`,
         details: {
-          url: JP,
-          wasmBuild: AP.wasm,
-          clientVersion: AP.client
+          url: Qe,
+          wasmBuild: le.wasm,
+          clientVersion: le.client
         },
-        error: lP
+        error: Ye
       })
     }
-    const sA = "staleBuild";
+    const al = "staleBuild";
 
-    function SA(PP, JP, RP) {
-      const AP = {
-          failedSite: PP.site,
-          url: PP.url,
-          from: PP.from,
-          sameBuild: String(PP.from === JP),
-          reloadMs: String(Math.max(0, Date.now() - PP.at)),
-          wasmBuild: RP.wasm,
-          clientVersion: RP.client
+    function Rl(ee, Qe, je) {
+      const le = {
+          failedSite: ee.site,
+          url: ee.url,
+          from: ee.from,
+          sameBuild: String(ee.from === Qe),
+          reloadMs: String(Math.max(0, Date.now() - ee.at)),
+          wasmBuild: je.wasm,
+          clientVersion: je.client
         },
-        fP = `reloaded into a newer build after ${PP.site} failed to load: ${PP.error}`;
-      return cJ({
+        Me = `reloaded into a newer build after ${ee.site} failed to load: ${ee.error}`;
+      return WQ({
         kind: "staleBuild",
         code: "CORE-staleBuild",
-        site: sA,
+        site: al,
         fatal: !1,
-        message: fP,
-        details: AP
+        message: Me,
+        details: le
       })
     }
   },
-  39779: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      g: () => fP,
-      h: () => SP,
-      j: () => lP
+  39727: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ne,
+      c: () => Me,
+      d: () => Re,
+      f: () => Ye
     });
-    var AP = RP(6854);
-    const fP = 3e4,
-      sP = 900;
+    var le = je(6839);
+    const Me = 3e4,
+      ae = 900;
 
-    function SP(PP, JP) {
-      const RP = null === PP ? 0 : JP - PP;
-      return RP <= sP ? RP : 0
+    function Re(ee, Qe) {
+      const je = null === ee ? 0 : Qe - ee;
+      return je <= ae ? je : 0
     }
-    class GP {
-      constructor(PP) {
-        this.xg = PP, this.waitedMs = 0, this.lastMs = null
+    class ne {
+      constructor(ee) {
+        this.cK = ee, this.waitedMs = 0, this.lastMs = null
       }
-      frame(PP, JP) {
-        return !!JP || (this.waitedMs += SP(this.lastMs, PP), this.lastMs = PP, !(this.waitedMs < fP) && (this.xg(), !0))
+      frame(ee, Qe) {
+        return !!Qe || (this.waitedMs += Re(this.lastMs, ee), this.lastMs = ee, !(this.waitedMs < Me) && (this.cK(), !0))
       }
     }
 
-    function lP(PP, JP) {
-      return 0 === (PP & AP.X.ChunkRequested) ? "no_chunk_request" : 0 === (PP & AP.X.ChunkStored) ? "chunk_not_stored" : 0 === (PP & AP.X.MeshLanded) ? "not_meshed" : null === JP ? "no_frame_drawn" : 0 === JP.terrainParts ? "no_terrain_parts" : JP.terrainCompiling > 0 ? "terrain_compiling" : JP.terrainOpaque + JP.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
+    function Ye(ee, Qe) {
+      return 0 === (ee & le.S.ChunkRequested) ? "no_chunk_request" : 0 === (ee & le.S.ChunkStored) ? "chunk_not_stored" : 0 === (ee & le.S.MeshLanded) ? "not_meshed" : null === Qe ? "no_frame_drawn" : 0 === Qe.terrainParts ? "no_terrain_parts" : Qe.terrainCompiling > 0 ? "terrain_compiling" : Qe.terrainOpaque + Qe.terrainTransparent === 0 ? "terrain_not_drawn" : "view_incomplete"
     }
   },
-  39777: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => lP,
-      h: () => SP,
-      i: () => IP
+  39725: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Ye,
+      h: () => Re,
+      i: () => oe
     });
-    var AP = RP(886),
-      fP = RP(39779);
-    const sP = ["view", "startup", "skipped"];
+    var le = je(856),
+      Me = je(39727);
+    const ae = ["view", "startup", "skipped"];
 
-    function SP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PP;
-      return 0 === PP.clientWidth || 0 === PP.clientHeight || 0 === JP.width || 0 === JP.height
+    function Re(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee;
+      return 0 === ee.clientWidth || 0 === ee.clientHeight || 0 === Qe.width || 0 === Qe.height
     }
 
-    function GP(PP) {
-      if (null === PP) return "none";
-      const [JP, RP, AP, fP] = PP, sP = [
-        ["link", JP],
-        ["terrain", RP],
-        ["held", AP],
-        ["other", fP]
+    function ne(ee) {
+      if (null === ee) return "none";
+      const [Qe, je, le, Me] = ee, ae = [
+        ["link", Qe],
+        ["terrain", je],
+        ["held", le],
+        ["other", Me]
       ];
-      let SP = "none",
-        GP = 0;
-      for (const [lP, wP] of sP) wP > GP && (SP = lP, GP = wP);
-      return SP
+      let Re = "none",
+        ne = 0;
+      for (const [Ye, re] of ae) re > ne && (Re = Ye, ne = re);
+      return Re
     }
-    class lP {
-      constructor(PP) {
-        this.gap = PP, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
+    class Ye {
+      constructor(ee) {
+        this.gap = ee, this.chunkAtMs = null, this.lastFrameMs = null, this.drawnMs = 0, this.frames = 0, this.visibleFromMs = null, this.undrawn = {
           view: 0,
           startup: 0,
           skipped: 0
@@ -2336,156 +2336,156 @@ export const modules = {
       get open() {
         return null !== this.chunkAtMs && !this.over
       }
-      playerChunk(PP, JP) {
-        null !== this.chunkAtMs || this.over || (this.chunkAtMs = PP, JP || this.pageShown(PP))
+      playerChunk(ee, Qe) {
+        null !== this.chunkAtMs || this.over || (this.chunkAtMs = ee, Qe || this.pageShown(ee))
       }
-      pageShown(PP) {
-        this.open && null === this.visibleFromMs && (this.visibleFromMs = PP, this.gap.restart(PP))
+      pageShown(ee) {
+        this.open && null === this.visibleFromMs && (this.visibleFromMs = ee, this.gap.restart(ee))
       }
-      animationFrame(PP, JP, RP) {
-        !this.open || null === this.visibleFromMs || PP <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === JP ? this.gap.paced() : "skipped" === JP ? this.undrawn.skipped++ : "none" === JP && this.undrawn[RP ? "startup" : "view"]++)
+      animationFrame(ee, Qe, je) {
+        !this.open || null === this.visibleFromMs || ee <= this.visibleFromMs || (this.gap.animationFrame(), "paced" === Qe ? this.gap.paced() : "skipped" === Qe ? this.undrawn.skipped++ : "none" === Qe && this.undrawn[je ? "startup" : "view"]++)
       }
-      frame(PP) {
-        this.open && (this.drawnMs += (0, fP.h)(this.lastFrameMs, PP), this.lastFrameMs = PP, this.frames++)
+      frame(ee) {
+        this.open && (this.drawnMs += (0, Me.d)(this.lastFrameMs, ee), this.lastFrameMs = ee, this.frames++)
       }
       shown() {
         this.over = !0, this.gap.stop()
       }
-      end(PP, JP) {
+      end(ee, Qe) {
         if (null === this.chunkAtMs || this.over) return null;
         this.over = !0;
-        const RP = null === this.visibleFromMs ? null : this.gap.words(!1, JP);
+        const je = null === this.visibleFromMs ? null : this.gap.words(!1, Qe);
         return this.gap.stop(), {
-          end: PP,
-          waitedMs: Math.max(JP - this.chunkAtMs, 0),
-          visibleMs: null === this.visibleFromMs ? 0 : Math.max(JP - this.visibleFromMs, 0),
+          end: ee,
+          waitedMs: Math.max(Qe - this.chunkAtMs, 0),
+          visibleMs: null === this.visibleFromMs ? 0 : Math.max(Qe - this.visibleFromMs, 0),
           drawnMs: this.drawnMs,
           frames: this.frames,
           undrawn: {
             ...this.undrawn
           },
-          page: RP
+          page: je
         }
       }
     }
 
-    function wP(PP) {
-      return PP < 5e3 ? "brief" : PP < 15e3 ? "short" : PP < 6e4 ? "long" : "very_long"
+    function re(ee) {
+      return ee < 5e3 ? "brief" : ee < 15e3 ? "short" : ee < 6e4 ? "long" : "very_long"
     }
 
-    function IP(PP, JP) {
-      var RP, fP;
-      const SP = [...null === PP.page ? [] : PP.page.split(" "), ...sP.filter((JP => PP.undrawn[JP] > 0)).map((PP => `undrawn:${PP}`)), ...JP.canvasEmpty ? ["canvas:empty"] : []],
-        lP = [
-          ["", `first view unshown, ${JP.cause}, ended ${PP.end}`],
-          [", ", 0 === PP.visibleMs ? "visible none" : `visible ${wP(PP.visibleMs)}`],
-          [", ", 0 === PP.frames ? "no frames" : `drew ${wP(PP.drawnMs)}`], ...SP.map(((PP, JP) => [0 === JP ? ", " : " ", PP])), [", ", `waited ${wP(PP.waitedMs)}`],
-          [", ", JP.bound ? "bound" : "unbound"], ...JP.preload ? [
+    function oe(ee, Qe) {
+      var je, Me;
+      const Re = [...null === ee.page ? [] : ee.page.split(" "), ...ae.filter((Qe => ee.undrawn[Qe] > 0)).map((ee => `undrawn:${ee}`)), ...Qe.canvasEmpty ? ["canvas:empty"] : []],
+        Ye = [
+          ["", `first view unshown, ${Qe.cause}, ended ${ee.end}`],
+          [", ", 0 === ee.visibleMs ? "visible none" : `visible ${re(ee.visibleMs)}`],
+          [", ", 0 === ee.frames ? "no frames" : `drew ${re(ee.drawnMs)}`], ...Re.map(((ee, Qe) => [0 === Qe ? ", " : " ", ee])), [", ", `waited ${re(ee.waitedMs)}`],
+          [", ", Qe.bound ? "bound" : "unbound"], ...Qe.preload ? [
             [", ", "preload"]
           ] : [],
-          [", ", JP.startupLoaded ? "startup in" : "startup out"],
-          [", ", JP.renderPending > 0 ? "render pending" : "render resolved"],
-          [", ", `lacked ${GP(JP.wait)}${(null!==(RP=null===(fP=JP.wait)||void 0===fP?void 0:fP[4])&&void 0!==RP?RP:0)>0?" gapped":""}`]
+          [", ", Qe.startupLoaded ? "startup in" : "startup out"],
+          [", ", Qe.renderPending > 0 ? "render pending" : "render resolved"],
+          [", ", `lacked ${ne(Qe.wait)}${(null!==(je=null===(Me=Qe.wait)||void 0===Me?void 0:Me[4])&&void 0!==je?je:0)>0?" gapped":""}`]
         ];
-      let IP = "";
-      for (const [sP, GP] of lP) {
-        const PP = IP + sP + GP;
-        if (PP.length > AP.bb) break;
-        IP = PP
+      let oe = "";
+      for (const [ae, ne] of Ye) {
+        const ee = oe + ae + ne;
+        if (ee.length > le.V) break;
+        oe = ee
       }
-      return IP
+      return oe
     }
   },
-  39781: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => AP,
-      f: () => xP,
-      h: () => zP,
-      i: () => pP,
-      j: () => jP,
-      m: () => vP,
-      q: () => IP,
-      t: () => gP,
-      x: () => yP
+  39735: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => le,
+      h: () => Pe,
+      k: () => fe,
+      l: () => Ne,
+      p: () => ie,
+      r: () => Ae,
+      v: () => oe,
+      w: () => Ke,
+      z: () => we
     });
-    class AP extends Error {
-      constructor(PP) {
-        super(`the join's code did not load: ${PP instanceof Error?PP.message:String(PP)}`, {
-          cause: PP
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === PP || void 0 === PP ? void 0 : PP.request
+    class le extends Error {
+      constructor(ee) {
+        super(`the join's code did not load: ${ee instanceof Error?ee.message:String(ee)}`, {
+          cause: ee
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ee || void 0 === ee ? void 0 : ee.request
       }
     }
-    let fP = null,
-      sP = null,
-      SP = null;
-    const GP = [];
-    let lP = null;
+    let Me = null,
+      ae = null,
+      Re = null;
+    const ne = [];
+    let Ye = null;
 
-    function wP(PP, JP) {
+    function re(ee, Qe) {
       try {
-        PP(JP)
-      } catch (RP) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", RP)
+        ee(Qe)
+      } catch (je) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", je)
       }
     }
 
-    function IP() {
-      return lP
+    function oe() {
+      return Ye
     }
 
-    function gP(PP) {
-      GP.push(PP), null !== lP && wP(PP, lP)
+    function Ke(ee) {
+      ne.push(ee), null !== Ye && re(ee, Ye)
     }
 
-    function jP(PP) {
-      return fP ??= Promise.all([RP.e(94), RP.e(127), RP.e(97), RP.e(181), RP.e(101), RP.e(246), RP.e(286), RP.e(125), RP.e(274), RP.e(105), RP.e(146), RP.e(342), RP.e(270), RP.e(343), RP.e(104), RP.e(245), RP.e(55), RP.e(188), RP.e(118), RP.e(231), RP.e(147), RP.e(344), RP.e(78)]).then((() => RP(46398))).then((JP => {
-        JP.loadAudio(PP), lP = JP;
-        for (const PP of GP) wP(PP, JP);
-        return JP
-      })).catch((PP => {
-        throw fP = null, PP
-      })), fP
+    function ie(ee) {
+      return Me ??= Promise.all([je.e(94), je.e(127), je.e(97), je.e(181), je.e(101), je.e(246), je.e(286), je.e(125), je.e(274), je.e(105), je.e(146), je.e(342), je.e(270), je.e(343), je.e(104), je.e(245), je.e(55), je.e(188), je.e(118), je.e(231), je.e(147), je.e(344), je.e(78)]).then((() => je(46298))).then((Qe => {
+        Qe.loadAudio(ee), Ye = Qe;
+        for (const ee of ne) re(ee, Qe);
+        return Qe
+      })).catch((ee => {
+        throw Me = null, ee
+      })), Me
     }
-    async function vP(PP, JP) {
+    async function Ae(ee, Qe) {
       try {
-        const RP = await jP(PP);
-        await RP.loadClientGame(JP)
-      } catch (RP) {
-        throw new AP(RP)
+        const je = await ie(ee);
+        await je.loadClientGame(Qe)
+      } catch (je) {
+        throw new le(je)
       }
     }
 
-    function yP(PP, JP) {
-      sP = {
-        running: PP,
-        shell: JP
+    function we(ee, Qe) {
+      ae = {
+        running: ee,
+        shell: Qe
       }
     }
 
-    function zP() {
-      return SP
+    function fe() {
+      return Re
     }
-    async function pP(PP) {
-      const JP = sP;
-      if ((null === JP || void 0 === JP ? void 0 : JP.running) !== PP) throw new Error("the core's session has ended");
-      const RP = await jP(JP.shell.audio).catch((PP => {
-        throw new AP(PP)
+    async function Ne(ee) {
+      const Qe = ae;
+      if ((null === Qe || void 0 === Qe ? void 0 : Qe.running) !== ee) throw new Error("the core's session has ended");
+      const je = await ie(Qe.shell.audio).catch((ee => {
+        throw new le(ee)
       }));
-      if (null !== SP) return SP;
-      if (sP !== JP || PP.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (SP = RP.startGameHost(PP, JP.shell), null === SP) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return SP
+      if (null !== Re) return Re;
+      if (ae !== Qe || ee.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (Re = je.startGameHost(ee, Qe.shell), null === Re) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return Re
     }
 
-    function xP() {
-      null !== SP && (null !== lP ? lP.endGameHost(SP) : SP.closeGame()), SP = null, sP = null
+    function Pe() {
+      null !== Re && (null !== Ye ? Ye.endGameHost(Re) : Re.closeGame()), Re = null, ae = null
     }
   },
-  39668: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => AP
+  39593: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => le
     });
-    const AP = {
+    const le = {
       extensions: ["ANGLE_instanced_arrays", "OES_vertex_array_object", "OES_element_index_uint", "OES_standard_derivatives"],
       limits: {
         MAX_VERTEX_ATTRIBS: 16,
@@ -2498,188 +2498,188 @@ export const modules = {
       vertexHighFloatBits: 23
     }
   },
-  39790: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => wP,
-      e: () => sP,
-      f: () => SP,
-      j: () => fP,
-      m: () => vP,
-      o: () => IP,
-      q: () => lP,
-      s: () => jP,
-      u: () => gP,
-      v: () => GP
+  39742: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => re,
+      e: () => ae,
+      f: () => Re,
+      j: () => Me,
+      l: () => Ae,
+      p: () => oe,
+      s: () => Ye,
+      w: () => ie,
+      y: () => Ke,
+      z: () => ne
     });
-    var AP = RP(2265);
-    const fP = new Uint8Array([12]),
-      sP = 2e3,
-      SP = 257;
+    var le = je(2218);
+    const Me = new Uint8Array([12]),
+      ae = 2e3,
+      Re = 257;
 
-    function GP(PP) {
-      const JP = new Uint8Array(4);
-      return new DataView(JP.buffer).setUint32(0, PP, !0), JP
+    function ne(ee) {
+      const Qe = new Uint8Array(4);
+      return new DataView(Qe.buffer).setUint32(0, ee, !0), Qe
     }
-    class lP extends Error {
+    class Ye extends Error {
       constructor() {
         super("the game was left while it reconnected"), this.name = "AbortError"
       }
     }
-    class wP extends Error {
-      constructor(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          fP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        super(PP), this.stage = JP, this.code = RP, this.serverText = AP, this.socketOpened = fP, this.name = "JoinError"
+    class re extends Error {
+      constructor(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          Me = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        super(ee), this.stage = Qe, this.code = je, this.serverText = le, this.socketOpened = Me, this.name = "JoinError"
       }
     }
-    class IP extends Error {
-      constructor(PP) {
-        super(PP), this.final = !0, this.name = "ResumeRefusedError"
+    class oe extends Error {
+      constructor(ee) {
+        super(ee), this.final = !0, this.name = "ResumeRefusedError"
       }
     }
-    class gP extends Error {
-      constructor(PP) {
-        super((0, AP.d)(PP), {
-          cause: PP
+    class Ke extends Error {
+      constructor(ee) {
+        super((0, le.h)(ee), {
+          cause: ee
         }), this.name = "TrafficCheckError"
       }
     }
-    class jP extends Error {
-      constructor(PP, JP, RP) {
-        let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        super(PP, {
-          cause: RP
-        }), this.networkLost = JP, this.httpStatus = AP, this.name = "SeatRequestError"
+    class ie extends Error {
+      constructor(ee, Qe, je) {
+        let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        super(ee, {
+          cause: je
+        }), this.networkLost = Qe, this.httpStatus = le, this.name = "SeatRequestError"
       }
     }
-    class vP extends Error {
-      constructor(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(PP), this.code = JP, this.serverText = RP, this.name = "MatchmakeError"
+    class Ae extends Error {
+      constructor(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(ee), this.code = Qe, this.serverText = je, this.name = "MatchmakeError"
       }
     }
   },
-  39796: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => vP,
-      f: () => jP,
-      g: () => yP
+  39747: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Ae,
+      i: () => ie,
+      l: () => we
     });
-    var AP = RP(4409),
-      fP = RP(3114),
-      sP = RP(39800),
-      SP = RP(8550),
-      GP = RP(39802),
-      lP = RP(39790),
-      wP = RP(39807);
-    const IP = "seat reservation expired.",
-      gP = "early_leave";
+    var le = je(4386),
+      Me = je(3067),
+      ae = je(39749),
+      Re = je(8515),
+      ne = je(39754),
+      Ye = je(39742),
+      re = je(39759);
+    const oe = "seat reservation expired.",
+      Ke = "early_leave";
 
-    function jP(PP) {
-      if (PP instanceof SP.e) return "expected";
-      if (PP instanceof lP.s) return PP.networkLost ? "expected" : "unrecognised";
-      if (PP instanceof lP.d) {
-        if ("closed" === PP.stage && (0 === PP.code || (0, fP.f)(PP.code))) return "expected";
-        if ("roomError" === PP.stage && (PP.serverText === IP || PP.serverText === gP)) return "expected"
+    function ie(ee) {
+      if (ee instanceof Re.h) return "expected";
+      if (ee instanceof Ye.w) return ee.networkLost ? "expected" : "unrecognised";
+      if (ee instanceof Ye.d) {
+        if ("closed" === ee.stage && (0 === ee.code || (0, Me.f)(ee.code))) return "expected";
+        if ("roomError" === ee.stage && (ee.serverText === oe || ee.serverText === Ke)) return "expected"
       }
-      return PP instanceof lP.d || PP instanceof lP.m ? null === (0, GP.f)(PP.code).name ? "unrecognised" : "known" : (0, AP.h)(PP) ? "expected" : PP instanceof lP.u || PP instanceof wP.d ? "known" : "unrecognised"
+      return ee instanceof Ye.d || ee instanceof Ye.l ? null === (0, ne.f)(ee.code).name ? "unrecognised" : "known" : (0, le.e)(ee) ? "expected" : ee instanceof Ye.y || ee instanceof re.c ? "known" : "unrecognised"
     }
 
-    function vP(PP) {
-      return PP instanceof SP.e ? "timedOut" : "expected" !== jP(PP) || (0, AP.h)(PP) || PP instanceof lP.d && 1001 === PP.code ? void 0 : "failed"
+    function Ae(ee) {
+      return ee instanceof Re.h ? "timedOut" : "expected" !== ie(ee) || (0, le.e)(ee) || ee instanceof Ye.d && 1001 === ee.code ? void 0 : "failed"
     }
 
-    function yP(PP) {
-      return PP instanceof lP.d && "attach" !== PP.stage ? (0, sP.d)(PP, "closed" !== PP.stage || PP.socketOpened ? "socket" : "socket_unopened") : PP instanceof lP.s ? {
+    function we(ee) {
+      return ee instanceof Ye.d && "attach" !== ee.stage ? (0, ae.c)(ee, "closed" !== ee.stage || ee.socketOpened ? "socket" : "socket_unopened") : ee instanceof Ye.w ? {
         at: "seat_lost",
-        code: PP.httpStatus
-      } : PP instanceof lP.m || PP instanceof SP.e ? (0, sP.d)(PP, PP instanceof SP.e ? PP.leg : "seat") : void 0
+        code: ee.httpStatus
+      } : ee instanceof Ye.l || ee instanceof Re.h ? (0, ae.c)(ee, ee instanceof Re.h ? ee.leg : "seat") : void 0
     }
   },
-  39811: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => IP,
-      d: () => jP,
-      e: () => gP
+  39762: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => oe,
+      g: () => ie,
+      k: () => Ke
     });
-    var AP = RP(36);
-    const fP = "wasmJoinWarm",
-      sP = 8,
-      SP = 64;
+    var le = je(42);
+    const Me = "wasmJoinWarm",
+      ae = 8,
+      Re = 64;
 
-    function GP(PP) {
-      return "number" === typeof PP && Number.isInteger(PP) && PP >= 0 && PP <= 4294967295
+    function ne(ee) {
+      return "number" === typeof ee && Number.isInteger(ee) && ee >= 0 && ee <= 4294967295
     }
 
-    function lP(PP) {
-      if ("object" !== typeof PP || null === PP) return !1;
+    function Ye(ee) {
+      if ("object" !== typeof ee || null === ee) return !1;
       const {
-        game: JP,
-        codes: RP
-      } = PP;
-      return "string" === typeof JP && "" !== JP && Array.isArray(RP) && RP.every(GP)
+        game: Qe,
+        codes: je
+      } = ee;
+      return "string" === typeof Qe && "" !== Qe && Array.isArray(je) && je.every(ne)
     }
 
-    function wP(PP) {
-      const JP = PP.getItem(fP);
-      return Array.isArray(JP) ? JP.filter(lP).slice(0, sP) : []
+    function re(ee) {
+      const Qe = ee.getItem(Me);
+      return Array.isArray(Qe) ? Qe.filter(Ye).slice(0, ae) : []
     }
 
-    function IP(PP) {
-      var JP;
-      const RP = wP(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AP.h),
-        fP = null === PP ? RP[0] : RP.find((JP => JP.game === PP));
-      return Uint32Array.from(null !== (JP = null === fP || void 0 === fP ? void 0 : fP.codes.slice(0, SP)) && void 0 !== JP ? JP : [])
+    function oe(ee) {
+      var Qe;
+      const je = re(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : le.i),
+        Me = null === ee ? je[0] : je.find((Qe => Qe.game === ee));
+      return Uint32Array.from(null !== (Qe = null === Me || void 0 === Me ? void 0 : Me.codes.slice(0, Re)) && void 0 !== Qe ? Qe : [])
     }
 
-    function gP() {
-      var PP, JP;
-      return null !== (PP = null === (JP = wP(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AP.h)[0]) || void 0 === JP ? void 0 : JP.game) && void 0 !== PP ? PP : null
+    function Ke() {
+      var ee, Qe;
+      return null !== (ee = null === (Qe = re(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : le.i)[0]) || void 0 === Qe ? void 0 : Qe.game) && void 0 !== ee ? ee : null
     }
 
-    function jP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : AP.h;
-      const lP = Array.from(JP).filter(GP).slice(0, SP);
-      if ("" === PP || 0 === lP.length) return;
-      const IP = wP(RP).filter((JP => JP.game !== PP));
-      RP.setItem(fP, [{
-        game: PP,
-        codes: lP
-      }, ...IP].slice(0, sP))
+    function ie(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : le.i;
+      const Ye = Array.from(Qe).filter(ne).slice(0, Re);
+      if ("" === ee || 0 === Ye.length) return;
+      const oe = re(je).filter((Qe => Qe.game !== ee));
+      je.setItem(Me, [{
+        game: ee,
+        codes: Ye
+      }, ...oe].slice(0, ae))
     }
   },
-  39820: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => lP,
-      g: () => wP,
-      k: () => vP,
-      m: () => gP
+  39777: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Ye,
+      h: () => re,
+      j: () => Ae,
+      l: () => Ke
     });
-    var AP = RP(3042),
-      fP = RP(6846),
-      sP = RP(39822),
-      SP = RP(39826),
-      GP = RP(39415);
-    const lP = 395,
-      wP = 2147483648,
-      IP = new Uint8Array(0);
-    class gP extends Error {
+    var le = je(3003),
+      Me = je(6834),
+      ae = je(39786),
+      Re = je(39791),
+      ne = je(39333);
+    const Ye = 395,
+      re = 2147483648,
+      oe = new Uint8Array(0);
+    class Ke extends Error {
       constructor() {
         super(...arguments), this.name = "ModelRingError"
       }
     }
-    class jP extends Error {
+    class ie extends Error {
       constructor() {
         super(...arguments), this.name = "ModelPackRefusedError"
       }
     }
-    class vP {
-      constructor(PP, JP, RP) {
-        var AP, fP, SP, GP;
-        let lP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        this.files = PP, this.build = JP, this.onFailure = RP, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.jg = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1, this.fetchFile = null !== (AP = lP.fetchFile) && void 0 !== AP ? AP : PP => (0, sP.i)(PP), this.onWritten = null !== (fP = lP.onWritten) && void 0 !== fP ? fP : null, this.onTaken = null !== (SP = lP.onTaken) && void 0 !== SP ? SP : null, this.onPackFileFailed = null !== (GP = lP.onPackFileFailed) && void 0 !== GP ? GP : null, this.startupLeft = new Set(PP.startup);
-        for (const sP of PP.startup) this.request(sP)
+    class Ae {
+      constructor(ee, Qe, je) {
+        var le, Me, Re, ne;
+        let Ye = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        this.files = ee, this.build = Qe, this.onFailure = je, this.ready = [], this.pending = new Map, this.written = new Map, this.drawn = new Map, this.undrawn = new Set, this.fK = new Map, this.keptTotal = 0, this.refusedPack = new Map, this.startupLeft = void 0, this.fetchFile = void 0, this.onWritten = void 0, this.onTaken = void 0, this.onPackFileFailed = void 0, this.refreshes = 0, this.nextSeq = 1, this.fetchFile = null !== (le = Ye.fetchFile) && void 0 !== le ? le : ee => (0, ae.h)(ee), this.onWritten = null !== (Me = Ye.onWritten) && void 0 !== Me ? Me : null, this.onTaken = null !== (Re = Ye.onTaken) && void 0 !== Re ? Re : null, this.onPackFileFailed = null !== (ne = Ye.onPackFileFailed) && void 0 !== ne ? ne : null, this.startupLeft = new Set(ee.startup);
+        for (const ae of ee.startup) this.request(ae)
       }
       get startupDone() {
         return 0 === this.startupLeft.size
@@ -2699,717 +2699,717 @@ export const modules = {
       get keptBytes() {
         return this.keptTotal
       }
-      drawnUrl(PP) {
-        return this.drawn.get(PP)
+      drawnUrl(ee) {
+        return this.drawn.get(ee)
       }
-      request(PP) {
-        const JP = this.pending.get(PP);
-        if (!0 === (null === JP || void 0 === JP ? void 0 : JP.ask)) return;
-        const RP = this.Yg(PP, !0);
-        RP.recheck = void 0 !== JP;
-        const AP = this.drawn.get(PP);
-        if (void 0 !== AP) return RP.held = !0, RP.recheck = !0, void this.fetch(PP, RP, AP);
-        this.fetchWanted(PP, RP)
+      request(ee) {
+        const Qe = this.pending.get(ee);
+        if (!0 === (null === Qe || void 0 === Qe ? void 0 : Qe.ask)) return;
+        const je = this.zK(ee, !0);
+        je.recheck = void 0 !== Qe;
+        const le = this.drawn.get(ee);
+        if (void 0 !== le) return je.held = !0, je.recheck = !0, void this.fetch(ee, je, le);
+        this.fetchWanted(ee, je)
       }
       async refresh() {
-        const PP = ++this.refreshes,
-          JP = new Set;
-        for (const SP of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
-          for (const PP of SP) 0 === (PP & sP.f) && JP.add(PP);
-        const RP = [...JP];
-        let AP;
+        const ee = ++this.refreshes,
+          Qe = new Set;
+        for (const Re of [this.drawn.keys(), this.written.keys(), this.pending.keys(), this.undrawn.values()])
+          for (const ee of Re) 0 === (ee & ae.g) && Qe.add(ee);
+        const je = [...Qe];
+        let le;
         try {
-          AP = await Promise.all(RP.map((PP => this.wanted(PP))))
+          le = await Promise.all(je.map((ee => this.wanted(ee))))
         } catch {
           return null
         }
-        if (PP !== this.refreshes) return null;
-        const fP = {
+        if (ee !== this.refreshes) return null;
+        const Me = {
           resent: 0,
           refetched: 0,
-          delivered: RP.filter((PP => this.drawn.has(PP))).length
+          delivered: je.filter((ee => this.drawn.has(ee))).length
         };
-        return RP.forEach(((PP, JP) => {
+        return je.forEach(((ee, Qe) => {
           const {
-            url: RP,
-            inPlaceOf: sP
-          } = AP[JP], SP = this.pending.get(PP);
-          if (void 0 !== SP) {
-            if (SP.held || void 0 === SP.url) return void(SP.recheck = !0);
-            if (SP.url === RP) return;
-            fP.refetched++;
-            const JP = this.Yg(PP, SP.ask);
-            return JP.recheck = SP.recheck, void this.fetch(PP, JP, RP, sP)
+            url: je,
+            inPlaceOf: ae
+          } = le[Qe], Re = this.pending.get(ee);
+          if (void 0 !== Re) {
+            if (Re.held || void 0 === Re.url) return void(Re.recheck = !0);
+            if (Re.url === je) return;
+            Me.refetched++;
+            const Qe = this.zK(ee, Re.ask);
+            return Qe.recheck = Re.recheck, void this.fetch(ee, Qe, je, ae)
           }
-          const GP = this.written.get(PP);
-          void 0 === GP ? this.drawn.get(PP) !== (null !== RP && void 0 !== RP ? RP : void 0) && (fP.resent++, this.fetch(PP, this.Yg(PP, !1), RP, sP)) : GP.url !== (null !== RP && void 0 !== RP ? RP : "") && (GP.attempt.recheck = !0)
-        })), fP
+          const ne = this.written.get(ee);
+          void 0 === ne ? this.drawn.get(ee) !== (null !== je && void 0 !== je ? je : void 0) && (Me.resent++, this.fetch(ee, this.zK(ee, !1), je, ae)) : ne.url !== (null !== je && void 0 !== je ? je : "") && (ne.attempt.recheck = !0)
+        })), Me
       }
-      taken(PP, JP) {
-        const RP = new Set,
-          AP = new Set;
-        for (const fP of Array.from(JP)) 0 === (fP & wP) ? RP.add(fP) : AP.add((fP & ~wP) >>> 0);
-        for (const [fP, sP] of this.written) sP.seq > PP || (this.written.delete(fP), RP.has(sP.seq) ? this.refusedFile(fP, sP) : this.takenFile(fP, sP, !sP.empty && !AP.has(sP.seq)))
+      taken(ee, Qe) {
+        const je = new Set,
+          le = new Set;
+        for (const Me of Array.from(Qe)) 0 === (Me & re) ? je.add(Me) : le.add((Me & ~re) >>> 0);
+        for (const [Me, ae] of this.written) ae.seq > ee || (this.written.delete(Me), je.has(ae.seq) ? this.refusedFile(Me, ae) : this.takenFile(Me, ae, !ae.empty && !le.has(ae.seq)))
       }
-      takenFile(PP, JP, RP) {
+      takenFile(ee, Qe, je) {
         const {
-          attempt: AP
-        } = JP;
-        if (RP) {
-          var fP;
-          this.drawn.set(PP, JP.url), this.undrawn.delete(PP), void 0 !== AP.inPlaceOf ? this.refusedPack.set(PP, AP.inPlaceOf) : AP.held || this.refusedPack.delete(PP), null === (fP = this.onTaken) || void 0 === fP || fP.call(this, PP, !0);
-          const RP = this.pending.get(PP);
-          if (!0 === (null === RP || void 0 === RP ? void 0 : RP.held) && RP.url !== JP.url) {
-            const RP = this.Yg(PP, !0);
-            RP.held = !0, RP.recheck = !0, this.fetch(PP, RP, JP.url)
+          attempt: le
+        } = Qe;
+        if (je) {
+          var Me;
+          this.drawn.set(ee, Qe.url), this.undrawn.delete(ee), void 0 !== le.inPlaceOf ? this.refusedPack.set(ee, le.inPlaceOf) : le.held || this.refusedPack.delete(ee), null === (Me = this.onTaken) || void 0 === Me || Me.call(this, ee, !0);
+          const je = this.pending.get(ee);
+          if (!0 === (null === je || void 0 === je ? void 0 : je.held) && je.url !== Qe.url) {
+            const je = this.zK(ee, !0);
+            je.held = !0, je.recheck = !0, this.fetch(ee, je, Qe.url)
           }
         } else {
-          var sP;
-          this.drawn.has(PP) || this.undrawn.add(PP), null === (sP = this.onTaken) || void 0 === sP || sP.call(this, PP, !1)
+          var ae;
+          this.drawn.has(ee) || this.undrawn.add(ee), null === (ae = this.onTaken) || void 0 === ae || ae.call(this, ee, !1)
         }
-        AP.recheck && this.resendIfChanged(PP)
+        le.recheck && this.resendIfChanged(ee)
       }
-      refusedFile(PP, JP) {
-        var RP, AP;
-        if (null === (RP = this.onTaken) || void 0 === RP || RP.call(this, PP, !1), this.refusedPack.set(PP, JP.url), this.pending.has(PP)) return void(null === (AP = this.onPackFileFailed) || void 0 === AP || AP.call(this, PP, yP(JP.url)));
-        const fP = this.Yg(PP, JP.attempt.ask);
-        fP.recheck = JP.attempt.recheck, this.afterRefusal(PP, fP, JP.url)
+      refusedFile(ee, Qe) {
+        var je, le;
+        if (null === (je = this.onTaken) || void 0 === je || je.call(this, ee, !1), this.refusedPack.set(ee, Qe.url), this.pending.has(ee)) return void(null === (le = this.onPackFileFailed) || void 0 === le || le.call(this, ee, we(Qe.url)));
+        const Me = this.zK(ee, Qe.attempt.ask);
+        Me.recheck = Qe.attempt.recheck, this.afterRefusal(ee, Me, Qe.url)
       }
-      async afterRefusal(PP, JP, RP) {
-        var AP;
-        let fP;
+      async afterRefusal(ee, Qe, je) {
+        var le;
+        let Me;
         try {
-          fP = await this.wanted(PP)
-        } catch (sP) {
-          return void(this.pending.get(PP) === JP && this.giveUp(PP, JP, RP, sP))
+          Me = await this.wanted(ee)
+        } catch (ae) {
+          return void(this.pending.get(ee) === Qe && this.giveUp(ee, Qe, je, ae))
         }
-        this.pending.get(PP) === JP && (fP.inPlaceOf !== RP ? JP.ask || (null !== (AP = fP.url) && void 0 !== AP ? AP : void 0) !== this.drawn.get(PP) ? this.fetch(PP, JP, fP.url, fP.inPlaceOf) : this.pending.delete(PP) : this.fallBack(PP, JP, RP, yP(RP)))
+        this.pending.get(ee) === Qe && (Me.inPlaceOf !== je ? Qe.ask || (null !== (le = Me.url) && void 0 !== le ? le : void 0) !== this.drawn.get(ee) ? this.fetch(ee, Qe, Me.url, Me.inPlaceOf) : this.pending.delete(ee) : this.fallBack(ee, Qe, je, we(je)))
       }
-      Yg(PP, JP) {
-        const RP = {
+      zK(ee, Qe) {
+        const je = {
           url: void 0,
-          ask: JP,
+          ask: Qe,
           held: !1,
           recheck: !1,
           inPlaceOf: void 0
         };
-        this.pending.set(PP, RP);
-        for (let AP = this.ready.length - 1; AP >= 0; AP--) this.ready[AP].file === PP && this.ready.splice(AP, 1);
-        return RP
+        this.pending.set(ee, je);
+        for (let le = this.ready.length - 1; le >= 0; le--) this.ready[le].file === ee && this.ready.splice(le, 1);
+        return je
       }
-      async wanted(PP) {
-        const JP = await this.files.url(PP);
-        return null !== JP && this.refusedPack.get(PP) === JP ? {
-          url: await this.files.shippedUrl(PP),
-          inPlaceOf: JP
+      async wanted(ee) {
+        const Qe = await this.files.url(ee);
+        return null !== Qe && this.refusedPack.get(ee) === Qe ? {
+          url: await this.files.shippedUrl(ee),
+          inPlaceOf: Qe
         } : {
-          url: JP,
+          url: Qe,
           inPlaceOf: void 0
         }
       }
-      fetchWanted(PP, JP) {
-        const RP = this.files.url(PP);
-        RP instanceof Promise ? RP.then((RP => {
-          this.fetchFound(PP, JP, RP)
-        }), (RP => {
-          this.pending.get(PP) === JP && this.giveUp(PP, JP, "", RP)
-        })) : this.fetchFound(PP, JP, RP)
+      fetchWanted(ee, Qe) {
+        const je = this.files.url(ee);
+        je instanceof Promise ? je.then((je => {
+          this.fetchFound(ee, Qe, je)
+        }), (je => {
+          this.pending.get(ee) === Qe && this.giveUp(ee, Qe, "", je)
+        })) : this.fetchFound(ee, Qe, je)
       }
-      fetchFound(PP, JP, RP) {
-        null !== RP && this.refusedPack.get(PP) === RP ? Promise.resolve(this.files.shippedUrl(PP)).then((AP => {
-          this.fetch(PP, JP, AP, RP)
-        }), (AP => {
-          this.pending.get(PP) === JP && this.giveUp(PP, JP, RP, AP)
-        })) : this.fetch(PP, JP, RP)
+      fetchFound(ee, Qe, je) {
+        null !== je && this.refusedPack.get(ee) === je ? Promise.resolve(this.files.shippedUrl(ee)).then((le => {
+          this.fetch(ee, Qe, le, je)
+        }), (le => {
+          this.pending.get(ee) === Qe && this.giveUp(ee, Qe, je, le)
+        })) : this.fetch(ee, Qe, je)
       }
-      fetch(PP, JP, RP, AP) {
-        this.pending.get(PP) === JP && (JP.url = RP, JP.inPlaceOf = AP, null !== RP ? this.load(PP, JP, RP) : this.buildFile(PP, JP, "", IP))
+      fetch(ee, Qe, je, le) {
+        this.pending.get(ee) === Qe && (Qe.url = je, Qe.inPlaceOf = le, null !== je ? this.load(ee, Qe, je) : this.buildFile(ee, Qe, "", oe))
       }
-      load(PP, JP, RP) {
-        const AP = this.jg.get(PP);
-        (null === AP || void 0 === AP ? void 0 : AP.url) !== RP ? this.fetchFile(RP).then((AP => {
-          var fP, sP;
-          this.pending.get(PP) === JP && (this.keptTotal += AP.byteLength - (null !== (fP = null === (sP = this.jg.get(PP)) || void 0 === sP ? void 0 : sP.glb.byteLength) && void 0 !== fP ? fP : 0), this.jg.set(PP, {
-            url: RP,
-            glb: AP
-          }), this.buildFile(PP, JP, RP, AP))
-        }), (AP => {
-          this.pending.get(PP) === JP && this.fallBack(PP, JP, RP, AP)
-        })) : this.buildFile(PP, JP, RP, AP.glb)
+      load(ee, Qe, je) {
+        const le = this.fK.get(ee);
+        (null === le || void 0 === le ? void 0 : le.url) !== je ? this.fetchFile(je).then((le => {
+          var Me, ae;
+          this.pending.get(ee) === Qe && (this.keptTotal += le.byteLength - (null !== (Me = null === (ae = this.fK.get(ee)) || void 0 === ae ? void 0 : ae.glb.byteLength) && void 0 !== Me ? Me : 0), this.fK.set(ee, {
+            url: je,
+            glb: le
+          }), this.buildFile(ee, Qe, je, le))
+        }), (le => {
+          this.pending.get(ee) === Qe && this.fallBack(ee, Qe, je, le)
+        })) : this.buildFile(ee, Qe, je, le.glb)
       }
-      buildFile(PP, JP, RP, AP) {
-        let fP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const SP = AP.byteLength > 0 && (0, sP.j)(RP) ? (PP | sP.d) >>> 0 : PP;
-        this.queueRecord(PP, JP, RP, AP, this.build(SP, AP), fP)
+      buildFile(ee, Qe, je, le) {
+        let Me = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const Re = le.byteLength > 0 && (0, ae.j)(je) ? (ee | ae.d) >>> 0 : ee;
+        this.queueRecord(ee, Qe, je, le, this.build(Re, le), Me)
       }
-      queueRecord(PP, JP, RP, AP, sP, GP) {
-        sP.then((sP => {
-          if (this.pending.get(PP) !== JP) return;
-          if (fP.l + (0, fP.ve)(sP.byteLength) > fP.Gc) return void this.ringRefused(PP, JP, RP, new gP(`${zP(RP)}'s record is ${sP.byteLength-SP.e} bytes, past the cmd ring's ${fP.Gc}`), GP);
-          const lP = {
-            file: PP,
-            url: RP,
-            payload: sP,
-            glb: AP,
-            attempt: JP
+      queueRecord(ee, Qe, je, le, ae, ne) {
+        ae.then((ae => {
+          if (this.pending.get(ee) !== Qe) return;
+          if (Me.q + (0, Me.ue)(ae.byteLength) > Me.Mc) return void this.ringRefused(ee, Qe, je, new Ke(`${fe(je)}'s record is ${ae.byteLength-Re.b} bytes, past the cmd ring's ${Me.Mc}`), ne);
+          const Ye = {
+            file: ee,
+            url: je,
+            payload: ae,
+            glb: le,
+            attempt: Qe
           };
-          GP ? this.ready.unshift(lP) : this.ready.push(lP)
+          ne ? this.ready.unshift(Ye) : this.ready.push(Ye)
         }))
       }
-      async fallBack(PP, JP, RP, AP) {
-        var fP;
-        let sP = null,
-          SP = AP;
+      async fallBack(ee, Qe, je, le) {
+        var Me;
+        let ae = null,
+          Re = le;
         try {
-          sP = await this.files.shippedUrl(PP)
-        } catch (GP) {
-          SP = GP
+          ae = await this.files.shippedUrl(ee)
+        } catch (ne) {
+          Re = ne
         }
-        this.pending.get(PP) === JP && (null !== sP && sP !== RP ? (null === (fP = this.onPackFileFailed) || void 0 === fP || fP.call(this, PP, AP), JP.ask || this.drawn.get(PP) !== sP ? (JP.url = sP, JP.inPlaceOf = RP, this.load(PP, JP, sP)) : this.pending.delete(PP)) : this.giveUp(PP, JP, RP, SP))
+        this.pending.get(ee) === Qe && (null !== ae && ae !== je ? (null === (Me = this.onPackFileFailed) || void 0 === Me || Me.call(this, ee, le), Qe.ask || this.drawn.get(ee) !== ae ? (Qe.url = ae, Qe.inPlaceOf = je, this.load(ee, Qe, ae)) : this.pending.delete(ee)) : this.giveUp(ee, Qe, je, Re))
       }
-      ringRefused(PP, JP, RP, AP) {
-        let fP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        (0, sP.j)(RP) ? this.fallBack(PP, JP, RP, AP): this.giveUp(PP, JP, RP, AP, fP)
+      ringRefused(ee, Qe, je, le) {
+        let Me = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        (0, ae.j)(je) ? this.fallBack(ee, Qe, je, le): this.giveUp(ee, Qe, je, le, Me)
       }
-      giveUp(PP, JP, RP, fP) {
-        let sP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      giveUp(ee, Qe, je, Me) {
+        let ae = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
         this.onFailure({
-          file: PP,
-          url: zP(RP),
-          error: fP,
-          startup: this.startupLeft.has(PP)
-        }), JP.ask || !this.drawn.has(PP) ? (0, AP.N)(fP) ? this.queueRecord(PP, JP, RP, IP, Promise.resolve((0, SP.n)(PP, (0, GP.j)(fP))), sP) : this.buildFile(PP, JP, RP, IP, sP) : this.pending.delete(PP)
+          file: ee,
+          url: fe(je),
+          error: Me,
+          startup: this.startupLeft.has(ee)
+        }), Qe.ask || !this.drawn.has(ee) ? (0, le.R)(Me) ? this.queueRecord(ee, Qe, je, oe, Promise.resolve((0, Re.i)(ee, (0, ne.h)(Me))), ae) : this.buildFile(ee, Qe, je, oe, ae) : this.pending.delete(ee)
       }
-      async resendIfChanged(PP) {
-        var JP;
-        if (0 !== (PP & sP.f)) return;
-        let RP;
+      async resendIfChanged(ee) {
+        var Qe;
+        if (0 !== (ee & ae.g)) return;
+        let je;
         try {
-          RP = await this.wanted(PP)
+          je = await this.wanted(ee)
         } catch {
           return
-        }(null !== (JP = RP.url) && void 0 !== JP ? JP : void 0) === this.drawn.get(PP) || this.pending.has(PP) || this.written.has(PP) || this.fetch(PP, this.Yg(PP, !1), RP.url, RP.inPlaceOf)
+        }(null !== (Qe = je.url) && void 0 !== Qe ? Qe : void 0) === this.drawn.get(ee) || this.pending.has(ee) || this.written.has(ee) || this.fetch(ee, this.zK(ee, !1), je.url, je.inPlaceOf)
       }
-      drain(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (null === PP) return;
-        let RP = 0,
-          AP = 0;
-        for (; AP < this.ready.length && RP < 262144;) {
-          const GP = this.ready[AP];
-          if (this.written.has(GP.file)) {
-            AP++;
+      drain(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (null === ee) return;
+        let je = 0,
+          le = 0;
+        for (; le < this.ready.length && je < 262144;) {
+          const ne = this.ready[le];
+          if (this.written.has(ne.file)) {
+            le++;
             continue
           }
-          const IP = this.nextSeq;
-          new DataView(GP.payload.buffer, GP.payload.byteOffset, GP.payload.byteLength).setUint32(SP.i, IP, !0);
-          const jP = GP.attempt.held && GP.glb.byteLength > 0 && this.drawn.get(GP.file) === GP.url;
-          if (PP(lP, jP ? 1 : 0, GP.payload)) {
-            if (this.nextSeq = IP >= wP - 1 ? 1 : IP + 1, this.ready.splice(AP, 1), RP += GP.payload.byteLength, this.pending.delete(GP.file), this.startupLeft.delete(GP.file), this.written.set(GP.file, {
-                seq: IP,
-                url: GP.url,
-                empty: 0 === GP.glb.byteLength,
-                attempt: GP.attempt
-              }), GP.glb.byteLength > 0) try {
-              var fP;
-              null === (fP = this.onWritten) || void 0 === fP || fP.call(this, GP.file, GP.glb)
-            } catch (sP) {
-              console.warn("ModelFeed: reading the file's images failed", sP)
+          const oe = this.nextSeq;
+          new DataView(ne.payload.buffer, ne.payload.byteOffset, ne.payload.byteLength).setUint32(Re.f, oe, !0);
+          const ie = ne.attempt.held && ne.glb.byteLength > 0 && this.drawn.get(ne.file) === ne.url;
+          if (ee(Ye, ie ? 1 : 0, ne.payload)) {
+            if (this.nextSeq = oe >= re - 1 ? 1 : oe + 1, this.ready.splice(le, 1), je += ne.payload.byteLength, this.pending.delete(ne.file), this.startupLeft.delete(ne.file), this.written.set(ne.file, {
+                seq: oe,
+                url: ne.url,
+                empty: 0 === ne.glb.byteLength,
+                attempt: ne.attempt
+              }), ne.glb.byteLength > 0) try {
+              var Me;
+              null === (Me = this.onWritten) || void 0 === Me || Me.call(this, ne.file, ne.glb)
+            } catch (ae) {
+              console.warn("ModelFeed: reading the file's images failed", ae)
             }
           } else {
-            if (null === JP || 0 === GP.glb.byteLength || JP(GP.payload.byteLength)) return;
-            this.ready.splice(AP, 1);
-            const PP = new gP(`${zP(GP.url)}'s record is ${GP.payload.byteLength-SP.e} bytes, more than the cmd ring can grow to take`);
-            this.ringRefused(GP.file, GP.attempt, GP.url, PP, !0)
+            if (null === Qe || 0 === ne.glb.byteLength || Qe(ne.payload.byteLength)) return;
+            this.ready.splice(le, 1);
+            const ee = new Ke(`${fe(ne.url)}'s record is ${ne.payload.byteLength-Re.b} bytes, more than the cmd ring can grow to take`);
+            this.ringRefused(ne.file, ne.attempt, ne.url, ee, !0)
           }
         }
       }
     }
 
-    function yP(PP) {
-      return new jP(`presentation refused ${zP(PP)}`)
+    function we(ee) {
+      return new ie(`presentation refused ${fe(ee)}`)
     }
 
-    function zP(PP) {
-      return PP.startsWith("data:") ? `${PP.slice(0,Math.min(Math.max(PP.indexOf(","),5),64))},...` : PP
+    function fe(ee) {
+      return ee.startsWith("data:") ? `${ee.slice(0,Math.min(Math.max(ee.indexOf(","),5),64))},...` : ee
     }
   },
-  39822: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => SP,
-      f: () => sP,
-      i: () => IP,
-      j: () => GP,
-      n: () => wP,
-      r: () => lP
+  39786: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Re,
+      g: () => ae,
+      h: () => oe,
+      j: () => ne,
+      k: () => re,
+      m: () => Ye
     });
-    var AP = RP(3042),
-      fP = RP(5370);
-    const sP = 2147483648,
-      SP = 1073741824;
+    var le = je(3003),
+      Me = je(5354);
+    const ae = 2147483648,
+      Re = 1073741824;
 
-    function GP(PP) {
-      return PP.startsWith("data:")
+    function ne(ee) {
+      return ee.startsWith("data:")
     }
 
-    function lP(PP) {
+    function Ye(ee) {
       let {
-        onTableFailed: JP,
-        packUrl: RP
+        onTableFailed: Qe,
+        packUrl: je
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const AP = wP();
-      AP.catch((PP => {
-        null === JP || void 0 === JP || JP(PP)
+      const le = re();
+      le.catch((ee => {
+        null === Qe || void 0 === Qe || Qe(ee)
       }));
-      const fP = async JP => (await AP).fileUrl((JP & ~sP) >>> 0, PP);
+      const Me = async Qe => (await le).fileUrl((Qe & ~ae) >>> 0, ee);
       return {
         startup: [],
-        url: async PP => {
-          if (RP && 0 === (PP & sP)) {
-            const JP = await AP,
-              fP = JP.filePackName(PP),
-              sP = null === fP || "lifeform" === JP.fileSource(PP) ? null : RP(fP);
-            if (null !== sP) return sP
+        url: async ee => {
+          if (je && 0 === (ee & ae)) {
+            const Qe = await le,
+              Me = Qe.filePackName(ee),
+              ae = null === Me || "lifeform" === Qe.fileSource(ee) ? null : je(Me);
+            if (null !== ae) return ae
           }
-          return fP(PP)
+          return Me(ee)
         },
-        shippedUrl: fP
+        shippedUrl: Me
       }
     }
 
-    function wP() {
-      return RP.e(55).then((() => RP(46403)))
+    function re() {
+      return je.e(55).then((() => je(46300)))
     }
-    async function IP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-      return PP.startsWith("data:") ? (0, fP.c)(PP.slice(PP.indexOf(",") + 1), JP) : (0, AP.G)(PP, {
-        spare: JP
+    async function oe(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+      return ee.startsWith("data:") ? (0, Me.d)(ee.slice(ee.indexOf(",") + 1), Qe) : (0, le.H)(ee, {
+        spare: Qe
       })
     }
   },
-  39826: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => lP,
-      i: () => wP,
-      j: () => yP,
-      n: () => jP,
-      r: () => gP,
-      v: () => vP
+  39791: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ye,
+      f: () => re,
+      g: () => we,
+      i: () => ie,
+      j: () => Ke,
+      k: () => Ae
     });
-    const AP = 826427981,
-      fP = 1,
-      sP = 2,
-      SP = 44,
-      GP = 58,
-      lP = 8,
-      wP = 4;
+    const le = 826427981,
+      Me = 1,
+      ae = 2,
+      Re = 44,
+      ne = 58,
+      Ye = 8,
+      re = 4;
 
-    function IP(PP, JP, RP) {
-      const fP = (new TextEncoder).encode(RP),
-        sP = lP + 4 * (JP.length + 2),
-        SP = new Uint8Array(sP + (fP.byteLength + 3 & -4)),
-        GP = new DataView(SP.buffer);
-      return GP.setUint32(0, PP, !0), GP.setUint32(lP, AP, !0), JP.forEach(((PP, JP) => {
-        GP.setUint32(lP + 4 * (JP + 1), PP, !0)
-      })), GP.setUint32(sP - 4, fP.byteLength, !0), SP.set(fP, sP), SP
+    function oe(ee, Qe, je) {
+      const Me = (new TextEncoder).encode(je),
+        ae = Ye + 4 * (Qe.length + 2),
+        Re = new Uint8Array(ae + (Me.byteLength + 3 & -4)),
+        ne = new DataView(Re.buffer);
+      return ne.setUint32(0, ee, !0), ne.setUint32(Ye, le, !0), Qe.forEach(((ee, Qe) => {
+        ne.setUint32(Ye + 4 * (Qe + 1), ee, !0)
+      })), ne.setUint32(ae - 4, Me.byteLength, !0), Re.set(Me, ae), Re
     }
 
-    function gP(PP, JP) {
-      return IP(PP, [sP], JP)
+    function Ke(ee, Qe) {
+      return oe(ee, [ae], Qe)
     }
 
-    function jP(PP, JP) {
-      return IP(PP, [fP, GP], JP)
+    function ie(ee, Qe) {
+      return oe(ee, [Me, ne], Qe)
     }
 
-    function vP(PP, JP) {
-      return IP(PP, [fP, SP], JP)
+    function Ae(ee, Qe) {
+      return oe(ee, [Me, Re], Qe)
     }
 
-    function yP(PP) {
-      const JP = lP;
-      if (PP.byteLength < JP + 12) return !1;
-      const RP = new DataView(PP.buffer, PP.byteOffset, PP.byteLength);
-      return RP.getUint32(JP, !0) === AP && RP.getUint32(JP + 4, !0) === fP && RP.getUint32(JP + 8, !0) === SP
+    function we(ee) {
+      const Qe = Ye;
+      if (ee.byteLength < Qe + 12) return !1;
+      const je = new DataView(ee.buffer, ee.byteOffset, ee.byteLength);
+      return je.getUint32(Qe, !0) === le && je.getUint32(Qe + 4, !0) === Me && je.getUint32(Qe + 8, !0) === Re
     }
   },
-  39675: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => fP,
-      g: () => IP,
-      i: () => SP,
-      j: () => lP
+  39601: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Me,
+      c: () => oe,
+      e: () => Re,
+      f: () => Ye
     });
-    var AP = RP(39415);
-    class fP extends Error {
-      constructor(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        super(`${PP}: the module trapped${RP?" in an earlier call":""}: ${String(JP)}`, {
-          cause: JP
-        }), this.site = PP, this.trap = JP, this.earlier = RP, this.name = "ModuleTrapError", JP instanceof Error && void 0 !== JP.stack && (this.stack = `${this.name}: ${this.message}\n${JP.stack}`)
+    var le = je(39333);
+    class Me extends Error {
+      constructor(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        super(`${ee}: the module trapped${je?" in an earlier call":""}: ${String(Qe)}`, {
+          cause: Qe
+        }), this.site = ee, this.trap = Qe, this.earlier = je, this.name = "ModuleTrapError", Qe instanceof Error && void 0 !== Qe.stack && (this.stack = `${this.name}: ${this.message}\n${Qe.stack}`)
       }
     }
-    const sP = new WeakMap;
+    const ae = new WeakMap;
 
-    function SP(PP) {
-      return sP.has(PP)
+    function Re(ee) {
+      return ae.has(ee)
     }
 
-    function GP(PP, JP) {
-      sP.has(PP) || sP.set(PP, JP)
+    function ne(ee, Qe) {
+      ae.has(ee) || ae.set(ee, Qe)
     }
 
-    function lP(PP, JP) {
-      return !!(0, AP.h)(JP) && (GP(PP, JP), !0)
+    function Ye(ee, Qe) {
+      return !!(0, le.g)(Qe) && (ne(ee, Qe), !0)
     }
-    const wP = [
-      ["error", PP => PP.error],
-      ["unhandledrejection", PP => PP.reason]
+    const re = [
+      ["error", ee => ee.error],
+      ["unhandledrejection", ee => ee.reason]
     ];
 
-    function IP(PP, JP, RP) {
-      let SP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
-      return sP.has(PP) ? Promise.reject(new fP(JP, sP.get(PP), !0)) : new Promise(((sP, lP) => {
-        const IP = RP => {
-            GP(PP, RP), vP(), lP(new fP(JP, RP))
+    function oe(ee, Qe, je) {
+      let Re = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "function" === typeof globalThis.addEventListener ? globalThis : null;
+      return ae.has(ee) ? Promise.reject(new Me(Qe, ae.get(ee), !0)) : new Promise(((ae, Ye) => {
+        const oe = je => {
+            ne(ee, je), Ae(), Ye(new Me(Qe, je))
           },
-          gP = PP => {
-            PP instanceof WebAssembly.RuntimeError ? IP(PP) : (vP(), lP(PP))
+          Ke = ee => {
+            ee instanceof WebAssembly.RuntimeError ? oe(ee) : (Ae(), Ye(ee))
           },
-          jP = wP.map((PP => {
-            let [JP, RP] = PP;
-            return [JP, PP => {
-              const JP = RP(PP);
-              (0, AP.h)(JP) && IP(JP)
+          ie = re.map((ee => {
+            let [Qe, je] = ee;
+            return [Qe, ee => {
+              const Qe = je(ee);
+              (0, le.g)(Qe) && oe(Qe)
             }]
           })),
-          vP = () => {
-            for (const [PP, JP] of jP) null === SP || void 0 === SP || SP.removeEventListener(PP, JP)
+          Ae = () => {
+            for (const [ee, Qe] of ie) null === Re || void 0 === Re || Re.removeEventListener(ee, Qe)
           };
-        for (const [PP, JP] of jP) null === SP || void 0 === SP || SP.addEventListener(PP, JP);
-        let yP;
+        for (const [ee, Qe] of ie) null === Re || void 0 === Re || Re.addEventListener(ee, Qe);
+        let we;
         try {
-          yP = RP()
-        } catch (zP) {
-          return void gP(zP)
+          we = je()
+        } catch (fe) {
+          return void Ke(fe)
         }
-        yP.then((PP => {
-          vP(), sP(PP)
-        }), gP)
+        we.then((ee => {
+          Ae(), ae(ee)
+        }), Ke)
       }))
     }
   },
-  39651: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => dP,
-      h: () => kP,
-      i: () => JJ,
-      k: () => EP,
-      o: () => FP,
-      q: () => eP,
-      t: () => NP,
-      x: () => QP,
-      z: () => MP,
-      B: () => GJ,
-      F: () => SJ,
-      G: () => VP,
-      H: () => KP,
-      L: () => tP,
-      O: () => lJ,
-      Q: () => bP,
-      U: () => RJ,
-      Y: () => uP,
-      Z: () => UP,
-      ab: () => wJ
+  39583: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => se,
+      e: () => ye,
+      h: () => QQ,
+      l: () => Ze,
+      p: () => Ce,
+      t: () => He,
+      u: () => Je,
+      x: () => ke,
+      B: () => Xe,
+      E: () => nQ,
+      F: () => RQ,
+      H: () => ue,
+      I: () => be,
+      L: () => Ee,
+      O: () => YQ,
+      R: () => Ve,
+      T: () => jQ,
+      U: () => De,
+      Y: () => xe,
+      $: () => rQ
     });
-    var AP = RP(151),
-      fP = RP(16),
-      sP = RP(5745),
-      SP = RP(825),
-      GP = RP(1031),
-      lP = RP(36),
-      wP = RP(1094),
-      IP = RP(1020),
-      gP = RP(39660),
-      jP = RP(39678),
-      vP = RP(39691),
-      yP = RP(948),
-      zP = RP(115);
-    const pP = 1,
-      xP = 2;
+    var le = je(151),
+      Me = je(20),
+      ae = je(5711),
+      Re = je(795),
+      ne = je(991),
+      Ye = je(42),
+      re = je(1057),
+      oe = je(976),
+      Ke = je(39589),
+      ie = je(39608),
+      Ae = je(39628),
+      we = je(918),
+      fe = je(117);
+    const Ne = 1,
+      Pe = 2;
 
-    function LP(PP) {
-      return function(PP, JP, RP, AP) {
-        if ("android" === JP && !RP) return "flush" === AP ? "webgl" === PP ? pP : void 0 : "pause_compiles" !== AP || "webgl" !== PP && "webgpu" !== PP ? void 0 : xP
-      }(PP, (0, zP.pageOperatingSystem)(), (0, zP.isMobileApp)(), yP.e.android_held_frames_v1)
+    function me(ee) {
+      return function(ee, Qe, je, le) {
+        if ("android" === Qe && !je) return "flush" === le ? "webgl" === ee ? Ne : void 0 : "pause_compiles" !== le || "webgl" !== ee && "webgpu" !== ee ? void 0 : Pe
+      }(ee, (0, fe.pageOperatingSystem)(), (0, fe.isMobileApp)(), we.e.android_held_frames_v1)
     }
-    var HP = RP(39721);
-    const ZP = 1,
-      nP = new Set(["intel_gen7_8", "intel_gen9"]),
-      DP = new Set(["intel_gen11", "intel_xe_lp", "other_intel"]),
-      TP = nP;
+    var pe = je(39651);
+    const ce = 1,
+      ve = new Set(["intel_gen7_8", "intel_gen9"]),
+      Se = new Set(["intel_gen11", "intel_xe_lp", "other_intel"]),
+      he = ve;
 
-    function hP(PP) {
-      return function(PP, JP, RP, AP) {
-        if ("webgl" !== PP || "windows" !== JP) return;
-        const fP = AP();
-        return null !== fP && (nP.has(fP) || DP.has(fP) && "capped" === RP) ? ZP : void 0
-      }(PP.backend, (0, zP.pageOperatingSystem)(), yP.e.khr_warm_links_v1, (() => (0, HP.b)(PP)))
-    }
-
-    function aP(PP) {
-      return function(PP, JP, RP) {
-        if ("webgl" !== PP || "windows" !== JP) return;
-        const AP = RP();
-        return (null === AP || !TP.has(AP)) && void 0
-      }(PP.backend, (0, zP.pageOperatingSystem)(), (() => (0, HP.b)(PP)))
-    }
-    var YP = RP(39724),
-      iP = (RP(39753), RP(39846)),
-      WP = RP(39743),
-      mP = RP(39683);
-    const OP = "wasmJoinBuild";
-    let rP = null,
-      XP = null,
-      oP = null;
-
-    function NP(PP) {
-      oP = PP
-    }
-    let cP = !1;
-
-    function FP() {
-      cP = !0
+    function Ge(ee) {
+      return function(ee, Qe, je, le) {
+        if ("webgl" !== ee || "windows" !== Qe) return;
+        const Me = le();
+        return null !== Me && (ve.has(Me) || Se.has(Me) && "capped" === je) ? ce : void 0
+      }(ee.backend, (0, fe.pageOperatingSystem)(), we.e.khr_warm_links_v1, (() => (0, pe.c)(ee)))
     }
 
-    function kP() {
-      return cP
+    function Fe(ee) {
+      return function(ee, Qe, je) {
+        if ("webgl" !== ee || "windows" !== Qe) return;
+        const le = je();
+        return (null === le || !he.has(le)) && void 0
+      }(ee.backend, (0, fe.pageOperatingSystem)(), (() => (0, pe.c)(ee)))
     }
-    let qP = !1;
+    var ge = je(39658),
+      te = (je(39704), je(39820)),
+      Be = je(39687),
+      ze = je(39614);
+    const Le = "wasmJoinBuild";
+    let Te = null,
+      Ue = null,
+      qe = null;
 
-    function eP() {
-      qP = !0
+    function Je(ee) {
+      qe = ee
     }
+    let We = !1;
 
-    function dP() {
-      return qP
-    }
-
-    function KP() {
-      return oP
-    }
-    let BP = null;
-
-    function QP(PP) {
-      BP = PP, (0, GP.c)(PP), wP.c.noteOpened()
-    }
-    const CP = "wasmClientRenderLost";
-
-    function MP() {
-      lP.j.setItem(CP, !0)
+    function Ce() {
+      We = !0
     }
 
-    function UP() {
-      return !0 === lP.j.getItem(CP)
+    function ye() {
+      return We
+    }
+    let Ie = !1;
+
+    function He() {
+      Ie = !0
     }
 
-    function tP() {
-      return BP
+    function se() {
+      return Ie
     }
 
-    function bP() {
-      if (null === rP) {
-        lP.h.removeItem("wasmLastPick"), lP.h.removeItem("wasmGuessVerdict");
+    function be() {
+      return qe
+    }
+    let de = null;
+
+    function ke(ee) {
+      de = ee, (0, ne.d)(ee), re.d.noteOpened()
+    }
+    const Oe = "wasmClientRenderLost";
+
+    function Xe() {
+      Ye.k.setItem(Oe, !0)
+    }
+
+    function xe() {
+      return !0 === Ye.k.getItem(Oe)
+    }
+
+    function Ee() {
+      return de
+    }
+
+    function Ve() {
+      if (null === Te) {
+        Ye.i.removeItem("wasmLastPick"), Ye.i.removeItem("wasmGuessVerdict");
         try {
           localStorage.removeItem("wasmClientMisdrawnGpu"), localStorage.removeItem("wasmClientGameGpu")
-        } catch {}(0, GP.l)(), rP = (0, IP.m)().then((() => (0, gP.z)(YP.d))).then((PP => (wP.c.notePick(PP), null === PP || (0, gP.l)(PP) || (XP = iP.d[PP.backend], fP.e.followGameGpu("webgpu" === PP.backend ? PP.adapter : null), "webgpu" === PP.backend && (0, WP.e)()), PP)))
+        } catch {}(0, ne.h)(), Te = (0, oe.o)().then((() => (0, Ke.H)(ge.f))).then((ee => (re.d.notePick(ee), null === ee || (0, Ke.m)(ee) || (Ue = te.c[ee.backend], Me.d.followGameGpu("webgpu" === ee.backend ? ee.adapter : null), "webgpu" === ee.backend && (0, Be.f)()), ee)))
       }
-      return rP
+      return Te
     }
 
-    function VP() {
-      return XP
+    function ue() {
+      return Ue
     }
 
-    function EP(PP) {
-      return PP ? PP.load() : Promise.resolve().then((function() {
-        var PP = new Error("Cannot find module '@bloxd/wasm/client'");
-        throw PP.code = "MODULE_NOT_FOUND", PP
-      })).then((PP => PP.bloxdWasmClient))
+    function Ze(ee) {
+      return ee ? ee.load() : Promise.resolve().then((function() {
+        var ee = new Error("Cannot find module '@bloxd/wasm/client'");
+        throw ee.code = "MODULE_NOT_FOUND", ee
+      })).then((ee => ee.bloxdWasmClient))
     }
 
-    function uP(PP) {
-      lP.h.setItem(OP, PP)
+    function De(ee) {
+      Ye.i.setItem(Le, ee)
     }
 
-    function PJ(PP, JP) {
-      const RP = lP.h.getItem(OP);
-      return null === RP ? function(PP) {
-        if (void 0 !== (0, AP.b)(PP, "webgpu") && (0, gP.v)()) return "webgpu";
-        return !1 === (0, SP.v)() ? "webgl1" : "webgl"
-      }(PP) : "none" === RP ? null : "string" === typeof RP && void 0 !== (0, AP.b)(PP, RP) ? RP : (JP && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(RP)}, is none of this client's: guessing WebGL2's`), "webgl")
+    function eQ(ee, Qe) {
+      const je = Ye.i.getItem(Le);
+      return null === je ? function(ee) {
+        if (void 0 !== (0, le.c)(ee, "webgpu") && (0, Ke.E)()) return "webgpu";
+        return !1 === (0, Re.j)() ? "webgl1" : "webgl"
+      }(ee) : "none" === je ? null : "string" === typeof je && void 0 !== (0, le.c)(ee, je) ? je : (Qe && console.warn(`[bloxd-wasm-client] the last join's build, ${JSON.stringify(je)}, is none of this client's: guessing WebGL2's`), "webgl")
     }
-    async function JJ() {
-      if (null === YP.d) return EP(null);
-      const PP = PJ(YP.d, !0);
-      return null === PP ? null : YP.d[PP]()
+    async function QQ() {
+      if (null === ge.f) return Ze(null);
+      const ee = eQ(ge.f, !0);
+      return null === ee ? null : ge.f[ee]()
     }
 
-    function RJ() {
-      null === rP && null !== YP.d && "webgl" === PJ(YP.d, !1) && (0, mP.e)()
+    function jQ() {
+      null === Te && null !== ge.f && "webgl" === eQ(ge.f, !1) && (0, ze.e)()
     }
-    let AJ = null,
-      fJ = null,
-      sJ = null;
+    let lQ = null,
+      MQ = null,
+      aQ = null;
 
-    function SJ() {
-      return AJ ??= bP().then((async PP => {
-        const JP = null !== PP && !(0, gP.l)(PP),
-          RP = JP ? hP(PP) : void 0,
-          AP = {
-            indirectHangs: JP && await (0, gP.H)(PP, window.location.search),
-            storagePullBreaks: JP && (0, gP.V)(PP, window.location.search),
-            splitPassBreaks: JP && (0, gP.R)(PP, window.location.search),
-            earlySky: JP && (0, gP.G)(PP, window.location.search),
-            instancedTerrain: JP ? (0, gP.J)(PP, window.location.search) : null,
-            cellLight: JP && await (0, sP.g)("cellLight"),
-            framesAhead: (0, gP.h)(window.location.search, JP ? PP : null),
-            webGpuRestores: !JP || (0, gP.Z)(PP, (0, vP.d)()),
-            bufferCopiesCrash: JP && (0, gP.F)(PP, window.location.search),
-            firstVertex: JP ? (0, jP.d)(PP.backend, window.location.search) : void 0,
-            khrWarmLinks: RP,
-            khrWarmGate: (fP = RP, function(PP, JP) {
-              return (void 0 === PP || "gate_off" !== JP) && void 0
-            }(fP, yP.e.khr_warm_gate_v1)),
-            underwaterTwins: JP ? aP(PP) : void 0,
-            heldFrames: JP ? LP(PP.backend) : void 0,
-            lifeformFold: JP ? (0, gP.L)(PP, window.location.search) : null
+    function RQ() {
+      return lQ ??= Ve().then((async ee => {
+        const Qe = null !== ee && !(0, Ke.m)(ee),
+          je = Qe ? Ge(ee) : void 0,
+          le = {
+            indirectHangs: Qe && await (0, Ke.T)(ee, window.location.search),
+            storagePullBreaks: Qe && (0, Ke.fb)(ee, window.location.search),
+            splitPassBreaks: Qe && (0, Ke.bb)(ee, window.location.search),
+            earlySky: Qe && (0, Ke.P)(ee, window.location.search),
+            instancedTerrain: Qe ? (0, Ke.V)(ee, window.location.search) : null,
+            cellLight: Qe && await (0, ae.i)("cellLight"),
+            framesAhead: (0, Ke.h)(window.location.search, Qe ? ee : null),
+            webGpuRestores: !Qe || (0, Ke.jb)(ee, (0, Ae.b)()),
+            bufferCopiesCrash: Qe && (0, Ke.L)(ee, window.location.search),
+            firstVertex: Qe ? (0, ie.e)(ee.backend, window.location.search) : void 0,
+            khrWarmLinks: je,
+            khrWarmGate: (Me = je, function(ee, Qe) {
+              return (void 0 === ee || "gate_off" !== Qe) && void 0
+            }(Me, we.e.khr_warm_gate_v1)),
+            underwaterTwins: Qe ? Fe(ee) : void 0,
+            heldFrames: Qe ? me(ee.backend) : void 0,
+            lifeformFold: Qe ? (0, Ke.X)(ee, window.location.search) : null
           };
-        var fP;
-        return fJ = AP.indirectHangs, sJ = !AP.webGpuRestores, AP
-      })), AJ
+        var Me;
+        return MQ = le.indirectHangs, aQ = !le.webGpuRestores, le
+      })), lQ
     }
 
-    function GJ() {
-      return fJ
+    function nQ() {
+      return MQ
     }
 
-    function lJ() {
-      return sJ
+    function YQ() {
+      return aQ
     }
-    async function wJ() {
-      const PP = null === rP ? null : await rP;
-      return null !== PP && (0, gP.l)(PP) && (rP = null, AJ = null, fJ = null, sJ = null), bP()
+    async function rQ() {
+      const ee = null === Te ? null : await Te;
+      return null !== ee && (0, Ke.m)(ee) && (Te = null, lQ = null, MQ = null, aQ = null), Ve()
     }
   },
-  39678: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => GP,
-      d: () => sP
+  39608: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ne,
+      e: () => ae
     });
-    var AP = RP(940);
-    const fP = "provokingVertex";
+    var le = je(909);
+    const Me = "provokingVertex";
 
-    function sP(PP, JP) {
-      if ("webgl" !== PP) return;
-      const RP = new URLSearchParams(JP).get(fP);
-      return "first" === RP || "last" !== RP && null
+    function ae(ee, Qe) {
+      if ("webgl" !== ee) return;
+      const je = new URLSearchParams(Qe).get(Me);
+      return "first" === je || "last" !== je && null
     }
-    const SP = new WeakSet;
+    const Re = new WeakSet;
 
-    function GP(PP, JP) {
-      var RP, fP;
-      let sP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (RP = null === (fP = globalThis.navigator) || void 0 === fP ? void 0 : fP.userAgent) && void 0 !== RP ? RP : "";
+    function ne(ee, Qe) {
+      var je, Me;
+      let ae = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (je = null === (Me = globalThis.navigator) || void 0 === Me ? void 0 : Me.userAgent) && void 0 !== je ? je : "";
       try {
-        !1 === JP || SP.has(PP) || (SP.add(PP), PP.addEventListener("webglcontextrestored", (() => {
-          GP(PP, JP, sP)
+        !1 === Qe || Re.has(ee) || (Re.add(ee), ee.addEventListener("webglcontextrestored", (() => {
+          ne(ee, Qe, ae)
         })));
-        const RP = PP.getContext("webgl2");
-        if (null === RP || RP.isContextLost()) return !1;
-        if (!(null !== JP && void 0 !== JP ? JP : function(PP, JP) {
-            var RP, fP;
-            const sP = PP.getExtension("WEBGL_debug_renderer_info");
-            if (null === sP) return !1;
-            return function(PP, JP, RP) {
-              return RP.includes("Windows") && "adreno_6" === (0, AP.h)(PP, JP)
-            }(String(null !== (RP = PP.getParameter(sP.UNMASKED_VENDOR_WEBGL)) && void 0 !== RP ? RP : ""), String(null !== (fP = PP.getParameter(sP.UNMASKED_RENDERER_WEBGL)) && void 0 !== fP ? fP : ""), JP)
-          }(RP, sP))) return !1;
-        const fP = RP.getExtension("WEBGL_provoking_vertex");
-        return null !== fP && (fP.provokingVertexWEBGL(fP.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
-      } catch (lP) {
-        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", lP), !1
+        const je = ee.getContext("webgl2");
+        if (null === je || je.isContextLost()) return !1;
+        if (!(null !== Qe && void 0 !== Qe ? Qe : function(ee, Qe) {
+            var je, Me;
+            const ae = ee.getExtension("WEBGL_debug_renderer_info");
+            if (null === ae) return !1;
+            return function(ee, Qe, je) {
+              return je.includes("Windows") && "adreno_6" === (0, le.i)(ee, Qe)
+            }(String(null !== (je = ee.getParameter(ae.UNMASKED_VENDOR_WEBGL)) && void 0 !== je ? je : ""), String(null !== (Me = ee.getParameter(ae.UNMASKED_RENDERER_WEBGL)) && void 0 !== Me ? Me : ""), Qe)
+          }(je, ae))) return !1;
+        const Me = je.getExtension("WEBGL_provoking_vertex");
+        return null !== Me && (Me.provokingVertexWEBGL(Me.FIRST_VERTEX_CONVENTION_WEBGL), console.info("WebGL2 draws flat varyings from the first vertex (WEBGL_provoking_vertex)"), !0)
+      } catch (Ye) {
+        return console.warn("WebGL2's provoking vertex couldn't be set: flat varyings draw from the last vertex", Ye), !1
       }
     }
   },
-  39689: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => wP,
-      f: () => GP,
-      g: () => IP,
-      i: () => SP
+  39622: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => re,
+      f: () => ne,
+      j: () => oe,
+      l: () => Re
     });
-    var AP = RP(1035),
-      fP = RP(1045);
-    let sP;
+    var le = je(999),
+      Me = je(1006);
+    let ae;
 
-    function SP(PP) {
-      var JP;
-      const RP = sP;
-      return sP = void 0, null !== (JP = lP(PP)) && void 0 !== JP ? JP : RP
+    function Re(ee) {
+      var Qe;
+      const je = ae;
+      return ae = void 0, null !== (Qe = Ye(ee)) && void 0 !== Qe ? Qe : je
     }
 
-    function GP(PP) {
+    function ne(ee) {
       try {
-        const JP = lP(PP);
-        void 0 !== JP && (sP = JP, (0, fP.f)((0, AP.r)(JP.reason, JP.message)))
-      } catch (JP) {
-        console.warn("Couldn't keep the WebGPU loss's cause", JP)
+        const Qe = Ye(ee);
+        void 0 !== Qe && (ae = Qe, (0, Me.g)((0, le.q)(Qe.reason, Qe.message)))
+      } catch (Qe) {
+        console.warn("Couldn't keep the WebGPU loss's cause", Qe)
       }
     }
 
-    function lP(PP) {
-      var JP;
-      const RP = null === PP || void 0 === PP || null === (JP = PP.HGP) || void 0 === JP ? void 0 : JP.call(PP),
-        AP = null === PP || void 0 === PP ? void 0 : PP.xGP();
-      if (void 0 === AP) return;
-      const fP = new Error(AP);
-      return void 0 !== RP && (fP.reason = RP), fP
+    function Ye(ee) {
+      var Qe;
+      const je = null === ee || void 0 === ee || null === (Qe = ee.Mne) || void 0 === Qe ? void 0 : Qe.call(ee),
+        le = null === ee || void 0 === ee ? void 0 : ee.lne();
+      if (void 0 === le) return;
+      const Me = new Error(le);
+      return void 0 !== je && (Me.reason = je), Me
     }
 
-    function wP(PP) {
-      return PP instanceof Error ? PP : void 0
+    function re(ee) {
+      return ee instanceof Error ? ee : void 0
     }
 
-    function IP(PP, JP) {
-      return "lost" !== PP && "frames_refused" !== PP ? {} : (0, AP.r)("frames_refused" === PP ? PP : null === JP || void 0 === JP ? void 0 : JP.reason, null === JP || void 0 === JP ? void 0 : JP.message)
+    function oe(ee, Qe) {
+      return "lost" !== ee && "frames_refused" !== ee ? {} : (0, le.q)("frames_refused" === ee ? ee : null === Qe || void 0 === Qe ? void 0 : Qe.reason, null === Qe || void 0 === Qe ? void 0 : Qe.message)
     }
   },
-  39736: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => oP,
-      f: () => mP,
-      g: () => WP,
-      i: () => iP,
-      j: () => aP,
-      k: () => HP,
-      l: () => LP,
-      p: () => XP,
-      r: () => kP,
-      t: () => FP,
-      v: () => qP
+  39678: (ee, Qe, je) => {
+    je.d(Qe, {
+      A: () => Ce,
+      B: () => Ie,
+      e: () => qe,
+      h: () => ze,
+      j: () => Be,
+      n: () => te,
+      r: () => Fe,
+      s: () => pe,
+      v: () => me,
+      y: () => Ue,
+      z: () => ye
     });
-    var AP = RP(6854),
-      fP = RP(39743),
-      sP = RP(36888);
-    const SP = 1,
-      GP = 18,
-      lP = 19,
-      wP = 20,
-      IP = 21,
-      gP = 22,
-      jP = 23,
-      vP = {
-        [SP]: "link",
+    var le = je(6839),
+      Me = je(39687),
+      ae = je(36913);
+    const Re = 1,
+      ne = 18,
+      Ye = 19,
+      re = 20,
+      oe = 21,
+      Ke = 22,
+      ie = 23,
+      Ae = {
+        [Re]: "link",
         2: "draw",
         3: "draw base vertex",
         4: "draw no index buffer",
@@ -3422,40 +3422,40 @@ export const modules = {
         13: "draw short constant",
         15: "draw no zero buffer",
         16: "draw feedback loop",
-        [GP]: "retry linked",
-        [lP]: "fallback linked",
-        [wP]: "fallback failed",
-        [IP]: "link stalled",
-        [gP]: "link left pending",
-        [jP]: "moved to general",
+        [ne]: "retry linked",
+        [Ye]: "fallback linked",
+        [re]: "fallback failed",
+        [oe]: "link stalled",
+        [Ke]: "link left pending",
+        [ie]: "moved to general",
         32: "compile validation",
         33: "compile internal",
         34: "compile timeout"
       };
 
-    function yP(PP, JP, RP) {
-      return PP === GP ? "program retry" : PP === SP ? "program link" : PP === IP ? "program link stall" : PP === gP ? "program link pending" : PP === lP || PP === wP || PP === jP ? `program ${JP} ${RP}` : "program"
+    function we(ee, Qe, je) {
+      return ee === ne ? "program retry" : ee === Re ? "program link" : ee === oe ? "program link stall" : ee === Ke ? "program link pending" : ee === Ye || ee === re || ee === ie ? `program ${Qe} ${je}` : "program"
     }
-    const zP = 6,
-      pP = 7,
-      xP = {
+    const fe = 6,
+      Ne = 7,
+      Pe = {
         1: "renderer",
         2: "sky",
         3: "meshes",
         4: "terrain",
         5: "scene warm stuck",
-        [zP]: "meshes pack retry recovered",
-        [pP]: "meshes pack retry failed"
+        [fe]: "meshes pack retry recovered",
+        [Ne]: "meshes pack retry failed"
       };
 
-    function LP(PP, JP) {
-      return PP !== AP.n.RenderInternal ? null : JP === zP ? "recovered" : JP === pP ? "failed" : null
+    function me(ee, Qe) {
+      return ee !== le.m.RenderInternal ? null : Qe === fe ? "recovered" : Qe === Ne ? "failed" : null
     }
 
-    function HP(PP) {
-      return "recovered" === PP ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
+    function pe(ee) {
+      return "recovered" === ee ? "CORE-ModelPackRetryRecovered" : "CORE-ModelPackRetryFailed"
     }
-    const ZP = {
+    const ce = {
         0: "transform",
         1: "object",
         2: "instance batch",
@@ -3468,22 +3468,22 @@ export const modules = {
         10: "text plane",
         11: "object chunk"
       },
-      nP = {
+      ve = {
         1: "mesh undecodable",
         2: "part refused",
         3: "terrain ids full",
         4: "unknown terrain id",
         5: "buffer failed"
       },
-      DP = {
+      Se = {
         13: "underwater twins path",
         15: "underwater twins built"
       },
-      TP = {
+      he = {
         11: "none read after view",
         12: "some read after view"
       },
-      hP = {
+      Ge = {
         1: "view waited drained",
         2: "view waited capped",
         3: "none after view",
@@ -3491,32 +3491,32 @@ export const modules = {
         5: "no wait no clock",
         6: "no wait parallel links",
         7: "view shown unheld",
-        ...TP,
-        ...DP,
+        ...he,
+        ...Se,
         14: "underwater twins tripped"
       };
 
-    function aP(PP, JP) {
-      return PP === AP.n.RenderSerialLinks && void 0 !== DP[JP]
+    function Fe(ee, Qe) {
+      return ee === le.m.RenderSerialLinks && void 0 !== Se[Qe]
     }
-    const YP = {
+    const ge = {
       8: "view",
       9: "minute",
       10: "loss"
     };
 
-    function iP(PP, JP) {
-      return PP === AP.n.RenderSerialLinks && void 0 !== TP[JP]
+    function te(ee, Qe) {
+      return ee === le.m.RenderSerialLinks && void 0 !== he[Qe]
     }
 
-    function WP(PP, JP) {
-      return PP === AP.n.RenderInternal && (JP >>> 8 & 255) === gP
+    function Be(ee, Qe) {
+      return ee === le.m.RenderInternal && (Qe >>> 8 & 255) === Ke
     }
 
-    function mP(PP, JP) {
-      return PP === AP.n.RenderSerialLinks && void 0 !== YP[15 & JP]
+    function ze(ee, Qe) {
+      return ee === le.m.RenderSerialLinks && void 0 !== ge[15 & Qe]
     }
-    const OP = {
+    const Le = {
       1280: "invalid enum",
       1281: "invalid value",
       1282: "invalid operation",
@@ -3525,99 +3525,99 @@ export const modules = {
       37442: "context lost"
     };
 
-    function rP(PP, JP) {
-      var RP;
-      return null !== (RP = PP[JP]) && void 0 !== RP ? RP : (0, sP.e)(JP)
+    function Te(ee, Qe) {
+      var je;
+      return null !== (je = ee[Qe]) && void 0 !== je ? je : (0, ae.e)(Qe)
     }
 
-    function XP() {
-      return (0, sP.e)((0, fP.c)())
+    function Ue() {
+      return (0, ae.e)((0, Me.c)())
     }
 
-    function oP(PP, JP) {
-      switch (PP) {
-        case AP.n.RenderSceneRowNotDrawn:
+    function qe(ee, Qe) {
+      switch (ee) {
+        case le.m.RenderSceneRowNotDrawn:
           return {
-            words: ` ${rP(ZP,JP)}`, instance: String(JP), group: String(PP)
+            words: ` ${Te(ce,Qe)}`, instance: String(Qe), group: String(ee)
           };
-        case AP.n.RenderChunkMeshNotDrawn: {
-          const RP = 0 === (128 & JP) ? "" : " shortage",
-            AP = JP >>> 8;
+        case le.m.RenderChunkMeshNotDrawn: {
+          const je = 0 === (128 & Qe) ? "" : " shortage",
+            le = Qe >>> 8;
           return {
-            words: ` ${rP(nP,127&JP)}${RP}${0===AP?"":` kind ${(0,sP.e)(AP)}`}`,
-            instance: String(JP),
-            group: String(PP)
+            words: ` ${Te(ve,127&Qe)}${je}${0===le?"":` kind ${(0,ae.e)(le)}`}`,
+            instance: String(Qe),
+            group: String(ee)
           }
         }
-        case AP.n.RenderInternal: {
-          const RP = rP(xP, 255 & JP),
-            AP = JP >>> 8 & 255;
-          if (0 === AP) {
-            const AP = LP(PP, JP);
-            return null !== AP ? {
-              words: ` ${RP}`,
-              instance: String(JP),
+        case le.m.RenderInternal: {
+          const je = Te(Pe, 255 & Qe),
+            le = Qe >>> 8 & 255;
+          if (0 === le) {
+            const le = me(ee, Qe);
+            return null !== le ? {
+              words: ` ${je}`,
+              instance: String(Qe),
               group: "model pack retry",
               gpuDetails: {
-                modelPackRetry: AP
+                modelPackRetry: le
               }
             } : {
-              words: ` ${RP}`,
-              instance: String(JP),
-              group: String(PP)
+              words: ` ${je}`,
+              instance: String(Qe),
+              group: String(ee)
             }
           }
-          const fP = rP(vP, AP),
-            SP = JP >>> 16;
+          const Me = Te(Ae, le),
+            Re = Qe >>> 16;
           return {
-            words: ` ${RP} ${fP} program ${(0,sP.e)(SP)}`,
-            instance: `${RP} ${fP} ${SP}`,
-            group: yP(AP, fP, RP),
+            words: ` ${je} ${Me} program ${(0,ae.e)(Re)}`,
+            instance: `${je} ${Me} ${Re}`,
+            group: we(le, Me, je),
             gpuDetails: {
-              programFailure: fP,
-              program: String(SP)
+              programFailure: Me,
+              program: String(Re)
             }
           }
         }
-        case AP.n.RenderSerialLinks: {
-          if (mP(PP, JP)) {
-            const PP = function(PP) {
-              const JP = (JP, RP) => (0, sP.e)(PP >>> JP & (1 << RP) - 1),
-                RP = PP >>> 30 & 1 ? " restored" : "";
-              return `link census ${YP[15&PP]} linked ${JP(22,8)} failed ${JP(4,6)} retried ${JP(10,6)} fallback ${JP(16,6)}${RP}`
-            }(JP);
+        case le.m.RenderSerialLinks: {
+          if (ze(ee, Qe)) {
+            const ee = function(ee) {
+              const Qe = (Qe, je) => (0, ae.e)(ee >>> Qe & (1 << je) - 1),
+                je = ee >>> 30 & 1 ? " restored" : "";
+              return `link census ${ge[15&ee]} linked ${Qe(22,8)} failed ${Qe(4,6)} retried ${Qe(10,6)} fallback ${Qe(16,6)}${je}`
+            }(Qe);
             return {
-              words: ` ${PP}`,
-              instance: String(15 & JP),
+              words: ` ${ee}`,
+              instance: String(15 & Qe),
               group: "link census",
               gpuDetails: {
-                linkCensus: PP
+                linkCensus: ee
               }
             }
           }
-          const RP = rP(hP, JP);
+          const je = Te(Ge, Qe);
           return {
-            words: ` ${RP}`,
-            instance: String(JP),
-            group: String(PP),
+            words: ` ${je}`,
+            instance: String(Qe),
+            group: String(ee),
             gpuDetails: {
-              serialLinks: RP
+              serialLinks: je
             }
           }
         }
-        case AP.n.RenderGlErrorAfterRestore: {
-          const RP = rP(OP, 65535 & JP),
-            AP = JP >>> 16,
-            fP = 65535 !== AP;
+        case le.m.RenderGlErrorAfterRestore: {
+          const je = Te(Le, 65535 & Qe),
+            le = Qe >>> 16,
+            Me = 65535 !== le;
           return {
-            words: ` ${RP}${fP?` program ${(0,sP.e)(AP)}`:""}`,
-            instance: String(JP),
-            group: String(PP),
-            gpuDetails: fP ? {
-              glError: RP,
-              program: String(AP)
+            words: ` ${je}${Me?` program ${(0,ae.e)(le)}`:""}`,
+            instance: String(Qe),
+            group: String(ee),
+            gpuDetails: Me ? {
+              glError: je,
+              program: String(le)
             } : {
-              glError: RP
+              glError: je
             }
           }
         }
@@ -3625,190 +3625,190 @@ export const modules = {
           return null
       }
     }
-    const NP = 2,
-      cP = new Map;
+    const Je = 2,
+      We = new Map;
 
-    function FP(PP) {
+    function Ce(ee) {
       let {
-        group: JP,
-        instance: RP
-      } = PP, AP = cP.get(JP);
-      return void 0 === AP && (AP = [], cP.set(JP, AP)), !AP.includes(RP) && (AP.length >= NP || (AP.push(RP), !1))
+        group: Qe,
+        instance: je
+      } = ee, le = We.get(Qe);
+      return void 0 === le && (le = [], We.set(Qe, le)), !le.includes(je) && (le.length >= Je || (le.push(je), !1))
     }
 
-    function kP() {
-      return cP.size > 0
+    function ye() {
+      return We.size > 0
     }
 
-    function qP() {
-      cP.clear()
+    function Ie() {
+      We.clear()
     }
   },
-  39724: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => SP,
-      d: () => sP
+  39658: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Re,
+      f: () => ae
     });
-    var AP = RP(39731);
-    const fP = new WeakSet;
-    const sP = {
+    var le = je(39667);
+    const Me = new WeakSet;
+    const ae = {
         webgpu: async () => (function() {
-          let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
-          if (void 0 === PP || fP.has(PP.prototype)) return;
-          fP.add(PP.prototype);
-          const JP = PP.prototype.requestDevice;
-          PP.prototype.requestDevice = function(PP) {
-            var RP;
-            const fP = null !== (RP = null === PP || void 0 === PP ? void 0 : PP.requiredLimits) && void 0 !== RP ? RP : {},
-              sP = Object.keys(fP).filter((PP => !(PP in this.limits)));
-            if (0 === sP.length) return JP.call(this, PP);
-            const SP = Object.fromEntries(Object.entries(fP).filter((PP => {
-              let [JP] = PP;
-              return JP in this.limits
+          let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : globalThis.GPUAdapter;
+          if (void 0 === ee || Me.has(ee.prototype)) return;
+          Me.add(ee.prototype);
+          const Qe = ee.prototype.requestDevice;
+          ee.prototype.requestDevice = function(ee) {
+            var je;
+            const Me = null !== (je = null === ee || void 0 === ee ? void 0 : ee.requiredLimits) && void 0 !== je ? je : {},
+              ae = Object.keys(Me).filter((ee => !(ee in this.limits)));
+            if (0 === ae.length) return Qe.call(this, ee);
+            const Re = Object.fromEntries(Object.entries(Me).filter((ee => {
+              let [Qe] = ee;
+              return Qe in this.limits
             })));
-            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${sP.join(", ")}`), (0, AP.reportDroppedRequiredLimits)(sP), JP.call(this, {
-              ...PP,
-              requiredLimits: SP
+            return console.warn(`WebGPU: dropped required limits this browser doesn't name: ${ae.join(", ")}`), (0, le.reportDroppedRequiredLimits)(ae), Qe.call(this, {
+              ...ee,
+              requiredLimits: Re
             })
           }
-        }(), (await RP.e(8).then((() => RP(46350)))).bloxdWasmWebgpu),
-        webgl: async () => (await RP.e(6).then((() => RP(46365)))).bloxdWasmWebgl,
-        webgl1: async () => (await RP.e(7).then((() => RP(46378)))).bloxdWasmWebgl1
+        }(), (await je.e(8).then((() => je(46248)))).bloxdWasmWebgpu),
+        webgl: async () => (await je.e(6).then((() => je(46264)))).bloxdWasmWebgl,
+        webgl1: async () => (await je.e(7).then((() => je(46273)))).bloxdWasmWebgl1
       },
-      SP = async () => (await RP.e(5).then((() => RP(46389)))).compileAnimationPackInWasm
+      Re = async () => (await je.e(5).then((() => je(46287)))).compileAnimationPackInWasm
   },
-  39721: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => wP
+  39651: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => re
     });
-    var AP = RP(940),
-      fP = RP(115),
-      sP = RP(825);
-    const SP = new Set(["android", "ios"]);
-    let GP = null;
+    var le = je(909),
+      Me = je(117),
+      ae = je(795);
+    const Re = new Set(["android", "ios"]);
+    let ne = null;
 
-    function lP() {
-      return GP ??= function() {
-        let PP = null;
+    function Ye() {
+      return ne ??= function() {
+        let ee = null;
         try {
-          var JP, RP, fP;
-          const SP = document.createElement("canvas"),
-            GP = {
-              powerPreference: sP.b
+          var Qe, je, Me;
+          const Re = document.createElement("canvas"),
+            ne = {
+              powerPreference: ae.b
             };
-          if (PP = null !== (JP = SP.getContext("webgl2", GP)) && void 0 !== JP ? JP : SP.getContext("webgl", GP), !PP) return null;
-          const lP = PP.getExtension("WEBGL_debug_renderer_info");
-          if (!lP) return "unknown";
-          const wP = String(null !== (RP = PP.getParameter(lP.UNMASKED_RENDERER_WEBGL)) && void 0 !== RP ? RP : "");
-          return "" === wP ? "unknown" : (0, AP.h)(String(null !== (fP = PP.getParameter(lP.UNMASKED_VENDOR_WEBGL)) && void 0 !== fP ? fP : ""), wP)
+          if (ee = null !== (Qe = Re.getContext("webgl2", ne)) && void 0 !== Qe ? Qe : Re.getContext("webgl", ne), !ee) return null;
+          const Ye = ee.getExtension("WEBGL_debug_renderer_info");
+          if (!Ye) return "unknown";
+          const re = String(null !== (je = ee.getParameter(Ye.UNMASKED_RENDERER_WEBGL)) && void 0 !== je ? je : "");
+          return "" === re ? "unknown" : (0, le.i)(String(null !== (Me = ee.getParameter(Ye.UNMASKED_VENDOR_WEBGL)) && void 0 !== Me ? Me : ""), re)
         } catch {
           return null
         } finally {
           try {
-            var SP, GP;
-            null === (SP = PP) || void 0 === SP || null === (GP = SP.getExtension("WEBGL_lose_context")) || void 0 === GP || GP.loseContext()
+            var Re, ne;
+            null === (Re = ee) || void 0 === Re || null === (ne = Re.getExtension("WEBGL_lose_context")) || void 0 === ne || ne.loseContext()
           } catch {}
         }
-      }(), GP
+      }(), ne
     }
 
-    function wP(PP) {
-      const JP = (0, fP.pageOperatingSystem)();
-      return null === JP ? null : function(PP, JP, RP) {
-        const fP = "software_adapter" === PP.reason ? null : PP.adapter,
-          sP = null === fP || "" === fP.vendor ? null : (0, AP.f)(fP.vendor, fP.architecture);
-        return null !== sP && "other_intel" !== sP ? sP : SP.has(JP) ? null : RP()
-      }(PP, JP, lP)
+    function re(ee) {
+      const Qe = (0, Me.pageOperatingSystem)();
+      return null === Qe ? null : function(ee, Qe, je) {
+        const Me = "software_adapter" === ee.reason ? null : ee.adapter,
+          ae = null === Me || "" === Me.vendor ? null : (0, le.h)(Me.vendor, Me.architecture);
+        return null !== ae && "other_intel" !== ae ? ae : Re.has(Qe) ? null : je()
+      }(ee, Qe, Ye)
     }
   },
-  39807: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => pP,
-      e: () => nP
+  39759: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Ne,
+      g: () => ve
     });
-    var AP = RP(8741),
-      fP = RP(23),
-      sP = RP(5837),
-      SP = RP(6854),
-      GP = RP(39811),
-      lP = RP(8736),
-      wP = RP(39813);
+    var le = je(8677),
+      Me = je(28),
+      ae = je(5808),
+      Re = je(6839),
+      ne = je(39762),
+      Ye = je(8669),
+      re = je(39769);
 
-    function IP(PP, JP) {
-      const RP = (0, lP.b)(JP.variants);
-      return PP.setShaderPack(RP.variantFlags, RP.hooks, RP.moduleCodes, (0, wP.C)(JP.layers), wP.k[JP.policy], JP.keepCircleShadows)
+    function oe(ee, Qe) {
+      const je = (0, Ye.b)(Qe.variants);
+      return ee.setShaderPack(je.variantFlags, je.hooks, je.moduleCodes, (0, re.F)(Qe.layers), re.n[Qe.policy], Qe.keepCircleShadows)
     }
-    const gP = 0,
-      jP = 1,
-      vP = 2,
-      yP = 4,
-      zP = "shaderPack:failedToCompile";
-    class pP extends Error {
-      constructor(PP) {
-        super(`the shader pack can't run in this game: ${PP}`), this.messageKey = PP, this.name = "ShaderPackJoinError"
+    const Ke = 0,
+      ie = 1,
+      Ae = 2,
+      we = 4,
+      fe = "shaderPack:failedToCompile";
+    class Ne extends Error {
+      constructor(ee) {
+        super(`the shader pack can't run in this game: ${ee}`), this.messageKey = ee, this.name = "ShaderPackJoinError"
       }
     }
-    const xP = "strict";
+    const Pe = "strict";
 
-    function LP(PP) {
-      var JP;
-      return null !== (JP = PP.harnessPolicy) && void 0 !== JP ? JP : xP
+    function me(ee) {
+      var Qe;
+      return null !== (Qe = ee.harnessPolicy) && void 0 !== Qe ? Qe : Pe
     }
-    class HP {
-      constructor(PP) {
-        this.deps = PP, this.pagePack = void 0, this.loaded = null, this.policy = xP, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = PP.load().catch((JP => (PP.warn("the shader pack could not load: the game draws without it", JP), {
+    class pe {
+      constructor(ee) {
+        this.deps = ee, this.pagePack = void 0, this.loaded = null, this.policy = Pe, this.failedPolicies = new Set, this.fallbackPolicies = new Map, this.refused = !1, this.joined = !1, this.playing = !1, this.game = 0, this.replayGame = null, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified = new Set, this.pagePack = ee.load().catch((Qe => (ee.warn("the shader pack could not load: the game draws without it", Qe), {
           status: "none"
-        }))).then((async PP => (this.loaded = PP, "active" === PP.status && (this.handOverToPreviews(PP.pack, LP(PP)), this.policy = await this.homePolicy(PP), this.handOver()), PP)))
+        }))).then((async ee => (this.loaded = ee, "active" === ee.status && (this.handOverToPreviews(ee.pack, me(ee)), this.policy = await this.homePolicy(ee), this.handOver()), ee)))
       }
-      async join(PP) {
+      async join(ee) {
         this.leave();
-        const JP = this.game,
-          [RP, fP] = await Promise.all([this.pagePack, this.policyOf(PP)]);
-        if (JP !== this.game || "none" === RP.status) return null;
-        const sP = "active" === RP.status ? RP.pack.variants : RP.variants,
-          SP = (0, AP.s)(sP, fP);
-        if (SP && "active" === RP.status && null === this.deps.core) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
-        if (SP) {
-          const PP = this.cantRun(RP, fP);
-          if (null !== PP) return PP
-        } else if ("blocked" === RP.status || null === this.deps.core) return null;
-        return this.policy = fP, this.handOver(), SP && this.refused ? zP : (this.joined = !0, this.offInThisGame = !SP, null)
+        const Qe = this.game,
+          [je, Me] = await Promise.all([this.pagePack, this.policyOf(ee)]);
+        if (Qe !== this.game || "none" === je.status) return null;
+        const ae = "active" === je.status ? je.pack.variants : je.variants,
+          Re = (0, le.r)(ae, Me);
+        if (Re && "active" === je.status && null === this.deps.core) return this.joined = !0, this.offInThisGame = !0, this.couldntRun = this.deps.noWebGpu.messageKey, null;
+        if (Re) {
+          const ee = this.cantRun(je, Me);
+          if (null !== ee) return ee
+        } else if ("blocked" === je.status || null === this.deps.core) return null;
+        return this.policy = Me, this.handOver(), Re && this.refused ? fe : (this.joined = !0, this.offInThisGame = !Re, null)
       }
       async joinWithoutGame() {
         this.leave();
-        const PP = await this.pagePack;
-        if ("active" !== PP.status) return;
-        const JP = LP(PP);
-        JP !== this.policy && (this.policy = JP, this.handOver())
+        const ee = await this.pagePack;
+        if ("active" !== ee.status) return;
+        const Qe = me(ee);
+        Qe !== this.policy && (this.policy = Qe, this.handOver())
       }
-      async replay(PP) {
-        const JP = this.join(PP);
+      async replay(ee) {
+        const Qe = this.join(ee);
         this.replayGame = this.game;
-        const RP = await JP;
-        null === RP ? this.playable() : this.deps.failInGame(RP, !1)
+        const je = await Qe;
+        null === je ? this.playable() : this.deps.failInGame(je, !1)
       }
-      cantRun(PP, JP) {
+      cantRun(ee, Qe) {
         const {
-          core: RP,
-          noWebGpu: AP
+          core: je,
+          noWebGpu: le
         } = this.deps;
-        if ("blocked" === PP.status) {
-          return "shaderPack:failedUnchecked" === PP.messageKey && null === RP && AP.noAdapter ? AP.messageKey : PP.messageKey
+        if ("blocked" === ee.status) {
+          return "shaderPack:failedUnchecked" === ee.messageKey && null === je && le.noAdapter ? le.messageKey : ee.messageKey
         }
-        return this.refused || this.failedPolicies.has(JP) ? zP : null
+        return this.refused || this.failedPolicies.has(Qe) ? fe : null
       }
       runsInJoinedGame() {
         return this.joined && !this.offInThisGame
       }
       reachInJoinedGame() {
-        var PP;
-        return this.runsInJoinedGame() && "active" === (null === (PP = this.loaded) || void 0 === PP ? void 0 : PP.status) ? function(PP, JP) {
-          const RP = PP.filter((PP => (0, AP.s)([PP], JP))),
-            fP = PP => RP.some((JP => JP[PP]));
+        var ee;
+        return this.runsInJoinedGame() && "active" === (null === (ee = this.loaded) || void 0 === ee ? void 0 : ee.status) ? function(ee, Qe) {
+          const je = ee.filter((ee => (0, le.r)([ee], Qe))),
+            Me = ee => je.some((Qe => Qe[ee]));
           return {
-            sceneDepth: fP("sceneDepth"),
-            sunShadow: fP("sunShadow"),
-            airShadow: fP("airShadow")
+            sceneDepth: Me("sceneDepth"),
+            sunShadow: Me("sunShadow"),
+            airShadow: Me("airShadow")
           }
         }(this.loaded.pack.variants, this.policy) : null
       }
@@ -3817,752 +3817,752 @@ export const modules = {
       }
       playable() {
         if (this.joined && !this.playing)
-          if (this.playing = !0, this.failedWhileJoining) this.fail(zP);
+          if (this.playing = !0, this.failedWhileJoining) this.fail(fe);
           else {
-            null !== this.couldntRun ? this.notify(sP.b, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
-            for (const [PP, JP] of this.fallbackPolicies) JP.has(this.policy) && this.notifyFallback(PP)
+            null !== this.couldntRun ? this.notify(ae.b, this.couldntRun) : this.offInThisGame && this.notify("shaderPack:offInThisGame");
+            for (const [ee, Qe] of this.fallbackPolicies) Qe.has(this.policy) && this.notifyFallback(ee)
           }
       }
       leave() {
         this.game++, this.joined = !1, this.playing = !1, this.failedWhileJoining = !1, this.offInThisGame = !1, this.couldntRun = null, this.notified.clear()
       }
-      coreErrors(PP) {
+      coreErrors(ee) {
         for (const {
-            code: JP,
-            detail: RP
+            code: Qe,
+            detail: je
           }
-          of PP) {
-          if (JP !== SP.n.RenderShaderPackNotRun) continue;
-          const PP = 255 & RP;
-          switch (PP) {
-            case gP:
+          of ee) {
+          if (Qe !== Re.m.RenderShaderPackNotRun) continue;
+          const ee = 255 & je;
+          switch (ee) {
+            case Ke:
               this.refused = !0, this.failed();
               break;
-            case jP:
+            case ie:
               this.failedPolicies.add(this.policy), this.failed();
               break;
-            case vP:
-            case yP: {
-              const JP = PP === yP ? "sky" : "model";
-              let RP = this.fallbackPolicies.get(JP);
-              RP || (RP = new Set, this.fallbackPolicies.set(JP, RP)), RP.add(this.policy), this.playing && this.notifyFallback(JP);
+            case Ae:
+            case we: {
+              const Qe = ee === we ? "sky" : "model";
+              let je = this.fallbackPolicies.get(Qe);
+              je || (je = new Set, this.fallbackPolicies.set(Qe, je)), je.add(this.policy), this.playing && this.notifyFallback(Qe);
               break
             }
           }
         }
       }
       failed() {
-        this.joined && !this.offInThisGame && (this.playing ? this.fail(zP) : this.failedWhileJoining = !0)
+        this.joined && !this.offInThisGame && (this.playing ? this.fail(fe) : this.failedWhileJoining = !0)
       }
-      fail(PP) {
-        const JP = this.replayGame !== this.game;
-        this.leave(), this.deps.failInGame(PP, JP)
+      fail(ee) {
+        const Qe = this.replayGame !== this.game;
+        this.leave(), this.deps.failInGame(ee, Qe)
       }
-      notifyFallback(PP) {
-        this.notified.has(PP) || (this.notified.add(PP), this.notify(sP.f[PP].notice))
+      notifyFallback(ee) {
+        this.notified.has(ee) || (this.notified.add(ee), this.notify(ae.h[ee].notice))
       }
-      notify(PP, JP) {
-        const RP = this.game;
-        this.deps.notify(PP, (() => RP === this.game && this.joined), JP)
+      notify(ee, Qe) {
+        const je = this.game;
+        this.deps.notify(ee, (() => je === this.game && this.joined), Qe)
       }
       handOver() {
-        var PP;
+        var ee;
         const {
-          core: JP
+          core: Qe
         } = this.deps;
-        null !== JP && "active" === (null === (PP = this.loaded) || void 0 === PP ? void 0 : PP.status) && (IP(JP, {
+        null !== Qe && "active" === (null === (ee = this.loaded) || void 0 === ee ? void 0 : ee.status) && (oe(Qe, {
           ...this.loaded.pack,
           policy: this.policy
         }) || (this.refused = !0, this.deps.warn("the core refused the shader pack: the games it runs in fail", null)))
       }
-      handOverToPreviews(PP, JP) {
+      handOverToPreviews(ee, Qe) {
         const {
-          previews: RP
+          previews: je
         } = this.deps;
-        null !== RP && IP(RP, {
-          ...PP,
-          policy: JP
+        null !== je && oe(je, {
+          ...ee,
+          policy: Qe
         })
       }
-      homePolicy(PP) {
-        const JP = this.deps.likelyGame();
-        return null !== PP.harnessPolicy || null === JP ? Promise.resolve(LP(PP)) : this.policyOf(JP)
+      homePolicy(ee) {
+        const Qe = this.deps.likelyGame();
+        return null !== ee.harnessPolicy || null === Qe ? Promise.resolve(me(ee)) : this.policyOf(Qe)
       }
-      policyOf(PP) {
-        return this.deps.policyOf(PP).catch((PP => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", PP), xP)))
+      policyOf(ee) {
+        return this.deps.policyOf(ee).catch((ee => (this.deps.warn("the game's shader pack policy could not load: the policy of a game without one", ee), Pe)))
       }
     }
-    const ZP = "wasmShaderPackNotice";
+    const ce = "wasmShaderPackNotice";
 
-    function nP(PP, JP, AP, SP) {
-      return Promise.resolve().then((() => RP(5030))).then((JP => {
+    function ve(ee, Qe, le, Re) {
+      return Promise.resolve().then((() => je(5008))).then((Qe => {
         let {
-          noteShaderPackPresetRenderer: RP
-        } = JP;
-        RP((() => Promise.resolve(null !== PP)))
-      })).catch((PP => {
-        SP("the shader pack preset test could not load", PP)
-      })), fP.m.subscribe(ZP, (PP => {
+          noteShaderPackPresetRenderer: je
+        } = Qe;
+        je((() => Promise.resolve(null !== ee)))
+      })).catch((ee => {
+        Re("the shader pack preset test could not load", ee)
+      })), Me.i.subscribe(ce, (ee => {
         let {
-          translationKey: JP,
-          stillCurrent: RP,
-          reasonKey: AP
-        } = PP;
-        RP() && fP.m.lg("chat", (0, sP.j)(JP, AP))
-      })), new HP({
-        load: DP,
-        policyOf: TP,
-        likelyGame: GP.e,
-        core: PP,
-        previews: JP,
-        noWebGpu: AP,
-        notify: (PP, JP, RP) => {
-          const AP = {
-            translationKey: PP,
-            stillCurrent: JP,
-            reasonKey: RP
+          translationKey: Qe,
+          stillCurrent: je,
+          reasonKey: le
+        } = ee;
+        je() && Me.i.iK("chat", (0, ae.i)(Qe, le))
+      })), new pe({
+        load: Se,
+        policyOf: he,
+        likelyGame: ne.k,
+        core: ee,
+        previews: Qe,
+        noWebGpu: le,
+        notify: (ee, Qe, je) => {
+          const le = {
+            translationKey: ee,
+            stillCurrent: Qe,
+            reasonKey: je
           };
-          fP.m.lg(ZP, AP, !0)
+          Me.i.iK(ce, le, !0)
         },
-        failInGame: (PP, JP) => {
-          JP && RP.e(288).then((() => RP(43299))).then((PP => {
+        failInGame: (ee, Qe) => {
+          Qe && je.e(288).then((() => je(43241))).then((ee => {
             let {
-              reportShaderPackFailedInGame: JP
-            } = PP;
-            JP()
-          })).catch((PP => {
-            SP("the shader pack's failure could not be reported", PP)
-          })), fP.m.lg(sP.e, PP)
+              reportShaderPackFailedInGame: Qe
+            } = ee;
+            Qe()
+          })).catch((ee => {
+            Re("the shader pack's failure could not be reported", ee)
+          })), Me.i.iK(ae.d, ee)
         },
-        warn: SP
+        warn: Re
       })
     }
-    async function DP() {
+    async function Se() {
       const [{
-        shaderPackPage: PP,
-        harnessShaderPackMode: JP
+        shaderPackPage: ee,
+        harnessShaderPackMode: Qe
       }, {
-        shaderPackTextures: AP
-      }] = await Promise.all([Promise.resolve().then((() => RP(4989))), Promise.resolve().then((() => RP(5037)))]), fP = await PP.load();
-      return "active" !== fP.status ? fP : {
+        shaderPackTextures: le
+      }] = await Promise.all([Promise.resolve().then((() => je(4973))), Promise.resolve().then((() => je(5014)))]), Me = await ee.load();
+      return "active" !== Me.status ? Me : {
         status: "active",
         pack: {
-          variants: fP.pack.variants,
-          layers: AP().layers,
-          keepCircleShadows: fP.pack.keepCircleShadows
+          variants: Me.pack.variants,
+          layers: le().layers,
+          keepCircleShadows: Me.pack.keepCircleShadows
         },
-        harnessPolicy: JP()
+        harnessPolicy: Qe()
       }
     }
-    async function TP(PP) {
-      var JP;
+    async function he(ee) {
+      var Qe;
       const [{
-        shaderPackPage: AP,
-        harnessShaderPackMode: fP
+        shaderPackPage: le,
+        harnessShaderPackMode: Me
       }, {
-        getShaderPackPolicy: sP
-      }] = await Promise.all([Promise.resolve().then((() => RP(4989))), RP.e(122).then((() => RP(55246)))]);
-      return await AP.load(), null !== (JP = fP()) && void 0 !== JP ? JP : sP(PP)
+        getShaderPackPolicy: ae
+      }] = await Promise.all([Promise.resolve().then((() => je(4973))), je.e(122).then((() => je(54902)))]);
+      return await le.load(), null !== (Qe = Me()) && void 0 !== Qe ? Qe : ae(ee)
     }
   },
-  39828: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      h: () => pP,
-      l: () => lP,
-      m: () => wP,
-      q: () => IP,
-      t: () => jP
+  39800: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ne,
+      e: () => Ne,
+      h: () => Ye,
+      k: () => re,
+      n: () => oe,
+      r: () => ie
     });
-    var AP = RP(39530),
-      fP = RP(39830);
-    const sP = "atlas:",
-      SP = 3e4;
-    class GP extends Error {
-      constructor(PP, JP) {
-        super(`fetching ${PP} answered HTTP ${JP}`), this.url = PP, this.status = JP, this.name = "TerrainTextureFetchError"
+    var le = je(39464),
+      Me = je(39803);
+    const ae = "atlas:",
+      Re = 3e4;
+    class ne extends Error {
+      constructor(ee, Qe) {
+        super(`fetching ${ee} answered HTTP ${Qe}`), this.url = ee, this.status = Qe, this.name = "TerrainTextureFetchError"
       }
     }
 
-    function lP(PP) {
-      if (!PP.startsWith(sP)) return null;
-      const JP = Number(PP.slice(sP.length));
-      return Number.isInteger(JP) && JP >= 0 ? JP : null
+    function Ye(ee) {
+      if (!ee.startsWith(ae)) return null;
+      const Qe = Number(ee.slice(ae.length));
+      return Number.isInteger(Qe) && Qe >= 0 ? Qe : null
     }
-    async function wP() {
-      const PP = await RP.e(263).then((() => RP(37343)));
+    async function re() {
+      const ee = await je.e(263).then((() => je(37348)));
       return {
-        atlasSheets: PP.blockAtlasUrls,
-        texture: JP => {
-          var RP, AP, sP;
-          return null !== (RP = null !== (AP = null !== (sP = PP.animatedBlockTextures[JP]) && void 0 !== sP ? sP : PP.rotatedBlockTextures[JP]) && void 0 !== AP ? AP : fP.e[JP]) && void 0 !== RP ? RP : null
+        atlasSheets: ee.blockAtlasUrls,
+        texture: Qe => {
+          var je, le, ae;
+          return null !== (je = null !== (le = null !== (ae = ee.animatedBlockTextures[Qe]) && void 0 !== ae ? ae : ee.rotatedBlockTextures[Qe]) && void 0 !== le ? le : Me.d[Qe]) && void 0 !== je ? je : null
         }
       }
     }
-    async function IP(PP) {
-      const JP = new AbortController,
-        RP = setTimeout((() => {
-          JP.abort(new DOMException(`${PP} took over ${SP} ms`, "TimeoutError"))
-        }), SP);
-      let AP;
+    async function oe(ee) {
+      const Qe = new AbortController,
+        je = setTimeout((() => {
+          Qe.abort(new DOMException(`${ee} took over ${Re} ms`, "TimeoutError"))
+        }), Re);
+      let le;
       try {
-        const RP = await fetch(PP, {
-          signal: JP.signal
+        const je = await fetch(ee, {
+          signal: Qe.signal
         });
-        if (!RP.ok) throw new GP(PP, RP.status);
-        AP = await RP.blob()
+        if (!je.ok) throw new ne(ee, je.status);
+        le = await je.blob()
       } finally {
-        clearTimeout(RP)
+        clearTimeout(je)
       }
-      const fP = await createImageBitmap(AP, {
+      const Me = await createImageBitmap(le, {
         premultiplyAlpha: "none",
         colorSpaceConversion: "none"
       });
       try {
-        return jP(fP)
+        return ie(Me)
       } finally {
-        fP.close()
+        Me.close()
       }
     }
-    const gP = 8192;
+    const Ke = 8192;
 
-    function jP(PP) {
+    function ie(ee) {
       const {
-        width: JP,
-        height: RP
-      } = PP, fP = Math.max(1, Math.min(RP, gP)), sP = (0, AP.d)(JP, fP, {
+        width: Qe,
+        height: je
+      } = ee, Me = Math.max(1, Math.min(je, Ke)), ae = (0, le.f)(Qe, Me, {
         willReadFrequently: !0
       });
-      if (!sP) throw new Error("no 2D context to read the texture back");
-      sP.globalCompositeOperation = "copy";
-      const SP = new Uint8Array(JP * RP * 4);
-      for (let AP = 0; AP < RP; AP += fP) {
-        const GP = Math.min(fP, RP - AP);
-        sP.drawImage(PP, 0, AP, JP, GP, 0, 0, JP, GP), SP.set(sP.getImageData(0, 0, JP, GP).data, AP * JP * 4)
+      if (!ae) throw new Error("no 2D context to read the texture back");
+      ae.globalCompositeOperation = "copy";
+      const Re = new Uint8Array(Qe * je * 4);
+      for (let le = 0; le < je; le += Me) {
+        const ne = Math.min(Me, je - le);
+        ae.drawImage(ee, 0, le, Qe, ne, 0, 0, Qe, ne), Re.set(ae.getImageData(0, 0, Qe, ne).data, le * Qe * 4)
       }
       return {
-        width: JP,
-        height: RP,
-        pixels: SP
+        width: Qe,
+        height: je,
+        pixels: Re
       }
     }
-    async function vP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : IP;
-      const AP = [],
-        fP = await Promise.all(PP.map((async PP => {
-          var fP, SP;
-          const GP = null !== (fP = null === (SP = JP.decoded) || void 0 === SP ? void 0 : SP.call(JP, PP)) && void 0 !== fP ? fP : null,
-            wP = null === GP ? function(PP, JP) {
-              if (PP.startsWith(sP)) {
-                var RP;
-                const AP = lP(PP);
-                return null === AP ? null : null !== (RP = JP.atlasSheets[AP]) && void 0 !== RP ? RP : null
+    async function Ae(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : oe;
+      const le = [],
+        Me = await Promise.all(ee.map((async ee => {
+          var Me, Re;
+          const ne = null !== (Me = null === (Re = Qe.decoded) || void 0 === Re ? void 0 : Re.call(Qe, ee)) && void 0 !== Me ? Me : null,
+            re = null === ne ? function(ee, Qe) {
+              if (ee.startsWith(ae)) {
+                var je;
+                const le = Ye(ee);
+                return null === le ? null : null !== (je = Qe.atlasSheets[le]) && void 0 !== je ? je : null
               }
-              return JP.texture(PP)
-            }(PP, JP) : null,
-            IP = null !== GP && void 0 !== GP ? GP : null === wP ? null : RP(wP);
-          if (null === IP) return AP.push({
-            name: PP,
-            url: wP,
-            error: new Error(`no URL for terrain texture ${PP}`)
+              return Qe.texture(ee)
+            }(ee, Qe) : null,
+            oe = null !== ne && void 0 !== ne ? ne : null === re ? null : je(re);
+          if (null === oe) return le.push({
+            name: ee,
+            url: re,
+            error: new Error(`no URL for terrain texture ${ee}`)
           }), null;
           try {
-            const JP = await IP;
-            if (JP.pixels.byteLength !== JP.width * JP.height * 4) throw new Error(`decoded ${JP.pixels.byteLength} bytes for ${JP.width}x${JP.height} texels`);
+            const Qe = await oe;
+            if (Qe.pixels.byteLength !== Qe.width * Qe.height * 4) throw new Error(`decoded ${Qe.pixels.byteLength} bytes for ${Qe.width}x${Qe.height} texels`);
             return {
-              name: PP,
-              texture: JP
+              name: ee,
+              texture: Qe
             }
-          } catch (gP) {
-            return AP.push({
-              name: PP,
-              url: wP,
-              error: gP
+          } catch (Ke) {
+            return le.push({
+              name: ee,
+              url: re,
+              error: Ke
             }), null
           }
         }))),
-        SP = fP.filter((PP => null !== PP)),
-        GP = new Uint32Array(2 * SP.length);
-      SP.forEach(((PP, JP) => {
+        Re = Me.filter((ee => null !== ee)),
+        ne = new Uint32Array(2 * Re.length);
+      Re.forEach(((ee, Qe) => {
         let {
-          texture: RP
-        } = PP;
-        GP[2 * JP] = RP.width, GP[2 * JP + 1] = RP.height
+          texture: je
+        } = ee;
+        ne[2 * Qe] = je.width, ne[2 * Qe + 1] = je.height
       }));
       return {
         handOver: {
-          names: SP.map((PP => {
+          names: Re.map((ee => {
             let {
-              name: JP
-            } = PP;
-            return JP
+              name: Qe
+            } = ee;
+            return Qe
           })),
-          textures: SP.map((PP => {
+          textures: Re.map((ee => {
             let {
-              texture: JP
-            } = PP;
-            return JP.pixels
+              texture: Qe
+            } = ee;
+            return Qe.pixels
           })),
-          sizes: GP
+          sizes: ne
         },
-        failures: AP
+        failures: le
       }
     }
-    const yP = [2e3, 1e4, 3e4, 6e4, 12e4];
+    const we = [2e3, 1e4, 3e4, 6e4, 12e4];
 
-    function zP() {}
-    class pP {
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : yP,
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
-        this.core = PP, this.retryMs = JP, this.keepBelow = RP, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
+    function fe() {}
+    class Ne {
+      constructor(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : we,
+          je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1048576;
+        this.core = ee, this.retryMs = Qe, this.keepBelow = je, this.started = 0, this.landed = 0, this.current = null, this.restoring = null
       }
-      async swap(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wP,
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const AP = ++this.started,
-          fP = {
-            decode: RP.decode,
-            wholeAtlas: RP.wholeAtlas
+      async swap(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : re,
+          je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const le = ++this.started,
+          Me = {
+            decode: je.decode,
+            wholeAtlas: je.wholeAtlas
           };
-        return this.loadAndHandOver(JP, fP, PP, (() => {
-          var PP;
-          return AP < this.landed || !1 === (null === (PP = RP.wanted) || void 0 === PP ? void 0 : PP.call(RP))
+        return this.loadAndHandOver(Qe, Me, ee, (() => {
+          var ee;
+          return le < this.landed || !1 === (null === (ee = je.wanted) || void 0 === ee ? void 0 : ee.call(je))
         }), {
-          onTaken: (PP, RP) => {
-            this.landed = AP, this.current = {
-              mine: AP,
-              sources: JP,
-              load: fP,
-              jg: PP,
-              failed: RP
+          onTaken: (ee, je) => {
+            this.landed = le, this.current = {
+              mine: le,
+              sources: Qe,
+              load: Me,
+              fK: ee,
+              failed: je
             }
           }
         })
       }
-      restore(PP) {
-        var JP;
-        const RP = this.current;
-        if (null === RP) return Promise.resolve(null);
-        if ((null === (JP = this.restoring) || void 0 === JP ? void 0 : JP.mine) === RP.mine) return this.restoring.done;
-        const AP = {
-          mine: RP.mine,
-          done: this.restoreLanded(RP, PP).finally((() => {
-            this.restoring === AP && (this.restoring = null)
+      restore(ee) {
+        var Qe;
+        const je = this.current;
+        if (null === je) return Promise.resolve(null);
+        if ((null === (Qe = this.restoring) || void 0 === Qe ? void 0 : Qe.mine) === je.mine) return this.restoring.done;
+        const le = {
+          mine: je.mine,
+          done: this.restoreLanded(je, ee).finally((() => {
+            this.restoring === le && (this.restoring = null)
           }))
         };
-        return this.restoring = AP, AP.done
+        return this.restoring = le, le.done
       }
-      async restoreLanded(PP, JP) {
-        const RP = () => this.landed !== PP.mine,
+      async restoreLanded(ee, Qe) {
+        const je = () => this.landed !== ee.mine,
           {
-            jg: AP
-          } = PP;
-        if (null !== AP) return this.stopped() ? null : this.core.setTerrainTextures(AP.names, AP.textures, AP.sizes);
-        let fP = JP;
-        for (let sP = 0;; sP++) {
-          const JP = this.retryMs.at(sP),
-            AP = {
-              allOrNothingExcept: void 0 === JP ? void 0 : PP.failed
+            fK: le
+          } = ee;
+        if (null !== le) return this.stopped() ? null : this.core.setTerrainTextures(le.names, le.textures, le.sizes);
+        let Me = Qe;
+        for (let ae = 0;; ae++) {
+          const Qe = this.retryMs.at(ae),
+            le = {
+              allOrNothingExcept: void 0 === Qe ? void 0 : ee.failed
             },
-            SP = await this.loadAndHandOver(PP.sources, PP.load, fP, RP, AP);
-          if (!1 !== SP || void 0 === JP || this.stopped()) return SP;
-          if (fP = zP, await new Promise((PP => {
-              setTimeout(PP, JP)
-            })), RP()) return null
+            Re = await this.loadAndHandOver(ee.sources, ee.load, Me, je, le);
+          if (!1 !== Re || void 0 === Qe || this.stopped()) return Re;
+          if (Me = fe, await new Promise((ee => {
+              setTimeout(ee, Qe)
+            })), je()) return null
         }
       }
       stopped() {
         return !0 === this.core.isStopped
       }
-      async loadAndHandOver(PP, JP, RP, AP) {
-        let fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      async loadAndHandOver(ee, Qe, je, le) {
+        let Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
         if (this.stopped()) return null;
-        const sP = this.core.terrainTextureNames();
-        var SP;
-        if (0 === sP.length) return null === (SP = fP.onTaken) || void 0 === SP || SP.call(fP, null, new Set), !0;
-        let GP, wP;
+        const ae = this.core.terrainTextureNames();
+        var Re;
+        if (0 === ae.length) return null === (Re = Me.onTaken) || void 0 === Re || Re.call(Me, null, new Set), !0;
+        let ne, re;
         try {
-          GP = await PP(), wP = await vP(sP, GP, JP.decode)
-        } catch (pP) {
-          return AP() ? null : (RP({
+          ne = await ee(), re = await Ae(ae, ne, Qe.decode)
+        } catch (Ne) {
+          return le() ? null : (je({
             name: null,
             url: null,
-            error: pP
+            error: Ne
           }), !1)
         }
-        if (AP() || this.stopped()) return null;
-        for (const lP of wP.failures) RP(lP);
-        const IP = fP.allOrNothingExcept;
-        if (void 0 !== IP && wP.failures.some((PP => {
+        if (le() || this.stopped()) return null;
+        for (const Ye of re.failures) je(Ye);
+        const oe = Me.allOrNothingExcept;
+        if (void 0 !== oe && re.failures.some((ee => {
             let {
-              name: JP
-            } = PP;
-            return null === JP || !IP.has(JP)
-          })) || !0 === JP.wholeAtlas && wP.failures.some((PP => {
+              name: Qe
+            } = ee;
+            return null === Qe || !oe.has(Qe)
+          })) || !0 === Qe.wholeAtlas && re.failures.some((ee => {
             let {
-              name: JP
-            } = PP;
-            return null === JP || null !== lP(JP)
+              name: Qe
+            } = ee;
+            return null === Qe || null !== Ye(Qe)
           }))) return !1;
         const {
-          handOver: gP
-        } = wP, jP = function(PP) {
-          return PP.textures.reduce(((PP, JP) => PP + JP.byteLength), 0)
-        }(gP) < this.keepBelow, yP = this.core.setTerrainTextures(gP.names, gP.textures, gP.sizes, jP ? void 0 : () => {
-          !async function(PP, JP) {
-            await JP;
+          handOver: Ke
+        } = re, ie = function(ee) {
+          return ee.textures.reduce(((ee, Qe) => ee + Qe.byteLength), 0)
+        }(Ke) < this.keepBelow, we = this.core.setTerrainTextures(Ke.names, Ke.textures, Ke.sizes, ie ? void 0 : () => {
+          !async function(ee, Qe) {
+            await Qe;
             for (const {
-                buffer: AP
+                buffer: le
               }
-              of PP) {
-              const PP = AP;
-              var RP;
-              if (!PP.detached) null === (RP = PP.transfer) || void 0 === RP || RP.call(PP, 0)
+              of ee) {
+              const ee = le;
+              var je;
+              if (!ee.detached) null === (je = ee.transfer) || void 0 === je || je.call(ee, 0)
             }
-          }(gP.textures, GP.heldUntil)
+          }(Ke.textures, ne.heldUntil)
         });
-        if (yP) {
-          var zP;
-          const PP = new Set(wP.failures.flatMap((PP => {
+        if (we) {
+          var fe;
+          const ee = new Set(re.failures.flatMap((ee => {
             let {
-              name: JP
-            } = PP;
-            return null === JP ? [] : [JP]
+              name: Qe
+            } = ee;
+            return null === Qe ? [] : [Qe]
           })));
-          null === (zP = fP.onTaken) || void 0 === zP || zP.call(fP, jP ? gP : null, PP)
+          null === (fe = Me.onTaken) || void 0 === fe || fe.call(Me, ie ? Ke : null, ee)
         }
-        return yP
+        return we
       }
     }
   },
-  37030: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => wP,
-      h: () => jP,
-      l: () => IP
+  37031: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => re,
+      f: () => ie,
+      j: () => oe
     });
-    var AP = RP(940),
-      fP = RP(115),
-      sP = RP(823),
-      SP = RP(1049);
-    const GP = new Set(["mali_bifrost"]);
+    var le = je(909),
+      Me = je(117),
+      ae = je(791),
+      Re = je(1009);
+    const ne = new Set(["mali_bifrost"]);
 
-    function lP() {
+    function Ye() {
       return !1
     }
 
-    function wP() {
-      if (SP.h) return;
-      const PP = (0, fP.pageOperatingSystem)();
-      if ("android" !== PP && "windows" !== PP) return;
-      if ("windows" === PP) {
-        if ((0, SP.d)("webgl_default")) return;
-        return PP => "qualcomm" === (0, fP.normaliseGpuVendor)((0, sP.b)(PP).vendor)
+    function re() {
+      if (Re.f) return;
+      const ee = (0, Me.pageOperatingSystem)();
+      if ("android" !== ee && "windows" !== ee) return;
+      if ("windows" === ee) {
+        if ((0, Re.d)("webgl_default")) return;
+        return ee => "qualcomm" === (0, Me.normaliseGpuVendor)((0, ae.c)(ee).vendor)
       }
-      const JP = (0, AP.m)();
-      return null !== JP && GP.has(JP) ? (0, SP.d)("bifrost_webgl2") ? void 0 : PP => (0, AP.k)((0, sP.b)(PP).vendor, JP) : (0, SP.d)("webgl_default") ? void 0 : lP
+      const Qe = (0, le.q)();
+      return null !== Qe && ne.has(Qe) ? (0, Re.d)("bifrost_webgl2") ? void 0 : ee => (0, le.m)((0, ae.c)(ee).vendor, Qe) : (0, Re.d)("webgl_default") ? void 0 : Ye
     }
 
-    function IP(PP, JP) {
-      return "override" === PP ? () => !0 : "setting" === PP ? gP : JP()
+    function oe(ee, Qe) {
+      return "override" === ee ? () => !0 : "setting" === ee ? Ke : Qe()
     }
 
-    function gP(PP) {
+    function Ke(ee) {
       const {
-        vendor: JP,
-        architecture: RP
-      } = (0, sP.b)(PP);
-      return "powervr_rogue" !== (0, AP.f)(JP, RP) || "powervr_b_d" === (0, AP.m)()
+        vendor: Qe,
+        architecture: je
+      } = (0, ae.c)(ee);
+      return "powervr_rogue" !== (0, le.h)(Qe, je) || "powervr_b_d" === (0, le.q)()
     }
-    async function jP(PP) {
+    async function ie(ee) {
       try {
-        const JP = IP(PP ? "setting" : "default", wP),
-          RP = navigator.gpu;
-        if (void 0 === JP || JP === lP || void 0 === RP) return !1;
-        const AP = await (0, sP.o)(RP, {
+        const Qe = oe(ee ? "setting" : "default", re),
+          je = navigator.gpu;
+        if (void 0 === Qe || Qe === Ye || void 0 === je) return !1;
+        const le = await (0, ae.r)(je, {
           seed: !1,
-          compatibility: JP
+          compatibility: Qe
         });
-        return "string" !== typeof AP && AP.compatibility && !(0, sP.i)(AP.adapter)
-      } catch (JP) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", JP), !1
+        return "string" !== typeof le && le.compatibility && !(0, ae.j)(le.adapter)
+      } catch (Qe) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", Qe), !1
       }
     }
   },
-  39743: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => lP,
-      e: () => wP
+  39687: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Ye,
+      f: () => re
     });
-    var AP = RP(115),
-      fP = RP(6006);
-    const sP = "webgpuPipeline";
+    var le = je(117),
+      Me = je(5969);
+    const ae = "webgpuPipeline";
 
-    function SP(PP) {
-      return PP.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
+    function Re(ee) {
+      return ee.split(".").slice(0, 2).join("_").replace(/[^0-9_]/g, "")
     }
-    let GP = null;
+    let ne = null;
 
-    function lP() {
-      if (null === GP) try {
-        PP = (0, AP.getBrowserName)(), JP = (0, AP.getBrowserVersion)(), RP = (0, AP.getOperatingSystem)(), fP = (0, AP.getOperatingSystemVersion)(), GP = `${PP.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===JP?"unknown":SP(JP)}-${RP}${void 0===fP?"":`_${SP(fP)}`}`
-      } catch (sP) {
-        console.warn("The user agent couldn't be read for its browser code", sP), GP = "unknown"
+    function Ye() {
+      if (null === ne) try {
+        ee = (0, le.getBrowserName)(), Qe = (0, le.getBrowserVersion)(), je = (0, le.getOperatingSystem)(), Me = (0, le.getOperatingSystemVersion)(), ne = `${ee.toLowerCase().replace(/[^a-z0-9]/g,"")}_${void 0===Qe?"unknown":Re(Qe)}-${je}${void 0===Me?"":`_${Re(Me)}`}`
+      } catch (ae) {
+        console.warn("The user agent couldn't be read for its browser code", ae), ne = "unknown"
       }
-      var PP, JP, RP, fP;
-      return GP
+      var ee, Qe, je, Me;
+      return ne
     }
 
-    function wP() {
-      let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
-      const JP = `WGPU-${lP()}`,
-        AP = (PP, AP) => {
+    function re() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GPUDevice.prototype;
+      const Qe = `WGPU-${Ye()}`,
+        le = (ee, le) => {
           const {
-            reason: SP,
-            message: GP
-          } = AP, lP = String(GP);
-          if ((0, fP.p)(SP, lP)) return;
-          const wP = {
-            pipeline: null !== PP && void 0 !== PP ? PP : "",
-            reason: String(SP),
-            browserMessage: lP
+            reason: Re,
+            message: ne
+          } = le, Ye = String(ne);
+          if ((0, Me.s)(Re, Ye)) return;
+          const re = {
+            pipeline: null !== ee && void 0 !== ee ? ee : "",
+            reason: String(Re),
+            browserMessage: Ye
           };
-          Promise.resolve().then((() => RP(39731))).then((PP => {
+          Promise.resolve().then((() => je(39667))).then((ee => {
             let {
-              reportCrash: RP
-            } = PP;
-            RP({
+              reportCrash: je
+            } = ee;
+            je({
               kind: "coreError",
-              code: JP,
-              site: sP,
+              code: Qe,
+              site: ae,
               fatal: !1,
-              message: `${wP.pipeline} ${wP.reason}: ${wP.browserMessage}`,
-              details: wP,
-              error: AP
+              message: `${re.pipeline} ${re.reason}: ${re.browserMessage}`,
+              details: re,
+              error: le
             })
-          })).catch((PP => {
-            console.warn("A rejected WebGPU pipeline compile couldn't be reported", PP)
+          })).catch((ee => {
+            console.warn("A rejected WebGPU pipeline compile couldn't be reported", ee)
           }))
         },
-        SP = PP.createRenderPipelineAsync;
-      PP.createRenderPipelineAsync = function(PP) {
-        return SP.call(this, PP).catch((JP => {
-          throw AP(PP.label, JP), JP
+        Re = ee.createRenderPipelineAsync;
+      ee.createRenderPipelineAsync = function(ee) {
+        return Re.call(this, ee).catch((Qe => {
+          throw le(ee.label, Qe), Qe
         }))
       };
-      const GP = PP.createComputePipelineAsync;
-      PP.createComputePipelineAsync = function(PP) {
-        return GP.call(this, PP).catch((JP => {
-          throw AP(PP.label, JP), JP
+      const ne = ee.createComputePipelineAsync;
+      ee.createComputePipelineAsync = function(ee) {
+        return ne.call(this, ee).catch((Qe => {
+          throw le(ee.label, Qe), Qe
         }))
       }
     }
   },
-  39683: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      h: () => lP
+  39614: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ne,
+      f: () => Ye
     });
-    var AP = RP(825);
-    let fP = !1;
+    var le = je(795);
+    let Me = !1;
 
-    function sP() {
-      let PP = null;
+    function ae() {
+      let ee = null;
       try {
-        return PP = document.createElement("canvas").getContext("webgl2"), null !== PP
+        return ee = document.createElement("canvas").getContext("webgl2"), null !== ee
       } catch {
         return !1
       } finally {
         try {
-          var JP, RP;
-          null === (JP = PP) || void 0 === JP || null === (RP = JP.getExtension("WEBGL_lose_context")) || void 0 === RP || RP.loseContext()
+          var Qe, je;
+          null === (Qe = ee) || void 0 === Qe || null === (je = Qe.getExtension("WEBGL_lose_context")) || void 0 === je || je.loseContext()
         } catch {}
       }
     }
 
-    function SP() {
-      "hidden" === document.visibilityState && (fP = !1, document.removeEventListener("visibilitychange", SP))
+    function Re() {
+      "hidden" === document.visibilityState && (Me = !1, document.removeEventListener("visibilitychange", Re))
     }
 
-    function GP() {
-      fP || "visible" !== document.visibilityState || !(0, AP.s)() && !sP() || (fP = !0, document.addEventListener("visibilitychange", SP))
+    function ne() {
+      Me || "visible" !== document.visibilityState || !(0, le.i)() && !ae() || (Me = !0, document.addEventListener("visibilitychange", Re))
     }
 
-    function lP() {
-      return fP || sP()
+    function Ye() {
+      return Me || ae()
     }
   },
-  8736: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => iP,
-      f: () => WP,
-      h: () => hP,
-      j: () => TP
+  8669: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => te,
+      c: () => Be,
+      e: () => Ge,
+      i: () => he
     });
-    var AP = RP(8741);
-    const fP = 8,
-      sP = 3,
-      SP = 1,
-      GP = 2,
-      lP = 4,
-      wP = 8,
-      IP = 16,
-      gP = 32,
-      jP = 64,
-      vP = 128,
-      yP = 256,
-      zP = 512,
-      pP = 1024,
-      xP = 2048,
-      LP = 16384,
-      HP = 32768,
-      ZP = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", AP.l, AP.i];
+    var le = je(8677);
+    const Me = 8,
+      ae = 3,
+      Re = 1,
+      ne = 2,
+      Ye = 4,
+      re = 8,
+      oe = 16,
+      Ke = 32,
+      ie = 64,
+      Ae = 128,
+      we = 256,
+      fe = 512,
+      Ne = 1024,
+      Pe = 2048,
+      me = 16384,
+      pe = 32768,
+      ce = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", le.m, le.k];
 
-    function nP(PP) {
-      if (!PP) return 0;
-      const JP = ZP.indexOf(PP);
-      if (JP <= 0) throw new Error(`"${PP}" is not a shader pack hook function`);
-      return JP
+    function ve(ee) {
+      if (!ee) return 0;
+      const Qe = ce.indexOf(ee);
+      if (Qe <= 0) throw new Error(`"${ee}" is not a shader pack hook function`);
+      return Qe
     }
 
-    function DP(PP) {
-      if (0 === PP) return null;
-      const JP = ZP[PP];
-      if (void 0 === JP) throw new Error(`${PP} is not a shader pack hook function id`);
-      return JP
+    function Se(ee) {
+      if (0 === ee) return null;
+      const Qe = ce[ee];
+      if (void 0 === Qe) throw new Error(`${ee} is not a shader pack hook function id`);
+      return Qe
     }
 
-    function TP(PP) {
-      const JP = AP.c.length;
+    function he(ee) {
+      const Qe = le.e.length;
       return {
-        strict: PP >= JP,
-        program: AP.c[PP % JP]
+        strict: ee >= Qe,
+        program: le.e[ee % Qe]
       }
     }
 
-    function hP(PP) {
-      return Number(PP.strict) * AP.c.length + AP.c.indexOf(PP.program)
+    function Ge(ee) {
+      return Number(ee.strict) * le.e.length + le.e.indexOf(ee.program)
     }
 
-    function aP(PP) {
-      return "" === PP ? [] : PP.split(" ")
+    function Fe(ee) {
+      return "" === ee ? [] : ee.split(" ")
     }
 
-    function YP(PP) {
-      if (null === PP) return 0;
-      if (PP === AP.l) return yP;
-      if (PP === AP.i) return zP;
-      throw new Error(`"${PP}" is not what bloxdSky calls`)
+    function ge(ee) {
+      if (null === ee) return 0;
+      if (ee === le.m) return we;
+      if (ee === le.k) return fe;
+      throw new Error(`"${ee}" is not what bloxdSky calls`)
     }
 
-    function iP(PP) {
-      const JP = {
-        variantFlags: new Uint16Array(fP),
-        hooks: new Uint8Array(fP * sP),
-        moduleCodes: Array(fP).fill(""),
-        reads: Array(2 * fP).fill("")
+    function te(ee) {
+      const Qe = {
+        variantFlags: new Uint16Array(Me),
+        hooks: new Uint8Array(Me * ae),
+        moduleCodes: Array(Me).fill(""),
+        reads: Array(2 * Me).fill("")
       };
-      for (const RP of PP) {
-        const PP = hP(RP.key),
-          AP = (PP, JP) => null === RP.hooks.surface || RP.reads.fragment.includes(PP) ? 0 : JP;
-        JP.variantFlags[PP] = (RP.sceneDepth ? SP : 0) | (RP.movesVertices ? GP : 0) | (RP.sunShadow ? lP : 0) | (RP.airShadow ? wP : 0) | (RP.discards ? IP : 0) | AP("localPosition", gP) | AP("enchantSpeed", jP) | AP("enchantTier", vP) | YP(RP.sky) | (RP.noise ? pP : 0) | (RP.stars ? xP : 0) | (RP.texel ? LP : 0) | (RP.skyCells ? HP : 0), JP.hooks[PP * sP] = nP(RP.hooks.vertex), JP.hooks[PP * sP + 1] = nP(RP.hooks.surface), JP.hooks[PP * sP + 2] = nP(RP.hooks.light), JP.moduleCodes[PP] = RP.moduleCode, JP.reads[2 * PP] = RP.reads.vertex.join(" "), JP.reads[2 * PP + 1] = RP.reads.fragment.join(" ")
+      for (const je of ee) {
+        const ee = Ge(je.key),
+          le = (ee, Qe) => null === je.hooks.surface || je.reads.fragment.includes(ee) ? 0 : Qe;
+        Qe.variantFlags[ee] = (je.sceneDepth ? Re : 0) | (je.movesVertices ? ne : 0) | (je.sunShadow ? Ye : 0) | (je.airShadow ? re : 0) | (je.discards ? oe : 0) | le("localPosition", Ke) | le("enchantSpeed", ie) | le("enchantTier", Ae) | ge(je.sky) | (je.noise ? Ne : 0) | (je.stars ? Pe : 0) | (je.texel ? me : 0) | (je.skyCells ? pe : 0), Qe.hooks[ee * ae] = ve(je.hooks.vertex), Qe.hooks[ee * ae + 1] = ve(je.hooks.surface), Qe.hooks[ee * ae + 2] = ve(je.hooks.light), Qe.moduleCodes[ee] = je.moduleCode, Qe.reads[2 * ee] = je.reads.vertex.join(" "), Qe.reads[2 * ee + 1] = je.reads.fragment.join(" ")
       }
-      if (PP.some((PP => void 0 !== PP.retryModuleCode))) {
-        const RP = Array(fP).fill("");
-        for (const JP of PP) RP[hP(JP.key)] = JP.retryModuleCode ?? "";
-        JP.moduleCodes.push(...RP)
+      if (ee.some((ee => void 0 !== ee.retryModuleCode))) {
+        const je = Array(Me).fill("");
+        for (const Qe of ee) je[Ge(Qe.key)] = Qe.retryModuleCode ?? "";
+        Qe.moduleCodes.push(...je)
       }
-      return JP
+      return Qe
     }
 
-    function WP(PP) {
+    function Be(ee) {
       const {
-        hooks: JP,
-        moduleCodes: RP,
-        reads: gP
-      } = PP;
-      return Array.from(PP.variantFlags, ((PP, jP) => {
-        const vP = jP * sP,
-          ZP = RP[fP + jP];
+        hooks: Qe,
+        moduleCodes: je,
+        reads: Ke
+      } = ee;
+      return Array.from(ee.variantFlags, ((ee, ie) => {
+        const Ae = ie * ae,
+          ce = je[Me + ie];
         return {
-          key: TP(jP),
+          key: he(ie),
           hooks: {
-            vertex: DP(JP[vP]),
-            surface: DP(JP[vP + 1]),
-            light: DP(JP[vP + 2])
+            vertex: Se(Qe[Ae]),
+            surface: Se(Qe[Ae + 1]),
+            light: Se(Qe[Ae + 2])
           },
-          moduleCode: RP[jP],
-          sceneDepth: 0 !== (PP & SP),
-          sunShadow: 0 !== (PP & lP),
-          airShadow: 0 !== (PP & wP),
-          movesVertices: 0 !== (PP & GP),
-          discards: 0 !== (PP & IP),
-          sky: 0 !== (PP & yP) ? AP.l : 0 !== (PP & zP) ? AP.i : null,
-          noise: 0 !== (PP & pP),
-          stars: 0 !== (PP & xP),
-          texel: 0 !== (PP & LP),
-          skyCells: 0 !== (PP & HP),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(RP[jP]),
+          moduleCode: je[ie],
+          sceneDepth: 0 !== (ee & Re),
+          sunShadow: 0 !== (ee & Ye),
+          airShadow: 0 !== (ee & re),
+          movesVertices: 0 !== (ee & ne),
+          discards: 0 !== (ee & oe),
+          sky: 0 !== (ee & we) ? le.m : 0 !== (ee & fe) ? le.k : null,
+          noise: 0 !== (ee & Ne),
+          stars: 0 !== (ee & Pe),
+          texel: 0 !== (ee & me),
+          skyCells: 0 !== (ee & pe),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(je[ie]),
           reads: {
-            vertex: aP(gP[2 * jP]),
-            fragment: aP(gP[2 * jP + 1])
+            vertex: Fe(Ke[2 * ie]),
+            fragment: Fe(Ke[2 * ie + 1])
           },
-          ...ZP ? {
-            retryModuleCode: ZP
+          ...ce ? {
+            retryModuleCode: ce
           } : {}
         }
       }))
     }
   },
-  39813: (PP, JP, RP) => {
-    RP.d(JP, {
-      C: () => HP,
-      F: () => pP,
-      I: () => xP,
-      J: () => LP,
-      b: () => fP,
-      e: () => AP,
-      f: () => zP,
-      g: () => vP,
-      k: () => ZP,
-      l: () => IP,
-      n: () => gP,
-      q: () => sP,
-      u: () => wP,
-      w: () => GP,
-      x: () => lP,
-      z: () => SP
+  39769: (ee, Qe, je) => {
+    je.d(Qe, {
+      A: () => ne,
+      C: () => Ye,
+      E: () => Re,
+      F: () => pe,
+      J: () => Ne,
+      M: () => Pe,
+      N: () => me,
+      c: () => Me,
+      f: () => le,
+      i: () => fe,
+      l: () => Ae,
+      n: () => ce,
+      r: () => oe,
+      v: () => Ke,
+      x: () => ae,
+      y: () => re
     });
-    const AP = 3,
-      fP = 0,
-      sP = 1,
-      SP = 2,
-      GP = {
+    const le = 3,
+      Me = 0,
+      ae = 1,
+      Re = 2,
+      ne = {
         uniform: 3,
-        uj: 4,
+        wA: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      lP = 10,
-      wP = {
+      Ye = 10,
+      re = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      IP = {
+      oe = {
         texture: 14,
         sampler: 15
       },
-      gP = 256,
-      jP = "BloxdPackInputs",
-      vP = "bloxdPackInputs",
-      yP = [{
+      Ke = 256,
+      ie = "BloxdPackInputs",
+      Ae = "bloxdPackInputs",
+      we = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -4587,91 +4587,91 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      zP = 80;
+      fe = 80;
 
-    function pP() {
-      const PP = yP.map((PP => {
+    function Ne() {
+      const ee = we.map((ee => {
           let {
-            name: JP,
-            type: RP
-          } = PP;
-          return `    ${JP}: ${RP},\n`
+            name: Qe,
+            type: je
+          } = ee;
+          return `    ${Qe}: ${je},\n`
         })).join(""),
-        JP = `@group(${AP})`,
-        RP = IP;
-      return `struct ${jP} {\n${PP}}\n${JP} @binding(${fP}) var<uniform> ${vP}: ${jP};\n${JP} @binding(${RP.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${JP} @binding(${RP.sampler}) var bloxdNoiseSampler: sampler;\n`
+        Qe = `@group(${le})`,
+        je = oe;
+      return `struct ${ie} {\n${ee}}\n${Qe} @binding(${Me}) var<uniform> ${Ae}: ${ie};\n${Qe} @binding(${je.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${Qe} @binding(${je.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function xP() {
-      const PP = new Uint8Array(gP * gP * 4);
-      for (let JP = 0; JP < PP.length; JP++) {
-        let RP = JP ^ JP >>> 16;
-        RP = Math.imul(RP, 2146121005), RP ^= RP >>> 15, RP = Math.imul(RP, 2221713035), PP[JP] = (RP ^ RP >>> 16) >>> 24
+    function Pe() {
+      const ee = new Uint8Array(Ke * Ke * 4);
+      for (let Qe = 0; Qe < ee.length; Qe++) {
+        let je = Qe ^ Qe >>> 16;
+        je = Math.imul(je, 2146121005), je ^= je >>> 15, je = Math.imul(je, 2221713035), ee[Qe] = (je ^ je >>> 16) >>> 24
       }
-      return PP
+      return ee
     }
 
-    function LP(PP, JP) {
-      const RP = new DataView(PP, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, zP),
-        [AP, fP, sP, SP, GP, lP] = yP;
-      RP.setFloat32(AP.offset, JP.seconds, !0), RP.setUint32(fP.offset, JP.lit ? 1 : 0, !0);
-      for (let wP = 0; wP < 3; wP++) RP.setInt32(sP.offset + 4 * wP, JP.renderOffset[wP], !0), RP.setFloat32(SP.offset + 4 * wP, JP.sunDirection[wP], !0), RP.setFloat32(GP.offset + 4 * wP, JP.eyePosition[wP], !0), RP.setFloat32(lP.offset + 4 * wP, JP.shadowDirection[wP], !0)
+    function me(ee, Qe) {
+      const je = new DataView(ee, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, fe),
+        [le, Me, ae, Re, ne, Ye] = we;
+      je.setFloat32(le.offset, Qe.seconds, !0), je.setUint32(Me.offset, Qe.lit ? 1 : 0, !0);
+      for (let re = 0; re < 3; re++) je.setInt32(ae.offset + 4 * re, Qe.renderOffset[re], !0), je.setFloat32(Re.offset + 4 * re, Qe.sunDirection[re], !0), je.setFloat32(ne.offset + 4 * re, Qe.eyePosition[re], !0), je.setFloat32(Ye.offset + 4 * re, Qe.shadowDirection[re], !0)
     }
 
-    function HP(PP) {
-      const JP = new Uint32Array(Math.max(1, PP.length));
-      return PP.forEach(((PP, RP) => {
+    function pe(ee) {
+      const Qe = new Uint32Array(Math.max(1, ee.length));
+      return ee.forEach(((ee, je) => {
         let {
-          id: AP,
-          rotation: fP
-        } = PP;
-        JP[RP] = 65535 & AP | (3 & fP) << 16
-      })), JP
+          id: le,
+          rotation: Me
+        } = ee;
+        Qe[je] = 65535 & le | (3 & Me) << 16
+      })), Qe
     }
-    const ZP = {
+    const ce = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  8741: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => AP,
-      e: () => sP,
-      i: () => SP,
-      l: () => fP,
-      o: () => wP,
-      s: () => IP,
-      t: () => GP,
-      x: () => lP
+  8677: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => le,
+      h: () => ae,
+      k: () => Re,
+      m: () => Me,
+      q: () => re,
+      r: () => oe,
+      t: () => ne,
+      x: () => Ye
     });
-    const AP = ["terrain", "liquid", "model", "sky"],
-      fP = "bloxdSkyLight",
-      sP = "bloxdSky",
-      SP = "bloxdDefaultSkyLight";
+    const le = ["terrain", "liquid", "model", "sky"],
+      Me = "bloxdSkyLight",
+      ae = "bloxdSky",
+      Re = "bloxdDefaultSkyLight";
 
-    function GP() {
-      const PP = [];
-      for (const JP of [!1, !0])
-        for (const RP of AP) PP.push({
-          strict: JP,
-          program: RP
+    function ne() {
+      const ee = [];
+      for (const Qe of [!1, !0])
+        for (const je of le) ee.push({
+          strict: Qe,
+          program: je
         });
-      return PP
+      return ee
     }
 
-    function lP(PP) {
-      return `${PP.strict?"strict":"allow"}.${PP.program}`
+    function Ye(ee) {
+      return `${ee.strict?"strict":"allow"}.${ee.program}`
     }
 
-    function wP(PP) {
-      return !PP.hooks.vertex && !PP.hooks.surface && !PP.hooks.light
+    function re(ee) {
+      return !ee.hooks.vertex && !ee.hooks.surface && !ee.hooks.light
     }
 
-    function IP(PP, JP) {
-      return "off" !== JP && (null === PP || PP.some((PP => PP.key.strict === ("strict" === JP) && !wP(PP))))
+    function oe(ee, Qe) {
+      return "off" !== Qe && (null === ee || ee.some((ee => ee.key.strict === ("strict" === Qe) && !re(ee))))
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

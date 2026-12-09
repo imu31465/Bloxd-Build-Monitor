@@ -1,74 +1,74 @@
 export const id = 258;
 export const ids = [258, 654];
 export const modules = {
-  57163: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      CharacterCustomisationUI: () => xJ
+  56890: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      CharacterCustomisationUI: () => PQ
     });
-    var AP = RP(71),
-      fP = RP(3609),
-      sP = RP(5666),
-      SP = RP(5632),
-      GP = RP(1357),
-      lP = RP(1364),
-      wP = RP(1337),
-      IP = RP.n(wP),
-      gP = RP(795),
-      jP = RP(752),
-      vP = RP(741),
-      yP = RP(445),
-      zP = RP(1442),
-      pP = RP(2951),
-      xP = RP(1918),
-      LP = RP(4154),
-      HP = RP(40490),
-      ZP = RP(4443),
-      nP = RP(2460),
-      DP = RP(1784),
-      TP = RP(3779),
-      hP = RP(16),
-      aP = RP(57170),
-      YP = RP(1909),
-      iP = RP(2942),
-      WP = RP(4411),
-      mP = RP(2876),
-      OP = RP(1706);
-    RP(37190), RP(37184), RP(4451);
+    var le = je(69),
+      Me = je(3622),
+      ae = je(5629),
+      Re = je(5614),
+      ne = je(1333),
+      Ye = je(1336),
+      re = je(1315),
+      oe = je.n(re),
+      Ke = je(767),
+      ie = je(706),
+      Ae = je(693),
+      we = je(439),
+      fe = je(1412),
+      Ne = je(2913),
+      Pe = je(1902),
+      me = je(4140),
+      pe = je(40455),
+      ce = je(4416),
+      ve = je(2434),
+      Se = je(1768),
+      he = je(3793),
+      Ge = je(20),
+      Fe = je(56896),
+      ge = je(1893),
+      te = je(2906),
+      Be = je(4393),
+      ze = je(2848),
+      Le = je(1676);
+    je(37185), je(37179), je(4423);
     Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI;
-    RP(4643);
-    var rP = RP(2492),
-      XP = RP(4477),
-      oP = RP(3816),
-      NP = RP(4219),
-      cP = RP(1843),
-      FP = RP(2e3);
-    class kP {
+    je(4632);
+    var Te = je(2474),
+      Ue = je(4442),
+      qe = je(3830),
+      Je = je(4210),
+      We = je(1837),
+      Ce = je(1987);
+    class ye {
       constructor() {
         this.slots = new Map, this.before = new Map, this.accountId = null
       }
-      moveTo(PP) {
-        null !== PP && PP !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = PP)
+      moveTo(ee) {
+        null !== ee && ee !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = ee)
       }
-      isFor(PP) {
-        return null === this.accountId || this.accountId === PP
+      isFor(ee) {
+        return null === this.accountId || this.accountId === ee
       }
-      overlay(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
-        return PP.map(((PP, RP) => {
-          var AP, fP;
-          return null !== (AP = null !== (fP = this.slots.get(RP)) && void 0 !== fP ? fP : JP.get(RP)) && void 0 !== AP ? AP : PP
+      overlay(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
+        return ee.map(((ee, je) => {
+          var le, Me;
+          return null !== (le = null !== (Me = this.slots.get(je)) && void 0 !== Me ? Me : Qe.get(je)) && void 0 !== le ? le : ee
         }))
       }
     }
-    class qP extends NP.e {
+    class Ie extends Je.b {
       constructor() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new kP;
-        super("saved outfits", (async JP => {
-          const RP = PP.isFor(JP.whamm),
-            AP = new Map(PP.slots),
-            fP = await cP.e.getSavedOutfits(JP);
-          return RP ? PP.overlay(fP, AP) : fP
-        })), this.unsaved = PP, this.started = !1, this.sending = !1
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new ye;
+        super("saved outfits", (async Qe => {
+          const je = ee.isFor(Qe.whamm),
+            le = new Map(ee.slots),
+            Me = await We.b.getSavedOutfits(Qe);
+          return je ? ee.overlay(Me, le) : Me
+        })), this.unsaved = ee, this.started = !1, this.sending = !1
       }
       ensureLoaded() {
         if (this.started) {
@@ -76,519 +76,519 @@ export const modules = {
         } else this.started = !0, this.watchAccount();
         this.refresh()
       }
-      save(PP, JP) {
-        var RP, AP;
-        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(PP)) || this.unsaved.before.set(PP, null !== (RP = null === (AP = this.getState().data) || void 0 === AP ? void 0 : AP[PP]) && void 0 !== RP ? RP : {});
-        this.unsaved.slots.set(PP, JP), this.update((RP => RP.map(((RP, AP) => AP === PP ? JP : RP)))), this.sending || this.sendUnsaved()
+      save(ee, Qe) {
+        var je, le;
+        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(ee)) || this.unsaved.before.set(ee, null !== (je = null === (le = this.getState().data) || void 0 === le ? void 0 : le[ee]) && void 0 !== je ? je : {});
+        this.unsaved.slots.set(ee, Qe), this.update((je => je.map(((je, le) => le === ee ? Qe : je)))), this.sending || this.sendUnsaved()
       }
-      clear(PP) {
-        this.save(PP, {})
+      clear(ee) {
+        this.save(ee, {})
       }
       async sendUnsaved() {
         this.sending = !0;
-        let PP = !1;
+        let ee = !1;
         for (; this.unsaved.slots.size > 0;) {
-          const RP = new Map(this.unsaved.slots);
-          let AP = this.getState().accountId;
+          const je = new Map(this.unsaved.slots);
+          let le = this.getState().accountId;
           try {
-            const PP = await lP.userContextManager.getCurrentUserContext();
-            if (AP = PP.whamm, this.unsaved.moveTo(PP.whamm), 0 === this.unsaved.slots.size) {
+            const ee = await Ye.userContextManager.getCurrentUserContext();
+            if (le = ee.whamm, this.unsaved.moveTo(ee.whamm), 0 === this.unsaved.slots.size) {
               this.refresh();
               break
             }
             const {
-              accountId: JP,
-              data: fP
+              accountId: Qe,
+              data: Me
             } = this.getState();
-            let sP = fP;
-            JP === PP.whamm && null !== sP || (sP = this.unsaved.overlay(await cP.e.getSavedOutfits(PP)), this.refresh()), await cP.e.setSavedOutfits(PP, sP), this.unsaved.isFor(PP.whamm) && sP.forEach(((PP, JP) => {
-              const AP = this.unsaved.slots.get(JP);
-              void 0 === AP || AP === RP.get(JP) ? this.unsaved.before.delete(JP) : this.unsaved.before.set(JP, PP)
+            let ae = Me;
+            Qe === ee.whamm && null !== ae || (ae = this.unsaved.overlay(await We.b.getSavedOutfits(ee)), this.refresh()), await We.b.setSavedOutfits(ee, ae), this.unsaved.isFor(ee.whamm) && ae.forEach(((ee, Qe) => {
+              const le = this.unsaved.slots.get(Qe);
+              void 0 === le || le === je.get(Qe) ? this.unsaved.before.delete(Qe) : this.unsaved.before.set(Qe, ee)
             }))
-          } catch (JP) {
-            if (console.error("Failed to save outfits", JP), this.getState().accountId === AP && [...this.unsaved.slots].every((PP => {
-                let [JP, AP] = PP;
-                return RP.get(JP) === AP
+          } catch (Qe) {
+            if (console.error("Failed to save outfits", Qe), this.getState().accountId === le && [...this.unsaved.slots].every((ee => {
+                let [Qe, le] = ee;
+                return je.get(Qe) === le
               }))) {
-              const JP = [...RP.values()].every(HP.l);
-              FP.i.showMessage({
-                translationKey: JP ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
+              const Qe = [...je.values()].every(pe.h);
+              Ce.h.showMessage({
+                translationKey: Qe ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
               });
-              const AP = new Map(this.unsaved.before);
-              this.unsaved.before.clear(), this.update((PP => PP.map(((PP, JP) => {
-                var RP;
-                return null !== (RP = AP.get(JP)) && void 0 !== RP ? RP : PP
-              })))), PP = !0
+              const le = new Map(this.unsaved.before);
+              this.unsaved.before.clear(), this.update((ee => ee.map(((ee, Qe) => {
+                var je;
+                return null !== (je = le.get(Qe)) && void 0 !== je ? je : ee
+              })))), ee = !0
             }
           }
-          for (const [PP, JP] of RP) this.unsaved.slots.get(PP) === JP && this.unsaved.slots.delete(PP)
+          for (const [ee, Qe] of je) this.unsaved.slots.get(ee) === Qe && this.unsaved.slots.delete(ee)
         }
-        this.sending = !1, PP && this.refresh()
+        this.sending = !1, ee && this.refresh()
       }
     }
-    const eP = new qP;
-    var dP = RP(1658),
-      KP = RP(1536);
+    const He = new Ie;
+    var se = je(1638),
+      be = je(1515);
 
-    function BP(PP) {
+    function de(ee) {
       let {
-        wornOutfit: JP,
-        onApply: RP
-      } = PP;
+        wornOutfit: Qe,
+        onApply: je
+      } = ee;
       const {
-        t: fP
-      } = (0, zP.A)(), {
-        accountId: sP,
-        data: SP
-      } = (0, NP.j)(eP, !1), {
-        userContext: lP
-      } = (0, GP.e)();
+        t: Me
+      } = (0, fe.F)(), {
+        accountId: ae,
+        data: Re
+      } = (0, Je.h)(He, !1), {
+        userContext: Ye
+      } = (0, ne.c)();
 
-      function wP(PP) {
-        var RP;
-        (0, HP.d)(null !== (RP = eP.getState().data) && void 0 !== RP ? RP : [], JP, PP) ? FP.i.showMessage({
+      function re(ee) {
+        var je;
+        (0, pe.b)(null !== (je = He.getState().data) && void 0 !== je ? je : [], Qe, ee) ? Ce.h.showMessage({
           translationKey: "homePage:outfitAlreadySaved"
-        }): eP.save(PP, JP)
+        }): He.save(ee, Qe)
       }
-      return (0, AP.useEffect)((() => {
-        eP.ensureLoaded()
-      }), []), null === SP || sP !== lP.whamm ? null : (0, KP.jsxs)("div", {
+      return (0, le.useEffect)((() => {
+        He.ensureLoaded()
+      }), []), null === Re || ae !== Ye.whamm ? null : (0, be.jsxs)("div", {
         className: "CharCustomisationGroup SavedOutfits",
-        children: [(0, KP.jsx)("div", {
+        children: [(0, be.jsx)("div", {
           className: "CharCustomisationGroupLabel",
-          children: fP("homePage:myOutfits")
-        }), (0, KP.jsx)("div", {
+          children: Me("homePage:myOutfits")
+        }), (0, be.jsx)("div", {
           className: "CharacterPresetsGrid SavedOutfitsGrid",
-          children: SP.map(((PP, AP) => {
-            const SP = (0, HP.l)(PP);
-            return (0, KP.jsxs)("div", {
-              className: IP()("SavedOutfitSlot", {
-                SavedOutfitSlotFilled: !SP
+          children: Re.map(((ee, le) => {
+            const Re = (0, pe.h)(ee);
+            return (0, be.jsxs)("div", {
+              className: oe()("SavedOutfitSlot", {
+                SavedOutfitSlotFilled: !Re
               }),
-              children: [(0, KP.jsxs)("div", {
-                ...(0, DP.X)(),
-                role: SP ? "button" : "link",
+              children: [(0, be.jsxs)("div", {
+                ...(0, Se.gb)(),
+                role: Re ? "button" : "link",
                 "data-pad-focusable": !0,
-                className: IP()("CharacterPresetCard SavedOutfitCard", {
-                  SavedOutfitCardEmpty: SP,
-                  CharacterPresetCardActive: !SP && (0, HP.g)(PP, JP)
+                className: oe()("CharacterPresetCard SavedOutfitCard", {
+                  SavedOutfitCardEmpty: Re,
+                  CharacterPresetCardActive: !Re && (0, pe.f)(ee, Qe)
                 }),
                 onClick: () => {
-                  SP ? wP(AP) : RP(PP)
+                  Re ? re(le) : je(ee)
                 },
-                children: [SP && (0, KP.jsxs)(KP.Fragment, {
-                  children: [(0, KP.jsx)(OP.b, {
+                children: [Re && (0, be.jsxs)(be.Fragment, {
+                  children: [(0, be.jsx)(Le.e, {
                     name: "plus"
-                  }), fP("homePage:saveOutfit")]
-                }), !SP && (0, KP.jsxs)(KP.Fragment, {
-                  children: [(0, KP.jsx)("div", {
+                  }), Me("homePage:saveOutfit")]
+                }), !Re && (0, be.jsxs)(be.Fragment, {
+                  children: [(0, be.jsx)("div", {
                     className: "SavedOutfitCardPicture",
-                    children: (0, KP.jsx)(oP.b, {
-                      cosmetics: PP
+                    children: (0, be.jsx)(qe.d, {
+                      cosmetics: ee
                     })
-                  }), (0, KP.jsx)(DP.O, {
+                  }), (0, be.jsx)(Se.$, {
                     padSecondaryLabelKey: "homePage:saveOutfit",
                     stopPropagation: !0,
                     onClick: () => {
-                      (0, HP.g)(JP, PP) || wP(AP)
+                      (0, pe.f)(Qe, ee) || re(le)
                     },
-                    children: fP("general:save")
+                    children: Me("general:save")
                   })]
                 })]
-              }), !SP && (0, KP.jsx)("button", {
+              }), !Re && (0, be.jsx)("button", {
                 type: "button",
                 className: "SavedOutfitDeleteButton",
                 "data-pad-destructive": !0,
-                "aria-label": fP("general:delete"),
-                title: fP("general:delete"),
+                "aria-label": Me("general:delete"),
+                title: Me("general:delete"),
                 onClick: () => {
-                  !async function(PP, JP) {
-                    const RP = await dP.NotificationProvider.showPromptPopup({
+                  !async function(ee, Qe) {
+                    const je = await se.NotificationProvider.showPromptPopup({
                         title: "homePage:deleteOutfitConfirm",
                         confirmText: "general:delete",
                         cancelText: "general:cancel",
                         destructive: !0
                       }).getResult(),
                       {
-                        accountId: AP,
-                        data: fP
-                      } = eP.getState();
-                    !0 === RP && AP === sP && null !== fP && (0, HP.j)(fP[PP], JP) && eP.clear(PP)
-                  }(AP, PP)
+                        accountId: le,
+                        data: Me
+                      } = He.getState();
+                    !0 === je && le === ae && null !== Me && (0, pe.g)(Me[ee], Qe) && He.clear(ee)
+                  }(le, ee)
                 },
-                children: (0, KP.jsx)(OP.b, {
+                children: (0, be.jsx)(Le.e, {
                   name: "trash-can"
                 })
               })]
-            }, AP)
+            }, le)
           }))
         })]
       })
     }
-    var QP = RP(457),
-      CP = RP(1664),
-      MP = RP(2869);
+    var ke = je(450),
+      Oe = je(1645),
+      Xe = je(2839);
 
-    function UP() {
-      (0, MP.o)({
+    function xe() {
+      (0, Xe.q)({
         mode: "self",
         source: "characterCustomisation",
         openItem: "superRank"
       })
     }
 
-    function tP(PP) {
+    function Ee(ee) {
       let {
-        YA: JP,
-        iA: RP,
-        missingRanks: AP,
-        playerRanks: fP,
-        canBuy: sP,
-        closePopup: SP
-      } = PP;
+        Ul: Qe,
+        ql: je,
+        missingRanks: le,
+        playerRanks: Me,
+        canBuy: ae,
+        closePopup: Re
+      } = ee;
       const {
-        t: GP
-      } = (0, zP.A)(), lP = (0, TP.r)(Date.now()), wP = vP.n.find((PP => fP.includes(PP.rank))), IP = GP((void 0 === wP ? lP : (0, TP.l)(wP.id)).nameKey), {
-        title: gP,
-        subtitle: yP,
-        textOpts: pP,
-        soldRankUnlocks: xP
-      } = function(PP, JP, RP, AP) {
-        const fP = PP.find((PP => !(0, vP.g)(vP.n, PP)));
-        if (void 0 === fP) return {
-          title: RP.unlockWithKey,
+        t: ne
+      } = (0, fe.F)(), Ye = (0, he.n)(Date.now()), re = Ae.i.find((ee => Me.includes(ee.rank))), oe = ne((void 0 === re ? Ye : (0, he.i)(re.id)).nameKey), {
+        title: Ke,
+        subtitle: we,
+        textOpts: Ne,
+        soldRankUnlocks: Pe
+      } = function(ee, Qe, je, le) {
+        const Me = ee.find((ee => !(0, Ae.e)(Ae.i, ee)));
+        if (void 0 === Me) return {
+          title: je.unlockWithKey,
           soldRankUnlocks: !0
         };
-        if ("youtuber" === fP) return {
+        if ("youtuber" === Me) return {
           title: "homePage:youtuberCape",
           subtitle: "homePage:youtuberCapeHow",
           textOpts: {
             subtitle: {
-              tierRank: AP
+              tierRank: le
             }
           },
           soldRankUnlocks: !1
         };
-        const sP = {
-          rank: jP.f[fP].chatTag[0].str
+        const ae = {
+          rank: ie.h[Me].chatTag[0].str
         };
         return {
           title: "homePage:creatorCape",
-          subtitle: JP.some(jP.m) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
+          subtitle: Qe.some(ie.n) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
           textOpts: {
-            title: sP,
+            title: ae,
             subtitle: {
-              ...sP,
-              tierRank: AP
+              ...ae,
+              tierRank: le
             }
           },
           soldRankUnlocks: !1
         }
-      }(AP, fP, lP, IP), LP = sP && xP;
-      return (0, KP.jsx)(CP.j, {
+      }(le, Me, Ye, oe), me = ae && Pe;
+      return (0, be.jsx)(Oe.i, {
         className: "RankLockedCosmeticPopup",
-        title: gP,
-        subtitle: yP,
-        textOpts: pP,
-        confirm: LP ? {
+        title: Ke,
+        subtitle: we,
+        textOpts: Ne,
+        confirm: me ? {
           text: "general:getItNow",
           onClick: () => {
-            SP(), UP()
+            Re(), xe()
           }
         } : {
           text: "general:ok",
-          onClick: SP
+          onClick: Re
         },
-        cancel: LP ? {
+        cancel: me ? {
           text: "general:cancel",
-          onClick: SP
+          onClick: Re
         } : void 0,
-        children: (0, KP.jsx)("div", {
+        children: (0, be.jsx)("div", {
           className: "RankLockedCosmeticPicture",
-          children: (0, KP.jsx)(XP.b, {
-            YA: JP,
-            iA: RP
+          children: (0, be.jsx)(Ue.d, {
+            Ul: Qe,
+            ql: je
           })
         })
       })
     }
-    var bP = RP(37227),
-      VP = RP(4127);
+    var Ve = je(37220),
+      ue = je(4119);
 
-    function EP(PP, JP) {
-      const RP = (0, pP.j)(PP, JP);
-      return void 0 === (null === RP || void 0 === RP ? void 0 : RP.colourGroup) ? null : `${RP.cosmeticPack}_${PP}_${RP.colourGroup}`
+    function Ze(ee, Qe) {
+      const je = (0, Ne.m)(ee, Qe);
+      return void 0 === (null === je || void 0 === je ? void 0 : je.colourGroup) ? null : `${je.cosmeticPack}_${ee}_${je.colourGroup}`
     }
 
-    function uP(PP, JP) {
-      const RP = new Set,
-        AP = new Set;
-      for (const fP of Object.keys(pP.f[PP])) {
-        const sP = EP(PP, fP);
-        null !== sP && ((0, VP.t)(PP, fP, JP) ? AP : RP).add(sP)
+    function De(ee, Qe) {
+      const je = new Set,
+        le = new Set;
+      for (const Me of Object.keys(Ne.g[ee])) {
+        const ae = Ze(ee, Me);
+        null !== ae && ((0, ue.r)(ee, Me, Qe) ? le : je).add(ae)
       }
-      return new Set([...RP].filter((PP => AP.has(PP))))
+      return new Set([...je].filter((ee => le.has(ee))))
     }
 
-    function PJ(PP, JP, RP) {
-      var AP;
-      const fP = (0, pP.j)(PP, JP);
-      if (void 0 === (null === fP || void 0 === fP ? void 0 : fP.colourGroup)) return null;
-      const sP = null === (AP = YP.e[fP.cosmeticPack].colourGroups) || void 0 === AP ? void 0 : AP[fP.colourGroup];
-      return !0 !== (null === sP || void 0 === sP ? void 0 : sP.showSwatchSelector) || RP.has(EP(PP, JP)) ? null : sP
+    function eQ(ee, Qe, je) {
+      var le;
+      const Me = (0, Ne.m)(ee, Qe);
+      if (void 0 === (null === Me || void 0 === Me ? void 0 : Me.colourGroup)) return null;
+      const ae = null === (le = ge.d[Me.cosmeticPack].colourGroups) || void 0 === le ? void 0 : le[Me.colourGroup];
+      return !0 !== (null === ae || void 0 === ae ? void 0 : ae.showSwatchSelector) || je.has(Ze(ee, Qe)) ? null : ae
     }
 
-    function JJ(PP, JP, RP, AP) {
-      const fP = (0, pP.m)(PP, JP),
-        sP = (0, iP.L)(PP, JP, RP);
-      return !(fP.purchasable && !sP && !AP) && (fP.clientSelectable || sP)
+    function QQ(ee, Qe, je, le) {
+      const Me = (0, Ne.p)(ee, Qe),
+        ae = (0, te.G)(ee, Qe, je);
+      return !(Me.purchasable && !ae && !le) && (Me.clientSelectable || ae)
     }
 
-    function RJ(PP, JP, RP, AP) {
-      const fP = uP(PP, JP),
-        sP = [],
-        SP = Object.keys(pP.f[PP]).sort(((JP, RP) => {
-          var AP, fP, sP, SP;
-          return (null !== (AP = null === (fP = (0, pP.j)(PP, JP)) || void 0 === fP ? void 0 : fP.clientIdx) && void 0 !== AP ? AP : 0) - (null !== (sP = null === (SP = (0, pP.j)(PP, RP)) || void 0 === SP ? void 0 : SP.clientIdx) && void 0 !== sP ? sP : 0)
+    function jQ(ee, Qe, je, le) {
+      const Me = De(ee, Qe),
+        ae = [],
+        Re = Object.keys(Ne.g[ee]).sort(((Qe, je) => {
+          var le, Me, ae, Re;
+          return (null !== (le = null === (Me = (0, Ne.m)(ee, Qe)) || void 0 === Me ? void 0 : Me.clientIdx) && void 0 !== le ? le : 0) - (null !== (ae = null === (Re = (0, Ne.m)(ee, je)) || void 0 === Re ? void 0 : Re.clientIdx) && void 0 !== ae ? ae : 0)
         }));
-      for (const lP of SP) {
-        var GP;
-        if (!JJ(PP, lP, JP, RP)) continue;
-        const SP = PJ(PP, lP, fP),
-          wP = (0, pP.g)(lP);
-        if (null === SP || !wP) {
-          sP.push({
-            iA: lP,
+      for (const Ye of Re) {
+        var ne;
+        if (!QQ(ee, Ye, Qe, je)) continue;
+        const Re = eQ(ee, Ye, Me),
+          re = (0, Ne.k)(Ye);
+        if (null === Re || !re) {
+          ae.push({
+            ql: Ye,
             hasColours: !1
           });
           continue
         }
-        const IP = (0, YP.k)(SP.colours),
-          gP = null !== (GP = AP[EP(PP, lP)]) && void 0 !== GP ? GP : IP;
-        (null === (0, pP.j)(PP, `${PP}_${wP[0]}_${gP}`) ? IP : gP).toString() === wP[1].toString() && sP.push({
-          iA: lP,
+        const oe = (0, ge.g)(Re.colours),
+          Ke = null !== (ne = le[Ze(ee, Ye)]) && void 0 !== ne ? ne : oe;
+        (null === (0, Ne.m)(ee, `${ee}_${re[0]}_${Ke}`) ? oe : Ke).toString() === re[1].toString() && ae.push({
+          ql: Ye,
           hasColours: !0
         })
       }
-      return sP
+      return ae
     }
-    const AJ = CSS.supports("content-visibility", "auto");
+    const lQ = CSS.supports("content-visibility", "auto");
 
-    function fJ(PP, JP, RP) {
-      const fP = (0, AP.useRef)(null),
-        sP = (0, AP.useRef)(new Map),
-        SP = (0, AP.useRef)(null),
-        GP = (0, AP.useRef)(null),
-        [lP, wP] = (0, AP.useState)(new Set);
+    function MQ(ee, Qe, je) {
+      const Me = (0, le.useRef)(null),
+        ae = (0, le.useRef)(new Map),
+        Re = (0, le.useRef)(null),
+        ne = (0, le.useRef)(null),
+        [Ye, re] = (0, le.useState)(new Set);
 
-      function IP() {
-        null !== GP.current && (cancelAnimationFrame(GP.current), GP.current = null)
+      function oe() {
+        null !== ne.current && (cancelAnimationFrame(ne.current), ne.current = null)
       }
 
-      function gP(PP, JP, RP) {
-        if (0 === RP) return void(GP.current = null);
-        const AP = fP.current,
-          sP = AP.scrollTop;
-        AP.scrollTop += PP.getBoundingClientRect().top - AP.getBoundingClientRect().top;
-        const SP = AP.scrollTop === sP ? JP + 1 : 0;
-        GP.current = SP > 2 ? null : requestAnimationFrame((() => {
-          gP(PP, SP, RP - 1)
+      function Ke(ee, Qe, je) {
+        if (0 === je) return void(ne.current = null);
+        const le = Me.current,
+          ae = le.scrollTop;
+        le.scrollTop += ee.getBoundingClientRect().top - le.getBoundingClientRect().top;
+        const Re = le.scrollTop === ae ? Qe + 1 : 0;
+        ne.current = Re > 2 ? null : requestAnimationFrame((() => {
+          Ke(ee, Re, je - 1)
         }))
       }
-      return (0, AP.useEffect)((() => {
-        if (AJ) return;
-        const PP = new Map;
-        for (const [RP, AP] of sP.current) PP.set(AP, RP);
-        const JP = new IntersectionObserver((JP => {
-          const RP = JP.filter((PP => PP.isIntersecting));
-          RP.length > 0 && wP((JP => {
-            const AP = new Set(JP);
-            for (const fP of RP) AP.add(PP.get(fP.target));
-            return AP
+      return (0, le.useEffect)((() => {
+        if (lQ) return;
+        const ee = new Map;
+        for (const [je, le] of ae.current) ee.set(le, je);
+        const Qe = new IntersectionObserver((Qe => {
+          const je = Qe.filter((ee => ee.isIntersecting));
+          je.length > 0 && re((Qe => {
+            const le = new Set(Qe);
+            for (const Me of je) le.add(ee.get(Me.target));
+            return le
           }))
         }), {
-          root: fP.current,
+          root: Me.current,
           rootMargin: "100% 0px"
         });
-        for (const RP of PP.keys()) JP.observe(RP);
+        for (const je of ee.keys()) Qe.observe(je);
         return () => {
-          JP.disconnect()
+          Qe.disconnect()
         }
-      }), [PP]), (0, AP.useLayoutEffect)((() => {
-        var AP;
-        const fP = 0 === JP.seq ? PP[0] : PP.includes(JP.tab) ? JP.tab : null !== (AP = SP.current) && void 0 !== AP ? AP : PP[0];
-        SP.current = fP, RP(fP);
-        const GP = sP.current.get(JP.tab);
-        return 0 !== JP.seq && GP && gP(GP, 0, 30), IP
-      }), [JP]), {
-        listRef: fP,
+      }), [ee]), (0, le.useLayoutEffect)((() => {
+        var le;
+        const Me = 0 === Qe.seq ? ee[0] : ee.includes(Qe.tab) ? Qe.tab : null !== (le = Re.current) && void 0 !== le ? le : ee[0];
+        Re.current = Me, je(Me);
+        const ne = ae.current.get(Qe.tab);
+        return 0 !== Qe.seq && ne && Ke(ne, 0, 30), oe
+      }), [Qe]), {
+        listRef: Me,
         listProps: {
           onScroll: function() {
-            if (null !== GP.current) return;
-            const JP = fP.current,
-              AP = JP.getBoundingClientRect().top,
-              lP = JP.scrollTop + JP.clientHeight >= JP.scrollHeight - 2;
-            let wP = PP[0];
-            for (const RP of PP) {
-              const PP = sP.current.get(RP);
-              PP && (lP || PP.getBoundingClientRect().top <= AP + 48) && (wP = RP)
+            if (null !== ne.current) return;
+            const Qe = Me.current,
+              le = Qe.getBoundingClientRect().top,
+              Ye = Qe.scrollTop + Qe.clientHeight >= Qe.scrollHeight - 2;
+            let re = ee[0];
+            for (const je of ee) {
+              const ee = ae.current.get(je);
+              ee && (Ye || ee.getBoundingClientRect().top <= le + 48) && (re = je)
             }
-            wP !== SP.current && (SP.current = wP, RP(wP))
+            re !== Re.current && (Re.current = re, je(re))
           },
-          onWheel: IP,
-          onTouchStart: IP,
-          onPointerDown: IP,
-          onKeyDown: IP
+          onWheel: oe,
+          onTouchStart: oe,
+          onPointerDown: oe,
+          onKeyDown: oe
         },
-        isSectionDrawn: PP => AJ || lP.has(PP),
-        sectionRef: PP => JP => {
-          JP ? sP.current.set(PP, JP) : sP.current.delete(PP)
+        isSectionDrawn: ee => lQ || Ye.has(ee),
+        sectionRef: ee => Qe => {
+          Qe ? ae.current.set(ee, Qe) : ae.current.delete(ee)
         }
       }
     }
-    var sJ = RP(2956),
-      SJ = RP(4468),
-      GJ = RP(1673);
+    var aQ = je(2915),
+      RQ = je(4438),
+      nQ = je(1652);
 
-    function lJ(PP) {
+    function YQ(ee) {
       let {
-        emotes: JP,
-        equippedEmoteIds: RP,
-        ownedPacks: AP,
-        onUpdateLoadout: fP,
-        onEmoteSelected: sP,
-        onEquipPreviewSkin: SP
-      } = PP;
+        emotes: Qe,
+        equippedEmoteIds: je,
+        ownedPacks: le,
+        onUpdateLoadout: Me,
+        onEmoteSelected: ae,
+        onEquipPreviewSkin: Re
+      } = ee;
       const {
-        t: GP
-      } = (0, zP.A)(), lP = new Set(RP), wP = RP.length >= gP.k;
-      return (0, KP.jsxs)(KP.Fragment, {
-        children: [!1, (0, KP.jsxs)("div", {
+        t: ne
+      } = (0, fe.F)(), Ye = new Set(je), re = je.length >= Ke.l;
+      return (0, be.jsxs)(be.Fragment, {
+        children: [!1, (0, be.jsxs)("div", {
           className: "EmoteLoadoutSummary",
-          children: [(0, KP.jsx)("span", {
+          children: [(0, be.jsx)("span", {
             className: "EmoteLoadoutSummaryText SmallTextBold",
-            children: GP("emotes:equippedCount", {
-              count: RP.length,
-              max: gP.k
+            children: ne("emotes:equippedCount", {
+              count: je.length,
+              max: Ke.l
             })
-          }), (0, KP.jsx)("span", {
+          }), (0, be.jsx)("span", {
             className: "EmoteLoadoutSummaryHint SmallTextLight",
-            children: GP("emotes:loadoutHint")
+            children: ne("emotes:loadoutHint")
           })]
-        }), (0, KP.jsx)("div", {
+        }), (0, be.jsx)("div", {
           className: "CharCustomisationSectionItems",
-          children: JP.map((PP => {
-            var JP, SP;
+          children: Qe.map((ee => {
+            var Qe, Re;
             let {
-              iA: gP
-            } = PP;
-            const jP = gP,
-              vP = RP.indexOf(jP),
-              yP = -1 !== vP,
-              zP = (0, VP.t)("emote", jP, AP),
-              pP = zP || !yP && wP;
-            return (0, KP.jsxs)("div", {
-              className: IP()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
-                SelectedCharCustomPartWrapper: yP
+              ql: Ke
+            } = ee;
+            const ie = Ke,
+              Ae = je.indexOf(ie),
+              we = -1 !== Ae,
+              fe = (0, ue.r)("emote", ie, le),
+              Ne = fe || !we && re;
+            return (0, be.jsxs)("div", {
+              className: oe()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
+                SelectedCharCustomPartWrapper: we
               }),
               onClick: () => {
-                sP(jP)
+                ae(ie)
               },
-              children: [(0, KP.jsxs)("div", {
+              children: [(0, be.jsxs)("div", {
                 className: "CharCustomPart EmoteCustomPart",
-                children: [(0, KP.jsx)("div", {
+                children: [(0, be.jsx)("div", {
                   className: "EmoteCustomPartIcon",
                   style: {
-                    backgroundImage: `url(${(0,SJ.h)("emote",jP)})`
+                    backgroundImage: `url(${(0,RQ.g)("emote",ie)})`
                   },
                   "aria-hidden": !0
-                }), (0, KP.jsx)("span", {
+                }), (0, be.jsx)("span", {
                   className: "EmoteCustomPartLabel SmallTextBold",
-                  children: null !== (JP = null === (SP = (0, sJ.g)(jP)) || void 0 === SP ? void 0 : SP.displayName) && void 0 !== JP ? JP : jP
+                  children: null !== (Qe = null === (Re = (0, aQ.g)(ie)) || void 0 === Re ? void 0 : Re.displayName) && void 0 !== Qe ? Qe : ie
                 })]
-              }), (0, KP.jsxs)("div", {
+              }), (0, be.jsxs)("div", {
                 className: "EmoteCustomPartToggleContainer",
-                children: [yP && (0, KP.jsx)("span", {
+                children: [we && (0, be.jsx)("span", {
                   className: "EmoteCustomPartSlotBadge",
-                  children: vP + 1
-                }), zP && (0, KP.jsx)(OP.b, {
+                  children: Ae + 1
+                }), fe && (0, be.jsx)(Le.e, {
                   name: "lock",
                   className: "LockedCosmeticIcon"
-                }), (0, KP.jsx)(GJ.g, {
-                  tooltipInner: (0, KP.jsx)(KP.Fragment, {
-                    children: GP(yP ? "general:remove" : "general:add")
+                }), (0, be.jsx)(nQ.g, {
+                  tooltipInner: (0, be.jsx)(be.Fragment, {
+                    children: ne(we ? "general:remove" : "general:add")
                   }),
                   delayShow: 0,
                   delayHide: 0,
-                  children: (0, KP.jsx)("div", {
-                    className: IP()("EmoteCustomPartToggle", {
-                      EmoteCustomPartToggleDisabled: pP,
-                      EmoteCustomPartToggleEquipped: yP
+                  children: (0, be.jsx)("div", {
+                    className: oe()("EmoteCustomPartToggle", {
+                      EmoteCustomPartToggleDisabled: Ne,
+                      EmoteCustomPartToggleEquipped: we
                     }),
-                    onClick: PP => {
-                      PP.stopPropagation(), pP || function(PP) {
-                        lP.has(PP) ? fP(RP.filter((JP => JP !== PP))) : wP || fP([...RP, PP])
-                      }(jP)
+                    onClick: ee => {
+                      ee.stopPropagation(), Ne || function(ee) {
+                        Ye.has(ee) ? Me(je.filter((Qe => Qe !== ee))) : re || Me([...je, ee])
+                      }(ie)
                     },
-                    children: (0, KP.jsx)(OP.b, {
-                      name: yP ? "minus" : "plus",
+                    children: (0, be.jsx)(Le.e, {
+                      name: we ? "minus" : "plus",
                       "aria-hidden": !0
                     })
                   })
                 })]
               })]
-            }, jP)
+            }, ie)
           }))
         })]
       })
     }
 
-    function wJ(PP) {
-      var JP;
+    function rQ(ee) {
+      var Qe;
       let {
-        YA: RP,
-        iA: AP,
-        colourGroup: fP,
-        onPickColour: sP
-      } = PP;
-      const SP = null === (JP = (0, pP.g)(AP)) || void 0 === JP ? void 0 : JP[1].toString(),
-        GP = fP.colours.map(((PP, JP) => ({
-          colour: PP,
-          index: JP
-        }))).sort(((PP, JP) => PP.colour.order - JP.colour.order));
-      return (0, KP.jsxs)("div", {
+        Ul: je,
+        ql: le,
+        colourGroup: Me,
+        onPickColour: ae
+      } = ee;
+      const Re = null === (Qe = (0, Ne.k)(le)) || void 0 === Qe ? void 0 : Qe[1].toString(),
+        ne = Me.colours.map(((ee, Qe) => ({
+          colour: ee,
+          index: Qe
+        }))).sort(((ee, Qe) => ee.colour.order - Qe.colour.order));
+      return (0, be.jsxs)("div", {
         className: "CharCustomisationPiecePanel",
-        children: [(0, KP.jsx)(OP.b, {
+        children: [(0, be.jsx)(Le.e, {
           className: "CharCustomisationPiecePanelIcon",
-          name: yP.K[RP]
-        }), (0, KP.jsx)("div", {
+          name: we.L[je]
+        }), (0, be.jsx)("div", {
           className: "CharCustomisationPiecePanelColours",
-          children: GP.map((PP => {
+          children: ne.map((ee => {
             let {
-              colour: JP,
-              index: RP
-            } = PP;
-            return (0, KP.jsx)("button", {
+              colour: Qe,
+              index: je
+            } = ee;
+            return (0, be.jsx)("button", {
               type: "button",
               "data-pad-focusable": !0,
-              "aria-label": `${RP+1}`,
-              className: IP()("CosmeticColorOption", {
-                CosmeticColorOptionSelected: SP === RP.toString()
+              "aria-label": `${je+1}`,
+              className: oe()("CosmeticColorOption", {
+                CosmeticColorOptionSelected: Re === je.toString()
               }),
               style: {
-                backgroundColor: `rgb(${JP.rbg.join(",")})`
+                backgroundColor: `rgb(${Qe.rbg.join(",")})`
               },
               onClick: () => {
-                sP(RP)
+                ae(je)
               }
-            }, JP.rbg.join())
+            }, Qe.rbg.join())
           }))
         })]
       })
     }
-    var IJ = RP(4364),
-      gJ = RP(3661);
-    const jJ = {
+    var oQ = je(4354),
+      KQ = je(3681);
+    const iQ = {
       skin: "homePage:getTriedOnSkin",
       hat: "homePage:getTriedOnHat",
       head: "homePage:getTriedOnHead",
@@ -608,461 +608,461 @@ export const modules = {
       walk: "homePage:getTriedOnWalk"
     };
 
-    function vJ(PP) {
+    function AQ(ee) {
       let {
         get: {
-          kind: JP,
-          pack: RP
+          kind: Qe,
+          pack: je
         }
-      } = PP;
+      } = ee;
       const {
-        t: AP
-      } = (0, zP.A)();
-      return (0, KP.jsxs)(DP.G, {
+        t: le
+      } = (0, fe.F)();
+      return (0, be.jsxs)(Se.P, {
         className: "CharCustomisationGet",
         onClick: () => {
-          (0, IJ.l)(RP, "triedOnGet")
+          (0, oQ.i)(je, "triedOnGet")
         },
-        children: [(0, KP.jsx)(OP.b, {
+        children: [(0, be.jsx)(Le.e, {
           name: "store"
-        }), "characters" === JP ? AP("homePage:getPack", {
-          name: (0, gJ.f)(RP)
-        }) : AP(jJ[JP])]
+        }), "characters" === Qe ? le("homePage:getPack", {
+          name: (0, KQ.i)(je)
+        }) : le(iQ[Qe])]
       })
     }
-    var yJ = RP(4134);
+    var wQ = je(4127);
 
-    function zJ(PP) {
+    function fQ(ee) {
       let {
-        locked: JP,
-        children: RP
-      } = PP;
-      return JP ? (0, KP.jsx)(pJ, {
-        children: RP
-      }) : RP
+        locked: Qe,
+        children: je
+      } = ee;
+      return Qe ? (0, be.jsx)(NQ, {
+        children: je
+      }) : je
     }
 
-    function pJ(PP) {
-      var JP;
+    function NQ(ee) {
+      var Qe;
       let {
-        children: RP
-      } = PP;
+        children: je
+      } = ee;
       const {
-        t: AP
-      } = (0, zP.A)(), {
-        userContext: fP
-      } = (0, GP.e)(), sP = null !== (JP = fP.dailyDrop) && void 0 !== JP && JP.hidden ? AP("dailyDrop:lockedFromHidden") : AP("dailyDrop:lockedFrom");
-      return (0, KP.jsx)(GJ.g, {
-        tooltipInner: (0, KP.jsx)(KP.Fragment, {
-          children: sP
+        t: le
+      } = (0, fe.F)(), {
+        userContext: Me
+      } = (0, ne.c)(), ae = null !== (Qe = Me.dailyDrop) && void 0 !== Qe && Qe.hidden ? le("dailyDrop:lockedFromHidden") : le("dailyDrop:lockedFrom");
+      return (0, be.jsx)(nQ.g, {
+        tooltipInner: (0, be.jsx)(be.Fragment, {
+          children: ae
         }),
-        children: RP
+        children: je
       })
     }
-    const xJ = (0, AP.memo)((function(PP) {
-      var JP, RP;
+    const PQ = (0, le.memo)((function(ee) {
+      var Qe, je;
       let {
-        sections: wP,
-        jump: NP,
-        onSectionShown: cP
-      } = PP;
+        sections: re,
+        jump: Je,
+        onSectionShown: We
+      } = ee;
       const {
-        t: FP
-      } = (0, zP.A)(), {
-        userContext: kP,
-        isUserContextUpdating: qP
-      } = (0, GP.e)(), eP = (0, fP.c)(), {
-        gameState: CP
-      } = (0, hP.q)(["gameState"]), [MP, JJ] = (0, AP.useState)({}), AJ = (0, AP.useRef)(MP);
-      AJ.current = MP;
-      const [sJ, SJ] = (0, AP.useState)({}), [GJ, IJ] = (0, AP.useState)(null), {
-        previewEmote: gJ,
-        triggerEmote: jJ
-      } = (0, ZP.e)(), pJ = (0, AP.useRef)(gP.p.reduce(((PP, JP) => (PP[JP] = (0, LP.b)(JP), PP)), {})), xJ = (0, AP.useRef)(!1), LJ = (0, AP.useRef)(null), {
-        listRef: HJ,
-        listProps: ZJ,
-        isSectionDrawn: nJ,
-        sectionRef: DJ
-      } = fJ(wP, NP, cP), [TJ, hJ] = (0, AP.useState)(!1), aJ = (0, AP.useRef)(gJ);
-      aJ.current = gJ;
-      const YJ = (0, AP.useRef)(null),
-        iJ = (0, AP.useRef)(null);
+        t: Ce
+      } = (0, fe.F)(), {
+        userContext: ye,
+        isUserContextUpdating: Ie
+      } = (0, ne.c)(), He = (0, Me.d)(), {
+        gameState: Oe
+      } = (0, Ge.n)(["gameState"]), [Xe, QQ] = (0, le.useState)({}), lQ = (0, le.useRef)(Xe);
+      lQ.current = Xe;
+      const [aQ, RQ] = (0, le.useState)({}), [nQ, oQ] = (0, le.useState)(null), {
+        previewEmote: KQ,
+        triggerEmote: iQ
+      } = (0, ce.b)(), NQ = (0, le.useRef)(Ke.v.reduce(((ee, Qe) => (ee[Qe] = (0, me.d)(Qe), ee)), {})), PQ = (0, le.useRef)(!1), mQ = (0, le.useRef)(null), {
+        listRef: pQ,
+        listProps: cQ,
+        isSectionDrawn: vQ,
+        sectionRef: SQ
+      } = MQ(re, Je, We), [hQ, GQ] = (0, le.useState)(!1), FQ = (0, le.useRef)(KQ);
+      FQ.current = KQ;
+      const gQ = (0, le.useRef)(null),
+        tQ = (0, le.useRef)(null);
 
-      function WJ() {
-        null !== YJ.current && (clearTimeout(YJ.current), YJ.current = null);
-        const PP = iJ.current;
-        null !== PP && (iJ.current = null, (0, bP.b)(kP, [
-          ["emote", PP]
+      function BQ() {
+        null !== gQ.current && (clearTimeout(gQ.current), gQ.current = null);
+        const ee = tQ.current;
+        null !== ee && (tQ.current = null, (0, Ve.c)(ye, [
+          ["emote", ee]
         ]))
       }
 
-      function mJ(PP, JP, RP) {
-        var AP;
-        pJ.current = {
-          ...pJ.current,
-          [PP]: JP
-        }, eP(), RP && (0, bP.b)(kP, [
-          [PP, JP]
+      function zQ(ee, Qe, je) {
+        var le;
+        NQ.current = {
+          ...NQ.current,
+          [ee]: Qe
+        }, He(), je && (0, Ve.c)(ye, [
+          [ee, Qe]
         ]);
-        const fP = (0, pP.g)(JP),
-          sP = EP(PP, JP);
-        fP && null !== sP && SJ((PP => ({
-          ...PP,
-          [sP]: parseInt(fP[1])
-        }))), null !== (AP = LJ.current) && void 0 !== AP && AP.isReady() && LJ.current.updateCosmetic(PP, JP)
+        const Me = (0, Ne.k)(Qe),
+          ae = Ze(ee, Qe);
+        Me && null !== ae && RQ((ee => ({
+          ...ee,
+          [ae]: parseInt(Me[1])
+        }))), null !== (le = mQ.current) && void 0 !== le && le.isReady() && mQ.current.updateCosmetic(ee, Qe)
       }
 
-      function OJ(PP) {
-        JJ((JP => {
-          const RP = {
-            ...JP
+      function LQ(ee) {
+        QQ((Qe => {
+          const je = {
+            ...Qe
           };
-          return delete RP[PP], RP
+          return delete je[ee], je
         }))
       }
 
-      function rJ(PP) {
-        Object.keys(MP).length > 0 && JJ({});
-        const JP = (0, VP.l)(PP, pJ.current, XJ, NJ);
-        for (const [RP, AP] of JP) mJ(RP, AP, !1);
-        JP.length > 0 && (0, bP.b)(kP, JP)
-      }(0, nP.e)("cosmeticsUpdated", (PP => {
-        let JP = !1;
+      function TQ(ee) {
+        Object.keys(Xe).length > 0 && QQ({});
+        const Qe = (0, ue.j)(ee, NQ.current, UQ, JQ);
+        for (const [je, le] of Qe) zQ(je, le, !1);
+        Qe.length > 0 && (0, Ve.c)(ye, Qe)
+      }(0, ve.d)("cosmeticsUpdated", (ee => {
+        let Qe = !1;
         for (const {
-            local: RP,
-            YA: AP,
-            iA: fP
+            local: je,
+            Ul: le,
+            ql: Me
           }
-          of PP) {
-          if (!RP) return;
-          JP = !0, xJ.current || mJ(AP, fP, !1), eP()
+          of ee) {
+          if (!je) return;
+          Qe = !0, PQ.current || zQ(le, Me, !1), He()
         }
-        JP && (xJ.current = !0)
-      })), (0, AP.useEffect)((() => {
-        if (!qP) {
-          for (const [PP, JP] of Object.entries(kP.getPlayerCosmetics())) mJ(PP, JP, !1);
-          eP()
+        Qe && (PQ.current = !0)
+      })), (0, le.useEffect)((() => {
+        if (!Ie) {
+          for (const [ee, Qe] of Object.entries(ye.getPlayerCosmetics())) zQ(ee, Qe, !1);
+          He()
         }
-      }), [qP]), (0, AP.useEffect)((() => () => {
-        WJ()
+      }), [Ie]), (0, le.useEffect)((() => () => {
+        BQ()
       }), []);
-      const XJ = kP.getOwnedCosmeticPacks(),
-        oJ = (0, yJ.b)(kP.dailyDrop, XJ),
-        NJ = (PP, JP) => (0, yJ.d)(oJ, PP, JP),
-        cJ = (0, rP.usePurchasesAllowed)(),
-        FJ = (0, AP.useMemo)((() => {
-          const PP = new Map;
-          for (const JP of wP) "characters" !== JP && PP.set(JP, RJ(JP, XJ, cJ, sJ));
-          return PP
-        }), [wP, XJ, cJ, sJ]),
-        kJ = kP.getPlayerRanks(),
-        qJ = kP === lP.NULL_USER_CONTEXT ? "" : kP.getPlayerName(),
-        eJ = null !== (JP = null !== (RP = MP.nameColour) && void 0 !== RP ? RP : kP.getPlayerCosmetics().nameColour) && void 0 !== JP ? JP : jP.b,
-        dJ = (0, AP.useMemo)((() => ({
-          name: qJ,
-          ranks: kJ,
-          nameColour: eJ
-        })), [qJ, kJ, eJ]),
-        KJ = Object.entries(xP.c).filter((PP => {
-          let [JP, RP] = PP;
-          const AP = YP.e[RP.cosmeticPack],
-            fP = (0, iP.J)(RP.cosmetics, XJ) || (0, VP.B)(RP.cosmetics, XJ),
-            sP = void 0 !== (0, VP.f)(JP);
-          return !!(AP.clientSelectable || sP || fP) && !((AP.purchasable || sP) && !fP && !cJ)
+      const UQ = ye.getOwnedCosmeticPacks(),
+        qQ = (0, wQ.b)(ye.dailyDrop, UQ),
+        JQ = (ee, Qe) => (0, wQ.c)(qQ, ee, Qe),
+        WQ = (0, Te.usePurchasesAllowed)(),
+        CQ = (0, le.useMemo)((() => {
+          const ee = new Map;
+          for (const Qe of re) "characters" !== Qe && ee.set(Qe, jQ(Qe, UQ, WQ, aQ));
+          return ee
+        }), [re, UQ, WQ, aQ]),
+        yQ = ye.getPlayerRanks(),
+        IQ = ye === Ye.NULL_USER_CONTEXT ? "" : ye.getPlayerName(),
+        HQ = null !== (Qe = null !== (je = Xe.nameColour) && void 0 !== je ? je : ye.getPlayerCosmetics().nameColour) && void 0 !== Qe ? Qe : ie.b,
+        sQ = (0, le.useMemo)((() => ({
+          name: IQ,
+          ranks: yQ,
+          nameColour: HQ
+        })), [IQ, yQ, HQ]),
+        bQ = Object.entries(Pe.d).filter((ee => {
+          let [Qe, je] = ee;
+          const le = ge.d[je.cosmeticPack],
+            Me = (0, te.E)(je.cosmetics, UQ) || (0, ue.v)(je.cosmetics, UQ),
+            ae = void 0 !== (0, ue.g)(Qe);
+          return !!(le.clientSelectable || ae || Me) && !((le.purchasable || ae) && !Me && !WQ)
         })),
-        BJ = "piece" === (null === GJ || void 0 === GJ ? void 0 : GJ.kind) ? GJ : null,
-        QJ = null !== BJ && MP[BJ.YA] === BJ.iA,
-        CJ = null !== BJ && !QJ && pJ.current[BJ.YA] === BJ.iA,
-        MJ = null === BJ ? null : function(PP, JP, RP) {
-          return PJ(PP, JP, uP(PP, RP))
-        }(BJ.YA, BJ.iA, XJ),
-        UJ = (QJ || CJ) && null !== MJ ? BJ : null,
-        tJ = cJ && null !== GJ ? (0, VP.g)(GJ, XJ) : null;
+        dQ = "piece" === (null === nQ || void 0 === nQ ? void 0 : nQ.kind) ? nQ : null,
+        kQ = null !== dQ && Xe[dQ.Ul] === dQ.ql,
+        OQ = null !== dQ && !kQ && NQ.current[dQ.Ul] === dQ.ql,
+        XQ = null === dQ ? null : function(ee, Qe, je) {
+          return eQ(ee, Qe, De(ee, je))
+        }(dQ.Ul, dQ.ql, UQ),
+        xQ = (kQ || OQ) && null !== XQ ? dQ : null,
+        EQ = WQ && null !== nQ ? (0, ue.h)(nQ, UQ) : null;
 
-      function bJ(PP, JP) {
+      function VQ(ee, Qe) {
         let {
-          YA: RP,
-          iA: AP
-        } = PP;
-        const fP = `${RP}_${(0,pP.g)(AP)[0]}_${JP}`;
-        SJ((PP => ({
-          ...PP,
-          [EP(RP, AP)]: JP
-        }))), IJ({
+          Ul: je,
+          ql: le
+        } = ee;
+        const Me = `${je}_${(0,Ne.k)(le)[0]}_${Qe}`;
+        RQ((ee => ({
+          ...ee,
+          [Ze(je, le)]: Qe
+        }))), oQ({
           kind: "piece",
-          YA: RP,
-          iA: fP
-        }), ((PP, JP) => (0, VP.t)(PP, JP, XJ) || NJ(PP, JP))(RP, fP) ? JJ((PP => ({
-          ...PP,
-          [RP]: fP
-        }))) : (MP[RP] && OJ(RP), mJ(RP, fP, !0))
+          Ul: je,
+          ql: Me
+        }), ((ee, Qe) => (0, ue.r)(ee, Qe, UQ) || JQ(ee, Qe))(je, Me) ? QQ((ee => ({
+          ...ee,
+          [je]: Me
+        }))) : (Xe[je] && LQ(je), zQ(je, Me, !0))
       }
 
-      function VJ(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const AP = JP === pJ.current[PP],
-          fP = MP[PP] === JP,
-          sP = (0, VP.t)(PP, JP, XJ),
-          SP = !sP && (0, yJ.d)(oJ, PP, JP),
-          GP = sP || SP,
-          lP = GP || AP ? [] : function(PP, JP, RP) {
-            if ("cape" === PP) {
+      function uQ(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const le = Qe === NQ.current[ee],
+          Me = Xe[ee] === Qe,
+          ae = (0, ue.r)(ee, Qe, UQ),
+          Re = !ae && (0, wQ.c)(qQ, ee, Qe),
+          ne = ae || Re,
+          Ye = ne || le ? [] : function(ee, Qe, je) {
+            if ("cape" === ee) {
               const {
-                needsSuperRankPerks: PP,
-                rank: AP
-              } = jP.e[JP];
-              return [...PP && !(0, vP.b)(RP) ? [vP.r.rank] : [], ...void 0 === AP || RP.includes(AP) ? [] : [AP]]
+                needsSuperRankPerks: ee,
+                rank: le
+              } = ie.e[Qe];
+              return [...ee && !(0, Ae.c)(je) ? [Ae.k.rank] : [], ...void 0 === le || je.includes(le) ? [] : [le]]
             }
-            return "nameColour" !== PP || (0, QP.ue)(RP, JP) ? [] : [vP.r.rank]
-          }(PP, JP, kJ),
-          wP = 0 === lP.length;
-        return (0, KP.jsx)(zJ, {
-          locked: SP,
-          children: (0, KP.jsxs)("div", {
+            return "nameColour" !== ee || (0, ke.be)(je, Qe) ? [] : [Ae.k.rank]
+          }(ee, Qe, yQ),
+          re = 0 === Ye.length;
+        return (0, be.jsx)(fQ, {
+          locked: Re,
+          children: (0, be.jsxs)("div", {
             "data-pad-focusable": !0,
-            className: IP()("CharCustomPartWrapper", {
-              SelectedCharCustomPartWrapper: AP && !fP,
-              TryingOnCharCustomPartWrapper: fP,
-              DisabledCharCustomPartWrapper: !wP,
-              CharCustomPartWrapperProfileEffect: "profileEffect" === PP
+            className: oe()("CharCustomPartWrapper", {
+              SelectedCharCustomPartWrapper: le && !Me,
+              TryingOnCharCustomPartWrapper: Me,
+              DisabledCharCustomPartWrapper: !re,
+              CharCustomPartWrapperProfileEffect: "profileEffect" === ee
             }),
             onClick: () => {
-              if (!wP) return RP = {
-                YA: PP,
-                iA: JP,
-                missingRanks: lP,
-                playerRanks: kJ,
-                canBuy: cJ
-              }, void dP.NotificationProvider.showCustomPopup({
-                body: PP => (0, KP.jsx)(tP, {
-                  ...RP,
-                  closePopup: PP
+              if (!re) return je = {
+                Ul: ee,
+                ql: Qe,
+                missingRanks: Ye,
+                playerRanks: yQ,
+                canBuy: WQ
+              }, void se.NotificationProvider.showCustomPopup({
+                body: ee => (0, be.jsx)(Ee, {
+                  ...je,
+                  closePopup: ee
                 }),
                 disableExitButton: !0
               });
-              var RP;
-              if (IJ({
+              var je;
+              if (oQ({
                   kind: "piece",
-                  YA: PP,
-                  iA: JP
-                }), GP) JJ((RP => {
-                if (RP[PP] === JP) {
-                  const JP = {
-                    ...RP
+                  Ul: ee,
+                  ql: Qe
+                }), ne) QQ((je => {
+                if (je[ee] === Qe) {
+                  const Qe = {
+                    ...je
                   };
-                  return delete JP[PP], JP
+                  return delete Qe[ee], Qe
                 }
                 return {
-                  ...RP,
-                  [PP]: JP
+                  ...je,
+                  [ee]: Qe
                 }
               }));
               else {
-                var AP;
-                if (MP[PP] && OJ(PP), JP === pJ.current[PP]) return;
-                (TJ || null !== (AP = LJ.current) && void 0 !== AP && AP.isReady()) && mJ(PP, JP, !0)
+                var le;
+                if (Xe[ee] && LQ(ee), Qe === NQ.current[ee]) return;
+                (hQ || null !== (le = mQ.current) && void 0 !== le && le.isReady()) && zQ(ee, Qe, !0)
               }
             },
-            children: ["profileEffect" === PP && (0, KP.jsx)(WP.d, {
-              profileEffect: JP,
-              name: kP.getPlayerName(),
-              cosmetics: kP.getPlayerCosmetics()
-            }), "profileEffect" !== PP && (0, KP.jsx)(XP.b, {
-              YA: PP,
-              iA: JP
-            }), GP && (0, KP.jsx)(OP.b, {
+            children: ["profileEffect" === ee && (0, be.jsx)(Be.c, {
+              profileEffect: Qe,
+              name: ye.getPlayerName(),
+              cosmetics: ye.getPlayerCosmetics()
+            }), "profileEffect" !== ee && (0, be.jsx)(Ue.d, {
+              Ul: ee,
+              ql: Qe
+            }), ne && (0, be.jsx)(Le.e, {
               name: "lock",
               className: "LockedCosmeticIcon"
-            }), RP && (0, KP.jsx)(OP.b, {
+            }), je && (0, be.jsx)(Le.e, {
               name: "palette",
               className: "CharCustomPartColoursIcon"
             })]
           })
-        }, JP)
+        }, Qe)
       }
 
-      function EJ() {
-        return (0, KP.jsxs)(KP.Fragment, {
-          children: [!1, (0, KP.jsx)(BP, {
-            wornOutfit: (0, HP.m)(pJ.current),
-            onApply: PP => {
-              rJ(PP)
+      function ZQ() {
+        return (0, be.jsxs)(be.Fragment, {
+          children: [!1, (0, be.jsx)(de, {
+            wornOutfit: (0, pe.l)(NQ.current),
+            onApply: ee => {
+              TQ(ee)
             }
-          }), (0, KP.jsx)("div", {
+          }), (0, be.jsx)("div", {
             className: "CharacterPresetsGrid",
-            children: KJ.map((PP => {
-              let [JP, RP] = PP;
+            children: bQ.map((ee => {
+              let [Qe, je] = ee;
               const {
-                cosmetics: AP
-              } = RP, fP = (0, xP.e)(RP), sP = (0, VP.x)(AP, XJ), SP = !sP && function(PP, JP) {
-                return Object.entries(JP).some((JP => {
-                  let [RP, AP] = JP;
-                  return (0, yJ.d)(PP, RP, AP)
+                cosmetics: le
+              } = je, Me = (0, Pe.g)(je), ae = (0, ue.s)(le, UQ), Re = !ae && function(ee, Qe) {
+                return Object.entries(Qe).some((Qe => {
+                  let [je, le] = Qe;
+                  return (0, wQ.c)(ee, je, le)
                 }))
-              }(oJ, AP), GP = sP || SP, lP = (0, HP.g)(fP, MP), wP = !lP && (0, HP.g)(AP, pJ.current);
-              return (0, KP.jsx)(zJ, {
-                locked: SP,
-                children: (0, KP.jsxs)("div", {
+              }(qQ, le), ne = ae || Re, Ye = (0, pe.f)(Me, Xe), re = !Ye && (0, pe.f)(le, NQ.current);
+              return (0, be.jsx)(fQ, {
+                locked: Re,
+                children: (0, be.jsxs)("div", {
                   "data-pad-focusable": !0,
-                  className: IP()("CharacterPresetCard", {
-                    CharacterPresetCardActive: wP,
-                    CharacterPresetCardTryingOn: lP
+                  className: oe()("CharacterPresetCard", {
+                    CharacterPresetCardActive: re,
+                    CharacterPresetCardTryingOn: Ye
                   }),
                   onClick: () => {
-                    IJ({
+                    oQ({
                       kind: "characters",
-                      setName: JP
-                    }), GP && !(0, VP.B)(AP, XJ) ? function(PP) {
-                      (0, HP.g)(PP, MP) ? JJ({}): JJ({
-                        ...PP
+                      setName: Qe
+                    }), ne && !(0, ue.v)(le, UQ) ? function(ee) {
+                      (0, pe.f)(ee, Xe) ? QQ({}): QQ({
+                        ...ee
                       })
-                    }(fP) : rJ(fP)
+                    }(Me) : TQ(Me)
                   },
-                  children: [(0, KP.jsx)("div", {
+                  children: [(0, be.jsx)("div", {
                     className: "CharacterPresetCardPreview",
                     style: {
-                      backgroundImage: `url(${(0,mP.i)(JP)})`
+                      backgroundImage: `url(${(0,ze.i)(Qe)})`
                     }
-                  }), GP && (0, KP.jsx)(OP.b, {
+                  }), ne && (0, be.jsx)(Le.e, {
                     name: "lock",
                     className: "LockedCosmeticIcon"
                   })]
                 })
-              }, JP)
+              }, Qe)
             }))
-          }), KJ.map((PP => {
-            let [JP, {
-              cosmetics: RP
-            }] = PP;
-            return (0, VP.B)(RP, XJ) && (0, KP.jsx)("div", {
+          }), bQ.map((ee => {
+            let [Qe, {
+              cosmetics: je
+            }] = ee;
+            return (0, ue.v)(je, UQ) && (0, be.jsx)("div", {
               className: "CharCustomisationSectionItems",
-              children: (0, VP.e)(RP).map((PP => {
-                let [JP, RP] = PP;
-                return VJ(JP, RP)
+              children: (0, ue.e)(je).map((ee => {
+                let [Qe, je] = ee;
+                return uQ(Qe, je)
               }))
-            }, JP)
+            }, Qe)
           }))]
         })
       }
 
-      function uJ(PP) {
-        return (0, KP.jsxs)(KP.Fragment, {
-          children: [("cape" === PP || "nameColour" === PP) && !(0, vP.b)(kJ) && (0, KP.jsxs)("div", {
+      function DQ(ee) {
+        return (0, be.jsxs)(be.Fragment, {
+          children: [("cape" === ee || "nameColour" === ee) && !(0, Ae.c)(yQ) && (0, be.jsxs)("div", {
             className: "CharCustomisationBodyHeader",
-            children: [(0, KP.jsx)(TP.f, {}), FP((0, TP.r)(Date.now()).unlockWithKey), cJ && (0, KP.jsx)(DP.j, {
+            children: [(0, be.jsx)(he.e, {}), Ce((0, he.n)(Date.now()).unlockWithKey), WQ && (0, be.jsx)(Se.t, {
               onClick: () => {
-                UP()
+                xe()
               },
-              children: FP("general:getItNow")
+              children: Ce("general:getItNow")
             })]
-          }), "characters" === PP && EJ(), "emote" === PP && (0, KP.jsx)(lJ, {
-            emotes: FJ.get("emote"),
-            equippedEmoteIds: (0, VP.n)(pJ.current.emote, XJ, NJ),
-            ownedPacks: XJ,
-            onUpdateLoadout: PP => {
-              const JP = (0, LP.j)(PP);
-              var RP;
-              pJ.current = {
-                ...pJ.current,
-                emote: JP
-              }, kP.setPlayerCosmetics("emote", JP), eP(), RP = JP, iJ.current = RP, null !== YJ.current && clearTimeout(YJ.current), YJ.current = setTimeout(WJ, 350)
+          }), "characters" === ee && ZQ(), "emote" === ee && (0, be.jsx)(YQ, {
+            emotes: CQ.get("emote"),
+            equippedEmoteIds: (0, ue.m)(NQ.current.emote, UQ, JQ),
+            ownedPacks: UQ,
+            onUpdateLoadout: ee => {
+              const Qe = (0, me.l)(ee);
+              var je;
+              NQ.current = {
+                ...NQ.current,
+                emote: Qe
+              }, ye.setPlayerCosmetics("emote", Qe), He(), je = Qe, tQ.current = je, null !== gQ.current && clearTimeout(gQ.current), gQ.current = setTimeout(BQ, 350)
             },
-            onEmoteSelected: PP => {
-              jJ(PP), IJ({
+            onEmoteSelected: ee => {
+              iQ(ee), oQ({
                 kind: "piece",
-                YA: "emote",
-                iA: PP
+                Ul: "emote",
+                ql: ee
               })
             },
             onEquipPreviewSkin: () => {
-              ! function(PP, JP) {
-                for (const RP of gP.p)(0, xP.g)(RP) && PP(RP, "skin" === RP ? "skin_preview" : `${RP}_none`, !1);
-                JP()
-              }(mJ, eP)
+              ! function(ee, Qe) {
+                for (const je of Ke.v)(0, Pe.i)(je) && ee(je, "skin" === je ? "skin_preview" : `${je}_none`, !1);
+                Qe()
+              }(zQ, He)
             }
-          }), "characters" !== PP && "emote" !== PP && (JP = PP, (0, KP.jsxs)(KP.Fragment, {
-            children: [!1, (0, KP.jsx)("div", {
-              className: IP()("CharCustomisationSectionItems", {
-                CharCustomisationSectionItemsWide: "profileEffect" === JP
+          }), "characters" !== ee && "emote" !== ee && (Qe = ee, (0, be.jsxs)(be.Fragment, {
+            children: [!1, (0, be.jsx)("div", {
+              className: oe()("CharCustomisationSectionItems", {
+                CharCustomisationSectionItemsWide: "profileEffect" === Qe
               }),
-              children: FJ.get(JP).map((PP => {
+              children: CQ.get(Qe).map((ee => {
                 let {
-                  iA: RP,
-                  hasColours: AP
-                } = PP;
-                return VJ(JP, RP, AP)
+                  ql: je,
+                  hasColours: le
+                } = ee;
+                return uQ(Qe, je, le)
               }))
             })]
           }))]
         });
-        var JP
+        var Qe
       }
-      return (0, KP.jsx)("div", {
+      return (0, be.jsx)("div", {
         className: "CharCustomisationBody",
-        children: (0, KP.jsxs)("div", {
+        children: (0, be.jsxs)("div", {
           className: "CharCustomisationBodyInner",
-          children: [(0, KP.jsx)("div", {
-            ref: HJ,
+          children: [(0, be.jsx)("div", {
+            ref: pQ,
             className: "CharCustomisPartSelectorWrapper",
-            ...ZJ,
-            children: wP.map((PP => (0, KP.jsxs)("section", {
-              ref: DJ(PP),
-              className: IP()("CharCustomisationSection", {
-                CharCustomisationSectionPending: !nJ(PP)
+            ...cQ,
+            children: re.map((ee => (0, be.jsxs)("section", {
+              ref: SQ(ee),
+              className: oe()("CharCustomisationSection", {
+                CharCustomisationSectionPending: !vQ(ee)
               }),
-              children: [(0, KP.jsxs)("h3", {
+              children: [(0, be.jsxs)("h3", {
                 className: "CharCustomisationSectionHeading SmallTextBold",
-                children: [(0, KP.jsx)(OP.b, {
-                  name: yP.K[PP]
-                }), FP(yP.O[PP])]
-              }), nJ(PP) && uJ(PP)]
-            }, PP)))
-          }), (0, KP.jsxs)("div", {
+                children: [(0, be.jsx)(Le.e, {
+                  name: we.L[ee]
+                }), Ce(we.M[ee])]
+              }), vQ(ee) && DQ(ee)]
+            }, ee)))
+          }), (0, be.jsxs)("div", {
             className: "CharCustomisationPreviewColumn",
-            children: [TJ && (0, KP.jsx)("div", {
+            children: [hQ && (0, be.jsx)("div", {
               className: "CharCustomisationPreview CharCustomisationPreviewFallback",
-              children: (0, KP.jsx)(oP.b, {
+              children: (0, be.jsx)(qe.d, {
                 cosmetics: {
-                  ...pJ.current,
-                  ...MP
+                  ...NQ.current,
+                  ...Xe
                 }
               })
-            }), !TJ && (0, KP.jsx)(aP.CharacterPreview, {
-              ref: LJ,
-              forcedCosmetics: MP,
-              JG: gJ.id,
-              emotePlaySeq: gJ.seq,
-              nametag: dJ,
+            }), !hQ && (0, be.jsx)(Fe.CharacterPreview, {
+              ref: mQ,
+              forcedCosmetics: Xe,
+              sR: KQ.id,
+              emotePlaySeq: KQ.seq,
+              nametag: sQ,
               onReady: () => {
-                for (const PP of gP.p) mJ(PP, pJ.current[PP], !1)
+                for (const ee of Ke.v) zQ(ee, NQ.current[ee], !1)
               },
-              onDrawn: PP => {
-                var JP, RP;
-                const AP = null === (JP = LJ.current) || void 0 === JP || null === (RP = JP.getDevTools()) || void 0 === RP ? void 0 : RP.canvas(),
-                  fP = (PP, JP) => 0 === Object.keys(AJ.current).length && JSON.stringify(kP.getPlayerCosmetics()) === PP && aJ.current.seq === JP.seq && null === aJ.current.id,
-                  GP = JSON.stringify(kP.getPlayerCosmetics()),
-                  lP = aJ.current;
-                if (!sP.k || !PP || void 0 === AP || !fP(GP, lP)) return;
-                const wP = (0, SP.c)(kP),
-                  IP = LJ.current.hideNametag();
-                (0, SP.b)(AP, wP, (() => fP(GP, lP))).catch((PP => {
-                  console.warn("[loading-character] couldn't keep your picture from Customise", PP)
-                })).finally(IP)
+              onDrawn: ee => {
+                var Qe, je;
+                const le = null === (Qe = mQ.current) || void 0 === Qe || null === (je = Qe.getDevTools()) || void 0 === je ? void 0 : je.canvas(),
+                  Me = (ee, Qe) => 0 === Object.keys(lQ.current).length && JSON.stringify(ye.getPlayerCosmetics()) === ee && FQ.current.seq === Qe.seq && null === FQ.current.id,
+                  ne = JSON.stringify(ye.getPlayerCosmetics()),
+                  Ye = FQ.current;
+                if (!ae.m || !ee || void 0 === le || !Me(ne, Ye)) return;
+                const re = (0, Re.f)(ye),
+                  oe = mQ.current.hideNametag();
+                (0, Re.c)(le, re, (() => Me(ne, Ye))).catch((ee => {
+                  console.warn("[loading-character] couldn't keep your picture from Customise", ee)
+                })).finally(oe)
               },
               onSetupFailed: () => {
-                hJ(!0)
+                GQ(!0)
               }
-            }), null !== UJ && (0, KP.jsx)(wJ, {
-              YA: UJ.YA,
-              iA: UJ.iA,
-              colourGroup: MJ,
-              onPickColour: PP => {
-                bJ(UJ, PP)
+            }), null !== xQ && (0, be.jsx)(rQ, {
+              Ul: xQ.Ul,
+              ql: xQ.ql,
+              colourGroup: XQ,
+              onPickColour: ee => {
+                VQ(xQ, ee)
               }
-            }), null !== tJ && (0, KP.jsx)("div", {
+            }), null !== EQ && (0, be.jsx)("div", {
               className: "CharCustomisationPreviewActions",
-              children: (0, KP.jsx)(vJ, {
-                get: tJ
+              children: (0, be.jsx)(AQ, {
+                get: EQ
               })
             })]
           })]
@@ -1070,297 +1070,297 @@ export const modules = {
       })
     }))
   },
-  57170: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      CharacterPreview: () => xP
+  56896: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      CharacterPreview: () => Pe
     });
-    var AP = RP(71),
-      fP = RP(4940),
-      sP = RP(795),
-      SP = RP(4154),
-      GP = RP(37190),
-      lP = RP(37184),
-      wP = RP(4890),
-      IP = RP(4500),
-      gP = RP(1556),
-      jP = RP(1536);
+    var le = je(69),
+      Me = je(4941),
+      ae = je(767),
+      Re = je(4140),
+      ne = je(37185),
+      Ye = je(37179),
+      re = je(4917),
+      oe = je(4476),
+      Ke = je(1539),
+      ie = je(1515);
 
-    function vP(PP, JP, RP) {
+    function Ae(ee, Qe, je) {
       let {
-        framing: AP,
-        owner: fP
-      } = RP;
+        framing: le,
+        owner: Me
+      } = je;
       try {
-        (0, gP.logClientErrorFromEveryPage)(JP, {
+        (0, Ke.logClientErrorFromEveryPage)(Qe, {
           site: "characterPreview",
-          step: PP,
-          framing: AP,
-          owner: fP,
-          client: lP.i.client()
+          step: ee,
+          framing: le,
+          owner: Me,
+          client: Ye.f.client()
         })
-      } catch (sP) {
-        console.warn("Failed to log the character preview's failure", sP)
+      } catch (ae) {
+        console.warn("Failed to log the character preview's failure", ae)
       }
     }
-    let yP = null;
-    const zP = [],
-      pP = .6 * Math.PI,
-      xP = (0, AP.memo)((0, AP.forwardRef)((function(PP, JP) {
+    let we = null;
+    const fe = [],
+      Ne = .6 * Math.PI,
+      Pe = (0, le.memo)((0, le.forwardRef)((function(ee, Qe) {
         let {
-          onReady: RP,
-          onDrawn: gP,
-          onSetupFailed: xP,
-          owner: LP = "other",
-          framing: HP = "player",
-          forcedCosmetics: ZP,
-          JG: nP,
-          emotePlaySeq: DP,
-          turntableFromYaw: TP = null,
-          nametag: hP
-        } = PP;
-        const aP = (0, AP.useRef)(null),
+          onReady: je,
+          onDrawn: Ke,
+          onSetupFailed: Pe,
+          owner: me = "other",
+          framing: pe = "player",
+          forcedCosmetics: ce,
+          sR: ve,
+          emotePlaySeq: Se,
+          turntableFromYaw: he = null,
+          nametag: Ge
+        } = ee;
+        const Fe = (0, le.useRef)(null),
           {
-            width: YP,
-            height: iP
-          } = (0, fP.b)(aP),
-          WP = (0, AP.useRef)({
-            width: YP,
-            height: iP
+            width: ge,
+            height: te
+          } = (0, Me.e)(Fe),
+          Be = (0, le.useRef)({
+            width: ge,
+            height: te
           });
-        WP.current = {
-          width: YP,
-          height: iP
+        Be.current = {
+          width: ge,
+          height: te
         };
-        const mP = (0, AP.useRef)(null),
-          OP = (0, AP.useRef)({}),
-          rP = (0, AP.useRef)({}),
-          [XP, oP] = (0, AP.useState)(!1),
-          NP = (0, AP.useRef)(RP);
-        NP.current = RP;
-        const cP = (0, AP.useRef)(gP);
-        cP.current = gP;
-        const FP = (0, AP.useRef)(xP);
-        FP.current = xP;
-        const kP = (0, AP.useRef)(null),
-          qP = (0, AP.useRef)(!1),
-          eP = (0, AP.useRef)(hP);
-        eP.current = hP;
-        const dP = (0, AP.useRef)(0),
-          KP = (0, AP.useRef)(!1),
-          BP = (0, AP.useRef)({
-            framing: HP,
-            owner: LP
+        const ze = (0, le.useRef)(null),
+          Le = (0, le.useRef)({}),
+          Te = (0, le.useRef)({}),
+          [Ue, qe] = (0, le.useState)(!1),
+          Je = (0, le.useRef)(je);
+        Je.current = je;
+        const We = (0, le.useRef)(Ke);
+        We.current = Ke;
+        const Ce = (0, le.useRef)(Pe);
+        Ce.current = Pe;
+        const ye = (0, le.useRef)(null),
+          Ie = (0, le.useRef)(!1),
+          He = (0, le.useRef)(Ge);
+        He.current = Ge;
+        const se = (0, le.useRef)(0),
+          be = (0, le.useRef)(!1),
+          de = (0, le.useRef)({
+            framing: pe,
+            owner: me
           }),
-          QP = (0, AP.useCallback)((() => {
-            const PP = mP.current;
-            if (!PP || !cP.current || qP.current || !KP.current) return;
-            const JP = {};
-            kP.current = JP, queueMicrotask((() => {
-              if (kP.current !== JP) return;
-              const RP = Promise.all(sP.p.map((JP => PP.untilDrawn(JP)))).then((() => !0), (JP => (console.error("Failed to draw the character preview", JP), mP.current === PP && PP.isReady() && vP("draw", JP, BP.current), !1))),
-                AP = new Promise((PP => {
+          ke = (0, le.useCallback)((() => {
+            const ee = ze.current;
+            if (!ee || !We.current || Ie.current || !be.current) return;
+            const Qe = {};
+            ye.current = Qe, queueMicrotask((() => {
+              if (ye.current !== Qe) return;
+              const je = Promise.all(ae.v.map((Qe => ee.untilDrawn(Qe)))).then((() => !0), (Qe => (console.error("Failed to draw the character preview", Qe), ze.current === ee && ee.isReady() && Ae("draw", Qe, de.current), !1))),
+                le = new Promise((ee => {
                   setTimeout((() => {
-                    PP(!1)
+                    ee(!1)
                   }), 1e4)
                 }));
-              Promise.race([RP, AP]).then((RP => {
-                const AP = cP.current;
-                mP.current === PP && kP.current === JP && !qP.current && AP && (qP.current = !0, AP(RP))
+              Promise.race([je, le]).then((je => {
+                const le = We.current;
+                ze.current === ee && ye.current === Qe && !Ie.current && le && (Ie.current = !0, le(je))
               }))
             }))
           }), []);
-        return (0, AP.useImperativeHandle)(JP, (() => {
-          const PP = (PP, JP) => {
-            var RP;
-            (OP.current[PP] = JP, null !== ZP && void 0 !== ZP && ZP[PP]) || (null === (RP = mP.current) || void 0 === RP || RP.setCosmetic(PP, JP), QP())
+        return (0, le.useImperativeHandle)(Qe, (() => {
+          const ee = (ee, Qe) => {
+            var je;
+            (Le.current[ee] = Qe, null !== ce && void 0 !== ce && ce[ee]) || (null === (je = ze.current) || void 0 === je || je.setCosmetic(ee, Qe), ke())
           };
           return {
-            updateCosmetic: PP,
-            setAllCosmetics(JP) {
-              for (const AP of sP.p) {
-                var RP;
-                PP(AP, null !== (RP = JP[AP]) && void 0 !== RP ? RP : (0, SP.b)(AP))
+            updateCosmetic: ee,
+            setAllCosmetics(Qe) {
+              for (const le of ae.v) {
+                var je;
+                ee(le, null !== (je = Qe[le]) && void 0 !== je ? je : (0, Re.d)(le))
               }
             },
             isReady() {
-              var PP, JP;
-              return null !== (PP = null === (JP = mP.current) || void 0 === JP ? void 0 : JP.isReady()) && void 0 !== PP && PP
+              var ee, Qe;
+              return null !== (ee = null === (Qe = ze.current) || void 0 === Qe ? void 0 : Qe.isReady()) && void 0 !== ee && ee
             },
             resetCamera() {
-              var PP;
-              null === (PP = mP.current) || void 0 === PP || PP.resetCamera()
+              var ee;
+              null === (ee = ze.current) || void 0 === ee || ee.resetCamera()
             },
-            setOrbit(PP) {
-              var JP;
-              null === (JP = mP.current) || void 0 === JP || JP.setOrbit(PP)
+            setOrbit(ee) {
+              var Qe;
+              null === (Qe = ze.current) || void 0 === Qe || Qe.setOrbit(ee)
             },
-            turnCamera(PP) {
-              var JP;
-              const RP = GP.d[HP];
-              null === (JP = mP.current) || void 0 === JP || JP.setOrbit({
-                ...RP,
-                yaw: RP.yaw + PP
+            turnCamera(ee) {
+              var Qe;
+              const je = ne.d[pe];
+              null === (Qe = ze.current) || void 0 === Qe || Qe.setOrbit({
+                ...je,
+                yaw: je.yaw + ee
               })
             },
-            async ensureReadyForCapture(PP) {
-              var JP;
-              await (null === (JP = mP.current) || void 0 === JP ? void 0 : JP.untilDrawn(PP))
+            async ensureReadyForCapture(ee) {
+              var Qe;
+              await (null === (Qe = ze.current) || void 0 === Qe ? void 0 : Qe.untilDrawn(ee))
             },
             getDevTools() {
-              var PP;
-              return null !== (PP = mP.current) && void 0 !== PP && PP.isReady() ? mP.current.dev : null
+              var ee;
+              return null !== (ee = ze.current) && void 0 !== ee && ee.isReady() ? ze.current.dev : null
             },
             hideNametag() {
-              var PP;
-              return dP.current++, null === (PP = mP.current) || void 0 === PP || PP.setNametag(null), () => {
-                var PP, JP;
-                (dP.current--, 0 === dP.current) && (null === (PP = mP.current) || void 0 === PP || PP.setNametag(null !== (JP = eP.current) && void 0 !== JP ? JP : null))
+              var ee;
+              return se.current++, null === (ee = ze.current) || void 0 === ee || ee.setNametag(null), () => {
+                var ee, Qe;
+                (se.current--, 0 === se.current) && (null === (ee = ze.current) || void 0 === ee || ee.setNametag(null !== (Qe = He.current) && void 0 !== Qe ? Qe : null))
               }
             }
           }
-        }), [ZP, HP, QP]), (0, AP.useEffect)((() => {
-          const PP = wP.d.register(LP);
-          let JP = !0;
-          const RP = PP => {
-            const RP = mP.current,
-              AP = lP.i.openCharacter(aP.current, HP);
-            if (mP.current = AP, yP = AP, RP) {
-              RP.close();
+        }), [ce, pe, ke]), (0, le.useEffect)((() => {
+          const ee = re.b.register(me);
+          let Qe = !0;
+          const je = ee => {
+            const je = ze.current,
+              le = Ye.f.openCharacter(Fe.current, pe);
+            if (ze.current = le, we = le, je) {
+              je.close();
               const {
-                width: PP,
-                height: JP
-              } = WP.current;
-              PP > 0 && JP > 0 && AP.resize(PP, JP)
+                width: ee,
+                height: Qe
+              } = Be.current;
+              ee > 0 && Qe > 0 && le.resize(ee, Qe)
             }
-            rP.current = {}, oP(!1), AP.ready.then((() => {
-              if (JP && mP.current === AP)
-                if (oP(!0), PP) {
-                  AP.resetCamera();
-                  for (const PP of sP.p) {
-                    var RP;
-                    AP.setCosmetic(PP, null !== (RP = OP.current[PP]) && void 0 !== RP ? RP : (0, SP.b)(PP))
+            Te.current = {}, qe(!1), le.ready.then((() => {
+              if (Qe && ze.current === le)
+                if (qe(!0), ee) {
+                  le.resetCamera();
+                  for (const ee of ae.v) {
+                    var je;
+                    le.setCosmetic(ee, null !== (je = Le.current[ee]) && void 0 !== je ? je : (0, Re.d)(ee))
                   }
-                } else NP.current()
-            })).catch((PP => {
-              var RP;
-              (console.error("Failed to set up the character preview", PP), JP && mP.current === AP) && (vP("setup", PP, BP.current), null === (RP = FP.current) || void 0 === RP || RP.call(FP))
+                } else Je.current()
+            })).catch((ee => {
+              var je;
+              (console.error("Failed to set up the character preview", ee), Qe && ze.current === le) && (Ae("setup", ee, de.current), null === (je = Ce.current) || void 0 === je || je.call(Ce))
             }))
           };
-          RP(!1);
-          const AP = {
+          je(!1);
+          const le = {
             reopen: () => {
-              RP(!0)
+              je(!0)
             }
           };
-          return zP.push(AP), () => {
-            JP = !1, PP();
-            const RP = mP.current;
-            yP === RP && (RP.resetCamera(), yP = null), RP.close(), mP.current = null;
-            const fP = zP.indexOf(AP);
-            if (zP.splice(fP, 1), fP === zP.length && fP > 0) {
-              const PP = zP[fP - 1];
+          return fe.push(le), () => {
+            Qe = !1, ee();
+            const je = ze.current;
+            we === je && (je.resetCamera(), we = null), je.close(), ze.current = null;
+            const Me = fe.indexOf(le);
+            if (fe.splice(Me, 1), Me === fe.length && Me > 0) {
+              const ee = fe[Me - 1];
               queueMicrotask((() => {
-                zP.at(-1) === PP && null === yP && lP.i.sharesCharacter() && PP.reopen()
+                fe.at(-1) === ee && null === we && Ye.f.sharesCharacter() && ee.reopen()
               }))
             }
           }
-        }), []), (0, AP.useEffect)((() => {
-          YP <= 0 || iP <= 0 || mP.current.resize(YP, iP)
-        }), [YP, iP]), (0, AP.useEffect)((() => {
-          if (!XP) return;
-          const PP = rP.current;
-          for (const JP of sP.p) {
-            const RP = null === ZP || void 0 === ZP ? void 0 : ZP[JP],
-              AP = PP[JP];
-            RP && RP !== AP ? mP.current.setCosmetic(JP, RP) : !RP && AP && OP.current[JP] && mP.current.setCosmetic(JP, OP.current[JP])
+        }), []), (0, le.useEffect)((() => {
+          ge <= 0 || te <= 0 || ze.current.resize(ge, te)
+        }), [ge, te]), (0, le.useEffect)((() => {
+          if (!Ue) return;
+          const ee = Te.current;
+          for (const Qe of ae.v) {
+            const je = null === ce || void 0 === ce ? void 0 : ce[Qe],
+              le = ee[Qe];
+            je && je !== le ? ze.current.setCosmetic(Qe, je) : !je && le && Le.current[Qe] && ze.current.setCosmetic(Qe, Le.current[Qe])
           }
-          rP.current = {
-            ...ZP
-          }, KP.current = !0, QP()
-        }), [ZP, XP, QP]), (0, AP.useEffect)((() => {
-          XP && mP.current.playEmote(null !== nP && void 0 !== nP ? nP : null)
-        }), [nP, DP, XP]), (0, AP.useEffect)((() => {
-          XP && 0 === dP.current && mP.current.setNametag(null !== hP && void 0 !== hP ? hP : null)
-        }), [hP, XP]), (0, AP.useEffect)((() => {
-          if (!XP || null === TP) return;
-          const PP = mP.current,
+          Te.current = {
+            ...ce
+          }, be.current = !0, ke()
+        }), [ce, Ue, ke]), (0, le.useEffect)((() => {
+          Ue && ze.current.playEmote(null !== ve && void 0 !== ve ? ve : null)
+        }), [ve, Se, Ue]), (0, le.useEffect)((() => {
+          Ue && 0 === se.current && ze.current.setNametag(null !== Ge && void 0 !== Ge ? Ge : null)
+        }), [Ge, Ue]), (0, le.useEffect)((() => {
+          if (!Ue || null === he) return;
+          const ee = ze.current,
             {
-              pitch: JP,
-              radius: RP
-            } = GP.d[HP];
-          if ((0, IP.b)()) return PP.setOrbit({
-            yaw: TP + pP,
-            pitch: JP,
-            radius: RP
+              pitch: Qe,
+              radius: je
+            } = ne.d[pe];
+          if ((0, oe.b)()) return ee.setOrbit({
+            yaw: he + Ne,
+            pitch: Qe,
+            radius: je
           }), () => {
-            yP === PP && PP.resetCamera()
+            we === ee && ee.resetCamera()
           };
-          const AP = performance.now();
-          let fP = 0;
-          const sP = SP => {
-            mP.current === PP && (PP.setOrbit({
-              yaw: TP + (SP - AP) / 6e3 * 2 * Math.PI,
-              pitch: JP,
-              radius: RP
-            }), fP = requestAnimationFrame(sP))
+          const le = performance.now();
+          let Me = 0;
+          const ae = Re => {
+            ze.current === ee && (ee.setOrbit({
+              yaw: he + (Re - le) / 6e3 * 2 * Math.PI,
+              pitch: Qe,
+              radius: je
+            }), Me = requestAnimationFrame(ae))
           };
-          return fP = requestAnimationFrame(sP), () => {
-            cancelAnimationFrame(fP), yP === PP && PP.resetCamera()
+          return Me = requestAnimationFrame(ae), () => {
+            cancelAnimationFrame(Me), we === ee && ee.resetCamera()
           }
-        }), [XP, TP]), (0, jP.jsx)("div", {
+        }), [Ue, he]), (0, ie.jsx)("div", {
           className: "CharCustomisationPreview",
-          ref: aP
+          ref: Fe
         })
       })))
   },
-  37227: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => SP
+  37220: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Re
     });
-    var AP = RP(2404),
-      fP = RP(1843);
-    const sP = new class {
+    var le = je(2379),
+      Me = je(1837);
+    const ae = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(PP, JP) {
-        PP !== this.userContext && this.sendHeld(), this.userContext = PP;
-        for (const [AP, fP] of JP) this.pending.set(AP, fP);
+      save(ee, Qe) {
+        ee !== this.userContext && this.sendHeld(), this.userContext = ee;
+        for (const [le, Me] of Qe) this.pending.set(le, Me);
         if (null !== this.timer) return;
-        const RP = this.lastSentAt + 1100 - Date.now();
-        RP <= 0 ? this.send(PP) : (this.timer = setTimeout((() => {
+        const je = this.lastSentAt + 1100 - Date.now();
+        je <= 0 ? this.send(ee) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), RP), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), je), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(PP) {
-        const JP = Array.from(this.pending, (PP => {
-          let [JP, RP] = PP;
+      send(ee) {
+        const Qe = Array.from(this.pending, (ee => {
+          let [Qe, je] = ee;
           return {
-            YA: JP,
-            iA: RP
+            Ul: Qe,
+            ql: je
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), fP.e.updateCosmetics(PP, JP).catch((PP => {
-          console.error("Failed to update cosmetics", PP)
+        this.pending.clear(), this.lastSentAt = Date.now(), Me.b.updateCosmetics(ee, Qe).catch((ee => {
+          console.error("Failed to update cosmetics", ee)
         }))
       }
     };
 
-    function SP(PP, JP) {
-      for (const [RP, AP] of JP) PP.setPlayerCosmetics(RP, AP);
-      if (null === AP.gameBridge.latest("connectedGame").websocketUrl) sP.save(PP, JP);
+    function Re(ee, Qe) {
+      for (const [je, le] of Qe) ee.setPlayerCosmetics(je, le);
+      if (null === le.gameBridge.latest("connectedGame").websocketUrl) ae.save(ee, Qe);
       else
-        for (const [RP, fP] of JP) AP.gameBridge.send("updateMyCosmetic", {
-          YA: RP,
-          iA: fP
+        for (const [je, Me] of Qe) le.gameBridge.send("updateMyCosmetic", {
+          Ul: je,
+          ql: Me
         })
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

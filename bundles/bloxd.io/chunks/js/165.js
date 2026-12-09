@@ -1,49 +1,49 @@
 export const id = 165;
 export const ids = [165];
 export const modules = {
-  39445: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => EP,
-      d: () => RJ,
-      f: () => tP,
-      j: () => PJ,
-      l: () => bP,
-      m: () => VP
+  39373: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ze,
+      c: () => jQ,
+      d: () => Ee,
+      f: () => eQ,
+      j: () => Ve,
+      l: () => ue
     });
-    var AP = RP(3038),
-      fP = RP(3053),
-      sP = RP(39427),
-      SP = RP(8724),
-      GP = RP(6693),
-      lP = RP(3049),
-      wP = RP(3042),
-      IP = RP(39448),
-      gP = RP(39451);
-    const jP = Reflect.apply,
-      vP = "undefined" === typeof Worker ? void 0 : Worker,
-      yP = vP?.prototype.postMessage,
-      zP = vP?.prototype.terminate,
-      pP = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      xP = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      LP = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      HP = function() {
+    var le = je(2999),
+      Me = je(3020),
+      ae = je(39341),
+      Re = je(8658),
+      ne = je(6669),
+      Ye = je(3011),
+      re = je(3003),
+      oe = je(39375),
+      Ke = je(39382);
+    const ie = Reflect.apply,
+      Ae = "undefined" === typeof Worker ? void 0 : Worker,
+      we = Ae?.prototype.postMessage,
+      fe = Ae?.prototype.terminate,
+      Ne = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      Pe = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      me = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      pe = function() {
         try {
-          return (0, GP.m)(vP, "Worker", !0) && (0, GP.m)(yP, "postMessage") && (0, GP.m)(zP, "terminate") && (0, GP.m)(LP, "buffer") && void 0 !== pP && void 0 !== xP
+          return (0, ne.i)(Ae, "Worker", !0) && (0, ne.i)(we, "postMessage") && (0, ne.i)(fe, "terminate") && (0, ne.i)(me, "buffer") && void 0 !== Ne && void 0 !== Pe
         } catch {
           return !1
         }
       }();
-    let ZP = !1;
+    let ce = !1;
 
-    function nP() {
-      return HP && !ZP
+    function ve() {
+      return pe && !ce
     }
-    class DP {
+    class Se {
       worker = null;
       failed = !1;
       constructor() {
-        if (nP()) try {
-          this.worker = hP(), jP(pP, this.worker, ["error", () => {
+        if (ve()) try {
+          this.worker = Ge(), ie(Ne, this.worker, ["error", () => {
             this.failed = !0
           }])
         } catch {
@@ -51,125 +51,125 @@ export const modules = {
         }
       }
       take() {
-        const PP = this.worker;
-        if (this.worker = null, null !== PP && this.failed) throw jP(zP, PP, []), new Error("it did not run");
-        return PP
+        const ee = this.worker;
+        if (this.worker = null, null !== ee && this.failed) throw ie(fe, ee, []), new Error("it did not run");
+        return ee
       }
       stop() {
-        const PP = this.worker;
-        this.worker = null, null !== PP && jP(zP, PP, [])
+        const ee = this.worker;
+        this.worker = null, null !== ee && ie(fe, ee, [])
       }
     }
-    class TP {
+    class he {
       decoded;
       worker;
       reject;
-      constructor(PP, JP, RP, AP, sP) {
+      constructor(ee, Qe, je, le, ae) {
         try {
-          this.worker = sP?.take() ?? hP()
-        } catch (GP) {
-          throw ZP = !0, new Error(`The zstd decoder's worker did not start: ${(0,lP.h)(GP)}`)
+          this.worker = ae?.take() ?? Ge()
+        } catch (ne) {
+          throw ce = !0, new Error(`The zstd decoder's worker did not start: ${(0,Ye.g)(ne)}`)
         }
-        const SP = this.worker;
-        this.decoded = (0, fP.f)(((JP, fP) => {
-          this.reject = fP;
-          const sP = (PP, JP) => {
-            jP(pP, SP, [PP, JP])
+        const Re = this.worker;
+        this.decoded = (0, Me.i)(((Qe, Me) => {
+          this.reject = Me;
+          const ae = (ee, Qe) => {
+            ie(Ne, Re, [ee, Qe])
           };
-          sP("message", (PP => {
-            AP();
+          ae("message", (ee => {
+            le();
             try {
-              const AP = jP(xP, PP, []);
-              if (!0 === AP) JP();
+              const le = ie(Pe, ee, []);
+              if (!0 === le) Qe();
               else {
-                if ("string" === typeof AP) throw AP.startsWith(lP.e) && (ZP = !0), new Error(AP);
-                RP(AP, jP(wP.t, AP, []))
+                if ("string" === typeof le) throw le.startsWith(Ye.c) && (ce = !0), new Error(le);
+                je(le, ie(re.x, le, []))
               }
-            } catch (GP) {
-              fP(GP)
+            } catch (ne) {
+              Me(ne)
             }
-          })), sP("error", (() => {
-            ZP = !0, fP(new Error("The zstd decoder's worker did not run"))
-          })), sP("messageerror", (() => {
-            fP(new Error(`${PP}'s decoder sent a piece that could not be read`))
+          })), ae("error", (() => {
+            ce = !0, Me(new Error("The zstd decoder's worker did not run"))
+          })), ae("messageerror", (() => {
+            Me(new Error(`${ee}'s decoder sent a piece that could not be read`))
           }))
-        })), (0, wP.P)(this.decoded), jP(yP, SP, [
-          [PP, JP]
+        })), (0, re.V)(this.decoded), ie(we, Re, [
+          [ee, Qe]
         ])
       }
-      push(PP) {
-        jP(yP, this.worker, [PP, [jP(LP, PP, [])]])
+      push(ee) {
+        ie(we, this.worker, [ee, [ie(me, ee, [])]])
       }
       end() {
-        jP(yP, this.worker, [null])
+        ie(we, this.worker, [null])
       }
       markWorkerFailed() {
-        ZP = !0
+        ce = !0
       }
-      fail(PP) {
-        this.reject(PP), this.terminate()
+      fail(ee) {
+        this.reject(ee), this.terminate()
       }
       terminate() {
-        jP(zP, this.worker, [])
+        ie(fe, this.worker, [])
       }
     }
 
-    function hP() {
-      if (globalThis.Worker !== vP) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(RP.p + RP.u(89), RP.b), {
+    function Ge() {
+      if (globalThis.Worker !== Ae) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(je.p + je.u(89), je.b), {
         name: "wasmZstdDecoder",
         type: "module"
       })
     }
-    const aP = Reflect.apply,
-      YP = ArrayBuffer,
-      iP = "undefined" === typeof Response ? void 0 : Response,
-      WP = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      mP = function() {
-        let PP;
-        void 0 !== WP && new WP({
+    const Fe = Reflect.apply,
+      ge = ArrayBuffer,
+      te = "undefined" === typeof Response ? void 0 : Response,
+      Be = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      ze = function() {
+        let ee;
+        void 0 !== Be && new Be({
           __proto__: null,
-          start(JP) {
+          start(Qe) {
             const {
-              enqueue: RP,
-              close: AP,
-              error: fP
-            } = Object.getPrototypeOf(JP);
-            PP = {
-              enqueue: RP,
-              close: AP,
-              error: fP
+              enqueue: je,
+              close: le,
+              error: Me
+            } = Object.getPrototypeOf(Qe);
+            ee = {
+              enqueue: je,
+              close: le,
+              error: Me
             }
           }
         }, {
           __proto__: null
         });
-        return PP
+        return ee
       }(),
-      OP = function() {
+      Le = function() {
         try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== mP && (0, GP.m)(iP, "Response", !0) && (0, GP.m)(WP, "ReadableStream", !0) && (0, GP.m)(mP.enqueue, "enqueue") && (0, GP.m)(mP.close, "close") && (0, GP.m)(mP.error, "error") && (0, GP.m)(wP.U, "body") && (0, GP.m)(wP.I, "getReader") && (0, GP.m)(wP.Q, "read")
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== ze && (0, ne.i)(te, "Response", !0) && (0, ne.i)(Be, "ReadableStream", !0) && (0, ne.i)(ze.enqueue, "enqueue") && (0, ne.i)(ze.close, "close") && (0, ne.i)(ze.error, "error") && (0, ne.i)(re._, "body") && (0, ne.i)(re.K, "getReader") && (0, ne.i)(re.Y, "read")
         } catch {
           return !1
         }
       }();
-    async function rP(PP, JP, RP, AP, sP, SP, GP) {
-      const IP = new YP(JP),
+    async function Te(ee, Qe, je, le, ae, Re, ne) {
+      const oe = new ge(Qe),
         {
-          controller: gP,
-          compiled: jP
-        } = function(PP) {
+          controller: Ke,
+          compiled: ie
+        } = function(ee) {
           try {
-            let PP;
-            const JP = new WP({
+            let ee;
+            const Qe = new Be({
                 __proto__: null,
-                start(JP) {
-                  PP = JP
+                start(Qe) {
+                  ee = Qe
                 }
               }, {
                 __proto__: null
               }),
-              RP = new iP(JP, {
+              je = new te(Qe, {
                 __proto__: null,
                 headers: {
                   __proto__: null,
@@ -177,593 +177,593 @@ export const modules = {
                 }
               });
             return {
-              controller: PP,
-              compiled: (0, wP.P)((0, wP.B)((0, wP.$)(RP)))
+              controller: ee,
+              compiled: (0, re.V)((0, re.C)((0, re.eb)(je)))
             }
-          } catch (JP) {
-            throw new Error(`${PP} could not be streamed into a compile: ${(0,lP.h)(JP)}`)
+          } catch (Qe) {
+            throw new Error(`${ee} could not be streamed into a compile: ${(0,Ye.g)(Qe)}`)
           }
-        }(PP),
+        }(ee),
         {
-          enqueue: vP,
-          close: yP,
-          error: zP
-        } = mP,
-        pP = PP => {
+          enqueue: Ae,
+          close: we,
+          error: fe
+        } = ze,
+        Ne = ee => {
           try {
-            aP(zP, gP, [PP])
+            Fe(fe, Ke, [ee])
           } catch {}
         };
-      let xP = 0;
-      const LP = (RP, AP) => {
-        if (xP + AP > JP) throw new Error(`${PP} decoded past its module's ${JP} bytes`);
-        aP(wP.W, new wP.l(IP), [new wP.l(RP), xP]);
+      let Pe = 0;
+      const me = (je, le) => {
+        if (Pe + le > Qe) throw new Error(`${ee} decoded past its module's ${Qe} bytes`);
+        Fe(re.ab, new re.m(oe), [new re.m(je), Pe]);
         try {
-          aP(vP, gP, [new wP.l(IP, xP, AP)])
+          Fe(Ae, Ke, [new re.m(oe, Pe, le)])
         } catch {}
-        xP += AP
+        Pe += le
       };
-      let HP, ZP;
+      let pe, ce;
       try {
-        HP = new TP(PP, JP, LP, AP, GP)
-      } catch (OP) {
-        throw pP(OP), OP
+        pe = new he(ee, Qe, me, le, ne)
+      } catch (Le) {
+        throw Ne(Le), Le
       }
-      const nP = PP => {
-        HP.fail(PP), void 0 !== ZP && XP(ZP)
+      const ve = ee => {
+        pe.fail(ee), void 0 !== ce && Ue(ce)
       };
-      let DP = !1;
-      RP.addEventListener("abort", (() => {
-        DP && HP.markWorkerFailed(), nP(new Error(`${PP} stalled`))
+      let Se = !1;
+      je.addEventListener("abort", (() => {
+        Se && pe.markWorkerFailed(), ve(new Error(`${ee} stalled`))
       }), {
         once: !0
-      }), (0, fP.t)(jP, (() => {}), nP);
+      }), (0, Me.r)(ie, (() => {}), ve);
       try {
-        let SP;
+        let Re;
         try {
-          SP = await fetch(PP, {
-            signal: RP
+          Re = await fetch(ee, {
+            signal: je
           })
-        } catch (OP) {
-          throw new Error(`Fetching ${PP} failed: ${(0,lP.h)(OP)}`)
+        } catch (Le) {
+          throw new Error(`Fetching ${ee} failed: ${(0,Ye.g)(Le)}`)
         }
         const {
-          ok: GP,
-          status: IP,
-          body: gP
-        } = function(PP, JP) {
+          ok: ne,
+          status: oe,
+          body: Ke
+        } = function(ee, Qe) {
           try {
             const {
-              ok: PP,
-              status: RP
-            } = JP;
+              ok: ee,
+              status: je
+            } = Qe;
             return {
-              ok: PP,
-              status: RP,
-              body: aP(wP.U, JP, [])
+              ok: ee,
+              status: je,
+              body: Fe(re._, Qe, [])
             }
           } catch {
-            throw new Error(`${PP} came in a response a page script made`)
+            throw new Error(`${ee} came in a response a page script made`)
           }
-        }(PP, SP);
-        if (!GP) throw new Error(`Fetching ${PP} failed: HTTP ${IP}`);
-        AP();
-        const jP = aP(wP.I, gP, []);
-        ZP = jP;
-        const vP = () => {
-          XP(jP)
+        }(ee, Re);
+        if (!ne) throw new Error(`Fetching ${ee} failed: HTTP ${oe}`);
+        le();
+        const ie = Fe(re.K, Ke, []);
+        ce = ie;
+        const Ae = () => {
+          Ue(ie)
         };
-        for ((0, fP.t)(HP.decoded, vP, vP);;) {
-          let JP;
+        for ((0, Me.r)(pe.decoded, Ae, Ae);;) {
+          let Qe;
           try {
-            JP = await aP(wP.Q, jP, [])
-          } catch (OP) {
-            throw new Error(`Downloading ${PP} failed: ${(0,lP.h)(OP)}`)
+            Qe = await Fe(re.Y, ie, [])
+          } catch (Le) {
+            throw new Error(`Downloading ${ee} failed: ${(0,Ye.g)(Le)}`)
           }
-          if (JP.done) break;
-          AP(), HP.push(JP.value)
+          if (Qe.done) break;
+          le(), pe.push(Qe.value)
         }
-        if (DP = !0, HP.end(), await HP.decoded, sP(), xP !== JP) throw new Error(`${PP} ended before its module did`)
-      } catch (OP) {
-        throw pP(OP), nP(OP), OP
+        if (Se = !0, pe.end(), await pe.decoded, ae(), Pe !== Qe) throw new Error(`${ee} ended before its module did`)
+      } catch (Le) {
+        throw Ne(Le), ve(Le), Le
       }
-      HP.terminate();
+      pe.terminate();
       try {
-        aP(yP, gP, [])
+        Fe(we, Ke, [])
       } catch {}
-      const hP = await jP;
-      return void 0 !== SP && await (0, wP.x)(PP, new wP.l(IP), {
-        sha256: SP.sha256,
+      const Ge = await ie;
+      return void 0 !== Re && await (0, re.B)(ee, new re.m(oe), {
+        sha256: Re.sha256,
         onMismatch: () => {}
-      }), hP
+      }), Ge
     }
 
-    function XP(PP) {
+    function Ue(ee) {
       try {
-        (0, wP.P)(PP.cancel())
+        (0, re.V)(ee.cancel())
       } catch {}
     }
-    const oP = ".zst.bin",
-      NP = 1e3;
-    let cP = null;
+    const qe = ".zst.bin",
+      Je = 1e3;
+    let We = null;
 
-    function FP(PP) {
-      return cP ??= function() {
-        const PP = new Map,
-          JP = "bloxd_wasm_webgpu:5779932,bloxd_wasm_webgl:6213972,bloxd_wasm_webgl1:5191237,bloxd_wasm_workers:222024,bloxd_wasm_models:479401,bloxd_wasm_client:3842500";
-        for (const RP of JP?.split(",") ?? []) {
-          const [JP = "", AP] = RP.split(":"), fP = Number(AP);
-          Number.isInteger(fP) && fP > 0 && PP.set(JP, fP)
+    function Ce(ee) {
+      return We ??= function() {
+        const ee = new Map,
+          Qe = "bloxd_wasm_webgpu:5780975,bloxd_wasm_webgl:6214802,bloxd_wasm_webgl1:5192101,bloxd_wasm_workers:222048,bloxd_wasm_models:479641,bloxd_wasm_client:3843072";
+        for (const je of Qe?.split(",") ?? []) {
+          const [Qe = "", le] = je.split(":"), Me = Number(le);
+          Number.isInteger(Me) && Me > 0 && ee.set(Qe, Me)
         }
-        return PP
-      }(), cP.get(PP)
+        return ee
+      }(), We.get(ee)
     }
-    async function kP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const AP = FP(PP.name);
-      if (void 0 === AP) return qP(await eP(PP, JP, RP), "cold-wasm");
-      const sP = OP ? new DP : null;
-      let SP;
+    async function ye(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const le = Ce(ee.name);
+      if (void 0 === le) return Ie(await He(ee, Qe, je), "cold-wasm");
+      const ae = Le ? new Se : null;
+      let Re;
       try {
-        if ((0, gP.b)(PP.url()) && await async function(PP) {
-            const JP = new AbortController;
-            let RP;
-            const AP = (0, fP.f)((PP => {
-              RP = setTimeout((() => {
-                JP.abort(), PP(null)
-              }), NP)
+        if ((0, Ke.b)(ee.url()) && await async function(ee) {
+            const Qe = new AbortController;
+            let je;
+            const le = (0, Me.i)((ee => {
+              je = setTimeout((() => {
+                Qe.abort(), ee(null)
+              }), Je)
             }));
             try {
-              const RP = fetch(PP.href, {
+              const je = fetch(ee.href, {
                   cache: "only-if-cached",
                   mode: "same-origin",
-                  signal: JP.signal
+                  signal: Qe.signal
                 }),
-                sP = await (0, fP.p)([RP, AP]);
-              return !!sP?.ok && ((0, wP.P)(sP.body.cancel()), !0)
+                ae = await (0, Me.q)([je, le]);
+              return !!ae?.ok && ((0, re.V)(ae.body.cancel()), !0)
             } catch {
               return !1
             } finally {
-              clearTimeout(RP)
+              clearTimeout(je)
             }
-          }(PP.url())) return sP?.stop(), await async function(PP, JP, RP, AP) {
-          let fP = !1;
-          const sP = RP && {
-            sha256: RP.sha256,
+          }(ee.url())) return ae?.stop(), await async function(ee, Qe, je, le) {
+          let Me = !1;
+          const ae = je && {
+            sha256: je.sha256,
             onMismatch: () => {
-              fP = !0
+              Me = !0
             }
           };
           try {
-            return qP(await eP(PP, sP, {
-              ...AP,
+            return Ie(await He(ee, ae, {
+              ...le,
               reloadOnMismatch: !1
             }), "warm")
-          } catch (SP) {
-            const sP = await dP(PP, JP, RP, null);
-            if (null === sP) {
-              if (!fP) throw SP;
-              console.warn(`${(0,lP.h)(SP)}: downloading it again past the HTTP cache`);
-              const JP = await eP(PP, RP, {
-                ...AP,
+          } catch (Re) {
+            const ae = await se(ee, Qe, je, null);
+            if (null === ae) {
+              if (!Me) throw Re;
+              console.warn(`${(0,Ye.g)(Re)}: downloading it again past the HTTP cache`);
+              const Qe = await He(ee, je, {
+                ...le,
                 reload: !0
               });
-              return RP?.onReloaded?.(), qP(JP, "warm-reloaded")
+              return je?.onReloaded?.(), Ie(Qe, "warm-reloaded")
             }
-            return console.warn(`${PP.url().href} from the HTTP cache failed: ${(0,lP.h)(SP)}: loaded its copy instead`), (0, IP.k)(PP), qP(sP, fP ? "warm-refused" : "warm-broken")
+            return console.warn(`${ee.url().href} from the HTTP cache failed: ${(0,Ye.g)(Re)}: loaded its copy instead`), (0, oe.i)(ee), Ie(ae, Me ? "warm-refused" : "warm-broken")
           }
-        }(PP, AP, JP, RP);
-        SP = await dP(PP, AP, JP, sP)
+        }(ee, le, Qe, je);
+        Re = await se(ee, le, Qe, ae)
       } finally {
-        sP?.stop()
+        ae?.stop()
       }
-      return null !== SP ? ((0, IP.l)(PP), qP(SP, "cold-worker")) : qP(await eP(PP, JP, RP), "cold-wasm")
+      return null !== Re ? ((0, oe.j)(ee), Ie(Re, "cold-worker")) : Ie(await He(ee, Qe, je), "cold-wasm")
     }
 
-    function qP(PP, JP) {
+    function Ie(ee, Qe) {
       return {
         __proto__: null,
-        module: PP,
-        path: JP
+        module: ee,
+        path: Qe
       }
     }
 
-    function eP(PP, JP, RP) {
-      return void 0 === FP(PP.name) ? (0, wP.F)(PP.url(), JP, RP) : (0, wP.F)(PP.url(), JP, {
-        ...RP,
+    function He(ee, Qe, je) {
+      return void 0 === Ce(ee.name) ? (0, re.F)(ee.url(), Qe, je) : (0, re.F)(ee.url(), Qe, {
+        ...je,
         hideThen: !0,
         onDownloaded: () => {
-          (0, gP.l)(PP.url()), RP.onDownloaded?.()
+          (0, Ke.h)(ee.url()), je.onDownloaded?.()
         }
       })
     }
-    async function dP(PP, JP, RP, AP) {
-      if (!OP || !nP()) return null;
-      const fP = PP.url(),
-        sP = `${fP.href}${oP}`;
+    async function se(ee, Qe, je, le) {
+      if (!Le || !ve()) return null;
+      const Me = ee.url(),
+        ae = `${Me.href}${qe}`;
       try {
-        return await (0, wP.X)(sP, ((PP, fP, SP) => rP(sP, JP, PP, fP, SP, RP, AP)))
-      } catch (SP) {
-        return console.warn(`${(0,lP.h)(SP)}: loading ${fP.href} instead`), null
+        return await (0, re.cb)(ae, ((ee, Me, Re) => Te(ae, Qe, ee, Me, Re, je, le)))
+      } catch (Re) {
+        return console.warn(`${(0,Ye.g)(Re)}: loading ${Me.href} instead`), null
       }
     }
-    let KP = null,
-      BP = !1;
-    const QP = new Map,
-      CP = new Map;
-    let MP = null;
+    let be = null,
+      de = !1;
+    const ke = new Map,
+      Oe = new Map;
+    let Xe = null;
 
-    function UP(PP) {
-      const JP = JP => PP.filter((PP => QP.get(PP)?.state === JP)).length,
-        RP = JP("compiled");
-      return RP > 0 && RP === PP.length ? "compiled" : RP + JP("compiling") > 0 ? "compiling" : "none"
+    function xe(ee) {
+      const Qe = Qe => ee.filter((ee => ke.get(ee)?.state === Qe)).length,
+        je = Qe("compiled");
+      return je > 0 && je === ee.length ? "compiled" : je + Qe("compiling") > 0 ? "compiling" : "none"
     }
 
-    function tP() {
-      return MP ?? UP([...QP.keys()])
+    function Ee() {
+      return Xe ?? xe([...ke.keys()])
     }
 
-    function bP(PP, JP, RP) {
-      return null === KP ? KP = uP(PP, JP, RP?.memoryMaximumBytes) : PP !== KP.build ? console.warn(`Bloxd wasm: ${PP.name} was asked for after ${KP.build.name} started loading, which this thread keeps`) : JP.name !== KP.workers.name && console.warn(`Bloxd wasm: ${JP.name} was asked for workers after ${KP.workers.name}, which this thread keeps`), RP?.reloadFailedDownload && !BP && (0, AP.bb)() && (BP = !0, KP = uP(KP.build, KP.workers, KP.memoryMaximumBytes)), KP.loaded
+    function Ve(ee, Qe, je) {
+      return null === be ? be = De(ee, Qe, je?.memoryMaximumBytes) : ee !== be.build ? console.warn(`Bloxd wasm: ${ee.name} was asked for after ${be.build.name} started loading, which this thread keeps`) : Qe.name !== be.workers.name && console.warn(`Bloxd wasm: ${Qe.name} was asked for workers after ${be.workers.name}, which this thread keeps`), je?.reloadFailedDownload && !de && (0, le.db)() && (de = !0, be = De(be.build, be.workers, be.memoryMaximumBytes)), be.loaded
     }
 
-    function VP(PP) {
-      return null === KP ? (0, fP.f)((PP => {
-        PP(!1)
-      })) : ((0, AP.ab)() && (KP = uP(KP.build, KP.workers, PP ?? KP.memoryMaximumBytes)), KP.loaded)
+    function ue(ee) {
+      return null === be ? (0, Me.i)((ee => {
+        ee(!1)
+      })) : ((0, le.ab)() && (be = De(be.build, be.workers, ee ?? be.memoryMaximumBytes)), be.loaded)
     }
 
-    function EP(PP, JP) {
-      if (null !== KP) return (0, fP.e)([]);
-      const RP = PP.filter((PP => !QP.has(PP.name))).map((PP => {
-        const RP = new AbortController,
-          AP = () => {
-            GP.downloaded = !1, null !== KP && RP.abort()
+    function Ze(ee, Qe) {
+      if (null !== be) return (0, Me.f)([]);
+      const je = ee.filter((ee => !ke.has(ee.name))).map((ee => {
+        const je = new AbortController,
+          le = () => {
+            ne.downloaded = !1, null !== be && je.abort()
           },
-          GP = {
-            compiled: (0, sP.c)((() => eP(PP, (0, SP.e)(PP.name, "ahead"), {
-              priority: JP,
-              NR: RP.signal,
+          ne = {
+            compiled: (0, ae.b)((() => He(ee, (0, Re.e)(ee.name, "ahead"), {
+              priority: Qe,
+              sj: je.signal,
               onDownloaded: () => {
-                GP.downloaded = !0
+                ne.downloaded = !0
               },
-              onRefetch: AP,
+              onRefetch: le,
               retries: {
-                onRetry: AP
+                onRetry: le
               }
             }))),
-            cancel: RP,
+            cancel: je,
             downloaded: !1,
             state: "compiling"
           };
-        return QP.set(PP.name, GP), (0, fP.f)((JP => {
-          (0, fP.t)(GP.compiled, (() => {
-            GP.downloaded = !0, GP.state = "compiled", JP()
-          }), (AP => {
-            GP.state = "failed", RP.signal.aborted || console.warn(`Bloxd wasm: ${PP.name}'s compile ahead of the load failed: the load compiles it afresh`, AP), JP()
+        return ke.set(ee.name, ne), (0, Me.i)((Qe => {
+          (0, Me.r)(ne.compiled, (() => {
+            ne.downloaded = !0, ne.state = "compiled", Qe()
+          }), (le => {
+            ne.state = "failed", je.signal.aborted || console.warn(`Bloxd wasm: ${ee.name}'s compile ahead of the load failed: the load compiles it afresh`, le), Qe()
           }))
         }))
       }));
-      return (0, fP.e)(RP)
+      return (0, Me.f)(je)
     }
 
-    function uP(PP, JP, RP) {
-      MP ??= UP(JP.name === PP.name ? [PP.name] : [PP.name, JP.name]);
-      const sP = (0, AP.I)((async () => {
-        (0, GP.F)(), CP.clear();
-        const RP = JJ(PP),
-          AP = JP.name === PP.name ? RP : JJ(JP);
+    function De(ee, Qe, je) {
+      Xe ??= xe(Qe.name === ee.name ? [ee.name] : [ee.name, Qe.name]);
+      const ae = (0, le.K)((async () => {
+        (0, ne.z)(), Oe.clear();
+        const je = QQ(ee),
+          le = Qe.name === ee.name ? je : QQ(Qe);
         for (const {
-            cancel: PP
+            cancel: ee
           }
-          of QP.values()) PP.abort();
-        QP.clear(), await (0, fP.e)([RP, AP]);
-        const sP = await RP,
-          SP = await AP;
-        return (0, GP.F)(), {
-          module: sP,
-          workerModule: SP
+          of ke.values()) ee.abort();
+        ke.clear(), await (0, Me.f)([je, le]);
+        const ae = await je,
+          Re = await le;
+        return (0, ne.z)(), {
+          module: ae,
+          workerModule: Re
         }
-      }), PP, RP);
+      }), ee, je);
       return {
-        build: PP,
-        workers: JP,
-        memoryMaximumBytes: RP,
-        loaded: sP
+        build: ee,
+        workers: Qe,
+        memoryMaximumBytes: je,
+        loaded: ae
       }
     }
 
-    function PJ(PP) {
-      return CP.get(PP)
+    function eQ(ee) {
+      return Oe.get(ee)
     }
 
-    function JJ(PP) {
-      let JP = performance.now();
-      const RP = QP.get(PP.name);
-      QP.delete(PP.name);
-      const AP = !0 === RP?.downloaded ? RP : void 0;
-      return void 0 !== RP && void 0 === AP && RP.cancel.abort(), (0, fP.f)(((RP, SP) => {
-        const GP = (AP, fP) => {
-            CP.set(PP.name, {
-              path: fP,
-              ms: performance.now() - JP
-            }), RP(AP)
+    function QQ(ee) {
+      let Qe = performance.now();
+      const je = ke.get(ee.name);
+      ke.delete(ee.name);
+      const le = !0 === je?.downloaded ? je : void 0;
+      return void 0 !== je && void 0 === le && je.cancel.abort(), (0, Me.i)(((je, Re) => {
+        const ne = (le, Me) => {
+            Oe.set(ee.name, {
+              path: Me,
+              ms: performance.now() - Qe
+            }), je(le)
           },
-          lP = () => {
-            (0, fP.t)(AJ(PP, "load", {}, (() => {
-              (0, sP.j)() && (JP = performance.now())
-            })), (PP => {
+          Ye = () => {
+            (0, Me.r)(lQ(ee, "load", {}, (() => {
+              (0, ae.i)() && (Qe = performance.now())
+            })), (ee => {
               let {
-                module: JP,
-                path: RP
-              } = PP;
-              GP(JP, RP)
-            }), SP)
+                module: Qe,
+                path: je
+              } = ee;
+              ne(Qe, je)
+            }), Re)
           };
-        void 0 === AP ? lP() : (0, fP.t)(AP.compiled, (PP => {
-          GP(PP, "ahead")
-        }), lP)
+        void 0 === le ? Ye() : (0, Me.r)(le.compiled, (ee => {
+          ne(ee, "ahead")
+        }), Ye)
       }))
     }
-    async function RJ(PP, JP) {
+    async function jQ(ee, Qe) {
       const {
-        module: RP
-      } = await AJ(PP, "optional", {
-        retries: JP
+        module: je
+      } = await lQ(ee, "optional", {
+        retries: Qe
       });
-      return RP
+      return je
     }
-    async function AJ(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        AP = arguments.length > 3 ? arguments[3] : void 0;
-      const fP = () => (AP?.(), kP(PP, (0, SP.e)(PP.name, JP), RP));
-      return await ("optional" === JP ? (0, sP.f)(fP) : (0, sP.c)(fP))
+    async function lQ(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        le = arguments.length > 3 ? arguments[3] : void 0;
+      const Me = () => (le?.(), ye(ee, (0, Re.e)(ee.name, Qe), je));
+      return await ("optional" === Qe ? (0, ae.f)(Me) : (0, ae.b)(Me))
     }
   },
-  39427: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => lP,
-      f: () => wP,
-      j: () => IP,
-      l: () => sP
+  39341: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ye,
+      f: () => re,
+      i: () => oe,
+      m: () => ae
     });
-    var AP = RP(3053);
-    let fP = null;
+    var le = je(3020);
+    let Me = null;
 
-    function sP() {
-      if (null === fP) {
-        const PP = (0, AP.f)((PP => {
-          PP()
+    function ae() {
+      if (null === Me) {
+        const ee = (0, le.i)((ee => {
+          ee()
         }));
-        fP = {
-          core: PP,
-          optional: PP
+        Me = {
+          core: ee,
+          optional: ee
         }
       }
     }
 
-    function SP(PP) {
-      return (0, AP.f)((JP => {
-        const RP = () => {
-          JP()
+    function Re(ee) {
+      return (0, le.i)((Qe => {
+        const je = () => {
+          Qe()
         };
-        (0, AP.t)(PP, RP, RP)
+        (0, le.r)(ee, je, je)
       }))
     }
 
-    function GP(PP, JP) {
-      return (0, AP.f)(((RP, fP) => {
-        const sP = () => {
-          let PP;
+    function ne(ee, Qe) {
+      return (0, le.i)(((je, Me) => {
+        const ae = () => {
+          let ee;
           try {
-            PP = JP()
-          } catch (sP) {
-            return void fP(sP)
-          }(0, AP.t)(PP, RP, fP)
+            ee = Qe()
+          } catch (ae) {
+            return void Me(ae)
+          }(0, le.r)(ee, je, Me)
         };
-        (0, AP.t)(PP, sP, sP)
+        (0, le.r)(ee, ae, ae)
       }))
     }
 
-    function lP(PP) {
-      if (null === fP) return PP();
-      const JP = GP(fP.core, PP);
-      return fP.core = SP(JP), JP
+    function Ye(ee) {
+      if (null === Me) return ee();
+      const Qe = ne(Me.core, ee);
+      return Me.core = Re(Qe), Qe
     }
 
-    function wP(PP) {
-      if (null === fP) return PP();
-      const JP = fP.optional,
-        RP = GP((0, AP.f)((PP => {
-          const RP = () => {
-              PP()
+    function re(ee) {
+      if (null === Me) return ee();
+      const Qe = Me.optional,
+        je = ne((0, le.i)((ee => {
+          const je = () => {
+              ee()
             },
-            sP = () => {
-              (0, AP.t)((0, AP.f)((PP => {
-                const JP = () => {
-                  const RP = fP?.core;
-                  if (void 0 === RP) return void PP();
-                  const sP = () => {
-                    fP?.core === RP ? PP() : JP()
+            ae = () => {
+              (0, le.r)((0, le.i)((ee => {
+                const Qe = () => {
+                  const je = Me?.core;
+                  if (void 0 === je) return void ee();
+                  const ae = () => {
+                    Me?.core === je ? ee() : Qe()
                   };
-                  (0, AP.t)(RP, sP, sP)
+                  (0, le.r)(je, ae, ae)
                 };
-                JP()
-              })), RP, RP)
+                Qe()
+              })), je, je)
             };
-          (0, AP.t)(JP, sP, sP)
-        })), PP);
-      return fP.optional = SP(RP), RP
+          (0, le.r)(Qe, ae, ae)
+        })), ee);
+      return Me.optional = Re(je), je
     }
 
-    function IP() {
-      return null !== fP
+    function oe() {
+      return null !== Me
     }
   },
-  8724: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => SP
+  8658: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Re
     });
-    var AP = RP(3042),
-      fP = RP(6697),
-      sP = RP(6693);
+    var le = je(3003),
+      Me = je(6681),
+      ae = je(6669);
 
-    function SP(PP, JP) {
-      const RP = Object.prototype.hasOwnProperty.call(fP.d, PP) ? fP.d[PP]() : void 0;
-      if (void 0 !== RP) return {
-        sha256: RP,
+    function Re(ee, Qe) {
+      const je = Object.prototype.hasOwnProperty.call(Me.e, ee) ? Me.e[ee]() : void 0;
+      if (void 0 !== je) return {
+        sha256: je,
         onMismatch: () => {
-          (0, sP.B)(PP, JP)
+          (0, ae.x)(ee, Qe)
         },
         onReloaded: () => {
-          (0, sP.B)(PP, "reload")
+          (0, ae.x)(ee, "reload")
         }
       };
-      throw new AP.h(`${PP} has no release digest, so this build refuses it`)
+      throw new le.h(`${ee} has no release digest, so this build refuses it`)
     }
   },
-  39448: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => IP,
-      g: () => gP,
-      k: () => wP,
-      l: () => lP
+  39375: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => oe,
+      f: () => Ke,
+      i: () => re,
+      j: () => Ye
     });
-    var AP = RP(3049),
-      fP = RP(3042),
-      sP = RP(39451);
-    const SP = new Map;
-    let GP = null;
+    var le = je(3011),
+      Me = je(3003),
+      ae = je(39382);
+    const Re = new Map;
+    let ne = null;
 
-    function lP(PP) {
-      const JP = PP.url();
-      SP.set(JP.href, {
-        url: JP,
-        replace: !0 === SP.get(JP.href)?.replace
+    function Ye(ee) {
+      const Qe = ee.url();
+      Re.set(Qe.href, {
+        url: Qe,
+        replace: !0 === Re.get(Qe.href)?.replace
       })
     }
 
-    function wP(PP) {
-      const JP = PP.url();
-      (0, sP.i)(JP), SP.set(JP.href, {
-        url: JP,
+    function re(ee) {
+      const Qe = ee.url();
+      (0, ae.g)(Qe), Re.set(Qe.href, {
+        url: Qe,
         replace: !0
       })
     }
 
-    function IP() {
-      let PP = 0;
+    function oe() {
+      let ee = 0;
       for (const {
-          url: JP,
-          replace: RP
+          url: Qe,
+          replace: je
         }
-        of SP.values())(0, sP.e)(JP, RP) && PP++;
+        of Re.values())(0, ae.e)(Qe, je) && ee++;
       return {
-        due: SP.size - PP,
-        filledBefore: PP
+        due: Re.size - ee,
+        filledBefore: ee
       }
     }
 
-    function gP() {
-      return GP ??= async function() {
-        const PP = {
+    function Ke() {
+      return ne ??= async function() {
+        const ee = {
           downloaded: 0,
           failed: 0
         };
-        for (const [RP, {
-            url: GP,
-            replace: lP
-          }] of [...SP])
-          if ((0, sP.e)(GP, lP)) SP.delete(RP);
+        for (const [je, {
+            url: ne,
+            replace: Ye
+          }] of [...Re])
+          if ((0, ae.e)(ne, Ye)) Re.delete(je);
           else {
             try {
-              await (0, fP.G)(GP, {
+              await (0, Me.H)(ne, {
                 priority: "low",
-                cache: lP ? "reload" : "default",
+                cache: Ye ? "reload" : "default",
                 keep: !1
               })
-            } catch (JP) {
-              console.warn(`Bloxd wasm: ${RP} didn't download for the HTTP cache: its next load takes its copy again: ${(0,AP.h)(JP)}`), PP.failed++;
+            } catch (Qe) {
+              console.warn(`Bloxd wasm: ${je} didn't download for the HTTP cache: its next load takes its copy again: ${(0,le.g)(Qe)}`), ee.failed++;
               continue
             }
-            SP.delete(RP), (0, sP.o)(GP, lP), PP.downloaded++
-          } return PP
+            Re.delete(je), (0, ae.k)(ne, Ye), ee.downloaded++
+          } return ee
       }().finally((() => {
-        GP = null
-      })), GP
+        ne = null
+      })), ne
     }
   },
-  39451: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => gP,
-      e: () => zP,
-      i: () => vP,
-      l: () => jP,
-      o: () => pP
+  39382: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ke,
+      e: () => fe,
+      g: () => Ae,
+      h: () => ie,
+      k: () => Ne
     });
-    const AP = "bloxd-wasmDownloaded",
-      fP = "bloxd-wasmFilled",
-      sP = 12;
+    const le = "bloxd-wasmDownloaded",
+      Me = "bloxd-wasmFilled",
+      ae = 12;
 
-    function SP(PP) {
-      return PP.pathname.slice(PP.pathname.lastIndexOf("/") + 1)
+    function Re(ee) {
+      return ee.pathname.slice(ee.pathname.lastIndexOf("/") + 1)
     }
 
-    function GP(PP) {
+    function ne(ee) {
       try {
         if ("undefined" === typeof localStorage) return null;
-        const JP = JSON.parse(localStorage.getItem(PP) ?? "[]");
-        return Array.isArray(JP) ? JP.filter((PP => "string" === typeof PP)) : []
-      } catch (JP) {
-        return console.warn(`Bloxd wasm: the record ${PP} could not be read: taking it as empty`, JP), null
+        const Qe = JSON.parse(localStorage.getItem(ee) ?? "[]");
+        return Array.isArray(Qe) ? Qe.filter((ee => "string" === typeof ee)) : []
+      } catch (Qe) {
+        return console.warn(`Bloxd wasm: the record ${ee} could not be read: taking it as empty`, Qe), null
       }
     }
 
-    function lP(PP, JP, RP) {
+    function Ye(ee, Qe, je) {
       try {
-        localStorage.setItem(PP, JSON.stringify(JP.slice(-sP)))
-      } catch (AP) {
-        console.warn(`Bloxd wasm: ${RP}`, AP)
+        localStorage.setItem(ee, JSON.stringify(Qe.slice(-ae)))
+      } catch (le) {
+        console.warn(`Bloxd wasm: ${je}`, le)
       }
     }
 
-    function wP(PP, JP) {
-      return PP.filter((PP => PP !== JP))
+    function re(ee, Qe) {
+      return ee.filter((ee => ee !== Qe))
     }
 
-    function IP(PP, JP, RP) {
-      const AP = GP(PP);
-      null !== AP && lP(PP, [...wP(AP, JP), JP], RP)
+    function oe(ee, Qe, je) {
+      const le = ne(ee);
+      null !== le && Ye(ee, [...re(le, Qe), Qe], je)
     }
 
-    function gP(PP) {
-      return function(PP, JP) {
-        return GP(PP)?.includes(SP(JP)) ?? !1
-      }(AP, PP)
+    function Ke(ee) {
+      return function(ee, Qe) {
+        return ne(ee)?.includes(Re(Qe)) ?? !1
+      }(le, ee)
     }
 
-    function jP(PP) {
-      IP(AP, SP(PP), `${SP(PP)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
+    function ie(ee) {
+      oe(le, Re(ee), `${Re(ee)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
     }
 
-    function vP(PP) {
-      const JP = GP(AP),
-        RP = SP(PP);
-      !0 === JP?.includes(RP) && lP(AP, wP(JP, RP), `${RP} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
+    function Ae(ee) {
+      const Qe = ne(le),
+        je = Re(ee);
+      !0 === Qe?.includes(je) && Ye(le, re(Qe, je), `${je} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
     }
 
-    function yP(PP, JP) {
-      return JP ? `${SP(PP)}#replace` : SP(PP)
+    function we(ee, Qe) {
+      return Qe ? `${Re(ee)}#replace` : Re(ee)
     }
 
-    function zP(PP, JP) {
-      return GP(fP)?.includes(yP(PP, JP)) ?? !1
+    function fe(ee, Qe) {
+      return ne(Me)?.includes(we(ee, Qe)) ?? !1
     }
 
-    function pP(PP, JP) {
-      IP(fP, yP(PP, JP), `${SP(PP)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), jP(PP)
+    function Ne(ee, Qe) {
+      oe(Me, we(ee, Qe), `${Re(ee)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), ie(ee)
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,78 +1,78 @@
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  44360: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      playDocsSound: () => lP
+  44238: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      playDocsSound: () => Ye
     });
-    var AP = RP(6921),
-      fP = RP(40004),
-      sP = RP(1453),
-      SP = RP(40009);
-    const GP = new Map;
+    var le = je(6908),
+      Me = je(39981),
+      ae = je(1426),
+      Re = je(39983);
+    const ne = new Map;
 
-    function lP(PP, JP, RP, lP, wP) {
-      let IP, gP = 0;
-      if (JP) IP = new AP.Howl({
-        src: [`${sP.clientSideServerUrls.staticUrl}/sounds/music/${PP}.mp3`],
+    function Ye(ee, Qe, je, Ye, re) {
+      let oe, Ke = 0;
+      if (Qe) oe = new le.Howl({
+        src: [`${ae.clientSideServerUrls.staticUrl}/sounds/music/${ee}.mp3`],
         html5: !0,
-        volume: RP
+        volume: je
       });
       else {
-        const JP = (0, fP.w)(PP);
-        gP = JP.ms / 1e3, IP = GP.get(PP), IP || (IP = new AP.Howl({
-          src: [...JP.src],
+        const Qe = (0, Me.u)(ee);
+        Ke = Qe.ms / 1e3, oe = ne.get(ee), oe || (oe = new le.Howl({
+          src: [...Qe.src],
           volume: 1
-        }), GP.set(PP, IP))
+        }), ne.set(ee, oe))
       }
-      const jP = JP ? IP.play() : IP.play(SP.c);
-      IP.volume(RP, jP), lP > 0 && IP.seek(lP, jP);
-      const vP = () => {
-        const PP = IP.duration();
-        return JP || PP > 0 ? PP : gP
+      const ie = Qe ? oe.play() : oe.play(Re.b);
+      oe.volume(je, ie), Ye > 0 && oe.seek(Ye, ie);
+      const Ae = () => {
+        const ee = oe.duration();
+        return Qe || ee > 0 ? ee : Ke
       };
-      let yP = !1;
-      const zP = PP => {
-          yP || (yP = !0, IP.off("play", pP, jP), IP.off("end", xP, jP), IP.off("loaderror", HP), IP.off("playerror", LP, jP), JP && IP.unload(), wP.onEnd(PP))
+      let we = !1;
+      const fe = ee => {
+          we || (we = !0, oe.off("play", Ne, ie), oe.off("end", Pe, ie), oe.off("loaderror", pe), oe.off("playerror", me, ie), Qe && oe.unload(), re.onEnd(ee))
         },
-        pP = () => {
-          wP.onPlay(vP())
+        Ne = () => {
+          re.onPlay(Ae())
         },
-        xP = () => {
-          zP(!1)
+        Pe = () => {
+          fe(!1)
         },
-        LP = (JP, RP) => {
-          console.error(`Could not play docs sound ${PP}`, RP), zP(!0)
+        me = (Qe, je) => {
+          console.error(`Could not play docs sound ${ee}`, je), fe(!0)
         },
-        HP = (RP, AP) => {
-          JP || GP.get(PP) !== IP || (GP.delete(PP), IP.unload()), LP(RP, AP)
+        pe = (je, le) => {
+          Qe || ne.get(ee) !== oe || (ne.delete(ee), oe.unload()), me(je, le)
         };
-      return IP.on("play", pP, jP), IP.once("end", xP, jP), IP.once("loaderror", HP), IP.once("playerror", LP, jP), {
+      return oe.on("play", Ne, ie), oe.once("end", Pe, ie), oe.once("loaderror", pe), oe.once("playerror", me, ie), {
         pause: () => {
-          IP.pause(jP)
+          oe.pause(ie)
         },
         resume: () => {
-          IP.play(jP)
+          oe.play(ie)
         },
-        seek: PP => {
-          const JP = vP(),
-            RP = Math.max(PP, 0);
-          IP.seek(JP > 0 ? Math.min(RP, JP) : RP, jP)
+        seek: ee => {
+          const Qe = Ae(),
+            je = Math.max(ee, 0);
+          oe.seek(Qe > 0 ? Math.min(je, Qe) : je, ie)
         },
-        YH: () => {
-          const PP = IP.seek(jP);
-          return "number" === typeof PP ? Math.max(0, PP) : 0
+        nG: () => {
+          const ee = oe.seek(ie);
+          return "number" === typeof ee ? Math.max(0, ee) : 0
         },
-        getDuration: vP,
-        setVolume: PP => {
-          IP.volume(PP, jP)
+        getDuration: Ae,
+        setVolume: ee => {
+          oe.volume(ee, ie)
         },
         stop: () => {
-          yP || (IP.stop(jP), zP(!1))
+          we || (oe.stop(ie), fe(!1))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

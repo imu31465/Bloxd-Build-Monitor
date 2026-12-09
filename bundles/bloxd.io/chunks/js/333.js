@@ -1,80 +1,80 @@
 export const id = 333;
 export const ids = [333];
 export const modules = {
-  57651: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => AP
+  57424: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => le
     });
-    class AP {}
-    AP.AUTOSAMPLERSUFFIX = "Sampler", AP.DISABLEUA = "#define DISABLE_UNIFORMITY_ANALYSIS", AP.ALPHA_DISABLE = 0, AP.ALPHA_ADD = 1, AP.ALPHA_COMBINE = 2, AP.ALPHA_SUBTRACT = 3, AP.ALPHA_MULTIPLY = 4, AP.ALPHA_MAXIMIZED = 5, AP.ALPHA_ONEONE = 6, AP.ALPHA_PREMULTIPLIED = 7, AP.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, AP.ALPHA_INTERPOLATE = 9, AP.ALPHA_SCREENMODE = 10, AP.ALPHA_ONEONE_ONEONE = 11, AP.ALPHA_ALPHATOCOLOR = 12, AP.ALPHA_REVERSEONEMINUS = 13, AP.ALPHA_SRC_DSTONEMINUSSRCALPHA = 14, AP.ALPHA_ONEONE_ONEZERO = 15, AP.ALPHA_EXCLUSION = 16, AP.ALPHA_LAYER_ACCUMULATE = 17, AP.ALPHA_MIN = 18, AP.ALPHA_MAX = 19, AP.ALPHA_DUAL_SRC0_ADD_SRC1xDST = 20, AP.ALPHA_REPLACE_COLOR = 21, AP.ALPHA_EQUATION_ADD = 0, AP.ALPHA_EQUATION_SUBSTRACT = 1, AP.ALPHA_EQUATION_REVERSE_SUBTRACT = 2, AP.ALPHA_EQUATION_MAX = 3, AP.ALPHA_EQUATION_MIN = 4, AP.ALPHA_EQUATION_DARKEN = 5, AP.DELAYLOADSTATE_NONE = 0, AP.DELAYLOADSTATE_LOADED = 1, AP.DELAYLOADSTATE_LOADING = 2, AP.DELAYLOADSTATE_NOTLOADED = 4, AP.NEVER = 512, AP.ALWAYS = 519, AP.LESS = 513, AP.EQUAL = 514, AP.LEQUAL = 515, AP.GREATER = 516, AP.GEQUAL = 518, AP.NOTEQUAL = 517, AP.KEEP = 7680, AP.ZERO = 0, AP.REPLACE = 7681, AP.INCR = 7682, AP.DECR = 7683, AP.INVERT = 5386, AP.INCR_WRAP = 34055, AP.DECR_WRAP = 34056, AP.TEXTURE_CLAMP_ADDRESSMODE = 0, AP.TEXTURE_WRAP_ADDRESSMODE = 1, AP.TEXTURE_MIRROR_ADDRESSMODE = 2, AP.TEXTURE_REPETITION_NONE = 0, AP.TEXTURE_REPETITION_NOISE_BLEND = 1, AP.TEXTURE_REPETITION_HEX_TILING = 2, AP.TEXTURE_REPETITION_TILE_RANDOMIZATION = 3, AP.TEXTURE_REPETITION_VORONOI_BOMBING = 4, AP.TEXTURE_CREATIONFLAG_STORAGE = 1, AP.TEXTUREFORMAT_ALPHA = 0, AP.TEXTUREFORMAT_LUMINANCE = 1, AP.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, AP.TEXTUREFORMAT_RGB = 4, AP.TEXTUREFORMAT_RGBA = 5, AP.TEXTUREFORMAT_RED = 6, AP.TEXTUREFORMAT_R = 6, AP.TEXTUREFORMAT_R16_UNORM = 33322, AP.TEXTUREFORMAT_RG16_UNORM = 33324, AP.TEXTUREFORMAT_RGB16_UNORM = 32852, AP.TEXTUREFORMAT_RGBA16_UNORM = 32859, AP.TEXTUREFORMAT_R16_SNORM = 36760, AP.TEXTUREFORMAT_RG16_SNORM = 36761, AP.TEXTUREFORMAT_RGB16_SNORM = 36762, AP.TEXTUREFORMAT_RGBA16_SNORM = 36763, AP.TEXTUREFORMAT_RG = 7, AP.TEXTUREFORMAT_RED_INTEGER = 8, AP.TEXTUREFORMAT_R_INTEGER = 8, AP.TEXTUREFORMAT_RG_INTEGER = 9, AP.TEXTUREFORMAT_RGB_INTEGER = 10, AP.TEXTUREFORMAT_RGBA_INTEGER = 11, AP.TEXTUREFORMAT_BGRA = 12, AP.TEXTUREFORMAT_DEPTH24_STENCIL8 = 13, AP.TEXTUREFORMAT_DEPTH32_FLOAT = 14, AP.TEXTUREFORMAT_DEPTH16 = 15, AP.TEXTUREFORMAT_DEPTH24 = 16, AP.TEXTUREFORMAT_DEPTH24UNORM_STENCIL8 = 17, AP.TEXTUREFORMAT_DEPTH32FLOAT_STENCIL8 = 18, AP.TEXTUREFORMAT_STENCIL8 = 19, AP.TEXTUREFORMAT_UNDEFINED = 4294967295, AP.TEXTUREFORMAT_COMPRESSED_RGBA_BPTC_UNORM = 36492, AP.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_BPTC_UNORM = 36493, AP.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_UNSIGNED_FLOAT = 36495, AP.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_SIGNED_FLOAT = 36494, AP.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT5 = 33779, AP.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = 35919, AP.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT3 = 33778, AP.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT3_EXT = 35918, AP.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT1 = 33777, AP.TEXTUREFORMAT_COMPRESSED_RGB_S3TC_DXT1 = 33776, AP.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = 35917, AP.TEXTUREFORMAT_COMPRESSED_SRGB_S3TC_DXT1_EXT = 35916, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_4x4 = 37808, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x4 = 37809, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x5 = 37810, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x5 = 37811, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x6 = 37812, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x5 = 37813, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x6 = 37814, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x8 = 37815, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x5 = 37816, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x6 = 37817, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x8 = 37818, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x10 = 37819, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x10 = 37820, AP.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x12 = 37821, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = 37840, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = 37841, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = 37842, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = 37843, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = 37844, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = 37845, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = 37846, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = 37847, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = 37848, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = 37849, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = 37850, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = 37851, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = 37852, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = 37853, AP.TEXTUREFORMAT_COMPRESSED_RGB_ETC1_WEBGL = 36196, AP.TEXTUREFORMAT_COMPRESSED_RGB8_ETC2 = 37492, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ETC2 = 37493, AP.TEXTUREFORMAT_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37494, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37495, AP.TEXTUREFORMAT_COMPRESSED_RGBA8_ETC2_EAC = 37496, AP.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = 37497, AP.TEXTURETYPE_UNSIGNED_BYTE = 0, AP.TEXTURETYPE_UNSIGNED_INT = 0, AP.TEXTURETYPE_FLOAT = 1, AP.TEXTURETYPE_HALF_FLOAT = 2, AP.TEXTURETYPE_BYTE = 3, AP.TEXTURETYPE_SHORT = 4, AP.TEXTURETYPE_UNSIGNED_SHORT = 5, AP.TEXTURETYPE_INT = 6, AP.TEXTURETYPE_UNSIGNED_INTEGER = 7, AP.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, AP.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, AP.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, AP.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, AP.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, AP.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, AP.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, AP.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, AP.TEXTURETYPE_UNDEFINED = 16, AP.TEXTURE_2D = 3553, AP.TEXTURE_2D_ARRAY = 35866, AP.TEXTURE_CUBE_MAP = 34067, AP.TEXTURE_CUBE_MAP_ARRAY = 3735928559, AP.TEXTURE_3D = 32879, AP.TEXTURE_NEAREST_SAMPLINGMODE = 1, AP.TEXTURE_NEAREST_NEAREST = 1, AP.TEXTURE_BILINEAR_SAMPLINGMODE = 2, AP.TEXTURE_LINEAR_LINEAR = 2, AP.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, AP.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, AP.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, AP.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, AP.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, AP.TEXTURE_NEAREST_LINEAR = 7, AP.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, AP.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, AP.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, AP.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, AP.TEXTURE_LINEAR_NEAREST = 12, AP.TEXTURE_EXPLICIT_MODE = 0, AP.TEXTURE_SPHERICAL_MODE = 1, AP.TEXTURE_PLANAR_MODE = 2, AP.TEXTURE_CUBIC_MODE = 3, AP.TEXTURE_PROJECTION_MODE = 4, AP.TEXTURE_SKYBOX_MODE = 5, AP.TEXTURE_INVCUBIC_MODE = 6, AP.TEXTURE_EQUIRECTANGULAR_MODE = 7, AP.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, AP.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, AP.TEXTURE_FILTERING_QUALITY_OFFLINE = 4096, AP.TEXTURE_FILTERING_QUALITY_HIGH = 64, AP.TEXTURE_FILTERING_QUALITY_MEDIUM = 16, AP.TEXTURE_FILTERING_QUALITY_LOW = 8, AP.SCALEMODE_FLOOR = 1, AP.SCALEMODE_NEAREST = 2, AP.SCALEMODE_CEILING = 3, AP.MATERIAL_TextureDirtyFlag = 1, AP.MATERIAL_LightDirtyFlag = 2, AP.MATERIAL_FresnelDirtyFlag = 4, AP.MATERIAL_AttributesDirtyFlag = 8, AP.MATERIAL_MiscDirtyFlag = 16, AP.MATERIAL_PrePassDirtyFlag = 32, AP.MATERIAL_ImageProcessingDirtyFlag = 64, AP.MATERIAL_AllDirtyFlag = 127, AP.MATERIAL_TriangleFillMode = 0, AP.MATERIAL_WireFrameFillMode = 1, AP.MATERIAL_PointFillMode = 2, AP.MATERIAL_PointListDrawMode = 3, AP.MATERIAL_LineListDrawMode = 4, AP.MATERIAL_LineLoopDrawMode = 5, AP.MATERIAL_LineStripDrawMode = 6, AP.MATERIAL_TriangleStripDrawMode = 7, AP.MATERIAL_TriangleFanDrawMode = 8, AP.MATERIAL_ClockWiseSideOrientation = 0, AP.MATERIAL_CounterClockWiseSideOrientation = 1, AP.MATERIAL_DIFFUSE_MODEL_E_OREN_NAYAR = 0, AP.MATERIAL_DIFFUSE_MODEL_BURLEY = 1, AP.MATERIAL_DIFFUSE_MODEL_LAMBERT = 2, AP.MATERIAL_DIFFUSE_MODEL_LEGACY = 3, AP.MATERIAL_DIELECTRIC_SPECULAR_MODEL_GLTF = 0, AP.MATERIAL_DIELECTRIC_SPECULAR_MODEL_OPENPBR = 1, AP.MATERIAL_CONDUCTOR_SPECULAR_MODEL_GLTF = 0, AP.MATERIAL_CONDUCTOR_SPECULAR_MODEL_OPENPBR = 1, AP.ACTION_NothingTrigger = 0, AP.ACTION_OnPickTrigger = 1, AP.ACTION_OnLeftPickTrigger = 2, AP.ACTION_OnRightPickTrigger = 3, AP.ACTION_OnCenterPickTrigger = 4, AP.ACTION_OnPickDownTrigger = 5, AP.ACTION_OnDoublePickTrigger = 6, AP.ACTION_OnPickUpTrigger = 7, AP.ACTION_OnPickOutTrigger = 16, AP.ACTION_OnLongPressTrigger = 8, AP.ACTION_OnPointerOverTrigger = 9, AP.ACTION_OnPointerOutTrigger = 10, AP.ACTION_OnEveryFrameTrigger = 11, AP.ACTION_OnIntersectionEnterTrigger = 12, AP.ACTION_OnIntersectionExitTrigger = 13, AP.ACTION_OnKeyDownTrigger = 14, AP.ACTION_OnKeyUpTrigger = 15, AP.PARTICLES_BILLBOARDMODE_Y = 2, AP.PARTICLES_BILLBOARDMODE_ALL = 7, AP.PARTICLES_BILLBOARDMODE_STRETCHED = 8, AP.PARTICLES_BILLBOARDMODE_STRETCHED_LOCAL = 9, AP.MESHES_CULLINGSTRATEGY_STANDARD = 0, AP.MESHES_CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, AP.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, AP.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, AP.SCENELOADER_NO_LOGGING = 0, AP.SCENELOADER_MINIMAL_LOGGING = 1, AP.SCENELOADER_SUMMARY_LOGGING = 2, AP.SCENELOADER_DETAILED_LOGGING = 3, AP.PREPASS_IRRADIANCE_LEGACY_TEXTURE_TYPE = 0, AP.PREPASS_POSITION_TEXTURE_TYPE = 1, AP.PREPASS_VELOCITY_TEXTURE_TYPE = 2, AP.PREPASS_REFLECTIVITY_TEXTURE_TYPE = 3, AP.PREPASS_COLOR_TEXTURE_TYPE = 4, AP.PREPASS_DEPTH_TEXTURE_TYPE = 5, AP.PREPASS_NORMAL_TEXTURE_TYPE = 6, AP.PREPASS_ALBEDO_SQRT_TEXTURE_TYPE = 7, AP.PREPASS_WORLD_NORMAL_TEXTURE_TYPE = 8, AP.PREPASS_LOCAL_POSITION_TEXTURE_TYPE = 9, AP.PREPASS_SCREENSPACE_DEPTH_TEXTURE_TYPE = 10, AP.PREPASS_VELOCITY_LINEAR_TEXTURE_TYPE = 11, AP.PREPASS_ALBEDO_TEXTURE_TYPE = 12, AP.PREPASS_NORMALIZED_VIEW_DEPTH_TEXTURE_TYPE = 13, AP.PREPASS_IRRADIANCE_TEXTURE_TYPE = 14, AP.PREPASS_OBJECT_ID_TEXTURE_TYPE = 15, AP.PREPASS_MESH_BLEND_TAG_TEXTURE_TYPE = 16, AP.BUFFER_CREATIONFLAG_READ = 1, AP.BUFFER_CREATIONFLAG_WRITE = 2, AP.BUFFER_CREATIONFLAG_READWRITE = 3, AP.BUFFER_CREATIONFLAG_UNIFORM = 4, AP.BUFFER_CREATIONFLAG_VERTEX = 8, AP.BUFFER_CREATIONFLAG_INDEX = 16, AP.BUFFER_CREATIONFLAG_STORAGE = 32, AP.BUFFER_CREATIONFLAG_INDIRECT = 64, AP.RENDERPASS_MAIN = 0, AP.INPUT_ALT_KEY = 18, AP.INPUT_CTRL_KEY = 17, AP.INPUT_META_KEY1 = 91, AP.INPUT_META_KEY2 = 92, AP.INPUT_META_KEY3 = 93, AP.INPUT_SHIFT_KEY = 16, AP.SNAPSHOTRENDERING_STANDARD = 0, AP.SNAPSHOTRENDERING_FAST = 1, AP.PERSPECTIVE_CAMERA = 0, AP.ORTHOGRAPHIC_CAMERA = 1, AP.FOVMODE_VERTICAL_FIXED = 0, AP.FOVMODE_HORIZONTAL_FIXED = 1, AP.RIG_MODE_NONE = 0, AP.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, AP.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, AP.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, AP.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, AP.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, AP.RIG_MODE_VR = 20, AP.RIG_MODE_CUSTOM = 22, AP.MAX_SUPPORTED_UV_SETS = 6, AP.GL_ALPHA_EQUATION_ADD = 32774, AP.GL_ALPHA_EQUATION_MIN = 32775, AP.GL_ALPHA_EQUATION_MAX = 32776, AP.GL_ALPHA_EQUATION_SUBTRACT = 32778, AP.GL_ALPHA_EQUATION_REVERSE_SUBTRACT = 32779, AP.GL_ALPHA_FUNCTION_SRC = 768, AP.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_COLOR = 769, AP.GL_ALPHA_FUNCTION_SRC_ALPHA = 770, AP.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_ALPHA = 771, AP.GL_ALPHA_FUNCTION_DST_ALPHA = 772, AP.GL_ALPHA_FUNCTION_ONE_MINUS_DST_ALPHA = 773, AP.GL_ALPHA_FUNCTION_DST_COLOR = 774, AP.GL_ALPHA_FUNCTION_ONE_MINUS_DST_COLOR = 775, AP.GL_ALPHA_FUNCTION_SRC_ALPHA_SATURATED = 776, AP.GL_ALPHA_FUNCTION_CONSTANT_COLOR = 32769, AP.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_COLOR = 32770, AP.GL_ALPHA_FUNCTION_CONSTANT_ALPHA = 32771, AP.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_ALPHA = 32772, AP.GL_ALPHA_FUNCTION_SRC1_COLOR = 35065, AP.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_COLOR = 35066, AP.GL_ALPHA_FUNCTION_SRC1_ALPHA = 34185, AP.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_ALPHA = 35067, AP.SnippetUrl = "https://snippet.babylonjs.com", AP.FOGMODE_NONE = 0, AP.FOGMODE_EXP = 1, AP.FOGMODE_EXP2 = 2, AP.FOGMODE_LINEAR = 3, AP.BYTE = 5120, AP.UNSIGNED_BYTE = 5121, AP.SHORT = 5122, AP.UNSIGNED_SHORT = 5123, AP.INT = 5124, AP.UNSIGNED_INT = 5125, AP.FLOAT = 5126, AP.HALF_FLOAT = 5131, AP.PositionKind = "position", AP.NormalKind = "normal", AP.TangentKind = "tangent", AP.UVKind = "uv", AP.UV2Kind = "uv2", AP.UV3Kind = "uv3", AP.UV4Kind = "uv4", AP.UV5Kind = "uv5", AP.UV6Kind = "uv6", AP.ColorKind = "color", AP.ColorInstanceKind = "instanceColor", AP.MatricesIndicesKind = "matricesIndices", AP.MatricesWeightsKind = "matricesWeights", AP.MatricesIndicesExtraKind = "matricesIndicesExtra", AP.MatricesWeightsExtraKind = "matricesWeightsExtra", AP.ANIMATIONTYPE_FLOAT = 0, AP.ANIMATIONTYPE_VECTOR3 = 1, AP.ANIMATIONTYPE_QUATERNION = 2, AP.ANIMATIONTYPE_MATRIX = 3, AP.ANIMATIONTYPE_COLOR3 = 4, AP.ANIMATIONTYPE_COLOR4 = 7, AP.ANIMATIONTYPE_VECTOR2 = 5, AP.ANIMATIONTYPE_SIZE = 6, AP.ShadowMinZ = 0, AP.ShadowMaxZ = 1e4, AP.OUTLINELAYER_SAMPLING_TRIDIRECTIONAL = 0, AP.OUTLINELAYER_SAMPLING_OCTADIRECTIONAL = 1
+    class le {}
+    le.AUTOSAMPLERSUFFIX = "Sampler", le.DISABLEUA = "#define DISABLE_UNIFORMITY_ANALYSIS", le.ALPHA_DISABLE = 0, le.ALPHA_ADD = 1, le.ALPHA_COMBINE = 2, le.ALPHA_SUBTRACT = 3, le.ALPHA_MULTIPLY = 4, le.ALPHA_MAXIMIZED = 5, le.ALPHA_ONEONE = 6, le.ALPHA_PREMULTIPLIED = 7, le.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, le.ALPHA_INTERPOLATE = 9, le.ALPHA_SCREENMODE = 10, le.ALPHA_ONEONE_ONEONE = 11, le.ALPHA_ALPHATOCOLOR = 12, le.ALPHA_REVERSEONEMINUS = 13, le.ALPHA_SRC_DSTONEMINUSSRCALPHA = 14, le.ALPHA_ONEONE_ONEZERO = 15, le.ALPHA_EXCLUSION = 16, le.ALPHA_LAYER_ACCUMULATE = 17, le.ALPHA_MIN = 18, le.ALPHA_MAX = 19, le.ALPHA_DUAL_SRC0_ADD_SRC1xDST = 20, le.ALPHA_REPLACE_COLOR = 21, le.ALPHA_EQUATION_ADD = 0, le.ALPHA_EQUATION_SUBSTRACT = 1, le.ALPHA_EQUATION_REVERSE_SUBTRACT = 2, le.ALPHA_EQUATION_MAX = 3, le.ALPHA_EQUATION_MIN = 4, le.ALPHA_EQUATION_DARKEN = 5, le.DELAYLOADSTATE_NONE = 0, le.DELAYLOADSTATE_LOADED = 1, le.DELAYLOADSTATE_LOADING = 2, le.DELAYLOADSTATE_NOTLOADED = 4, le.NEVER = 512, le.ALWAYS = 519, le.LESS = 513, le.EQUAL = 514, le.LEQUAL = 515, le.GREATER = 516, le.GEQUAL = 518, le.NOTEQUAL = 517, le.KEEP = 7680, le.ZERO = 0, le.REPLACE = 7681, le.INCR = 7682, le.DECR = 7683, le.INVERT = 5386, le.INCR_WRAP = 34055, le.DECR_WRAP = 34056, le.TEXTURE_CLAMP_ADDRESSMODE = 0, le.TEXTURE_WRAP_ADDRESSMODE = 1, le.TEXTURE_MIRROR_ADDRESSMODE = 2, le.TEXTURE_REPETITION_NONE = 0, le.TEXTURE_REPETITION_NOISE_BLEND = 1, le.TEXTURE_REPETITION_HEX_TILING = 2, le.TEXTURE_REPETITION_TILE_RANDOMIZATION = 3, le.TEXTURE_REPETITION_VORONOI_BOMBING = 4, le.TEXTURE_CREATIONFLAG_STORAGE = 1, le.TEXTUREFORMAT_ALPHA = 0, le.TEXTUREFORMAT_LUMINANCE = 1, le.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, le.TEXTUREFORMAT_RGB = 4, le.TEXTUREFORMAT_RGBA = 5, le.TEXTUREFORMAT_RED = 6, le.TEXTUREFORMAT_R = 6, le.TEXTUREFORMAT_R16_UNORM = 33322, le.TEXTUREFORMAT_RG16_UNORM = 33324, le.TEXTUREFORMAT_RGB16_UNORM = 32852, le.TEXTUREFORMAT_RGBA16_UNORM = 32859, le.TEXTUREFORMAT_R16_SNORM = 36760, le.TEXTUREFORMAT_RG16_SNORM = 36761, le.TEXTUREFORMAT_RGB16_SNORM = 36762, le.TEXTUREFORMAT_RGBA16_SNORM = 36763, le.TEXTUREFORMAT_RG = 7, le.TEXTUREFORMAT_RED_INTEGER = 8, le.TEXTUREFORMAT_R_INTEGER = 8, le.TEXTUREFORMAT_RG_INTEGER = 9, le.TEXTUREFORMAT_RGB_INTEGER = 10, le.TEXTUREFORMAT_RGBA_INTEGER = 11, le.TEXTUREFORMAT_BGRA = 12, le.TEXTUREFORMAT_DEPTH24_STENCIL8 = 13, le.TEXTUREFORMAT_DEPTH32_FLOAT = 14, le.TEXTUREFORMAT_DEPTH16 = 15, le.TEXTUREFORMAT_DEPTH24 = 16, le.TEXTUREFORMAT_DEPTH24UNORM_STENCIL8 = 17, le.TEXTUREFORMAT_DEPTH32FLOAT_STENCIL8 = 18, le.TEXTUREFORMAT_STENCIL8 = 19, le.TEXTUREFORMAT_UNDEFINED = 4294967295, le.TEXTUREFORMAT_COMPRESSED_RGBA_BPTC_UNORM = 36492, le.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_BPTC_UNORM = 36493, le.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_UNSIGNED_FLOAT = 36495, le.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_SIGNED_FLOAT = 36494, le.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT5 = 33779, le.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = 35919, le.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT3 = 33778, le.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT3_EXT = 35918, le.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT1 = 33777, le.TEXTUREFORMAT_COMPRESSED_RGB_S3TC_DXT1 = 33776, le.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = 35917, le.TEXTUREFORMAT_COMPRESSED_SRGB_S3TC_DXT1_EXT = 35916, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_4x4 = 37808, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x4 = 37809, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x5 = 37810, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x5 = 37811, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x6 = 37812, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x5 = 37813, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x6 = 37814, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x8 = 37815, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x5 = 37816, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x6 = 37817, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x8 = 37818, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x10 = 37819, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x10 = 37820, le.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x12 = 37821, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = 37840, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = 37841, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = 37842, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = 37843, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = 37844, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = 37845, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = 37846, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = 37847, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = 37848, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = 37849, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = 37850, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = 37851, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = 37852, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = 37853, le.TEXTUREFORMAT_COMPRESSED_RGB_ETC1_WEBGL = 36196, le.TEXTUREFORMAT_COMPRESSED_RGB8_ETC2 = 37492, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ETC2 = 37493, le.TEXTUREFORMAT_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37494, le.TEXTUREFORMAT_COMPRESSED_SRGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37495, le.TEXTUREFORMAT_COMPRESSED_RGBA8_ETC2_EAC = 37496, le.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = 37497, le.TEXTURETYPE_UNSIGNED_BYTE = 0, le.TEXTURETYPE_UNSIGNED_INT = 0, le.TEXTURETYPE_FLOAT = 1, le.TEXTURETYPE_HALF_FLOAT = 2, le.TEXTURETYPE_BYTE = 3, le.TEXTURETYPE_SHORT = 4, le.TEXTURETYPE_UNSIGNED_SHORT = 5, le.TEXTURETYPE_INT = 6, le.TEXTURETYPE_UNSIGNED_INTEGER = 7, le.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, le.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, le.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, le.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, le.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, le.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, le.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, le.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, le.TEXTURETYPE_UNDEFINED = 16, le.TEXTURE_2D = 3553, le.TEXTURE_2D_ARRAY = 35866, le.TEXTURE_CUBE_MAP = 34067, le.TEXTURE_CUBE_MAP_ARRAY = 3735928559, le.TEXTURE_3D = 32879, le.TEXTURE_NEAREST_SAMPLINGMODE = 1, le.TEXTURE_NEAREST_NEAREST = 1, le.TEXTURE_BILINEAR_SAMPLINGMODE = 2, le.TEXTURE_LINEAR_LINEAR = 2, le.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, le.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, le.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, le.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, le.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, le.TEXTURE_NEAREST_LINEAR = 7, le.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, le.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, le.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, le.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, le.TEXTURE_LINEAR_NEAREST = 12, le.TEXTURE_EXPLICIT_MODE = 0, le.TEXTURE_SPHERICAL_MODE = 1, le.TEXTURE_PLANAR_MODE = 2, le.TEXTURE_CUBIC_MODE = 3, le.TEXTURE_PROJECTION_MODE = 4, le.TEXTURE_SKYBOX_MODE = 5, le.TEXTURE_INVCUBIC_MODE = 6, le.TEXTURE_EQUIRECTANGULAR_MODE = 7, le.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, le.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, le.TEXTURE_FILTERING_QUALITY_OFFLINE = 4096, le.TEXTURE_FILTERING_QUALITY_HIGH = 64, le.TEXTURE_FILTERING_QUALITY_MEDIUM = 16, le.TEXTURE_FILTERING_QUALITY_LOW = 8, le.SCALEMODE_FLOOR = 1, le.SCALEMODE_NEAREST = 2, le.SCALEMODE_CEILING = 3, le.MATERIAL_TextureDirtyFlag = 1, le.MATERIAL_LightDirtyFlag = 2, le.MATERIAL_FresnelDirtyFlag = 4, le.MATERIAL_AttributesDirtyFlag = 8, le.MATERIAL_MiscDirtyFlag = 16, le.MATERIAL_PrePassDirtyFlag = 32, le.MATERIAL_ImageProcessingDirtyFlag = 64, le.MATERIAL_AllDirtyFlag = 127, le.MATERIAL_TriangleFillMode = 0, le.MATERIAL_WireFrameFillMode = 1, le.MATERIAL_PointFillMode = 2, le.MATERIAL_PointListDrawMode = 3, le.MATERIAL_LineListDrawMode = 4, le.MATERIAL_LineLoopDrawMode = 5, le.MATERIAL_LineStripDrawMode = 6, le.MATERIAL_TriangleStripDrawMode = 7, le.MATERIAL_TriangleFanDrawMode = 8, le.MATERIAL_ClockWiseSideOrientation = 0, le.MATERIAL_CounterClockWiseSideOrientation = 1, le.MATERIAL_DIFFUSE_MODEL_E_OREN_NAYAR = 0, le.MATERIAL_DIFFUSE_MODEL_BURLEY = 1, le.MATERIAL_DIFFUSE_MODEL_LAMBERT = 2, le.MATERIAL_DIFFUSE_MODEL_LEGACY = 3, le.MATERIAL_DIELECTRIC_SPECULAR_MODEL_GLTF = 0, le.MATERIAL_DIELECTRIC_SPECULAR_MODEL_OPENPBR = 1, le.MATERIAL_CONDUCTOR_SPECULAR_MODEL_GLTF = 0, le.MATERIAL_CONDUCTOR_SPECULAR_MODEL_OPENPBR = 1, le.ACTION_NothingTrigger = 0, le.ACTION_OnPickTrigger = 1, le.ACTION_OnLeftPickTrigger = 2, le.ACTION_OnRightPickTrigger = 3, le.ACTION_OnCenterPickTrigger = 4, le.ACTION_OnPickDownTrigger = 5, le.ACTION_OnDoublePickTrigger = 6, le.ACTION_OnPickUpTrigger = 7, le.ACTION_OnPickOutTrigger = 16, le.ACTION_OnLongPressTrigger = 8, le.ACTION_OnPointerOverTrigger = 9, le.ACTION_OnPointerOutTrigger = 10, le.ACTION_OnEveryFrameTrigger = 11, le.ACTION_OnIntersectionEnterTrigger = 12, le.ACTION_OnIntersectionExitTrigger = 13, le.ACTION_OnKeyDownTrigger = 14, le.ACTION_OnKeyUpTrigger = 15, le.PARTICLES_BILLBOARDMODE_Y = 2, le.PARTICLES_BILLBOARDMODE_ALL = 7, le.PARTICLES_BILLBOARDMODE_STRETCHED = 8, le.PARTICLES_BILLBOARDMODE_STRETCHED_LOCAL = 9, le.MESHES_CULLINGSTRATEGY_STANDARD = 0, le.MESHES_CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, le.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, le.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, le.SCENELOADER_NO_LOGGING = 0, le.SCENELOADER_MINIMAL_LOGGING = 1, le.SCENELOADER_SUMMARY_LOGGING = 2, le.SCENELOADER_DETAILED_LOGGING = 3, le.PREPASS_IRRADIANCE_LEGACY_TEXTURE_TYPE = 0, le.PREPASS_POSITION_TEXTURE_TYPE = 1, le.PREPASS_VELOCITY_TEXTURE_TYPE = 2, le.PREPASS_REFLECTIVITY_TEXTURE_TYPE = 3, le.PREPASS_COLOR_TEXTURE_TYPE = 4, le.PREPASS_DEPTH_TEXTURE_TYPE = 5, le.PREPASS_NORMAL_TEXTURE_TYPE = 6, le.PREPASS_ALBEDO_SQRT_TEXTURE_TYPE = 7, le.PREPASS_WORLD_NORMAL_TEXTURE_TYPE = 8, le.PREPASS_LOCAL_POSITION_TEXTURE_TYPE = 9, le.PREPASS_SCREENSPACE_DEPTH_TEXTURE_TYPE = 10, le.PREPASS_VELOCITY_LINEAR_TEXTURE_TYPE = 11, le.PREPASS_ALBEDO_TEXTURE_TYPE = 12, le.PREPASS_NORMALIZED_VIEW_DEPTH_TEXTURE_TYPE = 13, le.PREPASS_IRRADIANCE_TEXTURE_TYPE = 14, le.PREPASS_OBJECT_ID_TEXTURE_TYPE = 15, le.PREPASS_MESH_BLEND_TAG_TEXTURE_TYPE = 16, le.BUFFER_CREATIONFLAG_READ = 1, le.BUFFER_CREATIONFLAG_WRITE = 2, le.BUFFER_CREATIONFLAG_READWRITE = 3, le.BUFFER_CREATIONFLAG_UNIFORM = 4, le.BUFFER_CREATIONFLAG_VERTEX = 8, le.BUFFER_CREATIONFLAG_INDEX = 16, le.BUFFER_CREATIONFLAG_STORAGE = 32, le.BUFFER_CREATIONFLAG_INDIRECT = 64, le.RENDERPASS_MAIN = 0, le.INPUT_ALT_KEY = 18, le.INPUT_CTRL_KEY = 17, le.INPUT_META_KEY1 = 91, le.INPUT_META_KEY2 = 92, le.INPUT_META_KEY3 = 93, le.INPUT_SHIFT_KEY = 16, le.SNAPSHOTRENDERING_STANDARD = 0, le.SNAPSHOTRENDERING_FAST = 1, le.PERSPECTIVE_CAMERA = 0, le.ORTHOGRAPHIC_CAMERA = 1, le.FOVMODE_VERTICAL_FIXED = 0, le.FOVMODE_HORIZONTAL_FIXED = 1, le.RIG_MODE_NONE = 0, le.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, le.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, le.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, le.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, le.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, le.RIG_MODE_VR = 20, le.RIG_MODE_CUSTOM = 22, le.MAX_SUPPORTED_UV_SETS = 6, le.GL_ALPHA_EQUATION_ADD = 32774, le.GL_ALPHA_EQUATION_MIN = 32775, le.GL_ALPHA_EQUATION_MAX = 32776, le.GL_ALPHA_EQUATION_SUBTRACT = 32778, le.GL_ALPHA_EQUATION_REVERSE_SUBTRACT = 32779, le.GL_ALPHA_FUNCTION_SRC = 768, le.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_COLOR = 769, le.GL_ALPHA_FUNCTION_SRC_ALPHA = 770, le.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_ALPHA = 771, le.GL_ALPHA_FUNCTION_DST_ALPHA = 772, le.GL_ALPHA_FUNCTION_ONE_MINUS_DST_ALPHA = 773, le.GL_ALPHA_FUNCTION_DST_COLOR = 774, le.GL_ALPHA_FUNCTION_ONE_MINUS_DST_COLOR = 775, le.GL_ALPHA_FUNCTION_SRC_ALPHA_SATURATED = 776, le.GL_ALPHA_FUNCTION_CONSTANT_COLOR = 32769, le.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_COLOR = 32770, le.GL_ALPHA_FUNCTION_CONSTANT_ALPHA = 32771, le.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_ALPHA = 32772, le.GL_ALPHA_FUNCTION_SRC1_COLOR = 35065, le.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_COLOR = 35066, le.GL_ALPHA_FUNCTION_SRC1_ALPHA = 34185, le.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_ALPHA = 35067, le.SnippetUrl = "https://snippet.babylonjs.com", le.FOGMODE_NONE = 0, le.FOGMODE_EXP = 1, le.FOGMODE_EXP2 = 2, le.FOGMODE_LINEAR = 3, le.BYTE = 5120, le.UNSIGNED_BYTE = 5121, le.SHORT = 5122, le.UNSIGNED_SHORT = 5123, le.INT = 5124, le.UNSIGNED_INT = 5125, le.FLOAT = 5126, le.HALF_FLOAT = 5131, le.PositionKind = "position", le.NormalKind = "normal", le.TangentKind = "tangent", le.UVKind = "uv", le.UV2Kind = "uv2", le.UV3Kind = "uv3", le.UV4Kind = "uv4", le.UV5Kind = "uv5", le.UV6Kind = "uv6", le.ColorKind = "color", le.ColorInstanceKind = "instanceColor", le.MatricesIndicesKind = "matricesIndices", le.MatricesWeightsKind = "matricesWeights", le.MatricesIndicesExtraKind = "matricesIndicesExtra", le.MatricesWeightsExtraKind = "matricesWeightsExtra", le.ANIMATIONTYPE_FLOAT = 0, le.ANIMATIONTYPE_VECTOR3 = 1, le.ANIMATIONTYPE_QUATERNION = 2, le.ANIMATIONTYPE_MATRIX = 3, le.ANIMATIONTYPE_COLOR3 = 4, le.ANIMATIONTYPE_COLOR4 = 7, le.ANIMATIONTYPE_VECTOR2 = 5, le.ANIMATIONTYPE_SIZE = 6, le.ShadowMinZ = 0, le.ShadowMaxZ = 1e4, le.OUTLINELAYER_SAMPLING_TRIDIRECTIONAL = 0, le.OUTLINELAYER_SAMPLING_OCTADIRECTIONAL = 1
   },
-  57625: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => lP
+  57406: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ye
     });
-    var AP = RP(44547),
-      fP = RP(44553),
-      sP = RP(40968),
-      SP = RP(44813),
-      GP = RP(44771);
-    let lP = (() => {
-      var PP;
-      let JP, RP, lP, wP, IP = SP.d,
-        gP = [];
-      return PP = class extends IP {
+    var le = je(44416),
+      Me = je(44419),
+      ae = je(40916),
+      Re = je(44679),
+      ne = je(44651);
+    let Ye = (() => {
+      var ee;
+      let Qe, je, Ye, re, oe = Re.b,
+        Ke = [];
+      return ee = class extends oe {
         constructor() {
-          super(...arguments), this._position = (0, AP.l)(this, gP), this._needProjectionMatrixCompute = !0, this._viewMatrix = sP.d.Identity(), this._projectionMatrix = sP.d.Identity()
+          super(...arguments), this._position = (0, le.k)(this, Ke), this._needProjectionMatrixCompute = !0, this._viewMatrix = ae.b.Identity(), this._projectionMatrix = ae.b.Identity()
         }
-        _setPosition(PP) {
-          this._position = PP
+        _setPosition(ee) {
+          this._position = ee
         }
         get position() {
           return this._position
         }
-        set position(PP) {
-          this._setPosition(PP)
+        set position(ee) {
+          this._setPosition(ee)
         }
-        _setDirection(PP) {
-          this._direction = PP
+        _setDirection(ee) {
+          this._direction = ee
         }
         get direction() {
           return this._direction
         }
-        set direction(PP) {
-          this._setDirection(PP)
+        set direction(ee) {
+          this._setDirection(ee)
         }
         get shadowMinZ() {
           return this._shadowMinZ
         }
-        set shadowMinZ(PP) {
-          this._shadowMinZ = PP, this.forceProjectionMatrixCompute()
+        set shadowMinZ(ee) {
+          this._shadowMinZ = ee, this.forceProjectionMatrixCompute()
         }
         get shadowMaxZ() {
           return this._shadowMaxZ
         }
-        set shadowMaxZ(PP) {
-          this._shadowMaxZ = PP, this.forceProjectionMatrixCompute()
+        set shadowMaxZ(ee) {
+          this._shadowMaxZ = ee, this.forceProjectionMatrixCompute()
         }
         computeTransformedInformation() {
-          return !(!this.parent || !this.parent.getWorldMatrix) && (this.transformedPosition || (this.transformedPosition = sP.s.Zero()), sP.s.TransformCoordinatesToRef(this.position, this.parent.getWorldMatrix(), this.transformedPosition), this.direction && (this.transformedDirection || (this.transformedDirection = sP.s.Zero()), sP.s.TransformNormalToRef(this.direction, this.parent.getWorldMatrix(), this.transformedDirection)), !0)
+          return !(!this.parent || !this.parent.getWorldMatrix) && (this.transformedPosition || (this.transformedPosition = ae.q.Zero()), ae.q.TransformCoordinatesToRef(this.position, this.parent.getWorldMatrix(), this.transformedPosition), this.direction && (this.transformedDirection || (this.transformedDirection = ae.q.Zero()), ae.q.TransformNormalToRef(this.direction, this.parent.getWorldMatrix(), this.transformedDirection)), !0)
         }
         getDepthScale() {
           return 50
         }
-        getShadowDirection(PP) {
+        getShadowDirection(ee) {
           return this.transformedDirection ? this.transformedDirection : this.direction
         }
         getAbsolutePosition() {
           return this.transformedPosition ? this.transformedPosition : this.position
         }
-        setDirectionToTarget(PP) {
-          return this.direction = sP.s.Normalize(PP.subtract(this.position)), this.direction
+        setDirectionToTarget(ee) {
+          return this.direction = ae.q.Normalize(ee.subtract(this.position)), this.direction
         }
         getRotation() {
           this.direction.normalize();
-          const PP = sP.s.Cross(this.direction, GP.c.Y),
-            JP = sP.s.Cross(PP, this.direction);
-          return sP.s.RotationFromAxis(PP, JP, this.direction)
+          const ee = ae.q.Cross(this.direction, ne.e.Y),
+            Qe = ae.q.Cross(ee, this.direction);
+          return ae.q.RotationFromAxis(ee, Qe, this.direction)
         }
         needCube() {
           return !1
@@ -86,201 +86,201 @@ export const modules = {
           this._needProjectionMatrixCompute = !0
         }
         _initCache() {
-          super._initCache(), this._cache.position = sP.s.Zero()
+          super._initCache(), this._cache.position = ae.q.Zero()
         }
         _isSynchronized() {
           return !!this._cache.position.equals(this.position)
         }
-        computeWorldMatrix(PP) {
-          return !PP && this.isSynchronized() ? (this._currentRenderId = this.YM().getRenderId(), this._worldMatrix) : (this._updateCache(), this._cache.position.Wk(this.position), this._worldMatrix || (this._worldMatrix = sP.d.Identity()), sP.d.TranslationToRef(this.position.x, this.position.y, this.position.z, this._worldMatrix), this.parent && this.parent.getWorldMatrix && (this._worldMatrix.multiplyToRef(this.parent.getWorldMatrix(), this._worldMatrix), this._markSyncedWithParent()), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix)
+        computeWorldMatrix(ee) {
+          return !ee && this.isSynchronized() ? (this._currentRenderId = this.yE().getRenderId(), this._worldMatrix) : (this._updateCache(), this._cache.position.fC(this.position), this._worldMatrix || (this._worldMatrix = ae.b.Identity()), ae.b.TranslationToRef(this.position.x, this.position.y, this.position.z, this._worldMatrix), this.parent && this.parent.getWorldMatrix && (this._worldMatrix.multiplyToRef(this.parent.getWorldMatrix(), this._worldMatrix), this._markSyncedWithParent()), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix)
         }
-        getDepthMinZ(PP) {
-          return void 0 !== this.shadowMinZ ? this.shadowMinZ : PP?.minZ || 0
+        getDepthMinZ(ee) {
+          return void 0 !== this.shadowMinZ ? this.shadowMinZ : ee?.minZ || 0
         }
-        getDepthMaxZ(PP) {
-          return void 0 !== this.shadowMaxZ ? this.shadowMaxZ : PP?.maxZ || 1e4
+        getDepthMaxZ(ee) {
+          return void 0 !== this.shadowMaxZ ? this.shadowMaxZ : ee?.maxZ || 1e4
         }
-        setShadowProjectionMatrix(PP, JP, RP) {
-          return this.customProjectionMatrixBuilder ? this.customProjectionMatrixBuilder(JP, RP, PP) : this._setDefaultShadowProjectionMatrix(PP, JP, RP), this
+        setShadowProjectionMatrix(ee, Qe, je) {
+          return this.customProjectionMatrixBuilder ? this.customProjectionMatrixBuilder(Qe, je, ee) : this._setDefaultShadowProjectionMatrix(ee, Qe, je), this
         }
         _syncParentEnabledState() {
           super._syncParentEnabledState(), this.parent && this.parent.getWorldMatrix || (this.transformedPosition = null, this.transformedDirection = null)
         }
-        getViewMatrix(PP) {
-          const JP = sP.m.Cy[0];
-          let RP = this.position;
-          this.computeTransformedInformation() && (RP = this.transformedPosition), sP.s.NormalizeToRef(this.getShadowDirection(PP), JP), 1 === Math.abs(sP.s.Dot(JP, sP.s.Up())) && (JP.z = 1e-13);
-          const AP = sP.m.Cy[1];
-          return RP.addToRef(JP, AP), sP.d.LookAtLHToRef(RP, AP, sP.s.Up(), this._viewMatrix), this._viewMatrix
+        getViewMatrix(ee) {
+          const Qe = ae.m.Qf[0];
+          let je = this.position;
+          this.computeTransformedInformation() && (je = this.transformedPosition), ae.q.NormalizeToRef(this.getShadowDirection(ee), Qe), 1 === Math.abs(ae.q.Dot(Qe, ae.q.Up())) && (Qe.z = 1e-13);
+          const le = ae.m.Qf[1];
+          return je.addToRef(Qe, le), ae.b.LookAtLHToRef(je, le, ae.q.Up(), this._viewMatrix), this._viewMatrix
         }
-        getProjectionMatrix(PP, JP) {
-          return this.setShadowProjectionMatrix(this._projectionMatrix, PP ?? this._viewMatrix, JP ?? []), this._projectionMatrix
+        getProjectionMatrix(ee, Qe) {
+          return this.setShadowProjectionMatrix(this._projectionMatrix, ee ?? this._viewMatrix, Qe ?? []), this._projectionMatrix
         }
       }, (() => {
-        const sP = "function" === typeof Symbol && Symbol.metadata ? Object.create(IP[Symbol.metadata] ?? null) : void 0;
-        JP = [(0, fP.D)()], RP = [(0, fP.D)()], lP = [(0, fP.F)()], wP = [(0, fP.F)()], (0, AP.j)(PP, null, JP, {
+        const ae = "function" === typeof Symbol && Symbol.metadata ? Object.create(oe[Symbol.metadata] ?? null) : void 0;
+        Qe = [(0, Me.G)()], je = [(0, Me.G)()], Ye = [(0, Me.J)()], re = [(0, Me.J)()], (0, le.h)(ee, null, Qe, {
           kind: "getter",
           name: "position",
           static: !1,
           private: !1,
           access: {
-            has: PP => "position" in PP,
-            get: PP => PP.position
+            has: ee => "position" in ee,
+            get: ee => ee.position
           },
-          metadata: sP
-        }, null, gP), (0, AP.j)(PP, null, RP, {
+          metadata: ae
+        }, null, Ke), (0, le.h)(ee, null, je, {
           kind: "getter",
           name: "direction",
           static: !1,
           private: !1,
           access: {
-            has: PP => "direction" in PP,
-            get: PP => PP.direction
+            has: ee => "direction" in ee,
+            get: ee => ee.direction
           },
-          metadata: sP
-        }, null, gP), (0, AP.j)(PP, null, lP, {
+          metadata: ae
+        }, null, Ke), (0, le.h)(ee, null, Ye, {
           kind: "getter",
           name: "shadowMinZ",
           static: !1,
           private: !1,
           access: {
-            has: PP => "shadowMinZ" in PP,
-            get: PP => PP.shadowMinZ
+            has: ee => "shadowMinZ" in ee,
+            get: ee => ee.shadowMinZ
           },
-          metadata: sP
-        }, null, gP), (0, AP.j)(PP, null, wP, {
+          metadata: ae
+        }, null, Ke), (0, le.h)(ee, null, re, {
           kind: "getter",
           name: "shadowMaxZ",
           static: !1,
           private: !1,
           access: {
-            has: PP => "shadowMaxZ" in PP,
-            get: PP => PP.shadowMaxZ
+            has: ee => "shadowMaxZ" in ee,
+            get: ee => ee.shadowMaxZ
           },
-          metadata: sP
-        }, null, gP), sP && Object.defineProperty(PP, Symbol.metadata, {
+          metadata: ae
+        }, null, Ke), ae && Object.defineProperty(ee, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: sP
+          value: ae
         })
-      })(), PP
+      })(), ee
     })()
   },
-  57642: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP
+  57418: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Me
     });
-    var AP = RP(45023);
-    class fP extends AP.h {
-      constructor(PP, JP, RP, fP, sP) {
-        let SP = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          GP = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-          lP = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3,
-          wP = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
-          IP = arguments.length > 9 ? arguments[9] : void 0,
-          gP = arguments.length > 10 ? arguments[10] : void 0,
-          jP = arguments.length > 11 ? arguments[11] : void 0,
-          vP = arguments.length > 12 ? arguments[12] : void 0;
-        super(null, sP, !SP, GP, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, IP), this.format = fP, this._engine && (this._engine._caps.textureFloatLinearFiltering || 1 !== wP || (lP = 1), this._engine._caps.textureHalfFloatLinearFiltering || 2 !== wP || (lP = 1), this._texture = this._engine.createRawTexture(PP, JP, RP, fP, SP, GP, lP, null, wP, IP ?? 0, gP ?? !1, vP), this.wrapU = AP.h.CLAMP_ADDRESSMODE, this.wrapV = AP.h.CLAMP_ADDRESSMODE, this._waitingForData = !!jP && !PP)
+    var le = je(44912);
+    class Me extends le.d {
+      constructor(ee, Qe, je, Me, ae) {
+        let Re = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          ne = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+          Ye = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3,
+          re = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
+          oe = arguments.length > 9 ? arguments[9] : void 0,
+          Ke = arguments.length > 10 ? arguments[10] : void 0,
+          ie = arguments.length > 11 ? arguments[11] : void 0,
+          Ae = arguments.length > 12 ? arguments[12] : void 0;
+        super(null, ae, !Re, ne, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, oe), this.format = Me, this._engine && (this._engine._caps.textureFloatLinearFiltering || 1 !== re || (Ye = 1), this._engine._caps.textureHalfFloatLinearFiltering || 2 !== re || (Ye = 1), this._texture = this._engine.createRawTexture(ee, Qe, je, Me, Re, ne, Ye, null, re, oe ?? 0, Ke ?? !1, Ae), this.wrapU = le.d.CLAMP_ADDRESSMODE, this.wrapV = le.d.CLAMP_ADDRESSMODE, this._waitingForData = !!ie && !ee)
       }
-      update(PP) {
-        this.updateMipLevel(PP, 0)
+      update(ee) {
+        this.updateMipLevel(ee, 0)
       }
-      updateMipLevel(PP, JP) {
-        this._getEngine().updateRawTexture(this._texture, PP, this._texture.format, this._texture.invertY, null, this._texture.type, this._texture._useSRGBBuffer, JP), this._waitingForData = !1
+      updateMipLevel(ee, Qe) {
+        this._getEngine().updateRawTexture(this._texture, ee, this._texture.format, this._texture.invertY, null, this._texture.type, this._texture._useSRGBBuffer, Qe), this._waitingForData = !1
       }
       clone() {
         if (!this._texture) return super.clone();
-        const PP = new fP(null, this.getSize().width, this.getSize().height, this.format, this.YM(), this._texture.generateMipMaps, this._invertY, this.samplingMode, this._texture.type, this._texture._creationFlags, this._useSRGBBuffer);
-        return PP._texture = this._texture, this._texture.incrementReferences(), PP
+        const ee = new Me(null, this.getSize().width, this.getSize().height, this.format, this.yE(), this._texture.generateMipMaps, this._invertY, this.samplingMode, this._texture.type, this._texture._creationFlags, this._useSRGBBuffer);
+        return ee._texture = this._texture, this._texture.incrementReferences(), ee
       }
       isReady() {
         return super.isReady() && !this._waitingForData
       }
-      static CreateLuminanceTexture(PP, JP, RP, AP) {
-        return new fP(PP, JP, RP, 1, AP, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      static CreateLuminanceTexture(ee, Qe, je, le) {
+        return new Me(ee, Qe, je, 1, le, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
       }
-      static CreateLuminanceAlphaTexture(PP, JP, RP, AP) {
-        return new fP(PP, JP, RP, 2, AP, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      static CreateLuminanceAlphaTexture(ee, Qe, je, le) {
+        return new Me(ee, Qe, je, 2, le, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
       }
-      static CreateAlphaTexture(PP, JP, RP, AP) {
-        return new fP(PP, JP, RP, 0, AP, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      static CreateAlphaTexture(ee, Qe, je, le) {
+        return new Me(ee, Qe, je, 0, le, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
       }
-      static CreateRGBTexture(PP, JP, RP, AP) {
-        return new fP(PP, JP, RP, 4, AP, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9])
+      static CreateRGBTexture(ee, Qe, je, le) {
+        return new Me(ee, Qe, je, 4, le, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9])
       }
-      static CreateRGBATexture(PP, JP, RP, AP) {
-        return new fP(PP, JP, RP, 5, AP, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9], arguments.length > 10 && void 0 !== arguments[10] && arguments[10])
+      static CreateRGBATexture(ee, Qe, je, le) {
+        return new Me(ee, Qe, je, 5, le, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9], arguments.length > 10 && void 0 !== arguments[10] && arguments[10])
       }
-      static CreateRGBAStorageTexture(PP, JP, RP, AP) {
-        return new fP(PP, JP, RP, 5, AP, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, 1, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
+      static CreateRGBAStorageTexture(ee, Qe, je, le) {
+        return new Me(ee, Qe, je, 5, le, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, 1, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
       }
-      static CreateRTexture(PP, JP, RP, sP) {
-        let SP = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          GP = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          lP = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : AP.h.TRILINEAR_SAMPLINGMODE;
-        return new fP(PP, JP, RP, 6, sP, SP, GP, lP, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1)
+      static CreateRTexture(ee, Qe, je, ae) {
+        let Re = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          ne = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          Ye = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : le.d.TRILINEAR_SAMPLINGMODE;
+        return new Me(ee, Qe, je, 6, ae, Re, ne, Ye, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1)
       }
-      static CreateRStorageTexture(PP, JP, RP, sP) {
-        let SP = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          GP = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          lP = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : AP.h.TRILINEAR_SAMPLINGMODE;
-        return new fP(PP, JP, RP, 6, sP, SP, GP, lP, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1, 1)
+      static CreateRStorageTexture(ee, Qe, je, ae) {
+        let Re = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          ne = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          Ye = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : le.d.TRILINEAR_SAMPLINGMODE;
+        return new Me(ee, Qe, je, 6, ae, Re, ne, Ye, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1, 1)
       }
     }
   },
-  57682: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP.d
+  57454: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => le.c
     });
-    var AP = RP(44991);
-    (0, AP.f)()
+    var le = je(44876);
+    (0, le.e)()
   },
-  57628: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => AP.b
+  57410: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => le.e
     });
-    var AP = RP(45010);
-    (0, AP.c)()
+    var le = je(44899);
+    (0, le.i)()
   },
-  45010: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => jP,
-      c: () => zP
+  44899: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ie,
+      i: () => fe
     });
-    var AP, fP, sP = RP(41088),
-      SP = RP(44680),
-      GP = RP(44955),
-      lP = RP(45013),
-      wP = RP(44842),
-      IP = RP(45017),
-      gP = RP(44430);
-    class jP extends GP.c {
-      _isShaderMaterial(PP) {
-        return !!PP && "ShaderMaterial" === PP.getClassName()
+    var le, Me, ae = je(41046),
+      Re = je(44558),
+      ne = je(44840),
+      Ye = je(44902),
+      re = je(44709),
+      oe = je(44909),
+      Ke = je(44307);
+    class ie extends ne.b {
+      _isShaderMaterial(ee) {
+        return !!ee && "ShaderMaterial" === ee.getClassName()
       }
-      constructor(PP) {
-        let JP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          AP = arguments.length > 5 ? arguments[5] : void 0,
-          fP = arguments.length > 6 ? arguments[6] : void 0,
-          GP = arguments.length > 7 ? arguments[7] : void 0;
-        super(PP, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, JP, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = AP, this.useVertexAlpha = fP, this.color = new sP.c(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, JP && (this.color = JP.color.clone(), this.alpha = JP.alpha, this.useVertexColor = JP.useVertexColor, this.useVertexAlpha = JP.useVertexAlpha), this.intersectionThreshold = .1;
-        const lP = {
-          attributes: [SP.k.PositionKind],
+      constructor(ee) {
+        let Qe = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          le = arguments.length > 5 ? arguments[5] : void 0,
+          Me = arguments.length > 6 ? arguments[6] : void 0,
+          ne = arguments.length > 7 ? arguments[7] : void 0;
+        super(ee, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, Qe, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = le, this.useVertexAlpha = Me, this.color = new ae.d(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, Qe && (this.color = Qe.color.clone(), this.alpha = Qe.alpha, this.useVertexColor = Qe.useVertexColor, this.useVertexAlpha = Qe.useVertexAlpha), this.intersectionThreshold = .1;
+        const Ye = {
+          attributes: [Re.m.PositionKind],
           uniforms: ["world", "viewProjection"],
           needAlphaBlending: !0,
           defines: [],
           useClipPlane: null,
           shaderLanguage: 0
         };
-        if (this.useVertexAlpha ? lP.defines.push("#define VERTEXALPHA") : lP.needAlphaBlending = !1, this.useVertexColor ? (lP.defines.push("#define VERTEXCOLOR"), lP.attributes.push(SP.k.ColorKind)) : (lP.uniforms.push("color"), this._color4 = new sP.g), GP) this.material = GP;
+        if (this.useVertexAlpha ? Ye.defines.push("#define VERTEXALPHA") : Ye.needAlphaBlending = !1, this.useVertexColor ? (Ye.defines.push("#define VERTEXCOLOR"), Ye.attributes.push(Re.m.ColorKind)) : (Ye.uniforms.push("color"), this._color4 = new ae.h), ne) this.material = ne;
         else {
-          this.YM().Ky().isWebGPU && !jP.ForceGLSL && (this._shaderLanguage = 1), lP.shaderLanguage = this._shaderLanguage, lP.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([RP.e(706).then((() => RP(58584))), RP.e(712).then((() => RP(58589)))]) : await Promise.all([RP.e(688).then((() => RP(58594))), RP.e(694).then((() => RP(58601)))])
+          this.yE().Dw().isWebGPU && !ie.ForceGLSL && (this._shaderLanguage = 1), Ye.shaderLanguage = this._shaderLanguage, Ye.extraInitializationsAsync = async () => {
+            1 === this._shaderLanguage ? await Promise.all([je.e(706).then((() => je(58324))), je.e(712).then((() => je(58332)))]) : await Promise.all([je.e(688).then((() => je(58340))), je.e(694).then((() => je(58346)))])
           };
-          const PP = new IP.s("colorShader", this.YM(), "color", lP, !1);
-          PP.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(PP)
+          const ee = new oe.t("colorShader", this.yE(), "color", Ye, !1);
+          ee.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(ee)
         }
       }
       getClassName() {
@@ -289,81 +289,81 @@ export const modules = {
       get material() {
         return this._internalAbstractMeshDataInfo._material
       }
-      set material(PP) {
-        const JP = this.material;
-        if (JP === PP) return;
-        const RP = JP && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(PP), RP && JP?.dispose()
+      set material(ee) {
+        const Qe = this.material;
+        if (Qe === ee) return;
+        const je = Qe && this._ownsMaterial;
+        this._ownsMaterial = !1, this._setInternalMaterial(ee), je && Qe?.dispose()
       }
-      _setInternalMaterial(PP) {
-        this._setMaterial(PP), this.material && (this.material.fillMode = wP.c.LineListDrawMode, this.material.disableLighting = !0)
+      _setInternalMaterial(ee) {
+        this._setMaterial(ee), this.material && (this.material.fillMode = re.b.LineListDrawMode, this.material.disableLighting = !0)
       }
       get checkCollisions() {
         return !1
       }
-      set checkCollisions(PP) {}
-      _bind(PP, JP) {
+      set checkCollisions(ee) {}
+      _bind(ee, Qe) {
         if (!this._geometry) return this;
-        const RP = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(JP, RP) : this._geometry._bind(JP, RP, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+        const je = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
+        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(Qe, je) : this._geometry._bind(Qe, je, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
           const {
-            r: PP,
-            g: JP,
-            b: RP
+            r: ee,
+            g: Qe,
+            b: je
           } = this.color;
-          this._color4.set(PP, JP, RP, this.alpha), this.material.setColor4("color", this._color4)
+          this._color4.set(ee, Qe, je, this.alpha), this.material.setColor4("color", this._color4)
         }
         return this
       }
-      _draw(PP, JP, RP) {
+      _draw(ee, Qe, je) {
         if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const AP = this.YM().Ky();
-        return this._unIndexed ? AP.drawArraysType(wP.c.LineListDrawMode, PP.verticesStart, PP.verticesCount, RP) : AP.drawElementsType(wP.c.LineListDrawMode, PP.indexStart, PP.indexCount, RP), this
+        const le = this.yE().Dw();
+        return this._unIndexed ? le.drawArraysType(re.b.LineListDrawMode, ee.verticesStart, ee.verticesCount, je) : le.drawElementsType(re.b.LineListDrawMode, ee.indexStart, ee.indexCount, je), this
       }
-      dispose(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || JP) && this.material?.dispose(!1, !1, !0), super.dispose(PP)
+      dispose(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || Qe) && this.material?.dispose(!1, !1, !0), super.dispose(ee)
       }
-      clone(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          RP = arguments.length > 2 ? arguments[2] : void 0;
-        if (JP && void 0 === JP._addToSceneRootNodes) {
-          const RP = JP;
-          return RP.source = this, new jP(PP, this.YM(), RP.parent, RP.source, RP.doNotCloneChildren)
+      clone(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          je = arguments.length > 2 ? arguments[2] : void 0;
+        if (Qe && void 0 === Qe._addToSceneRootNodes) {
+          const je = Qe;
+          return je.source = this, new ie(ee, this.yE(), je.parent, je.source, je.doNotCloneChildren)
         }
-        return new jP(PP, this.YM(), JP, this, RP)
+        return new ie(ee, this.yE(), Qe, this, je)
       }
-      createInstance(PP) {
-        const JP = new vP(PP, this);
-        if (this.sE) {
-          JP.sE = {};
-          for (const PP in this.sE) JP.sE[PP] = this.sE[PP]
+      createInstance(ee) {
+        const Qe = new Ae(ee, this);
+        if (this.eZ) {
+          Qe.eZ = {};
+          for (const ee in this.eZ) Qe.eZ[ee] = this.eZ[ee]
         }
-        return JP
+        return Qe
       }
-      serialize(PP) {
-        super.serialize(PP), PP.color = this.color.sGP(), PP.alpha = this.alpha
+      serialize(ee) {
+        super.serialize(ee), ee.color = this.color.XRe(), ee.alpha = this.alpha
       }
-      static Parse(PP, JP) {
-        const RP = new jP(PP.name, JP);
-        return RP.color = sP.c.FromArray(PP.color), RP.alpha = PP.alpha, RP
+      static Parse(ee, Qe) {
+        const je = new ie(ee.name, Qe);
+        return je.color = ae.d.FromArray(ee.color), je.alpha = ee.alpha, je
       }
     }
-    jP.ForceGLSL = !1;
-    class vP extends lP.e {
-      constructor(PP, JP) {
-        super(PP, JP), this.intersectionThreshold = JP.intersectionThreshold
+    ie.ForceGLSL = !1;
+    class Ae extends Ye.d {
+      constructor(ee, Qe) {
+        super(ee, Qe), this.intersectionThreshold = Qe.intersectionThreshold
       }
       getClassName() {
         return "InstancedLinesMesh"
       }
     }
-    let yP = !1;
+    let we = !1;
 
-    function zP() {
-      yP || (yP = !0, GP.c._LinesMeshParser = (PP, JP) => jP.Parse(PP, JP))
-    }(AP = jP.prototype).enableEdgesRendering ?? (AP.enableEdgesRendering = (0, gP.j)("LinesMesh", "enableEdgesRendering")), (fP = vP.prototype).enableEdgesRendering ?? (fP.enableEdgesRendering = (0, gP.j)("InstancedLinesMesh", "enableEdgesRendering"))
+    function fe() {
+      we || (we = !0, ne.b._LinesMeshParser = (ee, Qe) => ie.Parse(ee, Qe))
+    }(le = ie.prototype).enableEdgesRendering ?? (le.enableEdgesRendering = (0, Ke.k)("LinesMesh", "enableEdgesRendering")), (Me = Ae.prototype).enableEdgesRendering ?? (Me.enableEdgesRendering = (0, Ke.k)("InstancedLinesMesh", "enableEdgesRendering"))
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

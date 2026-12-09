@@ -1,415 +1,415 @@
 export const id = 249;
 export const ids = [249, 273];
 export const modules = {
-  39503: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => wP,
-      h: () => lP
+  39435: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => re,
+      h: () => Ye
     });
-    var AP = RP(39491),
-      fP = RP(39487);
-    const sP = 16,
-      SP = 40;
-    let GP = null;
+    var le = je(39422),
+      Me = je(39420);
+    const ae = 16,
+      Re = 40;
+    let ne = null;
 
-    function lP(PP) {
-      const JP = IP({
-        canvas: PP,
+    function Ye(ee) {
+      const Qe = oe({
+        canvas: ee,
         x: 0,
-        width: PP.width
-      }, SP);
-      if (null === JP || !(0, AP.b)(JP.pixels)) return null;
-      const RP = new Uint8Array(JP.cols * JP.rows);
-      for (let AP = 0; AP < RP.length; AP++) RP[AP] = 0 !== JP.pixels[4 * AP + 3] ? 1 : 0;
+        width: ee.width
+      }, Re);
+      if (null === Qe || !(0, le.d)(Qe.pixels)) return null;
+      const je = new Uint8Array(Qe.cols * Qe.rows);
+      for (let le = 0; le < je.length; le++) je[le] = 0 !== Qe.pixels[4 * le + 3] ? 1 : 0;
       return {
-        cols: JP.cols,
-        rows: JP.rows,
-        drawn: RP
+        cols: Qe.cols,
+        rows: Qe.rows,
+        drawn: je
       }
     }
 
-    function wP(PP) {
-      const JP = IP((0, fP.b)(PP), sP);
-      return null !== JP && (0, AP.b)(JP.pixels)
+    function re(ee) {
+      const Qe = oe((0, Me.c)(ee), ae);
+      return null !== Qe && (0, le.d)(Qe.pixels)
     }
 
-    function IP(PP, JP) {
+    function oe(ee, Qe) {
       let {
-        canvas: RP,
-        x: AP,
-        width: fP
-      } = PP;
-      if (0 === fP || 0 === RP.height) return null;
-      if (GP ??= document.createElement("canvas").getContext("2d", {
+        canvas: je,
+        x: le,
+        width: Me
+      } = ee;
+      if (0 === Me || 0 === je.height) return null;
+      if (ne ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === GP) return null;
-      const sP = GP.canvas;
-      sP.height = Math.min(RP.height, JP), sP.width = Math.max(1, Math.round(fP * sP.height / RP.height));
-      const SP = GP;
-      return SP.imageSmoothingQuality = "high", SP.drawImage(RP, AP, 0, fP, RP.height, 0, 0, sP.width, sP.height), {
-        cols: sP.width,
-        rows: sP.height,
-        pixels: SP.getImageData(0, 0, sP.width, sP.height).data
+        }), null === ne) return null;
+      const ae = ne.canvas;
+      ae.height = Math.min(je.height, Qe), ae.width = Math.max(1, Math.round(Me * ae.height / je.height));
+      const Re = ne;
+      return Re.imageSmoothingQuality = "high", Re.drawImage(je, le, 0, Me, je.height, 0, 0, ae.width, ae.height), {
+        cols: ae.width,
+        rows: ae.height,
+        pixels: Re.getImageData(0, 0, ae.width, ae.height).data
       }
     }
   },
-  39507: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => sP,
-      d: () => GP
+  39439: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ae,
+      h: () => ne
     });
-    var AP = RP(795),
-      fP = RP(4154);
-    const sP = 30,
-      SP = 1e4;
+    var le = je(767),
+      Me = je(4140);
+    const ae = 30,
+      Re = 1e4;
 
-    function GP(PP, JP, RP) {
-      for (const SP of AP.p) {
-        var sP;
-        PP.setCosmetic(SP, null !== (sP = JP.cosmetics[SP]) && void 0 !== sP ? sP : (0, fP.b)(SP))
+    function ne(ee, Qe, je) {
+      for (const Re of le.v) {
+        var ae;
+        ee.setCosmetic(Re, null !== (ae = Qe.cosmetics[Re]) && void 0 !== ae ? ae : (0, Me.d)(Re))
       }
-      const GP = Promise.all(AP.p.map((JP => PP.untilDrawn(JP)))).then((() => !0)),
-        lP = new Promise((PP => {
+      const ne = Promise.all(le.v.map((Qe => ee.untilDrawn(Qe)))).then((() => !0)),
+        Ye = new Promise((ee => {
           setTimeout((() => {
-            RP((() => {
-              PP(!1)
+            je((() => {
+              ee(!1)
             }))
-          }), SP)
+          }), Re)
         }));
-      return Promise.race([GP, lP])
+      return Promise.race([ne, Ye])
     }
   },
-  39513: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      rasterNametag: () => SP
+  39446: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      rasterNametag: () => Re
     });
-    var AP = RP(39520),
-      fP = RP(39524),
-      sP = RP(39608);
-    async function SP(PP) {
-      var JP;
-      await sP.l.load();
-      const RP = {
-          name: PP.name,
+    var le = je(39455),
+      Me = je(39457),
+      ae = je(39552);
+    async function Re(ee) {
+      var Qe;
+      await ae.h.load();
+      const je = {
+          name: ee.name,
           info: null,
-          colour: null !== (JP = PP.nameColour) && void 0 !== JP ? JP : "default",
-          ranks: PP.ranks,
+          colour: null !== (Qe = ee.nameColour) && void 0 !== Qe ? Qe : "default",
+          ranks: ee.ranks,
           effects: [],
           health: null,
-          qS: null,
+          gR: null,
           hideNameSeed: null,
-          player: !PP.isYou && void 0 === PP.relation
+          player: !ee.isYou && void 0 === ee.relation
         },
-        SP = document.createElement("canvas");
-      SP.getContext("2d", {
+        Re = document.createElement("canvas");
+      Re.getContext("2d", {
         willReadFrequently: !0
       });
-      const [GP, lP] = (0, fP.d)((0, fP.f)(AP.e.Nametag, RP), SP, !0);
-      return 0 === GP || 0 === lP ? null : {
-        src: SP.toDataURL("image/png"),
-        width: GP,
-        height: lP
+      const [ne, Ye] = (0, Me.e)((0, Me.f)(le.c.Nametag, je), Re, !0);
+      return 0 === ne || 0 === Ye ? null : {
+        src: Re.toDataURL("image/png"),
+        width: ne,
+        height: Ye
       }
     }
   },
-  39487: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => TP,
-      f: () => hP,
-      g: () => YP,
-      j: () => aP
+  39420: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => he,
+      d: () => Ge,
+      e: () => ge,
+      g: () => Fe
     });
-    var AP = RP(39476),
-      fP = RP(5626),
-      sP = RP(39491),
-      SP = RP(5640);
-    const GP = new(RP(39496).d)(new URL(RP.p + RP.u(43), RP.b), {
+    var le = je(39413),
+      Me = je(5608),
+      ae = je(39422),
+      Re = je(5616);
+    const ne = new(je(39426).e)(new URL(je.p + je.u(43), je.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var lP = RP(1205),
-      wP = RP(115);
-    const IP = 3e4,
-      gP = 1e4;
-    let jP = null,
-      vP = !1,
-      yP = 0;
-    const zP = new Map;
-    const pP = !1;
+    var Ye = je(1162),
+      re = je(117);
+    const oe = 3e4,
+      Ke = 1e4;
+    let ie = null,
+      Ae = !1,
+      we = 0;
+    const fe = new Map;
+    const Ne = !1;
 
-    function xP() {
-      return !vP && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, wP.isWebKit)()
+    function Pe() {
+      return !Ae && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, re.isWebKit)()
     }
 
-    function LP(PP) {
-      var JP;
-      vP || console.warn(`[loading-character] pictures are taken on the page, as their worker ${PP}`), vP = !0, null === (JP = jP) || void 0 === JP || JP.then((PP => {
-        PP.terminate()
-      }), (() => {})), jP = null;
-      for (const RP of zP.values()) RP("failed");
-      zP.clear()
+    function me(ee) {
+      var Qe;
+      Ae || console.warn(`[loading-character] pictures are taken on the page, as their worker ${ee}`), Ae = !0, null === (Qe = ie) || void 0 === Qe || Qe.then((ee => {
+        ee.terminate()
+      }), (() => {})), ie = null;
+      for (const je of fe.values()) je("failed");
+      fe.clear()
     }
 
-    function HP() {
-      return jP ??= (async () => {
-        const PP = await async function() {
-          return await GP.ready(), GP.start()
-        }(), JP = new Promise(((JP, RP) => {
-          PP.onmessage = RP => {
-            var AP;
+    function pe() {
+      return ie ??= (async () => {
+        const ee = await async function() {
+          return await ne.ready(), ne.start()
+        }(), Qe = new Promise(((Qe, je) => {
+          ee.onmessage = je => {
+            var le;
             let {
-              data: fP
-            } = RP;
-            "started" !== fP.type ? "failed" !== fP.type ? (null === (AP = zP.get(fP.id)) || void 0 === AP || AP(fP.url), zP.delete(fP.id)) : LP(`failed a picture (${fP.message})`) : JP(PP)
-          }, PP.onerror = PP => {
-            PP.preventDefault();
-            const JP = PP.message || "its script did not load or run";
-            LP(`stopped (${JP})`), RP(new Error(JP))
+              data: Me
+            } = je;
+            "started" !== Me.type ? "failed" !== Me.type ? (null === (le = fe.get(Me.id)) || void 0 === le || le(Me.url), fe.delete(Me.id)) : me(`failed a picture (${Me.message})`) : Qe(ee)
+          }, ee.onerror = ee => {
+            ee.preventDefault();
+            const Qe = ee.message || "its script did not load or run";
+            me(`stopped (${Qe})`), je(new Error(Qe))
           }
         }));
-        return (0, lP.k)(JP, IP, `did not start in ${IP/1e3} s`).catch((JP => {
-          throw PP.terminate(), JP
+        return (0, Ye.i)(Qe, oe, `did not start in ${oe/1e3} s`).catch((Qe => {
+          throw ee.terminate(), Qe
         }))
-      })(), jP
+      })(), ie
     }
-    const ZP = 480,
-      nP = {
+    const ce = 480,
+      ve = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function DP(PP, JP) {
+    function Se(ee, Qe) {
       try {
-        performance.measure(PP, {
-          start: JP,
+        performance.measure(ee, {
+          start: Qe,
           end: performance.now()
         })
       } catch {}
     }
 
-    function TP(PP) {
-      const JP = Math.min(PP.width, Math.round(PP.height * fP.i));
+    function he(ee) {
+      const Qe = Math.min(ee.width, Math.round(ee.height * Me.f));
       return {
-        canvas: PP,
-        x: Math.round((PP.width - JP) / 2),
-        width: JP
+        canvas: ee,
+        x: Math.round((ee.width - Qe) / 2),
+        width: Qe
       }
     }
 
-    function hP(PP, JP, RP, fP) {
-      return new Promise((sP => {
-        let GP = !1;
-        const IP = fP => {
-          (0, AP.e)((() => {
-            if (!JP() || !PP.isConnected) return void sP();
-            const AP = TP(PP),
-              jP = aP(AP);
-            if (null === jP) return void sP();
-            if ("jg" === RP.wanted(jP.height)) return RP.jg(), void sP();
-            const ZP = (0, SP.q)(),
-              hP = () => {
-                fP > 1 && JP() ? IP(fP - 1) : sP()
+    function Ge(ee, Qe, je, Me) {
+      return new Promise((ae => {
+        let ne = !1;
+        const oe = Me => {
+          (0, le.c)((() => {
+            if (!Qe() || !ee.isConnected) return void ae();
+            const le = he(ee),
+              ie = Fe(le);
+            if (null === ie) return void ae();
+            if ("fK" === je.wanted(ie.height)) return je.fK(), void ae();
+            const ce = (0, Re.t)(),
+              Ge = () => {
+                Me > 1 && Qe() ? oe(Me - 1) : ae()
               },
-              iP = PP => {
-                const JP = performance.now();
-                RP.taken(PP, jP.height, ZP), DP(nP.keep, JP)
+              te = ee => {
+                const Qe = performance.now();
+                je.taken(ee, ie.height, ce), Se(ve.keep, Qe)
               },
-              WP = performance.now(),
-              mP = !GP && pP && xP() ? function(PP, JP) {
+              Be = performance.now(),
+              ze = !ne && Ne && Pe() ? function(ee, Qe) {
                 const {
-                  canvas: RP,
-                  x: AP,
-                  width: fP
-                } = PP;
+                  canvas: je,
+                  x: le,
+                  width: Me
+                } = ee;
                 try {
-                  if ((0, wP.isBlink)()) {
-                    const PP = {
-                      resizeWidth: JP.width,
-                      resizeHeight: JP.height,
+                  if ((0, re.isBlink)()) {
+                    const ee = {
+                      resizeWidth: Qe.width,
+                      resizeHeight: Qe.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(RP, AP, 0, fP, RP.height, PP).then((PP => ({
-                      bitmap: PP,
+                    return createImageBitmap(je, le, 0, Me, je.height, ee).then((ee => ({
+                      bitmap: ee,
                       crop: {
                         x: 0,
-                        width: PP.width
+                        width: ee.width
                       }
                     })))
                   }
-                  return createImageBitmap(RP).then((PP => ({
-                    bitmap: PP,
+                  return createImageBitmap(je).then((ee => ({
+                    bitmap: ee,
                     crop: {
-                      x: AP,
-                      width: fP
+                      x: le,
+                      width: Me
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(AP, jP) : null;
-            if (null === mP) {
-              const PP = YP(AP);
-              return DP(nP.page, WP), null === PP ? void hP() : (iP(PP), void sP())
+              }(le, ie) : null;
+            if (null === ze) {
+              const ee = ge(le);
+              return Se(ve.page, Be), null === ee ? void Ge() : (te(ee), void ae())
             }
-            DP(nP.snapshot, WP);
+            Se(ve.snapshot, Be);
             (async () => {
-              let PP;
+              let ee;
               try {
-                PP = await mP
+                ee = await ze
               } catch {
-                return GP = !0, void hP()
+                return ne = !0, void Ge()
               }
-              const JP = await async function(PP, JP, RP, AP) {
-                let fP = null;
-                if (!vP) try {
-                  fP = await HP()
-                } catch (IP) {
-                  LP(`did not start (${String(IP)})`)
+              const Qe = await async function(ee, Qe, je, le) {
+                let Me = null;
+                if (!Ae) try {
+                  Me = await pe()
+                } catch (oe) {
+                  me(`did not start (${String(oe)})`)
                 }
-                if (null === fP || vP) return PP.close(), "failed";
-                const sP = ++yP,
-                  SP = new Promise((PP => {
-                    zP.set(sP, PP)
+                if (null === Me || Ae) return ee.close(), "failed";
+                const ae = ++we,
+                  Re = new Promise((ee => {
+                    fe.set(ae, ee)
                   })),
-                  GP = {
+                  ne = {
                     type: "picture",
-                    id: sP,
-                    bitmap: PP,
-                    crop: JP,
-                    width: RP,
-                    height: AP
+                    id: ae,
+                    bitmap: ee,
+                    crop: Qe,
+                    width: je,
+                    height: le
                   };
                 try {
-                  fP.postMessage(GP, [PP])
-                } catch (IP) {
-                  return zP.delete(sP), PP.close(), LP(`refused a picture (${String(IP)})`), "failed"
+                  Me.postMessage(ne, [ee])
+                } catch (oe) {
+                  return fe.delete(ae), ee.close(), me(`refused a picture (${String(oe)})`), "failed"
                 }
-                const wP = `did not answer in ${gP/1e3} s`;
-                return (0, lP.k)(SP, gP, wP).catch((() => (LP(wP), "failed")))
-              }(PP.bitmap, PP.crop, jP.width, jP.height).catch((() => "failed"));
-              DP(nP.worker, WP), null !== JP && "failed" !== JP ? (iP(JP), sP()) : hP()
+                const re = `did not answer in ${Ke/1e3} s`;
+                return (0, Ye.i)(Re, Ke, re).catch((() => (me(re), "failed")))
+              }(ee.bitmap, ee.crop, ie.width, ie.height).catch((() => "failed"));
+              Se(ve.worker, Be), null !== Qe && "failed" !== Qe ? (te(Qe), ae()) : Ge()
             })()
           }))
         };
-        IP(fP)
+        oe(Me)
       }))
     }
 
-    function aP(PP) {
+    function Fe(ee) {
       let {
-        canvas: JP,
-        width: RP
-      } = PP;
-      if (0 === RP || 0 === JP.height) return null;
-      const AP = Math.min(1, ZP / JP.height);
+        canvas: Qe,
+        width: je
+      } = ee;
+      if (0 === je || 0 === Qe.height) return null;
+      const le = Math.min(1, ce / Qe.height);
       return {
-        width: Math.max(1, Math.round(RP * AP)),
-        height: Math.max(1, Math.round(JP.height * AP))
+        width: Math.max(1, Math.round(je * le)),
+        height: Math.max(1, Math.round(Qe.height * le))
       }
     }
 
-    function YP(PP) {
-      const JP = aP(PP);
-      if (null === JP) return null;
+    function ge(ee) {
+      const Qe = Fe(ee);
+      if (null === Qe) return null;
       const {
-        canvas: RP,
-        x: AP,
-        width: fP
-      } = PP, SP = document.createElement("canvas");
-      SP.width = JP.width, SP.height = JP.height;
-      const GP = SP.getContext("2d", {
+        canvas: je,
+        x: le,
+        width: Me
+      } = ee, Re = document.createElement("canvas");
+      Re.width = Qe.width, Re.height = Qe.height;
+      const ne = Re.getContext("2d", {
         willReadFrequently: !0
       });
-      return GP ? (GP.drawImage(RP, AP, 0, fP, RP.height, 0, 0, SP.width, SP.height), (0, sP.b)(GP.getImageData(0, 0, SP.width, SP.height).data) ? SP.toDataURL("image/webp", .85) : null) : null
+      return ne ? (ne.drawImage(je, le, 0, Me, je.height, 0, 0, Re.width, Re.height), (0, ae.d)(ne.getImageData(0, 0, Re.width, Re.height).data) ? Re.toDataURL("image/webp", .85) : null) : null
     }
   },
-  39491: (PP, JP, RP) => {
-    function AP(PP) {
-      for (let JP = 3; JP < PP.length; JP += 4)
-        if (0 !== PP[JP]) return !0;
+  39422: (ee, Qe, je) => {
+    function le(ee) {
+      for (let Qe = 3; Qe < ee.length; Qe += 4)
+        if (0 !== ee[Qe]) return !0;
       return !1
     }
-    RP.d(JP, {
-      b: () => AP
+    je.d(Qe, {
+      d: () => le
     })
   },
-  37190: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP
+  37185: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ae
     });
-    const AP = {
+    const le = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      fP = {
-        ...AP,
+      Me = {
+        ...le,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      sP = {
-        player: AP,
-        store: fP,
+      ae = {
+        player: le,
+        store: Me,
         showcase: {
-          ...fP,
+          ...Me,
           target: [0, 1.9, 0]
         }
       }
   },
-  37188: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP,
-      e: () => wP
+  37182: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ae,
+      f: () => re
     });
-    var AP = RP(1918),
-      fP = RP(37190);
+    var le = je(1902),
+      Me = je(37185);
 
-    function sP(PP) {
-      var JP;
+    function ae(ee) {
+      var Qe;
       return {
-        ...fP.d.store,
-        yaw: fP.d.store.yaw + (null !== (JP = AP.c[PP].previewYaw) && void 0 !== JP ? JP : 0)
+        ...Me.d.store,
+        yaw: Me.d.store.yaw + (null !== (Qe = le.d[ee].previewYaw) && void 0 !== Qe ? Qe : 0)
       }
     }
 
-    function SP(PP, JP) {
-      PP instanceof Promise ? PP.then(JP).catch((PP => {
-        console.error("Couldn't open the preview", PP)
-      })) : JP(PP)
+    function Re(ee, Qe) {
+      ee instanceof Promise ? ee.then(Qe).catch((ee => {
+        console.error("Couldn't open the preview", ee)
+      })) : Qe(ee)
     }
-    class GP {
-      constructor(PP) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, SP(PP, (PP => {
-          this.closed ? PP.close() : (this.opened = PP, null !== this.size && PP.resize(this.size.width, this.size.height), null !== this.view && PP.show(this.view))
+    class ne {
+      constructor(ee) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Re(ee, (ee => {
+          this.closed ? ee.close() : (this.opened = ee, null !== this.size && ee.resize(this.size.width, this.size.height), null !== this.view && ee.show(this.view))
         }))
       }
-      show(PP) {
-        var JP;
-        this.view = PP, null === (JP = this.opened) || void 0 === JP || JP.show(PP)
+      show(ee) {
+        var Qe;
+        this.view = ee, null === (Qe = this.opened) || void 0 === Qe || Qe.show(ee)
       }
-      resize(PP, JP) {
-        var RP;
+      resize(ee, Qe) {
+        var je;
         this.size = {
-          width: PP,
-          height: JP
-        }, null === (RP = this.opened) || void 0 === RP || RP.resize(PP, JP)
+          width: ee,
+          height: Qe
+        }, null === (je = this.opened) || void 0 === je || je.resize(ee, Qe)
       }
       close() {
-        var PP;
-        this.closed = !0, null === (PP = this.opened) || void 0 === PP || PP.close(), this.opened = null
+        var ee;
+        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
       }
     }
-    class lP {
-      constructor(PP) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(PP).then((PP => PP.ready)), SP(PP, (PP => {
-          if (this.closed) PP.close();
+    class Ye {
+      constructor(ee) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(ee).then((ee => ee.ready)), Re(ee, (ee => {
+          if (this.closed) ee.close();
           else {
-            this.opened = PP, null !== this.size && PP.resize(...this.size);
-            for (const [JP, RP] of this.cosmetics) PP.setCosmetic(JP, RP);
-            null !== this.armour && PP.setArmour(this.armour), this.still && PP.setStill(!0), this.parked && PP.setParked(!0)
+            this.opened = ee, null !== this.size && ee.resize(...this.size);
+            for (const [Qe, je] of this.cosmetics) ee.setCosmetic(Qe, je);
+            null !== this.armour && ee.setArmour(this.armour), this.still && ee.setStill(!0), this.parked && ee.setParked(!0)
           }
         }))
       }
@@ -417,63 +417,63 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var PP, JP;
-        return null !== (PP = null === (JP = this.opened) || void 0 === JP ? void 0 : JP.isReady()) && void 0 !== PP && PP
+        var ee, Qe;
+        return null !== (ee = null === (Qe = this.opened) || void 0 === Qe ? void 0 : Qe.isReady()) && void 0 !== ee && ee
       }
-      setCosmetic(PP, JP) {
-        var RP;
-        this.cosmetics.set(PP, JP), null === (RP = this.opened) || void 0 === RP || RP.setCosmetic(PP, JP)
+      setCosmetic(ee, Qe) {
+        var je;
+        this.cosmetics.set(ee, Qe), null === (je = this.opened) || void 0 === je || je.setCosmetic(ee, Qe)
       }
-      setNametag(PP) {
-        var JP;
-        null === (JP = this.opened) || void 0 === JP || JP.setNametag(PP)
+      setNametag(ee) {
+        var Qe;
+        null === (Qe = this.opened) || void 0 === Qe || Qe.setNametag(ee)
       }
-      playEmote(PP) {
-        var JP;
-        null === (JP = this.opened) || void 0 === JP || JP.playEmote(PP)
+      playEmote(ee) {
+        var Qe;
+        null === (Qe = this.opened) || void 0 === Qe || Qe.playEmote(ee)
       }
-      setArmour(PP) {
-        var JP;
-        this.armour = PP, null === (JP = this.opened) || void 0 === JP || JP.setArmour(PP)
+      setArmour(ee) {
+        var Qe;
+        this.armour = ee, null === (Qe = this.opened) || void 0 === Qe || Qe.setArmour(ee)
       }
-      setParked(PP) {
-        var JP;
-        this.parked = PP, null === (JP = this.opened) || void 0 === JP || JP.setParked(PP)
+      setParked(ee) {
+        var Qe;
+        this.parked = ee, null === (Qe = this.opened) || void 0 === Qe || Qe.setParked(ee)
       }
-      setStill(PP) {
-        var JP;
-        this.still = PP, null === (JP = this.opened) || void 0 === JP || JP.setStill(PP)
+      setStill(ee) {
+        var Qe;
+        this.still = ee, null === (Qe = this.opened) || void 0 === Qe || Qe.setStill(ee)
       }
-      setOrbit(PP) {
-        var JP;
-        null === (JP = this.opened) || void 0 === JP || JP.setOrbit(PP)
+      setOrbit(ee) {
+        var Qe;
+        null === (Qe = this.opened) || void 0 === Qe || Qe.setOrbit(ee)
       }
       resetCamera() {
-        var PP;
-        null === (PP = this.opened) || void 0 === PP || PP.resetCamera()
+        var ee;
+        null === (ee = this.opened) || void 0 === ee || ee.resetCamera()
       }
-      async untilDrawn(PP) {
-        var JP;
-        await this.ready, await (null === (JP = this.opened) || void 0 === JP ? void 0 : JP.untilDrawn(PP))
+      async untilDrawn(ee) {
+        var Qe;
+        await this.ready, await (null === (Qe = this.opened) || void 0 === Qe ? void 0 : Qe.untilDrawn(ee))
       }
       resize() {
-        for (var PP, JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        this.size = RP, null === (PP = this.opened) || void 0 === PP || PP.resize(...RP)
+        for (var ee, Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        this.size = je, null === (ee = this.opened) || void 0 === ee || ee.resize(...je)
       }
       close() {
-        var PP;
-        this.closed = !0, null === (PP = this.opened) || void 0 === PP || PP.close(), this.opened = null
+        var ee;
+        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
       }
     }
-    const wP = new class {
+    const re = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(PP) {
-        this.host = PP
+      setHost(ee) {
+        this.host = ee
       }
-      setDefaultHost(PP) {
-        this.makeDefault = PP
+      setDefaultHost(ee) {
+        this.makeDefault = ee
       }
       current() {
         if (null === this.host) {
@@ -482,14 +482,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(PP) {
-        return new GP(this.current().openMob(PP))
+      openMob(ee) {
+        return new ne(this.current().openMob(ee))
       }
-      openPet(PP) {
-        return new GP(this.current().openPet(PP))
+      openPet(ee) {
+        return new ne(this.current().openPet(ee))
       }
-      openMobLineup(PP) {
-        return new GP(this.current().openMobLineup(PP))
+      openMobLineup(ee) {
+        return new ne(this.current().openMobLineup(ee))
       }
       client() {
         return this.current().client
@@ -497,146 +497,146 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(PP, JP) {
-        return new lP(this.current().openCharacter(PP, JP))
+      openCharacter(ee, Qe) {
+        return new Ye(this.current().openCharacter(ee, Qe))
       }
     }
   },
-  37184: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP.d,
-      i: () => AP.e
+  37179: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => le.c,
+      f: () => le.f
     });
-    var AP = RP(37188);
-    class fP {
-      constructor(PP) {
-        this.load = PP, this.loaded = null, this.loading = null
+    var le = je(37182);
+    class Me {
+      constructor(ee) {
+        this.load = ee, this.loaded = null, this.loading = null
       }
-      run(PP) {
-        return null !== this.loaded ? PP(this.loaded) : (this.loading ??= this.load().then((PP => (this.loaded = PP, PP)), (PP => {
-          throw this.loading = null, PP
-        })), this.loading.then(PP))
+      run(ee) {
+        return null !== this.loaded ? ee(this.loaded) : (this.loading ??= this.load().then((ee => (this.loaded = ee, ee)), (ee => {
+          throw this.loading = null, ee
+        })), this.loading.then(ee))
       }
     }
-    class sP {
+    class ae {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new fP((() => Promise.all([RP.e(94), RP.e(127), RP.e(299), RP.e(298), RP.e(324), RP.e(325), RP.e(98), RP.e(95), RP.e(99), RP.e(322), RP.e(96), RP.e(97), RP.e(332), RP.e(326), RP.e(331), RP.e(329), RP.e(321), RP.e(350), RP.e(295), RP.e(312), RP.e(327), RP.e(330), RP.e(101), RP.e(286), RP.e(125), RP.e(301), RP.e(228), RP.e(146), RP.e(100), RP.e(192)]).then((() => RP(45590))))), this.characterScene = new fP((() => Promise.all([RP.e(94), RP.e(127), RP.e(299), RP.e(298), RP.e(324), RP.e(325), RP.e(98), RP.e(95), RP.e(99), RP.e(322), RP.e(96), RP.e(97), RP.e(332), RP.e(326), RP.e(331), RP.e(329), RP.e(321), RP.e(181), RP.e(350), RP.e(295), RP.e(312), RP.e(327), RP.e(330), RP.e(101), RP.e(286), RP.e(125), RP.e(301), RP.e(228), RP.e(274), RP.e(146), RP.e(100), RP.e(313), RP.e(190)]).then((() => RP(45700)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Me((() => Promise.all([je.e(94), je.e(127), je.e(299), je.e(298), je.e(324), je.e(325), je.e(98), je.e(95), je.e(99), je.e(322), je.e(96), je.e(97), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(350), je.e(295), je.e(312), je.e(327), je.e(330), je.e(101), je.e(286), je.e(125), je.e(301), je.e(228), je.e(146), je.e(100), je.e(192)]).then((() => je(45497))))), this.characterScene = new Me((() => Promise.all([je.e(94), je.e(127), je.e(299), je.e(298), je.e(324), je.e(325), je.e(98), je.e(95), je.e(99), je.e(322), je.e(96), je.e(97), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(181), je.e(350), je.e(295), je.e(312), je.e(327), je.e(330), je.e(101), je.e(286), je.e(125), je.e(301), je.e(228), je.e(274), je.e(146), je.e(100), je.e(313), je.e(190)]).then((() => je(45594)))))
       }
-      openMob(PP) {
-        return this.mobScene.run((JP => JP.openMobPreview(PP)))
+      openMob(ee) {
+        return this.mobScene.run((Qe => Qe.openMobPreview(ee)))
       }
-      openPet(PP) {
-        return this.mobScene.run((JP => JP.openPetPreview(PP)))
+      openPet(ee) {
+        return this.mobScene.run((Qe => Qe.openPetPreview(ee)))
       }
-      openMobLineup(PP) {
-        return this.mobScene.run((JP => JP.openMobLineupPreview(PP)))
+      openMobLineup(ee) {
+        return this.mobScene.run((Qe => Qe.openMobLineupPreview(ee)))
       }
-      openCharacter(PP, JP) {
-        return this.characterScene.run((RP => RP.openCharacterPreview(PP, JP)))
+      openCharacter(ee, Qe) {
+        return this.characterScene.run((je => je.openCharacterPreview(ee, Qe)))
       }
     }
-    AP.e.setDefaultHost((() => new sP))
+    le.f.setDefaultHost((() => new ae))
   },
-  39476: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => LP,
-      i: () => gP,
-      j: () => zP,
-      k: () => vP,
-      l: () => jP,
-      o: () => HP,
-      p: () => pP,
-      q: () => xP,
-      s: () => yP
+  39413: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => me,
+      g: () => Ke,
+      j: () => fe,
+      n: () => Ae,
+      o: () => ie,
+      r: () => pe,
+      s: () => Ne,
+      t: () => Pe,
+      u: () => we
     });
-    const AP = 30,
-      fP = 4;
-    let sP = 0,
-      SP = [],
-      GP = !1,
-      lP = !1,
-      wP = Number.NEGATIVE_INFINITY,
-      IP = [];
+    const le = 30,
+      Me = 4;
+    let ae = 0,
+      Re = [],
+      ne = !1,
+      Ye = !1,
+      re = Number.NEGATIVE_INFINITY,
+      oe = [];
 
-    function gP() {
-      0 === sP && (GP = !1, lP = !1), sP++;
-      let PP = !1;
+    function Ke() {
+      0 === ae && (ne = !1, Ye = !1), ae++;
+      let ee = !1;
       return () => {
-        PP || (PP = !0, sP--)
+        ee || (ee = !0, ae--)
       }
     }
 
-    function jP() {
-      let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AP;
-      sP + SP.length === 0 && (GP = !1);
-      const JP = {
-        fps: PP
+    function ie() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : le;
+      ae + Re.length === 0 && (ne = !1);
+      const Qe = {
+        fps: ee
       };
-      return SP.push(JP), () => {
-        const PP = SP.indexOf(JP);
-        PP >= 0 && SP.splice(PP, 1)
+      return Re.push(Qe), () => {
+        const ee = Re.indexOf(Qe);
+        ee >= 0 && Re.splice(ee, 1)
       }
     }
 
-    function vP(PP) {
-      PP && (lP = !0)
+    function Ae(ee) {
+      ee && (Ye = !0)
     }
 
-    function yP() {
-      return lP
+    function we() {
+      return Ye
     }
 
-    function zP(PP) {
-      GP = PP
+    function fe(ee) {
+      ne = ee
     }
 
-    function pP() {
-      return sP > 0
+    function Ne() {
+      return ae > 0
     }
 
-    function xP(PP) {
-      return !(sP + SP.length > 0 && (GP || PP - wP < 1e3 / Math.min(sP > 0 ? AP : 1 / 0, ...SP.map((PP => PP.fps))) - fP)) && (wP = PP, !0)
+    function Pe(ee) {
+      return !(ae + Re.length > 0 && (ne || ee - re < 1e3 / Math.min(ae > 0 ? le : 1 / 0, ...Re.map((ee => ee.fps))) - Me)) && (re = ee, !0)
     }
 
-    function LP(PP) {
-      return IP.push(PP), () => {
-        IP = IP.filter((JP => JP !== PP))
+    function me(ee) {
+      return oe.push(ee), () => {
+        oe = oe.filter((Qe => Qe !== ee))
       }
     }
 
-    function HP() {
-      if (0 === IP.length) return;
-      const PP = IP;
-      IP = [];
-      for (const RP of PP) try {
-        RP()
-      } catch (JP) {
-        console.warn("[bloxd-previews] an after-draw callback threw", JP)
+    function pe() {
+      if (0 === oe.length) return;
+      const ee = oe;
+      oe = [];
+      for (const je of ee) try {
+        je()
+      } catch (Qe) {
+        console.warn("[bloxd-previews] an after-draw callback threw", Qe)
       }
     }
   },
-  39496: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => fP
+  39426: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Me
     });
-    const AP = {
-      wait: function(PP) {
-        return new Promise((JP => {
-          setTimeout(JP, PP)
+    const le = {
+      wait: function(ee) {
+        return new Promise((Qe => {
+          setTimeout(Qe, ee)
         }))
       },
       stallMs: 2e4
     };
-    class fP {
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : AP;
-        this.url = PP, this.options = JP, this.timing = RP, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = PP
+    class Me {
+      constructor(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : le;
+        this.url = ee, this.options = Qe, this.timing = je, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ee
       }
       ready() {
         if (null === this.fetched) {
-          const PP = new AbortController;
-          this.fetchAbort = PP, this.fetched = this.fetchWithRetries(PP.signal).then((JP => (this.fetchAbort === PP && (this.fetchAbort = null), JP)))
+          const ee = new AbortController;
+          this.fetchAbort = ee, this.fetched = this.fetchWithRetries(ee.signal).then((Qe => (this.fetchAbort === ee && (this.fetchAbort = null), Qe)))
         }
         return this.fetched
       }
@@ -652,51 +652,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(PP) {
-        for (let JP = 0;; JP++) {
-          const RP = new URL(this.url);
-          if (JP > 0 && RP.searchParams.set("cache-bust", `${Date.now()}-${JP}`), await this.fetchWhole(RP, PP)) return this.scriptUrl = RP, !0;
-          if (JP >= 3 || PP.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** JP), PP.aborted) return !1
+      async fetchWithRetries(ee) {
+        for (let Qe = 0;; Qe++) {
+          const je = new URL(this.url);
+          if (Qe > 0 && je.searchParams.set("cache-bust", `${Date.now()}-${Qe}`), await this.fetchWhole(je, ee)) return this.scriptUrl = je, !0;
+          if (Qe >= 3 || ee.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** Qe), ee.aborted) return !1
         }
       }
-      async fetchWhole(PP, JP) {
-        const RP = new AbortController;
-        let AP;
-        const fP = () => {
-            clearTimeout(AP), AP = setTimeout((() => {
-              RP.abort()
+      async fetchWhole(ee, Qe) {
+        const je = new AbortController;
+        let le;
+        const Me = () => {
+            clearTimeout(le), le = setTimeout((() => {
+              je.abort()
             }), this.timing.stallMs)
           },
-          sP = () => {
-            RP.abort()
+          ae = () => {
+            je.abort()
           };
-        JP.addEventListener("abort", sP, {
+        Qe.addEventListener("abort", ae, {
           once: !0
-        }), fP();
+        }), Me();
         try {
-          var SP;
-          const JP = await fetch(PP, {
-            signal: RP.signal
+          var Re;
+          const Qe = await fetch(ee, {
+            signal: je.signal
           });
-          if (!JP.ok) return !1;
-          const AP = null === (SP = JP.body) || void 0 === SP ? void 0 : SP.getReader();
-          if (!AP) return !1;
+          if (!Qe.ok) return !1;
+          const le = null === (Re = Qe.body) || void 0 === Re ? void 0 : Re.getReader();
+          if (!le) return !1;
           for (;;) {
             const {
-              done: PP
-            } = await AP.read();
-            if (PP) return !0;
-            fP()
+              done: ee
+            } = await le.read();
+            if (ee) return !0;
+            Me()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(AP), JP.removeEventListener("abort", sP)
+          clearTimeout(le), Qe.removeEventListener("abort", ae)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

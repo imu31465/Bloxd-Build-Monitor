@@ -1,83 +1,83 @@
 export const id = 324;
 export const ids = [324];
 export const modules = {
-  44616: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => jP,
-      i: () => gP,
-      m: () => lP,
-      p: () => vP,
-      q: () => wP,
-      t: () => GP,
-      u: () => IP
+  44487: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ie,
+      g: () => Ke,
+      i: () => Ye,
+      m: () => Ae,
+      n: () => re,
+      p: () => ne,
+      q: () => oe
     });
-    var AP = RP(42702),
-      fP = RP(44618);
+    var le = je(42668),
+      Me = je(44495);
 
-    function sP(PP, JP, RP, AP) {
-      switch (JP) {
+    function ae(ee, Qe, je, le) {
+      switch (Qe) {
         case 5120: {
-          let JP = PP.getInt8(RP);
-          return AP && (JP = Math.max(JP / 127, -1)), JP
+          let Qe = ee.getInt8(je);
+          return le && (Qe = Math.max(Qe / 127, -1)), Qe
         }
         case 5121: {
-          let JP = PP.getUint8(RP);
-          return AP && (JP /= 255), JP
+          let Qe = ee.getUint8(je);
+          return le && (Qe /= 255), Qe
         }
         case 5122: {
-          let JP = PP.getInt16(RP, !0);
-          return AP && (JP = Math.max(JP / 32767, -1)), JP
+          let Qe = ee.getInt16(je, !0);
+          return le && (Qe = Math.max(Qe / 32767, -1)), Qe
         }
         case 5123: {
-          let JP = PP.getUint16(RP, !0);
-          return AP && (JP /= 65535), JP
+          let Qe = ee.getUint16(je, !0);
+          return le && (Qe /= 65535), Qe
         }
         case 5131:
-          return (0, fP.b)(PP.getUint16(RP, !0));
+          return (0, Me.d)(ee.getUint16(je, !0));
         case 5124:
-          return PP.getInt32(RP, !0);
+          return ee.getInt32(je, !0);
         case 5125:
-          return PP.getUint32(RP, !0);
+          return ee.getUint32(je, !0);
         case 5126:
-          return PP.getFloat32(RP, !0);
+          return ee.getFloat32(je, !0);
         default:
-          throw new Error(`Invalid component type ${JP}`)
+          throw new Error(`Invalid component type ${Qe}`)
       }
     }
 
-    function SP(PP, JP, RP, AP, sP) {
-      switch (JP) {
+    function Re(ee, Qe, je, le, ae) {
+      switch (Qe) {
         case 5120:
-          AP && (sP = Math.round(127 * sP)), PP.setInt8(RP, sP);
+          le && (ae = Math.round(127 * ae)), ee.setInt8(je, ae);
           break;
         case 5121:
-          AP && (sP = Math.round(255 * sP)), PP.setUint8(RP, sP);
+          le && (ae = Math.round(255 * ae)), ee.setUint8(je, ae);
           break;
         case 5122:
-          AP && (sP = Math.round(32767 * sP)), PP.setInt16(RP, sP, !0);
+          le && (ae = Math.round(32767 * ae)), ee.setInt16(je, ae, !0);
           break;
         case 5123:
-          AP && (sP = Math.round(65535 * sP)), PP.setUint16(RP, sP, !0);
+          le && (ae = Math.round(65535 * ae)), ee.setUint16(je, ae, !0);
           break;
         case 5131:
-          PP.setUint16(RP, (0, fP.i)(sP), !0);
+          ee.setUint16(je, (0, Me.k)(ae), !0);
           break;
         case 5124:
-          PP.setInt32(RP, sP, !0);
+          ee.setInt32(je, ae, !0);
           break;
         case 5125:
-          PP.setUint32(RP, sP, !0);
+          ee.setUint32(je, ae, !0);
           break;
         case 5126:
-          PP.setFloat32(RP, sP, !0);
+          ee.setFloat32(je, ae, !0);
           break;
         default:
-          throw new Error(`Invalid component type ${JP}`)
+          throw new Error(`Invalid component type ${Qe}`)
       }
     }
 
-    function GP(PP) {
-      switch (PP) {
+    function ne(ee) {
+      switch (ee) {
         case 5120:
         case 5121:
           return 1;
@@ -90,61 +90,61 @@ export const modules = {
         case 5126:
           return 4;
         default:
-          throw new Error(`Invalid type '${PP}'`)
+          throw new Error(`Invalid type '${ee}'`)
       }
     }
 
-    function lP(PP, JP, RP, AP, fP, lP, wP, IP) {
-      const gP = new Array(AP),
-        jP = new Array(AP);
-      if (PP instanceof Array) {
-        let fP = JP / 4;
-        const sP = RP / 4;
-        for (let JP = 0; JP < lP; JP += AP) {
-          for (let JP = 0; JP < AP; JP++) gP[JP] = jP[JP] = PP[fP + JP];
-          IP(jP, JP);
-          for (let JP = 0; JP < AP; JP++) gP[JP] !== jP[JP] && (PP[fP + JP] = jP[JP]);
-          fP += sP
+    function Ye(ee, Qe, je, le, Me, Ye, re, oe) {
+      const Ke = new Array(le),
+        ie = new Array(le);
+      if (ee instanceof Array) {
+        let Me = Qe / 4;
+        const ae = je / 4;
+        for (let Qe = 0; Qe < Ye; Qe += le) {
+          for (let Qe = 0; Qe < le; Qe++) Ke[Qe] = ie[Qe] = ee[Me + Qe];
+          oe(ie, Qe);
+          for (let Qe = 0; Qe < le; Qe++) Ke[Qe] !== ie[Qe] && (ee[Me + Qe] = ie[Qe]);
+          Me += ae
         }
       } else {
-        const vP = ArrayBuffer.isView(PP) ? new DataView(PP.buffer, PP.byteOffset, PP.byteLength) : new DataView(PP),
-          yP = GP(fP);
-        for (let PP = 0; PP < lP; PP += AP) {
-          for (let PP = 0, RP = JP; PP < AP; PP++, RP += yP) gP[PP] = jP[PP] = sP(vP, fP, RP, wP);
-          IP(jP, PP);
-          for (let PP = 0, RP = JP; PP < AP; PP++, RP += yP) gP[PP] !== jP[PP] && SP(vP, fP, RP, wP, jP[PP]);
-          JP += RP
+        const Ae = ArrayBuffer.isView(ee) ? new DataView(ee.buffer, ee.byteOffset, ee.byteLength) : new DataView(ee),
+          we = ne(Me);
+        for (let ee = 0; ee < Ye; ee += le) {
+          for (let ee = 0, je = Qe; ee < le; ee++, je += we) Ke[ee] = ie[ee] = ae(Ae, Me, je, re);
+          oe(ie, ee);
+          for (let ee = 0, je = Qe; ee < le; ee++, je += we) Ke[ee] !== ie[ee] && Re(Ae, Me, je, re, ie[ee]);
+          Qe += je
         }
       }
     }
 
-    function wP(PP, JP, RP, fP, sP, SP, wP, IP) {
-      const gP = JP * GP(RP),
-        jP = wP * JP;
-      if (5126 !== RP || sP !== gP) {
-        const AP = new Float32Array(jP);
-        return lP(PP, fP, sP, JP, RP, jP, SP, ((PP, RP) => {
-          for (let fP = 0; fP < JP; fP++) AP[RP + fP] = PP[fP]
-        })), AP
+    function re(ee, Qe, je, Me, ae, Re, re, oe) {
+      const Ke = Qe * ne(je),
+        ie = re * Qe;
+      if (5126 !== je || ae !== Ke) {
+        const le = new Float32Array(ie);
+        return Ye(ee, Me, ae, Qe, je, ie, Re, ((ee, je) => {
+          for (let Me = 0; Me < Qe; Me++) le[je + Me] = ee[Me]
+        })), le
       }
-      if (!(PP instanceof Array || PP instanceof Float32Array) || 0 !== fP || PP.length !== jP) {
-        if (PP instanceof Array) {
-          const JP = fP / 4;
-          return PP.slice(JP, JP + jP)
+      if (!(ee instanceof Array || ee instanceof Float32Array) || 0 !== Me || ee.length !== ie) {
+        if (ee instanceof Array) {
+          const Qe = Me / 4;
+          return ee.slice(Qe, Qe + ie)
         }
-        if (ArrayBuffer.isView(PP)) {
-          const JP = PP.byteOffset + fP;
-          return 0 !== (3 & JP) && (AP.e.Warn("Float array must be aligned to 4-bytes border"), IP = !0), IP ? new Float32Array(PP.buffer.slice(JP, JP + jP * Float32Array.BYTES_PER_ELEMENT)) : new Float32Array(PP.buffer, JP, jP)
+        if (ArrayBuffer.isView(ee)) {
+          const Qe = ee.byteOffset + Me;
+          return 0 !== (3 & Qe) && (le.d.Warn("Float array must be aligned to 4-bytes border"), oe = !0), oe ? new Float32Array(ee.buffer.slice(Qe, Qe + ie * Float32Array.BYTES_PER_ELEMENT)) : new Float32Array(ee.buffer, Qe, ie)
         }
-        return new Float32Array(PP, fP, jP)
+        return new Float32Array(ee, Me, ie)
       }
-      return IP ? PP.slice() : PP
+      return oe ? ee.slice() : ee
     }
 
-    function IP(PP, JP, RP, fP, sP, SP, wP) {
-      const IP = GP(RP),
-        gP = function(PP) {
-          switch (PP) {
+    function oe(ee, Qe, je, Me, ae, Re, re) {
+      const oe = ne(je),
+        Ke = function(ee) {
+          switch (ee) {
             case 5120:
               return Int8Array;
             case 5121:
@@ -161,120 +161,120 @@ export const modules = {
             case 5126:
               return Float32Array;
             default:
-              throw new Error(`Invalid component type '${PP}'`)
+              throw new Error(`Invalid component type '${ee}'`)
           }
-        }(RP),
-        jP = SP * JP;
-      if (Array.isArray(PP)) {
-        if (0 !== (3 & fP) || 0 !== (3 & sP)) throw new Error("byteOffset and byteStride must be a multiple of 4 for number[] data.");
-        const AP = fP / 4,
-          GP = sP / 4;
-        if (AP + (SP - 1) * GP + JP > PP.length) throw new Error("Last accessed index is out of bounds.");
-        if (GP < JP) throw new Error("Data stride cannot be smaller than the component size.");
-        if (GP !== JP) {
-          const AP = new gP(jP);
-          return lP(PP, fP, sP, JP, RP, jP, !1, ((PP, RP) => {
-            for (let fP = 0; fP < JP; fP++) AP[RP + fP] = PP[fP]
-          })), AP
+        }(je),
+        ie = Re * Qe;
+      if (Array.isArray(ee)) {
+        if (0 !== (3 & Me) || 0 !== (3 & ae)) throw new Error("byteOffset and byteStride must be a multiple of 4 for number[] data.");
+        const le = Me / 4,
+          ne = ae / 4;
+        if (le + (Re - 1) * ne + Qe > ee.length) throw new Error("Last accessed index is out of bounds.");
+        if (ne < Qe) throw new Error("Data stride cannot be smaller than the component size.");
+        if (ne !== Qe) {
+          const le = new Ke(ie);
+          return Ye(ee, Me, ae, Qe, je, ie, !1, ((ee, je) => {
+            for (let Me = 0; Me < Qe; Me++) le[je + Me] = ee[Me]
+          })), le
         }
-        return new gP(PP.slice(AP, AP + jP))
+        return new Ke(ee.slice(le, le + ie))
       }
-      let vP, yP = fP;
-      ArrayBuffer.isView(PP) ? (vP = PP.buffer, yP += PP.byteOffset) : vP = PP;
-      if (yP + (SP - 1) * sP + JP * IP > vP.byteLength) throw new Error("Last accessed byte is out of bounds.");
-      const zP = JP * IP;
-      if (sP < zP) throw new Error("Byte stride cannot be smaller than the component's byte size.");
-      if (sP !== zP) {
-        const PP = new gP(jP),
-          RP = new Uint8Array(vP, yP),
-          AP = new Uint8Array(PP.buffer),
-          fP = JP * IP;
-        for (let JP = 0, GP = 0, lP = 0; JP < SP; JP++, GP += sP, lP += fP) AP.set(RP.subarray(GP, GP + fP), lP);
-        return PP
+      let Ae, we = Me;
+      ArrayBuffer.isView(ee) ? (Ae = ee.buffer, we += ee.byteOffset) : Ae = ee;
+      if (we + (Re - 1) * ae + Qe * oe > Ae.byteLength) throw new Error("Last accessed byte is out of bounds.");
+      const fe = Qe * oe;
+      if (ae < fe) throw new Error("Byte stride cannot be smaller than the component's byte size.");
+      if (ae !== fe) {
+        const ee = new Ke(ie),
+          je = new Uint8Array(Ae, we),
+          le = new Uint8Array(ee.buffer),
+          Me = Qe * oe;
+        for (let Qe = 0, ne = 0, Ye = 0; Qe < Re; Qe++, ne += ae, Ye += Me) le.set(je.subarray(ne, ne + Me), Ye);
+        return ee
       }
-      return 1 !== IP && 0 !== (yP & IP - 1) && (AP.e.Warn("Array must be aligned to border of element size. Data will be copied."), wP = !0), wP ? new gP(vP.slice(yP, yP + jP * IP)) : new gP(vP, yP, jP)
+      return 1 !== oe && 0 !== (we & oe - 1) && (le.d.Warn("Array must be aligned to border of element size. Data will be copied."), re = !0), re ? new Ke(Ae.slice(we, we + ie * oe)) : new Ke(Ae, we, ie)
     }
 
-    function gP(PP, JP, RP, fP, sP, SP, wP, IP) {
-      const gP = JP * GP(RP),
-        jP = wP * JP;
-      if (IP.length !== jP) throw new Error("Output length is not valid");
-      if (5126 === RP && sP === gP)
-        if (PP instanceof Array) {
-          const JP = fP / 4;
-          IP.set(PP, JP)
-        } else if (ArrayBuffer.isView(PP)) {
-        const JP = PP.byteOffset + fP;
-        if (0 !== (3 & JP)) return AP.e.Warn("Float array must be aligned to 4-bytes border"), void IP.set(new Float32Array(PP.buffer.slice(JP, JP + jP * Float32Array.BYTES_PER_ELEMENT)));
-        const RP = new Float32Array(PP.buffer, JP, jP);
-        IP.set(RP)
+    function Ke(ee, Qe, je, Me, ae, Re, re, oe) {
+      const Ke = Qe * ne(je),
+        ie = re * Qe;
+      if (oe.length !== ie) throw new Error("Output length is not valid");
+      if (5126 === je && ae === Ke)
+        if (ee instanceof Array) {
+          const Qe = Me / 4;
+          oe.set(ee, Qe)
+        } else if (ArrayBuffer.isView(ee)) {
+        const Qe = ee.byteOffset + Me;
+        if (0 !== (3 & Qe)) return le.d.Warn("Float array must be aligned to 4-bytes border"), void oe.set(new Float32Array(ee.buffer.slice(Qe, Qe + ie * Float32Array.BYTES_PER_ELEMENT)));
+        const je = new Float32Array(ee.buffer, Qe, ie);
+        oe.set(je)
       } else {
-        const JP = new Float32Array(PP, fP, jP);
-        IP.set(JP)
-      } else lP(PP, fP, sP, JP, RP, jP, SP, ((PP, RP) => {
-        for (let AP = 0; AP < JP; AP++) IP[RP + AP] = PP[AP]
+        const Qe = new Float32Array(ee, Me, ie);
+        oe.set(Qe)
+      } else Ye(ee, Me, ae, Qe, je, ie, Re, ((ee, je) => {
+        for (let le = 0; le < Qe; le++) oe[je + le] = ee[le]
       }))
     }
 
-    function jP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      if (Array.isArray(PP)) {
-        for (let fP = 0; fP < JP; fP++)
-          if (PP[RP + fP] - AP > 65535) return !0;
+    function ie(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      if (Array.isArray(ee)) {
+        for (let Me = 0; Me < Qe; Me++)
+          if (ee[je + Me] - le > 65535) return !0;
         return !1
       }
-      return 4 === PP.BYTES_PER_ELEMENT
+      return 4 === ee.BYTES_PER_ELEMENT
     }
 
-    function vP(PP) {
-      const JP = PP.buffer;
-      if (JP instanceof ArrayBuffer) return PP;
-      const RP = new ArrayBuffer(PP.byteLength);
-      return new Uint8Array(RP).set(new Uint8Array(JP, PP.byteOffset, PP.byteLength)), RP
+    function Ae(ee) {
+      const Qe = ee.buffer;
+      if (Qe instanceof ArrayBuffer) return ee;
+      const je = new ArrayBuffer(ee.byteLength);
+      return new Uint8Array(je).set(new Uint8Array(Qe, ee.byteOffset, ee.byteLength)), je
     }
   },
-  44439: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => hP,
-      f: () => DP,
-      k: () => TP,
-      g: () => rP,
-      l: () => XP
+  44315: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ge,
+      d: () => Se,
+      j: () => he,
+      g: () => Te,
+      n: () => Ue
     });
-    class AP {
+    class le {
       constructor() {
         this.children = []
       }
-      isValid(PP) {
+      isValid(ee) {
         return !0
       }
-      process(PP, JP, RP) {
-        let AP = "";
+      process(ee, Qe, je) {
+        let le = "";
         if (this.line) {
-          let RP = this.line;
-          const fP = JP.processor;
-          if (fP) {
-            fP.lineProcessor && (RP = fP.lineProcessor(RP, JP.isFragment, JP.processingContext));
-            const AP = JP.processor?.attributeKeywordName ?? "attribute",
-              sP = JP.isFragment && JP.processor?.varyingFragmentKeywordName ? JP.processor?.varyingFragmentKeywordName : !JP.isFragment && JP.processor?.varyingVertexKeywordName ? JP.processor?.varyingVertexKeywordName : "varying";
-            if (!JP.isFragment && fP.attributeProcessor && this.line.startsWith(AP)) RP = fP.attributeProcessor(this.line, PP, JP.processingContext);
-            else if (fP.varyingProcessor && (fP.varyingCheck?.(this.line, JP.isFragment) || !fP.varyingCheck && this.line.startsWith(sP))) RP = fP.varyingProcessor(this.line, JP.isFragment, PP, JP.processingContext);
-            else if (fP.uniformProcessor && fP.uniformRegexp && fP.uniformRegexp.test(this.line)) JP.lookForClosingBracketForUniformBuffer || (RP = fP.uniformProcessor(this.line, JP.isFragment, PP, JP.processingContext));
-            else if (fP.uniformBufferProcessor && fP.uniformBufferRegexp && fP.uniformBufferRegexp.test(this.line)) JP.lookForClosingBracketForUniformBuffer || (RP = fP.uniformBufferProcessor(this.line, JP.isFragment, JP.processingContext), JP.lookForClosingBracketForUniformBuffer = !0);
-            else if (fP.textureProcessor && fP.textureRegexp && fP.textureRegexp.test(this.line)) RP = fP.textureProcessor(this.line, JP.isFragment, PP, JP.processingContext);
-            else if ((fP.uniformProcessor || fP.uniformBufferProcessor) && this.line.startsWith("uniform") && !JP.lookForClosingBracketForUniformBuffer) {
-              /uniform\s+(?:(?:highp)?|(?:lowp)?)\s*(\S+)\s+(\S+)\s*;/.test(this.line) ? fP.uniformProcessor && (RP = fP.uniformProcessor(this.line, JP.isFragment, PP, JP.processingContext)) : fP.uniformBufferProcessor && (RP = fP.uniformBufferProcessor(this.line, JP.isFragment, JP.processingContext), JP.lookForClosingBracketForUniformBuffer = !0)
+          let je = this.line;
+          const Me = Qe.processor;
+          if (Me) {
+            Me.lineProcessor && (je = Me.lineProcessor(je, Qe.isFragment, Qe.processingContext));
+            const le = Qe.processor?.attributeKeywordName ?? "attribute",
+              ae = Qe.isFragment && Qe.processor?.varyingFragmentKeywordName ? Qe.processor?.varyingFragmentKeywordName : !Qe.isFragment && Qe.processor?.varyingVertexKeywordName ? Qe.processor?.varyingVertexKeywordName : "varying";
+            if (!Qe.isFragment && Me.attributeProcessor && this.line.startsWith(le)) je = Me.attributeProcessor(this.line, ee, Qe.processingContext);
+            else if (Me.varyingProcessor && (Me.varyingCheck?.(this.line, Qe.isFragment) || !Me.varyingCheck && this.line.startsWith(ae))) je = Me.varyingProcessor(this.line, Qe.isFragment, ee, Qe.processingContext);
+            else if (Me.uniformProcessor && Me.uniformRegexp && Me.uniformRegexp.test(this.line)) Qe.lookForClosingBracketForUniformBuffer || (je = Me.uniformProcessor(this.line, Qe.isFragment, ee, Qe.processingContext));
+            else if (Me.uniformBufferProcessor && Me.uniformBufferRegexp && Me.uniformBufferRegexp.test(this.line)) Qe.lookForClosingBracketForUniformBuffer || (je = Me.uniformBufferProcessor(this.line, Qe.isFragment, Qe.processingContext), Qe.lookForClosingBracketForUniformBuffer = !0);
+            else if (Me.textureProcessor && Me.textureRegexp && Me.textureRegexp.test(this.line)) je = Me.textureProcessor(this.line, Qe.isFragment, ee, Qe.processingContext);
+            else if ((Me.uniformProcessor || Me.uniformBufferProcessor) && this.line.startsWith("uniform") && !Qe.lookForClosingBracketForUniformBuffer) {
+              /uniform\s+(?:(?:highp)?|(?:lowp)?)\s*(\S+)\s+(\S+)\s*;/.test(this.line) ? Me.uniformProcessor && (je = Me.uniformProcessor(this.line, Qe.isFragment, ee, Qe.processingContext)) : Me.uniformBufferProcessor && (je = Me.uniformBufferProcessor(this.line, Qe.isFragment, Qe.processingContext), Qe.lookForClosingBracketForUniformBuffer = !0)
             }
-            JP.lookForClosingBracketForUniformBuffer && -1 !== this.line.indexOf("}") && (JP.lookForClosingBracketForUniformBuffer = !1, fP.endOfUniformBufferProcessor && (RP = fP.endOfUniformBufferProcessor(this.line, JP.isFragment, JP.processingContext)))
+            Qe.lookForClosingBracketForUniformBuffer && -1 !== this.line.indexOf("}") && (Qe.lookForClosingBracketForUniformBuffer = !1, Me.endOfUniformBufferProcessor && (je = Me.endOfUniformBufferProcessor(this.line, Qe.isFragment, Qe.processingContext)))
           }
-          AP += RP + "\n"
+          le += je + "\n"
         }
-        for (const fP of this.children) AP += fP.process(PP, JP, RP);
-        return this.additionalDefineKey && (PP[this.additionalDefineKey] = this.additionalDefineValue || "true", RP[this.additionalDefineKey] = PP[this.additionalDefineKey]), AP
+        for (const Me of this.children) le += Me.process(ee, Qe, je);
+        return this.additionalDefineKey && (ee[this.additionalDefineKey] = this.additionalDefineValue || "true", je[this.additionalDefineKey] = ee[this.additionalDefineKey]), le
       }
     }
-    class fP {
+    class Me {
       constructor() {
         this._lines = []
       }
@@ -284,273 +284,273 @@ export const modules = {
       get canRead() {
         return this.lineIndex < this._lines.length - 1
       }
-      set lines(PP) {
+      set lines(ee) {
         this._lines.length = 0;
-        for (const JP of PP) {
-          if (!JP || "\r" === JP) continue;
-          if ("#" === JP[0]) {
-            this._lines.push(JP);
+        for (const Qe of ee) {
+          if (!Qe || "\r" === Qe) continue;
+          if ("#" === Qe[0]) {
+            this._lines.push(Qe);
             continue
           }
-          const PP = JP.trim();
-          if (!PP) continue;
-          if (PP.startsWith("//")) {
-            this._lines.push(JP);
+          const ee = Qe.trim();
+          if (!ee) continue;
+          if (ee.startsWith("//")) {
+            this._lines.push(Qe);
             continue
           }
-          const RP = PP.indexOf(";");
-          if (-1 === RP) this._lines.push(PP);
-          else if (RP === PP.length - 1) PP.length > 1 && this._lines.push(PP);
+          const je = ee.indexOf(";");
+          if (-1 === je) this._lines.push(ee);
+          else if (je === ee.length - 1) ee.length > 1 && this._lines.push(ee);
           else {
-            const PP = JP.split(";");
-            for (let JP = 0; JP < PP.length; JP++) {
-              let RP = PP[JP];
-              RP && (RP = RP.trim(), RP && this._lines.push(RP + (JP !== PP.length - 1 ? ";" : "")))
+            const ee = Qe.split(";");
+            for (let Qe = 0; Qe < ee.length; Qe++) {
+              let je = ee[Qe];
+              je && (je = je.trim(), je && this._lines.push(je + (Qe !== ee.length - 1 ? ";" : "")))
             }
           }
         }
       }
     }
-    class sP extends AP {
-      process(PP, JP, RP) {
-        for (let AP = 0; AP < this.children.length; AP++) {
-          const fP = this.children[AP];
-          if (fP.isValid(PP)) return fP.process(PP, JP, RP)
+    class ae extends le {
+      process(ee, Qe, je) {
+        for (let le = 0; le < this.children.length; le++) {
+          const Me = this.children[le];
+          if (Me.isValid(ee)) return Me.process(ee, Qe, je)
         }
         return ""
       }
     }
-    class SP extends AP {
-      isValid(PP) {
-        return this.testExpression.isTrue(PP)
+    class Re extends le {
+      isValid(ee) {
+        return this.testExpression.isTrue(ee)
       }
     }
-    class GP {
-      isTrue(PP) {
+    class ne {
+      isTrue(ee) {
         return !0
       }
-      static postfixToInfix(PP) {
-        const JP = [];
-        for (const RP of PP)
-          if (void 0 === GP._OperatorPriority[RP]) JP.push(RP);
+      static postfixToInfix(ee) {
+        const Qe = [];
+        for (const je of ee)
+          if (void 0 === ne._OperatorPriority[je]) Qe.push(je);
           else {
-            const PP = JP[JP.length - 1],
-              AP = JP[JP.length - 2];
-            JP.length -= 2, JP.push(`(${AP}${RP}${PP})`)
-          } return JP[JP.length - 1]
+            const ee = Qe[Qe.length - 1],
+              le = Qe[Qe.length - 2];
+            Qe.length -= 2, Qe.push(`(${le}${je}${ee})`)
+          } return Qe[Qe.length - 1]
       }
-      static infixToPostfix(PP) {
-        const JP = GP._InfixToPostfixCache.get(PP);
-        if (JP) return JP.accessTime = Date.now(), JP.result;
-        if (!PP.includes("&&") && !PP.includes("||") && !PP.includes(")") && !PP.includes("(")) return [PP];
-        const RP = [];
-        let AP = -1;
-        const fP = () => {
-            IP = IP.trim(), "" !== IP && (RP.push(IP), IP = "")
+      static infixToPostfix(ee) {
+        const Qe = ne._InfixToPostfixCache.get(ee);
+        if (Qe) return Qe.accessTime = Date.now(), Qe.result;
+        if (!ee.includes("&&") && !ee.includes("||") && !ee.includes(")") && !ee.includes("(")) return [ee];
+        const je = [];
+        let le = -1;
+        const Me = () => {
+            oe = oe.trim(), "" !== oe && (je.push(oe), oe = "")
           },
-          sP = PP => {
-            AP < GP._Stack.length - 1 && (GP._Stack[++AP] = PP)
+          ae = ee => {
+            le < ne._Stack.length - 1 && (ne._Stack[++le] = ee)
           },
-          SP = () => GP._Stack[AP],
-          lP = () => -1 === AP ? "!!INVALID EXPRESSION!!" : GP._Stack[AP--];
-        let wP = 0,
-          IP = "";
-        for (; wP < PP.length;) {
-          const JP = PP.charAt(wP),
-            gP = wP < PP.length - 1 ? PP.substring(wP, 2 + wP) : "";
-          if ("(" === JP) IP = "", sP(JP);
-          else if (")" === JP) {
-            for (fP(); - 1 !== AP && "(" !== SP();) RP.push(lP());
-            lP()
-          } else if (GP._OperatorPriority[gP] > 1) {
-            for (fP(); - 1 !== AP && GP._OperatorPriority[SP()] >= GP._OperatorPriority[gP];) RP.push(lP());
-            sP(gP), wP++
-          } else IP += JP;
-          wP++
+          Re = () => ne._Stack[le],
+          Ye = () => -1 === le ? "!!INVALID EXPRESSION!!" : ne._Stack[le--];
+        let re = 0,
+          oe = "";
+        for (; re < ee.length;) {
+          const Qe = ee.charAt(re),
+            Ke = re < ee.length - 1 ? ee.substring(re, 2 + re) : "";
+          if ("(" === Qe) oe = "", ae(Qe);
+          else if (")" === Qe) {
+            for (Me(); - 1 !== le && "(" !== Re();) je.push(Ye());
+            Ye()
+          } else if (ne._OperatorPriority[Ke] > 1) {
+            for (Me(); - 1 !== le && ne._OperatorPriority[Re()] >= ne._OperatorPriority[Ke];) je.push(Ye());
+            ae(Ke), re++
+          } else oe += Qe;
+          re++
         }
-        for (fP(); - 1 !== AP;) "(" === SP() ? lP() : RP.push(lP());
-        return GP._InfixToPostfixCache.size >= GP.InfixToPostfixCacheLimitSize && GP.ClearCache(), GP._InfixToPostfixCache.set(PP, {
-          result: RP,
+        for (Me(); - 1 !== le;) "(" === Re() ? Ye() : je.push(Ye());
+        return ne._InfixToPostfixCache.size >= ne.InfixToPostfixCacheLimitSize && ne.ClearCache(), ne._InfixToPostfixCache.set(ee, {
+          result: je,
           accessTime: Date.now()
-        }), RP
+        }), je
       }
       static ClearCache() {
-        const PP = Array.from(GP._InfixToPostfixCache.entries()).sort(((PP, JP) => PP[1].accessTime - JP[1].accessTime));
-        for (let JP = 0; JP < GP.InfixToPostfixCacheCleanupSize; JP++) GP._InfixToPostfixCache.delete(PP[JP][0])
+        const ee = Array.from(ne._InfixToPostfixCache.entries()).sort(((ee, Qe) => ee[1].accessTime - Qe[1].accessTime));
+        for (let Qe = 0; Qe < ne.InfixToPostfixCacheCleanupSize; Qe++) ne._InfixToPostfixCache.delete(ee[Qe][0])
       }
     }
-    GP.InfixToPostfixCacheLimitSize = 5e4, GP.InfixToPostfixCacheCleanupSize = 25e3, GP._InfixToPostfixCache = new Map, GP._OperatorPriority = {
+    ne.InfixToPostfixCacheLimitSize = 5e4, ne.InfixToPostfixCacheCleanupSize = 25e3, ne._InfixToPostfixCache = new Map, ne._OperatorPriority = {
       ")": 0,
       "(": 1,
       "||": 2,
       "&&": 3
-    }, GP._Stack = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
-    class lP extends GP {
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        super(), this.define = PP, this.not = JP
+    }, ne._Stack = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
+    class Ye extends ne {
+      constructor(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        super(), this.define = ee, this.not = Qe
       }
-      isTrue(PP) {
-        let JP = void 0 !== PP[this.define];
-        return this.not && (JP = !JP), JP
-      }
-    }
-    class wP extends GP {
-      isTrue(PP) {
-        return this.leftOperand.isTrue(PP) || this.rightOperand.isTrue(PP)
+      isTrue(ee) {
+        let Qe = void 0 !== ee[this.define];
+        return this.not && (Qe = !Qe), Qe
       }
     }
-    class IP extends GP {
-      isTrue(PP) {
-        return this.leftOperand.isTrue(PP) && this.rightOperand.isTrue(PP)
+    class re extends ne {
+      isTrue(ee) {
+        return this.leftOperand.isTrue(ee) || this.rightOperand.isTrue(ee)
       }
     }
-    class gP extends GP {
-      constructor(PP, JP, RP) {
-        super(), this.define = PP, this.operand = JP, this.testValue = RP
+    class oe extends ne {
+      isTrue(ee) {
+        return this.leftOperand.isTrue(ee) && this.rightOperand.isTrue(ee)
+      }
+    }
+    class Ke extends ne {
+      constructor(ee, Qe, je) {
+        super(), this.define = ee, this.operand = Qe, this.testValue = je
       }
       toString() {
         return `${this.define} ${this.operand} ${this.testValue}`
       }
-      isTrue(PP) {
-        let JP = !1;
-        const RP = parseInt(void 0 != PP[this.define] ? PP[this.define] : this.define),
-          AP = parseInt(void 0 != PP[this.testValue] ? PP[this.testValue] : this.testValue);
-        if (isNaN(RP) || isNaN(AP)) return !1;
+      isTrue(ee) {
+        let Qe = !1;
+        const je = parseInt(void 0 != ee[this.define] ? ee[this.define] : this.define),
+          le = parseInt(void 0 != ee[this.testValue] ? ee[this.testValue] : this.testValue);
+        if (isNaN(je) || isNaN(le)) return !1;
         switch (this.operand) {
           case ">":
-            JP = RP > AP;
+            Qe = je > le;
             break;
           case "<":
-            JP = RP < AP;
+            Qe = je < le;
             break;
           case "<=":
-            JP = RP <= AP;
+            Qe = je <= le;
             break;
           case ">=":
-            JP = RP >= AP;
+            Qe = je >= le;
             break;
           case "==":
-            JP = RP === AP;
+            Qe = je === le;
             break;
           case "!=":
-            JP = RP !== AP
+            Qe = je !== le
         }
-        return JP
+        return Qe
       }
     }
-    var jP = RP(44430),
-      vP = RP(44422);
-    const yP = /defined\s*?\((.+?)\)/g,
-      zP = /defined\s*?\[(.+?)\]/g,
-      pP = /#include\s?<(.+)>(\((.*)\))*(\[(.*)\])*/g,
-      xP = /__decl__/,
-      LP = /light\{X\}.(\w*)/g,
-      HP = /\{X\}/g,
-      ZP = [],
-      nP = /(#ifdef)|(#else)|(#elif)|(#endif)|(#ifndef)|(#if)/;
+    var ie = je(44307),
+      Ae = je(44300);
+    const we = /defined\s*?\((.+?)\)/g,
+      fe = /defined\s*?\[(.+?)\]/g,
+      Ne = /#include\s?<(.+)>(\((.*)\))*(\[(.*)\])*/g,
+      Pe = /__decl__/,
+      me = /light\{X\}.(\w*)/g,
+      pe = /\{X\}/g,
+      ce = [],
+      ve = /(#ifdef)|(#else)|(#elif)|(#endif)|(#ifndef)|(#if)/;
 
-    function DP(PP) {
-      PP.processor && PP.processor.initializeShaders && PP.processor.initializeShaders(PP.processingContext)
+    function Se(ee) {
+      ee.processor && ee.processor.initializeShaders && ee.processor.initializeShaders(ee.processingContext)
     }
 
-    function TP(PP, JP, RP, AP) {
-      JP.processor?.preProcessShaderCode && (PP = JP.processor.preProcessShaderCode(PP, JP.isFragment)), rP(PP, JP, (PP => {
-        JP.processCodeAfterIncludes && (PP = JP.processCodeAfterIncludes(JP.isFragment ? "fragment" : "vertex", PP, JP.defines));
-        const fP = function(PP, JP, RP) {
-          let AP = function(PP, JP) {
-            if (JP.processor?.noPrecision) return PP;
-            const RP = JP.shouldUseHighPrecisionShader; - 1 === PP.indexOf("precision highp float") ? PP = RP ? "precision highp float;\n" + PP : "precision mediump float;\n" + PP : RP || (PP = PP.replace("precision highp float", "precision mediump float"));
-            return PP
-          }(PP, JP);
-          if (!JP.processor) return AP;
-          if (0 === JP.processor.shaderLanguage && -1 !== AP.indexOf("#version 3") && (AP = AP.replace("#version 300 es", ""), !JP.processor.parseGLES3)) return AP;
-          const fP = JP.defines,
-            sP = OP(JP, RP);
-          JP.processor.preProcessor && (AP = JP.processor.preProcessor(AP, fP, sP, JP.isFragment, JP.processingContext));
-          const SP = {};
-          AP = mP(AP, sP, JP, SP), JP.processor.postProcessor && (AP = JP.processor.postProcessor(AP, fP, JP.isFragment, JP.processingContext, RP ? {
-            drawBuffersExtensionDisabled: !RP.getCaps().drawBuffersExtension
-          } : {}, sP, SP));
-          RP?._features.needShaderCodeInlining && (AP = RP.inlineShaderCode(AP));
-          return AP
-        }(PP, JP, AP);
-        RP(fP, PP)
+    function he(ee, Qe, je, le) {
+      Qe.processor?.preProcessShaderCode && (ee = Qe.processor.preProcessShaderCode(ee, Qe.isFragment)), Te(ee, Qe, (ee => {
+        Qe.processCodeAfterIncludes && (ee = Qe.processCodeAfterIncludes(Qe.isFragment ? "fragment" : "vertex", ee, Qe.defines));
+        const Me = function(ee, Qe, je) {
+          let le = function(ee, Qe) {
+            if (Qe.processor?.noPrecision) return ee;
+            const je = Qe.shouldUseHighPrecisionShader; - 1 === ee.indexOf("precision highp float") ? ee = je ? "precision highp float;\n" + ee : "precision mediump float;\n" + ee : je || (ee = ee.replace("precision highp float", "precision mediump float"));
+            return ee
+          }(ee, Qe);
+          if (!Qe.processor) return le;
+          if (0 === Qe.processor.shaderLanguage && -1 !== le.indexOf("#version 3") && (le = le.replace("#version 300 es", ""), !Qe.processor.parseGLES3)) return le;
+          const Me = Qe.defines,
+            ae = Le(Qe, je);
+          Qe.processor.preProcessor && (le = Qe.processor.preProcessor(le, Me, ae, Qe.isFragment, Qe.processingContext));
+          const Re = {};
+          le = ze(le, ae, Qe, Re), Qe.processor.postProcessor && (le = Qe.processor.postProcessor(le, Me, Qe.isFragment, Qe.processingContext, je ? {
+            drawBuffersExtensionDisabled: !je.getCaps().drawBuffersExtension
+          } : {}, ae, Re));
+          je?._features.needShaderCodeInlining && (le = je.inlineShaderCode(le));
+          return le
+        }(ee, Qe, le);
+        je(Me, ee)
       }))
     }
 
-    function hP(PP, JP, RP) {
-      return RP.processor && RP.processor.finalizeShaders ? RP.processor.finalizeShaders(PP, JP, RP.processingContext) : {
-        vertexCode: PP,
-        fragmentCode: JP
+    function Ge(ee, Qe, je) {
+      return je.processor && je.processor.finalizeShaders ? je.processor.finalizeShaders(ee, Qe, je.processingContext) : {
+        vertexCode: ee,
+        fragmentCode: Qe
       }
     }
 
-    function aP(PP) {
-      const JP = /defined\((.+)\)/.exec(PP);
-      if (JP && JP.length) return new lP(JP[1].trim(), "!" === PP[0]);
-      const RP = ["==", "!=", ">=", "<=", "<", ">"];
-      let AP = "",
-        fP = 0;
-      for (AP of RP)
-        if (fP = PP.indexOf(AP), fP > -1) break;
-      if (-1 === fP) return new lP(PP);
-      const sP = PP.substring(0, fP).trim(),
-        SP = PP.substring(fP + AP.length).trim();
-      return new gP(sP, AP, SP)
+    function Fe(ee) {
+      const Qe = /defined\((.+)\)/.exec(ee);
+      if (Qe && Qe.length) return new Ye(Qe[1].trim(), "!" === ee[0]);
+      const je = ["==", "!=", ">=", "<=", "<", ">"];
+      let le = "",
+        Me = 0;
+      for (le of je)
+        if (Me = ee.indexOf(le), Me > -1) break;
+      if (-1 === Me) return new Ye(ee);
+      const ae = ee.substring(0, Me).trim(),
+        Re = ee.substring(Me + le.length).trim();
+      return new Ke(ae, le, Re)
     }
 
-    function YP(PP, JP) {
-      const RP = new SP,
-        AP = PP.substring(0, JP);
-      let fP = PP.substring(JP);
-      return fP = fP.substring(0, (fP.indexOf("//") + 1 || fP.length + 1) - 1).trim(), RP.testExpression = "#ifdef" === AP ? new lP(fP) : "#ifndef" === AP ? new lP(fP, !0) : function(PP) {
-        PP = PP.replace(yP, "defined[$1]");
-        const JP = GP.infixToPostfix(PP),
-          RP = [];
-        for (const fP of JP)
-          if ("||" !== fP && "&&" !== fP) RP.push(fP);
-          else if (RP.length >= 2) {
-          let PP = RP[RP.length - 1],
-            JP = RP[RP.length - 2];
-          RP.length -= 2;
-          const AP = "&&" == fP ? new IP : new wP;
-          "string" === typeof PP && (PP = PP.replace(zP, "defined($1)")), "string" === typeof JP && (JP = JP.replace(zP, "defined($1)")), AP.leftOperand = "string" === typeof JP ? aP(JP) : JP, AP.rightOperand = "string" === typeof PP ? aP(PP) : PP, RP.push(AP)
+    function ge(ee, Qe) {
+      const je = new Re,
+        le = ee.substring(0, Qe);
+      let Me = ee.substring(Qe);
+      return Me = Me.substring(0, (Me.indexOf("//") + 1 || Me.length + 1) - 1).trim(), je.testExpression = "#ifdef" === le ? new Ye(Me) : "#ifndef" === le ? new Ye(Me, !0) : function(ee) {
+        ee = ee.replace(we, "defined[$1]");
+        const Qe = ne.infixToPostfix(ee),
+          je = [];
+        for (const Me of Qe)
+          if ("||" !== Me && "&&" !== Me) je.push(Me);
+          else if (je.length >= 2) {
+          let ee = je[je.length - 1],
+            Qe = je[je.length - 2];
+          je.length -= 2;
+          const le = "&&" == Me ? new oe : new re;
+          "string" === typeof ee && (ee = ee.replace(fe, "defined($1)")), "string" === typeof Qe && (Qe = Qe.replace(fe, "defined($1)")), le.leftOperand = "string" === typeof Qe ? Fe(Qe) : Qe, le.rightOperand = "string" === typeof ee ? Fe(ee) : ee, je.push(le)
         }
-        let AP = RP[RP.length - 1];
-        return "string" === typeof AP && (AP = AP.replace(zP, "defined($1)")), "string" === typeof AP ? aP(AP) : AP
-      }(fP), RP
+        let le = je[je.length - 1];
+        return "string" === typeof le && (le = le.replace(fe, "defined($1)")), "string" === typeof le ? Fe(le) : le
+      }(Me), je
     }
 
-    function iP(PP, JP, RP, fP) {
-      let sP;
-      for (; WP(PP, RP, fP);) {
-        sP = PP.currentLine;
-        const SP = sP.substring(0, 5).toLowerCase();
-        if ("#else" === SP) {
-          const RP = new AP;
-          return JP.children.push(RP), void WP(PP, RP, fP)
+    function te(ee, Qe, je, Me) {
+      let ae;
+      for (; Be(ee, je, Me);) {
+        ae = ee.currentLine;
+        const Re = ae.substring(0, 5).toLowerCase();
+        if ("#else" === Re) {
+          const je = new le;
+          return Qe.children.push(je), void Be(ee, je, Me)
         }
-        if ("#elif" === SP) {
-          const PP = YP(sP, 5);
-          JP.children.push(PP), RP = PP
+        if ("#elif" === Re) {
+          const ee = ge(ae, 5);
+          Qe.children.push(ee), je = ee
         }
       }
     }
 
-    function WP(PP, JP, RP) {
-      for (; PP.canRead;) {
-        PP.lineIndex++;
-        const fP = PP.currentLine;
-        if (fP.indexOf("#") >= 0) {
-          const AP = nP.exec(fP);
-          if (AP && AP.length) {
-            switch (AP[0]) {
+    function Be(ee, Qe, je) {
+      for (; ee.canRead;) {
+        ee.lineIndex++;
+        const Me = ee.currentLine;
+        if (Me.indexOf("#") >= 0) {
+          const le = ve.exec(Me);
+          if (le && le.length) {
+            switch (le[0]) {
               case "#ifdef": {
-                const AP = new sP;
-                JP.children.push(AP);
-                const SP = YP(fP, 6);
-                AP.children.push(SP), iP(PP, AP, SP, RP);
+                const le = new ae;
+                Qe.children.push(le);
+                const Re = ge(Me, 6);
+                le.children.push(Re), te(ee, le, Re, je);
                 break
               }
               case "#else":
@@ -559,155 +559,155 @@ export const modules = {
               case "#endif":
                 return !1;
               case "#ifndef": {
-                const AP = new sP;
-                JP.children.push(AP);
-                const SP = YP(fP, 7);
-                AP.children.push(SP), iP(PP, AP, SP, RP);
+                const le = new ae;
+                Qe.children.push(le);
+                const Re = ge(Me, 7);
+                le.children.push(Re), te(ee, le, Re, je);
                 break
               }
               case "#if": {
-                const AP = new sP,
-                  SP = YP(fP, 3);
-                JP.children.push(AP), AP.children.push(SP), iP(PP, AP, SP, RP);
+                const le = new ae,
+                  Re = ge(Me, 3);
+                Qe.children.push(le), le.children.push(Re), te(ee, le, Re, je);
                 break
               }
             }
             continue
           }
         }
-        const SP = new AP;
-        if (SP.line = fP, JP.children.push(SP), "#" === fP[0] && "d" === fP[1]) {
-          const PP = fP.replace(";", "").split(" ");
-          SP.additionalDefineKey = PP[1], 3 === PP.length && (SP.additionalDefineValue = PP[2])
+        const Re = new le;
+        if (Re.line = Me, Qe.children.push(Re), "#" === Me[0] && "d" === Me[1]) {
+          const ee = Me.replace(";", "").split(" ");
+          Re.additionalDefineKey = ee[1], 3 === ee.length && (Re.additionalDefineValue = ee[2])
         }
       }
       return !1
     }
 
-    function mP(PP, JP, RP, sP) {
-      const SP = new AP,
-        GP = new fP;
-      return GP.lineIndex = -1, GP.lines = PP.split("\n"), WP(GP, SP, sP), SP.process(JP, RP, sP)
+    function ze(ee, Qe, je, ae) {
+      const Re = new le,
+        ne = new Me;
+      return ne.lineIndex = -1, ne.lines = ee.split("\n"), Be(ne, Re, ae), Re.process(Qe, je, ae)
     }
 
-    function OP(PP, JP) {
-      const RP = PP.defines,
-        AP = {};
-      for (const fP of RP) {
-        const PP = fP.replace("#define", "").replace(";", "").trim().split(" ");
-        AP[PP[0]] = PP.length > 1 ? PP[1] : ""
+    function Le(ee, Qe) {
+      const je = ee.defines,
+        le = {};
+      for (const Me of je) {
+        const ee = Me.replace("#define", "").replace(";", "").trim().split(" ");
+        le[ee[0]] = ee.length > 1 ? ee[1] : ""
       }
-      return 0 === PP.processor?.shaderLanguage && (AP.GL_ES = "true"), AP.__VERSION__ = PP.version, AP[PP.platformName] = "true", (0, vP.l)(AP, JP?.isNDCHalfZRange, JP?.RGP, JP?.useExactSrgbConversions), AP
+      return 0 === ee.processor?.shaderLanguage && (le.GL_ES = "true"), le.__VERSION__ = ee.version, le[ee.platformName] = "true", (0, Ae.i)(le, Qe?.isNDCHalfZRange, Qe?.kRe, Qe?.useExactSrgbConversions), le
     }
 
-    function rP(PP, JP, RP) {
-      let AP;
-      for (ZP.length = 0; null !== (AP = pP.exec(PP));) ZP.push(AP);
-      let fP = [PP],
-        sP = !1;
-      for (const GP of ZP) {
-        let PP = GP[1];
-        if (-1 !== PP.indexOf("__decl__") && (PP = PP.replace(xP, ""), JP.supportsUniformBuffers && (PP = PP.replace("Vertex", "Ubo").replace("Fragment", "Ubo")), PP += "Declaration"), !JP.includesShadersStore[PP]) {
-          const AP = JP.shadersRepository + "ShadersInclude/" + PP + ".fx";
-          return void XP.loadFile(AP, (AP => {
-            JP.includesShadersStore[PP] = AP, rP(fP.join(""), JP, RP)
+    function Te(ee, Qe, je) {
+      let le;
+      for (ce.length = 0; null !== (le = Ne.exec(ee));) ce.push(le);
+      let Me = [ee],
+        ae = !1;
+      for (const ne of ce) {
+        let ee = ne[1];
+        if (-1 !== ee.indexOf("__decl__") && (ee = ee.replace(Pe, ""), Qe.supportsUniformBuffers && (ee = ee.replace("Vertex", "Ubo").replace("Fragment", "Ubo")), ee += "Declaration"), !Qe.includesShadersStore[ee]) {
+          const le = Qe.shadersRepository + "ShadersInclude/" + ee + ".fx";
+          return void Ue.loadFile(le, (le => {
+            Qe.includesShadersStore[ee] = le, Te(Me.join(""), Qe, je)
           }))
         } {
-          let RP = JP.includesShadersStore[PP];
-          if (GP[2]) {
-            const PP = GP[3].split(",");
-            for (let JP = 0; JP < PP.length; JP += 2) {
-              const AP = new RegExp(PP[JP], "g"),
-                fP = PP[JP + 1];
-              RP = RP.replace(AP, fP)
+          let je = Qe.includesShadersStore[ee];
+          if (ne[2]) {
+            const ee = ne[3].split(",");
+            for (let Qe = 0; Qe < ee.length; Qe += 2) {
+              const le = new RegExp(ee[Qe], "g"),
+                Me = ee[Qe + 1];
+              je = je.replace(le, Me)
             }
           }
-          if (GP[4]) {
-            const PP = GP[5];
-            if (-1 !== PP.indexOf("..")) {
-              const AP = PP.split(".."),
-                fP = parseInt(AP[0]);
-              let sP = parseInt(AP[1]),
-                SP = RP.slice(0);
-              RP = "", isNaN(sP) && (sP = JP.indexParameters[AP[1]]);
-              for (let PP = fP; PP < sP; PP++) JP.supportsUniformBuffers || (SP = SP.replace(LP, ((PP, JP) => JP + "{X}"))), RP += SP.replace(HP, PP.toString()) + "\n"
-            } else JP.supportsUniformBuffers || (RP = RP.replace(LP, ((PP, JP) => JP + "{X}"))), RP = RP.replace(HP, PP)
+          if (ne[4]) {
+            const ee = ne[5];
+            if (-1 !== ee.indexOf("..")) {
+              const le = ee.split(".."),
+                Me = parseInt(le[0]);
+              let ae = parseInt(le[1]),
+                Re = je.slice(0);
+              je = "", isNaN(ae) && (ae = Qe.indexParameters[le[1]]);
+              for (let ee = Me; ee < ae; ee++) Qe.supportsUniformBuffers || (Re = Re.replace(me, ((ee, Qe) => Qe + "{X}"))), je += Re.replace(pe, ee.toString()) + "\n"
+            } else Qe.supportsUniformBuffers || (je = je.replace(me, ((ee, Qe) => Qe + "{X}"))), je = je.replace(pe, ee)
           }
-          const AP = [];
-          for (const PP of fP) {
-            const JP = PP.split(GP[0]);
-            for (let PP = 0; PP < JP.length - 1; PP++) AP.push(JP[PP]), AP.push(RP);
-            AP.push(JP[JP.length - 1])
+          const le = [];
+          for (const ee of Me) {
+            const Qe = ee.split(ne[0]);
+            for (let ee = 0; ee < Qe.length - 1; ee++) le.push(Qe[ee]), le.push(je);
+            le.push(Qe[Qe.length - 1])
           }
-          fP = AP, sP = sP || RP.indexOf("#include<") >= 0 || RP.indexOf("#include <") >= 0
+          Me = le, ae = ae || je.indexOf("#include<") >= 0 || je.indexOf("#include <") >= 0
         }
       }
-      ZP.length = 0;
-      const SP = fP.join("");
-      sP ? rP(SP.toString(), JP, RP) : RP(SP)
+      ce.length = 0;
+      const Re = Me.join("");
+      ae ? Te(Re.toString(), Qe, je) : je(Re)
     }
-    const XP = {
-      loadFile: (PP, JP, RP, AP, fP, sP) => {
-        throw (0, jP.m)("FileTools")
+    const Ue = {
+      loadFile: (ee, Qe, je, le, Me, ae) => {
+        throw (0, ie.m)("FileTools")
       }
     }
   },
-  44422: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP,
-      h: () => sP,
-      l: () => GP,
-      m: () => SP,
-      n: () => lP
+  44300: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Me,
+      e: () => ae,
+      i: () => ne,
+      k: () => Re,
+      m: () => Ye
     });
-    var AP = RP(44430);
-    const fP = {};
+    var le = je(44307);
+    const Me = {};
 
-    function sP(PP, JP) {
-      return (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "") + (JP ? JP + "\n" : "") + PP
+    function ae(ee, Qe) {
+      return (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "") + (Qe ? Qe + "\n" : "") + ee
     }
 
-    function SP(PP, JP, RP, sP, SP, GP, lP) {
-      const wP = lP || fP.loadFile;
-      if (!wP) throw (0, AP.m)("FileTools");
-      return wP(PP, JP, RP, sP, SP, GP)
+    function Re(ee, Qe, je, ae, Re, ne, Ye) {
+      const re = Ye || Me.loadFile;
+      if (!re) throw (0, le.m)("FileTools");
+      return re(ee, Qe, je, ae, Re, ne)
     }
 
-    function GP(PP, JP, RP, AP) {
-      if (PP) return JP ? PP.IS_NDC_HALF_ZRANGE = "" : delete PP.IS_NDC_HALF_ZRANGE, RP ? PP.USE_REVERSE_DEPTHBUFFER = "" : delete PP.USE_REVERSE_DEPTHBUFFER, void(AP ? PP.USE_EXACT_SRGB_CONVERSIONS = "" : delete PP.USE_EXACT_SRGB_CONVERSIONS);
+    function ne(ee, Qe, je, le) {
+      if (ee) return Qe ? ee.IS_NDC_HALF_ZRANGE = "" : delete ee.IS_NDC_HALF_ZRANGE, je ? ee.USE_REVERSE_DEPTHBUFFER = "" : delete ee.USE_REVERSE_DEPTHBUFFER, void(le ? ee.USE_EXACT_SRGB_CONVERSIONS = "" : delete ee.USE_EXACT_SRGB_CONVERSIONS);
       {
-        let PP = "";
-        return JP && (PP += "#define IS_NDC_HALF_ZRANGE"), RP && (PP && (PP += "\n"), PP += "#define USE_REVERSE_DEPTHBUFFER"), AP && (PP && (PP += "\n"), PP += "#define USE_EXACT_SRGB_CONVERSIONS"), PP
+        let ee = "";
+        return Qe && (ee += "#define IS_NDC_HALF_ZRANGE"), je && (ee && (ee += "\n"), ee += "#define USE_REVERSE_DEPTHBUFFER"), le && (ee && (ee += "\n"), ee += "#define USE_EXACT_SRGB_CONVERSIONS"), ee
       }
     }
 
-    function lP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        AP = arguments.length > 3 ? arguments[3] : void 0;
-      switch (PP) {
+    function Ye(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        le = arguments.length > 3 ? arguments[3] : void 0;
+      switch (ee) {
         case 3: {
-          const PP = new Int8Array(JP);
-          return AP && PP.set(new Int8Array(AP)), PP
+          const ee = new Int8Array(Qe);
+          return le && ee.set(new Int8Array(le)), ee
         }
         case 0: {
-          const PP = new Uint8Array(JP);
-          return AP && PP.set(new Uint8Array(AP)), PP
+          const ee = new Uint8Array(Qe);
+          return le && ee.set(new Uint8Array(le)), ee
         }
         case 4: {
-          const PP = "number" !== typeof JP ? new Int16Array(JP) : new Int16Array(RP ? JP / 2 : JP);
-          return AP && PP.set(new Int16Array(AP)), PP
+          const ee = "number" !== typeof Qe ? new Int16Array(Qe) : new Int16Array(je ? Qe / 2 : Qe);
+          return le && ee.set(new Int16Array(le)), ee
         }
         case 5:
         case 8:
         case 9:
         case 10:
         case 2: {
-          const PP = "number" !== typeof JP ? new Uint16Array(JP) : new Uint16Array(RP ? JP / 2 : JP);
-          return AP && PP.set(new Uint16Array(AP)), PP
+          const ee = "number" !== typeof Qe ? new Uint16Array(Qe) : new Uint16Array(je ? Qe / 2 : Qe);
+          return le && ee.set(new Uint16Array(le)), ee
         }
         case 6: {
-          const PP = "number" !== typeof JP ? new Int32Array(JP) : new Int32Array(RP ? JP / 4 : JP);
-          return AP && PP.set(new Int32Array(AP)), PP
+          const ee = "number" !== typeof Qe ? new Int32Array(Qe) : new Int32Array(je ? Qe / 4 : Qe);
+          return le && ee.set(new Int32Array(le)), ee
         }
         case 7:
         case 11:
@@ -715,55 +715,55 @@ export const modules = {
         case 13:
         case 14:
         case 15: {
-          const PP = "number" !== typeof JP ? new Uint32Array(JP) : new Uint32Array(RP ? JP / 4 : JP);
-          return AP && PP.set(new Uint32Array(AP)), PP
+          const ee = "number" !== typeof Qe ? new Uint32Array(Qe) : new Uint32Array(je ? Qe / 4 : Qe);
+          return le && ee.set(new Uint32Array(le)), ee
         }
         case 1: {
-          const PP = "number" !== typeof JP ? new Float32Array(JP) : new Float32Array(RP ? JP / 4 : JP);
-          return AP && PP.set(new Float32Array(AP)), PP
+          const ee = "number" !== typeof Qe ? new Float32Array(Qe) : new Float32Array(je ? Qe / 4 : Qe);
+          return le && ee.set(new Float32Array(le)), ee
         }
       }
-      const fP = new Uint8Array(JP);
-      return AP && fP.set(new Uint8Array(AP)), fP
+      const Me = new Uint8Array(Qe);
+      return le && Me.set(new Uint8Array(le)), Me
     }
   },
-  44430: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => wP,
-      h: () => IP,
-      j: () => lP,
-      m: () => fP
+  44307: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => re,
+      h: () => oe,
+      k: () => Ye,
+      m: () => Me
     });
-    const AP = {};
+    const le = {};
 
-    function fP(PP) {
-      if (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || !AP[PP]) return AP[PP] = !0, `${PP} needs to be imported before as it contains a side-effect required by your code.`
+    function Me(ee) {
+      if (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || !le[ee]) return le[ee] = !0, `${ee} needs to be imported before as it contains a side-effect required by your code.`
     }
-    const sP = {};
-    let SP = !1,
-      GP = 0;
+    const ae = {};
+    let Re = !1,
+      ne = 0;
 
-    function lP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const AP = function() {
-        if ((RP || SP) && 0 === GP) {
-          const RP = `${PP}.${JP}`;
-          sP[RP] || (sP[RP] = !0, console.warn(`[Babylon.js] ${RP}() requires a side-effect import. See: https://doc.babylonjs.com/setup/treeshaking`))
+    function Ye(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const le = function() {
+        if ((je || Re) && 0 === ne) {
+          const je = `${ee}.${Qe}`;
+          ae[je] || (ae[je] = !0, console.warn(`[Babylon.js] ${je}() requires a side-effect import. See: https://doc.babylonjs.com/setup/treeshaking`))
         }
       };
-      return AP.__isSideEffectStub = !0, AP
+      return le.__isSideEffectStub = !0, le
     }
 
-    function wP(PP) {
-      return !!PP && !PP.__isSideEffectStub
+    function re(ee) {
+      return !!ee && !ee.__isSideEffectStub
     }
 
-    function IP(PP, JP) {
+    function oe(ee, Qe) {
       return {
         get() {},
-        set(PP) {
-          Object.defineProperty(this, JP, {
-            value: PP,
+        set(ee) {
+          Object.defineProperty(this, Qe, {
+            value: ee,
             writable: !0,
             configurable: !0,
             enumerable: !0
@@ -774,41 +774,41 @@ export const modules = {
       }
     }
   },
-  44414: (PP, JP, RP) => {
-    function AP() {
+  44295: (ee, Qe, je) => {
+    function le() {
       return "undefined" !== typeof window
     }
 
-    function fP() {
+    function Me() {
       return "undefined" !== typeof navigator
     }
 
-    function sP() {
+    function ae() {
       return "undefined" !== typeof document
     }
 
-    function SP(PP) {
-      let JP = "",
-        RP = PP.firstChild;
-      for (; RP;) 3 === RP.nodeType && (JP += RP.textContent), RP = RP.nextSibling;
-      return JP
+    function Re(ee) {
+      let Qe = "",
+        je = ee.firstChild;
+      for (; je;) 3 === je.nodeType && (Qe += je.textContent), je = je.nextSibling;
+      return Qe
     }
-    RP.d(JP, {
-      d: () => SP,
-      f: () => sP,
-      h: () => fP,
-      i: () => AP
+    je.d(Qe, {
+      b: () => Re,
+      e: () => ae,
+      h: () => Me,
+      j: () => le
     })
   },
-  44602: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => AP,
-      h: () => fP,
-      l: () => sP
+  44476: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => le,
+      f: () => Me,
+      h: () => ae
     });
-    class AP extends Error {}
-    AP._setPrototypeOf = Object.setPrototypeOf || ((PP, JP) => (PP.__proto__ = JP, PP));
-    const fP = {
+    class le extends Error {}
+    le._setPrototypeOf = Object.setPrototypeOf || ((ee, Qe) => (ee.__proto__ = Qe, ee));
+    const Me = {
       MeshInvalidPositionsError: 0,
       UnsupportedTextureError: 1e3,
       GLTFLoaderUnexpectedMagicError: 2e3,
@@ -817,339 +817,339 @@ export const modules = {
       RequestFileError: 4001,
       ReadFileError: 4002
     };
-    class sP extends AP {
-      constructor(PP, JP, RP) {
-        super(PP), this.errorCode = JP, this.innerError = RP, this.name = "RuntimeError", AP._setPrototypeOf(this, sP.prototype)
+    class ae extends le {
+      constructor(ee, Qe, je) {
+        super(ee), this.errorCode = Qe, this.innerError = je, this.name = "RuntimeError", le._setPrototypeOf(this, ae.prototype)
       }
     }
   },
-  44591: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => OP,
-      g: () => HP,
-      h: () => YP,
-      j: () => WP,
-      m: () => hP,
-      q: () => DP,
-      u: () => TP,
-      v: () => cP,
-      z: () => aP,
-      C: () => ZP
+  44462: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Le,
+      f: () => pe,
+      j: () => ge,
+      l: () => Be,
+      o: () => Ge,
+      p: () => Se,
+      q: () => he,
+      u: () => We,
+      v: () => Fe,
+      y: () => ce
     });
-    var AP = RP(44597),
-      fP = RP(44414),
-      sP = RP(40997);
-    class SP {}
-    SP.FilesToLoad = {};
-    var GP = RP(44602),
-      lP = RP(44611),
-      wP = RP(40988),
-      IP = RP(44422),
-      gP = RP(44439),
-      jP = RP(42702),
-      vP = RP(44446),
-      yP = RP(44616);
-    const zP = new RegExp(/^data:([^,]+\/[^,]+)?;base64,/i);
-    class pP extends GP.l {
-      constructor(PP, JP) {
-        super(PP, GP.h.LoadFileError), this.name = "LoadFileError", GP.d._setPrototypeOf(this, pP.prototype), JP instanceof AP.e ? this.request = JP : this.file = JP
+    var le = je(44467),
+      Me = je(44295),
+      ae = je(40942);
+    class Re {}
+    Re.FilesToLoad = {};
+    var ne = je(44476),
+      Ye = je(44479),
+      re = je(40933),
+      oe = je(44300),
+      Ke = je(44315),
+      ie = je(42668),
+      Ae = je(44319),
+      we = je(44487);
+    const fe = new RegExp(/^data:([^,]+\/[^,]+)?;base64,/i);
+    class Ne extends ne.h {
+      constructor(ee, Qe) {
+        super(ee, ne.f.LoadFileError), this.name = "LoadFileError", ne.c._setPrototypeOf(this, Ne.prototype), Qe instanceof le.b ? this.request = Qe : this.file = Qe
       }
     }
-    class xP extends GP.l {
-      constructor(PP, JP) {
-        super(PP, GP.h.RequestFileError), this.request = JP, this.name = "RequestFileError", GP.d._setPrototypeOf(this, xP.prototype)
+    class Pe extends ne.h {
+      constructor(ee, Qe) {
+        super(ee, ne.f.RequestFileError), this.request = Qe, this.name = "RequestFileError", ne.c._setPrototypeOf(this, Pe.prototype)
       }
     }
-    class LP extends GP.l {
-      constructor(PP, JP) {
-        super(PP, GP.h.ReadFileError), this.file = JP, this.name = "ReadFileError", GP.d._setPrototypeOf(this, LP.prototype)
+    class me extends ne.h {
+      constructor(ee, Qe) {
+        super(ee, ne.f.ReadFileError), this.file = Qe, this.name = "ReadFileError", ne.c._setPrototypeOf(this, me.prototype)
       }
     }
-    const HP = {
+    const pe = {
         DefaultRetryStrategy: class {
           static ExponentialBackoff() {
-            let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 3,
-              JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500;
-            return (RP, AP, fP) => 0 !== AP.status || fP >= PP || -1 !== RP.indexOf("file:") ? -1 : Math.pow(2, fP) * JP
+            let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 3,
+              Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500;
+            return (je, le, Me) => 0 !== le.status || Me >= ee || -1 !== je.indexOf("file:") ? -1 : Math.pow(2, Me) * Qe
           }
         }.ExponentialBackoff(),
         BaseUrl: "",
         CorsBehavior: "anonymous",
-        PreprocessUrl: PP => PP,
+        PreprocessUrl: ee => ee,
         ScriptBaseUrl: "",
-        ScriptPreprocessUrl: PP => PP,
-        CleanUrl: PP => PP = PP.replace(/#/gm, "%23")
+        ScriptPreprocessUrl: ee => ee,
+        CleanUrl: ee => ee = ee.replace(/#/gm, "%23")
       },
-      ZP = (PP, JP) => {
-        if ((!PP || 0 !== PP.indexOf("data:")) && HP.CorsBehavior)
-          if ("string" === typeof HP.CorsBehavior || HP.CorsBehavior instanceof String) JP.crossOrigin = HP.CorsBehavior;
+      ce = (ee, Qe) => {
+        if ((!ee || 0 !== ee.indexOf("data:")) && pe.CorsBehavior)
+          if ("string" === typeof pe.CorsBehavior || pe.CorsBehavior instanceof String) Qe.crossOrigin = pe.CorsBehavior;
           else {
-            const RP = HP.CorsBehavior(PP);
-            RP && (JP.crossOrigin = RP)
+            const je = pe.CorsBehavior(ee);
+            je && (Qe.crossOrigin = je)
           }
       },
-      nP = {
+      ve = {
         getRequiredSize: null
       },
-      DP = function(PP, JP, RP, fP) {
-        let sP, GP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-          IP = arguments.length > 5 ? arguments[5] : void 0,
-          gP = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : wP.b.LastCreatedEngine;
-        if ("undefined" === typeof HTMLImageElement && !gP?._features.forceBitmapOverHTMLImageElement) return RP("LoadImage is only supported in web or BabylonNative environments."), null;
-        if (gP?._features.forceBitmapOverHTMLImageElement && "string" !== typeof PP && "undefined" !== typeof Blob) {
-          let AP;
-          if (PP instanceof Blob) AP = PP;
+      Se = function(ee, Qe, je, Me) {
+        let ae, ne = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+          oe = arguments.length > 5 ? arguments[5] : void 0,
+          Ke = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : re.b.LastCreatedEngine;
+        if ("undefined" === typeof HTMLImageElement && !Ke?._features.forceBitmapOverHTMLImageElement) return je("LoadImage is only supported in web or BabylonNative environments."), null;
+        if (Ke?._features.forceBitmapOverHTMLImageElement && "string" !== typeof ee && "undefined" !== typeof Blob) {
+          let le;
+          if (ee instanceof Blob) le = ee;
           else {
-            const JP = PP instanceof ArrayBuffer ? PP : (0, yP.p)(PP);
-            AP = new Blob([JP], {
-              type: GP
+            const Qe = ee instanceof ArrayBuffer ? ee : (0, we.m)(ee);
+            le = new Blob([Qe], {
+              type: ne
             })
           }
-          return gP.createImageBitmap(AP, {
+          return Ke.createImageBitmap(le, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            ...IP
-          }).then(JP).catch((JP => {
-            RP && RP("Error while trying to load image: " + PP, JP)
+            ...oe
+          }).then(Qe).catch((Qe => {
+            je && je("Error while trying to load image: " + ee, Qe)
           })), null
         }
-        let jP = !1;
-        if (PP instanceof ArrayBuffer || ArrayBuffer.isView(PP))
+        let ie = !1;
+        if (ee instanceof ArrayBuffer || ArrayBuffer.isView(ee))
           if ("undefined" !== typeof Blob && "undefined" !== typeof URL) {
-            let JP;
-            JP = PP instanceof ArrayBuffer ? PP : (0, yP.p)(PP), sP = URL.createObjectURL(new Blob([JP], {
-              type: GP
-            })), jP = !0
-          } else sP = `data:${GP};base64,` + (0, lP.i)(PP);
-        else PP instanceof Blob ? (sP = URL.createObjectURL(PP), jP = !0) : (sP = HP.CleanUrl(PP), sP = HP.PreprocessUrl(sP));
-        const vP = JP => {
-          if (RP) {
-            const AP = sP || PP.toString();
-            RP(`Error while trying to load image: ${0===AP.indexOf("http")||AP.length<=128?AP:AP.slice(0,128)+"..."}`, JP)
+            let Qe;
+            Qe = ee instanceof ArrayBuffer ? ee : (0, we.m)(ee), ae = URL.createObjectURL(new Blob([Qe], {
+              type: ne
+            })), ie = !0
+          } else ae = `data:${ne};base64,` + (0, Ye.h)(ee);
+        else ee instanceof Blob ? (ae = URL.createObjectURL(ee), ie = !0) : (ae = pe.CleanUrl(ee), ae = pe.PreprocessUrl(ae));
+        const Ae = Qe => {
+          if (je) {
+            const le = ae || ee.toString();
+            je(`Error while trying to load image: ${0===le.indexOf("http")||le.length<=128?le:le.slice(0,128)+"..."}`, Qe)
           }
         };
-        if (gP?._features.forceBitmapOverHTMLImageElement) return hP(sP, (AP => {
-          gP.createImageBitmap(new Blob([AP], {
-            type: GP
+        if (Ke?._features.forceBitmapOverHTMLImageElement) return Ge(ae, (le => {
+          Ke.createImageBitmap(new Blob([le], {
+            type: ne
           }), {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            ...IP
-          }).then((PP => {
-            JP(PP), jP && URL.revokeObjectURL(sP)
-          })).catch((JP => {
-            RP && RP("Error while trying to load image: " + PP, JP)
+            ...oe
+          }).then((ee => {
+            Qe(ee), ie && URL.revokeObjectURL(ae)
+          })).catch((Qe => {
+            je && je("Error while trying to load image: " + ee, Qe)
           }))
-        }), void 0, fP || void 0, !0, ((PP, JP) => {
-          vP(JP)
+        }), void 0, Me || void 0, !0, ((ee, Qe) => {
+          Ae(Qe)
         })), null;
-        const zP = new Image;
-        if (nP.getRequiredSize) {
-          const JP = nP.getRequiredSize(PP);
-          JP.width && (zP.width = JP.width), JP.height && (zP.height = JP.height)
+        const fe = new Image;
+        if (ve.getRequiredSize) {
+          const Qe = ve.getRequiredSize(ee);
+          Qe.width && (fe.width = Qe.width), Qe.height && (fe.height = Qe.height)
         }
-        ZP(sP, zP);
-        const pP = [],
-          xP = () => {
-            for (const PP of pP) PP.target.removeEventListener(PP.name, PP.handler);
-            pP.length = 0
+        ce(ae, fe);
+        const Ne = [],
+          Pe = () => {
+            for (const ee of Ne) ee.target.removeEventListener(ee.name, ee.handler);
+            Ne.length = 0
           };
-        pP.push({
-          target: zP,
+        Ne.push({
+          target: fe,
           name: "load",
           handler: () => {
-            xP(), JP(zP), jP && zP.src && URL.revokeObjectURL(zP.src)
+            Pe(), Qe(fe), ie && fe.src && URL.revokeObjectURL(fe.src)
           }
-        }), pP.push({
-          target: zP,
+        }), Ne.push({
+          target: fe,
           name: "error",
-          handler: PP => {
-            xP(), vP(PP), jP && zP.src && URL.revokeObjectURL(zP.src)
+          handler: ee => {
+            Pe(), Ae(ee), ie && fe.src && URL.revokeObjectURL(fe.src)
           }
-        }), pP.push({
+        }), Ne.push({
           target: document,
           name: "securitypolicyviolation",
-          handler: PP => {
-            if (PP.blockedURI !== zP.src || "xg" === PP.disposition) return;
-            xP();
-            const JP = new Error(`CSP violation of policy ${PP.effectiveDirective} ${PP.blockedURI}. Current policy is ${PP.originalPolicy}`);
-            wP.b.UseFallbackTexture = !1, vP(JP), jP && zP.src && URL.revokeObjectURL(zP.src), zP.src = ""
+          handler: ee => {
+            if (ee.blockedURI !== fe.src || "cK" === ee.disposition) return;
+            Pe();
+            const Qe = new Error(`CSP violation of policy ${ee.effectiveDirective} ${ee.blockedURI}. Current policy is ${ee.originalPolicy}`);
+            re.b.UseFallbackTexture = !1, Ae(Qe), ie && fe.src && URL.revokeObjectURL(fe.src), fe.src = ""
           }
         }), (() => {
-          for (const PP of pP) PP.target.addEventListener(PP.name, PP.handler)
+          for (const ee of Ne) ee.target.addEventListener(ee.name, ee.handler)
         })();
-        const LP = "blob:" === sP.substring(0, 5),
-          DP = "data:" === sP.substring(0, 5),
-          TP = () => {
-            LP || DP || !AP.e.IsCustomRequestAvailable ? zP.src = sP : hP(sP, ((PP, JP, RP) => {
-              const AP = new Blob([PP], {
-                  type: !GP && RP ? RP : GP
+        const me = "blob:" === ae.substring(0, 5),
+          Se = "data:" === ae.substring(0, 5),
+          he = () => {
+            me || Se || !le.b.IsCustomRequestAvailable ? fe.src = ae : Ge(ae, ((ee, Qe, je) => {
+              const le = new Blob([ee], {
+                  type: !ne && je ? je : ne
                 }),
-                fP = URL.createObjectURL(AP);
-              jP = !0, zP.src = fP
-            }), void 0, fP || void 0, !0, ((PP, JP) => {
-              vP(JP)
+                Me = URL.createObjectURL(le);
+              ie = !0, fe.src = Me
+            }), void 0, Me || void 0, !0, ((ee, Qe) => {
+              Ae(Qe)
             }))
           },
-          aP = () => {
-            fP && fP.loadImage(sP, zP)
+          Fe = () => {
+            Me && Me.loadImage(ae, fe)
           };
-        if (!LP && !DP && fP && fP.enableTexturesOffline) fP.open(aP, TP);
+        if (!me && !Se && Me && Me.enableTexturesOffline) Me.open(Fe, he);
         else {
-          if (-1 !== sP.indexOf("file:")) {
-            const PP = decodeURIComponent(sP.substring(5).toLowerCase());
-            if (SP.FilesToLoad[PP] && "undefined" !== typeof URL) {
+          if (-1 !== ae.indexOf("file:")) {
+            const ee = decodeURIComponent(ae.substring(5).toLowerCase());
+            if (Re.FilesToLoad[ee] && "undefined" !== typeof URL) {
               try {
-                let JP;
+                let Qe;
                 try {
-                  JP = URL.createObjectURL(SP.FilesToLoad[PP])
-                } catch (YP) {
-                  JP = URL.createObjectURL(SP.FilesToLoad[PP])
+                  Qe = URL.createObjectURL(Re.FilesToLoad[ee])
+                } catch (ge) {
+                  Qe = URL.createObjectURL(Re.FilesToLoad[ee])
                 }
-                zP.src = JP, jP = !0
-              } catch (iP) {
-                zP.src = ""
+                fe.src = Qe, ie = !0
+              } catch (te) {
+                fe.src = ""
               }
-              return zP
+              return fe
             }
           }
-          TP()
+          he()
         }
-        return zP
+        return fe
       },
-      TP = (PP, JP, RP, AP, fP) => {
-        const SP = new FileReader,
-          GP = {
-            onCompleteObservable: new sP.b,
-            abort: () => SP.abort()
+      he = (ee, Qe, je, le, Me) => {
+        const Re = new FileReader,
+          ne = {
+            onCompleteObservable: new ae.e,
+            abort: () => Re.abort()
           };
-        return SP.onloadend = () => GP.onCompleteObservable.notifyObservers(GP), fP && (SP.onerror = () => {
-          fP(new LP(`Unable to read ${PP.name}`, PP))
-        }), SP.onload = PP => {
-          JP(PP.target.result)
-        }, RP && (SP.onprogress = RP), AP ? SP.readAsArrayBuffer(PP) : SP.readAsText(PP), GP
+        return Re.onloadend = () => ne.onCompleteObservable.notifyObservers(ne), Me && (Re.onerror = () => {
+          Me(new me(`Unable to read ${ee.name}`, ee))
+        }), Re.onload = ee => {
+          Qe(ee.target.result)
+        }, je && (Re.onprogress = je), le ? Re.readAsArrayBuffer(ee) : Re.readAsText(ee), ne
       },
-      hP = (PP, JP, RP, AP, fP, lP, wP) => {
-        if (PP.name) return TP(PP, JP, RP, fP, lP ? PP => {
-          lP(void 0, PP)
+      Ge = (ee, Qe, je, le, Me, Ye, re) => {
+        if (ee.name) return he(ee, Qe, je, Me, Ye ? ee => {
+          Ye(void 0, ee)
         } : void 0);
-        const IP = PP;
-        if (-1 !== IP.indexOf("file:")) {
-          let PP = decodeURIComponent(IP.substring(5).toLowerCase());
-          0 === PP.indexOf("./") && (PP = PP.substring(2));
-          const AP = SP.FilesToLoad[PP];
-          if (AP) return TP(AP, JP, RP, fP, lP ? PP => lP(void 0, new pP(PP.message, PP.file)) : void 0)
+        const oe = ee;
+        if (-1 !== oe.indexOf("file:")) {
+          let ee = decodeURIComponent(oe.substring(5).toLowerCase());
+          0 === ee.indexOf("./") && (ee = ee.substring(2));
+          const le = Re.FilesToLoad[ee];
+          if (le) return he(le, Qe, je, Me, Ye ? ee => Ye(void 0, new Ne(ee.message, ee.file)) : void 0)
         }
         const {
-          match: gP,
-          type: yP
-        } = mP(IP);
-        if (gP) {
-          const PP = {
-            onCompleteObservable: new sP.b,
+          match: Ke,
+          type: we
+        } = ze(oe);
+        if (Ke) {
+          const ee = {
+            onCompleteObservable: new ae.e,
             abort: () => () => {}
           };
           try {
-            const PP = fP ? OP(IP) : rP(IP);
-            JP(PP, void 0, yP)
-          } catch (GP) {
-            lP ? lP(void 0, GP) : jP.e.Error(GP.message || "Failed to parse the Data URL")
+            const ee = Me ? Le(oe) : Te(oe);
+            Qe(ee, void 0, we)
+          } catch (ne) {
+            Ye ? Ye(void 0, ne) : ie.d.Error(ne.message || "Failed to parse the Data URL")
           }
-          return vP.b.SetImmediate((() => {
-            PP.onCompleteObservable.notifyObservers(PP)
-          })), PP
+          return Ae.e.SetImmediate((() => {
+            ee.onCompleteObservable.notifyObservers(ee)
+          })), ee
         }
-        return aP(IP, ((PP, RP) => {
-          JP(PP, RP?.responseURL, RP?.getResponseHeader("content-type"))
-        }), RP, AP, fP, lP ? PP => {
-          lP(PP.request, new pP(PP.message, PP.request))
-        } : void 0, wP)
+        return Fe(oe, ((ee, je) => {
+          Qe(ee, je?.responseURL, je?.getResponseHeader("content-type"))
+        }), je, le, Me, Ye ? ee => {
+          Ye(ee.request, new Ne(ee.message, ee.request))
+        } : void 0, re)
       },
-      aP = (PP, JP, RP, SP, GP, lP, IP) => {
-        null !== SP && (SP ?? (SP = wP.b.LastCreatedScene?.offlineProvider)), PP = HP.CleanUrl(PP), PP = HP.PreprocessUrl(PP);
-        const gP = HP.BaseUrl + PP;
-        let vP = !1;
-        const yP = {
-            onCompleteObservable: new sP.b,
-            abort: () => vP = !0
+      Fe = (ee, Qe, je, Re, ne, Ye, oe) => {
+        null !== Re && (Re ?? (Re = re.b.LastCreatedScene?.offlineProvider)), ee = pe.CleanUrl(ee), ee = pe.PreprocessUrl(ee);
+        const Ke = pe.BaseUrl + ee;
+        let Ae = !1;
+        const we = {
+            onCompleteObservable: new ae.e,
+            abort: () => Ae = !0
           },
-          zP = () => {
-            let PP, sP = new AP.e,
-              SP = null;
-            const wP = () => {
-              sP && (RP && sP.removeEventListener("progress", RP), PP && sP.removeEventListener("readystatechange", PP), sP.removeEventListener("loadend", zP))
+          fe = () => {
+            let ee, ae = new le.b,
+              Re = null;
+            const re = () => {
+              ae && (je && ae.removeEventListener("progress", je), ee && ae.removeEventListener("readystatechange", ee), ae.removeEventListener("loadend", fe))
             };
-            let zP = () => {
-              wP(), yP.onCompleteObservable.notifyObservers(yP), yP.onCompleteObservable.clear(), RP = void 0, PP = null, zP = null, lP = void 0, IP = void 0, JP = void 0
+            let fe = () => {
+              re(), we.onCompleteObservable.notifyObservers(we), we.onCompleteObservable.clear(), je = void 0, ee = null, fe = null, Ye = void 0, oe = void 0, Qe = void 0
             };
-            yP.abort = () => {
-              vP = !0, zP && zP(), sP && sP.readyState !== (XMLHttpRequest.DONE || 4) && sP.abort(), null !== SP && (clearTimeout(SP), SP = null), sP = null
+            we.abort = () => {
+              Ae = !0, fe && fe(), ae && ae.readyState !== (XMLHttpRequest.DONE || 4) && ae.abort(), null !== Re && (clearTimeout(Re), Re = null), ae = null
             };
-            const pP = PP => {
-                const JP = PP.message || "Unknown error";
-                lP && sP ? lP(new xP(JP, sP)) : jP.e.Error(JP)
+            const Ne = ee => {
+                const Qe = ee.message || "Unknown error";
+                Ye && ae ? Ye(new Pe(Qe, ae)) : ie.d.Error(Qe)
               },
-              LP = jP => {
-                if (sP) {
-                  if (sP.open("GET", gP), IP) try {
-                    IP(sP)
-                  } catch (yP) {
-                    return void pP(yP)
+              me = ie => {
+                if (ae) {
+                  if (ae.open("GET", Ke), oe) try {
+                    oe(ae)
+                  } catch (we) {
+                    return void Ne(we)
                   }
-                  GP && (sP.responseType = "arraybuffer"), RP && sP.addEventListener("progress", RP), zP && sP.addEventListener("loadend", zP), PP = () => {
-                    if (!vP && sP && sP.readyState === (XMLHttpRequest.DONE || 4)) {
-                      if (PP && sP.removeEventListener("readystatechange", PP), sP.status >= 200 && sP.status < 300 || 0 === sP.status && (!(0, fP.i)() || iP())) {
-                        const PP = GP ? sP.response : sP.responseText;
-                        if (null !== PP) {
+                  ne && (ae.responseType = "arraybuffer"), je && ae.addEventListener("progress", je), fe && ae.addEventListener("loadend", fe), ee = () => {
+                    if (!Ae && ae && ae.readyState === (XMLHttpRequest.DONE || 4)) {
+                      if (ee && ae.removeEventListener("readystatechange", ee), ae.status >= 200 && ae.status < 300 || 0 === ae.status && (!(0, Me.j)() || te())) {
+                        const ee = ne ? ae.response : ae.responseText;
+                        if (null !== ee) {
                           try {
-                            JP && JP(PP, sP)
-                          } catch (yP) {
-                            pP(yP)
+                            Qe && Qe(ee, ae)
+                          } catch (we) {
+                            Ne(we)
                           }
                           return
                         }
                       }
-                      const RP = HP.DefaultRetryStrategy;
-                      if (RP) {
-                        const PP = RP(gP, sP, jP);
-                        if (-1 !== PP) return wP(), sP = new AP.e, void(SP = setTimeout((() => LP(jP + 1)), PP))
+                      const je = pe.DefaultRetryStrategy;
+                      if (je) {
+                        const ee = je(Ke, ae, ie);
+                        if (-1 !== ee) return re(), ae = new le.b, void(Re = setTimeout((() => me(ie + 1)), ee))
                       }
-                      const IP = new xP("Error status: " + sP.status + " " + sP.statusText + " - Unable to load " + gP, sP);
-                      lP && lP(IP)
+                      const oe = new Pe("Error status: " + ae.status + " " + ae.statusText + " - Unable to load " + Ke, ae);
+                      Ye && Ye(oe)
                     }
-                  }, sP.addEventListener("readystatechange", PP), sP.send()
+                  }, ae.addEventListener("readystatechange", ee), ae.send()
                 }
               };
-            LP(0)
+            me(0)
           };
-        if (SP && SP.enableSceneOffline && !PP.startsWith("blob:")) {
-          const AP = PP => {
-              PP && PP.status > 400 ? lP && lP(PP) : zP()
+        if (Re && Re.enableSceneOffline && !ee.startsWith("blob:")) {
+          const le = ee => {
+              ee && ee.status > 400 ? Ye && Ye(ee) : fe()
             },
-            fP = () => {
-              SP && SP.loadFile(HP.BaseUrl + PP, (PP => {
-                !vP && JP && JP(PP), yP.onCompleteObservable.notifyObservers(yP)
-              }), RP ? PP => {
-                !vP && RP && RP(PP)
-              } : void 0, AP, GP)
+            Me = () => {
+              Re && Re.loadFile(pe.BaseUrl + ee, (ee => {
+                !Ae && Qe && Qe(ee), we.onCompleteObservable.notifyObservers(we)
+              }), je ? ee => {
+                !Ae && je && je(ee)
+              } : void 0, le, ne)
             };
-          SP.open(fP, AP)
-        } else zP();
-        return yP
+          Re.open(Me, le)
+        } else fe();
+        return we
       },
-      YP = PP => {
+      ge = ee => {
         const {
-          match: JP,
-          type: RP
-        } = mP(PP);
-        if (JP) return RP || void 0;
-        const AP = PP.lastIndexOf(".");
-        switch (PP.substring(AP + 1).toLowerCase()) {
+          match: Qe,
+          type: je
+        } = ze(ee);
+        if (Qe) return je || void 0;
+        const le = ee.lastIndexOf(".");
+        switch (ee.substring(le + 1).toLowerCase()) {
           case "glb":
             return "model/gltf-binary";
           case "bin":
             return "application/octet-stream";
-          case "JC":
+          case "Rk":
             return "model/gltf+json";
           case "jpg":
           case "jpeg":
@@ -1168,275 +1168,275 @@ export const modules = {
             return
         }
       },
-      iP = () => "undefined" !== typeof location && "file:" === location.protocol,
-      WP = PP => zP.test(PP),
-      mP = PP => {
-        const JP = zP.exec(PP);
-        if (null === JP || 0 === JP.length) return {
+      te = () => "undefined" !== typeof location && "file:" === location.protocol,
+      Be = ee => fe.test(ee),
+      ze = ee => {
+        const Qe = fe.exec(ee);
+        if (null === Qe || 0 === Qe.length) return {
           match: !1,
           type: ""
         };
         return {
           match: !0,
-          type: JP[0].replace("data:", "").replace(";base64,", "")
+          type: Qe[0].replace("data:", "").replace(";base64,", "")
         }
       };
 
-    function OP(PP) {
-      return (0, lP.b)(PP.split(",")[1])
+    function Le(ee) {
+      return (0, Ye.b)(ee.split(",")[1])
     }
-    const rP = PP => (0, lP.f)(PP.split(",")[1]);
-    let XP;
-    const oP = (PP, JP, RP, AP, fP, sP, SP, GP, lP, wP) => {
-      XP = {
-        DecodeBase64UrlToBinary: PP,
-        DecodeBase64UrlToString: JP,
-        DefaultRetryStrategy: RP.DefaultRetryStrategy,
-        BaseUrl: RP.BaseUrl,
-        CorsBehavior: RP.CorsBehavior,
-        PreprocessUrl: RP.PreprocessUrl,
-        IsBase64DataUrl: AP,
-        IsFileURL: fP,
-        LoadFile: sP,
-        LoadImage: SP,
-        ReadFile: GP,
-        RequestFile: lP,
-        SetCorsBehavior: wP
-      }, Object.defineProperty(XP, "DefaultRetryStrategy", {
+    const Te = ee => (0, Ye.d)(ee.split(",")[1]);
+    let Ue;
+    const qe = (ee, Qe, je, le, Me, ae, Re, ne, Ye, re) => {
+      Ue = {
+        DecodeBase64UrlToBinary: ee,
+        DecodeBase64UrlToString: Qe,
+        DefaultRetryStrategy: je.DefaultRetryStrategy,
+        BaseUrl: je.BaseUrl,
+        CorsBehavior: je.CorsBehavior,
+        PreprocessUrl: je.PreprocessUrl,
+        IsBase64DataUrl: le,
+        IsFileURL: Me,
+        LoadFile: ae,
+        LoadImage: Re,
+        ReadFile: ne,
+        RequestFile: Ye,
+        SetCorsBehavior: re
+      }, Object.defineProperty(Ue, "DefaultRetryStrategy", {
         get: function() {
-          return RP.DefaultRetryStrategy
+          return je.DefaultRetryStrategy
         },
-        set: function(PP) {
-          RP.DefaultRetryStrategy = PP
+        set: function(ee) {
+          je.DefaultRetryStrategy = ee
         }
-      }), Object.defineProperty(XP, "BaseUrl", {
+      }), Object.defineProperty(Ue, "BaseUrl", {
         get: function() {
-          return RP.BaseUrl
+          return je.BaseUrl
         },
-        set: function(PP) {
-          RP.BaseUrl = PP
+        set: function(ee) {
+          je.BaseUrl = ee
         }
-      }), Object.defineProperty(XP, "PreprocessUrl", {
+      }), Object.defineProperty(Ue, "PreprocessUrl", {
         get: function() {
-          return RP.PreprocessUrl
+          return je.PreprocessUrl
         },
-        set: function(PP) {
-          RP.PreprocessUrl = PP
+        set: function(ee) {
+          je.PreprocessUrl = ee
         }
-      }), Object.defineProperty(XP, "CorsBehavior", {
+      }), Object.defineProperty(Ue, "CorsBehavior", {
         get: function() {
-          return RP.CorsBehavior
+          return je.CorsBehavior
         },
-        set: function(PP) {
-          RP.CorsBehavior = PP
+        set: function(ee) {
+          je.CorsBehavior = ee
         }
       })
     };
-    let NP = !1;
+    let Je = !1;
 
-    function cP() {
-      NP || (NP = !0, oP(OP, rP, HP, WP, iP, hP, DP, TP, aP, ZP), IP.e.loadFile = hP, IP.e.loadImage = DP, gP.l.loadFile = hP)
+    function We() {
+      Je || (Je = !0, qe(Le, Te, pe, Be, te, Ge, Se, he, Fe, ce), oe.c.loadFile = Ge, oe.c.loadImage = Se, Ke.n.loadFile = Ge)
     }
   },
-  44618: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => GP,
-      f: () => sP,
-      i: () => SP
+  44495: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ne,
+      g: () => ae,
+      k: () => Re
     });
-    let AP = null;
+    let le = null;
 
-    function fP() {
-      if (AP) return AP;
-      const PP = new ArrayBuffer(4),
-        JP = new Float32Array(PP),
-        RP = new Uint32Array(PP),
-        fP = new Uint32Array(512),
-        sP = new Uint32Array(512);
-      for (let AP = 0; AP < 256; ++AP) {
-        const PP = AP - 127;
-        PP < -24 ? (fP[AP] = 0, fP[256 | AP] = 32768, sP[AP] = 24, sP[256 | AP] = 24) : PP < -14 ? (fP[AP] = 1024 >> -PP - 14, fP[256 | AP] = 1024 >> -PP - 14 | 32768, sP[AP] = -PP - 1, sP[256 | AP] = -PP - 1) : PP <= 15 ? (fP[AP] = PP + 15 << 10, fP[256 | AP] = PP + 15 << 10 | 32768, sP[AP] = 13, sP[256 | AP] = 13) : PP < 128 ? (fP[AP] = 31744, fP[256 | AP] = 64512, sP[AP] = 24, sP[256 | AP] = 24) : (fP[AP] = 31744, fP[256 | AP] = 64512, sP[AP] = 13, sP[256 | AP] = 13)
+    function Me() {
+      if (le) return le;
+      const ee = new ArrayBuffer(4),
+        Qe = new Float32Array(ee),
+        je = new Uint32Array(ee),
+        Me = new Uint32Array(512),
+        ae = new Uint32Array(512);
+      for (let le = 0; le < 256; ++le) {
+        const ee = le - 127;
+        ee < -24 ? (Me[le] = 0, Me[256 | le] = 32768, ae[le] = 24, ae[256 | le] = 24) : ee < -14 ? (Me[le] = 1024 >> -ee - 14, Me[256 | le] = 1024 >> -ee - 14 | 32768, ae[le] = -ee - 1, ae[256 | le] = -ee - 1) : ee <= 15 ? (Me[le] = ee + 15 << 10, Me[256 | le] = ee + 15 << 10 | 32768, ae[le] = 13, ae[256 | le] = 13) : ee < 128 ? (Me[le] = 31744, Me[256 | le] = 64512, ae[le] = 24, ae[256 | le] = 24) : (Me[le] = 31744, Me[256 | le] = 64512, ae[le] = 13, ae[256 | le] = 13)
       }
-      const SP = new Uint32Array(2048),
-        GP = new Uint32Array(64),
-        lP = new Uint32Array(64);
-      for (let AP = 1; AP < 1024; ++AP) {
-        let PP = AP << 13,
-          JP = 0;
-        for (; 0 === (8388608 & PP);) PP <<= 1, JP -= 8388608;
-        PP &= -8388609, JP += 947912704, SP[AP] = PP | JP
+      const Re = new Uint32Array(2048),
+        ne = new Uint32Array(64),
+        Ye = new Uint32Array(64);
+      for (let le = 1; le < 1024; ++le) {
+        let ee = le << 13,
+          Qe = 0;
+        for (; 0 === (8388608 & ee);) ee <<= 1, Qe -= 8388608;
+        ee &= -8388609, Qe += 947912704, Re[le] = ee | Qe
       }
-      for (let AP = 1024; AP < 2048; ++AP) SP[AP] = 939524096 + (AP - 1024 << 13);
-      for (let AP = 1; AP < 31; ++AP) GP[AP] = AP << 23;
-      GP[31] = 1199570944, GP[32] = 2147483648;
-      for (let AP = 33; AP < 63; ++AP) GP[AP] = 2147483648 + (AP - 32 << 23);
-      GP[63] = 3347054592;
-      for (let AP = 1; AP < 64; ++AP) 32 !== AP && (lP[AP] = 1024);
-      return AP = {
-        floatView: JP,
-        uint32View: RP,
-        baseTable: fP,
-        shiftTable: sP,
-        mantissaTable: SP,
-        exponentTable: GP,
-        offsetTable: lP
-      }, AP
+      for (let le = 1024; le < 2048; ++le) Re[le] = 939524096 + (le - 1024 << 13);
+      for (let le = 1; le < 31; ++le) ne[le] = le << 23;
+      ne[31] = 1199570944, ne[32] = 2147483648;
+      for (let le = 33; le < 63; ++le) ne[le] = 2147483648 + (le - 32 << 23);
+      ne[63] = 3347054592;
+      for (let le = 1; le < 64; ++le) 32 !== le && (Ye[le] = 1024);
+      return le = {
+        floatView: Qe,
+        uint32View: je,
+        baseTable: Me,
+        shiftTable: ae,
+        mantissaTable: Re,
+        exponentTable: ne,
+        offsetTable: Ye
+      }, le
     }
-    const sP = 65504;
+    const ae = 65504;
 
-    function SP(PP) {
-      const JP = fP();
-      JP.floatView[0] = PP;
-      const RP = JP.uint32View[0],
-        AP = RP >> 23 & 511;
-      return JP.baseTable[AP] + ((8388607 & RP) >> JP.shiftTable[AP])
+    function Re(ee) {
+      const Qe = Me();
+      Qe.floatView[0] = ee;
+      const je = Qe.uint32View[0],
+        le = je >> 23 & 511;
+      return Qe.baseTable[le] + ((8388607 & je) >> Qe.shiftTable[le])
     }
 
-    function GP(PP) {
-      const JP = fP();
-      return JP.uint32View[0] = JP.mantissaTable[JP.offsetTable[PP >> 10] + (1023 & PP)] + JP.exponentTable[PP >> 10], JP.floatView[0]
+    function ne(ee) {
+      const Qe = Me();
+      return Qe.uint32View[0] = Qe.mantissaTable[Qe.offsetTable[ee >> 10] + (1023 & ee)] + Qe.exponentTable[ee >> 10], Qe.floatView[0]
     }
   },
-  44611: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => sP,
-      f: () => fP,
-      i: () => AP
+  44479: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ae,
+      d: () => Me,
+      h: () => le
     });
-    const AP = PP => {
-        const JP = ArrayBuffer.isView(PP) ? new Uint8Array(PP.buffer, PP.byteOffset, PP.byteLength) : new Uint8Array(PP);
-        return "function" === typeof JP.toBase64 ? JP.toBase64() : function(PP) {
-          const JP = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
-          let RP, AP, fP, sP, SP, GP, lP, wP = "",
-            IP = 0;
-          for (; IP < PP.length;) RP = PP[IP++], AP = IP < PP.length ? PP[IP++] : Number.NaN, fP = IP < PP.length ? PP[IP++] : Number.NaN, sP = RP >> 2, SP = (3 & RP) << 4 | AP >> 4, GP = (15 & AP) << 2 | fP >> 6, lP = 63 & fP, isNaN(AP) ? GP = lP = 64 : isNaN(fP) && (lP = 64), wP += JP.charAt(sP) + JP.charAt(SP) + JP.charAt(GP) + JP.charAt(lP);
-          return wP
-        }(JP)
+    const le = ee => {
+        const Qe = ArrayBuffer.isView(ee) ? new Uint8Array(ee.buffer, ee.byteOffset, ee.byteLength) : new Uint8Array(ee);
+        return "function" === typeof Qe.toBase64 ? Qe.toBase64() : function(ee) {
+          const Qe = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
+          let je, le, Me, ae, Re, ne, Ye, re = "",
+            oe = 0;
+          for (; oe < ee.length;) je = ee[oe++], le = oe < ee.length ? ee[oe++] : Number.NaN, Me = oe < ee.length ? ee[oe++] : Number.NaN, ae = je >> 2, Re = (3 & je) << 4 | le >> 4, ne = (15 & le) << 2 | Me >> 6, Ye = 63 & Me, isNaN(le) ? ne = Ye = 64 : isNaN(Me) && (Ye = 64), re += Qe.charAt(ae) + Qe.charAt(Re) + Qe.charAt(ne) + Qe.charAt(Ye);
+          return re
+        }(Qe)
       },
-      fP = PP => atob(PP),
-      sP = PP => "function" === typeof Uint8Array.fromBase64 ? Uint8Array.fromBase64(PP).buffer : function(PP) {
-        const JP = fP(PP),
-          RP = JP.length,
-          AP = new Uint8Array(new ArrayBuffer(RP));
-        for (let fP = 0; fP < RP; fP++) AP[fP] = JP.charCodeAt(fP);
-        return AP.buffer
-      }(PP)
+      Me = ee => atob(ee),
+      ae = ee => "function" === typeof Uint8Array.fromBase64 ? Uint8Array.fromBase64(ee).buffer : function(ee) {
+        const Qe = Me(ee),
+          je = Qe.length,
+          le = new Uint8Array(new ArrayBuffer(je));
+        for (let Me = 0; Me < je; Me++) le[Me] = Qe.charCodeAt(Me);
+        return le.buffer
+      }(ee)
   },
-  44446: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP,
-      d: () => SP
+  44319: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Me,
+      h: () => Re
     });
-    let AP = [];
-    class fP {
-      static SetImmediate(PP) {
-        0 === AP.length && setTimeout((() => {
-          const PP = AP;
-          AP = [];
-          for (const JP of PP) JP()
-        }), 1), AP.push(PP)
+    let le = [];
+    class Me {
+      static SetImmediate(ee) {
+        0 === le.length && setTimeout((() => {
+          const ee = le;
+          le = [];
+          for (const Qe of ee) Qe()
+        }), 1), le.push(ee)
       }
     }
 
-    function sP(PP, JP, RP) {
+    function ae(ee, Qe, je) {
       try {
-        if (PP()) return JP(), !0
-      } catch (AP) {
-        return RP?.(AP), !0
+        if (ee()) return Qe(), !0
+      } catch (le) {
+        return je?.(le), !0
       }
       return !1
     }
-    const SP = function(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 16,
-        fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3e4,
-        SP = arguments.length > 6 ? arguments[6] : void 0;
-      if ((!(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5]) && sP(PP, JP, RP)) return null;
-      const GP = setInterval((() => {
-        sP(PP, JP, RP) ? clearInterval(GP) : (fP -= AP, fP < 0 && (clearInterval(GP), RP?.(new Error("Operation timed out after maximum retries. " + (SP || "")), !0)))
-      }), AP);
-      return () => clearInterval(GP)
+    const Re = function(ee, Qe, je) {
+      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 16,
+        Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3e4,
+        Re = arguments.length > 6 ? arguments[6] : void 0;
+      if ((!(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5]) && ae(ee, Qe, je)) return null;
+      const ne = setInterval((() => {
+        ae(ee, Qe, je) ? clearInterval(ne) : (Me -= le, Me < 0 && (clearInterval(ne), je?.(new Error("Operation timed out after maximum retries. " + (Re || "")), !0)))
+      }), le);
+      return () => clearInterval(ne)
     }
   },
-  44597: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  44467: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => le
     });
-    class AP {
+    class le {
       constructor() {
         this._xhr = "undefined" !== typeof _native && _native.XMLHttpRequest ? new _native.XMLHttpRequest : new XMLHttpRequest, this._requestURL = ""
       }
       static get IsCustomRequestAvailable() {
-        return Object.keys(AP.CustomRequestHeaders).length > 0 || AP.CustomRequestModifiers.length > 0
+        return Object.keys(le.CustomRequestHeaders).length > 0 || le.CustomRequestModifiers.length > 0
       }
-      static _CleanUrl(PP) {
-        return PP = (PP = PP.replace("file:http:", "http:")).replace("file:https:", "https:")
+      static _CleanUrl(ee) {
+        return ee = (ee = ee.replace("file:http:", "http:")).replace("file:https:", "https:")
       }
-      static _ShouldSkipRequestModifications(PP) {
-        return AP.SkipRequestModificationForBabylonCDN && (PP.includes("preview.babylonjs.com") || PP.includes("cdn.babylonjs.com"))
+      static _ShouldSkipRequestModifications(ee) {
+        return le.SkipRequestModificationForBabylonCDN && (ee.includes("preview.babylonjs.com") || ee.includes("cdn.babylonjs.com"))
       }
-      static _CollectCustomizations(PP) {
-        const JP = {
+      static _CollectCustomizations(ee) {
+        const Qe = {
           ...arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}
         };
-        if (AP._ShouldSkipRequestModifications(PP)) return {
-          url: PP,
-          headers: JP
+        if (le._ShouldSkipRequestModifications(ee)) return {
+          url: ee,
+          headers: Qe
         };
-        for (const fP in AP.CustomRequestHeaders) {
-          const PP = AP.CustomRequestHeaders[fP];
-          PP && (JP[fP] = PP)
+        for (const Me in le.CustomRequestHeaders) {
+          const ee = le.CustomRequestHeaders[Me];
+          ee && (Qe[Me] = ee)
         }
-        const RP = {
-          setRequestHeader: (PP, RP) => {
-            JP[PP] = RP
+        const je = {
+          setRequestHeader: (ee, je) => {
+            Qe[ee] = je
           }
         };
-        for (const fP of AP.CustomRequestModifiers) {
-          if (AP._ShouldSkipRequestModifications(PP)) break;
-          const JP = fP(RP, PP);
-          "string" === typeof JP && (PP = JP)
+        for (const Me of le.CustomRequestModifiers) {
+          if (le._ShouldSkipRequestModifications(ee)) break;
+          const Qe = Me(je, ee);
+          "string" === typeof Qe && (ee = Qe)
         }
         return {
-          url: PP,
-          headers: JP
+          url: ee,
+          headers: Qe
         }
       }
-      static async FetchAsync(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const RP = JP.method ?? "GET";
+      static async FetchAsync(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const je = Qe.method ?? "GET";
         if ("undefined" !== typeof fetch) {
           const {
-            url: fP,
-            headers: sP
-          } = AP._CollectCustomizations(AP._CleanUrl(PP), JP.headers ?? {});
-          return await fetch(fP, {
-            method: RP,
-            headers: sP,
-            body: JP.body ?? void 0
+            url: Me,
+            headers: ae
+          } = le._CollectCustomizations(le._CleanUrl(ee), Qe.headers ?? {});
+          return await fetch(Me, {
+            method: je,
+            headers: ae,
+            body: Qe.body ?? void 0
           })
         }
-        return await new Promise(((fP, sP) => {
-          const SP = new AP;
-          SP.responseType = "arraybuffer", SP.addEventListener("readystatechange", (() => {
-            if (4 === SP.readyState)
-              if (SP.status >= 200 && SP.status < 300) {
-                const PP = "undefined" !== typeof Headers ? new Headers : void 0,
-                  JP = SP.getResponseHeader("Content-Type");
-                JP && PP && PP.set("Content-Type", JP), "undefined" !== typeof Response ? fP(new Response(SP.response, {
-                  status: SP.status,
-                  statusText: SP.statusText,
-                  headers: PP
-                })) : fP({
+        return await new Promise(((Me, ae) => {
+          const Re = new le;
+          Re.responseType = "arraybuffer", Re.addEventListener("readystatechange", (() => {
+            if (4 === Re.readyState)
+              if (Re.status >= 200 && Re.status < 300) {
+                const ee = "undefined" !== typeof Headers ? new Headers : void 0,
+                  Qe = Re.getResponseHeader("Content-Type");
+                Qe && ee && ee.set("Content-Type", Qe), "undefined" !== typeof Response ? Me(new Response(Re.response, {
+                  status: Re.status,
+                  statusText: Re.statusText,
+                  headers: ee
+                })) : Me({
                   ok: !0,
-                  status: SP.status,
-                  statusText: SP.statusText,
+                  status: Re.status,
+                  statusText: Re.statusText,
                   headers: {
-                    get: PP => SP.getResponseHeader(PP)
+                    get: ee => Re.getResponseHeader(ee)
                   },
-                  arrayBuffer: async () => await Promise.resolve(SP.response)
+                  arrayBuffer: async () => await Promise.resolve(Re.response)
                 })
-              } else sP(new Error(`HTTP ${SP.status} loading '${SP.requestURL}': ${SP.statusText}`))
-          })), SP.open(RP, PP, JP.headers), SP.send(JP.body ?? null)
+              } else ae(new Error(`HTTP ${Re.status} loading '${Re.requestURL}': ${Re.statusText}`))
+          })), Re.open(je, ee, Qe.headers), Re.send(Qe.body ?? null)
         }))
       }
       get requestURL() {
@@ -1445,8 +1445,8 @@ export const modules = {
       get onprogress() {
         return this._xhr.onprogress
       }
-      set onprogress(PP) {
-        this._xhr.onprogress = PP
+      set onprogress(ee) {
+        this._xhr.onprogress = ee
       }
       get readyState() {
         return this._xhr.readyState
@@ -1469,44 +1469,44 @@ export const modules = {
       get responseType() {
         return this._xhr.responseType
       }
-      set responseType(PP) {
-        this._xhr.responseType = PP
+      set responseType(ee) {
+        this._xhr.responseType = ee
       }
       get timeout() {
         return this._xhr.timeout
       }
-      set timeout(PP) {
-        this._xhr.timeout = PP
+      set timeout(ee) {
+        this._xhr.timeout = ee
       }
-      addEventListener(PP, JP, RP) {
-        this._xhr.addEventListener(PP, JP, RP)
+      addEventListener(ee, Qe, je) {
+        this._xhr.addEventListener(ee, Qe, je)
       }
-      removeEventListener(PP, JP, RP) {
-        this._xhr.removeEventListener(PP, JP, RP)
+      removeEventListener(ee, Qe, je) {
+        this._xhr.removeEventListener(ee, Qe, je)
       }
       abort() {
         this._xhr.abort()
       }
-      send(PP) {
-        this._xhr.send(PP)
+      send(ee) {
+        this._xhr.send(ee)
       }
-      open(PP, JP, RP) {
+      open(ee, Qe, je) {
         const {
-          url: fP,
-          headers: sP
-        } = AP._CollectCustomizations(JP, RP);
-        this._requestURL = AP._CleanUrl(fP), this._xhr.open(PP, this._requestURL, !0);
-        for (const AP in sP) this._xhr.setRequestHeader(AP, sP[AP])
+          url: Me,
+          headers: ae
+        } = le._CollectCustomizations(Qe, je);
+        this._requestURL = le._CleanUrl(Me), this._xhr.open(ee, this._requestURL, !0);
+        for (const le in ae) this._xhr.setRequestHeader(le, ae[le])
       }
-      setRequestHeader(PP, JP) {
-        this._xhr.setRequestHeader(PP, JP)
+      setRequestHeader(ee, Qe) {
+        this._xhr.setRequestHeader(ee, Qe)
       }
-      getResponseHeader(PP) {
-        return this._xhr.getResponseHeader(PP)
+      getResponseHeader(ee) {
+        return this._xhr.getResponseHeader(ee)
       }
     }
-    AP.CustomRequestHeaders = {}, AP.CustomRequestModifiers = new Array, AP.SkipRequestModificationForBabylonCDN = !0
+    le.CustomRequestHeaders = {}, le.CustomRequestModifiers = new Array, le.SkipRequestModificationForBabylonCDN = !0
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

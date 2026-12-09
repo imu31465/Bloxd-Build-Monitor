@@ -1,34 +1,34 @@
 export const id = 312;
 export const ids = [312];
 export const modules = {
-  45603: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => SP,
-      f: () => IP,
-      g: () => wP
+  45509: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Re,
+      f: () => oe,
+      j: () => re
     });
-    var AP, fP = RP(41003),
-      sP = RP(40968);
-    ! function(PP) {
-      PP[PP.CW = 0] = "CW", PP[PP.CCW = 1] = "CCW"
-    }(AP || (AP = {}));
-    class SP {
-      static Interpolate(PP, JP, RP, AP, fP) {
-        if (0 === PP) return 0;
-        const sP = 1 - 3 * AP + 3 * JP,
-          SP = 3 * AP - 6 * JP,
-          GP = 3 * JP;
-        let lP = PP;
-        for (let wP = 0; wP < 5; wP++) {
-          const JP = lP * lP;
-          lP -= (sP * (JP * lP) + SP * JP + GP * lP - PP) * (1 / (3 * sP * JP + 2 * SP * lP + GP)), lP = Math.min(1, Math.max(0, lP))
+    var le, Me = je(40951),
+      ae = je(40916);
+    ! function(ee) {
+      ee[ee.CW = 0] = "CW", ee[ee.CCW = 1] = "CCW"
+    }(le || (le = {}));
+    class Re {
+      static Interpolate(ee, Qe, je, le, Me) {
+        if (0 === ee) return 0;
+        const ae = 1 - 3 * le + 3 * Qe,
+          Re = 3 * le - 6 * Qe,
+          ne = 3 * Qe;
+        let Ye = ee;
+        for (let re = 0; re < 5; re++) {
+          const Qe = Ye * Ye;
+          Ye -= (ae * (Qe * Ye) + Re * Qe + ne * Ye - ee) * (1 / (3 * ae * Qe + 2 * Re * Ye + ne)), Ye = Math.min(1, Math.max(0, Ye))
         }
-        return 3 * Math.pow(1 - lP, 2) * lP * RP + 3 * (1 - lP) * Math.pow(lP, 2) * fP + Math.pow(lP, 3)
+        return 3 * Math.pow(1 - Ye, 2) * Ye * je + 3 * (1 - Ye) * Math.pow(Ye, 2) * Me + Math.pow(Ye, 3)
       }
     }
-    class GP {
-      constructor(PP) {
-        this._radians = PP, this._radians < 0 && (this._radians += 2 * Math.PI)
+    class ne {
+      constructor(ee) {
+        this._radians = ee, this._radians < 0 && (this._radians += 2 * Math.PI)
       }
       degrees() {
         return 180 * this._radians / Math.PI
@@ -36,242 +36,242 @@ export const modules = {
       radians() {
         return this._radians
       }
-      static BetweenTwoPoints(PP, JP) {
-        const RP = JP.subtract(PP),
-          AP = Math.atan2(RP.y, RP.x);
-        return new GP(AP)
+      static BetweenTwoPoints(ee, Qe) {
+        const je = Qe.subtract(ee),
+          le = Math.atan2(je.y, je.x);
+        return new ne(le)
       }
-      static BetweenTwoVectors(PP, JP) {
-        let RP = PP.lengthSquared() * JP.lengthSquared();
-        if (0 === RP) return new GP(Math.PI / 2);
-        RP = Math.sqrt(RP);
-        let AP = PP.dot(JP) / RP;
-        AP = (0, fP.Clamp)(AP, -1, 1);
-        const sP = Math.acos(AP);
-        return new GP(sP)
+      static BetweenTwoVectors(ee, Qe) {
+        let je = ee.lengthSquared() * Qe.lengthSquared();
+        if (0 === je) return new ne(Math.PI / 2);
+        je = Math.sqrt(je);
+        let le = ee.dot(Qe) / je;
+        le = (0, Me.Clamp)(le, -1, 1);
+        const ae = Math.acos(le);
+        return new ne(ae)
       }
-      static FromRadians(PP) {
-        return new GP(PP)
+      static FromRadians(ee) {
+        return new ne(ee)
       }
-      static FromDegrees(PP) {
-        return new GP(PP * Math.PI / 180)
-      }
-    }
-    class lP {
-      constructor(PP, JP, RP) {
-        this.startPoint = PP, this.midPoint = JP, this.endPoint = RP;
-        const AP = Math.pow(JP.x, 2) + Math.pow(JP.y, 2),
-          fP = (Math.pow(PP.x, 2) + Math.pow(PP.y, 2) - AP) / 2,
-          SP = (AP - Math.pow(RP.x, 2) - Math.pow(RP.y, 2)) / 2,
-          lP = (PP.x - JP.x) * (JP.y - RP.y) - (JP.x - RP.x) * (PP.y - JP.y);
-        this.centerPoint = new sP.o((fP * (JP.y - RP.y) - SP * (PP.y - JP.y)) / lP, ((PP.x - JP.x) * SP - (JP.x - RP.x) * fP) / lP), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = GP.BetweenTwoPoints(this.centerPoint, this.startPoint);
-        const wP = this.startAngle.degrees();
-        let IP = GP.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
-          gP = GP.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
-        IP - wP > 180 && (IP -= 360), IP - wP < -180 && (IP += 360), gP - IP > 180 && (gP -= 360), gP - IP < -180 && (gP += 360), this.orientation = IP - wP < 0 ? 0 : 1, this.angle = GP.FromDegrees(0 === this.orientation ? wP - gP : gP - wP)
+      static FromDegrees(ee) {
+        return new ne(ee * Math.PI / 180)
       }
     }
-    class wP {
-      constructor(PP, JP) {
-        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new sP.o(PP, JP))
+    class Ye {
+      constructor(ee, Qe, je) {
+        this.startPoint = ee, this.midPoint = Qe, this.endPoint = je;
+        const le = Math.pow(Qe.x, 2) + Math.pow(Qe.y, 2),
+          Me = (Math.pow(ee.x, 2) + Math.pow(ee.y, 2) - le) / 2,
+          Re = (le - Math.pow(je.x, 2) - Math.pow(je.y, 2)) / 2,
+          Ye = (ee.x - Qe.x) * (Qe.y - je.y) - (Qe.x - je.x) * (ee.y - Qe.y);
+        this.centerPoint = new ae.o((Me * (Qe.y - je.y) - Re * (ee.y - Qe.y)) / Ye, ((ee.x - Qe.x) * Re - (Qe.x - je.x) * Me) / Ye), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = ne.BetweenTwoPoints(this.centerPoint, this.startPoint);
+        const re = this.startAngle.degrees();
+        let oe = ne.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
+          Ke = ne.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
+        oe - re > 180 && (oe -= 360), oe - re < -180 && (oe += 360), Ke - oe > 180 && (Ke -= 360), Ke - oe < -180 && (Ke += 360), this.orientation = oe - re < 0 ? 0 : 1, this.angle = ne.FromDegrees(0 === this.orientation ? re - Ke : Ke - re)
       }
-      addLineTo(PP, JP) {
-        if (this.closed) return this;
-        const RP = new sP.o(PP, JP),
-          AP = this._points[this._points.length - 1];
-        return this._points.push(RP), this._length += RP.subtract(AP).length(), this
+    }
+    class re {
+      constructor(ee, Qe) {
+        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new ae.o(ee, Qe))
       }
-      addArcTo(PP, JP, RP, AP) {
-        let fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+      addLineTo(ee, Qe) {
         if (this.closed) return this;
-        const SP = this._points[this._points.length - 1],
-          GP = new sP.o(PP, JP),
-          wP = new sP.o(RP, AP),
-          IP = new lP(SP, GP, wP);
-        let gP = IP.angle.radians() / fP;
-        0 === IP.orientation && (gP *= -1);
-        let jP = IP.startAngle.radians() + gP;
-        for (let sP = 0; sP < fP; sP++) {
-          const PP = Math.cos(jP) * IP.radius + IP.centerPoint.x,
-            JP = Math.sin(jP) * IP.radius + IP.centerPoint.y;
-          this.addLineTo(PP, JP), jP += gP
+        const je = new ae.o(ee, Qe),
+          le = this._points[this._points.length - 1];
+        return this._points.push(je), this._length += je.subtract(le).length(), this
+      }
+      addArcTo(ee, Qe, je, le) {
+        let Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+        if (this.closed) return this;
+        const Re = this._points[this._points.length - 1],
+          ne = new ae.o(ee, Qe),
+          re = new ae.o(je, le),
+          oe = new Ye(Re, ne, re);
+        let Ke = oe.angle.radians() / Me;
+        0 === oe.orientation && (Ke *= -1);
+        let ie = oe.startAngle.radians() + Ke;
+        for (let ae = 0; ae < Me; ae++) {
+          const ee = Math.cos(ie) * oe.radius + oe.centerPoint.x,
+            Qe = Math.sin(ie) * oe.radius + oe.centerPoint.y;
+          this.addLineTo(ee, Qe), ie += Ke
         }
         return this
       }
-      addQuadraticCurveTo(PP, JP, RP, AP) {
-        let fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+      addQuadraticCurveTo(ee, Qe, je, le) {
+        let Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
         if (this.closed) return this;
-        const sP = (PP, JP, RP, AP) => (1 - PP) * (1 - PP) * JP + 2 * PP * (1 - PP) * RP + PP * PP * AP,
-          SP = this._points[this._points.length - 1];
-        for (let GP = 0; GP <= fP; GP++) {
-          const lP = GP / fP,
-            wP = sP(lP, SP.x, PP, RP),
-            IP = sP(lP, SP.y, JP, AP);
-          this.addLineTo(wP, IP)
+        const ae = (ee, Qe, je, le) => (1 - ee) * (1 - ee) * Qe + 2 * ee * (1 - ee) * je + ee * ee * le,
+          Re = this._points[this._points.length - 1];
+        for (let ne = 0; ne <= Me; ne++) {
+          const Ye = ne / Me,
+            re = ae(Ye, Re.x, ee, je),
+            oe = ae(Ye, Re.y, Qe, le);
+          this.addLineTo(re, oe)
         }
         return this
       }
-      addBezierCurveTo(PP, JP, RP, AP, fP, sP) {
-        let SP = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
+      addBezierCurveTo(ee, Qe, je, le, Me, ae) {
+        let Re = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
         if (this.closed) return this;
-        const GP = (PP, JP, RP, AP, fP) => (1 - PP) * (1 - PP) * (1 - PP) * JP + 3 * PP * (1 - PP) * (1 - PP) * RP + 3 * PP * PP * (1 - PP) * AP + PP * PP * PP * fP,
-          lP = this._points[this._points.length - 1];
-        for (let wP = 0; wP <= SP; wP++) {
-          const IP = wP / SP,
-            gP = GP(IP, lP.x, PP, RP, fP),
-            jP = GP(IP, lP.y, JP, AP, sP);
-          this.addLineTo(gP, jP)
+        const ne = (ee, Qe, je, le, Me) => (1 - ee) * (1 - ee) * (1 - ee) * Qe + 3 * ee * (1 - ee) * (1 - ee) * je + 3 * ee * ee * (1 - ee) * le + ee * ee * ee * Me,
+          Ye = this._points[this._points.length - 1];
+        for (let re = 0; re <= Re; re++) {
+          const oe = re / Re,
+            Ke = ne(oe, Ye.x, ee, je, Me),
+            ie = ne(oe, Ye.y, Qe, le, ae);
+          this.addLineTo(Ke, ie)
         }
         return this
       }
-      isPointInside(PP) {
-        let JP = !1;
-        const RP = this._points.length;
-        for (let AP = RP - 1, fP = 0; fP < RP; AP = fP++) {
-          let RP = this._points[AP],
-            sP = this._points[fP],
-            SP = sP.x - RP.x,
-            GP = sP.y - RP.y;
-          if (Math.abs(GP) > Number.EPSILON) {
-            if (GP < 0 && (RP = this._points[fP], SP = -SP, sP = this._points[AP], GP = -GP), PP.y < RP.y || PP.y > sP.y) continue;
-            if (PP.y === RP.y && PP.x === RP.x) return !0;
+      isPointInside(ee) {
+        let Qe = !1;
+        const je = this._points.length;
+        for (let le = je - 1, Me = 0; Me < je; le = Me++) {
+          let je = this._points[le],
+            ae = this._points[Me],
+            Re = ae.x - je.x,
+            ne = ae.y - je.y;
+          if (Math.abs(ne) > Number.EPSILON) {
+            if (ne < 0 && (je = this._points[Me], Re = -Re, ae = this._points[le], ne = -ne), ee.y < je.y || ee.y > ae.y) continue;
+            if (ee.y === je.y && ee.x === je.x) return !0;
             {
-              const AP = GP * (PP.x - RP.x) - SP * (PP.y - RP.y);
-              if (0 === AP) return !0;
-              if (AP < 0) continue;
-              JP = !JP
+              const le = ne * (ee.x - je.x) - Re * (ee.y - je.y);
+              if (0 === le) return !0;
+              if (le < 0) continue;
+              Qe = !Qe
             }
           } else {
-            if (PP.y !== RP.y) continue;
-            if (sP.x <= PP.x && PP.x <= RP.x || RP.x <= PP.x && PP.x <= sP.x) return !0
+            if (ee.y !== je.y) continue;
+            if (ae.x <= ee.x && ee.x <= je.x || je.x <= ee.x && ee.x <= ae.x) return !0
           }
         }
-        return JP
+        return Qe
       }
       close() {
         return this.closed = !0, this
       }
       length() {
-        let PP = this._length;
+        let ee = this._length;
         if (this.closed) {
-          const JP = this._points[this._points.length - 1];
-          PP += this._points[0].subtract(JP).length()
+          const Qe = this._points[this._points.length - 1];
+          ee += this._points[0].subtract(Qe).length()
         }
-        return PP
+        return ee
       }
       area() {
-        const PP = this._points.length;
-        let JP = 0;
-        for (let RP = PP - 1, AP = 0; AP < PP; RP = AP++) JP += this._points[RP].x * this._points[AP].y - this._points[AP].x * this._points[RP].y;
-        return .5 * JP
+        const ee = this._points.length;
+        let Qe = 0;
+        for (let je = ee - 1, le = 0; le < ee; je = le++) Qe += this._points[je].x * this._points[le].y - this._points[le].x * this._points[je].y;
+        return .5 * Qe
       }
       getPoints() {
         return this._points
       }
-      getPointAtLengthPosition(PP) {
-        if (PP < 0 || PP > 1) return sP.o.Zero();
-        const JP = PP * this.length();
-        let RP = 0;
-        for (let AP = 0; AP < this._points.length; AP++) {
-          const PP = (AP + 1) % this._points.length,
-            fP = this._points[AP],
-            SP = this._points[PP].subtract(fP),
-            GP = SP.length() + RP;
-          if (JP >= RP && JP <= GP) {
-            const PP = SP.normalize(),
-              AP = JP - RP;
-            return new sP.o(fP.x + PP.x * AP, fP.y + PP.y * AP)
+      getPointAtLengthPosition(ee) {
+        if (ee < 0 || ee > 1) return ae.o.Zero();
+        const Qe = ee * this.length();
+        let je = 0;
+        for (let le = 0; le < this._points.length; le++) {
+          const ee = (le + 1) % this._points.length,
+            Me = this._points[le],
+            Re = this._points[ee].subtract(Me),
+            ne = Re.length() + je;
+          if (Qe >= je && Qe <= ne) {
+            const ee = Re.normalize(),
+              le = Qe - je;
+            return new ae.o(Me.x + ee.x * le, Me.y + ee.y * le)
           }
-          RP = GP
+          je = ne
         }
-        return sP.o.Zero()
+        return ae.o.Zero()
       }
-      static StartingAt(PP, JP) {
-        return new wP(PP, JP)
+      static StartingAt(ee, Qe) {
+        return new re(ee, Qe)
       }
     }
-    class IP {
-      static CreateQuadraticBezier(PP, JP, RP, AP) {
-        AP = AP > 2 ? AP : 3;
-        const fP = [],
-          SP = (PP, JP, RP, AP) => (1 - PP) * (1 - PP) * JP + 2 * PP * (1 - PP) * RP + PP * PP * AP;
-        for (let GP = 0; GP <= AP; GP++) fP.push(new sP.s(SP(GP / AP, PP.x, JP.x, RP.x), SP(GP / AP, PP.y, JP.y, RP.y), SP(GP / AP, PP.z, JP.z, RP.z)));
-        return new IP(fP)
+    class oe {
+      static CreateQuadraticBezier(ee, Qe, je, le) {
+        le = le > 2 ? le : 3;
+        const Me = [],
+          Re = (ee, Qe, je, le) => (1 - ee) * (1 - ee) * Qe + 2 * ee * (1 - ee) * je + ee * ee * le;
+        for (let ne = 0; ne <= le; ne++) Me.push(new ae.q(Re(ne / le, ee.x, Qe.x, je.x), Re(ne / le, ee.y, Qe.y, je.y), Re(ne / le, ee.z, Qe.z, je.z)));
+        return new oe(Me)
       }
-      static CreateCubicBezier(PP, JP, RP, AP, fP) {
-        fP = fP > 3 ? fP : 4;
-        const SP = [],
-          GP = (PP, JP, RP, AP, fP) => (1 - PP) * (1 - PP) * (1 - PP) * JP + 3 * PP * (1 - PP) * (1 - PP) * RP + 3 * PP * PP * (1 - PP) * AP + PP * PP * PP * fP;
-        for (let lP = 0; lP <= fP; lP++) SP.push(new sP.s(GP(lP / fP, PP.x, JP.x, RP.x, AP.x), GP(lP / fP, PP.y, JP.y, RP.y, AP.y), GP(lP / fP, PP.z, JP.z, RP.z, AP.z)));
-        return new IP(SP)
+      static CreateCubicBezier(ee, Qe, je, le, Me) {
+        Me = Me > 3 ? Me : 4;
+        const Re = [],
+          ne = (ee, Qe, je, le, Me) => (1 - ee) * (1 - ee) * (1 - ee) * Qe + 3 * ee * (1 - ee) * (1 - ee) * je + 3 * ee * ee * (1 - ee) * le + ee * ee * ee * Me;
+        for (let Ye = 0; Ye <= Me; Ye++) Re.push(new ae.q(ne(Ye / Me, ee.x, Qe.x, je.x, le.x), ne(Ye / Me, ee.y, Qe.y, je.y, le.y), ne(Ye / Me, ee.z, Qe.z, je.z, le.z)));
+        return new oe(Re)
       }
-      static CreateHermiteSpline(PP, JP, RP, AP, fP) {
-        const SP = [],
-          GP = 1 / fP;
-        for (let lP = 0; lP <= fP; lP++) SP.push(sP.s.Hermite(PP, JP, RP, AP, lP * GP));
-        return new IP(SP)
+      static CreateHermiteSpline(ee, Qe, je, le, Me) {
+        const Re = [],
+          ne = 1 / Me;
+        for (let Ye = 0; Ye <= Me; Ye++) Re.push(ae.q.Hermite(ee, Qe, je, le, Ye * ne));
+        return new oe(Re)
       }
-      static CreateCatmullRomSpline(PP, JP, RP) {
-        const AP = [],
-          fP = 1 / JP;
-        let SP = 0;
-        if (RP) {
-          const RP = PP.length;
-          for (let GP = 0; GP < RP; GP++) {
-            SP = 0;
-            for (let lP = 0; lP < JP; lP++) AP.push(sP.s.CatmullRom(PP[GP % RP], PP[(GP + 1) % RP], PP[(GP + 2) % RP], PP[(GP + 3) % RP], SP)), SP += fP
+      static CreateCatmullRomSpline(ee, Qe, je) {
+        const le = [],
+          Me = 1 / Qe;
+        let Re = 0;
+        if (je) {
+          const je = ee.length;
+          for (let ne = 0; ne < je; ne++) {
+            Re = 0;
+            for (let Ye = 0; Ye < Qe; Ye++) le.push(ae.q.CatmullRom(ee[ne % je], ee[(ne + 1) % je], ee[(ne + 2) % je], ee[(ne + 3) % je], Re)), Re += Me
           }
-          AP.push(AP[0])
+          le.push(le[0])
         } else {
-          const RP = [];
-          RP.push(PP[0].clone()), RP.push(...PP), RP.push(PP[PP.length - 1].clone());
-          let GP = 0;
-          for (; GP < RP.length - 3; GP++) {
-            SP = 0;
-            for (let PP = 0; PP < JP; PP++) AP.push(sP.s.CatmullRom(RP[GP], RP[GP + 1], RP[GP + 2], RP[GP + 3], SP)), SP += fP
+          const je = [];
+          je.push(ee[0].clone()), je.push(...ee), je.push(ee[ee.length - 1].clone());
+          let ne = 0;
+          for (; ne < je.length - 3; ne++) {
+            Re = 0;
+            for (let ee = 0; ee < Qe; ee++) le.push(ae.q.CatmullRom(je[ne], je[ne + 1], je[ne + 2], je[ne + 3], Re)), Re += Me
           }
-          GP--, AP.push(sP.s.CatmullRom(RP[GP], RP[GP + 1], RP[GP + 2], RP[GP + 3], SP))
+          ne--, le.push(ae.q.CatmullRom(je[ne], je[ne + 1], je[ne + 2], je[ne + 3], Re))
         }
-        return new IP(AP)
+        return new oe(le)
       }
-      static ArcThru3Points(PP, JP, RP) {
-        let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
-          fP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          SP = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const GP = [],
-          lP = JP.subtract(PP),
-          wP = RP.subtract(JP),
-          gP = PP.subtract(RP),
-          jP = sP.s.Cross(lP, wP),
-          vP = jP.length();
-        if (vP < Math.pow(10, -8)) return new IP(GP);
-        const yP = lP.lengthSquared(),
-          zP = wP.lengthSquared(),
-          pP = gP.lengthSquared(),
-          xP = jP.lengthSquared(),
-          LP = .5 * lP.length() * wP.length() * gP.length() / vP,
-          HP = -.5 * zP * sP.s.Dot(lP, gP) / xP,
-          ZP = -.5 * pP * sP.s.Dot(lP, wP) / xP,
-          nP = -.5 * yP * sP.s.Dot(wP, gP) / xP,
-          DP = PP.scale(HP).add(JP.scale(ZP)).add(RP.scale(nP)),
-          TP = PP.subtract(DP).normalize(),
-          hP = sP.s.Cross(jP, TP).normalize();
-        if (SP) {
-          const JP = 2 * Math.PI / AP;
-          for (let PP = 0; PP <= 2 * Math.PI; PP += JP) GP.push(DP.add(TP.scale(LP * Math.cos(PP)).add(hP.scale(LP * Math.sin(PP)))));
-          GP.push(PP)
+      static ArcThru3Points(ee, Qe, je) {
+        let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
+          Me = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          Re = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        const ne = [],
+          Ye = Qe.subtract(ee),
+          re = je.subtract(Qe),
+          Ke = ee.subtract(je),
+          ie = ae.q.Cross(Ye, re),
+          Ae = ie.length();
+        if (Ae < Math.pow(10, -8)) return new oe(ne);
+        const we = Ye.lengthSquared(),
+          fe = re.lengthSquared(),
+          Ne = Ke.lengthSquared(),
+          Pe = ie.lengthSquared(),
+          me = .5 * Ye.length() * re.length() * Ke.length() / Ae,
+          pe = -.5 * fe * ae.q.Dot(Ye, Ke) / Pe,
+          ce = -.5 * Ne * ae.q.Dot(Ye, re) / Pe,
+          ve = -.5 * we * ae.q.Dot(re, Ke) / Pe,
+          Se = ee.scale(pe).add(Qe.scale(ce)).add(je.scale(ve)),
+          he = ee.subtract(Se).normalize(),
+          Ge = ae.q.Cross(ie, he).normalize();
+        if (Re) {
+          const Qe = 2 * Math.PI / le;
+          for (let ee = 0; ee <= 2 * Math.PI; ee += Qe) ne.push(Se.add(he.scale(me * Math.cos(ee)).add(Ge.scale(me * Math.sin(ee)))));
+          ne.push(ee)
         } else {
-          const JP = 1 / AP;
-          let sP, SP = 0;
+          const Qe = 1 / le;
+          let ae, Re = 0;
           do {
-            sP = DP.add(TP.scale(LP * Math.cos(SP)).add(hP.scale(LP * Math.sin(SP)))), GP.push(sP), SP += JP
-          } while (!sP.equalsWithEpsilon(RP, LP * JP * 1.1));
-          GP.push(RP), fP && GP.push(PP)
+            ae = Se.add(he.scale(me * Math.cos(Re)).add(Ge.scale(me * Math.sin(Re)))), ne.push(ae), Re += Qe
+          } while (!ae.equalsWithEpsilon(je, me * Qe * 1.1));
+          ne.push(je), Me && ne.push(ee)
         }
-        return new IP(GP)
+        return new oe(ne)
       }
-      constructor(PP) {
-        this._length = 0, this._points = PP, this._length = this._computeLength(PP)
+      constructor(ee) {
+        this._length = 0, this._points = ee, this._length = this._computeLength(ee)
       }
       getPoints() {
         return this._points
@@ -279,121 +279,121 @@ export const modules = {
       length() {
         return this._length
       }
-      continue (PP) {
-        const JP = this._points[this._points.length - 1],
-          RP = this._points.slice(),
-          AP = PP.getPoints();
-        for (let fP = 1; fP < AP.length; fP++) RP.push(AP[fP].subtract(AP[0]).add(JP));
-        return new IP(RP)
+      continue (ee) {
+        const Qe = this._points[this._points.length - 1],
+          je = this._points.slice(),
+          le = ee.getPoints();
+        for (let Me = 1; Me < le.length; Me++) je.push(le[Me].subtract(le[0]).add(Qe));
+        return new oe(je)
       }
-      _computeLength(PP) {
-        let JP = 0;
-        for (let RP = 1; RP < PP.length; RP++) JP += PP[RP].subtract(PP[RP - 1]).length();
-        return JP
+      _computeLength(ee) {
+        let Qe = 0;
+        for (let je = 1; je < ee.length; je++) Qe += ee[je].subtract(ee[je - 1]).length();
+        return Qe
       }
     }
   },
-  42694: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => sP
+  42664: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ae
     });
-    var AP = RP(42702);
-    const fP = (PP, JP, RP) => PP ? PP.getClassName && "Mesh" === PP.getClassName() ? null : !PP.getClassName || "SubMesh" !== PP.getClassName() && "PhysicsBody" !== PP.getClassName() ? PP.clone ? PP.clone() : Array.isArray(PP) ? PP.slice() : RP && "object" === typeof PP ? {
-      ...PP
-    } : null : PP.clone(JP) : null;
-    class sP {
-      static DeepCopy(PP, JP, RP, sP) {
-        let SP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const GP = function(PP) {
-          const JP = [];
+    var le = je(42668);
+    const Me = (ee, Qe, je) => ee ? ee.getClassName && "Mesh" === ee.getClassName() ? null : !ee.getClassName || "SubMesh" !== ee.getClassName() && "PhysicsBody" !== ee.getClassName() ? ee.clone ? ee.clone() : Array.isArray(ee) ? ee.slice() : je && "object" === typeof ee ? {
+      ...ee
+    } : null : ee.clone(Qe) : null;
+    class ae {
+      static DeepCopy(ee, Qe, je, ae) {
+        let Re = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const ne = function(ee) {
+          const Qe = [];
           do {
-            const RP = Object.getOwnPropertyNames(PP);
-            for (const PP of RP) - 1 === JP.indexOf(PP) && JP.push(PP)
-          } while (PP = Object.getPrototypeOf(PP));
-          return JP
-        }(PP);
-        for (const wP of GP) {
-          if ("_" === wP[0] && (!sP || -1 === sP.indexOf(wP))) continue;
-          if (wP.endsWith("Observable")) continue;
-          if (RP && -1 !== RP.indexOf(wP)) continue;
-          const GP = PP[wP],
-            IP = typeof GP;
-          if ("function" !== IP) try {
-            if ("object" === IP)
-              if (GP instanceof Uint8Array) JP[wP] = Uint8Array.from(GP);
-              else if (GP instanceof Array) {
-              if (JP[wP] = [], GP.length > 0)
-                if ("object" == typeof GP[0])
-                  for (let PP = 0; PP < GP.length; PP++) {
-                    const RP = fP(GP[PP], JP, SP); - 1 === JP[wP].indexOf(RP) && JP[wP].push(RP)
-                  } else JP[wP] = GP.slice(0)
-            } else JP[wP] = fP(GP, JP, SP);
-            else JP[wP] = GP
-          } catch (lP) {
-            AP.e.Warn(lP.message)
+            const je = Object.getOwnPropertyNames(ee);
+            for (const ee of je) - 1 === Qe.indexOf(ee) && Qe.push(ee)
+          } while (ee = Object.getPrototypeOf(ee));
+          return Qe
+        }(ee);
+        for (const re of ne) {
+          if ("_" === re[0] && (!ae || -1 === ae.indexOf(re))) continue;
+          if (re.endsWith("Observable")) continue;
+          if (je && -1 !== je.indexOf(re)) continue;
+          const ne = ee[re],
+            oe = typeof ne;
+          if ("function" !== oe) try {
+            if ("object" === oe)
+              if (ne instanceof Uint8Array) Qe[re] = Uint8Array.from(ne);
+              else if (ne instanceof Array) {
+              if (Qe[re] = [], ne.length > 0)
+                if ("object" == typeof ne[0])
+                  for (let ee = 0; ee < ne.length; ee++) {
+                    const je = Me(ne[ee], Qe, Re); - 1 === Qe[re].indexOf(je) && Qe[re].push(je)
+                  } else Qe[re] = ne.slice(0)
+            } else Qe[re] = Me(ne, Qe, Re);
+            else Qe[re] = ne
+          } catch (Ye) {
+            le.d.Warn(Ye.message)
           }
         }
       }
     }
   },
-  42702: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  42668: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => le
     });
-    class AP {
-      static _CheckLimit(PP, JP) {
-        let RP = AP._LogLimitOutputs[PP];
-        return RP ? RP.current++ : (RP = {
-          limit: JP,
+    class le {
+      static _CheckLimit(ee, Qe) {
+        let je = le._LogLimitOutputs[ee];
+        return je ? je.current++ : (je = {
+          limit: Qe,
           current: 1
-        }, AP._LogLimitOutputs[PP] = RP), RP.current <= RP.limit
+        }, le._LogLimitOutputs[ee] = je), je.current <= je.limit
       }
-      static _GenerateLimitMessage(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const RP = AP._LogLimitOutputs[PP];
-        if (!RP || !AP.MessageLimitReached) return;
-        const fP = this._Levels[JP];
-        RP.current === RP.limit && AP[fP.name](AP.MessageLimitReached.replace(/%LIMIT%/g, "" + RP.limit).replace(/%TYPE%/g, fP.name ?? ""))
+      static _GenerateLimitMessage(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const je = le._LogLimitOutputs[ee];
+        if (!je || !le.MessageLimitReached) return;
+        const Me = this._Levels[Qe];
+        je.current === je.limit && le[Me.name](le.MessageLimitReached.replace(/%LIMIT%/g, "" + je.limit).replace(/%TYPE%/g, Me.name ?? ""))
       }
-      static _AddLogEntry(PP) {
-        AP._LogCache = PP + AP._LogCache, AP.OnNewCacheEntry && AP.OnNewCacheEntry(PP)
+      static _AddLogEntry(ee) {
+        le._LogCache = ee + le._LogCache, le.OnNewCacheEntry && le.OnNewCacheEntry(ee)
       }
-      static _FormatMessage(PP) {
-        const JP = PP => PP < 10 ? "0" + PP : "" + PP,
-          RP = new Date;
-        return "[" + JP(RP.getHours()) + ":" + JP(RP.getMinutes()) + ":" + JP(RP.getSeconds()) + "]: " + PP
+      static _FormatMessage(ee) {
+        const Qe = ee => ee < 10 ? "0" + ee : "" + ee,
+          je = new Date;
+        return "[" + Qe(je.getHours()) + ":" + Qe(je.getMinutes()) + ":" + Qe(je.getSeconds()) + "]: " + ee
       }
-      static _LogDisabled(PP, JP) {}
+      static _LogDisabled(ee, Qe) {}
       static _LogEnabled() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          JP = arguments.length > 1 ? arguments[1] : void 0,
-          RP = arguments.length > 2 ? arguments[2] : void 0;
-        const fP = Array.isArray(JP) ? JP[0] : JP;
-        if (void 0 !== RP && !AP._CheckLimit(fP, RP)) return;
-        const sP = AP._FormatMessage(fP),
-          SP = this._Levels[PP],
-          GP = Array.isArray(JP) ? JP.slice(1) : [];
-        SP.logFunc && SP.logFunc("BJS - " + sP, ...GP);
-        const lP = `<div style='color:${SP.color}'>${sP}</div><br>`;
-        AP._AddLogEntry(lP), AP._GenerateLimitMessage(fP, PP)
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Qe = arguments.length > 1 ? arguments[1] : void 0,
+          je = arguments.length > 2 ? arguments[2] : void 0;
+        const Me = Array.isArray(Qe) ? Qe[0] : Qe;
+        if (void 0 !== je && !le._CheckLimit(Me, je)) return;
+        const ae = le._FormatMessage(Me),
+          Re = this._Levels[ee],
+          ne = Array.isArray(Qe) ? Qe.slice(1) : [];
+        Re.logFunc && Re.logFunc("BJS - " + ae, ...ne);
+        const Ye = `<div style='color:${Re.color}'>${ae}</div><br>`;
+        le._AddLogEntry(Ye), le._GenerateLimitMessage(Me, ee)
       }
       static get LogCache() {
-        return AP._LogCache
+        return le._LogCache
       }
       static ClearLogCache() {
-        AP._LogCache = "", AP._LogLimitOutputs = {}, AP.errorsCount = 0
+        le._LogCache = "", le._LogLimitOutputs = {}, le.errorsCount = 0
       }
-      static set LogLevels(PP) {
-        AP.Log = AP._LogDisabled, AP.Warn = AP._LogDisabled, AP.Error = AP._LogDisabled;
-        const JP = [AP.MessageLogLevel, AP.WarningLogLevel, AP.ErrorLogLevel];
-        for (const RP of JP)
-          if ((PP & RP) === RP) {
-            const PP = this._Levels[RP];
-            AP[PP.name] = AP._LogEnabled.bind(AP, RP)
+      static set LogLevels(ee) {
+        le.Log = le._LogDisabled, le.Warn = le._LogDisabled, le.Error = le._LogDisabled;
+        const Qe = [le.MessageLogLevel, le.WarningLogLevel, le.ErrorLogLevel];
+        for (const je of Qe)
+          if ((ee & je) === je) {
+            const ee = this._Levels[je];
+            le[ee.name] = le._LogEnabled.bind(le, je)
           }
       }
     }
-    AP.NoneLogLevel = 0, AP.MessageLogLevel = 1, AP.WarningLogLevel = 2, AP.ErrorLogLevel = 4, AP.AllLogLevel = 7, AP.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", AP._LogCache = "", AP._LogLimitOutputs = {}, AP._Levels = [{}, {
+    le.NoneLogLevel = 0, le.MessageLogLevel = 1, le.WarningLogLevel = 2, le.ErrorLogLevel = 4, le.AllLogLevel = 7, le.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", le._LogCache = "", le._LogLimitOutputs = {}, le._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -405,8 +405,8 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], AP.errorsCount = 0, AP.Log = AP._LogEnabled.bind(AP, AP.MessageLogLevel), AP.Warn = AP._LogEnabled.bind(AP, AP.WarningLogLevel), AP.Error = AP._LogEnabled.bind(AP, AP.ErrorLogLevel)
+    }], le.errorsCount = 0, le.Log = le._LogEnabled.bind(le, le.MessageLogLevel), le.Warn = le._LogEnabled.bind(le, le.WarningLogLevel), le.Error = le._LogEnabled.bind(le, le.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

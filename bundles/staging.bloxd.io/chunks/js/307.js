@@ -1,260 +1,260 @@
 export const id = 307;
 export const ids = [306, 307];
 export const modules = {
-  68234: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      RegisterShaderMaterial: () => AP.c,
-      ShaderMaterial: () => AP.s,
-      ShaderMaterialCreateFromSnippetAsync: () => AP.f,
-      ShaderMaterialParse: () => AP.q,
-      ShaderMaterialParseFromFileAsync: () => AP.i,
-      ShaderMaterialParseFromSnippetAsync: () => AP.m
+  68149: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      RegisterShaderMaterial: () => le.e,
+      ShaderMaterial: () => le.t,
+      ShaderMaterialCreateFromSnippetAsync: () => le.h,
+      ShaderMaterialParse: () => le.p,
+      ShaderMaterialParseFromFileAsync: () => le.i,
+      ShaderMaterialParseFromSnippetAsync: () => le.m
     });
-    var AP = RP(45017);
-    (0, AP.c)()
+    var le = je(44909);
+    (0, le.e)()
   },
-  41681: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => fP
+  41610: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Me
     });
-    var AP = RP(41688);
-    class fP {
-      static GetPlanes(PP) {
-        const JP = [];
-        for (let RP = 0; RP < 6; RP++) JP.push(new AP.b(0, 0, 0, 0));
-        return fP.GetPlanesToRef(PP, JP), JP
+    var le = je(41618);
+    class Me {
+      static GetPlanes(ee) {
+        const Qe = [];
+        for (let je = 0; je < 6; je++) Qe.push(new le.c(0, 0, 0, 0));
+        return Me.GetPlanesToRef(ee, Qe), Qe
       }
-      static GetNearPlaneToRef(PP, JP) {
-        const RP = PP.m;
-        JP.normal.x = RP[3] + RP[2], JP.normal.y = RP[7] + RP[6], JP.normal.z = RP[11] + RP[10], JP.d = RP[15] + RP[14], JP.normalize()
+      static GetNearPlaneToRef(ee, Qe) {
+        const je = ee.m;
+        Qe.normal.x = je[3] + je[2], Qe.normal.y = je[7] + je[6], Qe.normal.z = je[11] + je[10], Qe.d = je[15] + je[14], Qe.normalize()
       }
-      static GetFarPlaneToRef(PP, JP) {
-        const RP = PP.m;
-        JP.normal.x = RP[3] - RP[2], JP.normal.y = RP[7] - RP[6], JP.normal.z = RP[11] - RP[10], JP.d = RP[15] - RP[14], JP.normalize()
+      static GetFarPlaneToRef(ee, Qe) {
+        const je = ee.m;
+        Qe.normal.x = je[3] - je[2], Qe.normal.y = je[7] - je[6], Qe.normal.z = je[11] - je[10], Qe.d = je[15] - je[14], Qe.normalize()
       }
-      static GetLeftPlaneToRef(PP, JP) {
-        const RP = PP.m;
-        JP.normal.x = RP[3] + RP[0], JP.normal.y = RP[7] + RP[4], JP.normal.z = RP[11] + RP[8], JP.d = RP[15] + RP[12], JP.normalize()
+      static GetLeftPlaneToRef(ee, Qe) {
+        const je = ee.m;
+        Qe.normal.x = je[3] + je[0], Qe.normal.y = je[7] + je[4], Qe.normal.z = je[11] + je[8], Qe.d = je[15] + je[12], Qe.normalize()
       }
-      static GetRightPlaneToRef(PP, JP) {
-        const RP = PP.m;
-        JP.normal.x = RP[3] - RP[0], JP.normal.y = RP[7] - RP[4], JP.normal.z = RP[11] - RP[8], JP.d = RP[15] - RP[12], JP.normalize()
+      static GetRightPlaneToRef(ee, Qe) {
+        const je = ee.m;
+        Qe.normal.x = je[3] - je[0], Qe.normal.y = je[7] - je[4], Qe.normal.z = je[11] - je[8], Qe.d = je[15] - je[12], Qe.normalize()
       }
-      static GetTopPlaneToRef(PP, JP) {
-        const RP = PP.m;
-        JP.normal.x = RP[3] - RP[1], JP.normal.y = RP[7] - RP[5], JP.normal.z = RP[11] - RP[9], JP.d = RP[15] - RP[13], JP.normalize()
+      static GetTopPlaneToRef(ee, Qe) {
+        const je = ee.m;
+        Qe.normal.x = je[3] - je[1], Qe.normal.y = je[7] - je[5], Qe.normal.z = je[11] - je[9], Qe.d = je[15] - je[13], Qe.normalize()
       }
-      static GetBottomPlaneToRef(PP, JP) {
-        const RP = PP.m;
-        JP.normal.x = RP[3] + RP[1], JP.normal.y = RP[7] + RP[5], JP.normal.z = RP[11] + RP[9], JP.d = RP[15] + RP[13], JP.normalize()
+      static GetBottomPlaneToRef(ee, Qe) {
+        const je = ee.m;
+        Qe.normal.x = je[3] + je[1], Qe.normal.y = je[7] + je[5], Qe.normal.z = je[11] + je[9], Qe.d = je[15] + je[13], Qe.normalize()
       }
-      static GetPlanesToRef(PP, JP) {
-        fP.GetNearPlaneToRef(PP, JP[0]), fP.GetFarPlaneToRef(PP, JP[1]), fP.GetLeftPlaneToRef(PP, JP[2]), fP.GetRightPlaneToRef(PP, JP[3]), fP.GetTopPlaneToRef(PP, JP[4]), fP.GetBottomPlaneToRef(PP, JP[5])
+      static GetPlanesToRef(ee, Qe) {
+        Me.GetNearPlaneToRef(ee, Qe[0]), Me.GetFarPlaneToRef(ee, Qe[1]), Me.GetLeftPlaneToRef(ee, Qe[2]), Me.GetRightPlaneToRef(ee, Qe[3]), Me.GetTopPlaneToRef(ee, Qe[4]), Me.GetBottomPlaneToRef(ee, Qe[5])
       }
-      static IsPointInFrustum(PP, JP) {
-        for (let RP = 0; RP < 6; RP++)
-          if (JP[RP].dotCoordinate(PP) < 0) return !1;
+      static IsPointInFrustum(ee, Qe) {
+        for (let je = 0; je < 6; je++)
+          if (Qe[je].dotCoordinate(ee) < 0) return !1;
         return !0
       }
     }
   },
-  41688: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP
+  41618: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Me
     });
-    var AP = RP(40968);
-    class fP {
-      constructor(PP, JP, RP, fP) {
-        this.normal = new AP.s(PP, JP, RP), this.d = fP
+    var le = je(40916);
+    class Me {
+      constructor(ee, Qe, je, Me) {
+        this.normal = new le.q(ee, Qe, je), this.d = Me
       }
-      sGP() {
+      XRe() {
         return [this.normal.x, this.normal.y, this.normal.z, this.d]
       }
       clone() {
-        return new fP(this.normal.x, this.normal.y, this.normal.z, this.d)
+        return new Me(this.normal.x, this.normal.y, this.normal.z, this.d)
       }
       getClassName() {
         return "Plane"
       }
       getHashCode() {
-        let PP = this.normal.getHashCode();
-        return PP = 397 * PP ^ this.d, PP
+        let ee = this.normal.getHashCode();
+        return ee = 397 * ee ^ this.d, ee
       }
       normalize() {
-        const PP = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let JP = 0;
-        return 0 !== PP && (JP = 1 / PP), this.normal.x *= JP, this.normal.y *= JP, this.normal.z *= JP, this.d *= JP, this
+        const ee = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let Qe = 0;
+        return 0 !== ee && (Qe = 1 / ee), this.normal.x *= Qe, this.normal.y *= Qe, this.normal.z *= Qe, this.d *= Qe, this
       }
-      transform(PP) {
-        const JP = fP._TmpMatrix;
-        PP.invertToRef(JP);
-        const RP = JP.m,
-          AP = this.normal.x,
-          sP = this.normal.y,
-          SP = this.normal.z,
-          GP = this.d,
-          lP = AP * RP[0] + sP * RP[1] + SP * RP[2] + GP * RP[3],
-          wP = AP * RP[4] + sP * RP[5] + SP * RP[6] + GP * RP[7],
-          IP = AP * RP[8] + sP * RP[9] + SP * RP[10] + GP * RP[11],
-          gP = AP * RP[12] + sP * RP[13] + SP * RP[14] + GP * RP[15];
-        return new fP(lP, wP, IP, gP)
+      transform(ee) {
+        const Qe = Me._TmpMatrix;
+        ee.invertToRef(Qe);
+        const je = Qe.m,
+          le = this.normal.x,
+          ae = this.normal.y,
+          Re = this.normal.z,
+          ne = this.d,
+          Ye = le * je[0] + ae * je[1] + Re * je[2] + ne * je[3],
+          re = le * je[4] + ae * je[5] + Re * je[6] + ne * je[7],
+          oe = le * je[8] + ae * je[9] + Re * je[10] + ne * je[11],
+          Ke = le * je[12] + ae * je[13] + Re * je[14] + ne * je[15];
+        return new Me(Ye, re, oe, Ke)
       }
-      dotCoordinate(PP) {
-        return this.normal.x * PP.x + this.normal.y * PP.y + this.normal.z * PP.z + this.d
+      dotCoordinate(ee) {
+        return this.normal.x * ee.x + this.normal.y * ee.y + this.normal.z * ee.z + this.d
       }
-      copyFromPoints(PP, JP, RP) {
-        const AP = JP.x - PP.x,
-          fP = JP.y - PP.y,
-          sP = JP.z - PP.z,
-          SP = RP.x - PP.x,
-          GP = RP.y - PP.y,
-          lP = RP.z - PP.z,
-          wP = fP * lP - sP * GP,
-          IP = sP * SP - AP * lP,
-          gP = AP * GP - fP * SP,
-          jP = Math.sqrt(wP * wP + IP * IP + gP * gP);
-        let vP;
-        return vP = 0 !== jP ? 1 / jP : 0, this.normal.x = wP * vP, this.normal.y = IP * vP, this.normal.z = gP * vP, this.d = -(this.normal.x * PP.x + this.normal.y * PP.y + this.normal.z * PP.z), this
+      copyFromPoints(ee, Qe, je) {
+        const le = Qe.x - ee.x,
+          Me = Qe.y - ee.y,
+          ae = Qe.z - ee.z,
+          Re = je.x - ee.x,
+          ne = je.y - ee.y,
+          Ye = je.z - ee.z,
+          re = Me * Ye - ae * ne,
+          oe = ae * Re - le * Ye,
+          Ke = le * ne - Me * Re,
+          ie = Math.sqrt(re * re + oe * oe + Ke * Ke);
+        let Ae;
+        return Ae = 0 !== ie ? 1 / ie : 0, this.normal.x = re * Ae, this.normal.y = oe * Ae, this.normal.z = Ke * Ae, this.d = -(this.normal.x * ee.x + this.normal.y * ee.y + this.normal.z * ee.z), this
       }
-      isFrontFacingTo(PP, JP) {
-        return AP.s.Dot(this.normal, PP) <= JP
+      isFrontFacingTo(ee, Qe) {
+        return le.q.Dot(this.normal, ee) <= Qe
       }
-      signedDistanceTo(PP) {
-        return AP.s.Dot(PP, this.normal) + this.d
+      signedDistanceTo(ee) {
+        return le.q.Dot(ee, this.normal) + this.d
       }
-      static FromArray(PP) {
-        return new fP(PP[0], PP[1], PP[2], PP[3])
+      static FromArray(ee) {
+        return new Me(ee[0], ee[1], ee[2], ee[3])
       }
-      static FromPoints(PP, JP, RP) {
-        const AP = new fP(0, 0, 0, 0);
-        return AP.copyFromPoints(PP, JP, RP), AP
+      static FromPoints(ee, Qe, je) {
+        const le = new Me(0, 0, 0, 0);
+        return le.copyFromPoints(ee, Qe, je), le
       }
-      static FromPositionAndNormal(PP, JP) {
-        const RP = new fP(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(PP, JP, RP)
+      static FromPositionAndNormal(ee, Qe) {
+        const je = new Me(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(ee, Qe, je)
       }
-      static FromPositionAndNormalToRef(PP, JP, RP) {
-        return RP.normal.Wk(JP), RP.normal.normalize(), RP.d = -PP.dot(RP.normal), RP
+      static FromPositionAndNormalToRef(ee, Qe, je) {
+        return je.normal.fC(Qe), je.normal.normalize(), je.d = -ee.dot(je.normal), je
       }
-      static SignedDistanceToPlaneFromPositionAndNormal(PP, JP, RP) {
-        const fP = -(JP.x * PP.x + JP.y * PP.y + JP.z * PP.z);
-        return AP.s.Dot(RP, JP) + fP
+      static SignedDistanceToPlaneFromPositionAndNormal(ee, Qe, je) {
+        const Me = -(Qe.x * ee.x + Qe.y * ee.y + Qe.z * ee.z);
+        return le.q.Dot(je, Qe) + Me
       }
     }
-    fP._TmpMatrix = AP.d.Identity()
+    Me._TmpMatrix = le.b.Identity()
   },
-  42694: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => sP
+  42664: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ae
     });
-    var AP = RP(42702);
-    const fP = (PP, JP, RP) => PP ? PP.getClassName && "Mesh" === PP.getClassName() ? null : !PP.getClassName || "SubMesh" !== PP.getClassName() && "PhysicsBody" !== PP.getClassName() ? PP.clone ? PP.clone() : Array.isArray(PP) ? PP.slice() : RP && "object" === typeof PP ? {
-      ...PP
-    } : null : PP.clone(JP) : null;
-    class sP {
-      static DeepCopy(PP, JP, RP, sP) {
-        let SP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const GP = function(PP) {
-          const JP = [];
+    var le = je(42668);
+    const Me = (ee, Qe, je) => ee ? ee.getClassName && "Mesh" === ee.getClassName() ? null : !ee.getClassName || "SubMesh" !== ee.getClassName() && "PhysicsBody" !== ee.getClassName() ? ee.clone ? ee.clone() : Array.isArray(ee) ? ee.slice() : je && "object" === typeof ee ? {
+      ...ee
+    } : null : ee.clone(Qe) : null;
+    class ae {
+      static DeepCopy(ee, Qe, je, ae) {
+        let Re = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const ne = function(ee) {
+          const Qe = [];
           do {
-            const RP = Object.getOwnPropertyNames(PP);
-            for (const PP of RP) - 1 === JP.indexOf(PP) && JP.push(PP)
-          } while (PP = Object.getPrototypeOf(PP));
-          return JP
-        }(PP);
-        for (const wP of GP) {
-          if ("_" === wP[0] && (!sP || -1 === sP.indexOf(wP))) continue;
-          if (wP.endsWith("Observable")) continue;
-          if (RP && -1 !== RP.indexOf(wP)) continue;
-          const GP = PP[wP],
-            IP = typeof GP;
-          if ("function" !== IP) try {
-            if ("object" === IP)
-              if (GP instanceof Uint8Array) JP[wP] = Uint8Array.from(GP);
-              else if (GP instanceof Array) {
-              if (JP[wP] = [], GP.length > 0)
-                if ("object" == typeof GP[0])
-                  for (let PP = 0; PP < GP.length; PP++) {
-                    const RP = fP(GP[PP], JP, SP); - 1 === JP[wP].indexOf(RP) && JP[wP].push(RP)
-                  } else JP[wP] = GP.slice(0)
-            } else JP[wP] = fP(GP, JP, SP);
-            else JP[wP] = GP
-          } catch (lP) {
-            AP.e.Warn(lP.message)
+            const je = Object.getOwnPropertyNames(ee);
+            for (const ee of je) - 1 === Qe.indexOf(ee) && Qe.push(ee)
+          } while (ee = Object.getPrototypeOf(ee));
+          return Qe
+        }(ee);
+        for (const re of ne) {
+          if ("_" === re[0] && (!ae || -1 === ae.indexOf(re))) continue;
+          if (re.endsWith("Observable")) continue;
+          if (je && -1 !== je.indexOf(re)) continue;
+          const ne = ee[re],
+            oe = typeof ne;
+          if ("function" !== oe) try {
+            if ("object" === oe)
+              if (ne instanceof Uint8Array) Qe[re] = Uint8Array.from(ne);
+              else if (ne instanceof Array) {
+              if (Qe[re] = [], ne.length > 0)
+                if ("object" == typeof ne[0])
+                  for (let ee = 0; ee < ne.length; ee++) {
+                    const je = Me(ne[ee], Qe, Re); - 1 === Qe[re].indexOf(je) && Qe[re].push(je)
+                  } else Qe[re] = ne.slice(0)
+            } else Qe[re] = Me(ne, Qe, Re);
+            else Qe[re] = ne
+          } catch (Ye) {
+            le.d.Warn(Ye.message)
           }
         }
       }
     }
   },
-  41835: (PP, JP, RP) => {
-    function AP() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (PP => {
-        const JP = 16 * Math.random() | 0;
-        return ("x" === PP ? JP : 3 & JP | 8).toString(16)
+  41789: (ee, Qe, je) => {
+    function le() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ee => {
+        const Qe = 16 * Math.random() | 0;
+        return ("x" === ee ? Qe : 3 & Qe | 8).toString(16)
       }))
     }
-    RP.d(JP, {
-      e: () => AP
+    je.d(Qe, {
+      d: () => le
     })
   },
-  42702: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  42668: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => le
     });
-    class AP {
-      static _CheckLimit(PP, JP) {
-        let RP = AP._LogLimitOutputs[PP];
-        return RP ? RP.current++ : (RP = {
-          limit: JP,
+    class le {
+      static _CheckLimit(ee, Qe) {
+        let je = le._LogLimitOutputs[ee];
+        return je ? je.current++ : (je = {
+          limit: Qe,
           current: 1
-        }, AP._LogLimitOutputs[PP] = RP), RP.current <= RP.limit
+        }, le._LogLimitOutputs[ee] = je), je.current <= je.limit
       }
-      static _GenerateLimitMessage(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const RP = AP._LogLimitOutputs[PP];
-        if (!RP || !AP.MessageLimitReached) return;
-        const fP = this._Levels[JP];
-        RP.current === RP.limit && AP[fP.name](AP.MessageLimitReached.replace(/%LIMIT%/g, "" + RP.limit).replace(/%TYPE%/g, fP.name ?? ""))
+      static _GenerateLimitMessage(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const je = le._LogLimitOutputs[ee];
+        if (!je || !le.MessageLimitReached) return;
+        const Me = this._Levels[Qe];
+        je.current === je.limit && le[Me.name](le.MessageLimitReached.replace(/%LIMIT%/g, "" + je.limit).replace(/%TYPE%/g, Me.name ?? ""))
       }
-      static _AddLogEntry(PP) {
-        AP._LogCache = PP + AP._LogCache, AP.OnNewCacheEntry && AP.OnNewCacheEntry(PP)
+      static _AddLogEntry(ee) {
+        le._LogCache = ee + le._LogCache, le.OnNewCacheEntry && le.OnNewCacheEntry(ee)
       }
-      static _FormatMessage(PP) {
-        const JP = PP => PP < 10 ? "0" + PP : "" + PP,
-          RP = new Date;
-        return "[" + JP(RP.getHours()) + ":" + JP(RP.getMinutes()) + ":" + JP(RP.getSeconds()) + "]: " + PP
+      static _FormatMessage(ee) {
+        const Qe = ee => ee < 10 ? "0" + ee : "" + ee,
+          je = new Date;
+        return "[" + Qe(je.getHours()) + ":" + Qe(je.getMinutes()) + ":" + Qe(je.getSeconds()) + "]: " + ee
       }
-      static _LogDisabled(PP, JP) {}
+      static _LogDisabled(ee, Qe) {}
       static _LogEnabled() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          JP = arguments.length > 1 ? arguments[1] : void 0,
-          RP = arguments.length > 2 ? arguments[2] : void 0;
-        const fP = Array.isArray(JP) ? JP[0] : JP;
-        if (void 0 !== RP && !AP._CheckLimit(fP, RP)) return;
-        const sP = AP._FormatMessage(fP),
-          SP = this._Levels[PP],
-          GP = Array.isArray(JP) ? JP.slice(1) : [];
-        SP.logFunc && SP.logFunc("BJS - " + sP, ...GP);
-        const lP = `<div style='color:${SP.color}'>${sP}</div><br>`;
-        AP._AddLogEntry(lP), AP._GenerateLimitMessage(fP, PP)
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Qe = arguments.length > 1 ? arguments[1] : void 0,
+          je = arguments.length > 2 ? arguments[2] : void 0;
+        const Me = Array.isArray(Qe) ? Qe[0] : Qe;
+        if (void 0 !== je && !le._CheckLimit(Me, je)) return;
+        const ae = le._FormatMessage(Me),
+          Re = this._Levels[ee],
+          ne = Array.isArray(Qe) ? Qe.slice(1) : [];
+        Re.logFunc && Re.logFunc("BJS - " + ae, ...ne);
+        const Ye = `<div style='color:${Re.color}'>${ae}</div><br>`;
+        le._AddLogEntry(Ye), le._GenerateLimitMessage(Me, ee)
       }
       static get LogCache() {
-        return AP._LogCache
+        return le._LogCache
       }
       static ClearLogCache() {
-        AP._LogCache = "", AP._LogLimitOutputs = {}, AP.errorsCount = 0
+        le._LogCache = "", le._LogLimitOutputs = {}, le.errorsCount = 0
       }
-      static set LogLevels(PP) {
-        AP.Log = AP._LogDisabled, AP.Warn = AP._LogDisabled, AP.Error = AP._LogDisabled;
-        const JP = [AP.MessageLogLevel, AP.WarningLogLevel, AP.ErrorLogLevel];
-        for (const RP of JP)
-          if ((PP & RP) === RP) {
-            const PP = this._Levels[RP];
-            AP[PP.name] = AP._LogEnabled.bind(AP, RP)
+      static set LogLevels(ee) {
+        le.Log = le._LogDisabled, le.Warn = le._LogDisabled, le.Error = le._LogDisabled;
+        const Qe = [le.MessageLogLevel, le.WarningLogLevel, le.ErrorLogLevel];
+        for (const je of Qe)
+          if ((ee & je) === je) {
+            const ee = this._Levels[je];
+            le[ee.name] = le._LogEnabled.bind(le, je)
           }
       }
     }
-    AP.NoneLogLevel = 0, AP.MessageLogLevel = 1, AP.WarningLogLevel = 2, AP.ErrorLogLevel = 4, AP.AllLogLevel = 7, AP.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", AP._LogCache = "", AP._LogLimitOutputs = {}, AP._Levels = [{}, {
+    le.NoneLogLevel = 0, le.MessageLogLevel = 1, le.WarningLogLevel = 2, le.ErrorLogLevel = 4, le.AllLogLevel = 7, le.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", le._LogCache = "", le._LogLimitOutputs = {}, le._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -266,8 +266,8 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], AP.errorsCount = 0, AP.Log = AP._LogEnabled.bind(AP, AP.MessageLogLevel), AP.Warn = AP._LogEnabled.bind(AP, AP.WarningLogLevel), AP.Error = AP._LogEnabled.bind(AP, AP.ErrorLogLevel)
+    }], le.errorsCount = 0, le.Log = le._LogEnabled.bind(le, le.MessageLogLevel), le.Warn = le._LogEnabled.bind(le, le.WarningLogLevel), le.Error = le._LogEnabled.bind(le, le.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

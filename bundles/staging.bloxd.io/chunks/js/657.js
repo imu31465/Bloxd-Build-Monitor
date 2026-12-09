@@ -1,181 +1,181 @@
 export const id = 657;
 export const ids = [657];
 export const modules = {
-  57227: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => LJ,
-      d: () => rP,
-      ChangeSet: () => XP,
-      e: () => mJ,
-      g: () => dP,
-      k: () => oJ,
-      n: () => QP,
-      o: () => OP,
-      s: () => fJ,
-      z: () => dJ,
-      w: () => KJ,
-      A: () => cJ,
-      D: () => nJ,
-      H: () => EP,
-      J: () => zP,
-      L: () => DJ,
-      P: () => YP,
-      R: () => WP,
-      U: () => NJ,
-      X: () => PR,
-      Y: () => aP,
-      _: () => JR,
-      cb: () => iP
+  56957: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => mQ,
+      i: () => Te,
+      ChangeSet: () => Ue,
+      j: () => zQ,
+      m: () => se,
+      q: () => qQ,
+      u: () => ke,
+      v: () => Le,
+      y: () => MQ,
+      D: () => sQ,
+      B: () => bQ,
+      G: () => WQ,
+      K: () => vQ,
+      L: () => Ze,
+      M: () => fe,
+      O: () => SQ,
+      R: () => ge,
+      V: () => Be,
+      X: () => JQ,
+      Z: () => ej,
+      _: () => Fe,
+      cb: () => Qj,
+      db: () => te
     });
-    let AP = [],
-      fP = [];
+    let le = [],
+      Me = [];
 
-    function sP(PP) {
-      if (PP < 768) return !1;
-      for (let JP = 0, RP = AP.length;;) {
-        let sP = JP + RP >> 1;
-        if (PP < AP[sP]) RP = sP;
+    function ae(ee) {
+      if (ee < 768) return !1;
+      for (let Qe = 0, je = le.length;;) {
+        let ae = Qe + je >> 1;
+        if (ee < le[ae]) je = ae;
         else {
-          if (!(PP >= fP[sP])) return !0;
-          JP = sP + 1
+          if (!(ee >= Me[ae])) return !0;
+          Qe = ae + 1
         }
-        if (JP == RP) return !1
+        if (Qe == je) return !1
       }
     }
 
-    function SP(PP) {
-      return PP >= 127462 && PP <= 127487
+    function Re(ee) {
+      return ee >= 127462 && ee <= 127487
     }(() => {
-      let PP = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((PP => PP ? parseInt(PP, 36) : 1));
-      for (let JP = 0, RP = 0; JP < PP.length; JP++)(JP % 2 ? fP : AP).push(RP += PP[JP])
+      let ee = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((ee => ee ? parseInt(ee, 36) : 1));
+      for (let Qe = 0, je = 0; Qe < ee.length; Qe++)(Qe % 2 ? Me : le).push(je += ee[Qe])
     })();
-    const GP = 8205;
+    const ne = 8205;
 
-    function lP(PP, JP) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? wP : IP)(PP, JP, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function Ye(ee, Qe) {
+      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? re : oe)(ee, Qe, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function wP(PP, JP, RP) {
-      if (JP == PP.length) return JP;
-      JP && jP(PP.charCodeAt(JP)) && vP(PP.charCodeAt(JP - 1)) && JP--;
-      let AP = gP(PP, JP);
-      for (JP += yP(AP); JP < PP.length;) {
-        let fP = gP(PP, JP);
-        if (AP == GP || fP == GP || RP && sP(fP)) JP += yP(fP), AP = fP;
+    function re(ee, Qe, je) {
+      if (Qe == ee.length) return Qe;
+      Qe && ie(ee.charCodeAt(Qe)) && Ae(ee.charCodeAt(Qe - 1)) && Qe--;
+      let le = Ke(ee, Qe);
+      for (Qe += we(le); Qe < ee.length;) {
+        let Me = Ke(ee, Qe);
+        if (le == ne || Me == ne || je && ae(Me)) Qe += we(Me), le = Me;
         else {
-          if (!SP(fP)) break;
+          if (!Re(Me)) break;
           {
-            let RP = 0,
-              AP = JP - 2;
-            for (; AP >= 0 && SP(gP(PP, AP));) RP++, AP -= 2;
-            if (RP % 2 == 0) break;
-            JP += 2
+            let je = 0,
+              le = Qe - 2;
+            for (; le >= 0 && Re(Ke(ee, le));) je++, le -= 2;
+            if (je % 2 == 0) break;
+            Qe += 2
           }
         }
       }
-      return JP
+      return Qe
     }
 
-    function IP(PP, JP, RP) {
-      for (; JP > 0;) {
-        let AP = wP(PP, JP - 2, RP);
-        if (AP < JP) return AP;
-        JP--
+    function oe(ee, Qe, je) {
+      for (; Qe > 0;) {
+        let le = re(ee, Qe - 2, je);
+        if (le < Qe) return le;
+        Qe--
       }
       return 0
     }
 
-    function gP(PP, JP) {
-      let RP = PP.charCodeAt(JP);
-      if (!vP(RP) || JP + 1 == PP.length) return RP;
-      let AP = PP.charCodeAt(JP + 1);
-      return jP(AP) ? AP - 56320 + (RP - 55296 << 10) + 65536 : RP
+    function Ke(ee, Qe) {
+      let je = ee.charCodeAt(Qe);
+      if (!Ae(je) || Qe + 1 == ee.length) return je;
+      let le = ee.charCodeAt(Qe + 1);
+      return ie(le) ? le - 56320 + (je - 55296 << 10) + 65536 : je
     }
 
-    function jP(PP) {
-      return PP >= 56320 && PP < 57344
+    function ie(ee) {
+      return ee >= 56320 && ee < 57344
     }
 
-    function vP(PP) {
-      return PP >= 55296 && PP < 56320
+    function Ae(ee) {
+      return ee >= 55296 && ee < 56320
     }
 
-    function yP(PP) {
-      return PP < 65536 ? 1 : 2
+    function we(ee) {
+      return ee < 65536 ? 1 : 2
     }
-    class zP {
-      lineAt(PP) {
-        if (PP < 0 || PP > this.length) throw new RangeError(`Invalid position ${PP} in document of length ${this.length}`);
-        return this.lineInner(PP, !1, 1, 0)
+    class fe {
+      lineAt(ee) {
+        if (ee < 0 || ee > this.length) throw new RangeError(`Invalid position ${ee} in document of length ${this.length}`);
+        return this.lineInner(ee, !1, 1, 0)
       }
-      line(PP) {
-        if (PP < 1 || PP > this.lines) throw new RangeError(`Invalid line number ${PP} in ${this.lines}-line document`);
-        return this.lineInner(PP, !0, 1, 0)
+      line(ee) {
+        if (ee < 1 || ee > this.lines) throw new RangeError(`Invalid line number ${ee} in ${this.lines}-line document`);
+        return this.lineInner(ee, !0, 1, 0)
       }
-      replace(PP, JP, RP) {
-        [PP, JP] = hP(this, PP, JP);
-        let AP = [];
-        return this.decompose(0, PP, AP, 2), RP.length && RP.decompose(0, RP.length, AP, 3), this.decompose(JP, this.length, AP, 1), xP.from(AP, this.length - (JP - PP) + RP.length)
+      replace(ee, Qe, je) {
+        [ee, Qe] = Ge(this, ee, Qe);
+        let le = [];
+        return this.decompose(0, ee, le, 2), je.length && je.decompose(0, je.length, le, 3), this.decompose(Qe, this.length, le, 1), Pe.from(le, this.length - (Qe - ee) + je.length)
       }
-      append(PP) {
-        return this.replace(this.length, this.length, PP)
+      append(ee) {
+        return this.replace(this.length, this.length, ee)
       }
-      slice(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [PP, JP] = hP(this, PP, JP);
-        let RP = [];
-        return this.decompose(PP, JP, RP, 0), xP.from(RP, JP - PP)
+      slice(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        [ee, Qe] = Ge(this, ee, Qe);
+        let je = [];
+        return this.decompose(ee, Qe, je, 0), Pe.from(je, Qe - ee)
       }
-      eq(PP) {
-        if (PP == this) return !0;
-        if (PP.length != this.length || PP.lines != this.lines) return !1;
-        let JP = this.scanIdentical(PP, 1),
-          RP = this.length - this.scanIdentical(PP, -1),
-          AP = new ZP(this),
-          fP = new ZP(PP);
-        for (let sP = JP, SP = JP;;) {
-          if (AP.next(sP), fP.next(sP), sP = 0, AP.lineBreak != fP.lineBreak || AP.done != fP.done || AP.value != fP.value) return !1;
-          if (SP += AP.value.length, AP.done || SP >= RP) return !0
+      eq(ee) {
+        if (ee == this) return !0;
+        if (ee.length != this.length || ee.lines != this.lines) return !1;
+        let Qe = this.scanIdentical(ee, 1),
+          je = this.length - this.scanIdentical(ee, -1),
+          le = new ce(this),
+          Me = new ce(ee);
+        for (let ae = Qe, Re = Qe;;) {
+          if (le.next(ae), Me.next(ae), ae = 0, le.lineBreak != Me.lineBreak || le.done != Me.done || le.value != Me.value) return !1;
+          if (Re += le.value.length, le.done || Re >= je) return !0
         }
       }
       iter() {
-        return new ZP(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
+        return new ce(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
       }
-      iterRange(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new nP(this, PP, JP)
+      iterRange(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        return new ve(this, ee, Qe)
       }
-      iterLines(PP, JP) {
-        let RP;
-        if (null == PP) RP = this.iter();
+      iterLines(ee, Qe) {
+        let je;
+        if (null == ee) je = this.iter();
         else {
-          null == JP && (JP = this.lines + 1);
-          let AP = this.line(PP).from;
-          RP = this.iterRange(AP, Math.max(AP, JP == this.lines + 1 ? this.length : JP <= 1 ? 0 : this.line(JP - 1).to))
+          null == Qe && (Qe = this.lines + 1);
+          let le = this.line(ee).from;
+          je = this.iterRange(le, Math.max(le, Qe == this.lines + 1 ? this.length : Qe <= 1 ? 0 : this.line(Qe - 1).to))
         }
-        return new DP(RP)
+        return new Se(je)
       }
       toString() {
         return this.sliceString(0)
       }
       toJSON() {
-        let PP = [];
-        return this.flatten(PP), PP
+        let ee = [];
+        return this.flatten(ee), ee
       }
       constructor() {}
-      static of (PP) {
-        if (0 == PP.length) throw new RangeError("A document must have at least one line");
-        return 1 != PP.length || PP[0] ? PP.length <= 32 ? new pP(PP) : xP.from(pP.split(PP, [])) : zP.empty
+      static of (ee) {
+        if (0 == ee.length) throw new RangeError("A document must have at least one line");
+        return 1 != ee.length || ee[0] ? ee.length <= 32 ? new Ne(ee) : Pe.from(Ne.split(ee, [])) : fe.empty
       }
     }
-    class pP extends zP {
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(PP) {
-          let JP = -1;
-          for (let RP of PP) JP += RP.length + 1;
-          return JP
-        }(PP);
-        super(), this.text = PP, this.length = JP
+    class Ne extends fe {
+      constructor(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(ee) {
+          let Qe = -1;
+          for (let je of ee) Qe += je.length + 1;
+          return Qe
+        }(ee);
+        super(), this.text = ee, this.length = Qe
       }
       get lines() {
         return this.text.length
@@ -183,629 +183,629 @@ export const modules = {
       get children() {
         return null
       }
-      lineInner(PP, JP, RP, AP) {
-        for (let fP = 0;; fP++) {
-          let sP = this.text[fP],
-            SP = AP + sP.length;
-          if ((JP ? RP : SP) >= PP) return new TP(AP, SP, RP, sP);
-          AP = SP + 1, RP++
+      lineInner(ee, Qe, je, le) {
+        for (let Me = 0;; Me++) {
+          let ae = this.text[Me],
+            Re = le + ae.length;
+          if ((Qe ? je : Re) >= ee) return new he(le, Re, je, ae);
+          le = Re + 1, je++
         }
       }
-      decompose(PP, JP, RP, AP) {
-        let fP = PP <= 0 && JP >= this.length ? this : new pP(HP(this.text, PP, JP), Math.min(JP, this.length) - Math.max(0, PP));
-        if (1 & AP) {
-          let PP = RP.pop(),
-            JP = LP(fP.text, PP.text.slice(), 0, fP.length);
-          if (JP.length <= 32) RP.push(new pP(JP, PP.length + fP.length));
+      decompose(ee, Qe, je, le) {
+        let Me = ee <= 0 && Qe >= this.length ? this : new Ne(pe(this.text, ee, Qe), Math.min(Qe, this.length) - Math.max(0, ee));
+        if (1 & le) {
+          let ee = je.pop(),
+            Qe = me(Me.text, ee.text.slice(), 0, Me.length);
+          if (Qe.length <= 32) je.push(new Ne(Qe, ee.length + Me.length));
           else {
-            let PP = JP.length >> 1;
-            RP.push(new pP(JP.slice(0, PP)), new pP(JP.slice(PP)))
+            let ee = Qe.length >> 1;
+            je.push(new Ne(Qe.slice(0, ee)), new Ne(Qe.slice(ee)))
           }
-        } else RP.push(fP)
+        } else je.push(Me)
       }
-      replace(PP, JP, RP) {
-        if (!(RP instanceof pP)) return super.replace(PP, JP, RP);
-        [PP, JP] = hP(this, PP, JP);
-        let AP = LP(this.text, LP(RP.text, HP(this.text, 0, PP)), JP),
-          fP = this.length + RP.length - (JP - PP);
-        return AP.length <= 32 ? new pP(AP, fP) : xP.from(pP.split(AP, []), fP)
+      replace(ee, Qe, je) {
+        if (!(je instanceof Ne)) return super.replace(ee, Qe, je);
+        [ee, Qe] = Ge(this, ee, Qe);
+        let le = me(this.text, me(je.text, pe(this.text, 0, ee)), Qe),
+          Me = this.length + je.length - (Qe - ee);
+        return le.length <= 32 ? new Ne(le, Me) : Pe.from(Ne.split(le, []), Me)
       }
-      sliceString(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [PP, JP] = hP(this, PP, JP);
-        let AP = "";
-        for (let fP = 0, sP = 0; fP <= JP && sP < this.text.length; sP++) {
-          let SP = this.text[sP],
-            GP = fP + SP.length;
-          fP > PP && sP && (AP += RP), PP < GP && JP > fP && (AP += SP.slice(Math.max(0, PP - fP), JP - fP)), fP = GP + 1
+      sliceString(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [ee, Qe] = Ge(this, ee, Qe);
+        let le = "";
+        for (let Me = 0, ae = 0; Me <= Qe && ae < this.text.length; ae++) {
+          let Re = this.text[ae],
+            ne = Me + Re.length;
+          Me > ee && ae && (le += je), ee < ne && Qe > Me && (le += Re.slice(Math.max(0, ee - Me), Qe - Me)), Me = ne + 1
         }
-        return AP
+        return le
       }
-      flatten(PP) {
-        for (let JP of this.text) PP.push(JP)
+      flatten(ee) {
+        for (let Qe of this.text) ee.push(Qe)
       }
       scanIdentical() {
         return 0
       }
-      static split(PP, JP) {
-        let RP = [],
-          AP = -1;
-        for (let fP of PP) RP.push(fP), AP += fP.length + 1, 32 == RP.length && (JP.push(new pP(RP, AP)), RP = [], AP = -1);
-        return AP > -1 && JP.push(new pP(RP, AP)), JP
+      static split(ee, Qe) {
+        let je = [],
+          le = -1;
+        for (let Me of ee) je.push(Me), le += Me.length + 1, 32 == je.length && (Qe.push(new Ne(je, le)), je = [], le = -1);
+        return le > -1 && Qe.push(new Ne(je, le)), Qe
       }
     }
-    class xP extends zP {
-      constructor(PP, JP) {
-        super(), this.children = PP, this.length = JP, this.lines = 0;
-        for (let RP of PP) this.lines += RP.lines
+    class Pe extends fe {
+      constructor(ee, Qe) {
+        super(), this.children = ee, this.length = Qe, this.lines = 0;
+        for (let je of ee) this.lines += je.lines
       }
-      lineInner(PP, JP, RP, AP) {
-        for (let fP = 0;; fP++) {
-          let sP = this.children[fP],
-            SP = AP + sP.length,
-            GP = RP + sP.lines - 1;
-          if ((JP ? GP : SP) >= PP) return sP.lineInner(PP, JP, RP, AP);
-          AP = SP + 1, RP = GP + 1
+      lineInner(ee, Qe, je, le) {
+        for (let Me = 0;; Me++) {
+          let ae = this.children[Me],
+            Re = le + ae.length,
+            ne = je + ae.lines - 1;
+          if ((Qe ? ne : Re) >= ee) return ae.lineInner(ee, Qe, je, le);
+          le = Re + 1, je = ne + 1
         }
       }
-      decompose(PP, JP, RP, AP) {
-        for (let fP = 0, sP = 0; sP <= JP && fP < this.children.length; fP++) {
-          let SP = this.children[fP],
-            GP = sP + SP.length;
-          if (PP <= GP && JP >= sP) {
-            let fP = AP & ((sP <= PP ? 1 : 0) | (GP >= JP ? 2 : 0));
-            sP >= PP && GP <= JP && !fP ? RP.push(SP) : SP.decompose(PP - sP, JP - sP, RP, fP)
+      decompose(ee, Qe, je, le) {
+        for (let Me = 0, ae = 0; ae <= Qe && Me < this.children.length; Me++) {
+          let Re = this.children[Me],
+            ne = ae + Re.length;
+          if (ee <= ne && Qe >= ae) {
+            let Me = le & ((ae <= ee ? 1 : 0) | (ne >= Qe ? 2 : 0));
+            ae >= ee && ne <= Qe && !Me ? je.push(Re) : Re.decompose(ee - ae, Qe - ae, je, Me)
           }
-          sP = GP + 1
+          ae = ne + 1
         }
       }
-      replace(PP, JP, RP) {
-        if ([PP, JP] = hP(this, PP, JP), RP.lines < this.lines)
-          for (let AP = 0, fP = 0; AP < this.children.length; AP++) {
-            let sP = this.children[AP],
-              SP = fP + sP.length;
-            if (PP >= fP && JP <= SP) {
-              let GP = sP.replace(PP - fP, JP - fP, RP),
-                lP = this.lines - sP.lines + GP.lines;
-              if (GP.lines < lP >> 4 && GP.lines > lP >> 6) {
-                let fP = this.children.slice();
-                return fP[AP] = GP, new xP(fP, this.length - (JP - PP) + RP.length)
+      replace(ee, Qe, je) {
+        if ([ee, Qe] = Ge(this, ee, Qe), je.lines < this.lines)
+          for (let le = 0, Me = 0; le < this.children.length; le++) {
+            let ae = this.children[le],
+              Re = Me + ae.length;
+            if (ee >= Me && Qe <= Re) {
+              let ne = ae.replace(ee - Me, Qe - Me, je),
+                Ye = this.lines - ae.lines + ne.lines;
+              if (ne.lines < Ye >> 4 && ne.lines > Ye >> 6) {
+                let Me = this.children.slice();
+                return Me[le] = ne, new Pe(Me, this.length - (Qe - ee) + je.length)
               }
-              return super.replace(fP, SP, GP)
+              return super.replace(Me, Re, ne)
             }
-            fP = SP + 1
+            Me = Re + 1
           }
-        return super.replace(PP, JP, RP)
+        return super.replace(ee, Qe, je)
       }
-      sliceString(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [PP, JP] = hP(this, PP, JP);
-        let AP = "";
-        for (let fP = 0, sP = 0; fP < this.children.length && sP <= JP; fP++) {
-          let SP = this.children[fP],
-            GP = sP + SP.length;
-          sP > PP && fP && (AP += RP), PP < GP && JP > sP && (AP += SP.sliceString(PP - sP, JP - sP, RP)), sP = GP + 1
+      sliceString(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [ee, Qe] = Ge(this, ee, Qe);
+        let le = "";
+        for (let Me = 0, ae = 0; Me < this.children.length && ae <= Qe; Me++) {
+          let Re = this.children[Me],
+            ne = ae + Re.length;
+          ae > ee && Me && (le += je), ee < ne && Qe > ae && (le += Re.sliceString(ee - ae, Qe - ae, je)), ae = ne + 1
         }
-        return AP
+        return le
       }
-      flatten(PP) {
-        for (let JP of this.children) JP.flatten(PP)
+      flatten(ee) {
+        for (let Qe of this.children) Qe.flatten(ee)
       }
-      scanIdentical(PP, JP) {
-        if (!(PP instanceof xP)) return 0;
-        let RP = 0,
-          [AP, fP, sP, SP] = JP > 0 ? [0, 0, this.children.length, PP.children.length] : [this.children.length - 1, PP.children.length - 1, -1, -1];
-        for (;; AP += JP, fP += JP) {
-          if (AP == sP || fP == SP) return RP;
-          let GP = this.children[AP],
-            lP = PP.children[fP];
-          if (GP != lP) return RP + GP.scanIdentical(lP, JP);
-          RP += GP.length + 1
+      scanIdentical(ee, Qe) {
+        if (!(ee instanceof Pe)) return 0;
+        let je = 0,
+          [le, Me, ae, Re] = Qe > 0 ? [0, 0, this.children.length, ee.children.length] : [this.children.length - 1, ee.children.length - 1, -1, -1];
+        for (;; le += Qe, Me += Qe) {
+          if (le == ae || Me == Re) return je;
+          let ne = this.children[le],
+            Ye = ee.children[Me];
+          if (ne != Ye) return je + ne.scanIdentical(Ye, Qe);
+          je += ne.length + 1
         }
       }
-      static from(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PP.reduce(((PP, JP) => PP + JP.length + 1), -1),
-          RP = 0;
-        for (let jP of PP) RP += jP.lines;
-        if (RP < 32) {
-          let RP = [];
-          for (let JP of PP) JP.flatten(RP);
-          return new pP(RP, JP)
+      static from(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee.reduce(((ee, Qe) => ee + Qe.length + 1), -1),
+          je = 0;
+        for (let ie of ee) je += ie.lines;
+        if (je < 32) {
+          let je = [];
+          for (let Qe of ee) Qe.flatten(je);
+          return new Ne(je, Qe)
         }
-        let AP = Math.max(32, RP >> 5),
-          fP = AP << 1,
-          sP = AP >> 1,
-          SP = [],
-          GP = 0,
-          lP = -1,
-          wP = [];
+        let le = Math.max(32, je >> 5),
+          Me = le << 1,
+          ae = le >> 1,
+          Re = [],
+          ne = 0,
+          Ye = -1,
+          re = [];
 
-        function IP(PP) {
-          let JP;
-          if (PP.lines > fP && PP instanceof xP)
-            for (let RP of PP.children) IP(RP);
-          else PP.lines > sP && (GP > sP || !GP) ? (gP(), SP.push(PP)) : PP instanceof pP && GP && (JP = wP[wP.length - 1]) instanceof pP && PP.lines + JP.lines <= 32 ? (GP += PP.lines, lP += PP.length + 1, wP[wP.length - 1] = new pP(JP.text.concat(PP.text), JP.length + 1 + PP.length)) : (GP + PP.lines > AP && gP(), GP += PP.lines, lP += PP.length + 1, wP.push(PP))
+        function oe(ee) {
+          let Qe;
+          if (ee.lines > Me && ee instanceof Pe)
+            for (let je of ee.children) oe(je);
+          else ee.lines > ae && (ne > ae || !ne) ? (Ke(), Re.push(ee)) : ee instanceof Ne && ne && (Qe = re[re.length - 1]) instanceof Ne && ee.lines + Qe.lines <= 32 ? (ne += ee.lines, Ye += ee.length + 1, re[re.length - 1] = new Ne(Qe.text.concat(ee.text), Qe.length + 1 + ee.length)) : (ne + ee.lines > le && Ke(), ne += ee.lines, Ye += ee.length + 1, re.push(ee))
         }
 
-        function gP() {
-          0 != GP && (SP.push(1 == wP.length ? wP[0] : xP.from(wP, lP)), lP = -1, GP = wP.length = 0)
+        function Ke() {
+          0 != ne && (Re.push(1 == re.length ? re[0] : Pe.from(re, Ye)), Ye = -1, ne = re.length = 0)
         }
-        for (let jP of PP) IP(jP);
-        return gP(), 1 == SP.length ? SP[0] : new xP(SP, JP)
+        for (let ie of ee) oe(ie);
+        return Ke(), 1 == Re.length ? Re[0] : new Pe(Re, Qe)
       }
     }
 
-    function LP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let fP = 0, sP = 0, SP = !0; sP < PP.length && fP <= AP; sP++) {
-        let GP = PP[sP],
-          lP = fP + GP.length;
-        lP >= RP && (lP > AP && (GP = GP.slice(0, AP - fP)), fP < RP && (GP = GP.slice(RP - fP)), SP ? (JP[JP.length - 1] += GP, SP = !1) : JP.push(GP)), fP = lP + 1
+    function me(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
+      for (let Me = 0, ae = 0, Re = !0; ae < ee.length && Me <= le; ae++) {
+        let ne = ee[ae],
+          Ye = Me + ne.length;
+        Ye >= je && (Ye > le && (ne = ne.slice(0, le - Me)), Me < je && (ne = ne.slice(je - Me)), Re ? (Qe[Qe.length - 1] += ne, Re = !1) : Qe.push(ne)), Me = Ye + 1
       }
-      return JP
+      return Qe
     }
 
-    function HP(PP, JP, RP) {
-      return LP(PP, [""], JP, RP)
+    function pe(ee, Qe, je) {
+      return me(ee, [""], Qe, je)
     }
-    zP.empty = new pP([""], 0);
-    class ZP {
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = JP, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [PP], this.offsets = [JP > 0 ? 1 : (PP instanceof pP ? PP.text.length : PP.children.length) << 1]
+    fe.empty = new Ne([""], 0);
+    class ce {
+      constructor(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.dir = Qe, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [ee], this.offsets = [Qe > 0 ? 1 : (ee instanceof Ne ? ee.text.length : ee.children.length) << 1]
       }
-      nextInner(PP, JP) {
+      nextInner(ee, Qe) {
         for (this.done = this.lineBreak = !1;;) {
-          let RP = this.nodes.length - 1,
-            AP = this.nodes[RP],
-            fP = this.offsets[RP],
-            sP = fP >> 1,
-            SP = AP instanceof pP ? AP.text.length : AP.children.length;
-          if (sP == (JP > 0 ? SP : 0)) {
-            if (0 == RP) return this.done = !0, this.value = "", this;
-            JP > 0 && this.offsets[RP - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & fP) == (JP > 0 ? 0 : 1)) {
-            if (this.offsets[RP] += JP, 0 == PP) return this.lineBreak = !0, this.value = "\n", this;
-            PP--
-          } else if (AP instanceof pP) {
-            let fP = AP.text[sP + (JP < 0 ? -1 : 0)];
-            if (this.offsets[RP] += JP, fP.length > Math.max(0, PP)) return this.value = 0 == PP ? fP : JP > 0 ? fP.slice(PP) : fP.slice(0, fP.length - PP), this;
-            PP -= fP.length
+          let je = this.nodes.length - 1,
+            le = this.nodes[je],
+            Me = this.offsets[je],
+            ae = Me >> 1,
+            Re = le instanceof Ne ? le.text.length : le.children.length;
+          if (ae == (Qe > 0 ? Re : 0)) {
+            if (0 == je) return this.done = !0, this.value = "", this;
+            Qe > 0 && this.offsets[je - 1]++, this.nodes.pop(), this.offsets.pop()
+          } else if ((1 & Me) == (Qe > 0 ? 0 : 1)) {
+            if (this.offsets[je] += Qe, 0 == ee) return this.lineBreak = !0, this.value = "\n", this;
+            ee--
+          } else if (le instanceof Ne) {
+            let Me = le.text[ae + (Qe < 0 ? -1 : 0)];
+            if (this.offsets[je] += Qe, Me.length > Math.max(0, ee)) return this.value = 0 == ee ? Me : Qe > 0 ? Me.slice(ee) : Me.slice(0, Me.length - ee), this;
+            ee -= Me.length
           } else {
-            let fP = AP.children[sP + (JP < 0 ? -1 : 0)];
-            PP > fP.length ? (PP -= fP.length, this.offsets[RP] += JP) : (JP < 0 && this.offsets[RP]--, this.nodes.push(fP), this.offsets.push(JP > 0 ? 1 : (fP instanceof pP ? fP.text.length : fP.children.length) << 1))
+            let Me = le.children[ae + (Qe < 0 ? -1 : 0)];
+            ee > Me.length ? (ee -= Me.length, this.offsets[je] += Qe) : (Qe < 0 && this.offsets[je]--, this.nodes.push(Me), this.offsets.push(Qe > 0 ? 1 : (Me instanceof Ne ? Me.text.length : Me.children.length) << 1))
           }
         }
       }
       next() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return PP < 0 && (this.nextInner(-PP, -this.dir), PP = this.value.length), this.nextInner(PP, this.dir)
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ee < 0 && (this.nextInner(-ee, -this.dir), ee = this.value.length), this.nextInner(ee, this.dir)
       }
     }
-    class nP {
-      constructor(PP, JP, RP) {
-        this.value = "", this.done = !1, this.cursor = new ZP(PP, JP > RP ? -1 : 1), this.pos = JP > RP ? PP.length : 0, this.from = Math.min(JP, RP), this.to = Math.max(JP, RP)
+    class ve {
+      constructor(ee, Qe, je) {
+        this.value = "", this.done = !1, this.cursor = new ce(ee, Qe > je ? -1 : 1), this.pos = Qe > je ? ee.length : 0, this.from = Math.min(Qe, je), this.to = Math.max(Qe, je)
       }
-      nextInner(PP, JP) {
-        if (JP < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        PP += Math.max(0, JP < 0 ? this.pos - this.to : this.from - this.pos);
-        let RP = JP < 0 ? this.pos - this.from : this.to - this.pos;
-        PP > RP && (PP = RP), RP -= PP;
+      nextInner(ee, Qe) {
+        if (Qe < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
+        ee += Math.max(0, Qe < 0 ? this.pos - this.to : this.from - this.pos);
+        let je = Qe < 0 ? this.pos - this.from : this.to - this.pos;
+        ee > je && (ee = je), je -= ee;
         let {
-          value: AP
-        } = this.cursor.next(PP);
-        return this.pos += (AP.length + PP) * JP, this.value = AP.length <= RP ? AP : JP < 0 ? AP.slice(AP.length - RP) : AP.slice(0, RP), this.done = !this.value, this
+          value: le
+        } = this.cursor.next(ee);
+        return this.pos += (le.length + ee) * Qe, this.value = le.length <= je ? le : Qe < 0 ? le.slice(le.length - je) : le.slice(0, je), this.done = !this.value, this
       }
       next() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return PP < 0 ? PP = Math.max(PP, this.from - this.pos) : PP > 0 && (PP = Math.min(PP, this.to - this.pos)), this.nextInner(PP, this.cursor.dir)
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ee < 0 ? ee = Math.max(ee, this.from - this.pos) : ee > 0 && (ee = Math.min(ee, this.to - this.pos)), this.nextInner(ee, this.cursor.dir)
       }
       get lineBreak() {
         return this.cursor.lineBreak && "" != this.value
       }
     }
-    class DP {
-      constructor(PP) {
-        this.inner = PP, this.afterBreak = !0, this.value = "", this.done = !1
+    class Se {
+      constructor(ee) {
+        this.inner = ee, this.afterBreak = !0, this.value = "", this.done = !1
       }
       next() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
           {
-            done: JP,
-            lineBreak: RP,
-            value: AP
-          } = this.inner.next(PP);
-        return JP && this.afterBreak ? (this.value = "", this.afterBreak = !1) : JP ? (this.done = !0, this.value = "") : RP ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = AP, this.afterBreak = !1), this
+            done: Qe,
+            lineBreak: je,
+            value: le
+          } = this.inner.next(ee);
+        return Qe && this.afterBreak ? (this.value = "", this.afterBreak = !1) : Qe ? (this.done = !0, this.value = "") : je ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = le, this.afterBreak = !1), this
       }
       get lineBreak() {
         return !1
       }
     }
-    "undefined" != typeof Symbol && (zP.prototype[Symbol.iterator] = function() {
+    "undefined" != typeof Symbol && (fe.prototype[Symbol.iterator] = function() {
       return this.iter()
-    }, ZP.prototype[Symbol.iterator] = nP.prototype[Symbol.iterator] = DP.prototype[Symbol.iterator] = function() {
+    }, ce.prototype[Symbol.iterator] = ve.prototype[Symbol.iterator] = Se.prototype[Symbol.iterator] = function() {
       return this
     });
-    class TP {
-      constructor(PP, JP, RP, AP) {
-        this.from = PP, this.to = JP, this.number = RP, this.text = AP
+    class he {
+      constructor(ee, Qe, je, le) {
+        this.from = ee, this.to = Qe, this.number = je, this.text = le
       }
       get length() {
         return this.to - this.from
       }
     }
 
-    function hP(PP, JP, RP) {
-      return [JP = Math.max(0, Math.min(PP.length, JP)), Math.max(JP, Math.min(PP.length, RP))]
+    function Ge(ee, Qe, je) {
+      return [Qe = Math.max(0, Math.min(ee.length, Qe)), Math.max(Qe, Math.min(ee.length, je))]
     }
 
-    function aP(PP, JP) {
-      return lP(PP, JP, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function Fe(ee, Qe) {
+      return Ye(ee, Qe, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function YP(PP, JP) {
-      let RP = PP.charCodeAt(JP);
-      if (!((AP = RP) >= 55296 && AP < 56320) || JP + 1 == PP.length) return RP;
-      var AP;
-      let fP = PP.charCodeAt(JP + 1);
-      return function(PP) {
-        return PP >= 56320 && PP < 57344
-      }(fP) ? fP - 56320 + (RP - 55296 << 10) + 65536 : RP
+    function ge(ee, Qe) {
+      let je = ee.charCodeAt(Qe);
+      if (!((le = je) >= 55296 && le < 56320) || Qe + 1 == ee.length) return je;
+      var le;
+      let Me = ee.charCodeAt(Qe + 1);
+      return function(ee) {
+        return ee >= 56320 && ee < 57344
+      }(Me) ? Me - 56320 + (je - 55296 << 10) + 65536 : je
     }
 
-    function iP(PP) {
-      return PP <= 65535 ? String.fromCharCode(PP) : (PP -= 65536, String.fromCharCode(55296 + (PP >> 10), 56320 + (1023 & PP)))
+    function te(ee) {
+      return ee <= 65535 ? String.fromCharCode(ee) : (ee -= 65536, String.fromCharCode(55296 + (ee >> 10), 56320 + (1023 & ee)))
     }
 
-    function WP(PP) {
-      return PP < 65536 ? 1 : 2
+    function Be(ee) {
+      return ee < 65536 ? 1 : 2
     }
-    const mP = /\r\n?|\n/;
-    var OP = function(PP) {
-      return PP[PP.Simple = 0] = "Simple", PP[PP.TrackDel = 1] = "TrackDel", PP[PP.TrackBefore = 2] = "TrackBefore", PP[PP.TrackAfter = 3] = "TrackAfter", PP
-    }(OP || (OP = {}));
-    class rP {
-      constructor(PP) {
-        this.sections = PP
+    const ze = /\r\n?|\n/;
+    var Le = function(ee) {
+      return ee[ee.Simple = 0] = "Simple", ee[ee.TrackDel = 1] = "TrackDel", ee[ee.TrackBefore = 2] = "TrackBefore", ee[ee.TrackAfter = 3] = "TrackAfter", ee
+    }(Le || (Le = {}));
+    class Te {
+      constructor(ee) {
+        this.sections = ee
       }
       get length() {
-        let PP = 0;
-        for (let JP = 0; JP < this.sections.length; JP += 2) PP += this.sections[JP];
-        return PP
+        let ee = 0;
+        for (let Qe = 0; Qe < this.sections.length; Qe += 2) ee += this.sections[Qe];
+        return ee
       }
       get newLength() {
-        let PP = 0;
-        for (let JP = 0; JP < this.sections.length; JP += 2) {
-          let RP = this.sections[JP + 1];
-          PP += RP < 0 ? this.sections[JP] : RP
+        let ee = 0;
+        for (let Qe = 0; Qe < this.sections.length; Qe += 2) {
+          let je = this.sections[Qe + 1];
+          ee += je < 0 ? this.sections[Qe] : je
         }
-        return PP
+        return ee
       }
       get empty() {
         return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
       }
-      iterGaps(PP) {
-        for (let JP = 0, RP = 0, AP = 0; JP < this.sections.length;) {
-          let fP = this.sections[JP++],
-            sP = this.sections[JP++];
-          sP < 0 ? (PP(RP, AP, fP), AP += fP) : AP += sP, RP += fP
+      iterGaps(ee) {
+        for (let Qe = 0, je = 0, le = 0; Qe < this.sections.length;) {
+          let Me = this.sections[Qe++],
+            ae = this.sections[Qe++];
+          ae < 0 ? (ee(je, le, Me), le += Me) : le += ae, je += Me
         }
       }
-      iterChangedRanges(PP) {
-        cP(this, PP, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChangedRanges(ee) {
+        We(this, ee, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get invertedDesc() {
-        let PP = [];
-        for (let JP = 0; JP < this.sections.length;) {
-          let RP = this.sections[JP++],
-            AP = this.sections[JP++];
-          AP < 0 ? PP.push(RP, AP) : PP.push(AP, RP)
+        let ee = [];
+        for (let Qe = 0; Qe < this.sections.length;) {
+          let je = this.sections[Qe++],
+            le = this.sections[Qe++];
+          le < 0 ? ee.push(je, le) : ee.push(le, je)
         }
-        return new rP(PP)
+        return new Te(ee)
       }
-      composeDesc(PP) {
-        return this.empty ? PP : PP.empty ? this : kP(this, PP)
+      composeDesc(ee) {
+        return this.empty ? ee : ee.empty ? this : ye(this, ee)
       }
-      mapDesc(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return PP.empty ? this : FP(this, PP, JP)
+      mapDesc(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return ee.empty ? this : Ce(this, ee, Qe)
       }
-      mapPos(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : OP.Simple,
-          AP = 0,
-          fP = 0;
-        for (let sP = 0; sP < this.sections.length;) {
-          let SP = this.sections[sP++],
-            GP = this.sections[sP++],
-            lP = AP + SP;
-          if (GP < 0) {
-            if (lP > PP) return fP + (PP - AP);
-            fP += SP
+      mapPos(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Le.Simple,
+          le = 0,
+          Me = 0;
+        for (let ae = 0; ae < this.sections.length;) {
+          let Re = this.sections[ae++],
+            ne = this.sections[ae++],
+            Ye = le + Re;
+          if (ne < 0) {
+            if (Ye > ee) return Me + (ee - le);
+            Me += Re
           } else {
-            if (RP != OP.Simple && lP >= PP && (RP == OP.TrackDel && AP < PP && lP > PP || RP == OP.TrackBefore && AP < PP || RP == OP.TrackAfter && lP > PP)) return null;
-            if (lP > PP || lP == PP && JP < 0 && !SP) return PP == AP || JP < 0 ? fP : fP + GP;
-            fP += GP
+            if (je != Le.Simple && Ye >= ee && (je == Le.TrackDel && le < ee && Ye > ee || je == Le.TrackBefore && le < ee || je == Le.TrackAfter && Ye > ee)) return null;
+            if (Ye > ee || Ye == ee && Qe < 0 && !Re) return ee == le || Qe < 0 ? Me : Me + ne;
+            Me += ne
           }
-          AP = lP
+          le = Ye
         }
-        if (PP > AP) throw new RangeError(`Position ${PP} is out of range for changeset of length ${AP}`);
-        return fP
+        if (ee > le) throw new RangeError(`Position ${ee} is out of range for changeset of length ${le}`);
+        return Me
       }
-      touchesRange(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PP;
-        for (let RP = 0, AP = 0; RP < this.sections.length && AP <= JP;) {
-          let fP = AP + this.sections[RP++];
-          if (this.sections[RP++] >= 0 && AP <= JP && fP >= PP) return !(AP < PP && fP > JP) || "cover";
-          AP = fP
+      touchesRange(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee;
+        for (let je = 0, le = 0; je < this.sections.length && le <= Qe;) {
+          let Me = le + this.sections[je++];
+          if (this.sections[je++] >= 0 && le <= Qe && Me >= ee) return !(le < ee && Me > Qe) || "cover";
+          le = Me
         }
         return !1
       }
       toString() {
-        let PP = "";
-        for (let JP = 0; JP < this.sections.length;) {
-          let RP = this.sections[JP++],
-            AP = this.sections[JP++];
-          PP += (PP ? " " : "") + RP + (AP >= 0 ? ":" + AP : "")
+        let ee = "";
+        for (let Qe = 0; Qe < this.sections.length;) {
+          let je = this.sections[Qe++],
+            le = this.sections[Qe++];
+          ee += (ee ? " " : "") + je + (le >= 0 ? ":" + le : "")
         }
-        return PP
+        return ee
       }
       toJSON() {
         return this.sections
       }
-      static fromJSON(PP) {
-        if (!Array.isArray(PP) || PP.length % 2 || PP.some((PP => "number" != typeof PP))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new rP(PP)
+      static fromJSON(ee) {
+        if (!Array.isArray(ee) || ee.length % 2 || ee.some((ee => "number" != typeof ee))) throw new RangeError("Invalid JSON representation of ChangeDesc");
+        return new Te(ee)
       }
-      static create(PP) {
-        return new rP(PP)
+      static create(ee) {
+        return new Te(ee)
       }
     }
-    class XP extends rP {
-      constructor(PP, JP) {
-        super(PP), this.inserted = JP
+    class Ue extends Te {
+      constructor(ee, Qe) {
+        super(ee), this.inserted = Qe
       }
-      apply(PP) {
-        if (this.length != PP.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return cP(this, ((JP, RP, AP, fP, sP) => PP = PP.replace(AP, AP + (RP - JP), sP)), !1), PP
+      apply(ee) {
+        if (this.length != ee.length) throw new RangeError("Applying change set to a document with the wrong length");
+        return We(this, ((Qe, je, le, Me, ae) => ee = ee.replace(le, le + (je - Qe), ae)), !1), ee
       }
-      mapDesc(PP) {
-        return FP(this, PP, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
+      mapDesc(ee) {
+        return Ce(this, ee, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
       }
-      invert(PP) {
-        let JP = this.sections.slice(),
-          RP = [];
-        for (let AP = 0, fP = 0; AP < JP.length; AP += 2) {
-          let sP = JP[AP],
-            SP = JP[AP + 1];
-          if (SP >= 0) {
-            JP[AP] = SP, JP[AP + 1] = sP;
-            let GP = AP >> 1;
-            for (; RP.length < GP;) RP.push(zP.empty);
-            RP.push(sP ? PP.slice(fP, fP + sP) : zP.empty)
+      invert(ee) {
+        let Qe = this.sections.slice(),
+          je = [];
+        for (let le = 0, Me = 0; le < Qe.length; le += 2) {
+          let ae = Qe[le],
+            Re = Qe[le + 1];
+          if (Re >= 0) {
+            Qe[le] = Re, Qe[le + 1] = ae;
+            let ne = le >> 1;
+            for (; je.length < ne;) je.push(fe.empty);
+            je.push(ae ? ee.slice(Me, Me + ae) : fe.empty)
           }
-          fP += sP
+          Me += ae
         }
-        return new XP(JP, RP)
+        return new Ue(Qe, je)
       }
-      compose(PP) {
-        return this.empty ? PP : PP.empty ? this : kP(this, PP, !0)
+      compose(ee) {
+        return this.empty ? ee : ee.empty ? this : ye(this, ee, !0)
       }
-      map(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return PP.empty ? this : FP(this, PP, JP, !0)
+      map(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return ee.empty ? this : Ce(this, ee, Qe, !0)
       }
-      iterChanges(PP) {
-        cP(this, PP, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChanges(ee) {
+        We(this, ee, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get desc() {
-        return rP.create(this.sections)
+        return Te.create(this.sections)
       }
-      filter(PP) {
-        let JP = [],
-          RP = [],
-          AP = [],
-          fP = new qP(this);
-        PP: for (let sP = 0, SP = 0;;) {
-          let GP = sP == PP.length ? 1e9 : PP[sP++];
-          for (; SP < GP || SP == GP && 0 == fP.len;) {
-            if (fP.done) break PP;
-            let PP = Math.min(fP.len, GP - SP);
-            oP(AP, PP, -1);
-            let sP = -1 == fP.ins ? -1 : 0 == fP.off ? fP.ins : 0;
-            oP(JP, PP, sP), sP > 0 && NP(RP, JP, fP.text), fP.forward(PP), SP += PP
+      filter(ee) {
+        let Qe = [],
+          je = [],
+          le = [],
+          Me = new Ie(this);
+        ee: for (let ae = 0, Re = 0;;) {
+          let ne = ae == ee.length ? 1e9 : ee[ae++];
+          for (; Re < ne || Re == ne && 0 == Me.len;) {
+            if (Me.done) break ee;
+            let ee = Math.min(Me.len, ne - Re);
+            qe(le, ee, -1);
+            let ae = -1 == Me.ins ? -1 : 0 == Me.off ? Me.ins : 0;
+            qe(Qe, ee, ae), ae > 0 && Je(je, Qe, Me.text), Me.forward(ee), Re += ee
           }
-          let lP = PP[sP++];
-          for (; SP < lP;) {
-            if (fP.done) break PP;
-            let PP = Math.min(fP.len, lP - SP);
-            oP(JP, PP, -1), oP(AP, PP, -1 == fP.ins ? -1 : 0 == fP.off ? fP.ins : 0), fP.forward(PP), SP += PP
+          let Ye = ee[ae++];
+          for (; Re < Ye;) {
+            if (Me.done) break ee;
+            let ee = Math.min(Me.len, Ye - Re);
+            qe(Qe, ee, -1), qe(le, ee, -1 == Me.ins ? -1 : 0 == Me.off ? Me.ins : 0), Me.forward(ee), Re += ee
           }
         }
         return {
-          changes: new XP(JP, RP),
-          filtered: rP.create(AP)
+          changes: new Ue(Qe, je),
+          filtered: Te.create(le)
         }
       }
       toJSON() {
-        let PP = [];
-        for (let JP = 0; JP < this.sections.length; JP += 2) {
-          let RP = this.sections[JP],
-            AP = this.sections[JP + 1];
-          AP < 0 ? PP.push(RP) : 0 == AP ? PP.push([RP]) : PP.push([RP].concat(this.inserted[JP >> 1].toJSON()))
+        let ee = [];
+        for (let Qe = 0; Qe < this.sections.length; Qe += 2) {
+          let je = this.sections[Qe],
+            le = this.sections[Qe + 1];
+          le < 0 ? ee.push(je) : 0 == le ? ee.push([je]) : ee.push([je].concat(this.inserted[Qe >> 1].toJSON()))
         }
-        return PP
+        return ee
       }
-      static of (PP, JP, RP) {
-        let AP = [],
-          fP = [],
-          sP = 0,
-          SP = null;
+      static of (ee, Qe, je) {
+        let le = [],
+          Me = [],
+          ae = 0,
+          Re = null;
 
-        function GP() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !AP.length) return;
-          sP < JP && oP(AP, JP - sP, -1);
-          let PP = new XP(AP, fP);
-          SP = SP ? SP.compose(PP.map(SP)) : PP, AP = [], fP = [], sP = 0
+        function ne() {
+          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !le.length) return;
+          ae < Qe && qe(le, Qe - ae, -1);
+          let ee = new Ue(le, Me);
+          Re = Re ? Re.compose(ee.map(Re)) : ee, le = [], Me = [], ae = 0
         }
-        return function PP(lP) {
-          if (Array.isArray(lP))
-            for (let JP of lP) PP(JP);
-          else if (lP instanceof XP) {
-            if (lP.length != JP) throw new RangeError(`Mismatched change set length (got ${lP.length}, expected ${JP})`);
-            GP(), SP = SP ? SP.compose(lP.map(SP)) : lP
+        return function ee(Ye) {
+          if (Array.isArray(Ye))
+            for (let Qe of Ye) ee(Qe);
+          else if (Ye instanceof Ue) {
+            if (Ye.length != Qe) throw new RangeError(`Mismatched change set length (got ${Ye.length}, expected ${Qe})`);
+            ne(), Re = Re ? Re.compose(Ye.map(Re)) : Ye
           } else {
             let {
-              from: PP,
-              to: SP = PP,
-              insert: wP
-            } = lP;
-            if (PP > SP || PP < 0 || SP > JP) throw new RangeError(`Invalid change range ${PP} to ${SP} (in doc of length ${JP})`);
-            let IP = wP ? "string" == typeof wP ? zP.of(wP.split(RP || mP)) : wP : zP.empty,
-              gP = IP.length;
-            if (PP == SP && 0 == gP) return;
-            PP < sP && GP(), PP > sP && oP(AP, PP - sP, -1), oP(AP, SP - PP, gP), NP(fP, AP, IP), sP = SP
+              from: ee,
+              to: Re = ee,
+              insert: re
+            } = Ye;
+            if (ee > Re || ee < 0 || Re > Qe) throw new RangeError(`Invalid change range ${ee} to ${Re} (in doc of length ${Qe})`);
+            let oe = re ? "string" == typeof re ? fe.of(re.split(je || ze)) : re : fe.empty,
+              Ke = oe.length;
+            if (ee == Re && 0 == Ke) return;
+            ee < ae && ne(), ee > ae && qe(le, ee - ae, -1), qe(le, Re - ee, Ke), Je(Me, le, oe), ae = Re
           }
-        }(PP), GP(!SP), SP
+        }(ee), ne(!Re), Re
       }
-      static empty(PP) {
-        return new XP(PP ? [PP, -1] : [], [])
+      static empty(ee) {
+        return new Ue(ee ? [ee, -1] : [], [])
       }
-      static fromJSON(PP) {
-        if (!Array.isArray(PP)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let JP = [],
-          RP = [];
-        for (let AP = 0; AP < PP.length; AP++) {
-          let fP = PP[AP];
-          if ("number" == typeof fP) JP.push(fP, -1);
+      static fromJSON(ee) {
+        if (!Array.isArray(ee)) throw new RangeError("Invalid JSON representation of ChangeSet");
+        let Qe = [],
+          je = [];
+        for (let le = 0; le < ee.length; le++) {
+          let Me = ee[le];
+          if ("number" == typeof Me) Qe.push(Me, -1);
           else {
-            if (!Array.isArray(fP) || "number" != typeof fP[0] || fP.some(((PP, JP) => JP && "string" != typeof PP))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == fP.length) JP.push(fP[0], 0);
+            if (!Array.isArray(Me) || "number" != typeof Me[0] || Me.some(((ee, Qe) => Qe && "string" != typeof ee))) throw new RangeError("Invalid JSON representation of ChangeSet");
+            if (1 == Me.length) Qe.push(Me[0], 0);
             else {
-              for (; RP.length < AP;) RP.push(zP.empty);
-              RP[AP] = zP.of(fP.slice(1)), JP.push(fP[0], RP[AP].length)
+              for (; je.length < le;) je.push(fe.empty);
+              je[le] = fe.of(Me.slice(1)), Qe.push(Me[0], je[le].length)
             }
           }
         }
-        return new XP(JP, RP)
+        return new Ue(Qe, je)
       }
-      static createSet(PP, JP) {
-        return new XP(PP, JP)
+      static createSet(ee, Qe) {
+        return new Ue(ee, Qe)
       }
     }
 
-    function oP(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == JP && RP <= 0) return;
-      let fP = PP.length - 2;
-      fP >= 0 && RP <= 0 && RP == PP[fP + 1] ? PP[fP] += JP : fP >= 0 && 0 == JP && 0 == PP[fP] ? PP[fP + 1] += RP : AP ? (PP[fP] += JP, PP[fP + 1] += RP) : PP.push(JP, RP)
+    function qe(ee, Qe, je) {
+      let le = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (0 == Qe && je <= 0) return;
+      let Me = ee.length - 2;
+      Me >= 0 && je <= 0 && je == ee[Me + 1] ? ee[Me] += Qe : Me >= 0 && 0 == Qe && 0 == ee[Me] ? ee[Me + 1] += je : le ? (ee[Me] += Qe, ee[Me + 1] += je) : ee.push(Qe, je)
     }
 
-    function NP(PP, JP, RP) {
-      if (0 == RP.length) return;
-      let AP = JP.length - 2 >> 1;
-      if (AP < PP.length) PP[PP.length - 1] = PP[PP.length - 1].append(RP);
+    function Je(ee, Qe, je) {
+      if (0 == je.length) return;
+      let le = Qe.length - 2 >> 1;
+      if (le < ee.length) ee[ee.length - 1] = ee[ee.length - 1].append(je);
       else {
-        for (; PP.length < AP;) PP.push(zP.empty);
-        PP.push(RP)
+        for (; ee.length < le;) ee.push(fe.empty);
+        ee.push(je)
       }
     }
 
-    function cP(PP, JP, RP) {
-      let AP = PP.inserted;
-      for (let fP = 0, sP = 0, SP = 0; SP < PP.sections.length;) {
-        let GP = PP.sections[SP++],
-          lP = PP.sections[SP++];
-        if (lP < 0) fP += GP, sP += GP;
+    function We(ee, Qe, je) {
+      let le = ee.inserted;
+      for (let Me = 0, ae = 0, Re = 0; Re < ee.sections.length;) {
+        let ne = ee.sections[Re++],
+          Ye = ee.sections[Re++];
+        if (Ye < 0) Me += ne, ae += ne;
         else {
-          let wP = fP,
-            IP = sP,
-            gP = zP.empty;
-          for (; wP += GP, IP += lP, lP && AP && (gP = gP.append(AP[SP - 2 >> 1])), !(RP || SP == PP.sections.length || PP.sections[SP + 1] < 0);) GP = PP.sections[SP++], lP = PP.sections[SP++];
-          JP(fP, wP, sP, IP, gP), fP = wP, sP = IP
+          let re = Me,
+            oe = ae,
+            Ke = fe.empty;
+          for (; re += ne, oe += Ye, Ye && le && (Ke = Ke.append(le[Re - 2 >> 1])), !(je || Re == ee.sections.length || ee.sections[Re + 1] < 0);) ne = ee.sections[Re++], Ye = ee.sections[Re++];
+          Qe(Me, re, ae, oe, Ke), Me = re, ae = oe
         }
       }
     }
 
-    function FP(PP, JP, RP) {
-      let AP = [],
-        fP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        sP = new qP(PP),
-        SP = new qP(JP),
-        GP = 0;
-      for (let lP = -1;;) {
-        if (++GP > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (sP.done && SP.len || SP.done && sP.len) throw new Error("Mismatched change set lengths");
-        if (-1 == sP.ins && -1 == SP.ins) {
-          let PP = Math.min(sP.len, SP.len);
-          oP(AP, PP, -1), sP.forward(PP), SP.forward(PP)
-        } else if (SP.ins >= 0 && (sP.ins < 0 || lP == sP.i || 0 == sP.off && (SP.len < sP.len || SP.len == sP.len && !RP))) {
-          let PP = SP.len;
-          for (oP(AP, SP.ins, -1); PP;) {
-            if (++GP > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let JP = Math.min(sP.len, PP);
-            sP.ins >= 0 && lP < sP.i && sP.len <= JP && (oP(AP, 0, sP.ins), fP && NP(fP, AP, sP.text), lP = sP.i), sP.forward(JP), PP -= JP
+    function Ce(ee, Qe, je) {
+      let le = [],
+        Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
+        ae = new Ie(ee),
+        Re = new Ie(Qe),
+        ne = 0;
+      for (let Ye = -1;;) {
+        if (++ne > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
+        if (ae.done && Re.len || Re.done && ae.len) throw new Error("Mismatched change set lengths");
+        if (-1 == ae.ins && -1 == Re.ins) {
+          let ee = Math.min(ae.len, Re.len);
+          qe(le, ee, -1), ae.forward(ee), Re.forward(ee)
+        } else if (Re.ins >= 0 && (ae.ins < 0 || Ye == ae.i || 0 == ae.off && (Re.len < ae.len || Re.len == ae.len && !je))) {
+          let ee = Re.len;
+          for (qe(le, Re.ins, -1); ee;) {
+            if (++ne > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
+            let Qe = Math.min(ae.len, ee);
+            ae.ins >= 0 && Ye < ae.i && ae.len <= Qe && (qe(le, 0, ae.ins), Me && Je(Me, le, ae.text), Ye = ae.i), ae.forward(Qe), ee -= Qe
           }
-          SP.next()
+          Re.next()
         } else {
-          if (!(sP.ins >= 0)) {
-            if (sP.done && SP.done) return fP ? XP.createSet(AP, fP) : rP.create(AP);
+          if (!(ae.ins >= 0)) {
+            if (ae.done && Re.done) return Me ? Ue.createSet(le, Me) : Te.create(le);
             throw new Error("Mismatched change set lengths")
           } {
-            let PP = 0,
-              JP = sP.len;
-            for (; JP;) {
-              if (++GP > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == SP.ins) {
-                let RP = Math.min(JP, SP.len);
-                PP += RP, JP -= RP, SP.forward(RP)
+            let ee = 0,
+              Qe = ae.len;
+            for (; Qe;) {
+              if (++ne > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
+              if (-1 == Re.ins) {
+                let je = Math.min(Qe, Re.len);
+                ee += je, Qe -= je, Re.forward(je)
               } else {
-                if (!(0 == SP.ins && SP.len < JP)) break;
-                JP -= SP.len, SP.next()
+                if (!(0 == Re.ins && Re.len < Qe)) break;
+                Qe -= Re.len, Re.next()
               }
             }
-            oP(AP, PP, lP < sP.i ? sP.ins : 0), fP && lP < sP.i && NP(fP, AP, sP.text), lP = sP.i, sP.forward(sP.len - JP)
+            qe(le, ee, Ye < ae.i ? ae.ins : 0), Me && Ye < ae.i && Je(Me, le, ae.text), Ye = ae.i, ae.forward(ae.len - Qe)
           }
         }
       }
     }
 
-    function kP(PP, JP) {
-      let RP = [],
-        AP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        fP = new qP(PP),
-        sP = new qP(JP),
-        SP = 0;
-      for (let GP = !1;;) {
-        if (++SP > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (fP.done && sP.done) return AP ? XP.createSet(RP, AP) : rP.create(RP);
-        if (0 == fP.ins) oP(RP, fP.len, 0, GP), fP.next();
-        else if (0 != sP.len || sP.done) {
-          if (fP.done || sP.done) throw new Error("Mismatched change set lengths");
+    function ye(ee, Qe) {
+      let je = [],
+        le = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
+        Me = new Ie(ee),
+        ae = new Ie(Qe),
+        Re = 0;
+      for (let ne = !1;;) {
+        if (++Re > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
+        if (Me.done && ae.done) return le ? Ue.createSet(je, le) : Te.create(je);
+        if (0 == Me.ins) qe(je, Me.len, 0, ne), Me.next();
+        else if (0 != ae.len || ae.done) {
+          if (Me.done || ae.done) throw new Error("Mismatched change set lengths");
           {
-            let PP = Math.min(fP.len2, sP.len),
-              JP = RP.length;
-            if (-1 == fP.ins) {
-              let JP = -1 == sP.ins ? -1 : sP.off ? 0 : sP.ins;
-              oP(RP, PP, JP, GP), AP && JP && NP(AP, RP, sP.text)
-            } else - 1 == sP.ins ? (oP(RP, fP.off ? 0 : fP.len, PP, GP), AP && NP(AP, RP, fP.textBit(PP))) : (oP(RP, fP.off ? 0 : fP.len, sP.off ? 0 : sP.ins, GP), AP && !sP.off && NP(AP, RP, sP.text));
-            GP = (fP.ins > PP || sP.ins >= 0 && sP.len > PP) && (GP || RP.length > JP), fP.forward2(PP), sP.forward(PP)
+            let ee = Math.min(Me.len2, ae.len),
+              Qe = je.length;
+            if (-1 == Me.ins) {
+              let Qe = -1 == ae.ins ? -1 : ae.off ? 0 : ae.ins;
+              qe(je, ee, Qe, ne), le && Qe && Je(le, je, ae.text)
+            } else - 1 == ae.ins ? (qe(je, Me.off ? 0 : Me.len, ee, ne), le && Je(le, je, Me.textBit(ee))) : (qe(je, Me.off ? 0 : Me.len, ae.off ? 0 : ae.ins, ne), le && !ae.off && Je(le, je, ae.text));
+            ne = (Me.ins > ee || ae.ins >= 0 && ae.len > ee) && (ne || je.length > Qe), Me.forward2(ee), ae.forward(ee)
           }
-        } else oP(RP, 0, sP.ins, GP), AP && NP(AP, RP, sP.text), sP.next()
+        } else qe(je, 0, ae.ins, ne), le && Je(le, je, ae.text), ae.next()
       }
     }
-    class qP {
-      constructor(PP) {
-        this.set = PP, this.i = 0, this.next()
+    class Ie {
+      constructor(ee) {
+        this.set = ee, this.i = 0, this.next()
       }
       next() {
         let {
-          sections: PP
+          sections: ee
         } = this.set;
-        this.i < PP.length ? (this.len = PP[this.i++], this.ins = PP[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
+        this.i < ee.length ? (this.len = ee[this.i++], this.ins = ee[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
       }
       get done() {
         return -2 == this.ins
@@ -815,26 +815,26 @@ export const modules = {
       }
       get text() {
         let {
-          inserted: PP
-        } = this.set, JP = this.i - 2 >> 1;
-        return JP >= PP.length ? zP.empty : PP[JP]
+          inserted: ee
+        } = this.set, Qe = this.i - 2 >> 1;
+        return Qe >= ee.length ? fe.empty : ee[Qe]
       }
-      textBit(PP) {
+      textBit(ee) {
         let {
-          inserted: JP
-        } = this.set, RP = this.i - 2 >> 1;
-        return RP >= JP.length && !PP ? zP.empty : JP[RP].slice(this.off, null == PP ? void 0 : this.off + PP)
+          inserted: Qe
+        } = this.set, je = this.i - 2 >> 1;
+        return je >= Qe.length && !ee ? fe.empty : Qe[je].slice(this.off, null == ee ? void 0 : this.off + ee)
       }
-      forward(PP) {
-        PP == this.len ? this.next() : (this.len -= PP, this.off += PP)
+      forward(ee) {
+        ee == this.len ? this.next() : (this.len -= ee, this.off += ee)
       }
-      forward2(PP) {
-        -1 == this.ins ? this.forward(PP) : PP == this.ins ? this.next() : (this.ins -= PP, this.off += PP)
+      forward2(ee) {
+        -1 == this.ins ? this.forward(ee) : ee == this.ins ? this.next() : (this.ins -= ee, this.off += ee)
       }
     }
-    class eP {
-      constructor(PP, JP, RP) {
-        this.from = PP, this.to = JP, this.flags = RP
+    class He {
+      constructor(ee, Qe, je) {
+        this.from = ee, this.to = Qe, this.flags = je
       }
       get anchor() {
         return 32 & this.flags ? this.to : this.from
@@ -849,27 +849,27 @@ export const modules = {
         return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
       }
       get bidiLevel() {
-        let PP = 7 & this.flags;
-        return 7 == PP ? null : PP
+        let ee = 7 & this.flags;
+        return 7 == ee ? null : ee
       }
       get goalColumn() {
-        let PP = this.flags >> 6;
-        return 16777215 == PP ? void 0 : PP
+        let ee = this.flags >> 6;
+        return 16777215 == ee ? void 0 : ee
       }
-      map(PP) {
-        let JP, RP, AP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? JP = RP = PP.mapPos(this.from, AP) : (JP = PP.mapPos(this.from, 1), RP = PP.mapPos(this.to, -1)), JP == this.from && RP == this.to ? this : new eP(JP, RP, this.flags)
+      map(ee) {
+        let Qe, je, le = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return this.empty ? Qe = je = ee.mapPos(this.from, le) : (Qe = ee.mapPos(this.from, 1), je = ee.mapPos(this.to, -1)), Qe == this.from && je == this.to ? this : new He(Qe, je, this.flags)
       }
-      extend(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PP,
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (PP <= this.anchor && JP >= this.anchor) return dP.range(PP, JP, void 0, void 0, RP);
-        let AP = Math.abs(PP - this.anchor) > Math.abs(JP - this.anchor) ? PP : JP;
-        return dP.range(this.anchor, AP, void 0, void 0, RP)
+      extend(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee,
+          je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (ee <= this.anchor && Qe >= this.anchor) return se.range(ee, Qe, void 0, void 0, je);
+        let le = Math.abs(ee - this.anchor) > Math.abs(Qe - this.anchor) ? ee : Qe;
+        return se.range(this.anchor, le, void 0, void 0, je)
       }
-      eq(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == PP.anchor && this.head == PP.head && this.goalColumn == PP.goalColumn && (!JP || !this.empty || this.assoc == PP.assoc)
+      eq(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.anchor == ee.anchor && this.head == ee.head && this.goalColumn == ee.goalColumn && (!Qe || !this.empty || this.assoc == ee.assoc)
       }
       toJSON() {
         return {
@@ -877,447 +877,447 @@ export const modules = {
           head: this.head
         }
       }
-      static fromJSON(PP) {
-        if (!PP || "number" != typeof PP.anchor || "number" != typeof PP.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return dP.range(PP.anchor, PP.head)
+      static fromJSON(ee) {
+        if (!ee || "number" != typeof ee.anchor || "number" != typeof ee.head) throw new RangeError("Invalid JSON representation for SelectionRange");
+        return se.range(ee.anchor, ee.head)
       }
-      static create(PP, JP, RP) {
-        return new eP(PP, JP, RP)
+      static create(ee, Qe, je) {
+        return new He(ee, Qe, je)
       }
     }
-    class dP {
-      constructor(PP, JP) {
-        this.Dp = PP, this.mainIndex = JP
+    class se {
+      constructor(ee, Qe) {
+        this.tN = ee, this.mainIndex = Qe
       }
-      map(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return PP.empty ? this : dP.create(this.Dp.map((RP => RP.map(PP, JP))), this.mainIndex)
+      map(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return ee.empty ? this : se.create(this.tN.map((je => je.map(ee, Qe))), this.mainIndex)
       }
-      eq(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.Dp.length != PP.Dp.length || this.mainIndex != PP.mainIndex) return !1;
-        for (let RP = 0; RP < this.Dp.length; RP++)
-          if (!this.Dp[RP].eq(PP.Dp[RP], JP)) return !1;
+      eq(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.tN.length != ee.tN.length || this.mainIndex != ee.mainIndex) return !1;
+        for (let je = 0; je < this.tN.length; je++)
+          if (!this.tN[je].eq(ee.tN[je], Qe)) return !1;
         return !0
       }
       get main() {
-        return this.Dp[this.mainIndex]
+        return this.tN[this.mainIndex]
       }
       asSingle() {
-        return 1 == this.Dp.length ? this : new dP([this.main], 0)
+        return 1 == this.tN.length ? this : new se([this.main], 0)
       }
-      addRange(PP) {
-        let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return dP.create([PP].concat(this.Dp), JP ? 0 : this.mainIndex + 1)
+      addRange(ee) {
+        let Qe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return se.create([ee].concat(this.tN), Qe ? 0 : this.mainIndex + 1)
       }
-      replaceRange(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          RP = this.Dp.slice();
-        return RP[JP] = PP, dP.create(RP, this.mainIndex)
+      replaceRange(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
+          je = this.tN.slice();
+        return je[Qe] = ee, se.create(je, this.mainIndex)
       }
       toJSON() {
         return {
-          Dp: this.Dp.map((PP => PP.toJSON())),
+          tN: this.tN.map((ee => ee.toJSON())),
           main: this.mainIndex
         }
       }
-      static fromJSON(PP) {
-        if (!PP || !Array.isArray(PP.Dp) || "number" != typeof PP.main || PP.main >= PP.Dp.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new dP(PP.Dp.map((PP => eP.fromJSON(PP))), PP.main)
+      static fromJSON(ee) {
+        if (!ee || !Array.isArray(ee.tN) || "number" != typeof ee.main || ee.main >= ee.tN.length) throw new RangeError("Invalid JSON representation for EditorSelection");
+        return new se(ee.tN.map((ee => He.fromJSON(ee))), ee.main)
       }
-      static single(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PP;
-        return new dP([dP.range(PP, JP)], 0)
+      static single(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee;
+        return new se([se.range(ee, Qe)], 0)
       }
-      static create(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == PP.length) throw new RangeError("A selection needs at least one range");
-        for (let RP = 0, AP = 0; AP < PP.length; AP++) {
-          let fP = PP[AP];
-          if (fP.empty ? fP.from <= RP : fP.from < RP) return dP.normalized(PP.slice(), JP);
-          RP = fP.to
+      static create(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (0 == ee.length) throw new RangeError("A selection needs at least one range");
+        for (let je = 0, le = 0; le < ee.length; le++) {
+          let Me = ee[le];
+          if (Me.empty ? Me.from <= je : Me.from < je) return se.normalized(ee.slice(), Qe);
+          je = Me.to
         }
-        return new dP(PP, JP)
+        return new se(ee, Qe)
       }
-      static cursor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          RP = arguments.length > 2 ? arguments[2] : void 0,
-          AP = arguments.length > 3 ? arguments[3] : void 0;
-        return eP.create(PP, PP, (0 == JP ? 0 : JP < 0 ? 8 : 16) | (null == RP ? 7 : Math.min(6, RP)) | (null !== AP && void 0 !== AP ? AP : 16777215) << 6)
+      static cursor(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          je = arguments.length > 2 ? arguments[2] : void 0,
+          le = arguments.length > 3 ? arguments[3] : void 0;
+        return He.create(ee, ee, (0 == Qe ? 0 : Qe < 0 ? 8 : 16) | (null == je ? 7 : Math.min(6, je)) | (null !== le && void 0 !== le ? le : 16777215) << 6)
       }
-      static range(PP, JP, RP, AP, fP) {
-        let sP = (null !== RP && void 0 !== RP ? RP : 16777215) << 6 | (null == AP ? 7 : Math.min(6, AP));
-        return fP || PP == JP || (fP = JP < PP ? 1 : -1), JP < PP ? eP.create(JP, PP, 48 | sP) : eP.create(PP, JP, (fP ? fP < 0 ? 8 : 16 : 0) | sP)
+      static range(ee, Qe, je, le, Me) {
+        let ae = (null !== je && void 0 !== je ? je : 16777215) << 6 | (null == le ? 7 : Math.min(6, le));
+        return Me || ee == Qe || (Me = Qe < ee ? 1 : -1), Qe < ee ? He.create(Qe, ee, 48 | ae) : He.create(ee, Qe, (Me ? Me < 0 ? 8 : 16 : 0) | ae)
       }
-      static normalized(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          RP = PP[JP];
-        PP.sort(((PP, JP) => PP.from - JP.from)), JP = PP.indexOf(RP);
-        for (let AP = 1; AP < PP.length; AP++) {
-          let RP = PP[AP],
-            fP = PP[AP - 1];
-          if (RP.empty ? RP.from <= fP.to : RP.from < fP.to) {
-            let sP = fP.from,
-              SP = Math.max(RP.to, fP.to);
-            AP <= JP && JP--, PP.splice(--AP, 2, RP.anchor > RP.head ? dP.range(SP, sP) : dP.range(sP, SP))
+      static normalized(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          je = ee[Qe];
+        ee.sort(((ee, Qe) => ee.from - Qe.from)), Qe = ee.indexOf(je);
+        for (let le = 1; le < ee.length; le++) {
+          let je = ee[le],
+            Me = ee[le - 1];
+          if (je.empty ? je.from <= Me.to : je.from < Me.to) {
+            let ae = Me.from,
+              Re = Math.max(je.to, Me.to);
+            le <= Qe && Qe--, ee.splice(--le, 2, je.anchor > je.head ? se.range(Re, ae) : se.range(ae, Re))
           }
         }
-        return new dP(PP, JP)
+        return new se(ee, Qe)
       }
     }
 
-    function KP(PP, JP) {
-      for (let RP of PP.Dp)
-        if (RP.to > JP) throw new RangeError("Selection points outside of document")
+    function be(ee, Qe) {
+      for (let je of ee.tN)
+        if (je.to > Qe) throw new RangeError("Selection points outside of document")
     }
-    let BP = 0;
-    class QP {
-      constructor(PP, JP, RP, AP, fP) {
-        this.combine = PP, this.compareInput = JP, this.compare = RP, this.isStatic = AP, this.id = BP++, this.default = PP([]), this.extensions = "function" == typeof fP ? fP(this) : fP
+    let de = 0;
+    class ke {
+      constructor(ee, Qe, je, le, Me) {
+        this.combine = ee, this.compareInput = Qe, this.compare = je, this.isStatic = le, this.id = de++, this.default = ee([]), this.extensions = "function" == typeof Me ? Me(this) : Me
       }
       get reader() {
         return this
       }
       static define() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new QP(PP.combine || (PP => PP), PP.compareInput || ((PP, JP) => PP === JP), PP.compare || (PP.combine ? (PP, JP) => PP === JP : CP), !!PP.static, PP.enables)
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        return new ke(ee.combine || (ee => ee), ee.compareInput || ((ee, Qe) => ee === Qe), ee.compare || (ee.combine ? (ee, Qe) => ee === Qe : Oe), !!ee.static, ee.enables)
       }
-      of(PP) {
-        return new MP([], this, 0, PP)
+      of(ee) {
+        return new Xe([], this, 0, ee)
       }
-      compute(PP, JP) {
+      compute(ee, Qe) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new MP(PP, this, 1, JP)
+        return new Xe(ee, this, 1, Qe)
       }
-      computeN(PP, JP) {
+      computeN(ee, Qe) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new MP(PP, this, 2, JP)
+        return new Xe(ee, this, 2, Qe)
       }
-      from(PP, JP) {
-        return JP || (JP = PP => PP), this.compute([PP], (RP => JP(RP.field(PP))))
+      from(ee, Qe) {
+        return Qe || (Qe = ee => ee), this.compute([ee], (je => Qe(je.field(ee))))
       }
     }
 
-    function CP(PP, JP) {
-      return PP == JP || PP.length == JP.length && PP.every(((PP, RP) => PP === JP[RP]))
+    function Oe(ee, Qe) {
+      return ee == Qe || ee.length == Qe.length && ee.every(((ee, je) => ee === Qe[je]))
     }
-    class MP {
-      constructor(PP, JP, RP, AP) {
-        this.dependencies = PP, this.facet = JP, this.type = RP, this.value = AP, this.id = BP++
+    class Xe {
+      constructor(ee, Qe, je, le) {
+        this.dependencies = ee, this.facet = Qe, this.type = je, this.value = le, this.id = de++
       }
-      dynamicSlot(PP) {
-        var JP;
-        let RP = this.value,
-          AP = this.facet.compareInput,
-          fP = this.id,
-          sP = PP[fP] >> 1,
-          SP = 2 == this.type,
-          GP = !1,
-          lP = !1,
-          wP = [];
-        for (let IP of this.dependencies) "doc" == IP ? GP = !0 : "selection" == IP ? lP = !0 : 0 == (1 & (null !== (JP = PP[IP.id]) && void 0 !== JP ? JP : 1)) && wP.push(PP[IP.id]);
+      dynamicSlot(ee) {
+        var Qe;
+        let je = this.value,
+          le = this.facet.compareInput,
+          Me = this.id,
+          ae = ee[Me] >> 1,
+          Re = 2 == this.type,
+          ne = !1,
+          Ye = !1,
+          re = [];
+        for (let oe of this.dependencies) "doc" == oe ? ne = !0 : "selection" == oe ? Ye = !0 : 0 == (1 & (null !== (Qe = ee[oe.id]) && void 0 !== Qe ? Qe : 1)) && re.push(ee[oe.id]);
         return {
-          create: PP => (PP.values[sP] = RP(PP), 1),
-          update(PP, JP) {
-            if (GP && JP.docChanged || lP && (JP.docChanged || JP.selection) || tP(PP, wP)) {
-              let JP = RP(PP);
-              if (SP ? !UP(JP, PP.values[sP], AP) : !AP(JP, PP.values[sP])) return PP.values[sP] = JP, 1
+          create: ee => (ee.values[ae] = je(ee), 1),
+          update(ee, Qe) {
+            if (ne && Qe.docChanged || Ye && (Qe.docChanged || Qe.selection) || Ee(ee, re)) {
+              let Qe = je(ee);
+              if (Re ? !xe(Qe, ee.values[ae], le) : !le(Qe, ee.values[ae])) return ee.values[ae] = Qe, 1
             }
             return 0
           },
-          reconfigure: (PP, JP) => {
-            let GP, lP = JP.config.address[fP];
-            if (null != lP) {
-              let fP = IJ(JP, lP);
-              if (this.dependencies.every((RP => RP instanceof QP ? JP.facet(RP) === PP.facet(RP) : !(RP instanceof EP) || JP.field(RP, !1) == PP.field(RP, !1))) || (SP ? UP(GP = RP(PP), fP, AP) : AP(GP = RP(PP), fP))) return PP.values[sP] = fP, 0
-            } else GP = RP(PP);
-            return PP.values[sP] = GP, 1
+          reconfigure: (ee, Qe) => {
+            let ne, Ye = Qe.config.address[Me];
+            if (null != Ye) {
+              let Me = oQ(Qe, Ye);
+              if (this.dependencies.every((je => je instanceof ke ? Qe.facet(je) === ee.facet(je) : !(je instanceof Ze) || Qe.field(je, !1) == ee.field(je, !1))) || (Re ? xe(ne = je(ee), Me, le) : le(ne = je(ee), Me))) return ee.values[ae] = Me, 0
+            } else ne = je(ee);
+            return ee.values[ae] = ne, 1
           }
         }
       }
     }
 
-    function UP(PP, JP, RP) {
-      if (PP.length != JP.length) return !1;
-      for (let AP = 0; AP < PP.length; AP++)
-        if (!RP(PP[AP], JP[AP])) return !1;
+    function xe(ee, Qe, je) {
+      if (ee.length != Qe.length) return !1;
+      for (let le = 0; le < ee.length; le++)
+        if (!je(ee[le], Qe[le])) return !1;
       return !0
     }
 
-    function tP(PP, JP) {
-      let RP = !1;
-      for (let AP of JP) 1 & wJ(PP, AP) && (RP = !0);
-      return RP
+    function Ee(ee, Qe) {
+      let je = !1;
+      for (let le of Qe) 1 & rQ(ee, le) && (je = !0);
+      return je
     }
 
-    function bP(PP, JP, RP) {
-      let AP = RP.map((JP => PP[JP.id])),
-        fP = RP.map((PP => PP.type)),
-        sP = AP.filter((PP => !(1 & PP))),
-        SP = PP[JP.id] >> 1;
+    function Ve(ee, Qe, je) {
+      let le = je.map((Qe => ee[Qe.id])),
+        Me = je.map((ee => ee.type)),
+        ae = le.filter((ee => !(1 & ee))),
+        Re = ee[Qe.id] >> 1;
 
-      function GP(PP) {
-        let RP = [];
-        for (let JP = 0; JP < AP.length; JP++) {
-          let sP = IJ(PP, AP[JP]);
-          if (2 == fP[JP])
-            for (let PP of sP) RP.push(PP);
-          else RP.push(sP)
+      function ne(ee) {
+        let je = [];
+        for (let Qe = 0; Qe < le.length; Qe++) {
+          let ae = oQ(ee, le[Qe]);
+          if (2 == Me[Qe])
+            for (let ee of ae) je.push(ee);
+          else je.push(ae)
         }
-        return JP.combine(RP)
+        return Qe.combine(je)
       }
       return {
-        create(PP) {
-          for (let JP of AP) wJ(PP, JP);
-          return PP.values[SP] = GP(PP), 1
+        create(ee) {
+          for (let Qe of le) rQ(ee, Qe);
+          return ee.values[Re] = ne(ee), 1
         },
-        update(PP, RP) {
-          if (!tP(PP, sP)) return 0;
-          let AP = GP(PP);
-          return JP.compare(AP, PP.values[SP]) ? 0 : (PP.values[SP] = AP, 1)
+        update(ee, je) {
+          if (!Ee(ee, ae)) return 0;
+          let le = ne(ee);
+          return Qe.compare(le, ee.values[Re]) ? 0 : (ee.values[Re] = le, 1)
         },
-        reconfigure(PP, fP) {
-          let sP = tP(PP, AP),
-            lP = fP.config.facets[JP.id],
-            wP = fP.facet(JP);
-          if (lP && !sP && CP(RP, lP)) return PP.values[SP] = wP, 0;
-          let IP = GP(PP);
-          return JP.compare(IP, wP) ? (PP.values[SP] = wP, 0) : (PP.values[SP] = IP, 1)
+        reconfigure(ee, Me) {
+          let ae = Ee(ee, le),
+            Ye = Me.config.facets[Qe.id],
+            re = Me.facet(Qe);
+          if (Ye && !ae && Oe(je, Ye)) return ee.values[Re] = re, 0;
+          let oe = ne(ee);
+          return Qe.compare(oe, re) ? (ee.values[Re] = re, 0) : (ee.values[Re] = oe, 1)
         }
       }
     }
-    const VP = QP.define({
+    const ue = ke.define({
       static: !0
     });
-    class EP {
-      constructor(PP, JP, RP, AP, fP) {
-        this.id = PP, this.createF = JP, this.updateF = RP, this.compareF = AP, this.spec = fP, this.provides = void 0
+    class Ze {
+      constructor(ee, Qe, je, le, Me) {
+        this.id = ee, this.createF = Qe, this.updateF = je, this.compareF = le, this.spec = Me, this.provides = void 0
       }
-      static define(PP) {
-        let JP = new EP(BP++, PP.create, PP.update, PP.compare || ((PP, JP) => PP === JP), PP);
-        return PP.provide && (JP.provides = PP.provide(JP)), JP
+      static define(ee) {
+        let Qe = new Ze(de++, ee.create, ee.update, ee.compare || ((ee, Qe) => ee === Qe), ee);
+        return ee.provide && (Qe.provides = ee.provide(Qe)), Qe
       }
-      create(PP) {
-        let JP = PP.facet(VP).find((PP => PP.field == this));
-        return ((null === JP || void 0 === JP ? void 0 : JP.create) || this.createF)(PP)
+      create(ee) {
+        let Qe = ee.facet(ue).find((ee => ee.field == this));
+        return ((null === Qe || void 0 === Qe ? void 0 : Qe.create) || this.createF)(ee)
       }
-      slot(PP) {
-        let JP = PP[this.id] >> 1;
+      slot(ee) {
+        let Qe = ee[this.id] >> 1;
         return {
-          create: PP => (PP.values[JP] = this.create(PP), 1),
-          update: (PP, RP) => {
-            let AP = PP.values[JP],
-              fP = this.updateF(AP, RP);
-            return this.compareF(AP, fP) ? 0 : (PP.values[JP] = fP, 1)
+          create: ee => (ee.values[Qe] = this.create(ee), 1),
+          update: (ee, je) => {
+            let le = ee.values[Qe],
+              Me = this.updateF(le, je);
+            return this.compareF(le, Me) ? 0 : (ee.values[Qe] = Me, 1)
           },
-          reconfigure: (PP, RP) => {
-            let AP, fP = PP.facet(VP),
-              sP = RP.facet(VP);
-            return (AP = fP.find((PP => PP.field == this))) && AP != sP.find((PP => PP.field == this)) ? (PP.values[JP] = AP.create(PP), 1) : null != RP.config.address[this.id] ? (PP.values[JP] = RP.field(this), 0) : (PP.values[JP] = this.create(PP), 1)
+          reconfigure: (ee, je) => {
+            let le, Me = ee.facet(ue),
+              ae = je.facet(ue);
+            return (le = Me.find((ee => ee.field == this))) && le != ae.find((ee => ee.field == this)) ? (ee.values[Qe] = le.create(ee), 1) : null != je.config.address[this.id] ? (ee.values[Qe] = je.field(this), 0) : (ee.values[Qe] = this.create(ee), 1)
           }
         }
       }
-      init(PP) {
-        return [this, VP.of({
+      init(ee) {
+        return [this, ue.of({
           field: this,
-          create: PP
+          create: ee
         })]
       }
       get extension() {
         return this
       }
     }
-    const uP = 4,
-      PJ = 3,
-      JJ = 2,
-      RJ = 1;
+    const De = 4,
+      eQ = 3,
+      QQ = 2,
+      jQ = 1;
 
-    function AJ(PP) {
-      return JP => new sJ(JP, PP)
+    function lQ(ee) {
+      return Qe => new aQ(Qe, ee)
     }
-    const fJ = {
-      highest: AJ(0),
-      high: AJ(RJ),
-      default: AJ(JJ),
-      low: AJ(PJ),
-      lowest: AJ(uP)
+    const MQ = {
+      highest: lQ(0),
+      high: lQ(jQ),
+      default: lQ(QQ),
+      low: lQ(eQ),
+      lowest: lQ(De)
     };
-    class sJ {
-      constructor(PP, JP) {
-        this.inner = PP, this.prec = JP
+    class aQ {
+      constructor(ee, Qe) {
+        this.inner = ee, this.prec = Qe
       }
     }
-    class SJ {
-      of(PP) {
-        return new GJ(this, PP)
+    class RQ {
+      of(ee) {
+        return new nQ(this, ee)
       }
-      reconfigure(PP) {
-        return SJ.reconfigure.of({
+      reconfigure(ee) {
+        return RQ.reconfigure.of({
           compartment: this,
-          extension: PP
+          extension: ee
         })
       }
-      get(PP) {
-        return PP.config.compartments.get(this)
+      get(ee) {
+        return ee.config.compartments.get(this)
       }
     }
-    class GJ {
-      constructor(PP, JP) {
-        this.compartment = PP, this.inner = JP
+    class nQ {
+      constructor(ee, Qe) {
+        this.compartment = ee, this.inner = Qe
       }
     }
-    class lJ {
-      constructor(PP, JP, RP, AP, fP, sP) {
-        for (this.base = PP, this.compartments = JP, this.dynamicSlots = RP, this.address = AP, this.staticValues = fP, this.facets = sP, this.statusTemplate = []; this.statusTemplate.length < RP.length;) this.statusTemplate.push(0)
+    class YQ {
+      constructor(ee, Qe, je, le, Me, ae) {
+        for (this.base = ee, this.compartments = Qe, this.dynamicSlots = je, this.address = le, this.staticValues = Me, this.facets = ae, this.statusTemplate = []; this.statusTemplate.length < je.length;) this.statusTemplate.push(0)
       }
-      staticFacet(PP) {
-        let JP = this.address[PP.id];
-        return null == JP ? PP.default : this.staticValues[JP >> 1]
+      staticFacet(ee) {
+        let Qe = this.address[ee.id];
+        return null == Qe ? ee.default : this.staticValues[Qe >> 1]
       }
-      static resolve(PP, JP, RP) {
-        let AP = [],
-          fP = Object.create(null),
-          sP = new Map;
-        for (let gP of function(PP, JP, RP) {
-            let AP = [
+      static resolve(ee, Qe, je) {
+        let le = [],
+          Me = Object.create(null),
+          ae = new Map;
+        for (let Ke of function(ee, Qe, je) {
+            let le = [
                 [],
                 [],
                 [],
                 [],
                 []
               ],
-              fP = new Map;
+              Me = new Map;
 
-            function sP(PP, SP) {
-              let GP = fP.get(PP);
-              if (null != GP) {
-                if (GP <= SP) return;
-                let JP = AP[GP].indexOf(PP);
-                JP > -1 && AP[GP].splice(JP, 1), PP instanceof GJ && RP.delete(PP.compartment)
+            function ae(ee, Re) {
+              let ne = Me.get(ee);
+              if (null != ne) {
+                if (ne <= Re) return;
+                let Qe = le[ne].indexOf(ee);
+                Qe > -1 && le[ne].splice(Qe, 1), ee instanceof nQ && je.delete(ee.compartment)
               }
-              if (fP.set(PP, SP), Array.isArray(PP))
-                for (let JP of PP) sP(JP, SP);
-              else if (PP instanceof GJ) {
-                if (RP.has(PP.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let AP = JP.get(PP.compartment) || PP.inner;
-                RP.set(PP.compartment, AP), sP(AP, SP)
-              } else if (PP instanceof sJ) sP(PP.inner, PP.prec);
-              else if (PP instanceof EP) AP[SP].push(PP), PP.provides && sP(PP.provides, SP);
-              else if (PP instanceof MP) AP[SP].push(PP), PP.facet.extensions && sP(PP.facet.extensions, JJ);
+              if (Me.set(ee, Re), Array.isArray(ee))
+                for (let Qe of ee) ae(Qe, Re);
+              else if (ee instanceof nQ) {
+                if (je.has(ee.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
+                let le = Qe.get(ee.compartment) || ee.inner;
+                je.set(ee.compartment, le), ae(le, Re)
+              } else if (ee instanceof aQ) ae(ee.inner, ee.prec);
+              else if (ee instanceof Ze) le[Re].push(ee), ee.provides && ae(ee.provides, Re);
+              else if (ee instanceof Xe) le[Re].push(ee), ee.facet.extensions && ae(ee.facet.extensions, QQ);
               else {
-                let JP = PP.extension;
-                if (!JP) throw new Error(`Unrecognized extension value in extension set (${PP}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                sP(JP, SP)
+                let Qe = ee.extension;
+                if (!Qe) throw new Error(`Unrecognized extension value in extension set (${ee}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
+                ae(Qe, Re)
               }
             }
-            return sP(PP, JJ), AP.reduce(((PP, JP) => PP.concat(JP)))
-          }(PP, JP, sP)) gP instanceof EP ? AP.push(gP) : (fP[gP.facet.id] || (fP[gP.facet.id] = [])).push(gP);
-        let SP = Object.create(null),
-          GP = [],
-          lP = [];
-        for (let gP of AP) SP[gP.id] = lP.length << 1, lP.push((PP => gP.slot(PP)));
-        let wP = null === RP || void 0 === RP ? void 0 : RP.config.facets;
-        for (let gP in fP) {
-          let PP = fP[gP],
-            JP = PP[0].facet,
-            AP = wP && wP[gP] || [];
-          if (PP.every((PP => 0 == PP.type)))
-            if (SP[JP.id] = GP.length << 1 | 1, CP(AP, PP)) GP.push(RP.facet(JP));
+            return ae(ee, QQ), le.reduce(((ee, Qe) => ee.concat(Qe)))
+          }(ee, Qe, ae)) Ke instanceof Ze ? le.push(Ke) : (Me[Ke.facet.id] || (Me[Ke.facet.id] = [])).push(Ke);
+        let Re = Object.create(null),
+          ne = [],
+          Ye = [];
+        for (let Ke of le) Re[Ke.id] = Ye.length << 1, Ye.push((ee => Ke.slot(ee)));
+        let re = null === je || void 0 === je ? void 0 : je.config.facets;
+        for (let Ke in Me) {
+          let ee = Me[Ke],
+            Qe = ee[0].facet,
+            le = re && re[Ke] || [];
+          if (ee.every((ee => 0 == ee.type)))
+            if (Re[Qe.id] = ne.length << 1 | 1, Oe(le, ee)) ne.push(je.facet(Qe));
             else {
-              let AP = JP.combine(PP.map((PP => PP.value)));
-              GP.push(RP && JP.compare(AP, RP.facet(JP)) ? RP.facet(JP) : AP)
+              let le = Qe.combine(ee.map((ee => ee.value)));
+              ne.push(je && Qe.compare(le, je.facet(Qe)) ? je.facet(Qe) : le)
             }
           else {
-            for (let JP of PP) 0 == JP.type ? (SP[JP.id] = GP.length << 1 | 1, GP.push(JP.value)) : (SP[JP.id] = lP.length << 1, lP.push((PP => JP.dynamicSlot(PP))));
-            SP[JP.id] = lP.length << 1, lP.push((RP => bP(RP, JP, PP)))
+            for (let Qe of ee) 0 == Qe.type ? (Re[Qe.id] = ne.length << 1 | 1, ne.push(Qe.value)) : (Re[Qe.id] = Ye.length << 1, Ye.push((ee => Qe.dynamicSlot(ee))));
+            Re[Qe.id] = Ye.length << 1, Ye.push((je => Ve(je, Qe, ee)))
           }
         }
-        let IP = lP.map((PP => PP(SP)));
-        return new lJ(PP, sP, IP, SP, GP, fP)
+        let oe = Ye.map((ee => ee(Re)));
+        return new YQ(ee, ae, oe, Re, ne, Me)
       }
     }
 
-    function wJ(PP, JP) {
-      if (1 & JP) return 2;
-      let RP = JP >> 1,
-        AP = PP.status[RP];
-      if (4 == AP) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & AP) return AP;
-      PP.status[RP] = 4;
-      let fP = PP.computeSlot(PP, PP.config.dynamicSlots[RP]);
-      return PP.status[RP] = 2 | fP
+    function rQ(ee, Qe) {
+      if (1 & Qe) return 2;
+      let je = Qe >> 1,
+        le = ee.status[je];
+      if (4 == le) throw new Error("Cyclic dependency between fields and/or facets");
+      if (2 & le) return le;
+      ee.status[je] = 4;
+      let Me = ee.computeSlot(ee, ee.config.dynamicSlots[je]);
+      return ee.status[je] = 2 | Me
     }
 
-    function IJ(PP, JP) {
-      return 1 & JP ? PP.config.staticValues[JP >> 1] : PP.values[JP >> 1]
+    function oQ(ee, Qe) {
+      return 1 & Qe ? ee.config.staticValues[Qe >> 1] : ee.values[Qe >> 1]
     }
-    const gJ = QP.define(),
-      jJ = QP.define({
-        combine: PP => PP.some((PP => PP)),
+    const KQ = ke.define(),
+      iQ = ke.define({
+        combine: ee => ee.some((ee => ee)),
         static: !0
       }),
-      vJ = QP.define({
-        combine: PP => PP.length ? PP[0] : void 0,
+      AQ = ke.define({
+        combine: ee => ee.length ? ee[0] : void 0,
         static: !0
       }),
-      yJ = QP.define(),
-      zJ = QP.define(),
-      pJ = QP.define(),
-      xJ = QP.define({
-        combine: PP => !!PP.length && PP[0]
+      wQ = ke.define(),
+      fQ = ke.define(),
+      NQ = ke.define(),
+      PQ = ke.define({
+        combine: ee => !!ee.length && ee[0]
       });
-    class LJ {
-      constructor(PP, JP) {
-        this.type = PP, this.value = JP
+    class mQ {
+      constructor(ee, Qe) {
+        this.type = ee, this.value = Qe
       }
       static define() {
-        return new HJ
+        return new pQ
       }
     }
-    class HJ {
-      of(PP) {
-        return new LJ(this, PP)
+    class pQ {
+      of(ee) {
+        return new mQ(this, ee)
       }
     }
-    class ZJ {
-      constructor(PP) {
-        this.map = PP
+    class cQ {
+      constructor(ee) {
+        this.map = ee
       }
-      of(PP) {
-        return new nJ(this, PP)
+      of(ee) {
+        return new vQ(this, ee)
       }
     }
-    class nJ {
-      constructor(PP, JP) {
-        this.type = PP, this.value = JP
+    class vQ {
+      constructor(ee, Qe) {
+        this.type = ee, this.value = Qe
       }
-      map(PP) {
-        let JP = this.type.map(this.value, PP);
-        return void 0 === JP ? void 0 : JP == this.value ? this : new nJ(this.type, JP)
+      map(ee) {
+        let Qe = this.type.map(this.value, ee);
+        return void 0 === Qe ? void 0 : Qe == this.value ? this : new vQ(this.type, Qe)
       }
-      is(PP) {
-        return this.type == PP
+      is(ee) {
+        return this.type == ee
       }
       static define() {
-        return new ZJ((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (PP => PP))
+        return new cQ((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (ee => ee))
       }
-      static mapEffects(PP, JP) {
-        if (!PP.length) return PP;
-        let RP = [];
-        for (let AP of PP) {
-          let PP = AP.map(JP);
-          PP && RP.push(PP)
+      static mapEffects(ee, Qe) {
+        if (!ee.length) return ee;
+        let je = [];
+        for (let le of ee) {
+          let ee = le.map(Qe);
+          ee && je.push(ee)
         }
-        return RP
+        return je
       }
     }
-    nJ.reconfigure = nJ.define(), nJ.appendConfig = nJ.define();
-    class DJ {
-      constructor(PP, JP, RP, AP, fP, sP) {
-        this.startState = PP, this.changes = JP, this.selection = RP, this.effects = AP, this.annotations = fP, this.scrollIntoView = sP, this._doc = null, this._state = null, RP && KP(RP, JP.newLength), fP.some((PP => PP.type == DJ.time)) || (this.annotations = fP.concat(DJ.time.of(Date.now())))
+    vQ.reconfigure = vQ.define(), vQ.appendConfig = vQ.define();
+    class SQ {
+      constructor(ee, Qe, je, le, Me, ae) {
+        this.startState = ee, this.changes = Qe, this.selection = je, this.effects = le, this.annotations = Me, this.scrollIntoView = ae, this._doc = null, this._state = null, je && be(je, Qe.newLength), Me.some((ee => ee.type == SQ.time)) || (this.annotations = Me.concat(SQ.time.of(Date.now())))
       }
-      static create(PP, JP, RP, AP, fP, sP) {
-        return new DJ(PP, JP, RP, AP, fP, sP)
+      static create(ee, Qe, je, le, Me, ae) {
+        return new SQ(ee, Qe, je, le, Me, ae)
       }
       get newDoc() {
         return this._doc || (this._doc = this.changes.apply(this.startState.doc))
@@ -1328,9 +1328,9 @@ export const modules = {
       get state() {
         return this._state || this.startState.applyTransaction(this), this._state
       }
-      annotation(PP) {
-        for (let JP of this.annotations)
-          if (JP.type == PP) return JP.value
+      annotation(ee) {
+        for (let Qe of this.annotations)
+          if (Qe.type == ee) return Qe.value
       }
       get docChanged() {
         return !this.changes.empty
@@ -1338,584 +1338,584 @@ export const modules = {
       get reconfigured() {
         return this.startState.config != this.state.config
       }
-      isUserEvent(PP) {
-        let JP = this.annotation(DJ.userEvent);
-        return !(!JP || !(JP == PP || JP.length > PP.length && JP.slice(0, PP.length) == PP && "." == JP[PP.length]))
+      isUserEvent(ee) {
+        let Qe = this.annotation(SQ.userEvent);
+        return !(!Qe || !(Qe == ee || Qe.length > ee.length && Qe.slice(0, ee.length) == ee && "." == Qe[ee.length]))
       }
     }
 
-    function TJ(PP, JP) {
-      let RP = [];
-      for (let AP = 0, fP = 0;;) {
-        let sP, SP;
-        if (AP < PP.length && (fP == JP.length || JP[fP] >= PP[AP])) sP = PP[AP++], SP = PP[AP++];
+    function hQ(ee, Qe) {
+      let je = [];
+      for (let le = 0, Me = 0;;) {
+        let ae, Re;
+        if (le < ee.length && (Me == Qe.length || Qe[Me] >= ee[le])) ae = ee[le++], Re = ee[le++];
         else {
-          if (!(fP < JP.length)) return RP;
-          sP = JP[fP++], SP = JP[fP++]
-        }!RP.length || RP[RP.length - 1] < sP ? RP.push(sP, SP) : RP[RP.length - 1] < SP && (RP[RP.length - 1] = SP)
+          if (!(Me < Qe.length)) return je;
+          ae = Qe[Me++], Re = Qe[Me++]
+        }!je.length || je[je.length - 1] < ae ? je.push(ae, Re) : je[je.length - 1] < Re && (je[je.length - 1] = Re)
       }
     }
 
-    function hJ(PP, JP, RP) {
-      var AP;
-      let fP, sP, SP;
-      return RP ? (fP = JP.changes, sP = XP.empty(JP.changes.length), SP = PP.changes.compose(JP.changes)) : (fP = JP.changes.map(PP.changes), sP = PP.changes.mapDesc(JP.changes, !0), SP = PP.changes.compose(fP)), {
-        changes: SP,
-        selection: JP.selection ? JP.selection.map(sP) : null === (AP = PP.selection) || void 0 === AP ? void 0 : AP.map(fP),
-        effects: nJ.mapEffects(PP.effects, fP).concat(nJ.mapEffects(JP.effects, sP)),
-        annotations: PP.annotations.length ? PP.annotations.concat(JP.annotations) : JP.annotations,
-        scrollIntoView: PP.scrollIntoView || JP.scrollIntoView
+    function GQ(ee, Qe, je) {
+      var le;
+      let Me, ae, Re;
+      return je ? (Me = Qe.changes, ae = Ue.empty(Qe.changes.length), Re = ee.changes.compose(Qe.changes)) : (Me = Qe.changes.map(ee.changes), ae = ee.changes.mapDesc(Qe.changes, !0), Re = ee.changes.compose(Me)), {
+        changes: Re,
+        selection: Qe.selection ? Qe.selection.map(ae) : null === (le = ee.selection) || void 0 === le ? void 0 : le.map(Me),
+        effects: vQ.mapEffects(ee.effects, Me).concat(vQ.mapEffects(Qe.effects, ae)),
+        annotations: ee.annotations.length ? ee.annotations.concat(Qe.annotations) : Qe.annotations,
+        scrollIntoView: ee.scrollIntoView || Qe.scrollIntoView
       }
     }
 
-    function aJ(PP, JP, RP) {
-      let AP = JP.selection,
-        fP = WJ(JP.annotations);
-      return JP.userEvent && (fP = fP.concat(DJ.userEvent.of(JP.userEvent))), {
-        changes: JP.changes instanceof XP ? JP.changes : XP.of(JP.changes || [], RP, PP.facet(vJ)),
-        selection: AP && (AP instanceof dP ? AP : dP.single(AP.anchor, AP.head)),
-        effects: WJ(JP.effects),
-        annotations: fP,
-        scrollIntoView: !!JP.scrollIntoView
+    function FQ(ee, Qe, je) {
+      let le = Qe.selection,
+        Me = BQ(Qe.annotations);
+      return Qe.userEvent && (Me = Me.concat(SQ.userEvent.of(Qe.userEvent))), {
+        changes: Qe.changes instanceof Ue ? Qe.changes : Ue.of(Qe.changes || [], je, ee.facet(AQ)),
+        selection: le && (le instanceof se ? le : se.single(le.anchor, le.head)),
+        effects: BQ(Qe.effects),
+        annotations: Me,
+        scrollIntoView: !!Qe.scrollIntoView
       }
     }
 
-    function YJ(PP, JP, RP) {
-      let AP = aJ(PP, JP.length ? JP[0] : {}, PP.doc.length);
-      JP.length && !1 === JP[0].filter && (RP = !1);
-      for (let sP = 1; sP < JP.length; sP++) {
-        !1 === JP[sP].filter && (RP = !1);
-        let fP = !!JP[sP].sequential;
-        AP = hJ(AP, aJ(PP, JP[sP], fP ? AP.changes.newLength : PP.doc.length), fP)
+    function gQ(ee, Qe, je) {
+      let le = FQ(ee, Qe.length ? Qe[0] : {}, ee.doc.length);
+      Qe.length && !1 === Qe[0].filter && (je = !1);
+      for (let ae = 1; ae < Qe.length; ae++) {
+        !1 === Qe[ae].filter && (je = !1);
+        let Me = !!Qe[ae].sequential;
+        le = GQ(le, FQ(ee, Qe[ae], Me ? le.changes.newLength : ee.doc.length), Me)
       }
-      let fP = DJ.create(PP, AP.changes, AP.selection, AP.effects, AP.annotations, AP.scrollIntoView);
-      return function(PP) {
-        let JP = PP.startState,
-          RP = JP.facet(pJ),
-          AP = PP;
-        for (let fP = RP.length - 1; fP >= 0; fP--) {
-          let sP = RP[fP](PP);
-          sP && Object.keys(sP).length && (AP = hJ(AP, aJ(JP, sP, PP.changes.newLength), !0))
+      let Me = SQ.create(ee, le.changes, le.selection, le.effects, le.annotations, le.scrollIntoView);
+      return function(ee) {
+        let Qe = ee.startState,
+          je = Qe.facet(NQ),
+          le = ee;
+        for (let Me = je.length - 1; Me >= 0; Me--) {
+          let ae = je[Me](ee);
+          ae && Object.keys(ae).length && (le = GQ(le, FQ(Qe, ae, ee.changes.newLength), !0))
         }
-        return AP == PP ? PP : DJ.create(JP, PP.changes, PP.selection, AP.effects, AP.annotations, AP.scrollIntoView)
-      }(RP ? function(PP) {
-        let JP = PP.startState,
-          RP = !0;
-        for (let fP of JP.facet(yJ)) {
-          let JP = fP(PP);
-          if (!1 === JP) {
-            RP = !1;
+        return le == ee ? ee : SQ.create(Qe, ee.changes, ee.selection, le.effects, le.annotations, le.scrollIntoView)
+      }(je ? function(ee) {
+        let Qe = ee.startState,
+          je = !0;
+        for (let Me of Qe.facet(wQ)) {
+          let Qe = Me(ee);
+          if (!1 === Qe) {
+            je = !1;
             break
           }
-          Array.isArray(JP) && (RP = !0 === RP ? JP : TJ(RP, JP))
+          Array.isArray(Qe) && (je = !0 === je ? Qe : hQ(je, Qe))
         }
-        if (!0 !== RP) {
-          let AP, fP;
-          if (!1 === RP) fP = PP.changes.invertedDesc, AP = XP.empty(JP.doc.length);
+        if (!0 !== je) {
+          let le, Me;
+          if (!1 === je) Me = ee.changes.invertedDesc, le = Ue.empty(Qe.doc.length);
           else {
-            let JP = PP.changes.filter(RP);
-            AP = JP.changes, fP = JP.filtered.mapDesc(JP.changes).invertedDesc
+            let Qe = ee.changes.filter(je);
+            le = Qe.changes, Me = Qe.filtered.mapDesc(Qe.changes).invertedDesc
           }
-          PP = DJ.create(JP, AP, PP.selection && PP.selection.map(fP), nJ.mapEffects(PP.effects, fP), PP.annotations, PP.scrollIntoView)
+          ee = SQ.create(Qe, le, ee.selection && ee.selection.map(Me), vQ.mapEffects(ee.effects, Me), ee.annotations, ee.scrollIntoView)
         }
-        let AP = JP.facet(zJ);
-        for (let fP = AP.length - 1; fP >= 0; fP--) {
-          let RP = AP[fP](PP);
-          PP = RP instanceof DJ ? RP : Array.isArray(RP) && 1 == RP.length && RP[0] instanceof DJ ? RP[0] : YJ(JP, WJ(RP), !1)
+        let le = Qe.facet(fQ);
+        for (let Me = le.length - 1; Me >= 0; Me--) {
+          let je = le[Me](ee);
+          ee = je instanceof SQ ? je : Array.isArray(je) && 1 == je.length && je[0] instanceof SQ ? je[0] : gQ(Qe, BQ(je), !1)
         }
-        return PP
-      }(fP) : fP)
+        return ee
+      }(Me) : Me)
     }
-    DJ.time = LJ.define(), DJ.userEvent = LJ.define(), DJ.addToHistory = LJ.define(), DJ.remote = LJ.define();
-    const iJ = [];
+    SQ.time = mQ.define(), SQ.userEvent = mQ.define(), SQ.addToHistory = mQ.define(), SQ.remote = mQ.define();
+    const tQ = [];
 
-    function WJ(PP) {
-      return null == PP ? iJ : Array.isArray(PP) ? PP : [PP]
+    function BQ(ee) {
+      return null == ee ? tQ : Array.isArray(ee) ? ee : [ee]
     }
-    var mJ = function(PP) {
-      return PP[PP.Word = 0] = "Word", PP[PP.Space = 1] = "Space", PP[PP.Other = 2] = "Other", PP
-    }(mJ || (mJ = {}));
-    const OJ = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let rJ;
+    var zQ = function(ee) {
+      return ee[ee.Word = 0] = "Word", ee[ee.Space = 1] = "Space", ee[ee.Other = 2] = "Other", ee
+    }(zQ || (zQ = {}));
+    const LQ = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
+    let TQ;
     try {
-      rJ = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (RR) {}
+      TQ = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
+    } catch (jj) {}
 
-    function XJ(PP) {
-      return JP => {
-        if (!/\S/.test(JP)) return mJ.Space;
-        if (function(PP) {
-            if (rJ) return rJ.test(PP);
-            for (let JP = 0; JP < PP.length; JP++) {
-              let RP = PP[JP];
-              if (/\w/.test(RP) || RP > "\x80" && (RP.toUpperCase() != RP.toLowerCase() || OJ.test(RP))) return !0
+    function UQ(ee) {
+      return Qe => {
+        if (!/\S/.test(Qe)) return zQ.Space;
+        if (function(ee) {
+            if (TQ) return TQ.test(ee);
+            for (let Qe = 0; Qe < ee.length; Qe++) {
+              let je = ee[Qe];
+              if (/\w/.test(je) || je > "\x80" && (je.toUpperCase() != je.toLowerCase() || LQ.test(je))) return !0
             }
             return !1
-          }(JP)) return mJ.Word;
-        for (let RP = 0; RP < PP.length; RP++)
-          if (JP.indexOf(PP[RP]) > -1) return mJ.Word;
-        return mJ.Other
+          }(Qe)) return zQ.Word;
+        for (let je = 0; je < ee.length; je++)
+          if (Qe.indexOf(ee[je]) > -1) return zQ.Word;
+        return zQ.Other
       }
     }
-    class oJ {
-      constructor(PP, JP, RP, AP, fP, sP) {
-        this.config = PP, this.doc = JP, this.selection = RP, this.values = AP, this.status = PP.statusTemplate.slice(), this.computeSlot = fP, sP && (sP._state = this);
-        for (let SP = 0; SP < this.config.dynamicSlots.length; SP++) wJ(this, SP << 1);
+    class qQ {
+      constructor(ee, Qe, je, le, Me, ae) {
+        this.config = ee, this.doc = Qe, this.selection = je, this.values = le, this.status = ee.statusTemplate.slice(), this.computeSlot = Me, ae && (ae._state = this);
+        for (let Re = 0; Re < this.config.dynamicSlots.length; Re++) rQ(this, Re << 1);
         this.computeSlot = null
       }
-      field(PP) {
-        let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          RP = this.config.address[PP.id];
-        if (null != RP) return wJ(this, RP), IJ(this, RP);
-        if (JP) throw new RangeError("Field is not present in this state")
+      field(ee) {
+        let Qe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          je = this.config.address[ee.id];
+        if (null != je) return rQ(this, je), oQ(this, je);
+        if (Qe) throw new RangeError("Field is not present in this state")
       }
       update() {
-        for (var PP = arguments.length, JP = new Array(PP), RP = 0; RP < PP; RP++) JP[RP] = arguments[RP];
-        return YJ(this, JP, !0)
+        for (var ee = arguments.length, Qe = new Array(ee), je = 0; je < ee; je++) Qe[je] = arguments[je];
+        return gQ(this, Qe, !0)
       }
-      applyTransaction(PP) {
-        let JP, RP = this.config,
+      applyTransaction(ee) {
+        let Qe, je = this.config,
           {
-            base: AP,
-            compartments: fP
-          } = RP;
-        for (let SP of PP.effects) SP.is(SJ.reconfigure) ? (RP && (fP = new Map, RP.compartments.forEach(((PP, JP) => fP.set(JP, PP))), RP = null), fP.set(SP.value.compartment, SP.value.extension)) : SP.is(nJ.reconfigure) ? (RP = null, AP = SP.value) : SP.is(nJ.appendConfig) && (RP = null, AP = WJ(AP).concat(SP.value));
-        if (RP) JP = PP.startState.values.slice();
+            base: le,
+            compartments: Me
+          } = je;
+        for (let Re of ee.effects) Re.is(RQ.reconfigure) ? (je && (Me = new Map, je.compartments.forEach(((ee, Qe) => Me.set(Qe, ee))), je = null), Me.set(Re.value.compartment, Re.value.extension)) : Re.is(vQ.reconfigure) ? (je = null, le = Re.value) : Re.is(vQ.appendConfig) && (je = null, le = BQ(le).concat(Re.value));
+        if (je) Qe = ee.startState.values.slice();
         else {
-          RP = lJ.resolve(AP, fP, this), JP = new oJ(RP, this.doc, this.selection, RP.dynamicSlots.map((() => null)), ((PP, JP) => JP.reconfigure(PP, this)), null).values
+          je = YQ.resolve(le, Me, this), Qe = new qQ(je, this.doc, this.selection, je.dynamicSlots.map((() => null)), ((ee, Qe) => Qe.reconfigure(ee, this)), null).values
         }
-        let sP = PP.startState.facet(jJ) ? PP.newSelection : PP.newSelection.asSingle();
-        new oJ(RP, PP.newDoc, sP, JP, ((JP, RP) => RP.update(JP, PP)), PP)
+        let ae = ee.startState.facet(iQ) ? ee.newSelection : ee.newSelection.asSingle();
+        new qQ(je, ee.newDoc, ae, Qe, ((Qe, je) => je.update(Qe, ee)), ee)
       }
-      replaceSelection(PP) {
-        return "string" == typeof PP && (PP = this.toText(PP)), this.changeByRange((JP => ({
+      replaceSelection(ee) {
+        return "string" == typeof ee && (ee = this.toText(ee)), this.changeByRange((Qe => ({
           changes: {
-            from: JP.from,
-            to: JP.to,
-            insert: PP
+            from: Qe.from,
+            to: Qe.to,
+            insert: ee
           },
-          range: dP.cursor(JP.from + PP.length)
+          range: se.cursor(Qe.from + ee.length)
         })))
       }
-      changeByRange(PP) {
-        let JP = this.selection,
-          RP = PP(JP.Dp[0]),
-          AP = this.changes(RP.changes),
-          fP = [RP.range],
-          sP = WJ(RP.effects);
-        for (let SP = 1; SP < JP.Dp.length; SP++) {
-          let RP = PP(JP.Dp[SP]),
-            GP = this.changes(RP.changes),
-            lP = GP.map(AP);
-          for (let PP = 0; PP < SP; PP++) fP[PP] = fP[PP].map(lP);
-          let wP = AP.mapDesc(GP, !0);
-          fP.push(RP.range.map(wP)), AP = AP.compose(lP), sP = nJ.mapEffects(sP, lP).concat(nJ.mapEffects(WJ(RP.effects), wP))
+      changeByRange(ee) {
+        let Qe = this.selection,
+          je = ee(Qe.tN[0]),
+          le = this.changes(je.changes),
+          Me = [je.range],
+          ae = BQ(je.effects);
+        for (let Re = 1; Re < Qe.tN.length; Re++) {
+          let je = ee(Qe.tN[Re]),
+            ne = this.changes(je.changes),
+            Ye = ne.map(le);
+          for (let ee = 0; ee < Re; ee++) Me[ee] = Me[ee].map(Ye);
+          let re = le.mapDesc(ne, !0);
+          Me.push(je.range.map(re)), le = le.compose(Ye), ae = vQ.mapEffects(ae, Ye).concat(vQ.mapEffects(BQ(je.effects), re))
         }
         return {
-          changes: AP,
-          selection: dP.create(fP, JP.mainIndex),
-          effects: sP
+          changes: le,
+          selection: se.create(Me, Qe.mainIndex),
+          effects: ae
         }
       }
       changes() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return PP instanceof XP ? PP : XP.of(PP, this.doc.length, this.facet(oJ.lineSeparator))
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return ee instanceof Ue ? ee : Ue.of(ee, this.doc.length, this.facet(qQ.lineSeparator))
       }
-      toText(PP) {
-        return zP.of(PP.split(this.facet(oJ.lineSeparator) || mP))
+      toText(ee) {
+        return fe.of(ee.split(this.facet(qQ.lineSeparator) || ze))
       }
       sliceDoc() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(PP, JP, this.lineBreak)
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
+        return this.doc.sliceString(ee, Qe, this.lineBreak)
       }
-      facet(PP) {
-        let JP = this.config.address[PP.id];
-        return null == JP ? PP.default : (wJ(this, JP), IJ(this, JP))
+      facet(ee) {
+        let Qe = this.config.address[ee.id];
+        return null == Qe ? ee.default : (rQ(this, Qe), oQ(this, Qe))
       }
-      toJSON(PP) {
-        let JP = {
+      toJSON(ee) {
+        let Qe = {
           doc: this.sliceDoc(),
           selection: this.selection.toJSON()
         };
-        if (PP)
-          for (let RP in PP) {
-            let AP = PP[RP];
-            AP instanceof EP && null != this.config.address[AP.id] && (JP[RP] = AP.spec.toJSON(this.field(PP[RP]), this))
+        if (ee)
+          for (let je in ee) {
+            let le = ee[je];
+            le instanceof Ze && null != this.config.address[le.id] && (Qe[je] = le.spec.toJSON(this.field(ee[je]), this))
           }
-        return JP
+        return Qe
       }
-      static fromJSON(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          RP = arguments.length > 2 ? arguments[2] : void 0;
-        if (!PP || "string" != typeof PP.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let AP = [];
-        if (RP)
-          for (let fP in RP)
-            if (Object.prototype.hasOwnProperty.call(PP, fP)) {
-              let JP = RP[fP],
-                sP = PP[fP];
-              AP.push(JP.init((PP => JP.spec.fromJSON(sP, PP))))
-            } return oJ.create({
-          doc: PP.doc,
-          selection: dP.fromJSON(PP.selection),
-          extensions: JP.extensions ? AP.concat([JP.extensions]) : AP
+      static fromJSON(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          je = arguments.length > 2 ? arguments[2] : void 0;
+        if (!ee || "string" != typeof ee.doc) throw new RangeError("Invalid JSON representation for EditorState");
+        let le = [];
+        if (je)
+          for (let Me in je)
+            if (Object.prototype.hasOwnProperty.call(ee, Me)) {
+              let Qe = je[Me],
+                ae = ee[Me];
+              le.push(Qe.init((ee => Qe.spec.fromJSON(ae, ee))))
+            } return qQ.create({
+          doc: ee.doc,
+          selection: se.fromJSON(ee.selection),
+          extensions: Qe.extensions ? le.concat([Qe.extensions]) : le
         })
       }
       static create() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          JP = lJ.resolve(PP.extensions || [], new Map),
-          RP = PP.doc instanceof zP ? PP.doc : zP.of((PP.doc || "").split(JP.staticFacet(oJ.lineSeparator) || mP)),
-          AP = PP.selection ? PP.selection instanceof dP ? PP.selection : dP.single(PP.selection.anchor, PP.selection.head) : dP.single(0);
-        return KP(AP, RP.length), JP.staticFacet(jJ) || (AP = AP.asSingle()), new oJ(JP, RP, AP, JP.dynamicSlots.map((() => null)), ((PP, JP) => JP.create(PP)), null)
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          Qe = YQ.resolve(ee.extensions || [], new Map),
+          je = ee.doc instanceof fe ? ee.doc : fe.of((ee.doc || "").split(Qe.staticFacet(qQ.lineSeparator) || ze)),
+          le = ee.selection ? ee.selection instanceof se ? ee.selection : se.single(ee.selection.anchor, ee.selection.head) : se.single(0);
+        return be(le, je.length), Qe.staticFacet(iQ) || (le = le.asSingle()), new qQ(Qe, je, le, Qe.dynamicSlots.map((() => null)), ((ee, Qe) => Qe.create(ee)), null)
       }
       get tabSize() {
-        return this.facet(oJ.tabSize)
+        return this.facet(qQ.tabSize)
       }
       get lineBreak() {
-        return this.facet(oJ.lineSeparator) || "\n"
+        return this.facet(qQ.lineSeparator) || "\n"
       }
       get readOnly() {
-        return this.facet(xJ)
+        return this.facet(PQ)
       }
-      phrase(PP) {
-        for (var JP = arguments.length, RP = new Array(JP > 1 ? JP - 1 : 0), AP = 1; AP < JP; AP++) RP[AP - 1] = arguments[AP];
-        for (let fP of this.facet(oJ.phrases))
-          if (Object.prototype.hasOwnProperty.call(fP, PP)) {
-            PP = fP[PP];
+      phrase(ee) {
+        for (var Qe = arguments.length, je = new Array(Qe > 1 ? Qe - 1 : 0), le = 1; le < Qe; le++) je[le - 1] = arguments[le];
+        for (let Me of this.facet(qQ.phrases))
+          if (Object.prototype.hasOwnProperty.call(Me, ee)) {
+            ee = Me[ee];
             break
-          } return RP.length && (PP = PP.replace(/\$(\$|\d*)/g, ((PP, JP) => {
-          if ("$" == JP) return "$";
-          let AP = +(JP || 1);
-          return !AP || AP > RP.length ? PP : RP[AP - 1]
-        }))), PP
+          } return je.length && (ee = ee.replace(/\$(\$|\d*)/g, ((ee, Qe) => {
+          if ("$" == Qe) return "$";
+          let le = +(Qe || 1);
+          return !le || le > je.length ? ee : je[le - 1]
+        }))), ee
       }
-      languageDataAt(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          AP = [];
-        for (let fP of this.facet(gJ))
-          for (let sP of fP(this, JP, RP)) Object.prototype.hasOwnProperty.call(sP, PP) && AP.push(sP[PP]);
-        return AP
+      languageDataAt(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          le = [];
+        for (let Me of this.facet(KQ))
+          for (let ae of Me(this, Qe, je)) Object.prototype.hasOwnProperty.call(ae, ee) && le.push(ae[ee]);
+        return le
       }
-      charCategorizer(PP) {
-        let JP = this.languageDataAt("wordChars", PP);
-        return XJ(JP.length ? JP[0] : "")
+      charCategorizer(ee) {
+        let Qe = this.languageDataAt("wordChars", ee);
+        return UQ(Qe.length ? Qe[0] : "")
       }
-      wordAt(PP) {
+      wordAt(ee) {
         let {
-          text: JP,
-          from: RP,
-          length: AP
-        } = this.doc.lineAt(PP), fP = this.charCategorizer(PP), sP = PP - RP, SP = PP - RP;
-        for (; sP > 0;) {
-          let PP = aP(JP, sP, !1);
-          if (fP(JP.slice(PP, sP)) != mJ.Word) break;
-          sP = PP
+          text: Qe,
+          from: je,
+          length: le
+        } = this.doc.lineAt(ee), Me = this.charCategorizer(ee), ae = ee - je, Re = ee - je;
+        for (; ae > 0;) {
+          let ee = Fe(Qe, ae, !1);
+          if (Me(Qe.slice(ee, ae)) != zQ.Word) break;
+          ae = ee
         }
-        for (; SP < AP;) {
-          let PP = aP(JP, SP);
-          if (fP(JP.slice(SP, PP)) != mJ.Word) break;
-          SP = PP
+        for (; Re < le;) {
+          let ee = Fe(Qe, Re);
+          if (Me(Qe.slice(Re, ee)) != zQ.Word) break;
+          Re = ee
         }
-        return sP == SP ? null : dP.range(sP + RP, SP + RP)
+        return ae == Re ? null : se.range(ae + je, Re + je)
       }
     }
 
-    function NJ(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        AP = {};
-      for (let fP of PP)
-        for (let PP of Object.keys(fP)) {
-          let JP = fP[PP],
-            sP = AP[PP];
-          if (void 0 === sP) AP[PP] = JP;
-          else if (sP === JP || void 0 === JP);
+    function JQ(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        le = {};
+      for (let Me of ee)
+        for (let ee of Object.keys(Me)) {
+          let Qe = Me[ee],
+            ae = le[ee];
+          if (void 0 === ae) le[ee] = Qe;
+          else if (ae === Qe || void 0 === Qe);
           else {
-            if (!Object.hasOwnProperty.call(RP, PP)) throw new Error("Config merge conflict for field " + PP);
-            AP[PP] = RP[PP](sP, JP)
+            if (!Object.hasOwnProperty.call(je, ee)) throw new Error("Config merge conflict for field " + ee);
+            le[ee] = je[ee](ae, Qe)
           }
         }
-      for (let fP in JP) void 0 === AP[fP] && (AP[fP] = JP[fP]);
-      return AP
+      for (let Me in Qe) void 0 === le[Me] && (le[Me] = Qe[Me]);
+      return le
     }
-    oJ.allowMultipleSelections = jJ, oJ.tabSize = QP.define({
-      combine: PP => PP.length ? PP[0] : 4
-    }), oJ.lineSeparator = vJ, oJ.readOnly = xJ, oJ.phrases = QP.define({
-      compare(PP, JP) {
-        let RP = Object.keys(PP),
-          AP = Object.keys(JP);
-        return RP.length == AP.length && RP.every((RP => PP[RP] == JP[RP]))
+    qQ.allowMultipleSelections = iQ, qQ.tabSize = ke.define({
+      combine: ee => ee.length ? ee[0] : 4
+    }), qQ.lineSeparator = AQ, qQ.readOnly = PQ, qQ.phrases = ke.define({
+      compare(ee, Qe) {
+        let je = Object.keys(ee),
+          le = Object.keys(Qe);
+        return je.length == le.length && je.every((je => ee[je] == Qe[je]))
       }
-    }), oJ.languageData = gJ, oJ.changeFilter = yJ, oJ.transactionFilter = zJ, oJ.transactionExtender = pJ, SJ.reconfigure = nJ.define();
-    class cJ {
-      eq(PP) {
-        return this == PP
+    }), qQ.languageData = KQ, qQ.changeFilter = wQ, qQ.transactionFilter = fQ, qQ.transactionExtender = NQ, RQ.reconfigure = vQ.define();
+    class WQ {
+      eq(ee) {
+        return this == ee
       }
-      range(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PP;
-        return kJ.create(PP, JP, this)
-      }
-    }
-
-    function FJ(PP, JP) {
-      return PP == JP || PP.constructor == JP.constructor && PP.eq(JP)
-    }
-    cJ.prototype.startSide = cJ.prototype.endSide = 0, cJ.prototype.point = !1, cJ.prototype.mapMode = OP.TrackDel;
-    class kJ {
-      constructor(PP, JP, RP) {
-        this.from = PP, this.to = JP, this.value = RP
-      }
-      static create(PP, JP, RP) {
-        return new kJ(PP, JP, RP)
+      range(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ee;
+        return yQ.create(ee, Qe, this)
       }
     }
 
-    function qJ(PP, JP) {
-      return PP.from - JP.from || PP.value.startSide - JP.value.startSide
+    function CQ(ee, Qe) {
+      return ee == Qe || ee.constructor == Qe.constructor && ee.eq(Qe)
     }
-    class eJ {
-      constructor(PP, JP, RP, AP) {
-        this.from = PP, this.to = JP, this.value = RP, this.JIP = AP
+    WQ.prototype.startSide = WQ.prototype.endSide = 0, WQ.prototype.point = !1, WQ.prototype.mapMode = Le.TrackDel;
+    class yQ {
+      constructor(ee, Qe, je) {
+        this.from = ee, this.to = Qe, this.value = je
+      }
+      static create(ee, Qe, je) {
+        return new yQ(ee, Qe, je)
+      }
+    }
+
+    function IQ(ee, Qe) {
+      return ee.from - Qe.from || ee.value.startSide - Qe.value.startSide
+    }
+    class HQ {
+      constructor(ee, Qe, je, le) {
+        this.from = ee, this.to = Qe, this.value = je, this.Jre = le
       }
       get length() {
         return this.to[this.to.length - 1]
       }
-      findIndex(PP, JP, RP) {
-        let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          fP = RP ? this.to : this.from;
-        for (let sP = AP, SP = fP.length;;) {
-          if (sP == SP) return sP;
-          let AP = sP + SP >> 1,
-            GP = fP[AP] - PP || (RP ? this.value[AP].endSide : this.value[AP].startSide) - JP;
-          if (AP == sP) return GP >= 0 ? sP : SP;
-          GP >= 0 ? SP = AP : sP = AP + 1
+      findIndex(ee, Qe, je) {
+        let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          Me = je ? this.to : this.from;
+        for (let ae = le, Re = Me.length;;) {
+          if (ae == Re) return ae;
+          let le = ae + Re >> 1,
+            ne = Me[le] - ee || (je ? this.value[le].endSide : this.value[le].startSide) - Qe;
+          if (le == ae) return ne >= 0 ? ae : Re;
+          ne >= 0 ? Re = le : ae = le + 1
         }
       }
-      between(PP, JP, RP, AP) {
-        for (let fP = this.findIndex(JP, -1e9, !0), sP = this.findIndex(RP, 1e9, !1, fP); fP < sP; fP++)
-          if (!1 === AP(this.from[fP] + PP, this.to[fP] + PP, this.value[fP])) return !1
+      between(ee, Qe, je, le) {
+        for (let Me = this.findIndex(Qe, -1e9, !0), ae = this.findIndex(je, 1e9, !1, Me); Me < ae; Me++)
+          if (!1 === le(this.from[Me] + ee, this.to[Me] + ee, this.value[Me])) return !1
       }
-      map(PP, JP) {
-        let RP = [],
-          AP = [],
-          fP = [],
-          sP = -1,
-          SP = -1;
-        for (let GP = 0; GP < this.value.length; GP++) {
-          let lP, wP, IP = this.value[GP],
-            gP = this.from[GP] + PP,
-            jP = this.to[GP] + PP;
-          if (gP == jP) {
-            let PP = JP.mapPos(gP, IP.startSide, IP.mapMode);
-            if (null == PP) continue;
-            if (lP = wP = PP, IP.startSide != IP.endSide && (wP = JP.mapPos(gP, IP.endSide), wP < lP)) continue
-          } else if (lP = JP.mapPos(gP, IP.startSide), wP = JP.mapPos(jP, IP.endSide), lP > wP || lP == wP && IP.startSide > 0 && IP.endSide <= 0) continue;
-          (wP - lP || IP.endSide - IP.startSide) < 0 || (sP < 0 && (sP = lP), IP.point && (SP = Math.max(SP, wP - lP)), RP.push(IP), AP.push(lP - sP), fP.push(wP - sP))
+      map(ee, Qe) {
+        let je = [],
+          le = [],
+          Me = [],
+          ae = -1,
+          Re = -1;
+        for (let ne = 0; ne < this.value.length; ne++) {
+          let Ye, re, oe = this.value[ne],
+            Ke = this.from[ne] + ee,
+            ie = this.to[ne] + ee;
+          if (Ke == ie) {
+            let ee = Qe.mapPos(Ke, oe.startSide, oe.mapMode);
+            if (null == ee) continue;
+            if (Ye = re = ee, oe.startSide != oe.endSide && (re = Qe.mapPos(Ke, oe.endSide), re < Ye)) continue
+          } else if (Ye = Qe.mapPos(Ke, oe.startSide), re = Qe.mapPos(ie, oe.endSide), Ye > re || Ye == re && oe.startSide > 0 && oe.endSide <= 0) continue;
+          (re - Ye || oe.endSide - oe.startSide) < 0 || (ae < 0 && (ae = Ye), oe.point && (Re = Math.max(Re, re - Ye)), je.push(oe), le.push(Ye - ae), Me.push(re - ae))
         }
         return {
-          mapped: RP.length ? new eJ(AP, fP, RP, SP) : null,
-          pos: sP
+          mapped: je.length ? new HQ(le, Me, je, Re) : null,
+          pos: ae
         }
       }
     }
-    class dJ {
-      constructor(PP, JP, RP, AP) {
-        this.chunkPos = PP, this.chunk = JP, this.nextLayer = RP, this.JIP = AP
+    class sQ {
+      constructor(ee, Qe, je, le) {
+        this.chunkPos = ee, this.chunk = Qe, this.nextLayer = je, this.Jre = le
       }
-      static create(PP, JP, RP, AP) {
-        return new dJ(PP, JP, RP, AP)
+      static create(ee, Qe, je, le) {
+        return new sQ(ee, Qe, je, le)
       }
       get length() {
-        let PP = this.chunk.length - 1;
-        return PP < 0 ? 0 : Math.max(this.chunkEnd(PP), this.nextLayer.length)
+        let ee = this.chunk.length - 1;
+        return ee < 0 ? 0 : Math.max(this.chunkEnd(ee), this.nextLayer.length)
       }
       get size() {
-        if (this.ig) return 0;
-        let PP = this.nextLayer.size;
-        for (let JP of this.chunk) PP += JP.value.length;
-        return PP
+        if (this.LK) return 0;
+        let ee = this.nextLayer.size;
+        for (let Qe of this.chunk) ee += Qe.value.length;
+        return ee
       }
-      chunkEnd(PP) {
-        return this.chunkPos[PP] + this.chunk[PP].length
+      chunkEnd(ee) {
+        return this.chunkPos[ee] + this.chunk[ee].length
       }
-      update(PP) {
+      update(ee) {
         let {
-          add: JP = [],
-          sort: RP = !1,
-          filterFrom: AP = 0,
-          filterTo: fP = this.length
-        } = PP, sP = PP.filter;
-        if (0 == JP.length && !sP) return this;
-        if (RP && (JP = JP.slice().sort(qJ)), this.ig) return JP.length ? dJ.of(JP) : this;
-        let SP = new QJ(this, null, -1).goto(0),
-          GP = 0,
-          lP = [],
-          wP = new KJ;
-        for (; SP.value || GP < JP.length;)
-          if (GP < JP.length && (SP.from - JP[GP].from || SP.startSide - JP[GP].value.startSide) >= 0) {
-            let PP = JP[GP++];
-            wP.addInner(PP.from, PP.to, PP.value) || lP.push(PP)
-          } else 1 == SP.rangeIndex && SP.chunkIndex < this.chunk.length && (GP == JP.length || this.chunkEnd(SP.chunkIndex) < JP[GP].from) && (!sP || AP > this.chunkEnd(SP.chunkIndex) || fP < this.chunkPos[SP.chunkIndex]) && wP.addChunk(this.chunkPos[SP.chunkIndex], this.chunk[SP.chunkIndex]) ? SP.nextChunk() : ((!sP || AP > SP.to || fP < SP.from || sP(SP.from, SP.to, SP.value)) && (wP.addInner(SP.from, SP.to, SP.value) || lP.push(kJ.create(SP.from, SP.to, SP.value))), SP.next());
-        return wP.finishInner(this.nextLayer.ig && !lP.length ? dJ.empty : this.nextLayer.update({
-          add: lP,
-          filter: sP,
-          filterFrom: AP,
-          filterTo: fP
+          add: Qe = [],
+          sort: je = !1,
+          filterFrom: le = 0,
+          filterTo: Me = this.length
+        } = ee, ae = ee.filter;
+        if (0 == Qe.length && !ae) return this;
+        if (je && (Qe = Qe.slice().sort(IQ)), this.LK) return Qe.length ? sQ.of(Qe) : this;
+        let Re = new kQ(this, null, -1).goto(0),
+          ne = 0,
+          Ye = [],
+          re = new bQ;
+        for (; Re.value || ne < Qe.length;)
+          if (ne < Qe.length && (Re.from - Qe[ne].from || Re.startSide - Qe[ne].value.startSide) >= 0) {
+            let ee = Qe[ne++];
+            re.addInner(ee.from, ee.to, ee.value) || Ye.push(ee)
+          } else 1 == Re.rangeIndex && Re.chunkIndex < this.chunk.length && (ne == Qe.length || this.chunkEnd(Re.chunkIndex) < Qe[ne].from) && (!ae || le > this.chunkEnd(Re.chunkIndex) || Me < this.chunkPos[Re.chunkIndex]) && re.addChunk(this.chunkPos[Re.chunkIndex], this.chunk[Re.chunkIndex]) ? Re.nextChunk() : ((!ae || le > Re.to || Me < Re.from || ae(Re.from, Re.to, Re.value)) && (re.addInner(Re.from, Re.to, Re.value) || Ye.push(yQ.create(Re.from, Re.to, Re.value))), Re.next());
+        return re.finishInner(this.nextLayer.LK && !Ye.length ? sQ.empty : this.nextLayer.update({
+          add: Ye,
+          filter: ae,
+          filterFrom: le,
+          filterTo: Me
         }))
       }
-      map(PP) {
-        if (PP.empty || this.ig) return this;
-        let JP = [],
-          RP = [],
-          AP = -1;
-        for (let sP = 0; sP < this.chunk.length; sP++) {
-          let fP = this.chunkPos[sP],
-            SP = this.chunk[sP],
-            GP = PP.touchesRange(fP, fP + SP.length);
-          if (!1 === GP) AP = Math.max(AP, SP.JIP), JP.push(SP), RP.push(PP.mapPos(fP));
-          else if (!0 === GP) {
+      map(ee) {
+        if (ee.empty || this.LK) return this;
+        let Qe = [],
+          je = [],
+          le = -1;
+        for (let ae = 0; ae < this.chunk.length; ae++) {
+          let Me = this.chunkPos[ae],
+            Re = this.chunk[ae],
+            ne = ee.touchesRange(Me, Me + Re.length);
+          if (!1 === ne) le = Math.max(le, Re.Jre), Qe.push(Re), je.push(ee.mapPos(Me));
+          else if (!0 === ne) {
             let {
-              mapped: sP,
-              pos: GP
-            } = SP.map(fP, PP);
-            sP && (AP = Math.max(AP, sP.JIP), JP.push(sP), RP.push(GP))
+              mapped: ae,
+              pos: ne
+            } = Re.map(Me, ee);
+            ae && (le = Math.max(le, ae.Jre), Qe.push(ae), je.push(ne))
           }
         }
-        let fP = this.nextLayer.map(PP);
-        return 0 == JP.length ? fP : new dJ(RP, JP, fP || dJ.empty, AP)
+        let Me = this.nextLayer.map(ee);
+        return 0 == Qe.length ? Me : new sQ(je, Qe, Me || sQ.empty, le)
       }
-      between(PP, JP, RP) {
-        if (!this.ig) {
-          for (let AP = 0; AP < this.chunk.length; AP++) {
-            let fP = this.chunkPos[AP],
-              sP = this.chunk[AP];
-            if (JP >= fP && PP <= fP + sP.length && !1 === sP.between(fP, PP - fP, JP - fP, RP)) return
+      between(ee, Qe, je) {
+        if (!this.LK) {
+          for (let le = 0; le < this.chunk.length; le++) {
+            let Me = this.chunkPos[le],
+              ae = this.chunk[le];
+            if (Qe >= Me && ee <= Me + ae.length && !1 === ae.between(Me, ee - Me, Qe - Me, je)) return
           }
-          this.nextLayer.between(PP, JP, RP)
+          this.nextLayer.between(ee, Qe, je)
         }
       }
       iter() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return CJ.from([this]).goto(PP)
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return OQ.from([this]).goto(ee)
       }
-      get ig() {
+      get LK() {
         return this.nextLayer == this
       }
-      static iter(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return CJ.from(PP).goto(JP)
+      static iter(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return OQ.from(ee).goto(Qe)
       }
-      static compare(PP, JP, RP, AP) {
-        let fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          sP = PP.filter((PP => PP.JIP > 0 || !PP.ig && PP.JIP >= fP)),
-          SP = JP.filter((PP => PP.JIP > 0 || !PP.ig && PP.JIP >= fP)),
-          GP = BJ(sP, SP, RP),
-          lP = new UJ(sP, GP, fP),
-          wP = new UJ(SP, GP, fP);
-        RP.iterGaps(((PP, JP, RP) => tJ(lP, PP, wP, JP, RP, AP))), RP.empty && 0 == RP.length && tJ(lP, 0, wP, 0, 0, AP)
+      static compare(ee, Qe, je, le) {
+        let Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          ae = ee.filter((ee => ee.Jre > 0 || !ee.LK && ee.Jre >= Me)),
+          Re = Qe.filter((ee => ee.Jre > 0 || !ee.LK && ee.Jre >= Me)),
+          ne = dQ(ae, Re, je),
+          Ye = new xQ(ae, ne, Me),
+          re = new xQ(Re, ne, Me);
+        je.iterGaps(((ee, Qe, je) => EQ(Ye, ee, re, Qe, je, le))), je.empty && 0 == je.length && EQ(Ye, 0, re, 0, 0, le)
       }
-      static eq(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          AP = arguments.length > 3 ? arguments[3] : void 0;
-        null == AP && (AP = 999999999);
-        let fP = PP.filter((PP => !PP.ig && JP.indexOf(PP) < 0)),
-          sP = JP.filter((JP => !JP.ig && PP.indexOf(JP) < 0));
-        if (fP.length != sP.length) return !1;
-        if (!fP.length) return !0;
-        let SP = BJ(fP, sP),
-          GP = new UJ(fP, SP, 0).goto(RP),
-          lP = new UJ(sP, SP, 0).goto(RP);
+      static eq(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          le = arguments.length > 3 ? arguments[3] : void 0;
+        null == le && (le = 999999999);
+        let Me = ee.filter((ee => !ee.LK && Qe.indexOf(ee) < 0)),
+          ae = Qe.filter((Qe => !Qe.LK && ee.indexOf(Qe) < 0));
+        if (Me.length != ae.length) return !1;
+        if (!Me.length) return !0;
+        let Re = dQ(Me, ae),
+          ne = new xQ(Me, Re, 0).goto(je),
+          Ye = new xQ(ae, Re, 0).goto(je);
         for (;;) {
-          if (GP.to != lP.to || !bJ(GP.active, lP.active) || GP.point && (!lP.point || !FJ(GP.point, lP.point))) return !1;
-          if (GP.to > AP) return !0;
-          GP.next(), lP.next()
+          if (ne.to != Ye.to || !VQ(ne.active, Ye.active) || ne.point && (!Ye.point || !CQ(ne.point, Ye.point))) return !1;
+          if (ne.to > le) return !0;
+          ne.next(), Ye.next()
         }
       }
-      static spans(PP, JP, RP, AP) {
-        let fP = new UJ(PP, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(JP),
-          sP = JP,
-          SP = fP.openStart;
+      static spans(ee, Qe, je, le) {
+        let Me = new xQ(ee, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(Qe),
+          ae = Qe,
+          Re = Me.openStart;
         for (;;) {
-          let PP = Math.min(fP.to, RP);
-          if (fP.point) {
-            let RP = fP.activeForPoint(fP.to),
-              GP = fP.pointFrom < JP ? RP.length + 1 : fP.point.startSide < 0 ? RP.length : Math.min(RP.length, SP);
-            AP.point(sP, PP, fP.point, RP, GP, fP.pointRank), SP = Math.min(fP.openEnd(PP), RP.length)
-          } else PP > sP && (AP.span(sP, PP, fP.active, SP), SP = fP.openEnd(PP));
-          if (fP.to > RP) return SP + (fP.point && fP.to > RP ? 1 : 0);
-          sP = fP.to, fP.next()
+          let ee = Math.min(Me.to, je);
+          if (Me.point) {
+            let je = Me.activeForPoint(Me.to),
+              ne = Me.pointFrom < Qe ? je.length + 1 : Me.point.startSide < 0 ? je.length : Math.min(je.length, Re);
+            le.point(ae, ee, Me.point, je, ne, Me.pointRank), Re = Math.min(Me.openEnd(ee), je.length)
+          } else ee > ae && (le.span(ae, ee, Me.active, Re), Re = Me.openEnd(ee));
+          if (Me.to > je) return Re + (Me.point && Me.to > je ? 1 : 0);
+          ae = Me.to, Me.next()
         }
       }
-      static of (PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          RP = new KJ;
-        for (let AP of PP instanceof kJ ? [PP] : JP ? function(PP) {
-            if (PP.length > 1)
-              for (let JP = PP[0], RP = 1; RP < PP.length; RP++) {
-                let AP = PP[RP];
-                if (qJ(JP, AP) > 0) return PP.slice().sort(qJ);
-                JP = AP
+      static of (ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          je = new bQ;
+        for (let le of ee instanceof yQ ? [ee] : Qe ? function(ee) {
+            if (ee.length > 1)
+              for (let Qe = ee[0], je = 1; je < ee.length; je++) {
+                let le = ee[je];
+                if (IQ(Qe, le) > 0) return ee.slice().sort(IQ);
+                Qe = le
               }
-            return PP
-          }(PP) : PP) RP.add(AP.from, AP.to, AP.value);
-        return RP.finish()
+            return ee
+          }(ee) : ee) je.add(le.from, le.to, le.value);
+        return je.finish()
       }
-      static join(PP) {
-        if (!PP.length) return dJ.empty;
-        let JP = PP[PP.length - 1];
-        for (let RP = PP.length - 2; RP >= 0; RP--)
-          for (let AP = PP[RP]; AP != dJ.empty; AP = AP.nextLayer) JP = new dJ(AP.chunkPos, AP.chunk, JP, Math.max(AP.JIP, JP.JIP));
-        return JP
+      static join(ee) {
+        if (!ee.length) return sQ.empty;
+        let Qe = ee[ee.length - 1];
+        for (let je = ee.length - 2; je >= 0; je--)
+          for (let le = ee[je]; le != sQ.empty; le = le.nextLayer) Qe = new sQ(le.chunkPos, le.chunk, Qe, Math.max(le.Jre, Qe.Jre));
+        return Qe
       }
     }
-    dJ.empty = new dJ([], [], null, -1), dJ.empty.nextLayer = dJ.empty;
-    class KJ {
-      finishChunk(PP) {
-        this.chunks.push(new eJ(this.from, this.to, this.value, this.JIP)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.JIP), this.JIP = -1, PP && (this.from = [], this.to = [], this.value = [])
+    sQ.empty = new sQ([], [], null, -1), sQ.empty.nextLayer = sQ.empty;
+    class bQ {
+      finishChunk(ee) {
+        this.chunks.push(new HQ(this.from, this.to, this.value, this.Jre)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.Jre), this.Jre = -1, ee && (this.from = [], this.to = [], this.value = [])
       }
       constructor() {
-        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.JIP = -1, this.setMaxPoint = -1, this.nextLayer = null
+        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.Jre = -1, this.setMaxPoint = -1, this.nextLayer = null
       }
-      add(PP, JP, RP) {
-        this.addInner(PP, JP, RP) || (this.nextLayer || (this.nextLayer = new KJ)).add(PP, JP, RP)
+      add(ee, Qe, je) {
+        this.addInner(ee, Qe, je) || (this.nextLayer || (this.nextLayer = new bQ)).add(ee, Qe, je)
       }
-      addInner(PP, JP, RP) {
-        let AP = PP - this.lastTo || RP.startSide - this.last.endSide;
-        if (AP <= 0 && (PP - this.lastFrom || RP.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(AP < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = PP), this.from.push(PP - this.chunkStart), this.to.push(JP - this.chunkStart), this.last = RP, this.lastFrom = PP, this.lastTo = JP, this.value.push(RP), RP.point && (this.JIP = Math.max(this.JIP, JP - PP)), !0)
+      addInner(ee, Qe, je) {
+        let le = ee - this.lastTo || je.startSide - this.last.endSide;
+        if (le <= 0 && (ee - this.lastFrom || je.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
+        return !(le < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = ee), this.from.push(ee - this.chunkStart), this.to.push(Qe - this.chunkStart), this.last = je, this.lastFrom = ee, this.lastTo = Qe, this.value.push(je), je.point && (this.Jre = Math.max(this.Jre, Qe - ee)), !0)
       }
-      addChunk(PP, JP) {
-        if ((PP - this.lastTo || JP.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, JP.JIP), this.chunks.push(JP), this.chunkPos.push(PP);
-        let RP = JP.value.length - 1;
-        return this.last = JP.value[RP], this.lastFrom = JP.from[RP] + PP, this.lastTo = JP.to[RP] + PP, !0
+      addChunk(ee, Qe) {
+        if ((ee - this.lastTo || Qe.value[0].startSide - this.last.endSide) < 0) return !1;
+        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, Qe.Jre), this.chunks.push(Qe), this.chunkPos.push(ee);
+        let je = Qe.value.length - 1;
+        return this.last = Qe.value[je], this.lastFrom = Qe.from[je] + ee, this.lastTo = Qe.to[je] + ee, !0
       }
       finish() {
-        return this.finishInner(dJ.empty)
+        return this.finishInner(sQ.empty)
       }
-      finishInner(PP) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return PP;
-        let JP = dJ.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(PP) : PP, this.setMaxPoint);
-        return this.from = null, JP
+      finishInner(ee) {
+        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return ee;
+        let Qe = sQ.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(ee) : ee, this.setMaxPoint);
+        return this.from = null, Qe
       }
     }
 
-    function BJ(PP, JP, RP) {
-      let AP = new Map;
-      for (let sP of PP)
-        for (let PP = 0; PP < sP.chunk.length; PP++) sP.chunk[PP].JIP <= 0 && AP.set(sP.chunk[PP], sP.chunkPos[PP]);
-      let fP = new Set;
-      for (let sP of JP)
-        for (let PP = 0; PP < sP.chunk.length; PP++) {
-          let JP = AP.get(sP.chunk[PP]);
-          null == JP || (RP ? RP.mapPos(JP) : JP) != sP.chunkPos[PP] || (null === RP || void 0 === RP ? void 0 : RP.touchesRange(JP, JP + sP.chunk[PP].length)) || fP.add(sP.chunk[PP])
+    function dQ(ee, Qe, je) {
+      let le = new Map;
+      for (let ae of ee)
+        for (let ee = 0; ee < ae.chunk.length; ee++) ae.chunk[ee].Jre <= 0 && le.set(ae.chunk[ee], ae.chunkPos[ee]);
+      let Me = new Set;
+      for (let ae of Qe)
+        for (let ee = 0; ee < ae.chunk.length; ee++) {
+          let Qe = le.get(ae.chunk[ee]);
+          null == Qe || (je ? je.mapPos(Qe) : Qe) != ae.chunkPos[ee] || (null === je || void 0 === je ? void 0 : je.touchesRange(Qe, Qe + ae.chunk[ee].length)) || Me.add(ae.chunk[ee])
         }
-      return fP
+      return Me
     }
-    class QJ {
-      constructor(PP, JP, RP) {
-        let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = PP, this.skip = JP, this.RIP = RP, this.rank = AP
+    class kQ {
+      constructor(ee, Qe, je) {
+        let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.layer = ee, this.skip = Qe, this.yre = je, this.rank = le
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
@@ -1923,24 +1923,24 @@ export const modules = {
       get endSide() {
         return this.value ? this.value.endSide : 0
       }
-      goto(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(PP, JP, !1), this
+      goto(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(ee, Qe, !1), this
       }
-      gotoInner(PP, JP, RP) {
+      gotoInner(ee, Qe, je) {
         for (; this.chunkIndex < this.layer.chunk.length;) {
-          let JP = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(JP) || this.layer.chunkEnd(this.chunkIndex) < PP || JP.JIP < this.RIP)) break;
-          this.chunkIndex++, RP = !1
+          let Qe = this.layer.chunk[this.chunkIndex];
+          if (!(this.skip && this.skip.has(Qe) || this.layer.chunkEnd(this.chunkIndex) < ee || Qe.Jre < this.yre)) break;
+          this.chunkIndex++, je = !1
         }
         if (this.chunkIndex < this.layer.chunk.length) {
-          let AP = this.layer.chunk[this.chunkIndex].findIndex(PP - this.layer.chunkPos[this.chunkIndex], JP, !0);
-          (!RP || this.rangeIndex < AP) && this.setRangeIndex(AP)
+          let le = this.layer.chunk[this.chunkIndex].findIndex(ee - this.layer.chunkPos[this.chunkIndex], Qe, !0);
+          (!je || this.rangeIndex < le) && this.setRangeIndex(le)
         }
         this.next()
       }
-      forward(PP, JP) {
-        (this.to - PP || this.endSide - JP) < 0 && this.gotoInner(PP, JP, !0)
+      forward(ee, Qe) {
+        (this.to - ee || this.endSide - Qe) < 0 && this.gotoInner(ee, Qe, !0)
       }
       next() {
         for (;;) {
@@ -1948,203 +1948,203 @@ export const modules = {
             this.from = this.to = 1e9, this.value = null;
             break
           } {
-            let PP = this.layer.chunkPos[this.chunkIndex],
-              JP = this.layer.chunk[this.chunkIndex],
-              RP = PP + JP.from[this.rangeIndex];
-            if (this.from = RP, this.to = PP + JP.to[this.rangeIndex], this.value = JP.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.RIP < 0 || this.value.point && this.to - this.from >= this.RIP) break
+            let ee = this.layer.chunkPos[this.chunkIndex],
+              Qe = this.layer.chunk[this.chunkIndex],
+              je = ee + Qe.from[this.rangeIndex];
+            if (this.from = je, this.to = ee + Qe.to[this.rangeIndex], this.value = Qe.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.yre < 0 || this.value.point && this.to - this.from >= this.yre) break
           }
         }
       }
-      setRangeIndex(PP) {
-        if (PP == this.layer.chunk[this.chunkIndex].value.length) {
+      setRangeIndex(ee) {
+        if (ee == this.layer.chunk[this.chunkIndex].value.length) {
           if (this.chunkIndex++, this.skip)
             for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
           this.rangeIndex = 0
-        } else this.rangeIndex = PP
+        } else this.rangeIndex = ee
       }
       nextChunk() {
         this.chunkIndex++, this.rangeIndex = 0, this.next()
       }
-      compare(PP) {
-        return this.from - PP.from || this.startSide - PP.startSide || this.rank - PP.rank || this.to - PP.to || this.endSide - PP.endSide
+      compare(ee) {
+        return this.from - ee.from || this.startSide - ee.startSide || this.rank - ee.rank || this.to - ee.to || this.endSide - ee.endSide
       }
     }
-    class CJ {
-      constructor(PP) {
-        this.heap = PP
+    class OQ {
+      constructor(ee) {
+        this.heap = ee
       }
-      static from(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          AP = [];
-        for (let fP = 0; fP < PP.length; fP++)
-          for (let sP = PP[fP]; !sP.ig; sP = sP.nextLayer) sP.JIP >= RP && AP.push(new QJ(sP, JP, RP, fP));
-        return 1 == AP.length ? AP[0] : new CJ(AP)
+      static from(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          le = [];
+        for (let Me = 0; Me < ee.length; Me++)
+          for (let ae = ee[Me]; !ae.LK; ae = ae.nextLayer) ae.Jre >= je && le.push(new kQ(ae, Qe, je, Me));
+        return 1 == le.length ? le[0] : new OQ(le)
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
       }
-      goto(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let RP of this.heap) RP.goto(PP, JP);
-        for (let RP = this.heap.length >> 1; RP >= 0; RP--) MJ(this.heap, RP);
+      goto(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        for (let je of this.heap) je.goto(ee, Qe);
+        for (let je = this.heap.length >> 1; je >= 0; je--) XQ(this.heap, je);
         return this.next(), this
       }
-      forward(PP, JP) {
-        for (let RP of this.heap) RP.forward(PP, JP);
-        for (let RP = this.heap.length >> 1; RP >= 0; RP--) MJ(this.heap, RP);
-        (this.to - PP || this.value.endSide - JP) < 0 && this.next()
+      forward(ee, Qe) {
+        for (let je of this.heap) je.forward(ee, Qe);
+        for (let je = this.heap.length >> 1; je >= 0; je--) XQ(this.heap, je);
+        (this.to - ee || this.value.endSide - Qe) < 0 && this.next()
       }
       next() {
         if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
         else {
-          let PP = this.heap[0];
-          this.from = PP.from, this.to = PP.to, this.value = PP.value, this.rank = PP.rank, PP.value && PP.next(), MJ(this.heap, 0)
+          let ee = this.heap[0];
+          this.from = ee.from, this.to = ee.to, this.value = ee.value, this.rank = ee.rank, ee.value && ee.next(), XQ(this.heap, 0)
         }
       }
     }
 
-    function MJ(PP, JP) {
-      for (let RP = PP[JP];;) {
-        let AP = 1 + (JP << 1);
-        if (AP >= PP.length) break;
-        let fP = PP[AP];
-        if (AP + 1 < PP.length && fP.compare(PP[AP + 1]) >= 0 && (fP = PP[AP + 1], AP++), RP.compare(fP) < 0) break;
-        PP[AP] = RP, PP[JP] = fP, JP = AP
+    function XQ(ee, Qe) {
+      for (let je = ee[Qe];;) {
+        let le = 1 + (Qe << 1);
+        if (le >= ee.length) break;
+        let Me = ee[le];
+        if (le + 1 < ee.length && Me.compare(ee[le + 1]) >= 0 && (Me = ee[le + 1], le++), je.compare(Me) < 0) break;
+        ee[le] = je, ee[Qe] = Me, Qe = le
       }
     }
-    class UJ {
-      constructor(PP, JP, RP) {
-        this.RIP = RP, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = CJ.from(PP, JP, RP)
+    class xQ {
+      constructor(ee, Qe, je) {
+        this.yre = je, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = OQ.from(ee, Qe, je)
       }
-      goto(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(PP, JP), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = PP, this.endSide = JP, this.openStart = -1, this.next(), this
+      goto(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.cursor.goto(ee, Qe), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = ee, this.endSide = Qe, this.openStart = -1, this.next(), this
       }
-      forward(PP, JP) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - PP || this.active[this.minActive].endSide - JP) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(PP, JP)
+      forward(ee, Qe) {
+        for (; this.minActive > -1 && (this.activeTo[this.minActive] - ee || this.active[this.minActive].endSide - Qe) < 0;) this.removeActive(this.minActive);
+        this.cursor.forward(ee, Qe)
       }
-      removeActive(PP) {
-        VJ(this.active, PP), VJ(this.activeTo, PP), VJ(this.activeRank, PP), this.minActive = uJ(this.active, this.activeTo)
+      removeActive(ee) {
+        uQ(this.active, ee), uQ(this.activeTo, ee), uQ(this.activeRank, ee), this.minActive = DQ(this.active, this.activeTo)
       }
-      addActive(PP) {
-        let JP = 0,
+      addActive(ee) {
+        let Qe = 0,
           {
-            value: RP,
-            to: AP,
-            rank: fP
+            value: je,
+            to: le,
+            rank: Me
           } = this.cursor;
-        for (; JP < this.activeRank.length && (fP - this.activeRank[JP] || AP - this.activeTo[JP]) > 0;) JP++;
-        EJ(this.active, JP, RP), EJ(this.activeTo, JP, AP), EJ(this.activeRank, JP, fP), PP && EJ(PP, JP, this.cursor.from), this.minActive = uJ(this.active, this.activeTo)
+        for (; Qe < this.activeRank.length && (Me - this.activeRank[Qe] || le - this.activeTo[Qe]) > 0;) Qe++;
+        ZQ(this.active, Qe, je), ZQ(this.activeTo, Qe, le), ZQ(this.activeRank, Qe, Me), ee && ZQ(ee, Qe, this.cursor.from), this.minActive = DQ(this.active, this.activeTo)
       }
       next() {
-        let PP = this.to,
-          JP = this.point;
+        let ee = this.to,
+          Qe = this.point;
         this.point = null;
-        let RP = this.openStart < 0 ? [] : null;
+        let je = this.openStart < 0 ? [] : null;
         for (;;) {
-          let AP = this.minActive;
-          if (AP > -1 && (this.activeTo[AP] - this.cursor.from || this.active[AP].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[AP] > PP) {
-              this.to = this.activeTo[AP], this.endSide = this.active[AP].endSide;
+          let le = this.minActive;
+          if (le > -1 && (this.activeTo[le] - this.cursor.from || this.active[le].endSide - this.cursor.startSide) < 0) {
+            if (this.activeTo[le] > ee) {
+              this.to = this.activeTo[le], this.endSide = this.active[le].endSide;
               break
             }
-            this.removeActive(AP), RP && VJ(RP, AP)
+            this.removeActive(le), je && uQ(je, le)
           } else {
             if (!this.cursor.value) {
               this.to = this.endSide = 1e9;
               break
             }
-            if (this.cursor.from > PP) {
+            if (this.cursor.from > ee) {
               this.to = this.cursor.from, this.endSide = this.cursor.startSide;
               break
             } {
-              let PP = this.cursor.value;
-              if (PP.point) {
-                if (!(JP && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = PP, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = PP.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
+              let ee = this.cursor.value;
+              if (ee.point) {
+                if (!(Qe && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
+                  this.point = ee, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = ee.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
                   break
                 }
                 this.cursor.next()
-              } else this.addActive(RP), this.cursor.next()
+              } else this.addActive(je), this.cursor.next()
             }
           }
         }
-        if (RP) {
+        if (je) {
           this.openStart = 0;
-          for (let JP = RP.length - 1; JP >= 0 && RP[JP] < PP; JP--) this.openStart++
+          for (let Qe = je.length - 1; Qe >= 0 && je[Qe] < ee; Qe--) this.openStart++
         }
       }
-      activeForPoint(PP) {
+      activeForPoint(ee) {
         if (!this.active.length) return this.active;
-        let JP = [];
-        for (let RP = this.active.length - 1; RP >= 0 && !(this.activeRank[RP] < this.pointRank); RP--)(this.activeTo[RP] > PP || this.activeTo[RP] == PP && this.active[RP].endSide >= this.point.endSide) && JP.push(this.active[RP]);
-        return JP.reverse()
+        let Qe = [];
+        for (let je = this.active.length - 1; je >= 0 && !(this.activeRank[je] < this.pointRank); je--)(this.activeTo[je] > ee || this.activeTo[je] == ee && this.active[je].endSide >= this.point.endSide) && Qe.push(this.active[je]);
+        return Qe.reverse()
       }
-      openEnd(PP) {
-        let JP = 0;
-        for (let RP = this.activeTo.length - 1; RP >= 0 && this.activeTo[RP] > PP; RP--) JP++;
-        return JP
-      }
-    }
-
-    function tJ(PP, JP, RP, AP, fP, sP) {
-      PP.goto(JP), RP.goto(AP);
-      let SP = AP + fP,
-        GP = AP,
-        lP = AP - JP,
-        wP = !!sP.boundChange;
-      for (let IP = !1;;) {
-        let JP = PP.to + lP - RP.to,
-          AP = JP || PP.endSide - RP.endSide,
-          fP = AP < 0 ? PP.to + lP : RP.to,
-          gP = Math.min(fP, SP);
-        if (PP.point || RP.point ? (PP.point && RP.point && FJ(PP.point, RP.point) && bJ(PP.activeForPoint(PP.to), RP.activeForPoint(RP.to)) || sP.comparePoint(GP, gP, PP.point, RP.point), IP = !1) : (IP && sP.boundChange(GP), gP > GP && !bJ(PP.active, RP.active) && sP.compareRange(GP, gP, PP.active, RP.active), wP && gP < SP && (JP || PP.openEnd(fP) != RP.openEnd(fP)) && (IP = !0)), fP > SP) break;
-        GP = fP, AP <= 0 && PP.next(), AP >= 0 && RP.next()
+      openEnd(ee) {
+        let Qe = 0;
+        for (let je = this.activeTo.length - 1; je >= 0 && this.activeTo[je] > ee; je--) Qe++;
+        return Qe
       }
     }
 
-    function bJ(PP, JP) {
-      if (PP.length != JP.length) return !1;
-      for (let RP = 0; RP < PP.length; RP++)
-        if (PP[RP] != JP[RP] && !FJ(PP[RP], JP[RP])) return !1;
+    function EQ(ee, Qe, je, le, Me, ae) {
+      ee.goto(Qe), je.goto(le);
+      let Re = le + Me,
+        ne = le,
+        Ye = le - Qe,
+        re = !!ae.boundChange;
+      for (let oe = !1;;) {
+        let Qe = ee.to + Ye - je.to,
+          le = Qe || ee.endSide - je.endSide,
+          Me = le < 0 ? ee.to + Ye : je.to,
+          Ke = Math.min(Me, Re);
+        if (ee.point || je.point ? (ee.point && je.point && CQ(ee.point, je.point) && VQ(ee.activeForPoint(ee.to), je.activeForPoint(je.to)) || ae.comparePoint(ne, Ke, ee.point, je.point), oe = !1) : (oe && ae.boundChange(ne), Ke > ne && !VQ(ee.active, je.active) && ae.compareRange(ne, Ke, ee.active, je.active), re && Ke < Re && (Qe || ee.openEnd(Me) != je.openEnd(Me)) && (oe = !0)), Me > Re) break;
+        ne = Me, le <= 0 && ee.next(), le >= 0 && je.next()
+      }
+    }
+
+    function VQ(ee, Qe) {
+      if (ee.length != Qe.length) return !1;
+      for (let je = 0; je < ee.length; je++)
+        if (ee[je] != Qe[je] && !CQ(ee[je], Qe[je])) return !1;
       return !0
     }
 
-    function VJ(PP, JP) {
-      for (let RP = JP, AP = PP.length - 1; RP < AP; RP++) PP[RP] = PP[RP + 1];
-      PP.pop()
+    function uQ(ee, Qe) {
+      for (let je = Qe, le = ee.length - 1; je < le; je++) ee[je] = ee[je + 1];
+      ee.pop()
     }
 
-    function EJ(PP, JP, RP) {
-      for (let AP = PP.length - 1; AP >= JP; AP--) PP[AP + 1] = PP[AP];
-      PP[JP] = RP
+    function ZQ(ee, Qe, je) {
+      for (let le = ee.length - 1; le >= Qe; le--) ee[le + 1] = ee[le];
+      ee[Qe] = je
     }
 
-    function uJ(PP, JP) {
-      let RP = -1,
-        AP = 1e9;
-      for (let fP = 0; fP < JP.length; fP++)(JP[fP] - AP || PP[fP].endSide - PP[RP].endSide) < 0 && (RP = fP, AP = JP[fP]);
-      return RP
+    function DQ(ee, Qe) {
+      let je = -1,
+        le = 1e9;
+      for (let Me = 0; Me < Qe.length; Me++)(Qe[Me] - le || ee[Me].endSide - ee[je].endSide) < 0 && (je = Me, le = Qe[Me]);
+      return je
     }
 
-    function PR(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : PP.length,
-        AP = 0;
-      for (let fP = 0; fP < RP && fP < PP.length;) 9 == PP.charCodeAt(fP) ? (AP += JP - AP % JP, fP++) : (AP++, fP = aP(PP, fP));
-      return AP
+    function ej(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ee.length,
+        le = 0;
+      for (let Me = 0; Me < je && Me < ee.length;) 9 == ee.charCodeAt(Me) ? (le += Qe - le % Qe, Me++) : (le++, Me = Fe(ee, Me));
+      return le
     }
 
-    function JR(PP, JP, RP, AP) {
-      for (let fP = 0, sP = 0;;) {
-        if (sP >= JP) return fP;
-        if (fP == PP.length) break;
-        sP += 9 == PP.charCodeAt(fP) ? RP - sP % RP : 1, fP = aP(PP, fP)
+    function Qj(ee, Qe, je, le) {
+      for (let Me = 0, ae = 0;;) {
+        if (ae >= Qe) return Me;
+        if (Me == ee.length) break;
+        ae += 9 == ee.charCodeAt(Me) ? je - ae % je : 1, Me = Fe(ee, Me)
       }
-      return !0 === AP ? -1 : PP.length
+      return !0 === le ? -1 : ee.length
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

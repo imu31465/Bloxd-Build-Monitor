@@ -1,467 +1,467 @@
 export const id = 670;
 export const ids = [670];
 export const modules = {
-  57842: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      _ENVTextureLoader: () => aP
+  57598: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      _ENVTextureLoader: () => Fe
     });
-    var AP = RP(44483),
-      fP = RP(40968),
-      sP = RP(41003),
-      SP = RP(44538),
-      GP = RP(44389),
-      lP = RP(44543),
-      wP = (RP(44646), RP(57846)),
-      IP = RP(42702),
-      gP = (RP(57856), RP(57884), RP(44616));
-    const jP = "image/png",
-      vP = [134, 22, 135, 150, 246, 214, 150, 54];
+    var le = je(44362),
+      Me = je(40916),
+      ae = je(40951),
+      Re = je(44404),
+      ne = je(44266),
+      Ye = je(44410),
+      re = (je(44513), je(57604)),
+      oe = je(42668),
+      Ke = (je(57620), je(57636), je(44487));
+    const ie = "image/png",
+      Ae = [134, 22, 135, 150, 246, 214, 150, 54];
 
-    function yP(PP) {
-      const JP = new DataView(PP.buffer, PP.byteOffset, PP.byteLength);
-      let RP = 0;
-      for (let SP = 0; SP < vP.length; SP++)
-        if (JP.getUint8(RP++) !== vP[SP]) return IP.e.Error("Not a babylon environment map"), null;
-      let AP, fP = "";
-      for (; AP = JP.getUint8(RP++);) fP += String.fromCharCode(AP);
-      let sP = JSON.parse(fP);
-      return sP = zP(sP), sP.binaryDataPosition = RP, sP.specular && (sP.specular.lodGenerationScale = sP.specular.lodGenerationScale || .8), sP
+    function we(ee) {
+      const Qe = new DataView(ee.buffer, ee.byteOffset, ee.byteLength);
+      let je = 0;
+      for (let Re = 0; Re < Ae.length; Re++)
+        if (Qe.getUint8(je++) !== Ae[Re]) return oe.d.Error("Not a babylon environment map"), null;
+      let le, Me = "";
+      for (; le = Qe.getUint8(je++);) Me += String.fromCharCode(le);
+      let ae = JSON.parse(Me);
+      return ae = fe(ae), ae.binaryDataPosition = je, ae.specular && (ae.specular.lodGenerationScale = ae.specular.lodGenerationScale || .8), ae
     }
 
-    function zP(PP) {
-      if (PP.version > 2) throw new Error(`Unsupported babylon environment map version "${PP.version}". Latest supported version is "2".`);
-      return 2 === PP.version ? PP : PP = {
-        ...PP,
+    function fe(ee) {
+      if (ee.version > 2) throw new Error(`Unsupported babylon environment map version "${ee.version}". Latest supported version is "2".`);
+      return 2 === ee.version ? ee : ee = {
+        ...ee,
         version: 2,
-        imageType: jP
+        imageType: ie
       }
     }
 
-    function pP(PP, JP) {
-      const RP = (JP = zP(JP)).specular;
-      let AP = Math.log2(JP.width);
-      if (AP = Math.round(AP) + 1, RP.mipmaps.length !== 6 * AP) throw new Error(`Unsupported specular mipmaps number "${RP.mipmaps.length}"`);
-      const fP = new Array(AP);
-      for (let sP = 0; sP < AP; sP++) {
-        fP[sP] = new Array(6);
-        for (let AP = 0; AP < 6; AP++) {
-          const SP = RP.mipmaps[6 * sP + AP];
-          fP[sP][AP] = new Uint8Array(PP.buffer, PP.byteOffset + JP.binaryDataPosition + SP.position, SP.length)
+    function Ne(ee, Qe) {
+      const je = (Qe = fe(Qe)).specular;
+      let le = Math.log2(Qe.width);
+      if (le = Math.round(le) + 1, je.mipmaps.length !== 6 * le) throw new Error(`Unsupported specular mipmaps number "${je.mipmaps.length}"`);
+      const Me = new Array(le);
+      for (let ae = 0; ae < le; ae++) {
+        Me[ae] = new Array(6);
+        for (let le = 0; le < 6; le++) {
+          const Re = je.mipmaps[6 * ae + le];
+          Me[ae][le] = new Uint8Array(ee.buffer, ee.byteOffset + Qe.binaryDataPosition + Re.position, Re.length)
         }
       }
-      return fP
+      return Me
     }
 
-    function xP(PP, JP) {
-      JP = zP(JP);
-      const RP = new Array(6),
-        AP = JP.irradiance?.irradianceTexture;
-      if (AP) {
-        if (6 !== AP.faces.length) throw new Error(`Incorrect irradiance texture faces number "${AP.faces.length}"`);
-        for (let fP = 0; fP < 6; fP++) {
-          const sP = AP.faces[fP];
-          RP[fP] = new Uint8Array(PP.buffer, PP.byteOffset + JP.binaryDataPosition + sP.position, sP.length)
+    function Pe(ee, Qe) {
+      Qe = fe(Qe);
+      const je = new Array(6),
+        le = Qe.irradiance?.irradianceTexture;
+      if (le) {
+        if (6 !== le.faces.length) throw new Error(`Incorrect irradiance texture faces number "${le.faces.length}"`);
+        for (let Me = 0; Me < 6; Me++) {
+          const ae = le.faces[Me];
+          je[Me] = new Uint8Array(ee.buffer, ee.byteOffset + Qe.binaryDataPosition + ae.position, ae.length)
         }
       }
-      return RP
+      return je
     }
 
-    function LP(PP, JP, RP) {
-      const AP = (RP = zP(RP)).specular;
-      if (!AP) return Promise.resolve([]);
-      PP._lodGenerationScale = AP.lodGenerationScale;
-      const sP = [],
-        SP = pP(JP, RP);
-      sP.push(ZP(PP, SP, RP.imageType));
-      const GP = RP.irradiance?.irradianceTexture;
-      if (GP) {
-        const AP = xP(JP, RP);
-        let SP = null;
-        RP.irradiance?.irradianceTexture?.dominantDirection && (SP = fP.s.FromArray(RP.irradiance.irradianceTexture.dominantDirection)), sP.push(nP(PP, AP, GP.size, RP.imageType, SP))
+    function me(ee, Qe, je) {
+      const le = (je = fe(je)).specular;
+      if (!le) return Promise.resolve([]);
+      ee._lodGenerationScale = le.lodGenerationScale;
+      const ae = [],
+        Re = Ne(Qe, je);
+      ae.push(ce(ee, Re, je.imageType));
+      const ne = je.irradiance?.irradianceTexture;
+      if (ne) {
+        const le = Pe(Qe, je);
+        let Re = null;
+        je.irradiance?.irradianceTexture?.dominantDirection && (Re = Me.q.FromArray(je.irradiance.irradianceTexture.dominantDirection)), ae.push(ve(ee, le, ne.size, je.imageType, Re))
       }
-      return Promise.all(sP)
+      return Promise.all(ae)
     }
-    async function HP(PP, JP, RP, AP, fP, sP, SP, GP, lP, wP, IP) {
-      return await new Promise(((gP, jP) => {
-        if (RP) {
-          const RP = JP.createTexture(null, !0, !0, null, 1, null, (PP => {
-            jP(PP)
-          }), PP);
-          AP?.onEffectCreatedObservable.addOnce((GP => {
-            GP.executeWhenCompiled((() => {
-              AP.externalTextureSamplerBinding = !0, AP.onApply = AP => {
-                AP._bindTexture("textureSampler", RP), AP.setFloat2("scale", 1, JP._features.needsInvertingBitmap && PP instanceof ImageBitmap ? -1 : 1)
-              }, JP.scenes.length && (JP.scenes[0].postProcessManager.directRender([AP], wP, !0, sP, SP), JP.restoreDefaultFramebuffer(), RP.dispose(), URL.revokeObjectURL(fP), gP())
+    async function pe(ee, Qe, je, le, Me, ae, Re, ne, Ye, re, oe) {
+      return await new Promise(((Ke, ie) => {
+        if (je) {
+          const je = Qe.createTexture(null, !0, !0, null, 1, null, (ee => {
+            ie(ee)
+          }), ee);
+          le?.onEffectCreatedObservable.addOnce((ne => {
+            ne.executeWhenCompiled((() => {
+              le.externalTextureSamplerBinding = !0, le.onApply = le => {
+                le._bindTexture("textureSampler", je), le.setFloat2("scale", 1, Qe._features.needsInvertingBitmap && ee instanceof ImageBitmap ? -1 : 1)
+              }, Qe.scenes.length && (Qe.scenes[0].postProcessManager.directRender([le], re, !0, ae, Re), Qe.restoreDefaultFramebuffer(), je.dispose(), URL.revokeObjectURL(Me), Ke())
             }))
           }))
         } else {
-          if (JP._uploadImageToTexture(IP, PP, sP, SP), GP) {
-            const RP = lP[SP];
-            RP && JP._uploadImageToTexture(RP._texture, PP, sP, 0)
+          if (Qe._uploadImageToTexture(oe, ee, ae, Re), ne) {
+            const je = Ye[Re];
+            je && Qe._uploadImageToTexture(je._texture, ee, ae, 0)
           }
-          gP()
+          Ke()
         }
       }))
     }
-    async function ZP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : jP;
-      const AP = PP.Ky();
-      PP.format = 5, PP.type = 0, PP.generateMipMaps = !0, PP._cachedAnisotropicFilteringLevel = null, AP.updateTextureSamplingMode(3, PP), await DP(PP, JP, !0, RP), PP.isReady = !0
+    async function ce(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ie;
+      const le = ee.Dw();
+      ee.format = 5, ee.type = 0, ee.generateMipMaps = !0, ee._cachedAnisotropicFilteringLevel = null, le.updateTextureSamplingMode(3, ee), await Se(ee, Qe, !0, je), ee.isReady = !0
     }
-    async function nP(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : jP,
-        fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-      const sP = PP.Ky(),
-        SP = new GP.d(sP, 5),
-        wP = new lP.e(sP, SP);
-      PP._irradianceTexture = wP, wP._dominantDirection = fP, SP.isCube = !0, SP.format = 5, SP.type = 0, SP.generateMipMaps = !0, SP._cachedAnisotropicFilteringLevel = null, SP.generateMipMaps = !0, SP.width = RP, SP.height = RP, sP.updateTextureSamplingMode(3, SP), await DP(SP, [JP], !1, AP), sP.generateMipMapsForCubemap(SP), SP.isReady = !0
+    async function ve(ee, Qe, je) {
+      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ie,
+        Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+      const ae = ee.Dw(),
+        Re = new ne.c(ae, 5),
+        re = new Ye.c(ae, Re);
+      ee._irradianceTexture = re, re._dominantDirection = Me, Re.isCube = !0, Re.format = 5, Re.type = 0, Re.generateMipMaps = !0, Re._cachedAnisotropicFilteringLevel = null, Re.generateMipMaps = !0, Re.width = je, Re.height = je, ae.updateTextureSamplingMode(3, Re), await Se(Re, [Qe], !1, le), ae.generateMipMapsForCubemap(Re), Re.isReady = !0
     }
-    async function DP(PP, JP, fP) {
-      let SP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : jP;
-      if (!(0, AP.k)(PP.width)) throw new Error("Texture size must be a power of two");
-      const IP = (0, sP.ILog2)(PP.width) + 1,
-        vP = PP.Ky();
-      let yP = !1,
-        zP = !1,
-        pP = null,
-        xP = null,
-        LP = null;
-      const ZP = vP.getCaps();
-      ZP.textureLOD ? vP._features.supportRenderAndCopyToLodForFloatTextures ? ZP.textureHalfFloatRender && ZP.textureHalfFloatLinearFiltering ? (yP = !0, PP.type = 2) : ZP.textureFloatRender && ZP.textureFloatLinearFiltering && (yP = !0, PP.type = 1) : yP = !1 : (yP = !1, zP = fP);
-      let nP = 0;
-      if (yP) vP.isWebGPU ? (nP = 1, await RP.e(704).then((() => RP(68365)))) : await RP.e(686).then((() => RP(68372))), pP = new wP.b("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, vP, !1, void 0, PP.type, void 0, null, !1, void 0, nP), PP._isRGBD = !1, PP.invertY = !1, xP = vP.createRenderTargetCubeTexture(PP.width, {
+    async function Se(ee, Qe, Me) {
+      let Re = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ie;
+      if (!(0, le.i)(ee.width)) throw new Error("Texture size must be a power of two");
+      const oe = (0, ae.ILog2)(ee.width) + 1,
+        Ae = ee.Dw();
+      let we = !1,
+        fe = !1,
+        Ne = null,
+        Pe = null,
+        me = null;
+      const ce = Ae.getCaps();
+      ce.textureLOD ? Ae._features.supportRenderAndCopyToLodForFloatTextures ? ce.textureHalfFloatRender && ce.textureHalfFloatLinearFiltering ? (we = !0, ee.type = 2) : ce.textureFloatRender && ce.textureFloatLinearFiltering && (we = !0, ee.type = 1) : we = !1 : (we = !1, fe = Me);
+      let ve = 0;
+      if (we) Ae.isWebGPU ? (ve = 1, await je.e(704).then((() => je(68310)))) : await je.e(686).then((() => je(68315))), Ne = new re.e("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, Ae, !1, void 0, ee.type, void 0, null, !1, void 0, ve), ee._isRGBD = !1, ee.invertY = !1, Pe = Ae.createRenderTargetCubeTexture(ee.width, {
         generateDepthBuffer: !1,
         generateMipMaps: !0,
         generateStencilBuffer: !1,
         samplingMode: 3,
-        type: PP.type,
+        type: ee.type,
         format: 5
       });
-      else if (PP._isRGBD = !0, PP.invertY = !0, zP) {
-        const JP = 3;
-        LP = {};
-        const RP = PP._lodGenerationScale,
-          AP = PP._lodGenerationOffset;
-        for (let fP = 0; fP < JP; fP++) {
-          const sP = (IP - 1) * RP + AP,
-            SP = AP + (sP - AP) * (1 - fP / (JP - 1)),
-            wP = Math.round(Math.min(Math.max(SP, 0), sP)),
-            gP = new GP.d(vP, 2);
-          gP.isCube = !0, gP.invertY = !0, gP.generateMipMaps = !1, vP.updateTextureSamplingMode(2, gP);
-          const jP = new lP.e(null);
-          switch (jP._isCube = !0, jP._texture = gP, LP[wP] = jP, fP) {
+      else if (ee._isRGBD = !0, ee.invertY = !0, fe) {
+        const Qe = 3;
+        me = {};
+        const je = ee._lodGenerationScale,
+          le = ee._lodGenerationOffset;
+        for (let Me = 0; Me < Qe; Me++) {
+          const ae = (oe - 1) * je + le,
+            Re = le + (ae - le) * (1 - Me / (Qe - 1)),
+            re = Math.round(Math.min(Math.max(Re, 0), ae)),
+            Ke = new ne.c(Ae, 2);
+          Ke.isCube = !0, Ke.invertY = !0, Ke.generateMipMaps = !1, Ae.updateTextureSamplingMode(2, Ke);
+          const ie = new Ye.c(null);
+          switch (ie._isCube = !0, ie._texture = Ke, me[re] = ie, Me) {
             case 0:
-              PP._lodTextureLow = jP;
+              ee._lodTextureLow = ie;
               break;
             case 1:
-              PP._lodTextureMid = jP;
+              ee._lodTextureMid = ie;
               break;
             case 2:
-              PP._lodTextureHigh = jP
+              ee._lodTextureHigh = ie
           }
         }
       }
-      const DP = [];
-      for (let RP = 0; RP < JP.length; RP++)
-        for (let AP = 0; AP < 6; AP++) {
-          const fP = JP[RP][AP],
-            sP = (0, gP.p)(fP),
-            GP = new Blob([sP], {
-              type: SP
+      const Se = [];
+      for (let je = 0; je < Qe.length; je++)
+        for (let le = 0; le < 6; le++) {
+          const Me = Qe[je][le],
+            ae = (0, Ke.m)(Me),
+            ne = new Blob([ae], {
+              type: Re
             }),
-            lP = URL.createObjectURL(GP);
-          let wP;
-          if (vP._features.forceBitmapOverHTMLImageElement) wP = vP.createImageBitmap(GP, {
+            Ye = URL.createObjectURL(ne);
+          let re;
+          if (Ae._features.forceBitmapOverHTMLImageElement) re = Ae.createImageBitmap(ne, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
-          }).then((async JP => await HP(JP, vP, yP, pP, lP, AP, RP, zP, LP, xP, PP)));
+          }).then((async Qe => await pe(Qe, Ae, we, Ne, Ye, le, je, fe, me, Pe, ee)));
           else {
-            const JP = new Image;
-            JP.src = lP, wP = new Promise(((fP, sP) => {
-              JP.onload = () => {
-                HP(JP, vP, yP, pP, lP, AP, RP, zP, LP, xP, PP).then((() => fP())).catch((PP => {
-                  sP(PP)
+            const Qe = new Image;
+            Qe.src = Ye, re = new Promise(((Me, ae) => {
+              Qe.onload = () => {
+                pe(Qe, Ae, we, Ne, Ye, le, je, fe, me, Pe, ee).then((() => Me())).catch((ee => {
+                  ae(ee)
                 }))
-              }, JP.onerror = PP => {
-                sP(PP)
+              }, Qe.onerror = ee => {
+                ae(ee)
               }
             }))
           }
-          DP.push(wP)
+          Se.push(re)
         }
-      if (await Promise.all(DP), JP.length < IP) {
-        let RP;
-        const AP = Math.pow(2, IP - 1 - JP.length),
-          fP = AP * AP * 4;
-        switch (PP.type) {
+      if (await Promise.all(Se), Qe.length < oe) {
+        let je;
+        const le = Math.pow(2, oe - 1 - Qe.length),
+          Me = le * le * 4;
+        switch (ee.type) {
           case 0:
-            RP = new Uint8Array(fP);
+            je = new Uint8Array(Me);
             break;
           case 2:
-            RP = new Uint16Array(fP);
+            je = new Uint16Array(Me);
             break;
           case 1:
-            RP = new Float32Array(fP)
+            je = new Float32Array(Me)
         }
-        for (let sP = JP.length; sP < IP; sP++)
-          for (let JP = 0; JP < 6; JP++) vP._uploadArrayBufferViewToTexture(xP?.texture || PP, RP, JP, sP)
+        for (let ae = Qe.length; ae < oe; ae++)
+          for (let Qe = 0; Qe < 6; Qe++) Ae._uploadArrayBufferViewToTexture(Pe?.texture || ee, je, Qe, ae)
       }
-      if (xP) {
-        const JP = PP._irradianceTexture;
-        PP._irradianceTexture = null, vP._releaseTexture(PP), xP._swapAndDie(PP), PP._irradianceTexture = JP
+      if (Pe) {
+        const Qe = ee._irradianceTexture;
+        ee._irradianceTexture = null, Ae._releaseTexture(ee), Pe._swapAndDie(ee), ee._irradianceTexture = Qe
       }
-      pP && pP.dispose(), zP && (PP._lodTextureHigh && PP._lodTextureHigh._texture && (PP._lodTextureHigh._texture.isReady = !0), PP._lodTextureMid && PP._lodTextureMid._texture && (PP._lodTextureMid._texture.isReady = !0), PP._lodTextureLow && PP._lodTextureLow._texture && (PP._lodTextureLow._texture.isReady = !0))
+      Ne && Ne.dispose(), fe && (ee._lodTextureHigh && ee._lodTextureHigh._texture && (ee._lodTextureHigh._texture.isReady = !0), ee._lodTextureMid && ee._lodTextureMid._texture && (ee._lodTextureMid._texture.isReady = !0), ee._lodTextureLow && ee._lodTextureLow._texture && (ee._lodTextureLow._texture.isReady = !0))
     }
 
-    function TP(PP, JP) {
-      const RP = (JP = zP(JP)).irradiance;
-      if (!RP) return;
-      const AP = new SP.f;
-      fP.s.FromArrayToRef(RP.x, 0, AP.x), fP.s.FromArrayToRef(RP.y, 0, AP.y), fP.s.FromArrayToRef(RP.z, 0, AP.z), fP.s.FromArrayToRef(RP.xx, 0, AP.xx), fP.s.FromArrayToRef(RP.yy, 0, AP.yy), fP.s.FromArrayToRef(RP.zz, 0, AP.zz), fP.s.FromArrayToRef(RP.yz, 0, AP.yz), fP.s.FromArrayToRef(RP.zx, 0, AP.zx), fP.s.FromArrayToRef(RP.xy, 0, AP.xy), PP._sphericalPolynomial = AP
+    function he(ee, Qe) {
+      const je = (Qe = fe(Qe)).irradiance;
+      if (!je) return;
+      const le = new Re.e;
+      Me.q.FromArrayToRef(je.x, 0, le.x), Me.q.FromArrayToRef(je.y, 0, le.y), Me.q.FromArrayToRef(je.z, 0, le.z), Me.q.FromArrayToRef(je.xx, 0, le.xx), Me.q.FromArrayToRef(je.yy, 0, le.yy), Me.q.FromArrayToRef(je.zz, 0, le.zz), Me.q.FromArrayToRef(je.yz, 0, le.yz), Me.q.FromArrayToRef(je.zx, 0, le.zx), Me.q.FromArrayToRef(je.xy, 0, le.xy), ee._sphericalPolynomial = le
     }
-    var hP = RP(57891);
-    class aP {
+    var Ge = je(57638);
+    class Fe {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(PP, JP, RP, AP, fP) {
-        if (Array.isArray(PP)) return;
-        const sP = yP(PP);
-        if (sP) {
-          JP.width = sP.width, JP.height = sP.width;
+      loadCubeData(ee, Qe, je, le, Me) {
+        if (Array.isArray(ee)) return;
+        const ae = we(ee);
+        if (ae) {
+          Qe.width = ae.width, Qe.height = ae.width;
           try {
-            (0, hP.d)(), TP(JP, sP), LP(JP, PP, sP).then((() => {
-              JP.isReady = !0, JP.onLoadedObservable.notifyObservers(JP), JP.onLoadedObservable.clear(), AP && AP()
-            }), (PP => {
-              fP?.("Can not upload environment levels", PP)
+            (0, Ge.b)(), he(Qe, ae), me(Qe, ee, ae).then((() => {
+              Qe.isReady = !0, Qe.onLoadedObservable.notifyObservers(Qe), Qe.onLoadedObservable.clear(), le && le()
+            }), (ee => {
+              Me?.("Can not upload environment levels", ee)
             }))
-          } catch (SP) {
-            fP?.("Can not upload environment file", SP)
+          } catch (Re) {
+            Me?.("Can not upload environment file", Re)
           }
-        } else fP && fP("Can not parse the environment file", null)
+        } else Me && Me("Can not parse the environment file", null)
       }
       loadData() {
         throw ".env not supported in 2d."
       }
     }
   },
-  57891: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => SP
+  57638: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Re
     });
-    var AP = RP(57818),
-      fP = RP(44543);
-    let sP = !1;
+    var le = je(57578),
+      Me = je(44410);
+    let ae = !1;
 
-    function SP() {
-      sP || (sP = !0, fP.e.prototype._sphericalPolynomialTargetSize = 0, fP.e.prototype.forceSphericalPolynomialsRecompute = function() {
+    function Re() {
+      ae || (ae = !0, Me.c.prototype._sphericalPolynomialTargetSize = 0, Me.c.prototype.forceSphericalPolynomialsRecompute = function() {
         this._texture && (this._texture._sphericalPolynomial = null, this._texture._sphericalPolynomialPromise = null, this._texture._sphericalPolynomialComputed = !1)
-      }, Object.defineProperty(fP.e.prototype, "sphericalPolynomial", {
+      }, Object.defineProperty(Me.c.prototype, "sphericalPolynomial", {
         get: function() {
           if (this._texture) {
             if (this._texture._sphericalPolynomial || this._texture._sphericalPolynomialComputed) return this._texture._sphericalPolynomial;
-            if (this._texture.isReady) return this._texture._sphericalPolynomialPromise || (this._texture._sphericalPolynomialPromise = AP.d.ConvertCubeMapTextureToSphericalPolynomial(this), null === this._texture._sphericalPolynomialPromise ? this._texture._sphericalPolynomialComputed = !0 : this._texture._sphericalPolynomialPromise.then((PP => {
-              this._texture._sphericalPolynomial = PP, this._texture._sphericalPolynomialComputed = !0
+            if (this._texture.isReady) return this._texture._sphericalPolynomialPromise || (this._texture._sphericalPolynomialPromise = le.e.ConvertCubeMapTextureToSphericalPolynomial(this), null === this._texture._sphericalPolynomialPromise ? this._texture._sphericalPolynomialComputed = !0 : this._texture._sphericalPolynomialPromise.then((ee => {
+              this._texture._sphericalPolynomial = ee, this._texture._sphericalPolynomialComputed = !0
             }))), null
           }
           return null
         },
-        set: function(PP) {
-          this._texture && (this._texture._sphericalPolynomial = PP)
+        set: function(ee) {
+          this._texture && (this._texture._sphericalPolynomial = ee)
         },
         enumerable: !0,
         configurable: !0
       }))
     }
   },
-  57818: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => wP
+  57578: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => re
     });
-    var AP = RP(40968),
-      fP = RP(41003),
-      sP = RP(44538),
-      SP = RP(40976),
-      GP = RP(41088);
-    class lP {
-      constructor(PP, JP, RP, AP) {
-        this.name = PP, this.worldAxisForNormal = JP, this.worldAxisForFileX = RP, this.worldAxisForFileY = AP
+    var le = je(40916),
+      Me = je(40951),
+      ae = je(44404),
+      Re = je(40920),
+      ne = je(41046);
+    class Ye {
+      constructor(ee, Qe, je, le) {
+        this.name = ee, this.worldAxisForNormal = Qe, this.worldAxisForFileX = je, this.worldAxisForFileY = le
       }
     }
-    class wP {
-      static _NearestPow2Floor(PP) {
-        return PP <= 1 ? 1 : 1 << Math.floor(Math.log2(PP))
+    class re {
+      static _NearestPow2Floor(ee) {
+        return ee <= 1 ? 1 : 1 << Math.floor(Math.log2(ee))
       }
-      static ConvertCubeMapTextureToSphericalPolynomial(PP) {
-        if (!PP.isCube) return null;
-        PP.YM()?.Ky().flushFramebuffer();
-        const JP = PP.getSize().width,
-          RP = PP._sphericalPolynomialTargetSize,
-          AP = RP > 0 ? this._NearestPow2Floor(RP) : 0,
-          fP = !PP.noMipmap && !0 === PP._texture?.generateMipMaps,
-          sP = AP > 0 && AP < JP && fP,
-          SP = sP ? Math.max(0, Math.round(Math.log2(JP / AP))) : 0,
-          GP = sP ? Math.max(1, Math.floor(JP / Math.pow(2, SP))) : JP,
-          lP = PP.readPixels(0, SP, void 0, !1),
-          wP = PP.readPixels(1, SP, void 0, !1);
-        let IP, gP;
-        PP.isRenderTarget ? (IP = PP.readPixels(3, SP, void 0, !1), gP = PP.readPixels(2, SP, void 0, !1)) : (IP = PP.readPixels(2, SP, void 0, !1), gP = PP.readPixels(3, SP, void 0, !1));
-        const jP = PP.readPixels(4, SP, void 0, !1),
-          vP = PP.readPixels(5, SP, void 0, !1),
-          yP = PP.gammaSpace,
-          zP = AP > 0 && AP < JP && !sP;
-        return new Promise((PP => {
-          Promise.all([wP, lP, IP, gP, jP, vP]).then((RP => {
-            let [fP, sP, SP, lP, wP, IP] = RP, gP = GP;
-            if (zP) {
-              const PP = 4;
-              fP = this._DownsampleFace(fP, JP, AP, PP), sP = this._DownsampleFace(sP, JP, AP, PP), SP = this._DownsampleFace(SP, JP, AP, PP), lP = this._DownsampleFace(lP, JP, AP, PP), wP = this._DownsampleFace(wP, JP, AP, PP), IP = this._DownsampleFace(IP, JP, AP, PP), gP = AP
+      static ConvertCubeMapTextureToSphericalPolynomial(ee) {
+        if (!ee.isCube) return null;
+        ee.yE()?.Dw().flushFramebuffer();
+        const Qe = ee.getSize().width,
+          je = ee._sphericalPolynomialTargetSize,
+          le = je > 0 ? this._NearestPow2Floor(je) : 0,
+          Me = !ee.noMipmap && !0 === ee._texture?.generateMipMaps,
+          ae = le > 0 && le < Qe && Me,
+          Re = ae ? Math.max(0, Math.round(Math.log2(Qe / le))) : 0,
+          ne = ae ? Math.max(1, Math.floor(Qe / Math.pow(2, Re))) : Qe,
+          Ye = ee.readPixels(0, Re, void 0, !1),
+          re = ee.readPixels(1, Re, void 0, !1);
+        let oe, Ke;
+        ee.isRenderTarget ? (oe = ee.readPixels(3, Re, void 0, !1), Ke = ee.readPixels(2, Re, void 0, !1)) : (oe = ee.readPixels(2, Re, void 0, !1), Ke = ee.readPixels(3, Re, void 0, !1));
+        const ie = ee.readPixels(4, Re, void 0, !1),
+          Ae = ee.readPixels(5, Re, void 0, !1),
+          we = ee.gammaSpace,
+          fe = le > 0 && le < Qe && !ae;
+        return new Promise((ee => {
+          Promise.all([re, Ye, oe, Ke, ie, Ae]).then((je => {
+            let [Me, ae, Re, Ye, re, oe] = je, Ke = ne;
+            if (fe) {
+              const ee = 4;
+              Me = this._DownsampleFace(Me, Qe, le, ee), ae = this._DownsampleFace(ae, Qe, le, ee), Re = this._DownsampleFace(Re, Qe, le, ee), Ye = this._DownsampleFace(Ye, Qe, le, ee), re = this._DownsampleFace(re, Qe, le, ee), oe = this._DownsampleFace(oe, Qe, le, ee), Ke = le
             }
-            const jP = {
-              size: gP,
-              right: sP,
-              left: fP,
-              up: SP,
-              down: lP,
-              front: wP,
-              back: IP,
+            const ie = {
+              size: Ke,
+              right: ae,
+              left: Me,
+              up: Re,
+              down: Ye,
+              front: re,
+              back: oe,
               format: 5,
-              type: fP instanceof Float32Array ? 1 : 0,
-              gammaSpace: yP
+              type: Me instanceof Float32Array ? 1 : 0,
+              gammaSpace: we
             };
-            PP(this.ConvertCubeMapToSphericalPolynomial(jP))
+            ee(this.ConvertCubeMapToSphericalPolynomial(ie))
           }))
         }))
       }
-      static _AreaElement(PP, JP) {
-        return Math.atan2(PP * JP, Math.sqrt(PP * PP + JP * JP + 1))
+      static _AreaElement(ee, Qe) {
+        return Math.atan2(ee * Qe, Math.sqrt(ee * ee + Qe * Qe + 1))
       }
-      static _DownsampleFace(PP, JP, RP, AP) {
-        const fP = PP instanceof Float32Array ? PP : Float32Array.from(PP),
-          sP = RP * RP * AP,
-          SP = new Float32Array(sP),
-          GP = JP / RP,
-          lP = 1 / (GP * GP);
-        for (let IP = 0; IP < RP; IP++) {
-          const PP = Math.floor(IP * GP),
-            sP = Math.floor((IP + 1) * GP);
-          for (let wP = 0; wP < RP; wP++) {
-            const gP = Math.floor(wP * GP),
-              jP = Math.floor((wP + 1) * GP),
-              vP = (IP * RP + wP) * AP;
-            for (let RP = 0; RP < AP; RP++) {
-              let GP = 0;
-              for (let SP = PP; SP < sP; SP++)
-                for (let PP = gP; PP < jP; PP++) GP += fP[(SP * JP + PP) * AP + RP];
-              SP[vP + RP] = GP * lP
+      static _DownsampleFace(ee, Qe, je, le) {
+        const Me = ee instanceof Float32Array ? ee : Float32Array.from(ee),
+          ae = je * je * le,
+          Re = new Float32Array(ae),
+          ne = Qe / je,
+          Ye = 1 / (ne * ne);
+        for (let oe = 0; oe < je; oe++) {
+          const ee = Math.floor(oe * ne),
+            ae = Math.floor((oe + 1) * ne);
+          for (let re = 0; re < je; re++) {
+            const Ke = Math.floor(re * ne),
+              ie = Math.floor((re + 1) * ne),
+              Ae = (oe * je + re) * le;
+            for (let je = 0; je < le; je++) {
+              let ne = 0;
+              for (let Re = ee; Re < ae; Re++)
+                for (let ee = Ke; ee < ie; ee++) ne += Me[(Re * Qe + ee) * le + je];
+              Re[Ae + je] = ne * Ye
             }
           }
         }
-        if (PP instanceof Float32Array) return SP;
-        const wP = new(0, PP.constructor)(sP);
-        for (let IP = 0; IP < sP; IP++) wP[IP] = SP[IP] + .5 | 0;
-        return wP
+        if (ee instanceof Float32Array) return Re;
+        const re = new(0, ee.constructor)(ae);
+        for (let oe = 0; oe < ae; oe++) re[oe] = Re[oe] + .5 | 0;
+        return re
       }
-      static ConvertCubeMapToSphericalPolynomial(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const RP = JP > 0 ? this._NearestPow2Floor(JP) : 0;
-        if (RP > 0 && PP.size > RP) {
-          const JP = 5 === PP.format ? 4 : 3,
-            AP = ["right", "left", "up", "down", "front", "back"],
-            fP = {};
-          for (const sP of AP) fP[sP] = this._DownsampleFace(PP[sP], PP.size, RP, JP);
-          PP = {
-            ...PP,
-            ...fP,
-            size: RP
+      static ConvertCubeMapToSphericalPolynomial(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const je = Qe > 0 ? this._NearestPow2Floor(Qe) : 0;
+        if (je > 0 && ee.size > je) {
+          const Qe = 5 === ee.format ? 4 : 3,
+            le = ["right", "left", "up", "down", "front", "back"],
+            Me = {};
+          for (const ae of le) Me[ae] = this._DownsampleFace(ee[ae], ee.size, je, Qe);
+          ee = {
+            ...ee,
+            ...Me,
+            size: je
           }
         }
-        const AP = new sP.b;
-        let lP = 0;
-        const wP = 2 / PP.size,
-          IP = wP,
-          gP = .5 * wP,
-          jP = gP - 1;
-        for (let sP = 0; sP < 6; sP++) {
-          const JP = this._FileFaces[sP],
-            RP = PP[JP.name];
-          let vP = jP;
-          const yP = 5 === PP.format ? 4 : 3;
-          for (let sP = 0; sP < PP.size; sP++) {
-            let zP = jP;
-            for (let IP = 0; IP < PP.size; IP++) {
-              const jP = JP.worldAxisForFileX.scale(zP).add(JP.worldAxisForFileY.scale(vP)).add(JP.worldAxisForNormal);
-              jP.normalize();
-              const pP = this._AreaElement(zP - gP, vP - gP) - this._AreaElement(zP - gP, vP + gP) - this._AreaElement(zP + gP, vP - gP) + this._AreaElement(zP + gP, vP + gP);
-              let xP = RP[sP * PP.size * yP + IP * yP + 0],
-                LP = RP[sP * PP.size * yP + IP * yP + 1],
-                HP = RP[sP * PP.size * yP + IP * yP + 2];
-              isNaN(xP) && (xP = 0), isNaN(LP) && (LP = 0), isNaN(HP) && (HP = 0), 0 === PP.type && (xP /= 255, LP /= 255, HP /= 255), PP.gammaSpace && (xP = Math.pow((0, fP.Clamp)(xP), SP.j), LP = Math.pow((0, fP.Clamp)(LP), SP.j), HP = Math.pow((0, fP.Clamp)(HP), SP.j));
-              const ZP = this.MAX_HDRI_VALUE;
+        const le = new ae.c;
+        let Ye = 0;
+        const re = 2 / ee.size,
+          oe = re,
+          Ke = .5 * re,
+          ie = Ke - 1;
+        for (let ae = 0; ae < 6; ae++) {
+          const Qe = this._FileFaces[ae],
+            je = ee[Qe.name];
+          let Ae = ie;
+          const we = 5 === ee.format ? 4 : 3;
+          for (let ae = 0; ae < ee.size; ae++) {
+            let fe = ie;
+            for (let oe = 0; oe < ee.size; oe++) {
+              const ie = Qe.worldAxisForFileX.scale(fe).add(Qe.worldAxisForFileY.scale(Ae)).add(Qe.worldAxisForNormal);
+              ie.normalize();
+              const Ne = this._AreaElement(fe - Ke, Ae - Ke) - this._AreaElement(fe - Ke, Ae + Ke) - this._AreaElement(fe + Ke, Ae - Ke) + this._AreaElement(fe + Ke, Ae + Ke);
+              let Pe = je[ae * ee.size * we + oe * we + 0],
+                me = je[ae * ee.size * we + oe * we + 1],
+                pe = je[ae * ee.size * we + oe * we + 2];
+              isNaN(Pe) && (Pe = 0), isNaN(me) && (me = 0), isNaN(pe) && (pe = 0), 0 === ee.type && (Pe /= 255, me /= 255, pe /= 255), ee.gammaSpace && (Pe = Math.pow((0, Me.Clamp)(Pe), Re.g), me = Math.pow((0, Me.Clamp)(me), Re.g), pe = Math.pow((0, Me.Clamp)(pe), Re.g));
+              const ce = this.MAX_HDRI_VALUE;
               if (this.PRESERVE_CLAMPED_COLORS) {
-                const PP = Math.max(xP, LP, HP);
-                if (PP > ZP) {
-                  const JP = ZP / PP;
-                  xP *= JP, LP *= JP, HP *= JP
+                const ee = Math.max(Pe, me, pe);
+                if (ee > ce) {
+                  const Qe = ce / ee;
+                  Pe *= Qe, me *= Qe, pe *= Qe
                 }
-              } else xP = (0, fP.Clamp)(xP, 0, ZP), LP = (0, fP.Clamp)(LP, 0, ZP), HP = (0, fP.Clamp)(HP, 0, ZP);
-              const nP = new GP.c(xP, LP, HP);
-              AP.addLight(jP, nP, pP), lP += pP, zP += wP
+              } else Pe = (0, Me.Clamp)(Pe, 0, ce), me = (0, Me.Clamp)(me, 0, ce), pe = (0, Me.Clamp)(pe, 0, ce);
+              const ve = new ne.d(Pe, me, pe);
+              le.addLight(ie, ve, Ne), Ye += Ne, fe += re
             }
-            vP += IP
+            Ae += oe
           }
         }
-        const vP = 6 * (4 * Math.PI) / 6 / lP;
-        return AP.scaleInPlace(vP), AP.convertIncidentRadianceToIrradiance(), AP.convertIrradianceToLambertianRadiance(), sP.f.FromHarmonics(AP)
+        const Ae = 6 * (4 * Math.PI) / 6 / Ye;
+        return le.scaleInPlace(Ae), le.convertIncidentRadianceToIrradiance(), le.convertIrradianceToLambertianRadiance(), ae.e.FromHarmonics(le)
       }
     }
-    wP._FileFaces = [new lP("right", new AP.s(1, 0, 0), new AP.s(0, 0, -1), new AP.s(0, -1, 0)), new lP("left", new AP.s(-1, 0, 0), new AP.s(0, 0, 1), new AP.s(0, -1, 0)), new lP("up", new AP.s(0, 1, 0), new AP.s(1, 0, 0), new AP.s(0, 0, 1)), new lP("down", new AP.s(0, -1, 0), new AP.s(1, 0, 0), new AP.s(0, 0, -1)), new lP("front", new AP.s(0, 0, 1), new AP.s(1, 0, 0), new AP.s(0, -1, 0)), new lP("back", new AP.s(0, 0, -1), new AP.s(-1, 0, 0), new AP.s(0, -1, 0))], wP.MAX_HDRI_VALUE = 4096, wP.PRESERVE_CLAMPED_COLORS = !1
+    re._FileFaces = [new Ye("right", new le.q(1, 0, 0), new le.q(0, 0, -1), new le.q(0, -1, 0)), new Ye("left", new le.q(-1, 0, 0), new le.q(0, 0, 1), new le.q(0, -1, 0)), new Ye("up", new le.q(0, 1, 0), new le.q(1, 0, 0), new le.q(0, 0, 1)), new Ye("down", new le.q(0, -1, 0), new le.q(1, 0, 0), new le.q(0, 0, -1)), new Ye("front", new le.q(0, 0, 1), new le.q(1, 0, 0), new le.q(0, -1, 0)), new Ye("back", new le.q(0, 0, -1), new le.q(-1, 0, 0), new le.q(0, -1, 0))], re.MAX_HDRI_VALUE = 4096, re.PRESERVE_CLAMPED_COLORS = !1
   },
-  57856: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => sP
+  57620: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ae
     });
-    var AP = RP(57846),
-      fP = RP(57865);
-    class sP {
-      static ExpandRGBDTexture(PP) {
-        const JP = PP._texture;
-        if (!JP || !PP.isRGBD) return;
-        const fP = JP.Ky(),
-          sP = fP.getCaps(),
-          SP = JP.isReady;
-        let GP = !1;
-        sP.textureHalfFloatRender && sP.textureHalfFloatLinearFiltering ? (GP = !0, JP.type = 2) : sP.textureFloatRender && sP.textureFloatLinearFiltering && (GP = !0, JP.type = 1), GP && (JP.isReady = !1, JP._isRGBD = !1, JP.invertY = !1);
-        const lP = async () => {
-          const sP = fP.isWebGPU,
-            SP = sP ? 1 : 0;
-          JP.isReady = !1, sP ? await RP.e(704).then((() => RP(68365))) : await RP.e(686).then((() => RP(68372)));
-          const GP = new AP.b("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, fP, !1, void 0, JP.type, void 0, null, !1, void 0, SP);
-          GP.externalTextureSamplerBinding = !0;
-          const lP = fP.createRenderTargetTexture(JP.width, {
+    var le = je(57604),
+      Me = je(57622);
+    class ae {
+      static ExpandRGBDTexture(ee) {
+        const Qe = ee._texture;
+        if (!Qe || !ee.isRGBD) return;
+        const Me = Qe.Dw(),
+          ae = Me.getCaps(),
+          Re = Qe.isReady;
+        let ne = !1;
+        ae.textureHalfFloatRender && ae.textureHalfFloatLinearFiltering ? (ne = !0, Qe.type = 2) : ae.textureFloatRender && ae.textureFloatLinearFiltering && (ne = !0, Qe.type = 1), ne && (Qe.isReady = !1, Qe._isRGBD = !1, Qe.invertY = !1);
+        const Ye = async () => {
+          const ae = Me.isWebGPU,
+            Re = ae ? 1 : 0;
+          Qe.isReady = !1, ae ? await je.e(704).then((() => je(68310))) : await je.e(686).then((() => je(68315)));
+          const ne = new le.e("rgbdDecode", "rgbdDecode", null, null, 1, null, 3, Me, !1, void 0, Qe.type, void 0, null, !1, void 0, Re);
+          ne.externalTextureSamplerBinding = !0;
+          const Ye = Me.createRenderTargetTexture(Qe.width, {
             generateDepthBuffer: !1,
             generateMipMaps: !1,
             generateStencilBuffer: !1,
-            samplingMode: JP.samplingMode,
-            type: JP.type,
+            samplingMode: Qe.samplingMode,
+            type: Qe.type,
             format: 5
           });
-          GP.onEffectCreatedObservable.addOnce((RP => {
-            RP.executeWhenCompiled((() => {
-              GP.onApply = PP => {
-                PP._bindTexture("textureSampler", JP), PP.setFloat2("scale", 1, 1)
-              }, PP.YM()?.postProcessManager.directRender([GP], lP, !0), fP.restoreDefaultFramebuffer(), fP._releaseTexture(JP), GP && GP.dispose(), lP._swapAndDie(JP), JP.isReady = !0
+          ne.onEffectCreatedObservable.addOnce((je => {
+            je.executeWhenCompiled((() => {
+              ne.onApply = ee => {
+                ee._bindTexture("textureSampler", Qe), ee.setFloat2("scale", 1, 1)
+              }, ee.yE()?.postProcessManager.directRender([ne], Ye, !0), Me.restoreDefaultFramebuffer(), Me._releaseTexture(Qe), ne && ne.dispose(), Ye._swapAndDie(Qe), Qe.isReady = !0
             }))
           }))
         };
-        GP && (SP ? lP() : PP.onLoadObservable.addOnce(lP))
+        ne && (Re ? Ye() : ee.onLoadObservable.addOnce(Ye))
       }
-      static async EncodeTextureToRGBD(PP, JP) {
-        let AP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        return JP.Ky().isWebGPU ? await RP.e(705).then((() => RP(68389))) : await RP.e(687).then((() => RP(68383))), await (0, fP.d)("rgbdEncode", PP, JP, AP, 1, 5)
+      static async EncodeTextureToRGBD(ee, Qe) {
+        let le = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        return Qe.Dw().isWebGPU ? await je.e(705).then((() => je(68328))) : await je.e(687).then((() => je(68326))), await (0, Me.d)("rgbdEncode", ee, Qe, le, 1, 5)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

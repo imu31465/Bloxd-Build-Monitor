@@ -1,197 +1,197 @@
 export const id = 755;
 export const ids = [755];
 export const modules = {
-  68865: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      rebuildScenePbrPipelines: () => GP,
-      rebuildSceneRenderables: () => lP
+  68787: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      rebuildScenePbrPipelines: () => ne,
+      rebuildSceneRenderables: () => Ye
     });
-    var AP = RP(57775),
-      fP = (PP, JP) => PP.order - JP.order,
-      sP = 8,
-      SP = PP => lP(PP);
-    async function GP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      await wP(PP, "pbr", JP)
+    var le = je(57545),
+      Me = (ee, Qe) => ee.order - Qe.order,
+      ae = 8,
+      Re = ee => Ye(ee);
+    async function ne(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      await re(ee, "pbr", Qe)
     }
-    async function lP(PP) {
-      await wP(PP, void 0, !1)
+    async function Ye(ee) {
+      await re(ee, void 0, !1)
     }
-    async function wP(PP, JP, GP) {
-      const lP = PP;
-      if (!lP._built && !GP) return;
-      const wP = lP._lightListVersion ?? 0,
-        IP = lP.surface.engine,
-        gP = PP => {
-          lP._z ? PP.forEach((PP => PP())) : (0, AP.i)(IP, (() => PP.forEach((PP => PP()))))
+    async function re(ee, Qe, ne) {
+      const Ye = ee;
+      if (!Ye._built && !ne) return;
+      const re = Ye._lightListVersion ?? 0,
+        oe = Ye.surface.engine,
+        Ke = ee => {
+          Ye._z ? ee.forEach((ee => ee())) : (0, le.i)(oe, (() => ee.forEach((ee => ee()))))
         };
-      let jP = !1,
-        vP = !1,
-        yP = !1,
-        zP = !1;
+      let ie = !1,
+        Ae = !1,
+        we = !1,
+        fe = !1;
       try {
-        for (let PP = 1;; PP++) {
-          if (void 0 !== JP) {
-            await pP();
+        for (let ee = 1;; ee++) {
+          if (void 0 !== Qe) {
+            await Ne();
             break
           }
-          if (LP(lP), await pP(), !xP(lP)) break;
-          if (PP >= sP) {
-            lP._rebuildHook = SP, zP = !0, vP = !0;
+          if (me(Ye), await Ne(), !Pe(Ye)) break;
+          if (ee >= ae) {
+            Ye._rebuildHook = Re, fe = !0, Ae = !0;
             break
           }
         }
-        yP = !0
+        we = !0
       } finally {
-        if (jP && (lP._renderables.sort(fP), lP._renderableVersion++, lP._materialEpoch++, lP._built && lP._frameGraph.build()), void 0 === JP && yP && !vP && (lP._lightListVersion ?? 0) === wP) {
-          const PP = lP._pendingTopologyRetirements?.splice(0);
-          PP?.length && gP(PP), zP || (lP._rebuildHook = void 0)
+        if (ie && (Ye._renderables.sort(Me), Ye._renderableVersion++, Ye._materialEpoch++, Ye._built && Ye._frameGraph.build()), void 0 === Qe && we && !Ae && (Ye._lightListVersion ?? 0) === re) {
+          const ee = Ye._pendingTopologyRetirements?.splice(0);
+          ee?.length && Ke(ee), fe || (Ye._rebuildHook = void 0)
         }
       }
-      async function pP() {
-        for (const [PP, AP] of lP._groups) {
-          if (void 0 !== JP && PP._materialFamily !== JP) continue;
-          if (0 === AP.length) {
-            (AP.o || AP.r) && (HP(PP, AP), jP = !0);
+      async function Ne() {
+        for (const [ee, le] of Ye._groups) {
+          if (void 0 !== Qe && ee._materialFamily !== Qe) continue;
+          if (0 === le.length) {
+            (le.o || le.r) && (pe(ee, le), ie = !0);
             continue
           }
-          const fP = lP._runtimeBuilds;
-          await (fP?.wait(AP));
-          let sP = !1;
-          const GP = async () => {
-            const JP = lP._runtimeBuilds,
-              RP = [...AP].filter((JP => lP.meshes.includes(JP) && JP.material?._buildGroup === PP));
-            if (0 === RP.length) return void HP(PP, AP);
-            const SP = !!AP.r,
-              GP = lP._disposables.length,
-              wP = new Map,
-              IP = new Map(RP.map((PP => [PP, PP.material])));
-            for (const PP of RP) {
-              const RP = lP._meshDisposables.get(PP);
-              RP && (wP.set(PP, RP), lP._meshDisposables.delete(PP), JP?.holdPendingDisposers(PP, RP))
+          const Me = Ye._runtimeBuilds;
+          await (Me?.wait(le));
+          let ae = !1;
+          const ne = async () => {
+            const Qe = Ye._runtimeBuilds,
+              je = [...le].filter((Qe => Ye.meshes.includes(Qe) && Qe.material?._buildGroup === ee));
+            if (0 === je.length) return void pe(ee, le);
+            const Re = !!le.r,
+              ne = Ye._disposables.length,
+              re = new Map,
+              oe = new Map(je.map((ee => [ee, ee.material])));
+            for (const ee of je) {
+              const je = Ye._meshDisposables.get(ee);
+              je && (re.set(ee, je), Ye._meshDisposables.delete(ee), Qe?.holdPendingDisposers(ee, je))
             }
-            let jP, vP;
-            lP._p = PP => (vP = PP, !0);
+            let ie, Ae;
+            Ye._p = ee => (Ae = ee, !0);
             try {
-              jP = await PP(lP, RP)
-            } catch (DP) {
-              vP?.[1]();
-              for (const fP of RP) {
-                const RP = wP.get(fP),
-                  sP = lP._meshDisposables.get(fP);
-                if (sP && sP !== RP)
-                  for (const PP of sP) PP();
-                const SP = lP.meshes.includes(fP) && fP.material === IP.get(fP) && fP.material?._buildGroup === PP && AP.includes(fP);
-                RP && SP ? lP._meshDisposables.set(fP, RP) : (lP._meshDisposables.delete(fP), RP && gP(RP)), RP && JP?.releasePendingDisposers(fP, RP)
+              ie = await ee(Ye, je)
+            } catch (Se) {
+              Ae?.[1]();
+              for (const Me of je) {
+                const je = re.get(Me),
+                  ae = Ye._meshDisposables.get(Me);
+                if (ae && ae !== je)
+                  for (const ee of ae) ee();
+                const Re = Ye.meshes.includes(Me) && Me.material === oe.get(Me) && Me.material?._buildGroup === ee && le.includes(Me);
+                je && Re ? Ye._meshDisposables.set(Me, je) : (Ye._meshDisposables.delete(Me), je && Ke(je)), je && Qe?.releasePendingDisposers(Me, je)
               }
-              throw DP
+              throw Se
             } finally {
-              delete lP._p
+              delete Ye._p
             }
-            if (lP._z || fP?._d()) {
-              vP?.[1]();
-              for (const JP of RP) {
-                const PP = lP._meshDisposables.get(JP),
-                  RP = wP.get(JP);
-                if (PP && PP !== RP)
-                  for (const JP of PP) JP();
-                lP._meshDisposables.delete(JP)
+            if (Ye._z || Me?._d()) {
+              Ae?.[1]();
+              for (const Qe of je) {
+                const ee = Ye._meshDisposables.get(Qe),
+                  je = re.get(Qe);
+                if (ee && ee !== je)
+                  for (const Qe of ee) Qe();
+                Ye._meshDisposables.delete(Qe)
               }
-              for (const JP of lP._disposables.splice(0)) JP();
-              const PP = [...wP.values()].flat();
-              gP(PP);
-              for (const [RP, AP] of wP) JP?.releasePendingDisposers(RP, AP);
+              for (const Qe of Ye._disposables.splice(0)) Qe();
+              const ee = [...re.values()].flat();
+              Ke(ee);
+              for (const [je, le] of re) Qe?.releasePendingDisposers(je, le);
               return
             }
-            vP?.[0](), PP._rebuildSingle = jP.rebuildSingle, AP.r = lP._runtimeBuilds?.base(PP, jP.rebuildSingle) ?? jP.rebuildSingle, "pbr" === PP._materialFamily && jP._G && (AP._w = null), SP && ZP(lP, GP);
-            const yP = new Set(RP.filter((JP => lP.meshes.includes(JP) && JP.material === IP.get(JP) && JP.material?._buildGroup === PP && AP.includes(JP))));
-            if (yP.size !== RP.length && jP.renderables.some((PP => !PP.mesh))) {
-              for (const PP of RP) {
-                const RP = lP._meshDisposables.get(PP),
-                  AP = wP.get(PP);
-                if (RP && RP !== AP)
-                  for (const PP of RP) PP();
-                AP && lP.meshes.includes(PP) ? lP._meshDisposables.set(PP, AP) : (lP._meshDisposables.delete(PP), AP && gP(AP)), AP && JP?.releasePendingDisposers(PP, AP)
+            Ae?.[0](), ee._rebuildSingle = ie.rebuildSingle, le.r = Ye._runtimeBuilds?.base(ee, ie.rebuildSingle) ?? ie.rebuildSingle, "pbr" === ee._materialFamily && ie._G && (le._w = null), Re && ce(Ye, ne);
+            const we = new Set(je.filter((Qe => Ye.meshes.includes(Qe) && Qe.material === oe.get(Qe) && Qe.material?._buildGroup === ee && le.includes(Qe))));
+            if (we.size !== je.length && ie.renderables.some((ee => !ee.mesh))) {
+              for (const ee of je) {
+                const je = Ye._meshDisposables.get(ee),
+                  le = re.get(ee);
+                if (je && je !== le)
+                  for (const ee of je) ee();
+                le && Ye.meshes.includes(ee) ? Ye._meshDisposables.set(ee, le) : (Ye._meshDisposables.delete(ee), le && Ke(le)), le && Qe?.releasePendingDisposers(ee, le)
               }
-              return void(sP = !0)
+              return void(ae = !0)
             }
-            const zP = new Set;
-            for (const PP of RP)
-              if (yP.has(PP)) zP.add(PP.material), lP._runtimeBuilds?.reset(PP);
+            const fe = new Set;
+            for (const ee of je)
+              if (we.has(ee)) fe.add(ee.material), Ye._runtimeBuilds?.reset(ee);
               else {
-                const RP = wP.get(PP),
-                  AP = lP._meshDisposables.get(PP);
-                if (AP && AP !== RP)
-                  for (const PP of AP) PP();
-                RP && lP.meshes.includes(PP) ? (lP._meshDisposables.set(PP, RP), wP.delete(PP), JP?.releasePendingDisposers(PP, RP)) : lP._meshDisposables.delete(PP)
-              } for (const PP of zP) PP._csmGen = (PP._csmGen ?? 0) + 1;
-            const pP = AP.o,
-              xP = pP?.length ? new Set(pP) : null;
-            for (let PP = lP._renderables.length - 1; PP >= 0; PP--) {
-              const JP = lP._renderables[PP];
-              (yP.has(JP.mesh) || xP?.has(JP)) && lP._renderables.splice(PP, 1)
+                const je = re.get(ee),
+                  le = Ye._meshDisposables.get(ee);
+                if (le && le !== je)
+                  for (const ee of le) ee();
+                je && Ye.meshes.includes(ee) ? (Ye._meshDisposables.set(ee, je), re.delete(ee), Qe?.releasePendingDisposers(ee, je)) : Ye._meshDisposables.delete(ee)
+              } for (const ee of fe) ee._csmGen = (ee._csmGen ?? 0) + 1;
+            const Ne = le.o,
+              Pe = Ne?.length ? new Set(Ne) : null;
+            for (let ee = Ye._renderables.length - 1; ee >= 0; ee--) {
+              const Qe = Ye._renderables[ee];
+              (we.has(Qe.mesh) || Pe?.has(Qe)) && Ye._renderables.splice(ee, 1)
             }
-            const LP = jP.renderables.filter((PP => !PP.mesh || yP.has(PP.mesh)));
-            lP._renderables.push(...LP), AP.o = LP;
-            const nP = [...wP.values()].flat();
-            gP(nP);
-            for (const [PP, AP] of wP) JP?.releasePendingDisposers(PP, AP)
+            const me = ie.renderables.filter((ee => !ee.mesh || we.has(ee.mesh)));
+            Ye._renderables.push(...me), le.o = me;
+            const ve = [...re.values()].flat();
+            Ke(ve);
+            for (const [ee, le] of re) Qe?.releasePendingDisposers(ee, le)
           }, {
-            X: wP
-          } = await Promise.resolve().then((() => RP(68360))), IP = 3;
-          for (let JP = 1;; JP++) {
-            if (sP = !1, await wP(lP, PP, GP), lP._z || fP?._d()) return void(vP = !0);
-            if (!sP) break;
-            if (JP >= IP) {
-              HP(PP, AP), lP._rebuildHook = SP, zP = !0, vP = !0;
+            X: re
+          } = await Promise.resolve().then((() => je(68298))), oe = 3;
+          for (let Qe = 1;; Qe++) {
+            if (ae = !1, await re(Ye, ee, ne), Ye._z || Me?._d()) return void(Ae = !0);
+            if (!ae) break;
+            if (Qe >= oe) {
+              pe(ee, le), Ye._rebuildHook = Re, fe = !0, Ae = !0;
               break
             }
           }
-          sP ? jP = !0 : jP = !0
+          ae ? ie = !0 : ie = !0
         }
       }
 
-      function xP(PP) {
-        for (const JP of PP.meshes) {
-          const RP = JP.material?._buildGroup;
-          if (RP && !PP._groups.get(RP)?.includes(JP)) return !0
+      function Pe(ee) {
+        for (const Qe of ee.meshes) {
+          const je = Qe.material?._buildGroup;
+          if (je && !ee._groups.get(je)?.includes(Qe)) return !0
         }
         return !1
       }
 
-      function LP(PP) {
-        const JP = new Map;
-        for (const RP of PP.meshes) {
-          const PP = RP.material?._buildGroup;
-          if (!PP) continue;
-          const AP = JP.get(PP);
-          AP ? AP.push(RP) : JP.set(PP, [RP])
+      function me(ee) {
+        const Qe = new Map;
+        for (const je of ee.meshes) {
+          const ee = je.material?._buildGroup;
+          if (!ee) continue;
+          const le = Qe.get(ee);
+          le ? le.push(je) : Qe.set(ee, [je])
         }
-        for (const [RP, AP] of PP._groups) {
-          const PP = JP.get(RP) ?? [];
-          (AP.length !== PP.length || PP.some(((PP, JP) => AP[JP] !== PP))) && (AP.length = 0, AP.push(...PP)), JP.delete(RP)
+        for (const [je, le] of ee._groups) {
+          const ee = Qe.get(je) ?? [];
+          (le.length !== ee.length || ee.some(((ee, Qe) => le[Qe] !== ee))) && (le.length = 0, le.push(...ee)), Qe.delete(je)
         }
-        for (const [RP, AP] of JP) {
-          const JP = AP;
-          PP._groups.set(RP, JP)
+        for (const [je, le] of Qe) {
+          const Qe = le;
+          ee._groups.set(je, Qe)
         }
       }
 
-      function HP(PP, JP) {
-        const RP = JP.o;
-        if (RP?.length) {
-          const PP = new Set(RP);
-          for (let JP = lP._renderables.length - 1; JP >= 0; JP--) PP.has(lP._renderables[JP]) && lP._renderables.splice(JP, 1)
+      function pe(ee, Qe) {
+        const je = Qe.o;
+        if (je?.length) {
+          const ee = new Set(je);
+          for (let Qe = Ye._renderables.length - 1; Qe >= 0; Qe--) ee.has(Ye._renderables[Qe]) && Ye._renderables.splice(Qe, 1)
         }
-        JP.o = void 0, JP.r = void 0, lP._runtimeBuilds?.dropBase(PP), lP._rebuildHook = SP, zP = !0
+        Qe.o = void 0, Qe.r = void 0, Ye._runtimeBuilds?.dropBase(ee), Ye._rebuildHook = Re, fe = !0
       }
 
-      function ZP(PP, JP) {
-        const RP = new Set(PP._disposables.slice(0, JP));
-        for (let AP = PP._disposables.length - 1; AP >= JP; AP--) RP.has(PP._disposables[AP]) && PP._disposables.splice(AP, 1)
+      function ce(ee, Qe) {
+        const je = new Set(ee._disposables.slice(0, Qe));
+        for (let le = ee._disposables.length - 1; le >= Qe; le--) je.has(ee._disposables[le]) && ee._disposables.splice(le, 1)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

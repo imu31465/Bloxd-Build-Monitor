@@ -1,113 +1,113 @@
 export const id = 308;
 export const ids = [308];
 export const modules = {
-  45343: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => SP,
-      g: () => sP
+  45250: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Re,
+      c: () => ae
     });
-    var AP = RP(2780),
-      fP = RP(779);
+    var le = je(2740),
+      Me = je(746);
 
-    function sP(PP, JP) {
-      return null !== PP.gameSource && (0, AP.l)(JP, PP.gameSource)
+    function ae(ee, Qe) {
+      return null !== ee.gameSource && (0, le.l)(Qe, ee.gameSource)
     }
 
-    function SP(PP, JP) {
-      if (null === PP.gameSource || "" === PP.gameSource || null === JP) return !0;
-      const RP = (0, fP.o)(JP) ? (0, fP.u)(JP) : null;
-      return null !== RP && sP(PP, RP)
+    function Re(ee, Qe) {
+      if (null === ee.gameSource || "" === ee.gameSource || null === Qe) return !0;
+      const je = (0, Me.j)(Qe) ? (0, Me.p)(Qe) : null;
+      return null !== je && ae(ee, je)
     }
   },
-  45314: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => GP
+  45227: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ne
     });
-    var AP = RP(759),
-      fP = RP(45323),
-      sP = RP(39828);
-    async function SP(PP) {
-      const JP = await (0, fP.j)({
-        Helmet: RP(41903),
-        Chestplate: RP(41908),
-        Gauntlets: RP(41919),
-        Leggings: RP(41910),
-        Boots: RP(41916)
-      } [AP.c[PP]]);
+    var le = je(718),
+      Me = je(45229),
+      ae = je(39800);
+    async function Re(ee) {
+      const Qe = await (0, Me.i)({
+        Helmet: je(41836),
+        Chestplate: je(41842),
+        Gauntlets: je(41850),
+        Leggings: je(41844),
+        Boots: je(41846)
+      } [le.d[ee]]);
       try {
-        return (0, sP.t)(JP)
+        return (0, ae.r)(Qe)
       } finally {
-        JP.close()
+        Qe.close()
       }
     }
-    const GP = new class {
+    const ne = new class {
       constructor() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : SP,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fP.o;
-        this.decode = PP, this.register = JP, this.decoded = new Map
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Re,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Me.l;
+        this.decode = ee, this.register = Qe, this.decoded = new Map
       }
       warm() {
-        for (let PP = 0; PP < AP.c.length; PP++) this.part(PP).catch((JP => {
-          console.warn(`The grayscale armour ${AP.c[PP]} image didn't decode ahead of use`, JP)
+        for (let ee = 0; ee < le.d.length; ee++) this.part(ee).catch((Qe => {
+          console.warn(`The grayscale armour ${le.d[ee]} image didn't decode ahead of use`, Qe)
         }))
       }
-      async load(PP, JP) {
+      async load(ee, Qe) {
         const {
-          width: RP,
-          height: sP,
-          pixels: SP
-        } = await this.part(PP), GP = new ImageData(function(PP, JP) {
-          const RP = new Uint8ClampedArray(PP.length);
-          for (let AP = 0; AP < PP.length; AP += 4) RP[AP] = Math.round(PP[AP] * JP[0] / 255), RP[AP + 1] = Math.round(PP[AP + 1] * JP[1] / 255), RP[AP + 2] = Math.round(PP[AP + 2] * JP[2] / 255), RP[AP + 3] = PP[AP + 3];
-          return RP
-        }(SP, function(PP) {
-          return [PP >>> 16 & 255, PP >>> 8 & 255, 255 & PP]
-        }(JP)), RP, sP);
-        let lP;
+          width: je,
+          height: ae,
+          pixels: Re
+        } = await this.part(ee), ne = new ImageData(function(ee, Qe) {
+          const je = new Uint8ClampedArray(ee.length);
+          for (let le = 0; le < ee.length; le += 4) je[le] = Math.round(ee[le] * Qe[0] / 255), je[le + 1] = Math.round(ee[le + 1] * Qe[1] / 255), je[le + 2] = Math.round(ee[le + 2] * Qe[2] / 255), je[le + 3] = ee[le + 3];
+          return je
+        }(Re, function(ee) {
+          return [ee >>> 16 & 255, ee >>> 8 & 255, 255 & ee]
+        }(Qe)), je, ae);
+        let Ye;
         try {
-          lP = await createImageBitmap(GP, {
+          Ye = await createImageBitmap(ne, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
           })
-        } catch (wP) {
-          throw new fP.c("decode", `grayscale armour ${AP.c[PP]}`, {
-            cause: wP
+        } catch (re) {
+          throw new Me.d("decode", `grayscale armour ${le.d[ee]}`, {
+            cause: re
           })
         }
         return {
-          id: this.register(lP),
-          width: RP,
-          height: sP
+          id: this.register(Ye),
+          width: je,
+          height: ae
         }
       }
-      part(PP) {
-        const JP = this.decoded.get(PP);
-        if (void 0 !== JP) return JP;
-        const RP = this.decode(PP).catch((JP => {
-          throw this.decoded.delete(PP), JP instanceof fP.c ? JP : new fP.c("decode", `grayscale armour ${AP.c[PP]}`, {
-            cause: JP
+      part(ee) {
+        const Qe = this.decoded.get(ee);
+        if (void 0 !== Qe) return Qe;
+        const je = this.decode(ee).catch((Qe => {
+          throw this.decoded.delete(ee), Qe instanceof Me.d ? Qe : new Me.d("decode", `grayscale armour ${le.d[ee]}`, {
+            cause: Qe
           })
         }));
-        return this.decoded.set(PP, RP), RP
+        return this.decoded.set(ee, je), je
       }
     }
   },
-  45309: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => SP,
-      g: () => pP,
-      k: () => IP,
-      o: () => gP,
-      r: () => zP
+  45225: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Re,
+      h: () => Ne,
+      k: () => oe,
+      m: () => Ke,
+      p: () => fe
     });
-    var AP = RP(39822),
-      fP = RP(45314),
-      sP = RP(45323);
-    const SP = 396,
-      GP = 1,
-      lP = 2,
-      wP = 3,
-      IP = {
+    var le = je(39786),
+      Me = je(45227),
+      ae = je(45229);
+    const Re = 396,
+      ne = 1,
+      Ye = 2,
+      re = 3,
+      oe = {
         Glb: 1,
         LifeformAtlas: 2,
         ArmourAtlas: 3,
@@ -118,39 +118,39 @@ export const modules = {
         BlockImage: 8,
         GreyscaleArmour: 9
       },
-      gP = {
+      Ke = {
         File: 0,
         Item: 1
       },
-      jP = 0,
-      vP = 1,
-      yP = 2;
+      ie = 0,
+      Ae = 1,
+      we = 2;
 
-    function zP(PP) {
-      const JP = (0, AP.n)();
-      JP.catch((() => {}));
-      let fP = null;
+    function fe(ee) {
+      const Qe = (0, le.k)();
+      Qe.catch((() => {}));
+      let Me = null;
       return {
-        glbUrl: PP,
-        lifeformAtlasUrl: async PP => (await JP).lifeformAtlasUrl(PP),
-        armourAtlasUrl: async () => (await RP.e(263).then((() => RP(37343)))).armourAtlasUrl,
-        capeUrl: async PP => (await JP).capeUrl(PP),
-        attachmentImageUrl: async PP => (await JP).attachmentImageUrl(PP),
-        blockImageUrl: async PP => (await JP).blockImageUrl(PP),
-        groupAtlasUrl: async PP => (await JP).groupAtlasUrl(PP),
-        particleTextureUrl: async PP => (await JP).particleTextureUrl(PP),
-        particleItemUrl: async PP => (fP ??= RP.e(49).then((() => RP(58681))).catch((PP => {
-          throw fP = null, PP
-        })), (await fP).particleItemUrl(PP))
+        glbUrl: ee,
+        lifeformAtlasUrl: async ee => (await Qe).lifeformAtlasUrl(ee),
+        armourAtlasUrl: async () => (await je.e(263).then((() => je(37348)))).armourAtlasUrl,
+        capeUrl: async ee => (await Qe).capeUrl(ee),
+        attachmentImageUrl: async ee => (await Qe).attachmentImageUrl(ee),
+        blockImageUrl: async ee => (await Qe).blockImageUrl(ee),
+        groupAtlasUrl: async ee => (await Qe).groupAtlasUrl(ee),
+        particleTextureUrl: async ee => (await Qe).particleTextureUrl(ee),
+        particleItemUrl: async ee => (Me ??= je.e(49).then((() => je(58424))).catch((ee => {
+          throw Me = null, ee
+        })), (await Me).particleItemUrl(ee))
       }
     }
-    class pP {
-      constructor(PP, JP) {
-        var RP, SP, GP, lP;
-        let wP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = PP, this.onFailure = JP, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.Yy = !1, this.load = null !== (RP = wP.load) && void 0 !== RP ? RP : (PP, JP, RP) => (0, sP.k)(this, PP, wP.fetchImage, JP, RP), this.release = null !== (SP = wP.release) && void 0 !== SP ? SP : PP => {
-          (0, sP.r)(this, PP)
-        }, this.fetchFile = null !== (GP = wP.fetchFile) && void 0 !== GP ? GP : PP => (0, AP.i)(PP), this.greyscaleArmour = null !== (lP = wP.greyscaleArmour) && void 0 !== lP ? lP : fP.d
+    class Ne {
+      constructor(ee, Qe) {
+        var je, Re, ne, Ye;
+        let re = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = ee, this.onFailure = Qe, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.sw = !1, this.load = null !== (je = re.load) && void 0 !== je ? je : (ee, Qe, je) => (0, ae.j)(this, ee, re.fetchImage, Qe, je), this.release = null !== (Re = re.release) && void 0 !== Re ? Re : ee => {
+          (0, ae.p)(this, ee)
+        }, this.fetchFile = null !== (ne = re.fetchFile) && void 0 !== ne ? ne : ee => (0, le.h)(ee), this.greyscaleArmour = null !== (Ye = re.greyscaleArmour) && void 0 !== Ye ? Ye : Me.c
       }
       get waiting() {
         return this.ready.length
@@ -158,747 +158,747 @@ export const modules = {
       get inFlight() {
         return this.loading.size
       }
-      glbWritten(PP, JP) {
-        this.glbWrittenImages.set(PP, TP(JP))
+      glbWritten(ee, Qe) {
+        this.glbWrittenImages.set(ee, he(Qe))
       }
-      glbTaken(PP, JP) {
-        const RP = this.glbWrittenImages.get(PP);
-        this.glbWrittenImages.delete(PP), JP && this.setGlbImages(PP, void 0 !== RP && RP.length > 0 ? RP : void 0)
+      glbTaken(ee, Qe) {
+        const je = this.glbWrittenImages.get(ee);
+        this.glbWrittenImages.delete(ee), Qe && this.setGlbImages(ee, void 0 !== je && je.length > 0 ? je : void 0)
       }
-      setGlbImages(PP, JP) {
-        var RP;
-        this.glbTakenCount.set(PP, (null !== (RP = this.glbTakenCount.get(PP)) && void 0 !== RP ? RP : 0) + 1), void 0 === JP ? this.glbImages.delete(PP) : this.glbImages.set(PP, JP);
-        const AP = [];
+      setGlbImages(ee, Qe) {
+        var je;
+        this.glbTakenCount.set(ee, (null !== (je = this.glbTakenCount.get(ee)) && void 0 !== je ? je : 0) + 1), void 0 === Qe ? this.glbImages.delete(ee) : this.glbImages.set(ee, Qe);
+        const le = [];
         for (const {
-            key: fP
+            key: Me
           }
-          of this.loading.values()) fP.kind === IP.Glb && fP.word === PP && AP.push(fP);
-        for (let fP = this.ready.length - 1; fP >= 0; fP--) {
+          of this.loading.values()) Me.kind === oe.Glb && Me.word === ee && le.push(Me);
+        for (let Me = this.ready.length - 1; Me >= 0; Me--) {
           const {
-            key: JP,
-            id: RP
-          } = this.ready[fP];
-          JP.kind === IP.Glb && JP.word === PP && (this.ready.splice(fP, 1), null !== RP && (this.answered.delete(RP), this.release(RP)), AP.push(JP))
+            key: Qe,
+            id: je
+          } = this.ready[Me];
+          Qe.kind === oe.Glb && Qe.word === ee && (this.ready.splice(Me, 1), null !== je && (this.answered.delete(je), this.release(je)), le.push(Qe))
         }
-        this.loadAgain(AP)
+        this.loadAgain(le)
       }
-      onEvent(PP) {
-        if (this.Yy) return;
-        const JP = new DataView(PP.buffer, PP.byteOffset, PP.byteLength);
-        for (let RP = 0; RP + 8 <= PP.byteLength; RP += 8) {
-          const PP = JP.getUint8(RP),
-            AP = JP.getUint32(RP + 4, !0);
-          if (PP === wP) {
-            this.answered.delete(AP), this.release(AP);
+      onEvent(ee) {
+        if (this.sw) return;
+        const Qe = new DataView(ee.buffer, ee.byteOffset, ee.byteLength);
+        for (let je = 0; je + 8 <= ee.byteLength; je += 8) {
+          const ee = Qe.getUint8(je),
+            le = Qe.getUint32(je + 4, !0);
+          if (ee === re) {
+            this.answered.delete(le), this.release(le);
             continue
           }
-          const fP = {
-            kind: JP.getUint8(RP + 1),
-            index: JP.getUint8(RP + 2),
-            word: AP
+          const Me = {
+            kind: Qe.getUint8(je + 1),
+            index: Qe.getUint8(je + 2),
+            word: le
           };
-          PP === GP ? this.want(fP) : PP === lP && this.loading.delete(xP(fP))
+          ee === ne ? this.want(Me) : ee === Ye && this.loading.delete(Pe(Me))
         }
       }
-      reload(PP, JP) {
-        const RP = RP => PP.includes(RP.kind) && (void 0 === JP || JP(RP)),
-          AP = new Map;
-        for (const fP of this.answered.values()) RP(fP) && AP.set(xP(fP), fP);
-        for (const [fP, {
-            key: sP
-          }] of this.loading) RP(sP) && AP.set(fP, sP);
-        this.loadAgain(AP.values())
+      reload(ee, Qe) {
+        const je = je => ee.includes(je.kind) && (void 0 === Qe || Qe(je)),
+          le = new Map;
+        for (const Me of this.answered.values()) je(Me) && le.set(Pe(Me), Me);
+        for (const [Me, {
+            key: ae
+          }] of this.loading) je(ae) && le.set(Me, ae);
+        this.loadAgain(le.values())
       }
-      loadAgain(PP) {
-        for (const JP of PP) this.loading.delete(xP(JP)), this.want(JP)
+      loadAgain(ee) {
+        for (const Qe of ee) this.loading.delete(Pe(Qe)), this.want(Qe)
       }
-      drain(PP) {
-        if (null !== PP)
+      drain(ee) {
+        if (null !== ee)
           for (; this.ready.length > 0;) {
-            if (!PP(SP, 0, this.ready[0].record)) return;
+            if (!ee(Re, 0, this.ready[0].record)) return;
             this.ready.shift()
           }
       }
       dispose() {
-        this.Yy = !0, this.loading.clear(), this.ready.length = 0;
-        for (const PP of this.answered.keys()) this.release(PP);
+        this.sw = !0, this.loading.clear(), this.ready.length = 0;
+        for (const ee of this.answered.keys()) this.release(ee);
         this.answered.clear()
       }
-      want(PP) {
-        const JP = xP(PP);
-        if (this.loading.has(JP)) return;
-        const RP = {
-          key: PP
+      want(ee) {
+        const Qe = Pe(ee);
+        if (this.loading.has(Qe)) return;
+        const je = {
+          key: ee
         };
-        this.loading.set(JP, RP), this.loadKey(PP).then((AP => {
-          this.Yy || this.loading.get(JP) !== RP ? this.release(AP.id) : (this.loading.delete(JP), this.answered.set(AP.id, PP), this.ready.push({
-            record: HP(PP, jP, AP),
-            key: PP,
-            id: AP.id
+        this.loading.set(Qe, je), this.loadKey(ee).then((le => {
+          this.sw || this.loading.get(Qe) !== je ? this.release(le.id) : (this.loading.delete(Qe), this.answered.set(le.id, ee), this.ready.push({
+            record: pe(ee, ie, le),
+            key: ee,
+            id: le.id
           }))
-        }), (AP => {
-          if (this.Yy || this.loading.get(JP) !== RP) return;
-          this.loading.delete(JP), this.onFailure({
-            key: PP,
-            error: AP
+        }), (le => {
+          if (this.sw || this.loading.get(Qe) !== je) return;
+          this.loading.delete(Qe), this.onFailure({
+            key: ee,
+            error: le
           });
-          const fP = AP instanceof sP.c && "decode" === AP.stage ? vP : yP;
+          const Me = le instanceof ae.d && "decode" === le.stage ? Ae : we;
           this.ready.push({
-            record: HP(PP, fP, null),
-            key: PP,
+            record: pe(ee, Me, null),
+            key: ee,
             id: null
           })
         }))
       }
-      async loadKey(PP) {
-        switch (PP.kind) {
-          case IP.Glb:
-            return this.load(await this.glbImage(PP), "none");
-          case IP.LifeformAtlas:
-            return this.load(LP(await this.sources.lifeformAtlasUrl(PP.word), PP), "none", !0);
-          case IP.ArmourAtlas:
-            return this.load(LP(await this.sources.armourAtlasUrl(), PP), "none");
-          case IP.Cape:
-            return this.load(LP(await this.sources.capeUrl(PP.word), PP), "none");
-          case IP.AttachmentImage:
-            return this.load(LP(await this.sources.attachmentImageUrl(PP.word), PP), "none");
-          case IP.GroupAtlas:
-            return this.load(LP(await this.sources.groupAtlasUrl(PP.word), PP), "none");
-          case IP.BlockImage:
-            return this.load(LP(await this.sources.blockImageUrl(PP.word), PP), "none");
-          case IP.Particle: {
-            const JP = await (PP.index === gP.Item ? this.sources.particleItemUrl(PP.word) : this.sources.particleTextureUrl(PP.word));
-            return this.load(LP(JP, PP), "flipY")
+      async loadKey(ee) {
+        switch (ee.kind) {
+          case oe.Glb:
+            return this.load(await this.glbImage(ee), "none");
+          case oe.LifeformAtlas:
+            return this.load(me(await this.sources.lifeformAtlasUrl(ee.word), ee), "none", !0);
+          case oe.ArmourAtlas:
+            return this.load(me(await this.sources.armourAtlasUrl(), ee), "none");
+          case oe.Cape:
+            return this.load(me(await this.sources.capeUrl(ee.word), ee), "none");
+          case oe.AttachmentImage:
+            return this.load(me(await this.sources.attachmentImageUrl(ee.word), ee), "none");
+          case oe.GroupAtlas:
+            return this.load(me(await this.sources.groupAtlasUrl(ee.word), ee), "none");
+          case oe.BlockImage:
+            return this.load(me(await this.sources.blockImageUrl(ee.word), ee), "none");
+          case oe.Particle: {
+            const Qe = await (ee.index === Ke.Item ? this.sources.particleItemUrl(ee.word) : this.sources.particleTextureUrl(ee.word));
+            return this.load(me(Qe, ee), "flipY")
           }
-          case IP.GreyscaleArmour:
-            return this.greyscaleArmour.load(PP.index, PP.word);
+          case oe.GreyscaleArmour:
+            return this.greyscaleArmour.load(ee.index, ee.word);
           default:
-            throw new sP.c("fetch", `image kind ${PP.kind}`, {
+            throw new ae.d("fetch", `image kind ${ee.kind}`, {
               cause: null
             })
         }
       }
-      async glbImage(PP) {
-        var JP;
-        let RP = this.glbImages.get(PP.word);
-        if (void 0 === RP) {
-          const JP = this.glbTakenCount.get(PP.word),
-            AP = LP(await this.sources.glbUrl(PP.word), PP);
+      async glbImage(ee) {
+        var Qe;
+        let je = this.glbImages.get(ee.word);
+        if (void 0 === je) {
+          const Qe = this.glbTakenCount.get(ee.word),
+            le = me(await this.sources.glbUrl(ee.word), ee);
           try {
-            RP = TP(await this.fetchFile(AP))
-          } catch (fP) {
-            throw new sP.c("fetch", AP, {
-              cause: fP
+            je = he(await this.fetchFile(le))
+          } catch (Me) {
+            throw new ae.d("fetch", le, {
+              cause: Me
             })
           }
-          this.glbTakenCount.get(PP.word) === JP && this.glbImages.set(PP.word, RP)
+          this.glbTakenCount.get(ee.word) === Qe && this.glbImages.set(ee.word, je)
         }
-        const AP = null === (JP = RP) || void 0 === JP ? void 0 : JP[PP.index];
-        if (!AP) throw new sP.c("decode", `image ${PP.index} of file ${2147483647&PP.word}`, {
+        const le = null === (Qe = je) || void 0 === Qe ? void 0 : Qe[ee.index];
+        if (!le) throw new ae.d("decode", `image ${ee.index} of file ${2147483647&ee.word}`, {
           cause: null
         });
-        return AP
+        return le
       }
     }
 
-    function xP(PP) {
+    function Pe(ee) {
       let {
-        kind: JP,
-        index: RP,
-        word: AP
-      } = PP;
-      return `${JP}:${RP}:${AP}`
+        kind: Qe,
+        index: je,
+        word: le
+      } = ee;
+      return `${Qe}:${je}:${le}`
     }
 
-    function LP(PP, JP) {
-      if (null === PP) throw new sP.c("fetch", `no URL for image ${xP(JP)}`, {
+    function me(ee, Qe) {
+      if (null === ee) throw new ae.d("fetch", `no URL for image ${Pe(Qe)}`, {
         cause: null
       });
-      return PP
+      return ee
     }
 
-    function HP(PP, JP, RP) {
-      var AP, fP, sP;
-      const SP = new Uint8Array(16),
-        GP = new DataView(SP.buffer);
-      return GP.setUint8(0, PP.kind), GP.setUint8(1, PP.index), GP.setUint8(2, JP), GP.setUint32(4, PP.word, !0), GP.setUint32(8, null !== (AP = null === RP || void 0 === RP ? void 0 : RP.id) && void 0 !== AP ? AP : 0, !0), GP.setUint16(12, Math.min(null !== (fP = null === RP || void 0 === RP ? void 0 : RP.width) && void 0 !== fP ? fP : 0, 65535), !0), GP.setUint16(14, Math.min(null !== (sP = null === RP || void 0 === RP ? void 0 : RP.height) && void 0 !== sP ? sP : 0, 65535), !0), SP
+    function pe(ee, Qe, je) {
+      var le, Me, ae;
+      const Re = new Uint8Array(16),
+        ne = new DataView(Re.buffer);
+      return ne.setUint8(0, ee.kind), ne.setUint8(1, ee.index), ne.setUint8(2, Qe), ne.setUint32(4, ee.word, !0), ne.setUint32(8, null !== (le = null === je || void 0 === je ? void 0 : je.id) && void 0 !== le ? le : 0, !0), ne.setUint16(12, Math.min(null !== (Me = null === je || void 0 === je ? void 0 : je.width) && void 0 !== Me ? Me : 0, 65535), !0), ne.setUint16(14, Math.min(null !== (ae = null === je || void 0 === je ? void 0 : je.height) && void 0 !== ae ? ae : 0, 65535), !0), Re
     }
-    const ZP = 1179937895,
-      nP = 1313821514,
-      DP = 5130562;
+    const ce = 1179937895,
+      ve = 1313821514,
+      Se = 5130562;
 
-    function TP(PP) {
-      var JP;
-      const RP = new DataView(PP.buffer, PP.byteOffset, PP.byteLength);
-      if (PP.byteLength < 20 || RP.getUint32(0, !0) !== ZP || RP.getUint32(16, !0) !== nP) return [];
-      let AP, fP = 20 + RP.getUint32(12, !0);
+    function he(ee) {
+      var Qe;
+      const je = new DataView(ee.buffer, ee.byteOffset, ee.byteLength);
+      if (ee.byteLength < 20 || je.getUint32(0, !0) !== ce || je.getUint32(16, !0) !== ve) return [];
+      let le, Me = 20 + je.getUint32(12, !0);
       try {
-        AP = JSON.parse((new TextDecoder).decode(PP.subarray(20, fP)))
+        le = JSON.parse((new TextDecoder).decode(ee.subarray(20, Me)))
       } catch {
         return []
       }
-      for (; fP + 8 <= PP.byteLength && RP.getUint32(fP + 4, !0) !== DP;) fP += 8 + RP.getUint32(fP, !0);
-      const sP = null !== (JP = AP.images) && void 0 !== JP ? JP : [];
-      if (0 === sP.length || fP + 8 > PP.byteLength) return sP.map((() => null));
-      const SP = PP.subarray(fP + 8, Math.min(PP.byteLength, fP + 8 + RP.getUint32(fP, !0)));
-      return sP.map((PP => {
-        var JP, RP, fP;
-        const sP = void 0 === PP.bufferView || null === (JP = AP.bufferViews) || void 0 === JP ? void 0 : JP[PP.bufferView];
-        if (!sP || 0 !== (null !== (RP = sP.buffer) && void 0 !== RP ? RP : 0) || void 0 === sP.byteLength) return null;
-        const GP = null !== (fP = sP.byteOffset) && void 0 !== fP ? fP : 0,
-          lP = GP + sP.byteLength;
-        return lP <= SP.byteLength ? SP.slice(GP, lP) : null
+      for (; Me + 8 <= ee.byteLength && je.getUint32(Me + 4, !0) !== Se;) Me += 8 + je.getUint32(Me, !0);
+      const ae = null !== (Qe = le.images) && void 0 !== Qe ? Qe : [];
+      if (0 === ae.length || Me + 8 > ee.byteLength) return ae.map((() => null));
+      const Re = ee.subarray(Me + 8, Math.min(ee.byteLength, Me + 8 + je.getUint32(Me, !0)));
+      return ae.map((ee => {
+        var Qe, je, Me;
+        const ae = void 0 === ee.bufferView || null === (Qe = le.bufferViews) || void 0 === Qe ? void 0 : Qe[ee.bufferView];
+        if (!ae || 0 !== (null !== (je = ae.buffer) && void 0 !== je ? je : 0) || void 0 === ae.byteLength) return null;
+        const ne = null !== (Me = ae.byteOffset) && void 0 !== Me ? Me : 0,
+          Ye = ne + ae.byteLength;
+        return Ye <= Re.byteLength ? Re.slice(ne, Ye) : null
       }))
     }
   },
-  45226: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => sP
+  45147: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ae
     });
-    var AP = RP(39427),
-      fP = RP(4495);
+    var le = je(39341),
+      Me = je(4469);
 
-    function sP() {
-      (0, fP.d)() && (0, AP.l)()
+    function ae() {
+      (0, Me.e)() && (0, le.m)()
     }
   },
-  45331: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => IP,
-      d: () => sP,
-      h: () => gP,
-      k: () => SP
+  45235: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => oe,
+      h: () => ae,
+      i: () => Ke,
+      j: () => Re
     });
-    var AP = RP(45309),
-      fP = RP(39822);
-    const sP = new class {
+    var le = je(45225),
+      Me = je(39786);
+    const ae = new class {
       constructor() {
         this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
       }
       get current() {
         return void 0 === this.session ? this.page : this.session
       }
-      setPageFiles(PP) {
+      setPageFiles(ee) {
         this.change((() => {
-          this.page = PP
+          this.page = ee
         }))
       }
-      setSessionFiles(PP) {
-        const JP = void 0 !== this.session && void 0 === PP;
+      setSessionFiles(ee) {
+        const Qe = void 0 !== this.session && void 0 === ee;
         if (this.change((() => {
-            this.session = PP
-          })), JP)
-          for (const RP of [...this.pageListeners]) RP()
+            this.session = ee
+          })), Qe)
+          for (const je of [...this.pageListeners]) je()
       }
       showsPage() {
         return void 0 === this.session
       }
-      onPageShown(PP) {
-        return this.pageListeners.add(PP), () => {
-          this.pageListeners.delete(PP)
+      onPageShown(ee) {
+        return this.pageListeners.add(ee), () => {
+          this.pageListeners.delete(ee)
         }
       }
-      setFollower(PP) {
-        this.follower = PP, this.startFollower()
+      setFollower(ee) {
+        this.follower = ee, this.startFollower()
       }
       wanted() {
         this.isWanted = !0;
-        for (const PP of [...this.wantedListeners]) PP();
+        for (const ee of [...this.wantedListeners]) ee();
         this.startFollower()
       }
-      onWanted(PP) {
-        return this.wantedListeners.add(PP), () => {
-          this.wantedListeners.delete(PP)
+      onWanted(ee) {
+        return this.wantedListeners.add(ee), () => {
+          this.wantedListeners.delete(ee)
         }
       }
-      onChange(PP) {
-        return this.listeners.add(PP), () => {
-          this.listeners.delete(PP)
+      onChange(ee) {
+        return this.listeners.add(ee), () => {
+          this.listeners.delete(ee)
         }
       }
       startFollower() {
-        const PP = this.follower;
-        this.isWanted && null !== PP && (this.follower = null, PP((() => {
-          this.follower = PP
+        const ee = this.follower;
+        this.isWanted && null !== ee && (this.follower = null, ee((() => {
+          this.follower = ee
         })))
       }
-      change(PP) {
-        const JP = this.current;
-        if (PP(), this.current !== JP)
-          for (const RP of this.listeners) RP()
+      change(ee) {
+        const Qe = this.current;
+        if (ee(), this.current !== Qe)
+          for (const je of this.listeners) je()
       }
     };
 
-    function SP(PP, JP) {
+    function Re(ee, Qe) {
       return {
-        ...PP,
+        ...ee,
         armourAtlasUrl: () => {
-          var RP, AP;
-          return null !== (RP = null === (AP = JP()) || void 0 === AP ? void 0 : AP.armourAtlasUrl()) && void 0 !== RP ? RP : PP.armourAtlasUrl()
+          var je, le;
+          return null !== (je = null === (le = Qe()) || void 0 === le ? void 0 : le.armourAtlasUrl()) && void 0 !== je ? je : ee.armourAtlasUrl()
         },
-        lifeformAtlasUrl: RP => lP(JP(), (PP => PP.LIFEFORM_ATLAS_PATHS[RP]), (() => PP.lifeformAtlasUrl(RP))),
-        groupAtlasUrl: RP => lP(JP(), (PP => PP.GROUP_ATLAS_PATHS[RP]), (() => PP.groupAtlasUrl(RP))),
-        particleItemUrl: AP => wP(JP(), (async () => {
-          const PP = await RP.e(49).then((() => RP(58681))).catch((() => null));
-          return (null === PP || void 0 === PP ? void 0 : PP.particleItemSprite(AP)) || null
-        }), (() => PP.particleItemUrl(AP))),
-        blockImageUrl: RP => wP(JP(), (async () => {
-          var PP, JP;
-          return null !== (PP = null === (JP = await GP()) || void 0 === JP ? void 0 : JP.blockImageName(RP)) && void 0 !== PP ? PP : null
-        }), (() => PP.blockImageUrl(RP)))
+        lifeformAtlasUrl: je => Ye(Qe(), (ee => ee.LIFEFORM_ATLAS_PATHS[je]), (() => ee.lifeformAtlasUrl(je))),
+        groupAtlasUrl: je => Ye(Qe(), (ee => ee.GROUP_ATLAS_PATHS[je]), (() => ee.groupAtlasUrl(je))),
+        particleItemUrl: le => re(Qe(), (async () => {
+          const ee = await je.e(49).then((() => je(58424))).catch((() => null));
+          return (null === ee || void 0 === ee ? void 0 : ee.particleItemSprite(le)) || null
+        }), (() => ee.particleItemUrl(le))),
+        blockImageUrl: je => re(Qe(), (async () => {
+          var ee, Qe;
+          return null !== (ee = null === (Qe = await ne()) || void 0 === Qe ? void 0 : Qe.blockImageName(je)) && void 0 !== ee ? ee : null
+        }), (() => ee.blockImageUrl(je)))
       }
     }
 
-    function GP() {
-      return (0, fP.n)().catch((() => null))
+    function ne() {
+      return (0, Me.k)().catch((() => null))
     }
 
-    function lP(PP, JP, RP) {
-      return wP(PP, (async () => {
-        var PP;
-        const RP = await GP(),
-          AP = null === RP ? null : JP(RP),
-          fP = null !== (PP = null === AP || void 0 === AP ? void 0 : AP.slice(AP.lastIndexOf("/") + 1)) && void 0 !== PP ? PP : null;
-        return "Player_Atlas" === fP ? null : fP
-      }), RP)
+    function Ye(ee, Qe, je) {
+      return re(ee, (async () => {
+        var ee;
+        const je = await ne(),
+          le = null === je ? null : Qe(je),
+          Me = null !== (ee = null === le || void 0 === le ? void 0 : le.slice(le.lastIndexOf("/") + 1)) && void 0 !== ee ? ee : null;
+        return "Player_Atlas" === Me ? null : Me
+      }), je)
     }
-    async function wP(PP, JP, RP) {
-      if (null !== PP) {
-        const RP = await JP(),
-          AP = null === RP ? null : PP.textureUrl(RP);
-        if (null !== AP) return AP
+    async function re(ee, Qe, je) {
+      if (null !== ee) {
+        const je = await Qe(),
+          le = null === je ? null : ee.textureUrl(je);
+        if (null !== le) return le
       }
-      return RP()
+      return je()
     }
-    const IP = 0;
+    const oe = 0;
 
-    function gP(PP) {
-      const JP = [AP.k.ArmourAtlas, AP.k.LifeformAtlas, AP.k.GroupAtlas, AP.k.BlockImage, AP.k.Particle];
-      PP.reload(JP, (PP => {
-        switch (PP.kind) {
-          case AP.k.Particle:
-            return PP.index === AP.o.Item;
-          case AP.k.LifeformAtlas:
-            return PP.word !== IP;
+    function Ke(ee) {
+      const Qe = [le.k.ArmourAtlas, le.k.LifeformAtlas, le.k.GroupAtlas, le.k.BlockImage, le.k.Particle];
+      ee.reload(Qe, (ee => {
+        switch (ee.kind) {
+          case le.k.Particle:
+            return ee.index === le.m.Item;
+          case le.k.LifeformAtlas:
+            return ee.word !== oe;
           default:
             return !0
         }
       }))
     }
   },
-  45242: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => AP,
-      d: () => GP,
-      h: () => fP,
-      i: () => sP
+  45168: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => le,
+      h: () => ne,
+      k: () => Me,
+      n: () => ae
     });
-    const AP = 1e3;
+    const le = 1e3;
 
-    function fP() {
-      lP((() => {
+    function Me() {
+      Ye((() => {
         window.location.reload()
       }))
     }
 
-    function sP() {
+    function ae() {
       return new Promise((() => {}))
     }
 
-    function SP(PP) {
-      lP((() => {
-        window.location.replace(PP(window.location.href))
+    function Re(ee) {
+      Ye((() => {
+        window.location.replace(ee(window.location.href))
       }))
     }
 
-    function GP(PP) {
-      Promise.resolve().then((() => RP(127))).then((JP => {
+    function ne(ee) {
+      Promise.resolve().then((() => je(127))).then((Qe => {
         let {
-          currentUrl: RP
-        } = JP;
-        SP((() => RP.mergeSearchParamsInto(PP)))
+          currentUrl: je
+        } = Qe;
+        Re((() => je.mergeSearchParamsInto(ee)))
       }), (() => {
-        SP((() => PP))
+        Re((() => ee))
       }))
     }
 
-    function lP(PP) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => RP(2160))).then((JP => {
+    function Ye(ee) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => je(2119))).then((Qe => {
         let {
-          prepareForUnloadWithoutConfirmation: RP
-        } = JP;
+          prepareForUnloadWithoutConfirmation: je
+        } = Qe;
         try {
-          RP()
-        } catch (AP) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", AP), window.onbeforeunload = null
+          je()
+        } catch (le) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", le), window.onbeforeunload = null
         }
-        PP()
+        ee()
       }), (() => {
-        window.onbeforeunload = null, PP()
-      })) : PP()
+        window.onbeforeunload = null, ee()
+      })) : ee()
     }
   },
-  45222: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => wP,
-      f: () => IP
+  45141: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => re,
+      g: () => oe
     });
-    var AP = RP(39445),
-      fP = RP(45207),
-      sP = RP(5993),
-      SP = RP(1020),
-      GP = RP(39691),
-      lP = RP(45226);
-    async function wP(PP, JP) {
-      return await Promise.all([(0, sP.j)(void 0, !0), (0, SP.m)()]), (0, lP.e)(), (0, AP.l)(PP, fP.g, {
-        ...JP,
-        memoryMaximumBytes: (0, GP.l)()
+    var le = je(39373),
+      Me = je(45124),
+      ae = je(5958),
+      Re = je(976),
+      ne = je(39628),
+      Ye = je(45147);
+    async function re(ee, Qe) {
+      return await Promise.all([(0, ae.i)(void 0, !0), (0, Re.o)()]), (0, Ye.c)(), (0, le.j)(ee, Me.f, {
+        ...Qe,
+        memoryMaximumBytes: (0, ne.f)()
       })
     }
-    async function IP() {
-      return await (0, sP.j)(void 0, !0), (0, AP.m)((0, GP.l)())
+    async function oe() {
+      return await (0, ae.i)(void 0, !0), (0, le.l)((0, ne.f)())
     }
   },
-  45251: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => DP,
-      g: () => jP,
-      h: () => HP,
-      l: () => nP,
-      o: () => ZP,
-      s: () => TP
+  45178: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Se,
+      g: () => ie,
+      j: () => pe,
+      m: () => ve,
+      q: () => ce,
+      t: () => he
     });
-    var AP = RP(878),
-      fP = RP(16),
-      sP = RP(23),
-      SP = RP(5123),
-      GP = RP(1554),
-      lP = RP(37009),
-      wP = RP(977),
-      IP = RP(115),
-      gP = RP(876);
+    var le = je(846),
+      Me = je(20),
+      ae = je(28),
+      Re = je(5110),
+      ne = je(1532),
+      Ye = je(37012),
+      re = je(938),
+      oe = je(117),
+      Ke = je(839);
 
-    function jP() {
-      var PP;
-      const JP = (0, SP.M)(),
-        RP = function(PP, JP) {
+    function ie() {
+      var ee;
+      const Qe = (0, Re.J)(),
+        je = function(ee, Qe) {
           return {
-            sampleCount: PP.antiAliasing ? 4 : 1,
-            n: (0, SP.A)(PP.pixelScale, JP),
-            pixelated: (0, SP.x)(PP.pixelSmoothing)
+            sampleCount: ee.antiAliasing ? 4 : 1,
+            n: (0, Re.C)(ee.pixelScale, Qe),
+            pixelated: (0, Re.y)(ee.pixelSmoothing)
           }
-        }(fP.e.get("clientEscMenuOptions"), JP);
-      return RP.sampleCount > 1 && (0, lP.b)() && (RP.sampleCount = 1), RP.n = null !== (PP = (0, lP.p)()) && void 0 !== PP ? PP : RP.n, AP.m.includes((0, IP.getSoftwareRenderer)()) && (RP.sampleCount = 1, RP.n = Math.max(RP.n, (0, SP.A)(gP.q.pixelScale, JP))), RP
+        }(Me.d.get("clientEscMenuOptions"), Qe);
+      return je.sampleCount > 1 && (0, Ye.e)() && (je.sampleCount = 1), je.n = null !== (ee = (0, Ye.o)()) && void 0 !== ee ? ee : je.n, le.e.includes((0, oe.getSoftwareRenderer)()) && (je.sampleCount = 1, je.n = Math.max(je.n, (0, Re.C)(Ke.r.pixelScale, Qe))), je
     }
-    let vP = null,
-      yP = null;
-    const zP = new Set;
-    let pP = null;
+    let Ae = null,
+      we = null;
+    const fe = new Set;
+    let Ne = null;
 
-    function xP() {
-      for (const PP of zP) PP()
+    function Pe() {
+      for (const ee of fe) ee()
     }
 
-    function LP() {
-      if (null === vP) {
-        const PP = document.createElement("div");
-        PP.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", PP.setAttribute("aria-hidden", "true"), document.body.append(PP), yP = PP, vP = new SP.c(PP, xP)
+    function me() {
+      if (null === Ae) {
+        const ee = document.createElement("div");
+        ee.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", ee.setAttribute("aria-hidden", "true"), document.body.append(ee), we = ee, Ae = new Re.c(ee, Pe)
       }
-      return vP
+      return Ae
     }
 
-    function HP(PP) {
-      const JP = (0, SP.n)(),
-        [RP, AP] = LP().size(JP);
-      return (0, SP.g)(RP, AP, JP, PP.n)
+    function pe(ee) {
+      const Qe = (0, Re.m)(),
+        [je, le] = me().size(Qe);
+      return (0, Re.i)(je, le, Qe, ee.n)
     }
 
-    function ZP(PP) {
-      var JP, RP, AP, fP;
-      const sP = (0, SP.n)(),
-        [lP, wP] = LP().size(sP);
-      if (lP <= 0 || wP <= 0) return null;
-      const IP = (0, SP.g)(lP, wP, sP, jP().n);
-      return (0, SP.f)(PP, IP), PP.style.left = `${null!==(JP=null===(RP=pP)||void 0===RP?void 0:RP.rect.left)&&void 0!==JP?JP:0}px`, PP.style.top = `${null!==(AP=null===(fP=pP)||void 0===fP?void 0:fP.rect.top)&&void 0!==AP?AP:0}px`, (0, GP.bb)(PP.style, pP), IP
+    function ce(ee) {
+      var Qe, je, le, Me;
+      const ae = (0, Re.m)(),
+        [Ye, re] = me().size(ae);
+      if (Ye <= 0 || re <= 0) return null;
+      const oe = (0, Re.i)(Ye, re, ae, ie().n);
+      return (0, Re.g)(ee, oe), ee.style.left = `${null!==(Qe=null===(je=Ne)||void 0===je?void 0:je.rect.left)&&void 0!==Qe?Qe:0}px`, ee.style.top = `${null!==(le=null===(Me=Ne)||void 0===Me?void 0:Me.rect.top)&&void 0!==le?le:0}px`, (0, ne.mb)(ee.style, Ne), oe
     }
 
-    function nP(PP) {
-      pP = PP, LP(), (0, GP.W)(yP.style, PP, ""), xP()
+    function ve(ee) {
+      Ne = ee, me(), (0, ne.cb)(we.style, ee, ""), Pe()
     }
 
-    function DP(PP, JP) {
-      PP.style.imageRendering = (0, SP.N)(JP.pixelated)
+    function Se(ee, Qe) {
+      ee.style.imageRendering = (0, Re.M)(Qe.pixelated)
     }
 
-    function TP(PP, JP) {
-      const RP = (0, sP.o)("appManagerUpdated|clientEscMenuOptions", (() => {
-          DP(PP, jP()), JP()
+    function he(ee, Qe) {
+      const je = (0, ae.k)("appManagerUpdated|clientEscMenuOptions", (() => {
+          Se(ee, ie()), Qe()
         })),
-        AP = (0, lP.z)(JP),
-        fP = (0, wP.l)(JP);
-      return LP(), zP.add(JP), () => {
-        RP(), AP(), fP(), zP.delete(JP)
+        le = (0, Ye.B)(Qe),
+        Me = (0, re.n)(Qe);
+      return me(), fe.add(Qe), () => {
+        je(), le(), Me(), fe.delete(Qe)
       }
     }
   },
-  45335: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => sP
+  45243: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ae
     });
-    var AP = RP(45343),
-      fP = RP(45331);
-    const sP = new class {
-      constructor(PP) {
-        this.pack = PP, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, PP.onWanted((() => {
+    var le = je(45250),
+      Me = je(45235);
+    const ae = new class {
+      constructor(ee) {
+        this.pack = ee, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, ee.onWanted((() => {
           this.release()
         }))
       }
-      setGame(PP) {
-        if (void 0 === PP && null !== this.hold) return void(this.endedWhileHeld = !0);
+      setGame(ee) {
+        if (void 0 === ee && null !== this.hold) return void(this.endedWhileHeld = !0);
         this.hold = null, this.endedWhileHeld = !1;
-        const JP = this.inGame();
-        if (this.game = PP, this.update(), this.inGame() !== JP)
-          for (const RP of this.gameListeners) RP()
+        const Qe = this.inGame();
+        if (this.game = ee, this.update(), this.inGame() !== Qe)
+          for (const je of this.gameListeners) je()
       }
       inGame() {
         return void 0 !== this.game
       }
-      onGameChange(PP) {
-        return this.gameListeners.add(PP), () => {
-          this.gameListeners.delete(PP)
+      onGameChange(ee) {
+        return this.gameListeners.add(ee), () => {
+          this.gameListeners.delete(ee)
         }
       }
-      unwantedLeave(PP) {
-        PP && void 0 !== this.game ? this.hold = {
+      unwantedLeave(ee) {
+        ee && void 0 !== this.game ? this.hold = {
           game: this.game
         } : this.release()
       }
       rejoinHold() {
         return this.hold
       }
-      releaseHold(PP) {
-        null !== PP && PP === this.hold && this.release()
+      releaseHold(ee) {
+        null !== ee && ee === this.hold && this.release()
       }
       release() {
         if (null === this.hold) return;
-        const PP = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, PP && this.setGame(void 0)
+        const ee = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, ee && this.setGame(void 0)
       }
-      setSettled(PP) {
-        this.settle = PP, this.update()
+      setSettled(ee) {
+        this.settle = ee, this.update()
       }
       update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, AP.c)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, le.b)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
       }
-    }(fP.d)
+    }(Me.h)
   },
-  45323: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => GP,
-      g: () => LP,
-      j: () => lP,
-      k: () => TP,
-      o: () => DP,
-      r: () => aP,
-      s: () => YP
+  45229: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ne,
+      h: () => me,
+      i: () => Ye,
+      j: () => he,
+      l: () => Se,
+      p: () => Fe,
+      r: () => ge
     });
-    var AP = RP(3042);
-    const fP = 8388608,
-      sP = 1e3,
-      SP = 3e4;
-    class GP extends Error {
-      constructor(PP, JP, RP) {
-        super(`${"fetch"===PP?"fetching":"decoding"} ${JP} failed`, RP), this.stage = PP, this.source = JP, this.name = "ShellImageError"
+    var le = je(3003);
+    const Me = 8388608,
+      ae = 1e3,
+      Re = 3e4;
+    class ne extends Error {
+      constructor(ee, Qe, je) {
+        super(`${"fetch"===ee?"fetching":"decoding"} ${Qe} failed`, je), this.stage = ee, this.source = Qe, this.name = "ShellImageError"
       }
     }
-    async function lP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AP.G,
-        RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return IP(await wP(PP, JP), "string" === typeof PP ? PP : null, RP)
+    async function Ye(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : le.H,
+        je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return oe(await re(ee, Qe), "string" === typeof ee ? ee : null, je)
     }
-    async function wP(PP, JP) {
-      if ("string" !== typeof PP) return PP;
+    async function re(ee, Qe) {
+      if ("string" !== typeof ee) return ee;
       try {
-        return await JP(PP)
-      } catch (RP) {
-        throw new GP("fetch", PP, {
-          cause: RP
+        return await Qe(ee)
+      } catch (je) {
+        throw new ne("fetch", ee, {
+          cause: je
         })
       }
     }
-    async function IP(PP, JP, RP) {
+    async function oe(ee, Qe, je) {
       try {
-        const JP = new Blob([PP.slice()], {
+        const Qe = new Blob([ee.slice()], {
           type: "image/png"
         });
-        return await createImageBitmap(JP, {
+        return await createImageBitmap(Qe, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: RP
+          imageOrientation: je
         })
-      } catch (AP) {
-        throw new GP("decode", null !== JP && void 0 !== JP ? JP : `${PP.byteLength} bytes`, {
-          cause: AP
+      } catch (le) {
+        throw new ne("decode", null !== Qe && void 0 !== Qe ? Qe : `${ee.byteLength} bytes`, {
+          cause: le
         })
       }
     }
-    let gP = null;
-    const jP = new Map;
-    let vP = 1;
-    const yP = new Map,
-      zP = new Map,
-      pP = new Map;
-    let xP = null;
+    let Ke = null;
+    const ie = new Map;
+    let Ae = 1;
+    const we = new Map,
+      fe = new Map,
+      Ne = new Map;
+    let Pe = null;
 
-    function LP(PP) {
-      var JP;
-      if (gP = PP, null !== PP) {
-        null === (JP = PP.lGP) || void 0 === JP || JP.call(PP, nP);
-        for (const [JP, RP] of jP) HP(PP, JP, RP);
-        jP.clear()
+    function me(ee) {
+      var Qe;
+      if (Ke = ee, null !== ee) {
+        null === (Qe = ee.VRe) || void 0 === Qe || Qe.call(ee, ve);
+        for (const [Qe, je] of ie) pe(ee, Qe, je);
+        ie.clear()
       }
     }
 
-    function HP(PP, JP, RP) {
-      yP.has(JP) && void 0 !== PP.gGP ? PP.gGP(JP, RP) : PP.wGP(JP, RP)
+    function pe(ee, Qe, je) {
+      we.has(Qe) && void 0 !== ee.DRe ? ee.DRe(Qe, je) : ee.uRe(Qe, je)
     }
 
-    function ZP(PP, JP) {
-      gP ? HP(gP, PP, JP) : jP.set(PP, JP)
+    function ce(ee, Qe) {
+      Ke ? pe(Ke, ee, Qe) : ie.set(ee, Qe)
     }
 
-    function nP(PP) {
-      const JP = yP.get(PP);
-      void 0 === JP || JP.decoding || (JP.decoding = !0, IP(JP.bytes, JP.url, JP.orientation).then((RP => {
-        JP.decoding = !1, yP.get(PP) === JP ? (JP.failures = 0, ZP(PP, RP)) : RP.close()
-      }), (RP => {
-        JP.decoding = !1, JP.failures++, 1 === JP.failures && console.warn(`shellImages: decoding image ${PP} again failed; trying again until it decodes`, RP), setTimeout((() => {
-          nP(PP)
-        }), Math.min(sP * 2 ** (JP.failures - 1), SP))
+    function ve(ee) {
+      const Qe = we.get(ee);
+      void 0 === Qe || Qe.decoding || (Qe.decoding = !0, oe(Qe.bytes, Qe.url, Qe.orientation).then((je => {
+        Qe.decoding = !1, we.get(ee) === Qe ? (Qe.failures = 0, ce(ee, je)) : je.close()
+      }), (je => {
+        Qe.decoding = !1, Qe.failures++, 1 === Qe.failures && console.warn(`shellImages: decoding image ${ee} again failed; trying again until it decodes`, je), setTimeout((() => {
+          ve(ee)
+        }), Math.min(ae * 2 ** (Qe.failures - 1), Re))
       })))
     }
 
-    function DP(PP) {
-      const JP = vP++;
-      return ZP(JP, PP), JP
+    function Se(ee) {
+      const Qe = Ae++;
+      return ce(Qe, ee), Qe
     }
-    async function TP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : AP.G,
-        fP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        sP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (sP && "string" === typeof JP && function() {
-          if (null === xP) {
+    async function he(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : le.H,
+        Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        ae = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (ae && "string" === typeof Qe && function() {
+          if (null === Pe) {
             if ("undefined" === typeof window) return !1;
-            let PP = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === PP) try {
-              PP = window.localStorage.getItem("labAtlasReuse")
+            let ee = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === ee) try {
+              ee = window.localStorage.getItem("labAtlasReuse")
             } catch {}
-            xP = "off" !== PP
+            Pe = "off" !== ee
           }
-          return xP
+          return Pe
         }()) {
-        const AP = function(PP, JP, RP, AP) {
-          const fP = `${RP} ${PP}`,
-            sP = zP.get(fP);
-          if (void 0 === sP) {
-            const sP = {
-              key: fP,
-              holders: new Set([AP]),
-              loaded: hP(PP, JP, RP, !0)
+        const le = function(ee, Qe, je, le) {
+          const Me = `${je} ${ee}`,
+            ae = fe.get(Me);
+          if (void 0 === ae) {
+            const ae = {
+              key: Me,
+              holders: new Set([le]),
+              loaded: Ge(ee, Qe, je, !0)
             };
-            return zP.set(fP, sP), sP.loaded.then((PP => {
-              pP.set(PP.id, sP)
+            return fe.set(Me, ae), ae.loaded.then((ee => {
+              Ne.set(ee.id, ae)
             }), (() => {
-              zP.get(fP) === sP && zP.delete(fP)
-            })), sP.loaded
+              fe.get(Me) === ae && fe.delete(Me)
+            })), ae.loaded
           }
-          if (sP.holders.has(AP)) return null;
-          return sP.holders.add(AP), sP.loaded.catch((() => hP(PP, JP, RP, !0)))
-        }(JP, RP, fP, PP);
-        if (null !== AP) return AP
+          if (ae.holders.has(le)) return null;
+          return ae.holders.add(le), ae.loaded.catch((() => Ge(ee, Qe, je, !0)))
+        }(Qe, je, Me, ee);
+        if (null !== le) return le
       }
-      return hP(JP, RP, fP, sP)
+      return Ge(Qe, je, Me, ae)
     }
-    async function hP(PP, JP, RP, AP) {
-      const sP = "string" === typeof PP ? PP : null,
-        SP = await wP(PP, JP),
-        GP = await IP(SP, sP, RP),
+    async function Ge(ee, Qe, je, le) {
+      const ae = "string" === typeof ee ? ee : null,
+        Re = await re(ee, Qe),
+        ne = await oe(Re, ae, je),
         {
-          width: lP,
-          height: gP
-        } = GP,
-        jP = vP++;
-      return AP && lP * gP * 4 >= fP && yP.set(jP, {
-        bytes: SP.slice(),
-        url: sP,
-        orientation: RP,
+          width: Ye,
+          height: Ke
+        } = ne,
+        ie = Ae++;
+      return le && Ye * Ke * 4 >= Me && we.set(ie, {
+        bytes: Re.slice(),
+        url: ae,
+        orientation: je,
         decoding: !1,
         failures: 0
-      }), ZP(jP, GP), {
-        id: jP,
-        width: lP,
-        height: gP
+      }), ce(ie, ne), {
+        id: ie,
+        width: Ye,
+        height: Ke
       }
     }
 
-    function aP(PP, JP) {
-      const RP = pP.get(JP);
-      void 0 !== RP && (!RP.holders.delete(PP) || RP.holders.size > 0) || iP(JP)
+    function Fe(ee, Qe) {
+      const je = Ne.get(Qe);
+      void 0 !== je && (!je.holders.delete(ee) || je.holders.size > 0) || te(Qe)
     }
 
-    function YP(PP) {
-      const JP = pP.get(PP);
-      void 0 !== JP && JP.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${PP} is shared: releaseHeldImage releases it once its last holder does`) : iP(PP)
+    function ge(ee) {
+      const Qe = Ne.get(ee);
+      void 0 !== Qe && Qe.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${ee} is shared: releaseHeldImage releases it once its last holder does`) : te(ee)
     }
 
-    function iP(PP) {
-      var JP;
-      const RP = pP.get(PP);
-      void 0 !== RP && (pP.delete(PP), zP.get(RP.key) === RP && zP.delete(RP.key)), yP.delete(PP);
-      const AP = jP.get(PP);
-      if (AP) return AP.close(), void jP.delete(PP);
-      null === (JP = gP) || void 0 === JP || JP.vGP(PP)
+    function te(ee) {
+      var Qe;
+      const je = Ne.get(ee);
+      void 0 !== je && (Ne.delete(ee), fe.get(je.key) === je && fe.delete(je.key)), we.delete(ee);
+      const le = ie.get(ee);
+      if (le) return le.close(), void ie.delete(ee);
+      null === (Qe = Ke) || void 0 === Qe || Qe.ene(ee)
     }
   },
-  45220: (PP, JP, RP) => {
-    PP.exports = RP.p + "static/media/bloxd_wasm_models_bg.3cb758873c31b932d200.wasm"
+  45138: (ee, Qe, je) => {
+    ee.exports = je.p + "static/media/bloxd_wasm_models_bg.262570bf121c6b2d397f.wasm"
   },
-  45214: (PP, JP, RP) => {
-    PP.exports = RP.p + "static/media/bloxd_wasm_workers_bg.43e55b79d3057763a48c.wasm"
+  45133: (ee, Qe, je) => {
+    ee.exports = je.p + "static/media/bloxd_wasm_workers_bg.10fdbec08d8c6aa27343.wasm"
   },
-  41916: PP => {
-    PP.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  41846: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
   },
-  41908: PP => {
-    PP.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  41842: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
   },
-  41919: PP => {
-    PP.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  41850: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  41903: PP => {
-    PP.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  41836: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
   },
-  41910: PP => {
-    PP.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  41844: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  45207: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => fP,
-      g: () => AP
+  45124: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me,
+      f: () => le
     });
-    const AP = {
+    const le = {
       name: "bloxd_wasm_workers",
       url: function() {
-        return new RP.U(RP(45214))
+        return new je.U(je(45133))
       }
     };
-    const fP = {
+    const Me = {
       name: "bloxd_wasm_models",
       url: function() {
-        return new RP.U(RP(45220))
+        return new je.U(je(45138))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

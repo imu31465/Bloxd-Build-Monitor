@@ -1,169 +1,169 @@
 export const id = 61;
 export const ids = [61];
 export const modules = {
-  58626: (PP, JP, RP) => {
-    RP.d(JP, {
-      startPlayerCountDebug: () => GP
+  58369: (ee, Qe, je) => {
+    je.d(Qe, {
+      startPlayerCountDebug: () => ne
     });
-    var AP = RP(45387),
-      fP = RP(4492);
-    let sP = 0,
-      SP = !1;
+    var le = je(45284),
+      Me = je(4462);
+    let ae = 0,
+      Re = !1;
 
-    function GP() {
-      SP || (SP = !0, (0, AP.e)((PP => {
-        "reset" !== PP.kind || PP.resume || (sP = 0), lP()
-      })), lP())
+    function ne() {
+      Re || (Re = !0, (0, le.e)((ee => {
+        "reset" !== ee.kind || ee.resume || (ae = 0), Ye()
+      })), Ye())
     }
 
-    function lP() {
-      const PP = AP.i.ids().length;
-      0 !== PP && PP !== sP && (sP = PP, (0, fP.e)("playercount", `players ${PP}`))
+    function Ye() {
+      const ee = le.g.ids().length;
+      0 !== ee && ee !== ae && (ae = ee, (0, Me.p)("playercount", `players ${ee}`))
     }
   },
-  45387: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => vP,
-      i: () => wP,
-      m: () => gP
+  45284: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Ae,
+      g: () => re,
+      i: () => Ke
     });
-    var AP = RP(43070),
-      fP = RP(2412),
-      sP = RP(1551),
-      SP = RP(45149),
-      GP = RP(45156),
-      lP = RP(45168);
-    const wP = new AP.e;
-    let IP = {};
+    var le = je(43018),
+      Me = je(2388),
+      ae = je(1529),
+      Re = je(45057),
+      ne = je(45066),
+      Ye = je(45080);
+    const re = new le.b;
+    let oe = {};
 
-    function gP(PP) {
-      return IP[PP]
+    function Ke(ee) {
+      return oe[ee]
     }
-    const jP = new sP.e;
+    const ie = new ae.b;
 
-    function vP(PP) {
-      return jP.add(PP)
+    function Ae(ee) {
+      return ie.add(ee)
     }
 
-    function yP(PP) {
-      jP.callEach(PP, "a roster listener")
-    }(0, lP.k)(SP.S, (PP => {
-      const JP = (0, GP.d)(SP.S, PP);
-      if (void 0 === JP) return;
-      const RP = JP.GP.some((PP => {
+    function we(ee) {
+      ie.callEach(ee, "a roster listener")
+    }(0, Ye.g)(Re.bb, (ee => {
+      const Qe = (0, ne.c)(Re.bb, ee);
+      if (void 0 === Qe) return;
+      const je = Qe.Ye.some((ee => {
           let {
-            lP: JP,
-            wP: RP
-          } = PP;
-          return null !== RP && wP.has(JP) && wP.getName(JP) !== RP
+            oe: Qe,
+            Ke: je
+          } = ee;
+          return null !== je && re.has(Qe) && re.getName(Qe) !== je
         })),
         {
-          added: AP,
-          removed: sP,
-          settingChanges: lP
-        } = wP.apply(JP),
-        IP = new Set;
-      for (const fP of lP)
-        for (const PP in fP.settings) IP.add(PP);
-      const gP = RP || AP.length > 0 || sP.length > 0;
-      (gP || IP.has("hideNameSeed")) && function() {
-        const PP = new Map;
-        for (const JP of wP.ids()) {
-          const RP = wP.getName(JP),
-            AP = wP.getSetting(JP, "hideNameSeed");
-          void 0 !== RP && void 0 !== AP && null !== AP && PP.set(RP, AP)
+          added: le,
+          removed: ae,
+          settingChanges: Ye
+        } = re.apply(Qe),
+        oe = new Set;
+      for (const Me of Ye)
+        for (const ee in Me.settings) oe.add(ee);
+      const Ke = je || le.length > 0 || ae.length > 0;
+      (Ke || oe.has("hideNameSeed")) && function() {
+        const ee = new Map;
+        for (const Qe of re.ids()) {
+          const je = re.getName(Qe),
+            le = re.getSetting(Qe, "hideNameSeed");
+          void 0 !== je && void 0 !== le && null !== le && ee.set(je, le)
         }
-        fP.b.replaceAll(PP)
-      }(), yP({
+        Me.e.replaceAll(ee)
+      }(), we({
         kind: "roster",
-        members: gP,
-        settings: IP
+        members: Ke,
+        settings: oe
       })
-    })), (0, lP.k)(SP.K, (PP => {
-      const JP = (0, GP.d)(SP.K, PP);
-      if (void 0 !== JP) {
+    })), (0, Ye.g)(Re.R, (ee => {
+      const Qe = (0, ne.c)(Re.R, ee);
+      if (void 0 !== Qe) {
         for (const {
-            aA: PP,
-            YA: RP,
-            iA: AP
+            Tl: ee,
+            Ul: je,
+            ql: le
           }
-          of JP) IP[PP] = {
-          ...IP[PP],
-          [RP]: AP
+          of Qe) oe[ee] = {
+          ...oe[ee],
+          [je]: le
         };
-        yP({
+        we({
           kind: "cosmetics",
-          updates: JP
+          updates: Qe
         })
       }
-    })), (0, lP.f)((() => {
-      wP.clear(), IP = {}, fP.b.clear(), yP({
+    })), (0, Ye.c)((() => {
+      re.clear(), oe = {}, Me.e.clear(), we({
         kind: "reset",
         resume: !1
       })
-    })), (0, lP.j)((() => {
-      wP.clear(), yP({
+    })), (0, Ye.f)((() => {
+      re.clear(), we({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  43070: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  43018: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => le
     });
-    class AP {
+    class le {
       constructor() {
         this.members = new Map
       }
-      apply(PP) {
-        const JP = {
+      apply(ee) {
+        const Qe = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const AP of PP.GP) {
-          let PP = this.members.get(AP.lP);
-          if (PP || (PP = {
+        for (const le of ee.Ye) {
+          let ee = this.members.get(le.oe);
+          if (ee || (ee = {
               name: null,
               settings: {}
-            }, this.members.set(AP.lP, PP), JP.added.push(AP.lP)), null !== AP.wP && (PP.name = AP.wP), null !== AP.IP || AP.gP.length > 0) {
-            const RP = null === AP.IP ? {} : JSON.parse(AP.IP);
-            Object.assign(PP.settings, RP);
-            for (const JP of AP.gP) delete PP.settings[JP], RP[JP] = void 0;
-            JP.settingChanges.push({
-              playerId: AP.lP,
-              settings: RP
+            }, this.members.set(le.oe, ee), Qe.added.push(le.oe)), null !== le.Ke && (ee.name = le.Ke), null !== le.ie || le.Ae.length > 0) {
+            const je = null === le.ie ? {} : JSON.parse(le.ie);
+            Object.assign(ee.settings, je);
+            for (const Qe of le.Ae) delete ee.settings[Qe], je[Qe] = void 0;
+            Qe.settingChanges.push({
+              playerId: le.oe,
+              settings: je
             })
           }
         }
-        for (const AP of PP.jP) {
-          const PP = this.members.get(AP);
-          var RP;
-          if (PP) this.members.delete(AP), JP.removed.push({
-            playerId: AP,
-            name: null !== (RP = PP.name) && void 0 !== RP ? RP : void 0
+        for (const le of ee.fe) {
+          const ee = this.members.get(le);
+          var je;
+          if (ee) this.members.delete(le), Qe.removed.push({
+            playerId: le,
+            name: null !== (je = ee.name) && void 0 !== je ? je : void 0
           })
         }
-        return JP
+        return Qe
       }
-      has(PP) {
-        return this.members.has(PP)
+      has(ee) {
+        return this.members.has(ee)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(PP) {
-        var JP, RP;
-        return null !== (JP = null === (RP = this.members.get(PP)) || void 0 === RP ? void 0 : RP.name) && void 0 !== JP ? JP : void 0
+      getName(ee) {
+        var Qe, je;
+        return null !== (Qe = null === (je = this.members.get(ee)) || void 0 === je ? void 0 : je.name) && void 0 !== Qe ? Qe : void 0
       }
-      getSettings(PP) {
-        var JP;
-        return null === (JP = this.members.get(PP)) || void 0 === JP ? void 0 : JP.settings
+      getSettings(ee) {
+        var Qe;
+        return null === (Qe = this.members.get(ee)) || void 0 === Qe ? void 0 : Qe.settings
       }
-      getSetting(PP, JP) {
-        var RP;
-        return null === (RP = this.members.get(PP)) || void 0 === RP ? void 0 : RP.settings[JP]
+      getSetting(ee, Qe) {
+        var je;
+        return null === (je = this.members.get(ee)) || void 0 === je ? void 0 : je.settings[Qe]
       }
       clear() {
         this.members.clear()
@@ -172,4 +172,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

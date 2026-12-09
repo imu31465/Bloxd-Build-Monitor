@@ -1,29 +1,29 @@
 export const id = 723;
 export const ids = [723];
 export const modules = {
-  68349: (PP, JP, RP) => {
-    function AP(PP, JP) {
-      for (const RP of PP._frameGraph._tasks)
-        if (RP?._config && RP._colorAttachment && (RP._config.rt === JP.scRT || RP._config.rst === JP.scRT)) return RP
+  68284: (ee, Qe, je) => {
+    function le(ee, Qe) {
+      for (const je of ee._frameGraph._tasks)
+        if (je?._config && je._colorAttachment && (je._config.rt === Qe.scRT || je._config.rst === Qe.scRT)) return je
     }
 
-    function fP(PP, JP) {
-      const RP = PP._renderingContexts[PP._renderingContexts.length - 1];
-      if (!RP?._frameGraph) return;
-      const fP = AP(JP, PP);
-      if (!fP) return;
-      if (1 === PP.msaaSamples) return void(fP._config.clr = !1);
-      const sP = fP.enabled;
-      fP._config.clr = !0, fP.enabled = !1, JP._beforeRender.unshift((() => {
-        const JP = AP(RP, PP),
-          SP = JP?._config.rst === PP.scRT && JP._config.rt._colorView;
-        fP.enabled = !!SP && sP, fP._config.clr = !SP, SP && (fP._colorAttachment.view = SP)
+    function Me(ee, Qe) {
+      const je = ee._renderingContexts[ee._renderingContexts.length - 1];
+      if (!je?._frameGraph) return;
+      const Me = le(Qe, ee);
+      if (!Me) return;
+      if (1 === ee.msaaSamples) return void(Me._config.clr = !1);
+      const ae = Me.enabled;
+      Me._config.clr = !0, Me.enabled = !1, Qe._beforeRender.unshift((() => {
+        const Qe = le(je, ee),
+          Re = Qe?._config.rst === ee.scRT && Qe._config.rt._colorView;
+        Me.enabled = !!Re && ae, Me._config.clr = !Re, Re && (Me._colorAttachment.view = Re)
       }))
     }
-    RP.r(JP), RP.d(JP, {
-      configureSwapchainOverlayScene: () => fP
+    je.r(Qe), je.d(Qe, {
+      configureSwapchainOverlayScene: () => Me
     })
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,13 +1,17 @@
 # WASM module: `bloxd_wasm_anim_bg`
 
-> environment **staging.bloxd.io** · build `i61msn.7a9e44af` · analyzed 2026-12-09T00:41:59+09:00
-> source: https://staging.bloxd.io/static/media/bloxd_wasm_anim_bg.d9717cee00d43a8dd3dc.wasm
-> 429,190 bytes (419.1 KB) · sha256 `6dfc9ad20a620787…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **staging.bloxd.io** · build `pj3onf.6e808522` · analyzed 2026-12-09T10:25:53+09:00
+> source: https://staging.bloxd.io/static/media/bloxd_wasm_anim_bg.60d29455b8d98684bff3.wasm
+> 429,398 bytes (419.3 KB) · sha256 `f679d783a349e55b…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- name-section module id `8ebafa39080d5cc0.821` → `f5e5808713b08b03.821` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- size 429,190 → 429,398 bytes (+208)
+- data bytes 171,046 → 171,254
+- name-section module id `f5e5808713b08b03.821` → `2b6e723825fc73a4.821` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/10 names kept (identifier names are randomly assigned per build; compare signatures instead)
+- new embedded strings: `cannot modify the panic hook from a panicking threadMW`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
+- removed embedded strings: `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `assertion failed: psize <= size + max_overhead`; `cannot modify the panic hook from a panicking thread`
 
 ## Overview
 
@@ -18,10 +22,10 @@
 | Code bytes (function bodies) | 256,664 (250.6 KB) |
 | Total local variables | 1,816 |
 | Instructions (scanable bodies) | 122,044 |
-| Data segments / bytes | 23 / 171,046 |
+| Data segments / bytes | 23 / 171,254 |
 | Element segments / entries | 1 / 60 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `f5e5808713b08b03.821` |
+| name-section module id | `2b6e723825fc73a4.821` |
 | Sections | 12 |
 
 ## Sections
@@ -38,7 +42,7 @@
 | 9 | element | 119 | 1 |
 | 12 | datacount | 1 | — |
 | 10 | code | 257,092 | 258 |
-| 11 | data | 171,243 | 23 |
+| 11 | data | 171,451 | 23 |
 | 0 | custom:name | 28 | — |
 
 ## Types
@@ -51,11 +55,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `Mj2s.WVjF` | func | `(i32 i32) -> ()` |
-| 1 | `Mj2s.vCkq` | func | `(i32) -> ()` |
-| 2 | `Mj2s.YDMq` | func | `(i32 i32) -> ()` |
-| 3 | `Mj2s.Fit0` | func | `(i32 i32) -> (i32)` |
-| 4 | `Mj2s.ZepQ` | func | `(i32 i32) -> ()` |
+| 0 | `y3ZA.ZBgR` | func | `(i32 i32) -> ()` |
+| 1 | `y3ZA.xZWn` | func | `(i32) -> ()` |
+| 2 | `y3ZA.GLEw` | func | `(i32 i32) -> ()` |
+| 3 | `y3ZA.dHxI` | func | `(i32 i32) -> (i32)` |
+| 4 | `y3ZA.enh6` | func | `(i32 i32) -> ()` |
 
 ## Exports
 
@@ -63,16 +67,16 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `Ilyz` | func | 237 | `(i32 i32 i32) -> ()` |
-| `Qs1D` | func | 223 | `(i32 i32 i32 i32) -> (i32)` |
-| `S32u` | func | 261 | `() -> ()` |
-| `M1oH` | func | 228 | `(i32 i32 i32) -> (i32 i32)` |
-| `ekb8` | global | 1 | `` |
+| `HtNX` | func | 228 | `(i32 i32 i32) -> (i32 i32)` |
+| `P9VY` | func | 222 | `(i32 i32) -> (i32)` |
+| `C1wL` | global | 2 | `` |
+| `kel2` | func | 237 | `(i32 i32 i32) -> ()` |
+| `kQlS` | func | 261 | `() -> ()` |
 | `memory` | memory | 0 | `` |
-| `JH4k` | func | 261 | `() -> ()` |
-| `quF3` | global | 2 | `` |
-| `updc` | func | 222 | `(i32 i32) -> (i32)` |
-| `Vnef` | func | 213 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `kkBW` | func | 213 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `rVcJ` | func | 223 | `(i32 i32 i32 i32) -> (i32)` |
+| `PCut` | global | 1 | `` |
+| `JdtK` | func | 261 | `() -> ()` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -80,7 +84,7 @@
 
 - memory 0: min 19 pages · max ∞ · shared=False
 - table 0: funcref · min 61 · max 61
-- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1220088, `i32` = i32.const 1220572
+- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1220296, `i32` = i32.const 1220780
 
 ## Functions
 
@@ -146,21 +150,21 @@ Largest functions:
 multiple statements are not supportedput a ?: inside the true branch of another ?: in parenthesesarrays are not supportedmaterial references are not supportedtexture references are not supportedgeomet
 target must be the name of a mob or vehicleBad Unicode escapeJSON nested too deeplyExpected ',' or ']' after array elementUnexpected end of JSON inputtruefalsenullUnexpected tokenNo number after minus
 called `Option::unwrap()` on a `None` value0001020304050607080910111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364656667686970717273747576777
-not an animation file: name it <name>.animation.json or <name>.binding.jsonhas no target: set "target" to the mob or vehicle it animates=V
+not an animation file: name it <name>.animation.json or <name>.binding.jsonhas no target: set "target" to the mob or vehicle it animates
 "spin": { "from": "groundSpeed", "gate": "occupied", "scale": 0.2, "min": 0, "max": 2, "rise": 2.5, "fall": 1.2 },
 { "name": "bit", "clip": "drill_spin", "rate": "spin", "bones": ["Drill", "Drill2", "Drill3", "Drill4"] },
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/index.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/str/pattern.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/mod.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/string.rs
 groundSpeedforwardSpeedintentSpeedverticalSpeedturnRateoccupiedonGroundinFluidcrouchingaiminghitAngle
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/str.rs
 Expected ',' or '}' after property valueExpected ':' after property nameExpected property name
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs
 override_previous_animation must be true or false"bones" is not an objectis not an object
 W: the game plays this action, so its clip must end (not loop or hold on its last frame)
 a formatting trait implementation returned an error when the underlying stream did not
 "armsFree": { "from": "aiming", "scale": -1, "offset": 1, "rise": 15, "fall": 0 }
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/memchr.rs
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/index.rs
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/str/pattern.rs
-Unterminated stringBad escaped characterBad control character in string literal
 ```
 
 ## Opcode histogram (aggregated)

@@ -1,608 +1,608 @@
 export const id = 149;
 export const ids = [149, 758];
 export const modules = {
-  39862: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => qJ
+  39830: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      default: () => IQ
     });
-    var AP = RP(445),
-      fP = RP(4639),
-      sP = RP(4610),
-      SP = RP(4658),
-      GP = RP(5716),
-      lP = RP(1442),
-      wP = RP(36),
-      IP = RP(2160),
-      gP = RP(1673),
-      jP = RP(1784),
-      vP = RP(1337),
-      yP = RP.n(vP),
-      zP = RP(2078),
-      pP = RP(71),
-      xP = RP(93),
-      LP = RP(3812),
-      HP = RP(134),
-      ZP = RP(1968),
-      nP = RP(1357),
-      DP = RP(5576),
-      TP = RP(6210),
-      hP = RP(4194),
-      aP = RP(2359),
-      YP = RP(5692),
-      iP = RP(2174),
-      WP = RP(1843),
-      mP = RP(4468),
-      OP = RP(3670),
-      rP = RP(1797),
-      XP = RP(4418),
-      oP = RP(4538),
-      NP = RP(1536);
-    const cP = 15e3,
-      FP = 2500;
+    var le = je(439),
+      Me = je(4625),
+      ae = je(4581),
+      Re = je(4647),
+      ne = je(5683),
+      Ye = je(1412),
+      re = je(42),
+      oe = je(2119),
+      Ke = je(1652),
+      ie = je(1768),
+      Ae = je(1315),
+      we = je.n(Ae),
+      fe = je(2052),
+      Ne = je(69),
+      Pe = je(89),
+      me = je(3828),
+      pe = je(136),
+      ce = je(1950),
+      ve = je(1333),
+      Se = je(5551),
+      he = je(6182),
+      Ge = je(4182),
+      Fe = je(2320),
+      ge = je(5657),
+      te = je(2129),
+      Be = je(1837),
+      ze = je(4438),
+      Le = je(3684),
+      Te = je(1782),
+      Ue = je(4395),
+      qe = je(4521),
+      Je = je(1515);
+    const We = 15e3,
+      Ce = 2500;
 
-    function kP(PP) {
-      var JP;
+    function ye(ee) {
+      var Qe;
       let {
-        eventName: RP,
-        children: AP
-      } = PP;
+        eventName: je,
+        children: le
+      } = ee;
       const {
-        t: fP
-      } = (0, lP.A)(), sP = iP.i[RP], [SP, GP] = (0, pP.useState)((() => Date.now() >= sP.endsAt.getTime())), [wP, IP] = (0, pP.useState)("overall"), gP = function(PP, JP) {
+        t: Me
+      } = (0, Ye.F)(), ae = te.f[je], [Re, ne] = (0, Ne.useState)((() => Date.now() >= ae.endsAt.getTime())), [re, oe] = (0, Ne.useState)("overall"), Ke = function(ee, Qe) {
         const {
-          userContext: RP,
-          isUserContextUpdating: AP
-        } = (0, nP.e)(), fP = `${PP}:${JP}`, [sP, SP] = (0, pP.useState)({
-          requestKey: fP,
+          userContext: je,
+          isUserContextUpdating: le
+        } = (0, ve.c)(), Me = `${ee}:${Qe}`, [ae, Re] = (0, Ne.useState)({
+          requestKey: Me,
           leaderboard: {
             status: "loading"
           }
         });
-        return (0, pP.useEffect)((() => {
-          if (AP) return;
-          let sP, GP = !1;
-          const lP = async () => {
+        return (0, Ne.useEffect)((() => {
+          if (le) return;
+          let ae, ne = !1;
+          const Ye = async () => {
             if ("visible" === document.visibilityState) try {
-              const AP = await WP.e.getGameEventLeaderboard(RP, {
-                event: PP,
-                scope: JP
+              const le = await Be.b.getGameEventLeaderboard(je, {
+                event: ee,
+                scope: Qe
               });
-              GP || SP({
-                requestKey: fP,
+              ne || Re({
+                requestKey: Me,
                 leaderboard: {
                   status: "loaded",
-                  leaderboard: AP
+                  leaderboard: le
                 }
               })
             } catch {
-              GP || SP((PP => PP.requestKey === fP && "loaded" === PP.leaderboard.status ? PP : {
-                requestKey: fP,
+              ne || Re((ee => ee.requestKey === Me && "loaded" === ee.leaderboard.status ? ee : {
+                requestKey: Me,
                 leaderboard: {
                   status: "unavailable"
                 }
               }))
             }
-            GP || (sP = setTimeout(lP, cP))
+            ne || (ae = setTimeout(Ye, We))
           };
-          return lP(), () => {
-            GP = !0, clearTimeout(sP)
+          return Ye(), () => {
+            ne = !0, clearTimeout(ae)
           }
-        }), [PP, JP, fP, RP, AP]), sP.requestKey === fP ? sP.leaderboard : {
+        }), [ee, Qe, Me, je, le]), ae.requestKey === Me ? ae.leaderboard : {
           status: "loading"
         }
-      }(RP, wP), jP = function(PP) {
-        const JP = (0, pP.useRef)(null),
-          RP = (0, pP.useRef)(0),
-          AP = (0, pP.useRef)(),
-          [fP, sP] = (0, pP.useState)({});
-        return (0, pP.useEffect)((() => {
-          const fP = null === PP || void 0 === PP ? void 0 : PP.entries;
-          if (!fP) return;
-          const SP = new Map(fP.map((PP => [PP.player.name, PP.value]))),
-            GP = JP.current;
-          if (JP.current = SP, null === GP) return;
-          const lP = {};
-          for (const [PP, JP] of SP) {
-            const AP = GP.get(PP);
-            void 0 !== AP && JP > AP && (lP[PP] = {
-              amount: JP - AP,
-              key: RP.current++
+      }(je, re), ie = function(ee) {
+        const Qe = (0, Ne.useRef)(null),
+          je = (0, Ne.useRef)(0),
+          le = (0, Ne.useRef)(),
+          [Me, ae] = (0, Ne.useState)({});
+        return (0, Ne.useEffect)((() => {
+          const Me = null === ee || void 0 === ee ? void 0 : ee.entries;
+          if (!Me) return;
+          const Re = new Map(Me.map((ee => [ee.player.name, ee.value]))),
+            ne = Qe.current;
+          if (Qe.current = Re, null === ne) return;
+          const Ye = {};
+          for (const [ee, Qe] of Re) {
+            const le = ne.get(ee);
+            void 0 !== le && Qe > le && (Ye[ee] = {
+              amount: Qe - le,
+              key: je.current++
             })
           }
-          0 !== Object.keys(lP).length && (sP(lP), clearTimeout(AP.current), AP.current = setTimeout((() => {
-            sP({})
-          }), FP))
-        }), [PP]), (0, pP.useEffect)((() => () => {
-          clearTimeout(AP.current)
-        }), []), fP
-      }("loaded" === gP.status ? gP.leaderboard : null), vP = function(PP) {
-        const [JP, RP] = (0, pP.useState)(null), AP = "loaded" === PP.status ? PP.leaderboard.goalProgress : void 0;
-        return (0, pP.useEffect)((() => {
-          AP && RP(AP)
-        }), [AP]), JP
-      }(gP), zP = OP.f[`profileEffect_${sP.prizePack}`], xP = zP ? null : (0, mP.d)(sP.prizePack);
-      if (SP) return null;
-      const LP = "loaded" === gP.status ? gP.leaderboard : null,
-        HP = null !== (JP = null === LP || void 0 === LP ? void 0 : LP.entries) && void 0 !== JP ? JP : null,
-        ZP = null !== LP && void 0 !== LP && LP.own && null !== HP && !HP.some((PP => PP.isOwn)) ? LP.own : null;
-      return (0, NP.jsx)("section", {
+          0 !== Object.keys(Ye).length && (ae(Ye), clearTimeout(le.current), le.current = setTimeout((() => {
+            ae({})
+          }), Ce))
+        }), [ee]), (0, Ne.useEffect)((() => () => {
+          clearTimeout(le.current)
+        }), []), Me
+      }("loaded" === Ke.status ? Ke.leaderboard : null), Ae = function(ee) {
+        const [Qe, je] = (0, Ne.useState)(null), le = "loaded" === ee.status ? ee.leaderboard.goalProgress : void 0;
+        return (0, Ne.useEffect)((() => {
+          le && je(le)
+        }), [le]), Qe
+      }(Ke), fe = Le.f[`profileEffect_${ae.prizePack}`], Pe = fe ? null : (0, ze.d)(ae.prizePack);
+      if (Re) return null;
+      const me = "loaded" === Ke.status ? Ke.leaderboard : null,
+        pe = null !== (Qe = null === me || void 0 === me ? void 0 : me.entries) && void 0 !== Qe ? Qe : null,
+        ce = null !== me && void 0 !== me && me.own && null !== pe && !pe.some((ee => ee.isOwn)) ? me.own : null;
+      return (0, Je.jsx)("section", {
         className: "GameEventPanel AnimFadeIn",
-        children: (0, NP.jsxs)("div", {
+        children: (0, Je.jsxs)("div", {
           className: "GameEventPanelCard",
-          children: [(0, NP.jsxs)("div", {
+          children: [(0, Je.jsxs)("div", {
             className: "GameEventPanelInfo",
-            children: [(0, NP.jsxs)("div", {
+            children: [(0, Je.jsxs)("div", {
               className: "GameEventPanelStatus",
-              children: [(0, NP.jsxs)("span", {
+              children: [(0, Je.jsxs)("span", {
                 className: "GameEventPanelLive",
-                children: [(0, NP.jsx)("span", {
+                children: [(0, Je.jsx)("span", {
                   className: "GameEventPanelLiveDot"
-                }), fP("gameEvents:live")]
-              }), (0, NP.jsxs)("span", {
+                }), Me("gameEvents:live")]
+              }), (0, Je.jsxs)("span", {
                 className: "GameEventPanelEndsIn",
-                children: [fP("gameEvents:endsIn"), (0, NP.jsx)(hP.c, {
-                  toTime: sP.endsAt,
+                children: [Me("gameEvents:endsIn"), (0, Je.jsx)(Ge.d, {
+                  toTime: ae.endsAt,
                   onReachEndOfCountdown: () => {
-                    GP(!0)
+                    ne(!0)
                   }
                 })]
               })]
-            }), (0, NP.jsx)("h2", {
+            }), (0, Je.jsx)("h2", {
               className: "GameEventPanelTitle",
-              children: fP(sP.titleKey)
-            }), (0, NP.jsxs)("div", {
+              children: Me(ae.titleKey)
+            }), (0, Je.jsxs)("div", {
               className: "GameEventPanelPrize",
-              children: [(0, NP.jsxs)("div", {
+              children: [(0, Je.jsxs)("div", {
                 className: "GameEventPanelPrizeSummary",
-                children: [(zP || xP) && (0, NP.jsxs)("div", {
+                children: [(fe || Pe) && (0, Je.jsxs)("div", {
                   className: "GameEventPanelPrizePreview",
-                  children: [zP && (0, NP.jsx)(zP, {}), xP && (0, NP.jsx)("img", {
+                  children: [fe && (0, Je.jsx)(fe, {}), Pe && (0, Je.jsx)("img", {
                     className: "GameEventPanelPrizeImage",
-                    src: xP,
+                    src: Pe,
                     alt: ""
                   })]
-                }), (0, NP.jsxs)("div", {
+                }), (0, Je.jsxs)("div", {
                   className: "GameEventPanelPrizeText",
-                  children: [(0, NP.jsx)("div", {
+                  children: [(0, Je.jsx)("div", {
                     className: "GameEventPanelPrizeLabel",
-                    children: fP("gameEvents:prize")
-                  }), (0, NP.jsx)("div", {
+                    children: Me("gameEvents:prize")
+                  }), (0, Je.jsx)("div", {
                     className: "GameEventPanelPrizeName",
-                    children: fP(sP.prizeNameKey)
+                    children: Me(ae.prizeNameKey)
                   })]
                 })]
-              }), (0, NP.jsx)(qP, {
-                event: sP,
-                progress: vP
+              }), (0, Je.jsx)(Ie, {
+                event: ae,
+                progress: Ae
               })]
             })]
-          }), (0, NP.jsxs)("div", {
+          }), (0, Je.jsxs)("div", {
             className: "GameEventPanelLeaderboard",
-            children: [(0, NP.jsxs)("div", {
+            children: [(0, Je.jsxs)("div", {
               className: "GameEventPanelLeaderboardHeader",
-              children: [(0, NP.jsx)("h3", {
+              children: [(0, Je.jsx)("h3", {
                 className: "GameEventPanelLeaderboardTitle",
-                children: fP(sP.leaderboard.titleKey)
-              }), (0, NP.jsx)(oP.b, {
-                ariaLabel: fP("gameEvents:leaderboardScope"),
-                options: iP.e.map((PP => ({
-                  value: PP,
-                  label: fP(`gameEvents:${PP}Scope`)
+                children: Me(ae.leaderboard.titleKey)
+              }), (0, Je.jsx)(qe.b, {
+                ariaLabel: Me("gameEvents:leaderboardScope"),
+                options: te.b.map((ee => ({
+                  value: ee,
+                  label: Me(`gameEvents:${ee}Scope`)
                 }))),
-                value: wP,
-                onChange: IP
+                value: re,
+                onChange: oe
               })]
-            }), "loading" === gP.status && (0, NP.jsx)("div", {
+            }), "loading" === Ke.status && (0, Je.jsx)("div", {
               className: "GameEventPanelLeaderboardLoader AnimFadeIn",
-              children: (0, NP.jsx)(rP.b, {})
-            }), ("unavailable" === gP.status || "loaded" === gP.status && null === HP) && (0, NP.jsx)("div", {
+              children: (0, Je.jsx)(Te.d, {})
+            }), ("unavailable" === Ke.status || "loaded" === Ke.status && null === pe) && (0, Je.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: fP("gameEvents:leaderboardUnavailable")
-            }), null !== HP && 0 === HP.length && (0, NP.jsx)("div", {
+              children: Me("gameEvents:leaderboardUnavailable")
+            }), null !== pe && 0 === pe.length && (0, Je.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: fP("friends" === wP ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
-            }), null !== HP && HP.length > 0 && (0, NP.jsx)("ol", {
+              children: Me("friends" === re ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
+            }), null !== pe && pe.length > 0 && (0, Je.jsx)("ol", {
               className: "GameEventPanelRows",
-              children: HP.map((PP => {
-                const JP = jP[PP.player.name];
-                return (0, NP.jsxs)("li", {
-                  className: yP()("GameEventPanelRow", {
-                    GameEventPanelRowOwn: PP.isOwn,
-                    GameEventPanelRowTop: PP.rank <= 3
+              children: pe.map((ee => {
+                const Qe = ie[ee.player.name];
+                return (0, Je.jsxs)("li", {
+                  className: we()("GameEventPanelRow", {
+                    GameEventPanelRowOwn: ee.isOwn,
+                    GameEventPanelRowTop: ee.rank <= 3
                   }),
-                  children: [(0, NP.jsxs)("span", {
+                  children: [(0, Je.jsxs)("span", {
                     className: "GameEventPanelRank",
-                    children: ["#", PP.rank]
-                  }), (0, NP.jsx)("div", {
+                    children: ["#", ee.rank]
+                  }), (0, Je.jsx)("div", {
                     className: "GameEventPanelPlayer",
-                    children: (0, NP.jsx)(XP.f, {
+                    children: (0, Je.jsx)(Ue.d, {
                       playerSocialPreview: {
-                        ...PP.player,
+                        ...ee.player,
                         location: {
                           status: "offline"
                         }
                       },
                       showLocation: !1
                     })
-                  }), void 0 !== JP && (0, NP.jsxs)("span", {
+                  }), void 0 !== Qe && (0, Je.jsxs)("span", {
                     className: "GameEventPanelGain",
-                    children: ["+", JP.amount.toLocaleString()]
-                  }, JP.key), (0, NP.jsx)("span", {
+                    children: ["+", Qe.amount.toLocaleString()]
+                  }, Qe.key), (0, Je.jsx)("span", {
                     className: "GameEventPanelScore",
-                    children: PP.value.toLocaleString()
+                    children: ee.value.toLocaleString()
                   })]
-                }, PP.player.name)
+                }, ee.player.name)
               }))
-            }), ZP && (0, NP.jsxs)("div", {
+            }), ce && (0, Je.jsxs)("div", {
               className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
-              children: [(0, NP.jsxs)("span", {
+              children: [(0, Je.jsxs)("span", {
                 className: "GameEventPanelRank",
-                children: ["#", ZP.rank.toLocaleString()]
-              }), (0, NP.jsx)("span", {
+                children: ["#", ce.rank.toLocaleString()]
+              }), (0, Je.jsx)("span", {
                 className: "GameEventPanelPlayer",
-                children: fP("gameEvents:yourPlace")
-              }), (0, NP.jsx)("span", {
+                children: Me("gameEvents:yourPlace")
+              }), (0, Je.jsx)("span", {
                 className: "GameEventPanelScore",
-                children: ZP.value.toLocaleString()
+                children: ce.value.toLocaleString()
               })]
             })]
-          }), AP]
+          }), le]
         })
       })
     }
 
-    function qP(PP) {
+    function Ie(ee) {
       let {
-        event: JP,
-        progress: RP
-      } = PP;
+        event: Qe,
+        progress: je
+      } = ee;
       const {
-        t: AP
-      } = (0, lP.A)(), fP = null !== RP && JP.prizeGoals.some(((PP, JP) => RP[JP] >= PP.target));
-      let sP = 1 === JP.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
-      return fP && (sP = "gameEvents:prizeEarned"), (0, NP.jsxs)("div", {
+        t: le
+      } = (0, Ye.F)(), Me = null !== je && Qe.prizeGoals.some(((ee, Qe) => je[Qe] >= ee.target));
+      let ae = 1 === Qe.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
+      return Me && (ae = "gameEvents:prizeEarned"), (0, Je.jsxs)("div", {
         className: "GameEventPanelGoals",
-        children: [(0, NP.jsx)("div", {
+        children: [(0, Je.jsx)("div", {
           className: "GameEventPanelGoalsHeading",
-          children: AP(sP)
-        }), (0, NP.jsx)("div", {
+          children: le(ae)
+        }), (0, Je.jsx)("div", {
           className: "GameEventPanelGoalRow",
-          children: JP.prizeGoals.map(((PP, JP) => {
-            const fP = null === RP ? null : Math.min(RP[JP], PP.target);
-            return (0, NP.jsxs)(pP.Fragment, {
-              children: [JP > 0 && (0, NP.jsx)("div", {
+          children: Qe.prizeGoals.map(((ee, Qe) => {
+            const Me = null === je ? null : Math.min(je[Qe], ee.target);
+            return (0, Je.jsxs)(Ne.Fragment, {
+              children: [Qe > 0 && (0, Je.jsx)("div", {
                 className: "GameEventPanelGoalsOr",
-                children: AP("gameEvents:goalsOr")
-              }), (0, NP.jsxs)("div", {
-                className: yP()("GameEventPanelGoal", {
-                  GameEventPanelGoalDone: fP === PP.target
+                children: le("gameEvents:goalsOr")
+              }), (0, Je.jsxs)("div", {
+                className: we()("GameEventPanelGoal", {
+                  GameEventPanelGoalDone: Me === ee.target
                 }),
-                children: [(0, NP.jsx)("span", {
+                children: [(0, Je.jsx)("span", {
                   className: "GameEventPanelGoalLabel",
-                  children: AP(PP.labelKey)
-                }), (0, NP.jsxs)("div", {
+                  children: le(ee.labelKey)
+                }), (0, Je.jsxs)("div", {
                   className: "GameEventPanelGoalBar",
-                  children: [(0, NP.jsx)("div", {
+                  children: [(0, Je.jsx)("div", {
                     className: "GameEventPanelGoalBarFill",
                     style: {
-                      width: (null !== fP && void 0 !== fP ? fP : 0) / PP.target * 100 + "%"
+                      width: (null !== Me && void 0 !== Me ? Me : 0) / ee.target * 100 + "%"
                     }
-                  }), null !== fP && (0, NP.jsxs)("span", {
+                  }), null !== Me && (0, Je.jsxs)("span", {
                     className: "GameEventPanelGoalCount",
-                    children: [fP.toLocaleString(), " / ", PP.target.toLocaleString()]
+                    children: [Me.toLocaleString(), " / ", ee.target.toLocaleString()]
                   })]
                 })]
               })]
-            }, PP.board)
+            }, ee.board)
           }))
         })]
       })
     }
-    var eP = RP(1895),
-      dP = RP(1956),
-      KP = RP(1330),
-      BP = RP(1249),
-      QP = RP(5686);
+    var He = je(1884),
+      se = je(1938),
+      be = je(1301),
+      de = je(1209),
+      ke = je(5648);
 
-    function CP(PP) {
+    function Oe(ee) {
       let {
-        gameNameWithVariation: JP
-      } = PP;
-      const RP = (0, eP.G)(JP),
-        [AP, fP] = (0, pP.useState)(null);
-      if ((0, pP.useEffect)((() => {
-          if (!RP) return;
-          let PP = !0;
-          return (0, dP.g)(RP).then((JP => {
-            PP && fP(JP)
-          })).catch((PP => {
-            console.error(`Failed to load the page copy for ${RP.name}`, PP)
+        gameNameWithVariation: Qe
+      } = ee;
+      const je = (0, He.w)(Qe),
+        [le, Me] = (0, Ne.useState)(null);
+      if ((0, Ne.useEffect)((() => {
+          if (!je) return;
+          let ee = !0;
+          return (0, se.g)(je).then((Qe => {
+            ee && Me(Qe)
+          })).catch((ee => {
+            console.error(`Failed to load the page copy for ${je.name}`, ee)
           })), () => {
-            PP = !1
+            ee = !1
           }
-        }), [RP]), !RP || !AP || AP.name !== RP.name) return null;
-      const sP = (0, dP.f)(AP),
-        SP = new Set((0, KP.d)((0, BP.p)()).map((PP => (0, eP.x)(PP)))),
-        GP = AP.similarGames.filter((PP => SP.has((0, eP.x)(PP))));
-      return (0, NP.jsx)("div", {
+        }), [je]), !je || !le || le.name !== je.name) return null;
+      const ae = (0, se.c)(le),
+        Re = new Set((0, be.b)((0, de.i)()).map((ee => (0, He.t)(ee)))),
+        ne = le.similarGames.filter((ee => Re.has((0, He.t)(ee))));
+      return (0, Je.jsx)("div", {
         className: "GamePageContent",
-        children: (0, NP.jsxs)("div", {
+        children: (0, Je.jsxs)("div", {
           className: "GamePageContentColumns",
-          children: [(0, NP.jsxs)("section", {
+          children: [(0, Je.jsxs)("section", {
             className: "GamePageContentSection",
-            children: [(0, NP.jsx)("h2", {
-              children: sP.whatIs
-            }), AP.whatIs.map((PP => (0, NP.jsx)("p", {
-              children: PP
-            }, PP)))]
-          }), (0, NP.jsxs)("section", {
+            children: [(0, Je.jsx)("h2", {
+              children: ae.whatIs
+            }), le.whatIs.map((ee => (0, Je.jsx)("p", {
+              children: ee
+            }, ee)))]
+          }), (0, Je.jsxs)("section", {
             className: "GamePageContentSection",
-            children: [(0, NP.jsx)("h2", {
-              children: sP.howToPlay
-            }), AP.howToPlay.map((PP => (0, NP.jsx)("p", {
-              children: PP
-            }, PP)))]
-          }), (0, NP.jsxs)("section", {
+            children: [(0, Je.jsx)("h2", {
+              children: ae.howToPlay
+            }), le.howToPlay.map((ee => (0, Je.jsx)("p", {
+              children: ee
+            }, ee)))]
+          }), (0, Je.jsxs)("section", {
             className: "GamePageContentSection",
-            children: [(0, NP.jsx)("h2", {
-              children: sP.features
-            }), (0, NP.jsx)("ul", {
-              children: AP.features.map((PP => (0, NP.jsx)("li", {
-                children: PP
-              }, PP)))
+            children: [(0, Je.jsx)("h2", {
+              children: ae.features
+            }), (0, Je.jsx)("ul", {
+              children: le.features.map((ee => (0, Je.jsx)("li", {
+                children: ee
+              }, ee)))
             })]
-          }), (0, NP.jsxs)("aside", {
+          }), (0, Je.jsxs)("aside", {
             className: "GamePageContentSection",
-            children: [(0, NP.jsx)("h2", {
-              children: sP.tips
-            }), (0, NP.jsx)("ul", {
-              children: AP.tips.map((PP => (0, NP.jsx)("li", {
-                children: PP
-              }, PP)))
+            children: [(0, Je.jsx)("h2", {
+              children: ae.tips
+            }), (0, Je.jsx)("ul", {
+              children: le.tips.map((ee => (0, Je.jsx)("li", {
+                children: ee
+              }, ee)))
             })]
-          }), (0, NP.jsxs)("section", {
+          }), (0, Je.jsxs)("section", {
             className: "GamePageContentSection GamePageContentFaq",
-            children: [(0, NP.jsx)("h2", {
-              children: sP.faq
-            }), AP.faq.map((PP => {
+            children: [(0, Je.jsx)("h2", {
+              children: ae.faq
+            }), le.faq.map((ee => {
               let {
-                question: JP,
-                answer: RP
-              } = PP;
-              return (0, NP.jsxs)("div", {
+                question: Qe,
+                answer: je
+              } = ee;
+              return (0, Je.jsxs)("div", {
                 className: "GamePageContentFaqItem",
-                children: [(0, NP.jsx)("h3", {
-                  children: JP
-                }), (0, NP.jsx)("p", {
-                  children: RP
+                children: [(0, Je.jsx)("h3", {
+                  children: Qe
+                }), (0, Je.jsx)("p", {
+                  children: je
                 })]
-              }, JP)
+              }, Qe)
             }))]
-          }), GP.length > 0 && (0, NP.jsxs)("nav", {
+          }), ne.length > 0 && (0, Je.jsxs)("nav", {
             className: "GamePageContentSection GamePageContentSimilarGamesSection",
-            children: [(0, NP.jsx)("h2", {
-              children: sP.similarGames
-            }), (0, NP.jsx)("ul", {
+            children: [(0, Je.jsx)("h2", {
+              children: ae.similarGames
+            }), (0, Je.jsx)("ul", {
               className: "GamePageContentSimilarGames",
-              children: GP.map((PP => (0, NP.jsx)("li", {
-                children: (0, NP.jsx)(QP.e, {
+              children: ne.map((ee => (0, Je.jsx)("li", {
+                children: (0, Je.jsx)(ke.d, {
                   source: {
                     type: "game",
-                    gameNameWithVariation: PP
+                    gameNameWithVariation: ee
                   },
                   entrySource: "other",
                   gameWidth: "100%",
                   useLongRatio: !0
                 })
-              }, PP)))
+              }, ee)))
             })]
           })]
         })
       })
     }
-    var MP = RP(1706),
-      UP = RP(115),
-      tP = RP(1364),
-      bP = RP(37194),
-      VP = RP(2025),
-      EP = RP(1871),
-      uP = RP(1857),
-      PJ = RP(1965),
-      JJ = RP(1809),
-      RJ = RP(1658),
-      AJ = RP(39870),
-      fJ = RP(792),
-      sJ = RP(779),
-      SJ = RP(457),
-      GJ = RP(1316),
-      lJ = RP(1890),
-      wJ = RP(4233),
-      IJ = RP(16),
-      gJ = RP(4088),
-      jJ = RP(143),
-      vJ = RP(4070),
-      yJ = RP(433),
-      zJ = RP(8567),
-      pJ = RP(2753);
+    var Xe = je(1676),
+      xe = je(117),
+      Ee = je(1336),
+      Ve = je(37190),
+      ue = je(2014),
+      Ze = je(1863),
+      De = je(1850),
+      eQ = je(1948),
+      QQ = je(1796),
+      jQ = je(1638),
+      lQ = je(39832),
+      MQ = je(762),
+      aQ = je(746),
+      RQ = je(450),
+      nQ = je(1288),
+      YQ = je(1876),
+      rQ = je(4234),
+      oQ = je(20),
+      KQ = je(4080),
+      iQ = je(145),
+      AQ = je(4067),
+      wQ = je(430),
+      fQ = je(8528),
+      NQ = je(2703);
 
-    function xJ(PP) {
+    function PQ(ee) {
       let {
-        preview: JP,
-        isBroken: RP
-      } = PP;
-      const AP = null === JP ? null : (0, sP.d)(JP, "small"),
-        SP = (0, fP.f)(null !== AP && void 0 !== AP ? AP : sP.o);
-      return null === JP ? (0, NP.jsx)("div", {
-        className: yP()("FeaturedGamesPopupSlotThumbnail FeaturedGamesPopupSlotThumbnailEmpty", {
-          FeaturedGamesPopupSlotThumbnailBroken: RP
+        preview: Qe,
+        isBroken: je
+      } = ee;
+      const le = null === Qe ? null : (0, ae.g)(Qe, "small"),
+        Re = (0, Me.c)(null !== le && void 0 !== le ? le : ae.r);
+      return null === Qe ? (0, Je.jsx)("div", {
+        className: we()("FeaturedGamesPopupSlotThumbnail FeaturedGamesPopupSlotThumbnailEmpty", {
+          FeaturedGamesPopupSlotThumbnailBroken: je
         }),
-        children: (0, NP.jsx)(MP.b, {
-          name: RP ? "triangle-exclamation" : "star"
+        children: (0, Je.jsx)(Xe.e, {
+          name: je ? "triangle-exclamation" : "star"
         })
-      }) : (0, NP.jsx)("div", {
-        className: yP()("FeaturedGamesPopupSlotThumbnail", GP.j),
-        style: (0, GP.f)(SP),
+      }) : (0, Je.jsx)("div", {
+        className: we()("FeaturedGamesPopupSlotThumbnail", ne.h),
+        style: (0, ne.e)(Re),
         role: "img",
-        "aria-label": JP.name,
-        children: (0, NP.jsx)(GP.e, {
-          image: SP
+        "aria-label": Qe.name,
+        children: (0, Je.jsx)(ne.d, {
+          image: Re
         })
       })
     }
 
-    function LJ(PP) {
+    function mQ(ee) {
       let {
-        schematicId: JP,
-        gameName: RP
-      } = PP;
+        schematicId: Qe,
+        gameName: je
+      } = ee;
       const {
-        userContext: fP
-      } = (0, nP.e)(), sP = (0, pJ.d)(), [SP, GP] = (0, pP.useState)(null), [lP, wP] = (0, pP.useState)(null), [IP, gP] = (0, pP.useState)(!1), vP = (0, pP.useCallback)((() => {
-        wP(null), WP.e.getFeaturedGames(fP).then((PP => {
-          sP.current && GP(PP.slots)
-        })).catch((PP => {
-          console.error("Failed to get featured games", PP), sP.current && wP("Failed to load featured games")
+        userContext: Me
+      } = (0, ve.c)(), ae = (0, NQ.b)(), [Re, ne] = (0, Ne.useState)(null), [Ye, re] = (0, Ne.useState)(null), [oe, Ke] = (0, Ne.useState)(!1), Ae = (0, Ne.useCallback)((() => {
+        re(null), Be.b.getFeaturedGames(Me).then((ee => {
+          ae.current && ne(ee.slots)
+        })).catch((ee => {
+          console.error("Failed to get featured games", ee), ae.current && re("Failed to load featured games")
         }))
-      }), [fP, sP]);
-      (0, pP.useEffect)((() => {
-        vP()
-      }), [vP]);
-      const yP = (PP, JP) => {
-        IP || (gP(!0), WP.e.setFeaturedGame(fP, PP, JP).then((() => {
-          sP.current && vP()
-        })).catch((PP => {
-          console.error("Failed to set featured game", PP), sP.current && wP("Failed to update the featured slot")
+      }), [Me, ae]);
+      (0, Ne.useEffect)((() => {
+        Ae()
+      }), [Ae]);
+      const we = (ee, Qe) => {
+        oe || (Ke(!0), Be.b.setFeaturedGame(Me, ee, Qe).then((() => {
+          ae.current && Ae()
+        })).catch((ee => {
+          console.error("Failed to set featured game", ee), ae.current && re("Failed to update the featured slot")
         })).finally((() => {
-          sP.current && gP(!1)
+          ae.current && Ke(!1)
         })))
       };
-      return (0, NP.jsxs)("div", {
+      return (0, Je.jsxs)("div", {
         className: "FeaturedGamesPopupBody",
-        children: [(0, NP.jsx)("h1", {
+        children: [(0, Je.jsx)("h1", {
           className: "FeaturedGamesPopupTitle",
           children: "Featured Games"
-        }), !SP && !lP && (0, NP.jsx)("div", {
+        }), !Re && !Ye && (0, Je.jsx)("div", {
           className: "FeaturedGamesPopupLoader",
-          children: (0, NP.jsx)(rP.b, {})
-        }), lP && (0, NP.jsx)("div", {
+          children: (0, Je.jsx)(Te.d, {})
+        }), Ye && (0, Je.jsx)("div", {
           className: "FeaturedGamesPopupError",
-          children: lP
-        }), SP && (0, NP.jsxs)(NP.Fragment, {
-          children: [(0, NP.jsx)("div", {
+          children: Ye
+        }), Re && (0, Je.jsxs)(Je.Fragment, {
+          children: [(0, Je.jsx)("div", {
             className: "FeaturedGamesPopupSlots",
-            children: SP.map((PP => {
-              const RP = PP.schematicId === JP,
-                fP = null === PP.schematicId,
+            children: Re.map((ee => {
+              const je = ee.schematicId === Qe,
+                Me = null === ee.schematicId,
                 {
-                  categoryGroup: sP
-                } = AP.V[PP.slotId];
-              return (0, NP.jsxs)("div", {
+                  categoryGroup: ae
+                } = le.T[ee.slotId];
+              return (0, Je.jsxs)("div", {
                 className: "FeaturedGamesPopupSlot",
-                children: [(0, NP.jsx)(xJ, {
-                  preview: PP.preview,
-                  isBroken: !fP
-                }), (0, NP.jsxs)("div", {
+                children: [(0, Je.jsx)(PQ, {
+                  preview: ee.preview,
+                  isBroken: !Me
+                }), (0, Je.jsxs)("div", {
                   className: "FeaturedGamesPopupSlotText",
-                  children: [(0, NP.jsxs)("div", {
+                  children: [(0, Je.jsxs)("div", {
                     className: "FeaturedGamesPopupSlotLabel",
-                    children: [(0, AP.wb)(sP), " \xb7 position", " ", (0, AP.X)(PP.slotId, AP.Wb) + 1, " of", " ", (0, AP.Ub)(sP, AP.Wb)]
-                  }), fP && (0, NP.jsx)("div", {
+                    children: [(0, le.ub)(ae), " \xb7 position", " ", (0, le.W)(ee.slotId, le.Ub) + 1, " of", " ", (0, le.Tb)(ae, le.Ub)]
+                  }), Me && (0, Je.jsx)("div", {
                     className: "FeaturedGamesPopupSlotEmpty",
                     children: "Empty"
-                  }), !fP && null !== PP.preview && (0, NP.jsx)("div", {
+                  }), !Me && null !== ee.preview && (0, Je.jsx)("div", {
                     className: "FeaturedGamesPopupSlotGame",
-                    children: PP.preview.name
-                  }), !fP && null === PP.preview && (0, NP.jsxs)("div", {
+                    children: ee.preview.name
+                  }), !Me && null === ee.preview && (0, Je.jsxs)("div", {
                     className: "FeaturedGamesPopupSlotMissing",
-                    children: [(0, NP.jsx)(MP.b, {
+                    children: [(0, Je.jsx)(Xe.e, {
                       name: "triangle-exclamation"
                     }), " Pinned game is no longer published"]
                   })]
-                }), (0, NP.jsxs)("div", {
+                }), (0, Je.jsxs)("div", {
                   className: "FeaturedGamesPopupSlotActions",
-                  children: [fP && (0, NP.jsxs)(jP.m, {
+                  children: [Me && (0, Je.jsxs)(ie.w, {
                     className: "FeaturedGamesPopupSlotButton",
                     onClick: () => {
-                      yP(PP.slotId, JP)
+                      we(ee.slotId, Qe)
                     },
-                    disabled: IP,
-                    children: [(0, NP.jsx)(MP.b, {
+                    disabled: oe,
+                    children: [(0, Je.jsx)(Xe.e, {
                       name: "star"
                     }), " Feature here"]
-                  }), !fP && !RP && (0, NP.jsxs)(jP.O, {
+                  }), !Me && !je && (0, Je.jsxs)(ie.$, {
                     className: "FeaturedGamesPopupSlotButton",
                     onClick: () => {
-                      yP(PP.slotId, JP)
+                      we(ee.slotId, Qe)
                     },
-                    disabled: IP,
-                    children: [(0, NP.jsx)(MP.b, {
+                    disabled: oe,
+                    children: [(0, Je.jsx)(Xe.e, {
                       name: "star"
                     }), " Replace"]
-                  }), !fP && (0, NP.jsxs)(jP.J, {
+                  }), !Me && (0, Je.jsxs)(ie.T, {
                     className: "FeaturedGamesPopupSlotButton",
                     onClick: () => {
-                      yP(PP.slotId, null)
+                      we(ee.slotId, null)
                     },
-                    disabled: IP,
-                    children: [(0, NP.jsx)(MP.b, {
+                    disabled: oe,
+                    children: [(0, Je.jsx)(Xe.e, {
                       name: "xmark"
                     }), " Clear"]
                   })]
                 })]
-              }, PP.slotId)
+              }, ee.slotId)
             }))
-          }), (0, NP.jsx)("p", {
+          }), (0, Je.jsx)("p", {
             className: "FeaturedGamesPopupHint",
             children: "A game leaves its slot once it ranks higher on its own."
           })]
         })]
       })
     }
-    var HJ = RP(6404),
-      ZJ = RP(6235),
-      nJ = RP(5610);
-    const DJ = 8,
-      TJ = 12;
+    var pQ = je(6398),
+      cQ = je(6231),
+      vQ = je(5582);
+    const SQ = 8,
+      hQ = 12;
 
-    function hJ(PP) {
+    function GQ(ee) {
       let {
-        customLobbies: JP,
-        favouriteLobbies: RP,
-        toggleLikeLobby: AP,
-        showReport: fP
-      } = PP;
-      const [sP, SP] = (0, pP.useState)(DJ);
-      return (0, pP.useEffect)((() => {
-        if (sP >= JP.length) return;
-        let PP = !0;
-        return (0, nJ.g)().then((() => {
-          PP && SP(sP + TJ)
+        customLobbies: Qe,
+        favouriteLobbies: je,
+        toggleLikeLobby: le,
+        showReport: Me
+      } = ee;
+      const [ae, Re] = (0, Ne.useState)(SQ);
+      return (0, Ne.useEffect)((() => {
+        if (ae >= Qe.length) return;
+        let ee = !0;
+        return (0, vQ.f)().then((() => {
+          ee && Re(ae + hQ)
         })), () => {
-          PP = !1
+          ee = !1
         }
-      }), [sP, JP.length]), (0, NP.jsx)(NP.Fragment, {
-        children: JP.slice(0, sP).map((PP => (0, NP.jsx)(ZJ.c, {
-          customLobby: PP,
-          favouriteLobbies: RP,
-          toggleLikeLobby: AP,
-          showReport: fP
-        }, PP.name)))
+      }), [ae, Qe.length]), (0, Je.jsx)(Je.Fragment, {
+        children: Qe.slice(0, ae).map((ee => (0, Je.jsx)(cQ.i, {
+          customLobby: ee,
+          favouriteLobbies: je,
+          toggleLikeLobby: le,
+          showReport: Me
+        }, ee.name)))
       })
     }
-    var aJ = RP(6242),
-      YJ = RP(6259),
-      iJ = RP(6222),
-      WJ = RP(5751),
-      mJ = RP(6356),
-      OJ = RP(11308);
-    var rJ = RP(416);
-    const XJ = {
-      skyblock: [RP(39891).b]
+    var FQ = je(6234),
+      gQ = je(6249),
+      tQ = je(6202),
+      BQ = je(5717),
+      zQ = je(6353),
+      LQ = je(11311);
+    var TQ = je(409);
+    const UQ = {
+      skyblock: [je(39863).c]
     };
-    var oJ = RP(766);
-    const NJ = {
+    var qQ = je(735);
+    const JQ = {
       listedVariations: null,
-      backgroundImage: sP.o,
+      backgroundImage: ae.r,
       badges: [],
       category: null,
       title: null,
@@ -618,393 +618,393 @@ export const modules = {
       countdownInformation: null
     };
 
-    function cJ(PP, JP) {
-      const RP = jJ.i[PP.schematicId];
+    function WQ(ee, Qe) {
+      const je = iQ.f[ee.schematicId];
       return {
         listedVariations: [],
-        backgroundImage: (0, sP.d)(PP, "large"),
+        backgroundImage: (0, ae.g)(ee, "large"),
         badges: [],
-        category: PP.gameCategory,
-        title: void 0 !== (null === RP || void 0 === RP ? void 0 : RP.title) ? JP(RP.title) : PP.name,
+        category: ee.gameCategory,
+        title: void 0 !== (null === je || void 0 === je ? void 0 : je.title) ? Qe(je.title) : ee.name,
         variationTitle: null,
-        description: void 0 !== (null === RP || void 0 === RP ? void 0 : RP.description) ? JP(RP.description) : PP.description,
-        ownerSocialPreviewWithoutLocation: "owner" in PP ? PP.owner : null,
-        ccu: PP.ccu,
-        favourites: PP.favourites,
+        description: void 0 !== (null === je || void 0 === je ? void 0 : je.description) ? Qe(je.description) : ee.description,
+        ownerSocialPreviewWithoutLocation: "owner" in ee ? ee.owner : null,
+        ccu: ee.ccu,
+        favourites: ee.favourites,
         isFavourite: null,
-        useRejoinLastLobbyButton: "persistWorld" in PP ? PP.persistWorld : null,
+        useRejoinLastLobbyButton: "persistWorld" in ee ? ee.persistWorld : null,
         showWorldsInsteadOfCustomLobbies: !1,
         canCreateCustomLobbies: !0,
         countdownInformation: null
       }
     }
 
-    function FJ(PP) {
-      var JP, RP, AP;
-      return null !== (JP = null !== (RP = (0, rJ.k)() ? function(PP) {
-        for (const [JP, RP] of Object.entries(XJ)) {
-          const AP = [JP, ...RP.map((PP => (0, SJ.dc)(JP, PP)))];
-          if (AP.includes(PP)) return AP
+    function CQ(ee) {
+      var Qe, je, le;
+      return null !== (Qe = null !== (je = (0, TQ.k)() ? function(ee) {
+        for (const [Qe, je] of Object.entries(UQ)) {
+          const le = [Qe, ...je.map((ee => (0, RQ.bc)(Qe, ee)))];
+          if (le.includes(ee)) return le
         }
         return null
-      }(PP) : null) && void 0 !== RP ? RP : null === (AP = jJ.e[PP]) || void 0 === AP ? void 0 : AP.listedVariations) && void 0 !== JP ? JP : null
+      }(ee) : null) && void 0 !== je ? je : null === (le = iQ.d[ee]) || void 0 === le ? void 0 : le.listedVariations) && void 0 !== Qe ? Qe : null
     }
-    const kJ = (0, vJ.d)() ? (0, pP.lazy)((() => Promise.all([RP.e(284), RP.e(346), RP.e(283), RP.e(291), RP.e(257)]).then((() => RP(55252))))) : null;
+    const yQ = (0, AQ.d)() ? (0, Ne.lazy)((() => Promise.all([je.e(284), je.e(346), je.e(283), je.e(291), je.e(257)]).then((() => je(54904))))) : null;
 
-    function qJ() {
+    function IQ() {
       const {
-        gameNameWithVariation: PP
-      } = (0, EP.A)();
-      if ((0, pP.useEffect)(WJ.r, []), PP && (0, fJ.o)(PP)) return (0, NP.jsx)(eJ, {
-        urlId: PP
-      }, PP);
-      const JP = PP && (0, sJ.o)(PP) ? PP : "firstParty";
-      return (0, NP.jsx)(KJ, {}, JP)
+        gameNameWithVariation: ee
+      } = (0, Ze.z)();
+      if ((0, Ne.useEffect)(BQ.u, []), ee && (0, MQ.t)(ee)) return (0, Je.jsx)(HQ, {
+        urlId: ee
+      }, ee);
+      const Qe = ee && (0, aQ.j)(ee) ? ee : "firstParty";
+      return (0, Je.jsx)(bQ, {}, Qe)
     }
 
-    function eJ(PP) {
+    function HQ(ee) {
       let {
-        urlId: JP
-      } = PP;
+        urlId: Qe
+      } = ee;
       const {
-        t: RP
-      } = (0, lP.A)(), {
-        userContext: AP,
-        isUserContextUpdating: fP
-      } = (0, nP.e)(), sP = (0, pP.useMemo)((() => (0, VP.h)(JP)), [JP]);
-      (0, pP.useMemo)((() => {
-        if (null === sP) return;
-        const PP = tP.userContextManager.peekCurrentUserContext();
-        (null !== PP ? WP.e.getGame(PP, sP.schematicId) : tP.userContextManager.getCurrentUserContext().then((PP => WP.e.getGame(PP, sP.schematicId)))).catch((PP => {
-          null === (0, WP.i)(PP) && console.error(`Failed to get the custom game ${sP.schematicId}`, PP), (0, VP.g)(JP)
+        t: je
+      } = (0, Ye.F)(), {
+        userContext: le,
+        isUserContextUpdating: Me
+      } = (0, ve.c)(), ae = (0, Ne.useMemo)((() => (0, ue.j)(Qe)), [Qe]);
+      (0, Ne.useMemo)((() => {
+        if (null === ae) return;
+        const ee = Ee.userContextManager.peekCurrentUserContext();
+        (null !== ee ? Be.b.getGame(ee, ae.schematicId) : Ee.userContextManager.getCurrentUserContext().then((ee => Be.b.getGame(ee, ae.schematicId)))).catch((ee => {
+          null === (0, Be.e)(ee) && console.error(`Failed to get the custom game ${ae.schematicId}`, ee), (0, ue.i)(Qe)
         }))
-      }), [sP, JP]);
-      const [SP, GP] = (0, pP.useState)(null), wP = (0, bP.b)();
-      (0, pP.useEffect)((() => {
-        if (null !== sP || fP) return;
-        let PP = !0;
-        return WP.e.getGameByUrlId(AP, JP).then((AP => {
-          PP && (AP.takenDown ? dJ(RP, AP) : GP({
-            urlId: JP,
-            game: AP
+      }), [ae, Qe]);
+      const [Re, ne] = (0, Ne.useState)(null), re = (0, Ve.c)();
+      (0, Ne.useEffect)((() => {
+        if (null !== ae || Me) return;
+        let ee = !0;
+        return Be.b.getGameByUrlId(le, Qe).then((le => {
+          ee && (le.takenDown ? sQ(je, le) : ne({
+            urlId: Qe,
+            game: le
           }))
-        })).catch((AP => {
-          const fP = null !== (0, WP.i)(AP);
-          fP || console.error(`Failed to find the custom game with urlId ${JP}`, AP), PP && (fP ? dJ(RP, null) : (0, uP.navigateToHomePage)())
+        })).catch((le => {
+          const Me = null !== (0, Be.e)(le);
+          Me || console.error(`Failed to find the custom game with urlId ${Qe}`, le), ee && (Me ? sQ(je, null) : (0, De.navigateToHomePage)())
         })), () => {
-          PP = !1
+          ee = !1
         }
-      }), [JP, sP, fP, AP, RP]);
-      const IP = null !== sP && void 0 !== sP ? sP : (null === SP || void 0 === SP ? void 0 : SP.urlId) === JP ? SP.game : null;
-      return null === IP ? (0, NP.jsx)(rP.b, {}) : wP ? (0, NP.jsx)(KJ, {
-        gameNameWithVariation: (0, sJ.z)(IP.schematicId),
-        knownCustomGame: IP
-      }, IP.schematicId) : null
+      }), [Qe, ae, Me, le, je]);
+      const oe = null !== ae && void 0 !== ae ? ae : (null === Re || void 0 === Re ? void 0 : Re.urlId) === Qe ? Re.game : null;
+      return null === oe ? (0, Je.jsx)(Te.d, {}) : re ? (0, Je.jsx)(bQ, {
+        gameNameWithVariation: (0, aQ.v)(oe.schematicId),
+        knownCustomGame: oe
+      }, oe.schematicId) : null
     }
 
-    function dJ(PP, JP) {
-      (0, uP.navigateToHomePage)(), (0, OJ.g)(PP, JP)
+    function sQ(ee, Qe) {
+      (0, De.navigateToHomePage)(), (0, LQ.e)(ee, Qe)
     }
 
-    function KJ(PP) {
-      var JP, RP, SP, vP, iP, mP, OP, rP;
+    function bQ(ee) {
+      var Qe, je, Re, Ae, te, ze, Le, Te;
       let {
-        gameNameWithVariation: oP,
-        knownCustomGame: cP = null
-      } = PP;
+        gameNameWithVariation: qe,
+        knownCustomGame: We = null
+      } = ee;
       const {
-        t: FP
-      } = (0, lP.A)();
-      (0, gJ.h)();
-      const qP = (0, gJ.l)(),
+        t: Ce
+      } = (0, Ye.F)();
+      (0, KQ.f)();
+      const Ie = (0, KQ.j)(),
         {
-          userContext: dP,
-          isUserContextUpdating: KP
-        } = (0, nP.e)(),
-        BP = (0, iJ.g)(),
-        QP = (0, uP.useNavigatePreserveSearch)(),
-        tP = (0, EP.A)(),
-        bP = (0, pP.useMemo)((() => oP ? {
-          gameNameWithVariation: oP
-        } : tP), [oP, tP]),
-        VP = (0, wJ.k)(bP),
-        JJ = (0, pP.useMemo)((() => {
-          const PP = function(PP) {
-            var JP, RP;
-            const AP = FJ(PP);
-            if (!AP || 0 === AP.length || AP.includes(PP)) return PP;
-            const fP = wP.h.getItem((0, LP.k)(PP));
-            if (fP && AP.includes(fP)) return fP;
-            return null !== (JP = null === (RP = jJ.e[PP]) || void 0 === RP ? void 0 : RP.defaultListedVariation) && void 0 !== JP ? JP : AP[0]
-          }(VP.gameNameWithVariation);
-          return PP === VP.gameNameWithVariation ? VP : {
-            ...VP,
-            gameNameWithVariation: PP
+          userContext: se,
+          isUserContextUpdating: be
+        } = (0, ve.c)(),
+        de = (0, tQ.c)(),
+        ke = (0, De.useNavigatePreserveSearch)(),
+        Ee = (0, Ze.z)(),
+        Ve = (0, Ne.useMemo)((() => qe ? {
+          gameNameWithVariation: qe
+        } : Ee), [qe, Ee]),
+        ue = (0, rQ.r)(Ve),
+        QQ = (0, Ne.useMemo)((() => {
+          const ee = function(ee) {
+            var Qe, je;
+            const le = CQ(ee);
+            if (!le || 0 === le.length || le.includes(ee)) return ee;
+            const Me = re.i.getItem((0, me.j)(ee));
+            if (Me && le.includes(Me)) return Me;
+            return null !== (Qe = null === (je = iQ.d[ee]) || void 0 === je ? void 0 : je.defaultListedVariation) && void 0 !== Qe ? Qe : le[0]
+          }(ue.gameNameWithVariation);
+          return ee === ue.gameNameWithVariation ? ue : {
+            ...ue,
+            gameNameWithVariation: ee
           }
-        }), [VP]);
-      (0, pP.useEffect)((() => {
-        const PP = VP.gameNameWithVariation;
-        JJ.gameNameWithVariation !== PP && PP !== (0, SJ.ec)(PP) && QP((0, eP.B)(JJ.gameNameWithVariation), {
+        }), [ue]);
+      (0, Ne.useEffect)((() => {
+        const ee = ue.gameNameWithVariation;
+        QQ.gameNameWithVariation !== ee && ee !== (0, RQ.dc)(ee) && ke((0, He.u)(QQ.gameNameWithVariation), {
           replace: !0
         })
-      }), [JJ.gameNameWithVariation, VP.gameNameWithVariation, QP]);
-      const [fJ, vJ] = (0, pP.useState)(""), pJ = pP.useRef(null), [xJ, nJ] = (0, pP.useState)(), DJ = (0, sJ.o)(JJ.gameNameWithVariation), TJ = (0, pP.useMemo)((() => DJ ? null : function(PP, JP, RP) {
-        var AP, fP;
-        const SP = jJ.e[PP];
-        return (0, oJ.J)(SP) ? null : {
-          listedVariations: FJ(PP),
-          backgroundImage: (0, sP.h)(PP, (0, sP.b)(SP)),
-          badges: (0, IP.filterBadges)(SP.badges),
-          category: SP.type,
-          title: RP(SP.title),
-          variationTitle: SP.variationTitle ? RP(SP.variationTitle) : null,
-          description: RP(SP.description),
+      }), [QQ.gameNameWithVariation, ue.gameNameWithVariation, ke]);
+      const [MQ, AQ] = (0, Ne.useState)(""), NQ = Ne.useRef(null), [PQ, vQ] = (0, Ne.useState)(), SQ = (0, aQ.j)(QQ.gameNameWithVariation), hQ = (0, Ne.useMemo)((() => SQ ? null : function(ee, Qe, je) {
+        var le, Me;
+        const Re = iQ.d[ee];
+        return (0, qQ.F)(Re) ? null : {
+          listedVariations: CQ(ee),
+          backgroundImage: (0, ae.m)(ee, (0, ae.e)(Re)),
+          badges: (0, oe.filterBadges)(Re.badges),
+          category: Re.type,
+          title: je(Re.title),
+          variationTitle: Re.variationTitle ? je(Re.variationTitle) : null,
+          description: je(Re.description),
           ownerSocialPreviewWithoutLocation: null,
-          ccu: null !== JP ? null !== (AP = JP[PP]) && void 0 !== AP ? AP : 0 : null,
+          ccu: null !== Qe ? null !== (le = Qe[ee]) && void 0 !== le ? le : 0 : null,
           favourites: null,
           isFavourite: null,
-          useRejoinLastLobbyButton: SP.useRejoinLastLobbyButton,
-          showWorldsInsteadOfCustomLobbies: SP.showWorldsInsteadOfCustomLobbies,
-          canCreateCustomLobbies: null === (fP = SP.canCreateCustomLobbies) || void 0 === fP || fP,
-          countdownInformation: (0, LP.h)(PP)
+          useRejoinLastLobbyButton: Re.useRejoinLastLobbyButton,
+          showWorldsInsteadOfCustomLobbies: Re.showWorldsInsteadOfCustomLobbies,
+          canCreateCustomLobbies: null === (Me = Re.canCreateCustomLobbies) || void 0 === Me || Me,
+          countdownInformation: (0, me.h)(ee)
         }
-      }(JJ.gameNameWithVariation, qP, FP)), [DJ, JJ.gameNameWithVariation, qP, FP]), [WJ, OJ] = (0, pP.useState)(!1), [rJ, XJ] = (0, pP.useState)(null), [qJ, eJ] = (0, pP.useState)((() => cP ? cJ(cP, FP) : NJ)), KJ = null !== TJ && void 0 !== TJ ? TJ : qJ, [QJ] = (0, pP.useState)(KJ === NJ), CJ = (0, fP.f)(KJ.backgroundImage, {
+      }(QQ.gameNameWithVariation, Ie, Ce)), [SQ, QQ.gameNameWithVariation, Ie, Ce]), [BQ, LQ] = (0, Ne.useState)(!1), [TQ, UQ] = (0, Ne.useState)(null), [IQ, HQ] = (0, Ne.useState)((() => We ? WQ(We, Ce) : JQ)), bQ = null !== hQ && void 0 !== hQ ? hQ : IQ, [kQ] = (0, Ne.useState)(bQ === JQ), OQ = (0, Me.c)(bQ.backgroundImage, {
         keepPrevious: !0,
         decode: !0
       }), {
-        recentlyPlayedPublicLobbies: MJ,
-        recentlyPlayedCustomLobbies: UJ
-      } = (0, pP.useMemo)((() => function(PP, JP, RP, AP) {
-        var fP;
-        const sP = PP => {
-            const RP = (0, sJ.u)(PP),
-              AP = JP.find((JP => "custom" === JP.type ? JP.schematicId === RP : JP.gameNameWithVariation === PP));
-            return AP ? [...AP.recentLobbies] : []
+        recentlyPlayedPublicLobbies: XQ,
+        recentlyPlayedCustomLobbies: xQ
+      } = (0, Ne.useMemo)((() => function(ee, Qe, je, le) {
+        var Me;
+        const ae = ee => {
+            const je = (0, aQ.p)(ee),
+              le = Qe.find((Qe => "custom" === Qe.type ? Qe.schematicId === je : Qe.gameNameWithVariation === ee));
+            return le ? [...le.recentLobbies] : []
           },
-          SP = (0, IP.getRecentGameNameWithVariationLobbiesKey)(PP),
-          GP = null !== (fP = wP.h.getItem(SP)) && void 0 !== fP ? fP : [],
-          lP = [...sP(PP), ...GP],
-          gP = [];
-        for (const wP of lP)(0, yJ.O)(wP) && !gP.includes(wP) && gP.push(wP);
-        let jP = lP;
-        if (RP) {
-          const PP = sP("classic_worlds"),
-            JP = lP.filter((JP => !PP.includes(JP)));
-          jP = [...PP, ...JP]
+          Re = (0, oe.getRecentGameNameWithVariationLobbiesKey)(ee),
+          ne = null !== (Me = re.i.getItem(Re)) && void 0 !== Me ? Me : [],
+          Ye = [...ae(ee), ...ne],
+          Ke = [];
+        for (const re of Ye)(0, wQ.J)(re) && !Ke.includes(re) && Ke.push(re);
+        let ie = Ye;
+        if (je) {
+          const ee = ae("classic_worlds"),
+            Qe = Ye.filter((Qe => !ee.includes(Qe)));
+          ie = [...ee, ...Qe]
         }
-        const vP = [],
-          yP = !1 === AP ? [] : jP;
-        for (const wP of yP)(0, yJ.O)(wP) || vP.includes(wP) || vP.push(wP);
+        const Ae = [],
+          we = !1 === le ? [] : ie;
+        for (const re of we)(0, wQ.J)(re) || Ae.includes(re) || Ae.push(re);
         return {
-          recentlyPlayedPublicLobbies: gP,
-          recentlyPlayedCustomLobbies: vP
+          recentlyPlayedPublicLobbies: Ke,
+          recentlyPlayedCustomLobbies: Ae
         }
-      }(JJ.gameNameWithVariation, BP, KJ.showWorldsInsteadOfCustomLobbies, KJ.canCreateCustomLobbies)), [JJ.gameNameWithVariation, BP, KJ.showWorldsInsteadOfCustomLobbies, KJ.canCreateCustomLobbies]), [tJ, bJ] = (0, pP.useState)(!0), [VJ, EJ] = (0, pP.useState)([]), [uJ, PR] = (0, pP.useState)(null), [JR, RR] = (0, pP.useState)("explore"), AR = (0, pP.useRef)(!1), fR = (0, pP.useCallback)((PP => {
-        (0, xP.unstable_batchedUpdates)((() => {
-          nJ(PP), eJ((JP => ({
-            ...cJ(PP, FP),
-            isFavourite: JP.isFavourite
+      }(QQ.gameNameWithVariation, de, bQ.showWorldsInsteadOfCustomLobbies, bQ.canCreateCustomLobbies)), [QQ.gameNameWithVariation, de, bQ.showWorldsInsteadOfCustomLobbies, bQ.canCreateCustomLobbies]), [EQ, VQ] = (0, Ne.useState)(!0), [uQ, ZQ] = (0, Ne.useState)([]), [DQ, ej] = (0, Ne.useState)(null), [Qj, jj] = (0, Ne.useState)("explore"), lj = (0, Ne.useRef)(!1), Mj = (0, Ne.useCallback)((ee => {
+        (0, Pe.unstable_batchedUpdates)((() => {
+          vQ(ee), HQ((Qe => ({
+            ...WQ(ee, Ce),
+            isFavourite: Qe.isFavourite
           })))
         }))
-      }), [FP]);
-      (0, pP.useEffect)((() => {
-        null === IJ.e.get("gameEntrySource") && (0, IJ.m)("gameInformationPageDirect")
+      }), [Ce]);
+      (0, Ne.useEffect)((() => {
+        null === oQ.d.get("gameEntrySource") && (0, oQ.k)("gameInformationPageDirect")
       }), []);
-      const sR = (0, pP.useRef)(null);
-      (0, pP.useEffect)((() => {
-        const PP = PP => {
-            sR.current = PP.target instanceof Element ? PP.target.closest("a, button") : null
+      const aj = (0, Ne.useRef)(null);
+      (0, Ne.useEffect)((() => {
+        const ee = ee => {
+            aj.current = ee.target instanceof Element ? ee.target.closest("a, button") : null
           },
-          JP = PP => {
-            "Tab" === PP.key && (sR.current = null)
+          Qe = ee => {
+            "Tab" === ee.key && (aj.current = null)
           };
-        return document.addEventListener("pointerdown", PP, !0), document.addEventListener("keydown", JP, !0), () => {
-          document.removeEventListener("pointerdown", PP, !0), document.removeEventListener("keydown", JP, !0)
+        return document.addEventListener("pointerdown", ee, !0), document.addEventListener("keydown", Qe, !0), () => {
+          document.removeEventListener("pointerdown", ee, !0), document.removeEventListener("keydown", Qe, !0)
         }
-      }), []), (0, DP.e)("Enter", (PP => {
-        const JP = PP.target instanceof Element ? PP.target : null;
-        if (PP.defaultPrevented || null !== JP && void 0 !== JP && JP.closest("input, textarea, select")) return;
-        const RP = null === JP || void 0 === JP ? void 0 : JP.closest("a, button");
-        RP && RP !== sR.current || (PP.preventDefault(), pR())
-      })), (0, TP.e)(uP.navigateToHomePage);
-      const SR = MJ.length > 0 || UJ.length > 0,
-        GR = MJ[0],
-        lR = !KJ.useRejoinLastLobbyButton || 0 === MJ.length,
-        wR = DJ && null === KJ.ownerSocialPreviewWithoutLocation,
-        IR = dP.getPlayerName() === (null === xJ || void 0 === xJ || null === (JP = xJ.owner) || void 0 === JP ? void 0 : JP.name),
-        gR = null !== (RP = null === (SP = KJ.badges.find((PP => "event" === PP.type))) || void 0 === SP ? void 0 : SP.event) && void 0 !== RP ? RP : null,
-        jR = lR ? jP.j : jP.c,
-        vR = function(PP, JP, RP, AP) {
-          const fP = void 0 === JP || RP ? null : AP("homePage:rejoinLobbyNumber", {
-            number: JP
+      }), []), (0, Se.b)("Enter", (ee => {
+        const Qe = ee.target instanceof Element ? ee.target : null;
+        if (ee.defaultPrevented || null !== Qe && void 0 !== Qe && Qe.closest("input, textarea, select")) return;
+        const je = null === Qe || void 0 === Qe ? void 0 : Qe.closest("a, button");
+        je && je !== aj.current || (ee.preventDefault(), Nj())
+      })), (0, he.d)(De.navigateToHomePage);
+      const Rj = XQ.length > 0 || xQ.length > 0,
+        nj = XQ[0],
+        Yj = !bQ.useRejoinLastLobbyButton || 0 === XQ.length,
+        rj = SQ && null === bQ.ownerSocialPreviewWithoutLocation,
+        oj = se.getPlayerName() === (null === PQ || void 0 === PQ || null === (Qe = PQ.owner) || void 0 === Qe ? void 0 : Qe.name),
+        Kj = null !== (je = null === (Re = bQ.badges.find((ee => "event" === ee.type))) || void 0 === Re ? void 0 : Re.event) && void 0 !== je ? je : null,
+        ij = Yj ? ie.t : ie.i,
+        Aj = function(ee, Qe, je, le) {
+          const Me = void 0 === Qe || je ? null : le("homePage:rejoinLobbyNumber", {
+            number: Qe
           });
-          return PP.length > 0 ? {
-            target: PP,
-            label: AP("general:join"),
-            reserveLabel: fP
+          return ee.length > 0 ? {
+            target: ee,
+            label: le("general:join"),
+            reserveLabel: Me
           } : {
-            target: JP,
-            label: null !== fP && void 0 !== fP ? fP : AP("general:join"),
+            target: Qe,
+            label: null !== Me && void 0 !== Me ? Me : le("general:join"),
             reserveLabel: null
           }
-        }(fJ, GR, !lR, FP),
-        yR = (0, NP.jsx)(gP.g, {
-          tooltipInner: (0, NP.jsx)("div", {
-            children: FP("homePage:quickPlayInfo")
+        }(MQ, nj, !Yj, Ce),
+        wj = (0, Je.jsx)(Ke.g, {
+          tooltipInner: (0, Je.jsx)("div", {
+            children: Ce("homePage:quickPlayInfo")
           }),
           hoverOnly: !0,
-          children: (0, NP.jsx)(jR, {
+          children: (0, Je.jsx)(ij, {
             className: "GameInformationButton",
-            padDefaultFocus: lR,
+            padDefaultFocus: Yj,
             showPress: !0,
             onClick: () => {
-              pR()
+              Nj()
             },
-            children: (0, NP.jsxs)("div", {
+            children: (0, Je.jsxs)("div", {
               className: "GameInformationButtonInner",
-              children: [lR && (0, NP.jsxs)(NP.Fragment, {
-                children: [(0, NP.jsx)(MP.b, {
+              children: [Yj && (0, Je.jsxs)(Je.Fragment, {
+                children: [(0, Je.jsx)(Xe.e, {
                   name: "play"
                 }), " "]
-              }), FP("homePage:quickPlay")]
+              }), Ce("homePage:quickPlay")]
             })
           })
         });
-      (0, pP.useEffect)((() => {
-        if (!DJ || KP) return;
-        let PP = !0;
-        const JP = (0, sJ.u)(JJ.gameNameWithVariation);
-        return WP.e.getGame(dP, JP).then((JP => {
-          PP && (JP.takenDown ? XJ({
-            ownGame: JP
-          }) : fR(JP))
-        })).catch((JP => {
-          const RP = null !== (0, WP.i)(JP);
-          RP || console.error("Failed to get Custom Game information", JP), PP && (RP ? XJ({
+      (0, Ne.useEffect)((() => {
+        if (!SQ || be) return;
+        let ee = !0;
+        const Qe = (0, aQ.p)(QQ.gameNameWithVariation);
+        return Be.b.getGame(se, Qe).then((Qe => {
+          ee && (Qe.takenDown ? UQ({
+            ownGame: Qe
+          }) : Mj(Qe))
+        })).catch((Qe => {
+          const je = null !== (0, Be.e)(Qe);
+          je || console.error("Failed to get Custom Game information", Qe), ee && (je ? UQ({
             ownGame: null
-          }) : (0, uP.navigateToHomePage)())
-        })), WP.e.getFavouriteGames(dP).then((RP => {
-          PP && eJ((PP => ({
-            ...PP,
-            isFavourite: RP.includes(JP)
+          }) : (0, De.navigateToHomePage)())
+        })), Be.b.getFavouriteGames(se).then((je => {
+          ee && HQ((ee => ({
+            ...ee,
+            isFavourite: je.includes(Qe)
           })))
-        })).catch((JP => {
-          console.error("Failed to get favourite games", JP), PP && OJ(!0)
+        })).catch((Qe => {
+          console.error("Failed to get favourite games", Qe), ee && LQ(!0)
         })), () => {
-          PP = !1
+          ee = !1
         }
-      }), [DJ, KP, JJ.gameNameWithVariation, fR, dP]), (0, pP.useEffect)((() => {
-        null !== rJ && dJ(FP, rJ.ownGame)
-      }), [rJ, FP]);
-      const zR = !DJ && null === TJ;
+      }), [SQ, be, QQ.gameNameWithVariation, Mj, se]), (0, Ne.useEffect)((() => {
+        null !== TQ && sQ(Ce, TQ.ownGame)
+      }), [TQ, Ce]);
+      const fj = !SQ && null === hQ;
 
-      function pR(PP) {
-        (0, mJ.f)(), QP((0, HP.d)(JJ.gameNameWithVariation, PP))
-      }(0, pP.useEffect)((() => {
-        zR && (0, uP.navigateToHomePage)()
-      }), [zR]), (0, pP.useEffect)((() => {
-        if (!1 === KJ.canCreateCustomLobbies) return;
-        let PP = !0;
-        return null !== KJ.showWorldsInsteadOfCustomLobbies && !1 === KP && (bJ(!0), WP.e.getFavouriteLobbies(dP).then((PP => {
-          PR(PP)
-        })), WP.e.getOpenCustomLobbies(dP, {
-          gameNameWithVariation: KJ.showWorldsInsteadOfCustomLobbies ? "classic" : JJ.gameNameWithVariation,
-          onlyOwnedLobbies: "owned" === JR,
-          onlyFavouriteLobbies: "favourite" === JR
-        }).then((JP => {
-          PP && (0, xP.unstable_batchedUpdates)((() => {
-            EJ(JP), bJ(!1)
+      function Nj(ee) {
+        (0, zQ.g)(), ke((0, pe.b)(QQ.gameNameWithVariation, ee))
+      }(0, Ne.useEffect)((() => {
+        fj && (0, De.navigateToHomePage)()
+      }), [fj]), (0, Ne.useEffect)((() => {
+        if (!1 === bQ.canCreateCustomLobbies) return;
+        let ee = !0;
+        return null !== bQ.showWorldsInsteadOfCustomLobbies && !1 === be && (VQ(!0), Be.b.getFavouriteLobbies(se).then((ee => {
+          ej(ee)
+        })), Be.b.getOpenCustomLobbies(se, {
+          gameNameWithVariation: bQ.showWorldsInsteadOfCustomLobbies ? "classic" : QQ.gameNameWithVariation,
+          onlyOwnedLobbies: "owned" === Qj,
+          onlyFavouriteLobbies: "favourite" === Qj
+        }).then((Qe => {
+          ee && (0, Pe.unstable_batchedUpdates)((() => {
+            ZQ(Qe), VQ(!1)
           }))
-        })).catch((JP => {
-          console.error("Failed to get open custom lobbies", JP), PP && bJ(!1)
+        })).catch((Qe => {
+          console.error("Failed to get open custom lobbies", Qe), ee && VQ(!1)
         }))), () => {
-          PP = !1
+          ee = !1
         }
-      }), [KP, JJ, JR, KJ.showWorldsInsteadOfCustomLobbies, KJ.canCreateCustomLobbies, dP]);
-      const xR = (0, pP.useCallback)((async PP => {
+      }), [be, QQ, Qj, bQ.showWorldsInsteadOfCustomLobbies, bQ.canCreateCustomLobbies, se]);
+      const Pj = (0, Ne.useCallback)((async ee => {
           try {
-            if (!uJ) return;
-            uJ.includes(PP) ? (WP.e.unfavouriteLobby(dP, PP), PR(uJ.filter((JP => JP !== PP)))) : (WP.e.favouriteLobby(dP, PP).catch((PP => {
-              console.error("Failed to favourite lobby", PP)
-            })), PR([...uJ, PP]))
-          } catch (JP) {
-            console.error("Failed to like lobby", JP)
+            if (!DQ) return;
+            DQ.includes(ee) ? (Be.b.unfavouriteLobby(se, ee), ej(DQ.filter((Qe => Qe !== ee)))) : (Be.b.favouriteLobby(se, ee).catch((ee => {
+              console.error("Failed to favourite lobby", ee)
+            })), ej([...DQ, ee]))
+          } catch (Qe) {
+            console.error("Failed to like lobby", Qe)
           }
-        }), [dP, uJ]),
-        LR = (null === xJ || void 0 === xJ ? void 0 : xJ.schematicId) === (0, sJ.u)(VP.gameNameWithVariation) ? xJ : null,
-        HR = LR && (0, eP.I)(VP.gameNameWithVariation, (PP => FP(PP)), LR);
-      (0, PJ.f)(LR && (0, eP.B)(VP.gameNameWithVariation, LR));
-      const ZR = UP.featureFlags.canUseCustomLobbies && !0 === KJ.canCreateCustomLobbies,
-        nR = (0, NP.jsx)("div", {
+        }), [se, DQ]),
+        mj = (null === PQ || void 0 === PQ ? void 0 : PQ.schematicId) === (0, aQ.p)(ue.gameNameWithVariation) ? PQ : null,
+        pj = mj && (0, He.y)(ue.gameNameWithVariation, (ee => Ce(ee)), mj);
+      (0, eQ.g)(mj && (0, He.u)(ue.gameNameWithVariation, mj));
+      const cj = xe.featureFlags.canUseCustomLobbies && !0 === bQ.canCreateCustomLobbies,
+        vj = (0, Je.jsx)("div", {
           className: "GameInformationPageContentAnchor",
-          children: (0, NP.jsx)(CP, {
-            gameNameWithVariation: JJ.gameNameWithVariation
+          children: (0, Je.jsx)(Oe, {
+            gameNameWithVariation: QQ.gameNameWithVariation
           })
         });
-      return (0, NP.jsx)(NP.Fragment, {
-        children: (0, NP.jsxs)("article", {
-          className: yP()("GameInformation", {
-            GameInformationFadeIn: QJ,
-            GameInformationReleaseCountdown: "releaseCountdown" === (null === (vP = KJ.countdownInformation) || void 0 === vP ? void 0 : vP.type)
+      return (0, Je.jsx)(Je.Fragment, {
+        children: (0, Je.jsxs)("article", {
+          className: we()("GameInformation", {
+            GameInformationFadeIn: kQ,
+            GameInformationReleaseCountdown: "releaseCountdown" === (null === (Ae = bQ.countdownInformation) || void 0 === Ae ? void 0 : Ae.type)
           }),
-          children: [HR && (0, NP.jsx)(ZP.b, {
-            meta: HR
-          }), (0, NP.jsxs)("div", {
+          children: [pj && (0, Je.jsx)(ce.d, {
+            meta: pj
+          }), (0, Je.jsxs)("div", {
             className: "GameInformationInner",
-            children: [(0, NP.jsxs)("div", {
+            children: [(0, Je.jsxs)("div", {
               className: "GameInformationTop",
-              children: [(0, NP.jsxs)("div", {
+              children: [(0, Je.jsxs)("div", {
                 className: "GameInformationTopBackgroundContainer",
-                children: [(0, NP.jsx)("div", {
+                children: [(0, Je.jsx)("div", {
                   className: "GameInformationTopBackgroundColor"
-                }), (0, NP.jsx)("div", {
-                  className: yP()("GameInformationTopBackgroundImage", GP.j),
-                  style: (0, GP.f)(CJ),
-                  children: (0, NP.jsx)(GP.e, {
-                    image: CJ
+                }), (0, Je.jsx)("div", {
+                  className: we()("GameInformationTopBackgroundImage", ne.h),
+                  style: (0, ne.e)(OQ),
+                  children: (0, Je.jsx)(ne.d, {
+                    image: OQ
                   })
                 })]
-              }), (0, NP.jsxs)("div", {
+              }), (0, Je.jsxs)("div", {
                 className: "GameInformationTopLeft",
-                children: [(0, NP.jsx)(HJ.d, {}), (0, NP.jsxs)("div", {
+                children: [(0, Je.jsx)(pQ.b, {}), (0, Je.jsxs)("div", {
                   className: "GameInformationTopLeftBody",
-                  children: [(0, NP.jsxs)("div", {
+                  children: [(0, Je.jsxs)("div", {
                     className: "GameInformationHeader",
-                    children: [(0, NP.jsxs)("div", {
-                      className: yP()("GameInformationHeaderTagList", {
-                        GameInformationHeaderTagListPending: wR
+                    children: [(0, Je.jsxs)("div", {
+                      className: we()("GameInformationHeaderTagList", {
+                        GameInformationHeaderTagListPending: rj
                       }),
-                      children: [KJ.badges.map((PP => (0, NP.jsx)("div", {
-                        className: `GameInformationHeaderTag AnimFadeInScaleUp ${PP.type}`,
-                        children: (0, NP.jsx)(YP.c, {
-                          badge: PP
+                      children: [bQ.badges.map((ee => (0, Je.jsx)("div", {
+                        className: `GameInformationHeaderTag AnimFadeInScaleUp ${ee.type}`,
+                        children: (0, Je.jsx)(ge.b, {
+                          badge: ee
                         })
-                      }, PP.type))), DJ && (0, NP.jsx)("div", {
+                      }, ee.type))), SQ && (0, Je.jsx)("div", {
                         className: "GameInformationHeaderTag playerCrafted AnimFadeInScaleUp",
-                        children: (0, NP.jsx)(aP.d, {
-                          text: (0, AP.mb)({
+                        children: (0, Je.jsx)(Fe.e, {
+                          text: (0, le.nb)({
                             type: "playerCrafted"
                           })
                         })
-                      }), KJ.category && (0, NP.jsx)("div", {
+                      }), bQ.category && (0, Je.jsx)("div", {
                         className: "GameInformationHeaderTag CustomGameCategory AnimFadeInScaleUp",
-                        children: (0, NP.jsx)(aP.d, {
+                        children: (0, Je.jsx)(Fe.e, {
                           text: [{
-                            str: (0, AP.qb)(KJ.category).toUpperCase()
+                            str: (0, le.qb)(bQ.category).toUpperCase()
                           }]
                         })
-                      }), null !== KJ.ccu && (0, NP.jsxs)("div", {
+                      }), null !== bQ.ccu && (0, Je.jsxs)("div", {
                         className: "CustomGameChip CustomGameChipCcu AnimFadeIn",
-                        children: [(0, NP.jsx)(MP.b, {
+                        children: [(0, Je.jsx)(Xe.e, {
                           name: "user"
-                        }), (0, yJ.X)(KJ.ccu), " online"]
-                      }), null !== KJ.ownerSocialPreviewWithoutLocation && (0, NP.jsxs)("div", {
+                        }), (0, wQ.T)(bQ.ccu), " online"]
+                      }), null !== bQ.ownerSocialPreviewWithoutLocation && (0, Je.jsxs)("div", {
                         className: "CustomGameChip CustomGameChipOwner AnimFadeIn",
-                        children: [(0, NP.jsx)("span", {
+                        children: [(0, Je.jsx)("span", {
                           children: "Made by"
-                        }), (0, NP.jsx)(XP.f, {
+                        }), (0, Je.jsx)(Ue.d, {
                           playerSocialPreview: {
-                            ...KJ.ownerSocialPreviewWithoutLocation,
+                            ...bQ.ownerSocialPreviewWithoutLocation,
                             location: {
                               status: "offline"
                             }
@@ -1012,427 +1012,427 @@ export const modules = {
                           showLocation: !1,
                           linkToProfile: !0
                         })]
-                      }), wR && (0, NP.jsxs)("div", {
+                      }), rj && (0, Je.jsxs)("div", {
                         className: "CustomGameChip CustomGameChipOwner",
-                        children: [(0, NP.jsx)("span", {
+                        children: [(0, Je.jsx)("span", {
                           children: "Made by"
-                        }), (0, NP.jsx)("div", {
+                        }), (0, Je.jsx)("div", {
                           className: "CustomGameChipOwnerPlaceholder"
                         })]
-                      }), null !== KJ.favourites && (null !== KJ.isFavourite || DJ && !WJ) && (0, NP.jsx)(jP.u, {
+                      }), null !== bQ.favourites && (null !== bQ.isFavourite || SQ && !BQ) && (0, Je.jsx)(ie.F, {
                         onClick: () => {
                           ! function() {
-                            if (!0 !== AR.current && (AR.current = !0, null !== KJ.isFavourite)) {
-                              const PP = (0, sJ.u)(JJ.gameNameWithVariation);
-                              let JP;
-                              KJ.isFavourite ? (JP = -1, WP.e.unfavouriteGame(dP, PP).catch((PP => {
-                                console.error("Failed to get unfavourite game", PP)
+                            if (!0 !== lj.current && (lj.current = !0, null !== bQ.isFavourite)) {
+                              const ee = (0, aQ.p)(QQ.gameNameWithVariation);
+                              let Qe;
+                              bQ.isFavourite ? (Qe = -1, Be.b.unfavouriteGame(se, ee).catch((ee => {
+                                console.error("Failed to get unfavourite game", ee)
                               })).finally((() => {
-                                AR.current = !1
-                              }))) : (JP = 1, WP.e.favouriteGame(dP, PP).catch((PP => {
-                                console.error("Failed to get favourite game", PP)
+                                lj.current = !1
+                              }))) : (Qe = 1, Be.b.favouriteGame(se, ee).catch((ee => {
+                                console.error("Failed to get favourite game", ee)
                               })).finally((() => {
-                                AR.current = !1
-                              }))), eJ((PP => ({
-                                ...PP,
-                                isFavourite: !PP.isFavourite
-                              }))), eJ((PP => ({
-                                ...PP,
-                                favourites: PP.favourites + JP
+                                lj.current = !1
+                              }))), HQ((ee => ({
+                                ...ee,
+                                isFavourite: !ee.isFavourite
+                              }))), HQ((ee => ({
+                                ...ee,
+                                favourites: ee.favourites + Qe
                               })))
                             }
                           }()
                         },
-                        isLiked: null !== (iP = KJ.isFavourite) && void 0 !== iP && iP,
-                        disabled: null === KJ.isFavourite,
-                        className: yP()("CustomGameChip AnimFadeIn", {
-                          CustomGameChipPending: null === KJ.isFavourite
+                        isLiked: null !== (te = bQ.isFavourite) && void 0 !== te && te,
+                        disabled: null === bQ.isFavourite,
+                        className: we()("CustomGameChip AnimFadeIn", {
+                          CustomGameChipPending: null === bQ.isFavourite
                         })
-                      }, null === KJ.isFavourite ? "pending" : "known"), DJ && !wR && UP.featureFlags.useSocialFeatures && !IR && (0, NP.jsx)(aJ.e, {
+                      }, null === bQ.isFavourite ? "pending" : "known"), SQ && !rj && xe.featureFlags.useSocialFeatures && !oj && (0, Je.jsx)(FQ.e, {
                         targetType: "customGame",
-                        targetId: (0, sJ.u)(JJ.gameNameWithVariation),
+                        targetId: (0, aQ.p)(QQ.gameNameWithVariation),
                         className: "CustomGameChip AnimFadeIn"
-                      }), (dP.playerHasRank("developer") || dP.playerHasRank("admin") && IR) && (0, NP.jsxs)(jP.j, {
+                      }), (se.playerHasRank("developer") || se.playerHasRank("admin") && oj) && (0, Je.jsxs)(ie.t, {
                         className: "CustomGameChip AnimFadeIn",
                         onClick: () => {
-                          QP((0, lJ.v)((0, GJ.f)(JJ.gameNameWithVariation, !0)))
+                          ke((0, YQ.w)((0, nQ.d)(QQ.gameNameWithVariation, !0)))
                         },
-                        children: [(0, NP.jsx)(MP.b, {
+                        children: [(0, Je.jsx)(Xe.e, {
                           name: "star-christmas"
-                        }), " ", FP("studio:viewInStudio")]
-                      }), DJ && dP.playerHasRank("developer") && (0, NP.jsxs)(jP.c, {
+                        }), " ", Ce("studio:viewInStudio")]
+                      }), SQ && se.playerHasRank("developer") && (0, Je.jsxs)(ie.i, {
                         className: "CustomGameChip AnimFadeIn",
                         onClick: () => {
-                          (0, zJ.d)({
-                            schematicId: (0, sJ.u)(JJ.gameNameWithVariation),
+                          (0, fQ.b)({
+                            schematicId: (0, aQ.p)(QQ.gameNameWithVariation),
                             canOverride: !0
                           })
                         },
-                        children: [(0, NP.jsx)(MP.b, {
+                        children: [(0, Je.jsx)(Xe.e, {
                           name: "circle-info"
                         }), " Approval Info"]
-                      }), DJ && dP.playerHasRank("developer") && (0, NP.jsxs)(jP.c, {
+                      }), SQ && se.playerHasRank("developer") && (0, Je.jsxs)(ie.i, {
                         className: "CustomGameChip AnimFadeIn",
                         onClick: () => {
-                          RJ.NotificationProvider.showCustomPopup({
-                            body: () => (0, NP.jsx)(LJ, {
-                              schematicId: (0, sJ.u)(JJ.gameNameWithVariation),
-                              gameName: KJ.title
+                          jQ.NotificationProvider.showCustomPopup({
+                            body: () => (0, Je.jsx)(mQ, {
+                              schematicId: (0, aQ.p)(QQ.gameNameWithVariation),
+                              gameName: bQ.title
                             }),
                             middleScreenPopupClassName: "FeaturedGamesPopup",
                             onClose: () => {},
                             unlockPointerKey: "featuredGamesPopup"
                           })
                         },
-                        children: [(0, NP.jsx)(MP.b, {
+                        children: [(0, Je.jsx)(Xe.e, {
                           name: "star"
                         }), " Featured Games"]
-                      }), "updateCountdown" === (null === (mP = KJ.countdownInformation) || void 0 === mP ? void 0 : mP.type) && (0, NP.jsxs)("div", {
+                      }), "updateCountdown" === (null === (ze = bQ.countdownInformation) || void 0 === ze ? void 0 : ze.type) && (0, Je.jsxs)("div", {
                         className: "CustomGameChip GameChipUpdateCountdown AnimFadeIn",
-                        children: [(0, NP.jsxs)("div", {
+                        children: [(0, Je.jsxs)("div", {
                           className: "GameChipUpdateCountdownTop",
-                          children: ["Update in ", (0, NP.jsx)(hP.c, {
-                            toTime: KJ.countdownInformation.countdownToTime
+                          children: ["Update in ", (0, Je.jsx)(Ge.d, {
+                            toTime: bQ.countdownInformation.countdownToTime
                           })]
-                        }), (0, NP.jsx)("div", {
+                        }), (0, Je.jsx)("div", {
                           className: "GameChipUpdateCountdownBottom",
-                          children: KJ.countdownInformation.previewText
+                          children: bQ.countdownInformation.previewText
                         })]
                       })]
-                    }, wR ? "pending" : "shown"), (0, NP.jsxs)("header", {
+                    }, rj ? "pending" : "shown"), (0, Je.jsxs)("header", {
                       className: "GameInformationTitle",
-                      children: [(0, NP.jsx)("div", {
+                      children: [(0, Je.jsx)("div", {
                         className: "GameInformationTitleAndChips",
-                        children: (0, NP.jsxs)("h1", {
+                        children: (0, Je.jsxs)("h1", {
                           className: "GameInformationTitleText FullyFancyText",
-                          children: [KJ.title, " ", KJ.variationTitle && (null === (OP = jJ.e[JJ.gameNameWithVariation]) || void 0 === OP ? void 0 : OP.variationThumbnailUseBigRatio) && (0, NP.jsx)("span", {
+                          children: [bQ.title, " ", bQ.variationTitle && (null === (Le = iQ.d[QQ.gameNameWithVariation]) || void 0 === Le ? void 0 : Le.variationThumbnailUseBigRatio) && (0, Je.jsx)("span", {
                             className: "GameInformationTitleVariation",
-                            children: KJ.variationTitle
+                            children: bQ.variationTitle
                           })]
                         })
-                      }), KJ.listedVariations && KJ.listedVariations.length > 1 && (0, NP.jsx)("div", {
-                        className: yP()("GameInformationVariationList", {
-                          GameInformationVariationListBig: null === (rP = jJ.e[JJ.gameNameWithVariation]) || void 0 === rP ? void 0 : rP.variationThumbnailUseBigRatio
+                      }), bQ.listedVariations && bQ.listedVariations.length > 1 && (0, Je.jsx)("div", {
+                        className: we()("GameInformationVariationList", {
+                          GameInformationVariationListBig: null === (Te = iQ.d[QQ.gameNameWithVariation]) || void 0 === Te ? void 0 : Te.variationThumbnailUseBigRatio
                         }),
-                        children: KJ.listedVariations.map((PP => {
-                          var JP, RP;
-                          return (0, NP.jsxs)(BJ, {
-                            variation: PP,
-                            isSelected: JJ.gameNameWithVariation === PP,
-                            children: [null !== qP && (0, NP.jsx)("div", {
+                        children: bQ.listedVariations.map((ee => {
+                          var Qe, je;
+                          return (0, Je.jsxs)(dQ, {
+                            variation: ee,
+                            isSelected: QQ.gameNameWithVariation === ee,
+                            children: [null !== Ie && (0, Je.jsx)("div", {
                               className: "GameInformationVariationCCU AnimFadeIn",
-                              children: (0, NP.jsxs)("div", {
+                              children: (0, Je.jsxs)("div", {
                                 className: "GameInformationVariationCCUInner",
-                                children: [(0, NP.jsx)(MP.b, {
+                                children: [(0, Je.jsx)(Xe.e, {
                                   name: "user"
-                                }), " ", (0, yJ.X)(null !== (JP = qP[PP]) && void 0 !== JP ? JP : 0)]
+                                }), " ", (0, wQ.T)(null !== (Qe = Ie[ee]) && void 0 !== Qe ? Qe : 0)]
                               })
-                            }), (0, NP.jsx)("div", {
+                            }), (0, Je.jsx)("div", {
                               className: "GameInformationVariationTitle SmallTextBold",
-                              children: FP(null !== (RP = jJ.e[PP].variationTitle) && void 0 !== RP ? RP : jJ.e[PP].title)
-                            }), (0, NP.jsx)("div", {
+                              children: Ce(null !== (je = iQ.d[ee].variationTitle) && void 0 !== je ? je : iQ.d[ee].title)
+                            }), (0, Je.jsx)("div", {
                               className: "ThumbnailBadgesContainer",
-                              children: (0, IP.filterBadges)(jJ.e[PP].badges).map((PP => (0, NP.jsx)("div", {
-                                className: "ThumbnailBadgeContainer " + PP.type,
-                                children: (0, NP.jsx)("div", {
+                              children: (0, oe.filterBadges)(iQ.d[ee].badges).map((ee => (0, Je.jsx)("div", {
+                                className: "ThumbnailBadgeContainer " + ee.type,
+                                children: (0, Je.jsx)("div", {
                                   className: "ThumbnailBadgeMain",
-                                  children: (0, NP.jsx)(YP.c, {
-                                    badge: PP
+                                  children: (0, Je.jsx)(ge.b, {
+                                    badge: ee
                                   })
                                 })
-                              }, PP.type)))
+                              }, ee.type)))
                             })]
-                          }, PP)
+                          }, ee)
                         }))
                       })]
-                    }), KJ.description && (0, NP.jsx)("p", {
+                    }), bQ.description && (0, Je.jsx)("p", {
                       className: "GameInformationDescription",
-                      children: KJ.description
+                      children: bQ.description
                     })]
-                  }), (0, NP.jsxs)("div", {
+                  }), (0, Je.jsxs)("div", {
                     className: "GameInformationButtonRows",
-                    children: [(0, NP.jsxs)("div", {
+                    children: [(0, Je.jsxs)("div", {
                       className: "GameInformationButtonRow GameInformationButtonRowPrimary",
-                      children: [!lR && (0, NP.jsx)(gP.g, {
-                        tooltipInner: (0, NP.jsx)("div", {
-                          children: FP("homePage:rejoinLobbyNumberInfo")
+                      children: [!Yj && (0, Je.jsx)(Ke.g, {
+                        tooltipInner: (0, Je.jsx)("div", {
+                          children: Ce("homePage:rejoinLobbyNumberInfo")
                         }),
                         hoverOnly: !0,
-                        children: (0, NP.jsx)(jP.j, {
+                        children: (0, Je.jsx)(ie.t, {
                           className: "GameInformationButton",
                           padDefaultFocus: !0,
                           showPress: !0,
                           onClick: () => {
-                            pR(GR)
+                            Nj(nj)
                           },
-                          children: (0, NP.jsxs)("div", {
+                          children: (0, Je.jsxs)("div", {
                             className: "GameInformationButtonInner",
-                            children: [(0, NP.jsx)(MP.b, {
+                            children: [(0, Je.jsx)(Xe.e, {
                               name: "play"
-                            }), " ", FP("homePage:rejoinLobbyNumber", {
-                              number: GR
+                            }), " ", Ce("homePage:rejoinLobbyNumber", {
+                              number: nj
                             })]
                           })
                         })
-                      }), lR && yR]
-                    }), (0, NP.jsxs)("div", {
+                      }), Yj && wj]
+                    }), (0, Je.jsxs)("div", {
                       className: "GameInformationButtonRow GameInformationButtonRowSecondary",
-                      children: [!lR && yR, (0, NP.jsxs)("div", {
+                      children: [!Yj && wj, (0, Je.jsxs)("div", {
                         className: "JoinLobbyContainer",
-                        children: [(0, NP.jsx)(MP.b, {
+                        children: [(0, Je.jsx)(Xe.e, {
                           name: "magnifying-glass",
                           className: "JoinLobbyInputIcon"
-                        }), (0, NP.jsx)(zP.b, {
+                        }), (0, Je.jsx)(fe.b, {
                           className: "JoinLobbyInput",
-                          placeholderText: FP("homePage:lobbyName"),
-                          maxLength: yJ.V,
-                          domRef: pJ,
-                          onValueChange: PP => {
-                            PP = (0, yJ.Ab)(PP), vJ(PP)
+                          placeholderText: Ce("homePage:lobbyName"),
+                          maxLength: wQ.R,
+                          domRef: NQ,
+                          onValueChange: ee => {
+                            ee = (0, wQ.tb)(ee), AQ(ee)
                           },
                           onEnter: () => {
-                            pR(vR.target)
+                            Nj(Aj.target)
                           }
-                        }), (0, NP.jsx)(jP.c, {
+                        }), (0, Je.jsx)(ie.i, {
                           className: "JoinLobbyButton",
                           showPress: !0,
                           onClick: () => {
-                            pR(vR.target)
+                            Nj(Aj.target)
                           },
-                          children: (0, NP.jsxs)("span", {
+                          children: (0, Je.jsxs)("span", {
                             className: "JoinLobbyButtonLabels",
-                            children: [(0, NP.jsx)("span", {
-                              children: vR.label
-                            }), null !== vR.reserveLabel && (0, NP.jsx)("span", {
+                            children: [(0, Je.jsx)("span", {
+                              children: Aj.label
+                            }), null !== Aj.reserveLabel && (0, Je.jsx)("span", {
                               className: "JoinLobbyButtonLabelReserve",
                               "aria-hidden": "true",
-                              children: vR.reserveLabel
+                              children: Aj.reserveLabel
                             })]
                           })
                         })]
                       })]
-                    }), (0, NP.jsxs)("section", {
-                      className: yP()("LobbyCollection RecentLobbyCollection", {
-                        LobbyCollectionHidden: !SR
+                    }), (0, Je.jsxs)("section", {
+                      className: we()("LobbyCollection RecentLobbyCollection", {
+                        LobbyCollectionHidden: !Rj
                       }),
-                      children: [(0, NP.jsx)("div", {
+                      children: [(0, Je.jsx)("div", {
                         className: "LobbyCollectionHeader RecentLobbyCollectionHeader",
-                        children: (0, NP.jsxs)("div", {
+                        children: (0, Je.jsxs)("div", {
                           className: "LobbyCollectionTitle",
-                          children: [(0, NP.jsx)(MP.b, {
+                          children: [(0, Je.jsx)(Xe.e, {
                             name: "clock-rotate-left"
-                          }), SR && (0, NP.jsx)("h2", {
+                          }), Rj && (0, Je.jsx)("h2", {
                             className: "VisuallyHidden",
-                            children: FP("homePage:recentlyPlayedLobbies")
+                            children: Ce("homePage:recentlyPlayedLobbies")
                           })]
                         })
-                      }), (0, NP.jsx)(YJ.c, {
-                        lobbyGroups: [MJ, UJ],
-                        onLobbyClick: PP => {
-                          pR(PP)
+                      }), (0, Je.jsx)(gQ.c, {
+                        lobbyGroups: [XQ, xQ],
+                        onLobbyClick: ee => {
+                          Nj(ee)
                         },
-                        keyPrefix: JJ.gameNameWithVariation
+                        keyPrefix: QQ.gameNameWithVariation
                       })]
                     })]
                   })]
                 })]
-              }), null !== gR && (0, NP.jsx)(kP, {
-                eventName: gR,
-                children: kJ && !DJ && (0, NP.jsx)(pP.Suspense, {
+              }), null !== Kj && (0, Je.jsx)(ye, {
+                eventName: Kj,
+                children: yQ && !SQ && (0, Je.jsx)(Ne.Suspense, {
                   fallback: null,
-                  children: (0, NP.jsx)(kJ, {
-                    gameNameWithVariation: JJ.gameNameWithVariation,
+                  children: (0, Je.jsx)(yQ, {
+                    gameNameWithVariation: QQ.gameNameWithVariation,
                     inEventPanel: !0
                   })
                 })
-              }), KJ.description && (0, NP.jsx)("p", {
+              }), bQ.description && (0, Je.jsx)("p", {
                 className: "GameInformationDescription GameInformationDescriptionBelow",
-                children: KJ.description
-              }), kJ && null === gR && !DJ && (0, NP.jsx)(pP.Suspense, {
+                children: bQ.description
+              }), yQ && null === Kj && !SQ && (0, Je.jsx)(Ne.Suspense, {
                 fallback: null,
-                children: (0, NP.jsx)(kJ, {
-                  gameNameWithVariation: JJ.gameNameWithVariation,
+                children: (0, Je.jsx)(yQ, {
+                  gameNameWithVariation: QQ.gameNameWithVariation,
                   inEventPanel: !1
                 })
               })]
-            }), ZR && (0, NP.jsx)("div", {
+            }), cj && (0, Je.jsx)("div", {
               className: "GameInformationBottom",
-              children: (0, NP.jsxs)("section", {
+              children: (0, Je.jsxs)("section", {
                 className: "LobbyCollection",
-                children: [(0, NP.jsxs)("div", {
-                  className: yP()("LobbyCollectionHeader", {
-                    SandboxWorldsLobbyCollectionHeader: !0 === KJ.showWorldsInsteadOfCustomLobbies
+                children: [(0, Je.jsxs)("div", {
+                  className: we()("LobbyCollectionHeader", {
+                    SandboxWorldsLobbyCollectionHeader: !0 === bQ.showWorldsInsteadOfCustomLobbies
                   }),
-                  children: [!0 === KJ.showWorldsInsteadOfCustomLobbies && (0, NP.jsxs)("h2", {
+                  children: [!0 === bQ.showWorldsInsteadOfCustomLobbies && (0, Je.jsxs)("h2", {
                     className: "LobbyCollectionTitle",
-                    children: [(0, NP.jsx)(MP.b, {
+                    children: [(0, Je.jsx)(Xe.e, {
                       name: "planet-ringed",
                       kit: "duotone"
-                    }), (0, NP.jsxs)("div", {
+                    }), (0, Je.jsxs)("div", {
                       className: "LobbyCollectionTitleText",
-                      children: [(0, NP.jsx)("div", {
+                      children: [(0, Je.jsx)("div", {
                         className: "LobbyCollectionTitleTextBackground"
-                      }), FP("game:worlds")]
+                      }), Ce("game:worlds")]
                     })]
-                  }), !1 === KJ.showWorldsInsteadOfCustomLobbies && (0, NP.jsxs)("h2", {
+                  }), !1 === bQ.showWorldsInsteadOfCustomLobbies && (0, Je.jsxs)("h2", {
                     className: "LobbyCollectionTitle",
-                    children: [(0, NP.jsx)(MP.b, {
+                    children: [(0, Je.jsx)(Xe.e, {
                       name: "joystick"
-                    }), (0, NP.jsxs)("div", {
+                    }), (0, Je.jsxs)("div", {
                       className: "LobbyCollectionTitleText",
-                      children: [(0, NP.jsx)("div", {
+                      children: [(0, Je.jsx)("div", {
                         className: "LobbyCollectionTitleTextBackground"
-                      }), FP("homePage:customLobbies")]
+                      }), Ce("homePage:customLobbies")]
                     })]
-                  }), (0, NP.jsx)(jP.O, {
+                  }), (0, Je.jsx)(ie.$, {
                     onClick: () => {
-                      RR("explore")
+                      jj("explore")
                     },
-                    active: "explore" === JR,
-                    children: FP("general:explore")
-                  }), (0, NP.jsx)(jP.O, {
+                    active: "explore" === Qj,
+                    children: Ce("general:explore")
+                  }), (0, Je.jsx)(ie.$, {
                     onClick: () => {
-                      RR("favourite")
+                      jj("favourite")
                     },
-                    active: "favourite" === JR,
-                    children: FP("homePage:favouriteLobbies")
-                  }), (0, NP.jsx)(jP.O, {
+                    active: "favourite" === Qj,
+                    children: Ce("homePage:favouriteLobbies")
+                  }), (0, Je.jsx)(ie.$, {
                     onClick: () => {
-                      RR("owned")
+                      jj("owned")
                     },
-                    active: "owned" === JR,
-                    children: FP("homePage:ownedLobbies")
+                    active: "owned" === Qj,
+                    children: Ce("homePage:ownedLobbies")
                   })]
-                }), (0, NP.jsxs)("div", {
+                }), (0, Je.jsxs)("div", {
                   className: "CustomLobbyList",
-                  children: [(0, NP.jsxs)("div", {
+                  children: [(0, Je.jsxs)("div", {
                     className: "CustomLobbyListInner",
-                    children: [(0, NP.jsx)(ZJ.b, {
+                    children: [(0, Je.jsx)(cQ.e, {
                       label: "Create",
                       onClick: () => {
-                        RJ.NotificationProvider.showCustomPopup({
-                          body: PP => (0, NP.jsx)(AJ.CreateCustomLobby, {
-                            gameNameWithVariation: JJ.gameNameWithVariation,
-                            close: PP
+                        jQ.NotificationProvider.showCustomPopup({
+                          body: ee => (0, Je.jsx)(lQ.CreateCustomLobby, {
+                            gameNameWithVariation: QQ.gameNameWithVariation,
+                            close: ee
                           }),
                           middleScreenPopupClassName: "CreateCustomLobbyPopup"
                         })
                       }
-                    }), !0 === tJ && (0, NP.jsx)(ZJ.f, {}), !1 === tJ && (0, NP.jsx)(hJ, {
-                      customLobbies: VJ,
-                      favouriteLobbies: uJ,
-                      toggleLikeLobby: xR,
-                      showReport: UP.featureFlags.useSocialFeatures && "owned" !== JR
+                    }), !0 === EQ && (0, Je.jsx)(cQ.m, {}), !1 === EQ && (0, Je.jsx)(GQ, {
+                      customLobbies: uQ,
+                      favouriteLobbies: DQ,
+                      toggleLikeLobby: Pj,
+                      showReport: xe.featureFlags.useSocialFeatures && "owned" !== Qj
                     })]
-                  }), nR]
+                  }), vj]
                 })]
               })
             })]
-          }), !ZR && nR]
+          }), !cj && vj]
         })
       })
     }
 
-    function BJ(PP) {
+    function dQ(ee) {
       let {
-        variation: JP,
-        isSelected: RP,
-        children: AP
-      } = PP;
-      const lP = jJ.e[JP],
-        IP = (0, sP.h)(JP, (0, sP.k)(lP)),
-        gP = (0, fP.f)(IP),
-        jP = (0, SP.d)([(0, sP.g)(JP, (0, sP.b)(lP))]);
-      return (0, NP.jsxs)(uP.LinkPreserveSearch, {
-        to: (0, eP.B)(JP),
+        variation: Qe,
+        isSelected: je,
+        children: le
+      } = ee;
+      const Ye = iQ.d[Qe],
+        oe = (0, ae.m)(Qe, (0, ae.o)(Ye)),
+        Ke = (0, Me.c)(oe),
+        ie = (0, Re.e)([(0, ae.k)(Qe, (0, ae.e)(Ye))]);
+      return (0, Je.jsxs)(De.LinkPreserveSearch, {
+        to: (0, He.u)(Qe),
         replace: !0,
-        className: yP()("GameInformationVariation", GP.j, {
-          SelectedGameInformationVariation: RP
+        className: we()("GameInformationVariation", ne.h, {
+          SelectedGameInformationVariation: je
         }),
-        onClick: PP => {
-          if (!(0, JJ.b)(PP)) return;
-          const RP = (0, LP.k)(JP);
-          wP.h.setItem(RP, JP)
+        onClick: ee => {
+          if (!(0, QQ.e)(ee)) return;
+          const je = (0, me.j)(Qe);
+          re.i.setItem(je, Qe)
         },
-        onMouseEnter: jP.start,
-        onMouseLeave: jP.cancel,
-        onFocus: jP.start,
-        onBlur: jP.cancel,
-        style: (0, GP.f)(gP),
-        children: [(0, NP.jsx)(GP.e, {
-          image: gP
-        }), AP]
+        onMouseEnter: ie.start,
+        onMouseLeave: ie.cancel,
+        onFocus: ie.start,
+        onBlur: ie.cancel,
+        style: (0, ne.e)(Ke),
+        children: [(0, Je.jsx)(ne.d, {
+          image: Ke
+        }), le]
       })
     }
   },
-  8567: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => LP
+  8528: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => me
     });
-    var AP = RP(71),
-      fP = RP(1784),
-      sP = RP(1843),
-      SP = RP(2753),
-      GP = RP(1357),
-      lP = RP(1797),
-      wP = RP(1673),
-      IP = RP(1706),
-      gP = RP(1337),
-      jP = RP.n(gP),
-      vP = RP(8562),
-      yP = RP(1536);
+    var le = je(69),
+      Me = je(1768),
+      ae = je(1837),
+      Re = je(2703),
+      ne = je(1333),
+      Ye = je(1782),
+      re = je(1652),
+      oe = je(1676),
+      Ke = je(1315),
+      ie = je.n(Ke),
+      Ae = je(8526),
+      we = je(1515);
 
-    function zP(PP) {
+    function fe(ee) {
       let {
-        info: JP,
-        className: RP
-      } = PP;
+        info: Qe,
+        className: je
+      } = ee;
       const {
-        statusText: AP,
-        rowText: fP
-      } = (0, vP.d)();
-      return (0, yP.jsxs)("div", {
-        className: jP()("GameApprovalInfoDetails", RP),
-        children: [(0, yP.jsxs)("div", {
-          className: jP()("GameApprovalInfoSummary", JP.overallPassed ? "Passed" : "Failed"),
-          children: [(0, yP.jsx)(IP.b, {
-            name: JP.overallPassed ? "circle-check" : "circle-xmark"
-          }), (0, yP.jsx)("span", {
-            children: AP(JP.status)
+        statusText: le,
+        rowText: Me
+      } = (0, Ae.e)();
+      return (0, we.jsxs)("div", {
+        className: ie()("GameApprovalInfoDetails", je),
+        children: [(0, we.jsxs)("div", {
+          className: ie()("GameApprovalInfoSummary", Qe.overallPassed ? "Passed" : "Failed"),
+          children: [(0, we.jsx)(oe.e, {
+            name: Qe.overallPassed ? "circle-check" : "circle-xmark"
+          }), (0, we.jsx)("span", {
+            children: le(Qe.status)
           })]
-        }), JP.rows.length > 0 && (0, yP.jsx)("div", {
+        }), Qe.rows.length > 0 && (0, we.jsx)("div", {
           className: "GameApprovalInfoRows",
-          children: JP.rows.map((PP => {
+          children: Qe.rows.map((ee => {
             const {
-              label: JP,
-              value: RP
-            } = fP(PP);
-            return (0, yP.jsxs)("div", {
-              className: jP()("GameApprovalInfoRow", PP.passed ? "Passed" : "Failed"),
-              children: [(0, yP.jsx)(IP.b, {
-                name: PP.passed ? "check" : "xmark"
-              }), (0, yP.jsxs)("div", {
+              label: Qe,
+              value: je
+            } = Me(ee);
+            return (0, we.jsxs)("div", {
+              className: ie()("GameApprovalInfoRow", ee.passed ? "Passed" : "Failed"),
+              children: [(0, we.jsx)(oe.e, {
+                name: ee.passed ? "check" : "xmark"
+              }), (0, we.jsxs)("div", {
                 className: "GameApprovalInfoRowText",
-                children: [(0, yP.jsx)("div", {
+                children: [(0, we.jsx)("div", {
                   className: "GameApprovalInfoRowLabel",
-                  children: JP
-                }), null !== RP && (0, yP.jsx)("div", {
+                  children: Qe
+                }), null !== je && (0, we.jsx)("div", {
                   className: "GameApprovalInfoRowValue",
-                  children: RP
+                  children: je
                 })]
               })]
-            }, PP.kind)
+            }, ee.kind)
           }))
         })]
       })
     }
-    var pP = RP(1442),
-      xP = RP(1658);
+    var Ne = je(1412),
+      Pe = je(1638);
 
-    function LP(PP) {
-      xP.NotificationProvider.showCustomPopup({
-        body: () => (0, yP.jsx)(HP, {
-          ...PP
+    function me(ee) {
+      Pe.NotificationProvider.showCustomPopup({
+        body: () => (0, we.jsx)(pe, {
+          ...ee
         }),
         middleScreenPopupClassName: "ApprovalInfoPopup",
         onClose: () => {},
@@ -1440,92 +1440,92 @@ export const modules = {
       })
     }
 
-    function HP(PP) {
+    function pe(ee) {
       let {
-        schematicId: JP,
-        canOverride: RP,
-        onApprovalChanged: gP
-      } = PP;
+        schematicId: Qe,
+        canOverride: je,
+        onApprovalChanged: Ke
+      } = ee;
       const {
-        t: jP
-      } = (0, pP.A)(), {
-        userContext: vP
-      } = (0, GP.e)(), xP = (0, SP.d)(), [LP, HP] = (0, AP.useState)(null), [ZP, nP] = (0, AP.useState)(null), [DP, TP] = (0, AP.useState)(!1), hP = (0, AP.useCallback)((() => {
-        nP(null), sP.e.getGameApprovalInfo(vP, JP).then((PP => {
-          xP.current && HP(PP)
-        })).catch((PP => {
-          console.error("Failed to get game approval info", PP), xP.current && nP(jP("studio:approvalLoadFailed"))
+        t: ie
+      } = (0, Ne.F)(), {
+        userContext: Ae
+      } = (0, ne.c)(), Pe = (0, Re.b)(), [me, pe] = (0, le.useState)(null), [ce, ve] = (0, le.useState)(null), [Se, he] = (0, le.useState)(!1), Ge = (0, le.useCallback)((() => {
+        ve(null), ae.b.getGameApprovalInfo(Ae, Qe).then((ee => {
+          Pe.current && pe(ee)
+        })).catch((ee => {
+          console.error("Failed to get game approval info", ee), Pe.current && ve(ie("studio:approvalLoadFailed"))
         }))
-      }), [vP, JP, xP, jP]);
-      (0, AP.useEffect)((() => {
-        hP()
-      }), [hP]);
-      const aP = PP => {
-        DP || (TP(!0), sP.e.setGameApproval(vP, JP, PP).then((() => {
-          null === gP || void 0 === gP || gP(), xP.current && hP()
-        })).catch((PP => {
-          console.error("Failed to set game approval", PP)
+      }), [Ae, Qe, Pe, ie]);
+      (0, le.useEffect)((() => {
+        Ge()
+      }), [Ge]);
+      const Fe = ee => {
+        Se || (he(!0), ae.b.setGameApproval(Ae, Qe, ee).then((() => {
+          null === Ke || void 0 === Ke || Ke(), Pe.current && Ge()
+        })).catch((ee => {
+          console.error("Failed to set game approval", ee)
         })).finally((() => {
-          xP.current && TP(!1)
+          Pe.current && he(!1)
         })))
       };
-      return (0, yP.jsxs)("div", {
+      return (0, we.jsxs)("div", {
         className: "ApprovalInfoPopupBody",
-        children: [(0, yP.jsx)("h1", {
+        children: [(0, we.jsx)("h1", {
           className: "ApprovalInfoPopupTitle",
-          children: jP("studio:approvalTitle")
-        }), !LP && !ZP && (0, yP.jsx)("div", {
+          children: ie("studio:approvalTitle")
+        }), !me && !ce && (0, we.jsx)("div", {
           className: "ApprovalInfoPopupLoader",
-          children: (0, yP.jsx)(lP.b, {})
-        }), ZP && (0, yP.jsx)("div", {
+          children: (0, we.jsx)(Ye.d, {})
+        }), ce && (0, we.jsx)("div", {
           className: "ApprovalInfoPopupError",
-          children: ZP
-        }), LP && (0, yP.jsxs)(yP.Fragment, {
-          children: [(0, yP.jsx)(zP, {
-            info: LP
-          }), RP && (0, yP.jsxs)("div", {
+          children: ce
+        }), me && (0, we.jsxs)(we.Fragment, {
+          children: [(0, we.jsx)(fe, {
+            info: me
+          }), je && (0, we.jsxs)("div", {
             className: "ApprovalInfoPopupActions",
-            children: [!0 !== LP.manualOverride && (0, yP.jsx)(wP.g, {
-              tooltipInner: (0, yP.jsx)("div", {
-                children: jP("studio:approvalApproveTooltip")
+            children: [!0 !== me.manualOverride && (0, we.jsx)(re.g, {
+              tooltipInner: (0, we.jsx)("div", {
+                children: ie("studio:approvalApproveTooltip")
               }),
-              children: (0, yP.jsxs)(fP.j, {
+              children: (0, we.jsxs)(Me.t, {
                 className: "ApprovalInfoPopupActionButton",
                 onClick: () => {
-                  aP(!0)
+                  Fe(!0)
                 },
-                disabled: DP,
-                children: [(0, yP.jsx)(IP.b, {
+                disabled: Se,
+                children: [(0, we.jsx)(oe.e, {
                   name: "check"
-                }), " ", jP("studio:approvalApprove")]
+                }), " ", ie("studio:approvalApprove")]
               })
-            }), !1 !== LP.manualOverride && (0, yP.jsx)(wP.g, {
-              tooltipInner: (0, yP.jsx)("div", {
-                children: jP("studio:approvalDenyTooltip")
+            }), !1 !== me.manualOverride && (0, we.jsx)(re.g, {
+              tooltipInner: (0, we.jsx)("div", {
+                children: ie("studio:approvalDenyTooltip")
               }),
-              children: (0, yP.jsxs)(fP.J, {
+              children: (0, we.jsxs)(Me.T, {
                 className: "ApprovalInfoPopupActionButton",
                 onClick: () => {
-                  aP(!1)
+                  Fe(!1)
                 },
-                disabled: DP,
-                children: [(0, yP.jsx)(IP.b, {
+                disabled: Se,
+                children: [(0, we.jsx)(oe.e, {
                   name: "xmark"
-                }), " ", jP("studio:approvalDeny")]
+                }), " ", ie("studio:approvalDeny")]
               })
-            }), null !== LP.manualOverride && (0, yP.jsx)(wP.g, {
-              tooltipInner: (0, yP.jsx)("div", {
-                children: jP("studio:approvalClearOverrideTooltip")
+            }), null !== me.manualOverride && (0, we.jsx)(re.g, {
+              tooltipInner: (0, we.jsx)("div", {
+                children: ie("studio:approvalClearOverrideTooltip")
               }),
-              children: (0, yP.jsxs)(fP.c, {
+              children: (0, we.jsxs)(Me.i, {
                 className: "ApprovalInfoPopupActionButton",
                 onClick: () => {
-                  aP(null)
+                  Fe(null)
                 },
-                disabled: DP,
-                children: [(0, yP.jsx)(IP.b, {
+                disabled: Se,
+                children: [(0, we.jsx)(oe.e, {
                   name: "arrows-rotate"
-                }), " ", jP("studio:approvalClearOverride")]
+                }), " ", ie("studio:approvalClearOverride")]
               })
             })]
           })]
@@ -1533,14 +1533,14 @@ export const modules = {
       })
     }
   },
-  8562: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => GP,
-      d: () => SP
+  8526: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ne,
+      e: () => Re
     });
-    var AP = RP(457),
-      fP = RP(1442);
-    const sP = {
+    var le = je(450),
+      Me = je(1412);
+    const ae = {
       manuallyApproved: "studio:approvalStatusManuallyApproved",
       manuallyAndAutoApproved: "studio:approvalStatusManuallyAndAutoApproved",
       manuallyDenied: "studio:approvalStatusManuallyDenied",
@@ -1549,60 +1549,60 @@ export const modules = {
       notIndexed: "studio:approvalStatusNotIndexed"
     };
 
-    function SP() {
+    function Re() {
       const {
-        t: PP,
-        selectedLanguage: JP
-      } = (0, fP.A)();
+        t: ee,
+        selectedLanguage: Qe
+      } = (0, Me.F)();
       return {
-        statusText: JP => PP(sP[JP]),
-        rowText: RP => {
-          const sP = (PP, RP) => (0, AP.kb)((0, fP.o)(JP.code, PP), 0, RP),
-            SP = (JP, RP) => null === RP ? JP : PP("studio:approvalWithMinDays", {
-              value: JP,
-              days: RP
+        statusText: Qe => ee(ae[Qe]),
+        rowText: je => {
+          const ae = (ee, je) => (0, le.jb)((0, Me.r)(Qe.code, ee), 0, je),
+            Re = (Qe, je) => null === je ? Qe : ee("studio:approvalWithMinDays", {
+              value: Qe,
+              days: je
             });
-          switch (RP.kind) {
+          switch (je.kind) {
             case "ownerAccountAge": {
-              const JP = RP.ownerIsLoggedIn ? "studio:approvalAccountAgeLoggedIn" : "studio:approvalAccountAgeNotLoggedIn";
+              const Qe = je.ownerIsLoggedIn ? "studio:approvalAccountAgeLoggedIn" : "studio:approvalAccountAgeNotLoggedIn";
               return {
-                label: PP("studio:approvalAccountAgeLabel"),
-                value: SP(PP(JP, {
-                  age: sP(JP, RP.accountAgeMs)
-                }), RP.minAccountAgeDays)
+                label: ee("studio:approvalAccountAgeLabel"),
+                value: Re(ee(Qe, {
+                  age: ae(Qe, je.accountAgeMs)
+                }), je.minAccountAgeDays)
               }
             }
             case "sinceUnbannedOrUnmuted":
               return {
-                label: PP("studio:approvalSinceUnbannedLabel"), value: SP(sP("studio:approvalSinceUnbannedLabel", RP.sinceMs), RP.minDays)
+                label: ee("studio:approvalSinceUnbannedLabel"), value: Re(ae("studio:approvalSinceUnbannedLabel", je.sinceMs), je.minDays)
               };
             case "reportHold": {
               const {
-                detail: JP
-              } = RP;
-              if (null === JP) return {
-                label: PP("studio:approvalUnderInvestigation"),
+                detail: Qe
+              } = je;
+              if (null === Qe) return {
+                label: ee("studio:approvalUnderInvestigation"),
                 value: null
               };
-              const AP = JP.weightedReporters.toFixed(1),
-                fP = JP.threshold.toFixed(1),
-                SP = PP("studio:approvalReportHoldLabel", {
-                  hours: JP.windowHours
+              const le = Qe.weightedReporters.toFixed(1),
+                Me = Qe.threshold.toFixed(1),
+                Re = ee("studio:approvalReportHoldLabel", {
+                  hours: Qe.windowHours
                 });
-              if (null === JP.heldUntil) return {
-                label: SP,
-                value: PP("studio:approvalReportHoldValue", {
-                  weightedReporters: AP,
-                  threshold: fP
+              if (null === Qe.heldUntil) return {
+                label: Re,
+                value: ee("studio:approvalReportHoldValue", {
+                  weightedReporters: le,
+                  threshold: Me
                 })
               };
-              const GP = "studio:approvalReportHoldValueHeld";
+              const ne = "studio:approvalReportHoldValueHeld";
               return {
-                label: SP,
-                value: PP(GP, {
-                  weightedReporters: AP,
-                  threshold: fP,
-                  time: sP(GP, JP.heldUntil - Date.now())
+                label: Re,
+                value: ee(ne, {
+                  weightedReporters: le,
+                  threshold: Me,
+                  time: ae(ne, Qe.heldUntil - Date.now())
                 })
               }
             }
@@ -1611,171 +1611,171 @@ export const modules = {
       }
     }
 
-    function GP(PP) {
-      return null === PP.manualOverride && PP.rows.some((PP => "reportHold" === PP.kind && !PP.passed))
+    function ne(ee) {
+      return null === ee.manualOverride && ee.rows.some((ee => "reportHold" === ee.kind && !ee.passed))
     }
   },
-  37194: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => sP
+  37190: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ae
     });
-    var AP = RP(71),
-      fP = RP(5610);
+    var le = je(69),
+      Me = je(5582);
 
-    function sP() {
-      const [PP, JP] = (0, AP.useState)(!1);
-      return (0, AP.useLayoutEffect)((() => {
-        let PP = !0;
-        return (0, fP.g)().then((() => {
-          PP && JP(!0)
+    function ae() {
+      const [ee, Qe] = (0, le.useState)(!1);
+      return (0, le.useLayoutEffect)((() => {
+        let ee = !0;
+        return (0, Me.f)().then((() => {
+          ee && Qe(!0)
         })), () => {
-          PP = !1
+          ee = !1
         }
-      }), []), PP
+      }), []), ee
     }
   },
-  11308: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => pP,
-      g: () => xP
+  11311: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Ne,
+      e: () => Pe
     });
-    var AP = RP(756),
-      fP = RP(898),
-      sP = RP(779),
-      SP = RP(1316),
-      GP = RP(433),
-      lP = RP(2404),
-      wP = RP(3812),
-      IP = RP(1843),
-      gP = RP(1658),
-      jP = RP(1364),
-      vP = RP(11304),
-      yP = RP(1857),
-      zP = RP(1890);
+    var le = je(713),
+      Me = je(862),
+      ae = je(746),
+      Re = je(1288),
+      ne = je(430),
+      Ye = je(2379),
+      re = je(3828),
+      oe = je(1837),
+      Ke = je(1638),
+      ie = je(1336),
+      Ae = je(11305),
+      we = je(1850),
+      fe = je(1876);
 
-    function pP(PP, JP) {
-      const RP = !0 === JP.debugResult.gameRefused,
-        sP = RP || JP.code === AP.p.REQUEST_TO_MATCHMAKING ? (0, vP.l)(JP.message) : null;
-      if (null !== sP) return nP(PP, PP((0, vP.q)(sP)), PP(vP.n[sP])), !0;
-      if (RP) return async function(PP) {
+    function Ne(ee, Qe) {
+      const je = !0 === Qe.debugResult.gameRefused,
+        ae = je || Qe.code === le.p.REQUEST_TO_MATCHMAKING ? (0, Ae.n)(Qe.message) : null;
+      if (null !== ae) return ve(ee, ee((0, Ae.t)(ae)), ee(Ae.r[ae])), !0;
+      if (je) return async function(ee) {
         const {
-          gameNameWithVariation: JP,
-          lobbyName: RP,
-          shownLobbyName: AP
-        } = lP.gameBridge.latest("connectedGame"), fP = "classic" === JP && (0, GP.K)(RP) ? AP : await (0, wP.e)(PP, JP, RP);
-        return "" !== fP ? PP("general:cantJoinGame", {
-          game: fP
-        }) : PP("general:cantJoinThisGame")
-      }(PP).then((RP => {
-        nP(PP, RP, JP.message)
+          gameNameWithVariation: Qe,
+          lobbyName: je,
+          shownLobbyName: le
+        } = Ye.gameBridge.latest("connectedGame"), Me = "classic" === Qe && (0, ne.D)(je) ? le : await (0, re.e)(ee, Qe, je);
+        return "" !== Me ? ee("general:cantJoinGame", {
+          game: Me
+        }) : ee("general:cantJoinThisGame")
+      }(ee).then((je => {
+        ve(ee, je, Qe.message)
       })), !0;
       const {
-        joinFailure: SP
-      } = JP.debugResult, IP = "refused" === (null === SP || void 0 === SP ? void 0 : SP.at) ? SP.code : null;
-      return IP === fP.b.reviewLobbyEmpty.code ? (nP(PP, PP("general:cantJoinThisGame"), fP.b.reviewLobbyEmpty.text), !0) : IP === fP.b.schematicNotPublished.code ? (async function(PP, JP) {
-        const RP = LP(),
-          AP = await ZP(RP);
-        if (null === AP || AP.gamePublished || !await async function(PP) {
-            const JP = await jP.userContextManager.getCurrentUserContext();
-            return !JP.playerHasRank("developer") || JP.getPlayerName() === PP.owner.name
-          }(AP)) return void nP(PP, PP("general:cantJoinThisGame"), JP);
-        await HP(PP, "rocket-launch", PP("studio:gameNotPublishedTitle", {
-          game: AP.name
-        }), PP("studio:publishInStudio"), RP)
-      }(PP, JP.message), !0) : (IP === fP.b.schematicBanned.code || IP === fP.b.customGameTakenDown.code) && (ZP(LP()).then((JP => {
-        xP(PP, JP)
+        joinFailure: Re
+      } = Qe.debugResult, oe = "refused" === (null === Re || void 0 === Re ? void 0 : Re.at) ? Re.code : null;
+      return oe === Me.e.reviewLobbyEmpty.code ? (ve(ee, ee("general:cantJoinThisGame"), Me.e.reviewLobbyEmpty.text), !0) : oe === Me.e.schematicNotPublished.code ? (async function(ee, Qe) {
+        const je = me(),
+          le = await ce(je);
+        if (null === le || le.gamePublished || !await async function(ee) {
+            const Qe = await ie.userContextManager.getCurrentUserContext();
+            return !Qe.playerHasRank("developer") || Qe.getPlayerName() === ee.owner.name
+          }(le)) return void ve(ee, ee("general:cantJoinThisGame"), Qe);
+        await pe(ee, "rocket-launch", ee("studio:gameNotPublishedTitle", {
+          game: le.name
+        }), ee("studio:publishInStudio"), je)
+      }(ee, Qe.message), !0) : (oe === Me.e.schematicBanned.code || oe === Me.e.customGameTakenDown.code) && (ce(me()).then((Qe => {
+        Pe(ee, Qe)
       })), !0)
     }
 
-    function xP(PP, JP) {
-      !0 !== (null === JP || void 0 === JP ? void 0 : JP.takenDown) ? nP(PP, PP("general:cantJoinThisGame"), fP.b.customGameTakenDown.text) : HP(PP, "lock", PP("studio:gameTakenDownTitle", {
-        game: JP.name
-      }), PP("studio:viewInStudio"), JP.schematicId)
+    function Pe(ee, Qe) {
+      !0 !== (null === Qe || void 0 === Qe ? void 0 : Qe.takenDown) ? ve(ee, ee("general:cantJoinThisGame"), Me.e.customGameTakenDown.text) : pe(ee, "lock", ee("studio:gameTakenDownTitle", {
+        game: Qe.name
+      }), ee("studio:viewInStudio"), Qe.schematicId)
     }
 
-    function LP() {
-      return (0, sP.u)(lP.gameBridge.latest("connectedGame").gameNameWithVariation)
+    function me() {
+      return (0, ae.p)(Ye.gameBridge.latest("connectedGame").gameNameWithVariation)
     }
-    async function HP(PP, JP, RP, AP, fP) {
-      !0 === await gP.NotificationProvider.showPromptPopup({
-        icon: JP,
-        title: RP,
-        confirmText: AP,
-        cancelText: PP("general:cancel")
-      }).getResult() && (0, yP.navigatePreserveSearch)((0, zP.v)((0, SP.c)(fP), "manage"))
+    async function pe(ee, Qe, je, le, Me) {
+      !0 === await Ke.NotificationProvider.showPromptPopup({
+        icon: Qe,
+        title: je,
+        confirmText: le,
+        cancelText: ee("general:cancel")
+      }).getResult() && (0, we.navigatePreserveSearch)((0, fe.w)((0, Re.b)(Me), "manage"))
     }
-    async function ZP(PP) {
+    async function ce(ee) {
       try {
-        return await IP.e.getGame(await jP.userContextManager.getCurrentUserContext(), PP, !0)
-      } catch (JP) {
-        return (0, IP.f)(JP) || console.error(`Failed to get game ${PP}`, JP), null
+        return await oe.b.getGame(await ie.userContextManager.getCurrentUserContext(), ee, !0)
+      } catch (Qe) {
+        return (0, oe.d)(Qe) || console.error(`Failed to get game ${ee}`, Qe), null
       }
     }
 
-    function nP(PP, JP, RP) {
-      gP.NotificationProvider.showPromptPopup({
+    function ve(ee, Qe, je) {
+      Ke.NotificationProvider.showPromptPopup({
         icon: "lock",
-        title: JP,
-        subtitle: RP,
-        confirmText: PP("general:ok"),
+        title: Qe,
+        subtitle: je,
+        confirmText: ee("general:ok"),
         cancelText: ""
       })
     }
   },
-  11304: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => sP,
-      e: () => lP,
-      g: () => SP,
-      k: () => IP,
-      l: () => gP,
-      n: () => vP,
-      q: () => jP
+  11305: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ae,
+      g: () => Ye,
+      h: () => Re,
+      l: () => oe,
+      n: () => Ke,
+      r: () => Ae,
+      t: () => ie
     });
-    var AP = RP(898),
-      fP = RP(6269);
+    var le = je(862),
+      Me = je(6265);
 
-    function sP(PP) {
-      return SP(PP) === AP.b.gameOrPluginOnPlayerAuthRejected.code
+    function ae(ee) {
+      return Re(ee) === le.e.gameOrPluginOnPlayerAuthRejected.code
     }
 
-    function SP(PP) {
-      return "object" === typeof PP && null !== PP ? PP.code : void 0
+    function Re(ee) {
+      return "object" === typeof ee && null !== ee ? ee.code : void 0
     }
-    const GP = new Set([AP.b.failedConnectionArgs.code, AP.b.failedConnectionArgs2.code, AP.b.failedConnectionArgs4.code, AP.b.failedConnectionArgs5.code]);
+    const ne = new Set([le.e.failedConnectionArgs.code, le.e.failedConnectionArgs2.code, le.e.failedConnectionArgs4.code, le.e.failedConnectionArgs5.code]);
 
-    function lP(PP) {
-      return "refused" === (null === PP || void 0 === PP ? void 0 : PP.at) && GP.has(PP.code)
+    function Ye(ee) {
+      return "refused" === (null === ee || void 0 === ee ? void 0 : ee.at) && ne.has(ee.code)
     }
-    let wP = 0;
+    let re = 0;
 
-    function IP() {
-      return wP++, 1 === wP ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-    }
-
-    function gP(PP) {
-      var JP;
-      return null !== (JP = Object.keys(fP.d).find((JP => fP.d[JP] === PP))) && void 0 !== JP ? JP : null
+    function oe() {
+      return re++, 1 === re ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
     }
 
-    function jP(PP) {
-      return "notWhitelisted" === PP ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function Ke(ee) {
+      var Qe;
+      return null !== (Qe = Object.keys(Me.c).find((Qe => Me.c[Qe] === ee))) && void 0 !== Qe ? Qe : null
     }
-    const vP = {
+
+    function ie(ee) {
+      return "notWhitelisted" === ee ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const Ae = {
       private: "customLobby:cantJoinPrivate",
       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
       banned: "customLobby:cantJoinBanned",
       adminLocked: "customLobby:cantJoinAdminLocked"
     }
   },
-  39891: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP,
-      d: () => AP
+  39863: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Me,
+      f: () => le
     });
-    const AP = "skyblockSkills",
-      fP = "skills_test_gym"
+    const le = "skyblockSkills",
+      Me = "skills_test_gym"
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

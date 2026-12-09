@@ -1,276 +1,276 @@
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  7075: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => yP,
-      d: () => ZP,
-      h: () => zP,
-      i: () => HP
+  7046: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => we,
+      h: () => ce,
+      i: () => fe,
+      j: () => pe
     });
-    var AP = RP(71),
-      fP = RP(7079),
-      sP = RP(5937),
-      SP = RP(1673),
-      GP = RP(4538),
-      lP = RP(1337),
-      wP = RP.n(lP),
-      IP = RP(1658),
-      gP = RP(2160),
-      jP = RP(7105),
-      vP = RP(1536);
+    var le = je(69),
+      Me = je(7054),
+      ae = je(5906),
+      Re = je(1652),
+      ne = je(4521),
+      Ye = je(1315),
+      re = je.n(Ye),
+      oe = je(1638),
+      Ke = je(2119),
+      ie = je(7081),
+      Ae = je(1515);
 
-    function yP(PP) {
+    function we(ee) {
       let {
-        label: JP,
-        onClick: RP,
-        checked: AP,
-        circleInfoText: fP,
-        className: GP,
-        disabled: lP,
-        note: IP
-      } = PP;
-      return (0, vP.jsxs)("div", {
-        "aria-disabled": lP || void 0,
+        label: Qe,
+        onClick: je,
+        checked: le,
+        circleInfoText: Me,
+        className: ne,
+        disabled: Ye,
+        note: oe
+      } = ee;
+      return (0, Ae.jsxs)("div", {
+        "aria-disabled": Ye || void 0,
         "data-pad-focusable": !0,
-        className: wP()("SettingBox CheckboxContainer", {
-          [GP]: GP,
-          SettingBoxDisabled: lP
+        className: re()("SettingBox CheckboxContainer", {
+          [ne]: ne,
+          SettingBoxDisabled: Ye
         }),
         onClick: () => {
-          lP || RP(!AP)
+          Ye || je(!le)
         },
-        children: [(0, vP.jsxs)("div", {
+        children: [(0, Ae.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, vP.jsx)("label", {
+          children: [(0, Ae.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, vP.jsx)(sP.b, {
+            children: (0, Ae.jsx)(ae.b, {
               className: "SettingsCheckbox",
-              checked: AP,
-              disabled: lP,
+              checked: le,
+              disabled: Ye,
               onChange: () => {}
             })
-          }), (0, vP.jsxs)("div", {
+          }), (0, Ae.jsxs)("div", {
             className: "CheckboxText",
-            children: [JP, fP && (0, vP.jsx)("span", {
-              onClick: PP => PP.stopPropagation(),
-              children: (0, vP.jsx)(SP.c, {
+            children: [Qe, Me && (0, Ae.jsx)("span", {
+              onClick: ee => ee.stopPropagation(),
+              children: (0, Ae.jsx)(Re.e, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: fP
+                hoverInfo: Me
               })
             })]
           })]
-        }), IP && (0, vP.jsx)("div", {
+        }), oe && (0, Ae.jsx)("div", {
           className: "SettingNote",
-          children: IP
+          children: oe
         })]
       })
     }
 
-    function zP(PP) {
+    function fe(ee) {
       let {
-        name: JP,
-        onChange: RP,
-        min: fP,
-        max: sP,
-        step: GP,
-        initValue: lP,
-        circleInfoText: IP,
-        format: gP,
-        formatLabel: jP = gP,
-        className: yP,
-        padStep: zP,
-        disabled: pP = !1,
-        selectableMax: xP,
-        cappedNote: HP,
-        cappedNoteOnPush: ZP = !1,
-        note: nP,
-        onChangeComplete: DP,
-        labelAction: TP
-      } = PP;
-      const [hP, aP] = (0, AP.useState)(lP), YP = (0, AP.useRef)(lP), [iP, WP] = (0, AP.useState)(!1);
-      (0, AP.useEffect)((() => {
-        lP !== YP.current && WP(!1), YP.current = lP, aP(lP)
-      }), [lP]), (0, AP.useEffect)((() => {
-        WP(!1)
-      }), [xP]);
-      const mP = void 0 !== xP && xP < sP,
-        OP = mP ? {
-          "--slider-selectable": (xP - fP) / (sP - fP)
+        name: Qe,
+        onChange: je,
+        min: Me,
+        max: ae,
+        step: ne,
+        initValue: Ye,
+        circleInfoText: oe,
+        format: Ke,
+        formatLabel: ie = Ke,
+        className: we,
+        padStep: fe,
+        disabled: Ne = !1,
+        selectableMax: Pe,
+        cappedNote: pe,
+        cappedNoteOnPush: ce = !1,
+        note: ve,
+        onChangeComplete: Se,
+        labelAction: he
+      } = ee;
+      const [Ge, Fe] = (0, le.useState)(Ye), ge = (0, le.useRef)(Ye), [te, Be] = (0, le.useState)(!1);
+      (0, le.useEffect)((() => {
+        Ye !== ge.current && Be(!1), ge.current = Ye, Fe(Ye)
+      }), [Ye]), (0, le.useEffect)((() => {
+        Be(!1)
+      }), [Pe]);
+      const ze = void 0 !== Pe && Pe < ae,
+        Le = ze ? {
+          "--slider-selectable": (Pe - Me) / (ae - Me)
         } : void 0,
-        rP = mP && HP && (!ZP || iP) ? HP : nP,
-        XP = (0, vP.jsxs)("div", {
+        Te = ze && pe && (!ce || te) ? pe : ve,
+        Ue = (0, Ae.jsxs)("div", {
           className: "SliderText",
-          children: [`${JP}: ${jP?jP(hP):hP}`, IP && (0, vP.jsx)(SP.c, {
+          children: [`${Qe}: ${ie?ie(Ge):Ge}`, oe && (0, Ae.jsx)(Re.e, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: IP
+            hoverInfo: oe
           })]
         });
-      return (0, vP.jsxs)("div", {
-        className: wP()("SettingBox SettingsSliderDiv", {
-          [yP]: yP,
-          SettingBoxDisabled: pP,
-          SliderCapped: mP
+      return (0, Ae.jsxs)("div", {
+        className: re()("SettingBox SettingsSliderDiv", {
+          [we]: we,
+          SettingBoxDisabled: Ne,
+          SliderCapped: ze
         }),
-        style: OP,
-        children: [void 0 === TP && XP, void 0 !== TP && (0, vP.jsxs)("div", {
+        style: Le,
+        children: [void 0 === he && Ue, void 0 !== he && (0, Ae.jsxs)("div", {
           className: "SliderHeader",
-          children: [XP, TP]
-        }), (0, vP.jsx)("div", {
+          children: [Ue, he]
+        }), (0, Ae.jsx)("div", {
           className: "SliderDiv",
-          children: (0, vP.jsx)(LP, {
-            value: hP,
-            min: fP,
-            max: sP,
-            step: GP,
-            onChange: PP => {
-              if (mP && PP > xP && WP(!0), mP && PP >= xP && hP === xP) return;
-              const JP = mP ? Math.min(PP, xP) : PP;
-              mP && JP < xP && WP(!1), YP.current = JP, aP(JP), RP(JP)
+          children: (0, Ae.jsx)(me, {
+            value: Ge,
+            min: Me,
+            max: ae,
+            step: ne,
+            onChange: ee => {
+              if (ze && ee > Pe && Be(!0), ze && ee >= Pe && Ge === Pe) return;
+              const Qe = ze ? Math.min(ee, Pe) : ee;
+              ze && Qe < Pe && Be(!1), ge.current = Qe, Fe(Qe), je(Qe)
             },
-            onChangeComplete: DP && (() => {
-              DP(YP.current)
+            onChangeComplete: Se && (() => {
+              Se(ge.current)
             }),
-            format: gP,
-            padStep: zP,
-            disabled: pP
+            format: Ke,
+            padStep: fe,
+            disabled: Ne
           })
-        }), rP && (0, vP.jsx)("div", {
+        }), Te && (0, Ae.jsx)("div", {
           className: "SettingNote",
-          children: rP
+          children: Te
         })]
       })
     }
-    const pP = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const Ne = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function xP(PP) {
-      var JP;
-      return (null !== (JP = String(PP).split(".")[1]) && void 0 !== JP ? JP : "").length
+    function Pe(ee) {
+      var Qe;
+      return (null !== (Qe = String(ee).split(".")[1]) && void 0 !== Qe ? Qe : "").length
     }
 
-    function LP(PP) {
+    function me(ee) {
       let {
-        value: JP,
-        min: RP,
-        max: sP,
-        step: SP,
-        onChange: GP,
-        orientation: lP,
-        reverse: wP,
-        setIsChanging: IP,
-        tooltip: gP,
-        labels: yP,
-        handleLabel: zP,
-        format: LP,
-        onChangeStart: HP,
-        onChangeComplete: ZP,
-        padStep: nP,
-        disabled: DP = !1
-      } = PP;
-      const TP = (0, AP.useRef)(null),
-        hP = (0, AP.useRef)(null);
-      (0, AP.useLayoutEffect)((() => {
-        var PP, JP, RP;
-        const AP = null !== (PP = null === (JP = TP.current) || void 0 === JP ? void 0 : JP.querySelector(".rangeslider")) && void 0 !== PP ? PP : null;
-        null === AP || void 0 === AP || AP.setAttribute("data-pad-slider", ""), null === AP || void 0 === AP || AP.setAttribute("data-pad-focusable", ""), null === AP || void 0 === AP || null === (RP = AP.querySelector(".rangeslider__handle")) || void 0 === RP || RP.setAttribute("data-pad-slider-handle", ""), hP.current = AP
-      }), []), (0, AP.useLayoutEffect)((() => {
-        var PP, JP;
-        DP ? null === (PP = hP.current) || void 0 === PP || PP.setAttribute("aria-disabled", "true") : null === (JP = hP.current) || void 0 === JP || JP.removeAttribute("aria-disabled")
-      }), [DP]);
-      const aP = Math.max(xP(SP), xP(RP)),
-        YP = PP => {
-          if (PP >= sP) return sP;
-          if (PP <= RP) return RP;
-          const JP = Number((Math.round((PP - RP) / SP) * SP + RP).toFixed(aP));
-          return Math.min(sP, Math.max(RP, JP))
+        value: Qe,
+        min: je,
+        max: ae,
+        step: Re,
+        onChange: ne,
+        orientation: Ye,
+        reverse: re,
+        setIsChanging: oe,
+        tooltip: Ke,
+        labels: we,
+        handleLabel: fe,
+        format: me,
+        onChangeStart: pe,
+        onChangeComplete: ce,
+        padStep: ve,
+        disabled: Se = !1
+      } = ee;
+      const he = (0, le.useRef)(null),
+        Ge = (0, le.useRef)(null);
+      (0, le.useLayoutEffect)((() => {
+        var ee, Qe, je;
+        const le = null !== (ee = null === (Qe = he.current) || void 0 === Qe ? void 0 : Qe.querySelector(".rangeslider")) && void 0 !== ee ? ee : null;
+        null === le || void 0 === le || le.setAttribute("data-pad-slider", ""), null === le || void 0 === le || le.setAttribute("data-pad-focusable", ""), null === le || void 0 === le || null === (je = le.querySelector(".rangeslider__handle")) || void 0 === je || je.setAttribute("data-pad-slider-handle", ""), Ge.current = le
+      }), []), (0, le.useLayoutEffect)((() => {
+        var ee, Qe;
+        Se ? null === (ee = Ge.current) || void 0 === ee || ee.setAttribute("aria-disabled", "true") : null === (Qe = Ge.current) || void 0 === Qe || Qe.removeAttribute("aria-disabled")
+      }), [Se]);
+      const Fe = Math.max(Pe(Re), Pe(je)),
+        ge = ee => {
+          if (ee >= ae) return ae;
+          if (ee <= je) return je;
+          const Qe = Number((Math.round((ee - je) / Re) * Re + je).toFixed(Fe));
+          return Math.min(ae, Math.max(je, Qe))
         },
-        iP = (0, AP.useRef)(ZP);
-      iP.current = ZP, (0, AP.useEffect)((() => {
-        const PP = TP.current;
-        if (!PP) return;
-        const JP = PP => {
-          var JP;
-          pP.has(PP.key) && (null === (JP = iP.current) || void 0 === JP || JP.call(iP))
+        te = (0, le.useRef)(ce);
+      te.current = ce, (0, le.useEffect)((() => {
+        const ee = he.current;
+        if (!ee) return;
+        const Qe = ee => {
+          var Qe;
+          Ne.has(ee.key) && (null === (Qe = te.current) || void 0 === Qe || Qe.call(te))
         };
-        return PP.addEventListener("keyup", JP), () => {
-          PP.removeEventListener("keyup", JP)
+        return ee.addEventListener("keyup", Qe), () => {
+          ee.removeEventListener("keyup", Qe)
         }
       }), []);
-      const WP = (0, AP.useRef)(null),
-        mP = (0, AP.useRef)((() => {}));
-      mP.current = () => {
-        null === IP || void 0 === IP || IP(!1), null === ZP || void 0 === ZP || ZP()
-      }, (0, AP.useLayoutEffect)((() => {
-        const PP = WP.current,
-          JP = TP.current;
-        let RP = !1;
-        const AP = () => {
-            PP.state.active && PP.handleEnd()
+      const Be = (0, le.useRef)(null),
+        ze = (0, le.useRef)((() => {}));
+      ze.current = () => {
+        null === oe || void 0 === oe || oe(!1), null === ce || void 0 === ce || ce()
+      }, (0, le.useLayoutEffect)((() => {
+        const ee = Be.current,
+          Qe = he.current;
+        let je = !1;
+        const le = () => {
+            ee.state.active && ee.handleEnd()
           },
-          fP = PP => {
-            RP = Array.from(PP.touches).some((PP => PP.target instanceof Node && JP.contains(PP.target))), "touchcancel" !== PP.type || RP || AP()
+          Me = ee => {
+            je = Array.from(ee.touches).some((ee => ee.target instanceof Node && Qe.contains(ee.target))), "touchcancel" !== ee.type || je || le()
           },
-          sP = () => {
-            RP || document.hasFocus() || AP()
+          ae = () => {
+            je || document.hasFocus() || le()
           },
-          SP = PP => {
-            RP || PP.buttons !== 1 << [0, 2, 1][PP.button] || AP()
+          Re = ee => {
+            je || ee.buttons !== 1 << [0, 2, 1][ee.button] || le()
           };
-        return JP.addEventListener("touchstart", fP, !0), JP.addEventListener("touchend", fP, !0), JP.addEventListener("touchcancel", fP, !0), window.addEventListener("blur", sP), document.addEventListener("mousedown", SP, !0), () => {
-          JP.removeEventListener("touchstart", fP, !0), JP.removeEventListener("touchend", fP, !0), JP.removeEventListener("touchcancel", fP, !0), window.removeEventListener("blur", sP), document.removeEventListener("mousedown", SP, !0), document.removeEventListener("mousemove", PP.handleDrag), document.removeEventListener("mouseup", PP.handleEnd), PP.state.active && mP.current()
+        return Qe.addEventListener("touchstart", Me, !0), Qe.addEventListener("touchend", Me, !0), Qe.addEventListener("touchcancel", Me, !0), window.addEventListener("blur", ae), document.addEventListener("mousedown", Re, !0), () => {
+          Qe.removeEventListener("touchstart", Me, !0), Qe.removeEventListener("touchend", Me, !0), Qe.removeEventListener("touchcancel", Me, !0), window.removeEventListener("blur", ae), document.removeEventListener("mousedown", Re, !0), document.removeEventListener("mousemove", ee.handleDrag), document.removeEventListener("mouseup", ee.handleEnd), ee.state.active && ze.current()
         }
       }), []);
-      const OP = (0, AP.useRef)(!1);
-      return (0, jP.f)(hP, {
-        adjust: PP => {
-          if (DP) return;
-          const AP = null !== nP && void 0 !== nP ? nP : Math.max(SP, Math.round((sP - RP) / 20 / SP) * SP),
-            fP = YP(JP + PP * AP * (wP ? -1 : 1));
-          fP !== JP && (null === HP || void 0 === HP || HP(), GP(fP), null === ZP || void 0 === ZP || ZP())
+      const Le = (0, le.useRef)(!1);
+      return (0, ie.d)(Ge, {
+        adjust: ee => {
+          if (Se) return;
+          const le = null !== ve && void 0 !== ve ? ve : Math.max(Re, Math.round((ae - je) / 20 / Re) * Re),
+            Me = ge(Qe + ee * le * (re ? -1 : 1));
+          Me !== Qe && (null === pe || void 0 === pe || pe(), ne(Me), null === ce || void 0 === ce || ce())
         },
-        setFraction: PP => {
-          if (DP) return;
-          const AP = YP(RP + (wP ? 1 - PP : PP) * (sP - RP));
-          AP !== JP && (OP.current || (OP.current = !0, null === HP || void 0 === HP || HP()), GP(AP))
+        setFraction: ee => {
+          if (Se) return;
+          const le = ge(je + (re ? 1 - ee : ee) * (ae - je));
+          le !== Qe && (Le.current || (Le.current = !0, null === pe || void 0 === pe || pe()), ne(le))
         },
         endDrag: () => {
-          OP.current && (OP.current = !1, null === ZP || void 0 === ZP || ZP())
+          Le.current && (Le.current = !1, null === ce || void 0 === ce || ce())
         }
-      }), (0, vP.jsx)("div", {
-        ref: TP,
+      }), (0, Ae.jsx)("div", {
+        ref: he,
         style: {
           display: "contents"
         },
-        children: (0, vP.jsx)(fP.d, {
-          ref: WP,
-          value: JP,
-          min: RP,
-          max: sP,
-          step: SP,
-          onChange: (PP, JP) => {
-            if ("keydown" !== JP.type) {
-              if ("mousemove" === JP.type && 0 === JP.buttons) return void WP.current.handleEnd();
-              if (WP.current.state.limit <= 0) return
+        children: (0, Ae.jsx)(Me.d, {
+          ref: Be,
+          value: Qe,
+          min: je,
+          max: ae,
+          step: Re,
+          onChange: (ee, Qe) => {
+            if ("keydown" !== Qe.type) {
+              if ("mousemove" === Qe.type && 0 === Qe.buttons) return void Be.current.handleEnd();
+              if (Be.current.state.limit <= 0) return
             }
-            GP(YP(PP))
+            ne(ge(ee))
           },
-          orientation: lP,
-          reverse: wP,
-          tooltip: gP,
-          labels: yP,
-          handleLabel: zP,
-          format: LP,
+          orientation: Ye,
+          reverse: re,
+          tooltip: Ke,
+          labels: we,
+          handleLabel: fe,
+          format: me,
           onChangeStart: () => {
-            null === HP || void 0 === HP || HP(), null === IP || void 0 === IP || IP(!0)
+            null === pe || void 0 === pe || pe(), null === oe || void 0 === oe || oe(!0)
           },
           onChangeComplete: () => {
-            mP.current()
+            ze.current()
           }
         })
       })
     }
-    async function HP() {
-      const PP = IP.NotificationProvider.showPromptPopup({
+    async function pe() {
+      const ee = oe.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -278,457 +278,457 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await PP.getResult() && (0, gP.reloadBloxd)()
+      !0 === await ee.getResult() && (0, Ke.reloadBloxd)()
     }
 
-    function ZP(PP) {
+    function ce(ee) {
       let {
-        label: JP,
-        options: RP,
-        value: AP,
-        onChange: fP,
-        circleInfoText: sP
-      } = PP;
-      return (0, vP.jsxs)("div", {
+        label: Qe,
+        options: je,
+        value: le,
+        onChange: Me,
+        circleInfoText: ae
+      } = ee;
+      return (0, Ae.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, vP.jsxs)("div", {
+        children: [(0, Ae.jsxs)("div", {
           className: "SliderText",
-          children: [JP, sP && (0, vP.jsx)(SP.c, {
+          children: [Qe, ae && (0, Ae.jsx)(Re.e, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: sP
+            hoverInfo: ae
           })]
-        }), (0, vP.jsx)(GP.b, {
-          ariaLabel: JP,
-          options: RP,
-          value: AP,
-          onChange: fP
+        }), (0, Ae.jsx)(ne.b, {
+          ariaLabel: Qe,
+          options: je,
+          value: le,
+          onChange: Me
         })]
       })
     }
   },
-  8760: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => EP
+  8701: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      default: () => Ze
     });
-    var AP = RP(71),
-      fP = RP(1871),
-      sP = RP(8653),
-      SP = RP(433),
-      GP = RP(457),
-      lP = RP(1895),
-      wP = RP(1797),
-      IP = RP(1857),
-      gP = RP(1784),
-      jP = RP(1673),
-      vP = RP(1968),
-      yP = RP(4418),
-      zP = RP(4826),
-      pP = RP(6210),
-      xP = RP(1357),
-      LP = RP(1843),
-      HP = RP(115),
-      ZP = RP(1442);
-    const nP = RP.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
-    var DP = RP(1337),
-      TP = RP.n(DP),
-      hP = RP(1706),
-      aP = RP(1658),
-      YP = RP(8646),
-      iP = RP(1536);
-    const WP = (0, AP.lazy)((() => Promise.all([RP.e(135), RP.e(101), RP.e(164), RP.e(162), RP.e(142)]).then((() => RP(8687))).then((PP => ({
-      default: PP.ShaderPackPublishForm
+    var le = je(69),
+      Me = je(1863),
+      ae = je(8588),
+      Re = je(430),
+      ne = je(450),
+      Ye = je(1884),
+      re = je(1782),
+      oe = je(1850),
+      Ke = je(1768),
+      ie = je(1652),
+      Ae = je(1950),
+      we = je(4395),
+      fe = je(4847),
+      Ne = je(6182),
+      Pe = je(1333),
+      me = je(1837),
+      pe = je(117),
+      ce = je(1412);
+    const ve = je.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
+    var Se = je(1315),
+      he = je.n(Se),
+      Ge = je(1676),
+      Fe = je(1638),
+      ge = je(8583),
+      te = je(1515);
+    const Be = (0, le.lazy)((() => Promise.all([je.e(135), je.e(101), je.e(164), je.e(162), je.e(142)]).then((() => je(8630))).then((ee => ({
+      default: ee.ShaderPackPublishForm
     })))));
 
-    function mP(PP) {
+    function ze(ee) {
       let {
-        details: JP,
-        owner: RP,
-        onChanged: fP
-      } = PP;
+        details: Qe,
+        owner: je,
+        onChanged: Me
+      } = ee;
       const {
-        t: SP
-      } = (0, ZP.A)(), GP = (0, IP.useNavigatePreserveSearch)(), {
-        userContext: lP
-      } = (0, xP.e)(), [jP, vP] = (0, AP.useState)(!1), [yP, zP] = (0, AP.useState)(null), [pP, HP] = (0, AP.useState)(!1), {
-        packId: nP,
-        name: DP,
-        description: mP,
-        live: OP
-      } = JP;
-      async function rP(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fP;
-        vP(!0), zP(null);
+        t: Re
+      } = (0, ce.F)(), ne = (0, oe.useNavigatePreserveSearch)(), {
+        userContext: Ye
+      } = (0, Pe.c)(), [ie, Ae] = (0, le.useState)(!1), [we, fe] = (0, le.useState)(null), [Ne, pe] = (0, le.useState)(!1), {
+        packId: ve,
+        name: Se,
+        description: ze,
+        live: Le
+      } = Qe;
+      async function Te(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Me;
+        Ae(!0), fe(null);
         try {
-          await PP(), JP()
-        } catch (RP) {
-          console.error("Failed to change a shader pack", RP), zP((0, YP.s)(RP, SP, "shaderPackListing:ownerActionFailed"))
+          await ee(), Qe()
+        } catch (je) {
+          console.error("Failed to change a shader pack", je), fe((0, ge.x)(je, Re, "shaderPackListing:ownerActionFailed"))
         } finally {
-          vP(!1)
+          Ae(!1)
         }
       }
-      const XP = (0, YP.n)(lP);
-      return (0, iP.jsxs)("section", {
+      const Ue = (0, ge.p)(Ye);
+      return (0, te.jsxs)("section", {
         className: "ShaderPackOwnerPanel",
-        children: [(0, iP.jsx)("h2", {
+        children: [(0, te.jsx)("h2", {
           className: "ShaderPackSectionTitle",
-          children: SP("general:manage")
-        }), (0, YP.W)(RP, !(null === OP || void 0 === OP || !OP.renderId), Date.now(), SP).map((PP => (0, iP.jsxs)("div", {
-          className: TP()("ShaderPackOwnerNotice", {
-            Warning: "warning" === PP.tone
+          children: Re("general:manage")
+        }), (0, ge.Z)(je, !(null === Le || void 0 === Le || !Le.renderId), Date.now(), Re).map((ee => (0, te.jsxs)("div", {
+          className: he()("ShaderPackOwnerNotice", {
+            Warning: "warning" === ee.tone
           }),
-          children: [(0, iP.jsx)(hP.b, {
-            name: "warning" === PP.tone ? "triangle-exclamation" : "circle-info"
-          }), (0, iP.jsxs)("div", {
-            children: [PP.text, PP.detail && (0, iP.jsx)("pre", {
+          children: [(0, te.jsx)(Ge.e, {
+            name: "warning" === ee.tone ? "triangle-exclamation" : "circle-info"
+          }), (0, te.jsxs)("div", {
+            children: [ee.text, ee.detail && (0, te.jsx)("pre", {
               className: "ShaderPackOwnerNoticeDetail",
-              children: PP.detail
+              children: ee.detail
             })]
           })]
-        }, PP.text))), JP.ban && (0, iP.jsxs)("div", {
+        }, ee.text))), Qe.ban && (0, te.jsxs)("div", {
           className: "ShaderPackOwnerNotice Warning",
-          children: [(0, iP.jsx)(hP.b, {
+          children: [(0, te.jsx)(Ge.e, {
             name: "ban"
-          }), (0, iP.jsxs)("div", {
-            children: ["Banned by ", JP.ban.byName, " on ", new Date(JP.ban.at).toLocaleString()]
+          }), (0, te.jsxs)("div", {
+            children: ["Banned by ", Qe.ban.byName, " on ", new Date(Qe.ban.at).toLocaleString()]
           })]
-        }), yP && (0, iP.jsx)("div", {
+        }), we && (0, te.jsx)("div", {
           className: "ShaderPackOwnerError",
-          children: yP
-        }), (0, iP.jsxs)("div", {
+          children: we
+        }), (0, te.jsxs)("div", {
           className: "ShaderPackOwnerActions",
-          children: [(0, iP.jsxs)(gP.O, {
-            disabled: jP,
+          children: [(0, te.jsxs)(Ke.$, {
+            disabled: ie,
             onClick: () => {
               !async function() {
-                const PP = await aP.NotificationProvider.showInputPopup({
+                const ee = await Fe.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:renameTitle",
-                  initialValue: DP,
-                  maxLength: sP.E,
+                  initialValue: Se,
+                  maxLength: ae.F,
                   submitText: "general:save",
-                  validate: PP => PP.trim().length < sP.H ? SP("shaderPackListing:nameTooShort", {
-                    min: String(sP.H)
+                  validate: ee => ee.trim().length < ae.I ? Re("shaderPackListing:nameTooShort", {
+                    min: String(ae.I)
                   }) : null
                 }).getResult();
-                "notificationTornDown" !== PP && "submit" === (null === PP || void 0 === PP ? void 0 : PP.type) && PP.value.trim() !== DP && await rP((() => LP.e.updateShaderPack(lP, {
-                  packId: nP,
-                  name: PP.value.trim()
+                "notificationTornDown" !== ee && "submit" === (null === ee || void 0 === ee ? void 0 : ee.type) && ee.value.trim() !== Se && await Te((() => me.b.updateShaderPack(Ye, {
+                  packId: ve,
+                  name: ee.value.trim()
                 })))
               }()
             },
-            children: [(0, iP.jsx)(hP.b, {
+            children: [(0, te.jsx)(Ge.e, {
               name: "pen"
-            }), " ", SP("shaderPackListing:rename")]
-          }), (0, iP.jsxs)(gP.O, {
-            disabled: jP,
+            }), " ", Re("shaderPackListing:rename")]
+          }), (0, te.jsxs)(Ke.$, {
+            disabled: ie,
             onClick: () => {
               !async function() {
-                const PP = await aP.NotificationProvider.showInputPopup({
+                const ee = await Fe.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:editDescription",
-                  initialValue: mP,
-                  maxLength: sP.t,
+                  initialValue: ze,
+                  maxLength: ae.r,
                   multiline: !0,
                   allowEmptySubmit: !0,
                   submitText: "general:save"
                 }).getResult();
-                "notificationTornDown" !== PP && "submit" === (null === PP || void 0 === PP ? void 0 : PP.type) && PP.value.trim() !== mP && await rP((() => LP.e.updateShaderPack(lP, {
-                  packId: nP,
-                  description: PP.value.trim()
+                "notificationTornDown" !== ee && "submit" === (null === ee || void 0 === ee ? void 0 : ee.type) && ee.value.trim() !== ze && await Te((() => me.b.updateShaderPack(Ye, {
+                  packId: ve,
+                  description: ee.value.trim()
                 })))
               }()
             },
-            children: [(0, iP.jsx)(hP.b, {
+            children: [(0, te.jsx)(Ge.e, {
               name: "file-lines"
-            }), " ", SP("shaderPackListing:editDescription")]
-          }), (0, iP.jsxs)(gP.O, {
-            disabled: jP || RP.isBanned && !RP.listed,
+            }), " ", Re("shaderPackListing:editDescription")]
+          }), (0, te.jsxs)(Ke.$, {
+            disabled: ie || je.isBanned && !je.listed,
             onClick: () => {
-              rP((() => LP.e.updateShaderPack(lP, {
-                packId: nP,
-                listed: !RP.listed
+              Te((() => me.b.updateShaderPack(Ye, {
+                packId: ve,
+                listed: !je.listed
               })))
             },
-            children: [(0, iP.jsx)(hP.b, {
-              name: RP.listed ? "eye-slash" : "eye"
-            }), " ", SP(RP.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
-          }), !RP.isBanned && (0, iP.jsxs)(gP.c, {
-            disabled: jP,
+            children: [(0, te.jsx)(Ge.e, {
+              name: je.listed ? "eye-slash" : "eye"
+            }), " ", Re(je.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
+          }), !je.isBanned && (0, te.jsxs)(Ke.i, {
+            disabled: ie,
             onClick: () => {
-              HP(!pP)
+              pe(!Ne)
             },
-            children: [(0, iP.jsx)(hP.b, {
+            children: [(0, te.jsx)(Ge.e, {
               name: "upload"
-            }), " ", SP("shaderPackListing:uploadVersion")]
-          }), (0, iP.jsxs)(gP.M, {
-            disabled: jP || RP.isBanned,
+            }), " ", Re("shaderPackListing:uploadVersion")]
+          }), (0, te.jsxs)(Ke.V, {
+            disabled: ie || je.isBanned,
             onClick: () => {
               !async function() {
-                !0 === await aP.NotificationProvider.showPromptPopup({
+                !0 === await Fe.NotificationProvider.showPromptPopup({
                   title: "shaderPackListing:deleteTitle",
                   subtitle: "shaderPackListing:deleteSubtitle",
                   confirmText: "general:delete",
                   cancelText: "general:cancel",
                   destructive: !0
-                }).getResult() && await rP((() => LP.e.deleteShaderPack(lP, nP)), (() => {
-                  GP(`${YP.V}?section=mine`, {
+                }).getResult() && await Te((() => me.b.deleteShaderPack(Ye, ve)), (() => {
+                  ne(`${ge.W}?section=mine`, {
                     replace: !0
                   })
                 }))
               }()
             },
-            children: [(0, iP.jsx)(hP.b, {
+            children: [(0, te.jsx)(Ge.e, {
               name: "trash-can"
-            }), " ", SP("general:delete")]
-          }), XP && (0, iP.jsxs)(gP.M, {
-            disabled: jP,
+            }), " ", Re("general:delete")]
+          }), Ue && (0, te.jsxs)(Ke.V, {
+            disabled: ie,
             onClick: () => {
-              rP((() => LP.e.setShaderPackBanned(lP, nP, !RP.isBanned)))
+              Te((() => me.b.setShaderPackBanned(Ye, ve, !je.isBanned)))
             },
-            children: [(0, iP.jsx)(hP.b, {
-              name: RP.isBanned ? "circle-check" : "ban"
-            }), " ", RP.isBanned ? "Unban" : "Ban"]
+            children: [(0, te.jsx)(Ge.e, {
+              name: je.isBanned ? "circle-check" : "ban"
+            }), " ", je.isBanned ? "Unban" : "Ban"]
           })]
-        }), pP && (0, iP.jsx)(AP.Suspense, {
-          fallback: (0, iP.jsx)(wP.b, {}),
-          children: (0, iP.jsx)(WP, {
+        }), Ne && (0, te.jsx)(le.Suspense, {
+          fallback: (0, te.jsx)(re.d, {}),
+          children: (0, te.jsx)(Be, {
             existing: {
-              packId: nP,
-              name: DP,
-              description: mP
+              packId: ve,
+              name: Se,
+              description: ze
             },
             onPublished: () => {
-              HP(!1), fP()
+              pe(!1), Me()
             }
           })
         })]
       })
     }
-    var OP = RP(93),
-      rP = RP(2356),
-      XP = RP(1521),
-      oP = RP(7105),
-      NP = RP(1453),
-      cP = RP(8664),
-      FP = RP(8660),
-      kP = RP(8675);
+    var Le = je(89),
+      Te = je(2311),
+      Ue = je(1504),
+      qe = je(7081),
+      Je = je(1426),
+      We = je(8602),
+      Ce = je(8597),
+      ye = je(8614);
 
-    function qP(PP) {
+    function Ie(ee) {
       let {
-        item: JP
-      } = PP;
+        item: Qe
+      } = ee;
       const {
-        t: RP
-      } = (0, ZP.A)(), [fP] = (0, cP.j)(), [SP, GP] = (0, AP.useState)(fP), [lP, wP] = (0, AP.useState)(!1), [IP, gP] = (0, AP.useState)(!1), {
-        s3Url: jP
-      } = NP.clientSideServerUrls, {
-        width: vP,
-        height: yP
-      } = sP.v.large, zP = (0, sP.x)(jP, JP, SP, "large"), {
-        renderVersion: pP
-      } = JP;
-      return (0, iP.jsxs)("div", {
+        t: je
+      } = (0, ce.F)(), [Me] = (0, We.k)(), [Re, ne] = (0, le.useState)(Me), [Ye, re] = (0, le.useState)(!1), [oe, Ke] = (0, le.useState)(!1), {
+        s3Url: ie
+      } = Je.clientSideServerUrls, {
+        width: Ae,
+        height: we
+      } = ae.u.large, fe = (0, ae.y)(ie, Qe, Re, "large"), {
+        renderVersion: Ne
+      } = Qe;
+      return (0, te.jsxs)("div", {
         className: "ShaderPackPreviews",
-        children: [(0, iP.jsx)(kP.d, {
-          selected: SP,
-          onSelect: PP => {
-            GP(PP), wP(!1)
+        children: [(0, te.jsx)(ye.b, {
+          selected: Re,
+          onSelect: ee => {
+            ne(ee), re(!1)
           },
-          imageUrl: PP => (0, sP.x)(jP, JP, PP, "thumb")
-        }), (0, iP.jsxs)("div", {
+          imageUrl: ee => (0, ae.y)(ie, Qe, ee, "thumb")
+        }), (0, te.jsxs)("div", {
           className: "ShaderPackPreviewStage",
-          children: [!lP && (0, iP.jsxs)("button", {
+          children: [!Ye && (0, te.jsxs)("button", {
             type: "button",
             className: "ShaderPackPreviewMain",
-            title: null === pP ? void 0 : RP("shaderPackListing:fullSize"),
-            disabled: null === pP,
+            title: null === Ne ? void 0 : je("shaderPackListing:fullSize"),
+            disabled: null === Ne,
             onClick: () => {
-              gP(!0)
+              Ke(!0)
             },
-            children: [(0, iP.jsx)("img", {
-              src: zP,
-              width: vP,
-              height: yP,
-              alt: RP(YP.ab[SP]),
+            children: [(0, te.jsx)("img", {
+              src: fe,
+              width: Ae,
+              height: we,
+              alt: je(ge.ib[Re]),
               draggable: !1
-            }), (0, iP.jsx)(FP.c, {
-              item: JP
+            }), (0, te.jsx)(Ce.e, {
+              item: Qe
             })]
-          }), !lP && null !== pP && (0, iP.jsxs)(BP, {
+          }), !Ye && null !== Ne && (0, te.jsxs)(de, {
             side: "Right",
             onClick: () => {
-              wP(!0)
+              re(!0)
             },
-            children: [(0, iP.jsx)(hP.b, {
+            children: [(0, te.jsx)(Ge.e, {
               name: "arrows-left-right"
-            }), " ", RP("shaderPackListing:compare")]
-          }), lP && null !== pP && (0, iP.jsx)(KP, {
-            item: JP,
-            packUrl: zP,
-            baselineUrl: (0, sP.p)(jP, pP, SP, "large")
-          }), lP && (0, iP.jsx)(BP, {
+            }), " ", je("shaderPackListing:compare")]
+          }), Ye && null !== Ne && (0, te.jsx)(be, {
+            item: Qe,
+            packUrl: fe,
+            baselineUrl: (0, ae.q)(ie, Ne, Re, "large")
+          }), Ye && (0, te.jsx)(de, {
             side: "Left",
             onClick: () => {
-              wP(!1)
+              re(!1)
             },
-            children: RP("shaderPackListing:withPack")
-          }), lP && (0, iP.jsx)(BP, {
+            children: je("shaderPackListing:withPack")
+          }), Ye && (0, te.jsx)(de, {
             side: "Right",
             onClick: () => {
-              wP(!1)
+              re(!1)
             },
-            children: RP("shaderPackListing:withoutPack")
+            children: je("shaderPackListing:withoutPack")
           })]
-        }), IP && (0, iP.jsx)(eP, {
-          fullUrl: (0, sP.x)(jP, JP, SP, "full"),
-          largeUrl: zP,
-          alt: RP(YP.ab[SP]),
+        }), oe && (0, te.jsx)(He, {
+          fullUrl: (0, ae.y)(ie, Qe, Re, "full"),
+          largeUrl: fe,
+          alt: je(ge.ib[Re]),
           onClose: () => {
-            gP(!1)
+            Ke(!1)
           }
         })]
       })
     }
 
-    function eP(PP) {
+    function He(ee) {
       let {
-        fullUrl: JP,
-        largeUrl: RP,
-        alt: fP,
-        onClose: sP
-      } = PP;
-      const SP = (0, AP.useRef)(null);
-      return (0, XP.t)("popup", SP, sP), (0, AP.useEffect)((() => {
-        function PP(PP) {
-          "Escape" === PP.key && (PP.stopPropagation(), sP())
+        fullUrl: Qe,
+        largeUrl: je,
+        alt: Me,
+        onClose: ae
+      } = ee;
+      const Re = (0, le.useRef)(null);
+      return (0, Ue.u)("popup", Re, ae), (0, le.useEffect)((() => {
+        function ee(ee) {
+          "Escape" === ee.key && (ee.stopPropagation(), ae())
         }
-        return window.addEventListener("keydown", PP, !0), () => {
-          window.removeEventListener("keydown", PP, !0)
+        return window.addEventListener("keydown", ee, !0), () => {
+          window.removeEventListener("keydown", ee, !0)
         }
-      }), [sP]), (0, OP.createPortal)((0, iP.jsxs)("div", {
-        ref: SP,
+      }), [ae]), (0, Le.createPortal)((0, te.jsxs)("div", {
+        ref: Re,
         className: "ShaderPackFullSize",
-        onClick: sP,
-        children: [(0, iP.jsx)("img", {
+        onClick: ae,
+        children: [(0, te.jsx)("img", {
           className: "ShaderPackFullSizeImage",
-          src: JP,
-          alt: fP,
+          src: Qe,
+          alt: Me,
           draggable: !1,
           style: {
-            backgroundImage: `url(${RP})`
+            backgroundImage: `url(${je})`
           }
-        }), (0, iP.jsx)(gP.g, {
+        }), (0, te.jsx)(Ke.p, {
           className: "ShaderPackFullSizeClose",
-          onClick: sP
+          onClick: ae
         })]
       }), document.body)
     }
-    const dP = 5;
+    const se = 5;
 
-    function KP(PP) {
+    function be(ee) {
       let {
-        item: JP,
-        packUrl: RP,
-        baselineUrl: fP
-      } = PP;
+        item: Qe,
+        packUrl: je,
+        baselineUrl: Me
+      } = ee;
       const {
-        t: SP
-      } = (0, ZP.A)(), [GP, lP] = (0, AP.useState)(50), wP = (0, AP.useRef)(!1), IP = (0, AP.useRef)(null), {
-        width: gP,
-        height: jP
-      } = sP.v.large;
+        t: Re
+      } = (0, ce.F)(), [ne, Ye] = (0, le.useState)(50), re = (0, le.useRef)(!1), oe = (0, le.useRef)(null), {
+        width: Ke,
+        height: ie
+      } = ae.u.large;
 
-      function vP(PP) {
-        lP((JP => (0, rP.e)(JP + PP, 0, 100)))
+      function Ae(ee) {
+        Ye((Qe => (0, Te.e)(Qe + ee, 0, 100)))
       }
 
-      function yP(PP) {
-        const JP = PP.currentTarget.getBoundingClientRect();
-        lP((0, rP.e)((PP.clientX - JP.left) / JP.width * 100, 0, 100))
+      function we(ee) {
+        const Qe = ee.currentTarget.getBoundingClientRect();
+        Ye((0, Te.e)((ee.clientX - Qe.left) / Qe.width * 100, 0, 100))
       }
-      return (0, oP.f)(IP, {
-        adjust: PP => {
-          vP(PP * dP)
+      return (0, qe.d)(oe, {
+        adjust: ee => {
+          Ae(ee * se)
         },
-        setFraction: PP => {
-          lP(100 * PP)
+        setFraction: ee => {
+          Ye(100 * ee)
         },
         endDrag: () => {}
-      }), (0, iP.jsxs)("div", {
-        ref: IP,
+      }), (0, te.jsxs)("div", {
+        ref: oe,
         className: "ShaderPackCompare",
         "data-pad-slider": "",
         "data-pad-focusable": "",
         role: "slider",
         tabIndex: 0,
-        "aria-label": SP("shaderPackListing:compare"),
+        "aria-label": Re("shaderPackListing:compare"),
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(GP),
+        "aria-valuenow": Math.round(ne),
         style: {
-          "--split": `${GP}%`
+          "--split": `${ne}%`
         },
-        onKeyDown: function(PP) {
-          const JP = "ArrowLeft" === PP.key ? -dP : "ArrowRight" === PP.key ? dP : 0;
-          0 !== JP && (PP.preventDefault(), vP(JP))
+        onKeyDown: function(ee) {
+          const Qe = "ArrowLeft" === ee.key ? -se : "ArrowRight" === ee.key ? se : 0;
+          0 !== Qe && (ee.preventDefault(), Ae(Qe))
         },
-        onPointerDown: PP => {
-          wP.current = !0, PP.currentTarget.setPointerCapture(PP.pointerId), yP(PP)
+        onPointerDown: ee => {
+          re.current = !0, ee.currentTarget.setPointerCapture(ee.pointerId), we(ee)
         },
-        onPointerMove: PP => {
-          wP.current && yP(PP)
+        onPointerMove: ee => {
+          re.current && we(ee)
         },
         onPointerUp: () => {
-          wP.current = !1
+          re.current = !1
         },
         onPointerCancel: () => {
-          wP.current = !1
+          re.current = !1
         },
-        children: [(0, iP.jsx)("img", {
+        children: [(0, te.jsx)("img", {
           className: "ShaderPackCompareBaseline",
-          src: fP,
-          width: gP,
-          height: jP,
+          src: Me,
+          width: Ke,
+          height: ie,
           alt: "",
           draggable: !1,
           style: {
-            backgroundImage: `url(${RP})`
+            backgroundImage: `url(${je})`
           }
-        }), (0, iP.jsx)("div", {
+        }), (0, te.jsx)("div", {
           className: "ShaderPackCompareLine"
-        }), (0, iP.jsx)("img", {
+        }), (0, te.jsx)("img", {
           className: "ShaderPackComparePack",
-          src: RP,
-          width: gP,
-          height: jP,
+          src: je,
+          width: Ke,
+          height: ie,
           alt: "",
           draggable: !1
-        }), (0, iP.jsx)(FP.c, {
-          item: JP,
+        }), (0, te.jsx)(Ce.e, {
+          item: Qe,
           className: "ShaderPackCompareNotice"
         })]
       })
     }
 
-    function BP(PP) {
+    function de(ee) {
       let {
-        side: JP,
-        onClick: RP,
-        children: AP
-      } = PP;
-      return (0, iP.jsx)("button", {
+        side: Qe,
+        onClick: je,
+        children: le
+      } = ee;
+      return (0, te.jsx)("button", {
         type: "button",
-        className: `ShaderPackStageButton ${JP}`,
-        onClick: RP,
-        children: (0, iP.jsx)("span", {
+        className: `ShaderPackStageButton ${Qe}`,
+        onClick: je,
+        children: (0, te.jsx)("span", {
           className: "ShaderPackStageButtonFace SmallTextBold",
-          children: AP
+          children: le
         })
       })
     }
-    var QP = RP(7075),
-      CP = RP(1029),
-      MP = RP(1161),
-      UP = RP(5023);
-    const tP = {
+    var ke = je(7046),
+      Oe = je(988),
+      Xe = je(1117),
+      xe = je(5e3);
+    const Ee = {
       compiler: "shaderPack:compilerUnavailable",
       download: "shaderPackListing:useDownloadFailed",
       apiVersion: "shaderPackListing:useOtherApiVersion",
@@ -737,411 +737,411 @@ export const modules = {
       save: "shaderPack:saveFailed"
     };
 
-    function bP(PP) {
+    function Ve(ee) {
       const {
-        userContext: JP
-      } = (0, xP.e)(), [fP, sP] = (0, AP.useState)(null), [SP, GP] = (0, AP.useState)(!1), [lP, wP] = (0, AP.useState)(!1), [IP, gP] = (0, AP.useState)(null), jP = null === PP || void 0 === PP ? void 0 : PP.packId, vP = null === PP || void 0 === PP ? void 0 : PP.sourceHash;
-      return (0, AP.useEffect)((() => {
-        if (GP(!1), gP(null), void 0 === jP) return;
-        let PP = !1;
-        return Promise.all([(0, HP.hasUsableWebGpuAdapter)(), (0, UP.c)()]).then((JP => {
-          let [RP, AP] = JP;
-          var fP;
-          PP || (sP(RP), GP((null === AP || void 0 === AP || null === (fP = AP.listing) || void 0 === fP ? void 0 : fP.packId) === jP && AP.listing.sourceHash === vP))
-        })).catch((JP => {
-          console.error("Failed to check whether this shader pack can be used", JP), PP || sP(!1)
+        userContext: Qe
+      } = (0, Pe.c)(), [Me, ae] = (0, le.useState)(null), [Re, ne] = (0, le.useState)(!1), [Ye, re] = (0, le.useState)(!1), [oe, Ke] = (0, le.useState)(null), ie = null === ee || void 0 === ee ? void 0 : ee.packId, Ae = null === ee || void 0 === ee ? void 0 : ee.sourceHash;
+      return (0, le.useEffect)((() => {
+        if (ne(!1), Ke(null), void 0 === ie) return;
+        let ee = !1;
+        return Promise.all([(0, pe.hasUsableWebGpuAdapter)(), (0, xe.h)()]).then((Qe => {
+          let [je, le] = Qe;
+          var Me;
+          ee || (ae(je), ne((null === le || void 0 === le || null === (Me = le.listing) || void 0 === Me ? void 0 : Me.packId) === ie && le.listing.sourceHash === Ae))
+        })).catch((Qe => {
+          console.error("Failed to check whether this shader pack can be used", Qe), ee || ae(!1)
         })), () => {
-          PP = !0
+          ee = !0
         }
-      }), [jP, vP]), {
-        webGpuUsable: fP,
-        inUse: SP,
-        busy: lP,
-        errorKey: IP,
+      }), [ie, Ae]), {
+        webGpuUsable: Me,
+        inUse: Re,
+        busy: Ye,
+        errorKey: oe,
         use: () => {
-          null !== PP && async function(PP) {
-            wP(!0), gP(null);
+          null !== ee && async function(ee) {
+            re(!0), Ke(null);
             try {
               const {
-                installListedShaderPack: AP
-              } = await Promise.all([RP.e(101), RP.e(164), RP.e(162), RP.e(337)]).then((() => RP(45042))), fP = await AP({
-                packId: PP.packId,
-                sourceHash: PP.sourceHash,
-                name: PP.name,
-                ownerName: PP.ownerName,
-                description: PP.description
+                installListedShaderPack: le
+              } = await Promise.all([je.e(101), je.e(164), je.e(162), je.e(337)]).then((() => je(44937))), Me = await le({
+                packId: ee.packId,
+                sourceHash: ee.sourceHash,
+                name: ee.name,
+                ownerName: ee.ownerName,
+                description: ee.description
               });
-              if ("failed" === fP.kind) return void gP(tP[fP.reason]);
-              GP(!0), LP.e.recordShaderPackDownload(JP, PP.packId).catch((PP => {
-                console.error("Failed to count a shader pack's download", PP)
-              })), (0, QP.i)()
-            } catch (AP) {
-              console.error("Failed to use the shader pack", AP), gP("shaderPack:unexpectedError")
+              if ("failed" === Me.kind) return void Ke(Ee[Me.reason]);
+              ne(!0), me.b.recordShaderPackDownload(Qe, ee.packId).catch((ee => {
+                console.error("Failed to count a shader pack's download", ee)
+              })), (0, ke.j)()
+            } catch (le) {
+              console.error("Failed to use the shader pack", le), Ke("shaderPack:unexpectedError")
             } finally {
-              wP(!1)
+              re(!1)
             }
-          }(PP)
+          }(ee)
         }
       }
     }
 
-    function VP(PP) {
+    function ue(ee) {
       let {
-        packUse: JP
-      } = PP;
+        packUse: Qe
+      } = ee;
       const {
-        t: RP
-      } = (0, ZP.A)(), {
-        webGpuUsable: AP,
-        inUse: fP,
-        busy: sP,
-        errorKey: SP,
-        use: GP
-      } = JP, lP = (0, MP.e)(), wP = fP && !lP;
-      return (0, iP.jsxs)("div", {
+        t: je
+      } = (0, ce.F)(), {
+        webGpuUsable: le,
+        inUse: Me,
+        busy: ae,
+        errorKey: Re,
+        use: ne
+      } = Qe, Ye = (0, Xe.b)(), re = Me && !Ye;
+      return (0, te.jsxs)("div", {
         className: "ShaderPackUse",
-        children: [(0, iP.jsxs)(gP.j, {
-          disabled: !0 !== AP || fP || lP,
-          loading: sP,
-          onClick: GP,
-          children: [(0, iP.jsx)(hP.b, {
-            name: wP ? "check" : "download"
-          }), " ", RP(wP ? "shaderPackListing:inUse" : "shaderPackListing:use")]
-        }), lP && (0, iP.jsx)("div", {
+        children: [(0, te.jsxs)(Ke.t, {
+          disabled: !0 !== le || Me || Ye,
+          loading: ae,
+          onClick: ne,
+          children: [(0, te.jsx)(Ge.e, {
+            name: re ? "check" : "download"
+          }), " ", je(re ? "shaderPackListing:inUse" : "shaderPackListing:use")]
+        }), Ye && (0, te.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: RP("shaderPack:pausedOnIos")
-        }), !lP && !1 === AP && (0, iP.jsx)("div", {
+          children: je("shaderPack:pausedOnIos")
+        }), !Ye && !1 === le && (0, te.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: RP((0, CP.m)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
-        }), SP && (0, iP.jsx)("div", {
+          children: je((0, Oe.i)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
+        }), Re && (0, te.jsx)("div", {
           className: "ShaderPackUseNote Error",
-          children: RP(SP)
+          children: je(Re)
         })]
       })
     }
 
-    function EP() {
-      var PP;
+    function Ze() {
+      var ee;
       const {
-        t: JP
-      } = (0, ZP.A)(), RP = (0, IP.useNavigatePreserveSearch)(), {
-        packId: sP
-      } = (0, fP.A)(), {
-        userContext: SP,
-        isUserContextUpdating: GP
-      } = (0, xP.e)(), [jP, yP] = (0, AP.useState)(null), [zP, HP] = (0, AP.useState)(null), [nP, DP] = (0, AP.useState)(0), TP = (0, AP.useRef)(0);
+        t: Qe
+      } = (0, ce.F)(), je = (0, oe.useNavigatePreserveSearch)(), {
+        packId: ae
+      } = (0, Me.z)(), {
+        userContext: Re,
+        isUserContextUpdating: ne
+      } = (0, Pe.c)(), [ie, we] = (0, le.useState)(null), [fe, pe] = (0, le.useState)(null), [ve, Se] = (0, le.useState)(0), he = (0, le.useRef)(0);
 
-      function hP() {
-        var PP;
-        null !== (PP = (0, IP.getPreviousLocation)()) && void 0 !== PP && PP.startsWith(YP.V) ? RP(-1) : RP(YP.V)
-      }(0, pP.e)(hP), (0, cP.c)(), (0, AP.useEffect)((() => {
-        if (GP || void 0 === sP) return;
-        const PP = ++TP.current;
-        HP(null), LP.e.getShaderPack(SP, sP).then((JP => {
-          TP.current === PP && yP(JP)
-        })).catch((JP => {
-          TP.current === PP && (console.error("Failed to get the shader pack", JP), yP(null), HP({
-            error: JP
+      function Ge() {
+        var ee;
+        null !== (ee = (0, oe.getPreviousLocation)()) && void 0 !== ee && ee.startsWith(ge.W) ? je(-1) : je(ge.W)
+      }(0, Ne.d)(Ge), (0, We.d)(), (0, le.useEffect)((() => {
+        if (ne || void 0 === ae) return;
+        const ee = ++he.current;
+        pe(null), me.b.getShaderPack(Re, ae).then((Qe => {
+          he.current === ee && we(Qe)
+        })).catch((Qe => {
+          he.current === ee && (console.error("Failed to get the shader pack", Qe), we(null), pe({
+            error: Qe
           }))
         }))
-      }), [sP, SP, GP, nP]);
-      const aP = () => {
-          DP((PP => PP + 1))
+      }), [ae, Re, ne, ve]);
+      const Fe = () => {
+          Se((ee => ee + 1))
         },
-        WP = (null === jP || void 0 === jP ? void 0 : jP.packId) === sP ? jP : null,
-        OP = (0, cP.k)(),
-        rP = bP(null !== (PP = null === WP || void 0 === WP ? void 0 : WP.live) && void 0 !== PP ? PP : null),
-        XP = null !== WP && void 0 !== WP && WP.live ? (0, iP.jsx)(uP, {
-          item: WP.live,
-          favourites: OP,
-          packUse: rP
+        Be = (null === ie || void 0 === ie ? void 0 : ie.packId) === ae ? ie : null,
+        Le = (0, We.n)(),
+        Te = Ve(null !== (ee = null === Be || void 0 === Be ? void 0 : Be.live) && void 0 !== ee ? ee : null),
+        Ue = null !== Be && void 0 !== Be && Be.live ? (0, te.jsx)(De, {
+          item: Be.live,
+          favourites: Le,
+          packUse: Te
         }) : null;
-      return (0, iP.jsxs)("article", {
+      return (0, te.jsxs)("article", {
         className: "ShaderPackInformation AnimFadeIn",
-        children: [null !== WP && (0, iP.jsx)(vP.b, {
-          meta: (0, lP._)(WP.name)
-        }), (0, iP.jsx)(gP.b, {
-          onClick: hP,
-          children: JP("shaderPackListing:backToPacks")
-        }), null === WP && null === zP && (0, iP.jsx)("div", {
+        children: [null !== Be && (0, te.jsx)(Ae.d, {
+          meta: (0, Ye.O)(Be.name)
+        }), (0, te.jsx)(Ke.e, {
+          onClick: Ge,
+          children: Qe("shaderPackListing:backToPacks")
+        }), null === Be && null === fe && (0, te.jsx)("div", {
           className: "ShaderPackInformationMessage",
-          children: (0, iP.jsx)(wP.b, {})
-        }), null !== zP && (0, iP.jsxs)("div", {
+          children: (0, te.jsx)(re.d, {})
+        }), null !== fe && (0, te.jsxs)("div", {
           className: "ShaderPackInformationMessage",
-          children: [(0, YP.s)(zP.error, JP, "shaderPackListing:loadPackFailed"), (0, iP.jsx)(gP.c, {
-            onClick: aP,
-            children: JP("general:tryAgain")
+          children: [(0, ge.x)(fe.error, Qe, "shaderPackListing:loadPackFailed"), (0, te.jsx)(Ke.i, {
+            onClick: Fe,
+            children: Qe("general:tryAgain")
           })]
-        }), null !== WP && null === zP && (0, iP.jsxs)("div", {
+        }), null !== Be && null === fe && (0, te.jsxs)("div", {
           className: "ShaderPackInformationBody",
-          children: [(0, iP.jsxs)("header", {
+          children: [(0, te.jsxs)("header", {
             className: "ShaderPackInformationHeader",
-            children: [(0, iP.jsx)("h1", {
+            children: [(0, te.jsx)("h1", {
               className: "FullyFancyText",
-              children: WP.name
-            }), XP]
-          }), WP.live && (0, iP.jsx)(qP, {
-            item: WP.live
-          }), WP.live && (0, iP.jsx)(PJ, {
-            item: WP.live,
-            ownerPreview: WP.ownerPreview,
-            bloxdhubSlug: WP.bloxdhubSlug,
-            actions: XP
-          }), WP.owner && (0, iP.jsx)(mP, {
-            details: WP,
-            owner: WP.owner,
-            onChanged: aP
+              children: Be.name
+            }), Ue]
+          }), Be.live && (0, te.jsx)(Ie, {
+            item: Be.live
+          }), Be.live && (0, te.jsx)(eQ, {
+            item: Be.live,
+            ownerPreview: Be.ownerPreview,
+            bloxdhubSlug: Be.bloxdhubSlug,
+            actions: Ue
+          }), Be.owner && (0, te.jsx)(ze, {
+            details: Be,
+            owner: Be.owner,
+            onChanged: Fe
           })]
         })]
       })
     }
 
-    function uP(PP) {
+    function De(ee) {
       let {
-        item: JP,
-        favourites: RP,
-        packUse: AP
-      } = PP;
-      const fP = RP.isFavourite(JP.packId);
-      return (0, iP.jsxs)("div", {
+        item: Qe,
+        favourites: je,
+        packUse: le
+      } = ee;
+      const Me = je.isFavourite(Qe.packId);
+      return (0, te.jsxs)("div", {
         className: "ShaderPackInformationActions",
-        children: [HP.featureFlags.settings.canUseShaderPacks && (0, iP.jsx)(VP, {
-          packUse: AP
-        }), (0, iP.jsx)(gP.u, {
+        children: [pe.featureFlags.settings.canUseShaderPacks && (0, te.jsx)(ue, {
+          packUse: le
+        }), (0, te.jsx)(Ke.F, {
           className: "ShaderPackInformationLike",
           onClick: () => {
-            RP.toggle(JP.packId)
+            je.toggle(Qe.packId)
           },
-          isLiked: !0 === fP,
-          isLoading: null === fP
+          isLiked: !0 === Me,
+          isLoading: null === Me
         })]
       })
     }
 
-    function PJ(PP) {
+    function eQ(ee) {
       let {
-        item: JP,
-        ownerPreview: RP,
-        bloxdhubSlug: AP,
-        actions: fP
-      } = PP;
+        item: Qe,
+        ownerPreview: je,
+        bloxdhubSlug: le,
+        actions: Me
+      } = ee;
       const {
-        t: GP
-      } = (0, ZP.A)(), lP = (0, zP.r)(), wP = null === AP ? null : (0, sP.d)(AP);
-      return (0, iP.jsxs)("div", {
+        t: ne
+      } = (0, ce.F)(), Ye = (0, fe.r)(), re = null === le ? null : (0, ae.f)(le);
+      return (0, te.jsxs)("div", {
         className: "ShaderPackFacts",
-        children: [JP.description && (0, iP.jsx)("p", {
+        children: [Qe.description && (0, te.jsx)("p", {
           className: "ShaderPackDescription",
-          children: JP.description
-        }), (0, iP.jsxs)("div", {
+          children: Qe.description
+        }), (0, te.jsxs)("div", {
           className: "ShaderPackFeatureList",
-          children: [(null !== RP || null !== wP) && (0, iP.jsx)("div", {
+          children: [(null !== je || null !== re) && (0, te.jsx)("div", {
             className: "ShaderPackAuthor",
-            children: null !== RP ? (0, iP.jsxs)(iP.Fragment, {
-              children: [(0, iP.jsx)(yP.f, {
-                playerSocialPreview: RP,
+            children: null !== je ? (0, te.jsxs)(te.Fragment, {
+              children: [(0, te.jsx)(we.d, {
+                playerSocialPreview: je,
                 showLocation: !1,
                 linkToProfile: !0
-              }), null !== wP && (0, iP.jsx)("a", {
+              }), null !== re && (0, te.jsx)("a", {
                 className: "ShaderPackBloxdhubLogo",
-                href: wP,
+                href: re,
                 target: "_blank",
                 rel: "noopener noreferrer",
-                children: (0, iP.jsx)("img", {
-                  src: nP,
-                  alt: sP.b
+                children: (0, te.jsx)("img", {
+                  src: ve,
+                  alt: ae.d
                 })
               })]
-            }) : (0, iP.jsxs)("a", {
+            }) : (0, te.jsxs)("a", {
               className: "ShaderPackBloxdhubName",
-              href: wP,
+              href: re,
               target: "_blank",
               rel: "noopener noreferrer",
-              children: [sP.b, (0, iP.jsx)("img", {
-                src: nP,
+              children: [ae.d, (0, te.jsx)("img", {
+                src: ve,
                 alt: ""
               })]
             })
-          }), YP.v.filter((PP => JP.features.includes(PP))).map((PP => (0, iP.jsx)(IP.LinkPreserveSearch, {
+          }), ge.A.filter((ee => Qe.features.includes(ee))).map((ee => (0, te.jsx)(oe.LinkPreserveSearch, {
             className: "ShaderPackFeature",
-            to: (0, YP.I)(PP),
-            children: GP(YP.L[PP])
-          }, PP)))]
-        }), fP, (0, iP.jsxs)("dl", {
+            to: (0, ge.M)(ee),
+            children: ne(ge.O[ee])
+          }, ee)))]
+        }), Me, (0, te.jsxs)("dl", {
           className: "ShaderPackFactList",
-          children: [(0, iP.jsxs)("div", {
-            children: [(0, iP.jsx)("dt", {
-              children: GP("shaderPackListing:downloads")
-            }), (0, iP.jsx)("dd", {
-              children: (0, SP.X)(JP.downloads)
+          children: [(0, te.jsxs)("div", {
+            children: [(0, te.jsx)("dt", {
+              children: ne("shaderPackListing:downloads")
+            }), (0, te.jsx)("dd", {
+              children: (0, Re.T)(Qe.downloads)
             })]
-          }), (0, iP.jsx)(JJ, {
-            label: GP("shaderPackListing:updated"),
-            time: JP.listedUpdatedAt,
-            now: lP
-          }), (0, iP.jsx)(JJ, {
-            label: GP("shaderPackListing:created"),
-            time: JP.publishedAt,
-            now: lP
-          }), null !== JP.gpuCost && (0, iP.jsxs)("div", {
-            children: [(0, iP.jsx)("dt", {
-              children: GP("shaderPackListing:lag")
-            }), (0, iP.jsx)("dd", {
-              children: GP("shaderPackListing:lagPercent", {
-                percent: String((0, YP.R)(JP.gpuCost))
+          }), (0, te.jsx)(QQ, {
+            label: ne("shaderPackListing:updated"),
+            time: Qe.listedUpdatedAt,
+            now: Ye
+          }), (0, te.jsx)(QQ, {
+            label: ne("shaderPackListing:created"),
+            time: Qe.publishedAt,
+            now: Ye
+          }), null !== Qe.gpuCost && (0, te.jsxs)("div", {
+            children: [(0, te.jsx)("dt", {
+              children: ne("shaderPackListing:lag")
+            }), (0, te.jsx)("dd", {
+              children: ne("shaderPackListing:lagPercent", {
+                percent: String((0, ge.T)(Qe.gpuCost))
               })
             })]
-          }), (0, iP.jsxs)("div", {
-            children: [(0, iP.jsx)("dt", {
-              children: GP("shaderPackListing:size")
-            }), (0, iP.jsx)("dd", {
-              children: GP("shaderPackListing:sizeValue", {
-                kilobytes: String((0, YP.N)(JP.sourceBytes))
+          }), (0, te.jsxs)("div", {
+            children: [(0, te.jsx)("dt", {
+              children: ne("shaderPackListing:size")
+            }), (0, te.jsx)("dd", {
+              children: ne("shaderPackListing:sizeValue", {
+                kilobytes: String((0, ge.S)(Qe.sourceBytes))
               })
             })]
-          }), (0, iP.jsxs)("div", {
-            children: [(0, iP.jsx)("dt", {
-              children: GP("shaderPackListing:files")
-            }), (0, iP.jsx)("dd", {
-              children: JP.fileCount
+          }), (0, te.jsxs)("div", {
+            children: [(0, te.jsx)("dt", {
+              children: ne("shaderPackListing:files")
+            }), (0, te.jsx)("dd", {
+              children: Qe.fileCount
             })]
           })]
         })]
       })
     }
 
-    function JJ(PP) {
+    function QQ(ee) {
       let {
-        label: JP,
-        time: RP,
-        now: AP
-      } = PP;
+        label: Qe,
+        time: je,
+        now: le
+      } = ee;
       const {
-        t: fP,
-        selectedLanguage: sP
-      } = (0, ZP.A)(), SP = new Date(RP);
-      let lP = SP.toLocaleDateString();
-      if (AP - RP <= 30 * GP.g) {
-        const PP = (0, ZP.o)(sP.code, "shaderPackListing:timeAgo");
-        lP = fP("shaderPackListing:timeAgo", {
-          time: (0, GP.kb)(PP, RP, AP)
+        t: Me,
+        selectedLanguage: ae
+      } = (0, ce.F)(), Re = new Date(je);
+      let Ye = Re.toLocaleDateString();
+      if (le - je <= 30 * ne.g) {
+        const ee = (0, ce.r)(ae.code, "shaderPackListing:timeAgo");
+        Ye = Me("shaderPackListing:timeAgo", {
+          time: (0, ne.jb)(ee, je, le)
         })
       }
-      return (0, iP.jsx)(jP.g, {
-        tooltipInner: SP.toLocaleString(),
-        children: (0, iP.jsxs)("div", {
-          children: [(0, iP.jsx)("dt", {
-            children: JP
-          }), (0, iP.jsx)("dd", {
-            children: lP
+      return (0, te.jsx)(ie.g, {
+        tooltipInner: Re.toLocaleString(),
+        children: (0, te.jsxs)("div", {
+          children: [(0, te.jsx)("dt", {
+            children: Qe
+          }), (0, te.jsx)("dd", {
+            children: Ye
           })]
         })
       })
     }
   },
-  8660: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => GP
+  8597: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ne
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(1442),
-      SP = RP(1536);
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(1412),
+      Re = je(1515);
 
-    function GP(PP) {
+    function ne(ee) {
       let {
-        item: JP,
-        className: RP
-      } = PP;
+        item: Qe,
+        className: je
+      } = ee;
       const {
-        t: AP
-      } = (0, sP.A)();
-      return null === JP.renderId || JP.previewsOutdated ? (0, SP.jsx)("div", {
-        className: fP()("ShaderPackPreviewsNotice", RP),
-        children: (0, SP.jsx)("span", {
-          children: AP(null === JP.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: le
+      } = (0, ae.F)();
+      return null === Qe.renderId || Qe.previewsOutdated ? (0, Re.jsx)("div", {
+        className: Me()("ShaderPackPreviewsNotice", je),
+        children: (0, Re.jsx)("span", {
+          children: le(null === Qe.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  8675: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => wP
+  8614: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => re
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(8653),
-      SP = RP(1442),
-      GP = RP(8646),
-      lP = RP(1536);
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(8588),
+      Re = je(1412),
+      ne = je(8583),
+      Ye = je(1515);
 
-    function wP(PP) {
+    function re(ee) {
       let {
-        selected: JP,
-        onSelect: RP,
-        imageUrl: AP
-      } = PP;
+        selected: Qe,
+        onSelect: je,
+        imageUrl: le
+      } = ee;
       const {
-        t: wP
-      } = (0, SP.A)();
-      return (0, lP.jsx)("div", {
+        t: re
+      } = (0, Re.F)();
+      return (0, Ye.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: sP.K.map((PP => {
-          const sP = AP(PP);
-          return (0, lP.jsxs)("button", {
+        children: ae.K.map((ee => {
+          const ae = le(ee);
+          return (0, Ye.jsxs)("button", {
             type: "button",
-            "aria-pressed": PP === JP,
-            className: fP()("ShaderPackViewOption", {
-              Selected: PP === JP
+            "aria-pressed": ee === Qe,
+            className: Me()("ShaderPackViewOption", {
+              Selected: ee === Qe
             }),
             onClick: () => {
-              RP(PP)
+              je(ee)
             },
-            children: [null !== sP && (0, lP.jsx)("img", {
-              src: sP,
+            children: [null !== ae && (0, Ye.jsx)("img", {
+              src: ae,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, lP.jsx)("span", {
+            }), (0, Ye.jsx)("span", {
               className: "SmallTextBold",
-              children: wP(GP.ab[PP])
+              children: re(ne.ib[ee])
             })]
-          }, PP)
+          }, ee)
         }))
       })
     }
   },
-  7105: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP,
-      f: () => SP
+  7081: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ae,
+      d: () => Re
     });
-    var AP = RP(71);
-    const fP = new WeakMap,
-      sP = PP => {
-        var JP;
-        const RP = PP.closest("[data-pad-slider]");
-        return RP && null !== (JP = fP.get(RP)) && void 0 !== JP ? JP : null
+    var le = je(69);
+    const Me = new WeakMap,
+      ae = ee => {
+        var Qe;
+        const je = ee.closest("[data-pad-slider]");
+        return je && null !== (Qe = Me.get(je)) && void 0 !== Qe ? Qe : null
       },
-      SP = (PP, JP) => {
-        const RP = (0, AP.useRef)(JP);
-        RP.current = JP, (0, AP.useEffect)((() => {
-          if (PP.current) return ((PP, JP) => (fP.set(PP, JP), () => {
-            fP.get(PP) === JP && fP.delete(PP)
-          }))(PP.current, {
-            adjust: PP => {
-              RP.current.adjust(PP)
+      Re = (ee, Qe) => {
+        const je = (0, le.useRef)(Qe);
+        je.current = Qe, (0, le.useEffect)((() => {
+          if (ee.current) return ((ee, Qe) => (Me.set(ee, Qe), () => {
+            Me.get(ee) === Qe && Me.delete(ee)
+          }))(ee.current, {
+            adjust: ee => {
+              je.current.adjust(ee)
             },
-            setFraction: PP => {
-              RP.current.setFraction(PP)
+            setFraction: ee => {
+              je.current.setFraction(ee)
             },
             endDrag: () => {
-              RP.current.endDrag()
+              je.current.endDrag()
             }
           })
-        }), [PP])
+        }), [ee])
       }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

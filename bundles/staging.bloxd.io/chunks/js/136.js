@@ -1,173 +1,173 @@
 export const id = 136;
 export const ids = [136];
 export const modules = {
-  7088: (PP, JP, RP) => {
-    function AP(PP) {
-      return AP = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(PP) {
-        return typeof PP
-      } : function(PP) {
-        return PP && "function" == typeof Symbol && PP.constructor === Symbol && PP !== Symbol.prototype ? "symbol" : typeof PP
-      }, AP(PP)
+  7061: (ee, Qe, je) => {
+    function le(ee) {
+      return le = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ee) {
+        return typeof ee
+      } : function(ee) {
+        return ee && "function" == typeof Symbol && ee.constructor === Symbol && ee !== Symbol.prototype ? "symbol" : typeof ee
+      }, le(ee)
     }
-    Object.defineProperty(JP, "__esModule", {
+    Object.defineProperty(Qe, "__esModule", {
       value: !0
-    }), JP.default = void 0;
-    var fP = gP(RP(1337)),
-      sP = function(PP, JP) {
-        if (!JP && PP && PP.__esModule) return PP;
-        if (null === PP || "object" !== AP(PP) && "function" !== typeof PP) return {
-          default: PP
+    }), Qe.default = void 0;
+    var Me = Ke(je(1315)),
+      ae = function(ee, Qe) {
+        if (!Qe && ee && ee.__esModule) return ee;
+        if (null === ee || "object" !== le(ee) && "function" !== typeof ee) return {
+          default: ee
         };
-        var RP = IP(JP);
-        if (RP && RP.has(PP)) return RP.get(PP);
-        var fP = {},
-          sP = Object.defineProperty && Object.getOwnPropertyDescriptor;
-        for (var SP in PP)
-          if ("default" !== SP && Object.prototype.hasOwnProperty.call(PP, SP)) {
-            var GP = sP ? Object.getOwnPropertyDescriptor(PP, SP) : null;
-            GP && (GP.get || GP.set) ? Object.defineProperty(fP, SP, GP) : fP[SP] = PP[SP]
-          } fP.default = PP, RP && RP.set(PP, fP);
-        return fP
-      }(RP(71)),
-      SP = gP(RP(7046)),
-      GP = gP(RP(7097)),
-      lP = RP(7099),
-      wP = RP(1536);
+        var je = oe(Qe);
+        if (je && je.has(ee)) return je.get(ee);
+        var Me = {},
+          ae = Object.defineProperty && Object.getOwnPropertyDescriptor;
+        for (var Re in ee)
+          if ("default" !== Re && Object.prototype.hasOwnProperty.call(ee, Re)) {
+            var ne = ae ? Object.getOwnPropertyDescriptor(ee, Re) : null;
+            ne && (ne.get || ne.set) ? Object.defineProperty(Me, Re, ne) : Me[Re] = ee[Re]
+          } Me.default = ee, je && je.set(ee, Me);
+        return Me
+      }(je(69)),
+      Re = Ke(je(7022)),
+      ne = Ke(je(7070)),
+      Ye = je(7072),
+      re = je(1515);
 
-    function IP(PP) {
+    function oe(ee) {
       if ("function" !== typeof WeakMap) return null;
-      var JP = new WeakMap,
-        RP = new WeakMap;
-      return (IP = function(PP) {
-        return PP ? RP : JP
-      })(PP)
+      var Qe = new WeakMap,
+        je = new WeakMap;
+      return (oe = function(ee) {
+        return ee ? je : Qe
+      })(ee)
     }
 
-    function gP(PP) {
-      return PP && PP.__esModule ? PP : {
-        default: PP
+    function Ke(ee) {
+      return ee && ee.__esModule ? ee : {
+        default: ee
       }
     }
 
-    function jP(PP, JP) {
-      var RP = "undefined" !== typeof Symbol && PP[Symbol.iterator] || PP["@@iterator"];
-      if (!RP) {
-        if (Array.isArray(PP) || (RP = function(PP, JP) {
-            if (!PP) return;
-            if ("string" === typeof PP) return vP(PP, JP);
-            var RP = Object.prototype.toString.call(PP).slice(8, -1);
-            "Object" === RP && PP.constructor && (RP = PP.constructor.name);
-            if ("Map" === RP || "Set" === RP) return Array.from(PP);
-            if ("Arguments" === RP || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(RP)) return vP(PP, JP)
-          }(PP)) || JP && PP && "number" === typeof PP.length) {
-          RP && (PP = RP);
-          var AP = 0,
-            fP = function() {};
+    function ie(ee, Qe) {
+      var je = "undefined" !== typeof Symbol && ee[Symbol.iterator] || ee["@@iterator"];
+      if (!je) {
+        if (Array.isArray(ee) || (je = function(ee, Qe) {
+            if (!ee) return;
+            if ("string" === typeof ee) return Ae(ee, Qe);
+            var je = Object.prototype.toString.call(ee).slice(8, -1);
+            "Object" === je && ee.constructor && (je = ee.constructor.name);
+            if ("Map" === je || "Set" === je) return Array.from(ee);
+            if ("Arguments" === je || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(je)) return Ae(ee, Qe)
+          }(ee)) || Qe && ee && "number" === typeof ee.length) {
+          je && (ee = je);
+          var le = 0,
+            Me = function() {};
           return {
-            s: fP,
+            s: Me,
             n: function() {
-              return AP >= PP.length ? {
+              return le >= ee.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: PP[AP++]
+                value: ee[le++]
               }
             },
-            e: function(PP) {
-              throw PP
+            e: function(ee) {
+              throw ee
             },
-            f: fP
+            f: Me
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var sP, SP = !0,
-        GP = !1;
+      var ae, Re = !0,
+        ne = !1;
       return {
         s: function() {
-          RP = RP.call(PP)
+          je = je.call(ee)
         },
         n: function() {
-          var PP = RP.next();
-          return SP = PP.done, PP
+          var ee = je.next();
+          return Re = ee.done, ee
         },
-        e: function(PP) {
-          GP = !0, sP = PP
+        e: function(ee) {
+          ne = !0, ae = ee
         },
         f: function() {
           try {
-            SP || null == RP.return || RP.return()
+            Re || null == je.return || je.return()
           } finally {
-            if (GP) throw sP
+            if (ne) throw ae
           }
         }
       }
     }
 
-    function vP(PP, JP) {
-      (null == JP || JP > PP.length) && (JP = PP.length);
-      for (var RP = 0, AP = new Array(JP); RP < JP; RP++) AP[RP] = PP[RP];
-      return AP
+    function Ae(ee, Qe) {
+      (null == Qe || Qe > ee.length) && (Qe = ee.length);
+      for (var je = 0, le = new Array(Qe); je < Qe; je++) le[je] = ee[je];
+      return le
     }
 
-    function yP(PP, JP) {
-      for (var RP = 0; RP < JP.length; RP++) {
-        var AP = JP[RP];
-        AP.enumerable = AP.enumerable || !1, AP.configurable = !0, "value" in AP && (AP.writable = !0), Object.defineProperty(PP, AP.key, AP)
+    function we(ee, Qe) {
+      for (var je = 0; je < Qe.length; je++) {
+        var le = Qe[je];
+        le.enumerable = le.enumerable || !1, le.configurable = !0, "value" in le && (le.writable = !0), Object.defineProperty(ee, le.key, le)
       }
     }
 
-    function zP(PP, JP) {
-      return zP = Object.setPrototypeOf || function(PP, JP) {
-        return PP.__proto__ = JP, PP
-      }, zP(PP, JP)
+    function fe(ee, Qe) {
+      return fe = Object.setPrototypeOf || function(ee, Qe) {
+        return ee.__proto__ = Qe, ee
+      }, fe(ee, Qe)
     }
 
-    function pP(PP) {
-      var JP = function() {
+    function Ne(ee) {
+      var Qe = function() {
         if ("undefined" === typeof Reflect || !Reflect.construct) return !1;
         if (Reflect.construct.sham) return !1;
         if ("function" === typeof Proxy) return !0;
         try {
           return Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {}))), !0
-        } catch (PP) {
+        } catch (ee) {
           return !1
         }
       }();
       return function() {
-        var RP, fP = LP(PP);
-        if (JP) {
-          var sP = LP(this).constructor;
-          RP = Reflect.construct(fP, arguments, sP)
-        } else RP = fP.apply(this, arguments);
-        return function(PP, JP) {
-          if (JP && ("object" === AP(JP) || "function" === typeof JP)) return JP;
-          if (void 0 !== JP) throw new TypeError("Derived constructors may only return object or undefined");
-          return xP(PP)
-        }(this, RP)
+        var je, Me = me(ee);
+        if (Qe) {
+          var ae = me(this).constructor;
+          je = Reflect.construct(Me, arguments, ae)
+        } else je = Me.apply(this, arguments);
+        return function(ee, Qe) {
+          if (Qe && ("object" === le(Qe) || "function" === typeof Qe)) return Qe;
+          if (void 0 !== Qe) throw new TypeError("Derived constructors may only return object or undefined");
+          return Pe(ee)
+        }(this, je)
       }
     }
 
-    function xP(PP) {
-      if (void 0 === PP) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
-      return PP
+    function Pe(ee) {
+      if (void 0 === ee) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
+      return ee
     }
 
-    function LP(PP) {
-      return LP = Object.setPrototypeOf ? Object.getPrototypeOf : function(PP) {
-        return PP.__proto__ || Object.getPrototypeOf(PP)
-      }, LP(PP)
+    function me(ee) {
+      return me = Object.setPrototypeOf ? Object.getPrototypeOf : function(ee) {
+        return ee.__proto__ || Object.getPrototypeOf(ee)
+      }, me(ee)
     }
 
-    function HP(PP, JP, RP) {
-      return JP in PP ? Object.defineProperty(PP, JP, {
-        value: RP,
+    function pe(ee, Qe, je) {
+      return Qe in ee ? Object.defineProperty(ee, Qe, {
+        value: je,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : PP[JP] = RP, PP
+      }) : ee[Qe] = je, ee
     }
-    var ZP = {
+    var ce = {
         orientation: {
           horizontal: {
             dimension: "width",
@@ -183,258 +183,258 @@ export const modules = {
           }
         }
       },
-      nP = function(PP) {
-        ! function(PP, JP) {
-          if ("function" !== typeof JP && null !== JP) throw new TypeError("Super expression must either be null or a function");
-          Object.defineProperty(PP, "prototype", {
-            value: Object.create(JP && JP.prototype, {
+      ve = function(ee) {
+        ! function(ee, Qe) {
+          if ("function" !== typeof Qe && null !== Qe) throw new TypeError("Super expression must either be null or a function");
+          Object.defineProperty(ee, "prototype", {
+            value: Object.create(Qe && Qe.prototype, {
               constructor: {
-                value: PP,
+                value: ee,
                 writable: !0,
                 configurable: !0
               }
             }),
             writable: !1
-          }), JP && zP(PP, JP)
-        }(SP, PP);
-        var JP, RP, AP, sP = pP(SP);
+          }), Qe && fe(ee, Qe)
+        }(Re, ee);
+        var Qe, je, le, ae = Ne(Re);
 
-        function SP(PP, JP) {
-          var RP;
-          return function(PP, JP) {
-            if (!(PP instanceof JP)) throw new TypeError("Cannot call a class as a function")
-          }(this, SP), HP(xP(RP = sP.call(this, PP, JP)), "handleFormat", (function(PP) {
-            var JP = RP.props.format;
-            return JP ? JP(PP) : PP
-          })), HP(xP(RP), "handleUpdate", (function() {
-            if (RP.slider) {
-              var PP = RP.props.orientation,
-                JP = (0, lP.capitalize)(ZP.orientation[PP].dimension),
-                AP = RP.slider["offset".concat(JP)],
-                fP = RP.handle["offset".concat(JP)];
-              RP.setState({
-                limit: AP - fP,
-                grab: fP / 2
+        function Re(ee, Qe) {
+          var je;
+          return function(ee, Qe) {
+            if (!(ee instanceof Qe)) throw new TypeError("Cannot call a class as a function")
+          }(this, Re), pe(Pe(je = ae.call(this, ee, Qe)), "handleFormat", (function(ee) {
+            var Qe = je.props.format;
+            return Qe ? Qe(ee) : ee
+          })), pe(Pe(je), "handleUpdate", (function() {
+            if (je.slider) {
+              var ee = je.props.orientation,
+                Qe = (0, Ye.capitalize)(ce.orientation[ee].dimension),
+                le = je.slider["offset".concat(Qe)],
+                Me = je.handle["offset".concat(Qe)];
+              je.setState({
+                limit: le - Me,
+                grab: Me / 2
               })
             }
-          })), HP(xP(RP), "handleStart", (function(PP) {
-            var JP = RP.props.onChangeStart;
-            document.addEventListener("mousemove", RP.handleDrag), document.addEventListener("mouseup", RP.handleEnd), RP.setState({
+          })), pe(Pe(je), "handleStart", (function(ee) {
+            var Qe = je.props.onChangeStart;
+            document.addEventListener("mousemove", je.handleDrag), document.addEventListener("mouseup", je.handleEnd), je.setState({
               active: !0
             }, (function() {
-              JP && JP(PP)
+              Qe && Qe(ee)
             }))
-          })), HP(xP(RP), "handleDrag", (function(PP) {
-            PP.stopPropagation();
-            var JP = RP.props.onChange,
-              AP = PP.target,
-              fP = AP.className,
-              sP = AP.classList,
-              SP = AP.dataset;
-            if (JP && "rangeslider__labels" !== fP) {
-              var GP = RP.position(PP);
-              sP && sP.contains("rangeslider__label-item") && SP.value && (GP = parseFloat(SP.value)), JP && JP(GP, PP)
+          })), pe(Pe(je), "handleDrag", (function(ee) {
+            ee.stopPropagation();
+            var Qe = je.props.onChange,
+              le = ee.target,
+              Me = le.className,
+              ae = le.classList,
+              Re = le.dataset;
+            if (Qe && "rangeslider__labels" !== Me) {
+              var ne = je.position(ee);
+              ae && ae.contains("rangeslider__label-item") && Re.value && (ne = parseFloat(Re.value)), Qe && Qe(ne, ee)
             }
-          })), HP(xP(RP), "handleEnd", (function(PP) {
-            var JP = RP.props.onChangeComplete;
-            RP.setState({
+          })), pe(Pe(je), "handleEnd", (function(ee) {
+            var Qe = je.props.onChangeComplete;
+            je.setState({
               active: !1
             }, (function() {
-              JP && JP(PP)
-            })), document.removeEventListener("mousemove", RP.handleDrag), document.removeEventListener("mouseup", RP.handleEnd)
-          })), HP(xP(RP), "handleKeyDown", (function(PP) {
-            PP.preventDefault();
-            var JP, AP = PP.keyCode,
-              fP = RP.props,
-              sP = fP.value,
-              SP = fP.min,
-              GP = fP.max,
-              lP = fP.step,
-              wP = fP.onChange;
-            switch (AP) {
+              Qe && Qe(ee)
+            })), document.removeEventListener("mousemove", je.handleDrag), document.removeEventListener("mouseup", je.handleEnd)
+          })), pe(Pe(je), "handleKeyDown", (function(ee) {
+            ee.preventDefault();
+            var Qe, le = ee.keyCode,
+              Me = je.props,
+              ae = Me.value,
+              Re = Me.min,
+              ne = Me.max,
+              Ye = Me.step,
+              re = Me.onChange;
+            switch (le) {
               case 38:
               case 39:
-                JP = sP + lP > GP ? GP : sP + lP, wP && wP(JP, PP);
+                Qe = ae + Ye > ne ? ne : ae + Ye, re && re(Qe, ee);
                 break;
               case 37:
               case 40:
-                JP = sP - lP < SP ? SP : sP - lP, wP && wP(JP, PP)
+                Qe = ae - Ye < Re ? Re : ae - Ye, re && re(Qe, ee)
             }
-          })), HP(xP(RP), "getPositionFromValue", (function(PP) {
-            var JP = RP.state.limit,
-              AP = RP.props,
-              fP = AP.min,
-              sP = (PP - fP) / (AP.max - fP);
-            return Math.round(sP * JP)
-          })), HP(xP(RP), "getValueFromPosition", (function(PP) {
-            var JP = RP.state.limit,
-              AP = RP.props,
-              fP = AP.orientation,
-              sP = AP.min,
-              SP = AP.max,
-              GP = AP.step,
-              wP = (0, lP.clamp)(PP, 0, JP) / (JP || 1),
-              IP = GP * Math.round(wP * (SP - sP) / GP),
-              gP = "horizontal" === fP ? IP + sP : SP - IP;
-            return (0, lP.clamp)(gP, sP, SP)
-          })), HP(xP(RP), "position", (function(PP) {
-            var JP = RP.state.grab,
-              AP = RP.props,
-              fP = AP.orientation,
-              sP = AP.reverse,
-              SP = RP.slider,
-              GP = ZP.orientation[fP].coordinate,
-              wP = sP ? ZP.orientation[fP].reverseDirection : ZP.orientation[fP].direction,
-              IP = "client".concat((0, lP.capitalize)(GP)),
-              gP = PP.touches ? PP.touches[0][IP] : PP[IP],
-              jP = SP.getBoundingClientRect()[wP],
-              vP = sP ? jP - gP - JP : gP - jP - JP;
-            return RP.getValueFromPosition(vP)
-          })), HP(xP(RP), "coordinates", (function(PP) {
-            var JP = RP.state,
-              AP = JP.limit,
-              fP = JP.grab,
-              sP = RP.props.orientation,
-              SP = RP.getValueFromPosition(PP),
-              GP = RP.getPositionFromValue(SP),
-              lP = "horizontal" === sP ? GP + fP : GP;
+          })), pe(Pe(je), "getPositionFromValue", (function(ee) {
+            var Qe = je.state.limit,
+              le = je.props,
+              Me = le.min,
+              ae = (ee - Me) / (le.max - Me);
+            return Math.round(ae * Qe)
+          })), pe(Pe(je), "getValueFromPosition", (function(ee) {
+            var Qe = je.state.limit,
+              le = je.props,
+              Me = le.orientation,
+              ae = le.min,
+              Re = le.max,
+              ne = le.step,
+              re = (0, Ye.clamp)(ee, 0, Qe) / (Qe || 1),
+              oe = ne * Math.round(re * (Re - ae) / ne),
+              Ke = "horizontal" === Me ? oe + ae : Re - oe;
+            return (0, Ye.clamp)(Ke, ae, Re)
+          })), pe(Pe(je), "position", (function(ee) {
+            var Qe = je.state.grab,
+              le = je.props,
+              Me = le.orientation,
+              ae = le.reverse,
+              Re = je.slider,
+              ne = ce.orientation[Me].coordinate,
+              re = ae ? ce.orientation[Me].reverseDirection : ce.orientation[Me].direction,
+              oe = "client".concat((0, Ye.capitalize)(ne)),
+              Ke = ee.touches ? ee.touches[0][oe] : ee[oe],
+              ie = Re.getBoundingClientRect()[re],
+              Ae = ae ? ie - Ke - Qe : Ke - ie - Qe;
+            return je.getValueFromPosition(Ae)
+          })), pe(Pe(je), "coordinates", (function(ee) {
+            var Qe = je.state,
+              le = Qe.limit,
+              Me = Qe.grab,
+              ae = je.props.orientation,
+              Re = je.getValueFromPosition(ee),
+              ne = je.getPositionFromValue(Re),
+              Ye = "horizontal" === ae ? ne + Me : ne;
             return {
-              fill: "horizontal" === sP ? lP : AP - lP,
-              handle: lP,
-              label: lP
+              fill: "horizontal" === ae ? Ye : le - Ye,
+              handle: Ye,
+              label: Ye
             }
-          })), HP(xP(RP), "renderLabels", (function(PP) {
-            return (0, wP.jsx)("ul", {
-              ref: function(PP) {
-                RP.labels = PP
+          })), pe(Pe(je), "renderLabels", (function(ee) {
+            return (0, re.jsx)("ul", {
+              ref: function(ee) {
+                je.labels = ee
               },
-              className: (0, fP.default)("rangeslider__labels"),
-              children: PP
+              className: (0, Me.default)("rangeslider__labels"),
+              children: ee
             })
-          })), RP.state = {
+          })), je.state = {
             active: !1,
             limit: 0,
             grab: 0
-          }, RP
+          }, je
         }
-        return JP = SP, (RP = [{
+        return Qe = Re, (je = [{
           key: "componentDidMount",
           value: function() {
-            this.handleUpdate(), new GP.default(this.handleUpdate).observe(this.slider)
+            this.handleUpdate(), new ne.default(this.handleUpdate).observe(this.slider)
           }
         }, {
           key: "render",
           value: function() {
-            var PP = this,
-              JP = this.props,
-              RP = JP.value,
-              AP = JP.orientation,
-              sP = JP.className,
-              SP = JP.tooltip,
-              GP = JP.reverse,
-              lP = JP.labels,
-              IP = JP.min,
-              gP = JP.max,
-              vP = JP.handleLabel,
-              yP = this.state.active,
-              zP = ZP.orientation[AP].dimension,
-              pP = GP ? ZP.orientation[AP].reverseDirection : ZP.orientation[AP].direction,
-              xP = this.getPositionFromValue(RP),
-              LP = this.coordinates(xP),
-              nP = HP({}, zP, "".concat(LP.fill, "px")),
-              DP = HP({}, pP, "".concat(LP.handle, "px")),
-              TP = SP && yP,
-              hP = [],
-              aP = Object.keys(lP);
-            if (aP.length > 0) {
-              var YP, iP = jP(aP = aP.sort((function(PP, JP) {
-                return GP ? PP - JP : JP - PP
+            var ee = this,
+              Qe = this.props,
+              je = Qe.value,
+              le = Qe.orientation,
+              ae = Qe.className,
+              Re = Qe.tooltip,
+              ne = Qe.reverse,
+              Ye = Qe.labels,
+              oe = Qe.min,
+              Ke = Qe.max,
+              Ae = Qe.handleLabel,
+              we = this.state.active,
+              fe = ce.orientation[le].dimension,
+              Ne = ne ? ce.orientation[le].reverseDirection : ce.orientation[le].direction,
+              Pe = this.getPositionFromValue(je),
+              me = this.coordinates(Pe),
+              ve = pe({}, fe, "".concat(me.fill, "px")),
+              Se = pe({}, Ne, "".concat(me.handle, "px")),
+              he = Re && we,
+              Ge = [],
+              Fe = Object.keys(Ye);
+            if (Fe.length > 0) {
+              var ge, te = ie(Fe = Fe.sort((function(ee, Qe) {
+                return ne ? ee - Qe : Qe - ee
               })));
               try {
-                for (iP.s(); !(YP = iP.n()).done;) {
-                  var WP = YP.value,
-                    mP = this.getPositionFromValue(WP),
-                    OP = this.coordinates(mP),
-                    rP = HP({}, pP, "".concat(OP.label, "px"));
-                  hP.push((0, wP.jsx)("li", {
-                    className: (0, fP.default)("rangeslider__label-item"),
-                    "data-value": WP,
+                for (te.s(); !(ge = te.n()).done;) {
+                  var Be = ge.value,
+                    ze = this.getPositionFromValue(Be),
+                    Le = this.coordinates(ze),
+                    Te = pe({}, Ne, "".concat(Le.label, "px"));
+                  Ge.push((0, re.jsx)("li", {
+                    className: (0, Me.default)("rangeslider__label-item"),
+                    "data-value": Be,
                     onMouseDown: this.handleDrag,
                     onTouchStart: this.handleStart,
                     onTouchEnd: this.handleEnd,
-                    style: rP,
-                    children: this.props.labels[WP]
-                  }, WP))
+                    style: Te,
+                    children: this.props.labels[Be]
+                  }, Be))
                 }
-              } catch (XP) {
-                iP.e(XP)
+              } catch (Ue) {
+                te.e(Ue)
               } finally {
-                iP.f()
+                te.f()
               }
             }
-            return (0, wP.jsxs)("div", {
-              ref: function(JP) {
-                PP.slider = JP
+            return (0, re.jsxs)("div", {
+              ref: function(Qe) {
+                ee.slider = Qe
               },
-              className: (0, fP.default)("rangeslider", "rangeslider-".concat(AP), {
-                "rangeslider-reverse": GP
-              }, sP),
+              className: (0, Me.default)("rangeslider", "rangeslider-".concat(le), {
+                "rangeslider-reverse": ne
+              }, ae),
               onMouseDown: this.handleDrag,
               onMouseUp: this.handleEnd,
               onTouchStart: this.handleStart,
               onTouchEnd: this.handleEnd,
-              "aria-valuemin": IP,
-              "aria-valuemax": gP,
-              "aria-valuenow": RP,
-              "aria-orientation": AP,
-              children: [(0, wP.jsx)("div", {
+              "aria-valuemin": oe,
+              "aria-valuemax": Ke,
+              "aria-valuenow": je,
+              "aria-orientation": le,
+              children: [(0, re.jsx)("div", {
                 className: "rangeslider__fill",
-                style: nP
-              }), (0, wP.jsxs)("div", {
-                ref: function(JP) {
-                  PP.handle = JP
+                style: ve
+              }), (0, re.jsxs)("div", {
+                ref: function(Qe) {
+                  ee.handle = Qe
                 },
                 className: "rangeslider__handle",
                 onMouseDown: this.handleStart,
                 onTouchMove: this.handleDrag,
                 onTouchEnd: this.handleEnd,
                 onKeyDown: this.handleKeyDown,
-                style: DP,
+                style: Se,
                 tabIndex: 0,
-                children: [TP && (0, wP.jsx)("div", {
-                  ref: function(JP) {
-                    PP.tooltip = JP
+                children: [he && (0, re.jsx)("div", {
+                  ref: function(Qe) {
+                    ee.tooltip = Qe
                   },
                   className: "rangeslider__handle-tooltip",
-                  children: (0, wP.jsx)("span", {
-                    children: this.handleFormat(RP)
+                  children: (0, re.jsx)("span", {
+                    children: this.handleFormat(je)
                   })
-                }), (0, wP.jsx)("div", {
+                }), (0, re.jsx)("div", {
                   className: "rangeslider__handle-label",
-                  children: vP
+                  children: Ae
                 })]
-              }), lP && this.renderLabels(hP)]
+              }), Ye && this.renderLabels(Ge)]
             })
           }
-        }]) && yP(JP.prototype, RP), AP && yP(JP, AP), Object.defineProperty(JP, "prototype", {
+        }]) && we(Qe.prototype, je), le && we(Qe, le), Object.defineProperty(Qe, "prototype", {
           writable: !1
-        }), SP
-      }(sP.Component);
-    HP(nP, "propTypes", {
-      min: SP.default.number,
-      max: SP.default.number,
-      step: SP.default.number,
-      value: SP.default.number,
-      orientation: SP.default.string,
-      tooltip: SP.default.bool,
-      reverse: SP.default.bool,
-      labels: SP.default.object,
-      handleLabel: SP.default.string,
-      format: SP.default.func,
-      onChangeStart: SP.default.func,
-      onChange: SP.default.func,
-      onChangeComplete: SP.default.func
-    }), HP(nP, "defaultProps", {
+        }), Re
+      }(ae.Component);
+    pe(ve, "propTypes", {
+      min: Re.default.number,
+      max: Re.default.number,
+      step: Re.default.number,
+      value: Re.default.number,
+      orientation: Re.default.string,
+      tooltip: Re.default.bool,
+      reverse: Re.default.bool,
+      labels: Re.default.object,
+      handleLabel: Re.default.string,
+      format: Re.default.func,
+      onChangeStart: Re.default.func,
+      onChange: Re.default.func,
+      onChangeComplete: Re.default.func
+    }), pe(ve, "defaultProps", {
       min: 0,
       max: 100,
       step: 1,
@@ -445,359 +445,359 @@ export const modules = {
       labels: {},
       handleLabel: ""
     });
-    var DP = nP;
-    JP.default = DP
+    var Se = ve;
+    Qe.default = Se
   },
-  7079: (PP, JP, RP) => {
-    var AP;
-    JP.d = void 0;
-    var fP = ((AP = RP(7088)) && AP.__esModule ? AP : {
-      default: AP
+  7054: (ee, Qe, je) => {
+    var le;
+    Qe.d = void 0;
+    var Me = ((le = je(7061)) && le.__esModule ? le : {
+      default: le
     }).default;
-    JP.d = fP
+    Qe.d = Me
   },
-  7099: (PP, JP) => {
-    Object.defineProperty(JP, "__esModule", {
+  7072: (ee, Qe) => {
+    Object.defineProperty(Qe, "__esModule", {
       value: !0
-    }), JP.capitalize = function(PP) {
-      return PP.charAt(0).toUpperCase() + PP.substr(1)
-    }, JP.clamp = function(PP, JP, RP) {
-      return Math.min(Math.max(PP, JP), RP)
+    }), Qe.capitalize = function(ee) {
+      return ee.charAt(0).toUpperCase() + ee.substr(1)
+    }, Qe.clamp = function(ee, Qe, je) {
+      return Math.min(Math.max(ee, Qe), je)
     }
   },
-  7052: (PP, JP, RP) => {
-    var AP = RP(7059);
+  7027: (ee, Qe, je) => {
+    var le = je(7030);
 
-    function fP() {}
+    function Me() {}
 
-    function sP() {}
-    sP.resetWarningCache = fP, PP.exports = function() {
-      function PP(PP, JP, RP, fP, sP, SP) {
-        if (SP !== AP) {
-          var GP = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw GP.name = "Invariant Violation", GP
+    function ae() {}
+    ae.resetWarningCache = Me, ee.exports = function() {
+      function ee(ee, Qe, je, Me, ae, Re) {
+        if (Re !== le) {
+          var ne = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw ne.name = "Invariant Violation", ne
         }
       }
 
-      function JP() {
-        return PP
+      function Qe() {
+        return ee
       }
-      PP.isRequired = PP;
-      var RP = {
-        array: PP,
-        bigint: PP,
-        bool: PP,
-        func: PP,
-        number: PP,
-        object: PP,
-        string: PP,
-        symbol: PP,
-        any: PP,
-        arrayOf: JP,
-        element: PP,
-        elementType: PP,
-        instanceOf: JP,
-        node: PP,
-        objectOf: JP,
-        oneOf: JP,
-        oneOfType: JP,
-        shape: JP,
-        exact: JP,
-        checkPropTypes: sP,
-        resetWarningCache: fP
+      ee.isRequired = ee;
+      var je = {
+        array: ee,
+        bigint: ee,
+        bool: ee,
+        func: ee,
+        number: ee,
+        object: ee,
+        string: ee,
+        symbol: ee,
+        any: ee,
+        arrayOf: Qe,
+        element: ee,
+        elementType: ee,
+        instanceOf: Qe,
+        node: ee,
+        objectOf: Qe,
+        oneOf: Qe,
+        oneOfType: Qe,
+        shape: Qe,
+        exact: Qe,
+        checkPropTypes: ae,
+        resetWarningCache: Me
       };
-      return RP.PropTypes = RP, RP
+      return je.PropTypes = je, je
     }
   },
-  7046: (PP, JP, RP) => {
-    PP.exports = RP(7052)()
+  7022: (ee, Qe, je) => {
+    ee.exports = je(7027)()
   },
-  7059: PP => {
-    PP.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7030: ee => {
+    ee.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  7097: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => hP
+  7070: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      default: () => Ge
     });
-    var AP = function() {
+    var le = function() {
         if ("undefined" !== typeof Map) return Map;
 
-        function PP(PP, JP) {
-          var RP = -1;
-          return PP.some((function(PP, AP) {
-            return PP[0] === JP && (RP = AP, !0)
-          })), RP
+        function ee(ee, Qe) {
+          var je = -1;
+          return ee.some((function(ee, le) {
+            return ee[0] === Qe && (je = le, !0)
+          })), je
         }
         return function() {
-          function JP() {
+          function Qe() {
             this.__entries__ = []
           }
-          return Object.defineProperty(JP.prototype, "size", {
+          return Object.defineProperty(Qe.prototype, "size", {
             get: function() {
               return this.__entries__.length
             },
             enumerable: !0,
             configurable: !0
-          }), JP.prototype.get = function(JP) {
-            var RP = PP(this.__entries__, JP),
-              AP = this.__entries__[RP];
-            return AP && AP[1]
-          }, JP.prototype.set = function(JP, RP) {
-            var AP = PP(this.__entries__, JP);
-            ~AP ? this.__entries__[AP][1] = RP : this.__entries__.push([JP, RP])
-          }, JP.prototype.delete = function(JP) {
-            var RP = this.__entries__,
-              AP = PP(RP, JP);
-            ~AP && RP.splice(AP, 1)
-          }, JP.prototype.has = function(JP) {
-            return !!~PP(this.__entries__, JP)
-          }, JP.prototype.clear = function() {
+          }), Qe.prototype.get = function(Qe) {
+            var je = ee(this.__entries__, Qe),
+              le = this.__entries__[je];
+            return le && le[1]
+          }, Qe.prototype.set = function(Qe, je) {
+            var le = ee(this.__entries__, Qe);
+            ~le ? this.__entries__[le][1] = je : this.__entries__.push([Qe, je])
+          }, Qe.prototype.delete = function(Qe) {
+            var je = this.__entries__,
+              le = ee(je, Qe);
+            ~le && je.splice(le, 1)
+          }, Qe.prototype.has = function(Qe) {
+            return !!~ee(this.__entries__, Qe)
+          }, Qe.prototype.clear = function() {
             this.__entries__.splice(0)
-          }, JP.prototype.forEach = function(PP, JP) {
-            void 0 === JP && (JP = null);
-            for (var RP = 0, AP = this.__entries__; RP < AP.length; RP++) {
-              var fP = AP[RP];
-              PP.call(JP, fP[1], fP[0])
+          }, Qe.prototype.forEach = function(ee, Qe) {
+            void 0 === Qe && (Qe = null);
+            for (var je = 0, le = this.__entries__; je < le.length; je++) {
+              var Me = le[je];
+              ee.call(Qe, Me[1], Me[0])
             }
-          }, JP
+          }, Qe
         }()
       }(),
-      fP = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
-      sP = "undefined" !== typeof RP.g && RP.g.Math === Math ? RP.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
-      SP = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(sP) : function(PP) {
+      Me = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
+      ae = "undefined" !== typeof je.g && je.g.Math === Math ? je.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
+      Re = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(ae) : function(ee) {
         return setTimeout((function() {
-          return PP(Date.now())
+          return ee(Date.now())
         }), 1e3 / 60)
       };
-    var GP = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
-      lP = "undefined" !== typeof MutationObserver,
-      wP = function() {
-        function PP() {
-          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(PP, JP) {
-            var RP = !1,
-              AP = !1,
-              fP = 0;
+    var ne = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
+      Ye = "undefined" !== typeof MutationObserver,
+      re = function() {
+        function ee() {
+          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(ee, Qe) {
+            var je = !1,
+              le = !1,
+              Me = 0;
 
-            function sP() {
-              RP && (RP = !1, PP()), AP && lP()
+            function ae() {
+              je && (je = !1, ee()), le && Ye()
             }
 
-            function GP() {
-              SP(sP)
+            function ne() {
+              Re(ae)
             }
 
-            function lP() {
-              var PP = Date.now();
-              if (RP) {
-                if (PP - fP < 2) return;
-                AP = !0
-              } else RP = !0, AP = !1, setTimeout(GP, JP);
-              fP = PP
+            function Ye() {
+              var ee = Date.now();
+              if (je) {
+                if (ee - Me < 2) return;
+                le = !0
+              } else je = !0, le = !1, setTimeout(ne, Qe);
+              Me = ee
             }
-            return lP
+            return Ye
           }(this.refresh.bind(this), 20)
         }
-        return PP.prototype.addObserver = function(PP) {
-          ~this.observers_.indexOf(PP) || this.observers_.push(PP), this.connected_ || this.connect_()
-        }, PP.prototype.removeObserver = function(PP) {
-          var JP = this.observers_,
-            RP = JP.indexOf(PP);
-          ~RP && JP.splice(RP, 1), !JP.length && this.connected_ && this.disconnect_()
-        }, PP.prototype.refresh = function() {
+        return ee.prototype.addObserver = function(ee) {
+          ~this.observers_.indexOf(ee) || this.observers_.push(ee), this.connected_ || this.connect_()
+        }, ee.prototype.removeObserver = function(ee) {
+          var Qe = this.observers_,
+            je = Qe.indexOf(ee);
+          ~je && Qe.splice(je, 1), !Qe.length && this.connected_ && this.disconnect_()
+        }, ee.prototype.refresh = function() {
           this.updateObservers_() && this.refresh()
-        }, PP.prototype.updateObservers_ = function() {
-          var PP = this.observers_.filter((function(PP) {
-            return PP.gatherActive(), PP.hasActive()
+        }, ee.prototype.updateObservers_ = function() {
+          var ee = this.observers_.filter((function(ee) {
+            return ee.gatherActive(), ee.hasActive()
           }));
-          return PP.forEach((function(PP) {
-            return PP.broadcastActive()
-          })), PP.length > 0
-        }, PP.prototype.connect_ = function() {
-          fP && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), lP ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
+          return ee.forEach((function(ee) {
+            return ee.broadcastActive()
+          })), ee.length > 0
+        }, ee.prototype.connect_ = function() {
+          Me && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), Ye ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
             attributes: !0,
             childList: !0,
             characterData: !0,
             subtree: !0
           })) : (document.addEventListener("DOMSubtreeModified", this.refresh), this.mutationEventsAdded_ = !0), this.connected_ = !0)
-        }, PP.prototype.disconnect_ = function() {
-          fP && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
-        }, PP.prototype.onTransitionEnd_ = function(PP) {
-          var JP = PP.propertyName,
-            RP = void 0 === JP ? "" : JP;
-          GP.some((function(PP) {
-            return !!~RP.indexOf(PP)
+        }, ee.prototype.disconnect_ = function() {
+          Me && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
+        }, ee.prototype.onTransitionEnd_ = function(ee) {
+          var Qe = ee.propertyName,
+            je = void 0 === Qe ? "" : Qe;
+          ne.some((function(ee) {
+            return !!~je.indexOf(ee)
           })) && this.refresh()
-        }, PP.getInstance = function() {
-          return this.instance_ || (this.instance_ = new PP), this.instance_
-        }, PP.instance_ = null, PP
+        }, ee.getInstance = function() {
+          return this.instance_ || (this.instance_ = new ee), this.instance_
+        }, ee.instance_ = null, ee
       }(),
-      IP = function(PP, JP) {
-        for (var RP = 0, AP = Object.keys(JP); RP < AP.length; RP++) {
-          var fP = AP[RP];
-          Object.defineProperty(PP, fP, {
-            value: JP[fP],
+      oe = function(ee, Qe) {
+        for (var je = 0, le = Object.keys(Qe); je < le.length; je++) {
+          var Me = le[je];
+          Object.defineProperty(ee, Me, {
+            value: Qe[Me],
             enumerable: !1,
             writable: !1,
             configurable: !0
           })
         }
-        return PP
+        return ee
       },
-      gP = function(PP) {
-        return PP && PP.ownerDocument && PP.ownerDocument.defaultView || sP
+      Ke = function(ee) {
+        return ee && ee.ownerDocument && ee.ownerDocument.defaultView || ae
       },
-      jP = LP(0, 0, 0, 0);
+      ie = me(0, 0, 0, 0);
 
-    function vP(PP) {
-      return parseFloat(PP) || 0
+    function Ae(ee) {
+      return parseFloat(ee) || 0
     }
 
-    function yP(PP) {
-      for (var JP = [], RP = 1; RP < arguments.length; RP++) JP[RP - 1] = arguments[RP];
-      return JP.reduce((function(JP, RP) {
-        return JP + vP(PP["border-" + RP + "-width"])
+    function we(ee) {
+      for (var Qe = [], je = 1; je < arguments.length; je++) Qe[je - 1] = arguments[je];
+      return Qe.reduce((function(Qe, je) {
+        return Qe + Ae(ee["border-" + je + "-width"])
       }), 0)
     }
 
-    function zP(PP) {
-      var JP = PP.clientWidth,
-        RP = PP.clientHeight;
-      if (!JP && !RP) return jP;
-      var AP = gP(PP).getComputedStyle(PP),
-        fP = function(PP) {
-          for (var JP = {}, RP = 0, AP = ["top", "right", "bottom", "left"]; RP < AP.length; RP++) {
-            var fP = AP[RP],
-              sP = PP["padding-" + fP];
-            JP[fP] = vP(sP)
+    function fe(ee) {
+      var Qe = ee.clientWidth,
+        je = ee.clientHeight;
+      if (!Qe && !je) return ie;
+      var le = Ke(ee).getComputedStyle(ee),
+        Me = function(ee) {
+          for (var Qe = {}, je = 0, le = ["top", "right", "bottom", "left"]; je < le.length; je++) {
+            var Me = le[je],
+              ae = ee["padding-" + Me];
+            Qe[Me] = Ae(ae)
           }
-          return JP
-        }(AP),
-        sP = fP.left + fP.right,
-        SP = fP.top + fP.bottom,
-        GP = vP(AP.width),
-        lP = vP(AP.height);
-      if ("border-box" === AP.boxSizing && (Math.round(GP + sP) !== JP && (GP -= yP(AP, "left", "right") + sP), Math.round(lP + SP) !== RP && (lP -= yP(AP, "top", "bottom") + SP)), ! function(PP) {
-          return PP === gP(PP).document.documentElement
-        }(PP)) {
-        var wP = Math.round(GP + sP) - JP,
-          IP = Math.round(lP + SP) - RP;
-        1 !== Math.abs(wP) && (GP -= wP), 1 !== Math.abs(IP) && (lP -= IP)
+          return Qe
+        }(le),
+        ae = Me.left + Me.right,
+        Re = Me.top + Me.bottom,
+        ne = Ae(le.width),
+        Ye = Ae(le.height);
+      if ("border-box" === le.boxSizing && (Math.round(ne + ae) !== Qe && (ne -= we(le, "left", "right") + ae), Math.round(Ye + Re) !== je && (Ye -= we(le, "top", "bottom") + Re)), ! function(ee) {
+          return ee === Ke(ee).document.documentElement
+        }(ee)) {
+        var re = Math.round(ne + ae) - Qe,
+          oe = Math.round(Ye + Re) - je;
+        1 !== Math.abs(re) && (ne -= re), 1 !== Math.abs(oe) && (Ye -= oe)
       }
-      return LP(fP.left, fP.top, GP, lP)
+      return me(Me.left, Me.top, ne, Ye)
     }
-    var pP = "undefined" !== typeof SVGGraphicsElement ? function(PP) {
-      return PP instanceof gP(PP).SVGGraphicsElement
-    } : function(PP) {
-      return PP instanceof gP(PP).SVGElement && "function" === typeof PP.getBBox
+    var Ne = "undefined" !== typeof SVGGraphicsElement ? function(ee) {
+      return ee instanceof Ke(ee).SVGGraphicsElement
+    } : function(ee) {
+      return ee instanceof Ke(ee).SVGElement && "function" === typeof ee.getBBox
     };
 
-    function xP(PP) {
-      return fP ? pP(PP) ? function(PP) {
-        var JP = PP.getBBox();
-        return LP(0, 0, JP.width, JP.height)
-      }(PP) : zP(PP) : jP
+    function Pe(ee) {
+      return Me ? Ne(ee) ? function(ee) {
+        var Qe = ee.getBBox();
+        return me(0, 0, Qe.width, Qe.height)
+      }(ee) : fe(ee) : ie
     }
 
-    function LP(PP, JP, RP, AP) {
+    function me(ee, Qe, je, le) {
       return {
-        x: PP,
-        y: JP,
-        width: RP,
-        height: AP
+        x: ee,
+        y: Qe,
+        width: je,
+        height: le
       }
     }
-    var HP = function() {
-        function PP(PP) {
-          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = LP(0, 0, 0, 0), this.target = PP
+    var pe = function() {
+        function ee(ee) {
+          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = me(0, 0, 0, 0), this.target = ee
         }
-        return PP.prototype.isActive = function() {
-          var PP = xP(this.target);
-          return this.contentRect_ = PP, PP.width !== this.broadcastWidth || PP.height !== this.broadcastHeight
-        }, PP.prototype.broadcastRect = function() {
-          var PP = this.contentRect_;
-          return this.broadcastWidth = PP.width, this.broadcastHeight = PP.height, PP
-        }, PP
+        return ee.prototype.isActive = function() {
+          var ee = Pe(this.target);
+          return this.contentRect_ = ee, ee.width !== this.broadcastWidth || ee.height !== this.broadcastHeight
+        }, ee.prototype.broadcastRect = function() {
+          var ee = this.contentRect_;
+          return this.broadcastWidth = ee.width, this.broadcastHeight = ee.height, ee
+        }, ee
       }(),
-      ZP = function(PP, JP) {
-        var RP = function(PP) {
-          var JP = PP.x,
-            RP = PP.y,
-            AP = PP.width,
-            fP = PP.height,
-            sP = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
-            SP = Object.create(sP.prototype);
-          return IP(SP, {
-            x: JP,
-            y: RP,
-            width: AP,
-            height: fP,
-            top: RP,
-            right: JP + AP,
-            bottom: fP + RP,
-            left: JP
-          }), SP
-        }(JP);
-        IP(this, {
-          target: PP,
-          contentRect: RP
+      ce = function(ee, Qe) {
+        var je = function(ee) {
+          var Qe = ee.x,
+            je = ee.y,
+            le = ee.width,
+            Me = ee.height,
+            ae = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
+            Re = Object.create(ae.prototype);
+          return oe(Re, {
+            x: Qe,
+            y: je,
+            width: le,
+            height: Me,
+            top: je,
+            right: Qe + le,
+            bottom: Me + je,
+            left: Qe
+          }), Re
+        }(Qe);
+        oe(this, {
+          target: ee,
+          contentRect: je
         })
       },
-      nP = function() {
-        function PP(PP, JP, RP) {
-          if (this.activeObservations_ = [], this.observations_ = new AP, "function" !== typeof PP) throw new TypeError("The callback provided as parameter 1 is not a function.");
-          this.callback_ = PP, this.controller_ = JP, this.callbackCtx_ = RP
+      ve = function() {
+        function ee(ee, Qe, je) {
+          if (this.activeObservations_ = [], this.observations_ = new le, "function" !== typeof ee) throw new TypeError("The callback provided as parameter 1 is not a function.");
+          this.callback_ = ee, this.controller_ = Qe, this.callbackCtx_ = je
         }
-        return PP.prototype.observe = function(PP) {
+        return ee.prototype.observe = function(ee) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(PP instanceof gP(PP).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var JP = this.observations_;
-            JP.has(PP) || (JP.set(PP, new HP(PP)), this.controller_.addObserver(this), this.controller_.refresh())
+            if (!(ee instanceof Ke(ee).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var Qe = this.observations_;
+            Qe.has(ee) || (Qe.set(ee, new pe(ee)), this.controller_.addObserver(this), this.controller_.refresh())
           }
-        }, PP.prototype.unobserve = function(PP) {
+        }, ee.prototype.unobserve = function(ee) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(PP instanceof gP(PP).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var JP = this.observations_;
-            JP.has(PP) && (JP.delete(PP), JP.size || this.controller_.removeObserver(this))
+            if (!(ee instanceof Ke(ee).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var Qe = this.observations_;
+            Qe.has(ee) && (Qe.delete(ee), Qe.size || this.controller_.removeObserver(this))
           }
-        }, PP.prototype.disconnect = function() {
+        }, ee.prototype.disconnect = function() {
           this.clearActive(), this.observations_.clear(), this.controller_.removeObserver(this)
-        }, PP.prototype.gatherActive = function() {
-          var PP = this;
-          this.clearActive(), this.observations_.forEach((function(JP) {
-            JP.isActive() && PP.activeObservations_.push(JP)
+        }, ee.prototype.gatherActive = function() {
+          var ee = this;
+          this.clearActive(), this.observations_.forEach((function(Qe) {
+            Qe.isActive() && ee.activeObservations_.push(Qe)
           }))
-        }, PP.prototype.broadcastActive = function() {
+        }, ee.prototype.broadcastActive = function() {
           if (this.hasActive()) {
-            var PP = this.callbackCtx_,
-              JP = this.activeObservations_.map((function(PP) {
-                return new ZP(PP.target, PP.broadcastRect())
+            var ee = this.callbackCtx_,
+              Qe = this.activeObservations_.map((function(ee) {
+                return new ce(ee.target, ee.broadcastRect())
               }));
-            this.callback_.call(PP, JP, PP), this.clearActive()
+            this.callback_.call(ee, Qe, ee), this.clearActive()
           }
-        }, PP.prototype.clearActive = function() {
+        }, ee.prototype.clearActive = function() {
           this.activeObservations_.splice(0)
-        }, PP.prototype.hasActive = function() {
+        }, ee.prototype.hasActive = function() {
           return this.activeObservations_.length > 0
-        }, PP
+        }, ee
       }(),
-      DP = "undefined" !== typeof WeakMap ? new WeakMap : new AP,
-      TP = function PP(JP) {
-        if (!(this instanceof PP)) throw new TypeError("Cannot call a class as a function.");
+      Se = "undefined" !== typeof WeakMap ? new WeakMap : new le,
+      he = function ee(Qe) {
+        if (!(this instanceof ee)) throw new TypeError("Cannot call a class as a function.");
         if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-        var RP = wP.getInstance(),
-          AP = new nP(JP, RP, this);
-        DP.set(this, AP)
+        var je = re.getInstance(),
+          le = new ve(Qe, je, this);
+        Se.set(this, le)
       };
-    ["observe", "unobserve", "disconnect"].forEach((function(PP) {
-      TP.prototype[PP] = function() {
-        var JP;
-        return (JP = DP.get(this))[PP].apply(JP, arguments)
+    ["observe", "unobserve", "disconnect"].forEach((function(ee) {
+      he.prototype[ee] = function() {
+        var Qe;
+        return (Qe = Se.get(this))[ee].apply(Qe, arguments)
       }
     }));
-    const hP = "undefined" !== typeof sP.ResizeObserver ? sP.ResizeObserver : TP
+    const Ge = "undefined" !== typeof ae.ResizeObserver ? ae.ResizeObserver : he
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

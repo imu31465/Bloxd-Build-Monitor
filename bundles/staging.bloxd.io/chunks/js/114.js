@@ -1,11 +1,11 @@
 export const id = 114;
 export const ids = [114];
 export const modules = {
-  6815: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => AP
+  6807: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      default: () => le
     });
-    const AP = String.raw`export interface GameApi {
+    const le = String.raw`export interface GameApi {
 		/** The ID of the player running the code.
 		 *
 		 * Lobby code usually has nobody running it, so this is null.
@@ -4573,4 +4573,4 @@ export type OtherEntitySettings = {
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

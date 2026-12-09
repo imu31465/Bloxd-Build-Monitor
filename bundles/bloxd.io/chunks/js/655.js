@@ -1,66 +1,66 @@
 export const id = 655;
 export const ids = [655];
 export const modules = {
-  57218: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => tJ
+  56940: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      default: () => EQ
     });
-    var AP = RP(57224),
-      fP = RP(57264),
-      sP = RP(57270),
-      SP = RP(71),
-      GP = RP(93),
-      lP = RP(57282),
-      wP = RP(57287),
-      IP = RP(6815),
-      gP = RP(57292),
-      jP = RP(2359),
-      vP = RP(57298),
-      yP = RP(57314),
-      zP = RP.n(yP),
-      pP = RP(57272),
-      xP = RP(57279),
-      LP = RP(1797),
-      HP = RP(40704),
-      ZP = RP(795),
-      nP = RP(3859),
-      DP = RP(39603),
-      TP = RP(1781),
-      hP = RP(766),
-      aP = RP(1481),
-      YP = RP(57345),
-      iP = RP(57227),
-      WP = RP(57233),
-      mP = RP(2404),
-      OP = RP(3127),
-      rP = RP(23),
-      XP = RP(1364);
-    const oP = 1e4,
-      NP = 250,
-      cP = 250;
-    var FP = RP(57245);
-    const kP = 50,
-      qP = 100;
-    const eP = 2e3,
-      dP = iP.D.define(),
-      KP = iP.D.define(),
-      BP = iP.D.define();
-    class QP extends WP.n {
-      constructor(PP, JP, RP) {
-        super(), this.colour = PP, this.playerName = JP, this.showName = RP
+    var le = je(56949),
+      Me = je(57e3),
+      ae = je(57005),
+      Re = je(69),
+      ne = je(89),
+      Ye = je(57023),
+      re = je(57027),
+      oe = je(6807),
+      Ke = je(57032),
+      ie = je(2320),
+      Ae = je(57034),
+      we = je(57054),
+      fe = je.n(we),
+      Ne = je(57012),
+      Pe = je(57016),
+      me = je(1782),
+      pe = je(40630),
+      ce = je(767),
+      ve = je(3881),
+      Se = je(39544),
+      he = je(1765),
+      Ge = je(735),
+      Fe = je(1465),
+      ge = je(57105),
+      te = je(56957),
+      Be = je(56960),
+      ze = je(2379),
+      Le = je(3077),
+      Te = je(28),
+      Ue = je(1336);
+    const qe = 1e4,
+      Je = 250,
+      We = 250;
+    var Ce = je(56977);
+    const ye = 50,
+      Ie = 100;
+    const He = 2e3,
+      se = te.K.define(),
+      be = te.K.define(),
+      de = te.K.define();
+    class ke extends Be.w {
+      constructor(ee, Qe, je) {
+        super(), this.colour = ee, this.playerName = Qe, this.showName = je
       }
       toDOM() {
-        const PP = document.createElement("span");
-        PP.className = "cm-remote-cursor-wrapper", PP.style.borderLeftColor = this.colour;
-        const JP = document.createElement("span");
-        if (JP.className = "cm-remote-cursor", JP.style.borderLeftColor = this.colour, PP.appendChild(JP), this.showName) {
-          const JP = document.createElement("span");
-          JP.className = "cm-remote-cursor-name", JP.style.backgroundColor = this.colour, JP.textContent = this.playerName, PP.appendChild(JP)
+        const ee = document.createElement("span");
+        ee.className = "cm-remote-cursor-wrapper", ee.style.borderLeftColor = this.colour;
+        const Qe = document.createElement("span");
+        if (Qe.className = "cm-remote-cursor", Qe.style.borderLeftColor = this.colour, ee.appendChild(Qe), this.showName) {
+          const Qe = document.createElement("span");
+          Qe.className = "cm-remote-cursor-name", Qe.style.backgroundColor = this.colour, Qe.textContent = this.playerName, ee.appendChild(Qe)
         }
-        return PP
+        return ee
       }
-      eq(PP) {
-        return this.colour === PP.colour && this.playerName === PP.playerName && this.showName === PP.showName
+      eq(ee) {
+        return this.colour === ee.colour && this.playerName === ee.playerName && this.showName === ee.showName
       }
       get estimatedHeight() {
         return -1
@@ -70,270 +70,270 @@ export const modules = {
       }
     }
 
-    function CP(PP, JP) {
-      const RP = [],
-        AP = [];
-      for (const [, SP] of PP) {
-        const PP = JP - SP.lastMoved < eP;
-        if (RP.push({
-            pos: SP.head,
-            decoration: WP.c.widget({
-              widget: new QP(SP.colour, SP.playerName, PP),
+    function Oe(ee, Qe) {
+      const je = [],
+        le = [];
+      for (const [, Re] of ee) {
+        const ee = Qe - Re.lastMoved < He;
+        if (je.push({
+            pos: Re.head,
+            decoration: Be.e.widget({
+              widget: new ke(Re.colour, Re.playerName, ee),
               side: 1
             })
-          }), SP.anchor !== SP.head) {
-          const PP = Math.min(SP.anchor, SP.head),
-            JP = Math.max(SP.anchor, SP.head);
-          AP.push({
-            from: PP,
-            to: JP,
-            decoration: WP.c.mark({
+          }), Re.anchor !== Re.head) {
+          const ee = Math.min(Re.anchor, Re.head),
+            Qe = Math.max(Re.anchor, Re.head);
+          le.push({
+            from: ee,
+            to: Qe,
+            decoration: Be.e.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${SP.colour}33`
+                style: `background-color: ${Re.colour}33`
               }
             })
           })
         }
       }
-      const fP = new iP.w,
-        sP = [];
-      for (const SP of RP) sP.push({
+      const Me = new te.B,
+        ae = [];
+      for (const Re of je) ae.push({
         bias: 1,
-        deco: SP.decoration,
-        from: SP.pos,
-        to: SP.pos
+        deco: Re.decoration,
+        from: Re.pos,
+        to: Re.pos
       });
-      for (const SP of AP) sP.push({
+      for (const Re of le) ae.push({
         bias: 0,
-        deco: SP.decoration,
-        from: SP.from,
-        to: SP.to
+        deco: Re.decoration,
+        from: Re.from,
+        to: Re.to
       });
-      sP.sort(((PP, JP) => PP.from - JP.from || PP.deco.startSide - JP.deco.startSide || PP.bias - JP.bias));
-      for (const SP of sP) fP.add(SP.from, SP.to, SP.deco);
-      return fP.finish()
+      ae.sort(((ee, Qe) => ee.from - Qe.from || ee.deco.startSide - Qe.deco.startSide || ee.bias - Qe.bias));
+      for (const Re of ae) Me.add(Re.from, Re.to, Re.deco);
+      return Me.finish()
     }
-    const MP = iP.H.define({
+    const Xe = te.L.define({
       create: () => ({
         cursors: new Map,
-        BA: WP.c.none
+        Vl: Be.e.none
       }),
-      update(PP, JP) {
-        let RP = PP.cursors,
-          AP = !1;
-        if (JP.docChanged) {
-          const PP = new Map;
-          for (const [AP, fP] of RP) PP.set(AP, {
-            ...fP,
-            anchor: JP.changes.mapPos(fP.anchor, 1),
-            head: JP.changes.mapPos(fP.head, 1)
+      update(ee, Qe) {
+        let je = ee.cursors,
+          le = !1;
+        if (Qe.docChanged) {
+          const ee = new Map;
+          for (const [le, Me] of je) ee.set(le, {
+            ...Me,
+            anchor: Qe.changes.mapPos(Me.anchor, 1),
+            head: Qe.changes.mapPos(Me.head, 1)
           });
-          RP = PP, AP = !0
+          je = ee, le = !0
         }
-        for (const fP of JP.effects)
-          if (fP.is(dP)) {
-            if (!Number.isInteger(fP.value.anchor) || !Number.isInteger(fP.value.head)) {
-              console.warn(`Code Editor: ignored player ${fP.value.playerId}'s cursor at ${fP.value.anchor}-${fP.value.head}`);
+        for (const Me of Qe.effects)
+          if (Me.is(se)) {
+            if (!Number.isInteger(Me.value.anchor) || !Number.isInteger(Me.value.head)) {
+              console.warn(`Code Editor: ignored player ${Me.value.playerId}'s cursor at ${Me.value.anchor}-${Me.value.head}`);
               continue
             }
-            const sP = JP.state.doc.length,
-              SP = {
-                ...fP.value,
-                anchor: Math.min(fP.value.anchor, sP),
-                head: Math.min(fP.value.head, sP)
+            const ae = Qe.state.doc.length,
+              Re = {
+                ...Me.value,
+                anchor: Math.min(Me.value.anchor, ae),
+                head: Math.min(Me.value.head, ae)
               };
-            RP === PP.cursors && (RP = new Map(RP)), RP.set(SP.playerId, SP), AP = !0
-          } else fP.is(KP) ? RP.has(fP.value) && (RP === PP.cursors && (RP = new Map(RP)), RP.delete(fP.value), AP = !0) : fP.is(BP) && (AP = !0);
-        return AP ? {
-          cursors: RP,
-          BA: CP(RP, Date.now())
-        } : PP
+            je === ee.cursors && (je = new Map(je)), je.set(Re.playerId, Re), le = !0
+          } else Me.is(be) ? je.has(Me.value) && (je === ee.cursors && (je = new Map(je)), je.delete(Me.value), le = !0) : Me.is(de) && (le = !0);
+        return le ? {
+          cursors: je,
+          Vl: Oe(je, Date.now())
+        } : ee
       },
-      provide: PP => WP.f.BA.from(PP, (PP => PP.BA))
+      provide: ee => Be.m.Vl.from(ee, (ee => ee.Vl))
     });
-    const UP = iP.D.define(),
-      tP = WP.c.mark({
+    const xe = te.K.define(),
+      Ee = Be.e.mark({
         class: "CodeInsertFlash"
       }),
-      bP = iP.H.define({
-        create: () => WP.c.none,
-        update(PP, JP) {
-          let RP = PP.map(JP.changes);
-          for (const AP of JP.effects) AP.is(UP) && (RP = AP.value ? WP.c.set(tP.range(AP.value.from, AP.value.to)) : WP.c.none);
-          return RP
+      Ve = te.L.define({
+        create: () => Be.e.none,
+        update(ee, Qe) {
+          let je = ee.map(Qe.changes);
+          for (const le of Qe.effects) le.is(xe) && (je = le.value ? Be.e.set(Ee.range(le.value.from, le.value.to)) : Be.e.none);
+          return je
         },
-        provide: PP => WP.f.BA.from(PP)
+        provide: ee => Be.m.Vl.from(ee)
       }),
-      VP = iP.H.define({
+      ue = te.L.define({
         create: () => !1,
-        update: (PP, JP) => PP || void 0 !== JP.annotation(iP.L.userEvent) && !JP.annotation(iP.L.remote)
+        update: (ee, Qe) => ee || void 0 !== Qe.annotation(te.O.userEvent) && !Qe.annotation(te.O.remote)
       }),
-      EP = [bP, VP];
+      Ze = [Ve, ue];
 
-    function uP(PP) {
-      return PP.field(VP)
+    function De(ee) {
+      return ee.field(ue)
     }
-    const PJ = 3e4;
+    const eQ = 3e4;
 
-    function JJ(PP, JP) {
-      const RP = (0, SP.useRef)(null);
-      (0, SP.useEffect)((() => {
-        var PP;
-        (null === (PP = RP.current) || void 0 === PP ? void 0 : PP.path) !== JP && (RP.current = null)
-      }), [JP]);
-      const AP = PP => {
-        var AP;
-        const fP = RP.current;
-        if (null === PP || void 0 === PP || !PP.dom.isConnected || !fP || fP.path !== JP) return;
-        RP.current = null;
+    function QQ(ee, Qe) {
+      const je = (0, Re.useRef)(null);
+      (0, Re.useEffect)((() => {
+        var ee;
+        (null === (ee = je.current) || void 0 === ee ? void 0 : ee.path) !== Qe && (je.current = null)
+      }), [Qe]);
+      const le = ee => {
+        var le;
+        const Me = je.current;
+        if (null === ee || void 0 === ee || !ee.dom.isConnected || !Me || Me.path !== Qe) return;
+        je.current = null;
         const {
-          jg: SP
-        } = fP;
-        if (SP && null !== SP.text && performance.now() - SP.at < PJ) {
-          const JP = function(PP, JP) {
-            if (PP === JP) return null;
-            const RP = Math.min(PP.length, JP.length);
-            let AP = 0;
-            for (; AP < RP && PP[AP] === JP[AP];) AP++;
-            let fP = 0;
-            for (; fP < RP - AP && PP[PP.length - 1 - fP] === JP[JP.length - 1 - fP];) fP++;
+          fK: Re
+        } = Me;
+        if (Re && null !== Re.text && performance.now() - Re.at < eQ) {
+          const Qe = function(ee, Qe) {
+            if (ee === Qe) return null;
+            const je = Math.min(ee.length, Qe.length);
+            let le = 0;
+            for (; le < je && ee[le] === Qe[le];) le++;
+            let Me = 0;
+            for (; Me < je - le && ee[ee.length - 1 - Me] === Qe[Qe.length - 1 - Me];) Me++;
             return {
-              from: AP,
-              to: PP.length - fP,
-              insert: JP.slice(AP, JP.length - fP)
+              from: le,
+              to: ee.length - Me,
+              insert: Qe.slice(le, Qe.length - Me)
             }
-          }(PP.state.doc.toString(), SP.text);
-          null !== JP && PP.dispatch({
-            changes: JP,
-            userEvent: SP.placed ? "input" : void 0
+          }(ee.state.doc.toString(), Re.text);
+          null !== Qe && ee.dispatch({
+            changes: Qe,
+            userEvent: Re.placed ? "input" : void 0
           })
         }
         const {
-          doc: GP
-        } = PP.state, lP = GP.line(Math.min(Math.max(fP.line, 1), GP.lines)), wP = lP.from + Math.min(null !== (AP = fP.column) && void 0 !== AP ? AP : 0, lP.length);
-        PP.dispatch({
+          doc: ne
+        } = ee.state, Ye = ne.line(Math.min(Math.max(Me.line, 1), ne.lines)), re = Ye.from + Math.min(null !== (le = Me.column) && void 0 !== le ? le : 0, Ye.length);
+        ee.dispatch({
           selection: {
-            anchor: wP
+            anchor: re
           },
-          effects: sP.e.scrollIntoView(wP, {
+          effects: ae.c.scrollIntoView(re, {
             y: "center"
           }),
-          userEvent: null !== SP && void 0 !== SP && SP.placed ? "select" : void 0
-        }), !1 !== (null === SP || void 0 === SP ? void 0 : SP.focused) && PP.focus()
+          userEvent: null !== Re && void 0 !== Re && Re.placed ? "select" : void 0
+        }), !1 !== (null === Re || void 0 === Re ? void 0 : Re.focused) && ee.focus()
       };
-      return (0, TP.h)("CodeEditorGoToLine", (JP => {
-        RP.current = JP, AP(PP.current)
-      })), (0, TP.h)("CodeEditorKeepEdits", (() => {
-        const AP = PP.current;
-        if (null === AP || !AP.dom.isConnected || null === JP) return;
+      return (0, he.e)("CodeEditorGoToLine", (Qe => {
+        je.current = Qe, le(ee.current)
+      })), (0, he.e)("CodeEditorKeepEdits", (() => {
+        const le = ee.current;
+        if (null === le || !le.dom.isConnected || null === Qe) return;
         const {
-          doc: fP,
-          selection: sP
-        } = AP.state, {
-          head: SP
-        } = sP.main, GP = fP.lineAt(SP), lP = {
-          text: (0, YP.l)(AP.state).length > 0 ? fP.toString() : null,
+          doc: Me,
+          selection: ae
+        } = le.state, {
+          head: Re
+        } = ae.main, ne = Me.lineAt(Re), Ye = {
+          text: (0, ge.i)(le.state).length > 0 ? Me.toString() : null,
           at: performance.now(),
-          focused: AP.hasFocus,
-          placed: uP(AP.state)
+          focused: le.hasFocus,
+          placed: De(le.state)
         };
-        RP.current = {
-          path: JP,
-          line: GP.number,
-          column: SP - GP.from,
-          jg: lP
+        je.current = {
+          path: Qe,
+          line: ne.number,
+          column: Re - ne.from,
+          fK: Ye
         }
-      })), PP => {
-        var fP;
-        const sP = RP.current;
-        !1 === (null === sP || void 0 === sP || null === (fP = sP.jg) || void 0 === fP ? void 0 : fP.focused) && sP.path === JP || PP.focus(), AP(PP)
+      })), ee => {
+        var Me;
+        const ae = je.current;
+        !1 === (null === ae || void 0 === ae || null === (Me = ae.fK) || void 0 === Me ? void 0 : Me.focused) && ae.path === Qe || ee.focus(), le(ee)
       }
     }
-    var RJ = RP(5934),
-      AJ = RP(1442);
+    var jQ = je(5899),
+      lQ = je(1412);
 
-    function fJ(PP, JP) {
+    function MQ(ee, Qe) {
       const {
-        t: RP
-      } = (0, AJ.A)();
-      (0, TP.h)("CodeEditorInsertText", (AP => {
+        t: je
+      } = (0, lQ.F)();
+      (0, he.e)("CodeEditorInsertText", (le => {
         let {
-          text: fP,
-          focus: sP
-        } = AP;
-        const SP = PP.current,
-          GP = null !== SP && void 0 !== SP && SP.dom.isConnected ? function(PP, JP) {
-            if (!uP(PP)) return null;
+          text: Me,
+          focus: ae
+        } = le;
+        const Re = ee.current,
+          ne = null !== Re && void 0 !== Re && Re.dom.isConnected ? function(ee, Qe) {
+            if (!De(ee)) return null;
             const {
-              from: RP,
-              to: AP
-            } = PP.selection.main, fP = RP + JP.length;
+              from: je,
+              to: le
+            } = ee.selection.main, Me = je + Qe.length;
             return {
               changes: {
-                from: RP,
-                to: AP,
-                insert: JP
+                from: je,
+                to: le,
+                insert: Qe
               },
               selection: {
-                anchor: fP
+                anchor: Me
               },
-              effects: [WP.f.scrollIntoView(fP, {
+              effects: [Be.m.scrollIntoView(Me, {
                 y: "center"
-              }), UP.of({
-                from: RP,
-                to: fP
+              }), xe.of({
+                from: je,
+                to: Me
               })],
               userEvent: "input"
             }
-          }(SP.state, fP) : null;
-        null !== SP && null !== GP ? (SP.dispatch(GP), sP && SP.focus(), setTimeout((() => {
-          SP.dom.isConnected && SP.dispatch({
-            effects: UP.of(null)
+          }(Re.state, Me) : null;
+        null !== Re && null !== ne ? (Re.dispatch(ne), ae && Re.focus(), setTimeout((() => {
+          Re.dom.isConnected && Re.dispatch({
+            effects: xe.of(null)
           })
-        }), 1500)) : (0, RJ.b)(fP).then((() => {
-          JP({
-            message: RP("codeEditorWorld:pickCopied", {
-              coords: fP
+        }), 1500)) : (0, jQ.d)(Me).then((() => {
+          Qe({
+            message: je("codeEditorWorld:pickCopied", {
+              coords: Me
             }),
             type: "success"
           })
-        }), (PP => {
-          console.error("Pick could not copy the coordinates", PP), JP({
-            message: RP("codeEditorWorld:pickPlaceCursor", {
-              coords: fP
+        }), (ee => {
+          console.error("Pick could not copy the coordinates", ee), Qe({
+            message: je("codeEditorWorld:pickPlaceCursor", {
+              coords: Me
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var sJ = RP(57256);
-    const SJ = "#e45649",
-      GJ = "#383a42",
-      lJ = "#696c77",
-      wJ = "#986801",
-      IJ = "#e5e5e6",
-      gJ = "#fafafa",
-      jJ = "#eaeaeb",
-      vJ = "#526fff",
-      yJ = WP.f.theme({
+    var aQ = je(56991);
+    const RQ = "#e45649",
+      nQ = "#383a42",
+      YQ = "#696c77",
+      rQ = "#986801",
+      oQ = "#e5e5e6",
+      KQ = "#fafafa",
+      iQ = "#eaeaeb",
+      AQ = "#526fff",
+      wQ = Be.m.theme({
         "&": {
-          color: GJ,
-          backgroundColor: gJ
+          color: nQ,
+          backgroundColor: KQ
         },
         ".cm-content": {
-          caretColor: vJ
+          caretColor: AQ
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: vJ
+          borderLeftColor: AQ
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: GJ
+          color: nQ
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -358,12 +358,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: gJ,
-          color: lJ,
+          backgroundColor: KQ,
+          color: YQ,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: IJ
+          backgroundColor: oQ
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -372,88 +372,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: jJ
+          backgroundColor: iQ
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: jJ,
-          borderBottomColor: jJ
+          borderTopColor: iQ,
+          borderBottomColor: iQ
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: IJ,
-            color: GJ
+            backgroundColor: oQ,
+            color: nQ
           }
         }
       }, {
         dark: !1
       }),
-      zJ = FP.b.define([{
-        tag: sJ.k.keyword,
+      fQ = Ce.c.define([{
+        tag: aQ.k.keyword,
         color: "#a626a4"
       }, {
-        tag: [sJ.k.name, sJ.k.deleted, sJ.k.character, sJ.k.propertyName, sJ.k.macroName],
-        color: SJ
+        tag: [aQ.k.name, aQ.k.deleted, aQ.k.character, aQ.k.propertyName, aQ.k.macroName],
+        color: RQ
       }, {
-        tag: [sJ.k.function(sJ.k.variableName), sJ.k.labelName],
+        tag: [aQ.k.function(aQ.k.variableName), aQ.k.labelName],
         color: "#4078f2"
       }, {
-        tag: [sJ.k.color, sJ.k.constant(sJ.k.name), sJ.k.standard(sJ.k.name)],
-        color: wJ
+        tag: [aQ.k.color, aQ.k.constant(aQ.k.name), aQ.k.standard(aQ.k.name)],
+        color: rQ
       }, {
-        tag: [sJ.k.definition(sJ.k.name), sJ.k.separator],
-        color: GJ
+        tag: [aQ.k.definition(aQ.k.name), aQ.k.separator],
+        color: nQ
       }, {
-        tag: [sJ.k.typeName, sJ.k.className, sJ.k.number, sJ.k.changed, sJ.k.annotation, sJ.k.modifier, sJ.k.self, sJ.k.namespace],
+        tag: [aQ.k.typeName, aQ.k.className, aQ.k.number, aQ.k.changed, aQ.k.annotation, aQ.k.modifier, aQ.k.self, aQ.k.namespace],
         color: "#c18401"
       }, {
-        tag: [sJ.k.operator, sJ.k.operatorKeyword, sJ.k.url, sJ.k.escape, sJ.k.regexp, sJ.k.link, sJ.k.special(sJ.k.string)],
+        tag: [aQ.k.operator, aQ.k.operatorKeyword, aQ.k.url, aQ.k.escape, aQ.k.regexp, aQ.k.link, aQ.k.special(aQ.k.string)],
         color: "#0184bc"
       }, {
-        tag: [sJ.k.meta, sJ.k.comment],
-        color: lJ
+        tag: [aQ.k.meta, aQ.k.comment],
+        color: YQ
       }, {
-        tag: sJ.k.strong,
+        tag: aQ.k.strong,
         fontWeight: "bold"
       }, {
-        tag: sJ.k.emphasis,
+        tag: aQ.k.emphasis,
         fontStyle: "italic"
       }, {
-        tag: sJ.k.strikethrough,
+        tag: aQ.k.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: sJ.k.link,
-        color: lJ,
+        tag: aQ.k.link,
+        color: YQ,
         textDecoration: "underline"
       }, {
-        tag: sJ.k.heading,
+        tag: aQ.k.heading,
         fontWeight: "bold",
-        color: SJ
+        color: RQ
       }, {
-        tag: [sJ.k.atom, sJ.k.bool, sJ.k.special(sJ.k.variableName)],
-        color: wJ
+        tag: [aQ.k.atom, aQ.k.bool, aQ.k.special(aQ.k.variableName)],
+        color: rQ
       }, {
-        tag: [sJ.k.processingInstruction, sJ.k.string, sJ.k.inserted],
+        tag: [aQ.k.processingInstruction, aQ.k.string, aQ.k.inserted],
         color: "#50a14f"
       }, {
-        tag: sJ.k.invalid,
+        tag: aQ.k.invalid,
         color: "#000000"
       }]),
-      pJ = [yJ, (0, FP.mb)(zJ)];
-    var xJ = RP(40795),
-      LJ = RP(57349);
-    const HJ = sP.m.define(),
-      ZJ = sP.o.define({
+      NQ = [wQ, (0, Ce.bb)(fQ)];
+    var PQ = je(40715),
+      mQ = je(57113);
+    const pQ = ae.j.define(),
+      cQ = ae.m.define({
         create: () => !1,
-        update(PP, JP) {
-          for (const RP of JP.effects) RP.is(HJ) && (PP = RP.value);
-          return PP
+        update(ee, Qe) {
+          for (const je of Qe.effects) je.is(pQ) && (ee = je.value);
+          return ee
         }
       }),
-      nJ = [{
+      vQ = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -464,165 +464,165 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function DJ(PP, JP) {
-      return [ZJ, sP.p.fromClass(class {
-        constructor(PP) {
-          this.view = PP, this.onDown = PP => {
-            const JP = PP.target instanceof Element && null !== PP.target.closest(".cm-tooltip");
-            0 !== PP.button || JP || this.view.state.field(ZJ) || this.view.dispatch({
-              effects: HJ.of(!0)
+    function SQ(ee, Qe) {
+      return [cQ, ae.p.fromClass(class {
+        constructor(ee) {
+          this.view = ee, this.onDown = ee => {
+            const Qe = ee.target instanceof Element && null !== ee.target.closest(".cm-tooltip");
+            0 !== ee.button || Qe || this.view.state.field(cQ) || this.view.dispatch({
+              effects: pQ.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(ZJ) && this.view.dispatch({
-              effects: HJ.of(!1)
+            this.view.state.field(cQ) && this.view.dispatch({
+              effects: pQ.of(!1)
             })
-          }, PP.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, ee.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), sP.A.compute(["selection", ZJ], (RP => function(PP, JP, RP) {
-        const AP = PP.selection.main;
-        return AP.empty || PP.field(ZJ) || PP.sliceDoc(AP.from, AP.to).trim().length < 2 ? null : {
-          pos: AP.from,
+      }), ae.v.compute(["selection", cQ], (je => function(ee, Qe, je) {
+        const le = ee.selection.main;
+        return le.empty || ee.field(cQ) || ee.sliceDoc(le.from, le.to).trim().length < 2 ? null : {
+          pos: le.from,
           above: !0,
-          create: PP => {
-            const AP = document.createElement("div");
-            AP.className = "CodeSelectionActions", AP.setAttribute("role", "toolbar"), AP.setAttribute("aria-label", "AI Helper: picked code");
+          create: ee => {
+            const le = document.createElement("div");
+            le.className = "CodeSelectionActions", le.setAttribute("role", "toolbar"), le.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: fP,
-                label: sP
+                action: Me,
+                label: ae
               }
-              of nJ) {
-              if (!RP && "explain" !== fP) continue;
-              const SP = document.createElement("button");
-              SP.type = "button", SP.textContent = sP, "change" !== fP && (SP.title = LJ.d, SP.dataset.asksAi = "true"), SP.addEventListener("mousedown", (PP => {
-                PP.preventDefault()
-              })), SP.addEventListener("click", (() => {
-                const RP = PP.state.selection.main;
-                if (RP.empty) return;
-                const AP = {
-                  action: fP,
-                  path: JP,
-                  fromLine: PP.state.doc.lineAt(RP.from).number,
-                  toLine: PP.state.doc.lineAt(RP.to > RP.from && PP.state.doc.lineAt(RP.to).from === RP.to ? RP.to - 1 : RP.to).number,
-                  text: PP.state.sliceDoc(RP.from, RP.to)
+              of vQ) {
+              if (!je && "explain" !== Me) continue;
+              const Re = document.createElement("button");
+              Re.type = "button", Re.textContent = ae, "change" !== Me && (Re.title = mQ.c, Re.dataset.asksAi = "true"), Re.addEventListener("mousedown", (ee => {
+                ee.preventDefault()
+              })), Re.addEventListener("click", (() => {
+                const je = ee.state.selection.main;
+                if (je.empty) return;
+                const le = {
+                  action: Me,
+                  path: Qe,
+                  fromLine: ee.state.doc.lineAt(je.from).number,
+                  toLine: ee.state.doc.lineAt(je.to > je.from && ee.state.doc.lineAt(je.to).from === je.to ? je.to - 1 : je.to).number,
+                  text: ee.state.sliceDoc(je.from, je.to)
                 };
-                rP.m.lg("WorldCodeAiSelection", AP), PP.dispatch({
+                Te.i.iK("WorldCodeAiSelection", le), ee.dispatch({
                   selection: {
-                    anchor: RP.to
+                    anchor: je.to
                   }
                 })
-              })), AP.appendChild(SP)
+              })), le.appendChild(Re)
             }
             return {
-              dom: AP
+              dom: le
             }
           }
         }
-      }(RP, PP, JP)))]
+      }(je, ee, Qe)))]
     }
 
-    function TJ(PP, JP, RP) {
-      const AP = RP || "\n",
-        fP = PP.getSourceFile(JP);
-      (null === fP || void 0 === fP ? void 0 : fP.text) !== AP && (fP && PP.deleteFile(JP), PP.createFile(JP, AP))
+    function hQ(ee, Qe, je) {
+      const le = je || "\n",
+        Me = ee.getSourceFile(Qe);
+      (null === Me || void 0 === Me ? void 0 : Me.text) !== le && (Me && ee.deleteFile(Qe), ee.createFile(Qe, le))
     }
-    const hJ = new WeakMap;
+    const GQ = new WeakMap;
 
-    function aJ(PP, JP) {
-      let RP;
-      const AP = new Map;
-      return fP => {
-        var sP, SP, GP;
-        null === (sP = RP) || void 0 === sP || sP.disconnect(), RP = new iJ;
-        const lP = RP.whenVisible,
-          wP = PP.languageService.getCompletionsAtPosition(JP, fP.pos, {}),
-          IP = PP.getSourceFile(JP);
-        if (!wP) return {
-          from: fP.pos,
+    function FQ(ee, Qe) {
+      let je;
+      const le = new Map;
+      return Me => {
+        var ae, Re, ne;
+        null === (ae = je) || void 0 === ae || ae.disconnect(), je = new tQ;
+        const Ye = je.whenVisible,
+          re = ee.languageService.getCompletionsAtPosition(Qe, Me.pos, {}),
+          oe = ee.getSourceFile(Qe);
+        if (!re) return {
+          from: Me.pos,
           options: []
         };
-        let gP = null !== (SP = null === (GP = wP.optionalReplacementSpan) || void 0 === GP ? void 0 : GP.start) && void 0 !== SP ? SP : fP.pos;
-        if (!wP.optionalReplacementSpan) {
-          const PP = fP.state.doc.sliceString(0, fP.pos);
-          for (; gP > 0 && /[\w$]/.test(PP[gP - 1]);) gP--
+        let Ke = null !== (Re = null === (ne = re.optionalReplacementSpan) || void 0 === ne ? void 0 : ne.start) && void 0 !== Re ? Re : Me.pos;
+        if (!re.optionalReplacementSpan) {
+          const ee = Me.state.doc.sliceString(0, Me.pos);
+          for (; Ke > 0 && /[\w$]/.test(ee[Ke - 1]);) Ke--
         }
-        const jP = wP.entries.filter((PP => PP.kind !== zP().ScriptElementKind.warning));
+        const ie = re.entries.filter((ee => ee.kind !== fe().ScriptElementKind.warning));
         return {
-          from: gP,
-          options: jP.map((RP => {
-            var sP, SP, GP, wP;
-            const jP = null !== (sP = null === (SP = RP.replacementSpan) || void 0 === SP ? void 0 : SP.start) && void 0 !== sP ? sP : gP,
-              vP = RP.replacementSpan ? RP.replacementSpan.start + RP.replacementSpan.length : fP.pos,
-              yP = null !== (GP = RP.insertText) && void 0 !== GP ? GP : RP.name;
-            let pP;
-            const xP = () => (pP || PP.getSourceFile(JP) !== IP || (pP = PP.languageService.getCompletionEntryDetails(JP, fP.pos, RP.name, {}, RP.source, {}, RP.data)), pP),
-              LP = {
-                label: RP.name,
+          from: Ke,
+          options: ie.map((je => {
+            var ae, Re, ne, re;
+            const ie = null !== (ae = null === (Re = je.replacementSpan) || void 0 === Re ? void 0 : Re.start) && void 0 !== ae ? ae : Ke,
+              Ae = je.replacementSpan ? je.replacementSpan.start + je.replacementSpan.length : Me.pos,
+              we = null !== (ne = je.insertText) && void 0 !== ne ? ne : je.name;
+            let Ne;
+            const Pe = () => (Ne || ee.getSourceFile(Qe) !== oe || (Ne = ee.languageService.getCompletionEntryDetails(Qe, Me.pos, je.name, {}, je.source, {}, je.data)), Ne),
+              me = {
+                label: je.name,
                 info: () => {
-                  var PP;
-                  const JP = zP().displayPartsToString(null === (PP = xP()) || void 0 === PP ? void 0 : PP.documentation);
-                  return JP ? document.createTextNode(JP) : null
+                  var ee;
+                  const Qe = fe().displayPartsToString(null === (ee = Pe()) || void 0 === ee ? void 0 : ee.documentation);
+                  return Qe ? document.createTextNode(Qe) : null
                 },
-                apply: PP => {
-                  PP.dispatch({
+                apply: ee => {
+                  ee.dispatch({
                     changes: {
-                      from: jP,
-                      to: vP,
-                      insert: yP
+                      from: ie,
+                      to: Ae,
+                      insert: we
                     },
                     selection: {
-                      anchor: jP + yP.length
+                      anchor: ie + we.length
                     }
                   })
                 }
               };
-            return hJ.set(LP, {
-              details: xP,
-              whenVisible: lP,
-              knownType: AP,
-              typeKey: `${RP.name}\0${null!==(wP=RP.source)&&void 0!==wP?wP:""}`
-            }), LP
+            return GQ.set(me, {
+              details: Pe,
+              whenVisible: Ye,
+              knownType: le,
+              typeKey: `${je.name}\0${null!==(re=je.source)&&void 0!==re?re:""}`
+            }), me
           }))
         }
       }
     }
-    const YJ = {
+    const gQ = {
       position: 80,
-      render(PP) {
-        const JP = hJ.get(PP);
-        if (!JP) return null;
-        const RP = document.createElement("span");
-        return RP.className = "cm-completionDetail", RP.textContent = JP.knownType.get(JP.typeKey) || "\xa0", JP.whenVisible(RP, (() => {
-          const PP = JP.details();
-          if (PP) {
-            const AP = zP().displayPartsToString(PP.displayParts);
-            JP.knownType.set(JP.typeKey, AP), RP.textContent = AP || "\xa0"
+      render(ee) {
+        const Qe = GQ.get(ee);
+        if (!Qe) return null;
+        const je = document.createElement("span");
+        return je.className = "cm-completionDetail", je.textContent = Qe.knownType.get(Qe.typeKey) || "\xa0", Qe.whenVisible(je, (() => {
+          const ee = Qe.details();
+          if (ee) {
+            const le = fe().displayPartsToString(ee.displayParts);
+            Qe.knownType.set(Qe.typeKey, le), je.textContent = le || "\xa0"
           }
-        })), RP
+        })), je
       }
     };
-    class iJ {
+    class tQ {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((PP => {
-          for (const AP of PP) {
-            var JP, RP;
-            if (AP.isIntersecting) null === (JP = this.observer) || void 0 === JP || JP.unobserve(AP.target), null === (RP = this.callbacks.get(AP.target)) || void 0 === RP || RP()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((ee => {
+          for (const le of ee) {
+            var Qe, je;
+            if (le.isIntersecting) null === (Qe = this.observer) || void 0 === Qe || Qe.unobserve(le.target), null === (je = this.callbacks.get(le.target)) || void 0 === je || je()
           }
-        })), this.whenVisible = (PP, JP) => {
-          this.observer ? (this.callbacks.set(PP, JP), this.observer.observe(PP)) : JP()
+        })), this.whenVisible = (ee, Qe) => {
+          this.observer ? (this.callbacks.set(ee, Qe), this.observer.observe(ee)) : Qe()
         }
       }
       disconnect() {
-        var PP;
-        null === (PP = this.observer) || void 0 === PP || PP.disconnect()
+        var ee;
+        null === (ee = this.observer) || void 0 === ee || ee.disconnect()
       }
     }
-    var WJ = RP(1536);
-    const mJ = new Set(["(", "{", "[", "<"]),
-      OJ = new Set([")", "}", "]", ">"]),
-      rJ = {
+    var BQ = je(1515);
+    const zQ = new Set(["(", "{", "[", "<"]),
+      LQ = new Set([")", "}", "]", ">"]),
+      TQ = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -630,170 +630,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function XJ(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function UQ(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function RP(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const AP = [];
-        for (const fP of PP) {
-          let PP;
-          PP = "punctuation" === fP.kind ? rJ.text : "parameterName" === fP.kind ? rJ.parameterName : JP, AP.push({
-            str: fP.text,
+      function je(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const le = [];
+        for (const Me of ee) {
+          let ee;
+          ee = "punctuation" === Me.kind ? TQ.text : "parameterName" === Me.kind ? TQ.parameterName : Qe, le.push({
+            str: Me.text,
             style: {
-              color: PP,
-              opacity: RP ? .5 : void 0
+              color: ee,
+              opacity: je ? .5 : void 0
             }
           })
         }
-        return AP
+        return le
       }
-      const AP = [];
-      if (AP.push(...RP(PP.prefixDisplayParts, rJ.text)), PP.parameters.length > 0) {
-        AP.push("\n");
-        for (let fP = 0; fP < PP.parameters.length; fP++) {
-          const sP = PP.parameters[fP];
-          AP.push("\t"), AP.push(...RP(sP.displayParts, rJ.parameter, null !== JP && fP !== JP)), AP.push("\n")
+      const le = [];
+      if (le.push(...je(ee.prefixDisplayParts, TQ.text)), ee.parameters.length > 0) {
+        le.push("\n");
+        for (let Me = 0; Me < ee.parameters.length; Me++) {
+          const ae = ee.parameters[Me];
+          le.push("\t"), le.push(...je(ae.displayParts, TQ.parameter, null !== Qe && Me !== Qe)), le.push("\n")
         }
       }
-      return AP.push(...RP(PP.suffixDisplayParts, rJ.suffix)), PP.documentation && (AP.push("\n\n"), AP.push(...RP(PP.documentation, rJ.docs))), AP
+      return le.push(...je(ee.suffixDisplayParts, TQ.suffix)), ee.documentation && (le.push("\n\n"), le.push(...je(ee.documentation, TQ.docs))), le
     }
-    var oJ = function(PP) {
-      return PP[PP.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", PP[PP.DuplicateIdentifier = 2300] = "DuplicateIdentifier", PP
-    }(oJ || {});
-    const NJ = new Set([oJ.DuplicateIdentifier]),
-      cJ = new Set([oJ.VariableDefinedElsewhere]),
-      FJ = new Set([]),
-      kJ = "/index.js";
+    var qQ = function(ee) {
+      return ee[ee.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", ee[ee.DuplicateIdentifier = 2300] = "DuplicateIdentifier", ee
+    }(qQ || {});
+    const JQ = new Set([qQ.DuplicateIdentifier]),
+      WQ = new Set([qQ.VariableDefinedElsewhere]),
+      CQ = new Set([]),
+      yQ = "/index.js";
 
-    function qJ(PP) {
-      return "/" + PP
-    }
-
-    function eJ(PP) {
-      return !!PP && ((0, nP.q)(PP) || (0, nP.m)(PP))
+    function IQ(ee) {
+      return "/" + ee
     }
 
-    function dJ(PP, JP, RP) {
+    function HQ(ee) {
+      return !!ee && ((0, ve.q)(ee) || (0, ve.n)(ee))
+    }
+
+    function sQ(ee, Qe, je) {
       return () => {
-        let AP = [...JP.languageService.getSemanticDiagnostics(RP), ...JP.languageService.getSyntacticDiagnostics(RP)];
-        return AP = AP.filter((PP => !(0, hP.J)(PP.start) && !(0, hP.J)(PP.length) && !NJ.has(PP.code))), PP || (AP = AP.filter((PP => !cJ.has(PP.code)))), AP.map((PP => ({
-          from: PP.start,
-          to: PP.start + PP.length,
-          message: "string" === typeof PP.messageText ? PP.messageText : PP.messageText.messageText,
-          severity: FJ.has(PP.code) ? "warning" : "error"
+        let le = [...Qe.languageService.getSemanticDiagnostics(je), ...Qe.languageService.getSyntacticDiagnostics(je)];
+        return le = le.filter((ee => !(0, Ge.F)(ee.start) && !(0, Ge.F)(ee.length) && !JQ.has(ee.code))), ee || (le = le.filter((ee => !WQ.has(ee.code)))), le.map((ee => ({
+          from: ee.start,
+          to: ee.start + ee.length,
+          message: "string" === typeof ee.messageText ? ee.messageText : ee.messageText.messageText,
+          severity: CQ.has(ee.code) ? "warning" : "error"
         })))
       }
     }
 
-    function KJ(PP) {
-      return JP => {
-        const RP = document.createElement("div");
-        RP.className = "CodeEditorTooltip";
-        let AP = !1;
+    function bQ(ee) {
+      return Qe => {
+        const je = document.createElement("div");
+        je.className = "CodeEditorTooltip";
+        let le = !1;
         return queueMicrotask((() => {
-          AP || (GP.render((0, WJ.jsx)(jP.d, {
-            text: PP
-          }), RP), JP.requestMeasure())
+          le || (ne.render((0, BQ.jsx)(ie.e, {
+            text: ee
+          }), je), Qe.requestMeasure())
         })), {
-          dom: RP,
+          dom: je,
           destroy() {
-            AP = !0, queueMicrotask((() => {
-              GP.unmountComponentAtNode(RP)
+            le = !0, queueMicrotask((() => {
+              ne.unmountComponentAtNode(je)
             }))
           }
         }
       }
     }
 
-    function BJ(PP, JP, RP) {
-      return AP => {
-        var fP;
-        if (!JP) return [];
-        const sP = null === (fP = AP.selection.Dp[0]) || void 0 === fP ? void 0 : fP.head;
-        if (void 0 === sP) return [];
-        const SP = PP.languageService.getSignatureHelpItems(RP, sP, {});
-        if (!SP || !SP.items.length) return [];
-        const GP = SP.applicableSpan.start - SP.items[0].prefixDisplayParts.map((PP => PP.text)).join("").length,
-          lP = SP.applicableSpan.start,
-          wP = AP.doc.lineAt(sP),
-          IP = wP.from,
-          gP = Math.min(wP.to, sP);
-        let jP, vP;
-        return GP < IP ? (jP = IP, vP = gP) : (jP = GP, vP = lP), [{
-          pos: jP,
-          end: vP,
+    function dQ(ee, Qe, je) {
+      return le => {
+        var Me;
+        if (!Qe) return [];
+        const ae = null === (Me = le.selection.tN[0]) || void 0 === Me ? void 0 : Me.head;
+        if (void 0 === ae) return [];
+        const Re = ee.languageService.getSignatureHelpItems(je, ae, {});
+        if (!Re || !Re.items.length) return [];
+        const ne = Re.applicableSpan.start - Re.items[0].prefixDisplayParts.map((ee => ee.text)).join("").length,
+          Ye = Re.applicableSpan.start,
+          re = le.doc.lineAt(ae),
+          oe = re.from,
+          Ke = Math.min(re.to, ae);
+        let ie, Ae;
+        return ne < oe ? (ie = oe, Ae = Ke) : (ie = ne, Ae = Ye), [{
+          pos: ie,
+          end: Ae,
           above: !1,
-          create: KJ(XJ(SP.items[0], SP.argumentIndex))
+          create: bQ(UQ(Re.items[0], Re.argumentIndex))
         }]
       }
     }
 
-    function QJ(PP, JP) {
-      return (RP, AP, fP) => {
-        const sP = PP.languageService.getQuickInfoAtPosition(JP, AP);
-        if (!sP) return [];
-        const SP = sP.textSpan.start,
-          GP = sP.textSpan.start + sP.textSpan.length;
-        if (AP < SP || AP >= GP) return [];
-        if (sP.kind === zP().ScriptElementKind.memberFunctionElement || sP.kind === zP().ScriptElementKind.variableElement && "declare" === sP.kindModifiers) {
-          const PP = sP.displayParts.findIndex((PP => "space" === PP.kind)); - 1 !== PP && (sP.displayParts = sP.displayParts.slice(PP));
-          const JP = {
+    function kQ(ee, Qe) {
+      return (je, le, Me) => {
+        const ae = ee.languageService.getQuickInfoAtPosition(Qe, le);
+        if (!ae) return [];
+        const Re = ae.textSpan.start,
+          ne = ae.textSpan.start + ae.textSpan.length;
+        if (le < Re || le >= ne) return [];
+        if (ae.kind === fe().ScriptElementKind.memberFunctionElement || ae.kind === fe().ScriptElementKind.variableElement && "declare" === ae.kindModifiers) {
+          const ee = ae.displayParts.findIndex((ee => "space" === ee.kind)); - 1 !== ee && (ae.displayParts = ae.displayParts.slice(ee));
+          const Qe = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            RP = sP.displayParts.findIndex((PP => "punctuation" === PP.kind && "(" === PP.text)); - 1 !== RP && (JP.prefixDisplayParts = sP.displayParts.slice(0, RP + 1), sP.displayParts = sP.displayParts.slice(RP + 1));
-          const AP = sP.displayParts.findLastIndex((PP => "punctuation" === PP.kind && ")" === PP.text)); - 1 !== AP && (JP.suffixDisplayParts = sP.displayParts.slice(AP), sP.displayParts = sP.displayParts.slice(0, AP));
-          let fP = 0,
-            lP = [];
-          for (const SP of sP.displayParts)
-            if (mJ.has(SP.text) ? fP++ : OJ.has(SP.text) && fP--, "lineBreak" !== SP.kind) {
-              if ("space" === SP.kind) {
-                if (0 === lP.length) continue;
-                lP.push({
+            je = ae.displayParts.findIndex((ee => "punctuation" === ee.kind && "(" === ee.text)); - 1 !== je && (Qe.prefixDisplayParts = ae.displayParts.slice(0, je + 1), ae.displayParts = ae.displayParts.slice(je + 1));
+          const le = ae.displayParts.findLastIndex((ee => "punctuation" === ee.kind && ")" === ee.text)); - 1 !== le && (Qe.suffixDisplayParts = ae.displayParts.slice(le), ae.displayParts = ae.displayParts.slice(0, le));
+          let Me = 0,
+            Ye = [];
+          for (const Re of ae.displayParts)
+            if (zQ.has(Re.text) ? Me++ : LQ.has(Re.text) && Me--, "lineBreak" !== Re.kind) {
+              if ("space" === Re.kind) {
+                if (0 === Ye.length) continue;
+                Ye.push({
                   kind: "space",
                   text: " "
                 })
-              } else lP.push(SP);
-              0 === fP && "," === SP.text && (JP.parameters.push({
-                displayParts: lP
-              }), lP = [])
-            } return lP.length > 0 && JP.parameters.push({
-            displayParts: lP
-          }), JP.documentation = sP.documentation, [{
-            pos: SP,
-            end: GP,
+              } else Ye.push(Re);
+              0 === Me && "," === Re.text && (Qe.parameters.push({
+                displayParts: Ye
+              }), Ye = [])
+            } return Ye.length > 0 && Qe.parameters.push({
+            displayParts: Ye
+          }), Qe.documentation = ae.documentation, [{
+            pos: Re,
+            end: ne,
             above: !0,
-            create: KJ(XJ(JP))
+            create: bQ(UQ(Qe))
           }]
         }
-        const lP = [];
-        for (const PP of sP.displayParts) lP.push({
-          str: PP.text,
+        const Ye = [];
+        for (const ee of ae.displayParts) Ye.push({
+          str: ee.text,
           style: {
-            color: rJ.text
+            color: TQ.text
           }
         });
-        if (sP.documentation) {
-          lP.push("\n\n");
-          for (const PP of sP.documentation) lP.push({
-            str: PP.text,
+        if (ae.documentation) {
+          Ye.push("\n\n");
+          for (const ee of ae.documentation) Ye.push({
+            str: ee.text,
             style: {
-              color: rJ.docs
+              color: TQ.docs
             }
           })
         }
         return [{
-          pos: SP,
-          end: GP,
+          pos: Re,
+          end: ne,
           above: !0,
-          create: KJ(lP)
+          create: bQ(Ye)
         }]
       }
     }
-    const CJ = {
+    const OQ = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -812,210 +812,210 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: zP().SemicolonPreference.Insert
+      semicolons: fe().SemicolonPreference.Insert
     };
-    const MJ = sP.m.define(),
-      UJ = {
+    const XQ = ae.j.define(),
+      xQ = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function tJ(PP) {
+    function EQ(ee) {
       let {
-        isLobbyCode: JP,
-        code: RP,
-        onChange: GP,
-        canEditCode: jP,
-        setTemporaryMessage: yP,
-        close: hP,
-        showTooltips: QP,
-        lightMode: CP,
-        collabState: UP,
-        onRemoteDocChange: tP,
-        files: bP,
-        activePath: VP,
-        pluginName: uP,
-        pluginFile: PJ,
-        pluginSource: RJ,
-        setActiveDocReplacer: AJ,
-        showAiHints: sJ,
-        canAiChangeCode: SJ = jP
-      } = PP;
-      const [GJ, lJ] = (0, SP.useState)(null), wJ = null === UP || void 0 === UP ? void 0 : UP.version, IJ = null === UP || void 0 === UP ? void 0 : UP.clientID, gJ = (0, SP.useRef)({
-        isLobbyCode: JP,
-        files: bP,
-        code: RP,
-        activePath: VP
-      }), jJ = (0, SP.useRef)(tP);
-      jJ.current = tP;
-      const vJ = (0, SP.useRef)(null),
-        yJ = (0, SP.useRef)(UP);
-      yJ.current = UP;
-      const zJ = (0, SP.useRef)(null),
-        LJ = (0, SP.useRef)(null),
-        HJ = (0, SP.useRef)(null),
-        ZJ = (0, SP.useRef)(hP);
-      ZJ.current = hP;
-      const nJ = (0, SP.useRef)(RP);
-      nJ.current = RP;
-      const hJ = (0, SP.useRef)(RJ);
-      hJ.current = RJ;
-      const iJ = function(PP, JP, RP, AP) {
-        return RP ? `/plugin-preview/${RP}/${null!==AP&&void 0!==AP?AP:"index.ts"}` : PP ? qJ(null !== JP && void 0 !== JP ? JP : ZP.f) : kJ
-      }(JP, VP, uP, PJ);
-      (0, SP.useEffect)((() => {
+        isLobbyCode: Qe,
+        code: je,
+        onChange: ne,
+        canEditCode: ie,
+        setTemporaryMessage: we,
+        close: Ge,
+        showTooltips: ke,
+        lightMode: Oe,
+        collabState: xe,
+        onRemoteDocChange: Ee,
+        files: Ve,
+        activePath: ue,
+        pluginName: De,
+        pluginFile: eQ,
+        pluginSource: jQ,
+        setActiveDocReplacer: lQ,
+        showAiHints: aQ,
+        canAiChangeCode: RQ = ie
+      } = ee;
+      const [nQ, YQ] = (0, Re.useState)(null), rQ = null === xe || void 0 === xe ? void 0 : xe.version, oQ = null === xe || void 0 === xe ? void 0 : xe.clientID, KQ = (0, Re.useRef)({
+        isLobbyCode: Qe,
+        files: Ve,
+        code: je,
+        activePath: ue
+      }), iQ = (0, Re.useRef)(Ee);
+      iQ.current = Ee;
+      const AQ = (0, Re.useRef)(null),
+        wQ = (0, Re.useRef)(xe);
+      wQ.current = xe;
+      const fQ = (0, Re.useRef)(null),
+        mQ = (0, Re.useRef)(null),
+        pQ = (0, Re.useRef)(null),
+        cQ = (0, Re.useRef)(Ge);
+      cQ.current = Ge;
+      const vQ = (0, Re.useRef)(je);
+      vQ.current = je;
+      const GQ = (0, Re.useRef)(jQ);
+      GQ.current = jQ;
+      const tQ = function(ee, Qe, je, le) {
+        return je ? `/plugin-preview/${je}/${null!==le&&void 0!==le?le:"index.ts"}` : ee ? IQ(null !== Qe && void 0 !== Qe ? Qe : ce.i) : yQ
+      }(Qe, ue, De, eQ);
+      (0, Re.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: PP,
-            files: JP,
-            code: RP,
-            activePath: AP
-          } = gJ.current, fP = {
+            isLobbyCode: ee,
+            files: Qe,
+            code: je,
+            activePath: le
+          } = KQ.current, Me = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: zP().ModuleKind.ESNext,
-            moduleResolution: zP().ModuleResolutionKind.Bundler,
-            target: zP().ScriptTarget.ES2015,
+            module: fe().ModuleKind.ESNext,
+            moduleResolution: fe().ModuleResolutionKind.Bundler,
+            target: fe().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(HP.e).map((PP => [PP.specifier, [PP.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(pe.d).map((ee => [ee.specifier, [ee.typesVfsPath]])))
             }
-          }, sP = new Map, SP = [];
-          if (PP) {
-            const PP = null !== JP && void 0 !== JP ? JP : {
-              [ZP.f]: RP || "\n"
+          }, ae = new Map, Re = [];
+          if (ee) {
+            const ee = null !== Qe && void 0 !== Qe ? Qe : {
+              [ce.i]: je || "\n"
             };
-            for (const [JP, RP] of Object.entries(PP)) {
-              const PP = qJ(JP);
-              sP.set(PP, RP || "\n"), SP.push(PP)
+            for (const [Qe, je] of Object.entries(ee)) {
+              const ee = IQ(Qe);
+              ae.set(ee, je || "\n"), Re.push(ee)
             }
-            const fP = qJ(null !== AP && void 0 !== AP ? AP : ZP.f);
-            sP.has(fP) ? sP.set(fP, RP || "\n") : (sP.set(fP, RP || "\n"), SP.push(fP)), sP.set("/node_modules/@bloxd/index.d.ts", IP.default), SP.push("/node_modules/@bloxd/index.d.ts");
-            for (const JP of Object.values(HP.e)) {
-              sP.set(JP.typesVfsPath, JP.types), SP.push(JP.typesVfsPath);
-              for (const [PP, RP] of Object.entries(JP.files)) {
-                const AP = `/plugin-preview/${JP.name}/${PP}`;
-                sP.set(AP, RP || "\n"), SP.push(AP)
+            const Me = IQ(null !== le && void 0 !== le ? le : ce.i);
+            ae.has(Me) ? ae.set(Me, je || "\n") : (ae.set(Me, je || "\n"), Re.push(Me)), ae.set("/node_modules/@bloxd/index.d.ts", oe.default), Re.push("/node_modules/@bloxd/index.d.ts");
+            for (const Qe of Object.values(pe.d)) {
+              ae.set(Qe.typesVfsPath, Qe.types), Re.push(Qe.typesVfsPath);
+              for (const [ee, je] of Object.entries(Qe.files)) {
+                const le = `/plugin-preview/${Qe.name}/${ee}`;
+                ae.set(le, je || "\n"), Re.push(le)
               }
             }
-          } else sP.set(kJ, RP || "\n"), SP.push(kJ);
-          sP.set("/globals.d.ts", PP ? wP.b : lP.c), sP.set("/lib.d.ts", gP.b), SP.push("/globals.d.ts", "/lib.d.ts");
-          const GP = vP.b(sP),
-            jP = vP.e(GP, SP, zP(), fP);
-          lJ({
-            Wg: jP,
-            fsMap: sP
+          } else ae.set(yQ, je || "\n"), Re.push(yQ);
+          ae.set("/globals.d.ts", ee ? re.e : Ye.d), ae.set("/lib.d.ts", Ke.c), Re.push("/globals.d.ts", "/lib.d.ts");
+          const ne = Ae.e(ae),
+            ie = Ae.f(ne, Re, fe(), Me);
+          YQ({
+            TK: ie,
+            fsMap: ae
           })
         }()
-      }), []), (0, SP.useEffect)((() => {
-        var PP, AP;
-        if (!GJ || !JP) return;
+      }), []), (0, Re.useEffect)((() => {
+        var ee, le;
+        if (!nQ || !Qe) return;
         const {
-          Wg: fP,
-          fsMap: sP
-        } = GJ;
-        if (function(PP, JP, RP) {
-            const AP = new Set;
-            for (const [fP, sP] of Object.entries(RP)) {
-              const RP = qJ(fP);
-              AP.add(RP);
-              const SP = sP || "\n";
-              JP.get(RP) !== SP && (JP.set(RP, SP), TJ(PP, RP, SP))
+          TK: Me,
+          fsMap: ae
+        } = nQ;
+        if (function(ee, Qe, je) {
+            const le = new Set;
+            for (const [Me, ae] of Object.entries(je)) {
+              const je = IQ(Me);
+              le.add(je);
+              const Re = ae || "\n";
+              Qe.get(je) !== Re && (Qe.set(je, Re), hQ(ee, je, Re))
             }
-            for (const fP of [...JP.keys()]) "/globals.d.ts" === fP || "/lib.d.ts" === fP || fP.startsWith("/node_modules/") || fP.startsWith("/plugin-preview/") || AP.has(fP) || (JP.delete(fP), PP.getSourceFile(fP) && PP.deleteFile(fP))
-          }(fP, sP, null !== bP && void 0 !== bP ? bP : {
-            [ZP.f]: RP || "\n"
-          }), uP) return void TJ(fP, iJ, RJ || "\n");
-        const SP = null !== (PP = null === (AP = vJ.current) || void 0 === AP ? void 0 : AP.state.doc.toString()) && void 0 !== PP ? PP : RP;
-        TJ(fP, iJ, SP || "\n")
-      }), [bP, VP, GJ, uP, RJ, iJ, RP, JP]), (0, SP.useEffect)((() => {
-        if (!GJ) return;
+            for (const Me of [...Qe.keys()]) "/globals.d.ts" === Me || "/lib.d.ts" === Me || Me.startsWith("/node_modules/") || Me.startsWith("/plugin-preview/") || le.has(Me) || (Qe.delete(Me), ee.getSourceFile(Me) && ee.deleteFile(Me))
+          }(Me, ae, null !== Ve && void 0 !== Ve ? Ve : {
+            [ce.i]: je || "\n"
+          }), De) return void hQ(Me, tQ, jQ || "\n");
+        const Re = null !== (ee = null === (le = AQ.current) || void 0 === le ? void 0 : le.state.doc.toString()) && void 0 !== ee ? ee : je;
+        hQ(Me, tQ, Re || "\n")
+      }), [Ve, ue, nQ, De, jQ, tQ, je, Qe]), (0, Re.useEffect)((() => {
+        if (!nQ) return;
         const {
-          Wg: PP
-        } = GJ;
-        TJ(PP, iJ, (uP ? RJ : RP) || "\n")
-      }), [RP, uP, RJ, iJ, GJ]), (0, SP.useEffect)((() => () => {
-        LJ.current && (LJ.current(), LJ.current = null)
-      }), []), (0, SP.useEffect)((() => (AJ(((PP, JP) => {
-        if (uP) return !1;
-        const RP = vJ.current,
-          AP = yJ.current,
-          fP = AP ? (0, nP.w)(AP.docKey) : null;
-        if (!RP || !AP || zJ.current !== AP.clientID || PP !== fP) return !1;
-        const sP = RP.state.doc.toString();
-        return sP !== JP && RP.dispatch({
+          TK: ee
+        } = nQ;
+        hQ(ee, tQ, (De ? jQ : je) || "\n")
+      }), [je, De, jQ, tQ, nQ]), (0, Re.useEffect)((() => () => {
+        mQ.current && (mQ.current(), mQ.current = null)
+      }), []), (0, Re.useEffect)((() => (lQ(((ee, Qe) => {
+        if (De) return !1;
+        const je = AQ.current,
+          le = wQ.current,
+          Me = le ? (0, ve.x)(le.docKey) : null;
+        if (!je || !le || fQ.current !== le.clientID || ee !== Me) return !1;
+        const ae = je.state.doc.toString();
+        return ae !== Qe && je.dispatch({
           changes: {
             from: 0,
-            to: sP.length,
-            insert: JP
+            to: ae.length,
+            insert: Qe
           }
         }), !0
       })), () => {
-        vJ.current = null, zJ.current = null, AJ(null)
-      })), [AJ, uP]);
-      const mJ = JP ? uP ? null : null !== VP && void 0 !== VP ? VP : ZP.f : xJ.c,
-        OJ = JJ(vJ, mJ);
-      fJ(vJ, yP), (0, TP.h)("FormatCode", (() => {
-        if (!GJ || !vJ.current || uP) return;
+        AQ.current = null, fQ.current = null, lQ(null)
+      })), [lQ, De]);
+      const zQ = Qe ? De ? null : null !== ue && void 0 !== ue ? ue : ce.i : PQ.d,
+        LQ = QQ(AQ, zQ);
+      MQ(AQ, we), (0, he.e)("FormatCode", (() => {
+        if (!nQ || !AQ.current || De) return;
         const {
-          Wg: PP,
-          fsMap: RP
-        } = GJ, AP = PP.getSourceFile(iJ).getFullText();
-        let fP = 0;
-        if (JP && bP)
-          for (const [JP, GP] of Object.entries(bP)) JP !== (null !== VP && void 0 !== VP ? VP : ZP.f) && (fP += GP.length);
-        const sP = function(PP, JP, RP, AP, fP) {
-          const sP = PP.languageService.getFormattingEditsForDocument(AP, CJ);
-          if (!sP.length) return aP.e.error("Code is already formatted.");
-          sP.sort(((PP, JP) => JP.span.start - PP.span.start));
-          let SP = PP.getSourceFile(AP).getFullText();
-          for (const GP of sP) SP = SP.slice(0, GP.span.start) + GP.Ew + SP.slice(GP.span.start + GP.span.length);
-          return SP !== (RP ? (0, DP.l)(SP, fP) : (0, DP.k)(SP)) ? aP.e.error("Formatting the code will go beyond the character limit.") : aP.e.value(SP)
-        }(PP, 0, JP, iJ, fP);
-        if (sP.isError()) return void yP({
-          message: sP.asError().message,
+          TK: ee,
+          fsMap: je
+        } = nQ, le = ee.getSourceFile(tQ).getFullText();
+        let Me = 0;
+        if (Qe && Ve)
+          for (const [Qe, ne] of Object.entries(Ve)) Qe !== (null !== ue && void 0 !== ue ? ue : ce.i) && (Me += ne.length);
+        const ae = function(ee, Qe, je, le, Me) {
+          const ae = ee.languageService.getFormattingEditsForDocument(le, OQ);
+          if (!ae.length) return Fe.c.error("Code is already formatted.");
+          ae.sort(((ee, Qe) => Qe.span.start - ee.span.start));
+          let Re = ee.getSourceFile(le).getFullText();
+          for (const ne of ae) Re = Re.slice(0, ne.span.start) + ne.br + Re.slice(ne.span.start + ne.span.length);
+          return Re !== (je ? (0, Se.p)(Re, Me) : (0, Se.l)(Re)) ? Fe.c.error("Formatting the code will go beyond the character limit.") : Fe.c.value(Re)
+        }(ee, 0, Qe, tQ, Me);
+        if (ae.isError()) return void we({
+          message: ae.asError().message,
           type: "warning"
         });
-        const SP = sP.getValue();
-        SP && (vJ.current.dispatch({
+        const Re = ae.getValue();
+        Re && (AQ.current.dispatch({
           changes: {
             from: 0,
-            to: AP.length,
-            insert: SP
+            to: le.length,
+            insert: Re
           },
           selection: {
-            anchor: SP.length
+            anchor: Re.length
           }
-        }), TJ(PP, iJ, SP), GP(SP))
+        }), hQ(ee, tQ, Re), ne(Re))
       }));
-      const rJ = (0, SP.useMemo)((() => {
-        if (!GJ) return [];
+      const TQ = (0, Re.useMemo)((() => {
+        if (!nQ) return [];
         const {
-          Wg: PP,
-          fsMap: RP
-        } = GJ;
-        ! function(PP, JP, RP, AP) {
-          if (PP.getSourceFile(RP)) return;
-          const fP = AP || "\n";
-          JP.set(RP, fP), PP.createFile(RP, fP)
-        }(PP, RP, iJ, (uP ? hJ.current : nJ.current) || "\n");
-        const SP = JP && eJ(uP ? null !== PJ && void 0 !== PJ ? PJ : "index.ts" : VP),
-          GP = [(0, fP.b)({
+          TK: ee,
+          fsMap: je
+        } = nQ;
+        ! function(ee, Qe, je, le) {
+          if (ee.getSourceFile(je)) return;
+          const Me = le || "\n";
+          Qe.set(je, Me), ee.createFile(je, Me)
+        }(ee, je, tQ, (De ? GQ.current : vQ.current) || "\n");
+        const Re = Qe && HQ(De ? null !== eQ && void 0 !== eQ ? eQ : "index.ts" : ue),
+          ne = [(0, Me.c)({
             jsx: !1,
-            typescript: SP
-          }), sP.i.highest(sP.e.domEventHandlers({
-            keydown: PP => "Escape" === PP.key ? (ZJ.current(), PP.stopPropagation(), !0) : (PP.stopPropagation(), !1)
-          })), (0, AP.e)({
-            override: [aJ(PP, iJ)],
-            addToOptions: [YJ]
-          }), WP.j.fromClass(class {
-            constructor(PP) {
-              this.view = PP, this.timeout = null, this.scheduleParse()
+            typescript: Re
+          }), ae.f.highest(ae.c.domEventHandlers({
+            keydown: ee => "Escape" === ee.key ? (cQ.current(), ee.stopPropagation(), !0) : (ee.stopPropagation(), !1)
+          })), (0, le.c)({
+            override: [FQ(ee, tQ)],
+            addToOptions: [gQ]
+          }), Be.u.fromClass(class {
+            constructor(ee) {
+              this.view = ee, this.timeout = null, this.scheduleParse()
             }
-            update(PP) {
-              (PP.docChanged || PP.viewportChanged) && this.scheduleParse()
+            update(ee) {
+              (ee.docChanged || ee.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1023,215 +1023,215 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const PP = this.view.viewport.to;
-                (0, FP.nb)(this.view.state, PP) || (0, FP.U)(this.view, PP, kP) || this.scheduleParse()
-              }), qP))
+                const ee = this.view.viewport.to;
+                (0, Ce.fb)(this.view.state, ee) || (0, Ce.K)(this.view, ee, ye) || this.scheduleParse()
+              }), Ie))
             }
-          }), ...EP, sP.e.lineWrapping, sP.o.define({
-            create: BJ(PP, QP, iJ),
-            update(JP, RP) {
-              const AP = RP.effects.some((PP => PP.is(MJ)));
-              return RP.docChanged || RP.selection || AP ? (TJ(PP, iJ, RP.state.doc.toString()), BJ(PP, QP, iJ)(RP.state)) : JP
+          }), ...Ze, ae.c.lineWrapping, ae.m.define({
+            create: dQ(ee, ke, tQ),
+            update(Qe, je) {
+              const le = je.effects.some((ee => ee.is(XQ)));
+              return je.docChanged || je.selection || le ? (hQ(ee, tQ, je.state.doc.toString()), dQ(ee, ke, tQ)(je.state)) : Qe
             },
-            provide: PP => sP.A.computeN([PP], (JP => JP.field(PP)))
-          }), (0, sP.x)(QJ(PP, iJ)), (0, xP.c)(dJ(JP, PP, iJ)), sP.p.fromClass(class {
-            constructor(PP) {
-              this.view = PP, this.searchPanel = null
+            provide: ee => ae.v.computeN([ee], (Qe => Qe.field(ee)))
+          }), (0, ae.u)(kQ(ee, tQ)), (0, Pe.f)(sQ(Qe, ee, tQ)), ae.p.fromClass(class {
+            constructor(ee) {
+              this.view = ee, this.searchPanel = null
             }
-            update(PP) {
-              const JP = PP.view.dom.querySelector(".cm-search");
-              if (JP !== this.searchPanel) {
-                if (this.searchPanel = JP, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (PP => {
-                  "Escape" === PP.key && (0, pP.b)(this.view), PP.stopPropagation()
+            update(ee) {
+              const Qe = ee.view.dom.querySelector(".cm-search");
+              if (Qe !== this.searchPanel) {
+                if (this.searchPanel = Qe, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (ee => {
+                  "Escape" === ee.key && (0, Ne.e)(this.view), ee.stopPropagation()
                 }))
               }
             }
           })];
-        sJ && !uP && GP.push(DJ(JP ? null !== VP && void 0 !== VP ? VP : ZP.f : xJ.c, SJ));
-        const lP = yJ.current;
-        if (lP && !uP) {
-          GP.push(... function(PP, JP, RP, AP, fP) {
-            let sP = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const SP = (0, nP.w)(RP),
-              GP = WP.j.fromClass(class {
-                constructor(PP) {
-                  this.view = PP, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = rP.m.subscribe("codeCollab", (PP => {
-                    PP.docKey === SP && PP.type === nP.e.Updates && (PP.updates ? this.applyUpdates(PP.updates) : this.pull())
+        aQ && !De && ne.push(SQ(Qe ? null !== ue && void 0 !== ue ? ue : ce.i : PQ.d, RQ));
+        const Ye = wQ.current;
+        if (Ye && !De) {
+          ne.push(... function(ee, Qe, je, le, Me) {
+            let ae = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const Re = (0, ve.x)(je),
+              ne = Be.u.fromClass(class {
+                constructor(ee) {
+                  this.view = ee, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = Te.i.subscribe("codeCollab", (ee => {
+                    ee.docKey === Re && ee.type === ve.g.Updates && (ee.updates ? this.applyUpdates(ee.updates) : this.pull())
                   })), this.pull()
                 }
-                applyUpdates(PP) {
-                  const JP = JSON.parse(PP).map((PP => ({
-                    clientID: PP.clientID,
-                    changes: iP.ChangeSet.fromJSON(PP.changes)
+                applyUpdates(ee) {
+                  const Qe = JSON.parse(ee).map((ee => ({
+                    clientID: ee.clientID,
+                    changes: te.ChangeSet.fromJSON(ee.changes)
                   })));
-                  JP.length > 0 && (this.view.dispatch((0, YP.j)(this.view.state, JP)), fP && fP(this.view.state.doc.toString())), this.clearPushState(), this.push()
+                  Qe.length > 0 && (this.view.dispatch((0, ge.g)(this.view.state, Qe)), Me && Me(this.view.state.doc.toString())), this.clearPushState(), this.push()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(PP) {
-                  sP && (PP.docChanged && this.push(), this.sendCursor())
+                update(ee) {
+                  ae && (ee.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const PP = (0, YP.l)(this.view.state);
-                  if (this.pushing || !PP.length) return;
-                  const JP = Date.now() - this.lastPushTime;
-                  if (JP < cP) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const ee = (0, ge.i)(this.view.state);
+                  if (this.pushing || !ee.length) return;
+                  const Qe = Date.now() - this.lastPushTime;
+                  if (Qe < We) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), cP - JP)));
+                  }), We - Qe)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), oP);
-                  const RP = (0, YP.g)(this.view.state),
-                    fP = PP.map((PP => ({
-                      clientID: PP.clientID,
-                      changes: PP.changes.toJSON()
+                  }), qe);
+                  const je = (0, ge.e)(this.view.state),
+                    Me = ee.map((ee => ({
+                      clientID: ee.clientID,
+                      changes: ee.changes.toJSON()
                     }))),
-                    sP = JSON.stringify(fP);
-                  sP.length <= nP.i ? mP.gameBridge.send("sendCodeCollab", {
-                    vR: nP.b.Push,
-                    yR: SP,
-                    zR: RP,
-                    LR: sP
-                  }) : (0, XP.postJsonWithMetricsCookiesAndJsonResponse)(`${AP.gsUrl}/code/collab-push`, OP.l["collab-push"].toBuffer({
-                    gameNameWithVariation: AP.gameNameWithVariation,
-                    lobbyName: AP.lobbyName,
-                    docKey: SP,
-                    version: RP,
-                    updates: sP
+                    ae = JSON.stringify(Me);
+                  ae.length <= ve.j ? ze.gameBridge.send("sendCodeCollab", {
+                    vj: ve.d.Push,
+                    Sj: Re,
+                    hj: je,
+                    gj: ae
+                  }) : (0, Ue.postJsonWithMetricsCookiesAndJsonResponse)(`${le.gsUrl}/code/collab-push`, Le.o["collab-push"].toBuffer({
+                    gameNameWithVariation: le.gameNameWithVariation,
+                    lobbyName: le.lobbyName,
+                    docKey: Re,
+                    version: je,
+                    updates: ae
                   }), {
                     retries: 0
-                  }).catch((PP => {
-                    console.error("[CodeCollab] HTTP push failed", PP)
+                  }).catch((ee => {
+                    console.error("[CodeCollab] HTTP push failed", ee)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const PP = (0, YP.g)(this.view.state);
-                  (0, XP.postJsonWithMetricsCookiesAndJsonResponse)(`${AP.gsUrl}/code/collab-pull`, OP.l["collab-pull"].toBuffer({
-                    gameNameWithVariation: AP.gameNameWithVariation,
-                    lobbyName: AP.lobbyName,
-                    docKey: SP,
-                    fromVersion: PP
+                  const ee = (0, ge.e)(this.view.state);
+                  (0, Ue.postJsonWithMetricsCookiesAndJsonResponse)(`${le.gsUrl}/code/collab-pull`, Le.o["collab-pull"].toBuffer({
+                    gameNameWithVariation: le.gameNameWithVariation,
+                    lobbyName: le.lobbyName,
+                    docKey: Re,
+                    fromVersion: ee
                   }), {
                     retries: 1
-                  }).then((PP => {
-                    this.destroyed || (PP.fullDoc ? rP.m.lg("codeCollabRejoin", {
-                      docKey: SP,
-                      doc: PP.fullDoc,
-                      version: PP.version
-                    }) : this.applyUpdates(PP.updates))
-                  })).catch((PP => {
-                    console.error("[CodeCollab] Pull failed", PP)
+                  }).then((ee => {
+                    this.destroyed || (ee.fullDoc ? Te.i.iK("codeCollabRejoin", {
+                      docKey: Re,
+                      doc: ee.fullDoc,
+                      version: ee.version
+                    }) : this.applyUpdates(ee.updates))
+                  })).catch((ee => {
+                    console.error("[CodeCollab] Pull failed", ee)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const PP = Date.now();
-                  if (PP - this.lastCursorSent < NP) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const ee = Date.now();
+                  if (ee - this.lastCursorSent < Je) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), NP)));
-                  this.lastCursorSent = PP;
-                  const JP = this.view.state.selection.main;
-                  mP.gameBridge.send("sendCodeCollab", {
-                    vR: nP.b.Cursor,
-                    yR: SP,
-                    DR: JP.anchor,
-                    hR: JP.head
+                  }), Je)));
+                  this.lastCursorSent = ee;
+                  const Qe = this.view.state.selection.main;
+                  ze.gameBridge.send("sendCodeCollab", {
+                    vj: ve.d.Cursor,
+                    Sj: Re,
+                    Lj: Qe.anchor,
+                    Tj: Qe.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, rP.m.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, Te.i.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, YP.d)({
-              startVersion: PP,
-              clientID: JP
-            }), GP]
-          }(wJ, IJ, lP.docKey, lP.httpConfig, (PP => {
-            var JP;
-            null === (JP = jJ.current) || void 0 === JP || JP.call(jJ, PP)
-          }), jP));
-          const PP = function(PP, JP) {
-            const RP = (0, nP.w)(PP);
+            return [(0, ge.d)({
+              startVersion: ee,
+              clientID: Qe
+            }), ne]
+          }(rQ, oQ, Ye.docKey, Ye.httpConfig, (ee => {
+            var Qe;
+            null === (Qe = iQ.current) || void 0 === Qe || Qe.call(iQ, ee)
+          }), ie));
+          const ee = function(ee, Qe) {
+            const je = (0, ve.x)(ee);
             return {
-              extensions: [MP],
-              connect(PP) {
-                if (JP) {
-                  const RP = JP.map((PP => dP.of({
-                    playerId: PP.playerId,
-                    playerName: PP.playerName,
-                    colour: PP.colour,
-                    anchor: PP.anchor,
-                    head: PP.head,
+              extensions: [Xe],
+              connect(ee) {
+                if (Qe) {
+                  const je = Qe.map((ee => se.of({
+                    playerId: ee.playerId,
+                    playerName: ee.playerName,
+                    colour: ee.colour,
+                    anchor: ee.anchor,
+                    head: ee.head,
                     lastMoved: Date.now()
                   })));
-                  RP.length > 0 && PP.dispatch({
-                    effects: RP
+                  je.length > 0 && ee.dispatch({
+                    effects: je
                   })
                 }
-                const AP = rP.m.subscribe("codeCollab", (JP => {
-                    if (JP.docKey === RP)
-                      if (JP.type === nP.e.RemoteCursor) PP.dispatch({
-                        effects: dP.of({
-                          playerId: JP.playerId,
-                          playerName: JP.playerName,
-                          colour: JP.colour,
-                          anchor: JP.anchor,
-                          head: JP.head,
+                const le = Te.i.subscribe("codeCollab", (Qe => {
+                    if (Qe.docKey === je)
+                      if (Qe.type === ve.g.RemoteCursor) ee.dispatch({
+                        effects: se.of({
+                          playerId: Qe.playerId,
+                          playerName: Qe.playerName,
+                          colour: Qe.colour,
+                          anchor: Qe.anchor,
+                          head: Qe.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (JP.type === nP.e.Presence) {
-                      const RP = JSON.parse(JP.peers),
-                        AP = new Set(RP.map((PP => PP.playerId))),
-                        fP = PP.state.field(MP),
-                        sP = [];
-                      for (const [PP] of fP.cursors) AP.has(PP) || sP.push(KP.of(PP));
-                      sP.length > 0 && PP.dispatch({
-                        effects: sP
+                      else if (Qe.type === ve.g.Presence) {
+                      const je = JSON.parse(Qe.peers),
+                        le = new Set(je.map((ee => ee.playerId))),
+                        Me = ee.state.field(Xe),
+                        ae = [];
+                      for (const [ee] of Me.cursors) le.has(ee) || ae.push(be.of(ee));
+                      ae.length > 0 && ee.dispatch({
+                        effects: ae
                       })
                     }
                   })),
-                  fP = setInterval((() => {
-                    PP.dom.isConnected ? PP.dispatch({
-                      effects: BP.of(Date.now())
-                    }) : clearInterval(fP)
-                  }), eP);
+                  Me = setInterval((() => {
+                    ee.dom.isConnected ? ee.dispatch({
+                      effects: de.of(Date.now())
+                    }) : clearInterval(Me)
+                  }), He);
                 return () => {
-                  rP.m.unsubscribe(AP), clearInterval(fP)
+                  Te.i.unsubscribe(le), clearInterval(Me)
                 }
               }
             }
-          }(lP.docKey, lP.existingCursors);
-          GP.push(...PP.extensions), HJ.current = PP.connect
-        } else HJ.current = null;
-        return GP
-      }), [JP, GJ, QP, wJ, IJ, iJ, VP, uP, PJ, jP, sJ, SJ]);
-      if (!GJ || !UP && !uP) return (0, WJ.jsx)("div", {
+          }(Ye.docKey, Ye.existingCursors);
+          ne.push(...ee.extensions), pQ.current = ee.connect
+        } else pQ.current = null;
+        return ne
+      }), [Qe, nQ, ke, rQ, oQ, tQ, ue, De, eQ, ie, aQ, RQ]);
+      if (!nQ || !xe && !De) return (0, BQ.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, WJ.jsx)(LP.b, {})
+        children: (0, BQ.jsx)(me.d, {})
       });
-      const XJ = uP ? `plugin-${uP}-${null!==PJ&&void 0!==PJ?PJ:"index.ts"}` : UP ? `collab-${UP.clientID}` : `local-${JP}`;
-      return (0, WJ.jsx)(sP.t, {
-        value: uP ? null !== RJ && void 0 !== RJ ? RJ : "" : RP,
-        onChange: GP,
-        extensions: rJ,
+      const UQ = De ? `plugin-${De}-${null!==eQ&&void 0!==eQ?eQ:"index.ts"}` : xe ? `collab-${xe.clientID}` : `local-${Qe}`;
+      return (0, BQ.jsx)(ae.q, {
+        value: De ? null !== jQ && void 0 !== jQ ? jQ : "" : je,
+        onChange: ne,
+        extensions: TQ,
         className: "CodeEditorContent",
-        theme: CP ? pJ : "dark",
-        editable: jP && !uP,
-        basicSetup: UJ,
-        onCreateEditor: PP => {
-          var JP;
-          vJ.current = PP, zJ.current = null !== (JP = null === UP || void 0 === UP ? void 0 : UP.clientID) && void 0 !== JP ? JP : null, OJ(PP), LJ.current && LJ.current(), HJ.current && (LJ.current = HJ.current(PP))
+        theme: Oe ? NQ : "dark",
+        editable: ie && !De,
+        basicSetup: xQ,
+        onCreateEditor: ee => {
+          var Qe;
+          AQ.current = ee, fQ.current = null !== (Qe = null === xe || void 0 === xe ? void 0 : xe.clientID) && void 0 !== Qe ? Qe : null, LQ(ee), mQ.current && mQ.current(), pQ.current && (mQ.current = pQ.current(ee))
         }
-      }, XJ)
+      }, UQ)
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

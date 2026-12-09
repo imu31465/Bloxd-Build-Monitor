@@ -1,157 +1,157 @@
 export const id = 267;
 export const ids = [267];
 export const modules = {
-  57566: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      loadGlbAsset: () => YJ,
-      loadGlbTree: () => aJ
+  57341: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      loadGlbAsset: () => gQ,
+      loadGlbTree: () => FQ
     });
-    var AP = RP(41835),
-      fP = RP(832),
-      sP = RP(1462);
+    var le = je(41789),
+      Me = je(799),
+      ae = je(1432);
 
-    function SP(PP) {
-      return (0, fP.isThroughDiscordProxy)() ? `https://${sP.d.discordDomain}/${PP.href}` : PP.href
+    function Re(ee) {
+      return (0, Me.isThroughDiscordProxy)() ? `https://${ae.c.discordDomain}/${ee.href}` : ee.href
     }
-    const GP = {
-      scriptUrl: SP(new RP.U(RP(57571))),
-      wasmBinaryUrl: SP(new RP.U(RP(57575)))
+    const ne = {
+      scriptUrl: Re(new je.U(je(57348))),
+      wasmBinaryUrl: Re(new je.U(je(57354)))
     };
-    var lP = RP(3042),
-      wP = RP(39393),
-      IP = RP.n(wP);
+    var Ye = je(3003),
+      re = je(39308),
+      oe = je.n(re);
 
-    function gP() {
-      return IP()('(()=>{class PP extends Error{}function JP(JP,RP){const AP=JP._malloc(RP);if(0===AP)throw new PP(`Draco: the decoder\'s heap refused ${RP} bytes`);return AP}function RP(RP,AP,fP,sP){let SP=null,GP=null,lP=null;try{SP=new RP.Decoder,GP=new RP.DecoderBuffer,GP.Init(AP,AP.byteLength);let wP=0;const IP=SP.GetEncodedGeometryType(GP);if(IP===RP.TRIANGULAR_MESH){const JP=new RP.Mesh;lP=JP;const AP=SP.DecodeBufferToMesh(GP,JP);if(!AP.ok()||0===JP.ptr)throw new PP(AP.error_msg());wP=3*JP.num_faces()}else{if(IP!==RP.POINT_CLOUD)throw new PP(`Draco: Cannot decode invalid geometry type ${IP}`);{const JP=new RP.PointCloud;lP=JP;const AP=SP.DecodeBufferToPointCloud(GP,JP);if(!AP.ok()||!JP.ptr)throw new PP(AP.error_msg())}}const gP=lP.num_points();if(gP!==sP.vertices||wP!==sP.indices)throw new PP(`Draco: decoded ${gP} vertices and ${wP} indices, the accessors declare ${sP.vertices} and ${sP.indices}`);const jP=function(PP){return{[PP.DT_FLOAT32]:Float32Array,[PP.DT_INT8]:Int8Array,[PP.DT_INT16]:Int16Array,[PP.DT_INT32]:Int32Array,[PP.DT_UINT8]:Uint8Array,[PP.DT_UINT16]:Uint16Array,[PP.DT_UINT32]:Uint32Array}}(RP),vP=[];for(const JP of Object.keys(fP)){const RP=fP[JP],AP=sP.components[JP],GP=SP.GetAttributeByUniqueId(lP,RP);if(!GP||0===GP.ptr)throw new PP(`Draco: no attribute with id ${RP} (${JP})`);const wP=GP.data_type();if(!jP[wP])throw new PP(`Draco: Cannot decode invalid data type ${wP}`);if(GP.num_components()!==AP)throw new PP(`Draco: ${JP} decodes to ${GP.num_components()} components, its accessor declares ${AP}`);vP.push([JP,GP,jP[wP]])}let yP=null;if(IP===RP.TRIANGULAR_MESH){const PP=4*wP,AP=JP(RP,PP);try{SP.GetTrianglesUInt32Array(lP,PP,AP),yP=new Uint32Array(wP),yP.set(new Uint32Array(RP.HEAPF32.buffer,AP,wP))}finally{RP._free(AP)}}const zP=[];for(const[PP,AP,fP]of vP){const sP=AP.num_components(),GP=gP*sP,wP=GP*fP.BYTES_PER_ELEMENT,IP=JP(RP,wP);try{SP.GetAttributeDataArrayForAllPoints(lP,AP,AP.data_type(),wP,IP),zP.push({kind:PP,data:new fP(RP.HEAPF32.buffer,IP,GP).slice(),size:sP,byteOffset:AP.byte_offset(),byteStride:AP.byte_stride(),normalized:AP.normalized()})}finally{RP._free(IP)}}return{indices:yP,attributes:zP,totalVertices:gP}}finally{lP&&RP.destroy(lP),GP&&RP.destroy(GP),SP&&RP.destroy(SP)}}const AP=self;let fP=null;self.onmessage=PP=>{let{data:JP}=PP;if("init"===JP.id){try{importScripts(JP.url),fP=DracoDecoderModule({wasmBinary:JP.wasmBinary}),AP.postMessage({id:"initDone"})}catch(wP){AP.postMessage({id:"initError",message:wP instanceof Error?wP.message:String(wP)})}return}const{seq:sP,data:SP,attributeIds:GP,expected:lP}=JP;fP?fP.then((PP=>{try{const JP=RP(PP,SP,GP,lP),fP=JP.attributes.map((PP=>PP.data.buffer));JP.indices&&fP.push(JP.indices.buffer),AP.postMessage({id:"decoded",seq:sP,...JP},fP)}catch(wP){AP.postMessage({id:"decodeError",seq:sP,message:wP instanceof Error?wP.message:String(wP)})}}),(PP=>{AP.postMessage({id:"decodeError",seq:sP,message:PP instanceof Error?PP.message:String(PP)})})):AP.postMessage({id:"decodeError",seq:sP,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, RP.p + "dracoDecode.worker.23b3168a.worker.js")
+    function Ke() {
+      return oe()('(()=>{class ee extends Error{}function Qe(Qe,je){const le=Qe._malloc(je);if(0===le)throw new ee(`Draco: the decoder\'s heap refused ${je} bytes`);return le}function je(je,le,Me,ae){let Re=null,ne=null,Ye=null;try{Re=new je.Decoder,ne=new je.DecoderBuffer,ne.Init(le,le.byteLength);let re=0;const oe=Re.GetEncodedGeometryType(ne);if(oe===je.TRIANGULAR_MESH){const Qe=new je.Mesh;Ye=Qe;const le=Re.DecodeBufferToMesh(ne,Qe);if(!le.ok()||0===Qe.ptr)throw new ee(le.error_msg());re=3*Qe.num_faces()}else{if(oe!==je.POINT_CLOUD)throw new ee(`Draco: Cannot decode invalid geometry type ${oe}`);{const Qe=new je.PointCloud;Ye=Qe;const le=Re.DecodeBufferToPointCloud(ne,Qe);if(!le.ok()||!Qe.ptr)throw new ee(le.error_msg())}}const Ke=Ye.num_points();if(Ke!==ae.vertices||re!==ae.indices)throw new ee(`Draco: decoded ${Ke} vertices and ${re} indices, the accessors declare ${ae.vertices} and ${ae.indices}`);const ie=function(ee){return{[ee.DT_FLOAT32]:Float32Array,[ee.DT_INT8]:Int8Array,[ee.DT_INT16]:Int16Array,[ee.DT_INT32]:Int32Array,[ee.DT_UINT8]:Uint8Array,[ee.DT_UINT16]:Uint16Array,[ee.DT_UINT32]:Uint32Array}}(je),Ae=[];for(const Qe of Object.keys(Me)){const je=Me[Qe],le=ae.components[Qe],ne=Re.GetAttributeByUniqueId(Ye,je);if(!ne||0===ne.ptr)throw new ee(`Draco: no attribute with id ${je} (${Qe})`);const re=ne.data_type();if(!ie[re])throw new ee(`Draco: Cannot decode invalid data type ${re}`);if(ne.num_components()!==le)throw new ee(`Draco: ${Qe} decodes to ${ne.num_components()} components, its accessor declares ${le}`);Ae.push([Qe,ne,ie[re]])}let we=null;if(oe===je.TRIANGULAR_MESH){const ee=4*re,le=Qe(je,ee);try{Re.GetTrianglesUInt32Array(Ye,ee,le),we=new Uint32Array(re),we.set(new Uint32Array(je.HEAPF32.buffer,le,re))}finally{je._free(le)}}const fe=[];for(const[ee,le,Me]of Ae){const ae=le.num_components(),ne=Ke*ae,re=ne*Me.BYTES_PER_ELEMENT,oe=Qe(je,re);try{Re.GetAttributeDataArrayForAllPoints(Ye,le,le.data_type(),re,oe),fe.push({kind:ee,data:new Me(je.HEAPF32.buffer,oe,ne).slice(),size:ae,byteOffset:le.byte_offset(),byteStride:le.byte_stride(),normalized:le.normalized()})}finally{je._free(oe)}}return{indices:we,attributes:fe,totalVertices:Ke}}finally{Ye&&je.destroy(Ye),ne&&je.destroy(ne),Re&&je.destroy(Re)}}const le=self;let Me=null;self.onmessage=ee=>{let{data:Qe}=ee;if("init"===Qe.id){try{importScripts(Qe.url),Me=DracoDecoderModule({wasmBinary:Qe.wasmBinary}),le.postMessage({id:"initDone"})}catch(re){le.postMessage({id:"initError",message:re instanceof Error?re.message:String(re)})}return}const{seq:ae,data:Re,attributeIds:ne,expected:Ye}=Qe;Me?Me.then((ee=>{try{const Qe=je(ee,Re,ne,Ye),Me=Qe.attributes.map((ee=>ee.data.buffer));Qe.indices&&Me.push(Qe.indices.buffer),le.postMessage({id:"decoded",seq:ae,...Qe},Me)}catch(re){le.postMessage({id:"decodeError",seq:ae,message:re instanceof Error?re.message:String(re)})}}),(ee=>{le.postMessage({id:"decodeError",seq:ae,message:ee instanceof Error?ee.message:String(ee)})})):le.postMessage({id:"decodeError",seq:ae,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, je.p + "dracoDecode.worker.349db283.worker.js")
     }
-    var jP = RP(115),
-      vP = RP(5993),
-      yP = RP(1020);
-    const zP = 2;
-    const pP = 1e3;
-    let xP = null,
-      LP = null;
-    const HP = [],
-      ZP = [];
-    let nP = 0;
-    const DP = {
+    var ie = je(117),
+      Ae = je(5958),
+      we = je(976);
+    const fe = 2;
+    const Ne = 1e3;
+    let Pe = null,
+      me = null;
+    const pe = [],
+      ce = [];
+    let ve = 0;
+    const Se = {
       decodes: 0,
       workersStarted: 0,
       mostWorkers: 0
     };
-    let TP = null;
+    let he = null;
 
-    function hP() {
-      if (!xP) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
+    function Ge() {
+      if (!Pe) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
       const {
-        scriptUrl: PP,
-        wasmBinaryUrl: JP
-      } = xP;
-      return LP ??= (0, lP.G)(JP), LP.catch((() => {
-        LP = null
-      })), DP.workersStarted++, Promise.all([LP, (0, yP.m)()]).then((JP => {
-        let [RP] = JP;
-        return new Promise(((JP, AP) => {
-          const fP = new gP;
-          fP.onerror = PP => {
-            fP.onmessage = null, fP.onerror = null, fP.terminate(), AP(new Error("Draco: the decode worker failed to start" + (PP.message ? `: ${PP.message}` : " (its script did not load)")))
-          }, fP.onmessage = PP => {
+        scriptUrl: ee,
+        wasmBinaryUrl: Qe
+      } = Pe;
+      return me ??= (0, Ye.H)(Qe), me.catch((() => {
+        me = null
+      })), Se.workersStarted++, Promise.all([me, (0, we.o)()]).then((Qe => {
+        let [je] = Qe;
+        return new Promise(((Qe, le) => {
+          const Me = new Ke;
+          Me.onerror = ee => {
+            Me.onmessage = null, Me.onerror = null, Me.terminate(), le(new Error("Draco: the decode worker failed to start" + (ee.message ? `: ${ee.message}` : " (its script did not load)")))
+          }, Me.onmessage = ee => {
             let {
-              data: RP
-            } = PP;
-            fP.onmessage = null, fP.onerror = null, "initDone" === RP.id ? JP(fP) : (fP.terminate(), AP(new Error(`Draco: ${"initError"===RP.id?RP.message:"the worker did not start"}`)))
+              data: je
+            } = ee;
+            Me.onmessage = null, Me.onerror = null, "initDone" === je.id ? Qe(Me) : (Me.terminate(), le(new Error(`Draco: ${"initError"===je.id?je.message:"the worker did not start"}`)))
           };
-          const sP = RP.slice().buffer,
-            SP = {
+          const ae = je.slice().buffer,
+            Re = {
               id: "init",
-              url: PP,
-              wasmBinary: sP
+              url: ee,
+              wasmBinary: ae
             };
-          fP.postMessage(SP, [sP])
+          Me.postMessage(Re, [ae])
         }))
       }))
     }
 
-    function aP(PP) {
-      const JP = HP.indexOf(PP); - 1 !== JP && HP.splice(JP, 1);
-      const RP = ZP.shift();
-      RP && iP(RP)
+    function Fe(ee) {
+      const Qe = pe.indexOf(ee); - 1 !== Qe && pe.splice(Qe, 1);
+      const je = ce.shift();
+      je && te(je)
     }
 
-    function YP(PP, JP) {
-      PP.busy = !0, PP.releaseTimer && (clearTimeout(PP.releaseTimer), PP.releaseTimer = null);
-      PP.worker.then((RP => {
-        const AP = nP++;
-        RP.onmessage = fP => {
+    function ge(ee, Qe) {
+      ee.busy = !0, ee.releaseTimer && (clearTimeout(ee.releaseTimer), ee.releaseTimer = null);
+      ee.worker.then((je => {
+        const le = ve++;
+        je.onmessage = Me => {
           let {
-            data: sP
-          } = fP;
-          if (("decoded" === sP.id || "decodeError" === sP.id) && sP.seq === AP) {
-            if (RP.onmessage = null, RP.onerror = null, "decoded" === sP.id) return DP.decodes++, JP.resolve({
-              indices: sP.indices,
-              attributes: sP.attributes,
-              totalVertices: sP.totalVertices
+            data: ae
+          } = Me;
+          if (("decoded" === ae.id || "decodeError" === ae.id) && ae.seq === le) {
+            if (je.onmessage = null, je.onerror = null, "decoded" === ae.id) return Se.decodes++, Qe.resolve({
+              indices: ae.indices,
+              attributes: ae.attributes,
+              totalVertices: ae.totalVertices
             }), void(() => {
-              const JP = ZP.shift();
-              JP ? YP(PP, JP) : (PP.busy = !1, PP.releaseTimer = setTimeout((() => {
-                const JP = HP.indexOf(PP); - 1 !== JP && HP.splice(JP, 1), PP.worker.then((PP => {
-                  PP.terminate()
+              const Qe = ce.shift();
+              Qe ? ge(ee, Qe) : (ee.busy = !1, ee.releaseTimer = setTimeout((() => {
+                const Qe = pe.indexOf(ee); - 1 !== Qe && pe.splice(Qe, 1), ee.worker.then((ee => {
+                  ee.terminate()
                 }))
-              }), pP))
+              }), Ne))
             })();
-            RP.terminate(), JP.reject(new Error(sP.message)), aP(PP)
+            je.terminate(), Qe.reject(new Error(ae.message)), Fe(ee)
           }
-        }, RP.onerror = AP => {
-          RP.onmessage = null, RP.onerror = null, RP.terminate(), JP.reject(new Error(`Draco: the decode worker failed: ${AP.message}`)), aP(PP)
+        }, je.onerror = le => {
+          je.onmessage = null, je.onerror = null, je.terminate(), Qe.reject(new Error(`Draco: the decode worker failed: ${le.message}`)), Fe(ee)
         };
-        const fP = {
+        const Me = {
           id: "decode",
-          seq: AP,
-          data: JP.data,
-          attributeIds: JP.attributeIds,
-          expected: JP.expected
+          seq: le,
+          data: Qe.data,
+          attributeIds: Qe.attributeIds,
+          expected: Qe.expected
         };
-        RP.postMessage(fP, [JP.data.buffer])
-      }), (RP => {
-        JP.reject(RP instanceof Error ? RP : new Error(String(RP))), aP(PP)
+        je.postMessage(Me, [Qe.data.buffer])
+      }), (je => {
+        Qe.reject(je instanceof Error ? je : new Error(String(je))), Fe(ee)
       }))
     }
 
-    function iP(PP) {
-      const JP = HP.find((PP => !PP.busy));
-      if (JP) YP(JP, PP);
+    function te(ee) {
+      const Qe = pe.find((ee => !ee.busy));
+      if (Qe) ge(Qe, ee);
       else {
-        if (TP ??= (0, vP.f)() ? 1 : function(PP, JP) {
-            const RP = PP ? Math.max(1, Math.min(Math.floor(.5 * PP), 4)) : 1;
-            return JP ? Math.min(RP, zP) : RP
-          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, jP.isMobile)()), HP.length < TP) {
-          const JP = {
-            worker: hP(),
+        if (he ??= (0, Ae.e)() ? 1 : function(ee, Qe) {
+            const je = ee ? Math.max(1, Math.min(Math.floor(.5 * ee), 4)) : 1;
+            return Qe ? Math.min(je, fe) : je
+          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, ie.isMobile)()), pe.length < he) {
+          const Qe = {
+            worker: Ge(),
             busy: !0,
             releaseTimer: null
           };
-          return HP.push(JP), DP.mostWorkers = Math.max(DP.mostWorkers, HP.length), void YP(JP, PP)
+          return pe.push(Qe), Se.mostWorkers = Math.max(Se.mostWorkers, pe.length), void ge(Qe, ee)
         }
-        ZP.push(PP)
+        ce.push(ee)
       }
     }
 
-    function WP(PP, JP, RP) {
-      return new Promise(((AP, fP) => {
-        iP({
-          data: new Int8Array(PP.buffer, PP.byteOffset, PP.byteLength).slice(),
-          attributeIds: JP,
-          expected: RP,
-          resolve: AP,
-          reject: fP
+    function Be(ee, Qe, je) {
+      return new Promise(((le, Me) => {
+        te({
+          data: new Int8Array(ee.buffer, ee.byteOffset, ee.byteLength).slice(),
+          attributeIds: Qe,
+          expected: je,
+          resolve: le,
+          reject: Me
         })
       }))
     }
-    var mP = RP(41273),
-      OP = RP(41282),
-      rP = RP(37339),
-      XP = RP(37337);
-    const oP = {
+    var ze = je(41231),
+      Le = je(41238),
+      Te = je(37339),
+      Ue = je(37330);
+    const qe = {
       index: -1,
       magFilter: void 0,
       minFilter: void 0,
@@ -159,323 +159,323 @@ export const modules = {
       wrapT: void 0
     };
 
-    function NP(PP) {
-      const JP = (0, XP.g)(PP.byteLength);
-      if (JP) throw new rP.p(JP);
+    function Je(ee) {
+      const Qe = (0, Ue.g)(ee.byteLength);
+      if (Qe) throw new Te.r(Qe);
       const {
-        json: RP,
-        bin: AP
-      } = (0, rP.y)(PP), fP = (0, XP.f)(RP, AP);
-      if (fP) throw new rP.p(fP);
+        json: je,
+        bin: le
+      } = (0, Te.D)(ee), Me = (0, Ue.f)(je, le);
+      if (Me) throw new Te.r(Me);
       try {
-        return function(PP, JP) {
-          var RP, AP, fP, sP, SP, GP, lP, wP, IP, gP, jP, vP, yP, zP, pP;
-          const xP = new Map,
-            LP = RP => {
-              let AP = xP.get(RP);
-              if (!AP) {
-                var fP;
-                const sP = PP.bufferViews[RP],
-                  SP = null !== (fP = sP.byteOffset) && void 0 !== fP ? fP : 0;
-                AP = {
-                  index: RP,
-                  bytes: JP.subarray(SP, SP + sP.byteLength),
-                  byteStride: sP.byteStride
-                }, xP.set(RP, AP)
+        return function(ee, Qe) {
+          var je, le, Me, ae, Re, ne, Ye, re, oe, Ke, ie, Ae, we, fe, Ne;
+          const Pe = new Map,
+            me = je => {
+              let le = Pe.get(je);
+              if (!le) {
+                var Me;
+                const ae = ee.bufferViews[je],
+                  Re = null !== (Me = ae.byteOffset) && void 0 !== Me ? Me : 0;
+                le = {
+                  index: je,
+                  bytes: Qe.subarray(Re, Re + ae.byteLength),
+                  byteStride: ae.byteStride
+                }, Pe.set(je, le)
               }
-              return AP
+              return le
             },
-            HP = new Map,
-            ZP = JP => {
-              let RP = HP.get(JP);
-              if (!RP) {
-                var AP;
-                const fP = PP.accessors[JP];
-                RP = {
-                  index: JP,
-                  count: fP.count,
-                  type: fP.type,
-                  numComponents: rP.r[fP.type],
-                  componentType: fP.componentType,
-                  normalized: null !== (AP = fP.normalized) && void 0 !== AP && AP,
-                  byteOffset: fP.byteOffset,
-                  bufferView: void 0 === fP.bufferView ? null : LP(fP.bufferView),
-                  min: fP.min,
-                  max: fP.max
-                }, HP.set(JP, RP)
+            pe = new Map,
+            ce = Qe => {
+              let je = pe.get(Qe);
+              if (!je) {
+                var le;
+                const Me = ee.accessors[Qe];
+                je = {
+                  index: Qe,
+                  count: Me.count,
+                  type: Me.type,
+                  numComponents: Te.s[Me.type],
+                  componentType: Me.componentType,
+                  normalized: null !== (le = Me.normalized) && void 0 !== le && le,
+                  byteOffset: Me.byteOffset,
+                  bufferView: void 0 === Me.bufferView ? null : me(Me.bufferView),
+                  min: Me.min,
+                  max: Me.max
+                }, pe.set(Qe, je)
               }
-              return RP
+              return je
             },
-            nP = null !== (RP = null === (AP = PP.extensionsUsed) || void 0 === AP ? void 0 : AP.includes("KHR_draco_mesh_compression")) && void 0 !== RP && RP,
-            DP = (null !== (fP = PP.meshes) && void 0 !== fP ? fP : []).map(((JP, RP) => {
-              const AP = JP.primitives.map(((JP, RP) => {
-                var AP, fP, sP;
-                const SP = nP ? null === (AP = JP.extensions) || void 0 === AP ? void 0 : AP.KHR_draco_mesh_compression : void 0;
-                let GP = null;
-                const lP = [];
-                if (SP) {
-                  const RP = {
-                    vertices: PP.accessors[JP.attributes.POSITION].count,
-                    indices: void 0 === JP.indices ? 0 : PP.accessors[JP.indices].count,
+            ve = null !== (je = null === (le = ee.extensionsUsed) || void 0 === le ? void 0 : le.includes("KHR_draco_mesh_compression")) && void 0 !== je && je,
+            Se = (null !== (Me = ee.meshes) && void 0 !== Me ? Me : []).map(((Qe, je) => {
+              const le = Qe.primitives.map(((Qe, je) => {
+                var le, Me, ae;
+                const Re = ve ? null === (le = Qe.extensions) || void 0 === le ? void 0 : le.KHR_draco_mesh_compression : void 0;
+                let ne = null;
+                const Ye = [];
+                if (Re) {
+                  const je = {
+                    vertices: ee.accessors[Qe.attributes.POSITION].count,
+                    indices: void 0 === Qe.indices ? 0 : ee.accessors[Qe.indices].count,
                     components: {}
                   };
-                  GP = {
-                    bufferView: LP(SP.bufferView),
+                  ne = {
+                    bufferView: me(Re.bufferView),
                     attributeIds: {},
                     normalized: {},
-                    expected: RP
+                    expected: je
                   };
-                  for (const [AP, fP] of rP.i) {
-                    const sP = SP.attributes[AP];
-                    if (void 0 === sP) continue;
-                    GP.attributeIds[fP] = sP;
-                    const lP = JP.attributes[AP];
-                    var wP;
-                    if (void 0 !== lP) GP.normalized[fP] = null !== (wP = PP.accessors[lP].normalized) && void 0 !== wP && wP, RP.components[fP] = rP.r[PP.accessors[lP].type]
+                  for (const [le, Me] of Te.h) {
+                    const ae = Re.attributes[le];
+                    if (void 0 === ae) continue;
+                    ne.attributeIds[Me] = ae;
+                    const Ye = Qe.attributes[le];
+                    var re;
+                    if (void 0 !== Ye) ne.normalized[Me] = null !== (re = ee.accessors[Ye].normalized) && void 0 !== re && re, je.components[Me] = Te.s[ee.accessors[Ye].type]
                   }
                 } else
-                  for (const [PP, IP] of rP.i) {
-                    const RP = JP.attributes[PP];
-                    void 0 !== RP && lP.push({
-                      semantic: PP,
-                      kind: IP,
-                      accessor: ZP(RP)
+                  for (const [ee, oe] of Te.h) {
+                    const je = Qe.attributes[ee];
+                    void 0 !== je && Ye.push({
+                      semantic: ee,
+                      kind: oe,
+                      accessor: ce(je)
                     })
                   }
                 return {
-                  index: RP,
-                  mode: null !== (fP = JP.mode) && void 0 !== fP ? fP : 4,
-                  attributes: lP,
-                  indices: SP || void 0 === JP.indices ? null : ZP(JP.indices),
-                  position: void 0 === JP.attributes.POSITION ? null : ZP(JP.attributes.POSITION),
-                  material: null !== (sP = JP.material) && void 0 !== sP ? sP : null,
-                  draco: GP
+                  index: je,
+                  mode: null !== (Me = Qe.mode) && void 0 !== Me ? Me : 4,
+                  attributes: Ye,
+                  indices: Re || void 0 === Qe.indices ? null : ce(Qe.indices),
+                  position: void 0 === Qe.attributes.POSITION ? null : ce(Qe.attributes.POSITION),
+                  material: null !== (ae = Qe.material) && void 0 !== ae ? ae : null,
+                  draco: ne
                 }
               }));
               return {
-                index: RP,
-                name: JP.name,
-                primitives: AP,
-                extras: JP.extras
+                index: je,
+                name: Qe.name,
+                primitives: le,
+                extras: Qe.extras
               }
             })),
-            TP = (null !== (sP = PP.nodes) && void 0 !== sP ? sP : []).map(((PP, JP) => {
-              var RP, AP;
+            he = (null !== (ae = ee.nodes) && void 0 !== ae ? ae : []).map(((ee, Qe) => {
+              var je, le;
               return {
-                index: JP,
-                name: PP.name,
-                children: null !== (RP = PP.children) && void 0 !== RP ? RP : [],
-                mesh: null !== (AP = PP.mesh) && void 0 !== AP ? AP : null,
-                translation: PP.translation,
-                rotation: PP.rotation,
-                scale: PP.scale,
-                hasCamera: void 0 !== PP.camera,
-                extras: PP.extras
+                index: Qe,
+                name: ee.name,
+                children: null !== (je = ee.children) && void 0 !== je ? je : [],
+                mesh: null !== (le = ee.mesh) && void 0 !== le ? le : null,
+                translation: ee.translation,
+                rotation: ee.rotation,
+                scale: ee.scale,
+                hasCamera: void 0 !== ee.camera,
+                extras: ee.extras
               }
             })),
-            hP = null !== (SP = null === (GP = PP.extensionsUsed) || void 0 === GP ? void 0 : GP.includes("KHR_materials_unlit")) && void 0 !== SP && SP,
-            aP = null !== (lP = null === (wP = PP.extensionsUsed) || void 0 === wP ? void 0 : wP.includes("KHR_texture_transform")) && void 0 !== lP && lP,
-            YP = (null !== (IP = PP.materials) && void 0 !== IP ? IP : []).map(((PP, JP) => {
-              var RP, AP, fP, sP;
-              const SP = PP.pbrMetallicRoughness,
-                GP = null === SP || void 0 === SP ? void 0 : SP.baseColorTexture;
+            Ge = null !== (Re = null === (ne = ee.extensionsUsed) || void 0 === ne ? void 0 : ne.includes("KHR_materials_unlit")) && void 0 !== Re && Re,
+            Fe = null !== (Ye = null === (re = ee.extensionsUsed) || void 0 === re ? void 0 : re.includes("KHR_texture_transform")) && void 0 !== Ye && Ye,
+            ge = (null !== (oe = ee.materials) && void 0 !== oe ? oe : []).map(((ee, Qe) => {
+              var je, le, Me, ae;
+              const Re = ee.pbrMetallicRoughness,
+                ne = null === Re || void 0 === Re ? void 0 : Re.baseColorTexture;
               return {
-                index: JP,
-                name: PP.name,
-                extras: PP.extras,
-                unlit: hP && void 0 !== (null === (RP = PP.extensions) || void 0 === RP ? void 0 : RP.KHR_materials_unlit),
-                pbr: SP ? {
-                  baseColorFactor: SP.baseColorFactor,
-                  metallicFactor: SP.metallicFactor,
-                  roughnessFactor: SP.roughnessFactor
+                index: Qe,
+                name: ee.name,
+                extras: ee.extras,
+                unlit: Ge && void 0 !== (null === (je = ee.extensions) || void 0 === je ? void 0 : je.KHR_materials_unlit),
+                pbr: Re ? {
+                  baseColorFactor: Re.baseColorFactor,
+                  metallicFactor: Re.metallicFactor,
+                  roughnessFactor: Re.roughnessFactor
                 } : null,
-                baseColorTexture: GP ? {
-                  texture: GP.index,
-                  transform: aP && (null === (AP = GP.extensions) || void 0 === AP ? void 0 : AP.KHR_texture_transform) || null
+                baseColorTexture: ne ? {
+                  texture: ne.index,
+                  transform: Fe && (null === (le = ne.extensions) || void 0 === le ? void 0 : le.KHR_texture_transform) || null
                 } : null,
-                emissiveFactor: PP.emissiveFactor,
-                alphaMode: null !== (fP = PP.alphaMode) && void 0 !== fP ? fP : "OPAQUE",
-                alphaCutoff: PP.alphaCutoff,
-                doubleSided: null !== (sP = PP.doubleSided) && void 0 !== sP && sP
+                emissiveFactor: ee.emissiveFactor,
+                alphaMode: null !== (Me = ee.alphaMode) && void 0 !== Me ? Me : "OPAQUE",
+                alphaCutoff: ee.alphaCutoff,
+                doubleSided: null !== (ae = ee.doubleSided) && void 0 !== ae && ae
               }
             })),
-            iP = (null !== (gP = PP.textures) && void 0 !== gP ? gP : []).map(((JP, RP) => {
-              var AP, fP;
-              const sP = void 0 === JP.sampler ? oP : {
-                index: JP.sampler,
-                ...null === (AP = PP.samplers) || void 0 === AP ? void 0 : AP[JP.sampler]
+            te = (null !== (Ke = ee.textures) && void 0 !== Ke ? Ke : []).map(((Qe, je) => {
+              var le, Me;
+              const ae = void 0 === Qe.sampler ? qe : {
+                index: Qe.sampler,
+                ...null === (le = ee.samplers) || void 0 === le ? void 0 : le[Qe.sampler]
               };
               return {
-                index: RP,
+                index: je,
                 sampler: {
-                  index: sP.index,
-                  magFilter: sP.magFilter,
-                  minFilter: sP.minFilter,
-                  wrapS: sP.wrapS,
-                  wrapT: sP.wrapT
+                  index: ae.index,
+                  magFilter: ae.magFilter,
+                  minFilter: ae.minFilter,
+                  wrapS: ae.wrapS,
+                  wrapT: ae.wrapT
                 },
-                image: null !== (fP = JP.source) && void 0 !== fP ? fP : -1
+                image: null !== (Me = Qe.source) && void 0 !== Me ? Me : -1
               }
             })),
-            WP = (null !== (jP = PP.images) && void 0 !== jP ? jP : []).map(((PP, JP) => ({
-              index: JP,
-              name: PP.name,
-              mimeType: PP.mimeType,
-              bufferView: LP(PP.bufferView)
+            Be = (null !== (ie = ee.images) && void 0 !== ie ? ie : []).map(((ee, Qe) => ({
+              index: Qe,
+              name: ee.name,
+              mimeType: ee.mimeType,
+              bufferView: me(ee.bufferView)
             }))),
-            mP = null !== (vP = (0, rP.x)(PP)) && void 0 !== vP ? vP : 0;
+            ze = null !== (Ae = (0, Te.z)(ee)) && void 0 !== Ae ? Ae : 0;
           return {
-            json: PP,
-            rootNodes: null !== (yP = null === (zP = PP.scenes) || void 0 === zP || null === (pP = zP[mP]) || void 0 === pP ? void 0 : pP.nodes) && void 0 !== yP ? yP : [],
-            nodes: TP,
-            meshes: DP,
-            materials: YP,
-            textures: iP,
-            images: WP
+            json: ee,
+            rootNodes: null !== (we = null === (fe = ee.scenes) || void 0 === fe || null === (Ne = fe[ze]) || void 0 === Ne ? void 0 : Ne.nodes) && void 0 !== we ? we : [],
+            nodes: he,
+            meshes: Se,
+            materials: ge,
+            textures: te,
+            images: Be
           }
-        }(RP, AP)
-      } catch (sP) {
-        throw sP instanceof rP.l ? sP : new rP.l(`reading the GLB failed: ${sP instanceof Error?sP.message:String(sP)}`)
+        }(je, le)
+      } catch (ae) {
+        throw ae instanceof Te.k ? ae : new Te.k(`reading the GLB failed: ${ae instanceof Error?ae.message:String(ae)}`)
       }
     }
-    async function cP(PP, JP) {
-      var RP, AP;
-      const fP = PP.draco;
-      if (!fP) throw new rP.l("not a Draco primitive");
-      let sP;
+    async function We(ee, Qe) {
+      var je, le;
+      const Me = ee.draco;
+      if (!Me) throw new Te.k("not a Draco primitive");
+      let ae;
       try {
-        sP = await JP(fP.bufferView.bytes, fP.attributeIds, fP.expected)
-      } catch (wP) {
-        throw new rP.l(`Draco decoding failed: ${wP instanceof Error?wP.message:String(wP)}`)
+        ae = await Qe(Me.bufferView.bytes, Me.attributeIds, Me.expected)
+      } catch (re) {
+        throw new Te.k(`Draco decoding failed: ${re instanceof Error?re.message:String(re)}`)
       }
       const {
-        vertices: SP,
-        indices: GP,
-        components: lP
-      } = fP.expected;
-      if (sP.totalVertices !== SP || (null !== (RP = null === (AP = sP.indices) || void 0 === AP ? void 0 : AP.length) && void 0 !== RP ? RP : 0) !== GP || sP.attributes.some((PP => PP.size !== lP[PP.kind] || PP.data.length !== SP * PP.size))) throw new rP.l("Draco decoding gave other counts than the accessors declare");
-      for (const IP of sP.attributes) {
-        const PP = fP.normalized[IP.kind];
-        void 0 !== PP && (IP.normalized = PP)
+        vertices: Re,
+        indices: ne,
+        components: Ye
+      } = Me.expected;
+      if (ae.totalVertices !== Re || (null !== (je = null === (le = ae.indices) || void 0 === le ? void 0 : le.length) && void 0 !== je ? je : 0) !== ne || ae.attributes.some((ee => ee.size !== Ye[ee.kind] || ee.data.length !== Re * ee.size))) throw new Te.k("Draco decoding gave other counts than the accessors declare");
+      for (const oe of ae.attributes) {
+        const ee = Me.normalized[oe.kind];
+        void 0 !== ee && (oe.normalized = ee)
       }
-      return sP
+      return ae
     }
-    const FP = new WeakMap;
+    const Ce = new WeakMap;
 
-    function kP(PP, JP) {
-      var RP;
-      const AP = null !== (RP = FP.get(PP)) && void 0 !== RP ? RP : JP(PP);
-      return FP.set(PP, AP), AP
-    }
-
-    function qP(PP) {
-      const JP = PP.bufferView,
-        RP = 5125 === PP.componentType ? Uint32Array : Uint16Array,
-        AP = JP.bytes.buffer,
-        fP = JP.bytes.byteOffset + (PP.byteOffset || 0);
-      return fP % RP.BYTES_PER_ELEMENT !== 0 ? new RP(AP.slice(fP, fP + PP.count * RP.BYTES_PER_ELEMENT), 0) : new RP(AP, fP, PP.count)
+    function ye(ee, Qe) {
+      var je;
+      const le = null !== (je = Ce.get(ee)) && void 0 !== je ? je : Qe(ee);
+      return Ce.set(ee, le), le
     }
 
-    function eP(PP, JP) {
-      if (PP.min && PP.max) return [new Float64Array(PP.min), new Float64Array(PP.max)];
-      const RP = JP.find((PP => {
+    function Ie(ee) {
+      const Qe = ee.bufferView,
+        je = 5125 === ee.componentType ? Uint32Array : Uint16Array,
+        le = Qe.bytes.buffer,
+        Me = Qe.bytes.byteOffset + (ee.byteOffset || 0);
+      return Me % je.BYTES_PER_ELEMENT !== 0 ? new je(le.slice(Me, Me + ee.count * je.BYTES_PER_ELEMENT), 0) : new je(le, Me, ee.count)
+    }
+
+    function He(ee, Qe) {
+      if (ee.min && ee.max) return [new Float64Array(ee.min), new Float64Array(ee.max)];
+      const je = Qe.find((ee => {
           let {
-            kind: JP
-          } = PP;
-          return "position" === JP
+            kind: Qe
+          } = ee;
+          return "position" === Qe
         })),
-        AP = RP ? (0, OP.k)(RP, PP.count) : new Float32Array(0);
-      return (0, OP.s)(AP.length / 3, ((PP, JP) => AP[3 * PP + JP]))
+        le = je ? (0, Le.f)(je, ee.count) : new Float32Array(0);
+      return (0, Le.o)(le.length / 3, ((ee, Qe) => le[3 * ee + Qe]))
     }
 
-    function dP(PP) {
-      const JP = PP.attributes.map((PP => {
-          var JP, RP;
+    function se(ee) {
+      const Qe = ee.attributes.map((ee => {
+          var Qe, je;
           let {
-            kind: AP,
-            accessor: fP
-          } = PP;
+            kind: le,
+            accessor: Me
+          } = ee;
           const {
-            bufferView: sP,
-            numComponents: SP
-          } = fP;
-          if (!sP) {
+            bufferView: ae,
+            numComponents: Re
+          } = Me;
+          if (!ae) {
             return {
-              kind: AP,
-              data: kP(fP, (() => new Float32Array(SP * fP.count))),
+              kind: le,
+              data: ye(Me, (() => new Float32Array(Re * Me.count))),
               offset: 0,
-              stride: 4 * SP,
-              components: SP,
+              stride: 4 * Re,
+              components: Re,
               glType: 5126,
               isNormalized: !1
             }
           }
-          const GP = null !== (JP = sP.byteStride) && void 0 !== JP ? JP : SP * rP.d[fP.componentType];
+          const ne = null !== (Qe = ae.byteStride) && void 0 !== Qe ? Qe : Re * Te.c[Me.componentType];
           return {
-            kind: AP,
-            data: sP.bytes,
-            offset: null !== (RP = fP.byteOffset) && void 0 !== RP ? RP : 0,
-            stride: GP,
-            components: SP,
-            glType: fP.componentType,
-            isNormalized: fP.normalized
+            kind: le,
+            data: ae.bytes,
+            offset: null !== (je = Me.byteOffset) && void 0 !== je ? je : 0,
+            stride: ne,
+            components: Re,
+            glType: Me.componentType,
+            isNormalized: Me.normalized
           }
         })),
-        RP = PP.indices,
-        AP = RP && kP(RP, qP),
-        fP = PP.position;
-      return new OP.g(JP, AP, fP.count, ...eP(fP, JP))
+        je = ee.indices,
+        le = je && ye(je, Ie),
+        Me = ee.position;
+      return new Le.d(Qe, le, Me.count, ...He(Me, Qe))
     }
-    const KP = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
+    const be = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
 
-    function BP(PP, JP) {
-      const RP = JP.attributes.map((PP => {
+    function de(ee, Qe) {
+      const je = Qe.attributes.map((ee => {
         let {
-          kind: JP,
-          data: RP,
-          size: AP,
-          byteOffset: fP,
-          byteStride: sP,
-          normalized: SP
-        } = PP;
+          kind: Qe,
+          data: je,
+          size: le,
+          byteOffset: Me,
+          byteStride: ae,
+          normalized: Re
+        } = ee;
         return {
-          kind: JP,
-          data: RP,
-          offset: fP,
-          stride: sP,
-          components: AP,
-          glType: 5120 + KP.indexOf(RP.constructor),
-          isNormalized: SP
+          kind: Qe,
+          data: je,
+          offset: Me,
+          stride: ae,
+          components: le,
+          glType: 5120 + be.indexOf(je.constructor),
+          isNormalized: Re
         }
       }));
-      return new OP.g(RP, JP.indices, JP.totalVertices, ...eP(PP.position, RP))
+      return new Le.d(je, Qe.indices, Qe.totalVertices, ...He(ee.position, je))
     }
 
-    function QP(PP) {
-      const JP = PP.lastIndexOf("/");
-      return JP < 0 ? PP : PP.substring(JP + 1)
+    function ke(ee) {
+      const Qe = ee.lastIndexOf("/");
+      return Qe < 0 ? ee : ee.substring(Qe + 1)
     }
 
-    function CP(PP) {
-      const JP = PP.lastIndexOf("/");
-      return JP < 0 ? "" : PP.substring(0, JP + 1)
+    function Oe(ee) {
+      const Qe = ee.lastIndexOf("/");
+      return Qe < 0 ? "" : ee.substring(0, Qe + 1)
     }
 
-    function MP(PP) {
-      return PP.name || `node${PP.index}`
+    function Xe(ee) {
+      return ee.name || `node${ee.index}`
     }
-    const UP = {
+    const xe = {
         rotation: [0, 1, 0, 0],
         scale: [1, 1, -1]
       },
-      tP = {
+      Ee = {
         9728: 12,
         9729: 2,
         9984: 9,
         9985: 11,
         9986: 10
       },
-      bP = {
+      Ve = {
         9728: 1,
         9729: 7,
         9984: 4,
@@ -484,353 +484,353 @@ export const modules = {
         9987: 6
       };
 
-    function VP(PP) {
-      var JP, RP, AP, fP;
-      const sP = null !== (JP = PP.minFilter) && void 0 !== JP ? JP : 9987;
-      return 9729 === (null !== (RP = PP.magFilter) && void 0 !== RP ? RP : 9729) ? null !== (AP = tP[sP]) && void 0 !== AP ? AP : 3 : null !== (fP = bP[sP]) && void 0 !== fP ? fP : 4
+    function ue(ee) {
+      var Qe, je, le, Me;
+      const ae = null !== (Qe = ee.minFilter) && void 0 !== Qe ? Qe : 9987;
+      return 9729 === (null !== (je = ee.magFilter) && void 0 !== je ? je : 9729) ? null !== (le = Ee[ae]) && void 0 !== le ? le : 3 : null !== (Me = Ve[ae]) && void 0 !== Me ? Me : 4
     }
-    const EP = {
+    const Ze = {
       33071: 0,
       33648: 2
     };
 
-    function uP(PP) {
-      var JP;
-      return null !== (JP = EP[null !== PP && void 0 !== PP ? PP : 10497]) && void 0 !== JP ? JP : 1
+    function De(ee) {
+      var Qe;
+      return null !== (Qe = Ze[null !== ee && void 0 !== ee ? ee : 10497]) && void 0 !== Qe ? Qe : 1
     }
 
-    function PJ(PP) {
-      return 9728 === PP.minFilter || 9729 === PP.minFilter
+    function eQ(ee) {
+      return 9728 === ee.minFilter || 9729 === ee.minFilter
     }
 
-    function JJ(PP) {
-      var JP, RP, AP;
-      const fP = Float64Array.from(null !== (JP = PP.scale) && void 0 !== JP ? JP : [1, 1, 1]);
-      return PP.hasCamera && (fP[0] = -1), {
-        translation: Float64Array.from(null !== (RP = PP.translation) && void 0 !== RP ? RP : [0, 0, 0]),
-        rotation: Float64Array.from(null !== (AP = PP.rotation) && void 0 !== AP ? AP : [0, 0, 0, 1]),
-        scale: fP
+    function QQ(ee) {
+      var Qe, je, le;
+      const Me = Float64Array.from(null !== (Qe = ee.scale) && void 0 !== Qe ? Qe : [1, 1, 1]);
+      return ee.hasCamera && (Me[0] = -1), {
+        translation: Float64Array.from(null !== (je = ee.translation) && void 0 !== je ? je : [0, 0, 0]),
+        rotation: Float64Array.from(null !== (le = ee.rotation) && void 0 !== le ? le : [0, 0, 0, 1]),
+        scale: Me
       }
     }
 
-    function RJ(PP, JP) {
+    function jQ(ee, Qe) {
       let {
-        translation: RP,
-        rotation: AP,
-        scale: fP
-      } = PP;
-      const sP = new Float32Array(16);
-      return (0, mP.e)(fP, 0, AP, 0, RP, 0, sP), JP && (0, mP.n)(sP, JP, 0, sP), sP
+        translation: je,
+        rotation: le,
+        scale: Me
+      } = ee;
+      const ae = new Float32Array(16);
+      return (0, ze.e)(Me, 0, le, 0, je, 0, ae), Qe && (0, ze.n)(ae, Qe, 0, ae), ae
     }
-    class AJ {
-      constructor(PP, JP, RP, AP) {
-        this.model = PP, this.decode = JP, this.fileInfo = RP, this.uniqueRootUrl = AP, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
-        const fP = new Set,
-          sP = (JP, RP) => {
-            const AP = PP.nodes[JP];
-            if (this.parents.has(AP)) throw new rP.l(`/nodes/${JP}: Invalid recursive node hierarchy`);
-            this.parents.set(AP, RP);
-            const SP = null === AP.mesh ? [] : PP.meshes[AP.mesh].primitives,
-              GP = SP.map((PP => {
-                const JP = SP.length > 1;
+    class lQ {
+      constructor(ee, Qe, je, le) {
+        this.model = ee, this.decode = Qe, this.fileInfo = je, this.uniqueRootUrl = le, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
+        const Me = new Set,
+          ae = (Qe, je) => {
+            const le = ee.nodes[Qe];
+            if (this.parents.has(le)) throw new Te.k(`/nodes/${Qe}: Invalid recursive node hierarchy`);
+            this.parents.set(le, je);
+            const Re = null === le.mesh ? [] : ee.meshes[le.mesh].primitives,
+              ne = Re.map((ee => {
+                const Qe = Re.length > 1;
                 return {
-                  name: JP ? `${MP(AP)}_primitive${PP.index}` : MP(AP),
-                  node: AP,
-                  primitive: PP,
-                  part: JP,
+                  name: Qe ? `${Xe(le)}_primitive${ee.index}` : Xe(le),
+                  node: le,
+                  primitive: ee,
+                  part: Qe,
                   geometry: null
                 }
               }));
-            this.uses.set(AP, GP);
-            const lP = null !== AP.mesh && fP.has(AP.mesh);
-            fP.add(AP.mesh), this.own.set(AP, lP ? [] : GP);
-            for (const PP of AP.children) sP(PP, AP)
+            this.uses.set(le, ne);
+            const Ye = null !== le.mesh && Me.has(le.mesh);
+            Me.add(le.mesh), this.own.set(le, Ye ? [] : ne);
+            for (const ee of le.children) ae(ee, le)
           };
-        for (const SP of PP.rootNodes) sP(SP, null);
-        this.primitives = PP.nodes.flatMap((PP => {
-          var JP;
-          return null !== (JP = this.own.get(PP)) && void 0 !== JP ? JP : []
+        for (const Re of ee.rootNodes) ae(Re, null);
+        this.primitives = ee.nodes.flatMap((ee => {
+          var Qe;
+          return null !== (Qe = this.own.get(ee)) && void 0 !== Qe ? Qe : []
         }))
       }
       decodeGeometries() {
-        const PP = new Map;
-        return Promise.all(this.primitives.map((async JP => {
+        const ee = new Map;
+        return Promise.all(this.primitives.map((async Qe => {
           const {
-            primitive: RP
-          } = JP, AP = RP.draco;
-          let fP = AP ? PP.get(AP.bufferView.index) : Promise.resolve(dP(RP));
-          fP || (fP = cP(RP, this.decode).then((PP => BP(RP, PP))), PP.set(AP.bufferView.index, fP)), JP.geometry = await fP
+            primitive: je
+          } = Qe, le = je.draco;
+          let Me = le ? ee.get(le.bufferView.index) : Promise.resolve(se(je));
+          Me || (Me = We(je, this.decode).then((ee => de(je, ee))), ee.set(le.bufferView.index, Me)), Qe.geometry = await Me
         })))
       }
-      parentOf(PP) {
-        var JP;
-        return null !== (JP = this.parents.get(PP)) && void 0 !== JP ? JP : null
+      parentOf(ee) {
+        var Qe;
+        return null !== (Qe = this.parents.get(ee)) && void 0 !== Qe ? Qe : null
       }
-      meshesUnder(PP) {
-        const JP = this.model.nodes.filter((PP => this.uses.has(PP)));
-        for (const AP of JP) {
-          const JP = this.uses.get(AP),
-            RP = JP.find((JP => JP.name === PP));
-          if (RP) return 1 === JP.length ? this.subtree(AP) : this.own.get(AP).includes(RP) ? [RP] : []
+      meshesUnder(ee) {
+        const Qe = this.model.nodes.filter((ee => this.uses.has(ee)));
+        for (const le of Qe) {
+          const Qe = this.uses.get(le),
+            je = Qe.find((Qe => Qe.name === ee));
+          if (je) return 1 === Qe.length ? this.subtree(le) : this.own.get(le).includes(je) ? [je] : []
         }
-        const RP = JP.find((JP => 1 !== this.uses.get(JP).length && MP(JP) === PP));
-        return RP ? this.subtree(RP) : null
+        const je = Qe.find((Qe => 1 !== this.uses.get(Qe).length && Xe(Qe) === ee));
+        return je ? this.subtree(je) : null
       }
-      subtree(PP) {
-        return [...this.own.get(PP), ...PP.children.flatMap((PP => this.subtree(this.model.nodes[PP])))]
+      subtree(ee) {
+        return [...this.own.get(ee), ...ee.children.flatMap((ee => this.subtree(this.model.nodes[ee])))]
       }
-      worldMatrix(PP, JP, RP) {
-        let AP = RJ(JJ(JP ? UP : {}), null);
-        const fP = [];
-        for (let SP = PP.part ? PP.node : this.parentOf(PP.node); SP; SP = this.parentOf(SP)) fP.unshift(SP);
-        for (const SP of fP) AP = RJ(JJ(SP), AP);
-        const sP = JJ(PP.part ? {} : PP.node);
-        return void 0 !== RP && sP.scale.fill(RP), RJ(sP, AP)
+      worldMatrix(ee, Qe, je) {
+        let le = jQ(QQ(Qe ? xe : {}), null);
+        const Me = [];
+        for (let Re = ee.part ? ee.node : this.parentOf(ee.node); Re; Re = this.parentOf(Re)) Me.unshift(Re);
+        for (const Re of Me) le = jQ(QQ(Re), le);
+        const ae = QQ(ee.part ? {} : ee.node);
+        return void 0 !== je && ae.scale.fill(je), jQ(ae, le)
       }
-      floats(PP) {
+      floats(ee) {
         const {
-          vertexAttributes: JP,
-          vertexCount: RP
-        } = PP.geometry;
-        return new Map(JP.map((PP => [PP.kind, (0, OP.k)(PP, RP)])))
+          vertexAttributes: Qe,
+          vertexCount: je
+        } = ee.geometry;
+        return new Map(Qe.map((ee => [ee.kind, (0, Le.f)(ee, je)])))
       }
-      imageUrl(PP) {
-        return function(PP, JP, RP) {
+      imageUrl(ee) {
+        return function(ee, Qe, je) {
           let {
-            name: AP
-          } = JP;
-          return `data:${PP}${AP}#image${RP}`
-        }(this.uniqueRootUrl, this.fileInfo, PP)
+            name: le
+          } = Qe;
+          return `data:${ee}${le}#image${je}`
+        }(this.uniqueRootUrl, this.fileInfo, ee)
       }
-      textureDesc(PP, JP) {
-        var RP;
+      textureDesc(ee, Qe) {
+        var je;
         let {
-          texture: AP,
-          transform: fP
-        } = PP;
+          texture: le,
+          transform: Me
+        } = ee;
         const {
-          sampler: sP,
-          image: SP
-        } = this.model.textures[AP], {
-          bufferView: GP,
-          mimeType: lP,
-          name: wP
-        } = this.model.images[SP], IP = fP && {
-          ...fP.offset ? {
-            uOffset: fP.offset[0],
-            vOffset: fP.offset[1]
+          sampler: ae,
+          image: Re
+        } = this.model.textures[le], {
+          bufferView: ne,
+          mimeType: Ye,
+          name: re
+        } = this.model.images[Re], oe = Me && {
+          ...Me.offset ? {
+            uOffset: Me.offset[0],
+            vOffset: Me.offset[1]
           } : {},
           uRotationCenter: 0,
           vRotationCenter: 0,
-          ...fP.rotation ? {
-            wAng: -fP.rotation
+          ...Me.rotation ? {
+            wAng: -Me.rotation
           } : {},
-          ...fP.scale ? {
-            uScale: fP.scale[0],
-            vScale: fP.scale[1]
+          ...Me.scale ? {
+            uScale: Me.scale[0],
+            vScale: Me.scale[1]
           } : {}
         };
         return {
-          url: this.imageUrl(SP),
-          noMipmap: PJ(sP),
+          url: this.imageUrl(Re),
+          noMipmap: eQ(ae),
           invertY: !1,
-          samplingMode: VP(sP),
+          samplingMode: ue(ae),
           data: {
-            bytes: GP.bytes,
-            mimeType: lP,
-            label: wP,
-            context: `/textures/${AP}`
+            bytes: ne.bytes,
+            mimeType: Ye,
+            label: re,
+            context: `/textures/${le}`
           },
           sets: {
-            wrapU: uP(sP.wrapS),
-            wrapV: uP(sP.wrapT),
-            ...IP,
-            coordinatesIndex: null !== (RP = null === fP || void 0 === fP ? void 0 : fP.texCoord) && void 0 !== RP ? RP : 0,
-            hasAlpha: JP
+            wrapU: De(ae.wrapS),
+            wrapV: De(ae.wrapT),
+            ...oe,
+            coordinatesIndex: null !== (je = null === Me || void 0 === Me ? void 0 : Me.texCoord) && void 0 !== je ? je : 0,
+            hasAlpha: Qe
           }
         }
       }
     }
-    async function fJ(PP, JP, RP, AP, fP, sP) {
-      let SP = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-      const GP = function(PP, JP, RP) {
-          return "string" !== typeof JP ? {
+    async function MQ(ee, Qe, je, le, Me, ae) {
+      let Re = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+      const ne = function(ee, Qe, je) {
+          return "string" !== typeof Qe ? {
             url: "",
-            rootUrl: PP,
-            name: RP()
-          } : JP ? JP.startsWith("data:") ? {
-            url: JP,
-            rootUrl: PP,
+            rootUrl: ee,
+            name: je()
+          } : Qe ? Qe.startsWith("data:") ? {
+            url: Qe,
+            rootUrl: ee,
             name: ""
-          } : PP ? {
-            url: PP + JP,
-            rootUrl: PP,
-            name: JP
+          } : ee ? {
+            url: ee + Qe,
+            rootUrl: ee,
+            name: Qe
           } : {
-            url: JP,
-            rootUrl: CP(JP),
-            name: QP(JP)
+            url: Qe,
+            rootUrl: Oe(Qe),
+            name: ke(Qe)
           } : {
-            url: PP,
-            rootUrl: CP(PP),
-            name: QP(PP)
+            url: ee,
+            rootUrl: Oe(ee),
+            name: ke(ee)
           }
-        }(RP, PP, fP),
-        lP = {};
-      JP.addPendingData(lP);
+        }(je, ee, Me),
+        Ye = {};
+      Qe.addPendingData(Ye);
       try {
-        const RP = NP(await async function(PP, JP) {
-            return "string" !== typeof JP ? JP : PP.url.startsWith("data:") ? (0, rP.u)(PP.url) : await (0, rP.v)(PP.url)
-          }(GP, PP)),
-          lP = new AJ(RP, AP, GP, function(PP, JP) {
+        const je = Je(await async function(ee, Qe) {
+            return "string" !== typeof Qe ? Qe : ee.url.startsWith("data:") ? (0, Te.u)(ee.url) : await (0, Te.x)(ee.url)
+          }(ne, ee)),
+          Ye = new lQ(je, le, ne, function(ee, Qe) {
             let {
-              rootUrl: RP,
-              name: AP
-            } = PP;
-            return !RP.startsWith("file:") && AP ? RP : `${RP}${JP()}/`
-          }(GP, fP));
-        return await sP(lP), JP.importedMeshesFiles && (JP.loadingPluginName = "JC", SP && JP.importedMeshesFiles.push(GP.url)), lP
+              rootUrl: je,
+              name: le
+            } = ee;
+            return !je.startsWith("file:") && le ? je : `${je}${Qe()}/`
+          }(ne, Me));
+        return await ae(Ye), Qe.importedMeshesFiles && (Qe.loadingPluginName = "Rk", Re && Qe.importedMeshesFiles.push(ne.url)), Ye
       } finally {
-        JP.removePendingData(lP)
+        Qe.removePendingData(Ye)
       }
     }
-    var sJ = RP(41397),
-      SJ = RP(41252),
-      GJ = RP(41816);
+    var aQ = je(41346),
+      RQ = je(41208),
+      nQ = je(41772);
 
-    function lJ(PP) {
-      if (null === PP || void 0 === PP || !PP.min || !PP.max) return null;
-      const [JP, RP, AP] = PP.min, [fP, sP, SP] = PP.max, {
-        BoundingInfo: GP,
-        Cy: lP
-      } = (0, sJ.c)();
-      return new GP(new lP(JP, RP, AP), new lP(fP, sP, SP))
+    function YQ(ee) {
+      if (null === ee || void 0 === ee || !ee.min || !ee.max) return null;
+      const [Qe, je, le] = ee.min, [Me, ae, Re] = ee.max, {
+        BoundingInfo: ne,
+        Qf: Ye
+      } = (0, aQ.e)();
+      return new ne(new Ye(Qe, je, le), new Ye(Me, ae, Re))
     }
 
-    function wJ(PP) {
-      (0, SJ.f)(PP) || (PP.geometry && PP.geometry.useBoundingInfoFromGeometry ? PP._updateBoundingInfo() : PP.refreshBoundingInfo(!0, !0))
+    function rQ(ee) {
+      (0, RQ.h)(ee) || (ee.geometry && ee.geometry.useBoundingInfoFromGeometry ? ee._updateBoundingInfo() : ee.refreshBoundingInfo(!0, !0))
     }
-    class IJ {
-      constructor(PP, JP) {
-        this.Rp = PP, this.decode = JP, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
+    class oQ {
+      constructor(ee, Qe) {
+        this.KN = ee, this.decode = Qe, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
       }
-      viewBytes(PP) {
-        let JP = this.viewData.get(PP.index);
-        return JP || (JP = this.bufferData.then((() => PP.bytes)), this.viewData.set(PP.index, JP)), JP
+      viewBytes(ee) {
+        let Qe = this.viewData.get(ee.index);
+        return Qe || (Qe = this.bufferData.then((() => ee.bytes)), this.viewData.set(ee.index, Qe)), Qe
       }
-      viewBuffer(PP) {
-        let JP = this.viewBuffers.get(PP.index);
-        return JP || (JP = this.viewBytes(PP).then((PP => new((0, sJ.c)().Ig)(this.Rp.Ky(), PP, !1))), this.viewBuffers.set(PP.index, JP)), JP
+      viewBuffer(ee) {
+        let Qe = this.viewBuffers.get(ee.index);
+        return Qe || (Qe = this.viewBytes(ee).then((ee => new((0, aQ.e)().AK)(this.KN.Dw(), ee, !1))), this.viewBuffers.set(ee.index, Qe)), Qe
       }
-      vertexBuffer(PP, JP) {
+      vertexBuffer(ee, Qe) {
         const {
-          kind: RP,
-          data: AP
-        } = JP, fP = `${PP.index}:${RP}`;
-        let sP = this.vertexBuffers.get(fP);
-        if (!sP) {
-          const SP = PP.bufferView;
-          sP = SP ? this.viewBuffer(SP).then((PP => this.layoutVertexBuffer(PP, JP))) : Promise.resolve(AP).then((PP => new((0, sJ.c)().VertexBuffer)(this.Rp.Ky(), PP, RP, !1))), this.vertexBuffers.set(fP, sP)
+          kind: je,
+          data: le
+        } = Qe, Me = `${ee.index}:${je}`;
+        let ae = this.vertexBuffers.get(Me);
+        if (!ae) {
+          const Re = ee.bufferView;
+          ae = Re ? this.viewBuffer(Re).then((ee => this.layoutVertexBuffer(ee, Qe))) : Promise.resolve(le).then((ee => new((0, aQ.e)().VertexBuffer)(this.KN.Dw(), ee, je, !1))), this.vertexBuffers.set(Me, ae)
         }
-        return sP
+        return ae
       }
-      layoutVertexBuffer(PP, JP) {
+      layoutVertexBuffer(ee, Qe) {
         let {
-          kind: RP,
-          offset: AP,
-          stride: fP,
-          components: sP,
-          glType: SP,
-          isNormalized: GP
-        } = JP;
-        const lP = this.Rp.Ky();
-        return new((0, sJ.c)().VertexBuffer)(lP, PP, RP, !1, void 0, fP, void 0, AP, sP, SP, GP, !0, void 0, !0)
+          kind: je,
+          offset: le,
+          stride: Me,
+          components: ae,
+          glType: Re,
+          isNormalized: ne
+        } = Qe;
+        const Ye = this.KN.Dw();
+        return new((0, aQ.e)().VertexBuffer)(Ye, ee, je, !1, void 0, Me, void 0, le, ae, Re, ne, !0, void 0, !0)
       }
-      load(PP, JP, RP) {
-        const AP = (0, SJ.f)(RP),
-          fP = PP => {
-            AP || (RP._delayInfo = RP._delayInfo || [], -1 === RP._delayInfo.indexOf(PP) && RP._delayInfo.push(PP))
+      load(ee, Qe, je) {
+        const le = (0, RQ.h)(je),
+          Me = ee => {
+            le || (je._delayInfo = je._delayInfo || [], -1 === je._delayInfo.indexOf(ee) && je._delayInfo.push(ee))
           },
-          sP = JP.draco;
-        if (sP) {
-          for (const PP in sP.attributeIds) fP(PP);
-          let SP = this.dracoGeometry.get(sP.bufferView.index);
-          return SP || (SP = this.viewBytes(sP.bufferView).then((async () => {
-            let fP;
+          ae = Qe.draco;
+        if (ae) {
+          for (const ee in ae.attributeIds) Me(ee);
+          let Re = this.dracoGeometry.get(ae.bufferView.index);
+          return Re || (Re = this.viewBytes(ae.bufferView).then((async () => {
+            let Me;
             try {
-              fP = await cP(JP, this.decode)
-            } catch (lP) {
-              throw new rP.l(`${PP}: ${lP instanceof Error?lP.message:String(lP)}`)
+              Me = await We(Qe, this.decode)
+            } catch (Ye) {
+              throw new Te.k(`${ee}: ${Ye instanceof Error?Ye.message:String(Ye)}`)
             }
-            const sP = BP(JP, fP);
-            if (AP) return sP;
-            const SP = lJ(JP.position),
-              GP = new((0, sJ.c)().MirroredGeometry)(RP.name, this.Rp);
-            SP && (GP._boundingInfo = SP, GP.useBoundingInfoFromGeometry = !0), sP.indexData && GP.setIndices(sP.indexData);
-            for (const PP of sP.vertexAttributes) GP.setVerticesBuffer(this.layoutVertexBuffer(PP.data, PP), sP.vertexCount);
-            return GP.link(sP), GP
-          })), this.dracoGeometry.set(sP.bufferView.index, SP)), SP
+            const ae = de(Qe, Me);
+            if (le) return ae;
+            const Re = YQ(Qe.position),
+              ne = new((0, aQ.e)().MirroredGeometry)(je.name, this.KN);
+            Re && (ne._boundingInfo = Re, ne.useBoundingInfoFromGeometry = !0), ae.indexData && ne.setIndices(ae.indexData);
+            for (const ee of ae.vertexAttributes) ne.setVerticesBuffer(this.layoutVertexBuffer(ee.data, ee), ae.vertexCount);
+            return ne.link(ae), ne
+          })), this.dracoGeometry.set(ae.bufferView.index, Re)), Re
         }
-        const SP = [],
-          GP = dP(JP);
-        if (AP) return RP.isUnIndexed = !GP.indexData, RP.hasVertexAlpha = (0, GJ.d)(JP), Promise.resolve(GP);
-        const lP = new((0, sJ.c)().MirroredGeometry)(RP.name, this.Rp),
+        const Re = [],
+          ne = se(Qe);
+        if (le) return je.isUnIndexed = !ne.indexData, je.hasVertexAlpha = (0, nQ.h)(Qe), Promise.resolve(ne);
+        const Ye = new((0, aQ.e)().MirroredGeometry)(je.name, this.KN),
           {
-            indexData: wP
-          } = GP;
-        wP ? SP.push(this.viewBytes(JP.indices.bufferView).then((() => {
-          lP.setIndices(wP)
-        }))) : RP.isUnIndexed = !0;
-        for (const [IP, {
-            kind: gP,
-            accessor: jP
-          }] of JP.attributes.entries()) fP(gP), SP.push(this.vertexBuffer(jP, GP.vertexAttributes[IP]).then((PP => {
-          if ("position" === PP.getKind()) {
-            const PP = lJ(jP);
-            PP && (lP._boundingInfo = PP, lP.useBoundingInfoFromGeometry = !0)
+            indexData: re
+          } = ne;
+        re ? Re.push(this.viewBytes(Qe.indices.bufferView).then((() => {
+          Ye.setIndices(re)
+        }))) : je.isUnIndexed = !0;
+        for (const [oe, {
+            kind: Ke,
+            accessor: ie
+          }] of Qe.attributes.entries()) Me(Ke), Re.push(this.vertexBuffer(ie, ne.vertexAttributes[oe]).then((ee => {
+          if ("position" === ee.getKind()) {
+            const ee = YQ(ie);
+            ee && (Ye._boundingInfo = ee, Ye.useBoundingInfoFromGeometry = !0)
           }
-          lP.setVerticesBuffer(PP, GP.vertexCount)
+          Ye.setVerticesBuffer(ee, ne.vertexCount)
         })));
-        return (0, GJ.d)(JP) && (RP.hasVertexAlpha = !0), Promise.all(SP).then((() => (lP.link(GP), lP)))
+        return (0, nQ.h)(Qe) && (je.hasVertexAlpha = !0), Promise.all(Re).then((() => (Ye.link(ne), Ye)))
       }
     }
-    var gJ, jJ = RP(41176),
-      vJ = RP(40965),
-      yJ = RP(41827),
-      zJ = RP(41079),
-      pJ = RP(41148),
-      xJ = RP(3016),
-      LJ = RP(41117);
+    var KQ, iQ = je(41143),
+      AQ = je(40907),
+      wQ = je(41784),
+      fQ = je(41032),
+      NQ = je(41113),
+      PQ = je(2981),
+      mQ = je(41080);
 
-    function HJ(PP, JP) {
-      PP.metadata = PP.metadata || {};
-      const RP = PP._internalMetadata = PP._internalMetadata || {},
-        AP = RP.JC = RP.JC || {};
-      (AP.pointers = AP.pointers || []).push(JP)
+    function pQ(ee, Qe) {
+      ee.metadata = ee.metadata || {};
+      const je = ee._internalMetadata = ee._internalMetadata || {},
+        le = je.Rk = je.Rk || {};
+      (le.pointers = le.pointers || []).push(Qe)
     }
 
-    function ZJ(PP, JP) {
-      if (JP && Object.keys(JP).length > 0) {
-        const RP = PP.metadata = PP.metadata || {};
-        (RP.JC = RP.JC || {}).extras = JP
+    function cQ(ee, Qe) {
+      if (Qe && Object.keys(Qe).length > 0) {
+        const je = ee.metadata = ee.metadata || {};
+        (je.Rk = je.Rk || {}).extras = Qe
       }
     }
 
-    function nJ(PP, JP) {
-      JP.position = PP.translation ? vJ.Cy.FromArray(PP.translation) : vJ.Cy.Zero(), JP.rotationQuaternion = PP.rotation ? vJ.Quaternion.FromArray(PP.rotation) : vJ.Quaternion.Identity(), JP.rg = PP.scale ? vJ.Cy.FromArray(PP.scale) : vJ.Cy.One()
+    function vQ(ee, Qe) {
+      Qe.position = ee.translation ? AQ.Qf.FromArray(ee.translation) : AQ.Qf.Zero(), Qe.rotationQuaternion = ee.rotation ? AQ.Quaternion.FromArray(ee.rotation) : AQ.Quaternion.Identity(), Qe.JK = ee.scale ? AQ.Qf.FromArray(ee.scale) : AQ.Qf.One()
     }
-    class DJ {
-      constructor(PP, JP) {
-        if (this.Rp = PP, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, JP) {
-          const JP = PP.Ky(),
-            RP = PP.PU.add((() => {
+    class SQ {
+      constructor(ee, Qe) {
+        if (this.KN = ee, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, Qe) {
+          const Qe = ee.Dw(),
+            je = ee.sE.add((() => {
               this.dispose()
             })),
-            AP = JP.ey.add((() => {
-              for (const PP of [...this.geometries, ...this.meshes, ...this.textures]) PP._rebuild()
+            le = Qe.Zw.add((() => {
+              for (const ee of [...this.geometries, ...this.meshes, ...this.textures]) ee._rebuild()
             }));
           this.release = () => {
-            PP.PU.remove(RP), JP.ey.remove(AP)
+            ee.sE.remove(je), Qe.Zw.remove(le)
           }
         }
       }
@@ -840,252 +840,252 @@ export const modules = {
       addAllToScene() {
         if (this.release) {
           this.release(), this.release = null;
-          for (const PP of this.meshes) this.Rp.JGP(PP);
-          for (const PP of this.materials) this.Rp.addMaterial(PP);
-          for (const PP of this.geometries) this.Rp.addGeometry(PP);
-          for (const PP of this.transformNodes) this.Rp.addTransformNode(PP);
-          for (const PP of this.textures) this.Rp.addTexture(PP)
+          for (const ee of this.meshes) this.KN.dRe(ee);
+          for (const ee of this.materials) this.KN.addMaterial(ee);
+          for (const ee of this.geometries) this.KN.addGeometry(ee);
+          for (const ee of this.transformNodes) this.KN.addTransformNode(ee);
+          for (const ee of this.textures) this.KN.addTexture(ee)
         }
       }
       dispose() {
-        var PP;
-        for (const JP of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
-          for (const PP of JP.slice()) PP.dispose();
-          JP.length = 0
+        var ee;
+        for (const Qe of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
+          for (const ee of Qe.slice()) ee.dispose();
+          Qe.length = 0
         }
-        null === (PP = this.release) || void 0 === PP || PP.call(this), this.release = null
+        null === (ee = this.release) || void 0 === ee || ee.call(this), this.release = null
       }
     }
-    class TJ {
-      constructor(PP, JP, RP, AP, fP, sP, SP) {
-        this.asset = PP, this.Rp = JP, this.tree = RP, this.geometryData = fP, this.materials = sP, this.lite = SP, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = AP ? RP : null
+    class hQ {
+      constructor(ee, Qe, je, le, Me, ae, Re) {
+        this.asset = ee, this.KN = Qe, this.tree = je, this.geometryData = Me, this.materials = ae, this.lite = Re, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = le ? je : null
       }
-      create(PP) {
-        if (this.lite) return PP();
-        const JP = this.Rp;
-        JP._blockEntityCollection = !!this.container;
+      create(ee) {
+        if (this.lite) return ee();
+        const Qe = this.KN;
+        Qe._blockEntityCollection = !!this.container;
         try {
-          const JP = PP();
-          return this.container && (JP._parentContainer = this.container), JP
+          const Qe = ee();
+          return this.container && (Qe._parentContainer = this.container), Qe
         } finally {
-          JP._blockEntityCollection = !1
+          Qe._blockEntityCollection = !1
         }
       }
-      node(PP, JP) {
-        return this.create((() => this.lite ? JP ? (0, yJ.h)(this.lite, PP) : (0, yJ.q)(this.lite, PP) : JP ? new((0, sJ.c)().Mesh)(PP, this.Rp) : new((0, sJ.c)().TransformNode)(PP, this.Rp)))
+      node(ee, Qe) {
+        return this.create((() => this.lite ? Qe ? (0, wQ.e)(this.lite, ee) : (0, wQ.s)(this.lite, ee) : Qe ? new((0, aQ.e)().Mesh)(ee, this.KN) : new((0, aQ.e)().TransformNode)(ee, this.KN)))
       }
       async load() {
-        var PP;
+        var ee;
         this.asset.model.json.nodes && this.createRoot();
-        const JP = this.lite ? null : this.Rp,
-          RP = null !== (PP = null === JP || void 0 === JP ? void 0 : JP.blockMaterialDirtyMechanism) && void 0 !== PP && PP;
-        let AP;
-        JP && (JP.blockMaterialDirtyMechanism = !0);
+        const Qe = this.lite ? null : this.KN,
+          je = null !== (ee = null === Qe || void 0 === Qe ? void 0 : Qe.blockMaterialDirtyMechanism) && void 0 !== ee && ee;
+        let le;
+        Qe && (Qe.blockMaterialDirtyMechanism = !0);
         try {
-          AP = this.loadScene()
+          le = this.loadScene()
         } finally {
-          null === JP || void 0 === JP || JP._forceBlockMaterialDirtyMechanism(RP)
+          null === Qe || void 0 === Qe || Qe._forceBlockMaterialDirtyMechanism(je)
         }
-        await AP;
+        await le;
         const {
-          root: fP,
-          tree: sP
+          root: Me,
+          tree: ae
         } = this;
-        fP && (fP.lD(!0), sP.meshes.push(fP), sP.rootNodes.push(fP));
-        for (const GP of this.asset.model.nodes) {
-          const PP = this.nodeObjects.get(GP.index);
-          PP && ["TransformNode", "LiteNode"].includes(PP.getClassName()) && sP.transformNodes.push(PP);
-          for (const JP of null !== (SP = this.nodePrimitives.get(GP.index)) && void 0 !== SP ? SP : []) {
-            var SP;
-            sP.meshes.push(JP);
-            const PP = JP.geometry;
-            PP && !sP.geometries.includes(PP) && sP.geometries.push(PP)
+        Me && (Me.sG(!0), ae.meshes.push(Me), ae.rootNodes.push(Me));
+        for (const ne of this.asset.model.nodes) {
+          const ee = this.nodeObjects.get(ne.index);
+          ee && ["TransformNode", "LiteNode"].includes(ee.getClassName()) && ae.transformNodes.push(ee);
+          for (const Qe of null !== (Re = this.nodePrimitives.get(ne.index)) && void 0 !== Re ? Re : []) {
+            var Re;
+            ae.meshes.push(Qe);
+            const ee = Qe.geometry;
+            ee && !ae.geometries.includes(ee) && ae.geometries.push(ee)
           }
         }
       }
       createRoot() {
-        const PP = this.node("__root__", !0);
-        this.root = PP, PP.lD(!1), this.Rp.useRightHandedSystem || nJ(UP, PP)
+        const ee = this.node("__root__", !0);
+        this.root = ee, ee.sG(!1), this.KN.useRightHandedSystem || vQ(xe, ee)
       }
       loadScene() {
-        const PP = [];
-        for (const JP of this.asset.model.rootNodes) PP.push(this.loadNode(this.asset.model.nodes[JP], (PP => {
-          PP.parent = this.root
+        const ee = [];
+        for (const Qe of this.asset.model.rootNodes) ee.push(this.loadNode(this.asset.model.nodes[Qe], (ee => {
+          ee.parent = this.root
         })));
-        return PP.push(Promise.resolve()), Promise.all(PP).then((() => {}))
+        return ee.push(Promise.resolve()), Promise.all(ee).then((() => {}))
       }
-      loadNode(PP, JP) {
-        const RP = `/nodes/${PP.index}`,
-          AP = [],
-          fP = fP => {
-            if (HJ(fP, RP), nJ(PP, fP), PP.hasCamera && !this.Rp.useRightHandedSystem) {
+      loadNode(ee, Qe) {
+        const je = `/nodes/${ee.index}`,
+          le = [],
+          Me = Me => {
+            if (pQ(Me, je), vQ(ee, Me), ee.hasCamera && !this.KN.useRightHandedSystem) {
               const {
-                rg: PP
-              } = fP;
-              PP.set(-1, PP.y, PP.z)
+                JK: ee
+              } = Me;
+              ee.set(-1, ee.y, ee.z)
             }
-            for (const JP of PP.children) AP.push(this.loadNode(this.asset.model.nodes[JP], (PP => {
-              PP.parent = fP
+            for (const Qe of ee.children) le.push(this.loadNode(this.asset.model.nodes[Qe], (ee => {
+              ee.parent = Me
             })));
-            (RP => {
-              ZJ(RP, PP.extras), JP(RP)
-            })(fP)
+            (je => {
+              cQ(je, ee.extras), Qe(je)
+            })(Me)
           };
-        if (null === PP.mesh) {
-          const JP = this.node(MP(PP), !1);
-          this.nodeObjects.set(PP.index, JP), fP(JP)
+        if (null === ee.mesh) {
+          const Qe = this.node(Xe(ee), !1);
+          this.nodeObjects.set(ee.index, Qe), Me(Qe)
         } else {
-          const JP = this.asset.model.meshes[PP.mesh];
-          AP.push(this.loadMesh(`/meshes/${JP.index}`, PP, JP, fP))
+          const Qe = this.asset.model.meshes[ee.mesh];
+          le.push(this.loadMesh(`/meshes/${Qe.index}`, ee, Qe, Me))
         }
-        return Promise.all(AP).then((() => {
-          for (const RP of null !== (JP = this.nodePrimitives.get(PP.index)) && void 0 !== JP ? JP : []) {
-            var JP;
-            wJ(RP)
+        return Promise.all(le).then((() => {
+          for (const je of null !== (Qe = this.nodePrimitives.get(ee.index)) && void 0 !== Qe ? Qe : []) {
+            var Qe;
+            rQ(je)
           }
-          return this.nodeObjects.get(PP.index)
+          return this.nodeObjects.get(ee.index)
         }))
       }
-      loadMesh(PP, JP, RP, AP) {
-        const fP = [],
-          sP = MP(JP);
-        if (1 === RP.primitives.length) {
-          const AP = RP.primitives[0];
-          fP.push(this.loadPrimitive(`${PP}/primitives/${AP.index}`, sP, AP, (PP => {
-            this.nodeObjects.set(JP.index, PP), this.nodePrimitives.set(JP.index, [PP])
+      loadMesh(ee, Qe, je, le) {
+        const Me = [],
+          ae = Xe(Qe);
+        if (1 === je.primitives.length) {
+          const le = je.primitives[0];
+          Me.push(this.loadPrimitive(`${ee}/primitives/${le.index}`, ae, le, (ee => {
+            this.nodeObjects.set(Qe.index, ee), this.nodePrimitives.set(Qe.index, [ee])
           })))
         } else {
-          const AP = this.node(sP, !1);
-          this.nodeObjects.set(JP.index, AP);
-          const SP = [];
-          this.nodePrimitives.set(JP.index, SP);
-          for (const JP of RP.primitives) fP.push(this.loadPrimitive(`${PP}/primitives/${JP.index}`, `${sP}_primitive${JP.index}`, JP, (PP => {
-            PP.parent = AP, SP.push(PP)
+          const le = this.node(ae, !1);
+          this.nodeObjects.set(Qe.index, le);
+          const Re = [];
+          this.nodePrimitives.set(Qe.index, Re);
+          for (const Qe of je.primitives) Me.push(this.loadPrimitive(`${ee}/primitives/${Qe.index}`, `${ae}_primitive${Qe.index}`, Qe, (ee => {
+            ee.parent = le, Re.push(ee)
           })))
         }
-        const SP = this.nodeObjects.get(JP.index);
-        return AP(SP), Promise.all(fP).then((() => SP))
+        const Re = this.nodeObjects.get(Qe.index);
+        return le(Re), Promise.all(Me).then((() => Re))
       }
-      loadPrimitive(PP, JP, RP, AP) {
-        const fP = [],
-          sP = this.node(JP, !0);
-        if (sP.sideOrientation = this.Rp.useRightHandedSystem ? zJ.d.CounterClockWiseSideOrientation : zJ.d.ClockWiseSideOrientation, fP.push(this.geometryData.load(PP, RP, sP).then((PP => {
-            if ((0, SJ.f)(sP)) {
-              var JP, RP;
-              const AP = PP;
-              sP.replaceModel(AP, Int32Array.of(0, null !== (JP = null === (RP = AP.indexData) || void 0 === RP ? void 0 : RP.length) && void 0 !== JP ? JP : AP.vertexCount, 0, AP.vertexCount))
-            } else this.create((() => (PP.applyToMesh(sP), PP)))
+      loadPrimitive(ee, Qe, je, le) {
+        const Me = [],
+          ae = this.node(Qe, !0);
+        if (ae.sideOrientation = this.KN.useRightHandedSystem ? fQ.e.CounterClockWiseSideOrientation : fQ.e.ClockWiseSideOrientation, Me.push(this.geometryData.load(ee, je, ae).then((ee => {
+            if ((0, RQ.h)(ae)) {
+              var Qe, je;
+              const le = ee;
+              ae.replaceModel(le, Int32Array.of(0, null !== (Qe = null === (je = le.indexData) || void 0 === je ? void 0 : je.length) && void 0 !== Qe ? Qe : le.vertexCount, 0, le.vertexCount))
+            } else this.create((() => (ee.applyToMesh(ae), ee)))
           }))), this.materials) {
-          const PP = 0 === RP.mode ? zJ.d.PointListDrawMode : zJ.d.TriangleFillMode,
-            JP = null === RP.material ? null : this.asset.model.materials[RP.material];
-          fP.push(this.loadMaterial(JP, PP, (PP => {
-            sP.material = PP
+          const ee = 0 === je.mode ? fQ.e.PointListDrawMode : fQ.e.TriangleFillMode,
+            Qe = null === je.material ? null : this.asset.model.materials[je.material];
+          Me.push(this.loadMaterial(Qe, ee, (ee => {
+            ae.material = ee
           })))
         }
-        return HJ(sP, PP), AP(sP), Promise.all(fP).then((() => sP))
+        return pQ(ae, ee), le(ae), Promise.all(Me).then((() => ae))
       }
-      loadMaterial(PP, JP, RP) {
-        var AP;
-        const fP = `${null!==(AP=null===PP||void 0===PP?void 0:PP.index)&&void 0!==AP?AP:"default"}:${JP}`;
-        let sP = this.materialData.get(fP);
-        return sP || (sP = this.createMaterial(PP, JP), this.materialData.set(fP, sP)), RP(sP.material), sP.promise
+      loadMaterial(ee, Qe, je) {
+        var le;
+        const Me = `${null!==(le=null===ee||void 0===ee?void 0:ee.index)&&void 0!==le?le:"default"}:${Qe}`;
+        let ae = this.materialData.get(Me);
+        return ae || (ae = this.createMaterial(ee, Qe), this.materialData.set(Me, ae)), je(ae.material), ae.promise
       }
-      createMaterial(PP, JP) {
-        const RP = PP ? PP.name || `material${PP.index}` : "__GLTFLoader._default",
+      createMaterial(ee, Qe) {
+        const je = ee ? ee.name || `material${ee.index}` : "__GLTFLoader._default",
           {
-            style: AP,
-            unlit: fP
+            style: le,
+            unlit: Me
           } = this.materials;
-        let sP;
-        const SP = this.create((() => {
-          const SP = (0, LJ.d)({
-            name: RP,
-            Rp: this.Rp,
+        let ae;
+        const Re = this.create((() => {
+          const Re = (0, mQ.c)({
+            name: je,
+            KN: this.KN,
             sets: {
-              ...(0, GJ.c)(this.asset, PP, AP, fP),
-              fillMode: JP
+              ...(0, nQ.d)(this.asset, ee, le, Me),
+              fillMode: Qe
             },
             unrendered: !0
           });
-          return sP = SP.model, SP.mirror
+          return ae = Re.model, Re.mirror
         }));
-        let GP = Promise.resolve();
-        if (PP) {
-          const JP = `/materials/${PP.index}`,
-            AP = sP.diffuseTexture;
-          if (AP && !AP.mirror) GP = new Promise((PP => setTimeout(PP)));
-          else if (AP) {
-            const fP = AP.mirror;
-            fP._parentContainer = this.container, fP.name = `${RP} (Base Color)`, HJ(fP, `${JP}${PP.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(fP), GP = (0, pJ.v)(AP)
+        let ne = Promise.resolve();
+        if (ee) {
+          const Qe = `/materials/${ee.index}`,
+            le = ae.diffuseTexture;
+          if (le && !le.mirror) ne = new Promise((ee => setTimeout(ee)));
+          else if (le) {
+            const Me = le.mirror;
+            Me._parentContainer = this.container, Me.name = `${je} (Base Color)`, pQ(Me, `${Qe}${ee.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(Me), ne = (0, NQ.t)(le)
           }
-          ZJ(SP, PP.extras), HJ(SP, JP)
+          cQ(Re, ee.extras), pQ(Re, Qe)
         }
-        return this.tree.materials.push(SP), {
-          material: SP,
-          promise: GP
+        return this.tree.materials.push(Re), {
+          material: Re,
+          promise: ne
         }
       }
     }
 
-    function hJ() {
-      jJ.f.dracoDecodes = DP.decodes, jJ.f.dracoWorkersStarted = DP.workersStarted, jJ.f.dracoMostWorkers = DP.mostWorkers
+    function GQ() {
+      iQ.d.dracoDecodes = Se.decodes, iQ.d.dracoWorkersStarted = Se.workersStarted, iQ.d.dracoMostWorkers = Se.mostWorkers
     }
-    async function aJ(PP, JP, RP, fP, sP) {
+    async function FQ(ee, Qe, je, Me, ae) {
       try {
-        return await async function(PP, JP, RP, fP, sP, SP) {
-          var GP;
-          let lP;
-          const wP = null === (GP = (0, xJ.h)()) || void 0 === GP ? void 0 : GP.og,
-            IP = null !== wP && void 0 !== wP && wP.jz && JP === wP.YM() ? wP : null,
-            gP = sP && !IP;
-          return await fJ(PP, JP, RP, fP, AP.e, (PP => (lP = new DJ(JP, gP), new TJ(PP, JP, lP, gP, new IJ(JP, fP), SP, IP).load())), !sP), lP
-        }(PP, JP, RP, WP, fP, sP)
+        return await async function(ee, Qe, je, Me, ae, Re) {
+          var ne;
+          let Ye;
+          const re = null === (ne = (0, PQ.i)()) || void 0 === ne ? void 0 : ne.CK,
+            oe = null !== re && void 0 !== re && re.hf && Qe === re.yE() ? re : null,
+            Ke = ae && !oe;
+          return await MQ(ee, Qe, je, Me, le.d, (ee => (Ye = new SQ(Qe, Ke), new hQ(ee, Qe, Ye, Ke, new oQ(Qe, Me), Re, oe).load())), !ae), Ye
+        }(ee, Qe, je, Be, Me, ae)
       } finally {
-        hJ()
+        GQ()
       }
     }
-    async function YJ(PP, JP, RP, fP) {
+    async function gQ(ee, Qe, je, Me) {
       try {
-        return await fJ(PP, JP, RP, WP, AP.e, (PP => fP(PP, new IJ(JP, WP))))
+        return await MQ(ee, Qe, je, Be, le.d, (ee => Me(ee, new oQ(Qe, Be))))
       } finally {
-        hJ()
+        GQ()
       }
     }
-    gJ = GP, xP || (xP = {
-      scriptUrl: new URL(gJ.scriptUrl, location.href).href,
-      wasmBinaryUrl: new URL(gJ.wasmBinaryUrl, location.href).href
+    KQ = ne, Pe || (Pe = {
+      scriptUrl: new URL(KQ.scriptUrl, location.href).href,
+      wasmBinaryUrl: new URL(KQ.wasmBinaryUrl, location.href).href
     })
   },
-  39393: PP => {
-    PP.exports = function(PP, JP, RP, AP) {
-      var fP = self || window;
+  39308: ee => {
+    ee.exports = function(ee, Qe, je, le) {
+      var Me = self || window;
       try {
         try {
-          var sP;
+          var ae;
           try {
-            sP = new fP.Blob([PP])
-          } catch (wP) {
-            (sP = new(fP.BlobBuilder || fP.WebKitBlobBuilder || fP.MozBlobBuilder || fP.MSBlobBuilder)).append(PP), sP = sP.getBlob()
+            ae = new Me.Blob([ee])
+          } catch (re) {
+            (ae = new(Me.BlobBuilder || Me.WebKitBlobBuilder || Me.MozBlobBuilder || Me.MSBlobBuilder)).append(ee), ae = ae.getBlob()
           }
-          var SP = fP.URL || fP.webkitURL,
-            GP = SP.createObjectURL(sP),
-            lP = new fP[JP](GP, RP);
-          return SP.revokeObjectURL(GP), lP
-        } catch (wP) {
-          return new fP[JP]("data:application/javascript,".concat(encodeURIComponent(PP)), RP)
+          var Re = Me.URL || Me.webkitURL,
+            ne = Re.createObjectURL(ae),
+            Ye = new Me[Qe](ne, je);
+          return Re.revokeObjectURL(ne), Ye
+        } catch (re) {
+          return new Me[Qe]("data:application/javascript,".concat(encodeURIComponent(ee)), je)
         }
-      } catch (wP) {
-        if (!AP) throw Error("Inline worker is not supported");
-        return new fP[JP](AP, RP)
+      } catch (re) {
+        if (!le) throw Error("Inline worker is not supported");
+        return new Me[Qe](le, je)
       }
     }
   },
-  57575: (PP, JP, RP) => {
-    PP.exports = RP.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
+  57348: (ee, Qe, je) => {
+    ee.exports = je.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
   },
-  57571: (PP, JP, RP) => {
-    PP.exports = RP.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
+  57354: (ee, Qe, je) => {
+    ee.exports = je.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

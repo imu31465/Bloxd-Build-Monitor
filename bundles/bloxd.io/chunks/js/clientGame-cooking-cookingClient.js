@@ -1,26 +1,26 @@
 export const id = 18;
 export const ids = [18];
 export const modules = {
-  43592: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => fP
+  43549: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      default: () => Me
     });
-    const AP = [
+    const le = [
         [25, 8, 56],
         [25, 8, 54]
       ],
-      fP = function(PP, JP, RP) {
-        let fP;
+      Me = function(ee, Qe, je) {
+        let Me;
         return {
-          onCreate: PP => {
-            fP = PP
+          onCreate: ee => {
+            Me = ee
           },
-          onPlayerAltAction: (PP, JP, RP, sP, SP, GP) => {
-            AP.some((PP => PP[0] === JP && PP[2] === sP)) && fP.openShop(PP, !1)
+          onPlayerAltAction: (ee, Qe, je, ae, Re, ne) => {
+            le.some((ee => ee[0] === Qe && ee[2] === ae)) && Me.openShop(ee, !1)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

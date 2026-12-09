@@ -1,36 +1,36 @@
 export const id = 334;
 export const ids = [334];
 export const modules = {
-  45017: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => TP,
-      f: () => nP,
-      i: () => HP,
-      m: () => ZP,
-      q: () => LP,
-      s: () => xP
+  44909: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => he,
+      h: () => ve,
+      i: () => pe,
+      m: () => ce,
+      p: () => me,
+      t: () => Pe
     });
-    var AP = RP(44574),
-      fP = RP(44646),
-      sP = RP(40968),
-      SP = RP(44680),
-      GP = RP(45023),
-      lP = RP(44902),
-      wP = RP(44597),
-      IP = RP(44897),
-      gP = RP(40988),
-      jP = RP(44884),
-      vP = RP(44875),
-      yP = RP(44919),
-      zP = RP(41014);
-    const pP = {
+    var le = je(44441),
+      Me = je(44513),
+      ae = je(40916),
+      Re = je(44558),
+      ne = je(44912),
+      Ye = je(44770),
+      re = je(44467),
+      oe = je(44764),
+      Ke = je(40933),
+      ie = je(44756),
+      Ae = je(44748),
+      we = je(44788),
+      fe = je(40959);
+    const Ne = {
       effect: null,
       subMesh: null
     };
-    class xP extends IP.c {
-      constructor(PP, JP, RP) {
-        let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        super(PP, JP, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new sP.d, this._cachedWorldViewProjectionMatrix = new sP.d, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = RP, this._options = {
+    class Pe extends oe.e {
+      constructor(ee, Qe, je) {
+        let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        super(ee, Qe, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new ae.b, this._cachedWorldViewProjectionMatrix = new ae.b, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = je, this._options = {
           needAlphaBlending: !1,
           needAlphaTesting: !1,
           attributes: ["position", "normal", "uv"],
@@ -42,14 +42,14 @@ export const modules = {
           storageBuffers: [],
           defines: [],
           useClipPlane: !1,
-          ...AP
+          ...le
         }
       }
       get shaderPath() {
         return this._shaderPath
       }
-      set shaderPath(PP) {
-        this._shaderPath = PP
+      set shaderPath(ee) {
+        this._shaderPath = ee
       }
       get options() {
         return this._options
@@ -66,508 +66,508 @@ export const modules = {
       needAlphaTesting() {
         return this._options.needAlphaTesting
       }
-      _checkUniform(PP) {
-        -1 === this._options.uniforms.indexOf(PP) && this._options.uniforms.push(PP)
+      _checkUniform(ee) {
+        -1 === this._options.uniforms.indexOf(ee) && this._options.uniforms.push(ee)
       }
-      setTexture(PP, JP) {
-        return -1 === this._options.samplers.indexOf(PP) && this._options.samplers.push(PP), this._textures[PP] = JP, this
+      setTexture(ee, Qe) {
+        return -1 === this._options.samplers.indexOf(ee) && this._options.samplers.push(ee), this._textures[ee] = Qe, this
       }
-      setInternalTexture(PP, JP) {
-        return -1 === this._options.samplers.indexOf(PP) && this._options.samplers.push(PP), this._internalTextures[PP] = JP, this
+      setInternalTexture(ee, Qe) {
+        return -1 === this._options.samplers.indexOf(ee) && this._options.samplers.push(ee), this._internalTextures[ee] = Qe, this
       }
-      removeTexture(PP) {
-        delete this._textures[PP]
+      removeTexture(ee) {
+        delete this._textures[ee]
       }
-      setTextureArray(PP, JP) {
-        return -1 === this._options.samplers.indexOf(PP) && this._options.samplers.push(PP), this._checkUniform(PP), this._textureArrays[PP] = JP, this
+      setTextureArray(ee, Qe) {
+        return -1 === this._options.samplers.indexOf(ee) && this._options.samplers.push(ee), this._checkUniform(ee), this._textureArrays[ee] = Qe, this
       }
-      setExternalTexture(PP, JP) {
-        return -1 === this._options.externalTextures.indexOf(PP) && this._options.externalTextures.push(PP), this._externalTextures[PP] = JP, this
+      setExternalTexture(ee, Qe) {
+        return -1 === this._options.externalTextures.indexOf(ee) && this._options.externalTextures.push(ee), this._externalTextures[ee] = Qe, this
       }
-      setFloat(PP, JP) {
-        return this._checkUniform(PP), this._floats[PP] = JP, this
+      setFloat(ee, Qe) {
+        return this._checkUniform(ee), this._floats[ee] = Qe, this
       }
-      setInt(PP, JP) {
-        return this._checkUniform(PP), this._ints[PP] = JP, this
+      setInt(ee, Qe) {
+        return this._checkUniform(ee), this._ints[ee] = Qe, this
       }
-      setUInt(PP, JP) {
-        return this._checkUniform(PP), this._uints[PP] = JP, this
+      setUInt(ee, Qe) {
+        return this._checkUniform(ee), this._uints[ee] = Qe, this
       }
-      setFloats(PP, JP) {
-        return this._checkUniform(PP), this._floatsArrays[PP] = JP, this
+      setFloats(ee, Qe) {
+        return this._checkUniform(ee), this._floatsArrays[ee] = Qe, this
       }
-      setColor3(PP, JP) {
-        return this._checkUniform(PP), this._colors3[PP] = JP, this
+      setColor3(ee, Qe) {
+        return this._checkUniform(ee), this._colors3[ee] = Qe, this
       }
-      setColor3Array(PP, JP) {
-        return this._checkUniform(PP), this._colors3Arrays[PP] = JP.reduce(((PP, JP) => (PP.push(JP.r, JP.g, JP.b), PP)), []), this
+      setColor3Array(ee, Qe) {
+        return this._checkUniform(ee), this._colors3Arrays[ee] = Qe.reduce(((ee, Qe) => (ee.push(Qe.r, Qe.g, Qe.b), ee)), []), this
       }
-      setColor4(PP, JP) {
-        return this._checkUniform(PP), this._colors4[PP] = JP, this
+      setColor4(ee, Qe) {
+        return this._checkUniform(ee), this._colors4[ee] = Qe, this
       }
-      setColor4Array(PP, JP) {
-        return this._checkUniform(PP), this._colors4Arrays[PP] = JP.reduce(((PP, JP) => (PP.push(JP.r, JP.g, JP.b, JP.a), PP)), []), this
+      setColor4Array(ee, Qe) {
+        return this._checkUniform(ee), this._colors4Arrays[ee] = Qe.reduce(((ee, Qe) => (ee.push(Qe.r, Qe.g, Qe.b, Qe.a), ee)), []), this
       }
-      setVector2(PP, JP) {
-        return this._checkUniform(PP), this._vectors2[PP] = JP, this
+      setVector2(ee, Qe) {
+        return this._checkUniform(ee), this._vectors2[ee] = Qe, this
       }
-      setVector3(PP, JP) {
-        return this._checkUniform(PP), this._vectors3[PP] = JP, this
+      setVector3(ee, Qe) {
+        return this._checkUniform(ee), this._vectors3[ee] = Qe, this
       }
-      setVector4(PP, JP) {
-        return this._checkUniform(PP), this._vectors4[PP] = JP, this
+      setVector4(ee, Qe) {
+        return this._checkUniform(ee), this._vectors4[ee] = Qe, this
       }
-      setQuaternion(PP, JP) {
-        return this._checkUniform(PP), this._quaternions[PP] = JP, this
+      setQuaternion(ee, Qe) {
+        return this._checkUniform(ee), this._quaternions[ee] = Qe, this
       }
-      setQuaternionArray(PP, JP) {
-        return this._checkUniform(PP), this._quaternionsArrays[PP] = JP.reduce(((PP, JP) => (JP.toArray(PP, PP.length), PP)), []), this
+      setQuaternionArray(ee, Qe) {
+        return this._checkUniform(ee), this._quaternionsArrays[ee] = Qe.reduce(((ee, Qe) => (Qe.toArray(ee, ee.length), ee)), []), this
       }
-      setMatrix(PP, JP) {
-        return this._checkUniform(PP), this._matrices[PP] = JP, this
+      setMatrix(ee, Qe) {
+        return this._checkUniform(ee), this._matrices[ee] = Qe, this
       }
-      setMatrices(PP, JP) {
-        this._checkUniform(PP);
-        const RP = new Float32Array(16 * JP.length);
-        for (let AP = 0; AP < JP.length; AP++) {
-          JP[AP].copyToArray(RP, 16 * AP)
+      setMatrices(ee, Qe) {
+        this._checkUniform(ee);
+        const je = new Float32Array(16 * Qe.length);
+        for (let le = 0; le < Qe.length; le++) {
+          Qe[le].copyToArray(je, 16 * le)
         }
-        return this._matrixArrays[PP] = RP, this
+        return this._matrixArrays[ee] = je, this
       }
-      setMatrix3x3(PP, JP) {
-        return this._checkUniform(PP), this._matrices3x3[PP] = JP, this
+      setMatrix3x3(ee, Qe) {
+        return this._checkUniform(ee), this._matrices3x3[ee] = Qe, this
       }
-      setMatrix2x2(PP, JP) {
-        return this._checkUniform(PP), this._matrices2x2[PP] = JP, this
+      setMatrix2x2(ee, Qe) {
+        return this._checkUniform(ee), this._matrices2x2[ee] = Qe, this
       }
-      setArray2(PP, JP) {
-        return this._checkUniform(PP), this._vectors2Arrays[PP] = JP, this
+      setArray2(ee, Qe) {
+        return this._checkUniform(ee), this._vectors2Arrays[ee] = Qe, this
       }
-      setArray3(PP, JP) {
-        return this._checkUniform(PP), this._vectors3Arrays[PP] = JP, this
+      setArray3(ee, Qe) {
+        return this._checkUniform(ee), this._vectors3Arrays[ee] = Qe, this
       }
-      setArray4(PP, JP) {
-        return this._checkUniform(PP), this._vectors4Arrays[PP] = JP, this
+      setArray4(ee, Qe) {
+        return this._checkUniform(ee), this._vectors4Arrays[ee] = Qe, this
       }
-      setUniformBuffer(PP, JP) {
-        return -1 === this._options.uniformBuffers.indexOf(PP) && this._options.uniformBuffers.push(PP), this._uniformBuffers[PP] = JP, this
+      setUniformBuffer(ee, Qe) {
+        return -1 === this._options.uniformBuffers.indexOf(ee) && this._options.uniformBuffers.push(ee), this._uniformBuffers[ee] = Qe, this
       }
-      setTextureSampler(PP, JP) {
-        return -1 === this._options.samplerObjects.indexOf(PP) && this._options.samplerObjects.push(PP), this._textureSamplers[PP] = JP, this
+      setTextureSampler(ee, Qe) {
+        return -1 === this._options.samplerObjects.indexOf(ee) && this._options.samplerObjects.push(ee), this._textureSamplers[ee] = Qe, this
       }
-      setStorageBuffer(PP, JP) {
-        return -1 === this._options.storageBuffers.indexOf(PP) && this._options.storageBuffers.push(PP), this._storageBuffers[PP] = JP, this
+      setStorageBuffer(ee, Qe) {
+        return -1 === this._options.storageBuffers.indexOf(ee) && this._options.storageBuffers.push(ee), this._storageBuffers[ee] = Qe, this
       }
-      setDefine(PP, JP) {
-        const RP = PP.trimEnd() + " ",
-          AP = this.options.defines.findIndex((JP => JP === PP || JP.startsWith(RP)));
-        return AP >= 0 && this.options.defines.splice(AP, 1), ("boolean" !== typeof JP || JP) && this.options.defines.push(RP + JP), this
+      setDefine(ee, Qe) {
+        const je = ee.trimEnd() + " ",
+          le = this.options.defines.findIndex((Qe => Qe === ee || Qe.startsWith(je)));
+        return le >= 0 && this.options.defines.splice(le, 1), ("boolean" !== typeof Qe || Qe) && this.options.defines.push(je + Qe), this
       }
-      isReadyForSubMesh(PP, JP, RP) {
-        return this.isReady(PP, RP, JP)
+      isReadyForSubMesh(ee, Qe, je) {
+        return this.isReady(ee, je, Qe)
       }
-      isReady(PP, JP, RP) {
-        const AP = RP && this._storeEffectOnSubMeshes;
+      isReady(ee, Qe, je) {
+        const le = je && this._storeEffectOnSubMeshes;
         if (this.isFrozen) {
-          const PP = AP ? RP._drawWrapper : this._drawWrapper;
-          if (PP.effect && PP._wasPreviouslyReady && PP._wasPreviouslyUsingInstances === JP) return !0
+          const ee = le ? je._drawWrapper : this._drawWrapper;
+          if (ee.effect && ee._wasPreviouslyReady && ee._wasPreviouslyUsingInstances === Qe) return !0
         }
-        const sP = this.YM(),
-          GP = sP.Ky(),
-          wP = [],
-          IP = [];
-        let gP = null,
-          zP = this._shaderPath,
-          xP = this._options.uniforms,
-          LP = this._options.uniformBuffers,
-          HP = this._options.samplers;
-        GP.getCaps().multiview && sP.activeCamera && sP.activeCamera.outputRenderTarget && sP.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, wP.push("#define MULTIVIEW"), -1 !== xP.indexOf("viewProjection") && -1 === xP.indexOf("viewProjectionR") && xP.push("viewProjectionR"));
-        for (let fP = 0; fP < this._options.defines.length; fP++) {
-          const PP = 0 === this._options.defines[fP].indexOf("#define") ? this._options.defines[fP] : `#define ${this._options.defines[fP]}`;
-          wP.push(PP)
+        const ae = this.yE(),
+          ne = ae.Dw(),
+          re = [],
+          oe = [];
+        let Ke = null,
+          fe = this._shaderPath,
+          Pe = this._options.uniforms,
+          me = this._options.uniformBuffers,
+          pe = this._options.samplers;
+        ne.getCaps().multiview && ae.activeCamera && ae.activeCamera.outputRenderTarget && ae.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, re.push("#define MULTIVIEW"), -1 !== Pe.indexOf("viewProjection") && -1 === Pe.indexOf("viewProjectionR") && Pe.push("viewProjectionR"));
+        for (let Me = 0; Me < this._options.defines.length; Me++) {
+          const ee = 0 === this._options.defines[Me].indexOf("#define") ? this._options.defines[Me] : `#define ${this._options.defines[Me]}`;
+          re.push(ee)
         }
-        for (let fP = 0; fP < this._options.attributes.length; fP++) IP.push(this._options.attributes[fP]);
-        if (PP && PP.isVerticesDataPresent(SP.k.ColorKind) && (-1 === IP.indexOf(SP.k.ColorKind) && IP.push(SP.k.ColorKind), wP.push("#define VERTEXCOLOR")), JP && (wP.push("#define INSTANCES"), (0, vP.ib)(IP, this._materialHelperNeedsPreviousMatrices), PP?.hasThinInstances && (wP.push("#define THIN_INSTANCES"), PP && PP.isVerticesDataPresent(SP.k.ColorInstanceKind) && (IP.push(SP.k.ColorInstanceKind), wP.push("#define INSTANCESCOLOR")))), PP && PP.useBones && PP.computeBonesUsingShaders && PP.skeleton) {
-          IP.push(SP.k.MatricesIndicesKind), IP.push(SP.k.MatricesWeightsKind), PP.numBoneInfluencers > 4 && (IP.push(SP.k.MatricesIndicesExtraKind), IP.push(SP.k.MatricesWeightsExtraKind));
-          const JP = PP.skeleton;
-          wP.push("#define NUM_BONE_INFLUENCERS " + PP.numBoneInfluencers), gP = new lP.c, gP.addCPUSkinningFallback(0, PP), JP.isUsingTextureForMatrices ? (wP.push("#define BONETEXTURE"), -1 === xP.indexOf("boneTextureInfo") && xP.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (wP.push("#define BonesPerMesh " + (JP.bones.length + 1)), -1 === xP.indexOf("mBones") && xP.push("mBones"))
-        } else wP.push("#define NUM_BONE_INFLUENCERS 0");
-        let ZP = 0;
-        const nP = PP ? PP.morphTargetManager : null;
-        if (nP) {
-          const JP = -1 !== wP.indexOf("#define UV1"),
-            RP = -1 !== wP.indexOf("#define UV2"),
-            AP = -1 !== wP.indexOf("#define TANGENT"),
-            fP = -1 !== wP.indexOf("#define NORMAL"),
-            sP = -1 !== wP.indexOf("#define VERTEXCOLOR");
-          ZP = (0, vP.L)(nP, wP, IP, PP, !0, fP, AP, JP, RP, sP), nP.isUsingTextureForTargets && (-1 === xP.indexOf("morphTargetTextureIndices") && xP.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), ZP > 0 && (xP = xP.slice(), xP.push("morphTargetInfluences"), xP.push("morphTargetCount"), xP.push("morphTargetTextureInfo"), xP.push("morphTargetTextureIndices"))
-        } else wP.push("#define NUM_MORPH_INFLUENCERS 0");
-        if (PP) {
-          const RP = PP.bakedVertexAnimationManager;
-          RP && RP.isEnabled && (wP.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === xP.indexOf("bakedVertexAnimationSettings") && xP.push("bakedVertexAnimationSettings"), -1 === xP.indexOf("bakedVertexAnimationTextureSizeInverted") && xP.push("bakedVertexAnimationTextureSizeInverted"), -1 === xP.indexOf("bakedVertexAnimationTime") && xP.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), JP && IP.push("bakedVertexAnimationSettingsInstanced"))
+        for (let Me = 0; Me < this._options.attributes.length; Me++) oe.push(this._options.attributes[Me]);
+        if (ee && ee.isVerticesDataPresent(Re.m.ColorKind) && (-1 === oe.indexOf(Re.m.ColorKind) && oe.push(Re.m.ColorKind), re.push("#define VERTEXCOLOR")), Qe && (re.push("#define INSTANCES"), (0, Ae.mb)(oe, this._materialHelperNeedsPreviousMatrices), ee?.hasThinInstances && (re.push("#define THIN_INSTANCES"), ee && ee.isVerticesDataPresent(Re.m.ColorInstanceKind) && (oe.push(Re.m.ColorInstanceKind), re.push("#define INSTANCESCOLOR")))), ee && ee.useBones && ee.computeBonesUsingShaders && ee.skeleton) {
+          oe.push(Re.m.MatricesIndicesKind), oe.push(Re.m.MatricesWeightsKind), ee.numBoneInfluencers > 4 && (oe.push(Re.m.MatricesIndicesExtraKind), oe.push(Re.m.MatricesWeightsExtraKind));
+          const Qe = ee.skeleton;
+          re.push("#define NUM_BONE_INFLUENCERS " + ee.numBoneInfluencers), Ke = new Ye.c, Ke.addCPUSkinningFallback(0, ee), Qe.isUsingTextureForMatrices ? (re.push("#define BONETEXTURE"), -1 === Pe.indexOf("boneTextureInfo") && Pe.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (re.push("#define BonesPerMesh " + (Qe.bones.length + 1)), -1 === Pe.indexOf("mBones") && Pe.push("mBones"))
+        } else re.push("#define NUM_BONE_INFLUENCERS 0");
+        let ce = 0;
+        const ve = ee ? ee.morphTargetManager : null;
+        if (ve) {
+          const Qe = -1 !== re.indexOf("#define UV1"),
+            je = -1 !== re.indexOf("#define UV2"),
+            le = -1 !== re.indexOf("#define TANGENT"),
+            Me = -1 !== re.indexOf("#define NORMAL"),
+            ae = -1 !== re.indexOf("#define VERTEXCOLOR");
+          ce = (0, Ae.H)(ve, re, oe, ee, !0, Me, le, Qe, je, ae), ve.isUsingTextureForTargets && (-1 === Pe.indexOf("morphTargetTextureIndices") && Pe.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), ce > 0 && (Pe = Pe.slice(), Pe.push("morphTargetInfluences"), Pe.push("morphTargetCount"), Pe.push("morphTargetTextureInfo"), Pe.push("morphTargetTextureIndices"))
+        } else re.push("#define NUM_MORPH_INFLUENCERS 0");
+        if (ee) {
+          const je = ee.bakedVertexAnimationManager;
+          je && je.isEnabled && (re.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === Pe.indexOf("bakedVertexAnimationSettings") && Pe.push("bakedVertexAnimationSettings"), -1 === Pe.indexOf("bakedVertexAnimationTextureSizeInverted") && Pe.push("bakedVertexAnimationTextureSizeInverted"), -1 === Pe.indexOf("bakedVertexAnimationTime") && Pe.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), Qe && oe.push("bakedVertexAnimationSettingsInstanced"))
         }
-        for (const fP in this._textures)
-          if (!this._textures[fP].isReady()) return !1;
-        for (const fP in this._internalTextures)
-          if (!this._internalTextures[fP].isReady) return !1;
-        PP && this.needAlphaTestingForMesh(PP) && wP.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, jP.e)(xP), (0, jP.m)(this, sP, wP)), sP.fogEnabled && PP?.applyFog && sP.fogMode !== fP.f.FOGMODE_NONE && (wP.push("#define FOG"), -1 === xP.indexOf("view") && xP.push("view"), -1 === xP.indexOf("vFogInfos") && xP.push("vFogInfos"), -1 === xP.indexOf("vFogColor") && xP.push("vFogColor")), this._useLogarithmicDepth && (wP.push("#define LOGARITHMICDEPTH"), -1 === xP.indexOf("logarithmicDepthConstant") && xP.push("logarithmicDepthConstant"));
-        const DP = RP ? RP.getRenderingMesh() : PP;
-        if (DP && this.useVertexPulling) {
-          const PP = DP.geometry;
-          PP && (this._vertexPullingMetadata = (0, yP.e)(PP), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((PP, JP) => {
-            xP.push(`vp_${JP}_info`)
-          }))), wP.push("#define USE_VERTEX_PULLING");
-          const JP = DP.geometry?.getIndexBuffer();
-          JP && !DP.isUnIndexed && (wP.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), JP.is32Bits && wP.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
+        for (const Me in this._textures)
+          if (!this._textures[Me].isReady()) return !1;
+        for (const Me in this._internalTextures)
+          if (!this._internalTextures[Me].isReady) return !1;
+        ee && this.needAlphaTestingForMesh(ee) && re.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, ie.d)(Pe), (0, ie.j)(this, ae, re)), ae.fogEnabled && ee?.applyFog && ae.fogMode !== Me.i.FOGMODE_NONE && (re.push("#define FOG"), -1 === Pe.indexOf("view") && Pe.push("view"), -1 === Pe.indexOf("vFogInfos") && Pe.push("vFogInfos"), -1 === Pe.indexOf("vFogColor") && Pe.push("vFogColor")), this._useLogarithmicDepth && (re.push("#define LOGARITHMICDEPTH"), -1 === Pe.indexOf("logarithmicDepthConstant") && Pe.push("logarithmicDepthConstant"));
+        const Se = je ? je.getRenderingMesh() : ee;
+        if (Se && this.useVertexPulling) {
+          const ee = Se.geometry;
+          ee && (this._vertexPullingMetadata = (0, we.f)(ee), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((ee, Qe) => {
+            Pe.push(`vp_${Qe}_info`)
+          }))), re.push("#define USE_VERTEX_PULLING");
+          const Qe = Se.geometry?.getIndexBuffer();
+          Qe && !Se.isUnIndexed && (re.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), Qe.is32Bits && re.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
         }
-        this.customShaderNameResolve && (xP = xP.slice(), LP = LP.slice(), HP = HP.slice(), zP = this.customShaderNameResolve(this.name, xP, LP, HP, wP, IP));
-        const TP = AP ? RP._getDrawWrapper(void 0, !0) : this._drawWrapper,
-          hP = TP?.effect ?? null,
-          aP = TP?.defines ?? null,
-          YP = wP.join("\n");
-        let iP = hP;
-        return aP !== YP && (iP = GP.createEffect(zP, {
-          attributes: IP,
-          uniformsNames: xP,
-          uniformBuffersNames: LP,
-          samplers: HP,
-          defines: YP,
-          fallbacks: gP,
+        this.customShaderNameResolve && (Pe = Pe.slice(), me = me.slice(), pe = pe.slice(), fe = this.customShaderNameResolve(this.name, Pe, me, pe, re, oe));
+        const he = le ? je._getDrawWrapper(void 0, !0) : this._drawWrapper,
+          Ge = he?.effect ?? null,
+          Fe = he?.defines ?? null,
+          ge = re.join("\n");
+        let te = Ge;
+        return Fe !== ge && (te = ne.createEffect(fe, {
+          attributes: oe,
+          uniformsNames: Pe,
+          uniformBuffersNames: me,
+          samplers: pe,
+          defines: ge,
+          fallbacks: Ke,
           onCompiled: this.onCompiled,
           onError: this.onError,
           indexParameters: {
-            maxSimultaneousMorphTargets: ZP
+            maxSimultaneousMorphTargets: ce
           },
           shaderLanguage: this._options.shaderLanguage,
           extraInitializationsAsync: this._options.extraInitializationsAsync
-        }, GP), AP ? RP.setEffect(iP, YP, this._materialContext) : TP && TP.setEffect(iP, YP), this._onEffectCreatedObservable && (pP.effect = iP, pP.subMesh = RP ?? PP?.wW[0] ?? null, this._onEffectCreatedObservable.notifyObservers(pP))), TP._wasPreviouslyUsingInstances = !!JP, !!iP?.isReady() && (hP !== iP && sP.resetCachedMaterial(), TP._wasPreviouslyReady = !0, !0)
+        }, ne), le ? je.setEffect(te, ge, this._materialContext) : he && he.setEffect(te, ge), this._onEffectCreatedObservable && (Ne.effect = te, Ne.subMesh = je ?? ee?.fT[0] ?? null, this._onEffectCreatedObservable.notifyObservers(Ne))), he._wasPreviouslyUsingInstances = !!Qe, !!te?.isReady() && (Ge !== te && ae.resetCachedMaterial(), he._wasPreviouslyReady = !0, !0)
       }
-      bindOnlyWorldMatrix(PP, JP) {
-        const RP = JP ?? this.getEffect();
-        if (!RP) return;
-        const AP = this._options.uniforms; - 1 !== AP.indexOf("world") && RP.setMatrix("world", PP);
-        const fP = this.YM(); - 1 !== AP.indexOf("worldView") && (PP.multiplyToRef(fP.getViewMatrix(), this._cachedWorldViewMatrix), RP.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== AP.indexOf("worldViewProjection") && (PP.multiplyToRef(fP.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), RP.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== AP.indexOf("view") && RP.setMatrix("view", fP.getViewMatrix())
+      bindOnlyWorldMatrix(ee, Qe) {
+        const je = Qe ?? this.getEffect();
+        if (!je) return;
+        const le = this._options.uniforms; - 1 !== le.indexOf("world") && je.setMatrix("world", ee);
+        const Me = this.yE(); - 1 !== le.indexOf("worldView") && (ee.multiplyToRef(Me.getViewMatrix(), this._cachedWorldViewMatrix), je.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== le.indexOf("worldViewProjection") && (ee.multiplyToRef(Me.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), je.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== le.indexOf("view") && je.setMatrix("view", Me.getViewMatrix())
       }
-      bindForSubMesh(PP, JP, RP) {
-        this.bind(PP, JP, RP._drawWrapperOverride?.effect, RP)
+      bindForSubMesh(ee, Qe, je) {
+        this.bind(ee, Qe, je._drawWrapperOverride?.effect, je)
       }
-      bind(PP, JP, RP, AP) {
-        const fP = AP && this._storeEffectOnSubMeshes,
-          sP = RP ?? (fP ? AP.effect : this.getEffect());
-        if (!sP) return;
-        const SP = this.YM();
-        this._activeEffect = sP, this.bindOnlyWorldMatrix(PP, RP);
-        const GP = this._options.uniformBuffers;
-        let lP = !1;
-        if (sP && GP && GP.length > 0 && SP.Ky().supportsUniformBuffers)
-          for (let IP = 0; IP < GP.length; ++IP) {
-            switch (GP[IP]) {
+      bind(ee, Qe, je, le) {
+        const Me = le && this._storeEffectOnSubMeshes,
+          ae = je ?? (Me ? le.effect : this.getEffect());
+        if (!ae) return;
+        const Re = this.yE();
+        this._activeEffect = ae, this.bindOnlyWorldMatrix(ee, je);
+        const ne = this._options.uniformBuffers;
+        let Ye = !1;
+        if (ae && ne && ne.length > 0 && Re.Dw().supportsUniformBuffers)
+          for (let oe = 0; oe < ne.length; ++oe) {
+            switch (ne[oe]) {
               case "Mesh":
-                JP && (JP.getMeshUniformBuffer().bindToEffect(sP, "Mesh"), JP.transferToEffect(PP));
+                Qe && (Qe.getMeshUniformBuffer().bindToEffect(ae, "Mesh"), Qe.transferToEffect(ee));
                 break;
               case "Scene":
-                (0, vP.u)(sP, SP.getSceneUniformBuffer()), SP.finalizeSceneUbo(), lP = !0
+                (0, Ae.r)(ae, Re.getSceneUniformBuffer()), Re.finalizeSceneUbo(), Ye = !0
             }
           }
-        const wP = JP && fP ? this._mustRebind(SP, sP, AP, JP.visibility) : SP.getCachedMaterial() !== this;
-        if (sP && wP) {
-          let PP;
-          for (PP in lP || -1 === this._options.uniforms.indexOf("view") || sP.setMatrix("view", SP.getViewMatrix()), lP || -1 === this._options.uniforms.indexOf("projection") || sP.setMatrix("projection", SP.getProjectionMatrix()), lP || -1 === this._options.uniforms.indexOf("viewProjection") || (sP.setMatrix("viewProjection", SP.getTransformMatrix()), this._multiview && sP.setMatrix("viewProjectionR", SP._transformMatrixR)), SP.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && sP.setVector3("cameraPosition", SP.activeCamera.globalPosition), (0, vP.d)(JP, sP), (0, jP.g)(sP, this, SP), this._vertexPullingMetadata && (0, yP.c)(sP, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, vP.s)(fP ? AP.materialDefines : sP.defines, sP, SP), JP && (0, vP.e)(SP, JP, sP), this._textures) sP.setTexture(PP, this._textures[PP]);
-          for (PP in this._internalTextures) sP._bindTexture(PP, this._internalTextures[PP]);
-          for (PP in this._textureArrays) sP.setTextureArray(PP, this._textureArrays[PP]);
-          for (PP in this._ints) sP.setInt(PP, this._ints[PP]);
-          for (PP in this._uints) sP.setUInt(PP, this._uints[PP]);
-          for (PP in this._floats) sP.setFloat(PP, this._floats[PP]);
-          for (PP in this._floatsArrays) sP.setArray(PP, this._floatsArrays[PP]);
-          for (PP in this._colors3) sP.setColor3(PP, this._colors3[PP]);
-          for (PP in this._colors3Arrays) sP.setArray3(PP, this._colors3Arrays[PP]);
-          for (PP in this._colors4) {
-            const JP = this._colors4[PP];
-            sP.setFloat4(PP, JP.r, JP.g, JP.b, JP.a)
+        const re = Qe && Me ? this._mustRebind(Re, ae, le, Qe.visibility) : Re.getCachedMaterial() !== this;
+        if (ae && re) {
+          let ee;
+          for (ee in Ye || -1 === this._options.uniforms.indexOf("view") || ae.setMatrix("view", Re.getViewMatrix()), Ye || -1 === this._options.uniforms.indexOf("projection") || ae.setMatrix("projection", Re.getProjectionMatrix()), Ye || -1 === this._options.uniforms.indexOf("viewProjection") || (ae.setMatrix("viewProjection", Re.getTransformMatrix()), this._multiview && ae.setMatrix("viewProjectionR", Re._transformMatrixR)), Re.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && ae.setVector3("cameraPosition", Re.activeCamera.globalPosition), (0, Ae.d)(Qe, ae), (0, ie.h)(ae, this, Re), this._vertexPullingMetadata && (0, we.d)(ae, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, Ae.m)(Me ? le.materialDefines : ae.defines, ae, Re), Qe && (0, Ae.f)(Re, Qe, ae), this._textures) ae.setTexture(ee, this._textures[ee]);
+          for (ee in this._internalTextures) ae._bindTexture(ee, this._internalTextures[ee]);
+          for (ee in this._textureArrays) ae.setTextureArray(ee, this._textureArrays[ee]);
+          for (ee in this._ints) ae.setInt(ee, this._ints[ee]);
+          for (ee in this._uints) ae.setUInt(ee, this._uints[ee]);
+          for (ee in this._floats) ae.setFloat(ee, this._floats[ee]);
+          for (ee in this._floatsArrays) ae.setArray(ee, this._floatsArrays[ee]);
+          for (ee in this._colors3) ae.setColor3(ee, this._colors3[ee]);
+          for (ee in this._colors3Arrays) ae.setArray3(ee, this._colors3Arrays[ee]);
+          for (ee in this._colors4) {
+            const Qe = this._colors4[ee];
+            ae.setFloat4(ee, Qe.r, Qe.g, Qe.b, Qe.a)
           }
-          for (PP in this._colors4Arrays) sP.setArray4(PP, this._colors4Arrays[PP]);
-          for (PP in this._vectors2) sP.setVector2(PP, this._vectors2[PP]);
-          for (PP in this._vectors3) sP.setVector3(PP, this._vectors3[PP]);
-          for (PP in this._vectors4) sP.setVector4(PP, this._vectors4[PP]);
-          for (PP in this._quaternions) sP.setQuaternion(PP, this._quaternions[PP]);
-          for (PP in this._matrices) sP.setMatrix(PP, this._matrices[PP]);
-          for (PP in this._matrixArrays) sP.setMatrices(PP, this._matrixArrays[PP]);
-          for (PP in this._matrices3x3) sP.setMatrix3x3(PP, this._matrices3x3[PP]);
-          for (PP in this._matrices2x2) sP.setMatrix2x2(PP, this._matrices2x2[PP]);
-          for (PP in this._vectors2Arrays) sP.setArray2(PP, this._vectors2Arrays[PP]);
-          for (PP in this._vectors3Arrays) sP.setArray3(PP, this._vectors3Arrays[PP]);
-          for (PP in this._vectors4Arrays) sP.setArray4(PP, this._vectors4Arrays[PP]);
-          for (PP in this._quaternionsArrays) sP.setArray4(PP, this._quaternionsArrays[PP]);
-          for (PP in this._uniformBuffers) {
-            const JP = this._uniformBuffers[PP].getBuffer();
-            JP && sP.bindUniformBuffer(JP, PP)
+          for (ee in this._colors4Arrays) ae.setArray4(ee, this._colors4Arrays[ee]);
+          for (ee in this._vectors2) ae.setVector2(ee, this._vectors2[ee]);
+          for (ee in this._vectors3) ae.setVector3(ee, this._vectors3[ee]);
+          for (ee in this._vectors4) ae.setVector4(ee, this._vectors4[ee]);
+          for (ee in this._quaternions) ae.setQuaternion(ee, this._quaternions[ee]);
+          for (ee in this._matrices) ae.setMatrix(ee, this._matrices[ee]);
+          for (ee in this._matrixArrays) ae.setMatrices(ee, this._matrixArrays[ee]);
+          for (ee in this._matrices3x3) ae.setMatrix3x3(ee, this._matrices3x3[ee]);
+          for (ee in this._matrices2x2) ae.setMatrix2x2(ee, this._matrices2x2[ee]);
+          for (ee in this._vectors2Arrays) ae.setArray2(ee, this._vectors2Arrays[ee]);
+          for (ee in this._vectors3Arrays) ae.setArray3(ee, this._vectors3Arrays[ee]);
+          for (ee in this._vectors4Arrays) ae.setArray4(ee, this._vectors4Arrays[ee]);
+          for (ee in this._quaternionsArrays) ae.setArray4(ee, this._quaternionsArrays[ee]);
+          for (ee in this._uniformBuffers) {
+            const Qe = this._uniformBuffers[ee].getBuffer();
+            Qe && ae.bindUniformBuffer(Qe, ee)
           }
-          const RP = SP.Ky(),
-            GP = RP.setExternalTexture;
-          if (GP)
-            for (PP in this._externalTextures) GP.call(RP, PP, this._externalTextures[PP]);
-          const wP = RP.setTextureSampler;
-          if (wP)
-            for (PP in this._textureSamplers) wP.call(RP, PP, this._textureSamplers[PP]);
-          const IP = RP.setStorageBuffer;
-          if (IP)
-            for (PP in this._storageBuffers) IP.call(RP, PP, this._storageBuffers[PP])
+          const je = Re.Dw(),
+            ne = je.setExternalTexture;
+          if (ne)
+            for (ee in this._externalTextures) ne.call(je, ee, this._externalTextures[ee]);
+          const re = je.setTextureSampler;
+          if (re)
+            for (ee in this._textureSamplers) re.call(je, ee, this._textureSamplers[ee]);
+          const oe = je.setStorageBuffer;
+          if (oe)
+            for (ee in this._storageBuffers) oe.call(je, ee, this._storageBuffers[ee])
         }
-        if (sP && JP && (wP || !this.isFrozen)) {
-          (0, vP.t)(JP, sP), JP.morphTargetManager && JP.morphTargetManager.isUsingTextureForTargets && JP.morphTargetManager._bind(sP);
-          const PP = JP.bakedVertexAnimationManager;
-          if (PP && PP.isEnabled) {
-            const PP = fP ? AP._drawWrapper : this._drawWrapper;
-            JP.bakedVertexAnimationManager?.bind(sP, !!PP._wasPreviouslyUsingInstances)
+        if (ae && Qe && (re || !this.isFrozen)) {
+          (0, Ae.q)(Qe, ae), Qe.morphTargetManager && Qe.morphTargetManager.isUsingTextureForTargets && Qe.morphTargetManager._bind(ae);
+          const ee = Qe.bakedVertexAnimationManager;
+          if (ee && ee.isEnabled) {
+            const ee = Me ? le._drawWrapper : this._drawWrapper;
+            Qe.bakedVertexAnimationManager?.bind(ae, !!ee._wasPreviouslyUsingInstances)
           }
         }
-        this._afterBind(JP, sP, AP)
+        this._afterBind(Qe, ae, le)
       }
       getActiveTextures() {
-        const PP = super.getActiveTextures();
-        for (const JP in this._textures) PP.push(this._textures[JP]);
-        for (const JP in this._textureArrays) {
-          const RP = this._textureArrays[JP];
-          for (let JP = 0; JP < RP.length; JP++) PP.push(RP[JP])
+        const ee = super.getActiveTextures();
+        for (const Qe in this._textures) ee.push(this._textures[Qe]);
+        for (const Qe in this._textureArrays) {
+          const je = this._textureArrays[Qe];
+          for (let Qe = 0; Qe < je.length; Qe++) ee.push(je[Qe])
         }
-        return PP
+        return ee
       }
-      hasTexture(PP) {
-        if (super.hasTexture(PP)) return !0;
-        for (const RP in this._textures)
-          if (this._textures[RP] === PP) return !0;
-        const JP = PP.getInternalTexture();
-        for (const RP in this._internalTextures)
-          if (this._internalTextures[RP] === JP) return !0;
-        for (const RP in this._textureArrays) {
-          const JP = this._textureArrays[RP];
-          for (let RP = 0; RP < JP.length; RP++)
-            if (JP[RP] === PP) return !0
+      hasTexture(ee) {
+        if (super.hasTexture(ee)) return !0;
+        for (const je in this._textures)
+          if (this._textures[je] === ee) return !0;
+        const Qe = ee.getInternalTexture();
+        for (const je in this._internalTextures)
+          if (this._internalTextures[je] === Qe) return !0;
+        for (const je in this._textureArrays) {
+          const Qe = this._textureArrays[je];
+          for (let je = 0; je < Qe.length; je++)
+            if (Qe[je] === ee) return !0
         }
         return !1
       }
-      clone(PP) {
-        const JP = AP.d.Clone((() => new xP(PP, this.YM(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
-        JP.name = PP, JP.id = PP, "object" === typeof JP._shaderPath && (JP._shaderPath = {
-          ...JP._shaderPath
+      clone(ee) {
+        const Qe = le.c.Clone((() => new Pe(ee, this.yE(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
+        Qe.name = ee, Qe.id = ee, "object" === typeof Qe._shaderPath && (Qe._shaderPath = {
+          ...Qe._shaderPath
         }), this._options = {
           ...this._options
         };
-        const RP = Object.keys(this._options);
-        for (const AP of RP) {
-          const PP = this._options[AP];
-          Array.isArray(PP) && (this._options[AP] = PP.slice(0))
+        const je = Object.keys(this._options);
+        for (const le of je) {
+          const ee = this._options[le];
+          Array.isArray(ee) && (this._options[le] = ee.slice(0))
         }
-        this.stencil.copyTo(JP.stencil);
-        for (const AP in this._textures) JP.setTexture(AP, this._textures[AP]);
-        for (const AP in this._internalTextures) JP.setInternalTexture(AP, this._internalTextures[AP]);
-        for (const AP in this._textureArrays) JP.setTextureArray(AP, this._textureArrays[AP]);
-        for (const AP in this._externalTextures) JP.setExternalTexture(AP, this._externalTextures[AP]);
-        for (const AP in this._ints) JP.setInt(AP, this._ints[AP]);
-        for (const AP in this._uints) JP.setUInt(AP, this._uints[AP]);
-        for (const AP in this._floats) JP.setFloat(AP, this._floats[AP]);
-        for (const AP in this._floatsArrays) JP.setFloats(AP, this._floatsArrays[AP]);
-        for (const AP in this._colors3) JP.setColor3(AP, this._colors3[AP]);
-        for (const AP in this._colors3Arrays) JP._colors3Arrays[AP] = this._colors3Arrays[AP];
-        for (const AP in this._colors4) JP.setColor4(AP, this._colors4[AP]);
-        for (const AP in this._colors4Arrays) JP._colors4Arrays[AP] = this._colors4Arrays[AP];
-        for (const AP in this._vectors2) JP.setVector2(AP, this._vectors2[AP]);
-        for (const AP in this._vectors3) JP.setVector3(AP, this._vectors3[AP]);
-        for (const AP in this._vectors4) JP.setVector4(AP, this._vectors4[AP]);
-        for (const AP in this._quaternions) JP.setQuaternion(AP, this._quaternions[AP]);
-        for (const AP in this._quaternionsArrays) JP._quaternionsArrays[AP] = this._quaternionsArrays[AP];
-        for (const AP in this._matrices) JP.setMatrix(AP, this._matrices[AP]);
-        for (const AP in this._matrixArrays) JP._matrixArrays[AP] = this._matrixArrays[AP].slice();
-        for (const AP in this._matrices3x3) JP.setMatrix3x3(AP, this._matrices3x3[AP]);
-        for (const AP in this._matrices2x2) JP.setMatrix2x2(AP, this._matrices2x2[AP]);
-        for (const AP in this._vectors2Arrays) JP.setArray2(AP, this._vectors2Arrays[AP]);
-        for (const AP in this._vectors3Arrays) JP.setArray3(AP, this._vectors3Arrays[AP]);
-        for (const AP in this._vectors4Arrays) JP.setArray4(AP, this._vectors4Arrays[AP]);
-        for (const AP in this._uniformBuffers) JP.setUniformBuffer(AP, this._uniformBuffers[AP]);
-        for (const AP in this._textureSamplers) JP.setTextureSampler(AP, this._textureSamplers[AP]);
-        for (const AP in this._storageBuffers) JP.setStorageBuffer(AP, this._storageBuffers[AP]);
-        return JP
+        this.stencil.copyTo(Qe.stencil);
+        for (const le in this._textures) Qe.setTexture(le, this._textures[le]);
+        for (const le in this._internalTextures) Qe.setInternalTexture(le, this._internalTextures[le]);
+        for (const le in this._textureArrays) Qe.setTextureArray(le, this._textureArrays[le]);
+        for (const le in this._externalTextures) Qe.setExternalTexture(le, this._externalTextures[le]);
+        for (const le in this._ints) Qe.setInt(le, this._ints[le]);
+        for (const le in this._uints) Qe.setUInt(le, this._uints[le]);
+        for (const le in this._floats) Qe.setFloat(le, this._floats[le]);
+        for (const le in this._floatsArrays) Qe.setFloats(le, this._floatsArrays[le]);
+        for (const le in this._colors3) Qe.setColor3(le, this._colors3[le]);
+        for (const le in this._colors3Arrays) Qe._colors3Arrays[le] = this._colors3Arrays[le];
+        for (const le in this._colors4) Qe.setColor4(le, this._colors4[le]);
+        for (const le in this._colors4Arrays) Qe._colors4Arrays[le] = this._colors4Arrays[le];
+        for (const le in this._vectors2) Qe.setVector2(le, this._vectors2[le]);
+        for (const le in this._vectors3) Qe.setVector3(le, this._vectors3[le]);
+        for (const le in this._vectors4) Qe.setVector4(le, this._vectors4[le]);
+        for (const le in this._quaternions) Qe.setQuaternion(le, this._quaternions[le]);
+        for (const le in this._quaternionsArrays) Qe._quaternionsArrays[le] = this._quaternionsArrays[le];
+        for (const le in this._matrices) Qe.setMatrix(le, this._matrices[le]);
+        for (const le in this._matrixArrays) Qe._matrixArrays[le] = this._matrixArrays[le].slice();
+        for (const le in this._matrices3x3) Qe.setMatrix3x3(le, this._matrices3x3[le]);
+        for (const le in this._matrices2x2) Qe.setMatrix2x2(le, this._matrices2x2[le]);
+        for (const le in this._vectors2Arrays) Qe.setArray2(le, this._vectors2Arrays[le]);
+        for (const le in this._vectors3Arrays) Qe.setArray3(le, this._vectors3Arrays[le]);
+        for (const le in this._vectors4Arrays) Qe.setArray4(le, this._vectors4Arrays[le]);
+        for (const le in this._uniformBuffers) Qe.setUniformBuffer(le, this._uniformBuffers[le]);
+        for (const le in this._textureSamplers) Qe.setTextureSampler(le, this._textureSamplers[le]);
+        for (const le in this._storageBuffers) Qe.setStorageBuffer(le, this._storageBuffers[le]);
+        return Qe
       }
-      dispose(PP, JP, RP) {
-        if (JP) {
-          let PP;
-          for (PP in this._textures) this._textures[PP].dispose();
-          for (PP in this._internalTextures) this._internalTextures[PP].dispose();
-          for (PP in this._textureArrays) {
-            const JP = this._textureArrays[PP];
-            for (let PP = 0; PP < JP.length; PP++) JP[PP].dispose()
+      dispose(ee, Qe, je) {
+        if (Qe) {
+          let ee;
+          for (ee in this._textures) this._textures[ee].dispose();
+          for (ee in this._internalTextures) this._internalTextures[ee].dispose();
+          for (ee in this._textureArrays) {
+            const Qe = this._textureArrays[ee];
+            for (let ee = 0; ee < Qe.length; ee++) Qe[ee].dispose()
           }
         }
-        this._textures = {}, this._internalTextures = {}, super.dispose(PP, JP, RP)
+        this._textures = {}, this._internalTextures = {}, super.dispose(ee, Qe, je)
       }
       serialize() {
-        const PP = AP.d.Serialize(this);
-        let JP;
-        for (JP in PP.customType = "BABYLON.ShaderMaterial", PP.uniqueId = this.uniqueId, PP.options = this._options, PP.shaderPath = this._shaderPath, PP.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, PP.stencil = this.stencil.serialize(), PP.textures = {}, this._textures) PP.textures[JP] = this._textures[JP].serialize();
-        for (JP in PP.textureArrays = {}, this._textureArrays) {
-          PP.textureArrays[JP] = [];
-          const RP = this._textureArrays[JP];
-          for (let AP = 0; AP < RP.length; AP++) PP.textureArrays[JP].push(RP[AP].serialize())
+        const ee = le.c.Serialize(this);
+        let Qe;
+        for (Qe in ee.customType = "BABYLON.ShaderMaterial", ee.uniqueId = this.uniqueId, ee.options = this._options, ee.shaderPath = this._shaderPath, ee.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, ee.stencil = this.stencil.serialize(), ee.textures = {}, this._textures) ee.textures[Qe] = this._textures[Qe].serialize();
+        for (Qe in ee.textureArrays = {}, this._textureArrays) {
+          ee.textureArrays[Qe] = [];
+          const je = this._textureArrays[Qe];
+          for (let le = 0; le < je.length; le++) ee.textureArrays[Qe].push(je[le].serialize())
         }
-        for (JP in PP.ints = {}, this._ints) PP.ints[JP] = this._ints[JP];
-        for (JP in PP.uints = {}, this._uints) PP.uints[JP] = this._uints[JP];
-        for (JP in PP.floats = {}, this._floats) PP.floats[JP] = this._floats[JP];
-        for (JP in PP.floatsArrays = {}, this._floatsArrays) PP.floatsArrays[JP] = this._floatsArrays[JP];
-        for (JP in PP.colors3 = {}, this._colors3) {
-          const RP = this._colors3[JP];
-          PP.colors3[JP] = [RP.r, RP.g, RP.b]
+        for (Qe in ee.ints = {}, this._ints) ee.ints[Qe] = this._ints[Qe];
+        for (Qe in ee.uints = {}, this._uints) ee.uints[Qe] = this._uints[Qe];
+        for (Qe in ee.floats = {}, this._floats) ee.floats[Qe] = this._floats[Qe];
+        for (Qe in ee.floatsArrays = {}, this._floatsArrays) ee.floatsArrays[Qe] = this._floatsArrays[Qe];
+        for (Qe in ee.colors3 = {}, this._colors3) {
+          const je = this._colors3[Qe];
+          ee.colors3[Qe] = [je.r, je.g, je.b]
         }
-        for (JP in PP.colors3Arrays = {}, this._colors3Arrays) PP.colors3Arrays[JP] = this._colors3Arrays[JP];
-        for (JP in PP.colors4 = {}, this._colors4) {
-          const RP = this._colors4[JP];
-          PP.colors4[JP] = [RP.r, RP.g, RP.b, RP.a]
+        for (Qe in ee.colors3Arrays = {}, this._colors3Arrays) ee.colors3Arrays[Qe] = this._colors3Arrays[Qe];
+        for (Qe in ee.colors4 = {}, this._colors4) {
+          const je = this._colors4[Qe];
+          ee.colors4[Qe] = [je.r, je.g, je.b, je.a]
         }
-        for (JP in PP.colors4Arrays = {}, this._colors4Arrays) PP.colors4Arrays[JP] = this._colors4Arrays[JP];
-        for (JP in PP.vectors2 = {}, this._vectors2) {
-          const RP = this._vectors2[JP];
-          PP.vectors2[JP] = [RP.x, RP.y]
+        for (Qe in ee.colors4Arrays = {}, this._colors4Arrays) ee.colors4Arrays[Qe] = this._colors4Arrays[Qe];
+        for (Qe in ee.vectors2 = {}, this._vectors2) {
+          const je = this._vectors2[Qe];
+          ee.vectors2[Qe] = [je.x, je.y]
         }
-        for (JP in PP.vectors3 = {}, this._vectors3) {
-          const RP = this._vectors3[JP];
-          PP.vectors3[JP] = [RP.x, RP.y, RP.z]
+        for (Qe in ee.vectors3 = {}, this._vectors3) {
+          const je = this._vectors3[Qe];
+          ee.vectors3[Qe] = [je.x, je.y, je.z]
         }
-        for (JP in PP.vectors4 = {}, this._vectors4) {
-          const RP = this._vectors4[JP];
-          PP.vectors4[JP] = [RP.x, RP.y, RP.z, RP.w]
+        for (Qe in ee.vectors4 = {}, this._vectors4) {
+          const je = this._vectors4[Qe];
+          ee.vectors4[Qe] = [je.x, je.y, je.z, je.w]
         }
-        for (JP in PP.quaternions = {}, this._quaternions) PP.quaternions[JP] = this._quaternions[JP].sGP();
-        for (JP in PP.matrices = {}, this._matrices) PP.matrices[JP] = this._matrices[JP].sGP();
-        for (JP in PP.matrixArray = {}, this._matrixArrays) PP.matrixArray[JP] = this._matrixArrays[JP];
-        for (JP in PP.matrices3x3 = {}, this._matrices3x3) PP.matrices3x3[JP] = this._matrices3x3[JP];
-        for (JP in PP.matrices2x2 = {}, this._matrices2x2) PP.matrices2x2[JP] = this._matrices2x2[JP];
-        for (JP in PP.vectors2Arrays = {}, this._vectors2Arrays) PP.vectors2Arrays[JP] = this._vectors2Arrays[JP];
-        for (JP in PP.vectors3Arrays = {}, this._vectors3Arrays) PP.vectors3Arrays[JP] = this._vectors3Arrays[JP];
-        for (JP in PP.vectors4Arrays = {}, this._vectors4Arrays) PP.vectors4Arrays[JP] = this._vectors4Arrays[JP];
-        for (JP in PP.quaternionsArrays = {}, this._quaternionsArrays) PP.quaternionsArrays[JP] = this._quaternionsArrays[JP];
-        return PP
+        for (Qe in ee.quaternions = {}, this._quaternions) ee.quaternions[Qe] = this._quaternions[Qe].XRe();
+        for (Qe in ee.matrices = {}, this._matrices) ee.matrices[Qe] = this._matrices[Qe].XRe();
+        for (Qe in ee.matrixArray = {}, this._matrixArrays) ee.matrixArray[Qe] = this._matrixArrays[Qe];
+        for (Qe in ee.matrices3x3 = {}, this._matrices3x3) ee.matrices3x3[Qe] = this._matrices3x3[Qe];
+        for (Qe in ee.matrices2x2 = {}, this._matrices2x2) ee.matrices2x2[Qe] = this._matrices2x2[Qe];
+        for (Qe in ee.vectors2Arrays = {}, this._vectors2Arrays) ee.vectors2Arrays[Qe] = this._vectors2Arrays[Qe];
+        for (Qe in ee.vectors3Arrays = {}, this._vectors3Arrays) ee.vectors3Arrays[Qe] = this._vectors3Arrays[Qe];
+        for (Qe in ee.vectors4Arrays = {}, this._vectors4Arrays) ee.vectors4Arrays[Qe] = this._vectors4Arrays[Qe];
+        for (Qe in ee.quaternionsArrays = {}, this._quaternionsArrays) ee.quaternionsArrays[Qe] = this._quaternionsArrays[Qe];
+        return ee
       }
     }
 
-    function LP(PP, JP, RP) {
-      const fP = AP.d.Parse((() => new xP(PP.name, JP, PP.shaderPath, PP.options, PP.storeEffectOnSubMeshes)), PP, JP, RP);
-      let SP;
-      for (SP in PP.stencil && fP.stencil.parse(PP.stencil, JP, RP), PP.textures) fP.setTexture(SP, GP.h.Parse(PP.textures[SP], JP, RP));
-      for (SP in PP.textureArrays) {
-        const AP = PP.textureArrays[SP],
-          sP = [];
-        for (let PP = 0; PP < AP.length; PP++) sP.push(GP.h.Parse(AP[PP], JP, RP));
-        fP.setTextureArray(SP, sP)
+    function me(ee, Qe, je) {
+      const Me = le.c.Parse((() => new Pe(ee.name, Qe, ee.shaderPath, ee.options, ee.storeEffectOnSubMeshes)), ee, Qe, je);
+      let Re;
+      for (Re in ee.stencil && Me.stencil.parse(ee.stencil, Qe, je), ee.textures) Me.setTexture(Re, ne.d.Parse(ee.textures[Re], Qe, je));
+      for (Re in ee.textureArrays) {
+        const le = ee.textureArrays[Re],
+          ae = [];
+        for (let ee = 0; ee < le.length; ee++) ae.push(ne.d.Parse(le[ee], Qe, je));
+        Me.setTextureArray(Re, ae)
       }
-      for (SP in PP.ints) fP.setInt(SP, PP.ints[SP]);
-      for (SP in PP.uints) fP.setUInt(SP, PP.uints[SP]);
-      for (SP in PP.floats) fP.setFloat(SP, PP.floats[SP]);
-      for (SP in PP.floatsArrays) fP.setFloats(SP, PP.floatsArrays[SP]);
-      for (SP in PP.colors3) {
-        const JP = PP.colors3[SP];
-        fP.setColor3(SP, {
-          r: JP[0],
-          g: JP[1],
-          b: JP[2]
+      for (Re in ee.ints) Me.setInt(Re, ee.ints[Re]);
+      for (Re in ee.uints) Me.setUInt(Re, ee.uints[Re]);
+      for (Re in ee.floats) Me.setFloat(Re, ee.floats[Re]);
+      for (Re in ee.floatsArrays) Me.setFloats(Re, ee.floatsArrays[Re]);
+      for (Re in ee.colors3) {
+        const Qe = ee.colors3[Re];
+        Me.setColor3(Re, {
+          r: Qe[0],
+          g: Qe[1],
+          b: Qe[2]
         })
       }
-      for (SP in PP.colors3Arrays) {
-        const JP = PP.colors3Arrays[SP].reduce(((PP, JP, RP) => (RP % 3 === 0 ? PP.push([JP]) : PP[PP.length - 1].push(JP), PP)), []).map((PP => ({
-          r: PP[0],
-          g: PP[1],
-          b: PP[2]
+      for (Re in ee.colors3Arrays) {
+        const Qe = ee.colors3Arrays[Re].reduce(((ee, Qe, je) => (je % 3 === 0 ? ee.push([Qe]) : ee[ee.length - 1].push(Qe), ee)), []).map((ee => ({
+          r: ee[0],
+          g: ee[1],
+          b: ee[2]
         })));
-        fP.setColor3Array(SP, JP)
+        Me.setColor3Array(Re, Qe)
       }
-      for (SP in PP.colors4) {
-        const JP = PP.colors4[SP];
-        fP.setColor4(SP, {
-          r: JP[0],
-          g: JP[1],
-          b: JP[2],
-          a: JP[3]
+      for (Re in ee.colors4) {
+        const Qe = ee.colors4[Re];
+        Me.setColor4(Re, {
+          r: Qe[0],
+          g: Qe[1],
+          b: Qe[2],
+          a: Qe[3]
         })
       }
-      for (SP in PP.colors4Arrays) {
-        const JP = PP.colors4Arrays[SP].reduce(((PP, JP, RP) => (RP % 4 === 0 ? PP.push([JP]) : PP[PP.length - 1].push(JP), PP)), []).map((PP => ({
-          r: PP[0],
-          g: PP[1],
-          b: PP[2],
-          a: PP[3]
+      for (Re in ee.colors4Arrays) {
+        const Qe = ee.colors4Arrays[Re].reduce(((ee, Qe, je) => (je % 4 === 0 ? ee.push([Qe]) : ee[ee.length - 1].push(Qe), ee)), []).map((ee => ({
+          r: ee[0],
+          g: ee[1],
+          b: ee[2],
+          a: ee[3]
         })));
-        fP.setColor4Array(SP, JP)
+        Me.setColor4Array(Re, Qe)
       }
-      for (SP in PP.vectors2) {
-        const JP = PP.vectors2[SP];
-        fP.setVector2(SP, {
-          x: JP[0],
-          y: JP[1]
+      for (Re in ee.vectors2) {
+        const Qe = ee.vectors2[Re];
+        Me.setVector2(Re, {
+          x: Qe[0],
+          y: Qe[1]
         })
       }
-      for (SP in PP.vectors3) {
-        const JP = PP.vectors3[SP];
-        fP.setVector3(SP, {
-          x: JP[0],
-          y: JP[1],
-          z: JP[2]
+      for (Re in ee.vectors3) {
+        const Qe = ee.vectors3[Re];
+        Me.setVector3(Re, {
+          x: Qe[0],
+          y: Qe[1],
+          z: Qe[2]
         })
       }
-      for (SP in PP.vectors4) {
-        const JP = PP.vectors4[SP];
-        fP.setVector4(SP, {
-          x: JP[0],
-          y: JP[1],
-          z: JP[2],
-          w: JP[3]
+      for (Re in ee.vectors4) {
+        const Qe = ee.vectors4[Re];
+        Me.setVector4(Re, {
+          x: Qe[0],
+          y: Qe[1],
+          z: Qe[2],
+          w: Qe[3]
         })
       }
-      for (SP in PP.quaternions) fP.setQuaternion(SP, sP.g.FromArray(PP.quaternions[SP]));
-      for (SP in PP.matrices) fP.setMatrix(SP, sP.d.FromArray(PP.matrices[SP]));
-      const lP = fP;
-      for (SP in PP.matrixArray) lP._matrixArrays[SP] = new Float32Array(PP.matrixArray[SP]);
-      for (SP in PP.matrices3x3) fP.setMatrix3x3(SP, PP.matrices3x3[SP]);
-      for (SP in PP.matrices2x2) fP.setMatrix2x2(SP, PP.matrices2x2[SP]);
-      for (SP in PP.vectors2Arrays) fP.setArray2(SP, PP.vectors2Arrays[SP]);
-      for (SP in PP.vectors3Arrays) fP.setArray3(SP, PP.vectors3Arrays[SP]);
-      for (SP in PP.vectors4Arrays) fP.setArray4(SP, PP.vectors4Arrays[SP]);
-      for (SP in PP.quaternionsArrays) fP.setArray4(SP, PP.quaternionsArrays[SP]);
-      return fP
+      for (Re in ee.quaternions) Me.setQuaternion(Re, ae.f.FromArray(ee.quaternions[Re]));
+      for (Re in ee.matrices) Me.setMatrix(Re, ae.b.FromArray(ee.matrices[Re]));
+      const Ye = Me;
+      for (Re in ee.matrixArray) Ye._matrixArrays[Re] = new Float32Array(ee.matrixArray[Re]);
+      for (Re in ee.matrices3x3) Me.setMatrix3x3(Re, ee.matrices3x3[Re]);
+      for (Re in ee.matrices2x2) Me.setMatrix2x2(Re, ee.matrices2x2[Re]);
+      for (Re in ee.vectors2Arrays) Me.setArray2(Re, ee.vectors2Arrays[Re]);
+      for (Re in ee.vectors3Arrays) Me.setArray3(Re, ee.vectors3Arrays[Re]);
+      for (Re in ee.vectors4Arrays) Me.setArray4(Re, ee.vectors4Arrays[Re]);
+      for (Re in ee.quaternionsArrays) Me.setArray4(Re, ee.quaternionsArrays[Re]);
+      return Me
     }
-    async function HP(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-      return await new Promise(((fP, sP) => {
-        const SP = new wP.e;
-        SP.addEventListener("readystatechange", (() => {
-          if (4 == SP.readyState)
-            if (200 == SP.status) {
-              const JP = LP(JSON.parse(SP.responseText), RP || gP.b.LastCreatedScene, AP);
-              PP && (JP.name = PP), fP(JP)
-            } else sP("Unable to load the ShaderMaterial")
-        })), SP.open("GET", JP), SP.send()
+    async function pe(ee, Qe, je) {
+      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
+      return await new Promise(((Me, ae) => {
+        const Re = new re.b;
+        Re.addEventListener("readystatechange", (() => {
+          if (4 == Re.readyState)
+            if (200 == Re.status) {
+              const Qe = me(JSON.parse(Re.responseText), je || Ke.b.LastCreatedScene, le);
+              ee && (Qe.name = ee), Me(Qe)
+            } else ae("Unable to load the ShaderMaterial")
+        })), Re.open("GET", Qe), Re.send()
       }))
     }
-    async function ZP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-      const AP = this?.SnippetUrl ?? xP.SnippetUrl;
-      return await new Promise(((fP, sP) => {
-        const SP = new wP.e;
-        SP.addEventListener("readystatechange", (() => {
-          if (4 == SP.readyState)
-            if (200 == SP.status) {
-              const AP = JSON.parse(JSON.parse(SP.responseText).jsonPayload),
-                sP = LP(JSON.parse(AP.shaderMaterial), JP || gP.b.LastCreatedScene, RP);
-              sP.snippetId = PP, fP(sP)
-            } else sP("Unable to load the snippet " + PP)
-        })), SP.open("GET", AP + "/" + PP.replace(/#/g, "/")), SP.send()
+    async function ce(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+      const le = this?.SnippetUrl ?? Pe.SnippetUrl;
+      return await new Promise(((Me, ae) => {
+        const Re = new re.b;
+        Re.addEventListener("readystatechange", (() => {
+          if (4 == Re.readyState)
+            if (200 == Re.status) {
+              const le = JSON.parse(JSON.parse(Re.responseText).jsonPayload),
+                ae = me(JSON.parse(le.shaderMaterial), Qe || Ke.b.LastCreatedScene, je);
+              ae.snippetId = ee, Me(ae)
+            } else ae("Unable to load the snippet " + ee)
+        })), Re.open("GET", le + "/" + ee.replace(/#/g, "/")), Re.send()
       }))
     }
-    xP.SnippetUrl = "https://snippet.babylonjs.com";
-    const nP = ZP;
-    let DP = !1;
+    Pe.SnippetUrl = "https://snippet.babylonjs.com";
+    const ve = ce;
+    let Se = !1;
 
-    function TP() {
-      DP || (DP = !0, xP.Parse = LP, xP.ParseFromFileAsync = HP, xP.ParseFromSnippetAsync = ZP, xP.CreateFromSnippetAsync = nP, (0, zP.f)("BABYLON.ShaderMaterial", xP))
+    function he() {
+      Se || (Se = !0, Pe.Parse = me, Pe.ParseFromFileAsync = pe, Pe.ParseFromSnippetAsync = ce, Pe.CreateFromSnippetAsync = ve, (0, fe.e)("BABYLON.ShaderMaterial", Pe))
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

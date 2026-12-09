@@ -1,52 +1,52 @@
 export const id = 290;
 export const ids = [290];
 export const modules = {
-  44376: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => UP
+  44244: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      default: () => xe
     });
-    RP(8514);
-    var AP = RP(71),
-      fP = RP(44379),
-      sP = RP(44638),
-      SP = RP(44754),
-      GP = RP(44799),
-      lP = RP(44819),
-      wP = RP(41084),
-      IP = RP(40965),
-      gP = RP(44952),
-      jP = RP(45005),
-      vP = (RP(45029), RP(433)),
-      yP = RP(898),
-      zP = RP(1442),
-      pP = RP(16),
-      xP = RP(4940),
-      LP = RP(1784),
-      HP = RP(1706),
-      ZP = RP(8509),
-      nP = RP(8519),
-      DP = RP(6077),
-      TP = RP(40548),
-      hP = RP(1536);
-    const aP = 1.2,
-      YP = .2,
-      iP = new Set(["Escape", "KeyG"]),
-      WP = {
+    je(8464);
+    var le = je(69),
+      Me = je(44253),
+      ae = je(44504),
+      Re = je(44628),
+      ne = je(44667),
+      Ye = je(44687),
+      re = je(41040),
+      oe = je(40907),
+      Ke = je(44831),
+      ie = je(44895),
+      Ae = (je(44920), je(430)),
+      we = je(862),
+      fe = je(1412),
+      Ne = je(20),
+      Pe = je(4941),
+      me = je(1768),
+      pe = je(1676),
+      ce = je(8459),
+      ve = je(8472),
+      Se = je(6051),
+      he = je(40503),
+      Ge = je(1515);
+    const Fe = 1.2,
+      ge = .2,
+      te = new Set(["Escape", "KeyG"]),
+      Be = {
         ArrowLeft: -1,
         ArrowRight: 1
       },
-      mP = "ArrowUp",
-      OP = new Set([...Object.keys(WP), mP, "ArrowDown"]),
-      rP = 32,
-      XP = 1,
-      oP = 10,
-      NP = "F4",
-      cP = "Period",
-      FP = Math.PI / 2 - .001,
-      kP = Math.PI / 6,
-      qP = Math.PI / 6,
-      eP = 1.08,
-      dP = [{
+      ze = "ArrowUp",
+      Le = new Set([...Object.keys(Be), ze, "ArrowDown"]),
+      Te = 32,
+      Ue = 1,
+      qe = 10,
+      Je = "F4",
+      We = "Period",
+      Ce = Math.PI / 2 - .001,
+      ye = Math.PI / 6,
+      Ie = Math.PI / 6,
+      He = 1.08,
+      se = [{
         name: "X",
         direction: [1, 0, 0],
         colour: "#e5534b"
@@ -59,387 +59,387 @@ export const modules = {
         direction: [0, 0, 1],
         colour: "#539bf5"
       }],
-      KP = 24,
-      BP = 7,
-      QP = 4,
-      CP = .01,
-      MP = 4;
+      be = 24,
+      de = 7,
+      ke = 4,
+      Oe = .01,
+      Xe = 4;
 
-    function UP(PP) {
+    function xe(ee) {
       let {
-        heatmap: JP,
-        scale: RP,
-        fullyOpaqueFrom: XP,
-        bounds: kP,
-        fitBounds: qP,
-        schematic: eP,
-        controls: dP,
-        onStepTime: KP,
-        onShowAllTime: BP,
-        onTogglePlaying: QP,
-        getReadout: MP = null
-      } = PP;
+        heatmap: Qe,
+        scale: je,
+        fullyOpaqueFrom: Ue,
+        bounds: ye,
+        fitBounds: Ie,
+        schematic: He,
+        controls: se,
+        onStepTime: be,
+        onShowAllTime: de,
+        onTogglePlaying: ke,
+        getReadout: Xe = null
+      } = ee;
       const {
-        t: UP
-      } = (0, zP.A)(), {
-        clientEscMenuOptions: sJ
-      } = (0, pP.q)(["clientEscMenuOptions"]), lJ = (0, AP.useRef)(null), wJ = (0, AP.useRef)(null), IJ = (0, AP.useRef)(null), gJ = (0, xP.b)(lJ), [jJ, vJ] = (0, AP.useState)(!1), [yJ, zJ] = (0, AP.useState)(!1), [pJ, xJ] = (0, AP.useState)(!0), LJ = (0, AP.useRef)(!1), [HJ, ZJ] = (0, AP.useState)(!1), nJ = yJ || !pJ && HJ, [DJ, TJ] = (0, AP.useState)(!1), [hJ, aJ] = (0, AP.useState)(!0), [YJ, iJ] = (0, AP.useState)(null), WJ = kP.min, [mJ, OJ] = (0, AP.useState)(WJ);
-      mJ[0] === WJ[0] && mJ[1] === WJ[1] && mJ[2] === WJ[2] || (OJ(WJ), null !== YJ && iJ({
-        ...YJ,
-        position: SJ(YJ.position, SJ(mJ, GJ(WJ, -1)))
+        t: xe
+      } = (0, fe.F)(), {
+        clientEscMenuOptions: aQ
+      } = (0, Ne.n)(["clientEscMenuOptions"]), YQ = (0, le.useRef)(null), rQ = (0, le.useRef)(null), oQ = (0, le.useRef)(null), KQ = (0, Pe.e)(YQ), [iQ, AQ] = (0, le.useState)(!1), [wQ, fQ] = (0, le.useState)(!1), [NQ, PQ] = (0, le.useState)(!0), mQ = (0, le.useRef)(!1), [pQ, cQ] = (0, le.useState)(!1), vQ = wQ || !NQ && pQ, [SQ, hQ] = (0, le.useState)(!1), [GQ, FQ] = (0, le.useState)(!0), [gQ, tQ] = (0, le.useState)(null), BQ = ye.min, [zQ, LQ] = (0, le.useState)(BQ);
+      zQ[0] === BQ[0] && zQ[1] === BQ[1] && zQ[2] === BQ[2] || (LQ(BQ), null !== gQ && tQ({
+        ...gQ,
+        position: RQ(gQ.position, RQ(zQ, nQ(BQ, -1)))
       }));
-      const rJ = (0, AP.useMemo)((() => function(PP) {
-          return [PP.max[0] - PP.min[0] + 1, PP.max[1] - PP.min[1] + 1, PP.max[2] - PP.min[2] + 1]
-        }(kP)), [kP]),
-        XJ = (0, AP.useMemo)((() => function(PP, JP) {
-          const RP = [],
-            AP = [];
-          for (const [fP, sP] of Object.entries(PP.frequencies)) {
-            const PP = Number(fP);
-            for (const [fP, SP] of Object.entries(sP)) {
-              const sP = Number(fP);
-              for (const [fP, GP] of Object.entries(SP)) GP <= 0 || (RP.push(PP - JP[0], sP - JP[1], Number(fP) - JP[2]), AP.push(GP))
+      const TQ = (0, le.useMemo)((() => function(ee) {
+          return [ee.max[0] - ee.min[0] + 1, ee.max[1] - ee.min[1] + 1, ee.max[2] - ee.min[2] + 1]
+        }(ye)), [ye]),
+        UQ = (0, le.useMemo)((() => function(ee, Qe) {
+          const je = [],
+            le = [];
+          for (const [Me, ae] of Object.entries(ee.frequencies)) {
+            const ee = Number(Me);
+            for (const [Me, Re] of Object.entries(ae)) {
+              const ae = Number(Me);
+              for (const [Me, ne] of Object.entries(Re)) ne <= 0 || (je.push(ee - Qe[0], ae - Qe[1], Number(Me) - Qe[2]), le.push(ne))
             }
           }
           return {
-            positions: Int32Array.from(RP),
-            values: Float64Array.from(AP),
-            count: AP.length
+            positions: Int32Array.from(je),
+            values: Float64Array.from(le),
+            count: le.length
           }
-        }(JP, WJ)), [JP, WJ]),
-        oJ = aP * sJ.cameraFOV / 100,
-        NJ = gJ.height > 0 ? gJ.width / gJ.height : 1,
-        cJ = (0, AP.useMemo)((() => function(PP, JP) {
+        }(Qe, BQ)), [Qe, BQ]),
+        qQ = Fe * aQ.cameraFOV / 100,
+        JQ = KQ.height > 0 ? KQ.width / KQ.height : 1,
+        WQ = (0, le.useMemo)((() => function(ee, Qe) {
           return {
-            min: [PP.min[0] - JP[0], PP.min[1] - JP[1], PP.min[2] - JP[2]],
-            max: [PP.max[0] - JP[0] + 1, PP.max[1] - JP[1] + 1, PP.max[2] - JP[2] + 1]
+            min: [ee.min[0] - Qe[0], ee.min[1] - Qe[1], ee.min[2] - Qe[2]],
+            max: [ee.max[0] - Qe[0] + 1, ee.max[1] - Qe[1] + 1, ee.max[2] - Qe[2] + 1]
           }
-        }(qP, WJ)), [qP, WJ]),
-        FJ = RJ(cJ, NJ, oJ),
-        kJ = null !== YJ && void 0 !== YJ ? YJ : FJ,
-        qJ = (0, AP.useRef)({
-          fittedView: FJ,
-          fieldOfView: oJ,
-          mouseSensitivity: sJ.mouseSensitivity,
-          canLock: pJ
+        }(Ie, BQ)), [Ie, BQ]),
+        CQ = jQ(WQ, JQ, qQ),
+        yQ = null !== gQ && void 0 !== gQ ? gQ : CQ,
+        IQ = (0, le.useRef)({
+          fittedView: CQ,
+          fieldOfView: qQ,
+          mouseSensitivity: aQ.mouseSensitivity,
+          canLock: NQ
         });
-      qJ.current = {
-        fittedView: FJ,
-        fieldOfView: oJ,
-        mouseSensitivity: sJ.mouseSensitivity,
-        canLock: pJ
+      IQ.current = {
+        fittedView: CQ,
+        fieldOfView: qQ,
+        mouseSensitivity: aQ.mouseSensitivity,
+        canLock: NQ
       };
-      const eJ = (0, AP.useMemo)((() => {
-          if (!nJ) return null;
-          const PP = (PP, RP, AP) => {
-              var fP, sP, SP;
-              return null !== (fP = null === (sP = JP.frequencies[PP + WJ[0]]) || void 0 === sP || null === (SP = sP[RP + WJ[1]]) || void 0 === SP ? void 0 : SP[AP + WJ[2]]) && void 0 !== fP ? fP : 0
+      const HQ = (0, le.useMemo)((() => {
+          if (!vQ) return null;
+          const ee = (ee, je, le) => {
+              var Me, ae, Re;
+              return null !== (Me = null === (ae = Qe.frequencies[ee + BQ[0]]) || void 0 === ae || null === (Re = ae[je + BQ[1]]) || void 0 === Re ? void 0 : Re[le + BQ[2]]) && void 0 !== Me ? Me : 0
             },
-            AP = function(PP, JP, RP, AP) {
-              let fP = 0,
-                sP = 1 / 0;
-              for (const gP of [0, 1, 2]) {
-                if (0 === JP[gP]) {
-                  if (PP[gP] < 0 || PP[gP] > RP[gP]) return null;
+            le = function(ee, Qe, je, le) {
+              let Me = 0,
+                ae = 1 / 0;
+              for (const Ke of [0, 1, 2]) {
+                if (0 === Qe[Ke]) {
+                  if (ee[Ke] < 0 || ee[Ke] > je[Ke]) return null;
                   continue
                 }
-                const AP = (0 - PP[gP]) / JP[gP],
-                  SP = (RP[gP] - PP[gP]) / JP[gP];
-                fP = Math.max(fP, Math.min(AP, SP)), sP = Math.min(sP, Math.max(AP, SP))
+                const le = (0 - ee[Ke]) / Qe[Ke],
+                  Re = (je[Ke] - ee[Ke]) / Qe[Ke];
+                Me = Math.max(Me, Math.min(le, Re)), ae = Math.min(ae, Math.max(le, Re))
               }
-              if (fP > sP) return null;
-              const SP = [0, 1, 2].map((AP => Math.min(RP[AP] - 1, Math.max(0, Math.floor(PP[AP] + JP[AP] * fP))))),
-                GP = [0, 1, 2].map((PP => Math.sign(JP[PP]))),
-                lP = [0, 1, 2].map((RP => {
-                  if (0 === GP[RP]) return 1 / 0;
-                  return ((GP[RP] > 0 ? SP[RP] + 1 : SP[RP]) - PP[RP]) / JP[RP]
+              if (Me > ae) return null;
+              const Re = [0, 1, 2].map((le => Math.min(je[le] - 1, Math.max(0, Math.floor(ee[le] + Qe[le] * Me))))),
+                ne = [0, 1, 2].map((ee => Math.sign(Qe[ee]))),
+                Ye = [0, 1, 2].map((je => {
+                  if (0 === ne[je]) return 1 / 0;
+                  return ((ne[je] > 0 ? Re[je] + 1 : Re[je]) - ee[je]) / Qe[je]
                 })),
-                wP = [0, 1, 2].map((PP => 0 === GP[PP] ? 1 / 0 : Math.abs(1 / JP[PP])));
-              let IP = null;
+                re = [0, 1, 2].map((ee => 0 === ne[ee] ? 1 / 0 : Math.abs(1 / Qe[ee])));
+              let oe = null;
               for (;;) {
-                const PP = AP(SP[0], SP[1], SP[2]);
-                if (PP >= 1) return SP;
-                PP > 0 && (IP = [SP[0], SP[1], SP[2]]);
-                const JP = lP[0] < lP[1] ? lP[0] < lP[2] ? 0 : 2 : lP[1] < lP[2] ? 1 : 2;
-                if (lP[JP] > sP) return IP;
-                if (SP[JP] += GP[JP], lP[JP] += wP[JP], SP[JP] < 0 || SP[JP] >= RP[JP]) return IP
+                const ee = le(Re[0], Re[1], Re[2]);
+                if (ee >= 1) return Re;
+                ee > 0 && (oe = [Re[0], Re[1], Re[2]]);
+                const Qe = Ye[0] < Ye[1] ? Ye[0] < Ye[2] ? 0 : 2 : Ye[1] < Ye[2] ? 1 : 2;
+                if (Ye[Qe] > ae) return oe;
+                if (Re[Qe] += ne[Qe], Ye[Qe] += re[Qe], Re[Qe] < 0 || Re[Qe] >= je[Qe]) return oe
               }
-            }(kJ.position, PJ(kJ), rJ, ((JP, AP, fP) => (0, ZP.w)(PP(JP, AP, fP), RP, XP)));
-          return null === AP ? null : {
-            x: AP[0] + WJ[0],
-            y: AP[1] + WJ[1],
-            z: AP[2] + WJ[2],
-            value: PP(AP[0], AP[1], AP[2])
+            }(yQ.position, eQ(yQ), TQ, ((Qe, le, Me) => (0, ce.y)(ee(Qe, le, Me), je, Ue)));
+          return null === le ? null : {
+            x: le[0] + BQ[0],
+            y: le[1] + BQ[1],
+            z: le[2] + BQ[2],
+            value: ee(le[0], le[1], le[2])
           }
-        }), [nJ, JP, WJ, kJ, rJ, RP, XP]),
+        }), [vQ, Qe, BQ, yQ, TQ, je, Ue]),
         {
-          keyHandlers: dJ
-        } = (0, nP.h)({
-          isEnabled: nJ,
-          claimedKeyCodes: OP,
-          kj: PP => {
-            iJ((JP => function(PP, JP) {
-              const RP = [Math.sin(PP.heading), 0, Math.cos(PP.heading)],
-                AP = SJ(SJ(GJ(RP, JP.forward), GJ(JJ(PP.heading), JP.right)), [0, JP.up, 0]);
+          keyHandlers: sQ
+        } = (0, ve.i)({
+          isEnabled: vQ,
+          claimedKeyCodes: Le,
+          QA: ee => {
+            tQ((Qe => function(ee, Qe) {
+              const je = [Math.sin(ee.heading), 0, Math.cos(ee.heading)],
+                le = RQ(RQ(nQ(je, Qe.forward), nQ(QQ(ee.heading), Qe.right)), [0, Qe.up, 0]);
               return {
-                ...PP,
-                position: SJ(PP.position, AP)
+                ...ee,
+                position: RQ(ee.position, le)
               }
-            }(null !== JP && void 0 !== JP ? JP : qJ.current.fittedView, PP)))
+            }(null !== Qe && void 0 !== Qe ? Qe : IQ.current.fittedView, ee)))
           },
-          onZoomChange: TJ
+          onZoomChange: hQ
         });
-      (0, AP.useEffect)((() => {
-        const PP = wJ.current;
-        if (!PP) return;
-        let JP;
+      (0, le.useEffect)((() => {
+        const ee = rQ.current;
+        if (!ee) return;
+        let Qe;
         try {
-          JP = function(PP, JP) {
-            const RP = new fP.c(PP, !0, {
+          Qe = function(ee, Qe) {
+            const je = new Me.b(ee, !0, {
                 stencil: !1
               }, !0),
-              AP = new sP.b(RP),
-              [vP, yP, zP] = ZP.M;
-            AP.clearColor = new wP.c(vP / 255, yP / 255, zP / 255, 1);
-            const pP = new SP.c("Heatmap3DCamera", IP.Cy.Zero(), AP);
-            pP.fov = JP, pP.minZ = .05;
-            const xP = new GP.c("Heatmap3DLight", new IP.Cy(.4, 1, -.6), AP);
-            xP.diffuse = wP.Color3.White(), xP.groundColor = wP.Color3.Black(), xP.specular = wP.Color3.Black();
-            const LP = new lP.StandardMaterial("Heatmap3DCellMaterial", AP);
-            LP.diffuseColor = new wP.Color3(.4, .4, .4), LP.emissiveColor = new wP.Color3(.62, .62, .62), LP.specularColor = wP.Color3.Black();
-            const HP = (0, gP.d)("Heatmap3DCells", {
+              le = new ae.e(je),
+              [Ae, we, fe] = ce.P;
+            le.clearColor = new re.e(Ae / 255, we / 255, fe / 255, 1);
+            const Ne = new Re.d("Heatmap3DCamera", oe.Qf.Zero(), le);
+            Ne.fov = Qe, Ne.minZ = .05;
+            const Pe = new ne.d("Heatmap3DLight", new oe.Qf(.4, 1, -.6), le);
+            Pe.diffuse = re.Color3.White(), Pe.groundColor = re.Color3.Black(), Pe.specular = re.Color3.Black();
+            const me = new Ye.StandardMaterial("Heatmap3DCellMaterial", le);
+            me.diffuseColor = new re.Color3(.4, .4, .4), me.emissiveColor = new re.Color3(.62, .62, .62), me.specularColor = re.Color3.Black();
+            const pe = (0, Ke.d)("Heatmap3DCells", {
               size: 1
-            }, AP);
-            HP.material = LP, HP.sp = !1, HP.Qy = !0, HP.isVisible = !1;
-            const nP = (0, gP.d)("Heatmap3DTranslucentCells", {
+            }, le);
+            pe.material = me, pe.AN = !1, pe.ef = !0, pe.isVisible = !1;
+            const ve = (0, Ke.d)("Heatmap3DTranslucentCells", {
               size: 1
-            }, AP);
-            nP.material = LP, nP.hasVertexAlpha = !0, nP.sp = !1, nP.Qy = !0, nP.isVisible = !1;
-            const DP = new lP.StandardMaterial("Heatmap3DSchematicMaterial", AP);
-            DP.diffuseColor = new wP.Color3(.6, .6, .6), DP.emissiveColor = new wP.Color3(.4, .4, .4), DP.specularColor = wP.Color3.Black();
-            const TP = (0, gP.d)("Heatmap3DSchematicBlocks", {
+            }, le);
+            ve.material = me, ve.hasVertexAlpha = !0, ve.AN = !1, ve.ef = !0, ve.isVisible = !1;
+            const Se = new Ye.StandardMaterial("Heatmap3DSchematicMaterial", le);
+            Se.diffuseColor = new re.Color3(.6, .6, .6), Se.emissiveColor = new re.Color3(.4, .4, .4), Se.specularColor = re.Color3.Black();
+            const he = (0, Ke.d)("Heatmap3DSchematicBlocks", {
               size: 1
-            }, AP);
-            TP.material = DP, TP.sp = !1, TP.Qy = !0, TP.isVisible = !1;
-            const hP = (0, jP.c)("Heatmap3DTarget", {
-              lines: uP([-.52, -.52, -.52], [.52, .52, .52])
-            }, AP);
-            return hP.color = new wP.Color3(.06, .14, .23), hP.renderingGroupId = 1, hP.sp = !1, hP.isVisible = !1, {
-              engine: RP,
-              Rp: AP,
-              camera: pP,
-              cells: HP,
-              translucentCells: nP,
+            }, le);
+            he.material = Se, he.AN = !1, he.ef = !0, he.isVisible = !1;
+            const Ge = (0, ie.b)("Heatmap3DTarget", {
+              lines: De([-.52, -.52, -.52], [.52, .52, .52])
+            }, le);
+            return Ge.color = new re.Color3(.06, .14, .23), Ge.renderingGroupId = 1, Ge.AN = !1, Ge.isVisible = !1, {
+              engine: je,
+              KN: le,
+              camera: Ne,
+              cells: pe,
+              translucentCells: ve,
               translucent: {
-                pp: new Float32Array(0),
+                Of: new Float32Array(0),
                 colours: new Float32Array(0),
                 count: 0
               },
               translucentSortedFrom: null,
-              schematicBlocks: TP,
-              targetOutline: hP,
+              schematicBlocks: he,
+              targetOutline: Ge,
               chunkGrid: null,
               chunkGridCentre: null,
               chunkGridOrigin: null,
-              targetFieldOfView: JP,
+              targetFieldOfView: Qe,
               needsRender: !0
             }
-          }(PP, qJ.current.fieldOfView)
-        } catch (RP) {
-          return console.error("Failed to start the 3D heatmap", RP), void vJ(!0)
+          }(ee, IQ.current.fieldOfView)
+        } catch (je) {
+          return console.error("Failed to start the 3D heatmap", je), void AQ(!0)
         }
-        return IJ.current = JP, JP.engine.runRenderLoop((() => {
-          const PP = JP.camera;
-          PP.fov !== JP.targetFieldOfView && (PP.fov += (JP.targetFieldOfView - PP.fov) * (PP.fov > JP.targetFieldOfView ? .3 : .2), Math.abs(JP.targetFieldOfView - PP.fov) < 5e-4 && (PP.fov = JP.targetFieldOfView), JP.needsRender = !0), JP.needsRender && (JP.Rp.render(), JP.needsRender = !JP.Rp.isReady() || !JP.engine.areAllEffectsReady())
+        return oQ.current = Qe, Qe.engine.runRenderLoop((() => {
+          const ee = Qe.camera;
+          ee.fov !== Qe.targetFieldOfView && (ee.fov += (Qe.targetFieldOfView - ee.fov) * (ee.fov > Qe.targetFieldOfView ? .3 : .2), Math.abs(Qe.targetFieldOfView - ee.fov) < 5e-4 && (ee.fov = Qe.targetFieldOfView), Qe.needsRender = !0), Qe.needsRender && (Qe.KN.render(), Qe.needsRender = !Qe.KN.isReady() || !Qe.engine.areAllEffectsReady())
         })), () => {
-          IJ.current = null, JP.engine.dispose()
+          oQ.current = null, Qe.engine.dispose()
         }
-      }), []), (0, AP.useEffect)((() => {
-        const PP = wJ.current;
-        if (!PP) return;
-        const JP = () => {
-            LJ.current = !1, zJ(document.pointerLockElement === PP)
+      }), []), (0, le.useEffect)((() => {
+        const ee = rQ.current;
+        if (!ee) return;
+        const Qe = () => {
+            mQ.current = !1, fQ(document.pointerLockElement === ee)
           },
-          RP = () => {
-            LJ.current && (LJ.current = !1, xJ(!1))
+          je = () => {
+            mQ.current && (mQ.current = !1, PQ(!1))
           },
-          AP = JP => {
-            const RP = !qJ.current.canLock && document.activeElement === PP && 0 !== (1 & JP.buttons);
-            if (document.pointerLockElement !== PP && !RP) return;
-            const AP = qJ.current.mouseSensitivity * TP.d;
-            iJ((PP => function(PP, JP, RP) {
-              const AP = 2 * Math.PI;
+          le = Qe => {
+            const je = !IQ.current.canLock && document.activeElement === ee && 0 !== (1 & Qe.buttons);
+            if (document.pointerLockElement !== ee && !je) return;
+            const le = IQ.current.mouseSensitivity * he.h;
+            tQ((ee => function(ee, Qe, je) {
+              const le = 2 * Math.PI;
               return {
-                ...PP,
-                heading: ((PP.heading + JP) % AP + AP) % AP,
-                pitch: Math.max(-FP, Math.min(FP, PP.pitch + RP))
+                ...ee,
+                heading: ((ee.heading + Qe) % le + le) % le,
+                pitch: Math.max(-Ce, Math.min(Ce, ee.pitch + je))
               }
-            }(null !== PP && void 0 !== PP ? PP : qJ.current.fittedView, JP.movementX * AP, JP.movementY * AP)))
+            }(null !== ee && void 0 !== ee ? ee : IQ.current.fittedView, Qe.movementX * le, Qe.movementY * le)))
           };
-        return document.addEventListener("pointerlockchange", JP), document.addEventListener("pointerlockerror", RP), document.addEventListener("pointermove", AP), () => {
-          document.removeEventListener("pointerlockchange", JP), document.removeEventListener("pointerlockerror", RP), document.removeEventListener("pointermove", AP), document.pointerLockElement === PP && (0, DP.d)()
+        return document.addEventListener("pointerlockchange", Qe), document.addEventListener("pointerlockerror", je), document.addEventListener("pointermove", le), () => {
+          document.removeEventListener("pointerlockchange", Qe), document.removeEventListener("pointerlockerror", je), document.removeEventListener("pointermove", le), document.pointerLockElement === ee && (0, Se.c)()
         }
-      }), []), (0, AP.useEffect)((() => {
-        const PP = IJ.current;
-        null !== PP && 0 !== gJ.width && 0 !== gJ.height && (PP.engine.resize(), PP.needsRender = !0)
-      }), [gJ.width, gJ.height]), (0, AP.useEffect)((() => {
-        const PP = IJ.current;
-        null !== PP && (PP.targetFieldOfView = oJ * (DJ ? YP : 1))
-      }), [oJ, DJ]), (0, AP.useEffect)((() => {
-        const PP = IJ.current;
-        null !== PP && function(PP, JP, RP, AP) {
-          const fP = [],
-            sP = [],
-            SP = [],
-            GP = [];
-          for (let lP = 0; lP < JP.count; lP++) {
-            const PP = JP.values[lP],
-              wP = (0, ZP.w)(PP, RP, AP);
-            if (wP <= 0) continue;
-            const [IP, gP, jP] = (0, ZP.m)((0, ZP.F)(PP, RP)), vP = wP >= 1;
-            (vP ? fP : SP).push(JP.positions[3 * lP] + .5, JP.positions[3 * lP + 1] + .5, JP.positions[3 * lP + 2] + .5), (vP ? sP : GP).push(IP / 255, gP / 255, jP / 255, wP)
+      }), []), (0, le.useEffect)((() => {
+        const ee = oQ.current;
+        null !== ee && 0 !== KQ.width && 0 !== KQ.height && (ee.engine.resize(), ee.needsRender = !0)
+      }), [KQ.width, KQ.height]), (0, le.useEffect)((() => {
+        const ee = oQ.current;
+        null !== ee && (ee.targetFieldOfView = qQ * (SQ ? ge : 1))
+      }), [qQ, SQ]), (0, le.useEffect)((() => {
+        const ee = oQ.current;
+        null !== ee && function(ee, Qe, je, le) {
+          const Me = [],
+            ae = [],
+            Re = [],
+            ne = [];
+          for (let Ye = 0; Ye < Qe.count; Ye++) {
+            const ee = Qe.values[Ye],
+              re = (0, ce.y)(ee, je, le);
+            if (re <= 0) continue;
+            const [oe, Ke, ie] = (0, ce.p)((0, ce.L)(ee, je)), Ae = re >= 1;
+            (Ae ? Me : Re).push(Qe.positions[3 * Ye] + .5, Qe.positions[3 * Ye + 1] + .5, Qe.positions[3 * Ye + 2] + .5), (Ae ? ae : ne).push(oe / 255, Ke / 255, ie / 255, re)
           }
-          VP(PP.cells, Float32Array.from(fP), Float32Array.from(sP), sP.length / 4), PP.translucent = {
-            pp: Float32Array.from(SP),
-            colours: Float32Array.from(GP),
-            count: GP.length / 4
-          }, PP.translucentSortedFrom = null, EP(PP), PP.needsRender = !0
-        }(PP, XJ, RP, XP)
-      }), [XJ, RP, XP]), (0, AP.useEffect)((() => {
-        const PP = IJ.current;
-        null !== PP && function(PP, JP) {
-          PP.chunkGridOrigin = JP, PP.chunkGridCentre = null, bP(PP)
-        }(PP, kP.min)
-      }), [kP]), (0, AP.useEffect)((() => {
-        const PP = IJ.current;
-        null !== PP && function(PP, JP, RP) {
-          const AP = [],
-            fP = [];
-          if (null !== JP) {
+          ue(ee.cells, Float32Array.from(Me), Float32Array.from(ae), ae.length / 4), ee.translucent = {
+            Of: Float32Array.from(Re),
+            colours: Float32Array.from(ne),
+            count: ne.length / 4
+          }, ee.translucentSortedFrom = null, Ze(ee), ee.needsRender = !0
+        }(ee, UQ, je, Ue)
+      }), [UQ, je, Ue]), (0, le.useEffect)((() => {
+        const ee = oQ.current;
+        null !== ee && function(ee, Qe) {
+          ee.chunkGridOrigin = Qe, ee.chunkGridCentre = null, Ve(ee)
+        }(ee, ye.min)
+      }), [ye]), (0, le.useEffect)((() => {
+        const ee = oQ.current;
+        null !== ee && function(ee, Qe, je) {
+          const le = [],
+            Me = [];
+          if (null !== Qe) {
             const {
-              positions: PP,
-              colours: sP,
-              count: SP
-            } = JP.surface;
-            for (let JP = 0; JP < SP; JP++) {
-              const SP = [PP[3 * JP], PP[3 * JP + 1], PP[3 * JP + 2]];
-              [0, 1, 2].every((PP => SP[PP] >= RP.min[PP] - rP && SP[PP] <= RP.max[PP] + rP)) && (AP.push(SP[0] - RP.min[0] + .5, SP[1] - RP.min[1] + .5, SP[2] - RP.min[2] + .5), fP.push(sP[3 * JP] / 255, sP[3 * JP + 1] / 255, sP[3 * JP + 2] / 255, 1))
+              positions: ee,
+              colours: ae,
+              count: Re
+            } = Qe.surface;
+            for (let Qe = 0; Qe < Re; Qe++) {
+              const Re = [ee[3 * Qe], ee[3 * Qe + 1], ee[3 * Qe + 2]];
+              [0, 1, 2].every((ee => Re[ee] >= je.min[ee] - Te && Re[ee] <= je.max[ee] + Te)) && (le.push(Re[0] - je.min[0] + .5, Re[1] - je.min[1] + .5, Re[2] - je.min[2] + .5), Me.push(ae[3 * Qe] / 255, ae[3 * Qe + 1] / 255, ae[3 * Qe + 2] / 255, 1))
             }
           }
-          VP(PP.schematicBlocks, Float32Array.from(AP), Float32Array.from(fP), fP.length / 4), PP.needsRender = !0
-        }(PP, eP, kP)
-      }), [eP, kP]), (0, AP.useEffect)((() => {
-        const PP = IJ.current;
-        null !== PP && null !== PP.chunkGrid && (PP.chunkGrid.isVisible = hJ, PP.needsRender = !0)
-      }), [hJ, kP]), (0, AP.useEffect)((() => {
-        const PP = IJ.current;
-        null !== PP && function(PP, JP, RP) {
+          ue(ee.schematicBlocks, Float32Array.from(le), Float32Array.from(Me), Me.length / 4), ee.needsRender = !0
+        }(ee, He, ye)
+      }), [He, ye]), (0, le.useEffect)((() => {
+        const ee = oQ.current;
+        null !== ee && null !== ee.chunkGrid && (ee.chunkGrid.isVisible = GQ, ee.needsRender = !0)
+      }), [GQ, ye]), (0, le.useEffect)((() => {
+        const ee = oQ.current;
+        null !== ee && function(ee, Qe, je) {
           const {
-            camera: AP
-          } = PP;
-          AP.position.set(JP.position[0], JP.position[1], JP.position[2]), AP.rotation.set(JP.pitch, JP.heading, 0);
-          const fP = (oP + 1) * yP.d.hg * Math.sqrt(3);
-          AP.maxZ = Math.max(fP, Math.hypot(...SJ(JP.position, GJ(fJ({
+            camera: le
+          } = ee;
+          le.position.set(Qe.position[0], Qe.position[1], Qe.position[2]), le.rotation.set(Qe.pitch, Qe.heading, 0);
+          const Me = (qe + 1) * we.h.tK * Math.sqrt(3);
+          le.maxZ = Math.max(Me, Math.hypot(...RQ(Qe.position, nQ(MQ({
             min: [0, 0, 0],
-            max: RP
-          }), -1))) + 2 * Math.hypot(...RP)), bP(PP), EP(PP), PP.needsRender = !0
-        }(PP, kJ, rJ)
-      }), [kJ, rJ]), (0, AP.useEffect)((() => {
-        const PP = IJ.current;
-        null !== PP && (PP.targetOutline.isVisible = null !== eJ, null !== eJ && PP.targetOutline.position.set(eJ.x - WJ[0] + .5, eJ.y - WJ[1] + .5, eJ.z - WJ[2] + .5), PP.needsRender = !0)
-      }), [eJ, WJ]);
-      return (0, hP.jsxs)("div", {
+            max: je
+          }), -1))) + 2 * Math.hypot(...je)), Ve(ee), Ze(ee), ee.needsRender = !0
+        }(ee, yQ, TQ)
+      }), [yQ, TQ]), (0, le.useEffect)((() => {
+        const ee = oQ.current;
+        null !== ee && (ee.targetOutline.isVisible = null !== HQ, null !== HQ && ee.targetOutline.position.set(HQ.x - BQ[0] + .5, HQ.y - BQ[1] + .5, HQ.z - BQ[2] + .5), ee.needsRender = !0)
+      }), [HQ, BQ]);
+      return (0, Ge.jsxs)("div", {
         className: "StudioHeatmapMap StudioHeatmap3D",
-        ref: lJ,
-        children: [(0, hP.jsx)("canvas", {
+        ref: YQ,
+        children: [(0, Ge.jsx)("canvas", {
           className: "StudioHeatmapMapCanvas",
-          ref: wJ,
+          ref: rQ,
           style: {
-            width: `${gJ.width}px`,
-            height: `${gJ.height}px`
+            width: `${KQ.width}px`,
+            height: `${KQ.height}px`
           },
           tabIndex: 0,
-          "aria-label": UP("3D heatmap"),
+          "aria-label": xe("3D heatmap"),
           onClick: () => {
-            const PP = wJ.current;
-            if (null === PP) return;
-            if (PP.focus({
+            const ee = rQ.current;
+            if (null === ee) return;
+            if (ee.focus({
                 preventScroll: !0
-              }), yJ || !pJ) return;
-            const JP = PP.requestPointerLock();
-            JP instanceof Promise ? JP.catch((PP => {
-              PP instanceof DOMException && ("WrongDocumentError" === PP.name || "NotSupportedError" === PP.name) && xJ(!1)
-            })) : LJ.current = !0
+              }), wQ || !NQ) return;
+            const Qe = ee.requestPointerLock();
+            Qe instanceof Promise ? Qe.catch((ee => {
+              ee instanceof DOMException && ("WrongDocumentError" === ee.name || "NotSupportedError" === ee.name) && PQ(!1)
+            })) : mQ.current = !0
           },
-          ...dJ,
-          onKeyDown: PP => {
-            if (nJ && iP.has(PP.code)) return PP.preventDefault(), void(() => {
-              const PP = wJ.current;
-              null !== PP && document.pointerLockElement === PP ? (0, DP.d)() : null === PP || void 0 === PP || PP.blur()
+          ...sQ,
+          onKeyDown: ee => {
+            if (vQ && te.has(ee.code)) return ee.preventDefault(), void(() => {
+              const ee = rQ.current;
+              null !== ee && document.pointerLockElement === ee ? (0, Se.c)() : null === ee || void 0 === ee || ee.blur()
             })();
-            const JP = WP[PP.code];
-            return nJ && void 0 !== JP ? (PP.preventDefault(), void KP(JP)) : nJ && (0, nP.e)("replayPlayPause", PP.code) && !(0, nP.e)("Zoom", PP.code) ? (PP.preventDefault(), void(PP.repeat || QP())) : nJ && PP.code === mP ? (PP.preventDefault(), void BP()) : nJ && PP.code === cP ? (PP.preventDefault(), void iJ(null)) : nJ && PP.code === NP ? (PP.preventDefault(), void aJ((PP => !PP))) : void dJ.onKeyDown(PP)
+            const Qe = Be[ee.code];
+            return vQ && void 0 !== Qe ? (ee.preventDefault(), void be(Qe)) : vQ && (0, ve.e)("replayPlayPause", ee.code) && !(0, ve.e)("Zoom", ee.code) ? (ee.preventDefault(), void(ee.repeat || ke())) : vQ && ee.code === ze ? (ee.preventDefault(), void de()) : vQ && ee.code === We ? (ee.preventDefault(), void tQ(null)) : vQ && ee.code === Je ? (ee.preventDefault(), void FQ((ee => !ee))) : void sQ.onKeyDown(ee)
           },
           onFocus: () => {
-            ZJ(!0)
+            cQ(!0)
           },
           onBlur: () => {
-            ZJ(!1), dJ.onBlur()
+            cQ(!1), sQ.onBlur()
           }
-        }), jJ && (0, hP.jsx)("div", {
+        }), iQ && (0, Ge.jsx)("div", {
           className: "StudioHeatmap3DUnavailable SmallTextLight",
-          children: UP("3D view isn't available in this browser.")
-        }), nJ && (0, hP.jsx)("div", {
+          children: xe("3D view isn't available in this browser.")
+        }), vQ && (0, Ge.jsx)("div", {
           className: "StudioHeatmap3DCrosshair"
-        }), (0, hP.jsx)("div", {
+        }), (0, Ge.jsx)("div", {
           className: "StudioHeatmap3DCoordinates SmallTextLight",
-          children: kJ.position.map(((PP, JP) => (PP + WJ[JP]).toFixed(2))).join(" ")
-        }), hJ && (0, hP.jsx)(tP, {
-          heading: kJ.heading,
-          pitch: kJ.pitch,
-          onViewFrom: PP => {
-            const JP = GJ(PP, -1),
-              RP = 0 === JP[1] ? {
-                heading: Math.atan2(JP[0], JP[2]),
+          children: yQ.position.map(((ee, Qe) => (ee + BQ[Qe]).toFixed(2))).join(" ")
+        }), GQ && (0, Ge.jsx)(Ee, {
+          heading: yQ.heading,
+          pitch: yQ.pitch,
+          onViewFrom: ee => {
+            const Qe = nQ(ee, -1),
+              je = 0 === Qe[1] ? {
+                heading: Math.atan2(Qe[0], Qe[2]),
                 pitch: 0
               } : {
-                heading: kJ.heading,
-                pitch: JP[1] < 0 ? FP : -FP
+                heading: yQ.heading,
+                pitch: Qe[1] < 0 ? Ce : -Ce
               };
-            iJ(RJ(cJ, NJ, oJ, RP))
+            tQ(jQ(WQ, JQ, qQ, je))
           },
-          onTurn: (PP, JP) => {
-            iJ((RP => function(PP, JP, RP, AP) {
-              return AJ(PP, JP, {
-                heading: PP.heading + RP * CP,
-                pitch: Math.max(-FP, Math.min(FP, PP.pitch + AP * CP))
+          onTurn: (ee, Qe) => {
+            tQ((je => function(ee, Qe, je, le) {
+              return lQ(ee, Qe, {
+                heading: ee.heading + je * Oe,
+                pitch: Math.max(-Ce, Math.min(Ce, ee.pitch + le * Oe))
               })
-            }(null !== RP && void 0 !== RP ? RP : qJ.current.fittedView, fJ(cJ), PP, JP)))
+            }(null !== je && void 0 !== je ? je : IQ.current.fittedView, MQ(WQ), ee, Qe)))
           },
           onFlip: () => {
-            iJ((PP => function(PP, JP) {
-              return AJ(PP, JP, {
-                heading: PP.heading + Math.PI,
-                pitch: -PP.pitch
+            tQ((ee => function(ee, Qe) {
+              return lQ(ee, Qe, {
+                heading: ee.heading + Math.PI,
+                pitch: -ee.pitch
               })
-            }(null !== PP && void 0 !== PP ? PP : qJ.current.fittedView, fJ(cJ))))
+            }(null !== ee && void 0 !== ee ? ee : IQ.current.fittedView, MQ(WQ))))
           }
-        }), null !== eJ && (0, hP.jsx)("div", {
+        }), null !== HQ && (0, Ge.jsx)("div", {
           className: "StudioHeatmapMapReadout SmallTextLight",
-          children: null === MP ? UP("studio:heatmapBlockReadout", {
-            x: eJ.x,
-            y: eJ.y,
-            z: eJ.z,
-            count: (0, vP.X)(eJ.value)
-          }) : MP(eJ.x, eJ.y, eJ.z, eJ.value)
-        }), (0, hP.jsxs)("div", {
+          children: null === Xe ? xe("studio:heatmapBlockReadout", {
+            x: HQ.x,
+            y: HQ.y,
+            z: HQ.z,
+            count: (0, Ae.T)(HQ.value)
+          }) : Xe(HQ.x, HQ.y, HQ.z, HQ.value)
+        }), (0, Ge.jsxs)("div", {
           className: "StudioHeatmapMapControls",
-          children: [dP, (0, hP.jsx)(LP.O, {
-            active: null === YJ,
+          children: [se, (0, Ge.jsx)(me.$, {
+            active: null === gQ,
             onClick: () => {
-              iJ(null)
+              tQ(null)
             },
-            children: (0, hP.jsx)(HP.b, {
+            children: (0, Ge.jsx)(pe.e, {
               name: "eye"
             })
           })]
@@ -447,324 +447,324 @@ export const modules = {
       })
     }
 
-    function tP(PP) {
+    function Ee(ee) {
       let {
-        heading: JP,
-        pitch: RP,
-        onViewFrom: fP,
-        onTurn: sP,
-        onFlip: SP
-      } = PP;
+        heading: Qe,
+        pitch: je,
+        onViewFrom: Me,
+        onTurn: ae,
+        onFlip: Re
+      } = ee;
       const {
-        t: GP
-      } = (0, zP.A)(), lP = (0, AP.useRef)(null), wP = PJ({
-        heading: JP,
-        pitch: RP
-      }), IP = JJ(JP), gP = wJ(wP, IP), jP = KP + BP + 2, vP = dP.flatMap((PP => [1, -1].map((JP => {
-        const RP = GJ(PP.direction, JP);
+        t: ne
+      } = (0, fe.F)(), Ye = (0, le.useRef)(null), re = eQ({
+        heading: Qe,
+        pitch: je
+      }), oe = QQ(Qe), Ke = rQ(re, oe), ie = be + de + 2, Ae = se.flatMap((ee => [1, -1].map((Qe => {
+        const je = nQ(ee.direction, Qe);
         return {
-          ...PP,
-          sign: JP,
-          direction: RP,
-          endX: jP + lJ(RP, IP) * KP,
-          endY: jP - lJ(RP, gP) * KP,
-          depth: lJ(RP, wP)
+          ...ee,
+          sign: Qe,
+          direction: je,
+          endX: ie + YQ(je, oe) * be,
+          endY: ie - YQ(je, Ke) * be,
+          depth: YQ(je, re)
         }
-      })))).sort(((PP, JP) => JP.depth - PP.depth));
-      return (0, hP.jsxs)("svg", {
+      })))).sort(((ee, Qe) => Qe.depth - ee.depth));
+      return (0, Ge.jsxs)("svg", {
         className: "StudioHeatmap3DGizmo",
-        width: 2 * jP,
-        height: 2 * jP,
+        width: 2 * ie,
+        height: 2 * ie,
         "aria-hidden": !0,
-        onPointerDown: PP => {
-          var JP, RP;
-          PP.currentTarget.setPointerCapture(PP.pointerId);
-          const AP = PP.target,
-            fP = AP.getAttribute("data-end");
-          lP.current = {
-            pointerId: PP.pointerId,
-            x: PP.clientX,
-            y: PP.clientY,
+        onPointerDown: ee => {
+          var Qe, je;
+          ee.currentTarget.setPointerCapture(ee.pointerId);
+          const le = ee.target,
+            Me = le.getAttribute("data-end");
+          Ye.current = {
+            pointerId: ee.pointerId,
+            x: ee.clientX,
+            y: ee.clientY,
             travel: 0,
-            side: null === fP ? null : null !== (JP = null === (RP = vP[Number(fP)]) || void 0 === RP ? void 0 : RP.direction) && void 0 !== JP ? JP : null,
-            isOnMiddle: AP.hasAttribute("data-middle")
+            side: null === Me ? null : null !== (Qe = null === (je = Ae[Number(Me)]) || void 0 === je ? void 0 : je.direction) && void 0 !== Qe ? Qe : null,
+            isOnMiddle: le.hasAttribute("data-middle")
           }
         },
-        onPointerMove: PP => {
-          const JP = lP.current;
-          if (null === JP || JP.pointerId !== PP.pointerId) return;
-          const RP = PP.clientX - JP.x,
-            AP = PP.clientY - JP.y;
-          JP.x = PP.clientX, JP.y = PP.clientY, JP.travel += Math.abs(RP) + Math.abs(AP), JP.travel >= MP && sP(RP, AP)
+        onPointerMove: ee => {
+          const Qe = Ye.current;
+          if (null === Qe || Qe.pointerId !== ee.pointerId) return;
+          const je = ee.clientX - Qe.x,
+            le = ee.clientY - Qe.y;
+          Qe.x = ee.clientX, Qe.y = ee.clientY, Qe.travel += Math.abs(je) + Math.abs(le), Qe.travel >= Xe && ae(je, le)
         },
-        onPointerUp: PP => {
-          const JP = lP.current;
-          lP.current = null, null === JP || JP.pointerId !== PP.pointerId || JP.travel >= MP || (null !== JP.side ? fP(JP.side) : JP.isOnMiddle && SP())
+        onPointerUp: ee => {
+          const Qe = Ye.current;
+          Ye.current = null, null === Qe || Qe.pointerId !== ee.pointerId || Qe.travel >= Xe || (null !== Qe.side ? Me(Qe.side) : Qe.isOnMiddle && Re())
         },
         onPointerCancel: () => {
-          lP.current = null
+          Ye.current = null
         },
-        children: [vP.map(((PP, JP) => {
-          const RP = PP.sign > 0;
-          return (0, hP.jsxs)("g", {
-            children: [(0, hP.jsx)("line", {
-              x1: jP,
-              y1: jP,
-              x2: PP.endX,
-              y2: PP.endY,
-              stroke: PP.colour,
-              strokeOpacity: RP ? 1 : .5,
+        children: [Ae.map(((ee, Qe) => {
+          const je = ee.sign > 0;
+          return (0, Ge.jsxs)("g", {
+            children: [(0, Ge.jsx)("line", {
+              x1: ie,
+              y1: ie,
+              x2: ee.endX,
+              y2: ee.endY,
+              stroke: ee.colour,
+              strokeOpacity: je ? 1 : .5,
               strokeWidth: 2,
               strokeLinecap: "round"
-            }), (0, hP.jsx)("circle", {
+            }), (0, Ge.jsx)("circle", {
               className: "StudioHeatmap3DGizmoEnd",
-              "data-end": JP,
-              cx: PP.endX,
-              cy: PP.endY,
-              r: RP ? BP : BP - 1,
-              fill: PP.colour,
-              fillOpacity: RP ? 1 : .3,
-              stroke: PP.colour,
-              strokeWidth: RP ? 0 : 1.5,
-              children: (0, hP.jsx)("title", {
-                children: `${GP("View from")} ${RP?"+":"\u2212"}${PP.name}`
+              "data-end": Qe,
+              cx: ee.endX,
+              cy: ee.endY,
+              r: je ? de : de - 1,
+              fill: ee.colour,
+              fillOpacity: je ? 1 : .3,
+              stroke: ee.colour,
+              strokeWidth: je ? 0 : 1.5,
+              children: (0, Ge.jsx)("title", {
+                children: `${ne("View from")} ${je?"+":"\u2212"}${ee.name}`
               })
-            }), RP && (0, hP.jsx)("text", {
+            }), je && (0, Ge.jsx)("text", {
               pointerEvents: "none",
-              x: PP.endX,
-              y: PP.endY,
+              x: ee.endX,
+              y: ee.endY,
               fill: "#151515",
               fontSize: 9,
               fontWeight: "bold",
               textAnchor: "middle",
               dominantBaseline: "central",
-              children: PP.name
+              children: ee.name
             })]
-          }, `${RP?"+":"-"}${PP.name}`)
-        })), (0, hP.jsx)("circle", {
+          }, `${je?"+":"-"}${ee.name}`)
+        })), (0, Ge.jsx)("circle", {
           className: "StudioHeatmap3DGizmoEnd",
           "data-middle": !0,
-          cx: jP,
-          cy: jP,
-          r: QP,
+          cx: ie,
+          cy: ie,
+          r: ke,
           fill: "#d0d0d0",
           fillOpacity: .85,
-          children: (0, hP.jsx)("title", {
-            children: GP("View from the opposite side")
+          children: (0, Ge.jsx)("title", {
+            children: ne("View from the opposite side")
           })
         })]
       })
     }
 
-    function bP(PP) {
-      var JP, RP, AP;
+    function Ve(ee) {
+      var Qe, je, le;
       const {
-        chunkGridOrigin: fP,
-        camera: sP
-      } = PP;
-      if (null === fP) return;
-      const SP = [sP.position.x, sP.position.y, sP.position.z],
-        GP = [0, 2].map((PP => Math.floor((SP[PP] + fP[PP]) / yP.d.hg))),
-        lP = PP.chunkGridCentre;
-      if (null !== lP && lP.every(((PP, JP) => PP === GP[JP]))) return;
-      const gP = null === (JP = null === (RP = PP.chunkGrid) || void 0 === RP ? void 0 : RP.isVisible) || void 0 === JP || JP;
-      null === (AP = PP.chunkGrid) || void 0 === AP || AP.dispose();
-      const [vP, zP] = [0, 2].map(((PP, JP) => {
-        const RP = [];
-        for (let AP = GP[JP] - oP; AP <= GP[JP] + oP + 1; AP++) RP.push(AP * yP.d.hg - fP[PP]);
-        return RP
-      })), pP = -fP[1], xP = [];
-      for (const wP of zP) xP.push([new IP.Cy(vP[0], pP, wP), new IP.Cy(vP[vP.length - 1], pP, wP)]);
-      for (const wP of vP) xP.push([new IP.Cy(wP, pP, zP[0]), new IP.Cy(wP, pP, zP[zP.length - 1])]);
-      const LP = (0, jP.c)("Heatmap3DChunkGrid", {
-        lines: xP
-      }, PP.Rp);
-      LP.color = new wP.Color3(.45, .6, .78), LP.sp = !1, LP.isVisible = gP, PP.chunkGrid = LP, PP.chunkGridCentre = GP, PP.needsRender = !0
+        chunkGridOrigin: Me,
+        camera: ae
+      } = ee;
+      if (null === Me) return;
+      const Re = [ae.position.x, ae.position.y, ae.position.z],
+        ne = [0, 2].map((ee => Math.floor((Re[ee] + Me[ee]) / we.h.tK))),
+        Ye = ee.chunkGridCentre;
+      if (null !== Ye && Ye.every(((ee, Qe) => ee === ne[Qe]))) return;
+      const Ke = null === (Qe = null === (je = ee.chunkGrid) || void 0 === je ? void 0 : je.isVisible) || void 0 === Qe || Qe;
+      null === (le = ee.chunkGrid) || void 0 === le || le.dispose();
+      const [Ae, fe] = [0, 2].map(((ee, Qe) => {
+        const je = [];
+        for (let le = ne[Qe] - qe; le <= ne[Qe] + qe + 1; le++) je.push(le * we.h.tK - Me[ee]);
+        return je
+      })), Ne = -Me[1], Pe = [];
+      for (const re of fe) Pe.push([new oe.Qf(Ae[0], Ne, re), new oe.Qf(Ae[Ae.length - 1], Ne, re)]);
+      for (const re of Ae) Pe.push([new oe.Qf(re, Ne, fe[0]), new oe.Qf(re, Ne, fe[fe.length - 1])]);
+      const me = (0, ie.b)("Heatmap3DChunkGrid", {
+        lines: Pe
+      }, ee.KN);
+      me.color = new re.Color3(.45, .6, .78), me.AN = !1, me.isVisible = Ke, ee.chunkGrid = me, ee.chunkGridCentre = ne, ee.needsRender = !0
     }
 
-    function VP(PP, JP, RP, AP) {
-      PP.zAP("matrix", function(PP, JP) {
-        const RP = new Float32Array(16 * JP);
-        for (let AP = 0; AP < JP; AP++) {
-          const JP = 16 * AP;
-          RP[JP] = 1, RP[JP + 5] = 1, RP[JP + 10] = 1, RP[JP + 12] = PP[3 * AP], RP[JP + 13] = PP[3 * AP + 1], RP[JP + 14] = PP[3 * AP + 2], RP[JP + 15] = 1
+    function ue(ee, Qe, je, le) {
+      ee.nle("matrix", function(ee, Qe) {
+        const je = new Float32Array(16 * Qe);
+        for (let le = 0; le < Qe; le++) {
+          const Qe = 16 * le;
+          je[Qe] = 1, je[Qe + 5] = 1, je[Qe + 10] = 1, je[Qe + 12] = ee[3 * le], je[Qe + 13] = ee[3 * le + 1], je[Qe + 14] = ee[3 * le + 2], je[Qe + 15] = 1
         }
-        return RP
-      }(JP, AP), 16, !0), PP.zAP("color", RP, 4, !0), PP.isVisible = AP > 0
+        return je
+      }(Qe, le), 16, !0), ee.nle("color", je, 4, !0), ee.isVisible = le > 0
     }
 
-    function EP(PP) {
+    function Ze(ee) {
       const {
-        camera: JP,
-        translucent: RP
-      } = PP, AP = [JP.position.x, JP.position.y, JP.position.z], fP = PP.translucentSortedFrom;
-      if (null !== fP && Math.hypot(AP[0] - fP[0], AP[1] - fP[1], AP[2] - fP[2]) < XP) return;
-      PP.translucentSortedFrom = AP;
-      const sP = new Float64Array(RP.count),
-        SP = new Uint32Array(RP.count);
-      for (let wP = 0; wP < RP.count; wP++) {
-        const PP = RP.pp[3 * wP] - AP[0],
-          JP = RP.pp[3 * wP + 1] - AP[1],
-          fP = RP.pp[3 * wP + 2] - AP[2];
-        sP[wP] = PP * PP + JP * JP + fP * fP, SP[wP] = wP
+        camera: Qe,
+        translucent: je
+      } = ee, le = [Qe.position.x, Qe.position.y, Qe.position.z], Me = ee.translucentSortedFrom;
+      if (null !== Me && Math.hypot(le[0] - Me[0], le[1] - Me[1], le[2] - Me[2]) < Ue) return;
+      ee.translucentSortedFrom = le;
+      const ae = new Float64Array(je.count),
+        Re = new Uint32Array(je.count);
+      for (let re = 0; re < je.count; re++) {
+        const ee = je.Of[3 * re] - le[0],
+          Qe = je.Of[3 * re + 1] - le[1],
+          Me = je.Of[3 * re + 2] - le[2];
+        ae[re] = ee * ee + Qe * Qe + Me * Me, Re[re] = re
       }
-      SP.sort(((PP, JP) => sP[JP] - sP[PP]));
-      const GP = new Float32Array(3 * RP.count),
-        lP = new Float32Array(4 * RP.count);
-      SP.forEach(((PP, JP) => {
-        GP.set(RP.pp.subarray(3 * PP, 3 * PP + 3), 3 * JP), lP.set(RP.colours.subarray(4 * PP, 4 * PP + 4), 4 * JP)
-      })), VP(PP.translucentCells, GP, lP, RP.count), PP.needsRender = !0
+      Re.sort(((ee, Qe) => ae[Qe] - ae[ee]));
+      const ne = new Float32Array(3 * je.count),
+        Ye = new Float32Array(4 * je.count);
+      Re.forEach(((ee, Qe) => {
+        ne.set(je.Of.subarray(3 * ee, 3 * ee + 3), 3 * Qe), Ye.set(je.colours.subarray(4 * ee, 4 * ee + 4), 4 * Qe)
+      })), ue(ee.translucentCells, ne, Ye, je.count), ee.needsRender = !0
     }
 
-    function uP(PP, JP) {
-      const RP = (RP, AP, fP) => new IP.Cy(0 === RP ? PP[0] : JP[0], 0 === AP ? PP[1] : JP[1], 0 === fP ? PP[2] : JP[2]),
-        AP = [];
-      for (const fP of [0, 1])
-        for (const PP of [0, 1]) AP.push([RP(0, fP, PP), RP(1, fP, PP)], [RP(fP, 0, PP), RP(fP, 1, PP)], [RP(fP, PP, 0), RP(fP, PP, 1)]);
-      return AP
+    function De(ee, Qe) {
+      const je = (je, le, Me) => new oe.Qf(0 === je ? ee[0] : Qe[0], 0 === le ? ee[1] : Qe[1], 0 === Me ? ee[2] : Qe[2]),
+        le = [];
+      for (const Me of [0, 1])
+        for (const ee of [0, 1]) le.push([je(0, Me, ee), je(1, Me, ee)], [je(Me, 0, ee), je(Me, 1, ee)], [je(Me, ee, 0), je(Me, ee, 1)]);
+      return le
     }
 
-    function PJ(PP) {
-      return [Math.sin(PP.heading) * Math.cos(PP.pitch), -Math.sin(PP.pitch), Math.cos(PP.heading) * Math.cos(PP.pitch)]
+    function eQ(ee) {
+      return [Math.sin(ee.heading) * Math.cos(ee.pitch), -Math.sin(ee.pitch), Math.cos(ee.heading) * Math.cos(ee.pitch)]
     }
 
-    function JJ(PP) {
-      return [Math.cos(PP), 0, -Math.sin(PP)]
+    function QQ(ee) {
+      return [Math.cos(ee), 0, -Math.sin(ee)]
     }
 
-    function RJ(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
-        heading: kP,
-        pitch: qP
+    function jQ(ee, Qe, je) {
+      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: ye,
+        pitch: Ie
       };
-      const fP = [PP.max[0] - PP.min[0], PP.max[1] - PP.min[1], PP.max[2] - PP.min[2]],
-        sP = PJ(AP),
-        SP = JJ(AP.heading),
-        GP = wJ(sP, SP),
-        lP = Math.tan(RP / 2),
-        wP = lP * JP;
-      let IP = 1;
-      for (const gP of [-fP[0] / 2, fP[0] / 2])
-        for (const PP of [-fP[1] / 2, fP[1] / 2])
-          for (const JP of [-fP[2] / 2, fP[2] / 2]) {
-            const RP = [gP, PP, JP],
-              AP = lJ(RP, sP);
-            IP = Math.max(IP, Math.abs(lJ(RP, SP)) / wP - AP, Math.abs(lJ(RP, GP)) / lP - AP)
+      const Me = [ee.max[0] - ee.min[0], ee.max[1] - ee.min[1], ee.max[2] - ee.min[2]],
+        ae = eQ(le),
+        Re = QQ(le.heading),
+        ne = rQ(ae, Re),
+        Ye = Math.tan(je / 2),
+        re = Ye * Qe;
+      let oe = 1;
+      for (const Ke of [-Me[0] / 2, Me[0] / 2])
+        for (const ee of [-Me[1] / 2, Me[1] / 2])
+          for (const Qe of [-Me[2] / 2, Me[2] / 2]) {
+            const je = [Ke, ee, Qe],
+              le = YQ(je, ae);
+            oe = Math.max(oe, Math.abs(YQ(je, Re)) / re - le, Math.abs(YQ(je, ne)) / Ye - le)
           }
       return {
-        position: SJ([PP.min[0] + fP[0] / 2, PP.min[1] + fP[1] / 2, PP.min[2] + fP[2] / 2], GJ(sP, -IP * eP)),
-        heading: AP.heading,
-        pitch: AP.pitch
+        position: RQ([ee.min[0] + Me[0] / 2, ee.min[1] + Me[1] / 2, ee.min[2] + Me[2] / 2], nQ(ae, -oe * He)),
+        heading: le.heading,
+        pitch: le.pitch
       }
     }
 
-    function AJ(PP, JP, RP) {
-      const AP = sJ(PP),
-        fP = sJ(RP),
-        sP = SJ(PP.position, GJ(JP, -1)),
-        SP = [0, 1, 2].reduce(((PP, JP) => SJ(PP, GJ(fP[JP], lJ(sP, AP[JP])))), [0, 0, 0]);
+    function lQ(ee, Qe, je) {
+      const le = aQ(ee),
+        Me = aQ(je),
+        ae = RQ(ee.position, nQ(Qe, -1)),
+        Re = [0, 1, 2].reduce(((ee, Qe) => RQ(ee, nQ(Me[Qe], YQ(ae, le[Qe])))), [0, 0, 0]);
       return {
-        position: SJ(JP, SP),
-        heading: RP.heading,
-        pitch: RP.pitch
+        position: RQ(Qe, Re),
+        heading: je.heading,
+        pitch: je.pitch
       }
     }
 
-    function fJ(PP) {
-      return GJ(SJ(PP.min, PP.max), .5)
+    function MQ(ee) {
+      return nQ(RQ(ee.min, ee.max), .5)
     }
 
-    function sJ(PP) {
-      const JP = PJ(PP),
-        RP = JJ(PP.heading);
-      return [JP, RP, wJ(JP, RP)]
+    function aQ(ee) {
+      const Qe = eQ(ee),
+        je = QQ(ee.heading);
+      return [Qe, je, rQ(Qe, je)]
     }
 
-    function SJ(PP, JP) {
-      return [PP[0] + JP[0], PP[1] + JP[1], PP[2] + JP[2]]
+    function RQ(ee, Qe) {
+      return [ee[0] + Qe[0], ee[1] + Qe[1], ee[2] + Qe[2]]
     }
 
-    function GJ(PP, JP) {
-      return [PP[0] * JP, PP[1] * JP, PP[2] * JP]
+    function nQ(ee, Qe) {
+      return [ee[0] * Qe, ee[1] * Qe, ee[2] * Qe]
     }
 
-    function lJ(PP, JP) {
-      return PP[0] * JP[0] + PP[1] * JP[1] + PP[2] * JP[2]
+    function YQ(ee, Qe) {
+      return ee[0] * Qe[0] + ee[1] * Qe[1] + ee[2] * Qe[2]
     }
 
-    function wJ(PP, JP) {
-      return [PP[1] * JP[2] - PP[2] * JP[1], PP[2] * JP[0] - PP[0] * JP[2], PP[0] * JP[1] - PP[1] * JP[0]]
+    function rQ(ee, Qe) {
+      return [ee[1] * Qe[2] - ee[2] * Qe[1], ee[2] * Qe[0] - ee[0] * Qe[2], ee[0] * Qe[1] - ee[1] * Qe[0]]
     }
   },
-  40548: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => AP,
-      d: () => fP,
-      f: () => yP,
-      j: () => vP,
-      k: () => GP,
-      l: () => pP,
-      m: () => jP,
-      o: () => wP,
-      r: () => xP,
-      t: () => IP,
-      u: () => lP,
-      y: () => gP
+  40503: (ee, Qe, je) => {
+    je.d(Qe, {
+      C: () => Pe,
+      F: () => oe,
+      G: () => Ye,
+      I: () => Ke,
+      e: () => le,
+      h: () => Me,
+      k: () => we,
+      m: () => Ae,
+      o: () => ne,
+      s: () => Ne,
+      v: () => ie,
+      y: () => re
     });
-    const AP = Math.PI / 2 - .001,
-      fP = .0066 * Math.PI / 180,
-      sP = 2 * Math.PI,
-      SP = 1e-9;
+    const le = Math.PI / 2 - .001,
+      Me = .0066 * Math.PI / 180,
+      ae = 2 * Math.PI,
+      Re = 1e-9;
 
-    function GP(PP, JP) {
-      JP.heading = PP.heading, JP.pitch = PP.pitch
+    function ne(ee, Qe) {
+      Qe.heading = ee.heading, Qe.pitch = ee.pitch
     }
 
-    function lP(PP, JP) {
-      const RP = JP - PP;
-      return RP - sP * Math.floor((RP + Math.PI) / sP)
+    function Ye(ee, Qe) {
+      const je = Qe - ee;
+      return je - ae * Math.floor((je + Math.PI) / ae)
     }
 
-    function wP(PP, JP, RP) {
-      return PP + lP(PP, JP) * RP
+    function re(ee, Qe, je) {
+      return ee + Ye(ee, Qe) * je
     }
 
-    function IP(PP) {
-      if (!Number.isFinite(PP)) return PP;
-      const JP = PP - sP * Math.floor(PP / sP);
-      return JP < sP ? JP : 0
+    function oe(ee) {
+      if (!Number.isFinite(ee)) return ee;
+      const Qe = ee - ae * Math.floor(ee / ae);
+      return Qe < ae ? Qe : 0
     }
 
-    function gP(PP, JP) {
-      return PP + lP(PP, JP)
+    function Ke(ee, Qe) {
+      return ee + Ye(ee, Qe)
     }
 
-    function jP(PP) {
-      return PP < .5 ? 4 * PP * PP * PP : 1 - (-2 * PP + 2) ** 3 / 2
+    function ie(ee) {
+      return ee < .5 ? 4 * ee * ee * ee : 1 - (-2 * ee + 2) ** 3 / 2
     }
 
-    function vP(PP) {
-      return Math.max(-AP, Math.min(AP, PP))
+    function Ae(ee) {
+      return Math.max(-le, Math.min(le, ee))
     }
 
-    function yP(PP, JP, RP) {
-      const AP = Math.cos(JP);
-      return RP[0] = AP * Math.sin(PP), RP[1] = -Math.sin(JP), RP[2] = AP * Math.cos(PP), RP
+    function we(ee, Qe, je) {
+      const le = Math.cos(Qe);
+      return je[0] = le * Math.sin(ee), je[1] = -Math.sin(Qe), je[2] = le * Math.cos(ee), je
     }
 
-    function zP(PP, JP, RP, AP) {
-      const fP = Math.sqrt(PP * PP + RP * RP);
-      return fP < SP && Math.abs(JP) < SP || (fP >= SP && (AP.heading = Math.atan2(PP, RP)), AP.pitch = vP(Math.atan2(-JP, fP) + 0)), AP
+    function fe(ee, Qe, je, le) {
+      const Me = Math.sqrt(ee * ee + je * je);
+      return Me < Re && Math.abs(Qe) < Re || (Me >= Re && (le.heading = Math.atan2(ee, je)), le.pitch = Ae(Math.atan2(-Qe, Me) + 0)), le
     }
 
-    function pP(PP, JP) {
-      return zP(PP[0], PP[1], PP[2], JP)
+    function Ne(ee, Qe) {
+      return fe(ee[0], ee[1], ee[2], Qe)
     }
 
-    function xP(PP, JP, RP) {
-      return zP(JP[0] - PP[0], JP[1] - PP[1], JP[2] - PP[2], RP)
+    function Pe(ee, Qe, je) {
+      return fe(Qe[0] - ee[0], Qe[1] - ee[1], Qe[2] - ee[2], je)
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

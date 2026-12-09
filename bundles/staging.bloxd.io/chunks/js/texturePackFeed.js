@@ -1,30 +1,30 @@
 export const id = 75;
 export const ids = [75];
 export const modules = {
-  58653: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      startPageTexturePackFeed: () => SP
+  58395: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      startPageTexturePackFeed: () => Re
     });
-    var AP = RP(1453),
-      fP = RP(36),
-      sP = RP(58640);
+    var le = je(1426),
+      Me = je(42),
+      ae = je(58386);
 
-    function SP(PP, JP) {
-      const RP = new sP.c({
-        store: fP.g,
-        warn: PP,
-        oneShot: JP,
-        fetchLatest: async PP => {
-          const JP = await fetch(`${AP.clientSideServerUrls.texturePackUrl}/${PP}.json`, {
+    function Re(ee, Qe) {
+      const je = new ae.b({
+        store: Me.f,
+        warn: ee,
+        oneShot: Qe,
+        fetchLatest: async ee => {
+          const Qe = await fetch(`${le.clientSideServerUrls.texturePackUrl}/${ee}.json`, {
             cache: "reload"
           });
-          if (!JP.ok) throw new Error(`fetching texture pack ${PP} answered HTTP ${JP.status}`);
-          return await JP.json()
+          if (!Qe.ok) throw new Error(`fetching texture pack ${ee} answered HTTP ${Qe.status}`);
+          return await Qe.json()
         }
       });
-      return (0, sP.d)(RP), RP
+      return (0, ae.e)(je), je
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

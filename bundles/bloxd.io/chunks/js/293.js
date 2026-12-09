@@ -1,82 +1,82 @@
 export const id = 293;
 export const ids = [293];
 export const modules = {
-  44357: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      getBlockFaces: () => jP,
-      getIngameIconUrl: () => zP,
-      getItemIconUrl: () => yP,
-      getItemTextureUrl: () => vP,
-      getParticleTextureUrl: () => pP
+  44229: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      getBlockFaces: () => ie,
+      getIngameIconUrl: () => fe,
+      getItemIconUrl: () => we,
+      getItemTextureUrl: () => Ae,
+      getParticleTextureUrl: () => Ne
     });
-    var AP = RP(6095),
-      fP = RP(40906),
-      sP = RP(11643),
-      SP = RP(5324);
-    const GP = new Set,
-      lP = new Set;
-    let wP = null;
+    var le = je(6075),
+      Me = je(40840),
+      ae = je(11642),
+      Re = je(5315);
+    const ne = new Set,
+      Ye = new Set;
+    let re = null;
 
-    function IP(PP) {
-      GP.has(PP) || (GP.add(PP), lP.add(PP), wP ??= setTimeout((() => {
-        console.warn(`Docs gallery: no default texture for ${lP.size} names`, [...lP]), lP.clear(), wP = null
+    function oe(ee) {
+      ne.has(ee) || (ne.add(ee), Ye.add(ee), re ??= setTimeout((() => {
+        console.warn(`Docs gallery: no default texture for ${Ye.size} names`, [...Ye]), Ye.clear(), re = null
       }), 1e3))
     }
 
-    function gP(PP, JP) {
+    function Ke(ee, Qe) {
       try {
-        return (0, sP.getDefaultTexture)(PP, JP).url
+        return (0, ae.getDefaultTexture)(ee, Qe).url
       } catch {
-        return IP(PP), null
+        return oe(ee), null
       }
     }
 
-    function jP(PP) {
-      var JP, RP;
-      const sP = fP.p[PP];
-      if (!sP || sP.itemTexture || !sP.textureInfo) return null;
+    function ie(ee) {
+      var Qe, je;
+      const ae = Me.m[ee];
+      if (!ae || ae.itemTexture || !ae.textureInfo) return null;
       const {
-        textureInfo: GP,
-        texturePerSide: lP
-      } = sP, wP = PP => {
-        return "string" === typeof(JP = lP && Array.isArray(GP) ? GP[lP[PP]] : GP) ? gP(JP, SP.k.BLOCK) : JP && "object" === typeof JP && "animTextures" in JP ? gP((0, AP.m)(JP), SP.k.BLOCK) : null;
-        var JP
-      }, IP = wP(2);
-      return IP ? {
-        top: IP,
-        left: null !== (JP = wP(4)) && void 0 !== JP ? JP : IP,
-        right: null !== (RP = wP(0)) && void 0 !== RP ? RP : IP
+        textureInfo: ne,
+        texturePerSide: Ye
+      } = ae, re = ee => {
+        return "string" === typeof(Qe = Ye && Array.isArray(ne) ? ne[Ye[ee]] : ne) ? Ke(Qe, Re.k.BLOCK) : Qe && "object" === typeof Qe && "animTextures" in Qe ? Ke((0, le.l)(Qe), Re.k.BLOCK) : null;
+        var Qe
+      }, oe = re(2);
+      return oe ? {
+        top: oe,
+        left: null !== (Qe = re(4)) && void 0 !== Qe ? Qe : oe,
+        right: null !== (je = re(0)) && void 0 !== je ? je : oe
       } : null
     }
 
-    function vP(PP) {
-      var JP;
-      const RP = fP.p[PP];
-      return gP(null !== (JP = null === RP || void 0 === RP ? void 0 : RP.itemTexture) && void 0 !== JP ? JP : "string" === typeof(null === RP || void 0 === RP ? void 0 : RP.textureInfo) ? RP.textureInfo : PP, SP.k.ITEM)
+    function Ae(ee) {
+      var Qe;
+      const je = Me.m[ee];
+      return Ke(null !== (Qe = null === je || void 0 === je ? void 0 : je.itemTexture) && void 0 !== Qe ? Qe : "string" === typeof(null === je || void 0 === je ? void 0 : je.textureInfo) ? je.textureInfo : ee, Re.k.ITEM)
     }
 
-    function yP(PP) {
-      var JP, RP;
-      return fP.p[PP] ? null !== (JP = null === (RP = jP(PP)) || void 0 === RP ? void 0 : RP.top) && void 0 !== JP ? JP : vP(PP) : null
+    function we(ee) {
+      var Qe, je;
+      return Me.m[ee] ? null !== (Qe = null === (je = ie(ee)) || void 0 === je ? void 0 : je.top) && void 0 !== Qe ? Qe : Ae(ee) : null
     }
 
-    function zP(PP) {
-      return gP(PP, SP.k.ICON)
+    function fe(ee) {
+      return Ke(ee, Re.k.ICON)
     }
 
-    function pP(PP) {
+    function Ne(ee) {
       try {
-        return RP(5475)(`./${PP}.png`)
+        return je(5453)(`./${ee}.png`)
       } catch {
-        return IP(PP), null
+        return oe(ee), null
       }
     }
   },
-  40934: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => AP
+  40862: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => le
     });
-    const AP = {
+    const le = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -238,4 +238,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

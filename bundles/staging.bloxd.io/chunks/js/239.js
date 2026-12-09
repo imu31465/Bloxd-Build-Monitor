@@ -1,39 +1,39 @@
 export const id = 239;
 export const ids = [239];
 export const modules = {
-  36878: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      CAPPED_COUNTS_VISIT_CAP: () => sP,
-      reportCappedWasmFailure: () => lP,
-      reportUncappedWasmFailure: () => GP,
-      reportWasmCrash: () => fP,
-      reportWasmFailure: () => SP
+  36900: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      CAPPED_COUNTS_VISIT_CAP: () => ae,
+      reportCappedWasmFailure: () => Ye,
+      reportUncappedWasmFailure: () => ne,
+      reportWasmCrash: () => Me,
+      reportWasmFailure: () => Re
     });
-    var AP = RP(2216);
+    var le = je(2174);
 
-    function fP(PP) {
-      (0, AP.reportClientError)("wasm_load", PP.message, PP.code)
+    function Me(ee) {
+      (0, le.reportClientError)("wasm_load", ee.message, ee.code)
     }
-    const sP = AP.MAX_ERRORS_PER_VISIT - 4;
+    const ae = le.MAX_ERRORS_PER_VISIT - 4;
 
-    function SP(PP, JP, RP, fP) {
-      (0, AP.reportClientError)(PP, JP, RP, !1, AP.MAX_ERRORS_PER_VISIT, {
-        context: fP
+    function Re(ee, Qe, je, Me) {
+      (0, le.reportClientError)(ee, Qe, je, !1, le.MAX_ERRORS_PER_VISIT, {
+        context: Me
       })
     }
 
-    function GP(PP, JP, RP, fP) {
-      (0, AP.reportClientError)(PP, JP, RP, !1, 1 / 0, {
-        context: fP
+    function ne(ee, Qe, je, Me) {
+      (0, le.reportClientError)(ee, Qe, je, !1, 1 / 0, {
+        context: Me
       })
     }
 
-    function lP(PP, JP, RP, fP) {
-      (0, AP.reportClientError)(PP, JP, RP, !1, sP, {
-        context: fP
+    function Ye(ee, Qe, je, Me) {
+      (0, le.reportClientError)(ee, Qe, je, !1, ae, {
+        context: Me
       })
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

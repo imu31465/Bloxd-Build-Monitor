@@ -1,142 +1,142 @@
 export const id = 282;
 export const ids = [282];
 export const modules = {
-  39896: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => hP
+  39865: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      default: () => Ge
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(1871),
-      SP = RP(1334),
-      GP = RP(143),
-      lP = RP(1442),
-      wP = RP(1784),
-      IP = RP(1857),
-      gP = RP(5743),
-      jP = RP(1706),
-      vP = RP(5686),
-      yP = RP(4197),
-      zP = RP(1536);
-    const pP = 2;
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(1863),
+      Re = je(1310),
+      ne = je(145),
+      Ye = je(1412),
+      re = je(1768),
+      oe = je(1850),
+      Ke = je(5707),
+      ie = je(1676),
+      Ae = je(5648),
+      we = je(4184),
+      fe = je(1515);
+    const Ne = 2;
 
-    function xP(PP) {
-      return "firstPartyGame" === PP.type ? {
+    function Pe(ee) {
+      return "firstPartyGame" === ee.type ? {
         type: "game",
-        gameNameWithVariation: PP.gameNameWithVariation
+        gameNameWithVariation: ee.gameNameWithVariation
       } : {
         type: "preview",
-        preview: PP.preview
+        preview: ee.preview
       }
     }
 
-    function LP(PP) {
+    function me(ee) {
       let {
-        game: JP,
-        disabled: RP,
-        showPlaceholder: AP
-      } = PP;
-      return null !== JP ? (0, zP.jsx)(vP.e, {
-        source: xP(JP),
+        game: Qe,
+        disabled: je,
+        showPlaceholder: le
+      } = ee;
+      return null !== Qe ? (0, fe.jsx)(Ae.d, {
+        source: Pe(Qe),
         gameWidth: "100%",
         useLongRatio: !0,
-        disabled: RP,
+        disabled: je,
         entrySource: "customGamePlace"
-      }) : AP ? (0, zP.jsx)(vP.d, {
+      }) : le ? (0, fe.jsx)(Ae.b, {
         gameWidth: "100%",
         useLongRatio: !0
       }) : null
     }
 
-    function HP(PP) {
-      var JP;
+    function pe(ee) {
+      var Qe;
       let {
-        category: RP,
-        title: AP,
-        tintColour: fP,
-        layout: sP,
-        gameCount: SP,
-        games: GP,
-        landscape: lP = !1
-      } = PP;
+        category: je,
+        title: le,
+        tintColour: Me,
+        layout: ae,
+        gameCount: Re,
+        games: ne,
+        landscape: Ye = !1
+      } = ee;
       const {
-        followsLeader: wP
-      } = (0, yP.d)(), gP = null !== (JP = null === GP || void 0 === GP ? void 0 : GP.slice(0, SP)) && void 0 !== JP ? JP : [], vP = {
-        "--custom-game-place-tint": fP
-      }, xP = sP.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)", HP = sP.bigTiles ? 1 : pP;
-      return (0, zP.jsxs)("div", {
+        followsLeader: re
+      } = (0, we.f)(), Ke = null !== (Qe = null === ne || void 0 === ne ? void 0 : ne.slice(0, Re)) && void 0 !== Qe ? Qe : [], Ae = {
+        "--custom-game-place-tint": Me
+      }, Pe = ae.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)", pe = ae.bigTiles ? 1 : Ne;
+      return (0, fe.jsxs)("div", {
         className: "CustomGamePlacePanel AnimFadeIn",
-        style: vP,
-        children: [(0, zP.jsx)("h2", {
+        style: Ae,
+        children: [(0, fe.jsx)("h2", {
           className: "CustomGamePlacePanelHeading",
-          children: (0, zP.jsxs)(IP.LinkPreserveSearch, {
-            to: `/custom-games/${encodeURIComponent(RP)}`,
+          children: (0, fe.jsxs)(oe.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(je)}`,
             className: "CustomGamePlacePanelTitle SmallTextBold",
-            children: [(0, zP.jsx)("span", {
-              children: AP
-            }), (0, zP.jsx)(jP.b, {
+            children: [(0, fe.jsx)("span", {
+              children: le
+            }), (0, fe.jsx)(ie.e, {
               name: "arrow-up"
             })]
           })
-        }), (0, zP.jsx)("div", {
+        }), (0, fe.jsx)("div", {
           className: "CustomGamePlacePanelGames",
           style: {
-            gridTemplateColumns: `repeat(${lP?sP.columnCount:HP}, ${lP?xP:"minmax(0, 1fr)"})`,
-            rowGap: lP && sP.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
+            gridTemplateColumns: `repeat(${Ye?ae.columnCount:pe}, ${Ye?Pe:"minmax(0, 1fr)"})`,
+            rowGap: Ye && ae.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
           },
           children: Array.from({
-            length: SP
-          }, ((PP, JP) => {
-            var RP;
-            return (0, zP.jsx)(LP, {
-              game: null !== (RP = gP[JP]) && void 0 !== RP ? RP : null,
-              disabled: wP,
-              showPlaceholder: !GP
-            }, JP)
+            length: Re
+          }, ((ee, Qe) => {
+            var je;
+            return (0, fe.jsx)(me, {
+              game: null !== (je = Ke[Qe]) && void 0 !== je ? je : null,
+              disabled: re,
+              showPlaceholder: !ne
+            }, Qe)
           }))
         })]
       })
     }
-    const ZP = {
-      parkourPlace: PP => (0, zP.jsxs)("div", {
+    const ce = {
+      parkourPlace: ee => (0, fe.jsxs)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
-        children: [(0, zP.jsxs)("div", {
+        children: [(0, fe.jsxs)("div", {
           className: "CustomGamePlaceUpper",
-          children: [(0, zP.jsxs)("div", {
+          children: [(0, fe.jsxs)("div", {
             className: "CustomGamePlaceMain",
-            children: [(0, zP.jsxs)("div", {
+            children: [(0, fe.jsxs)("div", {
               className: "CustomGamePlaceRow",
-              children: [PP(0), PP(2)]
-            }), PP(1)]
-          }), PP(4)]
-        }), (0, zP.jsxs)("div", {
+              children: [ee(0), ee(2)]
+            }), ee(1)]
+          }), ee(4)]
+        }), (0, fe.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [PP(3), PP(5)]
+          children: [ee(3), ee(5)]
         })]
       }),
-      holidayPlace: PP => (0, zP.jsx)("div", {
+      holidayPlace: ee => (0, fe.jsx)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
-        children: (0, zP.jsxs)("div", {
+        children: (0, fe.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [PP(0), PP(1)]
+          children: [ee(0), ee(1)]
         })
       })
     };
 
-    function nP(PP) {
+    function ve(ee) {
       let {
-        place: JP,
-        categories: RP
-      } = PP;
-      return ZP[JP]((PP => {
-        const JP = RP[PP];
-        return (0, zP.jsx)(HP, {
-          ...JP,
+        place: Qe,
+        categories: je
+      } = ee;
+      return ce[Qe]((ee => {
+        const Qe = je[ee];
+        return (0, fe.jsx)(pe, {
+          ...Qe,
           landscape: !0
-        }, JP.id)
+        }, Qe.id)
       }))
     }
-    const DP = {
+    const Se = {
       parkourPlace: [{
         columnCount: 2
       }, {
@@ -157,64 +157,64 @@ export const modules = {
         columnCount: 5
       }]
     };
-    var TP = RP(1348);
+    var he = je(1329);
 
-    function hP() {
-      var PP;
+    function Ge() {
+      var ee;
       const {
-        t: JP
-      } = (0, lP.A)(), RP = (0, sP.A)(), AP = (0, TP.o)(), jP = (0, gP.e)({
+        t: Qe
+      } = (0, Ye.F)(), je = (0, ae.z)(), le = (0, he.l)(), ie = (0, Ke.d)({
         refresh: !0
-      }), vP = RP.customGamePlace;
-      if (!(0, SP.i)(vP)) return (0, zP.jsx)(IP.NavigatePreserveSearch, {
+      }), Ae = je.customGamePlace;
+      if (!(0, Re.m)(Ae)) return (0, fe.jsx)(oe.NavigatePreserveSearch, {
         to: "/"
       });
-      const yP = GP.e[vP],
-        pP = SP.b[vP],
-        xP = null !== (PP = null === jP || void 0 === jP ? void 0 : jP[vP]) && void 0 !== PP ? PP : null,
-        LP = DP[vP],
-        ZP = pP.map(((PP, RP) => {
-          var AP;
+      const we = ne.d[Ae],
+        Ne = Re.e[Ae],
+        Pe = null !== (ee = null === ie || void 0 === ie ? void 0 : ie[Ae]) && void 0 !== ee ? ee : null,
+        me = Se[Ae],
+        ce = Ne.map(((ee, je) => {
+          var le;
           return {
-            id: PP.id,
-            category: PP.category,
-            title: JP(PP.displayTranslationKey),
-            tintColour: PP.tintColour,
-            layout: LP[RP],
-            gameCount: PP.maxGames,
-            games: null !== (AP = null === xP || void 0 === xP ? void 0 : xP[PP.id]) && void 0 !== AP ? AP : null
+            id: ee.id,
+            category: ee.category,
+            title: Qe(ee.displayTranslationKey),
+            tintColour: ee.tintColour,
+            layout: me[je],
+            gameCount: ee.maxGames,
+            games: null !== (le = null === Pe || void 0 === Pe ? void 0 : Pe[ee.id]) && void 0 !== le ? le : null
           }
         }));
-      return (0, zP.jsxs)("div", {
-        className: fP()("CustomGamePlaceContainer", "AnimFadeIn", {
-          HolidayPlace: "holidayPlace" === vP
+      return (0, fe.jsxs)("div", {
+        className: Me()("CustomGamePlaceContainer", "AnimFadeIn", {
+          HolidayPlace: "holidayPlace" === Ae
         }),
-        children: [(0, zP.jsx)("div", {
+        children: [(0, fe.jsx)("div", {
           className: "BackgroundImage",
           style: {
-            backgroundImage: `url(/textures/games/${vP}/${yP.largePicture}.png)`
+            backgroundImage: `url(/textures/games/${Ae}/${we.largePicture}.png)`
           }
-        }), (0, zP.jsx)("h1", {
+        }), (0, fe.jsx)("h1", {
           className: "VisuallyHidden",
-          children: JP(yP.title)
-        }), (0, zP.jsx)("div", {
+          children: Qe(we.title)
+        }), (0, fe.jsx)("div", {
           className: "CustomGamePlaceHeaderContainer",
-          children: (0, zP.jsx)(wP.b, {
-            onClick: () => (0, IP.navigatePreserveSearch)("/"),
-            children: JP("homePage:backToGames")
+          children: (0, fe.jsx)(re.e, {
+            onClick: () => (0, oe.navigatePreserveSearch)("/"),
+            children: Qe("homePage:backToGames")
           })
-        }), !AP && (0, zP.jsx)(nP, {
-          place: vP,
-          categories: ZP
-        }), AP && (0, zP.jsx)("div", {
-          className: fP()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
-          children: ZP.map((PP => (0, zP.jsx)(HP, {
-            ...PP
-          }, PP.id)))
+        }), !le && (0, fe.jsx)(ve, {
+          place: Ae,
+          categories: ce
+        }), le && (0, fe.jsx)("div", {
+          className: Me()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: ce.map((ee => (0, fe.jsx)(pe, {
+            ...ee
+          }, ee.id)))
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

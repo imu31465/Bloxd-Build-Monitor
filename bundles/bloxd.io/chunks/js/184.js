@@ -1,335 +1,335 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  11222: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => GP
+  11207: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ne
     });
-    var AP = RP(16),
-      fP = RP(1442),
-      sP = RP(7075),
-      SP = RP(1536);
+    var le = je(20),
+      Me = je(1412),
+      ae = je(7046),
+      Re = je(1515);
 
-    function GP(PP) {
+    function ne(ee) {
       let {
-        note: JP
-      } = PP;
+        note: Qe
+      } = ee;
       const {
-        t: RP
-      } = (0, fP.A)(), {
-        clientEscMenuOptions: GP
-      } = (0, AP.q)(["clientEscMenuOptions"]);
-      return (0, SP.jsx)(sP.c, {
-        label: RP("touchSettings:actionButtons"),
-        checked: GP.touchActionButtons,
-        onClick: PP => {
-          AP.e.setClientEscMenuOptions({
-            touchActionButtons: PP
+        t: je
+      } = (0, Me.F)(), {
+        clientEscMenuOptions: ne
+      } = (0, le.n)(["clientEscMenuOptions"]);
+      return (0, Re.jsx)(ae.d, {
+        label: je("touchSettings:actionButtons"),
+        checked: ne.touchActionButtons,
+        onClick: ee => {
+          le.d.setClientEscMenuOptions({
+            touchActionButtons: ee
           })
         },
-        circleInfoText: RP("touchSettings:actionButtonsInfo"),
-        note: JP
+        circleInfoText: je("touchSettings:actionButtonsInfo"),
+        note: Qe
       })
     }
   },
-  11213: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => KR,
-      f: () => dR
+  11194: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => bj,
+      i: () => sj
     });
-    var AP = RP(1442),
-      fP = RP(71),
-      sP = RP(2378),
-      SP = RP(2383),
-      GP = RP(1337),
-      lP = RP.n(GP),
-      wP = RP(1784),
-      IP = RP(16),
-      gP = RP(115),
-      jP = RP(805),
-      vP = RP(7075),
-      yP = RP(3867),
-      zP = RP(948),
-      pP = RP(2389),
-      xP = RP(2392),
-      LP = RP(11218),
-      HP = RP(11222),
-      ZP = RP(445),
-      nP = RP(1536);
-    const DP = {
+    var le = je(1412),
+      Me = je(69),
+      ae = je(2342),
+      Re = je(2354),
+      ne = je(1315),
+      Ye = je.n(ne),
+      re = je(1768),
+      oe = je(20),
+      Ke = je(117),
+      ie = je(782),
+      Ae = je(7046),
+      we = je(3888),
+      fe = je(918),
+      Ne = je(2359),
+      Pe = je(2366),
+      me = je(11203),
+      pe = je(11207),
+      ce = je(439),
+      ve = je(1515);
+    const Se = {
       floating: "settingsMenu:joystickFloating",
       fixed_shown: "settingsMenu:joystickFixed",
       fixed_hidden: "settingsMenu:joystickHidden"
     };
-    var TP = RP(1826),
-      hP = RP(11227),
-      aP = RP(3927),
-      YP = RP(4e3);
-    var iP = RP(11235);
-    var WP = RP(1658),
-      mP = RP(11242),
-      OP = RP(1740),
-      rP = RP(1706),
-      XP = RP(11247);
+    var he = je(1815),
+      Ge = je(11213),
+      Fe = je(3940),
+      ge = je(4e3);
+    var te = je(11222);
+    var Be = je(1638),
+      ze = je(11227),
+      Le = je(1726),
+      Te = je(1676),
+      Ue = je(11232);
 
-    function oP(PP) {
+    function qe(ee) {
       let {
-        className: JP,
-        keepPlace: RP
-      } = PP;
-      return RP ? (0, nP.jsx)("div", {
-        className: lP()(JP, "Placeholder")
+        className: Qe,
+        keepPlace: je
+      } = ee;
+      return je ? (0, ve.jsx)("div", {
+        className: Ye()(Qe, "Placeholder")
       }) : null
     }
 
-    function NP(PP) {
+    function Je(ee) {
       let {
-        id: JP,
-        elements: RP,
-        actionButtons: fP,
-        keyNames: sP,
-        className: SP,
-        keepPlace: GP,
-        onHidden: lP
-      } = PP;
+        id: Qe,
+        elements: je,
+        actionButtons: Me,
+        keyNames: ae,
+        className: Re,
+        keepPlace: ne,
+        onHidden: Ye
+      } = ee;
       const {
-        t: IP
-      } = (0, AP.A)();
-      if (!XP.g[JP].hide) return (0, nP.jsx)(oP, {
-        className: SP,
-        keepPlace: GP
+        t: oe
+      } = (0, le.F)();
+      if (!Ue.h[Qe].hide) return (0, ve.jsx)(qe, {
+        className: Re,
+        keepPlace: ne
       });
-      const gP = (0, aP.u)(RP, JP);
-      return (0, nP.jsx)(wP.O, {
-        className: SP,
-        ariaLabel: IP(gP ? "hudLayout:showElement" : "hudLayout:hideElement", {
-          name: (0, XP.r)(JP, fP, IP, sP)
+      const Ke = (0, Fe.w)(je, Qe);
+      return (0, ve.jsx)(re.$, {
+        className: Re,
+        ariaLabel: oe(Ke ? "hudLayout:showElement" : "hudLayout:hideElement", {
+          name: (0, Ue.B)(Qe, Me, oe, ae)
         }),
-        pressed: !gP,
+        pressed: !Ke,
         onClick: () => {
-          lP(JP, !gP)
+          Ye(Qe, !Ke)
         },
-        children: (0, nP.jsx)(rP.b, {
-          name: gP ? "eye-slash" : "eye"
+        children: (0, ve.jsx)(Te.e, {
+          name: Ke ? "eye-slash" : "eye"
         })
       })
     }
 
-    function cP(PP) {
+    function We(ee) {
       let {
-        id: JP,
-        elements: RP,
-        actionButtons: fP,
-        keyNames: sP,
-        className: SP,
-        keepPlace: GP,
-        onlyWhenMoved: lP,
-        locked: IP,
-        onReset: gP
-      } = PP;
+        id: Qe,
+        elements: je,
+        actionButtons: Me,
+        keyNames: ae,
+        className: Re,
+        keepPlace: ne,
+        onlyWhenMoved: Ye,
+        locked: oe,
+        onReset: Ke
+      } = ee;
       const {
-        t: jP
-      } = (0, AP.A)(), vP = XP.g[JP], yP = (0, aP.O)(RP[JP]);
-      return !vP.move && !vP.scale || lP && yP ? (0, nP.jsx)(oP, {
-        className: SP,
-        keepPlace: GP
-      }) : (0, nP.jsx)(wP.O, {
-        className: SP,
-        disabled: yP || IP,
-        ariaLabel: jP("hudLayout:resetElement", {
-          name: (0, XP.r)(JP, fP, jP, sP)
+        t: ie
+      } = (0, le.F)(), Ae = Ue.h[Qe], we = (0, Fe.J)(je[Qe]);
+      return !Ae.move && !Ae.scale || Ye && we ? (0, ve.jsx)(qe, {
+        className: Re,
+        keepPlace: ne
+      }) : (0, ve.jsx)(re.$, {
+        className: Re,
+        disabled: we || oe,
+        ariaLabel: ie("hudLayout:resetElement", {
+          name: (0, Ue.B)(Qe, Me, ie, ae)
         }),
         analyticsClick: {
           id: "hud_layout.reset_element",
-          value: JP
+          value: Qe
         },
-        onClick: PP => {
-          lP && eP(PP.currentTarget), gP(JP)
+        onClick: ee => {
+          Ye && He(ee.currentTarget), Ke(Qe)
         },
-        children: (0, nP.jsx)(rP.b, {
+        children: (0, ve.jsx)(Te.e, {
           name: "rotate-left"
         })
       })
     }
 
-    function FP(PP) {
+    function Ce(ee) {
       let {
-        id: JP,
-        actionButtons: RP,
-        keyNames: fP,
-        className: sP,
-        keepPlace: SP,
-        locked: GP,
-        lockable: lP,
-        onLocked: IP
-      } = PP;
+        id: Qe,
+        actionButtons: je,
+        keyNames: Me,
+        className: ae,
+        keepPlace: Re,
+        locked: ne,
+        lockable: Ye,
+        onLocked: oe
+      } = ee;
       const {
-        t: gP
-      } = (0, AP.A)();
-      return lP || GP ? (0, nP.jsx)(wP.O, {
-        className: sP,
-        ariaLabel: gP(GP ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
-          name: (0, XP.r)(JP, RP, gP, fP)
+        t: Ke
+      } = (0, le.F)();
+      return Ye || ne ? (0, ve.jsx)(re.$, {
+        className: ae,
+        ariaLabel: Ke(ne ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
+          name: (0, Ue.B)(Qe, je, Ke, Me)
         }),
-        pressed: GP,
-        active: GP,
+        pressed: ne,
+        active: ne,
         analyticsClick: {
           id: "hud_layout.edit",
-          value: `${GP?"unlock":"lock"}:${JP}`
+          value: `${ne?"unlock":"lock"}:${Qe}`
         },
         onClick: () => {
-          IP(JP, !GP)
+          oe(Qe, !ne)
         },
-        children: (0, nP.jsx)(rP.b, {
-          name: GP ? "lock" : "lock-open"
+        children: (0, ve.jsx)(Te.e, {
+          name: ne ? "lock" : "lock-open"
         })
-      }) : (0, nP.jsx)(oP, {
-        className: sP,
-        keepPlace: SP
+      }) : (0, ve.jsx)(qe, {
+        className: ae,
+        keepPlace: Re
       })
     }
 
-    function kP(PP) {
+    function ye(ee) {
       let {
-        className: JP,
-        open: RP,
-        name: fP,
-        onToggle: sP
-      } = PP;
+        className: Qe,
+        open: je,
+        name: Me,
+        onToggle: ae
+      } = ee;
       const {
-        t: SP
-      } = (0, AP.A)();
-      return (0, nP.jsx)(wP.O, {
-        className: JP,
-        ariaLabel: SP(RP ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
-          name: fP
+        t: Re
+      } = (0, le.F)();
+      return (0, ve.jsx)(re.$, {
+        className: Qe,
+        ariaLabel: Re(je ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
+          name: Me
         }),
-        pressed: RP,
+        pressed: je,
         analyticsClick: {
           id: "hud_layout.children",
-          value: RP ? "close" : "open"
+          value: je ? "close" : "open"
         },
         onClick: () => {
-          sP(!RP)
+          ae(!je)
         },
-        children: (0, nP.jsx)(rP.b, {
-          name: RP ? "angle-up" : "angle-down"
+        children: (0, ve.jsx)(Te.e, {
+          name: je ? "angle-up" : "angle-down"
         })
       })
     }
 
-    function qP(PP, JP) {
-      var RP;
-      PP.contains(document.activeElement) && JP.focus({
+    function Ie(ee, Qe) {
+      var je;
+      ee.contains(document.activeElement) && Qe.focus({
         preventScroll: !0
-      }), null === (RP = (0, OP.f)()) || void 0 === RP || RP.handOverPadFocus(PP, JP)
+      }), null === (je = (0, Le.f)()) || void 0 === je || je.handOverPadFocus(ee, Qe)
     }
 
-    function eP(PP) {
-      const JP = PP.closest("[data-hud-row]"),
-        RP = null === JP || void 0 === JP ? void 0 : JP.querySelector(".HudElementRowName");
-      return !(!JP || !RP) && (qP(JP, RP), !0)
+    function He(ee) {
+      const Qe = ee.closest("[data-hud-row]"),
+        je = null === Qe || void 0 === Qe ? void 0 : Qe.querySelector(".HudElementRowName");
+      return !(!Qe || !je) && (Ie(Qe, je), !0)
     }
-    const dP = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
+    const se = "button:not(:disabled), [role=button]:not([aria-disabled='true'])";
 
-    function KP(PP, JP) {
-      return "joystick" === PP && !JP
+    function be(ee, Qe) {
+      return "joystick" === ee && !Qe
     }
 
-    function BP() {
+    function de() {
       const {
-        t: PP
-      } = (0, AP.A)();
-      return (0, nP.jsx)(wP.O, {
+        t: ee
+      } = (0, le.F)();
+      return (0, ve.jsx)(re.$, {
         className: "HudFixJoystickButton",
         analyticsClick: {
           id: "hud_layout.fix_joystick"
         },
-        onClick: PP => {
-          const JP = PP.currentTarget;
-          if (!eP(JP)) {
-            const PP = function(PP) {
-              var JP, RP;
-              const AP = [PP.previousElementSibling, PP.nextElementSibling].find((PP => PP instanceof HTMLElement && PP.matches(dP)));
-              return null !== (JP = null !== AP && void 0 !== AP ? AP : null === (RP = PP.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === RP ? void 0 : RP.querySelector(`:is(${dP}):not(.HudFixJoystickButton)`)) && void 0 !== JP ? JP : null
-            }(JP);
-            PP && qP(JP, PP)
+        onClick: ee => {
+          const Qe = ee.currentTarget;
+          if (!He(Qe)) {
+            const ee = function(ee) {
+              var Qe, je;
+              const le = [ee.previousElementSibling, ee.nextElementSibling].find((ee => ee instanceof HTMLElement && ee.matches(se)));
+              return null !== (Qe = null !== le && void 0 !== le ? le : null === (je = ee.closest(".HudLayoutSidePanel, .HudFullScreenToolbar")) || void 0 === je ? void 0 : je.querySelector(`:is(${se}):not(.HudFixJoystickButton)`)) && void 0 !== Qe ? Qe : null
+            }(Qe);
+            ee && Ie(Qe, ee)
           }
-          IP.e.setClientEscMenuOptions({
+          oe.d.setClientEscMenuOptions({
             joystickMode: "fixed_shown"
           })
         },
-        children: PP("hudLayout:fixJoystick")
+        children: ee("hudLayout:fixJoystick")
       })
     }
-    var QP = RP(93),
-      CP = RP(1521),
-      MP = RP(4486),
-      UP = RP(4940),
-      tP = RP(11251),
-      bP = RP(11257),
-      VP = RP(3994),
-      EP = RP(4003),
-      uP = RP(5319),
-      PJ = RP(457),
-      JJ = RP(11262);
-    const RJ = PP => ({
-      [XP.d]: PP
+    var ke = je(89),
+      Oe = je(1504),
+      Xe = je(4449),
+      xe = je(4941),
+      Ee = je(11239),
+      Ve = je(11241),
+      ue = je(3994),
+      Ze = je(4005),
+      De = je(5312),
+      eQ = je(450),
+      QQ = je(11249);
+    const jQ = ee => ({
+      [Ue.f]: ee
     });
 
-    function AJ(PP) {
+    function lQ(ee) {
       let {
-        id: JP,
-        slot: RP,
-        icon: AP,
-        label: sP,
-        hidden: SP,
-        className: GP,
-        face: wP
-      } = PP;
-      const IP = (0, fP.useRef)(null);
-      return (0, fP.useLayoutEffect)((() => {
-        wP && IP.current && (0, JJ.p)(IP.current, wP)
-      }), [wP]), (0, nP.jsxs)("div", {
-        className: lP()("TouchKeyHit", `TouchSlot${RP}`, GP, {
-          HudPreviewGhost: SP.has(JP)
+        id: Qe,
+        slot: je,
+        icon: le,
+        label: ae,
+        hidden: Re,
+        className: ne,
+        face: re
+      } = ee;
+      const oe = (0, Me.useRef)(null);
+      return (0, Me.useLayoutEffect)((() => {
+        re && oe.current && (0, QQ.s)(oe.current, re)
+      }), [re]), (0, ve.jsxs)("div", {
+        className: Ye()("TouchKeyHit", `TouchSlot${je}`, ne, {
+          HudPreviewGhost: Re.has(Qe)
         }),
-        ...RJ(JP),
-        children: [wP && (0, nP.jsx)("div", {
-          ref: IP,
-          className: lP()("TouchKey", {
-            Labelled: wP.classList.contains("Labelled")
+        ...jQ(Qe),
+        children: [re && (0, ve.jsx)("div", {
+          ref: oe,
+          className: Ye()("TouchKey", {
+            Labelled: re.classList.contains("Labelled")
           })
-        }), !wP && (0, nP.jsxs)("div", {
-          className: lP()("TouchKey", {
-            Labelled: void 0 !== sP
+        }), !re && (0, ve.jsxs)("div", {
+          className: Ye()("TouchKey", {
+            Labelled: void 0 !== ae
           }),
-          children: [AP && (0, nP.jsx)(rP.b, {
-            name: AP
-          }), void 0 !== sP && (0, nP.jsx)("span", {
+          children: [le && (0, ve.jsx)(Te.e, {
+            name: le
+          }), void 0 !== ae && (0, ve.jsx)("span", {
             className: "TouchKeyLabel",
-            children: sP
+            children: ae
           })]
         })]
       })
     }
 
-    function fJ(PP) {
+    function MQ(ee) {
       let {
-        item: JP,
-        selected: RP
-      } = PP;
-      const AP = (0, fP.useRef)(null);
-      return (0, fP.useLayoutEffect)((() => {
-        AP.current && (0, JJ.p)(AP.current, JP)
-      }), [JP]), (0, nP.jsx)("div", {
-        ref: AP,
-        className: lP()("InvenItem", {
-          Selected: RP
+        item: Qe,
+        selected: je
+      } = ee;
+      const le = (0, Me.useRef)(null);
+      return (0, Me.useLayoutEffect)((() => {
+        le.current && (0, QQ.s)(le.current, Qe)
+      }), [Qe]), (0, ve.jsx)("div", {
+        ref: le,
+        className: Ye()("InvenItem", {
+          Selected: je
         })
       })
     }
-    const sJ = {
+    const aQ = {
         emotes: "face-smile",
         perspective: "video",
         scoreboard: "list",
@@ -338,173 +338,173 @@ export const modules = {
         invite: "user-plus",
         settings: "gear"
       },
-      SJ = PP => void 0 === PP ? {} : {
+      RQ = ee => void 0 === ee ? {} : {
         style: {
-          "--parked": PP
+          "--parked": ee
         }
       };
 
-    function GJ(PP) {
+    function nQ(ee) {
       let {
-        id: JP,
-        hidden: RP,
-        parked: AP,
-        unslotted: fP = !1
-      } = PP;
-      return (0, nP.jsx)("div", {
-        className: lP()("TopRightIcon", EP.o[JP], {
-          HudPreviewGhost: RP.has(JP),
-          [VP.d]: void 0 !== AP,
-          [VP.g]: fP
+        id: Qe,
+        hidden: je,
+        parked: le,
+        unslotted: Me = !1
+      } = ee;
+      return (0, ve.jsx)("div", {
+        className: Ye()("TopRightIcon", Ze.m[Qe], {
+          HudPreviewGhost: je.has(Qe),
+          [ue.c]: void 0 !== le,
+          [ue.g]: Me
         }),
-        ...SJ(AP),
-        children: (0, nP.jsx)("div", {
+        ...RQ(le),
+        children: (0, ve.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          ...RJ(JP),
-          children: (0, nP.jsx)("div", {
+          ...jQ(Qe),
+          children: (0, ve.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, nP.jsx)(rP.b, {
-              name: sJ[JP]
+            children: (0, ve.jsx)(Te.e, {
+              name: aQ[Qe]
             })
           })
         })
       })
     }
 
-    function lJ(PP) {
+    function YQ(ee) {
       let {
-        portraitPhone: JP,
-        icons: RP,
-        pinnedIcons: AP,
-        hidden: sP,
-        moved: SP,
-        trayState: GP
-      } = PP;
-      const wP = JP ? (0, VP.G)(RP) : [],
-        IP = RP.filter((PP => "settings" === PP)),
-        gP = RP.filter((PP => "settings" !== PP && !wP.includes(PP))).reverse(),
-        jP = wP.length > 0 && "gone" === GP,
-        vP = [...IP, ...jP ? ["tray"] : [], ...gP].filter((PP => "tray" === PP || sP.has(PP) && !SP.has(PP))),
-        yP = PP => {
-          const JP = vP.indexOf(PP);
-          return JP < 0 ? void 0 : JP
+        portraitPhone: Qe,
+        icons: je,
+        pinnedIcons: le,
+        hidden: ae,
+        moved: Re,
+        trayState: ne
+      } = ee;
+      const re = Qe ? (0, ue.F)(je) : [],
+        oe = je.filter((ee => "settings" === ee)),
+        Ke = je.filter((ee => "settings" !== ee && !re.includes(ee))).reverse(),
+        ie = re.length > 0 && "gone" === ne,
+        Ae = [...oe, ...ie ? ["tray"] : [], ...Ke].filter((ee => "tray" === ee || ae.has(ee) && !Re.has(ee))),
+        we = ee => {
+          const Qe = Ae.indexOf(ee);
+          return Qe < 0 ? void 0 : Qe
         },
-        zP = (PP, JP) => (0, nP.jsx)(GJ, {
-          id: PP,
-          hidden: sP,
-          parked: JP ? yP(PP) : void 0,
-          unslotted: JP && sP.has(PP) && SP.has(PP)
-        }, PP);
-      return (0, nP.jsxs)("div", {
-        className: lP()("TopRightIcons TouchInGame", {
-          Column: JP
+        fe = (ee, Qe) => (0, ve.jsx)(nQ, {
+          id: ee,
+          hidden: ae,
+          parked: Qe ? we(ee) : void 0,
+          unslotted: Qe && ae.has(ee) && Re.has(ee)
+        }, ee);
+      return (0, ve.jsxs)("div", {
+        className: Ye()("TopRightIcons TouchInGame", {
+          Column: Qe
         }),
-        children: [IP.map((PP => zP(PP, !0))), wP.length > 0 && (0, nP.jsxs)("div", {
-          className: lP()("TopRightIcon TopRightTrayToggle Open", {
-            [VP.d]: jP
+        children: [oe.map((ee => fe(ee, !0))), re.length > 0 && (0, ve.jsxs)("div", {
+          className: Ye()("TopRightIcon TopRightTrayToggle Open", {
+            [ue.c]: ie
           }),
-          ...SJ(yP("tray")),
-          children: [(0, nP.jsx)("div", {
-            className: lP()("UiItemIcon SmallTextBold", {
-              HudPreviewGhost: "filled" !== GP
+          ...RQ(we("tray")),
+          children: [(0, ve.jsx)("div", {
+            className: Ye()("UiItemIcon SmallTextBold", {
+              HudPreviewGhost: "filled" !== ne
             }),
-            children: (0, nP.jsx)("div", {
+            children: (0, ve.jsx)("div", {
               className: "ScaleOnHover",
-              children: (0, nP.jsx)(rP.b, {
+              children: (0, ve.jsx)(Te.e, {
                 name: "ellipsis"
               })
             })
-          }), (0, nP.jsx)("div", {
+          }), (0, ve.jsx)("div", {
             className: "TopRightTray",
-            children: wP.map((PP => zP(PP, !1)))
+            children: re.map((ee => fe(ee, !1)))
           })]
-        }), gP.map((PP => (0, nP.jsxs)(fP.Fragment, {
-          children: ["perspective" === PP && null !== AP.rightOfCamera && (0, nP.jsx)(wJ, {
-            icon: AP.rightOfCamera
-          }), zP(PP, !0)]
-        }, PP))), null !== AP.leftEnd && (0, nP.jsx)(wJ, {
-          icon: AP.leftEnd
+        }), Ke.map((ee => (0, ve.jsxs)(Me.Fragment, {
+          children: ["perspective" === ee && null !== le.rightOfCamera && (0, ve.jsx)(rQ, {
+            icon: le.rightOfCamera
+          }), fe(ee, !0)]
+        }, ee))), null !== le.leftEnd && (0, ve.jsx)(rQ, {
+          icon: le.leftEnd
         })]
       })
     }
 
-    function wJ(PP) {
+    function rQ(ee) {
       let {
-        icon: JP
-      } = PP;
-      return (0, nP.jsx)("div", {
+        icon: Qe
+      } = ee;
+      return (0, ve.jsx)("div", {
         className: "TopRightIcon",
-        children: (0, nP.jsx)("div", {
+        children: (0, ve.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          children: (0, nP.jsx)("div", {
+          children: (0, ve.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, nP.jsx)(rP.b, {
-              name: JP
+            children: (0, ve.jsx)(Te.e, {
+              name: Qe
             })
           })
         })
       })
     }
 
-    function IJ(PP) {
+    function oQ(ee) {
       let {
-        next: JP,
-        hidden: RP
-      } = PP;
-      return (0, nP.jsx)("div", {
-        className: lP()("HotBarArrow", JP ? "Next" : "Previous", {
-          HudPreviewGhost: RP
+        next: Qe,
+        hidden: je
+      } = ee;
+      return (0, ve.jsx)("div", {
+        className: Ye()("HotBarArrow", Qe ? "Next" : "Previous", {
+          HudPreviewGhost: je
         }),
-        ...RJ("arrows"),
-        children: (0, nP.jsx)("div", {
+        ...jQ("arrows"),
+        children: (0, ve.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          children: (0, nP.jsx)("div", {
+          children: (0, ve.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, nP.jsx)(rP.b, {
-              name: JP ? "caret-right" : "caret-left"
+            children: (0, ve.jsx)(Te.e, {
+              name: Qe ? "caret-right" : "caret-left"
             })
           })
         })
       })
     }
 
-    function gJ() {
-      return (0, nP.jsx)("div", {
+    function KQ() {
+      return (0, ve.jsx)("div", {
         className: "SocialBarContainer",
-        children: (0, nP.jsx)("div", {
+        children: (0, ve.jsx)("div", {
           className: "SocialBarOuter",
-          children: (0, nP.jsx)("div", {
+          children: (0, ve.jsx)("div", {
             className: "SocialBar",
-            children: (0, nP.jsx)("div", {
+            children: (0, ve.jsx)("div", {
               className: "CondensedSocialBarInner",
-              children: (0, nP.jsx)("div", {
+              children: (0, ve.jsx)("div", {
                 className: "CondensedSectionsContainer",
-                children: (0, nP.jsxs)("div", {
+                children: (0, ve.jsxs)("div", {
                   className: "CondensedSections",
-                  children: [(0, nP.jsxs)("div", {
+                  children: [(0, ve.jsxs)("div", {
                     className: "CondensedSection CondensedSectionFriendRequests",
-                    children: [(0, nP.jsx)("div", {
+                    children: [(0, ve.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, nP.jsx)("div", {
+                    }), (0, ve.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, nP.jsx)(rP.b, {
+                      children: (0, ve.jsx)(Te.e, {
                         name: "user-clock"
                       })
                     })]
-                  }), (0, nP.jsx)("div", {
+                  }), (0, ve.jsx)("div", {
                     className: "SocialBarDividerContainer",
-                    children: (0, nP.jsx)("div", {
+                    children: (0, ve.jsx)("div", {
                       className: "SocialBarDivider"
                     })
-                  }), (0, nP.jsxs)("div", {
+                  }), (0, ve.jsxs)("div", {
                     className: "CondensedSection CondensedSectionOnlineFriends",
-                    children: [(0, nP.jsx)("div", {
+                    children: [(0, ve.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, nP.jsx)("div", {
+                    }), (0, ve.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, nP.jsx)(rP.b, {
+                      children: (0, ve.jsx)(Te.e, {
                         name: "user"
                       })
                     })]
@@ -516,7 +516,7 @@ export const modules = {
         })
       })
     }
-    const jJ = [{
+    const iQ = [{
       icon: "person-running",
       labelKey: "hudLayout:previewEffectSpeed",
       level: 2,
@@ -533,59 +533,59 @@ export const modules = {
       leftMs: null
     }];
 
-    function vJ(PP) {
+    function AQ(ee) {
       let {
-        ghost: JP
-      } = PP;
+        ghost: Qe
+      } = ee;
       const {
-        t: RP
-      } = (0, AP.A)();
-      return (0, nP.jsx)("div", {
-        className: lP()("EffectInfosWrapper", {
-          HudPreviewGhost: JP
+        t: je
+      } = (0, le.F)();
+      return (0, ve.jsx)("div", {
+        className: Ye()("EffectInfosWrapper", {
+          HudPreviewGhost: Qe
         }),
-        ...RJ("effects"),
-        children: jJ.map((PP => {
+        ...jQ("effects"),
+        children: iQ.map((ee => {
           let {
-            icon: JP,
-            labelKey: AP,
-            level: fP,
-            leftMs: sP
-          } = PP;
-          return (0, nP.jsxs)("div", {
+            icon: Qe,
+            labelKey: le,
+            level: Me,
+            leftMs: ae
+          } = ee;
+          return (0, ve.jsxs)("div", {
             className: "EffectInfo",
-            children: [(0, nP.jsx)("span", {
+            children: [(0, ve.jsx)("span", {
               className: "EffectInfoIcon HudPreviewEffectIcon",
-              children: (0, nP.jsx)(rP.b, {
-                name: JP
+              children: (0, ve.jsx)(Te.e, {
+                name: Qe
               })
-            }), (0, nP.jsxs)("div", {
-              className: lP()("EffectInfoRightSide", {
-                Untimed: null === sP
+            }), (0, ve.jsxs)("div", {
+              className: Ye()("EffectInfoRightSide", {
+                Untimed: null === ae
               }),
-              children: [(0, nP.jsxs)("div", {
+              children: [(0, ve.jsxs)("div", {
                 className: "EffectInfoNameWrapper",
-                children: [(0, nP.jsx)("div", {
+                children: [(0, ve.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: RP(AP)
-                }), fP > 1 && (0, nP.jsx)("div", {
+                  children: je(le)
+                }), Me > 1 && (0, ve.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: (0, PJ.W)(fP)
+                  children: (0, eQ.T)(Me)
                 })]
-              }), null !== sP && (0, nP.jsx)("div", {
+              }), null !== ae && (0, ve.jsx)("div", {
                 className: "EffectInfoDuration SmallTextLight",
-                children: (0, PJ.ob)(sP)
+                children: (0, eQ.mb)(ae)
               })]
             })]
-          }, AP)
+          }, le)
         }))
       })
     }
-    const yJ = {
+    const wQ = {
         J: "JumpKey",
         C: "CrouchKey"
       },
-      zJ = {
+      fQ = {
         P: {
           icon: "crosshairs",
           labelKey: "touchKeys:scope"
@@ -595,8 +595,8 @@ export const modules = {
           labelKey: "touchKeys:fly"
         }
       },
-      pJ = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-      xJ = {
+      NQ = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+      PQ = {
         0: "swords",
         1: "hammer",
         2: "cube",
@@ -604,83 +604,83 @@ export const modules = {
         5: "cookie"
       };
 
-    function LJ(PP) {
+    function mQ(ee) {
       let {
-        presence: JP,
-        portraitPhone: RP,
-        hidden: fP,
-        actionButtons: sP,
-        joystickFixed: SP,
-        keysAbove: GP,
-        auraBar: wP,
-        trayState: IP,
-        moved: jP
-      } = PP;
+        presence: Qe,
+        portraitPhone: je,
+        hidden: Me,
+        actionButtons: ae,
+        joystickFixed: Re,
+        keysAbove: ne,
+        auraBar: re,
+        trayState: oe,
+        moved: ie
+      } = ee;
       const {
-        t: vP
-      } = (0, AP.A)(), {
-        faces: yP,
-        items: zP
-      } = JP, pP = PP => ({
-        HudPreviewGhost: (0, XP.A)(PP).some((PP => fP.has(PP)))
+        t: Ae
+      } = (0, le.F)(), {
+        faces: we,
+        items: fe
+      } = Qe, Ne = ee => ({
+        HudPreviewGhost: (0, Ue.O)(ee).some((ee => Me.has(ee)))
       });
-      return (0, nP.jsxs)("div", {
+      return (0, ve.jsxs)("div", {
         className: "InGameUi HudPreviewInGameUi",
-        children: [(0, nP.jsx)("div", {
+        children: [(0, ve.jsx)("div", {
           className: "InGameHeaderContainer Touchscreen",
-          children: (0, nP.jsxs)("div", {
+          children: (0, ve.jsxs)("div", {
             className: "InGameHeader",
-            children: [(0, nP.jsx)("div", {
+            children: [(0, ve.jsx)("div", {
               className: "InGameHeaderLogo",
               children: "bloxd.io"
-            }), (0, nP.jsx)("div", {
+            }), (0, ve.jsx)("div", {
               className: "InGameHeaderSpacer"
-            }), (0, nP.jsx)("div", {
+            }), (0, ve.jsx)("div", {
               className: "InGameHeaderGameName",
-              children: vP("hudLayout:previewGameName")
+              children: Ae("hudLayout:previewGameName")
             })]
           })
-        }), (0, nP.jsx)("div", {
+        }), (0, ve.jsx)("div", {
           className: "TopLeftElements",
-          children: (0, nP.jsx)("div", {
+          children: (0, ve.jsx)("div", {
             className: "InGameHeaderAndChat",
-            children: (0, nP.jsxs)("div", {
+            children: (0, ve.jsxs)("div", {
               className: "Chat",
-              children: [(0, nP.jsx)("div", {
+              children: [(0, ve.jsx)("div", {
                 className: "ChatMessages HideScrollbar",
-                children: [vP("hudLayout:previewChatLine"), vP("hudLayout:previewChatJoined", {
+                children: [Ae("hudLayout:previewChatLine"), Ae("hudLayout:previewChatJoined", {
                   name: "Arthur"
-                }), vP("hudLayout:previewChatJoined", {
+                }), Ae("hudLayout:previewChatJoined", {
                   name: "Alex"
-                })].map((PP => (0, nP.jsx)("div", {
+                })].map((ee => (0, ve.jsx)("div", {
                   className: "MessageWrapper",
-                  children: (0, nP.jsx)("div", {
+                  children: (0, ve.jsx)("div", {
                     className: "TextFromServer",
-                    children: (0, nP.jsx)("div", {
+                    children: (0, ve.jsx)("div", {
                       className: "IndividualText",
-                      children: PP
+                      children: ee
                     })
                   })
-                }, PP)))
-              }), (0, nP.jsxs)("div", {
+                }, ee)))
+              }), (0, ve.jsxs)("div", {
                 className: "ChatIcons",
-                children: [(0, nP.jsx)("button", {
+                children: [(0, ve.jsx)("button", {
                   type: "button",
                   tabIndex: -1,
-                  className: lP()("ChatIconWrapper SmallTextLight", pP("chat")),
-                  ...RJ("chat"),
-                  children: (0, nP.jsx)(rP.b, {
+                  className: Ye()("ChatIconWrapper SmallTextLight", Ne("chat")),
+                  ...jQ("chat"),
+                  children: (0, ve.jsx)(Te.e, {
                     name: "comment-dots",
                     className: "ChatIcon"
                   })
-                }), (0, nP.jsx)("div", {
+                }), (0, ve.jsx)("div", {
                   className: "QuickChat",
-                  children: (0, nP.jsx)("button", {
+                  children: (0, ve.jsx)("button", {
                     type: "button",
                     tabIndex: -1,
-                    className: lP()("QuickChatIconWrapper SmallTextLight", pP("quickChat")),
-                    ...RJ("quickChat"),
-                    children: (0, nP.jsx)(rP.b, {
+                    className: Ye()("QuickChatIconWrapper SmallTextLight", Ne("quickChat")),
+                    ...jQ("quickChat"),
+                    children: (0, ve.jsx)(Te.e, {
                       name: "comment-smile",
                       className: "QuickChatIcon"
                     })
@@ -689,269 +689,269 @@ export const modules = {
               })]
             })
           })
-        }), (0, nP.jsx)("div", {
+        }), (0, ve.jsx)("div", {
           className: "RightElements RightElementsTouchscreen",
-          children: (0, nP.jsxs)("div", {
+          children: (0, ve.jsxs)("div", {
             className: "TopRightElements",
-            children: [(0, nP.jsx)("div", {
+            children: [(0, ve.jsx)("div", {
               className: "TopRightElementsLeft",
-              children: (0, nP.jsx)("div", {
+              children: (0, ve.jsx)("div", {
                 className: "TopRightIconsContainer",
-                ...RJ("menu"),
-                children: (0, nP.jsx)(lJ, {
-                  portraitPhone: RP,
-                  icons: JP.rowIcons,
-                  pinnedIcons: JP.pinnedIcons,
-                  hidden: fP,
-                  trayState: IP,
-                  moved: jP
+                ...jQ("menu"),
+                children: (0, ve.jsx)(YQ, {
+                  portraitPhone: je,
+                  icons: Qe.rowIcons,
+                  pinnedIcons: Qe.pinnedIcons,
+                  hidden: Me,
+                  trayState: oe,
+                  moved: ie
                 })
               })
-            }), gP.featureFlags.useSocialFeatures && (0, nP.jsx)("div", {
+            }), Ke.featureFlags.useSocialFeatures && (0, ve.jsx)("div", {
               className: "TopRightElementsRight",
-              children: (0, nP.jsx)(gJ, {})
+              children: (0, ve.jsx)(KQ, {})
             })]
           })
-        }), (0, nP.jsx)("div", {
+        }), (0, ve.jsx)("div", {
           className: "HudPreviewCrosshair"
-        }), (0, nP.jsx)("div", {
+        }), (0, ve.jsx)("div", {
           className: "TouchInteractHit HudPreviewInteract",
-          children: (0, nP.jsxs)("div", {
+          children: (0, ve.jsxs)("div", {
             className: "TouchInteractKey",
-            ...RJ("interact"),
-            children: [(0, nP.jsx)("div", {
+            ...jQ("interact"),
+            children: [(0, ve.jsx)("div", {
               className: "TouchInteractIcon",
-              children: (0, nP.jsx)(rP.b, {
+              children: (0, ve.jsx)(Te.e, {
                 name: "hand-back-point-up"
               })
-            }), (0, nP.jsx)("div", {
-              children: vP("hudLayout:previewInteract")
+            }), (0, ve.jsx)("div", {
+              children: Ae("hudLayout:previewInteract")
             })]
           })
-        }), (0, nP.jsx)("div", {
+        }), (0, ve.jsx)("div", {
           className: "BottomCentre",
-          children: (0, nP.jsxs)("div", {
+          children: (0, ve.jsxs)("div", {
             className: "BottomElements",
-            children: [(0, nP.jsx)("div", {
+            children: [(0, ve.jsx)("div", {
               className: "BottomLeftElements Touch",
-              children: (0, nP.jsx)(vJ, {
-                ghost: fP.has("effects")
+              children: (0, ve.jsx)(AQ, {
+                ghost: Me.has("effects")
               })
-            }), (0, nP.jsxs)("div", {
+            }), (0, ve.jsxs)("div", {
               className: "BottomMiddleElements",
-              children: [(0, nP.jsx)("div", {
+              children: [(0, ve.jsx)("div", {
                 className: "BottomScreenStatBarList",
-                ...RJ("hotbar"),
-                children: (0, nP.jsx)("div", {
+                ...jQ("hotbar"),
+                children: (0, ve.jsx)("div", {
                   className: "BottomScreenStatBarWrapper",
-                  children: (0, nP.jsxs)("div", {
+                  children: (0, ve.jsxs)("div", {
                     className: "BottomScreenStatBarBackground",
-                    children: [(0, nP.jsx)("div", {
+                    children: [(0, ve.jsx)("div", {
                       className: "BottomScreenStatBar HealthBar",
                       style: {
                         transform: "scaleX(0.8)",
                         transformOrigin: "left center"
                       }
-                    }), (0, nP.jsxs)("div", {
+                    }), (0, ve.jsxs)("div", {
                       className: "BottomScreenStatBarText SmallTextBold",
-                      children: [(0, nP.jsx)(rP.b, {
+                      children: [(0, ve.jsx)(Te.e, {
                         name: "heart"
                       }), " 80/100"]
                     })]
                   })
                 })
-              }), wP && (0, nP.jsxs)("div", {
+              }), re && (0, ve.jsxs)("div", {
                 className: "AuraBarWrapper",
-                children: [(0, nP.jsxs)("div", {
+                children: [(0, ve.jsxs)("div", {
                   className: "AuraBarLabel SmallTextBold",
-                  children: [(0, nP.jsx)("img", {
+                  children: [(0, ve.jsx)("img", {
                     className: "AuraBarLabelImage",
-                    src: (0, uP.g)("glint"),
+                    src: (0, De.f)("glint"),
                     alt: ""
-                  }), (0, nP.jsx)("div", {
+                  }), (0, ve.jsx)("div", {
                     className: "AuraBarLabelText",
                     children: "0"
                   })]
-                }), (0, nP.jsx)("div", {
+                }), (0, ve.jsx)("div", {
                   className: "AuraBar",
-                  children: (0, nP.jsx)("div", {
+                  children: (0, ve.jsx)("div", {
                     className: "AuraBarBackground",
                     style: {
                       width: "40%"
                     }
                   })
                 })]
-              }), (0, nP.jsx)("div", {
+              }), (0, ve.jsx)("div", {
                 className: "HotBarRow",
-                children: (0, nP.jsx)("div", {
-                  className: lP()("HotBarContainer Touch", {
-                    KeysAbove: GP
+                children: (0, ve.jsx)("div", {
+                  className: Ye()("HotBarContainer Touch", {
+                    KeysAbove: ne
                   }),
-                  children: (0, nP.jsxs)("div", {
+                  children: (0, ve.jsxs)("div", {
                     className: "HotBar",
-                    ...RJ("hotbar"),
-                    children: [(0, nP.jsxs)("div", {
-                      className: lP()("TouchInventoryKeys", {
-                        NoAuraBar: !wP
+                    ...jQ("hotbar"),
+                    children: [(0, ve.jsxs)("div", {
+                      className: Ye()("TouchInventoryKeys", {
+                        NoAuraBar: !re
                       }),
-                      children: [(0, nP.jsx)("div", {
-                        className: lP()("TouchInventoryKey ShopKey", pP("shop"), {
-                          Hidden: !JP.shop
+                      children: [(0, ve.jsx)("div", {
+                        className: Ye()("TouchInventoryKey ShopKey", Ne("shop"), {
+                          Hidden: !Qe.shop
                         }),
-                        ...RJ("shop"),
-                        children: (0, nP.jsx)("div", {
+                        ...jQ("shop"),
+                        children: (0, ve.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, nP.jsx)("div", {
+                          children: (0, ve.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, nP.jsx)(rP.b, {
+                            children: (0, ve.jsx)(Te.e, {
                               name: "cart-shopping"
                             })
                           })
                         })
-                      }), (0, nP.jsx)("div", {
-                        className: lP()("TouchInventoryKey BagKey", pP("bag"), {
-                          Hidden: !JP.bag
+                      }), (0, ve.jsx)("div", {
+                        className: Ye()("TouchInventoryKey BagKey", Ne("bag"), {
+                          Hidden: !Qe.bag
                         }),
-                        ...RJ("bag"),
-                        children: (0, nP.jsx)("div", {
+                        ...jQ("bag"),
+                        children: (0, ve.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, nP.jsx)("div", {
+                          children: (0, ve.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, nP.jsx)(rP.b, {
+                            children: (0, ve.jsx)(Te.e, {
                               name: "backpack"
                             })
                           })
                         })
                       })]
-                    }), (0, nP.jsx)(IJ, {
+                    }), (0, ve.jsx)(oQ, {
                       next: !1,
-                      hidden: fP.has("arrows")
-                    }), (0, nP.jsxs)("div", {
+                      hidden: Me.has("arrows")
+                    }), (0, ve.jsxs)("div", {
                       className: "HotBarGameItemsContainer",
-                      children: [null !== zP && zP.map(((PP, JP) => (0, nP.jsx)(fJ, {
-                        item: PP,
-                        selected: PP.classList.contains("Selected")
-                      }, JP))), null === zP && pJ.map((PP => {
-                        const JP = xJ[PP];
-                        return (0, nP.jsx)("div", {
-                          className: lP()("InvenItem", {
-                            Selected: 0 === PP
+                      children: [null !== fe && fe.map(((ee, Qe) => (0, ve.jsx)(MQ, {
+                        item: ee,
+                        selected: ee.classList.contains("Selected")
+                      }, Qe))), null === fe && NQ.map((ee => {
+                        const Qe = PQ[ee];
+                        return (0, ve.jsx)("div", {
+                          className: Ye()("InvenItem", {
+                            Selected: 0 === ee
                           }),
-                          children: JP && (0, nP.jsx)("div", {
+                          children: Qe && (0, ve.jsx)("div", {
                             className: "HudPreviewItem",
-                            children: (0, nP.jsx)(rP.b, {
-                              name: JP
+                            children: (0, ve.jsx)(Te.e, {
+                              name: Qe
                             })
                           })
-                        }, PP)
+                        }, ee)
                       }))]
-                    }), (0, nP.jsx)(IJ, {
+                    }), (0, ve.jsx)(oQ, {
                       next: !0,
-                      hidden: fP.has("arrows")
+                      hidden: Me.has("arrows")
                     })]
                   })
                 })
               })]
-            }), (0, nP.jsx)("div", {
+            }), (0, ve.jsx)("div", {
               className: "BottomRightElements",
-              children: (0, nP.jsxs)("div", {
+              children: (0, ve.jsxs)("div", {
                 className: "TouchComponentsButtons",
-                children: [null !== yP && JJ.k.map((PP => {
-                  const JP = yP[PP];
-                  return !JP && "U" === PP && sP && yP.A ? (0, nP.jsx)(AJ, {
+                children: [null !== we && QQ.l.map((ee => {
+                  const Qe = we[ee];
+                  return !Qe && "U" === ee && ae && we.A ? (0, ve.jsx)(lQ, {
                     id: "use",
-                    slot: PP,
+                    slot: ee,
                     icon: "hand-back-point-up",
                     className: "HudPreviewContextSlot",
-                    hidden: fP
-                  }, PP) : JP && (0, nP.jsx)(AJ, {
-                    id: JJ.i[PP],
-                    slot: PP,
-                    face: JP,
-                    className: yJ[PP],
-                    hidden: fP
-                  }, PP)
-                })), (0, JJ.v)(JP, sP).map((PP => (0, nP.jsx)(AJ, {
-                  id: JJ.i[PP],
-                  slot: PP,
-                  icon: zJ[PP].icon,
-                  label: vP(zJ[PP].labelKey),
+                    hidden: Me
+                  }, ee) : Qe && (0, ve.jsx)(lQ, {
+                    id: QQ.h[ee],
+                    slot: ee,
+                    face: Qe,
+                    className: wQ[ee],
+                    hidden: Me
+                  }, ee)
+                })), (0, QQ.w)(Qe, ae).map((ee => (0, ve.jsx)(lQ, {
+                  id: QQ.h[ee],
+                  slot: ee,
+                  icon: fQ[ee].icon,
+                  label: Ae(fQ[ee].labelKey),
                   className: "HudPreviewContextSlot",
-                  hidden: fP
-                }, PP))), null === yP && (0, nP.jsxs)(nP.Fragment, {
-                  children: [(0, nP.jsx)(AJ, {
+                  hidden: Me
+                }, ee))), null === we && (0, ve.jsxs)(ve.Fragment, {
+                  children: [(0, ve.jsx)(lQ, {
                     id: "jump",
                     slot: "J",
                     icon: "arrow-up-from-line",
                     className: "JumpKey",
-                    hidden: fP
-                  }), (0, nP.jsx)(AJ, {
+                    hidden: Me
+                  }), (0, ve.jsx)(lQ, {
                     id: "crouch",
                     slot: "C",
                     icon: "arrow-down-to-line",
                     className: "CrouchKey",
-                    hidden: fP
-                  }), sP && (0, nP.jsxs)(nP.Fragment, {
-                    children: [(0, nP.jsx)(AJ, {
+                    hidden: Me
+                  }), ae && (0, ve.jsxs)(ve.Fragment, {
+                    children: [(0, ve.jsx)(lQ, {
                       id: "attack",
                       slot: "A",
                       icon: "swords",
-                      hidden: fP
-                    }), (0, nP.jsx)(AJ, {
+                      hidden: Me
+                    }), (0, ve.jsx)(lQ, {
                       id: "use",
                       slot: "U",
                       icon: "hand-back-point-up",
-                      hidden: fP
+                      hidden: Me
                     })]
-                  }), (0, JJ.l)(sP).map((PP => (0, nP.jsx)(AJ, {
-                    id: JJ.i[PP],
-                    slot: PP,
-                    icon: zJ[PP].icon,
-                    label: vP(zJ[PP].labelKey),
-                    hidden: fP
-                  }, PP))), (0, nP.jsx)(AJ, {
+                  }), (0, QQ.o)(ae).map((ee => (0, ve.jsx)(lQ, {
+                    id: QQ.h[ee],
+                    slot: ee,
+                    icon: fQ[ee].icon,
+                    label: Ae(fQ[ee].labelKey),
+                    hidden: Me
+                  }, ee))), (0, ve.jsx)(lQ, {
                     id: "game",
                     slot: "G",
                     icon: "bolt",
-                    hidden: fP
-                  }), (0, nP.jsx)(AJ, {
+                    hidden: Me
+                  }), (0, ve.jsx)(lQ, {
                     id: "zoom",
                     slot: "Z",
                     icon: "magnifying-glass-plus",
-                    hidden: fP
-                  }), (0, nP.jsx)(AJ, {
+                    hidden: Me
+                  }), (0, ve.jsx)(lQ, {
                     id: "drop",
                     slot: "D",
                     icon: "hand-holding-box",
-                    hidden: fP
+                    hidden: Me
                   })]
                 })]
               })
             })]
           })
-        }), (0, nP.jsxs)("div", {
+        }), (0, ve.jsxs)("div", {
           className: "TouchMovementWrapper",
-          children: [(0, nP.jsx)("div", {
+          children: [(0, ve.jsx)("div", {
             className: "JoystickZone HudPreviewJoystickZone",
-            children: (0, nP.jsxs)("div", {
-              className: lP()("Joystick Resting HudPreviewJoystick", {
-                Floating: !SP
+            children: (0, ve.jsxs)("div", {
+              className: Ye()("Joystick Resting HudPreviewJoystick", {
+                Floating: !Re
               }),
-              ...RJ("joystick"),
-              children: [(0, nP.jsx)("div", {
+              ...jQ("joystick"),
+              children: [(0, ve.jsx)("div", {
                 className: "JoystickBase"
-              }), (0, nP.jsx)("div", {
+              }), (0, ve.jsx)("div", {
                 className: "JoystickKnob"
               })]
             })
-          }), JP.sprint && (0, nP.jsx)("div", {
-            className: lP()("TouchSprintHit", pP("sprint"), {
-              AtHome: !SP
+          }), Qe.sprint && (0, ve.jsx)("div", {
+            className: Ye()("TouchSprintHit", Ne("sprint"), {
+              AtHome: !Re
             }),
-            ...RJ("sprint"),
-            children: (0, nP.jsx)("div", {
+            ...jQ("sprint"),
+            children: (0, ve.jsx)("div", {
               className: "TouchKey TouchSprintKey Lit",
-              children: (0, nP.jsx)(rP.b, {
+              children: (0, ve.jsx)(Te.e, {
                 name: "person-running"
               })
             })
@@ -960,1186 +960,1186 @@ export const modules = {
       })
     }
 
-    function HJ() {
-      const [PP, JP] = (0, fP.useState)({}), RP = (0, fP.useCallback)((PP => {
-        JP((JP => [...new Set([...Object.keys(JP), ...Object.keys(PP)])].every((RP => JP[RP] === PP[RP])) ? JP : PP))
+    function pQ() {
+      const [ee, Qe] = (0, Me.useState)({}), je = (0, Me.useCallback)((ee => {
+        Qe((Qe => [...new Set([...Object.keys(Qe), ...Object.keys(ee)])].every((je => Qe[je] === ee[je])) ? Qe : ee))
       }), []);
-      return [PP, RP]
+      return [ee, je]
     }
-    const ZJ = .05;
+    const cQ = .05;
 
-    function nJ(PP) {
-      var JP;
+    function vQ(ee) {
+      var Qe;
       let {
-        selected: RP,
-        layout: fP,
-        actionButtons: sP,
-        keyNames: SP,
-        overlaps: GP,
-        scaleCaps: IP,
-        joystickFixed: gP,
-        onScale: jP,
-        onHidden: vP,
-        onReset: yP,
-        locked: zP,
-        lockable: pP,
-        onLocked: xP,
-        extra: LP
-      } = PP;
+        selected: je,
+        layout: Me,
+        actionButtons: ae,
+        keyNames: Re,
+        overlaps: ne,
+        scaleCaps: oe,
+        joystickFixed: Ke,
+        onScale: ie,
+        onHidden: Ae,
+        onReset: we,
+        locked: fe,
+        lockable: Ne,
+        onLocked: Pe,
+        extra: me
+      } = ee;
       const {
-        t: HP
-      } = (0, AP.A)(), ZP = RP ? XP.g[RP] : null, DP = null !== RP && zP.has(RP), TP = RP ? (0, aP.F)(fP.hudElements, RP)[2] : 1, hP = null !== (JP = RP && IP[RP]) && void 0 !== JP ? JP : aP.k, YP = PP => {
-        RP && jP(RP, Math.min(hP, Math.round(100 * (TP + .1 * PP)) / 100))
+        t: pe
+      } = (0, le.F)(), ce = je ? Ue.h[je] : null, Se = null !== je && fe.has(je), he = je ? (0, Fe.F)(Me.hudElements, je)[2] : 1, Ge = null !== (Qe = je && oe[je]) && void 0 !== Qe ? Qe : Fe.j, ge = ee => {
+        je && ie(je, Math.min(Ge, Math.round(100 * (he + .1 * ee)) / 100))
       };
-      return (0, nP.jsxs)(nP.Fragment, {
-        children: [(0, nP.jsxs)("div", {
-          className: lP()("HudQuickName SmallTextBold", {
-            Overlap: GP.length > 0
+      return (0, ve.jsxs)(ve.Fragment, {
+        children: [(0, ve.jsxs)("div", {
+          className: Ye()("HudQuickName SmallTextBold", {
+            Overlap: ne.length > 0
           }),
-          children: [GP.length > 0 && (0, nP.jsx)(rP.b, {
+          children: [ne.length > 0 && (0, ve.jsx)(Te.e, {
             name: "triangle-exclamation"
-          }), ZP ? (0, XP.r)(ZP.id, sP, HP, SP) : HP("hudLayout:fullScreenHint"), GP.length > 0 && (0, nP.jsx)("span", {
+          }), ce ? (0, Ue.B)(ce.id, ae, pe, Re) : pe("hudLayout:fullScreenHint"), ne.length > 0 && (0, ve.jsx)("span", {
             className: "HudQuickOverlap",
-            children: HP("hudLayout:overlapsShort", {
-              names: (0, XP.o)(GP, sP, HP, SP)
+            children: pe("hudLayout:overlapsShort", {
+              names: (0, Ue.y)(ne, ae, pe, Re)
             })
           })]
-        }), (null === ZP || void 0 === ZP ? void 0 : ZP.scale) && (0, nP.jsxs)("div", {
+        }), (null === ce || void 0 === ce ? void 0 : ce.scale) && (0, ve.jsxs)("div", {
           className: "HudQuickSize",
-          children: [(0, nP.jsx)(wP.O, {
-            disabled: DP || TP <= aP.m,
-            ariaLabel: HP("hudLayout:smaller"),
+          children: [(0, ve.jsx)(re.$, {
+            disabled: Se || he <= Fe.k,
+            ariaLabel: pe("hudLayout:smaller"),
             onClick: () => {
-              YP(-1)
+              ge(-1)
             },
-            children: (0, nP.jsx)(rP.b, {
+            children: (0, ve.jsx)(Te.e, {
               name: "minus"
             })
-          }), (0, nP.jsx)("span", {
+          }), (0, ve.jsx)("span", {
             className: "HudQuickSizeValue",
-            children: `${Math.round(100*TP)}%`
-          }), (0, nP.jsx)(wP.O, {
-            disabled: DP || TP >= hP,
-            ariaLabel: HP("hudLayout:larger"),
+            children: `${Math.round(100*he)}%`
+          }), (0, ve.jsx)(re.$, {
+            disabled: Se || he >= Ge,
+            ariaLabel: pe("hudLayout:larger"),
             onClick: () => {
-              YP(1)
+              ge(1)
             },
-            children: (0, nP.jsx)(rP.b, {
+            children: (0, ve.jsx)(Te.e, {
               name: "plus"
             })
           })]
-        }), (ZP || LP) && (0, nP.jsxs)("div", {
+        }), (ce || me) && (0, ve.jsxs)("div", {
           className: "HudQuickActions",
-          children: [ZP && (0, nP.jsxs)(nP.Fragment, {
-            children: [(0, nP.jsx)(FP, {
-              id: ZP.id,
-              actionButtons: sP,
-              keyNames: SP,
-              locked: DP,
-              lockable: pP(ZP.id),
-              onLocked: xP
-            }), (0, nP.jsx)(NP, {
-              id: ZP.id,
-              elements: fP.hudElements,
-              actionButtons: sP,
-              keyNames: SP,
-              onHidden: vP
-            }), (0, nP.jsx)(cP, {
-              id: ZP.id,
-              elements: fP.hudElements,
-              actionButtons: sP,
-              keyNames: SP,
-              locked: DP,
-              onReset: yP
-            }), KP(ZP.id, gP) && (0, nP.jsx)(BP, {})]
-          }), LP]
+          children: [ce && (0, ve.jsxs)(ve.Fragment, {
+            children: [(0, ve.jsx)(Ce, {
+              id: ce.id,
+              actionButtons: ae,
+              keyNames: Re,
+              locked: Se,
+              lockable: Ne(ce.id),
+              onLocked: Pe
+            }), (0, ve.jsx)(Je, {
+              id: ce.id,
+              elements: Me.hudElements,
+              actionButtons: ae,
+              keyNames: Re,
+              onHidden: Ae
+            }), (0, ve.jsx)(We, {
+              id: ce.id,
+              elements: Me.hudElements,
+              actionButtons: ae,
+              keyNames: Re,
+              locked: Se,
+              onReset: we
+            }), be(ce.id, Ke) && (0, ve.jsx)(de, {})]
+          }), me]
         })]
       })
     }
-    var DJ = RP(1348),
-      TJ = RP(6038);
-    const hJ = "HudPreviewDoc",
-      aJ = {
+    var SQ = je(1329),
+      hQ = je(5994);
+    const GQ = "HudPreviewDoc",
+      FQ = {
         hotbar: "TouchHotbar",
         keysAbove: "TouchHotbarKeysAbove",
         hasShop: "TouchHotbarHasShop",
         hasBag: "TouchHotbarHasBag"
       },
-      YJ = new Set([hJ, ...Object.values(aJ)]),
-      iJ = new Set(aP.y.map(EP.F)),
-      WJ = new Set(EP.i),
-      mJ = 'style, link[rel="stylesheet"]';
+      gQ = new Set([GQ, ...Object.values(FQ)]),
+      tQ = new Set(Fe.z.map(Ze.w)),
+      BQ = new Set(Ze.g),
+      zQ = 'style, link[rel="stylesheet"]';
 
-    function OJ(PP, JP, RP, AP) {
-      const fP = new Map,
-        sP = new Set,
-        SP = new URL(PP.baseURI).origin,
-        GP = JP => {
-          var RP;
-          if ("LINK" !== JP.nodeName) return !0;
-          const AP = null === (RP = JP.getAttribute("href")) || void 0 === RP ? void 0 : RP.trim();
-          if (!AP) return !1;
+    function LQ(ee, Qe, je, le) {
+      const Me = new Map,
+        ae = new Set,
+        Re = new URL(ee.baseURI).origin,
+        ne = Qe => {
+          var je;
+          if ("LINK" !== Qe.nodeName) return !0;
+          const le = null === (je = Qe.getAttribute("href")) || void 0 === je ? void 0 : je.trim();
+          if (!le) return !1;
           try {
-            return new URL(AP, PP.baseURI).origin === SP
+            return new URL(le, ee.baseURI).origin === Re
           } catch {
             return !1
           }
         };
-      let lP = null;
-      const wP = () => {
-          lP !== (0 === sP.size) && (lP = 0 === sP.size, null === AP || void 0 === AP || AP(lP))
+      let Ye = null;
+      const re = () => {
+          Ye !== (0 === ae.size) && (Ye = 0 === ae.size, null === le || void 0 === le || le(Ye))
         },
-        IP = PP => {
-          const JP = PP.cloneNode(!0);
-          if ("LINK" === JP.tagName) {
-            sP.add(JP);
-            const PP = () => {
-              sP.delete(JP), wP()
+        oe = ee => {
+          const Qe = ee.cloneNode(!0);
+          if ("LINK" === Qe.tagName) {
+            ae.add(Qe);
+            const ee = () => {
+              ae.delete(Qe), re()
             };
-            JP.addEventListener("load", PP), JP.addEventListener("error", PP), RP && JP.addEventListener("load", RP)
+            Qe.addEventListener("load", ee), Qe.addEventListener("error", ee), je && Qe.addEventListener("load", je)
           }
-          return JP
+          return Qe
         },
-        gP = () => {
-          const AP = function(PP) {
-              const JP = [...PP.body.children].filter((PP => PP.matches(mJ)));
-              return [...PP.head.querySelectorAll(mJ), ...JP]
-            }(PP).filter(GP),
-            SP = new Set(AP);
-          for (const [PP, JP] of fP) SP.has(PP) || (JP.remove(), fP.delete(PP), sP.delete(JP));
-          let lP = null;
-          for (let PP = AP.length - 1; PP >= 0; PP--) {
-            const sP = AP[PP];
-            let SP = fP.get(sP);
-            SP ? "STYLE" === sP.tagName && SP.textContent !== sP.textContent && (SP.textContent = sP.textContent, null === RP || void 0 === RP || RP()) : (SP = IP(sP), fP.set(sP, SP), JP.head.insertBefore(SP, lP)), lP = SP
+        Ke = () => {
+          const le = function(ee) {
+              const Qe = [...ee.body.children].filter((ee => ee.matches(zQ)));
+              return [...ee.head.querySelectorAll(zQ), ...Qe]
+            }(ee).filter(ne),
+            Re = new Set(le);
+          for (const [ee, Qe] of Me) Re.has(ee) || (Qe.remove(), Me.delete(ee), ae.delete(Qe));
+          let Ye = null;
+          for (let ee = le.length - 1; ee >= 0; ee--) {
+            const ae = le[ee];
+            let Re = Me.get(ae);
+            Re ? "STYLE" === ae.tagName && Re.textContent !== ae.textContent && (Re.textContent = ae.textContent, null === je || void 0 === je || je()) : (Re = oe(ae), Me.set(ae, Re), Qe.head.insertBefore(Re, Ye)), Ye = Re
           }
-          wP()
+          re()
         };
-      gP();
-      const jP = new MutationObserver(gP);
-      return jP.observe(PP.head, {
+      Ke();
+      const ie = new MutationObserver(Ke);
+      return ie.observe(ee.head, {
         childList: !0,
         subtree: !0,
         characterData: !0
-      }), jP.observe(PP.body, {
+      }), ie.observe(ee.body, {
         childList: !0
       }), () => {
-        jP.disconnect()
+        ie.disconnect()
       }
     }
 
-    function rJ(PP, JP, RP) {
+    function TQ(ee, Qe, je) {
       let {
-        keysAbove: AP
-      } = RP;
-      const fP = [...PP.documentElement.classList].filter((PP => !YJ.has(PP) && !WJ.has(PP))),
-        sP = [...JP.documentElement.classList].filter((PP => WJ.has(PP))),
-        SP = [hJ, aJ.hotbar, aJ.hasShop, aJ.hasBag];
-      AP && SP.push(aJ.keysAbove), JP.documentElement.className = [...fP, ...SP, ...sP].join(" ")
+        keysAbove: le
+      } = je;
+      const Me = [...ee.documentElement.classList].filter((ee => !gQ.has(ee) && !BQ.has(ee))),
+        ae = [...Qe.documentElement.classList].filter((ee => BQ.has(ee))),
+        Re = [GQ, FQ.hotbar, FQ.hasShop, FQ.hasBag];
+      le && Re.push(FQ.keysAbove), Qe.documentElement.className = [...Me, ...Re, ...ae].join(" ")
     }
-    const XJ = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"];
+    const UQ = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"];
 
-    function oJ(PP, JP, RP, AP, fP) {
-      const sP = (0, aP.C)(RP, AP, "joystick"),
-        SP = (0, EP.J)((0, EP.T)(RP, AP, fP), AP),
-        GP = SP.classes.filter((PP => !iJ.has(PP))),
-        lP = JP.documentElement,
-        wP = RP.hudLayouts[AP].hudSafe,
-        IP = (0, EP.M)(wP, window.innerWidth, window.innerHeight, NJ(), wP ? (0, EP.U)(JP) : 0);
-      (0, EP.X)({
-        ...SP,
-        classes: GP
+    function qQ(ee, Qe, je, le, Me) {
+      const ae = (0, Fe.C)(je, le, "joystick"),
+        Re = (0, Ze.y)((0, Ze.J)(je, le, Me), le),
+        ne = Re.classes.filter((ee => !tQ.has(ee))),
+        Ye = Qe.documentElement,
+        re = je.hudLayouts[le].hudSafe,
+        oe = (0, Ze.D)(re, window.innerWidth, window.innerHeight, JQ(), re ? (0, Ze.L)(Qe) : 0);
+      (0, Ze.P)({
+        ...Re,
+        classes: ne
       }, {
-        vars: lP,
-        safe: lP,
-        classes: lP
-      }), lP.style.setProperty("--preview-joystick-shift-left", `${IP[3]}px`), lP.style.setProperty("--preview-joystick-shift-bottom", `${IP[2]}px`), lP.style.setProperty("--preview-joystick-scale", String(sP[2])), (0, TJ.g)(lP, JP, RP, AP);
-      for (const gP of XJ) lP.style.setProperty(gP, PP.documentElement.style.getPropertyValue(gP) || "0px")
+        vars: Ye,
+        safe: Ye,
+        classes: Ye
+      }), Ye.style.setProperty("--preview-joystick-shift-left", `${oe[3]}px`), Ye.style.setProperty("--preview-joystick-shift-bottom", `${oe[2]}px`), Ye.style.setProperty("--preview-joystick-scale", String(ae[2])), (0, hQ.h)(Ye, Qe, je, le);
+      for (const Ke of UQ) Ye.style.setProperty(Ke, ee.documentElement.style.getPropertyValue(Ke) || "0px")
     }
 
-    function NJ() {
-      return (0, EP.P)(IP.e.get("notchSize"), window.innerWidth, window.innerHeight)
+    function JQ() {
+      return (0, Ze.F)(oe.d.get("notchSize"), window.innerWidth, window.innerHeight)
     }
 
-    function cJ(PP) {
-      return (0, EP.x)(NJ(), (0, EP.U)(PP))
+    function WQ(ee) {
+      return (0, Ze.s)(JQ(), (0, Ze.L)(ee))
     }
 
-    function FJ(PP, JP, RP) {
-      const AP = PP.documentElement.style,
-        fP = (0, EP.N)(JP),
-        sP = AP.getPropertyValue(fP);
+    function CQ(ee, Qe, je) {
+      const le = ee.documentElement.style,
+        Me = (0, Ze.E)(Qe),
+        ae = le.getPropertyValue(Me);
       try {
-        return RP((PP => {
-          AP.setProperty(fP, String(PP))
+        return je((ee => {
+          le.setProperty(Me, String(ee))
         }))
       } finally {
-        "" === sP ? AP.removeProperty(fP) : AP.setProperty(fP, sP)
+        "" === ae ? le.removeProperty(Me) : le.setProperty(Me, ae)
       }
     }
 
-    function kJ(PP, JP) {
-      const [RP, AP] = FJ(PP, "hotbar", (JP => {
-        const RP = RP => {
-          var AP, fP;
-          return JP(RP), null !== (AP = null === (fP = PP.querySelector(".HotBarGameItemsContainer")) || void 0 === fP ? void 0 : fP.getBoundingClientRect().width) && void 0 !== AP ? AP : 0
+    function yQ(ee, Qe) {
+      const [je, le] = CQ(ee, "hotbar", (Qe => {
+        const je = je => {
+          var le, Me;
+          return Qe(je), null !== (le = null === (Me = ee.querySelector(".HotBarGameItemsContainer")) || void 0 === Me ? void 0 : Me.getBoundingClientRect().width) && void 0 !== le ? le : 0
         };
-        return [RP(1), RP(aP.k)]
+        return [je(1), je(Fe.j)]
       }));
-      return RP <= 0 ? aP.k : Math.min(aP.k, Math.max(1, Math.floor(AP / RP / JP + 1e-6) * JP))
+      return je <= 0 ? Fe.j : Math.min(Fe.j, Math.max(1, Math.floor(le / je / Qe + 1e-6) * Qe))
     }
-    const qJ = 3,
-      eJ = .5,
-      dJ = PP => PP.right - PP.left;
-    const KJ = (PP, JP) => Math.abs((0, tP.e)(PP).x - (0, tP.e)(JP).x) + Math.abs((0, tP.e)(PP).y - (0, tP.e)(JP).y) + Math.abs(dJ(PP) - dJ(JP));
+    const IQ = 3,
+      HQ = .5,
+      sQ = ee => ee.right - ee.left;
+    const bQ = (ee, Qe) => Math.abs((0, Ee.c)(ee).x - (0, Ee.c)(Qe).x) + Math.abs((0, Ee.c)(ee).y - (0, Ee.c)(Qe).y) + Math.abs(sQ(ee) - sQ(Qe));
 
-    function BJ(PP, JP, RP, AP, fP) {
+    function dQ(ee, Qe, je, le, Me) {
       let {
-        canKeep: sP = () => !0,
-        passes: SP = qJ,
-        before: GP
+        canKeep: ae = () => !0,
+        passes: Re = IQ,
+        before: ne
       } = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : {};
-      const lP = JP.hudLayouts[RP].hudLocked.filter(sP);
-      if (0 === lP.length) return JP;
-      const wP = [...XP.c].filter((AP => !lP.includes(AP) && (0, aP.C)(PP, RP, AP).join() === (0, aP.C)(JP, RP, AP).join())),
-        IP = PP => {
-          const JP = (0, tP.K)(wP.flatMap((JP => PP[JP] ? [PP[JP]] : [])));
+      const Ye = Qe.hudLayouts[je].hudLocked.filter(ae);
+      if (0 === Ye.length) return Qe;
+      const re = [...Ue.e].filter((le => !Ye.includes(le) && (0, Fe.C)(ee, je, le).join() === (0, Fe.C)(Qe, je, le).join())),
+        oe = ee => {
+          const Qe = (0, Ee.L)(re.flatMap((Qe => ee[Qe] ? [ee[Qe]] : [])));
           return {
-            ...PP,
-            cluster: null !== JP && void 0 !== JP ? JP : void 0
+            ...ee,
+            cluster: null !== Qe && void 0 !== Qe ? Qe : void 0
           }
         };
-      let gP = null;
-      const jP = PP => {
-          gP = PP;
-          const JP = fP(PP);
-          return JP && {
-            ...JP,
-            boxes: IP(JP.boxes)
+      let Ke = null;
+      const ie = ee => {
+          Ke = ee;
+          const Qe = Me(ee);
+          return Qe && {
+            ...Qe,
+            boxes: oe(Qe.boxes)
           }
         },
-        vP = GP ? {
-          ...GP,
-          boxes: IP(GP.boxes)
-        } : jP(PP),
-        yP = vP && jP(JP);
-      if (!vP || !yP) return JP;
-      const zP = vP.boxes;
-      let pP = yP.boxes;
-      const xP = vP.keysAbove !== yP.keysAbove,
-        LP = xP || Boolean(vP.shopAlone) !== Boolean(yP.shopAlone),
-        HP = new Set(lP.filter((PP => !(0, XP.s)(PP) || !("bag" === PP ? xP : LP))));
-      let ZP = JP;
-      for (let TP = 0; TP < SP && HP.size > 0; TP++) {
-        var nP, DP;
-        const PP = new Map;
-        for (const JP of HP) {
-          const fP = zP[JP],
-            sP = pP[JP],
-            SP = fP && sP ? QJ(JP, (0, aP.C)(ZP, RP, JP), fP, sP, AP) : null;
-          SP ? PP.set(JP, SP) : HP.delete(JP)
+        Ae = ne ? {
+          ...ne,
+          boxes: oe(ne.boxes)
+        } : ie(ee),
+        we = Ae && ie(Qe);
+      if (!Ae || !we) return Qe;
+      const fe = Ae.boxes;
+      let Ne = we.boxes;
+      const Pe = Ae.keysAbove !== we.keysAbove,
+        me = Pe || Boolean(Ae.shopAlone) !== Boolean(we.shopAlone),
+        pe = new Set(Ye.filter((ee => !(0, Ue.F)(ee) || !("bag" === ee ? Pe : me))));
+      let ce = Qe;
+      for (let he = 0; he < Re && pe.size > 0; he++) {
+        var ve, Se;
+        const ee = new Map;
+        for (const Qe of pe) {
+          const Me = fe[Qe],
+            ae = Ne[Qe],
+            Re = Me && ae ? kQ(Qe, (0, Fe.C)(ce, je, Qe), Me, ae, le) : null;
+          Re ? ee.set(Qe, Re) : pe.delete(Qe)
         }
-        if (0 === PP.size) break;
-        let fP = ZP;
-        for (const [JP, AP] of PP) fP = (0, aP.gb)(fP, RP, JP, AP);
-        const sP = null === (nP = jP(fP)) || void 0 === nP ? void 0 : nP.boxes;
-        if (!sP) return JP;
-        let SP = ZP;
-        for (const [JP, AP] of PP) {
-          const PP = sP[JP];
-          PP && KJ(zP[JP], PP) < KJ(zP[JP], pP[JP]) - eJ ? SP = (0, aP.gb)(SP, RP, JP, AP) : HP.delete(JP)
+        if (0 === ee.size) break;
+        let Me = ce;
+        for (const [Qe, le] of ee) Me = (0, Fe.gb)(Me, je, Qe, le);
+        const ae = null === (ve = ie(Me)) || void 0 === ve ? void 0 : ve.boxes;
+        if (!ae) return Qe;
+        let Re = ce;
+        for (const [Qe, le] of ee) {
+          const ee = ae[Qe];
+          ee && bQ(fe[Qe], ee) < bQ(fe[Qe], Ne[Qe]) - HQ ? Re = (0, Fe.gb)(Re, je, Qe, le) : pe.delete(Qe)
         }
-        if (SP === ZP) break;
-        const GP = [...PP.keys()].every((PP => HP.has(PP)));
-        ZP = GP ? fP : SP;
-        const lP = GP ? sP : null === (DP = jP(ZP)) || void 0 === DP ? void 0 : DP.boxes;
-        if (!lP) return JP;
-        pP = lP
+        if (Re === ce) break;
+        const ne = [...ee.keys()].every((ee => pe.has(ee)));
+        ce = ne ? Me : Re;
+        const Ye = ne ? ae : null === (Se = ie(ce)) || void 0 === Se ? void 0 : Se.boxes;
+        if (!Ye) return Qe;
+        Ne = Ye
       }
-      return gP !== ZP && fP(ZP), ZP
+      return Ke !== ce && Me(ce), ce
     }
 
-    function QJ(PP, JP, RP, AP, fP) {
-      let [sP, SP, GP] = JP;
-      const lP = aP.v[PP],
-        wP = {};
-      lP.scale && dJ(AP) > 0 && Math.abs(dJ(RP) - dJ(AP)) > eJ && (wP.scale = Math.max(aP.m, Math.min(aP.k, GP * dJ(RP) / dJ(AP))));
-      const IP = (0, tP.e)(RP).x - (0, tP.e)(AP).x,
-        gP = (0, tP.e)(RP).y - (0, tP.e)(AP).y;
-      return lP.move && (Math.abs(IP) > eJ || Math.abs(gP) > eJ) && (wP.dx = sP + IP / fP.width, wP.dy = SP + gP / fP.height), void 0 === wP.scale && void 0 === wP.dx ? null : wP
+    function kQ(ee, Qe, je, le, Me) {
+      let [ae, Re, ne] = Qe;
+      const Ye = Fe.x[ee],
+        re = {};
+      Ye.scale && sQ(le) > 0 && Math.abs(sQ(je) - sQ(le)) > HQ && (re.scale = Math.max(Fe.k, Math.min(Fe.j, ne * sQ(je) / sQ(le))));
+      const oe = (0, Ee.c)(je).x - (0, Ee.c)(le).x,
+        Ke = (0, Ee.c)(je).y - (0, Ee.c)(le).y;
+      return Ye.move && (Math.abs(oe) > HQ || Math.abs(Ke) > HQ) && (re.dx = ae + oe / Me.width, re.dy = Re + Ke / Me.height), void 0 === re.scale && void 0 === re.dx ? null : re
     }
-    let CJ = 0;
+    let OQ = 0;
 
-    function MJ() {
-      return CJ > 0
+    function XQ() {
+      return OQ > 0
     }
-    const UJ = PP => 0 === PP.dx && 0 === PP.dy,
-      tJ = .001,
-      bJ = PP => Math.abs(PP.dx) >= 5e-4 || Math.abs(PP.dy) >= 5e-4 ? PP : {
-        dx: PP.dx,
-        dy: PP.dy < 0 ? -.001 : tJ
+    const xQ = ee => 0 === ee.dx && 0 === ee.dy,
+      EQ = .001,
+      VQ = ee => Math.abs(ee.dx) >= 5e-4 || Math.abs(ee.dy) >= 5e-4 ? ee : {
+        dx: ee.dx,
+        dy: ee.dy < 0 ? -.001 : EQ
       };
 
-    function VJ(PP) {
+    function uQ(ee) {
       let {
-        preview: JP,
-        stageRef: RP,
-        ringRef: AP,
-        centreLineRef: sP,
-        snapCentre: SP,
-        ready: GP,
-        measure: lP,
-        k: wP,
-        viewport: IP,
-        boxes: gP,
-        pieces: jP,
-        selected: vP,
-        insets: yP,
-        layout: zP,
-        canMove: pP,
-        onSelect: xP,
-        onMove: LP
-      } = PP;
-      const HP = (0, fP.useRef)(null),
-        ZP = (0, fP.useCallback)((() => null !== HP.current), []),
-        nP = (PP, JP) => {
-          if (!JP) return null;
-          const RP = (0, tP.e)(PP.origin),
-            AP = (0, tP.e)(JP),
-            fP = (PP.to.dx - PP.from.dx) * IP.width,
-            sP = (PP.to.dy - PP.from.dy) * IP.height,
-            SP = JP.right - JP.left,
-            GP = JP.bottom - JP.top;
+        preview: Qe,
+        stageRef: je,
+        ringRef: le,
+        centreLineRef: ae,
+        snapCentre: Re,
+        ready: ne,
+        measure: Ye,
+        k: re,
+        viewport: oe,
+        boxes: Ke,
+        pieces: ie,
+        selected: Ae,
+        insets: we,
+        layout: fe,
+        canMove: Ne,
+        onSelect: Pe,
+        onMove: me
+      } = ee;
+      const pe = (0, Me.useRef)(null),
+        ce = (0, Me.useCallback)((() => null !== pe.current), []),
+        ve = (ee, Qe) => {
+          if (!Qe) return null;
+          const je = (0, Ee.c)(ee.origin),
+            le = (0, Ee.c)(Qe),
+            Me = (ee.to.dx - ee.from.dx) * oe.width,
+            ae = (ee.to.dy - ee.from.dy) * oe.height,
+            Re = Qe.right - Qe.left,
+            ne = Qe.bottom - Qe.top;
           return {
             skew: {
-              x: AP.x - RP.x - fP,
-              y: AP.y - RP.y - sP
+              x: le.x - je.x - Me,
+              y: le.y - je.y - ae
             },
             box: {
-              left: RP.x - SP / 2,
-              top: RP.y - GP / 2,
-              right: RP.x + SP / 2,
-              bottom: RP.y + GP / 2
+              left: je.x - Re / 2,
+              top: je.y - ne / 2,
+              right: je.x + Re / 2,
+              bottom: je.y + ne / 2
             }
           }
         },
-        DP = (PP, RP) => {
-          var fP;
-          const SP = HP.current;
-          if (!SP || SP.pointerId !== PP.pointerId) return;
-          HP.current = null, null === (fP = sP.current) || void 0 === fP || fP.classList.remove("Shown", "Snapped");
-          const GP = AP.current;
-          if (GP && null !== SP.ringStyle && GP.setAttribute("style", SP.ringStyle), RP && SP.moved) {
-            const PP = UJ(SP.to) ? null : lP(SP.id),
-              JP = PP ? (0, tP.G)(PP, (0, tP.C)(IP.width, IP.height, yP)) : {
+        Se = (ee, je) => {
+          var Me;
+          const Re = pe.current;
+          if (!Re || Re.pointerId !== ee.pointerId) return;
+          pe.current = null, null === (Me = ae.current) || void 0 === Me || Me.classList.remove("Shown", "Snapped");
+          const ne = le.current;
+          if (ne && null !== Re.ringStyle && ne.setAttribute("style", Re.ringStyle), je && Re.moved) {
+            const ee = xQ(Re.to) ? null : Ye(Re.id),
+              Qe = ee ? (0, Ee.H)(ee, (0, Ee.F)(oe.width, oe.height, we)) : {
                 x: 0,
                 y: 0
               },
-              RP = {
-                dx: SP.to.dx + JP.x / IP.width,
-                dy: SP.to.dy + JP.y / IP.height
+              je = {
+                dx: Re.to.dx + Qe.x / oe.width,
+                dy: Re.to.dy + Qe.y / oe.height
               },
-              AP = UJ(SP.to) ? RP : bJ(RP);
-            LP(SP.id, AP.dx, AP.dy)
-          } else JP(SP.id, null), RP && SP.tapPick && xP(SP.tapPick)
+              le = xQ(Re.to) ? je : VQ(je);
+            me(Re.id, le.dx, le.dy)
+          } else Qe(Re.id, null), je && Re.tapPick && Pe(Re.tapPick)
         };
       return {
-        busy: ZP,
+        busy: ce,
         handlers: {
-          onPointerDown: PP => {
-            var JP;
-            if (!GP || HP.current || !PP.target.closest(".HudPreviewHandle")) return;
-            const AP = RP.current.getBoundingClientRect(),
-              fP = {
-                x: (PP.clientX - AP.left) / wP,
-                y: (PP.clientY - AP.top) / wP
+          onPointerDown: ee => {
+            var Qe;
+            if (!ne || pe.current || !ee.target.closest(".HudPreviewHandle")) return;
+            const le = je.current.getBoundingClientRect(),
+              Me = {
+                x: (ee.clientX - le.left) / re,
+                y: (ee.clientY - le.top) / re
               },
-              sP = (0, tP.z)(fP, jP, 40 / wP),
-              SP = null !== vP ? XP.k.get(vP) : void 0,
-              lP = void 0 !== SP && null !== (0, tP.z)(fP, jP.filter((PP => {
+              ae = (0, Ee.A)(Me, ie, 40 / re),
+              Re = null !== Ae ? Ue.r.get(Ae) : void 0,
+              Ye = void 0 !== Re && null !== (0, Ee.A)(Me, ie.filter((ee => {
                 let {
-                  id: JP
-                } = PP;
-                return SP.has(JP)
-              })), 40 / wP),
-              IP = "menu" === vP && void 0 !== gP.menu && (0, tP.g)(gP.menu, fP) && ("menu" === sP || null !== sP && (0, VP.w)(sP, zP.hudElements[sP])),
-              yP = lP ? vP : IP ? "menu" : null,
-              LP = null !== yP,
-              ZP = null !== yP && void 0 !== yP ? yP : sP;
-            if (!ZP) return;
-            if (function(PP) {
-                CJ++;
-                const JP = RP => {
-                  RP.pointerId === PP && (CJ = Math.max(0, CJ - 1), window.removeEventListener("pointerup", JP, !0), window.removeEventListener("pointercancel", JP, !0))
+                  id: Qe
+                } = ee;
+                return Re.has(Qe)
+              })), 40 / re),
+              oe = "menu" === Ae && void 0 !== Ke.menu && (0, Ee.g)(Ke.menu, Me) && ("menu" === ae || null !== ae && (0, ue.y)(ae, fe.hudElements[ae])),
+              we = Ye ? Ae : oe ? "menu" : null,
+              me = null !== we,
+              ce = null !== we && void 0 !== we ? we : ae;
+            if (!ce) return;
+            if (function(ee) {
+                OQ++;
+                const Qe = je => {
+                  je.pointerId === ee && (OQ = Math.max(0, OQ - 1), window.removeEventListener("pointerup", Qe, !0), window.removeEventListener("pointercancel", Qe, !0))
                 };
-                window.addEventListener("pointerup", JP, !0), window.addEventListener("pointercancel", JP, !0)
-              }(PP.pointerId), !pP(ZP)) return void xP(LP && sP ? sP : ZP);
-            xP(ZP);
-            const [nP, DP] = null !== (JP = zP.hudElements[ZP]) && void 0 !== JP ? JP : [0, 0], TP = {
-              dx: nP,
-              dy: DP
-            }, hP = {
+                window.addEventListener("pointerup", Qe, !0), window.addEventListener("pointercancel", Qe, !0)
+              }(ee.pointerId), !Ne(ce)) return void Pe(me && ae ? ae : ce);
+            Pe(ce);
+            const [ve, Se] = null !== (Qe = fe.hudElements[ce]) && void 0 !== Qe ? Qe : [0, 0], he = {
+              dx: ve,
+              dy: Se
+            }, Ge = {
               skew: {
                 x: 0,
                 y: 0
               },
-              box: gP[ZP]
+              box: Ke[ce]
             };
-            HP.current = {
-              id: ZP,
-              pointerId: PP.pointerId,
-              startX: PP.clientX,
-              startY: PP.clientY,
-              origin: gP[ZP],
-              from: TP,
-              to: TP,
+            pe.current = {
+              id: ce,
+              pointerId: ee.pointerId,
+              startX: ee.clientX,
+              startY: ee.clientY,
+              origin: Ke[ce],
+              from: he,
+              to: he,
               moved: !1,
-              home: UJ(TP) ? {
-                centre: (0, tP.e)(gP[ZP]),
-                anchor: hP
+              home: xQ(he) ? {
+                centre: (0, Ee.c)(Ke[ce]),
+                anchor: Ge
               } : null,
-              away: UJ(TP) ? null : hP,
-              anchor: hP,
+              away: xQ(he) ? null : Ge,
+              anchor: Ge,
               ringStyle: null,
-              tapPick: LP ? sP : null
-            }, PP.currentTarget.setPointerCapture(PP.pointerId)
+              tapPick: me ? ae : null
+            }, ee.currentTarget.setPointerCapture(ee.pointerId)
           },
-          onPointerMove: PP => {
-            const RP = HP.current;
-            if (!RP || RP.pointerId !== PP.pointerId) return;
-            const fP = PP.clientX - RP.startX,
-              GP = PP.clientY - RP.startY;
-            if (!RP.moved && Math.hypot(fP, GP) < 5) return;
-            const gP = !RP.moved;
-            var jP, vP;
-            (RP.moved = !0, gP) && (RP.ringStyle = null !== (jP = null === (vP = AP.current) || void 0 === vP ? void 0 : vP.getAttribute("style")) && void 0 !== jP ? jP : null);
-            const zP = (0, tP.C)(IP.width, IP.height, yP);
-            if (!RP.home) {
-              var pP;
-              RP.to = {
+          onPointerMove: ee => {
+            const je = pe.current;
+            if (!je || je.pointerId !== ee.pointerId) return;
+            const Me = ee.clientX - je.startX,
+              ne = ee.clientY - je.startY;
+            if (!je.moved && Math.hypot(Me, ne) < 5) return;
+            const Ke = !je.moved;
+            var ie, Ae;
+            (je.moved = !0, Ke) && (je.ringStyle = null !== (ie = null === (Ae = le.current) || void 0 === Ae ? void 0 : Ae.getAttribute("style")) && void 0 !== ie ? ie : null);
+            const fe = (0, Ee.F)(oe.width, oe.height, we);
+            if (!je.home) {
+              var Ne;
+              je.to = {
                 dx: 0,
                 dy: 0
-              }, JP(RP.id, RP.to);
-              const PP = lP(RP.id),
-                AP = null !== (pP = nP(RP, PP)) && void 0 !== pP ? pP : {
+              }, Qe(je.id, je.to);
+              const ee = Ye(je.id),
+                le = null !== (Ne = ve(je, ee)) && void 0 !== Ne ? Ne : {
                   skew: {
                     x: 0,
                     y: 0
                   },
-                  box: RP.origin
+                  box: je.origin
                 },
-                fP = (0, tP.e)(RP.origin);
-              RP.home = {
-                centre: PP ? (0, tP.e)(PP) : {
-                  x: fP.x - RP.from.dx * IP.width,
-                  y: fP.y - RP.from.dy * IP.height
+                Me = (0, Ee.c)(je.origin);
+              je.home = {
+                centre: ee ? (0, Ee.c)(ee) : {
+                  x: Me.x - je.from.dx * oe.width,
+                  y: Me.y - je.from.dy * oe.height
                 },
-                anchor: AP
+                anchor: le
               }
             }
-            const xP = RP.home;
-            let LP = !1;
-            const ZP = PP => {
-                LP = !1;
-                let AP = (0, tP.p)(PP.box, fP / wP, GP / wP, zP);
-                const sP = IP.width / 2;
-                if (SP && Math.abs((0, tP.e)(RP.origin).x + AP.x - sP) <= 8 / wP) {
-                  const JP = sP - (0, tP.e)(RP.origin).x,
-                    fP = (0, tP.p)(PP.box, JP, AP.y, zP);
-                  LP = Math.abs(fP.x - JP) < .01, LP && (AP = fP)
+            const Pe = je.home;
+            let me = !1;
+            const ce = ee => {
+                me = !1;
+                let le = (0, Ee.p)(ee.box, Me / re, ne / re, fe);
+                const ae = oe.width / 2;
+                if (Re && Math.abs((0, Ee.c)(je.origin).x + le.x - ae) <= 8 / re) {
+                  const Qe = ae - (0, Ee.c)(je.origin).x,
+                    Me = (0, Ee.p)(ee.box, Qe, le.y, fe);
+                  me = Math.abs(Me.x - Qe) < .01, me && (le = Me)
                 }
-                const lP = (0, tP.x)(RP.from, AP.x - PP.skew.x, AP.y - PP.skew.y, IP.width, IP.height);
-                RP.to = bJ(lP), RP.anchor = PP, JP(RP.id, RP.to)
+                const Ye = (0, Ee.y)(je.from, le.x - ee.skew.x, le.y - ee.skew.y, oe.width, oe.height);
+                je.to = VQ(Ye), je.anchor = ee, Qe(je.id, je.to)
               },
-              DP = (0, tP.p)(xP.anchor.box, fP / wP, GP / wP, zP),
-              TP = sP.current,
-              hP = (0, tP.e)(RP.origin),
-              YP = ((0, aP.R)(RP.id) ? 20 : 6) / wP;
-            if (Math.abs(hP.x + DP.x - xP.centre.x) <= YP && Math.abs(hP.y + DP.y - xP.centre.y) <= YP) RP.to = {
+              Se = (0, Ee.p)(Pe.anchor.box, Me / re, ne / re, fe),
+              he = ae.current,
+              Ge = (0, Ee.c)(je.origin),
+              ge = ((0, Fe.O)(je.id) ? 20 : 6) / re;
+            if (Math.abs(Ge.x + Se.x - Pe.centre.x) <= ge && Math.abs(Ge.y + Se.y - Pe.centre.y) <= ge) je.to = {
               dx: 0,
               dy: 0
-            }, RP.anchor = xP.anchor, LP = SP && Math.abs(xP.centre.x - IP.width / 2) < 1, JP(RP.id, RP.to);
-            else if (RP.away) ZP(RP.away);
+            }, je.anchor = Pe.anchor, me = Re && Math.abs(Pe.centre.x - oe.width / 2) < 1, Qe(je.id, je.to);
+            else if (je.away) ce(je.away);
             else {
-              var iP;
-              ZP(xP.anchor), RP.away = null !== (iP = nP(RP, lP(RP.id))) && void 0 !== iP ? iP : xP.anchor, ZP(RP.away)
+              var te;
+              ce(Pe.anchor), je.away = null !== (te = ve(je, Ye(je.id))) && void 0 !== te ? te : Pe.anchor, ce(je.away)
             }
-            null === TP || void 0 === TP || TP.classList.add("Shown"), null === TP || void 0 === TP || TP.classList.toggle("Snapped", LP), (PP => {
-              const JP = AP.current;
-              if (JP) {
+            null === he || void 0 === he || he.classList.add("Shown"), null === he || void 0 === he || he.classList.toggle("Snapped", me), (ee => {
+              const Qe = le.current;
+              if (Qe) {
                 const {
-                  skew: RP,
-                  box: AP
-                } = PP.anchor;
-                JP.style.left = AP.left * wP + "px", JP.style.top = AP.top * wP + "px", JP.style.width = (AP.right - AP.left) * wP + "px", JP.style.height = (AP.bottom - AP.top) * wP + "px", JP.style.translate = `${((PP.to.dx-PP.from.dx)*IP.width+RP.x)*wP}px ${((PP.to.dy-PP.from.dy)*IP.height+RP.y)*wP}px`
+                  skew: je,
+                  box: le
+                } = ee.anchor;
+                Qe.style.left = le.left * re + "px", Qe.style.top = le.top * re + "px", Qe.style.width = (le.right - le.left) * re + "px", Qe.style.height = (le.bottom - le.top) * re + "px", Qe.style.translate = `${((ee.to.dx-ee.from.dx)*oe.width+je.x)*re}px ${((ee.to.dy-ee.from.dy)*oe.height+je.y)*re}px`
               }
-            })(RP)
+            })(je)
           },
-          onPointerUp: PP => {
-            DP(PP, !0)
+          onPointerUp: ee => {
+            Se(ee, !0)
           },
-          onPointerCancel: PP => {
-            DP(PP, !1)
+          onPointerCancel: ee => {
+            Se(ee, !1)
           }
         }
       }
     }
-    var EJ = RP(11269),
-      uJ = RP(11284);
+    var ZQ = je(11253),
+      DQ = je(11278);
 
-    function PR(PP, JP) {
-      return Object.keys(PP).filter((PP => PP !== JP)).map((JP => PP[JP]))
+    function ej(ee, Qe) {
+      return Object.keys(ee).filter((ee => ee !== Qe)).map((Qe => ee[Qe]))
     }
 
-    function JR(PP) {
-      return PP.map((PP => {
+    function Qj(ee) {
+      return ee.map((ee => {
         let {
-          id: JP,
-          box: RP
-        } = PP;
-        return `${JP}:${RP.left},${RP.top},${RP.right},${RP.bottom}`
+          id: Qe,
+          box: je
+        } = ee;
+        return `${Qe}:${je.left},${je.top},${je.right},${je.bottom}`
       })).join(";")
     }
 
-    function RR(PP) {
-      const JP = [],
-        RP = JP => (0, aP.R)(JP) && !PP.documentElement.classList.contains((0, EP.K)(JP));
-      for (const GP of PP.querySelectorAll(`[${XP.d}]`)) {
-        if (GP.matches(".TouchInventoryKey.Hidden")) continue;
-        const PP = RP(GP.getAttribute(XP.d)) ? GP.querySelector(".ScaleOnHover") : null,
-          AP = (null !== PP && void 0 !== PP ? PP : GP).getBoundingClientRect();
-        (AP.width > 0 || AP.height > 0) && JP.push({
-          id: GP.getAttribute(XP.d),
-          box: (0, tP.j)(AP)
+    function jj(ee) {
+      const Qe = [],
+        je = Qe => (0, Fe.O)(Qe) && !ee.documentElement.classList.contains((0, Ze.z)(Qe));
+      for (const ne of ee.querySelectorAll(`[${Ue.f}]`)) {
+        if (ne.matches(".TouchInventoryKey.Hidden")) continue;
+        const ee = je(ne.getAttribute(Ue.f)) ? ne.querySelector(".ScaleOnHover") : null,
+          le = (null !== ee && void 0 !== ee ? ee : ne).getBoundingClientRect();
+        (le.width > 0 || le.height > 0) && Qe.push({
+          id: ne.getAttribute(Ue.f),
+          box: (0, Ee.h)(le)
         })
       }
-      const AP = PP => (0, tP.K)(JP.filter((JP => {
+      const le = ee => (0, Ee.L)(Qe.filter((Qe => {
           let {
-            id: RP
-          } = JP;
-          return PP(RP)
-        })).map((PP => {
+            id: je
+          } = Qe;
+          return ee(je)
+        })).map((ee => {
           let {
-            box: JP
-          } = PP;
-          return JP
+            box: Qe
+          } = ee;
+          return Qe
         }))),
-        fP = {};
-      for (const GP of new Set(JP.map((PP => PP.id)))) fP[GP] = AP((PP => PP === GP));
-      for (const [GP, lP] of XP.k) {
-        const PP = AP((PP => lP.has(PP)));
-        PP && (fP[GP] = PP)
+        Me = {};
+      for (const ne of new Set(Qe.map((ee => ee.id)))) Me[ne] = le((ee => ee === ne));
+      for (const [ne, Ye] of Ue.r) {
+        const ee = le((ee => Ye.has(ee)));
+        ee && (Me[ne] = ee)
       }
-      const sP = PP.querySelector(".TouchInventoryKeys"),
-        SP = sP ? (0, tP.j)(sP.getBoundingClientRect()) : null;
+      const ae = ee.querySelector(".TouchInventoryKeys"),
+        Re = ae ? (0, Ee.h)(ae.getBoundingClientRect()) : null;
       return {
-        boxes: fP,
-        pieces: JP,
-        pairHome: SP
+        boxes: Me,
+        pieces: Qe,
+        pairHome: Re
       }
     }
 
-    function AR(PP, JP, RP) {
-      const AP = JP.right - JP.left,
-        fP = JP.bottom - JP.top;
-      return FJ(PP, "cluster", (JP => {
-        const sP = RP => {
-            JP(RP);
-            const AP = [...PP.querySelectorAll(`[${XP.d}]:not(.HudPreviewGhost)`)].filter((PP => XP.c.has(PP.getAttribute(XP.d)))).map((PP => (0, tP.j)(PP.getBoundingClientRect()))),
-              fP = (0, tP.K)(AP);
-            return fP ? {
-              w: fP.right - fP.left,
-              h: fP.bottom - fP.top
+    function lj(ee, Qe, je) {
+      const le = Qe.right - Qe.left,
+        Me = Qe.bottom - Qe.top;
+      return CQ(ee, "cluster", (Qe => {
+        const ae = je => {
+            Qe(je);
+            const le = [...ee.querySelectorAll(`[${Ue.f}]:not(.HudPreviewGhost)`)].filter((ee => Ue.e.has(ee.getAttribute(Ue.f)))).map((ee => (0, Ee.h)(ee.getBoundingClientRect()))),
+              Me = (0, Ee.L)(le);
+            return Me ? {
+              w: Me.right - Me.left,
+              h: Me.bottom - Me.top
             } : null
           },
-          SP = PP => !PP || PP.w <= AP && PP.h <= fP,
-          GP = sP(1),
-          lP = sP(aP.k);
-        if (!GP || SP(lP)) return aP.k;
-        const wP = (PP, JP, RP) => JP > PP ? 1 + (RP - PP) * (aP.k - 1) / (JP - PP) : aP.k;
-        let IP = Math.floor(Math.min(aP.k, wP(GP.w, lP.w, AP), wP(GP.h, lP.h, fP)) / RP + 1e-6) * RP;
-        for (; IP > 1 && !SP(sP(IP));) IP = Math.round(100 * (IP - RP)) / 100;
-        return Math.max(1, IP)
+          Re = ee => !ee || ee.w <= le && ee.h <= Me,
+          ne = ae(1),
+          Ye = ae(Fe.j);
+        if (!ne || Re(Ye)) return Fe.j;
+        const re = (ee, Qe, je) => Qe > ee ? 1 + (je - ee) * (Fe.j - 1) / (Qe - ee) : Fe.j;
+        let oe = Math.floor(Math.min(Fe.j, re(ne.w, Ye.w, le), re(ne.h, Ye.h, Me)) / je + 1e-6) * je;
+        for (; oe > 1 && !Re(ae(oe));) oe = Math.round(100 * (oe - je)) / 100;
+        return Math.max(1, oe)
       }))
     }
 
-    function fR(PP) {
-      rJ(document, PP, {
+    function Mj(ee) {
+      TQ(document, ee, {
         keysAbove: !1
       });
-      const JP = parseFloat(getComputedStyle(PP.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
-        RP = Number.isFinite(JP) && JP < 0;
-      return rJ(document, PP, {
-        keysAbove: RP
-      }), (0, EJ.e)(PP), RP
+      const Qe = parseFloat(getComputedStyle(ee.documentElement).getPropertyValue("--touch-hotbar-ends-spare")),
+        je = Number.isFinite(Qe) && Qe < 0;
+      return TQ(document, ee, {
+        keysAbove: je
+      }), (0, ZQ.d)(ee), je
     }
 
-    function sR(PP) {
-      const JP = PP.querySelector(".TouchInventoryKey.ShopKey");
-      return null !== JP && "1" === getComputedStyle(JP).getPropertyValue("--touch-shop-above").trim()
+    function aj(ee) {
+      const Qe = ee.querySelector(".TouchInventoryKey.ShopKey");
+      return null !== Qe && "1" === getComputedStyle(Qe).getPropertyValue("--touch-shop-above").trim()
     }
 
-    function SR(PP, JP) {
+    function Rj(ee, Qe) {
       let {
-        layout: RP,
-        orientation: AP,
-        viewport: sP,
-        replicaKey: SP,
-        joystickFixed: GP,
-        busy: lP
-      } = JP;
-      const [wP, IP] = (0, fP.useState)(null), [gP, jP] = (0, fP.useState)({
+        layout: je,
+        orientation: le,
+        viewport: ae,
+        replicaKey: Re,
+        joystickFixed: ne,
+        busy: Ye
+      } = Qe;
+      const [re, oe] = (0, Me.useState)(null), [Ke, ie] = (0, Me.useState)({
         boxes: {},
         pieces: []
-      }), [vP, yP] = (0, fP.useState)({
+      }), [Ae, we] = (0, Me.useState)({
         top: 0,
         right: 0,
         bottom: 0,
         left: 0
-      }), [zP, pP] = (0, fP.useState)(!1), [xP, LP] = (0, fP.useState)(!1), [HP, ZP] = (0, fP.useState)(!1), nP = (0, fP.useCallback)((PP => {
-        LP(PP), PP && ZP(!0)
-      }), []), DP = RP.hudLayouts[AP].hudSafe;
-      (0, fP.useLayoutEffect)((() => {
-        const JP = PP.current.contentDocument;
-        JP.open(), JP.write("<!DOCTYPE html><html><head></head><body></body></html>"), JP.close(), IP(JP)
-      }), [PP]);
-      const TP = (0, fP.useCallback)((() => {
-          wP && ((0, VP.z)(wP), jP(RR(wP)), yP(function(PP, JP) {
-            const RP = cJ(PP),
-              [AP, fP, sP, SP] = JP ? (0, EP.B)(JP, window.innerWidth, window.innerHeight, RP) : RP;
+      }), [fe, Ne] = (0, Me.useState)(!1), [Pe, me] = (0, Me.useState)(!1), [pe, ce] = (0, Me.useState)(!1), ve = (0, Me.useCallback)((ee => {
+        me(ee), ee && ce(!0)
+      }), []), Se = je.hudLayouts[le].hudSafe;
+      (0, Me.useLayoutEffect)((() => {
+        const Qe = ee.current.contentDocument;
+        Qe.open(), Qe.write("<!DOCTYPE html><html><head></head><body></body></html>"), Qe.close(), oe(Qe)
+      }), [ee]);
+      const he = (0, Me.useCallback)((() => {
+          re && ((0, ue.A)(re), ie(jj(re)), we(function(ee, Qe) {
+            const je = WQ(ee),
+              [le, Me, ae, Re] = Qe ? (0, Ze.v)(Qe, window.innerWidth, window.innerHeight, je) : je;
             return {
-              top: AP,
-              right: fP,
-              bottom: sP,
-              left: SP
+              top: le,
+              right: Me,
+              bottom: ae,
+              left: Re
             }
-          }(wP, DP)))
-        }), [wP, DP]),
-        hP = (0, fP.useCallback)((() => {
-          wP && pP(fR(wP))
-        }), [wP]),
-        aP = (0, fP.useRef)((() => {}));
-      return aP.current = () => {
-        hP(), lP() || TP()
-      }, (0, fP.useLayoutEffect)((() => {
-        if (wP) return OJ(document, wP, (() => {
-          aP.current()
-        }), nP)
-      }), [wP, nP]), (0, fP.useLayoutEffect)(hP, [hP, sP]), (0, fP.useLayoutEffect)((() => {
-        wP && (rJ(document, wP, {
-          keysAbove: zP
-        }), oJ(document, wP, RP, AP, GP), hP(), TP())
-      }), [wP, RP, AP, zP, SP, GP, sP, TP, hP]), (0, fP.useEffect)((() => {
-        var PP;
-        if (!wP) return;
-        const JP = new ResizeObserver((() => {
-          lP() || TP()
+          }(re, Se)))
+        }), [re, Se]),
+        Ge = (0, Me.useCallback)((() => {
+          re && Ne(Mj(re))
+        }), [re]),
+        Fe = (0, Me.useRef)((() => {}));
+      return Fe.current = () => {
+        Ge(), Ye() || he()
+      }, (0, Me.useLayoutEffect)((() => {
+        if (re) return LQ(document, re, (() => {
+          Fe.current()
+        }), ve)
+      }), [re, ve]), (0, Me.useLayoutEffect)(Ge, [Ge, ae]), (0, Me.useLayoutEffect)((() => {
+        re && (TQ(document, re, {
+          keysAbove: fe
+        }), qQ(document, re, je, le, ne), Ge(), he())
+      }), [re, je, le, fe, Re, ne, ae, he, Ge]), (0, Me.useEffect)((() => {
+        var ee;
+        if (!re) return;
+        const Qe = new ResizeObserver((() => {
+          Ye() || he()
         }));
-        for (const RP of wP.querySelectorAll(`[${XP.d}]`)) JP.observe(RP);
-        return null === (PP = wP.fonts) || void 0 === PP || PP.ready.then(TP), () => {
-          JP.disconnect()
+        for (const je of re.querySelectorAll(`[${Ue.f}]`)) Qe.observe(je);
+        return null === (ee = re.fonts) || void 0 === ee || ee.ready.then(he), () => {
+          Qe.disconnect()
         }
-      }), [wP, TP, lP, SP]), {
-        doc: wP,
-        boxes: gP.boxes,
-        pieces: gP.pieces,
-        insets: vP,
-        keysAbove: zP,
-        ready: xP,
-        settled: HP
+      }), [re, he, Ye, Re]), {
+        doc: re,
+        boxes: Ke.boxes,
+        pieces: Ke.pieces,
+        insets: Ae,
+        keysAbove: fe,
+        ready: Pe,
+        settled: pe
       }
     }
-    const GR = ["Above", "Below", "Left", "Right"];
+    const nj = ["Above", "Below", "Left", "Right"];
 
-    function lR(PP, JP, RP, AP, fP) {
-      const sP = RP[PP],
-        SP = (sP.left + sP.right) / 2,
-        GP = (sP.top + sP.bottom) / 2,
-        lP = (7.5 * JP.length + 14) / AP,
-        wP = 18 / AP,
-        IP = {
+    function Yj(ee, Qe, je, le, Me) {
+      const ae = je[ee],
+        Re = (ae.left + ae.right) / 2,
+        ne = (ae.top + ae.bottom) / 2,
+        Ye = (7.5 * Qe.length + 14) / le,
+        re = 18 / le,
+        oe = {
           Above: {
-            left: SP - lP / 2,
-            top: sP.top - wP,
-            right: SP + lP / 2,
-            bottom: sP.top
+            left: Re - Ye / 2,
+            top: ae.top - re,
+            right: Re + Ye / 2,
+            bottom: ae.top
           },
           Below: {
-            left: SP - lP / 2,
-            top: sP.bottom,
-            right: SP + lP / 2,
-            bottom: sP.bottom + wP
+            left: Re - Ye / 2,
+            top: ae.bottom,
+            right: Re + Ye / 2,
+            bottom: ae.bottom + re
           },
           Left: {
-            left: sP.left - lP,
-            top: GP - wP / 2,
-            right: sP.left,
-            bottom: GP + wP / 2
+            left: ae.left - Ye,
+            top: ne - re / 2,
+            right: ae.left,
+            bottom: ne + re / 2
           },
           Right: {
-            left: sP.right,
-            top: GP - wP / 2,
-            right: sP.right + lP,
-            bottom: GP + wP / 2
+            left: ae.right,
+            top: ne - re / 2,
+            right: ae.right + Ye,
+            bottom: ne + re / 2
           }
         },
-        gP = PR(RP, PP),
-        jP = {
+        Ke = ej(je, ee),
+        ie = {
           left: 0,
           top: 0,
-          right: fP.width,
-          bottom: fP.height
+          right: Me.width,
+          bottom: Me.height
         };
-      return GR[(0, tP.w)(GR.map((PP => IP[PP])), gP, {
-        bounds: jP
+      return nj[(0, Ee.v)(nj.map((ee => oe[ee])), Ke, {
+        bounds: ie
       })]
     }
 
-    function wR() {
-      const [PP, JP] = (0, MP.d)();
-      return (0, fP.useMemo)((() => ({
-        width: PP,
-        height: JP
-      })), [PP, JP])
+    function rj() {
+      const [ee, Qe] = (0, Xe.e)();
+      return (0, Me.useMemo)((() => ({
+        width: ee,
+        height: Qe
+      })), [ee, Qe])
     }
 
-    function IR(PP) {
-      var JP;
+    function oj(ee) {
+      var Qe;
       const {
-        layout: RP,
-        orientation: sP,
-        selected: SP,
-        onSelect: GP,
-        onMove: wP,
-        canMove: IP,
-        actionButtons: gP,
-        joystickFixed: jP,
-        presence: vP,
-        keyNames: zP,
-        maxHeight: pP,
-        fill: xP = !1,
-        apiRef: LP
-      } = PP, {
-        t: HP
-      } = (0, AP.A)(), ZP = wR(), DP = (null !== (JP = (0, yP.f)("maxAuraLevel")) && void 0 !== JP ? JP : 0) > 0, TP = RP.hudLayouts[sP], hP = (0, fP.useRef)(null), YP = (0, fP.useRef)(null), iP = (0, fP.useRef)(null), WP = (0, fP.useRef)(null), mP = (0, fP.useRef)(null), OP = (0, fP.useRef)(null), oP = (0, UP.b)(hP).width, NP = xP ? 1 : oP > 0 ? (0, tP.A)(oP, ZP.width, ZP.height, pP) : 0, cP = (0, fP.useRef)((() => !1)), FP = (0, fP.useCallback)((() => cP.current()), []), kP = `${gP}:${jP}:${DP}`, {
-        doc: qP,
-        boxes: eP,
-        pieces: dP,
-        insets: KP,
-        keysAbove: BP,
-        ready: CP,
-        settled: MP
-      } = SR(iP, {
-        layout: RP,
-        orientation: sP,
-        viewport: ZP,
-        replicaKey: kP,
-        joystickFixed: jP,
-        busy: FP
-      }), uP = (0, fP.useCallback)((function(PP) {
-        qP && function(PP, JP, RP, AP, fP) {
-          oJ(document, PP, JP, RP, AP), "shop" === fP ? fR(PP) : (0, uJ.e)(PP)
-        }(qP, PP, sP, jP, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
-      }), [qP, sP, jP]), PJ = (0, fP.useCallback)((PP => {
-        if (!qP || !MP) return null;
-        uP(PP);
-        const JP = fR(qP),
-          RP = function(PP, JP) {
+        layout: je,
+        orientation: ae,
+        selected: Re,
+        onSelect: ne,
+        onMove: re,
+        canMove: oe,
+        actionButtons: Ke,
+        joystickFixed: ie,
+        presence: Ae,
+        keyNames: fe,
+        maxHeight: Ne,
+        fill: Pe = !1,
+        apiRef: me
+      } = ee, {
+        t: pe
+      } = (0, le.F)(), ce = rj(), Se = (null !== (Qe = (0, we.e)("maxAuraLevel")) && void 0 !== Qe ? Qe : 0) > 0, he = je.hudLayouts[ae], Ge = (0, Me.useRef)(null), ge = (0, Me.useRef)(null), te = (0, Me.useRef)(null), Be = (0, Me.useRef)(null), ze = (0, Me.useRef)(null), Le = (0, Me.useRef)(null), qe = (0, xe.e)(Ge).width, Je = Pe ? 1 : qe > 0 ? (0, Ee.D)(qe, ce.width, ce.height, Ne) : 0, We = (0, Me.useRef)((() => !1)), Ce = (0, Me.useCallback)((() => We.current()), []), ye = `${Ke}:${ie}:${Se}`, {
+        doc: Ie,
+        boxes: He,
+        pieces: se,
+        insets: be,
+        keysAbove: de,
+        ready: Oe,
+        settled: Xe
+      } = Rj(te, {
+        layout: je,
+        orientation: ae,
+        viewport: ce,
+        replicaKey: ye,
+        joystickFixed: ie,
+        busy: Ce
+      }), De = (0, Me.useCallback)((function(ee) {
+        Ie && function(ee, Qe, je, le, Me) {
+          qQ(document, ee, Qe, je, le), "shop" === Me ? Mj(ee) : (0, DQ.c)(ee)
+        }(Ie, ee, ae, ie, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+      }), [Ie, ae, ie]), eQ = (0, Me.useCallback)((ee => {
+        if (!Ie || !Xe) return null;
+        De(ee);
+        const Qe = Mj(Ie),
+          je = function(ee, Qe) {
             let {
-              boxes: RP,
-              pieces: AP,
-              pairHome: fP
-            } = PP;
-            const sP = AP.find((PP => XP.j.has(PP.id)));
-            if (!sP || !fP) return RP;
-            const SP = (0, tP.e)(fP),
-              GP = JP(sP.id),
-              lP = dJ(sP.box) / GP / 2,
-              wP = (sP.box.bottom - sP.box.top) / GP / 2;
+              boxes: je,
+              pieces: le,
+              pairHome: Me
+            } = ee;
+            const ae = le.find((ee => Ue.p.has(ee.id)));
+            if (!ae || !Me) return je;
+            const Re = (0, Ee.c)(Me),
+              ne = Qe(ae.id),
+              Ye = sQ(ae.box) / ne / 2,
+              re = (ae.box.bottom - ae.box.top) / ne / 2;
             return {
-              ...RP,
+              ...je,
               inventory: {
-                left: SP.x - lP,
-                top: SP.y - wP,
-                right: SP.x + lP,
-                bottom: SP.y + wP
+                left: Re.x - Ye,
+                top: Re.y - re,
+                right: Re.x + Ye,
+                bottom: Re.y + re
               }
             }
-          }(RR(qP), (JP => (0, aP.C)(PP, sP, JP)[2]));
+          }(jj(Ie), (Qe => (0, Fe.C)(ee, ae, Qe)[2]));
         return {
-          boxes: RP,
-          keysAbove: JP,
-          shopAlone: sR(qP)
+          boxes: je,
+          keysAbove: Qe,
+          shopAlone: aj(Ie)
         }
-      }), [qP, MP, uP, sP]), JJ = (0, fP.useRef)(null), RJ = (0, fP.useRef)(null), AJ = (0, fP.useRef)(RP);
-      AJ.current = RP;
-      const fJ = (0, fP.useCallback)((() => {
-        null !== JJ.current && (cancelAnimationFrame(JJ.current), JJ.current = null)
+      }), [Ie, Xe, De, ae]), QQ = (0, Me.useRef)(null), jQ = (0, Me.useRef)(null), lQ = (0, Me.useRef)(je);
+      lQ.current = je;
+      const MQ = (0, Me.useCallback)((() => {
+        null !== QQ.current && (cancelAnimationFrame(QQ.current), QQ.current = null)
       }), []);
-      (0, fP.useEffect)((() => fJ), [RP, fJ]);
-      const sJ = (0, fP.useRef)(-1 / 0),
+      (0, Me.useEffect)((() => MQ), [je, MQ]);
+      const aQ = (0, Me.useRef)(-1 / 0),
         {
-          lockable: SJ
-        } = PP,
-        GJ = (0, fP.useCallback)((function(PP) {
-          let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          if (uP(PP, JP), sJ.current = performance.now(), !MP || 0 === RP.hudLayouts[sP].hudLocked.length) return;
-          const AP = RP;
-          fJ(), JJ.current = requestAnimationFrame((() => {
-            var RP;
-            if (JJ.current = null, AJ.current !== AP) return;
-            const fP = (null === (RP = RJ.current) || void 0 === RP ? void 0 : RP.from) === AP ? RJ.current.measured : PJ(AP);
-            fP && (RJ.current = {
-              from: AP,
-              measured: fP
-            }), uP(fP ? BJ(AP, PP, sP, ZP, PJ, {
-              canKeep: SJ,
+          lockable: RQ
+        } = ee,
+        nQ = (0, Me.useCallback)((function(ee) {
+          let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          if (De(ee, Qe), aQ.current = performance.now(), !Xe || 0 === je.hudLayouts[ae].hudLocked.length) return;
+          const le = je;
+          MQ(), QQ.current = requestAnimationFrame((() => {
+            var je;
+            if (QQ.current = null, lQ.current !== le) return;
+            const Me = (null === (je = jQ.current) || void 0 === je ? void 0 : je.from) === le ? jQ.current.measured : eQ(le);
+            Me && (jQ.current = {
+              from: le,
+              measured: Me
+            }), De(Me ? dQ(le, ee, ae, ce, eQ, {
+              canKeep: RQ,
               passes: 1,
-              before: fP
-            }) : PP, JP)
+              before: Me
+            }) : ee, Qe)
           }))
-        }), [uP, MP, RP, sP, ZP, PJ, SJ, fJ]),
-        lJ = VJ({
-          preview: (PP, JP) => {
-            JP ? GJ((0, aP.gb)(RP, sP, PP, JP), PP) : (fJ(), uP(RP, PP))
+        }), [De, Xe, je, ae, ce, eQ, RQ, MQ]),
+        YQ = uQ({
+          preview: (ee, Qe) => {
+            Qe ? nQ((0, Fe.gb)(je, ae, ee, Qe), ee) : (MQ(), De(je, ee))
           },
-          stageRef: YP,
-          ringRef: WP,
-          centreLineRef: mP,
-          snapCentre: RP.hudSnapCentre,
-          ready: MP,
-          measure: PP => {
-            const JP = qP && CP ? RR(qP).boxes[PP] : void 0;
-            return JP && (0, tP.l)(JP, ZP.width, ZP.height) ? JP : null
+          stageRef: ge,
+          ringRef: Be,
+          centreLineRef: ze,
+          snapCentre: je.hudSnapCentre,
+          ready: Xe,
+          measure: ee => {
+            const Qe = Ie && Oe ? jj(Ie).boxes[ee] : void 0;
+            return Qe && (0, Ee.k)(Qe, ce.width, ce.height) ? Qe : null
           },
-          k: NP,
-          viewport: ZP,
-          boxes: eP,
-          pieces: dP,
-          selected: SP,
-          insets: KP,
-          layout: TP,
-          canMove: IP,
-          onSelect: GP,
-          onMove: (PP, JP, RP) => {
-            fJ(), wP(PP, JP, RP)
+          k: Je,
+          viewport: ce,
+          boxes: He,
+          pieces: se,
+          selected: Re,
+          insets: be,
+          layout: he,
+          canMove: oe,
+          onSelect: ne,
+          onMove: (ee, Qe, je) => {
+            MQ(), re(ee, Qe, je)
           }
         });
-      (0, fP.useLayoutEffect)((() => {
-        cP.current = lJ.busy
-      }), [lJ.busy]);
-      const wJ = (0, fP.useRef)([]),
-        IJ = (0, fP.useRef)(TP.hudElements);
-      (0, fP.useEffect)((() => {
-        for (const fP of Object.keys(TP.hudElements)) {
-          var PP, JP, RP, AP;
-          (null !== (PP = null === (JP = TP.hudElements[fP]) || void 0 === JP ? void 0 : JP[2]) && void 0 !== PP ? PP : 1) > (null !== (RP = null === (AP = IJ.current[fP]) || void 0 === AP ? void 0 : AP[2]) && void 0 !== RP ? RP : 1) && IP(fP) && !(0, VP.w)(fP, TP.hudElements[fP]) && wJ.current.push(...(0, XP.z)(fP, BP, IP))
+      (0, Me.useLayoutEffect)((() => {
+        We.current = YQ.busy
+      }), [YQ.busy]);
+      const rQ = (0, Me.useRef)([]),
+        oQ = (0, Me.useRef)(he.hudElements);
+      (0, Me.useEffect)((() => {
+        for (const Me of Object.keys(he.hudElements)) {
+          var ee, Qe, je, le;
+          (null !== (ee = null === (Qe = he.hudElements[Me]) || void 0 === Qe ? void 0 : Qe[2]) && void 0 !== ee ? ee : 1) > (null !== (je = null === (le = oQ.current[Me]) || void 0 === le ? void 0 : le[2]) && void 0 !== je ? je : 1) && oe(Me) && !(0, ue.y)(Me, he.hudElements[Me]) && rQ.current.push(...(0, Ue.N)(Me, de, oe))
         }
-        IJ.current = TP.hudElements
-      }), [TP.hudElements, IP, BP]), (0, fP.useEffect)((() => {
-        if (!CP) return;
-        const PP = (0, tP.C)(ZP.width, ZP.height, KP);
-        for (const RP of (0, XP.w)(wJ.current.splice(0), eP, PP, IP)) {
-          const AP = eP[RP];
-          if (!AP || lJ.busy() || !(0, tP.l)(AP, ZP.width, ZP.height)) continue;
-          const fP = (0, tP.G)(AP, PP);
-          if (0 !== fP.x || 0 !== fP.y) {
-            var JP;
-            const [PP, AP] = null !== (JP = TP.hudElements[RP]) && void 0 !== JP ? JP : [0, 0];
-            wP(RP, PP + fP.x / ZP.width, AP + fP.y / ZP.height)
+        oQ.current = he.hudElements
+      }), [he.hudElements, oe, de]), (0, Me.useEffect)((() => {
+        if (!Oe) return;
+        const ee = (0, Ee.F)(ce.width, ce.height, be);
+        for (const je of (0, Ue.J)(rQ.current.splice(0), He, ee, oe)) {
+          const le = He[je];
+          if (!le || YQ.busy() || !(0, Ee.k)(le, ce.width, ce.height)) continue;
+          const Me = (0, Ee.H)(le, ee);
+          if (0 !== Me.x || 0 !== Me.y) {
+            var Qe;
+            const [ee, le] = null !== (Qe = he.hudElements[je]) && void 0 !== Qe ? Qe : [0, 0];
+            re(je, ee + Me.x / ce.width, le + Me.y / ce.height)
           }
         }
-      }), [eP, CP]), (0, fP.useImperativeHandle)(LP, (() => ({
-        setScale: (PP, JP) => {
-          GJ((0, aP.gb)(RP, sP, PP, {
-            scale: JP
+      }), [He, Oe]), (0, Me.useImperativeHandle)(me, (() => ({
+        setScale: (ee, Qe) => {
+          nQ((0, Fe.gb)(je, ae, ee, {
+            scale: Qe
           }))
         },
-        setKeyStyle: PP => {
-          uP({
-            ...RP,
-            ...PP
+        setKeyStyle: ee => {
+          De({
+            ...je,
+            ...ee
           })
         },
-        keepLocks: (PP, JP) => (fJ(), BJ(PP, JP, sP, ZP, PJ, {
-          canKeep: SJ
+        keepLocks: (ee, Qe) => (MQ(), dQ(ee, Qe, ae, ce, eQ, {
+          canKeep: RQ
         })),
-        setSafe: PP => {
-          const JP = (0, EP.B)(PP, ZP.width, ZP.height, cJ(null !== qP && void 0 !== qP ? qP : document));
-          GJ((0, aP.nb)(RP, sP, PP)), OP.current && (OP.current.style.inset = JP.map((PP => PP * NP + "px")).join(" "))
+        setSafe: ee => {
+          const Qe = (0, Ze.v)(ee, ce.width, ce.height, WQ(null !== Ie && void 0 !== Ie ? Ie : document));
+          nQ((0, Fe.kb)(je, ae, ee)), Le.current && (Le.current.style.inset = Qe.map((ee => ee * Je + "px")).join(" "))
         }
-      })), [uP, GJ, PJ, fJ, SJ, qP, RP, sP, ZP, NP]);
-      const gJ = (0, aP.r)(TP.hudElements),
-        jJ = SP ? eP[SP] : void 0,
-        vJ = SP ? (0, XP.r)(SP, gP, HP, zP) : "",
-        yJ = (0, DJ.m)(ZP.width, ZP.height),
-        zJ = SP ? (0, bP.h)(SP, dP, TP, yJ) : [],
-        pJ = new Set((0, VP.t)(TP.hudElements)),
-        xJ = (0, VP.H)(TP, (0, VP.G)(vP.rowIcons)).state,
-        HJ = zJ.join(),
-        nJ = (0, fP.useRef)(PP.onReady);
-      nJ.current = PP.onReady, (0, fP.useEffect)((() => {
-        var PP;
-        null === (PP = nJ.current) || void 0 === PP || PP.call(nJ, MP)
-      }), [MP]);
-      const TJ = (0, fP.useRef)(PP.onMeasured);
-      (0, fP.useLayoutEffect)((() => {
-        TJ.current = PP.onMeasured
+      })), [De, nQ, eQ, MQ, RQ, Ie, je, ae, ce, Je]);
+      const KQ = (0, Fe.t)(he.hudElements),
+        iQ = Re ? He[Re] : void 0,
+        AQ = Re ? (0, Ue.B)(Re, Ke, pe, fe) : "",
+        wQ = (0, SQ.j)(ce.width, ce.height),
+        fQ = Re ? (0, Ve.f)(Re, se, he, wQ) : [],
+        NQ = new Set((0, ue.u)(he.hudElements)),
+        PQ = (0, ue.H)(he, (0, ue.F)(Ae.rowIcons)).state,
+        pQ = fQ.join(),
+        vQ = (0, Me.useRef)(ee.onReady);
+      vQ.current = ee.onReady, (0, Me.useEffect)((() => {
+        var ee;
+        null === (ee = vQ.current) || void 0 === ee || ee.call(vQ, Xe)
+      }), [Xe]);
+      const hQ = (0, Me.useRef)(ee.onMeasured);
+      (0, Me.useLayoutEffect)((() => {
+        hQ.current = ee.onMeasured
       }));
-      const hJ = (0, fP.useRef)({
+      const GQ = (0, Me.useRef)({
           layout: null,
           input: "",
           caps: {}
         }),
-        aJ = [JR(dP), ZP.width, ZP.height, KP.top, KP.right, KP.bottom, KP.left, CP, kP].join("|");
-      (0, fP.useEffect)((() => {
-        const PP = HJ ? HJ.split(",") : [],
-          JP = () => {
-            var JP;
-            null === (JP = TJ.current) || void 0 === JP || JP.call(TJ, eP, PP, hJ.current.caps)
+        FQ = [Qj(se), ce.width, ce.height, be.top, be.right, be.bottom, be.left, Oe, ye].join("|");
+      (0, Me.useEffect)((() => {
+        const ee = pQ ? pQ.split(",") : [],
+          Qe = () => {
+            var Qe;
+            null === (Qe = hQ.current) || void 0 === Qe || Qe.call(hQ, He, ee, GQ.current.caps)
           };
-        let RP;
-        const AP = () => {
-          const PP = AJ.current;
-          if (!qP || PP === hJ.current.layout && aJ === hJ.current.input) return !1;
-          const fP = sJ.current + 250 - performance.now();
-          return PP === hJ.current.layout && (fP > 0 || FP()) ? (RP = setTimeout((() => {
-            AP() && JP()
-          }), Math.max(fP, 62.5)), !1) : (hJ.current = {
-            layout: PP,
-            input: aJ,
+        let je;
+        const le = () => {
+          const ee = lQ.current;
+          if (!Ie || ee === GQ.current.layout && FQ === GQ.current.input) return !1;
+          const Me = aQ.current + 250 - performance.now();
+          return ee === GQ.current.layout && (Me > 0 || Ce()) ? (je = setTimeout((() => {
+            le() && Qe()
+          }), Math.max(Me, 62.5)), !1) : (GQ.current = {
+            layout: ee,
+            input: FQ,
             caps: {
-              hotbar: kJ(qP, ZJ),
-              cluster: AR(qP, (0, tP.C)(ZP.width, ZP.height, KP), ZJ)
+              hotbar: yQ(Ie, cQ),
+              cluster: lj(Ie, (0, Ee.F)(ce.width, ce.height, be), cQ)
             }
           }, !0)
         };
-        return AP(), JP(), () => {
-          clearTimeout(RP)
+        return le(), Qe(), () => {
+          clearTimeout(je)
         }
-      }), [eP, HJ, qP, ZP, KP, aJ, FP]);
-      const YJ = PP => ({
-        left: PP.left * NP,
-        top: PP.top * NP,
-        width: (PP.right - PP.left) * NP,
-        height: (PP.bottom - PP.top) * NP
+      }), [He, pQ, Ie, ce, be, FQ, Ce]);
+      const gQ = ee => ({
+        left: ee.left * Je,
+        top: ee.top * Je,
+        width: (ee.right - ee.left) * Je,
+        height: (ee.bottom - ee.top) * Je
       });
-      return (0, nP.jsx)("div", {
-        ref: hP,
-        className: lP()("HudPreviewBox", {
-          Fill: xP
+      return (0, ve.jsx)("div", {
+        ref: Ge,
+        className: Ye()("HudPreviewBox", {
+          Fill: Pe
         }),
         style: {
-          height: ZP.height * NP
+          height: ce.height * Je
         },
-        children: (0, nP.jsxs)("div", {
-          ref: YP,
+        children: (0, ve.jsxs)("div", {
+          ref: ge,
           className: "HudPreviewStage",
           style: {
-            width: ZP.width * NP,
-            height: ZP.height * NP
+            width: ce.width * Je,
+            height: ce.height * Je
           },
-          children: [(0, nP.jsx)("iframe", {
-            ref: iP,
+          children: [(0, ve.jsx)("iframe", {
+            ref: te,
             className: "HudPreviewFrame",
-            title: HP("hudLayout:preview"),
+            title: pe("hudLayout:preview"),
             "aria-hidden": !0,
             tabIndex: -1,
             style: {
-              width: ZP.width,
-              height: ZP.height,
-              transform: `scale(${NP})`
+              width: ce.width,
+              height: ce.height,
+              transform: `scale(${Je})`
             }
-          }), qP && (0, QP.createPortal)((0, nP.jsx)(LJ, {
-            presence: vP,
-            portraitPhone: yJ,
-            hidden: gJ,
-            actionButtons: gP,
-            joystickFixed: jP,
-            keysAbove: BP,
-            auraBar: DP,
-            trayState: xJ,
-            moved: pJ
-          }), qP.body), (0, nP.jsxs)("div", {
+          }), Ie && (0, ke.createPortal)((0, ve.jsx)(mQ, {
+            presence: Ae,
+            portraitPhone: wQ,
+            hidden: KQ,
+            actionButtons: Ke,
+            joystickFixed: ie,
+            keysAbove: de,
+            auraBar: Se,
+            trayState: PQ,
+            moved: NQ
+          }), Ie.body), (0, ve.jsxs)("div", {
             className: "HudPreviewOverlay",
-            ...lJ.handlers,
-            children: [(0, nP.jsx)("div", {
-              ref: OP,
+            ...YQ.handlers,
+            children: [(0, ve.jsx)("div", {
+              ref: Le,
               className: "HudPreviewSafeZone",
               style: {
-                top: KP.top * NP,
-                right: KP.right * NP,
-                bottom: KP.bottom * NP,
-                left: KP.left * NP
+                top: be.top * Je,
+                right: be.right * Je,
+                bottom: be.bottom * Je,
+                left: be.left * Je
               }
-            }), dP.map(((PP, JP) => {
+            }), se.map(((ee, Qe) => {
               let {
-                id: RP,
-                box: AP
-              } = PP;
-              return (0, nP.jsx)("div", {
+                id: je,
+                box: le
+              } = ee;
+              return (0, ve.jsx)("div", {
                 className: "HudPreviewHandle",
-                style: YJ((0, tP.t)(AP, 40 / NP))
-              }, `${RP}:${JP}`)
-            })), TP.hudLocked.map((PP => {
-              const JP = eP[PP];
-              return JP && (0, nP.jsx)("span", {
+                style: gQ((0, Ee.t)(le, 40 / Je))
+              }, `${je}:${Qe}`)
+            })), he.hudLocked.map((ee => {
+              const Qe = He[ee];
+              return Qe && (0, ve.jsx)("span", {
                 className: "HudPreviewLockBadge",
                 style: {
-                  left: JP.right * NP,
-                  top: JP.top * NP
+                  left: Qe.right * Je,
+                  top: Qe.top * Je
                 },
-                children: (0, nP.jsx)(rP.b, {
+                children: (0, ve.jsx)(Te.e, {
                   name: "lock"
                 })
-              }, PP)
-            })), (0, nP.jsx)("div", {
-              ref: mP,
+              }, ee)
+            })), (0, ve.jsx)("div", {
+              ref: ze,
               className: "HudPreviewCentreLine",
               style: {
-                left: ZP.width / 2 * NP
+                left: ce.width / 2 * Je
               }
-            }), SP && jJ && (0, nP.jsx)("div", {
-              ref: WP,
-              className: lP()("HudPreviewRing", {
-                Fixed: !IP(SP),
-                Overlap: zJ.length > 0
+            }), Re && iQ && (0, ve.jsx)("div", {
+              ref: Be,
+              className: Ye()("HudPreviewRing", {
+                Fixed: !oe(Re),
+                Overlap: fQ.length > 0
               }),
-              style: YJ(jJ),
-              children: (0, nP.jsx)("span", {
-                className: lP()("HudPreviewRingLabel", lR(SP, vJ, eP, NP, ZP)),
-                children: vJ
+              style: gQ(iQ),
+              children: (0, ve.jsx)("span", {
+                className: Ye()("HudPreviewRingLabel", Yj(Re, AQ, He, Je, ce)),
+                children: AQ
               })
             })]
           })]
         })
       })
     }
-    var gR = RP(11286);
-    const jR = "hudFullScreen";
+    var Kj = je(11284);
+    const ij = "hudFullScreen";
 
-    function vR(PP) {
+    function Aj(ee) {
       let {
-        onScale: JP,
-        onHidden: RP,
-        onReset: sP,
-        locked: SP,
-        lockable: GP,
-        onLocked: lP,
-        onClose: IP,
-        ...gP
-      } = PP;
+        onScale: Qe,
+        onHidden: je,
+        onReset: ae,
+        locked: Re,
+        lockable: ne,
+        onLocked: Ye,
+        onClose: oe,
+        ...Ke
+      } = ee;
       const {
-        t: jP
-      } = (0, AP.A)(), vP = (0, fP.useRef)(null);
-      (0, CP.t)("popup", vP, IP),
-      function(PP) {
-        const JP = (0, fP.useRef)(PP);
-        JP.current = PP, (0, fP.useEffect)((() => {
+        t: ie
+      } = (0, le.F)(), Ae = (0, Me.useRef)(null);
+      (0, Oe.u)("popup", Ae, oe),
+      function(ee) {
+        const Qe = (0, Me.useRef)(ee);
+        Qe.current = ee, (0, Me.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [jR]: !0
+            [ij]: !0
           }, "");
-          let PP = !1;
-          const RP = () => {
-            PP = !0, JP.current()
+          let ee = !1;
+          const je = () => {
+            ee = !0, Qe.current()
           };
-          return window.addEventListener("popstate", RP), () => {
-            var JP;
-            window.removeEventListener("popstate", RP), !PP && null !== (JP = window.history.state) && void 0 !== JP && JP[jR] && window.history.back()
+          return window.addEventListener("popstate", je), () => {
+            var Qe;
+            window.removeEventListener("popstate", je), !ee && null !== (Qe = window.history.state) && void 0 !== Qe && Qe[ij] && window.history.back()
           }
         }), [])
-      }(IP), (0, fP.useEffect)((() => {
-        function PP(PP) {
-          "Escape" === PP.key && (PP.stopPropagation(), IP())
+      }(oe), (0, Me.useEffect)((() => {
+        function ee(ee) {
+          "Escape" === ee.key && (ee.stopPropagation(), oe())
         }
-        return window.addEventListener("keydown", PP, !0), () => {
-          window.removeEventListener("keydown", PP, !0)
+        return window.addEventListener("keydown", ee, !0), () => {
+          window.removeEventListener("keydown", ee, !0)
         }
-      }), [IP]);
+      }), [oe]);
       const {
-        selected: yP
-      } = gP, zP = (0, fP.useRef)(null), pP = (0, fP.useRef)(null), [xP, LP] = (0, fP.useState)(!1);
-      (0, gR.c)(pP, !xP);
-      const [HP, ZP] = (0, fP.useState)(null), [DP, TP] = (0, fP.useState)([]), [hP, aP] = HJ(), YP = (0, fP.useRef)(gP.selected);
-      YP.current = gP.selected;
-      const iP = (0, fP.useRef)({}),
-        WP = (0, fP.useCallback)((() => {
-          const PP = zP.current;
-          PP && ZP(function(PP, JP, RP) {
-            var AP;
+        selected: we
+      } = Ke, fe = (0, Me.useRef)(null), Ne = (0, Me.useRef)(null), [Pe, me] = (0, Me.useState)(!1);
+      (0, Kj.d)(Ne, !Pe);
+      const [pe, ce] = (0, Me.useState)(null), [Se, he] = (0, Me.useState)([]), [Ge, Fe] = pQ(), ge = (0, Me.useRef)(Ke.selected);
+      ge.current = Ke.selected;
+      const te = (0, Me.useRef)({}),
+        Be = (0, Me.useCallback)((() => {
+          const ee = fe.current;
+          ee && ce(function(ee, Qe, je) {
+            var le;
             const {
-              innerWidth: fP,
-              innerHeight: sP
-            } = window, SP = PP.offsetWidth, GP = PP.offsetHeight, lP = Math.max(NJ()[0], 6), wP = [];
-            for (const jP of [lP, .2 * sP, .5 * sP - GP / 2, .33 * sP])
-              for (const PP of [.5, .3, .7]) wP.push({
-                left: Math.max(0, Math.min(fP - SP - 6, Math.max(6, fP * PP - SP / 2))),
-                top: jP
+              innerWidth: Me,
+              innerHeight: ae
+            } = window, Re = ee.offsetWidth, ne = ee.offsetHeight, Ye = Math.max(JQ()[0], 6), re = [];
+            for (const ie of [Ye, .2 * ae, .5 * ae - ne / 2, .33 * ae])
+              for (const ee of [.5, .3, .7]) re.push({
+                left: Math.max(0, Math.min(Me - Re - 6, Math.max(6, Me * ee - Re / 2))),
+                top: ie
               });
-            const IP = wP.map((PP => ({
-                left: PP.left - 6,
-                top: PP.top - 6,
-                right: PP.left + SP + 6,
-                bottom: PP.top + GP + 6
+            const oe = re.map((ee => ({
+                left: ee.left - 6,
+                top: ee.top - 6,
+                right: ee.left + Re + 6,
+                bottom: ee.top + ne + 6
               }))),
-              gP = PR(JP, RP);
-            return wP[(0, tP.w)(IP, gP, {
-              avoid: RP && null !== (AP = JP[RP]) && void 0 !== AP ? AP : null
+              Ke = ej(Qe, je);
+            return re[(0, Ee.v)(oe, Ke, {
+              avoid: je && null !== (le = Qe[je]) && void 0 !== le ? le : null
             })]
-          }(PP, iP.current, YP.current))
+          }(ee, te.current, ge.current))
         }), []),
-        mP = (0, fP.useCallback)(((PP, JP, RP) => {
-          TP(JP), aP(RP), iP.current = PP, WP()
-        }), [WP, aP]);
-      return (0, fP.useLayoutEffect)(WP, [gP.selected, WP]), (0, QP.createPortal)((0, nP.jsxs)("div", {
-        ref: vP,
+        ze = (0, Me.useCallback)(((ee, Qe, je) => {
+          he(Qe), Fe(je), te.current = ee, Be()
+        }), [Be, Fe]);
+      return (0, Me.useLayoutEffect)(Be, [Ke.selected, Be]), (0, ke.createPortal)((0, ve.jsxs)("div", {
+        ref: Ae,
         className: "HudFullScreenEditor",
-        children: [(0, nP.jsx)(IR, {
-          ...gP,
+        children: [(0, ve.jsx)(oj, {
+          ...Ke,
           maxHeight: window.innerHeight,
           fill: !0,
-          onMeasured: mP,
-          onReady: LP,
-          lockable: GP
-        }), (0, nP.jsxs)("div", {
-          ref: zP,
+          onMeasured: ze,
+          onReady: me,
+          lockable: ne
+        }), (0, ve.jsxs)("div", {
+          ref: fe,
           className: "HudFullScreenToolbar",
-          style: null === HP ? void 0 : {
-            left: HP.left,
-            top: HP.top,
+          style: null === pe ? void 0 : {
+            left: pe.left,
+            top: pe.top,
             transform: "none"
           },
-          children: [(0, nP.jsx)("div", {
-            ref: pP,
+          children: [(0, ve.jsx)("div", {
+            ref: Ne,
             className: "HudFullScreenControls",
-            children: (0, nP.jsx)(nJ, {
-              selected: yP,
-              layout: gP.layout.hudLayouts[gP.orientation],
-              actionButtons: gP.actionButtons,
-              keyNames: gP.keyNames,
-              overlaps: DP,
-              scaleCaps: hP,
-              onScale: JP,
-              onHidden: RP,
-              onReset: sP,
-              locked: SP,
-              lockable: GP,
-              onLocked: lP,
-              joystickFixed: gP.joystickFixed
+            children: (0, ve.jsx)(vQ, {
+              selected: we,
+              layout: Ke.layout.hudLayouts[Ke.orientation],
+              actionButtons: Ke.actionButtons,
+              keyNames: Ke.keyNames,
+              overlaps: Se,
+              scaleCaps: Ge,
+              onScale: Qe,
+              onHidden: je,
+              onReset: ae,
+              locked: Re,
+              lockable: ne,
+              onLocked: Ye,
+              joystickFixed: Ke.joystickFixed
             })
-          }), (0, nP.jsx)(wP.c, {
+          }), (0, ve.jsx)(re.i, {
             className: "HudFullScreenDone",
-            onClick: IP,
+            onClick: oe,
             padDefaultFocus: !0,
-            children: jP("hudLayout:done")
+            children: ie("hudLayout:done")
           })]
         })]
       }), document.body)
     }
-    var yR = RP(11292);
-    const zR = [{
-      colour: RP(3933).b,
+    var wj = je(11288);
+    const fj = [{
+      colour: je(3943).b,
       name: "default"
     }, {
       colour: "#e34f4f",
@@ -2164,339 +2164,339 @@ export const modules = {
       name: "black"
     }];
 
-    function pR(PP) {
+    function Nj(ee) {
       let {
-        colour: JP,
-        previewApi: RP
-      } = PP;
+        colour: Qe,
+        previewApi: je
+      } = ee;
       const {
-        t: sP
-      } = (0, AP.A)(), [SP, GP] = (0, fP.useState)(null), lP = (0, fP.useRef)(null), wP = (0, fP.useRef)(), IP = (0, fP.useRef)(!1), gP = (0, fP.useCallback)((() => {
-        clearTimeout(wP.current), null !== lP.current && ((0, aP.V)(lP.current), lP.current = null)
+        t: ae
+      } = (0, le.F)(), [Re, ne] = (0, Me.useState)(null), Ye = (0, Me.useRef)(null), re = (0, Me.useRef)(), oe = (0, Me.useRef)(!1), Ke = (0, Me.useCallback)((() => {
+        clearTimeout(re.current), null !== Ye.current && ((0, Fe.W)(Ye.current), Ye.current = null)
       }), []);
-      return (0, fP.useEffect)((() => gP), [gP]), (0, nP.jsx)(yR.d, {
-        label: sP("hudLayout:keyColour"),
-        value: null !== SP && void 0 !== SP ? SP : JP,
-        swatches: zR.map((PP => ({
-          colour: PP.colour,
-          label: sP(`hudLayout:keyColour_${PP.name}`)
+      return (0, Me.useEffect)((() => Ke), [Ke]), (0, ve.jsx)(wj.c, {
+        label: ae("hudLayout:keyColour"),
+        value: null !== Re && void 0 !== Re ? Re : Qe,
+        swatches: fj.map((ee => ({
+          colour: ee.colour,
+          label: ae(`hudLayout:keyColour_${ee.name}`)
         }))),
-        customLabel: sP("hudLayout:keyColourCustom"),
-        onChange: PP => {
-          var JP;
-          lP.current = PP, GP(PP), null === (JP = RP.current) || void 0 === JP || JP.setKeyStyle({
-            hudKeyColour: PP
-          }), clearTimeout(wP.current), wP.current = setTimeout((() => {
-            gP(), GP(null)
-          }), 250), IP.current || (IP.current = !0, (0, TP.reportAnalyticsClick)({
+        customLabel: ae("hudLayout:keyColourCustom"),
+        onChange: ee => {
+          var Qe;
+          Ye.current = ee, ne(ee), null === (Qe = je.current) || void 0 === Qe || Qe.setKeyStyle({
+            hudKeyColour: ee
+          }), clearTimeout(re.current), re.current = setTimeout((() => {
+            Ke(), ne(null)
+          }), 250), oe.current || (oe.current = !0, (0, he.reportAnalyticsClick)({
             id: "hud_layout.edit",
             value: "colour"
           }))
         }
       })
     }
-    const xR = PP => `${Math.round(100*PP)}%`;
+    const Pj = ee => `${Math.round(100*ee)}%`;
 
-    function LR(PP) {
+    function mj(ee) {
       let {
-        info: JP,
-        tuple: RP,
-        props: fP
-      } = PP;
+        info: Qe,
+        tuple: je,
+        props: Me
+      } = ee;
       const {
-        t: sP
-      } = (0, AP.A)();
-      return (0, nP.jsx)(vP.h, {
-        name: sP("hudLayout:size"),
-        min: aP.m,
-        max: aP.k,
-        step: ZJ,
-        initValue: RP[2],
-        disabled: fP.locked.has(JP.id),
-        selectableMax: fP.scaleCaps[JP.id],
-        cappedNote: sP("hudLayout:sizeCapped"),
-        format: xR,
-        onChange: PP => {
-          fP.onScalePreview(JP.id, PP)
+        t: ae
+      } = (0, le.F)();
+      return (0, ve.jsx)(Ae.i, {
+        name: ae("hudLayout:size"),
+        min: Fe.k,
+        max: Fe.j,
+        step: cQ,
+        initValue: je[2],
+        disabled: Me.locked.has(Qe.id),
+        selectableMax: Me.scaleCaps[Qe.id],
+        cappedNote: ae("hudLayout:sizeCapped"),
+        format: Pj,
+        onChange: ee => {
+          Me.onScalePreview(Qe.id, ee)
         },
-        onChangeComplete: PP => {
-          fP.onScale(JP.id, PP)
+        onChangeComplete: ee => {
+          Me.onScale(Qe.id, ee)
         }
       })
     }
 
-    function HR(PP) {
+    function pj(ee) {
       const {
-        t: JP
-      } = (0, AP.A)(), {
-        present: RP,
-        elements: sP,
-        selected: SP,
-        onSelect: GP,
-        onHidden: wP,
-        onReset: IP,
-        note: gP,
-        actionButtons: jP,
-        keyNames: vP,
-        sizeBesidePreview: yP,
-        locked: zP,
-        lockable: pP,
-        onLocked: xP
-      } = PP, {
-        rowIconsOpen: LP,
-        onRowIconsOpen: HP
-      } = PP, ZP = (0, fP.useRef)(null), DP = null !== SP && (LP || !(0, aP.R)(SP));
-      return (0, fP.useEffect)((() => {
-        var PP;
-        const JP = SP ? null === (PP = ZP.current) || void 0 === PP ? void 0 : PP.querySelector(`[data-hud-row="${SP}"]`) : null;
-        if (!JP) return;
-        const RP = JP.closest(".SettingsMenuRight"),
-          AP = performance.now();
-        let fP = null;
-        const sP = () => {
-            clearInterval(lP), null === RP || void 0 === RP || RP.removeEventListener("scroll", GP)
+        t: Qe
+      } = (0, le.F)(), {
+        present: je,
+        elements: ae,
+        selected: Re,
+        onSelect: ne,
+        onHidden: re,
+        onReset: oe,
+        note: Ke,
+        actionButtons: ie,
+        keyNames: Ae,
+        sizeBesidePreview: we,
+        locked: fe,
+        lockable: Ne,
+        onLocked: Pe
+      } = ee, {
+        rowIconsOpen: me,
+        onRowIconsOpen: pe
+      } = ee, ce = (0, Me.useRef)(null), Se = null !== Re && (me || !(0, Fe.O)(Re));
+      return (0, Me.useEffect)((() => {
+        var ee;
+        const Qe = Re ? null === (ee = ce.current) || void 0 === ee ? void 0 : ee.querySelector(`[data-hud-row="${Re}"]`) : null;
+        if (!Qe) return;
+        const je = Qe.closest(".SettingsMenuRight"),
+          le = performance.now();
+        let Me = null;
+        const ae = () => {
+            clearInterval(Ye), null === je || void 0 === je || je.removeEventListener("scroll", ne)
           },
-          GP = () => {
-            MJ() || sP()
+          ne = () => {
+            XQ() || ae()
           },
-          lP = setInterval((() => {
-            const PP = performance.now();
-            PP - AP > 1500 ? sP() : MJ() ? fP = null : null === fP ? fP = PP : PP - fP >= 150 && (sP(), function(PP) {
-              var JP;
-              const RP = PP.closest(".SettingsMenuRight"),
-                AP = null === (JP = PP.closest(".HudLayoutSettings")) || void 0 === JP ? void 0 : JP.querySelector(".HudLayoutPreviewBox");
-              if (!RP || !AP) return;
-              const fP = AP.getBoundingClientRect().bottom + 8,
-                sP = RP.getBoundingClientRect().bottom - 8,
-                SP = PP.getBoundingClientRect();
-              SP.top < fP ? RP.scrollBy({
-                top: SP.top - fP,
+          Ye = setInterval((() => {
+            const ee = performance.now();
+            ee - le > 1500 ? ae() : XQ() ? Me = null : null === Me ? Me = ee : ee - Me >= 150 && (ae(), function(ee) {
+              var Qe;
+              const je = ee.closest(".SettingsMenuRight"),
+                le = null === (Qe = ee.closest(".HudLayoutSettings")) || void 0 === Qe ? void 0 : Qe.querySelector(".HudLayoutPreviewBox");
+              if (!je || !le) return;
+              const Me = le.getBoundingClientRect().bottom + 8,
+                ae = je.getBoundingClientRect().bottom - 8,
+                Re = ee.getBoundingClientRect();
+              Re.top < Me ? je.scrollBy({
+                top: Re.top - Me,
                 behavior: "smooth"
-              }) : SP.bottom > sP && RP.scrollBy({
-                top: Math.min(SP.bottom - sP, SP.top - fP),
+              }) : Re.bottom > ae && je.scrollBy({
+                top: Math.min(Re.bottom - ae, Re.top - Me),
                 behavior: "smooth"
               })
-            }(JP))
+            }(Qe))
           }), 50);
-        return null === RP || void 0 === RP || RP.addEventListener("scroll", GP, {
+        return null === je || void 0 === je || je.addEventListener("scroll", ne, {
           passive: !0
-        }), sP
-      }), [SP, DP]), (0, nP.jsx)("div", {
-        ref: ZP,
+        }), ae
+      }), [Re, Se]), (0, ve.jsx)("div", {
+        ref: ce,
         className: "SettingBoxGroup HudElementList",
-        children: XP.i.filter((PP => RP.has(PP.id) && (LP || !(0, aP.R)(PP.id)))).map((RP => {
-          const AP = (0, aP.F)(sP, RP.id),
-            fP = (0, aP.u)(sP, RP.id),
-            ZP = RP.id === SP,
-            DP = RP.scale && !yP,
-            TP = gP(RP.id, ZP);
-          return (0, nP.jsxs)("div", {
-            "data-hud-row": RP.id,
-            className: lP()("SettingBox HudElementRow", {
-              Open: ZP,
-              Hidden: fP,
-              Child: void 0 !== RP.parent,
-              Grandchild: (0, XP.m)(RP.id).length > 1
+        children: Ue.l.filter((ee => je.has(ee.id) && (me || !(0, Fe.O)(ee.id)))).map((je => {
+          const le = (0, Fe.F)(ae, je.id),
+            Me = (0, Fe.w)(ae, je.id),
+            ce = je.id === Re,
+            Se = je.scale && !we,
+            he = Ke(je.id, ce);
+          return (0, ve.jsxs)("div", {
+            "data-hud-row": je.id,
+            className: Ye()("SettingBox HudElementRow", {
+              Open: ce,
+              Hidden: Me,
+              Child: void 0 !== je.parent,
+              Grandchild: (0, Ue.u)(je.id).length > 1
             }),
-            children: [(0, nP.jsxs)("div", {
+            children: [(0, ve.jsxs)("div", {
               className: "HudElementRowHead",
-              children: [(0, nP.jsx)("button", {
+              children: [(0, ve.jsx)("button", {
                 type: "button",
                 className: "HudElementRowName",
-                "aria-expanded": DP ? ZP : void 0,
+                "aria-expanded": Se ? ce : void 0,
                 onClick: () => {
-                  GP(RP.id)
+                  ne(je.id)
                 },
-                children: (0, nP.jsxs)("span", {
+                children: (0, ve.jsxs)("span", {
                   className: "HudElementRowLabel",
-                  children: [(0, XP.r)(RP.id, jP, JP, vP), RP.scale && 1 !== AP[2] && !(ZP && DP) && (0, nP.jsxs)(nP.Fragment, {
-                    children: [" ", (0, nP.jsx)("span", {
+                  children: [(0, Ue.B)(je.id, ie, Qe, Ae), je.scale && 1 !== le[2] && !(ce && Se) && (0, ve.jsxs)(ve.Fragment, {
+                    children: [" ", (0, ve.jsx)("span", {
                       className: "HudElementRowSize",
-                      children: xR(AP[2])
+                      children: Pj(le[2])
                     })]
-                  }), DP && (0, nP.jsxs)(nP.Fragment, {
-                    children: [" ", (0, nP.jsx)("span", {
+                  }), Se && (0, ve.jsxs)(ve.Fragment, {
+                    children: [" ", (0, ve.jsx)("span", {
                       className: "HudElementRowChevron",
                       children: "\u25be"
                     })]
                   })]
                 })
-              }), (0, nP.jsx)(FP, {
+              }), (0, ve.jsx)(Ce, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: RP.id,
-                actionButtons: jP,
-                keyNames: vP,
-                locked: zP.has(RP.id),
-                lockable: pP(RP.id),
-                onLocked: xP
-              }), "menu" === RP.id && (0, nP.jsx)(kP, {
+                id: je.id,
+                actionButtons: ie,
+                keyNames: Ae,
+                locked: fe.has(je.id),
+                lockable: Ne(je.id),
+                onLocked: Pe
+              }), "menu" === je.id && (0, ve.jsx)(ye, {
                 className: "HudElementRowIcon",
-                open: LP,
-                name: (0, XP.r)(RP.id, jP, JP, vP),
-                onToggle: HP
-              }), "menu" !== RP.id && (0, nP.jsx)(NP, {
+                open: me,
+                name: (0, Ue.B)(je.id, ie, Qe, Ae),
+                onToggle: pe
+              }), "menu" !== je.id && (0, ve.jsx)(Je, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: RP.id,
-                elements: sP,
-                actionButtons: jP,
-                keyNames: vP,
-                onHidden: wP
-              }), (0, nP.jsx)(cP, {
+                id: je.id,
+                elements: ae,
+                actionButtons: ie,
+                keyNames: Ae,
+                onHidden: re
+              }), (0, ve.jsx)(We, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
                 onlyWhenMoved: !0,
-                locked: zP.has(RP.id),
-                id: RP.id,
-                elements: sP,
-                actionButtons: jP,
-                keyNames: vP,
-                onReset: IP
+                locked: fe.has(je.id),
+                id: je.id,
+                elements: ae,
+                actionButtons: ie,
+                keyNames: Ae,
+                onReset: oe
               })]
-            }), ZP && DP && (0, nP.jsx)(LR, {
-              info: RP,
-              tuple: AP,
-              props: PP
-            }), TP && (0, nP.jsx)("div", {
+            }), ce && Se && (0, ve.jsx)(mj, {
+              info: je,
+              tuple: le,
+              props: ee
+            }), he && (0, ve.jsx)("div", {
               className: "HudElementNote",
-              children: TP
+              children: he
             })]
-          }, RP.id)
+          }, je.id)
         }))
       })
     }
 
-    function ZR(PP) {
+    function cj(ee) {
       let {
-        preview: JP,
-        quick: RP,
-        onFullScreen: sP,
-        resting: SP,
-        onSidePanel: GP
-      } = PP;
+        preview: Qe,
+        quick: je,
+        onFullScreen: ae,
+        resting: Re,
+        onSidePanel: ne
+      } = ee;
       const {
-        t: lP
-      } = (0, AP.A)(), IP = wR(), gP = (0, fP.useRef)(null), {
-        width: jP
-      } = (0, UP.b)(gP), vP = Math.floor(IP.width * Math.min(1, JP.maxHeight / IP.height)), yP = jP - vP - 12, zP = yP >= 130, pP = jP > 0;
-      (0, fP.useEffect)((() => {
-        pP && GP(zP)
-      }), [pP, zP, GP]);
-      const xP = (0, tP.A)(zP ? vP : jP, IP.width, IP.height, JP.maxHeight),
-        LP = SP ? (0, nP.jsx)("div", {
+        t: Ye
+      } = (0, le.F)(), oe = rj(), Ke = (0, Me.useRef)(null), {
+        width: ie
+      } = (0, xe.e)(Ke), Ae = Math.floor(oe.width * Math.min(1, Qe.maxHeight / oe.height)), we = ie - Ae - 12, fe = we >= 130, Ne = ie > 0;
+      (0, Me.useEffect)((() => {
+        Ne && ne(fe)
+      }), [Ne, fe, ne]);
+      const Pe = (0, Ee.D)(fe ? Ae : ie, oe.width, oe.height, Qe.maxHeight),
+        me = Re ? (0, ve.jsx)("div", {
           className: "HudPreviewResting",
           style: {
-            height: IP.height * xP
+            height: oe.height * Pe
           }
-        }) : (0, nP.jsx)(IR, {
-          ...JP
+        }) : (0, ve.jsx)(oj, {
+          ...Qe
         }),
-        HP = PP => (0, nP.jsxs)(wP.O, {
+        pe = ee => (0, ve.jsxs)(re.$, {
           className: "HudLayoutFullScreenButton",
-          ariaLabel: lP("hudLayout:fullScreen"),
+          ariaLabel: Ye("hudLayout:fullScreen"),
           analyticsClick: {
             id: "hud_layout.full_screen"
           },
-          onClick: sP,
-          children: [(0, nP.jsx)(rP.b, {
+          onClick: ae,
+          children: [(0, ve.jsx)(Te.e, {
             name: "expand"
-          }), PP && (0, nP.jsx)("span", {
-            children: lP("hudLayout:fullScreen")
+          }), ee && (0, ve.jsx)("span", {
+            children: Ye("hudLayout:fullScreen")
           })]
         });
-      return (0, nP.jsxs)("div", {
-        ref: gP,
+      return (0, ve.jsxs)("div", {
+        ref: Ke,
         className: "SettingBox HudLayoutPreviewBox",
-        children: [jP > 0 && zP && (0, nP.jsxs)("div", {
+        children: [ie > 0 && fe && (0, ve.jsxs)("div", {
           className: "HudLayoutPreviewRow",
-          children: [(0, nP.jsx)("div", {
+          children: [(0, ve.jsx)("div", {
             style: {
-              width: vP
+              width: Ae
             },
-            children: LP
-          }), (0, nP.jsx)("div", {
+            children: me
+          }), (0, ve.jsx)("div", {
             className: "HudLayoutSidePanel",
-            children: (0, nP.jsx)(nJ, {
-              selected: JP.selected,
-              ...RP,
-              joystickFixed: JP.joystickFixed,
-              extra: HP(!JP.selected || yP >= 278)
+            children: (0, ve.jsx)(vQ, {
+              selected: Qe.selected,
+              ...je,
+              joystickFixed: Qe.joystickFixed,
+              extra: pe(!Qe.selected || we >= 278)
             })
           })]
-        }), jP > 0 && !zP && (0, nP.jsxs)(nP.Fragment, {
-          children: [LP, (0, nP.jsx)("div", {
+        }), ie > 0 && !fe && (0, ve.jsxs)(ve.Fragment, {
+          children: [me, (0, ve.jsx)("div", {
             className: "HudLayoutCornerButton",
-            children: HP(!1)
+            children: pe(!1)
           })]
         })]
       })
     }
-    var nR = RP(6029),
-      DR = RP(3922),
-      TR = RP(3844);
-    const hR = PP => {
-      const JP = EP.r * ("sides" === PP ? window.innerWidth : window.innerHeight);
-      return Math.min(64, 2 * Math.floor(JP / 2))
+    var vj = je(5986),
+      Sj = je(3932),
+      hj = je(3863);
+    const Gj = ee => {
+      const Qe = Ze.n * ("sides" === ee ? window.innerWidth : window.innerHeight);
+      return Math.min(64, 2 * Math.floor(Qe / 2))
     };
 
-    function aR(PP, JP, RP) {
-      const [AP, fP, sP, SP] = PP;
-      return "sides" === JP ? [AP, RP, sP, RP] : [RP, fP, RP, SP]
+    function Fj(ee, Qe, je) {
+      const [le, Me, ae, Re] = ee;
+      return "sides" === Qe ? [le, je, ae, je] : [je, Me, je, Re]
     }
-    const YR = [null, null, null, null],
-      iR = PP => `${PP}px`;
+    const gj = [null, null, null, null],
+      tj = ee => `${ee}px`;
 
-    function WR(PP) {
+    function Bj(ee) {
       let {
-        safe: JP,
-        onPreview: RP,
-        onCommit: sP
-      } = PP;
+        safe: Qe,
+        onPreview: je,
+        onCommit: ae
+      } = ee;
       const {
-        t: SP
-      } = (0, AP.A)(), GP = (0, EP.B)(null !== JP && void 0 !== JP ? JP : YR, window.innerWidth, window.innerHeight, cJ(document).map(Math.round)), lP = (0, fP.useRef)(null !== JP && void 0 !== JP ? JP : YR);
-      lP.current = null !== JP && void 0 !== JP ? JP : YR;
-      const IP = PP => {
-        const JP = Math.min(hR(PP), "sides" === PP ? Math.max(GP[1], GP[3]) : Math.max(GP[0], GP[2]));
-        return (0, nP.jsx)(vP.h, {
-          name: SP("sides" === PP ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
+        t: Re
+      } = (0, le.F)(), ne = (0, Ze.v)(null !== Qe && void 0 !== Qe ? Qe : gj, window.innerWidth, window.innerHeight, WQ(document).map(Math.round)), Ye = (0, Me.useRef)(null !== Qe && void 0 !== Qe ? Qe : gj);
+      Ye.current = null !== Qe && void 0 !== Qe ? Qe : gj;
+      const oe = ee => {
+        const Qe = Math.min(Gj(ee), "sides" === ee ? Math.max(ne[1], ne[3]) : Math.max(ne[0], ne[2]));
+        return (0, ve.jsx)(Ae.i, {
+          name: Re("sides" === ee ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
           min: 0,
-          max: hR(PP),
+          max: Gj(ee),
           step: 2,
-          initValue: JP,
-          format: iR,
-          onChange: JP => {
-            RP(aR(lP.current, PP, JP))
+          initValue: Qe,
+          format: tj,
+          onChange: Qe => {
+            je(Fj(Ye.current, ee, Qe))
           },
-          onChangeComplete: AP => {
-            if (AP === JP) return void RP(lP.current);
-            const fP = aR(lP.current, PP, AP);
-            lP.current = fP, sP(fP), (0, TP.reportAnalyticsClick)({
+          onChangeComplete: le => {
+            if (le === Qe) return void je(Ye.current);
+            const Me = Fj(Ye.current, ee, le);
+            Ye.current = Me, ae(Me), (0, he.reportAnalyticsClick)({
               id: "hud_layout.safe_zone",
-              value: PP
+              value: ee
             })
           }
         })
       };
-      return (0, nP.jsxs)("div", {
+      return (0, ve.jsxs)("div", {
         className: "SettingBoxGroup HudSafeZone",
-        children: [(0, nP.jsxs)("div", {
+        children: [(0, ve.jsxs)("div", {
           className: "SettingBox HudSafeZoneHeader",
-          children: [(0, nP.jsx)("div", {
-            children: SP("hudLayout:safeZone")
-          }), (0, nP.jsx)(wP.O, {
-            active: null === JP,
-            pressed: null === JP,
+          children: [(0, ve.jsx)("div", {
+            children: Re("hudLayout:safeZone")
+          }), (0, ve.jsx)(re.$, {
+            active: null === Qe,
+            pressed: null === Qe,
             onClick: () => {
-              sP(null)
+              ae(null)
             },
-            children: SP("hudLayout:safeZoneAuto")
+            children: Re("hudLayout:safeZoneAuto")
           })]
-        }), IP("sides"), IP("ends")]
+        }), oe("sides"), oe("ends")]
       })
     }
-    const mR = {
+    const zj = {
       cluster: "hudLayout:clusterNote",
       inventory: "hudLayout:inventoryNote",
       menu: "hudLayout:menuNote",
@@ -2507,864 +2507,864 @@ export const modules = {
       drop: "hudLayout:dropNote"
     };
 
-    function OR() {
+    function Lj() {
       const {
-        t: PP
-      } = (0, AP.A)(), JP = (0, aP.fb)(), {
-        clientEscMenuOptions: RP
-      } = (0, IP.q)(["clientEscMenuOptions"]), sP = (0, YP.h)(), SP = JP.hudLayouts[sP], [GP, lP] = (0, fP.useState)(null), {
-        rowIconsOpen: gP,
-        onRowIconsOpen: jP,
-        select: yP
-      } = function(PP, JP) {
-        const [RP, AP] = (0, fP.useState)((() => aP.J.some((JP => void 0 !== PP.hudElements[JP] || PP.hudLocked.includes(JP))))), sP = (0, fP.useCallback)((PP => {
-          JP(PP), (0, aP.R)(PP) && AP(!0)
-        }), [JP]);
+        t: ee
+      } = (0, le.F)(), Qe = (0, Fe.cb)(), {
+        clientEscMenuOptions: je
+      } = (0, oe.n)(["clientEscMenuOptions"]), ae = (0, ge.e)(), Re = Qe.hudLayouts[ae], [ne, Ye] = (0, Me.useState)(null), {
+        rowIconsOpen: Ke,
+        onRowIconsOpen: ie,
+        select: we
+      } = function(ee, Qe) {
+        const [je, le] = (0, Me.useState)((() => Fe.G.some((Qe => void 0 !== ee.hudElements[Qe] || ee.hudLocked.includes(Qe))))), ae = (0, Me.useCallback)((ee => {
+          Qe(ee), (0, Fe.O)(ee) && le(!0)
+        }), [Qe]);
         return {
-          rowIconsOpen: RP,
-          onRowIconsOpen: AP,
-          select: sP
+          rowIconsOpen: je,
+          onRowIconsOpen: le,
+          select: ae
         }
-      }(SP, lP), [zP, pP] = (0, fP.useState)([]), [xP, LP] = (0, fP.useState)(null), [HP, ZP] = HJ(), DP = (0, fP.useCallback)(((PP, JP, RP) => {
-        pP(JP), ZP(RP);
-        const AP = Object.keys(PP);
-        LP((PP => (null === PP || void 0 === PP ? void 0 : PP.size) === AP.length && AP.every((JP => PP.has(JP))) ? PP : new Set(AP)))
-      }), [ZP]), {
-        gameState: hP
-      } = (0, IP.q)(["gameState"]), iP = (0, DR.j)(), mP = (0, TR.q)(), [OP] = (0, fP.useState)((() => {
-        var PP, JP, RP, AP;
-        return "inGame" === hP ? (0, JJ.A)(document, iP, {
-          rightOfCamera: null !== (PP = null === (JP = mP.rightOfCamera) || void 0 === JP ? void 0 : JP.icon) && void 0 !== PP ? PP : null,
-          leftEnd: null !== (RP = null === (AP = mP.leftEnd) || void 0 === AP ? void 0 : AP.icon) && void 0 !== RP ? RP : null
-        }) : JJ.e
-      })), rP = (0, fP.useRef)(null), oP = (0, fP.useRef)(null), NP = function(PP) {
-        const [JP, RP] = (0, fP.useState)((() => .4 * window.innerHeight));
-        return (0, fP.useLayoutEffect)((() => {
-          var JP;
-          const AP = null === (JP = PP.current) || void 0 === JP ? void 0 : JP.closest(".SettingsMenuRight");
-          if (!AP) return;
-          const fP = () => {
-            const PP = AP.clientHeight < rR ? .4 : .5;
-            RP(Math.max(80, AP.clientHeight * PP - 24))
+      }(Re, Ye), [fe, Ne] = (0, Me.useState)([]), [Pe, me] = (0, Me.useState)(null), [pe, ce] = pQ(), Se = (0, Me.useCallback)(((ee, Qe, je) => {
+        Ne(Qe), ce(je);
+        const le = Object.keys(ee);
+        me((ee => (null === ee || void 0 === ee ? void 0 : ee.size) === le.length && le.every((Qe => ee.has(Qe))) ? ee : new Set(le)))
+      }), [ce]), {
+        gameState: Ge
+      } = (0, oe.n)(["gameState"]), te = (0, Sj.l)(), ze = (0, hj.p)(), [Le] = (0, Me.useState)((() => {
+        var ee, Qe, je, le;
+        return "inGame" === Ge ? (0, QQ.B)(document, te, {
+          rightOfCamera: null !== (ee = null === (Qe = ze.rightOfCamera) || void 0 === Qe ? void 0 : Qe.icon) && void 0 !== ee ? ee : null,
+          leftEnd: null !== (je = null === (le = ze.leftEnd) || void 0 === le ? void 0 : le.icon) && void 0 !== je ? je : null
+        }) : QQ.d
+      })), Te = (0, Me.useRef)(null), qe = (0, Me.useRef)(null), Je = function(ee) {
+        const [Qe, je] = (0, Me.useState)((() => .4 * window.innerHeight));
+        return (0, Me.useLayoutEffect)((() => {
+          var Qe;
+          const le = null === (Qe = ee.current) || void 0 === Qe ? void 0 : Qe.closest(".SettingsMenuRight");
+          if (!le) return;
+          const Me = () => {
+            const ee = le.clientHeight < Tj ? .4 : .5;
+            je(Math.max(80, le.clientHeight * ee - 24))
           };
-          fP();
-          const sP = new ResizeObserver(fP);
-          return sP.observe(AP), () => {
-            sP.disconnect()
+          Me();
+          const ae = new ResizeObserver(Me);
+          return ae.observe(le), () => {
+            ae.disconnect()
           }
-        }), [PP]), JP
-      }(oP), cP = (0, nR.p)(RP.joystickMode), FP = RP.touchActionButtons, kP = (0, fP.useMemo)((() => (0, JJ.w)(OP, FP)), [OP, FP]), qP = (0, fP.useMemo)((() => new Set((0, JJ.v)(OP, FP).map((PP => JJ.i[PP])))), [OP, FP]);
-      (0, fP.useEffect)((() => {
-        (0, TP.reportAnalyticsClick)({
+        }), [ee]), Qe
+      }(qe), We = (0, vj.s)(je.joystickMode), Ce = je.touchActionButtons, ye = (0, Me.useMemo)((() => (0, QQ.z)(Le, Ce)), [Le, Ce]), Ie = (0, Me.useMemo)((() => new Set((0, QQ.w)(Le, Ce).map((ee => QQ.h[ee])))), [Le, Ce]);
+      (0, Me.useEffect)((() => {
+        (0, he.reportAnalyticsClick)({
           id: "hud_layout.open"
         })
       }), []);
-      const [eP, dP] = (0, fP.useState)(!1), [QP, CP] = (0, fP.useState)(!1), MP = (0, fP.useRef)(null);
-      (0, gR.c)(MP, !QP);
-      const [UP, tP] = (0, fP.useState)(!1), bP = (0, fP.useCallback)((() => {
-        tP(!1)
-      }), []), EP = (0, fP.useMemo)((() => new Set(SP.hudLocked)), [SP.hudLocked]), uP = PP => {
-        var JP, RP;
-        const AP = (0, aP.o)(),
-          fP = PP(AP);
-        (0, aP.bb)(null !== (JP = null === (RP = rP.current) || void 0 === RP ? void 0 : RP.keepLocks(AP, fP)) && void 0 !== JP ? JP : fP)
-      }, PJ = (PP, JP) => {
-        uP((RP => (0, aP.gb)(RP, sP, PP, JP)))
-      }, RJ = (PP, JP, RP) => {
-        PJ(PP, {
-          dx: JP,
-          dy: RP
-        }), (0, TP.reportAnalyticsClick)({
+      const [He, se] = (0, Me.useState)(!1), [ke, Oe] = (0, Me.useState)(!1), Xe = (0, Me.useRef)(null);
+      (0, Kj.d)(Xe, !ke);
+      const [xe, Ee] = (0, Me.useState)(!1), Ve = (0, Me.useCallback)((() => {
+        Ee(!1)
+      }), []), Ze = (0, Me.useMemo)((() => new Set(Re.hudLocked)), [Re.hudLocked]), De = ee => {
+        var Qe, je;
+        const le = (0, Fe.q)(),
+          Me = ee(le);
+        (0, Fe.Z)(null !== (Qe = null === (je = Te.current) || void 0 === je ? void 0 : je.keepLocks(le, Me)) && void 0 !== Qe ? Qe : Me)
+      }, eQ = (ee, Qe) => {
+        De((je => (0, Fe.gb)(je, ae, ee, Qe)))
+      }, jQ = (ee, Qe, je) => {
+        eQ(ee, {
+          dx: Qe,
+          dy: je
+        }), (0, he.reportAnalyticsClick)({
           id: "hud_layout.edit",
-          value: `move:${PP}`
+          value: `move:${ee}`
         })
-      }, AJ = (PP, JP) => {
-        uP((RP => (0, aP.jb)(RP, sP, PP, JP)))
-      }, fJ = PP => {
-        const JP = XP.g[PP];
-        return (JP.move || JP.scale) && ("joystick" !== PP || cP) && !(0, VP.w)(PP, SP.hudElements[PP])
-      }, sJ = PP => XP.g[PP].move && ("joystick" !== PP || cP) && !EP.has(PP), SJ = new Set(XP.i.map((PP => PP.id)).filter((PP => {
-        const JP = (0, aP.R)(PP) && !OP.rowIcons.includes(PP) || aP.v[PP].hiddenByDefault && !(0, JJ.t)(OP, PP);
-        return null === xP || xP.has(PP) || (0, aP.u)(SP.hudElements, PP) && !JP
-      }))), GJ = {
-        present: SJ,
-        actionButtons: FP,
-        keyNames: kP,
-        scaleCaps: HP,
-        sizeBesidePreview: eP,
-        elements: SP.hudElements,
-        selected: GP,
-        onSelect: yP,
-        rowIconsOpen: gP,
-        onRowIconsOpen: jP,
-        onScalePreview: (PP, JP) => {
-          var RP;
-          null === (RP = rP.current) || void 0 === RP || RP.setScale(PP, JP)
+      }, lQ = (ee, Qe) => {
+        De((je => (0, Fe.ib)(je, ae, ee, Qe)))
+      }, MQ = ee => {
+        const Qe = Ue.h[ee];
+        return (Qe.move || Qe.scale) && ("joystick" !== ee || We) && !(0, ue.y)(ee, Re.hudElements[ee])
+      }, aQ = ee => Ue.h[ee].move && ("joystick" !== ee || We) && !Ze.has(ee), RQ = new Set(Ue.l.map((ee => ee.id)).filter((ee => {
+        const Qe = (0, Fe.O)(ee) && !Le.rowIcons.includes(ee) || Fe.x[ee].hiddenByDefault && !(0, QQ.v)(Le, ee);
+        return null === Pe || Pe.has(ee) || (0, Fe.w)(Re.hudElements, ee) && !Qe
+      }))), nQ = {
+        present: RQ,
+        actionButtons: Ce,
+        keyNames: ye,
+        scaleCaps: pe,
+        sizeBesidePreview: He,
+        elements: Re.hudElements,
+        selected: ne,
+        onSelect: we,
+        rowIconsOpen: Ke,
+        onRowIconsOpen: ie,
+        onScalePreview: (ee, Qe) => {
+          var je;
+          null === (je = Te.current) || void 0 === je || je.setScale(ee, Qe)
         },
-        onScale: (PP, JP) => {
-          PJ(PP, {
-            scale: JP
-          }), (0, TP.reportAnalyticsClick)({
+        onScale: (ee, Qe) => {
+          eQ(ee, {
+            scale: Qe
+          }), (0, he.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `size:${PP}`
+            value: `size:${ee}`
           })
         },
-        onHidden: (PP, JP) => {
-          PJ(PP, {
-            hidden: JP
-          }), (0, TP.reportAnalyticsClick)({
+        onHidden: (ee, Qe) => {
+          eQ(ee, {
+            hidden: Qe
+          }), (0, he.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `${JP?"hide":"show"}:${PP}`
+            value: `${Qe?"hide":"show"}:${ee}`
           })
         },
-        onReset: PP => {
-          PJ(PP, aP.e)
+        onReset: ee => {
+          eQ(ee, Fe.d)
         },
-        locked: EP,
-        lockable: fJ,
-        onLocked: AJ,
-        note: (JP, RP) => {
-          const AP = RP && zP.length > 0 ? PP("hudLayout:overlapsNote", {
-            names: (0, XP.o)(zP, FP, PP, kP)
+        locked: Ze,
+        lockable: MQ,
+        onLocked: lQ,
+        note: (Qe, je) => {
+          const le = je && fe.length > 0 ? ee("hudLayout:overlapsNote", {
+            names: (0, Ue.y)(fe, Ce, ee, ye)
           }) : null;
-          if (RP && KP(JP, cP)) return (0, nP.jsxs)(nP.Fragment, {
-            children: [AP && (0, nP.jsx)("span", {
-              children: AP
-            }), (0, nP.jsx)("span", {
-              children: PP("hudLayout:floatingJoystickNote")
-            }), !eP && (0, nP.jsx)(BP, {})]
+          if (je && be(Qe, We)) return (0, ve.jsxs)(ve.Fragment, {
+            children: [le && (0, ve.jsx)("span", {
+              children: le
+            }), (0, ve.jsx)("span", {
+              children: ee("hudLayout:floatingJoystickNote")
+            }), !He && (0, ve.jsx)(de, {})]
           });
-          if (AP) return AP;
-          const fP = RP && EP.has(JP) ? PP("hudLayout:lockedNote") : null,
-            sP = RP && qP.has(JP) ? PP("hudLayout:contextSlotNote") : null;
-          if (fP || sP) return (0, nP.jsxs)(nP.Fragment, {
-            children: [fP && (0, nP.jsx)("span", {
-              children: fP
-            }), sP && (0, nP.jsx)("span", {
-              children: sP
+          if (le) return le;
+          const Me = je && Ze.has(Qe) ? ee("hudLayout:lockedNote") : null,
+            ae = je && Ie.has(Qe) ? ee("hudLayout:contextSlotNote") : null;
+          if (Me || ae) return (0, ve.jsxs)(ve.Fragment, {
+            children: [Me && (0, ve.jsx)("span", {
+              children: Me
+            }), ae && (0, ve.jsx)("span", {
+              children: ae
             })]
           });
-          if (RP && (0, VP.w)(JP, SP.hudElements[JP]) && sJ(JP)) return PP("hudLayout:rowIconNote");
-          const GP = mR[JP];
-          return RP && GP ? PP(GP) : (0, XP.s)(JP) && (0, aP.u)(SP.hudElements, JP) ? PP("hudLayout:inventoryHiddenNote", {
-            name: (0, XP.r)(JP, FP, PP, kP)
+          if (je && (0, ue.y)(Qe, Re.hudElements[Qe]) && aQ(Qe)) return ee("hudLayout:rowIconNote");
+          const ne = zj[Qe];
+          return je && ne ? ee(ne) : (0, Ue.F)(Qe) && (0, Fe.w)(Re.hudElements, Qe) ? ee("hudLayout:inventoryHiddenNote", {
+            name: (0, Ue.B)(Qe, Ce, ee, ye)
           }) : null
         }
       };
-      return (0, nP.jsxs)("div", {
-        ref: oP,
+      return (0, ve.jsxs)("div", {
+        ref: qe,
         className: "HudLayoutSettings",
-        children: [(0, nP.jsxs)("div", {
-          ref: MP,
+        children: [(0, ve.jsxs)("div", {
+          ref: Xe,
           className: "HudLayoutBody",
-          children: [(0, nP.jsx)("div", {
+          children: [(0, ve.jsx)("div", {
             className: "HudLayoutOrientation",
-            children: PP("landscape" === sP ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
-          }), (0, nP.jsx)(ZR, {
+            children: ee("landscape" === ae ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
+          }), (0, ve.jsx)(cj, {
             preview: {
-              layout: JP,
-              orientation: sP,
-              selected: GP,
-              onSelect: yP,
-              onMove: RJ,
-              canMove: sJ,
-              actionButtons: FP,
-              joystickFixed: cP,
-              presence: OP,
-              keyNames: kP,
-              maxHeight: NP,
-              apiRef: rP,
-              onMeasured: DP,
-              onReady: CP,
-              lockable: fJ
+              layout: Qe,
+              orientation: ae,
+              selected: ne,
+              onSelect: we,
+              onMove: jQ,
+              canMove: aQ,
+              actionButtons: Ce,
+              joystickFixed: We,
+              presence: Le,
+              keyNames: ye,
+              maxHeight: Je,
+              apiRef: Te,
+              onMeasured: Se,
+              onReady: Oe,
+              lockable: MQ
             },
             quick: {
-              layout: SP,
-              actionButtons: FP,
-              keyNames: kP,
-              scaleCaps: HP,
-              overlaps: zP,
-              onScale: GJ.onScale,
-              onHidden: GJ.onHidden,
-              onReset: GJ.onReset,
-              locked: EP,
-              lockable: fJ,
-              onLocked: AJ
+              layout: Re,
+              actionButtons: Ce,
+              keyNames: ye,
+              scaleCaps: pe,
+              overlaps: fe,
+              onScale: nQ.onScale,
+              onHidden: nQ.onHidden,
+              onReset: nQ.onReset,
+              locked: Ze,
+              lockable: MQ,
+              onLocked: lQ
             },
             onFullScreen: () => {
-              tP(!0)
+              Ee(!0)
             },
-            resting: UP,
-            onSidePanel: dP
-          }), UP && (0, nP.jsx)(vR, {
-            layout: JP,
-            orientation: sP,
-            selected: GP,
-            onSelect: yP,
-            onMove: RJ,
-            canMove: sJ,
-            actionButtons: FP,
-            joystickFixed: cP,
-            presence: OP,
-            keyNames: kP,
-            onScale: GJ.onScale,
-            onHidden: GJ.onHidden,
-            onReset: GJ.onReset,
-            locked: EP,
-            lockable: fJ,
-            onLocked: AJ,
-            apiRef: rP,
-            onClose: bP
-          }), (0, nP.jsx)(WR, {
-            safe: SP.hudSafe,
-            onCommit: PP => {
-              uP((JP => (0, aP.nb)(JP, sP, PP)))
+            resting: xe,
+            onSidePanel: se
+          }), xe && (0, ve.jsx)(Aj, {
+            layout: Qe,
+            orientation: ae,
+            selected: ne,
+            onSelect: we,
+            onMove: jQ,
+            canMove: aQ,
+            actionButtons: Ce,
+            joystickFixed: We,
+            presence: Le,
+            keyNames: ye,
+            onScale: nQ.onScale,
+            onHidden: nQ.onHidden,
+            onReset: nQ.onReset,
+            locked: Ze,
+            lockable: MQ,
+            onLocked: lQ,
+            apiRef: Te,
+            onClose: Ve
+          }), (0, ve.jsx)(Bj, {
+            safe: Re.hudSafe,
+            onCommit: ee => {
+              De((Qe => (0, Fe.kb)(Qe, ae, ee)))
             },
-            onPreview: PP => {
-              var JP;
-              null === (JP = rP.current) || void 0 === JP || JP.setSafe(PP)
+            onPreview: ee => {
+              var Qe;
+              null === (Qe = Te.current) || void 0 === Qe || Qe.setSafe(ee)
             }
-          }), (0, nP.jsx)(vP.c, {
-            label: PP("hudLayout:snapCentre"),
-            checked: JP.hudSnapCentre,
-            onClick: PP => {
-              (0, aP.$)(PP)
+          }), (0, ve.jsx)(Ae.d, {
+            label: ee("hudLayout:snapCentre"),
+            checked: Qe.hudSnapCentre,
+            onClick: ee => {
+              (0, Fe.Y)(ee)
             },
-            circleInfoText: PP("hudLayout:snapCentreInfo")
-          }), (0, nP.jsx)(HR, {
-            ...GJ
-          }), (0, nP.jsx)(vP.d, {
-            label: PP("hudLayout:shape"),
-            options: aP.N.map((JP => ({
-              value: JP,
-              label: PP(`hudLayout:shape_${JP}`)
+            circleInfoText: ee("hudLayout:snapCentreInfo")
+          }), (0, ve.jsx)(pj, {
+            ...nQ
+          }), (0, ve.jsx)(Ae.h, {
+            label: ee("hudLayout:shape"),
+            options: Fe.H.map((Qe => ({
+              value: Qe,
+              label: ee(`hudLayout:shape_${Qe}`)
             }))),
-            value: JP.hudShape,
-            onChange: PP => {
-              uP((JP => ({
-                ...JP,
-                hudShape: PP
-              }))), (0, TP.reportAnalyticsClick)({
+            value: Qe.hudShape,
+            onChange: ee => {
+              De((Qe => ({
+                ...Qe,
+                hudShape: ee
+              }))), (0, he.reportAnalyticsClick)({
                 id: "hud_layout.shape",
-                value: PP
+                value: ee
               })
             }
-          }), (0, nP.jsx)(vP.h, {
-            name: PP("hudLayout:opacity"),
-            min: aP.g,
+          }), (0, ve.jsx)(Ae.i, {
+            name: ee("hudLayout:opacity"),
+            min: Fe.g,
             max: 1,
             step: .05,
-            initValue: JP.hudKeyOpacity,
-            format: PP => `${Math.round(100*PP)}%`,
-            circleInfoText: PP("hudLayout:opacityInfo"),
-            onChange: PP => {
-              var JP;
-              null === (JP = rP.current) || void 0 === JP || JP.setKeyStyle({
-                hudKeyOpacity: PP
+            initValue: Qe.hudKeyOpacity,
+            format: ee => `${Math.round(100*ee)}%`,
+            circleInfoText: ee("hudLayout:opacityInfo"),
+            onChange: ee => {
+              var Qe;
+              null === (Qe = Te.current) || void 0 === Qe || Qe.setKeyStyle({
+                hudKeyOpacity: ee
               })
             },
-            onChangeComplete: PP => {
-              (0, aP.Y)(PP), (0, TP.reportAnalyticsClick)({
+            onChangeComplete: ee => {
+              (0, Fe.X)(ee), (0, he.reportAnalyticsClick)({
                 id: "hud_layout.edit",
                 value: "opacity"
               })
             }
-          }), (0, nP.jsx)(pR, {
-            colour: JP.hudKeyColour,
-            previewApi: rP
+          }), (0, ve.jsx)(Nj, {
+            colour: Qe.hudKeyColour,
+            previewApi: Te
           })]
-        }), (0, nP.jsx)(wP.J, {
+        }), (0, ve.jsx)(re.T, {
           className: "HudLayoutResetAll",
           analyticsClick: {
             id: "hud_layout.reset_all"
           },
           onClick: () => {
             !async function() {
-              const PP = WP.NotificationProvider.showPromptPopup({
+              const ee = Be.NotificationProvider.showPromptPopup({
                 title: "hudLayout:resetAllTitle",
                 subtitle: "hudLayout:resetAllSubtitle",
                 confirmText: "hudLayout:resetAllConfirm",
                 cancelText: "general:cancel",
                 destructive: !0
               });
-              !0 === await PP.getResult() && (0, aP.S)()
+              !0 === await ee.getResult() && (0, Fe.Q)()
             }()
           },
-          children: PP("hudLayout:resetAll")
+          children: ee("hudLayout:resetAll")
         })]
       })
     }
-    const rR = 350;
-    const XR = [function() {
+    const Tj = 350;
+    const Uj = [function() {
       const {
-        t: PP
-      } = (0, AP.A)(), [JP, RP] = (0, fP.useState)(!1), sP = (0, fP.useRef)(null);
-      return (0, fP.useEffect)((() => {
-        var PP;
-        JP && (null === (PP = sP.current) || void 0 === PP || PP.scrollIntoView({
+        t: ee
+      } = (0, le.F)(), [Qe, je] = (0, Me.useState)(!1), ae = (0, Me.useRef)(null);
+      return (0, Me.useEffect)((() => {
+        var ee;
+        Qe && (null === (ee = ae.current) || void 0 === ee || ee.scrollIntoView({
           block: "start",
           behavior: "smooth"
         }))
-      }), [JP]), (0, nP.jsxs)("div", {
+      }), [Qe]), (0, ve.jsxs)("div", {
         className: "HudLayoutSection",
-        children: [(0, nP.jsx)(mP.d, {
-          ref: sP,
+        children: [(0, ve.jsx)(ze.c, {
+          ref: ae,
           icon: "arrows-up-down-left-right",
-          title: PP("hudLayout:title"),
-          sub: PP("hudLayout:entrySub"),
-          expanded: JP,
+          title: ee("hudLayout:title"),
+          sub: ee("hudLayout:entrySub"),
+          expanded: Qe,
           onClick: () => {
-            RP(!JP)
+            je(!Qe)
           }
-        }), JP && (0, nP.jsx)(OR, {})]
+        }), Qe && (0, ve.jsx)(Lj, {})]
       })
     }, function() {
       const {
-        t: PP
-      } = (0, AP.A)(), {
-        gameState: JP
-      } = (0, IP.q)(["gameState"]), RP = (0, hP.k)((0, yP.j)("runningSpeed"), (0, yP.j)("walkingSpeed")), fP = !(0, aP.u)((0, YP.g)().hudElements, "sprint");
-      return "inGame" !== JP || RP ? (0, nP.jsx)(vP.c, {
-        label: PP("touchSettings:sprintKey"),
-        checked: fP,
-        onClick: PP => {
-          (0, aP.U)("sprint", !PP), (0, TP.reportAnalyticsClick)({
+        t: ee
+      } = (0, le.F)(), {
+        gameState: Qe
+      } = (0, oe.n)(["gameState"]), je = (0, Ge.h)((0, we.k)("runningSpeed"), (0, we.k)("walkingSpeed")), Me = !(0, Fe.w)((0, ge.d)().hudElements, "sprint");
+      return "inGame" !== Qe || je ? (0, ve.jsx)(Ae.d, {
+        label: ee("touchSettings:sprintKey"),
+        checked: Me,
+        onClick: ee => {
+          (0, Fe.S)("sprint", !ee), (0, he.reportAnalyticsClick)({
             id: "touch_settings.sprint_key",
-            value: PP ? "show" : "hide"
+            value: ee ? "show" : "hide"
           })
         },
-        circleInfoText: PP("touchSettings:sprintKeyInfo")
+        circleInfoText: ee("touchSettings:sprintKeyInfo")
       }) : null
     }, function() {
       const {
-        t: PP
-      } = (0, AP.A)(), {
-        joystickMode: JP,
-        touchSpeedCurve: RP,
-        autorun: fP,
-        jumpLock: sP,
-        touchEdgeGuard: SP
-      } = (0, IP.q)(["clientEscMenuOptions"]).clientEscMenuOptions;
-      return (0, nP.jsxs)(nP.Fragment, {
-        children: [(0, nP.jsx)(vP.d, {
-          label: PP("settingsMenu:joystick"),
-          options: ZP.Mb.map((JP => ({
-            value: JP,
-            label: PP(DP[JP])
+        t: ee
+      } = (0, le.F)(), {
+        joystickMode: Qe,
+        touchSpeedCurve: je,
+        autorun: Me,
+        jumpLock: ae,
+        touchEdgeGuard: Re
+      } = (0, oe.n)(["clientEscMenuOptions"]).clientEscMenuOptions;
+      return (0, ve.jsxs)(ve.Fragment, {
+        children: [(0, ve.jsx)(Ae.h, {
+          label: ee("settingsMenu:joystick"),
+          options: ce.Fb.map((Qe => ({
+            value: Qe,
+            label: ee(Se[Qe])
           }))),
-          value: JP,
-          onChange: PP => {
-            IP.e.setClientEscMenuOptions({
-              joystickMode: PP
+          value: Qe,
+          onChange: ee => {
+            oe.d.setClientEscMenuOptions({
+              joystickMode: ee
             })
           },
-          circleInfoText: PP("settingsMenu:joystickInfo")
-        }), (0, nP.jsx)(vP.c, {
-          label: PP("settingsMenu:preciseWalking"),
-          checked: RP,
-          onClick: PP => {
-            IP.e.setClientEscMenuOptions({
-              touchSpeedCurve: PP
+          circleInfoText: ee("settingsMenu:joystickInfo")
+        }), (0, ve.jsx)(Ae.d, {
+          label: ee("settingsMenu:preciseWalking"),
+          checked: je,
+          onClick: ee => {
+            oe.d.setClientEscMenuOptions({
+              touchSpeedCurve: ee
             })
           },
-          circleInfoText: PP("settingsMenu:preciseWalkingInfo")
-        }), (0, nP.jsx)(vP.c, {
-          label: PP("settingsMenu:autoRun"),
-          checked: fP,
-          onClick: PP => {
-            IP.e.setClientEscMenuOptions({
-              autorun: PP
+          circleInfoText: ee("settingsMenu:preciseWalkingInfo")
+        }), (0, ve.jsx)(Ae.d, {
+          label: ee("settingsMenu:autoRun"),
+          checked: Me,
+          onClick: ee => {
+            oe.d.setClientEscMenuOptions({
+              autorun: ee
             })
           },
-          circleInfoText: PP("settingsMenu:autoRunInfo")
-        }), (0, nP.jsx)(vP.c, {
-          label: PP("settingsMenu:jumpLock"),
-          checked: sP,
-          onClick: PP => {
-            IP.e.setClientEscMenuOptions({
-              jumpLock: PP
+          circleInfoText: ee("settingsMenu:autoRunInfo")
+        }), (0, ve.jsx)(Ae.d, {
+          label: ee("settingsMenu:jumpLock"),
+          checked: ae,
+          onClick: ee => {
+            oe.d.setClientEscMenuOptions({
+              jumpLock: ee
             })
           },
-          circleInfoText: PP("settingsMenu:jumpLockInfo")
-        }), (0, nP.jsx)(vP.c, {
-          label: PP("touchSettings:stopAtEdges"),
-          checked: SP,
-          onClick: PP => {
-            IP.e.setClientEscMenuOptions({
-              touchEdgeGuard: PP
+          circleInfoText: ee("settingsMenu:jumpLockInfo")
+        }), (0, ve.jsx)(Ae.d, {
+          label: ee("touchSettings:stopAtEdges"),
+          checked: Re,
+          onClick: ee => {
+            oe.d.setClientEscMenuOptions({
+              touchEdgeGuard: ee
             })
           },
-          circleInfoText: PP("touchSettings:stopAtEdgesInfo")
+          circleInfoText: ee("touchSettings:stopAtEdgesInfo")
         })]
       })
     }, function() {
-      return (0, nP.jsx)(HP.b, {})
+      return (0, ve.jsx)(pe.e, {})
     }, function() {
       const {
-        t: PP
-      } = (0, AP.A)(), {
-        clientEscMenuOptions: JP
-      } = (0, IP.q)(["clientEscMenuOptions"]);
-      return (0, iP.e)() ? (0, nP.jsx)(vP.c, {
-        label: PP("settingsMenu:vibration"),
-        checked: JP.vibration,
-        onClick: PP => {
-          IP.e.setClientEscMenuOptions({
-            vibration: PP
+        t: ee
+      } = (0, le.F)(), {
+        clientEscMenuOptions: Qe
+      } = (0, oe.n)(["clientEscMenuOptions"]);
+      return (0, te.c)() ? (0, ve.jsx)(Ae.d, {
+        label: ee("settingsMenu:vibration"),
+        checked: Qe.vibration,
+        onClick: ee => {
+          oe.d.setClientEscMenuOptions({
+            vibration: ee
           })
         },
-        circleInfoText: PP("settingsMenu:vibrationInfo")
+        circleInfoText: ee("settingsMenu:vibrationInfo")
       }) : null
     }];
 
-    function oR() {
-      return (0, nP.jsx)(nP.Fragment, {
-        children: XR.map(((PP, JP) => (0, nP.jsx)(PP, {}, JP)))
+    function qj() {
+      return (0, ve.jsx)(ve.Fragment, {
+        children: Uj.map(((ee, Qe) => (0, ve.jsx)(ee, {}, Qe)))
       })
     }
-    var NR = RP(11127),
-      cR = RP(11125),
-      FR = RP(2078);
+    var Jj = je(11114),
+      Wj = je(11105),
+      Cj = je(2052);
 
-    function kR() {
+    function yj() {
       const {
-        t: PP
-      } = (0, AP.A)(), JP = (0, NR.m)(), RP = cR.d.filter((PP => void 0 !== JP[PP])).length;
-      return (0, nP.jsx)("div", {
+        t: ee
+      } = (0, le.F)(), Qe = (0, Jj.p)(), je = Wj.g.filter((ee => void 0 !== Qe[ee])).length;
+      return (0, ve.jsx)("div", {
         className: "ControlsContainer QuickChatPhrasesSection",
-        children: (0, nP.jsxs)(KR, {
-          title: PP("quickChat:settingsTitle"),
+        children: (0, ve.jsxs)(bj, {
+          title: ee("quickChat:settingsTitle"),
           defaultOpen: !1,
-          children: [cR.d.map(((PP, RP) => (0, nP.jsx)(qR, {
-            phraseKey: PP,
-            number: RP + 1,
-            custom: JP[PP]
-          }, PP))), RP > 1 && (0, nP.jsx)(wP.J, {
+          children: [Wj.g.map(((ee, je) => (0, ve.jsx)(Ij, {
+            phraseKey: ee,
+            number: je + 1,
+            custom: Qe[ee]
+          }, ee))), je > 1 && (0, ve.jsx)(re.T, {
             className: "QuickChatPhrasesResetAll",
-            onClick: NR.i,
-            children: PP("quickChat:resetAll")
+            onClick: Jj.g,
+            children: ee("quickChat:resetAll")
           })]
         })
       })
     }
 
-    function qR(PP) {
+    function Ij(ee) {
       let {
-        phraseKey: JP,
-        number: RP,
-        custom: sP
-      } = PP;
+        phraseKey: Qe,
+        number: je,
+        custom: ae
+      } = ee;
       const {
-        t: SP
-      } = (0, AP.A)(), GP = SP(JP), lP = null !== sP && void 0 !== sP ? sP : GP, IP = (0, fP.useRef)(null);
-      return (0, fP.useEffect)((() => {
-        const PP = IP.current;
+        t: Re
+      } = (0, le.F)(), ne = Re(Qe), Ye = null !== ae && void 0 !== ae ? ae : ne, oe = (0, Me.useRef)(null);
+      return (0, Me.useEffect)((() => {
+        const ee = oe.current;
         return () => {
-          var RP;
-          PP && (null !== (RP = (0, NR.e)()[JP]) && void 0 !== RP ? RP : GP) === lP && (0, NR.l)(JP, PP.value, GP)
+          var je;
+          ee && (null !== (je = (0, Jj.e)()[Qe]) && void 0 !== je ? je : ne) === Ye && (0, Jj.m)(Qe, ee.value, ne)
         }
-      }), [JP, GP, lP]), (0, nP.jsxs)("div", {
+      }), [Qe, ne, Ye]), (0, ve.jsxs)("div", {
         className: "ControlRow QuickChatPhraseRow",
-        children: [(0, nP.jsx)(FR.b, {
-          domRef: IP,
+        children: [(0, ve.jsx)(Cj.b, {
+          domRef: oe,
           className: "QuickChatPhraseInput",
-          defaultValue: lP,
-          maxLength: PJ.Fd,
-          ariaLabel: SP("quickChat:phraseNumber", {
-            number: RP
+          defaultValue: Ye,
+          maxLength: eQ.nd,
+          ariaLabel: Re("quickChat:phraseNumber", {
+            number: je
           }),
           onEnter: () => {
-            var PP;
-            null === (PP = IP.current) || void 0 === PP || PP.blur()
+            var ee;
+            null === (ee = oe.current) || void 0 === ee || ee.blur()
           },
           onBlur: () => {
-            var PP;
-            const RP = IP.current;
-            RP && ((0, NR.l)(JP, RP.value, GP), RP.value = null !== (PP = (0, NR.e)()[JP]) && void 0 !== PP ? PP : GP)
+            var ee;
+            const je = oe.current;
+            je && ((0, Jj.m)(Qe, je.value, ne), je.value = null !== (ee = (0, Jj.e)()[Qe]) && void 0 !== ee ? ee : ne)
           }
-        }, lP), (0, nP.jsx)(wP.O, {
+        }, Ye), (0, ve.jsx)(re.$, {
           className: "QuickChatPhraseReset",
-          disabled: void 0 === sP,
-          ariaLabel: SP("quickChat:resetPhrase", {
-            number: RP
+          disabled: void 0 === ae,
+          ariaLabel: Re("quickChat:resetPhrase", {
+            number: je
           }),
           onClick: () => {
-            (0, NR.j)(JP)
+            (0, Jj.i)(Qe)
           },
-          children: (0, nP.jsx)(rP.b, {
+          children: (0, ve.jsx)(Te.e, {
             name: "rotate-left"
           })
         })]
       })
     }
-    var eR = RP(5941);
+    var Hj = je(5913);
 
-    function dR() {
+    function sj() {
       const {
-        t: PP
-      } = (0, AP.A)(), {
-        isTouchScreen: JP,
-        clientEscMenuOptions: RP,
-        gameState: SP
-      } = (0, IP.q)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), GP = (0, yP.j)("ezBridging"), lP = (0, yP.j)("ezTowering"), pP = "inGame" !== SP || !0 === GP, xP = (0, zP.i)(), HP = null !== xP && ("inGame" !== SP || !0 === lP), [, ZP] = (0, fP.useReducer)((PP => PP + 1), 0), DP = (0, LP.e)(), [TP, hP] = (0, fP.useState)(eR.g);
-      return (0, nP.jsxs)("div", {
+        t: ee
+      } = (0, le.F)(), {
+        isTouchScreen: Qe,
+        clientEscMenuOptions: je,
+        gameState: Re
+      } = (0, oe.n)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), ne = (0, we.k)("ezBridging"), Ye = (0, we.k)("ezTowering"), Ne = "inGame" !== Re || !0 === ne, Pe = (0, fe.i)(), pe = null !== Pe && ("inGame" !== Re || !0 === Ye), [, ce] = (0, Me.useReducer)((ee => ee + 1), 0), Se = (0, me.f)(), [he, Ge] = (0, Me.useState)(Hj.i);
+      return (0, ve.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [DP && (0, nP.jsxs)("div", {
+        children: [Se && (0, ve.jsxs)("div", {
           className: "SettingBox SettingBoxWithButton",
-          children: [(0, nP.jsx)("div", {
-            children: PP("controller:settingsControlsNote")
-          }), (0, nP.jsx)(wP.O, {
+          children: [(0, ve.jsx)("div", {
+            children: ee("controller:settingsControlsNote")
+          }), (0, ve.jsx)(re.$, {
             onClick: () => {
-              IP.e.set({
+              oe.d.set({
                 openSettingsCategory: "controller"
               })
             },
-            children: PP("controller:settingsOpenController")
+            children: ee("controller:settingsOpenController")
           })]
-        }), (0, gP.isTouchscreen)() && !(0, gP.isMobile)() ? (0, nP.jsx)(nP.Fragment, {
-          children: (0, nP.jsx)(vP.c, {
-            label: PP("settingsMenu:useTouchControls"),
-            checked: TP,
-            onClick: PP => {
-              (0, eR.c)(PP), hP(PP)
+        }), (0, Ke.isTouchscreen)() && !(0, Ke.isMobile)() ? (0, ve.jsx)(ve.Fragment, {
+          children: (0, ve.jsx)(Ae.d, {
+            label: ee("settingsMenu:useTouchControls"),
+            checked: he,
+            onClick: ee => {
+              (0, Hj.e)(ee), Ge(ee)
             }
           })
-        }) : null, JP && (0, nP.jsx)(oR, {}), (JP || DP) && (0, nP.jsx)(kR, {}), pP && (0, nP.jsx)(vP.c, {
-          label: PP("settingsMenu:ezBridging"),
-          checked: RP.ezBridging,
-          onClick: PP => {
-            IP.e.setClientEscMenuOptions({
-              ezBridging: PP
+        }) : null, Qe && (0, ve.jsx)(qj, {}), (Qe || Se) && (0, ve.jsx)(yj, {}), Ne && (0, ve.jsx)(Ae.d, {
+          label: ee("settingsMenu:ezBridging"),
+          checked: je.ezBridging,
+          onClick: ee => {
+            oe.d.setClientEscMenuOptions({
+              ezBridging: ee
             })
           },
-          circleInfoText: PP("settingsMenu:ezBridgingInfo")
-        }), HP && (0, nP.jsx)(vP.c, {
-          label: PP("settingsMenu:ezTowering"),
-          checked: RP.ezTowering,
-          onClick: PP => {
-            IP.e.setClientEscMenuOptions({
-              ezTowering: PP
+          circleInfoText: ee("settingsMenu:ezBridgingInfo")
+        }), pe && (0, ve.jsx)(Ae.d, {
+          label: ee("settingsMenu:ezTowering"),
+          checked: je.ezTowering,
+          onClick: ee => {
+            oe.d.setClientEscMenuOptions({
+              ezTowering: ee
             })
           },
-          circleInfoText: PP("jump" === xP ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
-        }), (0, nP.jsx)(vP.c, {
-          label: PP("settingsMenu:crouchToggle"),
-          checked: RP.crouchIsToggle,
-          onClick: PP => {
-            IP.e.setClientEscMenuOptions({
-              crouchIsToggle: PP
+          circleInfoText: ee("jump" === Pe ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
+        }), (0, ve.jsx)(Ae.d, {
+          label: ee("settingsMenu:crouchToggle"),
+          checked: je.crouchIsToggle,
+          onClick: ee => {
+            oe.d.setClientEscMenuOptions({
+              crouchIsToggle: ee
             })
           },
-          circleInfoText: PP("settingsMenu:crouchToggleInfo")
-        }), (0, nP.jsx)(vP.c, {
-          label: PP("settingsMenu:hideUiToggle"),
-          checked: RP.hideUiIsToggle,
-          onClick: PP => {
-            IP.e.setClientEscMenuOptions({
-              hideUiIsToggle: PP
+          circleInfoText: ee("settingsMenu:crouchToggleInfo")
+        }), (0, ve.jsx)(Ae.d, {
+          label: ee("settingsMenu:hideUiToggle"),
+          checked: je.hideUiIsToggle,
+          onClick: ee => {
+            oe.d.setClientEscMenuOptions({
+              hideUiIsToggle: ee
             })
           },
-          circleInfoText: PP("settingsMenu:hideUiToggleInfo")
-        }), "mouseOnly" !== (0, jP.b)() && (0, nP.jsx)(vP.h, {
-          name: PP("settingsMenu:touchscreenSensitivity"),
+          circleInfoText: ee("settingsMenu:hideUiToggleInfo")
+        }), "mouseOnly" !== (0, ie.c)() && (0, ve.jsx)(Ae.i, {
+          name: ee("settingsMenu:touchscreenSensitivity"),
           min: 1,
           max: 900,
           step: 1,
-          initValue: RP.touchscreenSensitivity,
-          onChange: PP => {
-            IP.e.setClientEscMenuOptions({
-              touchscreenSensitivity: PP
+          initValue: je.touchscreenSensitivity,
+          onChange: ee => {
+            oe.d.setClientEscMenuOptions({
+              touchscreenSensitivity: ee
             })
           }
-        }), !(0, gP.isMobile)() && (0, nP.jsx)(vP.h, {
-          name: PP("settingsMenu:mouseSensitivity"),
+        }), !(0, Ke.isMobile)() && (0, ve.jsx)(Ae.i, {
+          name: ee("settingsMenu:mouseSensitivity"),
           min: 1,
           max: 200,
           step: 1,
-          initValue: RP.mouseSensitivity,
-          onChange: PP => {
-            IP.e.setClientEscMenuOptions({
-              mouseSensitivity: PP
+          initValue: je.mouseSensitivity,
+          onChange: ee => {
+            oe.d.setClientEscMenuOptions({
+              mouseSensitivity: ee
             })
           }
-        }), !(0, gP.isMobile)() && (0, nP.jsxs)("div", {
+        }), !(0, Ke.isMobile)() && (0, ve.jsxs)("div", {
           className: "ControlsContainer",
-          children: [(0, nP.jsx)("div", {
+          children: [(0, ve.jsx)("div", {
             className: "SliderText",
-            children: PP("settingsMenu:keyBindings")
-          }), sP.e.map((JP => (0, nP.jsx)(KR, {
-            title: PP(JP.name.translationKey, JP.name.params),
-            defaultOpen: sP.h.has(JP.id),
-            children: JP.actions.map((PP => (0, nP.jsx)(BR, {
-              noaAction: PP,
-              forceUpdate: ZP,
-              clashesWith: JP.clashesWith,
-              showPadGlyph: DP
-            }, PP)))
-          }, JP.name.translationKey))), (0, nP.jsx)(wP.J, {
+            children: ee("settingsMenu:keyBindings")
+          }), ae.f.map((Qe => (0, ve.jsx)(bj, {
+            title: ee(Qe.name.translationKey, Qe.name.params),
+            defaultOpen: ae.i.has(Qe.id),
+            children: Qe.actions.map((ee => (0, ve.jsx)(dj, {
+              noaAction: ee,
+              forceUpdate: ce,
+              clashesWith: Qe.clashesWith,
+              showPadGlyph: Se
+            }, ee)))
+          }, Qe.name.translationKey))), (0, ve.jsx)(re.T, {
             className: "ResetBindingsButton",
             onClick: () => {
-              (0, sP.E)(), ZP()
+              (0, ae.z)(), ce()
             },
-            children: PP("controls:resetBindings")
+            children: ee("controls:resetBindings")
           })]
         })]
       })
     }
 
-    function KR(PP) {
+    function bj(ee) {
       let {
-        title: JP,
-        defaultOpen: RP,
-        children: AP
-      } = PP;
-      const [sP, SP] = (0, fP.useState)(RP);
-      return (0, nP.jsxs)("div", {
-        className: lP()("ControlsSection", {
-          Collapsed: !sP
+        title: Qe,
+        defaultOpen: je,
+        children: le
+      } = ee;
+      const [ae, Re] = (0, Me.useState)(je);
+      return (0, ve.jsxs)("div", {
+        className: Ye()("ControlsSection", {
+          Collapsed: !ae
         }),
-        children: [(0, nP.jsxs)("div", {
+        children: [(0, ve.jsxs)("div", {
           className: "ControlsSectionHeader",
           "data-pad-focusable": !0,
           onClick: () => {
-            SP(!sP)
+            Re(!ae)
           },
-          children: [(0, nP.jsx)("div", {
+          children: [(0, ve.jsx)("div", {
             className: "ControlsSectionTitle",
-            children: JP
-          }), (0, nP.jsx)("div", {
+            children: Qe
+          }), (0, ve.jsx)("div", {
             className: "ControlsSectionChevron",
             children: "\u25be"
           })]
-        }), sP && (0, nP.jsx)("div", {
+        }), ae && (0, ve.jsx)("div", {
           className: "ControlsSectionRows",
-          children: AP
+          children: le
         })]
       })
     }
 
-    function BR(PP) {
+    function dj(ee) {
       let {
-        noaAction: JP,
-        forceUpdate: RP,
-        clashesWith: GP,
-        showPadGlyph: IP
-      } = PP;
+        noaAction: Qe,
+        forceUpdate: je,
+        clashesWith: ne,
+        showPadGlyph: oe
+      } = ee;
       const {
-        t: gP
-      } = (0, AP.A)(), jP = (0, xP.d)(JP), [vP, yP] = (0, fP.useState)(!1), [zP, LP] = (0, fP.useState)("controls:clickToEnterNewBinding"), [HP, ZP] = (0, fP.useState)(null), [DP, TP] = (0, fP.useState)(null), hP = (0, fP.useRef)(null);
-      (0, fP.useEffect)((() => {
-        vP && hP.current && hP.current.focus()
-      }), [vP]);
-      const aP = sP.s[JP].filter((PP => SP.d[PP]));
-      let YP = null;
-      const iP = [],
-        WP = GP.flatMap((PP => {
-          var JP, RP;
-          return null !== (JP = null === (RP = sP.e.find((JP => JP.id === PP))) || void 0 === RP ? void 0 : RP.actions) && void 0 !== JP ? JP : []
+        t: Ke
+      } = (0, le.F)(), ie = (0, Pe.d)(Qe), [Ae, we] = (0, Me.useState)(!1), [fe, me] = (0, Me.useState)("controls:clickToEnterNewBinding"), [pe, ce] = (0, Me.useState)(null), [Se, he] = (0, Me.useState)(null), Ge = (0, Me.useRef)(null);
+      (0, Me.useEffect)((() => {
+        Ae && Ge.current && Ge.current.focus()
+      }), [Ae]);
+      const Fe = ae.r[Qe].filter((ee => Re.l[ee]));
+      let ge = null;
+      const te = [],
+        Be = ne.flatMap((ee => {
+          var Qe, je;
+          return null !== (Qe = null === (je = ae.f.find((Qe => Qe.id === ee))) || void 0 === je ? void 0 : je.actions) && void 0 !== Qe ? Qe : []
         }));
-      for (const AP of WP) {
-        if (AP === JP) continue;
-        const PP = sP.s[AP];
-        for (const JP of PP) aP.includes(JP) && iP.push(gP(sP.t[AP].translationKey, sP.t[AP].params))
+      for (const le of Be) {
+        if (le === Qe) continue;
+        const ee = ae.r[le];
+        for (const Qe of ee) Fe.includes(Qe) && te.push(Ke(ae.t[le].translationKey, ae.t[le].params))
       }
-      iP.length > 0 && (YP = gP("controls:sharedBindingsWarning") + " ", YP += iP.join(", "));
-      const mP = () => {
-          yP(!1), ZP(null), LP("controls:clickToEnterNewBinding"), TP(null)
+      te.length > 0 && (ge = Ke("controls:sharedBindingsWarning") + " ", ge += te.join(", "));
+      const ze = () => {
+          we(!1), ce(null), me("controls:clickToEnterNewBinding"), he(null)
         },
-        OP = () => "BindingInput_" + JP;
-      return (0, nP.jsxs)("div", {
-        className: lP()("ControlRow", {
-          WarningBorder: null !== YP
+        Le = () => "BindingInput_" + Qe;
+      return (0, ve.jsxs)("div", {
+        className: Ye()("ControlRow", {
+          WarningBorder: null !== ge
         }),
-        children: [(0, nP.jsxs)("div", {
+        children: [(0, ve.jsxs)("div", {
           className: "ControlRowInner",
-          children: [(0, nP.jsxs)("div", {
+          children: [(0, ve.jsxs)("div", {
             className: "ControlName",
-            children: [gP(sP.t[JP].translationKey, sP.t[JP].params), IP && jP && (0, nP.jsx)(pP.e, {
-              glyph: jP,
+            children: [Ke(ae.t[Qe].translationKey, ae.t[Qe].params), oe && ie && (0, ve.jsx)(Ne.e, {
+              glyph: ie,
               className: "ControlPadGlyph"
             })]
-          }), (0, nP.jsxs)("div", {
+          }), (0, ve.jsxs)("div", {
             className: "ControlBindingsContainer",
-            children: [(0, nP.jsxs)("div", {
+            children: [(0, ve.jsxs)("div", {
               className: "ControlBindingsList",
-              children: [aP.map((PP => (0, nP.jsxs)("div", {
+              children: [Fe.map((ee => (0, ve.jsxs)("div", {
                 className: "ControlBinding",
-                children: [(0, nP.jsx)("div", {
-                  children: (0, sP.m)(PP)
-                }), (0, nP.jsx)("div", {
+                children: [(0, ve.jsx)("div", {
+                  children: (0, ae.k)(ee)
+                }), (0, ve.jsx)("div", {
                   className: "ControlBindingRemoveIcon",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    const AP = (0, sP.x)(JP, PP);
-                    AP.isError() ? TP(AP.asError().message) : TP(null), RP()
+                    const le = (0, ae.v)(Qe, ee);
+                    le.isError() ? he(le.asError().message) : he(null), je()
                   },
                   children: "\xd7"
                 })]
-              }, PP))), !vP && (0, nP.jsx)("div", {
+              }, ee))), !Ae && (0, ve.jsx)("div", {
                 className: "ControlBinding ControlBindingAdd",
                 onClick: () => {
-                  yP(!0), TP(null)
+                  we(!0), he(null)
                 },
-                children: (0, nP.jsx)("div", {
+                children: (0, ve.jsx)("div", {
                   className: "ControlBindingAddIcon",
                   children: "+"
                 })
               })]
-            }), vP && (0, nP.jsxs)("div", {
+            }), Ae && (0, ve.jsxs)("div", {
               className: "ControlBindingAddInput",
-              children: [(0, nP.jsxs)("div", {
+              children: [(0, ve.jsxs)("div", {
                 className: "InputContainer",
-                children: [(0, nP.jsx)("div", {
+                children: [(0, ve.jsx)("div", {
                   className: "InputOverlay",
-                  children: HP ? (0, sP.m)(HP) : (0, nP.jsx)("div", {
+                  children: pe ? (0, ae.k)(pe) : (0, ve.jsx)("div", {
                     className: "InputOverlayPlaceholder",
-                    children: gP(zP)
+                    children: Ke(fe)
                   })
-                }), (0, nP.jsx)("input", {
-                  ref: hP,
-                  id: OP(),
+                }), (0, ve.jsx)("input", {
+                  ref: Ge,
+                  id: Le(),
                   "data-pad-no-osk": !0,
                   defaultValue: "",
-                  onKeyDown: PP => {
-                    if ("Escape" === PP.code) return mP(), PP.preventDefault(), void PP.stopPropagation();
-                    const JP = PP.code;
-                    SP.b.includes(JP) ? (TP(null), ZP(JP)) : (TP("controls:keyIsReserved"), ZP(null)), PP.preventDefault(), PP.stopPropagation()
+                  onKeyDown: ee => {
+                    if ("Escape" === ee.code) return ze(), ee.preventDefault(), void ee.stopPropagation();
+                    const Qe = ee.code;
+                    Re.d.includes(Qe) ? (he(null), ce(Qe)) : (he("controls:keyIsReserved"), ce(null)), ee.preventDefault(), ee.stopPropagation()
                   },
-                  onMouseDown: PP => {
-                    const JP = "Mouse" + (PP.button + 1);
-                    document.activeElement && document.activeElement.id === OP() ? SP.b.includes(JP) ? (TP(null), ZP(JP)) : (TP("controls:keyIsReserved"), ZP(null)) : LP("controls:enterNewBinding"), PP.stopPropagation()
+                  onMouseDown: ee => {
+                    const Qe = "Mouse" + (ee.button + 1);
+                    document.activeElement && document.activeElement.id === Le() ? Re.d.includes(Qe) ? (he(null), ce(Qe)) : (he("controls:keyIsReserved"), ce(null)) : me("controls:enterNewBinding"), ee.stopPropagation()
                   },
                   onBlur: () => {
-                    LP("controls:clickToEnterNewBinding")
+                    me("controls:clickToEnterNewBinding")
                   }
                 })]
-              }), (0, nP.jsx)(wP.c, {
-                onPointerDown: PP => {
-                  PP.preventDefault()
+              }), (0, ve.jsx)(re.i, {
+                onPointerDown: ee => {
+                  ee.preventDefault()
                 },
                 onClick: () => {
-                  (0, sP.c)(JP, HP), RP(), mP()
+                  (0, ae.e)(Qe, pe), je(), ze()
                 },
                 className: "ControlBindingAddButton",
-                disabled: null === HP,
-                children: gP("general:add")
-              }), (0, nP.jsx)("div", {
+                disabled: null === pe,
+                children: Ke("general:add")
+              }), (0, ve.jsx)("div", {
                 className: "ControlBindingAddCancel",
                 onClick: () => {
-                  mP()
+                  ze()
                 },
                 children: "\xd7"
               })]
-            }), DP && (0, nP.jsx)("div", {
+            }), Se && (0, ve.jsx)("div", {
               className: "ControlBindingError",
-              children: gP(DP)
+              children: Ke(Se)
             })]
           })]
-        }), YP && (0, nP.jsx)("div", {
+        }), ge && (0, ve.jsx)("div", {
           className: "ControlRowWarning",
-          children: YP
+          children: ge
         })]
       })
     }
   },
-  11242: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => SP
+  11227: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Re
     });
-    var AP = RP(71),
-      fP = RP(1706),
-      sP = RP(1536);
-    const SP = (0, AP.forwardRef)((function(PP, JP) {
+    var le = je(69),
+      Me = je(1676),
+      ae = je(1515);
+    const Re = (0, le.forwardRef)((function(ee, Qe) {
       let {
-        icon: RP,
-        title: AP,
-        sub: SP,
-        expanded: GP,
-        onClick: lP
-      } = PP;
-      return (0, sP.jsxs)("button", {
-        ref: JP,
+        icon: je,
+        title: le,
+        sub: Re,
+        expanded: ne,
+        onClick: Ye
+      } = ee;
+      return (0, ae.jsxs)("button", {
+        ref: Qe,
         type: "button",
         className: "SettingBox SettingBoxFeatured FeaturedSettingsEntry",
-        "aria-expanded": GP,
-        onClick: lP,
-        children: [(0, sP.jsx)(fP.b, {
-          name: RP,
+        "aria-expanded": ne,
+        onClick: Ye,
+        children: [(0, ae.jsx)(Me.e, {
+          name: je,
           className: "FeaturedSettingsEntryIcon"
-        }), (0, sP.jsxs)("span", {
+        }), (0, ae.jsxs)("span", {
           className: "FeaturedSettingsEntryText",
-          children: [(0, sP.jsx)("span", {
+          children: [(0, ae.jsx)("span", {
             className: "FeaturedSettingsEntryTitle",
-            children: AP
-          }), (0, sP.jsx)("span", {
+            children: le
+          }), (0, ae.jsx)("span", {
             className: "FeaturedSettingsEntrySub",
-            children: SP
+            children: Re
           })]
-        }), (0, sP.jsx)("span", {
+        }), (0, ae.jsx)("span", {
           className: "FeaturedSettingsEntryChevron",
           children: "\u25be"
         })]
       })
     }))
   },
-  11292: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => SP
+  11288: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Re
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(1536);
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(1515);
 
-    function SP(PP) {
+    function Re(ee) {
       let {
-        label: JP,
-        value: RP,
-        swatches: AP,
-        customLabel: SP,
-        onChange: GP
-      } = PP;
-      const lP = !AP.some((PP => PP.colour === RP));
-      return (0, sP.jsxs)("div", {
+        label: Qe,
+        value: je,
+        swatches: le,
+        customLabel: Re,
+        onChange: ne
+      } = ee;
+      const Ye = !le.some((ee => ee.colour === je));
+      return (0, ae.jsxs)("div", {
         className: "SettingBox SettingsColourRow",
-        children: [(0, sP.jsx)("div", {
+        children: [(0, ae.jsx)("div", {
           className: "SliderText",
-          children: JP
-        }), (0, sP.jsxs)("div", {
+          children: Qe
+        }), (0, ae.jsxs)("div", {
           className: "SettingsSwatches",
           role: "radiogroup",
-          "aria-label": JP,
-          children: [AP.map((PP => (0, sP.jsx)("button", {
+          "aria-label": Qe,
+          children: [le.map((ee => (0, ae.jsx)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": PP.colour === RP,
-            "aria-label": PP.label,
+            "aria-checked": ee.colour === je,
+            "aria-label": ee.label,
             "data-pad-focusable": !0,
-            className: fP()("SettingsSwatch", {
-              Selected: PP.colour === RP
+            className: Me()("SettingsSwatch", {
+              Selected: ee.colour === je
             }),
             style: {
-              background: PP.colour
+              background: ee.colour
             },
             onClick: () => {
-              GP(PP.colour)
+              ne(ee.colour)
             }
-          }, PP.colour))), (0, sP.jsx)("label", {
-            className: fP()("SettingsSwatch SettingsSwatchCustom", {
-              Selected: lP
+          }, ee.colour))), (0, ae.jsx)("label", {
+            className: Me()("SettingsSwatch SettingsSwatchCustom", {
+              Selected: Ye
             }),
-            style: lP ? {
-              background: RP
+            style: Ye ? {
+              background: je
             } : void 0,
-            title: SP,
+            title: Re,
             "data-pad-focusable": !0,
-            children: (0, sP.jsx)("input", {
+            children: (0, ae.jsx)("input", {
               type: "color",
-              "aria-label": SP,
-              value: RP,
-              onChange: PP => {
-                GP(PP.target.value)
+              "aria-label": Re,
+              value: je,
+              onChange: ee => {
+                ne(ee.target.value)
               }
             })
           })]
@@ -3372,317 +3372,317 @@ export const modules = {
       })
     }
   },
-  11286: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => fP
+  11284: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me
     });
-    var AP = RP(71);
+    var le = je(69);
 
-    function fP(PP, JP) {
-      (0, AP.useEffect)((() => {
-        var RP;
-        null === (RP = PP.current) || void 0 === RP || RP.toggleAttribute("inert", JP)
-      }), [PP, JP])
+    function Me(ee, Qe) {
+      (0, le.useEffect)((() => {
+        var je;
+        null === (je = ee.current) || void 0 === je || je.toggleAttribute("inert", Qe)
+      }), [ee, Qe])
     }
   },
-  11015: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => xP,
-      i: () => pP,
-      l: () => IP,
-      p: () => LP,
-      t: () => HP,
-      x: () => jP
+  10993: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Pe,
+      g: () => Ne,
+      h: () => oe,
+      l: () => me,
+      p: () => pe,
+      s: () => ie
     });
-    var AP = RP(2064),
-      fP = RP(2169);
-    const sP = PP => PP >= 56320 && PP <= 57343,
-      SP = PP => PP >= 55296 && PP <= 56319,
-      GP = (PP, JP) => JP >= 2 && sP(PP.charCodeAt(JP - 1)) && SP(PP.charCodeAt(JP - 2)) ? JP - 2 : Math.max(0, JP - 1),
-      lP = (PP, JP) => {
-        let RP;
-        var AP, fP;
-        return RP = PP.start !== PP.end ? JP < 0 ? PP.start : PP.end : JP < 0 ? GP(PP.value, PP.start) : (AP = PP.value, (fP = PP.start) + 1 < AP.length && SP(AP.charCodeAt(fP)) && sP(AP.charCodeAt(fP + 1)) ? fP + 2 : Math.min(AP.length, fP + 1)), {
-          value: PP.value,
-          start: RP,
-          end: RP
+    var le = je(2043),
+      Me = je(2121);
+    const ae = ee => ee >= 56320 && ee <= 57343,
+      Re = ee => ee >= 55296 && ee <= 56319,
+      ne = (ee, Qe) => Qe >= 2 && ae(ee.charCodeAt(Qe - 1)) && Re(ee.charCodeAt(Qe - 2)) ? Qe - 2 : Math.max(0, Qe - 1),
+      Ye = (ee, Qe) => {
+        let je;
+        var le, Me;
+        return je = ee.start !== ee.end ? Qe < 0 ? ee.start : ee.end : Qe < 0 ? ne(ee.value, ee.start) : (le = ee.value, (Me = ee.start) + 1 < le.length && Re(le.charCodeAt(Me)) && ae(le.charCodeAt(Me + 1)) ? Me + 2 : Math.min(le.length, Me + 1)), {
+          value: ee.value,
+          start: je,
+          end: je
         }
       },
-      wP = ["text", "search", "url", "email", "tel", "password", "number"],
-      IP = PP => !(!(0, fP.d)(PP) || PP.isContentEditable || PP.hasAttribute("data-pad-no-osk")) && (PP instanceof HTMLTextAreaElement || PP instanceof HTMLInputElement && wP.includes(PP.type)),
-      gP = PP => null !== PP.selectionStart,
-      jP = PP => {
-        var JP, RP;
+      re = ["text", "search", "url", "email", "tel", "password", "number"],
+      oe = ee => !(!(0, Me.d)(ee) || ee.isContentEditable || ee.hasAttribute("data-pad-no-osk")) && (ee instanceof HTMLTextAreaElement || ee instanceof HTMLInputElement && re.includes(ee.type)),
+      Ke = ee => null !== ee.selectionStart,
+      ie = ee => {
+        var Qe, je;
         const {
-          value: AP
-        } = PP;
+          value: le
+        } = ee;
         return {
-          value: AP,
-          start: null !== (JP = PP.selectionStart) && void 0 !== JP ? JP : AP.length,
-          end: null !== (RP = PP.selectionEnd) && void 0 !== RP ? RP : AP.length
+          value: le,
+          start: null !== (Qe = ee.selectionStart) && void 0 !== Qe ? Qe : le.length,
+          end: null !== (je = ee.selectionEnd) && void 0 !== je ? je : le.length
         }
       },
-      vP = (PP, JP, RP) => {
-        if (PP.readOnly) return;
-        const fP = PP instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
-        Object.getOwnPropertyDescriptor(fP, "value").set.call(PP, JP.value), gP(PP) && PP.setSelectionRange(JP.start, JP.end), (0, AP.h)(PP, new InputEvent("input", {
+      Ae = (ee, Qe, je) => {
+        if (ee.readOnly) return;
+        const Me = ee instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+        Object.getOwnPropertyDescriptor(Me, "value").set.call(ee, Qe.value), Ke(ee) && ee.setSelectionRange(Qe.start, Qe.end), (0, le.e)(ee, new InputEvent("input", {
           bubbles: !0,
-          inputType: RP
+          inputType: je
         }))
       };
-    let yP = !1;
-    const zP = (PP, JP) => !!document.execCommand(PP, !1, JP) || (yP || (yP = !0, console.warn(`execCommand("${PP}") failed; the on-screen keyboard is setting the value directly`)), !1),
-      pP = (PP, JP) => {
-        zP("insertText", JP) || vP(PP, function(PP, JP) {
-          let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-          const AP = PP.value.slice(0, PP.start),
-            fP = PP.value.slice(PP.end);
-          let sP = RP < 0 ? JP.length : Math.max(0, RP - AP.length - fP.length);
-          sP > 0 && sP < JP.length && SP(JP.charCodeAt(sP - 1)) && sP--;
-          const GP = JP.slice(0, sP),
-            lP = AP.length + GP.length;
+    let we = !1;
+    const fe = (ee, Qe) => !!document.execCommand(ee, !1, Qe) || (we || (we = !0, console.warn(`execCommand("${ee}") failed; the on-screen keyboard is setting the value directly`)), !1),
+      Ne = (ee, Qe) => {
+        fe("insertText", Qe) || Ae(ee, function(ee, Qe) {
+          let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+          const le = ee.value.slice(0, ee.start),
+            Me = ee.value.slice(ee.end);
+          let ae = je < 0 ? Qe.length : Math.max(0, je - le.length - Me.length);
+          ae > 0 && ae < Qe.length && Re(Qe.charCodeAt(ae - 1)) && ae--;
+          const ne = Qe.slice(0, ae),
+            Ye = le.length + ne.length;
           return {
-            value: AP + GP + fP,
-            start: lP,
-            end: lP
+            value: le + ne + Me,
+            start: Ye,
+            end: Ye
           }
-        }(jP(PP), JP, PP.maxLength), "insertText")
+        }(ie(ee), Qe, ee.maxLength), "insertText")
       },
-      xP = PP => {
-        zP("delete") || vP(PP, (PP => {
-          const JP = PP.start === PP.end ? GP(PP.value, PP.start) : PP.start;
+      Pe = ee => {
+        fe("delete") || Ae(ee, (ee => {
+          const Qe = ee.start === ee.end ? ne(ee.value, ee.start) : ee.start;
           return {
-            value: PP.value.slice(0, JP) + PP.value.slice(PP.end),
-            start: JP,
-            end: JP
+            value: ee.value.slice(0, Qe) + ee.value.slice(ee.end),
+            start: Qe,
+            end: Qe
           }
-        })(jP(PP)), "deleteContentBackward")
+        })(ie(ee)), "deleteContentBackward")
       },
-      LP = (PP, JP) => {
-        if (!gP(PP)) return;
-        const RP = lP(jP(PP), JP);
-        PP.setSelectionRange(RP.start, RP.end)
+      me = (ee, Qe) => {
+        if (!Ke(ee)) return;
+        const je = Ye(ie(ee), Qe);
+        ee.setSelectionRange(je.start, je.end)
       },
-      HP = PP => {
-        gP(PP) && 0 === PP.selectionStart && 0 === PP.selectionEnd && PP.setSelectionRange(PP.value.length, PP.value.length)
+      pe = ee => {
+        Ke(ee) && 0 === ee.selectionStart && 0 === ee.selectionEnd && ee.setSelectionRange(ee.value.length, ee.value.length)
       }
   },
-  11192: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => lP
+  11178: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Ye
     });
-    var AP = RP(16),
-      fP = RP(2769),
-      sP = RP(1658),
-      SP = RP(1725),
-      GP = RP(5834);
-    const lP = async () => {
-      if ((0, SP.m)()) {
-        if (!0 !== await sP.NotificationProvider.showPromptPopup({
+    var le = je(20),
+      Me = je(2716),
+      ae = je(1638),
+      Re = je(1704),
+      ne = je(5799);
+    const Ye = async () => {
+      if ((0, Re.k)()) {
+        if (!0 !== await ae.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             destructive: !0
-          }).getResult() || "inGame" !== AP.e.get("gameState")) return
+          }).getResult() || "inGame" !== le.d.get("gameState")) return
       }
-      const PP = await (0, GP.e)();
-      "stay" !== PP && "inGame" === AP.e.get("gameState") && ("save" === PP && (0, GP.j)(), (0, fP.d)())
+      const ee = await (0, ne.c)();
+      "stay" !== ee && "inGame" === le.d.get("gameState") && ("save" === ee && (0, ne.f)(), (0, Me.f)())
     }
   },
-  11198: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => lP,
-      h: () => sP,
-      i: () => SP,
-      m: () => fP,
-      q: () => GP
+  11180: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ye,
+      c: () => ae,
+      g: () => Re,
+      i: () => Me,
+      j: () => ne
     });
-    var AP = RP(2442);
-    const fP = "controllerPadShopOpen",
-      sP = PP => AP.p.includes(PP),
-      SP = PP => Object.values(PP).some((PP => !1 !== PP.canBuy && !PP.isRewardedAd)),
-      GP = (PP, JP, RP) => {
-        var AP, fP, SP, GP;
-        const lP = PP.filter((PP => !sP(PP))),
-          wP = null !== JP && PP.includes(JP) ? JP : null;
-        return null !== wP && !sP(wP) && RP(wP) ? wP : null !== (AP = null !== (fP = null !== (SP = null !== (GP = lP.find(RP)) && void 0 !== GP ? GP : lP[0]) && void 0 !== SP ? SP : wP) && void 0 !== fP ? fP : PP[0]) && void 0 !== AP ? AP : null
+    var le = je(2412);
+    const Me = "controllerPadShopOpen",
+      ae = ee => le.r.includes(ee),
+      Re = ee => Object.values(ee).some((ee => !1 !== ee.canBuy && !ee.isRewardedAd)),
+      ne = (ee, Qe, je) => {
+        var le, Me, Re, ne;
+        const Ye = ee.filter((ee => !ae(ee))),
+          re = null !== Qe && ee.includes(Qe) ? Qe : null;
+        return null !== re && !ae(re) && je(re) ? re : null !== (le = null !== (Me = null !== (Re = null !== (ne = Ye.find(je)) && void 0 !== ne ? ne : Ye[0]) && void 0 !== Re ? Re : re) && void 0 !== Me ? Me : ee[0]) && void 0 !== le ? le : null
       },
-      lP = PP => PP.userInput || PP.isRewardedAd || "boolean" === typeof PP.isSelected ? null : JSON.stringify([PP.image, PP.cost, PP.currency, PP.amount, PP.customTitle, PP.buyButtonText, PP.description, PP.canBuy])
+      Ye = ee => ee.userInput || ee.isRewardedAd || "boolean" === typeof ee.isSelected ? null : JSON.stringify([ee.image, ee.cost, ee.currency, ee.amount, ee.customTitle, ee.buyButtonText, ee.description, ee.canBuy])
   },
-  11218: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => wP,
-      e: () => IP
+  11203: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => re,
+      f: () => oe
     });
-    var AP = RP(71),
-      fP = RP(1781),
-      sP = RP(2400),
-      SP = RP(1740),
-      GP = RP(1766),
-      lP = RP(1536);
-    const wP = () => {
-        const PP = (0, SP.q)();
-        if ((0, AP.useEffect)((() => {
-            (0, SP.k)()
-          }), []), !PP) return null;
+    var le = je(69),
+      Me = je(1765),
+      ae = je(2375),
+      Re = je(1726),
+      ne = je(1750),
+      Ye = je(1515);
+    const re = () => {
+        const ee = (0, Re.v)();
+        if ((0, le.useEffect)((() => {
+            (0, Re.l)()
+          }), []), !ee) return null;
         const {
-          ControllerCategory: JP
-        } = PP;
-        return (0, lP.jsx)(GP.d, {
-          children: (0, lP.jsx)(JP, {})
+          ControllerCategory: Qe
+        } = ee;
+        return (0, Ye.jsx)(ne.e, {
+          children: (0, Ye.jsx)(Qe, {})
         })
       },
-      IP = () => {
-        var PP;
-        const JP = (0, SP.q)(),
-          [, RP] = (0, AP.useReducer)((PP => PP + 1), 0);
-        return (0, fP.h)(sP.d, RP), null !== (PP = null === JP || void 0 === JP ? void 0 : JP.hasActivePad()) && void 0 !== PP && PP
+      oe = () => {
+        var ee;
+        const Qe = (0, Re.v)(),
+          [, je] = (0, le.useReducer)((ee => ee + 1), 0);
+        return (0, Me.e)(ae.e, je), null !== (ee = null === Qe || void 0 === Qe ? void 0 : Qe.hasActivePad()) && void 0 !== ee && ee
       }
   },
-  11010: (PP, JP, RP) => {
-    RP.d(JP, {
-      A: () => YP,
-      B: () => DP,
-      E: () => TP,
-      H: () => pP,
-      J: () => lP,
-      N: () => IP,
-      c: () => xP,
-      f: () => aP,
-      g: () => nP,
-      h: () => ZP,
-      j: () => yP,
-      l: () => zP,
-      o: () => jP,
-      s: () => vP,
-      v: () => hP,
-      z: () => wP
+  10984: (ee, Qe, je) => {
+    je.d(Qe, {
+      D: () => ge,
+      E: () => Se,
+      I: () => he,
+      L: () => Ne,
+      N: () => Ye,
+      O: () => oe,
+      b: () => Pe,
+      f: () => Fe,
+      g: () => ve,
+      h: () => ce,
+      k: () => we,
+      m: () => fe,
+      q: () => ie,
+      u: () => Ae,
+      w: () => Ge,
+      z: () => re
     });
-    var AP = RP(23),
-      fP = RP(2064),
-      sP = RP(11013),
-      SP = RP(11015),
-      GP = RP(2823);
-    const lP = PP => (0, SP.l)(PP),
-      wP = PP => {
-        const JP = PP.getBoundingClientRect();
+    var le = je(28),
+      Me = je(2043),
+      ae = je(10986),
+      Re = je(10993),
+      ne = je(2785);
+    const Ye = ee => (0, Re.h)(ee),
+      re = ee => {
+        const Qe = ee.getBoundingClientRect();
         return {
-          x: JP.left + JP.width / 2,
-          y: JP.top + JP.height / 2
+          x: Qe.left + Qe.width / 2,
+          y: Qe.top + Qe.height / 2
         }
       },
-      IP = (PP, JP, RP) => ({
+      oe = (ee, Qe, je) => ({
         bubbles: !0,
         cancelable: !0,
         composed: !0,
         view: window,
-        clientX: PP.x,
-        clientY: PP.y,
-        screenX: PP.x,
-        screenY: PP.y,
-        button: JP,
-        buttons: RP,
+        clientX: ee.x,
+        clientY: ee.y,
+        screenX: ee.x,
+        screenY: ee.y,
+        button: Qe,
+        buttons: je,
         pointerId: 1,
         pointerType: "mouse",
         isPrimary: !0
       }),
-      gP = (PP, JP) => {
-        (0, fP.h)(PP, JP)
+      Ke = (ee, Qe) => {
+        (0, Me.e)(ee, Qe)
       },
-      jP = function(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const AP = 0 === RP ? 1 : 2;
-        gP(PP, new PointerEvent("pointerdown", IP(JP, RP, AP))), gP(PP, new MouseEvent("mousedown", IP(JP, RP, AP)))
+      ie = function(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const le = 0 === je ? 1 : 2;
+        Ke(ee, new PointerEvent("pointerdown", oe(Qe, je, le))), Ke(ee, new MouseEvent("mousedown", oe(Qe, je, le)))
       },
-      vP = function(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        gP(PP, new PointerEvent("pointerup", IP(JP, RP, 0))), gP(PP, new MouseEvent("mouseup", IP(JP, RP, 0)))
+      Ae = function(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        Ke(ee, new PointerEvent("pointerup", oe(Qe, je, 0))), Ke(ee, new MouseEvent("mouseup", oe(Qe, je, 0)))
       },
-      yP = function(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        jP(PP, JP, RP), vP(PP, JP, RP), gP(PP, 0 === RP ? new MouseEvent("click", IP(JP, 0, 0)) : new MouseEvent("contextmenu", IP(JP, 2, 0)))
+      we = function(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        ie(ee, Qe, je), Ae(ee, Qe, je), Ke(ee, 0 === je ? new MouseEvent("click", oe(Qe, 0, 0)) : new MouseEvent("contextmenu", oe(Qe, 2, 0)))
       },
-      zP = function(PP, JP, RP) {
+      fe = function(ee, Qe, je) {
         let {
-          leaveBelow: AP = null,
-          enterBelow: fP = null
+          leaveBelow: le = null,
+          enterBelow: Me = null
         } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        if (PP !== JP) {
-          if (null !== PP && void 0 !== PP && PP.isConnected) {
-            const fP = {
-              ...IP(RP, 0, 0),
-              relatedTarget: JP
+        if (ee !== Qe) {
+          if (null !== ee && void 0 !== ee && ee.isConnected) {
+            const Me = {
+              ...oe(je, 0, 0),
+              relatedTarget: Qe
             };
-            gP(PP, new PointerEvent("pointerout", fP)), gP(PP, new MouseEvent("mouseout", fP));
-            const sP = PP => !!JP && PP.contains(JP) || !!AP && PP.contains(AP);
-            for (let JP = PP; JP && !sP(JP); JP = JP.parentElement) gP(JP, new PointerEvent("pointerleave", {
-              ...fP,
+            Ke(ee, new PointerEvent("pointerout", Me)), Ke(ee, new MouseEvent("mouseout", Me));
+            const ae = ee => !!Qe && ee.contains(Qe) || !!le && ee.contains(le);
+            for (let Qe = ee; Qe && !ae(Qe); Qe = Qe.parentElement) Ke(Qe, new PointerEvent("pointerleave", {
+              ...Me,
               bubbles: !1
-            })), gP(JP, new MouseEvent("mouseleave", {
-              ...fP,
+            })), Ke(Qe, new MouseEvent("mouseleave", {
+              ...Me,
               bubbles: !1
             }))
           }
-          if (JP) {
-            const AP = {
-              ...IP(RP, 0, 0),
-              relatedTarget: PP
+          if (Qe) {
+            const le = {
+              ...oe(je, 0, 0),
+              relatedTarget: ee
             };
-            gP(JP, new PointerEvent("pointerover", AP)), gP(JP, new MouseEvent("mouseover", AP));
-            const sP = [],
-              SP = JP => !(null === PP || void 0 === PP || !PP.isConnected) && JP.contains(PP) || !!fP && JP.contains(fP);
-            for (let PP = JP; PP && !SP(PP); PP = PP.parentElement) sP.push(PP);
-            for (const PP of sP.reverse()) gP(PP, new PointerEvent("pointerenter", {
-              ...AP,
+            Ke(Qe, new PointerEvent("pointerover", le)), Ke(Qe, new MouseEvent("mouseover", le));
+            const ae = [],
+              Re = Qe => !(null === ee || void 0 === ee || !ee.isConnected) && Qe.contains(ee) || !!Me && Qe.contains(Me);
+            for (let ee = Qe; ee && !Re(ee); ee = ee.parentElement) ae.push(ee);
+            for (const ee of ae.reverse()) Ke(ee, new PointerEvent("pointerenter", {
+              ...le,
               bubbles: !1
-            })), gP(PP, new MouseEvent("mouseenter", {
-              ...AP,
+            })), Ke(ee, new MouseEvent("mouseenter", {
+              ...le,
               bubbles: !1
             }));
-            gP(JP, new PointerEvent("pointermove", IP(RP, 0, 0))), gP(JP, new MouseEvent("mousemove", IP(RP, 0, 0)))
+            Ke(Qe, new PointerEvent("pointermove", oe(je, 0, 0))), Ke(Qe, new MouseEvent("mousemove", oe(je, 0, 0)))
           }
-        } else JP && (gP(JP, new PointerEvent("pointermove", IP(RP, 0, 0))), gP(JP, new MouseEvent("mousemove", IP(RP, 0, 0))))
+        } else Qe && (Ke(Qe, new PointerEvent("pointermove", oe(je, 0, 0))), Ke(Qe, new MouseEvent("mousemove", oe(je, 0, 0))))
       },
-      pP = PP => {
-        AP.m.lg(sP.f, PP)
+      Ne = ee => {
+        le.i.iK(ae.f, ee)
       },
-      xP = PP => {
-        if (lP(PP)) return void pP(PP);
-        const JP = PP.hasAttribute("data-pad-focusable") ? PP.querySelector("a[href]") : null,
-          RP = null !== JP && void 0 !== JP ? JP : PP;
-        yP(RP, wP(RP))
+      Pe = ee => {
+        if (Ye(ee)) return void Ne(ee);
+        const Qe = ee.hasAttribute("data-pad-focusable") ? ee.querySelector("a[href]") : null,
+          je = null !== Qe && void 0 !== Qe ? Qe : ee;
+        we(je, re(je))
       },
-      LP = ".Dropdown-root.is-open",
-      HP = PP => {
-        const JP = PP.querySelector(".Dropdown-control");
-        return xP(JP), JP
+      me = ".Dropdown-root.is-open",
+      pe = ee => {
+        const Qe = ee.querySelector(".Dropdown-control");
+        return Pe(Qe), Qe
       },
-      ZP = PP => {
-        var JP;
-        const RP = null !== (JP = PP.closest(LP)) && void 0 !== JP ? JP : PP.querySelector(LP);
-        return RP ? HP(RP) : null
+      ce = ee => {
+        var Qe;
+        const je = null !== (Qe = ee.closest(me)) && void 0 !== Qe ? Qe : ee.querySelector(me);
+        return je ? pe(je) : null
       },
-      nP = PP => {
-        for (const JP of document.querySelectorAll(LP)) JP.contains(PP) || HP(JP)
+      ve = ee => {
+        for (const Qe of document.querySelectorAll(me)) Qe.contains(ee) || pe(Qe)
       },
-      DP = PP => null !== PP.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
-      TP = PP => {
-        const JP = PP ? document.elementFromPoint(PP.x, PP.y) : null;
-        return !(null === JP || void 0 === JP || !JP.closest("[data-pad-repeat]"))
+      Se = ee => null !== ee.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
+      he = ee => {
+        const Qe = ee ? document.elementFromPoint(ee.x, ee.y) : null;
+        return !(null === Qe || void 0 === Qe || !Qe.closest("[data-pad-repeat]"))
       },
-      hP = PP => {
-        var JP;
-        return null !== (JP = [...PP.querySelectorAll("[data-pad-back]")].find(GP.p)) && void 0 !== JP ? JP : null
+      Ge = ee => {
+        var Qe;
+        return null !== (Qe = [...ee.querySelectorAll("[data-pad-back]")].find(ne.m)) && void 0 !== Qe ? Qe : null
       },
-      aP = PP => {
-        const JP = hP(PP);
-        return !!JP && (xP(JP), !0)
+      Fe = ee => {
+        const Qe = Ge(ee);
+        return !!Qe && (Pe(Qe), !0)
       },
-      YP = PP => {
-        var JP, RP, AP, fP;
-        return null !== (JP = null !== (RP = null !== (AP = PP.getAttribute("data-pad-key")) && void 0 !== AP ? AP : PP.getAttribute("href")) && void 0 !== RP ? RP : null === (fP = PP.querySelector("a[href]")) || void 0 === fP ? void 0 : fP.getAttribute("href")) && void 0 !== JP ? JP : null
+      ge = ee => {
+        var Qe, je, le, Me;
+        return null !== (Qe = null !== (je = null !== (le = ee.getAttribute("data-pad-key")) && void 0 !== le ? le : ee.getAttribute("href")) && void 0 !== je ? je : null === (Me = ee.querySelector("a[href]")) || void 0 === Me ? void 0 : Me.getAttribute("href")) && void 0 !== Qe ? Qe : null
       }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

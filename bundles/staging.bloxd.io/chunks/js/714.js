@@ -1,15 +1,15 @@
 export const id = 714;
 export const ids = [714];
 export const modules = {
-  68238: (PP, JP, RP) => {
-    var AP;
-    RP.r(JP), RP.d(JP, {
-        ShaderLanguage: () => AP
+  68157: (ee, Qe, je) => {
+    var le;
+    je.r(Qe), je.d(Qe, {
+        ShaderLanguage: () => le
       }),
-      function(PP) {
-        PP[PP.GLSL = 0] = "GLSL", PP[PP.WGSL = 1] = "WGSL"
-      }(AP || (AP = {}))
+      function(ee) {
+        ee[ee.GLSL = 0] = "GLSL", ee[ee.WGSL = 1] = "WGSL"
+      }(le || (le = {}))
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

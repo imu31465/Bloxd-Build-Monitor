@@ -1,58 +1,58 @@
 export const id = 328;
 export const ids = [328];
 export const modules = {
-  44754: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => YP
+  44628: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ge
     });
-    var AP = RP(44547),
-      fP = RP(44553),
-      sP = RP(40968),
-      SP = RP(44758),
-      GP = RP(44792),
-      lP = RP(44731),
-      wP = RP(44651);
-    let IP = (() => {
-      var PP;
-      let JP, RP, SP, GP, IP, gP, jP, vP, yP, zP, pP, xP = [],
-        LP = [],
-        HP = [],
-        ZP = [],
-        nP = [],
-        DP = [],
-        TP = [],
-        hP = [],
-        aP = [],
-        YP = [],
-        iP = [],
-        WP = [],
-        mP = [],
-        OP = [],
-        rP = [],
-        XP = [],
-        oP = [],
-        NP = [],
-        cP = [],
-        FP = [],
-        kP = [],
-        qP = [];
-      return PP = class {
+    var le = je(44416),
+      Me = je(44419),
+      ae = je(40916),
+      Re = je(44632),
+      ne = je(44665),
+      Ye = je(44603),
+      re = je(44522);
+    let oe = (() => {
+      var ee;
+      let Qe, je, Re, ne, oe, Ke, ie, Ae, we, fe, Ne, Pe = [],
+        me = [],
+        pe = [],
+        ce = [],
+        ve = [],
+        Se = [],
+        he = [],
+        Ge = [],
+        Fe = [],
+        ge = [],
+        te = [],
+        Be = [],
+        ze = [],
+        Le = [],
+        Te = [],
+        Ue = [],
+        qe = [],
+        Je = [],
+        We = [],
+        Ce = [],
+        ye = [],
+        Ie = [];
+      return ee = class {
         constructor() {
-          this.keysUp = (0, AP.l)(this, xP, [38]), this.keysUpward = ((0, AP.l)(this, LP), (0, AP.l)(this, HP, [33])), this.keysDown = ((0, AP.l)(this, ZP), (0, AP.l)(this, nP, [40])), this.keysDownward = ((0, AP.l)(this, DP), (0, AP.l)(this, TP, [34])), this.keysLeft = ((0, AP.l)(this, hP), (0, AP.l)(this, aP, [37])), this.keysRight = ((0, AP.l)(this, YP), (0, AP.l)(this, iP, [39])), this.rotationSpeed = ((0, AP.l)(this, WP), (0, AP.l)(this, mP, .5)), this.keysRotateLeft = ((0, AP.l)(this, OP), (0, AP.l)(this, rP, [])), this.keysRotateRight = ((0, AP.l)(this, XP), (0, AP.l)(this, oP, [])), this.keysRotateUp = ((0, AP.l)(this, NP), (0, AP.l)(this, cP, [])), this.keysRotateDown = ((0, AP.l)(this, FP), (0, AP.l)(this, kP, [])), this._keys = ((0, AP.l)(this, qP), new Array)
+          this.keysUp = (0, le.k)(this, Pe, [38]), this.keysUpward = ((0, le.k)(this, me), (0, le.k)(this, pe, [33])), this.keysDown = ((0, le.k)(this, ce), (0, le.k)(this, ve, [40])), this.keysDownward = ((0, le.k)(this, Se), (0, le.k)(this, he, [34])), this.keysLeft = ((0, le.k)(this, Ge), (0, le.k)(this, Fe, [37])), this.keysRight = ((0, le.k)(this, ge), (0, le.k)(this, te, [39])), this.rotationSpeed = ((0, le.k)(this, Be), (0, le.k)(this, ze, .5)), this.keysRotateLeft = ((0, le.k)(this, Le), (0, le.k)(this, Te, [])), this.keysRotateRight = ((0, le.k)(this, Ue), (0, le.k)(this, qe, [])), this.keysRotateUp = ((0, le.k)(this, Je), (0, le.k)(this, We, [])), this.keysRotateDown = ((0, le.k)(this, Ce), (0, le.k)(this, ye, [])), this._keys = ((0, le.k)(this, Ie), new Array)
         }
-        attachControl(PP) {
-          PP = wP.e.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.YM(), this._engine = this._scene.Ky(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
+        attachControl(ee) {
+          ee = re.f.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.yE(), this._engine = this._scene.Dw(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
             this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((JP => {
-            const RP = JP.event;
-            if (!RP.metaKey)
-              if (JP.type === lP.d.KEYDOWN) {
-                if (-1 !== this.keysUp.indexOf(RP.keyCode) || -1 !== this.keysDown.indexOf(RP.keyCode) || -1 !== this.keysLeft.indexOf(RP.keyCode) || -1 !== this.keysRight.indexOf(RP.keyCode) || -1 !== this.keysUpward.indexOf(RP.keyCode) || -1 !== this.keysDownward.indexOf(RP.keyCode) || -1 !== this.keysRotateLeft.indexOf(RP.keyCode) || -1 !== this.keysRotateRight.indexOf(RP.keyCode) || -1 !== this.keysRotateUp.indexOf(RP.keyCode) || -1 !== this.keysRotateDown.indexOf(RP.keyCode)) {
-                  -1 === this._keys.indexOf(RP.keyCode) && this._keys.push(RP.keyCode), PP || RP.preventDefault()
+          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((Qe => {
+            const je = Qe.event;
+            if (!je.metaKey)
+              if (Qe.type === Ye.e.KEYDOWN) {
+                if (-1 !== this.keysUp.indexOf(je.keyCode) || -1 !== this.keysDown.indexOf(je.keyCode) || -1 !== this.keysLeft.indexOf(je.keyCode) || -1 !== this.keysRight.indexOf(je.keyCode) || -1 !== this.keysUpward.indexOf(je.keyCode) || -1 !== this.keysDownward.indexOf(je.keyCode) || -1 !== this.keysRotateLeft.indexOf(je.keyCode) || -1 !== this.keysRotateRight.indexOf(je.keyCode) || -1 !== this.keysRotateUp.indexOf(je.keyCode) || -1 !== this.keysRotateDown.indexOf(je.keyCode)) {
+                  -1 === this._keys.indexOf(je.keyCode) && this._keys.push(je.keyCode), ee || je.preventDefault()
                 }
-              } else if (-1 !== this.keysUp.indexOf(RP.keyCode) || -1 !== this.keysDown.indexOf(RP.keyCode) || -1 !== this.keysLeft.indexOf(RP.keyCode) || -1 !== this.keysRight.indexOf(RP.keyCode) || -1 !== this.keysUpward.indexOf(RP.keyCode) || -1 !== this.keysDownward.indexOf(RP.keyCode) || -1 !== this.keysRotateLeft.indexOf(RP.keyCode) || -1 !== this.keysRotateRight.indexOf(RP.keyCode) || -1 !== this.keysRotateUp.indexOf(RP.keyCode) || -1 !== this.keysRotateDown.indexOf(RP.keyCode)) {
-              const JP = this._keys.indexOf(RP.keyCode);
-              JP >= 0 && this._keys.splice(JP, 1), PP || RP.preventDefault()
+              } else if (-1 !== this.keysUp.indexOf(je.keyCode) || -1 !== this.keysDown.indexOf(je.keyCode) || -1 !== this.keysLeft.indexOf(je.keyCode) || -1 !== this.keysRight.indexOf(je.keyCode) || -1 !== this.keysUpward.indexOf(je.keyCode) || -1 !== this.keysDownward.indexOf(je.keyCode) || -1 !== this.keysRotateLeft.indexOf(je.keyCode) || -1 !== this.keysRotateRight.indexOf(je.keyCode) || -1 !== this.keysRotateUp.indexOf(je.keyCode) || -1 !== this.keysRotateDown.indexOf(je.keyCode)) {
+              const Qe = this._keys.indexOf(je.keyCode);
+              Qe >= 0 && this._keys.splice(Qe, 1), ee || je.preventDefault()
             }
           })))
         }
@@ -61,18 +61,18 @@ export const modules = {
         }
         checkInputs() {
           if (this._onKeyboardObserver) {
-            const PP = this.camera,
-              JP = PP.movement.input,
-              RP = JP.getEntry("keyboard", "translate"),
-              AP = JP.getEntry("keyboard", "rotate"),
-              fP = AP?.sensitivity ?? 1,
-              SP = PP._localDirection.nAP(0, 0, 0);
-            for (let sP = 0; sP < this._keys.length; sP++) {
-              const JP = this._keys[sP]; - 1 !== this.keysLeft.indexOf(JP) ? SP.x -= 1 : -1 !== this.keysUp.indexOf(JP) ? SP.z += 1 : -1 !== this.keysRight.indexOf(JP) ? SP.x += 1 : -1 !== this.keysDown.indexOf(JP) ? SP.z -= 1 : -1 !== this.keysUpward.indexOf(JP) ? SP.y += 1 : -1 !== this.keysDownward.indexOf(JP) ? SP.y -= 1 : -1 !== this.keysRotateLeft.indexOf(JP) ? AP && (PP.cameraRotation.y -= this._getLocalRotation() * fP) : -1 !== this.keysRotateRight.indexOf(JP) ? AP && (PP.cameraRotation.y += this._getLocalRotation() * fP) : -1 !== this.keysRotateUp.indexOf(JP) ? AP && (PP.cameraRotation.x -= this._getLocalRotation() * fP) : -1 !== this.keysRotateDown.indexOf(JP) && AP && (PP.cameraRotation.x += this._getLocalRotation() * fP)
+            const ee = this.camera,
+              Qe = ee.movement.input,
+              je = Qe.getEntry("keyboard", "translate"),
+              le = Qe.getEntry("keyboard", "rotate"),
+              Me = le?.sensitivity ?? 1,
+              Re = ee._localDirection.fle(0, 0, 0);
+            for (let ae = 0; ae < this._keys.length; ae++) {
+              const Qe = this._keys[ae]; - 1 !== this.keysLeft.indexOf(Qe) ? Re.x -= 1 : -1 !== this.keysUp.indexOf(Qe) ? Re.z += 1 : -1 !== this.keysRight.indexOf(Qe) ? Re.x += 1 : -1 !== this.keysDown.indexOf(Qe) ? Re.z -= 1 : -1 !== this.keysUpward.indexOf(Qe) ? Re.y += 1 : -1 !== this.keysDownward.indexOf(Qe) ? Re.y -= 1 : -1 !== this.keysRotateLeft.indexOf(Qe) ? le && (ee.cameraRotation.y -= this._getLocalRotation() * Me) : -1 !== this.keysRotateRight.indexOf(Qe) ? le && (ee.cameraRotation.y += this._getLocalRotation() * Me) : -1 !== this.keysRotateUp.indexOf(Qe) ? le && (ee.cameraRotation.x -= this._getLocalRotation() * Me) : -1 !== this.keysRotateDown.indexOf(Qe) && le && (ee.cameraRotation.x += this._getLocalRotation() * Me)
             }
-            if (RP && (0 !== SP.x || 0 !== SP.y || 0 !== SP.z)) {
-              const JP = PP._computeLocalCameraSpeed() * (RP.sensitivity ?? 1);
-              SP.normalize().scaleInPlace(JP), PP.YM().useRightHandedSystem && (SP.z *= -1), PP.getViewMatrix().invertToRef(PP._cameraTransformMatrix), sP.s.TransformNormalToRef(SP, PP._cameraTransformMatrix, PP._transformedDirection), PP.cameraDirection.addInPlace(PP._transformedDirection)
+            if (je && (0 !== Re.x || 0 !== Re.y || 0 !== Re.z)) {
+              const Qe = ee._computeLocalCameraSpeed() * (je.sensitivity ?? 1);
+              Re.normalize().scaleInPlace(Qe), ee.yE().useRightHandedSystem && (Re.z *= -1), ee.getViewMatrix().invertToRef(ee._cameraTransformMatrix), ae.q.TransformNormalToRef(Re, ee._cameraTransformMatrix, ee._transformedDirection), ee.cameraDirection.addInPlace(ee._transformedDirection)
             }
           }
         }
@@ -86,237 +86,237 @@ export const modules = {
           return "keyboard"
         }
         _getLocalRotation() {
-          const PP = this.camera._calculateHandednessMultiplier();
-          return this.rotationSpeed * this._engine.getDeltaTime() / 1e3 * PP
+          const ee = this.camera._calculateHandednessMultiplier();
+          return this.rotationSpeed * this._engine.getDeltaTime() / 1e3 * ee
         }
       }, (() => {
-        const sP = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        JP = [(0, fP.F)()], RP = [(0, fP.F)()], SP = [(0, fP.F)()], GP = [(0, fP.F)()], IP = [(0, fP.F)()], gP = [(0, fP.F)()], jP = [(0, fP.F)()], vP = [(0, fP.F)()], yP = [(0, fP.F)()], zP = [(0, fP.F)()], pP = [(0, fP.F)()], (0, AP.j)(null, null, JP, {
+        const ae = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        Qe = [(0, Me.J)()], je = [(0, Me.J)()], Re = [(0, Me.J)()], ne = [(0, Me.J)()], oe = [(0, Me.J)()], Ke = [(0, Me.J)()], ie = [(0, Me.J)()], Ae = [(0, Me.J)()], we = [(0, Me.J)()], fe = [(0, Me.J)()], Ne = [(0, Me.J)()], (0, le.h)(null, null, Qe, {
           kind: "field",
           name: "keysUp",
           static: !1,
           private: !1,
           access: {
-            has: PP => "keysUp" in PP,
-            get: PP => PP.keysUp,
-            set: (PP, JP) => {
-              PP.keysUp = JP
+            has: ee => "keysUp" in ee,
+            get: ee => ee.keysUp,
+            set: (ee, Qe) => {
+              ee.keysUp = Qe
             }
           },
-          metadata: sP
-        }, xP, LP), (0, AP.j)(null, null, RP, {
+          metadata: ae
+        }, Pe, me), (0, le.h)(null, null, je, {
           kind: "field",
           name: "keysUpward",
           static: !1,
           private: !1,
           access: {
-            has: PP => "keysUpward" in PP,
-            get: PP => PP.keysUpward,
-            set: (PP, JP) => {
-              PP.keysUpward = JP
+            has: ee => "keysUpward" in ee,
+            get: ee => ee.keysUpward,
+            set: (ee, Qe) => {
+              ee.keysUpward = Qe
             }
           },
-          metadata: sP
-        }, HP, ZP), (0, AP.j)(null, null, SP, {
+          metadata: ae
+        }, pe, ce), (0, le.h)(null, null, Re, {
           kind: "field",
           name: "keysDown",
           static: !1,
           private: !1,
           access: {
-            has: PP => "keysDown" in PP,
-            get: PP => PP.keysDown,
-            set: (PP, JP) => {
-              PP.keysDown = JP
+            has: ee => "keysDown" in ee,
+            get: ee => ee.keysDown,
+            set: (ee, Qe) => {
+              ee.keysDown = Qe
             }
           },
-          metadata: sP
-        }, nP, DP), (0, AP.j)(null, null, GP, {
+          metadata: ae
+        }, ve, Se), (0, le.h)(null, null, ne, {
           kind: "field",
           name: "keysDownward",
           static: !1,
           private: !1,
           access: {
-            has: PP => "keysDownward" in PP,
-            get: PP => PP.keysDownward,
-            set: (PP, JP) => {
-              PP.keysDownward = JP
+            has: ee => "keysDownward" in ee,
+            get: ee => ee.keysDownward,
+            set: (ee, Qe) => {
+              ee.keysDownward = Qe
             }
           },
-          metadata: sP
-        }, TP, hP), (0, AP.j)(null, null, IP, {
+          metadata: ae
+        }, he, Ge), (0, le.h)(null, null, oe, {
           kind: "field",
           name: "keysLeft",
           static: !1,
           private: !1,
           access: {
-            has: PP => "keysLeft" in PP,
-            get: PP => PP.keysLeft,
-            set: (PP, JP) => {
-              PP.keysLeft = JP
+            has: ee => "keysLeft" in ee,
+            get: ee => ee.keysLeft,
+            set: (ee, Qe) => {
+              ee.keysLeft = Qe
             }
           },
-          metadata: sP
-        }, aP, YP), (0, AP.j)(null, null, gP, {
+          metadata: ae
+        }, Fe, ge), (0, le.h)(null, null, Ke, {
           kind: "field",
           name: "keysRight",
           static: !1,
           private: !1,
           access: {
-            has: PP => "keysRight" in PP,
-            get: PP => PP.keysRight,
-            set: (PP, JP) => {
-              PP.keysRight = JP
+            has: ee => "keysRight" in ee,
+            get: ee => ee.keysRight,
+            set: (ee, Qe) => {
+              ee.keysRight = Qe
             }
           },
-          metadata: sP
-        }, iP, WP), (0, AP.j)(null, null, jP, {
+          metadata: ae
+        }, te, Be), (0, le.h)(null, null, ie, {
           kind: "field",
           name: "rotationSpeed",
           static: !1,
           private: !1,
           access: {
-            has: PP => "rotationSpeed" in PP,
-            get: PP => PP.rotationSpeed,
-            set: (PP, JP) => {
-              PP.rotationSpeed = JP
+            has: ee => "rotationSpeed" in ee,
+            get: ee => ee.rotationSpeed,
+            set: (ee, Qe) => {
+              ee.rotationSpeed = Qe
             }
           },
-          metadata: sP
-        }, mP, OP), (0, AP.j)(null, null, vP, {
+          metadata: ae
+        }, ze, Le), (0, le.h)(null, null, Ae, {
           kind: "field",
           name: "keysRotateLeft",
           static: !1,
           private: !1,
           access: {
-            has: PP => "keysRotateLeft" in PP,
-            get: PP => PP.keysRotateLeft,
-            set: (PP, JP) => {
-              PP.keysRotateLeft = JP
+            has: ee => "keysRotateLeft" in ee,
+            get: ee => ee.keysRotateLeft,
+            set: (ee, Qe) => {
+              ee.keysRotateLeft = Qe
             }
           },
-          metadata: sP
-        }, rP, XP), (0, AP.j)(null, null, yP, {
+          metadata: ae
+        }, Te, Ue), (0, le.h)(null, null, we, {
           kind: "field",
           name: "keysRotateRight",
           static: !1,
           private: !1,
           access: {
-            has: PP => "keysRotateRight" in PP,
-            get: PP => PP.keysRotateRight,
-            set: (PP, JP) => {
-              PP.keysRotateRight = JP
+            has: ee => "keysRotateRight" in ee,
+            get: ee => ee.keysRotateRight,
+            set: (ee, Qe) => {
+              ee.keysRotateRight = Qe
             }
           },
-          metadata: sP
-        }, oP, NP), (0, AP.j)(null, null, zP, {
+          metadata: ae
+        }, qe, Je), (0, le.h)(null, null, fe, {
           kind: "field",
           name: "keysRotateUp",
           static: !1,
           private: !1,
           access: {
-            has: PP => "keysRotateUp" in PP,
-            get: PP => PP.keysRotateUp,
-            set: (PP, JP) => {
-              PP.keysRotateUp = JP
+            has: ee => "keysRotateUp" in ee,
+            get: ee => ee.keysRotateUp,
+            set: (ee, Qe) => {
+              ee.keysRotateUp = Qe
             }
           },
-          metadata: sP
-        }, cP, FP), (0, AP.j)(null, null, pP, {
+          metadata: ae
+        }, We, Ce), (0, le.h)(null, null, Ne, {
           kind: "field",
           name: "keysRotateDown",
           static: !1,
           private: !1,
           access: {
-            has: PP => "keysRotateDown" in PP,
-            get: PP => PP.keysRotateDown,
-            set: (PP, JP) => {
-              PP.keysRotateDown = JP
+            has: ee => "keysRotateDown" in ee,
+            get: ee => ee.keysRotateDown,
+            set: (ee, Qe) => {
+              ee.keysRotateDown = Qe
             }
           },
-          metadata: sP
-        }, kP, qP), sP && Object.defineProperty(PP, Symbol.metadata, {
+          metadata: ae
+        }, ye, Ie), ae && Object.defineProperty(ee, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: sP
+          value: ae
         })
-      })(), PP
+      })(), ee
     })();
-    GP.c.FreeCameraKeyboardMoveInput = IP;
-    var gP = RP(40997),
-      jP = RP(44722);
-    let vP = (() => {
-      var PP;
-      let JP, RP, sP = [],
-        SP = [],
-        GP = [],
-        lP = [];
-      return PP = class {
-        _applyPointerRotation(PP, JP) {
+    ne.b.FreeCameraKeyboardMoveInput = oe;
+    var Ke = je(40942),
+      ie = je(44594);
+    let Ae = (() => {
+      var ee;
+      let Qe, je, ae = [],
+        Re = [],
+        ne = [],
+        Ye = [];
+      return ee = class {
+        _applyPointerRotation(ee, Qe) {
           this._pointerConditions.button = this._currentActiveButton;
-          const RP = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions);
-          if (!RP || "rotate" !== RP.interaction) return;
-          const AP = RP.mPP ?? RP.sensitivity ?? 1 / this.angularSensibility,
-            fP = RP.OPP ?? RP.sensitivity ?? 1 / this.angularSensibility;
-          this.camera.cameraRotation.y += PP * AP, this.camera.cameraRotation.x += JP * fP
+          const je = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions);
+          if (!je || "rotate" !== je.interaction) return;
+          const le = je.Uee ?? je.sensitivity ?? 1 / this.angularSensibility,
+            Me = je.qee ?? je.sensitivity ?? 1 / this.angularSensibility;
+          this.camera.cameraRotation.y += ee * le, this.camera.cameraRotation.x += Qe * Me
         }
         constructor() {
-          let PP = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-          this.touchEnabled = PP, this.buttons = (0, AP.l)(this, sP, [0, 1, 2]), this.angularSensibility = ((0, AP.l)(this, SP), (0, AP.l)(this, GP, 2e3)), this._pointerInput = (0, AP.l)(this, lP), this._previousPosition = null, this.onPointerMovedObservable = new gP.b, this._allowCameraRotation = !0, this._currentActiveButton = -1, this._activePointerId = -1, this._pointerConditions = {}
+          let ee = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+          this.touchEnabled = ee, this.buttons = (0, le.k)(this, ae, [0, 1, 2]), this.angularSensibility = ((0, le.k)(this, Re), (0, le.k)(this, ne, 2e3)), this._pointerInput = (0, le.k)(this, Ye), this._previousPosition = null, this.onPointerMovedObservable = new Ke.e, this._allowCameraRotation = !0, this._currentActiveButton = -1, this._activePointerId = -1, this._pointerConditions = {}
         }
-        attachControl(PP) {
-          PP = wP.e.BackCompatCameraNoPreventDefault(arguments);
-          const JP = this.camera.Ky(),
-            RP = JP.getInputElement();
-          this._pointerInput || (this._pointerInput = AP => {
-            const fP = AP.event,
-              sP = "touch" === fP.pointerType;
-            if (!this.touchEnabled && sP) return;
-            if (AP.type !== jP.b.POINTERMOVE && -1 === this.buttons.indexOf(fP.button)) return;
-            const SP = fP.target;
-            if (AP.type === jP.b.POINTERDOWN) {
-              if (sP && -1 !== this._activePointerId || !sP && -1 !== this._currentActiveButton) return;
-              this._activePointerId = fP.pointerId;
+        attachControl(ee) {
+          ee = re.f.BackCompatCameraNoPreventDefault(arguments);
+          const Qe = this.camera.Dw(),
+            je = Qe.getInputElement();
+          this._pointerInput || (this._pointerInput = le => {
+            const Me = le.event,
+              ae = "touch" === Me.pointerType;
+            if (!this.touchEnabled && ae) return;
+            if (le.type !== ie.c.POINTERMOVE && -1 === this.buttons.indexOf(Me.button)) return;
+            const Re = Me.target;
+            if (le.type === ie.c.POINTERDOWN) {
+              if (ae && -1 !== this._activePointerId || !ae && -1 !== this._currentActiveButton) return;
+              this._activePointerId = Me.pointerId;
               try {
-                SP?.setPointerCapture(fP.pointerId)
-              } catch (GP) {} - 1 === this._currentActiveButton && (this._currentActiveButton = fP.button), this._previousPosition = {
-                x: fP.clientX,
-                y: fP.clientY
-              }, PP || (fP.preventDefault(), RP && RP.focus()), JP.isPointerLock && this._onMouseMove && this._onMouseMove(AP.event)
-            } else if (AP.type === jP.b.POINTERUP) {
-              if (sP && this._activePointerId !== fP.pointerId || !sP && this._currentActiveButton !== fP.button) return;
+                Re?.setPointerCapture(Me.pointerId)
+              } catch (ne) {} - 1 === this._currentActiveButton && (this._currentActiveButton = Me.button), this._previousPosition = {
+                x: Me.clientX,
+                y: Me.clientY
+              }, ee || (Me.preventDefault(), je && je.focus()), Qe.isPointerLock && this._onMouseMove && this._onMouseMove(le.event)
+            } else if (le.type === ie.c.POINTERUP) {
+              if (ae && this._activePointerId !== Me.pointerId || !ae && this._currentActiveButton !== Me.button) return;
               try {
-                SP?.releasePointerCapture(fP.pointerId)
-              } catch (GP) {}
-              this._currentActiveButton = -1, this._previousPosition = null, PP || fP.preventDefault(), this._activePointerId = -1
-            } else if (AP.type === jP.b.POINTERMOVE && (this._activePointerId === fP.pointerId || !sP))
-              if (JP.isPointerLock && this._onMouseMove) this._onMouseMove(AP.event);
+                Re?.releasePointerCapture(Me.pointerId)
+              } catch (ne) {}
+              this._currentActiveButton = -1, this._previousPosition = null, ee || Me.preventDefault(), this._activePointerId = -1
+            } else if (le.type === ie.c.POINTERMOVE && (this._activePointerId === Me.pointerId || !ae))
+              if (Qe.isPointerLock && this._onMouseMove) this._onMouseMove(le.event);
               else if (this._previousPosition) {
-              const JP = this.camera._calculateHandednessMultiplier(),
-                RP = (fP.clientX - this._previousPosition.x) * JP,
-                AP = (fP.clientY - this._previousPosition.y) * JP;
-              this._allowCameraRotation && this._applyPointerRotation(RP, AP), this.onPointerMovedObservable.notifyObservers({
-                offsetX: RP,
-                offsetY: AP
+              const Qe = this.camera._calculateHandednessMultiplier(),
+                je = (Me.clientX - this._previousPosition.x) * Qe,
+                le = (Me.clientY - this._previousPosition.y) * Qe;
+              this._allowCameraRotation && this._applyPointerRotation(je, le), this.onPointerMovedObservable.notifyObservers({
+                offsetX: je,
+                offsetY: le
               }), this._previousPosition = {
-                x: fP.clientX,
-                y: fP.clientY
-              }, PP || fP.preventDefault()
+                x: Me.clientX,
+                y: Me.clientY
+              }, ee || Me.preventDefault()
             }
-          }), this._onMouseMove = RP => {
-            if (!JP.isPointerLock) return;
-            const AP = this.camera._calculateHandednessMultiplier();
-            this._applyPointerRotation(RP.movementX * AP, RP.movementY * AP), this._previousPosition = null, PP || RP.preventDefault()
-          }, this._observer = this.camera.YM()._inputManager._addCameraPointerObserver(this._pointerInput, jP.b.POINTERDOWN | jP.b.POINTERUP | jP.b.POINTERMOVE), RP && (this._contextMenuBind = PP => this.onContextMenu(PP), RP.addEventListener("contextmenu", this._contextMenuBind, !1))
+          }), this._onMouseMove = je => {
+            if (!Qe.isPointerLock) return;
+            const le = this.camera._calculateHandednessMultiplier();
+            this._applyPointerRotation(je.movementX * le, je.movementY * le), this._previousPosition = null, ee || je.preventDefault()
+          }, this._observer = this.camera.yE()._inputManager._addCameraPointerObserver(this._pointerInput, ie.c.POINTERDOWN | ie.c.POINTERUP | ie.c.POINTERMOVE), je && (this._contextMenuBind = ee => this.onContextMenu(ee), je.addEventListener("contextmenu", this._contextMenuBind, !1))
         }
-        onContextMenu(PP) {
-          PP.preventDefault()
+        onContextMenu(ee) {
+          ee.preventDefault()
         }
         detachControl() {
           if (this._observer) {
-            if (this.camera.YM()._inputManager._removeCameraPointerObserver(this._observer), this._contextMenuBind) {
-              const PP = this.camera.Ky().getInputElement();
-              PP && PP.removeEventListener("contextmenu", this._contextMenuBind)
+            if (this.camera.yE()._inputManager._removeCameraPointerObserver(this._observer), this._contextMenuBind) {
+              const ee = this.camera.Dw().getInputElement();
+              ee && ee.removeEventListener("contextmenu", this._contextMenuBind)
             }
             this.onPointerMovedObservable && this.onPointerMovedObservable.clear(), this._observer = null, this._onMouseMove = null, this._previousPosition = null
           }
@@ -329,65 +329,65 @@ export const modules = {
           return "mouse"
         }
       }, (() => {
-        const wP = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        JP = [(0, fP.F)()], RP = [(0, fP.F)()], (0, AP.j)(null, null, JP, {
+        const re = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        Qe = [(0, Me.J)()], je = [(0, Me.J)()], (0, le.h)(null, null, Qe, {
           kind: "field",
           name: "buttons",
           static: !1,
           private: !1,
           access: {
-            has: PP => "buttons" in PP,
-            get: PP => PP.buttons,
-            set: (PP, JP) => {
-              PP.buttons = JP
+            has: ee => "buttons" in ee,
+            get: ee => ee.buttons,
+            set: (ee, Qe) => {
+              ee.buttons = Qe
             }
           },
-          metadata: wP
-        }, sP, SP), (0, AP.j)(null, null, RP, {
+          metadata: re
+        }, ae, Re), (0, le.h)(null, null, je, {
           kind: "field",
           name: "angularSensibility",
           static: !1,
           private: !1,
           access: {
-            has: PP => "angularSensibility" in PP,
-            get: PP => PP.angularSensibility,
-            set: (PP, JP) => {
-              PP.angularSensibility = JP
+            has: ee => "angularSensibility" in ee,
+            get: ee => ee.angularSensibility,
+            set: (ee, Qe) => {
+              ee.angularSensibility = Qe
             }
           },
-          metadata: wP
-        }, GP, lP), wP && Object.defineProperty(PP, Symbol.metadata, {
+          metadata: re
+        }, ne, Ye), re && Object.defineProperty(ee, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: wP
+          value: re
         })
-      })(), PP
+      })(), ee
     })();
-    GP.c.FreeCameraMouseInput = vP;
-    var yP = RP(44740);
-    let zP = (() => {
-      var PP;
-      let JP, RP, sP, SP = [],
-        GP = [],
-        lP = [],
-        IP = [],
-        vP = [],
-        zP = [];
-      return PP = class {
+    ne.b.FreeCameraMouseInput = Ae;
+    var we = je(44610);
+    let fe = (() => {
+      var ee;
+      let Qe, je, ae, Re = [],
+        ne = [],
+        Ye = [],
+        oe = [],
+        Ae = [],
+        fe = [];
+      return ee = class {
         constructor() {
-          this.wheelPrecisionX = (0, AP.l)(this, SP, 3), this.wheelPrecisionY = ((0, AP.l)(this, GP), (0, AP.l)(this, lP, 3)), this.wheelPrecisionZ = ((0, AP.l)(this, IP), (0, AP.l)(this, vP, 3)), this.onChangedObservable = ((0, AP.l)(this, zP), new gP.b), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0, this._ffMultiplier = 12, this._normalize = 120
+          this.wheelPrecisionX = (0, le.k)(this, Re, 3), this.wheelPrecisionY = ((0, le.k)(this, ne), (0, le.k)(this, Ye, 3)), this.wheelPrecisionZ = ((0, le.k)(this, oe), (0, le.k)(this, Ae, 3)), this.onChangedObservable = ((0, le.k)(this, fe), new Ke.e), this._wheelDeltaX = 0, this._wheelDeltaY = 0, this._wheelDeltaZ = 0, this._ffMultiplier = 12, this._normalize = 120
         }
-        attachControl(PP) {
-          PP = wP.e.BackCompatCameraNoPreventDefault(arguments), this._wheel = JP => {
-            if (JP.type !== jP.b.POINTERWHEEL) return;
-            const RP = JP.event,
-              AP = RP.deltaMode === yP.c.DOM_DELTA_LINE ? this._ffMultiplier : 1;
-            this._wheelDeltaX += this.wheelPrecisionX * AP * RP.deltaX / this._normalize, this._wheelDeltaY -= this.wheelPrecisionY * AP * RP.deltaY / this._normalize, this._wheelDeltaZ += this.wheelPrecisionZ * AP * RP.deltaZ / this._normalize, RP.preventDefault && (PP || RP.preventDefault())
-          }, this._observer = this.camera.YM()._inputManager._addCameraPointerObserver(this._wheel, jP.b.POINTERWHEEL)
+        attachControl(ee) {
+          ee = re.f.BackCompatCameraNoPreventDefault(arguments), this._wheel = Qe => {
+            if (Qe.type !== ie.c.POINTERWHEEL) return;
+            const je = Qe.event,
+              le = je.deltaMode === we.b.DOM_DELTA_LINE ? this._ffMultiplier : 1;
+            this._wheelDeltaX += this.wheelPrecisionX * le * je.deltaX / this._normalize, this._wheelDeltaY -= this.wheelPrecisionY * le * je.deltaY / this._normalize, this._wheelDeltaZ += this.wheelPrecisionZ * le * je.deltaZ / this._normalize, je.preventDefault && (ee || je.preventDefault())
+          }, this._observer = this.camera.yE()._inputManager._addCameraPointerObserver(this._wheel, ie.c.POINTERWHEEL)
         }
         detachControl() {
-          this._observer && (this.camera.YM()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null), this.onChangedObservable && this.onChangedObservable.clear()
+          this._observer && (this.camera.yE()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null), this.onChangedObservable && this.onChangedObservable.clear()
         }
         checkInputs() {
           this.onChangedObservable.notifyObservers({
@@ -403,325 +403,325 @@ export const modules = {
           return "mousewheel"
         }
       }, (() => {
-        const wP = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        JP = [(0, fP.F)()], RP = [(0, fP.F)()], sP = [(0, fP.F)()], (0, AP.j)(null, null, JP, {
+        const re = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        Qe = [(0, Me.J)()], je = [(0, Me.J)()], ae = [(0, Me.J)()], (0, le.h)(null, null, Qe, {
           kind: "field",
           name: "wheelPrecisionX",
           static: !1,
           private: !1,
           access: {
-            has: PP => "wheelPrecisionX" in PP,
-            get: PP => PP.wheelPrecisionX,
-            set: (PP, JP) => {
-              PP.wheelPrecisionX = JP
+            has: ee => "wheelPrecisionX" in ee,
+            get: ee => ee.wheelPrecisionX,
+            set: (ee, Qe) => {
+              ee.wheelPrecisionX = Qe
             }
           },
-          metadata: wP
-        }, SP, GP), (0, AP.j)(null, null, RP, {
+          metadata: re
+        }, Re, ne), (0, le.h)(null, null, je, {
           kind: "field",
           name: "wheelPrecisionY",
           static: !1,
           private: !1,
           access: {
-            has: PP => "wheelPrecisionY" in PP,
-            get: PP => PP.wheelPrecisionY,
-            set: (PP, JP) => {
-              PP.wheelPrecisionY = JP
+            has: ee => "wheelPrecisionY" in ee,
+            get: ee => ee.wheelPrecisionY,
+            set: (ee, Qe) => {
+              ee.wheelPrecisionY = Qe
             }
           },
-          metadata: wP
-        }, lP, IP), (0, AP.j)(null, null, sP, {
+          metadata: re
+        }, Ye, oe), (0, le.h)(null, null, ae, {
           kind: "field",
           name: "wheelPrecisionZ",
           static: !1,
           private: !1,
           access: {
-            has: PP => "wheelPrecisionZ" in PP,
-            get: PP => PP.wheelPrecisionZ,
-            set: (PP, JP) => {
-              PP.wheelPrecisionZ = JP
+            has: ee => "wheelPrecisionZ" in ee,
+            get: ee => ee.wheelPrecisionZ,
+            set: (ee, Qe) => {
+              ee.wheelPrecisionZ = Qe
             }
           },
-          metadata: wP
-        }, vP, zP), wP && Object.defineProperty(PP, Symbol.metadata, {
+          metadata: re
+        }, Ae, fe), re && Object.defineProperty(ee, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: wP
+          value: re
         })
-      })(), PP
+      })(), ee
     })();
-    var pP;
-    ! function(PP) {
-      PP[PP.MoveRelative = 0] = "MoveRelative", PP[PP.RotateRelative = 1] = "RotateRelative", PP[PP.MoveScene = 2] = "MoveScene"
-    }(pP || (pP = {}));
-    let xP = (() => {
-      var PP;
-      let JP, RP, SP, GP, lP, wP, IP, gP, jP, vP = zP,
-        yP = [];
-      return PP = class extends vP {
+    var Ne;
+    ! function(ee) {
+      ee[ee.MoveRelative = 0] = "MoveRelative", ee[ee.RotateRelative = 1] = "RotateRelative", ee[ee.MoveScene = 2] = "MoveScene"
+    }(Ne || (Ne = {}));
+    let Pe = (() => {
+      var ee;
+      let Qe, je, Re, ne, Ye, re, oe, Ke, ie, Ae = fe,
+        we = [];
+      return ee = class extends Ae {
         constructor() {
-          super(...arguments), this.camera = (0, AP.l)(this, yP), this._moveRelative = sP.s.Zero(), this._rotateRelative = sP.s.Zero(), this._moveScene = sP.s.Zero(), this._wheelXAction = pP.MoveRelative, this._wheelXActionCoordinate = 0, this._wheelYAction = pP.MoveRelative, this._wheelYActionCoordinate = 2, this._wheelZAction = null, this._wheelZActionCoordinate = null
+          super(...arguments), this.camera = (0, le.k)(this, we), this._moveRelative = ae.q.Zero(), this._rotateRelative = ae.q.Zero(), this._moveScene = ae.q.Zero(), this._wheelXAction = Ne.MoveRelative, this._wheelXActionCoordinate = 0, this._wheelYAction = Ne.MoveRelative, this._wheelYActionCoordinate = 2, this._wheelZAction = null, this._wheelZActionCoordinate = null
         }
         getClassName() {
           return "FreeCameraMouseWheelInput"
         }
-        set wheelXMoveRelative(PP) {
-          null === PP && this._wheelXAction !== pP.MoveRelative || (this._wheelXAction = pP.MoveRelative, this._wheelXActionCoordinate = PP)
+        set wheelXMoveRelative(ee) {
+          null === ee && this._wheelXAction !== Ne.MoveRelative || (this._wheelXAction = Ne.MoveRelative, this._wheelXActionCoordinate = ee)
         }
         get wheelXMoveRelative() {
-          return this._wheelXAction !== pP.MoveRelative ? null : this._wheelXActionCoordinate
+          return this._wheelXAction !== Ne.MoveRelative ? null : this._wheelXActionCoordinate
         }
-        set wheelYMoveRelative(PP) {
-          null === PP && this._wheelYAction !== pP.MoveRelative || (this._wheelYAction = pP.MoveRelative, this._wheelYActionCoordinate = PP)
+        set wheelYMoveRelative(ee) {
+          null === ee && this._wheelYAction !== Ne.MoveRelative || (this._wheelYAction = Ne.MoveRelative, this._wheelYActionCoordinate = ee)
         }
         get wheelYMoveRelative() {
-          return this._wheelYAction !== pP.MoveRelative ? null : this._wheelYActionCoordinate
+          return this._wheelYAction !== Ne.MoveRelative ? null : this._wheelYActionCoordinate
         }
-        set wheelZMoveRelative(PP) {
-          null === PP && this._wheelZAction !== pP.MoveRelative || (this._wheelZAction = pP.MoveRelative, this._wheelZActionCoordinate = PP)
+        set wheelZMoveRelative(ee) {
+          null === ee && this._wheelZAction !== Ne.MoveRelative || (this._wheelZAction = Ne.MoveRelative, this._wheelZActionCoordinate = ee)
         }
         get wheelZMoveRelative() {
-          return this._wheelZAction !== pP.MoveRelative ? null : this._wheelZActionCoordinate
+          return this._wheelZAction !== Ne.MoveRelative ? null : this._wheelZActionCoordinate
         }
-        set wheelXRotateRelative(PP) {
-          null === PP && this._wheelXAction !== pP.RotateRelative || (this._wheelXAction = pP.RotateRelative, this._wheelXActionCoordinate = PP)
+        set wheelXRotateRelative(ee) {
+          null === ee && this._wheelXAction !== Ne.RotateRelative || (this._wheelXAction = Ne.RotateRelative, this._wheelXActionCoordinate = ee)
         }
         get wheelXRotateRelative() {
-          return this._wheelXAction !== pP.RotateRelative ? null : this._wheelXActionCoordinate
+          return this._wheelXAction !== Ne.RotateRelative ? null : this._wheelXActionCoordinate
         }
-        set wheelYRotateRelative(PP) {
-          null === PP && this._wheelYAction !== pP.RotateRelative || (this._wheelYAction = pP.RotateRelative, this._wheelYActionCoordinate = PP)
+        set wheelYRotateRelative(ee) {
+          null === ee && this._wheelYAction !== Ne.RotateRelative || (this._wheelYAction = Ne.RotateRelative, this._wheelYActionCoordinate = ee)
         }
         get wheelYRotateRelative() {
-          return this._wheelYAction !== pP.RotateRelative ? null : this._wheelYActionCoordinate
+          return this._wheelYAction !== Ne.RotateRelative ? null : this._wheelYActionCoordinate
         }
-        set wheelZRotateRelative(PP) {
-          null === PP && this._wheelZAction !== pP.RotateRelative || (this._wheelZAction = pP.RotateRelative, this._wheelZActionCoordinate = PP)
+        set wheelZRotateRelative(ee) {
+          null === ee && this._wheelZAction !== Ne.RotateRelative || (this._wheelZAction = Ne.RotateRelative, this._wheelZActionCoordinate = ee)
         }
         get wheelZRotateRelative() {
-          return this._wheelZAction !== pP.RotateRelative ? null : this._wheelZActionCoordinate
+          return this._wheelZAction !== Ne.RotateRelative ? null : this._wheelZActionCoordinate
         }
-        set wheelXMoveScene(PP) {
-          null === PP && this._wheelXAction !== pP.MoveScene || (this._wheelXAction = pP.MoveScene, this._wheelXActionCoordinate = PP)
+        set wheelXMoveScene(ee) {
+          null === ee && this._wheelXAction !== Ne.MoveScene || (this._wheelXAction = Ne.MoveScene, this._wheelXActionCoordinate = ee)
         }
         get wheelXMoveScene() {
-          return this._wheelXAction !== pP.MoveScene ? null : this._wheelXActionCoordinate
+          return this._wheelXAction !== Ne.MoveScene ? null : this._wheelXActionCoordinate
         }
-        set wheelYMoveScene(PP) {
-          null === PP && this._wheelYAction !== pP.MoveScene || (this._wheelYAction = pP.MoveScene, this._wheelYActionCoordinate = PP)
+        set wheelYMoveScene(ee) {
+          null === ee && this._wheelYAction !== Ne.MoveScene || (this._wheelYAction = Ne.MoveScene, this._wheelYActionCoordinate = ee)
         }
         get wheelYMoveScene() {
-          return this._wheelYAction !== pP.MoveScene ? null : this._wheelYActionCoordinate
+          return this._wheelYAction !== Ne.MoveScene ? null : this._wheelYActionCoordinate
         }
-        set wheelZMoveScene(PP) {
-          null === PP && this._wheelZAction !== pP.MoveScene || (this._wheelZAction = pP.MoveScene, this._wheelZActionCoordinate = PP)
+        set wheelZMoveScene(ee) {
+          null === ee && this._wheelZAction !== Ne.MoveScene || (this._wheelZAction = Ne.MoveScene, this._wheelZActionCoordinate = ee)
         }
         get wheelZMoveScene() {
-          return this._wheelZAction !== pP.MoveScene ? null : this._wheelZActionCoordinate
+          return this._wheelZAction !== Ne.MoveScene ? null : this._wheelZActionCoordinate
         }
         checkInputs() {
           if (0 === this._wheelDeltaX && 0 === this._wheelDeltaY && 0 == this._wheelDeltaZ) return;
-          this._moveRelative.BRP(0), this._rotateRelative.BRP(0), this._moveScene.BRP(0), this._updateCamera(), this.camera.YM().useRightHandedSystem && (this._moveRelative.z *= -1);
-          const PP = sP.d.Zero();
-          this.camera.getViewMatrix().invertToRef(PP);
-          const JP = sP.s.Zero();
-          sP.s.TransformNormalToRef(this._moveRelative, PP, JP), this.camera.cameraRotation.x += this._rotateRelative.x / 200, this.camera.cameraRotation.y += this._rotateRelative.y / 200, this.camera.cameraDirection.addInPlace(JP), this.camera.cameraDirection.addInPlace(this._moveScene), super.checkInputs()
+          this._moveRelative.yje(0), this._rotateRelative.yje(0), this._moveScene.yje(0), this._updateCamera(), this.camera.yE().useRightHandedSystem && (this._moveRelative.z *= -1);
+          const ee = ae.b.Zero();
+          this.camera.getViewMatrix().invertToRef(ee);
+          const Qe = ae.q.Zero();
+          ae.q.TransformNormalToRef(this._moveRelative, ee, Qe), this.camera.cameraRotation.x += this._rotateRelative.x / 200, this.camera.cameraRotation.y += this._rotateRelative.y / 200, this.camera.cameraDirection.addInPlace(Qe), this.camera.cameraDirection.addInPlace(this._moveScene), super.checkInputs()
         }
         _updateCamera() {
           this._updateCameraProperty(this._wheelDeltaX, this._wheelXAction, this._wheelXActionCoordinate), this._updateCameraProperty(this._wheelDeltaY, this._wheelYAction, this._wheelYActionCoordinate), this._updateCameraProperty(this._wheelDeltaZ, this._wheelZAction, this._wheelZActionCoordinate)
         }
-        _updateCameraProperty(PP, JP, RP) {
-          if (0 === PP) return;
-          if (null === JP || null === RP) return;
-          let AP = null;
-          switch (JP) {
-            case pP.MoveRelative:
-              AP = this._moveRelative;
+        _updateCameraProperty(ee, Qe, je) {
+          if (0 === ee) return;
+          if (null === Qe || null === je) return;
+          let le = null;
+          switch (Qe) {
+            case Ne.MoveRelative:
+              le = this._moveRelative;
               break;
-            case pP.RotateRelative:
-              AP = this._rotateRelative;
+            case Ne.RotateRelative:
+              le = this._rotateRelative;
               break;
-            case pP.MoveScene:
-              AP = this._moveScene
+            case Ne.MoveScene:
+              le = this._moveScene
           }
-          switch (RP) {
+          switch (je) {
             case 0:
-              AP.set(PP, 0, 0);
+              le.set(ee, 0, 0);
               break;
             case 1:
-              AP.set(0, PP, 0);
+              le.set(0, ee, 0);
               break;
             case 2:
-              AP.set(0, 0, PP)
+              le.set(0, 0, ee)
           }
         }
       }, (() => {
-        const sP = "function" === typeof Symbol && Symbol.metadata ? Object.create(vP[Symbol.metadata] ?? null) : void 0;
-        JP = [(0, fP.F)()], RP = [(0, fP.F)()], SP = [(0, fP.F)()], GP = [(0, fP.F)()], lP = [(0, fP.F)()], wP = [(0, fP.F)()], IP = [(0, fP.F)()], gP = [(0, fP.F)()], jP = [(0, fP.F)()], (0, AP.j)(PP, null, JP, {
+        const ae = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ae[Symbol.metadata] ?? null) : void 0;
+        Qe = [(0, Me.J)()], je = [(0, Me.J)()], Re = [(0, Me.J)()], ne = [(0, Me.J)()], Ye = [(0, Me.J)()], re = [(0, Me.J)()], oe = [(0, Me.J)()], Ke = [(0, Me.J)()], ie = [(0, Me.J)()], (0, le.h)(ee, null, Qe, {
           kind: "setter",
           name: "wheelXMoveRelative",
           static: !1,
           private: !1,
           access: {
-            has: PP => "wheelXMoveRelative" in PP,
-            set: (PP, JP) => {
-              PP.wheelXMoveRelative = JP
+            has: ee => "wheelXMoveRelative" in ee,
+            set: (ee, Qe) => {
+              ee.wheelXMoveRelative = Qe
             }
           },
-          metadata: sP
-        }, null, yP), (0, AP.j)(PP, null, RP, {
+          metadata: ae
+        }, null, we), (0, le.h)(ee, null, je, {
           kind: "setter",
           name: "wheelYMoveRelative",
           static: !1,
           private: !1,
           access: {
-            has: PP => "wheelYMoveRelative" in PP,
-            set: (PP, JP) => {
-              PP.wheelYMoveRelative = JP
+            has: ee => "wheelYMoveRelative" in ee,
+            set: (ee, Qe) => {
+              ee.wheelYMoveRelative = Qe
             }
           },
-          metadata: sP
-        }, null, yP), (0, AP.j)(PP, null, SP, {
+          metadata: ae
+        }, null, we), (0, le.h)(ee, null, Re, {
           kind: "setter",
           name: "wheelZMoveRelative",
           static: !1,
           private: !1,
           access: {
-            has: PP => "wheelZMoveRelative" in PP,
-            set: (PP, JP) => {
-              PP.wheelZMoveRelative = JP
+            has: ee => "wheelZMoveRelative" in ee,
+            set: (ee, Qe) => {
+              ee.wheelZMoveRelative = Qe
             }
           },
-          metadata: sP
-        }, null, yP), (0, AP.j)(PP, null, GP, {
+          metadata: ae
+        }, null, we), (0, le.h)(ee, null, ne, {
           kind: "setter",
           name: "wheelXRotateRelative",
           static: !1,
           private: !1,
           access: {
-            has: PP => "wheelXRotateRelative" in PP,
-            set: (PP, JP) => {
-              PP.wheelXRotateRelative = JP
+            has: ee => "wheelXRotateRelative" in ee,
+            set: (ee, Qe) => {
+              ee.wheelXRotateRelative = Qe
             }
           },
-          metadata: sP
-        }, null, yP), (0, AP.j)(PP, null, lP, {
+          metadata: ae
+        }, null, we), (0, le.h)(ee, null, Ye, {
           kind: "setter",
           name: "wheelYRotateRelative",
           static: !1,
           private: !1,
           access: {
-            has: PP => "wheelYRotateRelative" in PP,
-            set: (PP, JP) => {
-              PP.wheelYRotateRelative = JP
+            has: ee => "wheelYRotateRelative" in ee,
+            set: (ee, Qe) => {
+              ee.wheelYRotateRelative = Qe
             }
           },
-          metadata: sP
-        }, null, yP), (0, AP.j)(PP, null, wP, {
+          metadata: ae
+        }, null, we), (0, le.h)(ee, null, re, {
           kind: "setter",
           name: "wheelZRotateRelative",
           static: !1,
           private: !1,
           access: {
-            has: PP => "wheelZRotateRelative" in PP,
-            set: (PP, JP) => {
-              PP.wheelZRotateRelative = JP
+            has: ee => "wheelZRotateRelative" in ee,
+            set: (ee, Qe) => {
+              ee.wheelZRotateRelative = Qe
             }
           },
-          metadata: sP
-        }, null, yP), (0, AP.j)(PP, null, IP, {
+          metadata: ae
+        }, null, we), (0, le.h)(ee, null, oe, {
           kind: "setter",
           name: "wheelXMoveScene",
           static: !1,
           private: !1,
           access: {
-            has: PP => "wheelXMoveScene" in PP,
-            set: (PP, JP) => {
-              PP.wheelXMoveScene = JP
+            has: ee => "wheelXMoveScene" in ee,
+            set: (ee, Qe) => {
+              ee.wheelXMoveScene = Qe
             }
           },
-          metadata: sP
-        }, null, yP), (0, AP.j)(PP, null, gP, {
+          metadata: ae
+        }, null, we), (0, le.h)(ee, null, Ke, {
           kind: "setter",
           name: "wheelYMoveScene",
           static: !1,
           private: !1,
           access: {
-            has: PP => "wheelYMoveScene" in PP,
-            set: (PP, JP) => {
-              PP.wheelYMoveScene = JP
+            has: ee => "wheelYMoveScene" in ee,
+            set: (ee, Qe) => {
+              ee.wheelYMoveScene = Qe
             }
           },
-          metadata: sP
-        }, null, yP), (0, AP.j)(PP, null, jP, {
+          metadata: ae
+        }, null, we), (0, le.h)(ee, null, ie, {
           kind: "setter",
           name: "wheelZMoveScene",
           static: !1,
           private: !1,
           access: {
-            has: PP => "wheelZMoveScene" in PP,
-            set: (PP, JP) => {
-              PP.wheelZMoveScene = JP
+            has: ee => "wheelZMoveScene" in ee,
+            set: (ee, Qe) => {
+              ee.wheelZMoveScene = Qe
             }
           },
-          metadata: sP
-        }, null, yP), sP && Object.defineProperty(PP, Symbol.metadata, {
+          metadata: ae
+        }, null, we), ae && Object.defineProperty(ee, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: sP
+          value: ae
         })
-      })(), PP
+      })(), ee
     })();
-    GP.c.FreeCameraMouseWheelInput = xP;
-    let LP = (() => {
-      var PP;
-      let JP, RP, SP = [],
-        GP = [],
-        lP = [],
-        IP = [];
-      return PP = class {
+    ne.b.FreeCameraMouseWheelInput = Pe;
+    let me = (() => {
+      var ee;
+      let Qe, je, Re = [],
+        ne = [],
+        Ye = [],
+        oe = [];
+      return ee = class {
         constructor() {
-          let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          this.allowMouse = PP, this.touchAngularSensibility = (0, AP.l)(this, SP, 2e5), this.touchMoveSensibility = ((0, AP.l)(this, GP), (0, AP.l)(this, lP, 250)), this.singleFingerRotate = ((0, AP.l)(this, IP), !1), this._offsetX = null, this._offsetY = null, this._pointerPressed = new Array, this._isSafari = wP.e.IsSafari()
+          let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          this.allowMouse = ee, this.touchAngularSensibility = (0, le.k)(this, Re, 2e5), this.touchMoveSensibility = ((0, le.k)(this, ne), (0, le.k)(this, Ye, 250)), this.singleFingerRotate = ((0, le.k)(this, oe), !1), this._offsetX = null, this._offsetY = null, this._pointerPressed = new Array, this._isSafari = re.f.IsSafari()
         }
-        attachControl(PP) {
-          PP = wP.e.BackCompatCameraNoPreventDefault(arguments);
-          let JP = null;
+        attachControl(ee) {
+          ee = re.f.BackCompatCameraNoPreventDefault(arguments);
+          let Qe = null;
           if (void 0 === this._pointerInput && (this._onLostFocus = () => {
               this._offsetX = null, this._offsetY = null
-            }, this._pointerInput = RP => {
-              const AP = RP.event,
-                fP = "mouse" === AP.pointerType || this._isSafari && "undefined" === typeof AP.pointerType;
-              if (this.allowMouse || !fP)
-                if (RP.type === jP.b.POINTERDOWN) {
-                  if (PP || AP.preventDefault(), this._pointerPressed.push(AP.pointerId), 1 !== this._pointerPressed.length) return;
-                  JP = {
-                    x: AP.clientX,
-                    y: AP.clientY
+            }, this._pointerInput = je => {
+              const le = je.event,
+                Me = "mouse" === le.pointerType || this._isSafari && "undefined" === typeof le.pointerType;
+              if (this.allowMouse || !Me)
+                if (je.type === ie.c.POINTERDOWN) {
+                  if (ee || le.preventDefault(), this._pointerPressed.push(le.pointerId), 1 !== this._pointerPressed.length) return;
+                  Qe = {
+                    x: le.clientX,
+                    y: le.clientY
                   }
-                } else if (RP.type === jP.b.POINTERUP) {
-                PP || AP.preventDefault();
-                const RP = this._pointerPressed.indexOf(AP.pointerId);
-                if (-1 === RP) return;
-                if (this._pointerPressed.splice(RP, 1), 0 != RP) return;
-                JP = null, this._offsetX = null, this._offsetY = null
-              } else if (RP.type === jP.b.POINTERMOVE) {
-                if (PP || AP.preventDefault(), !JP) return;
-                if (0 != this._pointerPressed.indexOf(AP.pointerId)) return;
-                this._offsetX = AP.clientX - JP.x, this._offsetY = -(AP.clientY - JP.y)
+                } else if (je.type === ie.c.POINTERUP) {
+                ee || le.preventDefault();
+                const je = this._pointerPressed.indexOf(le.pointerId);
+                if (-1 === je) return;
+                if (this._pointerPressed.splice(je, 1), 0 != je) return;
+                Qe = null, this._offsetX = null, this._offsetY = null
+              } else if (je.type === ie.c.POINTERMOVE) {
+                if (ee || le.preventDefault(), !Qe) return;
+                if (0 != this._pointerPressed.indexOf(le.pointerId)) return;
+                this._offsetX = le.clientX - Qe.x, this._offsetY = -(le.clientY - Qe.y)
               }
-            }), this._observer = this.camera.YM()._inputManager._addCameraPointerObserver(this._pointerInput, jP.b.POINTERDOWN | jP.b.POINTERUP | jP.b.POINTERMOVE), this._onLostFocus) {
-            const PP = this.camera.Ky().getInputElement();
-            PP && PP.addEventListener("blur", this._onLostFocus)
+            }), this._observer = this.camera.yE()._inputManager._addCameraPointerObserver(this._pointerInput, ie.c.POINTERDOWN | ie.c.POINTERUP | ie.c.POINTERMOVE), this._onLostFocus) {
+            const ee = this.camera.Dw().getInputElement();
+            ee && ee.addEventListener("blur", this._onLostFocus)
           }
         }
         detachControl() {
           if (this._pointerInput) {
-            if (this._observer && (this.camera.YM()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null), this._onLostFocus) {
-              const PP = this.camera.Ky().getInputElement();
-              PP && PP.removeEventListener("blur", this._onLostFocus), this._onLostFocus = null
+            if (this._observer && (this.camera.yE()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null), this._onLostFocus) {
+              const ee = this.camera.Dw().getInputElement();
+              ee && ee.removeEventListener("blur", this._onLostFocus), this._onLostFocus = null
             }
             this._pointerPressed.length = 0, this._offsetX = null, this._offsetY = null
           }
@@ -729,21 +729,21 @@ export const modules = {
         checkInputs() {
           if (null === this._offsetX || null === this._offsetY) return;
           if (0 === this._offsetX && 0 === this._offsetY) return;
-          const PP = this.camera,
-            JP = PP.movement.input,
-            RP = JP.getEntry("touch", "rotate"),
-            AP = JP.getEntry("touch", "translate"),
-            fP = PP._calculateHandednessMultiplier(),
-            SP = this.singleFingerRotate && 1 === this._pointerPressed.length || !this.singleFingerRotate && this._pointerPressed.length > 1;
-          if (RP) {
-            const JP = RP.sensitivity ?? 1 / this.touchAngularSensibility;
-            PP.cameraRotation.y = this._offsetX * fP * JP, SP && (PP.cameraRotation.x = -this._offsetY * fP * JP)
+          const ee = this.camera,
+            Qe = ee.movement.input,
+            je = Qe.getEntry("touch", "rotate"),
+            le = Qe.getEntry("touch", "translate"),
+            Me = ee._calculateHandednessMultiplier(),
+            Re = this.singleFingerRotate && 1 === this._pointerPressed.length || !this.singleFingerRotate && this._pointerPressed.length > 1;
+          if (je) {
+            const Qe = je.sensitivity ?? 1 / this.touchAngularSensibility;
+            ee.cameraRotation.y = this._offsetX * Me * Qe, Re && (ee.cameraRotation.x = -this._offsetY * Me * Qe)
           }
-          if (!SP && AP) {
-            const JP = PP._computeLocalCameraSpeed(),
-              RP = AP.sensitivity ?? (0 !== this.touchMoveSensibility ? 1 / this.touchMoveSensibility : 0),
-              fP = sP.m.Cy[0];
-            fP.nAP(0, 0, JP * this._offsetY * RP), sP.d.RotationYawPitchRollToRef(PP.rotation.y, PP.rotation.x, 0, PP._cameraRotationMatrix), sP.s.TransformCoordinatesToRef(fP, PP._cameraRotationMatrix, fP), PP.cameraDirection.addInPlace(fP)
+          if (!Re && le) {
+            const Qe = ee._computeLocalCameraSpeed(),
+              je = le.sensitivity ?? (0 !== this.touchMoveSensibility ? 1 / this.touchMoveSensibility : 0),
+              Me = ae.m.Qf[0];
+            Me.fle(0, 0, Qe * this._offsetY * je), ae.b.RotationYawPitchRollToRef(ee.rotation.y, ee.rotation.x, 0, ee._cameraRotationMatrix), ae.q.TransformCoordinatesToRef(Me, ee._cameraRotationMatrix, Me), ee.cameraDirection.addInPlace(Me)
           }
         }
         getClassName() {
@@ -753,204 +753,204 @@ export const modules = {
           return "touch"
         }
       }, (() => {
-        const sP = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        JP = [(0, fP.F)()], RP = [(0, fP.F)()], (0, AP.j)(null, null, JP, {
+        const ae = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        Qe = [(0, Me.J)()], je = [(0, Me.J)()], (0, le.h)(null, null, Qe, {
           kind: "field",
           name: "touchAngularSensibility",
           static: !1,
           private: !1,
           access: {
-            has: PP => "touchAngularSensibility" in PP,
-            get: PP => PP.touchAngularSensibility,
-            set: (PP, JP) => {
-              PP.touchAngularSensibility = JP
+            has: ee => "touchAngularSensibility" in ee,
+            get: ee => ee.touchAngularSensibility,
+            set: (ee, Qe) => {
+              ee.touchAngularSensibility = Qe
             }
           },
-          metadata: sP
-        }, SP, GP), (0, AP.j)(null, null, RP, {
+          metadata: ae
+        }, Re, ne), (0, le.h)(null, null, je, {
           kind: "field",
           name: "touchMoveSensibility",
           static: !1,
           private: !1,
           access: {
-            has: PP => "touchMoveSensibility" in PP,
-            get: PP => PP.touchMoveSensibility,
-            set: (PP, JP) => {
-              PP.touchMoveSensibility = JP
+            has: ee => "touchMoveSensibility" in ee,
+            get: ee => ee.touchMoveSensibility,
+            set: (ee, Qe) => {
+              ee.touchMoveSensibility = Qe
             }
           },
-          metadata: sP
-        }, lP, IP), sP && Object.defineProperty(PP, Symbol.metadata, {
+          metadata: ae
+        }, Ye, oe), ae && Object.defineProperty(ee, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: sP
+          value: ae
         })
-      })(), PP
+      })(), ee
     })();
-    GP.c.FreeCameraTouchInput = LP;
-    var HP, ZP, nP, DP = RP(44430);
-    class TP extends GP.e {
-      constructor(PP) {
-        super(PP), this._mouseInput = null, this._mouseWheelInput = null
+    ne.b.FreeCameraTouchInput = me;
+    var pe, ce, ve, Se = je(44307);
+    class he extends ne.e {
+      constructor(ee) {
+        super(ee), this._mouseInput = null, this._mouseWheelInput = null
       }
       addKeyboard() {
-        return this.add(new IP), this
+        return this.add(new oe), this
       }
       addMouse() {
-        let PP = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._mouseInput || (this._mouseInput = new vP(PP), this.add(this._mouseInput)), this
+        let ee = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return this._mouseInput || (this._mouseInput = new Ae(ee), this.add(this._mouseInput)), this
       }
       removeMouse() {
         return this._mouseInput && this.remove(this._mouseInput), this
       }
       addMouseWheel() {
-        return this._mouseWheelInput || (this._mouseWheelInput = new xP, this.add(this._mouseWheelInput)), this
+        return this._mouseWheelInput || (this._mouseWheelInput = new Pe, this.add(this._mouseWheelInput)), this
       }
       removeMouseWheel() {
         return this._mouseWheelInput && this.remove(this._mouseWheelInput), this
       }
       addTouch() {
-        return this.add(new LP), this
+        return this.add(new me), this
       }
       clear() {
         super.clear(), this._mouseInput = null
       }
-    }(HP = TP.prototype).addDeviceOrientation ?? (HP.addDeviceOrientation = (0, DP.j)("FreeCameraInputsManager", "addDeviceOrientation")), (ZP = TP.prototype).addVirtualJoystick ?? (ZP.addVirtualJoystick = (0, DP.j)("FreeCameraInputsManager", "addVirtualJoystick")), (nP = TP.prototype).addGamepad ?? (nP.addGamepad = (0, DP.j)("FreeCameraInputsManager", "addGamepad"));
-    var hP = RP(44448),
-      aP = RP(41014);
-    let YP = (() => {
-        var PP;
-        let JP, RP, GP, lP, IP = SP.g,
-          gP = [],
-          jP = [],
-          vP = [],
-          yP = [],
-          zP = [],
-          pP = [],
-          xP = [],
-          LP = [];
-        return PP = class extends IP {
+    }(pe = he.prototype).addDeviceOrientation ?? (pe.addDeviceOrientation = (0, Se.k)("FreeCameraInputsManager", "addDeviceOrientation")), (ce = he.prototype).addVirtualJoystick ?? (ce.addVirtualJoystick = (0, Se.k)("FreeCameraInputsManager", "addVirtualJoystick")), (ve = he.prototype).addGamepad ?? (ve.addGamepad = (0, Se.k)("FreeCameraInputsManager", "addGamepad"));
+    var Ge = je(44325),
+      Fe = je(40959);
+    let ge = (() => {
+        var ee;
+        let Qe, je, ne, Ye, oe = Re.h,
+          Ke = [],
+          ie = [],
+          Ae = [],
+          we = [],
+          fe = [],
+          Ne = [],
+          Pe = [],
+          me = [];
+        return ee = class extends oe {
           get angularSensibility() {
-            const PP = this.inputs.attached.mouse;
-            return PP ? PP.angularSensibility : 0
+            const ee = this.inputs.attached.mouse;
+            return ee ? ee.angularSensibility : 0
           }
-          set angularSensibility(PP) {
-            const JP = this.inputs.attached.mouse;
-            JP && (JP.angularSensibility = PP)
+          set angularSensibility(ee) {
+            const Qe = this.inputs.attached.mouse;
+            Qe && (Qe.angularSensibility = ee)
           }
           get keysUp() {
-            const PP = this.inputs.attached.keyboard;
-            return PP ? PP.keysUp : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysUp : []
           }
-          set keysUp(PP) {
-            const JP = this.inputs.attached.keyboard;
-            JP && (JP.keysUp = PP)
+          set keysUp(ee) {
+            const Qe = this.inputs.attached.keyboard;
+            Qe && (Qe.keysUp = ee)
           }
           get keysUpward() {
-            const PP = this.inputs.attached.keyboard;
-            return PP ? PP.keysUpward : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysUpward : []
           }
-          set keysUpward(PP) {
-            const JP = this.inputs.attached.keyboard;
-            JP && (JP.keysUpward = PP)
+          set keysUpward(ee) {
+            const Qe = this.inputs.attached.keyboard;
+            Qe && (Qe.keysUpward = ee)
           }
           get keysDown() {
-            const PP = this.inputs.attached.keyboard;
-            return PP ? PP.keysDown : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysDown : []
           }
-          set keysDown(PP) {
-            const JP = this.inputs.attached.keyboard;
-            JP && (JP.keysDown = PP)
+          set keysDown(ee) {
+            const Qe = this.inputs.attached.keyboard;
+            Qe && (Qe.keysDown = ee)
           }
           get keysDownward() {
-            const PP = this.inputs.attached.keyboard;
-            return PP ? PP.keysDownward : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysDownward : []
           }
-          set keysDownward(PP) {
-            const JP = this.inputs.attached.keyboard;
-            JP && (JP.keysDownward = PP)
+          set keysDownward(ee) {
+            const Qe = this.inputs.attached.keyboard;
+            Qe && (Qe.keysDownward = ee)
           }
           get keysLeft() {
-            const PP = this.inputs.attached.keyboard;
-            return PP ? PP.keysLeft : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysLeft : []
           }
-          set keysLeft(PP) {
-            const JP = this.inputs.attached.keyboard;
-            JP && (JP.keysLeft = PP)
+          set keysLeft(ee) {
+            const Qe = this.inputs.attached.keyboard;
+            Qe && (Qe.keysLeft = ee)
           }
           get keysRight() {
-            const PP = this.inputs.attached.keyboard;
-            return PP ? PP.keysRight : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysRight : []
           }
-          set keysRight(PP) {
-            const JP = this.inputs.attached.keyboard;
-            JP && (JP.keysRight = PP)
+          set keysRight(ee) {
+            const Qe = this.inputs.attached.keyboard;
+            Qe && (Qe.keysRight = ee)
           }
           get keysRotateLeft() {
-            const PP = this.inputs.attached.keyboard;
-            return PP ? PP.keysRotateLeft : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysRotateLeft : []
           }
-          set keysRotateLeft(PP) {
-            const JP = this.inputs.attached.keyboard;
-            JP && (JP.keysRotateLeft = PP)
+          set keysRotateLeft(ee) {
+            const Qe = this.inputs.attached.keyboard;
+            Qe && (Qe.keysRotateLeft = ee)
           }
           get keysRotateRight() {
-            const PP = this.inputs.attached.keyboard;
-            return PP ? PP.keysRotateRight : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysRotateRight : []
           }
-          set keysRotateRight(PP) {
-            const JP = this.inputs.attached.keyboard;
-            JP && (JP.keysRotateRight = PP)
+          set keysRotateRight(ee) {
+            const Qe = this.inputs.attached.keyboard;
+            Qe && (Qe.keysRotateRight = ee)
           }
           get keysRotateUp() {
-            const PP = this.inputs.attached.keyboard;
-            return PP ? PP.keysRotateUp : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysRotateUp : []
           }
-          set keysRotateUp(PP) {
-            const JP = this.inputs.attached.keyboard;
-            JP && (JP.keysRotateUp = PP)
+          set keysRotateUp(ee) {
+            const Qe = this.inputs.attached.keyboard;
+            Qe && (Qe.keysRotateUp = ee)
           }
           get keysRotateDown() {
-            const PP = this.inputs.attached.keyboard;
-            return PP ? PP.keysRotateDown : []
+            const ee = this.inputs.attached.keyboard;
+            return ee ? ee.keysRotateDown : []
           }
-          set keysRotateDown(PP) {
-            const JP = this.inputs.attached.keyboard;
-            JP && (JP.keysRotateDown = PP)
+          set keysRotateDown(ee) {
+            const Qe = this.inputs.attached.keyboard;
+            Qe && (Qe.keysRotateDown = ee)
           }
-          constructor(PP, JP, RP) {
-            var fP;
-            super(PP, JP, RP, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), fP = this, this.ellipsoid = (0, AP.l)(this, gP, new sP.s(.5, 1, .5)), this.ellipsoidOffset = ((0, AP.l)(this, jP), (0, AP.l)(this, vP, new sP.s(0, 0, 0))), this.checkCollisions = ((0, AP.l)(this, yP), (0, AP.l)(this, zP, !1)), this.applyGravity = ((0, AP.l)(this, pP), (0, AP.l)(this, xP, !1)), this.inputs = (0, AP.l)(this, LP), this._needMoveForGravity = !1, this._oldPosition = sP.s.Zero(), this._diffPosition = sP.s.Zero(), this._newPosition = sP.s.Zero(), this._collisionMask = -1, this._onCollisionPositionChange = function(PP, JP) {
-              let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              fP._newPosition.Wk(JP), fP._newPosition.subtractToRef(fP._oldPosition, fP._diffPosition), fP._diffPosition.length() > hP.d.CollisionsEpsilon && (fP.position.addToRef(fP._diffPosition, fP._deferredPositionUpdate), fP._deferOnly ? fP._deferredUpdated = !0 : fP.position.Wk(fP._deferredPositionUpdate), fP.Nj && RP && fP.Nj(RP))
-            }, this.inputs = new TP(this), this.inputs.addKeyboard().addMouse()
+          constructor(ee, Qe, je) {
+            var Me;
+            super(ee, Qe, je, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3]), Me = this, this.ellipsoid = (0, le.k)(this, Ke, new ae.q(.5, 1, .5)), this.ellipsoidOffset = ((0, le.k)(this, ie), (0, le.k)(this, Ae, new ae.q(0, 0, 0))), this.checkCollisions = ((0, le.k)(this, we), (0, le.k)(this, fe, !1)), this.applyGravity = ((0, le.k)(this, Ne), (0, le.k)(this, Pe, !1)), this.inputs = (0, le.k)(this, me), this._needMoveForGravity = !1, this._oldPosition = ae.q.Zero(), this._diffPosition = ae.q.Zero(), this._newPosition = ae.q.Zero(), this._collisionMask = -1, this._onCollisionPositionChange = function(ee, Qe) {
+              let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+              Me._newPosition.fC(Qe), Me._newPosition.subtractToRef(Me._oldPosition, Me._diffPosition), Me._diffPosition.length() > Ge.c.CollisionsEpsilon && (Me.position.addToRef(Me._diffPosition, Me._deferredPositionUpdate), Me._deferOnly ? Me._deferredUpdated = !0 : Me.position.fC(Me._deferredPositionUpdate), Me.Di && je && Me.Di(je))
+            }, this.inputs = new he(this), this.inputs.addKeyboard().addMouse()
           }
-          attachControl(PP, JP) {
-            JP = wP.e.BackCompatCameraNoPreventDefault(arguments), this.inputs.attachElement(JP)
+          attachControl(ee, Qe) {
+            Qe = re.f.BackCompatCameraNoPreventDefault(arguments), this.inputs.attachElement(Qe)
           }
           detachControl() {
-            this.inputs.detachElement(), this.cameraDirection = new sP.s(0, 0, 0), this.cameraRotation = new sP.o(0, 0)
+            this.inputs.detachElement(), this.cameraDirection = new ae.q(0, 0, 0), this.cameraRotation = new ae.o(0, 0)
           }
           get collisionMask() {
             return this._collisionMask
           }
-          set collisionMask(PP) {
-            this._collisionMask = isNaN(PP) ? -1 : PP
+          set collisionMask(ee) {
+            this._collisionMask = isNaN(ee) ? -1 : ee
           }
-          _collideWithWorld(PP) {
-            let JP;
-            JP = this.parent ? sP.s.TransformCoordinates(this.position, this.parent.getWorldMatrix()) : this.position, JP.subtractFromFloatsToRef(0, this.ellipsoid.y, 0, this._oldPosition), this._oldPosition.addInPlace(this.ellipsoidOffset);
-            const RP = this.YM().collisionCoordinator;
-            this._collider || (this._collider = RP.createCollider()), this._collider._radius = this.ellipsoid, this._collider.collisionMask = this._collisionMask;
-            let AP = PP;
-            this.applyGravity && (AP = PP.add(this.YM().gravity)), RP.getNewPosition(this._oldPosition, AP, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
+          _collideWithWorld(ee) {
+            let Qe;
+            Qe = this.parent ? ae.q.TransformCoordinates(this.position, this.parent.getWorldMatrix()) : this.position, Qe.subtractFromFloatsToRef(0, this.ellipsoid.y, 0, this._oldPosition), this._oldPosition.addInPlace(this.ellipsoidOffset);
+            const je = this.yE().collisionCoordinator;
+            this._collider || (this._collider = je.createCollider()), this._collider._radius = this.ellipsoid, this._collider.collisionMask = this._collisionMask;
+            let le = ee;
+            this.applyGravity && (le = ee.add(this.yE().gravity)), je.getNewPosition(this._oldPosition, le, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
           }
           _checkInputs() {
-            this._localDirection || (this._localDirection = sP.s.Zero(), this._transformedDirection = sP.s.Zero()), this.inputs.checkInputs(), super._checkInputs()
+            this._localDirection || (this._localDirection = ae.q.Zero(), this._transformedDirection = ae.q.Zero()), this.inputs.checkInputs(), super._checkInputs()
           }
-          set needMoveForGravity(PP) {
-            this._needMoveForGravity = PP
+          set needMoveForGravity(ee) {
+            this._needMoveForGravity = ee
           }
           get needMoveForGravity() {
             return this._needMoveForGravity
@@ -959,7 +959,7 @@ export const modules = {
             return this._needMoveForGravity || Math.abs(this.cameraDirection.x) > 0 || Math.abs(this.cameraDirection.y) > 0 || Math.abs(this.cameraDirection.z) > 0
           }
           _updatePosition() {
-            this.checkCollisions && this.YM().collisionsEnabled ? this._collideWithWorld(this.cameraDirection) : super._updatePosition()
+            this.checkCollisions && this.yE().collisionsEnabled ? this._collideWithWorld(this.cameraDirection) : super._updatePosition()
           }
           dispose() {
             this.inputs.clear(), super.dispose()
@@ -968,70 +968,70 @@ export const modules = {
             return "FreeCamera"
           }
         }, (() => {
-          const sP = "function" === typeof Symbol && Symbol.metadata ? Object.create(IP[Symbol.metadata] ?? null) : void 0;
-          JP = [(0, fP.D)()], RP = [(0, fP.D)()], GP = [(0, fP.F)()], lP = [(0, fP.F)()], (0, AP.j)(null, null, JP, {
+          const ae = "function" === typeof Symbol && Symbol.metadata ? Object.create(oe[Symbol.metadata] ?? null) : void 0;
+          Qe = [(0, Me.G)()], je = [(0, Me.G)()], ne = [(0, Me.J)()], Ye = [(0, Me.J)()], (0, le.h)(null, null, Qe, {
             kind: "field",
             name: "ellipsoid",
             static: !1,
             private: !1,
             access: {
-              has: PP => "ellipsoid" in PP,
-              get: PP => PP.ellipsoid,
-              set: (PP, JP) => {
-                PP.ellipsoid = JP
+              has: ee => "ellipsoid" in ee,
+              get: ee => ee.ellipsoid,
+              set: (ee, Qe) => {
+                ee.ellipsoid = Qe
               }
             },
-            metadata: sP
-          }, gP, jP), (0, AP.j)(null, null, RP, {
+            metadata: ae
+          }, Ke, ie), (0, le.h)(null, null, je, {
             kind: "field",
             name: "ellipsoidOffset",
             static: !1,
             private: !1,
             access: {
-              has: PP => "ellipsoidOffset" in PP,
-              get: PP => PP.ellipsoidOffset,
-              set: (PP, JP) => {
-                PP.ellipsoidOffset = JP
+              has: ee => "ellipsoidOffset" in ee,
+              get: ee => ee.ellipsoidOffset,
+              set: (ee, Qe) => {
+                ee.ellipsoidOffset = Qe
               }
             },
-            metadata: sP
-          }, vP, yP), (0, AP.j)(null, null, GP, {
+            metadata: ae
+          }, Ae, we), (0, le.h)(null, null, ne, {
             kind: "field",
             name: "checkCollisions",
             static: !1,
             private: !1,
             access: {
-              has: PP => "checkCollisions" in PP,
-              get: PP => PP.checkCollisions,
-              set: (PP, JP) => {
-                PP.checkCollisions = JP
+              has: ee => "checkCollisions" in ee,
+              get: ee => ee.checkCollisions,
+              set: (ee, Qe) => {
+                ee.checkCollisions = Qe
               }
             },
-            metadata: sP
-          }, zP, pP), (0, AP.j)(null, null, lP, {
+            metadata: ae
+          }, fe, Ne), (0, le.h)(null, null, Ye, {
             kind: "field",
             name: "applyGravity",
             static: !1,
             private: !1,
             access: {
-              has: PP => "applyGravity" in PP,
-              get: PP => PP.applyGravity,
-              set: (PP, JP) => {
-                PP.applyGravity = JP
+              has: ee => "applyGravity" in ee,
+              get: ee => ee.applyGravity,
+              set: (ee, Qe) => {
+                ee.applyGravity = Qe
               }
             },
-            metadata: sP
-          }, xP, LP), sP && Object.defineProperty(PP, Symbol.metadata, {
+            metadata: ae
+          }, Pe, me), ae && Object.defineProperty(ee, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: sP
+            value: ae
           })
-        })(), PP
+        })(), ee
       })(),
-      iP = !1;
-    iP || (iP = !0, (0, aP.f)("BABYLON.FreeCamera", YP))
+      te = !1;
+    te || (te = !0, (0, Fe.e)("BABYLON.FreeCamera", ge))
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

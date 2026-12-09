@@ -1,848 +1,848 @@
 export const id = 232;
 export const ids = [232];
 export const modules = {
-  39956: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => jJ
+  39925: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      default: () => iQ
     });
-    var AP = RP(71),
-      fP = RP(1871),
-      sP = RP(457),
-      SP = RP(792),
-      GP = RP(1968),
-      lP = RP(1509),
-      wP = RP(1895),
-      IP = RP(1843),
-      gP = RP(4798);
-    const jP = {
+    var le = je(69),
+      Me = je(1863),
+      ae = je(450),
+      Re = je(762),
+      ne = je(1950),
+      Ye = je(1491),
+      re = je(1884),
+      oe = je(1837),
+      Ke = je(4805);
+    const ie = {
       retries: 2,
       minTimeout: 2e3
     };
-    var vP = RP(1348),
-      yP = RP(1965),
-      zP = RP(1357),
-      pP = RP(2359),
-      xP = RP(1442),
-      LP = RP(433),
-      HP = RP(4070),
-      ZP = RP(5686),
-      nP = RP(1797),
-      DP = RP(1784),
-      TP = RP(1857),
-      hP = RP(4400),
-      aP = RP(4432),
-      YP = RP(16321),
-      iP = RP(3670),
-      WP = RP(1337),
-      mP = RP.n(WP),
-      OP = RP(1706),
-      rP = RP(1536);
+    var Ae = je(1329),
+      we = je(1948),
+      fe = je(1333),
+      Ne = je(2320),
+      Pe = je(1412),
+      me = je(430),
+      pe = je(4067),
+      ce = je(5648),
+      ve = je(1782),
+      Se = je(1768),
+      he = je(1850),
+      Ge = je(4377),
+      Fe = je(4408),
+      ge = je(16374),
+      te = je(3684),
+      Be = je(1315),
+      ze = je.n(Be),
+      Le = je(1676),
+      Te = je(1515);
 
-    function XP(PP) {
+    function Ue(ee) {
       let {
-        icon: JP,
-        label: RP,
-        value: AP,
-        tone: fP
-      } = PP;
-      return (0, rP.jsxs)("div", {
-        className: `PlayerProfileStat PlayerProfileStat--${fP}`,
-        children: [(0, rP.jsx)(OP.b, {
-          name: JP,
+        icon: Qe,
+        label: je,
+        value: le,
+        tone: Me
+      } = ee;
+      return (0, Te.jsxs)("div", {
+        className: `PlayerProfileStat PlayerProfileStat--${Me}`,
+        children: [(0, Te.jsx)(Le.e, {
+          name: Qe,
           className: "PlayerProfileStatIcon"
-        }), (0, rP.jsxs)("div", {
+        }), (0, Te.jsxs)("div", {
           className: "PlayerProfileStatText",
-          children: [(0, rP.jsx)("div", {
+          children: [(0, Te.jsx)("div", {
             className: "PlayerProfileStatLabel SmallTextLight",
-            children: RP
-          }), (0, rP.jsx)("div", {
+            children: je
+          }), (0, Te.jsx)("div", {
             className: "PlayerProfileStatValue",
-            children: AP
+            children: le
           })]
         })]
       })
     }
-    var oP = RP(36960),
-      NP = RP(6048);
-    var cP = RP(5275),
-      FP = RP(1673),
-      kP = RP(6199),
-      qP = RP(6201),
-      eP = RP(6190);
+    var qe = je(36973),
+      Je = je(6010);
+    var We = je(5263),
+      Ce = je(1652),
+      ye = je(6171),
+      Ie = je(6178),
+      He = je(6168);
 
-    function dP(PP, JP, RP) {
-      const AP = [];
-      for (let fP = RP - (0, NP.r)(RP); fP + NP.c > JP; fP -= NP.c) {
-        const sP = [];
-        for (let AP = fP; AP < fP + NP.c; AP++) sP.push(AP < JP || AP > RP ? null : {
-          day: AP,
-          played: PP.has(AP)
+    function se(ee, Qe, je) {
+      const le = [];
+      for (let Me = je - (0, Je.s)(je); Me + Je.d > Qe; Me -= Je.d) {
+        const ae = [];
+        for (let le = Me; le < Me + Je.d; le++) ae.push(le < Qe || le > je ? null : {
+          day: le,
+          played: ee.has(le)
         });
-        AP.push({
-          start: fP,
-          days: sP
+        le.push({
+          start: Me,
+          days: ae
         })
       }
-      return AP
+      return le
     }
-    const KP = {
+    const be = {
       anyone: "homePage:profileVisibilityAnyone",
       friends: "homePage:profileVisibilityFriends",
       self: "homePage:profileVisibilitySelf"
     };
 
-    function BP(PP) {
-      return PP instanceof HTMLElement && void 0 !== PP.dataset.day ? {
-        element: PP,
-        day: Number(PP.dataset.day)
+    function de(ee) {
+      return ee instanceof HTMLElement && void 0 !== ee.dataset.day ? {
+        element: ee,
+        day: Number(ee.dataset.day)
       } : null
     }
-    const QP = (0, AP.memo)((function(PP) {
-        var JP, RP, fP, SP;
+    const ke = (0, le.memo)((function(ee) {
+        var Qe, je, Me, Re;
         let {
-          playDays: GP,
-          hidden: lP,
-          extraPlayedDay: wP,
-          visibility: IP,
-          onVisibilityChange: gP,
-          userContext: jP,
-          ownStreak: vP,
-          streakSaveWaitMs: yP,
-          lastInGameDays: zP,
-          onStreakSaved: pP
-        } = PP;
+          playDays: ne,
+          hidden: Ye,
+          extraPlayedDay: re,
+          visibility: oe,
+          onVisibilityChange: Ke,
+          userContext: ie,
+          ownStreak: Ae,
+          streakSaveWaitMs: we,
+          lastInGameDays: fe,
+          onStreakSaved: Ne
+        } = ee;
         const {
-          t: LP,
-          selectedLanguage: HP
-        } = (0, xP.A)(), [ZP, nP] = (0, AP.useState)("last12Months"), [DP, TP] = (0, AP.useState)(null), [hP, aP] = (0, AP.useState)(null), {
-          played: YP,
-          lastDay: iP
-        } = (0, AP.useMemo)((() => {
-          const PP = new Set((0, NP.q)(GP));
-          return null !== wP && PP.add(wP), {
-            played: PP,
-            lastDay: Math.max((0, NP.p)(), ...PP)
+          t: me,
+          selectedLanguage: pe
+        } = (0, Pe.F)(), [ce, ve] = (0, le.useState)("last12Months"), [Se, he] = (0, le.useState)(null), [Ge, Fe] = (0, le.useState)(null), {
+          played: ge,
+          lastDay: te
+        } = (0, le.useMemo)((() => {
+          const ee = new Set((0, Je.p)(ne));
+          return null !== re && ee.add(re), {
+            played: ee,
+            lastDay: Math.max((0, Je.n)(), ...ee)
           }
-        }), [GP, wP]), WP = (0, AP.useMemo)((() => new Set(null === vP || void 0 === vP ? void 0 : vP.savedPlayDays)), [null === vP || void 0 === vP ? void 0 : vP.savedPlayDays]), OP = (0, AP.useMemo)((() => new Set(null === vP || void 0 === vP ? void 0 : vP.frozenPlayDays)), [null === vP || void 0 === vP ? void 0 : vP.frozenPlayDays]), XP = null !== (JP = null === vP || void 0 === vP ? void 0 : vP.streakSavePrice) && void 0 !== JP ? JP : null, oP = null !== (RP = null === vP || void 0 === vP ? void 0 : vP.streakFreezePrice) && void 0 !== RP ? RP : null, QP = null !== XP, CP = (0, AP.useMemo)((() => {
-          if (!QP) return null;
-          const PP = function(PP, JP) {
-            let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            for (let AP = JP - 1; AP >= JP - RP; AP--)
-              if (!PP.has(AP)) return PP.has(AP - 1) ? AP : null;
+        }), [ne, re]), Be = (0, le.useMemo)((() => new Set(null === Ae || void 0 === Ae ? void 0 : Ae.savedPlayDays)), [null === Ae || void 0 === Ae ? void 0 : Ae.savedPlayDays]), Le = (0, le.useMemo)((() => new Set(null === Ae || void 0 === Ae ? void 0 : Ae.frozenPlayDays)), [null === Ae || void 0 === Ae ? void 0 : Ae.frozenPlayDays]), Ue = null !== (Qe = null === Ae || void 0 === Ae ? void 0 : Ae.streakSavePrice) && void 0 !== Qe ? Qe : null, qe = null !== (je = null === Ae || void 0 === Ae ? void 0 : Ae.streakFreezePrice) && void 0 !== je ? je : null, ke = null !== Ue, Oe = (0, le.useMemo)((() => {
+          if (!ke) return null;
+          const ee = function(ee, Qe) {
+            let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+            for (let le = Qe - 1; le >= Qe - je; le--)
+              if (!ee.has(le)) return ee.has(le - 1) ? le : null;
             return null
-          }(new Set((0, NP.q)(GP)), iP);
-          return null !== PP && null !== zP && PP >= zP.first && PP <= zP.last ? null : PP
-        }), [QP, GP, iP, zP]), MP = null !== CP || null !== oP, [UP, tP] = (0, AP.useState)(0), bP = (0, AP.useMemo)((() => {
-          var PP;
-          const JP = null === zP ? null : null !== (PP = zP.endedAt) && void 0 !== PP ? PP : Date.now(),
-            RP = Math.max(Date.now() + yP, null === JP ? 0 : JP + 3e5);
-          return RP > Date.now() ? RP : null
-        }), [yP, zP, GP, UP]);
-        (0, AP.useEffect)((() => {
-          if (null === bP || !MP) return;
-          const PP = setTimeout((() => {
-            pP().finally((() => {
-              tP((PP => PP + 1))
+          }(new Set((0, Je.p)(ne)), te);
+          return null !== ee && null !== fe && ee >= fe.first && ee <= fe.last ? null : ee
+        }), [ke, ne, te, fe]), Xe = null !== Oe || null !== qe, [xe, Ee] = (0, le.useState)(0), Ve = (0, le.useMemo)((() => {
+          var ee;
+          const Qe = null === fe ? null : null !== (ee = fe.endedAt) && void 0 !== ee ? ee : Date.now(),
+            je = Math.max(Date.now() + we, null === Qe ? 0 : Qe + 3e5);
+          return je > Date.now() ? je : null
+        }), [we, fe, ne, xe]);
+        (0, le.useEffect)((() => {
+          if (null === Ve || !Xe) return;
+          const ee = setTimeout((() => {
+            Ne().finally((() => {
+              Ee((ee => ee + 1))
             }))
-          }), bP - Date.now());
+          }), Ve - Date.now());
           return () => {
-            clearTimeout(PP)
+            clearTimeout(ee)
           }
-        }), [bP, MP, pP]);
-        const VP = (0, AP.useCallback)(((PP, JP) => {
-            aP(null === PP ? null : {
-              refusal: PP,
-              day: JP
+        }), [Ve, Xe, Ne]);
+        const ue = (0, le.useCallback)(((ee, Qe) => {
+            Fe(null === ee ? null : {
+              refusal: ee,
+              day: Qe
             })
           }), []),
-          [EP, uP] = (0, AP.useState)(null),
-          PJ = null === hP || null === CP || hP.day !== CP && "dayChanged" !== hP.refusal || "inGame" === hP.refusal && null === bP ? null : hP.refusal,
-          JJ = (0, NP.t)(iP),
+          [Ze, De] = (0, le.useState)(null),
+          eQ = null === Ge || null === Oe || Ge.day !== Oe && "dayChanged" !== Ge.refusal || "inGame" === Ge.refusal && null === Ve ? null : Ge.refusal,
+          QQ = (0, Je.v)(te),
           {
-            weeks: RJ,
-            daysPlayed: AJ,
-            streak: fJ
-          } = (0, AP.useMemo)((() => {
+            weeks: jQ,
+            daysPlayed: lQ,
+            streak: MQ
+          } = (0, le.useMemo)((() => {
             const {
-              first: PP,
-              last: JP
-            } = (0, NP.l)(ZP, iP);
-            let RP = 0;
-            for (const AP of YP) AP >= PP && AP <= JP && !OP.has(AP) && RP++;
+              first: ee,
+              last: Qe
+            } = (0, Je.j)(ce, te);
+            let je = 0;
+            for (const le of ge) le >= ee && le <= Qe && !Le.has(le) && je++;
             return {
-              weeks: dP(YP, PP, JP),
-              daysPlayed: RP,
-              streak: (0, NP.i)(YP, iP)
+              weeks: se(ge, ee, Qe),
+              daysPlayed: je,
+              streak: (0, Je.g)(ge, te)
             }
-          }), [YP, iP, ZP, OP]),
-          sJ = (0, AP.useMemo)((() => {
-            const PP = [{
+          }), [ge, te, ce, Le]),
+          aQ = (0, le.useMemo)((() => {
+            const ee = [{
               value: "last12Months",
-              label: LP("homePage:profileDaysPlayedLast12Months")
+              label: me("homePage:profileDaysPlayedLast12Months")
             }];
-            for (let JP = JJ; JP >= NP.f; JP--) PP.push({
-              value: String(JP),
-              label: String(JP)
+            for (let Qe = QQ; Qe >= Je.e; Qe--) ee.push({
+              value: String(Qe),
+              label: String(Qe)
             });
-            return PP
-          }), [JJ, LP]),
-          SJ = (0, AP.useMemo)((() => new Intl.DateTimeFormat(HP.code, {
+            return ee
+          }), [QQ, me]),
+          RQ = (0, le.useMemo)((() => new Intl.DateTimeFormat(pe.code, {
             month: "short",
             timeZone: "UTC"
-          })), [HP.code]),
-          GJ = (0, AP.useMemo)((() => NP.u.map((PP => ({
-            value: PP,
-            label: LP(KP[PP])
-          })))), [LP]),
-          lJ = (0, AP.useCallback)((PP => {
-            if ("mouse" !== PP.pointerType) return;
-            const JP = BP(PP.target),
-              RP = PP.target === PP.currentTarget || PP.target instanceof HTMLElement && PP.target.classList.contains("PlayerProfilePlayGraphWeek");
-            null === JP && RP || TP(JP)
+          })), [pe.code]),
+          nQ = (0, le.useMemo)((() => Je.x.map((ee => ({
+            value: ee,
+            label: me(be[ee])
+          })))), [me]),
+          YQ = (0, le.useCallback)((ee => {
+            if ("mouse" !== ee.pointerType) return;
+            const Qe = de(ee.target),
+              je = ee.target === ee.currentTarget || ee.target instanceof HTMLElement && ee.target.classList.contains("PlayerProfilePlayGraphWeek");
+            null === Qe && je || he(Qe)
           }), []),
-          wJ = (0, AP.useCallback)((PP => {
-            "mouse" === PP.pointerType && TP(null)
+          rQ = (0, le.useCallback)((ee => {
+            "mouse" === ee.pointerType && he(null)
           }), []),
-          IJ = (0, AP.useCallback)((PP => {
-            TP(BP(PP.target))
+          oQ = (0, le.useCallback)((ee => {
+            he(de(ee.target))
           }), []),
-          gJ = (0, AP.useCallback)((() => {
-            TP(null)
+          KQ = (0, le.useCallback)((() => {
+            he(null)
           }), []);
-        return (0, rP.jsxs)("div", {
+        return (0, Te.jsxs)("div", {
           className: "PlayerProfilePlayGraph",
-          children: [lP && (0, rP.jsxs)(rP.Fragment, {
-            children: [(0, rP.jsx)("div", {
+          children: [Ye && (0, Te.jsxs)(Te.Fragment, {
+            children: [(0, Te.jsx)("div", {
               className: "PlayerProfilePlayGraphTitle SmallTextBold",
-              children: LP("homePage:profileDaysPlayed")
-            }), (0, rP.jsx)("div", {
+              children: me("homePage:profileDaysPlayed")
+            }), (0, Te.jsx)("div", {
               className: "PlayerProfilePlayGraphHidden",
-              children: LP("homePage:profileDaysPlayedHidden")
+              children: me("homePage:profileDaysPlayedHidden")
             })]
-          }), !lP && (0, rP.jsxs)(rP.Fragment, {
-            children: [(0, rP.jsxs)("div", {
+          }), !Ye && (0, Te.jsxs)(Te.Fragment, {
+            children: [(0, Te.jsxs)("div", {
               className: "PlayerProfilePlayGraphHeader",
-              children: [(0, rP.jsx)("div", {
+              children: [(0, Te.jsx)("div", {
                 className: "PlayerProfilePlayGraphTitle SmallTextBold",
-                children: 1 === AJ ? LP("homePage:profileDaysPlayedCountOne") : LP("homePage:profileDaysPlayedCount", {
-                  count: AJ.toLocaleString(HP.code)
+                children: 1 === lQ ? me("homePage:profileDaysPlayedCountOne") : me("homePage:profileDaysPlayedCount", {
+                  count: lQ.toLocaleString(pe.code)
                 })
-              }), fJ > 0 && (0, rP.jsx)("div", {
+              }), MQ > 0 && (0, Te.jsx)("div", {
                 className: "PlayerProfilePlayGraphStreak SmallTextLight",
-                children: LP("homePage:profileDaysPlayedStreak", {
-                  count: fJ.toLocaleString(HP.code)
+                children: me("homePage:profileDaysPlayedStreak", {
+                  count: MQ.toLocaleString(pe.code)
                 })
-              }), (null !== XP || null !== oP) && (0, rP.jsxs)("div", {
+              }), (null !== Ue || null !== qe) && (0, Te.jsxs)("div", {
                 className: "PlayerProfilePlayGraphStreakActions",
-                children: [null !== CP && null !== XP && (0, rP.jsx)(qP.e, {
-                  day: CP,
-                  today: iP,
-                  played: YP,
-                  price: XP,
-                  disabled: null !== bP,
-                  userContext: jP,
-                  onSaved: pP,
-                  onError: VP
-                }), null !== oP && (0, rP.jsx)(eP.c, {
-                  held: null !== (fP = null === vP || void 0 === vP ? void 0 : vP.streakFreezes) && void 0 !== fP ? fP : 0,
-                  price: oP,
-                  disabled: null !== bP,
-                  userContext: jP,
-                  onBought: pP,
-                  onError: uP
+                children: [null !== Oe && null !== Ue && (0, Te.jsx)(Ie.e, {
+                  day: Oe,
+                  today: te,
+                  played: ge,
+                  price: Ue,
+                  disabled: null !== Ve,
+                  userContext: ie,
+                  onSaved: Ne,
+                  onError: ue
+                }), null !== qe && (0, Te.jsx)(He.d, {
+                  held: null !== (Me = null === Ae || void 0 === Ae ? void 0 : Ae.streakFreezes) && void 0 !== Me ? Me : 0,
+                  price: qe,
+                  disabled: null !== Ve,
+                  userContext: ie,
+                  onBought: Ne,
+                  onError: De
                 })]
-              }), (0, rP.jsxs)("div", {
+              }), (0, Te.jsxs)("div", {
                 className: "PlayerProfilePlayGraphControls",
-                children: [(0, rP.jsx)(cP.c, {
-                  options: sJ,
-                  value: null !== (SP = sJ.find((PP => PP.value === String(ZP)))) && void 0 !== SP ? SP : sJ[0],
-                  onChange: PP => {
-                    TP(null), nP("last12Months" === PP.value ? "last12Months" : Number(PP.value))
+                children: [(0, Te.jsx)(We.c, {
+                  options: aQ,
+                  value: null !== (Re = aQ.find((ee => ee.value === String(ce)))) && void 0 !== Re ? Re : aQ[0],
+                  onChange: ee => {
+                    he(null), ve("last12Months" === ee.value ? "last12Months" : Number(ee.value))
                   },
                   compact: !0,
                   keyboard: !0
-                }), null !== IP && (0, rP.jsx)(cP.c, {
-                  options: GJ,
-                  value: IP,
-                  label: LP("homePage:profileVisibility"),
-                  onChange: PP => {
-                    PP.value !== IP && gP(PP.value)
+                }), null !== oe && (0, Te.jsx)(We.c, {
+                  options: nQ,
+                  value: oe,
+                  label: me("homePage:profileVisibility"),
+                  onChange: ee => {
+                    ee.value !== oe && Ke(ee.value)
                   },
                   compact: !0,
                   keyboard: !0
                 })]
               })]
-            }), (0, rP.jsx)("div", {
+            }), (0, Te.jsx)("div", {
               className: "PlayerProfilePlayGraphWeeks",
-              onPointerOver: lJ,
-              onPointerLeave: wJ,
-              onClick: IJ,
-              children: RJ.map((PP => {
+              onPointerOver: YQ,
+              onPointerLeave: rQ,
+              onClick: oQ,
+              children: jQ.map((ee => {
                 let {
-                  start: JP,
-                  days: RP
-                } = PP;
-                const AP = function(PP) {
-                  for (const JP of PP)
-                    if (null !== JP && 1 === new Date(JP.day * sP.g).getUTCDate()) return JP.day;
+                  start: Qe,
+                  days: je
+                } = ee;
+                const le = function(ee) {
+                  for (const Qe of ee)
+                    if (null !== Qe && 1 === new Date(Qe.day * ae.g).getUTCDate()) return Qe.day;
                   return null
-                }(RP);
-                return (0, rP.jsxs)("div", {
+                }(je);
+                return (0, Te.jsxs)("div", {
                   className: "PlayerProfilePlayGraphWeek",
-                  children: [(0, rP.jsx)("div", {
+                  children: [(0, Te.jsx)("div", {
                     className: "PlayerProfilePlayGraphMonth",
-                    children: null === AP ? null : SJ.format(AP * sP.g)
-                  }), RP.map(((PP, JP) => (0, rP.jsx)("div", {
-                    className: mP()("PlayerProfilePlayGraphDay", {
-                      PlayerProfilePlayGraphPlayed: null === PP || void 0 === PP ? void 0 : PP.played,
-                      PlayerProfilePlayGraphSaved: null !== PP && WP.has(PP.day),
-                      PlayerProfilePlayGraphFrozen: null !== PP && OP.has(PP.day),
-                      PlayerProfilePlayGraphOutside: null === PP,
-                      PlayerProfilePlayGraphShown: null !== PP && PP.day === (null === DP || void 0 === DP ? void 0 : DP.day)
+                    children: null === le ? null : RQ.format(le * ae.g)
+                  }), je.map(((ee, Qe) => (0, Te.jsx)("div", {
+                    className: ze()("PlayerProfilePlayGraphDay", {
+                      PlayerProfilePlayGraphPlayed: null === ee || void 0 === ee ? void 0 : ee.played,
+                      PlayerProfilePlayGraphSaved: null !== ee && Be.has(ee.day),
+                      PlayerProfilePlayGraphFrozen: null !== ee && Le.has(ee.day),
+                      PlayerProfilePlayGraphOutside: null === ee,
+                      PlayerProfilePlayGraphShown: null !== ee && ee.day === (null === Se || void 0 === Se ? void 0 : Se.day)
                     }),
-                    "data-day": null === PP ? void 0 : PP.day
-                  }, JP)))]
-                }, JP)
+                    "data-day": null === ee ? void 0 : ee.day
+                  }, Qe)))]
+                }, Qe)
               }))
-            }), null !== DP && (0, rP.jsx)(FP.k, {
-              reference: DP.element,
+            }), null !== Se && (0, Te.jsx)(Ce.k, {
+              reference: Se.element,
               placement: "top",
               className: "",
-              onPressOutside: gJ,
-              children: OP.has(DP.day) ? LP("streakSave:frozenDay", {
-                day: (0, kP.c)(HP.code, DP.day)
-              }) : WP.has(DP.day) ? LP("streakSave:savedDay", {
-                day: (0, kP.c)(HP.code, DP.day)
-              }) : (0, kP.c)(HP.code, DP.day)
-            }), null !== PJ && (0, rP.jsx)(qP.i, {
-              refusal: PJ
-            }), null === PJ && null !== EP && (0, rP.jsx)(qP.i, {
-              refusal: EP
-            }), null === PJ && null === EP && MP && null !== bP && (0, rP.jsx)(qP.k, {})]
+              onPressOutside: KQ,
+              children: Le.has(Se.day) ? me("streakSave:frozenDay", {
+                day: (0, ye.d)(pe.code, Se.day)
+              }) : Be.has(Se.day) ? me("streakSave:savedDay", {
+                day: (0, ye.d)(pe.code, Se.day)
+              }) : (0, ye.d)(pe.code, Se.day)
+            }), null !== eQ && (0, Te.jsx)(Ie.g, {
+              refusal: eQ
+            }), null === eQ && null !== Ze && (0, Te.jsx)(Ie.g, {
+              refusal: Ze
+            }), null === eQ && null === Ze && Xe && null !== Ve && (0, Te.jsx)(Ie.i, {})]
           })]
         })
       })),
-      CP = ["playDays", "timePlayed", "matchesPlayed"],
-      MP = NP.u;
-    var UP = RP(1658),
-      tP = RP(39959),
-      bP = RP(4538);
-    const VP = {
+      Oe = ["playDays", "timePlayed", "matchesPlayed"],
+      Xe = Je.x;
+    var xe = je(1638),
+      Ee = je(39934),
+      Ve = je(4521);
+    const ue = {
       playDays: "homePage:profileDaysPlayed",
       timePlayed: "homePage:profileTimePlayed",
       matchesPlayed: "homePage:profileMatchesPlayed"
     };
 
-    function EP(PP) {
+    function Ze(ee) {
       let {
-        privacy: JP,
-        setVisibility: RP
-      } = PP;
+        privacy: Qe,
+        setVisibility: je
+      } = ee;
       const {
-        t: fP
-      } = (0, xP.A)(), sP = (0, tP.c)(JP), SP = (0, AP.useMemo)((() => MP.map((PP => ({
-        value: PP,
-        label: fP(KP[PP])
-      })))), [fP]);
-      return (0, rP.jsxs)("div", {
+        t: Me
+      } = (0, Pe.F)(), ae = (0, Ee.h)(Qe), Re = (0, le.useMemo)((() => Xe.map((ee => ({
+        value: ee,
+        label: Me(be[ee])
+      })))), [Me]);
+      return (0, Te.jsxs)("div", {
         className: "PromptGenericPopup PlayerProfilePrivacyPopup",
-        children: [(0, rP.jsx)("div", {
+        children: [(0, Te.jsx)("div", {
           className: "PromptGenericPopupTitle SmallTextBold",
-          children: fP("homePage:profilePrivacy")
-        }), (0, rP.jsx)("div", {
+          children: Me("homePage:profilePrivacy")
+        }), (0, Te.jsx)("div", {
           className: "PlayerProfilePrivacySections",
-          children: CP.map((PP => {
-            var JP;
-            return (0, rP.jsxs)("div", {
+          children: Oe.map((ee => {
+            var Qe;
+            return (0, Te.jsxs)("div", {
               className: "PlayerProfilePrivacySection",
-              children: [(0, rP.jsx)("div", {
+              children: [(0, Te.jsx)("div", {
                 className: "PlayerProfilePrivacySectionLabel SmallTextBold",
-                children: fP(VP[PP])
-              }), (0, rP.jsx)(bP.b, {
-                options: SP,
-                value: null !== (JP = null === sP || void 0 === sP ? void 0 : sP[PP]) && void 0 !== JP ? JP : null,
-                onChange: JP => {
-                  RP(PP, JP)
+                children: Me(ue[ee])
+              }), (0, Te.jsx)(Ve.b, {
+                options: Re,
+                value: null !== (Qe = null === ae || void 0 === ae ? void 0 : ae[ee]) && void 0 !== Qe ? Qe : null,
+                onChange: Qe => {
+                  je(ee, Qe)
                 },
-                ariaLabel: fP(VP[PP])
+                ariaLabel: Me(ue[ee])
               })]
-            }, PP)
+            }, ee)
           }))
         })]
       })
     }
 
-    function uP(PP) {
+    function De(ee) {
       let {
-        privacy: JP,
-        setVisibility: RP
-      } = PP;
+        privacy: Qe,
+        setVisibility: je
+      } = ee;
       const {
-        t: fP
-      } = (0, xP.A)(), sP = (0, AP.useMemo)((() => new tP.b), []);
-      (0, AP.useEffect)((() => {
-        sP.set(JP)
-      }), [sP, JP]);
-      const SP = (0, AP.useRef)(RP);
-      SP.current = RP;
-      const GP = (0, AP.useRef)(null);
-      return (0, AP.useEffect)((() => () => {
-        var PP;
-        null === (PP = GP.current) || void 0 === PP || PP.tearDownNotification()
-      }), []), (0, rP.jsxs)("button", {
+        t: Me
+      } = (0, Pe.F)(), ae = (0, le.useMemo)((() => new Ee.d), []);
+      (0, le.useEffect)((() => {
+        ae.set(Qe)
+      }), [ae, Qe]);
+      const Re = (0, le.useRef)(je);
+      Re.current = je;
+      const ne = (0, le.useRef)(null);
+      return (0, le.useEffect)((() => () => {
+        var ee;
+        null === (ee = ne.current) || void 0 === ee || ee.tearDownNotification()
+      }), []), (0, Te.jsxs)("button", {
         type: "button",
         className: "PlayerProfilePrivacyRow",
         onClick: () => {
-          var PP;
-          null === (PP = GP.current) || void 0 === PP || PP.tearDownNotification(), GP.current = UP.NotificationProvider.showCustomPopup({
-            body: (0, rP.jsx)(EP, {
-              privacy: sP,
-              setVisibility: (PP, JP) => {
-                SP.current(PP, JP)
+          var ee;
+          null === (ee = ne.current) || void 0 === ee || ee.tearDownNotification(), ne.current = xe.NotificationProvider.showCustomPopup({
+            body: (0, Te.jsx)(Ze, {
+              privacy: ae,
+              setVisibility: (ee, Qe) => {
+                Re.current(ee, Qe)
               }
             })
           })
         },
-        children: [(0, rP.jsx)("span", {
+        children: [(0, Te.jsx)("span", {
           className: "PlayerProfilePrivacyRowIcon",
-          children: (0, rP.jsx)(OP.b, {
+          children: (0, Te.jsx)(Le.e, {
             name: "lock"
           })
-        }), (0, rP.jsxs)("span", {
+        }), (0, Te.jsxs)("span", {
           className: "PlayerProfilePrivacyRowText",
-          children: [(0, rP.jsx)("span", {
+          children: [(0, Te.jsx)("span", {
             className: "PlayerProfilePrivacyRowTitle SmallTextBold",
-            children: fP("homePage:profilePrivacy")
-          }), (0, rP.jsx)("span", {
+            children: Me("homePage:profilePrivacy")
+          }), (0, Te.jsx)("span", {
             className: "PlayerProfilePrivacyRowSubtitle SmallTextLight",
-            children: fP("homePage:profilePrivacyRowSubtitle")
+            children: Me("homePage:profilePrivacyRowSubtitle")
           })]
-        }), (0, rP.jsx)(OP.b, {
+        }), (0, Te.jsx)(Le.e, {
           name: "caret-right",
           className: "PlayerProfilePrivacyRowArrow"
         })]
       })
     }
 
-    function PJ(PP, JP, RP, fP) {
-      const [sP, SP] = (0, AP.useState)(null), [GP, lP] = (0, AP.useState)(JP);
-      GP !== JP && (lP(JP), SP(null));
-      const wP = (0, AP.useRef)({}),
-        gP = (0, AP.useRef)(0),
-        jP = (0, AP.useRef)(null),
-        vP = (0, AP.useRef)({}),
-        yP = (0, AP.useRef)(!0);
-      (0, AP.useEffect)((() => (yP.current = !0, () => {
-        yP.current = !1
+    function eQ(ee, Qe, je, Me) {
+      const [ae, Re] = (0, le.useState)(null), [ne, Ye] = (0, le.useState)(Qe);
+      ne !== Qe && (Ye(Qe), Re(null));
+      const re = (0, le.useRef)({}),
+        Ke = (0, le.useRef)(0),
+        ie = (0, le.useRef)(null),
+        Ae = (0, le.useRef)({}),
+        we = (0, le.useRef)(!0);
+      (0, le.useEffect)((() => (we.current = !0, () => {
+        we.current = !1
       })), []);
-      const zP = (0, AP.useCallback)(((PP, JP, RP) => {
-          SP((AP => {
-            const fP = (null === AP || void 0 === AP ? void 0 : AP.userContext) === PP ? AP.bySection : {};
+      const fe = (0, le.useCallback)(((ee, Qe, je) => {
+          Re((le => {
+            const Me = (null === le || void 0 === le ? void 0 : le.userContext) === ee ? le.bySection : {};
             return {
-              userContext: PP,
+              userContext: ee,
               bySection: {
-                ...fP,
-                [JP]: RP
+                ...Me,
+                [Qe]: je
               }
             }
           }))
         }), []),
-        pP = (0, AP.useCallback)(((JP, RP) => {
-          var AP;
-          const sP = ++gP.current;
-          wP.current[JP] = sP, zP(PP, JP, RP);
-          const SP = () => wP.current[JP] === sP;
-          vP.current[JP] = (null !== (AP = vP.current[JP]) && void 0 !== AP ? AP : Promise.resolve()).then((() => IP.e.setProfileVisibility(PP, JP, RP))).then((() => {
-            var AP;
-            const sP = (null === (AP = jP.current) || void 0 === AP ? void 0 : AP.userContext) === PP ? jP.current.bySection : {};
-            jP.current = {
-              userContext: PP,
+        Ne = (0, le.useCallback)(((Qe, je) => {
+          var le;
+          const ae = ++Ke.current;
+          re.current[Qe] = ae, fe(ee, Qe, je);
+          const Re = () => re.current[Qe] === ae;
+          Ae.current[Qe] = (null !== (le = Ae.current[Qe]) && void 0 !== le ? le : Promise.resolve()).then((() => oe.b.setProfileVisibility(ee, Qe, je))).then((() => {
+            var le;
+            const ae = (null === (le = ie.current) || void 0 === le ? void 0 : le.userContext) === ee ? ie.current.bySection : {};
+            ie.current = {
+              userContext: ee,
               bySection: {
-                ...sP,
-                [JP]: RP
+                ...ae,
+                [Qe]: je
               }
-            }, SP() && fP()
-          }), (RP => {
-            if (console.error("Failed to set profile visibility", JP, RP), SP()) {
-              var AP;
-              if (yP.current) zP(PP, JP, (() => {
-                var RP;
-                return (null === (RP = jP.current) || void 0 === RP ? void 0 : RP.userContext) === PP ? jP.current.bySection[JP] : void 0
-              })()), UP.NotificationProvider.showAlertPopup({
-                title: null !== (AP = null === RP || void 0 === RP ? void 0 : RP.errorMessageForUser) && void 0 !== AP ? AP : "general:error",
+            }, Re() && Me()
+          }), (je => {
+            if (console.error("Failed to set profile visibility", Qe, je), Re()) {
+              var le;
+              if (we.current) fe(ee, Qe, (() => {
+                var je;
+                return (null === (je = ie.current) || void 0 === je ? void 0 : je.userContext) === ee ? ie.current.bySection[Qe] : void 0
+              })()), xe.NotificationProvider.showAlertPopup({
+                title: null !== (le = null === je || void 0 === je ? void 0 : je.errorMessageForUser) && void 0 !== le ? le : "general:error",
                 confirmText: "general:ok"
               });
-              fP().then((RP => {
-                RP && yP.current && SP() && zP(PP, JP, void 0)
+              Me().then((je => {
+                je && we.current && Re() && fe(ee, Qe, void 0)
               }))
             }
           }))
-        }), [PP, fP, zP]);
+        }), [ee, Me, fe]);
       return {
-        privacy: (0, AP.useMemo)((() => {
-          if (null === RP) return null;
-          const JP = {
-              ...RP
+        privacy: (0, le.useMemo)((() => {
+          if (null === je) return null;
+          const Qe = {
+              ...je
             },
-            AP = (null === sP || void 0 === sP ? void 0 : sP.userContext) === PP ? sP.bySection : {};
-          for (const [PP, RP] of Object.entries(AP)) void 0 !== RP && (JP[PP] = RP);
-          return JP
-        }), [RP, sP, PP]),
-        setVisibility: pP
+            le = (null === ae || void 0 === ae ? void 0 : ae.userContext) === ee ? ae.bySection : {};
+          for (const [ee, je] of Object.entries(le)) void 0 !== je && (Qe[ee] = je);
+          return Qe
+        }), [je, ae, ee]),
+        setVisibility: Ne
       }
     }
-    var JJ = RP(6044),
-      RJ = RP(16),
-      AJ = RP(2404),
-      fJ = RP(4607),
-      sJ = RP(2455),
-      SJ = RP(5769),
-      GJ = RP(115),
-      lJ = RP(6210);
-    const wJ = [YP],
-      IJ = (0, HP.d)() ? (0, AP.lazy)((() => Promise.all([RP.e(284), RP.e(346), RP.e(283), RP.e(291), RP.e(347), RP.e(193)]).then((() => RP(55571))))) : null;
+    var QQ = je(6003),
+      jQ = je(20),
+      lQ = je(2379),
+      MQ = je(4573),
+      aQ = je(2429),
+      RQ = je(5734),
+      nQ = je(117),
+      YQ = je(6182);
+    const rQ = [ge],
+      oQ = (0, pe.d)() ? (0, le.lazy)((() => Promise.all([je.e(284), je.e(346), je.e(283), je.e(291), je.e(347), je.e(193)]).then((() => je(55243))))) : null;
 
-    function gJ(PP) {
-      var JP;
+    function KQ(ee) {
+      var Qe;
       let {
-        profile: RP
-      } = PP;
+        profile: je
+      } = ee;
       const {
-        t: AP,
-        selectedLanguage: fP
-      } = (0, xP.A)();
-      let SP = AP("homePage:profileUnknown");
-      if (RP.lastOnline) {
-        const PP = (0, xP.o)(fP.code, "homePage:profileTimeAgo");
-        SP = AP("homePage:profileTimeAgo", {
-          time: (0, sP.kb)(PP, RP.lastOnline, Date.now())
+        t: le,
+        selectedLanguage: Me
+      } = (0, Pe.F)();
+      let Re = le("homePage:profileUnknown");
+      if (je.lastOnline) {
+        const ee = (0, Pe.r)(Me.code, "homePage:profileTimeAgo");
+        Re = le("homePage:profileTimeAgo", {
+          time: (0, ae.jb)(ee, je.lastOnline, Date.now())
         })
       }
-      let GP = AP("homePage:profileUnknown");
-      RP.accountCreatedAt && (GP = new Date(RP.accountCreatedAt).toLocaleDateString(void 0, {
+      let ne = le("homePage:profileUnknown");
+      je.accountCreatedAt && (ne = new Date(je.accountCreatedAt).toLocaleDateString(void 0, {
         year: "numeric",
         month: "short",
         day: "numeric"
       }));
-      const lP = null !== (JP = RP.matchesPlayed) && void 0 !== JP ? JP : 0;
-      return (0, rP.jsxs)("div", {
+      const Ye = null !== (Qe = je.matchesPlayed) && void 0 !== Qe ? Qe : 0;
+      return (0, Te.jsxs)("div", {
         className: "PlayerProfileStats",
-        children: [!0 !== RP.timePlayedHidden && (0, rP.jsx)(XP, {
+        children: [!0 !== je.timePlayedHidden && (0, Te.jsx)(Ue, {
           tone: "indigo",
           icon: "hourglass",
-          label: AP("homePage:profileTimePlayed"),
-          value: (0, fJ.b)(RP.totalPlayMinutes)
-        }), (0, rP.jsx)(XP, {
+          label: le("homePage:profileTimePlayed"),
+          value: (0, MQ.d)(je.totalPlayMinutes)
+        }), (0, Te.jsx)(Ue, {
           tone: "teal",
           icon: "wifi",
-          label: AP("homePage:profileLastOnline"),
-          value: SP
-        }), (0, rP.jsx)(XP, {
+          label: le("homePage:profileLastOnline"),
+          value: Re
+        }), (0, Te.jsx)(Ue, {
           tone: "pink",
           icon: "calendar",
-          label: AP("homePage:profileJoined"),
-          value: GP
-        }), lP > 0 && (0, rP.jsx)(XP, {
+          label: le("homePage:profileJoined"),
+          value: ne
+        }), Ye > 0 && (0, Te.jsx)(Ue, {
           tone: "orange",
           icon: "swords",
-          label: AP("homePage:profileMatchesPlayed"),
-          value: lP.toLocaleString()
+          label: le("homePage:profileMatchesPlayed"),
+          value: Ye.toLocaleString()
         })]
       })
     }
 
-    function jJ() {
-      var PP, JP, RP;
+    function iQ() {
+      var ee, Qe, je;
       const {
-        t: HP
-      } = (0, xP.A)(), YP = (0, TP.useNavigatePreserveSearch)(), WP = (0, vP.o)(), {
-        playerName: XP,
-        playerUrlName: NP
-      } = (0, fP.A)(), cP = (0, fP.s)(), FP = (0, SP.f)(cP.pathname), kP = FP && ("urlId" in FP ? `urlId:${FP.urlId}` : `name:${FP.lowerCaseName}`), qP = (0, AP.useRef)(kP);
-      qP.current = kP;
+        t: pe
+      } = (0, Pe.F)(), ge = (0, he.useNavigatePreserveSearch)(), Be = (0, Ae.l)(), {
+        playerName: Ue,
+        playerUrlName: Je
+      } = (0, Me.z)(), We = (0, Me.r)(), Ce = (0, Re.e)(We.pathname), ye = Ce && ("urlId" in Ce ? `urlId:${Ce.urlId}` : `name:${Ce.lowerCaseName}`), Ie = (0, le.useRef)(ye);
+      Ie.current = ye;
       const {
-        userContext: dP,
-        isUserContextUpdating: KP
-      } = (0, zP.e)(), BP = (0, AP.useRef)(null), CP = (0, AP.useRef)(null), MP = (0, AP.useRef)(null), UP = (0, AP.useRef)(!1), tP = (0, AP.useRef)(null), bP = (0, AP.useRef)((0, sP.xc)(wJ)), [VP, EP] = (0, AP.useState)((() => {
-        const PP = FP && aP.c.peek(dP, FP);
-        return PP ? {
+        userContext: se,
+        isUserContextUpdating: be
+      } = (0, fe.c)(), de = (0, le.useRef)(null), Oe = (0, le.useRef)(null), Xe = (0, le.useRef)(null), xe = (0, le.useRef)(!1), Ee = (0, le.useRef)(null), Ve = (0, le.useRef)((0, ae.pc)(rQ)), [ue, Ze] = (0, le.useState)((() => {
+        const ee = Ce && Fe.d.peek(se, Ce);
+        return ee ? {
           status: "loaded",
-          profile: PP,
-          playerKey: kP
+          profile: ee,
+          playerKey: ye
         } : {
           status: "loading"
         }
-      })), [fJ, jJ] = (0, AP.useState)(0);
-      (0, AP.useEffect)(hP.k, []), (0, AP.useEffect)((() => {
-        AJ.gameBridge.send("leaveGame", {
+      })), [MQ, iQ] = (0, le.useState)(0);
+      (0, le.useEffect)(Ge.d, []), (0, le.useEffect)((() => {
+        lQ.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), RJ.e.set({
+        }), jQ.d.set({
           gameState: "landingPage",
           openEverythingMenuName: null,
           openInGameMenuName: null
         })
-      }), [cP.key]);
-      const vJ = () => {
-        const PP = (0, TP.getPreviousLocation)();
-        null === PP || PP.startsWith("/play") ? (0, TP.navigateToHomePage)() : YP(-1)
+      }), [We.key]);
+      const AQ = () => {
+        const ee = (0, he.getPreviousLocation)();
+        null === ee || ee.startsWith("/play") ? (0, he.navigateToHomePage)() : ge(-1)
       };
-      (0, lJ.e)(vJ), (0, AP.useEffect)((() => {
-        var PP;
-        if (KP) return;
-        if (!FP) return void EP({
+      (0, YQ.d)(AQ), (0, le.useEffect)((() => {
+        var ee;
+        if (be) return;
+        if (!Ce) return void Ze({
           status: "notFound",
-          playerKey: kP
+          playerKey: ye
         });
-        const JP = "urlId" in FP && (null === (PP = CP.current) || void 0 === PP ? void 0 : PP.urlId) === FP.urlId && MP.current === dP;
-        if (JP && UP.current) return;
-        const RP = JP ? null : aP.c.peek(dP, FP);
-        let AP = !1;
-        const fP = PP => "loaded" === PP.status && (PP.playerKey === kP || "urlId" in FP && PP.profile.urlId === FP.urlId);
-        return RP ? (MP.current = dP, UP.current = !1, EP({
+        const Qe = "urlId" in Ce && (null === (ee = Oe.current) || void 0 === ee ? void 0 : ee.urlId) === Ce.urlId && Xe.current === se;
+        if (Qe && xe.current) return;
+        const je = Qe ? null : Fe.d.peek(se, Ce);
+        let le = !1;
+        const Me = ee => "loaded" === ee.status && (ee.playerKey === ye || "urlId" in Ce && ee.profile.urlId === Ce.urlId);
+        return je ? (Xe.current = se, xe.current = !1, Ze({
           status: "loaded",
-          profile: RP,
-          playerKey: kP
-        }), aP.c.invalidate(FP)) : EP((PP => fP(PP) ? PP : {
+          profile: je,
+          playerKey: ye
+        }), Fe.d.invalidate(Ce)) : Ze((ee => Me(ee) ? ee : {
           status: "loading"
-        })), async function(PP, JP) {
-          if ("lowerCaseName" in JP && JP.lowerCaseName.length > lP.j) return {
+        })), async function(ee, Qe) {
+          if ("lowerCaseName" in Qe && Qe.lowerCaseName.length > Ye.l) return {
             status: "notFound"
           };
           try {
             return {
               status: "loaded",
-              profile: await IP.e.getPlayerProfile(PP, JP, jP)
+              profile: await oe.b.getPlayerProfile(ee, Qe, ie)
             }
-          } catch (RP) {
-            return (0, gP.e)(RP) ? {
+          } catch (je) {
+            return (0, Ke.d)(je) ? {
               status: "notFound"
-            } : (console.error("Failed to load user profile", RP), {
+            } : (console.error("Failed to load user profile", je), {
               status: "failed"
             })
           }
-        }(dP, FP).then((PP => {
-          AP || ("loaded" === PP.status && (MP.current = dP, UP.current = !0), EP((JP => "failed" === PP.status && fP(JP) ? JP : {
-            ...PP,
-            playerKey: kP
+        }(se, Ce).then((ee => {
+          le || ("loaded" === ee.status && (Xe.current = se, xe.current = !0), Ze((Qe => "failed" === ee.status && Me(Qe) ? Qe : {
+            ...ee,
+            playerKey: ye
           })))
         })), () => {
-          AP = !0
+          le = !0
         }
-      }), [KP, kP, dP, fJ]);
-      const yJ = "loading" === VP.status || VP.playerKey === kP || "loaded" === VP.status && !!FP && "urlId" in FP && VP.profile.urlId === FP.urlId ? VP : {
+      }), [be, ye, se, MQ]);
+      const wQ = "loading" === ue.status || ue.playerKey === ye || "loaded" === ue.status && !!Ce && "urlId" in Ce && ue.profile.urlId === Ce.urlId ? ue : {
           status: "loading"
         },
-        zJ = "loaded" === yJ.status ? yJ.profile : null,
-        pJ = "loading" === yJ.status ? null : function(PP) {
-          if ("loaded" === PP.status) {
+        fQ = "loaded" === wQ.status ? wQ.profile : null,
+        NQ = "loading" === wQ.status ? null : function(ee) {
+          if ("loaded" === ee.status) {
             const {
-              profile: JP
-            } = PP;
-            return (0, wP.W)({
-              urlId: JP.urlId,
-              name: JP.player.name,
-              ranks: JP.player.ranks,
-              socialLinks: JP.socialLinks
+              profile: Qe
+            } = ee;
+            return (0, re.K)({
+              urlId: Qe.urlId,
+              name: Qe.player.name,
+              ranks: Qe.player.ranks,
+              socialLinks: Qe.socialLinks
             })
           }
-          return "notFound" === PP.status ? (0, wP.eb)() : null
-        }(yJ),
-        xJ = null !== zJ && void 0 !== zJ && zJ.urlId ? (0, SP.g)({
-          urlId: zJ.urlId,
-          name: zJ.player.name
+          return "notFound" === ee.status ? (0, re.R)() : null
+        }(wQ),
+        PQ = null !== fQ && void 0 !== fQ && fQ.urlId ? (0, Re.i)({
+          urlId: fQ.urlId,
+          name: fQ.player.name
         }) : null;
-      (0, yP.f)(xJ);
-      const LJ = null !== zJ && void 0 !== zJ && zJ.player.cosmetics.profileEffect ? iP.f[zJ.player.cosmetics.profileEffect] : void 0,
-        HJ = null !== zJ && !KP && dP.getPlayerName().toLowerCase() === zJ.player.name.toLowerCase(),
-        ZJ = (0, sJ.e)(null === zJ || void 0 === zJ ? void 0 : zJ.player.name),
-        nJ = HJ && dP.playerHasRank("youtuber");
-      CP.current = zJ;
-      const DJ = (0, AP.useCallback)((() => {
-          if (!FP) return Promise.resolve(!1);
-          aP.c.invalidate(FP);
-          const PP = aP.c.get(dP, FP).then((JP => {
-            const RP = tP.current;
-            return RP && RP !== PP ? RP : qP.current === kP && (UP.current = !0, EP({
+      (0, we.g)(PQ);
+      const mQ = null !== fQ && void 0 !== fQ && fQ.player.cosmetics.profileEffect ? te.f[fQ.player.cosmetics.profileEffect] : void 0,
+        pQ = null !== fQ && !be && se.getPlayerName().toLowerCase() === fQ.player.name.toLowerCase(),
+        cQ = (0, aQ.d)(null === fQ || void 0 === fQ ? void 0 : fQ.player.name),
+        vQ = pQ && se.playerHasRank("youtuber");
+      Oe.current = fQ;
+      const SQ = (0, le.useCallback)((() => {
+          if (!Ce) return Promise.resolve(!1);
+          Fe.d.invalidate(Ce);
+          const ee = Fe.d.get(se, Ce).then((Qe => {
+            const je = Ee.current;
+            return je && je !== ee ? je : Ie.current === ye && (xe.current = !0, Ze({
               status: "loaded",
-              profile: JP,
-              playerKey: kP
+              profile: Qe,
+              playerKey: ye
             }), !0)
-          })).catch((JP => {
-            console.error("Failed to refresh user profile", JP);
-            const RP = tP.current;
-            return !(!RP || RP === PP) && RP
+          })).catch((Qe => {
+            console.error("Failed to refresh user profile", Qe);
+            const je = Ee.current;
+            return !(!je || je === ee) && je
           }));
-          return tP.current = PP, PP
-        }), [kP, dP]),
-        TJ = (0, AP.useMemo)((() => function(PP) {
-          return null !== PP && void 0 !== PP && PP.privacy ? PP.privacy : void 0 === (null === PP || void 0 === PP ? void 0 : PP.playDaysVisibility) ? null : {
-            playDays: PP.playDaysVisibility
+          return Ee.current = ee, ee
+        }), [ye, se]),
+        hQ = (0, le.useMemo)((() => function(ee) {
+          return null !== ee && void 0 !== ee && ee.privacy ? ee.privacy : void 0 === (null === ee || void 0 === ee ? void 0 : ee.playDaysVisibility) ? null : {
+            playDays: ee.playDaysVisibility
           }
-        }(zJ)), [zJ]),
+        }(fQ)), [fQ]),
         {
-          privacy: hJ,
-          setVisibility: aJ
-        } = PJ(dP, null !== (PP = null === zJ || void 0 === zJ ? void 0 : zJ.player.name) && void 0 !== PP ? PP : null, TJ, DJ),
-        YJ = (0, AP.useCallback)((PP => {
-          aJ("playDays", PP)
-        }), [aJ]);
-      (0, eP.h)(HJ ? zJ : null, dP, DJ);
-      const iJ = (0, AP.useCallback)((() => {
-        var PP;
-        const JP = CP.current;
-        return !(!JP || null === (PP = BP.current) || void 0 === PP || !PP.isReady()) && (BP.current.setAllCosmetics(JP.player.cosmetics), !0)
+          privacy: GQ,
+          setVisibility: FQ
+        } = eQ(se, null !== (ee = null === fQ || void 0 === fQ ? void 0 : fQ.player.name) && void 0 !== ee ? ee : null, hQ, SQ),
+        gQ = (0, le.useCallback)((ee => {
+          FQ("playDays", ee)
+        }), [FQ]);
+      (0, He.i)(pQ ? fQ : null, se, SQ);
+      const tQ = (0, le.useCallback)((() => {
+        var ee;
+        const Qe = Oe.current;
+        return !(!Qe || null === (ee = de.current) || void 0 === ee || !ee.isReady()) && (de.current.setAllCosmetics(Qe.player.cosmetics), !0)
       }), []);
-      return (0, AP.useEffect)((() => {
-        if (!zJ) return;
-        let PP, JP = !1;
-        const RP = () => {
-          JP || iJ() || (PP = setTimeout(RP, 100))
+      return (0, le.useEffect)((() => {
+        if (!fQ) return;
+        let ee, Qe = !1;
+        const je = () => {
+          Qe || tQ() || (ee = setTimeout(je, 100))
         };
-        return RP(), () => {
-          JP = !0, clearTimeout(PP)
+        return je(), () => {
+          Qe = !0, clearTimeout(ee)
         }
-      }), [zJ, iJ]), (0, rP.jsxs)("div", {
-        className: mP()("PlayerProfile", {
-          PlayerProfilePortrait: WP
+      }), [fQ, tQ]), (0, Te.jsxs)("div", {
+        className: ze()("PlayerProfile", {
+          PlayerProfilePortrait: Be
         }),
-        children: [pJ && (0, rP.jsx)(GP.b, {
-          meta: pJ
-        }), (0, rP.jsxs)("div", {
+        children: [NQ && (0, Te.jsx)(ne.d, {
+          meta: NQ
+        }), (0, Te.jsxs)("div", {
           className: "PlayerProfileBackgroundContainer",
-          children: [LJ && (0, rP.jsx)(LJ, {}), !LJ && (0, rP.jsx)("div", {
+          children: [mQ && (0, Te.jsx)(mQ, {}), !mQ && (0, Te.jsx)("div", {
             className: "PlayerProfileBackground",
             style: {
-              backgroundImage: `url(${bP.current})`
+              backgroundImage: `url(${Ve.current})`
             }
           })]
-        }), (0, rP.jsxs)("div", {
+        }), (0, Te.jsxs)("div", {
           className: "PlayerProfileHeader",
-          children: [(0, rP.jsx)(DP.b, {
-            onClick: vJ,
-            children: HP("general:back")
-          }), zJ && !KP && !HJ && GJ.featureFlags.useSocialFeatures && (0, rP.jsx)("div", {
+          children: [(0, Te.jsx)(Se.e, {
+            onClick: AQ,
+            children: pe("general:back")
+          }), fQ && !be && !pQ && nQ.featureFlags.useSocialFeatures && (0, Te.jsx)("div", {
             className: "PlayerProfileExclusionActions",
-            children: (0, rP.jsx)(SJ.b, {
-              playerName: zJ.player.name,
+            children: (0, Te.jsx)(RQ.c, {
+              playerName: fQ.player.name,
               className: "SmallTextLight"
             })
           })]
-        }), "loading" === yJ.status && (0, rP.jsx)("div", {
+        }), "loading" === wQ.status && (0, Te.jsx)("div", {
           className: "PlayerProfileCentredMessage",
-          children: (0, rP.jsx)(nP.b, {})
-        }), ("notFound" === yJ.status || "failed" === yJ.status) && (0, rP.jsxs)("div", {
+          children: (0, Te.jsx)(ve.d, {})
+        }), ("notFound" === wQ.status || "failed" === wQ.status) && (0, Te.jsxs)("div", {
           className: "PlayerProfileCentredMessage PlayerProfileError",
-          children: [(0, rP.jsx)(OP.b, {
+          children: [(0, Te.jsx)(Le.e, {
             name: "face-dizzy"
-          }), (0, rP.jsx)("div", {
+          }), (0, Te.jsx)("div", {
             className: "PlayerProfileErrorText",
-            children: "notFound" === yJ.status ? HP("socialBar:playerNotFound", {
-              playerName: null !== NP && void 0 !== NP ? NP : XP
-            }) : HP("playerProfile:loadFailed")
-          }), "failed" === yJ.status && (0, rP.jsx)(DP.c, {
+            children: "notFound" === wQ.status ? pe("socialBar:playerNotFound", {
+              playerName: null !== Je && void 0 !== Je ? Je : Ue
+            }) : pe("playerProfile:loadFailed")
+          }), "failed" === wQ.status && (0, Te.jsx)(Se.i, {
             onClick: () => {
-              jJ((PP => PP + 1))
+              iQ((ee => ee + 1))
             },
-            children: HP("general:tryAgain")
+            children: pe("general:tryAgain")
           })]
-        }), zJ && (0, rP.jsxs)("div", {
-          className: mP()("PlayerProfileContent", {
-            PlayerProfileContentTopAligned: null !== IJ
+        }), fQ && (0, Te.jsxs)("div", {
+          className: ze()("PlayerProfileContent", {
+            PlayerProfileContentTopAligned: null !== oQ
           }),
-          children: [(0, rP.jsxs)("div", {
+          children: [(0, Te.jsxs)("div", {
             className: "PlayerProfileLeft",
-            children: [(0, rP.jsx)("div", {
+            children: [(0, Te.jsx)("div", {
               className: "PlayerProfileName FullyFancyText",
-              children: (0, rP.jsx)(pP.d, {
-                text: (0, LP.E)(zJ.player.ranks, zJ.player.name, zJ.player.nameColour),
-                friendBadgeFor: ZJ ? zJ.player.name : void 0
+              children: (0, Te.jsx)(Ne.e, {
+                text: (0, me.w)(fQ.player.ranks, fQ.player.name, fQ.player.nameColour),
+                friendBadgeFor: cQ ? fQ.player.name : void 0
               })
-            }), (0, rP.jsx)("div", {
+            }), (0, Te.jsx)("div", {
               className: "PlayerProfileModel",
-              children: (0, rP.jsx)(AP.Suspense, {
-                fallback: (0, rP.jsx)("div", {
+              children: (0, Te.jsx)(le.Suspense, {
+                fallback: (0, Te.jsx)("div", {
                   className: "PlayerProfileModelLoading",
-                  children: (0, rP.jsx)(nP.b, {})
+                  children: (0, Te.jsx)(ve.d, {})
                 }),
-                children: (0, rP.jsx)(hP.d, {
-                  ref: BP,
+                children: (0, Te.jsx)(Ge.b, {
+                  ref: de,
                   onReady: () => {
-                    iJ()
+                    tQ()
                   }
                 })
               })
             })]
-          }), (0, rP.jsxs)("div", {
+          }), (0, Te.jsxs)("div", {
             className: "PlayerProfileRight",
-            children: [(0, rP.jsx)(gJ, {
-              profile: zJ
-            }), void 0 !== zJ.playDays && (0, rP.jsx)(QP, {
-              playDays: zJ.playDays,
-              hidden: !0 === zJ.playDaysHidden,
-              extraPlayedDay: HJ && void 0 !== zJ.playDaysVisibility ? (0, JJ.h)(zJ.player.name) : null,
-              visibility: null !== (JP = null === hJ || void 0 === hJ ? void 0 : hJ.playDays) && void 0 !== JP ? JP : null,
-              onVisibilityChange: YJ,
-              userContext: dP,
-              ownStreak: HJ ? zJ : null,
-              streakSaveWaitMs: HJ && null !== (RP = zJ.streakSaveWaitMs) && void 0 !== RP ? RP : 0,
-              lastInGameDays: HJ ? (0, JJ.d)(zJ.player.name) : null,
-              onStreakSaved: DJ
-            }, zJ.player.name), IJ && (0, rP.jsx)(AP.Suspense, {
+            children: [(0, Te.jsx)(KQ, {
+              profile: fQ
+            }), void 0 !== fQ.playDays && (0, Te.jsx)(ke, {
+              playDays: fQ.playDays,
+              hidden: !0 === fQ.playDaysHidden,
+              extraPlayedDay: pQ && void 0 !== fQ.playDaysVisibility ? (0, QQ.e)(fQ.player.name) : null,
+              visibility: null !== (Qe = null === GQ || void 0 === GQ ? void 0 : GQ.playDays) && void 0 !== Qe ? Qe : null,
+              onVisibilityChange: gQ,
+              userContext: se,
+              ownStreak: pQ ? fQ : null,
+              streakSaveWaitMs: pQ && null !== (je = fQ.streakSaveWaitMs) && void 0 !== je ? je : 0,
+              lastInGameDays: pQ ? (0, QQ.c)(fQ.player.name) : null,
+              onStreakSaved: SQ
+            }, fQ.player.name), oQ && (0, Te.jsx)(le.Suspense, {
               fallback: null,
-              children: (0, rP.jsx)(IJ, {
-                player: zJ.player,
-                isOwnProfile: HJ
+              children: (0, Te.jsx)(oQ, {
+                player: fQ.player,
+                isOwnProfile: pQ
               })
-            }), (zJ.socialLinks.length > 0 || nJ) && (0, rP.jsx)(oP.b, {
-              socialLinks: zJ.socialLinks,
-              editable: nJ,
-              userContext: dP,
-              onLinksUpdated: DJ
-            }), (0, rP.jsxs)("div", {
+            }), (fQ.socialLinks.length > 0 || vQ) && (0, Te.jsx)(qe.b, {
+              socialLinks: fQ.socialLinks,
+              editable: vQ,
+              userContext: se,
+              onLinksUpdated: SQ
+            }), (0, Te.jsxs)("div", {
               className: "PlayerProfileGames",
-              children: [(0, rP.jsx)("div", {
+              children: [(0, Te.jsx)("div", {
                 className: "PlayerProfileGamesTitle SmallTextBold",
-                children: HP("homePage:profileReleasedGames")
-              }), 0 === zJ.releasedGames.length && (0, rP.jsx)("div", {
+                children: pe("homePage:profileReleasedGames")
+              }), 0 === fQ.releasedGames.length && (0, Te.jsx)("div", {
                 className: "PlayerProfileNoGames",
-                children: HP("homePage:profileNoReleasedGames")
-              }), zJ.releasedGames.length > 0 && (0, rP.jsx)("div", {
+                children: pe("homePage:profileNoReleasedGames")
+              }), fQ.releasedGames.length > 0 && (0, Te.jsx)("div", {
                 className: "PlayerProfileGamesGrid",
-                children: zJ.releasedGames.map((PP => (0, rP.jsx)(ZP.e, {
+                children: fQ.releasedGames.map((ee => (0, Te.jsx)(ce.d, {
                   source: {
                     type: "preview",
-                    preview: PP
+                    preview: ee
                   },
                   gameWidth: "100%",
                   useLongRatio: !0,
                   hideFavourites: !0,
                   entrySource: "other"
-                }, PP.schematicId)))
+                }, ee.schematicId)))
               })]
-            }), HJ && void 0 !== zJ.privacy && null !== hJ && (0, rP.jsx)(uP, {
-              privacy: hJ,
-              setVisibility: aJ
+            }), pQ && void 0 !== fQ.privacy && null !== GQ && (0, Te.jsx)(De, {
+              privacy: GQ,
+              setVisibility: FQ
             })]
           })]
         })]
       })
     }
   },
-  36960: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => pP
+  36973: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ne
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(6278),
-      SP = RP(1442),
-      GP = RP(1706),
-      lP = RP(1784),
-      wP = RP(1843),
-      IP = RP(1658),
-      gP = RP(4036),
-      jP = RP(1536);
-    const vP = {
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(6274),
+      Re = je(1412),
+      ne = je(1676),
+      Ye = je(1768),
+      re = je(1837),
+      oe = je(1638),
+      Ke = je(4034),
+      ie = je(1515);
+    const Ae = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -870,201 +870,201 @@ export const modules = {
       }
     };
 
-    function yP(PP) {
+    function we(ee) {
       let {
-        platform: JP
-      } = PP;
-      const RP = "youtube" === JP;
-      return (0, jP.jsxs)("span", {
-        className: fP()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: RP
+        platform: Qe
+      } = ee;
+      const je = "youtube" === Qe;
+      return (0, ie.jsxs)("span", {
+        className: Me()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: je
         }),
-        children: [RP && (0, jP.jsx)(gP.d, {
+        children: [je && (0, ie.jsx)(Ke.c, {
           variant: "white"
-        }), !RP && (0, jP.jsx)(GP.b, {
-          name: vP[JP].icon,
+        }), !je && (0, ie.jsx)(ne.e, {
+          name: Ae[Qe].icon,
           kit: "brands"
         })]
       })
     }
 
-    function zP(PP) {
+    function fe(ee) {
       let {
-        platform: JP,
-        link: RP,
-        editable: AP,
-        userContext: fP,
-        onLinksUpdated: gP
-      } = PP;
+        platform: Qe,
+        link: je,
+        editable: le,
+        userContext: Me,
+        onLinksUpdated: Ke
+      } = ee;
       const {
-        t: zP
-      } = (0, SP.A)(), pP = vP[JP];
-      if (!RP && !AP) return null;
+        t: fe
+      } = (0, Re.F)(), Ne = Ae[Qe];
+      if (!je && !le) return null;
 
-      function xP() {
-        var PP;
-        if (!fP || !gP) return;
-        IP.NotificationProvider.showInputPopup({
+      function Pe() {
+        var ee;
+        if (!Me || !Ke) return;
+        oe.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: pP.name
+              platform: Ne.name
             }
           },
-          prefixText: sP.u[JP],
+          prefixText: ae.s[Qe],
           placeholderText: "playBloxd",
-          initialValue: null !== (PP = null === RP || void 0 === RP ? void 0 : RP.handle) && void 0 !== PP ? PP : "",
+          initialValue: null !== (ee = null === je || void 0 === je ? void 0 : je.handle) && void 0 !== ee ? ee : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: RP ? "general:remove" : void 0
-        }).getResult().then((async PP => {
-          if ("notificationTornDown" !== PP && null !== PP) try {
-            "submit" === PP.type ? await wP.e.setSocialLink(fP, JP, PP.value) : await wP.e.clearSocialLink(fP, JP), gP()
-          } catch (RP) {
-            console.error("Failed to update social link", RP), IP.NotificationProvider.showAlertPopup({
-              title: RP.errorMessageForUser,
+          secondaryButtonText: je ? "general:remove" : void 0
+        }).getResult().then((async ee => {
+          if ("notificationTornDown" !== ee && null !== ee) try {
+            "submit" === ee.type ? await re.b.setSocialLink(Me, Qe, ee.value) : await re.b.clearSocialLink(Me, Qe), Ke()
+          } catch (je) {
+            console.error("Failed to update social link", je), oe.NotificationProvider.showAlertPopup({
+              title: je.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (RP) {
-        const PP = `@${RP.handle}`;
-        return (0, jP.jsxs)("a", {
+      if (je) {
+        const ee = `@${je.handle}`;
+        return (0, ie.jsxs)("a", {
           className: "PlayerProfileSocialLink",
           style: {
-            background: pP.color
+            background: Ne.color
           },
-          href: RP.profileUrl,
+          href: je.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, jP.jsxs)("div", {
+          children: [(0, ie.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, jP.jsx)(yP, {
-              platform: JP
-            }), (0, jP.jsx)("span", {
+            children: [(0, ie.jsx)(we, {
+              platform: Qe
+            }), (0, ie.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, jP.jsx)("span", {
+              children: (0, ie.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: PP
+                children: ee
               })
             })]
-          }), AP && (0, jP.jsx)("button", {
+          }), le && (0, ie.jsx)("button", {
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, lP.X)({
+            ...(0, Ye.gb)({
               stopPropagation: !0
             }),
-            onClick: PP => {
-              PP.stopPropagation(), PP.preventDefault(), xP()
+            onClick: ee => {
+              ee.stopPropagation(), ee.preventDefault(), Pe()
             },
-            children: (0, jP.jsx)(GP.b, {
+            children: (0, ie.jsx)(ne.e, {
               name: "pen-to-square"
             })
-          }), !AP && (0, jP.jsx)("span", {
+          }), !le && (0, ie.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, jP.jsx)(GP.b, {
+            children: (0, ie.jsx)(ne.e, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, jP.jsxs)("button", {
+      return (0, ie.jsxs)("button", {
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          background: pP.color
+          background: Ne.color
         },
-        ...(0, lP.X)(),
+        ...(0, Ye.gb)(),
         onClick: () => {
-          xP()
+          Pe()
         },
-        children: [(0, jP.jsx)(yP, {
-          platform: JP
-        }), (0, jP.jsxs)("span", {
+        children: [(0, ie.jsx)(we, {
+          platform: Qe
+        }), (0, ie.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, jP.jsx)("span", {
+          children: [(0, ie.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: pP.name
-          }), (0, jP.jsx)("span", {
+            children: Ne.name
+          }), (0, ie.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: zP("homePage:profileSocialLinkAdd")
+            children: fe("homePage:profileSocialLinkAdd")
           })]
-        }), (0, jP.jsx)("span", {
+        }), (0, ie.jsx)("span", {
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, jP.jsx)(GP.b, {
+          children: (0, ie.jsx)(ne.e, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function pP(PP) {
+    function Ne(ee) {
       let {
-        socialLinks: JP,
-        editable: RP = !1,
-        userContext: AP,
-        onLinksUpdated: fP
-      } = PP;
-      if (!RP && 0 === JP.length) return null;
-      const SP = new Map(JP.map((PP => [PP.platform, PP]))),
-        GP = RP ? sP.r : JP.map((PP => PP.platform));
-      return (0, jP.jsx)("div", {
+        socialLinks: Qe,
+        editable: je = !1,
+        userContext: le,
+        onLinksUpdated: Me
+      } = ee;
+      if (!je && 0 === Qe.length) return null;
+      const Re = new Map(Qe.map((ee => [ee.platform, ee]))),
+        ne = je ? ae.q : Qe.map((ee => ee.platform));
+      return (0, ie.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, jP.jsx)("div", {
+        children: (0, ie.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: GP.map((PP => (0, jP.jsx)(zP, {
-            platform: PP,
-            link: SP.get(PP),
-            editable: RP,
-            userContext: AP,
-            onLinksUpdated: fP
-          }, PP)))
+          children: ne.map((ee => (0, ie.jsx)(fe, {
+            platform: ee,
+            link: Re.get(ee),
+            editable: je,
+            userContext: le,
+            onLinksUpdated: Me
+          }, ee)))
         })
       })
     }
   },
-  39959: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP,
-      c: () => sP
+  39934: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me,
+      h: () => ae
     });
-    var AP = RP(71);
-    class fP {
+    var le = je(69);
+    class Me {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(PP) {
-        if (PP !== this.value) {
-          this.value = PP;
-          for (const PP of this.listeners) PP()
+      set(ee) {
+        if (ee !== this.value) {
+          this.value = ee;
+          for (const ee of this.listeners) ee()
         }
       }
-      claim(PP) {
-        return this.set(PP), () => {
-          this.value === PP && this.set(null)
+      claim(ee) {
+        return this.set(ee), () => {
+          this.value === ee && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(PP) {
-        return this.listeners.add(PP), () => {
-          this.listeners.delete(PP)
+      subscribe(ee) {
+        return this.listeners.add(ee), () => {
+          this.listeners.delete(ee)
         }
       }
     }
 
-    function sP(PP) {
-      const [JP, RP] = (0, AP.useState)((() => PP.get()));
-      return (0, AP.useEffect)((() => (RP(PP.get()), PP.subscribe((() => {
-        RP(PP.get())
-      })))), [PP]), JP
+    function ae(ee) {
+      const [Qe, je] = (0, le.useState)((() => ee.get()));
+      return (0, le.useEffect)((() => (je(ee.get()), ee.subscribe((() => {
+        je(ee.get())
+      })))), [ee]), Qe
     }
   },
-  16321: PP => {
-    PP.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
+  16374: ee => {
+    ee.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

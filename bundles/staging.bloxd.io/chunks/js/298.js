@@ -1,12 +1,12 @@
 export const id = 298;
 export const ids = [298];
 export const modules = {
-  40988: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP
+  40933: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Me
     });
-    var AP = RP(40997);
-    class fP {
+    var le = je(40942);
+    class Me {
       static get LastCreatedEngine() {
         return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
       }
@@ -14,178 +14,178 @@ export const modules = {
         return this._LastCreatedScene
       }
     }
-    fP.Instances = [], fP.OnEnginesDisposedObservable = new AP.b, fP._LastCreatedScene = null, fP.UseFallbackTexture = !0, fP.FallbackTexture = ""
+    Me.Instances = [], Me.OnEnginesDisposedObservable = new le.e, Me._LastCreatedScene = null, Me.UseFallbackTexture = !0, Me.FallbackTexture = ""
   },
-  40984: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  40930: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => le
     });
-    class AP {
-      static SetMatrixPrecision(PP) {
-        if (AP.MatrixTrackPrecisionChange = !1, PP && !AP.MatrixUse64Bits && AP.MatrixTrackedMatrices)
-          for (let JP = 0; JP < AP.MatrixTrackedMatrices.length; ++JP) {
-            const PP = AP.MatrixTrackedMatrices[JP],
-              RP = PP._m;
-            PP._m = new Array(16);
-            for (let JP = 0; JP < 16; ++JP) PP._m[JP] = RP[JP]
+    class le {
+      static SetMatrixPrecision(ee) {
+        if (le.MatrixTrackPrecisionChange = !1, ee && !le.MatrixUse64Bits && le.MatrixTrackedMatrices)
+          for (let Qe = 0; Qe < le.MatrixTrackedMatrices.length; ++Qe) {
+            const ee = le.MatrixTrackedMatrices[Qe],
+              je = ee._m;
+            ee._m = new Array(16);
+            for (let Qe = 0; Qe < 16; ++Qe) ee._m[Qe] = je[Qe]
           }
-        AP.MatrixUse64Bits = PP, AP.MatrixCurrentType = AP.MatrixUse64Bits ? Array : Float32Array, AP.MatrixTrackedMatrices = null
+        le.MatrixUse64Bits = ee, le.MatrixCurrentType = le.MatrixUse64Bits ? Array : Float32Array, le.MatrixTrackedMatrices = null
       }
     }
-    AP.MatrixUse64Bits = !1, AP.MatrixTrackPrecisionChange = !0, AP.MatrixCurrentType = Float32Array, AP.MatrixTrackedMatrices = []
+    le.MatrixUse64Bits = !1, le.MatrixTrackPrecisionChange = !0, le.MatrixCurrentType = Float32Array, le.MatrixTrackedMatrices = []
   },
-  41007: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => GP,
-      e: () => wP,
-      f: () => lP,
-      h: () => AP,
-      i: () => sP,
-      m: () => SP
+  40953: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ne,
+      h: () => re,
+      j: () => Ye,
+      l: () => le,
+      p: () => ae,
+      s: () => Re
     });
-    class AP {}
+    class le {}
 
-    function fP(PP) {
-      PP.updateFlag = AP._UpdateFlagSeed++
+    function Me(ee) {
+      ee.updateFlag = le._UpdateFlagSeed++
     }
 
-    function sP(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      const fP = PP.sGP(),
-        sP = JP.sGP(),
-        SP = fP[0],
-        GP = fP[1],
-        lP = fP[2],
-        wP = fP[3],
-        IP = fP[4],
-        gP = fP[5],
-        jP = fP[6],
-        vP = fP[7],
-        yP = fP[8],
-        zP = fP[9],
-        pP = fP[10],
-        xP = fP[11],
-        LP = fP[12],
-        HP = fP[13],
-        ZP = fP[14],
-        nP = fP[15],
-        DP = sP[0],
-        TP = sP[1],
-        hP = sP[2],
-        aP = sP[3],
-        YP = sP[4],
-        iP = sP[5],
-        WP = sP[6],
-        mP = sP[7],
-        OP = sP[8],
-        rP = sP[9],
-        XP = sP[10],
-        oP = sP[11],
-        NP = sP[12],
-        cP = sP[13],
-        FP = sP[14],
-        kP = sP[15];
-      RP[AP] = SP * DP + GP * YP + lP * OP + wP * NP, RP[AP + 1] = SP * TP + GP * iP + lP * rP + wP * cP, RP[AP + 2] = SP * hP + GP * WP + lP * XP + wP * FP, RP[AP + 3] = SP * aP + GP * mP + lP * oP + wP * kP, RP[AP + 4] = IP * DP + gP * YP + jP * OP + vP * NP, RP[AP + 5] = IP * TP + gP * iP + jP * rP + vP * cP, RP[AP + 6] = IP * hP + gP * WP + jP * XP + vP * FP, RP[AP + 7] = IP * aP + gP * mP + jP * oP + vP * kP, RP[AP + 8] = yP * DP + zP * YP + pP * OP + xP * NP, RP[AP + 9] = yP * TP + zP * iP + pP * rP + xP * cP, RP[AP + 10] = yP * hP + zP * WP + pP * XP + xP * FP, RP[AP + 11] = yP * aP + zP * mP + pP * oP + xP * kP, RP[AP + 12] = LP * DP + HP * YP + ZP * OP + nP * NP, RP[AP + 13] = LP * TP + HP * iP + ZP * rP + nP * cP, RP[AP + 14] = LP * hP + HP * WP + ZP * XP + nP * FP, RP[AP + 15] = LP * aP + HP * mP + ZP * oP + nP * kP
+    function ae(ee, Qe, je) {
+      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const Me = ee.XRe(),
+        ae = Qe.XRe(),
+        Re = Me[0],
+        ne = Me[1],
+        Ye = Me[2],
+        re = Me[3],
+        oe = Me[4],
+        Ke = Me[5],
+        ie = Me[6],
+        Ae = Me[7],
+        we = Me[8],
+        fe = Me[9],
+        Ne = Me[10],
+        Pe = Me[11],
+        me = Me[12],
+        pe = Me[13],
+        ce = Me[14],
+        ve = Me[15],
+        Se = ae[0],
+        he = ae[1],
+        Ge = ae[2],
+        Fe = ae[3],
+        ge = ae[4],
+        te = ae[5],
+        Be = ae[6],
+        ze = ae[7],
+        Le = ae[8],
+        Te = ae[9],
+        Ue = ae[10],
+        qe = ae[11],
+        Je = ae[12],
+        We = ae[13],
+        Ce = ae[14],
+        ye = ae[15];
+      je[le] = Re * Se + ne * ge + Ye * Le + re * Je, je[le + 1] = Re * he + ne * te + Ye * Te + re * We, je[le + 2] = Re * Ge + ne * Be + Ye * Ue + re * Ce, je[le + 3] = Re * Fe + ne * ze + Ye * qe + re * ye, je[le + 4] = oe * Se + Ke * ge + ie * Le + Ae * Je, je[le + 5] = oe * he + Ke * te + ie * Te + Ae * We, je[le + 6] = oe * Ge + Ke * Be + ie * Ue + Ae * Ce, je[le + 7] = oe * Fe + Ke * ze + ie * qe + Ae * ye, je[le + 8] = we * Se + fe * ge + Ne * Le + Pe * Je, je[le + 9] = we * he + fe * te + Ne * Te + Pe * We, je[le + 10] = we * Ge + fe * Be + Ne * Ue + Pe * Ce, je[le + 11] = we * Fe + fe * ze + Ne * qe + Pe * ye, je[le + 12] = me * Se + pe * ge + ce * Le + ve * Je, je[le + 13] = me * he + pe * te + ce * Te + ve * We, je[le + 14] = me * Ge + pe * Be + ce * Ue + ve * Ce, je[le + 15] = me * Fe + pe * ze + ce * qe + ve * ye
     }
 
-    function SP(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      sP(PP, JP, RP.sGP(), AP), fP(RP)
+    function Re(ee, Qe, je) {
+      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      ae(ee, Qe, je.XRe(), le), Me(je)
     }
 
-    function GP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const AP = PP.sGP();
-      JP[RP] = AP[0], JP[RP + 1] = AP[1], JP[RP + 2] = AP[2], JP[RP + 3] = AP[3], JP[RP + 4] = AP[4], JP[RP + 5] = AP[5], JP[RP + 6] = AP[6], JP[RP + 7] = AP[7], JP[RP + 8] = AP[8], JP[RP + 9] = AP[9], JP[RP + 10] = AP[10], JP[RP + 11] = AP[11], JP[RP + 12] = AP[12], JP[RP + 13] = AP[13], JP[RP + 14] = AP[14], JP[RP + 15] = AP[15]
+    function ne(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const le = ee.XRe();
+      Qe[je] = le[0], Qe[je + 1] = le[1], Qe[je + 2] = le[2], Qe[je + 3] = le[3], Qe[je + 4] = le[4], Qe[je + 5] = le[5], Qe[je + 6] = le[6], Qe[je + 7] = le[7], Qe[je + 8] = le[8], Qe[je + 9] = le[9], Qe[je + 10] = le[10], Qe[je + 11] = le[11], Qe[je + 12] = le[12], Qe[je + 13] = le[13], Qe[je + 14] = le[14], Qe[je + 15] = le[15]
     }
 
-    function lP(PP, JP) {
-      const RP = wP(PP, JP.sGP());
-      return RP && fP(JP), RP
+    function Ye(ee, Qe) {
+      const je = re(ee, Qe.XRe());
+      return je && Me(Qe), je
     }
 
-    function wP(PP, JP) {
-      const RP = PP.sGP(),
-        AP = RP[0],
-        fP = RP[1],
-        sP = RP[2],
-        SP = RP[3],
-        GP = RP[4],
-        lP = RP[5],
-        wP = RP[6],
-        IP = RP[7],
-        gP = RP[8],
-        jP = RP[9],
-        vP = RP[10],
-        yP = RP[11],
-        zP = RP[12],
-        pP = RP[13],
-        xP = RP[14],
-        LP = RP[15],
-        HP = vP * LP - xP * yP,
-        ZP = jP * LP - pP * yP,
-        nP = jP * xP - pP * vP,
-        DP = gP * LP - zP * yP,
-        TP = gP * xP - vP * zP,
-        hP = gP * pP - zP * jP,
-        aP = +(lP * HP - wP * ZP + IP * nP),
-        YP = -(GP * HP - wP * DP + IP * TP),
-        iP = +(GP * ZP - lP * DP + IP * hP),
-        WP = -(GP * nP - lP * TP + wP * hP),
-        mP = AP * aP + fP * YP + sP * iP + SP * WP;
-      if (0 === mP) return !1;
-      const OP = 1 / mP,
-        rP = wP * LP - xP * IP,
-        XP = lP * LP - pP * IP,
-        oP = lP * xP - pP * wP,
-        NP = GP * LP - zP * IP,
-        cP = GP * xP - zP * wP,
-        FP = GP * pP - zP * lP,
-        kP = wP * yP - vP * IP,
-        qP = lP * yP - jP * IP,
-        eP = lP * vP - jP * wP,
-        dP = GP * yP - gP * IP,
-        KP = GP * vP - gP * wP,
-        BP = GP * jP - gP * lP,
-        QP = -(fP * HP - sP * ZP + SP * nP),
-        CP = +(AP * HP - sP * DP + SP * TP),
-        MP = -(AP * ZP - fP * DP + SP * hP),
-        UP = +(AP * nP - fP * TP + sP * hP),
-        tP = +(fP * rP - sP * XP + SP * oP),
-        bP = -(AP * rP - sP * NP + SP * cP),
-        VP = +(AP * XP - fP * NP + SP * FP),
-        EP = -(AP * oP - fP * cP + sP * FP),
-        uP = -(fP * kP - sP * qP + SP * eP),
-        PJ = +(AP * kP - sP * dP + SP * KP),
-        JJ = -(AP * qP - fP * dP + SP * BP),
-        RJ = +(AP * eP - fP * KP + sP * BP);
-      return JP[0] = aP * OP, JP[1] = QP * OP, JP[2] = tP * OP, JP[3] = uP * OP, JP[4] = YP * OP, JP[5] = CP * OP, JP[6] = bP * OP, JP[7] = PJ * OP, JP[8] = iP * OP, JP[9] = MP * OP, JP[10] = VP * OP, JP[11] = JJ * OP, JP[12] = WP * OP, JP[13] = UP * OP, JP[14] = EP * OP, JP[15] = RJ * OP, !0
+    function re(ee, Qe) {
+      const je = ee.XRe(),
+        le = je[0],
+        Me = je[1],
+        ae = je[2],
+        Re = je[3],
+        ne = je[4],
+        Ye = je[5],
+        re = je[6],
+        oe = je[7],
+        Ke = je[8],
+        ie = je[9],
+        Ae = je[10],
+        we = je[11],
+        fe = je[12],
+        Ne = je[13],
+        Pe = je[14],
+        me = je[15],
+        pe = Ae * me - Pe * we,
+        ce = ie * me - Ne * we,
+        ve = ie * Pe - Ne * Ae,
+        Se = Ke * me - fe * we,
+        he = Ke * Pe - Ae * fe,
+        Ge = Ke * Ne - fe * ie,
+        Fe = +(Ye * pe - re * ce + oe * ve),
+        ge = -(ne * pe - re * Se + oe * he),
+        te = +(ne * ce - Ye * Se + oe * Ge),
+        Be = -(ne * ve - Ye * he + re * Ge),
+        ze = le * Fe + Me * ge + ae * te + Re * Be;
+      if (0 === ze) return !1;
+      const Le = 1 / ze,
+        Te = re * me - Pe * oe,
+        Ue = Ye * me - Ne * oe,
+        qe = Ye * Pe - Ne * re,
+        Je = ne * me - fe * oe,
+        We = ne * Pe - fe * re,
+        Ce = ne * Ne - fe * Ye,
+        ye = re * we - Ae * oe,
+        Ie = Ye * we - ie * oe,
+        He = Ye * Ae - ie * re,
+        se = ne * we - Ke * oe,
+        be = ne * Ae - Ke * re,
+        de = ne * ie - Ke * Ye,
+        ke = -(Me * pe - ae * ce + Re * ve),
+        Oe = +(le * pe - ae * Se + Re * he),
+        Xe = -(le * ce - Me * Se + Re * Ge),
+        xe = +(le * ve - Me * he + ae * Ge),
+        Ee = +(Me * Te - ae * Ue + Re * qe),
+        Ve = -(le * Te - ae * Je + Re * We),
+        ue = +(le * Ue - Me * Je + Re * Ce),
+        Ze = -(le * qe - Me * We + ae * Ce),
+        De = -(Me * ye - ae * Ie + Re * He),
+        eQ = +(le * ye - ae * se + Re * be),
+        QQ = -(le * Ie - Me * se + Re * de),
+        jQ = +(le * He - Me * be + ae * de);
+      return Qe[0] = Fe * Le, Qe[1] = ke * Le, Qe[2] = Ee * Le, Qe[3] = De * Le, Qe[4] = ge * Le, Qe[5] = Oe * Le, Qe[6] = Ve * Le, Qe[7] = eQ * Le, Qe[8] = te * Le, Qe[9] = Xe * Le, Qe[10] = ue * Le, Qe[11] = QQ * Le, Qe[12] = Be * Le, Qe[13] = xe * Le, Qe[14] = Ze * Le, Qe[15] = jQ * Le, !0
     }
-    AP._UpdateFlagSeed = 0
+    le._UpdateFlagSeed = 0
   },
-  40968: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => zP,
-      g: () => yP,
-      j: () => ZP,
-      m: () => xP,
-      o: () => gP,
-      s: () => jP,
-      v: () => vP
+  40916: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => fe,
+      f: () => we,
+      j: () => ce,
+      m: () => Pe,
+      o: () => Ke,
+      q: () => ie,
+      u: () => Ae
     });
-    var AP = RP(40976),
-      fP = RP(40981),
-      sP = RP(40984),
-      SP = RP(40988),
-      GP = RP(41003),
-      lP = RP(41007),
-      wP = RP(41014);
-    const IP = PP => parseInt(PP.toString().replace(/\W/g, ""));
-    class gP {
+    var le = je(40920),
+      Me = je(40924),
+      ae = je(40930),
+      Re = je(40933),
+      ne = je(40951),
+      Ye = je(40953),
+      re = je(40959);
+    const oe = ee => parseInt(ee.toString().replace(/\W/g, ""));
+    class Ke {
       constructor() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.x = PP, this.y = JP
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.x = ee, this.y = Qe
       }
       toString() {
         return `{X: ${this.x} Y: ${this.y}}`
@@ -194,145 +194,145 @@ export const modules = {
         return "Vector2"
       }
       getHashCode() {
-        let PP = IP(this.x);
-        return PP = 397 * PP ^ IP(this.y), PP
+        let ee = oe(this.x);
+        return ee = 397 * ee ^ oe(this.y), ee
       }
-      toArray(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return PP[JP] = this.x, PP[JP + 1] = this.y, this
+      toArray(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ee[Qe] = this.x, ee[Qe + 1] = this.y, this
       }
-      gg(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return gP.FromArrayToRef(PP, JP, this), this
+      wK(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Ke.FromArrayToRef(ee, Qe, this), this
       }
-      sGP() {
+      XRe() {
         return [this.x, this.y]
       }
-      Wk(PP) {
-        return this.x = PP.x, this.y = PP.y, this
+      fC(ee) {
+        return this.x = ee.x, this.y = ee.y, this
       }
-      nAP(PP, JP) {
-        return this.x = PP, this.y = JP, this
+      fle(ee, Qe) {
+        return this.x = ee, this.y = Qe, this
       }
-      set(PP, JP) {
-        return this.nAP(PP, JP)
+      set(ee, Qe) {
+        return this.fle(ee, Qe)
       }
-      BRP(PP) {
-        return this.nAP(PP, PP)
+      yje(ee) {
+        return this.fle(ee, ee)
       }
-      add(PP) {
-        return new gP(this.x + PP.x, this.y + PP.y)
+      add(ee) {
+        return new Ke(this.x + ee.x, this.y + ee.y)
       }
-      addToRef(PP, JP) {
-        return JP.x = this.x + PP.x, JP.y = this.y + PP.y, JP
+      addToRef(ee, Qe) {
+        return Qe.x = this.x + ee.x, Qe.y = this.y + ee.y, Qe
       }
-      addInPlace(PP) {
-        return this.x += PP.x, this.y += PP.y, this
+      addInPlace(ee) {
+        return this.x += ee.x, this.y += ee.y, this
       }
-      addInPlaceFromFloats(PP, JP) {
-        return this.x += PP, this.y += JP, this
+      addInPlaceFromFloats(ee, Qe) {
+        return this.x += ee, this.y += Qe, this
       }
-      addVector3(PP) {
-        return new gP(this.x + PP.x, this.y + PP.y)
+      addVector3(ee) {
+        return new Ke(this.x + ee.x, this.y + ee.y)
       }
-      subtract(PP) {
-        return new gP(this.x - PP.x, this.y - PP.y)
+      subtract(ee) {
+        return new Ke(this.x - ee.x, this.y - ee.y)
       }
-      subtractToRef(PP, JP) {
-        return JP.x = this.x - PP.x, JP.y = this.y - PP.y, JP
+      subtractToRef(ee, Qe) {
+        return Qe.x = this.x - ee.x, Qe.y = this.y - ee.y, Qe
       }
-      DIP(PP) {
-        return this.x -= PP.x, this.y -= PP.y, this
+      Zre(ee) {
+        return this.x -= ee.x, this.y -= ee.y, this
       }
-      multiplyInPlace(PP) {
-        return this.x *= PP.x, this.y *= PP.y, this
+      multiplyInPlace(ee) {
+        return this.x *= ee.x, this.y *= ee.y, this
       }
-      multiply(PP) {
-        return new gP(this.x * PP.x, this.y * PP.y)
+      multiply(ee) {
+        return new Ke(this.x * ee.x, this.y * ee.y)
       }
-      multiplyToRef(PP, JP) {
-        return JP.x = this.x * PP.x, JP.y = this.y * PP.y, JP
+      multiplyToRef(ee, Qe) {
+        return Qe.x = this.x * ee.x, Qe.y = this.y * ee.y, Qe
       }
-      multiplyByFloats(PP, JP) {
-        return new gP(this.x * PP, this.y * JP)
+      multiplyByFloats(ee, Qe) {
+        return new Ke(this.x * ee, this.y * Qe)
       }
-      divide(PP) {
-        return new gP(this.x / PP.x, this.y / PP.y)
+      divide(ee) {
+        return new Ke(this.x / ee.x, this.y / ee.y)
       }
-      divideToRef(PP, JP) {
-        return JP.x = this.x / PP.x, JP.y = this.y / PP.y, JP
+      divideToRef(ee, Qe) {
+        return Qe.x = this.x / ee.x, Qe.y = this.y / ee.y, Qe
       }
-      divideInPlace(PP) {
-        return this.x = this.x / PP.x, this.y = this.y / PP.y, this
+      divideInPlace(ee) {
+        return this.x = this.x / ee.x, this.y = this.y / ee.y, this
       }
-      minimizeInPlace(PP) {
-        return this.minimizeInPlaceFromFloats(PP.x, PP.y)
+      minimizeInPlace(ee) {
+        return this.minimizeInPlaceFromFloats(ee.x, ee.y)
       }
-      maximizeInPlace(PP) {
-        return this.maximizeInPlaceFromFloats(PP.x, PP.y)
+      maximizeInPlace(ee) {
+        return this.maximizeInPlaceFromFloats(ee.x, ee.y)
       }
-      minimizeInPlaceFromFloats(PP, JP) {
-        return this.x = Math.min(PP, this.x), this.y = Math.min(JP, this.y), this
+      minimizeInPlaceFromFloats(ee, Qe) {
+        return this.x = Math.min(ee, this.x), this.y = Math.min(Qe, this.y), this
       }
-      maximizeInPlaceFromFloats(PP, JP) {
-        return this.x = Math.max(PP, this.x), this.y = Math.max(JP, this.y), this
+      maximizeInPlaceFromFloats(ee, Qe) {
+        return this.x = Math.max(ee, this.x), this.y = Math.max(Qe, this.y), this
       }
-      subtractFromFloats(PP, JP) {
-        return new gP(this.x - PP, this.y - JP)
+      subtractFromFloats(ee, Qe) {
+        return new Ke(this.x - ee, this.y - Qe)
       }
-      subtractFromFloatsToRef(PP, JP, RP) {
-        return RP.x = this.x - PP, RP.y = this.y - JP, RP
+      subtractFromFloatsToRef(ee, Qe, je) {
+        return je.x = this.x - ee, je.y = this.y - Qe, je
       }
-      By() {
-        return new gP(-this.x, -this.y)
+      ci() {
+        return new Ke(-this.x, -this.y)
       }
       negateInPlace() {
         return this.x *= -1, this.y *= -1, this
       }
-      negateToRef(PP) {
-        return PP.x = -this.x, PP.y = -this.y, PP
+      negateToRef(ee) {
+        return ee.x = -this.x, ee.y = -this.y, ee
       }
-      scaleInPlace(PP) {
-        return this.x *= PP, this.y *= PP, this
+      scaleInPlace(ee) {
+        return this.x *= ee, this.y *= ee, this
       }
-      scale(PP) {
-        return new gP(this.x * PP, this.y * PP)
+      scale(ee) {
+        return new Ke(this.x * ee, this.y * ee)
       }
-      scaleToRef(PP, JP) {
-        return JP.x = this.x * PP, JP.y = this.y * PP, JP
+      scaleToRef(ee, Qe) {
+        return Qe.x = this.x * ee, Qe.y = this.y * ee, Qe
       }
-      scaleAndAddToRef(PP, JP) {
-        return JP.x += this.x * PP, JP.y += this.y * PP, JP
+      scaleAndAddToRef(ee, Qe) {
+        return Qe.x += this.x * ee, Qe.y += this.y * ee, Qe
       }
-      equals(PP) {
-        return PP && this.x === PP.x && this.y === PP.y
+      equals(ee) {
+        return ee && this.x === ee.x && this.y === ee.y
       }
-      equalsWithEpsilon(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AP.e;
-        return PP && (0, GP.WithinEpsilon)(this.x, PP.x, JP) && (0, GP.WithinEpsilon)(this.y, PP.y, JP)
+      equalsWithEpsilon(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : le.c;
+        return ee && (0, ne.WithinEpsilon)(this.x, ee.x, Qe) && (0, ne.WithinEpsilon)(this.y, ee.y, Qe)
       }
-      GgP(PP, JP) {
-        return this.x === PP && this.y === JP
+      qoe(ee, Qe) {
+        return this.x === ee && this.y === Qe
       }
       floor() {
-        return new gP(Math.floor(this.x), Math.floor(this.y))
+        return new Ke(Math.floor(this.x), Math.floor(this.y))
       }
-      floorToRef(PP) {
-        return PP.x = Math.floor(this.x), PP.y = Math.floor(this.y), PP
+      floorToRef(ee) {
+        return ee.x = Math.floor(this.x), ee.y = Math.floor(this.y), ee
       }
       fract() {
-        return new gP(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
+        return new Ke(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
       }
-      fractToRef(PP) {
-        return PP.x = this.x - Math.floor(this.x), PP.y = this.y - Math.floor(this.y), PP
+      fractToRef(ee) {
+        return ee.x = this.x - Math.floor(this.x), ee.y = this.y - Math.floor(this.y), ee
       }
-      rotate(PP) {
-        return this.rotateToRef(PP, new gP)
+      rotate(ee) {
+        return this.rotateToRef(ee, new Ke)
       }
-      rotateToRef(PP, JP) {
-        const RP = Math.cos(PP),
-          AP = Math.sin(PP);
-        return JP.x = RP * this.x - AP * this.y, JP.y = AP * this.x + RP * this.y, JP
+      rotateToRef(ee, Qe) {
+        const je = Math.cos(ee),
+          le = Math.sin(ee);
+        return Qe.x = je * this.x - le * this.y, Qe.y = le * this.x + je * this.y, Qe
       }
       length() {
         return Math.sqrt(this.x * this.x + this.y * this.y)
@@ -343,359 +343,359 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(PP) {
-        return 0 === PP || 1 === PP ? this : this.scaleInPlace(1 / PP)
+      normalizeFromLength(ee) {
+        return 0 === ee || 1 === ee ? this : this.scaleInPlace(1 / ee)
       }
       normalizeToNew() {
-        const PP = new gP;
-        return this.normalizeToRef(PP), PP
+        const ee = new Ke;
+        return this.normalizeToRef(ee), ee
       }
-      normalizeToRef(PP) {
-        const JP = this.length();
-        return 0 === JP || 1 === JP ? (PP.x = this.x, PP.y = this.y, PP) : this.scaleToRef(1 / JP, PP)
+      normalizeToRef(ee) {
+        const Qe = this.length();
+        return 0 === Qe || 1 === Qe ? (ee.x = this.x, ee.y = this.y, ee) : this.scaleToRef(1 / Qe, ee)
       }
       clone() {
-        return new gP(this.x, this.y)
+        return new Ke(this.x, this.y)
       }
-      dot(PP) {
-        return this.x * PP.x + this.y * PP.y
+      dot(ee) {
+        return this.x * ee.x + this.y * ee.y
       }
       static Zero() {
-        return new gP(0, 0)
+        return new Ke(0, 0)
       }
       static One() {
-        return new gP(1, 1)
+        return new Ke(1, 1)
       }
       static Random() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new gP((0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP))
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Ke((0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe))
       }
       static RandomToRef() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).nAP((0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP))
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).fle((0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe))
       }
       static get ZeroReadOnly() {
-        return gP._ZeroReadOnly
+        return Ke._ZeroReadOnly
       }
-      static FromArray(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new gP(PP[JP], PP[JP + 1])
+      static FromArray(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Ke(ee[Qe], ee[Qe + 1])
       }
-      static FromArrayToRef(PP, JP, RP) {
-        return RP.x = PP[JP], RP.y = PP[JP + 1], RP
+      static FromArrayToRef(ee, Qe, je) {
+        return je.x = ee[Qe], je.y = ee[Qe + 1], je
       }
-      static FromFloatsToRef(PP, JP, RP) {
-        return RP.nAP(PP, JP), RP
+      static FromFloatsToRef(ee, Qe, je) {
+        return je.fle(ee, Qe), je
       }
-      static CatmullRom(PP, JP, RP, AP, fP) {
-        const sP = fP * fP,
-          SP = fP * sP,
-          GP = .5 * (2 * JP.x + (-PP.x + RP.x) * fP + (2 * PP.x - 5 * JP.x + 4 * RP.x - AP.x) * sP + (-PP.x + 3 * JP.x - 3 * RP.x + AP.x) * SP),
-          lP = .5 * (2 * JP.y + (-PP.y + RP.y) * fP + (2 * PP.y - 5 * JP.y + 4 * RP.y - AP.y) * sP + (-PP.y + 3 * JP.y - 3 * RP.y + AP.y) * SP);
-        return new gP(GP, lP)
+      static CatmullRom(ee, Qe, je, le, Me) {
+        const ae = Me * Me,
+          Re = Me * ae,
+          ne = .5 * (2 * Qe.x + (-ee.x + je.x) * Me + (2 * ee.x - 5 * Qe.x + 4 * je.x - le.x) * ae + (-ee.x + 3 * Qe.x - 3 * je.x + le.x) * Re),
+          Ye = .5 * (2 * Qe.y + (-ee.y + je.y) * Me + (2 * ee.y - 5 * Qe.y + 4 * je.y - le.y) * ae + (-ee.y + 3 * Qe.y - 3 * je.y + le.y) * Re);
+        return new Ke(ne, Ye)
       }
-      static ClampToRef(PP, JP, RP, AP) {
-        return AP.x = (0, GP.Clamp)(PP.x, JP.x, RP.x), AP.y = (0, GP.Clamp)(PP.y, JP.y, RP.y), AP
+      static ClampToRef(ee, Qe, je, le) {
+        return le.x = (0, ne.Clamp)(ee.x, Qe.x, je.x), le.y = (0, ne.Clamp)(ee.y, Qe.y, je.y), le
       }
-      static Clamp(PP, JP, RP) {
-        const AP = (0, GP.Clamp)(PP.x, JP.x, RP.x),
-          fP = (0, GP.Clamp)(PP.y, JP.y, RP.y);
-        return new gP(AP, fP)
+      static Clamp(ee, Qe, je) {
+        const le = (0, ne.Clamp)(ee.x, Qe.x, je.x),
+          Me = (0, ne.Clamp)(ee.y, Qe.y, je.y);
+        return new Ke(le, Me)
       }
-      static Hermite(PP, JP, RP, AP, fP) {
-        const sP = fP * fP,
-          SP = fP * sP,
-          GP = 2 * SP - 3 * sP + 1,
-          lP = -2 * SP + 3 * sP,
-          wP = SP - 2 * sP + fP,
-          IP = SP - sP,
-          jP = PP.x * GP + RP.x * lP + JP.x * wP + AP.x * IP,
-          vP = PP.y * GP + RP.y * lP + JP.y * wP + AP.y * IP;
-        return new gP(jP, vP)
+      static Hermite(ee, Qe, je, le, Me) {
+        const ae = Me * Me,
+          Re = Me * ae,
+          ne = 2 * Re - 3 * ae + 1,
+          Ye = -2 * Re + 3 * ae,
+          re = Re - 2 * ae + Me,
+          oe = Re - ae,
+          ie = ee.x * ne + je.x * Ye + Qe.x * re + le.x * oe,
+          Ae = ee.y * ne + je.y * Ye + Qe.y * re + le.y * oe;
+        return new Ke(ie, Ae)
       }
-      static Hermite1stDerivative(PP, JP, RP, AP, fP) {
-        return this.Hermite1stDerivativeToRef(PP, JP, RP, AP, fP, new gP)
+      static Hermite1stDerivative(ee, Qe, je, le, Me) {
+        return this.Hermite1stDerivativeToRef(ee, Qe, je, le, Me, new Ke)
       }
-      static Hermite1stDerivativeToRef(PP, JP, RP, AP, fP, sP) {
-        const SP = fP * fP;
-        return sP.x = 6 * (SP - fP) * PP.x + (3 * SP - 4 * fP + 1) * JP.x + 6 * (-SP + fP) * RP.x + (3 * SP - 2 * fP) * AP.x, sP.y = 6 * (SP - fP) * PP.y + (3 * SP - 4 * fP + 1) * JP.y + 6 * (-SP + fP) * RP.y + (3 * SP - 2 * fP) * AP.y, sP
+      static Hermite1stDerivativeToRef(ee, Qe, je, le, Me, ae) {
+        const Re = Me * Me;
+        return ae.x = 6 * (Re - Me) * ee.x + (3 * Re - 4 * Me + 1) * Qe.x + 6 * (-Re + Me) * je.x + (3 * Re - 2 * Me) * le.x, ae.y = 6 * (Re - Me) * ee.y + (3 * Re - 4 * Me + 1) * Qe.y + 6 * (-Re + Me) * je.y + (3 * Re - 2 * Me) * le.y, ae
       }
-      static Lerp(PP, JP, RP) {
-        return gP.LerpToRef(PP, JP, RP, new gP)
+      static Lerp(ee, Qe, je) {
+        return Ke.LerpToRef(ee, Qe, je, new Ke)
       }
-      static LerpToRef(PP, JP, RP, AP) {
-        return AP.x = PP.x + (JP.x - PP.x) * RP, AP.y = PP.y + (JP.y - PP.y) * RP, AP
+      static LerpToRef(ee, Qe, je, le) {
+        return le.x = ee.x + (Qe.x - ee.x) * je, le.y = ee.y + (Qe.y - ee.y) * je, le
       }
-      static Dot(PP, JP) {
-        return PP.x * JP.x + PP.y * JP.y
+      static Dot(ee, Qe) {
+        return ee.x * Qe.x + ee.y * Qe.y
       }
-      static Normalize(PP) {
-        return gP.NormalizeToRef(PP, new gP)
+      static Normalize(ee) {
+        return Ke.NormalizeToRef(ee, new Ke)
       }
-      static NormalizeToRef(PP, JP) {
-        return PP.normalizeToRef(JP), JP
+      static NormalizeToRef(ee, Qe) {
+        return ee.normalizeToRef(Qe), Qe
       }
-      static Minimize(PP, JP) {
-        const RP = PP.x < JP.x ? PP.x : JP.x,
-          AP = PP.y < JP.y ? PP.y : JP.y;
-        return new gP(RP, AP)
+      static Minimize(ee, Qe) {
+        const je = ee.x < Qe.x ? ee.x : Qe.x,
+          le = ee.y < Qe.y ? ee.y : Qe.y;
+        return new Ke(je, le)
       }
-      static Maximize(PP, JP) {
-        const RP = PP.x > JP.x ? PP.x : JP.x,
-          AP = PP.y > JP.y ? PP.y : JP.y;
-        return new gP(RP, AP)
+      static Maximize(ee, Qe) {
+        const je = ee.x > Qe.x ? ee.x : Qe.x,
+          le = ee.y > Qe.y ? ee.y : Qe.y;
+        return new Ke(je, le)
       }
-      static Transform(PP, JP) {
-        return gP.TransformToRef(PP, JP, new gP)
+      static Transform(ee, Qe) {
+        return Ke.TransformToRef(ee, Qe, new Ke)
       }
-      static TransformToRef(PP, JP, RP) {
-        const AP = JP.m,
-          fP = PP.x * AP[0] + PP.y * AP[4] + AP[12],
-          sP = PP.x * AP[1] + PP.y * AP[5] + AP[13];
-        return RP.x = fP, RP.y = sP, RP
+      static TransformToRef(ee, Qe, je) {
+        const le = Qe.m,
+          Me = ee.x * le[0] + ee.y * le[4] + le[12],
+          ae = ee.x * le[1] + ee.y * le[5] + le[13];
+        return je.x = Me, je.y = ae, je
       }
-      static PointInTriangle(PP, JP, RP, AP) {
-        const fP = .5 * (-RP.y * AP.x + JP.y * (-RP.x + AP.x) + JP.x * (RP.y - AP.y) + RP.x * AP.y),
-          sP = fP < 0 ? -1 : 1,
-          SP = (JP.y * AP.x - JP.x * AP.y + (AP.y - JP.y) * PP.x + (JP.x - AP.x) * PP.y) * sP,
-          GP = (JP.x * RP.y - JP.y * RP.x + (JP.y - RP.y) * PP.x + (RP.x - JP.x) * PP.y) * sP;
-        return SP > 0 && GP > 0 && SP + GP < 2 * fP * sP
+      static PointInTriangle(ee, Qe, je, le) {
+        const Me = .5 * (-je.y * le.x + Qe.y * (-je.x + le.x) + Qe.x * (je.y - le.y) + je.x * le.y),
+          ae = Me < 0 ? -1 : 1,
+          Re = (Qe.y * le.x - Qe.x * le.y + (le.y - Qe.y) * ee.x + (Qe.x - le.x) * ee.y) * ae,
+          ne = (Qe.x * je.y - Qe.y * je.x + (Qe.y - je.y) * ee.x + (je.x - Qe.x) * ee.y) * ae;
+        return Re > 0 && ne > 0 && Re + ne < 2 * Me * ae
       }
-      static Distance(PP, JP) {
-        return Math.sqrt(gP.DistanceSquared(PP, JP))
+      static Distance(ee, Qe) {
+        return Math.sqrt(Ke.DistanceSquared(ee, Qe))
       }
-      static DistanceSquared(PP, JP) {
-        const RP = PP.x - JP.x,
-          AP = PP.y - JP.y;
-        return RP * RP + AP * AP
+      static DistanceSquared(ee, Qe) {
+        const je = ee.x - Qe.x,
+          le = ee.y - Qe.y;
+        return je * je + le * le
       }
-      static Center(PP, JP) {
-        return gP.CenterToRef(PP, JP, new gP)
+      static Center(ee, Qe) {
+        return Ke.CenterToRef(ee, Qe, new Ke)
       }
-      static CenterToRef(PP, JP, RP) {
-        return RP.nAP((PP.x + JP.x) / 2, (PP.y + JP.y) / 2)
+      static CenterToRef(ee, Qe, je) {
+        return je.fle((ee.x + Qe.x) / 2, (ee.y + Qe.y) / 2)
       }
-      static DistanceOfPointFromSegment(PP, JP, RP) {
-        const AP = gP.DistanceSquared(JP, RP);
-        if (0 === AP) return gP.Distance(PP, JP);
-        const fP = RP.subtract(JP),
-          sP = Math.max(0, Math.min(1, gP.Dot(PP.subtract(JP), fP) / AP)),
-          SP = JP.add(fP.multiplyByFloats(sP, sP));
-        return gP.Distance(PP, SP)
+      static DistanceOfPointFromSegment(ee, Qe, je) {
+        const le = Ke.DistanceSquared(Qe, je);
+        if (0 === le) return Ke.Distance(ee, Qe);
+        const Me = je.subtract(Qe),
+          ae = Math.max(0, Math.min(1, Ke.Dot(ee.subtract(Qe), Me) / le)),
+          Re = Qe.add(Me.multiplyByFloats(ae, ae));
+        return Ke.Distance(ee, Re)
       }
     }
-    gP._V8PerformanceHack = new gP(.5, .5), gP._ZeroReadOnly = gP.Zero();
-    class jP {
+    Ke._V8PerformanceHack = new Ke(.5, .5), Ke._ZeroReadOnly = Ke.Zero();
+    class ie {
       get x() {
         return this._x
       }
-      set x(PP) {
-        this._x = PP, this._isDirty = !0
+      set x(ee) {
+        this._x = ee, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(PP) {
-        this._y = PP, this._isDirty = !0
+      set y(ee) {
+        this._y = ee, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(PP) {
-        this._z = PP, this._isDirty = !0
+      set z(ee) {
+        this._z = ee, this._isDirty = !0
       }
       constructor() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this._isDirty = !0, this._x = PP, this._y = JP, this._z = RP
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this._isDirty = !0, this._x = ee, this._y = Qe, this._z = je
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z}}`
       }
       getClassName() {
-        return "Cy"
+        return "Qf"
       }
       getHashCode() {
-        let PP = IP(this._x);
-        return PP = 397 * PP ^ IP(this._y), PP = 397 * PP ^ IP(this._z), PP
+        let ee = oe(this._x);
+        return ee = 397 * ee ^ oe(this._y), ee = 397 * ee ^ oe(this._z), ee
       }
-      sGP() {
+      XRe() {
         return [this._x, this._y, this._z]
       }
-      toArray(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return PP[JP] = this._x, PP[JP + 1] = this._y, PP[JP + 2] = this._z, this
+      toArray(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ee[Qe] = this._x, ee[Qe + 1] = this._y, ee[Qe + 2] = this._z, this
       }
-      gg(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return jP.FromArrayToRef(PP, JP, this), this
+      wK(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ie.FromArrayToRef(ee, Qe, this), this
       }
       toQuaternion() {
-        return yP.RotationYawPitchRoll(this._y, this._x, this._z)
+        return we.RotationYawPitchRoll(this._y, this._x, this._z)
       }
-      addInPlace(PP) {
-        return this._x += PP._x, this._y += PP._y, this._z += PP._z, this._isDirty = !0, this
+      addInPlace(ee) {
+        return this._x += ee._x, this._y += ee._y, this._z += ee._z, this._isDirty = !0, this
       }
-      addInPlaceFromFloats(PP, JP, RP) {
-        return this._x += PP, this._y += JP, this._z += RP, this._isDirty = !0, this
+      addInPlaceFromFloats(ee, Qe, je) {
+        return this._x += ee, this._y += Qe, this._z += je, this._isDirty = !0, this
       }
-      add(PP) {
-        return new jP(this._x + PP._x, this._y + PP._y, this._z + PP._z)
+      add(ee) {
+        return new ie(this._x + ee._x, this._y + ee._y, this._z + ee._z)
       }
-      addToRef(PP, JP) {
-        return JP._x = this._x + PP._x, JP._y = this._y + PP._y, JP._z = this._z + PP._z, JP._isDirty = !0, JP
+      addToRef(ee, Qe) {
+        return Qe._x = this._x + ee._x, Qe._y = this._y + ee._y, Qe._z = this._z + ee._z, Qe._isDirty = !0, Qe
       }
-      DIP(PP) {
-        return this._x -= PP._x, this._y -= PP._y, this._z -= PP._z, this._isDirty = !0, this
+      Zre(ee) {
+        return this._x -= ee._x, this._y -= ee._y, this._z -= ee._z, this._isDirty = !0, this
       }
-      subtract(PP) {
-        return new jP(this._x - PP._x, this._y - PP._y, this._z - PP._z)
+      subtract(ee) {
+        return new ie(this._x - ee._x, this._y - ee._y, this._z - ee._z)
       }
-      subtractToRef(PP, JP) {
-        return this.subtractFromFloatsToRef(PP._x, PP._y, PP._z, JP)
+      subtractToRef(ee, Qe) {
+        return this.subtractFromFloatsToRef(ee._x, ee._y, ee._z, Qe)
       }
-      subtractFromFloats(PP, JP, RP) {
-        return new jP(this._x - PP, this._y - JP, this._z - RP)
+      subtractFromFloats(ee, Qe, je) {
+        return new ie(this._x - ee, this._y - Qe, this._z - je)
       }
-      subtractFromFloatsToRef(PP, JP, RP, AP) {
-        return AP._x = this._x - PP, AP._y = this._y - JP, AP._z = this._z - RP, AP._isDirty = !0, AP
+      subtractFromFloatsToRef(ee, Qe, je, le) {
+        return le._x = this._x - ee, le._y = this._y - Qe, le._z = this._z - je, le._isDirty = !0, le
       }
-      By() {
-        return new jP(-this._x, -this._y, -this._z)
+      ci() {
+        return new ie(-this._x, -this._y, -this._z)
       }
       negateInPlace() {
         return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
       }
-      negateToRef(PP) {
-        return PP._x = -1 * this._x, PP._y = -1 * this._y, PP._z = -1 * this._z, PP._isDirty = !0, PP
+      negateToRef(ee) {
+        return ee._x = -1 * this._x, ee._y = -1 * this._y, ee._z = -1 * this._z, ee._isDirty = !0, ee
       }
-      scaleInPlace(PP) {
-        return this._x *= PP, this._y *= PP, this._z *= PP, this._isDirty = !0, this
+      scaleInPlace(ee) {
+        return this._x *= ee, this._y *= ee, this._z *= ee, this._isDirty = !0, this
       }
-      scale(PP) {
-        return new jP(this._x * PP, this._y * PP, this._z * PP)
+      scale(ee) {
+        return new ie(this._x * ee, this._y * ee, this._z * ee)
       }
-      scaleToRef(PP, JP) {
-        return JP._x = this._x * PP, JP._y = this._y * PP, JP._z = this._z * PP, JP._isDirty = !0, JP
+      scaleToRef(ee, Qe) {
+        return Qe._x = this._x * ee, Qe._y = this._y * ee, Qe._z = this._z * ee, Qe._isDirty = !0, Qe
       }
-      getNormalToRef(PP) {
-        const JP = this.length();
-        let RP = Math.acos(this._y / JP);
-        const AP = Math.atan2(this._z, this._x);
-        RP > Math.PI / 2 ? RP -= Math.PI / 2 : RP += Math.PI / 2;
-        const fP = JP * Math.sin(RP) * Math.cos(AP),
-          sP = JP * Math.cos(RP),
-          SP = JP * Math.sin(RP) * Math.sin(AP);
-        return PP.set(fP, sP, SP), PP
+      getNormalToRef(ee) {
+        const Qe = this.length();
+        let je = Math.acos(this._y / Qe);
+        const le = Math.atan2(this._z, this._x);
+        je > Math.PI / 2 ? je -= Math.PI / 2 : je += Math.PI / 2;
+        const Me = Qe * Math.sin(je) * Math.cos(le),
+          ae = Qe * Math.cos(je),
+          Re = Qe * Math.sin(je) * Math.sin(le);
+        return ee.set(Me, ae, Re), ee
       }
-      applyRotationQuaternionToRef(PP, JP) {
-        const RP = this._x,
-          AP = this._y,
-          fP = this._z,
-          sP = PP._x,
-          SP = PP._y,
-          GP = PP._z,
-          lP = PP._w,
-          wP = 2 * (SP * fP - GP * AP),
-          IP = 2 * (GP * RP - sP * fP),
-          gP = 2 * (sP * AP - SP * RP);
-        return JP._x = RP + lP * wP + SP * gP - GP * IP, JP._y = AP + lP * IP + GP * wP - sP * gP, JP._z = fP + lP * gP + sP * IP - SP * wP, JP._isDirty = !0, JP
+      applyRotationQuaternionToRef(ee, Qe) {
+        const je = this._x,
+          le = this._y,
+          Me = this._z,
+          ae = ee._x,
+          Re = ee._y,
+          ne = ee._z,
+          Ye = ee._w,
+          re = 2 * (Re * Me - ne * le),
+          oe = 2 * (ne * je - ae * Me),
+          Ke = 2 * (ae * le - Re * je);
+        return Qe._x = je + Ye * re + Re * Ke - ne * oe, Qe._y = le + Ye * oe + ne * re - ae * Ke, Qe._z = Me + Ye * Ke + ae * oe - Re * re, Qe._isDirty = !0, Qe
       }
-      applyRotationQuaternionInPlace(PP) {
-        return this.applyRotationQuaternionToRef(PP, this)
+      applyRotationQuaternionInPlace(ee) {
+        return this.applyRotationQuaternionToRef(ee, this)
       }
-      applyRotationQuaternion(PP) {
-        return this.applyRotationQuaternionToRef(PP, new jP)
+      applyRotationQuaternion(ee) {
+        return this.applyRotationQuaternionToRef(ee, new ie)
       }
-      scaleAndAddToRef(PP, JP) {
-        return JP._x += this._x * PP, JP._y += this._y * PP, JP._z += this._z * PP, JP._isDirty = !0, JP
+      scaleAndAddToRef(ee, Qe) {
+        return Qe._x += this._x * ee, Qe._y += this._y * ee, Qe._z += this._z * ee, Qe._isDirty = !0, Qe
       }
-      projectOnPlane(PP, JP) {
-        return this.projectOnPlaneToRef(PP, JP, new jP)
+      projectOnPlane(ee, Qe) {
+        return this.projectOnPlaneToRef(ee, Qe, new ie)
       }
-      projectOnPlaneToRef(PP, JP, RP) {
-        const AP = PP.normal,
-          fP = PP.d,
-          sP = pP.Cy[0];
-        this.subtractToRef(JP, sP), sP.normalize();
-        const SP = jP.Dot(sP, AP);
-        if (Math.abs(SP) < 1e-10) RP.BRP(1 / 0);
+      projectOnPlaneToRef(ee, Qe, je) {
+        const le = ee.normal,
+          Me = ee.d,
+          ae = Ne.Qf[0];
+        this.subtractToRef(Qe, ae), ae.normalize();
+        const Re = ie.Dot(ae, le);
+        if (Math.abs(Re) < 1e-10) je.yje(1 / 0);
         else {
-          const PP = -(jP.Dot(JP, AP) + fP) / SP,
-            GP = sP.scaleInPlace(PP);
-          JP.addToRef(GP, RP)
+          const ee = -(ie.Dot(Qe, le) + Me) / Re,
+            ne = ae.scaleInPlace(ee);
+          Qe.addToRef(ne, je)
         }
-        return RP
+        return je
       }
-      equals(PP) {
-        return PP && this._x === PP._x && this._y === PP._y && this._z === PP._z
+      equals(ee) {
+        return ee && this._x === ee._x && this._y === ee._y && this._z === ee._z
       }
-      equalsWithEpsilon(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AP.e;
-        return PP && (0, GP.WithinEpsilon)(this._x, PP._x, JP) && (0, GP.WithinEpsilon)(this._y, PP._y, JP) && (0, GP.WithinEpsilon)(this._z, PP._z, JP)
+      equalsWithEpsilon(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : le.c;
+        return ee && (0, ne.WithinEpsilon)(this._x, ee._x, Qe) && (0, ne.WithinEpsilon)(this._y, ee._y, Qe) && (0, ne.WithinEpsilon)(this._z, ee._z, Qe)
       }
-      GgP(PP, JP, RP) {
-        return this._x === PP && this._y === JP && this._z === RP
+      qoe(ee, Qe, je) {
+        return this._x === ee && this._y === Qe && this._z === je
       }
-      multiplyInPlace(PP) {
-        return this._x *= PP._x, this._y *= PP._y, this._z *= PP._z, this._isDirty = !0, this
+      multiplyInPlace(ee) {
+        return this._x *= ee._x, this._y *= ee._y, this._z *= ee._z, this._isDirty = !0, this
       }
-      multiply(PP) {
-        return this.multiplyByFloats(PP._x, PP._y, PP._z)
+      multiply(ee) {
+        return this.multiplyByFloats(ee._x, ee._y, ee._z)
       }
-      multiplyToRef(PP, JP) {
-        return JP._x = this._x * PP._x, JP._y = this._y * PP._y, JP._z = this._z * PP._z, JP._isDirty = !0, JP
+      multiplyToRef(ee, Qe) {
+        return Qe._x = this._x * ee._x, Qe._y = this._y * ee._y, Qe._z = this._z * ee._z, Qe._isDirty = !0, Qe
       }
-      multiplyByFloats(PP, JP, RP) {
-        return new jP(this._x * PP, this._y * JP, this._z * RP)
+      multiplyByFloats(ee, Qe, je) {
+        return new ie(this._x * ee, this._y * Qe, this._z * je)
       }
-      divide(PP) {
-        return new jP(this._x / PP._x, this._y / PP._y, this._z / PP._z)
+      divide(ee) {
+        return new ie(this._x / ee._x, this._y / ee._y, this._z / ee._z)
       }
-      divideToRef(PP, JP) {
-        return JP._x = this._x / PP._x, JP._y = this._y / PP._y, JP._z = this._z / PP._z, JP._isDirty = !0, JP
+      divideToRef(ee, Qe) {
+        return Qe._x = this._x / ee._x, Qe._y = this._y / ee._y, Qe._z = this._z / ee._z, Qe._isDirty = !0, Qe
       }
-      divideInPlace(PP) {
-        return this._x = this._x / PP._x, this._y = this._y / PP._y, this._z = this._z / PP._z, this._isDirty = !0, this
+      divideInPlace(ee) {
+        return this._x = this._x / ee._x, this._y = this._y / ee._y, this._z = this._z / ee._z, this._isDirty = !0, this
       }
-      minimizeInPlace(PP) {
-        return this.minimizeInPlaceFromFloats(PP._x, PP._y, PP._z)
+      minimizeInPlace(ee) {
+        return this.minimizeInPlaceFromFloats(ee._x, ee._y, ee._z)
       }
-      maximizeInPlace(PP) {
-        return this.maximizeInPlaceFromFloats(PP._x, PP._y, PP._z)
+      maximizeInPlace(ee) {
+        return this.maximizeInPlaceFromFloats(ee._x, ee._y, ee._z)
       }
-      minimizeInPlaceFromFloats(PP, JP, RP) {
-        return PP < this._x && (this.x = PP), JP < this._y && (this.y = JP), RP < this._z && (this.z = RP), this
+      minimizeInPlaceFromFloats(ee, Qe, je) {
+        return ee < this._x && (this.x = ee), Qe < this._y && (this.y = Qe), je < this._z && (this.z = je), this
       }
-      maximizeInPlaceFromFloats(PP, JP, RP) {
-        return PP > this._x && (this.x = PP), JP > this._y && (this.y = JP), RP > this._z && (this.z = RP), this
+      maximizeInPlaceFromFloats(ee, Qe, je) {
+        return ee > this._x && (this.x = ee), Qe > this._y && (this.y = Qe), je > this._z && (this.z = je), this
       }
-      isNonUniformWithinEpsilon(PP) {
-        const JP = Math.abs(this._x),
-          RP = Math.abs(this._y);
-        if (!(0, GP.WithinEpsilon)(JP, RP, PP)) return !0;
-        const AP = Math.abs(this._z);
-        return !(0, GP.WithinEpsilon)(JP, AP, PP) || !(0, GP.WithinEpsilon)(RP, AP, PP)
+      isNonUniformWithinEpsilon(ee) {
+        const Qe = Math.abs(this._x),
+          je = Math.abs(this._y);
+        if (!(0, ne.WithinEpsilon)(Qe, je, ee)) return !0;
+        const le = Math.abs(this._z);
+        return !(0, ne.WithinEpsilon)(Qe, le, ee) || !(0, ne.WithinEpsilon)(je, le, ee)
       }
       get isNonUniform() {
-        const PP = Math.abs(this._x);
-        if (PP !== Math.abs(this._y)) return !0;
-        return PP !== Math.abs(this._z)
+        const ee = Math.abs(this._x);
+        if (ee !== Math.abs(this._y)) return !0;
+        return ee !== Math.abs(this._z)
       }
-      floorToRef(PP) {
-        return PP._x = Math.floor(this._x), PP._y = Math.floor(this._y), PP._z = Math.floor(this._z), PP._isDirty = !0, PP
+      floorToRef(ee) {
+        return ee._x = Math.floor(this._x), ee._y = Math.floor(this._y), ee._z = Math.floor(this._z), ee._isDirty = !0, ee
       }
       floor() {
-        return new jP(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
+        return new ie(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
       }
-      fractToRef(PP) {
-        return PP._x = this._x - Math.floor(this._x), PP._y = this._y - Math.floor(this._y), PP._z = this._z - Math.floor(this._z), PP._isDirty = !0, PP
+      fractToRef(ee) {
+        return ee._x = this._x - Math.floor(this._x), ee._y = this._y - Math.floor(this._y), ee._z = this._z - Math.floor(this._z), ee._isDirty = !0, ee
       }
       fract() {
-        return new jP(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
+        return new ie(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
       }
       length() {
         return Math.sqrt(this.lengthSquared())
@@ -709,438 +709,438 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      reorderInPlace(PP) {
-        if ("xyz" === (PP = PP.toLowerCase())) return this;
-        const JP = pP.Cy[0].Wk(this);
-        return this.x = JP[PP[0]], this.y = JP[PP[1]], this.z = JP[PP[2]], this
+      reorderInPlace(ee) {
+        if ("xyz" === (ee = ee.toLowerCase())) return this;
+        const Qe = Ne.Qf[0].fC(this);
+        return this.x = Qe[ee[0]], this.y = Qe[ee[1]], this.z = Qe[ee[2]], this
       }
-      rotateByQuaternionToRef(PP, JP) {
-        return PP.toRotationMatrix(pP.Matrix[0]), jP.TransformCoordinatesToRef(this, pP.Matrix[0], JP), JP
+      rotateByQuaternionToRef(ee, Qe) {
+        return ee.toRotationMatrix(Ne.Matrix[0]), ie.TransformCoordinatesToRef(this, Ne.Matrix[0], Qe), Qe
       }
-      rotateByQuaternionAroundPointToRef(PP, JP, RP) {
-        return this.subtractToRef(JP, pP.Cy[0]), pP.Cy[0].rotateByQuaternionToRef(PP, pP.Cy[0]), JP.addToRef(pP.Cy[0], RP), RP
+      rotateByQuaternionAroundPointToRef(ee, Qe, je) {
+        return this.subtractToRef(Qe, Ne.Qf[0]), Ne.Qf[0].rotateByQuaternionToRef(ee, Ne.Qf[0]), Qe.addToRef(Ne.Qf[0], je), je
       }
-      cross(PP) {
-        return jP.CrossToRef(this, PP, new jP)
+      cross(ee) {
+        return ie.CrossToRef(this, ee, new ie)
       }
-      normalizeFromLength(PP) {
-        return 0 === PP || 1 === PP ? this : this.scaleInPlace(1 / PP)
+      normalizeFromLength(ee) {
+        return 0 === ee || 1 === ee ? this : this.scaleInPlace(1 / ee)
       }
       normalizeToNew() {
-        return this.normalizeToRef(new jP)
+        return this.normalizeToRef(new ie)
       }
-      normalizeToRef(PP) {
-        const JP = this.length();
-        return 0 === JP || 1 === JP ? (PP._x = this._x, PP._y = this._y, PP._z = this._z, PP._isDirty = !0, PP) : this.scaleToRef(1 / JP, PP)
+      normalizeToRef(ee) {
+        const Qe = this.length();
+        return 0 === Qe || 1 === Qe ? (ee._x = this._x, ee._y = this._y, ee._z = this._z, ee._isDirty = !0, ee) : this.scaleToRef(1 / Qe, ee)
       }
       clone() {
-        return new jP(this._x, this._y, this._z)
+        return new ie(this._x, this._y, this._z)
       }
-      Wk(PP) {
-        return this.nAP(PP._x, PP._y, PP._z)
+      fC(ee) {
+        return this.fle(ee._x, ee._y, ee._z)
       }
-      nAP(PP, JP, RP) {
-        return this._x = PP, this._y = JP, this._z = RP, this._isDirty = !0, this
+      fle(ee, Qe, je) {
+        return this._x = ee, this._y = Qe, this._z = je, this._isDirty = !0, this
       }
-      set(PP, JP, RP) {
-        return this.nAP(PP, JP, RP)
+      set(ee, Qe, je) {
+        return this.fle(ee, Qe, je)
       }
-      BRP(PP) {
-        return this._x = this._y = this._z = PP, this._isDirty = !0, this
+      yje(ee) {
+        return this._x = this._y = this._z = ee, this._isDirty = !0, this
       }
-      static GetClipFactor(PP, JP, RP, AP) {
-        const fP = jP.Dot(PP, RP);
-        return (fP - AP) / (fP - jP.Dot(JP, RP))
+      static GetClipFactor(ee, Qe, je, le) {
+        const Me = ie.Dot(ee, je);
+        return (Me - le) / (Me - ie.Dot(Qe, je))
       }
-      static GetAngleBetweenVectors(PP, JP, RP) {
-        const AP = PP.normalizeToRef(pP.Cy[1]),
-          fP = JP.normalizeToRef(pP.Cy[2]);
-        let sP = jP.Dot(AP, fP);
-        sP = (0, GP.Clamp)(sP, -1, 1);
-        const SP = Math.acos(sP),
-          lP = pP.Cy[3];
-        return jP.CrossToRef(AP, fP, lP), jP.Dot(lP, RP) > 0 ? isNaN(SP) ? 0 : SP : isNaN(SP) ? -Math.PI : -Math.acos(sP)
+      static GetAngleBetweenVectors(ee, Qe, je) {
+        const le = ee.normalizeToRef(Ne.Qf[1]),
+          Me = Qe.normalizeToRef(Ne.Qf[2]);
+        let ae = ie.Dot(le, Me);
+        ae = (0, ne.Clamp)(ae, -1, 1);
+        const Re = Math.acos(ae),
+          Ye = Ne.Qf[3];
+        return ie.CrossToRef(le, Me, Ye), ie.Dot(Ye, je) > 0 ? isNaN(Re) ? 0 : Re : isNaN(Re) ? -Math.PI : -Math.acos(ae)
       }
-      static GetAngleBetweenVectorsOnPlane(PP, JP, RP) {
-        pP.Cy[0].Wk(PP);
-        const AP = pP.Cy[0];
-        pP.Cy[1].Wk(JP);
-        const fP = pP.Cy[1];
-        pP.Cy[2].Wk(RP);
-        const sP = pP.Cy[2],
-          SP = pP.Cy[3],
-          lP = pP.Cy[4];
-        AP.normalize(), fP.normalize(), sP.normalize(), jP.CrossToRef(sP, AP, SP), jP.CrossToRef(SP, sP, lP);
-        const wP = Math.atan2(jP.Dot(fP, SP), jP.Dot(fP, lP));
-        return (0, GP.NormalizeRadians)(wP)
+      static GetAngleBetweenVectorsOnPlane(ee, Qe, je) {
+        Ne.Qf[0].fC(ee);
+        const le = Ne.Qf[0];
+        Ne.Qf[1].fC(Qe);
+        const Me = Ne.Qf[1];
+        Ne.Qf[2].fC(je);
+        const ae = Ne.Qf[2],
+          Re = Ne.Qf[3],
+          Ye = Ne.Qf[4];
+        le.normalize(), Me.normalize(), ae.normalize(), ie.CrossToRef(ae, le, Re), ie.CrossToRef(Re, ae, Ye);
+        const re = Math.atan2(ie.Dot(Me, Re), ie.Dot(Me, Ye));
+        return (0, ne.NormalizeRadians)(re)
       }
-      static PitchYawRollToMoveBetweenPointsToRef(PP, JP, RP) {
-        const AP = xP.Cy[0];
-        return JP.subtractToRef(PP, AP), RP._y = Math.atan2(AP.x, AP.z) || 0, RP._x = Math.atan2(Math.sqrt(AP.x ** 2 + AP.z ** 2), AP.y) || 0, RP._z = 0, RP._isDirty = !0, RP
+      static PitchYawRollToMoveBetweenPointsToRef(ee, Qe, je) {
+        const le = Pe.Qf[0];
+        return Qe.subtractToRef(ee, le), je._y = Math.atan2(le.x, le.z) || 0, je._x = Math.atan2(Math.sqrt(le.x ** 2 + le.z ** 2), le.y) || 0, je._z = 0, je._isDirty = !0, je
       }
-      static PitchYawRollToMoveBetweenPoints(PP, JP) {
-        const RP = jP.Zero();
-        return jP.PitchYawRollToMoveBetweenPointsToRef(PP, JP, RP)
+      static PitchYawRollToMoveBetweenPoints(ee, Qe) {
+        const je = ie.Zero();
+        return ie.PitchYawRollToMoveBetweenPointsToRef(ee, Qe, je)
       }
-      static SlerpToRef(PP, JP, RP, fP) {
-        RP = (0, GP.Clamp)(RP, 0, 1);
-        const sP = pP.Cy[0],
-          SP = pP.Cy[1];
-        sP.Wk(PP);
-        const lP = sP.length();
-        sP.normalizeFromLength(lP), SP.Wk(JP);
-        const wP = SP.length();
-        SP.normalizeFromLength(wP);
-        const IP = jP.Dot(sP, SP);
-        let gP, vP;
-        if (IP < 1 - AP.e) {
-          const PP = Math.acos(IP),
-            JP = 1 / Math.sin(PP);
-          gP = Math.sin((1 - RP) * PP) * JP, vP = Math.sin(RP * PP) * JP
-        } else gP = 1 - RP, vP = RP;
-        return sP.scaleInPlace(gP), SP.scaleInPlace(vP), fP.Wk(sP).addInPlace(SP), fP.scaleInPlace((0, GP.Lerp)(lP, wP, RP)), fP
+      static SlerpToRef(ee, Qe, je, Me) {
+        je = (0, ne.Clamp)(je, 0, 1);
+        const ae = Ne.Qf[0],
+          Re = Ne.Qf[1];
+        ae.fC(ee);
+        const Ye = ae.length();
+        ae.normalizeFromLength(Ye), Re.fC(Qe);
+        const re = Re.length();
+        Re.normalizeFromLength(re);
+        const oe = ie.Dot(ae, Re);
+        let Ke, Ae;
+        if (oe < 1 - le.c) {
+          const ee = Math.acos(oe),
+            Qe = 1 / Math.sin(ee);
+          Ke = Math.sin((1 - je) * ee) * Qe, Ae = Math.sin(je * ee) * Qe
+        } else Ke = 1 - je, Ae = je;
+        return ae.scaleInPlace(Ke), Re.scaleInPlace(Ae), Me.fC(ae).addInPlace(Re), Me.scaleInPlace((0, ne.Lerp)(Ye, re, je)), Me
       }
-      static SmoothToRef(PP, JP, RP, AP, fP) {
-        return jP.SlerpToRef(PP, JP, 0 === AP ? 1 : RP / AP, fP), fP
+      static SmoothToRef(ee, Qe, je, le, Me) {
+        return ie.SlerpToRef(ee, Qe, 0 === le ? 1 : je / le, Me), Me
       }
-      static FromArray(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new jP(PP[JP], PP[JP + 1], PP[JP + 2])
+      static FromArray(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new ie(ee[Qe], ee[Qe + 1], ee[Qe + 2])
       }
-      static FromFloatArray(PP, JP) {
-        return jP.FromArray(PP, JP)
+      static FromFloatArray(ee, Qe) {
+        return ie.FromArray(ee, Qe)
       }
-      static FromArrayToRef(PP, JP, RP) {
-        return RP._x = PP[JP], RP._y = PP[JP + 1], RP._z = PP[JP + 2], RP._isDirty = !0, RP
+      static FromArrayToRef(ee, Qe, je) {
+        return je._x = ee[Qe], je._y = ee[Qe + 1], je._z = ee[Qe + 2], je._isDirty = !0, je
       }
-      static FromFloatArrayToRef(PP, JP, RP) {
-        return jP.FromArrayToRef(PP, JP, RP)
+      static FromFloatArrayToRef(ee, Qe, je) {
+        return ie.FromArrayToRef(ee, Qe, je)
       }
-      static FromFloatsToRef(PP, JP, RP, AP) {
-        return AP.nAP(PP, JP, RP), AP
+      static FromFloatsToRef(ee, Qe, je, le) {
+        return le.fle(ee, Qe, je), le
       }
       static Zero() {
-        return new jP(0, 0, 0)
+        return new ie(0, 0, 0)
       }
       static One() {
-        return new jP(1, 1, 1)
+        return new ie(1, 1, 1)
       }
       static Up() {
-        return new jP(0, 1, 0)
+        return new ie(0, 1, 0)
       }
       static get UpReadOnly() {
-        return jP._UpReadOnly
+        return ie._UpReadOnly
       }
       static get DownReadOnly() {
-        return jP._DownReadOnly
+        return ie._DownReadOnly
       }
       static get RightReadOnly() {
-        return jP._RightReadOnly
+        return ie._RightReadOnly
       }
       static get LeftReadOnly() {
-        return jP._LeftReadOnly
+        return ie._LeftReadOnly
       }
       static get LeftHandedForwardReadOnly() {
-        return jP._LeftHandedForwardReadOnly
+        return ie._LeftHandedForwardReadOnly
       }
       static get RightHandedForwardReadOnly() {
-        return jP._RightHandedForwardReadOnly
+        return ie._RightHandedForwardReadOnly
       }
       static get LeftHandedBackwardReadOnly() {
-        return jP._LeftHandedBackwardReadOnly
+        return ie._LeftHandedBackwardReadOnly
       }
       static get RightHandedBackwardReadOnly() {
-        return jP._RightHandedBackwardReadOnly
+        return ie._RightHandedBackwardReadOnly
       }
       static get ZeroReadOnly() {
-        return jP._ZeroReadOnly
+        return ie._ZeroReadOnly
       }
       static get OneReadOnly() {
-        return jP._OneReadOnly
+        return ie._OneReadOnly
       }
       static Down() {
-        return new jP(0, -1, 0)
+        return new ie(0, -1, 0)
       }
       static Forward() {
-        return new jP(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
+        return new ie(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
       }
       static Backward() {
-        return new jP(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
+        return new ie(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
       }
       static Right() {
-        return new jP(1, 0, 0)
+        return new ie(1, 0, 0)
       }
       static Left() {
-        return new jP(-1, 0, 0)
+        return new ie(-1, 0, 0)
       }
       static Random() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new jP((0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP))
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new ie((0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe))
       }
       static RandomToRef() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).nAP((0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP))
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).fle((0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe))
       }
-      static TransformCoordinates(PP, JP) {
-        const RP = jP.Zero();
-        return jP.TransformCoordinatesToRef(PP, JP, RP), RP
+      static TransformCoordinates(ee, Qe) {
+        const je = ie.Zero();
+        return ie.TransformCoordinatesToRef(ee, Qe, je), je
       }
-      static TransformCoordinatesToRef(PP, JP, RP) {
-        return jP.TransformCoordinatesFromFloatsToRef(PP._x, PP._y, PP._z, JP, RP), RP
+      static TransformCoordinatesToRef(ee, Qe, je) {
+        return ie.TransformCoordinatesFromFloatsToRef(ee._x, ee._y, ee._z, Qe, je), je
       }
-      static TransformCoordinatesFromFloatsToRef(PP, JP, RP, AP, fP) {
-        const sP = AP.m,
-          SP = PP * sP[0] + JP * sP[4] + RP * sP[8] + sP[12],
-          GP = PP * sP[1] + JP * sP[5] + RP * sP[9] + sP[13],
-          lP = PP * sP[2] + JP * sP[6] + RP * sP[10] + sP[14],
-          wP = 1 / (PP * sP[3] + JP * sP[7] + RP * sP[11] + sP[15]);
-        return fP._x = SP * wP, fP._y = GP * wP, fP._z = lP * wP, fP._isDirty = !0, fP
+      static TransformCoordinatesFromFloatsToRef(ee, Qe, je, le, Me) {
+        const ae = le.m,
+          Re = ee * ae[0] + Qe * ae[4] + je * ae[8] + ae[12],
+          ne = ee * ae[1] + Qe * ae[5] + je * ae[9] + ae[13],
+          Ye = ee * ae[2] + Qe * ae[6] + je * ae[10] + ae[14],
+          re = 1 / (ee * ae[3] + Qe * ae[7] + je * ae[11] + ae[15]);
+        return Me._x = Re * re, Me._y = ne * re, Me._z = Ye * re, Me._isDirty = !0, Me
       }
-      static TransformNormal(PP, JP) {
-        const RP = jP.Zero();
-        return jP.TransformNormalToRef(PP, JP, RP), RP
+      static TransformNormal(ee, Qe) {
+        const je = ie.Zero();
+        return ie.TransformNormalToRef(ee, Qe, je), je
       }
-      static TransformNormalToRef(PP, JP, RP) {
-        return this.TransformNormalFromFloatsToRef(PP._x, PP._y, PP._z, JP, RP), RP
+      static TransformNormalToRef(ee, Qe, je) {
+        return this.TransformNormalFromFloatsToRef(ee._x, ee._y, ee._z, Qe, je), je
       }
-      static TransformNormalFromFloatsToRef(PP, JP, RP, AP, fP) {
-        const sP = AP.m;
-        return fP._x = PP * sP[0] + JP * sP[4] + RP * sP[8], fP._y = PP * sP[1] + JP * sP[5] + RP * sP[9], fP._z = PP * sP[2] + JP * sP[6] + RP * sP[10], fP._isDirty = !0, fP
+      static TransformNormalFromFloatsToRef(ee, Qe, je, le, Me) {
+        const ae = le.m;
+        return Me._x = ee * ae[0] + Qe * ae[4] + je * ae[8], Me._y = ee * ae[1] + Qe * ae[5] + je * ae[9], Me._z = ee * ae[2] + Qe * ae[6] + je * ae[10], Me._isDirty = !0, Me
       }
-      static CatmullRom(PP, JP, RP, AP, fP) {
-        const sP = fP * fP,
-          SP = fP * sP,
-          GP = .5 * (2 * JP._x + (-PP._x + RP._x) * fP + (2 * PP._x - 5 * JP._x + 4 * RP._x - AP._x) * sP + (-PP._x + 3 * JP._x - 3 * RP._x + AP._x) * SP),
-          lP = .5 * (2 * JP._y + (-PP._y + RP._y) * fP + (2 * PP._y - 5 * JP._y + 4 * RP._y - AP._y) * sP + (-PP._y + 3 * JP._y - 3 * RP._y + AP._y) * SP),
-          wP = .5 * (2 * JP._z + (-PP._z + RP._z) * fP + (2 * PP._z - 5 * JP._z + 4 * RP._z - AP._z) * sP + (-PP._z + 3 * JP._z - 3 * RP._z + AP._z) * SP);
-        return new jP(GP, lP, wP)
+      static CatmullRom(ee, Qe, je, le, Me) {
+        const ae = Me * Me,
+          Re = Me * ae,
+          ne = .5 * (2 * Qe._x + (-ee._x + je._x) * Me + (2 * ee._x - 5 * Qe._x + 4 * je._x - le._x) * ae + (-ee._x + 3 * Qe._x - 3 * je._x + le._x) * Re),
+          Ye = .5 * (2 * Qe._y + (-ee._y + je._y) * Me + (2 * ee._y - 5 * Qe._y + 4 * je._y - le._y) * ae + (-ee._y + 3 * Qe._y - 3 * je._y + le._y) * Re),
+          re = .5 * (2 * Qe._z + (-ee._z + je._z) * Me + (2 * ee._z - 5 * Qe._z + 4 * je._z - le._z) * ae + (-ee._z + 3 * Qe._z - 3 * je._z + le._z) * Re);
+        return new ie(ne, Ye, re)
       }
-      static Clamp(PP, JP, RP) {
-        const AP = new jP;
-        return jP.ClampToRef(PP, JP, RP, AP), AP
+      static Clamp(ee, Qe, je) {
+        const le = new ie;
+        return ie.ClampToRef(ee, Qe, je, le), le
       }
-      static ClampToRef(PP, JP, RP, AP) {
-        let fP = PP._x;
-        fP = fP > RP._x ? RP._x : fP, fP = fP < JP._x ? JP._x : fP;
-        let sP = PP._y;
-        sP = sP > RP._y ? RP._y : sP, sP = sP < JP._y ? JP._y : sP;
-        let SP = PP._z;
-        return SP = SP > RP._z ? RP._z : SP, SP = SP < JP._z ? JP._z : SP, AP.nAP(fP, sP, SP), AP
+      static ClampToRef(ee, Qe, je, le) {
+        let Me = ee._x;
+        Me = Me > je._x ? je._x : Me, Me = Me < Qe._x ? Qe._x : Me;
+        let ae = ee._y;
+        ae = ae > je._y ? je._y : ae, ae = ae < Qe._y ? Qe._y : ae;
+        let Re = ee._z;
+        return Re = Re > je._z ? je._z : Re, Re = Re < Qe._z ? Qe._z : Re, le.fle(Me, ae, Re), le
       }
-      static CheckExtends(PP, JP, RP) {
-        JP.minimizeInPlace(PP), RP.maximizeInPlace(PP)
+      static CheckExtends(ee, Qe, je) {
+        Qe.minimizeInPlace(ee), je.maximizeInPlace(ee)
       }
-      static Hermite(PP, JP, RP, AP, fP) {
-        const sP = fP * fP,
-          SP = fP * sP,
-          GP = 2 * SP - 3 * sP + 1,
-          lP = -2 * SP + 3 * sP,
-          wP = SP - 2 * sP + fP,
-          IP = SP - sP,
-          gP = PP._x * GP + RP._x * lP + JP._x * wP + AP._x * IP,
-          vP = PP._y * GP + RP._y * lP + JP._y * wP + AP._y * IP,
-          yP = PP._z * GP + RP._z * lP + JP._z * wP + AP._z * IP;
-        return new jP(gP, vP, yP)
+      static Hermite(ee, Qe, je, le, Me) {
+        const ae = Me * Me,
+          Re = Me * ae,
+          ne = 2 * Re - 3 * ae + 1,
+          Ye = -2 * Re + 3 * ae,
+          re = Re - 2 * ae + Me,
+          oe = Re - ae,
+          Ke = ee._x * ne + je._x * Ye + Qe._x * re + le._x * oe,
+          Ae = ee._y * ne + je._y * Ye + Qe._y * re + le._y * oe,
+          we = ee._z * ne + je._z * Ye + Qe._z * re + le._z * oe;
+        return new ie(Ke, Ae, we)
       }
-      static Hermite1stDerivative(PP, JP, RP, AP, fP) {
-        const sP = new jP;
-        return this.Hermite1stDerivativeToRef(PP, JP, RP, AP, fP, sP), sP
+      static Hermite1stDerivative(ee, Qe, je, le, Me) {
+        const ae = new ie;
+        return this.Hermite1stDerivativeToRef(ee, Qe, je, le, Me, ae), ae
       }
-      static Hermite1stDerivativeToRef(PP, JP, RP, AP, fP, sP) {
-        const SP = fP * fP;
-        return sP._x = 6 * (SP - fP) * PP._x + (3 * SP - 4 * fP + 1) * JP._x + 6 * (-SP + fP) * RP._x + (3 * SP - 2 * fP) * AP._x, sP._y = 6 * (SP - fP) * PP._y + (3 * SP - 4 * fP + 1) * JP._y + 6 * (-SP + fP) * RP._y + (3 * SP - 2 * fP) * AP._y, sP._z = 6 * (SP - fP) * PP._z + (3 * SP - 4 * fP + 1) * JP._z + 6 * (-SP + fP) * RP._z + (3 * SP - 2 * fP) * AP._z, sP._isDirty = !0, sP
+      static Hermite1stDerivativeToRef(ee, Qe, je, le, Me, ae) {
+        const Re = Me * Me;
+        return ae._x = 6 * (Re - Me) * ee._x + (3 * Re - 4 * Me + 1) * Qe._x + 6 * (-Re + Me) * je._x + (3 * Re - 2 * Me) * le._x, ae._y = 6 * (Re - Me) * ee._y + (3 * Re - 4 * Me + 1) * Qe._y + 6 * (-Re + Me) * je._y + (3 * Re - 2 * Me) * le._y, ae._z = 6 * (Re - Me) * ee._z + (3 * Re - 4 * Me + 1) * Qe._z + 6 * (-Re + Me) * je._z + (3 * Re - 2 * Me) * le._z, ae._isDirty = !0, ae
       }
-      static Lerp(PP, JP, RP) {
-        const AP = new jP(0, 0, 0);
-        return jP.LerpToRef(PP, JP, RP, AP), AP
+      static Lerp(ee, Qe, je) {
+        const le = new ie(0, 0, 0);
+        return ie.LerpToRef(ee, Qe, je, le), le
       }
-      static LerpToRef(PP, JP, RP, AP) {
-        return AP._x = PP._x + (JP._x - PP._x) * RP, AP._y = PP._y + (JP._y - PP._y) * RP, AP._z = PP._z + (JP._z - PP._z) * RP, AP._isDirty = !0, AP
+      static LerpToRef(ee, Qe, je, le) {
+        return le._x = ee._x + (Qe._x - ee._x) * je, le._y = ee._y + (Qe._y - ee._y) * je, le._z = ee._z + (Qe._z - ee._z) * je, le._isDirty = !0, le
       }
-      static Dot(PP, JP) {
-        return PP._x * JP._x + PP._y * JP._y + PP._z * JP._z
+      static Dot(ee, Qe) {
+        return ee._x * Qe._x + ee._y * Qe._y + ee._z * Qe._z
       }
-      dot(PP) {
-        return this._x * PP._x + this._y * PP._y + this._z * PP._z
+      dot(ee) {
+        return this._x * ee._x + this._y * ee._y + this._z * ee._z
       }
-      static Cross(PP, JP) {
-        const RP = new jP;
-        return jP.CrossToRef(PP, JP, RP), RP
+      static Cross(ee, Qe) {
+        const je = new ie;
+        return ie.CrossToRef(ee, Qe, je), je
       }
-      static CrossToRef(PP, JP, RP) {
-        const AP = PP._y * JP._z - PP._z * JP._y,
-          fP = PP._z * JP._x - PP._x * JP._z,
-          sP = PP._x * JP._y - PP._y * JP._x;
-        return RP.nAP(AP, fP, sP), RP
+      static CrossToRef(ee, Qe, je) {
+        const le = ee._y * Qe._z - ee._z * Qe._y,
+          Me = ee._z * Qe._x - ee._x * Qe._z,
+          ae = ee._x * Qe._y - ee._y * Qe._x;
+        return je.fle(le, Me, ae), je
       }
-      static Normalize(PP) {
-        const JP = jP.Zero();
-        return jP.NormalizeToRef(PP, JP), JP
+      static Normalize(ee) {
+        const Qe = ie.Zero();
+        return ie.NormalizeToRef(ee, Qe), Qe
       }
-      static NormalizeToRef(PP, JP) {
-        return PP.normalizeToRef(JP), JP
+      static NormalizeToRef(ee, Qe) {
+        return ee.normalizeToRef(Qe), Qe
       }
-      static Project(PP, JP, RP, AP) {
-        const fP = new jP;
-        return jP.ProjectToRef(PP, JP, RP, AP, fP), fP
+      static Project(ee, Qe, je, le) {
+        const Me = new ie;
+        return ie.ProjectToRef(ee, Qe, je, le, Me), Me
       }
-      static ProjectToRef(PP, JP, RP, AP, fP) {
-        const sP = AP.width,
-          GP = AP.height,
-          lP = AP.x,
-          wP = AP.y,
-          IP = pP.Matrix[1],
-          gP = SP.b.LastCreatedEngine?.isNDCHalfZRange,
-          vP = gP ? 1 : .5,
-          yP = gP ? 0 : .5;
-        zP.FromValuesToRef(sP / 2, 0, 0, 0, 0, -GP / 2, 0, 0, 0, 0, vP, 0, lP + sP / 2, GP / 2 + wP, yP, 1, IP);
-        const xP = pP.Matrix[0];
-        return JP.multiplyToRef(RP, xP), xP.multiplyToRef(IP, xP), jP.TransformCoordinatesToRef(PP, xP, fP), fP
+      static ProjectToRef(ee, Qe, je, le, Me) {
+        const ae = le.width,
+          ne = le.height,
+          Ye = le.x,
+          re = le.y,
+          oe = Ne.Matrix[1],
+          Ke = Re.b.LastCreatedEngine?.isNDCHalfZRange,
+          Ae = Ke ? 1 : .5,
+          we = Ke ? 0 : .5;
+        fe.FromValuesToRef(ae / 2, 0, 0, 0, 0, -ne / 2, 0, 0, 0, 0, Ae, 0, Ye + ae / 2, ne / 2 + re, we, 1, oe);
+        const Pe = Ne.Matrix[0];
+        return Qe.multiplyToRef(je, Pe), Pe.multiplyToRef(oe, Pe), ie.TransformCoordinatesToRef(ee, Pe, Me), Me
       }
-      static Reflect(PP, JP) {
-        return this.ReflectToRef(PP, JP, new jP)
+      static Reflect(ee, Qe) {
+        return this.ReflectToRef(ee, Qe, new ie)
       }
-      static ReflectToRef(PP, JP, RP) {
-        const AP = xP.Cy[0];
-        return AP.Wk(JP).scaleInPlace(2 * jP.Dot(PP, JP)), RP.Wk(PP).DIP(AP)
+      static ReflectToRef(ee, Qe, je) {
+        const le = Pe.Qf[0];
+        return le.fC(Qe).scaleInPlace(2 * ie.Dot(ee, Qe)), je.fC(ee).Zre(le)
       }
-      static UnprojectFromTransform(PP, JP, RP, AP, fP) {
-        return this.Unproject(PP, JP, RP, AP, fP, zP.IdentityReadOnly)
+      static UnprojectFromTransform(ee, Qe, je, le, Me) {
+        return this.Unproject(ee, Qe, je, le, Me, fe.IdentityReadOnly)
       }
-      static Unproject(PP, JP, RP, AP, fP, sP) {
-        const SP = new jP;
-        return jP.UnprojectToRef(PP, JP, RP, AP, fP, sP, SP), SP
+      static Unproject(ee, Qe, je, le, Me, ae) {
+        const Re = new ie;
+        return ie.UnprojectToRef(ee, Qe, je, le, Me, ae, Re), Re
       }
-      static UnprojectToRef(PP, JP, RP, AP, fP, sP, SP) {
-        return jP.UnprojectFloatsToRef(PP._x, PP._y, PP._z, JP, RP, AP, fP, sP, SP), SP
+      static UnprojectToRef(ee, Qe, je, le, Me, ae, Re) {
+        return ie.UnprojectFloatsToRef(ee._x, ee._y, ee._z, Qe, je, le, Me, ae, Re), Re
       }
-      static UnprojectFloatsToRef(PP, JP, RP, AP, fP, sP, GP, lP, wP) {
-        const IP = pP.Matrix[0];
-        sP.multiplyToRef(GP, IP), IP.multiplyToRef(lP, IP), IP.invert();
-        const gP = pP.Cy[0];
-        return gP.x = PP / AP * 2 - 1, gP.y = -(JP / fP * 2 - 1), SP.b.LastCreatedEngine?.isNDCHalfZRange ? gP.z = RP : gP.z = 2 * RP - 1, jP.TransformCoordinatesToRef(gP, IP, wP), wP
+      static UnprojectFloatsToRef(ee, Qe, je, le, Me, ae, ne, Ye, re) {
+        const oe = Ne.Matrix[0];
+        ae.multiplyToRef(ne, oe), oe.multiplyToRef(Ye, oe), oe.invert();
+        const Ke = Ne.Qf[0];
+        return Ke.x = ee / le * 2 - 1, Ke.y = -(Qe / Me * 2 - 1), Re.b.LastCreatedEngine?.isNDCHalfZRange ? Ke.z = je : Ke.z = 2 * je - 1, ie.TransformCoordinatesToRef(Ke, oe, re), re
       }
-      static Minimize(PP, JP) {
-        const RP = new jP;
-        return RP.Wk(PP), RP.minimizeInPlace(JP), RP
+      static Minimize(ee, Qe) {
+        const je = new ie;
+        return je.fC(ee), je.minimizeInPlace(Qe), je
       }
-      static Maximize(PP, JP) {
-        const RP = new jP;
-        return RP.Wk(PP), RP.maximizeInPlace(JP), RP
+      static Maximize(ee, Qe) {
+        const je = new ie;
+        return je.fC(ee), je.maximizeInPlace(Qe), je
       }
-      static Distance(PP, JP) {
-        return Math.sqrt(jP.DistanceSquared(PP, JP))
+      static Distance(ee, Qe) {
+        return Math.sqrt(ie.DistanceSquared(ee, Qe))
       }
-      static DistanceSquared(PP, JP) {
-        const RP = PP._x - JP._x,
-          AP = PP._y - JP._y,
-          fP = PP._z - JP._z;
-        return RP * RP + AP * AP + fP * fP
+      static DistanceSquared(ee, Qe) {
+        const je = ee._x - Qe._x,
+          le = ee._y - Qe._y,
+          Me = ee._z - Qe._z;
+        return je * je + le * le + Me * Me
       }
-      static ProjectOnTriangleToRef(PP, JP, RP, fP, sP) {
-        const SP = pP.Cy[0],
-          lP = pP.Cy[1],
-          wP = pP.Cy[2],
-          IP = pP.Cy[3],
-          gP = pP.Cy[4];
-        RP.subtractToRef(JP, SP), fP.subtractToRef(JP, lP), fP.subtractToRef(RP, wP);
-        const vP = SP.length(),
-          yP = lP.length(),
-          zP = wP.length();
-        if (vP < AP.e || yP < AP.e || zP < AP.e) return sP.Wk(JP), jP.Distance(PP, JP);
-        PP.subtractToRef(JP, gP), jP.CrossToRef(SP, lP, IP);
-        const xP = IP.length();
-        if (xP < AP.e) return sP.Wk(JP), jP.Distance(PP, JP);
-        IP.normalizeFromLength(xP);
-        let LP = gP.length();
-        if (LP < AP.e) return sP.Wk(JP), 0;
-        gP.normalizeFromLength(LP);
-        const HP = jP.Dot(IP, gP),
-          ZP = pP.Cy[5],
-          nP = pP.Cy[6];
-        ZP.Wk(IP).scaleInPlace(-LP * HP), nP.Wk(PP).addInPlace(ZP);
-        const DP = pP.Cy[4],
-          TP = pP.Cy[5],
-          hP = pP.Cy[7],
-          aP = pP.Cy[8];
-        DP.Wk(SP).scaleInPlace(1 / vP), aP.Wk(lP).scaleInPlace(1 / yP), DP.addInPlace(aP).scaleInPlace(-1), TP.Wk(SP).scaleInPlace(-1 / vP), aP.Wk(wP).scaleInPlace(1 / zP), TP.addInPlace(aP).scaleInPlace(-1), hP.Wk(wP).scaleInPlace(-1 / zP), aP.Wk(lP).scaleInPlace(-1 / yP), hP.addInPlace(aP).scaleInPlace(-1);
-        const YP = pP.Cy[9];
-        let iP;
-        YP.Wk(nP).DIP(JP), jP.CrossToRef(DP, YP, aP), iP = jP.Dot(aP, IP);
-        const WP = iP;
-        YP.Wk(nP).DIP(RP), jP.CrossToRef(TP, YP, aP), iP = jP.Dot(aP, IP);
-        const mP = iP;
-        YP.Wk(nP).DIP(fP), jP.CrossToRef(hP, YP, aP), iP = jP.Dot(aP, IP);
-        const OP = iP,
-          rP = pP.Cy[10];
-        let XP, oP;
-        WP > 0 && mP < 0 ? (rP.Wk(SP), XP = JP, oP = RP) : mP > 0 && OP < 0 ? (rP.Wk(wP), XP = RP, oP = fP) : (rP.Wk(lP).scaleInPlace(-1), XP = fP, oP = JP);
-        const NP = pP.Cy[9],
-          cP = pP.Cy[4];
-        XP.subtractToRef(nP, aP), oP.subtractToRef(nP, NP), jP.CrossToRef(aP, NP, cP);
-        if (!(jP.Dot(cP, IP) < 0)) return sP.Wk(nP), Math.abs(LP * HP);
-        const FP = pP.Cy[5];
-        jP.CrossToRef(rP, cP, FP), FP.normalize();
-        const kP = pP.Cy[9];
-        kP.Wk(XP).DIP(nP);
-        const qP = kP.length();
-        if (qP < AP.e) return sP.Wk(XP), jP.Distance(PP, XP);
-        kP.normalizeFromLength(qP);
-        const eP = jP.Dot(FP, kP),
-          dP = pP.Cy[7];
-        dP.Wk(nP).addInPlace(FP.scaleInPlace(qP * eP)), aP.Wk(dP).DIP(XP), LP = rP.length(), rP.normalizeFromLength(LP);
-        let KP = jP.Dot(aP, rP) / Math.max(LP, AP.e);
-        return KP = (0, GP.Clamp)(KP, 0, 1), dP.Wk(XP).addInPlace(rP.scaleInPlace(KP * LP)), sP.Wk(dP), jP.Distance(PP, dP)
+      static ProjectOnTriangleToRef(ee, Qe, je, Me, ae) {
+        const Re = Ne.Qf[0],
+          Ye = Ne.Qf[1],
+          re = Ne.Qf[2],
+          oe = Ne.Qf[3],
+          Ke = Ne.Qf[4];
+        je.subtractToRef(Qe, Re), Me.subtractToRef(Qe, Ye), Me.subtractToRef(je, re);
+        const Ae = Re.length(),
+          we = Ye.length(),
+          fe = re.length();
+        if (Ae < le.c || we < le.c || fe < le.c) return ae.fC(Qe), ie.Distance(ee, Qe);
+        ee.subtractToRef(Qe, Ke), ie.CrossToRef(Re, Ye, oe);
+        const Pe = oe.length();
+        if (Pe < le.c) return ae.fC(Qe), ie.Distance(ee, Qe);
+        oe.normalizeFromLength(Pe);
+        let me = Ke.length();
+        if (me < le.c) return ae.fC(Qe), 0;
+        Ke.normalizeFromLength(me);
+        const pe = ie.Dot(oe, Ke),
+          ce = Ne.Qf[5],
+          ve = Ne.Qf[6];
+        ce.fC(oe).scaleInPlace(-me * pe), ve.fC(ee).addInPlace(ce);
+        const Se = Ne.Qf[4],
+          he = Ne.Qf[5],
+          Ge = Ne.Qf[7],
+          Fe = Ne.Qf[8];
+        Se.fC(Re).scaleInPlace(1 / Ae), Fe.fC(Ye).scaleInPlace(1 / we), Se.addInPlace(Fe).scaleInPlace(-1), he.fC(Re).scaleInPlace(-1 / Ae), Fe.fC(re).scaleInPlace(1 / fe), he.addInPlace(Fe).scaleInPlace(-1), Ge.fC(re).scaleInPlace(-1 / fe), Fe.fC(Ye).scaleInPlace(-1 / we), Ge.addInPlace(Fe).scaleInPlace(-1);
+        const ge = Ne.Qf[9];
+        let te;
+        ge.fC(ve).Zre(Qe), ie.CrossToRef(Se, ge, Fe), te = ie.Dot(Fe, oe);
+        const Be = te;
+        ge.fC(ve).Zre(je), ie.CrossToRef(he, ge, Fe), te = ie.Dot(Fe, oe);
+        const ze = te;
+        ge.fC(ve).Zre(Me), ie.CrossToRef(Ge, ge, Fe), te = ie.Dot(Fe, oe);
+        const Le = te,
+          Te = Ne.Qf[10];
+        let Ue, qe;
+        Be > 0 && ze < 0 ? (Te.fC(Re), Ue = Qe, qe = je) : ze > 0 && Le < 0 ? (Te.fC(re), Ue = je, qe = Me) : (Te.fC(Ye).scaleInPlace(-1), Ue = Me, qe = Qe);
+        const Je = Ne.Qf[9],
+          We = Ne.Qf[4];
+        Ue.subtractToRef(ve, Fe), qe.subtractToRef(ve, Je), ie.CrossToRef(Fe, Je, We);
+        if (!(ie.Dot(We, oe) < 0)) return ae.fC(ve), Math.abs(me * pe);
+        const Ce = Ne.Qf[5];
+        ie.CrossToRef(Te, We, Ce), Ce.normalize();
+        const ye = Ne.Qf[9];
+        ye.fC(Ue).Zre(ve);
+        const Ie = ye.length();
+        if (Ie < le.c) return ae.fC(Ue), ie.Distance(ee, Ue);
+        ye.normalizeFromLength(Ie);
+        const He = ie.Dot(Ce, ye),
+          se = Ne.Qf[7];
+        se.fC(ve).addInPlace(Ce.scaleInPlace(Ie * He)), Fe.fC(se).Zre(Ue), me = Te.length(), Te.normalizeFromLength(me);
+        let be = ie.Dot(Fe, Te) / Math.max(me, le.c);
+        return be = (0, ne.Clamp)(be, 0, 1), se.fC(Ue).addInPlace(Te.scaleInPlace(be * me)), ae.fC(se), ie.Distance(ee, se)
       }
-      static Center(PP, JP) {
-        return jP.CenterToRef(PP, JP, jP.Zero())
+      static Center(ee, Qe) {
+        return ie.CenterToRef(ee, Qe, ie.Zero())
       }
-      static CenterToRef(PP, JP, RP) {
-        return RP.nAP((PP._x + JP._x) / 2, (PP._y + JP._y) / 2, (PP._z + JP._z) / 2)
+      static CenterToRef(ee, Qe, je) {
+        return je.fle((ee._x + Qe._x) / 2, (ee._y + Qe._y) / 2, (ee._z + Qe._z) / 2)
       }
-      static RotationFromAxis(PP, JP, RP) {
-        const AP = new jP;
-        return jP.RotationFromAxisToRef(PP, JP, RP, AP), AP
+      static RotationFromAxis(ee, Qe, je) {
+        const le = new ie;
+        return ie.RotationFromAxisToRef(ee, Qe, je, le), le
       }
-      static RotationFromAxisToRef(PP, JP, RP, AP) {
-        const fP = pP.Quaternion[0];
-        return yP.RotationQuaternionFromAxisToRef(PP, JP, RP, fP), fP.toEulerAnglesToRef(AP), AP
+      static RotationFromAxisToRef(ee, Qe, je, le) {
+        const Me = Ne.Quaternion[0];
+        return we.RotationQuaternionFromAxisToRef(ee, Qe, je, Me), Me.toEulerAnglesToRef(le), le
       }
     }
-    jP._V8PerformanceHack = new jP(.5, .5, .5), jP._UpReadOnly = jP.Up(), jP._DownReadOnly = jP.Down(), jP._LeftHandedForwardReadOnly = jP.Forward(!1), jP._RightHandedForwardReadOnly = jP.Forward(!0), jP._LeftHandedBackwardReadOnly = jP.Backward(!1), jP._RightHandedBackwardReadOnly = jP.Backward(!0), jP._RightReadOnly = jP.Right(), jP._LeftReadOnly = jP.Left(), jP._ZeroReadOnly = jP.Zero(), jP._OneReadOnly = jP.One();
-    class vP {
+    ie._V8PerformanceHack = new ie(.5, .5, .5), ie._UpReadOnly = ie.Up(), ie._DownReadOnly = ie.Down(), ie._LeftHandedForwardReadOnly = ie.Forward(!1), ie._RightHandedForwardReadOnly = ie.Forward(!0), ie._LeftHandedBackwardReadOnly = ie.Backward(!1), ie._RightHandedBackwardReadOnly = ie.Backward(!0), ie._RightReadOnly = ie.Right(), ie._LeftReadOnly = ie.Left(), ie._ZeroReadOnly = ie.Zero(), ie._OneReadOnly = ie.One();
+    class Ae {
       get x() {
         return this._x
       }
-      set x(PP) {
-        this._x = PP, this._isDirty = !0
+      set x(ee) {
+        this._x = ee, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(PP) {
-        this._y = PP, this._isDirty = !0
+      set y(ee) {
+        this._y = ee, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(PP) {
-        this._z = PP, this._isDirty = !0
+      set z(ee) {
+        this._z = ee, this._isDirty = !0
       }
       get w() {
         return this._w
       }
-      set w(PP) {
-        this._w = PP, this._isDirty = !0
+      set w(ee) {
+        this._w = ee, this._isDirty = !0
       }
       constructor() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this._isDirty = !0, this._x = PP, this._y = JP, this._z = RP, this._w = AP
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this._isDirty = !0, this._x = ee, this._y = Qe, this._z = je, this._w = le
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
@@ -1149,121 +1149,121 @@ export const modules = {
         return "Vector4"
       }
       getHashCode() {
-        let PP = IP(this._x);
-        return PP = 397 * PP ^ IP(this._y), PP = 397 * PP ^ IP(this._z), PP = 397 * PP ^ IP(this._w), PP
+        let ee = oe(this._x);
+        return ee = 397 * ee ^ oe(this._y), ee = 397 * ee ^ oe(this._z), ee = 397 * ee ^ oe(this._w), ee
       }
-      sGP() {
+      XRe() {
         return [this._x, this._y, this._z, this._w]
       }
-      toArray(PP, JP) {
-        return void 0 === JP && (JP = 0), PP[JP] = this._x, PP[JP + 1] = this._y, PP[JP + 2] = this._z, PP[JP + 3] = this._w, this
+      toArray(ee, Qe) {
+        return void 0 === Qe && (Qe = 0), ee[Qe] = this._x, ee[Qe + 1] = this._y, ee[Qe + 2] = this._z, ee[Qe + 3] = this._w, this
       }
-      gg(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return vP.FromArrayToRef(PP, JP, this), this
+      wK(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Ae.FromArrayToRef(ee, Qe, this), this
       }
-      addInPlace(PP) {
-        return this.x += PP._x, this.y += PP._y, this.z += PP._z, this.w += PP._w, this
+      addInPlace(ee) {
+        return this.x += ee._x, this.y += ee._y, this.z += ee._z, this.w += ee._w, this
       }
-      addInPlaceFromFloats(PP, JP, RP, AP) {
-        return this.x += PP, this.y += JP, this.z += RP, this.w += AP, this
+      addInPlaceFromFloats(ee, Qe, je, le) {
+        return this.x += ee, this.y += Qe, this.z += je, this.w += le, this
       }
-      add(PP) {
-        return new vP(this._x + PP.x, this._y + PP.y, this._z + PP.z, this._w + PP.w)
+      add(ee) {
+        return new Ae(this._x + ee.x, this._y + ee.y, this._z + ee.z, this._w + ee.w)
       }
-      addToRef(PP, JP) {
-        return JP.x = this._x + PP.x, JP.y = this._y + PP.y, JP.z = this._z + PP.z, JP.w = this._w + PP.w, JP
+      addToRef(ee, Qe) {
+        return Qe.x = this._x + ee.x, Qe.y = this._y + ee.y, Qe.z = this._z + ee.z, Qe.w = this._w + ee.w, Qe
       }
-      DIP(PP) {
-        return this.x -= PP.x, this.y -= PP.y, this.z -= PP.z, this.w -= PP.w, this
+      Zre(ee) {
+        return this.x -= ee.x, this.y -= ee.y, this.z -= ee.z, this.w -= ee.w, this
       }
-      subtract(PP) {
-        return new vP(this._x - PP.x, this._y - PP.y, this._z - PP.z, this._w - PP.w)
+      subtract(ee) {
+        return new Ae(this._x - ee.x, this._y - ee.y, this._z - ee.z, this._w - ee.w)
       }
-      subtractToRef(PP, JP) {
-        return JP.x = this._x - PP.x, JP.y = this._y - PP.y, JP.z = this._z - PP.z, JP.w = this._w - PP.w, JP
+      subtractToRef(ee, Qe) {
+        return Qe.x = this._x - ee.x, Qe.y = this._y - ee.y, Qe.z = this._z - ee.z, Qe.w = this._w - ee.w, Qe
       }
-      subtractFromFloats(PP, JP, RP, AP) {
-        return new vP(this._x - PP, this._y - JP, this._z - RP, this._w - AP)
+      subtractFromFloats(ee, Qe, je, le) {
+        return new Ae(this._x - ee, this._y - Qe, this._z - je, this._w - le)
       }
-      subtractFromFloatsToRef(PP, JP, RP, AP, fP) {
-        return fP.x = this._x - PP, fP.y = this._y - JP, fP.z = this._z - RP, fP.w = this._w - AP, fP
+      subtractFromFloatsToRef(ee, Qe, je, le, Me) {
+        return Me.x = this._x - ee, Me.y = this._y - Qe, Me.z = this._z - je, Me.w = this._w - le, Me
       }
-      By() {
-        return new vP(-this._x, -this._y, -this._z, -this._w)
+      ci() {
+        return new Ae(-this._x, -this._y, -this._z, -this._w)
       }
       negateInPlace() {
         return this.x *= -1, this.y *= -1, this.z *= -1, this.w *= -1, this
       }
-      negateToRef(PP) {
-        return PP.x = -this._x, PP.y = -this._y, PP.z = -this._z, PP.w = -this._w, PP
+      negateToRef(ee) {
+        return ee.x = -this._x, ee.y = -this._y, ee.z = -this._z, ee.w = -this._w, ee
       }
-      scaleInPlace(PP) {
-        return this.x *= PP, this.y *= PP, this.z *= PP, this.w *= PP, this
+      scaleInPlace(ee) {
+        return this.x *= ee, this.y *= ee, this.z *= ee, this.w *= ee, this
       }
-      scale(PP) {
-        return new vP(this._x * PP, this._y * PP, this._z * PP, this._w * PP)
+      scale(ee) {
+        return new Ae(this._x * ee, this._y * ee, this._z * ee, this._w * ee)
       }
-      scaleToRef(PP, JP) {
-        return JP.x = this._x * PP, JP.y = this._y * PP, JP.z = this._z * PP, JP.w = this._w * PP, JP
+      scaleToRef(ee, Qe) {
+        return Qe.x = this._x * ee, Qe.y = this._y * ee, Qe.z = this._z * ee, Qe.w = this._w * ee, Qe
       }
-      scaleAndAddToRef(PP, JP) {
-        return JP.x += this._x * PP, JP.y += this._y * PP, JP.z += this._z * PP, JP.w += this._w * PP, JP
+      scaleAndAddToRef(ee, Qe) {
+        return Qe.x += this._x * ee, Qe.y += this._y * ee, Qe.z += this._z * ee, Qe.w += this._w * ee, Qe
       }
-      equals(PP) {
-        return PP && this._x === PP.x && this._y === PP.y && this._z === PP.z && this._w === PP.w
+      equals(ee) {
+        return ee && this._x === ee.x && this._y === ee.y && this._z === ee.z && this._w === ee.w
       }
-      equalsWithEpsilon(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AP.e;
-        return PP && (0, GP.WithinEpsilon)(this._x, PP.x, JP) && (0, GP.WithinEpsilon)(this._y, PP.y, JP) && (0, GP.WithinEpsilon)(this._z, PP.z, JP) && (0, GP.WithinEpsilon)(this._w, PP.w, JP)
+      equalsWithEpsilon(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : le.c;
+        return ee && (0, ne.WithinEpsilon)(this._x, ee.x, Qe) && (0, ne.WithinEpsilon)(this._y, ee.y, Qe) && (0, ne.WithinEpsilon)(this._z, ee.z, Qe) && (0, ne.WithinEpsilon)(this._w, ee.w, Qe)
       }
-      GgP(PP, JP, RP, AP) {
-        return this._x === PP && this._y === JP && this._z === RP && this._w === AP
+      qoe(ee, Qe, je, le) {
+        return this._x === ee && this._y === Qe && this._z === je && this._w === le
       }
-      multiplyInPlace(PP) {
-        return this.x *= PP.x, this.y *= PP.y, this.z *= PP.z, this.w *= PP.w, this
+      multiplyInPlace(ee) {
+        return this.x *= ee.x, this.y *= ee.y, this.z *= ee.z, this.w *= ee.w, this
       }
-      multiply(PP) {
-        return new vP(this._x * PP.x, this._y * PP.y, this._z * PP.z, this._w * PP.w)
+      multiply(ee) {
+        return new Ae(this._x * ee.x, this._y * ee.y, this._z * ee.z, this._w * ee.w)
       }
-      multiplyToRef(PP, JP) {
-        return JP.x = this._x * PP.x, JP.y = this._y * PP.y, JP.z = this._z * PP.z, JP.w = this._w * PP.w, JP
+      multiplyToRef(ee, Qe) {
+        return Qe.x = this._x * ee.x, Qe.y = this._y * ee.y, Qe.z = this._z * ee.z, Qe.w = this._w * ee.w, Qe
       }
-      multiplyByFloats(PP, JP, RP, AP) {
-        return new vP(this._x * PP, this._y * JP, this._z * RP, this._w * AP)
+      multiplyByFloats(ee, Qe, je, le) {
+        return new Ae(this._x * ee, this._y * Qe, this._z * je, this._w * le)
       }
-      divide(PP) {
-        return new vP(this._x / PP.x, this._y / PP.y, this._z / PP.z, this._w / PP.w)
+      divide(ee) {
+        return new Ae(this._x / ee.x, this._y / ee.y, this._z / ee.z, this._w / ee.w)
       }
-      divideToRef(PP, JP) {
-        return JP.x = this._x / PP.x, JP.y = this._y / PP.y, JP.z = this._z / PP.z, JP.w = this._w / PP.w, JP
+      divideToRef(ee, Qe) {
+        return Qe.x = this._x / ee.x, Qe.y = this._y / ee.y, Qe.z = this._z / ee.z, Qe.w = this._w / ee.w, Qe
       }
-      divideInPlace(PP) {
-        return this.divideToRef(PP, this)
+      divideInPlace(ee) {
+        return this.divideToRef(ee, this)
       }
-      minimizeInPlace(PP) {
-        return PP.x < this._x && (this.x = PP.x), PP.y < this._y && (this.y = PP.y), PP.z < this._z && (this.z = PP.z), PP.w < this._w && (this.w = PP.w), this
+      minimizeInPlace(ee) {
+        return ee.x < this._x && (this.x = ee.x), ee.y < this._y && (this.y = ee.y), ee.z < this._z && (this.z = ee.z), ee.w < this._w && (this.w = ee.w), this
       }
-      maximizeInPlace(PP) {
-        return PP.x > this._x && (this.x = PP.x), PP.y > this._y && (this.y = PP.y), PP.z > this._z && (this.z = PP.z), PP.w > this._w && (this.w = PP.w), this
+      maximizeInPlace(ee) {
+        return ee.x > this._x && (this.x = ee.x), ee.y > this._y && (this.y = ee.y), ee.z > this._z && (this.z = ee.z), ee.w > this._w && (this.w = ee.w), this
       }
-      minimizeInPlaceFromFloats(PP, JP, RP, AP) {
-        return this.x = Math.min(PP, this._x), this.y = Math.min(JP, this._y), this.z = Math.min(RP, this._z), this.w = Math.min(AP, this._w), this
+      minimizeInPlaceFromFloats(ee, Qe, je, le) {
+        return this.x = Math.min(ee, this._x), this.y = Math.min(Qe, this._y), this.z = Math.min(je, this._z), this.w = Math.min(le, this._w), this
       }
-      maximizeInPlaceFromFloats(PP, JP, RP, AP) {
-        return this.x = Math.max(PP, this._x), this.y = Math.max(JP, this._y), this.z = Math.max(RP, this._z), this.w = Math.max(AP, this._w), this
+      maximizeInPlaceFromFloats(ee, Qe, je, le) {
+        return this.x = Math.max(ee, this._x), this.y = Math.max(Qe, this._y), this.z = Math.max(je, this._z), this.w = Math.max(le, this._w), this
       }
-      floorToRef(PP) {
-        return PP.x = Math.floor(this._x), PP.y = Math.floor(this._y), PP.z = Math.floor(this._z), PP.w = Math.floor(this._w), PP
+      floorToRef(ee) {
+        return ee.x = Math.floor(this._x), ee.y = Math.floor(this._y), ee.z = Math.floor(this._z), ee.w = Math.floor(this._w), ee
       }
       floor() {
-        return new vP(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
+        return new Ae(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
       }
-      fractToRef(PP) {
-        return PP.x = this._x - Math.floor(this._x), PP.y = this._y - Math.floor(this._y), PP.z = this._z - Math.floor(this._z), PP.w = this._w - Math.floor(this._w), PP
+      fractToRef(ee) {
+        return ee.x = this._x - Math.floor(this._x), ee.y = this._y - Math.floor(this._y), ee.z = this._z - Math.floor(this._z), ee.w = this._w - Math.floor(this._w), ee
       }
       fract() {
-        return new vP(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
+        return new Ae(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
       }
       length() {
         return Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w)
@@ -1274,176 +1274,176 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(PP) {
-        return 0 === PP || 1 === PP ? this : this.scaleInPlace(1 / PP)
+      normalizeFromLength(ee) {
+        return 0 === ee || 1 === ee ? this : this.scaleInPlace(1 / ee)
       }
       normalizeToNew() {
-        return this.normalizeToRef(new vP)
+        return this.normalizeToRef(new Ae)
       }
-      normalizeToRef(PP) {
-        const JP = this.length();
-        return 0 === JP || 1 === JP ? (PP.x = this._x, PP.y = this._y, PP.z = this._z, PP.w = this._w, PP) : this.scaleToRef(1 / JP, PP)
+      normalizeToRef(ee) {
+        const Qe = this.length();
+        return 0 === Qe || 1 === Qe ? (ee.x = this._x, ee.y = this._y, ee.z = this._z, ee.w = this._w, ee) : this.scaleToRef(1 / Qe, ee)
       }
       toVector3() {
-        return new jP(this._x, this._y, this._z)
+        return new ie(this._x, this._y, this._z)
       }
       clone() {
-        return new vP(this._x, this._y, this._z, this._w)
+        return new Ae(this._x, this._y, this._z, this._w)
       }
-      Wk(PP) {
-        return this.x = PP.x, this.y = PP.y, this.z = PP.z, this.w = PP.w, this
+      fC(ee) {
+        return this.x = ee.x, this.y = ee.y, this.z = ee.z, this.w = ee.w, this
       }
-      nAP(PP, JP, RP, AP) {
-        return this.x = PP, this.y = JP, this.z = RP, this.w = AP, this
+      fle(ee, Qe, je, le) {
+        return this.x = ee, this.y = Qe, this.z = je, this.w = le, this
       }
-      set(PP, JP, RP, AP) {
-        return this.nAP(PP, JP, RP, AP)
+      set(ee, Qe, je, le) {
+        return this.fle(ee, Qe, je, le)
       }
-      BRP(PP) {
-        return this.x = this.y = this.z = this.w = PP, this
+      yje(ee) {
+        return this.x = this.y = this.z = this.w = ee, this
       }
-      dot(PP) {
-        return this._x * PP.x + this._y * PP.y + this._z * PP.z + this._w * PP.w
+      dot(ee) {
+        return this._x * ee.x + this._y * ee.y + this._z * ee.z + this._w * ee.w
       }
-      static FromArray(PP, JP) {
-        return JP || (JP = 0), new vP(PP[JP], PP[JP + 1], PP[JP + 2], PP[JP + 3])
+      static FromArray(ee, Qe) {
+        return Qe || (Qe = 0), new Ae(ee[Qe], ee[Qe + 1], ee[Qe + 2], ee[Qe + 3])
       }
-      static FromArrayToRef(PP, JP, RP) {
-        return RP.x = PP[JP], RP.y = PP[JP + 1], RP.z = PP[JP + 2], RP.w = PP[JP + 3], RP
+      static FromArrayToRef(ee, Qe, je) {
+        return je.x = ee[Qe], je.y = ee[Qe + 1], je.z = ee[Qe + 2], je.w = ee[Qe + 3], je
       }
-      static FromFloatArrayToRef(PP, JP, RP) {
-        return vP.FromArrayToRef(PP, JP, RP), RP
+      static FromFloatArrayToRef(ee, Qe, je) {
+        return Ae.FromArrayToRef(ee, Qe, je), je
       }
-      static FromFloatsToRef(PP, JP, RP, AP, fP) {
-        return fP.x = PP, fP.y = JP, fP.z = RP, fP.w = AP, fP
+      static FromFloatsToRef(ee, Qe, je, le, Me) {
+        return Me.x = ee, Me.y = Qe, Me.z = je, Me.w = le, Me
       }
       static Zero() {
-        return new vP(0, 0, 0, 0)
+        return new Ae(0, 0, 0, 0)
       }
       static One() {
-        return new vP(1, 1, 1, 1)
+        return new Ae(1, 1, 1, 1)
       }
       static Random() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new vP((0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP))
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new Ae((0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe))
       }
       static RandomToRef() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          RP = arguments.length > 2 ? arguments[2] : void 0;
-        return RP.x = (0, GP.RandomRange)(PP, JP), RP.y = (0, GP.RandomRange)(PP, JP), RP.z = (0, GP.RandomRange)(PP, JP), RP.w = (0, GP.RandomRange)(PP, JP), RP
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          je = arguments.length > 2 ? arguments[2] : void 0;
+        return je.x = (0, ne.RandomRange)(ee, Qe), je.y = (0, ne.RandomRange)(ee, Qe), je.z = (0, ne.RandomRange)(ee, Qe), je.w = (0, ne.RandomRange)(ee, Qe), je
       }
-      static Clamp(PP, JP, RP) {
-        return vP.ClampToRef(PP, JP, RP, new vP)
+      static Clamp(ee, Qe, je) {
+        return Ae.ClampToRef(ee, Qe, je, new Ae)
       }
-      static ClampToRef(PP, JP, RP, AP) {
-        return AP.x = (0, GP.Clamp)(PP.x, JP.x, RP.x), AP.y = (0, GP.Clamp)(PP.y, JP.y, RP.y), AP.z = (0, GP.Clamp)(PP.z, JP.z, RP.z), AP.w = (0, GP.Clamp)(PP.w, JP.w, RP.w), AP
+      static ClampToRef(ee, Qe, je, le) {
+        return le.x = (0, ne.Clamp)(ee.x, Qe.x, je.x), le.y = (0, ne.Clamp)(ee.y, Qe.y, je.y), le.z = (0, ne.Clamp)(ee.z, Qe.z, je.z), le.w = (0, ne.Clamp)(ee.w, Qe.w, je.w), le
       }
-      static CheckExtends(PP, JP, RP) {
-        JP.minimizeInPlace(PP), RP.maximizeInPlace(PP)
+      static CheckExtends(ee, Qe, je) {
+        Qe.minimizeInPlace(ee), je.maximizeInPlace(ee)
       }
       static get ZeroReadOnly() {
-        return vP._ZeroReadOnly
+        return Ae._ZeroReadOnly
       }
-      static Normalize(PP) {
-        return vP.NormalizeToRef(PP, new vP)
+      static Normalize(ee) {
+        return Ae.NormalizeToRef(ee, new Ae)
       }
-      static NormalizeToRef(PP, JP) {
-        return PP.normalizeToRef(JP), JP
+      static NormalizeToRef(ee, Qe) {
+        return ee.normalizeToRef(Qe), Qe
       }
-      static Minimize(PP, JP) {
-        const RP = new vP;
-        return RP.Wk(PP), RP.minimizeInPlace(JP), RP
+      static Minimize(ee, Qe) {
+        const je = new Ae;
+        return je.fC(ee), je.minimizeInPlace(Qe), je
       }
-      static Maximize(PP, JP) {
-        const RP = new vP;
-        return RP.Wk(PP), RP.maximizeInPlace(JP), RP
+      static Maximize(ee, Qe) {
+        const je = new Ae;
+        return je.fC(ee), je.maximizeInPlace(Qe), je
       }
-      static Distance(PP, JP) {
-        return Math.sqrt(vP.DistanceSquared(PP, JP))
+      static Distance(ee, Qe) {
+        return Math.sqrt(Ae.DistanceSquared(ee, Qe))
       }
-      static DistanceSquared(PP, JP) {
-        const RP = PP.x - JP.x,
-          AP = PP.y - JP.y,
-          fP = PP.z - JP.z,
-          sP = PP.w - JP.w;
-        return RP * RP + AP * AP + fP * fP + sP * sP
+      static DistanceSquared(ee, Qe) {
+        const je = ee.x - Qe.x,
+          le = ee.y - Qe.y,
+          Me = ee.z - Qe.z,
+          ae = ee.w - Qe.w;
+        return je * je + le * le + Me * Me + ae * ae
       }
-      static Center(PP, JP) {
-        return vP.CenterToRef(PP, JP, new vP)
+      static Center(ee, Qe) {
+        return Ae.CenterToRef(ee, Qe, new Ae)
       }
-      static CenterToRef(PP, JP, RP) {
-        return RP.x = (PP.x + JP.x) / 2, RP.y = (PP.y + JP.y) / 2, RP.z = (PP.z + JP.z) / 2, RP.w = (PP.w + JP.w) / 2, RP
+      static CenterToRef(ee, Qe, je) {
+        return je.x = (ee.x + Qe.x) / 2, je.y = (ee.y + Qe.y) / 2, je.z = (ee.z + Qe.z) / 2, je.w = (ee.w + Qe.w) / 2, je
       }
-      static TransformCoordinates(PP, JP) {
-        return vP.TransformCoordinatesToRef(PP, JP, new vP)
+      static TransformCoordinates(ee, Qe) {
+        return Ae.TransformCoordinatesToRef(ee, Qe, new Ae)
       }
-      static TransformCoordinatesToRef(PP, JP, RP) {
-        return vP.TransformCoordinatesFromFloatsToRef(PP._x, PP._y, PP._z, JP, RP), RP
+      static TransformCoordinatesToRef(ee, Qe, je) {
+        return Ae.TransformCoordinatesFromFloatsToRef(ee._x, ee._y, ee._z, Qe, je), je
       }
-      static TransformCoordinatesFromFloatsToRef(PP, JP, RP, AP, fP) {
-        const sP = AP.m,
-          SP = PP * sP[0] + JP * sP[4] + RP * sP[8] + sP[12],
-          GP = PP * sP[1] + JP * sP[5] + RP * sP[9] + sP[13],
-          lP = PP * sP[2] + JP * sP[6] + RP * sP[10] + sP[14],
-          wP = PP * sP[3] + JP * sP[7] + RP * sP[11] + sP[15];
-        return fP.x = SP, fP.y = GP, fP.z = lP, fP.w = wP, fP
+      static TransformCoordinatesFromFloatsToRef(ee, Qe, je, le, Me) {
+        const ae = le.m,
+          Re = ee * ae[0] + Qe * ae[4] + je * ae[8] + ae[12],
+          ne = ee * ae[1] + Qe * ae[5] + je * ae[9] + ae[13],
+          Ye = ee * ae[2] + Qe * ae[6] + je * ae[10] + ae[14],
+          re = ee * ae[3] + Qe * ae[7] + je * ae[11] + ae[15];
+        return Me.x = Re, Me.y = ne, Me.z = Ye, Me.w = re, Me
       }
-      static TransformNormal(PP, JP) {
-        return vP.TransformNormalToRef(PP, JP, new vP)
+      static TransformNormal(ee, Qe) {
+        return Ae.TransformNormalToRef(ee, Qe, new Ae)
       }
-      static TransformNormalToRef(PP, JP, RP) {
-        const AP = JP.m,
-          fP = PP.x * AP[0] + PP.y * AP[4] + PP.z * AP[8],
-          sP = PP.x * AP[1] + PP.y * AP[5] + PP.z * AP[9],
-          SP = PP.x * AP[2] + PP.y * AP[6] + PP.z * AP[10];
-        return RP.x = fP, RP.y = sP, RP.z = SP, RP.w = PP.w, RP
+      static TransformNormalToRef(ee, Qe, je) {
+        const le = Qe.m,
+          Me = ee.x * le[0] + ee.y * le[4] + ee.z * le[8],
+          ae = ee.x * le[1] + ee.y * le[5] + ee.z * le[9],
+          Re = ee.x * le[2] + ee.y * le[6] + ee.z * le[10];
+        return je.x = Me, je.y = ae, je.z = Re, je.w = ee.w, je
       }
-      static TransformNormalFromFloatsToRef(PP, JP, RP, AP, fP, sP) {
-        const SP = fP.m;
-        return sP.x = PP * SP[0] + JP * SP[4] + RP * SP[8], sP.y = PP * SP[1] + JP * SP[5] + RP * SP[9], sP.z = PP * SP[2] + JP * SP[6] + RP * SP[10], sP.w = AP, sP
+      static TransformNormalFromFloatsToRef(ee, Qe, je, le, Me, ae) {
+        const Re = Me.m;
+        return ae.x = ee * Re[0] + Qe * Re[4] + je * Re[8], ae.y = ee * Re[1] + Qe * Re[5] + je * Re[9], ae.z = ee * Re[2] + Qe * Re[6] + je * Re[10], ae.w = le, ae
       }
-      static FromVector3(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new vP(PP._x, PP._y, PP._z, JP)
+      static FromVector3(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Ae(ee._x, ee._y, ee._z, Qe)
       }
-      static Dot(PP, JP) {
-        return PP.x * JP.x + PP.y * JP.y + PP.z * JP.z + PP.w * JP.w
+      static Dot(ee, Qe) {
+        return ee.x * Qe.x + ee.y * Qe.y + ee.z * Qe.z + ee.w * Qe.w
       }
     }
-    vP._V8PerformanceHack = new vP(.5, .5, .5, .5), vP._ZeroReadOnly = vP.Zero();
-    class yP {
+    Ae._V8PerformanceHack = new Ae(.5, .5, .5, .5), Ae._ZeroReadOnly = Ae.Zero();
+    class we {
       get x() {
         return this._x
       }
-      set x(PP) {
-        this._x = PP, this._isDirty = !0
+      set x(ee) {
+        this._x = ee, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(PP) {
-        this._y = PP, this._isDirty = !0
+      set y(ee) {
+        this._y = ee, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(PP) {
-        this._z = PP, this._isDirty = !0
+      set z(ee) {
+        this._z = ee, this._isDirty = !0
       }
       get w() {
         return this._w
       }
-      set w(PP) {
-        this._w = PP, this._isDirty = !0
+      set w(ee) {
+        this._w = ee, this._isDirty = !0
       }
       constructor() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this._isDirty = !0, this._x = PP, this._y = JP, this._z = RP, this._w = AP
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this._isDirty = !0, this._x = ee, this._y = Qe, this._z = je, this._w = le
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
@@ -1452,109 +1452,109 @@ export const modules = {
         return "Quaternion"
       }
       getHashCode() {
-        let PP = IP(this._x);
-        return PP = 397 * PP ^ IP(this._y), PP = 397 * PP ^ IP(this._z), PP = 397 * PP ^ IP(this._w), PP
+        let ee = oe(this._x);
+        return ee = 397 * ee ^ oe(this._y), ee = 397 * ee ^ oe(this._z), ee = 397 * ee ^ oe(this._w), ee
       }
-      sGP() {
+      XRe() {
         return [this._x, this._y, this._z, this._w]
       }
-      toArray(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return PP[JP] = this._x, PP[JP + 1] = this._y, PP[JP + 2] = this._z, PP[JP + 3] = this._w, this
+      toArray(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ee[Qe] = this._x, ee[Qe + 1] = this._y, ee[Qe + 2] = this._z, ee[Qe + 3] = this._w, this
       }
-      gg(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return yP.FromArrayToRef(PP, JP, this)
+      wK(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return we.FromArrayToRef(ee, Qe, this)
       }
-      equals(PP) {
-        return PP && this._x === PP._x && this._y === PP._y && this._z === PP._z && this._w === PP._w
+      equals(ee) {
+        return ee && this._x === ee._x && this._y === ee._y && this._z === ee._z && this._w === ee._w
       }
-      equalsWithEpsilon(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AP.e;
-        return PP && (0, GP.WithinEpsilon)(this._x, PP._x, JP) && (0, GP.WithinEpsilon)(this._y, PP._y, JP) && (0, GP.WithinEpsilon)(this._z, PP._z, JP) && (0, GP.WithinEpsilon)(this._w, PP._w, JP)
+      equalsWithEpsilon(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : le.c;
+        return ee && (0, ne.WithinEpsilon)(this._x, ee._x, Qe) && (0, ne.WithinEpsilon)(this._y, ee._y, Qe) && (0, ne.WithinEpsilon)(this._z, ee._z, Qe) && (0, ne.WithinEpsilon)(this._w, ee._w, Qe)
       }
-      isApprox(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AP.e;
-        return PP && ((0, GP.WithinEpsilon)(this._x, PP._x, JP) && (0, GP.WithinEpsilon)(this._y, PP._y, JP) && (0, GP.WithinEpsilon)(this._z, PP._z, JP) && (0, GP.WithinEpsilon)(this._w, PP._w, JP) || (0, GP.WithinEpsilon)(this._x, -PP._x, JP) && (0, GP.WithinEpsilon)(this._y, -PP._y, JP) && (0, GP.WithinEpsilon)(this._z, -PP._z, JP) && (0, GP.WithinEpsilon)(this._w, -PP._w, JP))
+      isApprox(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : le.c;
+        return ee && ((0, ne.WithinEpsilon)(this._x, ee._x, Qe) && (0, ne.WithinEpsilon)(this._y, ee._y, Qe) && (0, ne.WithinEpsilon)(this._z, ee._z, Qe) && (0, ne.WithinEpsilon)(this._w, ee._w, Qe) || (0, ne.WithinEpsilon)(this._x, -ee._x, Qe) && (0, ne.WithinEpsilon)(this._y, -ee._y, Qe) && (0, ne.WithinEpsilon)(this._z, -ee._z, Qe) && (0, ne.WithinEpsilon)(this._w, -ee._w, Qe))
       }
       clone() {
-        return new yP(this._x, this._y, this._z, this._w)
+        return new we(this._x, this._y, this._z, this._w)
       }
-      Wk(PP) {
-        return this._x = PP._x, this._y = PP._y, this._z = PP._z, this._w = PP._w, this._isDirty = !0, this
+      fC(ee) {
+        return this._x = ee._x, this._y = ee._y, this._z = ee._z, this._w = ee._w, this._isDirty = !0, this
       }
-      nAP(PP, JP, RP, AP) {
-        return this._x = PP, this._y = JP, this._z = RP, this._w = AP, this._isDirty = !0, this
+      fle(ee, Qe, je, le) {
+        return this._x = ee, this._y = Qe, this._z = je, this._w = le, this._isDirty = !0, this
       }
-      set(PP, JP, RP, AP) {
-        return this.nAP(PP, JP, RP, AP)
+      set(ee, Qe, je, le) {
+        return this.fle(ee, Qe, je, le)
       }
-      BRP(PP) {
-        return this.nAP(PP, PP, PP, PP)
+      yje(ee) {
+        return this.fle(ee, ee, ee, ee)
       }
-      add(PP) {
-        return new yP(this._x + PP._x, this._y + PP._y, this._z + PP._z, this._w + PP._w)
+      add(ee) {
+        return new we(this._x + ee._x, this._y + ee._y, this._z + ee._z, this._w + ee._w)
       }
-      addInPlace(PP) {
-        return this._x += PP._x, this._y += PP._y, this._z += PP._z, this._w += PP._w, this._isDirty = !0, this
+      addInPlace(ee) {
+        return this._x += ee._x, this._y += ee._y, this._z += ee._z, this._w += ee._w, this._isDirty = !0, this
       }
-      addToRef(PP, JP) {
-        return JP._x = this._x + PP._x, JP._y = this._y + PP._y, JP._z = this._z + PP._z, JP._w = this._w + PP._w, JP._isDirty = !0, JP
+      addToRef(ee, Qe) {
+        return Qe._x = this._x + ee._x, Qe._y = this._y + ee._y, Qe._z = this._z + ee._z, Qe._w = this._w + ee._w, Qe._isDirty = !0, Qe
       }
-      addInPlaceFromFloats(PP, JP, RP, AP) {
-        return this._x += PP, this._y += JP, this._z += RP, this._w += AP, this._isDirty = !0, this
+      addInPlaceFromFloats(ee, Qe, je, le) {
+        return this._x += ee, this._y += Qe, this._z += je, this._w += le, this._isDirty = !0, this
       }
-      subtractToRef(PP, JP) {
-        return JP._x = this._x - PP._x, JP._y = this._y - PP._y, JP._z = this._z - PP._z, JP._w = this._w - PP._w, JP._isDirty = !0, JP
+      subtractToRef(ee, Qe) {
+        return Qe._x = this._x - ee._x, Qe._y = this._y - ee._y, Qe._z = this._z - ee._z, Qe._w = this._w - ee._w, Qe._isDirty = !0, Qe
       }
-      subtractFromFloats(PP, JP, RP, AP) {
-        return this.subtractFromFloatsToRef(PP, JP, RP, AP, new yP)
+      subtractFromFloats(ee, Qe, je, le) {
+        return this.subtractFromFloatsToRef(ee, Qe, je, le, new we)
       }
-      subtractFromFloatsToRef(PP, JP, RP, AP, fP) {
-        return fP._x = this._x - PP, fP._y = this._y - JP, fP._z = this._z - RP, fP._w = this._w - AP, fP._isDirty = !0, fP
+      subtractFromFloatsToRef(ee, Qe, je, le, Me) {
+        return Me._x = this._x - ee, Me._y = this._y - Qe, Me._z = this._z - je, Me._w = this._w - le, Me._isDirty = !0, Me
       }
-      subtract(PP) {
-        return new yP(this._x - PP._x, this._y - PP._y, this._z - PP._z, this._w - PP._w)
+      subtract(ee) {
+        return new we(this._x - ee._x, this._y - ee._y, this._z - ee._z, this._w - ee._w)
       }
-      DIP(PP) {
-        return this._x -= PP._x, this._y -= PP._y, this._z -= PP._z, this._w -= PP._w, this._isDirty = !0, this
+      Zre(ee) {
+        return this._x -= ee._x, this._y -= ee._y, this._z -= ee._z, this._w -= ee._w, this._isDirty = !0, this
       }
-      scale(PP) {
-        return new yP(this._x * PP, this._y * PP, this._z * PP, this._w * PP)
+      scale(ee) {
+        return new we(this._x * ee, this._y * ee, this._z * ee, this._w * ee)
       }
-      scaleToRef(PP, JP) {
-        return JP._x = this._x * PP, JP._y = this._y * PP, JP._z = this._z * PP, JP._w = this._w * PP, JP._isDirty = !0, JP
+      scaleToRef(ee, Qe) {
+        return Qe._x = this._x * ee, Qe._y = this._y * ee, Qe._z = this._z * ee, Qe._w = this._w * ee, Qe._isDirty = !0, Qe
       }
-      scaleInPlace(PP) {
-        return this._x *= PP, this._y *= PP, this._z *= PP, this._w *= PP, this._isDirty = !0, this
+      scaleInPlace(ee) {
+        return this._x *= ee, this._y *= ee, this._z *= ee, this._w *= ee, this._isDirty = !0, this
       }
-      scaleAndAddToRef(PP, JP) {
-        return JP._x += this._x * PP, JP._y += this._y * PP, JP._z += this._z * PP, JP._w += this._w * PP, JP._isDirty = !0, JP
+      scaleAndAddToRef(ee, Qe) {
+        return Qe._x += this._x * ee, Qe._y += this._y * ee, Qe._z += this._z * ee, Qe._w += this._w * ee, Qe._isDirty = !0, Qe
       }
-      multiply(PP) {
-        const JP = new yP(0, 0, 0, 1);
-        return this.multiplyToRef(PP, JP), JP
+      multiply(ee) {
+        const Qe = new we(0, 0, 0, 1);
+        return this.multiplyToRef(ee, Qe), Qe
       }
-      multiplyToRef(PP, JP) {
-        const RP = this._x * PP._w + this._y * PP._z - this._z * PP._y + this._w * PP._x,
-          AP = -this._x * PP._z + this._y * PP._w + this._z * PP._x + this._w * PP._y,
-          fP = this._x * PP._y - this._y * PP._x + this._z * PP._w + this._w * PP._z,
-          sP = -this._x * PP._x - this._y * PP._y - this._z * PP._z + this._w * PP._w;
-        return JP.nAP(RP, AP, fP, sP), JP
+      multiplyToRef(ee, Qe) {
+        const je = this._x * ee._w + this._y * ee._z - this._z * ee._y + this._w * ee._x,
+          le = -this._x * ee._z + this._y * ee._w + this._z * ee._x + this._w * ee._y,
+          Me = this._x * ee._y - this._y * ee._x + this._z * ee._w + this._w * ee._z,
+          ae = -this._x * ee._x - this._y * ee._y - this._z * ee._z + this._w * ee._w;
+        return Qe.fle(je, le, Me, ae), Qe
       }
-      multiplyInPlace(PP) {
-        return this.multiplyToRef(PP, this)
+      multiplyInPlace(ee) {
+        return this.multiplyToRef(ee, this)
       }
-      multiplyByFloats(PP, JP, RP, AP) {
-        return this._x *= PP, this._y *= JP, this._z *= RP, this._w *= AP, this._isDirty = !0, this
+      multiplyByFloats(ee, Qe, je, le) {
+        return this._x *= ee, this._y *= Qe, this._z *= je, this._w *= le, this._isDirty = !0, this
       }
-      divide(PP) {
+      divide(ee) {
         throw new ReferenceError("Can not divide a quaternion")
       }
-      divideToRef(PP, JP) {
+      divideToRef(ee, Qe) {
         throw new ReferenceError("Can not divide a quaternion")
       }
-      divideInPlace(PP) {
+      divideInPlace(ee) {
         throw new ReferenceError("Can not divide a quaternion")
       }
       minimizeInPlace() {
@@ -1569,48 +1569,48 @@ export const modules = {
       maximizeInPlaceFromFloats() {
         throw new ReferenceError("Can not maximize a quaternion")
       }
-      By() {
-        return this.negateToRef(new yP)
+      ci() {
+        return this.negateToRef(new we)
       }
       negateInPlace() {
         return this._x = -this._x, this._y = -this._y, this._z = -this._z, this._w = -this._w, this._isDirty = !0, this
       }
-      negateToRef(PP) {
-        return PP._x = -this._x, PP._y = -this._y, PP._z = -this._z, PP._w = -this._w, PP._isDirty = !0, PP
+      negateToRef(ee) {
+        return ee._x = -this._x, ee._y = -this._y, ee._z = -this._z, ee._w = -this._w, ee._isDirty = !0, ee
       }
-      GgP(PP, JP, RP, AP) {
-        return this._x === PP && this._y === JP && this._z === RP && this._w === AP
+      qoe(ee, Qe, je, le) {
+        return this._x === ee && this._y === Qe && this._z === je && this._w === le
       }
-      floorToRef(PP) {
+      floorToRef(ee) {
         throw new ReferenceError("Can not floor a quaternion")
       }
       floor() {
         throw new ReferenceError("Can not floor a quaternion")
       }
-      fractToRef(PP) {
+      fractToRef(ee) {
         throw new ReferenceError("Can not fract a quaternion")
       }
       fract() {
         throw new ReferenceError("Can not fract a quaternion")
       }
-      conjugateToRef(PP) {
-        return PP.nAP(-this._x, -this._y, -this._z, this._w), PP
+      conjugateToRef(ee) {
+        return ee.fle(-this._x, -this._y, -this._z, this._w), ee
       }
       conjugateInPlace() {
         return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
       }
       conjugate() {
-        return new yP(-this._x, -this._y, -this._z, this._w)
+        return new we(-this._x, -this._y, -this._z, this._w)
       }
       invert() {
-        const PP = this.conjugate(),
-          JP = this.lengthSquared();
-        return 0 == JP || 1 == JP || PP.scaleInPlace(1 / JP), PP
+        const ee = this.conjugate(),
+          Qe = this.lengthSquared();
+        return 0 == Qe || 1 == Qe || ee.scaleInPlace(1 / Qe), ee
       }
       invertInPlace() {
         this.conjugateInPlace();
-        const PP = this.lengthSquared();
-        return 0 == PP || 1 == PP || this.scaleInPlace(1 / PP), this
+        const ee = this.lengthSquared();
+        return 0 == ee || 1 == ee || this.scaleInPlace(1 / ee), this
       }
       lengthSquared() {
         return this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w
@@ -1621,266 +1621,266 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(PP) {
-        return 0 === PP || 1 === PP ? this : this.scaleInPlace(1 / PP)
+      normalizeFromLength(ee) {
+        return 0 === ee || 1 === ee ? this : this.scaleInPlace(1 / ee)
       }
       normalizeToNew() {
-        const PP = new yP(0, 0, 0, 1);
-        return this.normalizeToRef(PP), PP
+        const ee = new we(0, 0, 0, 1);
+        return this.normalizeToRef(ee), ee
       }
-      normalizeToRef(PP) {
-        const JP = this.length();
-        return 0 === JP || 1 === JP ? PP.nAP(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / JP, PP)
+      normalizeToRef(ee) {
+        const Qe = this.length();
+        return 0 === Qe || 1 === Qe ? ee.fle(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / Qe, ee)
       }
       toEulerAngles() {
-        const PP = jP.Zero();
-        return this.toEulerAnglesToRef(PP), PP
+        const ee = ie.Zero();
+        return this.toEulerAnglesToRef(ee), ee
       }
-      toEulerAnglesToRef(PP) {
-        const JP = this._z,
-          RP = this._x,
-          AP = this._y,
-          fP = this._w,
-          sP = AP * JP - RP * fP,
-          SP = .4999999;
-        if (sP < -SP) PP._y = 2 * Math.atan2(AP, fP), PP._x = Math.PI / 2, PP._z = 0, PP._isDirty = !0;
-        else if (sP > SP) PP._y = 2 * Math.atan2(AP, fP), PP._x = -Math.PI / 2, PP._z = 0, PP._isDirty = !0;
+      toEulerAnglesToRef(ee) {
+        const Qe = this._z,
+          je = this._x,
+          le = this._y,
+          Me = this._w,
+          ae = le * Qe - je * Me,
+          Re = .4999999;
+        if (ae < -Re) ee._y = 2 * Math.atan2(le, Me), ee._x = Math.PI / 2, ee._z = 0, ee._isDirty = !0;
+        else if (ae > Re) ee._y = 2 * Math.atan2(le, Me), ee._x = -Math.PI / 2, ee._z = 0, ee._isDirty = !0;
         else {
-          const SP = fP * fP,
-            GP = JP * JP,
-            lP = RP * RP,
-            wP = AP * AP;
-          PP._z = Math.atan2(2 * (RP * AP + JP * fP), -GP - lP + wP + SP), PP._x = Math.asin(-2 * sP), PP._y = Math.atan2(2 * (JP * RP + AP * fP), GP - lP - wP + SP), PP._isDirty = !0
+          const Re = Me * Me,
+            ne = Qe * Qe,
+            Ye = je * je,
+            re = le * le;
+          ee._z = Math.atan2(2 * (je * le + Qe * Me), -ne - Ye + re + Re), ee._x = Math.asin(-2 * ae), ee._y = Math.atan2(2 * (Qe * je + le * Me), ne - Ye - re + Re), ee._isDirty = !0
         }
-        return PP
+        return ee
       }
-      toAlphaBetaGammaToRef(PP) {
-        const JP = this._z,
-          RP = this._x,
-          AP = this._y,
-          fP = this._w,
-          sP = Math.sqrt(RP * RP + AP * AP),
-          SP = Math.sqrt(JP * JP + fP * fP),
-          GP = 2 * Math.atan2(sP, SP),
-          lP = 2 * Math.atan2(JP, fP),
-          wP = 2 * Math.atan2(AP, RP),
-          IP = (lP + wP) / 2,
-          gP = (lP - wP) / 2;
-        return PP.set(gP, GP, IP), PP
+      toAlphaBetaGammaToRef(ee) {
+        const Qe = this._z,
+          je = this._x,
+          le = this._y,
+          Me = this._w,
+          ae = Math.sqrt(je * je + le * le),
+          Re = Math.sqrt(Qe * Qe + Me * Me),
+          ne = 2 * Math.atan2(ae, Re),
+          Ye = 2 * Math.atan2(Qe, Me),
+          re = 2 * Math.atan2(le, je),
+          oe = (Ye + re) / 2,
+          Ke = (Ye - re) / 2;
+        return ee.set(Ke, ne, oe), ee
       }
-      toRotationMatrix(PP) {
-        return zP.FromQuaternionToRef(this, PP), PP
+      toRotationMatrix(ee) {
+        return fe.FromQuaternionToRef(this, ee), ee
       }
-      fromRotationMatrix(PP) {
-        return yP.FromRotationMatrixToRef(PP, this), this
+      fromRotationMatrix(ee) {
+        return we.FromRotationMatrixToRef(ee, this), this
       }
-      dot(PP) {
-        return this._x * PP._x + this._y * PP._y + this._z * PP._z + this._w * PP._w
+      dot(ee) {
+        return this._x * ee._x + this._y * ee._y + this._z * ee._z + this._w * ee._w
       }
       toAxisAngle() {
-        const PP = jP.Zero();
+        const ee = ie.Zero();
         return {
-          axis: PP,
-          angle: this.toAxisAngleToRef(PP)
+          axis: ee,
+          angle: this.toAxisAngleToRef(ee)
         }
       }
-      toAxisAngleToRef(PP) {
-        let JP;
-        const RP = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
-          AP = this._w;
-        return RP > 0 ? (JP = 2 * Math.atan2(RP, AP), PP.set(this._x / RP, this._y / RP, this._z / RP)) : (JP = 0, PP.set(1, 0, 0)), JP
+      toAxisAngleToRef(ee) {
+        let Qe;
+        const je = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
+          le = this._w;
+        return je > 0 ? (Qe = 2 * Math.atan2(je, le), ee.set(this._x / je, this._y / je, this._z / je)) : (Qe = 0, ee.set(1, 0, 0)), Qe
       }
-      static FromRotationMatrix(PP) {
-        const JP = new yP;
-        return yP.FromRotationMatrixToRef(PP, JP), JP
+      static FromRotationMatrix(ee) {
+        const Qe = new we;
+        return we.FromRotationMatrixToRef(ee, Qe), Qe
       }
-      static FromRotationMatrixToRef(PP, JP) {
-        const RP = PP.m,
-          AP = RP[0],
-          fP = RP[4],
-          sP = RP[8],
-          SP = RP[1],
-          GP = RP[5],
-          lP = RP[9],
-          wP = RP[2],
-          IP = RP[6],
-          gP = RP[10],
-          jP = AP + GP + gP;
-        let vP;
-        return jP > 0 ? (vP = .5 / Math.sqrt(jP + 1), JP._w = .25 / vP, JP._x = (IP - lP) * vP, JP._y = (sP - wP) * vP, JP._z = (SP - fP) * vP, JP._isDirty = !0) : AP > GP && AP > gP ? (vP = 2 * Math.sqrt(1 + AP - GP - gP), JP._w = (IP - lP) / vP, JP._x = .25 * vP, JP._y = (fP + SP) / vP, JP._z = (sP + wP) / vP, JP._isDirty = !0) : GP > gP ? (vP = 2 * Math.sqrt(1 + GP - AP - gP), JP._w = (sP - wP) / vP, JP._x = (fP + SP) / vP, JP._y = .25 * vP, JP._z = (lP + IP) / vP, JP._isDirty = !0) : (vP = 2 * Math.sqrt(1 + gP - AP - GP), JP._w = (SP - fP) / vP, JP._x = (sP + wP) / vP, JP._y = (lP + IP) / vP, JP._z = .25 * vP, JP._isDirty = !0), JP
+      static FromRotationMatrixToRef(ee, Qe) {
+        const je = ee.m,
+          le = je[0],
+          Me = je[4],
+          ae = je[8],
+          Re = je[1],
+          ne = je[5],
+          Ye = je[9],
+          re = je[2],
+          oe = je[6],
+          Ke = je[10],
+          ie = le + ne + Ke;
+        let Ae;
+        return ie > 0 ? (Ae = .5 / Math.sqrt(ie + 1), Qe._w = .25 / Ae, Qe._x = (oe - Ye) * Ae, Qe._y = (ae - re) * Ae, Qe._z = (Re - Me) * Ae, Qe._isDirty = !0) : le > ne && le > Ke ? (Ae = 2 * Math.sqrt(1 + le - ne - Ke), Qe._w = (oe - Ye) / Ae, Qe._x = .25 * Ae, Qe._y = (Me + Re) / Ae, Qe._z = (ae + re) / Ae, Qe._isDirty = !0) : ne > Ke ? (Ae = 2 * Math.sqrt(1 + ne - le - Ke), Qe._w = (ae - re) / Ae, Qe._x = (Me + Re) / Ae, Qe._y = .25 * Ae, Qe._z = (Ye + oe) / Ae, Qe._isDirty = !0) : (Ae = 2 * Math.sqrt(1 + Ke - le - ne), Qe._w = (Re - Me) / Ae, Qe._x = (ae + re) / Ae, Qe._y = (Ye + oe) / Ae, Qe._z = .25 * Ae, Qe._isDirty = !0), Qe
       }
-      static Dot(PP, JP) {
-        return PP._x * JP._x + PP._y * JP._y + PP._z * JP._z + PP._w * JP._w
+      static Dot(ee, Qe) {
+        return ee._x * Qe._x + ee._y * Qe._y + ee._z * Qe._z + ee._w * Qe._w
       }
-      static AreClose(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
-        const AP = yP.Dot(PP, JP);
-        return 1 - AP * AP <= RP
+      static AreClose(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
+        const le = we.Dot(ee, Qe);
+        return 1 - le * le <= je
       }
-      static SmoothToRef(PP, JP, RP, AP, fP) {
-        let sP = 0 === AP ? 1 : RP / AP;
-        return sP = (0, GP.Clamp)(sP, 0, 1), yP.SlerpToRef(PP, JP, sP, fP), fP
+      static SmoothToRef(ee, Qe, je, le, Me) {
+        let ae = 0 === le ? 1 : je / le;
+        return ae = (0, ne.Clamp)(ae, 0, 1), we.SlerpToRef(ee, Qe, ae, Me), Me
       }
       static Zero() {
-        return new yP(0, 0, 0, 0)
+        return new we(0, 0, 0, 0)
       }
-      static Inverse(PP) {
-        return new yP(-PP._x, -PP._y, -PP._z, PP._w)
+      static Inverse(ee) {
+        return new we(-ee._x, -ee._y, -ee._z, ee._w)
       }
-      static InverseToRef(PP, JP) {
-        return JP.set(-PP._x, -PP._y, -PP._z, PP._w), JP
+      static InverseToRef(ee, Qe) {
+        return Qe.set(-ee._x, -ee._y, -ee._z, ee._w), Qe
       }
       static Identity() {
-        return new yP(0, 0, 0, 1)
+        return new we(0, 0, 0, 1)
       }
-      static IsIdentity(PP) {
-        return PP && 0 === PP._x && 0 === PP._y && 0 === PP._z && 1 === PP._w
+      static IsIdentity(ee) {
+        return ee && 0 === ee._x && 0 === ee._y && 0 === ee._z && 1 === ee._w
       }
-      static RotationAxis(PP, JP) {
-        return yP.RotationAxisToRef(PP, JP, new yP)
+      static RotationAxis(ee, Qe) {
+        return we.RotationAxisToRef(ee, Qe, new we)
       }
-      static RotationAxisToRef(PP, JP, RP) {
-        RP._w = Math.cos(JP / 2);
-        const AP = Math.sin(JP / 2) / PP.length();
-        return RP._x = PP._x * AP, RP._y = PP._y * AP, RP._z = PP._z * AP, RP._isDirty = !0, RP
+      static RotationAxisToRef(ee, Qe, je) {
+        je._w = Math.cos(Qe / 2);
+        const le = Math.sin(Qe / 2) / ee.length();
+        return je._x = ee._x * le, je._y = ee._y * le, je._z = ee._z * le, je._isDirty = !0, je
       }
-      static FromArray(PP, JP) {
-        return JP || (JP = 0), new yP(PP[JP], PP[JP + 1], PP[JP + 2], PP[JP + 3])
+      static FromArray(ee, Qe) {
+        return Qe || (Qe = 0), new we(ee[Qe], ee[Qe + 1], ee[Qe + 2], ee[Qe + 3])
       }
-      static FromArrayToRef(PP, JP, RP) {
-        return RP._x = PP[JP], RP._y = PP[JP + 1], RP._z = PP[JP + 2], RP._w = PP[JP + 3], RP._isDirty = !0, RP
+      static FromArrayToRef(ee, Qe, je) {
+        return je._x = ee[Qe], je._y = ee[Qe + 1], je._z = ee[Qe + 2], je._w = ee[Qe + 3], je._isDirty = !0, je
       }
-      static FromFloatsToRef(PP, JP, RP, AP, fP) {
-        return fP.nAP(PP, JP, RP, AP), fP
+      static FromFloatsToRef(ee, Qe, je, le, Me) {
+        return Me.fle(ee, Qe, je, le), Me
       }
-      static FromEulerAngles(PP, JP, RP) {
-        const AP = new yP;
-        return yP.RotationYawPitchRollToRef(JP, PP, RP, AP), AP
+      static FromEulerAngles(ee, Qe, je) {
+        const le = new we;
+        return we.RotationYawPitchRollToRef(Qe, ee, je, le), le
       }
-      static FromEulerAnglesToRef(PP, JP, RP, AP) {
-        return yP.RotationYawPitchRollToRef(JP, PP, RP, AP), AP
+      static FromEulerAnglesToRef(ee, Qe, je, le) {
+        return we.RotationYawPitchRollToRef(Qe, ee, je, le), le
       }
-      static FromEulerVector(PP) {
-        const JP = new yP;
-        return yP.RotationYawPitchRollToRef(PP._y, PP._x, PP._z, JP), JP
+      static FromEulerVector(ee) {
+        const Qe = new we;
+        return we.RotationYawPitchRollToRef(ee._y, ee._x, ee._z, Qe), Qe
       }
-      static FromEulerVectorToRef(PP, JP) {
-        return yP.RotationYawPitchRollToRef(PP._y, PP._x, PP._z, JP), JP
+      static FromEulerVectorToRef(ee, Qe) {
+        return we.RotationYawPitchRollToRef(ee._y, ee._x, ee._z, Qe), Qe
       }
-      static FromUnitVectorsToRef(PP, JP, RP) {
-        let fP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : AP.e;
-        const sP = jP.Dot(PP, JP) + 1;
-        return sP < fP ? Math.abs(PP.x) > Math.abs(PP.z) ? RP.set(-PP.y, PP.x, 0, 0) : RP.set(0, -PP.z, PP.y, 0) : (jP.CrossToRef(PP, JP, xP.Cy[0]), RP.set(xP.Cy[0].x, xP.Cy[0].y, xP.Cy[0].z, sP)), RP.normalize()
+      static FromUnitVectorsToRef(ee, Qe, je) {
+        let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : le.c;
+        const ae = ie.Dot(ee, Qe) + 1;
+        return ae < Me ? Math.abs(ee.x) > Math.abs(ee.z) ? je.set(-ee.y, ee.x, 0, 0) : je.set(0, -ee.z, ee.y, 0) : (ie.CrossToRef(ee, Qe, Pe.Qf[0]), je.set(Pe.Qf[0].x, Pe.Qf[0].y, Pe.Qf[0].z, ae)), je.normalize()
       }
-      static RotationYawPitchRoll(PP, JP, RP) {
-        const AP = new yP;
-        return yP.RotationYawPitchRollToRef(PP, JP, RP, AP), AP
+      static RotationYawPitchRoll(ee, Qe, je) {
+        const le = new we;
+        return we.RotationYawPitchRollToRef(ee, Qe, je, le), le
       }
-      static RotationYawPitchRollToRef(PP, JP, RP, AP) {
-        const fP = .5 * RP,
-          sP = .5 * JP,
-          SP = .5 * PP,
-          GP = Math.sin(fP),
-          lP = Math.cos(fP),
-          wP = Math.sin(sP),
-          IP = Math.cos(sP),
-          gP = Math.sin(SP),
-          jP = Math.cos(SP);
-        return AP._x = jP * wP * lP + gP * IP * GP, AP._y = gP * IP * lP - jP * wP * GP, AP._z = jP * IP * GP - gP * wP * lP, AP._w = jP * IP * lP + gP * wP * GP, AP._isDirty = !0, AP
+      static RotationYawPitchRollToRef(ee, Qe, je, le) {
+        const Me = .5 * je,
+          ae = .5 * Qe,
+          Re = .5 * ee,
+          ne = Math.sin(Me),
+          Ye = Math.cos(Me),
+          re = Math.sin(ae),
+          oe = Math.cos(ae),
+          Ke = Math.sin(Re),
+          ie = Math.cos(Re);
+        return le._x = ie * re * Ye + Ke * oe * ne, le._y = Ke * oe * Ye - ie * re * ne, le._z = ie * oe * ne - Ke * re * Ye, le._w = ie * oe * Ye + Ke * re * ne, le._isDirty = !0, le
       }
-      static RotationAlphaBetaGamma(PP, JP, RP) {
-        const AP = new yP;
-        return yP.RotationAlphaBetaGammaToRef(PP, JP, RP, AP), AP
+      static RotationAlphaBetaGamma(ee, Qe, je) {
+        const le = new we;
+        return we.RotationAlphaBetaGammaToRef(ee, Qe, je, le), le
       }
-      static RotationAlphaBetaGammaToRef(PP, JP, RP, AP) {
-        const fP = .5 * (RP + PP),
-          sP = .5 * (RP - PP),
-          SP = .5 * JP;
-        return AP._x = Math.cos(sP) * Math.sin(SP), AP._y = Math.sin(sP) * Math.sin(SP), AP._z = Math.sin(fP) * Math.cos(SP), AP._w = Math.cos(fP) * Math.cos(SP), AP._isDirty = !0, AP
+      static RotationAlphaBetaGammaToRef(ee, Qe, je, le) {
+        const Me = .5 * (je + ee),
+          ae = .5 * (je - ee),
+          Re = .5 * Qe;
+        return le._x = Math.cos(ae) * Math.sin(Re), le._y = Math.sin(ae) * Math.sin(Re), le._z = Math.sin(Me) * Math.cos(Re), le._w = Math.cos(Me) * Math.cos(Re), le._isDirty = !0, le
       }
-      static RotationQuaternionFromAxis(PP, JP, RP) {
-        const AP = new yP(0, 0, 0, 0);
-        return yP.RotationQuaternionFromAxisToRef(PP, JP, RP, AP), AP
+      static RotationQuaternionFromAxis(ee, Qe, je) {
+        const le = new we(0, 0, 0, 0);
+        return we.RotationQuaternionFromAxisToRef(ee, Qe, je, le), le
       }
-      static RotationQuaternionFromAxisToRef(PP, JP, RP, AP) {
-        const fP = pP.Matrix[0];
-        return PP = PP.normalizeToRef(pP.Cy[0]), JP = JP.normalizeToRef(pP.Cy[1]), RP = RP.normalizeToRef(pP.Cy[2]), zP.FromXYZAxesToRef(PP, JP, RP, fP), yP.FromRotationMatrixToRef(fP, AP), AP
+      static RotationQuaternionFromAxisToRef(ee, Qe, je, le) {
+        const Me = Ne.Matrix[0];
+        return ee = ee.normalizeToRef(Ne.Qf[0]), Qe = Qe.normalizeToRef(Ne.Qf[1]), je = je.normalizeToRef(Ne.Qf[2]), fe.FromXYZAxesToRef(ee, Qe, je, Me), we.FromRotationMatrixToRef(Me, le), le
       }
-      static FromLookDirectionLH(PP, JP) {
-        const RP = new yP;
-        return yP.FromLookDirectionLHToRef(PP, JP, RP), RP
+      static FromLookDirectionLH(ee, Qe) {
+        const je = new we;
+        return we.FromLookDirectionLHToRef(ee, Qe, je), je
       }
-      static FromLookDirectionLHToRef(PP, JP, RP) {
-        const AP = pP.Matrix[0];
-        return zP.LookDirectionLHToRef(PP, JP, AP), yP.FromRotationMatrixToRef(AP, RP), RP
+      static FromLookDirectionLHToRef(ee, Qe, je) {
+        const le = Ne.Matrix[0];
+        return fe.LookDirectionLHToRef(ee, Qe, le), we.FromRotationMatrixToRef(le, je), je
       }
-      static FromLookDirectionRH(PP, JP) {
-        const RP = new yP;
-        return yP.FromLookDirectionRHToRef(PP, JP, RP), RP
+      static FromLookDirectionRH(ee, Qe) {
+        const je = new we;
+        return we.FromLookDirectionRHToRef(ee, Qe, je), je
       }
-      static FromLookDirectionRHToRef(PP, JP, RP) {
-        const AP = pP.Matrix[0];
-        return zP.LookDirectionRHToRef(PP, JP, AP), yP.FromRotationMatrixToRef(AP, RP)
+      static FromLookDirectionRHToRef(ee, Qe, je) {
+        const le = Ne.Matrix[0];
+        return fe.LookDirectionRHToRef(ee, Qe, le), we.FromRotationMatrixToRef(le, je)
       }
-      static Slerp(PP, JP, RP) {
-        const AP = yP.Identity();
-        return yP.SlerpToRef(PP, JP, RP, AP), AP
+      static Slerp(ee, Qe, je) {
+        const le = we.Identity();
+        return we.SlerpToRef(ee, Qe, je, le), le
       }
-      static SlerpToRef(PP, JP, RP, AP) {
-        let fP, sP, SP = PP._x * JP._x + PP._y * JP._y + PP._z * JP._z + PP._w * JP._w,
-          GP = !1;
-        if (SP < 0 && (GP = !0, SP = -SP), SP > .999999) sP = 1 - RP, fP = GP ? -RP : RP;
+      static SlerpToRef(ee, Qe, je, le) {
+        let Me, ae, Re = ee._x * Qe._x + ee._y * Qe._y + ee._z * Qe._z + ee._w * Qe._w,
+          ne = !1;
+        if (Re < 0 && (ne = !0, Re = -Re), Re > .999999) ae = 1 - je, Me = ne ? -je : je;
         else {
-          const PP = Math.acos(SP),
-            JP = 1 / Math.sin(PP);
-          sP = Math.sin((1 - RP) * PP) * JP, fP = GP ? -Math.sin(RP * PP) * JP : Math.sin(RP * PP) * JP
+          const ee = Math.acos(Re),
+            Qe = 1 / Math.sin(ee);
+          ae = Math.sin((1 - je) * ee) * Qe, Me = ne ? -Math.sin(je * ee) * Qe : Math.sin(je * ee) * Qe
         }
-        return AP._x = sP * PP._x + fP * JP._x, AP._y = sP * PP._y + fP * JP._y, AP._z = sP * PP._z + fP * JP._z, AP._w = sP * PP._w + fP * JP._w, AP._isDirty = !0, AP
+        return le._x = ae * ee._x + Me * Qe._x, le._y = ae * ee._y + Me * Qe._y, le._z = ae * ee._z + Me * Qe._z, le._w = ae * ee._w + Me * Qe._w, le._isDirty = !0, le
       }
-      static Hermite(PP, JP, RP, AP, fP) {
-        const sP = fP * fP,
-          SP = fP * sP,
-          GP = 2 * SP - 3 * sP + 1,
-          lP = -2 * SP + 3 * sP,
-          wP = SP - 2 * sP + fP,
-          IP = SP - sP,
-          gP = PP._x * GP + RP._x * lP + JP._x * wP + AP._x * IP,
-          jP = PP._y * GP + RP._y * lP + JP._y * wP + AP._y * IP,
-          vP = PP._z * GP + RP._z * lP + JP._z * wP + AP._z * IP,
-          zP = PP._w * GP + RP._w * lP + JP._w * wP + AP._w * IP;
-        return new yP(gP, jP, vP, zP)
+      static Hermite(ee, Qe, je, le, Me) {
+        const ae = Me * Me,
+          Re = Me * ae,
+          ne = 2 * Re - 3 * ae + 1,
+          Ye = -2 * Re + 3 * ae,
+          re = Re - 2 * ae + Me,
+          oe = Re - ae,
+          Ke = ee._x * ne + je._x * Ye + Qe._x * re + le._x * oe,
+          ie = ee._y * ne + je._y * Ye + Qe._y * re + le._y * oe,
+          Ae = ee._z * ne + je._z * Ye + Qe._z * re + le._z * oe,
+          fe = ee._w * ne + je._w * Ye + Qe._w * re + le._w * oe;
+        return new we(Ke, ie, Ae, fe)
       }
-      static Hermite1stDerivative(PP, JP, RP, AP, fP) {
-        const sP = new yP;
-        return this.Hermite1stDerivativeToRef(PP, JP, RP, AP, fP, sP), sP
+      static Hermite1stDerivative(ee, Qe, je, le, Me) {
+        const ae = new we;
+        return this.Hermite1stDerivativeToRef(ee, Qe, je, le, Me, ae), ae
       }
-      static Hermite1stDerivativeToRef(PP, JP, RP, AP, fP, sP) {
-        const SP = fP * fP;
-        return sP._x = 6 * (SP - fP) * PP._x + (3 * SP - 4 * fP + 1) * JP._x + 6 * (-SP + fP) * RP._x + (3 * SP - 2 * fP) * AP._x, sP._y = 6 * (SP - fP) * PP._y + (3 * SP - 4 * fP + 1) * JP._y + 6 * (-SP + fP) * RP._y + (3 * SP - 2 * fP) * AP._y, sP._z = 6 * (SP - fP) * PP._z + (3 * SP - 4 * fP + 1) * JP._z + 6 * (-SP + fP) * RP._z + (3 * SP - 2 * fP) * AP._z, sP._w = 6 * (SP - fP) * PP._w + (3 * SP - 4 * fP + 1) * JP._w + 6 * (-SP + fP) * RP._w + (3 * SP - 2 * fP) * AP._w, sP._isDirty = !0, sP
+      static Hermite1stDerivativeToRef(ee, Qe, je, le, Me, ae) {
+        const Re = Me * Me;
+        return ae._x = 6 * (Re - Me) * ee._x + (3 * Re - 4 * Me + 1) * Qe._x + 6 * (-Re + Me) * je._x + (3 * Re - 2 * Me) * le._x, ae._y = 6 * (Re - Me) * ee._y + (3 * Re - 4 * Me + 1) * Qe._y + 6 * (-Re + Me) * je._y + (3 * Re - 2 * Me) * le._y, ae._z = 6 * (Re - Me) * ee._z + (3 * Re - 4 * Me + 1) * Qe._z + 6 * (-Re + Me) * je._z + (3 * Re - 2 * Me) * le._z, ae._w = 6 * (Re - Me) * ee._w + (3 * Re - 4 * Me + 1) * Qe._w + 6 * (-Re + Me) * je._w + (3 * Re - 2 * Me) * le._w, ae._isDirty = !0, ae
       }
-      static Normalize(PP) {
-        const JP = yP.Zero();
-        return yP.NormalizeToRef(PP, JP), JP
+      static Normalize(ee) {
+        const Qe = we.Zero();
+        return we.NormalizeToRef(ee, Qe), Qe
       }
-      static NormalizeToRef(PP, JP) {
-        return PP.normalizeToRef(JP), JP
+      static NormalizeToRef(ee, Qe) {
+        return ee.normalizeToRef(Qe), Qe
       }
-      static Clamp(PP, JP, RP) {
-        const AP = new yP;
-        return yP.ClampToRef(PP, JP, RP, AP), AP
+      static Clamp(ee, Qe, je) {
+        const le = new we;
+        return we.ClampToRef(ee, Qe, je, le), le
       }
-      static ClampToRef(PP, JP, RP, AP) {
-        return AP.nAP((0, GP.Clamp)(PP.x, JP.x, RP.x), (0, GP.Clamp)(PP.y, JP.y, RP.y), (0, GP.Clamp)(PP.z, JP.z, RP.z), (0, GP.Clamp)(PP.w, JP.w, RP.w))
+      static ClampToRef(ee, Qe, je, le) {
+        return le.fle((0, ne.Clamp)(ee.x, Qe.x, je.x), (0, ne.Clamp)(ee.y, Qe.y, je.y), (0, ne.Clamp)(ee.z, Qe.z, je.z), (0, ne.Clamp)(ee.w, Qe.w, je.w))
       }
       static Random() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new yP((0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP))
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new we((0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe))
       }
       static RandomToRef() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).nAP((0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP), (0, GP.RandomRange)(PP, JP))
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).fle((0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe), (0, ne.RandomRange)(ee, Qe))
       }
       static Minimize() {
         throw new ReferenceError("Quaternion.Minimize does not make sense")
@@ -1888,48 +1888,48 @@ export const modules = {
       static Maximize() {
         throw new ReferenceError("Quaternion.Maximize does not make sense")
       }
-      static Distance(PP, JP) {
-        return Math.sqrt(yP.DistanceSquared(PP, JP))
+      static Distance(ee, Qe) {
+        return Math.sqrt(we.DistanceSquared(ee, Qe))
       }
-      static DistanceSquared(PP, JP) {
-        const RP = PP.x - JP.x,
-          AP = PP.y - JP.y,
-          fP = PP.z - JP.z,
-          sP = PP.w - JP.w;
-        return RP * RP + AP * AP + fP * fP + sP * sP
+      static DistanceSquared(ee, Qe) {
+        const je = ee.x - Qe.x,
+          le = ee.y - Qe.y,
+          Me = ee.z - Qe.z,
+          ae = ee.w - Qe.w;
+        return je * je + le * le + Me * Me + ae * ae
       }
-      static Center(PP, JP) {
-        return yP.CenterToRef(PP, JP, yP.Zero())
+      static Center(ee, Qe) {
+        return we.CenterToRef(ee, Qe, we.Zero())
       }
-      static CenterToRef(PP, JP, RP) {
-        return RP.nAP((PP.x + JP.x) / 2, (PP.y + JP.y) / 2, (PP.z + JP.z) / 2, (PP.w + JP.w) / 2)
+      static CenterToRef(ee, Qe, je) {
+        return je.fle((ee.x + Qe.x) / 2, (ee.y + Qe.y) / 2, (ee.z + Qe.z) / 2, (ee.w + Qe.w) / 2)
       }
     }
-    yP._V8PerformanceHack = new yP(.5, .5, .5, .5);
-    class zP {
+    we._V8PerformanceHack = new we(.5, .5, .5, .5);
+    class fe {
       static get Use64Bits() {
-        return sP.e.MatrixUse64Bits
+        return ae.e.MatrixUse64Bits
       }
       get m() {
         return this._m
       }
       markAsUpdated() {
-        this.updateFlag = lP.h._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
+        this.updateFlag = Ye.l._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
       }
-      _updateIdentityStatus(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          AP = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._isIdentity = PP, this._isIdentity3x2 = PP || RP, this._isIdentityDirty = !this._isIdentity && JP, this._isIdentity3x2Dirty = !this._isIdentity3x2 && AP
+      _updateIdentityStatus(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          je = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          le = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this._isIdentity = ee, this._isIdentity3x2 = ee || je, this._isIdentityDirty = !this._isIdentity && Qe, this._isIdentity3x2Dirty = !this._isIdentity3x2 && le
       }
       constructor() {
-        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, sP.e.MatrixTrackPrecisionChange && sP.e.MatrixTrackedMatrices.push(this), this._m = new sP.e.MatrixCurrentType(16), this.markAsUpdated()
+        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, ae.e.MatrixTrackPrecisionChange && ae.e.MatrixTrackedMatrices.push(this), this._m = new ae.e.MatrixCurrentType(16), this.markAsUpdated()
       }
       isIdentity() {
         if (this._isIdentityDirty) {
           this._isIdentityDirty = !1;
-          const PP = this._m;
-          this._isIdentity = 1 === PP[0] && 0 === PP[1] && 0 === PP[2] && 0 === PP[3] && 0 === PP[4] && 1 === PP[5] && 0 === PP[6] && 0 === PP[7] && 0 === PP[8] && 0 === PP[9] && 1 === PP[10] && 0 === PP[11] && 0 === PP[12] && 0 === PP[13] && 0 === PP[14] && 1 === PP[15]
+          const ee = this._m;
+          this._isIdentity = 1 === ee[0] && 0 === ee[1] && 0 === ee[2] && 0 === ee[3] && 0 === ee[4] && 1 === ee[5] && 0 === ee[6] && 0 === ee[7] && 0 === ee[8] && 0 === ee[9] && 1 === ee[10] && 0 === ee[11] && 0 === ee[12] && 0 === ee[13] && 0 === ee[14] && 1 === ee[15]
         }
         return this._isIdentity
       }
@@ -1938,966 +1938,966 @@ export const modules = {
       }
       determinant() {
         if (!0 === this._isIdentity) return 1;
-        const PP = this._m,
-          JP = PP[0],
-          RP = PP[1],
-          AP = PP[2],
-          fP = PP[3],
-          sP = PP[4],
-          SP = PP[5],
-          GP = PP[6],
-          lP = PP[7],
-          wP = PP[8],
-          IP = PP[9],
-          gP = PP[10],
-          jP = PP[11],
-          vP = PP[12],
-          yP = PP[13],
-          zP = PP[14],
-          pP = PP[15],
-          xP = gP * pP - zP * jP,
-          LP = IP * pP - yP * jP,
-          HP = IP * zP - yP * gP,
-          ZP = wP * pP - vP * jP,
-          nP = wP * zP - gP * vP,
-          DP = wP * yP - vP * IP;
-        return JP * +(SP * xP - GP * LP + lP * HP) + RP * -(sP * xP - GP * ZP + lP * nP) + AP * +(sP * LP - SP * ZP + lP * DP) + fP * -(sP * HP - SP * nP + GP * DP)
+        const ee = this._m,
+          Qe = ee[0],
+          je = ee[1],
+          le = ee[2],
+          Me = ee[3],
+          ae = ee[4],
+          Re = ee[5],
+          ne = ee[6],
+          Ye = ee[7],
+          re = ee[8],
+          oe = ee[9],
+          Ke = ee[10],
+          ie = ee[11],
+          Ae = ee[12],
+          we = ee[13],
+          fe = ee[14],
+          Ne = ee[15],
+          Pe = Ke * Ne - fe * ie,
+          me = oe * Ne - we * ie,
+          pe = oe * fe - we * Ke,
+          ce = re * Ne - Ae * ie,
+          ve = re * fe - Ke * Ae,
+          Se = re * we - Ae * oe;
+        return Qe * +(Re * Pe - ne * me + Ye * pe) + je * -(ae * Pe - ne * ce + Ye * ve) + le * +(ae * me - Re * ce + Ye * Se) + Me * -(ae * pe - Re * ve + ne * Se)
       }
       toString() {
         return `{${this.m[0]}, ${this.m[1]}, ${this.m[2]}, ${this.m[3]}\n${this.m[4]}, ${this.m[5]}, ${this.m[6]}, ${this.m[7]}\n${this.m[8]}, ${this.m[9]}, ${this.m[10]}, ${this.m[11]}\n${this.m[12]}, ${this.m[13]}, ${this.m[14]}, ${this.m[15]}}`
       }
       toArray() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (!PP) return this._m;
-        const RP = this._m;
-        for (let AP = 0; AP < 16; AP++) PP[JP + AP] = RP[AP];
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (!ee) return this._m;
+        const je = this._m;
+        for (let le = 0; le < 16; le++) ee[Qe + le] = je[le];
         return this
       }
-      sGP() {
+      XRe() {
         return this._m
       }
-      gg(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return zP.FromArrayToRef(PP, JP, this)
+      wK(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return fe.FromArrayToRef(ee, Qe, this)
       }
-      nAP() {
-        for (var PP = arguments.length, JP = new Array(PP), RP = 0; RP < PP; RP++) JP[RP] = arguments[RP];
-        return zP.FromArrayToRef(JP, 0, this)
+      fle() {
+        for (var ee = arguments.length, Qe = new Array(ee), je = 0; je < ee; je++) Qe[je] = arguments[je];
+        return fe.FromArrayToRef(Qe, 0, this)
       }
       set() {
-        const PP = this._m;
-        for (let JP = 0; JP < 16; JP++) PP[JP] = JP < 0 || arguments.length <= JP ? void 0 : arguments[JP];
+        const ee = this._m;
+        for (let Qe = 0; Qe < 16; Qe++) ee[Qe] = Qe < 0 || arguments.length <= Qe ? void 0 : arguments[Qe];
         return this.markAsUpdated(), this
       }
-      BRP(PP) {
-        const JP = this._m;
-        for (let RP = 0; RP < 16; RP++) JP[RP] = PP;
+      yje(ee) {
+        const Qe = this._m;
+        for (let je = 0; je < 16; je++) Qe[je] = ee;
         return this.markAsUpdated(), this
       }
       invert() {
         return this.invertToRef(this), this
       }
       reset() {
-        return zP.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
+        return fe.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
       }
-      add(PP) {
-        const JP = new zP;
-        return this.addToRef(PP, JP), JP
+      add(ee) {
+        const Qe = new fe;
+        return this.addToRef(ee, Qe), Qe
       }
-      addToRef(PP, JP) {
-        const RP = this._m,
-          AP = JP._m,
-          fP = PP.m;
-        for (let sP = 0; sP < 16; sP++) AP[sP] = RP[sP] + fP[sP];
-        return JP.markAsUpdated(), JP
+      addToRef(ee, Qe) {
+        const je = this._m,
+          le = Qe._m,
+          Me = ee.m;
+        for (let ae = 0; ae < 16; ae++) le[ae] = je[ae] + Me[ae];
+        return Qe.markAsUpdated(), Qe
       }
-      addToSelf(PP) {
-        const JP = this._m,
-          RP = PP.m;
-        return JP[0] += RP[0], JP[1] += RP[1], JP[2] += RP[2], JP[3] += RP[3], JP[4] += RP[4], JP[5] += RP[5], JP[6] += RP[6], JP[7] += RP[7], JP[8] += RP[8], JP[9] += RP[9], JP[10] += RP[10], JP[11] += RP[11], JP[12] += RP[12], JP[13] += RP[13], JP[14] += RP[14], JP[15] += RP[15], this.markAsUpdated(), this
+      addToSelf(ee) {
+        const Qe = this._m,
+          je = ee.m;
+        return Qe[0] += je[0], Qe[1] += je[1], Qe[2] += je[2], Qe[3] += je[3], Qe[4] += je[4], Qe[5] += je[5], Qe[6] += je[6], Qe[7] += je[7], Qe[8] += je[8], Qe[9] += je[9], Qe[10] += je[10], Qe[11] += je[11], Qe[12] += je[12], Qe[13] += je[13], Qe[14] += je[14], Qe[15] += je[15], this.markAsUpdated(), this
       }
-      addInPlace(PP) {
-        const JP = this._m,
-          RP = PP.m;
-        for (let AP = 0; AP < 16; AP++) JP[AP] += RP[AP];
+      addInPlace(ee) {
+        const Qe = this._m,
+          je = ee.m;
+        for (let le = 0; le < 16; le++) Qe[le] += je[le];
         return this.markAsUpdated(), this
       }
       addInPlaceFromFloats() {
-        const PP = this._m;
-        for (let JP = 0; JP < 16; JP++) PP[JP] += JP < 0 || arguments.length <= JP ? void 0 : arguments[JP];
+        const ee = this._m;
+        for (let Qe = 0; Qe < 16; Qe++) ee[Qe] += Qe < 0 || arguments.length <= Qe ? void 0 : arguments[Qe];
         return this.markAsUpdated(), this
       }
-      subtract(PP) {
-        const JP = this._m,
-          RP = PP.m;
-        for (let AP = 0; AP < 16; AP++) JP[AP] -= RP[AP];
+      subtract(ee) {
+        const Qe = this._m,
+          je = ee.m;
+        for (let le = 0; le < 16; le++) Qe[le] -= je[le];
         return this.markAsUpdated(), this
       }
-      subtractToRef(PP, JP) {
-        const RP = this._m,
-          AP = PP.m,
-          fP = JP._m;
-        for (let sP = 0; sP < 16; sP++) fP[sP] = RP[sP] - AP[sP];
-        return JP.markAsUpdated(), JP
+      subtractToRef(ee, Qe) {
+        const je = this._m,
+          le = ee.m,
+          Me = Qe._m;
+        for (let ae = 0; ae < 16; ae++) Me[ae] = je[ae] - le[ae];
+        return Qe.markAsUpdated(), Qe
       }
-      DIP(PP) {
-        const JP = this._m,
-          RP = PP.m;
-        for (let AP = 0; AP < 16; AP++) JP[AP] -= RP[AP];
+      Zre(ee) {
+        const Qe = this._m,
+          je = ee.m;
+        for (let le = 0; le < 16; le++) Qe[le] -= je[le];
         return this.markAsUpdated(), this
       }
       subtractFromFloats() {
-        for (var PP = arguments.length, JP = new Array(PP), RP = 0; RP < PP; RP++) JP[RP] = arguments[RP];
-        return this.subtractFromFloatsToRef(...JP, new zP)
+        for (var ee = arguments.length, Qe = new Array(ee), je = 0; je < ee; je++) Qe[je] = arguments[je];
+        return this.subtractFromFloatsToRef(...Qe, new fe)
       }
       subtractFromFloatsToRef() {
-        for (var PP = arguments.length, JP = new Array(PP), RP = 0; RP < PP; RP++) JP[RP] = arguments[RP];
-        const AP = JP.pop(),
-          fP = this._m,
-          sP = AP._m,
-          SP = JP;
-        for (let GP = 0; GP < 16; GP++) sP[GP] = fP[GP] - SP[GP];
-        return AP.markAsUpdated(), AP
+        for (var ee = arguments.length, Qe = new Array(ee), je = 0; je < ee; je++) Qe[je] = arguments[je];
+        const le = Qe.pop(),
+          Me = this._m,
+          ae = le._m,
+          Re = Qe;
+        for (let ne = 0; ne < 16; ne++) ae[ne] = Me[ne] - Re[ne];
+        return le.markAsUpdated(), le
       }
-      invertToRef(PP) {
-        return !0 === this._isIdentity ? (zP.IdentityToRef(PP), PP) : ((0, lP.e)(this, PP.sGP()) ? PP.markAsUpdated() : PP.Wk(this), PP)
+      invertToRef(ee) {
+        return !0 === this._isIdentity ? (fe.IdentityToRef(ee), ee) : ((0, Ye.h)(this, ee.XRe()) ? ee.markAsUpdated() : ee.fC(this), ee)
       }
-      addAtIndex(PP, JP) {
-        return this._m[PP] += JP, this.markAsUpdated(), this
+      addAtIndex(ee, Qe) {
+        return this._m[ee] += Qe, this.markAsUpdated(), this
       }
-      multiplyAtIndex(PP, JP) {
-        return this._m[PP] *= JP, this.markAsUpdated(), this
+      multiplyAtIndex(ee, Qe) {
+        return this._m[ee] *= Qe, this.markAsUpdated(), this
       }
-      setTranslationFromFloats(PP, JP, RP) {
-        return this._m[12] = PP, this._m[13] = JP, this._m[14] = RP, this.markAsUpdated(), this
+      setTranslationFromFloats(ee, Qe, je) {
+        return this._m[12] = ee, this._m[13] = Qe, this._m[14] = je, this.markAsUpdated(), this
       }
-      addTranslationFromFloats(PP, JP, RP) {
-        return this._m[12] += PP, this._m[13] += JP, this._m[14] += RP, this.markAsUpdated(), this
+      addTranslationFromFloats(ee, Qe, je) {
+        return this._m[12] += ee, this._m[13] += Qe, this._m[14] += je, this.markAsUpdated(), this
       }
-      setTranslation(PP) {
-        return this.setTranslationFromFloats(PP._x, PP._y, PP._z)
+      setTranslation(ee) {
+        return this.setTranslationFromFloats(ee._x, ee._y, ee._z)
       }
       getTranslation() {
-        return new jP(this._m[12], this._m[13], this._m[14])
+        return new ie(this._m[12], this._m[13], this._m[14])
       }
-      getTranslationToRef(PP) {
-        return PP.x = this._m[12], PP.y = this._m[13], PP.z = this._m[14], PP
+      getTranslationToRef(ee) {
+        return ee.x = this._m[12], ee.y = this._m[13], ee.z = this._m[14], ee
       }
       removeRotationAndScaling() {
-        const PP = this.m;
-        return zP.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, PP[12], PP[13], PP[14], PP[15], this), this._updateIdentityStatus(0 === PP[12] && 0 === PP[13] && 0 === PP[14] && 1 === PP[15]), this
+        const ee = this.m;
+        return fe.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, ee[12], ee[13], ee[14], ee[15], this), this._updateIdentityStatus(0 === ee[12] && 0 === ee[13] && 0 === ee[14] && 1 === ee[15]), this
       }
-      Wk(PP) {
-        PP.copyToArray(this._m);
-        const JP = PP;
-        return this.updateFlag = JP.updateFlag, this._updateIdentityStatus(JP._isIdentity, JP._isIdentityDirty, JP._isIdentity3x2, JP._isIdentity3x2Dirty), this
+      fC(ee) {
+        ee.copyToArray(this._m);
+        const Qe = ee;
+        return this.updateFlag = Qe.updateFlag, this._updateIdentityStatus(Qe._isIdentity, Qe._isIdentityDirty, Qe._isIdentity3x2, Qe._isIdentity3x2Dirty), this
       }
-      copyToArray(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return (0, lP.d)(this, PP, JP), this
+      copyToArray(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return (0, Ye.e)(this, ee, Qe), this
       }
-      multiply(PP) {
-        const JP = new zP;
-        return this.multiplyToRef(PP, JP), JP
+      multiply(ee) {
+        const Qe = new fe;
+        return this.multiplyToRef(ee, Qe), Qe
       }
-      multiplyInPlace(PP) {
-        const JP = this._m,
-          RP = PP.m;
-        for (let AP = 0; AP < 16; AP++) JP[AP] *= RP[AP];
+      multiplyInPlace(ee) {
+        const Qe = this._m,
+          je = ee.m;
+        for (let le = 0; le < 16; le++) Qe[le] *= je[le];
         return this.markAsUpdated(), this
       }
       multiplyByFloats() {
-        const PP = this._m;
-        for (let JP = 0; JP < 16; JP++) PP[JP] *= JP < 0 || arguments.length <= JP ? void 0 : arguments[JP];
+        const ee = this._m;
+        for (let Qe = 0; Qe < 16; Qe++) ee[Qe] *= Qe < 0 || arguments.length <= Qe ? void 0 : arguments[Qe];
         return this.markAsUpdated(), this
       }
       multiplyByFloatsToRef() {
-        for (var PP = arguments.length, JP = new Array(PP), RP = 0; RP < PP; RP++) JP[RP] = arguments[RP];
-        const AP = JP.pop(),
-          fP = this._m,
-          sP = AP._m,
-          SP = JP;
-        for (let GP = 0; GP < 16; GP++) sP[GP] = fP[GP] * SP[GP];
-        return AP.markAsUpdated(), AP
+        for (var ee = arguments.length, Qe = new Array(ee), je = 0; je < ee; je++) Qe[je] = arguments[je];
+        const le = Qe.pop(),
+          Me = this._m,
+          ae = le._m,
+          Re = Qe;
+        for (let ne = 0; ne < 16; ne++) ae[ne] = Me[ne] * Re[ne];
+        return le.markAsUpdated(), le
       }
-      multiplyToRef(PP, JP) {
-        return this._isIdentity ? (JP.Wk(PP), JP) : PP._isIdentity ? (JP.Wk(this), JP) : (this.multiplyToArray(PP, JP._m, 0), JP.markAsUpdated(), JP)
+      multiplyToRef(ee, Qe) {
+        return this._isIdentity ? (Qe.fC(ee), Qe) : ee._isIdentity ? (Qe.fC(this), Qe) : (this.multiplyToArray(ee, Qe._m, 0), Qe.markAsUpdated(), Qe)
       }
-      multiplyToArray(PP, JP, RP) {
-        return (0, lP.i)(this, PP, JP, RP), this
+      multiplyToArray(ee, Qe, je) {
+        return (0, Ye.p)(this, ee, Qe, je), this
       }
-      divide(PP) {
-        return this.divideToRef(PP, new zP)
+      divide(ee) {
+        return this.divideToRef(ee, new fe)
       }
-      divideToRef(PP, JP) {
-        const RP = this._m,
-          AP = PP.m,
-          fP = JP._m;
-        for (let sP = 0; sP < 16; sP++) fP[sP] = RP[sP] / AP[sP];
-        return JP.markAsUpdated(), JP
+      divideToRef(ee, Qe) {
+        const je = this._m,
+          le = ee.m,
+          Me = Qe._m;
+        for (let ae = 0; ae < 16; ae++) Me[ae] = je[ae] / le[ae];
+        return Qe.markAsUpdated(), Qe
       }
-      divideInPlace(PP) {
-        const JP = this._m,
-          RP = PP.m;
-        for (let AP = 0; AP < 16; AP++) JP[AP] /= RP[AP];
+      divideInPlace(ee) {
+        const Qe = this._m,
+          je = ee.m;
+        for (let le = 0; le < 16; le++) Qe[le] /= je[le];
         return this.markAsUpdated(), this
       }
-      minimizeInPlace(PP) {
-        const JP = this._m,
-          RP = PP.m;
-        for (let AP = 0; AP < 16; AP++) JP[AP] = Math.min(JP[AP], RP[AP]);
+      minimizeInPlace(ee) {
+        const Qe = this._m,
+          je = ee.m;
+        for (let le = 0; le < 16; le++) Qe[le] = Math.min(Qe[le], je[le]);
         return this.markAsUpdated(), this
       }
       minimizeInPlaceFromFloats() {
-        const PP = this._m;
-        for (let JP = 0; JP < 16; JP++) PP[JP] = Math.min(PP[JP], JP < 0 || arguments.length <= JP ? void 0 : arguments[JP]);
+        const ee = this._m;
+        for (let Qe = 0; Qe < 16; Qe++) ee[Qe] = Math.min(ee[Qe], Qe < 0 || arguments.length <= Qe ? void 0 : arguments[Qe]);
         return this.markAsUpdated(), this
       }
-      maximizeInPlace(PP) {
-        const JP = this._m,
-          RP = PP.m;
-        for (let AP = 0; AP < 16; AP++) JP[AP] = Math.max(JP[AP], RP[AP]);
+      maximizeInPlace(ee) {
+        const Qe = this._m,
+          je = ee.m;
+        for (let le = 0; le < 16; le++) Qe[le] = Math.max(Qe[le], je[le]);
         return this.markAsUpdated(), this
       }
       maximizeInPlaceFromFloats() {
-        const PP = this._m;
-        for (let JP = 0; JP < 16; JP++) PP[JP] = Math.max(PP[JP], JP < 0 || arguments.length <= JP ? void 0 : arguments[JP]);
+        const ee = this._m;
+        for (let Qe = 0; Qe < 16; Qe++) ee[Qe] = Math.max(ee[Qe], Qe < 0 || arguments.length <= Qe ? void 0 : arguments[Qe]);
         return this.markAsUpdated(), this
       }
-      By() {
-        return this.negateToRef(new zP)
+      ci() {
+        return this.negateToRef(new fe)
       }
       negateInPlace() {
-        const PP = this._m;
-        for (let JP = 0; JP < 16; JP++) PP[JP] = -PP[JP];
+        const ee = this._m;
+        for (let Qe = 0; Qe < 16; Qe++) ee[Qe] = -ee[Qe];
         return this.markAsUpdated(), this
       }
-      negateToRef(PP) {
-        const JP = this._m,
-          RP = PP._m;
-        for (let AP = 0; AP < 16; AP++) RP[AP] = -JP[AP];
-        return PP.markAsUpdated(), PP
+      negateToRef(ee) {
+        const Qe = this._m,
+          je = ee._m;
+        for (let le = 0; le < 16; le++) je[le] = -Qe[le];
+        return ee.markAsUpdated(), ee
       }
-      equals(PP) {
-        const JP = PP;
-        if (!JP) return !1;
-        if ((this._isIdentity || JP._isIdentity) && !this._isIdentityDirty && !JP._isIdentityDirty) return this._isIdentity && JP._isIdentity;
-        const RP = this.m,
-          AP = JP.m;
-        return RP[0] === AP[0] && RP[1] === AP[1] && RP[2] === AP[2] && RP[3] === AP[3] && RP[4] === AP[4] && RP[5] === AP[5] && RP[6] === AP[6] && RP[7] === AP[7] && RP[8] === AP[8] && RP[9] === AP[9] && RP[10] === AP[10] && RP[11] === AP[11] && RP[12] === AP[12] && RP[13] === AP[13] && RP[14] === AP[14] && RP[15] === AP[15]
+      equals(ee) {
+        const Qe = ee;
+        if (!Qe) return !1;
+        if ((this._isIdentity || Qe._isIdentity) && !this._isIdentityDirty && !Qe._isIdentityDirty) return this._isIdentity && Qe._isIdentity;
+        const je = this.m,
+          le = Qe.m;
+        return je[0] === le[0] && je[1] === le[1] && je[2] === le[2] && je[3] === le[3] && je[4] === le[4] && je[5] === le[5] && je[6] === le[6] && je[7] === le[7] && je[8] === le[8] && je[9] === le[9] && je[10] === le[10] && je[11] === le[11] && je[12] === le[12] && je[13] === le[13] && je[14] === le[14] && je[15] === le[15]
       }
-      equalsWithEpsilon(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const RP = this._m,
-          AP = PP.m;
-        for (let fP = 0; fP < 16; fP++)
-          if (!(0, GP.WithinEpsilon)(RP[fP], AP[fP], JP)) return !1;
+      equalsWithEpsilon(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const je = this._m,
+          le = ee.m;
+        for (let Me = 0; Me < 16; Me++)
+          if (!(0, ne.WithinEpsilon)(je[Me], le[Me], Qe)) return !1;
         return !0
       }
-      GgP() {
-        const PP = this._m;
-        for (let JP = 0; JP < 16; JP++)
-          if (PP[JP] != (JP < 0 || arguments.length <= JP ? void 0 : arguments[JP])) return !1;
+      qoe() {
+        const ee = this._m;
+        for (let Qe = 0; Qe < 16; Qe++)
+          if (ee[Qe] != (Qe < 0 || arguments.length <= Qe ? void 0 : arguments[Qe])) return !1;
         return !0
       }
       floor() {
-        return this.floorToRef(new zP)
+        return this.floorToRef(new fe)
       }
-      floorToRef(PP) {
-        const JP = this._m,
-          RP = PP._m;
-        for (let AP = 0; AP < 16; AP++) RP[AP] = Math.floor(JP[AP]);
-        return PP.markAsUpdated(), PP
+      floorToRef(ee) {
+        const Qe = this._m,
+          je = ee._m;
+        for (let le = 0; le < 16; le++) je[le] = Math.floor(Qe[le]);
+        return ee.markAsUpdated(), ee
       }
       fract() {
-        return this.fractToRef(new zP)
+        return this.fractToRef(new fe)
       }
-      fractToRef(PP) {
-        const JP = this._m,
-          RP = PP._m;
-        for (let AP = 0; AP < 16; AP++) RP[AP] = JP[AP] - Math.floor(JP[AP]);
-        return PP.markAsUpdated(), PP
+      fractToRef(ee) {
+        const Qe = this._m,
+          je = ee._m;
+        for (let le = 0; le < 16; le++) je[le] = Qe[le] - Math.floor(Qe[le]);
+        return ee.markAsUpdated(), ee
       }
       clone() {
-        const PP = new zP;
-        return PP.Wk(this), PP
+        const ee = new fe;
+        return ee.fC(this), ee
       }
       getClassName() {
         return "Matrix"
       }
       getHashCode() {
-        let PP = IP(this._m[0]);
-        for (let JP = 1; JP < 16; JP++) PP = 397 * PP ^ IP(this._m[JP]);
-        return PP
+        let ee = oe(this._m[0]);
+        for (let Qe = 1; Qe < 16; Qe++) ee = 397 * ee ^ oe(this._m[Qe]);
+        return ee
       }
-      decomposeToTransformNode(PP) {
-        return PP.rotationQuaternion = PP.rotationQuaternion || new yP, this.decompose(PP.rg, PP.rotationQuaternion, PP.position)
+      decomposeToTransformNode(ee) {
+        return ee.rotationQuaternion = ee.rotationQuaternion || new we, this.decompose(ee.JK, ee.rotationQuaternion, ee.position)
       }
-      decompose(PP, JP, RP, AP) {
-        let fP = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        if (this._isIdentity) return RP && RP.BRP(0), PP && PP.BRP(1), JP && JP.nAP(0, 0, 0, 1), !0;
-        const sP = this._m;
-        if (RP && RP.nAP(sP[12], sP[13], sP[14]), (PP = PP || pP.Cy[0]).x = Math.sqrt(sP[0] * sP[0] + sP[1] * sP[1] + sP[2] * sP[2]), PP.y = Math.sqrt(sP[4] * sP[4] + sP[5] * sP[5] + sP[6] * sP[6]), PP.z = Math.sqrt(sP[8] * sP[8] + sP[9] * sP[9] + sP[10] * sP[10]), AP) {
-          const JP = (fP ? AP.absoluteScaling.x : AP.rg.x) < 0 ? -1 : 1,
-            RP = (fP ? AP.absoluteScaling.y : AP.rg.y) < 0 ? -1 : 1,
-            sP = (fP ? AP.absoluteScaling.z : AP.rg.z) < 0 ? -1 : 1;
-          PP.x *= JP, PP.y *= RP, PP.z *= sP
-        } else this.determinant() <= 0 && (PP.y *= -1);
-        if (0 === PP._x || 0 === PP._y || 0 === PP._z) return JP && JP.nAP(0, 0, 0, 1), !1;
-        if (JP) {
-          const RP = 1 / PP._x,
-            AP = 1 / PP._y,
-            fP = 1 / PP._z;
-          zP.FromValuesToRef(sP[0] * RP, sP[1] * RP, sP[2] * RP, 0, sP[4] * AP, sP[5] * AP, sP[6] * AP, 0, sP[8] * fP, sP[9] * fP, sP[10] * fP, 0, 0, 0, 0, 1, pP.Matrix[0]), yP.FromRotationMatrixToRef(pP.Matrix[0], JP)
+      decompose(ee, Qe, je, le) {
+        let Me = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        if (this._isIdentity) return je && je.yje(0), ee && ee.yje(1), Qe && Qe.fle(0, 0, 0, 1), !0;
+        const ae = this._m;
+        if (je && je.fle(ae[12], ae[13], ae[14]), (ee = ee || Ne.Qf[0]).x = Math.sqrt(ae[0] * ae[0] + ae[1] * ae[1] + ae[2] * ae[2]), ee.y = Math.sqrt(ae[4] * ae[4] + ae[5] * ae[5] + ae[6] * ae[6]), ee.z = Math.sqrt(ae[8] * ae[8] + ae[9] * ae[9] + ae[10] * ae[10]), le) {
+          const Qe = (Me ? le.absoluteScaling.x : le.JK.x) < 0 ? -1 : 1,
+            je = (Me ? le.absoluteScaling.y : le.JK.y) < 0 ? -1 : 1,
+            ae = (Me ? le.absoluteScaling.z : le.JK.z) < 0 ? -1 : 1;
+          ee.x *= Qe, ee.y *= je, ee.z *= ae
+        } else this.determinant() <= 0 && (ee.y *= -1);
+        if (0 === ee._x || 0 === ee._y || 0 === ee._z) return Qe && Qe.fle(0, 0, 0, 1), !1;
+        if (Qe) {
+          const je = 1 / ee._x,
+            le = 1 / ee._y,
+            Me = 1 / ee._z;
+          fe.FromValuesToRef(ae[0] * je, ae[1] * je, ae[2] * je, 0, ae[4] * le, ae[5] * le, ae[6] * le, 0, ae[8] * Me, ae[9] * Me, ae[10] * Me, 0, 0, 0, 0, 1, Ne.Matrix[0]), we.FromRotationMatrixToRef(Ne.Matrix[0], Qe)
         }
         return !0
       }
-      getRow(PP) {
-        if (PP < 0 || PP > 3) return null;
-        const JP = 4 * PP;
-        return new vP(this._m[JP + 0], this._m[JP + 1], this._m[JP + 2], this._m[JP + 3])
+      getRow(ee) {
+        if (ee < 0 || ee > 3) return null;
+        const Qe = 4 * ee;
+        return new Ae(this._m[Qe + 0], this._m[Qe + 1], this._m[Qe + 2], this._m[Qe + 3])
       }
-      getRowToRef(PP, JP) {
-        if (PP >= 0 && PP <= 3) {
-          const RP = 4 * PP;
-          JP.x = this._m[RP + 0], JP.y = this._m[RP + 1], JP.z = this._m[RP + 2], JP.w = this._m[RP + 3]
+      getRowToRef(ee, Qe) {
+        if (ee >= 0 && ee <= 3) {
+          const je = 4 * ee;
+          Qe.x = this._m[je + 0], Qe.y = this._m[je + 1], Qe.z = this._m[je + 2], Qe.w = this._m[je + 3]
         }
-        return JP
+        return Qe
       }
-      setRow(PP, JP) {
-        return this.setRowFromFloats(PP, JP.x, JP.y, JP.z, JP.w)
+      setRow(ee, Qe) {
+        return this.setRowFromFloats(ee, Qe.x, Qe.y, Qe.z, Qe.w)
       }
       transpose() {
-        const PP = new zP;
-        return zP.TransposeToRef(this, PP), PP
+        const ee = new fe;
+        return fe.TransposeToRef(this, ee), ee
       }
-      transposeToRef(PP) {
-        return zP.TransposeToRef(this, PP), PP
+      transposeToRef(ee) {
+        return fe.TransposeToRef(this, ee), ee
       }
-      setRowFromFloats(PP, JP, RP, AP, fP) {
-        if (PP < 0 || PP > 3) return this;
-        const sP = 4 * PP;
-        return this._m[sP + 0] = JP, this._m[sP + 1] = RP, this._m[sP + 2] = AP, this._m[sP + 3] = fP, this.markAsUpdated(), this
+      setRowFromFloats(ee, Qe, je, le, Me) {
+        if (ee < 0 || ee > 3) return this;
+        const ae = 4 * ee;
+        return this._m[ae + 0] = Qe, this._m[ae + 1] = je, this._m[ae + 2] = le, this._m[ae + 3] = Me, this.markAsUpdated(), this
       }
-      scale(PP) {
-        const JP = new zP;
-        return this.scaleToRef(PP, JP), JP
+      scale(ee) {
+        const Qe = new fe;
+        return this.scaleToRef(ee, Qe), Qe
       }
-      scaleToRef(PP, JP) {
-        for (let RP = 0; RP < 16; RP++) JP._m[RP] = this._m[RP] * PP;
-        return JP.markAsUpdated(), JP
+      scaleToRef(ee, Qe) {
+        for (let je = 0; je < 16; je++) Qe._m[je] = this._m[je] * ee;
+        return Qe.markAsUpdated(), Qe
       }
-      scaleAndAddToRef(PP, JP) {
-        for (let RP = 0; RP < 16; RP++) JP._m[RP] += this._m[RP] * PP;
-        return JP.markAsUpdated(), JP
+      scaleAndAddToRef(ee, Qe) {
+        for (let je = 0; je < 16; je++) Qe._m[je] += this._m[je] * ee;
+        return Qe.markAsUpdated(), Qe
       }
-      scaleInPlace(PP) {
-        const JP = this._m;
-        for (let RP = 0; RP < 16; RP++) JP[RP] *= PP;
+      scaleInPlace(ee) {
+        const Qe = this._m;
+        for (let je = 0; je < 16; je++) Qe[je] *= ee;
         return this.markAsUpdated(), this
       }
-      toNormalMatrix(PP) {
-        const JP = pP.Matrix[0];
-        this.invertToRef(JP), JP.transposeToRef(PP);
-        const RP = PP._m;
-        return zP.FromValuesToRef(RP[0], RP[1], RP[2], 0, RP[4], RP[5], RP[6], 0, RP[8], RP[9], RP[10], 0, 0, 0, 0, 1, PP), PP
+      toNormalMatrix(ee) {
+        const Qe = Ne.Matrix[0];
+        this.invertToRef(Qe), Qe.transposeToRef(ee);
+        const je = ee._m;
+        return fe.FromValuesToRef(je[0], je[1], je[2], 0, je[4], je[5], je[6], 0, je[8], je[9], je[10], 0, 0, 0, 0, 1, ee), ee
       }
       getRotationMatrix() {
-        const PP = new zP;
-        return this.getRotationMatrixToRef(PP), PP
+        const ee = new fe;
+        return this.getRotationMatrixToRef(ee), ee
       }
-      getRotationMatrixToRef(PP) {
-        const JP = pP.Cy[0];
-        if (!this.decompose(JP)) return zP.IdentityToRef(PP), PP;
-        const RP = this._m,
-          AP = 1 / JP._x,
-          fP = 1 / JP._y,
-          sP = 1 / JP._z;
-        return zP.FromValuesToRef(RP[0] * AP, RP[1] * AP, RP[2] * AP, 0, RP[4] * fP, RP[5] * fP, RP[6] * fP, 0, RP[8] * sP, RP[9] * sP, RP[10] * sP, 0, 0, 0, 0, 1, PP), PP
+      getRotationMatrixToRef(ee) {
+        const Qe = Ne.Qf[0];
+        if (!this.decompose(Qe)) return fe.IdentityToRef(ee), ee;
+        const je = this._m,
+          le = 1 / Qe._x,
+          Me = 1 / Qe._y,
+          ae = 1 / Qe._z;
+        return fe.FromValuesToRef(je[0] * le, je[1] * le, je[2] * le, 0, je[4] * Me, je[5] * Me, je[6] * Me, 0, je[8] * ae, je[9] * ae, je[10] * ae, 0, 0, 0, 0, 1, ee), ee
       }
       toggleModelMatrixHandInPlace() {
-        const PP = this._m;
-        return PP[2] *= -1, PP[6] *= -1, PP[8] *= -1, PP[9] *= -1, PP[14] *= -1, this.markAsUpdated(), this
+        const ee = this._m;
+        return ee[2] *= -1, ee[6] *= -1, ee[8] *= -1, ee[9] *= -1, ee[14] *= -1, this.markAsUpdated(), this
       }
       toggleProjectionMatrixHandInPlace() {
-        const PP = this._m;
-        return PP[8] *= -1, PP[9] *= -1, PP[10] *= -1, PP[11] *= -1, this.markAsUpdated(), this
+        const ee = this._m;
+        return ee[8] *= -1, ee[9] *= -1, ee[10] *= -1, ee[11] *= -1, this.markAsUpdated(), this
       }
       _convertProjectionToHalfZRangeInPlace() {
-        return this.multiplyToRef(LP, this), this
+        return this.multiplyToRef(me, this), this
       }
-      static FromArray(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const RP = new zP;
-        return zP.FromArrayToRef(PP, JP, RP), RP
+      static FromArray(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const je = new fe;
+        return fe.FromArrayToRef(ee, Qe, je), je
       }
-      static FromArrayToRef(PP, JP, RP) {
-        for (let AP = 0; AP < 16; AP++) RP._m[AP] = PP[AP + JP];
-        return RP.markAsUpdated(), RP
+      static FromArrayToRef(ee, Qe, je) {
+        for (let le = 0; le < 16; le++) je._m[le] = ee[le + Qe];
+        return je.markAsUpdated(), je
       }
-      static FromFloat32ArrayToRefScaled(PP, JP, RP, AP) {
-        return AP._m[0] = PP[0 + JP] * RP, AP._m[1] = PP[1 + JP] * RP, AP._m[2] = PP[2 + JP] * RP, AP._m[3] = PP[3 + JP] * RP, AP._m[4] = PP[4 + JP] * RP, AP._m[5] = PP[5 + JP] * RP, AP._m[6] = PP[6 + JP] * RP, AP._m[7] = PP[7 + JP] * RP, AP._m[8] = PP[8 + JP] * RP, AP._m[9] = PP[9 + JP] * RP, AP._m[10] = PP[10 + JP] * RP, AP._m[11] = PP[11 + JP] * RP, AP._m[12] = PP[12 + JP] * RP, AP._m[13] = PP[13 + JP] * RP, AP._m[14] = PP[14 + JP] * RP, AP._m[15] = PP[15 + JP] * RP, AP.markAsUpdated(), AP
+      static FromFloat32ArrayToRefScaled(ee, Qe, je, le) {
+        return le._m[0] = ee[0 + Qe] * je, le._m[1] = ee[1 + Qe] * je, le._m[2] = ee[2 + Qe] * je, le._m[3] = ee[3 + Qe] * je, le._m[4] = ee[4 + Qe] * je, le._m[5] = ee[5 + Qe] * je, le._m[6] = ee[6 + Qe] * je, le._m[7] = ee[7 + Qe] * je, le._m[8] = ee[8 + Qe] * je, le._m[9] = ee[9 + Qe] * je, le._m[10] = ee[10 + Qe] * je, le._m[11] = ee[11 + Qe] * je, le._m[12] = ee[12 + Qe] * je, le._m[13] = ee[13 + Qe] * je, le._m[14] = ee[14 + Qe] * je, le._m[15] = ee[15 + Qe] * je, le.markAsUpdated(), le
       }
       static get IdentityReadOnly() {
-        return zP._IdentityReadOnly
+        return fe._IdentityReadOnly
       }
-      static FromValuesToRef(PP, JP, RP, AP, fP, sP, SP, GP, lP, wP, IP, gP, jP, vP, yP, zP, pP) {
-        const xP = pP._m;
-        xP[0] = PP, xP[1] = JP, xP[2] = RP, xP[3] = AP, xP[4] = fP, xP[5] = sP, xP[6] = SP, xP[7] = GP, xP[8] = lP, xP[9] = wP, xP[10] = IP, xP[11] = gP, xP[12] = jP, xP[13] = vP, xP[14] = yP, xP[15] = zP, pP.markAsUpdated()
+      static FromValuesToRef(ee, Qe, je, le, Me, ae, Re, ne, Ye, re, oe, Ke, ie, Ae, we, fe, Ne) {
+        const Pe = Ne._m;
+        Pe[0] = ee, Pe[1] = Qe, Pe[2] = je, Pe[3] = le, Pe[4] = Me, Pe[5] = ae, Pe[6] = Re, Pe[7] = ne, Pe[8] = Ye, Pe[9] = re, Pe[10] = oe, Pe[11] = Ke, Pe[12] = ie, Pe[13] = Ae, Pe[14] = we, Pe[15] = fe, Ne.markAsUpdated()
       }
-      static FromValues(PP, JP, RP, AP, fP, sP, SP, GP, lP, wP, IP, gP, jP, vP, yP, pP) {
-        const xP = new zP,
-          LP = xP._m;
-        return LP[0] = PP, LP[1] = JP, LP[2] = RP, LP[3] = AP, LP[4] = fP, LP[5] = sP, LP[6] = SP, LP[7] = GP, LP[8] = lP, LP[9] = wP, LP[10] = IP, LP[11] = gP, LP[12] = jP, LP[13] = vP, LP[14] = yP, LP[15] = pP, xP.markAsUpdated(), xP
+      static FromValues(ee, Qe, je, le, Me, ae, Re, ne, Ye, re, oe, Ke, ie, Ae, we, Ne) {
+        const Pe = new fe,
+          me = Pe._m;
+        return me[0] = ee, me[1] = Qe, me[2] = je, me[3] = le, me[4] = Me, me[5] = ae, me[6] = Re, me[7] = ne, me[8] = Ye, me[9] = re, me[10] = oe, me[11] = Ke, me[12] = ie, me[13] = Ae, me[14] = we, me[15] = Ne, Pe.markAsUpdated(), Pe
       }
-      static Compose(PP, JP, RP) {
-        const AP = new zP;
-        return zP.ComposeToRef(PP, JP, RP, AP), AP
+      static Compose(ee, Qe, je) {
+        const le = new fe;
+        return fe.ComposeToRef(ee, Qe, je, le), le
       }
-      static ComposeToRef(PP, JP, RP, AP) {
-        const fP = AP._m,
-          sP = JP._x,
-          SP = JP._y,
-          GP = JP._z,
-          lP = JP._w,
-          wP = sP + sP,
-          IP = SP + SP,
-          gP = GP + GP,
-          jP = sP * wP,
-          vP = sP * IP,
-          yP = sP * gP,
-          zP = SP * IP,
-          pP = SP * gP,
-          xP = GP * gP,
-          LP = lP * wP,
-          HP = lP * IP,
-          ZP = lP * gP,
-          nP = PP._x,
-          DP = PP._y,
-          TP = PP._z;
-        return fP[0] = (1 - (zP + xP)) * nP, fP[1] = (vP + ZP) * nP, fP[2] = (yP - HP) * nP, fP[3] = 0, fP[4] = (vP - ZP) * DP, fP[5] = (1 - (jP + xP)) * DP, fP[6] = (pP + LP) * DP, fP[7] = 0, fP[8] = (yP + HP) * TP, fP[9] = (pP - LP) * TP, fP[10] = (1 - (jP + zP)) * TP, fP[11] = 0, fP[12] = RP._x, fP[13] = RP._y, fP[14] = RP._z, fP[15] = 1, AP.markAsUpdated(), AP
+      static ComposeToRef(ee, Qe, je, le) {
+        const Me = le._m,
+          ae = Qe._x,
+          Re = Qe._y,
+          ne = Qe._z,
+          Ye = Qe._w,
+          re = ae + ae,
+          oe = Re + Re,
+          Ke = ne + ne,
+          ie = ae * re,
+          Ae = ae * oe,
+          we = ae * Ke,
+          fe = Re * oe,
+          Ne = Re * Ke,
+          Pe = ne * Ke,
+          me = Ye * re,
+          pe = Ye * oe,
+          ce = Ye * Ke,
+          ve = ee._x,
+          Se = ee._y,
+          he = ee._z;
+        return Me[0] = (1 - (fe + Pe)) * ve, Me[1] = (Ae + ce) * ve, Me[2] = (we - pe) * ve, Me[3] = 0, Me[4] = (Ae - ce) * Se, Me[5] = (1 - (ie + Pe)) * Se, Me[6] = (Ne + me) * Se, Me[7] = 0, Me[8] = (we + pe) * he, Me[9] = (Ne - me) * he, Me[10] = (1 - (ie + fe)) * he, Me[11] = 0, Me[12] = je._x, Me[13] = je._y, Me[14] = je._z, Me[15] = 1, le.markAsUpdated(), le
       }
       static Identity() {
-        const PP = zP.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
-        return PP._updateIdentityStatus(!0), PP
+        const ee = fe.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+        return ee._updateIdentityStatus(!0), ee
       }
-      static IdentityToRef(PP) {
-        return zP.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, PP), PP._updateIdentityStatus(!0), PP
+      static IdentityToRef(ee) {
+        return fe.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, ee), ee._updateIdentityStatus(!0), ee
       }
       static Zero() {
-        const PP = zP.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
-        return PP._updateIdentityStatus(!1), PP
+        const ee = fe.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+        return ee._updateIdentityStatus(!1), ee
       }
-      static RotationX(PP) {
-        const JP = new zP;
-        return zP.RotationXToRef(PP, JP), JP
+      static RotationX(ee) {
+        const Qe = new fe;
+        return fe.RotationXToRef(ee, Qe), Qe
       }
-      static Invert(PP) {
-        const JP = new zP;
-        return PP.invertToRef(JP), JP
+      static Invert(ee) {
+        const Qe = new fe;
+        return ee.invertToRef(Qe), Qe
       }
-      static RotationXToRef(PP, JP) {
-        const RP = Math.sin(PP),
-          AP = Math.cos(PP);
-        return zP.FromValuesToRef(1, 0, 0, 0, 0, AP, RP, 0, 0, -RP, AP, 0, 0, 0, 0, 1, JP), JP._updateIdentityStatus(1 === AP && 0 === RP), JP
+      static RotationXToRef(ee, Qe) {
+        const je = Math.sin(ee),
+          le = Math.cos(ee);
+        return fe.FromValuesToRef(1, 0, 0, 0, 0, le, je, 0, 0, -je, le, 0, 0, 0, 0, 1, Qe), Qe._updateIdentityStatus(1 === le && 0 === je), Qe
       }
-      static RotationY(PP) {
-        const JP = new zP;
-        return zP.RotationYToRef(PP, JP), JP
+      static RotationY(ee) {
+        const Qe = new fe;
+        return fe.RotationYToRef(ee, Qe), Qe
       }
-      static RotationYToRef(PP, JP) {
-        const RP = Math.sin(PP),
-          AP = Math.cos(PP);
-        return zP.FromValuesToRef(AP, 0, -RP, 0, 0, 1, 0, 0, RP, 0, AP, 0, 0, 0, 0, 1, JP), JP._updateIdentityStatus(1 === AP && 0 === RP), JP
+      static RotationYToRef(ee, Qe) {
+        const je = Math.sin(ee),
+          le = Math.cos(ee);
+        return fe.FromValuesToRef(le, 0, -je, 0, 0, 1, 0, 0, je, 0, le, 0, 0, 0, 0, 1, Qe), Qe._updateIdentityStatus(1 === le && 0 === je), Qe
       }
-      static RotationZ(PP) {
-        const JP = new zP;
-        return zP.RotationZToRef(PP, JP), JP
+      static RotationZ(ee) {
+        const Qe = new fe;
+        return fe.RotationZToRef(ee, Qe), Qe
       }
-      static RotationZToRef(PP, JP) {
-        const RP = Math.sin(PP),
-          AP = Math.cos(PP);
-        return zP.FromValuesToRef(AP, RP, 0, 0, -RP, AP, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, JP), JP._updateIdentityStatus(1 === AP && 0 === RP), JP
+      static RotationZToRef(ee, Qe) {
+        const je = Math.sin(ee),
+          le = Math.cos(ee);
+        return fe.FromValuesToRef(le, je, 0, 0, -je, le, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, Qe), Qe._updateIdentityStatus(1 === le && 0 === je), Qe
       }
-      static RotationAxis(PP, JP) {
-        const RP = new zP;
-        return zP.RotationAxisToRef(PP, JP, RP), RP
+      static RotationAxis(ee, Qe) {
+        const je = new fe;
+        return fe.RotationAxisToRef(ee, Qe, je), je
       }
-      static RotationAxisToRef(PP, JP, RP) {
-        const AP = Math.sin(-JP),
-          fP = Math.cos(-JP),
-          sP = 1 - fP;
-        PP = PP.normalizeToRef(pP.Cy[0]);
-        const SP = RP._m;
-        return SP[0] = PP._x * PP._x * sP + fP, SP[1] = PP._x * PP._y * sP - PP._z * AP, SP[2] = PP._x * PP._z * sP + PP._y * AP, SP[3] = 0, SP[4] = PP._y * PP._x * sP + PP._z * AP, SP[5] = PP._y * PP._y * sP + fP, SP[6] = PP._y * PP._z * sP - PP._x * AP, SP[7] = 0, SP[8] = PP._z * PP._x * sP - PP._y * AP, SP[9] = PP._z * PP._y * sP + PP._x * AP, SP[10] = PP._z * PP._z * sP + fP, SP[11] = 0, SP[12] = 0, SP[13] = 0, SP[14] = 0, SP[15] = 1, RP.markAsUpdated(), RP
+      static RotationAxisToRef(ee, Qe, je) {
+        const le = Math.sin(-Qe),
+          Me = Math.cos(-Qe),
+          ae = 1 - Me;
+        ee = ee.normalizeToRef(Ne.Qf[0]);
+        const Re = je._m;
+        return Re[0] = ee._x * ee._x * ae + Me, Re[1] = ee._x * ee._y * ae - ee._z * le, Re[2] = ee._x * ee._z * ae + ee._y * le, Re[3] = 0, Re[4] = ee._y * ee._x * ae + ee._z * le, Re[5] = ee._y * ee._y * ae + Me, Re[6] = ee._y * ee._z * ae - ee._x * le, Re[7] = 0, Re[8] = ee._z * ee._x * ae - ee._y * le, Re[9] = ee._z * ee._y * ae + ee._x * le, Re[10] = ee._z * ee._z * ae + Me, Re[11] = 0, Re[12] = 0, Re[13] = 0, Re[14] = 0, Re[15] = 1, je.markAsUpdated(), je
       }
-      static RotationAlignToRef(PP, JP, RP) {
-        let fP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const sP = jP.Dot(JP, PP),
-          SP = RP._m;
-        if (sP < -1 + AP.e) SP[0] = -1, SP[1] = 0, SP[2] = 0, SP[3] = 0, SP[4] = 0, SP[5] = fP ? 1 : -1, SP[6] = 0, SP[7] = 0, SP[8] = 0, SP[9] = 0, SP[10] = fP ? -1 : 1, SP[11] = 0;
+      static RotationAlignToRef(ee, Qe, je) {
+        let Me = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const ae = ie.Dot(Qe, ee),
+          Re = je._m;
+        if (ae < -1 + le.c) Re[0] = -1, Re[1] = 0, Re[2] = 0, Re[3] = 0, Re[4] = 0, Re[5] = Me ? 1 : -1, Re[6] = 0, Re[7] = 0, Re[8] = 0, Re[9] = 0, Re[10] = Me ? -1 : 1, Re[11] = 0;
         else {
-          const RP = jP.Cross(JP, PP),
-            AP = 1 / (1 + sP);
-          SP[0] = RP._x * RP._x * AP + sP, SP[1] = RP._y * RP._x * AP - RP._z, SP[2] = RP._z * RP._x * AP + RP._y, SP[3] = 0, SP[4] = RP._x * RP._y * AP + RP._z, SP[5] = RP._y * RP._y * AP + sP, SP[6] = RP._z * RP._y * AP - RP._x, SP[7] = 0, SP[8] = RP._x * RP._z * AP - RP._y, SP[9] = RP._y * RP._z * AP + RP._x, SP[10] = RP._z * RP._z * AP + sP, SP[11] = 0
+          const je = ie.Cross(Qe, ee),
+            le = 1 / (1 + ae);
+          Re[0] = je._x * je._x * le + ae, Re[1] = je._y * je._x * le - je._z, Re[2] = je._z * je._x * le + je._y, Re[3] = 0, Re[4] = je._x * je._y * le + je._z, Re[5] = je._y * je._y * le + ae, Re[6] = je._z * je._y * le - je._x, Re[7] = 0, Re[8] = je._x * je._z * le - je._y, Re[9] = je._y * je._z * le + je._x, Re[10] = je._z * je._z * le + ae, Re[11] = 0
         }
-        return SP[12] = 0, SP[13] = 0, SP[14] = 0, SP[15] = 1, RP.markAsUpdated(), RP
+        return Re[12] = 0, Re[13] = 0, Re[14] = 0, Re[15] = 1, je.markAsUpdated(), je
       }
-      static RotationYawPitchRoll(PP, JP, RP) {
-        const AP = new zP;
-        return zP.RotationYawPitchRollToRef(PP, JP, RP, AP), AP
+      static RotationYawPitchRoll(ee, Qe, je) {
+        const le = new fe;
+        return fe.RotationYawPitchRollToRef(ee, Qe, je, le), le
       }
-      static RotationYawPitchRollToRef(PP, JP, RP, AP) {
-        return yP.RotationYawPitchRollToRef(PP, JP, RP, pP.Quaternion[0]), pP.Quaternion[0].toRotationMatrix(AP), AP
+      static RotationYawPitchRollToRef(ee, Qe, je, le) {
+        return we.RotationYawPitchRollToRef(ee, Qe, je, Ne.Quaternion[0]), Ne.Quaternion[0].toRotationMatrix(le), le
       }
-      static Scaling(PP, JP, RP) {
-        const AP = new zP;
-        return zP.ScalingToRef(PP, JP, RP, AP), AP
+      static Scaling(ee, Qe, je) {
+        const le = new fe;
+        return fe.ScalingToRef(ee, Qe, je, le), le
       }
-      static ScalingToRef(PP, JP, RP, AP) {
-        return zP.FromValuesToRef(PP, 0, 0, 0, 0, JP, 0, 0, 0, 0, RP, 0, 0, 0, 0, 1, AP), AP._updateIdentityStatus(1 === PP && 1 === JP && 1 === RP), AP
+      static ScalingToRef(ee, Qe, je, le) {
+        return fe.FromValuesToRef(ee, 0, 0, 0, 0, Qe, 0, 0, 0, 0, je, 0, 0, 0, 0, 1, le), le._updateIdentityStatus(1 === ee && 1 === Qe && 1 === je), le
       }
-      static Translation(PP, JP, RP) {
-        const AP = new zP;
-        return zP.TranslationToRef(PP, JP, RP, AP), AP
+      static Translation(ee, Qe, je) {
+        const le = new fe;
+        return fe.TranslationToRef(ee, Qe, je, le), le
       }
-      static TranslationToRef(PP, JP, RP, AP) {
-        return zP.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, PP, JP, RP, 1, AP), AP._updateIdentityStatus(0 === PP && 0 === JP && 0 === RP), AP
+      static TranslationToRef(ee, Qe, je, le) {
+        return fe.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, ee, Qe, je, 1, le), le._updateIdentityStatus(0 === ee && 0 === Qe && 0 === je), le
       }
-      static Lerp(PP, JP, RP) {
-        const AP = new zP;
-        return zP.LerpToRef(PP, JP, RP, AP), AP
+      static Lerp(ee, Qe, je) {
+        const le = new fe;
+        return fe.LerpToRef(ee, Qe, je, le), le
       }
-      static LerpToRef(PP, JP, RP, AP) {
-        const fP = AP._m,
-          sP = PP.m,
-          SP = JP.m;
-        for (let GP = 0; GP < 16; GP++) fP[GP] = sP[GP] * (1 - RP) + SP[GP] * RP;
-        return AP.markAsUpdated(), AP
+      static LerpToRef(ee, Qe, je, le) {
+        const Me = le._m,
+          ae = ee.m,
+          Re = Qe.m;
+        for (let ne = 0; ne < 16; ne++) Me[ne] = ae[ne] * (1 - je) + Re[ne] * je;
+        return le.markAsUpdated(), le
       }
-      static DecomposeLerp(PP, JP, RP) {
-        const AP = new zP;
-        return zP.DecomposeLerpToRef(PP, JP, RP, AP), AP
+      static DecomposeLerp(ee, Qe, je) {
+        const le = new fe;
+        return fe.DecomposeLerpToRef(ee, Qe, je, le), le
       }
-      static DecomposeLerpToRef(PP, JP, RP, AP) {
-        const fP = pP.Cy[0],
-          sP = pP.Quaternion[0],
-          SP = pP.Cy[1];
-        PP.decompose(fP, sP, SP);
-        const GP = pP.Cy[2],
-          lP = pP.Quaternion[1],
-          wP = pP.Cy[3];
-        JP.decompose(GP, lP, wP);
-        const IP = pP.Cy[4];
-        jP.LerpToRef(fP, GP, RP, IP);
-        const gP = pP.Quaternion[2];
-        yP.SlerpToRef(sP, lP, RP, gP);
-        const vP = pP.Cy[5];
-        return jP.LerpToRef(SP, wP, RP, vP), zP.ComposeToRef(IP, gP, vP, AP), AP
+      static DecomposeLerpToRef(ee, Qe, je, le) {
+        const Me = Ne.Qf[0],
+          ae = Ne.Quaternion[0],
+          Re = Ne.Qf[1];
+        ee.decompose(Me, ae, Re);
+        const ne = Ne.Qf[2],
+          Ye = Ne.Quaternion[1],
+          re = Ne.Qf[3];
+        Qe.decompose(ne, Ye, re);
+        const oe = Ne.Qf[4];
+        ie.LerpToRef(Me, ne, je, oe);
+        const Ke = Ne.Quaternion[2];
+        we.SlerpToRef(ae, Ye, je, Ke);
+        const Ae = Ne.Qf[5];
+        return ie.LerpToRef(Re, re, je, Ae), fe.ComposeToRef(oe, Ke, Ae, le), le
       }
-      static LookAtLH(PP, JP, RP) {
-        const AP = new zP;
-        return zP.LookAtLHToRef(PP, JP, RP, AP), AP
+      static LookAtLH(ee, Qe, je) {
+        const le = new fe;
+        return fe.LookAtLHToRef(ee, Qe, je, le), le
       }
-      static LookAtLHToRef(PP, JP, RP, AP) {
-        const fP = pP.Cy[0],
-          sP = pP.Cy[1],
-          SP = pP.Cy[2];
-        JP.subtractToRef(PP, SP), SP.normalize(), jP.CrossToRef(RP, SP, fP);
-        const GP = fP.lengthSquared();
-        0 === GP ? fP.x = 1 : fP.normalizeFromLength(Math.sqrt(GP)), jP.CrossToRef(SP, fP, sP), sP.normalize();
-        const lP = -jP.Dot(fP, PP),
-          wP = -jP.Dot(sP, PP),
-          IP = -jP.Dot(SP, PP);
-        return zP.FromValuesToRef(fP._x, sP._x, SP._x, 0, fP._y, sP._y, SP._y, 0, fP._z, sP._z, SP._z, 0, lP, wP, IP, 1, AP), AP
+      static LookAtLHToRef(ee, Qe, je, le) {
+        const Me = Ne.Qf[0],
+          ae = Ne.Qf[1],
+          Re = Ne.Qf[2];
+        Qe.subtractToRef(ee, Re), Re.normalize(), ie.CrossToRef(je, Re, Me);
+        const ne = Me.lengthSquared();
+        0 === ne ? Me.x = 1 : Me.normalizeFromLength(Math.sqrt(ne)), ie.CrossToRef(Re, Me, ae), ae.normalize();
+        const Ye = -ie.Dot(Me, ee),
+          re = -ie.Dot(ae, ee),
+          oe = -ie.Dot(Re, ee);
+        return fe.FromValuesToRef(Me._x, ae._x, Re._x, 0, Me._y, ae._y, Re._y, 0, Me._z, ae._z, Re._z, 0, Ye, re, oe, 1, le), le
       }
-      static LookAtRH(PP, JP, RP) {
-        const AP = new zP;
-        return zP.LookAtRHToRef(PP, JP, RP, AP), AP
+      static LookAtRH(ee, Qe, je) {
+        const le = new fe;
+        return fe.LookAtRHToRef(ee, Qe, je, le), le
       }
-      static LookAtRHToRef(PP, JP, RP, AP) {
-        const fP = pP.Cy[0],
-          sP = pP.Cy[1],
-          SP = pP.Cy[2];
-        PP.subtractToRef(JP, SP), SP.normalize(), jP.CrossToRef(RP, SP, fP);
-        const GP = fP.lengthSquared();
-        0 === GP ? fP.x = 1 : fP.normalizeFromLength(Math.sqrt(GP)), jP.CrossToRef(SP, fP, sP), sP.normalize();
-        const lP = -jP.Dot(fP, PP),
-          wP = -jP.Dot(sP, PP),
-          IP = -jP.Dot(SP, PP);
-        return zP.FromValuesToRef(fP._x, sP._x, SP._x, 0, fP._y, sP._y, SP._y, 0, fP._z, sP._z, SP._z, 0, lP, wP, IP, 1, AP), AP
+      static LookAtRHToRef(ee, Qe, je, le) {
+        const Me = Ne.Qf[0],
+          ae = Ne.Qf[1],
+          Re = Ne.Qf[2];
+        ee.subtractToRef(Qe, Re), Re.normalize(), ie.CrossToRef(je, Re, Me);
+        const ne = Me.lengthSquared();
+        0 === ne ? Me.x = 1 : Me.normalizeFromLength(Math.sqrt(ne)), ie.CrossToRef(Re, Me, ae), ae.normalize();
+        const Ye = -ie.Dot(Me, ee),
+          re = -ie.Dot(ae, ee),
+          oe = -ie.Dot(Re, ee);
+        return fe.FromValuesToRef(Me._x, ae._x, Re._x, 0, Me._y, ae._y, Re._y, 0, Me._z, ae._z, Re._z, 0, Ye, re, oe, 1, le), le
       }
-      static LookDirectionLH(PP, JP) {
-        const RP = new zP;
-        return zP.LookDirectionLHToRef(PP, JP, RP), RP
+      static LookDirectionLH(ee, Qe) {
+        const je = new fe;
+        return fe.LookDirectionLHToRef(ee, Qe, je), je
       }
-      static LookDirectionLHToRef(PP, JP, RP) {
-        const AP = pP.Cy[0];
-        AP.Wk(PP), AP.scaleInPlace(-1);
-        const fP = pP.Cy[1];
-        return jP.CrossToRef(JP, AP, fP), zP.FromValuesToRef(fP._x, fP._y, fP._z, 0, JP._x, JP._y, JP._z, 0, AP._x, AP._y, AP._z, 0, 0, 0, 0, 1, RP), RP
+      static LookDirectionLHToRef(ee, Qe, je) {
+        const le = Ne.Qf[0];
+        le.fC(ee), le.scaleInPlace(-1);
+        const Me = Ne.Qf[1];
+        return ie.CrossToRef(Qe, le, Me), fe.FromValuesToRef(Me._x, Me._y, Me._z, 0, Qe._x, Qe._y, Qe._z, 0, le._x, le._y, le._z, 0, 0, 0, 0, 1, je), je
       }
-      static LookDirectionRH(PP, JP) {
-        const RP = new zP;
-        return zP.LookDirectionRHToRef(PP, JP, RP), RP
+      static LookDirectionRH(ee, Qe) {
+        const je = new fe;
+        return fe.LookDirectionRHToRef(ee, Qe, je), je
       }
-      static LookDirectionRHToRef(PP, JP, RP) {
-        const AP = pP.Cy[2];
-        return jP.CrossToRef(JP, PP, AP), zP.FromValuesToRef(AP._x, AP._y, AP._z, 0, JP._x, JP._y, JP._z, 0, PP._x, PP._y, PP._z, 0, 0, 0, 0, 1, RP), RP
+      static LookDirectionRHToRef(ee, Qe, je) {
+        const le = Ne.Qf[2];
+        return ie.CrossToRef(Qe, ee, le), fe.FromValuesToRef(le._x, le._y, le._z, 0, Qe._x, Qe._y, Qe._z, 0, ee._x, ee._y, ee._z, 0, 0, 0, 0, 1, je), je
       }
-      static OrthoLH(PP, JP, RP, AP, fP) {
-        const sP = new zP;
-        return zP.OrthoLHToRef(PP, JP, RP, AP, sP, fP), sP
+      static OrthoLH(ee, Qe, je, le, Me) {
+        const ae = new fe;
+        return fe.OrthoLHToRef(ee, Qe, je, le, ae, Me), ae
       }
-      static OrthoLHToRef(PP, JP, RP, AP, fP, sP) {
-        const SP = 2 / PP,
-          GP = 2 / JP,
-          lP = 2 / (AP - RP),
-          wP = -(AP + RP) / (AP - RP);
-        return zP.FromValuesToRef(SP, 0, 0, 0, 0, GP, 0, 0, 0, 0, lP, 0, 0, 0, wP, 1, fP), sP && fP.multiplyToRef(LP, fP), fP._updateIdentityStatus(1 === SP && 1 === GP && 1 === lP && 0 === wP), fP
+      static OrthoLHToRef(ee, Qe, je, le, Me, ae) {
+        const Re = 2 / ee,
+          ne = 2 / Qe,
+          Ye = 2 / (le - je),
+          re = -(le + je) / (le - je);
+        return fe.FromValuesToRef(Re, 0, 0, 0, 0, ne, 0, 0, 0, 0, Ye, 0, 0, 0, re, 1, Me), ae && Me.multiplyToRef(me, Me), Me._updateIdentityStatus(1 === Re && 1 === ne && 1 === Ye && 0 === re), Me
       }
-      static OrthoOffCenterLH(PP, JP, RP, AP, fP, sP, SP) {
-        const GP = new zP;
-        return zP.OrthoOffCenterLHToRef(PP, JP, RP, AP, fP, sP, GP, SP), GP
+      static OrthoOffCenterLH(ee, Qe, je, le, Me, ae, Re) {
+        const ne = new fe;
+        return fe.OrthoOffCenterLHToRef(ee, Qe, je, le, Me, ae, ne, Re), ne
       }
-      static OrthoOffCenterLHToRef(PP, JP, RP, AP, fP, sP, SP, GP) {
-        const lP = 2 / (JP - PP),
-          wP = 2 / (AP - RP),
-          IP = 2 / (sP - fP),
-          gP = -(sP + fP) / (sP - fP),
-          jP = (PP + JP) / (PP - JP),
-          vP = (AP + RP) / (RP - AP);
-        return zP.FromValuesToRef(lP, 0, 0, 0, 0, wP, 0, 0, 0, 0, IP, 0, jP, vP, gP, 1, SP), GP && SP.multiplyToRef(LP, SP), SP.markAsUpdated(), SP
+      static OrthoOffCenterLHToRef(ee, Qe, je, le, Me, ae, Re, ne) {
+        const Ye = 2 / (Qe - ee),
+          re = 2 / (le - je),
+          oe = 2 / (ae - Me),
+          Ke = -(ae + Me) / (ae - Me),
+          ie = (ee + Qe) / (ee - Qe),
+          Ae = (le + je) / (je - le);
+        return fe.FromValuesToRef(Ye, 0, 0, 0, 0, re, 0, 0, 0, 0, oe, 0, ie, Ae, Ke, 1, Re), ne && Re.multiplyToRef(me, Re), Re.markAsUpdated(), Re
       }
-      static ObliqueOffCenterLHToRef(PP, JP, RP, AP, fP, sP, SP, GP, lP, wP, IP) {
-        const gP = -SP * Math.cos(GP),
-          jP = -SP * Math.sin(GP);
-        return zP.TranslationToRef(0, 0, -lP, pP.Matrix[1]), zP.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, gP, jP, 1, 0, 0, 0, 0, 1, pP.Matrix[0]), pP.Matrix[1].multiplyToRef(pP.Matrix[0], pP.Matrix[0]), zP.TranslationToRef(0, 0, lP, pP.Matrix[1]), pP.Matrix[0].multiplyToRef(pP.Matrix[1], pP.Matrix[0]), zP.OrthoOffCenterLHToRef(PP, JP, RP, AP, fP, sP, wP, IP), pP.Matrix[0].multiplyToRef(wP, wP), wP
+      static ObliqueOffCenterLHToRef(ee, Qe, je, le, Me, ae, Re, ne, Ye, re, oe) {
+        const Ke = -Re * Math.cos(ne),
+          ie = -Re * Math.sin(ne);
+        return fe.TranslationToRef(0, 0, -Ye, Ne.Matrix[1]), fe.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, Ke, ie, 1, 0, 0, 0, 0, 1, Ne.Matrix[0]), Ne.Matrix[1].multiplyToRef(Ne.Matrix[0], Ne.Matrix[0]), fe.TranslationToRef(0, 0, Ye, Ne.Matrix[1]), Ne.Matrix[0].multiplyToRef(Ne.Matrix[1], Ne.Matrix[0]), fe.OrthoOffCenterLHToRef(ee, Qe, je, le, Me, ae, re, oe), Ne.Matrix[0].multiplyToRef(re, re), re
       }
-      static OrthoOffCenterRH(PP, JP, RP, AP, fP, sP, SP) {
-        const GP = new zP;
-        return zP.OrthoOffCenterRHToRef(PP, JP, RP, AP, fP, sP, GP, SP), GP
+      static OrthoOffCenterRH(ee, Qe, je, le, Me, ae, Re) {
+        const ne = new fe;
+        return fe.OrthoOffCenterRHToRef(ee, Qe, je, le, Me, ae, ne, Re), ne
       }
-      static OrthoOffCenterRHToRef(PP, JP, RP, AP, fP, sP, SP, GP) {
-        return zP.OrthoOffCenterLHToRef(PP, JP, RP, AP, fP, sP, SP, GP), SP._m[10] *= -1, SP
+      static OrthoOffCenterRHToRef(ee, Qe, je, le, Me, ae, Re, ne) {
+        return fe.OrthoOffCenterLHToRef(ee, Qe, je, le, Me, ae, Re, ne), Re._m[10] *= -1, Re
       }
-      static ObliqueOffCenterRHToRef(PP, JP, RP, AP, fP, sP, SP, GP, lP, wP, IP) {
-        const gP = SP * Math.cos(GP),
-          jP = SP * Math.sin(GP);
-        return zP.TranslationToRef(0, 0, lP, pP.Matrix[1]), zP.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, gP, jP, 1, 0, 0, 0, 0, 1, pP.Matrix[0]), pP.Matrix[1].multiplyToRef(pP.Matrix[0], pP.Matrix[0]), zP.TranslationToRef(0, 0, -lP, pP.Matrix[1]), pP.Matrix[0].multiplyToRef(pP.Matrix[1], pP.Matrix[0]), zP.OrthoOffCenterRHToRef(PP, JP, RP, AP, fP, sP, wP, IP), pP.Matrix[0].multiplyToRef(wP, wP), wP
+      static ObliqueOffCenterRHToRef(ee, Qe, je, le, Me, ae, Re, ne, Ye, re, oe) {
+        const Ke = Re * Math.cos(ne),
+          ie = Re * Math.sin(ne);
+        return fe.TranslationToRef(0, 0, Ye, Ne.Matrix[1]), fe.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, Ke, ie, 1, 0, 0, 0, 0, 1, Ne.Matrix[0]), Ne.Matrix[1].multiplyToRef(Ne.Matrix[0], Ne.Matrix[0]), fe.TranslationToRef(0, 0, -Ye, Ne.Matrix[1]), Ne.Matrix[0].multiplyToRef(Ne.Matrix[1], Ne.Matrix[0]), fe.OrthoOffCenterRHToRef(ee, Qe, je, le, Me, ae, re, oe), Ne.Matrix[0].multiplyToRef(re, re), re
       }
-      static PerspectiveLH(PP, JP, RP, AP, fP) {
-        let sP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        const SP = new zP,
-          GP = 2 * RP / PP,
-          lP = 2 * RP / JP,
-          wP = (AP + RP) / (AP - RP),
-          IP = -2 * AP * RP / (AP - RP),
-          gP = Math.tan(sP);
-        return zP.FromValuesToRef(GP, 0, 0, 0, 0, lP, 0, gP, 0, 0, wP, 1, 0, 0, IP, 0, SP), fP && SP.multiplyToRef(LP, SP), SP._updateIdentityStatus(!1), SP
+      static PerspectiveLH(ee, Qe, je, le, Me) {
+        let ae = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const Re = new fe,
+          ne = 2 * je / ee,
+          Ye = 2 * je / Qe,
+          re = (le + je) / (le - je),
+          oe = -2 * le * je / (le - je),
+          Ke = Math.tan(ae);
+        return fe.FromValuesToRef(ne, 0, 0, 0, 0, Ye, 0, Ke, 0, 0, re, 1, 0, 0, oe, 0, Re), Me && Re.multiplyToRef(me, Re), Re._updateIdentityStatus(!1), Re
       }
-      static PerspectiveFovLH(PP, JP, RP, AP, fP) {
-        let sP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          SP = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const GP = new zP;
-        return zP.PerspectiveFovLHToRef(PP, JP, RP, AP, GP, !0, fP, sP, SP), GP
+      static PerspectiveFovLH(ee, Qe, je, le, Me) {
+        let ae = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          Re = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const ne = new fe;
+        return fe.PerspectiveFovLHToRef(ee, Qe, je, le, ne, !0, Me, ae, Re), ne
       }
-      static PerspectiveFovLHToRef(PP, JP, RP, AP, fP) {
-        let sP = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          SP = arguments.length > 6 ? arguments[6] : void 0,
-          GP = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          lP = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const wP = RP,
-          IP = AP,
-          gP = 1 / Math.tan(.5 * PP),
-          jP = sP ? gP / JP : gP,
-          vP = sP ? gP : gP * JP,
-          yP = lP && 0 === wP ? -1 : 0 !== IP ? (IP + wP) / (IP - wP) : 1,
-          pP = lP && 0 === wP ? 2 * IP : 0 !== IP ? -2 * IP * wP / (IP - wP) : -2 * wP,
-          xP = Math.tan(GP);
-        return zP.FromValuesToRef(jP, 0, 0, 0, 0, vP, 0, xP, 0, 0, yP, 1, 0, 0, pP, 0, fP), SP && fP.multiplyToRef(LP, fP), fP._updateIdentityStatus(!1), fP
+      static PerspectiveFovLHToRef(ee, Qe, je, le, Me) {
+        let ae = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Re = arguments.length > 6 ? arguments[6] : void 0,
+          ne = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          Ye = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const re = je,
+          oe = le,
+          Ke = 1 / Math.tan(.5 * ee),
+          ie = ae ? Ke / Qe : Ke,
+          Ae = ae ? Ke : Ke * Qe,
+          we = Ye && 0 === re ? -1 : 0 !== oe ? (oe + re) / (oe - re) : 1,
+          Ne = Ye && 0 === re ? 2 * oe : 0 !== oe ? -2 * oe * re / (oe - re) : -2 * re,
+          Pe = Math.tan(ne);
+        return fe.FromValuesToRef(ie, 0, 0, 0, 0, Ae, 0, Pe, 0, 0, we, 1, 0, 0, Ne, 0, Me), Re && Me.multiplyToRef(me, Me), Me._updateIdentityStatus(!1), Me
       }
-      static PerspectiveFovReverseLHToRef(PP, JP, RP, AP, fP) {
-        let sP = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          SP = arguments.length > 6 ? arguments[6] : void 0,
-          GP = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const lP = 1 / Math.tan(.5 * PP),
-          wP = sP ? lP / JP : lP,
-          IP = sP ? lP : lP * JP,
-          gP = Math.tan(GP);
-        return zP.FromValuesToRef(wP, 0, 0, 0, 0, IP, 0, gP, 0, 0, -RP, 1, 0, 0, 1, 0, fP), SP && fP.multiplyToRef(LP, fP), fP._updateIdentityStatus(!1), fP
+      static PerspectiveFovReverseLHToRef(ee, Qe, je, le, Me) {
+        let ae = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Re = arguments.length > 6 ? arguments[6] : void 0,
+          ne = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const Ye = 1 / Math.tan(.5 * ee),
+          re = ae ? Ye / Qe : Ye,
+          oe = ae ? Ye : Ye * Qe,
+          Ke = Math.tan(ne);
+        return fe.FromValuesToRef(re, 0, 0, 0, 0, oe, 0, Ke, 0, 0, -je, 1, 0, 0, 1, 0, Me), Re && Me.multiplyToRef(me, Me), Me._updateIdentityStatus(!1), Me
       }
-      static PerspectiveFovRH(PP, JP, RP, AP, fP) {
-        let sP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          SP = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const GP = new zP;
-        return zP.PerspectiveFovRHToRef(PP, JP, RP, AP, GP, !0, fP, sP, SP), GP
+      static PerspectiveFovRH(ee, Qe, je, le, Me) {
+        let ae = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          Re = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const ne = new fe;
+        return fe.PerspectiveFovRHToRef(ee, Qe, je, le, ne, !0, Me, ae, Re), ne
       }
-      static PerspectiveFovRHToRef(PP, JP, RP, AP, fP) {
-        let sP = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          SP = arguments.length > 6 ? arguments[6] : void 0,
-          GP = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          lP = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const wP = RP,
-          IP = AP,
-          gP = 1 / Math.tan(.5 * PP),
-          jP = sP ? gP / JP : gP,
-          vP = sP ? gP : gP * JP,
-          yP = lP && 0 === wP ? 1 : 0 !== IP ? -(IP + wP) / (IP - wP) : -1,
-          pP = lP && 0 === wP ? 2 * IP : 0 !== IP ? -2 * IP * wP / (IP - wP) : -2 * wP,
-          xP = Math.tan(GP);
-        return zP.FromValuesToRef(jP, 0, 0, 0, 0, vP, 0, xP, 0, 0, yP, -1, 0, 0, pP, 0, fP), SP && fP.multiplyToRef(LP, fP), fP._updateIdentityStatus(!1), fP
+      static PerspectiveFovRHToRef(ee, Qe, je, le, Me) {
+        let ae = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Re = arguments.length > 6 ? arguments[6] : void 0,
+          ne = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          Ye = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const re = je,
+          oe = le,
+          Ke = 1 / Math.tan(.5 * ee),
+          ie = ae ? Ke / Qe : Ke,
+          Ae = ae ? Ke : Ke * Qe,
+          we = Ye && 0 === re ? 1 : 0 !== oe ? -(oe + re) / (oe - re) : -1,
+          Ne = Ye && 0 === re ? 2 * oe : 0 !== oe ? -2 * oe * re / (oe - re) : -2 * re,
+          Pe = Math.tan(ne);
+        return fe.FromValuesToRef(ie, 0, 0, 0, 0, Ae, 0, Pe, 0, 0, we, -1, 0, 0, Ne, 0, Me), Re && Me.multiplyToRef(me, Me), Me._updateIdentityStatus(!1), Me
       }
-      static PerspectiveFovReverseRHToRef(PP, JP, RP, AP, fP) {
-        let sP = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          SP = arguments.length > 6 ? arguments[6] : void 0,
-          GP = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const lP = 1 / Math.tan(.5 * PP),
-          wP = sP ? lP / JP : lP,
-          IP = sP ? lP : lP * JP,
-          gP = Math.tan(GP);
-        return zP.FromValuesToRef(wP, 0, 0, 0, 0, IP, 0, gP, 0, 0, -RP, -1, 0, 0, -1, 0, fP), SP && fP.multiplyToRef(LP, fP), fP._updateIdentityStatus(!1), fP
+      static PerspectiveFovReverseRHToRef(ee, Qe, je, le, Me) {
+        let ae = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Re = arguments.length > 6 ? arguments[6] : void 0,
+          ne = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const Ye = 1 / Math.tan(.5 * ee),
+          re = ae ? Ye / Qe : Ye,
+          oe = ae ? Ye : Ye * Qe,
+          Ke = Math.tan(ne);
+        return fe.FromValuesToRef(re, 0, 0, 0, 0, oe, 0, Ke, 0, 0, -je, -1, 0, 0, -1, 0, Me), Re && Me.multiplyToRef(me, Me), Me._updateIdentityStatus(!1), Me
       }
-      static GetFinalMatrix(PP, JP, RP, AP, fP, sP) {
-        const SP = PP.width,
-          GP = PP.height,
-          lP = PP.x,
-          wP = PP.y,
-          IP = zP.FromValues(SP / 2, 0, 0, 0, 0, -GP / 2, 0, 0, 0, 0, sP - fP, 0, lP + SP / 2, GP / 2 + wP, fP, 1),
-          gP = new zP;
-        return JP.multiplyToRef(RP, gP), gP.multiplyToRef(AP, gP), gP.multiplyToRef(IP, gP)
+      static GetFinalMatrix(ee, Qe, je, le, Me, ae) {
+        const Re = ee.width,
+          ne = ee.height,
+          Ye = ee.x,
+          re = ee.y,
+          oe = fe.FromValues(Re / 2, 0, 0, 0, 0, -ne / 2, 0, 0, 0, 0, ae - Me, 0, Ye + Re / 2, ne / 2 + re, Me, 1),
+          Ke = new fe;
+        return Qe.multiplyToRef(je, Ke), Ke.multiplyToRef(le, Ke), Ke.multiplyToRef(oe, Ke)
       }
-      static GetAsMatrix2x2(PP) {
-        const JP = PP.m,
-          RP = [JP[0], JP[1], JP[4], JP[5]];
-        return sP.e.MatrixUse64Bits ? RP : new Float32Array(RP)
+      static GetAsMatrix2x2(ee) {
+        const Qe = ee.m,
+          je = [Qe[0], Qe[1], Qe[4], Qe[5]];
+        return ae.e.MatrixUse64Bits ? je : new Float32Array(je)
       }
-      static GetAsMatrix3x3(PP) {
-        const JP = PP.m,
-          RP = [JP[0], JP[1], JP[2], JP[4], JP[5], JP[6], JP[8], JP[9], JP[10]];
-        return sP.e.MatrixUse64Bits ? RP : new Float32Array(RP)
+      static GetAsMatrix3x3(ee) {
+        const Qe = ee.m,
+          je = [Qe[0], Qe[1], Qe[2], Qe[4], Qe[5], Qe[6], Qe[8], Qe[9], Qe[10]];
+        return ae.e.MatrixUse64Bits ? je : new Float32Array(je)
       }
-      static Transpose(PP) {
-        const JP = new zP;
-        return zP.TransposeToRef(PP, JP), JP
+      static Transpose(ee) {
+        const Qe = new fe;
+        return fe.TransposeToRef(ee, Qe), Qe
       }
-      static TransposeToRef(PP, JP) {
-        const RP = PP.m,
-          AP = RP[0],
-          fP = RP[4],
-          sP = RP[8],
-          SP = RP[12],
-          GP = RP[1],
-          lP = RP[5],
-          wP = RP[9],
-          IP = RP[13],
-          gP = RP[2],
-          jP = RP[6],
-          vP = RP[10],
-          yP = RP[14],
-          zP = RP[3],
-          pP = RP[7],
-          xP = RP[11],
-          LP = RP[15],
-          HP = JP._m;
-        return HP[0] = AP, HP[1] = fP, HP[2] = sP, HP[3] = SP, HP[4] = GP, HP[5] = lP, HP[6] = wP, HP[7] = IP, HP[8] = gP, HP[9] = jP, HP[10] = vP, HP[11] = yP, HP[12] = zP, HP[13] = pP, HP[14] = xP, HP[15] = LP, JP.markAsUpdated(), JP._updateIdentityStatus(PP._isIdentity, PP._isIdentityDirty), JP
+      static TransposeToRef(ee, Qe) {
+        const je = ee.m,
+          le = je[0],
+          Me = je[4],
+          ae = je[8],
+          Re = je[12],
+          ne = je[1],
+          Ye = je[5],
+          re = je[9],
+          oe = je[13],
+          Ke = je[2],
+          ie = je[6],
+          Ae = je[10],
+          we = je[14],
+          fe = je[3],
+          Ne = je[7],
+          Pe = je[11],
+          me = je[15],
+          pe = Qe._m;
+        return pe[0] = le, pe[1] = Me, pe[2] = ae, pe[3] = Re, pe[4] = ne, pe[5] = Ye, pe[6] = re, pe[7] = oe, pe[8] = Ke, pe[9] = ie, pe[10] = Ae, pe[11] = we, pe[12] = fe, pe[13] = Ne, pe[14] = Pe, pe[15] = me, Qe.markAsUpdated(), Qe._updateIdentityStatus(ee._isIdentity, ee._isIdentityDirty), Qe
       }
-      static Reflection(PP) {
-        const JP = new zP;
-        return zP.ReflectionToRef(PP, JP), JP
+      static Reflection(ee) {
+        const Qe = new fe;
+        return fe.ReflectionToRef(ee, Qe), Qe
       }
-      static ReflectionToRef(PP, JP) {
-        PP.normalize();
-        const RP = PP.normal.x,
-          AP = PP.normal.y,
-          fP = PP.normal.z,
-          sP = -2 * RP,
-          SP = -2 * AP,
-          GP = -2 * fP;
-        return zP.FromValuesToRef(sP * RP + 1, SP * RP, GP * RP, 0, sP * AP, SP * AP + 1, GP * AP, 0, sP * fP, SP * fP, GP * fP + 1, 0, sP * PP.d, SP * PP.d, GP * PP.d, 1, JP), JP
+      static ReflectionToRef(ee, Qe) {
+        ee.normalize();
+        const je = ee.normal.x,
+          le = ee.normal.y,
+          Me = ee.normal.z,
+          ae = -2 * je,
+          Re = -2 * le,
+          ne = -2 * Me;
+        return fe.FromValuesToRef(ae * je + 1, Re * je, ne * je, 0, ae * le, Re * le + 1, ne * le, 0, ae * Me, Re * Me, ne * Me + 1, 0, ae * ee.d, Re * ee.d, ne * ee.d, 1, Qe), Qe
       }
-      static FromXYZAxesToRef(PP, JP, RP, AP) {
-        return zP.FromValuesToRef(PP._x, PP._y, PP._z, 0, JP._x, JP._y, JP._z, 0, RP._x, RP._y, RP._z, 0, 0, 0, 0, 1, AP), AP
+      static FromXYZAxesToRef(ee, Qe, je, le) {
+        return fe.FromValuesToRef(ee._x, ee._y, ee._z, 0, Qe._x, Qe._y, Qe._z, 0, je._x, je._y, je._z, 0, 0, 0, 0, 1, le), le
       }
-      static FromQuaternionToRef(PP, JP) {
-        const RP = PP._x * PP._x,
-          AP = PP._y * PP._y,
-          fP = PP._z * PP._z,
-          sP = PP._x * PP._y,
-          SP = PP._z * PP._w,
-          GP = PP._z * PP._x,
-          lP = PP._y * PP._w,
-          wP = PP._y * PP._z,
-          IP = PP._x * PP._w;
-        return JP._m[0] = 1 - 2 * (AP + fP), JP._m[1] = 2 * (sP + SP), JP._m[2] = 2 * (GP - lP), JP._m[3] = 0, JP._m[4] = 2 * (sP - SP), JP._m[5] = 1 - 2 * (fP + RP), JP._m[6] = 2 * (wP + IP), JP._m[7] = 0, JP._m[8] = 2 * (GP + lP), JP._m[9] = 2 * (wP - IP), JP._m[10] = 1 - 2 * (AP + RP), JP._m[11] = 0, JP._m[12] = 0, JP._m[13] = 0, JP._m[14] = 0, JP._m[15] = 1, JP.markAsUpdated(), JP
+      static FromQuaternionToRef(ee, Qe) {
+        const je = ee._x * ee._x,
+          le = ee._y * ee._y,
+          Me = ee._z * ee._z,
+          ae = ee._x * ee._y,
+          Re = ee._z * ee._w,
+          ne = ee._z * ee._x,
+          Ye = ee._y * ee._w,
+          re = ee._y * ee._z,
+          oe = ee._x * ee._w;
+        return Qe._m[0] = 1 - 2 * (le + Me), Qe._m[1] = 2 * (ae + Re), Qe._m[2] = 2 * (ne - Ye), Qe._m[3] = 0, Qe._m[4] = 2 * (ae - Re), Qe._m[5] = 1 - 2 * (Me + je), Qe._m[6] = 2 * (re + oe), Qe._m[7] = 0, Qe._m[8] = 2 * (ne + Ye), Qe._m[9] = 2 * (re - oe), Qe._m[10] = 1 - 2 * (le + je), Qe._m[11] = 0, Qe._m[12] = 0, Qe._m[13] = 0, Qe._m[14] = 0, Qe._m[15] = 1, Qe.markAsUpdated(), Qe
       }
     }
-    zP._IdentityReadOnly = zP.Identity();
-    class pP {}
-    pP.Cy = (0, fP.e)(11, jP.Zero), pP.Matrix = (0, fP.e)(2, zP.Identity), pP.Quaternion = (0, fP.e)(3, yP.Zero);
-    class xP {}
-    xP.Vector2 = (0, fP.e)(3, gP.Zero), xP.Cy = (0, fP.e)(13, jP.Zero), xP.Vector4 = (0, fP.e)(3, vP.Zero), xP.Quaternion = (0, fP.e)(3, yP.Zero), xP.Matrix = (0, fP.e)(8, zP.Identity);
-    const LP = zP.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
-    let HP = !1;
+    fe._IdentityReadOnly = fe.Identity();
+    class Ne {}
+    Ne.Qf = (0, Me.e)(11, ie.Zero), Ne.Matrix = (0, Me.e)(2, fe.Identity), Ne.Quaternion = (0, Me.e)(3, we.Zero);
+    class Pe {}
+    Pe.Vector2 = (0, Me.e)(3, Ke.Zero), Pe.Qf = (0, Me.e)(13, ie.Zero), Pe.Vector4 = (0, Me.e)(3, Ae.Zero), Pe.Quaternion = (0, Me.e)(3, we.Zero), Pe.Matrix = (0, Me.e)(8, fe.Identity);
+    const me = fe.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
+    let pe = !1;
 
-    function ZP() {
-      HP || (HP = !0, Object.defineProperties(gP.prototype, {
+    function ce() {
+      pe || (pe = !0, Object.defineProperties(Ke.prototype, {
         dimension: {
           value: [2]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(jP.prototype, {
+      }), Object.defineProperties(ie.prototype, {
         dimension: {
           value: [3]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(vP.prototype, {
+      }), Object.defineProperties(Ae.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(yP.prototype, {
+      }), Object.defineProperties(we.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(zP.prototype, {
+      }), Object.defineProperties(fe.prototype, {
         dimension: {
           value: [4, 4]
         },
         rank: {
           value: 2
         }
-      }), (0, wP.f)("BABYLON.Vector2", gP), (0, wP.f)("BABYLON.Vector3", jP), (0, wP.f)("BABYLON.Vector4", vP), (0, wP.f)("BABYLON.Matrix", zP))
+      }), (0, re.e)("BABYLON.Vector2", Ke), (0, re.e)("BABYLON.Vector3", ie), (0, re.e)("BABYLON.Vector4", Ae), (0, re.e)("BABYLON.Matrix", fe))
     }
   },
-  40997: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => SP
+  40942: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Re
     });
-    const AP = "undefined" !== typeof WeakRef;
-    class fP {
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          RP = arguments.length > 2 ? arguments[2] : void 0,
-          AP = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(PP, JP, RP, AP)
+    const le = "undefined" !== typeof WeakRef;
+    class Me {
+      constructor(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          je = arguments.length > 2 ? arguments[2] : void 0,
+          le = arguments.length > 3 ? arguments[3] : void 0;
+        this.initialize(ee, Qe, je, le)
       }
-      initialize(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          RP = arguments.length > 2 ? arguments[2] : void 0,
-          AP = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = PP, this.skipNextObservers = JP, this.target = RP, this.currentTarget = AP, this
+      initialize(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          je = arguments.length > 2 ? arguments[2] : void 0,
+          le = arguments.length > 3 ? arguments[3] : void 0;
+        return this.mask = ee, this.skipNextObservers = Qe, this.target = je, this.currentTarget = le, this
       }
     }
-    class sP {
-      constructor(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = PP, this.mask = JP, this.scope = RP, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+    class ae {
+      constructor(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.callback = ee, this.mask = Qe, this.scope = je, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
       }
       remove() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(PP)
+        let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._remove && this._remove(ee)
       }
     }
-    class SP {
-      static FromPromise(PP, JP) {
-        const RP = new SP;
-        return PP.then((PP => {
-          RP.notifyObservers(PP)
-        })).catch((PP => {
-          if (!JP) throw PP;
-          JP.notifyObservers(PP)
-        })), RP
+    class Re {
+      static FromPromise(ee, Qe) {
+        const je = new Re;
+        return ee.then((ee => {
+          je.notifyObservers(ee)
+        })).catch((ee => {
+          if (!Qe) throw ee;
+          Qe.notifyObservers(ee)
+        })), je
       }
       get observers() {
         return this._observers
       }
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = JP, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new fP(0), PP && (this._onObserverAdded = PP)
+      constructor(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.notifyIfTriggered = Qe, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new Me(0), ee && (this._onObserverAdded = ee)
       }
-      add(PP) {
-        let JP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          RP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!PP) return null;
-        const fP = new sP(PP, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        fP.unregisterOnNextCall = RP, JP ? this._observers.unshift(fP) : this._observers.push(fP), this._onObserverAdded && this._onObserverAdded(fP), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(fP, this._lastNotifiedValue);
-        const SP = AP ? new WeakRef(this) : {
+      add(ee) {
+        let Qe = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          je = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (!ee) return null;
+        const Me = new ae(ee, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
+        Me.unregisterOnNextCall = je, Qe ? this._observers.unshift(Me) : this._observers.push(Me), this._onObserverAdded && this._onObserverAdded(Me), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(Me, this._lastNotifiedValue);
+        const Re = le ? new WeakRef(this) : {
           deref: () => this
         };
-        return fP._remove = function() {
-          let PP = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const JP = SP.deref();
-          JP && (PP ? JP.remove(fP) : JP._remove(fP))
-        }, fP
+        return Me._remove = function() {
+          let ee = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const Qe = Re.deref();
+          Qe && (ee ? Qe.remove(Me) : Qe._remove(Me))
+        }, Me
       }
-      addOnce(PP) {
-        return this.add(PP, void 0, void 0, void 0, !0)
+      addOnce(ee) {
+        return this.add(ee, void 0, void 0, void 0, !0)
       }
-      remove(PP) {
-        if (!PP) return !1;
-        PP._remove = null;
-        return -1 !== this._observers.indexOf(PP) && (this._deferUnregister(PP), !0)
+      remove(ee) {
+        if (!ee) return !1;
+        ee._remove = null;
+        return -1 !== this._observers.indexOf(ee) && (this._deferUnregister(ee), !0)
       }
-      removeCallback(PP, JP) {
-        for (let RP = 0; RP < this._observers.length; RP++) {
-          const AP = this._observers[RP];
-          if (!AP._willBeUnregistered && (AP.callback === PP && (!JP || JP === AP.scope))) return this._deferUnregister(AP), !0
+      removeCallback(ee, Qe) {
+        for (let je = 0; je < this._observers.length; je++) {
+          const le = this._observers[je];
+          if (!le._willBeUnregistered && (le.callback === ee && (!Qe || Qe === le.scope))) return this._deferUnregister(le), !0
         }
         return !1
       }
-      _deferUnregister(PP) {
-        PP._willBeUnregistered || (this._numObserversMarkedAsDeleted++, PP.unregisterOnNextCall = !1, PP._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(PP)
+      _deferUnregister(ee) {
+        ee._willBeUnregistered || (this._numObserversMarkedAsDeleted++, ee.unregisterOnNextCall = !1, ee._willBeUnregistered = !0, setTimeout((() => {
+          this._remove(ee)
         }), 0))
       }
-      _remove(PP) {
-        let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!PP) return !1;
-        const RP = this._observers.indexOf(PP);
-        return -1 !== RP && (JP && this._numObserversMarkedAsDeleted--, this._observers.splice(RP, 1), !0)
+      _remove(ee) {
+        let Qe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!ee) return !1;
+        const je = this._observers.indexOf(ee);
+        return -1 !== je && (Qe && this._numObserversMarkedAsDeleted--, this._observers.splice(je, 1), !0)
       }
-      makeObserverTopPriority(PP) {
-        this._remove(PP, !1), this._observers.unshift(PP)
+      makeObserverTopPriority(ee) {
+        this._remove(ee, !1), this._observers.unshift(ee)
       }
-      makeObserverBottomPriority(PP) {
-        this._remove(PP, !1), this._observers.push(PP)
+      makeObserverBottomPriority(ee) {
+        this._remove(ee, !1), this._observers.push(ee)
       }
-      notifyObservers(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          RP = arguments.length > 2 ? arguments[2] : void 0,
-          AP = arguments.length > 3 ? arguments[3] : void 0,
-          fP = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = PP), !this._observers.length) return !0;
-        const sP = this._eventState;
-        sP.mask = JP, sP.target = RP, sP.currentTarget = AP, sP.skipNextObservers = !1, sP.lastReturnValue = PP, sP.userInfo = fP;
-        for (const SP of this._observers)
-          if (!SP._willBeUnregistered && (SP.mask & JP && (SP.unregisterOnNextCall && this._deferUnregister(SP), SP.scope ? sP.lastReturnValue = SP.callback.apply(SP.scope, [PP, sP]) : sP.lastReturnValue = SP.callback(PP, sP)), sP.skipNextObservers)) return !1;
+      notifyObservers(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          je = arguments.length > 2 ? arguments[2] : void 0,
+          le = arguments.length > 3 ? arguments[3] : void 0,
+          Me = arguments.length > 4 ? arguments[4] : void 0;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = ee), !this._observers.length) return !0;
+        const ae = this._eventState;
+        ae.mask = Qe, ae.target = je, ae.currentTarget = le, ae.skipNextObservers = !1, ae.lastReturnValue = ee, ae.userInfo = Me;
+        for (const Re of this._observers)
+          if (!Re._willBeUnregistered && (Re.mask & Qe && (Re.unregisterOnNextCall && this._deferUnregister(Re), Re.scope ? ae.lastReturnValue = Re.callback.apply(Re.scope, [ee, ae]) : ae.lastReturnValue = Re.callback(ee, ae)), ae.skipNextObservers)) return !1;
         return !0
       }
-      notifyObserver(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = JP), PP._willBeUnregistered) return;
-        const AP = this._eventState;
-        AP.mask = RP, AP.skipNextObservers = !1, PP.unregisterOnNextCall && this._deferUnregister(PP), PP.callback(JP, AP)
+      notifyObserver(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = Qe), ee._willBeUnregistered) return;
+        const le = this._eventState;
+        le.mask = je, le.skipNextObservers = !1, ee.unregisterOnNextCall && this._deferUnregister(ee), ee.callback(Qe, le)
       }
       hasObservers() {
         return this._observers.length - this._numObserversMarkedAsDeleted > 0
       }
       clear() {
         for (; this._observers.length;) {
-          const PP = this._observers.pop();
-          PP && (PP._remove = null)
+          const ee = this._observers.pop();
+          ee && (ee._remove = null)
         }
         this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
       }
@@ -2905,17 +2905,17 @@ export const modules = {
         this._hasNotified = !1, this._lastNotifiedValue = void 0
       }
       clone() {
-        const PP = new SP;
-        return PP._observers = this._observers.slice(0), PP
+        const ee = new Re;
+        return ee._observers = this._observers.slice(0), ee
       }
       hasSpecificMask() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const JP of this._observers)
-          if (JP.mask & PP || JP.mask === PP) return !0;
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
+        for (const Qe of this._observers)
+          if (Qe.mask & ee || Qe.mask === ee) return !0;
         return !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

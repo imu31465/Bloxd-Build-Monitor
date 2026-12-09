@@ -1,167 +1,167 @@
 export const id = 259;
 export const ids = [259];
 export const modules = {
-  37289: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      f: () => sP,
-      i: () => fP
+  37277: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ne,
+      g: () => ae,
+      k: () => Me
     });
-    let AP = "/";
+    let le = "/";
 
-    function fP(PP) {
-      AP = PP
+    function Me(ee) {
+      le = ee
     }
 
-    function sP() {
-      return AP
+    function ae() {
+      return le
     }
-    let SP = !1;
-    async function GP(PP, JP) {
-      if (!SP) {
-        SP = !0;
+    let Re = !1;
+    async function ne(ee, Qe) {
+      if (!Re) {
+        Re = !0;
         try {
           const [{
-            reloadBloxd: AP
+            reloadBloxd: le
           }, {
-            NotificationProvider: fP
-          }] = await Promise.all([Promise.resolve().then((() => RP(2160))), Promise.resolve().then((() => RP(1658)))]);
-          if (!PP || !0 === await fP.showPromptPopup({
+            NotificationProvider: Me
+          }] = await Promise.all([Promise.resolve().then((() => je(2119))), Promise.resolve().then((() => je(1638)))]);
+          if (!ee || !0 === await Me.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void AP(JP)
-        } catch (AP) {
-          console.error("Leaving the replay failed", AP)
+            }).getResult()) return void le(Qe)
+        } catch (le) {
+          console.error("Leaving the replay failed", le)
         }
-        SP = !1
+        Re = !1
       }
     }
   },
-  45279: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => IP,
-      g: () => SP,
-      k: () => lP,
-      l: () => sP,
-      m: () => GP,
-      q: () => wP
+  45201: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => oe,
+      e: () => Re,
+      f: () => Ye,
+      i: () => ae,
+      j: () => ne,
+      n: () => re
     });
-    let AP = null,
-      fP = null;
+    let le = null,
+      Me = null;
 
-    function sP(PP, JP) {
-      return AP = PP, fP = null, GP(JP), () => {
-        AP === PP && (AP = null, fP = null)
+    function ae(ee, Qe) {
+      return le = ee, Me = null, ne(Qe), () => {
+        le === ee && (le = null, Me = null)
       }
     }
 
-    function SP() {
-      return null === fP ? null : {
-        ...fP
+    function Re() {
+      return null === Me ? null : {
+        ...Me
       }
     }
 
-    function GP(PP) {
-      var JP;
-      null !== (JP = AP) && void 0 !== JP && JP(PP) && (fP = {
-        ...PP
+    function ne(ee) {
+      var Qe;
+      null !== (Qe = le) && void 0 !== Qe && Qe(ee) && (Me = {
+        ...ee
       })
     }
 
-    function lP() {
-      return "undefined" === typeof location ? null : function(PP) {
-        const JP = new URLSearchParams(PP).get("renderDistanceMax");
-        if (null === JP || !/^\d{1,2}$/.test(JP)) return null;
-        const RP = Number(JP);
-        return RP >= 1 && RP <= 64 ? RP : null
+    function Ye() {
+      return "undefined" === typeof location ? null : function(ee) {
+        const Qe = new URLSearchParams(ee).get("renderDistanceMax");
+        if (null === Qe || !/^\d{1,2}$/.test(Qe)) return null;
+        const je = Number(Qe);
+        return je >= 1 && je <= 64 ? je : null
       }(location.search)
     }
 
-    function wP(PP, JP) {
-      return null === JP ? PP : {
-        horizontal: Math.min(PP.horizontal, JP),
-        vertical: PP.vertical
+    function re(ee, Qe) {
+      return null === Qe ? ee : {
+        horizontal: Math.min(ee.horizontal, Qe),
+        vertical: ee.vertical
       }
     }
 
-    function IP(PP, JP) {
-      return null === JP ? PP : wP(null !== PP && void 0 !== PP ? PP : {
+    function oe(ee, Qe) {
+      return null === Qe ? ee : re(null !== ee && void 0 !== ee ? ee : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, JP)
+      }, Qe)
     }
   },
-  45294: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP,
-      h: () => sP
+  45220: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Me,
+      h: () => ae
     });
-    let AP = null;
+    let le = null;
 
-    function fP(PP, JP) {
-      AP = {
-        conn: PP,
-        reason: JP
+    function Me(ee, Qe) {
+      le = {
+        conn: ee,
+        reason: Qe
       }
     }
 
-    function sP(PP) {
-      var JP;
-      const RP = (null === (JP = AP) || void 0 === JP ? void 0 : JP.conn) === PP ? AP.reason : null;
-      return AP = null, RP
+    function ae(ee) {
+      var Qe;
+      const je = (null === (Qe = le) || void 0 === Qe ? void 0 : Qe.conn) === ee ? le.reason : null;
+      return le = null, je
     }
   },
-  39617: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => IP,
-      i: () => lP,
-      k: () => GP,
-      o: () => wP
+  39559: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => oe,
+      d: () => Ye,
+      f: () => ne,
+      j: () => re
     });
-    var AP = RP(2419);
-    let fP = null,
-      sP = 0;
-    const SP = new Set;
+    var le = je(2393);
+    let Me = null,
+      ae = 0;
+    const Re = new Set;
 
-    function GP() {
-      return fP
+    function ne() {
+      return Me
     }
 
-    function lP() {
-      return sP
+    function Ye() {
+      return ae
     }
 
-    function wP(PP) {
-      fP = PP, sP++, (0, AP.d)();
-      for (const JP of SP) JP()
+    function re(ee) {
+      Me = ee, ae++, (0, le.e)();
+      for (const Qe of Re) Qe()
     }
 
-    function IP(PP) {
-      SP.add(PP)
+    function oe(ee) {
+      Re.add(ee)
     }
   },
-  45356: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => sP,
-      g: () => fP
+  45262: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ae,
+      d: () => Me
     });
-    let AP = {
+    let le = {
       fire: () => {},
       close: () => {}
     };
 
-    function fP(PP) {
-      AP = PP
+    function Me(ee) {
+      le = ee
     }
 
-    function sP() {
-      return AP
+    function ae() {
+      return le
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,25 +1,25 @@
 export const id = 104;
 export const ids = [104];
 export const modules = {
-  6746: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      g: () => lP,
-      j: () => jP,
-      m: () => SP,
-      n: () => vP,
-      r: () => yP
+  6742: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ne,
+      f: () => Ye,
+      h: () => ie,
+      l: () => Re,
+      n: () => Ae,
+      o: () => we
     });
-    var AP = RP(1637),
-      fP = RP(6752);
-    const sP = "skyblock_hub";
+    var le = je(1624),
+      Me = je(6749);
+    const ae = "skyblock_hub";
 
-    function SP() {
-      var PP;
-      const JP = (0, AP.c)();
-      return JP.gameNameWithVariation !== sP || null === JP.websocketUrl ? null : `${JP.websocketUrl} ${null!==(PP=JP.lobbyName)&&void 0!==PP?PP:""}`
+    function Re() {
+      var ee;
+      const Qe = (0, le.d)();
+      return Qe.gameNameWithVariation !== ae || null === Qe.websocketUrl ? null : `${Qe.websocketUrl} ${null!==(ee=Qe.lobbyName)&&void 0!==ee?ee:""}`
     }
-    const GP = new Map([
+    const ne = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      lP = "other",
-      wP = new Map;
-    let IP = null,
-      gP = new Map;
+      Ye = "other",
+      re = new Map;
+    let oe = null,
+      Ke = new Map;
 
-    function jP() {
-      wP.clear(), IP = null
+    function ie() {
+      re.clear(), oe = null
     }
 
-    function vP(PP, JP, RP, AP) {
-      var sP, jP;
-      const vP = SP();
-      if (null === vP) return;
-      vP !== IP && (wP.clear(), IP = vP);
-      const yP = (0, fP.q)(PP, {}),
-        zP = "string" === typeof yP.opts ? yP.opts : null,
-        pP = "string" === typeof yP.top ? yP.top : null,
-        xP = JSON.stringify(null !== (sP = yP.around) && void 0 !== sP ? sP : null),
-        LP = function(PP) {
-          var JP;
-          const RP = null === (JP = (0, fP.q)(PP, null)) || void 0 === JP ? void 0 : JP.leaderboard;
-          return "string" === typeof RP ? RP : ""
-        }(zP),
-        HP = null !== (jP = GP.get(LP)) && void 0 !== jP ? jP : lP;
-      let ZP = gP.get(HP);
-      void 0 === ZP && (ZP = {
+    function Ae(ee, Qe, je, le) {
+      var ae, ie;
+      const Ae = Re();
+      if (null === Ae) return;
+      Ae !== oe && (re.clear(), oe = Ae);
+      const we = (0, Me.i)(ee, {}),
+        fe = "string" === typeof we.opts ? we.opts : null,
+        Ne = "string" === typeof we.top ? we.top : null,
+        Pe = JSON.stringify(null !== (ae = we.around) && void 0 !== ae ? ae : null),
+        me = function(ee) {
+          var Qe;
+          const je = null === (Qe = (0, Me.i)(ee, null)) || void 0 === Qe ? void 0 : Qe.leaderboard;
+          return "string" === typeof je ? je : ""
+        }(fe),
+        pe = null !== (ie = ne.get(me)) && void 0 !== ie ? ie : Ye;
+      let ce = Ke.get(pe);
+      void 0 === ce && (ce = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,58 +61,58 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, gP.set(HP, ZP)), ZP.rasters++, ZP.pixels += JP * RP, ZP.ms += AP;
-      const nP = wP.get(LP);
-      void 0 === nP ? ZP.first++ : nP.text === PP ? ZP.same++ : nP.top !== pP ? ZP.top++ : nP.around !== xP ? ZP.around++ : ZP.opts++, wP.set(LP, {
-        text: PP,
-        top: pP,
-        around: xP
+      }, Ke.set(pe, ce)), ce.rasters++, ce.pixels += Qe * je, ce.ms += le;
+      const ve = re.get(me);
+      void 0 === ve ? ce.first++ : ve.text === ee ? ce.same++ : ve.top !== Ne ? ce.top++ : ve.around !== Pe ? ce.around++ : ce.opts++, re.set(me, {
+        text: ee,
+        top: Ne,
+        around: Pe
       })
     }
 
-    function yP() {
-      const PP = gP;
-      return gP = new Map, PP
+    function we() {
+      const ee = Ke;
+      return Ke = new Map, ee
     }
   },
-  39520: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  39455: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => le
     });
-    const AP = {
+    const le = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  39524: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => BP,
-      f: () => rP,
-      g: () => NP
+  39457: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => de,
+      f: () => Te,
+      g: () => Je
     });
-    var AP = RP(39603),
-      fP = RP(6746),
-      sP = RP(4492),
-      SP = RP(39530),
-      GP = RP(39533),
-      lP = RP(39541);
+    var le = je(39544),
+      Me = je(6742),
+      ae = je(4462),
+      Re = je(39464),
+      ne = je(39467),
+      Ye = je(39475);
 
-    function wP(PP, JP, RP) {
-      const AP = "object" === typeof PP && null !== PP ? PP : {},
-        fP = function(PP, JP, RP) {
-          if (!Array.isArray(PP) || 0 === PP.length) return [];
-          const AP = [{
+    function re(ee, Qe, je) {
+      const le = "object" === typeof ee && null !== ee ? ee : {},
+        Me = function(ee, Qe, je) {
+          if (!Array.isArray(ee) || 0 === ee.length) return [];
+          const le = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const sP of (0, lP.f)(PP, lP.c.DEFAULT_FONT_SIZE, RP)) {
-            if ("text" !== sP.kind) {
-              AP[AP.length - 1].items.push({
-                content: sP,
+          for (const ae of (0, Ye.i)(ee, Ye.c.DEFAULT_FONT_SIZE, je)) {
+            if ("text" !== ae.kind) {
+              le[le.length - 1].items.push({
+                content: ae,
                 chars: 1,
                 size: {
                   x: 0,
@@ -121,20 +121,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === sP.text.length) continue;
-            const PP = AP[AP.length - 1].items.reduce(((PP, JP) => PP + ("text" === JP.content.kind ? (0, GP.c)(JP.content.text) : JP.chars)), 0);
-            (0, GP.g)(sP.text, PP).forEach(((PP, JP) => {
-              JP > 0 && AP.push({
+            if (0 === ae.text.length) continue;
+            const ee = le[le.length - 1].items.reduce(((ee, Qe) => ee + ("text" === Qe.content.kind ? (0, ne.d)(Qe.content.text) : Qe.chars)), 0);
+            (0, ne.g)(ae.text, ee).forEach(((ee, Qe) => {
+              Qe > 0 && le.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), PP.length > 0 && AP[AP.length - 1].items.push({
+              }), ee.length > 0 && le[le.length - 1].items.push({
                 content: {
-                  ...sP,
-                  text: PP
+                  ...ae,
+                  text: ee
                 },
-                chars: PP.length,
+                chars: ee.length,
                 size: {
                   x: 0,
                   width: 0
@@ -142,274 +142,276 @@ export const modules = {
               })
             }))
           }
-          let fP = lP.c.VERTICAL_PADDING / 2;
-          for (const sP of AP) {
-            if (0 === sP.items.length) continue;
+          let Me = Ye.c.VERTICAL_PADDING / 2;
+          for (const ae of le) {
+            if (0 === ae.items.length) continue;
             const {
-              width: PP,
-              height: AP,
-              sizes: SP
-            } = (0, lP.d)(sP.items.map((PP => PP.content)), JP, RP);
-            sP.items.forEach(((PP, JP) => {
-              PP.size = SP[JP]
-            })), sP.width = PP, sP.height = AP, sP.y = fP, fP += AP + lP.c.LINE_SPACING
+              width: ee,
+              height: le,
+              sizes: Re
+            } = (0, Ye.f)(ae.items.map((ee => ee.content)), Qe, je);
+            ae.items.forEach(((ee, Qe) => {
+              ee.size = Re[Qe]
+            })), ae.width = ee, ae.height = le, ae.y = Me, Me += le + Ye.c.LINE_SPACING
           }
-          return AP
-        }(AP.content, JP, RP);
-      let sP = 0,
-        SP = lP.c.VERTICAL_PADDING,
-        wP = 0;
-      for (const GP of fP) {
-        sP = Math.max(sP, GP.width + 2 * lP.c.HORIZONTAL_PADDING), SP += GP.height + lP.c.LINE_SPACING;
-        for (const PP of GP.items) wP += PP.chars
+          return le
+        }(le.content, Qe, je);
+      let ae = 0,
+        Re = Ye.c.VERTICAL_PADDING,
+        re = 0;
+      for (const ne of Me) {
+        ae = Math.max(ae, ne.width + 2 * Ye.c.HORIZONTAL_PADDING), Re += ne.height + Ye.c.LINE_SPACING;
+        for (const ee of ne.items) re += ee.chars
       }
-      const IP = "string" === typeof AP.backgroundColor ? AP.backgroundColor : "#22283b";
+      const oe = "string" === typeof le.backgroundColor ? le.backgroundColor : "#22283b";
       return {
-        width: sP,
-        height: SP,
-        chars: wP,
-        draw: (PP, JP) => {
-          const AP = [];
-          if (PP.fillStyle = IP, PP.fillRect(0, 0, sP, SP), null === JP)
-            for (const sP of fP) sP.items.length > 0 && (0, lP.m)(sP.items.map((PP => PP.content)), 0, sP.y, sP.height, PP, RP, AP);
+        width: ae,
+        height: Re,
+        chars: re,
+        draw: (ee, Qe) => {
+          const le = [];
+          if (ee.fillStyle = oe, ee.fillRect(0, 0, ae, Re), null === Qe)
+            for (const ae of Me) ae.items.length > 0 && (0, Ye.n)(ae.items.map((ee => ee.content)), 0, ae.y, ae.height, ee, je, le);
           else {
-            let sP = 0;
-            for (const SP of fP)
-              for (const fP of SP.items) {
-                if (sP >= JP) break;
-                const GP = "text" === fP.content.kind ? {
-                  ...fP.content,
-                  text: fP.content.text.substring(0, JP - sP)
-                } : fP.content;
-                (0, lP.i)(GP, fP.size.x, SP.y, SP.height, PP, RP, AP, fP.size.width), sP += fP.chars
+            let ae = 0;
+            for (const Re of Me)
+              for (const Me of Re.items) {
+                if (ae >= Qe) break;
+                const ne = "text" === Me.content.kind ? {
+                  ...Me.content,
+                  text: Me.content.text.substring(0, Qe - ae)
+                } : Me.content;
+                (0, Ye.m)(ne, Me.size.x, Re.y, Re.height, ee, je, le, Me.size.width), ae += Me.chars
               }
-          }(0, lP.h)(AP, PP)
+          }(0, Ye.k)(le, ee)
         }
       }
     }
-    var IP = RP(39550),
-      gP = RP(39599);
-    const jP = 256,
-      vP = 1024,
-      yP = {
+    var oe = je(39491),
+      Ke = je(39542);
+    const ie = 256,
+      Ae = 1024,
+      we = {
         width: 1,
         height: 7 / 8
       };
-    var zP = RP(6752);
-    const pP = {
+    var fe = je(6749);
+    const Ne = {
       leaderboard: ""
     };
-    var xP = RP(39608),
-      LP = RP(39520);
-    const HP = 2048,
-      ZP = 256,
-      nP = 10,
-      DP = 4,
-      TP = 65536,
-      hP = new TextDecoder;
-    let aP = xP.s,
-      YP = -1;
-    const iP = new Map,
-      WP = new Map;
-    let mP = 0;
-    const OP = new TextEncoder;
+    var Pe = je(39552),
+      me = je(39455);
+    const pe = 2048,
+      ce = 256,
+      ve = 10,
+      Se = 4,
+      he = 65536,
+      Ge = new TextDecoder;
+    let Fe = Pe.q,
+      ge = -1;
+    const te = new Map,
+      Be = new Map;
+    let ze = 0;
+    const Le = new TextEncoder;
 
-    function rP(PP, JP) {
-      const RP = OP.encode(JSON.stringify(JP)),
-        AP = new Uint8Array(RP.length + 1);
-      return AP[0] = PP, AP.set(RP, 1), AP
+    function Te(ee, Qe) {
+      const je = Le.encode(JSON.stringify(Qe)),
+        le = new Uint8Array(je.length + 1);
+      return le[0] = ee, le.set(je, 1), le
     }
-    const XP = {
+    const Ue = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        qS: null,
+        gR: null,
         hideNameSeed: null
       },
-      oP = [rP(LP.e.Nametag, XP), rP(LP.e.Nametag, {
-        ...XP,
+      qe = [Te(me.c.Nametag, Ue), Te(me.c.Nametag, {
+        ...Ue,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), rP(LP.e.MultilineText, {
+      }), Te(me.c.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...AP.c.map(((PP, JP) => rP(LP.e.Board, {
+      }), ...le.c.map(((ee, Qe) => Te(me.c.Board, {
         shared: {
           text: "Ag",
-          textSize: JP
+          textSize: Qe
         },
         w: 0,
         h: 0
       })))];
 
-    function NP(PP) {
-      xP.l.load().then((() => {
-        if (PP()) return;
-        const JP = (0, SP.d)(1, 1, {
+    function Je(ee) {
+      Pe.h.load().then((() => {
+        if (ee()) return;
+        const Qe = "undefined" === typeof document ? (0, Re.f)(1, 1, {
+          willReadFrequently: !0
+        }) : document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
         });
-        var RP;
-        JP && (RP = JP.canvas, oP.map((PP => BP(PP, RP))))
+        var je;
+        Qe && (je = Qe.canvas, qe.map((ee => de(ee, je))))
       }))
     }
-    let cP = xP.y;
+    let We = Pe.w;
 
-    function FP() {
-      iP.clear(), WP.clear()
+    function Ce() {
+      te.clear(), Be.clear()
     }
 
-    function kP(PP, JP) {
-      const RP = PP.get(JP);
-      return void 0 !== RP && (PP.delete(JP), PP.set(JP, RP)), RP
+    function ye(ee, Qe) {
+      const je = ee.get(Qe);
+      return void 0 !== je && (ee.delete(Qe), ee.set(Qe, je)), je
     }
 
-    function qP(PP, JP, RP) {
-      PP.set(JP, RP), PP.size > ZP && PP.delete(PP.keys().next().value)
+    function Ie(ee, Qe, je) {
+      ee.set(Qe, je), ee.size > ce && ee.delete(ee.keys().next().value)
     }
 
-    function eP(PP, JP, RP) {
-      if (PP === LP.e.Nametag) {
-        let PP = kP(iP, JP);
-        return void 0 === PP && (PP = (0, IP.c)(JSON.parse(JP), RP, aP), qP(iP, JP, PP)), PP
+    function He(ee, Qe, je) {
+      if (ee === me.c.Nametag) {
+        let ee = ye(te, Qe);
+        return void 0 === ee && (ee = (0, oe.b)(JSON.parse(Qe), je, Fe), Ie(te, Qe, ee)), ee
       }
-      if (PP === LP.e.MultilineText) {
-        var fP;
-        const PP = JSON.parse(JP),
-          AP = JSON.stringify(null !== (fP = PP.box) && void 0 !== fP ? fP : null),
-          sP = "number" === typeof PP.shown ? PP.shown : null;
-        let SP = kP(WP, AP);
-        void 0 === SP && (SP = wP(PP.box, RP, aP), qP(WP, AP, SP));
-        const GP = null === sP ? null : Math.min(Math.max(0, Math.floor(sP)), SP.chars),
-          lP = SP;
+      if (ee === me.c.MultilineText) {
+        var Me;
+        const ee = JSON.parse(Qe),
+          le = JSON.stringify(null !== (Me = ee.box) && void 0 !== Me ? Me : null),
+          ae = "number" === typeof ee.shown ? ee.shown : null;
+        let Re = ye(Be, le);
+        void 0 === Re && (Re = re(ee.box, je, Fe), Ie(Be, le, Re));
+        const ne = null === ae ? null : Math.min(Math.max(0, Math.floor(ae)), Re.chars),
+          Ye = Re;
         return {
-          width: lP.width,
-          height: lP.height,
-          draw: PP => {
-            lP.draw(PP, GP)
+          width: Ye.width,
+          height: Ye.height,
+          draw: ee => {
+            Ye.draw(ee, ne)
           }
         }
       }
-      if (PP === LP.e.Board) return function(PP, JP) {
-        var RP;
-        if (!JP.canSeePlayerWrittenText) return null;
+      if (ee === me.c.Board) return function(ee, Qe) {
+        var je;
+        if (!Qe.canSeePlayerWrittenText) return null;
         const {
-          shared: fP,
-          w: sP = 0,
-          h: SP = 0
-        } = PP, GP = !sP;
-        let lP;
-        if (GP) {
-          var wP, IP;
-          lP = null !== (wP = null === fP || void 0 === fP || null === (IP = fP.text) || void 0 === IP ? void 0 : IP.toString()) && void 0 !== wP ? wP : ""
+          shared: Me,
+          w: ae = 0,
+          h: Re = 0
+        } = ee, ne = !ae;
+        let Ye;
+        if (ne) {
+          var re, oe;
+          Ye = null !== (re = null === Me || void 0 === Me || null === (oe = Me.text) || void 0 === oe ? void 0 : oe.toString()) && void 0 !== re ? re : ""
         } else {
-          if ("string" !== typeof(null === fP || void 0 === fP ? void 0 : fP.text)) return null;
-          lP = fP.text
+          if ("string" !== typeof(null === Me || void 0 === Me ? void 0 : Me.text)) return null;
+          Ye = Me.text
         }
-        if ("" === lP.trim()) return null;
-        const zP = null !== (RP = null === fP || void 0 === fP ? void 0 : fP.textSize) && void 0 !== RP ? RP : 0,
-          pP = AP.c[zP].ingameFontSize;
-        let xP = yP,
-          LP = jP;
-        GP || (lP = (0, AP.p)(lP, zP, sP, SP), xP = (0, AP.u)(sP, SP), LP = Math.min(jP, vP / Math.max(xP.width, xP.height)));
-        const HP = Math.round(LP * xP.width),
-          ZP = Math.round(LP * xP.height),
-          nP = LP / jP;
+        if ("" === Ye.trim()) return null;
+        const fe = null !== (je = null === Me || void 0 === Me ? void 0 : Me.textSize) && void 0 !== je ? je : 0,
+          Ne = le.c[fe].ingameFontSize;
+        let Pe = we,
+          me = ie;
+        ne || (Ye = (0, le.q)(Ye, fe, ae, Re), Pe = (0, le.w)(ae, Re), me = Math.min(ie, Ae / Math.max(Pe.width, Pe.height)));
+        const pe = Math.round(me * Pe.width),
+          ce = Math.round(me * Pe.height),
+          ve = me / ie;
         return {
-          width: HP,
-          height: ZP,
-          draw: PP => {
-            gP.e.fontSize = pP * nP, gP.e.fontWeight = "bold", gP.e.font = "'Jetbrains Mono', monospace", gP.e.drawText(PP, lP, 0, (-10 - 7 * zP) * nP, HP, ZP)
+          width: pe,
+          height: ce,
+          draw: ee => {
+            Ke.d.fontSize = Ne * ve, Ke.d.fontWeight = "bold", Ke.d.font = "'Jetbrains Mono', monospace", Ke.d.drawText(ee, Ye, 0, (-10 - 7 * fe) * ve, pe, ce)
           }
         }
-      }(JSON.parse(JP), aP);
-      if (PP === LP.e.Leaderboard) return function(PP, JP, RP) {
-        var AP;
-        const fP = (0, zP.q)(PP.opts, pP),
-          sP = (0, zP.i)(fP, RP),
-          SP = {
-            top: (0, zP.m)(fP, (0, zP.t)(PP.top)),
-            around: null !== (AP = PP.around) && void 0 !== AP ? AP : null,
-            showPlayerText: JP.canSeePlayerWrittenText,
-            localPlayerDbId: JP.localPlayerDbId
+      }(JSON.parse(Qe), Fe);
+      if (ee === me.c.Leaderboard) return function(ee, Qe, je) {
+        var le;
+        const Me = (0, fe.i)(ee.opts, Ne),
+          ae = (0, fe.f)(Me, je),
+          Re = {
+            top: (0, fe.g)(Me, (0, fe.k)(ee.top)),
+            around: null !== (le = ee.around) && void 0 !== le ? le : null,
+            showPlayerText: Qe.canSeePlayerWrittenText,
+            localPlayerDbId: Qe.localPlayerDbId
           };
         return {
-          width: sP.pixelWidth,
-          height: sP.pixelHeight,
-          draw: PP => {
+          width: ae.pixelWidth,
+          height: ae.pixelHeight,
+          draw: ee => {
             const {
-              a: JP,
-              d: RP
-            } = PP.getTransform();
-            (0, zP.e)(PP, Math.round(sP.pixelWidth * JP), Math.round(sP.pixelHeight * RP), sP, fP, SP)
+              a: Qe,
+              d: je
+            } = ee.getTransform();
+            (0, fe.b)(ee, Math.round(ae.pixelWidth * Qe), Math.round(ae.pixelHeight * je), ae, Me, Re)
           }
         }
-      }(JSON.parse(JP), aP, HP);
-      throw new Error(`unknown text plane kind ${PP}`)
+      }(JSON.parse(Qe), Fe, pe);
+      throw new Error(`unknown text plane kind ${ee}`)
     }
 
-    function dP(PP, JP) {
-      mP < nP && (mP++, console.warn(`[bloxd-wasm-client] ${PP}`, JP))
+    function se(ee, Qe) {
+      ze < ve && (ze++, console.warn(`[bloxd-wasm-client] ${ee}`, Qe))
     }
-    const KP = 2 ** Math.floor(Math.log2(HP));
+    const be = 2 ** Math.floor(Math.log2(pe));
 
-    function BP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        AP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function de(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        le = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (PP.length < 2) return [0, 0];
-        const lP = (0, SP.b)(JP);
-        if (!lP) return [0, 0];
-        const wP = cP();
-        wP !== YP && (YP = wP, FP());
-        const [IP] = PP, gP = hP.decode(PP.subarray(1));
-        IP !== LP.e.Board && IP !== LP.e.Leaderboard || (aP.boardDrawn(gP, IP === LP.e.Leaderboard), aP.canSeePlayerWrittenText && aP.glyphsShown(gP));
-        const jP = IP === LP.e.Leaderboard && (0, sP.h)("boards") ? performance.now() : null;
-        let vP;
-        lP.save();
+        if (ee.length < 2) return [0, 0];
+        const Ye = (0, Re.e)(Qe);
+        if (!Ye) return [0, 0];
+        const re = We();
+        re !== ge && (ge = re, Ce());
+        const [oe] = ee, Ke = Ge.decode(ee.subarray(1));
+        oe !== me.c.Board && oe !== me.c.Leaderboard || (Fe.boardDrawn(Ke, oe === me.c.Leaderboard), Fe.canSeePlayerWrittenText && Fe.glyphsShown(Ke));
+        const ie = oe === me.c.Leaderboard && (0, ae.v)("boards") ? performance.now() : null;
+        let Ae;
+        Ye.save();
         try {
-          vP = eP(IP, gP, lP)
+          Ae = He(oe, Ke, Ye)
         } finally {
-          lP.restore()
+          Ye.restore()
         }
-        if (null === vP || !(vP.width > 0 && vP.height > 0)) return [0, 0];
-        const yP = Math.min(1, HP / vP.width, HP / vP.height),
-          zP = PP => AP ? function(PP) {
-            const JP = 2 ** Math.ceil(Math.log2(PP));
-            return Math.min(KP, JP - PP > PP - JP / 2 ? JP / 2 : JP)
-          }(PP) : Math.min(HP, Math.ceil(PP * yP)),
-          [pP, xP] = [zP(vP.width), zP(vP.height)];
-        ! function(PP, JP, RP, AP, fP) {
-          const sP = Math.max(PP.width, RP),
-            SP = Math.max(PP.height, AP),
-            GP = fP || sP * SP > Math.max(DP * RP * AP, TP),
-            [lP, wP] = GP ? [RP, AP] : [sP, SP];
-          lP === PP.width && wP === PP.height ? JP.clearRect(0, 0, lP, wP) : (PP.width = lP, PP.height = wP)
-        }(JP, lP, pP, xP, RP), lP.save();
+        if (null === Ae || !(Ae.width > 0 && Ae.height > 0)) return [0, 0];
+        const we = Math.min(1, pe / Ae.width, pe / Ae.height),
+          fe = ee => le ? function(ee) {
+            const Qe = 2 ** Math.ceil(Math.log2(ee));
+            return Math.min(be, Qe - ee > ee - Qe / 2 ? Qe / 2 : Qe)
+          }(ee) : Math.min(pe, Math.ceil(ee * we)),
+          [Ne, Pe] = [fe(Ae.width), fe(Ae.height)];
+        ! function(ee, Qe, je, le, Me) {
+          const ae = Math.max(ee.width, je),
+            Re = Math.max(ee.height, le),
+            ne = Me || ae * Re > Math.max(Se * je * le, he),
+            [Ye, re] = ne ? [je, le] : [ae, Re];
+          Ye === ee.width && re === ee.height ? Qe.clearRect(0, 0, Ye, re) : (ee.width = Ye, ee.height = re)
+        }(Qe, Ye, Ne, Pe, je), Ye.save();
         try {
-          const [PP, JP] = AP ? [pP / vP.width, xP / vP.height] : [yP, yP];
-          1 === PP && 1 === JP || lP.scale(PP, JP), vP.draw(lP)
+          const [ee, Qe] = le ? [Ne / Ae.width, Pe / Ae.height] : [we, we];
+          1 === ee && 1 === Qe || Ye.scale(ee, Qe), Ae.draw(Ye)
         } finally {
-          lP.restore()
+          Ye.restore()
         }
-        if (null !== jP) try {
-          (0, fP.n)(gP, pP, xP, performance.now() - jP)
-        } catch (GP) {
-          dP("could not count a leaderboard raster", GP)
+        if (null !== ie) try {
+          (0, Me.n)(Ke, Ne, Pe, performance.now() - ie)
+        } catch (ne) {
+          se("could not count a leaderboard raster", ne)
         }
-        return [pP, xP]
-      } catch (GP) {
-        dP("could not raster a text plane", GP);
+        return [Ne, Pe]
+      } catch (ne) {
+        se("could not raster a text plane", ne);
         try {
-          JP.width = 1
+          Qe.width = 1
         } catch {}
         return [0, 0]
       }
@@ -417,4 +419,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,121 +1,121 @@
 export const id = 343;
 export const ids = [343];
 export const modules = {
-  45156: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => lP,
-      d: () => GP,
-      f: () => SP
+  45066: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ye,
+      c: () => ne,
+      g: () => Re
     });
-    var AP = RP(45159),
-      fP = RP(6846),
-      sP = RP(45163);
+    var le = je(45069),
+      Me = je(6834),
+      ae = je(45074);
 
-    function SP(PP) {
-      return PP.payloadKind === fP.gc.Msgpack ? (0, AP.e)(PP.payload) : void 0
+    function Re(ee) {
+      return ee.payloadKind === Me.mc.Msgpack ? (0, le.c)(ee.payload) : void 0
     }
 
-    function GP(PP, JP) {
-      if (JP.payloadKind === fP.gc.Bytes || JP.payloadKind === fP.gc.MsgpackBin) return (0, sP.e)(PP, JP.payload)
+    function ne(ee, Qe) {
+      if (Qe.payloadKind === Me.mc.Bytes || Qe.payloadKind === Me.mc.MsgpackBin) return (0, ae.c)(ee, Qe.payload)
     }
 
-    function lP(PP) {
-      return null !== PP && "object" === typeof PP
+    function Ye(ee) {
+      return null !== ee && "object" === typeof ee
     }
   },
-  45168: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => gP,
-      f: () => jP,
-      j: () => vP,
-      k: () => IP,
-      n: () => pP
+  45080: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ke,
+      c: () => ie,
+      f: () => Ae,
+      g: () => oe,
+      k: () => Ne
     });
-    var AP = RP(6846),
-      fP = RP(39748);
-    const sP = new Map,
-      SP = new Set,
-      GP = new Set;
-    let lP = 0,
-      wP = 0;
+    var le = je(6834),
+      Me = je(39696);
+    const ae = new Map,
+      Re = new Set,
+      ne = new Set;
+    let Ye = 0,
+      re = 0;
 
-    function IP(PP, JP) {
-      let RP = sP.get(PP);
-      return RP || (RP = new Set, sP.set(PP, RP)), RP.add(JP), () => {
-        RP.delete(JP)
+    function oe(ee, Qe) {
+      let je = ae.get(ee);
+      return je || (je = new Set, ae.set(ee, je)), je.add(Qe), () => {
+        je.delete(Qe)
       }
     }
 
-    function gP() {
-      return 0 !== lP
+    function Ke() {
+      return 0 !== Ye
     }
 
-    function jP(PP) {
-      return SP.add(PP), () => {
-        SP.delete(PP)
+    function ie(ee) {
+      return Re.add(ee), () => {
+        Re.delete(ee)
       }
     }
 
-    function vP(PP) {
-      return GP.add(PP), () => {
-        GP.delete(PP)
+    function Ae(ee) {
+      return ne.add(ee), () => {
+        ne.delete(ee)
       }
     }
-    const yP = "A raw message listener threw";
+    const we = "A raw message listener threw";
 
-    function zP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SP;
-      for (const AP of JP) try {
-        AP()
-      } catch (RP) {
-        PP ? (0, fP.l)(RP, yP) : console.error(yP, RP)
+    function fe(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Re;
+      for (const le of Qe) try {
+        le()
+      } catch (je) {
+        ee ? (0, Me.n)(je, we) : console.error(we, je)
       }
     }
-    const pP = {
-      fire: function(PP) {
-        if ("connection" === PP.type) {
-          const JP = PP.phase === AP.z.Activated && PP.conn !== lP && PP.conn > wP,
-            RP = (PP.phase === AP.z.Left || PP.phase === AP.z.Closed) && PP.conn === lP;
-          return void(JP || RP ? (lP = JP ? PP.conn : 0, zP(!0)) : PP.phase === AP.z.Resumed && 0 !== lP && PP.conn > wP && (lP = PP.conn, zP(!0, GP)))
+    const Ne = {
+      fire: function(ee) {
+        if ("connection" === ee.type) {
+          const Qe = ee.phase === le.D.Activated && ee.conn !== Ye && ee.conn > re,
+            je = (ee.phase === le.D.Left || ee.phase === le.D.Closed) && ee.conn === Ye;
+          return void(Qe || je ? (Ye = Qe ? ee.conn : 0, fe(!0)) : ee.phase === le.D.Resumed && 0 !== Ye && ee.conn > re && (Ye = ee.conn, fe(!0, ne)))
         }
-        const JP = sP.get(PP.GI);
-        if (JP && PP.conn === lP && 0 !== lP)
-          for (const AP of JP) try {
-            AP(PP)
-          } catch (RP) {
-            (0, fP.l)(RP, yP)
+        const Qe = ae.get(ee.Dr);
+        if (Qe && ee.conn === Ye && 0 !== Ye)
+          for (const le of Qe) try {
+            le(ee)
+          } catch (je) {
+            (0, Me.n)(je, we)
           }
       },
-      close: function(PP) {
-        wP = Math.max(wP, PP, lP), 0 !== lP && (lP = 0, zP(!1))
+      close: function(ee) {
+        re = Math.max(re, ee, Ye), 0 !== Ye && (Ye = 0, fe(!1))
       }
     }
   },
-  45159: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP,
-      i: () => IP
+  45069: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Me,
+      d: () => oe
     });
-    const AP = new TextDecoder;
+    const le = new TextDecoder;
 
-    function fP(PP) {
-      const JP = new sP(PP),
-        RP = JP.value();
-      if (JP.at !== PP.length) throw new Error(`msgpack: ${PP.length-JP.at} bytes after the value`);
-      return RP
+    function Me(ee) {
+      const Qe = new ae(ee),
+        je = Qe.value();
+      if (Qe.at !== ee.length) throw new Error(`msgpack: ${ee.length-Qe.at} bytes after the value`);
+      return je
     }
-    class sP {
-      constructor(PP) {
-        this.bytes = PP, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(PP.buffer, PP.byteOffset, PP.byteLength)
+    class ae {
+      constructor(ee) {
+        this.bytes = ee, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(ee.buffer, ee.byteOffset, ee.byteLength)
       }
       value() {
-        const PP = this.u8();
-        if (PP <= 127) return PP;
-        if (PP >= 224) return PP - 256;
-        if (PP >= 128 && PP <= 143) return this.map(15 & PP);
-        if (PP >= 144 && PP <= 159) return this.array(15 & PP);
-        if (PP >= 160 && PP <= 191) return this.str(31 & PP);
-        switch (PP) {
+        const ee = this.u8();
+        if (ee <= 127) return ee;
+        if (ee >= 224) return ee - 256;
+        if (ee >= 128 && ee <= 143) return this.map(15 & ee);
+        if (ee >= 144 && ee <= 159) return this.array(15 & ee);
+        if (ee >= 160 && ee <= 191) return this.str(31 & ee);
+        switch (ee) {
           case 192:
             return null;
           case 194:
@@ -179,13 +179,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${PP.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${ee.toString(16)} at ${this.at-1}`)
         }
       }
-      take(PP) {
-        const JP = this.at;
-        if (JP + PP > this.bytes.length) throw new Error(`msgpack: ${PP} bytes past the end at ${JP}`);
-        return this.at = JP + PP, JP
+      take(ee) {
+        const Qe = this.at;
+        if (Qe + ee > this.bytes.length) throw new Error(`msgpack: ${ee} bytes past the end at ${Qe}`);
+        return this.at = Qe + ee, Qe
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -196,931 +196,931 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(PP) {
-        const JP = this.take(8);
-        return PP ? this.view.getBigInt64(JP, !1) : this.view.getBigUint64(JP, !1)
+      int64(ee) {
+        const Qe = this.take(8);
+        return ee ? this.view.getBigInt64(Qe, !1) : this.view.getBigUint64(Qe, !1)
       }
-      str(PP) {
-        const JP = this.take(PP),
-          RP = this.bytes;
-        if (PP < 16) {
-          let fP = "";
-          for (let sP = JP; sP < JP + PP; sP++) {
-            const SP = RP[sP];
-            if (SP >= 128) return AP.decode(RP.subarray(JP, JP + PP));
-            fP += String.fromCharCode(SP)
+      str(ee) {
+        const Qe = this.take(ee),
+          je = this.bytes;
+        if (ee < 16) {
+          let Me = "";
+          for (let ae = Qe; ae < Qe + ee; ae++) {
+            const Re = je[ae];
+            if (Re >= 128) return le.decode(je.subarray(Qe, Qe + ee));
+            Me += String.fromCharCode(Re)
           }
-          return fP
+          return Me
         }
-        return AP.decode(RP.subarray(JP, JP + PP))
+        return le.decode(je.subarray(Qe, Qe + ee))
       }
-      bin(PP) {
-        const JP = this.take(PP);
-        return this.bytes.subarray(JP, JP + PP)
+      bin(ee) {
+        const Qe = this.take(ee);
+        return this.bytes.subarray(Qe, Qe + ee)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(PP) {
+      array(ee) {
         this.enter();
-        const JP = [];
-        for (let RP = 0; RP < PP; RP++) JP.push(this.value());
-        return this.depth--, JP
+        const Qe = [];
+        for (let je = 0; je < ee; je++) Qe.push(this.value());
+        return this.depth--, Qe
       }
-      map(PP) {
+      map(ee) {
         this.enter();
-        const JP = {};
-        for (let RP = 0; RP < PP; RP++) {
-          const PP = this.value(),
-            RP = this.value();
-          JP["__proto__" === PP ? "__proto_" : String(PP)] = RP
+        const Qe = {};
+        for (let je = 0; je < ee; je++) {
+          const ee = this.value(),
+            je = this.value();
+          Qe["__proto__" === ee ? "__proto_" : String(ee)] = je
         }
-        return this.depth--, JP
+        return this.depth--, Qe
       }
-      ext(PP) {
-        const JP = this.view.getInt8(this.take(1)),
-          RP = this.take(PP);
-        if (0 !== JP) {
-          if (-1 === JP) {
-            if (1 === PP) return new Date(NaN);
-            if (4 === PP) return new Date(1e3 * this.view.getUint32(RP, !1));
-            if (8 === PP) {
-              const PP = this.view.getUint32(RP, !1),
-                JP = PP >>> 2,
-                AP = 4294967296 * (3 & PP) + this.view.getUint32(RP + 4, !1);
-              return new Date(1e3 * AP + JP / 1e6)
+      ext(ee) {
+        const Qe = this.view.getInt8(this.take(1)),
+          je = this.take(ee);
+        if (0 !== Qe) {
+          if (-1 === Qe) {
+            if (1 === ee) return new Date(NaN);
+            if (4 === ee) return new Date(1e3 * this.view.getUint32(je, !1));
+            if (8 === ee) {
+              const ee = this.view.getUint32(je, !1),
+                Qe = ee >>> 2,
+                le = 4294967296 * (3 & ee) + this.view.getUint32(je + 4, !1);
+              return new Date(1e3 * le + Qe / 1e6)
             }
-            if (12 === PP) {
-              const PP = this.view.getUint32(RP, !1),
-                JP = 4294967296 * this.view.getInt32(RP + 4, !1) + this.view.getUint32(RP + 8, !1);
-              return new Date(1e3 * JP + PP / 1e6)
+            if (12 === ee) {
+              const ee = this.view.getUint32(je, !1),
+                Qe = 4294967296 * this.view.getInt32(je + 4, !1) + this.view.getUint32(je + 8, !1);
+              return new Date(1e3 * Qe + ee / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${JP} of ${PP} bytes`)
+          throw new Error(`msgpack: ext type ${Qe} of ${ee} bytes`)
         }
       }
     }
-    const SP = new TextEncoder,
-      GP = -(2n ** 63n),
-      lP = 2n ** 63n - 1n,
-      wP = 2n ** 64n - 1n;
+    const Re = new TextEncoder,
+      ne = -(2n ** 63n),
+      Ye = 2n ** 63n - 1n,
+      re = 2n ** 64n - 1n;
 
-    function IP(PP) {
-      const JP = new gP;
-      return JP.value(PP, 0), JP.bytes()
+    function oe(ee) {
+      const Qe = new Ke;
+      return Qe.value(ee, 0), Qe.bytes()
     }
-    class gP {
+    class Ke {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(PP, JP) {
-        if (JP > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof PP) {
+      value(ee, Qe) {
+        if (Qe > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof ee) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(PP ? 195 : 194);
+            return void this.u8(ee ? 195 : 194);
           case "number":
-            return void this.number(PP);
+            return void this.number(ee);
           case "bigint":
-            return void this.bigint(PP);
+            return void this.bigint(ee);
           case "string":
-            return void this.string(PP);
+            return void this.string(ee);
           case "object":
-            if (null === PP) this.u8(192);
-            else if (PP instanceof Uint8Array) this.head(PP.length, 196, -1, 197, 198), this.room(PP.length), this.buf.set(PP, this.at), this.at += PP.length;
-            else if (Array.isArray(PP)) {
-              this.head(PP.length, 220, 144, 220, 221);
-              for (const RP of PP) this.value(RP, JP + 1)
+            if (null === ee) this.u8(192);
+            else if (ee instanceof Uint8Array) this.head(ee.length, 196, -1, 197, 198), this.room(ee.length), this.buf.set(ee, this.at), this.at += ee.length;
+            else if (Array.isArray(ee)) {
+              this.head(ee.length, 220, 144, 220, 221);
+              for (const je of ee) this.value(je, Qe + 1)
             } else {
-              var RP, AP;
-              if (Object.getPrototypeOf(PP) !== Object.prototype && null !== Object.getPrototypeOf(PP)) throw new Error(`msgpack: can't encode a ${null!==(RP=null===(AP=PP.constructor)||void 0===AP?void 0:AP.name)&&void 0!==RP?RP:"object"}`);
+              var je, le;
+              if (Object.getPrototypeOf(ee) !== Object.prototype && null !== Object.getPrototypeOf(ee)) throw new Error(`msgpack: can't encode a ${null!==(je=null===(le=ee.constructor)||void 0===le?void 0:le.name)&&void 0!==je?je:"object"}`);
               {
-                const RP = Object.keys(PP);
-                this.head(RP.length, 222, 128, 222, 223);
-                for (const AP of RP) this.string(AP), this.value(PP[AP], JP + 1)
+                const je = Object.keys(ee);
+                this.head(je.length, 222, 128, 222, 223);
+                for (const le of je) this.string(le), this.value(ee[le], Qe + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof PP)
+            throw new Error("msgpack: can't encode a " + typeof ee)
         }
       }
-      number(PP) {
-        Number.isInteger(PP) && PP >= -2147483648 && PP <= 4294967295 ? PP >= 0 ? PP < 128 ? this.u8(PP) : PP < 256 ? (this.u8(204), this.u8(PP)) : PP < 65536 ? (this.u8(205), this.u16(PP)) : (this.u8(206), this.u32(PP)) : PP >= -32 ? this.u8(PP + 256) : PP >= -128 ? (this.u8(208), this.u8(PP + 256)) : PP >= -32768 ? (this.u8(209), this.u16(PP + 65536)) : (this.u8(210), this.u32(PP >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, PP, !1), this.at += 8)
+      number(ee) {
+        Number.isInteger(ee) && ee >= -2147483648 && ee <= 4294967295 ? ee >= 0 ? ee < 128 ? this.u8(ee) : ee < 256 ? (this.u8(204), this.u8(ee)) : ee < 65536 ? (this.u8(205), this.u16(ee)) : (this.u8(206), this.u32(ee)) : ee >= -32 ? this.u8(ee + 256) : ee >= -128 ? (this.u8(208), this.u8(ee + 256)) : ee >= -32768 ? (this.u8(209), this.u16(ee + 65536)) : (this.u8(210), this.u32(ee >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, ee, !1), this.at += 8)
       }
-      bigint(PP) {
-        const JP = PP >= GP && PP <= lP;
-        if (!JP && (PP < 0n || PP > wP)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(JP ? 211 : 207), this.room(8), JP ? this.view.setBigInt64(this.at, PP, !1) : this.view.setBigUint64(this.at, PP, !1), this.at += 8
+      bigint(ee) {
+        const Qe = ee >= ne && ee <= Ye;
+        if (!Qe && (ee < 0n || ee > re)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(Qe ? 211 : 207), this.room(8), Qe ? this.view.setBigInt64(this.at, ee, !1) : this.view.setBigUint64(this.at, ee, !1), this.at += 8
       }
-      string(PP) {
-        const JP = SP.encode(PP);
-        this.head(JP.length, 217, 160, 218, 219), this.room(JP.length), this.buf.set(JP, this.at), this.at += JP.length
+      string(ee) {
+        const Qe = Re.encode(ee);
+        this.head(Qe.length, 217, 160, 218, 219), this.room(Qe.length), this.buf.set(Qe, this.at), this.at += Qe.length
       }
-      head(PP, JP, RP, AP, fP) {
-        RP >= 0 && PP < (160 === RP ? 32 : 16) ? this.u8(RP | PP) : JP !== AP && PP < 256 ? (this.u8(JP), this.u8(PP)) : PP < 65536 ? (this.u8(AP), this.u16(PP)) : (this.u8(fP), this.u32(PP))
+      head(ee, Qe, je, le, Me) {
+        je >= 0 && ee < (160 === je ? 32 : 16) ? this.u8(je | ee) : Qe !== le && ee < 256 ? (this.u8(Qe), this.u8(ee)) : ee < 65536 ? (this.u8(le), this.u16(ee)) : (this.u8(Me), this.u32(ee))
       }
-      room(PP) {
-        if (this.at + PP <= this.buf.length) return;
-        let JP = 2 * this.buf.length;
-        for (; JP < this.at + PP;) JP *= 2;
-        const RP = new Uint8Array(JP);
-        RP.set(this.buf.subarray(0, this.at)), this.buf = RP, this.view = new DataView(RP.buffer)
+      room(ee) {
+        if (this.at + ee <= this.buf.length) return;
+        let Qe = 2 * this.buf.length;
+        for (; Qe < this.at + ee;) Qe *= 2;
+        const je = new Uint8Array(Qe);
+        je.set(this.buf.subarray(0, this.at)), this.buf = je, this.view = new DataView(je.buffer)
       }
-      u8(PP) {
-        this.room(1), this.buf[this.at++] = PP
+      u8(ee) {
+        this.room(1), this.buf[this.at++] = ee
       }
-      u16(PP) {
-        this.room(2), this.view.setUint16(this.at, PP, !1), this.at += 2
+      u16(ee) {
+        this.room(2), this.view.setUint16(this.at, ee, !1), this.at += 2
       }
-      u32(PP) {
-        this.room(4), this.view.setUint32(this.at, PP, !1), this.at += 4
+      u32(ee) {
+        this.room(4), this.view.setUint32(this.at, ee, !1), this.at += 4
       }
     }
   },
-  45163: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => SP
+  45074: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Re
     });
-    var AP = RP(45149);
-    const fP = new TextDecoder("utf-8", {
+    var le = je(45057);
+    const Me = new TextDecoder("utf-8", {
       ignoreBOM: !0
     });
-    class sP {
-      constructor(PP) {
-        this.buf = PP, this.at = 0, this.view = null
+    class ae {
+      constructor(ee) {
+        this.buf = ee, this.at = 0, this.view = null
       }
       bool() {
         return 0 !== this.u8()
       }
       long() {
-        let PP = this.u8(),
-          JP = 127 & PP,
-          RP = 128;
-        for (; 128 & PP;) {
-          if (RP > 2 ** 63) throw new RangeError("avro: varint too long");
-          PP = this.u8(), JP += (127 & PP) * RP, RP *= 128
+        let ee = this.u8(),
+          Qe = 127 & ee,
+          je = 128;
+        for (; 128 & ee;) {
+          if (je > 2 ** 63) throw new RangeError("avro: varint too long");
+          ee = this.u8(), Qe += (127 & ee) * je, je *= 128
         }
-        return JP % 2 === 1 ? -(JP + 1) / 2 : JP / 2
+        return Qe % 2 === 1 ? -(Qe + 1) / 2 : Qe / 2
       }
       float() {
-        const PP = this.take(4);
-        return this.floats().getFloat32(PP, !0)
+        const ee = this.take(4);
+        return this.floats().getFloat32(ee, !0)
       }
       double() {
-        const PP = this.take(8);
-        return this.floats().getFloat64(PP, !0)
+        const ee = this.take(8);
+        return this.floats().getFloat64(ee, !0)
       }
       str() {
-        const PP = this.size(),
-          JP = this.take(PP),
-          RP = JP + PP;
-        if (PP <= 32) {
-          let PP = "";
-          for (let AP = JP; AP < RP; AP++) {
-            const sP = this.buf[AP];
-            if (sP >= 128) return fP.decode(this.buf.subarray(JP, RP));
-            PP += String.fromCharCode(sP)
+        const ee = this.size(),
+          Qe = this.take(ee),
+          je = Qe + ee;
+        if (ee <= 32) {
+          let ee = "";
+          for (let le = Qe; le < je; le++) {
+            const ae = this.buf[le];
+            if (ae >= 128) return Me.decode(this.buf.subarray(Qe, je));
+            ee += String.fromCharCode(ae)
           }
-          return PP
+          return ee
         }
-        return fP.decode(this.buf.subarray(JP, RP))
+        return Me.decode(this.buf.subarray(Qe, je))
       }
       bytes() {
         return this.fixed(this.size())
       }
-      fixed(PP) {
-        const JP = this.take(PP);
-        return this.buf.slice(JP, JP + PP)
+      fixed(ee) {
+        const Qe = this.take(ee);
+        return this.buf.slice(Qe, Qe + ee)
       }
-      index(PP) {
-        const JP = this.long();
-        if (!(JP >= 0 && JP < PP)) throw new RangeError(`avro: index ${JP} of ${PP}`);
-        return JP
+      index(ee) {
+        const Qe = this.long();
+        if (!(Qe >= 0 && Qe < ee)) throw new RangeError(`avro: index ${Qe} of ${ee}`);
+        return Qe
       }
-      zg(PP) {
-        const JP = [];
-        for (let RP = this.long(); 0 !== RP; RP = this.long()) {
-          RP = this.block(RP);
-          for (let AP = 0; AP < RP; AP++) JP.push(PP(this))
+      mK(ee) {
+        const Qe = [];
+        for (let je = this.long(); 0 !== je; je = this.long()) {
+          je = this.block(je);
+          for (let le = 0; le < je; le++) Qe.push(ee(this))
         }
-        return JP
+        return Qe
       }
-      map(PP) {
-        const JP = {};
-        for (let RP = this.long(); 0 !== RP; RP = this.long()) {
-          RP = this.block(RP);
-          for (let AP = 0; AP < RP; AP++) {
-            JP[this.str()] = PP(this)
+      map(ee) {
+        const Qe = {};
+        for (let je = this.long(); 0 !== je; je = this.long()) {
+          je = this.block(je);
+          for (let le = 0; le < je; le++) {
+            Qe[this.str()] = ee(this)
           }
         }
-        return JP
+        return Qe
       }
       end() {
         if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
       }
-      block(PP) {
-        let JP = PP;
-        if (JP < 0 && (JP = -JP, this.long()), JP > this.buf.length - this.at) throw new RangeError(`avro: block of ${JP} items in ${this.buf.length-this.at} bytes`);
-        return JP
+      block(ee) {
+        let Qe = ee;
+        if (Qe < 0 && (Qe = -Qe, this.long()), Qe > this.buf.length - this.at) throw new RangeError(`avro: block of ${Qe} items in ${this.buf.length-this.at} bytes`);
+        return Qe
       }
       floats() {
         return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
       }
       size() {
-        const PP = this.long();
-        if (PP < 0) throw new RangeError(`avro: length ${PP}`);
-        return PP
+        const ee = this.long();
+        if (ee < 0) throw new RangeError(`avro: length ${ee}`);
+        return ee
       }
       u8() {
-        const PP = this.buf[this.at];
-        if (void 0 === PP) throw new RangeError("avro: truncated");
-        return this.at++, PP
+        const ee = this.buf[this.at];
+        if (void 0 === ee) throw new RangeError("avro: truncated");
+        return this.at++, ee
       }
-      take(PP) {
-        const JP = this.at;
-        if (PP > this.buf.length - JP) throw new RangeError("avro: truncated");
-        return this.at = JP + PP, JP
+      take(ee) {
+        const Qe = this.at;
+        if (ee > this.buf.length - Qe) throw new RangeError("avro: truncated");
+        return this.at = Qe + ee, Qe
       }
     }
 
-    function SP(PP, JP) {
-      const RP = new sP(JP),
-        fP = (0, AP.eb)(PP, RP);
-      return RP.end(), fP
+    function Re(ee, Qe) {
+      const je = new ae(Qe),
+        Me = (0, le.nb)(ee, je);
+      return je.end(), Me
     }
   },
-  45149: (PP, JP, RP) => {
-    RP.d(JP, {
-      A: () => fP,
-      E: () => GP,
-      H: () => vP,
-      K: () => aP,
-      M: () => hP,
-      N: () => DP,
-      O: () => IP,
-      R: () => gP,
-      S: () => YP,
-      U: () => yP,
-      Y: () => HP,
-      ab: () => zP,
-      db: () => lP,
-      e: () => nP,
-      eb: () => WP,
-      f: () => pP,
-      g: () => xP,
-      h: () => LP,
-      k: () => TP,
-      l: () => AP,
-      m: () => sP,
-      p: () => ZP,
-      r: () => jP,
-      s: () => wP,
-      v: () => SP,
-      y: () => iP
+  45057: (ee, Qe, je) => {
+    je.d(Qe, {
+      C: () => Re,
+      F: () => te,
+      J: () => Me,
+      N: () => ne,
+      P: () => Ae,
+      R: () => Fe,
+      T: () => Ge,
+      W: () => Se,
+      Y: () => oe,
+      _: () => Ke,
+      bb: () => ge,
+      e: () => ve,
+      f: () => Ne,
+      fb: () => we,
+      gb: () => pe,
+      i: () => Pe,
+      j: () => me,
+      k: () => he,
+      kb: () => fe,
+      lb: () => Ye,
+      n: () => le,
+      nb: () => Be,
+      r: () => ae,
+      u: () => ce,
+      x: () => ie,
+      z: () => re
     });
-    const AP = 2,
-      fP = 12,
-      sP = 27,
-      SP = 40,
-      GP = 52,
-      lP = 59,
-      wP = 63,
-      IP = 83,
-      gP = 84,
-      jP = 89,
-      vP = 91,
-      yP = 93,
-      zP = 94,
-      pP = 95,
-      xP = 97,
-      LP = 101,
-      HP = 102,
-      ZP = 73,
-      nP = 16,
-      DP = 86,
-      TP = 60,
-      hP = 17,
-      aP = 56,
-      YP = 100,
-      iP = 81;
+    const le = 2,
+      Me = 12,
+      ae = 27,
+      Re = 40,
+      ne = 52,
+      Ye = 59,
+      re = 63,
+      oe = 83,
+      Ke = 84,
+      ie = 89,
+      Ae = 91,
+      we = 93,
+      fe = 94,
+      Ne = 95,
+      Pe = 97,
+      me = 101,
+      pe = 102,
+      ce = 73,
+      ve = 16,
+      Se = 86,
+      he = 60,
+      Ge = 17,
+      Fe = 56,
+      ge = 100,
+      te = 81;
 
-    function WP(PP, JP) {
-      switch (PP) {
-        case AP:
-          return function(PP) {
+    function Be(ee, Qe) {
+      switch (ee) {
+        case le:
+          return function(ee) {
             return {
-              RP: tP(PP),
-              sP: PP.float(),
-              SP: PP.long()
+              je: Ee(ee),
+              Re: ee.float(),
+              ne: ee.long()
             }
-          }(JP);
-        case fP:
-          return function(PP) {
+          }(Qe);
+        case Me:
+          return function(ee) {
             return {
-              WJ: oP(PP),
-              mJ: oP(PP)
+              WQ: qe(ee),
+              CQ: qe(ee)
             }
-          }(JP);
-        case sP:
-          return function(PP) {
+          }(Qe);
+        case ae:
+          return function(ee) {
             return {
-              OJ: PP.bool(),
-              rJ: oP(PP)
+              yQ: ee.bool(),
+              IQ: qe(ee)
             }
-          }(JP);
-        case SP:
-          return JP.str();
-        case GP:
-          return function(PP) {
+          }(Qe);
+        case Re:
+          return Qe.str();
+        case ne:
+          return function(ee) {
             return {
-              id: PP.long(),
-              Zf: SJ(PP)
+              id: ee.long(),
+              GM: RQ(ee)
             }
-          }(JP);
-        case lP:
-          return function(PP) {
+          }(Qe);
+        case Ye:
+          return function(ee) {
             return {
-              LA: oP(PP),
-              HA: lJ(PP)
+              Gl: qe(ee),
+              Fl: YQ(ee)
             }
-          }(JP);
-        case wP:
-          return JP.str();
-        case IP:
-        case gP:
-          return JP.long();
-        case jP:
-          return function(PP) {
+          }(Qe);
+        case re:
+          return Qe.str();
+        case oe:
+        case Ke:
+          return Qe.long();
+        case ie:
+          return function(ee) {
             return {
-              MP: PP.long(),
-              UP: PP.bool(),
-              tP: PP.float()
+              eQ: ee.long(),
+              QQ: ee.bool(),
+              jQ: ee.float()
             }
-          }(JP);
-        case vP:
-          return JP.long();
-        case yP:
-          return function(PP) {
+          }(Qe);
+        case Ae:
+          return Qe.long();
+        case we:
+          return function(ee) {
             return {
-              NJ: PP.bool(),
-              cJ: gJ(PP)
+              dQ: ee.bool(),
+              kQ: KQ(ee)
             }
-          }(JP);
-        case zP:
-          return function(PP) {
+          }(Qe);
+        case fe:
+          return function(ee) {
             return {
-              id: PP.str(),
-              position: IJ(PP),
-              bs: jJ(PP),
-              style: eP(PP),
-              Es: PP.bool()
+              id: ee.str(),
+              position: oQ(ee),
+              sa: iQ(ee),
+              style: He(ee),
+              da: ee.bool()
             }
-          }(JP);
-        case pP:
-          return function(PP) {
+          }(Qe);
+        case Ne:
+          return function(ee) {
             return {
-              id: oP(PP)
+              id: qe(ee)
             }
-          }(JP);
-        case xP:
-          return function(PP) {
+          }(Qe);
+        case Pe:
+          return function(ee) {
             return {
-              vR: PP.long(),
-              yR: PP.str(),
-              zR: fJ(PP),
-              pR: fJ(PP),
-              xR: oP(PP),
-              LR: oP(PP),
-              HR: oP(PP),
-              ZR: oP(PP),
-              nR: oP(PP),
-              DR: fJ(PP),
-              hR: fJ(PP),
-              aR: oP(PP),
-              YR: oP(PP),
-              iR: oP(PP)
+              vj: ee.long(),
+              Sj: ee.str(),
+              hj: MQ(ee),
+              Gj: MQ(ee),
+              Fj: qe(ee),
+              gj: qe(ee),
+              tj: qe(ee),
+              Bj: qe(ee),
+              zj: qe(ee),
+              Lj: MQ(ee),
+              Tj: MQ(ee),
+              Uj: qe(ee),
+              qj: qe(ee),
+              Jj: qe(ee)
             }
-          }(JP);
-        case LP:
-          return JP.str();
-        case HP:
-          return JP.long();
-        case ZP:
-          return function(PP) {
+          }(Qe);
+        case me:
+          return Qe.str();
+        case pe:
+          return Qe.long();
+        case ce:
+          return function(ee) {
             return {
-              PJ: PP.long(),
-              JJ: PP.str(),
-              RJ: PP.float()
+              RQ: ee.long(),
+              nQ: ee.str(),
+              YQ: ee.float()
             }
-          }(JP);
-        case nP:
-          return function(PP) {
+          }(Qe);
+        case ve:
+          return function(ee) {
             return {
-              qs: PP.bool(),
-              es: oP(PP),
-              ds: PP.str(),
-              Ks: yJ(PP),
-              Bs: yJ(PP),
-              Qs: PP.bool(),
-              Cs: PP.long(),
-              Ms: zJ(PP)
+              Ta: ee.bool(),
+              Ua: qe(ee),
+              qa: ee.str(),
+              Ja: wQ(ee),
+              Wa: wQ(ee),
+              Ca: ee.bool(),
+              ya: ee.long(),
+              Ia: fQ(ee)
             }
-          }(JP);
-        case DP:
-          return function(PP) {
+          }(Qe);
+        case Se:
+          return function(ee) {
             return {
-              WR: oP(PP)
+              Wj: qe(ee)
             }
-          }(JP);
-        case TP:
-          return function(PP) {
+          }(Qe);
+        case he:
+          return function(ee) {
             return {
-              BJ: PP.str(),
-              QJ: PP.str(),
-              CJ: pJ(PP),
-              MJ: PP.str(),
-              UJ: EP(PP),
-              tJ: PP.float()
+              DQ: ee.str(),
+              ej: ee.str(),
+              Qj: NQ(ee),
+              jj: ee.str(),
+              lj: Ze(ee),
+              Mj: ee.float()
             }
-          }(JP);
-        case hP:
-          return function(PP) {
+          }(Qe);
+        case Ge:
+          return function(ee) {
             return {
-              BJ: PP.str(),
-              QJ: PP.str(),
-              CJ: pJ(PP)
+              DQ: ee.str(),
+              ej: ee.str(),
+              Qj: NQ(ee)
             }
-          }(JP);
-        case aP:
-          return function(PP) {
-            return PP.zg(xJ)
-          }(JP);
-        case YP:
-          return function(PP) {
+          }(Qe);
+        case Fe:
+          return function(ee) {
+            return ee.mK(PQ)
+          }(Qe);
+        case ge:
+          return function(ee) {
             return {
-              GP: HJ(PP),
-              jP: BP(PP)
+              Ye: pQ(ee),
+              fe: de(ee)
             }
-          }(JP);
-        case iP:
-          return function(PP) {
+          }(Qe);
+        case te:
+          return function(ee) {
             return {
-              WA: PP.bool(),
-              mA: oP(PP),
-              OA: nJ(PP),
-              XA: FJ(PP)
+              Jl: ee.bool(),
+              Wl: qe(ee),
+              Cl: vQ(ee),
+              Il: CQ(ee)
             }
-          }(JP);
+          }(Qe);
         default:
-          throw new Error(`no reader for to-client message ${PP}`)
+          throw new Error(`no reader for to-client message ${ee}`)
       }
     }
 
-    function mP(PP) {
+    function ze(ee) {
       return {
-        entityName: PP.str()
+        entityName: ee.str()
       }
     }
 
-    function OP(PP) {
-      const JP = PP.index(4);
-      return 0 === JP ? PP.str() : 1 === JP ? PP.long() : 2 === JP ? PP.bool() : mP(PP)
+    function Le(ee) {
+      const Qe = ee.index(4);
+      return 0 === Qe ? ee.str() : 1 === Qe ? ee.long() : 2 === Qe ? ee.bool() : ze(ee)
     }
 
-    function rP(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
-        return PP.map(OP)
-      }(PP)
+    function Te(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return ee.map(Le)
+      }(ee)
     }
 
-    function XP(PP) {
+    function Ue(ee) {
       return {
-        translationKey: PP.str(),
-        params: rP(PP)
+        translationKey: ee.str(),
+        params: Te(ee)
       }
     }
 
-    function oP(PP) {
-      return 0 === PP.index(2) ? null : PP.str()
+    function qe(ee) {
+      return 0 === ee.index(2) ? null : ee.str()
     }
 
-    function NP(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
+    function Je(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          color: oP(PP),
-          colour: oP(PP),
-          fontSize: oP(PP)
+          color: qe(ee),
+          colour: qe(ee),
+          fontSize: qe(ee)
         }
-      }(PP)
+      }(ee)
     }
 
-    function cP(PP) {
+    function We(ee) {
       return {
-        icon: PP.str(),
-        style: NP(PP)
+        icon: ee.str(),
+        style: Je(ee)
       }
     }
 
-    function FP(PP) {
-      const JP = PP.index(3);
-      return 0 === JP ? {
-        string: PP.str()
-      } : 1 === JP ? {
-        styledEntityName: mP(PP)
+    function Ce(ee) {
+      const Qe = ee.index(3);
+      return 0 === Qe ? {
+        string: ee.str()
+      } : 1 === Qe ? {
+        styledEntityName: ze(ee)
       } : {
-        styledTranslatedText: XP(PP)
+        styledTranslatedText: Ue(ee)
       }
     }
 
-    function kP(PP) {
-      const JP = PP.index(3);
-      return 0 === JP ? null : 1 === JP ? PP.str() : PP.long()
+    function ye(ee) {
+      const Qe = ee.index(3);
+      return 0 === Qe ? null : 1 === Qe ? ee.str() : ee.long()
     }
 
-    function qP(PP) {
-      return 0 === PP.index(2) ? null : PP.float()
+    function Ie(ee) {
+      return 0 === ee.index(2) ? null : ee.float()
     }
 
-    function eP(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
+    function He(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          color: oP(PP),
-          colour: oP(PP),
-          fontWeight: kP(PP),
-          fontStyle: oP(PP),
-          fontSize: oP(PP),
-          opacity: qP(PP)
+          color: qe(ee),
+          colour: qe(ee),
+          fontWeight: ye(ee),
+          fontStyle: qe(ee),
+          fontSize: qe(ee),
+          opacity: Ie(ee)
         }
-      }(PP)
+      }(ee)
     }
 
-    function dP(PP) {
+    function se(ee) {
       return {
-        str: FP(PP),
-        style: eP(PP),
-        clickableUrl: oP(PP)
+        str: Ce(ee),
+        style: He(ee),
+        clickableUrl: qe(ee)
       }
     }
 
-    function KP(PP) {
-      return PP.str()
+    function be(ee) {
+      return ee.str()
     }
 
-    function BP(PP) {
-      return PP.zg(KP)
+    function de(ee) {
+      return ee.mK(be)
     }
 
-    function QP(PP) {
-      return 0 === PP.index(2) ? null : BP(PP)
+    function ke(ee) {
+      return 0 === ee.index(2) ? null : de(ee)
     }
 
-    function CP(PP) {
+    function Oe(ee) {
       return {
-        type: PP.str(),
-        progress: PP.float(),
-        width: oP(PP),
-        height: oP(PP),
-        colours: QP(PP),
-        backgroundColour: oP(PP)
+        type: ee.str(),
+        progress: ee.float(),
+        width: qe(ee),
+        height: qe(ee),
+        colours: ke(ee),
+        backgroundColour: qe(ee)
       }
     }
 
-    function MP(PP) {
+    function Xe(ee) {
       return {
-        type: PP.str(),
-        action: PP.str(),
-        style: eP(PP)
+        type: ee.str(),
+        action: ee.str(),
+        style: He(ee)
       }
     }
 
-    function UP(PP) {
-      const JP = PP.index(7);
-      return 0 === JP ? {
-        string: PP.str()
-      } : 1 === JP ? {
-        entityName: mP(PP)
-      } : 2 === JP ? {
-        translatedText: XP(PP)
-      } : 3 === JP ? {
-        styledIcon: cP(PP)
-      } : 4 === JP ? {
-        AP: dP(PP)
-      } : 5 === JP ? {
-        styledProgressBar: CP(PP)
+    function xe(ee) {
+      const Qe = ee.index(7);
+      return 0 === Qe ? {
+        string: ee.str()
+      } : 1 === Qe ? {
+        entityName: ze(ee)
+      } : 2 === Qe ? {
+        translatedText: Ue(ee)
+      } : 3 === Qe ? {
+        styledIcon: We(ee)
+      } : 4 === Qe ? {
+        Me: se(ee)
+      } : 5 === Qe ? {
+        styledProgressBar: Oe(ee)
       } : {
-        styledKeyBinding: MP(PP)
+        styledKeyBinding: Xe(ee)
       }
     }
 
-    function tP(PP) {
-      return PP.zg(UP)
+    function Ee(ee) {
+      return ee.mK(xe)
     }
-    const bP = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
+    const Ve = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
 
-    function VP(PP) {
-      return bP[PP.index(5)]
-    }
-
-    function EP(PP) {
-      return 0 === PP.index(2) ? null : PP.double()
+    function ue(ee) {
+      return Ve[ee.index(5)]
     }
 
-    function uP(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
+    function Ze(ee) {
+      return 0 === ee.index(2) ? null : ee.double()
+    }
+
+    function De(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          hf: EP(PP),
-          af: PP.double(),
-          Yf: PP.double(),
-          Wf: PP.bool(),
-          description: tP(PP),
-          mf: PP.str(),
-          scale: EP(PP),
-          rotation: EP(PP)
+          BM: Ze(ee),
+          zM: ee.double(),
+          LM: ee.double(),
+          TM: ee.bool(),
+          description: Ee(ee),
+          UM: ee.str(),
+          scale: Ze(ee),
+          rotation: Ze(ee)
         }
-      }(PP)
+      }(ee)
     }
 
-    function PJ(PP) {
-      return 0 === PP.index(2) ? null : PP.bool()
+    function eQ(ee) {
+      return 0 === ee.index(2) ? null : ee.bool()
     }
 
-    function JJ(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
+    function QQ(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          rf: PP.double(),
-          icon: PP.str(),
-          label: tP(PP),
-          Xf: PP.bool(),
-          scale: EP(PP),
-          rotation: EP(PP),
-          Nf: PJ(PP)
+          JM: ee.double(),
+          icon: ee.str(),
+          label: Ee(ee),
+          WM: ee.bool(),
+          scale: Ze(ee),
+          rotation: Ze(ee),
+          CM: eQ(ee)
         }
-      }(PP)
+      }(ee)
     }
 
-    function RJ(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
+    function jQ(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          hf: EP(PP),
-          kf: PP.double(),
-          qf: PP.double(),
-          ef: PP.double(),
-          gravity: PP.double(),
-          df: PP.double(),
-          Kf: PP.double(),
-          Bf: PP.double(),
-          Wf: PP.bool(),
-          description: tP(PP),
-          icon: oP(PP)
+          BM: Ze(ee),
+          IM: ee.double(),
+          HM: ee.double(),
+          sM: ee.double(),
+          gravity: ee.double(),
+          bM: ee.double(),
+          dM: ee.double(),
+          kM: ee.double(),
+          TM: ee.bool(),
+          description: Ee(ee),
+          icon: qe(ee)
         }
-      }(PP)
+      }(ee)
     }
 
-    function AJ(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
+    function lQ(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          speed: PP.double(),
-          Cf: PP.double(),
-          label: tP(PP),
-          icon: oP(PP),
-          scale: EP(PP),
-          rotation: EP(PP)
+          speed: ee.double(),
+          XM: ee.double(),
+          label: Ee(ee),
+          icon: qe(ee),
+          scale: Ze(ee),
+          rotation: Ze(ee)
         }
-      }(PP)
+      }(ee)
     }
 
-    function fJ(PP) {
-      return 0 === PP.index(2) ? null : PP.long()
+    function MQ(ee) {
+      return 0 === ee.index(2) ? null : ee.long()
     }
 
-    function sJ(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
+    function aQ(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          Uf: PP.long(),
-          tf: PP.double(),
-          bf: PP.double(),
-          Vf: fJ(PP),
-          label: tP(PP),
-          icon: oP(PP)
+          EM: ee.long(),
+          VM: ee.double(),
+          uM: ee.double(),
+          ZM: MQ(ee),
+          label: Ee(ee),
+          icon: qe(ee)
         }
-      }(PP)
+      }(ee)
     }
 
-    function SJ(PP) {
+    function RQ(ee) {
       return {
-        type: VP(PP),
-        progressBar: uP(PP),
-        timedClick: JJ(PP),
-        gravityBar: RJ(PP),
-        precisionBar: AJ(PP),
-        rhythmClick: sJ(PP)
+        type: ue(ee),
+        progressBar: De(ee),
+        timedClick: QQ(ee),
+        gravityBar: jQ(ee),
+        precisionBar: lQ(ee),
+        rhythmClick: aQ(ee)
       }
     }
-    const GJ = ["playerGone", "rateLimited"];
+    const nQ = ["playerGone", "rateLimited"];
 
-    function lJ(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
-        return GJ[PP.index(2)]
-      }(PP)
+    function YQ(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return nQ[ee.index(2)]
+      }(ee)
     }
 
-    function wJ(PP) {
-      return PP.float()
+    function rQ(ee) {
+      return ee.float()
     }
 
-    function IJ(PP) {
-      return PP.zg(wJ)
+    function oQ(ee) {
+      return ee.mK(rQ)
     }
 
-    function gJ(PP) {
-      return 0 === PP.index(2) ? null : IJ(PP)
+    function KQ(ee) {
+      return 0 === ee.index(2) ? null : oQ(ee)
     }
 
-    function jJ(PP) {
-      return 0 === PP.index(2) ? null : tP(PP)
+    function iQ(ee) {
+      return 0 === ee.index(2) ? null : Ee(ee)
     }
 
-    function vJ(PP) {
-      return PP.long()
+    function AQ(ee) {
+      return ee.long()
     }
 
-    function yJ(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
-        return PP.zg(vJ)
-      }(PP)
+    function wQ(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return ee.mK(AQ)
+      }(ee)
     }
 
-    function zJ(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
+    function fQ(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          ss: PP.str(),
-          gs: PP.long()
+          la: ee.str(),
+          ra: ee.long()
         }
-      }(PP)
+      }(ee)
     }
 
-    function pJ(PP) {
-      const JP = PP.index(3);
-      return 0 === JP ? null : 1 === JP ? PP.str() : XP(PP)
+    function NQ(ee) {
+      const Qe = ee.index(3);
+      return 0 === Qe ? null : 1 === Qe ? ee.str() : Ue(ee)
     }
 
-    function xJ(PP) {
+    function PQ(ee) {
       return {
-        aA: PP.str(),
-        YA: PP.str(),
-        iA: PP.str()
+        Tl: ee.str(),
+        Ul: ee.str(),
+        ql: ee.str()
       }
     }
 
-    function LJ(PP) {
+    function mQ(ee) {
       return {
-        lP: PP.str(),
-        wP: oP(PP),
-        IP: oP(PP),
-        gP: BP(PP)
+        oe: ee.str(),
+        Ke: qe(ee),
+        ie: qe(ee),
+        Ae: de(ee)
       }
     }
 
-    function HJ(PP) {
-      return PP.zg(LJ)
+    function pQ(ee) {
+      return ee.mK(mQ)
     }
 
-    function ZJ(PP) {
+    function cQ(ee) {
       return {
-        rA: PP.str(),
-        x: PP.long(),
-        y: PP.long(),
-        z: PP.long()
+        yl: ee.str(),
+        x: ee.long(),
+        y: ee.long(),
+        z: ee.long()
       }
     }
 
-    function nJ(PP) {
-      return PP.zg(ZJ)
+    function vQ(ee) {
+      return ee.mK(cQ)
     }
 
-    function DJ(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
+    function SQ(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          Pf: PP.float(),
-          Jf: PP.long(),
-          Rf: PP.long()
+          RM: ee.float(),
+          nM: ee.long(),
+          YM: ee.long()
         }
-      }(PP)
+      }(ee)
     }
 
-    function TJ(PP) {
+    function hQ(ee) {
       return {
-        blockName: PP.str(),
-        CA: PP.bool(),
-        MA: PP.bool(),
-        UA: PP.bool(),
-        tA: PP.float(),
-        bA: PP.float(),
-        VA: PP.long(),
-        EA: DJ(PP)
+        blockName: ee.str(),
+        Zl: ee.bool(),
+        Dl: ee.bool(),
+        eM: ee.bool(),
+        QM: ee.float(),
+        jM: ee.float(),
+        lM: ee.long(),
+        MM: SQ(ee)
       }
     }
 
-    function hJ(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
-        return PP.zg(TJ)
-      }(PP)
+    function GQ(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
+        return ee.mK(hQ)
+      }(ee)
     }
 
-    function aJ(PP) {
+    function FQ(ee) {
       return {
-        KA: PP.str(),
-        BA: hJ(PP)
+        El: ee.str(),
+        Vl: GQ(ee)
       }
     }
 
-    function YJ(PP) {
+    function gQ(ee) {
       return {
-        blockName: PP.str(),
-        frequency: PP.float()
+        blockName: ee.str(),
+        frequency: ee.float()
       }
     }
 
-    function iJ(PP) {
-      return PP.zg(YJ)
+    function tQ(ee) {
+      return ee.mK(gQ)
     }
 
-    function WJ(PP) {
+    function BQ(ee) {
       return {
-        sf: PP.str(),
-        Sf: PP.str(),
-        frequency: PP.float(),
-        Gf: iJ(PP)
+        KM: ee.str(),
+        iM: ee.str(),
+        frequency: ee.float(),
+        AM: tQ(ee)
       }
     }
 
-    function mJ(PP) {
-      return PP.zg(WJ)
+    function zQ(ee) {
+      return ee.mK(BQ)
     }
 
-    function OJ(PP) {
+    function LQ(ee) {
       return {
-        blockName: PP.str(),
-        radius: PP.long(),
-        jf: PP.long(),
-        cA: PP.long(),
-        FA: PP.long(),
-        vf: PP.float()
+        blockName: ee.str(),
+        radius: ee.long(),
+        PM: ee.long(),
+        bl: ee.long(),
+        dl: ee.long(),
+        mM: ee.float()
       }
     }
 
-    function rJ(PP) {
-      return PP.zg(OJ)
+    function TQ(ee) {
+      return ee.mK(LQ)
     }
 
-    function XJ(PP) {
+    function UQ(ee) {
       return {
-        cA: PP.long(),
-        FA: PP.long(),
-        kA: PP.long(),
-        qA: PP.bool(),
-        eA: aJ(PP),
-        Af: mJ(PP),
-        wf: rJ(PP)
+        bl: ee.long(),
+        dl: ee.long(),
+        kl: ee.long(),
+        Ol: ee.bool(),
+        Xl: FQ(ee),
+        rM: zQ(ee),
+        fM: TQ(ee)
       }
     }
 
-    function oJ(PP) {
-      return PP.zg(XJ)
+    function qQ(ee) {
+      return ee.mK(UQ)
     }
 
-    function NJ(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
+    function JQ(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          name: PP.str(),
-          Lf: oP(PP)
+          name: ee.str(),
+          SM: qe(ee)
         }
-      }(PP)
+      }(ee)
     }
 
-    function cJ(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
+    function WQ(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          terrain: NJ(PP),
-          Hf: rJ(PP)
+          terrain: JQ(ee),
+          hM: TQ(ee)
         }
-      }(PP)
+      }(ee)
     }
 
-    function FJ(PP) {
-      return 0 === PP.index(2) ? null : function(PP) {
+    function CQ(ee) {
+      return 0 === ee.index(2) ? null : function(ee) {
         return {
-          layers: oJ(PP),
-          yf: cJ(PP)
+          layers: qQ(ee),
+          pM: WQ(ee)
         }
-      }(PP)
+      }(ee)
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

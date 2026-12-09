@@ -1,14 +1,14 @@
 export const id = 262;
 export const ids = [262];
 export const modules = {
-  37337: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => rP,
-      f: () => OP,
-      g: () => mP
+  37330: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Te,
+      f: () => Le,
+      g: () => ze
     });
-    var AP = RP(37339);
-    const fP = {
+    var le = je(37339);
+    const Me = {
         fileBytes: 4194304,
         vertices: 65535,
         indices: 196608,
@@ -20,7 +20,7 @@ export const modules = {
         images: 8,
         imageSide: 1024
       },
-      sP = {
+      ae = {
         items: 1024,
         perFile: 1024,
         surfaces: 256,
@@ -28,373 +28,373 @@ export const modules = {
         bounds: 16,
         attributeMembers: 32
       },
-      SP = 1048576,
-      GP = "is not a binary glTF 2.0 file",
-      lP = "loads data from outside the file",
-      wP = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
-      IP = {
+      Re = 1048576,
+      ne = "is not a binary glTF 2.0 file",
+      Ye = "loads data from outside the file",
+      re = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
+      oe = {
         POSITION: "VEC3",
         NORMAL: "VEC3",
         TEXCOORD_0: "VEC2",
         COLOR_0: "VEC4"
       },
-      gP = {
+      Ke = {
         type: "VEC2",
         componentTypes: [5126, 5121, 5123]
       },
-      jP = {
+      ie = {
         TANGENT: {
           type: "VEC4",
           componentTypes: [5126]
         },
-        TEXCOORD_1: gP,
-        TEXCOORD_2: gP,
-        TEXCOORD_3: gP,
-        TEXCOORD_4: gP,
-        TEXCOORD_5: gP
+        TEXCOORD_1: Ke,
+        TEXCOORD_2: Ke,
+        TEXCOORD_3: Ke,
+        TEXCOORD_4: Ke,
+        TEXCOORD_5: Ke
       },
-      vP = new Set(AP.i.map((PP => {
-        let [JP] = PP;
-        return JP
+      Ae = new Set(le.h.map((ee => {
+        let [Qe] = ee;
+        return Qe
       }))),
-      yP = {
+      we = {
         1: "line",
         2: "line loop",
         3: "line strip",
         5: "triangle strip",
         6: "triangle fan"
       },
-      zP = 5126;
+      fe = 5126;
 
-    function pP(PP) {
-      return PP.toLocaleString("en-US")
+    function Ne(ee) {
+      return ee.toLocaleString("en-US")
     }
 
-    function xP(PP, JP, RP) {
-      return PP > JP ? `has ${pP(PP)} ${RP} (the limit is ${pP(JP)})` : null
+    function Pe(ee, Qe, je) {
+      return ee > Qe ? `has ${Ne(ee)} ${je} (the limit is ${Ne(Qe)})` : null
     }
 
-    function LP(PP, JP) {
-      return Number.isInteger(PP) && PP >= 0 && PP < (null !== JP && void 0 !== JP ? JP : 0)
+    function me(ee, Qe) {
+      return Number.isInteger(ee) && ee >= 0 && ee < (null !== Qe && void 0 !== Qe ? Qe : 0)
     }
 
-    function HP(PP) {
-      return Number.isInteger(PP) && PP >= 0
+    function pe(ee) {
+      return Number.isInteger(ee) && ee >= 0
     }
 
-    function ZP(PP, JP) {
-      return void 0 !== PP && (!Array.isArray(PP) || PP.length > JP)
+    function ce(ee, Qe) {
+      return void 0 !== ee && (!Array.isArray(ee) || ee.length > Qe)
     }
 
-    function nP(PP, JP) {
-      return "object" === typeof PP && null !== PP && Object.keys(PP).length > JP
+    function ve(ee, Qe) {
+      return "object" === typeof ee && null !== ee && Object.keys(ee).length > Qe
     }
 
-    function DP(PP) {
-      var JP;
-      return `${PP.normalized?"normalized ":""}${null!==(JP=AP.f[PP.componentType])&&void 0!==JP?JP:PP.componentType} ${PP.type}`
+    function Se(ee) {
+      var Qe;
+      return `${ee.normalized?"normalized ":""}${null!==(Qe=le.e[ee.componentType])&&void 0!==Qe?Qe:ee.componentType} ${ee.type}`
     }
 
-    function TP(PP) {
-      const JP = JP => {
-        var RP;
-        return null !== (RP = PP[JP]) && void 0 !== RP ? RP : -1
+    function he(ee) {
+      const Qe = Qe => {
+        var je;
+        return null !== (je = ee[Qe]) && void 0 !== je ? je : -1
       };
-      return 255 === JP(0) && 216 === JP(1) ? "JPEG" : 82 === JP(0) && 73 === JP(1) && 87 === JP(8) && 69 === JP(9) ? "WebP" : 171 === JP(0) && 75 === JP(1) && 84 === JP(2) && 88 === JP(3) ? "KTX2" : "non-PNG"
+      return 255 === Qe(0) && 216 === Qe(1) ? "JPEG" : 82 === Qe(0) && 73 === Qe(1) && 87 === Qe(8) && 69 === Qe(9) ? "WebP" : 171 === Qe(0) && 75 === Qe(1) && 84 === Qe(2) && 88 === Qe(3) ? "KTX2" : "non-PNG"
     }
 
-    function hP(PP) {
-      return PP.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((JP, RP) => PP[RP] === JP)) && 73 === PP[12] && 72 === PP[13] && 68 === PP[14] && 82 === PP[15]
+    function Ge(ee) {
+      return ee.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((Qe, je) => ee[je] === Qe)) && 73 === ee[12] && 72 === ee[13] && 68 === ee[14] && 82 === ee[15]
     }
 
-    function aP(PP) {
-      return /^[aeiou]/i.test(PP) ? `an ${PP}` : `a ${PP}`
+    function Fe(ee) {
+      return /^[aeiou]/i.test(ee) ? `an ${ee}` : `a ${ee}`
     }
 
-    function YP(PP) {
-      const JP = PP.byteStride;
-      return void 0 === JP || Number.isInteger(JP) && JP >= 4 && JP <= 252 && JP % 4 === 0
+    function ge(ee) {
+      const Qe = ee.byteStride;
+      return void 0 === Qe || Number.isInteger(Qe) && Qe >= 4 && Qe <= 252 && Qe % 4 === 0
     }
 
-    function iP(PP, JP, RP) {
-      var AP, fP;
-      const sP = null === (AP = PP.bufferViews) || void 0 === AP ? void 0 : AP[RP];
-      if (!sP || !JP || 0 !== sP.buffer) return null;
-      const SP = null !== (fP = sP.byteOffset) && void 0 !== fP ? fP : 0;
-      return !HP(SP) || !HP(sP.byteLength) || SP + sP.byteLength > JP.byteLength ? null : JP.subarray(SP, SP + sP.byteLength)
+    function te(ee, Qe, je) {
+      var le, Me;
+      const ae = null === (le = ee.bufferViews) || void 0 === le ? void 0 : le[je];
+      if (!ae || !Qe || 0 !== ae.buffer) return null;
+      const Re = null !== (Me = ae.byteOffset) && void 0 !== Me ? Me : 0;
+      return !pe(Re) || !pe(ae.byteLength) || Re + ae.byteLength > Qe.byteLength ? null : Qe.subarray(Re, Re + ae.byteLength)
     }
 
-    function WP(PP, JP) {
-      var RP, fP, sP;
-      const SP = AP.r[JP.type],
-        GP = AP.d[JP.componentType];
-      if (!SP || !GP || !Number.isInteger(JP.count) || JP.count < 0) return !1;
-      if (void 0 === JP.bufferView) return !0;
-      const lP = null === (RP = PP.bufferViews) || void 0 === RP ? void 0 : RP[JP.bufferView],
-        wP = null !== (fP = JP.byteOffset) && void 0 !== fP ? fP : 0;
-      if (!lP || !HP(wP) || wP % GP !== 0) return !1;
-      const IP = SP * GP,
-        gP = null !== (sP = lP.byteStride) && void 0 !== sP ? sP : IP;
-      if (gP < IP) return !1;
-      return (0 === JP.count ? 0 : wP + gP * (JP.count - 1) + IP) <= lP.byteLength
+    function Be(ee, Qe) {
+      var je, Me, ae;
+      const Re = le.s[Qe.type],
+        ne = le.c[Qe.componentType];
+      if (!Re || !ne || !Number.isInteger(Qe.count) || Qe.count < 0) return !1;
+      if (void 0 === Qe.bufferView) return !0;
+      const Ye = null === (je = ee.bufferViews) || void 0 === je ? void 0 : je[Qe.bufferView],
+        re = null !== (Me = Qe.byteOffset) && void 0 !== Me ? Me : 0;
+      if (!Ye || !pe(re) || re % ne !== 0) return !1;
+      const oe = Re * ne,
+        Ke = null !== (ae = Ye.byteStride) && void 0 !== ae ? ae : oe;
+      if (Ke < oe) return !1;
+      return (0 === Qe.count ? 0 : re + Ke * (Qe.count - 1) + oe) <= Ye.byteLength
     }
 
-    function mP(PP) {
-      return PP > fP.fileBytes ? `is ${(PP/SP).toFixed(1)} MiB (the limit is ${fP.fileBytes/SP} MiB)` : null
+    function ze(ee) {
+      return ee > Me.fileBytes ? `is ${(ee/Re).toFixed(1)} MiB (the limit is ${Me.fileBytes/Re} MiB)` : null
     }
 
-    function OP(PP, JP) {
+    function Le(ee, Qe) {
       try {
-        return function(PP, JP) {
-          var RP, SP, gP, pP, HP, mP, OP, rP, XP, oP, NP, cP, FP, kP, qP, eP, dP;
-          const KP = Array.isArray(PP.extensionsUsed) && PP.extensionsUsed.includes("KHR_draco_mesh_compression");
-          if (function(PP, JP) {
-              var RP, AP;
+        return function(ee, Qe) {
+          var je, Re, Ke, Ne, pe, ze, Le, Te, Ue, qe, Je, We, Ce, ye, Ie, He, se;
+          const be = Array.isArray(ee.extensionsUsed) && ee.extensionsUsed.includes("KHR_draco_mesh_compression");
+          if (function(ee, Qe) {
+              var je, le;
               const {
-                items: fP,
-                perFile: SP,
-                surfaces: GP,
-                few: lP,
-                bounds: wP,
-                attributeMembers: IP
-              } = sP;
-              if (ZP(PP.extensionsRequired, lP) || ZP(PP.animations, 1 / 0) || ZP(PP.skins, 1 / 0)) return !0;
-              if (null !== (RP = PP.animations) && void 0 !== RP && RP.length || null !== (AP = PP.skins) && void 0 !== AP && AP.length) return !1;
+                items: Me,
+                perFile: Re,
+                surfaces: ne,
+                few: Ye,
+                bounds: re,
+                attributeMembers: oe
+              } = ae;
+              if (ce(ee.extensionsRequired, Ye) || ce(ee.animations, 1 / 0) || ce(ee.skins, 1 / 0)) return !0;
+              if (null !== (je = ee.animations) && void 0 !== je && je.length || null !== (le = ee.skins) && void 0 !== le && le.length) return !1;
               if ([
-                  [PP.buffers, lP],
-                  [PP.scenes, lP],
-                  [PP.bufferViews, fP],
-                  [PP.accessors, fP],
-                  [PP.nodes, fP],
-                  [PP.meshes, fP],
-                  [PP.materials, GP],
-                  [PP.textures, GP],
-                  [PP.samplers, GP],
-                  [PP.images, GP]
-                ].some((PP => {
-                  let [JP, RP] = PP;
-                  return ZP(JP, RP)
+                  [ee.buffers, Ye],
+                  [ee.scenes, Ye],
+                  [ee.bufferViews, Me],
+                  [ee.accessors, Me],
+                  [ee.nodes, Me],
+                  [ee.meshes, Me],
+                  [ee.materials, ne],
+                  [ee.textures, ne],
+                  [ee.samplers, ne],
+                  [ee.images, ne]
+                ].some((ee => {
+                  let [Qe, je] = ee;
+                  return ce(Qe, je)
                 }))) return !0;
-              for (const sP of null !== (gP = PP.accessors) && void 0 !== gP ? gP : []) {
-                var gP, jP, vP;
-                if (Number.isInteger(sP.count) && (!Number.isSafeInteger(sP.count) || Object.is(sP.count, -0)) || ZP(null !== (jP = sP.min) && void 0 !== jP ? jP : void 0, wP) || ZP(null !== (vP = sP.max) && void 0 !== vP ? vP : void 0, wP)) return !0
+              for (const ae of null !== (Ke = ee.accessors) && void 0 !== Ke ? Ke : []) {
+                var Ke, ie, Ae;
+                if (Number.isInteger(ae.count) && (!Number.isSafeInteger(ae.count) || Object.is(ae.count, -0)) || ce(null !== (ie = ae.min) && void 0 !== ie ? ie : void 0, re) || ce(null !== (Ae = ae.max) && void 0 !== Ae ? Ae : void 0, re)) return !0
               }
-              for (const sP of null !== (yP = PP.scenes) && void 0 !== yP ? yP : []) {
-                var yP;
-                if (ZP(sP.nodes, fP)) return !0
+              for (const ae of null !== (we = ee.scenes) && void 0 !== we ? we : []) {
+                var we;
+                if (ce(ae.nodes, Me)) return !0
               }
-              let zP = 0;
-              for (const sP of null !== (pP = PP.nodes) && void 0 !== pP ? pP : []) {
-                var pP, xP, LP;
-                if (ZP(sP.children, SP)) return !0;
-                zP += null !== (xP = null === (LP = sP.children) || void 0 === LP ? void 0 : LP.length) && void 0 !== xP ? xP : 0
+              let fe = 0;
+              for (const ae of null !== (Ne = ee.nodes) && void 0 !== Ne ? Ne : []) {
+                var Ne, Pe, me;
+                if (ce(ae.children, Re)) return !0;
+                fe += null !== (Pe = null === (me = ae.children) || void 0 === me ? void 0 : me.length) && void 0 !== Pe ? Pe : 0
               }
-              if (zP > SP) return !0;
-              let HP = 0;
-              for (const sP of null !== (DP = PP.meshes) && void 0 !== DP ? DP : []) {
-                var DP;
-                if (!Array.isArray(sP.primitives)) return !0;
-                if (HP += sP.primitives.length, HP > SP) return !0;
-                for (const PP of sP.primitives) {
-                  var TP;
-                  const RP = JP ? null === (TP = PP.extensions) || void 0 === TP ? void 0 : TP.KHR_draco_mesh_compression : void 0;
-                  if (nP(PP.attributes, IP) || nP(null === RP || void 0 === RP ? void 0 : RP.attributes, IP)) return !0
+              if (fe > Re) return !0;
+              let pe = 0;
+              for (const ae of null !== (Se = ee.meshes) && void 0 !== Se ? Se : []) {
+                var Se;
+                if (!Array.isArray(ae.primitives)) return !0;
+                if (pe += ae.primitives.length, pe > Re) return !0;
+                for (const ee of ae.primitives) {
+                  var he;
+                  const je = Qe ? null === (he = ee.extensions) || void 0 === he ? void 0 : he.KHR_draco_mesh_compression : void 0;
+                  if (ve(ee.attributes, oe) || ve(null === je || void 0 === je ? void 0 : je.attributes, oe)) return !0
                 }
               }
               return !1
-            }(PP, KP)) return GP;
-          const BP = null === (RP = PP.asset) || void 0 === RP ? void 0 : RP.version;
-          if ("string" !== typeof BP || !/^2\.\d+/.test(BP)) return `uses glTF version ${null!==BP&&void 0!==BP?BP:"(none)"}`;
-          const QP = null === (SP = PP.asset) || void 0 === SP ? void 0 : SP.minVersion;
-          if (void 0 !== QP && "2.0" !== QP) return `uses glTF version ${QP}`;
-          for (const AP of null !== (CP = PP.extensionsRequired) && void 0 !== CP ? CP : []) {
-            var CP;
-            if (!wP.has(AP)) return `requires the glTF extension ${AP}`
+            }(ee, be)) return ne;
+          const de = null === (je = ee.asset) || void 0 === je ? void 0 : je.version;
+          if ("string" !== typeof de || !/^2\.\d+/.test(de)) return `uses glTF version ${null!==de&&void 0!==de?de:"(none)"}`;
+          const ke = null === (Re = ee.asset) || void 0 === Re ? void 0 : Re.minVersion;
+          if (void 0 !== ke && "2.0" !== ke) return `uses glTF version ${ke}`;
+          for (const le of null !== (Oe = ee.extensionsRequired) && void 0 !== Oe ? Oe : []) {
+            var Oe;
+            if (!re.has(le)) return `requires the glTF extension ${le}`
           }
-          if (null !== (gP = PP.animations) && void 0 !== gP && gP.length) return "has animations";
-          if (null !== (pP = PP.skins) && void 0 !== pP && pP.length) return "uses skins";
-          const MP = null !== (HP = PP.buffers) && void 0 !== HP ? HP : [];
-          for (const [AP, fP] of MP.entries()) {
-            if (void 0 !== fP.uri) return lP;
-            if (AP > 0 || !JP) return GP
+          if (null !== (Ke = ee.animations) && void 0 !== Ke && Ke.length) return "has animations";
+          if (null !== (Ne = ee.skins) && void 0 !== Ne && Ne.length) return "uses skins";
+          const Xe = null !== (pe = ee.buffers) && void 0 !== pe ? pe : [];
+          for (const [le, Me] of Xe.entries()) {
+            if (void 0 !== Me.uri) return Ye;
+            if (le > 0 || !Qe) return ne
           }
-          for (const [AP, fP] of(null !== (UP = PP.bufferViews) && void 0 !== UP ? UP : []).entries()) {
-            var UP;
-            if (!iP(PP, JP, AP) || !YP(fP)) return GP
+          for (const [le, Me] of(null !== (xe = ee.bufferViews) && void 0 !== xe ? xe : []).entries()) {
+            var xe;
+            if (!te(ee, Qe, le) || !ge(Me)) return ne
           }
-          const tP = null !== (mP = PP.accessors) && void 0 !== mP ? mP : [];
-          for (const AP of tP) {
-            if (void 0 !== AP.sparse) return "uses sparse accessors";
-            const JP = Number.isInteger(AP.count) ? xP(AP.count, fP.accessorElements, "elements in an accessor") : null;
-            if (JP) return JP;
-            if (!WP(PP, AP)) return GP
+          const Ee = null !== (ze = ee.accessors) && void 0 !== ze ? ze : [];
+          for (const le of Ee) {
+            if (void 0 !== le.sparse) return "uses sparse accessors";
+            const Qe = Number.isInteger(le.count) ? Pe(le.count, Me.accessorElements, "elements in an accessor") : null;
+            if (Qe) return Qe;
+            if (!Be(ee, le)) return ne
           }
-          const bP = null !== (OP = PP.scenes) && void 0 !== OP ? OP : [];
-          if (1 !== bP.length) return `has ${bP.length} scenes`;
-          const VP = (0, AP.x)(PP);
-          if (void 0 !== VP && 0 !== VP) return GP;
-          const EP = null !== (rP = PP.nodes) && void 0 !== rP ? rP : [],
-            uP = null !== (XP = PP.meshes) && void 0 !== XP ? XP : [],
-            PJ = null !== (oP = PP.materials) && void 0 !== oP ? oP : [],
-            JJ = null !== (NP = PP.textures) && void 0 !== NP ? NP : [],
-            RJ = null !== (cP = PP.images) && void 0 !== cP ? cP : [],
-            AJ = null !== (FP = null !== (kP = null !== (qP = xP(EP.length, fP.nodes, "nodes")) && void 0 !== qP ? qP : xP(uP.length, fP.meshes, "meshes")) && void 0 !== kP ? kP : xP(PJ.length, fP.materials, "materials")) && void 0 !== FP ? FP : xP(RJ.length, fP.images, "images");
-          if (AJ) return AJ;
-          const fJ = new Set;
-          for (const AP of EP)
-            for (const PP of null !== (sJ = AP.children) && void 0 !== sJ ? sJ : []) {
-              var sJ;
-              if (!LP(PP, EP.length) || fJ.has(PP)) return GP;
-              fJ.add(PP)
+          const Ve = null !== (Le = ee.scenes) && void 0 !== Le ? Le : [];
+          if (1 !== Ve.length) return `has ${Ve.length} scenes`;
+          const ue = (0, le.z)(ee);
+          if (void 0 !== ue && 0 !== ue) return ne;
+          const Ze = null !== (Te = ee.nodes) && void 0 !== Te ? Te : [],
+            De = null !== (Ue = ee.meshes) && void 0 !== Ue ? Ue : [],
+            eQ = null !== (qe = ee.materials) && void 0 !== qe ? qe : [],
+            QQ = null !== (Je = ee.textures) && void 0 !== Je ? Je : [],
+            jQ = null !== (We = ee.images) && void 0 !== We ? We : [],
+            lQ = null !== (Ce = null !== (ye = null !== (Ie = Pe(Ze.length, Me.nodes, "nodes")) && void 0 !== Ie ? Ie : Pe(De.length, Me.meshes, "meshes")) && void 0 !== ye ? ye : Pe(eQ.length, Me.materials, "materials")) && void 0 !== Ce ? Ce : Pe(jQ.length, Me.images, "images");
+          if (lQ) return lQ;
+          const MQ = new Set;
+          for (const le of Ze)
+            for (const ee of null !== (aQ = le.children) && void 0 !== aQ ? aQ : []) {
+              var aQ;
+              if (!me(ee, Ze.length) || MQ.has(ee)) return ne;
+              MQ.add(ee)
             }
-          const SJ = new Set,
-            GJ = PP => {
-              var JP;
-              return !SJ.has(PP) && (SJ.add(PP), (null !== (JP = EP[PP].children) && void 0 !== JP ? JP : []).every(GJ))
+          const RQ = new Set,
+            nQ = ee => {
+              var Qe;
+              return !RQ.has(ee) && (RQ.add(ee), (null !== (Qe = Ze[ee].children) && void 0 !== Qe ? Qe : []).every(nQ))
             };
-          for (const AP of null !== (lJ = bP[0].nodes) && void 0 !== lJ ? lJ : []) {
-            var lJ;
-            if (!LP(AP, EP.length) || fJ.has(AP) || !GJ(AP)) return GP
+          for (const le of null !== (YQ = Ve[0].nodes) && void 0 !== YQ ? YQ : []) {
+            var YQ;
+            if (!me(le, Ze.length) || MQ.has(le) || !nQ(le)) return ne
           }
-          for (const AP of EP) {
-            if (void 0 !== AP.matrix) return "uses node matrices";
-            if (void 0 !== AP.skin) return "uses skins";
-            if (void 0 !== AP.weights) return "uses morph targets";
-            if (void 0 !== AP.mesh && !LP(AP.mesh, uP.length)) return GP;
-            const PP = [
-              [AP.translation, 3],
-              [AP.rotation, 4],
-              [AP.scale, 3]
+          for (const le of Ze) {
+            if (void 0 !== le.matrix) return "uses node matrices";
+            if (void 0 !== le.skin) return "uses skins";
+            if (void 0 !== le.weights) return "uses morph targets";
+            if (void 0 !== le.mesh && !me(le.mesh, De.length)) return ne;
+            const ee = [
+              [le.translation, 3],
+              [le.rotation, 4],
+              [le.scale, 3]
             ];
-            for (const [JP, RP] of PP)
-              if (void 0 !== JP && (!Array.isArray(JP) || JP.length !== RP || !JP.every((PP => Number.isFinite(PP))))) return GP
+            for (const [Qe, je] of ee)
+              if (void 0 !== Qe && (!Array.isArray(Qe) || Qe.length !== je || !Qe.every((ee => Number.isFinite(ee))))) return ne
           }
-          let wJ = -1,
-            IJ = 0,
-            gJ = 0,
-            jJ = null;
-          for (const fP of uP) {
-            if (void 0 !== fP.weights) return "uses morph targets";
-            if (0 === fP.primitives.length) return GP;
-            for (const RP of fP.primitives) {
-              var vJ, yJ;
-              const fP = null !== (vJ = RP.mode) && void 0 !== vJ ? vJ : 4;
-              var zJ;
-              if (4 !== fP && 0 !== fP) return `uses ${null!==(zJ=yP[fP])&&void 0!==zJ?zJ:`mode ${fP}`} primitives`;
-              if (void 0 !== RP.targets) return "uses morph targets";
-              if (void 0 !== RP.material && !LP(RP.material, PJ.length)) return GP;
-              const sP = KP ? null === (yJ = RP.extensions) || void 0 === yJ ? void 0 : yJ.KHR_draco_mesh_compression : void 0;
-              if (sP) {
-                if (4 !== fP) return "uses Draco-compressed points";
-                if (!iP(PP, JP, sP.bufferView) || "object" !== typeof sP.attributes) return GP
+          let rQ = -1,
+            oQ = 0,
+            KQ = 0,
+            iQ = null;
+          for (const Me of De) {
+            if (void 0 !== Me.weights) return "uses morph targets";
+            if (0 === Me.primitives.length) return ne;
+            for (const je of Me.primitives) {
+              var AQ, wQ;
+              const Me = null !== (AQ = je.mode) && void 0 !== AQ ? AQ : 4;
+              var fQ;
+              if (4 !== Me && 0 !== Me) return `uses ${null!==(fQ=we[Me])&&void 0!==fQ?fQ:`mode ${Me}`} primitives`;
+              if (void 0 !== je.targets) return "uses morph targets";
+              if (void 0 !== je.material && !me(je.material, eQ.length)) return ne;
+              const ae = be ? null === (wQ = je.extensions) || void 0 === wQ ? void 0 : wQ.KHR_draco_mesh_compression : void 0;
+              if (ae) {
+                if (4 !== Me) return "uses Draco-compressed points";
+                if (!te(ee, Qe, ae.bufferView) || "object" !== typeof ae.attributes) return ne
               }
-              const SP = RP.attributes;
-              if ("object" !== typeof SP || null === SP) return GP;
-              if (void 0 === SP.POSITION) return "has a primitive with no positions";
-              if (!LP(SP.POSITION, tP.length)) return GP;
-              const lP = tP[SP.POSITION].count;
-              for (const [PP, JP] of Object.entries(SP)) {
-                if (!LP(JP, tP.length)) return GP;
-                if (/^(JOINTS|WEIGHTS)_\d+$/.test(PP)) return "uses skins";
-                const RP = tP[JP],
-                  AP = IP[PP];
-                if (AP && (RP.componentType !== zP || RP.normalized || RP.type !== AP)) return `stores ${PP} as ${DP(RP)}`;
-                const fP = jP[PP];
-                if (fP && (RP.type !== fP.type || !fP.componentTypes.includes(RP.componentType) || RP.componentType === zP === !!RP.normalized)) return `stores ${PP} as ${DP(RP)}`;
-                if (vP.has(PP) && RP.count !== lP) return "has vertex attributes of different lengths"
+              const Re = je.attributes;
+              if ("object" !== typeof Re || null === Re) return ne;
+              if (void 0 === Re.POSITION) return "has a primitive with no positions";
+              if (!me(Re.POSITION, Ee.length)) return ne;
+              const Ye = Ee[Re.POSITION].count;
+              for (const [ee, Qe] of Object.entries(Re)) {
+                if (!me(Qe, Ee.length)) return ne;
+                if (/^(JOINTS|WEIGHTS)_\d+$/.test(ee)) return "uses skins";
+                const je = Ee[Qe],
+                  le = oe[ee];
+                if (le && (je.componentType !== fe || je.normalized || je.type !== le)) return `stores ${ee} as ${Se(je)}`;
+                const Me = ie[ee];
+                if (Me && (je.type !== Me.type || !Me.componentTypes.includes(je.componentType) || je.componentType === fe === !!je.normalized)) return `stores ${ee} as ${Se(je)}`;
+                if (Ae.has(ee) && je.count !== Ye) return "has vertex attributes of different lengths"
               }
-              if (sP) {
-                if (void 0 === RP.indices) return GP;
-                for (const JP in sP.attributes)
-                  if (vP.has(JP) && void 0 === SP[JP]) return GP;
-                if (void 0 === sP.attributes.POSITION) return GP;
-                const PP = LP(RP.indices, tP.length) ? tP[RP.indices].count : -1;
-                if (0 === PP) return GP;
-                if (-1 === wJ) wJ = sP.bufferView, IJ = lP, gJ = PP;
+              if (ae) {
+                if (void 0 === je.indices) return ne;
+                for (const Qe in ae.attributes)
+                  if (Ae.has(Qe) && void 0 === Re[Qe]) return ne;
+                if (void 0 === ae.attributes.POSITION) return ne;
+                const ee = me(je.indices, Ee.length) ? Ee[je.indices].count : -1;
+                if (0 === ee) return ne;
+                if (-1 === rQ) rQ = ae.bufferView, oQ = Ye, KQ = ee;
                 else {
-                  jJ ??= new Map([
-                    [wJ, [IJ, gJ]]
+                  iQ ??= new Map([
+                    [rQ, [oQ, KQ]]
                   ]);
-                  const JP = jJ.get(sP.bufferView);
-                  if (JP && (JP[0] !== lP || JP[1] !== PP)) return GP;
-                  jJ.set(sP.bufferView, null !== JP && void 0 !== JP ? JP : [lP, PP])
+                  const Qe = iQ.get(ae.bufferView);
+                  if (Qe && (Qe[0] !== Ye || Qe[1] !== ee)) return ne;
+                  iQ.set(ae.bufferView, null !== Qe && void 0 !== Qe ? Qe : [Ye, ee])
                 }
               }
-              let wP = lP;
-              if (void 0 !== RP.indices) {
-                if (!LP(RP.indices, tP.length)) return GP;
-                const PP = tP[RP.indices];
-                if ("SCALAR" !== PP.type) return GP;
-                if (5121 === PP.componentType) return "uses 8-bit indices";
-                var pJ;
-                if (5123 !== PP.componentType && 5125 !== PP.componentType) return `stores indices as ${null!==(pJ=AP.f[PP.componentType])&&void 0!==pJ?pJ:PP.componentType}`;
-                if (!sP && void 0 === PP.bufferView) return GP;
-                wP = PP.count
+              let re = Ye;
+              if (void 0 !== je.indices) {
+                if (!me(je.indices, Ee.length)) return ne;
+                const ee = Ee[je.indices];
+                if ("SCALAR" !== ee.type) return ne;
+                if (5121 === ee.componentType) return "uses 8-bit indices";
+                var NQ;
+                if (5123 !== ee.componentType && 5125 !== ee.componentType) return `stores indices as ${null!==(NQ=le.e[ee.componentType])&&void 0!==NQ?NQ:ee.componentType}`;
+                if (!ae && void 0 === ee.bufferView) return ne;
+                re = ee.count
               }
-              if (4 === fP && wP % 3 !== 0) return GP
+              if (4 === Me && re % 3 !== 0) return ne
             }
           }
-          let xJ = 0,
-            LJ = 0,
-            HJ = 0;
-          for (let AP = 0; AP < EP.length; AP++) {
-            const PP = EP[AP].mesh;
-            if (void 0 !== PP && SJ.has(AP))
-              for (const JP of uP[PP].primitives) HJ++, xJ += tP[JP.attributes.POSITION].count, void 0 !== JP.indices && (LJ += tP[JP.indices].count)
+          let PQ = 0,
+            mQ = 0,
+            pQ = 0;
+          for (let le = 0; le < Ze.length; le++) {
+            const ee = Ze[le].mesh;
+            if (void 0 !== ee && RQ.has(le))
+              for (const Qe of De[ee].primitives) pQ++, PQ += Ee[Qe.attributes.POSITION].count, void 0 !== Qe.indices && (mQ += Ee[Qe.indices].count)
           }
-          const ZJ = null !== (eP = null !== (dP = xP(xJ, fP.vertices, "vertices")) && void 0 !== dP ? dP : xP(LJ, fP.indices, "indices")) && void 0 !== eP ? eP : xP(HJ, fP.primitives, "primitives");
-          if (ZJ) return ZJ;
-          for (const AP of PJ) {
-            var nJ, DJ;
-            if (void 0 !== AP.emissiveTexture) return "uses an emissive texture";
-            const JP = null !== (nJ = AP.alphaMode) && void 0 !== nJ ? nJ : "OPAQUE";
-            if ("OPAQUE" !== JP && "MASK" !== JP && "BLEND" !== JP) return GP;
-            const RP = null === (DJ = AP.pbrMetallicRoughness) || void 0 === DJ ? void 0 : DJ.baseColorTexture;
-            if (RP) {
-              var TJ, hJ, aJ, YJ, iJ;
-              const JP = null !== (TJ = PP.extensionsUsed) && void 0 !== TJ && TJ.includes("KHR_texture_transform") ? null === (hJ = RP.extensions) || void 0 === hJ ? void 0 : hJ.KHR_texture_transform : void 0;
-              if (0 !== (null !== (aJ = RP.texCoord) && void 0 !== aJ ? aJ : 0) || 0 !== (null !== (YJ = null === JP || void 0 === JP ? void 0 : JP.texCoord) && void 0 !== YJ ? YJ : 0)) return "uses a second UV set";
-              const AP = JJ[RP.index];
-              if (!AP || !LP(AP.source, RJ.length) || void 0 !== AP.sampler && !LP(AP.sampler, null === (iJ = PP.samplers) || void 0 === iJ ? void 0 : iJ.length)) return GP
+          const cQ = null !== (He = null !== (se = Pe(PQ, Me.vertices, "vertices")) && void 0 !== se ? se : Pe(mQ, Me.indices, "indices")) && void 0 !== He ? He : Pe(pQ, Me.primitives, "primitives");
+          if (cQ) return cQ;
+          for (const le of eQ) {
+            var vQ, SQ;
+            if (void 0 !== le.emissiveTexture) return "uses an emissive texture";
+            const Qe = null !== (vQ = le.alphaMode) && void 0 !== vQ ? vQ : "OPAQUE";
+            if ("OPAQUE" !== Qe && "MASK" !== Qe && "BLEND" !== Qe) return ne;
+            const je = null === (SQ = le.pbrMetallicRoughness) || void 0 === SQ ? void 0 : SQ.baseColorTexture;
+            if (je) {
+              var hQ, GQ, FQ, gQ, tQ;
+              const Qe = null !== (hQ = ee.extensionsUsed) && void 0 !== hQ && hQ.includes("KHR_texture_transform") ? null === (GQ = je.extensions) || void 0 === GQ ? void 0 : GQ.KHR_texture_transform : void 0;
+              if (0 !== (null !== (FQ = je.texCoord) && void 0 !== FQ ? FQ : 0) || 0 !== (null !== (gQ = null === Qe || void 0 === Qe ? void 0 : Qe.texCoord) && void 0 !== gQ ? gQ : 0)) return "uses a second UV set";
+              const le = QQ[je.index];
+              if (!le || !me(le.source, jQ.length) || void 0 !== le.sampler && !me(le.sampler, null === (tQ = ee.samplers) || void 0 === tQ ? void 0 : tQ.length)) return ne
             }
           }
-          for (const AP of RJ) {
-            if (void 0 !== AP.uri) return lP;
-            if (void 0 === AP.bufferView) return GP;
-            const RP = iP(PP, JP, AP.bufferView);
-            if (!RP) return GP;
-            if ("image/png" !== AP.mimeType) {
-              var WJ, mJ, OJ;
-              return `has ${aP(null!==(WJ=null!==(mJ={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(OJ=AP.mimeType)&&void 0!==OJ?OJ:""])&&void 0!==mJ?mJ:AP.mimeType)&&void 0!==WJ?WJ:"untyped")} image`
+          for (const le of jQ) {
+            if (void 0 !== le.uri) return Ye;
+            if (void 0 === le.bufferView) return ne;
+            const je = te(ee, Qe, le.bufferView);
+            if (!je) return ne;
+            if ("image/png" !== le.mimeType) {
+              var BQ, zQ, LQ;
+              return `has ${Fe(null!==(BQ=null!==(zQ={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(LQ=le.mimeType)&&void 0!==LQ?LQ:""])&&void 0!==zQ?zQ:le.mimeType)&&void 0!==BQ?BQ:"untyped")} image`
             }
-            if (!hP(RP)) return `has ${aP(TP(RP))} image`;
-            const sP = new DataView(RP.buffer, RP.byteOffset, RP.byteLength),
-              SP = sP.getUint32(16),
-              wP = sP.getUint32(20);
-            if (SP > fP.imageSide || wP > fP.imageSide) return `has a ${SP} \xd7 ${wP} image (the limit is ${fP.imageSide})`
+            if (!Ge(je)) return `has ${Fe(he(je))} image`;
+            const ae = new DataView(je.buffer, je.byteOffset, je.byteLength),
+              Re = ae.getUint32(16),
+              re = ae.getUint32(20);
+            if (Re > Me.imageSide || re > Me.imageSide) return `has a ${Re} \xd7 ${re} image (the limit is ${Me.imageSide})`
           }
           return null
-        }(PP, JP)
+        }(ee, Qe)
       } catch {
-        return GP
+        return ne
       }
     }
 
-    function rP(PP) {
-      const JP = mP(PP.byteLength);
-      if (JP) return JP;
+    function Te(ee) {
+      const Qe = ze(ee.byteLength);
+      if (Qe) return Qe;
       try {
         const {
-          json: JP,
-          bin: RP
-        } = (0, AP.y)(PP);
-        return OP(JP, RP)
-      } catch (RP) {
-        if (RP instanceof AP.p) return RP.reason;
-        throw RP
+          json: Qe,
+          bin: je
+        } = (0, le.D)(ee);
+        return Le(Qe, je)
+      } catch (je) {
+        if (je instanceof le.r) return je.reason;
+        throw je
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

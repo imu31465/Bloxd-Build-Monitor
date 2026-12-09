@@ -1,583 +1,583 @@
 export const id = 325;
 export const ids = [325];
 export const modules = {
-  44654: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP
+  44529: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ae
     });
-    var AP = RP(42702),
-      fP = RP(41014);
-    class sP {
-      static Instantiate(PP) {
-        if (this.RegisteredExternalClasses && this.RegisteredExternalClasses[PP]) return this.RegisteredExternalClasses[PP];
-        const JP = (0, fP.c)(PP);
-        if (JP) return JP;
-        AP.e.Warn(PP + " not found, you may have missed an import.");
-        const RP = PP.split(".");
-        let sP = "undefined" !== typeof window ? window : "undefined" !== typeof globalThis ? globalThis : this;
-        for (let AP = 0, fP = RP.length; AP < fP; AP++) sP = sP[RP[AP]];
-        return "function" !== typeof sP ? null : sP
+    var le = je(42668),
+      Me = je(40959);
+    class ae {
+      static Instantiate(ee) {
+        if (this.RegisteredExternalClasses && this.RegisteredExternalClasses[ee]) return this.RegisteredExternalClasses[ee];
+        const Qe = (0, Me.c)(ee);
+        if (Qe) return Qe;
+        le.d.Warn(ee + " not found, you may have missed an import.");
+        const je = ee.split(".");
+        let ae = "undefined" !== typeof window ? window : "undefined" !== typeof globalThis ? globalThis : this;
+        for (let le = 0, Me = je.length; le < Me; le++) ae = ae[je[le]];
+        return "function" !== typeof ae ? null : ae
       }
     }
-    sP.RegisteredExternalClasses = {}
+    ae.RegisteredExternalClasses = {}
   },
-  44455: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP
+  44334: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me
     });
-    var AP = RP(44414);
-    class fP {
+    var le = je(44295);
+    class Me {
       static get Now() {
-        return (0, AP.i)() && window.performance && window.performance.now ? window.performance.now() : Date.now()
+        return (0, le.j)() && window.performance && window.performance.now ? window.performance.now() : Date.now()
       }
     }
   },
-  44483: (PP, JP, RP) => {
-    function AP(PP) {
-      let JP = 1;
+  44362: (ee, Qe, je) => {
+    function le(ee) {
+      let Qe = 1;
       do {
-        JP *= 2
-      } while (JP < PP);
-      return JP === PP
+        Qe *= 2
+      } while (Qe < ee);
+      return Qe === ee
     }
 
-    function fP(PP, JP, RP) {
-      return PP * (1 - RP) + JP * RP
+    function Me(ee, Qe, je) {
+      return ee * (1 - je) + Qe * je
     }
 
-    function sP(PP) {
-      const JP = SP(PP),
-        RP = GP(PP);
-      return JP - PP > PP - RP ? RP : JP
+    function ae(ee) {
+      const Qe = Re(ee),
+        je = ne(ee);
+      return Qe - ee > ee - je ? je : Qe
     }
 
-    function SP(PP) {
-      return PP--, PP |= PP >> 1, PP |= PP >> 2, PP |= PP >> 4, PP |= PP >> 8, PP |= PP >> 16, ++PP
+    function Re(ee) {
+      return ee--, ee |= ee >> 1, ee |= ee >> 2, ee |= ee >> 4, ee |= ee >> 8, ee |= ee >> 16, ++ee
     }
 
-    function GP(PP) {
-      return PP |= PP >> 1, PP |= PP >> 2, PP |= PP >> 4, PP |= PP >> 8, (PP |= PP >> 16) - (PP >> 1)
+    function ne(ee) {
+      return ee |= ee >> 1, ee |= ee >> 2, ee |= ee >> 4, ee |= ee >> 8, (ee |= ee >> 16) - (ee >> 1)
     }
 
-    function lP(PP, JP) {
-      let RP;
+    function Ye(ee, Qe) {
+      let je;
       switch (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2) {
         case 1:
-          RP = GP(PP);
+          je = ne(ee);
           break;
         case 2:
-          RP = sP(PP);
+          je = ae(ee);
           break;
         default:
-          RP = SP(PP)
+          je = Re(ee)
       }
-      return Math.min(RP, JP)
+      return Math.min(je, Qe)
     }
-    RP.d(JP, {
-      e: () => GP,
-      i: () => lP,
-      k: () => AP,
-      n: () => fP,
-      r: () => sP
+    je.d(Qe, {
+      d: () => ne,
+      g: () => Ye,
+      i: () => le,
+      j: () => Me,
+      n: () => ae
     })
   },
-  44651: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => HP,
-      d: () => nP,
-      e: () => xP,
-      g: () => LP
+  44522: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => pe,
+      d: () => ve,
+      f: () => Pe,
+      g: () => me
     });
-    var AP, fP = RP(40997),
-      sP = RP(44414),
-      SP = RP(42702),
-      GP = RP(42694),
-      lP = RP(44455),
-      wP = RP(44430),
-      IP = RP(44597),
-      gP = RP(40988),
-      jP = RP(44591),
-      vP = RP(44446),
-      yP = RP(44654),
-      zP = RP(41835),
-      pP = RP(44483);
-    class xP {
+    var le, Me = je(40942),
+      ae = je(44295),
+      Re = je(42668),
+      ne = je(42664),
+      Ye = je(44334),
+      re = je(44307),
+      oe = je(44467),
+      Ke = je(40933),
+      ie = je(44462),
+      Ae = je(44319),
+      we = je(44529),
+      fe = je(41789),
+      Ne = je(44362);
+    class Pe {
       static get BaseUrl() {
-        return jP.g.BaseUrl
+        return ie.f.BaseUrl
       }
-      static set BaseUrl(PP) {
-        jP.g.BaseUrl = PP
+      static set BaseUrl(ee) {
+        ie.f.BaseUrl = ee
       }
       static get CleanUrl() {
-        return jP.g.CleanUrl
+        return ie.f.CleanUrl
       }
-      static set CleanUrl(PP) {
-        jP.g.CleanUrl = PP
+      static set CleanUrl(ee) {
+        ie.f.CleanUrl = ee
       }
-      static IsAbsoluteUrl(PP) {
-        return 0 === PP.indexOf("//") || -1 !== PP.indexOf("://") && (-1 !== PP.indexOf(".") && (-1 !== PP.indexOf("/") && (!(PP.indexOf(":") > PP.indexOf("/")) && (PP.indexOf("://") < PP.indexOf(".") || (0 === PP.indexOf("data:") || 0 === PP.indexOf("blob:"))))))
+      static IsAbsoluteUrl(ee) {
+        return 0 === ee.indexOf("//") || -1 !== ee.indexOf("://") && (-1 !== ee.indexOf(".") && (-1 !== ee.indexOf("/") && (!(ee.indexOf(":") > ee.indexOf("/")) && (ee.indexOf("://") < ee.indexOf(".") || (0 === ee.indexOf("data:") || 0 === ee.indexOf("blob:"))))))
       }
-      static set ScriptBaseUrl(PP) {
-        jP.g.ScriptBaseUrl = PP
+      static set ScriptBaseUrl(ee) {
+        ie.f.ScriptBaseUrl = ee
       }
       static get ScriptBaseUrl() {
-        return jP.g.ScriptBaseUrl
+        return ie.f.ScriptBaseUrl
       }
-      static set CDNBaseUrl(PP) {
-        AP.ScriptBaseUrl = PP, AP.AssetBaseUrl = PP
+      static set CDNBaseUrl(ee) {
+        le.ScriptBaseUrl = ee, le.AssetBaseUrl = ee
       }
-      static set ScriptPreprocessUrl(PP) {
-        jP.g.ScriptPreprocessUrl = PP
+      static set ScriptPreprocessUrl(ee) {
+        ie.f.ScriptPreprocessUrl = ee
       }
       static get ScriptPreprocessUrl() {
-        return jP.g.ScriptPreprocessUrl
+        return ie.f.ScriptPreprocessUrl
       }
       static get DefaultRetryStrategy() {
-        return jP.g.DefaultRetryStrategy
+        return ie.f.DefaultRetryStrategy
       }
-      static set DefaultRetryStrategy(PP) {
-        jP.g.DefaultRetryStrategy = PP
+      static set DefaultRetryStrategy(ee) {
+        ie.f.DefaultRetryStrategy = ee
       }
       static get CorsBehavior() {
-        return jP.g.CorsBehavior
+        return ie.f.CorsBehavior
       }
-      static set CorsBehavior(PP) {
-        jP.g.CorsBehavior = PP
+      static set CorsBehavior(ee) {
+        ie.f.CorsBehavior = ee
       }
       static get UseFallbackTexture() {
-        return gP.b.UseFallbackTexture
+        return Ke.b.UseFallbackTexture
       }
-      static set UseFallbackTexture(PP) {
-        gP.b.UseFallbackTexture = PP
+      static set UseFallbackTexture(ee) {
+        Ke.b.UseFallbackTexture = ee
       }
       static get RegisteredExternalClasses() {
-        return yP.d.RegisteredExternalClasses
+        return we.b.RegisteredExternalClasses
       }
-      static set RegisteredExternalClasses(PP) {
-        yP.d.RegisteredExternalClasses = PP
+      static set RegisteredExternalClasses(ee) {
+        we.b.RegisteredExternalClasses = ee
       }
       static get fallbackTexture() {
-        return gP.b.FallbackTexture
+        return Ke.b.FallbackTexture
       }
-      static set fallbackTexture(PP) {
-        gP.b.FallbackTexture = PP
+      static set fallbackTexture(ee) {
+        Ke.b.FallbackTexture = ee
       }
-      static FetchToRef(PP, JP, RP, AP, fP, sP) {
-        const SP = 4 * ((Math.abs(PP) * RP % RP | 0) + (Math.abs(JP) * AP % AP | 0) * RP);
-        sP.r = fP[SP] / 255, sP.g = fP[SP + 1] / 255, sP.b = fP[SP + 2] / 255, sP.a = fP[SP + 3] / 255
+      static FetchToRef(ee, Qe, je, le, Me, ae) {
+        const Re = 4 * ((Math.abs(ee) * je % je | 0) + (Math.abs(Qe) * le % le | 0) * je);
+        ae.r = Me[Re] / 255, ae.g = Me[Re + 1] / 255, ae.b = Me[Re + 2] / 255, ae.a = Me[Re + 3] / 255
       }
-      static Mix(PP, JP, RP) {
+      static Mix(ee, Qe, je) {
         return 0
       }
-      static Instantiate(PP) {
-        return yP.d.Instantiate(PP)
+      static Instantiate(ee) {
+        return we.b.Instantiate(ee)
       }
-      static SetImmediate(PP) {
-        vP.b.SetImmediate(PP)
+      static SetImmediate(ee) {
+        Ae.e.SetImmediate(ee)
       }
-      static IsExponentOfTwo(PP) {
+      static IsExponentOfTwo(ee) {
         return !0
       }
-      static FloatRound(PP) {
-        return Math.fround(PP)
+      static FloatRound(ee) {
+        return Math.fround(ee)
       }
-      static GetFilename(PP) {
-        const JP = PP.lastIndexOf("/");
-        return JP < 0 ? PP : PP.substring(JP + 1)
+      static GetFilename(ee) {
+        const Qe = ee.lastIndexOf("/");
+        return Qe < 0 ? ee : ee.substring(Qe + 1)
       }
-      static GetFolderPath(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const RP = PP.lastIndexOf("/");
-        return RP < 0 ? JP ? PP : "" : PP.substring(0, RP + 1)
+      static GetFolderPath(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const je = ee.lastIndexOf("/");
+        return je < 0 ? Qe ? ee : "" : ee.substring(0, je + 1)
       }
-      static ToDegrees(PP) {
-        return 180 * PP / Math.PI
+      static ToDegrees(ee) {
+        return 180 * ee / Math.PI
       }
-      static ToRadians(PP) {
-        return PP * Math.PI / 180
+      static ToRadians(ee) {
+        return ee * Math.PI / 180
       }
-      static SmoothAngleChange(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .9;
-        const AP = this.ToRadians(PP),
-          fP = this.ToRadians(JP);
-        return this.ToDegrees(Math.atan2((1 - RP) * Math.sin(fP) + RP * Math.sin(AP), (1 - RP) * Math.cos(fP) + RP * Math.cos(AP)))
+      static SmoothAngleChange(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .9;
+        const le = this.ToRadians(ee),
+          Me = this.ToRadians(Qe);
+        return this.ToDegrees(Math.atan2((1 - je) * Math.sin(Me) + je * Math.sin(le), (1 - je) * Math.cos(Me) + je * Math.cos(le)))
       }
-      static MakeArray(PP, JP) {
-        return !0 === JP || void 0 !== PP && null != PP ? Array.isArray(PP) ? PP : [PP] : null
+      static MakeArray(ee, Qe) {
+        return !0 === Qe || void 0 !== ee && null != ee ? Array.isArray(ee) ? ee : [ee] : null
       }
-      static GetPointerPrefix(PP) {
-        return (0, sP.i)() && !window.PointerEvent ? "mouse" : "pointer"
+      static GetPointerPrefix(ee) {
+        return (0, ae.j)() && !window.PointerEvent ? "mouse" : "pointer"
       }
-      static SetCorsBehavior(PP, JP) {
-        (0, jP.C)(PP, JP)
+      static SetCorsBehavior(ee, Qe) {
+        (0, ie.y)(ee, Qe)
       }
-      static SetReferrerPolicyBehavior(PP, JP) {
-        JP.referrerPolicy = PP
+      static SetReferrerPolicyBehavior(ee, Qe) {
+        Qe.referrerPolicy = ee
       }
       static get PreprocessUrl() {
-        return jP.g.PreprocessUrl
+        return ie.f.PreprocessUrl
       }
-      static set PreprocessUrl(PP) {
-        jP.g.PreprocessUrl = PP
+      static set PreprocessUrl(ee) {
+        ie.f.PreprocessUrl = ee
       }
-      static LoadImage(PP, JP, RP, AP, fP, sP) {
-        return (0, jP.q)(PP, JP, RP, AP, fP, sP)
+      static LoadImage(ee, Qe, je, le, Me, ae) {
+        return (0, ie.p)(ee, Qe, je, le, Me, ae)
       }
-      static LoadFile(PP, JP, RP, AP, fP, sP) {
-        return (0, jP.m)(PP, JP, RP, AP, fP, sP)
+      static LoadFile(ee, Qe, je, le, Me, ae) {
+        return (0, ie.o)(ee, Qe, je, le, Me, ae)
       }
-      static async LoadFileAsync(PP) {
-        let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return await new Promise(((RP, AP) => {
-          (0, jP.m)(PP, (PP => {
-            RP(PP)
-          }), void 0, void 0, JP, ((PP, JP) => {
-            AP(JP)
+      static async LoadFileAsync(ee) {
+        let Qe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return await new Promise(((je, le) => {
+          (0, ie.o)(ee, (ee => {
+            je(ee)
+          }), void 0, void 0, Qe, ((ee, Qe) => {
+            le(Qe)
           }))
         }))
       }
-      static GetAssetUrl(PP) {
-        if (!PP) return "";
-        if (AP.AssetBaseUrl && PP.startsWith(AP._DefaultAssetsUrl)) {
-          const JP = AP.AssetBaseUrl.endsWith("/") ? AP.AssetBaseUrl.slice(0, -1) : AP.AssetBaseUrl;
-          return PP.replace(AP._DefaultAssetsUrl, JP)
+      static GetAssetUrl(ee) {
+        if (!ee) return "";
+        if (le.AssetBaseUrl && ee.startsWith(le._DefaultAssetsUrl)) {
+          const Qe = le.AssetBaseUrl.endsWith("/") ? le.AssetBaseUrl.slice(0, -1) : le.AssetBaseUrl;
+          return ee.replace(le._DefaultAssetsUrl, Qe)
         }
-        return PP
+        return ee
       }
-      static GetBabylonScriptURL(PP, JP) {
-        if (!PP) return "";
-        if (PP.startsWith(AP._DefaultCdnUrl))
-          if (AP.ScriptBaseUrl) {
-            const JP = AP.ScriptBaseUrl.endsWith("/") ? AP.ScriptBaseUrl.slice(0, -1) : AP.ScriptBaseUrl;
-            PP = PP.replace(AP._DefaultCdnUrl, JP)
-          } else if (AP._CdnVersion) {
-          const JP = `${AP._DefaultCdnUrl}/v${AP._CdnVersion}`;
-          PP.startsWith(JP) || (PP = PP.replace(AP._DefaultCdnUrl, JP))
+      static GetBabylonScriptURL(ee, Qe) {
+        if (!ee) return "";
+        if (ee.startsWith(le._DefaultCdnUrl))
+          if (le.ScriptBaseUrl) {
+            const Qe = le.ScriptBaseUrl.endsWith("/") ? le.ScriptBaseUrl.slice(0, -1) : le.ScriptBaseUrl;
+            ee = ee.replace(le._DefaultCdnUrl, Qe)
+          } else if (le._CdnVersion) {
+          const Qe = `${le._DefaultCdnUrl}/v${le._CdnVersion}`;
+          ee.startsWith(Qe) || (ee = ee.replace(le._DefaultCdnUrl, Qe))
         }
-        return PP = AP.ScriptPreprocessUrl(PP), JP && !AP.IsAbsoluteUrl(PP) && (PP = AP.GetAbsoluteUrl(PP)), PP
+        return ee = le.ScriptPreprocessUrl(ee), Qe && !le.IsAbsoluteUrl(ee) && (ee = le.GetAbsoluteUrl(ee)), ee
       }
-      static LoadBabylonScript(PP, JP, RP, fP) {
-        PP = AP.GetBabylonScriptURL(PP), AP.LoadScript(PP, JP, RP)
+      static LoadBabylonScript(ee, Qe, je, Me) {
+        ee = le.GetBabylonScriptURL(ee), le.LoadScript(ee, Qe, je)
       }
-      static async LoadBabylonScriptAsync(PP) {
-        return PP = AP.GetBabylonScriptURL(PP), await AP.LoadScriptAsync(PP)
+      static async LoadBabylonScriptAsync(ee) {
+        return ee = le.GetBabylonScriptURL(ee), await le.LoadScriptAsync(ee)
       }
-      static _LoadScriptNative(PP, JP, RP, fP) {
+      static _LoadScriptNative(ee, Qe, je, Me) {
         if (_native) {
           if (arguments.length > 4 && void 0 !== arguments[4] && arguments[4]) {
-            const PP = "Loading a script as an ES module is not supported in Babylon Native";
-            return void RP?.(PP, new Error(PP))
+            const ee = "Loading a script as an ES module is not supported in Babylon Native";
+            return void je?.(ee, new Error(ee))
           }
-          AP.LoadFile(PP, (PP => {
+          le.LoadFile(ee, (ee => {
             try {
-              Function(PP).apply(null), JP && JP()
-            } catch (AP) {
-              RP && RP("LoadScript Error", AP)
+              Function(ee).apply(null), Qe && Qe()
+            } catch (le) {
+              je && je("LoadScript Error", le)
             }
-          }), void 0, void 0, !1, ((PP, JP) => {
-            RP && RP("LoadScript Error", JP)
+          }), void 0, void 0, !1, ((ee, Qe) => {
+            je && je("LoadScript Error", Qe)
           }))
         }
       }
-      static _LoadScriptWeb(PP, JP, RP, AP) {
-        let fP = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      static _LoadScriptWeb(ee, Qe, je, le) {
+        let Me = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
         if ("function" === typeof importScripts) {
           try {
-            importScripts(PP), JP && JP()
-          } catch (lP) {
-            RP?.(`Unable to load script '${PP}' in worker`, lP)
+            importScripts(ee), Qe && Qe()
+          } catch (Ye) {
+            je?.(`Unable to load script '${ee}' in worker`, Ye)
           }
           return
         }
-        if (!(0, sP.i)()) return void RP?.(`Cannot load script '${PP}' outside of a window or a worker`);
-        const SP = document.getElementsByTagName("head")[0],
-          GP = document.createElement("script");
-        fP ? (GP.setAttribute("type", "module"), GP.innerText = PP) : (GP.setAttribute("type", "text/javascript"), GP.setAttribute("src", PP)), AP && (GP.id = AP), GP.onload = () => {
-          JP && JP()
-        }, GP.onerror = JP => {
-          RP && RP(`Unable to load script '${PP}'`, JP)
-        }, SP.appendChild(GP)
+        if (!(0, ae.j)()) return void je?.(`Cannot load script '${ee}' outside of a window or a worker`);
+        const Re = document.getElementsByTagName("head")[0],
+          ne = document.createElement("script");
+        Me ? (ne.setAttribute("type", "module"), ne.innerText = ee) : (ne.setAttribute("type", "text/javascript"), ne.setAttribute("src", ee)), le && (ne.id = le), ne.onload = () => {
+          Qe && Qe()
+        }, ne.onerror = Qe => {
+          je && je(`Unable to load script '${ee}'`, Qe)
+        }, Re.appendChild(ne)
       }
-      static async LoadScriptAsync(PP, JP) {
-        return await new Promise(((RP, AP) => {
-          this.LoadScript(PP, (() => {
-            RP()
-          }), ((PP, JP) => {
-            AP(JP || new Error(PP))
-          }), JP)
+      static async LoadScriptAsync(ee, Qe) {
+        return await new Promise(((je, le) => {
+          this.LoadScript(ee, (() => {
+            je()
+          }), ((ee, Qe) => {
+            le(Qe || new Error(ee))
+          }), Qe)
         }))
       }
-      static ReadFileAsDataURL(PP, JP, RP) {
-        const AP = new FileReader,
-          sP = {
-            onCompleteObservable: new fP.b,
-            abort: () => AP.abort()
+      static ReadFileAsDataURL(ee, Qe, je) {
+        const le = new FileReader,
+          ae = {
+            onCompleteObservable: new Me.e,
+            abort: () => le.abort()
           };
-        return AP.onloadend = () => {
-          sP.onCompleteObservable.notifyObservers(sP)
-        }, AP.onload = PP => {
-          JP(PP.target.result)
-        }, AP.onprogress = RP, AP.readAsDataURL(PP), sP
+        return le.onloadend = () => {
+          ae.onCompleteObservable.notifyObservers(ae)
+        }, le.onload = ee => {
+          Qe(ee.target.result)
+        }, le.onprogress = je, le.readAsDataURL(ee), ae
       }
-      static ReadFile(PP, JP, RP, AP, fP) {
-        return (0, jP.u)(PP, JP, RP, AP, fP)
+      static ReadFile(ee, Qe, je, le, Me) {
+        return (0, ie.q)(ee, Qe, je, le, Me)
       }
-      static FileAsURL(PP) {
-        const JP = new Blob([PP]);
-        return window.URL.createObjectURL(JP)
+      static FileAsURL(ee) {
+        const Qe = new Blob([ee]);
+        return window.URL.createObjectURL(Qe)
       }
-      static Format(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-        return PP.toFixed(JP)
+      static Format(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+        return ee.toFixed(Qe)
       }
-      static DeepCopy(PP, JP, RP, AP) {
-        GP.b.DeepCopy(PP, JP, RP, AP)
+      static DeepCopy(ee, Qe, je, le) {
+        ne.c.DeepCopy(ee, Qe, je, le)
       }
-      static IsEmpty(PP) {
-        for (const JP in PP)
-          if (Object.prototype.hasOwnProperty.call(PP, JP)) return !1;
+      static IsEmpty(ee) {
+        for (const Qe in ee)
+          if (Object.prototype.hasOwnProperty.call(ee, Qe)) return !1;
         return !0
       }
-      static RegisterTopRootEvents(PP, JP) {
-        for (let AP = 0; AP < JP.length; AP++) {
-          const fP = JP[AP];
-          PP.addEventListener(fP.name, fP.handler, !1);
+      static RegisterTopRootEvents(ee, Qe) {
+        for (let le = 0; le < Qe.length; le++) {
+          const Me = Qe[le];
+          ee.addEventListener(Me.name, Me.handler, !1);
           try {
-            window.parent && window.parent.addEventListener(fP.name, fP.handler, !1)
-          } catch (RP) {}
+            window.parent && window.parent.addEventListener(Me.name, Me.handler, !1)
+          } catch (je) {}
         }
       }
-      static UnregisterTopRootEvents(PP, JP) {
-        for (let AP = 0; AP < JP.length; AP++) {
-          const fP = JP[AP];
-          PP.removeEventListener(fP.name, fP.handler);
+      static UnregisterTopRootEvents(ee, Qe) {
+        for (let le = 0; le < Qe.length; le++) {
+          const Me = Qe[le];
+          ee.removeEventListener(Me.name, Me.handler);
           try {
-            PP.parent && PP.parent.removeEventListener(fP.name, fP.handler)
-          } catch (RP) {}
+            ee.parent && ee.parent.removeEventListener(Me.name, Me.handler)
+          } catch (je) {}
         }
       }
-      static async DumpFramebuffer(PP, JP, RP, AP) {
-        throw (0, wP.m)("DumpTools")
+      static async DumpFramebuffer(ee, Qe, je, le) {
+        throw (0, re.m)("DumpTools")
       }
-      static DumpData(PP, JP, RP, AP) {
-        throw (0, wP.m)("DumpTools")
+      static DumpData(ee, Qe, je, le) {
+        throw (0, re.m)("DumpTools")
       }
-      static async DumpDataAsync(PP, JP, RP) {
-        throw (0, wP.m)("DumpTools")
+      static async DumpDataAsync(ee, Qe, je) {
+        throw (0, re.m)("DumpTools")
       }
-      static _IsOffScreenCanvas(PP) {
-        return void 0 !== PP.convertToBlob
+      static _IsOffScreenCanvas(ee) {
+        return void 0 !== ee.convertToBlob
       }
-      static ToBlob(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
-          fP = arguments.length > 3 ? arguments[3] : void 0;
-        AP._IsOffScreenCanvas(PP) || PP.toBlob || (PP.toBlob = function(PP, JP, RP) {
+      static ToBlob(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
+          Me = arguments.length > 3 ? arguments[3] : void 0;
+        le._IsOffScreenCanvas(ee) || ee.toBlob || (ee.toBlob = function(ee, Qe, je) {
           setTimeout((() => {
-            const AP = atob(this.toDataURL(JP, RP).split(",")[1]),
-              fP = AP.length,
-              sP = new Uint8Array(fP);
-            for (let PP = 0; PP < fP; PP++) sP[PP] = AP.charCodeAt(PP);
-            PP(new Blob([sP]))
+            const le = atob(this.toDataURL(Qe, je).split(",")[1]),
+              Me = le.length,
+              ae = new Uint8Array(Me);
+            for (let ee = 0; ee < Me; ee++) ae[ee] = le.charCodeAt(ee);
+            ee(new Blob([ae]))
           }))
-        }), AP._IsOffScreenCanvas(PP) ? PP.convertToBlob({
-          type: RP,
-          quality: fP
-        }).then((PP => JP(PP))) : PP.toBlob((function(PP) {
-          JP(PP)
-        }), RP, fP)
+        }), le._IsOffScreenCanvas(ee) ? ee.convertToBlob({
+          type: je,
+          quality: Me
+        }).then((ee => Qe(ee))) : ee.toBlob((function(ee) {
+          Qe(ee)
+        }), je, Me)
       }
-      static DownloadBlob(PP, JP) {
+      static DownloadBlob(ee, Qe) {
         if ("download" in document.createElement("a")) {
-          if (!JP) {
-            const PP = new Date;
-            JP = "screenshot_" + ((PP.getFullYear() + "-" + (PP.getMonth() + 1)).slice(2) + "-" + PP.getDate() + "_" + PP.getHours() + "-" + ("0" + PP.getMinutes()).slice(-2)) + ".png"
+          if (!Qe) {
+            const ee = new Date;
+            Qe = "screenshot_" + ((ee.getFullYear() + "-" + (ee.getMonth() + 1)).slice(2) + "-" + ee.getDate() + "_" + ee.getHours() + "-" + ("0" + ee.getMinutes()).slice(-2)) + ".png"
           }
-          AP.Download(PP, JP)
-        } else if (PP && "undefined" !== typeof URL) {
-          const JP = URL.createObjectURL(PP),
-            RP = window.open("");
-          if (!RP) return;
-          const AP = RP.document.createElement("img");
-          AP.onload = function() {
-            URL.revokeObjectURL(JP)
-          }, AP.src = JP, RP.document.body.appendChild(AP)
+          le.Download(ee, Qe)
+        } else if (ee && "undefined" !== typeof URL) {
+          const Qe = URL.createObjectURL(ee),
+            je = window.open("");
+          if (!je) return;
+          const le = je.document.createElement("img");
+          le.onload = function() {
+            URL.revokeObjectURL(Qe)
+          }, le.src = Qe, je.document.body.appendChild(le)
         }
       }
-      static EncodeScreenshotCanvasData(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
-          fP = arguments.length > 3 ? arguments[3] : void 0,
-          sP = arguments.length > 4 ? arguments[4] : void 0;
-        if ("string" !== typeof fP && JP) {
-          if (JP) {
-            if (AP._IsOffScreenCanvas(PP)) return void PP.convertToBlob({
-              type: RP,
-              quality: sP
-            }).then((PP => {
-              const RP = new FileReader;
-              RP.readAsDataURL(PP), RP.onloadend = () => {
-                const PP = RP.result;
-                JP(PP)
+      static EncodeScreenshotCanvasData(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "image/png",
+          Me = arguments.length > 3 ? arguments[3] : void 0,
+          ae = arguments.length > 4 ? arguments[4] : void 0;
+        if ("string" !== typeof Me && Qe) {
+          if (Qe) {
+            if (le._IsOffScreenCanvas(ee)) return void ee.convertToBlob({
+              type: je,
+              quality: ae
+            }).then((ee => {
+              const je = new FileReader;
+              je.readAsDataURL(ee), je.onloadend = () => {
+                const ee = je.result;
+                Qe(ee)
               }
             }));
-            const fP = PP.toDataURL(RP, sP);
-            JP(fP)
+            const Me = ee.toDataURL(je, ae);
+            Qe(Me)
           }
-        } else this.ToBlob(PP, (function(PP) {
-          PP && AP.DownloadBlob(PP, fP), JP && JP("")
-        }), RP, sP)
+        } else this.ToBlob(ee, (function(ee) {
+          ee && le.DownloadBlob(ee, Me), Qe && Qe("")
+        }), je, ae)
       }
-      static Download(PP, JP) {
+      static Download(ee, Qe) {
         if ("undefined" === typeof URL) return;
-        const RP = window.URL.createObjectURL(PP),
-          AP = document.createElement("a");
-        document.body.appendChild(AP), AP.style.display = "none", AP.href = RP, AP.download = JP, AP.addEventListener("click", (() => {
-          AP.parentElement && AP.parentElement.removeChild(AP)
-        })), AP.click(), window.URL.revokeObjectURL(RP)
+        const je = window.URL.createObjectURL(ee),
+          le = document.createElement("a");
+        document.body.appendChild(le), le.style.display = "none", le.href = je, le.download = Qe, le.addEventListener("click", (() => {
+          le.parentElement && le.parentElement.removeChild(le)
+        })), le.click(), window.URL.revokeObjectURL(je)
       }
-      static BackCompatCameraNoPreventDefault(PP) {
-        return "boolean" === typeof PP[0] ? PP[0] : "boolean" === typeof PP[1] && PP[1]
+      static BackCompatCameraNoPreventDefault(ee) {
+        return "boolean" === typeof ee[0] ? ee[0] : "boolean" === typeof ee[1] && ee[1]
       }
-      static CreateScreenshot(PP, JP, RP, AP) {
-        throw (0, wP.m)("ScreenshotTools")
+      static CreateScreenshot(ee, Qe, je, le) {
+        throw (0, re.m)("ScreenshotTools")
       }
-      static async CreateScreenshotAsync(PP, JP, RP) {
-        throw (0, wP.m)("ScreenshotTools")
+      static async CreateScreenshotAsync(ee, Qe, je) {
+        throw (0, re.m)("ScreenshotTools")
       }
-      static CreateScreenshotUsingRenderTarget(PP, JP, RP, AP) {
-        throw (0, wP.m)("ScreenshotTools")
+      static CreateScreenshotUsingRenderTarget(ee, Qe, je, le) {
+        throw (0, re.m)("ScreenshotTools")
       }
-      static async CreateScreenshotUsingRenderTargetAsync(PP, JP, RP) {
-        throw (0, wP.m)("ScreenshotTools")
+      static async CreateScreenshotUsingRenderTargetAsync(ee, Qe, je) {
+        throw (0, re.m)("ScreenshotTools")
       }
       static RandomId() {
-        return (0, zP.e)()
+        return (0, fe.d)()
       }
-      static IsBase64(PP) {
-        return (0, jP.j)(PP)
+      static IsBase64(ee) {
+        return (0, ie.l)(ee)
       }
-      static DecodeBase64(PP) {
-        return (0, jP.c)(PP)
+      static DecodeBase64(ee) {
+        return (0, ie.b)(ee)
       }
       static get errorsCount() {
-        return SP.e.errorsCount
+        return Re.d.errorsCount
       }
-      static Log(PP) {
-        SP.e.Log(PP)
+      static Log(ee) {
+        Re.d.Log(ee)
       }
-      static Warn(PP) {
-        SP.e.Warn(PP)
+      static Warn(ee) {
+        Re.d.Warn(ee)
       }
-      static Error(PP) {
-        SP.e.Error(PP)
+      static Error(ee) {
+        Re.d.Error(ee)
       }
       static get LogCache() {
-        return SP.e.LogCache
+        return Re.d.LogCache
       }
       static ClearLogCache() {
-        SP.e.ClearLogCache()
+        Re.d.ClearLogCache()
       }
-      static set LogLevels(PP) {
-        SP.e.LogLevels = PP
+      static set LogLevels(ee) {
+        Re.d.LogLevels = ee
       }
-      static set PerformanceLogLevel(PP) {
-        (PP & AP.PerformanceUserMarkLogLevel) !== AP.PerformanceUserMarkLogLevel ? (PP & AP.PerformanceConsoleLogLevel) !== AP.PerformanceConsoleLogLevel ? (AP.StartPerformanceCounter = AP._StartPerformanceCounterDisabled, AP.EndPerformanceCounter = AP._EndPerformanceCounterDisabled, _native?.disablePerformanceLogging?.()) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(2), AP.StartPerformanceCounter = AP._StartMarkNative, AP.EndPerformanceCounter = AP._EndMarkNative) : (AP.StartPerformanceCounter = AP._StartPerformanceConsole, AP.EndPerformanceCounter = AP._EndPerformanceConsole) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(1), AP.StartPerformanceCounter = AP._StartMarkNative, AP.EndPerformanceCounter = AP._EndMarkNative) : (AP.StartPerformanceCounter = AP._StartUserMark, AP.EndPerformanceCounter = AP._EndUserMark)
+      static set PerformanceLogLevel(ee) {
+        (ee & le.PerformanceUserMarkLogLevel) !== le.PerformanceUserMarkLogLevel ? (ee & le.PerformanceConsoleLogLevel) !== le.PerformanceConsoleLogLevel ? (le.StartPerformanceCounter = le._StartPerformanceCounterDisabled, le.EndPerformanceCounter = le._EndPerformanceCounterDisabled, _native?.disablePerformanceLogging?.()) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(2), le.StartPerformanceCounter = le._StartMarkNative, le.EndPerformanceCounter = le._EndMarkNative) : (le.StartPerformanceCounter = le._StartPerformanceConsole, le.EndPerformanceCounter = le._EndPerformanceConsole) : _native?.enablePerformanceLogging ? (_native.enablePerformanceLogging(1), le.StartPerformanceCounter = le._StartMarkNative, le.EndPerformanceCounter = le._EndMarkNative) : (le.StartPerformanceCounter = le._StartUserMark, le.EndPerformanceCounter = le._EndUserMark)
       }
-      static _StartPerformanceCounterDisabled(PP, JP) {}
-      static _EndPerformanceCounterDisabled(PP, JP) {}
-      static _StartUserMark(PP) {
-        let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!AP._Performance) {
-          if (!(0, sP.i)()) return;
-          AP._Performance = window.performance
+      static _StartPerformanceCounterDisabled(ee, Qe) {}
+      static _EndPerformanceCounterDisabled(ee, Qe) {}
+      static _StartUserMark(ee) {
+        let Qe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!le._Performance) {
+          if (!(0, ae.j)()) return;
+          le._Performance = window.performance
         }
-        JP && AP._Performance.mark && AP._Performance.mark(PP + "-Begin")
+        Qe && le._Performance.mark && le._Performance.mark(ee + "-Begin")
       }
-      static _EndUserMark(PP) {
-        (!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && AP._Performance.mark && (AP._Performance.mark(PP + "-End"), AP._Performance.measure(PP, PP + "-Begin", PP + "-End"))
+      static _EndUserMark(ee) {
+        (!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && le._Performance.mark && (le._Performance.mark(ee + "-End"), le._Performance.measure(ee, ee + "-Begin", ee + "-End"))
       }
-      static _StartPerformanceConsole(PP) {
-        let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        JP && (AP._StartUserMark(PP, JP), console.time && console.time(PP))
+      static _StartPerformanceConsole(ee) {
+        let Qe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        Qe && (le._StartUserMark(ee, Qe), console.time && console.time(ee))
       }
-      static _EndPerformanceConsole(PP) {
-        let JP = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        JP && (AP._EndUserMark(PP, JP), console.timeEnd(PP))
+      static _EndPerformanceConsole(ee) {
+        let Qe = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        Qe && (le._EndUserMark(ee, Qe), console.timeEnd(ee))
       }
-      static _StartMarkNative(PP) {
+      static _StartMarkNative(ee) {
         if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.startPerformanceCounter)
-          if (AP._NativePerformanceCounterHandles.has(PP)) AP.Warn(`Performance counter with name ${PP} is already started.`);
+          if (le._NativePerformanceCounterHandles.has(ee)) le.Warn(`Performance counter with name ${ee} is already started.`);
           else {
-            const JP = _native.startPerformanceCounter(PP);
-            AP._NativePerformanceCounterHandles.set(PP, JP)
+            const Qe = _native.startPerformanceCounter(ee);
+            le._NativePerformanceCounterHandles.set(ee, Qe)
           }
       }
-      static _EndMarkNative(PP) {
+      static _EndMarkNative(ee) {
         if ((!(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1]) && _native?.endPerformanceCounter) {
-          const JP = AP._NativePerformanceCounterHandles.get(PP);
-          JP ? (_native.endPerformanceCounter(JP), AP._NativePerformanceCounterHandles.delete(PP)) : AP.Warn(`Performance counter with name ${PP} was not started.`)
+          const Qe = le._NativePerformanceCounterHandles.get(ee);
+          Qe ? (_native.endPerformanceCounter(Qe), le._NativePerformanceCounterHandles.delete(ee)) : le.Warn(`Performance counter with name ${ee} was not started.`)
         }
       }
       static get Now() {
-        return lP.e.Now
+        return Ye.d.Now
       }
-      static GetClassName(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          RP = null;
-        if (!JP && PP.getClassName) RP = PP.getClassName();
+      static GetClassName(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          je = null;
+        if (!Qe && ee.getClassName) je = ee.getClassName();
         else {
-          if (PP instanceof Object) {
-            RP = (JP ? PP : Object.getPrototypeOf(PP)).constructor.__bjsclassName__
+          if (ee instanceof Object) {
+            je = (Qe ? ee : Object.getPrototypeOf(ee)).constructor.__bjsclassName__
           }
-          RP || (RP = typeof PP)
+          je || (je = typeof ee)
         }
-        return RP
+        return je
       }
-      static First(PP, JP) {
-        for (const RP of PP)
-          if (JP(RP)) return RP;
+      static First(ee, Qe) {
+        for (const je of ee)
+          if (Qe(je)) return je;
         return null
       }
-      static getFullClassName(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          RP = null,
-          AP = null;
-        if (!JP && PP.getClassName) RP = PP.getClassName();
+      static getFullClassName(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          je = null,
+          le = null;
+        if (!Qe && ee.getClassName) je = ee.getClassName();
         else {
-          if (PP instanceof Object) {
-            const fP = JP ? PP : Object.getPrototypeOf(PP);
-            RP = fP.constructor.__bjsclassName__, AP = fP.constructor.__bjsmoduleName__
+          if (ee instanceof Object) {
+            const Me = Qe ? ee : Object.getPrototypeOf(ee);
+            je = Me.constructor.__bjsclassName__, le = Me.constructor.__bjsmoduleName__
           }
-          RP || (RP = typeof PP)
+          je || (je = typeof ee)
         }
-        return RP ? (null != AP ? AP + "." : "") + RP : null
+        return je ? (null != le ? le + "." : "") + je : null
       }
-      static async DelayAsync(PP) {
-        await new Promise((JP => {
+      static async DelayAsync(ee) {
+        await new Promise((Qe => {
           setTimeout((() => {
-            JP()
-          }), PP)
+            Qe()
+          }), ee)
         }))
       }
       static IsSafari() {
-        return !!(0, sP.h)() && /^((?!chrome|android).)*safari/i.test(navigator.userAgent)
+        return !!(0, ae.h)() && /^((?!chrome|android).)*safari/i.test(navigator.userAgent)
       }
     }
 
-    function LP(PP, JP) {
-      return RP => {
-        RP.__bjsclassName__ = PP, RP.__bjsmoduleName__ = null != JP ? JP : null
+    function me(ee, Qe) {
+      return je => {
+        je.__bjsclassName__ = ee, je.__bjsmoduleName__ = null != Qe ? Qe : null
       }
     }
-    AP = xP, xP.AssetBaseUrl = "", xP.UseCustomRequestHeaders = !1, xP.CustomRequestHeaders = IP.e.CustomRequestHeaders, xP.GetDOMTextContent = sP.d, xP._DefaultCdnUrl = "https://cdn.babylonjs.com", xP._CdnVersion = "9.28.0", xP._DefaultAssetsUrl = "https://assets.babylonjs.com/core", xP.LoadScript = "undefined" === typeof _native ? AP._LoadScriptWeb : AP._LoadScriptNative, xP.GetAbsoluteUrl = "object" === typeof document ? PP => {
-      const JP = document.createElement("a");
-      return JP.href = PP, JP.href
-    } : "function" === typeof URL && "object" === typeof location ? PP => new URL(PP, location.origin).href : () => {
+    le = Pe, Pe.AssetBaseUrl = "", Pe.UseCustomRequestHeaders = !1, Pe.CustomRequestHeaders = oe.b.CustomRequestHeaders, Pe.GetDOMTextContent = ae.b, Pe._DefaultCdnUrl = "https://cdn.babylonjs.com", Pe._CdnVersion = "9.28.0", Pe._DefaultAssetsUrl = "https://assets.babylonjs.com/core", Pe.LoadScript = "undefined" === typeof _native ? le._LoadScriptWeb : le._LoadScriptNative, Pe.GetAbsoluteUrl = "object" === typeof document ? ee => {
+      const Qe = document.createElement("a");
+      return Qe.href = ee, Qe.href
+    } : "function" === typeof URL && "object" === typeof location ? ee => new URL(ee, location.origin).href : () => {
       throw new Error("Unable to get absolute URL. Override BABYLON.Tools.GetAbsoluteUrl to a custom implementation for the current context.")
-    }, xP.NoneLogLevel = SP.e.NoneLogLevel, xP.MessageLogLevel = SP.e.MessageLogLevel, xP.WarningLogLevel = SP.e.WarningLogLevel, xP.ErrorLogLevel = SP.e.ErrorLogLevel, xP.AllLogLevel = SP.e.AllLogLevel, xP.IsWindowObjectExist = sP.i, xP.PerformanceNoneLogLevel = 0, xP.PerformanceUserMarkLogLevel = 1, xP.PerformanceConsoleLogLevel = 2, xP._NativePerformanceCounterHandles = new Map, xP.StartPerformanceCounter = AP._StartPerformanceCounterDisabled, xP.EndPerformanceCounter = AP._EndPerformanceCounterDisabled;
-    class HP {
-      constructor(PP, JP, RP) {
-        let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.iterations = PP, this.index = AP - 1, this._done = !1, this._fn = JP, this._successCallback = RP
+    }, Pe.NoneLogLevel = Re.d.NoneLogLevel, Pe.MessageLogLevel = Re.d.MessageLogLevel, Pe.WarningLogLevel = Re.d.WarningLogLevel, Pe.ErrorLogLevel = Re.d.ErrorLogLevel, Pe.AllLogLevel = Re.d.AllLogLevel, Pe.IsWindowObjectExist = ae.j, Pe.PerformanceNoneLogLevel = 0, Pe.PerformanceUserMarkLogLevel = 1, Pe.PerformanceConsoleLogLevel = 2, Pe._NativePerformanceCounterHandles = new Map, Pe.StartPerformanceCounter = le._StartPerformanceCounterDisabled, Pe.EndPerformanceCounter = le._EndPerformanceCounterDisabled;
+    class pe {
+      constructor(ee, Qe, je) {
+        let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.iterations = ee, this.index = le - 1, this._done = !1, this._fn = Qe, this._successCallback = je
       }
       executeNext() {
         this._done || (this.index + 1 < this.iterations ? (++this.index, this._fn(this)) : this.breakLoop())
@@ -585,33 +585,33 @@ export const modules = {
       breakLoop() {
         this._done = !0, this._successCallback()
       }
-      static Run(PP, JP, RP) {
-        const AP = new HP(PP, JP, RP, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
-        return AP.executeNext(), AP
+      static Run(ee, Qe, je) {
+        const le = new pe(ee, Qe, je, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
+        return le.executeNext(), le
       }
-      static SyncAsyncForLoop(PP, JP, RP, AP, fP) {
-        let sP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        return HP.Run(Math.ceil(PP / JP), (AP => {
-          fP && fP() ? AP.breakLoop() : setTimeout((() => {
-            for (let sP = 0; sP < JP; ++sP) {
-              const SP = AP.index * JP + sP;
-              if (SP >= PP) break;
-              if (RP(SP), fP && fP()) {
-                AP.breakLoop();
+      static SyncAsyncForLoop(ee, Qe, je, le, Me) {
+        let ae = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        return pe.Run(Math.ceil(ee / Qe), (le => {
+          Me && Me() ? le.breakLoop() : setTimeout((() => {
+            for (let ae = 0; ae < Qe; ++ae) {
+              const Re = le.index * Qe + ae;
+              if (Re >= ee) break;
+              if (je(Re), Me && Me()) {
+                le.breakLoop();
                 break
               }
             }
-            AP.executeNext()
-          }), sP)
-        }), AP)
+            le.executeNext()
+          }), ae)
+        }), le)
       }
     }
-    let ZP = !1;
+    let ce = !1;
 
-    function nP() {
-      ZP || (ZP = !0, xP.Mix = pP.n, xP.IsExponentOfTwo = pP.k, gP.b.FallbackTexture = "data:image/jpg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBmRXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAAExAAIAAAAQAAAATgAAAAAAAABgAAAAAQAAAGAAAAABcGFpbnQubmV0IDQuMC41AP/bAEMABAIDAwMCBAMDAwQEBAQFCQYFBQUFCwgIBgkNCw0NDQsMDA4QFBEODxMPDAwSGBITFRYXFxcOERkbGRYaFBYXFv/bAEMBBAQEBQUFCgYGChYPDA8WFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFv/AABEIAQABAAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APH6KKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76P//Z")
+    function ve() {
+      ce || (ce = !0, Pe.Mix = Ne.j, Pe.IsExponentOfTwo = Ne.i, Ke.b.FallbackTexture = "data:image/jpg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/4QBmRXhpZgAATU0AKgAAAAgABAEaAAUAAAABAAAAPgEbAAUAAAABAAAARgEoAAMAAAABAAIAAAExAAIAAAAQAAAATgAAAAAAAABgAAAAAQAAAGAAAAABcGFpbnQubmV0IDQuMC41AP/bAEMABAIDAwMCBAMDAwQEBAQFCQYFBQUFCwgIBgkNCw0NDQsMDA4QFBEODxMPDAwSGBITFRYXFxcOERkbGRYaFBYXFv/bAEMBBAQEBQUFCgYGChYPDA8WFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFhYWFv/AABEIAQABAAMBIgACEQEDEQH/xAAfAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgv/xAC1EAACAQMDAgQDBQUEBAAAAX0BAgMABBEFEiExQQYTUWEHInEUMoGRoQgjQrHBFVLR8CQzYnKCCQoWFxgZGiUmJygpKjQ1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4eLj5OXm5+jp6vHy8/T19vf4+fr/xAAfAQADAQEBAQEBAQEBAAAAAAAAAQIDBAUGBwgJCgv/xAC1EQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APH6KKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76CiiigD5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BQooooA+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/voKKKKAPl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FCiiigD6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++gooooA+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gUKKKKAPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76Pl+iiivuj+BT6gooor4U/vo+X6KKK+6P4FPqCiiivhT++j5fooor7o/gU+oKKKK+FP76P//Z")
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

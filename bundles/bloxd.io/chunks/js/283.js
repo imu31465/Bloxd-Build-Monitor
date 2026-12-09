@@ -1,171 +1,171 @@
 export const id = 283;
 export const ids = [283];
 export const modules = {
-  39917: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => xP
+  39885: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Pe
     });
-    var AP = RP(71),
-      fP = RP(1337),
-      sP = RP.n(fP),
-      SP = RP(39921),
-      GP = RP(4063),
-      lP = RP(4067);
-    const wP = new Map([
-      [lP.nb, () => RP.e(351).then((() => RP(55260))).then((PP => PP.default))]
+    var le = je(69),
+      Me = je(1315),
+      ae = je.n(Me),
+      Re = je(39888),
+      ne = je(4056),
+      Ye = je(4058);
+    const re = new Map([
+      [Ye.cb, () => je.e(351).then((() => je(54910))).then((ee => ee.default))]
     ]);
-    var IP = RP(1706),
-      gP = RP(1536);
-    const jP = new Map;
+    var oe = je(1676),
+      Ke = je(1515);
+    const ie = new Map;
 
-    function vP(PP) {
-      var JP;
-      const [RP, fP] = (0, AP.useState)(null);
-      return (0, AP.useEffect)((() => {
-        if (null === PP || jP.has(PP) || ! function(PP) {
-            return wP.has(PP)
-          }(PP)) return;
-        let JP = !0;
-        return async function(PP) {
-          const JP = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wP).get(PP);
-          return JP ? JP().catch((JP => (console.error(`Failed to load achievement art for ${PP}`, JP), null))) : null
-        }(PP).then((RP => {
-          null !== RP && (jP.set(PP, RP), JP && fP({
-            scope: PP,
-            art: RP
+    function Ae(ee) {
+      var Qe;
+      const [je, Me] = (0, le.useState)(null);
+      return (0, le.useEffect)((() => {
+        if (null === ee || ie.has(ee) || ! function(ee) {
+            return re.has(ee)
+          }(ee)) return;
+        let Qe = !0;
+        return async function(ee) {
+          const Qe = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : re).get(ee);
+          return Qe ? Qe().catch((Qe => (console.error(`Failed to load achievement art for ${ee}`, Qe), null))) : null
+        }(ee).then((je => {
+          null !== je && (ie.set(ee, je), Qe && Me({
+            scope: ee,
+            art: je
           }))
         })), () => {
-          JP = !1
+          Qe = !1
         }
-      }), [PP]), null === PP ? null : (null === RP || void 0 === RP ? void 0 : RP.scope) === PP ? RP.art : null !== (JP = jP.get(PP)) && void 0 !== JP ? JP : null
+      }), [ee]), null === ee ? null : (null === je || void 0 === je ? void 0 : je.scope) === ee ? je.art : null !== (Qe = ie.get(ee)) && void 0 !== Qe ? Qe : null
     }
-    const yP = 128;
-    let zP = 0;
+    const we = 128;
+    let fe = 0;
 
-    function pP(PP) {
+    function Ne(ee) {
       let {
-        src: JP,
-        silhouette: RP
-      } = PP;
-      const [fP] = (0, AP.useState)((() => zP++)), [sP, SP] = (0, AP.useState)(!1);
-      if (sP) return null;
-      const GP = `AchievementArtOutline${fP}${RP?"Silhouette":""}`;
-      return (0, gP.jsxs)("svg", {
+        src: Qe,
+        silhouette: je
+      } = ee;
+      const [Me] = (0, le.useState)((() => fe++)), [ae, Re] = (0, le.useState)(!1);
+      if (ae) return null;
+      const ne = `AchievementArtOutline${Me}${je?"Silhouette":""}`;
+      return (0, Ke.jsxs)("svg", {
         className: "AchievementIconArt",
         viewBox: "-8 -8 144 144",
-        children: [(0, gP.jsxs)("filter", {
-          id: GP,
+        children: [(0, Ke.jsxs)("filter", {
+          id: ne,
           colorInterpolationFilters: "sRGB",
-          children: [(0, gP.jsx)("feComponentTransfer", {
-            in: RP ? "SourceAlpha" : "SourceGraphic",
+          children: [(0, Ke.jsx)("feComponentTransfer", {
+            in: je ? "SourceAlpha" : "SourceGraphic",
             result: "art",
-            children: (0, gP.jsx)("feFuncA", {
+            children: (0, Ke.jsx)("feFuncA", {
               type: "table",
               tableValues: "0 1 1 1"
             })
-          }), (0, gP.jsx)("feMorphology", {
+          }), (0, Ke.jsx)("feMorphology", {
             in: "SourceAlpha",
             operator: "dilate",
             radius: 8,
             result: "outline"
-          }), RP ? (0, gP.jsxs)(gP.Fragment, {
-            children: [(0, gP.jsx)("feComposite", {
+          }), je ? (0, Ke.jsxs)(Ke.Fragment, {
+            children: [(0, Ke.jsx)("feComposite", {
               in: "outline",
               in2: "art",
               operator: "out",
               result: "ring"
-            }), (0, gP.jsx)("feComponentTransfer", {
+            }), (0, Ke.jsx)("feComponentTransfer", {
               in: "art",
-              children: (0, gP.jsx)("feFuncA", {
+              children: (0, Ke.jsx)("feFuncA", {
                 type: "linear",
                 slope: .55
               })
-            }), (0, gP.jsx)("feComposite", {
+            }), (0, Ke.jsx)("feComposite", {
               in2: "ring",
               operator: "over"
             })]
-          }) : (0, gP.jsx)("feComposite", {
+          }) : (0, Ke.jsx)("feComposite", {
             in: "art",
             in2: "outline",
             operator: "over"
           })]
-        }, GP), (0, gP.jsx)("image", {
-          href: JP,
-          width: yP,
-          height: yP,
-          filter: `url(#${GP})`,
+        }, ne), (0, Ke.jsx)("image", {
+          href: Qe,
+          width: we,
+          height: we,
+          filter: `url(#${ne})`,
           onError: () => {
-            SP(!0)
+            Re(!0)
           }
         })]
       })
     }
-    const xP = (0, AP.memo)((function(PP) {
+    const Pe = (0, le.memo)((function(ee) {
       let {
-        scope: JP,
-        id: RP,
-        locked: AP,
-        hidden: fP = !1,
-        lockBadge: lP = !0,
-        className: wP
-      } = PP;
-      const jP = vP(fP ? null : JP),
-        yP = jP && Object.hasOwn(jP, RP) ? jP[RP] : null,
-        zP = fP ? null : function(PP, JP) {
-          var RP, AP;
-          return null !== (RP = null === (AP = SP.g.getDefinition((0, GP.d)(PP, JP))) || void 0 === AP ? void 0 : AP.category) && void 0 !== RP ? RP : null
-        }(JP, RP);
-      return (0, gP.jsxs)("span", {
-        className: sP()("AchievementIcon", zP && `AchievementTile-${zP}`, wP, {
-          AchievementIconLocked: AP
+        scope: Qe,
+        id: je,
+        locked: le,
+        hidden: Me = !1,
+        lockBadge: Ye = !0,
+        className: re
+      } = ee;
+      const ie = Ae(Me ? null : Qe),
+        we = ie && Object.hasOwn(ie, je) ? ie[je] : null,
+        fe = Me ? null : function(ee, Qe) {
+          var je, le;
+          return null !== (je = null === (le = Re.d.getDefinition((0, ne.g)(ee, Qe))) || void 0 === le ? void 0 : le.category) && void 0 !== je ? je : null
+        }(Qe, je);
+      return (0, Ke.jsxs)("span", {
+        className: ae()("AchievementIcon", fe && `AchievementTile-${fe}`, re, {
+          AchievementIconLocked: le
         }),
         "aria-hidden": "true",
-        children: [(0, gP.jsxs)("span", {
+        children: [(0, Ke.jsxs)("span", {
           className: "AchievementIconFace",
-          children: [fP && (0, gP.jsx)("span", {
+          children: [Me && (0, Ke.jsx)("span", {
             className: "AchievementIconSecretMark",
             children: "?"
-          }), null !== yP && (0, gP.jsx)(pP, {
-            src: yP,
-            silhouette: AP
-          }, yP)]
-        }), AP && lP && (0, gP.jsx)("span", {
+          }), null !== we && (0, Ke.jsx)(Ne, {
+            src: we,
+            silhouette: le
+          }, we)]
+        }), le && Ye && (0, Ke.jsx)("span", {
           className: "AchievementIconLockBadge",
-          children: (0, gP.jsx)(IP.b, {
+          children: (0, Ke.jsx)(oe.e, {
             name: "lock"
           })
         })]
       })
     }))
   },
-  39930: (PP, JP, RP) => {
-    RP.d(JP, {
-      A: () => SP,
-      E: () => pP,
-      G: () => DP,
-      J: () => zP,
-      K: () => wP,
-      M: () => jP,
-      N: () => vP,
-      P: () => gP,
-      Q: () => hP,
-      c: () => ZP,
-      d: () => nP,
-      h: () => lP,
-      l: () => xP,
-      m: () => yP,
-      p: () => TP,
-      s: () => LP,
-      w: () => HP
+  39898: (ee, Qe, je) => {
+    je.d(Qe, {
+      C: () => Se,
+      G: () => fe,
+      K: () => re,
+      M: () => ie,
+      O: () => Ae,
+      R: () => Ke,
+      S: () => Ge,
+      d: () => ce,
+      g: () => ve,
+      i: () => Ye,
+      k: () => Pe,
+      m: () => we,
+      n: () => he,
+      r: () => me,
+      u: () => pe,
+      v: () => Re,
+      y: () => Ne
     });
-    var AP = RP(1930),
-      fP = RP(4067),
-      sP = RP(4063);
+    var le = je(1910),
+      Me = je(4058),
+      ae = je(4056);
 
-    function SP(PP, JP) {
-      return PP(`achievements:set_${JP}`)
+    function Re(ee, Qe) {
+      return ee(`achievements:set_${Qe}`)
     }
-    const GP = {
+    const ne = {
       anyLobby: "achievements:countsInAnyLobby",
       publicLobbies: "achievements:countsInPublicLobbies",
       publicGames: "achievements:countsInPublicGames",
@@ -175,284 +175,284 @@ export const modules = {
       everywhere: "achievements:countsEverywhere"
     };
 
-    function lP(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      const sP = PP(GP[JP], {
-        game: SP(PP, RP),
-        minutes: fP.n
+    function Ye(ee, Qe, je) {
+      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const ae = ee(ne[Qe], {
+        game: Re(ee, je),
+        minutes: Me.o
       });
-      return null === AP ? sP : PP("achievements:countsInWithMaxPerMinute", {
-        where: sP,
-        max: AP
+      return null === le ? ae : ee("achievements:countsInWithMaxPerMinute", {
+        where: ae,
+        max: le
       })
     }
 
-    function wP(PP, JP, RP, AP) {
-      const GP = AP.filter((PP => {
-        var JP;
-        return (null === (JP = (0, sP.i)(PP)) || void 0 === JP ? void 0 : JP.scope) === RP
+    function re(ee, Qe, je, le) {
+      const ne = le.filter((ee => {
+        var Qe;
+        return (null === (Qe = (0, ae.j)(ee)) || void 0 === Qe ? void 0 : Qe.scope) === je
       })).length;
-      if (RP === fP.nb) return 1 === GP ? PP("achievements:toastBackfillAccountOne") : PP("achievements:toastBackfillAccountMany", {
-        count: GP.toLocaleString(JP)
+      if (je === Me.cb) return 1 === ne ? ee("achievements:toastBackfillAccountOne") : ee("achievements:toastBackfillAccountMany", {
+        count: ne.toLocaleString(Qe)
       });
-      const lP = SP(PP, RP);
-      return 1 === GP ? PP("achievements:toastBackfillOne", {
-        game: lP
-      }) : PP("achievements:toastBackfillMany", {
-        count: GP.toLocaleString(JP),
-        game: lP
+      const Ye = Re(ee, je);
+      return 1 === ne ? ee("achievements:toastBackfillOne", {
+        game: Ye
+      }) : ee("achievements:toastBackfillMany", {
+        count: ne.toLocaleString(Qe),
+        game: Ye
       })
     }
 
-    function IP(PP, JP, RP) {
-      const AP = RP.amount.toLocaleString(JP);
-      return 1 === RP.amount ? PP(`achievements:reward_${RP.currency}_one`, {
-        count: AP
-      }) : PP(`achievements:reward_${RP.currency}_many`, {
-        count: AP
+    function oe(ee, Qe, je) {
+      const le = je.amount.toLocaleString(Qe);
+      return 1 === je.amount ? ee(`achievements:reward_${je.currency}_one`, {
+        count: le
+      }) : ee(`achievements:reward_${je.currency}_many`, {
+        count: le
       })
     }
 
-    function gP(PP, JP, RP) {
-      let fP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now();
-      return RP <= 0 || null === (0, AP.h)(fP) ? null : PP("achievements:seasonPassXp", {
-        xp: RP.toLocaleString(JP)
+    function Ke(ee, Qe, je) {
+      let Me = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now();
+      return je <= 0 || null === (0, le.g)(Me) ? null : ee("achievements:seasonPassXp", {
+        xp: je.toLocaleString(Qe)
       })
     }
 
-    function jP(PP, JP, RP, AP) {
-      const fP = gP(PP, JP, RP),
-        sP = null === fP ? [] : [fP];
-      for (const SP of AP) sP.push(IP(PP, JP, SP));
-      return sP
+    function ie(ee, Qe, je, le) {
+      const Me = Ke(ee, Qe, je),
+        ae = null === Me ? [] : [Me];
+      for (const Re of le) ae.push(oe(ee, Qe, Re));
+      return ae
     }
 
-    function vP(PP, JP, RP, AP, fP) {
-      const sP = jP(PP, JP, RP, AP);
-      if (0 === sP.length) return null;
-      const GP = 1 === sP.length ? sP[0] : PP("achievements:claimAnd", {
-        first: sP.slice(0, -1).join(", "),
-        last: sP.at(-1)
+    function Ae(ee, Qe, je, le, Me) {
+      const ae = ie(ee, Qe, je, le);
+      if (0 === ae.length) return null;
+      const ne = 1 === ae.length ? ae[0] : ee("achievements:claimAnd", {
+        first: ae.slice(0, -1).join(", "),
+        last: ae.at(-1)
       });
-      return null === fP ? GP : PP("achievements:toastClaimIn", {
-        what: GP,
-        game: SP(PP, fP)
+      return null === Me ? ne : ee("achievements:toastClaimIn", {
+        what: ne,
+        game: Re(ee, Me)
       })
     }
 
-    function yP(PP, JP) {
-      return PP(`achievements:difficulty_${JP}`)
+    function we(ee, Qe) {
+      return ee(`achievements:difficulty_${Qe}`)
     }
 
-    function zP(PP, JP) {
-      return JP.hidden ? PP("achievements:secretTitle") : JP.definition.title
+    function fe(ee, Qe) {
+      return Qe.hidden ? ee("achievements:secretTitle") : Qe.definition.title
     }
 
-    function pP(PP, JP) {
-      return PP("achievements:tier", {
-        tier: `${JP.index}/${JP.count}`
+    function Ne(ee, Qe) {
+      return ee("achievements:tier", {
+        tier: `${Qe.index}/${Qe.count}`
       })
     }
 
-    function xP(PP, JP) {
-      return JP.hidden ? JP.definition.hint ? PP("achievements:secretHint", {
-        hint: JP.definition.hint
-      }) : "" : JP.definition.description
+    function Pe(ee, Qe) {
+      return Qe.hidden ? Qe.definition.hint ? ee("achievements:secretHint", {
+        hint: Qe.definition.hint
+      }) : "" : Qe.definition.description
     }
 
-    function LP(PP, JP) {
-      return null !== JP.unlockedAt || JP.hidden || null === JP.progressLimit ? null : PP(`achievements:progressLimit_${JP.progressLimit}`)
+    function me(ee, Qe) {
+      return null !== Qe.unlockedAt || Qe.hidden || null === Qe.progressLimit ? null : ee(`achievements:progressLimit_${Qe.progressLimit}`)
     }
 
-    function HP(PP, JP, RP) {
-      const AP = PP(`achievements:rarity_${RP.tier}`);
-      if (RP.percent > 0 && RP.percent < .1) return PP("achievements:rarityUnderTenth", {
-        tier: AP
+    function pe(ee, Qe, je) {
+      const le = ee(`achievements:rarity_${je.tier}`);
+      if (je.percent > 0 && je.percent < .1) return ee("achievements:rarityUnderTenth", {
+        tier: le
       });
-      const fP = RP.percent < 1 ? 1 : 0;
-      return PP("achievements:rarityLine", {
-        tier: AP,
-        percent: (Math.floor(RP.percent * 10 ** fP) / 10 ** fP).toLocaleString(JP, {
-          maximumFractionDigits: fP
+      const Me = je.percent < 1 ? 1 : 0;
+      return ee("achievements:rarityLine", {
+        tier: le,
+        percent: (Math.floor(je.percent * 10 ** Me) / 10 ** Me).toLocaleString(Qe, {
+          maximumFractionDigits: Me
         })
       })
     }
 
-    function ZP(PP, JP) {
-      return new Date(1e3 * JP).toLocaleDateString(PP, {
+    function ce(ee, Qe) {
+      return new Date(1e3 * Qe).toLocaleDateString(ee, {
         day: "numeric",
         month: "short",
         year: "numeric"
       })
     }
 
-    function nP(PP, JP) {
-      return new Date(JP).toLocaleDateString(PP, {
+    function ve(ee, Qe) {
+      return new Date(Qe).toLocaleDateString(ee, {
         month: "short",
         year: "numeric",
         timeZone: "UTC"
       })
     }
 
-    function DP(PP, JP, RP) {
-      return PP(`achievements:timeLeft_${RP.unit}`, {
-        count: RP.count.toLocaleString(JP)
+    function Se(ee, Qe, je) {
+      return ee(`achievements:timeLeft_${je.unit}`, {
+        count: je.count.toLocaleString(Qe)
       })
     }
 
-    function TP(PP, JP, RP) {
-      return PP("achievements:endsIn", {
-        time: DP(PP, JP, RP)
+    function he(ee, Qe, je) {
+      return ee("achievements:endsIn", {
+        time: Se(ee, Qe, je)
       })
     }
 
-    function hP(PP, JP, RP) {
-      return PP("achievements:levelProgress", {
-        value: RP.xpIntoLevel.toLocaleString(JP),
-        target: RP.xpForNextLevel.toLocaleString(JP),
-        next: (RP.level + 1).toLocaleString(JP)
+    function Ge(ee, Qe, je) {
+      return ee("achievements:levelProgress", {
+        value: je.xpIntoLevel.toLocaleString(Qe),
+        target: je.xpForNextLevel.toLocaleString(Qe),
+        next: (je.level + 1).toLocaleString(Qe)
       })
     }
   },
-  39906: (PP, JP, RP) => {
-    const AP = JSON.parse('{"achievements":{"tab":"Achievements","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public lobbies only","progressLimit_publicGamesNotCreative":"Public lobbies only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","countsInAnyLobby":"Any {{game}} lobby","countsInPublicLobbies":"Public {{game}} lobbies only","countsInPublicGames":"Public lobbies only, no custom games","countsInPublicNonCreativeGames":"Public lobbies only, no Creative, Plots, Doodle or custom games","countsInPublicGameVisits":"Public lobbies only, no custom games. A game counts after a match or {{minutes}} active minutes","countsInPublicGamesPlayed":"Public lobbies only, no custom games. Each match, or {{minutes}} active minutes in games without matches","countsEverywhere":"Everywhere","countsInWithMaxPerMinute":"{{where}}, up to {{max}} a minute","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","friendsMoreFailed":"Couldn\'t load the rest of your friends. Try again in a moment.","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
-    (0, RP(1442).b)(AP)
+  39875: (ee, Qe, je) => {
+    const le = JSON.parse('{"achievements":{"tab":"Achievements","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public lobbies only","progressLimit_publicGamesNotCreative":"Public lobbies only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","countsInAnyLobby":"Any {{game}} lobby","countsInPublicLobbies":"Public {{game}} lobbies only","countsInPublicGames":"Public lobbies only, no custom games","countsInPublicNonCreativeGames":"Public lobbies only, no Creative, Plots, Doodle or custom games","countsInPublicGameVisits":"Public lobbies only, no custom games. A game counts after a match or {{minutes}} active minutes","countsInPublicGamesPlayed":"Public lobbies only, no custom games. Each match, or {{minutes}} active minutes in games without matches","countsEverywhere":"Everywhere","countsInWithMaxPerMinute":"{{where}}, up to {{max}} a minute","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","friendsMoreFailed":"Couldn\'t load the rest of your friends. Try again in a moment.","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
+    (0, je(1412).c)(le)
   },
-  39941: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => nP,
-      d: () => zP,
-      f: () => DP
+  39909: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ve,
+      d: () => fe,
+      h: () => Se
     });
-    var AP = RP(71),
-      fP = RP(2023),
-      sP = RP.n(fP),
-      SP = RP(756),
-      GP = RP(766),
-      lP = RP(2216),
-      wP = RP(1843),
-      IP = RP(2037),
-      gP = RP(2029),
-      jP = RP(1357);
-    const vP = new(sP())({
+    var le = je(69),
+      Me = je(2009),
+      ae = je.n(Me),
+      Re = je(713),
+      ne = je(735),
+      Ye = je(2174),
+      re = je(1837),
+      oe = je(2021),
+      Ke = je(2019),
+      ie = je(1333);
+    const Ae = new(ae())({
         ttl: 6e4,
         max: 100
       }),
-      yP = new Set;
+      we = new Set;
 
-    function zP() {
-      vP.clear();
-      for (const PP of yP) PP()
+    function fe() {
+      Ae.clear();
+      for (const ee of we) ee()
     }
 
-    function pP(PP) {
-      var JP, RP, AP;
-      return `${null!==(JP=PP.playerUrlId)&&void 0!==JP?JP:""}|${null!==(RP=PP.playerLowerCaseName)&&void 0!==RP?RP:""}|${null!==(AP=PP.achScope)&&void 0!==AP?AP:""}|${!0===PP.achAll}`
+    function Ne(ee) {
+      var Qe, je, le;
+      return `${null!==(Qe=ee.playerUrlId)&&void 0!==Qe?Qe:""}|${null!==(je=ee.playerLowerCaseName)&&void 0!==je?je:""}|${null!==(le=ee.achScope)&&void 0!==le?le:""}|${!0===ee.achAll}`
     }
-    const xP = new Set([420, 435]),
-      LP = new WeakSet;
-    const HP = 1500;
+    const Pe = new Set([420, 435]),
+      me = new WeakSet;
+    const pe = 1500;
 
-    function ZP(PP, JP) {
-      const RP = pP(JP),
-        AP = vP.get(RP);
-      if ((null === AP || void 0 === AP ? void 0 : AP.userContext) === PP) return AP.response;
-      const fP = async function(PP, JP) {
+    function ce(ee, Qe) {
+      const je = Ne(Qe),
+        le = Ae.get(je);
+      if ((null === le || void 0 === le ? void 0 : le.userContext) === ee) return le.response;
+      const Me = async function(ee, Qe) {
         try {
-          return await PP()
-        } catch (AP) {
-          var RP;
-          if (!(AP instanceof SP.d) || 429 !== AP.httpCode) throw AP;
-          if (await (0, GP.P)((0, IP.i)(Math.max(HP, null !== (RP = AP.retryAfterMs) && void 0 !== RP ? RP : 0))), !JP()) throw LP.add(AP), AP;
-          return PP()
+          return await ee()
+        } catch (le) {
+          var je;
+          if (!(le instanceof Re.c) || 429 !== le.httpCode) throw le;
+          if (await (0, ne.P)((0, oe.h)(Math.max(pe, null !== (je = le.retryAfterMs) && void 0 !== je ? je : 0))), !Qe()) throw me.add(le), le;
+          return ee()
         }
-      }((() => wP.e.makeSocialApiRequest("/social/get-player-achievements", PP, JP)), (() => {
-        var PP;
-        return (null === (PP = vP.get(RP)) || void 0 === PP ? void 0 : PP.response) === fP
-      })).then((PP => function(PP) {
-        var JP, RP;
-        return null === PP.achView ? PP : {
-          ...PP,
-          achReleasedScopes: null !== (JP = PP.achReleasedScopes) && void 0 !== JP ? JP : [],
-          achOwnAll: null !== (RP = PP.achOwnAll) && void 0 !== RP ? RP : null
+      }((() => re.b.makeSocialApiRequest("/social/get-player-achievements", ee, Qe)), (() => {
+        var ee;
+        return (null === (ee = Ae.get(je)) || void 0 === ee ? void 0 : ee.response) === Me
+      })).then((ee => function(ee) {
+        var Qe, je;
+        return null === ee.achView ? ee : {
+          ...ee,
+          achReleasedScopes: null !== (Qe = ee.achReleasedScopes) && void 0 !== Qe ? Qe : [],
+          achOwnAll: null !== (je = ee.achOwnAll) && void 0 !== je ? je : null
         }
-      }(PP)));
-      return vP.set(RP, {
-        userContext: PP,
-        response: fP
-      }), fP.catch((PP => {
-        var JP;
-        ! function(PP) {
-          PP instanceof SP.d && xP.has(PP.httpCode) || PP instanceof Error && LP.has(PP) || (0, lP.reportClientError)("uncaught", PP, `achievements_${(0,gP.f)(PP)}`)
-        }(PP), (null === (JP = vP.get(RP)) || void 0 === JP ? void 0 : JP.response) === fP && vP.delete(RP)
-      })), fP
+      }(ee)));
+      return Ae.set(je, {
+        userContext: ee,
+        response: Me
+      }), Me.catch((ee => {
+        var Qe;
+        ! function(ee) {
+          ee instanceof Re.c && Pe.has(ee.httpCode) || ee instanceof Error && me.has(ee) || (0, Ye.reportClientError)("uncaught", ee, `achievements_${(0,Ke.f)(ee)}`)
+        }(ee), (null === (Qe = Ae.get(je)) || void 0 === Qe ? void 0 : Qe.response) === Me && Ae.delete(je)
+      })), Me
     }
 
-    function nP(PP) {
-      return PP.urlId ? {
-        playerUrlId: PP.urlId
+    function ve(ee) {
+      return ee.urlId ? {
+        playerUrlId: ee.urlId
       } : {
-        playerLowerCaseName: PP.name.toLowerCase()
+        playerLowerCaseName: ee.name.toLowerCase()
       }
     }
 
-    function DP(PP) {
+    function Se(ee) {
       const {
-        userContext: JP,
-        isUserContextUpdating: RP
-      } = (0, jP.e)(), fP = null === PP || void 0 === PP ? void 0 : PP.playerUrlId, sP = null === PP || void 0 === PP ? void 0 : PP.playerLowerCaseName, SP = null === PP || void 0 === PP ? void 0 : PP.achScope, GP = null === PP || void 0 === PP ? void 0 : PP.achAll, lP = PP && pP(PP), [wP, IP] = (0, AP.useState)({
+        userContext: Qe,
+        isUserContextUpdating: je
+      } = (0, ie.c)(), Me = null === ee || void 0 === ee ? void 0 : ee.playerUrlId, ae = null === ee || void 0 === ee ? void 0 : ee.playerLowerCaseName, Re = null === ee || void 0 === ee ? void 0 : ee.achScope, ne = null === ee || void 0 === ee ? void 0 : ee.achAll, Ye = ee && Ne(ee), [re, oe] = (0, le.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [gP, vP] = (0, AP.useState)(0);
-      return (0, AP.useEffect)((() => {
-        const PP = () => {
-          vP((PP => PP + 1))
+      }), [Ke, Ae] = (0, le.useState)(0);
+      return (0, le.useEffect)((() => {
+        const ee = () => {
+          Ae((ee => ee + 1))
         };
-        return yP.add(PP), () => {
-          yP.delete(PP)
+        return we.add(ee), () => {
+          we.delete(ee)
         }
-      }), []), (0, AP.useEffect)((() => {
-        if (null === lP || RP) return;
-        let PP = !0;
-        return IP((PP => PP.key === lP && PP.userContext === JP && "loaded" === PP.state.status ? PP : {
-          key: lP,
-          userContext: JP,
+      }), []), (0, le.useEffect)((() => {
+        if (null === Ye || je) return;
+        let ee = !0;
+        return oe((ee => ee.key === Ye && ee.userContext === Qe && "loaded" === ee.state.status ? ee : {
+          key: Ye,
+          userContext: Qe,
           state: {
             status: "loading"
           }
-        })), ZP(JP, {
-          playerUrlId: fP,
-          playerLowerCaseName: sP,
-          achScope: SP,
-          achAll: GP
-        }).then((RP => {
-          PP && IP({
-            key: lP,
-            userContext: JP,
+        })), ce(Qe, {
+          playerUrlId: Me,
+          playerLowerCaseName: ae,
+          achScope: Re,
+          achAll: ne
+        }).then((je => {
+          ee && oe({
+            key: Ye,
+            userContext: Qe,
             state: {
               status: "loaded",
-              response: RP
+              response: je
             }
           })
-        })).catch((RP => {
-          console.error("Failed to load player achievements", RP), PP && IP({
-            key: lP,
-            userContext: JP,
+        })).catch((je => {
+          console.error("Failed to load player achievements", je), ee && oe({
+            key: Ye,
+            userContext: Qe,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          PP = !1
+          ee = !1
         }
-      }), [lP, RP, JP, gP]), wP.key === lP ? wP.state : {
+      }), [Ye, je, Qe, Ke]), re.key === Ye ? re.state : {
         status: "loading"
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

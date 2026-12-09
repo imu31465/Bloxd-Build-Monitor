@@ -1,151 +1,151 @@
 export const id = 272;
 export const ids = [272];
 export const modules = {
-  39469: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      capturePreviewPicture: () => LP,
-      holdPreviewsLow: () => sP.i,
-      openLiveFigure: () => xP,
-      pageRenderBackend: () => vP.G,
-      rasterNametag: () => jP.rasterNametag,
-      yoursOnly: () => yP
+  39405: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      capturePreviewPicture: () => me,
+      holdPreviewsLow: () => ae.g,
+      openLiveFigure: () => Pe,
+      pageRenderBackend: () => Ae.H,
+      rasterNametag: () => ie.rasterNametag,
+      yoursOnly: () => we
     });
-    var AP = RP(37190),
-      fP = RP(37184),
-      sP = RP(39476),
-      SP = RP(39479),
-      GP = RP(4882),
-      lP = RP(5626);
-    var wP = RP(39487),
-      IP = RP(39503),
-      gP = RP(39507),
-      jP = RP(39513),
-      vP = RP(39651);
-    const yP = !1,
-      zP = {
+    var le = je(37185),
+      Me = je(37179),
+      ae = je(39413),
+      Re = je(39416),
+      ne = je(4908),
+      Ye = je(5608);
+    var re = je(39420),
+      oe = je(39435),
+      Ke = je(39439),
+      ie = je(39446),
+      Ae = je(39583);
+    const we = !1,
+      fe = {
         minGapMs: 250,
         now: () => performance.now(),
-        skip: sP.s
+        skip: ae.u
       },
-      pP = SP.e * lP.i / lP.e;
+      Ne = Re.b * Ye.f / Ye.b;
 
-    function xP(PP, JP, RP, lP) {
-      const jP = fP.i.openCharacter(PP, "player");
-      let vP = !1,
-        yP = !1,
-        xP = null,
-        LP = {
-          alpha: AP.d.player.yaw,
-          beta: AP.d.player.pitch
+    function Pe(ee, Qe, je, Ye) {
+      const ie = Me.f.openCharacter(ee, "player");
+      let Ae = !1,
+        we = !1,
+        Pe = null,
+        me = {
+          alpha: le.d.player.yaw,
+          beta: le.d.player.pitch
         };
-      let HP = null,
-        ZP = null;
-      const nP = async () => {
-        const PP = jP.dev.canvas(),
-          JP = await (AP = () => PP.isConnected && (0, IP.d)(PP), fP = sP.e, SP = () => !vP && jP.isReady(), GP = zP, new Promise((PP => {
-            let JP = Number.NEGATIVE_INFINITY;
-            const RP = () => {
-              fP((() => {
+      let pe = null,
+        ce = null;
+      const ve = async () => {
+        const ee = ie.dev.canvas(),
+          Qe = await (le = () => ee.isConnected && (0, oe.e)(ee), Me = ae.c, Re = () => !Ae && ie.isReady(), ne = fe, new Promise((ee => {
+            let Qe = Number.NEGATIVE_INFINITY;
+            const je = () => {
+              Me((() => {
                 try {
-                  if (!SP()) return void PP(!1);
-                  if (GP.skip()) return void PP(!0);
-                  const fP = GP.now();
-                  if (fP - JP >= GP.minGapMs && (JP = fP, AP())) return void PP(!0);
-                  RP()
-                } catch (fP) {
-                  console.warn("[loading-character] couldn't read a figure's frame", fP), PP(!1)
+                  if (!Re()) return void ee(!1);
+                  if (ne.skip()) return void ee(!0);
+                  const Me = ne.now();
+                  if (Me - Qe >= ne.minGapMs && (Qe = Me, le())) return void ee(!0);
+                  je()
+                } catch (Me) {
+                  console.warn("[loading-character] couldn't read a figure's frame", Me), ee(!1)
                 }
               }))
             };
-            RP()
+            je()
           })));
-        var AP, fP, SP, GP;
-        return !JP || vP || yP || (yP = !0, RP(!0)), JP
+        var le, Me, Re, ne;
+        return !Qe || Ae || we || (we = !0, je(!0)), Qe
       };
-      return jP.ready.then((() => !vP && (0, gP.d)(jP, JP, sP.e))).then((async PP => {
-        if (!vP && jP.isReady() && await nP() && PP) return (0, wP.f)(jP.dev.canvas(), (() => !vP && jP.isReady()), lP, gP.c)
-      })).catch((PP => {
-        console.warn("[loading-character] a figure couldn't draw", PP)
+      return ie.ready.then((() => !Ae && (0, Ke.h)(ie, Qe, ae.c))).then((async ee => {
+        if (!Ae && ie.isReady() && await ve() && ee) return (0, re.d)(ie.dev.canvas(), (() => !Ae && ie.isReady()), Ye, Ke.e)
+      })).catch((ee => {
+        console.warn("[loading-character] a figure couldn't draw", ee)
       })), {
-        resize: (PP, JP) => {
-          const AP = (0, SP.f)(PP, JP, window.devicePixelRatio, void 0, pP),
-            fP = null !== xP && (xP[0] !== AP[0] || xP[1] !== AP[1]);
-          xP = AP, jP.resize(PP, JP, pP), fP && yP && (yP = !1, RP(!1), nP())
+        resize: (ee, Qe) => {
+          const le = (0, Re.c)(ee, Qe, window.devicePixelRatio, void 0, Ne),
+            Me = null !== Pe && (Pe[0] !== le[0] || Pe[1] !== le[1]);
+          Pe = le, ie.resize(ee, Qe, Ne), Me && we && (we = !1, je(!1), ve())
         },
-        turn: (PP, JP) => {
-          !vP && jP.isReady() && ((PP, JP) => {
-            LP = (0, GP.g)(LP, PP, JP), jP.setOrbit({
-              yaw: LP.alpha,
-              pitch: LP.beta
+        turn: (ee, Qe) => {
+          !Ae && ie.isReady() && ((ee, Qe) => {
+            me = (0, ne.k)(me, ee, Qe), ie.setOrbit({
+              yaw: me.alpha,
+              pitch: me.beta
             })
-          })(PP, JP)
+          })(ee, Qe)
         },
         readHitMask: () => {
-          var PP;
-          null === (PP = ZP) || void 0 === PP || PP();
-          const JP = PP => {
-            ZP = (0, sP.e)((() => {
-              ZP = null;
-              const RP = jP.dev.canvas(),
-                AP = !vP && jP.isReady() && RP.isConnected ? (0, IP.h)(RP) : null;
-              null !== AP ? HP = AP : PP > 1 && !vP && JP(PP - 1)
+          var ee;
+          null === (ee = ce) || void 0 === ee || ee();
+          const Qe = ee => {
+            ce = (0, ae.c)((() => {
+              ce = null;
+              const je = ie.dev.canvas(),
+                le = !Ae && ie.isReady() && je.isConnected ? (0, oe.h)(je) : null;
+              null !== le ? pe = le : ee > 1 && !Ae && Qe(ee - 1)
             }))
           };
-          JP(gP.c)
+          Qe(Ke.e)
         },
-        hitMask: () => HP,
+        hitMask: () => pe,
         close: () => {
-          var PP;
-          vP = !0, null === (PP = ZP) || void 0 === PP || PP(), jP.close()
+          var ee;
+          Ae = !0, null === (ee = ce) || void 0 === ee || ee(), ie.close()
         }
       }
     }
 
-    function LP(PP, JP) {
-      return new Promise((RP => {
-        const AP = fP => {
-          (0, sP.e)((() => {
-            if (!JP()) return void RP(null);
-            const sP = PP.isConnected ? (0, wP.g)((0, wP.b)(PP)) : null;
-            null !== sP || fP <= 1 || !PP.isConnected ? RP(sP) : AP(fP - 1)
+    function me(ee, Qe) {
+      return new Promise((je => {
+        const le = Me => {
+          (0, ae.c)((() => {
+            if (!Qe()) return void je(null);
+            const ae = ee.isConnected ? (0, re.e)((0, re.c)(ee)) : null;
+            null !== ae || Me <= 1 || !ee.isConnected ? je(ae) : le(Me - 1)
           }))
         };
-        AP(gP.c)
+        le(Ke.e)
       }))
     }
   },
-  39479: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP,
-      f: () => sP
+  39416: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => le,
+      c: () => ae
     });
-    const AP = 4e5,
-      fP = 2;
+    const le = 4e5,
+      Me = 2;
 
-    function sP(PP, JP, RP) {
-      let [sP, SP] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [PP, JP], GP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : AP, lP = Math.min(Number.isFinite(RP) && RP > 0 ? RP : 1, fP);
-      const wP = Math.max(0, sP, PP) * Math.max(0, SP, JP) * lP * lP;
-      return wP > GP && (lP *= Math.sqrt(GP / wP)), [Math.max(1, Math.floor(Math.max(0, PP) * lP)), Math.max(1, Math.floor(Math.max(0, JP) * lP))]
+    function ae(ee, Qe, je) {
+      let [ae, Re] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ee, Qe], ne = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : le, Ye = Math.min(Number.isFinite(je) && je > 0 ? je : 1, Me);
+      const re = Math.max(0, ae, ee) * Math.max(0, Re, Qe) * Ye * Ye;
+      return re > ne && (Ye *= Math.sqrt(ne / re)), [Math.max(1, Math.floor(Math.max(0, ee) * Ye)), Math.max(1, Math.floor(Math.max(0, Qe) * Ye))]
     }
   },
-  39837: (PP, JP, RP) => {
-    function AP(PP) {
-      return "fetch" === PP || "timeout" === PP || "integrity" === PP ? "download" : "browser"
+  39811: (ee, Qe, je) => {
+    function le(ee) {
+      return "fetch" === ee || "timeout" === ee || "integrity" === ee ? "download" : "browser"
     }
-    RP.d(JP, {
-      e: () => fP,
-      g: () => lP,
-      k: () => IP,
-      m: () => GP,
-      p: () => SP,
-      r: () => wP,
-      t: () => AP,
-      u: () => sP
+    je.d(Qe, {
+      d: () => Me,
+      g: () => Ye,
+      j: () => oe,
+      l: () => ne,
+      o: () => Re,
+      q: () => re,
+      s: () => le,
+      u: () => ae
     });
-    const fP = "https://discord.gg/playbloxd";
+    const Me = "https://discord.gg/playbloxd";
 
-    function sP(PP, JP) {
-      return "download" === PP ? {
+    function ae(ee, Qe) {
+      return "download" === ee ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -153,18 +153,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === PP || "noContext" === PP || "graphicsLost" === PP ? {
+      } : "memory" === ee || "noContext" === ee || "graphicsLost" === ee ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${PP}Title`,
-        help: `wasmUnsupported:${PP}Help${JP?"App":""}`,
+        title: `wasmUnsupported:${ee}Title`,
+        help: `wasmUnsupported:${ee}Help${Qe?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: JP ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: JP ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === PP ? "noWebAssemblyHelp" : "help"),
+        title: Qe ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: Qe ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === ee ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -172,17 +172,17 @@ export const modules = {
       }
     }
 
-    function SP(PP, JP) {
+    function Re(ee, Qe) {
       return {
-        ...sP(PP, JP),
-        help: JP ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${PP}StillHelp`
+        ...ae(ee, Qe),
+        help: Qe ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${ee}StillHelp`
       }
     }
 
-    function GP(PP) {
+    function ne(ee) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${PP}Title`,
+        title: `wasmUnsupported:${ee}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -191,21 +191,21 @@ export const modules = {
       }
     }
 
-    function lP(PP, JP) {
+    function Ye(ee, Qe) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: JP ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: Qe ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: PP.code
+          code: ee.code
         },
-        discordLink: JP,
+        discordLink: Qe,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function wP() {
+    function re() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -217,20 +217,20 @@ export const modules = {
       }
     }
 
-    function IP(PP, JP, RP) {
+    function oe(ee, Qe, je) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: RP ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: je ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: PP.reason
+          reason: ee.reason
         },
-        discordLink: null === PP.name,
-        confirm: JP ? "general:reconnect" : PP.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === ee.name,
+        confirm: Qe ? "general:reconnect" : ee.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

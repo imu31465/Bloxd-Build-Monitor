@@ -1,76 +1,44 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  42851: (PP, JP, RP) => {
-    var AP = {
-      "./cape_cow_cream.png": 30397,
-      "./cape_cow_normal.png": 30401,
-      "./cape_creator_level1.png": 30408,
-      "./cape_creator_level2.png": 30415,
-      "./cape_creator_level3.png": 30424,
-      "./cape_gift.png": 30430,
-      "./cape_none.png": 30435,
-      "./cape_pig.png": 30442,
-      "./cape_sheep.png": 30451,
-      "./cape_super.png": 30459,
-      "./cape_super_inverted.png": 30464,
-      "./cape_youtuber.png": 30470
-    };
-
-    function fP(PP) {
-      var JP = sP(PP);
-      return RP(JP)
+  43186: (ee, Qe, je) => {
+    function le(ee) {
+      return void 0 === ee ? void 0 : [ee[0], ee[1], ee[2]]
     }
 
-    function sP(PP) {
-      if (!RP.o(AP, PP)) {
-        var JP = new Error("Cannot find module '" + PP + "'");
-        throw JP.code = "MODULE_NOT_FOUND", JP
-      }
-      return AP[PP]
-    }
-    fP.keys = function() {
-      return Object.keys(AP)
-    }, fP.resolve = sP, PP.exports = fP, fP.id = 42851
-  },
-  43232: (PP, JP, RP) => {
-    function AP(PP) {
-      return void 0 === PP ? void 0 : [PP[0], PP[1], PP[2]]
-    }
-
-    function fP(PP) {
-      const JP = PP.particles;
+    function Me(ee) {
+      const Qe = ee.particles;
       return {
         opts: {
-          texture: JP.texture,
-          capacity: JP.capacity,
-          minLifeTime: JP.minLifeTime,
-          maxLifeTime: JP.maxLifeTime,
-          minSize: JP.minSize,
-          maxSize: JP.maxSize,
-          minEmitPower: JP.minEmitPower,
-          maxEmitPower: JP.maxEmitPower,
-          emitRate: JP.emitRate,
-          gravity: AP(JP.gravity),
-          dir1: AP(JP.dir1),
-          dir2: AP(JP.dir2),
-          colorGradients: JP.colorGradients,
-          blendMode: JP.blendMode
+          texture: Qe.texture,
+          capacity: Qe.capacity,
+          minLifeTime: Qe.minLifeTime,
+          maxLifeTime: Qe.maxLifeTime,
+          minSize: Qe.minSize,
+          maxSize: Qe.maxSize,
+          minEmitPower: Qe.minEmitPower,
+          maxEmitPower: Qe.maxEmitPower,
+          emitRate: Qe.emitRate,
+          gravity: le(Qe.gravity),
+          dir1: le(Qe.dir1),
+          dir2: le(Qe.dir2),
+          colorGradients: Qe.colorGradients,
+          blendMode: Qe.blendMode
         },
-        half: [JP.width / 2, JP.height / 2, JP.depth / 2]
+        half: [Qe.width / 2, Qe.height / 2, Qe.depth / 2]
       }
     }
-    RP.d(JP, {
-      e: () => fP
+    je.d(Qe, {
+      d: () => Me
     })
   },
-  43223: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP,
-      h: () => AP
+  43179: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Me,
+      i: () => le
     });
-    const AP = 130,
-      fP = {
+    const le = 130,
+      Me = {
         hat: {
           hat_0_0: 141,
           hat_0_1: 141,
@@ -225,609 +193,609 @@ export const modules = {
         }
       }
   },
-  43220: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => GP,
-      g: () => wP,
-      h: () => lP,
-      i: () => gP
+  43174: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ne,
+      f: () => re,
+      i: () => Ye,
+      k: () => Ke
     });
-    var AP = RP(151),
-      fP = RP(2951),
-      sP = RP(43223);
-    const SP = ["hat", "head"];
-    class GP {
+    var le = je(151),
+      Me = je(2913),
+      ae = je(43179);
+    const Re = ["hat", "head"];
+    class ne {
       constructor() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = PP, this.pose = {
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = ee, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.Yp = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.TN = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(PP) {
-        var JP;
+      step(ee) {
+        var Qe;
         const {
-          feet: RP,
-          heading: AP,
-          tuning: fP
-        } = PP, sP = Math.min(Math.max(PP.dt, 0), .1), {
-          pose: SP,
-          Yp: GP,
-          target: wP
+          feet: je,
+          heading: le,
+          tuning: Me
+        } = ee, ae = Math.min(Math.max(ee.dt, 0), .1), {
+          pose: Re,
+          TN: ne,
+          target: re
         } = this;
-        if (this.started && sP > 0) {
-          const PP = Math.hypot(RP[0] - this.lastFeet[0], RP[1] - this.lastFeet[1], RP[2] - this.lastFeet[2]);
-          this.speed += (PP / sP - this.speed) * Math.min(sP / .15, 1)
+        if (this.started && ae > 0) {
+          const ee = Math.hypot(je[0] - this.lastFeet[0], je[1] - this.lastFeet[1], je[2] - this.lastFeet[2]);
+          this.speed += (ee / ae - this.speed) * Math.min(ae / .15, 1)
         }
-        this.lastFeet[0] = RP[0], this.lastFeet[1] = RP[1], this.lastFeet[2] = RP[2];
-        const IP = this.speed > .3;
-        this.stillS = IP ? 0 : this.stillS + sP;
-        const jP = this.stillS >= .6 && !this.tricking(fP) ? "perched" : "flying";
-        "flying" === jP && "perched" === SP.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += sP, this.stepTrick(fP, "flying" === jP && IP && this.sinceTakeOffS >= .4, sP), SP.mode = jP, SP.moving = IP;
-        const vP = Math.sin(AP),
-          yP = Math.cos(AP);
-        "perched" === jP ? (gP(wP, RP, fP.perchOffset, vP, yP), wP[1] += PP.headTopY - RP[1]) : (gP(wP, RP, fP.followOffset, vP, yP), wP[1] += lP(fP, PP.timeS));
+        this.lastFeet[0] = je[0], this.lastFeet[1] = je[1], this.lastFeet[2] = je[2];
+        const oe = this.speed > .3;
+        this.stillS = oe ? 0 : this.stillS + ae;
+        const ie = this.stillS >= .6 && !this.tricking(Me) ? "perched" : "flying";
+        "flying" === ie && "perched" === Re.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += ae, this.stepTrick(Me, "flying" === ie && oe && this.sinceTakeOffS >= .4, ae), Re.mode = ie, Re.moving = oe;
+        const Ae = Math.sin(le),
+          we = Math.cos(le);
+        "perched" === ie ? (Ke(re, je, Me.perchOffset, Ae, we), re[1] += ee.headTopY - je[1]) : (Ke(re, je, Me.followOffset, Ae, we), re[1] += Ye(Me, ee.timeS));
         const {
-          pos: zP
-        } = SP, pP = Math.hypot(wP[0] - zP[0], wP[1] - zP[1], wP[2] - zP[2]);
-        if (!this.started || pP > 8 || "perched" === jP && (this.perchLocked || pP < .05)) this.perchLocked = this.started && "perched" === jP, zP[0] = wP[0], zP[1] = wP[1], zP[2] = wP[2], GP[0] = GP[1] = GP[2] = 0;
+          pos: fe
+        } = Re, Ne = Math.hypot(re[0] - fe[0], re[1] - fe[1], re[2] - fe[2]);
+        if (!this.started || Ne > 8 || "perched" === ie && (this.perchLocked || Ne < .05)) this.perchLocked = this.started && "perched" === ie, fe[0] = re[0], fe[1] = re[1], fe[2] = re[2], ne[0] = ne[1] = ne[2] = 0;
         else {
-          const PP = fP.followStiffness;
-          for (let JP = 0; JP < 3; JP++) GP[JP] += (PP * PP * (wP[JP] - zP[JP]) - 2 * PP * GP[JP]) * sP, zP[JP] += GP[JP] * sP
+          const ee = Me.followStiffness;
+          for (let Qe = 0; Qe < 3; Qe++) ne[Qe] += (ee * ee * (re[Qe] - fe[Qe]) - 2 * ee * ne[Qe]) * ae, fe[Qe] += ne[Qe] * ae
         }
-        const xP = AP + fP.yawOffset;
-        var LP;
-        return this.started ? SP.yaw += ((LP = xP - SP.yaw) - 2 * Math.PI * Math.round(LP / (2 * Math.PI))) * Math.min(8 * sP, 1) : SP.yaw = xP, this.started = !0, SP.seated = "perched" === jP && this.perchLocked, SP.clip = null === (JP = fP.clips) || void 0 === JP ? void 0 : JP[this.xP(jP, fP)], SP
+        const Pe = le + Me.yawOffset;
+        var me;
+        return this.started ? Re.yaw += ((me = Pe - Re.yaw) - 2 * Math.PI * Math.round(me / (2 * Math.PI))) * Math.min(8 * ae, 1) : Re.yaw = Pe, this.started = !0, Re.seated = "perched" === ie && this.perchLocked, Re.clip = null === (Qe = Me.clips) || void 0 === Qe ? void 0 : Qe[this.Se(ie, Me)], Re
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(PP) {
-        return void 0 !== PP.trick && this.trickS < PP.trick.lengthS
+      tricking(ee) {
+        return void 0 !== ee.trick && this.trickS < ee.trick.lengthS
       }
-      stepTrick(PP, JP, RP) {
-        var AP;
-        this.trickS += RP;
+      stepTrick(ee, Qe, je) {
+        var le;
+        this.trickS += je;
         const {
-          trick: fP
-        } = PP;
-        fP && void 0 !== (null === (AP = PP.clips) || void 0 === AP ? void 0 : AP.trick) && JP && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(fP)), this.untilTrickS -= RP, this.untilTrickS <= 0 && !this.tricking(PP) && (this.trickS = 0, this.untilTrickS = this.trickGap(fP)))
+          trick: Me
+        } = ee;
+        Me && void 0 !== (null === (le = ee.clips) || void 0 === le ? void 0 : le.trick) && Qe && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Me)), this.untilTrickS -= je, this.untilTrickS <= 0 && !this.tricking(ee) && (this.trickS = 0, this.untilTrickS = this.trickGap(Me)))
       }
-      trickGap(PP) {
+      trickGap(ee) {
         let {
-          minGapS: JP,
-          maxGapS: RP
-        } = PP;
-        return JP + (RP - JP) * this.random()
+          minGapS: Qe,
+          maxGapS: je
+        } = ee;
+        return Qe + (je - Qe) * this.random()
       }
-      xP(PP, JP) {
-        return "perched" === PP ? this.perchLocked ? "perch" : "land" : this.tricking(JP) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      Se(ee, Qe) {
+        return "perched" === ee ? this.perchLocked ? "perch" : "land" : this.tricking(Qe) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function lP(PP, JP) {
-      return PP.bobAmplitude * Math.sin(2 * Math.PI * PP.bobHz * JP)
+    function Ye(ee, Qe) {
+      return ee.bobAmplitude * Math.sin(2 * Math.PI * ee.bobHz * Qe)
     }
 
-    function wP(PP, JP) {
-      let RP = sP.h;
-      for (const GP of SP) {
-        const SP = PP[GP];
-        if (void 0 === SP) continue;
-        const lP = (0, AP.b)(sP.e[GP], SP);
-        void 0 !== lP && lP > RP && !IP((0, AP.b)(fP.f[GP], SP), JP) && (RP = lP)
+    function re(ee, Qe) {
+      let je = ae.i;
+      for (const ne of Re) {
+        const Re = ee[ne];
+        if (void 0 === Re) continue;
+        const Ye = (0, le.c)(ae.e[ne], Re);
+        void 0 !== Ye && Ye > je && !oe((0, le.c)(Me.g[ne], Re), Qe) && (je = Ye)
       }
-      return (RP - sP.h) / 64
+      return (je - ae.i) / 64
     }
 
-    function IP(PP, JP) {
-      var RP;
-      const AP = null !== (RP = null === PP || void 0 === PP ? void 0 : PP.attachments) && void 0 !== RP ? RP : [];
-      return AP.length > 0 && AP.every((PP => {
-        var RP, AP;
-        return null !== (RP = null === (AP = PP.hideOnArmourPartsEquip) || void 0 === AP ? void 0 : AP.some(JP)) && void 0 !== RP && RP
+    function oe(ee, Qe) {
+      var je;
+      const le = null !== (je = null === ee || void 0 === ee ? void 0 : ee.attachments) && void 0 !== je ? je : [];
+      return le.length > 0 && le.every((ee => {
+        var je, le;
+        return null !== (je = null === (le = ee.hideOnArmourPartsEquip) || void 0 === le ? void 0 : le.some(Qe)) && void 0 !== je && je
       }))
     }
 
-    function gP(PP, JP, RP, AP, fP) {
-      const [sP, SP, GP] = RP;
-      PP[0] = JP[0] + sP * fP + GP * AP, PP[1] = JP[1] + SP, PP[2] = JP[2] - sP * AP + GP * fP
+    function Ke(ee, Qe, je, le, Me) {
+      const [ae, Re, ne] = je;
+      ee[0] = Qe[0] + ae * Me + ne * le, ee[1] = Qe[1] + Re, ee[2] = Qe[2] - ae * le + ne * Me
     }
   },
-  42917: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => SP
+  42864: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Re
     });
-    var AP = RP(467),
-      fP = RP.n(AP);
-    const sP = [0, 0, 0];
+    var le = je(458),
+      Me = je.n(le);
+    const ae = [0, 0, 0];
 
-    function SP(PP, JP, RP, AP, SP, GP) {
-      const lP = AP ? PP.cameraRotationOffset : fP().ZERO;
-      fP().set(sP, SP[0], SP[1], 0), fP().zp(sP, sP, fP().ZERO, PP.ng + PP.Zp[2] + lP[2]), fP().fp(sP, sP, fP().ZERO, RP + PP.Zp[0] + lP[0]), fP().gp(sP, sP, fP().ZERO, JP + PP.Zp[1] + lP[1]), fP().add(GP, GP, sP)
+    function Re(ee, Qe, je, le, Re, ne) {
+      const Ye = le ? ee.cameraRotationOffset : Me().ZERO;
+      Me().set(ae, Re[0], Re[1], 0), Me().nf(ae, ae, Me().ZERO, ee.GK + ee.FN[2] + Ye[2]), Me().ti(ae, ae, Me().ZERO, je + ee.FN[0] + Ye[0]), Me().GA(ae, ae, Me().ZERO, Qe + ee.FN[1] + Ye[1]), Me().add(ne, ne, ae)
     }
   },
-  43205: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => sP
+  43151: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ae
     });
-    var AP = RP(40965),
-      fP = RP(41791);
+    var le = je(40907),
+      Me = je(41745);
 
-    function sP(PP, JP) {
-      var RP;
-      PP.blendMode = JP.blendMode, PP.minLifeTime = JP.minLifeTime, PP.maxLifeTime = JP.maxLifeTime, PP.minSize = JP.minSize, PP.maxSize = JP.maxSize, PP.minEmitPower = JP.minEmitPower, PP.maxEmitPower = JP.maxEmitPower;
-      const sP = null !== (RP = JP.gravity) && void 0 !== RP ? RP : [0, 0, 0];
-      PP.gravity = new AP.Cy(sP[0], sP[1], sP[2]);
-      for (const AP of JP.colorGradients) PP.addColorGradient(AP.timeFraction, (0, fP.h)(AP.minColor), AP.maxColor ? (0, fP.h)(AP.maxColor) : void 0)
+    function ae(ee, Qe) {
+      var je;
+      ee.blendMode = Qe.blendMode, ee.minLifeTime = Qe.minLifeTime, ee.maxLifeTime = Qe.maxLifeTime, ee.minSize = Qe.minSize, ee.maxSize = Qe.maxSize, ee.minEmitPower = Qe.minEmitPower, ee.maxEmitPower = Qe.maxEmitPower;
+      const ae = null !== (je = Qe.gravity) && void 0 !== je ? je : [0, 0, 0];
+      ee.gravity = new le.Qf(ae[0], ae[1], ae[2]);
+      for (const le of Qe.colorGradients) ee.addColorGradient(le.timeFraction, (0, Me.l)(le.minColor), le.maxColor ? (0, Me.l)(le.maxColor) : void 0)
     }
   },
-  42771: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => ZP,
-      h: () => TP,
-      k: () => DP,
-      l: () => aP,
-      o: () => YP,
-      q: () => HP
+  42724: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ce,
+      g: () => he,
+      h: () => Se,
+      i: () => Fe,
+      l: () => ge,
+      o: () => pe
     });
-    var AP = RP(445),
-      fP = RP(42790),
-      sP = RP(4968),
-      SP = RP(4977),
-      GP = RP(42776),
-      lP = RP(42782),
-      wP = RP(16),
-      IP = RP(127),
-      gP = RP(5123),
-      jP = RP(115),
-      vP = RP(825),
-      yP = RP(36),
-      zP = RP(1020),
-      pP = RP(5724),
-      xP = RP(814);
-    const LP = {
+    var le = je(439),
+      Me = je(42736),
+      ae = je(4961),
+      Re = je(4968),
+      ne = je(42730),
+      Ye = je(42734),
+      re = je(20),
+      oe = je(127),
+      Ke = je(5110),
+      ie = je(117),
+      Ae = je(795),
+      we = je(42),
+      fe = je(976),
+      Ne = je(5695),
+      Pe = je(788);
+    const me = {
       no_adapter: "start_no_adapter",
       device: "device_failed"
     };
 
-    function HP(PP) {
-      var JP;
-      const RP = null !== (JP = IP.currentUrl.getSearchParam(PP)) && void 0 !== JP ? JP : yP.h.getItem(PP);
-      return null === RP || void 0 === RP || "" === RP ? null : "0" !== RP && "false" !== RP && !1 !== RP && 0 !== RP
+    function pe(ee) {
+      var Qe;
+      const je = null !== (Qe = oe.currentUrl.getSearchParam(ee)) && void 0 !== Qe ? Qe : we.i.getItem(ee);
+      return null === je || void 0 === je || "" === je ? null : "0" !== je && "false" !== je && !1 !== je && 0 !== je
     }
-    async function ZP(PP, JP) {
-      (0, sP.y)(null);
-      const RP = (0, SP.r)((0, SP.o)(JP.useWebGpu, !0));
-      (0, jP.setWebGpuRequested)("lite" === RP.requested && (0, jP.getWebGpuSupported)());
-      const GP = (0, SP.i)(RP.source);
-      null !== GP && console.info(`Renderer: ${RP.requested} from ${GP}`), null !== RP.fallbackReason && console.warn(`Renderer: ${RP.fallbackReason}`);
-      let IP = RP.fallbackReason;
-      if ("webgl2" !== RP.choice) {
-        const GP = await async function(PP, JP, RP, SP) {
-          const GP = await (0, jP.probeWebGpuAdapter)();
-          if ("usable" !== GP) return (0, jP.setWebGpuFallbackReason)(GP), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
-          if (RP && !0 !== yP.h.getItem(AP.sc)) {
-            if (!0 === yP.h.getItem(xP.ab)) return (0, jP.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), xP.i;
-            if (!JP.packForcesWebGpu && !0 === yP.h.getItem(xP.U)) return (0, jP.setWebGpuFallbackReason)(xP.e), console.info("The WebGPU adapter is a ChromeOS Intel gen-11 GPU, whose WebGPU can flash, rendering with WebGL."), xP.g;
-            if (await (0, zP.m)(), (0, zP.e)()) return (0, jP.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), zP.d
+    async function ce(ee, Qe) {
+      (0, ae.x)(null);
+      const je = (0, Re.l)((0, Re.k)(Qe.useWebGpu, !0));
+      (0, ie.setWebGpuRequested)("lite" === je.requested && (0, ie.getWebGpuSupported)());
+      const ne = (0, Re.e)(je.source);
+      null !== ne && console.info(`Renderer: ${je.requested} from ${ne}`), null !== je.fallbackReason && console.warn(`Renderer: ${je.fallbackReason}`);
+      let oe = je.fallbackReason;
+      if ("webgl2" !== je.choice) {
+        const ne = await async function(ee, Qe, je, Re) {
+          const ne = await (0, ie.probeWebGpuAdapter)();
+          if ("usable" !== ne) return (0, ie.setWebGpuFallbackReason)(ne), console.info("No usable WebGPU adapter, rendering with WebGL."), "no usable WebGPU adapter";
+          if (je && !0 !== we.i.getItem(le.lc)) {
+            if (!0 === we.i.getItem(Pe.cb)) return (0, ie.setWebGpuFallbackReason)("old_intel_driver"), console.info("The WebGPU adapter is an Intel GPU whose driver is too old for Lite (no shader-f16), rendering with WebGL."), Pe.i;
+            if (!Qe.packForcesWebGpu && !0 === we.i.getItem(Pe.V)) return (0, ie.setWebGpuFallbackReason)(Pe.d), console.info("The WebGPU adapter is a ChromeOS Intel gen-11 GPU, whose WebGPU can flash, rendering with WebGL."), Pe.g;
+            if (await (0, fe.o)(), (0, fe.h)()) return (0, ie.setWebGpuFallbackReason)("few_wasm_memories"), console.info("This tab fits too few wasm memories for WebGPU, rendering with WebGL."), fe.d
           }
-          let IP = "load_failed";
+          let oe = "load_failed";
           try {
             const {
-              create: RP
-            } = await (0, sP.n)(SP).load();
-            IP = "start_failed";
-            const AP = wP.e.antiAliasingOnWebGpuAdapter((0, vP.k)()),
-              fP = (0, lP.e)(PP),
-              GP = (0, lP.b)(fP, {
-                size: PP => (0, gP.k)(fP, PP)
+              create: je
+            } = await (0, ae.q)(Re).load();
+            oe = "start_failed";
+            const le = re.d.antiAliasingOnWebGpuAdapter((0, Ae.g)()),
+              Me = (0, Ye.e)(ee),
+              ne = (0, Ye.b)(Me, {
+                size: ee => (0, Ke.l)(Me, ee)
               });
-            return await RP(PP, {
-              zC: AP,
-              sceneDepth: JP.sceneDepth,
-              sunShadow: JP.sunShadow,
-              bufferSize: GP
+            return await je(ee, {
+              Xk: le,
+              sceneDepth: Qe.sceneDepth,
+              sunShadow: Qe.sunShadow,
+              bufferSize: ne
             })
-          } catch (pP) {
-            const PP = (0, fP.c)(pP);
-            (0, jP.setWebGpuFallbackReason)(PP ? LP[PP] : IP);
-            const JP = null === pP || void 0 === pP ? void 0 : pP.fallbackReason;
-            return "string" === typeof JP ? (console.warn(`Lite could not start, falling back to WebGL: ${String(pP)}`), JP) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", pP), "it failed to start (see the console)")
+          } catch (Ne) {
+            const ee = (0, Me.d)(Ne);
+            (0, ie.setWebGpuFallbackReason)(ee ? me[ee] : oe);
+            const Qe = null === Ne || void 0 === Ne ? void 0 : Ne.fallbackReason;
+            return "string" === typeof Qe ? (console.warn(`Lite could not start, falling back to WebGL: ${String(Ne)}`), Qe) : (console.error("Failed to initialise the Lite renderer, falling back to WebGL.", Ne), "it failed to start (see the console)")
           }
-        }(PP, JP, "setting" === RP.source, RP.choice);
-        if ("lite" === RP.choice && yP.h.setItem(xP.G, "string" === typeof GP), "string" !== typeof GP) return wP.e.followGameGpu((0, vP.k)(), GP.sampleCount > 1), (0, jP.setWebGpuFallbackReason)("none"), (0, SP.s)(RP), (0, sP.y)(GP), {
-          lite: GP
+        }(ee, Qe, "setting" === je.source, je.choice);
+        if ("lite" === je.choice && we.i.setItem(Pe.K, "string" === typeof ne), "string" !== typeof ne) return re.d.followGameGpu((0, Ae.g)(), ne.sampleCount > 1), (0, ie.setWebGpuFallbackReason)("none"), (0, Re.p)(je), (0, ae.x)(ne), {
+          lite: ne
         };
-        IP = (0, SP.e)(RP.choice, [GP]), PP.replaceWith(PP.cloneNode(!1))
-      } else "lite" === RP.requested ? (0, jP.setWebGpuFallbackReason)("load_failed") : "default" === RP.source && JP.webGpuDefaultOffReason ? (0, jP.setWebGpuFallbackReason)(JP.webGpuDefaultOffReason) : (0, jP.setWebGpuFallbackReason)("not_requested");
-      return (0, SP.s)({
-        ...RP,
+        oe = (0, Re.d)(je.choice, [ne]), ee.replaceWith(ee.cloneNode(!1))
+      } else "lite" === je.requested ? (0, ie.setWebGpuFallbackReason)("load_failed") : "default" === je.source && Qe.webGpuDefaultOffReason ? (0, ie.setWebGpuFallbackReason)(Qe.webGpuDefaultOffReason) : (0, ie.setWebGpuFallbackReason)("not_requested");
+      return (0, Re.p)({
+        ...je,
         choice: "webgl2",
-        fallbackReason: IP
-      }), wP.e.followGameGpu(null), {
+        fallbackReason: oe
+      }), re.d.followGameGpu(null), {
         lite: null
       }
     }
 
-    function nP() {
-      return Promise.all([RP.e(324), RP.e(325), RP.e(322), RP.e(332), RP.e(326), RP.e(331), RP.e(329), RP.e(321), RP.e(334), RP.e(350), RP.e(333), RP.e(327), RP.e(328), RP.e(311), RP.e(0)]).then((() => RP(57595)))
+    function ve() {
+      return Promise.all([je.e(324), je.e(325), je.e(322), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(334), je.e(350), je.e(333), je.e(327), je.e(328), je.e(311), je.e(0)]).then((() => je(57380)))
     }
-    async function DP() {
-      return (await nP()).createSceneParticleSystem
+    async function Se() {
+      return (await ve()).createSceneParticleSystem
     }
-    async function TP() {
-      Promise.all([RP.e(324), RP.e(666)]).then((() => RP(57685))).then((PP => {
-        PP.installImageBitmapTextureLoader()
+    async function he() {
+      Promise.all([je.e(324), je.e(666)]).then((() => je(57458))).then((ee => {
+        ee.installImageBitmapTextureLoader()
       })).catch((() => {}));
-      const [PP, JP] = await Promise.all([nP(), Promise.all([RP.e(324), RP.e(325), RP.e(322), RP.e(332), RP.e(326), RP.e(331), RP.e(329), RP.e(321), RP.e(334), RP.e(350), RP.e(333), RP.e(327), RP.e(328), RP.e(311), RP.e(0)]).then((() => RP(57694))), Promise.all([RP.e(324), RP.e(325), RP.e(322), RP.e(332), RP.e(326), RP.e(331), RP.e(329), RP.e(321), RP.e(334), RP.e(350), RP.e(333), RP.e(327), RP.e(328), RP.e(311), RP.e(0)]).then((() => RP(45644)))]);
-      return (0, GP.d)(JP.SkyMaterial), PP.default
+      const [ee, Qe] = await Promise.all([ve(), Promise.all([je.e(324), je.e(325), je.e(322), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(334), je.e(350), je.e(333), je.e(327), je.e(328), je.e(311), je.e(0)]).then((() => je(57471))), Promise.all([je.e(324), je.e(325), je.e(322), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(334), je.e(350), je.e(333), je.e(327), je.e(328), je.e(311), je.e(0)]).then((() => je(45538)))]);
+      return (0, ne.g)(Qe.SkyMaterial), ee.default
     }
 
-    function hP(PP) {
-      return "lite" === (0, SP.r)((0, SP.o)(PP, !1)).choice && (0, jP.getWebGpuSupported)() && !yP.h.getItem(xP.G)
+    function Ge(ee) {
+      return "lite" === (0, Re.l)((0, Re.k)(ee, !1)).choice && (0, ie.getWebGpuSupported)() && !we.i.getItem(Pe.K)
     }
 
-    function aP(PP) {
-      hP(PP) || TP().catch((PP => {
-        console.warn("Failed to prefetch noa's Babylon backend.", PP)
+    function Fe(ee) {
+      Ge(ee) || he().catch((ee => {
+        console.warn("Failed to prefetch noa's Babylon backend.", ee)
       }))
     }
 
-    function YP(PP) {
-      (0, pP.i)((() => {
-        hP(PP) ? (0, sP.l)().load().catch((PP => {
-          console.warn("Failed to prefetch the Lite renderer.", PP)
-        })) : aP(PP)
+    function ge(ee) {
+      (0, Ne.g)((() => {
+        Ge(ee) ? (0, ae.o)().load().catch((ee => {
+          console.warn("Failed to prefetch the Lite renderer.", ee)
+        })) : Fe(ee)
       }))
     }
   },
-  42782: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => GP,
-      e: () => SP
+  42734: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ne,
+      e: () => Re
     });
-    var AP = RP(16),
-      fP = RP(37023),
-      sP = RP(5123);
+    var le = je(20),
+      Me = je(37024),
+      ae = je(5110);
 
-    function SP(PP) {
-      var JP;
-      return null !== (JP = PP.parentElement) && void 0 !== JP ? JP : PP
+    function Re(ee) {
+      var Qe;
+      return null !== (Qe = ee.parentElement) && void 0 !== Qe ? Qe : ee
     }
 
-    function GP(PP, JP) {
-      if (PP.clientWidth <= 0 || PP.clientHeight <= 0 || fP.d.isHeld()) return null;
-      const RP = (0, sP.n)(),
-        [SP, GP] = JP.size(RP);
-      return (0, sP.t)(SP, GP, RP, AP.e.get("clientEscMenuOptions").pixelScale)
+    function ne(ee, Qe) {
+      if (ee.clientWidth <= 0 || ee.clientHeight <= 0 || Me.e.isHeld()) return null;
+      const je = (0, ae.m)(),
+        [Re, ne] = Qe.size(je);
+      return (0, ae.r)(Re, ne, je, le.d.get("clientEscMenuOptions").pixelScale)
     }
   },
-  42928: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP,
-      h: () => fP
+  42881: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => le,
+      i: () => Me
     });
-    const AP = 2.2;
+    const le = 2.2;
 
-    function fP(PP) {
-      let JP = 0;
-      return PP > 5 && (JP = .12 * Math.min(PP - 5, 15), PP > 20 && (JP += .01 * (PP - 20))), 1.4 + JP
+    function Me(ee) {
+      let Qe = 0;
+      return ee > 5 && (Qe = .12 * Math.min(ee - 5, 15), ee > 20 && (Qe += .01 * (ee - 20))), 1.4 + Qe
     }
   },
-  42908: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => GP,
-      c: () => lP,
-      d: () => SP,
-      h: () => pP,
-      j: () => yP,
-      k: () => wP,
-      l: () => gP,
-      o: () => IP,
-      s: () => zP
+  42859: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ne,
+      e: () => Ye,
+      g: () => Re,
+      i: () => Ne,
+      j: () => we,
+      n: () => re,
+      q: () => Ke,
+      t: () => oe,
+      v: () => fe
     });
-    var AP = RP(40965),
-      fP = RP(41255),
-      sP = RP(42917);
-    const SP = 0,
-      GP = 1,
-      lP = 18;
+    var le = je(40907),
+      Me = je(41212),
+      ae = je(42864);
+    const Re = 0,
+      ne = 1,
+      Ye = 18;
 
-    function wP(PP) {
-      return !1 !== PP && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
+    function re(ee) {
+      return !1 !== ee && (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || arguments.length > 2 && void 0 !== arguments[2] && arguments[2])
     }
 
-    function IP(PP, JP) {
-      return null !== PP && void 0 !== PP ? PP : JP
+    function oe(ee, Qe) {
+      return null !== ee && void 0 !== ee ? ee : Qe
     }
 
-    function gP(PP, JP, RP) {
-      return JP && !RP ? Math.max(1, PP / lP) : 1
+    function Ke(ee, Qe, je) {
+      return Qe && !je ? Math.max(1, ee / Ye) : 1
     }
-    const jP = new WeakMap,
-      vP = [0, 0, 0];
+    const ie = new WeakMap,
+      Ae = [0, 0, 0];
 
-    function yP(PP) {
-      const JP = PP.camera,
-        RP = Math.min(JP.ePP, JP.VPP),
-        AP = 0 !== RP ? JP.AJP() : PP.pY.FPP(JP.NPP).sJP,
-        fP = RP * PP.bloxd.GJP(PP.gM),
-        SP = JP.xJP();
-      for (let sP = 0; sP < 3; sP++) vP[sP] = AP[sP] - SP[sP] * fP;
-      return (0, sP.b)(JP, JP.heading, JP.pitch, 0 !== RP, PP.og.iJP().WJP, vP), vP
+    function we(ee) {
+      const Qe = ee.camera,
+        je = Math.min(Qe.Xee, Qe.lQe),
+        le = 0 !== je ? Qe.rQe() : ee.qL.Iee(Qe.Cee).oQe,
+        Me = je * ee.bloxd.iQe(ee.TE),
+        Re = Qe.vQe();
+      for (let ae = 0; ae < 3; ae++) Ae[ae] = le[ae] - Re[ae] * Me;
+      return (0, ae.e)(Qe, Qe.heading, Qe.pitch, 0 !== je, ee.CK.zQe().LQe, Ae), Ae
     }
 
-    function zP(PP, JP, RP, fP) {
-      const sP = PP.pY.tfP(RP),
-        SP = sP.offset;
-      SP[0] = SP[1] = SP[2] = 0;
-      const GP = PP.pY.tfP(JP);
-      if (fP || !GP || !sP.mesh.isEnabled() || !sP.mesh.isVisible) return 1;
-      const lP = PP.pY.FPP(RP).sJP,
-        wP = yP(PP),
-        IP = PP.camera.xJP(),
-        gP = wP[0] - lP[0],
-        vP = wP[1] - lP[1],
-        zP = wP[2] - lP[2];
-      if (-(IP[0] * gP + IP[1] * vP + IP[2] * zP) <= 0 || Math.hypot(gP, vP, zP) < .1) return 1;
-      const pP = PP.og.YM().getFrameId();
-      let xP = jP.get(GP);
-      if (xP || (xP = {
+    function fe(ee, Qe, je, Me) {
+      const ae = ee.qL.WMe(je),
+        Re = ae.offset;
+      Re[0] = Re[1] = Re[2] = 0;
+      const ne = ee.qL.WMe(Qe);
+      if (Me || !ne || !ae.mesh.isEnabled() || !ae.mesh.isVisible) return 1;
+      const Ye = ee.qL.Iee(je).oQe,
+        re = we(ee),
+        oe = ee.camera.vQe(),
+        Ke = re[0] - Ye[0],
+        Ae = re[1] - Ye[1],
+        fe = re[2] - Ye[2];
+      if (-(oe[0] * Ke + oe[1] * Ae + oe[2] * fe) <= 0 || Math.hypot(Ke, Ae, fe) < .1) return 1;
+      const Ne = ee.CK.yE().getFrameId();
+      let Pe = ie.get(ne);
+      if (Pe || (Pe = {
           frame: -1,
-          minimum: new AP.Cy,
-          maximum: new AP.Cy,
+          minimum: new le.Qf,
+          maximum: new le.Qf,
           valid: !1
-        }, jP.set(GP, xP)), xP.frame !== pP)
-        if (xP.frame = pP, GP.ISP) xP.valid = PP.og.aU.getObjectBounds(GP.WU, xP.minimum, xP.maximum);
+        }, ie.set(ne, Pe)), Pe.frame !== Ne)
+        if (Pe.frame = Ne, ne.QRe) Pe.valid = ee.CK.XE.getObjectBounds(ne.uE, Pe.minimum, Pe.maximum);
         else {
-          xP.minimum.BRP(1 / 0), xP.maximum.BRP(-1 / 0), xP.valid = !1;
-          const PP = [GP.mesh, ...GP.mesh.getChildMeshes(!1)];
-          for (const JP of PP) {
-            if (!("getTotalVertices" in JP) || !JP.isEnabled() || !JP.isVisible || !JP.getTotalVertices()) continue;
-            JP.computeWorldMatrix();
-            const PP = JP.yE().boundingBox;
-            xP.minimum.minimizeInPlace(PP.minimumWorld), xP.maximum.maximizeInPlace(PP.maximumWorld), xP.valid = !0
+          Pe.minimum.yje(1 / 0), Pe.maximum.yje(-1 / 0), Pe.valid = !1;
+          const ee = [ne.mesh, ...ne.mesh.getChildMeshes(!1)];
+          for (const Qe of ee) {
+            if (!("getTotalVertices" in Qe) || !Qe.isEnabled() || !Qe.isVisible || !Qe.getTotalVertices()) continue;
+            Qe.computeWorldMatrix();
+            const ee = Qe.wZ().boundingBox;
+            Pe.minimum.minimizeInPlace(ee.minimumWorld), Pe.maximum.maximizeInPlace(ee.maximumWorld), Pe.valid = !0
           }
-        } if (!xP.valid) return 1;
-      const LP = function(PP, JP, RP, AP, fP) {
-        const sP = JP[0] - PP[0],
-          SP = JP[1] - PP[1],
-          GP = JP[2] - PP[2],
-          lP = Math.hypot(sP, SP, GP),
-          wP = -(fP[0] * sP + fP[1] * SP + fP[2] * GP);
-        if (lP < .1 || wP <= 0) return 0;
-        const IP = (Math.abs(fP[0]) * (AP.x - RP.x) + Math.abs(fP[1]) * (AP.y - RP.y) + Math.abs(fP[2]) * (AP.z - RP.z)) / 2,
-          gP = -(fP[0] * ((RP.x + AP.x) / 2 - PP[0]) + fP[1] * ((RP.y + AP.y) / 2 - PP[1]) + fP[2] * ((RP.z + AP.z) / 2 - PP[2]));
-        return Math.max(0, Math.min((gP + IP + .01) / wP, 2 * IP / wP, 1 - .1 / wP))
-      }(lP, wP, xP.minimum, xP.maximum, PP.camera.xJP());
-      for (let AP = 0; AP < 3; AP++) SP[AP] = (wP[AP] - lP[AP]) * LP;
-      return 1 - LP
+        } if (!Pe.valid) return 1;
+      const me = function(ee, Qe, je, le, Me) {
+        const ae = Qe[0] - ee[0],
+          Re = Qe[1] - ee[1],
+          ne = Qe[2] - ee[2],
+          Ye = Math.hypot(ae, Re, ne),
+          re = -(Me[0] * ae + Me[1] * Re + Me[2] * ne);
+        if (Ye < .1 || re <= 0) return 0;
+        const oe = (Math.abs(Me[0]) * (le.x - je.x) + Math.abs(Me[1]) * (le.y - je.y) + Math.abs(Me[2]) * (le.z - je.z)) / 2,
+          Ke = -(Me[0] * ((je.x + le.x) / 2 - ee[0]) + Me[1] * ((je.y + le.y) / 2 - ee[1]) + Me[2] * ((je.z + le.z) / 2 - ee[2]));
+        return Math.max(0, Math.min((Ke + oe + .01) / re, 2 * oe / re, 1 - .1 / re))
+      }(Ye, re, Pe.minimum, Pe.maximum, ee.camera.vQe());
+      for (let le = 0; le < 3; le++) Re[le] = (re[le] - Ye[le]) * me;
+      return 1 - me
     }
 
-    function pP(PP, JP) {
+    function Ne(ee, Qe) {
       const {
-        mesh: RP,
-        offset: AP
-      } = PP.pY.tfP(JP), sP = PP.pY.FPP(JP).sJP, SP = sP[0] + AP[0], GP = sP[1] + AP[1], lP = sP[2] + AP[2];
-      (0, fP.t)(RP, SP, GP, lP)
+        mesh: je,
+        offset: le
+      } = ee.qL.WMe(Qe), ae = ee.qL.Iee(Qe).oQe, Re = ae[0] + le[0], ne = ae[1] + le[1], Ye = ae[2] + le[2];
+      (0, Me.o)(je, Re, ne, Ye)
     }
   },
-  42845: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => jP
+  42788: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ie
     });
-    var AP = RP(41101),
-      fP = RP(41215),
-      sP = RP(41199),
-      SP = RP(41113),
-      GP = RP(41104);
+    var le = je(41061),
+      Me = je(41175),
+      ae = je(41160),
+      Re = je(41077),
+      ne = je(41069);
 
-    function lP(PP) {
-      return `\n\t\t\t\t${(0,GP.z)(PP,"mat2","rotate",[{name:"ang",type:"float"}],`\
+    function Ye(ee) {
+      return `\n\t\t\t\t${(0,ne.s)(ee,"mat2","rotate",[{name:"ang",type:"float"}],`\
       n\ t\ t\ t\ t\ t$ {
-        (0, GP.C)(PP, "float", "s", "sin(ang)")
+        (0, ne.w)(ee, "float", "s", "sin(ang)")
       }\
       n\ t\ t\ t\ t\ t$ {
-        (0, GP.C)(PP, "float", "c", "cos(ang)")
+        (0, ne.w)(ee, "float", "c", "cos(ang)")
       }\
       n\ t\ t\ t\ t\ treturn $ {
-        (0, GP.q)(PP, "mat2", "c", "s", "-s", "c")
+        (0, ne.k)(ee, "mat2", "c", "s", "-s", "c")
       };\
       n\ t\ t\ t\ t`)}\n\t\t\t`
     }
 
-    function wP(PP, JP) {
-      let RP = (0, GP.Nb)(PP, "skele" + (JP - 1));
-      for (let fP = JP - 2; fP >= 0; fP--) RP = (0, GP.Fb)(PP, `boneIdx == ${fP}`, (0, GP.Nb)(PP, `skele${fP}`), RP);
-      const AP = "bone.yz + rotate(bone.x) * pivot - pivot";
-      return `\n\t\t\t\t${(0,GP.C)(PP,"int","boneIdx",(0,GP.Ib)(PP,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,GP.C)(PP,"vec3","bone",RP)}\n\t\t\t\t${(0,GP.C)(PP,"vec2","pivot",(0,GP.q)(PP,"vec2","0.0",`${(0,GP.Yb)(PP,"position")}.z`))}\n\t\t\t\t${(0,GP.db)(PP)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${AP}));`:`positionUpdated.yz += ${AP};`}\n\t\t`
+    function re(ee, Qe) {
+      let je = (0, ne.pb)(ee, "skele" + (Qe - 1));
+      for (let Me = Qe - 2; Me >= 0; Me--) je = (0, ne.jb)(ee, `boneIdx == ${Me}`, (0, ne.pb)(ee, `skele${Me}`), je);
+      const le = "bone.yz + rotate(bone.x) * pivot - pivot";
+      return `\n\t\t\t\t${(0,ne.w)(ee,"int","boneIdx",(0,ne.lb)(ee,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,ne.w)(ee,"vec3","bone",je)}\n\t\t\t\t${(0,ne.w)(ee,"vec2","pivot",(0,ne.k)(ee,"vec2","0.0",`${(0,ne.vb)(ee,"position")}.z`))}\n\t\t\t\t${(0,ne.T)(ee)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${le}));`:`positionUpdated.yz += ${le};`}\n\t\t`
     }
 
-    function IP(PP) {
-      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,GP.q)(PP,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
+    function oe(ee) {
+      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,ne.k)(ee,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
     }
-    const gP = {
+    const Ke = {
         x: 0,
         y: 0,
         z: 0,
-        gg(PP, JP) {
-          return this.x = PP[JP], this.y = PP[JP + 1], this.z = PP[JP + 2], this
+        wK(ee, Qe) {
+          return this.x = ee[Qe], this.y = ee[Qe + 1], this.z = ee[Qe + 2], this
         }
       },
-      jP = {
+      ie = {
         name: "Cape",
         className: "CapeMaterialPlugin",
         priority: 200,
-        defines: (PP, JP) => ({
-          ...(0, AP.e)("CAPE"),
-          BLOXD_CAPE_BONES: `${PP}`,
-          BLOXD_CAPE_MAX_Y: (0, fP.$)(JP)
+        defines: (ee, Qe) => ({
+          ...(0, le.b)("CAPE"),
+          BLOXD_CAPE_BONES: `${ee}`,
+          BLOXD_CAPE_MAX_Y: (0, Me.sb)(Qe)
         }),
-        getUniforms(PP) {
-          return (0, sP.c)(function(PP) {
-            const JP = [];
-            for (let RP = 0; RP < PP; RP++) JP.push({
-              name: `skele${RP}`,
+        getUniforms(ee) {
+          return (0, ae.d)(function(ee) {
+            const Qe = [];
+            for (let je = 0; je < ee; je++) Qe.push({
+              name: `skele${je}`,
               type: "highp vec3"
             });
-            return JP
-          }(this.skeleLen), "vertex", PP)
+            return Qe
+          }(this.skeleLen), "vertex", ee)
         },
-        bind(PP) {
-          for (let JP = 0; JP < this.skeleLen; JP++) PP.updateVector3(`skele${JP}`, gP.gg(this.skele, 3 * JP))
+        bind(ee) {
+          for (let Qe = 0; Qe < this.skeleLen; Qe++) ee.updateVector3(`skele${Qe}`, Ke.wK(this.skele, 3 * Qe))
         },
         uniformsVersion() {
           return this.bonesVersion
         },
-        getCustomCode(PP, JP) {
-          return "vertex" !== PP ? null : {
-            CUSTOM_VERTEX_DEFINITIONS: lP(JP),
-            CUSTOM_VERTEX_UPDATE_POSITION: wP(JP, this.skeleLen),
-            CUSTOM_VERTEX_UPDATE_NORMAL: IP(JP)
+        getCustomCode(ee, Qe) {
+          return "vertex" !== ee ? null : {
+            CUSTOM_VERTEX_DEFINITIONS: Ye(Qe),
+            CUSTOM_VERTEX_UPDATE_POSITION: re(Qe, this.skeleLen),
+            CUSTOM_VERTEX_UPDATE_NORMAL: oe(Qe)
           }
         }
       };
-    (0, SP.l)(jP)
+    (0, Re.l)(ie)
   },
-  42717: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => IP,
-      i: () => gP
+  42679: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => oe,
+      i: () => Ke
     });
-    var AP = RP(41101),
-      fP = RP(41199),
-      sP = RP(41104),
-      SP = RP(41113);
-    const GP = "bloxdTextLodBias",
-      lP = [{
-        name: GP,
+    var le = je(41061),
+      Me = je(41160),
+      ae = je(41069),
+      Re = je(41077);
+    const ne = "bloxdTextLodBias",
+      Ye = [{
+        name: ne,
         type: "float"
       }],
-      wP = "bloxdTextSample",
-      IP = {
+      re = "bloxdTextSample",
+      oe = {
         planes: -.5,
         boards: -.5
       },
-      gP = {
+      Ke = {
         name: "TextSampler",
         className: "TextSamplerMaterialPlugin",
         priority: 60,
-        defines: () => (0, AP.e)("TEXT_SAMPLER"),
-        getUniforms: PP => (0, fP.c)(lP, "fragment", PP),
-        bind(PP) {
-          PP.updateFloat(GP, this.lodBias)
+        defines: () => (0, le.b)("TEXT_SAMPLER"),
+        getUniforms: ee => (0, Me.d)(Ye, "fragment", ee),
+        bind(ee) {
+          ee.updateFloat(ne, this.lodBias)
         },
         uniformsVersion: () => 0,
-        getCustomCode(PP, JP) {
-          if ("fragment" !== PP) return null;
-          const RP = (0, sP.L)(JP, `vec4 ${wP}(sampler2D s, vec2 uv, float bias)`, `fn ${wP}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
-            AP = (0, sP.L)(JP, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
-            fP = `${(0,sP.X)(JP,"vDiffuseUV")} + uvOffset`,
-            SP = (0, sP.L)(JP, `${wP}(diffuseSampler, ${fP}, ${(0,sP.Nb)(JP,GP)})`, `${wP}(diffuseSampler, diffuseSamplerSampler, ${fP}, ${(0,sP.Nb)(JP,GP)})`);
+        getCustomCode(ee, Qe) {
+          if ("fragment" !== ee) return null;
+          const je = (0, ae.A)(Qe, `vec4 ${re}(sampler2D s, vec2 uv, float bias)`, `fn ${re}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
+            le = (0, ae.A)(Qe, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
+            Me = `${(0,ae.J)(Qe,"vDiffuseUV")} + uvOffset`,
+            Re = (0, ae.A)(Qe, `${re}(diffuseSampler, ${Me}, ${(0,ae.pb)(Qe,ne)})`, `${re}(diffuseSampler, diffuseSamplerSampler, ${Me}, ${(0,ae.pb)(Qe,ne)})`);
           return {
-            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${RP} {\n\t\t\t\t\t${(0,sP.C)(JP,"vec4","texel",AP)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,sP.q)(JP,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,sP.q)(JP,"vec3","0.0")}, ${(0,sP.q)(JP,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
-            [(0, sP.F)(JP)]: `baseColor = ${SP};`
+            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${je} {\n\t\t\t\t\t${(0,ae.w)(Qe,"vec4","texel",le)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,ae.k)(Qe,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,ae.k)(Qe,"vec3","0.0")}, ${(0,ae.k)(Qe,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
+            [(0, ae.x)(Qe)]: `baseColor = ${Re};`
           }
         }
       };
-    (0, SP.l)(gP)
+    (0, Re.l)(Ke)
   },
-  42776: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => wP,
-      d: () => GP,
-      f: () => lP
+  42730: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => re,
+      g: () => ne,
+      i: () => Ye
     });
-    var AP = RP(41252),
-      fP = RP(41131);
-    const sP = new Set;
-    let SP = null;
+    var le = je(41208),
+      Me = je(41087);
+    const ae = new Set;
+    let Re = null;
 
-    function GP(PP) {
-      SP = PP
+    function ne(ee) {
+      Re = ee
     }
 
-    function lP(PP) {
-      if (!SP) throw new Error("No SkyMaterial: WebGL2's backend installs it");
-      return new SP("sky", PP)
+    function Ye(ee) {
+      if (!Re) throw new Error("No SkyMaterial: WebGL2's backend installs it");
+      return new Re("sky", ee)
     }
 
-    function wP(PP, JP, RP) {
-      if (!(0, AP.f)(PP)) return void PP.material.forceCompilation(PP, JP);
-      const SP = () => {
-        if (PP.qm()) return void sP.delete(PP);
-        const AP = (0, fP.eb)(PP.material);
-        if (![null === AP || void 0 === AP ? void 0 : AP.diffuseTexture, null === AP || void 0 === AP ? void 0 : AP.opacityTexture, null === AP || void 0 === AP ? void 0 : AP.emissiveTexture, null === AP || void 0 === AP ? void 0 : AP.reflectionTexture].every((PP => !PP || RP.prepareTexture(PP)))) return sP.add(PP), void setTimeout(SP, 16);
-        sP.delete(PP), JP()
+    function re(ee, Qe, je) {
+      if (!(0, le.h)(ee)) return void ee.material.forceCompilation(ee, Qe);
+      const Re = () => {
+        if (ee.mq()) return void ae.delete(ee);
+        const le = (0, Me.fb)(ee.material);
+        if (![null === le || void 0 === le ? void 0 : le.diffuseTexture, null === le || void 0 === le ? void 0 : le.opacityTexture, null === le || void 0 === le ? void 0 : le.emissiveTexture, null === le || void 0 === le ? void 0 : le.reflectionTexture].every((ee => !ee || je.prepareTexture(ee)))) return ae.add(ee), void setTimeout(Re, 16);
+        ae.delete(ee), Qe()
       };
-      SP()
+      Re()
     }
   },
-  42902: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => dP,
-      f: () => PJ,
-      h: () => CP,
-      l: () => jJ,
-      n: () => lJ,
-      r: () => GJ,
-      v: () => QP,
-      y: () => EP,
-      z: () => MP,
-      C: () => sJ,
-      E: () => vJ
+  42855: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => se,
+      e: () => eQ,
+      f: () => Oe,
+      g: () => iQ,
+      j: () => YQ,
+      n: () => nQ,
+      o: () => ke,
+      q: () => Ze,
+      u: () => Xe,
+      v: () => aQ,
+      z: () => AQ
     });
-    var AP = RP(1442),
-      fP = RP(1486),
-      sP = RP(445),
-      SP = RP(752),
-      GP = RP(2571),
-      lP = RP(1716),
-      wP = RP(6105),
-      IP = RP(6131),
-      gP = RP(3016),
-      jP = RP(41148),
-      vP = RP(41139),
-      yP = RP(41827),
-      zP = RP(41427),
-      pP = RP(41297),
-      xP = RP(41079),
-      LP = RP(42908),
-      HP = RP(41864),
-      ZP = RP(42711),
-      nP = RP(41117),
-      DP = RP(41229),
-      TP = RP(766),
-      hP = RP(1500),
-      aP = RP(2412),
-      YP = RP(5324),
-      iP = RP(5319),
-      WP = RP(2378),
-      mP = RP(16),
-      OP = RP(11175),
-      rP = RP(6083),
-      XP = RP(6113),
-      oP = RP(6121);
+    var le = je(1412),
+      Me = je(1474),
+      ae = je(439),
+      Re = je(706),
+      ne = je(2545),
+      Ye = je(1687),
+      re = je(6085),
+      oe = je(6118),
+      Ke = je(2981),
+      ie = je(41113),
+      Ae = je(41099),
+      we = je(41784),
+      fe = je(41369),
+      Ne = je(41245),
+      Pe = je(41032),
+      me = je(42859),
+      pe = je(41806),
+      ce = je(42677),
+      ve = je(41080),
+      Se = je(41183),
+      he = je(735),
+      Ge = je(1486),
+      Fe = je(2388),
+      ge = je(5315),
+      te = je(5312),
+      Be = je(2342),
+      ze = je(20),
+      Le = je(11167),
+      Te = je(6062),
+      Ue = je(6094),
+      qe = je(6101);
 
-    function NP(PP, JP, RP, AP, fP, sP, SP, GP) {
-      for (const lP of [-1, 1])
-        for (const sP of [-1, 1]) cP(PP, JP, RP + GP * lP, AP + GP * sP, fP, SP);
-      cP(PP, JP, RP, AP, fP, sP)
+    function Je(ee, Qe, je, le, Me, ae, Re, ne) {
+      for (const Ye of [-1, 1])
+        for (const ae of [-1, 1]) We(ee, Qe, je + ne * Ye, le + ne * ae, Me, Re);
+      We(ee, Qe, je, le, Me, ae)
     }
 
-    function cP(PP, JP, RP, AP, fP, sP) {
-      PP.save(), PP.translate(RP, AP), PP.scale(fP, fP), PP.fillStyle = sP, PP.fill(JP), PP.restore()
+    function We(ee, Qe, je, le, Me, ae) {
+      ee.save(), ee.translate(je, le), ee.scale(Me, Me), ee.fillStyle = ae, ee.fill(Qe), ee.restore()
     }
-    var FP = RP(39545),
-      kP = RP(39556);
-    const qP = Object.create(null),
-      eP = Object.create(null),
-      dP = {
+    var Ce = je(39483),
+      ye = je(39493);
+    const Ie = Object.create(null),
+      He = Object.create(null),
+      se = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -839,368 +807,368 @@ export const modules = {
         ANIMATE_IN_DELAY: 40,
         EFFECT_ICON_SIZE: 70
       },
-      KP = {
-        text: PP => `bolder ${PP}px 'Jetbrains Mono'`
+      be = {
+        text: ee => `bolder ${ee}px 'Jetbrains Mono'`
       },
-      BP = 41;
+      de = 41;
 
-    function QP(PP, JP) {
-      return PP.flatMap((PP => {
-        var RP;
-        if ("object" === typeof PP && "chatTag" in PP) return [PP];
-        if (UP(PP)) return [PP];
-        if ((0, sP.Ib)(PP)) return [{
+    function ke(ee, Qe) {
+      return ee.flatMap((ee => {
+        var je;
+        if ("object" === typeof ee && "chatTag" in ee) return [ee];
+        if (xe(ee)) return [ee];
+        if ((0, ae.Cb)(ee)) return [{
           str: ""
         }];
-        if ((0, sP.Gb)(PP)) {
-          const RP = (0, OP.d)(PP.action);
-          if (RP) {
-            var SP;
-            const AP = PP.style;
+        if ((0, ae.zb)(ee)) {
+          const je = (0, Le.d)(ee.action);
+          if (je) {
+            var Re;
+            const le = ee.style;
             return [{
-              icon: (0, OP.e)(RP),
+              icon: (0, Le.g)(je),
               style: {
-                fontSize: null !== (SP = null === AP || void 0 === AP ? void 0 : AP.fontSize) && void 0 !== SP ? SP : `${JP}px`,
-                opacity: null === AP || void 0 === AP ? void 0 : AP.opacity
+                fontSize: null !== (Re = null === le || void 0 === le ? void 0 : le.fontSize) && void 0 !== Re ? Re : `${Qe}px`,
+                opacity: null === le || void 0 === le ? void 0 : le.opacity
               }
             }]
           }
-          const AP = (0, WP.r)(PP.action, mP.e.get("isTouchScreen")),
-            fP = (0, WP.p)(PP.action);
-          null === AP && null === fP && console.warn(`No key binding found for action: ${PP.action}`), PP = {
-            str: null !== AP && void 0 !== AP ? AP : (0, WP.m)(fP),
-            style: PP.style
+          const le = (0, Be.q)(ee.action, ze.d.get("isTouchScreen")),
+            Me = (0, Be.n)(ee.action);
+          null === le && null === Me && console.warn(`No key binding found for action: ${ee.action}`), ee = {
+            str: null !== le && void 0 !== le ? le : (0, Be.k)(Me),
+            style: ee.style
           }
         }
-        let GP;
-        return GP = "string" !== typeof PP && "str" in PP ? PP : {
-            str: PP
-          }, null !== (RP = GP.style) && void 0 !== RP && RP.fontSize ? GP.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : GP.style ? GP.style.fontSize = `${JP}px` : GP.style = {
-            fontSize: `${JP}px`
+        let ne;
+        return ne = "string" !== typeof ee && "str" in ee ? ee : {
+            str: ee
+          }, null !== (je = ne.style) && void 0 !== je && je.fontSize ? ne.style.fontSize.endsWith("px") || console.warn(new Error("Canvas text font size should be in px").stack) : ne.style ? ne.style.fontSize = `${Qe}px` : ne.style = {
+            fontSize: `${Qe}px`
           },
-          function(PP) {
-            if ("object" !== typeof PP.str || !("translationKey" in PP.str)) return [PP];
-            const JP = fP.g.get().getCurrentLanguageCode(),
-              RP = (0, AP.q)(PP.str.params, aP.b.shown),
-              sP = (0, AP.u)(JP, PP.str.translationKey, RP);
-            if (sP.every((PP => "string" === typeof PP))) return [PP];
-            return sP.map((JP => "string" === typeof JP ? {
-              str: JP,
-              style: PP.style
+          function(ee) {
+            if ("object" !== typeof ee.str || !("translationKey" in ee.str)) return [ee];
+            const Qe = Me.h.get().getCurrentLanguageCode(),
+              je = (0, le.v)(ee.str.params, Fe.e.shown),
+              ae = (0, le.x)(Qe, ee.str.translationKey, je);
+            if (ae.every((ee => "string" === typeof ee))) return [ee];
+            return ae.map((Qe => "string" === typeof Qe ? {
+              str: Qe,
+              style: ee.style
             } : {
-              icon: JP.icon,
+              icon: Qe.icon,
               style: {
-                fontSize: PP.style.fontSize,
-                opacity: PP.style.opacity
+                fontSize: ee.style.fontSize,
+                opacity: ee.style.opacity
               }
             }))
-          }(GP)
+          }(ne)
       }))
     }
 
-    function CP(PP) {
-      const JP = Object.keys(PP).length;
+    function Oe(ee) {
+      const Qe = Object.keys(ee).length;
       return {
-        width: dP.EFFECT_ICON_SIZE * JP,
-        height: JP > 0 ? dP.EFFECT_ICON_SIZE : 0
+        width: se.EFFECT_ICON_SIZE * Qe,
+        height: Qe > 0 ? se.EFFECT_ICON_SIZE : 0
       }
     }
 
-    function MP(PP) {
-      return PP && void 0 !== PP.str
+    function Xe(ee) {
+      return ee && void 0 !== ee.str
     }
 
-    function UP(PP) {
-      return PP && "object" === typeof PP && "icon" in PP && !("mainRGB" in PP)
+    function xe(ee) {
+      return ee && "object" === typeof ee && "icon" in ee && !("mainRGB" in ee)
     }
 
-    function tP(PP) {
-      return PP && "object" === typeof PP && "mainRGB" in PP
+    function Ee(ee) {
+      return ee && "object" === typeof ee && "mainRGB" in ee
     }
 
-    function bP(PP) {
-      var JP, RP;
-      const AP = null !== (JP = MP(PP) ? null === (RP = PP.style) || void 0 === RP ? void 0 : RP.fontSize : void 0) && void 0 !== JP ? JP : `${dP.DEFAULT_FONT_SIZE}px`;
-      return KP.text(Number(AP.replace("px", "")))
+    function Ve(ee) {
+      var Qe, je;
+      const le = null !== (Qe = Xe(ee) ? null === (je = ee.style) || void 0 === je ? void 0 : je.fontSize : void 0) && void 0 !== Qe ? Qe : `${se.DEFAULT_FONT_SIZE}px`;
+      return be.text(Number(le.replace("px", "")))
     }
 
-    function VP(PP) {
-      var JP;
-      const RP = null !== (JP = Object.hasOwn(kP.b, PP) ? kP.b[PP] : null) && void 0 !== JP ? JP : (0, lP.b)(PP, (0, lP.j)(PP));
-      return RP || console.warn(`Unknown rank icon "${PP}" \u2014 not in the bundled Font Awesome subset.`), RP
+    function ue(ee) {
+      var Qe;
+      const je = null !== (Qe = Object.hasOwn(ye.c, ee) ? ye.c[ee] : null) && void 0 !== Qe ? Qe : (0, Ye.e)(ee, (0, Ye.k)(ee));
+      return je || console.warn(`Unknown rank icon "${ee}" \u2014 not in the bundled Font Awesome subset.`), je
     }
 
-    function EP(PP) {
-      return tP(PP) ? "" : uP(PP)
+    function Ze(ee) {
+      return Ee(ee) ? "" : De(ee)
     }
 
-    function uP(PP) {
-      if (!MP(PP)) return "";
-      if ("string" === typeof PP.str) return PP.str;
-      if ("translationKey" in PP.str) {
-        const JP = fP.g.get().getCurrentLanguageCode(),
-          RP = (0, AP.q)(PP.str.params, aP.b.shown);
-        return (0, AP.x)(JP, PP.str.translationKey, RP)
+    function De(ee) {
+      if (!Xe(ee)) return "";
+      if ("string" === typeof ee.str) return ee.str;
+      if ("translationKey" in ee.str) {
+        const Qe = Me.h.get().getCurrentLanguageCode(),
+          je = (0, le.v)(ee.str.params, Fe.e.shown);
+        return (0, le.z)(Qe, ee.str.translationKey, je)
       }
-      return "entityName" in PP.str ? (0, hP.h)(PP.str.entityName, aP.b.shown) : ""
+      return "entityName" in ee.str ? (0, Ge.g)(ee.str.entityName, Fe.e.shown) : ""
     }
 
-    function PJ(PP, JP) {
-      if ((0, TP.J)(PP) || 0 === PP.length) return {
+    function eQ(ee, Qe) {
+      if ((0, he.F)(ee) || 0 === ee.length) return {
         width: 0,
         height: 0,
         sizeCache: []
       };
-      let RP = 0;
-      for (const SP of PP) {
-        const PP = gJ(SP);
-        RP = Math.max(RP, PP)
+      let je = 0;
+      for (const Re of ee) {
+        const ee = KQ(Re);
+        je = Math.max(je, ee)
       }
-      const AP = RP + dP.VERTICAL_PADDING,
-        fP = [];
-      let sP = 0;
-      sP += AJ(void 0, PP[0]);
-      for (let SP = 0; SP < PP.length; SP++) {
-        const RP = PP[SP],
-          AP = {
-            x: sP,
+      const le = je + se.VERTICAL_PADDING,
+        Me = [];
+      let ae = 0;
+      ae += lQ(void 0, ee[0]);
+      for (let Re = 0; Re < ee.length; Re++) {
+        const je = ee[Re],
+          le = {
+            x: ae,
             width: 0
           };
-        sP += JJ(RP, JP), sP += AJ(RP, PP[SP + 1]), AP.width = sP - AP.x, fP.push(AP)
+        ae += QQ(je, Qe), ae += lQ(je, ee[Re + 1]), le.width = ae - le.x, Me.push(le)
       }
       return {
-        width: sP,
-        height: AP,
-        sizeCache: fP
+        width: ae,
+        height: le,
+        sizeCache: Me
       }
     }
 
-    function JJ(PP, JP) {
-      if (UP(PP)) return gJ(PP);
-      if (tP(PP)) return PP.icon === SP.j ? GP.e + dP.HORIZONTAL_PADDING : function(PP) {
-        const JP = VP(PP);
-        if (!JP) return BP;
-        const [RP, AP] = JP.icon;
-        return BP * (RP / AP)
-      }(PP.icon) + dP.HORIZONTAL_PADDING;
-      const RP = bP(PP);
-      return function(PP, JP, RP) {
-        return RP.font = JP, RP.measureText(PP).width
-      }(uP(PP), RP, JP)
+    function QQ(ee, Qe) {
+      if (xe(ee)) return KQ(ee);
+      if (Ee(ee)) return ee.icon === Re.k ? ne.e + se.HORIZONTAL_PADDING : function(ee) {
+        const Qe = ue(ee);
+        if (!Qe) return de;
+        const [je, le] = Qe.icon;
+        return de * (je / le)
+      }(ee.icon) + se.HORIZONTAL_PADDING;
+      const je = Ve(ee);
+      return function(ee, Qe, je) {
+        return je.font = Qe, je.measureText(ee).width
+      }(De(ee), je, Qe)
     }
 
-    function RJ(PP) {
-      return MP(PP) || UP(PP)
+    function jQ(ee) {
+      return Xe(ee) || xe(ee)
     }
 
-    function AJ(PP, JP) {
-      const RP = RJ(PP),
-        AP = RJ(JP);
-      return void 0 === PP && !AP || !RP && void 0 === JP ? 0 : RP !== AP ? .5 * dP.HORIZONTAL_PADDING : 0
+    function lQ(ee, Qe) {
+      const je = jQ(ee),
+        le = jQ(Qe);
+      return void 0 === ee && !le || !je && void 0 === Qe ? 0 : je !== le ? .5 * se.HORIZONTAL_PADDING : 0
     }
-    let fJ;
+    let MQ;
 
-    function sJ() {
-      return fJ ??= document.createElement("canvas").getContext("2d"), fJ
+    function aQ() {
+      return MQ ??= document.createElement("canvas").getContext("2d"), MQ
     }
-    const SJ = () => 0;
+    const RQ = () => 0;
 
-    function GJ(PP, JP, RP, AP, fP) {
-      let sP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : SJ;
-      JP += AJ(void 0, PP[0]);
-      for (let SP = 0; SP < PP.length; SP++) {
-        const GP = PP[SP],
-          lP = lJ(GP, JP, RP, AP, fP, void 0, sP);
-        JP += 0 === lP ? 0 : lP + AJ(GP, PP[SP + 1])
+    function nQ(ee, Qe, je, le, Me) {
+      let ae = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : RQ;
+      Qe += lQ(void 0, ee[0]);
+      for (let Re = 0; Re < ee.length; Re++) {
+        const ne = ee[Re],
+          Ye = YQ(ne, Qe, je, le, Me, void 0, ae);
+        Qe += 0 === Ye ? 0 : Ye + lQ(ne, ee[Re + 1])
       }
     }
 
-    function lJ(PP, JP, RP, AP, fP, lP) {
-      var vP;
-      let yP = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : SJ;
-      if (UP(PP)) {
-        const AP = gJ(PP);
-        return function(PP, JP, RP, AP, fP) {
-          var SP;
-          let GP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : SJ;
-          const lP = (0, jP.h)(fP);
-          RP += dP.VERTICAL_PADDING / 2;
-          const vP = GP(),
-            yP = (0, OP.m)(PP.icon),
-            zP = (0, FP.i)(PP.icon);
-          if (zP) {
-            var pP;
-            const fP = null !== (pP = (0, sP.ic)(PP.style)) && void 0 !== pP ? pP : "white";
+    function YQ(ee, Qe, je, le, Me, Ye) {
+      var Ae;
+      let we = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : RQ;
+      if (xe(ee)) {
+        const le = KQ(ee);
+        return function(ee, Qe, je, le, Me) {
+          var Re;
+          let ne = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : RQ;
+          const Ye = (0, ie.h)(Me);
+          je += se.VERTICAL_PADDING / 2;
+          const Ae = ne(),
+            we = (0, Le.m)(ee.icon),
+            fe = (0, Ce.h)(ee.icon);
+          if (fe) {
+            var Ne;
+            const Me = null !== (Ne = (0, ae.ac)(ee.style)) && void 0 !== Ne ? Ne : "white";
             return void
-            function(PP, JP, RP, AP, fP, sP, SP) {
+            function(ee, Qe, je, le, Me, ae, Re) {
               let {
-                width: GP,
-                height: lP,
-                path: wP
-              } = JP;
-              const IP = fP / Math.max(GP, lP);
-              NP(PP, new Path2D(wP), RP + (fP - GP * IP) / 2, AP + (fP - lP * IP) / 2, IP, sP, "black", SP)
-            }(lP, zP, JP, RP, AP, fP, dP.TEXT_SHADOW_WIDTH)
+                width: ne,
+                height: Ye,
+                path: re
+              } = Qe;
+              const oe = Me / Math.max(ne, Ye);
+              Je(ee, new Path2D(re), je + (Me - ne * oe) / 2, le + (Me - Ye * oe) / 2, oe, ae, "black", Re)
+            }(Ye, fe, Qe, je, le, Me, se.TEXT_SHADOW_WIDTH)
           }
-          const xP = PP => {
-            if (vP === GP())
-              if (lP.imageSmoothingEnabled = yP, yP && PP.width > PP.height) {
-                const fP = AP * PP.height / PP.width;
-                lP.drawImage(PP, JP, RP + (AP - fP) / 2, AP, fP)
-              } else lP.drawImage(PP, JP, RP, AP, AP)
+          const Pe = ee => {
+            if (Ae === ne())
+              if (Ye.imageSmoothingEnabled = we, we && ee.width > ee.height) {
+                const Me = le * ee.height / ee.width;
+                Ye.drawImage(ee, Qe, je + (le - Me) / 2, le, Me)
+              } else Ye.drawImage(ee, Qe, je, le, le)
           };
-          if (eP[PP.icon]) return void xP(eP[PP.icon]);
-          if (qP[PP.icon]) {
-            const JP = qP[PP.icon];
-            if (JP.complete) return void xP(JP)
+          if (He[ee.icon]) return void Pe(He[ee.icon]);
+          if (Ie[ee.icon]) {
+            const Qe = Ie[ee.icon];
+            if (Qe.complete) return void Pe(Qe)
           }
-          const LP = (0, rP.g)(PP.icon, AP);
-          if (LP) return void xP(LP);
-          const HP = function(PP) {
-              const JP = (0, OP.i)(PP);
-              if (null !== JP) return {
-                url: JP,
+          const me = (0, Te.j)(ee.icon, le);
+          if (me) return void Pe(me);
+          const pe = function(ee) {
+              const Qe = (0, Le.j)(ee);
+              if (null !== Qe) return {
+                url: Qe,
                 type: "padGlyph"
               };
-              if (wP.d.includes(PP)) return {
-                url: iP.c.getTexture(PP, YP.k.ICON).url,
+              if (re.e.includes(ee)) return {
+                url: te.d.getTexture(ee, ge.k.ICON).url,
                 type: "ingameIcon"
               };
               {
-                var RP;
-                const JP = null === (RP = gP.i.itemsClient[PP]) || void 0 === RP ? void 0 : RP.type;
-                return IJ.includes(JP) ? (console.error(new Error(`Invalid icon type ${JP} is not supported in nametags`).stack), {
+                var je;
+                const Qe = null === (je = Ke.k.itemsClient[ee]) || void 0 === je ? void 0 : je.type;
+                return oQ.includes(Qe) ? (console.error(new Error(`Invalid icon type ${Qe} is not supported in nametags`).stack), {
                   url: "",
                   type: ""
-                }) : (0, XP.b)(JP) ? {
+                }) : (0, Ue.c)(Qe) ? {
                   url: "",
-                  type: JP
-                } : "GrayscaleArmour" === JP || IP.b[PP] ? {
-                  url: (0, oP.g)(PP),
-                  type: JP,
-                  tint: (0, IP.f)(PP)
+                  type: Qe
+                } : "GrayscaleArmour" === Qe || oe.d[ee] ? {
+                  url: (0, qe.g)(ee),
+                  type: Qe,
+                  tint: (0, oe.h)(ee)
                 } : {
-                  url: (0, oP.g)(PP),
-                  type: JP
+                  url: (0, qe.g)(ee),
+                  type: Qe
                 }
               }
-            }(PP.icon),
-            nP = HP.tint;
-          let DP = HP.url;
-          if ((0, XP.b)(null === (SP = gP.i.itemsClient[PP.icon]) || void 0 === SP ? void 0 : SP.type)) {
-            const JP = PP.icon;
-            if (!gP.i.itemsClient[JP].itemTexture) return void(0, rP.f)(JP, AP).then((PP => {
-              xP(PP), (0, ZP.k)(fP)
+            }(ee.icon),
+            ve = pe.tint;
+          let Se = pe.url;
+          if ((0, Ue.c)(null === (Re = Ke.k.itemsClient[ee.icon]) || void 0 === Re ? void 0 : Re.type)) {
+            const Qe = ee.icon;
+            if (!Ke.k.itemsClient[Qe].itemTexture) return void(0, Te.g)(Qe, le).then((ee => {
+              Pe(ee), (0, ce.o)(Me)
             }), (() => {}));
-            DP = (0, oP.g)(JP)
+            Se = (0, qe.g)(Qe)
           }
-          if (!DP) return;
-          const TP = new Image;
-          yP && (TP.crossOrigin = "anonymous");
-          if (TP.src = DP, nP) return void(TP.onload = () => {
-            const JP = function(PP, JP) {
-              let [RP, AP, fP] = JP;
-              const sP = document.createElement("canvas");
-              sP.width = PP.naturalWidth, sP.height = PP.naturalHeight;
-              const SP = sP.getContext("2d", {
+          if (!Se) return;
+          const he = new Image;
+          we && (he.crossOrigin = "anonymous");
+          if (he.src = Se, ve) return void(he.onload = () => {
+            const Qe = function(ee, Qe) {
+              let [je, le, Me] = Qe;
+              const ae = document.createElement("canvas");
+              ae.width = ee.naturalWidth, ae.height = ee.naturalHeight;
+              const Re = ae.getContext("2d", {
                 willReadFrequently: !0
               });
-              return SP.drawImage(PP, 0, 0), SP.globalCompositeOperation = "multiply", SP.fillStyle = `rgb(${RP}, ${AP}, ${fP})`, SP.fillRect(0, 0, sP.width, sP.height), SP.globalCompositeOperation = "destination-in", SP.drawImage(PP, 0, 0), sP
-            }(TP, nP);
-            eP[PP.icon] = JP, xP(JP), (0, ZP.k)(fP)
+              return Re.drawImage(ee, 0, 0), Re.globalCompositeOperation = "multiply", Re.fillStyle = `rgb(${je}, ${le}, ${Me})`, Re.fillRect(0, 0, ae.width, ae.height), Re.globalCompositeOperation = "destination-in", Re.drawImage(ee, 0, 0), ae
+            }(he, ve);
+            He[ee.icon] = Qe, Pe(Qe), (0, ce.o)(Me)
           });
-          qP[PP.icon] = TP, TP.onload = () => {
-            xP(TP), (0, ZP.k)(fP)
+          Ie[ee.icon] = he, he.onload = () => {
+            Pe(he), (0, ce.o)(Me)
           }
-        }(PP, JP, RP, AP, fP, yP), AP
+        }(ee, Qe, je, le, Me, we), le
       }
-      const zP = (0, jP.h)(fP);
-      if (tP(PP)) {
-        const fP = null !== lP && void 0 !== lP ? lP : JJ(PP, zP);
-        return function(PP, JP, RP, AP, fP, sP) {
-          var lP, wP;
-          if (PP.icon === SP.j) {
-            const PP = sP;
-            return void(0, GP.g)(PP, JP, RP, AP, fP, ((JP, RP, AP, fP, sP, SP) => {
-              NP(PP, JP, RP, AP, fP, sP, SP, dP.TEXT_SHADOW_WIDTH)
+      const fe = (0, ie.h)(Me);
+      if (Ee(ee)) {
+        const Me = null !== Ye && void 0 !== Ye ? Ye : QQ(ee, fe);
+        return function(ee, Qe, je, le, Me, ae) {
+          var Ye, re;
+          if (ee.icon === Re.k) {
+            const ee = ae;
+            return void(0, ne.g)(ee, Qe, je, le, Me, ((Qe, je, le, Me, ae, Re) => {
+              Je(ee, Qe, je, le, Me, ae, Re, se.TEXT_SHADOW_WIDTH)
             }))
           }
-          sP.fillStyle = PP.mainRGB, sP.fillRect(JP, RP, AP, fP);
-          const IP = VP(PP.icon);
-          if (!IP) return;
-          const gP = (null === (lP = PP.nameTag) || void 0 === lP ? void 0 : lP.iconRGB) || "white",
-            jP = (null === (wP = PP.nameTag) || void 0 === wP ? void 0 : wP.iconShadowRGB) || "black",
-            [vP, yP, , , zP] = IP.icon,
-            pP = "string" === typeof zP ? zP : zP.join(" "),
-            xP = BP / yP,
-            LP = JP + (AP - vP * xP) / 2,
-            HP = RP + (fP - BP) / 2,
-            ZP = sP;
-          NP(ZP, new Path2D(pP), LP, HP, xP, gP, jP, dP.TEXT_SHADOW_WIDTH)
-        }(PP, JP, RP, fP, AP, zP), fP
+          ae.fillStyle = ee.mainRGB, ae.fillRect(Qe, je, le, Me);
+          const oe = ue(ee.icon);
+          if (!oe) return;
+          const Ke = (null === (Ye = ee.nameTag) || void 0 === Ye ? void 0 : Ye.iconRGB) || "white",
+            ie = (null === (re = ee.nameTag) || void 0 === re ? void 0 : re.iconShadowRGB) || "black",
+            [Ae, we, , , fe] = oe.icon,
+            Ne = "string" === typeof fe ? fe : fe.join(" "),
+            Pe = de / we,
+            me = Qe + (le - Ae * Pe) / 2,
+            pe = je + (Me - de) / 2,
+            ce = ae;
+          Je(ce, new Path2D(Ne), me, pe, Pe, Ke, ie, se.TEXT_SHADOW_WIDTH)
+        }(ee, Qe, je, Me, le, fe), Me
       }
-      const pP = uP(PP);
-      if (0 === pP.length) return 0;
-      const xP = bP(PP);
-      zP.font = xP;
-      const LP = null !== lP && void 0 !== lP ? lP : JJ(PP, zP),
-        HP = MP(PP) && null !== (vP = (0, sP.ic)(PP.style)) && void 0 !== vP ? vP : "white";
-      let nP = RP + AP;
-      return nP -= dP.VERTICAL_PADDING, nP += MP(PP) ? 5 : 0,
-        function(PP, JP, RP, AP, fP, sP, SP) {
-          let GP = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : dP.TEXT_SHADOW_WIDTH;
-          for (const lP of [-1, 1])
-            for (const fP of [-1, 1]) wJ(SP, PP, JP + GP * lP, RP + GP * fP, AP, sP);
-          wJ(SP, PP, JP, RP, AP, fP)
-        }(pP, JP, nP, xP, HP, "black", zP), LP
+      const Ne = De(ee);
+      if (0 === Ne.length) return 0;
+      const Pe = Ve(ee);
+      fe.font = Pe;
+      const me = null !== Ye && void 0 !== Ye ? Ye : QQ(ee, fe),
+        pe = Xe(ee) && null !== (Ae = (0, ae.ac)(ee.style)) && void 0 !== Ae ? Ae : "white";
+      let ve = je + le;
+      return ve -= se.VERTICAL_PADDING, ve += Xe(ee) ? 5 : 0,
+        function(ee, Qe, je, le, Me, ae, Re) {
+          let ne = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : se.TEXT_SHADOW_WIDTH;
+          for (const Ye of [-1, 1])
+            for (const Me of [-1, 1]) rQ(Re, ee, Qe + ne * Ye, je + ne * Me, le, ae);
+          rQ(Re, ee, Qe, je, le, Me)
+        }(Ne, Qe, ve, Pe, pe, "black", fe), me
     }
 
-    function wJ(PP, JP, RP, AP, fP, sP) {
-      PP.font = fP, PP.fillStyle = sP, PP.fillText(JP, RP, AP)
+    function rQ(ee, Qe, je, le, Me, ae) {
+      ee.font = Me, ee.fillStyle = ae, ee.fillText(Qe, je, le)
     }
-    const IJ = ["Gun"];
+    const oQ = ["Gun"];
 
-    function gJ(PP) {
-      if (MP(PP) || UP(PP)) {
-        var JP, RP;
-        const AP = null !== (JP = null === (RP = PP.style) || void 0 === RP ? void 0 : RP.fontSize) && void 0 !== JP ? JP : `${dP.DEFAULT_FONT_SIZE}px`;
-        return Number(AP.replace("px", "")) || dP.DEFAULT_FONT_SIZE
+    function KQ(ee) {
+      if (Xe(ee) || xe(ee)) {
+        var Qe, je;
+        const le = null !== (Qe = null === (je = ee.style) || void 0 === je ? void 0 : je.fontSize) && void 0 !== Qe ? Qe : `${se.DEFAULT_FONT_SIZE}px`;
+        return Number(le.replace("px", "")) || se.DEFAULT_FONT_SIZE
       }
-      return dP.DEFAULT_FONT_SIZE
+      return se.DEFAULT_FONT_SIZE
     }
 
-    function jJ(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-        fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        sP = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const SP = PP.og.YM(),
-        GP = (0, ZP.f)(PP, `${RP}Tex`, AP, fP, {
-          mipped: vP.d.nearestLinearMipLinear,
-          unmipped: vP.d.nearestLinearMipNearest
+    function iQ(ee, Qe, je) {
+      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+        Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        ae = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const Re = ee.CK.yE(),
+        ne = (0, ce.h)(ee, `${je}Tex`, le, Me, {
+          mipped: Ae.h.nearestLinearMipLinear,
+          unmipped: Ae.h.nearestLinearMipNearest
         }),
-        lP = (0, yP.o)(PP.og, RP, (0, zP.h)({
+        Ye = (0, we.q)(ee.CK, je, (0, fe.k)({
           width: 1,
           height: 1
         }));
-      lP.metadata = new PP.og.Sp, lP.metadata[pP.G] = !0, lP.billboardMode = xP.d.BILLBOARDMODE_ALL, lP.renderingGroupId = LP.b;
-      const wP = PP.pY.add([0, 0, 0], 1, 1, lP, [0, 0, 0]);
-      let IP;
-      PP.pY.oV(wP, PP.pY.names.eT, {
-        Hy: JP
+      Ye.metadata = new ee.CK.wN, Ye.metadata[Ne.G] = !0, Ye.billboardMode = Pe.e.BILLBOARDMODE_ALL, Ye.renderingGroupId = me.b;
+      const re = ee.qL.add([0, 0, 0], 1, 1, Ye, [0, 0, 0]);
+      let oe;
+      ee.qL.KV(re, ee.qL.names.iL, {
+        Jw: Qe
       });
       const {
-        mirror: gP
-      } = (0, nP.d)({
-        name: `${RP}Mat`,
-        Rp: SP,
+        mirror: Ke
+      } = (0, ve.c)({
+        name: `${je}Mat`,
+        KN: Re,
         sets: {
           specularColor: [0, 0, 0],
           ambientColor: [1.3, 1.3, 1.3],
           emissiveColor: [1, 1, 1],
-          ...(0, ZP.h)(GP)
+          ...(0, ce.k)(ne)
         },
-        features: JP => {
-          (0, ZP.d)(JP, "planes"), IP = (0, DP.b)(JP, PP.og, sP ? {
+        features: Qe => {
+          (0, ce.d)(Qe, "planes"), oe = (0, Se.b)(Qe, ee.CK, ae ? {
             x: 1,
             y: 1,
             z: 1,
@@ -1210,84 +1178,116 @@ export const modules = {
         unrendered: !0,
         freeze: !0
       });
-      return lP.material = gP, sP ? PP.pY.tfP(wP).hgP = !1 : (0, HP.c)(lP), lP.PU.add((() => {
-        gP.dispose(!1, !0)
+      return Ye.material = Ke, ae ? ee.qL.WMe(re).Zoe = !1 : (0, pe.f)(Ye), Ye.sE.add((() => {
+        Ke.dispose(!1, !0)
       })), {
-        planeEId: wP,
-        plane: lP,
-        texture: GP,
-        lightState: IP
+        planeEId: re,
+        plane: Ye,
+        texture: ne,
+        lightState: oe
       }
     }
 
-    function vJ(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        AP = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const fP = (0, LP.k)(JP, RP, AP);
-      return PP.renderingGroupId = fP ? LP.b : LP.d, fP
+    function AQ(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        le = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const Me = (0, me.n)(Qe, je, le);
+      return ee.renderingGroupId = Me ? me.b : me.g, Me
     }
   },
-  42711: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => wP,
-      f: () => SP,
-      h: () => lP,
-      k: () => GP
+  42677: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => re,
+      h: () => Re,
+      k: () => Ye,
+      o: () => ne
     });
-    var AP = RP(41148),
-      fP = RP(41131),
-      sP = RP(42717);
+    var le = je(41113),
+      Me = je(41087),
+      ae = je(42679);
 
-    function SP(PP, JP, RP, fP, sP) {
-      const SP = function(PP) {
-          return !PP.og.engine.needPOTTextures
-        }(PP),
-        GP = SP ? sP.mipped : sP.unmipped;
-      return (0, AP.k)(PP.og.YM(), JP, {
-        width: RP,
-        height: fP,
-        mipmaps: SP,
-        samplingMode: GP,
+    function Re(ee, Qe, je, Me, ae) {
+      const Re = function(ee) {
+          return !ee.CK.engine.needPOTTextures
+        }(ee),
+        ne = Re ? ae.mipped : ae.unmipped;
+      return (0, le.j)(ee.CK.yE(), Qe, {
+        width: je,
+        height: Me,
+        mipmaps: Re,
+        samplingMode: ne,
         hasAlpha: !0
       })
     }
 
-    function GP(PP) {
-      (0, AP.M)(PP, !0, !PP.sampler.noMipmap)
+    function ne(ee) {
+      (0, le.M)(ee, !0, !ee.sampler.noMipmap)
     }
 
-    function lP(PP) {
+    function Ye(ee) {
       return {
-        diffuseTexture: PP,
+        diffuseTexture: ee,
         useAlphaFromDiffuseTexture: !0,
-        transparencyMode: fP.q.alphaTestAndBlend,
+        transparencyMode: Me.o.alphaTestAndBlend,
         alphaCutOff: .05,
-        alphaMode: fP.e.premultiplied,
+        alphaMode: Me.d.premultiplied,
         forceDepthWrite: !0
       }
     }
 
-    function wP(PP, JP) {
-      PP.diffuseTexture.sampler.noMipmap || (0, fP.s)(PP, sP.i, {
-        lodBias: sP.e[JP]
+    function re(ee, Qe) {
+      ee.diffuseTexture.sampler.noMipmap || (0, Me.p)(ee, ae.i, {
+        lodBias: ae.e[Qe]
       })
     }
   },
-  42790: (PP, JP, RP) => {
-    function AP(PP, JP) {
-      return "object" === typeof PP && null !== PP ? Object.assign(PP, {
-        startStep: JP
-      }) : PP
+  42736: (ee, Qe, je) => {
+    function le(ee, Qe) {
+      return "object" === typeof ee && null !== ee ? Object.assign(ee, {
+        startStep: Qe
+      }) : ee
     }
 
-    function fP(PP) {
-      return "object" === typeof PP && null !== PP && "startStep" in PP ? PP.startStep : null
+    function Me(ee) {
+      return "object" === typeof ee && null !== ee && "startStep" in ee ? ee.startStep : null
     }
-    RP.d(JP, {
-      c: () => fP,
-      e: () => AP
+    je.d(Qe, {
+      d: () => Me,
+      g: () => le
     })
+  },
+  42795: (ee, Qe, je) => {
+    var le = {
+      "./cape_cow_cream.png": 30345,
+      "./cape_cow_normal.png": 30354,
+      "./cape_creator_level1.png": 30358,
+      "./cape_creator_level2.png": 30365,
+      "./cape_creator_level3.png": 30371,
+      "./cape_gift.png": 30377,
+      "./cape_none.png": 30381,
+      "./cape_pig.png": 30389,
+      "./cape_sheep.png": 30394,
+      "./cape_super.png": 30398,
+      "./cape_super_inverted.png": 30403,
+      "./cape_youtuber.png": 30410
+    };
+
+    function Me(ee) {
+      var Qe = ae(ee);
+      return je(Qe)
+    }
+
+    function ae(ee) {
+      if (!je.o(le, ee)) {
+        var Qe = new Error("Cannot find module '" + ee + "'");
+        throw Qe.code = "MODULE_NOT_FOUND", Qe
+      }
+      return le[ee]
+    }
+    Me.keys = function() {
+      return Object.keys(le)
+    }, Me.resolve = ae, ee.exports = Me, Me.id = 42795
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

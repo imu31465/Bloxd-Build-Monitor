@@ -1,249 +1,249 @@
 export const id = 675;
 export const ids = [675];
 export const modules = {
-  57906: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      _KTXTextureLoader: () => yP
+  57654: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      _KTXTextureLoader: () => we
     });
-    var AP = RP(42702);
-    class fP {
-      constructor(PP, JP) {
-        if (this.data = PP, this.isInvalid = !1, !fP.IsValid(PP)) return this.isInvalid = !0, void AP.e.Error("texture missing KTX identifier");
-        const RP = Uint32Array.BYTES_PER_ELEMENT,
-          sP = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * RP),
-          SP = 67305985 === sP.getUint32(0, !0);
-        return this.glType = sP.getUint32(1 * RP, SP), this.glTypeSize = sP.getUint32(2 * RP, SP), this.glFormat = sP.getUint32(3 * RP, SP), this.glInternalFormat = sP.getUint32(4 * RP, SP), this.glBaseInternalFormat = sP.getUint32(5 * RP, SP), this.pixelWidth = sP.getUint32(6 * RP, SP), this.pixelHeight = sP.getUint32(7 * RP, SP), this.pixelDepth = sP.getUint32(8 * RP, SP), this.numberOfArrayElements = sP.getUint32(9 * RP, SP), this.numberOfFaces = sP.getUint32(10 * RP, SP), this.numberOfMipmapLevels = sP.getUint32(11 * RP, SP), this.bytesOfKeyValueData = sP.getUint32(12 * RP, SP), 0 !== this.glType ? (AP.e.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (AP.e.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (AP.e.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== JP ? (AP.e.Error("number of faces expected" + JP + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = fP.COMPRESSED_2D))
+    var le = je(42668);
+    class Me {
+      constructor(ee, Qe) {
+        if (this.data = ee, this.isInvalid = !1, !Me.IsValid(ee)) return this.isInvalid = !0, void le.d.Error("texture missing KTX identifier");
+        const je = Uint32Array.BYTES_PER_ELEMENT,
+          ae = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * je),
+          Re = 67305985 === ae.getUint32(0, !0);
+        return this.glType = ae.getUint32(1 * je, Re), this.glTypeSize = ae.getUint32(2 * je, Re), this.glFormat = ae.getUint32(3 * je, Re), this.glInternalFormat = ae.getUint32(4 * je, Re), this.glBaseInternalFormat = ae.getUint32(5 * je, Re), this.pixelWidth = ae.getUint32(6 * je, Re), this.pixelHeight = ae.getUint32(7 * je, Re), this.pixelDepth = ae.getUint32(8 * je, Re), this.numberOfArrayElements = ae.getUint32(9 * je, Re), this.numberOfFaces = ae.getUint32(10 * je, Re), this.numberOfMipmapLevels = ae.getUint32(11 * je, Re), this.bytesOfKeyValueData = ae.getUint32(12 * je, Re), 0 !== this.glType ? (le.d.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (le.d.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (le.d.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== Qe ? (le.d.Error("number of faces expected" + Qe + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = Me.COMPRESSED_2D))
       }
-      uploadLevels(PP, JP) {
+      uploadLevels(ee, Qe) {
         switch (this.loadType) {
-          case fP.COMPRESSED_2D:
-            this._upload2DCompressedLevels(PP, JP);
-          case fP.TEX_2D:
-          case fP.COMPRESSED_3D:
-          case fP.TEX_3D:
+          case Me.COMPRESSED_2D:
+            this._upload2DCompressedLevels(ee, Qe);
+          case Me.TEX_2D:
+          case Me.COMPRESSED_3D:
+          case Me.TEX_3D:
         }
       }
-      _upload2DCompressedLevels(PP, JP) {
-        let RP = fP.HEADER_LEN + this.bytesOfKeyValueData,
-          AP = this.pixelWidth,
-          sP = this.pixelHeight;
-        const SP = JP ? this.numberOfMipmapLevels : 1;
-        for (let fP = 0; fP < SP; fP++) {
-          const JP = new Int32Array(this.data.buffer, this.data.byteOffset + RP, 1)[0];
-          RP += 4;
-          for (let SP = 0; SP < this.numberOfFaces; SP++) {
-            const GP = new Uint8Array(this.data.buffer, this.data.byteOffset + RP, JP);
-            PP.Ky()._uploadCompressedDataToTextureDirectly(PP, PP.format, AP, sP, GP, SP, fP), RP += JP, RP += 3 - (JP + 3) % 4
+      _upload2DCompressedLevels(ee, Qe) {
+        let je = Me.HEADER_LEN + this.bytesOfKeyValueData,
+          le = this.pixelWidth,
+          ae = this.pixelHeight;
+        const Re = Qe ? this.numberOfMipmapLevels : 1;
+        for (let Me = 0; Me < Re; Me++) {
+          const Qe = new Int32Array(this.data.buffer, this.data.byteOffset + je, 1)[0];
+          je += 4;
+          for (let Re = 0; Re < this.numberOfFaces; Re++) {
+            const ne = new Uint8Array(this.data.buffer, this.data.byteOffset + je, Qe);
+            ee.Dw()._uploadCompressedDataToTextureDirectly(ee, ee.format, le, ae, ne, Re, Me), je += Qe, je += 3 - (Qe + 3) % 4
           }
-          AP = Math.max(1, .5 * AP), sP = Math.max(1, .5 * sP)
+          le = Math.max(1, .5 * le), ae = Math.max(1, .5 * ae)
         }
       }
-      static IsValid(PP) {
-        if (PP.byteLength >= 12) {
-          const JP = new Uint8Array(PP.buffer, PP.byteOffset, 12);
-          if (171 === JP[0] && 75 === JP[1] && 84 === JP[2] && 88 === JP[3] && 32 === JP[4] && 49 === JP[5] && 49 === JP[6] && 187 === JP[7] && 13 === JP[8] && 10 === JP[9] && 26 === JP[10] && 10 === JP[11]) return !0
+      static IsValid(ee) {
+        if (ee.byteLength >= 12) {
+          const Qe = new Uint8Array(ee.buffer, ee.byteOffset, 12);
+          if (171 === Qe[0] && 75 === Qe[1] && 84 === Qe[2] && 88 === Qe[3] && 32 === Qe[4] && 49 === Qe[5] && 49 === Qe[6] && 187 === Qe[7] && 13 === Qe[8] && 10 === Qe[9] && 26 === Qe[10] && 10 === Qe[11]) return !0
         }
         return !1
       }
     }
-    fP.HEADER_LEN = 64, fP.COMPRESSED_2D = 0, fP.COMPRESSED_3D = 1, fP.TEX_2D = 2, fP.TEX_3D = 3;
-    var sP, SP, GP, lP = RP(57909),
-      wP = RP(44651);
+    Me.HEADER_LEN = 64, Me.COMPRESSED_2D = 0, Me.COMPRESSED_3D = 1, Me.TEX_2D = 2, Me.TEX_3D = 3;
+    var ae, Re, ne, Ye = je(57658),
+      re = je(44522);
 
-    function IP(PP, JP) {
-      const RP = JP?.jsDecoderModule || KTX2DECODER;
-      PP && (PP.wasmBaseUrl && (RP.Transcoder.WasmBaseUrl = PP.wasmBaseUrl), PP.wasmUASTCToASTC && (RP.LiteTranscoder_UASTC_ASTC.WasmModuleURL = PP.wasmUASTCToASTC), PP.wasmUASTCToBC7 && (RP.LiteTranscoder_UASTC_BC7.WasmModuleURL = PP.wasmUASTCToBC7), PP.wasmUASTCToRGBA_UNORM && (RP.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = PP.wasmUASTCToRGBA_UNORM), PP.wasmUASTCToRGBA_SRGB && (RP.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = PP.wasmUASTCToRGBA_SRGB), PP.wasmUASTCToR8_UNORM && (RP.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = PP.wasmUASTCToR8_UNORM), PP.wasmUASTCToRG8_UNORM && (RP.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = PP.wasmUASTCToRG8_UNORM), PP.jsMSCTranscoder && (RP.MSCTranscoder.JSModuleURL = PP.jsMSCTranscoder), PP.wasmMSCTranscoder && (RP.MSCTranscoder.WasmModuleURL = PP.wasmMSCTranscoder), PP.wasmZSTDDecoder && (RP.ZSTDDecoder.WasmModuleURL = PP.wasmZSTDDecoder)), JP && (JP.wasmUASTCToASTC && (RP.LiteTranscoder_UASTC_ASTC.WasmBinary = JP.wasmUASTCToASTC), JP.wasmUASTCToBC7 && (RP.LiteTranscoder_UASTC_BC7.WasmBinary = JP.wasmUASTCToBC7), JP.wasmUASTCToRGBA_UNORM && (RP.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = JP.wasmUASTCToRGBA_UNORM), JP.wasmUASTCToRGBA_SRGB && (RP.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = JP.wasmUASTCToRGBA_SRGB), JP.wasmUASTCToR8_UNORM && (RP.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = JP.wasmUASTCToR8_UNORM), JP.wasmUASTCToRG8_UNORM && (RP.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = JP.wasmUASTCToRG8_UNORM), JP.jsMSCTranscoder && (RP.MSCTranscoder.JSModule = JP.jsMSCTranscoder), JP.wasmMSCTranscoder && (RP.MSCTranscoder.WasmBinary = JP.wasmMSCTranscoder), JP.wasmZSTDDecoder && (RP.ZSTDDecoder.WasmBinary = JP.wasmZSTDDecoder))
+    function oe(ee, Qe) {
+      const je = Qe?.jsDecoderModule || KTX2DECODER;
+      ee && (ee.wasmBaseUrl && (je.Transcoder.WasmBaseUrl = ee.wasmBaseUrl), ee.wasmUASTCToASTC && (je.LiteTranscoder_UASTC_ASTC.WasmModuleURL = ee.wasmUASTCToASTC), ee.wasmUASTCToBC7 && (je.LiteTranscoder_UASTC_BC7.WasmModuleURL = ee.wasmUASTCToBC7), ee.wasmUASTCToRGBA_UNORM && (je.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = ee.wasmUASTCToRGBA_UNORM), ee.wasmUASTCToRGBA_SRGB && (je.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = ee.wasmUASTCToRGBA_SRGB), ee.wasmUASTCToR8_UNORM && (je.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = ee.wasmUASTCToR8_UNORM), ee.wasmUASTCToRG8_UNORM && (je.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = ee.wasmUASTCToRG8_UNORM), ee.jsMSCTranscoder && (je.MSCTranscoder.JSModuleURL = ee.jsMSCTranscoder), ee.wasmMSCTranscoder && (je.MSCTranscoder.WasmModuleURL = ee.wasmMSCTranscoder), ee.wasmZSTDDecoder && (je.ZSTDDecoder.WasmModuleURL = ee.wasmZSTDDecoder)), Qe && (Qe.wasmUASTCToASTC && (je.LiteTranscoder_UASTC_ASTC.WasmBinary = Qe.wasmUASTCToASTC), Qe.wasmUASTCToBC7 && (je.LiteTranscoder_UASTC_BC7.WasmBinary = Qe.wasmUASTCToBC7), Qe.wasmUASTCToRGBA_UNORM && (je.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = Qe.wasmUASTCToRGBA_UNORM), Qe.wasmUASTCToRGBA_SRGB && (je.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = Qe.wasmUASTCToRGBA_SRGB), Qe.wasmUASTCToR8_UNORM && (je.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = Qe.wasmUASTCToR8_UNORM), Qe.wasmUASTCToRG8_UNORM && (je.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = Qe.wasmUASTCToRG8_UNORM), Qe.jsMSCTranscoder && (je.MSCTranscoder.JSModule = Qe.jsMSCTranscoder), Qe.wasmMSCTranscoder && (je.MSCTranscoder.WasmBinary = Qe.wasmMSCTranscoder), Qe.wasmZSTDDecoder && (je.ZSTDDecoder.WasmBinary = Qe.wasmZSTDDecoder))
     }
 
-    function gP(PP) {
-      let JP;
-      "undefined" === typeof PP && "undefined" !== typeof KTX2DECODER && (PP = KTX2DECODER), onmessage = RP => {
-        if (RP.data) switch (RP.data.action) {
+    function Ke(ee) {
+      let Qe;
+      "undefined" === typeof ee && "undefined" !== typeof KTX2DECODER && (ee = KTX2DECODER), onmessage = je => {
+        if (je.data) switch (je.data.action) {
           case "init": {
-            const AP = RP.data.urls;
-            AP && (AP.jsDecoderModule && "undefined" === typeof PP && (importScripts(AP.jsDecoderModule), PP = KTX2DECODER), IP(AP)), RP.data.wasmBinaries && IP(void 0, {
-              ...RP.data.wasmBinaries,
-              jsDecoderModule: PP
-            }), JP = new PP.KTX2Decoder, postMessage({
+            const le = je.data.urls;
+            le && (le.jsDecoderModule && "undefined" === typeof ee && (importScripts(le.jsDecoderModule), ee = KTX2DECODER), oe(le)), je.data.wasmBinaries && oe(void 0, {
+              ...je.data.wasmBinaries,
+              jsDecoderModule: ee
+            }), Qe = new ee.KTX2Decoder, postMessage({
               action: "init"
             });
             break
           }
           case "setDefaultDecoderOptions":
-            PP.KTX2Decoder.DefaultDecoderOptions = RP.data.options;
+            ee.KTX2Decoder.DefaultDecoderOptions = je.data.options;
             break;
           case "decode":
-            JP.decode(RP.data.data, RP.data.caps, RP.data.options).then((PP => {
-              const JP = [];
-              for (let RP = 0; RP < PP.mipmaps.length; ++RP) {
-                const AP = PP.mipmaps[RP];
-                AP && AP.data && JP.push(AP.data.buffer)
+            Qe.decode(je.data.data, je.data.caps, je.data.options).then((ee => {
+              const Qe = [];
+              for (let je = 0; je < ee.mipmaps.length; ++je) {
+                const le = ee.mipmaps[je];
+                le && le.data && Qe.push(le.data.buffer)
               }
               postMessage({
                 action: "decoded",
                 success: !0,
-                decodedData: PP
-              }, JP)
-            })).catch((PP => {
+                decodedData: ee
+              }, Qe)
+            })).catch((ee => {
               postMessage({
                 action: "decoded",
                 success: !1,
-                GI: PP
+                Dr: ee
               })
             }))
         }
       }
-    }! function(PP) {
-      PP[PP.ETC1S = 0] = "ETC1S", PP[PP.UASTC4x4 = 1] = "UASTC4x4", PP[PP.RGBA32 = 2] = "RGBA32"
-    }(sP || (sP = {})),
-    function(PP) {
-      PP[PP.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", PP[PP.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", PP[PP.BC7_RGBA = 1] = "BC7_RGBA", PP[PP.BC3_RGBA = 2] = "BC3_RGBA", PP[PP.BC1_RGB = 3] = "BC1_RGB", PP[PP.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", PP[PP.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", PP[PP.ETC2_RGBA = 6] = "ETC2_RGBA", PP[PP.ETC1_RGB = 7] = "ETC1_RGB", PP[PP.RGBA32 = 8] = "RGBA32", PP[PP.R8 = 9] = "R8", PP[PP.RG8 = 10] = "RG8"
-    }(SP || (SP = {})),
-    function(PP) {
-      PP[PP.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", PP[PP.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", PP[PP.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", PP[PP.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", PP[PP.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", PP[PP.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", PP[PP.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", PP[PP.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", PP[PP.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", PP[PP.RGBA8Format = 32856] = "RGBA8Format", PP[PP.R8Format = 33321] = "R8Format", PP[PP.RG8Format = 33323] = "RG8Format"
-    }(GP || (GP = {}));
-    class jP {
+    }! function(ee) {
+      ee[ee.ETC1S = 0] = "ETC1S", ee[ee.UASTC4x4 = 1] = "UASTC4x4", ee[ee.RGBA32 = 2] = "RGBA32"
+    }(ae || (ae = {})),
+    function(ee) {
+      ee[ee.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", ee[ee.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", ee[ee.BC7_RGBA = 1] = "BC7_RGBA", ee[ee.BC3_RGBA = 2] = "BC3_RGBA", ee[ee.BC1_RGB = 3] = "BC1_RGB", ee[ee.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", ee[ee.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", ee[ee.ETC2_RGBA = 6] = "ETC2_RGBA", ee[ee.ETC1_RGB = 7] = "ETC1_RGB", ee[ee.RGBA32 = 8] = "RGBA32", ee[ee.R8 = 9] = "R8", ee[ee.RG8 = 10] = "RG8"
+    }(Re || (Re = {})),
+    function(ee) {
+      ee[ee.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", ee[ee.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", ee[ee.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", ee[ee.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", ee[ee.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", ee[ee.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", ee[ee.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", ee[ee.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", ee[ee.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", ee[ee.RGBA8Format = 32856] = "RGBA8Format", ee[ee.R8Format = 33321] = "R8Format", ee[ee.RG8Format = 33323] = "RG8Format"
+    }(ne || (ne = {}));
+    class ie {
       static GetDefaultNumWorkers() {
         return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
       }
-      static _Initialize(PP) {
-        if (jP._WorkerPoolPromise || jP._DecoderModulePromise) return;
-        const JP = {
-          wasmBaseUrl: wP.e.ScriptBaseUrl,
-          jsDecoderModule: wP.e.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
-          wasmUASTCToASTC: wP.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
-          wasmUASTCToBC7: wP.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
-          wasmUASTCToRGBA_UNORM: wP.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
-          wasmUASTCToRGBA_SRGB: wP.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
-          wasmUASTCToR8_UNORM: wP.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
-          wasmUASTCToRG8_UNORM: wP.e.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
-          jsMSCTranscoder: wP.e.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
-          wasmMSCTranscoder: wP.e.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
-          wasmZSTDDecoder: wP.e.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
+      static _Initialize(ee) {
+        if (ie._WorkerPoolPromise || ie._DecoderModulePromise) return;
+        const Qe = {
+          wasmBaseUrl: re.f.ScriptBaseUrl,
+          jsDecoderModule: re.f.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
+          wasmUASTCToASTC: re.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
+          wasmUASTCToBC7: re.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
+          wasmUASTCToRGBA_UNORM: re.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
+          wasmUASTCToRGBA_SRGB: re.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
+          wasmUASTCToR8_UNORM: re.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
+          wasmUASTCToRG8_UNORM: re.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
+          jsMSCTranscoder: re.f.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
+          wasmMSCTranscoder: re.f.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
+          wasmZSTDDecoder: re.f.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
         };
-        PP && "function" === typeof Worker && "undefined" !== typeof URL ? jP._WorkerPoolPromise = new Promise((RP => {
-          const AP = `${IP}(${gP})()`,
-            fP = URL.createObjectURL(new Blob([AP], {
+        ee && "function" === typeof Worker && "undefined" !== typeof URL ? ie._WorkerPoolPromise = new Promise((je => {
+          const le = `${oe}(${Ke})()`,
+            Me = URL.createObjectURL(new Blob([le], {
               type: "application/javascript"
             }));
-          RP(new lP.d(PP, (async () => await async function(PP, JP, RP) {
-            return await new Promise(((AP, fP) => {
-              const sP = JP => {
-                  PP.removeEventListener("error", sP), PP.removeEventListener("message", SP), fP(JP)
+          je(new Ye.b(ee, (async () => await async function(ee, Qe, je) {
+            return await new Promise(((le, Me) => {
+              const ae = Qe => {
+                  ee.removeEventListener("error", ae), ee.removeEventListener("message", Re), Me(Qe)
                 },
-                SP = JP => {
-                  "init" === JP.data.action && (PP.removeEventListener("error", sP), PP.removeEventListener("message", SP), AP(PP))
+                Re = Qe => {
+                  "init" === Qe.data.action && (ee.removeEventListener("error", ae), ee.removeEventListener("message", Re), le(ee))
                 };
-              PP.addEventListener("error", sP), PP.addEventListener("message", SP), PP.postMessage({
+              ee.addEventListener("error", ae), ee.addEventListener("message", Re), ee.postMessage({
                 action: "init",
-                urls: RP,
-                wasmBinaries: JP
+                urls: je,
+                wasmBinaries: Qe
               })
             }))
-          }(new Worker(fP), void 0, JP))))
-        })) : "undefined" === typeof jP._KTX2DecoderModule ? jP._DecoderModulePromise = wP.e.LoadBabylonScriptAsync(JP.jsDecoderModule).then((() => (jP._KTX2DecoderModule = KTX2DECODER, jP._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, jP._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, IP(JP, jP._KTX2DecoderModule), new jP._KTX2DecoderModule.KTX2Decoder))) : (jP._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, jP._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, jP._DecoderModulePromise = Promise.resolve(new jP._KTX2DecoderModule.KTX2Decoder))
+          }(new Worker(Me), void 0, Qe))))
+        })) : "undefined" === typeof ie._KTX2DecoderModule ? ie._DecoderModulePromise = re.f.LoadBabylonScriptAsync(Qe.jsDecoderModule).then((() => (ie._KTX2DecoderModule = KTX2DECODER, ie._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, ie._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, oe(Qe, ie._KTX2DecoderModule), new ie._KTX2DecoderModule.KTX2Decoder))) : (ie._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, ie._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, ie._DecoderModulePromise = Promise.resolve(new ie._KTX2DecoderModule.KTX2Decoder))
       }
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : jP.DefaultNumWorkers;
-        this._engine = PP;
-        const RP = "object" === typeof JP && JP.workerPool || jP.WorkerPool;
-        if (RP) jP._WorkerPoolPromise = Promise.resolve(RP);
+      constructor(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ie.DefaultNumWorkers;
+        this._engine = ee;
+        const je = "object" === typeof Qe && Qe.workerPool || ie.WorkerPool;
+        if (je) ie._WorkerPoolPromise = Promise.resolve(je);
         else {
-          "object" === typeof JP ? jP._KTX2DecoderModule = JP?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (jP._KTX2DecoderModule = KTX2DECODER);
-          const PP = "number" === typeof JP ? JP : JP.numWorkers ?? jP.DefaultNumWorkers;
-          jP._Initialize(PP)
+          "object" === typeof Qe ? ie._KTX2DecoderModule = Qe?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (ie._KTX2DecoderModule = KTX2DECODER);
+          const ee = "number" === typeof Qe ? Qe : Qe.numWorkers ?? ie.DefaultNumWorkers;
+          ie._Initialize(ee)
         }
       }
-      async _uploadAsync(PP, JP, RP) {
-        const AP = await this._decodeAsync(PP, RP);
-        this._createTexture(AP, JP, RP)
+      async _uploadAsync(ee, Qe, je) {
+        const le = await this._decodeAsync(ee, je);
+        this._createTexture(le, Qe, je)
       }
-      async _decodeAsync(PP, JP) {
-        const RP = this._engine.getCaps(),
-          AP = {
-            astc: !!RP.astc,
-            bptc: !!RP.bptc,
-            s3tc: !!RP.s3tc,
-            pvrtc: !!RP.pvrtc,
-            etc2: !!RP.etc2,
-            etc1: !!RP.etc1
+      async _decodeAsync(ee, Qe) {
+        const je = this._engine.getCaps(),
+          le = {
+            astc: !!je.astc,
+            bptc: !!je.bptc,
+            s3tc: !!je.s3tc,
+            pvrtc: !!je.pvrtc,
+            etc2: !!je.etc2,
+            etc1: !!je.etc1
           };
-        if (jP._WorkerPoolPromise) {
-          const RP = await jP._WorkerPoolPromise;
-          return await new Promise(((fP, sP) => {
-            RP.push(((RP, SP) => {
-              const GP = PP => {
-                  RP.removeEventListener("error", GP), RP.removeEventListener("message", lP), sP(PP), SP()
+        if (ie._WorkerPoolPromise) {
+          const je = await ie._WorkerPoolPromise;
+          return await new Promise(((Me, ae) => {
+            je.push(((je, Re) => {
+              const ne = ee => {
+                  je.removeEventListener("error", ne), je.removeEventListener("message", Ye), ae(ee), Re()
                 },
-                lP = PP => {
-                  "decoded" === PP.data.action && (RP.removeEventListener("error", GP), RP.removeEventListener("message", lP), PP.data.success ? fP(PP.data.decodedData) : sP({
-                    message: PP.data.GI
-                  }), SP())
+                Ye = ee => {
+                  "decoded" === ee.data.action && (je.removeEventListener("error", ne), je.removeEventListener("message", Ye), ee.data.success ? Me(ee.data.decodedData) : ae({
+                    message: ee.data.Dr
+                  }), Re())
                 };
-              RP.addEventListener("error", GP), RP.addEventListener("message", lP), RP.postMessage({
+              je.addEventListener("error", ne), je.addEventListener("message", Ye), je.postMessage({
                 action: "setDefaultDecoderOptions",
-                options: jP.DefaultDecoderOptions._getKTX2DecoderOptions()
+                options: ie.DefaultDecoderOptions._getKTX2DecoderOptions()
               });
-              const wP = new Uint8Array(PP.byteLength);
-              wP.set(new Uint8Array(PP.buffer, PP.byteOffset, PP.byteLength)), RP.postMessage({
+              const re = new Uint8Array(ee.byteLength);
+              re.set(new Uint8Array(ee.buffer, ee.byteOffset, ee.byteLength)), je.postMessage({
                 action: "decode",
-                data: wP,
-                caps: AP,
-                options: JP
-              }, [wP.buffer])
+                data: re,
+                caps: le,
+                options: Qe
+              }, [re.buffer])
             }))
           }))
         }
-        if (jP._DecoderModulePromise) {
-          const AP = await jP._DecoderModulePromise;
-          return jP.DefaultDecoderOptions.isDirty && (jP._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = jP.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((fP, sP) => {
-            AP.decode(PP, RP, JP).then((PP => {
-              fP(PP)
-            })).catch((PP => {
-              sP({
-                message: PP
+        if (ie._DecoderModulePromise) {
+          const le = await ie._DecoderModulePromise;
+          return ie.DefaultDecoderOptions.isDirty && (ie._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = ie.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((Me, ae) => {
+            le.decode(ee, je, Qe).then((ee => {
+              Me(ee)
+            })).catch((ee => {
+              ae({
+                message: ee
               })
             }))
           }))
         }
         throw new Error("KTX2 decoder module is not available")
       }
-      _createTexture(PP, JP, RP) {
-        if ((PP.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
-        this._engine._bindTextureDirectly(3553, JP), RP && (RP.transcodedFormat = PP.transcodedFormat, RP.isInGammaSpace = PP.isInGammaSpace, RP.hasAlpha = PP.hasAlpha, RP.transcoderName = PP.transcoderName);
-        let AP = !0;
-        switch (PP.transcodedFormat) {
+      _createTexture(ee, Qe, je) {
+        if ((ee.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
+        this._engine._bindTextureDirectly(3553, Qe), je && (je.transcodedFormat = ee.transcodedFormat, je.isInGammaSpace = ee.isInGammaSpace, je.hasAlpha = ee.hasAlpha, je.transcoderName = ee.transcoderName);
+        let le = !0;
+        switch (ee.transcodedFormat) {
           case 32856:
-            JP.type = 0, JP.format = 5;
+            Qe.type = 0, Qe.format = 5;
             break;
           case 33321:
-            JP.type = 0, JP.format = 6;
+            Qe.type = 0, Qe.format = 6;
             break;
           case 33323:
-            JP.type = 0, JP.format = 7;
+            Qe.type = 0, Qe.format = 7;
             break;
           default:
-            JP.format = PP.transcodedFormat, AP = !1
+            Qe.format = ee.transcodedFormat, le = !1
         }
-        if (JP._gammaSpace = PP.isInGammaSpace, JP.generateMipMaps = PP.mipmaps.length > 1, JP.width = PP.mipmaps[0].width, JP.height = PP.mipmaps[0].height, PP.errors) throw new Error("KTX2 container - could not transcode the data. " + PP.errors);
-        for (let fP = 0; fP < PP.mipmaps.length; ++fP) {
-          const RP = PP.mipmaps[fP];
-          if (!RP || !RP.data) throw new Error("KTX2 container - could not transcode one of the image");
-          AP ? (JP.width = RP.width, JP.height = RP.height, this._engine._uploadDataToTextureDirectly(JP, RP.data, 0, fP, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(JP, PP.transcodedFormat, RP.width, RP.height, RP.data, 0, fP)
+        if (Qe._gammaSpace = ee.isInGammaSpace, Qe.generateMipMaps = ee.mipmaps.length > 1, Qe.width = ee.mipmaps[0].width, Qe.height = ee.mipmaps[0].height, ee.errors) throw new Error("KTX2 container - could not transcode the data. " + ee.errors);
+        for (let Me = 0; Me < ee.mipmaps.length; ++Me) {
+          const je = ee.mipmaps[Me];
+          if (!je || !je.data) throw new Error("KTX2 container - could not transcode one of the image");
+          le ? (Qe.width = je.width, Qe.height = je.height, this._engine._uploadDataToTextureDirectly(Qe, je.data, 0, Me, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(Qe, ee.transcodedFormat, je.width, je.height, je.data, 0, Me)
         }
-        JP._extension = ".ktx2", JP.isReady = !0, this._engine._bindTextureDirectly(3553, null)
+        Qe._extension = ".ktx2", Qe.isReady = !0, this._engine._bindTextureDirectly(3553, null)
       }
-      static IsValid(PP) {
-        if (PP.byteLength >= 12) {
-          const JP = new Uint8Array(PP.buffer, PP.byteOffset, 12);
-          if (171 === JP[0] && 75 === JP[1] && 84 === JP[2] && 88 === JP[3] && 32 === JP[4] && 50 === JP[5] && 48 === JP[6] && 187 === JP[7] && 13 === JP[8] && 10 === JP[9] && 26 === JP[10] && 10 === JP[11]) return !0
+      static IsValid(ee) {
+        if (ee.byteLength >= 12) {
+          const Qe = new Uint8Array(ee.buffer, ee.byteOffset, 12);
+          if (171 === Qe[0] && 75 === Qe[1] && 84 === Qe[2] && 88 === Qe[3] && 32 === Qe[4] && 50 === Qe[5] && 48 === Qe[6] && 187 === Qe[7] && 13 === Qe[8] && 10 === Qe[9] && 26 === Qe[10] && 10 === Qe[11]) return !0
         }
         return !1
       }
     }
 
-    function vP(PP) {
-      switch (PP) {
+    function Ae(ee) {
+      switch (ee) {
         case 35916:
           return 33776;
         case 35918:
@@ -289,7 +289,7 @@ export const modules = {
       }
       return null
     }
-    jP.URLConfig = {
+    ie.URLConfig = {
       jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
       wasmUASTCToASTC: null,
       wasmUASTCToBC7: null,
@@ -300,7 +300,7 @@ export const modules = {
       jsMSCTranscoder: null,
       wasmMSCTranscoder: null,
       wasmZSTDDecoder: null
-    }, jP.DefaultNumWorkers = jP.GetDefaultNumWorkers(), jP.DefaultDecoderOptions = new class {
+    }, ie.DefaultNumWorkers = ie.GetDefaultNumWorkers(), ie.DefaultDecoderOptions = new class {
       constructor() {
         this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
       }
@@ -310,153 +310,153 @@ export const modules = {
       get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
         return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
       }
-      set useRGBAIfASTCBC7NotAvailableWhenUASTC(PP) {
-        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== PP && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = PP, this._isDirty = !0)
+      set useRGBAIfASTCBC7NotAvailableWhenUASTC(ee) {
+        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== ee && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = ee, this._isDirty = !0)
       }
       get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
         return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
       }
-      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(PP) {
-        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== PP && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = PP, this._isDirty = !0)
+      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(ee) {
+        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== ee && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = ee, this._isDirty = !0)
       }
       get forceRGBA() {
         return this._forceRGBA
       }
-      set forceRGBA(PP) {
-        this._forceRGBA !== PP && (this._forceRGBA = PP, this._isDirty = !0)
+      set forceRGBA(ee) {
+        this._forceRGBA !== ee && (this._forceRGBA = ee, this._isDirty = !0)
       }
       get forceR8() {
         return this._forceR8
       }
-      set forceR8(PP) {
-        this._forceR8 !== PP && (this._forceR8 = PP, this._isDirty = !0)
+      set forceR8(ee) {
+        this._forceR8 !== ee && (this._forceR8 = ee, this._isDirty = !0)
       }
       get forceRG8() {
         return this._forceRG8
       }
-      set forceRG8(PP) {
-        this._forceRG8 !== PP && (this._forceRG8 = PP, this._isDirty = !0)
+      set forceRG8(ee) {
+        this._forceRG8 !== ee && (this._forceRG8 = ee, this._isDirty = !0)
       }
       get bypassTranscoders() {
         return this._bypassTranscoders
       }
-      set bypassTranscoders(PP) {
-        this._bypassTranscoders !== PP && (this._bypassTranscoders = PP, this._isDirty = !0)
+      set bypassTranscoders(ee) {
+        this._bypassTranscoders !== ee && (this._bypassTranscoders = ee, this._isDirty = !0)
       }
       _getKTX2DecoderOptions() {
         if (!this._isDirty) return this._ktx2DecoderOptions;
         this._isDirty = !1;
-        const PP = {};
-        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (PP.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (PP.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (PP.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (PP.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (PP.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (PP.transcodeFormatDecisionTree = {
+        const ee = {};
+        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (ee.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (ee.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (ee.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (ee.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (ee.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (ee.transcodeFormatDecisionTree = {
           UASTC: {
-            transcodeFormat: [SP.BC1_RGB, SP.BC3_RGBA],
+            transcodeFormat: [Re.BC1_RGB, Re.BC3_RGBA],
             yes: {
-              transcodeFormat: SP.RGBA32,
+              transcodeFormat: Re.RGBA32,
               engineFormat: 32856,
               roundToMultiple4: !1
             }
           }
-        }), this._ktx2DecoderOptions = PP, PP
+        }), this._ktx2DecoderOptions = ee, ee
       }
     };
-    class yP {
+    class we {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(PP, JP, RP, AP) {
-        if (Array.isArray(PP)) return;
-        JP._invertVScale = !JP.invertY;
-        const sP = JP.Ky(),
-          SP = new fP(PP, 6),
-          GP = vP(SP.glInternalFormat);
-        null !== GP ? (JP.format = GP, JP._useSRGBBuffer = sP._getUseSRGBBuffer(!0, !JP.generateMipMaps), JP._gammaSpace = !0) : JP.format = SP.glInternalFormat;
-        const lP = SP.numberOfMipmapLevels > 1 && JP.generateMipMaps;
-        sP._unpackFlipY(!0), SP.uploadLevels(JP, JP.generateMipMaps), JP.width = SP.pixelWidth, JP.height = SP.pixelHeight, sP._setCubeMapTextureParams(JP, lP, SP.numberOfMipmapLevels - 1), JP.isReady = !0, JP.onLoadedObservable.notifyObservers(JP), JP.onLoadedObservable.clear(), AP && AP()
+      loadCubeData(ee, Qe, je, le) {
+        if (Array.isArray(ee)) return;
+        Qe._invertVScale = !Qe.invertY;
+        const ae = Qe.Dw(),
+          Re = new Me(ee, 6),
+          ne = Ae(Re.glInternalFormat);
+        null !== ne ? (Qe.format = ne, Qe._useSRGBBuffer = ae._getUseSRGBBuffer(!0, !Qe.generateMipMaps), Qe._gammaSpace = !0) : Qe.format = Re.glInternalFormat;
+        const Ye = Re.numberOfMipmapLevels > 1 && Qe.generateMipMaps;
+        ae._unpackFlipY(!0), Re.uploadLevels(Qe, Qe.generateMipMaps), Qe.width = Re.pixelWidth, Qe.height = Re.pixelHeight, ae._setCubeMapTextureParams(Qe, Ye, Re.numberOfMipmapLevels - 1), Qe.isReady = !0, Qe.onLoadedObservable.notifyObservers(Qe), Qe.onLoadedObservable.clear(), le && le()
       }
-      loadData(PP, JP, RP, sP) {
-        if (fP.IsValid(PP)) {
-          JP._invertVScale = !JP.invertY;
-          const AP = new fP(PP, 1),
-            sP = vP(AP.glInternalFormat);
-          null !== sP ? (JP.format = sP, JP._useSRGBBuffer = JP.Ky()._getUseSRGBBuffer(!0, !JP.generateMipMaps), JP._gammaSpace = !0) : JP.format = AP.glInternalFormat, RP(AP.pixelWidth, AP.pixelHeight, JP.generateMipMaps, !0, (() => {
-            AP.uploadLevels(JP, JP.generateMipMaps)
-          }), AP.isInvalid)
-        } else if (jP.IsValid(PP)) {
-          new jP(JP.Ky())._uploadAsync(PP, JP, sP).then((() => {
-            RP(JP.width, JP.height, JP.generateMipMaps, !0, (() => {}), !1)
-          }), (PP => {
-            AP.e.Warn(`Failed to load KTX2 texture data: ${PP.message}`), RP(0, 0, !1, !1, (() => {}), !0)
+      loadData(ee, Qe, je, ae) {
+        if (Me.IsValid(ee)) {
+          Qe._invertVScale = !Qe.invertY;
+          const le = new Me(ee, 1),
+            ae = Ae(le.glInternalFormat);
+          null !== ae ? (Qe.format = ae, Qe._useSRGBBuffer = Qe.Dw()._getUseSRGBBuffer(!0, !Qe.generateMipMaps), Qe._gammaSpace = !0) : Qe.format = le.glInternalFormat, je(le.pixelWidth, le.pixelHeight, Qe.generateMipMaps, !0, (() => {
+            le.uploadLevels(Qe, Qe.generateMipMaps)
+          }), le.isInvalid)
+        } else if (ie.IsValid(ee)) {
+          new ie(Qe.Dw())._uploadAsync(ee, Qe, ae).then((() => {
+            je(Qe.width, Qe.height, Qe.generateMipMaps, !0, (() => {}), !1)
+          }), (ee => {
+            le.d.Warn(`Failed to load KTX2 texture data: ${ee.message}`), je(0, 0, !1, !1, (() => {}), !0)
           }))
-        } else AP.e.Error("texture missing KTX identifier"), RP(0, 0, !1, !1, (() => {}), !0)
+        } else le.d.Error("texture missing KTX identifier"), je(0, 0, !1, !1, (() => {}), !0)
       }
     }
   },
-  57909: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => fP
+  57658: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Me
     });
-    class AP {
-      constructor(PP) {
-        this._pendingActions = new Array, this._workerInfos = PP.map((PP => ({
-          workerPromise: Promise.resolve(PP),
+    class le {
+      constructor(ee) {
+        this._pendingActions = new Array, this._workerInfos = ee.map((ee => ({
+          workerPromise: Promise.resolve(ee),
           idle: !0
         })))
       }
       dispose() {
-        for (const PP of this._workerInfos) PP.workerPromise.then((PP => {
-          PP.terminate()
+        for (const ee of this._workerInfos) ee.workerPromise.then((ee => {
+          ee.terminate()
         }));
         this._workerInfos.length = 0, this._pendingActions.length = 0
       }
-      push(PP) {
-        this._executeOnIdleWorker(PP) || this._pendingActions.push(PP)
+      push(ee) {
+        this._executeOnIdleWorker(ee) || this._pendingActions.push(ee)
       }
-      _executeOnIdleWorker(PP) {
-        for (const JP of this._workerInfos)
-          if (JP.idle) return this._execute(JP, PP), !0;
+      _executeOnIdleWorker(ee) {
+        for (const Qe of this._workerInfos)
+          if (Qe.idle) return this._execute(Qe, ee), !0;
         return !1
       }
-      _execute(PP, JP) {
-        PP.idle = !1, PP.workerPromise.then((RP => {
-          JP(RP, (() => {
-            const JP = this._pendingActions.shift();
-            JP ? this._execute(PP, JP) : PP.idle = !0
+      _execute(ee, Qe) {
+        ee.idle = !1, ee.workerPromise.then((je => {
+          Qe(je, (() => {
+            const Qe = this._pendingActions.shift();
+            Qe ? this._execute(ee, Qe) : ee.idle = !0
           }))
         }))
       }
     }
-    class fP extends AP {
-      constructor(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fP.DefaultOptions;
-        super([]), this._maxWorkers = PP, this._createWorkerAsync = JP, this._options = RP
+    class Me extends le {
+      constructor(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Me.DefaultOptions;
+        super([]), this._maxWorkers = ee, this._createWorkerAsync = Qe, this._options = je
       }
-      push(PP) {
-        if (!this._executeOnIdleWorker(PP))
+      push(ee) {
+        if (!this._executeOnIdleWorker(ee))
           if (this._workerInfos.length < this._maxWorkers) {
-            const JP = {
+            const Qe = {
               workerPromise: this._createWorkerAsync(),
               idle: !1
             };
-            this._workerInfos.push(JP), this._execute(JP, PP)
-          } else this._pendingActions.push(PP)
+            this._workerInfos.push(Qe), this._execute(Qe, ee)
+          } else this._pendingActions.push(ee)
       }
-      _execute(PP, JP) {
-        PP.timeoutId && (clearTimeout(PP.timeoutId), delete PP.timeoutId), super._execute(PP, ((RP, AP) => {
-          JP(RP, (() => {
-            AP(), PP.idle && (PP.timeoutId = setTimeout((() => {
-              PP.workerPromise.then((PP => {
-                PP.terminate()
+      _execute(ee, Qe) {
+        ee.timeoutId && (clearTimeout(ee.timeoutId), delete ee.timeoutId), super._execute(ee, ((je, le) => {
+          Qe(je, (() => {
+            le(), ee.idle && (ee.timeoutId = setTimeout((() => {
+              ee.workerPromise.then((ee => {
+                ee.terminate()
               }));
-              const JP = this._workerInfos.indexOf(PP); - 1 !== JP && this._workerInfos.splice(JP, 1)
+              const Qe = this._workerInfos.indexOf(ee); - 1 !== Qe && this._workerInfos.splice(Qe, 1)
             }), this._options.idleTimeElapsedBeforeRelease))
           }))
         }))
       }
     }
-    fP.DefaultOptions = {
+    Me.DefaultOptions = {
       idleTimeElapsedBeforeRelease: 1e3
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

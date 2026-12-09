@@ -1,82 +1,82 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  8826: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      AdMobSdkAdaptor: () => hP
+  8774: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      AdMobSdkAdaptor: () => Ge
     });
-    var AP = RP(1635),
-      fP = RP(16),
-      sP = RP(6326),
-      SP = RP(2084),
-      GP = RP(2129),
-      lP = RP(886),
-      wP = RP(1828),
-      IP = RP(1835),
-      gP = RP(1830);
+    var le = je(1622),
+      Me = je(20),
+      ae = je(6330),
+      Re = je(2060),
+      ne = je(2086),
+      Ye = je(856),
+      re = je(1823),
+      oe = je(1834),
+      Ke = je(1832);
 
-    function jP(PP, JP, RP) {
+    function ie(ee, Qe, je) {
       try {
-        (0, IP.reportClientAnalyticsEvent)({
+        (0, oe.reportClientAnalyticsEvent)({
           type: "milestone",
-          milestone: PP,
-          durationMs: (0, gP.d)(JP, lP.W),
-          ...void 0 !== RP && {
-            elementValue: RP
+          milestone: ee,
+          durationMs: (0, Ke.c)(Qe, Ye.Q),
+          ...void 0 !== je && {
+            elementValue: je
           },
-          ...(0, wP.c)()
+          ...(0, re.b)()
         })
-      } catch (AP) {
-        console.error("App ad milestones failed:", AP)
+      } catch (le) {
+        console.error("App ad milestones failed:", le)
       }
     }
-    const vP = new Set(["busy", "unsupported", "notInApp"]);
-    const yP = [];
-    let zP = !1;
+    const Ae = new Set(["busy", "unsupported", "notInApp"]);
+    const we = [];
+    let fe = !1;
 
-    function pP(PP) {
-      const JP = yP.find((JP => JP.requestName === PP));
-      void 0 === JP || JP.opened || (JP.opened = !0, jP("app_ad_opened", performance.now() - JP.requestedAtMs))
+    function Ne(ee) {
+      const Qe = we.find((Qe => Qe.requestName === ee));
+      void 0 === Qe || Qe.opened || (Qe.opened = !0, ie("app_ad_opened", performance.now() - Qe.requestedAtMs))
     }
 
-    function xP(PP, JP, RP, AP, fP) {
-      const sP = performance.now();
+    function Pe(ee, Qe, je, le, Me) {
+      const ae = performance.now();
       queueMicrotask((() => {
-        ! function(PP, JP, RP, AP, fP, sP) {
-          jP("app_ad_requested", RP, PP), zP || (zP = !0, (0, SP.observeAppRequestProgress)(pP));
-          const lP = {
-            requestName: JP,
-            requestedAtMs: RP,
+        ! function(ee, Qe, je, le, Me, ae) {
+          ie("app_ad_requested", je, ee), fe || (fe = !0, (0, Re.observeAppRequestProgress)(Ne));
+          const Ye = {
+            requestName: Qe,
+            requestedAtMs: je,
             opened: !1
           };
-          yP.push(lP);
-          let wP = !1;
-          const IP = () => {
-            !wP && document.hidden && (wP = !0, jP("app_ad_hidden_proxy", performance.now() - RP))
+          we.push(Ye);
+          let re = !1;
+          const oe = () => {
+            !re && document.hidden && (re = !0, ie("app_ad_hidden_proxy", performance.now() - je))
           };
-          document.addEventListener("visibilitychange", IP);
-          let gP = "error";
-          AP.then((PP => {
-            gP = sP(PP), LP(lP, IP)
-          }), (PP => {
-            gP = function(PP) {
-              return PP instanceof GP.b ? "timeout" === PP.code ? "timeout" : vP.has(PP.code) ? "refused" : "error" : "error"
-            }(PP), LP(lP, IP)
-          })), fP.finally((() => {
-            jP("app_ad_closed", performance.now() - RP, gP)
+          document.addEventListener("visibilitychange", oe);
+          let Ke = "error";
+          le.then((ee => {
+            Ke = ae(ee), me(Ye, oe)
+          }), (ee => {
+            Ke = function(ee) {
+              return ee instanceof ne.e ? "timeout" === ee.code ? "timeout" : Ae.has(ee.code) ? "refused" : "error" : "error"
+            }(ee), me(Ye, oe)
+          })), Me.finally((() => {
+            ie("app_ad_closed", performance.now() - je, Ke)
           }))
-        }(PP, JP, sP, RP, AP, fP)
+        }(ee, Qe, ae, je, le, Me)
       }))
     }
 
-    function LP(PP, JP) {
-      document.removeEventListener("visibilitychange", JP), yP.splice(yP.indexOf(PP), 1)
+    function me(ee, Qe) {
+      document.removeEventListener("visibilitychange", Qe), we.splice(we.indexOf(ee), 1)
     }
-    var HP = RP(832),
-      ZP = RP(5670),
-      nP = RP(457),
-      DP = RP(2145);
-    const TP = {
+    var pe = je(799),
+      ce = je(5636),
+      ve = je(450),
+      Se = je(2107);
+    const he = {
       mobileAndroid: {
         banners: {
           leaderboard_1: "ca-app-pub-5991928098122027/7081016880",
@@ -102,99 +102,99 @@ export const modules = {
         interstitial: "ca-app-pub-5991928098122027/4405533493"
       }
     };
-    class hP extends AP.c {
-      constructor(PP) {
-        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.bannerFirstResponseSeen = new Set, this.fullScreenAdsInFlight = 0, this.adUnitIds = TP[PP], SP.appBridge.on("ads.bannerStatus", (PP => {
+    class Ge extends le.c {
+      constructor(ee) {
+        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.bannerFirstResponseSeen = new Set, this.fullScreenAdsInFlight = 0, this.adUnitIds = he[ee], Re.appBridge.on("ads.bannerStatus", (ee => {
           let {
-            placementId: JP,
-            shown: RP,
-            error: AP
-          } = PP;
-          const fP = !this.bannerFirstResponseSeen.has(JP);
-          this.bannerFirstResponseSeen.add(JP), fP ? ((0, DP.k)(RP), RP ? console.log(`AD ${JP}: AdMob banner loaded`) : console.warn(`AD ${JP}: AdMob banner failed to load: ${AP}`)) : RP || console.warn(`AD ${JP}: AdMob banner refresh failed: ${AP}`)
+            placementId: Qe,
+            shown: je,
+            error: le
+          } = ee;
+          const Me = !this.bannerFirstResponseSeen.has(Qe);
+          this.bannerFirstResponseSeen.add(Qe), Me ? ((0, Se.k)(je), je ? console.log(`AD ${Qe}: AdMob banner loaded`) : console.warn(`AD ${Qe}: AdMob banner failed to load: ${le}`)) : je || console.warn(`AD ${Qe}: AdMob banner refresh failed: ${le}`)
         }))
       }
       static async setup() {
-        const PP = "mobileIos" === HP.siteUsed ? "mobileIos" : "mobileAndroid";
-        return console.log(`AD: AdMobSDK initialised for ${PP}`), new hP(PP)
+        const ee = "mobileIos" === pe.siteUsed ? "mobileIos" : "mobileAndroid";
+        return console.log(`AD: AdMobSDK initialised for ${ee}`), new Ge(ee)
       }
-      muteGameDuring(PP) {
-        return this.fullScreenAdsInFlight++, fP.e.set({
+      muteGameDuring(ee) {
+        return this.fullScreenAdsInFlight++, Me.d.set({
           soundOnFromAd: !1
-        }), PP.finally((() => {
-          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (fP.e.set({
+        }), ee.finally((() => {
+          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (Me.d.set({
             soundOnFromAd: !0
-          }), sP.b.recoverAudio())
+          }), ae.c.recoverAudio())
         }))
       }
-      playRewarded(PP, JP) {
-        const RP = this.adUnitIds.rewarded,
-          AP = SP.appBridge.request("ads.showRewarded", {
-            placementId: RP
+      playRewarded(ee, Qe) {
+        const je = this.adUnitIds.rewarded,
+          le = Re.appBridge.request("ads.showRewarded", {
+            placementId: je
           });
-        xP("rewarded", "ads.showRewarded", AP, this.muteGameDuring(AP).then((RP => {
+        Pe("rewarded", "ads.showRewarded", le, this.muteGameDuring(le).then((je => {
           let {
-            rewarded: AP
-          } = RP;
-          AP ? PP() : JP()
-        }), (PP => {
-          console.warn(`AD ${RP}: AdMob rewarded failed:`, PP), JP()
-        })), (PP => {
+            rewarded: le
+          } = je;
+          le ? ee() : Qe()
+        }), (ee => {
+          console.warn(`AD ${je}: AdMob rewarded failed:`, ee), Qe()
+        })), (ee => {
           let {
-            rewarded: JP
-          } = PP;
-          return JP ? "rewarded" : "not_rewarded"
+            rewarded: Qe
+          } = ee;
+          return Qe ? "rewarded" : "not_rewarded"
         }))
       }
-      playVideoAd(PP, JP) {
-        const RP = this.adUnitIds.interstitial,
-          AP = SP.appBridge.request("ads.showInterstitial", {
-            placementId: RP
+      playVideoAd(ee, Qe) {
+        const je = this.adUnitIds.interstitial,
+          le = Re.appBridge.request("ads.showInterstitial", {
+            placementId: je
           });
-        xP(JP, "ads.showInterstitial", AP, this.muteGameDuring(AP).then((() => {
-          PP()
-        }), (JP => {
-          console.warn(`AD ${RP}: AdMob interstitial failed:`, JP), PP()
-        })), (PP => {
+        Pe(Qe, "ads.showInterstitial", le, this.muteGameDuring(le).then((() => {
+          ee()
+        }), (Qe => {
+          console.warn(`AD ${je}: AdMob interstitial failed:`, Qe), ee()
+        })), (ee => {
           let {
-            shown: JP
-          } = PP;
-          return JP ? "shown" : "not_shown"
+            shown: Qe
+          } = ee;
+          return Qe ? "shown" : "not_shown"
         }))
       }
-      renderBanner(PP) {
-        const JP = (0, ZP.e)(PP),
-          RP = this.adUnitIds.banners[JP];
-        if (void 0 === RP) return;
-        const AP = document.getElementById(PP.divId);
-        if (!AP) return void console.warn(`AD ${JP}: AdMob renderBanner called but div ${PP.divId} is not in DOM`);
-        const fP = AP.getBoundingClientRect(),
-          sP = window.innerWidth,
-          GP = window.innerHeight;
-        if (0 === sP || 0 === GP) return void console.warn(`AD ${JP}: AdMob renderBanner skipped \u2014 viewport has zero dimension`);
-        const lP = {
-          x1: nP.b.clamp(fP.left / sP * 100, 0, 100),
-          y1: nP.b.clamp(fP.top / GP * 100, 0, 100),
-          x2: nP.b.clamp(fP.right / sP * 100, 0, 100),
-          y2: nP.b.clamp(fP.bottom / GP * 100, 0, 100)
+      renderBanner(ee) {
+        const Qe = (0, ce.d)(ee),
+          je = this.adUnitIds.banners[Qe];
+        if (void 0 === je) return;
+        const le = document.getElementById(ee.divId);
+        if (!le) return void console.warn(`AD ${Qe}: AdMob renderBanner called but div ${ee.divId} is not in DOM`);
+        const Me = le.getBoundingClientRect(),
+          ae = window.innerWidth,
+          ne = window.innerHeight;
+        if (0 === ae || 0 === ne) return void console.warn(`AD ${Qe}: AdMob renderBanner skipped \u2014 viewport has zero dimension`);
+        const Ye = {
+          x1: ve.c.clamp(Me.left / ae * 100, 0, 100),
+          y1: ve.c.clamp(Me.top / ne * 100, 0, 100),
+          x2: ve.c.clamp(Me.right / ae * 100, 0, 100),
+          y2: ve.c.clamp(Me.bottom / ne * 100, 0, 100)
         };
-        this.bannerPlacementByBloxdId.set(JP, RP), console.log(`AD ${JP}: AdMob renderBanner placementId=${RP} box=`, lP), (0, DP.h)("site_sdk"), SP.appBridge.emit("ads.showBanner", {
-          placementId: RP,
-          ...lP
+        this.bannerPlacementByBloxdId.set(Qe, je), console.log(`AD ${Qe}: AdMob renderBanner placementId=${je} box=`, Ye), (0, Se.j)("site_sdk"), Re.appBridge.emit("ads.showBanner", {
+          placementId: je,
+          ...Ye
         })
       }
-      clearBanner(PP) {
-        const JP = (0, ZP.e)(PP),
-          RP = this.bannerPlacementByBloxdId.get(JP);
-        void 0 !== RP && (this.bannerPlacementByBloxdId.delete(JP), this.bannerFirstResponseSeen.delete(RP), console.log(`AD ${JP}: AdMob clearBanner placementId=${RP}`), SP.appBridge.emit("ads.hideBanner", {
-          placementId: RP
+      clearBanner(ee) {
+        const Qe = (0, ce.d)(ee),
+          je = this.bannerPlacementByBloxdId.get(Qe);
+        void 0 !== je && (this.bannerPlacementByBloxdId.delete(Qe), this.bannerFirstResponseSeen.delete(je), console.log(`AD ${Qe}: AdMob clearBanner placementId=${je}`), Re.appBridge.emit("ads.hideBanner", {
+          placementId: je
         }))
       }
-      canShowBloxdAd(PP) {
+      canShowBloxdAd(ee) {
         return !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

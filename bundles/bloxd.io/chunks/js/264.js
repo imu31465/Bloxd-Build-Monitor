@@ -1,330 +1,330 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  39385: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      WasmTextureWorker: () => LP
+  39304: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      WasmTextureWorker: () => me
     });
-    var AP = RP(759),
-      fP = RP(5357),
-      sP = RP(39393),
-      SP = RP.n(sP);
+    var le = je(718),
+      Me = je(5345),
+      ae = je(39308),
+      Re = je.n(ae);
 
-    function GP() {
-      return SP()('(()=>{var PP={d:(JP,RP)=>{for(var AP in RP)PP.o(RP,AP)&&!PP.o(JP,AP)&&Object.defineProperty(JP,AP,{enumerable:!0,get:RP[AP]})},o:(PP,JP)=>Object.prototype.hasOwnProperty.call(PP,JP),r:PP=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(PP,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(PP,"__esModule",{value:!0})}},JP={};PP.r(JP),PP.d(JP,{If:()=>RP,ES:()=>AP,default:()=>OP,initSync:()=>mP,BG:()=>fP});class RP{__destroy_into_raw(){const PP=this.__wbg_ptr;return this.__wbg_ptr=0,SP.unregister(this),PP}free(){const PP=this.__destroy_into_raw();YP.uy5i(PP,0)}As(PP){const JP=function(PP,JP){const RP=JP(1*PP.length,1)>>>0;return yP().set(PP,RP/1),iP=PP.length,RP}(PP,YP.Qcdk),RP=iP;return YP.ftZW(this.__wbg_ptr,JP,RP)>>>0}us(){const PP=YP.tsWe(this.__wbg_ptr);var JP=GP(PP[0],PP[1]).slice();return YP.qRIX(PP[0],4*PP[1],4),JP}TS(){let PP,JP;try{const RP=YP.gJ9P(this.__wbg_ptr);return PP=RP[0],JP=RP[1],IP(RP[0],RP[1])}finally{YP.qRIX(PP,JP,1)}}dj(){return YP.cW2c(this.__wbg_ptr)>>>0}oy(){return YP.ndwB(this.__wbg_ptr)>>>0}uy(){let PP,JP;try{const RP=YP.j465(this.__wbg_ptr);return PP=RP[0],JP=RP[1],IP(RP[0],RP[1])}finally{YP.qRIX(PP,JP,1)}}oz(){const PP=YP.Npy1(this.__wbg_ptr);var JP=GP(PP[0],PP[1]).slice();return YP.qRIX(PP[0],4*PP[1],4),JP}cz(){const PP=YP.E2Ib(this.__wbg_ptr);var JP,RP,AP=(JP=PP[0],RP=PP[1],JP>>>=0,wP().subarray(JP/8,JP/8+RP)).slice();return YP.qRIX(PP[0],8*PP[1],8),AP}uz(){return YP.pJyB(this.__wbg_ptr)>>>0}rp(PP){const JP=YP.R8K5(this.__wbg_ptr,PP);if(JP[1])throw HP(JP[0])}Xp(){YP.BOBk(this.__wbg_ptr)}Np(){YP.pLPu(this.__wbg_ptr)}Op(){const PP=YP.YfXC(this.__wbg_ptr);if(PP[1])throw HP(PP[0])}Fp(){return YP.XOMP(this.__wbg_ptr)>>>0}op(){const PP=YP.LZX4(this.__wbg_ptr);if(PP[1])throw HP(PP[0])}kp(PP,JP){const RP=YP.o3Fx(this.__wbg_ptr,PP,JP);if(RP[1])throw HP(RP[0])}qp(PP){let JP,RP;try{const sP=YP.skul(this.__wbg_ptr,PP);var AP=sP[0],fP=sP[1];if(sP[3])throw AP=0,fP=0,HP(sP[2]);return JP=AP,RP=fP,IP(AP,fP)}finally{YP.qRIX(JP,RP,1)}}ep(PP){return YP.eUL8(this.__wbg_ptr,PP)>>>0}dp(PP){return YP.iYCj(this.__wbg_ptr,PP)>>>0}ip(){const PP=YP.iTjp(this.__wbg_ptr);var JP=GP(PP[0],PP[1]).slice();return YP.qRIX(PP[0],4*PP[1],4),JP}Kp(){return 0!==YP.xlm7(this.__wbg_ptr)}constructor(PP,JP,RP,AP,fP,sP){const GP=LP(PP,YP.Qcdk,YP.q9n9),lP=iP,IP=xP(JP,YP.Qcdk),gP=iP,jP=function(PP,JP){const RP=JP(8*PP.length,8)>>>0;return wP().set(PP,RP/8),iP=PP.length,RP}(RP,YP.Qcdk),vP=iP,yP=xP(AP,YP.Qcdk),zP=iP,pP=xP(fP,YP.Qcdk),ZP=iP,nP=YP.biPt(GP,lP,IP,gP,jP,vP,yP,zP,pP,ZP,sP);if(nP[2])throw HP(nP[1]);return this.__wbg_ptr=nP[0],SP.register(this,this.__wbg_ptr,this),this}Bp(){let PP,JP;try{const RP=YP.CdeW(this.__wbg_ptr);return PP=RP[0],JP=RP[1],IP(RP[0],RP[1])}finally{YP.qRIX(PP,JP,1)}}Qp(PP,JP){const RP=LP(PP,YP.Qcdk,YP.q9n9),AP=iP,fP=xP(JP,YP.Qcdk),sP=iP,SP=YP.jyYw(this.__wbg_ptr,RP,AP,fP,sP);if(SP[1])throw HP(SP[0])}Cp(){return YP.o2Oy(this.__wbg_ptr)>>>0}Mp(){return YP.aISI(this.__wbg_ptr)>>>0}cp(){return YP.d5Op(this.__wbg_ptr)>>>0}mp(){return YP.YxYH(this.__wbg_ptr)>>>0}warnings(){let PP,JP;try{const RP=YP.HXBZ(this.__wbg_ptr);return PP=RP[0],JP=RP[1],IP(RP[0],RP[1])}finally{YP.qRIX(PP,JP,1)}}}function AP(PP,JP){const RP=LP(PP,YP.Qcdk,YP.q9n9),AP=iP,fP=YP.y8ST(RP,AP,JP);if(fP[1])throw HP(fP[0])}function fP(){YP.yui3()}function sP(){return{__proto__:null,QESl:{__proto__:null,FD4t:function(PP,JP){return function(PP){pP===zP.length&&zP.push(zP.length+1);const JP=pP;return pP=zP[JP],zP[JP]=PP,JP}(Error(IP(PP,JP)))},Cwwz:function(PP,JP){throw new Error(IP(PP,JP))},wV31:function(PP,JP){console.error(IP(PP,JP))}}}}Symbol.dispose&&(RP.prototype[Symbol.dispose]=RP.prototype.free);const SP="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((PP=>YP.uy5i(PP,1)));function GP(PP,JP){return PP>>>=0,jP().subarray(PP/4,PP/4+JP)}let lP=null;function wP(){return null!==lP&&0!==lP.byteLength||(lP=new Float64Array(YP.memory.buffer)),lP}function IP(PP,JP){return function(PP,JP){DP+=JP,DP>=nP&&(ZP=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),ZP.decode(),DP=JP);return ZP.decode(yP().subarray(PP,PP+JP))}(PP>>>0,JP)}let gP=null;function jP(){return null!==gP&&0!==gP.byteLength||(gP=new Uint32Array(YP.memory.buffer)),gP}let vP=null;function yP(){return null!==vP&&0!==vP.byteLength||(vP=new Uint8Array(YP.memory.buffer)),vP}let zP=new Array(1024).fill(void 0);zP.push(void 0,null,!0,!1);let pP=zP.length;function xP(PP,JP){const RP=JP(4*PP.length,4)>>>0;return jP().set(PP,RP/4),iP=PP.length,RP}function LP(PP,JP,RP){if(void 0===RP){const RP=TP.encode(PP),AP=JP(RP.length,1)>>>0;return yP().subarray(AP,AP+RP.length).set(RP),iP=RP.length,AP}let AP=PP.length,fP=JP(AP,1)>>>0;const sP=yP();let SP=0;for(;SP<AP;SP++){const JP=PP.charCodeAt(SP);if(JP>127)break;sP[fP+SP]=JP}if(SP!==AP){0!==SP&&(PP=PP.slice(SP)),fP=RP(fP,AP,AP=SP+3*PP.length,1)>>>0;const JP=yP().subarray(fP+SP,fP+AP);SP+=TP.encodeInto(PP,JP).written,fP=RP(fP,AP,SP,1)>>>0}return iP=SP,fP}function HP(PP){const JP=function(PP){return zP[PP]}(PP);return function(PP){PP<1028||(zP[PP]=pP,pP=PP)}(PP),JP}let ZP=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});ZP.decode();const nP=2146435072;let DP=0;const TP=new TextEncoder;"encodeInto"in TP||(TP.encodeInto=function(PP,JP){const RP=TP.encode(PP);return JP.set(RP),{read:PP.length,written:RP.length}});let hP,aP,YP,iP=0;function WP(PP,JP){return aP=PP,YP=PP.exports,hP=JP,lP=null,gP=null,vP=null,YP.Ea8U(),YP}function mP(PP){if(void 0!==YP)return YP;void 0!==PP&&(Object.getPrototypeOf(PP)===Object.prototype?({module:PP}=PP):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const JP=sP();PP instanceof WebAssembly.Module||(PP=new WebAssembly.Module(PP));return WP(new WebAssembly.Instance(PP,JP),PP)}async function OP(PP){if(void 0!==YP)return YP;void 0!==PP&&(Object.getPrototypeOf(PP)===Object.prototype?({module_or_path:PP}=PP):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const JP=sP();("string"===typeof PP||"function"===typeof Request&&PP instanceof Request||"function"===typeof URL&&PP instanceof URL)&&(PP=fetch(PP));const{instance:RP,module:AP}=await async function(PP,JP){if("function"===typeof Response&&PP instanceof Response){if(!PP.ok)throw new Error(`failed to fetch Wasm: ${PP.status} ${PP.statusText} fetching \'${PP.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(PP,JP)}catch(RP){if(!function(PP){switch(PP){case"basic":case"cors":case"default":return!0}return!1}(PP.type)||"application/wasm"===PP.headers.get("Content-Type"))throw RP;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",RP)}const AP=await PP.arrayBuffer();return await WebAssembly.instantiate(AP,JP)}{const RP=await WebAssembly.instantiate(PP,JP);return RP instanceof WebAssembly.Instance?{instance:RP,module:PP}:RP}}(await PP,JP);return WP(RP,AP)}let rP=null,XP=null;function oP(PP){if(null!==XP)throw XP;if(null===rP)try{const{memory:RP}=mP({module:PP});rP={wasm:JP,memory:RP}}catch(RP){throw XP=function(PP,JP){return new Error(`${PP}: ${JP instanceof Error?`${JP.name}: ${JP.message}`:String(JP)}`,{cause:JP})}("instantiate",RP),XP}return rP}function NP(PP){return PP instanceof Error?PP.message:String(PP)}const cP=0,FP=1,kP=2,qP=3,eP=4;Error;function dP(PP){return`the texture module didn\'t load (${NP(PP)})`}function KP(PP){return""===PP?[]:PP.split("\\0")}const BP=self;let QP=null,CP=null,MP=cP,UP=0;function tP(PP){const JP=performance.now();var RP,AP;(PP!==MP||JP-UP>=1e3)&&(MP=PP,UP=JP,BP.postMessage({type:"progress",stage:PP,wasmBytes:null!==(RP=null===(AP=CP)||void 0===AP?void 0:AP.buffer.byteLength)&&void 0!==RP?RP:0}))}const{FileReaderSync:bP}=self;function VP(PP){return(new bP).readAsDataURL(new Blob([PP],{type:"image/png"}))}function EP(PP,JP){BP.postMessage({type:"sheet",sheet:PP,pixels:JP},[JP.buffer])}function uP(PP){let JP;tP(FP);try{JP=oP(PP.module)}catch(SP){return void BP.postMessage({type:"failed",reason:dP(SP),moduleLoad:!0})}CP=JP.memory,tP(kP);const{assets:RP,layerCap:AP,warnings:fP,generator:sP}=function(PP,JP,RP,AP,fP,sP,SP){var GP;const{wasm:lP,memory:wP}=PP,{strings:IP,blocks:gP,numbers:jP,index:vP,armour:yP}=JP,zP=new lP.If(IP,gP,jP,vP,yP,RP),pP=AP.sources.map((PP=>(null===sP||void 0===sP||sP(kP),zP.As(PP)))),xP=new Uint32Array(2*AP.sourceOfName.length);for(const[iP,WP]of AP.sourceOfName.entries())xP[2*iP]=iP,xP[2*iP+1]=pP[WP];zP.Qp(AP.names,xP),null===sP||void 0===sP||sP(qP),zP.kp(fP,null!==(GP=null===SP||void 0===SP?void 0:SP.layers)&&void 0!==GP?GP:0),null===sP||void 0===sP||sP(eP);const LP={};for(const[iP,WP]of KP(zP.Bp()).entries())null===sP||void 0===sP||sP(eP),LP[WP]=zP.qp(iP);const HP={},ZP=zP.us(),nP=new Map;for(const[iP,WP]of KP(zP.TS()).entries()){const PP=ZP[iP];nP.has(PP)||(null===sP||void 0===sP||sP(eP),nP.set(PP,zP.qp(PP))),HP[WP]=nP.get(PP)}zP.Xp();const DP=Array.from(zP.ip()),TP=[],hP=[],aP=(PP,JP)=>new Uint8ClampedArray(wP.buffer,PP,JP).slice();if(SP){for(let PP=0;PP<DP.length;PP++)null===sP||void 0===sP||sP(eP),zP.rp(PP),zP.Op(),TP.push(SP.dataUrl(new Uint8Array(wP.buffer,zP.cp(),zP.Mp()))),SP.onSheet(PP,aP(zP.mp(),zP.Cp()));zP.Np()}const YP=zP.Fp();for(let iP=YP;iP<YP+zP.oy();iP++)null===sP||void 0===sP||sP(eP),TP.push(zP.qp(iP)),hP.push(aP(zP.dp(iP),zP.ep(iP)));return{assets:{rotatedBlockTextures:LP,animatedBlockTextures:HP,blockAtlasArr:TP,blockAtlasPixels:hP,armourAtlas:zP.qp(zP.dj()),imagesPerAtlas:DP,blockAtlasWidth:zP.uz()},layerCap:zP.Kp()?fP:0,warnings:zP.warnings(),generator:zP}}(JP,PP.inputs,PP.isDefaultPack,{sources:PP.sources,names:PP.names,sourceOfName:PP.sourceOfName},PP.maxLayerWidth,tP,PP.sheetLayers>0?{layers:PP.sheetLayers,onSheet:EP,dataUrl:VP}:void 0);QP=sP,BP.postMessage({type:"required",assets:RP,layerCap:AP,warnings:fP},RP.blockAtlasPixels.map((PP=>PP.buffer)))}self.onmessageerror=()=>{BP.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=PP=>{let{data:JP}=PP;try{"required"===JP.type?uP(JP):function(){if(!QP)throw new Error("No required assets to follow");const{colours:PP,warnings:JP}=function(PP){return PP.op(),{colours:{blocks:PP.uy(),counts:PP.oz(),values:PP.cz()},warnings:PP.warnings()}}(QP);BP.postMessage({type:"optional",...PP,warnings:JP},[PP.counts.buffer,PP.values.buffer])}()}catch(RP){const PP=NP(RP),JP=RP instanceof WebAssembly.RuntimeError?`wasm trapped (${PP})`:PP;BP.postMessage({type:"failed",reason:JP,stack:RP instanceof Error?RP.stack:void 0})}}})();', "Worker", void 0, RP.p + "generation.worker.2ef87359.worker.js")
+    function ne() {
+      return Re()('(()=>{var ee={d:(Qe,je)=>{for(var le in je)ee.o(je,le)&&!ee.o(Qe,le)&&Object.defineProperty(Qe,le,{enumerable:!0,get:je[le]})},o:(ee,Qe)=>Object.prototype.hasOwnProperty.call(ee,Qe),r:ee=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(ee,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(ee,"__esModule",{value:!0})}},Qe={};ee.r(Qe),ee.d(Qe,{re:()=>je,Lo:()=>le,default:()=>Le,initSync:()=>ze,Do:()=>Me});class je{__destroy_into_raw(){const ee=this.__wbg_ptr;return this.__wbg_ptr=0,Re.unregister(this),ee}free(){const ee=this.__destroy_into_raw();ge.X0Cb(ee,0)}we(ee){const Qe=function(ee,Qe){const je=Qe(1*ee.length,1)>>>0;return we().set(ee,je/1),te=ee.length,je}(ee,ge.EfKY),je=te;return ge.XKYN(this.__wbg_ptr,Qe,je)>>>0}me(){const ee=ge.VyLY(this.__wbg_ptr);var Qe=ne(ee[0],ee[1]).slice();return ge.GJce(ee[0],4*ee[1],4),Qe}We(){let ee,Qe;try{const je=ge.H83e(this.__wbg_ptr);return ee=je[0],Qe=je[1],oe(je[0],je[1])}finally{ge.GJce(ee,Qe,1)}}In(){return ge.ckjQ(this.__wbg_ptr)>>>0}On(){return ge.N2Xn(this.__wbg_ptr)>>>0}io(){let ee,Qe;try{const je=ge.fDcF(this.__wbg_ptr);return ee=je[0],Qe=je[1],oe(je[0],je[1])}finally{ge.GJce(ee,Qe,1)}}So(){const ee=ge.rEDy(this.__wbg_ptr);var Qe=ne(ee[0],ee[1]).slice();return ge.GJce(ee[0],4*ee[1],4),Qe}To(){const ee=ge.xMXA(this.__wbg_ptr);var Qe,je,le=(Qe=ee[0],je=ee[1],Qe>>>=0,re().subarray(Qe/8,Qe/8+je)).slice();return ge.GJce(ee[0],8*ee[1],8),le}do(){return ge.QCRJ(this.__wbg_ptr)>>>0}JN(ee){const Qe=ge.IPKp(this.__wbg_ptr,ee);if(Qe[1])throw pe(Qe[0])}WN(){ge.QncS(this.__wbg_ptr)}yN(){ge.YumO(this.__wbg_ptr)}qN(){const ee=ge.jLLE(this.__wbg_ptr);if(ee[1])throw pe(ee[0])}HN(){return ge.Ak0d(this.__wbg_ptr)>>>0}CN(){const ee=ge.nAlT(this.__wbg_ptr);if(ee[1])throw pe(ee[0])}sN(ee,Qe){const je=ge.KmvZ(this.__wbg_ptr,ee,Qe);if(je[1])throw pe(je[0])}bN(ee){let Qe,je;try{const ae=ge.MpaV(this.__wbg_ptr,ee);var le=ae[0],Me=ae[1];if(ae[3])throw le=0,Me=0,pe(ae[2]);return Qe=le,je=Me,oe(le,Me)}finally{ge.GJce(Qe,je,1)}}dN(ee){return ge.hEpJ(this.__wbg_ptr,ee)>>>0}kN(ee){return ge.pZnI(this.__wbg_ptr,ee)>>>0}di(){const ee=ge.UsZF(this.__wbg_ptr);var Qe=ne(ee[0],ee[1]).slice();return ge.GJce(ee[0],4*ee[1],4),Qe}ON(){return 0!==ge.cGWu(this.__wbg_ptr)}constructor(ee,Qe,je,le,Me,ae){const ne=me(ee,ge.EfKY,ge.N3hl),Ye=te,oe=Pe(Qe,ge.EfKY),Ke=te,ie=function(ee,Qe){const je=Qe(8*ee.length,8)>>>0;return re().set(ee,je/8),te=ee.length,je}(je,ge.EfKY),Ae=te,we=Pe(le,ge.EfKY),fe=te,Ne=Pe(Me,ge.EfKY),ce=te,ve=ge.Lt74(ne,Ye,oe,Ke,ie,Ae,we,fe,Ne,ce,ae);if(ve[2])throw pe(ve[1]);return this.__wbg_ptr=ve[0],Re.register(this,this.__wbg_ptr,this),this}XN(){let ee,Qe;try{const je=ge.q3IZ(this.__wbg_ptr);return ee=je[0],Qe=je[1],oe(je[0],je[1])}finally{ge.GJce(ee,Qe,1)}}xN(ee,Qe){const je=me(ee,ge.EfKY,ge.N3hl),le=te,Me=Pe(Qe,ge.EfKY),ae=te,Re=ge.dVMC(this.__wbg_ptr,je,le,Me,ae);if(Re[1])throw pe(Re[0])}EN(){return ge.woSz(this.__wbg_ptr)>>>0}VN(){return ge.lppi(this.__wbg_ptr)>>>0}IN(){return ge.JKIv(this.__wbg_ptr)>>>0}If(){return ge.t6h5(this.__wbg_ptr)>>>0}warnings(){let ee,Qe;try{const je=ge.msll(this.__wbg_ptr);return ee=je[0],Qe=je[1],oe(je[0],je[1])}finally{ge.GJce(ee,Qe,1)}}}function le(ee,Qe){const je=me(ee,ge.EfKY,ge.N3hl),le=te,Me=ge.YzjU(je,le,Qe);if(Me[1])throw pe(Me[0])}function Me(){ge.pmg6()}function ae(){return{__proto__:null,Itd4:{__proto__:null,j9f0:function(ee,Qe){return function(ee){Ne===fe.length&&fe.push(fe.length+1);const Qe=Ne;return Ne=fe[Qe],fe[Qe]=ee,Qe}(Error(oe(ee,Qe)))},qzFv:function(ee,Qe){throw new Error(oe(ee,Qe))},TFEi:function(ee,Qe){console.error(oe(ee,Qe))}}}}Symbol.dispose&&(je.prototype[Symbol.dispose]=je.prototype.free);const Re="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((ee=>ge.X0Cb(ee,1)));function ne(ee,Qe){return ee>>>=0,ie().subarray(ee/4,ee/4+Qe)}let Ye=null;function re(){return null!==Ye&&0!==Ye.byteLength||(Ye=new Float64Array(ge.memory.buffer)),Ye}function oe(ee,Qe){return function(ee,Qe){Se+=Qe,Se>=ve&&(ce=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),ce.decode(),Se=Qe);return ce.decode(we().subarray(ee,ee+Qe))}(ee>>>0,Qe)}let Ke=null;function ie(){return null!==Ke&&0!==Ke.byteLength||(Ke=new Uint32Array(ge.memory.buffer)),Ke}let Ae=null;function we(){return null!==Ae&&0!==Ae.byteLength||(Ae=new Uint8Array(ge.memory.buffer)),Ae}let fe=new Array(1024).fill(void 0);fe.push(void 0,null,!0,!1);let Ne=fe.length;function Pe(ee,Qe){const je=Qe(4*ee.length,4)>>>0;return ie().set(ee,je/4),te=ee.length,je}function me(ee,Qe,je){if(void 0===je){const je=he.encode(ee),le=Qe(je.length,1)>>>0;return we().subarray(le,le+je.length).set(je),te=je.length,le}let le=ee.length,Me=Qe(le,1)>>>0;const ae=we();let Re=0;for(;Re<le;Re++){const Qe=ee.charCodeAt(Re);if(Qe>127)break;ae[Me+Re]=Qe}if(Re!==le){0!==Re&&(ee=ee.slice(Re)),Me=je(Me,le,le=Re+3*ee.length,1)>>>0;const Qe=we().subarray(Me+Re,Me+le);Re+=he.encodeInto(ee,Qe).written,Me=je(Me,le,Re,1)>>>0}return te=Re,Me}function pe(ee){const Qe=function(ee){return fe[ee]}(ee);return function(ee){ee<1028||(fe[ee]=Ne,Ne=ee)}(ee),Qe}let ce=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});ce.decode();const ve=2146435072;let Se=0;const he=new TextEncoder;"encodeInto"in he||(he.encodeInto=function(ee,Qe){const je=he.encode(ee);return Qe.set(je),{read:ee.length,written:je.length}});let Ge,Fe,ge,te=0;function Be(ee,Qe){return Fe=ee,ge=ee.exports,Ge=Qe,Ye=null,Ke=null,Ae=null,ge.B2Fi(),ge}function ze(ee){if(void 0!==ge)return ge;void 0!==ee&&(Object.getPrototypeOf(ee)===Object.prototype?({module:ee}=ee):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const Qe=ae();ee instanceof WebAssembly.Module||(ee=new WebAssembly.Module(ee));return Be(new WebAssembly.Instance(ee,Qe),ee)}async function Le(ee){if(void 0!==ge)return ge;void 0!==ee&&(Object.getPrototypeOf(ee)===Object.prototype?({module_or_path:ee}=ee):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const Qe=ae();("string"===typeof ee||"function"===typeof Request&&ee instanceof Request||"function"===typeof URL&&ee instanceof URL)&&(ee=fetch(ee));const{instance:je,module:le}=await async function(ee,Qe){if("function"===typeof Response&&ee instanceof Response){if(!ee.ok)throw new Error(`failed to fetch Wasm: ${ee.status} ${ee.statusText} fetching \'${ee.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(ee,Qe)}catch(je){if(!function(ee){switch(ee){case"basic":case"cors":case"default":return!0}return!1}(ee.type)||"application/wasm"===ee.headers.get("Content-Type"))throw je;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",je)}const le=await ee.arrayBuffer();return await WebAssembly.instantiate(le,Qe)}{const je=await WebAssembly.instantiate(ee,Qe);return je instanceof WebAssembly.Instance?{instance:je,module:ee}:je}}(await ee,Qe);return Be(je,le)}let Te=null,Ue=null;function qe(ee){if(null!==Ue)throw Ue;if(null===Te)try{const{memory:je}=ze({module:ee});Te={wasm:Qe,memory:je}}catch(je){throw Ue=function(ee,Qe){return new Error(`${ee}: ${Qe instanceof Error?`${Qe.name}: ${Qe.message}`:String(Qe)}`,{cause:Qe})}("instantiate",je),Ue}return Te}function Je(ee){return ee instanceof Error?ee.message:String(ee)}const We=0,Ce=1,ye=2,Ie=3,He=4;Error;function se(ee){return`the texture module didn\'t load (${Je(ee)})`}function be(ee){return""===ee?[]:ee.split("\\0")}const de=self;let ke=null,Oe=null,Xe=We,xe=0;function Ee(ee){const Qe=performance.now();var je,le;(ee!==Xe||Qe-xe>=1e3)&&(Xe=ee,xe=Qe,de.postMessage({type:"progress",stage:ee,wasmBytes:null!==(je=null===(le=Oe)||void 0===le?void 0:le.buffer.byteLength)&&void 0!==je?je:0}))}const{FileReaderSync:Ve}=self;function ue(ee){return(new Ve).readAsDataURL(new Blob([ee],{type:"image/png"}))}function Ze(ee,Qe){de.postMessage({type:"sheet",sheet:ee,pixels:Qe},[Qe.buffer])}function De(ee){let Qe;Ee(Ce);try{Qe=qe(ee.module)}catch(Re){return void de.postMessage({type:"failed",reason:se(Re),moduleLoad:!0})}Oe=Qe.memory,Ee(ye);const{assets:je,layerCap:le,warnings:Me,generator:ae}=function(ee,Qe,je,le,Me,ae,Re){var ne;const{wasm:Ye,memory:re}=ee,{strings:oe,blocks:Ke,numbers:ie,index:Ae,armour:we}=Qe,fe=new Ye.re(oe,Ke,ie,Ae,we,je),Ne=le.sources.map((ee=>(null===ae||void 0===ae||ae(ye),fe.we(ee)))),Pe=new Uint32Array(2*le.sourceOfName.length);for(const[te,Be]of le.sourceOfName.entries())Pe[2*te]=te,Pe[2*te+1]=Ne[Be];fe.xN(le.names,Pe),null===ae||void 0===ae||ae(Ie),fe.sN(Me,null!==(ne=null===Re||void 0===Re?void 0:Re.layers)&&void 0!==ne?ne:0),null===ae||void 0===ae||ae(He);const me={};for(const[te,Be]of be(fe.XN()).entries())null===ae||void 0===ae||ae(He),me[Be]=fe.bN(te);const pe={},ce=fe.me(),ve=new Map;for(const[te,Be]of be(fe.We()).entries()){const ee=ce[te];ve.has(ee)||(null===ae||void 0===ae||ae(He),ve.set(ee,fe.bN(ee))),pe[Be]=ve.get(ee)}fe.WN();const Se=Array.from(fe.di()),he=[],Ge=[],Fe=(ee,Qe)=>new Uint8ClampedArray(re.buffer,ee,Qe).slice();if(Re){for(let ee=0;ee<Se.length;ee++)null===ae||void 0===ae||ae(He),fe.JN(ee),fe.qN(),he.push(Re.dataUrl(new Uint8Array(re.buffer,fe.IN(),fe.VN()))),Re.onSheet(ee,Fe(fe.If(),fe.EN()));fe.yN()}const ge=fe.HN();for(let te=ge;te<ge+fe.On();te++)null===ae||void 0===ae||ae(He),he.push(fe.bN(te)),Ge.push(Fe(fe.kN(te),fe.dN(te)));return{assets:{rotatedBlockTextures:me,animatedBlockTextures:pe,blockAtlasArr:he,blockAtlasPixels:Ge,armourAtlas:fe.bN(fe.In()),imagesPerAtlas:Se,blockAtlasWidth:fe.do()},layerCap:fe.ON()?Me:0,warnings:fe.warnings(),generator:fe}}(Qe,ee.inputs,ee.isDefaultPack,{sources:ee.sources,names:ee.names,sourceOfName:ee.sourceOfName},ee.maxLayerWidth,Ee,ee.sheetLayers>0?{layers:ee.sheetLayers,onSheet:Ze,dataUrl:ue}:void 0);ke=ae,de.postMessage({type:"required",assets:je,layerCap:le,warnings:Me},je.blockAtlasPixels.map((ee=>ee.buffer)))}self.onmessageerror=()=>{de.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=ee=>{let{data:Qe}=ee;try{"required"===Qe.type?De(Qe):function(){if(!ke)throw new Error("No required assets to follow");const{colours:ee,warnings:Qe}=function(ee){return ee.CN(),{colours:{blocks:ee.io(),counts:ee.So(),values:ee.To()},warnings:ee.warnings()}}(ke);de.postMessage({type:"optional",...ee,warnings:Qe},[ee.counts.buffer,ee.values.buffer])}()}catch(je){const ee=Je(je),Qe=je instanceof WebAssembly.RuntimeError?`wasm trapped (${ee})`:ee;de.postMessage({type:"failed",reason:Qe,stack:je instanceof Error?je.stack:void 0})}}})();', "Worker", void 0, je.p + "generation.worker.ab2869bc.worker.js")
     }
-    var lP = RP(39397),
-      wP = RP(5386),
-      IP = RP(5402),
-      gP = RP(5398),
-      jP = RP(5366);
+    var Ye = je(39311),
+      re = je(5372),
+      oe = je(5386),
+      Ke = je(5378),
+      ie = je(5350);
 
-    function vP(PP) {
-      return "" === PP ? [] : PP.split("\0")
-    }
-
-    function yP(PP) {
-      if ("" !== PP)
-        for (const JP of PP.split("\n")) console.error(JP)
+    function Ae(ee) {
+      return "" === ee ? [] : ee.split("\0")
     }
 
-    function zP(PP, JP) {
-      return async function(PP, JP) {
-        const RP = Object.keys(PP),
-          AP = [],
-          fP = new Map,
-          sP = new Uint32Array(RP.length);
-        for (const [SP, GP] of RP.entries()) {
+    function we(ee) {
+      if ("" !== ee)
+        for (const Qe of ee.split("\n")) console.error(Qe)
+    }
+
+    function fe(ee, Qe) {
+      return async function(ee, Qe) {
+        const je = Object.keys(ee),
+          le = [],
+          Me = new Map,
+          ae = new Uint32Array(je.length);
+        for (const [Re, ne] of je.entries()) {
           const {
-            url: JP
-          } = PP[GP];
-          fP.has(JP) || (fP.set(JP, AP.length), AP.push(JP)), sP[SP] = fP.get(JP)
+            url: Qe
+          } = ee[ne];
+          Me.has(Qe) || (Me.set(Qe, le.length), le.push(Qe)), ae[Re] = Me.get(Qe)
         }
         return {
-          sources: await JP(AP),
-          names: RP.join("\0"),
-          sourceOfName: sP
+          sources: await Qe(le),
+          names: je.join("\0"),
+          sourceOfName: ae
         }
-      }(PP, (async PP => {
-        const RP = await async function(PP, JP) {
-          const RP = new AbortController,
-            AP = () => {
-              RP.abort()
+      }(ee, (async ee => {
+        const je = await async function(ee, Qe) {
+          const je = new AbortController,
+            le = () => {
+              je.abort()
             };
-          JP.addEventListener("abort", AP);
+          Qe.addEventListener("abort", le);
           try {
-            const JP = await Promise.all(PP.map((async PP => {
+            const Qe = await Promise.all(ee.map((async ee => {
               try {
-                const JP = await fetch(PP, {
-                  signal: RP.signal
+                const Qe = await fetch(ee, {
+                  signal: je.signal
                 });
-                if (!JP.ok) throw new Error(`HTTP ${JP.status}`);
-                return [PP, await JP.blob()]
-              } catch (JP) {
-                throw RP.abort(), new IP.k(IP.j.Fetch, `fetching ${PP} failed: ${(0,gP.d)(JP)}`)
+                if (!Qe.ok) throw new Error(`HTTP ${Qe.status}`);
+                return [ee, await Qe.blob()]
+              } catch (Qe) {
+                throw je.abort(), new oe.t(oe.p.Fetch, `fetching ${ee} failed: ${(0,Ke.f)(Qe)}`)
               }
             })));
-            return new Map(JP)
+            return new Map(Qe)
           } finally {
-            JP.removeEventListener("abort", AP)
+            Qe.removeEventListener("abort", le)
           }
-        }(PP.filter((PP => !PP.startsWith("data:"))), JP);
-        return Promise.all(PP.map((PP => {
-          var JP;
-          return (0, jP.f)(null !== (JP = RP.get(PP)) && void 0 !== JP ? JP : PP)
+        }(ee.filter((ee => !ee.startsWith("data:"))), Qe);
+        return Promise.all(ee.map((ee => {
+          var Qe;
+          return (0, ie.h)(null !== (Qe = je.get(ee)) && void 0 !== Qe ? Qe : ee)
         })))
       }))
     }
 
-    function pP(PP, JP) {
-      const RP = IP.k.from(PP, JP ? IP.j.Optional : IP.j.Error);
-      return RP.code !== IP.j.Fetch && RP.code !== IP.j.Error && (0, wP.e)(RP.message), RP
+    function Ne(ee, Qe) {
+      const je = oe.t.from(ee, Qe ? oe.p.Optional : oe.p.Error);
+      return je.code !== oe.p.Fetch && je.code !== oe.p.Error && (0, re.f)(je.message), je
     }
 
-    function xP(PP) {
-      return PP.message ? new Error(`the texture worker failed: ${PP.message}`) : new IP.k(IP.j.Load, "the texture worker failed to start")
+    function Pe(ee) {
+      return ee.message ? new Error(`the texture worker failed: ${ee.message}`) : new oe.t(oe.p.Load, "the texture worker failed to start")
     }
-    class LP {
-      constructor(PP) {
-        this.worker = PP, this.failure = void 0, this.abandonStep = null, PP.addEventListener("error", (PP => {
-          PP.preventDefault(), this.failure ??= xP(PP)
+    class me {
+      constructor(ee) {
+        this.worker = ee, this.failure = void 0, this.abandonStep = null, ee.addEventListener("error", (ee => {
+          ee.preventDefault(), this.failure ??= Pe(ee)
         }))
       }
-      static async generateRequired(PP, JP, RP, sP) {
-        let SP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : IP.c,
-          wP = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        const jP = (0, lP.o)();
-        if (null !== jP) throw pP(new IP.k(IP.j.Load, jP), !1);
-        let vP;
-        const xP = new AbortController;
+      static async generateRequired(ee, Qe, je, ae) {
+        let Re = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : oe.e,
+          re = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const ie = (0, Ye.j)();
+        if (null !== ie) throw Ne(new oe.t(oe.p.Load, ie), !1);
+        let Ae;
+        const Pe = new AbortController;
         try {
-          vP = new LP(function() {
+          Ae = new me(function() {
             try {
-              return new GP
-            } catch (PP) {
-              throw new IP.k(IP.j.Load, `the texture worker failed to start: ${(0,gP.d)(PP)}`)
+              return new ne
+            } catch (ee) {
+              throw new oe.t(oe.p.Load, `the texture worker failed to start: ${(0,Ke.f)(ee)}`)
             }
           }());
-          const jP = (0, lP.c)().catch((PP => {
-              throw new IP.k(IP.j.Load, function(PP) {
-                return `the texture module didn't load (${(0,gP.d)(PP)})`
-              }(PP))
+          const ie = (0, Ye.b)().catch((ee => {
+              throw new oe.t(oe.p.Load, function(ee) {
+                return `the texture module didn't load (${(0,Ke.f)(ee)})`
+              }(ee))
             })),
-            pP = (async () => {
-              const sP = function(PP, JP, RP) {
-                const AP = [],
-                  fP = new Map,
-                  sP = PP => {
-                    let JP = fP.get(PP);
-                    return void 0 === JP && (JP = AP.length, AP.push(PP), fP.set(PP, JP)), JP
+            Ne = (async () => {
+              const ae = function(ee, Qe, je) {
+                const le = [],
+                  Me = new Map,
+                  ae = ee => {
+                    let Qe = Me.get(ee);
+                    return void 0 === Qe && (Qe = le.length, le.push(ee), Me.set(ee, Qe)), Qe
                   },
-                  SP = [],
-                  GP = [],
-                  lP = new Map,
-                  wP = (PP, JP) => {
-                    const RP = "object" === typeof PP && null !== PP && "animTextures" in PP ? PP.animTextures : void 0;
-                    if (!Array.isArray(RP) || !RP.every((PP => "string" === typeof PP))) throw new Error(`Block ${JP} has textureInfo the encoding doesn't cover`);
-                    SP.push(RP.length, ...RP.map(sP))
+                  Re = [],
+                  ne = [],
+                  Ye = new Map,
+                  re = (ee, Qe) => {
+                    const je = "object" === typeof ee && null !== ee && "animTextures" in ee ? ee.animTextures : void 0;
+                    if (!Array.isArray(je) || !je.every((ee => "string" === typeof ee))) throw new Error(`Block ${Qe} has textureInfo the encoding doesn't cover`);
+                    Re.push(je.length, ...je.map(ae))
                   };
-                let IP = 0;
-                for (const vP in PP) {
-                  const JP = PP[vP];
-                  SP.push(sP(vP));
-                  const RP = (JP.transTex ? 1 : 0) | (JP.Tv ? 2 : 0) | (JP.particlesIgnoreBlack ? 4 : 0),
-                    AP = "string" === typeof JP.itemTexture ? sP(JP.itemTexture) : 4294967295,
-                    fP = `${RP},${AP}`,
-                    gP = JP.textureInfo,
-                    jP = lP.get(gP);
-                  if ((null === jP || void 0 === jP ? void 0 : jP.fields) !== fP)
-                    if (lP.set(gP, {
-                        entry: IP++,
-                        fields: fP
-                      }), SP.push(1, RP, AP), "string" === typeof gP) SP.push(1, sP(gP));
-                    else if (Array.isArray(gP)) {
-                    SP.push(3, gP.length);
-                    for (const PP of gP) "string" === typeof PP ? SP.push(0, sP(PP)) : "number" === typeof PP ? (SP.push(2, GP.length), GP.push(PP)) : (SP.push(1), wP(PP, vP))
-                  } else gP ? (SP.push(2), wP(gP, vP)) : SP.push(0);
-                  else SP.push(0, jP.entry), IP++
+                let oe = 0;
+                for (const Ae in ee) {
+                  const Qe = ee[Ae];
+                  Re.push(ae(Ae));
+                  const je = (Qe.transTex ? 1 : 0) | (Qe.HA ? 2 : 0) | (Qe.particlesIgnoreBlack ? 4 : 0),
+                    le = "string" === typeof Qe.itemTexture ? ae(Qe.itemTexture) : 4294967295,
+                    Me = `${je},${le}`,
+                    Ke = Qe.textureInfo,
+                    ie = Ye.get(Ke);
+                  if ((null === ie || void 0 === ie ? void 0 : ie.fields) !== Me)
+                    if (Ye.set(Ke, {
+                        entry: oe++,
+                        fields: Me
+                      }), Re.push(1, je, le), "string" === typeof Ke) Re.push(1, ae(Ke));
+                    else if (Array.isArray(Ke)) {
+                    Re.push(3, Ke.length);
+                    for (const ee of Ke) "string" === typeof ee ? Re.push(0, ae(ee)) : "number" === typeof ee ? (Re.push(2, ne.length), ne.push(ee)) : (Re.push(1), re(ee, Ae))
+                  } else Ke ? (Re.push(2), re(Ke, Ae)) : Re.push(0);
+                  else Re.push(0, ie.entry), oe++
                 }
-                const gP = [];
-                for (const vP in JP) gP.push(sP(vP), JP[vP]);
-                const jP = new Uint32Array(RP.map(sP));
+                const Ke = [];
+                for (const Ae in Qe) Ke.push(ae(Ae), Qe[Ae]);
+                const ie = new Uint32Array(je.map(ae));
                 return {
-                  strings: AP.join("\0"),
-                  blocks: new Uint32Array(SP),
-                  numbers: new Float64Array(GP),
-                  index: new Uint32Array(gP),
-                  armour: jP
+                  strings: le.join("\0"),
+                  blocks: new Uint32Array(Re),
+                  numbers: new Float64Array(ne),
+                  index: new Uint32Array(Ke),
+                  armour: ie
                 }
-              }(PP, JP, AP.d.map(fP.g));
+              }(ee, Qe, le.e.map(Me.k));
               return {
-                inputs: sP,
-                sources: await zP(RP, xP.signal)
+                inputs: ae,
+                sources: await fe(je, Pe.signal)
               }
             })(),
-            [HP, {
-              inputs: ZP,
-              sources: nP
-            }] = await Promise.all([jP, pP]),
-            DP = [ZP.blocks.buffer, ZP.numbers.buffer, ZP.index.buffer, ZP.armour.buffer, nP.sourceOfName.buffer];
-          for (const PP of nP.sources) DP.push(PP.buffer);
-          const TP = [],
+            [pe, {
+              inputs: ce,
+              sources: ve
+            }] = await Promise.all([ie, Ne]),
+            Se = [ce.blocks.buffer, ce.numbers.buffer, ce.index.buffer, ce.armour.buffer, ve.sourceOfName.buffer];
+          for (const ee of ve.sources) Se.push(ee.buffer);
+          const he = [],
             {
-              assets: hP,
-              layerCap: aP,
-              warnings: YP
-            } = await vP.request({
+              assets: Ge,
+              layerCap: Fe,
+              warnings: ge
+            } = await Ae.request({
               type: "required",
-              module: HP,
-              inputs: ZP,
-              isDefaultPack: sP,
-              maxLayerWidth: SP,
-              sheetLayers: wP,
-              ...nP
-            }, DP, ((PP, JP) => {
-              TP[PP] = JP
+              module: pe,
+              inputs: ce,
+              isDefaultPack: ae,
+              maxLayerWidth: Re,
+              sheetLayers: re,
+              ...ve
+            }, Se, ((ee, Qe) => {
+              he[ee] = Qe
             }));
-          return wP > 0 && (hP.blockAtlasPixels = function(PP, JP) {
-            const RP = [];
-            for (let AP = 0; AP < JP; AP++) {
-              const fP = PP[AP];
-              if (void 0 === fP) throw new Error(`the texture worker's sheet ${AP} of ${JP} didn't arrive`);
-              RP.push(fP)
+          return re > 0 && (Ge.blockAtlasPixels = function(ee, Qe) {
+            const je = [];
+            for (let le = 0; le < Qe; le++) {
+              const Me = ee[le];
+              if (void 0 === Me) throw new Error(`the texture worker's sheet ${le} of ${Qe} didn't arrive`);
+              je.push(Me)
             }
-            return RP
-          }(TP, hP.imagesPerAtlas.length)), yP(YP), {
-            assets: hP,
-            layerCap: aP,
-            worker: vP
+            return je
+          }(he, Ge.imagesPerAtlas.length)), we(ge), {
+            assets: Ge,
+            layerCap: Fe,
+            worker: Ae
           }
-        } catch (ZP) {
-          var HP;
-          throw xP.abort(), null === (HP = vP) || void 0 === HP || HP.terminate(), pP(ZP, !1)
+        } catch (ce) {
+          var pe;
+          throw Pe.abort(), null === (pe = Ae) || void 0 === pe || pe.terminate(), Ne(ce, !1)
         }
       }
       async generateOptional() {
-        let PP;
+        let ee;
         try {
-          PP = await this.request({
+          ee = await this.request({
             type: "optional"
           }, [])
-        } catch (JP) {
-          throw pP(JP, !0)
+        } catch (Qe) {
+          throw Ne(Qe, !0)
         } finally {
           this.terminate()
         }
-        return yP(PP.warnings),
-          function(PP) {
+        return we(ee.warnings),
+          function(ee) {
             let {
-              blocks: JP,
-              counts: RP,
-              values: AP
-            } = PP;
-            const fP = {};
-            let sP = 0;
-            for (const [SP, GP] of vP(JP).entries()) {
-              const PP = [];
-              for (let JP = 0; JP < RP[SP]; JP++, sP += 3) PP.push([AP[sP], AP[sP + 1], AP[sP + 2]]);
-              fP[GP] = PP
+              blocks: Qe,
+              counts: je,
+              values: le
+            } = ee;
+            const Me = {};
+            let ae = 0;
+            for (const [Re, ne] of Ae(Qe).entries()) {
+              const ee = [];
+              for (let Qe = 0; Qe < je[Re]; Qe++, ae += 3) ee.push([le[ae], le[ae + 1], le[ae + 2]]);
+              Me[ne] = ee
             }
-            return fP
-          }(PP)
+            return Me
+          }(ee)
       }
       terminate() {
-        var PP;
-        this.worker.terminate(), null === (PP = this.abandonStep) || void 0 === PP || PP.call(this)
+        var ee;
+        this.worker.terminate(), null === (ee = this.abandonStep) || void 0 === ee || ee.call(this)
       }
-      request(PP, JP, RP) {
-        return new Promise(((AP, fP) => {
-          if (void 0 !== this.failure) return void fP(this.failure);
-          let sP = IP.n.None,
-            SP = 0,
-            GP = null;
-          const lP = () => {
-            var PP;
-            null === (PP = GP) || void 0 === PP || PP.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
+      request(ee, Qe, je) {
+        return new Promise(((le, Me) => {
+          if (void 0 !== this.failure) return void Me(this.failure);
+          let ae = oe.v.None,
+            Re = 0,
+            ne = null;
+          const Ye = () => {
+            var ee;
+            null === (ee = ne) || void 0 === ee || ee.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
           };
           this.abandonStep = () => {
-            lP(), fP(new Error("the texture worker was terminated"))
-          }, this.worker.onmessage = JP => {
+            Ye(), Me(new Error("the texture worker was terminated"))
+          }, this.worker.onmessage = Qe => {
             let {
-              data: wP
-            } = JP;
-            var gP;
-            if ("progress" === wP.type) return sP = wP.stage, SP = wP.wasmBytes, void(null === (gP = GP) || void 0 === gP || gP.restart(sP === IP.n.Generating ? IP.g : IP.i));
-            "sheet" === wP.type && RP ? RP(wP.sheet, wP.pixels) : (lP(), "failed" === wP.type ? fP(wP.moduleLoad ? new IP.k(IP.j.Load, wP.reason) : function(PP, JP) {
+              data: re
+            } = Qe;
+            var Ke;
+            if ("progress" === re.type) return ae = re.stage, Re = re.wasmBytes, void(null === (Ke = ne) || void 0 === Ke || Ke.restart(ae === oe.v.Generating ? oe.h : oe.l));
+            "sheet" === re.type && je ? je(re.sheet, re.pixels) : (Ye(), "failed" === re.type ? Me(re.moduleLoad ? new oe.t(oe.p.Load, re.reason) : function(ee, Qe) {
               let {
-                reason: RP,
-                stack: AP
-              } = PP;
-              const fP = new Error(HP(RP, JP));
-              void 0 !== AP && (fP.stack = AP);
-              return fP
-            }(wP, SP)) : wP.type !== PP.type ? fP(new Error(`the texture worker answered ${wP.type} to ${PP.type}`)) : AP(wP))
-          }, this.worker.onerror = PP => {
-            lP(), fP(xP(PP))
+                reason: je,
+                stack: le
+              } = ee;
+              const Me = new Error(pe(je, Qe));
+              void 0 !== le && (Me.stack = le);
+              return Me
+            }(re, Re)) : re.type !== ee.type ? Me(new Error(`the texture worker answered ${re.type} to ${ee.type}`)) : le(re))
+          }, this.worker.onerror = ee => {
+            Ye(), Me(Pe(ee))
           }, this.worker.onmessageerror = () => {
-            lP(), fP(new Error("the texture worker's answer couldn't be read"))
+            Ye(), Me(new Error("the texture worker's answer couldn't be read"))
           };
           try {
-            this.worker.postMessage(PP, JP), GP = (0, IP.p)((() => {
-              lP();
-              const JP = new IP.k("required" === PP.type ? `${IP.j.Stalled}${sP}` : IP.j.Optional, HP("the texture worker stopped responding", SP));
-              fP(JP)
+            this.worker.postMessage(ee, Qe), ne = (0, oe.y)((() => {
+              Ye();
+              const Qe = new oe.t("required" === ee.type ? `${oe.p.Stalled}${ae}` : oe.p.Optional, pe("the texture worker stopped responding", Re));
+              Me(Qe)
             }))
-          } catch (wP) {
-            lP(), fP(wP)
+          } catch (re) {
+            Ye(), Me(re)
           }
         }))
       }
     }
 
-    function HP(PP, JP) {
-      return JP > 0 ? `${PP}, its module's memory ${Math.round(JP/2**20)} MiB` : PP
+    function pe(ee, Qe) {
+      return Qe > 0 ? `${ee}, its module's memory ${Math.round(Qe/2**20)} MiB` : ee
     }
   },
-  39411: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP,
-      h: () => fP,
-      k: () => sP,
-      o: () => SP
+  39329: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => le,
+      e: () => Me,
+      g: () => ae,
+      j: () => Re
     });
-    const AP = 1024,
-      fP = 1024 * AP;
+    const le = 1024,
+      Me = 1024 * le;
 
-    function sP(PP) {
-      return 2 ** Math.floor(Math.log2(Math.max(1, PP / fP)))
+    function ae(ee) {
+      return 2 ** Math.floor(Math.log2(Math.max(1, ee / Me)))
     }
 
-    function SP(PP) {
-      return (PP / fP).toFixed(1)
+    function Re(ee) {
+      return (ee / Me).toFixed(1)
     }
   },
-  39393: PP => {
-    PP.exports = function(PP, JP, RP, AP) {
-      var fP = self || window;
+  39308: ee => {
+    ee.exports = function(ee, Qe, je, le) {
+      var Me = self || window;
       try {
         try {
-          var sP;
+          var ae;
           try {
-            sP = new fP.Blob([PP])
-          } catch (wP) {
-            (sP = new(fP.BlobBuilder || fP.WebKitBlobBuilder || fP.MozBlobBuilder || fP.MSBlobBuilder)).append(PP), sP = sP.getBlob()
+            ae = new Me.Blob([ee])
+          } catch (re) {
+            (ae = new(Me.BlobBuilder || Me.WebKitBlobBuilder || Me.MozBlobBuilder || Me.MSBlobBuilder)).append(ee), ae = ae.getBlob()
           }
-          var SP = fP.URL || fP.webkitURL,
-            GP = SP.createObjectURL(sP),
-            lP = new fP[JP](GP, RP);
-          return SP.revokeObjectURL(GP), lP
-        } catch (wP) {
-          return new fP[JP]("data:application/javascript,".concat(encodeURIComponent(PP)), RP)
+          var Re = Me.URL || Me.webkitURL,
+            ne = Re.createObjectURL(ae),
+            Ye = new Me[Qe](ne, je);
+          return Re.revokeObjectURL(ne), Ye
+        } catch (re) {
+          return new Me[Qe]("data:application/javascript,".concat(encodeURIComponent(ee)), je)
         }
-      } catch (wP) {
-        if (!AP) throw Error("Inline worker is not supported");
-        return new fP[JP](AP, RP)
+      } catch (re) {
+        if (!le) throw Error("Inline worker is not supported");
+        return new Me[Qe](le, je)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

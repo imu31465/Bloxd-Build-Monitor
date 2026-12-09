@@ -1,55 +1,55 @@
 export const id = 242;
 export const ids = [241, 242];
 export const modules = {
-  36947: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  36959: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => le
     });
-    const AP = new Set(["chunkBorders"])
+    const le = new Set(["chunkBorders"])
   },
-  36940: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      ALL_DEV_TOOLS: () => SP,
-      coreDevTools: () => wP,
-      devTools: () => lP
+  36955: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      ALL_DEV_TOOLS: () => Re,
+      coreDevTools: () => re,
+      devTools: () => Ye
     });
-    var AP = RP(1054),
-      fP = RP(1554),
-      sP = RP(36947);
-    const SP = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function GP() {
+    var le = je(1019),
+      Me = je(1532),
+      ae = je(36959);
+    const Re = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function ne() {
       const {
-        noaDevTools: PP
-      } = await RP.e(304).then((() => RP(45569)));
-      return PP
+        noaDevTools: ee
+      } = await je.e(304).then((() => je(45481)));
+      return ee
     }
-    const lP = new class {
+    const Ye = new class {
         constructor() {
-          this.loadHost = GP, this.tools = SP
+          this.loadHost = ne, this.tools = Re
         }
-        setHost(PP) {
-          this.tools = null === PP ? SP : PP.tools, this.loadHost = null === PP ? GP : async () => PP
+        setHost(ee) {
+          this.tools = null === ee ? Re : ee.tools, this.loadHost = null === ee ? ne : async () => ee
         }
-        supports(PP) {
-          return this.tools.has(PP)
+        supports(ee) {
+          return this.tools.has(ee)
         }
-        async downloadScene(PP, JP) {
-          const RP = await this.loadHost();
-          await RP.downloadScene(PP, JP)
+        async downloadScene(ee, Qe) {
+          const je = await this.loadHost();
+          await je.downloadScene(ee, Qe)
         }
-        async setAmbientLightIntensity(PP) {
-          const JP = await this.loadHost();
-          await JP.setAmbientLightIntensity(PP)
+        async setAmbientLightIntensity(ee) {
+          const Qe = await this.loadHost();
+          await Qe.setAmbientLightIntensity(ee)
         }
-        async capturePhoto(PP, JP, RP) {
-          return (await this.loadHost()).capturePhoto(PP, JP, RP)
+        async capturePhoto(ee, Qe, je) {
+          return (await this.loadHost()).capturePhoto(ee, Qe, je)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      wP = {
-        tools: sP.e,
+      re = {
+        tools: ae.d,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -63,10 +63,10 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    AP.B && lP.setHost(wP), (0, fP.M)((() => {
-      lP.setHost(wP)
+    le.t && Ye.setHost(re), (0, Me.W)((() => {
+      Ye.setHost(re)
     }))
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

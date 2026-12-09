@@ -1,68 +1,68 @@
 export const id = 713;
 export const ids = [713];
 export const modules = {
-  58581: (PP, JP, RP) => {
-    function AP(PP) {
-      return Math.floor(PP / 8)
+  58321: (ee, Qe, je) => {
+    function le(ee) {
+      return Math.floor(ee / 8)
     }
 
-    function fP(PP) {
-      return 1 << PP % 8
+    function Me(ee) {
+      return 1 << ee % 8
     }
-    RP.d(JP, {
-      OptimizeIndices: () => SP
+    je.d(Qe, {
+      OptimizeIndices: () => Re
     });
-    class sP {
-      constructor(PP) {
-        this.size = PP, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+    class ae {
+      constructor(ee) {
+        this.size = ee, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
       }
-      get(PP) {
-        if (PP >= this.size) throw new RangeError("Bit index out of range");
-        const JP = AP(PP),
-          RP = fP(PP);
-        return 0 !== (this._byteArray[JP] & RP)
+      get(ee) {
+        if (ee >= this.size) throw new RangeError("Bit index out of range");
+        const Qe = le(ee),
+          je = Me(ee);
+        return 0 !== (this._byteArray[Qe] & je)
       }
-      set(PP, JP) {
-        if (PP >= this.size) throw new RangeError("Bit index out of range");
-        const RP = AP(PP),
-          sP = fP(PP);
-        JP ? this._byteArray[RP] |= sP : this._byteArray[RP] &= ~sP
+      set(ee, Qe) {
+        if (ee >= this.size) throw new RangeError("Bit index out of range");
+        const je = le(ee),
+          ae = Me(ee);
+        Qe ? this._byteArray[je] |= ae : this._byteArray[je] &= ~ae
       }
     }
 
-    function SP(PP) {
-      const JP = [],
-        RP = PP.length / 3;
-      for (let sP = 0; sP < RP; sP++) JP.push([PP[3 * sP], PP[3 * sP + 1], PP[3 * sP + 2]]);
-      const AP = new Map;
-      for (let sP = 0; sP < JP.length; sP++) {
-        const PP = JP[sP];
-        for (const JP of PP) {
-          let PP = AP.get(JP);
-          PP || AP.set(JP, PP = []), PP.push(sP)
+    function Re(ee) {
+      const Qe = [],
+        je = ee.length / 3;
+      for (let ae = 0; ae < je; ae++) Qe.push([ee[3 * ae], ee[3 * ae + 1], ee[3 * ae + 2]]);
+      const le = new Map;
+      for (let ae = 0; ae < Qe.length; ae++) {
+        const ee = Qe[ae];
+        for (const Qe of ee) {
+          let ee = le.get(Qe);
+          ee || le.set(Qe, ee = []), ee.push(ae)
         }
       }
-      const fP = new sP(RP),
-        SP = [],
-        GP = PP => {
-          const RP = [PP];
-          for (; RP.length > 0;) {
-            const PP = RP.pop();
-            if (!fP.get(PP)) {
-              fP.set(PP, !0), SP.push(JP[PP]);
-              for (const sP of JP[PP]) {
-                const PP = AP.get(sP);
-                if (!PP) return;
-                for (const JP of PP) fP.get(JP) || RP.push(JP)
+      const Me = new ae(je),
+        Re = [],
+        ne = ee => {
+          const je = [ee];
+          for (; je.length > 0;) {
+            const ee = je.pop();
+            if (!Me.get(ee)) {
+              Me.set(ee, !0), Re.push(Qe[ee]);
+              for (const ae of Qe[ee]) {
+                const ee = le.get(ae);
+                if (!ee) return;
+                for (const Qe of ee) Me.get(Qe) || je.push(Qe)
               }
             }
           }
         };
-      for (let sP = 0; sP < RP; sP++) fP.get(sP) || GP(sP);
-      let lP = 0;
-      for (const sP of SP) PP[lP++] = sP[0], PP[lP++] = sP[1], PP[lP++] = sP[2]
+      for (let ae = 0; ae < je; ae++) Me.get(ae) || ne(ae);
+      let Ye = 0;
+      for (const ae of Re) ee[Ye++] = ae[0], ee[Ye++] = ae[1], ee[Ye++] = ae[2]
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

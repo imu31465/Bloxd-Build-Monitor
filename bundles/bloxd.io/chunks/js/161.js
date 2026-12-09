@@ -1,135 +1,135 @@
 export const id = 161;
 export const ids = [161, 241, 242];
 export const modules = {
-  37100: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => sP
+  37097: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ae
     });
-    var AP = RP(457),
-      fP = RP(37107);
+    var le = je(450),
+      Me = je(37105);
 
-    function sP(PP, JP, RP) {
-      const sP = Object.entries(JP).sort(((PP, JP) => JP[1] - PP[1])),
-        SP = (0, AP.Eb)(PP);
-      SP.push(PP ? "\n\n" : "\n");
-      for (const [fP, yP] of sP) {
-        var GP, lP, wP;
-        const PP = null !== (GP = null === RP || void 0 === RP || null === (lP = RP[fP]) || void 0 === lP ? void 0 : lP.icon) && void 0 !== GP ? GP : `${fP} Enchantment`;
-        SP.push({
-          icon: PP,
+    function ae(ee, Qe, je) {
+      const ae = Object.entries(Qe).sort(((ee, Qe) => Qe[1] - ee[1])),
+        Re = (0, le.Bb)(ee);
+      Re.push(ee ? "\n\n" : "\n");
+      for (const [Me, we] of ae) {
+        var ne, Ye, re;
+        const ee = null !== (ne = null === je || void 0 === je || null === (Ye = je[Me]) || void 0 === Ye ? void 0 : Ye.icon) && void 0 !== ne ? ne : `${Me} Enchantment`;
+        Re.push({
+          icon: ee,
           style: {
             fontSize: "1.5rem"
           }
-        }), SP.push({
-          str: `${fP} ${null!==(wP=(0,AP.W)(yP))&&void 0!==wP?wP:yP}\n`
+        }), Re.push({
+          str: `${Me} ${null!==(re=(0,le.T)(we))&&void 0!==re?re:we}\n`
         })
       }
-      SP.push({
+      Re.push({
         str: "\n"
       });
-      for (const [AP, yP] of sP) {
-        var IP, gP, jP, vP;
-        const PP = null !== (IP = null === RP || void 0 === RP || null === (gP = RP[AP]) || void 0 === gP ? void 0 : gP.icon) && void 0 !== IP ? IP : `${AP} Enchantment`,
-          JP = null !== (jP = null === RP || void 0 === RP || null === (vP = RP[AP]) || void 0 === vP ? void 0 : vP.description) && void 0 !== jP ? jP : (0, fP.j)(AP);
-        SP.push({
-          icon: PP,
+      for (const [le, we] of ae) {
+        var oe, Ke, ie, Ae;
+        const ee = null !== (oe = null === je || void 0 === je || null === (Ke = je[le]) || void 0 === Ke ? void 0 : Ke.icon) && void 0 !== oe ? oe : `${le} Enchantment`,
+          Qe = null !== (ie = null === je || void 0 === je || null === (Ae = je[le]) || void 0 === Ae ? void 0 : Ae.description) && void 0 !== ie ? ie : (0, Me.l)(le);
+        Re.push({
+          icon: ee,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), SP.push({
-          str: JP,
+        }), Re.push({
+          str: Qe,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), SP.push({
+        }), Re.push({
           str: "\n"
         })
       }
-      return SP
+      return Re
     }
   },
-  37110: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => wP,
-      f: () => LP,
-      i: () => pP,
-      k: () => lP,
-      o: () => xP,
-      p: () => IP,
-      r: () => jP,
-      s: () => zP,
-      u: () => gP
+  37111: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => re,
+      g: () => me,
+      j: () => Ne,
+      l: () => Ye,
+      o: () => Pe,
+      r: () => oe,
+      s: () => ie,
+      u: () => fe,
+      y: () => Ke
     });
-    var AP = RP(445),
-      fP = RP(766),
-      sP = RP(457),
-      SP = RP(3578),
-      GP = RP(37100);
+    var le = je(439),
+      Me = je(735),
+      ae = je(450),
+      Re = je(3588),
+      ne = je(37097);
 
-    function lP(PP, JP) {
-      var RP;
+    function Ye(ee, Qe) {
+      var je;
       let {
-        player: AP,
-        chestOrCreative: fP
-      } = PP;
-      var sP;
-      return JP < AP.length ? null !== (sP = AP[JP]) && void 0 !== sP ? sP : null : null !== (RP = fP[JP - AP.length]) && void 0 !== RP ? RP : null
+        player: le,
+        chestOrCreative: Me
+      } = ee;
+      var ae;
+      return Qe < le.length ? null !== (ae = le[Qe]) && void 0 !== ae ? ae : null : null !== (je = Me[Qe - le.length]) && void 0 !== je ? je : null
     }
 
-    function wP(PP) {
-      var JP;
-      return null !== (JP = PP.amount) && void 0 !== JP ? JP : 0
+    function re(ee) {
+      var Qe;
+      return null !== (Qe = ee.amount) && void 0 !== Qe ? Qe : 0
     }
 
-    function IP(PP) {
-      return 0 === PP.button || void 0 === PP.button
+    function oe(ee) {
+      return 0 === ee.button || void 0 === ee.button
     }
 
-    function gP(PP) {
-      return !!PP.shiftKey
+    function Ke(ee) {
+      return !!ee.shiftKey
     }
 
-    function jP(PP) {
-      return "touches" in PP || "touch" === PP.pointerType || "pen" === PP.pointerType
+    function ie(ee) {
+      return "touches" in ee || "touch" === ee.pointerType || "pen" === ee.pointerType
     }
-    const vP = new Set,
-      yP = 50;
+    const Ae = new Set,
+      we = 50;
 
-    function zP(PP, JP) {
-      var RP;
-      const AP = null === (RP = PP[JP]) || void 0 === RP ? void 0 : RP.displayName;
-      return (0, fP.J)(AP) ? "string" !== typeof JP ? "" : (!vP.has(JP) && vP.size < yP && (vP.add(JP), console.warn(`No item called "${JP}", so its hover shows the name as given`)), JP) : AP
+    function fe(ee, Qe) {
+      var je;
+      const le = null === (je = ee[Qe]) || void 0 === je ? void 0 : je.displayName;
+      return (0, Me.F)(le) ? "string" !== typeof Qe ? "" : (!Ae.has(Qe) && Ae.size < we && (Ae.add(Qe), console.warn(`No item called "${Qe}", so its hover shows the name as given`)), Qe) : le
     }
 
-    function pP(PP, JP, RP) {
-      var lP, wP, IP, gP, jP, vP, yP, pP, xP, LP, HP, ZP, nP, DP;
-      const TP = PP.attributes,
-        hP = null !== (lP = null === (wP = JP[PP.name]) || void 0 === wP ? void 0 : wP.rootName) && void 0 !== lP ? lP : PP.name,
-        aP = null !== (IP = null !== (gP = TP.customDisplayName) && void 0 !== gP ? gP : null === (jP = JP[PP.name]) || void 0 === jP ? void 0 : jP.displayName) && void 0 !== IP ? IP : zP(JP, hP);
-      let YP = aP;
-      const iP = null === (vP = TP.customAttributes) || void 0 === vP ? void 0 : vP.enchantmentTier;
-      iP && (YP = (0, sP.Eb)(aP, {
-        colour: sP.wb[iP]
+    function Ne(ee, Qe, je) {
+      var Ye, re, oe, Ke, ie, Ae, we, Ne, Pe, me, pe, ce, ve, Se;
+      const he = ee.attributes,
+        Ge = null !== (Ye = null === (re = Qe[ee.name]) || void 0 === re ? void 0 : re.rootName) && void 0 !== Ye ? Ye : ee.name,
+        Fe = null !== (oe = null !== (Ke = he.customDisplayName) && void 0 !== Ke ? Ke : null === (ie = Qe[ee.name]) || void 0 === ie ? void 0 : ie.displayName) && void 0 !== oe ? oe : fe(Qe, Ge);
+      let ge = Fe;
+      const te = null === (Ae = he.customAttributes) || void 0 === Ae ? void 0 : Ae.enchantmentTier;
+      te && (ge = (0, ae.Bb)(Fe, {
+        colour: ae.ub[te]
       }));
-      const WP = null !== (yP = null !== (pP = null !== (xP = function(PP, JP) {
-        var RP;
-        if (void 0 === PP || null !== (RP = JP.customAttributes) && void 0 !== RP && RP.author) return PP;
-        const fP = (0, AP.nc)(PP);
-        return fP.every((PP => "string" === typeof PP)) ? PP : fP.map((PP => "string" === typeof PP ? PP : {
-          icon: PP.icon,
+      const Be = null !== (we = null !== (Ne = null !== (Pe = function(ee, Qe) {
+        var je;
+        if (void 0 === ee || null !== (je = Qe.customAttributes) && void 0 !== je && je.author) return ee;
+        const Me = (0, le.ec)(ee);
+        return Me.every((ee => "string" === typeof ee)) ? ee : Me.map((ee => "string" === typeof ee ? ee : {
+          icon: ee.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(TP.customDescription, TP)) && void 0 !== xP ? xP : null === (LP = JP[PP.name]) || void 0 === LP ? void 0 : LP.description) && void 0 !== pP ? pP : null === (HP = JP[hP]) || void 0 === HP ? void 0 : HP.description) && void 0 !== yP ? yP : "";
-      let mP = WP;
-      if (null !== (ZP = TP.customAttributes) && void 0 !== ZP && ZP.enchantments) mP = (0, GP.c)(WP, TP.customAttributes.enchantments, TP.customAttributes.enchantmentData);
-      else if (RP[hP]) mP = (0, sP.Eb)(WP), mP.push({
+      }(he.customDescription, he)) && void 0 !== Pe ? Pe : null === (me = Qe[ee.name]) || void 0 === me ? void 0 : me.description) && void 0 !== Ne ? Ne : null === (pe = Qe[Ge]) || void 0 === pe ? void 0 : pe.description) && void 0 !== we ? we : "";
+      let ze = Be;
+      if (null !== (ce = he.customAttributes) && void 0 !== ce && ce.enchantments) ze = (0, ne.e)(Be, he.customAttributes.enchantments, he.customAttributes.enchantmentData);
+      else if (je[Ge]) ze = (0, ae.Bb)(Be), ze.push({
         str: "\n"
-      }), mP.push({
+      }), ze.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -137,913 +137,913 @@ export const modules = {
           opacity: .4
         }
       });
-      else if (null !== (nP = TP.customAttributes) && void 0 !== nP && nP.mobSettings) {
-        var OP, rP;
-        const PP = TP.customAttributes.mobSettings;
-        var XP, oP;
-        if (mP = [], (0, fP.J)(TP.customAttributes.health) || (mP.push({
+      else if (null !== (ve = he.customAttributes) && void 0 !== ve && ve.mobSettings) {
+        var Le, Te;
+        const ee = he.customAttributes.mobSettings;
+        var Ue, qe;
+        if (ze = [], (0, Me.F)(he.customAttributes.health) || (ze.push({
             str: "\n"
-          }), mP.push({
+          }), ze.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), mP.push({
+          }), ze.push({
             str: " "
-          }), mP.push({
-            str: TP.customAttributes.health.toString()
-          }), (0, fP.J)(PP.maxHealth) || (mP.push({
+          }), ze.push({
+            str: he.customAttributes.health.toString()
+          }), (0, Me.F)(ee.maxHealth) || (ze.push({
             str: "/"
-          }), mP.push({
-            str: PP.maxHealth.toString()
-          }))), !(0, fP.J)(PP.attackDamage) && PP.attackDamage > 0 && (mP.push({
+          }), ze.push({
+            str: ee.maxHealth.toString()
+          }))), !(0, Me.F)(ee.attackDamage) && ee.attackDamage > 0 && (ze.push({
             str: "\n"
-          }), mP.push({
+          }), ze.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), mP.push({
+          }), ze.push({
             str: " "
-          }), mP.push({
-            str: PP.attackDamage.toString()
-          })), !(0, fP.J)(PP.secondaryAttackDamage) && PP.secondaryAttackDamage > 0 && (mP.push({
+          }), ze.push({
+            str: ee.attackDamage.toString()
+          })), !(0, Me.F)(ee.secondaryAttackDamage) && ee.secondaryAttackDamage > 0 && (ze.push({
             str: "\n"
-          }), mP.push({
+          }), ze.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), mP.push({
+          }), ze.push({
             str: " "
-          }), mP.push({
-            str: PP.secondaryAttackDamage.toString()
-          })), (0, fP.J)(PP.baseRunningSpeed) || (mP.push({
+          }), ze.push({
+            str: ee.secondaryAttackDamage.toString()
+          })), (0, Me.F)(ee.baseRunningSpeed) || (ze.push({
             str: "\n"
-          }), mP.push({
+          }), ze.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), mP.push({
+          }), ze.push({
             str: " "
-          }), mP.push({
-            str: PP.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === PP.metaInfo) mP.push({
+          }), ze.push({
+            str: ee.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === ee.metaInfo) ze.push({
           str: "\n"
-        }), mP.push({
+        }), ze.push({
           str: {
             translationKey: "general:has"
           }
-        }), mP.push({
+        }), ze.push({
           str: " "
-        }), mP.push({
-          icon: null !== (XP = null === (oP = PP.tameInfo) || void 0 === oP ? void 0 : oP.saddleItemName) && void 0 !== XP ? XP : "Saddle",
+        }), ze.push({
+          icon: null !== (Ue = null === (qe = ee.tameInfo) || void 0 === qe ? void 0 : qe.saddleItemName) && void 0 !== Ue ? Ue : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (mP.push({
+        if (ze.push({
             str: "\n"
-          }), mP.push({
+          }), ze.push({
             str: "\n"
-          }), PP.petInfo && null !== (OP = PP.tameInfo) && void 0 !== OP && OP.supportsFriendship) {
-          const JP = SP.e.getIconsFromFriendshipPoints(PP.petInfo.friendshipPoints);
-          for (const PP of JP) mP.push({
-            icon: PP,
+          }), ee.petInfo && null !== (Le = ee.tameInfo) && void 0 !== Le && Le.supportsFriendship) {
+          const Qe = Re.d.getIconsFromFriendshipPoints(ee.petInfo.friendshipPoints);
+          for (const ee of Qe) ze.push({
+            icon: ee,
             style: {
               fontSize: "1.5em"
             }
           });
-          mP.push({
+          ze.push({
             str: "\n"
           });
-          const RP = SP.e.getMobHungerLevel(PP.petInfo.lastFedAt);
-          for (const PP of SP.e.hungerLevelIcons[RP]) mP.push({
-            icon: PP,
+          const je = Re.d.getMobHungerLevel(ee.petInfo.lastFedAt);
+          for (const ee of Re.d.hungerLevelIcons[je]) ze.push({
+            icon: ee,
             style: {
               fontSize: "1.5em"
             }
           });
-          mP.push({
+          ze.push({
             str: " "
-          }), mP.push({
-            str: SP.e.hungerLevelTranslations[RP],
+          }), ze.push({
+            str: Re.d.hungerLevelTranslations[je],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (PP.tameInfo && null !== (rP = PP.tameInfo) && void 0 !== rP && rP.supportsFriendship) {
-          var NP, cP;
-          let JP = null !== (NP = PP.tameInfo.likedFoods) && void 0 !== NP ? NP : [];
-          mP.push({
+        if (ee.tameInfo && null !== (Te = ee.tameInfo) && void 0 !== Te && Te.supportsFriendship) {
+          var Je, We;
+          let Qe = null !== (Je = ee.tameInfo.likedFoods) && void 0 !== Je ? Je : [];
+          ze.push({
             str: "\n"
-          }), mP.push({
+          }), ze.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: SP.e.feedTextColours[SP.e.MobFoodType.Superliked]
+              color: Re.d.feedTextColours[Re.d.MobFoodType.Superliked]
             }
-          }), mP.push({
+          }), ze.push({
             str: " "
-          }), null !== (cP = PP.petInfo) && void 0 !== cP && cP.superlikedFoodKnown ? (mP.push({
-            icon: PP.petInfo.superlikedFood,
+          }), null !== (We = ee.petInfo) && void 0 !== We && We.superlikedFoodKnown ? (ze.push({
+            icon: ee.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), JP = JP.filter((JP => JP !== PP.petInfo.superlikedFood))) : mP.push({
+          }), Qe = Qe.filter((Qe => Qe !== ee.petInfo.superlikedFood))) : ze.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), mP.push({
+          }), ze.push({
             str: "\n"
-          }), mP.push({
+          }), ze.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: SP.e.feedTextColours[SP.e.MobFoodType.Liked]
+              color: Re.d.feedTextColours[Re.d.MobFoodType.Liked]
             }
-          }), mP.push({
+          }), ze.push({
             str: " "
           });
-          for (const PP of JP) mP.push({
-            icon: PP,
+          for (const ee of Qe) ze.push({
+            icon: ee,
             style: {
               fontSize: "1.5em"
             }
           });
-          mP.push({
+          ze.push({
             str: "\n"
-          }), mP.push({
+          }), ze.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: SP.e.feedTextColours[SP.e.MobFoodType.Neutral]
+              color: Re.d.feedTextColours[Re.d.MobFoodType.Neutral]
             }
-          }), mP.push({
+          }), ze.push({
             str: " "
           });
-          for (const RP of null !== (FP = PP.tameInfo.neutralFoods) && void 0 !== FP ? FP : []) {
-            var FP;
-            mP.push({
-              icon: RP,
+          for (const je of null !== (Ce = ee.tameInfo.neutralFoods) && void 0 !== Ce ? Ce : []) {
+            var Ce;
+            ze.push({
+              icon: je,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          mP.push({
+          ze.push({
             str: "\n"
-          }), mP.push({
+          }), ze.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: SP.e.feedTextColours[SP.e.MobFoodType.Disliked]
+              color: Re.d.feedTextColours[Re.d.MobFoodType.Disliked]
             }
-          }), mP.push({
+          }), ze.push({
             str: " "
           });
-          for (const RP of null !== (kP = PP.tameInfo.dislikedFoods) && void 0 !== kP ? kP : []) {
-            var kP;
-            mP.push({
-              icon: RP,
+          for (const je of null !== (ye = ee.tameInfo.dislikedFoods) && void 0 !== ye ? ye : []) {
+            var ye;
+            ze.push({
+              icon: je,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        mP.length > 0 ? (mP.shift(), mP.unshift(...(0, sP.Eb)(WP))) : mP = (0, sP.Eb)(WP)
+        ze.length > 0 ? (ze.shift(), ze.unshift(...(0, ae.Bb)(Be))) : ze = (0, ae.Bb)(Be)
       }
       return {
-        name: YP,
-        desc: mP,
-        fontStyle: null !== (DP = TP.customAttributes) && void 0 !== DP && DP.author ? "italic" : "normal"
+        name: ge,
+        desc: ze,
+        fontStyle: null !== (Se = he.customAttributes) && void 0 !== Se && Se.author ? "italic" : "normal"
       }
     }
 
-    function xP(PP, JP, RP, AP) {
-      const fP = lP(PP, RP),
-        sP = lP(PP, AP);
-      if (!fP) return !1;
-      const SP = JP[fP.name].armourReduction,
-        GP = JP[sP.name].armourReduction;
-      if (GP === SP) {
-        var wP, IP, gP, jP;
-        const PP = null !== (wP = null === (IP = fP.attributes.customAttributes) || void 0 === IP ? void 0 : IP.enchantmentTier) && void 0 !== wP ? wP : "Tier 0",
-          JP = null !== (gP = null === (jP = sP.attributes.customAttributes) || void 0 === jP ? void 0 : jP.enchantmentTier) && void 0 !== gP ? gP : "Tier 0";
-        return parseInt(PP.replace("Tier ", "")) >= parseInt(JP.replace("Tier ", ""))
+    function Pe(ee, Qe, je, le) {
+      const Me = Ye(ee, je),
+        ae = Ye(ee, le);
+      if (!Me) return !1;
+      const Re = Qe[Me.name].armourReduction,
+        ne = Qe[ae.name].armourReduction;
+      if (ne === Re) {
+        var re, oe, Ke, ie;
+        const ee = null !== (re = null === (oe = Me.attributes.customAttributes) || void 0 === oe ? void 0 : oe.enchantmentTier) && void 0 !== re ? re : "Tier 0",
+          Qe = null !== (Ke = null === (ie = ae.attributes.customAttributes) || void 0 === ie ? void 0 : ie.enchantmentTier) && void 0 !== Ke ? Ke : "Tier 0";
+        return parseInt(ee.replace("Tier ", "")) >= parseInt(Qe.replace("Tier ", ""))
       }
-      return SP > GP
+      return Re > ne
     }
 
-    function LP(PP) {
-      let JP;
-      if ("number" === typeof PP) {
-        const RP = document.querySelector(`[data-inven-idx="${PP}"]`);
-        if (!RP) return null;
-        JP = RP.getBoundingClientRect()
-      } else JP = PP.getBoundingClientRect();
+    function me(ee) {
+      let Qe;
+      if ("number" === typeof ee) {
+        const je = document.querySelector(`[data-inven-idx="${ee}"]`);
+        if (!je) return null;
+        Qe = je.getBoundingClientRect()
+      } else Qe = ee.getBoundingClientRect();
       return {
-        x: JP.left + JP.width / 2,
-        y: JP.top + JP.height / 2
+        x: Qe.left + Qe.width / 2,
+        y: Qe.top + Qe.height / 2
       }
     }
   },
-  36965: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => jP,
-      f: () => vP,
-      j: () => yP
+  36975: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ie,
+      d: () => Ae,
+      g: () => we
     });
-    var AP = RP(71),
-      fP = RP(36971),
-      sP = RP(1630),
-      SP = RP(6166),
-      GP = RP(3803),
-      lP = RP(115),
-      wP = RP(2460),
-      IP = RP(1797),
-      gP = RP(1536);
+    var le = je(69),
+      Me = je(36980),
+      ae = je(1616),
+      Re = je(6152),
+      ne = je(3826),
+      Ye = je(117),
+      re = je(2434),
+      oe = je(1782),
+      Ke = je(1515);
 
-    function jP(PP) {
+    function ie(ee) {
       let {
-        show: JP,
-        onClose: RP
-      } = PP;
+        show: Qe,
+        onClose: je
+      } = ee;
       const {
-        requestedGameNameWithVariation: AP,
-        lobbyName: fP,
-        shownLobbyName: sP
-      } = (0, wP.l)("connectedGame"), jP = (0, GP.d)(AP, fP, !1);
-      return lP.featureFlags.canUseInviteLinks && (0, gP.jsx)(SP.e, {
+        requestedGameNameWithVariation: le,
+        lobbyName: Me,
+        shownLobbyName: ae
+      } = (0, re.m)("connectedGame"), ie = (0, ne.e)(le, Me, !1);
+      return Ye.featureFlags.canUseInviteLinks && (0, Ke.jsx)(Re.d, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: JP,
-        close: RP,
+        show: Qe,
+        close: je,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, gP.jsxs)("div", {
+        children: (0, Ke.jsxs)("div", {
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, gP.jsx)("div", {
+          children: [(0, Ke.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, gP.jsxs)("div", {
+          }), (0, Ke.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, gP.jsx)("div", {
+            children: [(0, Ke.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === jP ? (0, gP.jsx)(IP.b, {}) : jP, (0, gP.jsx)("br", {}), "Lobby Name: ", sP, (0, gP.jsx)("br", {}), (0, gP.jsx)("br", {}), (0, gP.jsx)("br", {}), (0, gP.jsx)("div", {
+            }), "Game: ", null === ie ? (0, Ke.jsx)(oe.d, {}) : ie, (0, Ke.jsx)("br", {}), "Lobby Name: ", ae, (0, Ke.jsx)("br", {}), (0, Ke.jsx)("br", {}), (0, Ke.jsx)("br", {}), (0, Ke.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, gP.jsx)(vP, {})]
+          }), (0, Ke.jsx)(Ae, {})]
         })
       })
     }
 
-    function vP() {
-      var PP;
-      const JP = null !== (PP = yP(lP.featureFlags.canUseInviteLinks)) && void 0 !== PP ? PP : "Loading Link...";
-      return lP.featureFlags.canUseInviteLinks && (0, gP.jsx)(fP.b, {
-        text: JP
+    function Ae() {
+      var ee;
+      const Qe = null !== (ee = we(Ye.featureFlags.canUseInviteLinks)) && void 0 !== ee ? ee : "Loading Link...";
+      return Ye.featureFlags.canUseInviteLinks && (0, Ke.jsx)(Me.d, {
+        text: Qe
       })
     }
 
-    function yP(PP) {
-      const [JP, RP] = (0, AP.useState)(null);
-      return (0, AP.useEffect)((() => {
-        if (!PP) return;
-        let JP = !0;
-        return (0, sP.n)().then((PP => {
-          JP && RP(PP)
-        })).catch((PP => {
-          console.error("Failed to get invite link:", PP)
+    function we(ee) {
+      const [Qe, je] = (0, le.useState)(null);
+      return (0, le.useEffect)((() => {
+        if (!ee) return;
+        let Qe = !0;
+        return (0, ae.t)().then((ee => {
+          Qe && je(ee)
+        })).catch((ee => {
+          console.error("Failed to get invite link:", ee)
         })), () => {
-          JP = !1
+          Qe = !1
         }
-      }), [PP]), JP
+      }), [ee]), Qe
     }
   },
-  37070: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => wP
+  37063: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => re
     });
-    var AP = RP(71),
-      fP = RP(1337),
-      sP = RP.n(fP),
-      SP = RP(2460),
-      GP = RP(1536);
+    var le = je(69),
+      Me = je(1315),
+      ae = je.n(Me),
+      Re = je(2434),
+      ne = je(1515);
 
-    function lP(PP) {
-      const JP = Math.floor(PP / 3600),
-        RP = Math.floor(PP % 3600 / 60),
-        AP = Math.floor(PP % 60),
-        fP = `${RP.toString().padStart(2,"0")}:${AP.toString().padStart(2,"0")}`;
-      return JP > 0 ? `${JP}:${fP}` : fP
+    function Ye(ee) {
+      const Qe = Math.floor(ee / 3600),
+        je = Math.floor(ee % 3600 / 60),
+        le = Math.floor(ee % 60),
+        Me = `${je.toString().padStart(2,"0")}:${le.toString().padStart(2,"0")}`;
+      return Qe > 0 ? `${Qe}:${Me}` : Me
     }
-    const wP = (0, AP.memo)((function(PP) {
+    const re = (0, le.memo)((function(ee) {
       let {
-        className: JP
-      } = PP;
+        className: Qe
+      } = ee;
       const {
-        recording: RP,
-        seconds: AP
-      } = (0, SP.l)("replayRecorder");
-      return RP ? (0, GP.jsxs)("div", {
-        className: sP()("RecordingIndicator", JP),
+        recording: je,
+        seconds: le
+      } = (0, Re.m)("replayRecorder");
+      return je ? (0, ne.jsxs)("div", {
+        className: ae()("RecordingIndicator", Qe),
         "data-camera-keeper": "",
-        children: [(0, GP.jsx)("span", {
+        children: [(0, ne.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, GP.jsx)("span", {
+        }), (0, ne.jsx)("span", {
           className: "RecordingIndicatorLabel",
           children: "REC"
-        }), (0, GP.jsx)("span", {
+        }), (0, ne.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: lP(AP)
+          children: Ye(le)
         })]
       }) : null
     }))
   },
-  37236: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => lP
+  37226: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Ye
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(1536);
-    const SP = 21,
-      GP = 2 * Math.PI * SP;
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(1515);
+    const Re = 21,
+      ne = 2 * Math.PI * Re;
 
-    function lP(PP) {
+    function Ye(ee) {
       let {
-        tier: JP,
-        state: RP,
-        progress: AP,
-        size: lP = "large"
-      } = PP;
-      const wP = fP()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === lP,
-        SeasonPassTierNodeLarge: "large" === lP,
-        SeasonPassTierNodeReached: "reached" === RP,
-        SeasonPassTierNodeEarning: "earning" === RP
+        tier: Qe,
+        state: je,
+        progress: le,
+        size: Ye = "large"
+      } = ee;
+      const re = Me()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === Ye,
+        SeasonPassTierNodeLarge: "large" === Ye,
+        SeasonPassTierNodeReached: "reached" === je,
+        SeasonPassTierNodeEarning: "earning" === je
       });
-      if ("earning" !== RP || "large" === lP) return (0, sP.jsx)("span", {
-        className: wP,
-        children: (0, sP.jsx)("span", {
+      if ("earning" !== je || "large" === Ye) return (0, ae.jsx)("span", {
+        className: re,
+        children: (0, ae.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: JP
+          children: Qe
         })
       });
-      const IP = Math.max(0, Math.min(1, AP));
-      return (0, sP.jsxs)("span", {
-        className: wP,
+      const oe = Math.max(0, Math.min(1, le));
+      return (0, ae.jsxs)("span", {
+        className: re,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * IP),
-        children: [(0, sP.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * oe),
+        children: [(0, ae.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, sP.jsx)("circle", {
+          children: [(0, ae.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, sP.jsx)("circle", {
+          }), (0, ae.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: SP
-          }), (0, sP.jsx)("circle", {
+            r: Re
+          }), (0, ae.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: SP,
-            strokeDasharray: `${IP*GP} ${GP}`,
+            r: Re,
+            strokeDasharray: `${oe*ne} ${ne}`,
             transform: "rotate(-90 28 28)"
-          }), (0, sP.jsx)("circle", {
+          }), (0, ae.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, sP.jsx)("span", {
+        }), (0, ae.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: JP
+          children: Qe
         })]
       })
     }
   },
-  36971: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => lP
+  36980: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Ye
     });
-    var AP = RP(5934),
-      fP = RP(1442),
-      sP = RP(4801),
-      SP = RP(1784),
-      GP = RP(1536);
+    var le = je(5899),
+      Me = je(1412),
+      ae = je(4811),
+      Re = je(1768),
+      ne = je(1515);
 
-    function lP(PP) {
+    function Ye(ee) {
       let {
-        text: JP,
-        shareLabel: RP
-      } = PP;
+        text: Qe,
+        shareLabel: je
+      } = ee;
       const {
-        t: lP
-      } = (0, fP.A)(), [wP, IP] = (0, sP.k)(), gP = void 0 !== RP && (0, sP.d)();
-      return (0, GP.jsxs)("div", {
+        t: Ye
+      } = (0, Me.F)(), [re, oe] = (0, ae.g)(), Ke = void 0 !== je && (0, ae.d)();
+      return (0, ne.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, GP.jsx)("div", {
+        children: [(0, ne.jsx)("div", {
           className: "CopyTextRowText",
-          children: JP
-        }), (0, GP.jsx)(SP.c, {
+          children: Qe
+        }), (0, ne.jsx)(Re.i, {
           className: "CopyTextRowButton",
           onClick: () => {
-            gP ? (0, sP.g)(JP, {
+            Ke ? (0, ae.f)(Qe, {
               useShareSheet: !0,
-              onOutcome: PP => {
-                "copied" === PP && IP()
+              onOutcome: ee => {
+                "copied" === ee && oe()
               }
-            }) : ((0, AP.b)(JP).catch((PP => {
-              console.error("Failed to copy text:", PP)
-            })), IP())
+            }) : ((0, le.d)(Qe).catch((ee => {
+              console.error("Failed to copy text:", ee)
+            })), oe())
           },
-          disabled: wP,
-          children: wP ? lP("general:copied") : gP ? RP : lP("general:copy")
+          disabled: re,
+          children: re ? Ye("general:copied") : Ke ? je : Ye("general:copy")
         })]
       })
     }
   },
-  37244: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP
+  37233: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Me
     });
-    var AP = RP(71);
+    var le = je(69);
 
-    function fP(PP, JP) {
-      (0, AP.useLayoutEffect)((() => {
-        let JP, RP;
-        const AP = requestAnimationFrame((() => {
-          RP = setTimeout((() => {
-            RP = void 0;
-            const AP = PP();
-            JP = "function" === typeof AP ? AP : void 0
+    function Me(ee, Qe) {
+      (0, le.useLayoutEffect)((() => {
+        let Qe, je;
+        const le = requestAnimationFrame((() => {
+          je = setTimeout((() => {
+            je = void 0;
+            const le = ee();
+            Qe = "function" === typeof le ? le : void 0
           }), 0)
         }));
         return () => {
-          var PP;
-          cancelAnimationFrame(AP), clearTimeout(RP), null === (PP = JP) || void 0 === PP || PP()
+          var ee;
+          cancelAnimationFrame(le), clearTimeout(je), null === (ee = Qe) || void 0 === ee || ee()
         }
-      }), JP)
+      }), Qe)
     }
   },
-  8666: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP
+  8608: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ae
     });
-    var AP = RP(71),
-      fP = RP(36);
+    var le = je(69),
+      Me = je(42);
 
-    function sP(PP, JP) {
-      var RP;
-      const [sP, SP] = (0, AP.useState)(null !== (RP = fP.h.getItem(PP)) && void 0 !== RP ? RP : JP);
-      return [sP, JP => {
-        fP.h.setItem(PP, JP), SP(JP)
+    function ae(ee, Qe) {
+      var je;
+      const [ae, Re] = (0, le.useState)(null !== (je = Me.i.getItem(ee)) && void 0 !== je ? je : Qe);
+      return [ae, Qe => {
+        Me.i.setItem(ee, Qe), Re(Qe)
       }]
     }
   },
-  37152: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => IP,
-      c: () => gP
+  37150: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => oe,
+      i: () => Ke
     });
-    var AP = RP(11119),
-      fP = RP(23),
-      sP = RP(1781),
-      SP = RP(37118),
-      GP = RP(37138);
-    const lP = "bedwarsShopKey";
-    let wP = null;
+    var le = je(11099),
+      Me = je(28),
+      ae = je(1765),
+      Re = je(37123),
+      ne = je(37143);
+    const Ye = "bedwarsShopKey";
+    let re = null;
 
-    function IP(PP, JP) {
-      const RP = (0, GP.v)(PP, (PP => (0, SP.e)(JP, PP, (0, AP.b)(PP, null))));
-      JSON.stringify(RP) !== JSON.stringify(wP) && (wP = RP, fP.m.lg(lP, RP, !0))
+    function oe(ee, Qe) {
+      const je = (0, ne.r)(ee, (ee => (0, Re.e)(Qe, ee, (0, le.d)(ee, null))));
+      JSON.stringify(je) !== JSON.stringify(re) && (re = je, Me.i.iK(Ye, je, !0))
     }
 
-    function gP() {
-      return (0, sP.l)(lP, wP)
+    function Ke() {
+      return (0, ae.f)(Ye, re)
     }
   },
-  37138: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => SP,
-      e: () => sP,
-      i: () => lP,
-      m: () => vP,
-      p: () => wP,
-      r: () => GP,
-      u: () => yP,
-      v: () => pP,
-      y: () => jP,
-      z: () => gP
+  37143: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Re,
+      f: () => ae,
+      i: () => Ye,
+      j: () => Ae,
+      m: () => re,
+      p: () => ne,
+      q: () => we,
+      r: () => Ne,
+      u: () => ie,
+      v: () => Ke
     });
-    var AP = RP(37145),
-      fP = RP(37118);
-    const sP = {
+    var le = je(37148),
+      Me = je(37123);
+    const ae = {
         columns: 6,
         maxRows: 3
       },
-      SP = {
+      Re = {
         columns: 4,
         maxRows: 4
       };
 
-    function GP(PP) {
-      return Object.keys(PP).some((JP => !!PP[JP].bedwars))
+    function ne(ee) {
+      return Object.keys(ee).some((Qe => !!ee[Qe].bedwars))
     }
 
-    function lP(PP) {
-      const JP = [],
-        RP = [];
-      for (const AP of (0, fP.l)(PP)) {
-        const fP = PP[AP].bedwars;
-        fP ? JP.push({
-          categoryKey: AP,
-          tab: fP.tab
-        }) : RP.push({
-          categoryKey: AP,
+    function Ye(ee) {
+      const Qe = [],
+        je = [];
+      for (const le of (0, Me.l)(ee)) {
+        const Me = ee[le].bedwars;
+        Me ? Qe.push({
+          categoryKey: le,
+          tab: Me.tab
+        }) : je.push({
+          categoryKey: le,
           tab: null
         })
       }
-      return [...JP, ...RP]
+      return [...Qe, ...je]
     }
 
-    function wP(PP) {
-      return lP(PP).map((PP => {
+    function re(ee) {
+      return Ye(ee).map((ee => {
         let {
-          categoryKey: JP
-        } = PP;
-        return JP
+          categoryKey: Qe
+        } = ee;
+        return Qe
       }))
     }
 
-    function IP(PP, JP) {
-      var RP, AP;
-      return null !== (RP = null === (AP = lP(PP).find((PP => PP.tab === JP))) || void 0 === AP ? void 0 : AP.categoryKey) && void 0 !== RP ? RP : null
+    function oe(ee, Qe) {
+      var je, le;
+      return null !== (je = null === (le = Ye(ee).find((ee => ee.tab === Qe))) || void 0 === le ? void 0 : le.categoryKey) && void 0 !== je ? je : null
     }
 
-    function gP(PP, JP) {
-      const RP = PP.bedwars;
-      return null !== RP && void 0 !== RP && RP.lost ? "lost" : !1 === PP.canBuy || null !== RP && void 0 !== RP && RP.tiers && RP.tiers.owned >= RP.tiers.total ? "done" : JP ? "buy" : "short"
+    function Ke(ee, Qe) {
+      const je = ee.bedwars;
+      return null !== je && void 0 !== je && je.lost ? "lost" : !1 === ee.canBuy || null !== je && void 0 !== je && je.tiers && je.tiers.owned >= je.tiers.total ? "done" : Qe ? "buy" : "short"
     }
 
-    function jP(PP) {
-      return (0, fP.l)(PP).filter((JP => {
-        var RP;
-        return !(null !== (RP = PP[JP].bedwars) && void 0 !== RP && RP.board)
+    function ie(ee) {
+      return (0, Me.l)(ee).filter((Qe => {
+        var je;
+        return !(null !== (je = ee[Qe].bedwars) && void 0 !== je && je.board)
       }))
     }
 
-    function vP(PP) {
-      const JP = [];
-      for (const fP of AP.f)
-        for (const AP in PP) {
-          var RP;
-          (null === (RP = PP[AP].bedwars) || void 0 === RP ? void 0 : RP.board) === fP && JP.push({
-            stat: fP,
-            itemKey: AP
+    function Ae(ee) {
+      const Qe = [];
+      for (const Me of le.g)
+        for (const le in ee) {
+          var je;
+          (null === (je = ee[le].bedwars) || void 0 === je ? void 0 : je.board) === Me && Qe.push({
+            stat: Me,
+            itemKey: le
           })
         }
-      return JP
+      return Qe
     }
 
-    function yP(PP, JP) {
+    function we(ee, Qe) {
       let {
-        columns: RP
-      } = JP, AP = 1;
+        columns: je
+      } = Qe, le = 1;
       for (const {
-          categoryKey: fP,
-          tab: sP
+          categoryKey: Me,
+          tab: ae
         }
-        of lP(PP)) {
-        if (null === sP) continue;
-        const JP = PP[fP].items,
-          SP = Math.ceil(jP(JP).length / RP);
-        AP = Math.max(AP, vP(JP).length > 0 ? SP + 1 : SP)
+        of Ye(ee)) {
+        if (null === ae) continue;
+        const Qe = ee[Me].items,
+          Re = Math.ceil(ie(Qe).length / je);
+        le = Math.max(le, Ae(Qe).length > 0 ? Re + 1 : Re)
       }
-      return AP
+      return le
     }
 
-    function zP(PP, JP) {
-      const RP = IP(PP, "quickBuy");
-      return null !== RP && Object.values(PP[RP].items).some(JP)
+    function fe(ee, Qe) {
+      const je = oe(ee, "quickBuy");
+      return null !== je && Object.values(ee[je].items).some(Qe)
     }
 
-    function pP(PP, JP) {
-      if (!GP(PP)) return null;
-      const RP = function(PP) {
-        return null !== IP(PP, "quickBuy") ? "quickBuy" : null !== IP(PP, "upgrades") ? "upgrades" : null
-      }(PP);
+    function Ne(ee, Qe) {
+      if (!ne(ee)) return null;
+      const je = function(ee) {
+        return null !== oe(ee, "quickBuy") ? "quickBuy" : null !== oe(ee, "upgrades") ? "upgrades" : null
+      }(ee);
       return {
-        opens: RP && IP(PP, RP),
-        goldDot: zP(PP, JP)
+        opens: je && oe(ee, je),
+        goldDot: fe(ee, Qe)
       }
     }
   },
-  36987: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => fP,
-      f: () => AP
+  36997: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me,
+      h: () => le
     });
-    const AP = "image/jpeg",
-      fP = "jpg"
+    const le = "image/jpeg",
+      Me = "jpg"
   },
-  36992: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => lP,
-      f: () => wP,
-      h: () => IP
+  37e3: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Ye,
+      f: () => re,
+      h: () => oe
     });
-    var AP = RP(2084),
-      fP = RP(5370),
-      sP = RP(115),
-      SP = RP(2179),
-      GP = RP(36987);
+    var le = je(2060),
+      Me = je(5354),
+      ae = je(117),
+      Re = je(2132),
+      ne = je(36997);
 
-    function lP() {
-      return !(0, sP.isMobileApp)() || AP.appBridge.supports("photos")
+    function Ye() {
+      return !(0, ae.isMobileApp)() || le.appBridge.supports("photos")
     }
-    async function wP(PP) {
-      var JP, RP;
-      if ((0, sP.isMobileApp)()) {
+    async function re(ee) {
+      var Qe, je;
+      if ((0, ae.isMobileApp)()) {
         const {
-          saved: JP
-        } = await AP.appBridge.request("photos.save", {
-          data: await (0, fP.f)(PP),
-          mimeType: GP.f
+          saved: Qe
+        } = await le.appBridge.request("photos.save", {
+          data: await (0, Me.f)(ee),
+          mimeType: ne.h
         });
-        return JP ? "saved" : "denied"
+        return Qe ? "saved" : "denied"
       }
-      return (0, sP.isIOS)() && null !== (JP = (RP = navigator).canShare) && void 0 !== JP && JP.call(RP, {
-        files: [PP]
-      }) ? IP(PP) : ((0, SP.e)(PP, PP.name), "saved")
+      return (0, ae.isIOS)() && null !== (Qe = (je = navigator).canShare) && void 0 !== Qe && Qe.call(je, {
+        files: [ee]
+      }) ? oe(ee) : ((0, Re.c)(ee, ee.name), "saved")
     }
-    async function IP(PP) {
+    async function oe(ee) {
       try {
         return await navigator.share({
-          files: [PP]
+          files: [ee]
         }), "shared"
-      } catch (JP) {
-        if (JP instanceof DOMException && "AbortError" === JP.name) return "NR";
-        if (JP instanceof DOMException && "NotAllowedError" === JP.name) return "needsTap";
-        throw JP
+      } catch (Qe) {
+        if (Qe instanceof DOMException && "AbortError" === Qe.name) return "sj";
+        if (Qe instanceof DOMException && "NotAllowedError" === Qe.name) return "needsTap";
+        throw Qe
       }
     }
   },
-  36978: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => yP,
-      e: () => zP,
-      g: () => pP,
-      h: () => xP
+  36983: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => we,
+      c: () => fe,
+      d: () => Ne,
+      e: () => Pe
     });
-    var AP = RP(16),
-      fP = RP(36940),
-      sP = RP(1993),
-      SP = RP(36983);
-    const GP = 64,
-      lP = 8;
-    async function wP(PP) {
+    var le = je(20),
+      Me = je(36955),
+      ae = je(1974),
+      Re = je(36992);
+    const ne = 64,
+      Ye = 8;
+    async function re(ee) {
       try {
-        const JP = await createImageBitmap(PP, {
-          resizeWidth: GP,
-          resizeHeight: GP,
+        const Qe = await createImageBitmap(ee, {
+          resizeWidth: ne,
+          resizeHeight: ne,
           resizeQuality: "high"
         });
         try {
-          const PP = document.createElement("canvas");
-          PP.width = GP, PP.height = GP;
-          const RP = PP.getContext("2d", {
+          const ee = document.createElement("canvas");
+          ee.width = ne, ee.height = ne;
+          const je = ee.getContext("2d", {
             willReadFrequently: !0
           });
-          return RP.drawImage(JP, 0, 0, GP, GP),
-            function(PP) {
-              for (let JP = 0; JP < PP.length; JP += 4)
-                if (PP[JP] > lP || PP[JP + 1] > lP || PP[JP + 2] > lP) return !1;
+          return je.drawImage(Qe, 0, 0, ne, ne),
+            function(ee) {
+              for (let Qe = 0; Qe < ee.length; Qe += 4)
+                if (ee[Qe] > Ye || ee[Qe + 1] > Ye || ee[Qe + 2] > Ye) return !1;
               return !0
-            }(RP.getImageData(0, 0, GP, GP).data)
+            }(je.getImageData(0, 0, ne, ne).data)
         } finally {
-          JP.close()
+          Qe.close()
         }
-      } catch (JP) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", JP), !1
+      } catch (Qe) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", Qe), !1
       }
     }
-    var IP = RP(36987);
-    const gP = 8294400,
-      jP = .92,
-      vP = 3;
-    class yP extends Error {
-      constructor(PP) {
-        super(`The photo came out blank ${PP} times`), this.name = "BlankPhotoError"
+    var oe = je(36997);
+    const Ke = 8294400,
+      ie = .92,
+      Ae = 3;
+    class we extends Error {
+      constructor(ee) {
+        super(`The photo came out blank ${ee} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function zP() {
-      (0, sP.f)(), AP.e.set({
+    function fe() {
+      (0, ae.f)(), le.d.set({
         screenshotMode: !0
       })
     }
 
-    function pP() {
-      AP.e.set({
+    function Ne() {
+      le.d.set({
         screenshotMode: !1
       })
     }
-    async function xP() {
-      const PP = performance.now(),
-        JP = await async function(PP, JP) {
-          let RP = 0;
-          for (; RP < vP;) {
-            let fP;
+    async function Pe() {
+      const ee = performance.now(),
+        Qe = await async function(ee, Qe) {
+          let je = 0;
+          for (; je < Ae;) {
+            let Me;
             try {
-              fP = await PP()
-            } catch (AP) {
-              if (0 === RP) throw AP;
+              Me = await ee()
+            } catch (le) {
+              if (0 === je) throw le;
               return {
                 outcome: "failed",
-                error: AP,
-                blanks: RP
+                error: le,
+                blanks: je
               }
             }
-            if (!await JP(fP)) return {
+            if (!await Qe(Me)) return {
               outcome: "saved",
-              blob: fP,
-              blanks: RP
+              blob: Me,
+              blanks: je
             };
-            RP++
+            je++
           }
           return {
             outcome: "refused",
-            blanks: RP
+            blanks: je
           }
         }((async () => {
           const {
-            width: PP,
-            height: JP,
-            scale: RP
-          } = function(PP, JP, RP) {
-            const AP = Math.max(1, PP),
-              fP = Math.max(1, JP),
-              sP = Math.min(Math.max(1, RP), Math.sqrt(gP / (AP * fP)));
+            width: ee,
+            height: Qe,
+            scale: je
+          } = function(ee, Qe, je) {
+            const le = Math.max(1, ee),
+              Me = Math.max(1, Qe),
+              ae = Math.min(Math.max(1, je), Math.sqrt(Ke / (le * Me)));
             return {
-              width: Math.round(AP * sP),
-              height: Math.round(fP * sP),
-              scale: sP
+              width: Math.round(le * ae),
+              height: Math.round(Me * ae),
+              scale: ae
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await fP.devTools.capturePhoto(PP, JP, {
-            scale: RP,
-            type: IP.f,
-            quality: jP
+          return (await Me.devTools.capturePhoto(ee, Qe, {
+            scale: je,
+            type: oe.h,
+            quality: ie
           })).blob
-        }), wP);
-      if (JP.blanks > 0) {
-        const AP = (0, SP.b)();
-        RP.e(349).then((() => RP(45577))).then((RP => {
+        }), re);
+      if (Qe.blanks > 0) {
+        const le = (0, Re.e)();
+        je.e(349).then((() => je(45487))).then((je => {
           let {
-            reportBlankPhoto: fP
-          } = RP;
-          fP(JP.blanks, JP.outcome, PP, AP)
-        })).catch((PP => {
-          console.warn("Screenshot mode: couldn't report a blank photo", PP)
+            reportBlankPhoto: Me
+          } = je;
+          Me(Qe.blanks, Qe.outcome, ee, le)
+        })).catch((ee => {
+          console.warn("Screenshot mode: couldn't report a blank photo", ee)
         }))
       }
-      switch (JP.outcome) {
+      switch (Qe.outcome) {
         case "saved":
-          return new File([JP.blob], function(PP) {
-            const JP = PP => String(PP).padStart(2, "0"),
-              RP = `${PP.getFullYear()}${JP(PP.getMonth()+1)}${JP(PP.getDate())}`,
-              AP = `${JP(PP.getHours())}${JP(PP.getMinutes())}${JP(PP.getSeconds())}`;
-            return `bloxd-${RP}-${AP}.${IP.c}`
+          return new File([Qe.blob], function(ee) {
+            const Qe = ee => String(ee).padStart(2, "0"),
+              je = `${ee.getFullYear()}${Qe(ee.getMonth()+1)}${Qe(ee.getDate())}`,
+              le = `${Qe(ee.getHours())}${Qe(ee.getMinutes())}${Qe(ee.getSeconds())}`;
+            return `bloxd-${je}-${le}.${oe.d}`
           }(new Date), {
-            type: IP.f
+            type: oe.h
           });
         case "refused":
-          throw new yP(JP.blanks);
+          throw new we(Qe.blanks);
         case "failed":
-          throw JP.error
+          throw Qe.error
       }
     }
   },
-  37118: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => GP,
-      e: () => sP,
-      g: () => fP,
-      h: () => lP,
-      l: () => SP
+  37123: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ne,
+      e: () => ae,
+      g: () => Me,
+      k: () => Ye,
+      l: () => Re
     });
-    var AP = RP(766);
+    var le = je(735);
 
-    function fP(PP, JP) {
-      return !(0, AP.J)(JP) && !(0, AP.J)(PP) && JP in PP
+    function Me(ee, Qe) {
+      return !(0, le.F)(Qe) && !(0, le.F)(ee) && Qe in ee
     }
 
-    function sP(PP, JP, RP) {
-      var fP, sP;
-      return (isNaN(RP) || (0, AP.J)(JP.currency) || !(0, AP.J)(PP) && JP.currency in PP && RP <= PP[JP.currency].amount) && (null === (fP = JP.canBuy) || void 0 === fP || fP) && !(null !== (sP = JP.hidden) && void 0 !== sP && sP)
+    function ae(ee, Qe, je) {
+      var Me, ae;
+      return (isNaN(je) || (0, le.F)(Qe.currency) || !(0, le.F)(ee) && Qe.currency in ee && je <= ee[Qe.currency].amount) && (null === (Me = Qe.canBuy) || void 0 === Me || Me) && !(null !== (ae = Qe.hidden) && void 0 !== ae && ae)
     }
 
-    function SP(PP) {
-      return PP ? Object.keys(PP).sort(((JP, RP) => {
-        var AP, fP, sP, SP;
-        const GP = (null !== (AP = null === (fP = PP[RP]) || void 0 === fP ? void 0 : fP.sortPriority) && void 0 !== AP ? AP : 0) - (null !== (sP = null === (SP = PP[JP]) || void 0 === SP ? void 0 : SP.sortPriority) && void 0 !== sP ? sP : 0);
-        return 0 !== GP ? GP : JP.localeCompare(RP)
+    function Re(ee) {
+      return ee ? Object.keys(ee).sort(((Qe, je) => {
+        var le, Me, ae, Re;
+        const ne = (null !== (le = null === (Me = ee[je]) || void 0 === Me ? void 0 : Me.sortPriority) && void 0 !== le ? le : 0) - (null !== (ae = null === (Re = ee[Qe]) || void 0 === Re ? void 0 : Re.sortPriority) && void 0 !== ae ? ae : 0);
+        return 0 !== ne ? ne : Qe.localeCompare(je)
       })) : []
     }
-    const GP = 3e3,
-      lP = "openShopOnCategory"
+    const ne = 3e3,
+      Ye = "openShopOnCategory"
   },
-  37190: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP
+  37185: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ae
     });
-    const AP = {
+    const le = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      fP = {
-        ...AP,
+      Me = {
+        ...le,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      sP = {
-        player: AP,
-        store: fP,
+      ae = {
+        player: le,
+        store: Me,
         showcase: {
-          ...fP,
+          ...Me,
           target: [0, 1.9, 0]
         }
       }
   },
-  36947: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  36959: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => le
     });
-    const AP = new Set(["chunkBorders"])
+    const le = new Set(["chunkBorders"])
   },
-  36940: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      ALL_DEV_TOOLS: () => SP,
-      coreDevTools: () => wP,
-      devTools: () => lP
+  36955: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      ALL_DEV_TOOLS: () => Re,
+      coreDevTools: () => re,
+      devTools: () => Ye
     });
-    var AP = RP(1054),
-      fP = RP(1554),
-      sP = RP(36947);
-    const SP = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function GP() {
+    var le = je(1019),
+      Me = je(1532),
+      ae = je(36959);
+    const Re = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function ne() {
       const {
-        noaDevTools: PP
-      } = await RP.e(304).then((() => RP(45569)));
-      return PP
+        noaDevTools: ee
+      } = await je.e(304).then((() => je(45481)));
+      return ee
     }
-    const lP = new class {
+    const Ye = new class {
         constructor() {
-          this.loadHost = GP, this.tools = SP
+          this.loadHost = ne, this.tools = Re
         }
-        setHost(PP) {
-          this.tools = null === PP ? SP : PP.tools, this.loadHost = null === PP ? GP : async () => PP
+        setHost(ee) {
+          this.tools = null === ee ? Re : ee.tools, this.loadHost = null === ee ? ne : async () => ee
         }
-        supports(PP) {
-          return this.tools.has(PP)
+        supports(ee) {
+          return this.tools.has(ee)
         }
-        async downloadScene(PP, JP) {
-          const RP = await this.loadHost();
-          await RP.downloadScene(PP, JP)
+        async downloadScene(ee, Qe) {
+          const je = await this.loadHost();
+          await je.downloadScene(ee, Qe)
         }
-        async setAmbientLightIntensity(PP) {
-          const JP = await this.loadHost();
-          await JP.setAmbientLightIntensity(PP)
+        async setAmbientLightIntensity(ee) {
+          const Qe = await this.loadHost();
+          await Qe.setAmbientLightIntensity(ee)
         }
-        async capturePhoto(PP, JP, RP) {
-          return (await this.loadHost()).capturePhoto(PP, JP, RP)
+        async capturePhoto(ee, Qe, je) {
+          return (await this.loadHost()).capturePhoto(ee, Qe, je)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      wP = {
-        tools: sP.e,
+      re = {
+        tools: ae.d,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -1057,61 +1057,61 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    AP.B && lP.setHost(wP), (0, fP.M)((() => {
-      lP.setHost(wP)
+    le.t && Ye.setHost(re), (0, Me.W)((() => {
+      Ye.setHost(re)
     }))
   },
-  37188: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP,
-      e: () => wP
+  37182: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ae,
+      f: () => re
     });
-    var AP = RP(1918),
-      fP = RP(37190);
+    var le = je(1902),
+      Me = je(37185);
 
-    function sP(PP) {
-      var JP;
+    function ae(ee) {
+      var Qe;
       return {
-        ...fP.d.store,
-        yaw: fP.d.store.yaw + (null !== (JP = AP.c[PP].previewYaw) && void 0 !== JP ? JP : 0)
+        ...Me.d.store,
+        yaw: Me.d.store.yaw + (null !== (Qe = le.d[ee].previewYaw) && void 0 !== Qe ? Qe : 0)
       }
     }
 
-    function SP(PP, JP) {
-      PP instanceof Promise ? PP.then(JP).catch((PP => {
-        console.error("Couldn't open the preview", PP)
-      })) : JP(PP)
+    function Re(ee, Qe) {
+      ee instanceof Promise ? ee.then(Qe).catch((ee => {
+        console.error("Couldn't open the preview", ee)
+      })) : Qe(ee)
     }
-    class GP {
-      constructor(PP) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, SP(PP, (PP => {
-          this.closed ? PP.close() : (this.opened = PP, null !== this.size && PP.resize(this.size.width, this.size.height), null !== this.view && PP.show(this.view))
+    class ne {
+      constructor(ee) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Re(ee, (ee => {
+          this.closed ? ee.close() : (this.opened = ee, null !== this.size && ee.resize(this.size.width, this.size.height), null !== this.view && ee.show(this.view))
         }))
       }
-      show(PP) {
-        var JP;
-        this.view = PP, null === (JP = this.opened) || void 0 === JP || JP.show(PP)
+      show(ee) {
+        var Qe;
+        this.view = ee, null === (Qe = this.opened) || void 0 === Qe || Qe.show(ee)
       }
-      resize(PP, JP) {
-        var RP;
+      resize(ee, Qe) {
+        var je;
         this.size = {
-          width: PP,
-          height: JP
-        }, null === (RP = this.opened) || void 0 === RP || RP.resize(PP, JP)
+          width: ee,
+          height: Qe
+        }, null === (je = this.opened) || void 0 === je || je.resize(ee, Qe)
       }
       close() {
-        var PP;
-        this.closed = !0, null === (PP = this.opened) || void 0 === PP || PP.close(), this.opened = null
+        var ee;
+        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
       }
     }
-    class lP {
-      constructor(PP) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(PP).then((PP => PP.ready)), SP(PP, (PP => {
-          if (this.closed) PP.close();
+    class Ye {
+      constructor(ee) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(ee).then((ee => ee.ready)), Re(ee, (ee => {
+          if (this.closed) ee.close();
           else {
-            this.opened = PP, null !== this.size && PP.resize(...this.size);
-            for (const [JP, RP] of this.cosmetics) PP.setCosmetic(JP, RP);
-            null !== this.armour && PP.setArmour(this.armour), this.still && PP.setStill(!0), this.parked && PP.setParked(!0)
+            this.opened = ee, null !== this.size && ee.resize(...this.size);
+            for (const [Qe, je] of this.cosmetics) ee.setCosmetic(Qe, je);
+            null !== this.armour && ee.setArmour(this.armour), this.still && ee.setStill(!0), this.parked && ee.setParked(!0)
           }
         }))
       }
@@ -1119,63 +1119,63 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var PP, JP;
-        return null !== (PP = null === (JP = this.opened) || void 0 === JP ? void 0 : JP.isReady()) && void 0 !== PP && PP
+        var ee, Qe;
+        return null !== (ee = null === (Qe = this.opened) || void 0 === Qe ? void 0 : Qe.isReady()) && void 0 !== ee && ee
       }
-      setCosmetic(PP, JP) {
-        var RP;
-        this.cosmetics.set(PP, JP), null === (RP = this.opened) || void 0 === RP || RP.setCosmetic(PP, JP)
+      setCosmetic(ee, Qe) {
+        var je;
+        this.cosmetics.set(ee, Qe), null === (je = this.opened) || void 0 === je || je.setCosmetic(ee, Qe)
       }
-      setNametag(PP) {
-        var JP;
-        null === (JP = this.opened) || void 0 === JP || JP.setNametag(PP)
+      setNametag(ee) {
+        var Qe;
+        null === (Qe = this.opened) || void 0 === Qe || Qe.setNametag(ee)
       }
-      playEmote(PP) {
-        var JP;
-        null === (JP = this.opened) || void 0 === JP || JP.playEmote(PP)
+      playEmote(ee) {
+        var Qe;
+        null === (Qe = this.opened) || void 0 === Qe || Qe.playEmote(ee)
       }
-      setArmour(PP) {
-        var JP;
-        this.armour = PP, null === (JP = this.opened) || void 0 === JP || JP.setArmour(PP)
+      setArmour(ee) {
+        var Qe;
+        this.armour = ee, null === (Qe = this.opened) || void 0 === Qe || Qe.setArmour(ee)
       }
-      setParked(PP) {
-        var JP;
-        this.parked = PP, null === (JP = this.opened) || void 0 === JP || JP.setParked(PP)
+      setParked(ee) {
+        var Qe;
+        this.parked = ee, null === (Qe = this.opened) || void 0 === Qe || Qe.setParked(ee)
       }
-      setStill(PP) {
-        var JP;
-        this.still = PP, null === (JP = this.opened) || void 0 === JP || JP.setStill(PP)
+      setStill(ee) {
+        var Qe;
+        this.still = ee, null === (Qe = this.opened) || void 0 === Qe || Qe.setStill(ee)
       }
-      setOrbit(PP) {
-        var JP;
-        null === (JP = this.opened) || void 0 === JP || JP.setOrbit(PP)
+      setOrbit(ee) {
+        var Qe;
+        null === (Qe = this.opened) || void 0 === Qe || Qe.setOrbit(ee)
       }
       resetCamera() {
-        var PP;
-        null === (PP = this.opened) || void 0 === PP || PP.resetCamera()
+        var ee;
+        null === (ee = this.opened) || void 0 === ee || ee.resetCamera()
       }
-      async untilDrawn(PP) {
-        var JP;
-        await this.ready, await (null === (JP = this.opened) || void 0 === JP ? void 0 : JP.untilDrawn(PP))
+      async untilDrawn(ee) {
+        var Qe;
+        await this.ready, await (null === (Qe = this.opened) || void 0 === Qe ? void 0 : Qe.untilDrawn(ee))
       }
       resize() {
-        for (var PP, JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        this.size = RP, null === (PP = this.opened) || void 0 === PP || PP.resize(...RP)
+        for (var ee, Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        this.size = je, null === (ee = this.opened) || void 0 === ee || ee.resize(...je)
       }
       close() {
-        var PP;
-        this.closed = !0, null === (PP = this.opened) || void 0 === PP || PP.close(), this.opened = null
+        var ee;
+        this.closed = !0, null === (ee = this.opened) || void 0 === ee || ee.close(), this.opened = null
       }
     }
-    const wP = new class {
+    const re = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(PP) {
-        this.host = PP
+      setHost(ee) {
+        this.host = ee
       }
-      setDefaultHost(PP) {
-        this.makeDefault = PP
+      setDefaultHost(ee) {
+        this.makeDefault = ee
       }
       current() {
         if (null === this.host) {
@@ -1184,14 +1184,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(PP) {
-        return new GP(this.current().openMob(PP))
+      openMob(ee) {
+        return new ne(this.current().openMob(ee))
       }
-      openPet(PP) {
-        return new GP(this.current().openPet(PP))
+      openPet(ee) {
+        return new ne(this.current().openPet(ee))
       }
-      openMobLineup(PP) {
-        return new GP(this.current().openMobLineup(PP))
+      openMobLineup(ee) {
+        return new ne(this.current().openMobLineup(ee))
       }
       client() {
         return this.current().client
@@ -1199,69 +1199,69 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(PP, JP) {
-        return new lP(this.current().openCharacter(PP, JP))
+      openCharacter(ee, Qe) {
+        return new Ye(this.current().openCharacter(ee, Qe))
       }
     }
   },
-  37184: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP.d,
-      i: () => AP.e
+  37179: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => le.c,
+      f: () => le.f
     });
-    var AP = RP(37188);
-    class fP {
-      constructor(PP) {
-        this.load = PP, this.loaded = null, this.loading = null
+    var le = je(37182);
+    class Me {
+      constructor(ee) {
+        this.load = ee, this.loaded = null, this.loading = null
       }
-      run(PP) {
-        return null !== this.loaded ? PP(this.loaded) : (this.loading ??= this.load().then((PP => (this.loaded = PP, PP)), (PP => {
-          throw this.loading = null, PP
-        })), this.loading.then(PP))
+      run(ee) {
+        return null !== this.loaded ? ee(this.loaded) : (this.loading ??= this.load().then((ee => (this.loaded = ee, ee)), (ee => {
+          throw this.loading = null, ee
+        })), this.loading.then(ee))
       }
     }
-    class sP {
+    class ae {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new fP((() => Promise.all([RP.e(94), RP.e(127), RP.e(299), RP.e(298), RP.e(324), RP.e(325), RP.e(98), RP.e(95), RP.e(99), RP.e(322), RP.e(96), RP.e(97), RP.e(332), RP.e(326), RP.e(331), RP.e(329), RP.e(321), RP.e(350), RP.e(295), RP.e(312), RP.e(327), RP.e(330), RP.e(101), RP.e(286), RP.e(125), RP.e(301), RP.e(228), RP.e(146), RP.e(100), RP.e(192)]).then((() => RP(45590))))), this.characterScene = new fP((() => Promise.all([RP.e(94), RP.e(127), RP.e(299), RP.e(298), RP.e(324), RP.e(325), RP.e(98), RP.e(95), RP.e(99), RP.e(322), RP.e(96), RP.e(97), RP.e(332), RP.e(326), RP.e(331), RP.e(329), RP.e(321), RP.e(181), RP.e(350), RP.e(295), RP.e(312), RP.e(327), RP.e(330), RP.e(101), RP.e(286), RP.e(125), RP.e(301), RP.e(228), RP.e(274), RP.e(146), RP.e(100), RP.e(313), RP.e(190)]).then((() => RP(45700)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Me((() => Promise.all([je.e(94), je.e(127), je.e(299), je.e(298), je.e(324), je.e(325), je.e(98), je.e(95), je.e(99), je.e(322), je.e(96), je.e(97), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(350), je.e(295), je.e(312), je.e(327), je.e(330), je.e(101), je.e(286), je.e(125), je.e(301), je.e(228), je.e(146), je.e(100), je.e(192)]).then((() => je(45497))))), this.characterScene = new Me((() => Promise.all([je.e(94), je.e(127), je.e(299), je.e(298), je.e(324), je.e(325), je.e(98), je.e(95), je.e(99), je.e(322), je.e(96), je.e(97), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(181), je.e(350), je.e(295), je.e(312), je.e(327), je.e(330), je.e(101), je.e(286), je.e(125), je.e(301), je.e(228), je.e(274), je.e(146), je.e(100), je.e(313), je.e(190)]).then((() => je(45594)))))
       }
-      openMob(PP) {
-        return this.mobScene.run((JP => JP.openMobPreview(PP)))
+      openMob(ee) {
+        return this.mobScene.run((Qe => Qe.openMobPreview(ee)))
       }
-      openPet(PP) {
-        return this.mobScene.run((JP => JP.openPetPreview(PP)))
+      openPet(ee) {
+        return this.mobScene.run((Qe => Qe.openPetPreview(ee)))
       }
-      openMobLineup(PP) {
-        return this.mobScene.run((JP => JP.openMobLineupPreview(PP)))
+      openMobLineup(ee) {
+        return this.mobScene.run((Qe => Qe.openMobLineupPreview(ee)))
       }
-      openCharacter(PP, JP) {
-        return this.characterScene.run((RP => RP.openCharacterPreview(PP, JP)))
+      openCharacter(ee, Qe) {
+        return this.characterScene.run((je => je.openCharacterPreview(ee, Qe)))
       }
     }
-    AP.e.setDefaultHost((() => new sP))
+    le.f.setDefaultHost((() => new ae))
   },
-  36983: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => sP,
-      f: () => fP
+  36992: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ae,
+      h: () => Me
     });
-    let AP = null;
+    let le = null;
 
-    function fP() {
-      AP = performance.now()
+    function Me() {
+      le = performance.now()
     }
 
-    function sP() {
-      return AP
+    function ae() {
+      return le
     }
   },
-  37145: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => AP,
-      f: () => fP
+  37148: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => le,
+      g: () => Me
     });
-    const AP = "bedwarsQuickBuy",
-      fP = ["damage", "protection", "generator"]
+    const le = "bedwarsQuickBuy",
+      Me = ["damage", "protection", "generator"]
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,39 +1,39 @@
 export const id = 273;
 export const ids = [273];
 export const modules = {
-  39513: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      rasterNametag: () => SP
+  39446: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      rasterNametag: () => Re
     });
-    var AP = RP(39520),
-      fP = RP(39524),
-      sP = RP(39608);
-    async function SP(PP) {
-      var JP;
-      await sP.l.load();
-      const RP = {
-          name: PP.name,
+    var le = je(39455),
+      Me = je(39457),
+      ae = je(39552);
+    async function Re(ee) {
+      var Qe;
+      await ae.h.load();
+      const je = {
+          name: ee.name,
           info: null,
-          colour: null !== (JP = PP.nameColour) && void 0 !== JP ? JP : "default",
-          ranks: PP.ranks,
+          colour: null !== (Qe = ee.nameColour) && void 0 !== Qe ? Qe : "default",
+          ranks: ee.ranks,
           effects: [],
           health: null,
-          qS: null,
+          gR: null,
           hideNameSeed: null,
-          player: !PP.isYou && void 0 === PP.relation
+          player: !ee.isYou && void 0 === ee.relation
         },
-        SP = document.createElement("canvas");
-      SP.getContext("2d", {
+        Re = document.createElement("canvas");
+      Re.getContext("2d", {
         willReadFrequently: !0
       });
-      const [GP, lP] = (0, fP.d)((0, fP.f)(AP.e.Nametag, RP), SP, !0);
-      return 0 === GP || 0 === lP ? null : {
-        src: SP.toDataURL("image/png"),
-        width: GP,
-        height: lP
+      const [ne, Ye] = (0, Me.e)((0, Me.f)(le.c.Nametag, je), Re, !0);
+      return 0 === ne || 0 === Ye ? null : {
+        src: Re.toDataURL("image/png"),
+        width: ne,
+        height: Ye
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

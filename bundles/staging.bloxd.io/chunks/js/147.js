@@ -1,11 +1,11 @@
 export const id = 147;
 export const ids = [147];
 export const modules = {
-  8531: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => AP
+  8492: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => le
     });
-    const AP = {
+    const le = {
       canChange: !0,
       blockReach: 6,
       ezBridging: !0,
@@ -167,7 +167,7 @@ export const modules = {
       _health: null,
       _tasks: null,
       _availableLeaderboards: null,
-      _shopVersion: RP(2442).b,
+      _shopVersion: je(2412).b,
       _canSeeWorldCode: !1,
       _pendingSpawn: null,
       _totalMaxHealth: null,
@@ -179,4 +179,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

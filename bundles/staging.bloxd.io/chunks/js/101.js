@@ -1,598 +1,598 @@
 export const id = 101;
 export const ids = [101];
 export const modules = {
-  6695: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => wP,
-      f: () => GP,
-      g: () => lP,
-      k: () => fP,
-      l: () => sP
+  6672: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => re,
+      d: () => ne,
+      e: () => Ye,
+      i: () => Me,
+      l: () => ae
     });
-    var AP = RP(6697);
+    var le = je(6681);
 
-    function fP(PP, JP) {
-      return "load" === JP ? `wb:${PP}` : `wb:${PP}:${JP}`
+    function Me(ee, Qe) {
+      return "load" === Qe ? `wb:${ee}` : `wb:${ee}:${Qe}`
     }
 
-    function sP(PP) {
-      if (PP.length < 2 || "w" !== PP[0] || "b" !== PP[1]) return null;
-      if (2 === PP.length) return "load";
-      if (3 === PP.length || ":" !== PP[2]) return null;
-      let JP = 3;
-      for (; JP < PP.length && ":" !== PP[JP];) JP++;
-      return JP === PP.length ? "load" : SP(PP, JP + 1, "ahead") ? "ahead" : SP(PP, JP + 1, "reload") ? "reload" : "optional"
+    function ae(ee) {
+      if (ee.length < 2 || "w" !== ee[0] || "b" !== ee[1]) return null;
+      if (2 === ee.length) return "load";
+      if (3 === ee.length || ":" !== ee[2]) return null;
+      let Qe = 3;
+      for (; Qe < ee.length && ":" !== ee[Qe];) Qe++;
+      return Qe === ee.length ? "load" : Re(ee, Qe + 1, "ahead") ? "ahead" : Re(ee, Qe + 1, "reload") ? "reload" : "optional"
     }
 
-    function SP(PP, JP, RP) {
-      if (PP.length - JP !== RP.length) return !1;
-      for (let AP = 0; AP < RP.length; AP++)
-        if (PP[JP + AP] !== RP[AP]) return !1;
+    function Re(ee, Qe, je) {
+      if (ee.length - Qe !== je.length) return !1;
+      for (let le = 0; le < je.length; le++)
+        if (ee[Qe + le] !== je[le]) return !1;
       return !0
     }
 
-    function GP(PP) {
-      if (null === sP(PP) || 2 === PP.length) return null;
-      const JP = PP.indexOf(":", 3),
-        RP = -1 === JP ? PP.slice(3) : PP.slice(3, JP);
-      return Object.prototype.hasOwnProperty.call(AP.d, RP) ? RP : "other"
+    function ne(ee) {
+      if (null === ae(ee) || 2 === ee.length) return null;
+      const Qe = ee.indexOf(":", 3),
+        je = -1 === Qe ? ee.slice(3) : ee.slice(3, Qe);
+      return Object.prototype.hasOwnProperty.call(le.e, je) ? je : "other"
     }
 
-    function lP(PP) {
-      const JP = "bloxd_wasm_";
-      return "bloxd_wasm" === PP ? "core" : PP.startsWith(JP) ? PP.slice(11) : PP
+    function Ye(ee) {
+      const Qe = "bloxd_wasm_";
+      return "bloxd_wasm" === ee ? "core" : ee.startsWith(Qe) ? ee.slice(11) : ee
     }
 
-    function wP(PP) {
-      return "load" === sP(PP)
+    function re(ee) {
+      return "load" === ae(ee)
     }
   },
-  6697: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => AP
+  6681: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => le
     });
-    const AP = {
-      bloxd_wasm: () => "c9b29bb8051f92b671f7034d5c522e04a6e028eb1f1731a7ed200b7f5f8ed8a1",
-      bloxd_wasm_client: () => "83f5b7b13745d576e1c494a92feba90187f2aabcb3f19007298c6c3781713cdb",
-      bloxd_wasm_workers: () => "b418c70f677b9af77d72d17ec14ddf4d04324b9ac55723904833c9a7d1a52d72",
-      bloxd_wasm_models: () => "ade2593cbc057db217b1cfeaa849b0147a7032addecf707e15bb39699124e986",
-      bloxd_wasm_webgpu: () => "795a4a9f0504d0a1da9655e39cbb0e396e8dcb58be8a203f6303c62731fb6bc9",
-      bloxd_wasm_webgl: () => "770485a895076e155dc13419bc6c818063663a6cd94e22cd762012eaee791213",
-      bloxd_wasm_webgl1: () => "fe0540a7df6f2dd02c1dba96fcd8a365b6db05bf3406f2ab729f864ce778b3d4",
-      bloxd_wasm_replay: () => "a4bd71eef0a1083decce27d1fee9939a63b17b6750b4ee50e88e54d61177247d",
-      bloxd_wasm_recorder: () => "c01c0340af824738605d830a08d9310e99678828aa440dc91802a8d2ed26d5f9",
-      bloxd_wasm_anim: () => "6dfc9ad20a6207878f7bfcda380aa992e4fca2c5af5418d54501dc8ffd352cdc",
-      bloxd_wasm_textures: () => "e90b06c08a8f6daa2f9e633a938239af785b7b109fc43ffed0ee6044e6ee72f2",
-      bloxd_wasm_shader_pack: () => "14c387cb64e52f8f80e4900ad0f6d49db48b0b6a50ad3a0e1ba8eaaef826c26d"
+    const le = {
+      bloxd_wasm: () => "0259bb3ada4593a772c8cedfe1404e1148f59798be24c78abcd501c4bee19892",
+      bloxd_wasm_client: () => "823951e8cb0a4e6825a30906c3025caeb5fbfed283d139e9ebb733ff165893e4",
+      bloxd_wasm_workers: () => "0cd2fd7b0943cff044d086eeb1d7d9fa63ebdf13be98671195999e5bf45106f1",
+      bloxd_wasm_models: () => "0c3153d9779cc89ad169cf4bac54dd29bc25d1c3c79dc23bb6a3e1af4baef734",
+      bloxd_wasm_webgpu: () => "f484c16629c08ff0282d64d2b3d3581ed0c1815a1c56c370c7dccd9c59077510",
+      bloxd_wasm_webgl: () => "2978b33478747c6158f2463bf47d44803ba4bd9f6296998d6db5aa1cd08f6bfc",
+      bloxd_wasm_webgl1: () => "2ef9514858627e5302fc77d3963e8b1f60d0beda7e43c65af3e001099aaa6f22",
+      bloxd_wasm_replay: () => "981d9df32fe52cbb60a59fa4e19a044c520a7894bb59b2017b889607a242a0e1",
+      bloxd_wasm_recorder: () => "726b2efd9850caa0daf3d41f232cd29448106107d198621725c4505be442da01",
+      bloxd_wasm_anim: () => "f679d783a349e55b3624743c5ef4d51e0087a16104f3140cc6210c7b1b8fe14f",
+      bloxd_wasm_textures: () => "d6d7fd2de3ae145eebd85616c5de3827cea48c1da02d65eee02d07bfa7907ae8",
+      bloxd_wasm_shader_pack: () => "076023b6a410954a7d756b6694f84f358f384ea7244befbb5e3f9dc56a1fc153"
     }
   },
-  6693: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => BJ,
-      e: () => LR,
-      i: () => uJ,
-      m: () => AR,
-      q: () => bJ,
-      s: () => PR,
-      w: () => qJ,
-      x: () => MJ,
-      z: () => OJ,
-      B: () => xR,
-      F: () => pR,
-      I: () => UJ,
-      J: () => kJ
+  6669: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => dQ,
+      e: () => mj,
+      h: () => DQ,
+      i: () => lj,
+      j: () => VQ,
+      l: () => ej,
+      o: () => IQ,
+      s: () => XQ,
+      t: () => LQ,
+      x: () => Pj,
+      z: () => Nj,
+      B: () => xQ,
+      D: () => yQ
     });
-    var AP = RP(3038);
-    const fP = Function.prototype.toString,
-      sP = RegExp.prototype.exec,
-      SP = Reflect.apply,
-      GP = Function.prototype.call,
-      lP = Function.prototype.apply,
-      wP = Function.prototype.bind,
-      IP = Object.defineProperty,
-      gP = Uint8Array;
-    let jP, vP;
+    var le = je(2999);
+    const Me = Function.prototype.toString,
+      ae = RegExp.prototype.exec,
+      Re = Reflect.apply,
+      ne = Function.prototype.call,
+      Ye = Function.prototype.apply,
+      re = Function.prototype.bind,
+      oe = Object.defineProperty,
+      Ke = Uint8Array;
+    let ie, Ae;
     try {
-      jP = globalThis.crypto, vP = void 0 === jP || null === jP ? void 0 : jP.getRandomValues
+      ie = globalThis.crypto, Ae = void 0 === ie || null === ie ? void 0 : ie.getRandomValues
     } catch {}
-    const yP = "bloxdBindApply";
-    let zP;
+    const we = "bloxdBindApply";
+    let fe;
     try {
-      const PP = GP;
-      IP(PP, yP, {
+      const ee = ne;
+      oe(ee, we, {
         __proto__: null,
-        value: wP,
+        value: re,
         configurable: !0
       });
       try {
-        zP = PP[yP](lP)
+        fe = ee[we](Ye)
       } finally {
-        delete PP[yP]
+        delete ee[we]
       }
     } catch {}
-    const pP = 16,
-      xP = 256,
-      LP = 0,
-      HP = 1,
-      ZP = 2,
-      nP = 3;
-    let DP, TP = LP,
-      hP = SP,
-      aP = 0;
+    const Ne = 16,
+      Pe = 256,
+      me = 0,
+      pe = 1,
+      ce = 2,
+      ve = 3;
+    let Se, he = me,
+      Ge = Re,
+      Fe = 0;
 
-    function YP(PP, JP) {
-      return PP === `function ${JP}() { [native code] }` || PP === `function ${JP}() {\n    [native code]\n}`
+    function ge(ee, Qe) {
+      return ee === `function ${Qe}() { [native code] }` || ee === `function ${Qe}() {\n    [native code]\n}`
     }
-    const iP = 0,
-      WP = 1,
-      mP = 2;
-    let OP = iP;
+    const te = 0,
+      Be = 1,
+      ze = 2;
+    let Le = te;
 
-    function rP(PP, JP, RP) {
-      if (OP === mP && TP === HP && ! function() {
-          const PP = DP;
-          return aP >= xP && (hP(vP, jP, [PP]), aP = 0), PP[aP++] < 256 / pP
-        }()) return function(PP, JP, RP) {
-        return hP(PP, JP, RP ?? 0)
+    function Te(ee, Qe, je) {
+      if (Le === ze && he === pe && ! function() {
+          const ee = Se;
+          return Fe >= Pe && (Ge(Ae, ie, [ee]), Fe = 0), ee[Fe++] < 256 / Ne
+        }()) return function(ee, Qe, je) {
+        return Ge(ee, Qe, je ?? 0)
       }(...arguments);
-      if (OP === iP || TP === ZP) return SP(PP, JP, RP);
-      let AP;
-      OP = iP;
+      if (Le === te || he === ce) return Re(ee, Qe, je);
+      let le;
+      Le = te;
       try {
-        TP === LP && (TP = nP, TP = function() {
-          const PP = SP(fP, SP, []);
-          if (YP(PP, "apply")) return ZP;
-          if (null === SP(sP, /\(\.\.\.arguments\)/, [PP]) && null === SP(sP, /^function\s*\(\.\.\.[\w$]+\)/, [PP])) return ZP;
-          if ("function" !== typeof zP || "function" !== typeof GP || "function" !== typeof lP || "function" !== typeof wP || "function" !== typeof IP || "function" !== typeof vP || "function" !== typeof gP || !YP(SP(fP, GP, []), "call") || !YP(SP(fP, lP, []), "apply") || !YP(SP(fP, wP, []), "bind") || !YP(SP(fP, IP, []), "defineProperty") || !YP(SP(fP, vP, []), "getRandomValues") || !YP(SP(fP, gP, []), "Uint8Array")) return ZP;
-          const JP = zP,
-            RP = {},
-            AP = function(PP) {
-              return this === RP && PP === RP
+        he === me && (he = ve, he = function() {
+          const ee = Re(Me, Re, []);
+          if (ge(ee, "apply")) return ce;
+          if (null === Re(ae, /\(\.\.\.arguments\)/, [ee]) && null === Re(ae, /^function\s*\(\.\.\.[\w$]+\)/, [ee])) return ce;
+          if ("function" !== typeof fe || "function" !== typeof ne || "function" !== typeof Ye || "function" !== typeof re || "function" !== typeof oe || "function" !== typeof Ae || "function" !== typeof Ke || !ge(Re(Me, ne, []), "call") || !ge(Re(Me, Ye, []), "apply") || !ge(Re(Me, re, []), "bind") || !ge(Re(Me, oe, []), "defineProperty") || !ge(Re(Me, Ae, []), "getRandomValues") || !ge(Re(Me, Ke, []), "Uint8Array")) return ce;
+          const Qe = fe,
+            je = {},
+            le = function(ee) {
+              return this === je && ee === je
             };
           try {
-            if (!0 !== JP(AP, RP, [RP])) return ZP;
-            const PP = new gP(xP);
-            JP(vP, jP, [PP]), DP = PP
+            if (!0 !== Qe(le, je, [je])) return ce;
+            const ee = new Ke(Pe);
+            Qe(Ae, ie, [ee]), Se = ee
           } catch {
-            return ZP
+            return ce
           }
-          return hP = JP, HP
-        }()), AP = SP(PP, JP, RP)
-      } catch (yP) {
-        throw TP = ZP, yP
+          return Ge = Qe, pe
+        }()), le = Re(ee, Qe, je)
+      } catch (we) {
+        throw he = ce, we
       }
-      return OP = mP, AP
+      return Le = ze, le
     }
-    let XP = SP;
+    let Ue = Re;
 
-    function oP() {
-      return (XP === SP ? 0 : 3) + OP
-    }
-
-    function NP() {
-      const PP = oP();
-      return XP = SP, PP
+    function qe() {
+      return (Ue === Re ? 0 : 3) + Le
     }
 
-    function cP(PP) {
-      XP = PP >= 3 ? rP : SP, OP = PP % 3
-    }
-    const FP = Function.prototype.toString,
-      kP = Object.getOwnPropertyDescriptor,
-      qP = Object.prototype.hasOwnProperty,
-      eP = RegExp.prototype.exec,
-      dP = TextEncoder.prototype.encodeInto,
-      KP = String.prototype.startsWith,
-      BP = Number.prototype.toString,
-      QP = WeakMap.prototype.get,
-      CP = WeakMap.prototype.set,
-      MP = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
-      UP = new TextEncoder,
-      tP = new Uint8Array(1024),
-      bP = 9999999,
-      VP = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
-      EP = new WeakMap;
-
-    function uP(PP) {
-      if ("function" !== typeof PP) return "#a0.0";
-      const JP = XP(QP, EP, [PP]);
-      if (void 0 !== JP) return JP;
-      const RP = XP(FP, PP, []),
-        AP = RP.length > bP ? bP : RP.length,
-        fP = `#${function(PP,JP){const RP=XP(eP,MP,[JP]);if(null===RP)return"s";const AP=RP[1];if("ProxyObject"===AP)return"p";if(""!==AP)return XP(KP,AP,["bound "])?"b":"n";try{const JP=kP(PP,"name"),RP=void 0!==JP&&XP(qP,JP,["value"])?JP.value:void 0;return"string"===typeof RP&&XP(KP,RP,["bound "])?"b":"p"}catch{return"p"}}(PP,RP)}${AP}.${function(PP){const{written:JP}=XP(dP,UP,[PP,tP]);let RP=2166136261;for(let AP=0;AP<JP;AP++)RP=(RP^tP[AP])>>>0,RP=RP+(RP<<1)+(RP<<4)+(RP<<7)+(RP<<8)+(RP<<24)>>>0;return XP(BP,RP,[36])}(RP)}`;
-      return XP(CP, EP, [PP, fP]), fP
+    function Je() {
+      const ee = qe();
+      return Ue = Re, ee
     }
 
-    function PJ(PP) {
-      const JP = XP(eP, VP, [PP]);
-      return null === JP ? PP : JP[1]
+    function We(ee) {
+      Ue = ee >= 3 ? Te : Re, Le = ee % 3
     }
-    var JJ = RP(3053),
-      RJ = RP(6695);
-    const AJ = Function.prototype.toString,
-      fJ = Object.getOwnPropertyDescriptor,
-      sJ = RegExp.prototype.exec,
-      SJ = Object.prototype.hasOwnProperty,
-      GJ = Set.prototype.has,
-      lJ = WeakMap.prototype.get,
-      wJ = WeakMap.prototype.set,
-      IJ = Reflect.get,
-      gJ = Object.getPrototypeOf,
-      jJ = Date.now,
-      vJ = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+    const Ce = Function.prototype.toString,
+      ye = Object.getOwnPropertyDescriptor,
+      Ie = Object.prototype.hasOwnProperty,
+      He = RegExp.prototype.exec,
+      se = TextEncoder.prototype.encodeInto,
+      be = String.prototype.startsWith,
+      de = Number.prototype.toString,
+      ke = WeakMap.prototype.get,
+      Oe = WeakMap.prototype.set,
+      Xe = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      xe = new TextEncoder,
+      Ee = new Uint8Array(1024),
+      Ve = 9999999,
+      ue = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      Ze = new WeakMap;
 
-    function yJ(PP, JP, RP) {
+    function De(ee) {
+      if ("function" !== typeof ee) return "#a0.0";
+      const Qe = Ue(ke, Ze, [ee]);
+      if (void 0 !== Qe) return Qe;
+      const je = Ue(Ce, ee, []),
+        le = je.length > Ve ? Ve : je.length,
+        Me = `#${function(ee,Qe){const je=Ue(He,Xe,[Qe]);if(null===je)return"s";const le=je[1];if("ProxyObject"===le)return"p";if(""!==le)return Ue(be,le,["bound "])?"b":"n";try{const Qe=ye(ee,"name"),je=void 0!==Qe&&Ue(Ie,Qe,["value"])?Qe.value:void 0;return"string"===typeof je&&Ue(be,je,["bound "])?"b":"p"}catch{return"p"}}(ee,je)}${le}.${function(ee){const{written:Qe}=Ue(se,xe,[ee,Ee]);let je=2166136261;for(let le=0;le<Qe;le++)je=(je^Ee[le])>>>0,je=je+(je<<1)+(je<<4)+(je<<7)+(je<<8)+(je<<24)>>>0;return Ue(de,je,[36])}(je)}`;
+      return Ue(Oe, Ze, [ee, Me]), Me
+    }
+
+    function eQ(ee) {
+      const Qe = Ue(He, ue, [ee]);
+      return null === Qe ? ee : Qe[1]
+    }
+    var QQ = je(3020),
+      jQ = je(6672);
+    const lQ = Function.prototype.toString,
+      MQ = Object.getOwnPropertyDescriptor,
+      aQ = RegExp.prototype.exec,
+      RQ = Object.prototype.hasOwnProperty,
+      nQ = Set.prototype.has,
+      YQ = WeakMap.prototype.get,
+      rQ = WeakMap.prototype.set,
+      oQ = Reflect.get,
+      KQ = Object.getPrototypeOf,
+      iQ = Date.now,
+      AQ = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+
+    function wQ(ee, Qe, je) {
       return {
-        code: PP,
-        holder: JP,
-        key: RP,
+        code: ee,
+        holder: Qe,
+        key: je,
         ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-        native: new RegExp(`^function (get )?${RP}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
+        native: new RegExp(`^function (get )?${je}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
       }
     }
 
-    function zJ() {
-      return vJ
+    function fQ() {
+      return AQ
     }
-    const pJ = vJ?.Instance.prototype,
-      xJ = vJ?.Memory.prototype;
+    const NQ = AQ?.Instance.prototype,
+      PQ = AQ?.Memory.prototype;
 
-    function LJ() {
-      return xJ
+    function mQ() {
+      return PQ
     }
-    let HJ, ZJ;
+    let pQ, cQ;
     try {
-      const PP = globalThis.crypto,
-        JP = PP?.subtle;
-      HJ = PP ? gJ(PP) : void 0, ZJ = JP ? gJ(JP) : void 0
+      const ee = globalThis.crypto,
+        Qe = ee?.subtle;
+      pQ = ee ? KQ(ee) : void 0, cQ = Qe ? KQ(Qe) : void 0
     } catch {}
 
-    function nJ(PP, JP) {
-      for (let RP = PP; void 0 !== RP && null !== RP; RP = gJ(RP)) {
-        const PP = fJ(RP, JP);
-        if (PP) return PP
+    function vQ(ee, Qe) {
+      for (let je = ee; void 0 !== je && null !== je; je = KQ(je)) {
+        const ee = MQ(je, Qe);
+        if (ee) return ee
       }
     }
-    const DJ = [yJ("in", zJ, "instantiate", {
+    const SQ = [wQ("in", fQ, "instantiate", {
       tier: "weighted",
       onNamespace: !0
-    }), yJ("is", zJ, "instantiateStreaming", {
+    }), wQ("is", fQ, "instantiateStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), yJ("co", zJ, "compile", {
+    }), wQ("co", fQ, "compile", {
       tier: "weighted",
       onNamespace: !0
-    }), yJ("cs", zJ, "compileStreaming", {
+    }), wQ("cs", fQ, "compileStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), yJ("mo", zJ, "Module", {
+    }), wQ("mo", fQ, "Module", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), yJ("it", zJ, "Instance", {
+    }), wQ("it", fQ, "Instance", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), yJ("me", zJ, "Memory", {
+    }), wQ("me", fQ, "Memory", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), yJ("ex", (function() {
-      return pJ
+    }), wQ("ex", (function() {
+      return NQ
     }), "exports", {
       isGetter: !0,
       tier: "punished"
-    }), yJ("bu", LJ, "buffer", {
+    }), wQ("bu", mQ, "buffer", {
       isGetter: !0,
       tier: "punished"
-    }), yJ("gr", LJ, "grow", {
+    }), wQ("gr", mQ, "grow", {
       tier: "punished"
-    }), yJ("rc", (function() {
+    }), wQ("rc", (function() {
       return "undefined" === typeof Response ? void 0 : Response.prototype
-    }), "clone"), yJ("cr", (function() {
+    }), "clone"), wQ("cr", (function() {
       return globalThis
     }), "crypto", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), yJ("su", (function() {
-      return HJ
+    }), wQ("su", (function() {
+      return pQ
     }), "subtle", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), yJ("dg", (function() {
-      return ZJ
+    }), wQ("dg", (function() {
+      return cQ
     }), "digest", {
       tier: "punished",
       inSecureContext: !0
     })];
 
-    function TJ(PP) {
-      let JP;
+    function hQ(ee) {
+      let Qe;
       try {
-        const RP = IJ(globalThis, PP);
-        JP = "function" === typeof RP ? RP.prototype : void 0
+        const je = oQ(globalThis, ee);
+        Qe = "function" === typeof je ? je.prototype : void 0
       } catch {}
-      return () => JP
+      return () => Qe
     }
 
-    function hJ(PP, JP, RP) {
-      return RP.map((RP => yJ(PP, JP, RP)))
+    function GQ(ee, Qe, je) {
+      return je.map((je => wQ(ee, Qe, je)))
     }
-    const aJ = yJ("rx", TJ("HTMLCanvasElement"), "getContext"),
-      YJ = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
-      iJ = {
-        webgpu: [...hJ("gd", TJ("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...hJ("gq", TJ("GPUQueue"), ["submit", "writeBuffer"]), ...hJ("ge", TJ("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...hJ("gp", TJ("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), aJ],
-        webgl: [...hJ("g2", TJ("WebGL2RenderingContext"), [...YJ, "drawArraysInstanced", "drawElementsInstanced"]), aJ],
-        webgl1: [...hJ("g1", TJ("WebGLRenderingContext"), YJ), aJ]
+    const FQ = wQ("rx", hQ("HTMLCanvasElement"), "getContext"),
+      gQ = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      tQ = {
+        webgpu: [...GQ("gd", hQ("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...GQ("gq", hQ("GPUQueue"), ["submit", "writeBuffer"]), ...GQ("ge", hQ("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...GQ("gp", hQ("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), FQ],
+        webgl: [...GQ("g2", hQ("WebGL2RenderingContext"), [...gQ, "drawArraysInstanced", "drawElementsInstanced"]), FQ],
+        webgl1: [...GQ("g1", hQ("WebGLRenderingContext"), gQ), FQ]
       };
-    let WJ = [];
-    const mJ = new WeakMap;
+    let BQ = [];
+    const zQ = new WeakMap;
 
-    function OJ(PP, JP) {
-      const RP = NP();
+    function LQ(ee, Qe) {
+      const je = Je();
       try {
-        XP(wJ, mJ, [PP, JP])
+        Ue(rQ, zQ, [ee, Qe])
       } finally {
-        cP(RP)
+        We(je)
       }
     }
 
-    function rJ(PP) {
+    function TQ(ee) {
       try {
-        const JP = yR(PP),
-          RP = XP(lJ, mJ, [JP]);
-        return RR(RP, PP) ? XJ(PP, !0) : `${XJ(PP,!1)}${uP(RP??JP)}`
+        const Qe = wj(ee),
+          je = Ue(YQ, zQ, [Qe]);
+        return jj(je, ee) ? UQ(ee, !0) : `${UQ(ee,!1)}${De(je??Qe)}`
       } catch {
-        return `${XJ(PP,!1)}${uP(void 0)}`
+        return `${UQ(ee,!1)}${De(void 0)}`
       }
     }
 
-    function XJ(PP, JP) {
+    function UQ(ee, Qe) {
       let {
-        code: RP,
-        key: AP
-      } = PP;
-      return `wh:${RP}${JP?"-dbg":""}:${AP}`
+        code: je,
+        key: le
+      } = ee;
+      return `wh:${je}${Qe?"-dbg":""}:${le}`
     }
 
-    function oJ(PP) {
-      return Object.values(iJ).flatMap((JP => JP.map((JP => XJ(JP, PP)))))
+    function qQ(ee) {
+      return Object.values(tQ).flatMap((Qe => Qe.map((Qe => UQ(Qe, ee)))))
     }
-    const NJ = new Set(oJ(!0)),
-      cJ = new Set([...oJ(!1), ...NJ]),
-      FJ = XJ(aJ, !1);
+    const JQ = new Set(qQ(!0)),
+      WQ = new Set([...qQ(!1), ...JQ]),
+      CQ = UQ(FQ, !1);
 
-    function kJ(PP) {
-      WJ = iJ[PP]
+    function yQ(ee) {
+      BQ = tQ[ee]
     }
 
-    function qJ(PP) {
-      const JP = NP();
+    function IQ(ee) {
+      const Qe = Je();
       try {
-        return eJ(PP) || eJ(PJ(PP))
+        return HQ(ee) || HQ(eQ(ee))
       } finally {
-        cP(JP)
+        We(Qe)
       }
     }
 
-    function eJ(PP) {
-      return XP(GJ, cJ, [PP])
+    function HQ(ee) {
+      return Ue(nQ, WQ, [ee])
     }
 
-    function dJ(PP) {
-      return new Set(DJ.filter((JP => JP.tier === PP)).map((PP => `wh:${PP.code}`)))
+    function sQ(ee) {
+      return new Set(SQ.filter((Qe => Qe.tier === ee)).map((ee => `wh:${ee.code}`)))
     }
-    const KJ = dJ("punished"),
-      BJ = !1,
-      QJ = new Set(JJ.c),
-      CJ = dJ("weighted");
+    const bQ = sQ("punished"),
+      dQ = !1,
+      kQ = new Set(QQ.c),
+      OQ = sQ("weighted");
 
-    function MJ(PP) {
-      const JP = NP();
+    function XQ(ee) {
+      const Qe = Je();
       try {
-        return tJ(PJ(PP))
+        return EQ(eQ(ee))
       } finally {
-        cP(JP)
+        We(Qe)
       }
     }
 
-    function UJ(PP) {
-      const JP = NP();
+    function xQ(ee) {
+      const Qe = Je();
       try {
-        return PJ(PP)
+        return eQ(ee)
       } finally {
-        cP(JP)
+        We(Qe)
       }
     }
 
-    function tJ(PP) {
-      return XP(GJ, CJ, [PP])
+    function EQ(ee) {
+      return Ue(nQ, OQ, [ee])
     }
 
-    function bJ(PP) {
-      const JP = NP();
+    function VQ(ee) {
+      const Qe = Je();
       try {
-        return VJ(PP)
+        return uQ(ee)
       } finally {
-        cP(JP)
+        We(Qe)
       }
     }
 
-    function VJ(PP) {
-      return XP(GJ, QJ, [PP])
+    function uQ(ee) {
+      return Ue(nQ, kQ, [ee])
     }
 
-    function EJ(PP) {
-      return (0, RJ.c)(PP) || XP(GJ, KJ, [PP])
+    function ZQ(ee) {
+      return (0, jQ.b)(ee) || Ue(nQ, bQ, [ee])
     }
 
-    function uJ(PP) {
-      const JP = NP();
+    function DQ(ee) {
+      const Qe = Je();
       try {
-        return EJ(PP) || VJ(PP)
+        return ZQ(ee) || uQ(ee)
       } finally {
-        cP(JP)
+        We(Qe)
       }
     }
 
-    function PR(PP) {
-      const JP = NP();
+    function ej(ee) {
+      const Qe = Je();
       try {
-        return (0, RJ.c)(PP) || BJ && EJ(PP)
+        return (0, jQ.b)(ee) || dQ && ZQ(ee)
       } finally {
-        cP(JP)
+        We(Qe)
       }
     }
 
-    function JR(PP, JP) {
+    function Qj(ee, Qe) {
       let {
-        isGetter: RP
-      } = JP;
-      const AP = fJ(PP, RP ? "get" : "value");
-      return void 0 === AP ? void 0 : AP.value
+        isGetter: je
+      } = Qe;
+      const le = MQ(ee, je ? "get" : "value");
+      return void 0 === le ? void 0 : le.value
     }
 
-    function RR(PP, JP) {
+    function jj(ee, Qe) {
       let {
-        isConstructor: RP,
-        native: AP
-      } = JP;
-      return "function" === typeof PP && (!(!RP && XP(SJ, PP, ["prototype"])) && null !== XP(sJ, AP, [XP(AJ, PP, [])]))
+        isConstructor: je,
+        native: le
+      } = Qe;
+      return "function" === typeof ee && (!(!je && Ue(RQ, ee, ["prototype"])) && null !== Ue(aQ, le, [Ue(lQ, ee, [])]))
     }
 
-    function AR(PP, JP) {
-      return RR(PP, yJ("", (() => {}), JP, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+    function lj(ee, Qe) {
+      return jj(ee, wQ("", (() => {}), Qe, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
         isConstructor: !0
       } : {}))
     }
-    let fR = null,
-      sR = null;
-    const SR = {
+    let Mj = null,
+      aj = null;
+    const Rj = {
       __proto__: null
     };
-    let GR = 0,
-      lR = null;
-    const wR = 24,
-      IR = 2e4;
+    let nj = 0,
+      Yj = null;
+    const rj = 24,
+      oj = 2e4;
 
-    function gR() {
+    function Kj() {
       try {
-        return globalThis.WebAssembly === vJ
+        return globalThis.WebAssembly === AQ
       } catch {
         return !1
       }
     }
 
-    function jR(PP) {
+    function ij(ee) {
       try {
-        return function(PP) {
+        return function(ee) {
           const {
-            holder: JP,
-            key: RP,
-            onNamespace: AP,
-            inSecureContext: fP
-          } = PP, sP = JP(), SP = nJ(sP, RP);
-          if (!SP) return !(fP && !0 === globalThis.isSecureContext);
-          const GP = JR(SP, PP);
-          if (!RR(GP, PP)) return !1;
-          if (AP) {
-            const JP = globalThis.WebAssembly;
-            if (JP !== sP && null !== JP && ("object" === typeof JP || "function" === typeof JP)) {
-              const AP = IJ(JP, RP);
-              return AP === GP || void 0 === AP || RR(AP, PP)
+            holder: Qe,
+            key: je,
+            onNamespace: le,
+            inSecureContext: Me
+          } = ee, ae = Qe(), Re = vQ(ae, je);
+          if (!Re) return !(Me && !0 === globalThis.isSecureContext);
+          const ne = Qj(Re, ee);
+          if (!jj(ne, ee)) return !1;
+          if (le) {
+            const Qe = globalThis.WebAssembly;
+            if (Qe !== ae && null !== Qe && ("object" === typeof Qe || "function" === typeof Qe)) {
+              const le = oQ(Qe, je);
+              return le === ne || void 0 === le || jj(le, ee)
             }
           }
           return !0
-        }(PP)
+        }(ee)
       } catch {
         return !1
       }
     }
 
-    function vR(PP) {
-      const JP = `wh:${PP.code}`;
-      if ("punished" === PP.tier) return JP;
+    function Aj(ee) {
+      const Qe = `wh:${ee.code}`;
+      if ("punished" === ee.tier) return Qe;
       try {
-        return `${JP}${uP(yR(PP))}`
+        return `${Qe}${De(wj(ee))}`
       } catch {
-        return `${JP}${uP(void 0)}`
+        return `${Qe}${De(void 0)}`
       }
     }
 
-    function yR(PP) {
-      const JP = nJ(PP.holder(), PP.key),
-        RP = void 0 === JP ? void 0 : JR(JP, PP);
-      return PP.onNamespace && !gR() && RR(RP, PP) ? IJ(globalThis.WebAssembly, PP.key) : RP
+    function wj(ee) {
+      const Qe = vQ(ee.holder(), ee.key),
+        je = void 0 === Qe ? void 0 : Qj(Qe, ee);
+      return ee.onNamespace && !Kj() && jj(je, ee) ? oQ(globalThis.WebAssembly, ee.key) : je
     }
 
-    function zR(PP) {
-      if (EJ(PP)) return 5;
-      const JP = PJ(PP);
-      return tJ(JP) ? 4 : VJ(PP) ? 3 : eJ(JP) ? function(PP) {
-        return XP(GJ, NJ, [PP])
-      }(JP) ? -1 : JP === FJ ? 0 : 1 : 2
+    function fj(ee) {
+      if (ZQ(ee)) return 5;
+      const Qe = eQ(ee);
+      return EQ(Qe) ? 4 : uQ(ee) ? 3 : HQ(Qe) ? function(ee) {
+        return Ue(nQ, JQ, [ee])
+      }(Qe) ? -1 : Qe === CQ ? 0 : 1 : 2
     }
 
-    function pR() {
-      const PP = function() {
-        const PP = oP();
-        return TP === LP || TP === HP ? (XP = rP, OP = WP) : XP = SP, PP
+    function Nj() {
+      const ee = function() {
+        const ee = qe();
+        return he === me || he === pe ? (Ue = Te, Le = Be) : Ue = Re, ee
       }();
       try {
-        if (null === fR || !EJ(fR)) {
-          const PP = function() {
-            if (void 0 === vJ) return null;
-            let PP = gR() ? null : "wh:wa";
-            const JP = JP => {
-              null !== JP && (null === PP || zR(JP) > zR(PP)) && (PP = JP)
+        if (null === Mj || !ZQ(Mj)) {
+          const ee = function() {
+            if (void 0 === AQ) return null;
+            let ee = Kj() ? null : "wh:wa";
+            const Qe = Qe => {
+              null !== Qe && (null === ee || fj(Qe) > fj(ee)) && (ee = Qe)
             };
-            for (let RP = 0; RP < DJ.length; RP++) {
-              const PP = DJ[RP];
-              void 0 === PP || jR(PP) || JP(vR(PP))
+            for (let je = 0; je < SQ.length; je++) {
+              const ee = SQ[je];
+              void 0 === ee || ij(ee) || Qe(Aj(ee))
             }
-            JP((0, JJ.m)());
-            for (let RP = 0; RP < WJ.length; RP++) {
-              const PP = WJ[RP];
-              void 0 === PP || jR(PP) || JP(rJ(PP))
+            Qe((0, QQ.o)());
+            for (let je = 0; je < BQ.length; je++) {
+              const ee = BQ[je];
+              void 0 === ee || ij(ee) || Qe(TQ(ee))
             }
-            return PP
+            return ee
           }();
-          (null === fR || null !== PP && zR(PP) > zR(fR)) && (fR = PP)
+          (null === Mj || null !== ee && fj(ee) > fj(Mj)) && (Mj = ee)
         }
       } finally {
-        cP(PP)
+        We(ee)
       }
     }
 
-    function xR(PP, JP) {
-      if ("load" === JP) return void(sR ??= (0, RJ.k)(PP, JP));
-      const RP = (0, RJ.k)(PP, JP);
-      for (let AP = 0; AP < GR; AP++)
-        if (SR[AP] === RP) return;
-      GR < wR && (SR[GR++] = RP)
+    function Pj(ee, Qe) {
+      if ("load" === Qe) return void(aj ??= (0, jQ.i)(ee, Qe));
+      const je = (0, jQ.i)(ee, Qe);
+      for (let le = 0; le < nj; le++)
+        if (Rj[le] === je) return;
+      nj < rj && (Rj[nj++] = je)
     }
 
-    function LR() {
-      let PP = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if (null !== sR) return sR;
-      if (PP && pR(), null !== fR) return fR;
-      if (void 0 === vJ) return "wn:unsupported";
-      const JP = (0, AP.o)();
-      return null === JP ? function(PP) {
-        if (0 === GR) return null;
-        if (PP || null === lR) {
-          let PP = 0;
+    function mj() {
+      let ee = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if (null !== aj) return aj;
+      if (ee && Nj(), null !== Mj) return Mj;
+      if (void 0 === AQ) return "wn:unsupported";
+      const Qe = (0, le.w)();
+      return null === Qe ? function(ee) {
+        if (0 === nj) return null;
+        if (ee || null === Yj) {
+          let ee = 0;
           try {
-            PP = (jJ() / IR | 0) % GR
+            ee = (iQ() / oj | 0) % nj
           } catch {}
-          lR = SR[PP] ?? SR[0]
+          Yj = Rj[ee] ?? Rj[0]
         }
-        return lR
-      }(PP) : `wn:${JP}`
+        return Yj
+      }(ee) : `wn:${Qe}`
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

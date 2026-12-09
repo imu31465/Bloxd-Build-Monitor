@@ -1,608 +1,608 @@
 export const id = 304;
 export const ids = [304];
 export const modules = {
-  45569: (PP, JP, RP) => {
-    RP.d(JP, {
-      noaDevTools: () => gP
+  45481: (ee, Qe, je) => {
+    je.d(Qe, {
+      noaDevTools: () => Ke
     });
-    var AP = RP(41353),
-      fP = RP(41343),
-      sP = RP(3016),
-      SP = RP(2160),
-      GP = RP(45348);
+    var le = je(41303),
+      Me = je(41289),
+      ae = je(2981),
+      Re = je(2119),
+      ne = je(45257);
 
-    function lP(PP) {
+    function Ye(ee) {
       const {
-        og: JP
-      } = PP, RP = JP.engine, AP = {
-        width: RP.getRenderWidth(),
-        height: RP.getRenderHeight()
+        CK: Qe
+      } = ee, je = Qe.engine, le = {
+        width: je.getRenderWidth(),
+        height: je.getRenderHeight()
       };
       return {
-        canvas: RP.getRenderingCanvas(),
-        maxTextureSize: RP.getCaps().maxTextureSize,
-        mg: () => !PP.Ng,
-        resize: (PP, JP) => {
-          RP.setSize(PP, JP)
+        canvas: je.getRenderingCanvas(),
+        maxTextureSize: je.getCaps().maxTextureSize,
+        UK: () => !ee.yK,
+        resize: (ee, Qe) => {
+          je.setSize(ee, Qe)
         },
         restoreSize: () => {
-          RP.setSize(AP.width, AP.height), JP.resize()
+          je.setSize(le.width, le.height), Qe.resize()
         },
-        onFrameDrawn: RP => {
-          const AP = () => {
-            JP.VY && RP()
+        onFrameDrawn: je => {
+          const le = () => {
+            Qe.aT && je()
           };
-          return PP.on("afterRender", AP), () => {
-            PP.off("afterRender", AP)
+          return ee.on("afterRender", le), () => {
+            ee.off("afterRender", le)
           }
         }
       }
     }
-    var wP = RP(36940);
+    var re = je(36955);
 
-    function IP(PP, JP) {
+    function oe(ee, Qe) {
       let {
-        width: wP,
-        height: IP,
-        colouring: gP
-      } = JP;
-      const jP = "normals" === gP,
-        vP = "depth" === gP;
-      return new Promise((JP => {
+        width: re,
+        height: oe,
+        colouring: Ke
+      } = Qe;
+      const ie = "normals" === Ke,
+        Ae = "depth" === Ke;
+      return new Promise((Qe => {
         try {
-          const yP = (0, sP.h)();
-          if (yP.og.jz) return "screenshot" !== PP || null !== gP ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void JP()) : void(0, GP.g)(lP(yP), wP, IP).finally(JP);
-          const zP = yP.og.engine,
-            pP = yP.og.YM(),
-            xP = wP,
-            LP = IP;
-          Promise.all([Promise.all([RP.e(324), RP.e(325), RP.e(300)]).then((() => RP(68222))), Promise.all([RP.e(299), RP.e(298), RP.e(324), RP.e(325), RP.e(322), RP.e(326), RP.e(329), RP.e(673), RP.e(305)]).then((() => RP(68228))), Promise.all([RP.e(299), RP.e(298), RP.e(324), RP.e(325), RP.e(322), RP.e(332), RP.e(326), RP.e(334), RP.e(307)]).then((() => RP(68234))), RP.e(714).then((() => RP(68238))), Promise.all([RP.e(298), RP.e(294)]).then((() => RP(40965))), RP.e(323).then((() => RP(68242))), RP.e(303).then((() => RP(68249)))]).then((sP => {
+          const we = (0, ae.i)();
+          if (we.CK.hf) return "screenshot" !== ee || null !== Ke ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void Qe()) : void(0, ne.g)(Ye(we), re, oe).finally(Qe);
+          const fe = we.CK.engine,
+            Ne = we.CK.yE(),
+            Pe = re,
+            me = oe;
+          Promise.all([Promise.all([je.e(324), je.e(325), je.e(300)]).then((() => je(68139))), Promise.all([je.e(299), je.e(298), je.e(324), je.e(325), je.e(322), je.e(326), je.e(329), je.e(673), je.e(305)]).then((() => je(68143))), Promise.all([je.e(299), je.e(298), je.e(324), je.e(325), je.e(322), je.e(332), je.e(326), je.e(334), je.e(307)]).then((() => je(68149))), je.e(714).then((() => je(68157))), Promise.all([je.e(298), je.e(294)]).then((() => je(40907))), je.e(323).then((() => je(68159))), je.e(303).then((() => je(68165)))]).then((ae => {
             const {
-              CreateScreenshotUsingRenderTarget: GP
-            } = sP[1], {
-              ShaderMaterial: lP
-            } = sP[2], {
-              ShaderLanguage: wP
-            } = sP[3], {
-              Cy: IP
-            } = sP[4], {
-              registerDevtoolsShader: gP
-            } = sP[6], yP = wP.GLSL, HP = new Map, ZP = pP.meshes.filter((PP => PP.material));
-            let nP = !1,
-              DP = null;
+              CreateScreenshotUsingRenderTarget: ne
+            } = ae[1], {
+              ShaderMaterial: Ye
+            } = ae[2], {
+              ShaderLanguage: re
+            } = ae[3], {
+              Qf: oe
+            } = ae[4], {
+              registerDevtoolsShader: Ke
+            } = ae[6], we = re.GLSL, pe = new Map, ce = Ne.meshes.filter((ee => ee.material));
+            let ve = !1,
+              Se = null;
 
-            function TP() {
-              var PP;
-              nP && (nP = !1, (0, AP.d)(pP.meshes, !1)), null === (PP = DP) || void 0 === PP || PP(), DP = null, ZP.forEach((PP => {
-                const JP = HP.get(PP);
-                JP && (PP.material = JP)
+            function he() {
+              var ee;
+              ve && (ve = !1, (0, le.h)(Ne.meshes, !1)), null === (ee = Se) || void 0 === ee || ee(), Se = null, ce.forEach((ee => {
+                const Qe = pe.get(ee);
+                Qe && (ee.material = Qe)
               }))
             }
-            if (jP) {
-              const PP = [],
-                JP = [];
-              ZP.forEach((RP => {
-                const AP = RP.name.toLowerCase(),
-                  fP = RP.yE().boundingBox.center,
-                  sP = pP.activeCamera.position.subtract(fP).length();
-                AP.includes("sky") || AP.includes("background") || AP.includes("environment") || sP > 1e3 ? JP.push(RP) : PP.push(RP)
-              })), gP("devtoolsNormal", yP);
-              const RP = new lP("normalMaterial", pP, "devtoolsNormal", {
+            if (ie) {
+              const ee = [],
+                Qe = [];
+              ce.forEach((je => {
+                const le = je.name.toLowerCase(),
+                  Me = je.wZ().boundingBox.center,
+                  ae = Ne.activeCamera.position.subtract(Me).length();
+                le.includes("sky") || le.includes("background") || le.includes("environment") || ae > 1e3 ? Qe.push(je) : ee.push(je)
+              })), Ke("devtoolsNormal", we);
+              const je = new Ye("normalMaterial", Ne, "devtoolsNormal", {
                 attributes: ["position", "normal"],
                 uniforms: ["worldViewProjection", "world"],
-                shaderLanguage: yP
+                shaderLanguage: we
               });
-              gP("devtoolsWhite", yP);
-              const AP = new lP("whiteMaterial", pP, "devtoolsWhite", {
+              Ke("devtoolsWhite", we);
+              const le = new Ye("whiteMaterial", Ne, "devtoolsWhite", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection"],
-                shaderLanguage: yP
+                shaderLanguage: we
               });
-              PP.forEach((PP => {
-                HP.set(PP, PP.material), PP.material = RP
-              })), JP.forEach((PP => {
-                HP.set(PP, PP.material), PP.material = AP
+              ee.forEach((ee => {
+                pe.set(ee, ee.material), ee.material = je
+              })), Qe.forEach((ee => {
+                pe.set(ee, ee.material), ee.material = le
               }))
-            } else if (vP) {
-              gP("devtoolsDepth", yP);
-              const PP = pP.activeCamera.position;
-              let JP = 0,
-                RP = 1 / 0;
-              ZP.forEach((AP => {
-                const fP = AP.name.toLowerCase();
-                if (fP.includes("sky") || fP.includes("background") || fP.includes("environment")) return;
-                const sP = AP.yE().boundingBox.center,
-                  SP = IP.TransformCoordinates(sP, AP.getWorldMatrix()),
-                  GP = PP.subtract(SP).length();
-                GP > 1e3 || (JP = Math.max(JP, GP), RP = Math.min(RP, GP))
+            } else if (Ae) {
+              Ke("devtoolsDepth", we);
+              const ee = Ne.activeCamera.position;
+              let Qe = 0,
+                je = 1 / 0;
+              ce.forEach((le => {
+                const Me = le.name.toLowerCase();
+                if (Me.includes("sky") || Me.includes("background") || Me.includes("environment")) return;
+                const ae = le.wZ().boundingBox.center,
+                  Re = oe.TransformCoordinates(ae, le.getWorldMatrix()),
+                  ne = ee.subtract(Re).length();
+                ne > 1e3 || (Qe = Math.max(Qe, ne), je = Math.min(je, ne))
               }));
-              const AP = JP - RP;
-              JP += .1 * AP, RP = Math.max(0, RP - .1 * AP), console.log(`Depth range: min=${RP.toFixed(2)}, max=${JP.toFixed(2)}, range=${AP.toFixed(2)}`), AP < 1 && (JP = RP + 10);
-              const fP = new lP("depthMaterial", pP, "devtoolsDepth", {
+              const le = Qe - je;
+              Qe += .1 * le, je = Math.max(0, je - .1 * le), console.log(`Depth range: min=${je.toFixed(2)}, max=${Qe.toFixed(2)}, range=${le.toFixed(2)}`), le < 1 && (Qe = je + 10);
+              const Me = new Ye("depthMaterial", Ne, "devtoolsDepth", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection", "world", "cameraPosition", "maxDepth", "minDepth"],
-                shaderLanguage: yP
+                shaderLanguage: we
               });
-              fP.setVector3("cameraPosition", PP), fP.setFloat("maxDepth", JP), fP.setFloat("minDepth", RP), ZP.forEach((PP => {
-                HP.set(PP, PP.material), PP.material = fP
+              Me.setVector3("cameraPosition", ee), Me.setFloat("maxDepth", Qe), Me.setFloat("minDepth", je), ce.forEach((ee => {
+                pe.set(ee, ee.material), ee.material = Me
               }))
             }
-            if ((0, AP.d)(pP.meshes, !0), nP = !0, "glb" === PP && (DP = (0, fP.c)(pP.meshes)), "screenshot" === PP) {
-              let PP = `bloxd-screenshot-${xP}x${LP}-${Date.now()}.png`;
-              jP ? PP = `bloxd-screenshot-normals-${xP}x${LP}-${Date.now()}.png` : vP && (PP = `bloxd-screenshot-depth-${xP}x${LP}-${Date.now()}.png`), GP(zP, pP.activeCamera, {
-                width: xP,
-                height: LP
-              }, (function(RP) {
-                TP(), fetch(RP).then((function(PP) {
-                  return PP.blob()
-                })).then((function(RP) {
-                  (0, SP.downloadBlob)(RP, PP), JP()
-                })).catch((function(PP) {
-                  console.error("Error processing screenshot:", PP), JP()
+            if ((0, le.h)(Ne.meshes, !0), ve = !0, "glb" === ee && (Se = (0, Me.c)(Ne.meshes)), "screenshot" === ee) {
+              let ee = `bloxd-screenshot-${Pe}x${me}-${Date.now()}.png`;
+              ie ? ee = `bloxd-screenshot-normals-${Pe}x${me}-${Date.now()}.png` : Ae && (ee = `bloxd-screenshot-depth-${Pe}x${me}-${Date.now()}.png`), ne(fe, Ne.activeCamera, {
+                width: Pe,
+                height: me
+              }, (function(je) {
+                he(), fetch(je).then((function(ee) {
+                  return ee.blob()
+                })).then((function(je) {
+                  (0, Re.downloadBlob)(je, ee), Qe()
+                })).catch((function(ee) {
+                  console.error("Error processing screenshot:", ee), Qe()
                 }))
               }), "image/png", void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, (function() {
-                console.error("Screenshot timed out"), TP(), JP()
+                console.error("Screenshot timed out"), he(), Qe()
               }))
             } else {
-              let PP = "Rp";
-              jP ? PP = "scene-normals" : vP && (PP = "scene-depth"), jP || vP ? setTimeout((() => {
+              let ee = "KN";
+              ie ? ee = "scene-normals" : Ae && (ee = "scene-depth"), ie || Ae ? setTimeout((() => {
                 (async function() {
                   const {
-                    StandardMaterial: PP
-                  } = await Promise.all([RP.e(299), RP.e(298), RP.e(324), RP.e(325), RP.e(322), RP.e(332), RP.e(331), RP.e(306)]).then((() => RP(44819))), {
-                    Color3: JP
-                  } = await Promise.all([RP.e(299), RP.e(302)]).then((() => RP(41084))), AP = [], fP = [];
-                  if (ZP.forEach((PP => {
-                      const JP = PP.name.toLowerCase(),
-                        RP = PP.yE().boundingBox.center,
-                        sP = pP.activeCamera.position.subtract(RP).length();
-                      JP.includes("sky") || JP.includes("background") || JP.includes("environment") || sP > 1e3 ? fP.push(PP) : AP.push(PP)
-                    })), jP) AP.forEach(((RP, AP) => {
-                    const fP = RP.getVerticesData("normal");
-                    if (fP) {
-                      const sP = [];
-                      for (let PP = 0; PP < fP.length; PP += 3) {
-                        const JP = Math.abs(fP[PP]),
-                          RP = Math.abs(fP[PP + 1]),
-                          AP = Math.abs(fP[PP + 2]);
-                        sP.push(JP, RP, AP, 1)
+                    StandardMaterial: ee
+                  } = await Promise.all([je.e(299), je.e(298), je.e(324), je.e(325), je.e(322), je.e(332), je.e(331), je.e(306)]).then((() => je(44687))), {
+                    Color3: Qe
+                  } = await Promise.all([je.e(299), je.e(302)]).then((() => je(41040))), le = [], Me = [];
+                  if (ce.forEach((ee => {
+                      const Qe = ee.name.toLowerCase(),
+                        je = ee.wZ().boundingBox.center,
+                        ae = Ne.activeCamera.position.subtract(je).length();
+                      Qe.includes("sky") || Qe.includes("background") || Qe.includes("environment") || ae > 1e3 ? Me.push(ee) : le.push(ee)
+                    })), ie) le.forEach(((je, le) => {
+                    const Me = je.getVerticesData("normal");
+                    if (Me) {
+                      const ae = [];
+                      for (let ee = 0; ee < Me.length; ee += 3) {
+                        const Qe = Math.abs(Me[ee]),
+                          je = Math.abs(Me[ee + 1]),
+                          le = Math.abs(Me[ee + 2]);
+                        ae.push(Qe, je, le, 1)
                       }
-                      RP.setVerticesData("color", sP);
-                      const SP = new PP(`vertexColorMat_${AP}`, pP);
-                      SP.disableLighting = !0, SP.emissiveColor = new JP(1, 1, 1), SP.specularColor = new JP(0, 0, 0), RP.material = SP
+                      je.setVerticesData("color", ae);
+                      const Re = new ee(`vertexColorMat_${le}`, Ne);
+                      Re.disableLighting = !0, Re.emissiveColor = new Qe(1, 1, 1), Re.specularColor = new Qe(0, 0, 0), je.material = Re
                     }
-                  })), fP.forEach(((RP, AP) => {
-                    const fP = RP.getVerticesData("position");
-                    if (fP) {
-                      const sP = [],
-                        SP = fP.length / 3;
-                      for (let PP = 0; PP < SP; PP++) sP.push(1, 1, 1, 1);
-                      RP.setVerticesData("color", sP);
-                      const GP = new PP(`whiteMat_${AP}`, pP);
-                      GP.disableLighting = !0, GP.emissiveColor = new JP(1, 1, 1), GP.specularColor = new JP(0, 0, 0), RP.material = GP
+                  })), Me.forEach(((je, le) => {
+                    const Me = je.getVerticesData("position");
+                    if (Me) {
+                      const ae = [],
+                        Re = Me.length / 3;
+                      for (let ee = 0; ee < Re; ee++) ae.push(1, 1, 1, 1);
+                      je.setVerticesData("color", ae);
+                      const ne = new ee(`whiteMat_${le}`, Ne);
+                      ne.disableLighting = !0, ne.emissiveColor = new Qe(1, 1, 1), ne.specularColor = new Qe(0, 0, 0), je.material = ne
                     }
                   }));
-                  else if (vP) {
-                    const RP = pP.activeCamera.position;
-                    let fP = 0,
-                      sP = 1 / 0;
-                    AP.forEach((PP => {
-                      const JP = PP.yE().boundingBox.center,
-                        AP = IP.TransformCoordinates(JP, PP.getWorldMatrix()),
-                        SP = RP.subtract(AP).length();
-                      fP = Math.max(fP, SP), sP = Math.min(sP, SP)
+                  else if (Ae) {
+                    const je = Ne.activeCamera.position;
+                    let Me = 0,
+                      ae = 1 / 0;
+                    le.forEach((ee => {
+                      const Qe = ee.wZ().boundingBox.center,
+                        le = oe.TransformCoordinates(Qe, ee.getWorldMatrix()),
+                        Re = je.subtract(le).length();
+                      Me = Math.max(Me, Re), ae = Math.min(ae, Re)
                     }));
-                    const SP = fP - sP;
-                    fP += .1 * SP, sP = Math.max(0, sP - .1 * SP), SP < 1 && (fP = sP + 10), ZP.forEach(((AP, SP) => {
-                      const GP = AP.name.toLowerCase(),
-                        lP = AP.yE().boundingBox.center,
-                        wP = IP.TransformCoordinates(lP, AP.getWorldMatrix()),
-                        gP = RP.subtract(wP).length();
-                      if (!(GP.includes("sky") || GP.includes("background") || GP.includes("environment") || gP > 1e3)) {
-                        const RP = 1 - Math.min(Math.max((gP - sP) / (fP - sP), 0), 1),
-                          GP = new PP(`depthMat_${SP}`, pP);
-                        GP.diffuseColor = new JP(RP, RP, RP), GP.specularColor = new JP(0, 0, 0), AP.material = GP
+                    const Re = Me - ae;
+                    Me += .1 * Re, ae = Math.max(0, ae - .1 * Re), Re < 1 && (Me = ae + 10), ce.forEach(((le, Re) => {
+                      const ne = le.name.toLowerCase(),
+                        Ye = le.wZ().boundingBox.center,
+                        re = oe.TransformCoordinates(Ye, le.getWorldMatrix()),
+                        Ke = je.subtract(re).length();
+                      if (!(ne.includes("sky") || ne.includes("background") || ne.includes("environment") || Ke > 1e3)) {
+                        const je = 1 - Math.min(Math.max((Ke - ae) / (Me - ae), 0), 1),
+                          ne = new ee(`depthMat_${Re}`, Ne);
+                        ne.diffuseColor = new Qe(je, je, je), ne.specularColor = new Qe(0, 0, 0), le.material = ne
                       }
                     }))
                   }
-                })().then((() => Promise.all([RP.e(299), RP.e(298), RP.e(324), RP.e(325), RP.e(322), RP.e(332), RP.e(326), RP.e(331), RP.e(329), RP.e(321), RP.e(334), RP.e(350), RP.e(673), RP.e(312), RP.e(333), RP.e(297)]).then((() => RP(68253))))).then((JP => JP.GLTF2Export.GLBAsync(pP, PP))).then((PP => {
-                  TP(), PP.downloadFiles(), JP()
-                })).catch((PP => {
-                  console.error("Error exporting GLB:", PP), TP(), JP()
+                })().then((() => Promise.all([je.e(299), je.e(298), je.e(324), je.e(325), je.e(322), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(334), je.e(350), je.e(673), je.e(312), je.e(333), je.e(297)]).then((() => je(68173))))).then((Qe => Qe.GLTF2Export.GLBAsync(Ne, ee))).then((ee => {
+                  he(), ee.downloadFiles(), Qe()
+                })).catch((ee => {
+                  console.error("Error exporting GLB:", ee), he(), Qe()
                 }))
-              }), 100) : Promise.all([RP.e(299), RP.e(298), RP.e(324), RP.e(325), RP.e(322), RP.e(332), RP.e(326), RP.e(331), RP.e(329), RP.e(321), RP.e(334), RP.e(350), RP.e(673), RP.e(312), RP.e(333), RP.e(297)]).then((() => RP(68253))).then((RP => {
-                RP.GLTF2Export.GLBAsync(pP, PP).then((PP => {
-                  TP(), PP.downloadFiles(), JP()
-                })).catch((PP => {
-                  console.error("Error exporting GLB:", PP), TP(), JP()
+              }), 100) : Promise.all([je.e(299), je.e(298), je.e(324), je.e(325), je.e(322), je.e(332), je.e(326), je.e(331), je.e(329), je.e(321), je.e(334), je.e(350), je.e(673), je.e(312), je.e(333), je.e(297)]).then((() => je(68173))).then((je => {
+                je.GLTF2Export.GLBAsync(Ne, ee).then((ee => {
+                  he(), ee.downloadFiles(), Qe()
+                })).catch((ee => {
+                  console.error("Error exporting GLB:", ee), he(), Qe()
                 }))
-              })).catch((PP => {
-                console.error("Error importing serializers:", PP), TP(), JP()
+              })).catch((ee => {
+                console.error("Error importing serializers:", ee), he(), Qe()
               }))
             }
-          })).catch((PP => {
-            console.error("Error downloading the scene:", PP), JP()
+          })).catch((ee => {
+            console.error("Error downloading the scene:", ee), Qe()
           }))
-        } catch (yP) {
-          console.error("Error taking screenshot:", yP), JP()
+        } catch (we) {
+          console.error("Error taking screenshot:", we), Qe()
         }
       }))
     }
-    const gP = new class {
+    const Ke = new class {
       constructor() {
-        this.tools = wP.ALL_DEV_TOOLS
+        this.tools = re.ALL_DEV_TOOLS
       }
-      downloadScene(PP, JP) {
-        return IP(PP, JP)
+      downloadScene(ee, Qe) {
+        return oe(ee, Qe)
       }
-      async setAmbientLightIntensity(PP) {
+      async setAmbientLightIntensity(ee) {
         const {
-          Color3: JP
-        } = await Promise.all([RP.e(299), RP.e(302)]).then((() => RP(41084)));
-        (0, sP.h)().og.YM().ambientColor = JP.FromArray([PP, PP, PP])
+          Color3: Qe
+        } = await Promise.all([je.e(299), je.e(302)]).then((() => je(41040)));
+        (0, ae.i)().CK.yE().ambientColor = Qe.FromArray([ee, ee, ee])
       }
-      capturePhoto(PP, JP, RP) {
-        return function(PP, JP, RP, AP) {
-          return (0, GP.e)(lP(PP), JP, RP, AP)
-        }((0, sP.h)(), PP, JP, RP)
+      capturePhoto(ee, Qe, je) {
+        return function(ee, Qe, je, le) {
+          return (0, ne.d)(Ye(ee), Qe, je, le)
+        }((0, ae.i)(), ee, Qe, je)
       }
       snapshotNextFrame() {
-        return (0, GP.k)(lP((0, sP.h)()))
+        return (0, ne.k)(Ye((0, ae.i)()))
       }
     }
   },
-  45348: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      g: () => wP,
-      k: () => lP
+  45257: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ne,
+      g: () => re,
+      k: () => Ye
     });
-    var AP = RP(2179);
-    const fP = 33177600,
-      sP = 3e4;
-    let SP = !1;
+    var le = je(2132);
+    const Me = 33177600,
+      ae = 3e4;
+    let Re = !1;
 
-    function GP(PP, JP, RP) {
-      let AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    function ne(ee, Qe, je) {
+      let le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        scale: GP = 1,
-        type: lP = "image/png",
-        quality: wP
-      } = AP;
-      return PP.mg() ? SP ? Promise.reject(new Error("A screenshot is already being taken")) : (SP = !0, new Promise(((AP, IP) => {
-        let gP, jP = 2,
-          vP = null;
-        const yP = () => {
-          var JP;
-          SP = !1, null === (JP = vP) || void 0 === JP || JP(), clearTimeout(gP);
+        scale: ne = 1,
+        type: Ye = "image/png",
+        quality: re
+      } = le;
+      return ee.UK() ? Re ? Promise.reject(new Error("A screenshot is already being taken")) : (Re = !0, new Promise(((le, oe) => {
+        let Ke, ie = 2,
+          Ae = null;
+        const we = () => {
+          var Qe;
+          Re = !1, null === (Qe = Ae) || void 0 === Qe || Qe(), clearTimeout(Ke);
           try {
-            PP.restoreSize()
-          } catch (RP) {
-            console.error("A screenshot couldn't size the canvas back", RP)
+            ee.restoreSize()
+          } catch (je) {
+            console.error("A screenshot couldn't size the canvas back", je)
           }
         };
-        gP = setTimeout((() => {
-          yP(), IP(new Error("No frame was drawn to capture"))
-        }), sP);
+        Ke = setTimeout((() => {
+          we(), oe(new Error("No frame was drawn to capture"))
+        }), ae);
         try {
-          const AP = function(PP, JP, RP) {
-            const AP = Math.max(1, PP),
-              sP = Math.max(1, JP),
-              SP = Math.min(1, RP / Math.max(AP, sP), Math.sqrt(fP / (AP * sP)));
+          const le = function(ee, Qe, je) {
+            const le = Math.max(1, ee),
+              ae = Math.max(1, Qe),
+              Re = Math.min(1, je / Math.max(le, ae), Math.sqrt(Me / (le * ae)));
             return {
-              width: Math.max(1, Math.floor(AP * SP)),
-              height: Math.max(1, Math.floor(sP * SP))
+              width: Math.max(1, Math.floor(le * Re)),
+              height: Math.max(1, Math.floor(ae * Re))
             }
-          }(JP, RP, PP.maxTextureSize);
-          PP.resize(AP.width, AP.height, GP * AP.width / Math.max(1, JP))
-        } catch (zP) {
-          return yP(), void IP(zP)
+          }(Qe, je, ee.maxTextureSize);
+          ee.resize(le.width, le.height, ne * le.width / Math.max(1, Qe))
+        } catch (fe) {
+          return we(), void oe(fe)
         }
-        vP = PP.onFrameDrawn((() => {
-          if (jP--, jP > 0) return;
+        Ae = ee.onFrameDrawn((() => {
+          if (ie--, ie > 0) return;
           const {
-            canvas: JP
-          } = PP, RP = {
-            width: JP.width,
-            height: JP.height
+            canvas: Qe
+          } = ee, je = {
+            width: Qe.width,
+            height: Qe.height
           };
           try {
-            "toBlob" in JP ? JP.toBlob((PP => {
-              PP ? AP({
-                blob: PP,
-                ...RP
-              }) : IP(new Error("The canvas gave no image"))
-            }), lP, wP) : JP.convertToBlob({
-              type: lP,
-              quality: wP
-            }).then((PP => {
-              AP({
-                blob: PP,
-                ...RP
+            "toBlob" in Qe ? Qe.toBlob((ee => {
+              ee ? le({
+                blob: ee,
+                ...je
+              }) : oe(new Error("The canvas gave no image"))
+            }), Ye, re) : Qe.convertToBlob({
+              type: Ye,
+              quality: re
+            }).then((ee => {
+              le({
+                blob: ee,
+                ...je
               })
-            }), IP)
-          } catch (zP) {
-            IP(zP)
+            }), oe)
+          } catch (fe) {
+            oe(fe)
           } finally {
-            yP()
+            we()
           }
         }))
       }))) : Promise.reject(new Error("Screenshots need a game to be running"))
     }
 
-    function lP(PP) {
-      return PP.mg() ? new Promise(((JP, RP) => {
-        let AP;
-        const fP = PP.onFrameDrawn((() => {
-          fP(), clearTimeout(AP), createImageBitmap(PP.canvas).then(JP, RP)
+    function Ye(ee) {
+      return ee.UK() ? new Promise(((Qe, je) => {
+        let le;
+        const Me = ee.onFrameDrawn((() => {
+          Me(), clearTimeout(le), createImageBitmap(ee.canvas).then(Qe, je)
         }));
-        AP = setTimeout((() => {
-          fP(), RP(new Error("No frame was drawn to take"))
-        }), sP)
+        le = setTimeout((() => {
+          Me(), je(new Error("No frame was drawn to take"))
+        }), ae)
       })) : Promise.reject(new Error("No game is drawing"))
     }
-    async function wP(PP, JP, RP) {
+    async function re(ee, Qe, je) {
       try {
-        const fP = await GP(PP, JP, RP);
-        (0, AP.e)(fP.blob, `bloxd-screenshot-${fP.width}x${fP.height}-${Date.now()}.png`)
-      } catch (fP) {
-        console.error("Error taking screenshot:", fP)
+        const Me = await ne(ee, Qe, je);
+        (0, le.c)(Me.blob, `bloxd-screenshot-${Me.width}x${Me.height}-${Date.now()}.png`)
+      } catch (Me) {
+        console.error("Error taking screenshot:", Me)
       }
     }
   },
-  41353: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => wP,
-      d: () => GP,
-      g: () => SP
+  41303: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => re,
+      h: () => ne,
+      j: () => Re
     });
-    var AP = RP(41350),
-      fP = RP(41361);
-    let sP = 0;
+    var le = je(41299),
+      Me = je(41305);
+    let ae = 0;
 
-    function SP(PP, JP) {
-      const RP = PP;
-      RP._noaFaceGroups = null !== JP && void 0 !== JP ? JP : null, RP._noaFaceEpoch = -1, RP._noaFaceMask = -1, RP._noaFaceCount = -1, RP._noaFaceMaterial = null;
-      const AP = PP.wW;
-      AP && 1 === AP.length && (AP[0].indexStart = 0, AP[0].indexCount = PP.getTotalIndices())
+    function Re(ee, Qe) {
+      const je = ee;
+      je._noaFaceGroups = null !== Qe && void 0 !== Qe ? Qe : null, je._noaFaceEpoch = -1, je._noaFaceMask = -1, je._noaFaceCount = -1, je._noaFaceMaterial = null;
+      const le = ee.fT;
+      le && 1 === le.length && (le[0].indexStart = 0, le[0].indexCount = ee.getTotalIndices())
     }
 
-    function GP(PP, JP) {
-      if (JP) {
-        sP++;
-        for (const JP of PP) {
-          const PP = JP._noaFaceGroups;
-          PP && SP(JP, PP)
+    function ne(ee, Qe) {
+      if (Qe) {
+        ae++;
+        for (const Qe of ee) {
+          const ee = Qe._noaFaceGroups;
+          ee && Re(Qe, ee)
         }
-      } else sP = Math.max(0, sP - 1)
+      } else ae = Math.max(0, ae - 1)
     }
 
-    function lP(PP, JP, RP) {
-      let fP = -1,
-        sP = 0;
-      for (let SP = 0; SP < AP.f; SP++) {
-        const RP = PP[SP],
-          GP = PP[SP + 1];
-        GP > RP && JP & 1 << AP.c[SP] && (fP < 0 && (fP = RP), sP = GP)
+    function Ye(ee, Qe, je) {
+      let Me = -1,
+        ae = 0;
+      for (let Re = 0; Re < le.f; Re++) {
+        const je = ee[Re],
+          ne = ee[Re + 1];
+        ne > je && Qe & 1 << le.c[Re] && (Me < 0 && (Me = je), ae = ne)
       }
-      return fP < 0 ? (RP[0] = 0, RP[1] = 0, 0) : (RP[0] = fP, RP[1] = sP - fP, sP - fP)
+      return Me < 0 ? (je[0] = 0, je[1] = 0, 0) : (je[0] = Me, je[1] = ae - Me, ae - Me)
     }
-    class wP {
-      constructor(PP, JP) {
-        this.hg = PP, this.engine = JP, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
+    class re {
+      constructor(ee, Qe) {
+        this.tK = ee, this.engine = Qe, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
       }
-      apply(PP, JP) {
-        if (!JP) return;
-        const RP = JP.getProjectionMatrix().m,
-          SP = 0 === sP && 0 === RP[15],
-          GP = JP.globalPosition,
+      apply(ee, Qe) {
+        if (!Qe) return;
+        const je = Qe.getProjectionMatrix().m,
+          Re = 0 === ae && 0 === je[15],
+          ne = Qe.globalPosition,
           {
-            engine: wP
+            engine: re
           } = this,
-          IP = SP ? (0, fP.e)(RP, wP.getRenderWidth(), wP.getRenderHeight()) : 0;
-        GP.x === this.eyeX && GP.y === this.eyeY && GP.z === this.eyeZ && IP === this.focalPx && SP === this.culling || (this.epoch++, this.eyeX = GP.x, this.eyeY = GP.y, this.eyeZ = GP.z, this.focalPx = IP, this.culling = SP);
+          oe = Re ? (0, Me.b)(je, re.getRenderWidth(), re.getRenderHeight()) : 0;
+        ne.x === this.eyeX && ne.y === this.eyeY && ne.z === this.eyeZ && oe === this.focalPx && Re === this.culling || (this.epoch++, this.eyeX = ne.x, this.eyeY = ne.y, this.eyeZ = ne.z, this.focalPx = oe, this.culling = Re);
         const {
-          epoch: gP,
-          range: jP
-        } = this, vP = this.hg / 2, yP = vP * Math.sqrt(3), zP = PP.data, pP = PP.length;
-        let xP = 0;
-        for (let sP = 0; sP < pP; sP++) {
-          const PP = zP[sP],
-            JP = PP._noaFaceGroups;
-          if (JP && (PP._noaFaceEpoch !== gP || PP._noaFaceMaterial !== PP.material)) {
-            PP._noaFaceEpoch = gP, PP._noaFaceMaterial = PP.material;
-            const RP = PP.wW,
-              sP = RP && 1 === RP.length ? RP[0] : null;
-            let wP = -1;
-            if (SP && sP && (0, AP.n)(PP.material)) {
-              const RP = PP.position,
-                AP = GP.x - RP.x,
-                sP = GP.y - RP.y,
-                SP = GP.z - RP.z,
-                lP = AP - vP,
-                gP = sP - vP,
-                jP = SP - vP,
-                zP = Math.sqrt(lP * lP + gP * gP + jP * jP) + yP;
-              wP = (0, fP.j)(JP, AP, sP, SP, (0, fP.f)(zP, IP))
+          epoch: Ke,
+          range: ie
+        } = this, Ae = this.tK / 2, we = Ae * Math.sqrt(3), fe = ee.data, Ne = ee.length;
+        let Pe = 0;
+        for (let ae = 0; ae < Ne; ae++) {
+          const ee = fe[ae],
+            Qe = ee._noaFaceGroups;
+          if (Qe && (ee._noaFaceEpoch !== Ke || ee._noaFaceMaterial !== ee.material)) {
+            ee._noaFaceEpoch = Ke, ee._noaFaceMaterial = ee.material;
+            const je = ee.fT,
+              ae = je && 1 === je.length ? je[0] : null;
+            let re = -1;
+            if (Re && ae && (0, le.u)(ee.material)) {
+              const je = ee.position,
+                le = ne.x - je.x,
+                ae = ne.y - je.y,
+                Re = ne.z - je.z,
+                Ye = le - Ae,
+                Ke = ae - Ae,
+                ie = Re - Ae,
+                fe = Math.sqrt(Ye * Ye + Ke * Ke + ie * ie) + we;
+              re = (0, Me.l)(Qe, le, ae, Re, (0, Me.f)(fe, oe))
             }
-            if (sP && wP !== PP._noaFaceMask) {
-              PP._noaFaceMask = wP;
-              let RP = 0,
-                fP = JP[AP.f]; - 1 !== wP && (fP = lP(JP, wP, jP), RP = jP[0]), PP._noaFaceCount = fP, sP.indexStart = 6 * RP, sP.indexCount = 6 * fP, sP.setBoundingInfo(PP.yE())
+            if (ae && re !== ee._noaFaceMask) {
+              ee._noaFaceMask = re;
+              let je = 0,
+                Me = Qe[le.f]; - 1 !== re && (Me = Ye(Qe, re, ie), je = ie[0]), ee._noaFaceCount = Me, ae.indexStart = 6 * je, ae.indexCount = 6 * Me, ae.setBoundingInfo(ee.wZ())
             }
           }
-          JP && 0 === PP._noaFaceCount || (zP[xP++] = PP)
+          Qe && 0 === ee._noaFaceCount || (fe[Pe++] = ee)
         }
-        PP.length = xP
+        ee.length = Pe
       }
     }
   },
-  41343: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => lP,
-      d: () => GP
+  41289: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Ye,
+      g: () => ne
     });
-    const AP = new WeakSet;
-    let fP = 0;
-    const sP = new Set;
+    const le = new WeakSet;
+    let Me = 0;
+    const ae = new Set;
 
-    function SP(PP, JP) {
-      PP._data = JP
+    function Re(ee, Qe) {
+      ee._data = Qe
     }
 
-    function GP(PP) {
-      var JP, RP;
-      (null !== (JP = null === (RP = PP.getBuffer()) || void 0 === RP ? void 0 : RP.capacity) && void 0 !== JP ? JP : 0) > 0 && (AP.add(PP), 0 === fP ? SP(PP, null) : sP.add(PP))
+    function ne(ee) {
+      var Qe, je;
+      (null !== (Qe = null === (je = ee.getBuffer()) || void 0 === je ? void 0 : je.capacity) && void 0 !== Qe ? Qe : 0) > 0 && (le.add(ee), 0 === Me ? Re(ee, null) : ae.add(ee))
     }
 
-    function lP(PP) {
-      fP++;
-      for (const RP of function(PP) {
-          const JP = new Set;
-          for (const fP of PP) {
-            const PP = fP.geometry;
-            for (const fP of Object.values(null !== (RP = null === PP || void 0 === PP ? void 0 : PP.getVertexBuffers()) && void 0 !== RP ? RP : {})) {
-              var RP;
-              const PP = fP.getWrapperBuffer();
-              AP.has(PP) && JP.add(PP)
+    function Ye(ee) {
+      Me++;
+      for (const je of function(ee) {
+          const Qe = new Set;
+          for (const Me of ee) {
+            const ee = Me.geometry;
+            for (const Me of Object.values(null !== (je = null === ee || void 0 === ee ? void 0 : ee.getVertexBuffers()) && void 0 !== je ? je : {})) {
+              var je;
+              const ee = Me.getWrapperBuffer();
+              le.has(ee) && Qe.add(ee)
             }
           }
-          return JP
-        }(PP)) RP.getData() || wP(RP), sP.add(RP);
-      let JP = !0;
+          return Qe
+        }(ee)) je.getData() || re(je), ae.add(je);
+      let Qe = !0;
       return () => {
-        if (JP && (JP = !1, fP--, 0 === fP)) {
-          for (const PP of sP) SP(PP, null);
-          sP.clear()
+        if (Qe && (Qe = !1, Me--, 0 === Me)) {
+          for (const ee of ae) Re(ee, null);
+          ae.clear()
         }
       }
     }
 
-    function wP(PP) {
-      const JP = PP.getBuffer();
-      if (!JP || !(JP.capacity > 0)) return;
-      const RP = PP._engine,
-        AP = new Uint8Array(JP.capacity);
-      RP.bindArrayBuffer(JP), RP._gl.getBufferSubData(RP._gl.ARRAY_BUFFER, 0, AP), RP._resetVertexBufferBinding(), SP(PP, AP)
+    function re(ee) {
+      const Qe = ee.getBuffer();
+      if (!Qe || !(Qe.capacity > 0)) return;
+      const je = ee._engine,
+        le = new Uint8Array(Qe.capacity);
+      je.bindArrayBuffer(Qe), je._gl.getBufferSubData(je._gl.ARRAY_BUFFER, 0, le), je._resetVertexBufferBinding(), Re(ee, le)
     }
   },
-  41350: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => SP,
-      f: () => sP,
-      g: () => lP,
-      i: () => AP,
-      k: () => GP,
-      l: () => fP,
-      n: () => wP
+  41299: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Re,
+      f: () => ae,
+      h: () => Ye,
+      l: () => le,
+      o: () => ne,
+      r: () => Me,
+      u: () => re
     });
-    const AP = 6,
-      fP = [0, 2, 4, 1, 3, 5, 0, 2],
-      sP = 6,
-      SP = [1, 0, 3, 2, 5, 4];
-    for (let IP = sP; IP < fP.length; IP++)
-      if (fP[IP] !== fP[IP - sP]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
-    const GP = fP.length + 1,
-      lP = (() => {
-        const PP = [];
-        for (let JP = 0; JP < sP; JP++) PP[fP[JP]] = JP;
-        return PP
+    const le = 6,
+      Me = [0, 2, 4, 1, 3, 5, 0, 2],
+      ae = 6,
+      Re = [1, 0, 3, 2, 5, 4];
+    for (let oe = ae; oe < Me.length; oe++)
+      if (Me[oe] !== Me[oe - ae]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
+    const ne = Me.length + 1,
+      Ye = (() => {
+        const ee = [];
+        for (let Qe = 0; Qe < ae; Qe++) ee[Me[Qe]] = Qe;
+        return ee
       })();
 
-    function wP(PP) {
-      return !!PP && PP.backFaceCulling && (0 === PP.transparencyMode || 1 === PP.transparencyMode)
+    function re(ee) {
+      return !!ee && ee.backFaceCulling && (0 === ee.transparencyMode || 1 === ee.transparencyMode)
     }
   },
-  41361: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      f: () => lP,
-      i: () => IP,
-      j: () => wP,
-      m: () => yP
+  41305: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ne,
+      f: () => Ye,
+      j: () => oe,
+      l: () => re,
+      m: () => we
     });
-    var AP = RP(41350);
-    const fP = 1 / 16,
-      sP = 1 / 64,
-      SP = 2048;
-    AP.i;
+    var le = je(41299);
+    const Me = 1 / 16,
+      ae = 1 / 64,
+      Re = 2048;
+    le.l;
 
-    function GP(PP, JP, RP) {
-      return Math.min(Math.abs(PP[0] * JP), Math.abs(PP[5] * RP)) / 2
+    function ne(ee, Qe, je) {
+      return Math.min(Math.abs(ee[0] * Qe), Math.abs(ee[5] * je)) / 2
     }
 
-    function lP(PP, JP) {
-      return fP + sP * PP * PP / JP
+    function Ye(ee, Qe) {
+      return Me + ae * ee * ee / Qe
     }
 
-    function wP(PP, JP, RP, fP, sP) {
-      const SP = AP.k;
-      return IP(PP[SP], PP[SP + 1], PP[SP + 2], PP[SP + 3], PP[SP + 4], PP[SP + 5], JP, RP, fP, sP)
+    function re(ee, Qe, je, Me, ae) {
+      const Re = le.o;
+      return oe(ee[Re], ee[Re + 1], ee[Re + 2], ee[Re + 3], ee[Re + 4], ee[Re + 5], Qe, je, Me, ae)
     }
 
-    function IP(PP, JP, RP, AP, fP, sP, SP, GP, lP, wP) {
-      return (SP <= PP - wP ? 0 : 1) | (SP >= JP + wP ? 0 : 2) | (GP <= RP - wP ? 0 : 4) | (GP >= AP + wP ? 0 : 8) | (lP <= fP - wP ? 0 : 16) | (lP >= sP + wP ? 0 : 32)
+    function oe(ee, Qe, je, le, Me, ae, Re, ne, Ye, re) {
+      return (Re <= ee - re ? 0 : 1) | (Re >= Qe + re ? 0 : 2) | (ne <= je - re ? 0 : 4) | (ne >= le + re ? 0 : 8) | (Ye <= Me - re ? 0 : 16) | (Ye >= ae + re ? 0 : 32)
     }
-    const gP = (() => {
-        const PP = [];
-        for (let JP = 0; JP < AP.l.length; JP++) {
-          let RP = 0;
-          for (let fP = JP + 1; fP <= AP.l.length; fP++) {
-            const sP = 1 << AP.l[fP - 1];
-            if (RP & sP) break;
-            RP |= sP, PP.push({
-              start: JP,
-              end: fP,
-              yJ: RP
+    const Ke = (() => {
+        const ee = [];
+        for (let Qe = 0; Qe < le.r.length; Qe++) {
+          let je = 0;
+          for (let Me = Qe + 1; Me <= le.r.length; Me++) {
+            const ae = 1 << le.r[Me - 1];
+            if (je & ae) break;
+            je |= ae, ee.push({
+              start: Qe,
+              end: Me,
+              vQ: je
             })
           }
         }
-        return PP
+        return ee
       })(),
-      jP = [];
+      ie = [];
 
-    function vP(PP, JP) {
-      const RP = AP.g[JP];
-      return PP[RP + 1] - PP[RP]
+    function Ae(ee, Qe) {
+      const je = le.h[Qe];
+      return ee[je + 1] - ee[je]
     }
 
-    function yP(PP, JP, RP) {
-      let fP = 0;
-      for (let SP = 0; SP < AP.i; SP++) vP(PP, SP) > 0 && (fP |= 1 << SP);
-      if (0 === (JP &= fP)) return 0;
-      if (JP === fP) return RP[0] = 0, RP[1] = PP[AP.f], 1;
-      let sP = null,
-        GP = 1 / 0;
-      for (const wP of function(PP) {
-          let JP = jP[PP];
-          if (JP) return JP;
-          const RP = new Map,
-            AP = (PP, JP) => {
-              const AP = 4 * PP + JP.length / 2;
-              RP.has(AP) || RP.set(AP, {
-                yJ: PP,
-                windows: JP
+    function we(ee, Qe, je) {
+      let Me = 0;
+      for (let Re = 0; Re < le.l; Re++) Ae(ee, Re) > 0 && (Me |= 1 << Re);
+      if (0 === (Qe &= Me)) return 0;
+      if (Qe === Me) return je[0] = 0, je[1] = ee[le.f], 1;
+      let ae = null,
+        ne = 1 / 0;
+      for (const re of function(ee) {
+          let Qe = ie[ee];
+          if (Qe) return Qe;
+          const je = new Map,
+            le = (ee, Qe) => {
+              const le = 4 * ee + Qe.length / 2;
+              je.has(le) || je.set(le, {
+                vQ: ee,
+                windows: Qe
               })
             };
-          for (const sP of gP)
-            if ((sP.yJ & PP) === PP && AP(sP.yJ, [sP.start, sP.end]), 0 !== (sP.yJ & PP))
-              for (const JP of gP) JP.start < sP.end || 0 !== (sP.yJ & JP.yJ) || 0 === (JP.yJ & PP) || ((sP.yJ | JP.yJ) & PP) !== PP || AP(sP.yJ | JP.yJ, [sP.start, sP.end, JP.start, JP.end]);
-          const fP = [...RP.values()];
-          return JP = fP.filter((PP => !fP.some((JP => JP !== PP && (JP.yJ & PP.yJ) === JP.yJ && JP.windows.length <= PP.windows.length)))), jP[PP] = JP, JP
-        }(JP)) {
-        let RP = (wP.windows.length / 2 - 1) * SP;
-        const lP = wP.yJ & ~JP & fP;
-        for (let JP = 0; JP < AP.i; JP++) lP & 1 << JP && (RP += vP(PP, JP));
-        RP < GP && (sP = wP, GP = RP)
+          for (const ae of Ke)
+            if ((ae.vQ & ee) === ee && le(ae.vQ, [ae.start, ae.end]), 0 !== (ae.vQ & ee))
+              for (const Qe of Ke) Qe.start < ae.end || 0 !== (ae.vQ & Qe.vQ) || 0 === (Qe.vQ & ee) || ((ae.vQ | Qe.vQ) & ee) !== ee || le(ae.vQ | Qe.vQ, [ae.start, ae.end, Qe.start, Qe.end]);
+          const Me = [...je.values()];
+          return Qe = Me.filter((ee => !Me.some((Qe => Qe !== ee && (Qe.vQ & ee.vQ) === Qe.vQ && Qe.windows.length <= ee.windows.length)))), ie[ee] = Qe, Qe
+        }(Qe)) {
+        let je = (re.windows.length / 2 - 1) * Re;
+        const Ye = re.vQ & ~Qe & Me;
+        for (let Qe = 0; Qe < le.l; Qe++) Ye & 1 << Qe && (je += Ae(ee, Qe));
+        je < ne && (ae = re, ne = je)
       }
-      const lP = sP.windows;
-      for (let AP = 0; AP < lP.length; AP += 2) {
-        const JP = PP[lP[AP]];
-        RP[AP] = JP, RP[AP + 1] = PP[lP[AP + 1]] - JP
+      const Ye = ae.windows;
+      for (let le = 0; le < Ye.length; le += 2) {
+        const Qe = ee[Ye[le]];
+        je[le] = Qe, je[le + 1] = ee[Ye[le + 1]] - Qe
       }
-      return lP.length / 2
+      return Ye.length / 2
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

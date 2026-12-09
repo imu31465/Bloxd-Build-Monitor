@@ -1,22 +1,22 @@
 export const id = 105;
 export const ids = [105];
 export const modules = {
-  39599: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP
+  39542: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ne
     });
-    var AP = RP(433);
+    var le = je(430);
 
-    function fP(PP) {
-      const JP = /(\d*\.?\d+)px/.exec(PP);
-      return JP ? Number(JP[1]) : null
+    function Me(ee) {
+      const Qe = /(\d*\.?\d+)px/.exec(ee);
+      return Qe ? Number(Qe[1]) : null
     }
 
-    function sP(PP) {
-      return PP.split(/[\s,]+/).pop()
+    function ae(ee) {
+      return ee.split(/[\s,]+/).pop()
     }
-    let SP = !1;
-    const GP = {
+    let Re = !1;
+    const ne = {
       debug: !1,
       align: "center",
       vAlign: "middle",
@@ -27,344 +27,344 @@ export const modules = {
       font: "Arial",
       lineHeight: null,
       justify: !1,
-      drawText: function(PP, JP, AP, GP, lP, wP) {
-        if (lP <= 0 || wP <= 0 || this.fontSize <= 0) return {
+      drawText: function(ee, Qe, le, ne, Ye, re) {
+        if (Ye <= 0 || re <= 0 || this.fontSize <= 0) return {
           height: 0
         };
         const {
-          fontStyle: IP,
-          fontVariant: gP,
-          fontWeight: jP,
-          fontSize: vP,
-          font: yP
-        } = this, zP = [IP, gP, jP, `${vP}px`, yP].filter(Boolean).join(" "), pP = [
-          [jP, `${vP}px`, sP(yP)].filter(Boolean).join(" "), `${vP}px sans-serif`
-        ], xP = PP.font, LP = function(PP, JP, RP) {
-          for (const AP of JP) {
-            PP.font = AP;
-            const JP = fP(PP.font),
-              SP = sP(AP);
-            if (null !== JP && Math.abs(JP - RP) <= .5 && PP.font.toLowerCase().includes(SP.toLowerCase())) return AP
+          fontStyle: oe,
+          fontVariant: Ke,
+          fontWeight: ie,
+          fontSize: Ae,
+          font: we
+        } = this, fe = [oe, Ke, ie, `${Ae}px`, we].filter(Boolean).join(" "), Ne = [
+          [ie, `${Ae}px`, ae(we)].filter(Boolean).join(" "), `${Ae}px sans-serif`
+        ], Pe = ee.font, me = function(ee, Qe, je) {
+          for (const le of Qe) {
+            ee.font = le;
+            const Qe = Me(ee.font),
+              Re = ae(le);
+            if (null !== Qe && Math.abs(Qe - je) <= .5 && ee.font.toLowerCase().includes(Re.toLowerCase())) return le
           }
           return null
-        }(PP, [zP, ...pP], vP);
-        LP !== zP && function(PP, JP, AP) {
-          SP || (SP = !0, Promise.resolve().then((() => RP(1556))).then((RP => {
+        }(ee, [fe, ...Ne], Ae);
+        me !== fe && function(ee, Qe, le) {
+          Re || (Re = !0, Promise.resolve().then((() => je(1539))).then((je => {
             let {
-              kz: fP
-            } = RP;
-            fP(new Error("A canvas didn't take canvasTxt's font"), {
-              font: PP,
-              jg: JP,
-              drawnWith: null !== AP && void 0 !== AP ? AP : "the kept font, scaled"
+              Ef: Me
+            } = je;
+            Me(new Error("A canvas didn't take canvasTxt's font"), {
+              font: ee,
+              fK: Qe,
+              drawnWith: null !== le && void 0 !== le ? le : "the kept font, scaled"
             })
           })).catch((() => {})))
-        }(zP, xP, LP);
-        const HP = fP(PP.font);
-        if (null === LP && null !== HP && HP > 0) {
-          const RP = vP / HP;
-          PP.save();
+        }(fe, Pe, me);
+        const pe = Me(ee.font);
+        if (null === me && null !== pe && pe > 0) {
+          const je = Ae / pe;
+          ee.save();
           try {
-            return PP.scale(RP, RP), {
-              height: this.drawLines(PP, JP, AP / RP, GP / RP, lP / RP, wP / RP, HP).height * RP
+            return ee.scale(je, je), {
+              height: this.drawLines(ee, Qe, le / je, ne / je, Ye / je, re / je, pe).height * je
             }
           } finally {
-            PP.restore()
+            ee.restore()
           }
         }
-        return this.drawLines(PP, JP, AP, GP, lP, wP, vP)
+        return this.drawLines(ee, Qe, le, ne, Ye, re, Ae)
       },
-      drawLines: function(PP, JP, RP, fP, sP, SP, GP) {
-        const lP = RP + sP,
-          wP = fP + SP;
-        let IP, gP = fP + SP / 2 + GP / 2;
-        "right" === this.align ? (IP = lP, PP.textAlign = "right") : "left" === this.align ? (IP = RP, PP.textAlign = "left") : (IP = RP + sP / 2, PP.textAlign = "center");
-        for (const AP of JP) {
-          PP.measureText(AP).width >= sP && (JP = JP.replace(AP, ""))
+      drawLines: function(ee, Qe, je, Me, ae, Re, ne) {
+        const Ye = je + ae,
+          re = Me + Re;
+        let oe, Ke = Me + Re / 2 + ne / 2;
+        "right" === this.align ? (oe = Ye, ee.textAlign = "right") : "left" === this.align ? (oe = je, ee.textAlign = "left") : (oe = je + ae / 2, ee.textAlign = "center");
+        for (const le of Qe) {
+          ee.measureText(le).width >= ae && (Qe = Qe.replace(le, ""))
         }
-        JP = (0, AP._)(JP);
-        const jP = [],
-          vP = JP.split("\n"),
-          yP = this.justify ? PP.measureText("\u200a").width : 0;
-        vP.forEach((JP => {
-          let RP = PP.measureText(JP).width;
-          if (RP <= sP) jP.push(JP);
+        Qe = (0, le.U)(Qe);
+        const ie = [],
+          Ae = Qe.split("\n"),
+          we = this.justify ? ee.measureText("\u200a").width : 0;
+        Ae.forEach((Qe => {
+          let je = ee.measureText(Qe).width;
+          if (je <= ae) ie.push(Qe);
           else {
-            let AP = JP;
-            const fP = sP;
-            let SP, GP, lP;
-            for (RP = PP.measureText(AP).width; RP > fP;) {
-              for (SP = 0, GP = 0, lP = ""; GP < fP;) SP++, lP = AP.substr(0, SP), GP = PP.measureText(lP).width;
-              SP--, lP = lP.substr(0, SP);
-              const JP = SP;
-              if (" " !== AP.substr(SP, 1)) {
+            let le = Qe;
+            const Me = ae;
+            let Re, ne, Ye;
+            for (je = ee.measureText(le).width; je > Me;) {
+              for (Re = 0, ne = 0, Ye = ""; ne < Me;) Re++, Ye = le.substr(0, Re), ne = ee.measureText(Ye).width;
+              Re--, Ye = Ye.substr(0, Re);
+              const Qe = Re;
+              if (" " !== le.substr(Re, 1)) {
                 for (;
-                  " " !== AP.substr(SP, 1) && 0 !== SP;) SP--;
-                0 === SP && (SP = JP), lP = AP.substr(0, SP)
+                  " " !== le.substr(Re, 1) && 0 !== Re;) Re--;
+                0 === Re && (Re = Qe), Ye = le.substr(0, Re)
               }
-              lP = this.justify ? this.justifyLine(PP, lP, yP, "\u200a", sP) : lP, AP = AP.substr(SP), RP = PP.measureText(AP).width, jP.push(lP)
+              Ye = this.justify ? this.justifyLine(ee, Ye, we, "\u200a", ae) : Ye, le = le.substr(Re), je = ee.measureText(le).width, ie.push(Ye)
             }
-            RP > 0 && jP.push(AP)
+            je > 0 && ie.push(le)
           }
         }));
-        const zP = this.lineHeight ? this.lineHeight : this.getTextHeight(PP, JP),
-          pP = zP * (jP.length - 1),
-          xP = pP / 2;
-        let LP = fP;
-        "top" === this.vAlign ? gP = fP + GP : "bottom" === this.vAlign ? (gP = wP - pP, LP = wP) : (LP = fP + SP / 2, gP -= xP), jP.forEach((JP => {
-          JP = JP.trim(), PP.fillText(JP, IP, gP), gP += zP
-        })), this.debug && (PP.lineWidth = 3, PP.strokeStyle = "#00909e", PP.strokeRect(RP, fP, sP, SP), PP.lineWidth = 2, PP.strokeStyle = "#f6d743", PP.beginPath(), PP.moveTo(IP, fP), PP.lineTo(IP, wP), PP.stroke(), PP.strokeStyle = "#ff6363", PP.beginPath(), PP.moveTo(RP, LP), PP.lineTo(lP, LP), PP.stroke());
+        const fe = this.lineHeight ? this.lineHeight : this.getTextHeight(ee, Qe),
+          Ne = fe * (ie.length - 1),
+          Pe = Ne / 2;
+        let me = Me;
+        "top" === this.vAlign ? Ke = Me + ne : "bottom" === this.vAlign ? (Ke = re - Ne, me = re) : (me = Me + Re / 2, Ke -= Pe), ie.forEach((Qe => {
+          Qe = Qe.trim(), ee.fillText(Qe, oe, Ke), Ke += fe
+        })), this.debug && (ee.lineWidth = 3, ee.strokeStyle = "#00909e", ee.strokeRect(je, Me, ae, Re), ee.lineWidth = 2, ee.strokeStyle = "#f6d743", ee.beginPath(), ee.moveTo(oe, Me), ee.lineTo(oe, re), ee.stroke(), ee.strokeStyle = "#ff6363", ee.beginPath(), ee.moveTo(je, me), ee.lineTo(Ye, me), ee.stroke());
         return {
-          height: pP + zP
+          height: Ne + fe
         }
       },
-      getTextHeight: function(PP, JP) {
-        const RP = PP.textBaseline;
-        PP.textBaseline = "bottom";
+      getTextHeight: function(ee, Qe) {
+        const je = ee.textBaseline;
+        ee.textBaseline = "bottom";
         const {
-          actualBoundingBoxAscent: AP
-        } = PP.measureText(JP);
-        return PP.textBaseline = RP, AP
+          actualBoundingBoxAscent: le
+        } = ee.measureText(Qe);
+        return ee.textBaseline = je, le
       },
-      justifyLine: function(PP, JP, RP, AP, fP) {
-        const sP = JP.trim(),
-          SP = PP.measureText(sP).width,
-          GP = sP.split(/\s+/).length - 1,
-          lP = Math.floor((fP - SP) / RP);
-        if (GP <= 0 || lP <= 0) return sP;
-        const wP = Math.floor(lP / GP);
-        let IP = lP - GP * wP,
-          gP = [];
-        for (let jP = 0; jP < wP; jP++) gP.push(AP);
-        gP = gP.join("");
-        return sP.replace(/\s+/g, (PP => {
-          const JP = IP > 0 ? gP + AP : gP;
-          return IP--, PP + JP
+      justifyLine: function(ee, Qe, je, le, Me) {
+        const ae = Qe.trim(),
+          Re = ee.measureText(ae).width,
+          ne = ae.split(/\s+/).length - 1,
+          Ye = Math.floor((Me - Re) / je);
+        if (ne <= 0 || Ye <= 0) return ae;
+        const re = Math.floor(Ye / ne);
+        let oe = Ye - ne * re,
+          Ke = [];
+        for (let ie = 0; ie < re; ie++) Ke.push(le);
+        Ke = Ke.join("");
+        return ae.replace(/\s+/g, (ee => {
+          const Qe = oe > 0 ? Ke + le : Ke;
+          return oe--, ee + Qe
         }))
       }
     }
   },
-  6752: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => zP,
-      i: () => yP,
-      m: () => jP,
-      q: () => IP,
-      t: () => gP
+  6749: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => fe,
+      f: () => we,
+      g: () => ie,
+      i: () => oe,
+      k: () => Ke
     });
-    var AP = RP(3587),
-      fP = RP(457);
-    const sP = 1024,
-      SP = 1536,
-      GP = 2 * AP.k + 1,
-      lP = new Intl.NumberFormat("en", {
+    var le = je(3600),
+      Me = je(450);
+    const ae = 1024,
+      Re = 1536,
+      ne = 2 * le.i + 1,
+      Ye = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      wP = 1.5;
+      re = 1.5;
 
-    function IP(PP, JP, RP) {
-      if ("string" !== typeof PP) return JP;
+    function oe(ee, Qe, je) {
+      if ("string" !== typeof ee) return Qe;
       try {
-        const RP = JSON.parse(PP);
-        return RP && "object" === typeof RP ? RP : JP
-      } catch (AP) {
-        return void 0 !== RP && console.error(`Couldn't parse ${RP}`, AP), JP
+        const je = JSON.parse(ee);
+        return je && "object" === typeof je ? je : Qe
+      } catch (le) {
+        return void 0 !== je && console.error(`Couldn't parse ${je}`, le), Qe
       }
     }
 
-    function gP(PP) {
-      return IP(PP, null, "a leaderboard's rows")
+    function Ke(ee) {
+      return oe(ee, null, "a leaderboard's rows")
     }
 
-    function jP(PP, JP) {
-      var RP, AP;
-      return null !== JP && void 0 !== JP ? JP : {
-        status: null !== (RP = PP.status) && void 0 !== RP ? RP : "loading",
-        entries: null !== (AP = PP.entries) && void 0 !== AP ? AP : []
+    function ie(ee, Qe) {
+      var je, le;
+      return null !== Qe && void 0 !== Qe ? Qe : {
+        status: null !== (je = ee.status) && void 0 !== je ? je : "loading",
+        entries: null !== (le = ee.entries) && void 0 !== le ? le : []
       }
     }
 
-    function vP(PP, JP) {
-      return "number" === typeof PP && Number.isFinite(PP) && PP > 0 ? PP : JP
+    function Ae(ee, Qe) {
+      return "number" === typeof ee && Number.isFinite(ee) && ee > 0 ? ee : Qe
     }
 
-    function yP(PP, JP) {
-      const RP = vP(PP.size, 1);
-      let AP = vP(PP.width, vP(2.5 * RP, 2.5)),
-        fP = vP(PP.height, vP(3.75 * RP, 3.75));
-      Number.isFinite(sP * fP / AP) && Number.isFinite(SP * AP / fP) || (AP = 2.5, fP = 3.75);
-      const GP = fP / AP,
-        lP = Math.max(1, Math.min(sP, JP / GP));
+    function we(ee, Qe) {
+      const je = Ae(ee.size, 1);
+      let le = Ae(ee.width, Ae(2.5 * je, 2.5)),
+        Me = Ae(ee.height, Ae(3.75 * je, 3.75));
+      Number.isFinite(ae * Me / le) && Number.isFinite(Re * le / Me) || (le = 2.5, Me = 3.75);
+      const ne = Me / le,
+        Ye = Math.max(1, Math.min(ae, Qe / ne));
       return {
-        width: AP,
-        height: fP,
-        layoutWidth: Math.max(sP, SP / GP),
-        layoutHeight: Math.max(SP, sP * GP),
-        pixelWidth: Math.round(lP),
-        pixelHeight: Math.round(Math.max(1, Math.min(JP, lP * GP)))
+        width: le,
+        height: Me,
+        layoutWidth: Math.max(ae, Re / ne),
+        layoutHeight: Math.max(Re, ae * ne),
+        pixelWidth: Math.round(Ye),
+        pixelHeight: Math.round(Math.max(1, Math.min(Qe, Ye * ne)))
       }
     }
 
-    function zP(PP, JP, RP, SP, IP, gP) {
-      PP.setTransform(1, 0, 0, 1, 0, 0), PP.fillStyle = fP.M.defaultNameTagBackground, PP.fillRect(0, 0, JP, RP), PP.scale(JP / SP.layoutWidth, RP / SP.layoutHeight), PP.translate((SP.layoutWidth - sP) / 2, 0),
-        function(PP, JP, RP, sP) {
-          var SP, IP, gP, jP;
+    function fe(ee, Qe, je, Re, oe, Ke) {
+      ee.setTransform(1, 0, 0, 1, 0, 0), ee.fillStyle = Me.K.defaultNameTagBackground, ee.fillRect(0, 0, Qe, je), ee.scale(Qe / Re.layoutWidth, je / Re.layoutHeight), ee.translate((Re.layoutWidth - ae) / 2, 0),
+        function(ee, Qe, je, ae) {
+          var Re, oe, Ke, ie;
           const {
-            top: vP,
-            around: yP,
-            showPlayerText: zP,
-            localPlayerDbId: LP
-          } = RP, {
-            whiteUiText: HP,
-            grayUiText: ZP,
-            yellowUiText: nP
-          } = fP.M;
-          PP.textBaseline = "middle";
-          const DP = function(JP, RP, AP, fP, sP, SP) {
-              let GP = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              PP.font = `bold ${fP}px 'Jetbrains Mono', monospace`, PP.fillStyle = sP, PP.textAlign = GP;
-              let lP = JP.replace(/[\r\n\t]/g, " ");
-              if (PP.measureText(lP).width > SP) {
-                for (; lP.length > 0 && PP.measureText(`${lP}\u2026`).width > SP;) lP = lP.slice(0, -1);
-                lP += "\u2026"
+            top: Ae,
+            around: we,
+            showPlayerText: fe,
+            localPlayerDbId: me
+          } = je, {
+            whiteUiText: pe,
+            grayUiText: ce,
+            yellowUiText: ve
+          } = Me.K;
+          ee.textBaseline = "middle";
+          const Se = function(Qe, je, le, Me, ae, Re) {
+              let ne = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              ee.font = `bold ${Me}px 'Jetbrains Mono', monospace`, ee.fillStyle = ae, ee.textAlign = ne;
+              let Ye = Qe.replace(/[\r\n\t]/g, " ");
+              if (ee.measureText(Ye).width > Re) {
+                for (; Ye.length > 0 && ee.measureText(`${Ye}\u2026`).width > Re;) Ye = Ye.slice(0, -1);
+                Ye += "\u2026"
               }
-              PP.fillText(lP, RP, AP)
+              ee.fillText(Ye, je, le)
             },
-            TP = JP => {
-              PP.fillStyle = HP, PP.globalAlpha = .15, PP.fillRect(24, JP, 976, 2), PP.globalAlpha = 1
+            he = Qe => {
+              ee.fillStyle = pe, ee.globalAlpha = .15, ee.fillRect(24, Qe, 976, 2), ee.globalAlpha = 1
             },
-            hP = null === LP ? null : (0, fP.Lc)(LP),
-            aP = PP => null !== hP && PP.playerHash === hP,
-            YP = pP(vP.entries, AP.m),
-            iP = "ready" === vP.status && YP.length > 0,
-            WP = null === yP ? [] : pP(yP.entries, GP),
-            mP = YP.some(aP),
-            OP = null === yP ? null : function(PP) {
-              const JP = PP;
-              if (!JP || !Number.isFinite(JP.rank) || !Number.isFinite(JP.tied) || !Number.isFinite(JP.total)) return null;
-              return JP
-            }(yP.standing),
-            rP = WP.find(aP),
-            XP = YP.find(aP),
-            oP = null === OP || void 0 === rP ? null : {
-              value: rP.value,
-              rank: OP.rank
+            Ge = null === me ? null : (0, Me.xc)(me),
+            Fe = ee => null !== Ge && ee.playerHash === Ge,
+            ge = Ne(Ae.entries, le.l),
+            te = "ready" === Ae.status && ge.length > 0,
+            Be = null === we ? [] : Ne(we.entries, ne),
+            ze = ge.some(Fe),
+            Le = null === we ? null : function(ee) {
+              const Qe = ee;
+              if (!Qe || !Number.isFinite(Qe.rank) || !Number.isFinite(Qe.tied) || !Number.isFinite(Qe.total)) return null;
+              return Qe
+            }(we.standing),
+            Te = Be.find(Fe),
+            Ue = ge.find(Fe),
+            qe = null === Le || void 0 === Te ? null : {
+              value: Te.value,
+              rank: Le.rank
             },
-            NP = xP(YP, void 0 === XP || XP.value === (null === oP || void 0 === oP ? void 0 : oP.value) ? oP : null),
-            cP = xP(WP, oP),
-            FP = (PP, JP) => {
-              const RP = PP.findIndex(aP);
-              return RP >= 0 ? JP[RP] : null
+            Je = Pe(ge, void 0 === Ue || Ue.value === (null === qe || void 0 === qe ? void 0 : qe.value) ? qe : null),
+            We = Pe(Be, qe),
+            Ce = (ee, Qe) => {
+              const je = ee.findIndex(Fe);
+              return je >= 0 ? Qe[je] : null
             },
-            kP = null !== (SP = null !== (IP = null === OP || void 0 === OP ? void 0 : OP.rank) && void 0 !== IP ? IP : FP(WP, cP)) && void 0 !== SP ? SP : FP(YP, NP);
-          PP.font = "bold 34px 'Jetbrains Mono', monospace";
-          const qP = [...iP ? NP : [], ...mP ? [] : cP],
-            eP = Math.min(280, Math.max(0, ...qP.map((JP => PP.measureText(lP.format(JP)).width)))),
-            dP = eP <= 80,
-            KP = dP ? 80 : 32 + eP,
-            BP = dP ? 148 : KP + 28,
-            QP = 660 - BP;
-          DP(`TOP ${AP.m}  /  ALL TIME`, 24, 52, 28, ZP, 976), DP(zP ? String(null !== (gP = JP.title) && void 0 !== gP ? gP : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, HP, 976), DP("RANK", 32, 174, 28, ZP, BP - 40), DP("PLAYER", BP, 174, 28, ZP, QP), DP(zP ? String(null !== (jP = JP.scoreLabel) && void 0 !== jP ? jP : "Score").slice(0, 24) : "Score", 992, 174, 28, ZP, 304, "right"), TP(202);
-          const CP = (sP - 232) / (AP.m + wP + GP),
-            MP = 208 + AP.m * CP,
-            UP = MP + wP * CP,
-            tP = (JP, RP, AP, fP) => {
-              const sP = aP(JP);
-              PP.fillStyle = sP ? nP : HP, PP.globalAlpha = sP ? .15 : fP ? .035 : 0, PP.fillRect(24, AP - CP / 2 + 1, 976, CP - 2), PP.globalAlpha = 1;
-              const SP = sP ? nP : HP;
-              DP(lP.format(RP), KP, AP, 34, SP, dP ? 80 : eP, dP ? "center" : "right"), DP(zP ? String(JP.name).slice(0, 64) : "Player", BP, AP, 34, SP, QP);
-              const GP = lP.format(JP.value);
-              DP(PP.measureText(GP).width > 304 ? JP.value.toExponential(6) : GP, 992, AP, 34, SP, 304, "right")
+            ye = null !== (Re = null !== (oe = null === Le || void 0 === Le ? void 0 : Le.rank) && void 0 !== oe ? oe : Ce(Be, We)) && void 0 !== Re ? Re : Ce(ge, Je);
+          ee.font = "bold 34px 'Jetbrains Mono', monospace";
+          const Ie = [...te ? Je : [], ...ze ? [] : We],
+            He = Math.min(280, Math.max(0, ...Ie.map((Qe => ee.measureText(Ye.format(Qe)).width)))),
+            se = He <= 80,
+            be = se ? 80 : 32 + He,
+            de = se ? 148 : be + 28,
+            ke = 660 - de;
+          Se(`TOP ${le.l}  /  ALL TIME`, 24, 52, 28, ce, 976), Se(fe ? String(null !== (Ke = Qe.title) && void 0 !== Ke ? Ke : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, pe, 976), Se("RANK", 32, 174, 28, ce, de - 40), Se("PLAYER", de, 174, 28, ce, ke), Se(fe ? String(null !== (ie = Qe.scoreLabel) && void 0 !== ie ? ie : "Score").slice(0, 24) : "Score", 992, 174, 28, ce, 304, "right"), he(202);
+          const Oe = (ae - 232) / (le.l + re + ne),
+            Xe = 208 + le.l * Oe,
+            xe = Xe + re * Oe,
+            Ee = (Qe, je, le, Me) => {
+              const ae = Fe(Qe);
+              ee.fillStyle = ae ? ve : pe, ee.globalAlpha = ae ? .15 : Me ? .035 : 0, ee.fillRect(24, le - Oe / 2 + 1, 976, Oe - 2), ee.globalAlpha = 1;
+              const Re = ae ? ve : pe;
+              Se(Ye.format(je), be, le, 34, Re, se ? 80 : He, se ? "center" : "right"), Se(fe ? String(Qe.name).slice(0, 64) : "Player", de, le, 34, Re, ke);
+              const ne = Ye.format(Qe.value);
+              Se(ee.measureText(ne).width > 304 ? Qe.value.toExponential(6) : ne, 992, le, 34, Re, 304, "right")
             };
-          if (iP)
-            for (const [AP, fP] of YP.entries()) tP(fP, NP[AP], 208 + (AP + .5) * CP, AP % 2 === 0);
+          if (te)
+            for (const [le, Me] of ge.entries()) Ee(Me, Je[le], 208 + (le + .5) * Oe, le % 2 === 0);
           else {
-            const PP = "error" === vP.status,
-              JP = PP ? "Couldn't load leaderboard" : "ready" === vP.status ? "No scores yet" : "Loading leaderboard\u2026",
-              RP = PP ? "Trying again shortly" : "ready" === vP.status ? "Be the first on the board!" : "Fetching the top players",
-              AP = (208 + MP) / 2;
-            DP(JP, 512, AP - 28, 40, PP ? fP.M.redUiText : HP, 960, "center"), DP(RP, 512, AP + 27, 30, ZP, 960, "center")
+            const ee = "error" === Ae.status,
+              Qe = ee ? "Couldn't load leaderboard" : "ready" === Ae.status ? "No scores yet" : "Loading leaderboard\u2026",
+              je = ee ? "Trying again shortly" : "ready" === Ae.status ? "Be the first on the board!" : "Fetching the top players",
+              le = (208 + Xe) / 2;
+            Se(Qe, 512, le - 28, 40, ee ? Me.K.redUiText : pe, 960, "center"), Se(je, 512, le + 27, 30, ce, 960, "center")
           }
-          const bP = MP + wP * CP / 2;
-          if (null === kP) TP(bP);
+          const Ve = Xe + re * Oe / 2;
+          if (null === ye) he(Ve);
           else {
-            const JP = null === OP ? 0 : OP.tied - 1,
-              RP = `YOUR RANK #${lP.format(kP)}${null===OP?"":` of ${lP.format(OP.total)}`}`;
-            PP.font = "bold 36px 'Jetbrains Mono', monospace";
-            const AP = Math.max(20, Math.min(36, Math.floor(34560 / PP.measureText(RP).width)));
-            DP(RP, 512, bP - (JP > 0 ? 15 : 0), AP, nP, 960, "center"), JP > 0 && DP(`Tied with ${lP.format(JP)} other${1===JP?"":"s"}`, 512, bP + 24, 24, ZP, 960, "center")
+            const Qe = null === Le ? 0 : Le.tied - 1,
+              je = `YOUR RANK #${Ye.format(ye)}${null===Le?"":` of ${Ye.format(Le.total)}`}`;
+            ee.font = "bold 36px 'Jetbrains Mono', monospace";
+            const le = Math.max(20, Math.min(36, Math.floor(34560 / ee.measureText(je).width)));
+            Se(je, 512, Ve - (Qe > 0 ? 15 : 0), le, ve, 960, "center"), Qe > 0 && Se(`Tied with ${Ye.format(Qe)} other${1===Qe?"":"s"}`, 512, Ve + 24, 24, ce, 960, "center")
           }
-          if (null === yP) return;
-          const VP = UP + GP * CP / 2;
-          if (mP) DP(`You're in the top ${AP.m}!`, 512, VP, 40, nP, 960, "center");
-          else if (0 === WP.length) DP("You're not on this board yet", 512, VP, 34, ZP, 960, "center");
+          if (null === we) return;
+          const ue = xe + ne * Oe / 2;
+          if (ze) Se(`You're in the top ${le.l}!`, 512, ue, 40, ve, 960, "center");
+          else if (0 === Be.length) Se("You're not on this board yet", 512, ue, 34, ce, 960, "center");
           else
-            for (const [AP, fP] of WP.entries()) tP(fP, cP[AP], UP + (AP + .5) * CP, AP % 2 === 0)
-        }(PP, IP, gP, SP.layoutHeight)
+            for (const [le, Me] of Be.entries()) Ee(Me, We[le], xe + (le + .5) * Oe, le % 2 === 0)
+        }(ee, oe, Ke, Re.layoutHeight)
     }
 
-    function pP(PP, JP) {
-      return Array.isArray(PP) ? PP.slice(0, JP).filter((PP => PP && Number.isFinite(PP.rank) && Number.isFinite(PP.value))) : []
+    function Ne(ee, Qe) {
+      return Array.isArray(ee) ? ee.slice(0, Qe).filter((ee => ee && Number.isFinite(ee.rank) && Number.isFinite(ee.value))) : []
     }
 
-    function xP(PP, JP) {
-      const RP = [];
-      let AP = !1;
-      return PP.forEach(((fP, sP) => {
-        if (null !== JP && fP.value === JP.value) return void RP.push(JP.rank);
-        const SP = sP > 0 && fP.value === PP[sP - 1].value;
-        SP || (AP = 0 === sP && 1 !== fP.rank), RP.push(SP && !AP ? RP[sP - 1] : fP.rank)
-      })), RP
+    function Pe(ee, Qe) {
+      const je = [];
+      let le = !1;
+      return ee.forEach(((Me, ae) => {
+        if (null !== Qe && Me.value === Qe.value) return void je.push(Qe.rank);
+        const Re = ae > 0 && Me.value === ee[ae - 1].value;
+        Re || (le = 0 === ae && 1 !== Me.rank), je.push(Re && !le ? je[ae - 1] : Me.rank)
+      })), je
     }
   },
-  39533: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => fP,
-      g: () => sP
+  39467: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me,
+      g: () => ae
     });
-    const AP = 32;
+    const le = 32;
 
-    function fP(PP) {
-      return Array.from(PP).length
+    function Me(ee) {
+      return Array.from(ee).length
     }
 
-    function sP(PP) {
-      const JP = [""];
-      let RP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        fP = "";
-      const sP = () => {
-        JP.push(""), RP = 0, fP = ""
+    function ae(ee) {
+      const Qe = [""];
+      let je = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        Me = "";
+      const ae = () => {
+        Qe.push(""), je = 0, Me = ""
       };
-      for (const SP of PP.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(SP)) sP();
-        else if (/^\s+$/.test(SP)) fP += SP;
-      else if (SP.length > 0) {
-        const PP = Array.from(SP);
-        RP > 0 && RP + fP.length + PP.length > AP && sP(), JP[JP.length - 1] += fP, RP += fP.length, fP = "";
-        for (const fP of PP) RP >= AP && sP(), JP[JP.length - 1] += fP, RP++
+      for (const Re of ee.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(Re)) ae();
+        else if (/^\s+$/.test(Re)) Me += Re;
+      else if (Re.length > 0) {
+        const ee = Array.from(Re);
+        je > 0 && je + Me.length + ee.length > le && ae(), Qe[Qe.length - 1] += Me, je += Me.length, Me = "";
+        for (const Me of ee) je >= le && ae(), Qe[Qe.length - 1] += Me, je++
       }
-      return JP[JP.length - 1] += fP, JP
+      return Qe[Qe.length - 1] += Me, Qe
     }
   },
-  39603: (PP, JP, RP) => {
-    RP.d(JP, {
-      A: () => zP,
-      E: () => pP,
-      I: () => xP,
-      L: () => HP,
-      c: () => fP,
-      d: () => vP,
-      g: () => SP,
-      k: () => yP,
-      l: () => LP,
-      p: () => jP,
-      s: () => ZP,
-      t: () => sP,
-      u: () => IP,
-      w: () => gP
+  39544: (ee, Qe, je) => {
+    je.d(Qe, {
+      A: () => fe,
+      E: () => Ne,
+      I: () => Pe,
+      K: () => pe,
+      c: () => Me,
+      g: () => Ae,
+      j: () => Re,
+      l: () => we,
+      p: () => me,
+      q: () => ie,
+      r: () => ce,
+      v: () => ae,
+      w: () => oe,
+      y: () => Ke
     });
-    var AP = RP(2356);
-    const fP = [{
+    var le = je(2311);
+    const Me = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -381,68 +381,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function sP(PP) {
-      return (0, AP.w)(PP.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function ae(ee) {
+      return (0, le.v)(ee.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function SP(PP, JP) {
+    function Re(ee, Qe) {
       const {
-        numLines: RP,
-        charsPerLine: AP
-      } = fP[JP];
-      return nP(PP, RP, AP, !1)
+        numLines: je,
+        charsPerLine: le
+      } = Me[Qe];
+      return ve(ee, je, le, !1)
     }
-    const GP = 7 / 8,
-      lP = .25,
-      wP = 8;
+    const ne = 7 / 8,
+      Ye = .25,
+      re = 8;
 
-    function IP(PP, JP) {
+    function oe(ee, Qe) {
       return {
-        width: Math.min(PP, wP) - 2 * lP,
-        height: Math.min(JP, wP) - 2 * lP
+        width: Math.min(ee, re) - 2 * Ye,
+        height: Math.min(Qe, re) - 2 * Ye
       }
     }
 
-    function gP(PP, JP, RP) {
-      const AP = IP(PP, JP),
+    function Ke(ee, Qe, je) {
+      const le = oe(ee, Qe),
         {
-          numLines: sP,
-          charsPerLine: SP
-        } = fP[RP];
+          numLines: ae,
+          charsPerLine: Re
+        } = Me[je];
       return {
-        numLines: Math.max(1, Math.floor(sP / GP * AP.height)),
-        charsPerLine: Math.max(1, Math.floor(SP * AP.width))
+        numLines: Math.max(1, Math.floor(ae / ne * le.height)),
+        charsPerLine: Math.max(1, Math.floor(Re * le.width))
       }
     }
 
-    function jP(PP, JP, RP, AP) {
+    function ie(ee, Qe, je, le) {
       const {
-        numLines: fP,
-        charsPerLine: sP
-      } = gP(RP, AP, JP);
-      return nP(PP, fP, sP, !1)
+        numLines: Me,
+        charsPerLine: ae
+      } = Ke(je, le, Qe);
+      return ve(ee, Me, ae, !1)
     }
-    const vP = 32e3;
+    const Ae = 32e3;
 
-    function yP(PP) {
-      return PP.slice(0, vP)
+    function we(ee) {
+      return ee.slice(0, Ae)
     }
-    const zP = 512e3,
-      pP = 64,
-      xP = zP;
+    const fe = 512e3,
+      Ne = 64,
+      Pe = fe;
 
-    function LP(PP, JP) {
-      const RP = Math.max(0, xP - JP),
-        AP = Math.min(zP, RP);
-      return PP.slice(0, AP)
+    function me(ee, Qe) {
+      const je = Math.max(0, Pe - Qe),
+        le = Math.min(fe, je);
+      return ee.slice(0, le)
     }
-    const HP = {
+    const pe = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      FI: {
+      yo: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -454,25 +454,25 @@ export const modules = {
       }
     };
 
-    function ZP(PP, JP) {
+    function ce(ee, Qe) {
       const {
-        numLines: RP,
-        charsPerLine: AP
-      } = HP[JP];
-      return nP(PP, RP, AP, !1)
+        numLines: je,
+        charsPerLine: le
+      } = pe[Qe];
+      return ve(ee, je, le, !1)
     }
 
-    function nP(PP, JP, RP, AP, fP) {
-      (fP || AP) && (PP = PP.slice(0, null !== fP && void 0 !== fP ? fP : JP * RP));
-      const sP = PP.split("\n");
-      if (sP.length > JP && sP.splice(JP, sP.length - JP), !AP)
-        for (let SP = 0; SP < sP.length; SP++) {
-          const PP = sP[SP];
-          PP.length > RP && (sP[SP] = PP.substring(0, RP), sP.length < JP && sP.splice(SP + 1, 0, PP.substring(RP)))
+    function ve(ee, Qe, je, le, Me) {
+      (Me || le) && (ee = ee.slice(0, null !== Me && void 0 !== Me ? Me : Qe * je));
+      const ae = ee.split("\n");
+      if (ae.length > Qe && ae.splice(Qe, ae.length - Qe), !le)
+        for (let Re = 0; Re < ae.length; Re++) {
+          const ee = ae[Re];
+          ee.length > je && (ae[Re] = ee.substring(0, je), ae.length < Qe && ae.splice(Re + 1, 0, ee.substring(je)))
         }
-      return sP.join("\n")
+      return ae.join("\n")
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

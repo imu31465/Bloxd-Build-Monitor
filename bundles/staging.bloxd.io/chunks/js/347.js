@@ -1,1581 +1,1581 @@
 export const id = 347;
 export const ids = [347];
 export const modules = {
-  45480: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => DJ
+  45379: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => SQ
     });
-    var AP = RP(71),
-      fP = RP(1337),
-      sP = RP.n(fP),
-      SP = RP(39937),
-      GP = RP(1442),
-      lP = RP(1706),
-      wP = RP(6228),
-      IP = RP(45487),
-      gP = RP(39917),
-      jP = RP(39930),
-      vP = RP(1536);
+    var le = je(69),
+      Me = je(1315),
+      ae = je.n(Me),
+      Re = je(39906),
+      ne = je(1412),
+      Ye = je(1676),
+      re = je(6210),
+      oe = je(45383),
+      Ke = je(39885),
+      ie = je(39898),
+      Ae = je(1515);
 
-    function yP(PP) {
+    function we(ee) {
       let {
-        badge: JP,
-        rarities: RP,
-        picked: AP,
-        onPick: fP,
-        dragProps: SP,
-        endsIn: lP = null,
-        caption: wP = null
-      } = PP;
+        badge: Qe,
+        rarities: je,
+        picked: le,
+        onPick: Me,
+        dragProps: Re,
+        endsIn: Ye = null,
+        caption: re = null
+      } = ee;
       const {
-        t: yP,
-        selectedLanguage: zP
-      } = (0, GP.A)(), {
-        face: pP
-      } = JP, xP = JP.tiers.length > 1, LP = RP.get(pP.key), HP = (0, IP.j)(JP), ZP = null !== HP, nP = [(0, jP.J)(yP, pP), ...LP ? [(0, jP.w)(yP, zP.code, LP)] : [], ...ZP ? [yP("achievements:toClaimTag")] : [], ...lP ? [(0, jP.p)(yP, zP.code, lP)] : [], ...null !== wP ? [wP] : []].join(" \xb7 ");
-      return (0, vP.jsxs)("button", {
-        ...SP,
+        t: we,
+        selectedLanguage: fe
+      } = (0, ne.F)(), {
+        face: Ne
+      } = Qe, Pe = Qe.tiers.length > 1, me = je.get(Ne.key), pe = (0, oe.k)(Qe), ce = null !== pe, ve = [(0, ie.G)(we, Ne), ...me ? [(0, ie.u)(we, fe.code, me)] : [], ...ce ? [we("achievements:toClaimTag")] : [], ...Ye ? [(0, ie.n)(we, fe.code, Ye)] : [], ...null !== re ? [re] : []].join(" \xb7 ");
+      return (0, Ae.jsxs)("button", {
+        ...Re,
         type: "button",
-        className: sP()("AchievementCabinetBadge", {
-          Picked: AP,
-          ToClaim: ZP
+        className: ae()("AchievementCabinetBadge", {
+          Picked: le,
+          ToClaim: ce
         }),
-        "aria-pressed": AP,
-        title: nP,
-        onClick: PP => {
-          fP(PP.currentTarget)
+        "aria-pressed": le,
+        title: ve,
+        onClick: ee => {
+          Me(ee.currentTarget)
         },
-        children: [(0, vP.jsxs)("span", {
+        children: [(0, Ae.jsxs)("span", {
           className: "AchievementCabinetBadgeTile",
-          children: [(0, vP.jsx)(gP.b, {
-            scope: pP.scope,
-            id: pP.id,
-            locked: null === pP.unlockedAt,
-            hidden: pP.hidden,
+          children: [(0, Ae.jsx)(Ke.d, {
+            scope: Ne.scope,
+            id: Ne.id,
+            locked: null === Ne.unlockedAt,
+            hidden: Ne.hidden,
             lockBadge: !1
-          }), HP && (0, vP.jsx)("span", {
-            className: sP()("AchievementCabinetBadgeClaim", {
-              Here: HP.here
+          }), pe && (0, Ae.jsx)("span", {
+            className: ae()("AchievementCabinetBadgeClaim", {
+              Here: pe.here
             })
-          }), lP && (0, vP.jsx)("span", {
+          }), Ye && (0, Ae.jsx)("span", {
             className: "AchievementCabinetBadgeEndsIn",
-            children: (0, jP.G)(yP, zP.code, lP)
-          }), xP && (0, vP.jsx)("span", {
+            children: (0, ie.C)(we, fe.code, Ye)
+          }), Pe && (0, Ae.jsx)("span", {
             className: "AchievementCabinetBadgeTiers",
-            children: JP.tiers.map((PP => (0, vP.jsx)("span", {
-              className: sP()("AchievementCabinetBadgeTier", {
-                Earned: null !== PP.unlockedAt,
-                ToClaim: PP.toClaim
+            children: Qe.tiers.map((ee => (0, Ae.jsx)("span", {
+              className: ae()("AchievementCabinetBadgeTier", {
+                Earned: null !== ee.unlockedAt,
+                ToClaim: ee.toClaim
               })
-            }, PP.key)))
+            }, ee.key)))
           })]
-        }), null !== wP && (0, vP.jsx)("span", {
+        }), null !== re && (0, Ae.jsx)("span", {
           className: "AchievementCabinetBadgeCaption",
-          children: wP
+          children: re
         })]
       })
     }
-    var zP = RP(1784),
-      pP = RP(1673),
-      xP = RP(45495),
-      LP = RP(45504),
-      HP = RP(752),
-      ZP = RP(151);
-    const nP = 5;
+    var fe = je(1768),
+      Ne = je(1652),
+      Pe = je(45395),
+      me = je(45399),
+      pe = je(706),
+      ce = je(151);
+    const ve = 5;
 
-    function DP(PP, JP) {
-      return null !== JP && PP.achName.toLowerCase() === JP.toLowerCase()
+    function Se(ee, Qe) {
+      return null !== Qe && ee.achName.toLowerCase() === Qe.toLowerCase()
     }
-    var TP = RP(4866),
-      hP = RP(4421),
-      aP = RP(1357),
-      YP = RP(2e3),
-      iP = RP(45510);
+    var he = je(4890),
+      Ge = je(4402),
+      Fe = je(1333),
+      ge = je(1987),
+      te = je(45405);
 
-    function WP(PP) {
+    function Be(ee) {
       let {
-        friends: JP,
-        achievementKey: RP,
-        companion: fP
-      } = PP;
+        friends: Qe,
+        achievementKey: je,
+        companion: Me
+      } = ee;
       const {
-        t: SP,
-        selectedLanguage: wP
-      } = (0, GP.A)(), {
-        userContext: IP
-      } = (0, aP.e)(), [gP, jP] = (0, AP.useState)(null), [yP, zP] = (0, AP.useState)(null), pP = (0, AP.useRef)(!0);
-      (0, AP.useEffect)((() => (pP.current = !0, () => {
-        pP.current = !1
+        t: Re,
+        selectedLanguage: re
+      } = (0, ne.F)(), {
+        userContext: oe
+      } = (0, Fe.c)(), [Ke, ie] = (0, le.useState)(null), [we, fe] = (0, le.useState)(null), Ne = (0, le.useRef)(!0);
+      (0, le.useEffect)((() => (Ne.current = !0, () => {
+        Ne.current = !1
       })), []);
-      const xP = function(PP, JP, RP) {
-        const AP = (0, ZP.b)(PP.achHeld, JP);
-        if (!AP) return null;
-        const fP = AP.achNamed.map((JP => PP.achFriends[JP]));
-        null !== AP.achWith && (fP.push(PP.achFriends[AP.achWith]), fP.sort(((PP, JP) => PP.achName.localeCompare(JP.achName))));
-        const sP = PP => DP(PP, RP),
-          SP = fP.some(sP),
-          GP = SP ? AP.achCount - 1 : AP.achCount;
-        return 0 === GP ? null : {
-          count: GP,
-          named: fP.filter((PP => !sP(PP))).slice(0, nP),
-          others: SP
+      const Pe = function(ee, Qe, je) {
+        const le = (0, ce.c)(ee.achHeld, Qe);
+        if (!le) return null;
+        const Me = le.achNamed.map((Qe => ee.achFriends[Qe]));
+        null !== le.achWith && (Me.push(ee.achFriends[le.achWith]), Me.sort(((ee, Qe) => ee.achName.localeCompare(Qe.achName))));
+        const ae = ee => Se(ee, je),
+          Re = Me.some(ae),
+          ne = Re ? le.achCount - 1 : le.achCount;
+        return 0 === ne ? null : {
+          count: ne,
+          named: Me.filter((ee => !ae(ee))).slice(0, ve),
+          others: Re
         }
-      }(JP, RP, fP);
-      if (!xP) return null;
-      const LP = (null === gP || void 0 === gP ? void 0 : gP.key) === RP ? function(PP, JP) {
-          return PP.filter((PP => !DP(PP, JP)))
-        }(gP.friends, fP) : null,
-        HP = LP && LP.length > 0 ? LP : null,
-        TP = null !== HP && void 0 !== HP ? HP : xP.named,
-        hP = HP ? 0 : xP.count - xP.named.length,
-        WP = HP ? HP.length : xP.count;
-      return (0, vP.jsxs)("div", {
+      }(Qe, je, Me);
+      if (!Pe) return null;
+      const me = (null === Ke || void 0 === Ke ? void 0 : Ke.key) === je ? function(ee, Qe) {
+          return ee.filter((ee => !Se(ee, Qe)))
+        }(Ke.friends, Me) : null,
+        pe = me && me.length > 0 ? me : null,
+        he = null !== pe && void 0 !== pe ? pe : Pe.named,
+        Ge = pe ? 0 : Pe.count - Pe.named.length,
+        Be = pe ? pe.length : Pe.count;
+      return (0, Ae.jsxs)("div", {
         className: "AchievementFriendsLine",
-        children: [(0, vP.jsxs)("span", {
+        children: [(0, Ae.jsxs)("span", {
           className: "AchievementFriendsLineCount",
-          children: [(0, vP.jsx)(lP.b, {
+          children: [(0, Ae.jsx)(Ye.e, {
             name: "user-group"
-          }), mP(SP, WP.toLocaleString(wP.code), 1 === WP, xP.others)]
-        }), TP.length > 0 && (0, vP.jsxs)("span", {
-          className: sP()("AchievementFriendsLineNames", {
-            AchievementFriendsLineEveryone: null !== HP
+          }), ze(Re, Be.toLocaleString(re.code), 1 === Be, Pe.others)]
+        }), he.length > 0 && (0, Ae.jsxs)("span", {
+          className: ae()("AchievementFriendsLineNames", {
+            AchievementFriendsLineEveryone: null !== pe
           }),
-          children: [TP.map((PP => (0, vP.jsx)(OP, {
-            friend: PP
-          }, PP.achName))), hP > 0 && (0, vP.jsx)("button", {
+          children: [he.map((ee => (0, Ae.jsx)(Le, {
+            friend: ee
+          }, ee.achName))), Ge > 0 && (0, Ae.jsx)("button", {
             type: "button",
             className: "AchievementFriendsLineMore",
-            disabled: yP === RP,
+            disabled: we === je,
             onClick: () => {
-              if (yP === RP) return;
-              const PP = RP;
-              zP(PP), (0, iP.e)(IP, PP).then((JP => {
-                pP.current && JP && JP.length > 0 && jP({
-                  key: PP,
-                  friends: JP
+              if (we === je) return;
+              const ee = je;
+              fe(ee), (0, te.b)(oe, ee).then((Qe => {
+                Ne.current && Qe && Qe.length > 0 && ie({
+                  key: ee,
+                  friends: Qe
                 })
-              })).catch((PP => {
-                console.error("Failed to load an achievement's friends", PP), pP.current && YP.i.showMessage({
+              })).catch((ee => {
+                console.error("Failed to load an achievement's friends", ee), Ne.current && ge.h.showMessage({
                   translationKey: "achievements:friendsMoreFailed"
                 })
               })).finally((() => {
-                pP.current && zP((JP => JP === PP ? null : JP))
+                Ne.current && fe((Qe => Qe === ee ? null : Qe))
               }))
             },
-            children: SP("achievements:friendsMore", {
-              count: hP.toLocaleString(wP.code)
+            children: Re("achievements:friendsMore", {
+              count: Ge.toLocaleString(re.code)
             })
           })]
         })]
       })
     }
 
-    function mP(PP, JP, RP, AP) {
-      return AP ? RP ? PP("achievements:otherFriendsHaveOne") : PP("achievements:otherFriendsHaveMany", {
-        count: JP
-      }) : RP ? PP("achievements:friendsHaveOne") : PP("achievements:friendsHaveMany", {
-        count: JP
+    function ze(ee, Qe, je, le) {
+      return le ? je ? ee("achievements:otherFriendsHaveOne") : ee("achievements:otherFriendsHaveMany", {
+        count: Qe
+      }) : je ? ee("achievements:friendsHaveOne") : ee("achievements:friendsHaveMany", {
+        count: Qe
       })
     }
 
-    function OP(PP) {
+    function Le(ee) {
       let {
-        friend: JP
-      } = PP;
-      const RP = (0, AP.useRef)(null);
-      return (0, AP.useEffect)((() => () => {
-        hP.c.release(RP)
-      }), []), (0, vP.jsx)("button", {
-        ref: RP,
+        friend: Qe
+      } = ee;
+      const je = (0, le.useRef)(null);
+      return (0, le.useEffect)((() => () => {
+        Ge.d.release(je)
+      }), []), (0, Ae.jsx)("button", {
+        ref: je,
         type: "button",
         className: "AchievementFriendName",
-        [hP.d]: !0,
+        [Ge.f]: !0,
         onClick: () => {
-          const PP = (0, TP.d)(JP.achName);
-          hP.c.toggle(RP, {
-            playerSocialPreview: null !== PP && void 0 !== PP ? PP : rP(JP),
+          const ee = (0, he.e)(Qe.achName);
+          Ge.d.toggle(je, {
+            playerSocialPreview: null !== ee && void 0 !== ee ? ee : Te(Qe),
             isFriend: !0,
-            showLocation: void 0 !== PP,
-            anchor: RP.current
+            showLocation: void 0 !== ee,
+            anchor: je.current
           })
         },
-        children: JP.achName
+        children: Qe.achName
       })
     }
 
-    function rP(PP) {
+    function Te(ee) {
       return {
         isError: !1,
-        name: PP.achName,
-        urlId: PP.achUrlId,
+        name: ee.achName,
+        urlId: ee.achUrlId,
         ranks: [],
         cosmetics: {},
-        nameColour: HP.b,
+        nameColour: pe.b,
         location: {
           status: "offline"
         }
       }
     }
-    var XP = RP(45518),
-      oP = RP(45521),
-      NP = RP(45524),
-      cP = RP(45527);
+    var Ue = je(45411),
+      qe = je(45416),
+      Je = je(45424),
+      We = je(45431);
 
-    function FP(PP) {
+    function Ce(ee) {
       let {
-        badge: JP,
-        snapshot: RP,
-        context: fP,
-        shownKey: SP,
-        onShowTier: yP,
-        onClose: pP,
-        nowMs: HP
-      } = PP;
+        badge: Qe,
+        snapshot: je,
+        context: Me,
+        shownKey: Re,
+        onShowTier: we,
+        onClose: Ne,
+        nowMs: pe
+      } = ee;
       const {
-        t: ZP,
-        selectedLanguage: nP
-      } = (0, GP.A)(), DP = (0, IP.r)(JP, SP), TP = (0, IP.n)(JP, DP), hP = null === DP.unlockedAt, aP = (0, jP.l)(ZP, DP), YP = hP ? DP : JP.next, iP = null === YP || null === YP.countsIn || YP.hidden ? null : (0, jP.h)(ZP, YP.countsIn, YP.scope, YP.countsInMaxPerMinute), mP = fP.rarities.get(DP.key), OP = hP || DP.toClaim ? (0, jP.P)(ZP, nP.code, DP.xp) : null, rP = (0, XP.g)(ZP, nP.code, DP, HP), oP = (0, AP.useRef)(null), NP = (0, AP.useRef)(null), {
-        after: FP
-      } = (0, wP.g)(oP, "y", DP.key), KP = (0, AP.useRef)(!0);
-      return (0, AP.useEffect)((() => {
-        var PP;
-        null === SP || KP.current || (null === (PP = NP.current) || void 0 === PP || PP.focus());
-        KP.current = !1
-      }), [SP]), (0, vP.jsxs)("div", {
-        ref: oP,
-        className: sP()("AchievementCabinetDetail", (0, LP.e)(DP.difficulty), {
-          MoreBelow: FP
+        t: ce,
+        selectedLanguage: ve
+      } = (0, ne.F)(), Se = (0, oe.A)(Qe, Re), he = (0, oe.w)(Qe, Se), Ge = null === Se.unlockedAt, Fe = (0, ie.k)(ce, Se), ge = Ge ? Se : Qe.next, te = null === ge || null === ge.countsIn || ge.hidden ? null : (0, ie.i)(ce, ge.countsIn, ge.scope, ge.countsInMaxPerMinute), ze = Me.rarities.get(Se.key), Le = Ge || Se.toClaim ? (0, ie.R)(ce, ve.code, Se.xp) : null, Te = (0, Ue.f)(ce, ve.code, Se, pe), qe = (0, le.useRef)(null), Je = (0, le.useRef)(null), {
+        after: Ce
+      } = (0, re.e)(qe, "y", Se.key), be = (0, le.useRef)(!0);
+      return (0, le.useEffect)((() => {
+        var ee;
+        null === Re || be.current || (null === (ee = Je.current) || void 0 === ee || ee.focus());
+        be.current = !1
+      }), [Re]), (0, Ae.jsxs)("div", {
+        ref: qe,
+        className: ae()("AchievementCabinetDetail", (0, me.d)(Se.difficulty), {
+          MoreBelow: Ce
         }),
-        children: [(0, vP.jsx)(zP.J, {
+        children: [(0, Ae.jsx)(fe.T, {
           className: "AchievementCabinetDetailClose",
-          ariaLabel: ZP("notifications:close"),
-          onClick: pP,
-          children: (0, vP.jsx)(lP.b, {
+          ariaLabel: ce("notifications:close"),
+          onClick: Ne,
+          children: (0, Ae.jsx)(Ye.e, {
             name: "xmark"
           })
-        }), (0, vP.jsxs)("div", {
-          ref: NP,
+        }), (0, Ae.jsxs)("div", {
+          ref: Je,
           className: "AchievementCabinetDetailHead",
           tabIndex: -1,
-          children: [(0, vP.jsx)(gP.b, {
+          children: [(0, Ae.jsx)(Ke.d, {
             className: "AchievementCabinetDetailIcon",
-            scope: DP.scope,
-            id: DP.id,
-            locked: hP,
-            hidden: DP.hidden
-          }), (0, vP.jsxs)("div", {
+            scope: Se.scope,
+            id: Se.id,
+            locked: Ge,
+            hidden: Se.hidden
+          }), (0, Ae.jsxs)("div", {
             className: "AchievementCabinetDetailHeading",
-            children: [(0, vP.jsx)("span", {
+            children: [(0, Ae.jsx)("span", {
               className: "AchievementCabinetDetailTitle",
-              children: (0, jP.J)(ZP, DP)
-            }), (0, vP.jsxs)("span", {
+              children: (0, ie.G)(ce, Se)
+            }), (0, Ae.jsxs)("span", {
               className: "AchievementCabinetDetailSub",
-              children: [(0, vP.jsx)("span", {
-                children: (0, jP.A)(ZP, DP.scope)
-              }), DP.tier && (0, vP.jsx)("span", {
-                children: (0, jP.E)(ZP, DP.tier)
-              }), (0, vP.jsx)(LP.d, {
-                difficulty: DP.difficulty
-              }), null !== OP && (0, vP.jsx)("span", {
-                children: OP
-              }), DP.toClaim && (0, vP.jsx)("span", {
+              children: [(0, Ae.jsx)("span", {
+                children: (0, ie.v)(ce, Se.scope)
+              }), Se.tier && (0, Ae.jsx)("span", {
+                children: (0, ie.y)(ce, Se.tier)
+              }), (0, Ae.jsx)(me.c, {
+                difficulty: Se.difficulty
+              }), null !== Le && (0, Ae.jsx)("span", {
+                children: Le
+              }), Se.toClaim && (0, Ae.jsx)("span", {
                 className: "AchievementCabinetDetailClaimTag",
-                children: ZP("achievements:toClaimTag")
-              }), null !== rP && (0, vP.jsx)("span", {
-                children: rP
+                children: ce("achievements:toClaimTag")
+              }), null !== Te && (0, Ae.jsx)("span", {
+                children: Te
               })]
             })]
           })]
-        }), (aP || null !== iP) && (0, vP.jsxs)("p", {
+        }), (Fe || null !== te) && (0, Ae.jsxs)("p", {
           className: "AchievementCabinetDetailDescription",
-          children: [aP, null !== iP && (0, vP.jsx)(eP, {
-            text: iP
+          children: [Fe, null !== te && (0, Ae.jsx)(He, {
+            text: te
           })]
-        }), (0, vP.jsx)(kP, {
-          view: DP
-        }), mP && (0, vP.jsx)(cP.c, {
-          rarity: mP
-        }), null !== DP.companion && (0, vP.jsxs)("span", {
+        }), (0, Ae.jsx)(ye, {
+          view: Se
+        }), ze && (0, Ae.jsx)(We.d, {
+          rarity: ze
+        }), null !== Se.companion && (0, Ae.jsxs)("span", {
           className: "AchievementCabinetDetailCompanion",
-          children: [(0, vP.jsx)(lP.b, {
+          children: [(0, Ae.jsx)(Ye.e, {
             name: "user-group"
-          }), ZP("achievements:earnedWith", {
-            name: DP.companion
+          }), ce("achievements:earnedWith", {
+            name: Se.companion
           })]
-        }), fP.friends && (0, vP.jsx)(WP, {
-          friends: fP.friends,
-          achievementKey: DP.key,
-          companion: DP.companion
-        }), (fP.claims || fP.saveShowcase) && (0, vP.jsxs)("div", {
-          className: sP()("AchievementCabinetDetailActions", {
-            Hidden: hP
+        }), Me.friends && (0, Ae.jsx)(Be, {
+          friends: Me.friends,
+          achievementKey: Se.key,
+          companion: Se.companion
+        }), (Me.claims || Me.saveShowcase) && (0, Ae.jsxs)("div", {
+          className: ae()("AchievementCabinetDetailActions", {
+            Hidden: Ge
           }),
-          children: [fP.claims && (0, vP.jsx)(xP.i, {
-            badge: JP,
-            claims: fP.claims,
+          children: [Me.claims && (0, Ae.jsx)(Pe.d, {
+            badge: Qe,
+            claims: Me.claims,
             className: "AchievementCabinetDetailAction",
             failedClassName: "AchievementCabinetDetailActionFailed"
-          }), null !== JP.face.unlockedAt && fP.saveShowcase && (0, vP.jsx)(dP, {
-            badge: JP,
-            snapshot: RP,
-            save: fP.saveShowcase
+          }), null !== Qe.face.unlockedAt && Me.saveShowcase && (0, Ae.jsx)(se, {
+            badge: Qe,
+            snapshot: je,
+            save: Me.saveShowcase
           })]
-        }), TP.length > 0 && (0, vP.jsx)("ol", {
+        }), he.length > 0 && (0, Ae.jsx)("ol", {
           className: "AchievementCabinetTiers",
-          children: TP.map((PP => (0, vP.jsx)("li", {
-            children: (0, vP.jsx)(qP, {
-              view: PP,
-              next: PP === JP.next,
+          children: he.map((ee => (0, Ae.jsx)("li", {
+            children: (0, Ae.jsx)(Ie, {
+              view: ee,
+              next: ee === Qe.next,
               onPick: () => {
-                yP(PP.key)
+                we(ee.key)
               }
             })
-          }, PP.key)))
+          }, ee.key)))
         })]
       })
     }
 
-    function kP(PP) {
+    function ye(ee) {
       let {
-        view: JP
-      } = PP;
+        view: Qe
+      } = ee;
       const {
-        t: RP,
-        selectedLanguage: AP
-      } = (0, GP.A)();
-      return null !== JP.unlockedAt ? (0, vP.jsx)("span", {
+        t: je,
+        selectedLanguage: le
+      } = (0, ne.F)();
+      return null !== Qe.unlockedAt ? (0, Ae.jsx)("span", {
         className: "AchievementCabinetDetailDate",
-        children: JP.undated ? RP("achievements:earned") : RP("achievements:unlockedOn", {
-          date: (0, jP.c)(AP.code, JP.unlockedAt)
+        children: Qe.undated ? je("achievements:earned") : je("achievements:unlockedOn", {
+          date: (0, ie.d)(le.code, Qe.unlockedAt)
         })
-      }) : JP.hidden ? (0, vP.jsx)("span", {
+      }) : Qe.hidden ? (0, Ae.jsx)("span", {
         className: "AchievementCabinetDetailSecret",
-        children: RP("achievements:secretProgress")
-      }) : JP.progress && (0, vP.jsx)(NP.b, {
-        value: JP.progress.value,
-        target: JP.progress.target
+        children: je("achievements:secretProgress")
+      }) : Qe.progress && (0, Ae.jsx)(Je.b, {
+        value: Qe.progress.value,
+        target: Qe.progress.target
       })
     }
 
-    function qP(PP) {
+    function Ie(ee) {
       let {
-        view: JP,
-        next: RP,
-        onPick: AP
-      } = PP;
+        view: Qe,
+        next: je,
+        onPick: le
+      } = ee;
       const {
-        t: fP,
-        selectedLanguage: SP
-      } = (0, GP.A)(), lP = null === JP.unlockedAt, wP = lP ? (0, jP.P)(fP, SP.code, JP.xp) : JP.undated ? fP("achievements:earned") : (0, jP.c)(SP.code, JP.unlockedAt);
-      return (0, vP.jsxs)("button", {
+        t: Me,
+        selectedLanguage: Re
+      } = (0, ne.F)(), Ye = null === Qe.unlockedAt, re = Ye ? (0, ie.R)(Me, Re.code, Qe.xp) : Qe.undated ? Me("achievements:earned") : (0, ie.d)(Re.code, Qe.unlockedAt);
+      return (0, Ae.jsxs)("button", {
         type: "button",
-        className: sP()("AchievementCabinetTier", (0, LP.e)(JP.difficulty), {
-          Locked: lP,
-          Next: RP
+        className: ae()("AchievementCabinetTier", (0, me.d)(Qe.difficulty), {
+          Locked: Ye,
+          Next: je
         }),
-        onClick: AP,
-        children: [(0, vP.jsx)(gP.b, {
-          scope: JP.scope,
-          id: JP.id,
-          locked: lP,
-          hidden: JP.hidden,
+        onClick: le,
+        children: [(0, Ae.jsx)(Ke.d, {
+          scope: Qe.scope,
+          id: Qe.id,
+          locked: Ye,
+          hidden: Qe.hidden,
           lockBadge: !1
-        }), (0, vP.jsxs)("span", {
+        }), (0, Ae.jsxs)("span", {
           className: "AchievementCabinetTierBody",
-          children: [(0, vP.jsxs)("span", {
+          children: [(0, Ae.jsxs)("span", {
             className: "AchievementCabinetTierTitle",
-            children: [(0, vP.jsx)("span", {
-              children: (0, jP.J)(fP, JP)
-            }), (0, vP.jsxs)("span", {
+            children: [(0, Ae.jsx)("span", {
+              children: (0, ie.G)(Me, Qe)
+            }), (0, Ae.jsxs)("span", {
               className: "AchievementCabinetTierMeta",
-              children: [(0, vP.jsx)(LP.d, {
-                difficulty: JP.difficulty
-              }), null !== wP && (0, vP.jsxs)("span", {
-                children: [wP, JP.toClaim && (0, vP.jsxs)(vP.Fragment, {
-                  children: [" \xb7 ", (0, vP.jsx)("span", {
+              children: [(0, Ae.jsx)(me.c, {
+                difficulty: Qe.difficulty
+              }), null !== re && (0, Ae.jsxs)("span", {
+                children: [re, Qe.toClaim && (0, Ae.jsxs)(Ae.Fragment, {
+                  children: [" \xb7 ", (0, Ae.jsx)("span", {
                     className: "AchievementCabinetTierClaim",
-                    children: fP("achievements:toClaimTag")
+                    children: Me("achievements:toClaimTag")
                   })]
                 })]
               })]
             })]
-          }), (0, vP.jsx)("span", {
+          }), (0, Ae.jsx)("span", {
             className: "AchievementCabinetTierDescription",
-            children: (0, jP.l)(fP, JP)
-          }), RP && (0, vP.jsx)(kP, {
-            view: JP
+            children: (0, ie.k)(Me, Qe)
+          }), je && (0, Ae.jsx)(ye, {
+            view: Qe
           })]
         })]
       })
     }
 
-    function eP(PP) {
+    function He(ee) {
       let {
-        text: JP
-      } = PP;
-      return (0, vP.jsx)(pP.g, {
+        text: Qe
+      } = ee;
+      return (0, Ae.jsx)(Ne.g, {
         delayShow: 0,
         tapToggles: !0,
         edgeGap: 8,
-        tooltipInner: (0, vP.jsx)("div", {
+        tooltipInner: (0, Ae.jsx)("div", {
           className: "CircleInfoTooltip",
-          children: JP
+          children: Qe
         }),
-        children: (0, vP.jsx)("button", {
+        children: (0, Ae.jsx)("button", {
           type: "button",
           className: "AchievementCabinetDetailCountsIn",
-          "aria-label": JP,
-          children: (0, vP.jsx)(lP.b, {
+          "aria-label": Qe,
+          children: (0, Ae.jsx)(Ye.e, {
             name: "circle-question"
           })
         })
       })
     }
 
-    function dP(PP) {
+    function se(ee) {
       let {
-        badge: JP,
-        snapshot: RP,
-        save: fP
-      } = PP;
+        badge: Qe,
+        snapshot: je,
+        save: Me
+      } = ee;
       const {
-        t: sP
-      } = (0, GP.A)(), [wP, gP] = (0, AP.useState)(!1), jP = (0, oP.f)(), [yP, xP] = (0, AP.useState)(null), LP = PP => (0, IP.b)(JP, PP), HP = RP.showcase.some(LP), ZP = !HP && RP.showcase.length >= SP.d;
-      return (0, vP.jsxs)(vP.Fragment, {
-        children: [(0, vP.jsx)(pP.g, {
-          tooltipInner: sP("achievements:showcaseFull"),
-          hideTooltip: !ZP,
-          children: (0, vP.jsxs)(zP.O, {
+        t: ae
+      } = (0, ne.F)(), [re, Ke] = (0, le.useState)(!1), ie = (0, qe.c)(), [we, Pe] = (0, le.useState)(null), me = ee => (0, oe.e)(Qe, ee), pe = je.showcase.some(me), ce = !pe && je.showcase.length >= Re.f;
+      return (0, Ae.jsxs)(Ae.Fragment, {
+        children: [(0, Ae.jsx)(Ne.g, {
+          tooltipInner: ae("achievements:showcaseFull"),
+          hideTooltip: !ce,
+          children: (0, Ae.jsxs)(fe.$, {
             className: "AchievementCabinetDetailAction",
-            active: HP,
-            disabled: ZP || wP || jP,
+            active: pe,
+            disabled: ce || re || ie,
             onClick: () => {
-              const PP = JP.face.key;
-              gP(!0), xP(null), fP(HP ? RP.showcase.filter((PP => !LP(PP))) : [...RP.showcase, PP]).catch((JP => {
-                console.warn("Couldn't save the achievement showcase", JP), xP(PP)
+              const ee = Qe.face.key;
+              Ke(!0), Pe(null), Me(pe ? je.showcase.filter((ee => !me(ee))) : [...je.showcase, ee]).catch((Qe => {
+                console.warn("Couldn't save the achievement showcase", Qe), Pe(ee)
               })).finally((() => {
-                gP(!1)
+                Ke(!1)
               }))
             },
-            children: [(0, vP.jsx)(lP.b, {
+            children: [(0, Ae.jsx)(Ye.e, {
               name: "star"
-            }), sP(HP ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
+            }), ae(pe ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
           })
-        }), yP === JP.face.key && (0, vP.jsx)("span", {
+        }), we === Qe.face.key && (0, Ae.jsx)("span", {
           className: "AchievementCabinetDetailActionFailed",
-          children: sP("achievements:showcaseFailed")
+          children: ae("achievements:showcaseFailed")
         })]
       })
     }
 
-    function KP(PP) {
+    function be(ee) {
       let {
-        groups: JP,
-        rarities: RP,
-        picked: AP,
-        onPick: fP,
-        dragProps: sP
-      } = PP;
+        groups: Qe,
+        rarities: je,
+        picked: le,
+        onPick: Me,
+        dragProps: ae
+      } = ee;
       const {
-        t: SP,
-        selectedLanguage: lP
-      } = (0, GP.A)();
-      return (0, vP.jsxs)("section", {
+        t: Re,
+        selectedLanguage: Ye
+      } = (0, ne.F)();
+      return (0, Ae.jsxs)("section", {
         className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
-        children: [(0, vP.jsx)("div", {
+        children: [(0, Ae.jsx)("div", {
           className: "AchievementCabinetShelfLabel",
-          children: (0, vP.jsx)("span", {
-            children: SP("achievements:limitedTime")
+          children: (0, Ae.jsx)("span", {
+            children: Re("achievements:limitedTime")
           })
-        }), JP.map((PP => {
-          var JP;
+        }), Qe.map((ee => {
+          var Qe;
           let {
-            set: GP,
-            badges: wP
-          } = PP;
-          return (0, vP.jsxs)("div", {
+            set: ne,
+            badges: re
+          } = ee;
+          return (0, Ae.jsxs)("div", {
             className: "AchievementCabinetLimitedTimeGroup",
-            children: [GP && (0, vP.jsx)("span", {
+            children: [ne && (0, Ae.jsx)("span", {
               className: "AchievementCabinetLimitedTimeGame",
-              children: (0, jP.A)(SP, GP.scope)
-            }), (0, vP.jsx)("div", {
+              children: (0, ie.v)(Re, ne.scope)
+            }), (0, Ae.jsx)("div", {
               className: "AchievementCabinetShelfItems",
-              children: wP.map((PP => {
-                const JP = (0, XP.j)(PP.face.definition);
-                return (0, vP.jsx)(yP, {
-                  badge: PP,
-                  rarities: RP,
-                  picked: PP === AP,
-                  onPick: JP => {
-                    fP(PP.key, JP)
+              children: re.map((ee => {
+                const Qe = (0, Ue.i)(ee.face.definition);
+                return (0, Ae.jsx)(we, {
+                  badge: ee,
+                  rarities: je,
+                  picked: ee === le,
+                  onPick: Qe => {
+                    Me(ee.key, Qe)
                   },
-                  dragProps: sP(PP),
-                  caption: null === JP ? null : (0, jP.d)(lP.code, JP)
-                }, PP.key)
+                  dragProps: ae(ee),
+                  caption: null === Qe ? null : (0, ie.g)(Ye.code, Qe)
+                }, ee.key)
               }))
             })]
-          }, null !== (JP = null === GP || void 0 === GP ? void 0 : GP.scope) && void 0 !== JP ? JP : "")
+          }, null !== (Qe = null === ne || void 0 === ne ? void 0 : ne.scope) && void 0 !== Qe ? Qe : "")
         }))]
       })
     }
-    var BP = RP(45535),
-      QP = RP(45493),
-      CP = RP(45545);
+    var de = je(45436),
+      ke = je(45391),
+      Oe = je(45452);
 
-    function MP(PP) {
+    function Xe(ee) {
       let {
-        snapshot: JP,
-        sets: RP,
-        onPick: fP,
-        onCreatorGames: SP
-      } = PP;
+        snapshot: Qe,
+        sets: je,
+        onPick: Me,
+        onCreatorGames: Re
+      } = ee;
       const {
-        t: lP
-      } = (0, GP.A)(), IP = (0, CP.e)(JP), gP = (0, AP.useRef)(null), yP = `${RP.map((PP=>PP.scope)).join()}/${IP.length>0}`, {
-        before: zP,
-        after: pP
-      } = (0, wP.g)(gP, "x", yP), xP = (PP, JP) => {
-        const RP = gP.current,
-          AP = PP * RP.clientWidth * .75,
-          fP = (0, wP.c)(RP, "x", RP.scrollLeft + AP),
-          sP = PP < 0 ? RP.firstElementChild : RP.lastElementChild;
-        (PP < 0 ? !fP.before : !fP.after) && sP instanceof HTMLElement && document.activeElement === JP && JP.matches(":focus-visible") && sP.focus({
+        t: Ye
+      } = (0, ne.F)(), oe = (0, Oe.f)(Qe), Ke = (0, le.useRef)(null), we = `${je.map((ee=>ee.scope)).join()}/${oe.length>0}`, {
+        before: fe,
+        after: Ne
+      } = (0, re.e)(Ke, "x", we), Pe = (ee, Qe) => {
+        const je = Ke.current,
+          le = ee * je.clientWidth * .75,
+          Me = (0, re.c)(je, "x", je.scrollLeft + le),
+          ae = ee < 0 ? je.firstElementChild : je.lastElementChild;
+        (ee < 0 ? !Me.before : !Me.after) && ae instanceof HTMLElement && document.activeElement === Qe && Qe.matches(":focus-visible") && ae.focus({
           preventScroll: !0
-        }), RP.scrollBy({
-          left: AP,
+        }), je.scrollBy({
+          left: le,
           behavior: "smooth"
         })
       };
-      return (0, vP.jsxs)("div", {
+      return (0, Ae.jsxs)("div", {
         className: "AchievementSetPickerFrame",
-        children: [zP && (0, vP.jsx)(UP, {
+        children: [fe && (0, Ae.jsx)(xe, {
           direction: -1,
-          onClick: xP
-        }), (0, vP.jsxs)("div", {
-          ref: gP,
-          className: sP()("AchievementSetPicker", {
-            FadeBefore: zP,
-            FadeAfter: pP
+          onClick: Pe
+        }), (0, Ae.jsxs)("div", {
+          ref: Ke,
+          className: ae()("AchievementSetPicker", {
+            FadeBefore: fe,
+            FadeAfter: Ne
           }),
-          children: [RP.map((PP => {
-            const RP = (0, QP.s)(JP, PP);
-            return (0, vP.jsx)(tP, {
-              name: (0, jP.A)(lP, PP.scope),
-              count: lP("achievements:unlockedCount", {
-                unlocked: RP.unlocked,
-                total: RP.total
+          children: [je.map((ee => {
+            const je = (0, ke.q)(Qe, ee);
+            return (0, Ae.jsx)(Ee, {
+              name: (0, ie.v)(Ye, ee.scope),
+              count: Ye("achievements:unlockedCount", {
+                unlocked: je.unlocked,
+                total: je.total
               }),
-              toClaim: RP.toClaim,
-              mastered: RP.mastered,
+              toClaim: je.toClaim,
+              mastered: je.mastered,
               onClick: () => {
-                fP(PP.scope)
+                Me(ee.scope)
               }
-            }, PP.scope)
-          })), IP.length > 0 && (0, vP.jsx)(tP, {
-            name: lP("achievements:creatorGames"),
-            count: lP("achievements:creatorUnlockedCount", {
-              count: IP.reduce(((PP, JP) => PP + JP.unlocked), 0)
+            }, ee.scope)
+          })), oe.length > 0 && (0, Ae.jsx)(Ee, {
+            name: Ye("achievements:creatorGames"),
+            count: Ye("achievements:creatorUnlockedCount", {
+              count: oe.reduce(((ee, Qe) => ee + Qe.unlocked), 0)
             }),
             mastered: !1,
-            onClick: SP
+            onClick: Re
           })]
-        }), pP && (0, vP.jsx)(UP, {
+        }), Ne && (0, Ae.jsx)(xe, {
           direction: 1,
-          onClick: xP
+          onClick: Pe
         })]
       })
     }
 
-    function UP(PP) {
+    function xe(ee) {
       let {
-        direction: JP,
-        onClick: RP
-      } = PP;
+        direction: Qe,
+        onClick: je
+      } = ee;
       const {
-        t: AP
-      } = (0, GP.A)();
-      return (0, vP.jsx)("button", {
+        t: le
+      } = (0, ne.F)();
+      return (0, Ae.jsx)("button", {
         type: "button",
-        className: sP()("AchievementSetPickerArrow", JP < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
-        "aria-label": AP(JP < 0 ? "achievements:setsBack" : "achievements:setsMore"),
+        className: ae()("AchievementSetPickerArrow", Qe < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
+        "aria-label": le(Qe < 0 ? "achievements:setsBack" : "achievements:setsMore"),
         "data-pad-ignore": !0,
-        onClick: PP => {
-          RP(JP, PP.currentTarget)
+        onClick: ee => {
+          je(Qe, ee.currentTarget)
         },
-        children: (0, vP.jsx)(lP.b, {
-          name: JP < 0 ? "caret-left" : "caret-right"
+        children: (0, Ae.jsx)(Ye.e, {
+          name: Qe < 0 ? "caret-left" : "caret-right"
         })
       })
     }
 
-    function tP(PP) {
+    function Ee(ee) {
       let {
-        name: JP,
-        count: RP,
-        toClaim: AP = 0,
-        mastered: fP,
-        onClick: SP
-      } = PP;
+        name: Qe,
+        count: je,
+        toClaim: le = 0,
+        mastered: Me,
+        onClick: Re
+      } = ee;
       const {
-        t: lP,
-        selectedLanguage: wP
-      } = (0, GP.A)(), IP = lP("achievements:toClaim", {
-        count: AP.toLocaleString(wP.code)
+        t: Ye,
+        selectedLanguage: re
+      } = (0, ne.F)(), oe = Ye("achievements:toClaim", {
+        count: le.toLocaleString(re.code)
       });
-      return (0, vP.jsxs)("div", {
-        ...(0, zP.X)({
+      return (0, Ae.jsxs)("div", {
+        ...(0, fe.gb)({
           focusOnClick: !1
         }),
-        className: sP()("AchievementSetPickerChip", {
-          Mastered: fP
+        className: ae()("AchievementSetPickerChip", {
+          Mastered: Me
         }),
-        onClick: SP,
-        children: [(0, vP.jsx)("span", {
+        onClick: Re,
+        children: [(0, Ae.jsx)("span", {
           className: "AchievementSetPickerName",
-          children: JP
-        }), (0, vP.jsx)("span", {
+          children: Qe
+        }), (0, Ae.jsx)("span", {
           className: "AchievementSetPickerCount",
-          children: RP
-        }), AP > 0 && (0, vP.jsx)("span", {
+          children: je
+        }), le > 0 && (0, Ae.jsx)("span", {
           className: "AchievementSetPickerClaim",
-          title: IP,
-          "aria-label": IP,
-          children: AP.toLocaleString(wP.code)
+          title: oe,
+          "aria-label": oe,
+          children: le.toLocaleString(re.code)
         })]
       })
     }
 
-    function bP(PP, JP, RP) {
-      const AP = [...PP];
-      return RP < AP.length ? [AP[JP], AP[RP]] = [AP[RP], AP[JP]] : AP.push(...AP.splice(JP, 1)), AP
+    function Ve(ee, Qe, je) {
+      const le = [...ee];
+      return je < le.length ? [le[Qe], le[je]] = [le[je], le[Qe]] : le.push(...le.splice(Qe, 1)), le
     }
 
-    function VP(PP, JP, RP) {
-      let AP;
-      if ("shelf" === JP.from) {
-        if (null === JP.badge.face.unlockedAt || "off" === RP) return null;
-        AP = function(PP, JP, RP) {
-          const AP = PP.findIndex((PP => (0, IP.b)(JP, PP))),
-            fP = [...PP];
-          return -1 !== AP ? (fP[AP] = JP.face.key, bP(fP, AP, RP)) : (RP < fP.length ? fP[RP] = JP.face.key : fP.push(JP.face.key), fP)
-        }(PP, JP.badge, RP)
+    function ue(ee, Qe, je) {
+      let le;
+      if ("shelf" === Qe.from) {
+        if (null === Qe.badge.face.unlockedAt || "off" === je) return null;
+        le = function(ee, Qe, je) {
+          const le = ee.findIndex((ee => (0, oe.e)(Qe, ee))),
+            Me = [...ee];
+          return -1 !== le ? (Me[le] = Qe.face.key, Ve(Me, le, je)) : (je < Me.length ? Me[je] = Qe.face.key : Me.push(Qe.face.key), Me)
+        }(ee, Qe.badge, je)
       } else {
-        if (JP.index < 0 || JP.index >= PP.length) return null;
+        if (Qe.index < 0 || Qe.index >= ee.length) return null;
         const {
-          index: fP
-        } = JP;
-        AP = "off" === RP ? PP.filter(((PP, JP) => JP !== fP)) : bP(PP, fP, RP)
+          index: Me
+        } = Qe;
+        le = "off" === je ? ee.filter(((ee, Qe) => Qe !== Me)) : Ve(ee, Me, je)
       }
-      return AP.length === PP.length && AP.every(((JP, RP) => JP === PP[RP])) || AP.length > SP.d ? null : AP
+      return le.length === ee.length && le.every(((Qe, je) => Qe === ee[je])) || le.length > Re.f ? null : le
     }
-    const EP = 400,
-      uP = 8,
-      PJ = 24,
-      JJ = 48,
-      RJ = .84,
-      AJ = 50,
-      fJ = "data-achievement-drop",
-      sJ = {
+    const Ze = 400,
+      De = 8,
+      eQ = 24,
+      QQ = 48,
+      jQ = .84,
+      lQ = 50,
+      MQ = "data-achievement-drop",
+      aQ = {
         phase: "idle"
       },
-      SJ = {
+      RQ = {
         type: "none"
       };
 
-    function GJ(PP, JP) {
+    function nQ(ee, Qe) {
       return {
-        state: PP,
-        effect: JP
+        state: ee,
+        effect: Qe
       }
     }
 
-    function lJ(PP) {
-      return GJ(sJ, "dragging" === PP.phase ? {
+    function YQ(ee) {
+      return nQ(aQ, "dragging" === ee.phase ? {
         type: "cancel"
-      } : "pending" === PP.phase ? {
+      } : "pending" === ee.phase ? {
         type: "release"
-      } : SJ)
+      } : RQ)
     }
 
-    function wJ(PP, JP, RP) {
-      return Math.hypot(JP - PP.startX, RP - PP.startY) > uP
+    function rQ(ee, Qe, je) {
+      return Math.hypot(Qe - ee.startX, je - ee.startY) > De
     }
 
-    function IJ(PP) {
-      return String(PP)
+    function oQ(ee) {
+      return String(ee)
     }
-    var gJ = RP(11235);
-    const jJ = 600,
-      vJ = 150;
+    var KQ = je(11222);
+    const iQ = 600,
+      AQ = 150;
 
-    function yJ(PP, JP) {
-      var RP, AP, fP;
-      return "off" === (fP = null === (RP = document.elementFromPoint(PP, JP)) || void 0 === RP || null === (AP = RP.closest(`[${fJ}]`)) || void 0 === AP ? void 0 : AP.getAttribute(fJ)) || "row" === fP ? fP : null !== fP && void 0 !== fP && /^\d+$/.test(fP) ? Number(fP) : null
+    function wQ(ee, Qe) {
+      var je, le, Me;
+      return "off" === (Me = null === (je = document.elementFromPoint(ee, Qe)) || void 0 === je || null === (le = je.closest(`[${MQ}]`)) || void 0 === le ? void 0 : le.getAttribute(MQ)) || "row" === Me ? Me : null !== Me && void 0 !== Me && /^\d+$/.test(Me) ? Number(Me) : null
     }
 
-    function zJ(PP) {
-      const JP = new AbortController;
-      window.addEventListener("click", (RP => {
-        RP.target instanceof Node && PP.contains(RP.target) && (RP.preventDefault(), RP.stopPropagation()), JP.abort()
+    function fQ(ee) {
+      const Qe = new AbortController;
+      window.addEventListener("click", (je => {
+        je.target instanceof Node && ee.contains(je.target) && (je.preventDefault(), je.stopPropagation()), Qe.abort()
       }), {
         capture: !0,
-        signal: JP.signal
+        signal: Qe.signal
       }), setTimeout((() => {
-        JP.abort()
-      }), jJ)
+        Qe.abort()
+      }), iQ)
     }
 
-    function pJ(PP, JP, RP, AP, fP, sP, SP) {
-      let GP, lP = sJ,
-        wP = 0,
-        IP = 0,
-        gP = null,
-        jP = {
-          x: PP.clientX,
-          y: PP.clientY
+    function NQ(ee, Qe, je, le, Me, ae, Re) {
+      let ne, Ye = aQ,
+        re = 0,
+        oe = 0,
+        Ke = null,
+        ie = {
+          x: ee.clientX,
+          y: ee.clientY
         },
-        vP = !1,
-        yP = !1;
-      const zP = new AbortController,
-        pP = PP.target instanceof Node && PP.target !== JP ? PP.target : null;
-      null === pP || void 0 === pP || pP.addEventListener("touchmove", fP, {
+        Ae = !1,
+        we = !1;
+      const fe = new AbortController,
+        Ne = ee.target instanceof Node && ee.target !== Qe ? ee.target : null;
+      null === Ne || void 0 === Ne || Ne.addEventListener("touchmove", Me, {
         passive: !1,
-        signal: zP.signal
+        signal: fe.signal
       });
-      const xP = () => {
-          if (null === gP) return null;
-          const PP = (JP = jP.x, RP = jP.y, AP = gP.height, {
-            x: JP,
-            y: RP - PJ - AP / 2
+      const Pe = () => {
+          if (null === Ke) return null;
+          const ee = (Qe = ie.x, je = ie.y, le = Ke.height, {
+            x: Qe,
+            y: je - eQ - le / 2
           });
-          var JP, RP, AP;
-          gP.moveTo(PP.x, PP.y);
-          const fP = yJ(PP.x, PP.y);
-          return yP = "number" === typeof fP || "row" === fP, "row" === fP ? null : fP
+          var Qe, je, le;
+          Ke.moveTo(ee.x, ee.y);
+          const Me = wQ(ee.x, ee.y);
+          return we = "number" === typeof Me || "row" === Me, "row" === Me ? null : Me
         },
-        LP = (PP, JP) => {
-          jP = {
-            x: PP,
-            y: JP
-          }, sP().over(RP, xP())
+        me = (ee, Qe) => {
+          ie = {
+            x: ee,
+            y: Qe
+          }, ae().over(je, Pe())
         },
-        HP = PP => {
-          const JP = PP - IP;
-          if (IP = PP, wP = requestAnimationFrame(HP), null === AP || !vP || yP) return;
-          const RP = AP.getBoundingClientRect(),
-            fP = AP.scrollTop;
-          AP.scrollTop += function(PP, JP, RP, AP) {
-            const fP = Math.min(JJ, (RP - JP) / 3);
-            if (fP <= 0) return 0;
-            const sP = PP < JP + fP ? -(JP + fP - PP) : PP > RP - fP ? PP - (RP - fP) : 0;
-            if (0 === sP) return 0;
-            const SP = Math.ceil(RJ * Math.min(AP, AJ) * Math.min(1, Math.abs(sP) / fP));
-            return Math.sign(sP) * SP
-          }(jP.y, RP.top, RP.bottom, JP), AP.scrollTop !== fP && LP(jP.x, jP.y)
+        pe = ee => {
+          const Qe = ee - oe;
+          if (oe = ee, re = requestAnimationFrame(pe), null === le || !Ae || we) return;
+          const je = le.getBoundingClientRect(),
+            Me = le.scrollTop;
+          le.scrollTop += function(ee, Qe, je, le) {
+            const Me = Math.min(QQ, (je - Qe) / 3);
+            if (Me <= 0) return 0;
+            const ae = ee < Qe + Me ? -(Qe + Me - ee) : ee > je - Me ? ee - (je - Me) : 0;
+            if (0 === ae) return 0;
+            const Re = Math.ceil(jQ * Math.min(le, lQ) * Math.min(1, Math.abs(ae) / Me));
+            return Math.sign(ae) * Re
+          }(ie.y, je.top, je.bottom, Qe), le.scrollTop !== Me && me(ie.x, ie.y)
         },
-        ZP = PP => {
-          var RP;
-          clearTimeout(GP), cancelAnimationFrame(wP), zP.abort(), null === (RP = gP) || void 0 === RP || RP.remove(), gP = null, PP && zJ(JP), SP()
+        ce = ee => {
+          var je;
+          clearTimeout(ne), cancelAnimationFrame(re), fe.abort(), null === (je = Ke) || void 0 === je || je.remove(), Ke = null, ee && fQ(Qe), Re()
         },
-        nP = PP => {
-          switch (PP.type) {
+        ve = ee => {
+          switch (ee.type) {
             case "none":
               return;
             case "wait":
-              return void(GP = setTimeout((() => {
-                DP({
+              return void(ne = setTimeout((() => {
+                Se({
                   type: "hold"
                 })
-              }), EP));
+              }), Ze));
             case "release":
-              return void ZP(!1);
+              return void ce(!1);
             case "pickUp":
-              return gJ.h.play("badgePickedUp"), gP = function(PP) {
-                var JP, RP;
-                const AP = null !== (JP = PP.querySelector(".AchievementIcon")) && void 0 !== JP ? JP : PP,
-                  fP = document.createElement("div");
-                fP.className = "AchievementShowcaseTouchDragBadge", fP.style.fontSize = getComputedStyle(PP).fontSize, fP.append(AP.cloneNode(!0)), (null !== (RP = PP.closest(".AchievementCabinetView")) && void 0 !== RP ? RP : document.body).append(fP);
-                const sP = fP.getBoundingClientRect();
+              return KQ.e.play("badgePickedUp"), Ke = function(ee) {
+                var Qe, je;
+                const le = null !== (Qe = ee.querySelector(".AchievementIcon")) && void 0 !== Qe ? Qe : ee,
+                  Me = document.createElement("div");
+                Me.className = "AchievementShowcaseTouchDragBadge", Me.style.fontSize = getComputedStyle(ee).fontSize, Me.append(le.cloneNode(!0)), (null !== (je = ee.closest(".AchievementCabinetView")) && void 0 !== je ? je : document.body).append(Me);
+                const ae = Me.getBoundingClientRect();
                 return {
-                  height: sP.height,
-                  moveTo: (PP, JP) => {
-                    fP.style.transform = `translate(${PP-sP.left-sP.width/2}px, ${JP-sP.top-sP.height/2}px)`
+                  height: ae.height,
+                  moveTo: (ee, Qe) => {
+                    Me.style.transform = `translate(${ee-ae.left-ae.width/2}px, ${Qe-ae.top-ae.height/2}px)`
                   },
                   remove: () => {
-                    fP.remove()
+                    Me.remove()
                   }
                 }
-              }(JP), sP().pickUp(RP), LP(PP.x, PP.y), void(wP = requestAnimationFrame((PP => {
-                IP = PP, HP(PP)
+              }(Qe), ae().pickUp(je), me(ee.x, ee.y), void(re = requestAnimationFrame((ee => {
+                oe = ee, pe(ee)
               })));
             case "drag":
-              return vP = PP.moved, void LP(PP.x, PP.y);
+              return Ae = ee.moved, void me(ee.x, ee.y);
             case "drop": {
-              jP = {
-                x: PP.x,
-                y: PP.y
+              ie = {
+                x: ee.x,
+                y: ee.y
               };
-              const JP = xP();
-              return ZP(!0), void sP().drop(RP, JP)
+              const Qe = Pe();
+              return ce(!0), void ae().drop(je, Qe)
             }
             case "cancel":
-              return ZP(!0), void sP().cancel();
+              return ce(!0), void ae().cancel();
             case "tap":
-              return ZP(!1), sP().cancel(), JP.click(), void zJ(JP)
+              return ce(!1), ae().cancel(), Qe.click(), void fQ(Qe)
           }
         },
-        DP = PP => {
-          const JP = function(PP, JP) {
-            switch (JP.type) {
+        Se = ee => {
+          const Qe = function(ee, Qe) {
+            switch (Qe.type) {
               case "press": {
-                if ("idle" !== PP.phase) return GJ(PP, SJ);
+                if ("idle" !== ee.phase) return nQ(ee, RQ);
                 const {
-                  pointerId: RP,
-                  x: AP,
-                  y: fP
-                } = JP;
-                return GJ({
+                  pointerId: je,
+                  x: le,
+                  y: Me
+                } = Qe;
+                return nQ({
                   phase: "pending",
-                  pointerId: RP,
-                  startX: AP,
-                  startY: fP,
-                  x: AP,
-                  y: fP
+                  pointerId: je,
+                  startX: le,
+                  startY: Me,
+                  x: le,
+                  y: Me
                 }, {
                   type: "wait"
                 })
               }
               case "pointerDown":
-                return "idle" === PP.phase || JP.pointerId === PP.pointerId ? GJ(PP, SJ) : lJ(PP);
+                return "idle" === ee.phase || Qe.pointerId === ee.pointerId ? nQ(ee, RQ) : YQ(ee);
               case "move": {
-                if ("idle" === PP.phase || JP.pointerId !== PP.pointerId) return GJ(PP, SJ);
+                if ("idle" === ee.phase || Qe.pointerId !== ee.pointerId) return nQ(ee, RQ);
                 const {
-                  x: RP,
-                  y: AP
-                } = JP;
-                if ("pending" === PP.phase) return wJ(PP, RP, AP) ? lJ(PP) : GJ({
-                  ...PP,
-                  x: RP,
-                  y: AP
-                }, SJ);
-                const fP = PP.moved || wJ(PP, RP, AP);
-                return GJ({
-                  ...PP,
-                  moved: fP
+                  x: je,
+                  y: le
+                } = Qe;
+                if ("pending" === ee.phase) return rQ(ee, je, le) ? YQ(ee) : nQ({
+                  ...ee,
+                  x: je,
+                  y: le
+                }, RQ);
+                const Me = ee.moved || rQ(ee, je, le);
+                return nQ({
+                  ...ee,
+                  moved: Me
                 }, {
                   type: "drag",
-                  x: RP,
-                  y: AP,
-                  moved: fP
+                  x: je,
+                  y: le,
+                  moved: Me
                 })
               }
               case "hold":
-                return "pending" !== PP.phase ? GJ(PP, SJ) : GJ({
+                return "pending" !== ee.phase ? nQ(ee, RQ) : nQ({
                   phase: "dragging",
-                  pointerId: PP.pointerId,
-                  startX: PP.startX,
-                  startY: PP.startY,
+                  pointerId: ee.pointerId,
+                  startX: ee.startX,
+                  startY: ee.startY,
                   moved: !1
                 }, {
                   type: "pickUp",
-                  x: PP.x,
-                  y: PP.y
+                  x: ee.x,
+                  y: ee.y
                 });
               case "up":
-                return "idle" === PP.phase || JP.pointerId !== PP.pointerId ? GJ(PP, SJ) : "pending" === PP.phase ? GJ(sJ, {
+                return "idle" === ee.phase || Qe.pointerId !== ee.pointerId ? nQ(ee, RQ) : "pending" === ee.phase ? nQ(aQ, {
                   type: "release"
-                }) : GJ(sJ, PP.moved || wJ(PP, JP.x, JP.y) ? {
+                }) : nQ(aQ, ee.moved || rQ(ee, Qe.x, Qe.y) ? {
                   type: "drop",
-                  x: JP.x,
-                  y: JP.y
+                  x: Qe.x,
+                  y: Qe.y
                 } : {
                   type: "tap"
                 });
               case "cancel":
-                return "idle" === PP.phase || void 0 !== JP.pointerId && JP.pointerId !== PP.pointerId ? GJ(PP, SJ) : lJ(PP)
+                return "idle" === ee.phase || void 0 !== Qe.pointerId && Qe.pointerId !== ee.pointerId ? nQ(ee, RQ) : YQ(ee)
             }
-          }(lP, PP);
-          lP = JP.state, nP(JP.effect)
+          }(Ye, ee);
+          Ye = Qe.state, ve(Qe.effect)
         },
         {
-          signal: TP
-        } = zP;
-      return window.addEventListener("pointerdown", (PP => {
-        DP({
+          signal: he
+        } = fe;
+      return window.addEventListener("pointerdown", (ee => {
+        Se({
           type: "pointerDown",
-          pointerId: PP.pointerId
+          pointerId: ee.pointerId
         })
       }), {
         capture: !0,
-        signal: TP
-      }), window.addEventListener("pointermove", (PP => {
-        DP({
+        signal: he
+      }), window.addEventListener("pointermove", (ee => {
+        Se({
           type: "move",
-          pointerId: PP.pointerId,
-          x: PP.clientX,
-          y: PP.clientY
+          pointerId: ee.pointerId,
+          x: ee.clientX,
+          y: ee.clientY
         })
       }), {
-        signal: TP
-      }), window.addEventListener("pointerup", (PP => {
-        DP({
+        signal: he
+      }), window.addEventListener("pointerup", (ee => {
+        Se({
           type: "up",
-          pointerId: PP.pointerId,
-          x: PP.clientX,
-          y: PP.clientY
+          pointerId: ee.pointerId,
+          x: ee.clientX,
+          y: ee.clientY
         })
       }), {
-        signal: TP
-      }), window.addEventListener("pointercancel", (PP => {
-        DP({
+        signal: he
+      }), window.addEventListener("pointercancel", (ee => {
+        Se({
           type: "cancel",
-          pointerId: PP.pointerId
+          pointerId: ee.pointerId
         })
       }), {
-        signal: TP
-      }), window.addEventListener("contextmenu", (PP => {
-        PP.preventDefault()
+        signal: he
+      }), window.addEventListener("contextmenu", (ee => {
+        ee.preventDefault()
       }), {
         capture: !0,
-        signal: TP
+        signal: he
       }), window.addEventListener("visibilitychange", (() => {
-        document.hidden && DP({
+        document.hidden && Se({
           type: "cancel"
         })
       }), {
-        signal: TP
+        signal: he
       }), window.addEventListener("blur", (() => {
-        DP({
+        Se({
           type: "cancel"
         })
       }), {
-        signal: TP
-      }), DP({
+        signal: he
+      }), Se({
         type: "press",
-        pointerId: PP.pointerId,
-        x: PP.clientX,
-        y: PP.clientY
+        pointerId: ee.pointerId,
+        x: ee.clientX,
+        y: ee.clientY
       }), {
-        dispatch: DP,
-        dragging: () => "dragging" === lP.phase
+        dispatch: Se,
+        dragging: () => "dragging" === Ye.phase
       }
     }
 
-    function xJ(PP, JP, RP) {
-      const [fP, sP] = (0, AP.useState)(null), [SP, GP] = (0, AP.useState)(null), [lP, wP] = (0, AP.useState)((() => window.matchMedia("(pointer: fine)").matches)), IP = (0, AP.useRef)(void 0), gP = () => {
-        clearTimeout(IP.current), sP(null), GP(null)
-      }, jP = function(PP, JP) {
-        const RP = (0, AP.useRef)(JP);
-        RP.current = JP;
-        const fP = (0, AP.useRef)(null),
-          sP = (0, AP.useCallback)((() => {
-            var PP;
-            null === (PP = fP.current) || void 0 === PP || PP.dispatch({
+    function PQ(ee, Qe, je) {
+      const [Me, ae] = (0, le.useState)(null), [Re, ne] = (0, le.useState)(null), [Ye, re] = (0, le.useState)((() => window.matchMedia("(pointer: fine)").matches)), oe = (0, le.useRef)(void 0), Ke = () => {
+        clearTimeout(oe.current), ae(null), ne(null)
+      }, ie = function(ee, Qe) {
+        const je = (0, le.useRef)(Qe);
+        je.current = Qe;
+        const Me = (0, le.useRef)(null),
+          ae = (0, le.useCallback)((() => {
+            var ee;
+            null === (ee = Me.current) || void 0 === ee || ee.dispatch({
               type: "cancel"
             })
           }), []);
-        (0, AP.useEffect)((() => sP), [sP]);
-        const SP = (0, AP.useRef)({
+        (0, le.useEffect)((() => ae), [ae]);
+        const Re = (0, le.useRef)({
           swiped: !1,
           lastScrollAt: -1 / 0
         });
-        (0, AP.useEffect)((() => {
-          const JP = PP.current;
-          if (null === JP) return;
-          const RP = new AbortController,
+        (0, le.useEffect)((() => {
+          const Qe = ee.current;
+          if (null === Qe) return;
+          const je = new AbortController,
             {
-              signal: AP
-            } = RP;
-          return JP.addEventListener("scroll", (() => {
-            SP.current.lastScrollAt = performance.now()
+              signal: le
+            } = je;
+          return Qe.addEventListener("scroll", (() => {
+            Re.current.lastScrollAt = performance.now()
           }), {
             passive: !0,
-            signal: AP
-          }), JP.addEventListener("pointercancel", (() => {
-            SP.current.swiped = !0
+            signal: le
+          }), Qe.addEventListener("pointercancel", (() => {
+            Re.current.swiped = !0
           }), {
-            signal: AP
+            signal: le
           }), window.addEventListener("pointerup", (() => {
-            SP.current.swiped = !1
+            Re.current.swiped = !1
           }), {
-            signal: AP
+            signal: le
           }), () => {
-            RP.abort()
+            je.abort()
           }
-        }), [PP]);
-        const GP = (0, AP.useCallback)((PP => {
-            var JP;
-            null !== (JP = fP.current) && void 0 !== JP && JP.dragging() && PP.cancelable && PP.preventDefault()
+        }), [ee]);
+        const ne = (0, le.useCallback)((ee => {
+            var Qe;
+            null !== (Qe = Me.current) && void 0 !== Qe && Qe.dragging() && ee.cancelable && ee.preventDefault()
           }), []),
-          lP = (0, AP.useCallback)((PP => {
-            null === PP || void 0 === PP || PP.addEventListener("touchmove", GP, {
+          Ye = (0, le.useCallback)((ee => {
+            null === ee || void 0 === ee || ee.addEventListener("touchmove", ne, {
               passive: !1
             })
-          }), [GP]);
+          }), [ne]);
         return {
-          press: (JP, AP, sP) => {
-            if (!JP.isPrimary || null !== fP.current) return;
-            if (SP.current.swiped && performance.now() - SP.current.lastScrollAt < vJ) return;
-            const lP = pJ(JP, AP, sP, PP.current, GP, (() => RP.current), (() => {
-              fP.current === lP && (fP.current = null)
+          press: (Qe, le, ae) => {
+            if (!Qe.isPrimary || null !== Me.current) return;
+            if (Re.current.swiped && performance.now() - Re.current.lastScrollAt < AQ) return;
+            const Ye = NQ(Qe, le, ae, ee.current, ne, (() => je.current), (() => {
+              Me.current === Ye && (Me.current = null)
             }));
-            fP.current = lP
+            Me.current = Ye
           },
-          cancel: sP,
-          scrollBlocker: lP
+          cancel: ae,
+          scrollBlocker: Ye
         }
-      }(RP, {
-        pickUp: sP,
-        over: (JP, RP) => {
-          GP(null !== RP && null !== VP(PP, JP, RP) ? RP : null)
+      }(je, {
+        pickUp: ae,
+        over: (Qe, je) => {
+          ne(null !== je && null !== ue(ee, Qe, je) ? je : null)
         },
-        drop: (RP, AP) => {
-          const fP = null === AP ? null : VP(PP, RP, AP);
-          gP(), null !== fP && (null === JP || void 0 === JP || JP(fP))
+        drop: (je, le) => {
+          const Me = null === le ? null : ue(ee, je, le);
+          Ke(), null !== Me && (null === Qe || void 0 === Qe || Qe(Me))
         },
-        cancel: gP
-      }), vP = PP.join("\n"), {
-        cancel: yP
-      } = jP;
-      (0, AP.useEffect)((() => {
-        yP(), clearTimeout(IP.current), sP(null), GP(null)
-      }), [vP, yP]);
-      const zP = JP => null === fP ? null : VP(PP, fP, JP),
-        pP = PP => ({
-          [fJ]: IJ(PP),
-          onDragOver: JP => {
-            JP.stopPropagation(), null !== zP(PP) ? (JP.preventDefault(), JP.dataTransfer.dropEffect = "move", GP(PP)) : GP(null)
+        cancel: Ke
+      }), Ae = ee.join("\n"), {
+        cancel: we
+      } = ie;
+      (0, le.useEffect)((() => {
+        we(), clearTimeout(oe.current), ae(null), ne(null)
+      }), [Ae, we]);
+      const fe = Qe => null === Me ? null : ue(ee, Me, Qe),
+        Ne = ee => ({
+          [MQ]: oQ(ee),
+          onDragOver: Qe => {
+            Qe.stopPropagation(), null !== fe(ee) ? (Qe.preventDefault(), Qe.dataTransfer.dropEffect = "move", ne(ee)) : ne(null)
           },
-          onDragLeave: JP => {
-            (function(PP) {
+          onDragLeave: Qe => {
+            (function(ee) {
               const {
-                relatedTarget: JP,
-                currentTarget: RP,
-                clientX: AP,
-                clientY: fP
-              } = PP;
-              if (JP instanceof Node) return !RP.contains(JP);
-              const sP = RP.getBoundingClientRect();
-              return AP < sP.left || AP >= sP.right || fP < sP.top || fP >= sP.bottom
-            })(JP) && GP((JP => JP === PP ? null : JP))
+                relatedTarget: Qe,
+                currentTarget: je,
+                clientX: le,
+                clientY: Me
+              } = ee;
+              if (Qe instanceof Node) return !je.contains(Qe);
+              const ae = je.getBoundingClientRect();
+              return le < ae.left || le >= ae.right || Me < ae.top || Me >= ae.bottom
+            })(Qe) && ne((Qe => Qe === ee ? null : Qe))
           },
-          onDrop: RP => {
-            RP.preventDefault(), RP.stopPropagation();
-            const AP = zP(PP);
-            gP(), null !== AP && (null === JP || void 0 === JP || JP(AP))
+          onDrop: je => {
+            je.preventDefault(), je.stopPropagation();
+            const le = fe(ee);
+            Ke(), null !== le && (null === Qe || void 0 === Qe || Qe(le))
           }
         }),
-        xP = PP => ({
-          ref: jP.scrollBlocker,
-          draggable: lP,
-          onPointerDown: JP => {
-            wP("mouse" === JP.pointerType), "mouse" !== JP.pointerType && jP.press(JP.nativeEvent, JP.currentTarget, PP)
+        Pe = ee => ({
+          ref: ie.scrollBlocker,
+          draggable: Ye,
+          onPointerDown: Qe => {
+            re("mouse" === Qe.pointerType), "mouse" !== Qe.pointerType && ie.press(Qe.nativeEvent, Qe.currentTarget, ee)
           },
-          onDragStart: JP => {
-            ! function(PP) {
-              PP.dataTransfer.effectAllowed = "move", PP.dataTransfer.setData("text/plain", "")
-            }(JP), clearTimeout(IP.current), IP.current = setTimeout((() => {
-              sP(PP)
+          onDragStart: Qe => {
+            ! function(ee) {
+              ee.dataTransfer.effectAllowed = "move", ee.dataTransfer.setData("text/plain", "")
+            }(Qe), clearTimeout(oe.current), oe.current = setTimeout((() => {
+              ae(ee)
             }))
           },
-          onDragEnd: gP
+          onDragEnd: Ke
         });
       return {
-        shelfBadge: PP => null !== JP && null !== PP.face.unlockedAt ? xP({
+        shelfBadge: ee => null !== Qe && null !== ee.face.unlockedAt ? Pe({
           from: "shelf",
-          badge: PP
+          badge: ee
         }) : void 0,
-        slot: (PP, RP) => ({
-          props: null === JP ? {} : {
-            ...RP ? xP({
+        slot: (ee, je) => ({
+          props: null === Qe ? {} : {
+            ...je ? Pe({
               from: "showcase",
-              index: PP
+              index: ee
             }) : {},
-            ...pP(PP)
+            ...Ne(ee)
           },
-          dragged: "showcase" === (null === fP || void 0 === fP ? void 0 : fP.from) && fP.index === PP,
-          target: null !== zP(PP),
-          over: SP === PP
+          dragged: "showcase" === (null === Me || void 0 === Me ? void 0 : Me.from) && Me.index === ee,
+          target: null !== fe(ee),
+          over: Re === ee
         }),
-        row: () => null === JP ? {} : {
-          [fJ]: IJ("row"),
-          onDragOver: PP => {
-            PP.stopPropagation(), GP(null)
+        row: () => null === Qe ? {} : {
+          [MQ]: oQ("row"),
+          onDragOver: ee => {
+            ee.stopPropagation(), ne(null)
           },
-          onDrop: PP => {
-            PP.stopPropagation()
+          onDrop: ee => {
+            ee.stopPropagation()
           }
         },
-        off: () => null === JP ? {} : pP("off")
+        off: () => null === Qe ? {} : Ne("off")
       }
     }
-    const LJ = "(max-width: 600px)",
-      HJ = .6,
-      ZJ = 120;
+    const mQ = "(max-width: 600px)",
+      pQ = .6,
+      cQ = 120;
 
-    function nJ(PP, JP) {
-      return JP.offsetHeight + (parseFloat(getComputedStyle(PP).rowGap) || 0)
+    function vQ(ee, Qe) {
+      return Qe.offsetHeight + (parseFloat(getComputedStyle(ee).rowGap) || 0)
     }
 
-    function DJ(PP) {
+    function SQ(ee) {
       let {
-        snapshot: JP,
-        context: RP,
-        openOnKey: fP = null
-      } = PP;
+        snapshot: Qe,
+        context: je,
+        openOnKey: Me = null
+      } = ee;
       const {
-        t: zP,
-        selectedLanguage: pP
-      } = (0, GP.A)(), [xP, LP] = (0, AP.useState)(null), HP = (0, AP.useRef)(new Map), ZP = (0, AP.useRef)(null), nP = (0, AP.useRef)(null), DP = (0, AP.useRef)(null), TP = (0, AP.useRef)(null), hP = (0, AP.useRef)(null), aP = (0, XP.l)(JP.shown.sets), YP = (0, AP.useMemo)((() => (0, IP.k)(JP, aP)), [JP, aP]), iP = YP.map((PP => PP.scope)).join(), WP = void 0 === JP.otherPlayer || null !== RP.saveShowcase, mP = function(PP, JP) {
-        const [RP, fP] = (0, AP.useState)(null), sP = JP && !1 !== RP, {
-          cabinet: SP,
-          column: GP,
-          showcase: lP,
-          shelves: wP
-        } = PP;
-        (0, AP.useLayoutEffect)((() => {
-          const PP = SP.current,
-            JP = GP.current,
-            RP = lP.current;
-          if (null === PP || null === JP || null === RP) return;
-          const AP = () => {
-            const AP = window.matchMedia(LJ).matches ? PP.clientHeight * HJ : 0;
-            fP(JP.clientHeight - AP - nJ(JP, RP) >= ZJ)
+        t: fe,
+        selectedLanguage: Ne
+      } = (0, ne.F)(), [Pe, me] = (0, le.useState)(null), pe = (0, le.useRef)(new Map), ce = (0, le.useRef)(null), ve = (0, le.useRef)(null), Se = (0, le.useRef)(null), he = (0, le.useRef)(null), Ge = (0, le.useRef)(null), Fe = (0, Ue.n)(Qe.shown.sets), ge = (0, le.useMemo)((() => (0, oe.o)(Qe, Fe)), [Qe, Fe]), te = ge.map((ee => ee.scope)).join(), Be = void 0 === Qe.otherPlayer || null !== je.saveShowcase, ze = function(ee, Qe) {
+        const [je, Me] = (0, le.useState)(null), ae = Qe && !1 !== je, {
+          cabinet: Re,
+          column: ne,
+          showcase: Ye,
+          shelves: re
+        } = ee;
+        (0, le.useLayoutEffect)((() => {
+          const ee = Re.current,
+            Qe = ne.current,
+            je = Ye.current;
+          if (null === ee || null === Qe || null === je) return;
+          const le = () => {
+            const le = window.matchMedia(mQ).matches ? ee.clientHeight * pQ : 0;
+            Me(Qe.clientHeight - le - vQ(Qe, je) >= cQ)
           };
-          AP();
-          const sP = new ResizeObserver(AP);
-          return sP.observe(JP), sP.observe(RP), () => {
-            sP.disconnect()
+          le();
+          const ae = new ResizeObserver(le);
+          return ae.observe(Qe), ae.observe(je), () => {
+            ae.disconnect()
           }
-        }), [SP, GP, lP, sP]);
-        const IP = (0, AP.useRef)(null);
-        return (0, AP.useLayoutEffect)((() => {
-          if (null === RP) return;
-          const PP = IP.current;
-          if (IP.current = sP, !1 !== PP || !sP) return;
-          const JP = GP.current,
-            AP = lP.current,
-            fP = wP.current,
-            SP = null === fP || void 0 === fP ? void 0 : fP.querySelector(".AchievementCabinetBadge.Picked");
-          if (JP && AP && fP && SP) {
-            const PP = SP.getBoundingClientRect(),
-              RP = fP.getBoundingClientRect().top - PP.top;
-            RP > 0 && RP < nJ(JP, AP) + PP.height && (fP.scrollTop -= RP)
+        }), [Re, ne, Ye, ae]);
+        const oe = (0, le.useRef)(null);
+        return (0, le.useLayoutEffect)((() => {
+          if (null === je) return;
+          const ee = oe.current;
+          if (oe.current = ae, !1 !== ee || !ae) return;
+          const Qe = ne.current,
+            le = Ye.current,
+            Me = re.current,
+            Re = null === Me || void 0 === Me ? void 0 : Me.querySelector(".AchievementCabinetBadge.Picked");
+          if (Qe && le && Me && Re) {
+            const ee = Re.getBoundingClientRect(),
+              je = Me.getBoundingClientRect().top - ee.top;
+            je > 0 && je < vQ(Qe, le) + ee.height && (Me.scrollTop -= je)
           }
-        }), [GP, lP, wP, sP, RP]), sP
+        }), [ne, Ye, re, ae, je]), ae
       }({
-        cabinet: hP,
-        column: DP,
-        showcase: TP,
-        shelves: nP
-      }, WP && JP.showcase.length > 0), OP = (0, AP.useMemo)((() => (0, XP.f)(JP, aP)), [JP, aP]), {
-        after: rP
-      } = (0, wP.g)(nP, "y", `${iP}|${mP}|${OP.length>0}`), {
-        saveShowcase: NP
-      } = RP, cP = (0, oP.f)(), kP = xJ(JP.showcase, NP && !cP ? PP => {
-        NP(PP).catch((PP => {
-          console.warn("Couldn't save the achievement showcase", PP)
+        cabinet: Ge,
+        column: Se,
+        showcase: he,
+        shelves: ve
+      }, Be && Qe.showcase.length > 0), Le = (0, le.useMemo)((() => (0, Ue.e)(Qe, Fe)), [Qe, Fe]), {
+        after: Te
+      } = (0, re.e)(ve, "y", `${te}|${ze}|${Le.length>0}`), {
+        saveShowcase: Je
+      } = je, We = (0, qe.c)(), ye = PQ(Qe.showcase, Je && !We ? ee => {
+        Je(ee).catch((ee => {
+          console.warn("Couldn't save the achievement showcase", ee)
         }))
-      } : null, nP), qP = (0, AP.useMemo)((() => YP.map((PP => ({
-        set: PP,
-        badges: (0, IP.p)(JP, PP, aP),
-        mastered: (0, QP.s)(JP, PP, aP).mastered,
-        retiresAtMs: (0, XP.k)(PP)
-      })))), [JP, YP, aP]), eP = (0, AP.useMemo)((() => [...qP, ...OP].flatMap((PP => PP.badges))), [qP, OP]), [dP] = (0, AP.useState)((() => null !== fP && (0, IP.i)(eP, fP) ? fP : null)), [CP, UP] = (0, AP.useState)((() => {
-        const PP = null === dP ? null : (0, IP.i)(eP, dP);
-        return null === dP || null === PP || PP.face.key === dP ? null : {
-          badgeKey: PP.key,
-          tierKey: dP
+      } : null, ve), Ie = (0, le.useMemo)((() => ge.map((ee => ({
+        set: ee,
+        badges: (0, oe.y)(Qe, ee, Fe),
+        mastered: (0, ke.q)(Qe, ee, Fe).mastered,
+        retiresAtMs: (0, Ue.k)(ee)
+      })))), [Qe, ge, Fe]), He = (0, le.useMemo)((() => [...Ie, ...Le].flatMap((ee => ee.badges))), [Ie, Le]), [se] = (0, le.useState)((() => null !== Me && (0, oe.i)(He, Me) ? Me : null)), [Oe, xe] = (0, le.useState)((() => {
+        const ee = null === se ? null : (0, oe.i)(He, se);
+        return null === se || null === ee || ee.face.key === se ? null : {
+          badgeKey: ee.key,
+          tierKey: se
         }
-      })), [tP, bP] = (0, AP.useState)(null !== dP), [VP, EP] = (0, AP.useState)((() => ({
-        withRecord: JP.hasRecord,
-        key: null !== dP && void 0 !== dP ? dP : (0, IP.m)(JP, qP[0].badges)
+      })), [Ee, Ve] = (0, le.useState)(null !== se), [ue, Ze] = (0, le.useState)((() => ({
+        withRecord: Qe.hasRecord,
+        key: null !== se && void 0 !== se ? se : (0, oe.s)(Qe, Ie[0].badges)
       })));
-      !VP.withRecord && JP.hasRecord && EP({
+      !ue.withRecord && Qe.hasRecord && Ze({
         withRecord: !0,
-        key: null !== dP && void 0 !== dP ? dP : (0, IP.m)(JP, qP[0].badges)
-      }), (0, AP.useEffect)((() => {
-        if (null === dP) return;
-        const PP = requestAnimationFrame((() => {
-          var PP;
-          const JP = null === (PP = nP.current) || void 0 === PP ? void 0 : PP.querySelector(".AchievementCabinetBadge.Picked");
-          null === JP || void 0 === JP || JP.scrollIntoView({
-            block: window.matchMedia(LJ).matches ? "start" : "nearest"
+        key: null !== se && void 0 !== se ? se : (0, oe.s)(Qe, Ie[0].badges)
+      }), (0, le.useEffect)((() => {
+        if (null === se) return;
+        const ee = requestAnimationFrame((() => {
+          var ee;
+          const Qe = null === (ee = ve.current) || void 0 === ee ? void 0 : ee.querySelector(".AchievementCabinetBadge.Picked");
+          null === Qe || void 0 === Qe || Qe.scrollIntoView({
+            block: window.matchMedia(mQ).matches ? "start" : "nearest"
           })
         }));
         return () => {
-          cancelAnimationFrame(PP)
+          cancelAnimationFrame(ee)
         }
       }), []);
-      const uP = null !== xP && void 0 !== xP ? xP : VP.key,
-        PJ = null === uP ? null : (0, IP.i)(eP, uP),
-        JJ = (PP, JP) => {
-          LP(PP), UP(null), bP(!0), null !== JP && window.matchMedia(LJ).matches && requestAnimationFrame((() => {
-            JP.scrollIntoView({
+      const De = null !== Pe && void 0 !== Pe ? Pe : ue.key,
+        eQ = null === De ? null : (0, oe.i)(He, De),
+        QQ = (ee, Qe) => {
+          me(ee), xe(null), Ve(!0), null !== Qe && window.matchMedia(mQ).matches && requestAnimationFrame((() => {
+            Qe.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
           }))
         },
-        RJ = WP && (0, vP.jsxs)("div", {
-          ...kP.row(),
-          ref: TP,
+        jQ = Be && (0, Ae.jsxs)("div", {
+          ...ye.row(),
+          ref: he,
           className: "AchievementCabinetShowcase",
           children: [Array.from({
-            length: SP.d
-          }, ((PP, RP) => {
-            const AP = RP < JP.showcase.length ? (0, QP.d)(JP, JP.showcase[RP]) : null,
-              fP = kP.slot(RP, null !== AP),
-              SP = {
-                ...fP.props,
-                className: sP()("AchievementCabinetShowcaseSlot", {
-                  Dragged: fP.dragged,
-                  DropTarget: fP.target,
-                  DropOver: fP.over
+            length: Re.f
+          }, ((ee, je) => {
+            const le = je < Qe.showcase.length ? (0, ke.f)(Qe, Qe.showcase[je]) : null,
+              Me = ye.slot(je, null !== le),
+              Re = {
+                ...Me.props,
+                className: ae()("AchievementCabinetShowcaseSlot", {
+                  Dragged: Me.dragged,
+                  DropTarget: Me.target,
+                  DropOver: Me.over
                 })
               };
-            return AP ? (0, vP.jsx)("button", {
-              ...SP,
+            return le ? (0, Ae.jsx)("button", {
+              ...Re,
               type: "button",
-              onClick: PP => {
-                JJ(AP.key, mP ? null : PP.currentTarget)
+              onClick: ee => {
+                QQ(le.key, ze ? null : ee.currentTarget)
               },
-              children: (0, vP.jsx)(gP.b, {
-                scope: AP.scope,
-                id: AP.id,
+              children: (0, Ae.jsx)(Ke.d, {
+                scope: le.scope,
+                id: le.id,
                 locked: !1
               })
-            }, RP) : (0, vP.jsx)("span", {
-              ...SP
-            }, RP)
-          })), (0, vP.jsx)("span", {
+            }, je) : (0, Ae.jsx)("span", {
+              ...Re
+            }, je)
+          })), (0, Ae.jsx)("span", {
             className: "AchievementCabinetShowcaseLabel",
-            children: zP("achievements:showcaseLabel")
+            children: fe("achievements:showcaseLabel")
           })]
         });
-      return (0, vP.jsxs)("div", {
-        ref: hP,
-        className: sP()("AchievementCabinetView", {
-          SheetOpen: tP && null !== PJ
+      return (0, Ae.jsxs)("div", {
+        ref: Ge,
+        className: ae()("AchievementCabinetView", {
+          SheetOpen: Ee && null !== eQ
         }),
-        children: [(0, vP.jsx)(MP, {
-          snapshot: JP,
-          sets: YP,
-          onPick: PP => {
-            var JP, RP, AP;
-            const fP = qP.find((JP => JP.set.scope === PP)).badges,
-              sP = null !== (JP = (0, IP.l)(fP)) && void 0 !== JP ? JP : null === (RP = fP[0]) || void 0 === RP ? void 0 : RP.key;
-            sP && (LP(sP), UP(null)), bP(!1), null === (AP = HP.current.get(PP)) || void 0 === AP || AP.scrollIntoView({
+        children: [(0, Ae.jsx)(Xe, {
+          snapshot: Qe,
+          sets: ge,
+          onPick: ee => {
+            var Qe, je, le;
+            const Me = Ie.find((Qe => Qe.set.scope === ee)).badges,
+              ae = null !== (Qe = (0, oe.p)(Me)) && void 0 !== Qe ? Qe : null === (je = Me[0]) || void 0 === je ? void 0 : je.key;
+            ae && (me(ae), xe(null)), Ve(!1), null === (le = pe.current.get(ee)) || void 0 === le || le.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
           },
           onCreatorGames: () => {
-            var PP;
-            bP(!1), null === (PP = ZP.current) || void 0 === PP || PP.scrollIntoView({
+            var ee;
+            Ve(!1), null === (ee = ce.current) || void 0 === ee || ee.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
           }
-        }), (0, vP.jsxs)("div", {
+        }), (0, Ae.jsxs)("div", {
           className: "AchievementCabinetPanes",
-          children: [(0, vP.jsxs)("div", {
-            ...kP.off(),
-            ref: DP,
+          children: [(0, Ae.jsxs)("div", {
+            ...ye.off(),
+            ref: Se,
             className: "AchievementCabinetShelvesColumn",
-            children: [mP && RJ, (0, vP.jsxs)("div", {
-              ref: nP,
-              className: sP()("AchievementCabinetShelves", {
-                MoreBelow: rP
+            children: [ze && jQ, (0, Ae.jsxs)("div", {
+              ref: ve,
+              className: ae()("AchievementCabinetShelves", {
+                MoreBelow: Te
               }),
-              children: [!mP && RJ, qP.map((PP => {
+              children: [!ze && jQ, Ie.map((ee => {
                 let {
-                  set: AP,
-                  badges: fP,
-                  mastered: sP,
-                  retiresAtMs: SP
-                } = PP;
-                const GP = (0, QP.p)(JP, AP.scope),
-                  wP = null === SP || sP ? null : (0, XP.b)(SP, aP);
-                return (0, vP.jsxs)("section", {
-                  ref: PP => {
-                    PP ? HP.current.set(AP.scope, PP) : HP.current.delete(AP.scope)
+                  set: le,
+                  badges: Me,
+                  mastered: ae,
+                  retiresAtMs: Re
+                } = ee;
+                const ne = (0, ke.n)(Qe, le.scope),
+                  re = null === Re || ae ? null : (0, Ue.b)(Re, Fe);
+                return (0, Ae.jsxs)("section", {
+                  ref: ee => {
+                    ee ? pe.current.set(le.scope, ee) : pe.current.delete(le.scope)
                   },
                   className: "AchievementCabinetShelf",
-                  children: [(0, vP.jsxs)("div", {
+                  children: [(0, Ae.jsxs)("div", {
                     className: "AchievementCabinetShelfLabel",
-                    children: [sP && (0, vP.jsx)(lP.b, {
+                    children: [ae && (0, Ae.jsx)(Ye.e, {
                       name: "crown"
-                    }), (0, vP.jsx)("span", {
-                      children: (0, jP.A)(zP, AP.scope)
-                    }), GP > 0 && (0, vP.jsx)("span", {
+                    }), (0, Ae.jsx)("span", {
+                      children: (0, ie.v)(fe, le.scope)
+                    }), ne > 0 && (0, Ae.jsx)("span", {
                       className: "AchievementCabinetShelfSecrets",
-                      children: 1 === GP ? zP("achievements:secretsEarnedOne") : zP("achievements:secretsEarnedMany", {
-                        count: GP.toLocaleString(pP.code)
+                      children: 1 === ne ? fe("achievements:secretsEarnedOne") : fe("achievements:secretsEarnedMany", {
+                        count: ne.toLocaleString(Ne.code)
                       })
-                    }), wP && (0, vP.jsx)("span", {
+                    }), re && (0, Ae.jsx)("span", {
                       className: "AchievementCabinetShelfEndsIn",
-                      children: (0, jP.p)(zP, pP.code, wP)
+                      children: (0, ie.n)(fe, Ne.code, re)
                     })]
-                  }), (0, vP.jsx)("div", {
+                  }), (0, Ae.jsx)("div", {
                     className: "AchievementCabinetShelfItems",
-                    children: fP.map((PP => {
-                      const JP = (0, XP.c)(PP, aP);
-                      return (0, vP.jsx)(yP, {
-                        badge: PP,
-                        rarities: RP.rarities,
-                        picked: PP === PJ,
-                        onPick: JP => {
-                          JJ(PP.key, JP)
+                    children: Me.map((ee => {
+                      const Qe = (0, Ue.c)(ee, Fe);
+                      return (0, Ae.jsx)(we, {
+                        badge: ee,
+                        rarities: je.rarities,
+                        picked: ee === eQ,
+                        onPick: Qe => {
+                          QQ(ee.key, Qe)
                         },
-                        dragProps: kP.shelfBadge(PP),
-                        endsIn: null === JP || JP === SP ? null : (0, XP.b)(JP, aP)
-                      }, PP.key)
+                        dragProps: ye.shelfBadge(ee),
+                        endsIn: null === Qe || Qe === Re ? null : (0, Ue.b)(Qe, Fe)
+                      }, ee.key)
                     }))
                   })]
-                }, AP.scope)
-              })), OP.length > 0 && (0, vP.jsx)(KP, {
-                groups: OP,
-                rarities: RP.rarities,
-                picked: PJ,
-                onPick: JJ,
-                dragProps: kP.shelfBadge
-              }), (0, vP.jsx)("div", {
-                ref: ZP,
-                children: (0, vP.jsx)(BP.d, {
-                  snapshot: JP
+                }, le.scope)
+              })), Le.length > 0 && (0, Ae.jsx)(be, {
+                groups: Le,
+                rarities: je.rarities,
+                picked: eQ,
+                onPick: QQ,
+                dragProps: ye.shelfBadge
+              }), (0, Ae.jsx)("div", {
+                ref: ce,
+                children: (0, Ae.jsx)(de.d, {
+                  snapshot: Qe
                 })
-              }), (0, vP.jsx)("div", {
+              }), (0, Ae.jsx)("div", {
                 className: "AchievementCabinetSheetSpace"
               })]
             })]
-          }), PJ && (0, vP.jsx)(FP, {
-            badge: PJ,
-            snapshot: JP,
-            context: RP,
-            shownKey: (null === CP || void 0 === CP ? void 0 : CP.badgeKey) === PJ.key ? CP.tierKey : null,
-            onShowTier: PP => {
-              UP({
-                badgeKey: PJ.key,
-                tierKey: PP
+          }), eQ && (0, Ae.jsx)(Ce, {
+            badge: eQ,
+            snapshot: Qe,
+            context: je,
+            shownKey: (null === Oe || void 0 === Oe ? void 0 : Oe.badgeKey) === eQ.key ? Oe.tierKey : null,
+            onShowTier: ee => {
+              xe({
+                badgeKey: eQ.key,
+                tierKey: ee
               })
             },
             onClose: () => {
-              bP(!1)
+              Ve(!1)
             },
-            nowMs: aP
-          }, PJ.key)]
+            nowMs: Fe
+          }, eQ.key)]
         })]
       })
     }
   },
-  45495: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => gP,
-      i: () => IP,
-      m: () => wP
+  45395: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ke,
+      d: () => oe,
+      e: () => re
     });
-    var AP = RP(71),
-      fP = RP(1442),
-      sP = RP(1784),
-      SP = RP(45487),
-      GP = RP(39930),
-      lP = RP(1536);
+    var le = je(69),
+      Me = je(1412),
+      ae = je(1768),
+      Re = je(45383),
+      ne = je(39898),
+      Ye = je(1515);
 
-    function wP(PP) {
-      const [JP, RP] = (0, AP.useState)(null), [fP, sP] = (0, AP.useState)(null);
+    function re(ee) {
+      const [Qe, je] = (0, le.useState)(null), [Me, ae] = (0, le.useState)(null);
       return {
-        claiming: JP === PP,
-        failed: fP === PP,
-        send: JP => {
-          RP(PP), sP(null), JP().catch((JP => {
-            console.warn("Couldn't claim achievements", JP), sP(PP)
+        claiming: Qe === ee,
+        failed: Me === ee,
+        send: Qe => {
+          je(ee), ae(null), Qe().catch((Qe => {
+            console.warn("Couldn't claim achievements", Qe), ae(ee)
           })).finally((() => {
-            RP((JP => JP === PP ? null : JP))
+            je((Qe => Qe === ee ? null : Qe))
           }))
         }
       }
     }
 
-    function IP(PP) {
+    function oe(ee) {
       let {
-        badge: JP,
-        claims: RP,
-        className: AP,
-        failedClassName: IP
-      } = PP;
+        badge: Qe,
+        claims: je,
+        className: le,
+        failedClassName: oe
+      } = ee;
       const {
-        t: gP,
-        selectedLanguage: jP
-      } = (0, fP.A)(), vP = wP(JP.key), yP = (0, SP.j)(JP);
-      return yP ? yP.here ? (0, lP.jsxs)(lP.Fragment, {
-        children: [(0, lP.jsx)(sP.j, {
-          className: AP,
-          disabled: vP.claiming,
+        t: Ke,
+        selectedLanguage: ie
+      } = (0, Me.F)(), Ae = re(Qe.key), we = (0, Re.k)(Qe);
+      return we ? we.here ? (0, Ye.jsxs)(Ye.Fragment, {
+        children: [(0, Ye.jsx)(ae.t, {
+          className: le,
+          disabled: Ae.claiming,
           onClick: () => {
-            vP.send((() => RP.claim(yP.keys)))
+            Ae.send((() => je.claim(we.keys)))
           },
-          children: [gP("achievements:claim"), ...(0, GP.M)(gP, jP.code, yP.xp, yP.rewards)].join(" \xb7 ")
-        }), vP.failed && (0, lP.jsx)("span", {
-          className: IP,
-          children: gP("achievements:claimFailed")
+          children: [Ke("achievements:claim"), ...(0, ne.M)(Ke, ie.code, we.xp, we.rewards)].join(" \xb7 ")
+        }), Ae.failed && (0, Ye.jsx)("span", {
+          className: oe,
+          children: Ke("achievements:claimFailed")
         })]
-      }) : (0, lP.jsx)(sP.j, {
-        className: AP,
+      }) : (0, Ye.jsx)(ae.t, {
+        className: le,
         disabled: !0,
-        children: gP("achievements:claimIn", {
-          game: (0, GP.A)(gP, JP.face.scope)
+        children: Ke("achievements:claimIn", {
+          game: (0, ne.v)(Ke, Qe.face.scope)
         })
       }) : null
     }
 
-    function gP(PP) {
+    function Ke(ee) {
       let {
-        snapshot: JP,
-        claims: RP,
-        className: AP,
-        failedClassName: SP
-      } = PP;
+        snapshot: Qe,
+        claims: je,
+        className: le,
+        failedClassName: Re
+      } = ee;
       const {
-        t: GP,
-        selectedLanguage: IP
-      } = (0, fP.A)(), gP = wP("all"), jP = JP.claimable.length;
-      return 0 === jP ? null : (0, lP.jsxs)(lP.Fragment, {
-        children: [(0, lP.jsx)(sP.j, {
-          className: AP,
-          disabled: gP.claiming,
+        t: ne,
+        selectedLanguage: oe
+      } = (0, Me.F)(), Ke = re("all"), ie = Qe.claimable.length;
+      return 0 === ie ? null : (0, Ye.jsxs)(Ye.Fragment, {
+        children: [(0, Ye.jsx)(ae.t, {
+          className: le,
+          disabled: Ke.claiming,
           analyticsClick: {
             id: "achievements.claim_all",
-            value: String(jP)
+            value: String(ie)
           },
           onClick: () => {
-            gP.send(RP.claimAll)
+            Ke.send(je.claimAll)
           },
-          children: GP("achievements:claimAll", {
-            count: jP.toLocaleString(IP.code)
+          children: ne("achievements:claimAll", {
+            count: ie.toLocaleString(oe.code)
           })
-        }), gP.failed && (0, lP.jsx)("span", {
-          className: SP,
-          children: GP("achievements:claimFailed")
+        }), Ke.failed && (0, Ye.jsx)("span", {
+          className: Re,
+          children: ne("achievements:claimFailed")
         })]
       })
     }
   },
-  45535: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => vP,
-      e: () => gP
+  45436: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Ae,
+      h: () => Ke
     });
-    RP(45539);
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(1442),
-      SP = RP(39917),
-      GP = RP(45524),
-      lP = RP(39930),
-      wP = RP(45545),
-      IP = RP(1536);
+    je(45444);
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(1412),
+      Re = je(39885),
+      ne = je(45424),
+      Ye = je(39898),
+      re = je(45452),
+      oe = je(1515);
 
-    function gP() {
+    function Ke() {
       const {
-        t: PP
-      } = (0, sP.A)();
-      return (0, IP.jsx)("span", {
+        t: ee
+      } = (0, ae.F)();
+      return (0, oe.jsx)("span", {
         className: "AchievementUnverifiedBadge",
-        title: PP("achievements:unverifiedHint"),
-        children: PP("achievements:unverified")
+        title: ee("achievements:unverifiedHint"),
+        children: ee("achievements:unverified")
       })
     }
 
-    function jP(PP) {
+    function ie(ee) {
       let {
-        snapshot: JP
-      } = PP;
+        snapshot: Qe
+      } = ee;
       const {
-        t: RP,
-        selectedLanguage: AP
-      } = (0, sP.A)(), SP = AP.code, GP = (0, wP.e)(JP);
-      return (0, IP.jsxs)("div", {
+        t: je,
+        selectedLanguage: le
+      } = (0, ae.F)(), Re = le.code, ne = (0, re.f)(Qe);
+      return (0, oe.jsxs)("div", {
         className: "AchievementCreatorGames",
-        children: [(0, IP.jsx)("p", {
+        children: [(0, oe.jsx)("p", {
           className: "AchievementCreatorGamesNotice",
-          children: 0 === GP.length ? RP("achievements:creatorGamesEmpty") : RP("achievements:creatorGamesNotice")
-        }), GP.map((PP => (0, IP.jsxs)("section", {
-          className: fP()("AchievementCreatorGame", {
-            Current: PP.current
+          children: 0 === ne.length ? je("achievements:creatorGamesEmpty") : je("achievements:creatorGamesNotice")
+        }), ne.map((ee => (0, oe.jsxs)("section", {
+          className: Me()("AchievementCreatorGame", {
+            Current: ee.current
           }),
-          children: [(0, IP.jsxs)("div", {
+          children: [(0, oe.jsxs)("div", {
             className: "AchievementCreatorGameHeading",
-            children: [(0, IP.jsx)("span", {
+            children: [(0, oe.jsx)("span", {
               className: "AchievementCreatorGameName",
-              children: PP.name
-            }), (0, IP.jsx)(gP, {}), (0, IP.jsx)("span", {
+              children: ee.name
+            }), (0, oe.jsx)(Ke, {}), (0, oe.jsx)("span", {
               className: "AchievementCreatorGameCount",
-              children: null === PP.total ? RP("achievements:creatorUnlockedCount", {
-                count: PP.unlocked.toLocaleString(SP)
-              }) : RP("achievements:unlockedCount", {
-                unlocked: PP.unlocked.toLocaleString(SP),
-                total: PP.total.toLocaleString(SP)
+              children: null === ee.total ? je("achievements:creatorUnlockedCount", {
+                count: ee.unlocked.toLocaleString(Re)
+              }) : je("achievements:unlockedCount", {
+                unlocked: ee.unlocked.toLocaleString(Re),
+                total: ee.total.toLocaleString(Re)
               })
             })]
-          }), PP.achievements.map((PP => (0, IP.jsx)(yP, {
-            view: PP
-          }, PP.key)))]
-        }, PP.scope)))]
+          }), ee.achievements.map((ee => (0, oe.jsx)(we, {
+            view: ee
+          }, ee.key)))]
+        }, ee.scope)))]
       })
     }
 
-    function vP(PP) {
+    function Ae(ee) {
       let {
-        snapshot: JP
-      } = PP;
+        snapshot: Qe
+      } = ee;
       const {
-        t: RP
-      } = (0, sP.A)();
-      return 0 === (0, wP.e)(JP).length ? null : (0, IP.jsxs)("section", {
+        t: je
+      } = (0, ae.F)();
+      return 0 === (0, re.f)(Qe).length ? null : (0, oe.jsxs)("section", {
         className: "AchievementCreatorGamesSection",
-        children: [(0, IP.jsx)("h3", {
+        children: [(0, oe.jsx)("h3", {
           className: "AchievementCreatorGamesSectionTitle",
-          children: RP("achievements:creatorGames")
-        }), (0, IP.jsx)(jP, {
-          snapshot: JP
+          children: je("achievements:creatorGames")
+        }), (0, oe.jsx)(ie, {
+          snapshot: Qe
         })]
       })
     }
 
-    function yP(PP) {
+    function we(ee) {
       let {
-        view: JP
-      } = PP;
+        view: Qe
+      } = ee;
       const {
-        t: RP,
-        selectedLanguage: AP
-      } = (0, sP.A)(), wP = null === JP.unlockedAt;
-      return (0, IP.jsxs)("div", {
-        className: fP()("AchievementRow", {
-          Locked: wP
+        t: je,
+        selectedLanguage: le
+      } = (0, ae.F)(), re = null === Qe.unlockedAt;
+      return (0, oe.jsxs)("div", {
+        className: Me()("AchievementRow", {
+          Locked: re
         }),
-        children: [(0, IP.jsx)(SP.b, {
+        children: [(0, oe.jsx)(Re.d, {
           className: "AchievementRowIcon",
-          scope: JP.scope,
-          id: JP.id,
-          locked: wP
-        }), (0, IP.jsxs)("div", {
+          scope: Qe.scope,
+          id: Qe.id,
+          locked: re
+        }), (0, oe.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, IP.jsx)("span", {
+          children: [(0, oe.jsx)("span", {
             className: "AchievementRowTitle",
-            children: JP.title
-          }), (0, IP.jsx)("span", {
+            children: Qe.title
+          }), (0, oe.jsx)("span", {
             className: "AchievementRowDescription",
-            children: JP.description
-          }), (0, IP.jsxs)("div", {
+            children: Qe.description
+          }), (0, oe.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [JP.progress && (0, IP.jsx)(GP.b, {
-              value: JP.progress.value,
-              target: JP.progress.target
-            }), null !== JP.unlockedAt && (0, IP.jsx)("span", {
-              children: RP("achievements:unlockedOn", {
-                date: (0, lP.c)(AP.code, JP.unlockedAt)
+            children: [Qe.progress && (0, oe.jsx)(ne.b, {
+              value: Qe.progress.value,
+              target: Qe.progress.target
+            }), null !== Qe.unlockedAt && (0, oe.jsx)("span", {
+              children: je("achievements:unlockedOn", {
+                date: (0, Ye.d)(le.code, Qe.unlockedAt)
               })
             })]
           })]
@@ -1583,376 +1583,376 @@ export const modules = {
       })
     }
   },
-  45547: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => IP
+  45458: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => oe
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(39953),
-      SP = RP(1442),
-      GP = RP(1706),
-      lP = RP(39930),
-      wP = RP(1536);
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(39922),
+      Re = je(1412),
+      ne = je(1676),
+      Ye = je(39898),
+      re = je(1515);
 
-    function IP(PP) {
+    function oe(ee) {
       let {
-        level: JP,
-        totalXp: RP,
-        wide: AP = !1
-      } = PP;
+        level: Qe,
+        totalXp: je,
+        wide: le = !1
+      } = ee;
       const {
-        t: IP,
-        selectedLanguage: gP
-      } = (0, SP.A)();
-      if (!sP.d) return null;
-      const jP = gP.code,
-        vP = (0, lP.Q)(IP, jP, JP);
-      let yP;
-      return AP ? yP = vP : void 0 !== RP && (yP = IP("achievements:xp", {
-        xp: RP.toLocaleString(jP)
-      })), (0, wP.jsxs)("div", {
-        className: fP()("AchievementLevelChip", {
-          Wide: AP
+        t: oe,
+        selectedLanguage: Ke
+      } = (0, Re.F)();
+      if (!ae.c) return null;
+      const ie = Ke.code,
+        Ae = (0, Ye.S)(oe, ie, Qe);
+      let we;
+      return le ? we = Ae : void 0 !== je && (we = oe("achievements:xp", {
+        xp: je.toLocaleString(ie)
+      })), (0, re.jsxs)("div", {
+        className: Me()("AchievementLevelChip", {
+          Wide: le
         }),
-        title: vP,
-        children: [(0, wP.jsxs)("span", {
+        title: Ae,
+        children: [(0, re.jsxs)("span", {
           className: "AchievementLevelChipBadge",
           style: {
-            color: (0, sP.h)(JP.level)
+            color: (0, ae.f)(Qe.level)
           },
-          children: [(0, wP.jsx)(GP.b, {
+          children: [(0, re.jsx)(ne.e, {
             name: "trophy"
-          }), IP("achievements:accountLevel", {
-            level: JP.level.toLocaleString(jP)
+          }), oe("achievements:accountLevel", {
+            level: Qe.level.toLocaleString(ie)
           })]
-        }), (AP || void 0 !== yP) && (0, wP.jsxs)("span", {
+        }), (le || void 0 !== we) && (0, re.jsxs)("span", {
           className: "AchievementLevelChipBody",
-          children: [AP && (0, wP.jsx)("span", {
+          children: [le && (0, re.jsx)("span", {
             className: "AchievementLevelChipBar",
-            children: (0, wP.jsx)("span", {
+            children: (0, re.jsx)("span", {
               className: "AchievementLevelChipFill",
               style: {
-                width: 100 * JP.xpIntoLevel / JP.xpForNextLevel + "%"
+                width: 100 * Qe.xpIntoLevel / Qe.xpForNextLevel + "%"
               }
             })
-          }), void 0 !== yP && (0, wP.jsx)("span", {
+          }), void 0 !== we && (0, re.jsx)("span", {
             className: "AchievementLevelChipText",
-            children: yP
+            children: we
           })]
         })]
       })
     }
   },
-  45555: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => lP
+  45466: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ye
     });
-    const AP = 64;
-    var fP = RP(1843),
-      sP = RP(1364),
-      SP = RP(4731),
-      GP = RP(39941);
-    async function lP(PP) {
-      const JP = await sP.userContextManager.getCurrentUserContext(),
-        RP = [];
+    const le = 64;
+    var Me = je(1837),
+      ae = je(1336),
+      Re = je(4735),
+      ne = je(39909);
+    async function Ye(ee) {
+      const Qe = await ae.userContextManager.getCurrentUserContext(),
+        je = [];
       try {
-        for (let sP = 0; sP < PP.length; sP += AP) {
-          const GP = {
-              achKeys: PP.slice(sP, sP + AP)
+        for (let ae = 0; ae < ee.length; ae += le) {
+          const ne = {
+              achKeys: ee.slice(ae, ae + le)
             },
-            lP = await fP.e.makeSocialApiRequest("/social/claim-achievements", JP, GP, {
+            Ye = await Me.b.makeSocialApiRequest("/social/claim-achievements", Qe, ne, {
               retries: 0
             });
-          if (RP.push(...lP.achClaimed), lP.achPass) {
+          if (je.push(...Ye.achClaimed), Ye.achPass) {
             const {
-              achPassSeasonId: PP,
-              achPassXp: RP,
-              achPassGainedXp: AP
-            } = lP.achPass;
-            SP.d.noteClaimedXp(JP, PP, RP, AP)
+              achPassSeasonId: ee,
+              achPassXp: je,
+              achPassGainedXp: le
+            } = Ye.achPass;
+            Re.d.noteClaimedXp(Qe, ee, je, le)
           }
         }
       } finally {
-        (0, GP.d)()
+        (0, ne.d)()
       }
-      return RP
+      return je
     }
   },
-  45521: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => gP,
-      f: () => IP
+  45416: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ke,
+      c: () => oe
     });
-    var AP = RP(71),
-      fP = RP(1843),
-      sP = RP(1364),
-      SP = RP(39941);
-    let GP = 0;
-    const lP = new Set;
+    var le = je(69),
+      Me = je(1837),
+      ae = je(1336),
+      Re = je(39909);
+    let ne = 0;
+    const Ye = new Set;
 
-    function wP(PP) {
-      GP = PP;
-      for (const JP of lP) JP()
+    function re(ee) {
+      ne = ee;
+      for (const Qe of Ye) Qe()
     }
 
-    function IP() {
-      const [PP, JP] = (0, AP.useState)(GP > 0);
-      return (0, AP.useEffect)((() => {
-        const PP = () => {
-          JP(GP > 0)
+    function oe() {
+      const [ee, Qe] = (0, le.useState)(ne > 0);
+      return (0, le.useEffect)((() => {
+        const ee = () => {
+          Qe(ne > 0)
         };
-        return PP(), lP.add(PP), () => {
-          lP.delete(PP)
+        return ee(), Ye.add(ee), () => {
+          Ye.delete(ee)
         }
-      }), []), PP
+      }), []), ee
     }
-    async function gP(PP) {
-      wP(GP + 1);
+    async function Ke(ee) {
+      re(ne + 1);
       try {
-        const JP = {
-            achKeys: [...PP]
+        const Qe = {
+            achKeys: [...ee]
           },
-          RP = await fP.e.makeSocialApiRequest("/social/set-achievement-showcase", await sP.userContextManager.getCurrentUserContext(), JP, {
+          je = await Me.b.makeSocialApiRequest("/social/set-achievement-showcase", await ae.userContextManager.getCurrentUserContext(), Qe, {
             retries: 0
           });
-        return (0, SP.d)(), RP.achShowcase
+        return (0, Re.d)(), je.achShowcase
       } finally {
-        wP(GP - 1)
+        re(ne - 1)
       }
     }
   },
-  45545: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => SP,
-      e: () => sP
+  45452: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Re,
+      f: () => ae
     });
-    var AP = RP(4063);
+    var le = je(4056);
 
-    function fP(PP, JP) {
-      let RP = 0;
-      for (const sP in PP.unlocks) {
-        var fP;
-        (null === (fP = (0, AP.i)(sP)) || void 0 === fP ? void 0 : fP.scope) === JP && RP++
+    function Me(ee, Qe) {
+      let je = 0;
+      for (const ae in ee.unlocks) {
+        var Me;
+        (null === (Me = (0, le.j)(ae)) || void 0 === Me ? void 0 : Me.scope) === Qe && je++
       }
-      return RP
+      return je
     }
 
-    function sP(PP) {
+    function ae(ee) {
       const {
-        creatorSet: JP
-      } = PP, RP = [];
-      if (JP) {
+        creatorSet: Qe
+      } = ee, je = [];
+      if (Qe) {
         const {
-          scope: sP,
-          name: SP
-        } = JP.game, GP = JP.achievements.map((JP => {
-          const RP = (0, AP.d)(sP, JP.id),
-            fP = Object.hasOwn(PP.unlocks, RP) ? PP.unlocks[RP] : null,
-            SP = Object.hasOwn(PP.counters, RP) ? PP.counters[RP] : 0;
+          scope: ae,
+          name: Re
+        } = Qe.game, ne = Qe.achievements.map((Qe => {
+          const je = (0, le.g)(ae, Qe.id),
+            Me = Object.hasOwn(ee.unlocks, je) ? ee.unlocks[je] : null,
+            Re = Object.hasOwn(ee.counters, je) ? ee.counters[je] : 0;
           return {
-            key: RP,
-            scope: sP,
-            id: JP.id,
-            title: JP.title,
-            description: JP.description,
-            unlockedAt: fP,
-            progress: null === fP && void 0 !== JP.target ? {
-              value: Math.min(SP, JP.target),
-              target: JP.target
+            key: je,
+            scope: ae,
+            id: Qe.id,
+            title: Qe.title,
+            description: Qe.description,
+            unlockedAt: Me,
+            progress: null === Me && void 0 !== Qe.target ? {
+              value: Math.min(Re, Qe.target),
+              target: Qe.target
             } : null
           }
         }));
-        RP.push({
-          scope: sP,
-          name: SP,
+        je.push({
+          scope: ae,
+          name: Re,
           current: !0,
-          unlocked: fP(PP, sP),
-          total: GP.length,
-          achievements: [...GP.filter((PP => null !== PP.unlockedAt)), ...GP.filter((PP => null === PP.unlockedAt))]
+          unlocked: Me(ee, ae),
+          total: ne.length,
+          achievements: [...ne.filter((ee => null !== ee.unlockedAt)), ...ne.filter((ee => null === ee.unlockedAt))]
         })
       }
-      for (const AP of PP.creatorGames) AP.scope !== (null === JP || void 0 === JP ? void 0 : JP.game.scope) && RP.push({
-        scope: AP.scope,
-        name: AP.name,
+      for (const le of ee.creatorGames) le.scope !== (null === Qe || void 0 === Qe ? void 0 : Qe.game.scope) && je.push({
+        scope: le.scope,
+        name: le.name,
         current: !1,
-        unlocked: fP(PP, AP.scope),
+        unlocked: Me(ee, le.scope),
         total: null,
         achievements: []
       });
-      return RP
+      return je
     }
 
-    function SP(PP, JP) {
-      const RP = (0, AP.i)(JP);
-      if (!RP || !(0, AP.g)(RP.scope)) return null;
-      const [fP] = sP(PP), SP = null !== fP && void 0 !== fP && fP.current && fP.scope === RP.scope ? fP.achievements.find((PP => PP.key === JP)) : void 0;
-      return SP ? {
-        ...SP,
-        gameName: fP.name
+    function Re(ee, Qe) {
+      const je = (0, le.j)(Qe);
+      if (!je || !(0, le.i)(je.scope)) return null;
+      const [Me] = ae(ee), Re = null !== Me && void 0 !== Me && Me.current && Me.scope === je.scope ? Me.achievements.find((ee => ee.key === Qe)) : void 0;
+      return Re ? {
+        ...Re,
+        gameName: Me.name
       } : null
     }
   },
-  45510: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => IP,
-      h: () => lP
+  45405: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => oe,
+      e: () => Ye
     });
-    var AP = RP(71),
-      fP = RP(1843),
-      sP = RP(1357);
-    const SP = 6e4;
-    let GP = null;
+    var le = je(69),
+      Me = je(1837),
+      ae = je(1333);
+    const Re = 6e4;
+    let ne = null;
 
-    function lP() {
+    function Ye() {
       const {
-        userContext: PP,
-        isUserContextUpdating: JP
-      } = (0, sP.e)(), [RP, lP] = (0, AP.useState)(null);
-      return (0, AP.useEffect)((() => {
-        if (JP) return;
-        let RP = !0;
-        return lP(null),
-          function(PP, JP) {
-            var RP;
-            if ((null === (RP = GP) || void 0 === RP ? void 0 : RP.userContext) === PP && JP - GP.requestedAtMs < SP) return GP.response;
-            const AP = fP.e.makeSocialApiRequest("/social/get-friends-achievements", PP, {}),
-              sP = {
-                userContext: PP,
-                response: AP,
-                requestedAtMs: JP
+        userContext: ee,
+        isUserContextUpdating: Qe
+      } = (0, ae.c)(), [je, Ye] = (0, le.useState)(null);
+      return (0, le.useEffect)((() => {
+        if (Qe) return;
+        let je = !0;
+        return Ye(null),
+          function(ee, Qe) {
+            var je;
+            if ((null === (je = ne) || void 0 === je ? void 0 : je.userContext) === ee && Qe - ne.requestedAtMs < Re) return ne.response;
+            const le = Me.b.makeSocialApiRequest("/social/get-friends-achievements", ee, {}),
+              ae = {
+                userContext: ee,
+                response: le,
+                requestedAtMs: Qe
               };
-            return GP = sP, AP.catch((() => {
-              GP === sP && (GP = null)
-            })), AP
-          }(PP, Date.now()).then((PP => {
-            RP && null !== PP.achHeld && lP(PP)
-          })).catch((PP => {
-            console.error("Failed to load friends' achievements", PP)
+            return ne = ae, le.catch((() => {
+              ne === ae && (ne = null)
+            })), le
+          }(ee, Date.now()).then((ee => {
+            je && null !== ee.achHeld && Ye(ee)
+          })).catch((ee => {
+            console.error("Failed to load friends' achievements", ee)
           })), () => {
-            RP = !1
+            je = !1
           }
-      }), [JP, PP]), RP
+      }), [Qe, ee]), je
     }
-    let wP = null;
+    let re = null;
 
-    function IP(PP, JP) {
-      if (wP) return wP(JP);
-      const RP = {
-        achKey: JP
+    function oe(ee, Qe) {
+      if (re) return re(Qe);
+      const je = {
+        achKey: Qe
       };
-      return fP.e.makeSocialApiRequest("/social/get-achievement-friends", PP, RP).then((PP => PP.achFriends))
+      return Me.b.makeSocialApiRequest("/social/get-achievement-friends", ee, je).then((ee => ee.achFriends))
     }
   },
-  45553: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => wP,
-      e: () => IP,
-      h: () => gP
+  45460: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => re,
+      e: () => oe,
+      f: () => Ke
     });
-    var AP = RP(71),
-      fP = RP(39921),
-      sP = RP(45442),
-      SP = RP(45555),
-      GP = RP(45521),
-      lP = RP(45493);
-    const wP = {
-        saveShowcase: GP.c,
-        claim: SP.e
+    var le = je(69),
+      Me = je(39888),
+      ae = je(45343),
+      Re = je(45466),
+      ne = je(45416),
+      Ye = je(45391);
+    const re = {
+        saveShowcase: ne.b,
+        claim: Re.b
       },
-      IP = {
+      oe = {
         achAll: !0
       };
 
-    function gP(PP, JP) {
-      const [RP, SP] = (0, AP.useState)(null), GP = (0, AP.useRef)(PP);
-      (0, AP.useEffect)((() => {
-        GP.current = PP
-      }), [PP]);
-      const wP = (0, AP.useMemo)((() => {
-        var JP;
-        if (null === PP || void 0 === PP || !PP.achView || !PP.achAll) return null;
-        const AP = (null === RP || void 0 === RP ? void 0 : RP.over) === PP ? RP : null,
-          SP = null === (JP = PP.achOwnClaimable) || void 0 === JP ? void 0 : JP.filter((PP => !(null !== AP && void 0 !== AP && AP.claimed.includes(PP))));
-        let GP;
-        if (SP && PP.achOwnAll) GP = function(PP, JP, RP) {
-          var AP;
-          const fP = {
-            ...JP.achClaims
+    function Ke(ee, Qe) {
+      const [je, Re] = (0, le.useState)(null), ne = (0, le.useRef)(ee);
+      (0, le.useEffect)((() => {
+        ne.current = ee
+      }), [ee]);
+      const re = (0, le.useMemo)((() => {
+        var Qe;
+        if (null === ee || void 0 === ee || !ee.achView || !ee.achAll) return null;
+        const le = (null === je || void 0 === je ? void 0 : je.over) === ee ? je : null,
+          Re = null === (Qe = ee.achOwnClaimable) || void 0 === Qe ? void 0 : Qe.filter((ee => !(null !== le && void 0 !== le && le.claimed.includes(ee))));
+        let ne;
+        if (Re && ee.achOwnAll) ne = function(ee, Qe, je) {
+          var le;
+          const Me = {
+            ...Qe.achClaims
           };
-          for (const sP of Object.keys(JP.achUnlocks)) Object.hasOwn(fP, sP) || RP.includes(sP) || (fP[sP] = 0);
-          return (0, sP.c)({
-            hasRecord: (null !== (AP = PP.achView.achXp) && void 0 !== AP ? AP : 0) > 0 || Object.keys(JP.achUnlocks).length > 0,
-            releasedScopes: PP.achReleasedScopes,
+          for (const ae of Object.keys(Qe.achUnlocks)) Object.hasOwn(Me, ae) || je.includes(ae) || (Me[ae] = 0);
+          return (0, ae.b)({
+            hasRecord: (null !== (le = ee.achView.achXp) && void 0 !== le ? le : 0) > 0 || Object.keys(Qe.achUnlocks).length > 0,
+            releasedScopes: ee.achReleasedScopes,
             scopes: [],
             rewardScopes: [],
-            unlocks: JP.achUnlocks,
-            claims: fP,
-            counters: JP.achCounters,
-            showcase: PP.achView.achShowcase,
+            unlocks: Qe.achUnlocks,
+            claims: Me,
+            counters: Qe.achCounters,
+            showcase: ee.achView.achShowcase,
             creatorGames: [],
             creatorSet: null,
             companions: {}
           })
-        }(PP, PP.achOwnAll, SP);
+        }(ee, ee.achOwnAll, Re);
         else {
-          const JP = (0, lP.b)(PP.achView, PP.achAll, PP.achReleasedScopes);
-          GP = SP ? function(PP, JP) {
-            const RP = {
-              ...PP.claims
+          const Qe = (0, Ye.b)(ee.achView, ee.achAll, ee.achReleasedScopes);
+          ne = Re ? function(ee, Qe) {
+            const je = {
+              ...ee.claims
             };
-            for (const fP of JP) delete RP[fP];
-            const AP = JP.filter((PP => fP.g.isClaimableIn(PP, [])));
+            for (const Me of Qe) delete je[Me];
+            const le = Qe.filter((ee => Me.d.isClaimableIn(ee, [])));
             return {
-              ...PP,
-              hasRecord: PP.xp > 0 || Object.keys(PP.unlocks).length > 0,
-              claims: RP,
-              unclaimed: JP,
-              claimable: AP
+              ...ee,
+              hasRecord: ee.xp > 0 || Object.keys(ee.unlocks).length > 0,
+              claims: je,
+              unclaimed: Qe,
+              claimable: le
             }
-          }(JP, SP) : JP
+          }(Qe, Re) : Qe
         }
-        return null !== AP && void 0 !== AP && AP.showcase ? {
-          ...GP,
-          showcase: AP.showcase
-        } : GP
-      }), [PP, RP]);
-      if (!JP) return {
-        snapshot: wP,
+        return null !== le && void 0 !== le && le.showcase ? {
+          ...ne,
+          showcase: le.showcase
+        } : ne
+      }), [ee, je]);
+      if (!Qe) return {
+        snapshot: re,
         saveShowcase: null,
         claims: null
       };
-      const IP = PP => {
-          const JP = GP.current;
-          JP && SP((RP => PP((null === RP || void 0 === RP ? void 0 : RP.over) === JP ? RP : {
-            over: JP,
+      const oe = ee => {
+          const Qe = ne.current;
+          Qe && Re((je => ee((null === je || void 0 === je ? void 0 : je.over) === Qe ? je : {
+            over: Qe,
             showcase: null,
             claimed: []
           })))
         },
-        gP = async PP => {
-          if (PP.length > 0) {
-            const RP = await JP.claim(PP);
-            IP((PP => ({
-              ...PP,
-              claimed: [...PP.claimed, ...RP]
+        Ke = async ee => {
+          if (ee.length > 0) {
+            const je = await Qe.claim(ee);
+            oe((ee => ({
+              ...ee,
+              claimed: [...ee.claimed, ...je]
             })))
           }
         };
       return {
-        snapshot: wP,
-        saveShowcase: async PP => {
-          const RP = await JP.saveShowcase(PP);
-          IP((PP => ({
-            ...PP,
-            showcase: RP
+        snapshot: re,
+        saveShowcase: async ee => {
+          const je = await Qe.saveShowcase(ee);
+          oe((ee => ({
+            ...ee,
+            showcase: je
           })))
         },
         claims: {
-          claim: gP,
+          claim: Ke,
           claimAll: () => {
-            var PP;
-            return gP(null !== (PP = null === wP || void 0 === wP ? void 0 : wP.claimable) && void 0 !== PP ? PP : [])
+            var ee;
+            return Ke(null !== (ee = null === re || void 0 === re ? void 0 : re.claimable) && void 0 !== ee ? ee : [])
           }
         }
       }
@@ -1960,4 +1960,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

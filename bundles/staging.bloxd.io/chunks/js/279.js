@@ -1,52 +1,52 @@
 export const id = 279;
 export const ids = [279];
 export const modules = {
-  39870: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      CreateCustomLobby: () => mP
+  39832: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      CreateCustomLobby: () => ze
     });
-    RP(39876);
-    var AP = RP(6269),
-      fP = RP(71),
-      sP = RP(2078),
-      SP = RP(1337),
-      GP = RP.n(SP),
-      lP = RP(5275),
-      wP = RP(1364),
-      IP = RP(1453),
-      gP = RP(6233),
-      jP = RP(1784),
-      vP = RP(39881),
-      yP = RP(1442),
-      zP = RP(134),
-      pP = RP(1857),
-      xP = RP(16),
-      LP = RP(1792),
-      HP = RP(766),
-      ZP = RP(6990),
-      nP = RP(143),
-      DP = RP(795),
-      TP = RP(433),
-      hP = RP(7003),
-      aP = RP(1706),
-      YP = RP(39885),
-      iP = RP(39887),
-      WP = RP(1536);
+    je(39841);
+    var le = je(6265),
+      Me = je(69),
+      ae = je(2052),
+      Re = je(1315),
+      ne = je.n(Re),
+      Ye = je(5263),
+      re = je(1336),
+      oe = je(1426),
+      Ke = je(6225),
+      ie = je(1768),
+      Ae = je(39848),
+      we = je(1412),
+      fe = je(136),
+      Ne = je(1850),
+      Pe = je(20),
+      me = je(1777),
+      pe = je(735),
+      ce = je(6969),
+      ve = je(145),
+      Se = je(767),
+      he = je(430),
+      Ge = je(6985),
+      Fe = je(1676),
+      ge = je(39852),
+      te = je(39857),
+      Be = je(1515);
 
-    function mP(PP) {
-      var JP, RP, SP, mP;
+    function ze(ee) {
+      var Qe, je, Re, ze;
       let {
-        gameNameWithVariation: OP,
-        close: rP,
-        initialDefaultGamemode: XP
-      } = PP;
+        gameNameWithVariation: Le,
+        close: Te,
+        initialDefaultGamemode: Ue
+      } = ee;
       const {
-        t: oP
-      } = (0, yP.A)(), NP = (0, pP.useNavigatePreserveSearch)(), [cP, FP] = (0, fP.useState)("Enter"), [kP, qP] = (0, fP.useState)(""), eP = fP.useRef(null), dP = null === (JP = nP.e[OP]) || void 0 === JP ? void 0 : JP.showWorldsInsteadOfCustomLobbies, KP = dP ? 1 : null === (RP = nP.e[OP]) || void 0 === RP ? void 0 : RP.customLobbyCustomSchematicLimit, [BP, QP] = (0, fP.useState)(!dP);
-      XP || (XP = "classic_creative" === OP || "classic_creativeFlat" === OP ? "creative" : "classic" === OP ? "peaceful" : "survival");
-      const CP = {
+        t: qe
+      } = (0, we.F)(), Je = (0, Ne.useNavigatePreserveSearch)(), [We, Ce] = (0, Me.useState)("Enter"), [ye, Ie] = (0, Me.useState)(""), He = Me.useRef(null), se = null === (Qe = ve.d[Le]) || void 0 === Qe ? void 0 : Qe.showWorldsInsteadOfCustomLobbies, be = se ? 1 : null === (je = ve.d[Le]) || void 0 === je ? void 0 : je.customLobbyCustomSchematicLimit, [de, ke] = (0, Me.useState)(!se);
+      Ue || (Ue = "classic_creative" === Le || "classic_creativeFlat" === Le ? "creative" : "classic" === Le ? "peaceful" : "survival");
+      const Oe = {
         baseOptions: {
-          gameNameWithVariation: dP ? "classic" : OP,
+          gameNameWithVariation: se ? "classic" : Le,
           name: "",
           visibility: "unlisted"
         },
@@ -56,13 +56,13 @@ export const modules = {
           emojis: ""
         },
         mapOptions: {
-          mapType: "classic_creativeFlat" === OP ? "flat" : "default",
+          mapType: "classic_creativeFlat" === Le ? "flat" : "default",
           schematicIdList: []
         },
         worldOptions: null
       };
-      dP && (CP.worldOptions = {
-        defaultGamemode: XP,
+      se && (Oe.worldOptions = {
+        defaultGamemode: Ue,
         disableProtectors: !1,
         spawnProtection: !0,
         disableTpRequests: !1,
@@ -79,641 +79,641 @@ export const modules = {
         enableSpawnReset: !1,
         enableDayNight: !0
       });
-      const [MP, UP] = (0, fP.useState)(CP), [tP, bP] = (0, fP.useState)(null);
+      const [Xe, xe] = (0, Me.useState)(Oe), [Ee, Ve] = (0, Me.useState)(null);
 
-      function VP(PP, JP) {
-        UP({
-          ...MP,
+      function ue(ee, Qe) {
+        xe({
+          ...Xe,
           baseOptions: {
-            ...MP.baseOptions,
-            [PP]: JP
+            ...Xe.baseOptions,
+            [ee]: Qe
           }
         })
       }
 
-      function EP(PP, JP) {
-        UP({
-          ...MP,
+      function Ze(ee, Qe) {
+        xe({
+          ...Xe,
           listedOptions: {
-            ...MP.listedOptions,
-            [PP]: JP
+            ...Xe.listedOptions,
+            [ee]: Qe
           }
         })
       }
 
-      function uP(PP, JP) {
-        UP({
-          ...MP,
+      function De(ee, Qe) {
+        xe({
+          ...Xe,
           worldOptions: {
-            ...MP.worldOptions,
-            [PP]: JP
+            ...Xe.worldOptions,
+            [ee]: Qe
           }
         })
       }
 
-      function PJ(PP) {
-        UP({
-          ...MP,
+      function eQ(ee) {
+        xe({
+          ...Xe,
           mapOptions: {
-            ...MP.mapOptions,
-            ...PP
+            ...Xe.mapOptions,
+            ...ee
           }
         })
-      }(0, fP.useEffect)((() => {
-        gP.e.getNewStarterName().then((PP => {
-          UP((JP => "" !== JP.baseOptions.name ? JP : {
-            ...JP,
+      }(0, Me.useEffect)((() => {
+        Ke.c.getNewStarterName().then((ee => {
+          xe((Qe => "" !== Qe.baseOptions.name ? Qe : {
+            ...Qe,
             baseOptions: {
-              ...JP.baseOptions,
-              name: PP
+              ...Qe.baseOptions,
+              name: ee
             }
           }))
-        })).catch((PP => {
-          console.error("Error getting new starter name:", PP)
+        })).catch((ee => {
+          console.error("Error getting new starter name:", ee)
         }))
-      }), []), (0, fP.useEffect)((() => {
-        "customSchematic" === MP.mapOptions.mapType && null === tP && (0, wP.postJsonWithMetricsCookiesAndJsonResponse)(`${IP.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+      }), []), (0, Me.useEffect)((() => {
+        "customSchematic" === Xe.mapOptions.mapType && null === Ee && (0, re.postJsonWithMetricsCookiesAndJsonResponse)(`${oe.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
           retries: 0,
           minTimeout: 3e3
-        }).then((PP => {
-          bP(PP)
+        }).then((ee => {
+          Ve(ee)
         }))
-      }), [MP.mapOptions.mapType, tP]);
-      const JJ = {
+      }), [Xe.mapOptions.mapType, Ee]);
+      const QQ = {
           tpRequests: {
-            isEnabled: () => !MP.worldOptions.disableTpRequests,
-            lD: PP => {
-              uP("disableTpRequests", !PP)
+            isEnabled: () => !Xe.worldOptions.disableTpRequests,
+            sG: ee => {
+              De("disableTpRequests", !ee)
             }
           },
           spawnProtection: {
-            isEnabled: () => MP.worldOptions.spawnProtection,
-            lD: PP => {
-              uP("spawnProtection", PP)
+            isEnabled: () => Xe.worldOptions.spawnProtection,
+            sG: ee => {
+              De("spawnProtection", ee)
             }
           },
           spawnReset: {
-            isEnabled: () => MP.worldOptions.enableSpawnReset,
-            lD: PP => {
-              uP("enableSpawnReset", PP)
+            isEnabled: () => Xe.worldOptions.enableSpawnReset,
+            sG: ee => {
+              De("enableSpawnReset", ee)
             }
           },
           smpMarketplace: {
-            isEnabled: () => MP.worldOptions.enableSmpMarketplace,
-            lD: PP => {
-              uP("enableSmpMarketplace", PP)
+            isEnabled: () => Xe.worldOptions.enableSmpMarketplace,
+            sG: ee => {
+              De("enableSmpMarketplace", ee)
             }
           },
           survivalGuns: {
-            isEnabled: () => MP.worldOptions.enableSurvivalGuns,
-            lD: PP => {
-              uP("enableSurvivalGuns", PP)
+            isEnabled: () => Xe.worldOptions.enableSurvivalGuns,
+            sG: ee => {
+              De("enableSurvivalGuns", ee)
             }
           },
           fallDamage: {
-            isEnabled: () => !MP.worldOptions.disableFallDamage,
-            lD: PP => {
-              uP("disableFallDamage", !PP)
+            isEnabled: () => !Xe.worldOptions.disableFallDamage,
+            sG: ee => {
+              De("disableFallDamage", !ee)
             }
           },
           dayNight: {
-            isEnabled: () => MP.worldOptions.enableDayNight,
-            lD: PP => {
-              uP("enableDayNight", PP)
+            isEnabled: () => Xe.worldOptions.enableDayNight,
+            sG: ee => {
+              De("enableDayNight", ee)
             }
           }
         },
-        RJ = "Enter" !== cP,
-        AJ = (0, WP.jsx)(ZP.f, {
+        jQ = "Enter" !== We,
+        lQ = (0, Be.jsx)(ce.e, {
           className: "NameInput",
           label: "general:name",
-          disabled: "Enter" !== cP,
-          children: (0, WP.jsx)(sP.b, {
-            domRef: eP,
-            onValueChange: (PP, JP) => {
-              const RP = (0, TP.Ab)(PP);
-              VP("name", RP), eP.current.value = RP
+          disabled: "Enter" !== We,
+          children: (0, Be.jsx)(ae.b, {
+            domRef: He,
+            onValueChange: (ee, Qe) => {
+              const je = (0, he.tb)(ee);
+              ue("name", je), He.current.value = je
             },
-            maxLength: TP.V,
-            defaultValue: MP.baseOptions.name
+            maxLength: he.R,
+            defaultValue: Xe.baseOptions.name
           })
         });
-      return (0, WP.jsxs)("div", {
-        className: GP()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === cP,
-          AdvancedMode: BP
+      return (0, Be.jsxs)("div", {
+        className: ne()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === We,
+          AdvancedMode: de
         }),
-        children: ["Success" === cP && (0, WP.jsxs)("div", {
+        children: ["Success" === We && (0, Be.jsxs)("div", {
           className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, WP.jsxs)("div", {
+          children: [(0, Be.jsxs)("div", {
             className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, WP.jsx)(aP.b, {
+            children: [(0, Be.jsx)(Fe.e, {
               name: "check"
-            }), (0, WP.jsx)(LP.d, {})]
-          }), (0, WP.jsx)("div", {
+            }), (0, Be.jsx)(me.c, {})]
+          }), (0, Be.jsx)("div", {
             className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, WP.jsx)(jP.j, {
+            children: (0, Be.jsx)(ie.t, {
               padDefaultFocus: !0,
               onClick: () => {
-                (0, xP.m)("worldCreation"), NP((0, zP.d)(OP, MP.baseOptions.name))
+                (0, Pe.k)("worldCreation"), Je((0, fe.b)(Le, Xe.baseOptions.name))
               },
-              children: oP("homePage:joinLobbyName", {
-                lobbyName: MP.baseOptions.name
+              children: qe("homePage:joinLobbyName", {
+                lobbyName: Xe.baseOptions.name
               })
             })
           })]
-        }), (0, WP.jsx)("div", {
+        }), (0, Be.jsx)("div", {
           className: "CreateCustomLobbyTitleContainer",
-          children: (0, WP.jsx)("div", {
+          children: (0, Be.jsx)("div", {
             className: "CreateCustomLobbyTitle",
-            children: oP(dP ? "homePage:createWorld" : "homePage:createCustomLobby")
+            children: qe(se ? "homePage:createWorld" : "homePage:createCustomLobby")
           })
-        }), (0, WP.jsx)(iP.c, {
-          locked: RJ,
-          children: (0, WP.jsxs)("div", {
+        }), (0, Be.jsx)(te.c, {
+          locked: jQ,
+          children: (0, Be.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [!BP && AJ, BP && (0, WP.jsxs)("div", {
+            children: [!de && lQ, de && (0, Be.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, WP.jsx)("div", {
+              children: [(0, Be.jsx)("div", {
                 className: "SectionTitle",
-                children: oP("customLobby:generalOptions")
-              }), (0, WP.jsxs)("div", {
+                children: qe("customLobby:generalOptions")
+              }), (0, Be.jsxs)("div", {
                 className: "SectionBody",
-                children: [AJ, (0, WP.jsx)(ZP.f, {
+                children: [lQ, (0, Be.jsx)(ce.e, {
                   label: "customLobby:visibility",
-                  circleInfoText: oP("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== cP,
-                  children: (0, WP.jsx)(lP.c, {
-                    options: AP.s.map((PP => ({
-                      value: PP,
-                      label: AP.h[PP]
+                  circleInfoText: qe("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== We,
+                  children: (0, Be.jsx)(Ye.c, {
+                    options: le.q.map((ee => ({
+                      value: ee,
+                      label: le.d[ee]
                     }))),
-                    value: MP.baseOptions.visibility,
-                    onChange: PP => {
-                      VP("visibility", PP.value)
+                    value: Xe.baseOptions.visibility,
+                    onChange: ee => {
+                      ue("visibility", ee.value)
                     }
                   })
                 })]
               })]
-            }), dP && (0, WP.jsx)(YP.d, {
-              value: MP.worldOptions.defaultGamemode,
-              onChange: PP => {
-                uP("defaultGamemode", PP)
+            }), se && (0, Be.jsx)(ge.d, {
+              value: Xe.worldOptions.defaultGamemode,
+              onChange: ee => {
+                De("defaultGamemode", ee)
               },
-              showAll: BP,
-              disabled: RJ
-            }), (dP || !(0, HP.J)(KP) && KP > 0) && (0, WP.jsx)(YP.e, {
-              mapTypes: dP ? AP.F : AP.r,
-              value: MP.mapOptions.mapType,
-              onChange: PP => {
-                const JP = {
-                  mapType: PP
+              showAll: de,
+              disabled: jQ
+            }), (se || !(0, pe.F)(be) && be > 0) && (0, Be.jsx)(ge.f, {
+              mapTypes: se ? le.H : le.m,
+              value: Xe.mapOptions.mapType,
+              onChange: ee => {
+                const Qe = {
+                  mapType: ee
                 };
-                "customSchematic" !== PP && (JP.schematicIdList = []), PJ(JP)
+                "customSchematic" !== ee && (Qe.schematicIdList = []), eQ(Qe)
               },
-              showAll: BP,
-              disabled: RJ,
-              children: "customSchematic" === MP.mapOptions.mapType && (0, WP.jsxs)(WP.Fragment, {
-                children: [(0, WP.jsxs)("div", {
+              showAll: de,
+              disabled: jQ,
+              children: "customSchematic" === Xe.mapOptions.mapType && (0, Be.jsxs)(Be.Fragment, {
+                children: [(0, Be.jsxs)("div", {
                   className: "SchematicListTitle AnimFadeIn",
-                  children: [dP && oP("customLobby:selectWorldSchematic"), !dP && oP("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: KP
+                  children: [se && qe("customLobby:selectWorldSchematic"), !se && qe("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: be
                   })]
-                }), (0, WP.jsx)("div", {
-                  className: GP()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== cP
+                }), (0, Be.jsx)("div", {
+                  className: ne()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== We
                   }),
-                  children: (0, WP.jsx)(vP.c, {
-                    loading: null === tP,
-                    schematics: null !== tP && void 0 !== tP ? tP : [],
-                    onSchematicPicked: function(PP) {
-                      const JP = MP.mapOptions.schematicIdList;
-                      if (JP.includes(PP.schematicId)) PJ({
-                        schematicIdList: JP.filter((JP => JP !== PP.schematicId))
+                  children: (0, Be.jsx)(Ae.b, {
+                    loading: null === Ee,
+                    schematics: null !== Ee && void 0 !== Ee ? Ee : [],
+                    onSchematicPicked: function(ee) {
+                      const Qe = Xe.mapOptions.schematicIdList;
+                      if (Qe.includes(ee.schematicId)) eQ({
+                        schematicIdList: Qe.filter((Qe => Qe !== ee.schematicId))
                       });
                       else {
-                        if (KP && MP.mapOptions.schematicIdList.length >= KP) return;
-                        PJ({
-                          schematicIdList: [...MP.mapOptions.schematicIdList, PP.schematicId]
+                        if (be && Xe.mapOptions.schematicIdList.length >= be) return;
+                        eQ({
+                          schematicIdList: [...Xe.mapOptions.schematicIdList, ee.schematicId]
                         })
                       }
                     },
-                    selectedSchematicIdList: MP.mapOptions.schematicIdList,
+                    selectedSchematicIdList: Xe.mapOptions.schematicIdList,
                     disableAutoExport: !0
                   })
                 })]
               })
-            }), BP && (0, WP.jsxs)("div", {
+            }), de && (0, Be.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, WP.jsx)("div", {
+              children: [(0, Be.jsx)("div", {
                 className: "SectionTitle",
-                children: oP("customLobby:listedOptions")
-              }), (0, WP.jsxs)("div", {
+                children: qe("customLobby:listedOptions")
+              }), (0, Be.jsxs)("div", {
                 className: "SectionBody",
-                children: [(0, WP.jsx)(ZP.f, {
+                children: [(0, Be.jsx)(ce.e, {
                   label: "general:description",
                   className: "CustomLobbyDescription",
-                  disabled: "Enter" !== cP,
-                  children: (0, WP.jsx)(sP.b, {
-                    onValueChange: (PP, JP) => {
-                      EP("description", PP)
+                  disabled: "Enter" !== We,
+                  children: (0, Be.jsx)(ae.b, {
+                    onValueChange: (ee, Qe) => {
+                      Ze("description", ee)
                     },
                     maxLength: 100,
-                    defaultValue: MP.listedOptions.description
+                    defaultValue: Xe.listedOptions.description
                   })
-                }), (0, WP.jsx)(ZP.f, {
+                }), (0, Be.jsx)(ce.e, {
                   label: "general:color",
                   circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== cP,
-                  children: (0, WP.jsx)("div", {
+                  disabled: "Enter" !== We,
+                  children: (0, Be.jsx)("div", {
                     className: "OtherInput",
-                    children: (0, WP.jsx)("input", {
+                    children: (0, Be.jsx)("input", {
                       type: "color",
-                      value: MP.listedOptions.color,
-                      onChange: PP => {
-                        EP("color", PP.target.value)
+                      value: Xe.listedOptions.color,
+                      onChange: ee => {
+                        Ze("color", ee.target.value)
                       }
                     })
                   })
-                }), (0, WP.jsx)(ZP.f, {
+                }), (0, Be.jsx)(ce.e, {
                   label: "general:emojis",
                   circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== cP,
-                  children: (0, WP.jsx)(sP.b, {
-                    onValueChange: (PP, JP) => {
-                      EP("emojis", PP)
+                  disabled: "Enter" !== We,
+                  children: (0, Be.jsx)(ae.b, {
+                    onValueChange: (ee, Qe) => {
+                      Ze("emojis", ee)
                     },
                     maxLength: 6,
-                    defaultValue: MP.listedOptions.emojis
+                    defaultValue: Xe.listedOptions.emojis
                   })
                 })]
               })]
-            }), BP && dP && (0, WP.jsxs)("div", {
+            }), de && se && (0, Be.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, WP.jsx)("div", {
+              children: [(0, Be.jsx)("div", {
                 className: "SectionTitle",
-                children: oP("customLobby:advancedOptions")
-              }), (0, WP.jsxs)("div", {
+                children: qe("customLobby:advancedOptions")
+              }), (0, Be.jsxs)("div", {
                 className: "SectionBody",
-                children: [(0, WP.jsx)(ZP.f, {
+                children: [(0, Be.jsx)(ce.e, {
                   label: "classic:worldGenSeed",
-                  disabled: "Enter" !== cP,
-                  children: (0, WP.jsx)(sP.b, {
-                    onValueChange: (PP, JP) => {
-                      uP("worldGenSeed", PP)
+                  disabled: "Enter" !== We,
+                  children: (0, Be.jsx)(ae.b, {
+                    onValueChange: (ee, Qe) => {
+                      De("worldGenSeed", ee)
                     },
-                    maxLength: TP.V
+                    maxLength: he.R
                   })
-                }), (0, WP.jsx)(ZP.f, {
+                }), (0, Be.jsx)(ce.e, {
                   label: "classic:disableProtectors",
-                  disabled: "Enter" !== cP,
-                  children: (0, WP.jsx)(ZP.d, {
-                    checked: MP.worldOptions.disableProtectors,
-                    setChecked: PP => {
-                      uP("disableProtectors", PP)
+                  disabled: "Enter" !== We,
+                  children: (0, Be.jsx)(ce.c, {
+                    checked: Xe.worldOptions.disableProtectors,
+                    setChecked: ee => {
+                      De("disableProtectors", ee)
                     }
                   })
-                }), (0, WP.jsx)(ZP.f, {
+                }), (0, Be.jsx)(ce.e, {
                   label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== cP,
-                  children: (0, WP.jsx)(ZP.d, {
-                    checked: MP.worldOptions.disableTribeCreation,
-                    setChecked: PP => {
-                      uP("disableTribeCreation", PP)
+                  disabled: "Enter" !== We,
+                  children: (0, Be.jsx)(ce.c, {
+                    checked: Xe.worldOptions.disableTribeCreation,
+                    setChecked: ee => {
+                      De("disableTribeCreation", ee)
                     }
                   })
-                }), (0, WP.jsx)(ZP.f, {
+                }), (0, Be.jsx)(ce.e, {
                   label: "classic:voidDeathHeight",
                   circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== cP,
-                  children: (0, WP.jsx)("input", {
+                  disabled: "Enter" !== We,
+                  children: (0, Be.jsx)("input", {
                     type: "number",
-                    max: DP.D,
-                    value: null !== (SP = MP.worldOptions.voidDeathHeight) && void 0 !== SP ? SP : "",
-                    onChange: PP => {
-                      const JP = parseInt(PP.target.value);
-                      uP("voidDeathHeight", isNaN(JP) ? null : JP)
+                    max: Se.J,
+                    value: null !== (Re = Xe.worldOptions.voidDeathHeight) && void 0 !== Re ? Re : "",
+                    onChange: ee => {
+                      const Qe = parseInt(ee.target.value);
+                      De("voidDeathHeight", isNaN(Qe) ? null : Qe)
                     }
                   })
-                }), (0, WP.jsx)(ZP.f, {
+                }), (0, Be.jsx)(ce.e, {
                   label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== cP,
-                  children: (0, WP.jsx)(ZP.d, {
-                    checked: MP.worldOptions.disableLobbySpawn,
-                    setChecked: PP => {
-                      uP("disableLobbySpawn", PP)
+                  disabled: "Enter" !== We,
+                  children: (0, Be.jsx)(ce.c, {
+                    checked: Xe.worldOptions.disableLobbySpawn,
+                    setChecked: ee => {
+                      De("disableLobbySpawn", ee)
                     }
                   })
-                }), (0, WP.jsx)(ZP.f, {
+                }), (0, Be.jsx)(ce.e, {
                   label: "classic:worldBorder",
                   circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== cP,
-                  children: (0, WP.jsx)("input", {
+                  disabled: "Enter" !== We,
+                  children: (0, Be.jsx)("input", {
                     type: "number",
-                    min: DP.L,
-                    max: DP.H,
-                    value: null !== (mP = MP.worldOptions.worldBorder) && void 0 !== mP ? mP : "",
-                    onChange: PP => {
-                      const JP = parseInt(PP.target.value);
-                      uP("worldBorder", isNaN(JP) ? null : JP)
+                    min: Se.Q,
+                    max: Se.M,
+                    value: null !== (ze = Xe.worldOptions.worldBorder) && void 0 !== ze ? ze : "",
+                    onChange: ee => {
+                      const Qe = parseInt(ee.target.value);
+                      De("worldBorder", isNaN(Qe) ? null : Qe)
                     }
                   })
-                }), (0, WP.jsx)(ZP.f, {
+                }), (0, Be.jsx)(ce.e, {
                   label: "classic:disableMobs",
-                  disabled: "Enter" !== cP,
-                  children: (0, WP.jsx)(ZP.d, {
-                    checked: MP.worldOptions.disableMobs,
-                    setChecked: PP => {
-                      uP("disableMobs", PP)
+                  disabled: "Enter" !== We,
+                  children: (0, Be.jsx)(ce.c, {
+                    checked: Xe.worldOptions.disableMobs,
+                    setChecked: ee => {
+                      De("disableMobs", ee)
                     }
                   })
-                }), (0, WP.jsx)(ZP.f, {
+                }), (0, Be.jsx)(ce.e, {
                   label: "classic:disableReplays",
                   circleInfoText: "classic:disableReplaysDescription",
-                  disabled: "Enter" !== cP,
-                  children: (0, WP.jsx)(ZP.d, {
-                    checked: !0 === MP.worldOptions.disableReplays,
-                    setChecked: PP => {
-                      uP("disableReplays", PP)
+                  disabled: "Enter" !== We,
+                  children: (0, Be.jsx)(ce.c, {
+                    checked: !0 === Xe.worldOptions.disableReplays,
+                    setChecked: ee => {
+                      De("disableReplays", ee)
                     }
                   })
                 })]
               })]
-            }), dP && (0, WP.jsx)(hP.d, {
-              callbacks: JJ,
-              disabled: "Enter" !== cP,
-              advancedMode: BP
+            }), se && (0, Be.jsx)(Ge.c, {
+              callbacks: QQ,
+              disabled: "Enter" !== We,
+              advancedMode: de
             })]
           })
-        }), (0, WP.jsxs)("div", {
+        }), (0, Be.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, WP.jsx)(jP.j, {
+          children: [(0, Be.jsx)(ie.t, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: "Enter" !== cP,
+            loading: "Enter" !== We,
             onClick: () => {
               !async function() {
-                if ("Enter" === cP) {
-                  FP("Loading"), qP("");
+                if ("Enter" === We) {
+                  Ce("Loading"), Ie("");
                   try {
-                    await gP.e.createCustomLobby(MP), FP("Success")
-                  } catch (PP) {
-                    qP(PP.message), console.error(PP.message), FP("Enter")
+                    await Ke.c.createCustomLobby(Xe), Ce("Success")
+                  } catch (ee) {
+                    Ie(ee.message), console.error(ee.message), Ce("Enter")
                   }
                 }
               }()
             },
-            children: oP("general:create")
-          }), dP && (0, WP.jsx)("div", {
+            children: qe("general:create")
+          }), se && (0, Be.jsx)("div", {
             className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": RJ || void 0,
-            children: (0, WP.jsx)(ZP.f, {
+            "data-pad-ignore": jQ || void 0,
+            children: (0, Be.jsx)(ce.e, {
               label: "customLobby:showAdvancedOptions",
-              disabled: RJ,
+              disabled: jQ,
               onLabelClick: () => {
-                QP(!BP)
+                ke(!de)
               },
-              children: (0, WP.jsx)(ZP.d, {
-                checked: BP,
-                setChecked: QP
+              children: (0, Be.jsx)(ce.c, {
+                checked: de,
+                setChecked: ke
               })
             })
-          }), kP && (0, WP.jsx)("div", {
+          }), ye && (0, Be.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: kP
+            children: ye
           })]
         })]
       })
     }
   },
-  39887: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => lP
+  39857: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Ye
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(71),
-      SP = RP(6228),
-      GP = RP(1536);
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(69),
+      Re = je(6210),
+      ne = je(1515);
 
-    function lP(PP) {
+    function Ye(ee) {
       let {
-        locked: JP,
-        children: RP
-      } = PP;
-      const AP = (0, sP.useRef)(null),
-        lP = (0, SP.g)(AP, "y");
-      return (0, GP.jsx)("div", {
-        ref: AP,
-        className: fP()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: lP.before,
-          CreateCustomLobbyBodyMoreBelow: lP.after
+        locked: Qe,
+        children: je
+      } = ee;
+      const le = (0, ae.useRef)(null),
+        Ye = (0, Re.e)(le, "y");
+      return (0, ne.jsx)("div", {
+        ref: le,
+        className: Me()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: Ye.before,
+          CreateCustomLobbyBodyMoreBelow: Ye.after
         }),
-        "data-pad-ignore": JP || void 0,
-        children: RP
+        "data-pad-ignore": Qe || void 0,
+        children: je
       })
     }
   },
-  39881: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => IP,
-      f: () => jP
+  39848: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => oe,
+      e: () => ie
     });
-    var AP = RP(71),
-      fP = RP(1658),
-      sP = RP(1442),
-      SP = RP(1797),
-      GP = RP(5686),
-      lP = RP(6981),
-      wP = RP(1536);
+    var le = je(69),
+      Me = je(1638),
+      ae = je(1412),
+      Re = je(1782),
+      ne = je(5648),
+      Ye = je(6961),
+      re = je(1515);
 
-    function IP(PP) {
+    function oe(ee) {
       let {
-        loading: JP,
-        schematics: RP,
-        onSchematicPicked: AP,
-        selectedSchematicIdList: fP = [],
-        disableAutoExport: lP
-      } = PP;
+        loading: Qe,
+        schematics: je,
+        onSchematicPicked: le,
+        selectedSchematicIdList: Me = [],
+        disableAutoExport: Ye
+      } = ee;
       const {
-        t: IP
-      } = (0, sP.A)();
-      return (0, wP.jsxs)("div", {
+        t: oe
+      } = (0, ae.F)();
+      return (0, re.jsxs)("div", {
         className: "SchematicList",
-        children: [JP && (0, wP.jsx)(SP.b, {}), !JP && 0 === RP.length && (0, wP.jsx)("div", {
+        children: [Qe && (0, re.jsx)(Re.d, {}), !Qe && 0 === je.length && (0, re.jsx)("div", {
           className: "NoSchematicsText",
-          children: IP("worldBuilder:noSavedSchematic")
-        }), !JP && RP.map((PP => (0, wP.jsx)(GP.e, {
+          children: oe("worldBuilder:noSavedSchematic")
+        }), !Qe && je.map((ee => (0, re.jsx)(ne.d, {
           source: {
             type: "schematic",
-            schematic: PP
+            schematic: ee
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            AP(PP)
+            le(ee)
           },
-          isSelected: fP.includes(PP.schematicId),
+          isSelected: Me.includes(ee.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: PP.isAutoExported && lP,
+          disabled: ee.isAutoExported && Ye,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, PP.schematicId)))]
+        }, ee.schematicId)))]
       })
     }
 
-    function gP(PP) {
+    function Ke(ee) {
       let {
-        ownedSchematics: JP,
-        currentWorldSchematicId: RP,
-        onClose: fP
-      } = PP;
+        ownedSchematics: Qe,
+        currentWorldSchematicId: je,
+        onClose: Me
+      } = ee;
       const {
-        t: SP
-      } = (0, sP.A)(), [GP, gP] = (0, AP.useState)(null);
-      return (0, wP.jsxs)("div", {
+        t: Re
+      } = (0, ae.F)(), [ne, Ke] = (0, le.useState)(null);
+      return (0, re.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === GP && (0, wP.jsxs)(wP.Fragment, {
-          children: [(0, wP.jsx)("h1", {
+        children: [null === ne && (0, re.jsxs)(re.Fragment, {
+          children: [(0, re.jsx)("h1", {
             className: "SchematicPopupTitle",
-            children: SP("worldBuilder:schematicList")
-          }), (0, wP.jsx)("h2", {
+            children: Re("worldBuilder:schematicList")
+          }), (0, re.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: SP("worldBuilder:clickSchematicForOptions")
-          }), (0, wP.jsx)("div", {
+            children: Re("worldBuilder:clickSchematicForOptions")
+          }), (0, re.jsx)("div", {
             className: "SchematicPopupSchematicListContainer",
-            children: (0, wP.jsx)(IP, {
+            children: (0, re.jsx)(oe, {
               loading: !1,
-              schematics: JP,
-              onSchematicPicked: PP => {
-                gP(PP)
+              schematics: Qe,
+              onSchematicPicked: ee => {
+                Ke(ee)
               },
               disableAutoExport: !1
             })
           })]
-        }), null !== GP && (0, wP.jsx)(lP.h, {
-          schematic: GP,
-          inSourceWorld: GP.schematicId === RP,
-          onSchematicUpdate: PP => {
-            gP(PP)
+        }), null !== ne && (0, re.jsx)(Ye.m, {
+          schematic: ne,
+          inSourceWorld: ne.schematicId === je,
+          onSchematicUpdate: ee => {
+            Ke(ee)
           },
           onClose: () => {
-            gP(null), fP()
+            Ke(null), Me()
           }
         })]
       })
     }
 
-    function jP(PP) {
+    function ie(ee) {
       let {
-        ownedSchematics: JP,
-        currentWorldSchematicId: RP,
-        onClose: AP
-      } = PP;
-      fP.NotificationProvider.showCustomPopup({
-        body: PP => (0, wP.jsx)(gP, {
-          ownedSchematics: JP,
-          currentWorldSchematicId: RP,
-          onClose: PP
+        ownedSchematics: Qe,
+        currentWorldSchematicId: je,
+        onClose: le
+      } = ee;
+      Me.NotificationProvider.showCustomPopup({
+        body: ee => (0, re.jsx)(Ke, {
+          ownedSchematics: Qe,
+          currentWorldSchematicId: je,
+          onClose: ee
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: AP,
+        onClose: le,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  39885: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => wP,
-      e: () => IP
+  39852: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => re,
+      f: () => oe
     });
-    RP(71);
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(6269),
-      SP = RP(445),
-      GP = RP(1442),
-      lP = RP(1536);
+    je(69);
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(6265),
+      Re = je(439),
+      ne = je(1412),
+      Ye = je(1515);
 
-    function wP(PP) {
+    function re(ee) {
       let {
-        value: JP,
-        onChange: RP,
-        showAll: AP,
-        disabled: wP = !1
-      } = PP;
+        value: Qe,
+        onChange: je,
+        showAll: le,
+        disabled: re = !1
+      } = ee;
       const {
-        t: IP
-      } = (0, GP.A)();
-      return (0, lP.jsxs)("div", {
-        className: fP()("BloxdForm GamemodeForm", {
-          BasicOptions: !AP
+        t: oe
+      } = (0, ne.F)();
+      return (0, Ye.jsxs)("div", {
+        className: Me()("BloxdForm GamemodeForm", {
+          BasicOptions: !le
         }),
-        children: [(0, lP.jsx)("div", {
+        children: [(0, Ye.jsx)("div", {
           className: "SectionTitle",
-          children: IP("classic:defaultGamemode")
-        }), (0, lP.jsx)("div", {
+          children: oe("classic:defaultGamemode")
+        }), (0, Ye.jsx)("div", {
           className: "SectionBody",
-          children: sP.E.map((PP => AP || (0, sP.w)(PP) ? (0, lP.jsx)("button", {
+          children: ae.E.map((ee => le || (0, ae.w)(ee) ? (0, Ye.jsx)("button", {
             type: "button",
-            className: fP()("WorldGamemode", {
-              Selected: JP === PP
+            className: Me()("WorldGamemode", {
+              Selected: Qe === ee
             }),
-            disabled: wP,
+            disabled: re,
             onClick: () => {
-              RP(PP)
+              je(ee)
             },
             style: {
-              "--background-image": `url(${SP.z[PP]})`
+              "--background-image": `url(${Re.w[ee]})`
             },
-            children: SP.w[PP]
-          }, PP) : null))
+            children: Re.t[ee]
+          }, ee) : null))
         })]
       })
     }
 
-    function IP(PP) {
+    function oe(ee) {
       let {
-        mapTypes: JP,
-        value: RP,
-        onChange: AP,
-        showAll: wP,
-        disabled: IP = !1,
-        children: gP
-      } = PP;
+        mapTypes: Qe,
+        value: je,
+        onChange: le,
+        showAll: re,
+        disabled: oe = !1,
+        children: Ke
+      } = ee;
       const {
-        t: jP
-      } = (0, GP.A)();
-      return (0, lP.jsxs)("div", {
-        className: fP()("BloxdForm MapTypeForm", {
-          BasicOptions: !wP
+        t: ie
+      } = (0, ne.F)();
+      return (0, Ye.jsxs)("div", {
+        className: Me()("BloxdForm MapTypeForm", {
+          BasicOptions: !re
         }),
-        children: [(0, lP.jsx)("div", {
+        children: [(0, Ye.jsx)("div", {
           className: "SectionTitle",
-          children: jP("customLobby:mapType")
-        }), (0, lP.jsx)("div", {
+          children: ie("customLobby:mapType")
+        }), (0, Ye.jsx)("div", {
           className: "SectionBody",
-          children: JP.map((PP => wP || (0, sP.z)(PP) ? (0, lP.jsx)("button", {
+          children: Qe.map((ee => re || (0, ae.z)(ee) ? (0, Ye.jsx)("button", {
             type: "button",
-            className: fP()("MapType", {
-              Selected: RP === PP
+            className: Me()("MapType", {
+              Selected: je === ee
             }),
-            disabled: IP,
+            disabled: oe,
             onClick: () => {
-              AP(PP)
+              le(ee)
             },
             style: {
-              "--background-image": `url(${SP.p[PP]})`
+              "--background-image": `url(${Re.n[ee]})`
             },
-            children: SP.l[PP]
-          }, PP) : null))
-        }), gP]
+            children: Re.l[ee]
+          }, ee) : null))
+        }), Ke]
       })
     }
   },
-  39876: () => {}
+  39841: () => {}
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

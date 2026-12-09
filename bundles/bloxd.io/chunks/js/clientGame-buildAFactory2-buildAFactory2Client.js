@@ -1,183 +1,183 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  40473: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => pP,
-      f: () => LP,
-      g: () => vP,
-      j: () => ZP,
-      l: () => jP,
-      m: () => HP,
-      n: () => xP
+  40440: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Ne,
+      e: () => me,
+      f: () => Ae,
+      h: () => ce,
+      i: () => ie,
+      j: () => pe,
+      l: () => Pe
     });
-    var AP = RP(37095),
-      fP = RP(3902),
-      sP = RP(3904),
-      SP = RP(11053),
-      GP = RP(1781),
-      lP = RP(39959),
-      wP = RP(71),
-      IP = RP(93),
-      gP = RP(1536);
+    var le = je(37090),
+      Me = je(3916),
+      ae = je(3923),
+      Re = je(11034),
+      ne = je(1765),
+      Ye = je(39934),
+      re = je(69),
+      oe = je(89),
+      Ke = je(1515);
 
-    function jP() {
-      var PP;
-      return (0, GP.l)(fP.h, (0, fP.D)()), (0, gP.jsx)(gP.Fragment, {
-        children: null === (PP = (0, fP.D)()) || void 0 === PP ? void 0 : PP.content
+    function ie() {
+      var ee;
+      return (0, ne.f)(Me.g, (0, Me.D)()), (0, Ke.jsx)(Ke.Fragment, {
+        children: null === (ee = (0, Me.D)()) || void 0 === ee ? void 0 : ee.content
       })
     }
 
-    function vP(PP) {
-      var JP;
+    function Ae(ee) {
+      var Qe;
       let {
-        show: RP
-      } = PP;
-      (0, GP.l)(fP.h, (0, fP.D)());
-      const lP = null === (JP = (0, fP.D)()) || void 0 === JP ? void 0 : JP.menu;
-      return (0, wP.useEffect)((() => {
-        var PP;
-        RP || (null === lP || void 0 === lP || null === (PP = lP.onClose) || void 0 === PP || PP.call(lP), (0, sP.v)())
-      }), [RP, lP]), (0, wP.useEffect)((() => RP ? (0, SP.e)(sP.C, sP.g) : void 0), [RP]), (0, gP.jsx)(AP.e, {
-        showing: RP,
+        show: je
+      } = ee;
+      (0, ne.f)(Me.g, (0, Me.D)());
+      const Ye = null === (Qe = (0, Me.D)()) || void 0 === Qe ? void 0 : Qe.menu;
+      return (0, re.useEffect)((() => {
+        var ee;
+        je || (null === Ye || void 0 === Ye || null === (ee = Ye.onClose) || void 0 === ee || ee.call(Ye), (0, ae.p)())
+      }), [je, Ye]), (0, re.useEffect)((() => je ? (0, Re.f)(ae.y, ae.f) : void 0), [je]), (0, Ke.jsx)(le.e, {
+        showing: je,
         globallyUniqueKey: "clientGameMenu",
-        children: null === lP || void 0 === lP ? void 0 : lP.content
+        children: null === Ye || void 0 === Ye ? void 0 : Ye.content
       })
     }
-    const yP = new Map;
+    const we = new Map;
 
-    function zP(PP) {
-      let JP = yP.get(PP);
-      return JP || (JP = new lP.b, yP.set(PP, JP)), JP
+    function fe(ee) {
+      let Qe = we.get(ee);
+      return Qe || (Qe = new Ye.d, we.set(ee, Qe)), Qe
     }
 
-    function pP(PP) {
+    function Ne(ee) {
       let {
-        placement: JP = "bottom"
-      } = PP;
-      const RP = (0, wP.useRef)(null);
-      return (0, wP.useLayoutEffect)((() => zP(JP).claim(RP.current)), [JP]), (0, gP.jsx)("div", {
-        ref: RP,
-        id: `clientGameHud-${JP}`,
+        placement: Qe = "bottom"
+      } = ee;
+      const je = (0, re.useRef)(null);
+      return (0, re.useLayoutEffect)((() => fe(Qe).claim(je.current)), [Qe]), (0, Ke.jsx)("div", {
+        ref: je,
+        id: `clientGameHud-${Qe}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function xP(PP) {
-      return (0, lP.c)(zP(PP))
+    function Pe(ee) {
+      return (0, Ye.h)(fe(ee))
     }
 
-    function LP(PP) {
+    function me(ee) {
       let {
-        children: JP,
-        placement: RP = "bottom"
-      } = PP;
-      const AP = xP(RP);
-      return AP ? (0, IP.createPortal)(JP, AP) : null
+        children: Qe,
+        placement: je = "bottom"
+      } = ee;
+      const le = Pe(je);
+      return le ? (0, oe.createPortal)(Qe, le) : null
     }
-    const HP = new lP.b;
+    const pe = new Ye.d;
 
-    function ZP() {
-      const PP = (0, lP.c)(HP);
-      return (0, gP.jsx)("div", {
+    function ce() {
+      const ee = (0, Ye.h)(pe);
+      return (0, Ke.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === PP ? void 0 : {
-          "--top-hud-floor": `${PP}px`
+        style: null === ee ? void 0 : {
+          "--top-hud-floor": `${ee}px`
         },
-        children: (0, gP.jsx)(pP, {
+        children: (0, Ke.jsx)(Ne, {
           placement: "topCentre"
         })
       })
     }
   },
-  37095: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => sP
+  37090: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ae
     });
-    var AP = RP(6171),
-      fP = RP(6177);
+    var le = je(6156),
+      Me = je(6160);
 
-    function sP(PP) {
+    function ae(ee) {
       let {
-        children: JP,
-        showing: RP,
-        globallyUniqueKey: sP,
-        alwaysMountChildren: SP = !1,
-        doGameplayStartStopOnShow: GP = !0,
-        keepsMovement: lP = !1
-      } = PP;
-      return (0, fP.e)(!0, RP, sP, lP), (0, AP.c)(GP, RP), RP || SP ? JP : null
+        children: Qe,
+        showing: je,
+        globallyUniqueKey: ae,
+        alwaysMountChildren: Re = !1,
+        doGameplayStartStopOnShow: ne = !0,
+        keepsMovement: Ye = !1
+      } = ee;
+      return (0, Me.b)(!0, je, ae, Ye), (0, le.d)(ne, je), je || Re ? Qe : null
     }
   },
-  11053: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP,
-      e: () => fP
+  11034: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ae,
+      f: () => Me
     });
-    let AP = null;
-    const fP = function(PP) {
-        const JP = {
-          cycle: PP,
+    let le = null;
+    const Me = function(ee) {
+        const Qe = {
+          cycle: ee,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return AP = JP, () => {
-          AP === JP && (AP = null)
+        return le = Qe, () => {
+          le === Qe && (le = null)
         }
       },
-      sP = () => {
-        var PP;
-        return null !== (PP = AP) && void 0 !== PP && PP.canCycle() ? AP.cycle : null
+      ae = () => {
+        var ee;
+        return null !== (ee = le) && void 0 !== ee && ee.canCycle() ? le.cycle : null
       }
   },
-  40660: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP,
-      c: () => sP
+  40597: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Me,
+      f: () => ae
     });
-    const AP = new Map;
+    const le = new Map;
 
-    function fP(PP) {
-      var JP;
-      return null === PP ? null : null !== (JP = AP.get(PP)) && void 0 !== JP ? JP : null
+    function Me(ee) {
+      var Qe;
+      return null === ee ? null : null !== (Qe = le.get(ee)) && void 0 !== Qe ? Qe : null
     }
 
-    function sP(PP, JP) {
-      return AP.set(PP, JP), () => {
-        AP.get(PP) === JP && AP.delete(PP)
+    function ae(ee, Qe) {
+      return le.set(ee, Qe), () => {
+        le.get(ee) === Qe && le.delete(ee)
       }
     }
   },
-  42443: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => SP
+  42399: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Re
     });
-    var AP = RP(42446);
-    const fP = [0, 0, 0];
-    class sP {
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fP;
-        this.pool = PP, this.origin = JP, this.count = 0, this.free = []
+    var le = je(42406);
+    const Me = [0, 0, 0];
+    class ae {
+      constructor(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Me;
+        this.pool = ee, this.origin = Qe, this.count = 0, this.free = []
       }
       take() {
-        var PP;
-        const JP = null !== (PP = this.free.pop()) && void 0 !== PP ? PP : this.count++;
-        return JP >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, JP + 1)), this.hide(JP), JP
+        var ee;
+        const Qe = null !== (ee = this.free.pop()) && void 0 !== ee ? ee : this.count++;
+        return Qe >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, Qe + 1)), this.hide(Qe), Qe
       }
-      release(PP) {
-        this.hide(PP), this.free.push(PP)
+      release(ee) {
+        this.hide(ee), this.free.push(ee)
       }
-      write(PP, JP, RP, fP) {
+      write(ee, Qe, je, Me) {
         const {
-          records: sP
+          records: ae
         } = this.pool, {
-          origin: SP
-        } = this, GP = PP * AP.c;
-        sP[GP] = JP - SP[0], sP[GP + 1] = RP - SP[1], sP[GP + 2] = fP - SP[2], sP[GP + AP.f] = 0, this.pool.markDirty(PP)
+          origin: Re
+        } = this, ne = ee * le.b;
+        ae[ne] = Qe - Re[0], ae[ne + 1] = je - Re[1], ae[ne + 2] = Me - Re[2], ae[ne + le.e] = 0, this.pool.markDirty(ee)
       }
-      hide(PP) {
-        this.pool.records[PP * AP.c + AP.f] = 1, this.pool.markDirty(PP)
+      hide(ee) {
+        this.pool.records[ee * le.b + le.e] = 1, this.pool.markDirty(ee)
       }
       commit() {
         this.pool.commit(this.count)
@@ -186,86 +186,86 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class SP {
-      constructor(PP, JP, RP) {
-        this.api = PP, this.model = JP, this.initialCapacity = RP, this.kinds = new Map, this.origin = [0, 0, 0]
+    class Re {
+      constructor(ee, Qe, je) {
+        this.api = ee, this.model = Qe, this.initialCapacity = je, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(PP) {
-        let JP = this.kinds.get(PP);
-        if (void 0 === JP) {
-          const RP = this.api.createInstancePool({
+      kindOf(ee) {
+        let Qe = this.kinds.get(ee);
+        if (void 0 === Qe) {
+          const je = this.api.createInstancePool({
             ...this.model,
-            item: PP
+            item: ee
           }, this.initialCapacity);
-          null === RP || void 0 === RP || RP.setOrigin(this.origin[0], this.origin[1], this.origin[2]), JP = RP && new sP(RP, this.origin), this.kinds.set(PP, JP)
+          null === je || void 0 === je || je.setOrigin(this.origin[0], this.origin[1], this.origin[2]), Qe = je && new ae(je, this.origin), this.kinds.set(ee, Qe)
         }
-        return JP
+        return Qe
       }
-      follow(PP) {
+      follow(ee) {
         const {
-          origin: JP
+          origin: Qe
         } = this;
-        if (Math.abs(PP[0] - JP[0]) <= 512 && Math.abs(PP[1] - JP[1]) <= 512 && Math.abs(PP[2] - JP[2]) <= 512) return !1;
-        JP[0] = Math.floor(PP[0]), JP[1] = Math.floor(PP[1]), JP[2] = Math.floor(PP[2]);
-        for (const RP of this.kinds.values()) null === RP || void 0 === RP || RP.pool.setOrigin(JP[0], JP[1], JP[2]);
+        if (Math.abs(ee[0] - Qe[0]) <= 512 && Math.abs(ee[1] - Qe[1]) <= 512 && Math.abs(ee[2] - Qe[2]) <= 512) return !1;
+        Qe[0] = Math.floor(ee[0]), Qe[1] = Math.floor(ee[1]), Qe[2] = Math.floor(ee[2]);
+        for (const je of this.kinds.values()) null === je || void 0 === je || je.pool.setOrigin(Qe[0], Qe[1], Qe[2]);
         return !0
       }
       commit() {
-        for (const PP of this.kinds.values()) null === PP || void 0 === PP || PP.commit()
+        for (const ee of this.kinds.values()) null === ee || void 0 === ee || ee.commit()
       }
       dispose() {
-        for (const PP of this.kinds.values()) null === PP || void 0 === PP || PP.dispose();
+        for (const ee of this.kinds.values()) null === ee || void 0 === ee || ee.dispose();
         this.kinds.clear()
       }
     }
   },
-  39959: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP,
-      c: () => sP
+  39934: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me,
+      h: () => ae
     });
-    var AP = RP(71);
-    class fP {
+    var le = je(69);
+    class Me {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(PP) {
-        if (PP !== this.value) {
-          this.value = PP;
-          for (const PP of this.listeners) PP()
+      set(ee) {
+        if (ee !== this.value) {
+          this.value = ee;
+          for (const ee of this.listeners) ee()
         }
       }
-      claim(PP) {
-        return this.set(PP), () => {
-          this.value === PP && this.set(null)
+      claim(ee) {
+        return this.set(ee), () => {
+          this.value === ee && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(PP) {
-        return this.listeners.add(PP), () => {
-          this.listeners.delete(PP)
+      subscribe(ee) {
+        return this.listeners.add(ee), () => {
+          this.listeners.delete(ee)
         }
       }
     }
 
-    function sP(PP) {
-      const [JP, RP] = (0, AP.useState)((() => PP.get()));
-      return (0, AP.useEffect)((() => (RP(PP.get()), PP.subscribe((() => {
-        RP(PP.get())
-      })))), [PP]), JP
+    function ae(ee) {
+      const [Qe, je] = (0, le.useState)((() => ee.get()));
+      return (0, le.useEffect)((() => (je(ee.get()), ee.subscribe((() => {
+        je(ee.get())
+      })))), [ee]), Qe
     }
   },
-  42399: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => sP,
-      g: () => yP
+  42347: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ae,
+      h: () => we
     });
-    var AP = RP(898),
-      fP = RP(41567);
-    const sP = 1.2,
-      SP = {
+    var le = je(862),
+      Me = je(41491);
+    const ae = 1.2,
+      Re = {
         poseRig: "golem",
         physicsBodyDimensions: {
           width: .5,
@@ -277,10 +277,10 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        Rg: .5,
-        SsP: !1
+        RK: .5,
+        xMe: !1
       },
-      GP = {
+      ne = {
         physicsBodyDimensions: {
           width: .5,
           height: 2.5
@@ -291,24 +291,24 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        Rg: .5,
-        SsP: !1
+        RK: .5,
+        xMe: !1
       },
-      lP = {
+      Ye = {
         physicsBodyDimensions: {
-          width: AP.d.Zx,
-          height: AP.d.nx
+          width: le.h.SP,
+          height: le.h.hP
         },
         hitBoxDimensions: {
-          width: AP.d.Zx + .4,
-          height: AP.d.nx + .6
+          width: le.h.SP + .4,
+          height: le.h.hP + .6
         },
-        eyeHeight: AP.d.nx * AP.d.playerEyeToHeightRatio,
-        rideHeight: AP.d.nx - .3,
-        Rg: .5,
-        SsP: !1
+        eyeHeight: le.h.hP * le.h.playerEyeToHeightRatio,
+        rideHeight: le.h.hP - .3,
+        RK: .5,
+        xMe: !1
       },
-      wP = {
+      re = {
         physicsBodyDimensions: {
           width: .5,
           height: .95
@@ -319,10 +319,10 @@ export const modules = {
         },
         eyeHeight: .9,
         rideHeight: .5,
-        Rg: .5,
-        SsP: !1
+        RK: .5,
+        xMe: !1
       },
-      IP = {
+      oe = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.8
@@ -333,10 +333,10 @@ export const modules = {
         },
         eyeHeight: 1.3,
         rideHeight: 1.3,
-        Rg: .5,
-        SsP: !1
+        RK: .5,
+        xMe: !1
       },
-      gP = {
+      Ke = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -347,10 +347,10 @@ export const modules = {
         },
         eyeHeight: 1.9,
         rideHeight: 1,
-        Rg: .5,
-        SsP: !1
+        RK: .5,
+        xMe: !1
       },
-      jP = {
+      ie = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -361,24 +361,24 @@ export const modules = {
         },
         eyeHeight: 2,
         rideHeight: 1.8,
-        Rg: .5,
-        SsP: !1
+        RK: .5,
+        xMe: !1
       },
-      vP = {
+      Ae = {
         Player: {
           defaultName: "Player",
           physicsBodyDimensions: {
-            width: AP.d.Zx,
-            height: AP.d.nx
+            width: le.h.SP,
+            height: le.h.hP
           },
           hitBoxDimensions: {
-            width: AP.d.Zx + .4,
-            height: AP.d.nx + .6
+            width: le.h.SP + .4,
+            height: le.h.hP + .6
           },
-          eyeHeight: AP.d.nx * AP.d.playerEyeToHeightRatio,
-          rideHeight: AP.d.nx - .1,
-          Rg: fP.h.Rg,
-          SsP: !0
+          eyeHeight: le.h.hP * le.h.playerEyeToHeightRatio,
+          rideHeight: le.h.hP - .1,
+          RK: Me.e.RK,
+          xMe: !0
         },
         Pig: {
           poseNameRise: {
@@ -394,8 +394,8 @@ export const modules = {
           },
           eyeHeight: .8,
           rideHeight: .5,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Cow: {
           physicsBodyDimensions: {
@@ -408,8 +408,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: 1,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Sheep: {
           physicsBodyDimensions: {
@@ -422,8 +422,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: .8,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Horse: {
           physicsBodyDimensions: {
@@ -436,23 +436,23 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: .9,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Camel: {
-          modelScale: sP,
+          modelScale: ae,
           physicsBodyDimensions: {
-            width: .5 * sP,
-            height: 2.1 * sP
+            width: .5 * ae,
+            height: 2.1 * ae
           },
           hitBoxDimensions: {
-            width: 1.6 * sP,
-            height: 2.3 * sP
+            width: 1.6 * ae,
+            height: 2.3 * ae
           },
-          eyeHeight: 2.1 * sP,
-          rideHeight: 1.5 * sP,
-          Rg: .5,
-          SsP: !1
+          eyeHeight: 2.1 * ae,
+          rideHeight: 1.5 * ae,
+          RK: .5,
+          xMe: !1
         },
         Slime: {
           physicsBodyDimensions: {
@@ -465,37 +465,37 @@ export const modules = {
           },
           eyeHeight: .5,
           rideHeight: .5,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
-        "Cave Golem": SP,
+        "Cave Golem": Re,
         "Draugr Zombie": {
-          ...lP,
+          ...Ye,
           defaultPose: "zombie"
         },
-        "Draugr Skeleton": lP,
-        "Frost Golem": SP,
+        "Draugr Skeleton": Ye,
+        "Frost Golem": Re,
         "Frost Zombie": {
-          ...lP,
+          ...Ye,
           defaultPose: "zombie"
         },
-        "Frost Skeleton": lP,
+        "Frost Skeleton": Ye,
         "Draugr Knight": {
           physicsBodyDimensions: {
-            width: AP.d.Zx,
-            height: AP.d.nx
+            width: le.h.SP,
+            height: le.h.hP
           },
           hitBoxDimensions: {
-            width: AP.d.Zx + .4,
+            width: le.h.SP + .4,
             height: 2.8
           },
           eyeHeight: 1.9,
           rideHeight: 1.8,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
-        Wolf: wP,
-        Bear: IP,
+        Wolf: re,
+        Bear: oe,
         Deer: {
           physicsBodyDimensions: {
             width: .5,
@@ -507,10 +507,10 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: .8,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
-        Stag: gP,
+        Stag: Ke,
         "Gold Watermelon Stag": {
           physicsBodyDimensions: {
             width: .5,
@@ -522,10 +522,10 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 1,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
-        Gorilla: jP,
+        Gorilla: ie,
         Wildcat: {
           physicsBodyDimensions: {
             width: .5,
@@ -537,16 +537,16 @@ export const modules = {
           },
           eyeHeight: .55,
           rideHeight: .4,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
-        "Draugr Huntress": lP,
-        "Magma Golem": SP,
-        "Spirit Golem": SP,
-        "Spirit Wolf": wP,
-        "Spirit Bear": IP,
-        "Spirit Stag": gP,
-        "Spirit Gorilla": jP,
+        "Draugr Huntress": Ye,
+        "Magma Golem": Re,
+        "Spirit Golem": Re,
+        "Spirit Wolf": re,
+        "Spirit Bear": oe,
+        "Spirit Stag": Ke,
+        "Spirit Gorilla": ie,
         "Draugr Warper": {
           physicsBodyDimensions: {
             width: .5,
@@ -558,8 +558,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.8,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Frost Wraith": {
           poseRig: "wraith",
@@ -573,8 +573,8 @@ export const modules = {
           },
           eyeHeight: 2.3,
           rideHeight: 2.6,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Draugr Reaver": {
           physicsBodyDimensions: {
@@ -587,22 +587,22 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.5,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         NPC: {
           physicsBodyDimensions: {
-            width: AP.d.Zx,
-            height: AP.d.nx
+            width: le.h.SP,
+            height: le.h.hP
           },
           hitBoxDimensions: {
-            width: AP.d.Zx + .4,
-            height: AP.d.nx + .6
+            width: le.h.SP + .4,
+            height: le.h.hP + .6
           },
-          eyeHeight: AP.d.nx * AP.d.playerEyeToHeightRatio,
-          rideHeight: AP.d.nx - .1,
-          Rg: .5,
-          SsP: !1
+          eyeHeight: le.h.hP * le.h.playerEyeToHeightRatio,
+          rideHeight: le.h.hP - .1,
+          RK: .5,
+          xMe: !1
         },
         67: {
           physicsBodyDimensions: {
@@ -615,22 +615,22 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 2.5,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Bobino Musculino": {
           physicsBodyDimensions: {
-            width: AP.d.Zx,
-            height: AP.d.nx
+            width: le.h.SP,
+            height: le.h.hP
           },
           hitBoxDimensions: {
-            width: AP.d.Zx + .4,
-            height: AP.d.nx + .6
+            width: le.h.SP + .4,
+            height: le.h.hP + .6
           },
-          eyeHeight: AP.d.nx * AP.d.playerEyeToHeightRatio,
-          rideHeight: AP.d.nx - .1,
-          Rg: .5,
-          SsP: !1
+          eyeHeight: le.h.hP * le.h.playerEyeToHeightRatio,
+          rideHeight: le.h.hP - .1,
+          RK: .5,
+          xMe: !1
         },
         "Capitano Explovissimo": {
           physicsBodyDimensions: {
@@ -643,8 +643,8 @@ export const modules = {
           },
           eyeHeight: 1.5,
           rideHeight: 2,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Desert Fennec": {
           physicsBodyDimensions: {
@@ -657,8 +657,8 @@ export const modules = {
           },
           eyeHeight: .65,
           rideHeight: .6,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Armour Collector": {
           physicsBodyDimensions: {
@@ -671,8 +671,8 @@ export const modules = {
           },
           eyeHeight: 3.1,
           rideHeight: 3.6,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Furnace Knight": {
           physicsBodyDimensions: {
@@ -685,8 +685,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.45,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Lil Knight": {
           physicsBodyDimensions: {
@@ -699,8 +699,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.5,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Glass Gremlin": {
           physicsBodyDimensions: {
@@ -713,8 +713,8 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.55,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Glass Bro": {
           physicsBodyDimensions: {
@@ -727,8 +727,8 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: 2.1,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Lord Vulcan": {
           physicsBodyDimensions: {
@@ -741,16 +741,16 @@ export const modules = {
           },
           eyeHeight: 4.1,
           rideHeight: 5.4,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Zombie: {
-          ...lP,
+          ...Ye,
           defaultPose: "zombie"
         },
-        Skeleton: lP,
+        Skeleton: Ye,
         Mummy: {
-          ...lP,
+          ...Ye,
           defaultPose: "zombie"
         },
         Scorpion: {
@@ -764,8 +764,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .9,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Vulcanite: {
           physicsBodyDimensions: {
@@ -778,8 +778,8 @@ export const modules = {
           },
           eyeHeight: 1.6,
           rideHeight: 2.1,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Evil Tome": {
           physicsBodyDimensions: {
@@ -792,8 +792,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .95,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Magma Toad": {
           physicsBodyDimensions: {
@@ -806,8 +806,8 @@ export const modules = {
           },
           eyeHeight: 1,
           rideHeight: 1.1,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Stalker: {
           physicsBodyDimensions: {
@@ -820,8 +820,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.5,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Crone: {
           turnRate: 1.2,
@@ -835,17 +835,17 @@ export const modules = {
           },
           eyeHeight: 2.7,
           rideHeight: 2.8,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
-        "Iron Guardian": GP,
-        "Gold Guardian": GP,
-        "Diamond Guardian": GP,
-        "Moonstone Guardian": GP,
-        "Iron Goofy Golem": GP,
-        "Gold Goofy Golem": GP,
-        "Diamond Goofy Golem": GP,
-        "Moonstone Goofy Golem": GP,
+        "Iron Guardian": ne,
+        "Gold Guardian": ne,
+        "Diamond Guardian": ne,
+        "Moonstone Guardian": ne,
+        "Iron Goofy Golem": ne,
+        "Gold Goofy Golem": ne,
+        "Diamond Goofy Golem": ne,
+        "Moonstone Goofy Golem": ne,
         "Tiki Terror": {
           poseRig: "tiki",
           physicsBodyDimensions: {
@@ -858,52 +858,52 @@ export const modules = {
           },
           eyeHeight: 3.9,
           rideHeight: 4.3,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         }
       };
 
-    function yP(PP) {
-      return vP[PP]
+    function we(ee) {
+      return Ae[ee]
     }
   },
-  42355: (PP, JP, RP) => {
-    RP.d(JP, {
-      B: () => DP,
-      D: () => TP,
-      G: () => nP,
-      I: () => ZP,
-      M: () => jP,
-      N: () => zP,
-      Q: () => xP,
-      T: () => fP,
-      c: () => IP,
-      e: () => lP,
-      i: () => HP,
-      l: () => wP,
-      p: () => GP,
-      t: () => SP,
-      x: () => sP,
-      y: () => vP
+  42315: (ee, Qe, je) => {
+    je.d(Qe, {
+      D: () => Se,
+      G: () => he,
+      K: () => ve,
+      N: () => ce,
+      P: () => ie,
+      Q: () => fe,
+      U: () => Pe,
+      Y: () => Me,
+      e: () => oe,
+      h: () => Ye,
+      l: () => pe,
+      p: () => re,
+      s: () => ne,
+      w: () => Re,
+      x: () => ae,
+      z: () => Ae
     });
-    var AP = RP(11728);
+    var le = je(11724);
 
-    function fP(PP) {
-      return Math.floor(PP).toLocaleString("en-US")
+    function Me(ee) {
+      return Math.floor(ee).toLocaleString("en-US")
     }
-    const sP = 2e3,
-      SP = .005,
-      GP = .001,
-      lP = 2,
-      wP = "Fluid Tank",
-      IP = "Coolant Mixer",
-      gP = 144;
+    const ae = 2e3,
+      Re = .005,
+      ne = .001,
+      Ye = 2,
+      re = "Fluid Tank",
+      oe = "Coolant Mixer",
+      Ke = 144;
 
-    function jP(PP) {
-      const JP = PP.split("|")[0];
-      return (0, AP.o)(JP) ? JP === AP.e ? "cryo" : "water" : null
+    function ie(ee) {
+      const Qe = ee.split("|")[0];
+      return (0, le.k)(Qe) ? Qe === le.e ? "cryo" : "water" : null
     }
-    const vP = [
+    const Ae = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -911,43 +911,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      yP = 63;
+      we = 63;
 
-    function zP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const RP = JP ? function(PP, JP, RP) {
-        const AP = vP.findIndex((AP => {
-          let [fP, sP, SP] = AP;
-          return fP === PP && sP === JP && SP === RP
+    function fe(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const je = Qe ? function(ee, Qe, je) {
+        const le = Ae.findIndex((le => {
+          let [Me, ae, Re] = le;
+          return Me === ee && ae === Qe && Re === je
         }));
-        return AP < 0 ? 0 : 1 << AP
-      }(JP[0], JP[1], JP[2]) : 0;
-      return "maker" === PP ? {
-        kind: PP,
-        faces: RP
-      } : "user" === PP ? {
-        kind: PP,
-        faces: yP & ~RP
+        return le < 0 ? 0 : 1 << le
+      }(Qe[0], Qe[1], Qe[2]) : 0;
+      return "maker" === ee ? {
+        kind: ee,
+        faces: je
+      } : "user" === ee ? {
+        kind: ee,
+        faces: we & ~je
       } : {
-        kind: PP,
-        faces: yP
+        kind: ee,
+        faces: we
       }
     }
 
-    function pP(PP) {
-      return "pipe" === PP || "tank" === PP || "maker" === PP
+    function Ne(ee) {
+      return "pipe" === ee || "tank" === ee || "maker" === ee
     }
 
-    function xP(PP, JP, RP) {
-      return 0 !== (PP.faces & 1 << RP) && 0 !== (JP.faces & 1 << (1 ^ RP)) && (pP(PP.kind) || pP(JP.kind))
+    function Pe(ee, Qe, je) {
+      return 0 !== (ee.faces & 1 << je) && 0 !== (Qe.faces & 1 << (1 ^ je)) && (Ne(ee.kind) || Ne(Qe.kind))
     }
-    const LP = (PP, JP, RP, AP) => ({
-        input: PP,
-        inputAmount: AP,
-        output: JP,
-        outputAmount: RP
+    const me = (ee, Qe, je, le) => ({
+        input: ee,
+        inputAmount: le,
+        output: Qe,
+        outputAmount: je
       }),
-      HP = {
+      pe = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -966,7 +966,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [LP("Uranium Grit", "Uranium Pellet", 1, 12), LP("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [me("Uranium Grit", "Uranium Pellet", 1, 12), me("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -987,32 +987,32 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [LP("Biomass", "", 0, 1)],
+          recipes: [me("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: gP,
+          cryoMade: Ke,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function ZP(PP, JP) {
-      return 1e3 * (null !== JP && void 0 !== JP ? JP : 0) / PP.opMs
+    function ce(ee, Qe) {
+      return 1e3 * (null !== Qe && void 0 !== Qe ? Qe : 0) / ee.opMs
     }
 
-    function nP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const RP = ZP(HP["Coolant Mixer"], gP) * JP;
-      return PP <= 0 ? 0 : Math.ceil(PP / RP - 1e-9)
+    function ve(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const je = ce(pe["Coolant Mixer"], Ke) * Qe;
+      return ee <= 0 ? 0 : Math.ceil(ee / je - 1e-9)
     }
-    const DP = "baf2Water",
-      TP = "baf2WaterRequest"
+    const Se = "baf2Water",
+      he = "baf2WaterRequest"
   },
-  40934: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => AP
+  40862: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => le
     });
-    const AP = {
+    const le = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1172,35 +1172,35 @@ export const modules = {
       }
     }
   },
-  42349: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => aP,
-      g: () => ZP,
-      h: () => HP
+  42307: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Fe,
+      f: () => ce,
+      j: () => pe
     });
-    var AP = RP(11649),
-      fP = RP(11667),
-      sP = RP(11728),
-      SP = RP(42355),
-      GP = RP(11724);
-    const lP = (0, SP.N)("pipe"),
-      wP = (0, SP.N)("tank"),
-      IP = (0, SP.N)("port"),
-      gP = "Reactor Port";
+    var le = je(11649),
+      Me = je(11662),
+      ae = je(11724),
+      Re = je(42315),
+      ne = je(11718);
+    const Ye = (0, Re.Q)("pipe"),
+      re = (0, Re.Q)("tank"),
+      oe = (0, Re.Q)("port"),
+      Ke = "Reactor Port";
 
-    function jP(PP, JP, RP) {
-      const AP = new Set([sP.g, sP.e, gP, ...JP, ...RP, ...PP ? [SP.l] : []]);
+    function ie(ee, Qe, je) {
+      const le = new Set([ae.i, ae.e, Ke, ...Qe, ...je, ...ee ? [Re.p] : []]);
       return {
-        makers: new Set(JP),
-        roots: AP
+        makers: new Set(Qe),
+        roots: le
       }
     }
-    const vP = {
-        water: jP(!0, ["Condenser"], ["Centrifuge", "Synthesizer", SP.c]),
-        cryo: jP(!1, [SP.c], [])
+    const Ae = {
+        water: ie(!0, ["Condenser"], ["Centrifuge", "Synthesizer", Re.e]),
+        cryo: ie(!1, [Re.e], [])
       },
-      yP = new Set([...vP.water.roots, ...vP.cryo.roots]),
-      zP = {
+      we = new Set([...Ae.water.roots, ...Ae.cryo.roots]),
+      fe = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -1208,120 +1208,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      pP = fP.f.map((PP => zP[PP])),
-      xP = pP.map((PP => {
-        let [JP, RP, AP] = PP;
-        return SP.y.findIndex((PP => {
-          let [fP, sP, SP] = PP;
-          return fP === JP && sP === RP && SP === AP
+      Ne = Me.i.map((ee => fe[ee])),
+      Pe = Ne.map((ee => {
+        let [Qe, je, le] = ee;
+        return Re.z.findIndex((ee => {
+          let [Me, ae, Re] = ee;
+          return Me === Qe && ae === je && Re === le
         }))
       }));
 
-    function LP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const RP = AP.f[PP],
-        fP = null === RP || void 0 === RP ? void 0 : RP.meta.rootName,
-        jP = vP[JP];
-      if (!fP || !jP.roots.has(fP)) return null;
-      if ((0, sP.o)(fP)) return (0, SP.M)(RP.name) === JP ? lP : null;
-      if (fP === SP.l) return wP;
-      if (fP === gP) return RP.name.endsWith("|Water") ? IP : null;
-      const [yP, zP] = GP.i[(RP.meta.rot || 1) - 1];
-      return (0, SP.N)(jP.makers.has(fP) ? "maker" : "user", [-yP, 0, -zP])
+    function me(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const je = le.l[ee],
+        Me = null === je || void 0 === je ? void 0 : je.meta.rootName,
+        ie = Ae[Qe];
+      if (!Me || !ie.roots.has(Me)) return null;
+      if ((0, ae.k)(Me)) return (0, Re.P)(je.name) === Qe ? Ye : null;
+      if (Me === Re.p) return re;
+      if (Me === Ke) return je.name.endsWith("|Water") ? oe : null;
+      const [we, fe] = ne.c[(je.meta.rot || 1) - 1];
+      return (0, Re.Q)(ie.makers.has(Me) ? "maker" : "user", [-we, 0, -fe])
     }
 
-    function HP(PP, JP, RP, fP) {
-      let sP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function pe(ee, Qe, je, Me) {
+      let ae = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: GP
-      } = vP[sP];
-      return pP.some(((wP, IP) => {
-        var gP, jP;
-        let [vP, yP, zP] = wP;
-        const pP = PP(JP + vP, RP + yP, fP + zP),
-          HP = LP(pP, sP);
-        return null !== HP && GP.has(null !== (gP = null === (jP = AP.f[pP]) || void 0 === jP ? void 0 : jP.meta.rootName) && void 0 !== gP ? gP : "") && !(0, SP.Q)(lP, HP, xP[IP])
+        makers: ne
+      } = Ae[ae];
+      return Ne.some(((re, oe) => {
+        var Ke, ie;
+        let [Ae, we, fe] = re;
+        const Ne = ee(Qe + Ae, je + we, Me + fe),
+          pe = me(Ne, ae);
+        return null !== pe && ne.has(null !== (Ke = null === (ie = le.l[Ne]) || void 0 === ie ? void 0 : ie.meta.rootName) && void 0 !== Ke ? Ke : "") && !(0, Re.U)(Ye, pe, Pe[oe])
       }))
     }
 
-    function ZP(PP) {
-      const JP = AP.f[PP];
-      return JP ? (0, SP.M)(JP.name) : null
+    function ce(ee) {
+      const Qe = le.l[ee];
+      return Qe ? (0, Re.P)(Qe.name) : null
     }
-    let nP = null;
+    let ve = null;
 
-    function DP(PP) {
-      if (!nP) {
-        nP = new Map;
-        for (const PP of ["water", "cryo"])
-          for (let JP = 0; JP < 64; JP++)
-            for (const RP of [!1, !0]) nP.set((0, sP.q)(PP, JP, RP), {
-              Tv: PP,
-              mask: JP,
-              full: RP
+    function Se(ee) {
+      if (!ve) {
+        ve = new Map;
+        for (const ee of ["water", "cryo"])
+          for (let Qe = 0; Qe < 64; Qe++)
+            for (const je of [!1, !0]) ve.set((0, ae.l)(ee, Qe, je), {
+              HA: ee,
+              mask: Qe,
+              full: je
             })
       }
-      return nP.get(PP)
+      return ve.get(ee)
     }
-    const TP = new Map(Array.from({
-      length: sP.k + 1
-    }, ((PP, JP) => [(0, sP.u)(JP), JP])));
+    const he = new Map(Array.from({
+      length: ae.j + 1
+    }, ((ee, Qe) => [(0, ae.o)(Qe), Qe])));
 
-    function hP(PP, JP, RP, fP, sP, SP) {
-      return pP.some(((GP, lP) => {
-        var wP, IP, gP;
-        let [jP, vP, yP] = GP;
-        if (0 === (SP >> lP & 1)) return !1;
-        const zP = null !== (wP = null === (IP = AP.f[PP(JP + jP, RP + vP, fP + yP)]) || void 0 === IP ? void 0 : IP.name) && void 0 !== wP ? wP : "",
-          pP = DP(zP);
-        return pP ? pP.Tv === sP && pP.full : (null !== (gP = function(PP) {
-          var JP;
-          return null !== (JP = TP.get(PP)) && void 0 !== JP ? JP : null
-        }(zP)) && void 0 !== gP ? gP : 0) > 0
+    function Ge(ee, Qe, je, Me, ae, Re) {
+      return Ne.some(((ne, Ye) => {
+        var re, oe, Ke;
+        let [ie, Ae, we] = ne;
+        if (0 === (Re >> Ye & 1)) return !1;
+        const fe = null !== (re = null === (oe = le.l[ee(Qe + ie, je + Ae, Me + we)]) || void 0 === oe ? void 0 : oe.name) && void 0 !== re ? re : "",
+          Ne = Se(fe);
+        return Ne ? Ne.HA === ae && Ne.full : (null !== (Ke = function(ee) {
+          var Qe;
+          return null !== (Qe = he.get(ee)) && void 0 !== Qe ? Qe : null
+        }(fe)) && void 0 !== Ke ? Ke : 0) > 0
       }))
     }
-    class aP {
+    class Fe {
       constructor() {
-        this.reshapeOffsets = pP
+        this.reshapeOffsets = Ne
       }
-      handles(PP) {
-        return null !== ZP(PP)
+      handles(ee) {
+        return null !== ce(ee)
       }
-      affects(PP) {
-        var JP, RP;
-        return yP.has(null !== (JP = null === (RP = AP.f[PP]) || void 0 === RP ? void 0 : RP.meta.rootName) && void 0 !== JP ? JP : "")
+      affects(ee) {
+        var Qe, je;
+        return we.has(null !== (Qe = null === (je = le.l[ee]) || void 0 === je ? void 0 : je.meta.rootName) && void 0 !== Qe ? Qe : "")
       }
-      placedBy(PP) {
-        var JP;
-        return (null === (JP = AP.f[PP]) || void 0 === JP ? void 0 : JP.meta.rootName) === sP.e ? sP.g : null
+      placedBy(ee) {
+        var Qe;
+        return (null === (Qe = le.l[ee]) || void 0 === Qe ? void 0 : Qe.meta.rootName) === ae.e ? ae.i : null
       }
-      shape(PP, JP, RP, fP, GP, wP) {
-        var IP, gP, jP;
-        const vP = null !== (IP = null === (gP = AP.f[GP]) || void 0 === gP ? void 0 : gP.name) && void 0 !== IP ? IP : "",
-          yP = wP || vP !== sP.g ? null !== (jP = (0, SP.M)(vP)) && void 0 !== jP ? jP : "water" : function(PP, JP, RP, AP) {
-            return pP.some(((fP, sP) => {
-              let [GP, wP, IP] = fP;
-              const gP = LP(PP(JP + GP, RP + wP, AP + IP), "cryo");
-              return null !== gP && "port" !== gP.kind && (0, SP.Q)(lP, gP, xP[sP])
+      shape(ee, Qe, je, Me, ne, re) {
+        var oe, Ke, ie;
+        const Ae = null !== (oe = null === (Ke = le.l[ne]) || void 0 === Ke ? void 0 : Ke.name) && void 0 !== oe ? oe : "",
+          we = re || Ae !== ae.i ? null !== (ie = (0, Re.P)(Ae)) && void 0 !== ie ? ie : "water" : function(ee, Qe, je, le) {
+            return Ne.some(((Me, ae) => {
+              let [ne, re, oe] = Me;
+              const Ke = me(ee(Qe + ne, je + re, le + oe), "cryo");
+              return null !== Ke && "port" !== Ke.kind && (0, Re.U)(Ye, Ke, Pe[ae])
             })) ? "cryo" : "water"
-          }(PP, JP, RP, fP),
-          zP = function(PP, JP, RP, AP) {
-            let fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              sP = 0;
-            return pP.forEach(((GP, wP) => {
-              let [IP, gP, jP] = GP;
-              const vP = LP(PP(JP + IP, RP + gP, AP + jP), fP);
-              vP && (0, SP.Q)(lP, vP, xP[wP]) && (sP |= 1 << wP)
-            })), sP
-          }(PP, JP, RP, fP, yP),
-          HP = wP ? function(PP) {
-            var JP;
-            return !0 === (null === (JP = DP(PP)) || void 0 === JP ? void 0 : JP.full)
-          }(vP) : hP(PP, JP, RP, fP, yP, zP);
-        return (0, AP.h)((0, sP.q)(yP, zP, HP))
+          }(ee, Qe, je, Me),
+          fe = function(ee, Qe, je, le) {
+            let Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              ae = 0;
+            return Ne.forEach(((ne, re) => {
+              let [oe, Ke, ie] = ne;
+              const Ae = me(ee(Qe + oe, je + Ke, le + ie), Me);
+              Ae && (0, Re.U)(Ye, Ae, Pe[re]) && (ae |= 1 << re)
+            })), ae
+          }(ee, Qe, je, Me, we),
+          pe = re ? function(ee) {
+            var Qe;
+            return !0 === (null === (Qe = Se(ee)) || void 0 === Qe ? void 0 : Qe.full)
+          }(Ae) : Ge(ee, Qe, je, Me, we, fe);
+        return (0, le.p)((0, ae.l)(we, fe, pe))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

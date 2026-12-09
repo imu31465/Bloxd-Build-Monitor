@@ -1,430 +1,430 @@
 export const id = 346;
 export const ids = [346];
 export const modules = {
-  45440: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => sP,
-      c: () => SP,
-      g: () => fP
+  45339: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ae,
+      g: () => Re,
+      i: () => Me
     });
-    var AP = RP(39953);
+    var le = je(39922);
 
-    function fP(PP) {
-      const JP = new Map;
-      for (const AP of PP) {
-        var RP;
-        if (AP) JP.set(AP.currency, (null !== (RP = JP.get(AP.currency)) && void 0 !== RP ? RP : 0) + AP.amount)
+    function Me(ee) {
+      const Qe = new Map;
+      for (const le of ee) {
+        var je;
+        if (le) Qe.set(le.currency, (null !== (je = Qe.get(le.currency)) && void 0 !== je ? je : 0) + le.amount)
       }
-      return [...JP].map((PP => {
-        let [JP, RP] = PP;
+      return [...Qe].map((ee => {
+        let [Qe, je] = ee;
         return {
-          currency: JP,
-          amount: RP
+          currency: Qe,
+          amount: je
         }
       }))
     }
 
-    function sP(PP) {
-      let JP = 0;
-      for (const RP of PP.achClaims) JP += RP.achXp;
+    function ae(ee) {
+      let Qe = 0;
+      for (const je of ee.achClaims) Qe += je.achXp;
       return {
-        keys: PP.achClaims.map((PP => {
+        keys: ee.achClaims.map((ee => {
           let {
-            achKey: JP
-          } = PP;
-          return JP
+            achKey: Qe
+          } = ee;
+          return Qe
         })),
-        xp: JP,
-        rewards: fP(PP.achClaims.map((PP => {
+        xp: Qe,
+        rewards: Me(ee.achClaims.map((ee => {
           let {
-            achReward: JP
-          } = PP;
-          return JP && {
-            currency: JP.achCurrency,
-            amount: JP.achAmount
+            achReward: Qe
+          } = ee;
+          return Qe && {
+            currency: Qe.achCurrency,
+            amount: Qe.achAmount
           }
         }))),
-        newLevel: AP.d ? PP.achNewLevel : null
+        newLevel: le.c ? ee.achNewLevel : null
       }
     }
 
-    function SP(PP, JP) {
-      const RP = [PP.newLevel, JP.newLevel].filter((PP => null !== PP));
+    function Re(ee, Qe) {
+      const je = [ee.newLevel, Qe.newLevel].filter((ee => null !== ee));
       return {
-        keys: [...PP.keys, ...JP.keys],
-        xp: PP.xp + JP.xp,
-        rewards: fP([...PP.rewards, ...JP.rewards]),
-        newLevel: 0 === RP.length ? null : Math.max(...RP)
+        keys: [...ee.keys, ...Qe.keys],
+        xp: ee.xp + Qe.xp,
+        rewards: Me([...ee.rewards, ...Qe.rewards]),
+        newLevel: 0 === je.length ? null : Math.max(...je)
       }
     }
   },
-  45442: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => yP
+  45343: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => we
     });
-    var AP = RP(4063),
-      fP = RP(4067),
-      sP = RP(39921),
-      SP = RP(39937),
-      GP = RP(45450),
-      lP = RP(37218),
-      wP = RP(39953),
-      IP = RP(45467),
-      gP = RP(4056);
-    class jP {
-      constructor(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
-          AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, GP.c)(JP, "all");
-        this.record = PP, this.Hg = JP, this.isScopeUnlockable = RP, this.releaseNow = AP
+    var le = je(4056),
+      Me = je(4058),
+      ae = je(39888),
+      Re = je(39906),
+      ne = je(45350),
+      Ye = je(37218),
+      re = je(39922),
+      oe = je(45364),
+      Ke = je(4052);
+    class ie {
+      constructor(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, ne.e)(Qe, "all");
+        this.record = ee, this.SK = Qe, this.isScopeUnlockable = je, this.releaseNow = le
       }
       get release() {
         return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
       }
-      isUnlocked(PP) {
-        return Object.hasOwn(this.record.unlocks, PP)
+      isUnlocked(ee) {
+        return Object.hasOwn(this.record.unlocks, ee)
       }
-      isClaimed(PP) {
-        return Object.hasOwn(this.record.claims, PP)
+      isClaimed(ee) {
+        return Object.hasOwn(this.record.claims, ee)
       }
-      isClaimable(PP) {
-        return this.isUnlocked(PP) && !this.isClaimed(PP) && null !== this.Hg.getDefinition(PP) && this.release.isKeyShown(PP)
+      isClaimable(ee) {
+        return this.isUnlocked(ee) && !this.isClaimed(ee) && null !== this.SK.getDefinition(ee) && this.release.isKeyShown(ee)
       }
       getClaimableKeys() {
-        let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        return Object.keys(this.record.unlocks).filter((JP => {
-          var RP;
-          return this.isClaimable(JP) && (null === PP || (null === (RP = (0, AP.i)(JP)) || void 0 === RP ? void 0 : RP.scope) === PP)
-        })).sort(((PP, JP) => this.record.unlocks[PP] - this.record.unlocks[JP]))
+        let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((Qe => {
+          var je;
+          return this.isClaimable(Qe) && (null === ee || (null === (je = (0, le.j)(Qe)) || void 0 === je ? void 0 : je.scope) === ee)
+        })).sort(((ee, Qe) => this.record.unlocks[ee] - this.record.unlocks[Qe]))
       }
-      getCounter(PP, JP) {
-        var RP;
-        return PP === fP.nb && fP.E.includes(JP) ? this.getDerivedCounters()[JP] : null !== (RP = this.record.counters[(0, AP.d)(PP, JP)]) && void 0 !== RP ? RP : 0
+      getCounter(ee, Qe) {
+        var je;
+        return ee === Me.cb && Me.E.includes(Qe) ? this.getDerivedCounters()[Qe] : null !== (je = this.record.counters[(0, le.g)(ee, Qe)]) && void 0 !== je ? je : 0
       }
       getDerivedCounters() {
         const {
-          shown: PP
+          shown: ee
         } = this.release;
-        let JP = 0;
-        for (const AP in this.record.unlocks) !AP.startsWith(`${fP.nb}/`) && PP.getDefinition(AP) && JP++;
-        const RP = PP.sets.filter((JP => JP !== PP.globalSet && this.isSetMastered(JP))).length;
+        let Qe = 0;
+        for (const le in this.record.unlocks) !le.startsWith(`${Me.cb}/`) && ee.getDefinition(le) && Qe++;
+        const je = ee.sets.filter((Qe => Qe !== ee.globalSet && this.isSetMastered(Qe))).length;
         return {
           modes_played: this.record.modesPlayed.length,
-          achievements_unlocked: JP,
+          achievements_unlocked: Qe,
           achievement_xp: this.getAchievementXp(),
-          games_mastered: RP
+          games_mastered: je
         }
       }
       getShownDerivedCounters() {
-        const PP = this.getDerivedCounters(),
-          JP = {};
-        for (const RP of fP.E) {
-          const sP = (0, AP.d)(fP.nb, RP);
-          this.release.isCounterShown(sP) && (JP[sP] = PP[RP])
+        const ee = this.getDerivedCounters(),
+          Qe = {};
+        for (const je of Me.E) {
+          const ae = (0, le.g)(Me.cb, je);
+          this.release.isCounterShown(ae) && (Qe[ae] = ee[je])
         }
-        return JP
+        return Qe
       }
       getAchievementXp() {
-        let PP = 0;
-        for (const JP in this.record.claims) {
-          const RP = this.Hg.getDefinition(JP);
-          RP && this.isUnlocked(JP) && (PP += (0, fP.hb)(RP))
+        let ee = 0;
+        for (const Qe in this.record.claims) {
+          const je = this.SK.getDefinition(Qe);
+          je && this.isUnlocked(Qe) && (ee += (0, Me._)(je))
         }
-        return PP
+        return ee
       }
       getPlayXp() {
-        var PP;
-        return Math.floor(null !== (PP = this.record.counters[AP.c]) && void 0 !== PP ? PP : 0) * lP.e
+        var ee;
+        return Math.floor(null !== (ee = this.record.counters[le.d]) && void 0 !== ee ? ee : 0) * Ye.c
       }
       getXp() {
         return this.getPlayXp() + this.getAchievementXp()
       }
       getLevel() {
-        return (0, wP.l)(this.getXp())
+        return (0, re.h)(this.getXp())
       }
-      isSetMastered(PP) {
-        const JP = (0, fP.kb)(PP);
-        return (0, fP.kb)(PP, Number.POSITIVE_INFINITY).length > 0 && JP.length > 0 && JP.every((JP => this.isUnlocked((0, AP.d)(PP.scope, JP))))
+      isSetMastered(ee) {
+        const Qe = (0, Me.bb)(ee);
+        return (0, Me.bb)(ee, Number.POSITIVE_INFINITY).length > 0 && Qe.length > 0 && Qe.every((Qe => this.isUnlocked((0, le.g)(ee.scope, Qe))))
       }
-      applyIncrement(PP, JP, RP, AP) {
-        const fP = this.addToSum(PP, JP, RP);
-        return fP ? this.unlockReachedTargets(fP, JP, AP) : []
+      applyIncrement(ee, Qe, je, le) {
+        const Me = this.addToSum(ee, Qe, je);
+        return Me ? this.unlockReachedTargets(Me, Qe, le) : []
       }
-      unlockCounterTargets(PP, JP, RP) {
-        const AP = this.getStoredCounterSet(PP, JP, "sum");
-        return AP ? this.unlockReachedTargets(AP, JP, RP) : []
+      unlockCounterTargets(ee, Qe, je) {
+        const le = this.getStoredCounterSet(ee, Qe, "sum");
+        return le ? this.unlockReachedTargets(le, Qe, je) : []
       }
-      applyMax(PP, JP, RP, AP) {
-        return this.raiseCounter(this.getStoredCounterSet(PP, JP, "max"), PP, JP, RP, AP)
+      applyMax(ee, Qe, je, le) {
+        return this.raiseCounter(this.getStoredCounterSet(ee, Qe, "max"), ee, Qe, je, le)
       }
-      seedCounter(PP, JP, RP, AP) {
-        var fP;
-        return this.raiseCounter(null !== (fP = this.getStoredCounterSet(PP, JP, "sum")) && void 0 !== fP ? fP : this.getStoredCounterSet(PP, JP, "max"), PP, JP, RP, AP)
+      seedCounter(ee, Qe, je, le) {
+        var Me;
+        return this.raiseCounter(null !== (Me = this.getStoredCounterSet(ee, Qe, "sum")) && void 0 !== Me ? Me : this.getStoredCounterSet(ee, Qe, "max"), ee, Qe, je, le)
       }
-      raiseCounter(PP, JP, RP, fP, sP) {
-        var SP;
-        if (!PP || !(Number.isSafeInteger(fP) && fP >= 0)) return console.warn(`Ignored achievement counter ${JP}/${RP} raised to ${fP}`), [];
-        const GP = (0, AP.d)(JP, RP);
-        return fP <= (null !== (SP = this.record.counters[GP]) && void 0 !== SP ? SP : 0) ? [] : (this.record.counters[GP] = fP, this.unlockReachedTargets(PP, RP, sP))
+      raiseCounter(ee, Qe, je, Me, ae) {
+        var Re;
+        if (!ee || !(Number.isSafeInteger(Me) && Me >= 0)) return console.warn(`Ignored achievement counter ${Qe}/${je} raised to ${Me}`), [];
+        const ne = (0, le.g)(Qe, je);
+        return Me <= (null !== (Re = this.record.counters[ne]) && void 0 !== Re ? Re : 0) ? [] : (this.record.counters[ne] = Me, this.unlockReachedTargets(ee, je, ae))
       }
-      unlock(PP, JP, RP) {
-        return this.unlockWithoutMeta(PP, JP, RP) ? [(0, AP.d)(PP, JP), ...this.evaluateDerivedUnlocks(RP)] : []
+      unlock(ee, Qe, je) {
+        return this.unlockWithoutMeta(ee, Qe, je) ? [(0, le.g)(ee, Qe), ...this.evaluateDerivedUnlocks(je)] : []
       }
-      unlockWithoutMeta(PP, JP, RP) {
-        const sP = (0, AP.d)(PP, JP),
-          SP = this.Hg.getDefinition(sP);
-        return !SP || SP.progress || (0, fP.rb)(SP, 1e3 * RP) ? (console.warn(`Ignored direct unlock of achievement ${sP}`), !1) : !(this.isUnlocked(sP) || !this.isScopeUnlockable(PP)) && (this.record.unlocks[sP] = RP, !0)
+      unlockWithoutMeta(ee, Qe, je) {
+        const ae = (0, le.g)(ee, Qe),
+          Re = this.SK.getDefinition(ae);
+        return !Re || Re.progress || (0, Me.gb)(Re, 1e3 * je) ? (console.warn(`Ignored direct unlock of achievement ${ae}`), !1) : !(this.isUnlocked(ae) || !this.isScopeUnlockable(ee)) && (this.record.unlocks[ae] = je, !0)
       }
       takeUnannouncedOutOfGame() {
         const {
-          announcedOutOfGame: PP
-        } = this.record, JP = gP.f.filter((JP => this.isUnlocked(JP) && !PP.includes(JP)));
-        return this.record.announcedOutOfGame = (0, SP.m)([...PP, ...JP]), JP
+          announcedOutOfGame: ee
+        } = this.record, Qe = Ke.f.filter((Qe => this.isUnlocked(Qe) && !ee.includes(Qe)));
+        return this.record.announcedOutOfGame = (0, Re.o)([...ee, ...Qe]), Qe
       }
-      markModePlayed(PP, JP) {
-        const RP = this.Hg.getModeKey(PP);
-        return !this.record.modesPlayed.includes(RP) && this.record.modesPlayed.length < SP.c && this.record.modesPlayed.push(RP), this.evaluateDerivedUnlocks(JP)
+      markModePlayed(ee, Qe) {
+        const je = this.SK.getModeKey(ee);
+        return !this.record.modesPlayed.includes(je) && this.record.modesPlayed.length < Re.b && this.record.modesPlayed.push(je), this.evaluateDerivedUnlocks(Qe)
       }
-      evaluateDerivedUnlocks(PP) {
-        const JP = this.release.shown.globalSet,
-          RP = [];
-        let AP;
+      evaluateDerivedUnlocks(ee) {
+        const Qe = this.release.shown.globalSet,
+          je = [];
+        let le;
         do {
-          AP = RP.length;
-          const sP = this.getDerivedCounters();
-          for (const AP of fP.E) Object.hasOwn(JP.counters, AP) && RP.push(...this.unlockTargetsAt(JP, AP, sP[AP], PP))
-        } while (RP.length > AP);
-        return RP
+          le = je.length;
+          const ae = this.getDerivedCounters();
+          for (const le of Me.E) Object.hasOwn(Qe.counters, le) && je.push(...this.unlockTargetsAt(Qe, le, ae[le], ee))
+        } while (je.length > le);
+        return je
       }
-      getUnlockSteps(PP) {
-        return PP.map((PP => {
-          const JP = this.Hg.getDefinition(PP);
+      getUnlockSteps(ee) {
+        return ee.map((ee => {
+          const Qe = this.SK.getDefinition(ee);
           return {
-            key: PP,
-            unlockedAt: this.record.unlocks[PP],
-            xp: JP ? (0, fP.hb)(JP) : 0
+            key: ee,
+            unlockedAt: this.record.unlocks[ee],
+            xp: Qe ? (0, Me._)(Qe) : 0
           }
         }))
       }
-      claimWithoutMeta(PP, JP) {
-        const RP = (0, AP.i)(PP);
-        return !!(RP && this.isClaimable(PP) && this.isScopeUnlockable(RP.scope)) && (this.record.claims[PP] = JP, !0)
+      claimWithoutMeta(ee, Qe) {
+        const je = (0, le.j)(ee);
+        return !!(je && this.isClaimable(ee) && this.isScopeUnlockable(je.scope)) && (this.record.claims[ee] = Qe, !0)
       }
-      getClaimSteps(PP) {
-        const JP = PP.map((PP => {
-          const JP = this.Hg.getDefinition(PP);
-          return JP ? (0, fP.hb)(JP) : 0
+      getClaimSteps(ee) {
+        const Qe = ee.map((ee => {
+          const Qe = this.SK.getDefinition(ee);
+          return Qe ? (0, Me._)(Qe) : 0
         }));
-        let RP = this.getXp();
-        for (const fP of JP) RP -= fP;
-        let AP = (0, wP.l)(RP).level;
-        return PP.map(((PP, fP) => {
-          RP += JP[fP];
-          const sP = (0, wP.l)(RP).level,
-            SP = {
-              key: PP,
-              xp: JP[fP],
-              newLevel: sP > AP ? sP : null
+        let je = this.getXp();
+        for (const Me of Qe) je -= Me;
+        let le = (0, re.h)(je).level;
+        return ee.map(((ee, Me) => {
+          je += Qe[Me];
+          const ae = (0, re.h)(je).level,
+            Re = {
+              key: ee,
+              xp: Qe[Me],
+              newLevel: ae > le ? ae : null
             };
-          return AP = sP, SP
+          return le = ae, Re
         }))
       }
-      setShowcase(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const RP = PP.length <= SP.d && new Set(PP).size === PP.length && PP.every((PP => this.isUnlocked(PP) && null !== this.Hg.getDefinition(PP) && this.release.isKeyShown(PP)));
-        return RP && (this.record.showcase = [...PP], this.record.showcaseChosenAt = Math.max(JP, this.record.showcaseChosenAt + 1)), RP
+      setShowcase(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const je = ee.length <= Re.f && new Set(ee).size === ee.length && ee.every((ee => this.isUnlocked(ee) && null !== this.SK.getDefinition(ee) && this.release.isKeyShown(ee)));
+        return je && (this.record.showcase = [...ee], this.record.showcaseChosenAt = Math.max(Qe, this.record.showcaseChosenAt + 1)), je
       }
-      unlockStoredTargets(PP, JP) {
-        const RP = this.Hg.getAchievementSet(PP);
-        return RP ? Object.keys(RP.counters).flatMap((PP => "derived" === (0, fP.L)(RP, PP) ? [] : this.unlockReachedTargets(RP, PP, JP))) : []
+      unlockStoredTargets(ee, Qe) {
+        const je = this.SK.getAchievementSet(ee);
+        return je ? Object.keys(je.counters).flatMap((ee => "derived" === (0, Me.I)(je, ee) ? [] : this.unlockReachedTargets(je, ee, Qe))) : []
       }
-      getStoredCounterSet(PP, JP, RP) {
-        const AP = this.Hg.getAchievementSet(PP);
-        return AP && Object.hasOwn(AP.counters, JP) && (0, fP.L)(AP, JP) === RP ? AP : null
+      getStoredCounterSet(ee, Qe, je) {
+        const le = this.SK.getAchievementSet(ee);
+        return le && Object.hasOwn(le.counters, Qe) && (0, Me.I)(le, Qe) === je ? le : null
       }
-      addToSum(PP, JP, RP) {
-        var fP;
-        const sP = this.getStoredCounterSet(PP, JP, "sum");
-        if (!sP || !(Number.isSafeInteger(RP) && RP > 0)) return console.warn(`Ignored achievement increment of ${PP}/${JP} by ${RP}`), null;
-        const SP = (0, AP.d)(PP, JP);
-        return this.record.counters[SP] = (null !== (fP = this.record.counters[SP]) && void 0 !== fP ? fP : 0) + RP, sP
+      addToSum(ee, Qe, je) {
+        var Me;
+        const ae = this.getStoredCounterSet(ee, Qe, "sum");
+        if (!ae || !(Number.isSafeInteger(je) && je > 0)) return console.warn(`Ignored achievement increment of ${ee}/${Qe} by ${je}`), null;
+        const Re = (0, le.g)(ee, Qe);
+        return this.record.counters[Re] = (null !== (Me = this.record.counters[Re]) && void 0 !== Me ? Me : 0) + je, ae
       }
-      unlockReachedTargets(PP, JP, RP) {
-        const fP = this.unlockTargetsAt(PP, JP, this.record.counters[(0, AP.d)(PP.scope, JP)], RP);
-        return fP.length > 0 ? [...fP, ...this.evaluateDerivedUnlocks(RP)] : []
+      unlockReachedTargets(ee, Qe, je) {
+        const Me = this.unlockTargetsAt(ee, Qe, this.record.counters[(0, le.g)(ee.scope, Qe)], je);
+        return Me.length > 0 ? [...Me, ...this.evaluateDerivedUnlocks(je)] : []
       }
-      unlockTargetsAt(PP, JP, RP, sP) {
-        const SP = [];
-        if (!this.isScopeUnlockable(PP.scope)) return SP;
-        for (const GP of (0, fP.U)(PP, JP)) {
-          const JP = (0, AP.d)(PP.scope, GP),
-            lP = PP.achievements[GP];
-          !(0, fP.rb)(lP, 1e3 * sP) && !this.isUnlocked(JP) && RP >= lP.progress.target && (this.record.unlocks[JP] = sP, this.record.showcase = (0, IP.d)(this.Hg, JP, this.record.showcase), SP.push(JP))
+      unlockTargetsAt(ee, Qe, je, ae) {
+        const Re = [];
+        if (!this.isScopeUnlockable(ee.scope)) return Re;
+        for (const ne of (0, Me.N)(ee, Qe)) {
+          const Qe = (0, le.g)(ee.scope, ne),
+            Ye = ee.achievements[ne];
+          !(0, Me.gb)(Ye, 1e3 * ae) && !this.isUnlocked(Qe) && je >= Ye.progress.target && (this.record.unlocks[Qe] = ae, this.record.showcase = (0, oe.e)(this.SK, Qe, this.record.showcase), Re.push(Qe))
         }
-        return SP
+        return Re
       }
     }
-    const vP = (0, AP.d)(fP.nb, "modes_played");
+    const Ae = (0, le.g)(Me.cb, "modes_played");
 
-    function yP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sP.g;
-      const RP = {
-          ...(0, SP.g)(),
+    function we(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ae.d;
+      const je = {
+          ...(0, Re.j)(),
           unlocks: {
-            ...PP.unlocks
+            ...ee.unlocks
           },
           claims: {
-            ...PP.claims
+            ...ee.claims
           },
           counters: {
-            ...PP.counters
+            ...ee.counters
           }
         },
-        AP = (0, GP.c)(JP, PP.releasedScopes),
-        fP = new jP(RP, JP, void 0, AP),
-        lP = {
-          ...PP.counters
+        le = (0, ne.e)(Qe, ee.releasedScopes),
+        Me = new ie(je, Qe, void 0, le),
+        Ye = {
+          ...ee.counters
         };
-      for (const [sP, SP] of Object.entries(fP.getShownDerivedCounters())) sP !== vP && (lP[sP] = SP);
-      const wP = fP.getClaimableKeys();
+      for (const [ae, Re] of Object.entries(Me.getShownDerivedCounters())) ae !== Ae && (Ye[ae] = Re);
+      const re = Me.getClaimableKeys();
       return {
-        hasRecord: PP.hasRecord,
-        releasedScopes: PP.releasedScopes,
-        shown: AP.shown,
-        scopes: [...PP.scopes],
-        rewardScopes: [...PP.rewardScopes],
-        unlocks: PP.unlocks,
-        claims: PP.claims,
-        counters: lP,
-        xp: fP.getXp(),
-        level: fP.getLevel(),
-        unclaimed: wP,
-        claimable: wP.filter((RP => JP.isClaimableIn(RP, PP.rewardScopes))),
-        showcase: AP.shown.getKnownKeys(PP.showcase),
-        creatorGames: PP.creatorGames,
-        creatorSet: PP.creatorSet,
-        companions: PP.companions,
-        ...!0 === PP.hidden && {
+        hasRecord: ee.hasRecord,
+        releasedScopes: ee.releasedScopes,
+        shown: le.shown,
+        scopes: [...ee.scopes],
+        rewardScopes: [...ee.rewardScopes],
+        unlocks: ee.unlocks,
+        claims: ee.claims,
+        counters: Ye,
+        xp: Me.getXp(),
+        level: Me.getLevel(),
+        unclaimed: re,
+        claimable: re.filter((je => Qe.isClaimableIn(je, ee.rewardScopes))),
+        showcase: le.shown.getKnownKeys(ee.showcase),
+        creatorGames: ee.creatorGames,
+        creatorSet: ee.creatorSet,
+        companions: ee.companions,
+        ...!0 === ee.hidden && {
           hidden: !0
         }
       }
     }
   },
-  45433: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      AchievementClientState: () => xP,
-      achievementClientState: () => ZP
+  45334: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      AchievementClientState: () => Pe,
+      achievementClientState: () => ce
     });
-    var AP = RP(151),
-      fP = RP(23),
-      sP = RP(39921),
-      SP = RP(40695),
-      GP = RP(39937),
-      lP = RP(4063),
-      wP = RP(45467),
-      IP = RP(45458),
-      gP = RP(45440),
-      jP = RP(45442),
-      vP = RP(2404),
-      yP = RP(1637),
-      zP = RP(1650);
-    class pP {
+    var le = je(151),
+      Me = je(28),
+      ae = je(39888),
+      Re = je(40621),
+      ne = je(39906),
+      Ye = je(4056),
+      re = je(45364),
+      oe = je(45356),
+      Ke = je(45339),
+      ie = je(45343),
+      Ae = je(2379),
+      we = je(1624),
+      fe = je(1630);
+    class Ne {
       constructor() {
         this.listeners = new Set, this.held = []
       }
-      subscribe(PP) {
-        return this.listeners.add(PP), this.held.length > 0 && queueMicrotask((() => {
-          const PP = this.held;
+      subscribe(ee) {
+        return this.listeners.add(ee), this.held.length > 0 && queueMicrotask((() => {
+          const ee = this.held;
           this.held = [];
-          for (const JP of PP) this.tell(JP)
+          for (const Qe of ee) this.tell(Qe)
         })), () => {
-          this.listeners.delete(PP)
+          this.listeners.delete(ee)
         }
       }
-      emit(PP) {
-        0 === this.listeners.size ? this.held.push(PP) : this.tell(PP)
+      emit(ee) {
+        0 === this.listeners.size ? this.held.push(ee) : this.tell(ee)
       }
       dropHeld() {
         this.held = []
       }
-      tell(PP) {
-        for (const JP of this.listeners) JP(PP)
+      tell(ee) {
+        for (const Qe of this.listeners) Qe(ee)
       }
     }
-    class xP {
-      constructor(PP) {
-        let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sP.g;
-        this.sender = PP, this.Hg = JP, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new pP, this.backfills = new pP, this.claimed = new pP, this.announced = new Set, this.snapshot = this.buildSnapshot(LP())
+    class Pe {
+      constructor(ee) {
+        let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ae.d;
+        this.sender = ee, this.SK = Qe, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new Ne, this.backfills = new Ne, this.claimed = new Ne, this.announced = new Set, this.snapshot = this.buildSnapshot(me())
       }
       getSnapshot() {
         return this.snapshot
       }
-      subscribe(PP) {
-        return this.listeners.add(PP), () => {
-          this.listeners.delete(PP)
+      subscribe(ee) {
+        return this.listeners.add(ee), () => {
+          this.listeners.delete(ee)
         }
       }
-      onUnlock(PP) {
-        return this.unlocks.subscribe(PP)
+      onUnlock(ee) {
+        return this.unlocks.subscribe(ee)
       }
-      onBackfill(PP) {
-        return this.backfills.subscribe(PP)
+      onBackfill(ee) {
+        return this.backfills.subscribe(ee)
       }
-      onClaimed(PP) {
-        return this.claimed.subscribe(PP)
+      onClaimed(ee) {
+        return this.claimed.subscribe(ee)
       }
-      setRequestSender(PP) {
-        const JP = this.sender;
-        return this.sender = PP, JP
+      setRequestSender(ee) {
+        const Qe = this.sender;
+        return this.sender = ee, Qe
       }
-      applyServerMessage(PP) {
-        const JP = (0, SP.j)(PP);
-        JP && this.apply(JP)
+      applyServerMessage(ee) {
+        const Qe = (0, Re.k)(ee);
+        Qe && this.apply(Qe)
       }
-      setShowcase(PP) {
-        return PP.length <= GP.d && new Set(PP).size === PP.length && PP.every((PP => Object.hasOwn(this.snapshot.unlocks, PP) && null !== this.snapshot.shown.getDefinition(PP))) && this.sendShown({
+      setShowcase(ee) {
+        return ee.length <= ne.f && new Set(ee).size === ee.length && ee.every((ee => Object.hasOwn(this.snapshot.unlocks, ee) && null !== this.snapshot.shown.getDefinition(ee))) && this.sendShown({
           achKind: "setShowcase",
-          achKeys: [...PP]
+          achKeys: [...ee]
         }, {
           ...this.snapshot,
-          showcase: [...PP]
+          showcase: [...ee]
         })
       }
-      claim(PP) {
-        const JP = [...new Set(PP)].filter((PP => this.snapshot.claimable.includes(PP)));
-        let RP = !1;
-        for (let AP = 0; AP < JP.length; AP += SP.e) {
-          const PP = JP.slice(AP, AP + SP.e);
+      claim(ee) {
+        const Qe = [...new Set(ee)].filter((ee => this.snapshot.claimable.includes(ee)));
+        let je = !1;
+        for (let le = 0; le < Qe.length; le += Re.d) {
+          const ee = Qe.slice(le, le + Re.d);
           if (!this.sendShown({
               achKind: "claim",
-              achKeys: PP
-            }, this.withClaimed(PP))) break;
-          RP = !0
+              achKeys: ee
+            }, this.withClaimed(ee))) break;
+          je = !0
         }
-        return RP
+        return je
       }
-      claimAll(PP) {
-        const JP = this.snapshot.claimable.filter((JP => {
-          var RP;
-          return null === PP || (null === (RP = (0, lP.i)(JP)) || void 0 === RP ? void 0 : RP.scope) === PP
+      claimAll(ee) {
+        const Qe = this.snapshot.claimable.filter((Qe => {
+          var je;
+          return null === ee || (null === (je = (0, Ye.j)(Qe)) || void 0 === je ? void 0 : je.scope) === ee
         }));
-        return JP.length > 0 && this.sendShown({
+        return Qe.length > 0 && this.sendShown({
           achKind: "claimAll",
-          achScope: PP
-        }, this.withClaimed(JP))
+          achScope: ee
+        }, this.withClaimed(Qe))
       }
-      sendShown(PP, JP) {
-        const RP = this.snapshot;
-        return this.snapshot = JP, this.notify(), !!this.sender.send(PP) || (this.snapshot === JP && (this.snapshot = RP, this.notify()), !1)
+      sendShown(ee, Qe) {
+        const je = this.snapshot;
+        return this.snapshot = Qe, this.notify(), !!this.sender.send(ee) || (this.snapshot === Qe && (this.snapshot = je, this.notify()), !1)
       }
-      apply(PP) {
-        switch (PP.achKind) {
+      apply(ee) {
+        switch (ee.achKind) {
           case "snapshot":
-            return void this.applySnapshot(PP);
+            return void this.applySnapshot(ee);
           case "unlock":
-            return void this.applyUnlock(PP);
+            return void this.applyUnlock(ee);
           case "claimed": {
-            const JP = (0, gP.b)(PP);
-            return this.markClaimed(JP.keys), this.claimed.emit(JP), void fP.m.lg("achievementsClaimed")
+            const Qe = (0, Ke.c)(ee);
+            return this.markClaimed(Qe.keys), this.claimed.emit(Qe), void Me.i.iK("achievementsClaimed")
           }
           case "progress":
             return this.snapshot = this.buildSnapshot({
@@ -432,185 +432,185 @@ export const modules = {
               hasRecord: !0,
               counters: {
                 ...this.snapshot.counters,
-                ...PP.achCounters
+                ...ee.achCounters
               }
             }), void this.notify();
           case "seeded":
-            for (const JP of PP.achKeys) this.announced.add(JP);
+            for (const Qe of ee.achKeys) this.announced.add(Qe);
             return void this.backfills.emit({
-              scope: PP.achScope,
-              keys: PP.achKeys
+              scope: ee.achScope,
+              keys: ee.achKeys
             });
           case "levelUp":
             return;
           case "ui":
-            return void this.applyShown(PP.achShown)
+            return void this.applyShown(ee.achShown)
         }
       }
-      applyShown(PP) {
-        const JP = !PP;
-        if (JP !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
-          if (this.announced.clear(), JP)
-            for (const PP of [this.unlocks, this.backfills, this.claimed]) PP.dropHeld();
+      applyShown(ee) {
+        const Qe = !ee;
+        if (Qe !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), Qe)
+            for (const ee of [this.unlocks, this.backfills, this.claimed]) ee.dropHeld();
           this.snapshot = this.buildSnapshot({
-            ...LP(),
-            ...JP ? {
+            ...me(),
+            ...Qe ? {
               hidden: !0
             } : {}
           }), this.notify()
         }
       }
-      applySnapshot(PP) {
-        var JP;
-        const RP = PP.achCreatorSet;
-        for (const AP of this.announced) Object.hasOwn(PP.achUnlocks, AP) || this.announced.delete(AP);
+      applySnapshot(ee) {
+        var Qe;
+        const je = ee.achCreatorSet;
+        for (const le of this.announced) Object.hasOwn(ee.achUnlocks, le) || this.announced.delete(le);
         this.snapshot = this.buildSnapshot({
           hasRecord: !0,
-          releasedScopes: null !== (JP = PP.achReleasedScopes) && void 0 !== JP ? JP : [],
-          scopes: PP.achScopes,
-          rewardScopes: PP.achRewardScopes,
-          unlocks: HP(PP.achUnlocks),
-          claims: HP(PP.achClaims),
-          counters: HP(PP.achCounters),
-          companions: HP(PP.achCompanions),
-          showcase: PP.achShowcase,
-          creatorGames: PP.achCreatorGames.map((PP => {
+          releasedScopes: null !== (Qe = ee.achReleasedScopes) && void 0 !== Qe ? Qe : [],
+          scopes: ee.achScopes,
+          rewardScopes: ee.achRewardScopes,
+          unlocks: pe(ee.achUnlocks),
+          claims: pe(ee.achClaims),
+          counters: pe(ee.achCounters),
+          companions: pe(ee.achCompanions),
+          showcase: ee.achShowcase,
+          creatorGames: ee.achCreatorGames.map((ee => {
             let {
-              achScope: JP,
-              achGameName: RP,
-              achPlayedAt: AP
-            } = PP;
+              achScope: Qe,
+              achGameName: je,
+              achPlayedAt: le
+            } = ee;
             return {
-              scope: JP,
-              name: RP,
-              playedAt: AP
+              scope: Qe,
+              name: je,
+              playedAt: le
             }
           })),
-          creatorSet: RP && {
+          creatorSet: je && {
             game: {
-              scope: RP.achScope,
-              name: RP.achGameName
+              scope: je.achScope,
+              name: je.achGameName
             },
-            achievements: RP.achAchievements.map((PP => {
+            achievements: je.achAchievements.map((ee => {
               let {
-                achId: JP,
-                achTitle: RP,
-                achDescription: AP,
-                achTarget: fP
-              } = PP;
+                achId: Qe,
+                achTitle: je,
+                achDescription: le,
+                achTarget: Me
+              } = ee;
               return {
-                id: JP,
-                title: RP,
-                description: AP,
-                ...null === fP ? {} : {
-                  target: fP
+                id: Qe,
+                title: je,
+                description: le,
+                ...null === Me ? {} : {
+                  target: Me
                 }
               }
             }))
           }
         }), this.notify()
       }
-      applyUnlock(PP) {
+      applyUnlock(ee) {
         const {
-          achKey: JP
-        } = PP;
-        if (this.announced.has(JP)) return;
-        this.announced.add(JP);
-        const RP = {
+          achKey: Qe
+        } = ee;
+        if (this.announced.has(Qe)) return;
+        this.announced.add(Qe);
+        const je = {
             ...this.snapshot.unlocks,
-            [JP]: PP.achUnlockedAt
+            [Qe]: ee.achUnlockedAt
           },
-          AP = (0, wP.d)(this.Hg, JP, this.snapshot.showcase),
-          fP = this.withCreatorGameFirst(JP, PP.achUnlockedAt),
-          sP = PP.achWith,
-          SP = null === sP ? this.snapshot.companions : {
+          le = (0, re.e)(this.SK, Qe, this.snapshot.showcase),
+          Me = this.withCreatorGameFirst(Qe, ee.achUnlockedAt),
+          ae = ee.achWith,
+          Re = null === ae ? this.snapshot.companions : {
             ...this.snapshot.companions,
-            [JP]: sP
+            [Qe]: ae
           };
         this.snapshot = this.buildSnapshot({
           ...this.snapshot,
           hasRecord: !0,
-          unlocks: RP,
-          showcase: AP,
-          creatorGames: fP,
-          companions: SP
+          unlocks: je,
+          showcase: le,
+          creatorGames: Me,
+          companions: Re
         }), this.notify(), this.unlocks.emit({
-          key: JP,
-          unlockedAt: PP.achUnlockedAt,
-          companion: sP
+          key: Qe,
+          unlockedAt: ee.achUnlockedAt,
+          companion: ae
         })
       }
-      markClaimed(PP) {
-        const JP = this.withClaimed(PP);
-        JP !== this.snapshot && (this.snapshot = JP, this.notify())
+      markClaimed(ee) {
+        const Qe = this.withClaimed(ee);
+        Qe !== this.snapshot && (this.snapshot = Qe, this.notify())
       }
-      withClaimed(PP) {
-        const JP = PP.filter((PP => !Object.hasOwn(this.snapshot.claims, PP)));
-        if (0 === JP.length) return this.snapshot;
-        const RP = Math.floor(Date.now() / 1e3),
-          AP = HP(this.snapshot.claims);
-        for (const fP of JP) AP[fP] = RP;
+      withClaimed(ee) {
+        const Qe = ee.filter((ee => !Object.hasOwn(this.snapshot.claims, ee)));
+        if (0 === Qe.length) return this.snapshot;
+        const je = Math.floor(Date.now() / 1e3),
+          le = pe(this.snapshot.claims);
+        for (const Me of Qe) le[Me] = je;
         return this.buildSnapshot({
           ...this.snapshot,
-          claims: AP
+          claims: le
         })
       }
-      withCreatorGameFirst(PP, JP) {
-        var RP;
+      withCreatorGameFirst(ee, Qe) {
+        var je;
         const {
-          creatorGames: AP,
-          creatorSet: fP
-        } = this.snapshot, sP = null === (RP = (0, lP.i)(PP)) || void 0 === RP ? void 0 : RP.scope;
-        if (!fP || sP !== fP.game.scope) return AP;
-        const SP = AP.filter((PP => PP.scope !== sP));
+          creatorGames: le,
+          creatorSet: Me
+        } = this.snapshot, ae = null === (je = (0, Ye.j)(ee)) || void 0 === je ? void 0 : je.scope;
+        if (!Me || ae !== Me.game.scope) return le;
+        const Re = le.filter((ee => ee.scope !== ae));
         return [{
-          scope: sP,
-          name: fP.game.name,
-          playedAt: JP
-        }, ...SP].slice(0, GP.j)
+          scope: ae,
+          name: Me.game.name,
+          playedAt: Qe
+        }, ...Re].slice(0, ne.k)
       }
-      buildSnapshot(PP) {
-        return (0, jP.c)(PP, this.Hg)
+      buildSnapshot(ee) {
+        return (0, ie.b)(ee, this.SK)
       }
       notify() {
-        for (const PP of this.listeners) PP()
+        for (const ee of this.listeners) ee()
       }
     }
 
-    function LP() {
+    function me() {
       return {
         hasRecord: !1,
-        releasedScopes: IP.e.releasedSets,
+        releasedScopes: oe.b.releasedSets,
         scopes: [],
         rewardScopes: [],
-        unlocks: (0, AP.h)(),
-        claims: (0, AP.h)(),
-        counters: (0, AP.h)(),
+        unlocks: (0, le.h)(),
+        claims: (0, le.h)(),
+        counters: (0, le.h)(),
         showcase: [],
         creatorGames: [],
         creatorSet: null,
-        companions: (0, AP.h)()
+        companions: (0, le.h)()
       }
     }
 
-    function HP(PP) {
-      const JP = (0, AP.h)();
-      for (const RP in PP) JP[RP] = PP[RP];
-      return JP
+    function pe(ee) {
+      const Qe = (0, le.h)();
+      for (const je in ee) Qe[je] = ee[je];
+      return Qe
     }
-    const ZP = new xP(new class {
+    const ce = new Pe(new class {
       constructor() {
-        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, zP.e.subscribe("connectedGameChanged", (() => {
-          (0, yP.c)().websocketUrl !== this.queuedFor && this.dropQueued()
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, fe.d.subscribe("connectedGameChanged", (() => {
+          (0, we.d)().websocketUrl !== this.queuedFor && this.dropQueued()
         }))
       }
-      send(PP) {
-        if (null === (0, yP.c)().websocketUrl) return !1;
-        0 === this.queued.length && (this.queuedFor = (0, yP.c)().websocketUrl), this.queued.push(PP);
+      send(ee) {
+        if (null === (0, we.d)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, we.d)().websocketUrl), this.queued.push(ee);
         try {
           this.flush()
-        } catch (JP) {
-          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", JP), !1
+        } catch (Qe) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", Qe), !1
         }
         return !0
       }
@@ -618,177 +618,177 @@ export const modules = {
         this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
       flush() {
-        const PP = Date.now();
-        for (; this.sentAtMs.length > 0 && PP - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        const ee = Date.now();
+        for (; this.sentAtMs.length > 0 && ee - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
         for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
-          const JP = this.queued.shift();
-          vP.gameBridge.send("achievementRequest", JP), this.sentAtMs.push(PP)
+          const Qe = this.queued.shift();
+          Ae.gameBridge.send("achievementRequest", Qe), this.sentAtMs.push(ee)
         }
         this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
           this.timer = null;
           try {
             this.flush()
-          } catch (PP) {
-            this.dropQueued(), console.warn("Dropped achievement requests", PP)
+          } catch (ee) {
+            this.dropQueued(), console.warn("Dropped achievement requests", ee)
           }
-        }), this.sentAtMs[0] + 1e4 - PP))
+        }), this.sentAtMs[0] + 1e4 - ee))
       }
     })
   },
-  45458: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => IP,
-      f: () => lP,
-      h: () => wP
+  45356: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => oe,
+      f: () => Ye,
+      j: () => re
     });
-    var AP = RP(39927),
-      fP = RP(4070),
-      sP = RP(4063),
-      SP = RP(4067);
+    var le = je(39891),
+      Me = je(4067),
+      ae = je(4056),
+      Re = je(4058);
 
-    function GP(PP) {
-      return (0, fP.e)() || AP.h.includes(PP)
+    function ne(ee) {
+      return (0, Me.e)() || le.i.includes(ee)
     }
 
-    function lP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      return (0, fP.e)() || (0, AP.g)(PP, JP, RP)
+    function Ye(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, Me.e)() || (0, le.h)(ee, Qe, je)
     }
 
-    function wP(PP, JP) {
-      return JP === SP.nb || (0, sP.g)(JP) || ("all" === PP || PP.includes(JP)) && GP(JP)
+    function re(ee, Qe) {
+      return Qe === Re.cb || (0, ae.i)(Qe) || ("all" === ee || ee.includes(Qe)) && ne(Qe)
     }
-    const IP = {
+    const oe = {
       writes: !0,
       ui: !0,
       disabledScopes: [],
-      releasedSets: (0, fP.e)() ? "all" : [],
+      releasedSets: (0, Me.e)() ? "all" : [],
       reason: "",
       by: "",
       changedAtMs: 0
     };
-    new Set(Object.keys(IP)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+    new Set(Object.keys(oe)), new Set(["rewards", "unreleasedSets", "playXpRates"])
   },
-  45450: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => zP
+  45350: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => fe
     });
-    var AP = RP(151),
-      fP = RP(45458),
-      sP = RP(4063),
-      SP = RP(39921),
-      GP = RP(4067);
+    var le = je(151),
+      Me = je(45356),
+      ae = je(4056),
+      Re = je(39888),
+      ne = je(4058);
 
-    function lP(PP) {
-      return (0, GP.kb)(PP, Number.POSITIVE_INFINITY)
+    function Ye(ee) {
+      return (0, ne.bb)(ee, Number.POSITIVE_INFINITY)
     }
 
-    function wP(PP) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lP(PP)).reduce(((JP, RP) => JP + (0, GP.hb)(PP.achievements[RP])), 0)
+    function re(ee) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ye(ee)).reduce(((Qe, je) => Qe + (0, ne._)(ee.achievements[je])), 0)
     }
 
-    function IP(PP, JP, RP) {
-      return lP(PP).filter((AP => {
-        const fP = PP.achievements[AP].progress;
-        return (null === fP || void 0 === fP ? void 0 : fP.counter) === JP && fP.target > RP
+    function oe(ee, Qe, je) {
+      return Ye(ee).filter((le => {
+        const Me = ee.achievements[le].progress;
+        return (null === Me || void 0 === Me ? void 0 : Me.counter) === Qe && Me.target > je
       }))
     }
 
-    function gP(PP) {
-      const JP = JP => (0, fP.f)(PP.scope, JP),
-        RP = JP => (0, fP.f)(PP.scope, JP, "counter");
-      return Object.keys(PP.achievements).every(JP) && Object.keys(PP.counters).every(RP) ? PP : {
-        ...PP,
-        achievements: (0, AP.k)(PP.achievements, JP),
-        counters: (0, AP.k)(PP.counters, RP)
+    function Ke(ee) {
+      const Qe = Qe => (0, Me.f)(ee.scope, Qe),
+        je = Qe => (0, Me.f)(ee.scope, Qe, "counter");
+      return Object.keys(ee.achievements).every(Qe) && Object.keys(ee.counters).every(je) ? ee : {
+        ...ee,
+        achievements: (0, le.l)(ee.achievements, Qe),
+        counters: (0, le.l)(ee.counters, je)
       }
     }
-    class jP {
-      constructor(PP, JP) {
-        this.shown = void 0, this.scopes = void 0, this.isScopeShown = PP => (0, sP.g)(PP) || null !== this.shown.getAchievementSet(PP), this.isKeyShown = PP => {
-          var JP;
-          const RP = null === (JP = (0, sP.i)(PP)) || void 0 === JP ? void 0 : JP.scope;
-          return void 0 !== RP && ((0, sP.g)(RP) || null !== this.shown.getDefinition(PP))
-        }, this.isCounterShown = PP => {
-          const JP = (0, sP.i)(PP);
-          if (!JP) return !1;
-          if ((0, sP.g)(JP.scope)) return !0;
-          const RP = this.shown.getAchievementSet(JP.scope);
-          return null !== RP && Object.hasOwn(RP.counters, JP.name)
+    class ie {
+      constructor(ee, Qe) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = ee => (0, ae.i)(ee) || null !== this.shown.getAchievementSet(ee), this.isKeyShown = ee => {
+          var Qe;
+          const je = null === (Qe = (0, ae.j)(ee)) || void 0 === Qe ? void 0 : Qe.scope;
+          return void 0 !== je && ((0, ae.i)(je) || null !== this.shown.getDefinition(ee))
+        }, this.isCounterShown = ee => {
+          const Qe = (0, ae.j)(ee);
+          if (!Qe) return !1;
+          if ((0, ae.i)(Qe.scope)) return !0;
+          const je = this.shown.getAchievementSet(Qe.scope);
+          return null !== je && Object.hasOwn(je.counters, Qe.name)
         };
-        const RP = PP.sets.filter((RP => RP !== PP.globalSet && (0, fP.h)(JP, RP.scope))).map(gP),
-          AP = function(PP, JP) {
-            const RP = JP.reduce(((PP, JP) => PP + lP(JP).length), 0),
-              AP = JP.filter((PP => lP(PP).length > 0)).length,
-              fP = [...IP(PP, "achievements_unlocked", RP), ...IP(PP, "games_mastered", AP)],
-              sP = lP(PP).flatMap((JP => {
-                const RP = PP.achievements[JP].progress;
-                return "achievement_xp" === (null === RP || void 0 === RP ? void 0 : RP.counter) ? [{
-                  id: JP,
-                  target: RP.target
+        const je = ee.sets.filter((je => je !== ee.globalSet && (0, Me.j)(Qe, je.scope))).map(Ke),
+          le = function(ee, Qe) {
+            const je = Qe.reduce(((ee, Qe) => ee + Ye(Qe).length), 0),
+              le = Qe.filter((ee => Ye(ee).length > 0)).length,
+              Me = [...oe(ee, "achievements_unlocked", je), ...oe(ee, "games_mastered", le)],
+              ae = Ye(ee).flatMap((Qe => {
+                const je = ee.achievements[Qe].progress;
+                return "achievement_xp" === (null === je || void 0 === je ? void 0 : je.counter) ? [{
+                  id: Qe,
+                  target: je.target
                 }] : []
-              })).sort(((PP, JP) => PP.target - JP.target)),
-              SP = lP(PP).filter((PP => !fP.includes(PP) && !sP.some((JP => JP.id === PP))));
-            let gP = wP(PP, SP) + JP.reduce(((PP, JP) => PP + wP(JP)), 0),
-              jP = 0;
-            for (; jP < sP.length && sP[jP].target <= gP;) gP += (0, GP.hb)(PP.achievements[sP[jP].id]), jP++;
-            if (fP.push(...sP.slice(jP).map((PP => PP.id))), 0 === fP.length) return PP;
-            const vP = {
-              ...PP.achievements
+              })).sort(((ee, Qe) => ee.target - Qe.target)),
+              Re = Ye(ee).filter((ee => !Me.includes(ee) && !ae.some((Qe => Qe.id === ee))));
+            let Ke = re(ee, Re) + Qe.reduce(((ee, Qe) => ee + re(Qe)), 0),
+              ie = 0;
+            for (; ie < ae.length && ae[ie].target <= Ke;) Ke += (0, ne._)(ee.achievements[ae[ie].id]), ie++;
+            if (Me.push(...ae.slice(ie).map((ee => ee.id))), 0 === Me.length) return ee;
+            const Ae = {
+              ...ee.achievements
             };
-            for (const GP of fP) delete vP[GP];
+            for (const ne of Me) delete Ae[ne];
             return {
-              ...PP,
-              achievements: vP
+              ...ee,
+              achievements: Ae
             }
-          }(gP(PP.globalSet), RP),
-          jP = [AP, ...RP],
-          vP = jP.length === PP.sets.length && jP.every((JP => PP.sets.includes(JP)));
-        this.shown = vP ? PP : new SP.e(jP), this.scopes = jP.map((PP => {
+          }(Ke(ee.globalSet), je),
+          ie = [le, ...je],
+          Ae = ie.length === ee.sets.length && ie.every((Qe => ee.sets.includes(Qe)));
+        this.shown = Ae ? ee : new Re.c(ie), this.scopes = ie.map((ee => {
           let {
-            scope: JP
-          } = PP;
-          return JP
+            scope: Qe
+          } = ee;
+          return Qe
         }))
       }
     }
-    const vP = new WeakMap,
-      yP = 16;
+    const Ae = new WeakMap,
+      we = 16;
 
-    function zP(PP, JP) {
-      const RP = "all" === JP ? "*" : [...JP].sort().join(",");
-      let AP = vP.get(PP);
-      AP || (AP = new Map, vP.set(PP, AP));
-      let fP = AP.get(RP);
-      return fP || (AP.size >= yP && AP.clear(), fP = new jP(PP, JP), AP.set(RP, fP)), fP
+    function fe(ee, Qe) {
+      const je = "all" === Qe ? "*" : [...Qe].sort().join(",");
+      let le = Ae.get(ee);
+      le || (le = new Map, Ae.set(ee, le));
+      let Me = le.get(je);
+      return Me || (le.size >= we && le.clear(), Me = new ie(ee, Qe), le.set(je, Me)), Me
     }
   },
-  45467: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => GP
+  45364: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ne
     });
-    var AP = RP(4063),
-      fP = RP(4067);
+    var le = je(4056),
+      Me = je(4058);
 
-    function sP(PP, JP) {
-      var RP, sP;
-      const SP = (0, AP.i)(JP),
-        GP = SP && PP.getAchievementSet(SP.scope),
-        lP = null === (RP = PP.getDefinition(JP)) || void 0 === RP || null === (sP = RP.progress) || void 0 === sP ? void 0 : sP.counter;
-      return GP && void 0 !== lP ? (0, fP.cb)(GP, lP).map((PP => (0, AP.d)(GP.scope, PP))) : []
+    function ae(ee, Qe) {
+      var je, ae;
+      const Re = (0, le.j)(Qe),
+        ne = Re && ee.getAchievementSet(Re.scope),
+        Ye = null === (je = ee.getDefinition(Qe)) || void 0 === je || null === (ae = je.progress) || void 0 === ae ? void 0 : ae.counter;
+      return ne && void 0 !== Ye ? (0, Me.X)(ne, Ye).map((ee => (0, le.g)(ne.scope, ee))) : []
     }
 
-    function SP(PP, JP, RP) {
-      const AP = PP.indexOf(JP);
-      return AP >= 0 && AP < PP.indexOf(RP) ? RP : JP
+    function Re(ee, Qe, je) {
+      const le = ee.indexOf(Qe);
+      return le >= 0 && le < ee.indexOf(je) ? je : Qe
     }
 
-    function GP(PP, JP, RP) {
-      const AP = sP(PP, JP),
-        fP = RP.map((PP => SP(AP, PP, JP)));
-      return [...new Set(fP)]
+    function ne(ee, Qe, je) {
+      const le = ae(ee, Qe),
+        Me = je.map((ee => Re(le, ee, Qe)));
+      return [...new Set(Me)]
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

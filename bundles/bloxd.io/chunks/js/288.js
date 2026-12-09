@@ -1,106 +1,106 @@
 export const id = 288;
 export const ids = [288];
 export const modules = {
-  43299: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      reportShaderPackCouldntRun: () => gP,
-      reportShaderPackFailedInGame: () => jP,
-      reportShaderPackSession: () => vP
+  43241: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      reportShaderPackCouldntRun: () => Ke,
+      reportShaderPackFailedInGame: () => ie,
+      reportShaderPackSession: () => Ae
     });
-    var AP = RP(756),
-      fP = RP(886),
-      sP = RP(1830),
-      SP = RP(2216),
-      GP = RP(1843),
-      lP = RP(40175),
-      wP = RP(1070),
-      IP = RP(4989);
+    var le = je(713),
+      Me = je(856),
+      ae = je(1832),
+      Re = je(2174),
+      ne = je(1837),
+      Ye = je(40175),
+      re = je(1039),
+      oe = je(4973);
 
-    function gP(PP) {
-      (0, SP.reportClientError)("matchmake_failed", PP, AP.p[AP.p.SHADER_PACK])
+    function Ke(ee) {
+      (0, Re.reportClientError)("matchmake_failed", ee, le.p[le.p.SHADER_PACK])
     }
 
-    function jP() {
-      gP("shaderPack:failedToCompile"), IP.shaderPackPage.loadActive().then((async PP => {
-        if (null !== PP && void 0 !== PP && PP.presetCopy) {
+    function ie() {
+      Ke("shaderPack:failedToCompile"), oe.shaderPackPage.loadActive().then((async ee => {
+        if (null !== ee && void 0 !== ee && ee.presetCopy) {
           const {
-            turnOffFailedPreset: JP
-          } = await RP.e(163).then((() => RP(8749)));
-          await JP(PP.presetCopy)
+            turnOffFailedPreset: Qe
+          } = await je.e(163).then((() => je(8691)));
+          await Qe(ee.presetCopy)
         }
-      })).catch((PP => {
-        console.error("Failed to turn off the shader pack preset", PP)
+      })).catch((ee => {
+        console.error("Failed to turn off the shader pack preset", ee)
       }))
     }
-    async function vP(PP, JP) {
-      var RP;
-      const AP = null === (RP = await IP.shaderPackPage.preload()) || void 0 === RP ? void 0 : RP.listing,
-        SP = (0, lP.e)();
-      AP && null !== SP && await GP.e.reportShaderPackSession(PP, {
-        packId: AP.packId,
-        sourceHash: AP.sourceHash,
-        game: (0, sP.g)(JP, fP.v, "other"),
-        playSessionId: SP,
-        visitSessionId: (0, wP.getVisitSessionId)()
+    async function Ae(ee, Qe) {
+      var je;
+      const le = null === (je = await oe.shaderPackPage.preload()) || void 0 === je ? void 0 : je.listing,
+        Re = (0, Ye.b)();
+      le && null !== Re && await ne.b.reportShaderPackSession(ee, {
+        packId: le.packId,
+        sourceHash: le.sourceHash,
+        game: (0, ae.e)(Qe, Me.s, "other"),
+        playSessionId: Re,
+        visitSessionId: (0, re.getVisitSessionId)()
       })
     }
   },
-  40175: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => jP,
-      i: () => IP,
-      m: () => vP,
-      o: () => gP
+  40175: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ie,
+      c: () => oe,
+      g: () => Ae,
+      h: () => Ke
     });
-    var AP = RP(457),
-      fP = RP(1066),
-      sP = RP(1075),
-      SP = RP(36);
-    const GP = {
+    var le = je(450),
+      Me = je(1033),
+      ae = je(1045),
+      Re = je(42);
+    const ne = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      lP = "playSessionGameNameWithVariation",
-      wP = "wasMatchmakePlayer";
+      Ye = "playSessionGameNameWithVariation",
+      re = "wasMatchmakePlayer";
 
-    function IP() {
-      let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : SP.j;
-      (0, sP.h)(PP, GP)
+    function oe() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Re.k;
+      (0, ae.i)(ee, ne)
     }
 
-    function gP() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : SP.j).setItem(wP, !0)
+    function Ke() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Re.k).setItem(re, !0)
     }
 
-    function jP() {
-      let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : SP.j;
-      return (0, sP.e)(PP, GP)
+    function ie() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Re.k;
+      return (0, ae.b)(ee, ne)
     }
 
-    function vP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SP.j;
-      const RP = (0, sP.e)(JP, GP),
-        IP = function(PP) {
-          const JP = PP.getItem(lP);
-          return "string" !== typeof JP ? null : JP
-        }(JP),
-        gP = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : SP.j).getItem(wP)
-        }(JP);
-      let jP;
-      return jP = null !== RP && null !== IP && (0, sP.f)(JP, GP) && function(PP, JP, RP) {
-          const fP = (0, AP.ec)(PP),
-            sP = (0, AP.ec)(JP),
-            SP = (0, AP.ac)(PP),
-            GP = (0, AP.ac)(JP);
-          return !(fP !== sP || !RP) || fP === sP && SP === GP
-        }(IP, PP, gP) ? RP : (0, fP.d)(), (0, sP.k)(JP, GP, jP), JP.setItem(lP, PP),
+    function Ae(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Re.k;
+      const je = (0, ae.b)(Qe, ne),
+        oe = function(ee) {
+          const Qe = ee.getItem(Ye);
+          return "string" !== typeof Qe ? null : Qe
+        }(Qe),
+        Ke = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Re.k).getItem(re)
+        }(Qe);
+      let ie;
+      return ie = null !== je && null !== oe && (0, ae.e)(Qe, ne) && function(ee, Qe, je) {
+          const Me = (0, le.dc)(ee),
+            ae = (0, le.dc)(Qe),
+            Re = (0, le.Zb)(ee),
+            ne = (0, le.Zb)(Qe);
+          return !(Me !== ae || !je) || Me === ae && Re === ne
+        }(oe, ee, Ke) ? je : (0, Me.g)(), (0, ae.k)(Qe, ne, ie), Qe.setItem(Ye, ee),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : SP.j).removeItem(wP)
-        }(JP), jP
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Re.k).removeItem(re)
+        }(Qe), ie
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

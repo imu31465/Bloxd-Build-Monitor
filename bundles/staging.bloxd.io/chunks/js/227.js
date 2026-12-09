@@ -1,167 +1,167 @@
 export const id = 227;
 export const ids = [227];
 export const modules = {
-  40539: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => pP,
-      g: () => xP
+  40491: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ne,
+      c: () => Pe
     });
-    var AP = RP(71),
-      fP = RP(1781),
-      sP = RP(2460),
-      SP = RP(40535),
-      GP = RP(11063),
-      lP = RP(766),
-      wP = RP(1337),
-      IP = RP.n(wP),
-      gP = RP(1536);
-    const jP = [vP()];
+    var le = je(69),
+      Me = je(1765),
+      ae = je(2434),
+      Re = je(40486),
+      ne = je(11042),
+      Ye = je(735),
+      re = je(1315),
+      oe = je.n(re),
+      Ke = je(1515);
+    const ie = [Ae()];
 
-    function vP() {
+    function Ae() {
       return {
         source: null,
         direction: null,
-        p_: null,
+        j_: null,
         timeout: void 0,
         writtenAngle: null
       }
     }
 
-    function yP(PP) {
-      return jP.find((JP => null !== JP.source && JP.source === PP))
+    function we(ee) {
+      return ie.find((Qe => null !== Qe.source && Qe.source === ee))
     }
 
-    function zP(PP) {
-      clearTimeout(PP.timeout), PP.source = null, PP.direction = null, PP.writtenAngle = null, PP.p_ && (PP.p_.style.rotate = "")
+    function fe(ee) {
+      clearTimeout(ee.timeout), ee.source = null, ee.direction = null, ee.writtenAngle = null, ee.j_ && (ee.j_.style.rotate = "")
     }
-    const pP = (0, AP.memo)((function() {
-      const [, PP] = (0, AP.useReducer)((PP => PP + 1), 0);
-      return (0, fP.h)("damagedByOtherPlayer", (JP => {
+    const Ne = (0, le.memo)((function() {
+      const [, ee] = (0, le.useReducer)((ee => ee + 1), 0);
+      return (0, Me.e)("damagedByOtherPlayer", (Qe => {
         let {
-          JJ: RP,
-          direction: AP
-        } = JP;
-        const fP = RP || "nonDirectional",
-          sP = function(PP) {
-            var JP;
-            const RP = null !== (JP = yP(PP)) && void 0 !== JP ? JP : jP.find((PP => null === PP.source));
-            if (RP) return RP;
-            const AP = {
+          nQ: je,
+          direction: le
+        } = Qe;
+        const Me = je || "nonDirectional",
+          ae = function(ee) {
+            var Qe;
+            const je = null !== (Qe = we(ee)) && void 0 !== Qe ? Qe : ie.find((ee => null === ee.source));
+            if (je) return je;
+            const le = {
               source: null,
               direction: null,
-              p_: null,
+              j_: null,
               timeout: void 0,
               writtenAngle: null
             };
-            return jP.push(AP), AP
-          }(fP);
-        clearTimeout(sP.timeout), sP.source = fP, sP.direction = AP, sP.timeout = setTimeout((() => {
-          zP(sP), PP()
-        }), 800), PP()
-      })), (0, sP.e)("kill", (JP => {
+            return ie.push(le), le
+          }(Me);
+        clearTimeout(ae.timeout), ae.source = Me, ae.direction = le, ae.timeout = setTimeout((() => {
+          fe(ae), ee()
+        }), 800), ee()
+      })), (0, ae.d)("kill", (Qe => {
         let {
-          killer: RP,
-          victim: AP
-        } = JP;
-        const fP = (0, GP.d)(RP.id, (() => RP.local)) && yP(AP.id);
-        fP && (zP(fP), PP())
-      })), (0, AP.useEffect)((() => {
-        const PP = (0, SP.g)("turnDamageIndicators", xP);
+          killer: je,
+          victim: le
+        } = Qe;
+        const Me = (0, ne.d)(je.id, (() => je.local)) && we(le.id);
+        Me && (fe(Me), ee())
+      })), (0, le.useEffect)((() => {
+        const ee = (0, Re.f)("turnDamageIndicators", Pe);
         return () => {
-          PP(), jP.forEach(zP)
+          ee(), ie.forEach(fe)
         }
-      }), []), (0, gP.jsx)("div", {
+      }), []), (0, Ke.jsx)("div", {
         className: "DirectionalDamage",
-        children: jP.map(((PP, JP) => (0, gP.jsx)("div", {
-          ref: JP => {
-            PP.p_ = JP
+        children: ie.map(((ee, Qe) => (0, Ke.jsx)("div", {
+          ref: Qe => {
+            ee.j_ = Qe
           },
-          className: IP()("DamageIndicator", {
-            DamageIndicatorFullCircle: (0, lP.J)(PP.direction),
-            DamageIndicatorIdle: null === PP.source
+          className: oe()("DamageIndicator", {
+            DamageIndicatorFullCircle: (0, Ye.F)(ee.direction),
+            DamageIndicatorIdle: null === ee.source
           })
-        }, JP)))
+        }, Qe)))
       })
     }));
 
-    function xP(PP) {
-      for (const JP of jP) {
-        if (null === JP.source || (0, lP.J)(JP.direction)) continue;
-        const RP = JP.direction - PP;
-        RP !== JP.writtenAngle && (JP.writtenAngle = RP, JP.p_.style.rotate = `${RP}rad`)
+    function Pe(ee) {
+      for (const Qe of ie) {
+        if (null === Qe.source || (0, Ye.F)(Qe.direction)) continue;
+        const je = Qe.direction - ee;
+        je !== Qe.writtenAngle && (Qe.writtenAngle = je, Qe.j_.style.rotate = `${je}rad`)
       }
     }
   },
-  40545: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => iP,
-      d: () => aP
+  40494: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => te,
+      e: () => Fe
     });
-    var AP = RP(71),
-      fP = RP(16),
-      sP = RP(40535),
-      SP = RP(40548),
-      GP = RP(40057),
-      lP = RP(40225),
-      wP = RP(2404),
-      IP = RP(2460),
-      gP = RP(1536);
-    const jP = 20 * Math.PI / 180,
-      vP = new Map,
-      yP = 25 * Math.PI / 180,
-      zP = Array.from({
+    var le = je(69),
+      Me = je(20),
+      ae = je(40486),
+      Re = je(40503),
+      ne = je(40037),
+      Ye = je(40228),
+      re = je(2379),
+      oe = je(2434),
+      Ke = je(1515);
+    const ie = 20 * Math.PI / 180,
+      Ae = new Map,
+      we = 25 * Math.PI / 180,
+      fe = Array.from({
         length: 6
       }, (() => ({
         kind: null,
         direction: 0,
         shownAt: 0,
-        p_: null,
+        j_: null,
         fade: null,
         timeout: void 0,
         writtenAngle: null,
         away: !1
       })));
-    let pP = null,
-      xP = null,
-      LP = [];
-    const HP = 2;
+    let Ne = null,
+      Pe = null,
+      me = [];
+    const pe = 2;
 
-    function ZP(PP) {
-      const JP = "combat" === PP.kind || "explosion" === PP.kind,
-        RP = null !== xP && null !== PP.writtenAngle && function(PP, JP, RP, AP) {
-          const fP = JP.width / 3.8,
-            sP = (AP ? .7 : .35) * fP + 1,
-            SP = (AP ? .175 : .1) * fP + 1,
-            GP = JP.width / 2 - SP,
-            lP = Math.sin(PP),
-            wP = Math.cos(PP),
-            IP = JP.left + JP.width / 2 + lP * GP,
-            gP = JP.top + JP.height / 2 - wP * GP,
-            jP = Math.abs(wP) * sP + Math.abs(lP) * SP,
-            vP = Math.abs(lP) * sP + Math.abs(wP) * SP;
-          return RP.some((PP => IP + jP > PP.left - HP && IP - jP < PP.right + HP && gP + vP > PP.top - HP && gP - vP < PP.bottom + HP))
-        }(PP.writtenAngle, xP, LP, JP);
-      RP !== PP.away && PP.p_ && (PP.away = RP, PP.p_.classList.toggle("SoundCueAway", RP))
+    function ce(ee) {
+      const Qe = "combat" === ee.kind || "explosion" === ee.kind,
+        je = null !== Pe && null !== ee.writtenAngle && function(ee, Qe, je, le) {
+          const Me = Qe.width / 3.8,
+            ae = (le ? .7 : .35) * Me + 1,
+            Re = (le ? .175 : .1) * Me + 1,
+            ne = Qe.width / 2 - Re,
+            Ye = Math.sin(ee),
+            re = Math.cos(ee),
+            oe = Qe.left + Qe.width / 2 + Ye * ne,
+            Ke = Qe.top + Qe.height / 2 - re * ne,
+            ie = Math.abs(re) * ae + Math.abs(Ye) * Re,
+            Ae = Math.abs(Ye) * ae + Math.abs(re) * Re;
+          return je.some((ee => oe + ie > ee.left - pe && oe - ie < ee.right + pe && Ke + Ae > ee.top - pe && Ke - Ae < ee.bottom + pe))
+        }(ee.writtenAngle, Pe, me, Qe);
+      je !== ee.away && ee.j_ && (ee.away = je, ee.j_.classList.toggle("SoundCueAway", je))
     }
-    let nP = 0;
+    let ve = 0;
 
-    function DP(PP) {
-      var JP;
-      clearTimeout(PP.timeout), null === (JP = PP.fade) || void 0 === JP || JP.cancel(), PP.fade = null, PP.kind = null, PP.writtenAngle = null, PP.away = !1, PP.p_ && (PP.p_.className = "SoundCue SoundCueIdle", PP.p_.style.rotate = "")
+    function Se(ee) {
+      var Qe;
+      clearTimeout(ee.timeout), null === (Qe = ee.fade) || void 0 === Qe || Qe.cancel(), ee.fade = null, ee.kind = null, ee.writtenAngle = null, ee.away = !1, ee.j_ && (ee.j_.className = "SoundCue SoundCueIdle", ee.j_.style.rotate = "")
     }
 
-    function TP(PP, JP) {
-      var RP, AP, fP;
-      const sP = performance.now();
-      if (Math.abs((0, SP.u)(nP, JP)) < jP || sP - (null !== (RP = vP.get(PP)) && void 0 !== RP ? RP : -1 / 0) < 250) return;
-      vP.set(PP, sP), null === (AP = pP) || void 0 === AP || AP();
-      const GP = function(PP, JP) {
-          const RP = zP.find((RP => RP.kind === PP && Math.abs((0, SP.u)(RP.direction, JP)) < yP));
-          if (RP) return RP;
-          return zP.find((PP => null === PP.kind)) || zP.reduce(((PP, JP) => JP.shownAt < PP.shownAt ? JP : PP))
-        }(PP, JP),
-        lP = GP.p_;
-      lP && (clearTimeout(GP.timeout), null === (fP = GP.fade) || void 0 === fP || fP.cancel(), GP.kind = PP, GP.direction = JP, GP.shownAt = sP, lP.className = `SoundCue SoundCue-${PP}`, GP.away = !1, hP(GP, nP), ZP(GP), GP.fade = lP.animate([{
+    function he(ee, Qe) {
+      var je, le, Me;
+      const ae = performance.now();
+      if (Math.abs((0, Re.G)(ve, Qe)) < ie || ae - (null !== (je = Ae.get(ee)) && void 0 !== je ? je : -1 / 0) < 250) return;
+      Ae.set(ee, ae), null === (le = Ne) || void 0 === le || le();
+      const ne = function(ee, Qe) {
+          const je = fe.find((je => je.kind === ee && Math.abs((0, Re.G)(je.direction, Qe)) < we));
+          if (je) return je;
+          return fe.find((ee => null === ee.kind)) || fe.reduce(((ee, Qe) => Qe.shownAt < ee.shownAt ? Qe : ee))
+        }(ee, Qe),
+        Ye = ne.j_;
+      Ye && (clearTimeout(ne.timeout), null === (Me = ne.fade) || void 0 === Me || Me.cancel(), ne.kind = ee, ne.direction = Qe, ne.shownAt = ae, Ye.className = `SoundCue SoundCue-${ee}`, ne.away = !1, Ge(ne, ve), ce(ne), ne.fade = Ye.animate([{
         opacity: 1
       }, {
         opacity: 1,
@@ -171,228 +171,228 @@ export const modules = {
       }], {
         duration: 1200,
         fill: "forwards"
-      }), GP.timeout = setTimeout((() => {
-        DP(GP)
+      }), ne.timeout = setTimeout((() => {
+        Se(ne)
       }), 1200))
     }
 
-    function hP(PP, JP) {
-      const RP = PP.direction - JP;
-      RP !== PP.writtenAngle && PP.p_ && (PP.writtenAngle = RP, PP.p_.style.rotate = `${RP}rad`, ZP(PP))
+    function Ge(ee, Qe) {
+      const je = ee.direction - Qe;
+      je !== ee.writtenAngle && ee.j_ && (ee.writtenAngle = je, ee.j_.style.rotate = `${je}rad`, ce(ee))
     }
 
-    function aP(PP) {
-      nP = PP;
-      for (const JP of zP) null !== JP.kind && hP(JP, PP)
+    function Fe(ee) {
+      ve = ee;
+      for (const Qe of fe) null !== Qe.kind && Ge(Qe, ee)
     }
-    const YP = (0, AP.memo)((function() {
-        const PP = (0, AP.useRef)(null);
-        return (0, AP.useEffect)((() => {
-          const JP = PP.current,
-            RP = () => {
+    const ge = (0, le.memo)((function() {
+        const ee = (0, le.useRef)(null);
+        return (0, le.useEffect)((() => {
+          const Qe = ee.current,
+            je = () => {
               const {
-                anywhere: PP,
-                boxes: RP
-              } = (0, lP.b)();
-              JP.classList.toggle("SoundDirectionsHidden", PP), xP = JP.getBoundingClientRect(), LP = RP;
-              for (const JP of zP) ZP(JP)
+                anywhere: ee,
+                boxes: je
+              } = (0, Ye.c)();
+              Qe.classList.toggle("SoundDirectionsHidden", ee), Pe = Qe.getBoundingClientRect(), me = je;
+              for (const Qe of fe) ce(Qe)
             };
-          let AP = 0;
-          const fP = () => {
-            cancelAnimationFrame(AP), AP = requestAnimationFrame((() => {
-              AP = requestAnimationFrame(RP)
+          let le = 0;
+          const Me = () => {
+            cancelAnimationFrame(le), le = requestAnimationFrame((() => {
+              le = requestAnimationFrame(je)
             }))
           };
-          RP(), pP = RP, window.addEventListener("resize", fP);
-          const sP = (0, lP.h)(RP),
-            SP = new ResizeObserver(RP);
-          return SP.observe(JP), () => {
-            SP.disconnect(), sP(), window.removeEventListener("resize", fP), cancelAnimationFrame(AP), pP = null, xP = null, LP = []
+          je(), Ne = je, window.addEventListener("resize", Me);
+          const ae = (0, Ye.g)(je),
+            Re = new ResizeObserver(je);
+          return Re.observe(Qe), () => {
+            Re.disconnect(), ae(), window.removeEventListener("resize", Me), cancelAnimationFrame(le), Ne = null, Pe = null, me = []
           }
-        }), []), (0, AP.useEffect)((() => {
-          const PP = (0, sP.g)("turnSoundCues", aP),
-            JP = (0, GP.b)(TP);
+        }), []), (0, le.useEffect)((() => {
+          const ee = (0, ae.f)("turnSoundCues", Fe),
+            Qe = (0, ne.e)(he);
           return () => {
-            JP(), PP(), zP.forEach(DP), vP.clear()
+            Qe(), ee(), fe.forEach(Se), Ae.clear()
           }
-        }), []), (0, gP.jsx)("div", {
-          ref: PP,
+        }), []), (0, Ke.jsx)("div", {
+          ref: ee,
           className: "SoundDirections",
-          children: zP.map(((PP, JP) => (0, gP.jsx)("div", {
-            ref: JP => {
-              PP.p_ = JP
+          children: fe.map(((ee, Qe) => (0, Ke.jsx)("div", {
+            ref: Qe => {
+              ee.j_ = Qe
             },
             className: "SoundCue SoundCueIdle"
-          }, JP)))
+          }, Qe)))
         })
       })),
-      iP = (0, AP.memo)((function() {
+      te = (0, le.memo)((function() {
         const {
-          clientEscMenuOptions: PP
-        } = (0, fP.q)(["clientEscMenuOptions"]);
-        return PP.showSoundDirections ? (0, gP.jsxs)(gP.Fragment, {
-          children: [(0, gP.jsx)(YP, {}), (0, gP.jsx)(WP, {})]
+          clientEscMenuOptions: ee
+        } = (0, Me.n)(["clientEscMenuOptions"]);
+        return ee.showSoundDirections ? (0, Ke.jsxs)(Ke.Fragment, {
+          children: [(0, Ke.jsx)(ge, {}), (0, Ke.jsx)(Be, {})]
         }) : null
       })),
-      WP = (0, AP.memo)((function() {
-        const [PP, JP] = (0, AP.useState)((() => {
-          var PP;
-          return null === (PP = wP.gameBridge.latest("localPlayerAlive")) || void 0 === PP || PP
+      Be = (0, le.memo)((function() {
+        const [ee, Qe] = (0, le.useState)((() => {
+          var ee;
+          return null === (ee = re.gameBridge.latest("localPlayerAlive")) || void 0 === ee || ee
         }));
-        return (0, IP.e)("localPlayerAliveSet", JP), (0, lP.e)(!PP), null
+        return (0, oe.d)("localPlayerAliveSet", Qe), (0, Ye.f)(!ee), null
       }))
   },
-  40225: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => lP,
-      e: () => GP,
-      h: () => wP
+  40228: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Ye,
+      f: () => ne,
+      g: () => re
     });
-    var AP = RP(71);
-    const fP = new Set,
-      sP = new Set;
+    var le = je(69);
+    const Me = new Set,
+      ae = new Set;
 
-    function SP() {
-      for (const PP of sP) PP()
+    function Re() {
+      for (const ee of ae) ee()
     }
 
-    function GP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      (0, AP.useEffect)((() => PP ? function() {
-        const PP = {
+    function ne(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      (0, le.useEffect)((() => ee ? function() {
+        const ee = {
           element: arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null
         };
-        return fP.add(PP), SP(), () => {
-          fP.delete(PP) && SP()
+        return Me.add(ee), Re(), () => {
+          Me.delete(ee) && Re()
         }
-      }(JP) : void 0), [PP, JP]), (0, AP.useEffect)((() => {
-        PP && SP()
-      }), [PP, RP])
+      }(Qe) : void 0), [ee, Qe]), (0, le.useEffect)((() => {
+        ee && Re()
+      }), [ee, je])
     }
 
-    function lP() {
-      const PP = [];
+    function Ye() {
+      const ee = [];
       for (const {
-          element: RP
+          element: je
         }
-        of fP) {
-        var JP;
-        if (null === RP) return {
+        of Me) {
+        var Qe;
+        if (null === je) return {
           anywhere: !0,
           boxes: []
         };
-        const AP = null === (JP = RP.current) || void 0 === JP ? void 0 : JP.getBoundingClientRect();
-        AP && AP.width > 0 && PP.push(AP)
+        const le = null === (Qe = je.current) || void 0 === Qe ? void 0 : Qe.getBoundingClientRect();
+        le && le.width > 0 && ee.push(le)
       }
       return {
         anywhere: !1,
-        boxes: PP
+        boxes: ee
       }
     }
 
-    function wP(PP) {
-      return sP.add(PP), () => {
-        sP.delete(PP)
+    function re(ee) {
+      return ae.add(ee), () => {
+        ae.delete(ee)
       }
     }
   },
-  40203: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => sP,
-      h: () => SP,
-      k: () => GP
+  40200: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ae,
+      e: () => Re,
+      h: () => ne
     });
-    let AP = !1;
-    const fP = [];
+    let le = !1;
+    const Me = [];
 
-    function sP() {
-      return AP
+    function ae() {
+      return le
     }
 
-    function SP(PP) {
-      if (AP === PP) return !1;
-      AP = PP;
-      for (const JP of fP) JP();
+    function Re(ee) {
+      if (le === ee) return !1;
+      le = ee;
+      for (const Qe of Me) Qe();
       return !0
     }
 
-    function GP(PP) {
-      fP.push(PP)
+    function ne(ee) {
+      Me.push(ee)
     }
   },
-  45192: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      startPadGameplay: () => nP
+  45112: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      startPadGameplay: () => ve
     });
-    RP(45090);
-    var AP = RP(45095),
-      fP = RP(3127),
-      sP = RP(16),
-      SP = RP(43137),
-      GP = RP(3007),
-      lP = RP(43158),
-      wP = RP(23),
-      IP = RP(3016),
-      gP = RP(42360),
-      jP = RP(11203),
-      vP = RP(45103);
-    const yP = {
+    je(44986);
+    var le = je(44995),
+      Me = je(3077),
+      ae = je(20),
+      Re = je(43082),
+      ne = je(2960),
+      Ye = je(43107),
+      re = je(28),
+      oe = je(2981),
+      Ke = je(42324),
+      ie = je(11182),
+      Ae = je(45003);
+    const we = {
       yawRadPerSec: 0,
       pitchRadPerSec: 0
     };
-    var zP = RP(45117),
-      pP = RP(11181),
-      xP = RP(43161);
-    const LP = PP => PP.padSneakToggled || !!sP.e.get("clientEscMenuOptions").crouchIsToggle && PP.crouchToggled,
-      HP = () => {
-        const PP = (() => {
-          const PP = (0, jP.d)();
-          let JP = yP;
-          const RP = new vP.d;
-          let AP = !1,
-            fP = 0;
-          const sP = () => {
-            const RP = performance.now(),
-              sP = 0 === fP ? 0 : RP - fP;
-            if (fP = RP, !AP) return PP.discardPending(), null;
-            const SP = (0, vP.k)(JP, sP),
-              GP = PP.drainLookDelta(),
-              lP = (0, gP.i)();
+    var fe = je(45018),
+      Ne = je(11169),
+      Pe = je(43116);
+    const me = ee => ee.padSneakToggled || !!ae.d.get("clientEscMenuOptions").crouchIsToggle && ee.crouchToggled,
+      pe = () => {
+        const ee = (() => {
+          const ee = (0, ie.b)();
+          let Qe = we;
+          const je = new Ae.d;
+          let le = !1,
+            Me = 0;
+          const ae = () => {
+            const je = performance.now(),
+              ae = 0 === Me ? 0 : je - Me;
+            if (Me = je, !le) return ee.discardPending(), null;
+            const Re = (0, Ae.k)(Qe, ae),
+              ne = ee.drainLookDelta(),
+              Ye = (0, Ke.j)();
             return {
-              bK: (SP.bK + GP.bK) * lP,
-              PB: (SP.PB + GP.PB) * lP
+              WH: (Re.WH + ne.WH) * Ye,
+              IH: (Re.IH + ne.IH) * Ye
             }
           };
           return {
-            update: (PP, fP, SP, GP) => {
-              PP.camera.RJP !== sP && (PP.camera.RJP = sP), AP = !0, JP = (0, vP.m)(RP, fP, SP, GP, performance.now())
+            update: (ee, Me, Re, ne) => {
+              ee.camera.YQe !== ae && (ee.camera.YQe = ae), le = !0, Qe = (0, Ae.o)(je, Me, Re, ne, performance.now())
             },
             release: () => {
-              AP = !1, JP = yP, RP.reset()
+              le = !1, Qe = we, je.reset()
             },
-            uninstall: PP => {
-              PP.camera.RJP === sP && (PP.camera.RJP = null)
+            uninstall: ee => {
+              ee.camera.YQe === ae && (ee.camera.YQe = null)
             }
           }
         })();
         return {
-          update: (JP, RP, AP) => {
-            PP.update((0, IP.h)(), JP, RP, AP)
+          update: (Qe, je, le) => {
+            ee.update((0, oe.i)(), Qe, je, le)
           },
-          release: PP.release,
+          release: ee.release,
           uninstall: () => {
-            const JP = (0, IP.h)();
-            JP && PP.uninstall(JP)
+            const Qe = (0, oe.i)();
+            Qe && ee.uninstall(Qe)
           }
         }
       };
-    var ZP = RP(45110);
-    RP(41596), RP(11071);
-    RP(11091).c;
-    const nP = () => {
-      const PP = (0, ZP.d)((() => {
-          const PP = {
+    var ce = je(45009);
+    je(41527), je(11053);
+    je(11072).e;
+    const ve = () => {
+      const ee = (0, ce.b)((() => {
+          const ee = {
             x: 0,
             y: 0,
             magnitude: 0,
@@ -404,25 +404,25 @@ export const modules = {
             sprintHeld: !1
           };
           return {
-            bodies: () => (0, SP.c)(),
-            look: HP(),
-            move: (JP, RP) => {
-              const AP = (0, IP.h)(),
-                fP = AP.pY.OsP();
-              if (PP.x = JP.x, PP.y = JP.y, PP.magnitude = JP.magnitude, PP.headingOffset = JP.headingOffset, PP.jumpHeld = JP.jumpHeld, JP.jumpPressed && (PP.jumpPressedSinceTick = !0), PP.running = JP.running, PP.sprintHeld = JP.sprintHeld, RP) {
-                const JP = (0, zP.i)({
-                  ...RP,
-                  descending: AP.pY.NfP(AP.gM).shouldIgnoreCrouchingSpeedReduction(),
-                  canCrouch: !!AP.HZ.canCrouch,
-                  toggled: LP(fP)
+            bodies: () => (0, Re.e)(),
+            look: pe(),
+            move: (Qe, je) => {
+              const le = (0, oe.i)(),
+                Me = le.qL.cae();
+              if (ee.x = Qe.x, ee.y = Qe.y, ee.magnitude = Qe.magnitude, ee.headingOffset = Qe.headingOffset, ee.jumpHeld = Qe.jumpHeld, Qe.jumpPressed && (ee.jumpPressedSinceTick = !0), ee.running = Qe.running, ee.sprintHeld = Qe.sprintHeld, je) {
+                const Qe = (0, fe.d)({
+                  ...je,
+                  descending: le.qL.vMe(le.TE).shouldIgnoreCrouchingSpeedReduction(),
+                  canCrouch: !!le.pG.canCrouch,
+                  toggled: me(Me)
                 });
-                PP.crouchHeld = JP.crouchHeld, fP.padSneakToggled = JP.toggled, fP.crouchToggled = !1, (0, pP.h)(JP.toggled)
+                ee.crouchHeld = Qe.crouchHeld, Me.padSneakToggled = Qe.toggled, Me.crouchToggled = !1, (0, Ne.f)(Qe.toggled)
               }
-              fP.gamepad = PP
+              Me.gamepad = ee
             },
             stopMoving: () => {
-              var JP;
-              Object.assign(PP, {
+              var Qe;
+              Object.assign(ee, {
                 x: 0,
                 y: 0,
                 magnitude: 0,
@@ -433,323 +433,323 @@ export const modules = {
                 running: !1,
                 sprintHeld: !1
               });
-              const RP = null === (JP = (0, IP.h)()) || void 0 === JP ? void 0 : JP.pY.OsP();
-              (null === RP || void 0 === RP ? void 0 : RP.gamepad) === PP && (RP.gamepad = null)
+              const je = null === (Qe = (0, oe.i)()) || void 0 === Qe ? void 0 : Qe.qL.cae();
+              (null === je || void 0 === je ? void 0 : je.gamepad) === ee && (je.gamepad = null)
             },
             uninstall: () => {},
-            deviceChanged: PP => {
-              const JP = (0, IP.h)(),
-                RP = null === JP || void 0 === JP ? void 0 : JP.pY.OsP();
-              "touch" === PP ? ((0, pP.h)(!1), null !== RP && void 0 !== RP && RP.padSneakToggled && (RP.padSneakToggled = !1, RP.isTouchscreen && !RP.gamepad && JP.pY.JsP(JP.gM).setCrouching(!!JP.HZ.canCrouch && RP.touchCrouch))) : "gamepad" === PP && RP && (0, pP.h)(LP(RP))
+            deviceChanged: ee => {
+              const Qe = (0, oe.i)(),
+                je = null === Qe || void 0 === Qe ? void 0 : Qe.qL.cae();
+              "touch" === ee ? ((0, Ne.f)(!1), null !== je && void 0 !== je && je.padSneakToggled && (je.padSneakToggled = !1, je.isTouchscreen && !je.gamepad && Qe.qL.dMe(Qe.TE).setCrouching(!!Qe.pG.canCrouch && je.touchCrouch))) : "gamepad" === ee && je && (0, Ne.f)(me(je))
             },
             hasPlayer: () => {
-              var PP;
-              return !(null === (PP = (0, IP.h)()) || void 0 === PP || !PP.gM)
+              var ee;
+              return !(null === (ee = (0, oe.i)()) || void 0 === ee || !ee.TE)
             },
             isPlayerDead: () => {
-              var PP;
-              const JP = (0, IP.h)();
-              return !1 === (null === (PP = JP.pY.DsP(JP.gM)) || void 0 === PP ? void 0 : PP.isAlive)
+              var ee;
+              const Qe = (0, oe.i)();
+              return !1 === (null === (ee = Qe.qL.iae(Qe.TE)) || void 0 === ee ? void 0 : ee.isAlive)
             },
             isReplayMode: () => {
-              var PP, JP;
-              return !(null === (PP = (0, IP.d)()) || void 0 === PP || null === (JP = PP.client) || void 0 === JP || !JP.isReplayMode())
+              var ee, Qe;
+              return !(null === (ee = (0, oe.e)()) || void 0 === ee || null === (Qe = ee.client) || void 0 === Qe || !Qe.isReplayMode())
             },
             isFreeCameraOn: () => {
-              var PP, JP, RP;
-              return !(null === (PP = (0, IP.d)()) || void 0 === PP || null === (JP = PP.client) || void 0 === JP || null === (RP = JP.freeCameraController) || void 0 === RP || !RP.isEnabled())
+              var ee, Qe, je;
+              return !(null === (ee = (0, oe.e)()) || void 0 === ee || null === (Qe = ee.client) || void 0 === Qe || null === (je = Qe.freeCameraController) || void 0 === je || !je.isEnabled())
             },
-            targetsBlock: () => !!(0, IP.h)().AfP,
+            targetsBlock: () => !!(0, oe.i)().Ole,
             selectedSlotEmpty: () => {
-              var PP;
-              const JP = (0, IP.h)();
-              return !(null !== (PP = JP.pY.AsP(JP.gM)) && void 0 !== PP && PP.getItemAtSelectedSlot())
+              var ee;
+              const Qe = (0, oe.i)();
+              return !(null !== (ee = Qe.qL.OMe(Qe.TE)) && void 0 !== ee && ee.getItemAtSelectedSlot())
             },
             pickBlockAllowed: () => {
-              const PP = (0, IP.h)().HZ;
-              return !!PP.creative && !!PP.canPickBlocks
+              const ee = (0, oe.i)().pG;
+              return !!ee.creative && !!ee.canPickBlocks
             },
-            zoomAllowed: () => !!(0, IP.h)().HZ.canUseZoomKey,
-            scrollHotbar: PP => {
-              wP.m.lg("ScrollInventorySlot", PP)
+            zoomAllowed: () => !!(0, oe.i)().pG.canUseZoomKey,
+            scrollHotbar: ee => {
+              re.i.iK("ScrollInventorySlot", ee)
             },
-            hasFullInventory: () => (0, lP.b)((0, IP.h)()),
-            hasLobbyTab: () => (0, xP.d)((0, IP.h)().HZ),
+            hasFullInventory: () => (0, Ye.d)((0, oe.i)()),
+            hasLobbyTab: () => (0, Pe.d)((0, oe.i)().pG),
             contextActionInputs: () => {
-              var PP, JP, RP, AP;
-              const fP = (0, IP.h)();
+              var ee, Qe, je, le;
+              const Me = (0, oe.i)();
               return {
-                holdingGun: !(null === (PP = fP.pY.TsP(fP.gM)) || void 0 === PP || null === (JP = PP.XT) || void 0 === JP || !JP.isGun()),
-                customButtons: null !== (RP = fP.HZ.customButtons) && void 0 !== RP ? RP : null,
-                touchscreenActionButton: null !== (AP = fP.HZ.touchscreenActionButton) && void 0 !== AP ? AP : null
+                holdingGun: !(null === (ee = Me.qL.Aae(Me.TE)) || void 0 === ee || null === (Qe = ee.YL) || void 0 === Qe || !Qe.isGun()),
+                customButtons: null !== (je = Me.pG.customButtons) && void 0 !== je ? je : null,
+                touchscreenActionButton: null !== (le = Me.pG.touchscreenActionButton) && void 0 !== le ? le : null
               }
             },
-            pressTouchButton: PP => {
-              (0, GP.sendColyMessage)(fP._j, PP)
+            pressTouchButton: ee => {
+              (0, ne.sendColyMessage)(Me.Wj, ee)
             }
           }
         })()),
-        JP = (0, AP.d)(),
-        RP = null,
-        sP = null;
+        Qe = (0, le.b)(),
+        je = null,
+        ae = null;
       return () => {
-        PP(), JP(), null === RP || void 0 === RP || RP(), null === sP || void 0 === sP || sP()
+        ee(), Qe(), null === je || void 0 === je || je(), null === ae || void 0 === ae || ae()
       }
     }
   },
-  40548: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => AP,
-      d: () => fP,
-      f: () => yP,
-      j: () => vP,
-      k: () => GP,
-      l: () => pP,
-      m: () => jP,
-      o: () => wP,
-      r: () => xP,
-      t: () => IP,
-      u: () => lP,
-      y: () => gP
+  40503: (ee, Qe, je) => {
+    je.d(Qe, {
+      C: () => Pe,
+      F: () => oe,
+      G: () => Ye,
+      I: () => Ke,
+      e: () => le,
+      h: () => Me,
+      k: () => we,
+      m: () => Ae,
+      o: () => ne,
+      s: () => Ne,
+      v: () => ie,
+      y: () => re
     });
-    const AP = Math.PI / 2 - .001,
-      fP = .0066 * Math.PI / 180,
-      sP = 2 * Math.PI,
-      SP = 1e-9;
+    const le = Math.PI / 2 - .001,
+      Me = .0066 * Math.PI / 180,
+      ae = 2 * Math.PI,
+      Re = 1e-9;
 
-    function GP(PP, JP) {
-      JP.heading = PP.heading, JP.pitch = PP.pitch
+    function ne(ee, Qe) {
+      Qe.heading = ee.heading, Qe.pitch = ee.pitch
     }
 
-    function lP(PP, JP) {
-      const RP = JP - PP;
-      return RP - sP * Math.floor((RP + Math.PI) / sP)
+    function Ye(ee, Qe) {
+      const je = Qe - ee;
+      return je - ae * Math.floor((je + Math.PI) / ae)
     }
 
-    function wP(PP, JP, RP) {
-      return PP + lP(PP, JP) * RP
+    function re(ee, Qe, je) {
+      return ee + Ye(ee, Qe) * je
     }
 
-    function IP(PP) {
-      if (!Number.isFinite(PP)) return PP;
-      const JP = PP - sP * Math.floor(PP / sP);
-      return JP < sP ? JP : 0
+    function oe(ee) {
+      if (!Number.isFinite(ee)) return ee;
+      const Qe = ee - ae * Math.floor(ee / ae);
+      return Qe < ae ? Qe : 0
     }
 
-    function gP(PP, JP) {
-      return PP + lP(PP, JP)
+    function Ke(ee, Qe) {
+      return ee + Ye(ee, Qe)
     }
 
-    function jP(PP) {
-      return PP < .5 ? 4 * PP * PP * PP : 1 - (-2 * PP + 2) ** 3 / 2
+    function ie(ee) {
+      return ee < .5 ? 4 * ee * ee * ee : 1 - (-2 * ee + 2) ** 3 / 2
     }
 
-    function vP(PP) {
-      return Math.max(-AP, Math.min(AP, PP))
+    function Ae(ee) {
+      return Math.max(-le, Math.min(le, ee))
     }
 
-    function yP(PP, JP, RP) {
-      const AP = Math.cos(JP);
-      return RP[0] = AP * Math.sin(PP), RP[1] = -Math.sin(JP), RP[2] = AP * Math.cos(PP), RP
+    function we(ee, Qe, je) {
+      const le = Math.cos(Qe);
+      return je[0] = le * Math.sin(ee), je[1] = -Math.sin(Qe), je[2] = le * Math.cos(ee), je
     }
 
-    function zP(PP, JP, RP, AP) {
-      const fP = Math.sqrt(PP * PP + RP * RP);
-      return fP < SP && Math.abs(JP) < SP || (fP >= SP && (AP.heading = Math.atan2(PP, RP)), AP.pitch = vP(Math.atan2(-JP, fP) + 0)), AP
+    function fe(ee, Qe, je, le) {
+      const Me = Math.sqrt(ee * ee + je * je);
+      return Me < Re && Math.abs(Qe) < Re || (Me >= Re && (le.heading = Math.atan2(ee, je)), le.pitch = Ae(Math.atan2(-Qe, Me) + 0)), le
     }
 
-    function pP(PP, JP) {
-      return zP(PP[0], PP[1], PP[2], JP)
+    function Ne(ee, Qe) {
+      return fe(ee[0], ee[1], ee[2], Qe)
     }
 
-    function xP(PP, JP, RP) {
-      return zP(JP[0] - PP[0], JP[1] - PP[1], JP[2] - PP[2], RP)
+    function Pe(ee, Qe, je) {
+      return fe(Qe[0] - ee[0], Qe[1] - ee[1], Qe[2] - ee[2], je)
     }
   },
-  40194: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => lP
+  40191: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ye
     });
-    var AP = RP(445),
-      fP = RP(16),
-      sP = RP(40203),
-      SP = RP(1993),
-      GP = RP(2378);
+    var le = je(439),
+      Me = je(20),
+      ae = je(40200),
+      Re = je(1974),
+      ne = je(2342);
 
-    function lP(PP, JP) {
-      var RP, lP, wP;
-      if (!fP.e.get("isKeydownEnabled") || PP.repeat) return;
-      const IP = PP.code;
-      "Escape" === PP.key ? (0, SP.h)(PP) : null !== (RP = GP.s.OpenSettings) && void 0 !== RP && RP.includes(IP) ? (0, SP.E)(PP, AP.r.SETTINGS) : null !== (lP = GP.s.OpenCharacterCustomization) && void 0 !== lP && lP.includes(IP) ? (0, sP.d)() || (0, SP.E)(PP, AP.r.CUSTOMISATION, JP()) : null !== (wP = GP.s.ShowDebugOverlay) && void 0 !== wP && wP.includes(IP) && fP.e.set({
-        showDebugOverlay: !fP.e.get("showDebugOverlay")
+    function Ye(ee, Qe) {
+      var je, Ye, re;
+      if (!Me.d.get("isKeydownEnabled") || ee.repeat) return;
+      const oe = ee.code;
+      "Escape" === ee.key ? (0, Re.i)(ee) : null !== (je = ne.r.OpenSettings) && void 0 !== je && je.includes(oe) ? (0, Re.T)(ee, le.r.SETTINGS) : null !== (Ye = ne.r.OpenCharacterCustomization) && void 0 !== Ye && Ye.includes(oe) ? (0, ae.d)() || (0, Re.T)(ee, le.r.CUSTOMISATION, Qe()) : null !== (re = ne.r.ShowDebugOverlay) && void 0 !== re && re.includes(oe) && Me.d.set({
+        showDebugOverlay: !Me.d.get("showDebugOverlay")
       })
     }
   },
-  40686: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => vP,
-      h: () => jP,
-      l: () => IP,
-      p: () => gP
+  40615: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Ae,
+      d: () => ie,
+      g: () => oe,
+      i: () => Ke
     });
-    const AP = "Plugin|SeasonPass|RewardsCredited",
-      fP = 40;
-    var sP = RP(11639),
-      SP = RP(40695),
-      GP = RP(4070),
-      lP = RP(23);
-    let wP = null;
+    const le = "Plugin|SeasonPass|RewardsCredited",
+      Me = 40;
+    var ae = je(11634),
+      Re = je(40621),
+      ne = je(4067),
+      Ye = je(28);
+    let re = null;
 
-    function IP(PP) {
-      wP = PP
+    function oe(ee) {
+      re = ee
     }
 
-    function gP() {
-      const PP = wP;
-      return wP = null, PP
+    function Ke() {
+      const ee = re;
+      return re = null, ee
     }
 
-    function jP(PP) {
-      return "refetchCode" === PP || "devDownloadJson" === PP || PP.startsWith("Plugin")
+    function ie(ee) {
+      return "refetchCode" === ee || "devDownloadJson" === ee || ee.startsWith("Plugin")
     }
 
-    function vP(PP, JP) {
-      if ("refetchCode" !== PP)
-        if ("Plugin|WorldBuilder|WorldLinked" !== PP)
-          if ("Plugin|MobAiPlugin|ShowPetUi" !== PP)
-            if (PP !== SP.i)
-              if (PP !== AP)
-                if (PP !== sP.k) Promise.all([RP.e(135), RP.e(136), RP.e(131), RP.e(132), RP.e(280)]).then((() => RP(57548))).then((RP => {
+    function Ae(ee, Qe) {
+      if ("refetchCode" !== ee)
+        if ("Plugin|WorldBuilder|WorldLinked" !== ee)
+          if ("Plugin|MobAiPlugin|ShowPetUi" !== ee)
+            if (ee !== Re.h)
+              if (ee !== le)
+                if (ee !== ae.l) Promise.all([je.e(135), je.e(136), je.e(131), je.e(132), je.e(280)]).then((() => je(57319))).then((je => {
                   let {
-                    runClientGameMessage: AP
-                  } = RP;
-                  AP(PP, JP)
-                })).catch((JP => {
-                  console.error(`Game message ${PP} failed`, JP)
+                    runClientGameMessage: le
+                  } = je;
+                  le(ee, Qe)
+                })).catch((Qe => {
+                  console.error(`Game message ${ee} failed`, Qe)
                 }));
                 else {
-                  const AP = (0, sP.e)(JP);
-                  if (null === AP) return;
-                  RP.e(226).then((() => RP(11635))).then((PP => {
+                  const le = (0, ae.e)(Qe);
+                  if (null === le) return;
+                  je.e(226).then((() => je(11625))).then((ee => {
                     let {
-                      openRankBenefitPopup: JP
-                    } = PP;
-                    JP(AP)
-                  })).catch((JP => {
-                    console.error(`Game message ${PP} failed`, JP)
+                      openRankBenefitPopup: Qe
+                    } = ee;
+                    Qe(le)
+                  })).catch((Qe => {
+                    console.error(`Game message ${ee} failed`, Qe)
                   }))
                 }
       else {
-        const AP = function(PP) {
-          if (!Array.isArray(PP)) return null;
-          const JP = PP.filter((PP => "string" === typeof(null === PP || void 0 === PP ? void 0 : PP.name) && "number" === typeof(null === PP || void 0 === PP ? void 0 : PP.amount))).slice(0, fP).map((PP => {
+        const le = function(ee) {
+          if (!Array.isArray(ee)) return null;
+          const Qe = ee.filter((ee => "string" === typeof(null === ee || void 0 === ee ? void 0 : ee.name) && "number" === typeof(null === ee || void 0 === ee ? void 0 : ee.amount))).slice(0, Me).map((ee => {
             let {
-              name: JP,
-              amount: RP
-            } = PP;
+              name: Qe,
+              amount: je
+            } = ee;
             return {
-              name: JP,
-              amount: RP
+              name: Qe,
+              amount: je
             }
           }));
-          return JP.length > 0 ? JP : null
-        }(JP);
-        if (null === AP) return;
-        RP.e(664).then((() => RP(57544))).then((PP => {
+          return Qe.length > 0 ? Qe : null
+        }(Qe);
+        if (null === le) return;
+        je.e(664).then((() => je(57312))).then((ee => {
           let {
-            openSeasonPassRewardsCreditedPopup: JP
-          } = PP;
-          JP(AP)
-        })).catch((JP => {
-          console.error(`Game message ${PP} failed`, JP)
+            openSeasonPassRewardsCreditedPopup: Qe
+          } = ee;
+          Qe(le)
+        })).catch((Qe => {
+          console.error(`Game message ${ee} failed`, Qe)
         }))
-      } else(0, GP.d)() && Promise.all([RP.e(284), RP.e(346), RP.e(254)]).then((() => RP(45433))).then((PP => {
+      } else(0, ne.d)() && Promise.all([je.e(284), je.e(346), je.e(254)]).then((() => je(45334))).then((ee => {
         let {
-          achievementClientState: RP
-        } = PP;
-        RP.applyServerMessage(JP)
-      })).catch((PP => {
-        console.error("Achievements message failed", PP)
+          achievementClientState: je
+        } = ee;
+        je.applyServerMessage(Qe)
+      })).catch((ee => {
+        console.error("Achievements message failed", ee)
       }));
-      else lP.m.lg("showPetUi", JP);
-      else lP.m.lg("WorldLinkedSchematic", JP);
-      else lP.m.lg("refetchCode")
+      else Ye.i.iK("showPetUi", Qe);
+      else Ye.i.iK("WorldLinkedSchematic", Qe);
+      else Ye.i.iK("refetchCode")
     }
   },
-  40695: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP,
-      i: () => AP,
-      j: () => GP
+  40621: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me,
+      h: () => le,
+      k: () => ne
     });
-    const AP = "Plugin|Achievements",
-      fP = 8,
-      sP = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const le = "Plugin|Achievements",
+      Me = 8,
+      ae = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function SP(PP) {
-      return "object" === typeof PP && null !== PP && !Array.isArray(PP)
+    function Re(ee) {
+      return "object" === typeof ee && null !== ee && !Array.isArray(ee)
     }
 
-    function GP(PP) {
-      return SP(PP) && sP.includes(PP.achKind) ? PP : (console.warn("Ignored a malformed achievements message"), null)
+    function ne(ee) {
+      return Re(ee) && ae.includes(ee.achKind) ? ee : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  11639: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => lP,
-      g: () => SP,
-      k: () => AP
+  11634: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Ye,
+      i: () => Re,
+      l: () => le
     });
-    const AP = "Plugin|RankBenefits|Popup",
-      fP = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      sP = 32,
-      SP = 4e3,
-      GP = 200;
+    const le = "Plugin|RankBenefits|Popup",
+      Me = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      ae = 32,
+      Re = 4e3,
+      ne = 200;
 
-    function lP(PP) {
-      if ("object" !== typeof PP || null === PP) return null;
+    function Ye(ee) {
+      if ("object" !== typeof ee || null === ee) return null;
       const {
-        benefit: JP,
-        titleKey: RP,
-        textKey: AP,
-        params: SP,
-        lapsed: lP,
-        textKeyNoPurchase: wP,
-        details: IP,
-        noteKey: gP,
-        onlyWhereSold: jP,
-        limitLine: vP
-      } = PP;
-      if (yP = JP, !fP.includes(yP) || "string" !== typeof RP || "string" !== typeof AP || "boolean" !== typeof lP) return null;
-      var yP;
-      const zP = {};
-      if ("object" === typeof SP && null !== SP)
-        for (const [fP, sP] of Object.entries(SP)) "string" !== typeof sP && "number" !== typeof sP || (zP[fP] = sP);
-      const pP = Array.isArray(IP) ? IP.filter((PP => "string" === typeof PP)).slice(0, sP) : [];
+        benefit: Qe,
+        titleKey: je,
+        textKey: le,
+        params: Re,
+        lapsed: Ye,
+        textKeyNoPurchase: re,
+        details: oe,
+        noteKey: Ke,
+        onlyWhereSold: ie,
+        limitLine: Ae
+      } = ee;
+      if (we = Qe, !Me.includes(we) || "string" !== typeof je || "string" !== typeof le || "boolean" !== typeof Ye) return null;
+      var we;
+      const fe = {};
+      if ("object" === typeof Re && null !== Re)
+        for (const [Me, ae] of Object.entries(Re)) "string" !== typeof ae && "number" !== typeof ae || (fe[Me] = ae);
+      const Ne = Array.isArray(oe) ? oe.filter((ee => "string" === typeof ee)).slice(0, ae) : [];
       return {
-        benefit: JP,
-        titleKey: RP,
-        textKey: AP,
-        params: zP,
-        lapsed: lP,
-        ..."string" === typeof wP ? {
-          textKeyNoPurchase: wP
+        benefit: Qe,
+        titleKey: je,
+        textKey: le,
+        params: fe,
+        lapsed: Ye,
+        ..."string" === typeof re ? {
+          textKeyNoPurchase: re
         } : {},
-        ...pP.length > 0 ? {
-          details: pP
+        ...Ne.length > 0 ? {
+          details: Ne
         } : {},
-        ..."string" === typeof gP ? {
-          noteKey: gP
+        ..."string" === typeof Ke ? {
+          noteKey: Ke
         } : {},
-        ...!0 === jP ? {
-          onlyWhereSold: jP
+        ...!0 === ie ? {
+          onlyWhereSold: ie
         } : {},
-        ..."string" === typeof vP && "" !== vP ? {
-          limitLine: vP.slice(0, GP)
+        ..."string" === typeof Ae && "" !== Ae ? {
+          limitLine: Ae.slice(0, ne)
         } : {}
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,107 +1,107 @@
 export const id = 230;
 export const ids = [230];
 export const modules = {
-  41657: (PP, JP, RP) => {
-    var AP = RP(41661);
+  41573: (ee, Qe, je) => {
+    var le = je(41582);
 
-    function fP(PP) {
-      for (var JP, RP, fP = 0, sP = PP.length, SP = 0; SP < PP.length;) {
-        for (JP = PP[SP], RP = 0; SP < sP && PP[SP] === JP;) ++SP, ++RP;
-        fP += AP.log2(RP) / 7 | 0, fP += AP.log2(JP >>> 0) / 7 | 0, fP += 2
+    function Me(ee) {
+      for (var Qe, je, Me = 0, ae = ee.length, Re = 0; Re < ee.length;) {
+        for (Qe = ee[Re], je = 0; Re < ae && ee[Re] === Qe;) ++Re, ++je;
+        Me += le.log2(je) / 7 | 0, Me += le.log2(Qe >>> 0) / 7 | 0, Me += 2
       }
-      return fP
+      return Me
     }
-    JP.size = fP, JP.encode = function(PP, JP) {
-      JP || (JP = new Uint8Array(fP(PP)));
-      for (var RP, AP, sP = 0, SP = JP.length, GP = 0; GP < PP.length;) {
-        for (RP = PP[GP], AP = 0; GP < PP.length && PP[GP] === RP;) ++GP, ++AP;
-        for (; sP < SP && AP >= 128;) JP[sP++] = 128 + (127 & AP), AP >>>= 7;
-        if (sP >= SP) throw new Error("RLE buffer overflow");
-        for (JP[sP++] = AP, RP >>>= 0; sP < SP && RP >= 128;) JP[sP++] = 128 + (127 & RP), RP >>>= 7;
-        if (sP >= SP) throw new Error("RLE buffer overflow");
-        JP[sP++] = RP
+    Qe.size = Me, Qe.encode = function(ee, Qe) {
+      Qe || (Qe = new Uint8Array(Me(ee)));
+      for (var je, le, ae = 0, Re = Qe.length, ne = 0; ne < ee.length;) {
+        for (je = ee[ne], le = 0; ne < ee.length && ee[ne] === je;) ++ne, ++le;
+        for (; ae < Re && le >= 128;) Qe[ae++] = 128 + (127 & le), le >>>= 7;
+        if (ae >= Re) throw new Error("RLE buffer overflow");
+        for (Qe[ae++] = le, je >>>= 0; ae < Re && je >= 128;) Qe[ae++] = 128 + (127 & je), je >>>= 7;
+        if (ae >= Re) throw new Error("RLE buffer overflow");
+        Qe[ae++] = je
       }
-      return JP
-    }, JP.decode = function(PP, JP) {
-      for (var RP, AP, fP, sP, SP = JP.length, GP = PP.length, lP = 0, wP = 0; wP < GP;) {
-        for (RP = 0, AP = 0; wP < GP && PP[wP] >= 128;) RP += (127 & PP[wP++]) << AP, AP += 7;
-        if (RP += PP[wP++] << AP, wP >= GP) throw new Error("RLE buffer underrun");
-        if (lP + RP > SP) throw new Error("Chunk buffer overflow");
-        for (fP = 0, AP = 0; wP < GP && PP[wP] >= 128;) fP += (127 & PP[wP++]) << AP, AP += 7;
-        if (wP >= GP) throw new Error("RLE buffer underrun");
-        for (fP += PP[wP++] << AP, sP = 0; sP < RP; ++sP) JP[lP++] = fP
+      return Qe
+    }, Qe.decode = function(ee, Qe) {
+      for (var je, le, Me, ae, Re = Qe.length, ne = ee.length, Ye = 0, re = 0; re < ne;) {
+        for (je = 0, le = 0; re < ne && ee[re] >= 128;) je += (127 & ee[re++]) << le, le += 7;
+        if (je += ee[re++] << le, re >= ne) throw new Error("RLE buffer underrun");
+        if (Ye + je > Re) throw new Error("Chunk buffer overflow");
+        for (Me = 0, le = 0; re < ne && ee[re] >= 128;) Me += (127 & ee[re++]) << le, le += 7;
+        if (re >= ne) throw new Error("RLE buffer underrun");
+        for (Me += ee[re++] << le, ae = 0; ae < je; ++ae) Qe[Ye++] = Me
       }
-      return JP
+      return Qe
     }
   },
-  41661: (PP, JP) => {
-    function RP(PP) {
-      var JP = 32;
-      return (PP &= -PP) && JP--, 65535 & PP && (JP -= 16), 16711935 & PP && (JP -= 8), 252645135 & PP && (JP -= 4), 858993459 & PP && (JP -= 2), 1431655765 & PP && (JP -= 1), JP
+  41582: (ee, Qe) => {
+    function je(ee) {
+      var Qe = 32;
+      return (ee &= -ee) && Qe--, 65535 & ee && (Qe -= 16), 16711935 & ee && (Qe -= 8), 252645135 & ee && (Qe -= 4), 858993459 & ee && (Qe -= 2), 1431655765 & ee && (Qe -= 1), Qe
     }
-    JP.INT_BITS = 32, JP.INT_MAX = 2147483647, JP.INT_MIN = -1 << 31, JP.sign = function(PP) {
-      return (PP > 0) - (PP < 0)
-    }, JP.abs = function(PP) {
-      var JP = PP >> 31;
-      return (PP ^ JP) - JP
-    }, JP.min = function(PP, JP) {
-      return JP ^ (PP ^ JP) & -(PP < JP)
-    }, JP.max = function(PP, JP) {
-      return PP ^ (PP ^ JP) & -(PP < JP)
-    }, JP.isPow2 = function(PP) {
-      return !(PP & PP - 1) && !!PP
-    }, JP.log2 = function(PP) {
-      var JP, RP;
-      return JP = (PP > 65535) << 4, JP |= RP = ((PP >>>= JP) > 255) << 3, JP |= RP = ((PP >>>= RP) > 15) << 2, (JP |= RP = ((PP >>>= RP) > 3) << 1) | (PP >>>= RP) >> 1
-    }, JP.log10 = function(PP) {
-      return PP >= 1e9 ? 9 : PP >= 1e8 ? 8 : PP >= 1e7 ? 7 : PP >= 1e6 ? 6 : PP >= 1e5 ? 5 : PP >= 1e4 ? 4 : PP >= 1e3 ? 3 : PP >= 100 ? 2 : PP >= 10 ? 1 : 0
-    }, JP.popCount = function(PP) {
-      return 16843009 * ((PP = (858993459 & (PP -= PP >>> 1 & 1431655765)) + (PP >>> 2 & 858993459)) + (PP >>> 4) & 252645135) >>> 24
-    }, JP.countTrailingZeros = RP, JP.nextPow2 = function(PP) {
-      return PP += 0 === PP, --PP, PP |= PP >>> 1, PP |= PP >>> 2, PP |= PP >>> 4, PP |= PP >>> 8, (PP |= PP >>> 16) + 1
-    }, JP.prevPow2 = function(PP) {
-      return PP |= PP >>> 1, PP |= PP >>> 2, PP |= PP >>> 4, PP |= PP >>> 8, (PP |= PP >>> 16) - (PP >>> 1)
-    }, JP.parity = function(PP) {
-      return PP ^= PP >>> 16, PP ^= PP >>> 8, PP ^= PP >>> 4, 27030 >>> (PP &= 15) & 1
+    Qe.INT_BITS = 32, Qe.INT_MAX = 2147483647, Qe.INT_MIN = -1 << 31, Qe.sign = function(ee) {
+      return (ee > 0) - (ee < 0)
+    }, Qe.abs = function(ee) {
+      var Qe = ee >> 31;
+      return (ee ^ Qe) - Qe
+    }, Qe.min = function(ee, Qe) {
+      return Qe ^ (ee ^ Qe) & -(ee < Qe)
+    }, Qe.max = function(ee, Qe) {
+      return ee ^ (ee ^ Qe) & -(ee < Qe)
+    }, Qe.isPow2 = function(ee) {
+      return !(ee & ee - 1) && !!ee
+    }, Qe.log2 = function(ee) {
+      var Qe, je;
+      return Qe = (ee > 65535) << 4, Qe |= je = ((ee >>>= Qe) > 255) << 3, Qe |= je = ((ee >>>= je) > 15) << 2, (Qe |= je = ((ee >>>= je) > 3) << 1) | (ee >>>= je) >> 1
+    }, Qe.log10 = function(ee) {
+      return ee >= 1e9 ? 9 : ee >= 1e8 ? 8 : ee >= 1e7 ? 7 : ee >= 1e6 ? 6 : ee >= 1e5 ? 5 : ee >= 1e4 ? 4 : ee >= 1e3 ? 3 : ee >= 100 ? 2 : ee >= 10 ? 1 : 0
+    }, Qe.popCount = function(ee) {
+      return 16843009 * ((ee = (858993459 & (ee -= ee >>> 1 & 1431655765)) + (ee >>> 2 & 858993459)) + (ee >>> 4) & 252645135) >>> 24
+    }, Qe.countTrailingZeros = je, Qe.nextPow2 = function(ee) {
+      return ee += 0 === ee, --ee, ee |= ee >>> 1, ee |= ee >>> 2, ee |= ee >>> 4, ee |= ee >>> 8, (ee |= ee >>> 16) + 1
+    }, Qe.prevPow2 = function(ee) {
+      return ee |= ee >>> 1, ee |= ee >>> 2, ee |= ee >>> 4, ee |= ee >>> 8, (ee |= ee >>> 16) - (ee >>> 1)
+    }, Qe.parity = function(ee) {
+      return ee ^= ee >>> 16, ee ^= ee >>> 8, ee ^= ee >>> 4, 27030 >>> (ee &= 15) & 1
     };
-    var AP = new Array(256);
-    ! function(PP) {
-      for (var JP = 0; JP < 256; ++JP) {
-        var RP = JP,
-          AP = JP,
-          fP = 7;
-        for (RP >>>= 1; RP; RP >>>= 1) AP <<= 1, AP |= 1 & RP, --fP;
-        PP[JP] = AP << fP & 255
+    var le = new Array(256);
+    ! function(ee) {
+      for (var Qe = 0; Qe < 256; ++Qe) {
+        var je = Qe,
+          le = Qe,
+          Me = 7;
+        for (je >>>= 1; je; je >>>= 1) le <<= 1, le |= 1 & je, --Me;
+        ee[Qe] = le << Me & 255
       }
-    }(AP), JP.reverse = function(PP) {
-      return AP[255 & PP] << 24 | AP[PP >>> 8 & 255] << 16 | AP[PP >>> 16 & 255] << 8 | AP[PP >>> 24 & 255]
-    }, JP.interleave2 = function(PP, JP) {
-      return (PP = 1431655765 & ((PP = 858993459 & ((PP = 252645135 & ((PP = 16711935 & ((PP &= 65535) | PP << 8)) | PP << 4)) | PP << 2)) | PP << 1)) | (JP = 1431655765 & ((JP = 858993459 & ((JP = 252645135 & ((JP = 16711935 & ((JP &= 65535) | JP << 8)) | JP << 4)) | JP << 2)) | JP << 1)) << 1
-    }, JP.deinterleave2 = function(PP, JP) {
-      return (PP = 65535 & ((PP = 16711935 & ((PP = 252645135 & ((PP = 858993459 & ((PP = PP >>> JP & 1431655765) | PP >>> 1)) | PP >>> 2)) | PP >>> 4)) | PP >>> 16)) << 16 >> 16
-    }, JP.interleave3 = function(PP, JP, RP) {
-      return PP = 1227133513 & ((PP = 3272356035 & ((PP = 251719695 & ((PP = 4278190335 & ((PP &= 1023) | PP << 16)) | PP << 8)) | PP << 4)) | PP << 2), (PP |= (JP = 1227133513 & ((JP = 3272356035 & ((JP = 251719695 & ((JP = 4278190335 & ((JP &= 1023) | JP << 16)) | JP << 8)) | JP << 4)) | JP << 2)) << 1) | (RP = 1227133513 & ((RP = 3272356035 & ((RP = 251719695 & ((RP = 4278190335 & ((RP &= 1023) | RP << 16)) | RP << 8)) | RP << 4)) | RP << 2)) << 2
-    }, JP.deinterleave3 = function(PP, JP) {
-      return (PP = 1023 & ((PP = 4278190335 & ((PP = 251719695 & ((PP = 3272356035 & ((PP = PP >>> JP & 1227133513) | PP >>> 2)) | PP >>> 4)) | PP >>> 8)) | PP >>> 16)) << 22 >> 22
-    }, JP.nextCombination = function(PP) {
-      var JP = PP | PP - 1;
-      return JP + 1 | (~JP & -~JP) - 1 >>> RP(PP) + 1
+    }(le), Qe.reverse = function(ee) {
+      return le[255 & ee] << 24 | le[ee >>> 8 & 255] << 16 | le[ee >>> 16 & 255] << 8 | le[ee >>> 24 & 255]
+    }, Qe.interleave2 = function(ee, Qe) {
+      return (ee = 1431655765 & ((ee = 858993459 & ((ee = 252645135 & ((ee = 16711935 & ((ee &= 65535) | ee << 8)) | ee << 4)) | ee << 2)) | ee << 1)) | (Qe = 1431655765 & ((Qe = 858993459 & ((Qe = 252645135 & ((Qe = 16711935 & ((Qe &= 65535) | Qe << 8)) | Qe << 4)) | Qe << 2)) | Qe << 1)) << 1
+    }, Qe.deinterleave2 = function(ee, Qe) {
+      return (ee = 65535 & ((ee = 16711935 & ((ee = 252645135 & ((ee = 858993459 & ((ee = ee >>> Qe & 1431655765) | ee >>> 1)) | ee >>> 2)) | ee >>> 4)) | ee >>> 16)) << 16 >> 16
+    }, Qe.interleave3 = function(ee, Qe, je) {
+      return ee = 1227133513 & ((ee = 3272356035 & ((ee = 251719695 & ((ee = 4278190335 & ((ee &= 1023) | ee << 16)) | ee << 8)) | ee << 4)) | ee << 2), (ee |= (Qe = 1227133513 & ((Qe = 3272356035 & ((Qe = 251719695 & ((Qe = 4278190335 & ((Qe &= 1023) | Qe << 16)) | Qe << 8)) | Qe << 4)) | Qe << 2)) << 1) | (je = 1227133513 & ((je = 3272356035 & ((je = 251719695 & ((je = 4278190335 & ((je &= 1023) | je << 16)) | je << 8)) | je << 4)) | je << 2)) << 2
+    }, Qe.deinterleave3 = function(ee, Qe) {
+      return (ee = 1023 & ((ee = 4278190335 & ((ee = 251719695 & ((ee = 3272356035 & ((ee = ee >>> Qe & 1227133513) | ee >>> 2)) | ee >>> 4)) | ee >>> 8)) | ee >>> 16)) << 22 >> 22
+    }, Qe.nextCombination = function(ee) {
+      var Qe = ee | ee - 1;
+      return Qe + 1 | (~Qe & -~Qe) - 1 >>> je(ee) + 1
     }
   },
-  44369: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      emptyColumnHeight: () => HP,
-      loadHeatmapSchematic: () => ZP,
-      readSchematicBlocks: () => nP
+  44242: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      emptyColumnHeight: () => pe,
+      loadHeatmapSchematic: () => ce,
+      readSchematicBlocks: () => ve
     });
-    var AP = RP(3135),
-      fP = RP.n(AP),
-      sP = RP(3082),
-      SP = RP(41657),
-      GP = RP(898),
-      lP = RP(11649),
-      wP = RP(43649);
-    const IP = [{
+    var le = je(3086),
+      Me = je.n(le),
+      ae = je(3054),
+      Re = je(41573),
+      ne = je(862),
+      Ye = je(11649),
+      re = je(43603);
+    const oe = [{
         name: "x",
         type: "int"
       }, {
@@ -111,20 +111,20 @@ export const modules = {
         name: "z",
         type: "int"
       }],
-      gP = [{
+      Ke = [{
         name: "name",
         type: "string"
       }, {
         name: "startOffset",
         type: {
           type: "record",
-          fields: IP
+          fields: oe
         }
       }, {
         name: "dimensions",
         type: {
           type: "record",
-          fields: IP
+          fields: oe
         }
       }, {
         name: "chunkData",
@@ -132,26 +132,26 @@ export const modules = {
           type: "array",
           items: {
             type: "record",
-            fields: [...IP, {
+            fields: [...oe, {
               name: "rle",
               type: "bytes"
             }]
           }
         }
       }],
-      jP = fP().Type.forSchema({
+      ie = Me().Type.forSchema({
         type: "record",
-        fields: gP
+        fields: Ke
       }),
-      vP = fP().Type.forSchema({
+      Ae = Me().Type.forSchema({
         type: "record",
-        fields: [...gP, {
+        fields: [...Ke, {
           name: "blockData",
           type: {
             type: "array",
             items: {
               type: "record",
-              fields: [...IP, {
+              fields: [...oe, {
                 name: "data",
                 type: "bytes"
               }]
@@ -161,222 +161,222 @@ export const modules = {
           name: "pasteOffset",
           type: {
             type: "record",
-            fields: IP
+            fields: oe
           }
         }]
       }),
-      yP = 2,
-      zP = 6,
-      pP = 16,
-      xP = 4096,
-      LP = GP.d.hg,
-      HP = -2147483648;
-    async function ZP(PP) {
-      const JP = await (0, wP.d)(),
-        RP = await nP(new Uint8Array(await PP.arrayBuffer()), (PP => JP.get(PP)));
+      we = 2,
+      fe = 6,
+      Ne = 16,
+      Pe = 4096,
+      me = ne.h.tK,
+      pe = -2147483648;
+    async function ce(ee) {
+      const Qe = await (0, re.b)(),
+        je = await ve(new Uint8Array(await ee.arrayBuffer()), (ee => Qe.get(ee)));
       return {
-        surface: RP.surface,
-        topDown: TP(RP.columnTops)
+        surface: je.surface,
+        topDown: he(je.columnTops)
       }
     }
-    async function nP(PP, JP) {
-      var RP;
-      if (PP.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const AP = new DataView(PP.buffer, PP.byteOffset, PP.byteLength).getUint32(0, !0);
-      if (AP > zP) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const fP = (AP >= yP ? vP : jP).decode(sP.Ig.from(PP.subarray(4)), 0).value;
-      if (!fP) throw new Error("The file isn't a schematic.");
-      if (0 === fP.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const GP = null !== (RP = fP.pasteOffset) && void 0 !== RP ? RP : {
+    async function ve(ee, Qe) {
+      var je;
+      if (ee.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const le = new DataView(ee.buffer, ee.byteOffset, ee.byteLength).getUint32(0, !0);
+      if (le > fe) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const Me = (le >= we ? Ae : ie).decode(ae.AK.from(ee.subarray(4)), 0).value;
+      if (!Me) throw new Error("The file isn't a schematic.");
+      if (0 === Me.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const ne = null !== (je = Me.pasteOffset) && void 0 !== je ? je : {
           x: 0,
           y: 0,
           z: 0
         },
-        lP = [GP.x, GP.y, GP.z].map((PP => Math.floor(PP / LP))),
-        wP = fP.chunkData.map((PP => ({
-          x: PP.x + lP[0],
-          y: PP.y + lP[1],
-          z: PP.z + lP[2],
-          rle: PP.rle
+        Ye = [ne.x, ne.y, ne.z].map((ee => Math.floor(ee / me))),
+        re = Me.chunkData.map((ee => ({
+          x: ee.x + Ye[0],
+          y: ee.y + Ye[1],
+          z: ee.z + Ye[2],
+          rle: ee.rle
         }))),
-        IP = new Map;
-      for (const [sP, jP] of wP.entries()) {
-        const PP = new Uint16Array(LP ** 3);
-        SP.decode(jP.rle, PP), IP.set(`${jP.x},${jP.y},${jP.z}`, PP), sP % pP === pP - 1 && await hP()
+        oe = new Map;
+      for (const [ae, ie] of re.entries()) {
+        const ee = new Uint16Array(me ** 3);
+        Re.decode(ie.rle, ee), oe.set(`${ie.x},${ie.y},${ie.z}`, ee), ae % Ne === Ne - 1 && await Ge()
       }
-      const gP = (PP, JP, RP) => PP * LP * LP + JP * LP + RP,
-        xP = (PP, JP, RP) => {
-          var AP, fP;
-          const sP = Math.floor(PP / LP),
-            SP = Math.floor(JP / LP),
-            GP = Math.floor(RP / LP);
-          return null !== (AP = null === (fP = IP.get(`${sP},${SP},${GP}`)) || void 0 === fP ? void 0 : fP[gP(PP - sP * LP, JP - SP * LP, RP - GP * LP)]) && void 0 !== AP ? AP : 0
+      const Ke = (ee, Qe, je) => ee * me * me + Qe * me + je,
+        Pe = (ee, Qe, je) => {
+          var le, Me;
+          const ae = Math.floor(ee / me),
+            Re = Math.floor(Qe / me),
+            ne = Math.floor(je / me);
+          return null !== (le = null === (Me = oe.get(`${ae},${Re},${ne}`)) || void 0 === Me ? void 0 : Me[Ke(ee - ae * me, Qe - Re * me, je - ne * me)]) && void 0 !== le ? le : 0
         },
-        ZP = new Map,
-        nP = [],
-        TP = [];
-      for (const [sP, SP] of wP.entries()) {
-        const PP = IP.get(`${SP.x},${SP.y},${SP.z}`),
-          RP = [SP.x * LP, SP.y * LP, SP.z * LP],
-          AP = (JP, AP, fP) => JP < 0 || AP < 0 || fP < 0 || JP >= LP || AP >= LP || fP >= LP ? xP(RP[0] + JP, RP[1] + AP, RP[2] + fP) : PP[gP(JP, AP, fP)],
-          fP = `${SP.x},${SP.z}`;
-        let GP = ZP.get(fP);
-        void 0 === GP && (GP = {
-          chunkX: SP.x,
-          chunkZ: SP.z,
-          heights: new Int32Array(LP * LP).fill(HP),
-          colours: new Uint8Array(LP * LP * 3)
-        }, ZP.set(fP, GP));
-        for (let sP = 0; sP < LP; sP++)
-          for (let fP = 0; fP < LP; fP++)
-            for (let SP = 0; SP < LP; SP++) {
-              const lP = PP[gP(sP, fP, SP)];
-              if (0 === lP) continue;
-              const wP = RP[0] + sP,
-                IP = RP[1] + fP,
-                jP = RP[2] + SP,
-                vP = JP(lP);
-              if (null === vP) continue;
-              const yP = SP * LP + sP;
-              IP > GP.heights[yP] && (GP.heights[yP] = IP, GP.colours.set(vP, 3 * yP));
-              !DP(lP) && (DP(AP(sP + 1, fP, SP)) || DP(AP(sP - 1, fP, SP)) || DP(AP(sP, fP + 1, SP)) || DP(AP(sP, fP - 1, SP)) || DP(AP(sP, fP, SP + 1)) || DP(AP(sP, fP, SP - 1))) && (nP.push(wP, IP, jP), TP.push(vP[0], vP[1], vP[2]))
+        ce = new Map,
+        ve = [],
+        he = [];
+      for (const [ae, Re] of re.entries()) {
+        const ee = oe.get(`${Re.x},${Re.y},${Re.z}`),
+          je = [Re.x * me, Re.y * me, Re.z * me],
+          le = (Qe, le, Me) => Qe < 0 || le < 0 || Me < 0 || Qe >= me || le >= me || Me >= me ? Pe(je[0] + Qe, je[1] + le, je[2] + Me) : ee[Ke(Qe, le, Me)],
+          Me = `${Re.x},${Re.z}`;
+        let ne = ce.get(Me);
+        void 0 === ne && (ne = {
+          chunkX: Re.x,
+          chunkZ: Re.z,
+          heights: new Int32Array(me * me).fill(pe),
+          colours: new Uint8Array(me * me * 3)
+        }, ce.set(Me, ne));
+        for (let ae = 0; ae < me; ae++)
+          for (let Me = 0; Me < me; Me++)
+            for (let Re = 0; Re < me; Re++) {
+              const Ye = ee[Ke(ae, Me, Re)];
+              if (0 === Ye) continue;
+              const re = je[0] + ae,
+                oe = je[1] + Me,
+                ie = je[2] + Re,
+                Ae = Qe(Ye);
+              if (null === Ae) continue;
+              const we = Re * me + ae;
+              oe > ne.heights[we] && (ne.heights[we] = oe, ne.colours.set(Ae, 3 * we));
+              !Se(Ye) && (Se(le(ae + 1, Me, Re)) || Se(le(ae - 1, Me, Re)) || Se(le(ae, Me + 1, Re)) || Se(le(ae, Me - 1, Re)) || Se(le(ae, Me, Re + 1)) || Se(le(ae, Me, Re - 1))) && (ve.push(re, oe, ie), he.push(Ae[0], Ae[1], Ae[2]))
             }
-        sP % pP === pP - 1 && await hP()
+        ae % Ne === Ne - 1 && await Ge()
       }
-      if (0 === nP.length) throw new Error("The schematic has no blocks in it.");
+      if (0 === ve.length) throw new Error("The schematic has no blocks in it.");
       return {
-        name: fP.name,
+        name: Me.name,
         surface: {
-          positions: Int32Array.from(nP),
-          colours: Uint8Array.from(TP),
-          count: nP.length / 3
+          positions: Int32Array.from(ve),
+          colours: Uint8Array.from(he),
+          count: ve.length / 3
         },
-        columnTops: [...ZP.values()]
+        columnTops: [...ce.values()]
       }
     }
 
-    function DP(PP) {
-      if (0 === PP) return !0;
-      const JP = lP.f[PP];
-      return void 0 === JP || JP.Tv || JP.transTex || !1 === JP.solid
+    function Se(ee) {
+      if (0 === ee) return !0;
+      const Qe = Ye.l[ee];
+      return void 0 === Qe || Qe.HA || Qe.transTex || !1 === Qe.solid
     }
 
-    function TP(PP) {
-      let JP = 1 / 0,
-        RP = -1 / 0,
-        AP = 1 / 0,
-        fP = -1 / 0;
+    function he(ee) {
+      let Qe = 1 / 0,
+        je = -1 / 0,
+        le = 1 / 0,
+        Me = -1 / 0;
       for (const {
-          chunkX: yP,
-          chunkZ: zP,
-          heights: pP
+          chunkX: we,
+          chunkZ: fe,
+          heights: Ne
         }
-        of PP) pP.forEach(((PP, sP) => {
-        if (PP === HP) return;
-        const SP = yP * LP + sP % LP,
-          GP = zP * LP + Math.floor(sP / LP);
-        JP = Math.min(JP, SP), RP = Math.max(RP, SP), AP = Math.min(AP, GP), fP = Math.max(fP, GP)
+        of ee) Ne.forEach(((ee, ae) => {
+        if (ee === pe) return;
+        const Re = we * me + ae % me,
+          ne = fe * me + Math.floor(ae / me);
+        Qe = Math.min(Qe, Re), je = Math.max(je, Re), le = Math.min(le, ne), Me = Math.max(Me, ne)
       }));
-      const sP = RP - JP + 1,
-        SP = fP - AP + 1,
-        GP = Math.max(1, Math.ceil(sP / xP), Math.ceil(SP / xP)),
-        lP = Math.ceil(sP / GP),
-        wP = Math.ceil(SP / GP),
-        IP = document.createElement("canvas");
-      IP.width = lP, IP.height = wP;
-      const gP = IP.getContext("2d");
-      if (!gP) throw new Error("Couldn't draw the schematic from above.");
-      const jP = gP.createImageData(lP, wP),
-        vP = new Int32Array(lP * wP).fill(HP);
+      const ae = je - Qe + 1,
+        Re = Me - le + 1,
+        ne = Math.max(1, Math.ceil(ae / Pe), Math.ceil(Re / Pe)),
+        Ye = Math.ceil(ae / ne),
+        re = Math.ceil(Re / ne),
+        oe = document.createElement("canvas");
+      oe.width = Ye, oe.height = re;
+      const Ke = oe.getContext("2d");
+      if (!Ke) throw new Error("Couldn't draw the schematic from above.");
+      const ie = Ke.createImageData(Ye, re),
+        Ae = new Int32Array(Ye * re).fill(pe);
       for (const {
-          chunkX: yP,
-          chunkZ: zP,
-          heights: pP,
-          colours: xP
+          chunkX: we,
+          chunkZ: fe,
+          heights: Ne,
+          colours: Pe
         }
-        of PP) pP.forEach(((PP, JP) => {
-        const fP = yP * LP + JP % LP,
-          sP = zP * LP + Math.floor(JP / LP),
-          SP = Math.floor((sP - AP) / GP) * lP + Math.floor((RP - fP) / GP);
-        PP === HP || PP <= vP[SP] || (vP[SP] = PP, jP.data.set(xP.subarray(3 * JP, 3 * JP + 3), 4 * SP), jP.data[4 * SP + 3] = 255)
+        of ee) Ne.forEach(((ee, Qe) => {
+        const Me = we * me + Qe % me,
+          ae = fe * me + Math.floor(Qe / me),
+          Re = Math.floor((ae - le) / ne) * Ye + Math.floor((je - Me) / ne);
+        ee === pe || ee <= Ae[Re] || (Ae[Re] = ee, ie.data.set(Pe.subarray(3 * Qe, 3 * Qe + 3), 4 * Re), ie.data[4 * Re + 3] = 255)
       }));
-      return gP.putImageData(jP, 0, 0), {
-        maxX: RP,
-        minZ: AP,
-        width: lP * GP,
-        depth: wP * GP,
-        canvas: IP
+      return Ke.putImageData(ie, 0, 0), {
+        maxX: je,
+        minZ: le,
+        width: Ye * ne,
+        depth: re * ne,
+        canvas: oe
       }
     }
 
-    function hP() {
-      return new Promise((PP => {
-        setTimeout(PP, 0)
+    function Ge() {
+      return new Promise((ee => {
+        setTimeout(ee, 0)
       }))
     }
   },
-  43649: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => fP
+  43603: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Me
     });
-    var AP = RP(43656);
-    async function fP() {
+    var le = je(43612);
+    async function Me() {
       const {
-        averageColors: PP
-      } = await RP.e(263).then((() => RP(37343)));
-      return new AP.e(PP)
+        averageColors: ee
+      } = await je.e(263).then((() => je(37348)));
+      return new le.c(ee)
     }
   },
-  43656: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      g: () => SP
+  43612: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ne,
+      d: () => Re
     });
-    var AP = RP(11649);
-    const fP = {
+    var le = je(11649);
+    const Me = {
         Water: [63, 118, 228],
         Lava: [232, 110, 30]
       },
-      sP = [150, 150, 150],
-      SP = -2147483648;
-    class GP {
-      constructor(PP) {
-        this.averages = PP, this.byId = new Map
+      ae = [150, 150, 150],
+      Re = -2147483648;
+    class ne {
+      constructor(ee) {
+        this.averages = ee, this.byId = new Map
       }
-      get(PP) {
-        var JP, RP, SP, GP, lP;
-        const wP = this.byId.get(PP);
-        if (void 0 !== wP) return wP;
-        const IP = null !== (JP = null === (RP = AP.f[PP]) || void 0 === RP ? void 0 : RP.name) && void 0 !== JP ? JP : "",
-          gP = IP.split("|")[0],
-          jP = null !== (SP = this.averages[IP]) && void 0 !== SP ? SP : this.averages[gP],
-          vP = null !== (GP = null !== (lP = null === jP || void 0 === jP ? void 0 : jP[0]) && void 0 !== lP ? lP : fP[gP]) && void 0 !== GP ? GP : 0 === (null === jP || void 0 === jP ? void 0 : jP.length) ? null : sP;
-        return this.byId.set(PP, vP), vP
+      get(ee) {
+        var Qe, je, Re, ne, Ye;
+        const re = this.byId.get(ee);
+        if (void 0 !== re) return re;
+        const oe = null !== (Qe = null === (je = le.l[ee]) || void 0 === je ? void 0 : je.name) && void 0 !== Qe ? Qe : "",
+          Ke = oe.split("|")[0],
+          ie = null !== (Re = this.averages[oe]) && void 0 !== Re ? Re : this.averages[Ke],
+          Ae = null !== (ne = null !== (Ye = null === ie || void 0 === ie ? void 0 : ie[0]) && void 0 !== Ye ? Ye : Me[Ke]) && void 0 !== ne ? ne : 0 === (null === ie || void 0 === ie ? void 0 : ie.length) ? null : ae;
+        return this.byId.set(ee, Ae), Ae
       }
       getDrawnIds() {
-        const PP = new Uint8Array(65536);
-        for (let JP = 1; JP < 65536; JP++) void 0 !== AP.f[JP] && null !== this.get(JP) && (PP[JP] = 1);
-        return PP
+        const ee = new Uint8Array(65536);
+        for (let Qe = 1; Qe < 65536; Qe++) void 0 !== le.l[Qe] && null !== this.get(Qe) && (ee[Qe] = 1);
+        return ee
       }
-      drawPixel(PP, JP, RP, AP, fP, sP) {
-        const GP = function(PP, JP, RP) {
-            const AP = PP - JP + (PP - RP);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * AP))
-          }(AP, fP === SP ? AP : fP, sP === SP ? AP : sP),
-          lP = this.get(RP);
-        PP[JP] = lP[0] * GP, PP[JP + 1] = lP[1] * GP, PP[JP + 2] = lP[2] * GP, PP[JP + 3] = 255
+      drawPixel(ee, Qe, je, le, Me, ae) {
+        const ne = function(ee, Qe, je) {
+            const le = ee - Qe + (ee - je);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * le))
+          }(le, Me === Re ? le : Me, ae === Re ? le : ae),
+          Ye = this.get(je);
+        ee[Qe] = Ye[0] * ne, ee[Qe + 1] = Ye[1] * ne, ee[Qe + 2] = Ye[2] * ne, ee[Qe + 3] = 255
       }
     }
   },
-  11763: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP,
-      i: () => sP
+  11753: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me,
+      f: () => ae
     });
-    var AP = RP(11693);
-    const fP = "Air",
-      sP = Object.freeze(new AP.f(fP, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var le = je(11682);
+    const Me = "Air",
+      ae = Object.freeze(new le.d(Me, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

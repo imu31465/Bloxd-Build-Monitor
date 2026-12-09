@@ -1,30 +1,30 @@
 export const id = 63;
 export const ids = [63];
 export const modules = {
-  6676: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => IP
+  6644: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => oe
     });
-    var AP = RP(16),
-      fP = RP(23),
-      sP = RP(1548),
-      SP = RP(4492);
-    const GP = 3e4,
-      lP = 1e3;
+    var le = je(20),
+      Me = je(28),
+      ae = je(1521),
+      Re = je(4462);
+    const ne = 3e4,
+      Ye = 1e3;
 
-    function wP() {
-      return "visible" === document.visibilityState && "inGame" === AP.e.get("gameState") && (0, sP.r)()
+    function re() {
+      return "visible" === document.visibilityState && "inGame" === le.d.get("gameState") && (0, ae.s)()
     }
 
-    function IP(PP, JP) {
-      (0, SP.k)() || function(PP, JP, RP) {
-        let AP = 0;
-        const fP = setInterval((() => {
-          JP() && (AP += lP, AP >= PP && (clearInterval(fP), RP()))
-        }), lP)
-      }(GP, wP, (() => {
-        JP().then((() => {
-          PP(`saved for the player after ${GP/1e3} s of play`), (0, SP.z)(), fP.m.lg("chat", {
+    function oe(ee, Qe) {
+      (0, Re.z)() || function(ee, Qe, je) {
+        let le = 0;
+        const Me = setInterval((() => {
+          Qe() && (le += Ye, le >= ee && (clearInterval(Me), je()))
+        }), Ye)
+      }(ne, re, (() => {
+        Qe().then((() => {
+          ee(`saved for the player after ${ne/1e3} s of play`), (0, Re.L)(), Me.i.iK("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -36,462 +36,462 @@ export const modules = {
       }))
     }
   },
-  6671: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      installRenderDebug: () => eJ,
-      renderDebugPlayable: () => KJ,
-      startRenderDebug: () => dJ,
-      waitForDraw: () => BJ
+  6637: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      installRenderDebug: () => HQ,
+      renderDebugPlayable: () => bQ,
+      startRenderDebug: () => sQ,
+      waitForDraw: () => dQ
     });
-    var AP = RP(2279),
-      fP = RP(6676),
-      sP = RP(4492);
-    const SP = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
+    var le = je(2235),
+      Me = je(6644),
+      ae = je(4462);
+    const Re = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
 
-    function GP(PP) {
-      return 7 & PP
+    function ne(ee) {
+      return 7 & ee
     }
 
-    function lP(PP) {
-      return PP >>> 11 & 1
+    function Ye(ee) {
+      return ee >>> 11 & 1
     }
 
-    function wP(PP) {
-      return [1 + (PP >>> 18 & 63), 1 + (PP >>> 24 & 63)]
+    function re(ee) {
+      return [1 + (ee >>> 18 & 63), 1 + (ee >>> 24 & 63)]
     }
 
-    function IP(PP, JP) {
-      const [RP, , AP] = PP, fP = GP(AP), sP = function(PP, JP, RP) {
-        return JP + (1 === (22 >>> PP & 1) ? 4 - RP : RP) & 3
-      }(fP, lP(AP), JP), SP = fP >>> 1, [IP, gP] = wP(RP), jP = 1 === sP || 2 === sP ? IP : 0, vP = sP >= 2 ? gP : 0, yP = [63 & RP, RP >>> 6 & 63, RP >>> 12 & 63];
-      return yP[2 === SP ? 0 : 2] += jP, yP[1 === SP ? 0 : 1] += vP, yP[1] += function(PP, JP, RP) {
-        if (PP >>> 21 & 1) return 0;
-        const AP = JP >>> 1 !== 1;
-        return (AP ? RP >= 2 : 2 === JP) ? -(PP >>> 12 & 15) / 16 : AP ? (PP >>> 24 & 15) / 16 : 0
-      }(AP, fP, sP), yP
+    function oe(ee, Qe) {
+      const [je, , le] = ee, Me = ne(le), ae = function(ee, Qe, je) {
+        return Qe + (1 === (22 >>> ee & 1) ? 4 - je : je) & 3
+      }(Me, Ye(le), Qe), Re = Me >>> 1, [oe, Ke] = re(je), ie = 1 === ae || 2 === ae ? oe : 0, Ae = ae >= 2 ? Ke : 0, we = [63 & je, je >>> 6 & 63, je >>> 12 & 63];
+      return we[2 === Re ? 0 : 2] += ie, we[1 === Re ? 0 : 1] += Ae, we[1] += function(ee, Qe, je) {
+        if (ee >>> 21 & 1) return 0;
+        const le = Qe >>> 1 !== 1;
+        return (le ? je >= 2 : 2 === Qe) ? -(ee >>> 12 & 15) / 16 : le ? (ee >>> 24 & 15) / 16 : 0
+      }(le, Me, ae), we
     }
 
-    function gP(PP) {
-      const JP = Math.max(...wP(PP[0]));
-      return 1 === JP ? "1" : JP <= 4 ? "2-4" : JP <= 16 ? "5-16" : "17-64"
+    function Ke(ee) {
+      const Qe = Math.max(...re(ee[0]));
+      return 1 === Qe ? "1" : Qe <= 4 ? "2-4" : Qe <= 16 ? "5-16" : "17-64"
     }
-    const jP = 16;
+    const ie = 16;
 
-    function vP(PP) {
-      let JP = 2166136261;
-      for (let RP = 0; RP < PP.length; RP++) JP = Math.imul(JP ^ PP[RP], 16777619);
-      return JP >>> 0
+    function Ae(ee) {
+      let Qe = 2166136261;
+      for (let je = 0; je < ee.length; je++) Qe = Math.imul(Qe ^ ee[je], 16777619);
+      return Qe >>> 0
     }
 
-    function yP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
-      const AP = Math.max(0, JP - RP),
-        fP = Math.min(PP.length, JP + RP),
-        sP = [];
-      for (let SP = AP; SP < fP; SP++) {
-        const RP = PP[SP].toString(16).padStart(2, "0");
-        sP.push(SP === JP ? `[${RP}]` : RP)
+    function we(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
+      const le = Math.max(0, Qe - je),
+        Me = Math.min(ee.length, Qe + je),
+        ae = [];
+      for (let Re = le; Re < Me; Re++) {
+        const je = ee[Re].toString(16).padStart(2, "0");
+        ae.push(Re === Qe ? `[${je}]` : je)
       }
-      return sP.join(" ")
+      return ae.join(" ")
     }
-    var zP = RP(6679);
-    class pP {
-      constructor(PP, JP) {
-        this.print = PP, this.now = JP, this.shown = 0, this.held = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.jg = [], this.dropped = 0
+    var fe = je(6652);
+    class Ne {
+      constructor(ee, Qe) {
+        this.print = ee, this.now = Qe, this.shown = 0, this.held = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.fK = [], this.dropped = 0
       }
-      line(PP) {
-        const JP = this.now();
-        if (JP - this.second >= 1e3 && (this.second = JP, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.held++, void this.store(PP);
-        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${PP} (the last line here: the rest go to bloxdDebug.save())` : PP)
+      line(ee) {
+        const Qe = this.now();
+        if (Qe - this.second >= 1e3 && (this.second = Qe, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.held++, void this.store(ee);
+        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${ee} (the last line here: the rest go to bloxdDebug.save())` : ee)
       }
-      keep(PP) {
-        this.sections++, this.store(PP)
+      keep(ee) {
+        this.sections++, this.store(ee)
       }
-      store(PP) {
-        this.jg.push(`${new Date(Date.now()).toISOString()} ${PP}`), this.jg.length > 2e4 && (this.jg.shift(), this.dropped++)
+      store(ee) {
+        this.fK.push(`${new Date(Date.now()).toISOString()} ${ee}`), this.fK.length > 2e4 && (this.fK.shift(), this.dropped++)
       }
       dump() {
-        return [`${this.shown} lines logged (above); kept here: ${this.held} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.jg].join("\n")
+        return [`${this.shown} lines logged (above); kept here: ${this.held} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.fK].join("\n")
       }
     }
-    let xP = null;
+    let Pe = null;
 
-    function LP() {
-      if (null === xP) {
-        const PP = new pP((PP => {
-          (0, sP.e)("render", PP)
+    function me() {
+      if (null === Pe) {
+        const ee = new Ne((ee => {
+          (0, ae.p)("render", ee)
         }), (() => performance.now()));
-        (0, sP.d)("render", (() => PP.dump())), xP = PP
+        (0, ae.l)("render", (() => ee.dump())), Pe = ee
       }
-      return xP
+      return Pe
     }
 
-    function HP(PP) {
-      LP().line(PP)
+    function pe(ee) {
+      me().line(ee)
     }
 
-    function ZP(PP) {
-      LP().keep(PP)
+    function ce(ee) {
+      me().keep(ee)
     }
 
-    function nP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
-      return PP.length <= JP ? PP : `${PP.slice(0,JP)}... (${PP.length-JP} more characters)`
+    function ve(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
+      return ee.length <= Qe ? ee : `${ee.slice(0,Qe)}... (${ee.length-Qe} more characters)`
     }
 
-    function DP(PP, JP, RP, AP, fP, sP) {
-      const SP = zP.H.pendingCheck;
-      if (null === SP) return;
-      const GP = "undefined" !== typeof WebGL2RenderingContext && PP instanceof WebGL2RenderingContext,
-        lP = {
-          gl: PP,
-          program: RP,
-          call: AP,
-          Dp: fP,
-          instances: sP,
+    function Se(ee, Qe, je, le, Me, ae) {
+      const Re = fe.K.pendingCheck;
+      if (null === Re) return;
+      const ne = "undefined" !== typeof WebGL2RenderingContext && ee instanceof WebGL2RenderingContext,
+        Ye = {
+          gl: ee,
+          program: je,
+          call: le,
+          tN: Me,
+          instances: ae,
           attributes: [],
           group: -1,
           chunk: "",
           pages: []
         };
-      if (SP.draws.push(lP), GP) try {
-        const AP = function(PP) {
-          const JP = [],
-            RP = new Map,
-            AP = Math.min(16, PP.getParameter(zP.i.MAX_VERTEX_ATTRIBS));
-          for (let fP = 0; fP < AP; fP++) {
-            if (!PP.getVertexAttrib(fP, zP.i.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
-            const AP = PP.getVertexAttrib(fP, zP.i.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
-              sP = PP.getVertexAttribOffset(fP, zP.i.VERTEX_ATTRIB_ARRAY_POINTER),
-              SP = PP.getVertexAttrib(fP, zP.i.VERTEX_ATTRIB_ARRAY_STRIDE),
-              GP = PP.getVertexAttrib(fP, zP.i.VERTEX_ATTRIB_ARRAY_SIZE),
-              lP = PP.getVertexAttrib(fP, zP.i.VERTEX_ATTRIB_ARRAY_TYPE),
-              wP = "VERTEX_ATTRIB_ARRAY_INTEGER" in PP && PP.getVertexAttrib(fP, zP.i.VERTEX_ATTRIB_ARRAY_INTEGER),
-              IP = "VERTEX_ATTRIB_ARRAY_DIVISOR" in PP ? PP.getVertexAttrib(fP, zP.i.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
-            RP.set(fP, {
-              buffer: AP,
-              offset: sP,
-              stride: SP
-            }), JP.push(`@${fP} buf#${(0,zP.L)(AP)} +${sP} stride ${SP} ${GP}x0x${lP.toString(16)}${wP?" int":""} div ${IP}`)
+      if (Re.draws.push(Ye), ne) try {
+        const le = function(ee) {
+          const Qe = [],
+            je = new Map,
+            le = Math.min(16, ee.getParameter(fe.n.MAX_VERTEX_ATTRIBS));
+          for (let Me = 0; Me < le; Me++) {
+            if (!ee.getVertexAttrib(Me, fe.n.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
+            const le = ee.getVertexAttrib(Me, fe.n.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
+              ae = ee.getVertexAttribOffset(Me, fe.n.VERTEX_ATTRIB_ARRAY_POINTER),
+              Re = ee.getVertexAttrib(Me, fe.n.VERTEX_ATTRIB_ARRAY_STRIDE),
+              ne = ee.getVertexAttrib(Me, fe.n.VERTEX_ATTRIB_ARRAY_SIZE),
+              Ye = ee.getVertexAttrib(Me, fe.n.VERTEX_ATTRIB_ARRAY_TYPE),
+              re = "VERTEX_ATTRIB_ARRAY_INTEGER" in ee && ee.getVertexAttrib(Me, fe.n.VERTEX_ATTRIB_ARRAY_INTEGER),
+              oe = "VERTEX_ATTRIB_ARRAY_DIVISOR" in ee ? ee.getVertexAttrib(Me, fe.n.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
+            je.set(Me, {
+              buffer: le,
+              offset: ae,
+              stride: Re
+            }), Qe.push(`@${Me} buf#${(0,fe.O)(le)} +${ae} stride ${Re} ${ne}x0x${Ye.toString(16)}${re?" int":""} div ${oe}`)
           }
           return {
-            lines: JP,
-            byLocation: RP
+            lines: Qe,
+            byLocation: je
           }
-        }(PP);
-        if (lP.attributes = AP.lines, "inst" === RP.terrain) {
+        }(ee);
+        if (Ye.attributes = le.lines, "inst" === je.terrain) {
           const {
-            group: fP,
-            chunk: GP
-          } = function(PP, JP, RP) {
-            const AP = JP.get(zP.c),
-              fP = PP.getVertexAttrib(zP.c, zP.i.CURRENT_VERTEX_ATTRIB),
-              sP = AP ? `+${AP.offset}` : fP ? Array.from(fP).slice(0, 3).join(",") : "?";
-            let SP = RP.groups.get(sP);
-            return void 0 === SP && (SP = RP.groups.size, RP.groups.set(sP, SP)), {
-              group: SP,
-              chunk: sP
+            group: Me,
+            chunk: ne
+          } = function(ee, Qe, je) {
+            const le = Qe.get(fe.c),
+              Me = ee.getVertexAttrib(fe.c, fe.n.CURRENT_VERTEX_ATTRIB),
+              ae = le ? `+${le.offset}` : Me ? Array.from(Me).slice(0, 3).join(",") : "?";
+            let Re = je.groups.get(ae);
+            return void 0 === Re && (Re = je.groups.size, je.groups.set(ae, Re)), {
+              group: Re,
+              chunk: ae
             }
-          }(PP, AP.byLocation, SP);
-          lP.group = fP, lP.chunk = GP;
-          for (const PP of [zP.B, zP.o]) {
-            var wP;
-            const JP = null === (wP = AP.byLocation.get(PP)) || void 0 === wP ? void 0 : wP.buffer;
-            JP && lP.pages.push({
+          }(ee, le.byLocation, Re);
+          Ye.group = Me, Ye.chunk = ne;
+          for (const ee of [fe.E, fe.s]) {
+            var re;
+            const Qe = null === (re = le.byLocation.get(ee)) || void 0 === re ? void 0 : re.buffer;
+            Qe && Ye.pages.push({
               kind: "buf",
-              buffer: JP
+              buffer: Qe
             })
-          }! function(PP, JP, RP, AP, fP, sP, SP) {
-            const GP = AP.get(zP.B),
-              lP = SP.parts.get(sP);
-            if (void 0 === lP && SP.parts.size >= zP.p) return;
-            const wP = Math.min(fP, zP.v, zP.r - (null !== lP && void 0 !== lP ? lP : 0));
-            if (null === GP || void 0 === GP || !GP.buffer || wP <= 0) return;
-            const IP = TP(PP, JP, RP);
-            if (!IP) return;
-            const gP = GP.stride || 12,
-              jP = WP(PP, GP.buffer, GP.offset, (wP - 1) * gP + 12),
-              vP = new DataView(jP.buffer),
-              yP = function(PP, JP) {
-                const RP = function(PP) {
-                    const JP = rP.get(PP);
-                    if (void 0 !== JP && (null === JP || PP.isProgram(JP))) return JP;
-                    zP.H.inProbe = !0;
-                    let RP = null;
+          }! function(ee, Qe, je, le, Me, ae, Re) {
+            const ne = le.get(fe.E),
+              Ye = Re.parts.get(ae);
+            if (void 0 === Ye && Re.parts.size >= fe.w) return;
+            const re = Math.min(Me, fe.B, fe.y - (null !== Ye && void 0 !== Ye ? Ye : 0));
+            if (null === ne || void 0 === ne || !ne.buffer || re <= 0) return;
+            const oe = he(ee, Qe, je);
+            if (!oe) return;
+            const Ke = ne.stride || 12,
+              ie = Be(ee, ne.buffer, ne.offset, (re - 1) * Ke + 12),
+              Ae = new DataView(ie.buffer),
+              we = function(ee, Qe) {
+                const je = function(ee) {
+                    const Qe = Te.get(ee);
+                    if (void 0 !== Qe && (null === Qe || ee.isProgram(Qe))) return Qe;
+                    fe.K.inProbe = !0;
+                    let je = null;
                     try {
-                      RP = hP(PP, mP, OP, "fed", "the record feed")
+                      je = Ge(ee, ze, Le, "fed", "the record feed")
                     } finally {
-                      zP.H.inProbe = !1
+                      fe.K.inProbe = !1
                     }
-                    return rP.set(PP, RP), RP
-                  }(PP),
-                  AP = RP ? iP(PP, RP, JP, (() => {
-                    PP.drawArraysInstanced(zP.i.POINTS, 0, 1, JP)
+                    return Te.set(ee, je), je
+                  }(ee),
+                  le = je ? te(ee, je, Qe, (() => {
+                    ee.drawArraysInstanced(fe.n.POINTS, 0, 1, Qe)
                   }), "decode probe input (the record feed)") : null;
-                return AP ? new Uint32Array(AP.buffer) : null
-              }(PP, wP);
-            yP || SP.fed.failed++;
-            const pP = iP(PP, IP, 4 * wP, (() => {
-              PP.drawArraysInstanced(zP.i.POINTS, 0, 4, wP)
+                return le ? new Uint32Array(le.buffer) : null
+              }(ee, re);
+            we || Re.fed.failed++;
+            const Ne = te(ee, oe, 4 * re, (() => {
+              ee.drawArraysInstanced(fe.n.POINTS, 0, 4, re)
             }));
-            if (!pP) return;
-            SP.parts.set(sP, (null !== lP && void 0 !== lP ? lP : 0) + wP);
-            for (let zP = 0; zP < wP; zP++) {
-              const PP = zP * gP,
-                JP = [vP.getUint32(PP, !0), vP.getUint32(PP + 4, !0), vP.getUint32(PP + 8, !0)],
-                RP = yP ? [yP[3 * zP], yP[3 * zP + 1], yP[3 * zP + 2]] : JP;
-              yP && (SP.fed.records++, RP.some(((PP, RP) => PP !== JP[RP])) && (SP.fed.differing++, SP.fed.first.length < 8 && SP.fed.first.push(`part ${sP} instance ${zP}: fed ${RP.map(FP).join(" ")} buffer ${JP.map(FP).join(" ")}`)));
-              for (let AP = 0; AP < 4; AP++) {
-                const PP = 3 * (4 * zP + AP);
-                SP.vertices.push({
-                  record: RP,
-                  slot: AP,
-                  group: sP,
-                  gpu: [pP[PP], pP[PP + 1], pP[PP + 2]]
+            if (!Ne) return;
+            Re.parts.set(ae, (null !== Ye && void 0 !== Ye ? Ye : 0) + re);
+            for (let fe = 0; fe < re; fe++) {
+              const ee = fe * Ke,
+                Qe = [Ae.getUint32(ee, !0), Ae.getUint32(ee + 4, !0), Ae.getUint32(ee + 8, !0)],
+                je = we ? [we[3 * fe], we[3 * fe + 1], we[3 * fe + 2]] : Qe;
+              we && (Re.fed.records++, je.some(((ee, je) => ee !== Qe[je])) && (Re.fed.differing++, Re.fed.first.length < 8 && Re.fed.first.push(`part ${ae} instance ${fe}: fed ${je.map(Ce).join(" ")} buffer ${Qe.map(Ce).join(" ")}`)));
+              for (let le = 0; le < 4; le++) {
+                const ee = 3 * (4 * fe + le);
+                Re.vertices.push({
+                  record: je,
+                  slot: le,
+                  group: ae,
+                  gpu: [Ne[ee], Ne[ee + 1], Ne[ee + 2]]
                 })
               }
             }
-          }(PP, JP, RP, AP.byLocation, sP, fP, SP)
+          }(ee, Qe, je, le.byLocation, ae, Me, Re)
         } else {
-          const AP = XP(PP, JP, 16),
-            sP = XP(PP, JP, 8);
-          for (const PP of [AP, sP]) PP && lP.pages.push({
+          const le = Ue(ee, Qe, 16),
+            ae = Ue(ee, Qe, 8);
+          for (const ee of [le, ae]) ee && Ye.pages.push({
             kind: "tex",
-            texture: PP
+            texture: ee
           });
-          AP && function(PP, JP, RP, AP, fP, sP) {
-            if (sP.parts.size >= zP.p) return;
-            const SP = TP(PP, JP, RP);
-            if (!SP) return;
-            let GP = 6 * zP.r;
-            const lP = [];
-            for (const [vP, yP] of fP) {
-              const PP = Math.min(yP, GP, Math.max(6, 6 * Math.floor(zP.r / fP.length)));
-              PP > 0 && (lP.push([vP, PP]), GP -= PP)
+          le && function(ee, Qe, je, le, Me, ae) {
+            if (ae.parts.size >= fe.w) return;
+            const Re = he(ee, Qe, je);
+            if (!Re) return;
+            let ne = 6 * fe.y;
+            const Ye = [];
+            for (const [Ae, we] of Me) {
+              const ee = Math.min(we, ne, Math.max(6, 6 * Math.floor(fe.y / Me.length)));
+              ee > 0 && (Ye.push([Ae, ee]), ne -= ee)
             }
-            const wP = lP.reduce(((PP, JP) => {
-                let [, RP] = JP;
-                return PP + RP
+            const re = Ye.reduce(((ee, Qe) => {
+                let [, je] = Qe;
+                return ee + je
               }), 0),
-              IP = iP(PP, SP, wP, (() => {
-                for (const [JP, RP] of lP) PP.drawArrays(zP.i.POINTS, JP, RP)
+              oe = te(ee, Re, re, (() => {
+                for (const [Qe, je] of Ye) ee.drawArrays(fe.n.POINTS, Qe, je)
               }));
-            if (!IP) return;
-            let gP = 0;
-            for (const [vP, yP] of lP) {
-              const JP = Math.floor(vP / 6),
-                RP = Math.floor((vP + yP - 1) / 6) - JP + 1,
-                fP = oP(PP, AP, zP.g, JP, RP);
-              for (let PP = vP; PP < vP + yP; PP++, gP++) {
-                var jP;
-                const RP = 4 * (Math.floor(PP / 6) - JP),
-                  AP = [fP[RP], fP[RP + 1], fP[RP + 2]];
-                sP.parts.set(fP[RP + 3], (null !== (jP = sP.parts.get(fP[RP + 3])) && void 0 !== jP ? jP : 0) + (PP % 6 === 0 ? 1 : 0)), sP.vertices.push({
-                  record: AP,
-                  slot: zP.e[PP % 6],
-                  group: fP[RP + 3],
-                  gpu: [IP[3 * gP], IP[3 * gP + 1], IP[3 * gP + 2]]
+            if (!oe) return;
+            let Ke = 0;
+            for (const [Ae, we] of Ye) {
+              const Qe = Math.floor(Ae / 6),
+                je = Math.floor((Ae + we - 1) / 6) - Qe + 1,
+                Me = qe(ee, le, fe.j, Qe, je);
+              for (let ee = Ae; ee < Ae + we; ee++, Ke++) {
+                var ie;
+                const je = 4 * (Math.floor(ee / 6) - Qe),
+                  le = [Me[je], Me[je + 1], Me[je + 2]];
+                ae.parts.set(Me[je + 3], (null !== (ie = ae.parts.get(Me[je + 3])) && void 0 !== ie ? ie : 0) + (ee % 6 === 0 ? 1 : 0)), ae.vertices.push({
+                  record: le,
+                  slot: fe.f[ee % 6],
+                  group: Me[je + 3],
+                  gpu: [oe[3 * Ke], oe[3 * Ke + 1], oe[3 * Ke + 2]]
                 })
               }
             }
-          }(PP, JP, RP, AP, fP, SP)
+          }(ee, Qe, je, le, Me, Re)
         }
-      } catch (IP) {
-        HP(`decode probe failed on program ${(0,zP.R)(RP)}: ${String(IP)}`)
+      } catch (oe) {
+        pe(`decode probe failed on program ${(0,fe.X)(je)}: ${String(oe)}`)
       }
     }
 
-    function TP(PP, JP, RP) {
-      if (void 0 !== RP.probe) return RP.probe && aP(PP, JP, RP.probe), RP.probe;
-      RP.probe = null, zP.H.inProbe = !0;
+    function he(ee, Qe, je) {
+      if (void 0 !== je.probe) return je.probe && Fe(ee, Qe, je.probe), je.probe;
+      je.probe = null, fe.K.inProbe = !0;
       try {
-        RP.probe = function(PP, JP) {
-          return hP(PP, (0, zP.Q)(JP.vertex), JP.fragment, zP.u, `program ${(0,zP.R)(JP)}'s twin`)
-        }(PP, RP)
+        je.probe = function(ee, Qe) {
+          return Ge(ee, (0, fe.V)(Qe.vertex), Qe.fragment, fe.A, `program ${(0,fe.X)(Qe)}'s twin`)
+        }(ee, je)
       } finally {
-        zP.H.inProbe = !1
+        fe.K.inProbe = !1
       }
-      return RP.probe && aP(PP, JP, RP.probe), RP.probe
+      return je.probe && Fe(ee, Qe, je.probe), je.probe
     }
 
-    function hP(PP, JP, RP, AP, fP) {
-      const sP = [PP.createShader(zP.i.VERTEX_SHADER), PP.createShader(zP.i.FRAGMENT_SHADER)],
-        SP = PP.createProgram();
-      if (!SP || !sP[0] || !sP[1]) return null;
-      PP.shaderSource(sP[0], JP), PP.shaderSource(sP[1], RP);
-      for (const lP of sP) PP.compileShader(lP), PP.attachShader(SP, lP);
-      PP.transformFeedbackVaryings(SP, [AP], zP.i.INTERLEAVED_ATTRIBS), PP.linkProgram(SP);
-      for (const lP of sP) PP.deleteShader(lP);
-      var GP;
-      return PP.getProgramParameter(SP, zP.i.LINK_STATUS) ? SP : (HP(`decode probe: ${fP} failed to link: ${nP(null!==(GP=PP.getProgramInfoLog(SP))&&void 0!==GP?GP:"",300)}`), PP.deleteProgram(SP), null)
+    function Ge(ee, Qe, je, le, Me) {
+      const ae = [ee.createShader(fe.n.VERTEX_SHADER), ee.createShader(fe.n.FRAGMENT_SHADER)],
+        Re = ee.createProgram();
+      if (!Re || !ae[0] || !ae[1]) return null;
+      ee.shaderSource(ae[0], Qe), ee.shaderSource(ae[1], je);
+      for (const Ye of ae) ee.compileShader(Ye), ee.attachShader(Re, Ye);
+      ee.transformFeedbackVaryings(Re, [le], fe.n.INTERLEAVED_ATTRIBS), ee.linkProgram(Re);
+      for (const Ye of ae) ee.deleteShader(Ye);
+      var ne;
+      return ee.getProgramParameter(Re, fe.n.LINK_STATUS) ? Re : (pe(`decode probe: ${Me} failed to link: ${ve(null!==(ne=ee.getProgramInfoLog(Re))&&void 0!==ne?ne:"",300)}`), ee.deleteProgram(Re), null)
     }
 
-    function aP(PP, JP, RP) {
-      const AP = PP.getProgramParameter(JP, zP.i.ACTIVE_UNIFORM_BLOCKS);
-      for (let GP = 0; GP < AP; GP++) {
-        const AP = PP.getActiveUniformBlockName(JP, GP),
-          fP = null === AP ? zP.i.INVALID_INDEX : PP.getUniformBlockIndex(RP, AP);
-        fP !== zP.i.INVALID_INDEX && PP.uniformBlockBinding(RP, fP, PP.getActiveUniformBlockParameter(JP, GP, zP.i.UNIFORM_BLOCK_BINDING))
+    function Fe(ee, Qe, je) {
+      const le = ee.getProgramParameter(Qe, fe.n.ACTIVE_UNIFORM_BLOCKS);
+      for (let ne = 0; ne < le; ne++) {
+        const le = ee.getActiveUniformBlockName(Qe, ne),
+          Me = null === le ? fe.n.INVALID_INDEX : ee.getUniformBlockIndex(je, le);
+        Me !== fe.n.INVALID_INDEX && ee.uniformBlockBinding(je, Me, ee.getActiveUniformBlockParameter(Qe, ne, fe.n.UNIFORM_BLOCK_BINDING))
       }
-      const fP = PP.getParameter(zP.i.CURRENT_PROGRAM);
-      PP.useProgram(RP);
-      const sP = PP.getProgramParameter(JP, zP.i.ACTIVE_UNIFORMS),
-        SP = PP.getActiveUniforms(JP, [...Array(sP).keys()], zP.i.UNIFORM_BLOCK_INDEX);
-      for (let GP = 0; GP < sP; GP++) {
-        const AP = PP.getActiveUniform(JP, GP);
-        if (!AP || -1 !== SP[GP]) continue;
-        const fP = AP.name.replace(/\[0\]$/, "");
-        for (let sP = 0; sP < AP.size; sP++) {
-          const SP = AP.size > 1 ? `${fP}[${sP}]` : AP.name,
-            GP = PP.getUniformLocation(JP, SP),
-            lP = PP.getUniformLocation(RP, SP);
-          GP && lP && YP(PP, lP, AP.type, PP.getUniform(JP, GP))
+      const Me = ee.getParameter(fe.n.CURRENT_PROGRAM);
+      ee.useProgram(je);
+      const ae = ee.getProgramParameter(Qe, fe.n.ACTIVE_UNIFORMS),
+        Re = ee.getActiveUniforms(Qe, [...Array(ae).keys()], fe.n.UNIFORM_BLOCK_INDEX);
+      for (let ne = 0; ne < ae; ne++) {
+        const le = ee.getActiveUniform(Qe, ne);
+        if (!le || -1 !== Re[ne]) continue;
+        const Me = le.name.replace(/\[0\]$/, "");
+        for (let ae = 0; ae < le.size; ae++) {
+          const Re = le.size > 1 ? `${Me}[${ae}]` : le.name,
+            ne = ee.getUniformLocation(Qe, Re),
+            Ye = ee.getUniformLocation(je, Re);
+          ne && Ye && ge(ee, Ye, le.type, ee.getUniform(Qe, ne))
         }
       }
-      PP.useProgram(fP)
+      ee.useProgram(Me)
     }
 
-    function YP(PP, JP, RP, AP) {
-      const fP = ArrayBuffer.isView(AP) ? Array.from(AP) : [Number(AP)];
-      switch (RP) {
-        case zP.i.FLOAT:
-          return void PP.uniform1f(JP, fP[0]);
-        case zP.i.FLOAT_VEC2:
-          return void PP.uniform2fv(JP, fP);
-        case zP.i.FLOAT_VEC3:
-          return void PP.uniform3fv(JP, fP);
-        case zP.i.FLOAT_VEC4:
-          return void PP.uniform4fv(JP, fP);
-        case zP.i.FLOAT_MAT3:
-          return void PP.uniformMatrix3fv(JP, !1, fP);
-        case zP.i.FLOAT_MAT4:
-          return void PP.uniformMatrix4fv(JP, !1, fP);
-        case zP.i.UNSIGNED_INT:
-          return void PP.uniform1ui(JP, fP[0]);
-        case zP.i.UNSIGNED_INT_VEC2:
-          return void PP.uniform2uiv(JP, fP);
-        case zP.i.UNSIGNED_INT_VEC3:
-          return void PP.uniform3uiv(JP, fP);
-        case zP.i.UNSIGNED_INT_VEC4:
-          return void PP.uniform4uiv(JP, fP);
-        case zP.i.INT_VEC2:
-          return void PP.uniform2iv(JP, fP);
-        case zP.i.INT_VEC3:
-          return void PP.uniform3iv(JP, fP);
-        case zP.i.INT_VEC4:
-          return void PP.uniform4iv(JP, fP);
+    function ge(ee, Qe, je, le) {
+      const Me = ArrayBuffer.isView(le) ? Array.from(le) : [Number(le)];
+      switch (je) {
+        case fe.n.FLOAT:
+          return void ee.uniform1f(Qe, Me[0]);
+        case fe.n.FLOAT_VEC2:
+          return void ee.uniform2fv(Qe, Me);
+        case fe.n.FLOAT_VEC3:
+          return void ee.uniform3fv(Qe, Me);
+        case fe.n.FLOAT_VEC4:
+          return void ee.uniform4fv(Qe, Me);
+        case fe.n.FLOAT_MAT3:
+          return void ee.uniformMatrix3fv(Qe, !1, Me);
+        case fe.n.FLOAT_MAT4:
+          return void ee.uniformMatrix4fv(Qe, !1, Me);
+        case fe.n.UNSIGNED_INT:
+          return void ee.uniform1ui(Qe, Me[0]);
+        case fe.n.UNSIGNED_INT_VEC2:
+          return void ee.uniform2uiv(Qe, Me);
+        case fe.n.UNSIGNED_INT_VEC3:
+          return void ee.uniform3uiv(Qe, Me);
+        case fe.n.UNSIGNED_INT_VEC4:
+          return void ee.uniform4uiv(Qe, Me);
+        case fe.n.INT_VEC2:
+          return void ee.uniform2iv(Qe, Me);
+        case fe.n.INT_VEC3:
+          return void ee.uniform3iv(Qe, Me);
+        case fe.n.INT_VEC4:
+          return void ee.uniform4iv(Qe, Me);
         default:
-          PP.uniform1i(JP, fP[0])
+          ee.uniform1i(Qe, Me[0])
       }
     }
 
-    function iP(PP, JP, RP, AP) {
-      let fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
-      const sP = PP.getParameter(zP.i.CURRENT_PROGRAM),
-        SP = PP.getParameter(zP.i.TRANSFORM_FEEDBACK_BINDING),
-        GP = PP.getParameter(zP.i.TRANSFORM_FEEDBACK_BUFFER_BINDING),
-        lP = PP.getParameter(zP.i.COPY_READ_BUFFER_BINDING),
-        wP = PP.isEnabled(zP.i.RASTERIZER_DISCARD),
-        IP = PP.createTransformFeedback(),
-        gP = PP.createBuffer();
-      zP.H.inProbe = !0;
+    function te(ee, Qe, je, le) {
+      let Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
+      const ae = ee.getParameter(fe.n.CURRENT_PROGRAM),
+        Re = ee.getParameter(fe.n.TRANSFORM_FEEDBACK_BINDING),
+        ne = ee.getParameter(fe.n.TRANSFORM_FEEDBACK_BUFFER_BINDING),
+        Ye = ee.getParameter(fe.n.COPY_READ_BUFFER_BINDING),
+        re = ee.isEnabled(fe.n.RASTERIZER_DISCARD),
+        oe = ee.createTransformFeedback(),
+        Ke = ee.createBuffer();
+      fe.K.inProbe = !0;
       try {
-        const sP = PP.getError();
-        sP !== zP.i.NO_ERROR && HP(`GL error 0x${sP.toString(16)} pending before the decode probe (the renderer's)`), PP.useProgram(JP), PP.bindTransformFeedback(zP.i.TRANSFORM_FEEDBACK, IP), PP.bindBuffer(zP.i.TRANSFORM_FEEDBACK_BUFFER, gP), PP.bufferData(zP.i.TRANSFORM_FEEDBACK_BUFFER, 12 * RP, zP.i.STREAM_READ), PP.bindBufferBase(zP.i.TRANSFORM_FEEDBACK_BUFFER, 0, gP), PP.enable(zP.i.RASTERIZER_DISCARD), PP.beginTransformFeedback(zP.i.POINTS), AP(), PP.endTransformFeedback(), PP.bindBufferBase(zP.i.TRANSFORM_FEEDBACK_BUFFER, 0, null);
-        const SP = PP.getError();
-        if (SP !== zP.i.NO_ERROR) return HP(`${fP}: GL error 0x${SP.toString(16)} on the feedback draw`), null;
-        const GP = new Float32Array(3 * RP);
-        return PP.bindBuffer(zP.i.COPY_READ_BUFFER, gP), PP.getBufferSubData(zP.i.COPY_READ_BUFFER, 0, GP), GP
+        const ae = ee.getError();
+        ae !== fe.n.NO_ERROR && pe(`GL error 0x${ae.toString(16)} pending before the decode probe (the renderer's)`), ee.useProgram(Qe), ee.bindTransformFeedback(fe.n.TRANSFORM_FEEDBACK, oe), ee.bindBuffer(fe.n.TRANSFORM_FEEDBACK_BUFFER, Ke), ee.bufferData(fe.n.TRANSFORM_FEEDBACK_BUFFER, 12 * je, fe.n.STREAM_READ), ee.bindBufferBase(fe.n.TRANSFORM_FEEDBACK_BUFFER, 0, Ke), ee.enable(fe.n.RASTERIZER_DISCARD), ee.beginTransformFeedback(fe.n.POINTS), le(), ee.endTransformFeedback(), ee.bindBufferBase(fe.n.TRANSFORM_FEEDBACK_BUFFER, 0, null);
+        const Re = ee.getError();
+        if (Re !== fe.n.NO_ERROR) return pe(`${Me}: GL error 0x${Re.toString(16)} on the feedback draw`), null;
+        const ne = new Float32Array(3 * je);
+        return ee.bindBuffer(fe.n.COPY_READ_BUFFER, Ke), ee.getBufferSubData(fe.n.COPY_READ_BUFFER, 0, ne), ne
       } finally {
-        wP || PP.disable(zP.i.RASTERIZER_DISCARD), PP.bindTransformFeedback(zP.i.TRANSFORM_FEEDBACK, SP), PP.bindBuffer(zP.i.TRANSFORM_FEEDBACK_BUFFER, GP), PP.bindBuffer(zP.i.COPY_READ_BUFFER, lP), PP.deleteTransformFeedback(IP), PP.deleteBuffer(gP), PP.useProgram(sP), zP.H.inProbe = !1
+        re || ee.disable(fe.n.RASTERIZER_DISCARD), ee.bindTransformFeedback(fe.n.TRANSFORM_FEEDBACK, Re), ee.bindBuffer(fe.n.TRANSFORM_FEEDBACK_BUFFER, ne), ee.bindBuffer(fe.n.COPY_READ_BUFFER, Ye), ee.deleteTransformFeedback(oe), ee.deleteBuffer(Ke), ee.useProgram(ae), fe.K.inProbe = !1
       }
     }
 
-    function WP(PP, JP, RP, AP) {
-      const fP = PP.getParameter(zP.i.COPY_READ_BUFFER_BINDING),
-        sP = new Uint8Array(AP);
-      return PP.bindBuffer(zP.i.COPY_READ_BUFFER, JP), PP.getBufferSubData(zP.i.COPY_READ_BUFFER, RP, sP), PP.bindBuffer(zP.i.COPY_READ_BUFFER, fP), sP
+    function Be(ee, Qe, je, le) {
+      const Me = ee.getParameter(fe.n.COPY_READ_BUFFER_BINDING),
+        ae = new Uint8Array(le);
+      return ee.bindBuffer(fe.n.COPY_READ_BUFFER, Qe), ee.getBufferSubData(fe.n.COPY_READ_BUFFER, je, ae), ee.bindBuffer(fe.n.COPY_READ_BUFFER, Me), ae
     }
-    const mP = `#version 300 es\nlayout(location = ${zP.B}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
-      OP = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
-      rP = new WeakMap;
+    const ze = `#version 300 es\nlayout(location = ${fe.E}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
+      Le = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
+      Te = new WeakMap;
 
-    function XP(PP, JP, RP) {
-      const AP = PP.getProgramParameter(JP, zP.i.ACTIVE_UNIFORMS),
-        fP = PP.getParameter(zP.i.ACTIVE_TEXTURE);
+    function Ue(ee, Qe, je) {
+      const le = ee.getProgramParameter(Qe, fe.n.ACTIVE_UNIFORMS),
+        Me = ee.getParameter(fe.n.ACTIVE_TEXTURE);
       try {
-        for (let fP = 0; fP < AP; fP++) {
-          const AP = PP.getActiveUniform(JP, fP);
-          if ((null === AP || void 0 === AP ? void 0 : AP.type) !== zP.i.UNSIGNED_INT_SAMPLER_2D) continue;
-          const sP = PP.getUniformLocation(JP, AP.name),
-            SP = sP ? PP.getUniform(JP, sP) : -1;
-          if (SP < 0) continue;
-          PP.activeTexture(zP.i.TEXTURE0 + SP);
-          const GP = PP.getParameter(zP.i.TEXTURE_BINDING_2D);
-          if (GP && zP.F.get(GP) === RP) return GP
+        for (let Me = 0; Me < le; Me++) {
+          const le = ee.getActiveUniform(Qe, Me);
+          if ((null === le || void 0 === le ? void 0 : le.type) !== fe.n.UNSIGNED_INT_SAMPLER_2D) continue;
+          const ae = ee.getUniformLocation(Qe, le.name),
+            Re = ae ? ee.getUniform(Qe, ae) : -1;
+          if (Re < 0) continue;
+          ee.activeTexture(fe.n.TEXTURE0 + Re);
+          const ne = ee.getParameter(fe.n.TEXTURE_BINDING_2D);
+          if (ne && fe.I.get(ne) === je) return ne
         }
         return null
       } finally {
-        PP.activeTexture(fP)
+        ee.activeTexture(Me)
       }
     }
 
-    function oP(PP, JP, RP, AP, fP) {
-      const sP = new Uint32Array(4 * fP),
-        SP = PP.getParameter(zP.i.READ_FRAMEBUFFER_BINDING),
-        GP = PP.createFramebuffer();
-      PP.bindFramebuffer(zP.i.READ_FRAMEBUFFER, GP), PP.framebufferTexture2D(zP.i.READ_FRAMEBUFFER, zP.i.COLOR_ATTACHMENT0, zP.i.TEXTURE_2D, JP, 0);
+    function qe(ee, Qe, je, le, Me) {
+      const ae = new Uint32Array(4 * Me),
+        Re = ee.getParameter(fe.n.READ_FRAMEBUFFER_BINDING),
+        ne = ee.createFramebuffer();
+      ee.bindFramebuffer(fe.n.READ_FRAMEBUFFER, ne), ee.framebufferTexture2D(fe.n.READ_FRAMEBUFFER, fe.n.COLOR_ATTACHMENT0, fe.n.TEXTURE_2D, Qe, 0);
       try {
-        let JP = 0;
-        for (; JP < fP;) {
-          const SP = AP + JP,
-            GP = SP % RP,
-            lP = Math.min(fP - JP, RP - GP);
-          PP.readPixels(GP, Math.floor(SP / RP), lP, 1, zP.i.RGBA_INTEGER, zP.i.UNSIGNED_INT, sP.subarray(4 * JP, 4 * (JP + lP))), JP += lP
+        let Qe = 0;
+        for (; Qe < Me;) {
+          const Re = le + Qe,
+            ne = Re % je,
+            Ye = Math.min(Me - Qe, je - ne);
+          ee.readPixels(ne, Math.floor(Re / je), Ye, 1, fe.n.RGBA_INTEGER, fe.n.UNSIGNED_INT, ae.subarray(4 * Qe, 4 * (Qe + Ye))), Qe += Ye
         }
       } finally {
-        PP.bindFramebuffer(zP.i.READ_FRAMEBUFFER, SP), PP.deleteFramebuffer(GP)
+        ee.bindFramebuffer(fe.n.READ_FRAMEBUFFER, Re), ee.deleteFramebuffer(ne)
       }
-      return sP
+      return ae
     }
 
-    function NP(PP, JP, RP) {
-      let AP = 0,
-        fP = 0;
-      for (let lP = 0; lP < JP.bytes.length; lP += zP.m) {
-        AP++;
-        const PP = Math.min(lP + zP.m, JP.bytes.length);
-        vP(JP.bytes.subarray(lP, PP)) !== vP(RP.subarray(lP, PP)) && fP++
+    function Je(ee, Qe, je) {
+      let le = 0,
+        Me = 0;
+      for (let Ye = 0; Ye < Qe.bytes.length; Ye += fe.p) {
+        le++;
+        const ee = Math.min(Ye + fe.p, Qe.bytes.length);
+        Ae(Qe.bytes.subarray(Ye, ee)) !== Ae(je.subarray(Ye, ee)) && Me++
       }
-      const sP = `${PP} ${JP.bytes.length} B cpu ${vP(JP.bytes).toString(16)} gpu ${vP(RP).toString(16)}, ${fP}/${AP} blocks differ${JP.missed?`, ${JP.missed} GPU-side writes uncopied`:""}`;
-      if (0 === fP) return sP;
+      const ae = `${ee} ${Qe.bytes.length} B cpu ${Ae(Qe.bytes).toString(16)} gpu ${Ae(je).toString(16)}, ${Me}/${le} blocks differ${Qe.missed?`, ${Qe.missed} GPU-side writes uncopied`:""}`;
+      if (0 === Me) return ae;
       const {
-        count: SP,
-        offsets: GP
-      } = function(PP, JP) {
-        let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
-        const AP = Math.min(PP.length, JP.length);
-        let fP = Math.abs(PP.length - JP.length);
-        const sP = [];
-        for (let SP = 0; SP < AP; SP++) PP[SP] !== JP[SP] && (fP++, sP.length < RP && sP.push(SP));
+        count: Re,
+        offsets: ne
+      } = function(ee, Qe) {
+        let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
+        const le = Math.min(ee.length, Qe.length);
+        let Me = Math.abs(ee.length - Qe.length);
+        const ae = [];
+        for (let Re = 0; Re < le; Re++) ee[Re] !== Qe[Re] && (Me++, ae.length < je && ae.push(Re));
         return {
-          count: fP,
-          offsets: sP
+          count: Me,
+          offsets: ae
         }
-      }(JP.bytes, RP);
-      return ZP([`${sP}: ${SP} bytes differ`, ...GP.map((PP => `  +${PP}: cpu ${yP(JP.bytes,PP)} | gpu ${yP(RP,PP)}`))].join("\n")), `${sP}: ${SP} bytes differ, first at ${GP.join(", ")} (context in the saved file)`
+      }(Qe.bytes, je);
+      return ce([`${ae}: ${Re} bytes differ`, ...ne.map((ee => `  +${ee}: cpu ${we(Qe.bytes,ee)} | gpu ${we(je,ee)}`))].join("\n")), `${ae}: ${Re} bytes differ, first at ${ne.join(", ")} (context in the saved file)`
     }
 
-    function cP(PP) {
-      if (0 === PP.vertices.length) return void HP(`decode probe (${PP.reason}): no terrain draw probed (${PP.draws.length} seen)`);
-      const JP = function(PP) {
-          const JP = new Map;
-          for (const AP of PP) {
-            const PP = JP.get(AP.group);
-            PP ? PP.push(AP) : JP.set(AP.group, [AP])
+    function We(ee) {
+      if (0 === ee.vertices.length) return void pe(`decode probe (${ee.reason}): no terrain draw probed (${ee.draws.length} seen)`);
+      const Qe = function(ee) {
+          const Qe = new Map;
+          for (const le of ee) {
+            const ee = Qe.get(le.group);
+            ee ? ee.push(le) : Qe.set(le.group, [le])
           }
-          const RP = {
-            vertices: PP.length,
+          const je = {
+            vertices: ee.length,
             mismatches: 0,
             byDirection: new Array(8).fill(0),
             byDiagonal: [0, 0],
@@ -499,67 +499,67 @@ export const modules = {
             translations: new Map,
             first: []
           };
-          for (const [AP, fP] of JP) {
-            const PP = new Map,
-              JP = fP.map((JP => {
-                const RP = IP(JP.record, JP.slot),
-                  AP = [JP.gpu[0] - RP[0], JP.gpu[1] - RP[1], JP.gpu[2] - RP[2]],
-                  fP = AP.map((PP => Math.round(64 * PP))).join(","),
-                  sP = PP.get(fP);
-                return sP ? sP.count++ : PP.set(fP, {
+          for (const [le, Me] of Qe) {
+            const ee = new Map,
+              Qe = Me.map((Qe => {
+                const je = oe(Qe.record, Qe.slot),
+                  le = [Qe.gpu[0] - je[0], Qe.gpu[1] - je[1], Qe.gpu[2] - je[2]],
+                  Me = le.map((ee => Math.round(64 * ee))).join(","),
+                  ae = ee.get(Me);
+                return ae ? ae.count++ : ee.set(Me, {
                   count: 1,
-                  offset: AP
-                }), RP
+                  offset: le
+                }), je
               }));
-            let sP = [0, 0, 0],
-              SP = 0;
-            for (const RP of PP.values()) RP.count > SP && (SP = RP.count, sP = RP.offset);
-            RP.translations.set(AP, sP), fP.forEach(((PP, AP) => {
-              var fP;
-              const SP = [JP[AP][0] + sP[0], JP[AP][1] + sP[1], JP[AP][2] + sP[2]];
-              if (SP.every(((JP, RP) => {
-                  return AP = PP.gpu[RP], fP = JP, Math.abs(AP - fP) <= Math.max(.001, 1e-6 * Math.abs(fP));
-                  var AP, fP
+            let ae = [0, 0, 0],
+              Re = 0;
+            for (const je of ee.values()) je.count > Re && (Re = je.count, ae = je.offset);
+            je.translations.set(le, ae), Me.forEach(((ee, le) => {
+              var Me;
+              const Re = [Qe[le][0] + ae[0], Qe[le][1] + ae[1], Qe[le][2] + ae[2]];
+              if (Re.every(((Qe, je) => {
+                  return le = ee.gpu[je], Me = Qe, Math.abs(le - Me) <= Math.max(.001, 1e-6 * Math.abs(Me));
+                  var le, Me
                 }))) return;
-              RP.mismatches++, RP.byDirection[GP(PP.record[2])]++, RP.byDiagonal[lP(PP.record[2])]++;
-              const wP = gP(PP.record);
-              RP.byBand[wP] = (null !== (fP = RP.byBand[wP]) && void 0 !== fP ? fP : 0) + 1, RP.first.length < jP && RP.first.push({
-                ...PP,
-                expected: SP
+              je.mismatches++, je.byDirection[ne(ee.record[2])]++, je.byDiagonal[Ye(ee.record[2])]++;
+              const re = Ke(ee.record);
+              je.byBand[re] = (null !== (Me = je.byBand[re]) && void 0 !== Me ? Me : 0) + 1, je.first.length < ie && je.first.push({
+                ...ee,
+                expected: Re
               })
             }))
           }
-          return RP
-        }(PP.vertices),
-        RP = JP.byDirection.map(((PP, JP) => PP ? `${SP[JP]} ${PP}` : "")).filter(Boolean).join(" "),
-        AP = Object.entries(JP.byBand).map((PP => {
-          let [JP, RP] = PP;
-          return `${JP}: ${RP}`
+          return je
+        }(ee.vertices),
+        je = Qe.byDirection.map(((ee, Qe) => ee ? `${Re[Qe]} ${ee}` : "")).filter(Boolean).join(" "),
+        le = Object.entries(Qe.byBand).map((ee => {
+          let [Qe, je] = ee;
+          return `${Qe}: ${je}`
         })).join(" ");
-      if (HP(`decode probe (${PP.reason}): ${JP.mismatches}/${JP.vertices} vertices differ from the CPU decode over ${PP.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (JP.mismatches ? ` by direction [${RP}] diagonal [0: ${JP.byDiagonal[0]} 1: ${JP.byDiagonal[1]}] extent [${AP}]` : "")), PP.fed.records > 0 || PP.fed.failed > 0) {
-        HP(`decode probe input: ${PP.fed.differing}/${PP.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (PP.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (PP.fed.failed ? `; the feed failed on ${PP.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
-        for (const JP of PP.fed.first) HP(`  ${JP}`)
+      if (pe(`decode probe (${ee.reason}): ${Qe.mismatches}/${Qe.vertices} vertices differ from the CPU decode over ${ee.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (Qe.mismatches ? ` by direction [${je}] diagonal [0: ${Qe.byDiagonal[0]} 1: ${Qe.byDiagonal[1]}] extent [${le}]` : "")), ee.fed.records > 0 || ee.fed.failed > 0) {
+        pe(`decode probe input: ${ee.fed.differing}/${ee.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (ee.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (ee.fed.failed ? `; the feed failed on ${ee.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
+        for (const Qe of ee.fed.first) pe(`  ${Qe}`)
       }
-      for (const fP of JP.first) {
-        const [PP, JP, RP] = fP.record;
-        HP(`  mismatch part ${fP.group} r0 ${PP.toString(16)} r1 ${JP.toString(16)} r2 ${RP.toString(16)} slot ${fP.slot} (${SP[GP(RP)]}): expected ${fP.expected.map(kP).join(",")} gpu ${fP.gpu.map(kP).join(",")}`)
+      for (const Me of Qe.first) {
+        const [ee, Qe, je] = Me.record;
+        pe(`  mismatch part ${Me.group} r0 ${ee.toString(16)} r1 ${Qe.toString(16)} r2 ${je.toString(16)} slot ${Me.slot} (${Re[ne(je)]}): expected ${Me.expected.map(ye).join(",")} gpu ${Me.gpu.map(ye).join(",")}`)
       }
-      ZP(`decode probe translations: ${[...JP.translations].map((PP=>{let[JP,RP]=PP;return`${JP}: ${RP.map(kP).join(",")}`})).join("; ")}`)
+      ce(`decode probe translations: ${[...Qe.translations].map((ee=>{let[Qe,je]=ee;return`${Qe}: ${je.map(ye).join(",")}`})).join("; ")}`)
     }
 
-    function FP(PP) {
-      return PP.toString(16)
+    function Ce(ee) {
+      return ee.toString(16)
     }
 
-    function kP(PP) {
-      return Number.isInteger(PP) ? String(PP) : PP.toFixed(3)
+    function ye(ee) {
+      return Number.isInteger(ee) ? String(ee) : ee.toFixed(3)
     }
 
-    function qP(PP) {
-      return null !== zP.H.pendingCheck ? Promise.resolve() : new Promise((JP => {
-        let RP = !1;
-        const AP = {
-          reason: PP,
+    function Ie(ee) {
+      return null !== fe.K.pendingCheck ? Promise.resolve() : new Promise((Qe => {
+        let je = !1;
+        const le = {
+          reason: ee,
           terrainDraws: 0,
           draws: [],
           vertices: [],
@@ -572,73 +572,73 @@ export const modules = {
             failed: 0
           }
         };
-        zP.H.pendingCheck = AP;
-        const fP = () => {
-            zP.H.pendingCheck = null;
+        fe.K.pendingCheck = le;
+        const Me = () => {
+            fe.K.pendingCheck = null;
             try {
-              ! function(PP) {
-                HP(`draw ranges (${PP.reason}): ${PP.terrainDraws} terrain draws in the frame, the first ${PP.draws.length} here`);
-                for (const JP of PP.draws) {
-                  const PP = JP.Dp.slice(0, 8).map((PP => {
-                      let [JP, RP] = PP;
-                      return `${JP}+${RP}`
+              ! function(ee) {
+                pe(`draw ranges (${ee.reason}): ${ee.terrainDraws} terrain draws in the frame, the first ${ee.draws.length} here`);
+                for (const Qe of ee.draws) {
+                  const ee = Qe.tN.slice(0, 8).map((ee => {
+                      let [Qe, je] = ee;
+                      return `${Qe}+${je}`
                     })).join(" "),
-                    RP = JP.Dp.length > 8 ? ` (+${JP.Dp.length-8} ranges)` : "";
-                  HP(`  ${(0,zP.R)(JP.program)} ${JP.program.terrain} ${JP.call} ${PP}${RP} x${JP.instances}${JP.group>=0?` part ${JP.group} chunk ${JP.chunk}`:""} | ${JP.attributes.join(" | ")}`)
+                    je = Qe.tN.length > 8 ? ` (+${Qe.tN.length-8} ranges)` : "";
+                  pe(`  ${(0,fe.X)(Qe.program)} ${Qe.program.terrain} ${Qe.call} ${ee}${je} x${Qe.instances}${Qe.group>=0?` part ${Qe.group} chunk ${Qe.chunk}`:""} | ${Qe.attributes.join(" | ")}`)
                 }
-              }(AP), cP(AP);
-              AP.draws.some((PP => "undefined" !== typeof WebGL2RenderingContext && PP.gl instanceof WebGL2RenderingContext)) || 0 === AP.draws.length ? function(PP) {
-                const JP = [],
-                  RP = new Map;
-                for (const AP of PP)
-                  if ("undefined" !== typeof WebGL2RenderingContext && AP.gl instanceof WebGL2RenderingContext)
-                    for (const PP of AP.pages) RP.set("buf" === PP.kind ? PP.buffer : PP.texture, {
-                      page: PP,
-                      gl: AP.gl
+              }(le), We(le);
+              le.draws.some((ee => "undefined" !== typeof WebGL2RenderingContext && ee.gl instanceof WebGL2RenderingContext)) || 0 === le.draws.length ? function(ee) {
+                const Qe = [],
+                  je = new Map;
+                for (const le of ee)
+                  if ("undefined" !== typeof WebGL2RenderingContext && le.gl instanceof WebGL2RenderingContext)
+                    for (const ee of le.pages) je.set("buf" === ee.kind ? ee.buffer : ee.texture, {
+                      page: ee,
+                      gl: le.gl
                     });
-                for (const [AP, {
-                    page: fP,
-                    gl: sP
-                  }] of RP) {
-                  const PP = zP.V.get(AP);
-                  if (!PP) {
-                    JP.push(`${fP.kind}#${(0,zP.L)(AP)}: no CPU copy (${zP.H.uncopied} pages over the copy budget)`);
+                for (const [le, {
+                    page: Me,
+                    gl: ae
+                  }] of je) {
+                  const ee = fe._.get(le);
+                  if (!ee) {
+                    Qe.push(`${Me.kind}#${(0,fe.O)(le)}: no CPU copy (${fe.K.uncopied} pages over the copy budget)`);
                     continue
                   }
-                  if ("buf" === fP.kind) {
-                    JP.push(NP(`buf#${PP.id}`, PP, WP(sP, fP.buffer, 0, PP.bytes.length)));
+                  if ("buf" === Me.kind) {
+                    Qe.push(Je(`buf#${ee.id}`, ee, Be(ae, Me.buffer, 0, ee.bytes.length)));
                     continue
                   }
-                  const RP = oP(sP, fP.texture, PP.width, 0, PP.width * PP.height),
-                    SP = 16 === PP.texelBytes ? new Uint8Array(RP.buffer) : new Uint8Array(new Uint16Array(RP).buffer);
-                  JP.push(NP(`tex#${PP.id} (${16===PP.texelBytes?"records":"light"})`, PP, SP))
+                  const je = qe(ae, Me.texture, ee.width, 0, ee.width * ee.height),
+                    Re = 16 === ee.texelBytes ? new Uint8Array(je.buffer) : new Uint8Array(new Uint16Array(je).buffer);
+                  Qe.push(Je(`tex#${ee.id} (${16===ee.texelBytes?"records":"light"})`, ee, Re))
                 }
-                for (const AP of JP) HP(`page readback ${AP}`)
-              }(AP.draws) : HP("page readback: none on WebGL1 (no buffer readback)")
-            } catch (PP) {
-              HP(`check failed: ${String(PP)}`)
+                for (const le of Qe) pe(`page readback ${le}`)
+              }(le.draws) : pe("page readback: none on WebGL1 (no buffer readback)")
+            } catch (ee) {
+              pe(`check failed: ${String(ee)}`)
             }
-            JP()
+            Qe()
           },
-          sP = () => {
-            if (AP.draws.length > 0 && !RP) return RP = !0, void setTimeout(fP, 0);
-            RP || requestAnimationFrame(sP)
+          ae = () => {
+            if (le.draws.length > 0 && !je) return je = !0, void setTimeout(Me, 0);
+            je || requestAnimationFrame(ae)
           };
-        requestAnimationFrame(sP), setTimeout((() => {
-          RP || (RP = !0, fP())
+        requestAnimationFrame(ae), setTimeout((() => {
+          je || (je = !0, Me())
         }), 5e3)
       }))
     }
-    var eP = RP(6686);
-    let dP = !1;
-    const KP = new WeakMap,
-      BP = new WeakMap,
-      QP = new WeakMap,
-      CP = {
+    var He = je(6660);
+    let se = !1;
+    const be = new WeakMap,
+      de = new WeakMap,
+      ke = new WeakMap,
+      Oe = {
         gl: 0,
         lost: 0
       };
-    let MP = {
+    let Xe = {
         inst: {
           draws: 0,
           faces: 0
@@ -652,307 +652,307 @@ export const modules = {
           faces: 0
         }
       },
-      UP = {
+      xe = {
         buffer: 0,
         texture: 0
       },
-      tP = 0;
+      Ee = 0;
 
-    function bP(PP) {
-      let JP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (PP instanceof ArrayBuffer) return new Uint8Array(PP, JP, RP || void 0);
-      if (!ArrayBuffer.isView(PP)) return null;
-      const AP = "BYTES_PER_ELEMENT" in PP ? PP.BYTES_PER_ELEMENT : 1,
-        fP = PP.byteOffset + JP * AP,
-        sP = RP ? RP * AP : PP.byteLength - JP * AP;
-      return new Uint8Array(PP.buffer, fP, Math.max(0, sP))
+    function Ve(ee) {
+      let Qe = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (ee instanceof ArrayBuffer) return new Uint8Array(ee, Qe, je || void 0);
+      if (!ArrayBuffer.isView(ee)) return null;
+      const le = "BYTES_PER_ELEMENT" in ee ? ee.BYTES_PER_ELEMENT : 1,
+        Me = ee.byteOffset + Qe * le,
+        ae = je ? je * le : ee.byteLength - Qe * le;
+      return new Uint8Array(ee.buffer, Me, Math.max(0, ae))
     }
 
-    function VP(PP, JP) {
-      const RP = function(PP) {
-        switch (PP) {
-          case zP.i.ARRAY_BUFFER:
-            return zP.i.ARRAY_BUFFER_BINDING;
-          case zP.i.ELEMENT_ARRAY_BUFFER:
-            return zP.i.ELEMENT_ARRAY_BUFFER_BINDING;
-          case zP.i.COPY_READ_BUFFER:
-            return zP.i.COPY_READ_BUFFER_BINDING;
-          case zP.i.COPY_WRITE_BUFFER:
-            return zP.i.COPY_WRITE_BUFFER_BINDING;
-          case zP.i.UNIFORM_BUFFER:
-            return zP.i.UNIFORM_BUFFER_BINDING;
-          case zP.i.PIXEL_UNPACK_BUFFER:
-            return zP.i.PIXEL_UNPACK_BUFFER_BINDING;
-          case zP.i.TRANSFORM_FEEDBACK_BUFFER:
-            return zP.i.TRANSFORM_FEEDBACK_BUFFER_BINDING;
+    function ue(ee, Qe) {
+      const je = function(ee) {
+        switch (ee) {
+          case fe.n.ARRAY_BUFFER:
+            return fe.n.ARRAY_BUFFER_BINDING;
+          case fe.n.ELEMENT_ARRAY_BUFFER:
+            return fe.n.ELEMENT_ARRAY_BUFFER_BINDING;
+          case fe.n.COPY_READ_BUFFER:
+            return fe.n.COPY_READ_BUFFER_BINDING;
+          case fe.n.COPY_WRITE_BUFFER:
+            return fe.n.COPY_WRITE_BUFFER_BINDING;
+          case fe.n.UNIFORM_BUFFER:
+            return fe.n.UNIFORM_BUFFER_BINDING;
+          case fe.n.PIXEL_UNPACK_BUFFER:
+            return fe.n.PIXEL_UNPACK_BUFFER_BINDING;
+          case fe.n.TRANSFORM_FEEDBACK_BUFFER:
+            return fe.n.TRANSFORM_FEEDBACK_BUFFER_BINDING;
           default:
             return 0
         }
-      }(JP);
-      return RP ? PP.getParameter(RP) : null
+      }(Qe);
+      return je ? ee.getParameter(je) : null
     }
 
-    function EP(PP) {
-      const JP = zP.V.get(PP);
-      JP && (zP.H.shadowBytes -= JP.bytes.length, zP.V.delete(PP))
+    function Ze(ee) {
+      const Qe = fe._.get(ee);
+      Qe && (fe.K.shadowBytes -= Qe.bytes.length, fe._.delete(ee))
     }
 
-    function uP(PP, JP) {
-      let RP = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        AP = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        fP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
-      EP(PP), zP.H.shadowBytes + JP > zP.D ? zP.H.uncopied++ : (zP.H.shadowBytes += JP, zP.V.set(PP, {
-        id: (0, zP.L)(PP),
-        bytes: new Uint8Array(JP),
-        width: RP,
-        height: AP,
-        texelBytes: fP,
+    function De(ee, Qe) {
+      let je = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        le = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        Me = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
+      Ze(ee), fe.K.shadowBytes + Qe > fe.G ? fe.K.uncopied++ : (fe.K.shadowBytes += Qe, fe._.set(ee, {
+        id: (0, fe.O)(ee),
+        bytes: new Uint8Array(Qe),
+        width: je,
+        height: le,
+        texelBytes: Me,
         missed: 0
       }))
     }
 
-    function PJ(PP, JP) {
-      for (const RP of ["deleteBuffer", "deleteTexture"])(0, eP.k)(PP, RP, (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        return RP[0] && EP(RP[0]), (0, eP.h)(PP, this, RP)
+    function eQ(ee, Qe) {
+      for (const je of ["deleteBuffer", "deleteTexture"])(0, He.j)(ee, je, (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        return je[0] && Ze(je[0]), (0, He.h)(ee, this, je)
       }));
-      (0, eP.k)(PP, "shaderSource", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        return RP[0] && "string" === typeof RP[1] && KP.set(RP[0], RP[1]), (0, eP.h)(PP, this, RP)
-      })), (0, eP.k)(PP, "attachShader", (PP => function() {
-        for (var JP, RP = arguments.length, AP = new Array(RP), fP = 0; fP < RP; fP++) AP[fP] = arguments[fP];
-        const sP = AP[0],
-          SP = null !== (JP = BP.get(sP)) && void 0 !== JP ? JP : [];
-        return SP.push(AP[1]), BP.set(sP, SP), (0, eP.h)(PP, this, AP)
-      })), (0, eP.k)(PP, "linkProgram", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        const fP = (0, eP.h)(PP, this, RP);
-        return zP.H.inProbe || function(PP, JP) {
-          var RP, AP, fP;
-          "undefined" !== typeof HTMLCanvasElement && PP.canvas instanceof HTMLCanvasElement && function(PP) {
-            if (SJ.has(PP)) return;
-            SJ.add(PP);
-            for (const JP of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) PP.addEventListener(JP, (PP => {
-              CP.lost < eP.d && (CP.lost++, HP(`${JP}${"statusMessage"in PP?`: ${String(PP.statusMessage)}`:""}`))
+      (0, He.j)(ee, "shaderSource", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        return je[0] && "string" === typeof je[1] && be.set(je[0], je[1]), (0, He.h)(ee, this, je)
+      })), (0, He.j)(ee, "attachShader", (ee => function() {
+        for (var Qe, je = arguments.length, le = new Array(je), Me = 0; Me < je; Me++) le[Me] = arguments[Me];
+        const ae = le[0],
+          Re = null !== (Qe = de.get(ae)) && void 0 !== Qe ? Qe : [];
+        return Re.push(le[1]), de.set(ae, Re), (0, He.h)(ee, this, le)
+      })), (0, He.j)(ee, "linkProgram", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        const Me = (0, He.h)(ee, this, je);
+        return fe.K.inProbe || function(ee, Qe) {
+          var je, le, Me;
+          "undefined" !== typeof HTMLCanvasElement && ee.canvas instanceof HTMLCanvasElement && function(ee) {
+            if (RQ.has(ee)) return;
+            RQ.add(ee);
+            for (const Qe of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) ee.addEventListener(Qe, (ee => {
+              Oe.lost < He.d && (Oe.lost++, pe(`${Qe}${"statusMessage"in ee?`: ${String(ee.statusMessage)}`:""}`))
             }))
-          }(PP.canvas);
-          zP.H.context ??= PP;
-          const sP = null !== (RP = BP.get(JP)) && void 0 !== RP ? RP : [];
-          let SP = "",
-            GP = "";
-          for (const IP of sP) {
-            var lP;
-            const PP = null !== (lP = KP.get(IP)) && void 0 !== lP ? lP : "";
-            /\bgl_Position\b/.test(PP) ? SP = PP : GP = PP
+          }(ee.canvas);
+          fe.K.context ??= ee;
+          const ae = null !== (je = de.get(Qe)) && void 0 !== je ? je : [];
+          let Re = "",
+            ne = "";
+          for (const oe of ae) {
+            var Ye;
+            const ee = null !== (Ye = be.get(oe)) && void 0 !== Ye ? Ye : "";
+            /\bgl_Position\b/.test(ee) ? Re = ee : ne = ee
           }
-          const wP = {
-            id: (0, zP.L)(JP),
-            name: null !== (AP = null === (fP = zP.y.exec(SP)) || void 0 === fP ? void 0 : fP[1]) && void 0 !== AP ? AP : null,
-            gl: PP,
-            vertex: SP,
-            fragment: GP,
-            terrain: RJ(SP),
+          const re = {
+            id: (0, fe.O)(Qe),
+            name: null !== (le = null === (Me = fe.D.exec(Re)) || void 0 === Me ? void 0 : Me[1]) && void 0 !== le ? le : null,
+            gl: ee,
+            vertex: Re,
+            fragment: ne,
+            terrain: jQ(Re),
             checked: !1,
             firstDraw: !1
           };
-          if (QP.set(JP, wP), zP.O.push([JP, wP]), null !== wP.terrain) {
-            const JP = sP.map((JP => {
-              var RP;
-              return null !== (RP = PP.getShaderInfoLog(JP)) && void 0 !== RP ? RP : ""
-            })).filter((PP => "" !== PP.trim()));
-            JP.length > 0 && ZP(`program ${(0,zP.R)(wP)} (${wP.terrain}) shader logs:\n${nP(JP.join("\n"))}`)
+          if (ke.set(Qe, re), fe.S.push([Qe, re]), null !== re.terrain) {
+            const Qe = ae.map((Qe => {
+              var je;
+              return null !== (je = ee.getShaderInfoLog(Qe)) && void 0 !== je ? je : ""
+            })).filter((ee => "" !== ee.trim()));
+            Qe.length > 0 && ce(`program ${(0,fe.X)(re)} (${re.terrain}) shader logs:\n${ve(Qe.join("\n"))}`)
           }
-        }(this, RP[0]), fP
-      })), (0, eP.k)(PP, "bufferData", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        const fP = (0, eP.h)(PP, this, RP);
-        if (!zP.H.inProbe) {
-          const PP = VP(this, RP[0]);
-          if (PP) {
-            var sP, SP, GP;
-            const JP = "number" === typeof RP[1] ? null : bP(RP[1], null !== (sP = RP[3]) && void 0 !== sP ? sP : 0, null !== (SP = RP[4]) && void 0 !== SP ? SP : 0);
-            var lP;
-            if (uP(PP, "number" === typeof RP[1] ? RP[1] : null !== (GP = null === JP || void 0 === JP ? void 0 : JP.length) && void 0 !== GP ? GP : 0), JP) null === (lP = zP.V.get(PP)) || void 0 === lP || lP.bytes.set(JP)
-          }
-        }
-        return fP
-      })), (0, eP.k)(PP, "bufferSubData", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        const fP = (0, eP.h)(PP, this, RP);
-        if (!zP.H.inProbe) {
-          var sP, SP;
-          const PP = VP(this, RP[0]),
-            JP = PP ? zP.V.get(PP) : void 0,
-            AP = bP(RP[2], null !== (sP = RP[3]) && void 0 !== sP ? sP : 0, null !== (SP = RP[4]) && void 0 !== SP ? SP : 0);
-          if (JP && AP) {
-            const PP = RP[1];
-            JP.bytes.set(AP.subarray(0, Math.max(0, JP.bytes.length - PP)), PP), JJ("buffer", JP, PP, AP.length)
+        }(this, je[0]), Me
+      })), (0, He.j)(ee, "bufferData", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        const Me = (0, He.h)(ee, this, je);
+        if (!fe.K.inProbe) {
+          const ee = ue(this, je[0]);
+          if (ee) {
+            var ae, Re, ne;
+            const Qe = "number" === typeof je[1] ? null : Ve(je[1], null !== (ae = je[3]) && void 0 !== ae ? ae : 0, null !== (Re = je[4]) && void 0 !== Re ? Re : 0);
+            var Ye;
+            if (De(ee, "number" === typeof je[1] ? je[1] : null !== (ne = null === Qe || void 0 === Qe ? void 0 : Qe.length) && void 0 !== ne ? ne : 0), Qe) null === (Ye = fe._.get(ee)) || void 0 === Ye || Ye.bytes.set(Qe)
           }
         }
-        return fP
-      })), JP && ((0, eP.k)(PP, "copyBufferSubData", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        const fP = (0, eP.h)(PP, this, RP);
-        if (!zP.H.inProbe) {
-          const [PP, JP, AP, fP, sP] = RP, SP = VP(this, PP), GP = VP(this, JP), lP = SP ? zP.V.get(SP) : void 0, wP = GP ? zP.V.get(GP) : void 0;
-          wP && (lP ? wP.bytes.set(lP.bytes.slice(AP, AP + sP), fP) : wP.missed++)
-        }
-        return fP
-      })), (0, eP.k)(PP, "texStorage2D", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        const fP = (0, eP.h)(PP, this, RP),
-          [, , sP, SP, GP] = RP;
-        if (!zP.H.inProbe && (sP === zP.i.RGBA32UI || sP === zP.i.RGBA16UI)) {
-          const PP = this.getParameter(zP.i.TEXTURE_BINDING_2D),
-            JP = sP === zP.i.RGBA32UI ? 16 : 8;
-          PP && (zP.F.set(PP, JP), uP(PP, SP * GP * JP, SP, GP, JP))
-        }
-        return fP
-      })), (0, eP.k)(PP, "texSubImage2D", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        const fP = (0, eP.h)(PP, this, RP);
-        return !zP.H.inProbe && RP.length >= 9 && RP[0] === zP.i.TEXTURE_2D && 0 === RP[1] && function(PP, JP) {
-          var RP;
-          const AP = PP.getParameter(zP.i.TEXTURE_BINDING_2D),
-            fP = AP ? zP.V.get(AP) : void 0;
-          if (!fP) return;
-          const [, , sP, SP, GP, lP] = JP;
-          let wP = bP(JP[8], null !== (RP = JP[9]) && void 0 !== RP ? RP : 0);
-          if (null === wP && "number" === typeof JP[8]) {
-            const RP = VP(PP, zP.i.PIXEL_UNPACK_BUFFER),
-              AP = RP ? zP.V.get(RP) : void 0;
-            wP = AP ? AP.bytes.subarray(JP[8]) : null
+        return Me
+      })), (0, He.j)(ee, "bufferSubData", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        const Me = (0, He.h)(ee, this, je);
+        if (!fe.K.inProbe) {
+          var ae, Re;
+          const ee = ue(this, je[0]),
+            Qe = ee ? fe._.get(ee) : void 0,
+            le = Ve(je[2], null !== (ae = je[3]) && void 0 !== ae ? ae : 0, null !== (Re = je[4]) && void 0 !== Re ? Re : 0);
+          if (Qe && le) {
+            const ee = je[1];
+            Qe.bytes.set(le.subarray(0, Math.max(0, Qe.bytes.length - ee)), ee), QQ("buffer", Qe, ee, le.length)
           }
-          if (null === wP) return void fP.missed++;
-          const IP = PP.getParameter(zP.i.UNPACK_ROW_LENGTH) || GP,
-            gP = PP.getParameter(zP.i.UNPACK_SKIP_ROWS),
-            jP = PP.getParameter(zP.i.UNPACK_SKIP_PIXELS),
-            vP = fP.texelBytes;
-          for (let yP = 0; yP < lP; yP++) {
-            const PP = ((gP + yP) * IP + jP) * vP,
-              JP = ((SP + yP) * fP.width + sP) * vP;
-            fP.bytes.set(wP.subarray(PP, PP + GP * vP), JP)
+        }
+        return Me
+      })), Qe && ((0, He.j)(ee, "copyBufferSubData", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        const Me = (0, He.h)(ee, this, je);
+        if (!fe.K.inProbe) {
+          const [ee, Qe, le, Me, ae] = je, Re = ue(this, ee), ne = ue(this, Qe), Ye = Re ? fe._.get(Re) : void 0, re = ne ? fe._.get(ne) : void 0;
+          re && (Ye ? re.bytes.set(Ye.bytes.slice(le, le + ae), Me) : re.missed++)
+        }
+        return Me
+      })), (0, He.j)(ee, "texStorage2D", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        const Me = (0, He.h)(ee, this, je),
+          [, , ae, Re, ne] = je;
+        if (!fe.K.inProbe && (ae === fe.n.RGBA32UI || ae === fe.n.RGBA16UI)) {
+          const ee = this.getParameter(fe.n.TEXTURE_BINDING_2D),
+            Qe = ae === fe.n.RGBA32UI ? 16 : 8;
+          ee && (fe.I.set(ee, Qe), De(ee, Re * ne * Qe, Re, ne, Qe))
+        }
+        return Me
+      })), (0, He.j)(ee, "texSubImage2D", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        const Me = (0, He.h)(ee, this, je);
+        return !fe.K.inProbe && je.length >= 9 && je[0] === fe.n.TEXTURE_2D && 0 === je[1] && function(ee, Qe) {
+          var je;
+          const le = ee.getParameter(fe.n.TEXTURE_BINDING_2D),
+            Me = le ? fe._.get(le) : void 0;
+          if (!Me) return;
+          const [, , ae, Re, ne, Ye] = Qe;
+          let re = Ve(Qe[8], null !== (je = Qe[9]) && void 0 !== je ? je : 0);
+          if (null === re && "number" === typeof Qe[8]) {
+            const je = ue(ee, fe.n.PIXEL_UNPACK_BUFFER),
+              le = je ? fe._.get(je) : void 0;
+            re = le ? le.bytes.subarray(Qe[8]) : null
           }
-          JJ("texture", fP, (SP * fP.width + sP) * vP, GP * lP * vP)
-        }(this, RP), fP
-      })), (0, eP.k)(PP, "copyTexSubImage2D", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        const fP = RP[0] === zP.i.TEXTURE_2D ? this.getParameter(zP.i.TEXTURE_BINDING_2D) : null,
-          sP = fP ? zP.V.get(fP) : void 0;
-        return sP && sP.missed++, (0, eP.h)(PP, this, RP)
+          if (null === re) return void Me.missed++;
+          const oe = ee.getParameter(fe.n.UNPACK_ROW_LENGTH) || ne,
+            Ke = ee.getParameter(fe.n.UNPACK_SKIP_ROWS),
+            ie = ee.getParameter(fe.n.UNPACK_SKIP_PIXELS),
+            Ae = Me.texelBytes;
+          for (let we = 0; we < Ye; we++) {
+            const ee = ((Ke + we) * oe + ie) * Ae,
+              Qe = ((Re + we) * Me.width + ae) * Ae;
+            Me.bytes.set(re.subarray(ee, ee + ne * Ae), Qe)
+          }
+          QQ("texture", Me, (Re * Me.width + ae) * Ae, ne * Ye * Ae)
+        }(this, je), Me
+      })), (0, He.j)(ee, "copyTexSubImage2D", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        const Me = je[0] === fe.n.TEXTURE_2D ? this.getParameter(fe.n.TEXTURE_BINDING_2D) : null,
+          ae = Me ? fe._.get(Me) : void 0;
+        return ae && ae.missed++, (0, He.h)(ee, this, je)
       })));
-      for (const RP of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"])(0, eP.k)(PP, RP, (PP => function() {
-        for (var JP = arguments.length, AP = new Array(JP), fP = 0; fP < JP; fP++) AP[fP] = arguments[fP];
-        const sP = (0, eP.h)(PP, this, AP);
-        return zP.H.inProbe || fJ(this, RP, AP), sP
+      for (const je of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"])(0, He.j)(ee, je, (ee => function() {
+        for (var Qe = arguments.length, le = new Array(Qe), Me = 0; Me < Qe; Me++) le[Me] = arguments[Me];
+        const ae = (0, He.h)(ee, this, le);
+        return fe.K.inProbe || MQ(this, je, le), ae
       }));
-      (0, eP.k)(PP, "getExtension", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        const fP = (0, eP.h)(PP, this, RP);
-        return fP && "object" === typeof fP && function(PP, JP, RP) {
-          const AP = {
+      (0, He.j)(ee, "getExtension", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        const Me = (0, He.h)(ee, this, je);
+        return Me && "object" === typeof Me && function(ee, Qe, je) {
+          const le = {
             WEBGL_multi_draw: ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"],
             ANGLE_instanced_arrays: ["drawArraysInstancedANGLE", "drawElementsInstancedANGLE"]
           };
-          if (!(JP in AP) || RP.bloxdRenderDebug) return;
-          RP.bloxdRenderDebug = !0;
-          for (const fP of AP[JP]) {
-            const JP = RP[fP];
-            "function" === typeof JP && (RP[fP] = function() {
-              for (var AP = arguments.length, sP = new Array(AP), SP = 0; SP < AP; SP++) sP[SP] = arguments[SP];
-              const GP = (0, eP.h)(JP, RP, sP);
-              return zP.H.inProbe || fJ(PP, fP, sP), GP
+          if (!(Qe in le) || je.bloxdRenderDebug) return;
+          je.bloxdRenderDebug = !0;
+          for (const Me of le[Qe]) {
+            const Qe = je[Me];
+            "function" === typeof Qe && (je[Me] = function() {
+              for (var le = arguments.length, ae = new Array(le), Re = 0; Re < le; Re++) ae[Re] = arguments[Re];
+              const ne = (0, He.h)(Qe, je, ae);
+              return fe.K.inProbe || MQ(ee, Me, ae), ne
             })
           }
-        }(this, RP[0], fP), fP
+        }(this, je[0], Me), Me
       }))
     }
 
-    function JJ(PP, JP, RP, AP) {
-      UP[PP] += AP, tP < 32 && JP.bytes.length >= 1 << 20 && (tP++, ZP(`upload ${PP} #${JP.id} +${RP} ${AP} B`))
+    function QQ(ee, Qe, je, le) {
+      xe[ee] += le, Ee < 32 && Qe.bytes.length >= 1 << 20 && (Ee++, ce(`upload ${ee} #${Qe.id} +${je} ${le} B`))
     }
 
-    function RJ(PP) {
-      if (!PP.includes("decodeQuad")) return null;
-      return !/^\s*#version 300 es/.test(PP) || /in uvec3 _p2vs_location0\b/.test(PP) ? "inst" : "tex"
+    function jQ(ee) {
+      if (!ee.includes("decodeQuad")) return null;
+      return !/^\s*#version 300 es/.test(ee) || /in uvec3 _p2vs_location0\b/.test(ee) ? "inst" : "tex"
     }
 
-    function AJ(PP, JP, RP) {
-      var AP;
-      if (RP.checked) return;
-      RP.checked = !0;
-      const fP = PP.getProgramParameter(JP, zP.i.LINK_STATUS),
-        sP = (null !== (AP = PP.getProgramInfoLog(JP)) && void 0 !== AP ? AP : "").trim();
-      var SP;
-      null === RP.terrain && fP || (HP(`program ${(0,zP.R)(RP)} ${null!==(SP=RP.terrain)&&void 0!==SP?SP:"other"} link ${fP?"ok":"FAILED"}${sP?`: ${nP(sP,300)}`:""}`), sP && ZP(`program ${(0,zP.R)(RP)} link log:\n${nP(sP)}`))
+    function lQ(ee, Qe, je) {
+      var le;
+      if (je.checked) return;
+      je.checked = !0;
+      const Me = ee.getProgramParameter(Qe, fe.n.LINK_STATUS),
+        ae = (null !== (le = ee.getProgramInfoLog(Qe)) && void 0 !== le ? le : "").trim();
+      var Re;
+      null === je.terrain && Me || (pe(`program ${(0,fe.X)(je)} ${null!==(Re=je.terrain)&&void 0!==Re?Re:"other"} link ${Me?"ok":"FAILED"}${ae?`: ${ve(ae,300)}`:""}`), ae && ce(`program ${(0,fe.X)(je)} link log:\n${ve(ae)}`))
     }
 
-    function fJ(PP, JP, RP) {
-      var AP;
-      const fP = PP.getParameter(zP.i.CURRENT_PROGRAM),
-        sP = fP ? QP.get(fP) : void 0;
-      if (!fP || !sP) return;
-      const SP = null !== (AP = sP.terrain) && void 0 !== AP ? AP : "other",
+    function MQ(ee, Qe, je) {
+      var le;
+      const Me = ee.getParameter(fe.n.CURRENT_PROGRAM),
+        ae = Me ? ke.get(Me) : void 0;
+      if (!Me || !ae) return;
+      const Re = null !== (le = ae.terrain) && void 0 !== le ? le : "other",
         {
-          Dp: GP,
-          instances: lP
-        } = function(PP, JP) {
-          switch (PP) {
+          tN: ne,
+          instances: Ye
+        } = function(ee, Qe) {
+          switch (ee) {
             case "drawArrays":
               return {
-                Dp: [
-                  [JP[1], JP[2]]
+                tN: [
+                  [Qe[1], Qe[2]]
                 ], instances: 1
               };
             case "drawArraysInstanced":
             case "drawArraysInstancedANGLE":
               return {
-                Dp: [
-                  [JP[1], JP[2]]
-                ], instances: JP[3]
+                tN: [
+                  [Qe[1], Qe[2]]
+                ], instances: Qe[3]
               };
             case "drawElements":
               return {
-                Dp: [
-                  [0, JP[1]]
+                tN: [
+                  [0, Qe[1]]
                 ], instances: 1
               };
             case "drawElementsInstanced":
             case "drawElementsInstancedANGLE":
               return {
-                Dp: [
-                  [0, JP[1]]
-                ], instances: JP[4]
+                tN: [
+                  [0, Qe[1]]
+                ], instances: Qe[4]
               };
             case "multiDrawArraysWEBGL": {
-              const PP = JP[1],
-                RP = JP[3],
-                AP = JP[2],
-                fP = JP[4],
-                sP = [];
-              for (let SP = 0; SP < JP[5]; SP++) sP.push([PP[AP + SP], RP[fP + SP]]);
+              const ee = Qe[1],
+                je = Qe[3],
+                le = Qe[2],
+                Me = Qe[4],
+                ae = [];
+              for (let Re = 0; Re < Qe[5]; Re++) ae.push([ee[le + Re], je[Me + Re]]);
               return {
-                Dp: sP,
+                tN: ae,
                 instances: 1
               }
             }
             default:
               return {
-                Dp: [], instances: 0
+                tN: [], instances: 0
               }
           }
-        }(JP, RP),
-        wP = "inst" === sP.terrain ? lP : GP.reduce(((PP, JP) => {
-          let [, RP] = JP;
-          return PP + RP
+        }(Qe, je),
+        re = "inst" === ae.terrain ? Ye : ne.reduce(((ee, Qe) => {
+          let [, je] = Qe;
+          return ee + je
         }), 0) / 6;
-      if (MP[SP].draws++, MP[SP].faces += wP, null === sP.terrain) return;
-      if (zP.H.context = PP, !sP.firstDraw) {
-        sP.firstDraw = !0, AJ(PP, fP, sP), sJ || (sJ = !0, HP(function(PP) {
-          var JP;
-          const RP = PP.getParameter(zP.i.DEPTH_FUNC),
-            AP = {
+      if (Xe[Re].draws++, Xe[Re].faces += re, null === ae.terrain) return;
+      if (fe.K.context = ee, !ae.firstDraw) {
+        ae.firstDraw = !0, lQ(ee, Me, ae), aQ || (aQ = !0, pe(function(ee) {
+          var Qe;
+          const je = ee.getParameter(fe.n.DEPTH_FUNC),
+            le = {
               513: "less",
               514: "equal",
               515: "lequal",
@@ -960,319 +960,319 @@ export const modules = {
               518: "gequal",
               519: "always"
             };
-          let fP = "default framebuffer";
-          if ("DRAW_FRAMEBUFFER" in PP && PP.getParameter(zP.i.DRAW_FRAMEBUFFER_BINDING)) {
-            const JP = PP;
-            fP = JP.getFramebufferAttachmentParameter(zP.i.DRAW_FRAMEBUFFER, zP.i.DEPTH_ATTACHMENT, zP.i.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(JP.getFramebufferAttachmentParameter(zP.i.DRAW_FRAMEBUFFER,zP.i.DEPTH_ATTACHMENT,zP.i.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(JP.getFramebufferAttachmentParameter(zP.i.DRAW_FRAMEBUFFER,zP.i.DEPTH_ATTACHMENT,zP.i.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
+          let Me = "default framebuffer";
+          if ("DRAW_FRAMEBUFFER" in ee && ee.getParameter(fe.n.DRAW_FRAMEBUFFER_BINDING)) {
+            const Qe = ee;
+            Me = Qe.getFramebufferAttachmentParameter(fe.n.DRAW_FRAMEBUFFER, fe.n.DEPTH_ATTACHMENT, fe.n.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(Qe.getFramebufferAttachmentParameter(fe.n.DRAW_FRAMEBUFFER,fe.n.DEPTH_ATTACHMENT,fe.n.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(Qe.getFramebufferAttachmentParameter(fe.n.DRAW_FRAMEBUFFER,fe.n.DEPTH_ATTACHMENT,fe.n.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
           }
-          const sP = PP.getParameter(zP.i.DEPTH_CLEAR_VALUE);
-          return `depth ${null!==(JP=AP[RP])&&void 0!==JP?JP:`0x${RP.toString(16)}`} clear ${sP}${516===RP||518===RP?" (reverse-Z)":""}, samples ${String(PP.getParameter(zP.i.SAMPLES))}, ${fP}`
-        }(PP)));
-        const RP = PP.getError();
-        RP !== zP.i.NO_ERROR && CP.gl < eP.d && (CP.gl++, HP(`GL error 0x${RP.toString(16)} after program ${(0,zP.R)(sP)}'s first terrain draw (${JP})`))
+          const ae = ee.getParameter(fe.n.DEPTH_CLEAR_VALUE);
+          return `depth ${null!==(Qe=le[je])&&void 0!==Qe?Qe:`0x${je.toString(16)}`} clear ${ae}${516===je||518===je?" (reverse-Z)":""}, samples ${String(ee.getParameter(fe.n.SAMPLES))}, ${Me}`
+        }(ee)));
+        const je = ee.getError();
+        je !== fe.n.NO_ERROR && Oe.gl < He.d && (Oe.gl++, pe(`GL error 0x${je.toString(16)} after program ${(0,fe.X)(ae)}'s first terrain draw (${Qe})`))
       }
-      const IP = zP.H.pendingCheck;
-      null !== IP && (IP.terrainDraws++, IP.draws.length < eP.f && DP(PP, fP, sP, JP, GP, lP))
+      const oe = fe.K.pendingCheck;
+      null !== oe && (oe.terrainDraws++, oe.draws.length < He.g && Se(ee, Me, ae, Qe, ne, Ye))
     }
-    let sJ = !1;
-    const SJ = new WeakSet;
-    var GJ = RP(6150),
-      lJ = RP(6699);
-    const wJ = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
-    let IJ = !1;
-    const gJ = new WeakSet,
-      jJ = new WeakMap,
-      vJ = new WeakMap,
-      yJ = {
+    let aQ = !1;
+    const RQ = new WeakSet;
+    var nQ = je(6138),
+      YQ = je(6689);
+    const rQ = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
+    let oQ = !1;
+    const KQ = new WeakSet,
+      iQ = new WeakMap,
+      AQ = new WeakMap,
+      wQ = {
         uncaptured: 0,
         compile: 0,
         rejected: 0
       };
-    let zJ = 0,
-      pJ = !1,
-      xJ = null,
-      LJ = {
+    let fQ = 0,
+      NQ = !1,
+      PQ = null,
+      mQ = {
         draws: 0,
         faces: 0
       };
 
-    function HJ(PP) {
-      const JP = globalThis[PP];
-      return null === JP || void 0 === JP ? void 0 : JP.prototype
+    function pQ(ee) {
+      const Qe = globalThis[ee];
+      return null === Qe || void 0 === Qe ? void 0 : Qe.prototype
     }
 
-    function ZJ(PP) {
-      return PP && "function" === typeof PP[Symbol.iterator] ? [...PP].sort().join(" ") : ""
+    function cQ(ee) {
+      return ee && "function" === typeof ee[Symbol.iterator] ? [...ee].sort().join(" ") : ""
     }
 
-    function nJ(PP, JP) {
-      const RP = null !== PP && void 0 !== PP ? PP : {},
-        AP = null !== JP && void 0 !== JP ? JP : Object.keys(Object.getPrototypeOf(RP)).concat(Object.keys(RP));
-      return [...new Set(AP)].filter((PP => "number" === typeof RP[PP])).map((PP => `${PP} ${String(RP[PP])}`)).join(", ")
+    function vQ(ee, Qe) {
+      const je = null !== ee && void 0 !== ee ? ee : {},
+        le = null !== Qe && void 0 !== Qe ? Qe : Object.keys(Object.getPrototypeOf(je)).concat(Object.keys(je));
+      return [...new Set(le)].filter((ee => "number" === typeof je[ee])).map((ee => `${ee} ${String(je[ee])}`)).join(", ")
     }
 
-    function DJ(PP, JP) {
-      var RP;
-      const AP = null !== (RP = JP.vertex) && void 0 !== RP ? RP : {};
-      if (AP.module && gJ.has(AP.module)) {
-        var fP;
-        const RP = String(null !== (fP = AP.entryPoint) && void 0 !== fP ? fP : "");
-        if (RP.startsWith("vs_packed") && jJ.set(PP, RP), !pJ) {
-          var sP, SP, GP, lP, wP;
-          pJ = !0;
-          const PP = null !== (sP = JP.depthStencil) && void 0 !== sP ? sP : {},
-            AP = null !== (SP = JP.multisample) && void 0 !== SP ? SP : {},
-            fP = String(null !== (GP = PP.depthCompare) && void 0 !== GP ? GP : "");
-          HP(`WebGPU terrain pipeline ${RP}: depth ${String(null!==(lP=PP.format)&&void 0!==lP?lP:"none")} ${fP}${fP.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(wP=AP.count)&&void 0!==wP?wP:1)}`)
+    function SQ(ee, Qe) {
+      var je;
+      const le = null !== (je = Qe.vertex) && void 0 !== je ? je : {};
+      if (le.module && KQ.has(le.module)) {
+        var Me;
+        const je = String(null !== (Me = le.entryPoint) && void 0 !== Me ? Me : "");
+        if (je.startsWith("vs_packed") && iQ.set(ee, je), !NQ) {
+          var ae, Re, ne, Ye, re;
+          NQ = !0;
+          const ee = null !== (ae = Qe.depthStencil) && void 0 !== ae ? ae : {},
+            le = null !== (Re = Qe.multisample) && void 0 !== Re ? Re : {},
+            Me = String(null !== (ne = ee.depthCompare) && void 0 !== ne ? ne : "");
+          pe(`WebGPU terrain pipeline ${je}: depth ${String(null!==(Ye=ee.format)&&void 0!==Ye?Ye:"none")} ${Me}${Me.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(re=le.count)&&void 0!==re?re:1)}`)
         }
       }
     }
 
-    function TJ(PP) {
-      (0, eP.k)(PP, "setPipeline", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        return vJ.set(this, RP[0]), (0, eP.h)(PP, this, RP)
+    function hQ(ee) {
+      (0, He.j)(ee, "setPipeline", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        return AQ.set(this, je[0]), (0, He.h)(ee, this, je)
       }));
-      for (const JP of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"])(0, eP.k)(PP, JP, (PP => function() {
-        const RP = vJ.get(this),
-          AP = RP ? jJ.get(RP) : void 0;
-        for (var fP = arguments.length, sP = new Array(fP), SP = 0; SP < fP; SP++) sP[SP] = arguments[SP];
-        return void 0 !== AP && hJ(JP, AP, sP), (0, eP.h)(PP, this, sP)
+      for (const Qe of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"])(0, He.j)(ee, Qe, (ee => function() {
+        const je = AQ.get(this),
+          le = je ? iQ.get(je) : void 0;
+        for (var Me = arguments.length, ae = new Array(Me), Re = 0; Re < Me; Re++) ae[Re] = arguments[Re];
+        return void 0 !== le && GQ(Qe, le, ae), (0, He.h)(ee, this, ae)
       }))
     }
 
-    function hJ(PP, JP, RP) {
-      var AP;
-      (LJ.draws++, "draw" === PP || "drawIndexed" === PP) && (LJ.faces += RP[0] * (null !== (AP = RP[1]) && void 0 !== AP ? AP : 1) / 6);
-      if (null !== xJ && xJ.length < eP.f) {
-        const AP = ("draw" === PP ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === PP ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((JP, AP) => {
-          const fP = PP.endsWith("Indirect") ? RP[1] : RP[AP];
-          return `${JP} ${String(null!==fP&&void 0!==fP?fP:"instances"===JP?1:0)}`
+    function GQ(ee, Qe, je) {
+      var le;
+      (mQ.draws++, "draw" === ee || "drawIndexed" === ee) && (mQ.faces += je[0] * (null !== (le = je[1]) && void 0 !== le ? le : 1) / 6);
+      if (null !== PQ && PQ.length < He.g) {
+        const le = ("draw" === ee ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === ee ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((Qe, le) => {
+          const Me = ee.endsWith("Indirect") ? je[1] : je[le];
+          return `${Qe} ${String(null!==Me&&void 0!==Me?Me:"instances"===Qe?1:0)}`
         }));
-        xJ.push(`  ${JP} ${PP} ${AP.join(" ")}`)
+        PQ.push(`  ${Qe} ${ee} ${le.join(" ")}`)
       }
     }
 
-    function aJ() {
-      if (IJ || "undefined" === typeof navigator || !("gpu" in navigator)) return;
-      IJ = !0, (0, eP.k)(HJ("GPU"), "requestAdapter", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        return (0, eP.h)(PP, this, RP).then((PP => {
-          var JP;
-          PP ? function(PP) {
-            var JP;
-            const RP = null !== (JP = PP.info) && void 0 !== JP ? JP : {};
-            HP(`WebGPU adapter ${["vendor","architecture","device","description"].map((PP=>{var JP;return`${PP} "${String(null!==(JP=RP[PP])&&void 0!==JP?JP:"")}"`})).join(" ")}${PP.isFallbackAdapter?" (fallback)":""}`), HP(`WebGPU adapter features ${ZJ(PP.features)}`), HP(`WebGPU adapter limits ${nJ(PP.limits,wJ)}`), ZP(`WebGPU adapter all limits ${nJ(PP.limits,null)}`)
-          }(PP) : HP(`WebGPU requestAdapter(${JSON.stringify(null!==(JP=RP[0])&&void 0!==JP?JP:{})}) gave none`);
-          return PP
+    function FQ() {
+      if (oQ || "undefined" === typeof navigator || !("gpu" in navigator)) return;
+      oQ = !0, (0, He.j)(pQ("GPU"), "requestAdapter", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        return (0, He.h)(ee, this, je).then((ee => {
+          var Qe;
+          ee ? function(ee) {
+            var Qe;
+            const je = null !== (Qe = ee.info) && void 0 !== Qe ? Qe : {};
+            pe(`WebGPU adapter ${["vendor","architecture","device","description"].map((ee=>{var Qe;return`${ee} "${String(null!==(Qe=je[ee])&&void 0!==Qe?Qe:"")}"`})).join(" ")}${ee.isFallbackAdapter?" (fallback)":""}`), pe(`WebGPU adapter features ${cQ(ee.features)}`), pe(`WebGPU adapter limits ${vQ(ee.limits,rQ)}`), ce(`WebGPU adapter all limits ${vQ(ee.limits,null)}`)
+          }(ee) : pe(`WebGPU requestAdapter(${JSON.stringify(null!==(Qe=je[0])&&void 0!==Qe?Qe:{})}) gave none`);
+          return ee
         }))
-      })), (0, eP.k)(HJ("GPUAdapter"), "requestDevice", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        return (0, eP.h)(PP, this, RP).then((PP => (function(PP) {
-          HP(`WebGPU device features ${ZJ(PP.features)}`), HP(`WebGPU device limits ${nJ(PP.limits,wJ)}`), PP.addEventListener("uncapturederror", (PP => {
-            if (yJ.uncaptured < eP.d) {
-              var JP, RP, AP;
-              yJ.uncaptured++;
-              const fP = PP.error;
-              HP(`WebGPU uncaptured ${null!==(JP=null===fP||void 0===fP||null===(RP=fP.constructor)||void 0===RP?void 0:RP.name)&&void 0!==JP?JP:"error"}: ${nP(String(null!==(AP=null===fP||void 0===fP?void 0:fP.message)&&void 0!==AP?AP:""),600)}`)
+      })), (0, He.j)(pQ("GPUAdapter"), "requestDevice", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        return (0, He.h)(ee, this, je).then((ee => (function(ee) {
+          pe(`WebGPU device features ${cQ(ee.features)}`), pe(`WebGPU device limits ${vQ(ee.limits,rQ)}`), ee.addEventListener("uncapturederror", (ee => {
+            if (wQ.uncaptured < He.d) {
+              var Qe, je, le;
+              wQ.uncaptured++;
+              const Me = ee.error;
+              pe(`WebGPU uncaptured ${null!==(Qe=null===Me||void 0===Me||null===(je=Me.constructor)||void 0===je?void 0:je.name)&&void 0!==Qe?Qe:"error"}: ${ve(String(null!==(le=null===Me||void 0===Me?void 0:Me.message)&&void 0!==le?le:""),600)}`)
             }
           }));
-          const JP = PP.lost;
-          null === JP || void 0 === JP || JP.then((PP => {
-            var JP;
-            HP(`WebGPU device lost (${String(PP.reason)}): ${nP(String(null!==(JP=PP.message)&&void 0!==JP?JP:""),600)}`)
+          const Qe = ee.lost;
+          null === Qe || void 0 === Qe || Qe.then((ee => {
+            var Qe;
+            pe(`WebGPU device lost (${String(ee.reason)}): ${ve(String(null!==(Qe=ee.message)&&void 0!==Qe?Qe:""),600)}`)
           }))
-        }(PP), PP)), (PP => {
-          throw HP(`WebGPU requestDevice failed: ${String(PP)}`), PP
+        }(ee), ee)), (ee => {
+          throw pe(`WebGPU requestDevice failed: ${String(ee)}`), ee
         }))
       }));
-      const PP = HJ("GPUDevice");
-      (0, eP.k)(PP, "createShaderModule", (PP => function() {
-        for (var JP, RP, AP = arguments.length, fP = new Array(AP), sP = 0; sP < AP; sP++) fP[sP] = arguments[sP];
-        const SP = (0, eP.h)(PP, this, fP);
-        return function(PP, JP) {
-          const RP = JP.includes("decodeQuad");
-          RP && gJ.add(PP);
-          const AP = PP.getCompilationInfo;
-          null === AP || void 0 === AP || AP.call(PP).then((PP => {
-            if (0 === PP.messages.length && !RP) return;
-            const JP = {};
-            for (const RP of PP.messages) {
-              var AP;
-              JP[String(RP.type)] = (null !== (AP = JP[String(RP.type)]) && void 0 !== AP ? AP : 0) + 1
+      const ee = pQ("GPUDevice");
+      (0, He.j)(ee, "createShaderModule", (ee => function() {
+        for (var Qe, je, le = arguments.length, Me = new Array(le), ae = 0; ae < le; ae++) Me[ae] = arguments[ae];
+        const Re = (0, He.h)(ee, this, Me);
+        return function(ee, Qe) {
+          const je = Qe.includes("decodeQuad");
+          je && KQ.add(ee);
+          const le = ee.getCompilationInfo;
+          null === le || void 0 === le || le.call(ee).then((ee => {
+            if (0 === ee.messages.length && !je) return;
+            const Qe = {};
+            for (const je of ee.messages) {
+              var le;
+              Qe[String(je.type)] = (null !== (le = Qe[String(je.type)]) && void 0 !== le ? le : 0) + 1
             }
-            const fP = PP.messages.map((PP => `${String(PP.type)} ${String(PP.lineNum)}:${String(PP.linePos)} ${String(PP.message)}`)).join("\n");
-            yJ.compile < eP.d && (yJ.compile++, HP(`WebGPU ${RP?"terrain ":""}shader module compiled: ${JSON.stringify(JP)}${fP?` first: ${nP(fP.split("\n")[0],300)}`:""}`)), fP && ZP(`WebGPU shader module messages:\n${nP(fP)}`)
+            const Me = ee.messages.map((ee => `${String(ee.type)} ${String(ee.lineNum)}:${String(ee.linePos)} ${String(ee.message)}`)).join("\n");
+            wQ.compile < He.d && (wQ.compile++, pe(`WebGPU ${je?"terrain ":""}shader module compiled: ${JSON.stringify(Qe)}${Me?` first: ${ve(Me.split("\n")[0],300)}`:""}`)), Me && ce(`WebGPU shader module messages:\n${ve(Me)}`)
           }))
-        }(SP, String(null !== (JP = (null !== (RP = fP[0]) && void 0 !== RP ? RP : {}).code) && void 0 !== JP ? JP : "")), SP
-      })), (0, eP.k)(PP, "createRenderPipeline", (PP => function() {
-        for (var JP, RP = arguments.length, AP = new Array(RP), fP = 0; fP < RP; fP++) AP[fP] = arguments[fP];
-        const sP = (0, eP.h)(PP, this, AP);
-        return DJ(sP, null !== (JP = AP[0]) && void 0 !== JP ? JP : {}), sP
-      })), (0, eP.k)(PP, "createRenderPipelineAsync", (PP => function() {
-        for (var JP = arguments.length, RP = new Array(JP), AP = 0; AP < JP; AP++) RP[AP] = arguments[AP];
-        return (0, eP.h)(PP, this, RP).then((PP => {
-          var JP;
-          return DJ(PP, null !== (JP = RP[0]) && void 0 !== JP ? JP : {}), PP
-        }), (PP => {
-          var JP;
-          throw function(PP, JP) {
-            var RP, AP, fP;
-            if (yJ.rejected >= eP.d) return;
-            yJ.rejected++;
+        }(Re, String(null !== (Qe = (null !== (je = Me[0]) && void 0 !== je ? je : {}).code) && void 0 !== Qe ? Qe : "")), Re
+      })), (0, He.j)(ee, "createRenderPipeline", (ee => function() {
+        for (var Qe, je = arguments.length, le = new Array(je), Me = 0; Me < je; Me++) le[Me] = arguments[Me];
+        const ae = (0, He.h)(ee, this, le);
+        return SQ(ae, null !== (Qe = le[0]) && void 0 !== Qe ? Qe : {}), ae
+      })), (0, He.j)(ee, "createRenderPipelineAsync", (ee => function() {
+        for (var Qe = arguments.length, je = new Array(Qe), le = 0; le < Qe; le++) je[le] = arguments[le];
+        return (0, He.h)(ee, this, je).then((ee => {
+          var Qe;
+          return SQ(ee, null !== (Qe = je[0]) && void 0 !== Qe ? Qe : {}), ee
+        }), (ee => {
+          var Qe;
+          throw function(ee, Qe) {
+            var je, le, Me;
+            if (wQ.rejected >= He.d) return;
+            wQ.rejected++;
             const {
-              reason: sP,
-              message: SP
-            } = null !== JP && void 0 !== JP ? JP : {}, GP = String(null !== (RP = (null !== (AP = PP.vertex) && void 0 !== AP ? AP : {}).entryPoint) && void 0 !== RP ? RP : "");
-            HP(`WebGPU pipeline "${String(null!==(fP=PP.label)&&void 0!==fP?fP:"")}" ${GP} rejected (${String(null!==sP&&void 0!==sP?sP:"no reason")}): ${nP(String(null!==SP&&void 0!==SP?SP:JP),600)}`)
-          }(null !== (JP = RP[0]) && void 0 !== JP ? JP : {}, PP), PP
+              reason: ae,
+              message: Re
+            } = null !== Qe && void 0 !== Qe ? Qe : {}, ne = String(null !== (je = (null !== (le = ee.vertex) && void 0 !== le ? le : {}).entryPoint) && void 0 !== je ? je : "");
+            pe(`WebGPU pipeline "${String(null!==(Me=ee.label)&&void 0!==Me?Me:"")}" ${ne} rejected (${String(null!==ae&&void 0!==ae?ae:"no reason")}): ${ve(String(null!==Re&&void 0!==Re?Re:Qe),600)}`)
+          }(null !== (Qe = je[0]) && void 0 !== Qe ? Qe : {}, ee), ee
         }))
-      })), (0, eP.k)(HJ("GPUCanvasContext"), "configure", (PP => function() {
-        for (var JP, RP = arguments.length, AP = new Array(RP), fP = 0; fP < RP; fP++) AP[fP] = arguments[fP];
-        const sP = null !== (JP = AP[0]) && void 0 !== JP ? JP : {};
-        var SP, GP;
-        zJ++ < 3 && HP(`WebGPU canvas ${String(sP.format)} ${String(null!==(SP=sP.colorSpace)&&void 0!==SP?SP:"srgb")} alpha ${String(null!==(GP=sP.alphaMode)&&void 0!==GP?GP:"opaque")}`);
-        return (0, eP.h)(PP, this, AP)
-      })), TJ(HJ("GPURenderPassEncoder")), TJ(HJ("GPURenderBundleEncoder"))
+      })), (0, He.j)(pQ("GPUCanvasContext"), "configure", (ee => function() {
+        for (var Qe, je = arguments.length, le = new Array(je), Me = 0; Me < je; Me++) le[Me] = arguments[Me];
+        const ae = null !== (Qe = le[0]) && void 0 !== Qe ? Qe : {};
+        var Re, ne;
+        fQ++ < 3 && pe(`WebGPU canvas ${String(ae.format)} ${String(null!==(Re=ae.colorSpace)&&void 0!==Re?Re:"srgb")} alpha ${String(null!==(ne=ae.alphaMode)&&void 0!==ne?ne:"opaque")}`);
+        return (0, He.h)(ee, this, le)
+      })), hQ(pQ("GPURenderPassEncoder")), hQ(pQ("GPURenderBundleEncoder"))
     }
-    const YJ = 1e4,
-      iJ = 6e4,
-      WJ = 5e3,
-      mJ = 3e3,
-      OJ = 100;
-    let rJ = null,
-      XJ = !1,
-      oJ = {
-        ...GJ.e
+    const gQ = 1e4,
+      tQ = 6e4,
+      BQ = 5e3,
+      zQ = 3e3,
+      LQ = 100;
+    let TQ = null,
+      UQ = !1,
+      qQ = {
+        ...nQ.c
       },
-      NJ = !1,
-      cJ = null,
-      FJ = 0,
-      kJ = () => {};
-    const qJ = new Promise((PP => {
-      kJ = PP
+      JQ = !1,
+      WQ = null,
+      CQ = 0,
+      yQ = () => {};
+    const IQ = new Promise((ee => {
+      yQ = ee
     }));
 
-    function eJ() {
-      var PP;
-      XJ || (XJ = !0, oJ = Object.assign(window.bloxdRenderDebug ??= {
-        ...GJ.e
+    function HQ() {
+      var ee;
+      UQ || (UQ = !0, qQ = Object.assign(window.bloxdRenderDebug ??= {
+        ...nQ.c
       }, {
-        faceCull: "0" === (0, sP.f)("faceCull") ? "0" : "1",
-        adrenoProbe: null !== (PP = (0, sP.f)("adrenoProbe")) && void 0 !== PP ? PP : ""
-      }), HP("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), dP || "undefined" === typeof window || (dP = !0, "undefined" !== typeof WebGL2RenderingContext && PJ(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && PJ(WebGLRenderingContext.prototype, !1)), aJ(), (0, sP.b)("renderProbe", (() => {
-        MJ("console")
-      })), QJ(), setInterval(tJ, WJ))
+        faceCull: "0" === (0, ae.r)("faceCull") ? "0" : "1",
+        adrenoProbe: null !== (ee = (0, ae.r)("adrenoProbe")) && void 0 !== ee ? ee : ""
+      }), pe("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), se || "undefined" === typeof window || (se = !0, "undefined" !== typeof WebGL2RenderingContext && eQ(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && eQ(WebGLRenderingContext.prototype, !1)), FQ(), (0, ae.e)("renderProbe", (() => {
+        XQ("console")
+      })), kQ(), setInterval(EQ, BQ))
     }
 
-    function dJ(PP) {
-      var JP, RP;
-      eJ(), rJ = null !== (JP = null === PP || void 0 === PP ? void 0 : PP.backend) && void 0 !== JP ? JP : null;
-      const AP = `, renderer param ${null!==(RP=(0,sP.f)("renderer"))&&void 0!==RP?RP:"none"}, faceCull ${"0"===oJ.faceCull?"off (whole parts)":"on"}, adrenoProbe ${oJ.adrenoProbe||"none"}`;
-      HP(`${(0,lJ.d)(PP)}${null===PP?"":AP}`)
+    function sQ(ee) {
+      var Qe, je;
+      HQ(), TQ = null !== (Qe = null === ee || void 0 === ee ? void 0 : ee.backend) && void 0 !== Qe ? Qe : null;
+      const le = `, renderer param ${null!==(je=(0,ae.r)("renderer"))&&void 0!==je?je:"none"}, faceCull ${"0"===qQ.faceCull?"off (whole parts)":"on"}, adrenoProbe ${qQ.adrenoProbe||"none"}`;
+      pe(`${(0,YQ.b)(ee)}${null===ee?"":le}`)
     }
 
-    function KJ() {
-      const PP = performance.now(),
-        JP = BJ(qJ, YJ, iJ).then((JP => MJ(`${Math.round((performance.now()-PP)/1e3)} s after playable${JP?"":", no terrain drawn yet"}`)));
-      (0, fP.e)(HP, (async () => {
-        await JP, await cJ
+    function bQ() {
+      const ee = performance.now(),
+        Qe = dQ(IQ, gQ, tQ).then((Qe => XQ(`${Math.round((performance.now()-ee)/1e3)} s after playable${Qe?"":", no terrain drawn yet"}`)));
+      (0, Me.e)(pe, (async () => {
+        await Qe, await WQ
       }))
     }
-    async function BJ(PP, JP, RP) {
-      const fP = (0, AP.b)(RP).then((() => !1));
-      return await (0, AP.b)(JP), Promise.race([PP.then((() => !0)), fP])
+    async function dQ(ee, Qe, je) {
+      const Me = (0, le.e)(je).then((() => !1));
+      return await (0, le.e)(Qe), Promise.race([ee.then((() => !0)), Me])
     }
 
-    function QJ() {
+    function kQ() {
       requestAnimationFrame((() => {
-        FJ++, QJ()
+        CQ++, kQ()
       }))
     }
 
-    function CJ() {
-      var PP, JP, RP;
-      if (NJ) return;
-      (NJ = !0, HP(`renderer caps ${null!==(PP=oJ.caps)&&void 0!==PP?PP:"(not noted)"}; terrain fetch ${null!==(JP=oJ.fetch)&&void 0!==JP?JP:"(not noted)"}`), oJ.adrenoProbe) && HP(`adrenoProbe ${oJ.adrenoProbe} asked; in force (storage fetch only): ${null!==(RP=oJ.probe)&&void 0!==RP?RP:"(not noted)"}`);
-      const AP = zP.H.context;
-      if (AP) {
-        for (const PP of function(PP) {
-            var JP;
-            const RP = [],
-              AP = PP.getExtension("WEBGL_debug_renderer_info"),
-              fP = AP ? PP.getParameter(AP.UNMASKED_VENDOR_WEBGL) : "(masked)",
-              sP = AP ? PP.getParameter(AP.UNMASKED_RENDERER_WEBGL) : "(masked)";
-            RP.push(`GL ${String(PP.getParameter(PP.VERSION))} | ${String(PP.getParameter(PP.SHADING_LANGUAGE_VERSION))} | ${String(PP.getParameter(PP.VENDOR))} / ${String(PP.getParameter(PP.RENDERER))}`), RP.push(`GL unmasked ${fP} / ${sP}`);
-            const SP = [
-              ["MAX_TEXTURE_SIZE", PP.MAX_TEXTURE_SIZE],
-              ["MAX_VERTEX_ATTRIBS", PP.MAX_VERTEX_ATTRIBS],
-              ["MAX_VERTEX_UNIFORM_VECTORS", PP.MAX_VERTEX_UNIFORM_VECTORS],
-              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", PP.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
-              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", PP.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
-              ["MAX_VARYING_VECTORS", PP.MAX_VARYING_VECTORS],
-              ["MAX_RENDERBUFFER_SIZE", PP.MAX_RENDERBUFFER_SIZE]
+    function OQ() {
+      var ee, Qe, je;
+      if (JQ) return;
+      (JQ = !0, pe(`renderer caps ${null!==(ee=qQ.caps)&&void 0!==ee?ee:"(not noted)"}; terrain fetch ${null!==(Qe=qQ.fetch)&&void 0!==Qe?Qe:"(not noted)"}`), qQ.adrenoProbe) && pe(`adrenoProbe ${qQ.adrenoProbe} asked; in force (storage fetch only): ${null!==(je=qQ.probe)&&void 0!==je?je:"(not noted)"}`);
+      const le = fe.K.context;
+      if (le) {
+        for (const ee of function(ee) {
+            var Qe;
+            const je = [],
+              le = ee.getExtension("WEBGL_debug_renderer_info"),
+              Me = le ? ee.getParameter(le.UNMASKED_VENDOR_WEBGL) : "(masked)",
+              ae = le ? ee.getParameter(le.UNMASKED_RENDERER_WEBGL) : "(masked)";
+            je.push(`GL ${String(ee.getParameter(ee.VERSION))} | ${String(ee.getParameter(ee.SHADING_LANGUAGE_VERSION))} | ${String(ee.getParameter(ee.VENDOR))} / ${String(ee.getParameter(ee.RENDERER))}`), je.push(`GL unmasked ${Me} / ${ae}`);
+            const Re = [
+              ["MAX_TEXTURE_SIZE", ee.MAX_TEXTURE_SIZE],
+              ["MAX_VERTEX_ATTRIBS", ee.MAX_VERTEX_ATTRIBS],
+              ["MAX_VERTEX_UNIFORM_VECTORS", ee.MAX_VERTEX_UNIFORM_VECTORS],
+              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", ee.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
+              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", ee.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
+              ["MAX_VARYING_VECTORS", ee.MAX_VARYING_VECTORS],
+              ["MAX_RENDERBUFFER_SIZE", ee.MAX_RENDERBUFFER_SIZE]
             ];
-            "MAX_UNIFORM_BLOCK_SIZE" in PP && SP.push(["MAX_UNIFORM_BLOCK_SIZE", PP.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", PP.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", PP.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", PP.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), RP.push(`GL limits ${SP.map((JP=>{let[RP,AP]=JP;return`${RP} ${String(PP.getParameter(AP))}`})).join(", ")}`);
-            const GP = (JP, RP) => {
-              const AP = PP.getShaderPrecisionFormat(JP, PP.HIGH_FLOAT),
-                fP = PP.getShaderPrecisionFormat(JP, PP.HIGH_INT);
-              return `${RP} highp float ${AP?`${AP.rangeMin}/${AP.rangeMax}/${AP.precision}`:"?"} int ${fP?`${fP.rangeMin}/${fP.rangeMax}/${fP.precision}`:"?"}`
+            "MAX_UNIFORM_BLOCK_SIZE" in ee && Re.push(["MAX_UNIFORM_BLOCK_SIZE", ee.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", ee.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", ee.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", ee.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), je.push(`GL limits ${Re.map((Qe=>{let[je,le]=Qe;return`${je} ${String(ee.getParameter(le))}`})).join(", ")}`);
+            const ne = (Qe, je) => {
+              const le = ee.getShaderPrecisionFormat(Qe, ee.HIGH_FLOAT),
+                Me = ee.getShaderPrecisionFormat(Qe, ee.HIGH_INT);
+              return `${je} highp float ${le?`${le.rangeMin}/${le.rangeMax}/${le.precision}`:"?"} int ${Me?`${Me.rangeMin}/${Me.rangeMax}/${Me.precision}`:"?"}`
             };
-            RP.push(`GL precision ${GP(PP.VERTEX_SHADER,"VS")}, ${GP(PP.FRAGMENT_SHADER,"FS")}`);
-            const lP = PP.getContextAttributes();
-            return RP.push(`GL context ${JSON.stringify(lP)} drawingBuffer ${PP.drawingBufferWidth}x${PP.drawingBufferHeight}${"drawingBufferFormat"in PP?` format 0x${Number(PP.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in PP?` ${String(PP.drawingBufferColorSpace)}`:""}`), RP.push(`GL extensions ${(null!==(JP=PP.getSupportedExtensions())&&void 0!==JP?JP:[]).join(" ")}`), RP
-          }(AP)) HP(PP);
+            je.push(`GL precision ${ne(ee.VERTEX_SHADER,"VS")}, ${ne(ee.FRAGMENT_SHADER,"FS")}`);
+            const Ye = ee.getContextAttributes();
+            return je.push(`GL context ${JSON.stringify(Ye)} drawingBuffer ${ee.drawingBufferWidth}x${ee.drawingBufferHeight}${"drawingBufferFormat"in ee?` format 0x${Number(ee.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in ee?` ${String(ee.drawingBufferColorSpace)}`:""}`), je.push(`GL extensions ${(null!==(Qe=ee.getSupportedExtensions())&&void 0!==Qe?Qe:[]).join(" ")}`), je
+          }(le)) pe(ee);
         ! function() {
-          if (!zP.H.context) return;
-          let PP = 0,
-            JP = 0;
-          for (const [RP, AP] of zP.O) !AP.gl.isContextLost() && AP.gl.isProgram(RP) && (JP++, AJ(AP.gl, RP, AP), null !== AP.terrain && PP++);
-          HP(`programs: ${JP} live of ${zP.O.length} linked, ${PP} packed terrain; CPU page copies ${Math.round(zP.H.shadowBytes/1048576)} MiB (${zP.H.uncopied} over budget)`)
+          if (!fe.K.context) return;
+          let ee = 0,
+            Qe = 0;
+          for (const [je, le] of fe.S) !le.gl.isContextLost() && le.gl.isProgram(je) && (Qe++, lQ(le.gl, je, le), null !== le.terrain && ee++);
+          pe(`programs: ${Qe} live of ${fe.S.length} linked, ${ee} packed terrain; CPU page copies ${Math.round(fe.K.shadowBytes/1048576)} MiB (${fe.K.uncopied} over budget)`)
         }()
       }
     }
 
-    function MJ(PP) {
-      return cJ ??= async function(PP) {
-        CJ(), "webgpu" === rJ ? (UJ(), "1" === oJ.slotCheck && HP("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), oJ.slotCheck = "1", await
-          function(PP) {
-            if (null !== xJ) return Promise.resolve();
-            const JP = [];
-            return xJ = JP, new Promise((RP => {
+    function XQ(ee) {
+      return WQ ??= async function(ee) {
+        OQ(), "webgpu" === TQ ? (xQ(), "1" === qQ.slotCheck && pe("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), qQ.slotCheck = "1", await
+          function(ee) {
+            if (null !== PQ) return Promise.resolve();
+            const Qe = [];
+            return PQ = Qe, new Promise((je => {
               setTimeout((() => {
-                xJ = null, HP(`WebGPU draw ranges (${PP}): ${JP.length} terrain draws recorded in a second (first ${eP.f}; bundles replay without new ones)`);
-                for (const PP of JP) HP(PP);
-                RP()
+                PQ = null, pe(`WebGPU draw ranges (${ee}): ${Qe.length} terrain draws recorded in a second (first ${He.g}; bundles replay without new ones)`);
+                for (const ee of Qe) pe(ee);
+                je()
               }), 1e3)
             }))
-          }(PP), await async function() {
-            if (await (0, GJ.m)(oJ, "slotCheck", ["1"], mJ, OJ), "1" === oJ.slotCheck) return void HP(`slot check: no answer in ${mJ} ms (only the storage fetch has one; a later answer logs on its own)`);
-            UJ()
-          }()) : await qP(PP);
-        HP(`check (${PP}) done: bloxdDebug.save() downloads it all`)
-      }(PP).catch((JP => {
-        HP(`check (${PP}) failed: ${String(JP)}`)
+          }(ee), await async function() {
+            if (await (0, nQ.h)(qQ, "slotCheck", ["1"], zQ, LQ), "1" === qQ.slotCheck) return void pe(`slot check: no answer in ${zQ} ms (only the storage fetch has one; a later answer logs on its own)`);
+            xQ()
+          }()) : await Ie(ee);
+        pe(`check (${ee}) done: bloxdDebug.save() downloads it all`)
+      }(ee).catch((Qe => {
+        pe(`check (${ee}) failed: ${String(Qe)}`)
       })).finally((() => {
-        cJ = null
-      })), cJ
+        WQ = null
+      })), WQ
     }
 
-    function UJ() {
-      void 0 !== oJ.slotCheck && "1" !== oJ.slotCheck && (HP(oJ.slotCheck), delete oJ.slotCheck)
+    function xQ() {
+      void 0 !== qQ.slotCheck && "1" !== qQ.slotCheck && (pe(qQ.slotCheck), delete qQ.slotCheck)
     }
 
-    function tJ() {
-      const PP = PP => FJ ? (PP / FJ).toFixed(1) : "0",
-        JP = function() {
-          const PP = LJ;
-          return LJ = {
+    function EQ() {
+      const ee = ee => CQ ? (ee / CQ).toFixed(1) : "0",
+        Qe = function() {
+          const ee = mQ;
+          return mQ = {
             draws: 0,
             faces: 0
-          }, PP
+          }, ee
         }(),
-        RP = function() {
-          const PP = MP;
-          return MP = {
+        je = function() {
+          const ee = Xe;
+          return Xe = {
             inst: {
               draws: 0,
               faces: 0
@@ -1285,44 +1285,44 @@ export const modules = {
               draws: 0,
               faces: 0
             }
-          }, PP
+          }, ee
         }(),
-        AP = function() {
-          const PP = UP;
-          return UP = {
+        le = function() {
+          const ee = xe;
+          return xe = {
             buffer: 0,
             texture: 0
-          }, PP
+          }, ee
         }();
-      UJ(), ("webgpu" === rJ ? JP.draws : RP.inst.draws + RP.tex.draws) > 0 && kJ();
-      const fP = "webgpu" === rJ ? [`terrain ${PP(JP.draws)} draws ${PP(JP.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((PP => RP[PP].draws > 0)).map((JP => `${JP} ${PP(RP[JP].draws)} draws ${PP(RP[JP].faces)} faces a frame`));
-      HP(`${FJ} frames: ${fP.join(", ")||"no draws"}; uploaded ${Math.round(AP.buffer/1024)} KiB to buffers, ${Math.round(AP.texture/1024)} KiB to data textures`), FJ = 0
+      xQ(), ("webgpu" === TQ ? Qe.draws : je.inst.draws + je.tex.draws) > 0 && yQ();
+      const Me = "webgpu" === TQ ? [`terrain ${ee(Qe.draws)} draws ${ee(Qe.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((ee => je[ee].draws > 0)).map((Qe => `${Qe} ${ee(je[Qe].draws)} draws ${ee(je[Qe].faces)} faces a frame`));
+      pe(`${CQ} frames: ${Me.join(", ")||"no draws"}; uploaded ${Math.round(le.buffer/1024)} KiB to buffers, ${Math.round(le.texture/1024)} KiB to data textures`), CQ = 0
     }
   },
-  6679: (PP, JP, RP) => {
-    RP.d(JP, {
-      B: () => SP,
-      D: () => yP,
-      F: () => ZP,
-      H: () => nP,
-      L: () => hP,
-      O: () => LP,
-      Q: () => sP,
-      R: () => xP,
-      V: () => HP,
-      c: () => lP,
-      e: () => wP,
-      g: () => IP,
-      i: () => AP,
-      m: () => zP,
-      o: () => GP,
-      p: () => gP,
-      r: () => jP,
-      u: () => fP,
-      v: () => vP,
-      y: () => pP
+  6652: (ee, Qe, je) => {
+    je.d(Qe, {
+      A: () => Me,
+      B: () => Ae,
+      D: () => Ne,
+      E: () => Re,
+      G: () => we,
+      I: () => ce,
+      K: () => ve,
+      O: () => Ge,
+      S: () => me,
+      V: () => ae,
+      X: () => Pe,
+      _: () => pe,
+      c: () => Ye,
+      f: () => re,
+      j: () => oe,
+      n: () => le,
+      p: () => fe,
+      s: () => ne,
+      w: () => Ke,
+      y: () => ie
     });
-    const AP = {
+    const le = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -1402,76 +1402,76 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      fP = "_vs2fs_location0";
+      Me = "_vs2fs_location0";
 
-    function sP(PP) {
-      return PP.replace(`\nvec3 ${fP} = vec3(0);\n`, `\nout vec3 ${fP};\n`)
+    function ae(ee) {
+      return ee.replace(`\nvec3 ${Me} = vec3(0);\n`, `\nout vec3 ${Me};\n`)
     }
-    const SP = 0,
-      GP = 4,
-      lP = 6,
-      wP = [0, 1, 2, 0, 2, 3],
-      IP = 2048,
-      gP = 4,
-      jP = 256,
-      vP = 64,
-      yP = 268435456,
-      zP = 65536,
-      pP = /^#version [^\n]*\/\/ program (\S+)$/m;
+    const Re = 0,
+      ne = 4,
+      Ye = 6,
+      re = [0, 1, 2, 0, 2, 3],
+      oe = 2048,
+      Ke = 4,
+      ie = 256,
+      Ae = 64,
+      we = 268435456,
+      fe = 65536,
+      Ne = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function xP(PP) {
-      return null === PP.name ? `#${PP.id}` : `#${PP.id} ${PP.name}`
+    function Pe(ee) {
+      return null === ee.name ? `#${ee.id}` : `#${ee.id} ${ee.name}`
     }
-    const LP = [],
-      HP = new WeakMap,
-      ZP = new WeakMap,
-      nP = {
+    const me = [],
+      pe = new WeakMap,
+      ce = new WeakMap,
+      ve = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let DP = 1;
-    const TP = new WeakMap;
+    let Se = 1;
+    const he = new WeakMap;
 
-    function hP(PP) {
-      if (null === PP) return 0;
-      let JP = TP.get(PP);
-      return void 0 === JP && (JP = DP++, TP.set(PP, JP)), JP
+    function Ge(ee) {
+      if (null === ee) return 0;
+      let Qe = he.get(ee);
+      return void 0 === Qe && (Qe = Se++, he.set(ee, Qe)), Qe
     }
   },
-  6686: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => fP,
-      f: () => sP,
-      h: () => SP,
-      k: () => GP
+  6660: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me,
+      g: () => ae,
+      h: () => Re,
+      j: () => ne
     });
-    var AP = RP(6693);
-    const fP = 20,
-      sP = 24,
-      SP = Reflect.apply;
+    var le = je(6669);
+    const Me = 20,
+      ae = 24,
+      Re = Reflect.apply;
 
-    function GP(PP, JP, RP) {
-      if (!PP) return;
-      const fP = PP[JP];
-      if ("function" === typeof fP) {
-        const sP = RP(fP);
-        PP[JP] = sP, (0, AP.z)(sP, fP)
+    function ne(ee, Qe, je) {
+      if (!ee) return;
+      const Me = ee[Qe];
+      if ("function" === typeof Me) {
+        const ae = je(Me);
+        ee[Qe] = ae, (0, le.t)(ae, Me)
       }
     }
   },
-  6699: (PP, JP, RP) => {
-    function AP(PP) {
-      if (null === PP) return "backend: none picked (no renderer build)";
-      const JP = PP.adapter ? `${PP.adapter.vendor}/${PP.adapter.architecture}` : "none";
-      return `backend ${PP.backend}: reason ${PP.reason}, source ${PP.source}, adapter ${JP}`
+  6689: (ee, Qe, je) => {
+    function le(ee) {
+      if (null === ee) return "backend: none picked (no renderer build)";
+      const Qe = ee.adapter ? `${ee.adapter.vendor}/${ee.adapter.architecture}` : "none";
+      return `backend ${ee.backend}: reason ${ee.reason}, source ${ee.source}, adapter ${Qe}`
     }
-    RP.d(JP, {
-      d: () => AP
+    je.d(Qe, {
+      b: () => le
     })
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

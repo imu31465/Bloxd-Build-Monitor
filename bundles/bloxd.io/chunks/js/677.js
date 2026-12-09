@@ -1,582 +1,582 @@
 export const id = 677;
 export const ids = [677];
 export const modules = {
-  57923: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      ReadExrDataAsync: () => gJ,
-      _ExrTextureLoader: () => IJ
+  57669: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      ReadExrDataAsync: () => KQ,
+      _ExrTextureLoader: () => oQ
     });
-    var AP = RP(42702),
-      fP = RP(41003),
-      sP = RP(44618);
-    const SP = 4,
-      GP = 4,
-      lP = 1,
-      wP = 2,
-      IP = 8,
-      gP = 65536,
-      jP = gP >> 3,
-      vP = 14,
-      yP = 65537,
-      zP = 1 << vP,
-      pP = zP - 1,
-      xP = 59,
-      LP = 63,
-      HP = 2 + LP - xP;
-    var ZP, nP;
+    var le = je(42668),
+      Me = je(40951),
+      ae = je(44495);
+    const Re = 4,
+      ne = 4,
+      Ye = 1,
+      re = 2,
+      oe = 8,
+      Ke = 65536,
+      ie = Ke >> 3,
+      Ae = 14,
+      we = 65537,
+      fe = 1 << Ae,
+      Ne = fe - 1,
+      Pe = 59,
+      me = 63,
+      pe = 2 + me - Pe;
+    var ce, ve;
 
-    function DP(PP, JP) {
-      const RP = new Uint8Array(PP);
-      let AP = 0;
-      for (; 0 != RP[JP.value + AP];) AP += 1;
-      const fP = (new TextDecoder).decode(RP.slice(JP.value, JP.value + AP));
-      return JP.value = JP.value + AP + 1, fP
+    function Se(ee, Qe) {
+      const je = new Uint8Array(ee);
+      let le = 0;
+      for (; 0 != je[Qe.value + le];) le += 1;
+      const Me = (new TextDecoder).decode(je.slice(Qe.value, Qe.value + le));
+      return Qe.value = Qe.value + le + 1, Me
     }
 
-    function TP(PP, JP) {
-      const RP = PP.getInt32(JP.value, !0);
-      return JP.value += SP, RP
+    function he(ee, Qe) {
+      const je = ee.getInt32(Qe.value, !0);
+      return Qe.value += Re, je
     }
 
-    function hP(PP, JP) {
-      const RP = PP.getUint32(JP.value, !0);
-      return JP.value += SP, RP
+    function Ge(ee, Qe) {
+      const je = ee.getUint32(Qe.value, !0);
+      return Qe.value += Re, je
     }
 
-    function aP(PP, JP) {
-      const RP = PP.getUint8(JP.value);
-      return JP.value += lP, RP
+    function Fe(ee, Qe) {
+      const je = ee.getUint8(Qe.value);
+      return Qe.value += Ye, je
     }
 
-    function YP(PP, JP) {
-      const RP = PP.getUint16(JP.value, !0);
-      return JP.value += wP, RP
+    function ge(ee, Qe) {
+      const je = ee.getUint16(Qe.value, !0);
+      return Qe.value += re, je
     }
 
-    function iP(PP, JP) {
-      const RP = PP[JP.value];
-      return JP.value += lP, RP
+    function te(ee, Qe) {
+      const je = ee[Qe.value];
+      return Qe.value += Ye, je
     }
 
-    function WP(PP, JP) {
-      let RP;
-      return RP = "getBigInt64" in DataView.prototype ? Number(PP.getBigInt64(JP.value, !0)) : PP.getUint32(JP.value + 4, !0) + Number(PP.getUint32(JP.value, !0) << 32), JP.value += IP, RP
+    function Be(ee, Qe) {
+      let je;
+      return je = "getBigInt64" in DataView.prototype ? Number(ee.getBigInt64(Qe.value, !0)) : ee.getUint32(Qe.value + 4, !0) + Number(ee.getUint32(Qe.value, !0) << 32), Qe.value += oe, je
     }
 
-    function mP(PP, JP) {
-      const RP = PP.getFloat32(JP.value, !0);
-      return JP.value += GP, RP
+    function ze(ee, Qe) {
+      const je = ee.getFloat32(Qe.value, !0);
+      return Qe.value += ne, je
     }
 
-    function OP(PP, JP) {
-      return (0, sP.b)(YP(PP, JP))
+    function Le(ee, Qe) {
+      return (0, ae.d)(ge(ee, Qe))
     }
 
-    function rP(PP, JP) {
-      return (0, sP.i)((0, fP.Clamp)(mP(PP, JP), -sP.f, sP.f))
+    function Te(ee, Qe) {
+      return (0, ae.k)((0, Me.Clamp)(ze(ee, Qe), -ae.g, ae.g))
     }
 
-    function XP(PP, JP, RP, AP) {
-      switch (RP) {
+    function Ue(ee, Qe, je, le) {
+      switch (je) {
         case "string":
         case "stringvector":
         case "iccProfile":
-          return function(PP, JP, RP) {
-            const AP = (new TextDecoder).decode(new Uint8Array(PP).slice(JP.value, JP.value + RP));
-            return JP.value = JP.value + RP, AP
-          }(PP.buffer, JP, AP);
+          return function(ee, Qe, je) {
+            const le = (new TextDecoder).decode(new Uint8Array(ee).slice(Qe.value, Qe.value + je));
+            return Qe.value = Qe.value + je, le
+          }(ee.buffer, Qe, le);
         case "chlist":
-          return function(PP, JP, RP) {
-            const AP = JP.value,
-              fP = [];
-            for (; JP.value < AP + RP - 1;) {
-              const RP = DP(PP.buffer, JP),
-                AP = TP(PP, JP),
-                sP = aP(PP, JP);
-              JP.value += 3;
-              const SP = TP(PP, JP),
-                GP = TP(PP, JP);
-              fP.push({
-                name: RP,
-                pixelType: AP,
-                pLinear: sP,
-                xSampling: SP,
-                ySampling: GP
+          return function(ee, Qe, je) {
+            const le = Qe.value,
+              Me = [];
+            for (; Qe.value < le + je - 1;) {
+              const je = Se(ee.buffer, Qe),
+                le = he(ee, Qe),
+                ae = Fe(ee, Qe);
+              Qe.value += 3;
+              const Re = he(ee, Qe),
+                ne = he(ee, Qe);
+              Me.push({
+                name: je,
+                pixelType: le,
+                pLinear: ae,
+                xSampling: Re,
+                ySampling: ne
               })
             }
-            return JP.value += 1, fP
-          }(PP, JP, AP);
+            return Qe.value += 1, Me
+          }(ee, Qe, le);
         case "chromaticities":
-          return function(PP, JP) {
+          return function(ee, Qe) {
             return {
-              redX: mP(PP, JP),
-              redY: mP(PP, JP),
-              greenX: mP(PP, JP),
-              greenY: mP(PP, JP),
-              blueX: mP(PP, JP),
-              blueY: mP(PP, JP),
-              whiteX: mP(PP, JP),
-              whiteY: mP(PP, JP)
+              redX: ze(ee, Qe),
+              redY: ze(ee, Qe),
+              greenX: ze(ee, Qe),
+              greenY: ze(ee, Qe),
+              blueX: ze(ee, Qe),
+              blueY: ze(ee, Qe),
+              whiteX: ze(ee, Qe),
+              whiteY: ze(ee, Qe)
             }
-          }(PP, JP);
+          }(ee, Qe);
         case "compression":
-          return function(PP, JP) {
-            return aP(PP, JP)
-          }(PP, JP);
+          return function(ee, Qe) {
+            return Fe(ee, Qe)
+          }(ee, Qe);
         case "box2i":
-          return function(PP, JP) {
+          return function(ee, Qe) {
             return {
-              xMin: TP(PP, JP),
-              yMin: TP(PP, JP),
-              xMax: TP(PP, JP),
-              yMax: TP(PP, JP)
+              xMin: he(ee, Qe),
+              yMin: he(ee, Qe),
+              xMax: he(ee, Qe),
+              yMax: he(ee, Qe)
             }
-          }(PP, JP);
+          }(ee, Qe);
         case "lineOrder":
-          return function(PP, JP) {
-            const RP = aP(PP, JP);
-            return nP[RP]
-          }(PP, JP);
+          return function(ee, Qe) {
+            const je = Fe(ee, Qe);
+            return ve[je]
+          }(ee, Qe);
         case "float":
-          return mP(PP, JP);
+          return ze(ee, Qe);
         case "v2f":
-          return function(PP, JP) {
-            return [mP(PP, JP), mP(PP, JP)]
-          }(PP, JP);
+          return function(ee, Qe) {
+            return [ze(ee, Qe), ze(ee, Qe)]
+          }(ee, Qe);
         case "v3f":
-          return function(PP, JP) {
-            return [mP(PP, JP), mP(PP, JP), mP(PP, JP)]
-          }(PP, JP);
+          return function(ee, Qe) {
+            return [ze(ee, Qe), ze(ee, Qe), ze(ee, Qe)]
+          }(ee, Qe);
         case "int":
-          return TP(PP, JP);
+          return he(ee, Qe);
         case "rational":
-          return function(PP, JP) {
-            return [TP(PP, JP), hP(PP, JP)]
-          }(PP, JP);
+          return function(ee, Qe) {
+            return [he(ee, Qe), Ge(ee, Qe)]
+          }(ee, Qe);
         case "timecode":
-          return function(PP, JP) {
-            return [hP(PP, JP), hP(PP, JP)]
-          }(PP, JP);
+          return function(ee, Qe) {
+            return [Ge(ee, Qe), Ge(ee, Qe)]
+          }(ee, Qe);
         case "preview":
-          return JP.value += AP, "skipped";
+          return Qe.value += le, "skipped";
         default:
-          return void(JP.value += AP)
+          return void(Qe.value += le)
       }
     }
 
-    function oP(PP) {
-      for (let JP = 1; JP < PP.length; JP++) {
-        const RP = PP[JP - 1] + PP[JP] - 128;
-        PP[JP] = RP
+    function qe(ee) {
+      for (let Qe = 1; Qe < ee.length; Qe++) {
+        const je = ee[Qe - 1] + ee[Qe] - 128;
+        ee[Qe] = je
       }
     }
 
-    function NP(PP, JP) {
-      let RP = 0,
-        AP = Math.floor((PP.length + 1) / 2),
-        fP = 0;
-      const sP = PP.length - 1;
-      for (; !(fP > sP) && (JP[fP++] = PP[RP++], !(fP > sP));) JP[fP++] = PP[AP++]
-    }! function(PP) {
-      PP[PP.NO_COMPRESSION = 0] = "NO_COMPRESSION", PP[PP.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", PP[PP.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", PP[PP.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", PP[PP.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", PP[PP.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(ZP || (ZP = {})),
-    function(PP) {
-      PP[PP.INCREASING_Y = 0] = "INCREASING_Y", PP[PP.DECREASING_Y = 1] = "DECREASING_Y"
-    }(nP || (nP = {}));
-    const cP = 20000630;
+    function Je(ee, Qe) {
+      let je = 0,
+        le = Math.floor((ee.length + 1) / 2),
+        Me = 0;
+      const ae = ee.length - 1;
+      for (; !(Me > ae) && (Qe[Me++] = ee[je++], !(Me > ae));) Qe[Me++] = ee[le++]
+    }! function(ee) {
+      ee[ee.NO_COMPRESSION = 0] = "NO_COMPRESSION", ee[ee.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", ee[ee.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", ee[ee.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", ee[ee.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", ee[ee.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(ce || (ce = {})),
+    function(ee) {
+      ee[ee.INCREASING_Y = 0] = "INCREASING_Y", ee[ee.DECREASING_Y = 1] = "DECREASING_Y"
+    }(ve || (ve = {}));
+    const We = 20000630;
 
-    function FP(PP, JP) {
-      if (PP.getUint32(0, !0) != cP) throw new Error("Incorrect OpenEXR format");
-      const RP = PP.getUint8(4),
-        fP = PP.getUint8(5),
-        sP = {
-          singleTile: !!(2 & fP),
-          longName: !!(4 & fP),
-          deepFormat: !!(8 & fP),
-          multiPart: !!(16 & fP)
+    function Ce(ee, Qe) {
+      if (ee.getUint32(0, !0) != We) throw new Error("Incorrect OpenEXR format");
+      const je = ee.getUint8(4),
+        Me = ee.getUint8(5),
+        ae = {
+          singleTile: !!(2 & Me),
+          longName: !!(4 & Me),
+          deepFormat: !!(8 & Me),
+          multiPart: !!(16 & Me)
         };
-      JP.value = 8;
-      const SP = {};
-      let GP = !0;
-      for (; GP;) {
-        const RP = DP(PP.buffer, JP);
-        if (RP) {
-          const fP = DP(PP.buffer, JP),
-            sP = XP(PP, JP, fP, hP(PP, JP));
-          void 0 === sP ? AP.e.Warn(`Unknown header attribute type ${fP}'.`) : SP[RP] = sP
-        } else GP = !1
+      Qe.value = 8;
+      const Re = {};
+      let ne = !0;
+      for (; ne;) {
+        const je = Se(ee.buffer, Qe);
+        if (je) {
+          const Me = Se(ee.buffer, Qe),
+            ae = Ue(ee, Qe, Me, Ge(ee, Qe));
+          void 0 === ae ? le.d.Warn(`Unknown header attribute type ${Me}'.`) : Re[je] = ae
+        } else ne = !1
       }
-      if (0 != (-5 & fP)) throw new Error("Unsupported file format");
+      if (0 != (-5 & Me)) throw new Error("Unsupported file format");
       return {
-        version: RP,
-        spec: sP,
-        ...SP
-      }
-    }
-    const kP = 32768,
-      qP = 65535;
-
-    function eP(PP, JP, RP, AP, fP) {
-      for (; RP < PP;) JP = JP << 8 | iP(AP, fP), RP += 8;
-      return {
-        l: JP >> (RP -= PP) & (1 << PP) - 1,
-        c: JP,
-        lc: RP
+        version: je,
+        spec: ae,
+        ...Re
       }
     }
+    const ye = 32768,
+      Ie = 65535;
 
-    function dP(PP, JP, RP, AP) {
+    function He(ee, Qe, je, le, Me) {
+      for (; je < ee;) Qe = Qe << 8 | te(le, Me), je += 8;
       return {
-        c: PP = PP << 8 | iP(RP, AP),
-        lc: JP += 8
+        l: Qe >> (je -= ee) & (1 << ee) - 1,
+        c: Qe,
+        lc: je
       }
     }
 
-    function KP(PP, JP, RP, AP, fP, sP, SP, GP, lP) {
-      if (PP == JP) {
-        if (AP < 8) {
-          const PP = dP(RP, AP, fP, sP);
-          RP = PP.c, AP = PP.lc
+    function se(ee, Qe, je, le) {
+      return {
+        c: ee = ee << 8 | te(je, le),
+        lc: Qe += 8
+      }
+    }
+
+    function be(ee, Qe, je, le, Me, ae, Re, ne, Ye) {
+      if (ee == Qe) {
+        if (le < 8) {
+          const ee = se(je, le, Me, ae);
+          je = ee.c, le = ee.lc
         }
-        let PP = RP >> (AP -= 8);
-        if (PP = new Uint8Array([PP])[0], GP.value + PP > lP) return null;
-        const JP = SP[GP.value - 1];
-        for (; PP-- > 0;) SP[GP.value++] = JP
+        let ee = je >> (le -= 8);
+        if (ee = new Uint8Array([ee])[0], ne.value + ee > Ye) return null;
+        const Qe = Re[ne.value - 1];
+        for (; ee-- > 0;) Re[ne.value++] = Qe
       } else {
-        if (!(GP.value < lP)) return null;
-        SP[GP.value++] = PP
+        if (!(ne.value < Ye)) return null;
+        Re[ne.value++] = ee
       }
       return {
-        c: RP,
-        lc: AP
+        c: je,
+        lc: le
       }
     }
-    const BP = new Array(59);
+    const de = new Array(59);
 
-    function QP(PP, JP, RP, AP, fP, sP) {
-      const SP = JP;
-      let GP = 0,
-        lP = 0;
-      for (; AP <= fP; AP++) {
-        if (SP.value - JP.value > RP) return;
-        let wP = eP(6, GP, lP, PP, SP);
-        const IP = wP.l;
-        if (GP = wP.c, lP = wP.lc, sP[AP] = IP, IP == LP) {
-          if (SP.value - JP.value > RP) throw new Error("Error in HufUnpackEncTable");
-          wP = eP(8, GP, lP, PP, SP);
-          let IP = wP.l + HP;
-          if (GP = wP.c, lP = wP.lc, AP + IP > fP + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; IP--;) sP[AP++] = 0;
-          AP--
-        } else if (IP >= xP) {
-          let PP = IP - xP + 2;
-          if (AP + PP > fP + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; PP--;) sP[AP++] = 0;
-          AP--
+    function ke(ee, Qe, je, le, Me, ae) {
+      const Re = Qe;
+      let ne = 0,
+        Ye = 0;
+      for (; le <= Me; le++) {
+        if (Re.value - Qe.value > je) return;
+        let re = He(6, ne, Ye, ee, Re);
+        const oe = re.l;
+        if (ne = re.c, Ye = re.lc, ae[le] = oe, oe == me) {
+          if (Re.value - Qe.value > je) throw new Error("Error in HufUnpackEncTable");
+          re = He(8, ne, Ye, ee, Re);
+          let oe = re.l + pe;
+          if (ne = re.c, Ye = re.lc, le + oe > Me + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; oe--;) ae[le++] = 0;
+          le--
+        } else if (oe >= Pe) {
+          let ee = oe - Pe + 2;
+          if (le + ee > Me + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; ee--;) ae[le++] = 0;
+          le--
         }
-      }! function(PP) {
-        for (let RP = 0; RP <= 58; ++RP) BP[RP] = 0;
-        for (let RP = 0; RP < yP; ++RP) BP[PP[RP]] += 1;
-        let JP = 0;
-        for (let RP = 58; RP > 0; --RP) {
-          const PP = JP + BP[RP] >> 1;
-          BP[RP] = JP, JP = PP
+      }! function(ee) {
+        for (let je = 0; je <= 58; ++je) de[je] = 0;
+        for (let je = 0; je < we; ++je) de[ee[je]] += 1;
+        let Qe = 0;
+        for (let je = 58; je > 0; --je) {
+          const ee = Qe + de[je] >> 1;
+          de[je] = Qe, Qe = ee
         }
-        for (let RP = 0; RP < yP; ++RP) {
-          const JP = PP[RP];
-          JP > 0 && (PP[RP] = JP | BP[JP]++ << 6)
+        for (let je = 0; je < we; ++je) {
+          const Qe = ee[je];
+          Qe > 0 && (ee[je] = Qe | de[Qe]++ << 6)
         }
-      }(sP)
+      }(ae)
     }
 
-    function CP(PP) {
-      return 63 & PP
+    function Oe(ee) {
+      return 63 & ee
     }
 
-    function MP(PP) {
-      return PP >> 6
+    function Xe(ee) {
+      return ee >> 6
     }
 
-    function UP(PP, JP, RP, AP, fP, sP) {
-      const SP = RP.value,
-        GP = hP(JP, RP),
-        lP = hP(JP, RP);
-      RP.value += 4;
-      const wP = hP(JP, RP);
-      if (RP.value += 4, GP < 0 || GP >= yP || lP < 0 || lP >= yP) throw new Error("Wrong HUF_ENCSIZE");
-      const IP = new Array(yP),
-        gP = new Array(zP);
-      ! function(PP) {
-        for (let JP = 0; JP < zP; JP++) PP[JP] = {}, PP[JP].len = 0, PP[JP].lit = 0, PP[JP].p = null
-      }(gP);
-      if (QP(PP, RP, AP - (RP.value - SP), GP, lP, IP), wP > 8 * (AP - (RP.value - SP))) throw new Error("Wrong hufUncompress");
-      ! function(PP, JP, RP, AP) {
-        for (; JP <= RP; JP++) {
-          const RP = MP(PP[JP]),
-            fP = CP(PP[JP]);
-          if (RP >> fP) throw new Error("Invalid table entry");
-          if (fP > vP) {
-            const PP = AP[RP >> fP - vP];
-            if (PP.len) throw new Error("Invalid table entry");
-            if (PP.lit++, PP.p) {
-              const JP = PP.p;
-              PP.p = new Array(PP.lit);
-              for (let RP = 0; RP < PP.lit - 1; ++RP) PP.p[RP] = JP[RP]
-            } else PP.p = new Array(1);
-            PP.p[PP.lit - 1] = JP
-          } else if (fP) {
-            let PP = 0;
-            for (let sP = 1 << vP - fP; sP > 0; sP--) {
-              const sP = AP[(RP << vP - fP) + PP];
-              if (sP.len || sP.p) throw new Error("Invalid table entry");
-              sP.len = fP, sP.lit = JP, PP++
+    function xe(ee, Qe, je, le, Me, ae) {
+      const Re = je.value,
+        ne = Ge(Qe, je),
+        Ye = Ge(Qe, je);
+      je.value += 4;
+      const re = Ge(Qe, je);
+      if (je.value += 4, ne < 0 || ne >= we || Ye < 0 || Ye >= we) throw new Error("Wrong HUF_ENCSIZE");
+      const oe = new Array(we),
+        Ke = new Array(fe);
+      ! function(ee) {
+        for (let Qe = 0; Qe < fe; Qe++) ee[Qe] = {}, ee[Qe].len = 0, ee[Qe].lit = 0, ee[Qe].p = null
+      }(Ke);
+      if (ke(ee, je, le - (je.value - Re), ne, Ye, oe), re > 8 * (le - (je.value - Re))) throw new Error("Wrong hufUncompress");
+      ! function(ee, Qe, je, le) {
+        for (; Qe <= je; Qe++) {
+          const je = Xe(ee[Qe]),
+            Me = Oe(ee[Qe]);
+          if (je >> Me) throw new Error("Invalid table entry");
+          if (Me > Ae) {
+            const ee = le[je >> Me - Ae];
+            if (ee.len) throw new Error("Invalid table entry");
+            if (ee.lit++, ee.p) {
+              const Qe = ee.p;
+              ee.p = new Array(ee.lit);
+              for (let je = 0; je < ee.lit - 1; ++je) ee.p[je] = Qe[je]
+            } else ee.p = new Array(1);
+            ee.p[ee.lit - 1] = Qe
+          } else if (Me) {
+            let ee = 0;
+            for (let ae = 1 << Ae - Me; ae > 0; ae--) {
+              const ae = le[(je << Ae - Me) + ee];
+              if (ae.len || ae.p) throw new Error("Invalid table entry");
+              ae.len = Me, ae.lit = Qe, ee++
             }
           }
         }
-      }(IP, GP, lP, gP),
-      function(PP, JP, RP, AP, fP, sP, SP, GP, lP) {
-        let wP = 0,
-          IP = 0;
-        const gP = SP,
-          jP = Math.trunc(AP.value + (fP + 7) / 8);
-        for (; AP.value < jP;) {
-          let fP = dP(wP, IP, RP, AP);
-          for (wP = fP.c, IP = fP.lc; IP >= vP;) {
-            const SP = JP[wP >> IP - vP & pP];
-            if (SP.len) {
-              IP -= SP.len;
-              const PP = KP(SP.lit, sP, wP, IP, RP, AP, GP, lP, gP);
-              PP && (wP = PP.c, IP = PP.lc)
+      }(oe, ne, Ye, Ke),
+      function(ee, Qe, je, le, Me, ae, Re, ne, Ye) {
+        let re = 0,
+          oe = 0;
+        const Ke = Re,
+          ie = Math.trunc(le.value + (Me + 7) / 8);
+        for (; le.value < ie;) {
+          let Me = se(re, oe, je, le);
+          for (re = Me.c, oe = Me.lc; oe >= Ae;) {
+            const Re = Qe[re >> oe - Ae & Ne];
+            if (Re.len) {
+              oe -= Re.len;
+              const ee = be(Re.lit, ae, re, oe, je, le, ne, Ye, Ke);
+              ee && (re = ee.c, oe = ee.lc)
             } else {
-              if (!SP.p) throw new Error("hufDecode issues");
-              let JP;
-              for (JP = 0; JP < SP.lit; JP++) {
-                const vP = CP(PP[SP.p[JP]]);
-                for (; IP < vP && AP.value < jP;) fP = dP(wP, IP, RP, AP), wP = fP.c, IP = fP.lc;
-                if (IP >= vP && MP(PP[SP.p[JP]]) == (wP >> IP - vP & (1 << vP) - 1)) {
-                  IP -= vP;
-                  const PP = KP(SP.p[JP], sP, wP, IP, RP, AP, GP, lP, gP);
-                  PP && (wP = PP.c, IP = PP.lc);
+              if (!Re.p) throw new Error("hufDecode issues");
+              let Qe;
+              for (Qe = 0; Qe < Re.lit; Qe++) {
+                const Ae = Oe(ee[Re.p[Qe]]);
+                for (; oe < Ae && le.value < ie;) Me = se(re, oe, je, le), re = Me.c, oe = Me.lc;
+                if (oe >= Ae && Xe(ee[Re.p[Qe]]) == (re >> oe - Ae & (1 << Ae) - 1)) {
+                  oe -= Ae;
+                  const ee = be(Re.p[Qe], ae, re, oe, je, le, ne, Ye, Ke);
+                  ee && (re = ee.c, oe = ee.lc);
                   break
                 }
               }
-              if (JP == SP.lit) throw new Error("HufDecode issues")
+              if (Qe == Re.lit) throw new Error("HufDecode issues")
             }
           }
         }
-        const yP = 8 - fP & 7;
-        for (wP >>= yP, IP -= yP; IP > 0;) {
-          const PP = JP[wP << vP - IP & pP];
-          if (!PP.len) throw new Error("HufDecode issues");
+        const we = 8 - Me & 7;
+        for (re >>= we, oe -= we; oe > 0;) {
+          const ee = Qe[re << Ae - oe & Ne];
+          if (!ee.len) throw new Error("HufDecode issues");
           {
-            IP -= PP.len;
-            const JP = KP(PP.lit, sP, wP, IP, RP, AP, GP, lP, gP);
-            JP && (wP = JP.c, IP = JP.lc)
+            oe -= ee.len;
+            const Qe = be(ee.lit, ae, re, oe, je, le, ne, Ye, Ke);
+            Qe && (re = Qe.c, oe = Qe.lc)
           }
         }
-      }(IP, gP, PP, RP, wP, lP, sP, fP, {
+      }(oe, Ke, ee, je, re, Ye, ae, Me, {
         value: 0
       })
     }
 
-    function tP(PP) {
-      return 65535 & PP
+    function Ee(ee) {
+      return 65535 & ee
     }
 
-    function bP(PP) {
-      const JP = tP(PP);
-      return JP > 32767 ? JP - 65536 : JP
+    function Ve(ee) {
+      const Qe = Ee(ee);
+      return Qe > 32767 ? Qe - 65536 : Qe
     }
 
-    function VP(PP, JP) {
-      const RP = bP(PP),
-        AP = bP(JP),
-        fP = RP + (1 & AP) + (AP >> 1);
+    function ue(ee, Qe) {
+      const je = Ve(ee),
+        le = Ve(Qe),
+        Me = je + (1 & le) + (le >> 1);
       return {
-        a: fP,
-        b: fP - AP
+        a: Me,
+        b: Me - le
       }
     }
 
-    function EP(PP, JP) {
-      const RP = tP(PP),
-        AP = tP(JP),
-        fP = RP - (AP >> 1) & qP;
+    function Ze(ee, Qe) {
+      const je = Ee(ee),
+        le = Ee(Qe),
+        Me = je - (le >> 1) & Ie;
       return {
-        a: AP + fP - kP & qP,
-        b: fP
+        a: le + Me - ye & Ie,
+        b: Me
       }
     }
 
-    function uP(PP, JP, RP, AP, fP, sP, SP) {
-      const GP = SP < 16384,
-        lP = RP > fP ? fP : RP;
-      let wP, IP, gP = 1;
-      for (; gP <= lP;) gP <<= 1;
-      for (gP >>= 1, wP = gP, gP >>= 1; gP >= 1;) {
-        IP = 0;
-        const SP = IP + sP * (fP - wP),
-          lP = sP * gP,
-          jP = sP * wP,
-          vP = AP * gP,
-          yP = AP * wP;
-        let zP, pP, xP, LP;
-        for (; IP <= SP; IP += jP) {
-          let fP = IP;
-          const sP = IP + AP * (RP - wP);
-          for (; fP <= sP; fP += yP) {
-            const RP = fP + vP,
-              AP = fP + lP,
-              sP = AP + vP;
-            if (GP) {
-              let SP = VP(PP[fP + JP], PP[AP + JP]);
-              zP = SP.a, xP = SP.b, SP = VP(PP[RP + JP], PP[sP + JP]), pP = SP.a, LP = SP.b, SP = VP(zP, pP), PP[fP + JP] = SP.a, PP[RP + JP] = SP.b, SP = VP(xP, LP), PP[AP + JP] = SP.a, PP[sP + JP] = SP.b
+    function De(ee, Qe, je, le, Me, ae, Re) {
+      const ne = Re < 16384,
+        Ye = je > Me ? Me : je;
+      let re, oe, Ke = 1;
+      for (; Ke <= Ye;) Ke <<= 1;
+      for (Ke >>= 1, re = Ke, Ke >>= 1; Ke >= 1;) {
+        oe = 0;
+        const Re = oe + ae * (Me - re),
+          Ye = ae * Ke,
+          ie = ae * re,
+          Ae = le * Ke,
+          we = le * re;
+        let fe, Ne, Pe, me;
+        for (; oe <= Re; oe += ie) {
+          let Me = oe;
+          const ae = oe + le * (je - re);
+          for (; Me <= ae; Me += we) {
+            const je = Me + Ae,
+              le = Me + Ye,
+              ae = le + Ae;
+            if (ne) {
+              let Re = ue(ee[Me + Qe], ee[le + Qe]);
+              fe = Re.a, Pe = Re.b, Re = ue(ee[je + Qe], ee[ae + Qe]), Ne = Re.a, me = Re.b, Re = ue(fe, Ne), ee[Me + Qe] = Re.a, ee[je + Qe] = Re.b, Re = ue(Pe, me), ee[le + Qe] = Re.a, ee[ae + Qe] = Re.b
             } else {
-              let SP = EP(PP[fP + JP], PP[AP + JP]);
-              zP = SP.a, xP = SP.b, SP = EP(PP[RP + JP], PP[sP + JP]), pP = SP.a, LP = SP.b, SP = EP(zP, pP), PP[fP + JP] = SP.a, PP[RP + JP] = SP.b, SP = EP(xP, LP), PP[AP + JP] = SP.a, PP[sP + JP] = SP.b
+              let Re = Ze(ee[Me + Qe], ee[le + Qe]);
+              fe = Re.a, Pe = Re.b, Re = Ze(ee[je + Qe], ee[ae + Qe]), Ne = Re.a, me = Re.b, Re = Ze(fe, Ne), ee[Me + Qe] = Re.a, ee[je + Qe] = Re.b, Re = Ze(Pe, me), ee[le + Qe] = Re.a, ee[ae + Qe] = Re.b
             }
           }
-          if (RP & gP) {
-            const RP = fP + lP;
-            let AP;
-            AP = GP ? VP(PP[fP + JP], PP[RP + JP]) : EP(PP[fP + JP], PP[RP + JP]), zP = AP.a, PP[RP + JP] = AP.b, PP[fP + JP] = zP
+          if (je & Ke) {
+            const je = Me + Ye;
+            let le;
+            le = ne ? ue(ee[Me + Qe], ee[je + Qe]) : Ze(ee[Me + Qe], ee[je + Qe]), fe = le.a, ee[je + Qe] = le.b, ee[Me + Qe] = fe
           }
         }
-        if (fP & gP) {
-          let fP = IP;
-          const sP = IP + AP * (RP - wP);
-          for (; fP <= sP; fP += yP) {
-            const RP = fP + vP;
-            let AP;
-            AP = GP ? VP(PP[fP + JP], PP[RP + JP]) : EP(PP[fP + JP], PP[RP + JP]), zP = AP.a, PP[RP + JP] = AP.b, PP[fP + JP] = zP
+        if (Me & Ke) {
+          let Me = oe;
+          const ae = oe + le * (je - re);
+          for (; Me <= ae; Me += we) {
+            const je = Me + Ae;
+            let le;
+            le = ne ? ue(ee[Me + Qe], ee[je + Qe]) : Ze(ee[Me + Qe], ee[je + Qe]), fe = le.a, ee[je + Qe] = le.b, ee[Me + Qe] = fe
           }
         }
-        wP = gP, gP >>= 1
+        re = Ke, Ke >>= 1
       }
-      return IP
+      return oe
     }
 
-    function PJ(PP) {
-      return new DataView(PP.array.buffer, PP.offset.value, PP.size)
+    function eQ(ee) {
+      return new DataView(ee.array.buffer, ee.offset.value, ee.size)
     }
 
-    function JJ(PP) {
-      const JP = PP.viewer.buffer.slice(PP.offset.value, PP.offset.value + PP.size),
-        RP = new Uint8Array(function(PP) {
-          let JP = PP.byteLength;
-          const RP = [];
-          let AP = 0;
-          const fP = new DataView(PP);
-          for (; JP > 0;) {
-            const PP = fP.getInt8(AP++);
-            if (PP < 0) {
-              const sP = -PP;
-              JP -= sP + 1;
-              for (let PP = 0; PP < sP; PP++) RP.push(fP.getUint8(AP++))
+    function QQ(ee) {
+      const Qe = ee.viewer.buffer.slice(ee.offset.value, ee.offset.value + ee.size),
+        je = new Uint8Array(function(ee) {
+          let Qe = ee.byteLength;
+          const je = [];
+          let le = 0;
+          const Me = new DataView(ee);
+          for (; Qe > 0;) {
+            const ee = Me.getInt8(le++);
+            if (ee < 0) {
+              const ae = -ee;
+              Qe -= ae + 1;
+              for (let ee = 0; ee < ae; ee++) je.push(Me.getUint8(le++))
             } else {
-              const sP = PP;
-              JP -= 2;
-              const SP = fP.getUint8(AP++);
-              for (let PP = 0; PP < sP + 1; PP++) RP.push(SP)
+              const ae = ee;
+              Qe -= 2;
+              const Re = Me.getUint8(le++);
+              for (let ee = 0; ee < ae + 1; ee++) je.push(Re)
             }
           }
-          return RP
-        }(JP)),
-        AP = new Uint8Array(RP.length);
-      return oP(RP), NP(RP, AP), new DataView(AP.buffer)
+          return je
+        }(Qe)),
+        le = new Uint8Array(je.length);
+      return qe(je), Je(je, le), new DataView(le.buffer)
     }
 
-    function RJ(PP) {
-      const JP = PP.array.slice(PP.offset.value, PP.offset.value + PP.size),
-        RP = fflate.unzlibSync(JP),
-        AP = new Uint8Array(RP.length);
-      return oP(RP), NP(RP, AP), new DataView(AP.buffer)
+    function jQ(ee) {
+      const Qe = ee.array.slice(ee.offset.value, ee.offset.value + ee.size),
+        je = fflate.unzlibSync(Qe),
+        le = new Uint8Array(je.length);
+      return qe(je), Je(je, le), new DataView(le.buffer)
     }
 
-    function AJ(PP) {
-      const JP = PP.array.slice(PP.offset.value, PP.offset.value + PP.size),
-        RP = fflate.unzlibSync(JP),
-        AP = PP.lines * PP.channels * PP.width,
-        fP = 1 == PP.type ? new Uint16Array(AP) : new Uint32Array(AP);
-      let sP = 0,
-        SP = 0;
-      const GP = new Array(4);
-      for (let lP = 0; lP < PP.lines; lP++)
-        for (let JP = 0; JP < PP.channels; JP++) {
-          let JP = 0;
-          switch (PP.type) {
+    function lQ(ee) {
+      const Qe = ee.array.slice(ee.offset.value, ee.offset.value + ee.size),
+        je = fflate.unzlibSync(Qe),
+        le = ee.lines * ee.channels * ee.width,
+        Me = 1 == ee.type ? new Uint16Array(le) : new Uint32Array(le);
+      let ae = 0,
+        Re = 0;
+      const ne = new Array(4);
+      for (let Ye = 0; Ye < ee.lines; Ye++)
+        for (let Qe = 0; Qe < ee.channels; Qe++) {
+          let Qe = 0;
+          switch (ee.type) {
             case 1:
-              GP[0] = sP, GP[1] = GP[0] + PP.width, sP = GP[1] + PP.width;
-              for (let AP = 0; AP < PP.width; ++AP) {
-                JP += RP[GP[0]++] << 8 | RP[GP[1]++], fP[SP] = JP, SP++
+              ne[0] = ae, ne[1] = ne[0] + ee.width, ae = ne[1] + ee.width;
+              for (let le = 0; le < ee.width; ++le) {
+                Qe += je[ne[0]++] << 8 | je[ne[1]++], Me[Re] = Qe, Re++
               }
               break;
             case 2:
-              GP[0] = sP, GP[1] = GP[0] + PP.width, GP[2] = GP[1] + PP.width, sP = GP[2] + PP.width;
-              for (let AP = 0; AP < PP.width; ++AP) {
-                JP += RP[GP[0]++] << 24 | RP[GP[1]++] << 16 | RP[GP[2]++] << 8, fP[SP] = JP, SP++
+              ne[0] = ae, ne[1] = ne[0] + ee.width, ne[2] = ne[1] + ee.width, ae = ne[2] + ee.width;
+              for (let le = 0; le < ee.width; ++le) {
+                Qe += je[ne[0]++] << 24 | je[ne[1]++] << 16 | je[ne[2]++] << 8, Me[Re] = Qe, Re++
               }
           }
         }
-      return new DataView(fP.buffer)
+      return new DataView(Me.buffer)
     }
 
-    function fJ(PP) {
-      const JP = PP.viewer,
-        RP = {
-          value: PP.offset.value
+    function MQ(ee) {
+      const Qe = ee.viewer,
+        je = {
+          value: ee.offset.value
         },
-        AP = new Uint16Array(PP.width * PP.scanlineBlockSize * (PP.channels * PP.type)),
-        fP = new Uint8Array(jP);
-      let sP = 0;
-      const SP = new Array(PP.channels);
-      for (let wP = 0; wP < PP.channels; wP++) SP[wP] = {}, SP[wP].start = sP, SP[wP].end = SP[wP].start, SP[wP].nx = PP.width, SP[wP].ny = PP.lines, SP[wP].size = PP.type, sP += SP[wP].nx * SP[wP].ny * SP[wP].size;
-      const GP = YP(JP, RP),
-        lP = YP(JP, RP);
-      if (lP >= jP) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (GP <= lP)
-        for (let wP = 0; wP < lP - GP + 1; wP++) fP[wP + GP] = aP(JP, RP);
-      const IP = new Uint16Array(gP),
-        vP = function(PP, JP) {
-          let RP = 0;
-          for (let fP = 0; fP < gP; ++fP)(0 == fP || PP[fP >> 3] & 1 << (7 & fP)) && (JP[RP++] = fP);
-          const AP = RP - 1;
-          for (; RP < gP;) JP[RP++] = 0;
-          return AP
-        }(fP, IP),
-        yP = hP(JP, RP);
-      UP(PP.array, JP, RP, yP, AP, sP);
-      for (let wP = 0; wP < PP.channels; ++wP) {
-        const PP = SP[wP];
-        for (let JP = 0; JP < SP[wP].size; ++JP) uP(AP, PP.start + JP, PP.nx, PP.size, PP.ny, PP.nx * PP.size, vP)
-      }! function(PP, JP, RP) {
-        for (let AP = 0; AP < RP; ++AP) JP[AP] = PP[JP[AP]]
-      }(IP, AP, sP);
-      let zP = 0;
-      const pP = new Uint8Array(AP.buffer.byteLength);
-      for (let gP = 0; gP < PP.lines; gP++)
-        for (let JP = 0; JP < PP.channels; JP++) {
-          const PP = SP[JP],
-            RP = PP.nx * PP.size,
-            fP = new Uint8Array(AP.buffer, PP.end * wP, RP * wP);
-          pP.set(fP, zP), zP += RP * wP, PP.end += RP
+        le = new Uint16Array(ee.width * ee.scanlineBlockSize * (ee.channels * ee.type)),
+        Me = new Uint8Array(ie);
+      let ae = 0;
+      const Re = new Array(ee.channels);
+      for (let re = 0; re < ee.channels; re++) Re[re] = {}, Re[re].start = ae, Re[re].end = Re[re].start, Re[re].nx = ee.width, Re[re].ny = ee.lines, Re[re].size = ee.type, ae += Re[re].nx * Re[re].ny * Re[re].size;
+      const ne = ge(Qe, je),
+        Ye = ge(Qe, je);
+      if (Ye >= ie) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (ne <= Ye)
+        for (let re = 0; re < Ye - ne + 1; re++) Me[re + ne] = Fe(Qe, je);
+      const oe = new Uint16Array(Ke),
+        Ae = function(ee, Qe) {
+          let je = 0;
+          for (let Me = 0; Me < Ke; ++Me)(0 == Me || ee[Me >> 3] & 1 << (7 & Me)) && (Qe[je++] = Me);
+          const le = je - 1;
+          for (; je < Ke;) Qe[je++] = 0;
+          return le
+        }(Me, oe),
+        we = Ge(Qe, je);
+      xe(ee.array, Qe, je, we, le, ae);
+      for (let re = 0; re < ee.channels; ++re) {
+        const ee = Re[re];
+        for (let Qe = 0; Qe < Re[re].size; ++Qe) De(le, ee.start + Qe, ee.nx, ee.size, ee.ny, ee.nx * ee.size, Ae)
+      }! function(ee, Qe, je) {
+        for (let le = 0; le < je; ++le) Qe[le] = ee[Qe[le]]
+      }(oe, le, ae);
+      let fe = 0;
+      const Ne = new Uint8Array(le.buffer.byteLength);
+      for (let Ke = 0; Ke < ee.lines; Ke++)
+        for (let Qe = 0; Qe < ee.channels; Qe++) {
+          const ee = Re[Qe],
+            je = ee.nx * ee.size,
+            Me = new Uint8Array(le.buffer, ee.end * re, je * re);
+          Ne.set(Me, fe), fe += je * re, ee.end += je
         }
-      return new DataView(pP.buffer)
+      return new DataView(Ne.buffer)
     }
-    var sJ, SJ = RP(44651);
-    ! function(PP) {
-      PP[PP.Float = 0] = "Float", PP[PP.HalfFloat = 1] = "HalfFloat"
-    }(sJ || (sJ = {}));
-    class GJ {}
-    async function lJ(PP, JP, RP, AP) {
-      const fP = {
+    var aQ, RQ = je(44522);
+    ! function(ee) {
+      ee[ee.Float = 0] = "Float", ee[ee.HalfFloat = 1] = "HalfFloat"
+    }(aQ || (aQ = {}));
+    class nQ {}
+    async function YQ(ee, Qe, je, le) {
+      const Me = {
         size: 0,
-        viewer: JP,
-        array: new Uint8Array(JP.buffer),
-        offset: RP,
-        width: PP.dataWindow.xMax - PP.dataWindow.xMin + 1,
-        height: PP.dataWindow.yMax - PP.dataWindow.yMin + 1,
-        channels: PP.channels.length,
+        viewer: Qe,
+        array: new Uint8Array(Qe.buffer),
+        offset: je,
+        width: ee.dataWindow.xMax - ee.dataWindow.xMin + 1,
+        height: ee.dataWindow.yMax - ee.dataWindow.yMin + 1,
+        channels: ee.channels.length,
         channelLineOffsets: {},
         scanOrder: () => 0,
         bytesPerLine: 0,
@@ -595,174 +595,174 @@ export const modules = {
         linearSpace: !1,
         textureType: 0
       };
-      switch (PP.compression) {
-        case ZP.NO_COMPRESSION:
-          fP.lines = 1, fP.uncompress = PJ;
+      switch (ee.compression) {
+        case ce.NO_COMPRESSION:
+          Me.lines = 1, Me.uncompress = eQ;
           break;
-        case ZP.RLE_COMPRESSION:
-          fP.lines = 1, fP.uncompress = JJ;
+        case ce.RLE_COMPRESSION:
+          Me.lines = 1, Me.uncompress = QQ;
           break;
-        case ZP.ZIPS_COMPRESSION:
-          fP.lines = 1, fP.uncompress = RJ, await SJ.e.LoadScriptAsync(GJ.FFLATEUrl);
+        case ce.ZIPS_COMPRESSION:
+          Me.lines = 1, Me.uncompress = jQ, await RQ.f.LoadScriptAsync(nQ.FFLATEUrl);
           break;
-        case ZP.ZIP_COMPRESSION:
-          fP.lines = 16, fP.uncompress = RJ, await SJ.e.LoadScriptAsync(GJ.FFLATEUrl);
+        case ce.ZIP_COMPRESSION:
+          Me.lines = 16, Me.uncompress = jQ, await RQ.f.LoadScriptAsync(nQ.FFLATEUrl);
           break;
-        case ZP.PIZ_COMPRESSION:
-          fP.lines = 32, fP.uncompress = fJ;
+        case ce.PIZ_COMPRESSION:
+          Me.lines = 32, Me.uncompress = MQ;
           break;
-        case ZP.PXR24_COMPRESSION:
-          fP.lines = 16, fP.uncompress = AJ, await SJ.e.LoadScriptAsync(GJ.FFLATEUrl);
+        case ce.PXR24_COMPRESSION:
+          Me.lines = 16, Me.uncompress = lQ, await RQ.f.LoadScriptAsync(nQ.FFLATEUrl);
           break;
         default:
-          throw new Error(ZP[PP.compression] + " is unsupported")
+          throw new Error(ce[ee.compression] + " is unsupported")
       }
-      fP.scanlineBlockSize = fP.lines;
-      const sP = {};
-      for (const GP of PP.channels) switch (GP.name) {
+      Me.scanlineBlockSize = Me.lines;
+      const ae = {};
+      for (const ne of ee.channels) switch (ne.name) {
         case "R":
         case "G":
         case "B":
         case "A":
         case "Y":
-          sP[GP.name] = !0, fP.type = GP.pixelType
+          ae[ne.name] = !0, Me.type = ne.pixelType
       }
-      let SP = !1;
-      if (sP.R && sP.G && sP.B && sP.A) fP.outputChannels = 4, fP.decodeChannels = {
+      let Re = !1;
+      if (ae.R && ae.G && ae.B && ae.A) Me.outputChannels = 4, Me.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (sP.R && sP.G && sP.B) SP = !0, fP.outputChannels = 4, fP.decodeChannels = {
+      else if (ae.R && ae.G && ae.B) Re = !0, Me.outputChannels = 4, Me.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (sP.R && sP.G) fP.outputChannels = 2, fP.decodeChannels = {
+      else if (ae.R && ae.G) Me.outputChannels = 2, Me.decodeChannels = {
         R: 0,
         G: 1
       };
-      else if (sP.R) fP.outputChannels = 1, fP.decodeChannels = {
+      else if (ae.R) Me.outputChannels = 1, Me.decodeChannels = {
         R: 0
       };
       else {
-        if (!sP.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        fP.outputChannels = 1, fP.decodeChannels = {
+        if (!ae.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        Me.outputChannels = 1, Me.decodeChannels = {
           Y: 0
         }
       }
-      if (1 === fP.type) switch (AP) {
-        case sJ.Float:
-          fP.getter = OP, fP.inputSize = wP;
+      if (1 === Me.type) switch (le) {
+        case aQ.Float:
+          Me.getter = Le, Me.inputSize = re;
           break;
-        case sJ.HalfFloat:
-          fP.getter = YP, fP.inputSize = wP
+        case aQ.HalfFloat:
+          Me.getter = ge, Me.inputSize = re
       } else {
-        if (2 !== fP.type) throw new Error("Unsupported pixelType " + fP.type + " for " + PP.compression);
-        switch (AP) {
-          case sJ.Float:
-            fP.getter = mP, fP.inputSize = GP;
+        if (2 !== Me.type) throw new Error("Unsupported pixelType " + Me.type + " for " + ee.compression);
+        switch (le) {
+          case aQ.Float:
+            Me.getter = ze, Me.inputSize = ne;
             break;
-          case sJ.HalfFloat:
-            fP.getter = rP, fP.inputSize = GP
+          case aQ.HalfFloat:
+            Me.getter = Te, Me.inputSize = ne
         }
       }
-      fP.blockCount = fP.height / fP.scanlineBlockSize;
-      for (let GP = 0; GP < fP.blockCount; GP++) WP(JP, RP);
-      const lP = fP.width * fP.height * fP.outputChannels;
-      switch (AP) {
-        case sJ.Float:
-          fP.byteArray = new Float32Array(lP), fP.textureType = 1, SP && fP.byteArray.fill(1, 0, lP);
+      Me.blockCount = Me.height / Me.scanlineBlockSize;
+      for (let ne = 0; ne < Me.blockCount; ne++) Be(Qe, je);
+      const Ye = Me.width * Me.height * Me.outputChannels;
+      switch (le) {
+        case aQ.Float:
+          Me.byteArray = new Float32Array(Ye), Me.textureType = 1, Re && Me.byteArray.fill(1, 0, Ye);
           break;
-        case sJ.HalfFloat:
-          fP.byteArray = new Uint16Array(lP), fP.textureType = 2, SP && fP.byteArray.fill(15360, 0, lP);
+        case aQ.HalfFloat:
+          Me.byteArray = new Uint16Array(Ye), Me.textureType = 2, Re && Me.byteArray.fill(15360, 0, Ye);
           break;
         default:
-          throw new Error("Unsupported type: " + AP)
+          throw new Error("Unsupported type: " + le)
       }
-      let IP = 0;
-      for (const GP of PP.channels) void 0 !== fP.decodeChannels[GP.name] && (fP.channelLineOffsets[GP.name] = IP * fP.width), IP += 2 * GP.pixelType;
-      return fP.bytesPerLine = fP.width * IP, fP.outLineWidth = fP.width * fP.outputChannels, "INCREASING_Y" === PP.lineOrder ? fP.scanOrder = PP => PP : fP.scanOrder = PP => fP.height - 1 - PP, 4 == fP.outputChannels ? (fP.format = 5, fP.linearSpace = !0) : (fP.format = 6, fP.linearSpace = !1), fP
+      let oe = 0;
+      for (const ne of ee.channels) void 0 !== Me.decodeChannels[ne.name] && (Me.channelLineOffsets[ne.name] = oe * Me.width), oe += 2 * ne.pixelType;
+      return Me.bytesPerLine = Me.width * oe, Me.outLineWidth = Me.width * Me.outputChannels, "INCREASING_Y" === ee.lineOrder ? Me.scanOrder = ee => ee : Me.scanOrder = ee => Me.height - 1 - ee, 4 == Me.outputChannels ? (Me.format = 5, Me.linearSpace = !0) : (Me.format = 6, Me.linearSpace = !1), Me
     }
 
-    function wJ(PP, JP, RP, AP) {
-      const fP = {
+    function rQ(ee, Qe, je, le) {
+      const Me = {
         value: 0
       };
-      for (let sP = 0; sP < PP.height / PP.scanlineBlockSize; sP++) {
-        const SP = TP(RP, AP) - JP.dataWindow.yMin;
-        PP.size = hP(RP, AP), PP.lines = SP + PP.scanlineBlockSize > PP.height ? PP.height - SP : PP.scanlineBlockSize;
-        const GP = PP.size < PP.lines * PP.bytesPerLine && PP.uncompress ? PP.uncompress(PP) : PJ(PP);
-        AP.value += PP.size;
-        for (let RP = 0; RP < PP.scanlineBlockSize; RP++) {
-          const AP = sP * PP.scanlineBlockSize,
-            SP = RP + PP.scanOrder(AP);
-          if (SP >= PP.height) continue;
-          const lP = RP * PP.bytesPerLine,
-            wP = (PP.height - 1 - SP) * PP.outLineWidth;
-          for (let RP = 0; RP < PP.channels; RP++) {
-            const AP = JP.channels[RP].name,
-              sP = PP.channelLineOffsets[AP],
-              SP = PP.decodeChannels[AP];
-            if (void 0 !== SP) {
-              fP.value = lP + sP;
-              for (let JP = 0; JP < PP.width; JP++) {
-                const RP = wP + JP * PP.outputChannels + SP;
-                PP.byteArray && (PP.byteArray[RP] = PP.getter(GP, fP))
+      for (let ae = 0; ae < ee.height / ee.scanlineBlockSize; ae++) {
+        const Re = he(je, le) - Qe.dataWindow.yMin;
+        ee.size = Ge(je, le), ee.lines = Re + ee.scanlineBlockSize > ee.height ? ee.height - Re : ee.scanlineBlockSize;
+        const ne = ee.size < ee.lines * ee.bytesPerLine && ee.uncompress ? ee.uncompress(ee) : eQ(ee);
+        le.value += ee.size;
+        for (let je = 0; je < ee.scanlineBlockSize; je++) {
+          const le = ae * ee.scanlineBlockSize,
+            Re = je + ee.scanOrder(le);
+          if (Re >= ee.height) continue;
+          const Ye = je * ee.bytesPerLine,
+            re = (ee.height - 1 - Re) * ee.outLineWidth;
+          for (let je = 0; je < ee.channels; je++) {
+            const le = Qe.channels[je].name,
+              ae = ee.channelLineOffsets[le],
+              Re = ee.decodeChannels[le];
+            if (void 0 !== Re) {
+              Me.value = Ye + ae;
+              for (let Qe = 0; Qe < ee.width; Qe++) {
+                const je = re + Qe * ee.outputChannels + Re;
+                ee.byteArray && (ee.byteArray[je] = ee.getter(ne, Me))
               }
             }
           }
         }
       }
     }
-    GJ.DefaultOutputType = sJ.HalfFloat, GJ.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class IJ {
+    nQ.DefaultOutputType = aQ.HalfFloat, nQ.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class oQ {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(PP, JP, RP, AP, fP) {
+      loadCubeData(ee, Qe, je, le, Me) {
         throw ".exr not supported in Cube."
       }
-      loadData(PP, JP, RP) {
-        const fP = new DataView(PP.buffer),
-          sP = {
+      loadData(ee, Qe, je) {
+        const Me = new DataView(ee.buffer),
+          ae = {
             value: 0
           },
-          SP = FP(fP, sP);
-        lJ(SP, fP, sP, GJ.DefaultOutputType).then((PP => {
-          wJ(PP, SP, fP, sP);
-          const AP = SP.dataWindow.xMax - SP.dataWindow.xMin + 1,
-            GP = SP.dataWindow.yMax - SP.dataWindow.yMin + 1;
-          RP(AP, GP, JP.generateMipMaps, !1, (() => {
-            const RP = JP.Ky();
-            JP.format = SP.format, JP.type = PP.textureType, JP.invertY = !1, JP._gammaSpace = !SP.linearSpace, PP.byteArray && RP._uploadDataToTextureDirectly(JP, PP.byteArray, 0, 0, void 0, !0)
+          Re = Ce(Me, ae);
+        YQ(Re, Me, ae, nQ.DefaultOutputType).then((ee => {
+          rQ(ee, Re, Me, ae);
+          const le = Re.dataWindow.xMax - Re.dataWindow.xMin + 1,
+            ne = Re.dataWindow.yMax - Re.dataWindow.yMin + 1;
+          je(le, ne, Qe.generateMipMaps, !1, (() => {
+            const je = Qe.Dw();
+            Qe.format = Re.format, Qe.type = ee.textureType, Qe.invertY = !1, Qe._gammaSpace = !Re.linearSpace, ee.byteArray && je._uploadDataToTextureDirectly(Qe, ee.byteArray, 0, 0, void 0, !0)
           }))
-        })).catch((PP => {
-          AP.e.Error("Failed to load EXR texture: ", PP)
+        })).catch((ee => {
+          le.d.Error("Failed to load EXR texture: ", ee)
         }))
       }
     }
-    async function gJ(PP) {
-      const JP = new DataView(PP),
-        RP = {
+    async function KQ(ee) {
+      const Qe = new DataView(ee),
+        je = {
           value: 0
         },
-        fP = FP(JP, RP);
+        Me = Ce(Qe, je);
       try {
-        const PP = await lJ(fP, JP, RP, sJ.Float);
-        return wJ(PP, fP, JP, RP), PP.byteArray ? {
-          width: fP.dataWindow.xMax - fP.dataWindow.xMin + 1,
-          height: fP.dataWindow.yMax - fP.dataWindow.yMin + 1,
-          data: new Float32Array(PP.byteArray)
-        } : (AP.e.Error("Failed to decode EXR data: No byte array available."), {
+        const ee = await YQ(Me, Qe, je, aQ.Float);
+        return rQ(ee, Me, Qe, je), ee.byteArray ? {
+          width: Me.dataWindow.xMax - Me.dataWindow.xMin + 1,
+          height: Me.dataWindow.yMax - Me.dataWindow.yMin + 1,
+          data: new Float32Array(ee.byteArray)
+        } : (le.d.Error("Failed to decode EXR data: No byte array available."), {
           width: 0,
           height: 0,
           data: null
         })
-      } catch (sP) {
-        AP.e.Error("Failed to load EXR data: ", sP)
+      } catch (ae) {
+        le.d.Error("Failed to load EXR data: ", ae)
       }
       return {
         width: 0,
@@ -773,4 +773,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

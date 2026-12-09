@@ -1,15 +1,15 @@
 export const id = 233;
 export const ids = [233];
 export const modules = {
-  36836: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      getLatestPublishedUpdateLog: () => GP,
-      updateLogsData: () => SP
+  36834: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      getLatestPublishedUpdateLog: () => ne,
+      updateLogsData: () => Re
     });
-    var AP = RP(198),
-      fP = RP(445);
-    const sP = "\xa0\xa0\xa0\xa0",
-      SP = [{
+    var le = je(209),
+      Me = je(439);
+    const ae = "\xa0\xa0\xa0\xa0",
+      Re = [{
         author: ["AnxietreeDev", "Harry", "Oliver"],
         date: new Date("2026-12-04T17:00:00Z"),
         title: "\u27289 new characters in the Store!\u2728",
@@ -17,14 +17,14 @@ export const modules = {
         image: "new_characters_december.jpg",
         onClickImage: {
           type: "openMenu",
-          menu: fP.r.COSMETIC_SHOP
+          menu: Me.r.COSMETIC_SHOP
         },
         callToAction: {
           color: "rainbow",
           label: "Go to Store!",
           action: {
             type: "openMenu",
-            menu: fP.r.COSMETIC_SHOP
+            menu: Me.r.COSMETIC_SHOP
           }
         }
       }, {
@@ -113,14 +113,14 @@ export const modules = {
         image: "CosmeticPacks.jpg",
         onClickImage: {
           type: "openMenu",
-          menu: fP.r.COSMETIC_SHOP
+          menu: Me.r.COSMETIC_SHOP
         },
         callToAction: {
           color: "rainbow",
           label: "Go to Store!",
           action: {
             type: "openMenu",
-            menu: fP.r.COSMETIC_SHOP
+            menu: Me.r.COSMETIC_SHOP
           }
         }
       }, {
@@ -187,7 +187,7 @@ export const modules = {
         }
       }, {
         author: "ellie",
-        date: AP.h,
+        date: le.h,
         title: "Skyblock: Wild Infernos! \ud83d\udd25",
         description: "A fire mage has vanished into the Wild Infernos, and Emberwatch Outpost needs your help!\n\n Climb the Tower of Doom, escape the Shuffling Crypt and earn the Magmaward, the only armour that survives the volcano. Finish Lorenzo's combat lessons in the Hub and he'll show you the way.",
         image: "skyblock_wild_infernos.jpg",
@@ -268,7 +268,7 @@ export const modules = {
         }
       }, {
         author: ["Dirty Flea Sack", "ellie", "Harry"],
-        date: AP.e,
+        date: le.d,
         title: "Skyblock: Cragrock Mines! \u26cf\ufe0f",
         description: "A meteor has struck Cragrock Mines, and the dwarves need your help!\n\n Ride a cannon over a lava lake, drive a gold-mining drill and earn the trust of the wary Elder Crag. Finish Ruby's mining lessons in the Hub and she'll show you the way.",
         image: "skyblock_cragrock_mines.jpg",
@@ -294,7 +294,7 @@ export const modules = {
           label: "Open Social",
           action: {
             type: "openMenu",
-            menu: fP.r.SOCIAL
+            menu: Me.r.SOCIAL
           }
         },
         showPopupOnLoad: !1
@@ -962,7 +962,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: fP.r.COSMETIC_SHOP
+            menu: Me.r.COSMETIC_SHOP
           }
         }
       }, {
@@ -976,7 +976,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: fP.r.COSMETIC_SHOP
+            menu: Me.r.COSMETIC_SHOP
           }
         }
       }, {
@@ -1052,7 +1052,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: fP.r.COSMETIC_SHOP
+            menu: Me.r.COSMETIC_SHOP
           }
         }
       }, {
@@ -1232,7 +1232,7 @@ export const modules = {
           label: "Go to Shop!",
           action: {
             type: "openMenu",
-            menu: fP.r.COSMETIC_SHOP
+            menu: Me.r.COSMETIC_SHOP
           }
         }
       }, {
@@ -1524,7 +1524,7 @@ export const modules = {
       }, {
         date: new Date("2026-01-28T14:00:00Z"),
         title: "1v1 Fights Update!",
-        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${sP}\u2022\tRANKS! What rank will you be?\n\t${sP}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${sP}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${sP}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${sP}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
+        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${ae}\u2022\tRANKS! What rank will you be?\n\t${ae}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${ae}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${ae}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${ae}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
         image: "ranked_pvp.jpg",
         author: ["Slushie"],
         callToAction: {
@@ -1552,7 +1552,7 @@ export const modules = {
       }, {
         date: new Date("2026-01-22T14:00:00Z"),
         title: "Ranked PvP is here!",
-        description: `Ranked PvP is here!\n\t${sP}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${sP}\u2022\tPlay your placement games to get an MMR value!\n\t${sP}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
+        description: `Ranked PvP is here!\n\t${ae}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${ae}\u2022\tPlay your placement games to get an MMR value!\n\t${ae}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
         image: "ranked_pvp.jpg",
         author: ["Slushie"],
         callToAction: {
@@ -1648,7 +1648,7 @@ export const modules = {
       }, {
         date: new Date("2025-12-16T11:15:00Z"),
         title: "One Block Cross-Lobby Islands & Portal Skins!",
-        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${sP}\u2022\tYou can now migrate your island to any lobby you want!\n\t${sP}\u2022\tYou can also freely switch between your different islands at any time.\n\t${sP}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${sP}\u2022\tYou can now change what your portal looks like.\n\t${sP}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
+        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${ae}\u2022\tYou can now migrate your island to any lobby you want!\n\t${ae}\u2022\tYou can also freely switch between your different islands at any time.\n\t${ae}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${ae}\u2022\tYou can now change what your portal looks like.\n\t${ae}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
         image: "ob_portal_skins.jpg",
         author: ["Slushie", "jasninus"],
         callToAction: {
@@ -1880,7 +1880,7 @@ export const modules = {
           label: "Try it now",
           action: {
             type: "openMenu",
-            menu: fP.r.CUSTOMISATION
+            menu: Me.r.CUSTOMISATION
           }
         }
       }, {
@@ -1900,7 +1900,7 @@ export const modules = {
           label: "Try it now",
           action: {
             type: "openMenu",
-            menu: fP.r.CUSTOMISATION
+            menu: Me.r.CUSTOMISATION
           }
         }
       }, {
@@ -2868,13 +2868,13 @@ export const modules = {
         title: "Started Update Log"
       }];
 
-    function GP(PP) {
-      const JP = Date.now();
-      let RP = null;
-      for (const AP of SP) AP.date.getTime() > JP || PP && !PP(AP) || (!RP || AP.date.getTime() > RP.date.getTime()) && (RP = AP);
-      return RP
+    function ne(ee) {
+      const Qe = Date.now();
+      let je = null;
+      for (const le of Re) le.date.getTime() > Qe || ee && !ee(le) || (!je || le.date.getTime() > je.date.getTime()) && (je = le);
+      return je
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

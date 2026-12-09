@@ -1,51 +1,51 @@
 export const id = 285;
 export const ids = [285];
 export const modules = {
-  39988: (PP, JP, RP) => {
-    RP.d(JP, {
-      showInterestPopup: () => lP
+  39957: (ee, Qe, je) => {
+    je.d(Qe, {
+      showInterestPopup: () => Ye
     });
-    RP(6283);
-    var AP = RP(71),
-      fP = RP(1658),
-      sP = RP(6289),
-      SP = RP(5880),
-      GP = RP(1536);
+    je(6280);
+    var le = je(69),
+      Me = je(1638),
+      ae = je(6284),
+      Re = je(5843),
+      ne = je(1515);
 
-    function lP() {
-      const PP = {
+    function Ye() {
+      const ee = {
         saved: !1
       };
-      return fP.NotificationProvider.showCustomPopup({
-        body: JP => (0, GP.jsx)(wP, {
-          onSave: RP => {
-            PP.saved = !0, (0, SP.k)(RP), JP()
+      return Me.NotificationProvider.showCustomPopup({
+        body: Qe => (0, ne.jsx)(re, {
+          onSave: je => {
+            ee.saved = !0, (0, Re.j)(je), Qe()
           },
-          onSkip: JP
+          onSkip: Qe
         }),
         middleScreenPopupClassName: "InterestPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         onClose: () => {
-          PP.saved || (0, SP.o)("popup")
+          ee.saved || (0, Re.m)("popup")
         }
       })
     }
 
-    function wP(PP) {
+    function re(ee) {
       let {
-        onSave: JP,
-        onSkip: RP
-      } = PP;
-      return (0, AP.useEffect)((() => {
-        (0, SP.j)()
-      }), []), (0, GP.jsx)(sP.d, {
-        onSave: JP,
-        onSkip: RP,
+        onSave: Qe,
+        onSkip: je
+      } = ee;
+      return (0, le.useEffect)((() => {
+        (0, Re.g)()
+      }), []), (0, ne.jsx)(ae.c, {
+        onSave: Qe,
+        onSkip: je,
         padDefaultFocus: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

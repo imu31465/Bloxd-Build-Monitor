@@ -1,396 +1,396 @@
 export const id = 191;
 export const ids = [191];
 export const modules = {
-  37115: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => gP
+  37120: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Ke
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(1826),
-      SP = RP(1817),
-      GP = RP(2563),
-      lP = RP(2359),
-      wP = RP(1536);
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(1815),
+      Re = je(1813),
+      ne = je(2540),
+      Ye = je(2320),
+      re = je(1515);
 
-    function IP(PP) {
-      return Array.isArray(PP) ? PP.map((PP => "object" === typeof PP && "style" in PP && PP.style ? {
-        ...PP,
+    function oe(ee) {
+      return Array.isArray(ee) ? ee.map((ee => "object" === typeof ee && "style" in ee && ee.style ? {
+        ...ee,
         style: {
-          ...PP.style,
+          ...ee.style,
           colour: void 0,
           color: void 0
         }
-      } : PP)) : PP
+      } : ee)) : ee
     }
 
-    function gP(PP) {
-      var JP, RP;
+    function Ke(ee) {
+      var Qe, je;
       let {
-        title: AP,
-        buttonText: gP,
-        onClick: jP,
-        analyticsClick: vP,
-        touchPressOn: yP,
-        compact: zP = !1
-      } = PP;
-      return (0, wP.jsxs)("div", {
-        className: fP()("ShopHyperOffer", {
-          Compact: zP
+        title: le,
+        buttonText: Ke,
+        onClick: ie,
+        analyticsClick: Ae,
+        touchPressOn: we,
+        compact: fe = !1
+      } = ee;
+      return (0, re.jsxs)("div", {
+        className: Me()("ShopHyperOffer", {
+          Compact: fe
         }),
         "data-pad-focusable": !0,
-        ...(0, sP.getAnalyticsClickAttributes)(vP),
-        ...yP ? (0, SP.f)(jP, yP) : {
-          onClick: jP
+        ...(0, ae.getAnalyticsClickAttributes)(Ae),
+        ...we ? (0, Re.g)(ie, we) : {
+          onClick: ie
         },
-        children: [(0, wP.jsx)(GP.d, {
+        children: [(0, re.jsx)(ne.c, {
           className: "ShopHyperOfferLogo"
-        }), (0, wP.jsx)("div", {
+        }), (0, re.jsx)("div", {
           className: "ShopHyperOfferTitle",
-          children: (0, wP.jsx)(lP.d, {
-            text: null !== (JP = IP(AP)) && void 0 !== JP ? JP : ""
+          children: (0, re.jsx)(Ye.e, {
+            text: null !== (Qe = oe(le)) && void 0 !== Qe ? Qe : ""
           })
-        }), !zP && void 0 !== gP && (0, wP.jsx)("div", {
+        }), !fe && void 0 !== Ke && (0, re.jsx)("div", {
           className: "ShopHyperOfferButton",
-          children: (0, wP.jsx)(lP.d, {
-            text: null !== (RP = IP(gP)) && void 0 !== RP ? RP : ""
+          children: (0, re.jsx)(Ye.e, {
+            text: null !== (je = oe(Ke)) && void 0 !== je ? je : ""
           })
         })]
       })
     }
   },
-  11192: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => lP
+  11178: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Ye
     });
-    var AP = RP(16),
-      fP = RP(2769),
-      sP = RP(1658),
-      SP = RP(1725),
-      GP = RP(5834);
-    const lP = async () => {
-      if ((0, SP.m)()) {
-        if (!0 !== await sP.NotificationProvider.showPromptPopup({
+    var le = je(20),
+      Me = je(2716),
+      ae = je(1638),
+      Re = je(1704),
+      ne = je(5799);
+    const Ye = async () => {
+      if ((0, Re.k)()) {
+        if (!0 !== await ae.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             destructive: !0
-          }).getResult() || "inGame" !== AP.e.get("gameState")) return
+          }).getResult() || "inGame" !== le.d.get("gameState")) return
       }
-      const PP = await (0, GP.e)();
-      "stay" !== PP && "inGame" === AP.e.get("gameState") && ("save" === PP && (0, GP.j)(), (0, fP.d)())
+      const ee = await (0, ne.c)();
+      "stay" !== ee && "inGame" === le.d.get("gameState") && ("save" === ee && (0, ne.f)(), (0, Me.f)())
     }
   },
-  43360: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP
+  43316: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Me
     });
-    const AP = 1e3;
+    const le = 1e3;
 
-    function fP(PP, JP) {
-      const RP = performance.now() + PP;
-      return 0 !== JP && Math.abs(RP - JP) < AP ? JP : RP
+    function Me(ee, Qe) {
+      const je = performance.now() + ee;
+      return 0 !== Qe && Math.abs(je - Qe) < le ? Qe : je
     }
   },
-  43353: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => sP,
-      e: () => SP
+  43309: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ae,
+      e: () => Re
     });
-    var AP = RP(23),
-      fP = RP(1729);
-    class sP {
-      constructor(PP, JP) {
-        this.sliceEvent = PP, this.slices = JP, this.seq = 0
+    var le = je(28),
+      Me = je(1709);
+    class ae {
+      constructor(ee, Qe) {
+        this.sliceEvent = ee, this.slices = Qe, this.seq = 0
       }
-      get(PP) {
-        return this.slices[PP]
+      get(ee) {
+        return this.slices[ee]
       }
-      set(PP, JP) {
-        this.slices[PP] = JP, AP.m.lg(this.sliceEvent(PP), JP, !0)
+      set(ee, Qe) {
+        this.slices[ee] = Qe, le.i.iK(this.sliceEvent(ee), Qe, !0)
       }
-      entry(PP) {
+      entry(ee) {
         return {
           seq: ++this.seq,
           at: performance.now(),
-          wire: PP
+          wire: ee
         }
       }
     }
 
-    function SP(PP, JP) {
-      return (0, fP.e)(PP.sliceEvent(JP), (() => PP.get(JP)))
+    function Re(ee, Qe) {
+      return (0, Me.d)(ee.sliceEvent(Qe), (() => ee.get(Qe)))
     }
   },
-  43332: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      default: () => BJ
+  43281: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      default: () => dQ
     });
-    var AP = RP(71);
-    const fP = "bedwarsLobby";
-    var sP = RP(3902),
-      SP = RP(41970),
-      GP = RP(43338),
-      lP = RP(1337),
-      wP = RP.n(lP),
-      IP = RP(445),
-      gP = RP(433),
-      jP = RP(752),
-      vP = RP(16),
-      yP = RP(11192),
-      zP = RP(2460),
-      pP = RP(1706),
-      xP = RP(2359),
-      LP = RP(1784),
-      HP = RP(1442),
-      ZP = RP(43347),
-      nP = RP(43350),
-      DP = RP(2537),
-      TP = RP(40511),
-      hP = RP(43353),
-      aP = RP(37173),
-      YP = RP(1536);
-    const iP = "bedwarsOverlays:",
-      WP = {
-        void: `${iP}diedVoid`,
-        fall: `${iP}diedFall`,
-        mob: `${iP}diedMob`,
+    var le = je(69);
+    const Me = "bedwarsLobby";
+    var ae = je(3916),
+      Re = je(41897),
+      ne = je(43285),
+      Ye = je(1315),
+      re = je.n(Ye),
+      oe = je(439),
+      Ke = je(430),
+      ie = je(706),
+      Ae = je(20),
+      we = je(11178),
+      fe = je(2434),
+      Ne = je(1676),
+      Pe = je(2320),
+      me = je(1768),
+      pe = je(1412),
+      ce = je(43301),
+      ve = je(43307),
+      Se = je(2516),
+      he = je(40467),
+      Ge = je(43309),
+      Fe = je(37161),
+      ge = je(1515);
+    const te = "bedwarsOverlays:",
+      Be = {
+        void: `${te}diedVoid`,
+        fall: `${te}diedFall`,
+        mob: `${te}diedMob`,
         other: "respawnPage:youDied"
       };
 
-    function mP(PP, JP) {
-      return PP(WP["player" === JP ? "other" : JP])
+    function ze(ee, Qe) {
+      return ee(Be["player" === Qe ? "other" : Qe])
     }
 
-    function OP(PP, JP) {
-      const [, RP, AP, fP, sP] = JP;
-      return "spectated" === RP ? "" === fP ? PP(`${iP}matchOver`) : PP(`${iP}teamWins`, {
-        team: (0, aP.l)(PP, fP)
-      }) : "win" === RP ? PP(`${iP}victory`) : 0 === AP || sP.length <= 2 ? PP(`${iP}defeat`) : PP(`${iP}placeTitle`, {
-        place: String(AP)
+    function Le(ee, Qe) {
+      const [, je, le, Me, ae] = Qe;
+      return "spectated" === je ? "" === Me ? ee(`${te}matchOver`) : ee(`${te}teamWins`, {
+        team: (0, Fe.o)(ee, Me)
+      }) : "win" === je ? ee(`${te}victory`) : 0 === le || ae.length <= 2 ? ee(`${te}defeat`) : ee(`${te}placeTitle`, {
+        place: String(le)
       })
     }
 
-    function rP(PP) {
-      var JP;
-      const RP = null === (JP = (0, hP.e)(PP, "hud").wire) || void 0 === JP ? void 0 : JP[0],
+    function Te(ee) {
+      var Qe;
+      const je = null === (Qe = (0, Ge.e)(ee, "hud").wire) || void 0 === Qe ? void 0 : Qe[0],
         {
-          wire: AP,
-          lobbyAt: fP
-        } = (0, hP.e)(PP, "roundEnd"),
-        sP = (0, TP.g)(fP) > 0;
-      return "ended" === RP && "roundEnd" === AP[0] && "spectated" !== AP[1] && sP ? AP : null
+          wire: le,
+          lobbyAt: Me
+        } = (0, Ge.e)(ee, "roundEnd"),
+        ae = (0, he.h)(Me) > 0;
+      return "ended" === je && "roundEnd" === le[0] && "spectated" !== le[1] && ae ? le : null
     }
 
-    function XP(PP) {
+    function Ue(ee) {
       let {
-        result: JP
-      } = PP;
+        result: Qe
+      } = ee;
       const {
-        t: RP
-      } = (0, HP.A)(), AP = JP[3];
-      return (0, YP.jsxs)("div", {
-        className: wP()("BedwarsResultHeading", {
-          Won: "win" === JP[1]
+        t: je
+      } = (0, pe.F)(), le = Qe[3];
+      return (0, ge.jsxs)("div", {
+        className: re()("BedwarsResultHeading", {
+          Won: "win" === Qe[1]
         }),
-        children: [(0, YP.jsx)("div", {
+        children: [(0, ge.jsx)("div", {
           className: "BedwarsResultHeadingTitle FullyFancyText",
-          children: OP(RP, JP)
-        }), "" !== AP && (0, YP.jsx)("div", {
+          children: Le(je, Qe)
+        }), "" !== le && (0, ge.jsx)("div", {
           className: "BedwarsResultHeadingWinner SmallTextBold",
-          style: (0, aP.o)(AP),
-          children: RP(`${iP}teamWins`, {
-            team: (0, aP.l)(RP, AP)
+          style: (0, Fe.r)(le),
+          children: je(`${te}teamWins`, {
+            team: (0, Fe.o)(je, le)
           })
         })]
       })
     }
 
-    function oP(PP) {
+    function qe(ee) {
       let {
-        team: JP,
-        gone: RP = !1
-      } = PP;
-      return (0, YP.jsx)("span", {
-        className: wP()("BedwarsBedIcon", {
-          Gone: RP
+        team: Qe,
+        gone: je = !1
+      } = ee;
+      return (0, ge.jsx)("span", {
+        className: re()("BedwarsBedIcon", {
+          Gone: je
         }),
-        children: (0, YP.jsx)(DP.d, {
-          itemName: (0, aP.h)(JP),
+        children: (0, ge.jsx)(Se.c, {
+          itemName: (0, Fe.i)(Qe),
           amount: 0
         })
       })
     }
 
-    function NP(PP) {
-      var JP;
+    function Je(ee) {
+      var Qe;
       let {
-        store: RP,
-        variation: AP
-      } = PP;
+        store: je,
+        variation: le
+      } = ee;
       const {
-        t: fP
-      } = (0, HP.A)(), SP = (0, hP.e)(RP, "leaderboard"), GP = (0, hP.e)(RP, "spectators"), lP = (0, nP.o)(), [, gP = "", jP = "", zP = "", , xP = []] = null !== (JP = (0, hP.e)(RP, "hud").wire) && void 0 !== JP ? JP : [], DP = xP.filter((PP => PP[3] > 0)), TP = (0, aP.I)(DP, zP);
-      return (0, YP.jsx)(ZP.f, {
+        t: Me
+      } = (0, pe.F)(), Re = (0, Ge.e)(je, "leaderboard"), ne = (0, Ge.e)(je, "spectators"), Ye = (0, ve.q)(), [, Ke = "", ie = "", fe = "", , Pe = []] = null !== (Qe = (0, Ge.e)(je, "hud").wire) && void 0 !== Qe ? Qe : [], Se = Pe.filter((ee => ee[3] > 0)), he = (0, Fe.I)(Se, fe);
+      return (0, ge.jsx)(ce.j, {
         titleId: "bedwarsBoardTitle",
-        title: fP(`${iP}mode_${null!==AP&&void 0!==AP?AP:"4v4v4v4"}`),
-        className: wP()("BedwarsBoard", {
-          BedwarsBoardCols3: FP(xP.length)
+        title: Me(`${te}mode_${null!==le&&void 0!==le?le:"4v4v4v4"}`),
+        className: re()("BedwarsBoard", {
+          BedwarsBoardCols3: Ce(Pe.length)
         }),
-        leading: (0, YP.jsxs)(LP.J, {
+        leading: (0, ge.jsxs)(me.T, {
           className: "BedwarsBoardLeave",
           onClick: () => {
-            (0, yP.e)()
+            (0, we.c)()
           },
-          children: [(0, YP.jsx)(pP.b, {
+          children: [(0, ge.jsx)(Ne.e, {
             name: "arrow-left"
-          }), " ", fP(`${iP}leave`)]
+          }), " ", Me(`${te}leave`)]
         }),
-        meta: (0, YP.jsxs)(YP.Fragment, {
-          children: [gP && (0, YP.jsx)("span", {
-            children: gP
-          }), jP && (0, YP.jsx)("span", {
+        meta: (0, ge.jsxs)(ge.Fragment, {
+          children: [Ke && (0, ge.jsx)("span", {
+            children: Ke
+          }), ie && (0, ge.jsx)("span", {
             className: "BedwarsBoardMutation",
-            children: jP
+            children: ie
           })]
         }),
-        footer: (0, YP.jsxs)(YP.Fragment, {
-          children: [(0, YP.jsx)("span", {
+        footer: (0, ge.jsxs)(ge.Fragment, {
+          children: [(0, ge.jsx)("span", {
             className: "BedwarsBoardWatching",
-            children: GP.length > 0 && (0, YP.jsxs)(YP.Fragment, {
-              children: [(0, YP.jsx)(pP.b, {
+            children: ne.length > 0 && (0, ge.jsxs)(ge.Fragment, {
+              children: [(0, ge.jsx)(Ne.e, {
                 name: "eye"
-              }), " ", fP(`${iP}watching`, {
-                count: GP.length
-              }), " ", (0, YP.jsx)("span", {
+              }), " ", Me(`${te}watching`, {
+                count: ne.length
+              }), " ", (0, ge.jsx)("span", {
                 className: "BedwarsBoardWatchingNames",
-                children: GP.map(lP).join(", ")
+                children: ne.map(Ye).join(", ")
               })]
             })
-          }), (0, YP.jsx)(LP.c, {
+          }), (0, ge.jsx)(me.i, {
             onClick: () => {
-              (0, sP.q)(), vP.e.set({
-                openEverythingMenuName: IP.r.LOBBY_LEADERBOARD
+              (0, ae.r)(), Ae.d.set({
+                openEverythingMenuName: oe.r.LOBBY_LEADERBOARD
               })
             },
-            children: fP(`${iP}lobbyAndPlayers`)
+            children: Me(`${te}lobbyAndPlayers`)
           })]
         }),
-        children: TP.map((PP => (0, YP.jsx)(cP, {
-          team: PP,
-          mine: PP[0] === zP,
-          rows: SP.filter((JP => JP[2] === PP[0]))
-        }, PP[0])))
+        children: he.map((ee => (0, ge.jsx)(We, {
+          team: ee,
+          mine: ee[0] === fe,
+          rows: Re.filter((Qe => Qe[2] === ee[0]))
+        }, ee[0])))
       })
     }
 
-    function cP(PP) {
+    function We(ee) {
       let {
-        team: [JP, RP, AP, , fP],
-        mine: sP,
-        rows: SP
-      } = PP;
+        team: [Qe, je, le, , Me],
+        mine: ae,
+        rows: Re
+      } = ee;
       const {
-        t: GP
-      } = (0, HP.A)(), lP = (0, nP.o)(), IP = (0, nP.l)(), gP = (0, zP.l)("lobbyLeaderboardRows"), jP = (0, zP.l)("players"), vP = [{
+        t: ne
+      } = (0, pe.F)(), Ye = (0, ve.q)(), oe = (0, ve.l)(), Ke = (0, fe.m)("lobbyLeaderboardRows"), ie = (0, fe.m)("players"), Ae = [{
         key: "name",
-        header: (0, YP.jsxs)("span", {
+        header: (0, ge.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, YP.jsxs)("span", {
+          children: [(0, ge.jsxs)("span", {
             className: "BedwarsBoardTeamName",
-            children: [(0, YP.jsx)(oP, {
-              team: JP,
-              gone: "gone" === RP
-            }), (0, aP.l)(GP, JP), sP && (0, YP.jsxs)("span", {
+            children: [(0, ge.jsx)(qe, {
+              team: Qe,
+              gone: "gone" === je
+            }), (0, Fe.o)(ne, Qe), ae && (0, ge.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", GP(`${iP}you`)]
+              children: [" \xb7 ", ne(`${te}you`)]
             })]
-          }), (0, YP.jsxs)("span", {
+          }), (0, ge.jsxs)("span", {
             className: "BedwarsBoardBed",
-            children: ["gone" !== RP && (0, YP.jsxs)(YP.Fragment, {
-              children: [(0, YP.jsx)(pP.b, {
+            children: ["gone" !== je && (0, ge.jsxs)(ge.Fragment, {
+              children: [(0, ge.jsx)(Ne.e, {
                 name: "check"
-              }), " ", GP(`${iP}bed`)]
-            }), "gone" === RP && !fP && GP(`${iP}alive`, {
-              players: String(AP)
-            }), "gone" === RP && fP && GP(`${iP}out`)]
+              }), " ", ne(`${te}bed`)]
+            }), "gone" === je && !Me && ne(`${te}alive`, {
+              players: String(le)
+            }), "gone" === je && Me && ne(`${te}out`)]
           })]
         })
       }, {
         key: "kills",
-        header: (0, YP.jsx)("abbr", {
-          title: GP(`${iP}kills`),
-          children: GP(`${iP}killsShort`)
+        header: (0, ge.jsx)("abbr", {
+          title: ne(`${te}kills`),
+          children: ne(`${te}killsShort`)
         })
       }, {
         key: "finalKills",
-        header: (0, YP.jsx)("abbr", {
-          title: GP(`${iP}finalKills`),
-          children: GP(`${iP}finalKillsShort`)
+        header: (0, ge.jsx)("abbr", {
+          title: ne(`${te}finalKills`),
+          children: ne(`${te}finalKillsShort`)
         })
       }, {
         key: "beds",
-        header: (0, YP.jsx)("abbr", {
-          title: GP(`${iP}bedsBroken`),
-          children: GP(`${iP}bedsShort`)
+        header: (0, ge.jsx)("abbr", {
+          title: ne(`${te}bedsBroken`),
+          children: ne(`${te}bedsShort`)
         })
       }];
-      return (0, YP.jsx)(ZP.c, {
-        className: wP()("BedwarsBoardCard", {
-          Mine: sP
+      return (0, ge.jsx)(ce.f, {
+        className: re()("BedwarsBoardCard", {
+          Mine: ae
         }),
-        columns: vP,
-        teamStyle: (0, aP.o)(JP),
-        rows: SP,
-        getRowKey: PP => PP[0],
-        renderRow: PP => {
-          let [JP, RP, , AP, fP, sP, SP] = PP;
-          return (0, YP.jsx)(ZP.b, {
-            playerId: JP,
-            name: kP(jP.byId[JP], lP(RP)),
-            mine: JP === IP,
-            dead: "alive" !== SP,
-            note: qP(gP[JP]),
-            values: [AP, fP, sP]
+        columns: Ae,
+        teamStyle: (0, Fe.r)(Qe),
+        rows: Re,
+        getRowKey: ee => ee[0],
+        renderRow: ee => {
+          let [Qe, je, , le, Me, ae, Re] = ee;
+          return (0, ge.jsx)(ce.b, {
+            playerId: Qe,
+            name: ye(ie.byId[Qe], Ye(je)),
+            mine: Qe === oe,
+            dead: "alive" !== Re,
+            note: Ie(Ke[Qe]),
+            values: [le, Me, ae]
           })
         }
       })
     }
 
-    function FP(PP) {
-      return 3 === PP || 5 === PP || 6 === PP
+    function Ce(ee) {
+      return 3 === ee || 5 === ee || 6 === ee
     }
 
-    function kP(PP, JP) {
-      var RP;
-      if ((null === PP || void 0 === PP ? void 0 : PP.name) !== JP) return JP;
-      const AP = null === (RP = PP.cosmetics) || void 0 === RP ? void 0 : RP.nameColour;
-      return (0, YP.jsx)(xP.d, {
-        text: (0, gP.E)(PP.ranks, JP, AP === jP.b ? void 0 : AP)
+    function ye(ee, Qe) {
+      var je;
+      if ((null === ee || void 0 === ee ? void 0 : ee.name) !== Qe) return Qe;
+      const le = null === (je = ee.cosmetics) || void 0 === je ? void 0 : je.nameColour;
+      return (0, ge.jsx)(Pe.e, {
+        text: (0, Ke.w)(ee.ranks, Qe, le === ie.b ? void 0 : le)
       })
     }
 
-    function qP(PP) {
-      var JP, RP;
-      const AP = null === PP || void 0 === PP || null === (JP = PP.values) || void 0 === JP ? void 0 : JP.rank,
-        fP = null === PP || void 0 === PP || null === (RP = PP.values) || void 0 === RP ? void 0 : RP.mmrDisplay;
-      return void 0 === AP || void 0 === fP ? null : (0, YP.jsxs)(YP.Fragment, {
-        children: [(0, YP.jsx)(xP.d, {
-          text: AP
-        }), " \xb7 ", (0, YP.jsx)(xP.d, {
-          text: fP
+    function Ie(ee) {
+      var Qe, je;
+      const le = null === ee || void 0 === ee || null === (Qe = ee.values) || void 0 === Qe ? void 0 : Qe.rank,
+        Me = null === ee || void 0 === ee || null === (je = ee.values) || void 0 === je ? void 0 : je.mmrDisplay;
+      return void 0 === le || void 0 === Me ? null : (0, ge.jsxs)(ge.Fragment, {
+        children: [(0, ge.jsx)(Pe.e, {
+          text: le
+        }), " \xb7 ", (0, ge.jsx)(Pe.e, {
+          text: Me
         })]
       })
     }
-    var eP = RP(43360);
-    const dP = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
+    var He = je(43316);
+    const se = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
 
-    function KP(PP) {
-      return `bedwars:${PP}`
+    function be(ee) {
+      return `bedwars:${ee}`
     }
-    class BP extends hP.c {
+    class de extends Ge.d {
       constructor() {
-        super(KP, {
+        super(be, {
           hud: {
             wire: null,
             scheduleAt: [],
@@ -415,1248 +415,1248 @@ export const modules = {
           death: null
         })
       }
-      Xg(PP, JP) {
-        switch (PP) {
+      WK(ee, Qe) {
+        switch (ee) {
           case "bedwarsHud":
-            return this.receiveHud(JP), !0;
-          case fP: {
-            const PP = JP;
+            return this.receiveHud(Qe), !0;
+          case Me: {
+            const ee = Qe;
             return this.set("lobby", {
-              wire: PP,
-              startsAt: "lobby" === PP[0] ? (0, eP.b)(PP[2], this.get("lobby").startsAt) : 0
+              wire: ee,
+              startsAt: "lobby" === ee[0] ? (0, He.c)(ee[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "bedwarsRoundEnd": {
-            const PP = JP;
+            const ee = Qe;
             return this.set("roundEnd", {
-              wire: PP,
-              lobbyAt: "roundEnd" === PP[0] ? performance.now() + PP[9] : 0
+              wire: ee,
+              lobbyAt: "roundEnd" === ee[0] ? performance.now() + ee[9] : 0
             }), !0
           }
           case "bedwarsLeaderboard": {
-            const [PP, RP] = JP;
-            return this.set("leaderboard", PP), this.set("spectators", RP), !0
+            const [ee, je] = Qe;
+            return this.set("leaderboard", ee), this.set("spectators", je), !0
           }
           case "bedwarsEvent":
-            return this.receiveEvent(JP), !0;
+            return this.receiveEvent(Qe), !0;
           default:
             return !1
         }
       }
-      receiveHud(PP) {
-        var JP;
-        const RP = this.get("hud"),
-          AP = (null === (JP = RP.wire) || void 0 === JP ? void 0 : JP[0]) === PP[0];
-        if (RP.wire && !AP && "lobby" === PP[0]) {
-          for (const PP of dP) this.set(PP, null);
+      receiveHud(ee) {
+        var Qe;
+        const je = this.get("hud"),
+          le = (null === (Qe = je.wire) || void 0 === Qe ? void 0 : Qe[0]) === ee[0];
+        if (je.wire && !le && "lobby" === ee[0]) {
+          for (const ee of se) this.set(ee, null);
           this.set("eliminations", [])
         }
-        const fP = new Map(AP && RP.wire ? RP.wire[6].map(((PP, JP) => {
-            let [AP] = PP;
-            return [AP, RP.scheduleAt[JP]]
+        const Me = new Map(le && je.wire ? je.wire[6].map(((ee, Qe) => {
+            let [le] = ee;
+            return [le, je.scheduleAt[Qe]]
           })) : []),
-          [sP, SP] = PP[7];
+          [ae, Re] = ee[7];
         this.set("hud", {
-          wire: PP,
-          scheduleAt: PP[6].map((PP => {
-            var JP;
-            let [RP, AP] = PP;
-            return (0, eP.b)(AP, null !== (JP = fP.get(RP)) && void 0 !== JP ? JP : 0)
+          wire: ee,
+          scheduleAt: ee[6].map((ee => {
+            var Qe;
+            let [je, le] = ee;
+            return (0, He.c)(le, null !== (Qe = Me.get(je)) && void 0 !== Qe ? Qe : 0)
           })),
-          shrinkAt: "scheduled" === sP ? (0, eP.b)(SP, RP.shrinkAt) : 0
+          shrinkAt: "scheduled" === ae ? (0, He.c)(Re, je.shrinkAt) : 0
         })
       }
-      receiveEvent(PP) {
-        switch (PP[0]) {
+      receiveEvent(ee) {
+        switch (ee[0]) {
           case "finalKill":
-            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(PP)]);
+            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(ee)]);
             break;
           case "bedDestroyed":
-            this.set("bedDestroyed", this.entry(PP));
+            this.set("bedDestroyed", this.entry(ee));
             break;
           case "teamEliminated": {
-            const JP = this.entry(PP);
-            this.set("teamEliminated", JP), this.set("eliminations", [...this.get("eliminations"), JP]);
+            const Qe = this.entry(ee);
+            this.set("teamEliminated", Qe), this.set("eliminations", [...this.get("eliminations"), Qe]);
             break
           }
           case "upgrade":
-            this.set("upgrade", this.entry(PP));
+            this.set("upgrade", this.entry(ee));
             break;
           case "alarm":
-            this.set("alarm", this.entry(PP));
+            this.set("alarm", this.entry(ee));
             break;
           case "death":
-            this.set("death", this.entry(PP))
+            this.set("death", this.entry(ee))
         }
       }
     }
-    var QP = RP(43364),
-      CP = RP(43366),
-      MP = RP(43370);
+    var ke = je(43325),
+      Oe = je(43327),
+      Xe = je(43329);
 
-    function UP(PP) {
+    function xe(ee) {
       let {
-        store: JP,
-        votes: RP
-      } = PP;
-      const AP = (0, hP.e)(JP, "lobby");
-      if ("lobby" !== AP.wire[0]) return null;
-      const fP = AP.wire;
-      return (0, YP.jsx)(QP.c, {
-        status: (0, YP.jsx)(tP, {
-          wire: fP,
-          startsAt: AP.startsAt
+        store: Qe,
+        votes: je
+      } = ee;
+      const le = (0, Ge.e)(Qe, "lobby");
+      if ("lobby" !== le.wire[0]) return null;
+      const Me = le.wire;
+      return (0, ge.jsx)(ke.c, {
+        status: (0, ge.jsx)(Ee, {
+          wire: Me,
+          startsAt: le.startsAt
         }),
-        cards: fP[7].length > 0 && (0, YP.jsx)(MP.e, {
-          maps: fP[7],
-          myVoteWeight: fP[8],
-          mapAdd: fP[9],
-          votes: RP,
+        cards: Me[7].length > 0 && (0, ge.jsx)(Xe.b, {
+          maps: Me[7],
+          myVoteWeight: Me[8],
+          mapAdd: Me[9],
+          votes: je,
           imageDir: "bedwars",
           className: "BedwarsVoteStrip",
-          mutationLabel: PP => "" === PP ? null : PP
+          mutationLabel: ee => "" === ee ? null : ee
         })
       })
     }
-    const tP = (0, AP.memo)((function(PP) {
+    const Ee = (0, le.memo)((function(ee) {
       let {
-        wire: JP,
-        startsAt: RP
-      } = PP;
-      const [, AP, , fP, sP, SP, GP] = JP, {
-        t: lP
-      } = (0, HP.A)();
-      return (0, YP.jsxs)(CP.h, {
-        waiting: "waiting" === AP,
-        startsAt: RP,
-        children: [SP.length > 0 && (0, YP.jsxs)("span", {
+        wire: Qe,
+        startsAt: je
+      } = ee;
+      const [, le, , Me, ae, Re, ne] = Qe, {
+        t: Ye
+      } = (0, pe.F)();
+      return (0, ge.jsxs)(Oe.l, {
+        waiting: "waiting" === le,
+        startsAt: je,
+        children: [Re.length > 0 && (0, ge.jsxs)("span", {
           className: "BedwarsLobbyTeams",
-          children: [(0, YP.jsx)("span", {
+          children: [(0, ge.jsx)("span", {
             className: "BedwarsLobbyPads",
-            children: SP.map((PP => {
-              let [JP, RP, AP] = PP;
-              return (0, YP.jsx)(CP.c, {
+            children: Re.map((ee => {
+              let [Qe, je, le] = ee;
+              return (0, ge.jsx)(Oe.e, {
                 className: "BedwarsLobbyPad",
-                label: GP === JP ? (0, aP.l)(lP, JP) : void 0,
-                title: (0, aP.l)(lP, JP),
-                count: RP,
-                cap: AP,
-                mine: GP === JP,
-                style: (0, aP.o)(JP)
-              }, JP)
+                label: ne === Qe ? (0, Fe.o)(Ye, Qe) : void 0,
+                title: (0, Fe.o)(Ye, Qe),
+                count: je,
+                cap: le,
+                mine: ne === Qe,
+                style: (0, Fe.r)(Qe)
+              }, Qe)
             }))
-          }), (0, YP.jsx)(CP.j, {
-            onPad: "" !== GP
+          }), (0, ge.jsx)(Oe.n, {
+            onPad: "" !== ne
           })]
-        }), 0 === SP.length && (0, YP.jsx)(CP.d, {
-          count: fP,
-          max: sP
+        }), 0 === Re.length && (0, ge.jsx)(Oe.i, {
+          count: Me,
+          max: ae
         })]
       })
     }));
-    var bP = RP(1781),
-      VP = RP(40250),
-      EP = RP(37305),
-      uP = RP(43377),
-      PJ = RP(43384);
+    var Ve = je(1765),
+      ue = je(40248),
+      Ze = je(37294),
+      De = je(43338),
+      eQ = je(43343);
 
-    function JJ(PP) {
+    function QQ(ee) {
       let {
-        moments: JP
-      } = PP;
+        moments: Qe
+      } = ee;
       const {
-        t: RP
-      } = (0, HP.A)(), {
-        isTouchScreen: AP
-      } = (0, vP.q)(["isTouchScreen"]), {
-        bedLost: fP,
-        stamp: sP
-      } = JP;
-      return (0, YP.jsxs)(YP.Fragment, {
-        children: [null !== fP && (0, YP.jsx)("div", {
+        t: je
+      } = (0, pe.F)(), {
+        isTouchScreen: le
+      } = (0, Ae.n)(["isTouchScreen"]), {
+        bedLost: Me,
+        stamp: ae
+      } = Qe;
+      return (0, ge.jsxs)(ge.Fragment, {
+        children: [null !== Me && (0, ge.jsx)("div", {
           className: "BedwarsBedLostEdge"
-        }, fP), null !== sP && (0, YP.jsx)(PJ.d, {
-          place: AP ? "BelowCrosshair" : "OverHotbar",
-          children: (0, YP.jsxs)("div", {
+        }, Me), null !== ae && (0, ge.jsx)(eQ.b, {
+          place: le ? "BelowCrosshair" : "OverHotbar",
+          children: (0, ge.jsxs)("div", {
             className: "BedwarsFinalKillStamp",
-            children: [(0, YP.jsxs)("b", {
+            children: [(0, ge.jsxs)("b", {
               className: "SmallTextBold",
-              children: [(0, YP.jsx)(pP.b, {
+              children: [(0, ge.jsx)(Ne.e, {
                 name: "skull"
-              }), RP(`${aP.d}finalKill`)]
-            }), (0, YP.jsx)("span", {
+              }), je(`${Fe.e}finalKill`)]
+            }), (0, ge.jsx)("span", {
               className: "SmallTextBold",
-              children: sP.victimName
+              children: ae.victimName
             })]
-          }, sP.id)
+          }, ae.id)
         })]
       })
     }
 
-    function RJ(PP) {
+    function jQ(ee) {
       let {
-        myTeam: JP
-      } = PP;
+        myTeam: Qe
+      } = ee;
       const {
-        t: RP
-      } = (0, HP.A)();
-      return (0, YP.jsxs)("div", {
+        t: je
+      } = (0, pe.F)();
+      return (0, ge.jsxs)("div", {
         className: "BedwarsBedLostBanner",
-        children: [(0, YP.jsxs)("div", {
+        children: [(0, ge.jsxs)("div", {
           className: "BedwarsBedLostTitle FullyFancyText",
-          children: [(0, YP.jsx)("span", {
+          children: [(0, ge.jsx)("span", {
             className: "BedwarsBedLostItem",
-            children: (0, YP.jsx)(DP.d, {
-              itemName: (0, aP.h)(JP),
+            children: (0, ge.jsx)(Se.c, {
+              itemName: (0, Fe.i)(Qe),
               amount: 0
             })
-          }), RP(`${aP.d}yourBedDestroyed`)]
-        }), (0, YP.jsx)("div", {
+          }), je(`${Fe.e}yourBedDestroyed`)]
+        }), (0, ge.jsx)("div", {
           className: "BedwarsBedLostSub SmallTextBold",
-          children: RP(`${aP.d}noMoreRespawns`)
+          children: je(`${Fe.e}noMoreRespawns`)
         })]
       })
     }
 
-    function AJ(PP) {
+    function lQ(ee) {
       let {
-        hud: JP,
-        wire: RP,
-        moments: fP
-      } = PP;
-      const [sP, SP] = (0, AP.useState)(null), [GP, lP] = (0, AP.useState)(null), {
-        top: wP
-      } = (0, EP.s)(GP, sP);
-      (0, uP.c)(GP, wP);
-      const [, , , IP, , gP, jP, vP] = RP, yP = "scheduled" === vP[0] && (0 === jP.length || JP.shrinkAt < JP.scheduleAt[0]);
-      return (0, YP.jsxs)("div", {
-        ref: SP,
+        hud: Qe,
+        wire: je,
+        moments: Me
+      } = ee;
+      const [ae, Re] = (0, le.useState)(null), [ne, Ye] = (0, le.useState)(null), {
+        top: re
+      } = (0, Ze.q)(ne, ae);
+      (0, De.e)(ne, re);
+      const [, , , oe, , Ke, ie, Ae] = je, we = "scheduled" === Ae[0] && (0 === ie.length || Qe.shrinkAt < Qe.scheduleAt[0]);
+      return (0, ge.jsxs)("div", {
+        ref: Re,
         className: "BedwarsTopHud",
-        style: null === wP ? void 0 : {
-          top: wP
+        style: null === re ? void 0 : {
+          top: re
         },
-        children: [(0, YP.jsxs)("div", {
-          ref: lP,
+        children: [(0, ge.jsxs)("div", {
+          ref: Ye,
           className: "BedwarsTopStatus",
-          children: [(0, YP.jsx)("div", {
+          children: [(0, ge.jsx)("div", {
             className: "BedwarsTeamStrip",
-            children: (0, aP.I)(gP, IP).map((PP => (0, YP.jsx)(fJ, {
-              team: PP,
-              mine: PP[0] === IP,
-              flashing: fP.flashes.has(PP[0])
-            }, PP[0])))
-          }), (0, YP.jsxs)("div", {
+            children: (0, Fe.I)(Ke, oe).map((ee => (0, ge.jsx)(MQ, {
+              team: ee,
+              mine: ee[0] === oe,
+              flashing: Me.flashes.has(ee[0])
+            }, ee[0])))
+          }), (0, ge.jsxs)("div", {
             className: "BedwarsPhaseRow",
-            children: [jP.length > 0 && !yP && (0, YP.jsx)(sJ, {
-              phase: jP[0][0],
-              endsAt: JP.scheduleAt[0]
-            }), "collapsing" === vP[0] && (0, YP.jsx)(SJ, {
+            children: [ie.length > 0 && !we && (0, ge.jsx)(aQ, {
+              phase: ie[0][0],
+              endsAt: Qe.scheduleAt[0]
+            }), "collapsing" === Ae[0] && (0, ge.jsx)(RQ, {
               endsAt: 0
-            }), yP && (0, YP.jsx)(SJ, {
-              endsAt: JP.shrinkAt
+            }), we && (0, ge.jsx)(RQ, {
+              endsAt: Qe.shrinkAt
             })]
           })]
-        }), null !== fP.bedLost && (0, YP.jsx)(RJ, {
-          myTeam: IP
-        }, fP.bedLost), null !== fP.toast && (0, YP.jsx)(GJ, {
-          toast: fP.toast
-        }, fP.toast.id)]
+        }), null !== Me.bedLost && (0, ge.jsx)(jQ, {
+          myTeam: oe
+        }, Me.bedLost), null !== Me.toast && (0, ge.jsx)(nQ, {
+          toast: Me.toast
+        }, Me.toast.id)]
       })
     }
 
-    function fJ(PP) {
+    function MQ(ee) {
       let {
-        team: JP,
-        mine: RP,
-        flashing: AP
-      } = PP;
+        team: Qe,
+        mine: je,
+        flashing: le
+      } = ee;
       const {
-        t: fP
-      } = (0, HP.A)(), {
-        isTouchScreen: sP
-      } = (0, vP.q)(["isTouchScreen"]), [SP, GP, lP, IP, gP] = JP, jP = "gone" !== GP;
-      return (0, YP.jsxs)("div", {
-        className: wP()("BedwarsTeamChip", {
-          Mine: RP,
-          Out: gP,
-          NoBed: !jP && !gP,
-          Flash: AP
+        t: Me
+      } = (0, pe.F)(), {
+        isTouchScreen: ae
+      } = (0, Ae.n)(["isTouchScreen"]), [Re, ne, Ye, oe, Ke] = Qe, ie = "gone" !== ne;
+      return (0, ge.jsxs)("div", {
+        className: re()("BedwarsTeamChip", {
+          Mine: je,
+          Out: Ke,
+          NoBed: !ie && !Ke,
+          Flash: le
         }),
-        style: (0, aP.o)(SP),
-        children: [gP && (0, YP.jsx)(pP.b, {
+        style: (0, Fe.r)(Re),
+        children: [Ke && (0, ge.jsx)(Ne.e, {
           name: "xmark",
           className: "BedwarsTeamChipX"
-        }), !gP && jP && (0, YP.jsx)("span", {
+        }), !Ke && ie && (0, ge.jsx)("span", {
           className: "BedwarsTeamChipBed",
-          children: (0, YP.jsx)(DP.d, {
-            itemName: (0, aP.h)(SP),
+          children: (0, ge.jsx)(Se.c, {
+            itemName: (0, Fe.i)(Re),
             amount: 0
           })
-        }), !gP && !jP && (0, YP.jsx)("span", {
+        }), !Ke && !ie && (0, ge.jsx)("span", {
           className: "BedwarsTeamChipCount",
-          children: lP
-        }), !gP && IP > 1 && (0, YP.jsx)("span", {
+          children: Ye
+        }), !Ke && oe > 1 && (0, ge.jsx)("span", {
           className: "BedwarsTeamChipPips",
           children: Array.from({
-            length: IP
-          }, ((PP, JP) => (0, YP.jsx)("i", {
-            className: wP()({
-              On: JP < lP
+            length: oe
+          }, ((ee, Qe) => (0, ge.jsx)("i", {
+            className: re()({
+              On: Qe < Ye
             })
-          }, JP)))
-        }), RP && !sP && (0, YP.jsx)("span", {
+          }, Qe)))
+        }), je && !ae && (0, ge.jsx)("span", {
           className: "BedwarsYouTag",
-          children: fP(`${aP.d}you`)
+          children: Me(`${Fe.e}you`)
         })]
       })
     }
 
-    function sJ(PP) {
+    function aQ(ee) {
       let {
-        phase: JP,
-        endsAt: RP
-      } = PP;
+        phase: Qe,
+        endsAt: je
+      } = ee;
       const {
-        t: AP
-      } = (0, HP.A)(), fP = (0, TP.g)(RP), sP = (0, aP.B)(JP);
-      return (0, YP.jsxs)("div", {
-        className: wP()("BedwarsPhaseChip SmallTextBold", {
-          Red: "bedsGone" === JP,
-          Pulse: fP <= 10
+        t: le
+      } = (0, pe.F)(), Me = (0, he.h)(je), ae = (0, Fe.C)(Qe);
+      return (0, ge.jsxs)("div", {
+        className: re()("BedwarsPhaseChip SmallTextBold", {
+          Red: "bedsGone" === Qe,
+          Pulse: Me <= 10
         }),
-        children: [null !== sP && (0, YP.jsx)("span", {
+        children: [null !== ae && (0, ge.jsx)("span", {
           className: "BedwarsPhaseItem",
-          children: (0, YP.jsx)(DP.d, {
-            itemName: sP,
+          children: (0, ge.jsx)(Se.c, {
+            itemName: ae,
             amount: 0
           })
-        }), null === sP && (0, YP.jsx)(pP.b, {
+        }), null === ae && (0, ge.jsx)(Ne.e, {
           name: "shield-halved",
           className: "BedwarsPhaseIcon"
-        }), (0, YP.jsx)("span", {
-          children: (0, aP.k)(AP, JP)
-        }), (0, YP.jsx)("b", {
-          children: (0, TP.b)(fP)
+        }), (0, ge.jsx)("span", {
+          children: (0, Fe.l)(le, Qe)
+        }), (0, ge.jsx)("b", {
+          children: (0, he.d)(Me)
         })]
       })
     }
 
-    function SJ(PP) {
+    function RQ(ee) {
       let {
-        endsAt: JP
-      } = PP;
+        endsAt: Qe
+      } = ee;
       const {
-        t: RP
-      } = (0, HP.A)(), AP = (0, TP.g)(JP);
-      return (0, YP.jsxs)("div", {
-        className: wP()("BedwarsPhaseChip Red SmallTextBold", {
-          Pulse: 0 !== JP && AP <= 10
+        t: je
+      } = (0, pe.F)(), le = (0, he.h)(Qe);
+      return (0, ge.jsxs)("div", {
+        className: re()("BedwarsPhaseChip Red SmallTextBold", {
+          Pulse: 0 !== Qe && le <= 10
         }),
-        children: [(0, YP.jsx)(pP.b, {
+        children: [(0, ge.jsx)(Ne.e, {
           name: "triangle-exclamation",
           className: "BedwarsPhaseIcon"
-        }), (0, YP.jsx)("span", {
-          children: RP(0 === JP ? `${aP.d}arenaCollapsing` : `${aP.d}arenaCollapse`)
-        }), 0 !== JP && (0, YP.jsx)("b", {
-          children: (0, TP.b)(AP)
+        }), (0, ge.jsx)("span", {
+          children: je(0 === Qe ? `${Fe.e}arenaCollapsing` : `${Fe.e}arenaCollapse`)
+        }), 0 !== Qe && (0, ge.jsx)("b", {
+          children: (0, he.d)(le)
         })]
       })
     }
 
-    function GJ(PP) {
+    function nQ(ee) {
       let {
-        toast: JP
-      } = PP;
+        toast: Qe
+      } = ee;
       const {
-        accent: RP,
-        iconItem: AP,
-        icon: fP = "arrow-up",
-        title: sP,
-        sub: SP
-      } = JP, GP = "team" in RP ? RP.team : null;
-      return (0, YP.jsxs)("div", {
-        className: wP()("BedwarsToast SmallTextBold", "tone" in RP ? RP.tone : "Team"),
-        style: null === GP ? void 0 : (0, aP.o)(GP),
-        children: [null !== AP && (0, YP.jsx)("span", {
+        accent: je,
+        iconItem: le,
+        icon: Me = "arrow-up",
+        title: ae,
+        sub: Re
+      } = Qe, ne = "team" in je ? je.team : null;
+      return (0, ge.jsxs)("div", {
+        className: re()("BedwarsToast SmallTextBold", "tone" in je ? je.tone : "Team"),
+        style: null === ne ? void 0 : (0, Fe.r)(ne),
+        children: [null !== le && (0, ge.jsx)("span", {
           className: "BedwarsToastItem",
-          children: (0, YP.jsx)(DP.d, {
-            itemName: AP,
+          children: (0, ge.jsx)(Se.c, {
+            itemName: le,
             amount: 0
           })
-        }), null === AP && (0, YP.jsx)(pP.b, {
-          name: fP,
+        }), null === le && (0, ge.jsx)(Ne.e, {
+          name: Me,
           className: "BedwarsToastIcon"
-        }), (0, YP.jsx)("span", {
+        }), (0, ge.jsx)("span", {
           className: "BedwarsToastTitle",
-          children: sP
-        }), "" !== SP && (0, YP.jsx)("span", {
+          children: ae
+        }), "" !== Re && (0, ge.jsx)("span", {
           className: "BedwarsToastSub",
-          children: SP
+          children: Re
         })]
       })
     }
-    var lJ = RP(3867),
-      wJ = RP(40473),
-      IJ = RP(43393);
-    const gJ = "BedwarsWalletAboveBars";
-    let jJ = 1;
+    var YQ = je(3888),
+      rQ = je(40440),
+      oQ = je(43352);
+    const KQ = "BedwarsWalletAboveBars";
+    let iQ = 1;
 
-    function vJ() {
-      const PP = (0, lJ.j)("currencyAmounts");
-      return PP ? (0, YP.jsx)(wJ.f, {
+    function AQ() {
+      const ee = (0, YQ.k)("currencyAmounts");
+      return ee ? (0, ge.jsx)(rQ.e, {
         placement: "statBars",
-        children: (0, YP.jsx)(yJ, {
-          currencies: PP
+        children: (0, ge.jsx)(wQ, {
+          currencies: ee
         })
       }) : null
     }
 
-    function yJ(PP) {
+    function wQ(ee) {
       let {
-        currencies: JP
-      } = PP;
-      const [RP, fP] = (0, AP.useState)(null), [sP, SP] = (0, AP.useState)(null), GP = function(PP, JP) {
-        const [RP, fP] = (0, AP.useState)(!1);
-        return (0, AP.useLayoutEffect)((() => {
-          const RP = null === PP || void 0 === PP ? void 0 : PP.closest(".BottomScreenStatBarList");
-          if (!PP || !JP || !RP) return;
-          const AP = () => {
-            const AP = RP.getBoundingClientRect(),
-              sP = RP.querySelector(".BottomScreenStatBarWrapper"),
-              SP = AP.left + JP.getBoundingClientRect().width,
-              GP = sP ? sP.getBoundingClientRect().left - 8 : AP.right;
-            fP(GP - SP < PP.scrollWidth)
+        currencies: Qe
+      } = ee;
+      const [je, Me] = (0, le.useState)(null), [ae, Re] = (0, le.useState)(null), ne = function(ee, Qe) {
+        const [je, Me] = (0, le.useState)(!1);
+        return (0, le.useLayoutEffect)((() => {
+          const je = null === ee || void 0 === ee ? void 0 : ee.closest(".BottomScreenStatBarList");
+          if (!ee || !Qe || !je) return;
+          const le = () => {
+            const le = je.getBoundingClientRect(),
+              ae = je.querySelector(".BottomScreenStatBarWrapper"),
+              Re = le.left + Qe.getBoundingClientRect().width,
+              ne = ae ? ae.getBoundingClientRect().left - 8 : le.right;
+            Me(ne - Re < ee.scrollWidth)
           };
-          AP();
-          const sP = new ResizeObserver(AP);
-          sP.observe(RP), sP.observe(PP), sP.observe(JP);
-          const SP = new MutationObserver(AP);
-          return SP.observe(RP, {
+          le();
+          const ae = new ResizeObserver(le);
+          ae.observe(je), ae.observe(ee), ae.observe(Qe);
+          const Re = new MutationObserver(le);
+          return Re.observe(je, {
             childList: !0
           }), () => {
-            sP.disconnect(), SP.disconnect()
+            ae.disconnect(), Re.disconnect()
           }
-        }), [PP, JP]), (0, AP.useEffect)((() => (document.body.classList.toggle(gJ, RP), () => {
-          document.body.classList.remove(gJ)
-        })), [RP]), RP
-      }(RP, sP), lP = function(PP) {
-        const JP = (0, zP.i)("inventory", aP.w),
-          RP = (0, AP.useRef)(!1);
-        null === JP ? RP.current = !1 : !RP.current && (0, aP.x)(PP, JP) && (RP.current = !0);
-        const fP = RP.current ? JP : null;
-        return (0, AP.useMemo)((() => (0, aP.K)(PP, fP)), [PP, fP])
-      }(JP), gP = function(PP) {
-        var JP, RP;
+        }), [ee, Qe]), (0, le.useEffect)((() => (document.body.classList.toggle(KQ, je), () => {
+          document.body.classList.remove(KQ)
+        })), [je]), je
+      }(je, ae), Ye = function(ee) {
+        const Qe = (0, fe.i)("inventory", Fe.z),
+          je = (0, le.useRef)(!1);
+        null === Qe ? je.current = !1 : !je.current && (0, Fe.A)(ee, Qe) && (je.current = !0);
+        const Me = je.current ? Qe : null;
+        return (0, le.useMemo)((() => (0, Fe.L)(ee, Me)), [ee, Me])
+      }(Qe), Ke = function(ee) {
+        var Qe, je;
         const {
-          openEverythingMenuName: fP
-        } = (0, vP.q)(["openEverythingMenuName"]), sP = fP === IP.r.SHOP, [SP, GP] = (0, AP.useState)([]), lP = (0, AP.useRef)({}), wP = (0, AP.useRef)({}), gP = (0, AP.useRef)(0);
-        (0, AP.useEffect)((() => {
-          let JP = !1;
-          for (const AP of aP.b) {
-            const fP = PP[AP],
-              SP = lP.current[AP];
-            var RP;
-            if (lP.current[AP] = fP, void 0 !== SP && fP > SP && !sP) wP.current[AP] = (null !== (RP = wP.current[AP]) && void 0 !== RP ? RP : 0) + fP - SP, JP = !0
+          openEverythingMenuName: Me
+        } = (0, Ae.n)(["openEverythingMenuName"]), ae = Me === oe.r.SHOP, [Re, ne] = (0, le.useState)([]), Ye = (0, le.useRef)({}), re = (0, le.useRef)({}), Ke = (0, le.useRef)(0);
+        (0, le.useEffect)((() => {
+          let Qe = !1;
+          for (const le of Fe.c) {
+            const Me = ee[le],
+              Re = Ye.current[le];
+            var je;
+            if (Ye.current[le] = Me, void 0 !== Re && Me > Re && !ae) re.current[le] = (null !== (je = re.current[le]) && void 0 !== je ? je : 0) + Me - Re, Qe = !0
           }
-          JP && (window.clearTimeout(gP.current), gP.current = window.setTimeout((() => {
-            const PP = performance.now(),
-              JP = aP.b.flatMap((JP => {
-                var RP;
-                const AP = null !== (RP = wP.current[JP]) && void 0 !== RP ? RP : 0;
-                return AP > 0 ? [{
-                  id: jJ++,
-                  currency: JP,
-                  amount: AP,
-                  until: PP + 1200
+          Qe && (window.clearTimeout(Ke.current), Ke.current = window.setTimeout((() => {
+            const ee = performance.now(),
+              Qe = Fe.c.flatMap((Qe => {
+                var je;
+                const le = null !== (je = re.current[Qe]) && void 0 !== je ? je : 0;
+                return le > 0 ? [{
+                  id: iQ++,
+                  currency: Qe,
+                  amount: le,
+                  until: ee + 1200
                 }] : []
               }));
-            wP.current = {}, GP((RP => [...RP.filter((JP => {
+            re.current = {}, ne((je => [...je.filter((Qe => {
               let {
-                until: RP
-              } = JP;
-              return RP > PP
-            })), ...JP]))
+                until: je
+              } = Qe;
+              return je > ee
+            })), ...Qe]))
           }), 600))
-        }), [PP, sP]), (0, AP.useEffect)((() => () => {
-          window.clearTimeout(gP.current)
+        }), [ee, ae]), (0, le.useEffect)((() => () => {
+          window.clearTimeout(Ke.current)
         }), []);
-        const jP = performance.now(),
-          yP = SP.filter((PP => {
+        const ie = performance.now(),
+          we = Re.filter((ee => {
             let {
-              until: JP
-            } = PP;
-            return JP > jP
+              until: Qe
+            } = ee;
+            return Qe > ie
           }));
-        return (0, IJ.e)(null !== (JP = null === (RP = yP[0]) || void 0 === RP ? void 0 : RP.until) && void 0 !== JP ? JP : 0), yP
-      }((0, AP.useMemo)((() => (0, aP.K)(JP, null)), [JP]));
-      return (0, YP.jsxs)(YP.Fragment, {
-        children: [(0, YP.jsx)("span", {
-          ref: SP,
+        return (0, oQ.d)(null !== (Qe = null === (je = we[0]) || void 0 === je ? void 0 : je.until) && void 0 !== Qe ? Qe : 0), we
+      }((0, le.useMemo)((() => (0, Fe.L)(Qe, null)), [Qe]));
+      return (0, ge.jsxs)(ge.Fragment, {
+        children: [(0, ge.jsx)("span", {
+          ref: Re,
           className: "BedwarsWalletReach"
-        }), (0, YP.jsx)("div", {
-          ref: fP,
-          className: wP()("BedwarsWallet", {
-            AboveBars: GP
+        }), (0, ge.jsx)("div", {
+          ref: Me,
+          className: re()("BedwarsWallet", {
+            AboveBars: ne
           }),
-          children: aP.b.map((PP => {
-            const JP = lP[PP];
-            return (0, YP.jsxs)("div", {
-              className: wP()("BedwarsWalletChip", {
-                Zero: 0 === JP
+          children: Fe.c.map((ee => {
+            const Qe = Ye[ee];
+            return (0, ge.jsxs)("div", {
+              className: re()("BedwarsWalletChip", {
+                Zero: 0 === Qe
               }),
-              children: [(0, YP.jsx)("span", {
+              children: [(0, ge.jsx)("span", {
                 className: "BedwarsWalletIcon",
-                children: (0, YP.jsx)(DP.d, {
-                  itemName: PP,
+                children: (0, ge.jsx)(Se.c, {
+                  itemName: ee,
                   amount: 0
                 })
-              }), (0, YP.jsx)("span", {
+              }), (0, ge.jsx)("span", {
                 className: "BedwarsWalletAmount SmallTextBold",
-                children: JP
-              }), gP.filter((JP => JP.currency === PP)).map((PP => (0, YP.jsx)("span", {
+                children: Qe
+              }), Ke.filter((Qe => Qe.currency === ee)).map((ee => (0, ge.jsx)("span", {
                 className: "BedwarsWalletFloater SmallTextBold",
-                children: `+${PP.amount}`
-              }, PP.id)))]
-            }, PP)
+                children: `+${ee.amount}`
+              }, ee.id)))]
+            }, ee)
           }))
         })]
       })
     }
-    var zJ = RP(40559),
-      pJ = RP(43398);
-    const xJ = {
+    var fQ = je(40516),
+      NQ = je(43359);
+    const PQ = {
       shown: null,
       waiting: []
     };
-    let LJ = 1;
+    let mQ = 1;
 
-    function HJ(PP) {
-      var JP, RP;
+    function pQ(ee) {
+      var Qe, je;
       const {
-        t: fP
-      } = (0, HP.A)(), sP = (0, nP.o)(), SP = (0, nP.l)(), [GP, lP] = (0, AP.useState)(xJ), wP = (0, AP.useRef)(0), [, IP] = (0, AP.useReducer)((PP => PP + 1), 0), [gP, jP] = (0, AP.useState)(new Map), [vP, yP] = (0, AP.useState)(null), [pP, xP] = (0, AP.useState)(null), LP = (0, AP.useRef)(null);
-      LP.current ??= ZJ(PP.get("hud"));
-      const ZP = PP => {
-        const JP = performance.now();
-        lP((RP => function(PP, JP) {
+        t: Me
+      } = (0, pe.F)(), ae = (0, ve.q)(), Re = (0, ve.l)(), [ne, Ye] = (0, le.useState)(PQ), re = (0, le.useRef)(0), [, oe] = (0, le.useReducer)((ee => ee + 1), 0), [Ke, ie] = (0, le.useState)(new Map), [Ae, we] = (0, le.useState)(null), [Ne, Pe] = (0, le.useState)(null), me = (0, le.useRef)(null);
+      me.current ??= cQ(ee.get("hud"));
+      const ce = ee => {
+        const Qe = performance.now();
+        Ye((je => function(ee, Qe) {
           return {
-            ...PP,
-            waiting: [...PP.waiting, JP].slice(-4)
+            ...ee,
+            waiting: [...ee.waiting, Qe].slice(-4)
           }
-        }(RP, {
-          ...PP,
-          id: LJ++,
-          at: JP
+        }(je, {
+          ...ee,
+          id: mQ++,
+          at: Qe
         })))
       };
-      (0, zJ.d)((() => {
-        const PP = performance.now(),
-          JP = wP.current <= PP;
-        wP.current = PP + 4e3, JP && IP()
+      (0, fQ.c)((() => {
+        const ee = performance.now(),
+          Qe = re.current <= ee;
+        re.current = ee + 4e3, Qe && oe()
       }));
-      const DP = PP => {
-          jP((JP => new Map(JP).set(PP, performance.now() + 1600)))
+      const Se = ee => {
+          ie((Qe => new Map(Qe).set(ee, performance.now() + 1600)))
         },
-        TP = (0, AP.useRef)(null);
-      (0, zP.e)("localPlayerAliveSet", (JP => {
-        var RP;
-        if (!JP) return void(TP.current ??= performance.now());
-        const AP = PP.get("death"),
-          SP = TP.current;
-        if (TP.current = null, null === SP || !AP || !(0, pJ.c)(AP.at, SP)) return;
-        const [, GP, IP, gP, jP, vP, , , yP] = AP.wire;
-        if (yP || "match" !== (null === (RP = PP.get("hud").wire) || void 0 === RP ? void 0 : RP[0])) return;
-        const zP = "player" === GP && "" !== IP,
-          pP = {
-            id: LJ++,
+        he = (0, le.useRef)(null);
+      (0, fe.d)("localPlayerAliveSet", (Qe => {
+        var je;
+        if (!Qe) return void(he.current ??= performance.now());
+        const le = ee.get("death"),
+          Re = he.current;
+        if (he.current = null, null === Re || !le || !(0, NQ.e)(le.at, Re)) return;
+        const [, ne, oe, Ke, ie, Ae, , , we] = le.wire;
+        if (we || "match" !== (null === (je = ee.get("hud").wire) || void 0 === je ? void 0 : je[0])) return;
+        const fe = "player" === ne && "" !== oe,
+          Ne = {
+            id: mQ++,
             at: performance.now(),
-            accent: zP ? {
-              team: jP
+            accent: fe ? {
+              team: ie
             } : {
               tone: "Red"
             },
-            iconItem: zP && "" !== vP ? vP : null,
+            iconItem: fe && "" !== Ae ? Ae : null,
             icon: "skull",
-            title: zP ? fP("respawnPage:killedBy", {
-              name: sP(gP)
-            }) : mP(fP, GP),
-            sub: zP ? vP : "" === gP ? "" : fP(`${iP}lastHitBy`, {
-              name: sP(gP)
+            title: fe ? Me("respawnPage:killedBy", {
+              name: ae(Ke)
+            }) : ze(Me, ne),
+            sub: fe ? Ae : "" === Ke ? "" : Me(`${te}lastHitBy`, {
+              name: ae(Ke)
             })
           };
-        wP.current = 0, lP((PP => function(PP, JP) {
+        re.current = 0, Ye((ee => function(ee, Qe) {
           return {
             shown: {
-              toast: JP,
-              until: JP.at + 3e3
+              toast: Qe,
+              until: Qe.at + 3e3
             },
-            waiting: PP.waiting
+            waiting: ee.waiting
           }
-        }(PP, pP)))
-      })), (0, bP.h)(KP("bedDestroyed"), (PP => {
-        if (!PP) return;
-        const [, JP, RP, , AP, , SP] = PP.wire;
-        SP ? yP({
+        }(ee, Ne)))
+      })), (0, Ve.e)(be("bedDestroyed"), (ee => {
+        if (!ee) return;
+        const [, Qe, je, , le, , Re] = ee.wire;
+        Re ? we({
           until: performance.now() + 2500,
-          value: PP.seq
-        }) : (DP(JP), "phase" !== RP && ZP({
+          value: ee.seq
+        }) : (Se(Qe), "phase" !== je && ce({
           accent: {
-            team: JP
+            team: Qe
           },
-          iconItem: (0, aP.h)(JP),
-          title: fP(`${aP.d}bedDestroyed`, {
-            team: (0, aP.l)(fP, JP)
+          iconItem: (0, Fe.i)(Qe),
+          title: Me(`${Fe.e}bedDestroyed`, {
+            team: (0, Fe.o)(Me, Qe)
           }),
-          sub: "" === AP ? "" : fP(`${aP.d}byPlayer`, {
-            name: sP(AP)
+          sub: "" === le ? "" : Me(`${Fe.e}byPlayer`, {
+            name: ae(le)
           })
         }))
-      })), (0, bP.h)(KP("teamEliminated"), (JP => {
-        var RP;
-        const AP = null === (RP = PP.get("hud").wire) || void 0 === RP ? void 0 : RP[3];
-        if (!JP || JP.wire[1] === AP) return;
-        const sP = JP.wire[1];
-        DP(sP), ZP({
+      })), (0, Ve.e)(be("teamEliminated"), (Qe => {
+        var je;
+        const le = null === (je = ee.get("hud").wire) || void 0 === je ? void 0 : je[3];
+        if (!Qe || Qe.wire[1] === le) return;
+        const ae = Qe.wire[1];
+        Se(ae), ce({
           accent: {
-            team: sP
+            team: ae
           },
-          iconItem: (0, aP.h)(sP),
-          title: fP(`${aP.d}teamEliminated`, {
-            team: (0, aP.l)(fP, sP)
+          iconItem: (0, Fe.i)(ae),
+          title: Me(`${Fe.e}teamEliminated`, {
+            team: (0, Fe.o)(Me, ae)
           }),
           sub: ""
         })
-      })), (0, bP.h)(KP("finalKills"), (PP => {
-        const JP = PP.at(-1);
-        JP && JP.wire[1] === SP && xP({
+      })), (0, Ve.e)(be("finalKills"), (ee => {
+        const Qe = ee.at(-1);
+        Qe && Qe.wire[1] === Re && Pe({
           until: performance.now() + 1800,
           value: {
-            id: JP.seq,
-            victimName: sP(JP.wire[5])
+            id: Qe.seq,
+            victimName: ae(Qe.wire[5])
           }
         })
-      })), (0, bP.h)(KP("upgrade"), (PP => {
-        if (!PP) return;
-        const [, JP, RP, AP, GP] = PP.wire;
-        if (JP === SP) return;
-        const lP = (0, aP.s)(fP, AP, GP);
-        ZP({
+      })), (0, Ve.e)(be("upgrade"), (ee => {
+        if (!ee) return;
+        const [, Qe, je, le, ne] = ee.wire;
+        if (Qe === Re) return;
+        const Ye = (0, Fe.v)(Me, le, ne);
+        ce({
           accent: {
             tone: "Cyan"
           },
           iconItem: null,
-          title: "" === JP ? fP(`${aP.d}upgradeFree`, {
-            upgrade: lP
-          }) : fP(`${aP.d}upgradeBought`, {
-            name: sP(RP),
-            upgrade: lP
+          title: "" === Qe ? Me(`${Fe.e}upgradeFree`, {
+            upgrade: Ye
+          }) : Me(`${Fe.e}upgradeBought`, {
+            name: ae(je),
+            upgrade: Ye
           }),
           sub: ""
         })
-      })), (0, bP.h)(KP("hud"), (PP => {
-        var JP;
-        const RP = ZJ(PP),
-          AP = performance.now();
-        if ("match" === (null === (JP = PP.wire) || void 0 === JP ? void 0 : JP[0]))
-          for (const [SP, GP] of null !== (sP = LP.current) && void 0 !== sP ? sP : []) {
-            var sP;
-            !RP.has(SP) && GP <= AP + 2e3 && ZP({
+      })), (0, Ve.e)(be("hud"), (ee => {
+        var Qe;
+        const je = cQ(ee),
+          le = performance.now();
+        if ("match" === (null === (Qe = ee.wire) || void 0 === Qe ? void 0 : Qe[0]))
+          for (const [Re, ne] of null !== (ae = me.current) && void 0 !== ae ? ae : []) {
+            var ae;
+            !je.has(Re) && ne <= le + 2e3 && ce({
               accent: {
-                tone: "bedsGone" === SP ? "Red" : "Cyan"
+                tone: "bedsGone" === Re ? "Red" : "Cyan"
               },
-              iconItem: (0, aP.B)(SP),
-              title: (0, aP.k)(fP, SP),
-              sub: fP(`${aP.d}phaseReached_${SP}`)
+              iconItem: (0, Fe.C)(Re),
+              title: (0, Fe.l)(Me, Re),
+              sub: Me(`${Fe.e}phaseReached_${Re}`)
             })
           }
-        LP.current = RP
+        me.current = je
       }));
-      const hP = performance.now(),
-        YP = wP.current > hP,
+      const Ge = performance.now(),
+        ge = re.current > Ge,
         {
-          shown: WP
-        } = GP,
-        OP = null !== WP && WP.until > hP;
-      (0, AP.useEffect)((() => {
-        const PP = performance.now();
-        lP((JP => function(PP, JP, RP) {
+          shown: Be
+        } = ne,
+        Le = null !== Be && Be.until > Ge;
+      (0, le.useEffect)((() => {
+        const ee = performance.now();
+        Ye((Qe => function(ee, Qe, je) {
           const {
-            shown: AP,
-            waiting: fP
-          } = PP, sP = null !== AP && AP.until > JP;
-          if (RP > JP) return sP ? {
+            shown: le,
+            waiting: Me
+          } = ee, ae = null !== le && le.until > Qe;
+          if (je > Qe) return ae ? {
             shown: null,
-            waiting: fP.length < 4 ? [AP.toast, ...fP] : fP
-          } : PP;
-          if (sP) return PP;
-          const SP = fP.filter((PP => {
+            waiting: Me.length < 4 ? [le.toast, ...Me] : Me
+          } : ee;
+          if (ae) return ee;
+          const Re = Me.filter((ee => {
             let {
-              at: AP
-            } = PP;
-            return JP - Math.max(AP, RP) < 15e3
+              at: le
+            } = ee;
+            return Qe - Math.max(le, je) < 15e3
           }));
-          if (0 === SP.length) return null === AP && 0 === fP.length ? PP : xJ;
-          const [GP, ...lP] = SP;
+          if (0 === Re.length) return null === le && 0 === Me.length ? ee : PQ;
+          const [ne, ...Ye] = Re;
           return {
             shown: {
-              toast: GP,
-              until: JP + (lP.length > 0 ? 2e3 : 3e3)
+              toast: ne,
+              until: Qe + (Ye.length > 0 ? 2e3 : 3e3)
             },
-            waiting: lP
+            waiting: Ye
           }
-        }(JP, PP, wP.current)))
-      }), [GP, OP, YP]);
-      const rP = new Map([...gP].filter((PP => {
-          let [, JP] = PP;
-          return JP > hP
+        }(Qe, ee, re.current)))
+      }), [ne, Le, ge]);
+      const Te = new Map([...Ke].filter((ee => {
+          let [, Qe] = ee;
+          return Qe > Ge
         }))),
-        XP = [OP ? WP.until : 0, ...rP.values(), null !== (JP = null === vP || void 0 === vP ? void 0 : vP.until) && void 0 !== JP ? JP : 0, null !== (RP = null === pP || void 0 === pP ? void 0 : pP.until) && void 0 !== RP ? RP : 0, YP && GP.waiting.length > 0 ? wP.current : 0].filter((PP => PP > hP));
-      return (0, IJ.e)(XP.length > 0 ? Math.min(...XP) : 0), {
-        toast: OP ? WP.toast : null,
-        flashes: rP,
-        bedLost: vP && vP.until > hP ? vP.value : null,
-        stamp: pP && pP.until > hP ? pP.value : null
+        Ue = [Le ? Be.until : 0, ...Te.values(), null !== (Qe = null === Ae || void 0 === Ae ? void 0 : Ae.until) && void 0 !== Qe ? Qe : 0, null !== (je = null === Ne || void 0 === Ne ? void 0 : Ne.until) && void 0 !== je ? je : 0, ge && ne.waiting.length > 0 ? re.current : 0].filter((ee => ee > Ge));
+      return (0, oQ.d)(Ue.length > 0 ? Math.min(...Ue) : 0), {
+        toast: Le ? Be.toast : null,
+        flashes: Te,
+        bedLost: Ae && Ae.until > Ge ? Ae.value : null,
+        stamp: Ne && Ne.until > Ge ? Ne.value : null
       }
     }
 
-    function ZJ(PP) {
-      var JP, RP;
-      return new Map((null !== (JP = null === (RP = PP.wire) || void 0 === RP ? void 0 : RP[6]) && void 0 !== JP ? JP : []).map(((JP, RP) => {
-        let [AP] = JP;
-        return [AP, PP.scheduleAt[RP]]
+    function cQ(ee) {
+      var Qe, je;
+      return new Map((null !== (Qe = null === (je = ee.wire) || void 0 === je ? void 0 : je[6]) && void 0 !== Qe ? Qe : []).map(((Qe, je) => {
+        let [le] = Qe;
+        return [le, ee.scheduleAt[je]]
       })))
     }
 
-    function nJ(PP) {
+    function vQ(ee) {
       let {
-        store: JP
-      } = PP;
-      const RP = (0, hP.e)(JP, "hud"),
-        fP = (0, nP.m)(),
-        sP = HJ(JP),
+        store: Qe
+      } = ee;
+      const je = (0, Ge.e)(Qe, "hud"),
+        Me = (0, ve.o)(),
+        ae = pQ(Qe),
         {
-          t: SP
-        } = (0, HP.A)();
-      ! function(PP, JP) {
-        (0, AP.useEffect)((() => (0, VP.q)({
-          mark: (RP, AP) => function(PP, JP, RP, AP) {
-            const fP = null === JP.victim.id ? (0, aP.F)(JP.withItem) : null;
-            if (null !== fP) return {
+          t: Re
+        } = (0, pe.F)();
+      ! function(ee, Qe) {
+        (0, le.useEffect)((() => (0, ue.s)({
+          mark: (je, le) => function(ee, Qe, je, le) {
+            const Me = null === Qe.victim.id ? (0, Fe.F)(Qe.withItem) : null;
+            if (null !== Me) return {
               tag: null,
               className: "BedwarsBedRow",
-              victimName: AP(`${aP.d}bedRow`, {
-                team: (0, aP.l)(AP, fP)
+              victimName: le(`${Fe.e}bedRow`, {
+                team: (0, Fe.o)(le, Me)
               })
             };
-            const sP = JP.killer.id !== JP.victim.id && PP.get("leaderboard").some((PP => {
-              let [RP] = PP;
-              return RP === JP.killer.id
+            const ae = Qe.killer.id !== Qe.victim.id && ee.get("leaderboard").some((ee => {
+              let [je] = ee;
+              return je === Qe.killer.id
             }));
-            return PP.get("finalKills").some((PP => {
+            return ee.get("finalKills").some((ee => {
               let {
-                at: AP,
-                wire: fP
-              } = PP;
-              return fP[4] === JP.victim.id && (!sP || fP[1] === JP.killer.id) && Math.abs(AP - RP) < 1e3
+                at: le,
+                wire: Me
+              } = ee;
+              return Me[4] === Qe.victim.id && (!ae || Me[1] === Qe.killer.id) && Math.abs(le - je) < 1e3
             })) ? {
-              tag: AP(`${aP.d}finalTag`),
+              tag: le(`${Fe.e}finalTag`),
               className: null,
               victimName: null
             } : null
-          }(PP, RP, AP, JP)
-        })), [PP, JP]), (0, bP.h)(KP("finalKills"), VP.l)
-      }(JP, SP);
-      const GP = RP.wire;
-      if (!GP || "match" !== GP[0] || fP) return null;
-      const lP = GP[4];
-      return (0, YP.jsxs)("div", {
+          }(ee, je, le, Qe)
+        })), [ee, Qe]), (0, Ve.e)(be("finalKills"), ue.m)
+      }(Qe, Re);
+      const ne = je.wire;
+      if (!ne || "match" !== ne[0] || Me) return null;
+      const Ye = ne[4];
+      return (0, ge.jsxs)("div", {
         className: "BedwarsHud",
-        children: [(0, YP.jsx)(AJ, {
-          hud: RP,
-          wire: GP,
-          moments: sP
-        }), !lP && (0, YP.jsxs)(YP.Fragment, {
-          children: [(0, YP.jsx)(vJ, {}), (0, YP.jsx)(JJ, {
-            moments: sP
+        children: [(0, ge.jsx)(lQ, {
+          hud: je,
+          wire: ne,
+          moments: ae
+        }), !Ye && (0, ge.jsxs)(ge.Fragment, {
+          children: [(0, ge.jsx)(AQ, {}), (0, ge.jsx)(QQ, {
+            moments: ae
           })]
         })]
       })
     }
-    var DJ = RP(43402),
-      TJ = RP(37296),
-      hJ = RP(43405);
+    var SQ = je(43362),
+      hQ = je(37287),
+      GQ = je(43366);
 
-    function aJ(PP) {
-      var JP;
+    function FQ(ee) {
+      var Qe;
       let {
-        store: RP,
-        state: AP
-      } = PP;
+        store: je,
+        state: le
+      } = ee;
       const {
-        t: fP
-      } = (0, HP.A)(), sP = (0, nP.o)(), SP = (0, pJ.e)((0, hP.e)(RP, "death"), AP.alive), GP = (0, hP.e)(RP, "hud").wire, lP = rP(RP);
-      (0, TJ.c)(AP.showing);
-      const [, IP = "other", gP = "", jP = "", vP = "", yP = "", zP = []] = null !== SP && void 0 !== SP ? SP : [], pP = "player" === IP && "" !== gP, xP = null === GP || void 0 === GP || null === (JP = GP[5].find((PP => {
-        let [JP] = PP;
-        return JP === GP[3]
-      }))) || void 0 === JP ? void 0 : JP[1], LP = pP && (0, YP.jsxs)(YP.Fragment, {
-        children: [yP && (0, YP.jsxs)(YP.Fragment, {
-          children: [(0, YP.jsx)("span", {
+        t: Me
+      } = (0, pe.F)(), ae = (0, ve.q)(), Re = (0, NQ.h)((0, Ge.e)(je, "death"), le.alive), ne = (0, Ge.e)(je, "hud").wire, Ye = Te(je);
+      (0, hQ.e)(le.showing);
+      const [, oe = "other", Ke = "", ie = "", Ae = "", we = "", fe = []] = null !== Re && void 0 !== Re ? Re : [], Ne = "player" === oe && "" !== Ke, Pe = null === ne || void 0 === ne || null === (Qe = ne[5].find((ee => {
+        let [Qe] = ee;
+        return Qe === ne[3]
+      }))) || void 0 === Qe ? void 0 : Qe[1], me = Ne && (0, ge.jsxs)(ge.Fragment, {
+        children: [we && (0, ge.jsxs)(ge.Fragment, {
+          children: [(0, ge.jsx)("span", {
             className: "BedwarsDeathItem",
-            children: (0, YP.jsx)(DP.d, {
-              itemName: yP,
+            children: (0, ge.jsx)(Se.c, {
+              itemName: we,
               amount: 0
             })
-          }), (0, YP.jsx)("span", {
-            children: yP
-          }), (0, YP.jsx)("span", {
+          }), (0, ge.jsx)("span", {
+            children: we
+          }), (0, ge.jsx)("span", {
             children: "\xb7"
           })]
-        }), (0, YP.jsx)(oP, {
-          team: vP
-        }), (0, YP.jsx)("span", {
-          children: (0, aP.l)(fP, vP)
+        }), (0, ge.jsx)(qe, {
+          team: Ae
+        }), (0, ge.jsx)("span", {
+          children: (0, Fe.o)(Me, Ae)
         })]
-      }), ZP = !pP && "" !== jP && fP(`${iP}lastHitBy`, {
-        name: sP(jP)
+      }), ce = !Ne && "" !== ie && Me(`${te}lastHitBy`, {
+        name: ae(ie)
       });
-      return (0, YP.jsxs)("div", {
+      return (0, ge.jsxs)("div", {
         className: "BedwarsDeathCard MatchDeathCard",
-        style: pP ? (0, aP.o)(vP) : void 0,
-        children: [lP && (0, YP.jsx)("div", {
+        style: Ne ? (0, Fe.r)(Ae) : void 0,
+        children: [Ye && (0, ge.jsx)("div", {
           className: "BedwarsDeathResult",
-          children: (0, YP.jsx)(XP, {
-            result: lP
+          children: (0, ge.jsx)(Ue, {
+            result: Ye
           })
-        }), (0, YP.jsx)(hJ.d, {
-          killerId: pP ? gP : null,
-          eyebrow: pP && fP(`${iP}killedBy`),
-          title: pP ? sP(jP) : mP(fP, IP),
-          detail: LP || ZP,
-          state: AP
-        }), (0, YP.jsxs)("div", {
+        }), (0, ge.jsx)(GQ.b, {
+          killerId: Ne ? Ke : null,
+          eyebrow: Ne && Me(`${te}killedBy`),
+          title: Ne ? ae(ie) : ze(Me, oe),
+          detail: me || ce,
+          state: le
+        }), (0, ge.jsxs)("div", {
           className: "BedwarsDeathLife",
-          children: [GP && xP && (0, YP.jsxs)("span", {
-            className: wP()("BedwarsDeathChip SmallTextBold", "gone" === xP ? "Bad" : "Good"),
-            children: [(0, YP.jsx)(oP, {
-              team: GP[3],
-              gone: "gone" === xP
-            }), fP("gone" === xP ? `${iP}bedGoneLastLife` : `${iP}bedSafe`)]
-          }), SP && zP.map((PP => (0, YP.jsx)(YJ, {
-            loss: PP
-          }, PP[0]))), SP && 0 === zP.length && (0, YP.jsx)("span", {
+          children: [ne && Pe && (0, ge.jsxs)("span", {
+            className: re()("BedwarsDeathChip SmallTextBold", "gone" === Pe ? "Bad" : "Good"),
+            children: [(0, ge.jsx)(qe, {
+              team: ne[3],
+              gone: "gone" === Pe
+            }), Me("gone" === Pe ? `${te}bedGoneLastLife` : `${te}bedSafe`)]
+          }), Re && fe.map((ee => (0, ge.jsx)(gQ, {
+            loss: ee
+          }, ee[0]))), Re && 0 === fe.length && (0, ge.jsx)("span", {
             className: "BedwarsDeathChip SmallTextBold Dim",
-            children: fP(`${iP}nothingLost`)
+            children: Me(`${te}nothingLost`)
           })]
-        }), (0, YP.jsx)("div", {
+        }), (0, ge.jsx)("div", {
           className: "BedwarsDeathStatus FullyFancyText",
-          children: AP.status
+          children: le.status
         })]
       })
     }
 
-    function YJ(PP) {
+    function gQ(ee) {
       let {
-        loss: [JP, RP, AP]
-      } = PP;
+        loss: [Qe, je, le]
+      } = ee;
       const {
-        t: fP
-      } = (0, HP.A)();
-      return (0, YP.jsxs)("span", {
+        t: Me
+      } = (0, pe.F)();
+      return (0, ge.jsxs)("span", {
         className: "BedwarsDeathChip SmallTextBold",
-        children: ["" !== AP && (0, YP.jsx)("span", {
+        children: ["" !== le && (0, ge.jsx)("span", {
           className: "BedwarsDeathItem",
-          children: (0, YP.jsx)(DP.d, {
-            itemName: `${AP} ${JP}`,
+          children: (0, ge.jsx)(Se.c, {
+            itemName: `${le} ${Qe}`,
             amount: 0
           })
-        }), fP(`${iP}tool_${JP}`), ": ", (0, YP.jsx)("s", {
-          children: RP
-        }), "" !== AP && ` \u2192 ${AP}`]
+        }), Me(`${te}tool_${Qe}`), ": ", (0, ge.jsx)("s", {
+          children: je
+        }), "" !== le && ` \u2192 ${le}`]
       })
     }
 
-    function iJ(PP) {
-      var JP;
+    function tQ(ee) {
+      var Qe;
       let {
-        store: RP,
-        actions: AP,
-        showing: fP
-      } = PP;
+        store: je,
+        actions: le,
+        showing: Me
+      } = ee;
       const {
-        t: sP
-      } = (0, HP.A)(), SP = (0, hP.e)(RP, "hud").wire, GP = (0, hP.e)(RP, "eliminations"), lP = (0, hP.e)(RP, "leaderboard"), wP = rP(RP), IP = (0, nP.l)(), gP = null !== SP && (null !== wP || "match" === SP[0] && SP[4]) && "" !== SP[3];
-      if ((0, TJ.c)(fP && gP), !SP || !gP) return (0, YP.jsx)(YP.Fragment, {
-        children: AP
+        t: ae
+      } = (0, pe.F)(), Re = (0, Ge.e)(je, "hud").wire, ne = (0, Ge.e)(je, "eliminations"), Ye = (0, Ge.e)(je, "leaderboard"), re = Te(je), oe = (0, ve.l)(), Ke = null !== Re && (null !== re || "match" === Re[0] && Re[4]) && "" !== Re[3];
+      if ((0, hQ.e)(Me && Ke), !Re || !Ke) return (0, ge.jsx)(ge.Fragment, {
+        children: le
       });
-      const jP = SP[3],
-        vP = null === (JP = GP.find((PP => PP.wire[1] === jP))) || void 0 === JP ? void 0 : JP.wire,
-        yP = lP.find((PP => PP[0] === IP));
-      return (0, YP.jsxs)("div", {
+      const ie = Re[3],
+        Ae = null === (Qe = ne.find((ee => ee.wire[1] === ie))) || void 0 === Qe ? void 0 : Qe.wire,
+        we = Ye.find((ee => ee[0] === oe));
+      return (0, ge.jsxs)("div", {
         className: "BedwarsEliminated",
-        children: [(0, YP.jsxs)("div", {
+        children: [(0, ge.jsxs)("div", {
           className: "BedwarsEliminatedCard",
-          children: [wP && (0, YP.jsx)(XP, {
-            result: wP
-          }), !wP && (0, YP.jsxs)(YP.Fragment, {
-            children: [(0, YP.jsxs)("div", {
+          children: [re && (0, ge.jsx)(Ue, {
+            result: re
+          }), !re && (0, ge.jsxs)(ge.Fragment, {
+            children: [(0, ge.jsxs)("div", {
               className: "BedwarsEliminatedTitle FullyFancyText",
-              children: [(0, YP.jsx)(pP.b, {
+              children: [(0, ge.jsx)(Ne.e, {
                 name: "skull"
-              }), sP(`${iP}eliminated`)]
-            }), (0, YP.jsxs)("div", {
+              }), ae(`${te}eliminated`)]
+            }), (0, ge.jsxs)("div", {
               className: "BedwarsEliminatedPlace FullyFancyText",
-              children: [vP && (0, YP.jsxs)(YP.Fragment, {
-                children: ["#", vP[2], " ", (0, YP.jsx)("span", {
-                  children: sP(`${iP}ofTeams`, {
-                    teams: String(vP[3])
+              children: [Ae && (0, ge.jsxs)(ge.Fragment, {
+                children: ["#", Ae[2], " ", (0, ge.jsx)("span", {
+                  children: ae(`${te}ofTeams`, {
+                    teams: String(Ae[3])
                   })
                 })]
-              }), !vP && (0, YP.jsx)("span", {
-                children: sP(`${iP}teamPlaysOn`)
+              }), !Ae && (0, ge.jsx)("span", {
+                children: ae(`${te}teamPlaysOn`)
               })]
             })]
-          }), yP && (0, YP.jsxs)("div", {
+          }), we && (0, ge.jsxs)("div", {
             className: "BedwarsEliminatedStats",
-            children: [(0, YP.jsx)(nP.i, {
-              value: String(yP[4]),
-              label: sP(`${iP}finalKills`)
-            }), (0, YP.jsx)(nP.i, {
-              value: String(yP[5]),
-              label: sP(`${iP}bedsBroken`)
-            }), (0, YP.jsx)(nP.i, {
-              value: String(yP[3]),
-              label: sP(`${iP}kills`)
+            children: [(0, ge.jsx)(ve.h, {
+              value: String(we[4]),
+              label: ae(`${te}finalKills`)
+            }), (0, ge.jsx)(ve.h, {
+              value: String(we[5]),
+              label: ae(`${te}bedsBroken`)
+            }), (0, ge.jsx)(ve.h, {
+              value: String(we[3]),
+              label: ae(`${te}kills`)
             })]
           })]
-        }), (0, YP.jsx)("div", {
+        }), (0, ge.jsx)("div", {
           className: "BedwarsEliminatedActions",
-          children: AP
+          children: le
         })]
       })
     }
-    var WJ = RP(2769),
-      mJ = RP(37250),
-      OJ = RP(5820),
-      rJ = RP(40480),
-      XJ = RP(37095),
-      oJ = RP(6166),
-      NJ = RP(43411);
+    var BQ = je(2716),
+      zQ = je(37240),
+      LQ = je(5787),
+      TQ = je(40445),
+      UQ = je(37090),
+      qQ = je(6152),
+      JQ = je(43375);
 
-    function cJ(PP) {
-      var JP;
+    function WQ(ee) {
+      var Qe;
       let {
-        store: RP
-      } = PP;
-      const fP = (0, hP.e)(RP, "roundEnd"),
-        [sP, , , SP = ""] = null !== (JP = (0, hP.e)(RP, "hud").wire) && void 0 !== JP ? JP : [],
-        GP = (0, zP.l)("localPlayerAlive"),
-        lP = (0, TP.g)(fP.lobbyAt),
-        wP = (0, nP.m)(),
-        [IP, gP] = (0, AP.useState)(0),
+        store: je
+      } = ee;
+      const Me = (0, Ge.e)(je, "roundEnd"),
+        [ae, , , Re = ""] = null !== (Qe = (0, Ge.e)(je, "hud").wire) && void 0 !== Qe ? Qe : [],
+        ne = (0, fe.m)("localPlayerAlive"),
+        Ye = (0, he.h)(Me.lobbyAt),
+        re = (0, ve.o)(),
+        [oe, Ke] = (0, le.useState)(0),
         {
-          isUiHidden: jP
-        } = (0, vP.q)(["isUiHidden"]),
-        yP = !1 === (0, OJ.g)(),
-        pP = "roundEnd" === fP.wire[0] && "ended" === sP && GP && lP > 0 && !wP && IP !== fP.lobbyAt && !jP && yP;
-      return (0, TJ.j)(pP), (0, YP.jsx)(XJ.e, {
-        showing: pP,
+          isUiHidden: ie
+        } = (0, Ae.n)(["isUiHidden"]),
+        we = !1 === (0, LQ.h)(),
+        Ne = "roundEnd" === Me.wire[0] && "ended" === ae && ne && Ye > 0 && !re && oe !== Me.lobbyAt && !ie && we;
+      return (0, hQ.l)(Ne), (0, ge.jsx)(UQ.e, {
+        showing: Ne,
         globallyUniqueKey: "BedwarsResults",
-        children: "roundEnd" === fP.wire[0] && (0, YP.jsx)(FJ, {
-          wire: fP.wire,
-          myTeam: SP,
-          secondsLeft: lP,
+        children: "roundEnd" === Me.wire[0] && (0, ge.jsx)(CQ, {
+          wire: Me.wire,
+          myTeam: Re,
+          secondsLeft: Ye,
           close: () => {
-            gP(fP.lobbyAt)
+            Ke(Me.lobbyAt)
           }
         })
       })
     }
 
-    function FJ(PP) {
+    function CQ(ee) {
       let {
-        wire: JP,
-        myTeam: RP,
-        secondsLeft: fP,
-        close: sP
-      } = PP;
+        wire: Qe,
+        myTeam: je,
+        secondsLeft: Me,
+        close: ae
+      } = ee;
       const {
-        t: SP
-      } = (0, HP.A)(), GP = (0, rJ.c)(), lP = (0, mJ.m)(), [IP] = (0, AP.useState)((() => performance.now())), gP = (0, TJ.h)(IP), [, jP, , vP, yP, zP, xP, ZP, DP, TP] = JP;
-      return (0, YP.jsx)(oJ.e, {
-        close: sP,
+        t: Re
+      } = (0, pe.F)(), ne = (0, TQ.c)(), Ye = (0, zQ.m)(), [oe] = (0, le.useState)((() => performance.now())), Ke = (0, hQ.j)(oe), [, ie, , Ae, we, fe, Pe, ce, Se, he] = Qe;
+      return (0, ge.jsx)(qQ.d, {
+        close: ae,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
         className: "BedwarsResultsScreen MatchResultsScreen",
-        children: (0, YP.jsxs)("section", {
-          className: wP()("BedwarsResults", "win" === jP ? "Won" : "Lost"),
+        children: (0, ge.jsxs)("section", {
+          className: re()("BedwarsResults", "win" === ie ? "Won" : "Lost"),
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "bedwarsResultsTitle",
-          children: [(0, YP.jsxs)("header", {
+          children: [(0, ge.jsxs)("header", {
             id: "bedwarsResultsTitle",
             className: "BedwarsResultsTop",
-            children: [(0, YP.jsx)(nP.h, {
-              children: OP(SP, JP)
-            }), "spectated" !== jP && "" !== vP && (0, YP.jsx)("div", {
+            children: [(0, ge.jsx)(ve.e, {
+              children: Le(Re, Qe)
+            }), "spectated" !== ie && "" !== Ae && (0, ge.jsx)("div", {
               className: "BedwarsResultsWhy SmallTextBold",
-              style: (0, aP.o)(vP),
-              children: SP(`${iP}teamWins`, {
-                team: (0, aP.l)(SP, vP)
+              style: (0, Fe.r)(Ae),
+              children: Re(`${te}teamWins`, {
+                team: (0, Fe.o)(Re, Ae)
               })
             })]
-          }), (0, YP.jsxs)("div", {
+          }), (0, ge.jsxs)("div", {
             className: "BedwarsResultsMid",
-            children: [zP && (0, YP.jsx)(kJ, {
-              mvp: zP
-            }), "spectated" !== jP && (0, YP.jsxs)("div", {
+            children: [fe && (0, ge.jsx)(yQ, {
+              mvp: fe
+            }), "spectated" !== ie && (0, ge.jsxs)("div", {
               className: "BedwarsResultsYou",
-              children: [(0, YP.jsx)(nP.i, {
-                value: String(ZP),
-                label: SP(`${iP}finalKills`)
-              }), (0, YP.jsx)(nP.i, {
-                value: String(DP),
-                label: SP(`${iP}bedsBroken`)
-              }), (0, YP.jsx)(nP.i, {
-                value: String(xP),
-                label: SP(`${iP}kills`)
+              children: [(0, ge.jsx)(ve.h, {
+                value: String(ce),
+                label: Re(`${te}finalKills`)
+              }), (0, ge.jsx)(ve.h, {
+                value: String(Se),
+                label: Re(`${te}bedsBroken`)
+              }), (0, ge.jsx)(ve.h, {
+                value: String(Pe),
+                label: Re(`${te}kills`)
               })]
-            }), yP.length > 0 && (0, YP.jsx)("ol", {
+            }), we.length > 0 && (0, ge.jsx)("ol", {
               className: "BedwarsResultsPlaces",
-              children: yP.map((PP => (0, YP.jsx)(qJ, {
-                entry: PP,
-                mine: PP[0] === RP && "spectated" !== jP
-              }, PP[0])))
+              children: we.map((ee => (0, ge.jsx)(IQ, {
+                entry: ee,
+                mine: ee[0] === je && "spectated" !== ie
+              }, ee[0])))
             })]
-          }), (0, YP.jsxs)("div", {
+          }), (0, ge.jsxs)("div", {
             className: "BedwarsResultsActions",
-            children: [(0, YP.jsxs)(LP.J, {
-              onClick: WJ.d,
-              disabled: !gP,
+            children: [(0, ge.jsxs)(me.T, {
+              onClick: BQ.f,
+              disabled: !Ke,
               touchPressOn: "pointerup",
-              children: [(0, YP.jsx)(pP.b, {
+              children: [(0, ge.jsx)(Ne.e, {
                 name: "door-open"
-              }), " ", SP(`${iP}leave`)]
-            }), (0, YP.jsx)(LP.c, {
-              onClick: sP,
-              disabled: !gP,
+              }), " ", Re(`${te}leave`)]
+            }), (0, ge.jsx)(me.i, {
+              onClick: ae,
+              disabled: !Ke,
               touchPressOn: "pointerup",
-              children: SP("sessionBasedGame:stayInLobby")
-            }), (0, YP.jsxs)(LP.j, {
+              children: Re("sessionBasedGame:stayInLobby")
+            }), (0, ge.jsxs)(me.t, {
               className: "BedwarsResultsPlayAgain",
-              onClick: GP,
-              disabled: !gP,
+              onClick: ne,
+              disabled: !Ke,
               padDefaultFocus: !0,
               touchPressOn: "pointerup",
-              children: [(0, YP.jsx)(NJ.e, {
-                secondsLeft: fP,
-                totalSeconds: Math.round(TP / 1e3),
+              children: [(0, ge.jsx)(JQ.c, {
+                secondsLeft: Me,
+                totalSeconds: Math.round(he / 1e3),
                 done: !1
-              }), SP("respawnPage:playAgain")]
+              }), Re("respawnPage:playAgain")]
             })]
-          }), null !== lP && (0, YP.jsx)(mJ.k, {
-            offer: lP
+          }), null !== Ye && (0, ge.jsx)(zQ.j, {
+            offer: Ye
           })]
         })
       })
     }
 
-    function kJ(PP) {
+    function yQ(ee) {
       let {
-        mvp: [JP, RP, AP, , , fP, sP]
-      } = PP;
+        mvp: [Qe, je, le, , , Me, ae]
+      } = ee;
       const {
-        t: SP
-      } = (0, HP.A)(), GP = (0, nP.o)();
-      return (0, YP.jsxs)("div", {
+        t: Re
+      } = (0, pe.F)(), ne = (0, ve.q)();
+      return (0, ge.jsxs)("div", {
         className: "BedwarsResultsMvp",
-        style: (0, aP.o)(AP),
-        children: [(0, YP.jsx)("span", {
+        style: (0, Fe.r)(le),
+        children: [(0, ge.jsx)("span", {
           className: "BedwarsResultsCrown",
-          children: (0, YP.jsx)(pP.b, {
+          children: (0, ge.jsx)(Ne.e, {
             name: "crown"
           })
-        }), (0, YP.jsx)("div", {
+        }), (0, ge.jsx)("div", {
           className: "BedwarsResultsMvpHead",
-          children: (0, YP.jsx)(nP.e, {
-            playerId: JP
+          children: (0, ge.jsx)(ve.b, {
+            playerId: Qe
           })
-        }), (0, YP.jsx)("div", {
+        }), (0, ge.jsx)("div", {
           className: "BedwarsResultsMvpLabel SmallTextBold",
-          children: SP(`${iP}mvp`)
-        }), (0, YP.jsx)("div", {
+          children: Re(`${te}mvp`)
+        }), (0, ge.jsx)("div", {
           className: "BedwarsResultsMvpName SmallTextBold",
-          children: GP(RP)
-        }), (0, YP.jsx)("div", {
+          children: ne(je)
+        }), (0, ge.jsx)("div", {
           className: "BedwarsResultsMvpStats SmallTextBold",
-          children: SP(`${iP}mvpStats`, {
-            finalKills: String(fP),
-            beds: String(sP)
+          children: Re(`${te}mvpStats`, {
+            finalKills: String(Me),
+            beds: String(ae)
           })
         })]
       })
     }
 
-    function qJ(PP) {
+    function IQ(ee) {
       let {
-        entry: [JP, RP],
-        mine: AP
-      } = PP;
+        entry: [Qe, je],
+        mine: le
+      } = ee;
       const {
-        t: fP
-      } = (0, HP.A)();
-      return (0, YP.jsxs)("li", {
-        className: wP()("BedwarsResultsPlace SmallTextBold", {
-          Mine: AP
+        t: Me
+      } = (0, pe.F)();
+      return (0, ge.jsxs)("li", {
+        className: re()("BedwarsResultsPlace SmallTextBold", {
+          Mine: le
         }),
-        style: (0, aP.o)(JP),
-        children: [(0, YP.jsxs)("span", {
+        style: (0, Fe.r)(Qe),
+        children: [(0, ge.jsxs)("span", {
           className: "BedwarsResultsPlaceNumber",
-          children: ["#", RP]
-        }), (0, YP.jsx)(oP, {
-          team: JP
-        }), (0, YP.jsx)("span", {
+          children: ["#", je]
+        }), (0, ge.jsx)(qe, {
+          team: Qe
+        }), (0, ge.jsx)("span", {
           className: "BedwarsResultsPlaceTeam",
-          children: (0, aP.l)(fP, JP)
+          children: (0, Fe.o)(Me, Qe)
         })]
       })
     }
 
-    function eJ(PP) {
-      var JP, RP;
+    function HQ(ee) {
+      var Qe, je;
       let {
-        store: fP
-      } = PP;
-      const SP = "lobby" !== (null !== (JP = null === (RP = (0, hP.e)(fP, "hud").wire) || void 0 === RP ? void 0 : RP[0]) && void 0 !== JP ? JP : "lobby");
-      return (0, DJ.c)(SP), (0, AP.useEffect)((() => {
-        const PP = (0, sP.Q)((PP => (0, YP.jsx)(aJ, {
-            store: fP,
-            state: PP
+        store: Me
+      } = ee;
+      const Re = "lobby" !== (null !== (Qe = null === (je = (0, Ge.e)(Me, "hud").wire) || void 0 === je ? void 0 : je[0]) && void 0 !== Qe ? Qe : "lobby");
+      return (0, SQ.e)(Re), (0, le.useEffect)((() => {
+        const ee = (0, ae.R)((ee => (0, ge.jsx)(FQ, {
+            store: Me,
+            state: ee
           })), {
             closesOnRespawn: !0
           }),
-          JP = (0, sP.H)(((PP, JP) => (0, YP.jsx)(iJ, {
-            store: fP,
-            actions: PP,
-            showing: JP
+          Qe = (0, ae.L)(((ee, Qe) => (0, ge.jsx)(tQ, {
+            store: Me,
+            actions: ee,
+            showing: Qe
           })));
         return () => {
-          PP(), JP()
+          ee(), Qe()
         }
-      }), [fP]), (0, YP.jsx)(cJ, {
-        store: fP
+      }), [Me]), (0, ge.jsx)(WQ, {
+        store: Me
       })
     }
 
-    function dJ(PP) {
-      return (0, YP.jsxs)(YP.Fragment, {
-        children: [(0, YP.jsx)(nJ, {
-          ...PP
-        }), (0, YP.jsx)(eJ, {
-          ...PP
-        }), (0, YP.jsx)(UP, {
-          ...PP
+    function sQ(ee) {
+      return (0, ge.jsxs)(ge.Fragment, {
+        children: [(0, ge.jsx)(vQ, {
+          ...ee
+        }), (0, ge.jsx)(HQ, {
+          ...ee
+        }), (0, ge.jsx)(xe, {
+          ...ee
         })]
       })
     }
-    const KJ = "BedwarsUi",
-      BJ = function(PP, JP, RP) {
-        let lP;
-        const wP = new BP;
-        let IP = null,
-          gP = null;
+    const bQ = "BedwarsUi",
+      dQ = function(ee, Qe, je) {
+        let Ye;
+        const re = new de;
+        let oe = null,
+          Ke = null;
         return {
           plugins: {
-            placeAgainstBeds: (0, SP.c)()
+            placeAgainstBeds: (0, Re.c)()
           },
-          onCreate: PP => {
-            lP = PP, document.body.classList.add(KJ), gP = (0, GP.e)(lP), IP = (0, sP.R)((0, AP.createElement)(dJ, {
-              store: wP,
-              votes: gP
+          onCreate: ee => {
+            Ye = ee, document.body.classList.add(bQ), Ke = (0, ne.g)(Ye), oe = (0, ae.T)((0, le.createElement)(sQ, {
+              store: re,
+              votes: Ke
             }), {
-              content: (0, AP.createElement)(NP, {
-                store: wP,
-                variation: RP
+              content: (0, le.createElement)(Je, {
+                store: re,
+                variation: je
               })
             })
           },
           onClose: () => {
-            var PP, JP;
-            document.body.classList.remove(KJ), null === (PP = IP) || void 0 === PP || PP(), IP = null, null === (JP = gP) || void 0 === JP || JP.dispose(), gP = null
+            var ee, Qe;
+            document.body.classList.remove(bQ), null === (ee = oe) || void 0 === ee || ee(), oe = null, null === (Qe = Ke) || void 0 === Qe || Qe.dispose(), Ke = null
           },
-          onReceivedMessageFromServer: (PP, JP) => {
-            if (wP.Xg(PP, JP), PP === fP) {
-              var RP;
-              const PP = wP.get("lobby").wire;
-              null === (RP = gP) || void 0 === RP || RP.onCards("lobby" === PP[0] ? PP[7] : [])
+          onReceivedMessageFromServer: (ee, Qe) => {
+            if (re.WK(ee, Qe), ee === Me) {
+              var je;
+              const ee = re.get("lobby").wire;
+              null === (je = Ke) || void 0 === je || je.onCards("lobby" === ee[0] ? ee[7] : [])
             }
           },
-          onPlayerAltAction: (PP, JP, RP, AP, fP, sP) => {
-            ((PP, JP) => {
-              if (!JP || "Mesh" !== lP.getEntityType(JP)) return;
-              const RP = lP.getEntityName(JP);
-              "Upgrades" === RP ? lP.openShop(PP, !1, "Upgrades") : "Items" === RP && lP.openShop(PP, !1, "Recommended")
-            })(PP, sP)
+          onPlayerAltAction: (ee, Qe, je, le, Me, ae) => {
+            ((ee, Qe) => {
+              if (!Qe || "Mesh" !== Ye.getEntityType(Qe)) return;
+              const je = Ye.getEntityName(Qe);
+              "Upgrades" === je ? Ye.openShop(ee, !1, "Upgrades") : "Items" === je && Ye.openShop(ee, !1, "Recommended")
+            })(ee, ae)
           }
         }
       }
   },
-  37173: (PP, JP, RP) => {
-    RP.d(JP, {
-      B: () => jP,
-      F: () => lP,
-      I: () => IP,
-      K: () => xP,
-      b: () => sP,
-      d: () => fP,
-      h: () => GP,
-      k: () => gP,
-      l: () => wP,
-      o: () => SP,
-      s: () => yP,
-      w: () => zP,
-      x: () => LP
+  37161: (ee, Qe, je) => {
+    je.d(Qe, {
+      A: () => me,
+      C: () => ie,
+      F: () => Ye,
+      I: () => oe,
+      L: () => Pe,
+      c: () => ae,
+      e: () => Me,
+      i: () => ne,
+      l: () => Ke,
+      o: () => re,
+      r: () => Re,
+      v: () => we,
+      z: () => fe
     });
-    var AP = RP(457);
-    const fP = "bedwarsHud:",
-      sP = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+    var le = je(450);
+    const Me = "bedwarsHud:",
+      ae = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
 
-    function SP(PP) {
-      if ("" !== PP) return {
-        "--team": (0, AP.db)(PP),
-        "--teamText": (0, AP.eb)(PP)
+    function Re(ee) {
+      if ("" !== ee) return {
+        "--team": (0, le.bb)(ee),
+        "--teamText": (0, le.cb)(ee)
       }
     }
 
-    function GP(PP) {
-      return `${(0,AP.$)(PP)} Bed`
+    function ne(ee) {
+      return `${(0,le.Z)(ee)} Bed`
     }
 
-    function lP(PP) {
-      const JP = /^_?(\w+) Bed$/.exec(PP);
-      return JP ? (0, AP.T)(JP[1]) : null
+    function Ye(ee) {
+      const Qe = /^_?(\w+) Bed$/.exec(ee);
+      return Qe ? (0, le.S)(Qe[1]) : null
     }
 
-    function wP(PP, JP) {
-      return PP(`${fP}team_${JP}`)
+    function re(ee, Qe) {
+      return ee(`${Me}team_${Qe}`)
     }
 
-    function IP(PP, JP) {
-      return [...PP.filter((PP => {
-        let [RP] = PP;
-        return RP === JP
-      })), ...PP.filter((PP => {
-        let [RP] = PP;
-        return RP !== JP
+    function oe(ee, Qe) {
+      return [...ee.filter((ee => {
+        let [je] = ee;
+        return je === Qe
+      })), ...ee.filter((ee => {
+        let [je] = ee;
+        return je !== Qe
       }))]
     }
 
-    function gP(PP, JP) {
-      return PP(`${fP}phase_${JP}`)
+    function Ke(ee, Qe) {
+      return ee(`${Me}phase_${Qe}`)
     }
 
-    function jP(PP) {
-      switch (PP) {
+    function ie(ee) {
+      switch (ee) {
         case "moonstone2":
         case "moonstone3":
           return "Moonstone";
@@ -1669,307 +1669,307 @@ export const modules = {
           return null
       }
     }
-    const vP = new Set(["armour", "damage", "generator"]);
+    const Ae = new Set(["armour", "damage", "generator"]);
 
-    function yP(PP, JP, RP) {
-      return vP.has(JP) ? PP(`${fP}upgrade_${JP}`, {
-        level: (0, AP.W)(RP)
-      }) : PP("alarm" === JP && RP >= 2 ? `${fP}upgrade_recallAlarm` : `${fP}upgrade_${JP}`)
+    function we(ee, Qe, je) {
+      return Ae.has(Qe) ? ee(`${Me}upgrade_${Qe}`, {
+        level: (0, le.T)(je)
+      }) : ee("alarm" === Qe && je >= 2 ? `${Me}upgrade_recallAlarm` : `${Me}upgrade_${Qe}`)
     }
 
-    function zP(PP) {
-      return PP.chest ? null : sP.map((JP => {
-        let RP = 0;
-        for (const fP of PP.player) {
-          var AP;
-          if ((null === fP || void 0 === fP ? void 0 : fP.name) === JP) RP += null !== (AP = fP.amount) && void 0 !== AP ? AP : 1
+    function fe(ee) {
+      return ee.chest ? null : ae.map((Qe => {
+        let je = 0;
+        for (const Me of ee.player) {
+          var le;
+          if ((null === Me || void 0 === Me ? void 0 : Me.name) === Qe) je += null !== (le = Me.amount) && void 0 !== le ? le : 1
         }
-        return RP
+        return je
       })).join(",")
     }
 
-    function pP(PP) {
-      return PP.split(",").map(Number)
+    function Ne(ee) {
+      return ee.split(",").map(Number)
     }
 
-    function xP(PP, JP) {
-      const RP = null === JP ? void 0 : pP(JP);
-      return Object.fromEntries(sP.map(((JP, AP) => {
-        var fP;
-        const sP = PP[JP],
-          SP = null !== (fP = null === sP || void 0 === sP ? void 0 : sP.amount) && void 0 !== fP ? fP : 0,
-          GP = null === sP || void 0 === sP ? void 0 : sP.inventoryAmount;
-        return [JP, RP && void 0 !== GP ? Math.max(0, SP + RP[AP] - GP) : SP]
+    function Pe(ee, Qe) {
+      const je = null === Qe ? void 0 : Ne(Qe);
+      return Object.fromEntries(ae.map(((Qe, le) => {
+        var Me;
+        const ae = ee[Qe],
+          Re = null !== (Me = null === ae || void 0 === ae ? void 0 : ae.amount) && void 0 !== Me ? Me : 0,
+          ne = null === ae || void 0 === ae ? void 0 : ae.inventoryAmount;
+        return [Qe, je && void 0 !== ne ? Math.max(0, Re + je[le] - ne) : Re]
       })))
     }
 
-    function LP(PP, JP) {
-      const RP = pP(JP);
-      return sP.every(((JP, AP) => {
-        var fP;
-        return (null === (fP = PP[JP]) || void 0 === fP ? void 0 : fP.inventoryAmount) === RP[AP]
+    function me(ee, Qe) {
+      const je = Ne(Qe);
+      return ae.every(((Qe, le) => {
+        var Me;
+        return (null === (Me = ee[Qe]) || void 0 === Me ? void 0 : Me.inventoryAmount) === je[le]
       }))
     }
   },
-  41970: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => GP
+  41897: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ne
     });
-    var AP = RP(457),
-      fP = RP(40815),
-      sP = RP(6113);
-    const SP = ["Leaf Bed", "_Leaf Bed Head", ...AP.id.flatMap((PP => [`${PP} Bed`, `_${PP} Bed Head`, `${PP} Strongbed`, `_${PP} Strongbed Head`]))];
+    var le = je(450),
+      Me = je(40737),
+      ae = je(6094);
+    const Re = ["Leaf Bed", "_Leaf Bed Head", ...le.Pc.flatMap((ee => [`${ee} Bed`, `_${ee} Bed Head`, `${ee} Strongbed`, `_${ee} Strongbed Head`]))];
 
-    function GP() {
-      let PP;
+    function ne() {
+      let ee;
       return {
-        onCreate(JP) {
-          PP = JP
+        onCreate(Qe) {
+          ee = Qe
         },
-        altVetoBlocks: SP,
-        onPlayerAttemptAltAction(JP, RP, AP, SP, GP, lP) {
-          var wP;
-          if ((0, fP.d)(PP.getMetaInfo(GP).rootName) && !PP.isEntityInteractable(lP) && (0, sP.d)(null === (wP = PP.hsP(JP)) || void 0 === wP ? void 0 : wP.typeObj.type)) return "preventAction"
+        altVetoBlocks: Re,
+        onPlayerAttemptAltAction(Qe, je, le, Re, ne, Ye) {
+          var re;
+          if ((0, Me.d)(ee.getMetaInfo(ne).rootName) && !ee.isEntityInteractable(Ye) && (0, ae.d)(null === (re = ee.wae(Qe)) || void 0 === re ? void 0 : re.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  43384: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => GP
+  43343: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ne
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(40473),
-      SP = RP(1536);
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(40440),
+      Re = je(1515);
 
-    function GP(PP) {
+    function ne(ee) {
       let {
-        place: JP,
-        hidden: RP = !1,
-        children: AP
-      } = PP;
-      return "OverHotbar" !== JP ? (0, SP.jsx)("div", {
-        className: fP()("ClientGameCentreSlot", JP, {
-          Hidden: RP
+        place: Qe,
+        hidden: je = !1,
+        children: le
+      } = ee;
+      return "OverHotbar" !== Qe ? (0, Re.jsx)("div", {
+        className: Me()("ClientGameCentreSlot", Qe, {
+          Hidden: je
         }),
-        children: AP
-      }) : (0, SP.jsx)(sP.f, {
-        children: (0, SP.jsx)("div", {
+        children: le
+      }) : (0, Re.jsx)(ae.e, {
+        children: (0, Re.jsx)("div", {
           className: "ClientGameOverHotbar",
-          children: (0, SP.jsx)("div", {
+          children: (0, Re.jsx)("div", {
             className: "ClientGameCentreSlot OverHotbar",
-            children: AP
+            children: le
           })
         })
       })
     }
   },
-  43364: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => SP
+  43325: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => Re
     });
-    var AP = RP(2460),
-      fP = RP(43350),
-      sP = RP(1536);
+    var le = je(2434),
+      Me = je(43307),
+      ae = je(1515);
 
-    function SP(PP) {
+    function Re(ee) {
       let {
-        status: JP,
-        cards: RP
-      } = PP;
-      const SP = (0, AP.l)("localPlayerAlive");
-      return (0, fP.m)() ? null : (0, sP.jsxs)(sP.Fragment, {
-        children: [JP, SP && RP]
+        status: Qe,
+        cards: je
+      } = ee;
+      const Re = (0, le.m)("localPlayerAlive");
+      return (0, Me.o)() ? null : (0, ae.jsxs)(ae.Fragment, {
+        children: [Qe, Re && je]
       })
     }
   },
-  43366: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => zP,
-      d: () => xP,
-      h: () => vP,
-      j: () => pP
+  43327: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => fe,
+      i: () => Pe,
+      l: () => Ae,
+      n: () => Ne
     });
-    var AP = RP(71),
-      fP = RP(1337),
-      sP = RP.n(fP),
-      SP = RP(1706),
-      GP = RP(37305),
-      lP = RP(40511),
-      wP = RP(16),
-      IP = RP(1442),
-      gP = RP(1536);
-    const jP = 10;
+    var le = je(69),
+      Me = je(1315),
+      ae = je.n(Me),
+      Re = je(1676),
+      ne = je(37294),
+      Ye = je(40467),
+      re = je(20),
+      oe = je(1412),
+      Ke = je(1515);
+    const ie = 10;
 
-    function vP(PP) {
+    function Ae(ee) {
       let {
-        waiting: JP,
-        startsAt: RP,
-        children: fP
-      } = PP;
-      const [sP, SP] = (0, AP.useState)(null), [lP, wP] = (0, AP.useState)(null), {
-        top: IP
-      } = (0, GP.s)(sP, lP);
-      return (0, gP.jsx)("div", {
-        ref: wP,
+        waiting: Qe,
+        startsAt: je,
+        children: Me
+      } = ee;
+      const [ae, Re] = (0, le.useState)(null), [Ye, re] = (0, le.useState)(null), {
+        top: oe
+      } = (0, ne.q)(ae, Ye);
+      return (0, Ke.jsx)("div", {
+        ref: re,
         className: "LobbyStatusContainer",
-        style: null === IP ? void 0 : {
-          top: IP
+        style: null === oe ? void 0 : {
+          top: oe
         },
-        children: (0, gP.jsxs)("div", {
-          ref: SP,
+        children: (0, Ke.jsxs)("div", {
+          ref: Re,
           className: "LobbyStatus",
-          children: [(0, gP.jsx)(yP, {
-            waiting: JP,
-            startsAt: RP
-          }), void 0 !== fP && (0, gP.jsx)("div", {
+          children: [(0, Ke.jsx)(we, {
+            waiting: Qe,
+            startsAt: je
+          }), void 0 !== Me && (0, Ke.jsx)("div", {
             className: "LobbyStatusRow",
-            children: fP
+            children: Me
           })]
         })
       })
     }
 
-    function yP(PP) {
+    function we(ee) {
       let {
-        waiting: JP,
-        startsAt: RP
-      } = PP;
+        waiting: Qe,
+        startsAt: je
+      } = ee;
       const {
-        t: AP
-      } = (0, IP.A)(), fP = (0, lP.g)(JP ? 0 : RP);
-      return (0, gP.jsxs)("div", {
+        t: le
+      } = (0, oe.F)(), Me = (0, Ye.h)(Qe ? 0 : je);
+      return (0, Ke.jsxs)("div", {
         className: "LobbyCountdown",
-        children: [JP && (0, gP.jsx)("span", {
+        children: [Qe && (0, Ke.jsx)("span", {
           className: "LobbyCountdownLabel",
-          children: AP("clientGameLobby:waiting")
-        }), !JP && (0, gP.jsxs)(gP.Fragment, {
-          children: [(0, gP.jsx)("span", {
+          children: le("clientGameLobby:waiting")
+        }), !Qe && (0, Ke.jsxs)(Ke.Fragment, {
+          children: [(0, Ke.jsx)("span", {
             className: "LobbyCountdownLabel",
-            children: AP("clientGameLobby:startingIn")
-          }), (0, gP.jsx)("span", {
-            className: sP()("LobbyCountdownTime", {
-              Soon: fP < jP
+            children: le("clientGameLobby:startingIn")
+          }), (0, Ke.jsx)("span", {
+            className: ae()("LobbyCountdownTime", {
+              Soon: Me < ie
             }),
-            children: (0, lP.b)(fP)
+            children: (0, Ye.d)(Me)
           })]
         })]
       })
     }
 
-    function zP(PP) {
+    function fe(ee) {
       let {
-        count: JP,
-        cap: RP,
-        mine: AP,
-        style: fP,
-        label: SP,
-        className: GP,
-        title: lP
-      } = PP;
+        count: Qe,
+        cap: je,
+        mine: le,
+        style: Me,
+        label: Re,
+        className: ne,
+        title: Ye
+      } = ee;
       const {
-        t: wP
-      } = (0, IP.A)();
-      return (0, gP.jsxs)("span", {
-        className: sP()("LobbyPad", GP, {
-          Mine: AP,
-          Full: JP >= RP
+        t: re
+      } = (0, oe.F)();
+      return (0, Ke.jsxs)("span", {
+        className: ae()("LobbyPad", ne, {
+          Mine: le,
+          Full: Qe >= je
         }),
-        style: fP,
-        title: lP,
-        children: [SP, (0, gP.jsx)("span", {
+        style: Me,
+        title: Ye,
+        children: [Re, (0, Ke.jsx)("span", {
           className: "LobbyPadCount",
-          children: wP("clientGameLobby:teamCount", {
-            count: JP,
-            cap: RP
+          children: re("clientGameLobby:teamCount", {
+            count: Qe,
+            cap: je
           })
         })]
       })
     }
 
-    function pP(PP) {
+    function Ne(ee) {
       let {
-        onPad: JP
-      } = PP;
+        onPad: Qe
+      } = ee;
       const {
-        t: RP
-      } = (0, IP.A)(), {
-        isTouchScreen: AP
-      } = (0, wP.q)(["isTouchScreen"]);
-      return (0, gP.jsx)("span", {
+        t: je
+      } = (0, oe.F)(), {
+        isTouchScreen: le
+      } = (0, re.n)(["isTouchScreen"]);
+      return (0, Ke.jsx)("span", {
         className: "LobbyTeamHint",
-        children: RP(AP ? "clientGameLobby:teamHintTouch" : JP ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+        children: je(le ? "clientGameLobby:teamHintTouch" : Qe ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
       })
     }
 
-    function xP(PP) {
+    function Pe(ee) {
       let {
-        count: JP,
-        max: RP
-      } = PP;
+        count: Qe,
+        max: je
+      } = ee;
       const {
-        t: AP
-      } = (0, IP.A)();
-      return (0, gP.jsxs)("span", {
+        t: le
+      } = (0, oe.F)();
+      return (0, Ke.jsxs)("span", {
         className: "LobbyPlayers",
-        children: [(0, gP.jsx)(SP.b, {
+        children: [(0, Ke.jsx)(Re.e, {
           name: "user-group"
-        }), AP("clientGameLobby:players", {
-          count: JP,
-          max: RP
+        }), le("clientGameLobby:players", {
+          count: Qe,
+          max: je
         })]
       })
     }
   },
-  43338: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => SP,
-      e: () => lP
+  43285: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Re,
+      g: () => Ye
     });
-    var AP = RP(43340),
-      fP = RP(42420),
-      sP = RP(23);
-    const SP = "clientGame:mapVote";
-    class GP {
-      constructor(PP, JP) {
-        this.lg = PP, this.api = JP, this.view = {
+    var le = je(43293),
+      Me = je(42376),
+      ae = je(28);
+    const Re = "clientGame:mapVote";
+    class ne {
+      constructor(ee, Qe) {
+        this.iK = ee, this.api = Qe, this.view = {
           hidden: !1,
           pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = PP => {
+        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = ee => {
           this.unsent = !0, this.set({
             hidden: !0,
-            pending: PP
+            pending: ee
           }), this.flush()
-        }, this.addMap = (PP, JP) => {
-          this.api.sendMessageToServer(AP.g, {
-            lobbyMapKey: PP,
-            shownPrice: JP
+        }, this.addMap = (ee, Qe) => {
+          this.api.sendMessageToServer(le.f, {
+            lobbyMapKey: ee,
+            shownPrice: Qe
           })
-        }, this.showAddMap = PP => {
-          this.api.sendMessageToServer(AP.k, {
-            shown: PP
+        }, this.showAddMap = ee => {
+          this.api.sendMessageToServer(le.j, {
+            shown: ee
           })
-        }, this.setHidden = PP => {
+        }, this.setHidden = ee => {
           this.set({
             ...this.view,
-            hidden: PP
+            hidden: ee
           })
         }
       }
       getView() {
         return this.view
       }
-      onCards(PP) {
-        const JP = PP.map((PP => PP[0])).join("\n");
-        if (JP !== this.cardsKey) return this.cardsKey = JP, this.unsent = !1, void this.set({
+      onCards(ee) {
+        const Qe = ee.map((ee => ee[0])).join("\n");
+        if (Qe !== this.cardsKey) return this.cardsKey = Qe, this.unsent = !1, void this.set({
           hidden: !1,
           pending: null
         });
-        const RP = this.view.pending;
-        if (null === RP) return;
-        const AP = PP.find((PP => PP[0] === RP));
-        (!AP || AP[6] && !this.unsent) && (this.unsent = !1, this.set({
+        const je = this.view.pending;
+        if (null === je) return;
+        const le = ee.find((ee => ee[0] === je));
+        (!le || le[6] && !this.unsent) && (this.unsent = !1, this.set({
           ...this.view,
           pending: null
         }))
@@ -1978,478 +1978,478 @@ export const modules = {
         this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
       }
       flush() {
-        const PP = this.view.pending;
-        this.unsent && null !== PP && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(AP.l, {
-          lobbyMapKey: PP
+        const ee = this.view.pending;
+        this.unsent && null !== ee && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(le.n, {
+          lobbyMapKey: ee
         }), this.spacingTimer = setTimeout((() => {
           this.spacingTimer = null, this.flush()
         }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== PP || this.set({
+          this.pendingTimer = null, this.unsent || this.view.pending !== ee || this.set({
             ...this.view,
             pending: null
           })
-        }), fP.b))
+        }), Me.e))
       }
       clearPendingTimer() {
         null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
       }
-      set(PP) {
-        this.view = PP, this.lg(PP)
+      set(ee) {
+        this.view = ee, this.iK(ee)
       }
     }
 
-    function lP(PP) {
-      return new GP((PP => {
-        sP.m.lg(SP, PP, !0)
-      }), PP)
+    function Ye(ee) {
+      return new ne((ee => {
+        ae.i.iK(Re, ee, !0)
+      }), ee)
     }
   },
-  43370: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => jJ
+  43329: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => iQ
     });
-    var AP = RP(71),
-      fP = RP(1337),
-      sP = RP.n(fP),
-      SP = RP(43340),
-      GP = RP(40473),
-      lP = RP(1706),
-      wP = RP(37115),
-      IP = RP(2486),
-      gP = RP(2475),
-      jP = RP(6957),
-      vP = RP(3816),
-      yP = RP(2367),
-      zP = RP(6177),
-      pP = RP(4739),
-      xP = RP(1781),
-      LP = RP(1548),
-      HP = RP(1554),
-      ZP = RP(16),
-      nP = RP(2460),
-      DP = RP(1442),
-      TP = RP(1817),
-      hP = RP(43338),
-      aP = RP(997),
-      YP = RP(151);
-    const iP = {
-      [SP.c]: {
+    var le = je(69),
+      Me = je(1315),
+      ae = je.n(Me),
+      Re = je(43293),
+      ne = je(40440),
+      Ye = je(1676),
+      re = je(37120),
+      oe = je(2471),
+      Ke = je(2456),
+      ie = je(6941),
+      Ae = je(3830),
+      we = je(2328),
+      fe = je(6160),
+      Ne = je(4743),
+      Pe = je(1765),
+      me = je(1521),
+      pe = je(1532),
+      ce = je(20),
+      ve = je(2434),
+      Se = je(1412),
+      he = je(1813),
+      Ge = je(43285),
+      Fe = je(957),
+      ge = je(151);
+    const te = {
+      [Re.c]: {
         price: 150,
         games: ["bedwars", "shooting"],
-        liveFlag: aP.s
+        liveFlag: Fe.r
       }
     };
     new RegExp("^[A-Za-z0-9_-]{1,64}$");
 
-    function WP(PP) {
-      var JP;
-      let RP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : iP;
-      return null !== (JP = (0, YP.b)(RP, PP)) && void 0 !== JP ? JP : null
+    function Be(ee) {
+      var Qe;
+      let je = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : te;
+      return null !== (Qe = (0, ge.c)(je, ee)) && void 0 !== Qe ? Qe : null
     }
-    var mP = RP(42420),
-      OP = RP(2060),
-      rP = RP(4278);
-    var XP = RP(3825),
-      oP = RP(2404),
-      NP = RP(1600),
-      cP = RP(1500),
-      FP = RP(4214),
-      kP = RP(1536);
-    const qP = 1e4,
-      eP = 6e4;
-    let dP = null;
+    var ze = je(42376),
+      Le = je(2039),
+      Te = je(4287);
+    var Ue = je(3838),
+      qe = je(2379),
+      Je = je(1583),
+      We = je(1486),
+      Ce = je(4205),
+      ye = je(1515);
+    const Ie = 1e4,
+      He = 6e4;
+    let se = null;
 
-    function KP() {
-      var PP, JP;
-      return null !== (PP = null === (JP = WP(SP.c)) || void 0 === JP ? void 0 : JP.price) && void 0 !== PP ? PP : null
+    function be() {
+      var ee, Qe;
+      return null !== (ee = null === (Qe = Be(Re.c)) || void 0 === Qe ? void 0 : Qe.price) && void 0 !== ee ? ee : null
     }
 
-    function BP(PP, JP, RP, fP) {
+    function de(ee, Qe, je, Me) {
       const {
-        t: sP
-      } = (0, DP.A)(), [GP, lP] = (0, AP.useState)(!1), [wP, IP] = (0, AP.useState)(!1), gP = fP && "open" === (null === PP || void 0 === PP ? void 0 : PP[0]) ? PP[1] : null, jP = fP && "pending" === (null === PP || void 0 === PP ? void 0 : PP[0]);
-      (0, AP.useEffect)((() => {
-        if (!fP) return;
-        JP.showAddMap(!0);
-        const PP = setInterval((() => {
-          JP.showAddMap(!0)
-        }), qP);
+        t: ae
+      } = (0, Se.F)(), [ne, Ye] = (0, le.useState)(!1), [re, oe] = (0, le.useState)(!1), Ke = Me && "open" === (null === ee || void 0 === ee ? void 0 : ee[0]) ? ee[1] : null, ie = Me && "pending" === (null === ee || void 0 === ee ? void 0 : ee[0]);
+      (0, le.useEffect)((() => {
+        if (!Me) return;
+        Qe.showAddMap(!0);
+        const ee = setInterval((() => {
+          Qe.showAddMap(!0)
+        }), Ie);
         return () => {
-          clearInterval(PP), JP.showAddMap(!1)
+          clearInterval(ee), Qe.showAddMap(!1)
         }
-      }), [fP, JP]), (0, AP.useEffect)((() => {
-        if (!wP) return;
-        const PP = setTimeout((() => {
-          IP(!1)
-        }), mP.b);
+      }), [Me, Qe]), (0, le.useEffect)((() => {
+        if (!re) return;
+        const ee = setTimeout((() => {
+          oe(!1)
+        }), ze.e);
         return () => {
-          clearTimeout(PP)
+          clearTimeout(ee)
         }
-      }), [wP, PP]);
-      const vP = jP || void 0 !== PP && null !== PP && "open" !== PP[0];
-      (0, AP.useEffect)((() => {
-        vP && wP && IP(!1)
-      }), [vP, wP]), (0, AP.useEffect)((() => {
-        null === gP && lP(!1)
-      }), [gP]);
+      }), [re, ee]);
+      const Ae = ie || void 0 !== ee && null !== ee && "open" !== ee[0];
+      (0, le.useEffect)((() => {
+        Ae && re && oe(!1)
+      }), [Ae, re]), (0, le.useEffect)((() => {
+        null === Ke && Ye(!1)
+      }), [Ke]);
       return {
-        maps: gP,
-        adding: jP || wP,
-        pickerOpen: GP && null !== gP,
+        maps: Ke,
+        adding: ie || re,
+        pickerOpen: ne && null !== Ke,
         pressAdd: () => {
-          (0, OP.i)({
+          (0, Le.h)({
             id: "map_vote.add_map"
-          }), lP(!0)
+          }), Ye(!0)
         },
         pressBack: () => {
-          (0, OP.i)({
+          (0, Le.h)({
             id: "map_vote.add_map_back"
-          }), lP(!1)
+          }), Ye(!1)
         },
-        buy: PP => {
-          const [AP, fP, GP] = PP;
-          (0, OP.i)({
+        buy: ee => {
+          const [le, Me, ne] = ee;
+          (0, Le.h)({
             id: "map_vote.add_map_pick",
-            value: AP
+            value: le
           });
-          const wP = function() {
-            var PP, JP;
-            const RP = null !== (PP = null === (JP = FP.premiumCurrencyWalletStore.getState().data) || void 0 === JP ? void 0 : JP.balance) && void 0 !== PP ? PP : null,
-              AP = KP();
-            if (null === RP || null === AP) return null;
-            return RP < AP ? "short" : "decline"
+          const re = function() {
+            var ee, Qe;
+            const je = null !== (ee = null === (Qe = Ce.premiumCurrencyWalletStore.getState().data) || void 0 === Qe ? void 0 : Qe.balance) && void 0 !== ee ? ee : null,
+              le = be();
+            if (null === je || null === le) return null;
+            return je < le ? "short" : "decline"
           }();
-          (async function(PP, JP, RP) {
-            const AP = WP(PP);
-            return null === AP ? null : await (0, rP.i)(JP, RP, AP.price, `inGameItem:${PP}`) ? AP.price : null
-          })(SP.c, sP("mapPick:confirmTitle", {
-            map: fP
-          }), (0, kP.jsx)(QP, {
-            name: fP,
-            src: `/textures/games/${RP}/${GP}`
-          })).then((PP => {
-            (0, OP.i)({
+          (async function(ee, Qe, je) {
+            const le = Be(ee);
+            return null === le ? null : await (0, Te.q)(Qe, je, le.price, `inGameItem:${ee}`) ? le.price : null
+          })(Re.c, ae("mapPick:confirmTitle", {
+            map: Me
+          }), (0, ye.jsx)(ke, {
+            name: Me,
+            src: `/textures/games/${je}/${ne}`
+          })).then((ee => {
+            (0, Le.h)({
               id: "map_vote.add_map_confirm",
-              value: null !== PP ? "buy" : null !== wP && void 0 !== wP ? wP : "unknown"
-            }), null !== PP && (lP(!1), IP(!0), JP.addMap(AP, PP))
+              value: null !== ee ? "buy" : null !== re && void 0 !== re ? re : "unknown"
+            }), null !== ee && (Ye(!1), oe(!0), Qe.addMap(le, ee))
           }))
         }
       }
     }
 
-    function QP(PP) {
+    function ke(ee) {
       let {
-        name: JP,
-        src: RP
-      } = PP;
+        name: Qe,
+        src: je
+      } = ee;
       const {
-        t: AP
-      } = (0, DP.A)();
-      return (0, kP.jsxs)("div", {
+        t: le
+      } = (0, Se.F)();
+      return (0, ye.jsxs)("div", {
         className: "MapAddConfirmCard",
-        children: [(0, kP.jsx)("img", {
+        children: [(0, ye.jsx)("img", {
           alt: "",
-          src: RP
-        }), (0, kP.jsx)("div", {
+          src: je
+        }), (0, ye.jsx)("div", {
           className: "MapAddConfirmName",
-          children: JP
-        }), (0, kP.jsx)("div", {
+          children: Qe
+        }), (0, ye.jsx)("div", {
           className: "MapAddConfirmText",
-          children: AP("mapPick:confirmText")
+          children: le("mapPick:confirmText")
         })]
       })
     }
 
-    function CP(PP) {
+    function Oe(ee) {
       let {
-        price: JP
-      } = PP;
-      return (0, kP.jsxs)("span", {
+        price: Qe
+      } = ee;
+      return (0, ye.jsxs)("span", {
         className: "MapAddPrice",
-        children: [(0, kP.jsx)(XP.g, {}), JP]
+        children: [(0, ye.jsx)(Ue.i, {}), Qe]
       })
     }
 
-    function MP(PP) {
+    function Xe(ee) {
       let {
-        adding: JP,
-        price: RP,
-        onOpen: AP
-      } = PP;
+        adding: Qe,
+        price: je,
+        onOpen: le
+      } = ee;
       const {
-        t: fP
-      } = (0, DP.A)();
-      return (0, kP.jsxs)("button", {
+        t: Me
+      } = (0, Se.F)();
+      return (0, ye.jsxs)("button", {
         type: "button",
         className: "MapAddHeaderButton",
-        disabled: JP,
-        ...(0, TP.f)(AP, "pointerup"),
-        children: [(0, kP.jsx)(lP.b, {
+        disabled: Qe,
+        ...(0, he.g)(le, "pointerup"),
+        children: [(0, ye.jsx)(Ye.e, {
           name: "plus"
-        }), fP(JP ? "mapPick:adding" : "mapPick:addMapShort"), !JP && (0, kP.jsx)(CP, {
-          price: RP
+        }), Me(Qe ? "mapPick:adding" : "mapPick:addMapShort"), !Qe && (0, ye.jsx)(Oe, {
+          price: je
         })]
       })
     }
 
-    function UP(PP) {
+    function xe(ee) {
       let {
-        maps: JP,
-        imageDir: RP,
-        onPick: AP,
-        onBack: fP
-      } = PP;
+        maps: Qe,
+        imageDir: je,
+        onPick: le,
+        onBack: Me
+      } = ee;
       const {
-        t: sP
-      } = (0, DP.A)();
-      return (0, kP.jsxs)("div", {
+        t: ae
+      } = (0, Se.F)();
+      return (0, ye.jsxs)("div", {
         className: "MapAddPicker",
-        children: [(0, kP.jsxs)("div", {
+        children: [(0, ye.jsxs)("div", {
           className: "MapVoteHeader MapAddPickerHeader",
-          children: [(0, kP.jsx)("span", {
+          children: [(0, ye.jsx)("span", {
             className: "MapVoteTitle",
-            children: sP("mapPick:pickTitle")
-          }), (0, kP.jsxs)("button", {
+            children: ae("mapPick:pickTitle")
+          }), (0, ye.jsxs)("button", {
             type: "button",
             className: "MapVoteHide",
-            ...(0, TP.f)(fP, "pointerup"),
-            children: [(0, kP.jsx)(lP.b, {
+            ...(0, he.g)(Me, "pointerup"),
+            children: [(0, ye.jsx)(Ye.e, {
               name: "arrow-left"
-            }), sP("mapPick:back")]
+            }), ae("mapPick:back")]
           })]
-        }), (0, kP.jsx)("div", {
+        }), (0, ye.jsx)("div", {
           className: "MapAddPickerMaps",
-          children: JP.map((PP => {
-            const [JP, fP, sP] = PP;
-            return (0, kP.jsx)(tP, {
-              name: fP,
-              src: `/textures/games/${RP}/${sP}`,
+          children: Qe.map((ee => {
+            const [Qe, Me, ae] = ee;
+            return (0, ye.jsx)(Ee, {
+              name: Me,
+              src: `/textures/games/${je}/${ae}`,
               onPick: () => {
-                AP(PP)
+                le(ee)
               }
-            }, JP)
+            }, Qe)
           }))
         })]
       })
     }
 
-    function tP(PP) {
+    function Ee(ee) {
       let {
-        name: JP,
-        src: RP,
-        onPick: fP
-      } = PP;
-      const [sP, SP] = (0, AP.useState)(!1);
-      return (0, kP.jsxs)("button", {
+        name: Qe,
+        src: je,
+        onPick: Me
+      } = ee;
+      const [ae, Re] = (0, le.useState)(!1);
+      return (0, ye.jsxs)("button", {
         type: "button",
         className: "MapAddPickerMap",
-        ...(0, TP.f)(fP, "pointerup"),
-        children: [(0, kP.jsx)("span", {
+        ...(0, he.g)(Me, "pointerup"),
+        children: [(0, ye.jsx)("span", {
           className: "MapAddPickerMapImage",
-          children: !sP && (0, kP.jsx)("img", {
+          children: !ae && (0, ye.jsx)("img", {
             alt: "",
-            src: RP,
+            src: je,
             onError: () => {
-              SP(!0)
+              Re(!0)
             }
           })
-        }), (0, kP.jsx)("span", {
+        }), (0, ye.jsx)("span", {
           className: "MapAddPickerMapName",
-          children: JP
+          children: Qe
         })]
       })
     }
 
-    function bP(PP) {
-      var JP;
+    function Ve(ee) {
+      var Qe;
       let {
-        addedBy: RP
-      } = PP;
+        addedBy: je
+      } = ee;
       const {
-        t: AP
-      } = (0, DP.A)(), fP = null === (JP = (0, nP.l)("players").byId[RP]) || void 0 === JP ? void 0 : JP.name, sP = fP ? AP("mapPick:addedBy", {
-        player: (0, cP.h)(fP, oP.gameBridge.latest("hiddenPlayerNames"))
-      }) : AP("mapPick:addedTag");
-      return (0, kP.jsxs)("span", {
+        t: le
+      } = (0, Se.F)(), Me = null === (Qe = (0, ve.m)("players").byId[je]) || void 0 === Qe ? void 0 : Qe.name, ae = Me ? le("mapPick:addedBy", {
+        player: (0, We.g)(Me, qe.gameBridge.latest("hiddenPlayerNames"))
+      }) : le("mapPick:addedTag");
+      return (0, ye.jsxs)("span", {
         className: "MapVoteCardAdded",
-        children: [(0, kP.jsx)(lP.b, {
+        children: [(0, ye.jsx)(Ye.e, {
           name: "plus"
-        }), (0, kP.jsx)("span", {
+        }), (0, ye.jsx)("span", {
           className: "MapVoteCardAddedText",
-          children: sP
+          children: ae
         })]
       })
     }
-    var VP = RP(4003),
-      EP = RP(2556),
-      uP = RP(5573),
-      PJ = RP(1348),
-      JJ = RP(23);
-    const RJ = 4,
-      AJ = 1e3,
-      fJ = [".LobbyStatus"],
-      sJ = [...fJ, ".ChatIconWrapper", ".ChatInputWrapper"],
-      SJ = [...sJ, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      GJ = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      lJ = [...GJ, ".HotBarContainer.Touch .TouchInventoryKey"];
-    const wJ = "mapVoteStrip",
-      IJ = 8;
+    var ue = je(4005),
+      Ze = je(2538),
+      De = je(5546),
+      eQ = je(1329),
+      QQ = je(28);
+    const jQ = 4,
+      lQ = 1e3,
+      MQ = [".LobbyStatus"],
+      aQ = [...MQ, ".ChatIconWrapper", ".ChatInputWrapper"],
+      RQ = [...aQ, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      nQ = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
+      YQ = [...nQ, ".HotBarContainer.Touch .TouchInventoryKey"];
+    const rQ = "mapVoteStrip",
+      oQ = 8;
 
-    function gJ() {
-      const PP = (0, LP.o)();
-      return 1 === PP.length && PP[0] === wJ && ((0, LP.p)(wJ), !0)
+    function KQ() {
+      const ee = (0, me.l)();
+      return 1 === ee.length && ee[0] === rQ && ((0, me.n)(rQ), !0)
     }
 
-    function jJ(PP) {
-      var JP, RP, fP, jP, vP;
+    function iQ(ee) {
+      var Qe, je, Me, ie, Ae;
       let {
-        maps: LP,
-        myVoteWeight: nP,
-        votes: YP,
-        imageDir: iP,
-        mutationLabel: WP,
-        className: mP,
-        mapAdd: rP
-      } = PP;
+        maps: me,
+        myVoteWeight: ve,
+        votes: ge,
+        imageDir: te,
+        mutationLabel: Be,
+        className: ze,
+        mapAdd: Te
+      } = ee;
       const {
-        t: XP
-      } = (0, DP.A)(), oP = nP > 1, cP = (0, IP.e)(), FP = !oP && cP, [qP, QP] = (0, AP.useState)(null), CP = (0, xP.l)(hP.d, YP.getView()), {
-        isTouchScreen: tP,
-        openInGameMenuName: bP,
-        openEverythingMenuName: IJ,
-        loadingOverlayVisible: jJ
-      } = (0, ZP.q)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), yJ = function(PP, JP) {
-        const [RP, fP] = (0, AP.useState)(null);
-        return (0, AP.useLayoutEffect)((() => {
-          if (!PP) return;
-          const RP = () => {
-            const RP = PP.getBoundingClientRect(),
-              AP = PP => [...document.querySelectorAll(PP.join(","))].flatMap((PP => {
-                const JP = PP.getBoundingClientRect(),
-                  AP = (JP.left + JP.right) / 2,
-                  fP = (0, EP.e)(PP) && !PP.closest(".HudPreviewStage");
-                return JP.width > 0 && JP.height > 0 && AP > RP.left && AP < RP.right && fP ? [JP] : []
+        t: Ue
+      } = (0, Se.F)(), qe = ve > 1, We = (0, oe.c)(), Ce = !qe && We, [Ie, ke] = (0, le.useState)(null), Oe = (0, Pe.f)(Ge.d, ge.getView()), {
+        isTouchScreen: Ee,
+        openInGameMenuName: Ve,
+        openEverythingMenuName: oQ,
+        loadingOverlayVisible: iQ
+      } = (0, ce.n)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), wQ = function(ee, Qe) {
+        const [je, Me] = (0, le.useState)(null);
+        return (0, le.useLayoutEffect)((() => {
+          if (!ee) return;
+          const je = () => {
+            const je = ee.getBoundingClientRect(),
+              le = ee => [...document.querySelectorAll(ee.join(","))].flatMap((ee => {
+                const Qe = ee.getBoundingClientRect(),
+                  le = (Qe.left + Qe.right) / 2,
+                  Me = (0, Ze.e)(ee) && !ee.closest(".HudPreviewStage");
+                return Qe.width > 0 && Qe.height > 0 && le > je.left && le < je.right && Me ? [Qe] : []
               })),
-              sP = JP && matchMedia("(orientation: portrait)").matches,
-              SP = JP && ((0, PJ.m)(window.innerWidth, window.innerHeight) || matchMedia(PJ.e).matches);
-            let GP = sP ? sJ : fJ;
-            SP && (GP = SJ);
-            let lP = 0;
-            for (const PP of AP(GP)) lP = Math.max(lP, PP.bottom);
-            let wP = sP && !SP ? window.innerHeight / 2 : window.innerHeight;
-            for (const PP of AP(SP ? GJ : lJ)) wP = Math.min(wP, PP.top);
-            const IP = {
-              top: lP + RJ,
-              bottom: Math.max(lP + RJ, wP - RJ)
+              ae = Qe && matchMedia("(orientation: portrait)").matches,
+              Re = Qe && ((0, eQ.j)(window.innerWidth, window.innerHeight) || matchMedia(eQ.d).matches);
+            let ne = ae ? aQ : MQ;
+            Re && (ne = RQ);
+            let Ye = 0;
+            for (const ee of le(ne)) Ye = Math.max(Ye, ee.bottom);
+            let re = ae && !Re ? window.innerHeight / 2 : window.innerHeight;
+            for (const ee of le(Re ? nQ : YQ)) re = Math.min(re, ee.top);
+            const oe = {
+              top: Ye + jQ,
+              bottom: Math.max(Ye + jQ, re - jQ)
             };
-            fP((PP => (null === PP || void 0 === PP ? void 0 : PP.top) === IP.top && PP.bottom === IP.bottom ? PP : IP))
+            Me((ee => (null === ee || void 0 === ee ? void 0 : ee.top) === oe.top && ee.bottom === oe.bottom ? ee : oe))
           };
-          let AP = 0;
-          const sP = () => {
-            cancelAnimationFrame(AP), AP = requestAnimationFrame(RP)
+          let le = 0;
+          const ae = () => {
+            cancelAnimationFrame(le), le = requestAnimationFrame(je)
           };
-          RP();
-          const SP = setInterval(RP, AJ);
-          window.addEventListener("resize", sP);
-          const GP = [(0, JJ.o)(VP.f, sP), (0, JJ.o)(uP.e, sP)];
+          je();
+          const Re = setInterval(je, lQ);
+          window.addEventListener("resize", ae);
+          const ne = [(0, QQ.k)(ue.e, ae), (0, QQ.k)(De.d, ae)];
           return () => {
-            clearInterval(SP), cancelAnimationFrame(AP), window.removeEventListener("resize", sP);
-            for (const PP of GP) PP()
+            clearInterval(Re), cancelAnimationFrame(le), window.removeEventListener("resize", ae);
+            for (const ee of ne) ee()
           }
-        }), [PP, JP]), RP
-      }(qP, tP), zJ = function() {
-        const PP = !1,
-          [JP, RP] = (0, AP.useState)(!0 === dP);
-        return (0, AP.useEffect)((() => {
-          let PP = !0;
-          return (0, NP.m)(aP.s, {
-            maxAgeMs: eP
-          }).catch((() => null)).then((JP => {
-            dP = null !== JP && void 0 !== JP ? JP : dP, PP && RP(!0 === dP)
+        }), [ee, Qe]), je
+      }(Ie, Ee), fQ = function() {
+        const ee = !1,
+          [Qe, je] = (0, le.useState)(!0 === se);
+        return (0, le.useEffect)((() => {
+          let ee = !0;
+          return (0, Je.n)(Fe.r, {
+            maxAgeMs: He
+          }).catch((() => null)).then((Qe => {
+            se = null !== Qe && void 0 !== Qe ? Qe : se, ee && je(!0 === se)
           })), () => {
-            PP = !1
+            ee = !1
           }
-        }), [PP]), JP
-      }(), pJ = BP(rP, YP, iP, zJ), xJ = KP(), LJ = zJ && null !== xJ && (null !== pJ.maps || pJ.adding), HJ = null !== bP || null !== IJ;
-      ! function(PP) {
-        const JP = (0, AP.useRef)(!1);
-        (0, AP.useEffect)((() => {
-          PP && !JP.current && (JP.current = !0, (0, OP.i)({
+        }), [ee]), Qe
+      }(), NQ = de(Te, ge, te, fQ), PQ = be(), mQ = fQ && null !== PQ && (null !== NQ.maps || NQ.adding), pQ = null !== Ve || null !== oQ;
+      ! function(ee) {
+        const Qe = (0, le.useRef)(!1);
+        (0, le.useEffect)((() => {
+          ee && !Qe.current && (Qe.current = !0, (0, Le.h)({
             id: "map_vote.add_map_shown"
           }))
-        }), [PP])
-      }(LJ && !pJ.adding && !CP.hidden && !jJ && !HJ);
-      const ZJ = (0, pP.d)(),
-        nJ = !tP && !CP.hidden && !HJ && !ZJ;
-      (0, zP.e)(!0, nJ, wJ, !0);
-      const DJ = nJ && !jJ;
-      (0, AP.useEffect)((() => {
-        if (!DJ) return;
-        const PP = PP => {
-          var JP;
-          PP.isTrusted && "mouse" === PP.pointerType && PP.target === (null === (JP = (0, HP.U)().gameRender()) || void 0 === JP ? void 0 : JP.canvas) && gJ() && YP.setHidden(!0)
+        }), [ee])
+      }(mQ && !NQ.adding && !Oe.hidden && !iQ && !pQ);
+      const cQ = (0, Ne.b)(),
+        vQ = !Ee && !Oe.hidden && !pQ && !cQ;
+      (0, fe.b)(!0, vQ, rQ, !0);
+      const SQ = vQ && !iQ;
+      (0, le.useEffect)((() => {
+        if (!SQ) return;
+        const ee = ee => {
+          var Qe;
+          ee.isTrusted && "mouse" === ee.pointerType && ee.target === (null === (Qe = (0, pe.ab)().gameRender()) || void 0 === Qe ? void 0 : Qe.canvas) && KQ() && ge.setHidden(!0)
         };
-        return window.addEventListener("pointerdown", PP, {
+        return window.addEventListener("pointerdown", ee, {
           capture: !0
         }), () => {
-          window.removeEventListener("pointerdown", PP, {
+          window.removeEventListener("pointerdown", ee, {
             capture: !0
           })
         }
-      }), [DJ, YP]);
-      const TJ = FP && !jJ;
-      (0, AP.useEffect)((() => {
-        TJ && (0, gP.e)()
-      }), [TJ]);
-      const hJ = null !== (JP = null !== (RP = CP.pending) && void 0 !== RP ? RP : null === (fP = LP.find((PP => PP[6]))) || void 0 === fP ? void 0 : fP[0]) && void 0 !== JP ? JP : null,
-        aJ = null !== (jP = null === (vP = LP.find((PP => PP[0] === hJ))) || void 0 === vP ? void 0 : vP[1]) && void 0 !== jP ? jP : null;
-      return jJ ? null : CP.hidden ? (0, kP.jsx)(GP.f, {
-        children: (0, kP.jsxs)("button", {
+      }), [SQ, ge]);
+      const hQ = Ce && !iQ;
+      (0, le.useEffect)((() => {
+        hQ && (0, Ke.d)()
+      }), [hQ]);
+      const GQ = null !== (Qe = null !== (je = Oe.pending) && void 0 !== je ? je : null === (Me = me.find((ee => ee[6]))) || void 0 === Me ? void 0 : Me[0]) && void 0 !== Qe ? Qe : null,
+        FQ = null !== (ie = null === (Ae = me.find((ee => ee[0] === GQ))) || void 0 === Ae ? void 0 : Ae[1]) && void 0 !== ie ? ie : null;
+      return iQ ? null : Oe.hidden ? (0, ye.jsx)(ne.e, {
+        children: (0, ye.jsxs)("button", {
           type: "button",
           className: "MapVoteChip",
           "data-over-keys": "",
-          ...(0, TP.f)((() => {
-            YP.setHidden(!1)
+          ...(0, he.g)((() => {
+            ge.setHidden(!1)
           }), "pointerup"),
-          children: [(0, kP.jsx)("span", {
+          children: [(0, ye.jsx)("span", {
             className: "MapVoteChipLabel",
-            children: XP("clientGameLobby:mapVote")
-          }), (0, kP.jsx)("span", {
+            children: Ue("clientGameLobby:mapVote")
+          }), (0, ye.jsx)("span", {
             className: "MapVoteChipVote",
-            children: null !== aJ && void 0 !== aJ ? aJ : XP("clientGameLobby:notVoted")
-          }), !tP && (0, kP.jsxs)("span", {
+            children: null !== FQ && void 0 !== FQ ? FQ : Ue("clientGameLobby:notVoted")
+          }), !Ee && (0, ye.jsxs)("span", {
             className: "MapVoteChipShop",
-            children: [XP("clientGameLobby:voteInShop"), (0, kP.jsx)(yP.b, {
+            children: [Ue("clientGameLobby:voteInShop"), (0, ye.jsx)(we.b, {
               noaAction: "OpenShop",
               padHidesKey: !0
             })]
-          }), (0, kP.jsx)(lP.b, {
+          }), (0, ye.jsx)(Ye.e, {
             name: "angle-up"
           })]
         })
-      }) : (0, kP.jsx)("div", {
-        className: sP()("MapVoteOverlay", {
-          Touch: tP
+      }) : (0, ye.jsx)("div", {
+        className: ae()("MapVoteOverlay", {
+          Touch: Ee
         }),
-        style: null === yJ ? void 0 : {
-          top: yJ.top,
-          height: yJ.bottom - yJ.top
+        style: null === wQ ? void 0 : {
+          top: wQ.top,
+          height: wQ.bottom - wQ.top
         },
-        children: (0, kP.jsxs)("div", {
-          ref: QP,
-          className: sP()("MapVoteStrip", mP, {
-            Touch: tP
+        children: (0, ye.jsxs)("div", {
+          ref: ke,
+          className: ae()("MapVoteStrip", ze, {
+            Touch: Ee
           }),
-          children: [(0, kP.jsxs)("div", {
+          children: [(0, ye.jsxs)("div", {
             className: "MapVoteHeader",
-            children: [(0, kP.jsx)("span", {
+            children: [(0, ye.jsx)("span", {
               className: "MapVoteTitle",
-              children: XP("clientGameLobby:voteTitle")
-            }), (0, kP.jsx)("span", {
+              children: Ue("clientGameLobby:voteTitle")
+            }), (0, ye.jsx)("span", {
               className: "MapVoteHint",
-              children: XP("clientGameLobby:voteHint")
-            }), FP && (0, kP.jsx)(wP.d, {
-              title: XP("hyperMapVote:popupTitle"),
+              children: Ue("clientGameLobby:voteHint")
+            }), Ce && (0, ye.jsx)(re.c, {
+              title: Ue("hyperMapVote:popupTitle"),
               compact: !0,
               analyticsClick: {
                 id: "map_vote.get_hyper",
@@ -2457,554 +2457,554 @@ export const modules = {
               },
               touchPressOn: "pointerup",
               onClick: () => {
-                (0, gP.d)()
+                (0, Ke.c)()
               }
-            }), LJ && (0, kP.jsx)(MP, {
-              adding: pJ.adding,
-              price: xJ,
+            }), mQ && (0, ye.jsx)(Xe, {
+              adding: NQ.adding,
+              price: PQ,
               onOpen: () => {
-                pJ.adding || pJ.pressAdd()
+                NQ.adding || NQ.pressAdd()
               }
-            }), (0, kP.jsxs)("button", {
+            }), (0, ye.jsxs)("button", {
               type: "button",
               className: "MapVoteHide",
-              ...(0, TP.f)((() => {
-                YP.setHidden(!0)
+              ...(0, he.g)((() => {
+                ge.setHidden(!0)
               }), "pointerup"),
-              children: [XP("clientGameLobby:hide"), (0, kP.jsx)(lP.b, {
+              children: [Ue("clientGameLobby:hide"), (0, ye.jsx)(Ye.e, {
                 name: "angle-down"
               })]
             })]
-          }), oP && (0, kP.jsx)("div", {
+          }), qe && (0, ye.jsx)("div", {
             className: "MapVoteHyperLine",
-            children: XP("hyperMapVote:yourVoteCounts")
-          }), pJ.pickerOpen && null !== pJ.maps && (0, kP.jsx)(UP, {
-            maps: pJ.maps,
-            imageDir: iP,
-            onPick: pJ.buy,
-            onBack: pJ.pressBack
-          }), (0, kP.jsx)("div", {
+            children: Ue("hyperMapVote:yourVoteCounts")
+          }), NQ.pickerOpen && null !== NQ.maps && (0, ye.jsx)(xe, {
+            maps: NQ.maps,
+            imageDir: te,
+            onPick: NQ.buy,
+            onBack: NQ.pressBack
+          }), (0, ye.jsx)("div", {
             className: "MapVoteCards",
-            hidden: pJ.pickerOpen,
+            hidden: NQ.pickerOpen,
             style: {
-              "--map-cards": LP.length
+              "--map-cards": me.length
             },
-            children: LP.map(((PP, JP) => (0, kP.jsx)(vJ, {
-              map: PP,
-              chance: (0, SP.m)(LP, JP),
-              mine: hJ === PP[0],
-              onVote: PP => {
-                YP.vote(PP), gJ()
+            children: me.map(((ee, Qe) => (0, ye.jsx)(AQ, {
+              map: ee,
+              chance: (0, Re.r)(me, Qe),
+              mine: GQ === ee[0],
+              onVote: ee => {
+                ge.vote(ee), KQ()
               },
-              showHeads: !tP,
-              imageDir: iP,
-              mutationLabel: WP(PP[3]),
-              addShown: zJ
-            }, PP[0])))
+              showHeads: !Ee,
+              imageDir: te,
+              mutationLabel: Be(ee[3]),
+              addShown: fQ
+            }, ee[0])))
           })]
         })
       })
     }
 
-    function vJ(PP) {
+    function AQ(ee) {
       let {
-        map: JP,
-        chance: RP,
-        mine: fP,
-        onVote: SP,
-        showHeads: GP,
-        imageDir: wP,
-        mutationLabel: IP,
-        addShown: gP
-      } = PP;
+        map: Qe,
+        chance: je,
+        mine: Me,
+        onVote: Re,
+        showHeads: ne,
+        imageDir: re,
+        mutationLabel: oe,
+        addShown: Ke
+      } = ee;
       const {
-        t: vP
-      } = (0, DP.A)(), [yP, zP, pP, , xP, , , LP, HP, ZP] = JP, [nP, hP] = (0, AP.useState)(!1);
-      return (0, kP.jsxs)("button", {
+        t: Ae
+      } = (0, Se.F)(), [we, fe, Ne, , Pe, , , me, pe, ce] = Qe, [ve, Ge] = (0, le.useState)(!1);
+      return (0, ye.jsxs)("button", {
         type: "button",
-        className: sP()("MapVoteCard", {
-          Mine: fP
+        className: ae()("MapVoteCard", {
+          Mine: Me
         }),
-        "aria-pressed": fP,
-        ...(0, TP.f)((() => {
-          fP || SP(yP)
+        "aria-pressed": Me,
+        ...(0, he.g)((() => {
+          Me || Re(we)
         }), "pointerup"),
-        children: [(0, kP.jsxs)("div", {
+        children: [(0, ye.jsxs)("div", {
           className: "MapVoteCardImage",
-          children: [null !== HP && (0, kP.jsx)(jP.e, {
+          children: [null !== pe && (0, ye.jsx)(ie.b, {
             game: {
-              schematicId: HP
+              schematicId: pe
             }
-          }), null === HP && !nP && (0, kP.jsx)("img", {
+          }), null === pe && !ve && (0, ye.jsx)("img", {
             alt: "",
-            src: `/textures/games/${wP}/${pP}`,
+            src: `/textures/games/${re}/${Ne}`,
             onError: () => {
-              hP(!0)
+              Ge(!0)
             }
-          }), xP && (0, kP.jsx)("span", {
+          }), Pe && (0, ye.jsx)("span", {
             className: "MapVoteCardNew",
-            children: vP("clientGameLobby:new")
-          }), ZP && gP && (0, kP.jsx)(bP, {
-            addedBy: ZP
-          }), null !== IP && (0, kP.jsx)("span", {
+            children: Ae("clientGameLobby:new")
+          }), ce && Ke && (0, ye.jsx)(Ve, {
+            addedBy: ce
+          }), null !== oe && (0, ye.jsx)("span", {
             className: "MapVoteCardMutation",
-            children: IP
-          }), !fP && (0, kP.jsx)("span", {
+            children: oe
+          }), !Me && (0, ye.jsx)("span", {
             className: "MapVoteCardVoteLabel",
-            children: vP("clientGameLobby:vote")
-          }), fP && (0, kP.jsx)("span", {
+            children: Ae("clientGameLobby:vote")
+          }), Me && (0, ye.jsx)("span", {
             className: "MapVoteCardCheck",
-            children: (0, kP.jsx)(lP.b, {
+            children: (0, ye.jsx)(Ye.e, {
               name: "check"
             })
           })]
-        }), (0, kP.jsxs)("div", {
+        }), (0, ye.jsxs)("div", {
           className: "MapVoteCardInfo",
-          children: [(0, kP.jsx)("span", {
+          children: [(0, ye.jsx)("span", {
             className: "MapVoteCardName",
-            children: zP
-          }), (0, kP.jsxs)("span", {
+            children: fe
+          }), (0, ye.jsxs)("span", {
             className: "MapVoteCardVotes",
-            children: [LP.length, (0, kP.jsx)(lP.b, {
+            children: [me.length, (0, ye.jsx)(Ye.e, {
               name: "user"
             })]
           })]
-        }), (0, kP.jsx)("div", {
+        }), (0, ye.jsx)("div", {
           className: "MapVoteCardBar",
-          children: (0, kP.jsx)("i", {
+          children: (0, ye.jsx)("i", {
             style: {
-              width: `${RP}%`
+              width: `${je}%`
             }
           })
-        }), (0, kP.jsxs)("div", {
+        }), (0, ye.jsxs)("div", {
           className: "MapVoteCardFooter",
-          children: [GP && (0, kP.jsx)(yJ, {
-            voters: LP
-          }), (0, kP.jsx)("span", {
+          children: [ne && (0, ye.jsx)(wQ, {
+            voters: me
+          }), (0, ye.jsx)("span", {
             className: "MapVoteCardChance",
-            children: vP("clientGameLobby:chance", {
-              percent: RP
+            children: Ae("clientGameLobby:chance", {
+              percent: je
             })
           })]
         })]
       })
     }
 
-    function yJ(PP) {
+    function wQ(ee) {
       let {
-        voters: JP
-      } = PP;
-      const RP = (0, nP.l)("players");
-      return (0, kP.jsx)("span", {
+        voters: Qe
+      } = ee;
+      const je = (0, ve.m)("players");
+      return (0, ye.jsx)("span", {
         className: "MapVoteCardHeads",
-        children: JP.slice(0, IJ).map((PP => {
-          var JP;
-          const AP = null === (JP = RP.byId[PP]) || void 0 === JP ? void 0 : JP.cosmetics;
-          return AP && (0, kP.jsx)(vP.b, {
-            cosmetics: AP
-          }, PP)
+        children: Qe.slice(0, oQ).map((ee => {
+          var Qe;
+          const le = null === (Qe = je.byId[ee]) || void 0 === Qe ? void 0 : Qe.cosmetics;
+          return le && (0, ye.jsx)(Ae.d, {
+            cosmetics: le
+          }, ee)
         }))
       })
     }
   },
-  43347: (PP, JP, RP) => {
-    RP.d(JP, {
-      f: () => jP,
-      b: () => yP,
-      c: () => vP
+  43301: (ee, Qe, je) => {
+    je.d(Qe, {
+      j: () => ie,
+      b: () => we,
+      f: () => Ae
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(1706),
-      SP = RP(1784),
-      GP = RP(6166),
-      lP = RP(6963),
-      wP = RP(3902),
-      IP = RP(43350),
-      gP = RP(1536);
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(1676),
+      Re = je(1768),
+      ne = je(6152),
+      Ye = je(6950),
+      re = je(3916),
+      oe = je(43307),
+      Ke = je(1515);
 
-    function jP(PP) {
+    function ie(ee) {
       let {
-        titleId: JP,
-        title: RP,
-        meta: AP,
-        leading: lP,
-        className: IP,
-        children: jP,
-        footer: vP
-      } = PP;
-      return (0, gP.jsx)(GP.e, {
-        close: wP.s,
+        titleId: Qe,
+        title: je,
+        meta: le,
+        leading: Ye,
+        className: oe,
+        children: ie,
+        footer: Ae
+      } = ee;
+      return (0, Ke.jsx)(ne.d, {
+        close: re.s,
         togglePointerLock: !1,
         className: "MatchBoardOverlay",
-        children: (0, gP.jsxs)("section", {
-          className: fP()("MatchBoard", IP),
+        children: (0, Ke.jsxs)("section", {
+          className: Me()("MatchBoard", oe),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": JP,
-          children: [(0, gP.jsxs)("header", {
+          "aria-labelledby": Qe,
+          children: [(0, Ke.jsxs)("header", {
             className: "MatchBoardHeader",
-            children: [lP, (0, gP.jsxs)("h2", {
-              id: JP,
+            children: [Ye, (0, Ke.jsxs)("h2", {
+              id: Qe,
               className: "SmallTextBold",
-              children: [(0, gP.jsx)(sP.b, {
+              children: [(0, Ke.jsx)(ae.e, {
                 name: "list"
-              }), RP]
-            }), (0, gP.jsx)("div", {
+              }), je]
+            }), (0, Ke.jsx)("div", {
               className: "MatchBoardMeta SmallTextBold",
-              children: AP
-            }), (0, gP.jsx)(SP.g, {
+              children: le
+            }), (0, Ke.jsx)(Re.p, {
               className: "MatchBoardClose",
-              onClick: wP.s
+              onClick: re.s
             })]
-          }), (0, gP.jsx)("div", {
+          }), (0, Ke.jsx)("div", {
             className: "MatchBoardColumns",
-            children: jP
-          }), vP && (0, gP.jsx)("footer", {
+            children: ie
+          }), Ae && (0, Ke.jsx)("footer", {
             className: "MatchBoardFooter SmallTextBold",
-            children: vP
+            children: Ae
           })]
         })
       })
     }
 
-    function vP(PP) {
+    function Ae(ee) {
       let {
-        columns: JP,
-        teamStyle: RP,
-        rows: AP,
-        getRowKey: sP,
-        renderRow: SP,
-        className: GP
-      } = PP;
-      return (0, gP.jsx)("div", {
-        className: fP()("MatchBoardColumn", GP),
-        style: RP,
-        children: (0, gP.jsx)(lP.c, {
-          className: fP()("MatchBoardTable", {
-            Team: void 0 !== RP
+        columns: Qe,
+        teamStyle: je,
+        rows: le,
+        getRowKey: ae,
+        renderRow: Re,
+        className: ne
+      } = ee;
+      return (0, Ke.jsx)("div", {
+        className: Me()("MatchBoardColumn", ne),
+        style: je,
+        children: (0, Ke.jsx)(Ye.b, {
+          className: Me()("MatchBoardTable", {
+            Team: void 0 !== je
           }),
-          columns: JP,
-          rows: AP,
-          getRowKey: sP,
-          renderRow: SP
+          columns: Qe,
+          rows: le,
+          getRowKey: ae,
+          renderRow: Re
         })
       })
     }
 
-    function yP(PP) {
+    function we(ee) {
       let {
-        playerId: JP,
-        name: RP,
-        mine: AP,
-        dead: sP,
-        values: SP,
-        lead: GP,
-        note: lP,
-        style: wP
-      } = PP;
-      return (0, gP.jsxs)("tr", {
-        className: fP()({
-          Mine: AP,
-          Dead: sP
+        playerId: Qe,
+        name: je,
+        mine: le,
+        dead: ae,
+        values: Re,
+        lead: ne,
+        note: Ye,
+        style: re
+      } = ee;
+      return (0, Ke.jsxs)("tr", {
+        className: Me()({
+          Mine: le,
+          Dead: ae
         }),
-        style: wP,
-        children: [(0, gP.jsx)("td", {
-          children: (0, gP.jsxs)("span", {
+        style: re,
+        children: [(0, Ke.jsx)("td", {
+          children: (0, Ke.jsxs)("span", {
             className: "MatchBoardName",
-            children: [GP, (0, gP.jsx)(IP.e, {
-              playerId: JP
-            }), (0, gP.jsx)("span", {
+            children: [ne, (0, Ke.jsx)(oe.b, {
+              playerId: Qe
+            }), (0, Ke.jsx)("span", {
               className: "MatchBoardNameText",
-              children: RP
-            }), lP && (0, gP.jsx)("small", {
+              children: je
+            }), Ye && (0, Ke.jsx)("small", {
               className: "MatchBoardNote",
-              children: lP
+              children: Ye
             })]
           })
-        }), SP.map(((PP, JP) => (0, gP.jsx)("td", {
-          children: PP
-        }, JP)))]
+        }), Re.map(((ee, Qe) => (0, Ke.jsx)("td", {
+          children: ee
+        }, Qe)))]
       })
     }
   },
-  43411: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => wP
+  43375: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => re
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(1706),
-      SP = RP(1536);
-    const GP = 19,
-      lP = 2 * Math.PI * GP;
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(1676),
+      Re = je(1515);
+    const ne = 19,
+      Ye = 2 * Math.PI * ne;
 
-    function wP(PP) {
+    function re(ee) {
       let {
-        secondsLeft: JP,
-        totalSeconds: RP,
-        done: AP,
-        className: wP
-      } = PP;
-      const IP = RP > 0 ? Math.min(1, JP / RP) : 0;
-      return (0, SP.jsxs)("div", {
-        className: fP()("MatchCountdownRing", wP),
-        children: [(0, SP.jsxs)("svg", {
+        secondsLeft: Qe,
+        totalSeconds: je,
+        done: le,
+        className: re
+      } = ee;
+      const oe = je > 0 ? Math.min(1, Qe / je) : 0;
+      return (0, Re.jsxs)("div", {
+        className: Me()("MatchCountdownRing", re),
+        children: [(0, Re.jsxs)("svg", {
           viewBox: "0 0 44 44",
-          children: [(0, SP.jsx)("circle", {
+          children: [(0, Re.jsx)("circle", {
             className: "MatchCountdownRingTrack",
             cx: "22",
             cy: "22",
-            r: GP
-          }), (0, SP.jsx)("circle", {
+            r: ne
+          }), (0, Re.jsx)("circle", {
             className: "MatchCountdownRingFill",
             cx: "22",
             cy: "22",
-            r: GP,
-            strokeDasharray: lP,
-            strokeDashoffset: lP * (1 - (AP ? 0 : IP))
+            r: ne,
+            strokeDasharray: Ye,
+            strokeDashoffset: Ye * (1 - (le ? 0 : oe))
           })]
-        }), (0, SP.jsxs)("b", {
+        }), (0, Re.jsxs)("b", {
           className: "FullyFancyText",
-          children: [AP && (0, SP.jsx)(sP.b, {
+          children: [le && (0, Re.jsx)(ae.e, {
             name: "check"
-          }), !AP && JP]
+          }), !le && Qe]
         })]
       })
     }
   },
-  43405: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => GP
+  43366: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => ne
     });
-    var AP = RP(1706),
-      fP = RP(43411),
-      sP = RP(43350),
-      SP = RP(1536);
+    var le = je(1676),
+      Me = je(43375),
+      ae = je(43307),
+      Re = je(1515);
 
-    function GP(PP) {
+    function ne(ee) {
       let {
-        killerId: JP,
-        eyebrow: RP,
-        title: GP,
-        detail: lP,
-        state: wP
-      } = PP;
-      return (0, SP.jsxs)("div", {
+        killerId: Qe,
+        eyebrow: je,
+        title: ne,
+        detail: Ye,
+        state: re
+      } = ee;
+      return (0, Re.jsxs)("div", {
         className: "MatchDeathKiller",
-        children: [null !== JP && (0, SP.jsx)("div", {
+        children: [null !== Qe && (0, Re.jsx)("div", {
           className: "MatchDeathHead",
-          children: (0, SP.jsx)(sP.e, {
-            playerId: JP
+          children: (0, Re.jsx)(ae.b, {
+            playerId: Qe
           })
-        }), null === JP && (0, SP.jsx)("div", {
+        }), null === Qe && (0, Re.jsx)("div", {
           className: "MatchDeathHead MatchDeathSkull",
-          children: (0, SP.jsx)(AP.b, {
+          children: (0, Re.jsx)(le.e, {
             name: "skull"
           })
-        }), (0, SP.jsxs)("div", {
+        }), (0, Re.jsxs)("div", {
           className: "MatchDeathWho",
-          children: [RP && (0, SP.jsx)("div", {
+          children: [je && (0, Re.jsx)("div", {
             className: "MatchDeathEyebrow SmallTextBold",
-            children: RP
-          }), (0, SP.jsx)("div", {
+            children: je
+          }), (0, Re.jsx)("div", {
             className: "MatchDeathName FullyFancyText",
-            children: GP
-          }), lP && (0, SP.jsx)("div", {
+            children: ne
+          }), Ye && (0, Re.jsx)("div", {
             className: "MatchDeathDetail SmallTextBold",
-            children: lP
+            children: Ye
           })]
-        }), (0, SP.jsx)(fP.e, {
-          secondsLeft: wP.secondsLeft,
-          totalSeconds: wP.totalSeconds,
-          done: wP.alive || wP.secondsLeft <= 0
+        }), (0, Re.jsx)(Me.c, {
+          secondsLeft: re.secondsLeft,
+          totalSeconds: re.totalSeconds,
+          done: re.alive || re.secondsLeft <= 0
         })]
       })
     }
   },
-  43350: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => gP,
-      h: () => zP,
-      i: () => yP,
-      l: () => jP,
-      m: () => vP,
-      o: () => IP
+  43307: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ke,
+      e: () => fe,
+      h: () => we,
+      l: () => ie,
+      o: () => Ae,
+      q: () => oe
     });
-    var AP = RP(71),
-      fP = RP(1337),
-      sP = RP.n(fP),
-      SP = RP(2460),
-      GP = RP(3816),
-      lP = RP(1500),
-      wP = RP(1536);
+    var le = je(69),
+      Me = je(1315),
+      ae = je.n(Me),
+      Re = je(2434),
+      ne = je(3830),
+      Ye = je(1486),
+      re = je(1515);
 
-    function IP() {
-      const PP = (0, SP.l)("hiddenPlayerNames");
-      return (0, AP.useCallback)((JP => "" === JP ? "" : (0, lP.h)(JP, PP)), [PP])
+    function oe() {
+      const ee = (0, Re.m)("hiddenPlayerNames");
+      return (0, le.useCallback)((Qe => "" === Qe ? "" : (0, Ye.g)(Qe, ee)), [ee])
     }
 
-    function gP(PP) {
-      var JP;
+    function Ke(ee) {
+      var Qe;
       let {
-        playerId: RP
-      } = PP;
-      const AP = null === (JP = (0, SP.l)("players").byId[RP]) || void 0 === JP ? void 0 : JP.cosmetics;
-      return (0, wP.jsx)(GP.b, {
-        cosmetics: null !== AP && void 0 !== AP ? AP : {}
+        playerId: je
+      } = ee;
+      const le = null === (Qe = (0, Re.m)("players").byId[je]) || void 0 === Qe ? void 0 : Qe.cosmetics;
+      return (0, re.jsx)(ne.d, {
+        cosmetics: null !== le && void 0 !== le ? le : {}
       })
     }
 
-    function jP() {
-      return (0, SP.i)("players", (PP => PP.localId))
+    function ie() {
+      return (0, Re.i)("players", (ee => ee.localId))
     }
 
-    function vP() {
-      return (0, SP.i)("connectedGame", (PP => PP.replay))
+    function Ae() {
+      return (0, Re.i)("connectedGame", (ee => ee.replay))
     }
 
-    function yP(PP) {
+    function we(ee) {
       let {
-        icon: JP,
-        value: RP,
-        label: AP,
-        gold: fP = !1
-      } = PP;
-      return (0, wP.jsxs)("div", {
+        icon: Qe,
+        value: je,
+        label: le,
+        gold: Me = !1
+      } = ee;
+      return (0, re.jsxs)("div", {
         className: "MatchStat",
-        children: [(0, wP.jsxs)("b", {
-          className: sP()("FullyFancyText", {
-            Gold: fP
+        children: [(0, re.jsxs)("b", {
+          className: ae()("FullyFancyText", {
+            Gold: Me
           }),
-          children: [JP, RP]
-        }), (0, wP.jsx)("span", {
+          children: [Qe, je]
+        }), (0, re.jsx)("span", {
           className: "SmallTextBold",
-          children: AP
+          children: le
         })]
       })
     }
 
-    function zP(PP) {
+    function fe(ee) {
       let {
-        children: JP
-      } = PP;
-      return (0, wP.jsx)("div", {
+        children: Qe
+      } = ee;
+      return (0, re.jsx)("div", {
         className: "MatchResultsTitle FullyFancyText",
-        children: JP
+        children: Qe
       })
     }
   },
-  43402: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => sP
+  43362: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ae
     });
-    var AP = RP(71),
-      fP = RP(3902);
+    var le = je(69),
+      Me = je(3916);
 
-    function sP(PP) {
-      (0, AP.useEffect)((() => {
-        if (!PP) return;
-        const JP = (0, fP.L)(fP.E);
+    function ae(ee) {
+      (0, le.useEffect)((() => {
+        if (!ee) return;
+        const Qe = (0, Me.O)(Me.H);
         return () => {
-          JP(), (0, fP.q)()
+          Qe(), (0, Me.r)()
         }
-      }), [PP])
+      }), [ee])
     }
   },
-  43398: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => sP,
-      e: () => SP
+  43359: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ae,
+      h: () => Re
     });
-    var AP = RP(71);
-    const fP = 3e3;
+    var le = je(69);
+    const Me = 3e3;
 
-    function sP(PP, JP) {
-      return PP >= JP - fP
+    function ae(ee, Qe) {
+      return ee >= Qe - Me
     }
 
-    function SP(PP, JP) {
-      var RP;
-      const fP = (0, AP.useRef)(performance.now()),
-        SP = (0, AP.useRef)(JP);
-      !JP && SP.current && (fP.current = performance.now()), SP.current = JP;
-      const GP = (0, AP.useRef)(null);
-      return PP && sP(PP.at, fP.current) && (GP.current = {
-        diedAt: fP.current,
-        wire: PP.wire
-      }), (null === (RP = GP.current) || void 0 === RP ? void 0 : RP.diedAt) === fP.current ? GP.current.wire : null
+    function Re(ee, Qe) {
+      var je;
+      const Me = (0, le.useRef)(performance.now()),
+        Re = (0, le.useRef)(Qe);
+      !Qe && Re.current && (Me.current = performance.now()), Re.current = Qe;
+      const ne = (0, le.useRef)(null);
+      return ee && ae(ee.at, Me.current) && (ne.current = {
+        diedAt: Me.current,
+        wire: ee.wire
+      }), (null === (je = ne.current) || void 0 === je ? void 0 : je.diedAt) === Me.current ? ne.current.wire : null
     }
   },
-  43377: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => lP
+  43338: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Ye
     });
-    var AP = RP(71),
-      fP = RP(37305),
-      sP = RP(2160);
-    const SP = "--clientGameKillfeedOffset",
-      GP = .3;
+    var le = je(69),
+      Me = je(37294),
+      ae = je(2119);
+    const Re = "--clientGameKillfeedOffset",
+      ne = .3;
 
-    function lP(PP, JP) {
-      (0, AP.useLayoutEffect)((() => {
-        if (!PP || null === JP) return;
-        let RP = null;
-        const AP = PP => {
-            RP = PP, null === PP ? document.body.style.removeProperty(SP) : document.body.style.setProperty(SP, `${PP}px`)
+    function Ye(ee, Qe) {
+      (0, le.useLayoutEffect)((() => {
+        if (!ee || null === Qe) return;
+        let je = null;
+        const le = ee => {
+            je = ee, null === ee ? document.body.style.removeProperty(Re) : document.body.style.setProperty(Re, `${ee}px`)
           },
-          lP = () => {
-            var JP;
-            const SP = document.querySelector(".InGameUi .Killfeed");
-            if (!SP) return void AP(null);
-            const lP = GP * (0, sP.getRemInPx)(),
-              wP = SP.getBoundingClientRect().top - (null !== (JP = RP) && void 0 !== JP ? JP : lP);
-            AP(Math.max(Math.ceil(lP), Math.ceil(PP.getBoundingClientRect().bottom + fP.e - wP)))
+          Ye = () => {
+            var Qe;
+            const Re = document.querySelector(".InGameUi .Killfeed");
+            if (!Re) return void le(null);
+            const Ye = ne * (0, ae.getRemInPx)(),
+              re = Re.getBoundingClientRect().top - (null !== (Qe = je) && void 0 !== Qe ? Qe : Ye);
+            le(Math.max(Math.ceil(Ye), Math.ceil(ee.getBoundingClientRect().bottom + Me.d - re)))
           },
-          wP = new ResizeObserver(lP);
-        wP.observe(PP);
-        const IP = document.querySelector(`.InGameUi .${fP.l}`);
-        return IP && wP.observe(IP), lP(), window.addEventListener("resize", lP), () => {
-          wP.disconnect(), window.removeEventListener("resize", lP), AP(null)
+          re = new ResizeObserver(Ye);
+        re.observe(ee);
+        const oe = document.querySelector(`.InGameUi .${Me.j}`);
+        return oe && re.observe(oe), Ye(), window.addEventListener("resize", Ye), () => {
+          re.disconnect(), window.removeEventListener("resize", Ye), le(null)
         }
-      }), [PP, JP])
+      }), [ee, Qe])
     }
   },
-  43393: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP
+  43352: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me
     });
-    var AP = RP(71);
+    var le = je(69);
 
-    function fP(PP) {
-      const [JP, RP] = (0, AP.useReducer)((PP => PP + 1), 0);
-      (0, AP.useEffect)((() => {
-        const JP = PP - performance.now();
-        if (0 === PP || JP <= 0) return;
-        const AP = window.setTimeout(RP, Math.ceil(JP));
+    function Me(ee) {
+      const [Qe, je] = (0, le.useReducer)((ee => ee + 1), 0);
+      (0, le.useEffect)((() => {
+        const Qe = ee - performance.now();
+        if (0 === ee || Qe <= 0) return;
+        const le = window.setTimeout(je, Math.ceil(Qe));
         return () => {
-          window.clearTimeout(AP)
+          window.clearTimeout(le)
         }
-      }), [PP, JP])
+      }), [ee, Qe])
     }
   },
-  43340: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => GP,
-      g: () => sP,
-      k: () => SP,
-      l: () => AP,
-      m: () => fP
+  43293: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ne,
+      f: () => ae,
+      j: () => Re,
+      n: () => le,
+      r: () => Me
     });
-    const AP = "lobbyMapVote";
+    const le = "lobbyMapVote";
 
-    function fP(PP, JP) {
-      const RP = PP.reduce(((PP, JP) => PP + JP[5]), 0);
-      return 0 === RP ? 0 === PP.length ? 0 : Math.round(100 / PP.length) : Math.round(PP[JP][5] / RP * 100)
+    function Me(ee, Qe) {
+      const je = ee.reduce(((ee, Qe) => ee + Qe[5]), 0);
+      return 0 === je ? 0 === ee.length ? 0 : Math.round(100 / ee.length) : Math.round(ee[Qe][5] / je * 100)
     }
-    const sP = "lobbyMapAdd",
-      SP = "lobbyMapAddShown",
-      GP = "addMapToVote"
+    const ae = "lobbyMapAdd",
+      Re = "lobbyMapAddShown",
+      ne = "addMapToVote"
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,13 +1,17 @@
 # WASM module: `bloxd_wasm_recorder_bg`
 
-> environment **staging.bloxd.io** · build `i61msn.7a9e44af` · analyzed 2026-12-09T00:41:59+09:00
-> source: https://staging.bloxd.io/static/media/bloxd_wasm_recorder_bg.13626a3c03ea5f65de75.wasm
-> 193,582 bytes (189.0 KB) · sha256 `c01c0340af824738…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **staging.bloxd.io** · build `pj3onf.6e808522` · analyzed 2026-12-09T10:25:53+09:00
+> source: https://staging.bloxd.io/static/media/bloxd_wasm_recorder_bg.878f387154c93b8a3be5.wasm
+> 193,918 bytes (189.4 KB) · sha256 `726b2efd9850caa0…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- name-section module id `1620f4c206f4596d.1078` → `d8253b96049ecdef.1078` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- size 193,582 → 193,918 bytes (+336)
+- data bytes 8,113 → 8,449
+- name-section module id `d8253b96049ecdef.1078` → `cff7f53a6bf54aef.1078` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/26 names kept (identifier names are randomly assigned per build; compare signatures instead)
+- new embedded strings: `assertion failed: bits <= ((1u32 << len) - 1u32)`; `cannot modify the panic hook from a panicking threads`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
+- removed embedded strings: `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/`; `AccessError`
 
 ## Overview
 
@@ -18,10 +22,10 @@
 | Code bytes (function bodies) | 183,398 (179.1 KB) |
 | Total local variables | 1,978 |
 | Instructions (scanable bodies) | 89,465 |
-| Data segments / bytes | 39 / 8,113 |
+| Data segments / bytes | 39 / 8,449 |
 | Element segments / entries | 1 / 54 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `d8253b96049ecdef.1078` |
+| name-section module id | `cff7f53a6bf54aef.1078` |
 | Sections | 12 |
 
 ## Sections
@@ -38,7 +42,7 @@
 | 9 | element | 109 | 1 |
 | 12 | datacount | 1 | — |
 | 10 | code | 184,036 | 424 |
-| 11 | data | 8,434 | 39 |
+| 11 | data | 8,770 | 39 |
 | 0 | custom:name | 29 | — |
 
 ## Types
@@ -51,11 +55,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `JlZQ.sTea` | func | `() -> (f64)` |
-| 1 | `JlZQ.OICb` | func | `(i32 i32) -> ()` |
-| 2 | `JlZQ.qru9` | func | `(i32 i32) -> ()` |
-| 3 | `JlZQ.eqmP` | func | `(i32 i32) -> (i32)` |
-| 4 | `JlZQ.kAUr` | func | `() -> (i32)` |
+| 0 | `bRrY.qYRv` | func | `() -> (f64)` |
+| 1 | `bRrY.CCU0` | func | `(i32 i32) -> ()` |
+| 2 | `bRrY.mgvG` | func | `(i32 i32) -> ()` |
+| 3 | `bRrY.cqDY` | func | `(i32 i32) -> (i32)` |
+| 4 | `bRrY.ZxYZ` | func | `() -> (i32)` |
 
 ## Exports
 
@@ -63,32 +67,32 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `WvaL` | global | 1 | `` |
-| `EeKC` | func | 329 | `(i32 i32 i32 i32) -> (i32)` |
-| `sAsB` | func | 419 | `(i32) -> (i32)` |
-| `FEcw` | func | 423 | `() -> ()` |
-| `nSNx` | func | 256 | `(i32 i32) -> (i32)` |
-| `hTnc` | func | 425 | `() -> (i32)` |
-| `oNzM` | func | 424 | `() -> (i32)` |
-| `Nh3p` | func | 317 | `(i32 i32) -> (i32)` |
-| `aDLJ` | func | 345 | `(i32 i32 i32) -> (i32 i32)` |
-| `kIPl` | func | 416 | `(i32) -> ()` |
-| `Ulmz` | func | 146 | `(i32 i32 i32 i32) -> (i32)` |
-| `ezRG` | global | 2 | `` |
-| `CFoy` | func | 189 | `(i32 i32 i32) -> (i32)` |
-| `q1ic` | func | 422 | `(i32) -> (i32)` |
-| `pnaH` | func | 328 | `(i32) -> (i32)` |
-| `eERa` | func | 415 | `(i32) -> (i32)` |
-| `BXyb` | func | 420 | `(i32) -> (i32)` |
-| `uonH` | func | 257 | `(i32 i32) -> (i32)` |
-| `PfbJ` | func | 418 | `(i32) -> (i32)` |
-| `r1az` | func | 423 | `() -> ()` |
-| `ltPm` | func | 421 | `(i32) -> (i32)` |
+| `MQvt` | func | 329 | `(i32 i32 i32 i32) -> (i32)` |
+| `JDtS` | func | 256 | `(i32 i32) -> (i32)` |
+| `cE2S` | func | 418 | `(i32) -> (i32)` |
+| `t6Wo` | func | 189 | `(i32 i32 i32) -> (i32)` |
+| `wqsL` | func | 421 | `(i32) -> (i32)` |
+| `W28y` | func | 251 | `(i32 i32) -> ()` |
+| `lGKG` | func | 146 | `(i32 i32 i32 i32) -> (i32)` |
+| `eeLo` | func | 420 | `(i32) -> (i32)` |
+| `Nzgy` | func | 422 | `(i32) -> (i32)` |
+| `Sfen` | global | 2 | `` |
+| `nc66` | func | 425 | `() -> (i32)` |
+| `v8jy` | func | 423 | `() -> ()` |
+| `yPRI` | func | 416 | `(i32) -> ()` |
+| `LjFy` | global | 1 | `` |
+| `cwoG` | func | 317 | `(i32 i32) -> (i32)` |
+| `jsyh` | func | 257 | `(i32 i32) -> (i32)` |
+| `ZZaF` | func | 415 | `(i32) -> (i32)` |
+| `plAh` | func | 259 | `(i32 i32) -> (i32)` |
+| `VI9R` | func | 423 | `() -> ()` |
+| `rZYW` | func | 328 | `(i32) -> (i32)` |
+| `nNWX` | func | 419 | `(i32) -> (i32)` |
 | `memory` | memory | 0 | `` |
-| `ILgu` | func | 251 | `(i32 i32) -> ()` |
-| `Vzcp` | func | 259 | `(i32 i32) -> (i32)` |
-| `ao23` | func | 417 | `(i32) -> (i32)` |
-| `J3lT` | func | 258 | `() -> (i32)` |
+| `ROqB` | func | 424 | `() -> (i32)` |
+| `uvNp` | func | 345 | `(i32 i32 i32) -> (i32 i32)` |
+| `Xz9s` | func | 258 | `() -> (i32)` |
+| `iJeB` | func | 417 | `(i32) -> (i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -96,7 +100,7 @@
 
 - memory 0: min 18 pages · max ∞ · shared=False
 - table 0: funcref · min 55 · max 55
-- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1122692, `i32` = i32.const 1123184
+- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1123028, `i32` = i32.const 1123520
 
 ## Functions
 
@@ -158,25 +162,25 @@ Largest functions:
 
 ```
 called `Option::unwrap()` on a `None` value0001020304050607080910111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364656667686970717273747576777
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/collections/vec_deque/mod.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/sort/select.rs
 Errornull pointer passed to rustrecursive use of an object detected which would lead to unsafe aliasing in rust
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/collections/vec_deque/mod.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/raw_vec/mod.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/index.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std/src/thread/local.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/vec/mod.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/string.rs
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs
 a formatting trait implementation returned an error when the underlying stream did not
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/sort/select.rs
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/index.rs
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/thread/local.rs
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/vec/mod.rs
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/string.rs
 d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/buffer.rs
 d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/stored.rs
 Hcannot access a Thread Local Storage value during or after destruction: 
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/fmt.rs
 d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/deflate/core.rs
 attempted to take ownership of Rust value while it was borrowed
-a Display implementation returned an error unexpectedly
-cannot modify the panic hook from a panicking thread
 ```
 
 ## Opcode histogram (aggregated)

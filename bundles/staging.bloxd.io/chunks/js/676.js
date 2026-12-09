@@ -1,176 +1,176 @@
 export const id = 676;
 export const ids = [676];
 export const modules = {
-  57918: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      _TGATextureLoader: () => GP
+  57665: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      _TGATextureLoader: () => ne
     });
-    var AP = RP(42702);
+    var le = je(42668);
 
-    function fP(PP) {
-      let JP = 0;
+    function Me(ee) {
+      let Qe = 0;
       return {
-        id_length: PP[JP++],
-        colormap_type: PP[JP++],
-        image_type: PP[JP++],
-        colormap_index: PP[JP++] | PP[JP++] << 8,
-        colormap_length: PP[JP++] | PP[JP++] << 8,
-        colormap_size: PP[JP++],
-        origin: [PP[JP++] | PP[JP++] << 8, PP[JP++] | PP[JP++] << 8],
-        width: PP[JP++] | PP[JP++] << 8,
-        height: PP[JP++] | PP[JP++] << 8,
-        pixel_size: PP[JP++],
-        flags: PP[17]
+        id_length: ee[Qe++],
+        colormap_type: ee[Qe++],
+        image_type: ee[Qe++],
+        colormap_index: ee[Qe++] | ee[Qe++] << 8,
+        colormap_length: ee[Qe++] | ee[Qe++] << 8,
+        colormap_size: ee[Qe++],
+        origin: [ee[Qe++] | ee[Qe++] << 8, ee[Qe++] | ee[Qe++] << 8],
+        width: ee[Qe++] | ee[Qe++] << 8,
+        height: ee[Qe++] | ee[Qe++] << 8,
+        pixel_size: ee[Qe++],
+        flags: ee[17]
       }
     }
 
-    function sP(PP, JP) {
-      if (JP.length < 19) return void AP.e.Error("Unable to load TGA file - Not enough data to contain header");
-      let RP = 18;
-      const sP = fP(JP);
-      if (sP.id_length + RP > JP.length) return void AP.e.Error("Unable to load TGA file - Not enough data");
-      RP += sP.id_length;
-      let GP, lP = !1,
-        wP = !1,
-        IP = !1;
-      switch (sP.image_type) {
+    function ae(ee, Qe) {
+      if (Qe.length < 19) return void le.d.Error("Unable to load TGA file - Not enough data to contain header");
+      let je = 18;
+      const ae = Me(Qe);
+      if (ae.id_length + je > Qe.length) return void le.d.Error("Unable to load TGA file - Not enough data");
+      je += ae.id_length;
+      let ne, Ye = !1,
+        re = !1,
+        oe = !1;
+      switch (ae.image_type) {
         case 9:
-          lP = !0;
+          Ye = !0;
         case 1:
-          wP = !0;
+          re = !0;
           break;
         case 10:
-          lP = !0;
+          Ye = !0;
         case 2:
           break;
         case 11:
-          lP = !0;
+          Ye = !0;
         case 3:
-          IP = !0
+          oe = !0
       }
-      const gP = sP.pixel_size >> 3,
-        jP = sP.width * sP.height * gP;
-      let vP, yP, zP, pP, xP, LP, HP;
-      if (wP && (vP = JP.subarray(RP, RP += sP.colormap_length * (sP.colormap_size >> 3))), lP) {
-        let PP, AP, fP;
-        GP = new Uint8Array(jP);
-        let sP = 0;
-        const SP = new Uint8Array(gP);
-        for (; RP < jP && sP < jP;)
-          if (PP = JP[RP++], AP = 1 + (127 & PP), 128 & PP) {
-            for (fP = 0; fP < gP; ++fP) SP[fP] = JP[RP++];
-            for (fP = 0; fP < AP; ++fP) GP.set(SP, sP + fP * gP);
-            sP += gP * AP
+      const Ke = ae.pixel_size >> 3,
+        ie = ae.width * ae.height * Ke;
+      let Ae, we, fe, Ne, Pe, me, pe;
+      if (re && (Ae = Qe.subarray(je, je += ae.colormap_length * (ae.colormap_size >> 3))), Ye) {
+        let ee, le, Me;
+        ne = new Uint8Array(ie);
+        let ae = 0;
+        const Re = new Uint8Array(Ke);
+        for (; je < ie && ae < ie;)
+          if (ee = Qe[je++], le = 1 + (127 & ee), 128 & ee) {
+            for (Me = 0; Me < Ke; ++Me) Re[Me] = Qe[je++];
+            for (Me = 0; Me < le; ++Me) ne.set(Re, ae + Me * Ke);
+            ae += Ke * le
           } else {
-            for (AP *= gP, fP = 0; fP < AP; ++fP) GP[sP + fP] = JP[RP++];
-            sP += AP
+            for (le *= Ke, Me = 0; Me < le; ++Me) ne[ae + Me] = Qe[je++];
+            ae += le
           }
-      } else GP = JP.subarray(RP, RP + (wP ? sP.width * sP.height : jP));
-      switch ((48 & sP.flags) >> 4) {
+      } else ne = Qe.subarray(je, je + (re ? ae.width * ae.height : ie));
+      switch ((48 & ae.flags) >> 4) {
         default:
         case 2:
-          yP = 0, pP = 1, HP = sP.width, zP = 0, xP = 1, LP = sP.height;
+          we = 0, Ne = 1, pe = ae.width, fe = 0, Pe = 1, me = ae.height;
           break;
         case 0:
-          yP = 0, pP = 1, HP = sP.width, zP = sP.height - 1, xP = -1, LP = -1;
+          we = 0, Ne = 1, pe = ae.width, fe = ae.height - 1, Pe = -1, me = -1;
           break;
         case 3:
-          yP = sP.width - 1, pP = -1, HP = -1, zP = 0, xP = 1, LP = sP.height;
+          we = ae.width - 1, Ne = -1, pe = -1, fe = 0, Pe = 1, me = ae.height;
           break;
         case 1:
-          yP = sP.width - 1, pP = -1, HP = -1, zP = sP.height - 1, xP = -1, LP = -1
+          we = ae.width - 1, Ne = -1, pe = -1, fe = ae.height - 1, Pe = -1, me = -1
       }
-      const ZP = "_getImageData" + (IP ? "Grey" : "") + sP.pixel_size + "bits",
-        nP = SP[ZP](sP, vP, GP, zP, xP, LP, yP, pP, HP);
-      PP.Ky()._uploadDataToTextureDirectly(PP, nP)
+      const ce = "_getImageData" + (oe ? "Grey" : "") + ae.pixel_size + "bits",
+        ve = Re[ce](ae, Ae, ne, fe, Pe, me, we, Ne, pe);
+      ee.Dw()._uploadDataToTextureDirectly(ee, ve)
     }
-    const SP = {
-      GetTGAHeader: fP,
-      UploadContent: sP,
-      _getImageData8bits: function(PP, JP, RP, AP, fP, sP, SP, GP, lP) {
-        const wP = RP,
-          IP = JP,
-          gP = PP.width,
-          jP = PP.height;
-        let vP, yP, zP, pP = 0;
-        const xP = new Uint8Array(gP * jP * 4);
-        for (zP = AP; zP !== sP; zP += fP)
-          for (yP = SP; yP !== lP; yP += GP, pP++) vP = wP[pP], xP[4 * (yP + gP * zP) + 3] = 255, xP[4 * (yP + gP * zP) + 2] = IP[3 * vP + 0], xP[4 * (yP + gP * zP) + 1] = IP[3 * vP + 1], xP[4 * (yP + gP * zP) + 0] = IP[3 * vP + 2];
-        return xP
+    const Re = {
+      GetTGAHeader: Me,
+      UploadContent: ae,
+      _getImageData8bits: function(ee, Qe, je, le, Me, ae, Re, ne, Ye) {
+        const re = je,
+          oe = Qe,
+          Ke = ee.width,
+          ie = ee.height;
+        let Ae, we, fe, Ne = 0;
+        const Pe = new Uint8Array(Ke * ie * 4);
+        for (fe = le; fe !== ae; fe += Me)
+          for (we = Re; we !== Ye; we += ne, Ne++) Ae = re[Ne], Pe[4 * (we + Ke * fe) + 3] = 255, Pe[4 * (we + Ke * fe) + 2] = oe[3 * Ae + 0], Pe[4 * (we + Ke * fe) + 1] = oe[3 * Ae + 1], Pe[4 * (we + Ke * fe) + 0] = oe[3 * Ae + 2];
+        return Pe
       },
-      _getImageData16bits: function(PP, JP, RP, AP, fP, sP, SP, GP, lP) {
-        const wP = RP,
-          IP = PP.width,
-          gP = PP.height;
-        let jP, vP, yP, zP = 0;
-        const pP = new Uint8Array(IP * gP * 4);
-        for (yP = AP; yP !== sP; yP += fP)
-          for (vP = SP; vP !== lP; vP += GP, zP += 2) {
-            jP = wP[zP + 0] + (wP[zP + 1] << 8);
-            const PP = 255 * ((31744 & jP) >> 10) / 31 | 0,
-              JP = 255 * ((992 & jP) >> 5) / 31 | 0,
-              RP = 255 * (31 & jP) / 31 | 0;
-            pP[4 * (vP + IP * yP) + 0] = PP, pP[4 * (vP + IP * yP) + 1] = JP, pP[4 * (vP + IP * yP) + 2] = RP, pP[4 * (vP + IP * yP) + 3] = 32768 & jP ? 0 : 255
+      _getImageData16bits: function(ee, Qe, je, le, Me, ae, Re, ne, Ye) {
+        const re = je,
+          oe = ee.width,
+          Ke = ee.height;
+        let ie, Ae, we, fe = 0;
+        const Ne = new Uint8Array(oe * Ke * 4);
+        for (we = le; we !== ae; we += Me)
+          for (Ae = Re; Ae !== Ye; Ae += ne, fe += 2) {
+            ie = re[fe + 0] + (re[fe + 1] << 8);
+            const ee = 255 * ((31744 & ie) >> 10) / 31 | 0,
+              Qe = 255 * ((992 & ie) >> 5) / 31 | 0,
+              je = 255 * (31 & ie) / 31 | 0;
+            Ne[4 * (Ae + oe * we) + 0] = ee, Ne[4 * (Ae + oe * we) + 1] = Qe, Ne[4 * (Ae + oe * we) + 2] = je, Ne[4 * (Ae + oe * we) + 3] = 32768 & ie ? 0 : 255
           }
-        return pP
+        return Ne
       },
-      _getImageData24bits: function(PP, JP, RP, AP, fP, sP, SP, GP, lP) {
-        const wP = RP,
-          IP = PP.width,
-          gP = PP.height;
-        let jP, vP, yP = 0;
-        const zP = new Uint8Array(IP * gP * 4);
-        for (vP = AP; vP !== sP; vP += fP)
-          for (jP = SP; jP !== lP; jP += GP, yP += 3) zP[4 * (jP + IP * vP) + 3] = 255, zP[4 * (jP + IP * vP) + 2] = wP[yP + 0], zP[4 * (jP + IP * vP) + 1] = wP[yP + 1], zP[4 * (jP + IP * vP) + 0] = wP[yP + 2];
-        return zP
+      _getImageData24bits: function(ee, Qe, je, le, Me, ae, Re, ne, Ye) {
+        const re = je,
+          oe = ee.width,
+          Ke = ee.height;
+        let ie, Ae, we = 0;
+        const fe = new Uint8Array(oe * Ke * 4);
+        for (Ae = le; Ae !== ae; Ae += Me)
+          for (ie = Re; ie !== Ye; ie += ne, we += 3) fe[4 * (ie + oe * Ae) + 3] = 255, fe[4 * (ie + oe * Ae) + 2] = re[we + 0], fe[4 * (ie + oe * Ae) + 1] = re[we + 1], fe[4 * (ie + oe * Ae) + 0] = re[we + 2];
+        return fe
       },
-      _getImageData32bits: function(PP, JP, RP, AP, fP, sP, SP, GP, lP) {
-        const wP = RP,
-          IP = PP.width,
-          gP = PP.height;
-        let jP, vP, yP = 0;
-        const zP = new Uint8Array(IP * gP * 4);
-        for (vP = AP; vP !== sP; vP += fP)
-          for (jP = SP; jP !== lP; jP += GP, yP += 4) zP[4 * (jP + IP * vP) + 2] = wP[yP + 0], zP[4 * (jP + IP * vP) + 1] = wP[yP + 1], zP[4 * (jP + IP * vP) + 0] = wP[yP + 2], zP[4 * (jP + IP * vP) + 3] = wP[yP + 3];
-        return zP
+      _getImageData32bits: function(ee, Qe, je, le, Me, ae, Re, ne, Ye) {
+        const re = je,
+          oe = ee.width,
+          Ke = ee.height;
+        let ie, Ae, we = 0;
+        const fe = new Uint8Array(oe * Ke * 4);
+        for (Ae = le; Ae !== ae; Ae += Me)
+          for (ie = Re; ie !== Ye; ie += ne, we += 4) fe[4 * (ie + oe * Ae) + 2] = re[we + 0], fe[4 * (ie + oe * Ae) + 1] = re[we + 1], fe[4 * (ie + oe * Ae) + 0] = re[we + 2], fe[4 * (ie + oe * Ae) + 3] = re[we + 3];
+        return fe
       },
-      _getImageDataGrey8bits: function(PP, JP, RP, AP, fP, sP, SP, GP, lP) {
-        const wP = RP,
-          IP = PP.width,
-          gP = PP.height;
-        let jP, vP, yP, zP = 0;
-        const pP = new Uint8Array(IP * gP * 4);
-        for (yP = AP; yP !== sP; yP += fP)
-          for (vP = SP; vP !== lP; vP += GP, zP++) jP = wP[zP], pP[4 * (vP + IP * yP) + 0] = jP, pP[4 * (vP + IP * yP) + 1] = jP, pP[4 * (vP + IP * yP) + 2] = jP, pP[4 * (vP + IP * yP) + 3] = 255;
-        return pP
+      _getImageDataGrey8bits: function(ee, Qe, je, le, Me, ae, Re, ne, Ye) {
+        const re = je,
+          oe = ee.width,
+          Ke = ee.height;
+        let ie, Ae, we, fe = 0;
+        const Ne = new Uint8Array(oe * Ke * 4);
+        for (we = le; we !== ae; we += Me)
+          for (Ae = Re; Ae !== Ye; Ae += ne, fe++) ie = re[fe], Ne[4 * (Ae + oe * we) + 0] = ie, Ne[4 * (Ae + oe * we) + 1] = ie, Ne[4 * (Ae + oe * we) + 2] = ie, Ne[4 * (Ae + oe * we) + 3] = 255;
+        return Ne
       },
-      _getImageDataGrey16bits: function(PP, JP, RP, AP, fP, sP, SP, GP, lP) {
-        const wP = RP,
-          IP = PP.width,
-          gP = PP.height;
-        let jP, vP, yP = 0;
-        const zP = new Uint8Array(IP * gP * 4);
-        for (vP = AP; vP !== sP; vP += fP)
-          for (jP = SP; jP !== lP; jP += GP, yP += 2) zP[4 * (jP + IP * vP) + 0] = wP[yP + 0], zP[4 * (jP + IP * vP) + 1] = wP[yP + 0], zP[4 * (jP + IP * vP) + 2] = wP[yP + 0], zP[4 * (jP + IP * vP) + 3] = wP[yP + 1];
-        return zP
+      _getImageDataGrey16bits: function(ee, Qe, je, le, Me, ae, Re, ne, Ye) {
+        const re = je,
+          oe = ee.width,
+          Ke = ee.height;
+        let ie, Ae, we = 0;
+        const fe = new Uint8Array(oe * Ke * 4);
+        for (Ae = le; Ae !== ae; Ae += Me)
+          for (ie = Re; ie !== Ye; ie += ne, we += 2) fe[4 * (ie + oe * Ae) + 0] = re[we + 0], fe[4 * (ie + oe * Ae) + 1] = re[we + 0], fe[4 * (ie + oe * Ae) + 2] = re[we + 0], fe[4 * (ie + oe * Ae) + 3] = re[we + 1];
+        return fe
       }
     };
-    class GP {
+    class ne {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".env not supported in Cube."
       }
-      loadData(PP, JP, RP) {
-        const AP = new Uint8Array(PP.buffer, PP.byteOffset, PP.byteLength),
-          SP = fP(AP);
-        RP(SP.width, SP.height, JP.generateMipMaps, !1, (() => {
-          sP(JP, AP)
+      loadData(ee, Qe, je) {
+        const le = new Uint8Array(ee.buffer, ee.byteOffset, ee.byteLength),
+          Re = Me(le);
+        je(Re.width, Re.height, Qe.generateMipMaps, !1, (() => {
+          ae(Qe, le)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

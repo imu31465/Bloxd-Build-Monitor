@@ -1,181 +1,181 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  6921: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      Howl: () => fP.Howl,
-      Howler: () => fP.Howler,
-      howlerOutput: () => lP,
-      howlerResumed: () => TP,
-      musicOutput: () => ZP,
-      readyAudioContext: () => aP,
-      resumeHowler: () => DP,
-      whenAudioOutput: () => pP
+  6908: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      Howl: () => Me.Howl,
+      Howler: () => Me.Howler,
+      howlerOutput: () => Ye,
+      howlerResumed: () => he,
+      musicOutput: () => ce,
+      readyAudioContext: () => Fe,
+      resumeHowler: () => Se,
+      whenAudioOutput: () => Ne
     });
-    var AP, fP = RP(6930),
-      sP = RP(5610),
-      SP = RP(6333);
-    const GP = fP.Howler,
-      lP = GP;
+    var le, Me = je(6913),
+      ae = je(5582),
+      Re = je(6332);
+    const ne = Me.Howler,
+      Ye = ne;
 
-    function wP() {
-      var PP, JP;
-      if (GP.ctx || !GP.usingWebAudio || "undefined" === typeof AudioContext || !(0, SP.k)()) return;
-      const RP = navigator.audioSession;
-      let AP;
-      "auto" === (null === RP || void 0 === RP ? void 0 : RP.type) && (RP.type = "ambient");
+    function re() {
+      var ee, Qe;
+      if (ne.ctx || !ne.usingWebAudio || "undefined" === typeof AudioContext || !(0, Re.l)()) return;
+      const je = navigator.audioSession;
+      let le;
+      "auto" === (null === je || void 0 === je ? void 0 : je.type) && (je.type = "ambient");
       try {
-        AP = new AudioContext({
+        le = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const fP = AP.createGain();
-      fP.gain.setValueAtTime(GP._muted ? 0 : null !== (PP = GP._volume) && void 0 !== PP ? PP : 1, AP.currentTime), fP.connect(AP.destination), GP.ctx = AP, GP.masterGain = fP, null === (JP = GP._setup) || void 0 === JP || JP.call(GP)
+      const Me = le.createGain();
+      Me.gain.setValueAtTime(ne._muted ? 0 : null !== (ee = ne._volume) && void 0 !== ee ? ee : 1, le.currentTime), Me.connect(le.destination), ne.ctx = le, ne.masterGain = Me, null === (Qe = ne._setup) || void 0 === Qe || Qe.call(ne)
     }
-    GP._mobileUnloaded = !0;
-    const IP = GP.volume.bind(fP.Howler);
-    GP.volume = function() {
-      return wP(), IP(...arguments)
+    ne._mobileUnloaded = !0;
+    const oe = ne.volume.bind(Me.Howler);
+    ne.volume = function() {
+      return re(), oe(...arguments)
     };
-    const gP = GP.mute.bind(fP.Howler);
-    GP.mute = PP => (wP(), gP(PP));
-    const jP = fP.Howl.prototype,
-      vP = jP.init;
-    jP.init = function(PP) {
-      return wP(), vP.call(this, PP)
+    const Ke = ne.mute.bind(Me.Howler);
+    ne.mute = ee => (re(), Ke(ee));
+    const ie = Me.Howl.prototype,
+      Ae = ie.init;
+    ie.init = function(ee) {
+      return re(), Ae.call(this, ee)
     };
-    let yP = [];
-    const zP = GP._setup;
+    let we = [];
+    const fe = ne._setup;
 
-    function pP(PP) {
-      GP.ctx && GP.masterGain ? PP() : yP.push(PP)
+    function Ne(ee) {
+      ne.ctx && ne.masterGain ? ee() : we.push(ee)
     }
 
-    function xP() {
-      for (; GP._html5AudioPool.length < GP.html5PoolSize;) {
-        const PP = new Audio;
-        PP._unlocked = !0, GP._releaseHtml5Audio(PP)
+    function Pe() {
+      for (; ne._html5AudioPool.length < ne.html5PoolSize;) {
+        const ee = new Audio;
+        ee._unlocked = !0, ne._releaseHtml5Audio(ee)
       }
-      for (const JP of GP._howls)
-        if (!JP._webAudio)
-          for (const RP of JP._getSoundIds()) {
-            var PP;
-            const AP = null === (PP = JP._soundById(RP)) || void 0 === PP ? void 0 : PP._node;
-            AP && !AP._unlocked && (AP._unlocked = !0, AP.load())
+      for (const Qe of ne._howls)
+        if (!Qe._webAudio)
+          for (const je of Qe._getSoundIds()) {
+            var ee;
+            const le = null === (ee = Qe._soundById(je)) || void 0 === ee ? void 0 : ee._node;
+            le && !le._unlocked && (le._unlocked = !0, le.load())
           }
     }
-    GP._setup = function() {
-      if (null === zP || void 0 === zP || zP.call(this), GP.ctx && GP.masterGain && yP.length > 0) {
-        const JP = yP;
-        yP = [];
-        for (const RP of JP) try {
-          RP()
-        } catch (PP) {
-          console.error("Audio output waiter failed", PP)
+    ne._setup = function() {
+      if (null === fe || void 0 === fe || fe.call(this), ne.ctx && ne.masterGain && we.length > 0) {
+        const Qe = we;
+        we = [];
+        for (const je of Qe) try {
+          je()
+        } catch (ee) {
+          console.error("Audio output waiter failed", ee)
         }
       }
-    }, (0, SP.k)() && (GP._unlockAudio = () => {
-      const PP = GP.ctx;
-      if (GP._audioUnlocked || !PP) return;
-      GP.autoUnlock = !1;
-      const JP = PP.createBuffer(1, 1, 22050);
-      GP._scratchBuffer = JP;
-      const RP = new AbortController;
-      let AP = "afterPaint";
-      const fP = () => {
-          var AP;
-          if (GP._audioUnlocked) return;
-          null === (AP = GP._autoResume) || void 0 === AP || AP.call(GP);
-          const fP = PP.createBufferSource();
-          fP.buffer = JP, fP.connect(PP.destination), fP.start(0), PP.resume().catch((() => {})), fP.onended = () => {
-            fP.disconnect(0), GP._audioUnlocked = !0, RP.abort();
-            for (const PP of GP._howls) PP._emit("unlock")
+    }, (0, Re.l)() && (ne._unlockAudio = () => {
+      const ee = ne.ctx;
+      if (ne._audioUnlocked || !ee) return;
+      ne.autoUnlock = !1;
+      const Qe = ee.createBuffer(1, 1, 22050);
+      ne._scratchBuffer = Qe;
+      const je = new AbortController;
+      let le = "afterPaint";
+      const Me = () => {
+          var le;
+          if (ne._audioUnlocked) return;
+          null === (le = ne._autoResume) || void 0 === le || le.call(ne);
+          const Me = ee.createBufferSource();
+          Me.buffer = Qe, Me.connect(ee.destination), Me.start(0), ee.resume().catch((() => {})), Me.onended = () => {
+            Me.disconnect(0), ne._audioUnlocked = !0, je.abort();
+            for (const ee of ne._howls) ee._emit("unlock")
           }
         },
-        lP = () => {
-          xP(), fP()
+        Ye = () => {
+          Pe(), Me()
         },
-        wP = JP => {
-          if (xP(), "inTap" === AP) {
-            if ("running" === PP.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), fP()
-          } else "afterPaint" === AP && (AP = "queued", (0, sP.e)(JP.timeStamp, (() => {
-            AP = "inTap", fP()
+        re = Qe => {
+          if (Pe(), "inTap" === le) {
+            if ("running" === ee.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Me()
+          } else "afterPaint" === le && (le = "queued", (0, ae.b)(Qe.timeStamp, (() => {
+            le = "inTap", Me()
           })))
         };
-      for (const sP of ["touchstart", "touchend"]) document.addEventListener(sP, lP, {
+      for (const ae of ["touchstart", "touchend"]) document.addEventListener(ae, Ye, {
         capture: !0,
-        signal: RP.signal
+        signal: je.signal
       });
-      for (const sP of SP.c) document.addEventListener(sP, wP, {
+      for (const ae of Re.e) document.addEventListener(ae, re, {
         capture: !0,
-        signal: RP.signal
+        signal: je.signal
       })
     });
-    let LP = 0;
-    const HP = null === (AP = GP._autoSuspend) || void 0 === AP ? void 0 : AP.bind(fP.Howler);
+    let me = 0;
+    const pe = null === (le = ne._autoSuspend) || void 0 === le ? void 0 : le.bind(Me.Howler);
 
-    function ZP() {
-      aP();
+    function ce() {
+      Fe();
       const {
-        ctx: PP,
-        masterGain: JP
-      } = GP;
-      return PP && JP ? {
-        ctx: PP,
-        destination: JP,
-        holdAwake: PP => {
-          var JP, RP;
-          (LP += PP ? 1 : -1, PP) ? null === (JP = GP._autoResume) || void 0 === JP || JP.call(GP): null === (RP = GP._autoSuspend) || void 0 === RP || RP.call(GP)
+        ctx: ee,
+        masterGain: Qe
+      } = ne;
+      return ee && Qe ? {
+        ctx: ee,
+        destination: Qe,
+        holdAwake: ee => {
+          var Qe, je;
+          (me += ee ? 1 : -1, ee) ? null === (Qe = ne._autoResume) || void 0 === Qe || Qe.call(ne): null === (je = ne._autoSuspend) || void 0 === je || je.call(ne)
         },
         sleep: () => {
-          var JP;
-          if (LP > 0 || "suspending" === GP.state || "running" !== PP.state) return;
-          nP(), null === (JP = GP._autoSuspend) || void 0 === JP || JP.call(GP);
-          const RP = GP._suspendTimer;
-          if (null === RP || void 0 === RP) return;
-          clearTimeout(RP), GP._suspendTimer = null, GP.state = "suspending";
-          const AP = () => {
-            var PP, JP;
-            (GP.state = "suspended", GP._resumeAfterSuspend) && (delete GP._resumeAfterSuspend, null === (PP = GP._autoResume) || void 0 === PP || PP.call(GP), null === (JP = GP._autoSuspend) || void 0 === JP || JP.call(GP))
+          var Qe;
+          if (me > 0 || "suspending" === ne.state || "running" !== ee.state) return;
+          ve(), null === (Qe = ne._autoSuspend) || void 0 === Qe || Qe.call(ne);
+          const je = ne._suspendTimer;
+          if (null === je || void 0 === je) return;
+          clearTimeout(je), ne._suspendTimer = null, ne.state = "suspending";
+          const le = () => {
+            var ee, Qe;
+            (ne.state = "suspended", ne._resumeAfterSuspend) && (delete ne._resumeAfterSuspend, null === (ee = ne._autoResume) || void 0 === ee || ee.call(ne), null === (Qe = ne._autoSuspend) || void 0 === Qe || Qe.call(ne))
           };
-          PP.suspend().then(AP, AP)
+          ee.suspend().then(le, le)
         },
-        wake: DP
+        wake: Se
       } : null
     }
 
-    function nP() {
-      GP._suspendTimer && (clearTimeout(GP._suspendTimer), GP._suspendTimer = null)
+    function ve() {
+      ne._suspendTimer && (clearTimeout(ne._suspendTimer), ne._suspendTimer = null)
     }
 
-    function DP() {
-      const PP = GP.ctx;
-      if (PP && "running" !== PP.state) {
-        if ("suspending" === GP.state) return GP._resumeAfterSuspend = !0, void PP.resume().catch((() => {}));
-        nP(), PP.resume().then(hP, (() => {}))
+    function Se() {
+      const ee = ne.ctx;
+      if (ee && "running" !== ee.state) {
+        if ("suspending" === ne.state) return ne._resumeAfterSuspend = !0, void ee.resume().catch((() => {}));
+        ve(), ee.resume().then(Ge, (() => {}))
       }
     }
 
-    function TP() {
-      "suspending" !== GP.state ? hP() : GP._resumeAfterSuspend = !0
+    function he() {
+      "suspending" !== ne.state ? Ge() : ne._resumeAfterSuspend = !0
     }
 
-    function hP() {
-      var PP;
-      GP.state = "running";
-      for (const JP of GP._howls) JP._emit("resume");
-      null === (PP = GP._autoSuspend) || void 0 === PP || PP.call(GP)
+    function Ge() {
+      var ee;
+      ne.state = "running";
+      for (const Qe of ne._howls) Qe._emit("resume");
+      null === (ee = ne._autoSuspend) || void 0 === ee || ee.call(ne)
     }
 
-    function aP() {
-      var PP;
-      (GP.volume(), GP.ctx && GP.autoUnlock) && (null === (PP = GP._unlockAudio) || void 0 === PP || PP.call(GP))
+    function Fe() {
+      var ee;
+      (ne.volume(), ne.ctx && ne.autoUnlock) && (null === (ee = ne._unlockAudio) || void 0 === ee || ee.call(ne))
     }
-    HP && (GP._autoSuspend = () => LP > 0 ? fP.Howler : HP())
+    pe && (ne._autoSuspend = () => me > 0 ? Me.Howler : pe())
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

@@ -1,36 +1,36 @@
 export const id = 229;
 export const ids = [229];
 export const modules = {
-  36869: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      FORMER_BLOCK_IMAGE_NAMES: () => AP.c,
-      textureAnimationData: () => fP.s,
-      textureNameToIndex: () => fP.v
+  36881: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      FORMER_BLOCK_IMAGE_NAMES: () => le.b,
+      textureAnimationData: () => Me.w,
+      textureNameToIndex: () => Me.y
     });
-    var AP = RP(36872),
-      fP = RP(11649)
+    var le = je(36885),
+      Me = je(11649)
   },
-  11763: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => fP,
-      i: () => sP
+  11753: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me,
+      f: () => ae
     });
-    var AP = RP(11693);
-    const fP = "Air",
-      sP = Object.freeze(new AP.f(fP, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var le = je(11682);
+    const Me = "Air",
+      ae = Object.freeze(new le.d(Me, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  36872: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => AP,
-      f: () => fP
+  36885: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => le,
+      d: () => Me
     });
-    const AP = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((PP => [PP, `${PP}_block`])));
+    const le = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((ee => [ee, `${ee}_block`])));
 
-    function fP(PP) {
-      var JP;
-      return null !== (JP = AP.get(PP)) && void 0 !== JP ? JP : PP
+    function Me(ee) {
+      var Qe;
+      return null !== (Qe = le.get(ee)) && void 0 !== Qe ? Qe : ee
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

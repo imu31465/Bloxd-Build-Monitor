@@ -1,249 +1,249 @@
 export const id = 654;
 export const ids = [654];
 export const modules = {
-  57170: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      CharacterPreview: () => xP
+  56896: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      CharacterPreview: () => Pe
     });
-    var AP = RP(71),
-      fP = RP(4940),
-      sP = RP(795),
-      SP = RP(4154),
-      GP = RP(37190),
-      lP = RP(37184),
-      wP = RP(4890),
-      IP = RP(4500),
-      gP = RP(1556),
-      jP = RP(1536);
+    var le = je(69),
+      Me = je(4941),
+      ae = je(767),
+      Re = je(4140),
+      ne = je(37185),
+      Ye = je(37179),
+      re = je(4917),
+      oe = je(4476),
+      Ke = je(1539),
+      ie = je(1515);
 
-    function vP(PP, JP, RP) {
+    function Ae(ee, Qe, je) {
       let {
-        framing: AP,
-        owner: fP
-      } = RP;
+        framing: le,
+        owner: Me
+      } = je;
       try {
-        (0, gP.logClientErrorFromEveryPage)(JP, {
+        (0, Ke.logClientErrorFromEveryPage)(Qe, {
           site: "characterPreview",
-          step: PP,
-          framing: AP,
-          owner: fP,
-          client: lP.i.client()
+          step: ee,
+          framing: le,
+          owner: Me,
+          client: Ye.f.client()
         })
-      } catch (sP) {
-        console.warn("Failed to log the character preview's failure", sP)
+      } catch (ae) {
+        console.warn("Failed to log the character preview's failure", ae)
       }
     }
-    let yP = null;
-    const zP = [],
-      pP = .6 * Math.PI,
-      xP = (0, AP.memo)((0, AP.forwardRef)((function(PP, JP) {
+    let we = null;
+    const fe = [],
+      Ne = .6 * Math.PI,
+      Pe = (0, le.memo)((0, le.forwardRef)((function(ee, Qe) {
         let {
-          onReady: RP,
-          onDrawn: gP,
-          onSetupFailed: xP,
-          owner: LP = "other",
-          framing: HP = "player",
-          forcedCosmetics: ZP,
-          JG: nP,
-          emotePlaySeq: DP,
-          turntableFromYaw: TP = null,
-          nametag: hP
-        } = PP;
-        const aP = (0, AP.useRef)(null),
+          onReady: je,
+          onDrawn: Ke,
+          onSetupFailed: Pe,
+          owner: me = "other",
+          framing: pe = "player",
+          forcedCosmetics: ce,
+          sR: ve,
+          emotePlaySeq: Se,
+          turntableFromYaw: he = null,
+          nametag: Ge
+        } = ee;
+        const Fe = (0, le.useRef)(null),
           {
-            width: YP,
-            height: iP
-          } = (0, fP.b)(aP),
-          WP = (0, AP.useRef)({
-            width: YP,
-            height: iP
+            width: ge,
+            height: te
+          } = (0, Me.e)(Fe),
+          Be = (0, le.useRef)({
+            width: ge,
+            height: te
           });
-        WP.current = {
-          width: YP,
-          height: iP
+        Be.current = {
+          width: ge,
+          height: te
         };
-        const mP = (0, AP.useRef)(null),
-          OP = (0, AP.useRef)({}),
-          rP = (0, AP.useRef)({}),
-          [XP, oP] = (0, AP.useState)(!1),
-          NP = (0, AP.useRef)(RP);
-        NP.current = RP;
-        const cP = (0, AP.useRef)(gP);
-        cP.current = gP;
-        const FP = (0, AP.useRef)(xP);
-        FP.current = xP;
-        const kP = (0, AP.useRef)(null),
-          qP = (0, AP.useRef)(!1),
-          eP = (0, AP.useRef)(hP);
-        eP.current = hP;
-        const dP = (0, AP.useRef)(0),
-          KP = (0, AP.useRef)(!1),
-          BP = (0, AP.useRef)({
-            framing: HP,
-            owner: LP
+        const ze = (0, le.useRef)(null),
+          Le = (0, le.useRef)({}),
+          Te = (0, le.useRef)({}),
+          [Ue, qe] = (0, le.useState)(!1),
+          Je = (0, le.useRef)(je);
+        Je.current = je;
+        const We = (0, le.useRef)(Ke);
+        We.current = Ke;
+        const Ce = (0, le.useRef)(Pe);
+        Ce.current = Pe;
+        const ye = (0, le.useRef)(null),
+          Ie = (0, le.useRef)(!1),
+          He = (0, le.useRef)(Ge);
+        He.current = Ge;
+        const se = (0, le.useRef)(0),
+          be = (0, le.useRef)(!1),
+          de = (0, le.useRef)({
+            framing: pe,
+            owner: me
           }),
-          QP = (0, AP.useCallback)((() => {
-            const PP = mP.current;
-            if (!PP || !cP.current || qP.current || !KP.current) return;
-            const JP = {};
-            kP.current = JP, queueMicrotask((() => {
-              if (kP.current !== JP) return;
-              const RP = Promise.all(sP.p.map((JP => PP.untilDrawn(JP)))).then((() => !0), (JP => (console.error("Failed to draw the character preview", JP), mP.current === PP && PP.isReady() && vP("draw", JP, BP.current), !1))),
-                AP = new Promise((PP => {
+          ke = (0, le.useCallback)((() => {
+            const ee = ze.current;
+            if (!ee || !We.current || Ie.current || !be.current) return;
+            const Qe = {};
+            ye.current = Qe, queueMicrotask((() => {
+              if (ye.current !== Qe) return;
+              const je = Promise.all(ae.v.map((Qe => ee.untilDrawn(Qe)))).then((() => !0), (Qe => (console.error("Failed to draw the character preview", Qe), ze.current === ee && ee.isReady() && Ae("draw", Qe, de.current), !1))),
+                le = new Promise((ee => {
                   setTimeout((() => {
-                    PP(!1)
+                    ee(!1)
                   }), 1e4)
                 }));
-              Promise.race([RP, AP]).then((RP => {
-                const AP = cP.current;
-                mP.current === PP && kP.current === JP && !qP.current && AP && (qP.current = !0, AP(RP))
+              Promise.race([je, le]).then((je => {
+                const le = We.current;
+                ze.current === ee && ye.current === Qe && !Ie.current && le && (Ie.current = !0, le(je))
               }))
             }))
           }), []);
-        return (0, AP.useImperativeHandle)(JP, (() => {
-          const PP = (PP, JP) => {
-            var RP;
-            (OP.current[PP] = JP, null !== ZP && void 0 !== ZP && ZP[PP]) || (null === (RP = mP.current) || void 0 === RP || RP.setCosmetic(PP, JP), QP())
+        return (0, le.useImperativeHandle)(Qe, (() => {
+          const ee = (ee, Qe) => {
+            var je;
+            (Le.current[ee] = Qe, null !== ce && void 0 !== ce && ce[ee]) || (null === (je = ze.current) || void 0 === je || je.setCosmetic(ee, Qe), ke())
           };
           return {
-            updateCosmetic: PP,
-            setAllCosmetics(JP) {
-              for (const AP of sP.p) {
-                var RP;
-                PP(AP, null !== (RP = JP[AP]) && void 0 !== RP ? RP : (0, SP.b)(AP))
+            updateCosmetic: ee,
+            setAllCosmetics(Qe) {
+              for (const le of ae.v) {
+                var je;
+                ee(le, null !== (je = Qe[le]) && void 0 !== je ? je : (0, Re.d)(le))
               }
             },
             isReady() {
-              var PP, JP;
-              return null !== (PP = null === (JP = mP.current) || void 0 === JP ? void 0 : JP.isReady()) && void 0 !== PP && PP
+              var ee, Qe;
+              return null !== (ee = null === (Qe = ze.current) || void 0 === Qe ? void 0 : Qe.isReady()) && void 0 !== ee && ee
             },
             resetCamera() {
-              var PP;
-              null === (PP = mP.current) || void 0 === PP || PP.resetCamera()
+              var ee;
+              null === (ee = ze.current) || void 0 === ee || ee.resetCamera()
             },
-            setOrbit(PP) {
-              var JP;
-              null === (JP = mP.current) || void 0 === JP || JP.setOrbit(PP)
+            setOrbit(ee) {
+              var Qe;
+              null === (Qe = ze.current) || void 0 === Qe || Qe.setOrbit(ee)
             },
-            turnCamera(PP) {
-              var JP;
-              const RP = GP.d[HP];
-              null === (JP = mP.current) || void 0 === JP || JP.setOrbit({
-                ...RP,
-                yaw: RP.yaw + PP
+            turnCamera(ee) {
+              var Qe;
+              const je = ne.d[pe];
+              null === (Qe = ze.current) || void 0 === Qe || Qe.setOrbit({
+                ...je,
+                yaw: je.yaw + ee
               })
             },
-            async ensureReadyForCapture(PP) {
-              var JP;
-              await (null === (JP = mP.current) || void 0 === JP ? void 0 : JP.untilDrawn(PP))
+            async ensureReadyForCapture(ee) {
+              var Qe;
+              await (null === (Qe = ze.current) || void 0 === Qe ? void 0 : Qe.untilDrawn(ee))
             },
             getDevTools() {
-              var PP;
-              return null !== (PP = mP.current) && void 0 !== PP && PP.isReady() ? mP.current.dev : null
+              var ee;
+              return null !== (ee = ze.current) && void 0 !== ee && ee.isReady() ? ze.current.dev : null
             },
             hideNametag() {
-              var PP;
-              return dP.current++, null === (PP = mP.current) || void 0 === PP || PP.setNametag(null), () => {
-                var PP, JP;
-                (dP.current--, 0 === dP.current) && (null === (PP = mP.current) || void 0 === PP || PP.setNametag(null !== (JP = eP.current) && void 0 !== JP ? JP : null))
+              var ee;
+              return se.current++, null === (ee = ze.current) || void 0 === ee || ee.setNametag(null), () => {
+                var ee, Qe;
+                (se.current--, 0 === se.current) && (null === (ee = ze.current) || void 0 === ee || ee.setNametag(null !== (Qe = He.current) && void 0 !== Qe ? Qe : null))
               }
             }
           }
-        }), [ZP, HP, QP]), (0, AP.useEffect)((() => {
-          const PP = wP.d.register(LP);
-          let JP = !0;
-          const RP = PP => {
-            const RP = mP.current,
-              AP = lP.i.openCharacter(aP.current, HP);
-            if (mP.current = AP, yP = AP, RP) {
-              RP.close();
+        }), [ce, pe, ke]), (0, le.useEffect)((() => {
+          const ee = re.b.register(me);
+          let Qe = !0;
+          const je = ee => {
+            const je = ze.current,
+              le = Ye.f.openCharacter(Fe.current, pe);
+            if (ze.current = le, we = le, je) {
+              je.close();
               const {
-                width: PP,
-                height: JP
-              } = WP.current;
-              PP > 0 && JP > 0 && AP.resize(PP, JP)
+                width: ee,
+                height: Qe
+              } = Be.current;
+              ee > 0 && Qe > 0 && le.resize(ee, Qe)
             }
-            rP.current = {}, oP(!1), AP.ready.then((() => {
-              if (JP && mP.current === AP)
-                if (oP(!0), PP) {
-                  AP.resetCamera();
-                  for (const PP of sP.p) {
-                    var RP;
-                    AP.setCosmetic(PP, null !== (RP = OP.current[PP]) && void 0 !== RP ? RP : (0, SP.b)(PP))
+            Te.current = {}, qe(!1), le.ready.then((() => {
+              if (Qe && ze.current === le)
+                if (qe(!0), ee) {
+                  le.resetCamera();
+                  for (const ee of ae.v) {
+                    var je;
+                    le.setCosmetic(ee, null !== (je = Le.current[ee]) && void 0 !== je ? je : (0, Re.d)(ee))
                   }
-                } else NP.current()
-            })).catch((PP => {
-              var RP;
-              (console.error("Failed to set up the character preview", PP), JP && mP.current === AP) && (vP("setup", PP, BP.current), null === (RP = FP.current) || void 0 === RP || RP.call(FP))
+                } else Je.current()
+            })).catch((ee => {
+              var je;
+              (console.error("Failed to set up the character preview", ee), Qe && ze.current === le) && (Ae("setup", ee, de.current), null === (je = Ce.current) || void 0 === je || je.call(Ce))
             }))
           };
-          RP(!1);
-          const AP = {
+          je(!1);
+          const le = {
             reopen: () => {
-              RP(!0)
+              je(!0)
             }
           };
-          return zP.push(AP), () => {
-            JP = !1, PP();
-            const RP = mP.current;
-            yP === RP && (RP.resetCamera(), yP = null), RP.close(), mP.current = null;
-            const fP = zP.indexOf(AP);
-            if (zP.splice(fP, 1), fP === zP.length && fP > 0) {
-              const PP = zP[fP - 1];
+          return fe.push(le), () => {
+            Qe = !1, ee();
+            const je = ze.current;
+            we === je && (je.resetCamera(), we = null), je.close(), ze.current = null;
+            const Me = fe.indexOf(le);
+            if (fe.splice(Me, 1), Me === fe.length && Me > 0) {
+              const ee = fe[Me - 1];
               queueMicrotask((() => {
-                zP.at(-1) === PP && null === yP && lP.i.sharesCharacter() && PP.reopen()
+                fe.at(-1) === ee && null === we && Ye.f.sharesCharacter() && ee.reopen()
               }))
             }
           }
-        }), []), (0, AP.useEffect)((() => {
-          YP <= 0 || iP <= 0 || mP.current.resize(YP, iP)
-        }), [YP, iP]), (0, AP.useEffect)((() => {
-          if (!XP) return;
-          const PP = rP.current;
-          for (const JP of sP.p) {
-            const RP = null === ZP || void 0 === ZP ? void 0 : ZP[JP],
-              AP = PP[JP];
-            RP && RP !== AP ? mP.current.setCosmetic(JP, RP) : !RP && AP && OP.current[JP] && mP.current.setCosmetic(JP, OP.current[JP])
+        }), []), (0, le.useEffect)((() => {
+          ge <= 0 || te <= 0 || ze.current.resize(ge, te)
+        }), [ge, te]), (0, le.useEffect)((() => {
+          if (!Ue) return;
+          const ee = Te.current;
+          for (const Qe of ae.v) {
+            const je = null === ce || void 0 === ce ? void 0 : ce[Qe],
+              le = ee[Qe];
+            je && je !== le ? ze.current.setCosmetic(Qe, je) : !je && le && Le.current[Qe] && ze.current.setCosmetic(Qe, Le.current[Qe])
           }
-          rP.current = {
-            ...ZP
-          }, KP.current = !0, QP()
-        }), [ZP, XP, QP]), (0, AP.useEffect)((() => {
-          XP && mP.current.playEmote(null !== nP && void 0 !== nP ? nP : null)
-        }), [nP, DP, XP]), (0, AP.useEffect)((() => {
-          XP && 0 === dP.current && mP.current.setNametag(null !== hP && void 0 !== hP ? hP : null)
-        }), [hP, XP]), (0, AP.useEffect)((() => {
-          if (!XP || null === TP) return;
-          const PP = mP.current,
+          Te.current = {
+            ...ce
+          }, be.current = !0, ke()
+        }), [ce, Ue, ke]), (0, le.useEffect)((() => {
+          Ue && ze.current.playEmote(null !== ve && void 0 !== ve ? ve : null)
+        }), [ve, Se, Ue]), (0, le.useEffect)((() => {
+          Ue && 0 === se.current && ze.current.setNametag(null !== Ge && void 0 !== Ge ? Ge : null)
+        }), [Ge, Ue]), (0, le.useEffect)((() => {
+          if (!Ue || null === he) return;
+          const ee = ze.current,
             {
-              pitch: JP,
-              radius: RP
-            } = GP.d[HP];
-          if ((0, IP.b)()) return PP.setOrbit({
-            yaw: TP + pP,
-            pitch: JP,
-            radius: RP
+              pitch: Qe,
+              radius: je
+            } = ne.d[pe];
+          if ((0, oe.b)()) return ee.setOrbit({
+            yaw: he + Ne,
+            pitch: Qe,
+            radius: je
           }), () => {
-            yP === PP && PP.resetCamera()
+            we === ee && ee.resetCamera()
           };
-          const AP = performance.now();
-          let fP = 0;
-          const sP = SP => {
-            mP.current === PP && (PP.setOrbit({
-              yaw: TP + (SP - AP) / 6e3 * 2 * Math.PI,
-              pitch: JP,
-              radius: RP
-            }), fP = requestAnimationFrame(sP))
+          const le = performance.now();
+          let Me = 0;
+          const ae = Re => {
+            ze.current === ee && (ee.setOrbit({
+              yaw: he + (Re - le) / 6e3 * 2 * Math.PI,
+              pitch: Qe,
+              radius: je
+            }), Me = requestAnimationFrame(ae))
           };
-          return fP = requestAnimationFrame(sP), () => {
-            cancelAnimationFrame(fP), yP === PP && PP.resetCamera()
+          return Me = requestAnimationFrame(ae), () => {
+            cancelAnimationFrame(Me), we === ee && ee.resetCamera()
           }
-        }), [XP, TP]), (0, jP.jsx)("div", {
+        }), [Ue, he]), (0, ie.jsx)("div", {
           className: "CharCustomisationPreview",
-          ref: aP
+          ref: Fe
         })
       })))
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

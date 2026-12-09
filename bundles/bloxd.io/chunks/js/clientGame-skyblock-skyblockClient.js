@@ -1,370 +1,370 @@
 export const id = 33;
 export const ids = [33];
 export const modules = {
-  6897: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => pP,
-      g: () => xP
+  6884: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => Ne,
+      c: () => Pe
     });
-    var AP = RP(1337),
-      fP = RP.n(AP),
-      sP = RP(71),
-      SP = RP(1442),
-      GP = RP(6900),
-      lP = RP(2359),
-      wP = RP(3867),
-      IP = RP(6908),
-      gP = RP(1536);
-    const jP = new WeakMap;
-    let vP = 0;
+    var le = je(1315),
+      Me = je.n(le),
+      ae = je(69),
+      Re = je(1412),
+      ne = je(6889),
+      Ye = je(2320),
+      re = je(3888),
+      oe = je(6892),
+      Ke = je(1515);
+    const ie = new WeakMap;
+    let Ae = 0;
 
-    function yP(PP) {
-      let JP = jP.get(PP);
-      return void 0 === JP && (JP = vP++, jP.set(PP, JP)), JP
+    function we(ee) {
+      let Qe = ie.get(ee);
+      return void 0 === Qe && (Qe = Ae++, ie.set(ee, Qe)), Qe
     }
 
-    function zP(PP) {
+    function fe(ee) {
       let {
-        piece: JP
-      } = PP;
-      return "space" === JP.kind ? (0, gP.jsx)(gP.Fragment, {
-        children: JP.text
-      }) : (0, gP.jsx)("span", {
+        piece: Qe
+      } = ee;
+      return "space" === Qe.kind ? (0, Ke.jsx)(Ke.Fragment, {
+        children: Qe.text
+      }) : (0, Ke.jsx)("span", {
         className: "DialogueWord",
         style: {
-          "--word-delay": `${JP.delayMs}ms`
+          "--word-delay": `${Qe.delayMs}ms`
         },
-        children: (0, gP.jsx)(GP.c, {
-          text: "icon" === JP.kind ? `[[${JP.icon}]]` : JP.text
+        children: (0, Ke.jsx)(ne.e, {
+          text: "icon" === Qe.kind ? `[[${Qe.icon}]]` : Qe.text
         })
       })
     }
 
-    function pP(PP) {
+    function Ne(ee) {
       let {
-        display: JP
-      } = PP;
+        display: Qe
+      } = ee;
       const {
-        selectedLanguage: RP
-      } = (0, SP.A)(), AP = (0, sP.useMemo)((() => (0, IP.e)((0, IP.i)(JP).plan.pieces)), [JP, RP.code]);
-      return (0, gP.jsxs)("div", {
-        className: fP()("Dialogue", {
-          DialogueAnimateIn: !1 !== JP.animateIn
+        selectedLanguage: je
+      } = (0, Re.F)(), le = (0, ae.useMemo)((() => (0, oe.b)((0, oe.c)(Qe).plan.pieces)), [Qe, je.code]);
+      return (0, Ke.jsxs)("div", {
+        className: Me()("Dialogue", {
+          DialogueAnimateIn: !1 !== Qe.animateIn
         }),
-        children: [JP.speakerName && (0, gP.jsx)(lP.d, {
-          text: JP.speakerName,
+        children: [Qe.speakerName && (0, Ke.jsx)(Ye.e, {
+          text: Qe.speakerName,
           className: "DialogueSpeaker"
-        }), (0, gP.jsx)("p", {
+        }), (0, Ke.jsx)("p", {
           className: "DialogueLine",
-          children: AP.map(((PP, JP) => 1 === PP.length && "space" === PP[0].kind ? PP[0].text : (0, gP.jsx)("span", {
+          children: le.map(((ee, Qe) => 1 === ee.length && "space" === ee[0].kind ? ee[0].text : (0, Ke.jsx)("span", {
             className: "DialogueGlue",
-            children: PP.map(((PP, JP) => (0, gP.jsx)(zP, {
-              piece: PP
-            }, JP)))
-          }, JP)))
+            children: ee.map(((ee, Qe) => (0, Ke.jsx)(fe, {
+              piece: ee
+            }, Qe)))
+          }, Qe)))
         })]
       })
     }
-    const xP = (0, sP.memo)((function() {
-      const PP = (0, wP.j)("dialogue");
-      return (0, gP.jsx)("div", {
+    const Pe = (0, ae.memo)((function() {
+      const ee = (0, re.k)("dialogue");
+      return (0, Ke.jsx)("div", {
         className: "DialogueAnchor",
         "data-camera-keeper": "",
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: PP && (0, gP.jsx)(pP, {
-          display: PP
-        }, yP(PP))
+        children: ee && (0, Ke.jsx)(Ne, {
+          display: ee
+        }, we(ee))
       })
     }))
   },
-  6900: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => GP
+  6889: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ne
     });
-    var AP = RP(71),
-      fP = RP(445),
-      sP = RP(2537),
-      SP = RP(1536);
+    var le = je(69),
+      Me = je(439),
+      ae = je(2516),
+      Re = je(1515);
 
-    function GP(PP) {
+    function ne(ee) {
       let {
-        text: JP
-      } = PP;
-      const RP = [];
-      let GP = "";
-      return (0, fP.nc)(JP).forEach(((PP, JP) => {
-        if ("string" === typeof PP || !(0, sP.h)(PP.icon)) return void(GP += "string" === typeof PP ? PP : PP.icon);
-        const fP = Math.max(0, GP.trimEnd().search(/\S{1,12}$/));
-        RP.push((0, SP.jsxs)(AP.Fragment, {
-          children: [GP.slice(0, fP), (0, SP.jsxs)("span", {
+        text: Qe
+      } = ee;
+      const je = [];
+      let ne = "";
+      return (0, Me.ec)(Qe).forEach(((ee, Qe) => {
+        if ("string" === typeof ee || !(0, ae.g)(ee.icon)) return void(ne += "string" === typeof ee ? ee : ee.icon);
+        const Me = Math.max(0, ne.trimEnd().search(/\S{1,12}$/));
+        je.push((0, Re.jsxs)(le.Fragment, {
+          children: [ne.slice(0, Me), (0, Re.jsxs)("span", {
             className: "InlineIconTextGlue",
-            children: [GP.slice(fP), (0, SP.jsx)("span", {
+            children: [ne.slice(Me), (0, Re.jsx)("span", {
               className: "InlineIconTextIcon",
               role: "img",
-              "aria-label": PP.icon,
-              children: (0, SP.jsx)(sP.d, {
-                itemName: PP.icon,
+              "aria-label": ee.icon,
+              children: (0, Re.jsx)(ae.c, {
+                itemName: ee.icon,
                 amount: 0
               })
             })]
           })]
-        }, JP)), GP = ""
-      })), RP.push(GP), (0, SP.jsx)(SP.Fragment, {
-        children: RP
+        }, Qe)), ne = ""
+      })), je.push(ne), (0, Re.jsx)(Re.Fragment, {
+        children: je
       })
     }
   },
-  37095: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => sP
+  37090: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ae
     });
-    var AP = RP(6171),
-      fP = RP(6177);
+    var le = je(6156),
+      Me = je(6160);
 
-    function sP(PP) {
+    function ae(ee) {
       let {
-        children: JP,
-        showing: RP,
-        globallyUniqueKey: sP,
-        alwaysMountChildren: SP = !1,
-        doGameplayStartStopOnShow: GP = !0,
-        keepsMovement: lP = !1
-      } = PP;
-      return (0, fP.e)(!0, RP, sP, lP), (0, AP.c)(GP, RP), RP || SP ? JP : null
+        children: Qe,
+        showing: je,
+        globallyUniqueKey: ae,
+        alwaysMountChildren: Re = !1,
+        doGameplayStartStopOnShow: ne = !0,
+        keepsMovement: Ye = !1
+      } = ee;
+      return (0, Me.b)(!0, je, ae, Ye), (0, le.d)(ne, je), je || Re ? Qe : null
     }
   },
-  6908: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => oP,
-      i: () => XP
+  6892: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => qe,
+      c: () => Ue
     });
-    var AP = RP(6917),
-      fP = RP(445);
-    const sP = 120,
-      SP = 260,
-      GP = 1.15,
-      lP = 1.2,
-      wP = 2,
-      IP = 1.08,
-      gP = .8,
-      jP = .95,
-      vP = 8,
-      yP = "[\"')\\]\u300d\u300f\uff09]*",
-      zP = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${yP}$`),
-      pP = new RegExp(`[?\uff1f]${yP}$`),
-      xP = new RegExp(`[!\uff01]${yP}$`),
-      LP = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      HP = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      ZP = new RegExp(`[${HP}]`),
-      nP = new RegExp(`[${HP}]|[^${HP}]+`, "g"),
-      DP = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var le = je(6896),
+      Me = je(439);
+    const ae = 120,
+      Re = 260,
+      ne = 1.15,
+      Ye = 1.2,
+      re = 2,
+      oe = 1.08,
+      Ke = .8,
+      ie = .95,
+      Ae = 8,
+      we = "[\"')\\]\u300d\u300f\uff09]*",
+      fe = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${we}$`),
+      Ne = new RegExp(`[?\uff1f]${we}$`),
+      Pe = new RegExp(`[!\uff01]${we}$`),
+      me = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      pe = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      ce = new RegExp(`[${pe}]`),
+      ve = new RegExp(`[${pe}]|[^${pe}]+`, "g"),
+      Se = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function TP(PP) {
-      let JP = 2166136261;
-      for (let RP = 0; RP < PP.length; RP++) JP ^= PP.charCodeAt(RP), JP = Math.imul(JP, 16777619);
-      return (JP >>> 0) / 4294967295 * 2 - 1
+    function he(ee) {
+      let Qe = 2166136261;
+      for (let je = 0; je < ee.length; je++) Qe ^= ee.charCodeAt(je), Qe = Math.imul(Qe, 16777619);
+      return (Qe >>> 0) / 4294967295 * 2 - 1
     }
 
-    function hP(PP) {
-      var JP;
-      if (ZP.test(PP)) return 1;
-      const RP = PP.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        AP = RP.replace(/[^0-9]/g, "");
-      if (AP.length > 0 && !/\p{L}/u.test(RP)) return Math.min(AP.length, 4);
-      const fP = null !== (JP = RP.match(DP)) && void 0 !== JP ? JP : [];
-      if (0 === fP.length) {
-        var sP, SP;
-        const PP = null !== (sP = null === (SP = RP.match(/\p{L}/gu)) || void 0 === SP ? void 0 : SP.length) && void 0 !== sP ? sP : 0;
-        return 0 === PP ? 0 : Math.min(Math.max(1, Math.round(PP / 2.5)), vP)
+    function Ge(ee) {
+      var Qe;
+      if (ce.test(ee)) return 1;
+      const je = ee.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        le = je.replace(/[^0-9]/g, "");
+      if (le.length > 0 && !/\p{L}/u.test(je)) return Math.min(le.length, 4);
+      const Me = null !== (Qe = je.match(Se)) && void 0 !== Qe ? Qe : [];
+      if (0 === Me.length) {
+        var ae, Re;
+        const ee = null !== (ae = null === (Re = je.match(/\p{L}/gu)) || void 0 === Re ? void 0 : Re.length) && void 0 !== ae ? ae : 0;
+        return 0 === ee ? 0 : Math.min(Math.max(1, Math.round(ee / 2.5)), Ae)
       }
-      const GP = RP.replace(/[^\p{L}]/gu, ""),
-        lP = fP.length > 1 && "e" === fP.at(-1) && GP.endsWith("e") && !GP.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(PP.replace(/[^\p{L}]/gu, ""));
-      return Math.min(fP.length - (lP ? 1 : 0), vP)
+      const ne = je.replace(/[^\p{L}]/gu, ""),
+        Ye = Me.length > 1 && "e" === Me.at(-1) && ne.endsWith("e") && !ne.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(ee.replace(/[^\p{L}]/gu, ""));
+      return Math.min(Me.length - (Ye ? 1 : 0), Ae)
     }
 
-    function aP(PP) {
-      return PP.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function Fe(ee) {
+      return ee.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function YP(PP) {
-      const JP = PP.replace(/[^\p{L}]/gu, "");
-      return JP.length >= 2 && JP === JP.toUpperCase() && JP !== JP.toLowerCase()
+    function ge(ee) {
+      const Qe = ee.replace(/[^\p{L}]/gu, "");
+      return Qe.length >= 2 && Qe === Qe.toUpperCase() && Qe !== Qe.toLowerCase()
     }
 
-    function iP(PP, JP) {
-      var RP;
-      const vP = JP && (0, AP.i)(JP),
-        yP = null !== (RP = null === vP || void 0 === vP ? void 0 : vP.syllableMs) && void 0 !== RP ? RP : AP.c,
-        HP = function(PP) {
-          const JP = [];
-          for (const AP of (0, fP.nc)(PP))
-            if ("string" === typeof AP)
-              for (const PP of AP.split(/(\s+)/)) {
-                if ("" === PP) continue;
-                if (/^\s+$/.test(PP)) {
-                  JP.push({
+    function te(ee, Qe) {
+      var je;
+      const Ae = Qe && (0, le.k)(Qe),
+        we = null !== (je = null === Ae || void 0 === Ae ? void 0 : Ae.syllableMs) && void 0 !== je ? je : le.e,
+        pe = function(ee) {
+          const Qe = [];
+          for (const le of (0, Me.ec)(ee))
+            if ("string" === typeof le)
+              for (const ee of le.split(/(\s+)/)) {
+                if ("" === ee) continue;
+                if (/^\s+$/.test(ee)) {
+                  Qe.push({
                     kind: "space",
-                    text: PP
+                    text: ee
                   });
                   continue
                 }
-                if (!ZP.test(PP)) {
-                  JP.push({
+                if (!ce.test(ee)) {
+                  Qe.push({
                     kind: "word",
-                    text: PP,
+                    text: ee,
                     delayMs: 0
                   });
                   continue
                 }
-                let AP = !0;
-                for (const fP of null !== (RP = PP.match(nP)) && void 0 !== RP ? RP : []) {
-                  var RP;
-                  const PP = JP.at(-1);
-                  AP || "word" !== (null === PP || void 0 === PP ? void 0 : PP.kind) || ZP.test(fP) || /[\p{L}\p{N}]/u.test(fP) ? (AP || JP.push({
+                let le = !0;
+                for (const Me of null !== (je = ee.match(ve)) && void 0 !== je ? je : []) {
+                  var je;
+                  const ee = Qe.at(-1);
+                  le || "word" !== (null === ee || void 0 === ee ? void 0 : ee.kind) || ce.test(Me) || /[\p{L}\p{N}]/u.test(Me) ? (le || Qe.push({
                     kind: "space",
                     text: "\u200b"
-                  }), JP.push({
+                  }), Qe.push({
                     kind: "word",
-                    text: fP,
+                    text: Me,
                     delayMs: 0
-                  }), AP = !1) : PP.text += fP
+                  }), le = !1) : ee.text += Me
                 }
-              } else JP.push({
+              } else Qe.push({
                 kind: "icon",
-                text: AP.icon,
+                text: le.icon,
                 delayMs: 0
               });
-          return JP
-        }(PP),
-        DP = [];
-      let iP = [];
-      for (const AP of HP) "space" !== AP.kind && (iP.push(AP), zP.test(AP.text) && (DP.push(iP), iP = []));
-      DP.push(iP);
-      const WP = [];
-      let mP = 0;
-      for (const AP of DP) {
-        var OP, rP;
-        const PP = null !== (OP = null === (rP = AP.at(-1)) || void 0 === rP ? void 0 : rP.text) && void 0 !== OP ? OP : "",
-          JP = pP.test(PP),
-          RP = xP.test(PP),
-          fP = AP.map((PP => "word" === PP.kind ? hP(PP.text) : 1)),
-          HP = fP.findLastIndex((PP => PP > 0));
-        for (const [pP, xP] of AP.entries()) {
-          const PP = "word" === xP.kind,
-            AP = fP[pP];
-          xP.delayMs = mP;
-          for (let fP = 0; vP && fP < AP; fP++) {
+          return Qe
+        }(ee),
+        Se = [];
+      let te = [];
+      for (const le of pe) "space" !== le.kind && (te.push(le), fe.test(le.text) && (Se.push(te), te = []));
+      Se.push(te);
+      const Be = [];
+      let ze = 0;
+      for (const le of Se) {
+        var Le, Te;
+        const ee = null !== (Le = null === (Te = le.at(-1)) || void 0 === Te ? void 0 : Te.text) && void 0 !== Le ? Le : "",
+          Qe = Ne.test(ee),
+          je = Pe.test(ee),
+          Me = le.map((ee => "word" === ee.kind ? Ge(ee.text) : 1)),
+          pe = Me.findLastIndex((ee => ee > 0));
+        for (const [Ne, Pe] of le.entries()) {
+          const ee = "word" === Pe.kind,
+            le = Me[Ne];
+          Pe.delayMs = ze;
+          for (let Me = 0; Ae && Me < le; Me++) {
             const {
-              intonation: sP
-            } = vP;
-            let SP = HP > 0 ? -sP.declineSemitones * (pP / HP) : 0;
-            SP += TP(`${aP(xP.text)}|${fP}`) * sP.variationSemitones;
-            const zP = Math.min(1, sP.variationSemitones);
-            let LP = vP.glideSemitones,
-              ZP = 1;
-            RP && (SP += sP.exclaimLiftSemitones, ZP *= GP), JP && pP === HP && (SP += sP.questionRiseSemitones * (AP > 1 ? .5 + .5 * fP / (AP - 1) : 1), fP === AP - 1 && (LP = Math.abs(LP) + sP.questionRiseSemitones / 2)), PP && YP(xP.text) && (SP += wP * zP, ZP *= lP), AP > 1 && 0 === fP && (SP += gP * zP, ZP *= IP), WP.push({
-              atMs: mP + fP * yP,
-              semitones: SP,
-              glideSemitones: LP,
-              durationMs: fP < AP - 1 ? Math.min(vP.durationMs, yP * jP) : vP.durationMs,
-              level: ZP
+              intonation: ae
+            } = Ae;
+            let Re = pe > 0 ? -ae.declineSemitones * (Ne / pe) : 0;
+            Re += he(`${Fe(Pe.text)}|${Me}`) * ae.variationSemitones;
+            const fe = Math.min(1, ae.variationSemitones);
+            let me = Ae.glideSemitones,
+              ce = 1;
+            je && (Re += ae.exclaimLiftSemitones, ce *= ne), Qe && Ne === pe && (Re += ae.questionRiseSemitones * (le > 1 ? .5 + .5 * Me / (le - 1) : 1), Me === le - 1 && (me = Math.abs(me) + ae.questionRiseSemitones / 2)), ee && ge(Pe.text) && (Re += re * fe, ce *= Ye), le > 1 && 0 === Me && (Re += Ke * fe, ce *= oe), Be.push({
+              atMs: ze + Me * we,
+              semitones: Re,
+              glideSemitones: me,
+              durationMs: Me < le - 1 ? Math.min(Ae.durationMs, we * ie) : Ae.durationMs,
+              level: ce
             })
           }
-          mP += AP * yP + (zP.test(xP.text) ? SP : LP.test(xP.text) ? sP : 0)
+          ze += le * we + (fe.test(Pe.text) ? Re : me.test(Pe.text) ? ae : 0)
         }
       }
       return {
-        pieces: HP.map((PP => "space" === PP.kind ? PP : "icon" === PP.kind ? {
+        pieces: pe.map((ee => "space" === ee.kind ? ee : "icon" === ee.kind ? {
           kind: "icon",
-          icon: PP.text,
-          delayMs: PP.delayMs
+          icon: ee.text,
+          delayMs: ee.delayMs
         } : {
           kind: "word",
-          text: PP.text,
-          delayMs: PP.delayMs
+          text: ee.text,
+          delayMs: ee.delayMs
         })),
-        blips: WP
+        blips: Be
       }
     }
-    var WP = RP(1442),
-      mP = RP(1486),
-      OP = RP(2412);
+    var Be = je(1412),
+      ze = je(1474),
+      Le = je(2388);
 
-    function rP(PP) {
-      if ("string" === typeof PP) return PP;
-      const JP = mP.g.get().getCurrentLanguageCode();
-      return (0, WP.t)(JP, PP.translationKey, (0, WP.q)(PP.params, OP.b.shown))
+    function Te(ee) {
+      if ("string" === typeof ee) return ee;
+      const Qe = ze.h.get().getCurrentLanguageCode();
+      return (0, Be.w)(Qe, ee.translationKey, (0, Be.v)(ee.params, Le.e.shown))
     }
 
-    function XP(PP) {
-      const JP = void 0 === PP.voice ? null : (0, AP.l)(PP.voice),
-        RP = JP && (0, AP.i)(JP);
+    function Ue(ee) {
+      const Qe = void 0 === ee.voice ? null : (0, le.n)(ee.voice),
+        je = Qe && (0, le.k)(Qe);
       return {
-        plan: iP(rP(PP.line), RP),
-        synth: RP
+        plan: te(Te(ee.line), je),
+        synth: je
       }
     }
 
-    function oP(PP) {
-      const JP = [];
-      let RP = [];
-      for (const [fP, sP] of PP.entries()) {
-        var AP;
-        "space" === sP.kind && (" " !== sP.text || "icon" !== (null === (AP = PP[fP + 1]) || void 0 === AP ? void 0 : AP.kind)) ? (RP.length > 0 && JP.push(RP), JP.push([sP]), RP = []) : RP.push(sP)
+    function qe(ee) {
+      const Qe = [];
+      let je = [];
+      for (const [Me, ae] of ee.entries()) {
+        var le;
+        "space" === ae.kind && (" " !== ae.text || "icon" !== (null === (le = ee[Me + 1]) || void 0 === le ? void 0 : le.kind)) ? (je.length > 0 && Qe.push(je), Qe.push([ae]), je = []) : je.push(ae)
       }
-      return RP.length > 0 && JP.push(RP), JP
+      return je.length > 0 && Qe.push(je), Qe
     }
   },
-  42452: (PP, JP, RP) => {
-    function AP(PP, JP, RP) {
-      const AP = new Set,
-        fP = new ResizeObserver(RP),
-        sP = () => {
-          const JP = new Set(document.querySelectorAll(PP));
-          let sP = !1;
-          for (const PP of AP) JP.has(PP) || (fP.unobserve(PP), AP.delete(PP), sP = !0);
-          for (const PP of JP) AP.has(PP) || (fP.observe(PP), SP.observe(PP, {
+  42412: (ee, Qe, je) => {
+    function le(ee, Qe, je) {
+      const le = new Set,
+        Me = new ResizeObserver(je),
+        ae = () => {
+          const Qe = new Set(document.querySelectorAll(ee));
+          let ae = !1;
+          for (const ee of le) Qe.has(ee) || (Me.unobserve(ee), le.delete(ee), ae = !0);
+          for (const ee of Qe) le.has(ee) || (Me.observe(ee), Re.observe(ee, {
             attributes: !0,
             attributeFilter: ["class", "style"]
-          }), AP.add(PP));
-          sP && RP()
+          }), le.add(ee));
+          ae && je()
         },
-        SP = new MutationObserver((JP => {
-          JP.some((PP => "attributes" === PP.type)) && RP(), JP.some((JP => function(PP, JP, RP) {
-            if ("childList" !== PP.type) return !1;
-            for (const AP of PP.addedNodes)
-              if (AP instanceof Element && (AP.matches(JP) || AP.querySelector(JP))) return !0;
-            for (const AP of PP.removedNodes)
-              if (AP instanceof Element)
-                for (const PP of RP)
-                  if (AP.contains(PP)) return !0;
+        Re = new MutationObserver((Qe => {
+          Qe.some((ee => "attributes" === ee.type)) && je(), Qe.some((Qe => function(ee, Qe, je) {
+            if ("childList" !== ee.type) return !1;
+            for (const le of ee.addedNodes)
+              if (le instanceof Element && (le.matches(Qe) || le.querySelector(Qe))) return !0;
+            for (const le of ee.removedNodes)
+              if (le instanceof Element)
+                for (const ee of je)
+                  if (le.contains(ee)) return !0;
             return !1
-          }(JP, PP, AP))) && sP()
+          }(Qe, ee, le))) && ae()
         }));
-      SP.observe(document.body, {
+      Re.observe(document.body, {
         childList: !0,
         subtree: !0
       });
-      for (const GP of JP) fP.observe(GP);
-      return window.addEventListener("resize", RP), sP(), RP(), () => {
-        fP.disconnect(), SP.disconnect(), window.removeEventListener("resize", RP)
+      for (const ne of Qe) Me.observe(ne);
+      return window.addEventListener("resize", je), ae(), je(), () => {
+        Me.disconnect(), Re.disconnect(), window.removeEventListener("resize", je)
       }
     }
-    RP.d(JP, {
-      d: () => AP
+    je.d(Qe, {
+      e: () => le
     })
   },
-  11235: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      h: () => lP
+  11222: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ne,
+      e: () => Ye
     });
-    var AP = RP(16),
-      fP = RP(1637),
-      sP = RP(115);
-    const SP = {
+    var le = je(20),
+      Me = je(1624),
+      ae = je(117);
+    const Re = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -412,39 +412,39 @@ export const modules = {
       }
     };
 
-    function GP() {
-      return (0, sP.isMobile)() && "function" === typeof navigator.vibrate
+    function ne() {
+      return (0, ae.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const lP = new class {
-      constructor(PP) {
-        this.deps = PP, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const Ye = new class {
+      constructor(ee) {
+        this.deps = ee, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(PP, JP) {
-        var RP;
+      play(ee, Qe) {
+        var je;
         if (!this.deps.enabled()) return;
-        const AP = SP[PP],
-          fP = null !== JP && void 0 !== JP ? JP : AP.pattern;
-        if (null === fP) return void console.warn("No vibration pattern for", PP);
-        const sP = this.deps.now();
-        sP - this.lastAnyAt < 40 && AP.priority < this.playingPriority || sP - (null !== (RP = this.lastAt.get(PP)) && void 0 !== RP ? RP : -1 / 0) < AP.minGapMs || sP < this.playingUntil && AP.priority < this.playingPriority || (this.lastAt.set(PP, sP), this.lastAnyAt = sP, this.playingUntil = sP + fP.reduce(((PP, JP) => PP + JP), 0), this.playingPriority = AP.priority, this.deps.vibrate(fP))
+        const le = Re[ee],
+          Me = null !== Qe && void 0 !== Qe ? Qe : le.pattern;
+        if (null === Me) return void console.warn("No vibration pattern for", ee);
+        const ae = this.deps.now();
+        ae - this.lastAnyAt < 40 && le.priority < this.playingPriority || ae - (null !== (je = this.lastAt.get(ee)) && void 0 !== je ? je : -1 / 0) < le.minGapMs || ae < this.playingUntil && le.priority < this.playingPriority || (this.lastAt.set(ee, ae), this.lastAnyAt = ae, this.playingUntil = ae + Me.reduce(((ee, Qe) => ee + Qe), 0), this.playingPriority = le.priority, this.deps.vibrate(Me))
       }
     }({
-      vibrate: PP => {
-        navigator.vibrate([...PP])
+      vibrate: ee => {
+        navigator.vibrate([...ee])
       },
       now: () => performance.now(),
-      enabled: () => GP() && AP.e.get("isTouchScreen") && AP.e.get("clientEscMenuOptions").vibration && !(0, fP.d)()
+      enabled: () => ne() && le.d.get("isTouchScreen") && le.d.get("clientEscMenuOptions").vibration && !(0, Me.h)()
     })
   },
-  42399: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => sP,
-      g: () => yP
+  42347: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ae,
+      h: () => we
     });
-    var AP = RP(898),
-      fP = RP(41567);
-    const sP = 1.2,
-      SP = {
+    var le = je(862),
+      Me = je(41491);
+    const ae = 1.2,
+      Re = {
         poseRig: "golem",
         physicsBodyDimensions: {
           width: .5,
@@ -456,10 +456,10 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        Rg: .5,
-        SsP: !1
+        RK: .5,
+        xMe: !1
       },
-      GP = {
+      ne = {
         physicsBodyDimensions: {
           width: .5,
           height: 2.5
@@ -470,24 +470,24 @@ export const modules = {
         },
         eyeHeight: 2.3,
         rideHeight: 2.3,
-        Rg: .5,
-        SsP: !1
+        RK: .5,
+        xMe: !1
       },
-      lP = {
+      Ye = {
         physicsBodyDimensions: {
-          width: AP.d.Zx,
-          height: AP.d.nx
+          width: le.h.SP,
+          height: le.h.hP
         },
         hitBoxDimensions: {
-          width: AP.d.Zx + .4,
-          height: AP.d.nx + .6
+          width: le.h.SP + .4,
+          height: le.h.hP + .6
         },
-        eyeHeight: AP.d.nx * AP.d.playerEyeToHeightRatio,
-        rideHeight: AP.d.nx - .3,
-        Rg: .5,
-        SsP: !1
+        eyeHeight: le.h.hP * le.h.playerEyeToHeightRatio,
+        rideHeight: le.h.hP - .3,
+        RK: .5,
+        xMe: !1
       },
-      wP = {
+      re = {
         physicsBodyDimensions: {
           width: .5,
           height: .95
@@ -498,10 +498,10 @@ export const modules = {
         },
         eyeHeight: .9,
         rideHeight: .5,
-        Rg: .5,
-        SsP: !1
+        RK: .5,
+        xMe: !1
       },
-      IP = {
+      oe = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.8
@@ -512,10 +512,10 @@ export const modules = {
         },
         eyeHeight: 1.3,
         rideHeight: 1.3,
-        Rg: .5,
-        SsP: !1
+        RK: .5,
+        xMe: !1
       },
-      gP = {
+      Ke = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -526,10 +526,10 @@ export const modules = {
         },
         eyeHeight: 1.9,
         rideHeight: 1,
-        Rg: .5,
-        SsP: !1
+        RK: .5,
+        xMe: !1
       },
-      jP = {
+      ie = {
         physicsBodyDimensions: {
           width: .5,
           height: 1.9
@@ -540,24 +540,24 @@ export const modules = {
         },
         eyeHeight: 2,
         rideHeight: 1.8,
-        Rg: .5,
-        SsP: !1
+        RK: .5,
+        xMe: !1
       },
-      vP = {
+      Ae = {
         Player: {
           defaultName: "Player",
           physicsBodyDimensions: {
-            width: AP.d.Zx,
-            height: AP.d.nx
+            width: le.h.SP,
+            height: le.h.hP
           },
           hitBoxDimensions: {
-            width: AP.d.Zx + .4,
-            height: AP.d.nx + .6
+            width: le.h.SP + .4,
+            height: le.h.hP + .6
           },
-          eyeHeight: AP.d.nx * AP.d.playerEyeToHeightRatio,
-          rideHeight: AP.d.nx - .1,
-          Rg: fP.h.Rg,
-          SsP: !0
+          eyeHeight: le.h.hP * le.h.playerEyeToHeightRatio,
+          rideHeight: le.h.hP - .1,
+          RK: Me.e.RK,
+          xMe: !0
         },
         Pig: {
           poseNameRise: {
@@ -573,8 +573,8 @@ export const modules = {
           },
           eyeHeight: .8,
           rideHeight: .5,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Cow: {
           physicsBodyDimensions: {
@@ -587,8 +587,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: 1,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Sheep: {
           physicsBodyDimensions: {
@@ -601,8 +601,8 @@ export const modules = {
           },
           eyeHeight: 1.2,
           rideHeight: .8,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Horse: {
           physicsBodyDimensions: {
@@ -615,23 +615,23 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: .9,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Camel: {
-          modelScale: sP,
+          modelScale: ae,
           physicsBodyDimensions: {
-            width: .5 * sP,
-            height: 2.1 * sP
+            width: .5 * ae,
+            height: 2.1 * ae
           },
           hitBoxDimensions: {
-            width: 1.6 * sP,
-            height: 2.3 * sP
+            width: 1.6 * ae,
+            height: 2.3 * ae
           },
-          eyeHeight: 2.1 * sP,
-          rideHeight: 1.5 * sP,
-          Rg: .5,
-          SsP: !1
+          eyeHeight: 2.1 * ae,
+          rideHeight: 1.5 * ae,
+          RK: .5,
+          xMe: !1
         },
         Slime: {
           physicsBodyDimensions: {
@@ -644,37 +644,37 @@ export const modules = {
           },
           eyeHeight: .5,
           rideHeight: .5,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
-        "Cave Golem": SP,
+        "Cave Golem": Re,
         "Draugr Zombie": {
-          ...lP,
+          ...Ye,
           defaultPose: "zombie"
         },
-        "Draugr Skeleton": lP,
-        "Frost Golem": SP,
+        "Draugr Skeleton": Ye,
+        "Frost Golem": Re,
         "Frost Zombie": {
-          ...lP,
+          ...Ye,
           defaultPose: "zombie"
         },
-        "Frost Skeleton": lP,
+        "Frost Skeleton": Ye,
         "Draugr Knight": {
           physicsBodyDimensions: {
-            width: AP.d.Zx,
-            height: AP.d.nx
+            width: le.h.SP,
+            height: le.h.hP
           },
           hitBoxDimensions: {
-            width: AP.d.Zx + .4,
+            width: le.h.SP + .4,
             height: 2.8
           },
           eyeHeight: 1.9,
           rideHeight: 1.8,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
-        Wolf: wP,
-        Bear: IP,
+        Wolf: re,
+        Bear: oe,
         Deer: {
           physicsBodyDimensions: {
             width: .5,
@@ -686,10 +686,10 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: .8,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
-        Stag: gP,
+        Stag: Ke,
         "Gold Watermelon Stag": {
           physicsBodyDimensions: {
             width: .5,
@@ -701,10 +701,10 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 1,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
-        Gorilla: jP,
+        Gorilla: ie,
         Wildcat: {
           physicsBodyDimensions: {
             width: .5,
@@ -716,16 +716,16 @@ export const modules = {
           },
           eyeHeight: .55,
           rideHeight: .4,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
-        "Draugr Huntress": lP,
-        "Magma Golem": SP,
-        "Spirit Golem": SP,
-        "Spirit Wolf": wP,
-        "Spirit Bear": IP,
-        "Spirit Stag": gP,
-        "Spirit Gorilla": jP,
+        "Draugr Huntress": Ye,
+        "Magma Golem": Re,
+        "Spirit Golem": Re,
+        "Spirit Wolf": re,
+        "Spirit Bear": oe,
+        "Spirit Stag": Ke,
+        "Spirit Gorilla": ie,
         "Draugr Warper": {
           physicsBodyDimensions: {
             width: .5,
@@ -737,8 +737,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.8,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Frost Wraith": {
           poseRig: "wraith",
@@ -752,8 +752,8 @@ export const modules = {
           },
           eyeHeight: 2.3,
           rideHeight: 2.6,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Draugr Reaver": {
           physicsBodyDimensions: {
@@ -766,22 +766,22 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.5,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         NPC: {
           physicsBodyDimensions: {
-            width: AP.d.Zx,
-            height: AP.d.nx
+            width: le.h.SP,
+            height: le.h.hP
           },
           hitBoxDimensions: {
-            width: AP.d.Zx + .4,
-            height: AP.d.nx + .6
+            width: le.h.SP + .4,
+            height: le.h.hP + .6
           },
-          eyeHeight: AP.d.nx * AP.d.playerEyeToHeightRatio,
-          rideHeight: AP.d.nx - .1,
-          Rg: .5,
-          SsP: !1
+          eyeHeight: le.h.hP * le.h.playerEyeToHeightRatio,
+          rideHeight: le.h.hP - .1,
+          RK: .5,
+          xMe: !1
         },
         67: {
           physicsBodyDimensions: {
@@ -794,22 +794,22 @@ export const modules = {
           },
           eyeHeight: 1.9,
           rideHeight: 2.5,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Bobino Musculino": {
           physicsBodyDimensions: {
-            width: AP.d.Zx,
-            height: AP.d.nx
+            width: le.h.SP,
+            height: le.h.hP
           },
           hitBoxDimensions: {
-            width: AP.d.Zx + .4,
-            height: AP.d.nx + .6
+            width: le.h.SP + .4,
+            height: le.h.hP + .6
           },
-          eyeHeight: AP.d.nx * AP.d.playerEyeToHeightRatio,
-          rideHeight: AP.d.nx - .1,
-          Rg: .5,
-          SsP: !1
+          eyeHeight: le.h.hP * le.h.playerEyeToHeightRatio,
+          rideHeight: le.h.hP - .1,
+          RK: .5,
+          xMe: !1
         },
         "Capitano Explovissimo": {
           physicsBodyDimensions: {
@@ -822,8 +822,8 @@ export const modules = {
           },
           eyeHeight: 1.5,
           rideHeight: 2,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Desert Fennec": {
           physicsBodyDimensions: {
@@ -836,8 +836,8 @@ export const modules = {
           },
           eyeHeight: .65,
           rideHeight: .6,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Armour Collector": {
           physicsBodyDimensions: {
@@ -850,8 +850,8 @@ export const modules = {
           },
           eyeHeight: 3.1,
           rideHeight: 3.6,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Furnace Knight": {
           physicsBodyDimensions: {
@@ -864,8 +864,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.45,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Lil Knight": {
           physicsBodyDimensions: {
@@ -878,8 +878,8 @@ export const modules = {
           },
           eyeHeight: 2,
           rideHeight: 2.5,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Glass Gremlin": {
           physicsBodyDimensions: {
@@ -892,8 +892,8 @@ export const modules = {
           },
           eyeHeight: 2.2,
           rideHeight: 2.55,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Glass Bro": {
           physicsBodyDimensions: {
@@ -906,8 +906,8 @@ export const modules = {
           },
           eyeHeight: 1.8,
           rideHeight: 2.1,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Lord Vulcan": {
           physicsBodyDimensions: {
@@ -920,16 +920,16 @@ export const modules = {
           },
           eyeHeight: 4.1,
           rideHeight: 5.4,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Zombie: {
-          ...lP,
+          ...Ye,
           defaultPose: "zombie"
         },
-        Skeleton: lP,
+        Skeleton: Ye,
         Mummy: {
-          ...lP,
+          ...Ye,
           defaultPose: "zombie"
         },
         Scorpion: {
@@ -943,8 +943,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .9,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Vulcanite: {
           physicsBodyDimensions: {
@@ -957,8 +957,8 @@ export const modules = {
           },
           eyeHeight: 1.6,
           rideHeight: 2.1,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Evil Tome": {
           physicsBodyDimensions: {
@@ -971,8 +971,8 @@ export const modules = {
           },
           eyeHeight: .6,
           rideHeight: .95,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         "Magma Toad": {
           physicsBodyDimensions: {
@@ -985,8 +985,8 @@ export const modules = {
           },
           eyeHeight: 1,
           rideHeight: 1.1,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Stalker: {
           physicsBodyDimensions: {
@@ -999,8 +999,8 @@ export const modules = {
           },
           eyeHeight: 2.4,
           rideHeight: 2.5,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
         Crone: {
           turnRate: 1.2,
@@ -1014,17 +1014,17 @@ export const modules = {
           },
           eyeHeight: 2.7,
           rideHeight: 2.8,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         },
-        "Iron Guardian": GP,
-        "Gold Guardian": GP,
-        "Diamond Guardian": GP,
-        "Moonstone Guardian": GP,
-        "Iron Goofy Golem": GP,
-        "Gold Goofy Golem": GP,
-        "Diamond Goofy Golem": GP,
-        "Moonstone Goofy Golem": GP,
+        "Iron Guardian": ne,
+        "Gold Guardian": ne,
+        "Diamond Guardian": ne,
+        "Moonstone Guardian": ne,
+        "Iron Goofy Golem": ne,
+        "Gold Goofy Golem": ne,
+        "Diamond Goofy Golem": ne,
+        "Moonstone Goofy Golem": ne,
         "Tiki Terror": {
           poseRig: "tiki",
           physicsBodyDimensions: {
@@ -1037,20 +1037,20 @@ export const modules = {
           },
           eyeHeight: 3.9,
           rideHeight: 4.3,
-          Rg: .5,
-          SsP: !1
+          RK: .5,
+          xMe: !1
         }
       };
 
-    function yP(PP) {
-      return vP[PP]
+    function we(ee) {
+      return Ae[ee]
     }
   },
-  40934: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => AP
+  40862: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => le
     });
-    const AP = {
+    const le = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1210,115 +1210,115 @@ export const modules = {
       }
     }
   },
-  41715: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => pP,
-      h: () => zP,
-      l: () => HP,
-      p: () => vP,
-      t: () => gP,
-      u: () => GP,
-      v: () => xP,
-      x: () => lP,
-      z: () => jP
+  41641: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Ne,
+      f: () => fe,
+      j: () => pe,
+      l: () => Ae,
+      p: () => Ke,
+      r: () => ne,
+      s: () => Pe,
+      w: () => Ye,
+      y: () => ie
     });
-    var AP = RP(11740),
-      fP = RP(11649);
-    const sP = AP.i.map((PP => {
-        const JP = (0, AP.e)(PP.source, PP.reach).map((PP => fP.f[PP].id)),
-          RP = "water" === PP.family;
+    var le = je(11733),
+      Me = je(11649);
+    const ae = le.p.map((ee => {
+        const Qe = (0, le.k)(ee.source, ee.reach).map((ee => Me.l[ee].id)),
+          je = "water" === ee.family;
         return Object.freeze({
-          name: PP.kind,
-          family: PP.family,
-          reach: PP.reach,
-          stepTicks: RP ? 5 : 10,
-          slopeDistance: RP ? 4 : 2,
-          sourceId: fP.f[PP.source].id,
-          fallingId: fP.f[(0, AP.c)(PP.source)].id,
-          flowingIds: Object.freeze(JP),
-          makesSources: RP,
-          stillId: fP.f[PP.still].id
+          name: ee.kind,
+          family: ee.family,
+          reach: ee.reach,
+          stepTicks: je ? 5 : 10,
+          slopeDistance: je ? 4 : 2,
+          sourceId: Me.l[ee.source].id,
+          fallingId: Me.l[(0, le.g)(ee.source)].id,
+          flowingIds: Object.freeze(Qe),
+          makesSources: je,
+          stillId: Me.l[ee.still].id
         })
       })),
-      SP = new Map;
-    for (const ZP of sP) SP.set(ZP.sourceId, Object.freeze({
-      kind: ZP,
+      Re = new Map;
+    for (const ce of ae) Re.set(ce.sourceId, Object.freeze({
+      kind: ce,
       state: "source",
       distance: 0
-    })), SP.set(ZP.fallingId, Object.freeze({
-      kind: ZP,
+    })), Re.set(ce.fallingId, Object.freeze({
+      kind: ce,
       state: "falling",
       distance: 0
-    })), ZP.flowingIds.forEach(((PP, JP) => {
-      SP.set(PP, Object.freeze({
-        kind: ZP,
+    })), ce.flowingIds.forEach(((ee, Qe) => {
+      Re.set(ee, Object.freeze({
+        kind: ce,
         state: "flowing",
-        distance: JP + 1
+        distance: Qe + 1
       }))
     }));
 
-    function GP(PP) {
-      return sP.find((JP => JP.name === PP))
+    function ne(ee) {
+      return ae.find((Qe => Qe.name === ee))
     }
 
-    function lP(PP) {
-      return null === PP ? void 0 : SP.get(PP)
+    function Ye(ee) {
+      return null === ee ? void 0 : Re.get(ee)
     }
-    const wP = new Uint8Array(65536);
-    for (const [ZP, nP] of SP) wP[ZP] = "source" === nP.state ? 1 : 2;
-    const IP = new Map;
-    for (const ZP of sP) IP.set(ZP.stillId, ZP.family);
+    const re = new Uint8Array(65536);
+    for (const [ce, ve] of Re) re[ce] = "source" === ve.state ? 1 : 2;
+    const oe = new Map;
+    for (const ce of ae) oe.set(ce.stillId, ce.family);
 
-    function gP(PP) {
-      var JP, RP;
-      return null !== (JP = null === (RP = lP(PP)) || void 0 === RP ? void 0 : RP.kind.family) && void 0 !== JP ? JP : jP(PP)
+    function Ke(ee) {
+      var Qe, je;
+      return null !== (Qe = null === (je = Ye(ee)) || void 0 === je ? void 0 : je.kind.family) && void 0 !== Qe ? Qe : ie(ee)
     }
 
-    function jP(PP) {
-      var JP;
-      return null === PP ? null : null !== (JP = IP.get(PP)) && void 0 !== JP ? JP : null
+    function ie(ee) {
+      var Qe;
+      return null === ee ? null : null !== (Qe = oe.get(ee)) && void 0 !== Qe ? Qe : null
     }
-    fP.f.Obsidian.id, fP.f["Messy Stone"].id;
+    Me.l.Obsidian.id, Me.l["Messy Stone"].id;
 
-    function vP(PP) {
-      return sP.filter((JP => JP.family === PP)).flatMap((PP => [PP.stillId, PP.sourceId, PP.fallingId, ...PP.flowingIds]))
+    function Ae(ee) {
+      return ae.filter((Qe => Qe.family === ee)).flatMap((ee => [ee.stillId, ee.sourceId, ee.fallingId, ...ee.flowingIds]))
     }
-    const yP = 64,
-      zP = 48,
-      pP = 15;
+    const we = 64,
+      fe = 48,
+      Ne = 15;
 
-    function xP() {
-      let PP = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : function() {
-        let PP = 0;
-        for (const JP of sP) PP = Math.max(PP, JP.stillId, JP.sourceId, JP.fallingId, ...JP.flowingIds);
-        return PP
+    function Pe() {
+      let ee = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : function() {
+        let ee = 0;
+        for (const Qe of ae) ee = Math.max(ee, Qe.stillId, Qe.sourceId, Qe.fallingId, ...Qe.flowingIds);
+        return ee
       }() + 1;
-      const JP = new Uint8Array(PP);
-      for (const AP of sP) {
-        const fP = ("water" === AP.family ? 1 : 2) << 4;
-        for (const RP of [AP.stillId, AP.sourceId]) RP < PP && (JP[RP] = fP);
-        for (const sP of [AP.fallingId, ...AP.flowingIds]) sP < PP && (JP[sP] = fP | yP | ("flowing" !== (RP = SP.get(sP)).state ? 0 : 2 + Math.round(12 * RP.distance / RP.kind.reach)))
+      const Qe = new Uint8Array(ee);
+      for (const le of ae) {
+        const Me = ("water" === le.family ? 1 : 2) << 4;
+        for (const je of [le.stillId, le.sourceId]) je < ee && (Qe[je] = Me);
+        for (const ae of [le.fallingId, ...le.flowingIds]) ae < ee && (Qe[ae] = Me | we | ("flowing" !== (je = Re.get(ae)).state ? 0 : 2 + Math.round(12 * je.distance / je.kind.reach)))
       }
-      var RP;
-      return JP
+      var je;
+      return Qe
     }
-    let LP = null;
+    let me = null;
 
-    function HP() {
-      return LP ??= xP(), LP
+    function pe() {
+      return me ??= Pe(), me
     }
   },
-  6917: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => fP,
-      f: () => AP,
-      h: () => sP,
-      i: () => lP,
-      l: () => SP
+  6896: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Me,
+      f: () => le,
+      j: () => ae,
+      k: () => Ye,
+      n: () => Re
     });
-    const AP = ["sine", "triangle", "square", "sawtooth"],
-      fP = 55,
-      sP = {
+    const le = ["sine", "triangle", "square", "sawtooth"],
+      Me = 55,
+      ae = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1457,39 +1457,39 @@ export const modules = {
         }
       };
 
-    function SP(PP) {
-      return "string" !== typeof PP ? PP : Object.hasOwn(sP, PP) ? sP[PP] : null
+    function Re(ee) {
+      return "string" !== typeof ee ? ee : Object.hasOwn(ae, ee) ? ae[ee] : null
     }
 
-    function GP(PP, JP, RP) {
-      return Math.min(RP, Math.max(JP, PP))
+    function ne(ee, Qe, je) {
+      return Math.min(je, Math.max(Qe, ee))
     }
 
-    function lP(PP) {
-      const JP = GP(PP.durationMs, 10, 500),
-        RP = GP(PP.attackMs, 0, JP),
+    function Ye(ee) {
+      const Qe = ne(ee.durationMs, 10, 500),
+        je = ne(ee.attackMs, 0, Qe),
         {
-          intonation: fP
-        } = PP;
+          intonation: Me
+        } = ee;
       return {
-        waveform: AP.includes(PP.waveform) ? PP.waveform : "sine",
-        pitchHz: GP(PP.pitchHz, 20, 4e3),
-        glideSemitones: GP(PP.glideSemitones, -24, 24),
-        durationMs: JP,
-        attackMs: RP,
-        releaseMs: GP(PP.releaseMs, 0, JP - RP),
-        lowpassHz: null === PP.lowpassHz ? null : GP(PP.lowpassHz, 20, 2e4),
-        volume: GP(PP.volume, 0, 2),
+        waveform: le.includes(ee.waveform) ? ee.waveform : "sine",
+        pitchHz: ne(ee.pitchHz, 20, 4e3),
+        glideSemitones: ne(ee.glideSemitones, -24, 24),
+        durationMs: Qe,
+        attackMs: je,
+        releaseMs: ne(ee.releaseMs, 0, Qe - je),
+        lowpassHz: null === ee.lowpassHz ? null : ne(ee.lowpassHz, 20, 2e4),
+        volume: ne(ee.volume, 0, 2),
         intonation: {
-          variationSemitones: GP(fP.variationSemitones, 0, 6),
-          declineSemitones: GP(fP.declineSemitones, 0, 12),
-          questionRiseSemitones: GP(fP.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: GP(fP.exclaimLiftSemitones, 0, 12)
+          variationSemitones: ne(Me.variationSemitones, 0, 6),
+          declineSemitones: ne(Me.declineSemitones, 0, 12),
+          questionRiseSemitones: ne(Me.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: ne(Me.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: GP(PP.syllableMs, 25, 200)
+        syllableMs: ne(ee.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

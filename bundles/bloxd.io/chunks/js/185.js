@@ -1,1068 +1,1068 @@
 export const id = 185;
 export const ids = [185];
 export const modules = {
-  11277: (PP, JP, RP) => {
-    RP.d(JP, {
-      C: () => yP,
-      F: () => jP,
-      I: () => lP,
-      J: () => vP,
-      M: () => DP,
-      P: () => TP,
-      T: () => wP,
-      c: () => fP,
-      f: () => sP,
-      h: () => zP,
-      k: () => SP,
-      o: () => HP,
-      r: () => IP,
-      u: () => nP,
-      x: () => GP,
-      z: () => LP
+  11267: (ee, Qe, je) => {
+    je.d(Qe, {
+      B: () => we,
+      C: () => ie,
+      G: () => Ye,
+      H: () => Ae,
+      J: () => Se,
+      N: () => he,
+      R: () => re,
+      b: () => Me,
+      c: () => ae,
+      f: () => fe,
+      g: () => Re,
+      j: () => pe,
+      n: () => oe,
+      q: () => ve,
+      t: () => ne,
+      x: () => me
     });
-    var AP = RP(11271);
-    const fP = 6,
-      sP = 4,
-      SP = ["HudMove-inventory", "HudLocked-inventory"];
+    var le = je(11262);
+    const Me = 6,
+      ae = 4,
+      Re = ["HudMove-inventory", "HudLocked-inventory"];
 
-    function GP(PP) {
-      return PP.contains("TouchHotbar") && !PP.contains("TouchHotbarKeysAbove") && !SP.some((JP => PP.contains(JP)))
+    function ne(ee) {
+      return ee.contains("TouchHotbar") && !ee.contains("TouchHotbarKeysAbove") && !Re.some((Qe => ee.contains(Qe)))
     }
 
-    function lP(PP) {
+    function Ye(ee) {
       let {
-        left: JP,
-        right: RP,
-        height: AP,
-        rowTop: SP,
-        besideBottom: GP,
-        obstacles: lP
-      } = PP;
-      const wP = lP.filter((PP => PP.left < RP + fP && PP.right > JP - fP));
-      let IP = GP;
-      for (let fP = 0; fP <= wP.length; fP++) {
-        const PP = wP.filter((PP => PP.top < IP + sP && PP.bottom > IP - AP - sP));
-        if (0 === PP.length) break;
-        IP = Math.min(...PP.map((PP => PP.top))) - sP
+        left: Qe,
+        right: je,
+        height: le,
+        rowTop: Re,
+        besideBottom: ne,
+        obstacles: Ye
+      } = ee;
+      const re = Ye.filter((ee => ee.left < je + Me && ee.right > Qe - Me));
+      let oe = ne;
+      for (let Me = 0; Me <= re.length; Me++) {
+        const ee = re.filter((ee => ee.top < oe + ae && ee.bottom > oe - le - ae));
+        if (0 === ee.length) break;
+        oe = Math.min(...ee.map((ee => ee.top))) - ae
       }
-      return IP === GP ? null : Math.ceil(SP - IP)
+      return oe === ne ? null : Math.ceil(Re - oe)
     }
 
-    function wP(PP) {
+    function re(ee) {
       let {
-        start: JP,
-        end: RP,
-        width: AP,
-        zoneRight: sP
-      } = PP;
-      const SP = Math.max(0, Math.floor(RP - JP - AP));
-      return null === sP ? 0 : Math.min(SP, Math.max(0, Math.ceil(sP + fP - JP)))
+        start: Qe,
+        end: je,
+        width: le,
+        zoneRight: ae
+      } = ee;
+      const Re = Math.max(0, Math.floor(je - Qe - le));
+      return null === ae ? 0 : Math.min(Re, Math.max(0, Math.ceil(ae + Me - Qe)))
     }
 
-    function IP(PP) {
-      var JP;
-      const RP = PP.querySelector(".JoystickZone"),
-        AP = null === RP || void 0 === RP ? void 0 : RP.getBoundingClientRect();
-      if (!RP || !AP || 0 === AP.width) return null;
-      const fP = null === (JP = RP.parentElement) || void 0 === JP ? void 0 : JP.getBoundingClientRect();
-      return fP && fP.width > 0 ? Math.min(AP.right, fP.left + fP.width * gP) : AP.right
+    function oe(ee) {
+      var Qe;
+      const je = ee.querySelector(".JoystickZone"),
+        le = null === je || void 0 === je ? void 0 : je.getBoundingClientRect();
+      if (!je || !le || 0 === le.width) return null;
+      const Me = null === (Qe = je.parentElement) || void 0 === Qe ? void 0 : Qe.getBoundingClientRect();
+      return Me && Me.width > 0 ? Math.min(le.right, Me.left + Me.width * Ke) : le.right
     }
-    const gP = .35;
+    const Ke = .35;
 
-    function jP(PP) {
-      return Array.from(PP.children).filter((PP => !PP.classList.contains("HotBarRow")))
+    function ie(ee) {
+      return Array.from(ee.children).filter((ee => !ee.classList.contains("HotBarRow")))
     }
 
-    function vP(PP, JP, RP, AP) {
-      let fP = PP;
-      for (let sP = 0; sP < JP.length; sP++) {
-        const PP = RP(fP),
-          sP = JP.filter((JP => JP.left < PP.right && JP.right > PP.left && JP.top < PP.bottom && JP.bottom > PP.top));
-        if (0 === sP.length) break;
-        fP = AP(Math.min(...sP.map((PP => PP.top))))
+    function Ae(ee, Qe, je, le) {
+      let Me = ee;
+      for (let ae = 0; ae < Qe.length; ae++) {
+        const ee = je(Me),
+          ae = Qe.filter((Qe => Qe.left < ee.right && Qe.right > ee.left && Qe.top < ee.bottom && Qe.bottom > ee.top));
+        if (0 === ae.length) break;
+        Me = le(Math.min(...ae.map((ee => ee.top))))
       }
-      return fP
+      return Me
     }
 
-    function yP(PP) {
-      return function(PP) {
-        const JP = [],
-          RP = (PP, AP) => {
-            const fP = PP.getBoundingClientRect();
-            if (fP.width > 0 && fP.height > 0) JP.push(PP);
-            else if (AP < 2)
-              for (const JP of Array.from(PP.children)) RP(JP, AP + 1)
+    function we(ee) {
+      return function(ee) {
+        const Qe = [],
+          je = (ee, le) => {
+            const Me = ee.getBoundingClientRect();
+            if (Me.width > 0 && Me.height > 0) Qe.push(ee);
+            else if (le < 2)
+              for (const Qe of Array.from(ee.children)) je(Qe, le + 1)
           };
-        for (const AP of PP) RP(AP, 0);
-        return JP
-      }(jP(PP).flatMap((PP => PP.classList.contains("AuraBarWrapper") ? [] : PP.classList.contains("BottomScreenStatBarList") ? Array.from(PP.children) : [PP]))).filter((PP => !PP.matches(zP)))
+        for (const le of ee) je(le, 0);
+        return Qe
+      }(ie(ee).flatMap((ee => ee.classList.contains("AuraBarWrapper") ? [] : ee.classList.contains("BottomScreenStatBarList") ? Array.from(ee.children) : [ee]))).filter((ee => !ee.matches(fe)))
     }
-    const zP = "[data-over-keys]",
-      pP = 8;
+    const fe = "[data-over-keys]",
+      Ne = 8;
 
-    function xP(PP, JP, RP) {
-      const AP = (PP.top + PP.bottom) / 2;
-      let fP = PP.bottom;
-      for (let SP = 0; SP <= JP.length; SP++) {
-        const RP = fP - (PP.bottom - PP.top),
-          sP = JP.filter((JP => JP.left < PP.right && JP.right > PP.left && JP.top < fP + pP && JP.bottom > RP));
-        if (0 === sP.length) break;
-        const SP = sP.reduce(((PP, JP) => JP.top < PP.top ? JP : PP));
-        if (SP.top < AP && SP.bottom < PP.bottom) return 0;
-        fP = SP.top - pP
+    function Pe(ee, Qe, je) {
+      const le = (ee.top + ee.bottom) / 2;
+      let Me = ee.bottom;
+      for (let Re = 0; Re <= Qe.length; Re++) {
+        const je = Me - (ee.bottom - ee.top),
+          ae = Qe.filter((Qe => Qe.left < ee.right && Qe.right > ee.left && Qe.top < Me + Ne && Qe.bottom > je));
+        if (0 === ae.length) break;
+        const Re = ae.reduce(((ee, Qe) => Qe.top < ee.top ? Qe : ee));
+        if (Re.top < le && Re.bottom < ee.bottom) return 0;
+        Me = Re.top - Ne
       }
-      const sP = Math.ceil(PP.bottom - fP);
-      return PP.top - sP < RP ? 0 : sP
+      const ae = Math.ceil(ee.bottom - Me);
+      return ee.top - ae < je ? 0 : ae
     }
 
-    function LP(PP) {
-      const JP = PP.querySelector(".BottomMiddleElements"),
-        RP = JP ? Array.from(JP.querySelectorAll(zP)) : [];
-      if (0 === RP.length || PP.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const fP = Array.from(PP.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(AP.g).filter((PP => null !== PP));
-      for (const AP of RP) {
-        const PP = AP.getBoundingClientRect(),
-          JP = parseFloat(AP.style.getPropertyValue("--over-keys-lift")) || 0,
-          RP = PP.width > 0 ? xP({
-            left: PP.left,
-            top: PP.top + JP,
-            right: PP.right,
-            bottom: PP.bottom + JP
-          }, fP, 0) : 0;
-        RP !== JP && (0 === RP ? AP.style.removeProperty("--over-keys-lift") : AP.style.setProperty("--over-keys-lift", `${RP}px`))
+    function me(ee) {
+      const Qe = ee.querySelector(".BottomMiddleElements"),
+        je = Qe ? Array.from(Qe.querySelectorAll(fe)) : [];
+      if (0 === je.length || ee.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const Me = Array.from(ee.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(le.e).filter((ee => null !== ee));
+      for (const le of je) {
+        const ee = le.getBoundingClientRect(),
+          Qe = parseFloat(le.style.getPropertyValue("--over-keys-lift")) || 0,
+          je = ee.width > 0 ? Pe({
+            left: ee.left,
+            top: ee.top + Qe,
+            right: ee.right,
+            bottom: ee.bottom + Qe
+          }, Me, 0) : 0;
+        je !== Qe && (0 === je ? le.style.removeProperty("--over-keys-lift") : le.style.setProperty("--over-keys-lift", `${je}px`))
       }
     }
 
-    function HP(PP, JP) {
-      var RP;
-      const AP = null === (RP = PP.querySelector(":scope > .AuraBarWrapper")) || void 0 === RP ? void 0 : RP.getBoundingClientRect();
-      return (AP && AP.height > 0 ? AP.top : JP) - sP
+    function pe(ee, Qe) {
+      var je;
+      const le = null === (je = ee.querySelector(":scope > .AuraBarWrapper")) || void 0 === je ? void 0 : je.getBoundingClientRect();
+      return (le && le.height > 0 ? le.top : Qe) - ae
     }
-    const ZP = ".BottomScreenMessage, [data-passing-over-row]";
+    const ce = ".BottomScreenMessage, [data-passing-over-row]";
 
-    function nP(PP, JP, RP, AP, fP) {
-      const sP = PP => PP.map((PP => PP.getBoundingClientRect())),
-        SP = lP({
-          ...RP,
-          obstacles: sP(RP.obstacles.filter((PP => !PP.matches(ZP))))
+    function ve(ee, Qe, je, le, Me) {
+      const ae = ee => ee.map((ee => ee.getBoundingClientRect())),
+        Re = Ye({
+          ...je,
+          obstacles: ae(je.obstacles.filter((ee => !ee.matches(ce))))
         }),
-        GP = JP.ownerDocument.defaultView,
-        wP = `${null===GP||void 0===GP?void 0:GP.innerWidth}x${null===GP||void 0===GP?void 0:GP.innerHeight}:${AP}:${Math.round(RP.rowTop)}`,
-        IP = PP.get(JP),
-        gP = (null === IP || void 0 === IP ? void 0 : IP.at) === wP ? (jP = IP.rise, vP = SP, null === jP ? vP : null === vP ? jP : Math.max(jP, vP)) : SP;
-      var jP, vP;
-      const yP = lP({
-        ...RP,
-        besideBottom: null === gP ? RP.besideBottom : RP.rowTop - gP,
-        obstacles: sP(RP.obstacles)
+        ne = Qe.ownerDocument.defaultView,
+        re = `${null===ne||void 0===ne?void 0:ne.innerWidth}x${null===ne||void 0===ne?void 0:ne.innerHeight}:${le}:${Math.round(je.rowTop)}`,
+        oe = ee.get(Qe),
+        Ke = (null === oe || void 0 === oe ? void 0 : oe.at) === re ? (ie = oe.rise, Ae = Re, null === ie ? Ae : null === Ae ? ie : Math.max(ie, Ae)) : Re;
+      var ie, Ae;
+      const we = Ye({
+        ...je,
+        besideBottom: null === Ke ? je.besideBottom : je.rowTop - Ke,
+        obstacles: ae(je.obstacles)
       });
-      return fP && PP.set(JP, {
-        at: wP,
-        rise: gP
-      }), null !== yP && void 0 !== yP ? yP : gP
+      return Me && ee.set(Qe, {
+        at: re,
+        rise: Ke
+      }), null !== we && void 0 !== we ? we : Ke
     }
 
-    function DP(PP, JP, RP, AP) {
-      var fP;
-      return (null === JP || void 0 === JP ? void 0 : JP.shift) !== RP.shift && PP.style.setProperty(AP.shift, `${RP.shift}px`), (null === JP || void 0 === JP ? void 0 : JP.rise) !== RP.rise && TP(PP, AP.riseClass, AP.rise, RP.rise), (null !== (fP = null === JP || void 0 === JP ? void 0 : JP.shift) && void 0 !== fP ? fP : 0) !== RP.shift
+    function Se(ee, Qe, je, le) {
+      var Me;
+      return (null === Qe || void 0 === Qe ? void 0 : Qe.shift) !== je.shift && ee.style.setProperty(le.shift, `${je.shift}px`), (null === Qe || void 0 === Qe ? void 0 : Qe.rise) !== je.rise && he(ee, le.riseClass, le.rise, je.rise), (null !== (Me = null === Qe || void 0 === Qe ? void 0 : Qe.shift) && void 0 !== Me ? Me : 0) !== je.shift
     }
 
-    function TP(PP, JP, RP, AP) {
-      PP.classList.toggle(JP, null !== AP), null === AP ? PP.style.removeProperty(RP) : PP.style.setProperty(RP, `${AP}px`)
+    function he(ee, Qe, je, le) {
+      ee.classList.toggle(Qe, null !== le), null === le ? ee.style.removeProperty(je) : ee.style.setProperty(je, `${le}px`)
     }
   },
-  11280: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => lP,
-      c: () => IP
+  11272: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Ye,
+      h: () => oe
     });
-    var AP = RP(11277);
-    const fP = new WeakMap,
-      sP = new WeakMap,
-      SP = new WeakMap,
-      GP = new WeakMap,
-      lP = "(orientation: portrait) and (max-width: 600px)";
+    var le = je(11267);
+    const Me = new WeakMap,
+      ae = new WeakMap,
+      Re = new WeakMap,
+      ne = new WeakMap,
+      Ye = "(orientation: portrait) and (max-width: 600px)";
 
-    function wP(PP, JP) {
-      const RP = PP.getBoundingClientRect();
-      if (0 === RP.width) return null;
-      const AP = [RP, ...Array.from(PP.children).filter((PP => !(PP => JP.contains(PP.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(PP))).map((PP => PP.getBoundingClientRect())).filter((PP => PP.width > 0))];
+    function re(ee, Qe) {
+      const je = ee.getBoundingClientRect();
+      if (0 === je.width) return null;
+      const le = [je, ...Array.from(ee.children).filter((ee => !(ee => Qe.contains(ee.classList.contains("ShopKey") ? "HudMove-shop" : "HudMove-bag"))(ee))).map((ee => ee.getBoundingClientRect())).filter((ee => ee.width > 0))];
       return {
-        left: Math.min(...AP.map((PP => PP.left))),
-        top: Math.min(...AP.map((PP => PP.top))),
-        right: Math.max(...AP.map((PP => PP.right))),
-        bottom: Math.max(...AP.map((PP => PP.bottom)))
+        left: Math.min(...le.map((ee => ee.left))),
+        top: Math.min(...le.map((ee => ee.top))),
+        right: Math.max(...le.map((ee => ee.right))),
+        bottom: Math.max(...le.map((ee => ee.bottom)))
       }
     }
 
-    function IP(PP) {
-      gP(PP) && gP(PP)
+    function oe(ee) {
+      Ke(ee) && Ke(ee)
     }
 
-    function gP(PP) {
-      var JP, RP, IP;
-      const gP = PP.documentElement.classList;
-      if (!gP.contains("TouchHotbar") || !gP.contains("TouchHotbarKeysAbove") || AP.k.some((PP => gP.contains(PP))) || !1 !== (null === (JP = PP.defaultView) || void 0 === JP || null === (RP = JP.matchMedia) || void 0 === RP ? void 0 : RP.call(JP, lP).matches)) return !1;
-      const jP = PP.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        vP = null === jP || void 0 === jP ? void 0 : jP.closest(".BottomMiddleElements"),
-        yP = null === jP || void 0 === jP ? void 0 : jP.parentElement,
-        zP = null === yP || void 0 === yP ? void 0 : yP.querySelector(".HotBarGameItemsContainer");
-      if (!jP || !vP || !yP || !zP || vP.classList.contains("TouchInventoryOpen") || jP.querySelector("[data-pressing]")) return !1;
-      const pP = wP(jP, gP),
-        xP = SP.get(vP),
-        LP = {
+    function Ke(ee) {
+      var Qe, je, oe;
+      const Ke = ee.documentElement.classList;
+      if (!Ke.contains("TouchHotbar") || !Ke.contains("TouchHotbarKeysAbove") || le.g.some((ee => Ke.contains(ee))) || !1 !== (null === (Qe = ee.defaultView) || void 0 === Qe || null === (je = Qe.matchMedia) || void 0 === je ? void 0 : je.call(Qe, Ye).matches)) return !1;
+      const ie = ee.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        Ae = null === ie || void 0 === ie ? void 0 : ie.closest(".BottomMiddleElements"),
+        we = null === ie || void 0 === ie ? void 0 : ie.parentElement,
+        fe = null === we || void 0 === we ? void 0 : we.querySelector(".HotBarGameItemsContainer");
+      if (!ie || !Ae || !we || !fe || Ae.classList.contains("TouchInventoryOpen") || ie.querySelector("[data-pressing]")) return !1;
+      const Ne = re(ie, Ke),
+        Pe = Re.get(Ae),
+        me = {
           shift: 0,
           rise: null
         };
-      let HP = 0;
-      if (pP) {
-        var ZP;
-        const JP = zP.getBoundingClientRect(),
-          RP = pP.right - pP.left,
-          SP = pP.bottom - pP.top;
-        LP.shift = (0, AP.T)({
-          start: JP.left,
-          end: JP.right,
-          width: RP,
-          zoneRight: (0, AP.r)(PP)
+      let pe = 0;
+      if (Ne) {
+        var ce;
+        const Qe = fe.getBoundingClientRect(),
+          je = Ne.right - Ne.left,
+          Re = Ne.bottom - Ne.top;
+        me.shift = (0, le.R)({
+          start: Qe.left,
+          end: Qe.right,
+          width: je,
+          zoneRight: (0, le.n)(ee)
         });
-        const GP = yP.getBoundingClientRect().top,
-          lP = (0, AP.o)(vP, GP),
-          wP = (0, AP.C)(vP).filter((PP => !PP.classList.contains("BottomScreenMessage"))),
-          IP = (null !== (ZP = null === xP || void 0 === xP ? void 0 : xP.shift) && void 0 !== ZP ? ZP : 0) === LP.shift,
-          jP = (PP, fP) => {
-            const sP = JP.left + fP;
-            return (0, AP.u)(PP, vP, {
-              left: sP,
-              right: sP + RP,
-              height: SP,
-              rowTop: GP,
-              besideBottom: lP,
-              obstacles: wP
-            }, `${Math.round(JP.left)}+${fP}:${Math.round(RP)}x${Math.round(SP)}`, IP)
+        const ne = we.getBoundingClientRect().top,
+          Ye = (0, le.j)(Ae, ne),
+          re = (0, le.B)(Ae).filter((ee => !ee.classList.contains("BottomScreenMessage"))),
+          oe = (null !== (ce = null === Pe || void 0 === Pe ? void 0 : Pe.shift) && void 0 !== ce ? ce : 0) === me.shift,
+          ie = (ee, Me) => {
+            const ae = Qe.left + Me;
+            return (0, le.q)(ee, Ae, {
+              left: ae,
+              right: ae + je,
+              height: Re,
+              rowTop: ne,
+              besideBottom: Ye,
+              obstacles: re
+            }, `${Math.round(Qe.left)}+${Me}:${Math.round(je)}x${Math.round(Re)}`, oe)
           };
-        if (LP.rise = jP(fP, LP.shift), 0 !== LP.shift && (gP.contains("HudMove-shop") || gP.contains("HudMove-bag"))) {
-          const PP = PP => null === PP ? lP : GP - PP;
-          HP = Math.round(PP(jP(sP, 0)) - PP(LP.rise))
+        if (me.rise = ie(Me, me.shift), 0 !== me.shift && (Ke.contains("HudMove-shop") || Ke.contains("HudMove-bag"))) {
+          const ee = ee => null === ee ? Ye : ne - ee;
+          pe = Math.round(ee(ie(ae, 0)) - ee(me.rise))
         }
       }
-      return SP.set(vP, LP), (null !== (IP = GP.get(vP)) && void 0 !== IP ? IP : 0) !== HP && (0 === HP ? vP.style.removeProperty("--touch-keys-above-moved-drop") : vP.style.setProperty("--touch-keys-above-moved-drop", `${HP}px`), GP.set(vP, HP)), (0, AP.M)(vP, xP, LP, {
+      return Re.set(Ae, me), (null !== (oe = ne.get(Ae)) && void 0 !== oe ? oe : 0) !== pe && (0 === pe ? Ae.style.removeProperty("--touch-keys-above-moved-drop") : Ae.style.setProperty("--touch-keys-above-moved-drop", `${pe}px`), ne.set(Ae, pe)), (0, le.J)(Ae, Pe, me, {
         shift: "--touch-keys-above-shift",
         riseClass: "KeysAboveUp",
         rise: "--touch-keys-above-rise"
       })
     }
   },
-  11269: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => aP,
-      f: () => OP
+  11253: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Fe,
+      h: () => Le
     });
-    var AP = RP(71),
-      fP = RP(23),
-      sP = RP(11251),
-      SP = RP(4003),
-      GP = RP(11271),
-      lP = RP(5573),
-      wP = RP(1348),
-      IP = RP(11277),
-      gP = RP(11280);
-    const jP = 8,
-      vP = 10,
-      yP = 6.5;
+    var le = je(69),
+      Me = je(28),
+      ae = je(11239),
+      Re = je(4005),
+      ne = je(11262),
+      Ye = je(5546),
+      re = je(1329),
+      oe = je(11267),
+      Ke = je(11272);
+    const ie = 8,
+      Ae = 10,
+      we = 6.5;
 
-    function zP(PP) {
-      var JP, RP, AP, fP;
-      const sP = PP.querySelector(".BottomMiddleElements"),
-        SP = null === sP || void 0 === sP || null === (JP = sP.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === JP ? void 0 : JP.getBoundingClientRect();
-      if (!sP || !SP || 0 === SP.width || sP.classList.contains("TouchInventoryOpen")) return;
-      const lP = null === (RP = sP.querySelector(":scope > .AuraBarWrapper")) || void 0 === RP ? void 0 : RP.getBoundingClientRect(),
-        wP = parseFloat(null !== (AP = null === (fP = PP.defaultView) || void 0 === fP ? void 0 : fP.getComputedStyle(PP.documentElement).fontSize) && void 0 !== AP ? AP : "") || 16,
-        gP = [...(0, IP.C)(sP), ...Array.from(sP.querySelectorAll(IP.h)), ...Array.from(sP.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((PP => PP.classList.contains("TouchInventoryKey") ? (0, GP.g)(PP) : PP.getBoundingClientRect())).filter((PP => null !== PP && PP.right > PP.left && PP.bottom > PP.top)),
-        zP = lP && lP.height > 0 ? null : function(PP) {
+    function fe(ee) {
+      var Qe, je, le, Me;
+      const ae = ee.querySelector(".BottomMiddleElements"),
+        Re = null === ae || void 0 === ae || null === (Qe = ae.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === Qe ? void 0 : Qe.getBoundingClientRect();
+      if (!ae || !Re || 0 === Re.width || ae.classList.contains("TouchInventoryOpen")) return;
+      const Ye = null === (je = ae.querySelector(":scope > .AuraBarWrapper")) || void 0 === je ? void 0 : je.getBoundingClientRect(),
+        re = parseFloat(null !== (le = null === (Me = ee.defaultView) || void 0 === Me ? void 0 : Me.getComputedStyle(ee.documentElement).fontSize) && void 0 !== le ? le : "") || 16,
+        Ke = [...(0, oe.B)(ae), ...Array.from(ae.querySelectorAll(oe.f)), ...Array.from(ae.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((ee => ee.classList.contains("TouchInventoryKey") ? (0, ne.e)(ee) : ee.getBoundingClientRect())).filter((ee => null !== ee && ee.right > ee.left && ee.bottom > ee.top)),
+        fe = Ye && Ye.height > 0 ? null : function(ee) {
           let {
-            slotsLeft: JP,
-            slotsRight: RP,
-            slotsTop: AP,
-            reach: fP,
-            minRoom: sP,
-            boxes: SP
-          } = PP, GP = RP + jP;
-          for (const wP of SP) wP.left < RP && wP.right > JP && wP.top < AP && wP.bottom > AP - fP && (GP = Math.min(GP, wP.left));
-          const lP = Math.floor(GP - jP - JP);
-          return lP >= sP ? lP : null
+            slotsLeft: Qe,
+            slotsRight: je,
+            slotsTop: le,
+            reach: Me,
+            minRoom: ae,
+            boxes: Re
+          } = ee, ne = je + ie;
+          for (const re of Re) re.left < je && re.right > Qe && re.top < le && re.bottom > le - Me && (ne = Math.min(ne, re.left));
+          const Ye = Math.floor(ne - ie - Qe);
+          return Ye >= ae ? Ye : null
         }({
-          slotsLeft: SP.left,
-          slotsRight: SP.right,
-          slotsTop: SP.top,
-          reach: yP * wP,
-          minRoom: vP * wP,
-          boxes: gP
+          slotsLeft: Re.left,
+          slotsRight: Re.right,
+          slotsTop: Re.top,
+          reach: we * re,
+          minRoom: Ae * re,
+          boxes: Ke
         }),
-        pP = null === zP ? "" : `${zP}px`;
-      sP.style.getPropertyValue("--selected-name-room") !== pP && (0, IP.P)(sP, "NameOverSlots", "--selected-name-room", zP)
+        Ne = null === fe ? "" : `${fe}px`;
+      ae.style.getPropertyValue("--selected-name-room") !== Ne && (0, oe.N)(ae, "NameOverSlots", "--selected-name-room", fe)
     }
-    var pP = RP(11284);
+    var Ne = je(11278);
 
-    function xP(PP) {
-      var JP, RP, AP, fP;
-      let sP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JP => (0, IP.I)({
-        ...PP,
-        ...JP
+    function Pe(ee) {
+      var Qe, je, le, Me;
+      let ae = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Qe => (0, oe.G)({
+        ...ee,
+        ...Qe
       });
-      if (PP.shopMoved) {
-        const JP = (0, IP.T)({
-            start: PP.slotsLeft,
-            end: PP.slotsRight,
-            width: PP.width,
-            zoneRight: PP.zoneRight
+      if (ee.shopMoved) {
+        const Qe = (0, oe.R)({
+            start: ee.slotsLeft,
+            end: ee.slotsRight,
+            width: ee.width,
+            zoneRight: ee.zoneRight
           }),
-          RP = PP.slotsLeft + JP;
+          je = ee.slotsLeft + Qe;
         return {
           overSlots: !0,
-          shift: JP,
-          rise: sP({
+          shift: Qe,
+          rise: ae({
             overSlots: !0,
-            left: RP,
-            right: RP + PP.width,
-            height: PP.height,
-            besideBottom: PP.besideBottom
+            left: je,
+            right: je + ee.width,
+            height: ee.height,
+            besideBottom: ee.besideBottom
           })
         }
       }
-      const SP = null !== (JP = PP.endLift) && void 0 !== JP ? JP : 0,
-        GP = Math.min(null !== (RP = PP.roomWidth) && void 0 !== RP ? RP : PP.width, PP.width),
-        lP = Math.min(null !== (AP = PP.roomHeight) && void 0 !== AP ? AP : PP.height, PP.height),
-        wP = SP > 0 || GP !== PP.width || lP !== PP.height,
-        gP = {
+      const Re = null !== (Qe = ee.endLift) && void 0 !== Qe ? Qe : 0,
+        ne = Math.min(null !== (je = ee.roomWidth) && void 0 !== je ? je : ee.width, ee.width),
+        Ye = Math.min(null !== (le = ee.roomHeight) && void 0 !== le ? le : ee.height, ee.height),
+        re = Re > 0 || ne !== ee.width || Ye !== ee.height,
+        Ke = {
           overSlots: !1,
-          left: PP.endRight - GP,
-          right: PP.endRight,
-          height: lP,
-          besideBottom: PP.endBottom,
-          judge: wP
+          left: ee.endRight - ne,
+          right: ee.endRight,
+          height: Ye,
+          besideBottom: ee.endBottom,
+          judge: re
         },
-        jP = function(PP, JP, RP, AP) {
-          const fP = IP.c;
-          return ZP(PP, JP, RP, AP, PP.touchKeys, fP, (PP => ({
-            left: JP.left - fP,
-            top: PP - JP.height - fP,
-            right: JP.right + fP,
-            bottom: PP + fP
+        ie = function(ee, Qe, je, le) {
+          const Me = oe.b;
+          return ce(ee, Qe, je, le, ee.touchKeys, Me, (ee => ({
+            left: Qe.left - Me,
+            top: ee - Qe.height - Me,
+            right: Qe.right + Me,
+            bottom: ee + Me
           })))
-        }(PP, gP, sP(gP), sP);
-      if (!wP) return {
+        }(ee, Ke, ae(Ke), ae);
+      if (!re) return {
         overSlots: !1,
         shift: 0,
-        rise: LP(PP, HP(PP, gP, jP, sP))
+        rise: me(ee, pe(ee, Ke, ie, ae))
       };
-      const vP = PP.endBottom - SP,
-        yP = null === jP ? vP : Math.min(vP, PP.rowTop - jP),
-        zP = {
+      const Ae = ee.endBottom - Re,
+        we = null === ie ? Ae : Math.min(Ae, ee.rowTop - ie),
+        fe = {
           overSlots: !1,
-          left: PP.endRight - PP.width,
-          right: PP.endRight,
-          height: PP.height,
-          besideBottom: yP
+          left: ee.endRight - ee.width,
+          right: ee.endRight,
+          height: ee.height,
+          besideBottom: we
         },
-        pP = yP === vP ? sP(zP) : null !== (fP = sP(zP)) && void 0 !== fP ? fP : Math.ceil(PP.rowTop - yP);
+        Ne = we === Ae ? ae(fe) : null !== (Me = ae(fe)) && void 0 !== Me ? Me : Math.ceil(ee.rowTop - we);
       return {
         overSlots: !1,
         shift: 0,
-        rise: LP(PP, HP(PP, zP, pP, sP))
+        rise: me(ee, pe(ee, fe, Ne, ae))
       }
     }
 
-    function LP(PP, JP) {
-      return null === JP ? null : Math.min(JP, Math.max(0, Math.floor(PP.rowTop - PP.height)))
+    function me(ee, Qe) {
+      return null === Qe ? null : Math.min(Qe, Math.max(0, Math.floor(ee.rowTop - ee.height)))
     }
 
-    function HP(PP, JP, RP, AP) {
-      var fP;
-      const sP = JP.right - Math.max(PP.width, nP);
-      return ZP(PP, JP, RP, AP, null !== (fP = PP.keyFaces) && void 0 !== fP ? fP : [], IP.f, (RP => ({
-        left: sP,
-        top: RP - Math.max(PP.height, nP),
-        right: JP.right,
-        bottom: RP
+    function pe(ee, Qe, je, le) {
+      var Me;
+      const ae = Qe.right - Math.max(ee.width, ve);
+      return ce(ee, Qe, je, le, null !== (Me = ee.keyFaces) && void 0 !== Me ? Me : [], oe.c, (je => ({
+        left: ae,
+        top: je - Math.max(ee.height, ve),
+        right: Qe.right,
+        bottom: je
       })))
     }
 
-    function ZP(PP, JP, RP, AP, fP, sP, SP) {
-      return (0, IP.J)(RP, fP, (RP => SP(null === RP ? JP.besideBottom : PP.rowTop - RP)), (RP => {
-        var fP;
-        const SP = RP - sP;
-        return null !== (fP = AP({
-          ...JP,
-          besideBottom: SP,
+    function ce(ee, Qe, je, le, Me, ae, Re) {
+      return (0, oe.H)(je, Me, (je => Re(null === je ? Qe.besideBottom : ee.rowTop - je)), (je => {
+        var Me;
+        const Re = je - ae;
+        return null !== (Me = le({
+          ...Qe,
+          besideBottom: Re,
           judge: !0
-        })) && void 0 !== fP ? fP : Math.ceil(PP.rowTop - SP)
+        })) && void 0 !== Me ? Me : Math.ceil(ee.rowTop - Re)
       }))
     }
-    const nP = 36,
-      DP = 6,
-      TP = new WeakMap,
-      hP = new WeakMap;
+    const ve = 36,
+      Se = 6,
+      he = new WeakMap,
+      Ge = new WeakMap;
 
-    function aP(PP) {
-      YP(PP) && YP(PP), (0, gP.c)(PP), (0, pP.e)(PP), (0, IP.z)(PP), zP(PP)
+    function Fe(ee) {
+      ge(ee) && ge(ee), (0, Ke.h)(ee), (0, Ne.c)(ee), (0, oe.x)(ee), fe(ee)
     }
 
-    function YP(PP) {
-      var JP, RP, AP;
-      const fP = PP.documentElement.classList;
-      if (!(0, IP.x)(fP) || fP.contains("HudMove-shop") && (null === (JP = PP.defaultView) || void 0 === JP || null === (RP = JP.matchMedia) || void 0 === RP || !RP.call(JP, wP.e).matches)) return !1;
-      const sP = PP.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        SP = null === sP || void 0 === sP ? void 0 : sP.parentElement,
-        GP = null === sP || void 0 === sP ? void 0 : sP.closest(".BottomMiddleElements"),
-        lP = null === GP || void 0 === GP ? void 0 : GP.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!sP || !SP || !GP || !lP || GP.classList.contains("TouchInventoryOpen")) return !1;
-      const gP = sP.getBoundingClientRect(),
-        jP = function(PP, JP) {
-          var RP;
-          const AP = JP.querySelector(".BagKey");
-          if (PP.documentElement.classList.contains("TouchHotbarHasBag") && AP) {
-            const PP = JP.getBoundingClientRect(),
-              RP = AP.offsetHeight,
-              fP = Math.max(0, AP.getBoundingClientRect().height - RP);
-            return RP > 0 ? {
-              right: PP.right,
-              bottom: PP.bottom - RP - DP,
-              lift: fP
+    function ge(ee) {
+      var Qe, je, le;
+      const Me = ee.documentElement.classList;
+      if (!(0, oe.t)(Me) || Me.contains("HudMove-shop") && (null === (Qe = ee.defaultView) || void 0 === Qe || null === (je = Qe.matchMedia) || void 0 === je || !je.call(Qe, re.d).matches)) return !1;
+      const ae = ee.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        Re = null === ae || void 0 === ae ? void 0 : ae.parentElement,
+        ne = null === ae || void 0 === ae ? void 0 : ae.closest(".BottomMiddleElements"),
+        Ye = null === ne || void 0 === ne ? void 0 : ne.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!ae || !Re || !ne || !Ye || ne.classList.contains("TouchInventoryOpen")) return !1;
+      const Ke = ae.getBoundingClientRect(),
+        ie = function(ee, Qe) {
+          var je;
+          const le = Qe.querySelector(".BagKey");
+          if (ee.documentElement.classList.contains("TouchHotbarHasBag") && le) {
+            const ee = Qe.getBoundingClientRect(),
+              je = le.offsetHeight,
+              Me = Math.max(0, le.getBoundingClientRect().height - je);
+            return je > 0 ? {
+              right: ee.right,
+              bottom: ee.bottom - je - Se,
+              lift: Me
             } : null
           }
-          const fP = PP.querySelector(".HotBarContainer.Touch .HotBarArrow.Next"),
-            sP = null === fP || void 0 === fP || null === (RP = fP.querySelector(":scope > .UiItemIcon")) || void 0 === RP ? void 0 : RP.getBoundingClientRect();
-          return fP && sP && sP.height > 0 ? {
-            right: fP.getBoundingClientRect().right,
-            bottom: sP.top - DP,
+          const Me = ee.querySelector(".HotBarContainer.Touch .HotBarArrow.Next"),
+            ae = null === Me || void 0 === Me || null === (je = Me.querySelector(":scope > .UiItemIcon")) || void 0 === je ? void 0 : je.getBoundingClientRect();
+          return Me && ae && ae.height > 0 ? {
+            right: Me.getBoundingClientRect().right,
+            bottom: ae.top - Se,
             lift: 0
           } : null
-        }(PP, SP);
-      if (0 === gP.width || null === jP) return !1;
-      const vP = lP.getBoundingClientRect(),
-        yP = SP.getBoundingClientRect().top,
-        zP = TP.get(GP),
-        pP = (0, IP.C)(GP),
-        LP = xP({
-          slotsLeft: vP.left,
-          slotsRight: vP.right,
-          width: gP.width,
-          height: gP.height,
-          roomWidth: sP.offsetWidth || gP.width,
-          roomHeight: sP.offsetHeight || gP.height,
-          zoneRight: (0, IP.r)(PP),
-          rowTop: yP,
-          besideBottom: (0, IP.o)(GP, yP),
+        }(ee, Re);
+      if (0 === Ke.width || null === ie) return !1;
+      const Ae = Ye.getBoundingClientRect(),
+        we = Re.getBoundingClientRect().top,
+        fe = he.get(ne),
+        Ne = (0, oe.B)(ne),
+        me = Pe({
+          slotsLeft: Ae.left,
+          slotsRight: Ae.right,
+          width: Ke.width,
+          height: Ke.height,
+          roomWidth: ae.offsetWidth || Ke.width,
+          roomHeight: ae.offsetHeight || Ke.height,
+          zoneRight: (0, oe.n)(ee),
+          rowTop: we,
+          besideBottom: (0, oe.j)(ne, we),
           obstacles: [],
-          endRight: jP.right,
-          endBottom: jP.bottom,
-          endLift: jP.lift,
-          touchKeys: mP(PP),
-          keyFaces: iP(PP),
-          shopMoved: fP.contains("HudMove-shop")
-        }, (PP => {
-          var JP;
+          endRight: ie.right,
+          endBottom: ie.bottom,
+          endLift: ie.lift,
+          touchKeys: ze(ee),
+          keyFaces: te(ee),
+          shopMoved: Me.contains("HudMove-shop")
+        }, (ee => {
+          var Qe;
           const {
-            overSlots: RP,
-            judge: AP = !1
-          } = PP, fP = Math.round(PP.left - vP.left);
-          return (0, IP.u)(hP, GP, {
-            ...PP,
-            rowTop: yP,
-            obstacles: pP
-          }, `${RP?`slots ${fP}`:`end ${Math.round(jP.bottom-PP.besideBottom)}`}:${Math.round(PP.right-PP.left)}x${Math.round(PP.height)}`, !AP && (null !== (JP = null === zP || void 0 === zP ? void 0 : zP.overSlots) && void 0 !== JP && JP) === RP && (!RP || (null === zP || void 0 === zP ? void 0 : zP.shift) === fP))
+            overSlots: je,
+            judge: le = !1
+          } = ee, Me = Math.round(ee.left - Ae.left);
+          return (0, oe.q)(Ge, ne, {
+            ...ee,
+            rowTop: we,
+            obstacles: Ne
+          }, `${je?`slots ${Me}`:`end ${Math.round(ie.bottom-ee.besideBottom)}`}:${Math.round(ee.right-ee.left)}x${Math.round(ee.height)}`, !le && (null !== (Qe = null === fe || void 0 === fe ? void 0 : fe.overSlots) && void 0 !== Qe && Qe) === je && (!je || (null === fe || void 0 === fe ? void 0 : fe.shift) === Me))
         }));
-      TP.set(GP, LP), (null === zP || void 0 === zP ? void 0 : zP.overSlots) !== LP.overSlots && GP.classList.toggle("ShopOverSlots", LP.overSlots);
-      return (0, IP.M)(GP, zP, LP, {
+      he.set(ne, me), (null === fe || void 0 === fe ? void 0 : fe.overSlots) !== me.overSlots && ne.classList.toggle("ShopOverSlots", me.overSlots);
+      return (0, oe.J)(ne, fe, me, {
         shift: "--touch-shop-above-shift",
         riseClass: "ShopAboveUp",
         rise: "--touch-shop-above-rise"
-      }) || (null !== (AP = null === zP || void 0 === zP ? void 0 : zP.overSlots) && void 0 !== AP && AP) !== LP.overSlots
+      }) || (null !== (le = null === fe || void 0 === fe ? void 0 : fe.overSlots) && void 0 !== le && le) !== me.overSlots
     }
 
-    function iP(PP) {
-      return Array.from(PP.querySelectorAll(WP)).flatMap((PP => {
-        const JP = PP.firstElementChild ? (0, GP.c)(PP) : null;
-        return JP && JP.right > JP.left && JP.bottom > JP.top ? [JP] : []
+    function te(ee) {
+      return Array.from(ee.querySelectorAll(Be)).flatMap((ee => {
+        const Qe = ee.firstElementChild ? (0, ne.c)(ee) : null;
+        return Qe && Qe.right > Qe.left && Qe.bottom > Qe.top ? [Qe] : []
       }))
     }
-    const WP = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)";
+    const Be = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)";
 
-    function mP(PP) {
-      return Array.from(PP.querySelectorAll(WP)).flatMap((PP => {
-        const JP = PP.getBoundingClientRect();
-        return JP.width > 0 && JP.height > 0 ? [(0, sP.j)(JP)] : []
+    function ze(ee) {
+      return Array.from(ee.querySelectorAll(Be)).flatMap((ee => {
+        const Qe = ee.getBoundingClientRect();
+        return Qe.width > 0 && Qe.height > 0 ? [(0, ae.h)(Qe)] : []
       }))
     }
 
-    function OP(PP, JP, RP) {
-      (0, AP.useLayoutEffect)((() => {
-        var JP;
-        const AP = null === (JP = PP.current) || void 0 === JP ? void 0 : JP.closest(".BottomMiddleElements");
-        if (!AP || RP) return;
-        const sP = new ResizeObserver((() => {
-          yP(!1)
+    function Le(ee, Qe, je) {
+      (0, le.useLayoutEffect)((() => {
+        var Qe;
+        const le = null === (Qe = ee.current) || void 0 === Qe ? void 0 : Qe.closest(".BottomMiddleElements");
+        if (!le || je) return;
+        const ae = new ResizeObserver((() => {
+          we(!1)
         }));
-        let GP = "";
-        const wP = new MutationObserver((PP => {
-            const JP = (0, pP.h)(PP[0].target);
-            JP !== GP && (GP = JP, yP(!1))
+        let ne = "";
+        const re = new MutationObserver((ee => {
+            const Qe = (0, Ne.g)(ee[0].target);
+            Qe !== ne && (ne = Qe, we(!1))
           })),
-          gP = () => {
-            sP.disconnect(), wP.disconnect();
-            const PP = document.querySelector(".JoystickZone"),
-              JP = null === PP || void 0 === PP ? void 0 : PP.querySelector(".Joystick");
-            JP && (GP = (0, pP.h)(JP), wP.observe(JP, {
+          Ke = () => {
+            ae.disconnect(), re.disconnect();
+            const ee = document.querySelector(".JoystickZone"),
+              Qe = null === ee || void 0 === ee ? void 0 : ee.querySelector(".Joystick");
+            Qe && (ne = (0, Ne.g)(Qe), re.observe(Qe, {
               attributes: !0,
               attributeFilter: ["class", "style"]
             }));
-            for (const RP of [PP, document.querySelector(".BottomRightElements"), AP, AP.querySelector(".HotBarGameItemsContainer"), ...(0, IP.C)(AP), ...AP.querySelectorAll(IP.h)]) RP && sP.observe(RP)
+            for (const je of [ee, document.querySelector(".BottomRightElements"), le, le.querySelector(".HotBarGameItemsContainer"), ...(0, oe.B)(le), ...le.querySelectorAll(oe.f)]) je && ae.observe(je)
           };
-        let jP = null,
-          vP = !1;
-        const yP = PP => {
-            vP ||= PP, jP ??= requestAnimationFrame((() => {
-              jP = null, vP && (vP = !1, gP()), aP(document)
+        let ie = null,
+          Ae = !1;
+        const we = ee => {
+            Ae ||= ee, ie ??= requestAnimationFrame((() => {
+              ie = null, Ae && (Ae = !1, Ke()), Fe(document)
             }))
           },
-          zP = new MutationObserver((() => {
-            yP(!0)
+          fe = new MutationObserver((() => {
+            we(!0)
           }));
-        zP.observe(AP, {
+        fe.observe(le, {
           childList: !0
         });
-        for (const PP of (0, IP.F)(AP)) zP.observe(PP, {
+        for (const ee of (0, oe.C)(le)) fe.observe(ee, {
           childList: !0,
           subtree: !0
         });
-        aP(document), gP();
-        const xP = () => {
-            yP(!0)
+        Fe(document), Ke();
+        const Pe = () => {
+            we(!0)
           },
-          LP = [(0, fP.o)(SP.f, xP), (0, fP.o)(lP.e, xP)],
-          HP = new MutationObserver((() => {
-            yP(!1)
+          me = [(0, Me.k)(Re.e, Pe), (0, Me.k)(Ye.d, Pe)],
+          pe = new MutationObserver((() => {
+            we(!1)
           }));
-        return PP.current && HP.observe(PP.current, {
+        return ee.current && pe.observe(ee.current, {
           attributes: !0,
           attributeFilter: ["data-pressing"],
           subtree: !0
         }), () => {
-          HP.disconnect(), null !== jP && cancelAnimationFrame(jP), sP.disconnect(), wP.disconnect(), zP.disconnect();
-          for (const PP of LP) PP()
+          pe.disconnect(), null !== ie && cancelAnimationFrame(ie), ae.disconnect(), re.disconnect(), fe.disconnect();
+          for (const ee of me) ee()
         }
-      }), [PP, JP, RP])
+      }), [ee, Qe, je])
     }
   },
-  11284: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => zP,
-      h: () => yP
+  11278: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => fe,
+      g: () => we
     });
-    var AP = RP(11251),
-      fP = RP(11277),
-      sP = RP(11280),
-      SP = RP(6029);
-    const GP = 36;
+    var le = je(11239),
+      Me = je(11267),
+      ae = je(11272),
+      Re = je(5986);
+    const ne = 36;
 
-    function lP(PP, JP, RP, sP) {
-      var SP, GP;
-      let lP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : fP.c;
-      if (!JP) return {
+    function Ye(ee, Qe, je, ae) {
+      var Re, ne;
+      let Ye = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Me.b;
+      if (!Qe) return {
         x: 0,
         y: 0
       };
-      const wP = {
-        left: JP.left - lP,
-        top: JP.top - lP,
-        right: JP.right + lP,
-        bottom: JP.bottom + lP
+      const re = {
+        left: Qe.left - Ye,
+        top: Qe.top - Ye,
+        right: Qe.right + Ye,
+        bottom: Qe.bottom + Ye
       };
-      if (!(0, AP.o)(PP, wP, 0)) return {
+      if (!(0, le.o)(ee, re, 0)) return {
         x: 0,
         y: 0
       };
-      const IP = [{
+      const oe = [{
           x: 0,
-          y: wP.top - PP.bottom
+          y: re.top - ee.bottom
         }, {
           x: 0,
-          y: wP.bottom - PP.top
+          y: re.bottom - ee.top
         }, {
-          x: wP.left - PP.right,
+          x: re.left - ee.right,
           y: 0
         }, {
-          x: wP.right - PP.left,
+          x: re.right - ee.left,
           y: 0
-        }].sort(((PP, JP) => Math.abs(PP.x) + Math.abs(PP.y) - (Math.abs(JP.x) + Math.abs(JP.y)))),
-        gP = JP => ({
-          left: PP.left + JP.x,
-          top: PP.top + JP.y,
-          right: PP.right + JP.x,
-          bottom: PP.bottom + JP.y
+        }].sort(((ee, Qe) => Math.abs(ee.x) + Math.abs(ee.y) - (Math.abs(Qe.x) + Math.abs(Qe.y)))),
+        Ke = Qe => ({
+          left: ee.left + Qe.x,
+          top: ee.top + Qe.y,
+          right: ee.right + Qe.x,
+          bottom: ee.bottom + Qe.y
         }),
-        jP = PP => {
-          const JP = gP(PP);
-          return JP.left >= RP.left && JP.top >= RP.top && JP.right <= RP.right && JP.bottom <= RP.bottom
+        ie = ee => {
+          const Qe = Ke(ee);
+          return Qe.left >= je.left && Qe.top >= je.top && Qe.right <= je.right && Qe.bottom <= je.bottom
         },
-        vP = null !== (SP = null !== (GP = IP.find((PP => jP(PP) && (PP => !sP.some((JP => (0, AP.o)(gP(PP), JP, 0))))(PP)))) && void 0 !== GP ? GP : IP.find(jP)) && void 0 !== SP ? SP : IP[0];
+        Ae = null !== (Re = null !== (ne = oe.find((ee => ie(ee) && (ee => !ae.some((Qe => (0, le.o)(Ke(ee), Qe, 0))))(ee)))) && void 0 !== ne ? ne : oe.find(ie)) && void 0 !== Re ? Re : oe[0];
       return {
-        x: Math.round(vP.x),
-        y: Math.round(vP.y)
+        x: Math.round(Ae.x),
+        y: Math.round(Ae.y)
       }
     }
 
-    function wP(PP, JP, RP, sP) {
-      let SP = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : fP.c;
-      if (!JP || !(0, AP.o)(PP, {
-          left: JP.left - SP,
-          top: JP.top - SP,
-          right: JP.right + SP,
-          bottom: JP.bottom + SP
+    function re(ee, Qe, je, ae) {
+      let Re = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Me.b;
+      if (!Qe || !(0, le.o)(ee, {
+          left: Qe.left - Re,
+          top: Qe.top - Re,
+          right: Qe.right + Re,
+          bottom: Qe.bottom + Re
         }, 0)) return {
         x: 0,
         y: 0
       };
-      const GP = (0, fP.J)(Math.floor(JP.top - SP - PP.bottom), sP, (JP => ({
-        left: PP.left,
-        top: PP.top + JP,
-        right: PP.right,
-        bottom: PP.bottom + JP
-      })), (JP => Math.floor(JP - SP - PP.bottom)));
-      return PP.top + GP >= RP.top ? {
+      const ne = (0, Me.H)(Math.floor(Qe.top - Re - ee.bottom), ae, (Qe => ({
+        left: ee.left,
+        top: ee.top + Qe,
+        right: ee.right,
+        bottom: ee.bottom + Qe
+      })), (Qe => Math.floor(Qe - Re - ee.bottom)));
+      return ee.top + ne >= je.top ? {
         x: 0,
-        y: GP
+        y: ne
       } : {
         x: 0,
         y: 0
       }
     }
-    const IP = new WeakMap,
-      gP = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
+    const oe = new WeakMap,
+      Ke = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
 
-    function jP(PP, JP) {
-      var RP;
-      const AP = `${JP.x},${JP.y}`;
-      if ((null !== (RP = IP.get(PP)) && void 0 !== RP ? RP : "0,0") !== AP) {
-        IP.set(PP, AP);
-        for (const [RP, fP] of [
-            [gP[0], 0 === JP.x ? "" : `${JP.x}px`],
-            [gP[1], 0 === JP.y ? "" : `${JP.y}px`],
-            [gP[2], "0,0" === AP ? "" : "1"]
-          ]) "" === fP ? PP.style.removeProperty(RP) : PP.style.setProperty(RP, fP)
+    function ie(ee, Qe) {
+      var je;
+      const le = `${Qe.x},${Qe.y}`;
+      if ((null !== (je = oe.get(ee)) && void 0 !== je ? je : "0,0") !== le) {
+        oe.set(ee, le);
+        for (const [je, Me] of [
+            [Ke[0], 0 === Qe.x ? "" : `${Qe.x}px`],
+            [Ke[1], 0 === Qe.y ? "" : `${Qe.y}px`],
+            [Ke[2], "0,0" === le ? "" : "1"]
+          ]) "" === Me ? ee.style.removeProperty(je) : ee.style.setProperty(je, Me)
       }
     }
-    const vP = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".HotBarContainer.Touch .HotBarArrow", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", ");
+    const Ae = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".HotBarContainer.Touch .HotBarArrow", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", ");
 
-    function yP(PP) {
+    function we(ee) {
       const {
-        classList: JP,
-        style: RP
-      } = PP, AP = JP.contains("Resting") || JP.contains("AutorunHome");
-      return [JP.contains("Resting"), AP, RP.display, RP.width, AP ? RP.transform : "" !== RP.transform].join("|")
+        classList: Qe,
+        style: je
+      } = ee, le = Qe.contains("Resting") || Qe.contains("AutorunHome");
+      return [Qe.contains("Resting"), le, je.display, je.width, le ? je.transform : "" !== je.transform].join("|")
     }
 
-    function zP(PP) {
-      var JP;
-      const RP = PP.documentElement.classList,
-        AP = PP.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        IP = null === AP || void 0 === AP ? void 0 : AP.closest(".BottomMiddleElements"),
-        gP = null !== IP && void 0 !== IP ? IP : PP.querySelector(".BottomMiddleElements"),
-        yP = PP.defaultView,
-        zP = (0, fP.x)(RP) && !RP.contains("HudMove-shop");
-      if (!AP || !IP || !yP || !RP.contains("TouchHotbar") || !zP && (!RP.contains("TouchHotbarKeysAbove") || !0 !== (null === (JP = yP.matchMedia) || void 0 === JP ? void 0 : JP.call(yP, sP.b).matches)) || "hidden" === getComputedStyle(AP).visibility) return void(gP && jP(gP, {
+    function fe(ee) {
+      var Qe;
+      const je = ee.documentElement.classList,
+        le = ee.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        oe = null === le || void 0 === le ? void 0 : le.closest(".BottomMiddleElements"),
+        Ke = null !== oe && void 0 !== oe ? oe : ee.querySelector(".BottomMiddleElements"),
+        we = ee.defaultView,
+        fe = (0, Me.t)(je) && !je.contains("HudMove-shop");
+      if (!le || !oe || !we || !je.contains("TouchHotbar") || !fe && (!je.contains("TouchHotbarKeysAbove") || !0 !== (null === (Qe = we.matchMedia) || void 0 === Qe ? void 0 : Qe.call(we, ae.e).matches)) || "hidden" === getComputedStyle(le).visibility) return void(Ke && ie(Ke, {
         x: 0,
         y: 0
       }));
-      if (AP.closest(".InventoryOpen") || PP.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const pP = function(PP, JP) {
-        const RP = PP.querySelector(".JoystickZone .Joystick"),
-          AP = null === RP || void 0 === RP ? void 0 : RP.closest(".JoystickZone");
-        if (!RP || !AP) return null;
-        const fP = RP.classList.contains("Resting"),
-          sP = fP && PP.documentElement.classList.contains(SP.d),
-          GP = function(PP) {
+      if (le.closest(".InventoryOpen") || ee.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const Ne = function(ee, Qe) {
+        const je = ee.querySelector(".JoystickZone .Joystick"),
+          le = null === je || void 0 === je ? void 0 : je.closest(".JoystickZone");
+        if (!je || !le) return null;
+        const Me = je.classList.contains("Resting"),
+          ae = Me && ee.documentElement.classList.contains(Re.c),
+          ne = function(ee) {
             let {
-              resting: JP,
-              shown: RP,
-              placed: AP
-            } = PP;
-            return JP ? RP ? "drawn" : "none" : RP ? AP ? "hold" : "drawn" : "placeholder"
+              resting: Qe,
+              shown: je,
+              placed: le
+            } = ee;
+            return Qe ? je ? "drawn" : "none" : je ? le ? "hold" : "drawn" : "placeholder"
           }({
-            resting: fP || RP.classList.contains("AutorunHome"),
-            shown: !sP && "none" !== JP.getComputedStyle(RP).display,
-            placed: "" !== RP.style.transform
+            resting: Me || je.classList.contains("AutorunHome"),
+            shown: !ae && "none" !== Qe.getComputedStyle(je).display,
+            placed: "" !== je.style.transform
           });
-        if ("hold" === GP || "none" === GP) return "hold" === GP ? "hold" : null;
-        const lP = AP.getBoundingClientRect();
-        if (0 === lP.width || 0 === lP.height) return null;
-        const wP = "drawn" === GP && (fP || RP.classList.contains("AutorunHome")) ? function(PP, JP) {
-          const RP = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(PP.style.transform),
-            AP = parseFloat(PP.style.width);
-          if (!RP || !(AP > 0)) return null;
-          const fP = JP.left + Number(RP[1]),
-            sP = JP.top + Number(RP[2]);
+        if ("hold" === ne || "none" === ne) return "hold" === ne ? "hold" : null;
+        const Ye = le.getBoundingClientRect();
+        if (0 === Ye.width || 0 === Ye.height) return null;
+        const re = "drawn" === ne && (Me || je.classList.contains("AutorunHome")) ? function(ee, Qe) {
+          const je = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(ee.style.transform),
+            le = parseFloat(ee.style.width);
+          if (!je || !(le > 0)) return null;
+          const Me = Qe.left + Number(je[1]),
+            ae = Qe.top + Number(je[2]);
           return {
-            left: fP,
-            top: sP,
-            right: fP + AP,
-            bottom: sP + AP
+            left: Me,
+            top: ae,
+            right: Me + le,
+            bottom: ae + le
           }
-        }(RP, lP) : null;
-        if (wP) return wP;
-        if ("drawn" === GP) {
-          var IP;
-          const PP = (null !== (IP = RP.querySelector(".JoystickBase")) && void 0 !== IP ? IP : RP).getBoundingClientRect();
-          return PP.width > 0 ? {
-            left: PP.left,
-            top: PP.top,
-            right: PP.right,
-            bottom: PP.bottom
+        }(je, Ye) : null;
+        if (re) return re;
+        if ("drawn" === ne) {
+          var oe;
+          const ee = (null !== (oe = je.querySelector(".JoystickBase")) && void 0 !== oe ? oe : je).getBoundingClientRect();
+          return ee.width > 0 ? {
+            left: ee.left,
+            top: ee.top,
+            right: ee.right,
+            bottom: ee.bottom
           } : null
         }
-        const gP = parseFloat(RP.style.width);
-        if (!(gP > 0)) return null;
-        const jP = lP.left + .15 * JP.innerWidth,
-          vP = lP.top + .5 * JP.innerHeight;
+        const Ke = parseFloat(je.style.width);
+        if (!(Ke > 0)) return null;
+        const ie = Ye.left + .15 * Qe.innerWidth,
+          Ae = Ye.top + .5 * Qe.innerHeight;
         return {
-          left: jP,
-          top: vP,
-          right: jP + gP,
-          bottom: vP + gP
+          left: ie,
+          top: Ae,
+          right: ie + Ke,
+          bottom: Ae + Ke
         }
-      }(PP, yP);
-      if ("hold" === pP) return;
-      jP(IP, {
+      }(ee, we);
+      if ("hold" === Ne) return;
+      ie(oe, {
         x: 0,
         y: 0
       });
-      const xP = AP.getBoundingClientRect();
-      if (0 === xP.width) return;
-      const LP = {
-          left: Math.min(xP.left, xP.right - GP),
-          top: Math.min(xP.top, xP.bottom - GP),
-          right: xP.right,
-          bottom: xP.bottom
+      const Pe = le.getBoundingClientRect();
+      if (0 === Pe.width) return;
+      const me = {
+          left: Math.min(Pe.left, Pe.right - ne),
+          top: Math.min(Pe.top, Pe.bottom - ne),
+          right: Pe.right,
+          bottom: Pe.bottom
         },
-        HP = PP.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
-        ZP = HP && "hidden" !== getComputedStyle(HP).visibility ? HP.getBoundingClientRect() : null,
-        nP = ZP && ZP.width > 0 && ZP.height > 0 ? [{
-          left: ZP.left,
-          top: Math.min(ZP.top, ZP.bottom - GP),
-          right: Math.max(ZP.right, ZP.left + GP),
-          bottom: ZP.bottom
+        pe = ee.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
+        ce = pe && "hidden" !== getComputedStyle(pe).visibility ? pe.getBoundingClientRect() : null,
+        ve = ce && ce.width > 0 && ce.height > 0 ? [{
+          left: ce.left,
+          top: Math.min(ce.top, ce.bottom - ne),
+          right: Math.max(ce.right, ce.left + ne),
+          bottom: ce.bottom
         }] : [],
-        DP = zP ? (0, fP.C)(IP) : [],
-        TP = nP.concat(Array.from(PP.querySelectorAll(vP)).concat(DP).flatMap((PP => {
-          const JP = PP.getBoundingClientRect();
-          return JP.width > 0 && JP.height > 0 ? [{
-            left: JP.left,
-            top: JP.top,
-            right: JP.right,
-            bottom: JP.bottom
+        Se = fe ? (0, Me.B)(oe) : [],
+        he = ve.concat(Array.from(ee.querySelectorAll(Ae)).concat(Se).flatMap((ee => {
+          const Qe = ee.getBoundingClientRect();
+          return Qe.width > 0 && Qe.height > 0 ? [{
+            left: Qe.left,
+            top: Qe.top,
+            right: Qe.right,
+            bottom: Qe.bottom
           }] : []
         })));
-      jP(IP, (zP ? wP : lP)(LP, pP, {
+      ie(oe, (fe ? re : Ye)(me, Ne, {
         left: 0,
         top: 0,
-        right: yP.innerWidth,
-        bottom: yP.innerHeight
-      }, TP))
+        right: we.innerWidth,
+        bottom: we.innerHeight
+      }, he))
     }
   },
-  11271: (PP, JP, RP) => {
-    RP.d(JP, {
-      c: () => jP,
-      g: () => gP,
-      j: () => zP
+  11262: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ie,
+      e: () => Ke,
+      g: () => fe
     });
-    var AP = RP(71),
-      fP = RP(23),
-      sP = RP(11251),
-      SP = RP(4003),
-      GP = RP(11262),
-      lP = RP(11257),
-      wP = RP(5573);
+    var le = je(69),
+      Me = je(28),
+      ae = je(11239),
+      Re = je(4005),
+      ne = je(11249),
+      Ye = je(11241),
+      re = je(5546);
 
-    function IP(PP) {
-      const JP = PP.getBoundingClientRect();
-      return JP.width > 0 && JP.height > 0 ? (0, sP.j)(JP) : null
+    function oe(ee) {
+      const Qe = ee.getBoundingClientRect();
+      return Qe.width > 0 && Qe.height > 0 ? (0, ae.h)(Qe) : null
     }
 
-    function gP(PP) {
-      if (PP.classList.contains("TouchInventoryKey") && PP.classList.contains("Hidden")) return null;
-      const JP = PP.ownerDocument.documentElement.classList,
-        RP = PP.classList.contains("ShopKey") ? "HudHide-shop" : PP.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== RP && (JP.contains(RP) || JP.contains("HudHide-inventory")) ? null : IP(PP)
+    function Ke(ee) {
+      if (ee.classList.contains("TouchInventoryKey") && ee.classList.contains("Hidden")) return null;
+      const Qe = ee.ownerDocument.documentElement.classList,
+        je = ee.classList.contains("ShopKey") ? "HudHide-shop" : ee.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== je && (Qe.contains(je) || Qe.contains("HudHide-inventory")) ? null : oe(ee)
     }
 
-    function jP(PP) {
-      const JP = IP(PP),
-        RP = PP.firstElementChild;
-      if (null === JP) return null;
+    function ie(ee) {
+      const Qe = oe(ee),
+        je = ee.firstElementChild;
+      if (null === Qe) return null;
       const {
-        x: AP,
-        y: fP
-      } = (0, sP.e)(JP), SP = RP.offsetWidth / 2, GP = RP.offsetHeight / 2;
+        x: le,
+        y: Me
+      } = (0, ae.c)(Qe), Re = je.offsetWidth / 2, ne = je.offsetHeight / 2;
       return {
-        left: AP - SP,
-        top: fP - GP,
-        right: AP + SP,
-        bottom: fP + GP
+        left: le - Re,
+        top: Me - ne,
+        right: le + Re,
+        bottom: Me + ne
       }
     }
-    const vP = `.TouchInventoryKey, .TouchSprintKey, ${SP.d}`;
+    const Ae = `.TouchInventoryKey, .TouchSprintKey, ${Re.b}`;
 
-    function yP(PP, JP) {
-      const RP = JP.map((JP => {
-        const RP = PP.ownerDocument.createElement("div");
-        return RP.className = `TouchSlotProbe TouchSlot${JP}`, {
-          slot: JP,
-          probe: RP
+    function we(ee, Qe) {
+      const je = Qe.map((Qe => {
+        const je = ee.ownerDocument.createElement("div");
+        return je.className = `TouchSlotProbe TouchSlot${Qe}`, {
+          slot: Qe,
+          probe: je
         }
       }));
-      PP.append(...RP.map((PP => {
+      ee.append(...je.map((ee => {
         let {
-          probe: JP
-        } = PP;
-        return JP
+          probe: Qe
+        } = ee;
+        return Qe
       })));
       try {
-        const AP = RP.map((PP => {
+        const le = je.map((ee => {
           let {
-            slot: JP,
-            probe: RP
-          } = PP;
+            slot: Qe,
+            probe: je
+          } = ee;
           return {
-            slot: JP,
-            face: IP(RP)
+            slot: Qe,
+            face: oe(je)
           }
         }));
-        if (AP.every((PP => {
+        if (le.every((ee => {
             let {
-              face: JP
-            } = PP;
-            return null === JP
+              face: Qe
+            } = ee;
+            return null === Qe
           }))) return null;
-        const fP = [...PP.querySelectorAll(":scope > .TouchKeyHit")].filter((PP => PP.classList.contains("BoostKey") || !JP.some((JP => PP.classList.contains(`TouchSlot${JP}`))))).map(jP),
-          SP = [...PP.ownerDocument.querySelectorAll(vP)].map(gP);
-        return function(PP, JP) {
-          const RP = [...JP],
-            AP = [],
-            fP = [];
+        const Me = [...ee.querySelectorAll(":scope > .TouchKeyHit")].filter((ee => ee.classList.contains("BoostKey") || !Qe.some((Qe => ee.classList.contains(`TouchSlot${Qe}`))))).map(ie),
+          Re = [...ee.ownerDocument.querySelectorAll(Ae)].map(Ke);
+        return function(ee, Qe) {
+          const je = [...Qe],
+            le = [],
+            Me = [];
           for (const {
-              face: GP,
-              slot: wP
+              face: ne,
+              slot: re
             }
-            of PP) null !== GP && (RP.some((PP => (0, sP.o)(GP, PP, lP.e))) ? fP.push(wP) : (AP.push(wP), RP.push(GP)));
-          const SP = [...AP, ...fP];
-          return PP.map((PP => {
+            of ee) null !== ne && (je.some((ee => (0, ae.o)(ne, ee, Ye.e))) ? Me.push(re) : (le.push(re), je.push(ne)));
+          const Re = [...le, ...Me];
+          return ee.map((ee => {
             let {
-              slot: JP,
-              face: RP
-            } = PP;
-            return null === RP ? JP : SP.shift()
+              slot: Qe,
+              face: je
+            } = ee;
+            return null === je ? Qe : Re.shift()
           }))
-        }(AP, [...fP, ...SP].filter((PP => null !== PP)))
+        }(le, [...Me, ...Re].filter((ee => null !== ee)))
       } finally {
         for (const {
-            probe: PP
+            probe: ee
           }
-          of RP) PP.remove()
+          of je) ee.remove()
       }
     }
 
-    function zP(PP, JP) {
-      const [RP, sP] = (0, AP.useState)((() => (0, GP.l)(PP)));
-      return (0, AP.useLayoutEffect)((() => {
-        var RP;
-        const AP = JP.current;
-        if (!AP) return;
-        const lP = (0, GP.l)(PP),
-          IP = () => {
-            const PP = yP(AP, lP);
-            sP((JP => {
-              const RP = null !== PP && void 0 !== PP ? PP : JP.length === lP.length ? JP : lP;
-              return RP.join() === JP.join() ? JP : RP
+    function fe(ee, Qe) {
+      const [je, ae] = (0, le.useState)((() => (0, ne.o)(ee)));
+      return (0, le.useLayoutEffect)((() => {
+        var je;
+        const le = Qe.current;
+        if (!le) return;
+        const Ye = (0, ne.o)(ee),
+          oe = () => {
+            const ee = we(le, Ye);
+            ae((Qe => {
+              const je = null !== ee && void 0 !== ee ? ee : Qe.length === Ye.length ? Qe : Ye;
+              return je.join() === Qe.join() ? Qe : je
             }))
           };
-        IP(), window.addEventListener("resize", IP);
-        const gP = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(IP);
-        null === gP || void 0 === gP || gP.observe(null !== (RP = AP.closest(".BottomRightElements")) && void 0 !== RP ? RP : AP);
-        const jP = [(0, fP.o)(SP.f, IP), (0, fP.o)(wP.e, IP), (0, fP.o)(SP.v, IP)];
+        oe(), window.addEventListener("resize", oe);
+        const Ke = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(oe);
+        null === Ke || void 0 === Ke || Ke.observe(null !== (je = le.closest(".BottomRightElements")) && void 0 !== je ? je : le);
+        const ie = [(0, Me.k)(Re.e, oe), (0, Me.k)(re.d, oe), (0, Me.k)(Re.p, oe)];
         return () => {
-          window.removeEventListener("resize", IP), null === gP || void 0 === gP || gP.disconnect();
-          for (const PP of jP) PP()
+          window.removeEventListener("resize", oe), null === Ke || void 0 === Ke || Ke.disconnect();
+          for (const ee of ie) ee()
         }
-      }), [PP, JP]), RP.length === (0, GP.l)(PP).length ? RP : (0, GP.l)(PP)
+      }), [ee, Qe]), je.length === (0, ne.o)(ee).length ? je : (0, ne.o)(ee)
     }
   },
-  11251: (PP, JP, RP) => {
-    RP.d(JP, {
-      A: () => jP,
-      C: () => wP,
-      G: () => yP,
-      K: () => sP,
-      e: () => fP,
-      g: () => GP,
-      j: () => AP,
-      l: () => zP,
-      o: () => vP,
-      p: () => IP,
-      t: () => SP,
-      w: () => pP,
-      x: () => gP,
-      z: () => lP
+  11239: (ee, Qe, je) => {
+    je.d(Qe, {
+      A: () => Ye,
+      D: () => ie,
+      F: () => re,
+      H: () => we,
+      L: () => ae,
+      c: () => Me,
+      g: () => ne,
+      h: () => le,
+      k: () => fe,
+      o: () => Ae,
+      p: () => oe,
+      t: () => Re,
+      v: () => Ne,
+      y: () => Ke
     });
-    const AP = PP => ({
-      left: PP.left,
-      top: PP.top,
-      right: PP.right,
-      bottom: PP.bottom
+    const le = ee => ({
+      left: ee.left,
+      top: ee.top,
+      right: ee.right,
+      bottom: ee.bottom
     });
 
-    function fP(PP) {
+    function Me(ee) {
       return {
-        x: (PP.left + PP.right) / 2,
-        y: (PP.top + PP.bottom) / 2
+        x: (ee.left + ee.right) / 2,
+        y: (ee.top + ee.bottom) / 2
       }
     }
 
-    function sP(PP) {
-      return 0 === PP.length ? null : PP.reduce(((PP, JP) => ({
-        left: Math.min(PP.left, JP.left),
-        top: Math.min(PP.top, JP.top),
-        right: Math.max(PP.right, JP.right),
-        bottom: Math.max(PP.bottom, JP.bottom)
+    function ae(ee) {
+      return 0 === ee.length ? null : ee.reduce(((ee, Qe) => ({
+        left: Math.min(ee.left, Qe.left),
+        top: Math.min(ee.top, Qe.top),
+        right: Math.max(ee.right, Qe.right),
+        bottom: Math.max(ee.bottom, Qe.bottom)
       })))
     }
 
-    function SP(PP, JP) {
-      const RP = Math.max(0, (JP - (PP.right - PP.left)) / 2),
-        AP = Math.max(0, (JP - (PP.bottom - PP.top)) / 2);
+    function Re(ee, Qe) {
+      const je = Math.max(0, (Qe - (ee.right - ee.left)) / 2),
+        le = Math.max(0, (Qe - (ee.bottom - ee.top)) / 2);
       return {
-        left: PP.left - RP,
-        top: PP.top - AP,
-        right: PP.right + RP,
-        bottom: PP.bottom + AP
+        left: ee.left - je,
+        top: ee.top - le,
+        right: ee.right + je,
+        bottom: ee.bottom + le
       }
     }
 
-    function GP(PP, JP) {
-      return JP.x >= PP.left && JP.x <= PP.right && JP.y >= PP.top && JP.y <= PP.bottom
+    function ne(ee, Qe) {
+      return Qe.x >= ee.left && Qe.x <= ee.right && Qe.y >= ee.top && Qe.y <= ee.bottom
     }
 
-    function lP(PP, JP, RP) {
-      let AP = null,
-        sP = 1 / 0;
+    function Ye(ee, Qe, je) {
+      let le = null,
+        ae = 1 / 0;
       for (const {
-          id: fP,
-          box: SP
+          id: Me,
+          box: Re
         }
-        of JP) {
-        const JP = (SP.right - SP.left) * (SP.bottom - SP.top);
-        GP(SP, PP) && JP < sP && (sP = JP, AP = fP)
+        of Qe) {
+        const Qe = (Re.right - Re.left) * (Re.bottom - Re.top);
+        ne(Re, ee) && Qe < ae && (ae = Qe, le = Me)
       }
-      if (null !== AP) return AP;
-      let lP = 1 / 0;
+      if (null !== le) return le;
+      let Ye = 1 / 0;
       for (const {
-          id: wP,
-          box: IP
+          id: re,
+          box: oe
         }
-        of JP) {
-        if (!GP(SP(IP, RP), PP)) continue;
-        const JP = fP(IP),
-          sP = Math.hypot(PP.x - JP.x, PP.y - JP.y);
-        sP < lP && (lP = sP, AP = wP)
+        of Qe) {
+        if (!ne(Re(oe, je), ee)) continue;
+        const Qe = Me(oe),
+          ae = Math.hypot(ee.x - Qe.x, ee.y - Qe.y);
+        ae < Ye && (Ye = ae, le = re)
       }
-      return AP
+      return le
     }
 
-    function wP(PP, JP, RP) {
+    function re(ee, Qe, je) {
       return {
-        left: RP.left,
-        top: RP.top,
-        right: PP - RP.right,
-        bottom: JP - RP.bottom
+        left: je.left,
+        top: je.top,
+        right: ee - je.right,
+        bottom: Qe - je.bottom
       }
     }
 
-    function IP(PP, JP, RP, AP) {
-      const fP = (PP, JP, RP) => Math.max(Math.min(JP, 0), Math.min(Math.max(RP, 0), PP));
+    function oe(ee, Qe, je, le) {
+      const Me = (ee, Qe, je) => Math.max(Math.min(Qe, 0), Math.min(Math.max(je, 0), ee));
       return {
-        x: fP(JP, AP.left - PP.left, AP.right - PP.right),
-        y: fP(RP, AP.top - PP.top, AP.bottom - PP.bottom)
+        x: Me(Qe, le.left - ee.left, le.right - ee.right),
+        y: Me(je, le.top - ee.top, le.bottom - ee.bottom)
       }
     }
 
-    function gP(PP, JP, RP, AP, fP) {
-      const sP = PP.dx * AP + JP,
-        SP = PP.dy * fP + RP,
-        GP = PP => Math.max(-1, Math.min(1, PP));
+    function Ke(ee, Qe, je, le, Me) {
+      const ae = ee.dx * le + Qe,
+        Re = ee.dy * Me + je,
+        ne = ee => Math.max(-1, Math.min(1, ee));
       return {
-        dx: GP(sP / AP),
-        dy: GP(SP / fP)
+        dx: ne(ae / le),
+        dy: ne(Re / Me)
       }
     }
 
-    function jP(PP, JP, RP, AP) {
-      return JP <= 0 || RP <= 0 ? 1 : Math.max(.05, Math.min(1, PP / JP, AP / RP))
+    function ie(ee, Qe, je, le) {
+      return Qe <= 0 || je <= 0 ? 1 : Math.max(.05, Math.min(1, ee / Qe, le / je))
     }
 
-    function vP(PP, JP, RP) {
-      return Math.min(PP.right, JP.right) - Math.max(PP.left, JP.left) > RP && Math.min(PP.bottom, JP.bottom) - Math.max(PP.top, JP.top) > RP
+    function Ae(ee, Qe, je) {
+      return Math.min(ee.right, Qe.right) - Math.max(ee.left, Qe.left) > je && Math.min(ee.bottom, Qe.bottom) - Math.max(ee.top, Qe.top) > je
     }
 
-    function yP(PP, JP) {
-      const RP = (PP, JP, RP, AP) => JP - PP > AP - RP ? RP - PP > JP - AP ? AP - JP : RP - PP : PP < RP ? RP - PP : JP > AP ? AP - JP : 0;
+    function we(ee, Qe) {
+      const je = (ee, Qe, je, le) => Qe - ee > le - je ? je - ee > Qe - le ? le - Qe : je - ee : ee < je ? je - ee : Qe > le ? le - Qe : 0;
       return {
-        x: RP(PP.left, PP.right, JP.left, JP.right),
-        y: RP(PP.top, PP.bottom, JP.top, JP.bottom)
+        x: je(ee.left, ee.right, Qe.left, Qe.right),
+        y: je(ee.top, ee.bottom, Qe.top, Qe.bottom)
       }
     }
 
-    function zP(PP, JP, RP) {
-      return vP(PP, {
+    function fe(ee, Qe, je) {
+      return Ae(ee, {
         left: 0,
         top: 0,
-        right: JP,
-        bottom: RP
+        right: Qe,
+        bottom: je
       }, 0)
     }
 
-    function pP(PP, JP) {
+    function Ne(ee, Qe) {
       let {
-        avoid: RP = null,
-        bounds: AP = null
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, fP = 0, sP = 1 / 0;
-      return PP.forEach(((PP, SP) => {
-        const GP = JP.filter((JP => vP(PP, JP, 0))).length,
-          lP = null !== AP && (PP.left < AP.left || PP.top < AP.top || PP.right > AP.right || PP.bottom > AP.bottom),
-          wP = GP + (RP && vP(PP, RP, 0) ? 1e3 : 0) + (lP ? 1e6 : 0);
-        wP < sP && (fP = SP, sP = wP)
-      })), fP
+        avoid: je = null,
+        bounds: le = null
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, Me = 0, ae = 1 / 0;
+      return ee.forEach(((ee, Re) => {
+        const ne = Qe.filter((Qe => Ae(ee, Qe, 0))).length,
+          Ye = null !== le && (ee.left < le.left || ee.top < le.top || ee.right > le.right || ee.bottom > le.bottom),
+          re = ne + (je && Ae(ee, je, 0) ? 1e3 : 0) + (Ye ? 1e6 : 0);
+        re < ae && (Me = Re, ae = re)
+      })), Me
     }
   },
-  11247: (PP, JP, RP) => {
-    RP.d(JP, {
-      A: () => gP,
-      c: () => GP,
-      d: () => ZP,
-      g: () => HP,
-      i: () => LP,
-      j: () => lP,
-      k: () => yP,
-      m: () => IP,
-      o: () => DP,
-      r: () => nP,
-      s: () => wP,
-      w: () => vP,
-      z: () => jP
+  11232: (ee, Qe, je) => {
+    je.d(Qe, {
+      B: () => ve,
+      F: () => re,
+      J: () => Ae,
+      N: () => ie,
+      O: () => Ke,
+      e: () => ne,
+      f: () => ce,
+      h: () => pe,
+      l: () => me,
+      p: () => Ye,
+      r: () => we,
+      u: () => oe,
+      y: () => Se
     });
-    var AP = RP(11251),
-      fP = RP(3927);
-    const sP = {
+    var le = je(11239),
+      Me = je(3940);
+    const ae = {
         sprint: "joystick",
         quickChat: "chat",
         jump: "cluster",
@@ -1077,88 +1077,88 @@ export const modules = {
         inventory: "hotbar",
         shop: "inventory",
         bag: "inventory",
-        ...Object.fromEntries(fP.J.map((PP => [PP, "menu"])))
+        ...Object.fromEntries(Me.G.map((ee => [ee, "menu"])))
       },
-      SP = PP => fP.y.filter((JP => sP[JP] === PP)),
-      GP = new Set(SP("cluster")),
-      lP = new Set(SP("inventory")),
-      wP = PP => "inventory" === PP || lP.has(PP),
-      IP = PP => {
-        const JP = sP[PP];
-        return void 0 === JP ? [] : [JP, ...IP(JP)]
+      Re = ee => Me.z.filter((Qe => ae[Qe] === ee)),
+      ne = new Set(Re("cluster")),
+      Ye = new Set(Re("inventory")),
+      re = ee => "inventory" === ee || Ye.has(ee),
+      oe = ee => {
+        const Qe = ae[ee];
+        return void 0 === Qe ? [] : [Qe, ...oe(Qe)]
       },
-      gP = PP => [PP, ...IP(PP)],
-      jP = (PP, JP, RP) => "bag" === PP && JP ? RP("inventory") ? ["inventory"] : RP("shop") ? [PP, "shop"] : [PP] : [PP],
-      vP = (PP, JP, RP, fP) => {
-        const sP = PP => {
-          const sP = JP[PP],
+      Ke = ee => [ee, ...oe(ee)],
+      ie = (ee, Qe, je) => "bag" === ee && Qe ? je("inventory") ? ["inventory"] : je("shop") ? [ee, "shop"] : [ee] : [ee],
+      Ae = (ee, Qe, je, Me) => {
+        const ae = ee => {
+          const ae = Qe[ee],
             {
-              x: SP,
-              y: GP
-            } = sP && fP(PP) ? (0, AP.G)(sP, RP) : {
+              x: Re,
+              y: ne
+            } = ae && Me(ee) ? (0, le.H)(ae, je) : {
               x: 0,
               y: 0
             };
-          return sP && {
-            left: sP.left + SP,
-            top: sP.top + GP,
-            right: sP.right + SP,
-            bottom: sP.bottom + GP
+          return ae && {
+            left: ae.left + Re,
+            top: ae.top + ne,
+            right: ae.right + Re,
+            bottom: ae.bottom + ne
           }
         };
-        return PP.flatMap((PP => {
-          const SP = JP[PP];
-          if ("inventory" !== PP || !SP || SP.right - SP.left <= RP.right - RP.left && SP.bottom - SP.top <= RP.bottom - RP.top) return [PP];
-          const [GP, lP] = [sP("shop"), sP("bag")];
-          return GP && lP && !(0, AP.o)(GP, lP, 0) ? ["shop", "bag"].filter(fP) : [PP]
+        return ee.flatMap((ee => {
+          const Re = Qe[ee];
+          if ("inventory" !== ee || !Re || Re.right - Re.left <= je.right - je.left && Re.bottom - Re.top <= je.bottom - je.top) return [ee];
+          const [ne, Ye] = [ae("shop"), ae("bag")];
+          return ne && Ye && !(0, le.o)(ne, Ye, 0) ? ["shop", "bag"].filter(Me) : [ee]
         }))
       },
-      yP = new Map([
-        ["cluster", GP],
-        ["inventory", lP]
+      we = new Map([
+        ["cluster", ne],
+        ["inventory", Ye]
       ]),
-      zP = ["cluster"],
-      pP = [...zP, ...fP.y.filter((PP => !zP.includes(PP) && !sP[PP]))],
-      xP = PP => [PP, ...SP(PP).flatMap(xP)],
-      LP = pP.flatMap(xP).map((PP => ({
-        id: PP,
-        label: `hudLayout:${PP}`,
-        ...fP.v[PP],
-        parent: sP[PP]
+      fe = ["cluster"],
+      Ne = [...fe, ...Me.z.filter((ee => !fe.includes(ee) && !ae[ee]))],
+      Pe = ee => [ee, ...Re(ee).flatMap(Pe)],
+      me = Ne.flatMap(Pe).map((ee => ({
+        id: ee,
+        label: `hudLayout:${ee}`,
+        ...Me.x[ee],
+        parent: ae[ee]
       }))),
-      HP = Object.fromEntries(LP.map((PP => [PP.id, PP]))),
-      ZP = "data-hud-el";
+      pe = Object.fromEntries(me.map((ee => [ee.id, ee]))),
+      ce = "data-hud-el";
 
-    function nP(PP, JP, RP, AP) {
-      const fP = RP(function(PP, JP) {
-          return "attack" !== PP || JP ? HP[PP].label : "hudLayout:attackContext"
-        }(PP, JP)),
-        sP = AP[PP];
-      return sP ? RP("hudLayout:slotWithKey", {
-        slot: fP,
-        key: sP
-      }) : fP
+    function ve(ee, Qe, je, le) {
+      const Me = je(function(ee, Qe) {
+          return "attack" !== ee || Qe ? pe[ee].label : "hudLayout:attackContext"
+        }(ee, Qe)),
+        ae = le[ee];
+      return ae ? je("hudLayout:slotWithKey", {
+        slot: Me,
+        key: ae
+      }) : Me
     }
 
-    function DP(PP, JP, RP, AP) {
-      return PP.map((PP => nP(PP, JP, RP, AP))).join(", ")
+    function Se(ee, Qe, je, le) {
+      return ee.map((ee => ve(ee, Qe, je, le))).join(", ")
     }
   },
-  11262: (PP, JP, RP) => {
-    RP.d(JP, {
-      A: () => lP,
-      e: () => GP,
-      i: () => sP,
-      k: () => fP,
-      l: () => SP,
-      p: () => jP,
-      t: () => wP,
-      v: () => gP,
-      w: () => IP
+  11249: (ee, Qe, je) => {
+    je.d(Qe, {
+      B: () => Ye,
+      d: () => ne,
+      h: () => ae,
+      l: () => Me,
+      o: () => Re,
+      s: () => ie,
+      v: () => re,
+      w: () => Ke,
+      z: () => oe
     });
-    var AP = RP(3927);
-    const fP = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      sP = {
+    var le = je(3940);
+    const Me = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      ae = {
         J: "jump",
         C: "crouch",
         A: "attack",
@@ -1170,156 +1170,156 @@ export const modules = {
         D: "drop"
       };
 
-    function SP(PP) {
-      return PP ? ["X"] : ["P", "X"]
+    function Re(ee) {
+      return ee ? ["X"] : ["P", "X"]
     }
-    const GP = Object.freeze({
+    const ne = Object.freeze({
       faces: null,
       names: Object.freeze({}),
       shop: !0,
       bag: !0,
       sprint: !0,
       items: null,
-      rowIcons: AP.J,
+      rowIcons: le.G,
       pinnedIcons: Object.freeze({
         rightOfCamera: null,
         leftEnd: null
       })
     });
 
-    function lP(PP, JP, RP) {
-      const AP = PP.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!AP) return GP;
-      const sP = {},
-        SP = {};
-      for (const GP of fP) {
-        const PP = AP.querySelector(`.TouchSlot${GP} > .TouchKey`);
-        if (PP) {
-          var lP, wP;
-          sP[GP] = PP.cloneNode(!0);
-          const JP = (null !== (lP = null === (wP = PP.querySelector(".TouchKeyLabel")) || void 0 === wP ? void 0 : wP.textContent) && void 0 !== lP ? lP : "").split(/\s+/).filter((PP => !/[\d\xd7]/.test(PP))).join(" ");
-          JP && (SP[GP] = JP)
+    function Ye(ee, Qe, je) {
+      const le = ee.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!le) return ne;
+      const ae = {},
+        Re = {};
+      for (const ne of Me) {
+        const ee = le.querySelector(`.TouchSlot${ne} > .TouchKey`);
+        if (ee) {
+          var Ye, re;
+          ae[ne] = ee.cloneNode(!0);
+          const Qe = (null !== (Ye = null === (re = ee.querySelector(".TouchKeyLabel")) || void 0 === re ? void 0 : re.textContent) && void 0 !== Ye ? Ye : "").split(/\s+/).filter((ee => !/[\d\xd7]/.test(ee))).join(" ");
+          Qe && (Re[ne] = Qe)
         }
       }
-      const IP = JP => {
-          const RP = PP.querySelector(`.InGameUi ${JP}`);
-          return null !== RP && !RP.classList.contains("Hidden")
+      const oe = Qe => {
+          const je = ee.querySelector(`.InGameUi ${Qe}`);
+          return null !== je && !je.classList.contains("Hidden")
         },
-        gP = [...PP.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((PP => PP.cloneNode(!0)));
+        Ke = [...ee.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((ee => ee.cloneNode(!0)));
       return {
-        faces: Object.keys(sP).length > 0 ? sP : null,
-        names: SP,
-        shop: IP(".TouchInventoryKey.ShopKey"),
-        bag: IP(".TouchInventoryKey.BagKey"),
-        sprint: IP(".TouchSprintHit"),
-        items: gP.length > 0 ? gP : null,
-        rowIcons: JP,
-        pinnedIcons: RP
+        faces: Object.keys(ae).length > 0 ? ae : null,
+        names: Re,
+        shop: oe(".TouchInventoryKey.ShopKey"),
+        bag: oe(".TouchInventoryKey.BagKey"),
+        sprint: oe(".TouchSprintHit"),
+        items: Ke.length > 0 ? Ke : null,
+        rowIcons: Qe,
+        pinnedIcons: je
       }
     }
 
-    function wP(PP, JP) {
+    function re(ee, Qe) {
       const {
-        faces: RP
-      } = PP;
-      return null === RP || fP.some((PP => sP[PP] === JP && void 0 !== RP[PP]))
+        faces: je
+      } = ee;
+      return null === je || Me.some((ee => ae[ee] === Qe && void 0 !== je[ee]))
     }
 
-    function IP(PP, JP) {
-      const RP = {};
-      for (const AP of [...SP(JP), "G"]) {
-        const JP = PP.names[AP];
-        JP && (RP[sP[AP]] = JP)
+    function oe(ee, Qe) {
+      const je = {};
+      for (const le of [...Re(Qe), "G"]) {
+        const Qe = ee.names[le];
+        Qe && (je[ae[le]] = Qe)
       }
-      return RP
+      return je
     }
 
-    function gP(PP, JP) {
+    function Ke(ee, Qe) {
       const {
-        faces: RP
-      } = PP;
-      if (null === RP) return [];
-      const AP = new Set(Object.keys(RP).map((PP => sP[PP])));
-      return SP(JP).filter((PP => !AP.has(sP[PP])))
+        faces: je
+      } = ee;
+      if (null === je) return [];
+      const le = new Set(Object.keys(je).map((ee => ae[ee])));
+      return Re(Qe).filter((ee => !le.has(ae[ee])))
     }
 
-    function jP(PP, JP) {
-      PP.replaceChildren(...[...JP.childNodes].map((PP => PP.cloneNode(!0))))
+    function ie(ee, Qe) {
+      ee.replaceChildren(...[...Qe.childNodes].map((ee => ee.cloneNode(!0))))
     }
   },
-  11257: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      h: () => IP
+  11241: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => ne,
+      f: () => oe
     });
-    var AP = RP(11251),
-      fP = RP(11247),
-      sP = RP(3927),
-      SP = RP(3994);
-    const GP = 2,
-      lP = new Set(["effects"]),
-      wP = (PP, JP, RP) => {
-        const AP = (0, fP.m)(JP).includes(PP) ? PP : (0, fP.m)(PP).includes(JP) ? JP : null;
-        if (null === AP || "joystick" === AP || "chat" === AP) return !1;
-        const GP = AP === PP ? JP : PP;
-        if ("menu" === AP) return (0, SP.w)(GP, RP.hudElements[GP]);
-        if ("hotbar" !== AP || !(0, fP.s)(GP)) return !0;
-        if ((0, sP.P)(RP.hudElements[GP]) || (0, sP.P)(RP.hudElements.inventory)) return !1;
-        return !(RP.hudLocked.includes(GP) || RP.hudLocked.includes("inventory")) || (0, sP.O)(RP.hudElements.hotbar)
+    var le = je(11239),
+      Me = je(11232),
+      ae = je(3940),
+      Re = je(3994);
+    const ne = 2,
+      Ye = new Set(["effects"]),
+      re = (ee, Qe, je) => {
+        const le = (0, Me.u)(Qe).includes(ee) ? ee : (0, Me.u)(ee).includes(Qe) ? Qe : null;
+        if (null === le || "joystick" === le || "chat" === le) return !1;
+        const ne = le === ee ? Qe : ee;
+        if ("menu" === le) return (0, Re.y)(ne, je.hudElements[ne]);
+        if ("hotbar" !== le || !(0, Me.F)(ne)) return !0;
+        if ((0, ae.L)(je.hudElements[ne]) || (0, ae.L)(je.hudElements.inventory)) return !1;
+        return !(je.hudLocked.includes(ne) || je.hudLocked.includes("inventory")) || (0, ae.J)(je.hudElements.hotbar)
       };
 
-    function IP(PP, JP, RP, IP) {
-      const gP = PP => (0, fP.A)(PP).some((PP => (0, sP.u)(RP.hudElements, PP) || (0, SP.u)(PP, RP, IP)));
-      if (gP(PP) || lP.has(PP)) return [];
-      const jP = PP => {
-          var JP, AP;
-          return "shop" === PP && 1 !== (null !== (JP = null === (AP = RP.hudElements.bag) || void 0 === AP ? void 0 : AP[2]) && void 0 !== JP ? JP : 1) || (0, fP.A)(PP).some((PP => void 0 !== RP.hudElements[PP]))
+    function oe(ee, Qe, je, oe) {
+      const Ke = ee => (0, Me.O)(ee).some((ee => (0, ae.w)(je.hudElements, ee) || (0, Re.w)(ee, je, oe)));
+      if (Ke(ee) || Ye.has(ee)) return [];
+      const ie = ee => {
+          var Qe, le;
+          return "shop" === ee && 1 !== (null !== (Qe = null === (le = je.hudElements.bag) || void 0 === le ? void 0 : le[2]) && void 0 !== Qe ? Qe : 1) || (0, Me.O)(ee).some((ee => void 0 !== je.hudElements[ee]))
         },
-        vP = fP.k.get(PP),
-        yP = JP.filter((JP => {
+        Ae = Me.r.get(ee),
+        we = Qe.filter((Qe => {
           let {
-            id: RP
-          } = JP;
-          return vP ? vP.has(RP) && !gP(RP) : RP === PP
+            id: je
+          } = Qe;
+          return Ae ? Ae.has(je) && !Ke(je) : je === ee
         })),
-        zP = new Set;
-      for (const fP of JP) fP.id === PP || null !== vP && void 0 !== vP && vP.has(fP.id) || zP.has(fP.id) || gP(fP.id) || lP.has(fP.id) || yP.some((PP => {
+        fe = new Set;
+      for (const Me of Qe) Me.id === ee || null !== Ae && void 0 !== Ae && Ae.has(Me.id) || fe.has(Me.id) || Ke(Me.id) || Ye.has(Me.id) || we.some((ee => {
         let {
-          id: JP,
-          box: sP
-        } = PP;
-        return !wP(JP, fP.id, RP) && (jP(JP) || jP(fP.id)) && (0, AP.o)(sP, fP.box, GP)
-      })) && zP.add(fP.id);
-      return [...zP]
+          id: Qe,
+          box: ae
+        } = ee;
+        return !re(Qe, Me.id, je) && (ie(Qe) || ie(Me.id)) && (0, le.o)(ae, Me.box, ne)
+      })) && fe.add(Me.id);
+      return [...fe]
     }
   },
-  11013: (PP, JP, RP) => {
-    RP.d(JP, {
-      d: () => fP,
-      f: () => AP
+  10986: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => Me,
+      f: () => le
     });
-    const AP = "controllerOpenKeyboard",
-      fP = "controllerKeyboardVisible"
+    const le = "controllerOpenKeyboard",
+      Me = "controllerKeyboardVisible"
   },
-  11127: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => xP,
-      i: () => nP,
-      j: () => ZP,
-      l: () => HP,
-      m: () => DP,
-      o: () => TP
+  11114: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Pe,
+      g: () => ve,
+      i: () => ce,
+      m: () => pe,
+      p: () => Se,
+      s: () => he
     });
-    var AP = RP(457),
-      fP = RP(71),
-      sP = RP(1781),
-      SP = RP(1442),
-      GP = RP(23),
-      lP = RP(36),
-      wP = RP(11125);
-    const IP = "quickChatPhrases",
-      gP = "quickChatCustomPhrasesChanged",
-      jP = {
+    var le = je(450),
+      Me = je(69),
+      ae = je(1765),
+      Re = je(1412),
+      ne = je(28),
+      Ye = je(42),
+      re = je(11105);
+    const oe = "quickChatPhrases",
+      Ke = "quickChatCustomPhrasesChanged",
+      ie = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -1329,106 +1329,106 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      vP = PP => {
-        if ("string" !== typeof PP) return null;
-        const JP = PP.trim().slice(0, AP.Fd).trim();
-        return "" === JP || JP.startsWith("/") ? null : JP
+      Ae = ee => {
+        if ("string" !== typeof ee) return null;
+        const Qe = ee.trim().slice(0, le.nd).trim();
+        return "" === Qe || Qe.startsWith("/") ? null : Qe
       },
-      yP = PP => {
-        const JP = {};
-        if (!Array.isArray(PP)) return JP;
-        for (const RP of PP) {
-          if (!Array.isArray(RP)) continue;
-          const PP = wP.d.find((PP => jP[PP] === RP[0])),
-            AP = vP(RP[1]);
-          void 0 !== PP && null !== AP && (JP[PP] = AP)
+      we = ee => {
+        const Qe = {};
+        if (!Array.isArray(ee)) return Qe;
+        for (const je of ee) {
+          if (!Array.isArray(je)) continue;
+          const ee = re.g.find((ee => ie[ee] === je[0])),
+            le = Ae(je[1]);
+          void 0 !== ee && null !== le && (Qe[ee] = le)
         }
-        return JP
+        return Qe
       };
-    let zP = yP(lP.h.getItem(IP));
-    const pP = () => {
-      zP = yP(lP.h.getItem(IP))
+    let fe = we(Ye.i.getItem(oe));
+    const Ne = () => {
+      fe = we(Ye.i.getItem(oe))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (PP => {
-      PP.key !== lP.h.userKeyToStorageKey(IP) && null !== PP.key || (pP(), GP.m.lg(gP, zP))
+    "undefined" !== typeof window && window.addEventListener("storage", (ee => {
+      ee.key !== Ye.i.userKeyToStorageKey(oe) && null !== ee.key || (Ne(), ne.i.iK(Ke, fe))
     }));
-    const xP = () => zP,
-      LP = PP => {
-        zP = PP;
-        const JP = (PP => wP.d.flatMap((JP => {
-          const RP = PP[JP];
-          return void 0 === RP ? [] : [
-            [jP[JP], RP]
+    const Pe = () => fe,
+      me = ee => {
+        fe = ee;
+        const Qe = (ee => re.g.flatMap((Qe => {
+          const je = ee[Qe];
+          return void 0 === je ? [] : [
+            [ie[Qe], je]
           ]
-        })))(PP);
-        0 === JP.length ? lP.h.removeItem(IP) : lP.h.setItem(IP, JP), GP.m.lg(gP, PP)
+        })))(ee);
+        0 === Qe.length ? Ye.i.removeItem(oe) : Ye.i.setItem(oe, Qe), ne.i.iK(Ke, ee)
       },
-      HP = (PP, JP, RP) => {
-        const AP = vP(JP),
-          fP = {
-            ...zP
+      pe = (ee, Qe, je) => {
+        const le = Ae(Qe),
+          Me = {
+            ...fe
           };
-        null === AP || AP === RP ? delete fP[PP] : fP[PP] = AP, fP[PP] !== zP[PP] && LP(fP)
+        null === le || le === je ? delete Me[ee] : Me[ee] = le, Me[ee] !== fe[ee] && me(Me)
       },
-      ZP = PP => {
-        if (void 0 !== zP[PP]) {
-          const JP = {
-            ...zP
+      ce = ee => {
+        if (void 0 !== fe[ee]) {
+          const Qe = {
+            ...fe
           };
-          delete JP[PP], LP(JP)
+          delete Qe[ee], me(Qe)
         }
       },
-      nP = () => {
-        Object.keys(zP).length > 0 && LP({})
+      ve = () => {
+        Object.keys(fe).length > 0 && me({})
       },
-      DP = () => (0, sP.l)(gP, zP),
-      TP = () => {
+      Se = () => (0, ae.f)(Ke, fe),
+      he = () => {
         const {
-          t: PP
-        } = (0, SP.A)(), JP = DP();
-        return (0, fP.useMemo)((() => wP.d.map((RP => {
-          var AP;
-          return null !== (AP = JP[RP]) && void 0 !== AP ? AP : PP(RP)
-        }))), [PP, JP])
+          t: ee
+        } = (0, Re.F)(), Qe = Se();
+        return (0, Me.useMemo)((() => re.g.map((je => {
+          var le;
+          return null !== (le = Qe[je]) && void 0 !== le ? le : ee(je)
+        }))), [ee, Qe])
       }
   },
-  11125: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => sP,
-      d: () => AP,
-      f: () => fP
+  11105: (ee, Qe, je) => {
+    je.d(Qe, {
+      d: () => ae,
+      g: () => le,
+      h: () => Me
     });
-    const AP = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const fP = new class {
+    const le = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const Me = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(PP) {
-          return !(PP - this.lastSendMs < 2e3) && (this.lastSendMs = PP, !0)
+        claim(ee) {
+          return !(ee - this.lastSendMs < 2e3) && (this.lastSendMs = ee, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      sP = (PP, JP, RP) => {
-        if (!PP.startsWith("/")) return [];
-        const AP = [];
-        for (let fP = JP.length - 1; fP >= 0 && AP.length < RP; fP--) {
-          const RP = JP[fP].trim();
-          RP.startsWith(PP) && RP !== PP && !AP.includes(RP) && AP.push(RP)
+      ae = (ee, Qe, je) => {
+        if (!ee.startsWith("/")) return [];
+        const le = [];
+        for (let Me = Qe.length - 1; Me >= 0 && le.length < je; Me--) {
+          const je = Qe[Me].trim();
+          je.startsWith(ee) && je !== ee && !le.includes(je) && le.push(je)
         }
-        return AP
+        return le
       }
   },
-  11235: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => GP,
-      h: () => lP
+  11222: (ee, Qe, je) => {
+    je.d(Qe, {
+      c: () => ne,
+      e: () => Ye
     });
-    var AP = RP(16),
-      fP = RP(1637),
-      sP = RP(115);
-    const SP = {
+    var le = je(20),
+      Me = je(1624),
+      ae = je(117);
+    const Re = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -1476,84 +1476,84 @@ export const modules = {
       }
     };
 
-    function GP() {
-      return (0, sP.isMobile)() && "function" === typeof navigator.vibrate
+    function ne() {
+      return (0, ae.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const lP = new class {
-      constructor(PP) {
-        this.deps = PP, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const Ye = new class {
+      constructor(ee) {
+        this.deps = ee, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(PP, JP) {
-        var RP;
+      play(ee, Qe) {
+        var je;
         if (!this.deps.enabled()) return;
-        const AP = SP[PP],
-          fP = null !== JP && void 0 !== JP ? JP : AP.pattern;
-        if (null === fP) return void console.warn("No vibration pattern for", PP);
-        const sP = this.deps.now();
-        sP - this.lastAnyAt < 40 && AP.priority < this.playingPriority || sP - (null !== (RP = this.lastAt.get(PP)) && void 0 !== RP ? RP : -1 / 0) < AP.minGapMs || sP < this.playingUntil && AP.priority < this.playingPriority || (this.lastAt.set(PP, sP), this.lastAnyAt = sP, this.playingUntil = sP + fP.reduce(((PP, JP) => PP + JP), 0), this.playingPriority = AP.priority, this.deps.vibrate(fP))
+        const le = Re[ee],
+          Me = null !== Qe && void 0 !== Qe ? Qe : le.pattern;
+        if (null === Me) return void console.warn("No vibration pattern for", ee);
+        const ae = this.deps.now();
+        ae - this.lastAnyAt < 40 && le.priority < this.playingPriority || ae - (null !== (je = this.lastAt.get(ee)) && void 0 !== je ? je : -1 / 0) < le.minGapMs || ae < this.playingUntil && le.priority < this.playingPriority || (this.lastAt.set(ee, ae), this.lastAnyAt = ae, this.playingUntil = ae + Me.reduce(((ee, Qe) => ee + Qe), 0), this.playingPriority = le.priority, this.deps.vibrate(Me))
       }
     }({
-      vibrate: PP => {
-        navigator.vibrate([...PP])
+      vibrate: ee => {
+        navigator.vibrate([...ee])
       },
       now: () => performance.now(),
-      enabled: () => GP() && AP.e.get("isTouchScreen") && AP.e.get("clientEscMenuOptions").vibration && !(0, fP.d)()
+      enabled: () => ne() && le.d.get("isTouchScreen") && le.d.get("clientEscMenuOptions").vibration && !(0, Me.h)()
     })
   },
-  11227: (PP, JP, RP) => {
-    RP.d(JP, {
-      b: () => fP,
-      f: () => SP,
-      g: () => GP,
-      k: () => lP
+  11213: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Me,
+      f: () => Re,
+      g: () => ne,
+      h: () => Ye
     });
-    var AP = RP(23);
-    const fP = "touchSprintChanged";
-    let sP = !0;
+    var le = je(28);
+    const Me = "touchSprintChanged";
+    let ae = !0;
 
-    function SP() {
-      return sP
+    function Re() {
+      return ae
     }
 
-    function GP(PP) {
-      PP !== sP && (sP = PP, AP.m.lg(fP, PP))
+    function ne(ee) {
+      ee !== ae && (ae = ee, le.i.iK(Me, ee))
     }
 
-    function lP(PP, JP) {
-      return null !== PP && null !== JP && PP > JP
+    function Ye(ee, Qe) {
+      return null !== ee && null !== Qe && ee > Qe
     }
   },
-  11119: (PP, JP, RP) => {
-    function AP(PP, JP) {
-      return !PP.hidden && (JP || !PP.isRewardedAd)
+  11099: (ee, Qe, je) => {
+    function le(ee, Qe) {
+      return !ee.hidden && (Qe || !ee.isRewardedAd)
     }
 
-    function fP(PP) {
-      return "object" === typeof PP ? PP.option : PP
+    function Me(ee) {
+      return "object" === typeof ee ? ee.option : ee
     }
 
-    function sP(PP, JP) {
-      var RP;
-      if ("dropdown" === (null === (RP = PP.userInput) || void 0 === RP ? void 0 : RP.type) && "object" === typeof PP.userInput.dropdownOptions[0]) {
-        for (const RP of PP.userInput.dropdownOptions)
-          if (fP(RP) === JP) return "object" === typeof RP ? RP.cost : PP.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", PP, "input:", JP)
+    function ae(ee, Qe) {
+      var je;
+      if ("dropdown" === (null === (je = ee.userInput) || void 0 === je ? void 0 : je.type) && "object" === typeof ee.userInput.dropdownOptions[0]) {
+        for (const je of ee.userInput.dropdownOptions)
+          if (Me(je) === Qe) return "object" === typeof je ? je.cost : ee.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", ee, "input:", Qe)
       }
-      return PP.cost
+      return ee.cost
     }
 
-    function SP(PP, JP, RP) {
-      var AP;
-      const fP = null !== (AP = RP.excludedPlayers) && void 0 !== AP ? AP : [JP];
-      return PP.filter((PP => !fP.includes(PP)))
+    function Re(ee, Qe, je) {
+      var le;
+      const Me = null !== (le = je.excludedPlayers) && void 0 !== le ? le : [Qe];
+      return ee.filter((ee => !Me.includes(ee)))
     }
-    RP.d(JP, {
-      b: () => sP,
-      f: () => fP,
-      g: () => SP,
-      i: () => AP
+    je.d(Qe, {
+      d: () => ae,
+      g: () => Me,
+      i: () => Re,
+      k: () => le
     })
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);

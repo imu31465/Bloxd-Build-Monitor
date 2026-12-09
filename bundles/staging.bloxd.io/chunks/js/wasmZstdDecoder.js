@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var PP = __webpack_require__.u,
-        JP = __webpack_require__.e,
-        RP = {},
-        AP = {};
-      __webpack_require__.u = function(JP) {
-        return PP(JP) + (RP.hasOwnProperty(JP) ? "?" + RP[JP] : "")
-      }, __webpack_require__.e = function(fP) {
-        return JP(fP).catch((function(JP) {
-          var sP = AP.hasOwnProperty(fP) ? AP[fP] : 4;
-          if (sP < 1) {
-            var SP = PP(fP);
-            if (JP.message = "Loading chunk " + fP + " failed after 4 retries.\n(" + SP + ")", JP.request = SP, RP[fP] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete AP[fP]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === JP.code) {
-              var GP = __webpack_require__.miniCssF(fP);
-              JP.message = JP.message.replace("Loading chunk", "Loading CSS chunk").replace(SP, GP), JP.request = GP, "function" === typeof reportError ? reportError(JP) : console.error(JP);
-              var lP = [];
-              return __webpack_require__.f.j(fP, lP), Promise.all(lP)
+      var ee = __webpack_require__.u,
+        Qe = __webpack_require__.e,
+        je = {},
+        le = {};
+      __webpack_require__.u = function(Qe) {
+        return ee(Qe) + (je.hasOwnProperty(Qe) ? "?" + je[Qe] : "")
+      }, __webpack_require__.e = function(Me) {
+        return Qe(Me).catch((function(Qe) {
+          var ae = le.hasOwnProperty(Me) ? le[Me] : 4;
+          if (ae < 1) {
+            var Re = ee(Me);
+            if (Qe.message = "Loading chunk " + Me + " failed after 4 retries.\n(" + Re + ")", Qe.request = Re, je[Me] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete le[Me]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Qe.code) {
+              var ne = __webpack_require__.miniCssF(Me);
+              Qe.message = Qe.message.replace("Loading chunk", "Loading CSS chunk").replace(Re, ne), Qe.request = ne, "function" === typeof reportError ? reportError(Qe) : console.error(Qe);
+              var Ye = [];
+              return __webpack_require__.f.j(Me, Ye), Promise.all(Ye)
             }
-            throw JP
+            throw Qe
           }
-          return new Promise((function(PP) {
-            var JP = 4 - sP + 1;
+          return new Promise((function(ee) {
+            var Qe = 4 - ae + 1;
             setTimeout((function() {
-              var JP = "cache-bust=" + Date.now();
-              RP[fP] = JP, AP[fP] = sP - 1, PP(__webpack_require__.e(fP))
-            }), function(PP) {
-              return 500 * Math.pow(2, PP)
-            }(JP))
+              var Qe = "cache-bust=" + Date.now();
+              je[Me] = Qe, le[Me] = ae - 1, ee(__webpack_require__.e(Me))
+            }), function(ee) {
+              return 500 * Math.pow(2, ee)
+            }(Qe))
           }))
         }))
       }
     }
   })();
 
-  function PP(PP) {
-    return PP instanceof Error ? PP.message : String(PP)
+  function ee(ee) {
+    return ee instanceof Error ? ee.message : String(ee)
   }
-  const JP = ArrayBuffer,
-    RP = Uint8Array,
-    AP = Uint16Array,
-    fP = Int16Array,
-    sP = Int32Array,
-    SP = (PP, JP, AP) => {
-      if (RP.prototype.slice) return RP.prototype.slice.call(PP, JP, AP);
-      (null == JP || JP < 0) && (JP = 0), (null == AP || AP > PP.length) && (AP = PP.length);
-      const fP = new RP(AP - JP);
-      return fP.set(PP.subarray(JP, AP)), fP
+  const Qe = ArrayBuffer,
+    je = Uint8Array,
+    le = Uint16Array,
+    Me = Int16Array,
+    ae = Int32Array,
+    Re = (ee, Qe, le) => {
+      if (je.prototype.slice) return je.prototype.slice.call(ee, Qe, le);
+      (null == Qe || Qe < 0) && (Qe = 0), (null == le || le > ee.length) && (le = ee.length);
+      const Me = new je(le - Qe);
+      return Me.set(ee.subarray(Qe, le)), Me
     },
-    GP = (PP, JP, AP, fP) => {
-      if (RP.prototype.fill) return RP.prototype.fill.call(PP, JP, AP, fP);
-      for ((null == AP || AP < 0) && (AP = 0), (null == fP || fP > PP.length) && (fP = PP.length); AP < fP; ++AP) PP[AP] = JP;
-      return PP
+    ne = (ee, Qe, le, Me) => {
+      if (je.prototype.fill) return je.prototype.fill.call(ee, Qe, le, Me);
+      for ((null == le || le < 0) && (le = 0), (null == Me || Me > ee.length) && (Me = ee.length); le < Me; ++le) ee[le] = Qe;
+      return ee
     },
-    lP = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    wP = (PP, JP, RP) => {
-      const AP = new Error(JP || lP[PP]);
-      if (AP.code = PP, Error.captureStackTrace && Error.captureStackTrace(AP, wP), !RP) throw AP;
-      return AP
+    Ye = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    re = (ee, Qe, je) => {
+      const le = new Error(Qe || Ye[ee]);
+      if (le.code = ee, Error.captureStackTrace && Error.captureStackTrace(le, re), !je) throw le;
+      return le
     },
-    IP = (PP, JP, RP) => {
-      let AP = 0,
-        fP = 0;
-      for (; AP < RP; ++AP) fP |= PP[JP++] << (AP << 3);
-      return fP
+    oe = (ee, Qe, je) => {
+      let le = 0,
+        Me = 0;
+      for (; le < je; ++le) Me |= ee[Qe++] << (le << 3);
+      return Me
     },
-    gP = (PP, JP) => {
-      const AP = PP[0] | PP[1] << 8 | PP[2] << 16;
-      if (3126568 == AP && 253 == PP[3]) {
-        const AP = PP[4],
-          fP = AP >> 5 & 1,
-          SP = AP >> 2 & 1,
-          GP = 3 & AP,
-          lP = AP >> 6;
-        8 & AP && wP(0);
-        let gP = 6 - fP;
-        const jP = 3 == GP ? 4 : GP,
-          vP = IP(PP, gP, jP);
-        gP += jP;
-        const yP = lP ? 1 << lP : fP,
-          zP = IP(PP, gP, yP) + (1 == lP && 256);
-        let pP = zP;
-        if (!fP) {
-          const JP = 1 << 10 + (PP[5] >> 3);
-          pP = JP + (JP >> 3) * (7 & PP[5])
+    Ke = (ee, Qe) => {
+      const le = ee[0] | ee[1] << 8 | ee[2] << 16;
+      if (3126568 == le && 253 == ee[3]) {
+        const le = ee[4],
+          Me = le >> 5 & 1,
+          Re = le >> 2 & 1,
+          ne = 3 & le,
+          Ye = le >> 6;
+        8 & le && re(0);
+        let Ke = 6 - Me;
+        const ie = 3 == ne ? 4 : ne,
+          Ae = oe(ee, Ke, ie);
+        Ke += ie;
+        const we = Ye ? 1 << Ye : Me,
+          fe = oe(ee, Ke, we) + (1 == Ye && 256);
+        let Ne = fe;
+        if (!Me) {
+          const Qe = 1 << 10 + (ee[5] >> 3);
+          Ne = Qe + (Qe >> 3) * (7 & ee[5])
         }
-        pP > 2145386496 && wP(1);
-        const xP = new RP((1 == JP ? zP || pP : JP ? 0 : pP) + 12);
-        return xP[0] = 1, xP[4] = 4, xP[8] = 8, {
-          b: gP + yP,
+        Ne > 2145386496 && re(1);
+        const Pe = new je((1 == Qe ? fe || Ne : Qe ? 0 : Ne) + 12);
+        return Pe[0] = 1, Pe[4] = 4, Pe[8] = 8, {
+          b: Ke + we,
           y: 0,
           l: 0,
-          d: vP,
-          w: JP && 1 != JP ? JP : xP.subarray(12),
-          e: pP,
-          o: new sP(xP.buffer, 0, 3),
-          u: zP,
-          c: SP,
-          m: Math.min(131072, pP)
+          d: Ae,
+          w: Qe && 1 != Qe ? Qe : Pe.subarray(12),
+          e: Ne,
+          o: new ae(Pe.buffer, 0, 3),
+          u: fe,
+          c: Re,
+          m: Math.min(131072, Ne)
         }
       }
-      if (25481893 == (AP >> 4 | PP[3] << 20)) return 8 + (((fP = PP)[SP = 4] | fP[SP + 1] << 8 | fP[SP + 2] << 16 | fP[SP + 3] << 24) >>> 0);
-      var fP, SP;
-      wP(0)
+      if (25481893 == (le >> 4 | ee[3] << 20)) return 8 + (((Me = ee)[Re = 4] | Me[Re + 1] << 8 | Me[Re + 2] << 16 | Me[Re + 3] << 24) >>> 0);
+      var Me, Re;
+      re(0)
     },
-    jP = PP => {
-      let JP = 0;
-      for (; 1 << JP <= PP; ++JP);
-      return JP - 1
+    ie = ee => {
+      let Qe = 0;
+      for (; 1 << Qe <= ee; ++Qe);
+      return Qe - 1
     },
-    vP = (PP, sP, SP) => {
-      let GP = 4 + (sP << 3);
-      const lP = 5 + (15 & PP[sP]);
-      lP > SP && wP(3);
-      const IP = 1 << lP;
-      let gP = IP,
-        vP = -1,
-        yP = -1,
-        zP = -1,
-        pP = IP;
-      const xP = new JP(512 + (IP << 2)),
-        LP = new fP(xP, 0, 256),
-        HP = new AP(xP, 0, 256),
-        ZP = new AP(xP, 512, IP),
-        nP = 512 + (IP << 1),
-        DP = new RP(xP, nP, IP),
-        TP = new RP(xP, nP + IP);
-      for (; vP < 255 && gP > 0;) {
-        const JP = jP(gP + 1),
-          RP = GP >> 3,
-          AP = (1 << JP + 1) - 1;
-        let fP = (PP[RP] | PP[RP + 1] << 8 | PP[RP + 2] << 16) >> (7 & GP) & AP;
-        const sP = (1 << JP) - 1,
-          SP = AP - gP - 1,
-          lP = fP & sP;
-        if (lP < SP ? (GP += JP, fP = lP) : (GP += JP + 1, fP > sP && (fP -= SP)), LP[++vP] = --fP, -1 == fP ? (gP += fP, DP[--pP] = vP) : gP -= fP, !fP)
+    Ae = (ee, ae, Re) => {
+      let ne = 4 + (ae << 3);
+      const Ye = 5 + (15 & ee[ae]);
+      Ye > Re && re(3);
+      const oe = 1 << Ye;
+      let Ke = oe,
+        Ae = -1,
+        we = -1,
+        fe = -1,
+        Ne = oe;
+      const Pe = new Qe(512 + (oe << 2)),
+        me = new Me(Pe, 0, 256),
+        pe = new le(Pe, 0, 256),
+        ce = new le(Pe, 512, oe),
+        ve = 512 + (oe << 1),
+        Se = new je(Pe, ve, oe),
+        he = new je(Pe, ve + oe);
+      for (; Ae < 255 && Ke > 0;) {
+        const Qe = ie(Ke + 1),
+          je = ne >> 3,
+          le = (1 << Qe + 1) - 1;
+        let Me = (ee[je] | ee[je + 1] << 8 | ee[je + 2] << 16) >> (7 & ne) & le;
+        const ae = (1 << Qe) - 1,
+          Re = le - Ke - 1,
+          Ye = Me & ae;
+        if (Ye < Re ? (ne += Qe, Me = Ye) : (ne += Qe + 1, Me > ae && (Me -= Re)), me[++Ae] = --Me, -1 == Me ? (Ke += Me, Se[--Ne] = Ae) : Ke -= Me, !Me)
           do {
-            const JP = GP >> 3;
-            yP = (PP[JP] | PP[JP + 1] << 8) >> (7 & GP) & 3, GP += 2, vP += yP
-          } while (3 == yP)
-      }(vP > 255 || gP) && wP(0);
-      let hP = 0;
-      const aP = (IP >> 1) + (IP >> 3) + 3,
-        YP = IP - 1;
-      for (let JP = 0; JP <= vP; ++JP) {
-        const PP = LP[JP];
-        if (PP < 1) HP[JP] = -PP;
+            const Qe = ne >> 3;
+            we = (ee[Qe] | ee[Qe + 1] << 8) >> (7 & ne) & 3, ne += 2, Ae += we
+          } while (3 == we)
+      }(Ae > 255 || Ke) && re(0);
+      let Ge = 0;
+      const Fe = (oe >> 1) + (oe >> 3) + 3,
+        ge = oe - 1;
+      for (let Qe = 0; Qe <= Ae; ++Qe) {
+        const ee = me[Qe];
+        if (ee < 1) pe[Qe] = -ee;
         else
-          for (zP = 0; zP < PP; ++zP) {
-            DP[hP] = JP;
+          for (fe = 0; fe < ee; ++fe) {
+            Se[Ge] = Qe;
             do {
-              hP = hP + aP & YP
-            } while (hP >= pP)
+              Ge = Ge + Fe & ge
+            } while (Ge >= Ne)
           }
       }
-      for (hP && wP(0), zP = 0; zP < IP; ++zP) {
-        const PP = HP[DP[zP]]++,
-          JP = TP[zP] = lP - jP(PP);
-        ZP[zP] = (PP << JP) - IP
+      for (Ge && re(0), fe = 0; fe < oe; ++fe) {
+        const ee = pe[Se[fe]]++,
+          Qe = he[fe] = Ye - ie(ee);
+        ce[fe] = (ee << Qe) - oe
       }
-      return [GP + 7 >> 3, {
-        b: lP,
-        s: DP,
-        n: TP,
-        t: ZP
+      return [ne + 7 >> 3, {
+        b: Ye,
+        s: Se,
+        n: he,
+        t: ce
       }]
     },
-    yP = vP(new RP([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    zP = vP(new RP([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    pP = vP(new RP([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    xP = (PP, JP) => {
-      const RP = PP.length,
-        AP = new sP(RP);
-      for (let fP = 0; fP < RP; ++fP) AP[fP] = JP, JP += 1 << PP[fP];
-      return AP
+    we = Ae(new je([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    fe = Ae(new je([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    Ne = Ae(new je([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    Pe = (ee, Qe) => {
+      const je = ee.length,
+        le = new ae(je);
+      for (let Me = 0; Me < je; ++Me) le[Me] = Qe, Qe += 1 << ee[Me];
+      return le
     },
-    LP = new RP(new sP([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    HP = xP(LP, 0),
-    ZP = new RP(new sP([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    nP = xP(ZP, 3),
-    DP = (PP, JP, RP) => {
-      const AP = PP.length,
-        fP = JP.length,
-        sP = PP[AP - 1],
-        SP = (1 << RP.b) - 1,
-        GP = -RP.b;
-      sP || wP(0);
-      let lP = 0,
-        IP = RP.b,
-        gP = (AP << 3) - 8 + jP(sP) - IP,
-        vP = -1;
-      for (; gP > GP && vP < fP;) {
-        const AP = gP >> 3;
-        lP = (lP << IP | (PP[AP] | PP[AP + 1] << 8 | PP[AP + 2] << 16) >> (7 & gP)) & SP, JP[++vP] = RP.s[lP], gP -= IP = RP.n[lP]
+    me = new je(new ae([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    pe = Pe(me, 0),
+    ce = new je(new ae([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    ve = Pe(ce, 3),
+    Se = (ee, Qe, je) => {
+      const le = ee.length,
+        Me = Qe.length,
+        ae = ee[le - 1],
+        Re = (1 << je.b) - 1,
+        ne = -je.b;
+      ae || re(0);
+      let Ye = 0,
+        oe = je.b,
+        Ke = (le << 3) - 8 + ie(ae) - oe,
+        Ae = -1;
+      for (; Ke > ne && Ae < Me;) {
+        const le = Ke >> 3;
+        Ye = (Ye << oe | (ee[le] | ee[le + 1] << 8 | ee[le + 2] << 16) >> (7 & Ke)) & Re, Qe[++Ae] = je.s[Ye], Ke -= oe = je.n[Ye]
       }
-      gP == GP && vP + 1 == fP || wP(0)
+      Ke == ne && Ae + 1 == Me || re(0)
     },
-    TP = (PP, JP, RP) => {
-      let AP = 6;
-      const fP = JP.length + 3 >> 2,
-        sP = fP << 1,
-        SP = fP + sP;
-      DP(PP.subarray(AP, AP += PP[0] | PP[1] << 8), JP.subarray(0, fP), RP), DP(PP.subarray(AP, AP += PP[2] | PP[3] << 8), JP.subarray(fP, sP), RP), DP(PP.subarray(AP, AP += PP[4] | PP[5] << 8), JP.subarray(sP, SP), RP), DP(PP.subarray(AP), JP.subarray(SP), RP)
+    he = (ee, Qe, je) => {
+      let le = 6;
+      const Me = Qe.length + 3 >> 2,
+        ae = Me << 1,
+        Re = Me + ae;
+      Se(ee.subarray(le, le += ee[0] | ee[1] << 8), Qe.subarray(0, Me), je), Se(ee.subarray(le, le += ee[2] | ee[3] << 8), Qe.subarray(Me, ae), je), Se(ee.subarray(le, le += ee[4] | ee[5] << 8), Qe.subarray(ae, Re), je), Se(ee.subarray(le), Qe.subarray(Re), je)
     },
-    hP = (PP, JP, fP) => {
-      let sP = JP.b;
-      const lP = PP[sP],
-        IP = lP >> 1 & 3;
-      JP.l = 1 & lP;
-      const gP = lP >> 3 | PP[sP + 1] << 5 | PP[sP + 2] << 13,
-        xP = (sP += 3) + gP;
-      if (1 == IP) {
-        if (sP >= PP.length) return;
-        return JP.b = sP + 1, fP ? (GP(fP, PP[sP], JP.y, JP.y += gP), fP) : GP(new RP(gP), PP[sP])
+    Ge = (ee, Qe, Me) => {
+      let ae = Qe.b;
+      const Ye = ee[ae],
+        oe = Ye >> 1 & 3;
+      Qe.l = 1 & Ye;
+      const Ke = Ye >> 3 | ee[ae + 1] << 5 | ee[ae + 2] << 13,
+        Pe = (ae += 3) + Ke;
+      if (1 == oe) {
+        if (ae >= ee.length) return;
+        return Qe.b = ae + 1, Me ? (ne(Me, ee[ae], Qe.y, Qe.y += Ke), Me) : ne(new je(Ke), ee[ae])
       }
-      if (!(xP > PP.length)) {
-        if (0 == IP) return JP.b = xP, fP ? (fP.set(PP.subarray(sP, xP), JP.y), JP.y += gP, fP) : SP(PP, sP, xP);
-        if (2 == IP) {
-          const lP = PP[sP],
-            IP = 3 & lP,
-            gP = lP >> 2 & 3;
-          let hP = lP >> 4,
-            aP = 0,
-            YP = 0;
-          IP < 2 ? 1 & gP ? hP |= PP[++sP] << 4 | (2 & gP && PP[++sP] << 12) : hP = lP >> 3 : (YP = gP, gP < 2 ? (hP |= (63 & PP[++sP]) << 4, aP = PP[sP] >> 6 | PP[++sP] << 2) : 2 == gP ? (hP |= PP[++sP] << 4 | (3 & PP[++sP]) << 12, aP = PP[sP] >> 2 | PP[++sP] << 6) : (hP |= PP[++sP] << 4 | (63 & PP[++sP]) << 12, aP = PP[sP] >> 6 | PP[++sP] << 2 | PP[++sP] << 10)), ++sP;
-          let iP = fP ? fP.subarray(JP.y, JP.y + JP.m) : new RP(JP.m),
-            WP = iP.length - hP;
-          if (WP < 0 && wP(0), 0 == IP) iP.set(PP.subarray(sP, sP += hP), WP);
-          else if (1 == IP) GP(iP, PP[sP++], WP);
+      if (!(Pe > ee.length)) {
+        if (0 == oe) return Qe.b = Pe, Me ? (Me.set(ee.subarray(ae, Pe), Qe.y), Qe.y += Ke, Me) : Re(ee, ae, Pe);
+        if (2 == oe) {
+          const Ye = ee[ae],
+            oe = 3 & Ye,
+            Ke = Ye >> 2 & 3;
+          let Ge = Ye >> 4,
+            Fe = 0,
+            ge = 0;
+          oe < 2 ? 1 & Ke ? Ge |= ee[++ae] << 4 | (2 & Ke && ee[++ae] << 12) : Ge = Ye >> 3 : (ge = Ke, Ke < 2 ? (Ge |= (63 & ee[++ae]) << 4, Fe = ee[ae] >> 6 | ee[++ae] << 2) : 2 == Ke ? (Ge |= ee[++ae] << 4 | (3 & ee[++ae]) << 12, Fe = ee[ae] >> 2 | ee[++ae] << 6) : (Ge |= ee[++ae] << 4 | (63 & ee[++ae]) << 12, Fe = ee[ae] >> 6 | ee[++ae] << 2 | ee[++ae] << 10)), ++ae;
+          let te = Me ? Me.subarray(Qe.y, Qe.y + Qe.m) : new je(Qe.m),
+            Be = te.length - Ge;
+          if (Be < 0 && re(0), 0 == oe) te.set(ee.subarray(ae, ae += Ge), Be);
+          else if (1 == oe) ne(te, ee[ae++], Be);
           else {
-            let fP = JP.h;
-            if (2 == IP) {
-              const SP = ((PP, JP) => {
-                let fP = 0,
-                  sP = -1;
-                const SP = new RP(292),
-                  lP = PP[JP],
-                  IP = SP.subarray(0, 256),
-                  gP = SP.subarray(256, 268),
-                  yP = new AP(SP.buffer, 268);
-                if (lP < 128) {
-                  const [RP, AP] = vP(PP, JP + 1, 6), fP = RP << 3, SP = PP[JP += lP];
-                  SP || wP(0);
-                  let GP = 0,
-                    gP = 0,
-                    yP = AP.b,
-                    zP = yP,
-                    pP = (++JP << 3) - 8 + jP(SP);
-                  for (; sP > 254 && wP(0), pP -= yP, !(pP < fP);) {
-                    let JP = pP >> 3;
-                    if (GP += (PP[JP] | PP[JP + 1] << 8) >> (7 & pP) & (1 << yP) - 1, IP[++sP] = AP.s[GP], pP -= zP, pP < fP) break;
-                    JP = pP >> 3, gP += (PP[JP] | PP[JP + 1] << 8) >> (7 & pP) & (1 << zP) - 1, IP[++sP] = AP.s[gP], yP = AP.n[GP], GP = AP.t[GP], zP = AP.n[gP], gP = AP.t[gP]
-                  }++sP > 255 && wP(0)
+            let Me = Qe.h;
+            if (2 == oe) {
+              const Re = ((ee, Qe) => {
+                let Me = 0,
+                  ae = -1;
+                const Re = new je(292),
+                  Ye = ee[Qe],
+                  oe = Re.subarray(0, 256),
+                  Ke = Re.subarray(256, 268),
+                  we = new le(Re.buffer, 268);
+                if (Ye < 128) {
+                  const [je, le] = Ae(ee, Qe + 1, 6), Me = je << 3, Re = ee[Qe += Ye];
+                  Re || re(0);
+                  let ne = 0,
+                    Ke = 0,
+                    we = le.b,
+                    fe = we,
+                    Ne = (++Qe << 3) - 8 + ie(Re);
+                  for (; ae > 254 && re(0), Ne -= we, !(Ne < Me);) {
+                    let Qe = Ne >> 3;
+                    if (ne += (ee[Qe] | ee[Qe + 1] << 8) >> (7 & Ne) & (1 << we) - 1, oe[++ae] = le.s[ne], Ne -= fe, Ne < Me) break;
+                    Qe = Ne >> 3, Ke += (ee[Qe] | ee[Qe + 1] << 8) >> (7 & Ne) & (1 << fe) - 1, oe[++ae] = le.s[Ke], we = le.n[ne], ne = le.t[ne], fe = le.n[Ke], Ke = le.t[Ke]
+                  }++ae > 255 && re(0)
                 } else {
-                  for (sP = lP - 127; fP < sP; fP += 2) {
-                    const RP = PP[++JP];
-                    IP[fP] = RP >> 4, IP[fP + 1] = 15 & RP
-                  }++JP
+                  for (ae = Ye - 127; Me < ae; Me += 2) {
+                    const je = ee[++Qe];
+                    oe[Me] = je >> 4, oe[Me + 1] = 15 & je
+                  }++Qe
                 }
-                let zP = 0;
-                for (fP = 0; fP < sP; ++fP) {
-                  const PP = IP[fP];
-                  PP > 11 && wP(0), zP += PP && 1 << PP - 1
+                let fe = 0;
+                for (Me = 0; Me < ae; ++Me) {
+                  const ee = oe[Me];
+                  ee > 11 && re(0), fe += ee && 1 << ee - 1
                 }
-                const pP = jP(zP) + 1,
-                  xP = 1 << pP,
-                  LP = xP - zP;
-                for (LP & LP - 1 && wP(0), IP[sP++] = jP(LP) + 1, fP = 0; fP < sP; ++fP) {
-                  const PP = IP[fP];
-                  ++gP[IP[fP] = PP && pP + 1 - PP]
+                const Ne = ie(fe) + 1,
+                  Pe = 1 << Ne,
+                  me = Pe - fe;
+                for (me & me - 1 && re(0), oe[ae++] = ie(me) + 1, Me = 0; Me < ae; ++Me) {
+                  const ee = oe[Me];
+                  ++Ke[oe[Me] = ee && Ne + 1 - ee]
                 }
-                const HP = new RP(xP << 1),
-                  ZP = HP.subarray(0, xP),
-                  nP = HP.subarray(xP);
-                for (yP[pP] = 0, fP = pP; fP > 0; --fP) {
-                  const PP = yP[fP];
-                  GP(nP, fP, PP, yP[fP - 1] = PP + gP[fP] * (1 << pP - fP))
+                const pe = new je(Pe << 1),
+                  ce = pe.subarray(0, Pe),
+                  ve = pe.subarray(Pe);
+                for (we[Ne] = 0, Me = Ne; Me > 0; --Me) {
+                  const ee = we[Me];
+                  ne(ve, Me, ee, we[Me - 1] = ee + Ke[Me] * (1 << Ne - Me))
                 }
-                for (yP[0] != xP && wP(0), fP = 0; fP < sP; ++fP) {
-                  const PP = IP[fP];
-                  if (PP) {
-                    const JP = yP[PP];
-                    GP(ZP, fP, JP, yP[PP] = JP + (1 << pP - PP))
+                for (we[0] != Pe && re(0), Me = 0; Me < ae; ++Me) {
+                  const ee = oe[Me];
+                  if (ee) {
+                    const Qe = we[ee];
+                    ne(ce, Me, Qe, we[ee] = Qe + (1 << Ne - ee))
                   }
                 }
-                return [JP, {
-                  n: nP,
-                  b: pP,
-                  s: ZP
+                return [Qe, {
+                  n: ve,
+                  b: Ne,
+                  s: ce
                 }]
-              })(PP, sP);
-              aP += sP - (sP = SP[0]), JP.h = fP = SP[1]
-            } else fP || wP(0);
-            (YP ? TP : DP)(PP.subarray(sP, sP += aP), iP.subarray(WP), fP)
+              })(ee, ae);
+              Fe += ae - (ae = Re[0]), Qe.h = Me = Re[1]
+            } else Me || re(0);
+            (ge ? he : Se)(ee.subarray(ae, ae += Fe), te.subarray(Be), Me)
           }
-          let mP = PP[sP++];
-          if (mP) {
-            255 == mP ? mP = 32512 + (PP[sP++] | PP[sP++] << 8) : mP > 127 && (mP = mP - 128 << 8 | PP[sP++]);
-            const GP = PP[sP++];
-            3 & GP && wP(0);
-            const lP = [zP, pP, yP];
-            for (let fP = 2; fP > -1; --fP) {
-              const SP = GP >> 2 + (fP << 1) & 3;
-              if (1 == SP) {
-                const JP = new RP([0, 0, PP[sP++]]);
-                lP[fP] = {
-                  s: JP.subarray(2, 3),
-                  n: JP.subarray(0, 1),
-                  t: new AP(JP.buffer, 0, 1),
+          let ze = ee[ae++];
+          if (ze) {
+            255 == ze ? ze = 32512 + (ee[ae++] | ee[ae++] << 8) : ze > 127 && (ze = ze - 128 << 8 | ee[ae++]);
+            const ne = ee[ae++];
+            3 & ne && re(0);
+            const Ye = [fe, Ne, we];
+            for (let Me = 2; Me > -1; --Me) {
+              const Re = ne >> 2 + (Me << 1) & 3;
+              if (1 == Re) {
+                const Qe = new je([0, 0, ee[ae++]]);
+                Ye[Me] = {
+                  s: Qe.subarray(2, 3),
+                  n: Qe.subarray(0, 1),
+                  t: new le(Qe.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == SP ? [sP, lP[fP]] = vP(PP, sP, 9 - (1 & fP)) : 3 == SP && (JP.t || wP(0), lP[fP] = JP.t[fP])
+              } else 2 == Re ? [ae, Ye[Me]] = Ae(ee, ae, 9 - (1 & Me)) : 3 == Re && (Qe.t || re(0), Ye[Me] = Qe.t[Me])
             }
-            const [IP, gP, DP] = JP.t = lP, TP = PP[xP - 1];
-            TP || wP(0);
-            let hP = (xP << 3) - 8 + jP(TP) - DP.b,
-              aP = hP >> 3,
-              YP = 0,
-              OP = (PP[aP] | PP[aP + 1] << 8) >> (7 & hP) & (1 << DP.b) - 1;
-            aP = (hP -= gP.b) >> 3;
-            let rP = (PP[aP] | PP[aP + 1] << 8) >> (7 & hP) & (1 << gP.b) - 1;
-            aP = (hP -= IP.b) >> 3;
-            let XP = (PP[aP] | PP[aP + 1] << 8) >> (7 & hP) & (1 << IP.b) - 1;
-            for (++mP; --mP;) {
-              const RP = DP.s[OP],
-                AP = DP.n[OP],
-                fP = IP.s[XP],
-                sP = IP.n[XP],
-                SP = gP.s[rP],
-                GP = gP.n[rP];
-              aP = (hP -= SP) >> 3;
-              const lP = 1 << SP;
-              let jP = lP + ((PP[aP] | PP[aP + 1] << 8 | PP[aP + 2] << 16 | PP[aP + 3] << 24) >>> (7 & hP) & lP - 1);
-              aP = (hP -= ZP[fP]) >> 3;
-              let vP = nP[fP] + ((PP[aP] | PP[aP + 1] << 8 | PP[aP + 2] << 16) >> (7 & hP) & (1 << ZP[fP]) - 1);
-              aP = (hP -= LP[RP]) >> 3;
-              const yP = HP[RP] + ((PP[aP] | PP[aP + 1] << 8 | PP[aP + 2] << 16) >> (7 & hP) & (1 << LP[RP]) - 1);
-              if ((hP < 0 || WP + yP > iP.length || YP + yP + vP > iP.length) && wP(0), aP = (hP -= AP) >> 3, OP = DP.t[OP] + ((PP[aP] | PP[aP + 1] << 8) >> (7 & hP) & (1 << AP) - 1), aP = (hP -= sP) >> 3, XP = IP.t[XP] + ((PP[aP] | PP[aP + 1] << 8) >> (7 & hP) & (1 << sP) - 1), aP = (hP -= GP) >> 3, rP = gP.t[rP] + ((PP[aP] | PP[aP + 1] << 8) >> (7 & hP) & (1 << GP) - 1), jP > 3) JP.o[2] = JP.o[1], JP.o[1] = JP.o[0], JP.o[0] = jP -= 3;
+            const [oe, Ke, Se] = Qe.t = Ye, he = ee[Pe - 1];
+            he || re(0);
+            let Ge = (Pe << 3) - 8 + ie(he) - Se.b,
+              Fe = Ge >> 3,
+              ge = 0,
+              Le = (ee[Fe] | ee[Fe + 1] << 8) >> (7 & Ge) & (1 << Se.b) - 1;
+            Fe = (Ge -= Ke.b) >> 3;
+            let Te = (ee[Fe] | ee[Fe + 1] << 8) >> (7 & Ge) & (1 << Ke.b) - 1;
+            Fe = (Ge -= oe.b) >> 3;
+            let Ue = (ee[Fe] | ee[Fe + 1] << 8) >> (7 & Ge) & (1 << oe.b) - 1;
+            for (++ze; --ze;) {
+              const je = Se.s[Le],
+                le = Se.n[Le],
+                Me = oe.s[Ue],
+                ae = oe.n[Ue],
+                Re = Ke.s[Te],
+                ne = Ke.n[Te];
+              Fe = (Ge -= Re) >> 3;
+              const Ye = 1 << Re;
+              let ie = Ye + ((ee[Fe] | ee[Fe + 1] << 8 | ee[Fe + 2] << 16 | ee[Fe + 3] << 24) >>> (7 & Ge) & Ye - 1);
+              Fe = (Ge -= ce[Me]) >> 3;
+              let Ae = ve[Me] + ((ee[Fe] | ee[Fe + 1] << 8 | ee[Fe + 2] << 16) >> (7 & Ge) & (1 << ce[Me]) - 1);
+              Fe = (Ge -= me[je]) >> 3;
+              const we = pe[je] + ((ee[Fe] | ee[Fe + 1] << 8 | ee[Fe + 2] << 16) >> (7 & Ge) & (1 << me[je]) - 1);
+              if ((Ge < 0 || Be + we > te.length || ge + we + Ae > te.length) && re(0), Fe = (Ge -= le) >> 3, Le = Se.t[Le] + ((ee[Fe] | ee[Fe + 1] << 8) >> (7 & Ge) & (1 << le) - 1), Fe = (Ge -= ae) >> 3, Ue = oe.t[Ue] + ((ee[Fe] | ee[Fe + 1] << 8) >> (7 & Ge) & (1 << ae) - 1), Fe = (Ge -= ne) >> 3, Te = Ke.t[Te] + ((ee[Fe] | ee[Fe + 1] << 8) >> (7 & Ge) & (1 << ne) - 1), ie > 3) Qe.o[2] = Qe.o[1], Qe.o[1] = Qe.o[0], Qe.o[0] = ie -= 3;
               else {
-                const PP = jP - (0 != yP);
-                PP ? (jP = 3 == PP ? JP.o[0] - 1 : JP.o[PP], PP > 1 && (JP.o[2] = JP.o[1]), JP.o[1] = JP.o[0], JP.o[0] = jP) : jP = JP.o[0]
+                const ee = ie - (0 != we);
+                ee ? (ie = 3 == ee ? Qe.o[0] - 1 : Qe.o[ee], ee > 1 && (Qe.o[2] = Qe.o[1]), Qe.o[1] = Qe.o[0], Qe.o[0] = ie) : ie = Qe.o[0]
               }
-              for (let PP = 0; PP < yP; ++PP) iP[YP + PP] = iP[WP + PP];
-              YP += yP, WP += yP;
-              let zP = YP - jP;
-              if (zP < 0) {
-                let PP = -zP;
-                const RP = JP.e + zP;
-                RP < 0 && wP(4), PP > vP && (PP = vP);
-                for (let AP = 0; AP < PP; ++AP) iP[YP + AP] = JP.w[RP + AP];
-                YP += PP, vP -= PP, zP = 0
+              for (let ee = 0; ee < we; ++ee) te[ge + ee] = te[Be + ee];
+              ge += we, Be += we;
+              let fe = ge - ie;
+              if (fe < 0) {
+                let ee = -fe;
+                const je = Qe.e + fe;
+                je < 0 && re(4), ee > Ae && (ee = Ae);
+                for (let le = 0; le < ee; ++le) te[ge + le] = Qe.w[je + le];
+                ge += ee, Ae -= ee, fe = 0
               }
-              for (let PP = 0; PP < vP; ++PP) iP[YP + PP] = iP[zP + PP];
-              YP += vP
+              for (let ee = 0; ee < Ae; ++ee) te[ge + ee] = te[fe + ee];
+              ge += Ae
             }
-            if (YP != WP)
-              for (; WP < iP.length;) iP[YP++] = iP[WP++];
-            else YP = iP.length;
-            fP ? JP.y += YP : iP = SP(iP, 0, YP)
-          } else if (fP) {
-            if (JP.y += hP, WP)
-              for (let PP = 0; PP < hP; ++PP) iP[PP] = iP[WP + PP]
-          } else WP && (iP = SP(iP, WP));
-          return JP.b = xP, iP
+            if (ge != Be)
+              for (; Be < te.length;) te[ge++] = te[Be++];
+            else ge = te.length;
+            Me ? Qe.y += ge : te = Re(te, 0, ge)
+          } else if (Me) {
+            if (Qe.y += Ge, Be)
+              for (let ee = 0; ee < Ge; ++ee) te[ee] = te[Be + ee]
+          } else Be && (te = Re(te, Be));
+          return Qe.b = Pe, te
         }
-        wP(2)
+        re(2)
       }
     };
-  class aP {
+  class Fe {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(PP) {
-      this.size = PP
+    constructor(ee) {
+      this.size = ee
     }
-    push(PP) {
+    push(ee) {
       if (this.done) return;
-      if (this.parts.push(PP), this.held += PP.length, this.held < this.needed) return;
-      const JP = ((PP, JP) => {
-        if (1 == PP.length) return PP[0];
-        const AP = new RP(JP);
-        for (let RP = 0, fP = 0; RP < PP.length; ++RP) {
-          const JP = PP[RP];
-          AP.set(JP, fP), fP += JP.length
+      if (this.parts.push(ee), this.held += ee.length, this.held < this.needed) return;
+      const Qe = ((ee, Qe) => {
+        if (1 == ee.length) return ee[0];
+        const le = new je(Qe);
+        for (let je = 0, Me = 0; je < ee.length; ++je) {
+          const Qe = ee[je];
+          le.set(Qe, Me), Me += Qe.length
         }
-        return AP
+        return le
       })(this.parts, this.held);
-      let AP = this.st;
-      if (!AP) {
-        const PP = gP(JP, new RP(0));
-        "number" != typeof PP && PP.u === this.size || wP(0, `not a zstd frame of ${this.size} bytes`), AP = this.st = gP(JP, 1), AP.e = 0, this.output = AP.w
+      let le = this.st;
+      if (!le) {
+        const ee = Ke(Qe, new je(0));
+        "number" != typeof ee && ee.u === this.size || re(0, `not a zstd frame of ${this.size} bytes`), le = this.st = Ke(Qe, 1), le.e = 0, this.output = le.w
       }
       for (;;) {
-        const PP = JP.length - AP.b;
-        if (PP < 3) {
+        const ee = Qe.length - le.b;
+        if (ee < 3) {
           this.needed = 3;
           break
         }
-        const RP = JP[AP.b],
-          fP = RP >> 1 & 3;
-        3 == fP && wP(2);
-        const sP = RP >> 3 | JP[AP.b + 1] << 5 | JP[AP.b + 2] << 13;
-        sP > AP.m && wP(0), 0 == fP && AP.y + sP > AP.u && wP(0);
-        const SP = 1 == fP ? 4 : 3 + sP;
-        if (PP < SP) {
-          this.needed = SP;
+        const je = Qe[le.b],
+          Me = je >> 1 & 3;
+        3 == Me && re(2);
+        const ae = je >> 3 | Qe[le.b + 1] << 5 | Qe[le.b + 2] << 13;
+        ae > le.m && re(0), 0 == Me && le.y + ae > le.u && re(0);
+        const Re = 1 == Me ? 4 : 3 + ae;
+        if (ee < Re) {
+          this.needed = Re;
           break
         }
-        if (hP(JP, AP, AP.w) || wP(5), AP.e = AP.y, (AP.y > AP.u || AP.l && AP.y != AP.u) && wP(0), AP.l) {
+        if (Ge(Qe, le, le.w) || re(5), le.e = le.y, (le.y > le.u || le.l && le.y != le.u) && re(0), le.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = AP.y;
-      const fP = JP.subarray(AP.b);
-      this.parts = fP.length ? [fP] : [], this.held = fP.length, AP.b = 0
+      this.decoded = le.y;
+      const Me = Qe.subarray(le.b);
+      this.parts = Me.length ? [Me] : [], this.held = Me.length, le.b = 0
     }
   }
-  class YP {
+  class ge {
     post;
     href = "";
-    Lg = null;
+    vK = null;
     given = 0;
     stopped = !1;
-    constructor(PP) {
-      this.post = PP
+    constructor(ee) {
+      this.post = ee
     }
-    take(JP) {
+    take(Qe) {
       if (!this.stopped) try {
-        this.answer(JP)
-      } catch (RP) {
-        this.stop(RP instanceof RangeError ? `out of memory decoding ${this.href}: ${PP(RP)}` : `${this.href} did not decode: ${PP(RP)}`)
+        this.answer(Qe)
+      } catch (je) {
+        this.stop(je instanceof RangeError ? `out of memory decoding ${this.href}: ${ee(je)}` : `${this.href} did not decode: ${ee(je)}`)
       }
     }
-    answer(PP) {
-      if (null === this.Lg) {
-        const [JP, RP] = PP;
-        return this.href = JP, void(this.Lg = new aP(RP))
+    answer(ee) {
+      if (null === this.vK) {
+        const [Qe, je] = ee;
+        return this.href = Qe, void(this.vK = new Fe(je))
       }
-      if (null === PP) return void this.stop(`${this.href} ended before its module did`);
-      const JP = this.Lg;
-      JP.push(PP);
+      if (null === ee) return void this.stop(`${this.href} ended before its module did`);
+      const Qe = this.vK;
+      Qe.push(ee);
       const {
-        output: RP,
-        decoded: AP
-      } = JP;
-      if (null !== RP && AP > this.given) {
-        const PP = RP.slice(this.given, AP).buffer;
-        this.given = AP, this.post(PP, [PP])
+        output: je,
+        decoded: le
+      } = Qe;
+      if (null !== je && le > this.given) {
+        const ee = je.slice(this.given, le).buffer;
+        this.given = le, this.post(ee, [ee])
       }
-      JP.done && this.stop(!0)
+      Qe.done && this.stop(!0)
     }
-    stop(PP) {
-      this.stopped = !0, this.post(PP)
+    stop(ee) {
+      this.stopped = !0, this.post(ee)
     }
   }
-  const iP = globalThis.WorkerGlobalScope;
-  if (void 0 !== iP && globalThis instanceof iP) {
-    const PP = globalThis,
-      JP = new YP((function(JP) {
-        let RP = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        PP.postMessage(JP, RP)
+  const te = globalThis.WorkerGlobalScope;
+  if (void 0 !== te && globalThis instanceof te) {
+    const ee = globalThis,
+      Qe = new ge((function(Qe) {
+        let je = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        ee.postMessage(Qe, je)
       }));
-    PP.addEventListener("message", (PP => {
+    ee.addEventListener("message", (ee => {
       let {
-        data: RP
-      } = PP;
-      JP.take(RP)
+        data: je
+      } = ee;
+      Qe.take(je)
     }))
   }
 })();

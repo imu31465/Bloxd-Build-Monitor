@@ -1,141 +1,141 @@
 export const id = 316;
 export const ids = [316];
 export const modules = {
-  45387: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => vP,
-      i: () => wP,
-      m: () => gP
+  45284: (ee, Qe, je) => {
+    je.d(Qe, {
+      e: () => Ae,
+      g: () => re,
+      i: () => Ke
     });
-    var AP = RP(43070),
-      fP = RP(2412),
-      sP = RP(1551),
-      SP = RP(45149),
-      GP = RP(45156),
-      lP = RP(45168);
-    const wP = new AP.e;
-    let IP = {};
+    var le = je(43018),
+      Me = je(2388),
+      ae = je(1529),
+      Re = je(45057),
+      ne = je(45066),
+      Ye = je(45080);
+    const re = new le.b;
+    let oe = {};
 
-    function gP(PP) {
-      return IP[PP]
+    function Ke(ee) {
+      return oe[ee]
     }
-    const jP = new sP.e;
+    const ie = new ae.b;
 
-    function vP(PP) {
-      return jP.add(PP)
+    function Ae(ee) {
+      return ie.add(ee)
     }
 
-    function yP(PP) {
-      jP.callEach(PP, "a roster listener")
-    }(0, lP.k)(SP.S, (PP => {
-      const JP = (0, GP.d)(SP.S, PP);
-      if (void 0 === JP) return;
-      const RP = JP.GP.some((PP => {
+    function we(ee) {
+      ie.callEach(ee, "a roster listener")
+    }(0, Ye.g)(Re.bb, (ee => {
+      const Qe = (0, ne.c)(Re.bb, ee);
+      if (void 0 === Qe) return;
+      const je = Qe.Ye.some((ee => {
           let {
-            lP: JP,
-            wP: RP
-          } = PP;
-          return null !== RP && wP.has(JP) && wP.getName(JP) !== RP
+            oe: Qe,
+            Ke: je
+          } = ee;
+          return null !== je && re.has(Qe) && re.getName(Qe) !== je
         })),
         {
-          added: AP,
-          removed: sP,
-          settingChanges: lP
-        } = wP.apply(JP),
-        IP = new Set;
-      for (const fP of lP)
-        for (const PP in fP.settings) IP.add(PP);
-      const gP = RP || AP.length > 0 || sP.length > 0;
-      (gP || IP.has("hideNameSeed")) && function() {
-        const PP = new Map;
-        for (const JP of wP.ids()) {
-          const RP = wP.getName(JP),
-            AP = wP.getSetting(JP, "hideNameSeed");
-          void 0 !== RP && void 0 !== AP && null !== AP && PP.set(RP, AP)
+          added: le,
+          removed: ae,
+          settingChanges: Ye
+        } = re.apply(Qe),
+        oe = new Set;
+      for (const Me of Ye)
+        for (const ee in Me.settings) oe.add(ee);
+      const Ke = je || le.length > 0 || ae.length > 0;
+      (Ke || oe.has("hideNameSeed")) && function() {
+        const ee = new Map;
+        for (const Qe of re.ids()) {
+          const je = re.getName(Qe),
+            le = re.getSetting(Qe, "hideNameSeed");
+          void 0 !== je && void 0 !== le && null !== le && ee.set(je, le)
         }
-        fP.b.replaceAll(PP)
-      }(), yP({
+        Me.e.replaceAll(ee)
+      }(), we({
         kind: "roster",
-        members: gP,
-        settings: IP
+        members: Ke,
+        settings: oe
       })
-    })), (0, lP.k)(SP.K, (PP => {
-      const JP = (0, GP.d)(SP.K, PP);
-      if (void 0 !== JP) {
+    })), (0, Ye.g)(Re.R, (ee => {
+      const Qe = (0, ne.c)(Re.R, ee);
+      if (void 0 !== Qe) {
         for (const {
-            aA: PP,
-            YA: RP,
-            iA: AP
+            Tl: ee,
+            Ul: je,
+            ql: le
           }
-          of JP) IP[PP] = {
-          ...IP[PP],
-          [RP]: AP
+          of Qe) oe[ee] = {
+          ...oe[ee],
+          [je]: le
         };
-        yP({
+        we({
           kind: "cosmetics",
-          updates: JP
+          updates: Qe
         })
       }
-    })), (0, lP.f)((() => {
-      wP.clear(), IP = {}, fP.b.clear(), yP({
+    })), (0, Ye.c)((() => {
+      re.clear(), oe = {}, Me.e.clear(), we({
         kind: "reset",
         resume: !1
       })
-    })), (0, lP.j)((() => {
-      wP.clear(), yP({
+    })), (0, Ye.f)((() => {
+      re.clear(), we({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  58631: (PP, JP, RP) => {
-    RP.r(JP), RP.d(JP, {
-      packetTapSource: () => jP
+  58374: (ee, Qe, je) => {
+    je.r(Qe), je.d(Qe, {
+      packetTapSource: () => ie
     });
-    var AP = RP(2437),
-      fP = RP(45122),
-      sP = RP(6833),
-      SP = RP(45387),
-      GP = RP(39781),
-      lP = RP(16),
-      wP = RP(6846);
+    var le = je(2407),
+      Me = je(45026),
+      ae = je(6823),
+      Re = je(45284),
+      ne = je(39735),
+      Ye = je(20),
+      re = je(6834);
 
-    function IP(PP) {
-      const JP = PP.host(),
-        RP = [],
-        AP = [NaN, NaN, NaN];
-      let sP = Number.MAX_SAFE_INTEGER,
-        SP = !1;
-      if (null !== JP && void 0 !== JP && JP.isCoreRunning)
-        if (JP.api.readPosition(JP.api.localId, AP)) {
-          SP = JP.chunks.isLoaded(AP[0], AP[1], AP[2]);
-          const PP = JP.api.apiView;
-          sP = Math.max(Math.abs(fP.t.localVel(PP, 0, 0)), Math.abs(fP.t.localVel(PP, 0, 1)), Math.abs(fP.t.localVel(PP, 0, 2))), SP || RP.push("the player's chunk isn't stored")
-        } else RP.push("the local player hasn't spawned");
-      else RP.push("no game session");
-      const GP = PP.header();
-      let IP = !0;
-      if (PP.rendererBound()) {
-        var gP, jP;
-        const PP = null !== (gP = null === GP || void 0 === GP ? void 0 : GP.firstView) && void 0 !== gP ? gP : wP.T.NotYet,
-          JP = null !== (jP = null === GP || void 0 === GP ? void 0 : GP.renderPending) && void 0 !== jP ? jP : 0;
-        PP === wP.T.NotYet && (IP = !1, RP.push("the first view hasn't drawn")), 0 !== JP && (IP = !1, RP.push(`${JP} renderer jobs pending`))
+    function oe(ee) {
+      const Qe = ee.host(),
+        je = [],
+        le = [NaN, NaN, NaN];
+      let ae = Number.MAX_SAFE_INTEGER,
+        Re = !1;
+      if (null !== Qe && void 0 !== Qe && Qe.isCoreRunning)
+        if (Qe.api.readPosition(Qe.api.localId, le)) {
+          Re = Qe.chunks.isLoaded(le[0], le[1], le[2]);
+          const ee = Qe.api.apiView;
+          ae = Math.max(Math.abs(Me.p.localVel(ee, 0, 0)), Math.abs(Me.p.localVel(ee, 0, 1)), Math.abs(Me.p.localVel(ee, 0, 2))), Re || je.push("the player's chunk isn't stored")
+        } else je.push("the local player hasn't spawned");
+      else je.push("no game session");
+      const ne = ee.header();
+      let oe = !0;
+      if (ee.rendererBound()) {
+        var Ke, ie;
+        const ee = null !== (Ke = null === ne || void 0 === ne ? void 0 : ne.firstView) && void 0 !== Ke ? Ke : re.X.NotYet,
+          Qe = null !== (ie = null === ne || void 0 === ne ? void 0 : ne.renderPending) && void 0 !== ie ? ie : 0;
+        ee === re.X.NotYet && (oe = !1, je.push("the first view hasn't drawn")), 0 !== Qe && (oe = !1, je.push(`${Qe} renderer jobs pending`))
       }
-      const vP = SP ? 0 : 1;
+      const Ae = Re ? 0 : 1;
       return {
-        gameState: lP.e.get("gameState"),
-        playerChunkReady: SP,
-        pendingChunks: vP,
+        gameState: Ye.d.get("gameState"),
+        playerChunkReady: Re,
+        pendingChunks: Ae,
         pendingByQueue: {
-          playerChunk: vP
+          playerChunk: Ae
         },
-        sceneReady: IP,
-        notReady: RP,
-        playerPosition: AP,
-        playerSpeed: sP
+        sceneReady: oe,
+        notReady: je,
+        playerPosition: le,
+        playerSpeed: ae
       }
     }
-    const gP = [
+    const Ke = [
       [0, 0, 0],
       [1, 0, 0],
       [-1, 0, 0],
@@ -145,136 +145,136 @@ export const modules = {
       [0, 0, -1]
     ];
 
-    function jP(PP) {
-      const JP = () => {
-          const PP = (0, GP.h)();
-          return null !== PP && void 0 !== PP && PP.isCoreRunning ? PP : null
+    function ie(ee) {
+      const Qe = () => {
+          const ee = (0, ne.k)();
+          return null !== ee && void 0 !== ee && ee.isCoreRunning ? ee : null
         },
-        RP = [0, 0, 0];
+        je = [0, 0, 0];
       return {
         loadState: () => {
-          const RP = IP({
-              host: GP.h,
-              ...PP
+          const je = oe({
+              host: ne.k,
+              ...ee
             }),
-            AP = JP(),
-            [sP, SP, lP] = RP.playerPosition;
-          let wP = 0;
-          if (AP && Number.isFinite(sP) && Number.isFinite(SP) && Number.isFinite(lP))
-            for (const [PP, JP, GP] of gP) AP.chunks.isLoaded(sP + PP * fP.C, SP + JP * fP.C, lP + GP * fP.C) || wP++;
-          else wP = 1;
+            le = Qe(),
+            [ae, Re, Ye] = je.playerPosition;
+          let re = 0;
+          if (le && Number.isFinite(ae) && Number.isFinite(Re) && Number.isFinite(Ye))
+            for (const [ee, Qe, ne] of Ke) le.chunks.isLoaded(ae + ee * Me.C, Re + Qe * Me.C, Ye + ne * Me.C) || re++;
+          else re = 1;
           return {
-            ...RP,
-            pendingChunks: wP,
+            ...je,
+            pendingChunks: re,
             pendingByQueue: {
-              ...RP.pendingByQueue,
-              toRequest: wP,
+              ...je.pendingByQueue,
+              toRequest: re,
               pending: 0
             }
           }
         },
         ticksRun: () => {
-          var JP, RP;
-          return null !== (JP = null === (RP = PP.header()) || void 0 === RP ? void 0 : RP.tickIndex) && void 0 !== JP ? JP : null
+          var Qe, je;
+          return null !== (Qe = null === (je = ee.header()) || void 0 === je ? void 0 : je.tickIndex) && void 0 !== Qe ? Qe : null
         },
         pose: () => {
-          const PP = JP();
-          if (null === PP || void 0 === PP || !PP.api.readPosition(PP.api.localId, RP)) return null;
-          const AP = PP.api.apiView;
+          const ee = Qe();
+          if (null === ee || void 0 === ee || !ee.api.readPosition(ee.api.localId, je)) return null;
+          const le = ee.api.apiView;
           return {
-            p: [RP[0], RP[1], RP[2]],
-            h: fP.t.heading(AP, 0),
-            pi: fP.t.pitch(AP, 0)
+            p: [je[0], je[1], je[2]],
+            h: Me.p.heading(le, 0),
+            pi: Me.p.pitch(le, 0)
           }
         },
         eye: () => {
-          const PP = JP();
-          if (!PP) return null;
-          const RP = PP.api.apiView;
-          return [fP.t.ZfP(RP, 0, 0), fP.t.ZfP(RP, 0, 1), fP.t.ZfP(RP, 0, 2)]
+          const ee = Qe();
+          if (!ee) return null;
+          const je = ee.api.apiView;
+          return [Me.p.nMe(je, 0, 0), Me.p.nMe(je, 0, 1), Me.p.nMe(je, 0, 2)]
         },
-        look: PP => {
-          const RP = JP();
-          return !!RP && (RP.clientApi.turnCamera([PP[0], PP[1], PP[2]], 0), !0)
+        look: ee => {
+          const je = Qe();
+          return !!je && (je.clientApi.turnCamera([ee[0], ee[1], ee[2]], 0), !0)
         },
-        move: PP => {
-          var RP;
-          const AP = JP();
-          return null !== (RP = null === AP || void 0 === AP ? void 0 : AP.padMove(PP.x, PP.y, PP.speed, PP.headingOffset, PP.padBits, 0)) && void 0 !== RP && RP
+        move: ee => {
+          var je;
+          const le = Qe();
+          return null !== (je = null === le || void 0 === le ? void 0 : le.padMove(ee.x, ee.y, ee.speed, ee.headingOffset, ee.padBits, 0)) && void 0 !== je && je
         },
-        blockAt: (PP, RP, AP) => {
-          const fP = JP();
-          return fP ? fP.chunks.lG(PP, RP, AP) : null
+        blockAt: (ee, je, le) => {
+          const Me = Qe();
+          return Me ? Me.chunks.ER(ee, je, le) : null
         },
-        roomPlayers: () => SP.i.ids().length,
+        roomPlayers: () => Re.g.ids().length,
         otherPlayerNames: () => {
-          var PP;
-          const RP = null === (PP = JP()) || void 0 === PP ? void 0 : PP.api.localId;
-          return SP.i.ids().filter((PP => +PP !== RP)).map((PP => SP.i.getName(PP))).filter((PP => !!PP))
+          var ee;
+          const je = null === (ee = Qe()) || void 0 === ee ? void 0 : ee.api.localId;
+          return Re.g.ids().filter((ee => +ee !== je)).map((ee => Re.g.getName(ee))).filter((ee => !!ee))
         },
-        clientOption: PP => AP.b.values[PP],
-        onTicks: PP => (0, sP.y)((JP => {
-          JP > 0 && PP()
+        clientOption: ee => le.e.values[ee],
+        onTicks: ee => (0, ae.E)((Qe => {
+          Qe > 0 && ee()
         }))
       }
     }
   },
-  43070: (PP, JP, RP) => {
-    RP.d(JP, {
-      e: () => AP
+  43018: (ee, Qe, je) => {
+    je.d(Qe, {
+      b: () => le
     });
-    class AP {
+    class le {
       constructor() {
         this.members = new Map
       }
-      apply(PP) {
-        const JP = {
+      apply(ee) {
+        const Qe = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const AP of PP.GP) {
-          let PP = this.members.get(AP.lP);
-          if (PP || (PP = {
+        for (const le of ee.Ye) {
+          let ee = this.members.get(le.oe);
+          if (ee || (ee = {
               name: null,
               settings: {}
-            }, this.members.set(AP.lP, PP), JP.added.push(AP.lP)), null !== AP.wP && (PP.name = AP.wP), null !== AP.IP || AP.gP.length > 0) {
-            const RP = null === AP.IP ? {} : JSON.parse(AP.IP);
-            Object.assign(PP.settings, RP);
-            for (const JP of AP.gP) delete PP.settings[JP], RP[JP] = void 0;
-            JP.settingChanges.push({
-              playerId: AP.lP,
-              settings: RP
+            }, this.members.set(le.oe, ee), Qe.added.push(le.oe)), null !== le.Ke && (ee.name = le.Ke), null !== le.ie || le.Ae.length > 0) {
+            const je = null === le.ie ? {} : JSON.parse(le.ie);
+            Object.assign(ee.settings, je);
+            for (const Qe of le.Ae) delete ee.settings[Qe], je[Qe] = void 0;
+            Qe.settingChanges.push({
+              playerId: le.oe,
+              settings: je
             })
           }
         }
-        for (const AP of PP.jP) {
-          const PP = this.members.get(AP);
-          var RP;
-          if (PP) this.members.delete(AP), JP.removed.push({
-            playerId: AP,
-            name: null !== (RP = PP.name) && void 0 !== RP ? RP : void 0
+        for (const le of ee.fe) {
+          const ee = this.members.get(le);
+          var je;
+          if (ee) this.members.delete(le), Qe.removed.push({
+            playerId: le,
+            name: null !== (je = ee.name) && void 0 !== je ? je : void 0
           })
         }
-        return JP
+        return Qe
       }
-      has(PP) {
-        return this.members.has(PP)
+      has(ee) {
+        return this.members.has(ee)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(PP) {
-        var JP, RP;
-        return null !== (JP = null === (RP = this.members.get(PP)) || void 0 === RP ? void 0 : RP.name) && void 0 !== JP ? JP : void 0
+      getName(ee) {
+        var Qe, je;
+        return null !== (Qe = null === (je = this.members.get(ee)) || void 0 === je ? void 0 : je.name) && void 0 !== Qe ? Qe : void 0
       }
-      getSettings(PP) {
-        var JP;
-        return null === (JP = this.members.get(PP)) || void 0 === JP ? void 0 : JP.settings
+      getSettings(ee) {
+        var Qe;
+        return null === (Qe = this.members.get(ee)) || void 0 === Qe ? void 0 : Qe.settings
       }
-      getSetting(PP, JP) {
-        var RP;
-        return null === (RP = this.members.get(PP)) || void 0 === RP ? void 0 : RP.settings[JP]
+      getSetting(ee, Qe) {
+        var je;
+        return null === (je = this.members.get(ee)) || void 0 === je ? void 0 : je.settings[Qe]
       }
       clear() {
         this.members.clear()
@@ -283,4 +283,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const PP in modules) Object.freeze(modules[PP]);
+for (const ee in modules) Object.freeze(modules[ee]);
