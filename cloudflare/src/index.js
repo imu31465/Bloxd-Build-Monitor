@@ -805,28 +805,10 @@ async function checkEntriesBundle(env, updateState, home, token) {
   const previousUrl = updateState?.lastBundle?.url || null;
   if (home.url === previousUrl) return;
 
-  const signature = previousUrl + "=>" + home.url;
-  const embed = makeEmbed(
-    "Entries: 新しいビルド",
-    buildLabel(previousUrl) + " → [" + buildLabel(home.url) + "](" + home.url + ")",
-    COLORS.blue,
-  );
-
-  let dispatchError = null;
-  try {
-    await dispatchIfNeeded(ENTRIES_REPO,
-      "bloxd.io " + (previousUrl || "(no saved build)") + " -> " + home.url, token);
-  } catch (error) {
-    dispatchError = error;
-    console.error("Entries GitHub dispatch failed: " + truncate(error?.message || error, 300));
-  }
-  try {
-    await notifyOnce(env, "entries-bloxd-io", signature,
-      env.DISCORD_ENTRIES_WEBHOOK, embed);
-  } catch (error) {
-    console.error("Entries Discord notification failed: " + truncate(error?.message || error, 300));
-  }
-  if (dispatchError) throw dispatchError;
+  // 新ビルド自体の通知はMonitor側で送るため、entries側では送らない（imu指示 2026-12-10）。
+  // entries抽出のdispatchだけ行う。
+  await dispatchIfNeeded(ENTRIES_REPO,
+    "bloxd.io " + (previousUrl || "(no saved build)") + " -> " + home.url, token);
 }
 
 async function checkEntriesDataChanges(env, updateState) {
